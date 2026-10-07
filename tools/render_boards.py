@@ -89,6 +89,7 @@ if __name__ == '__main__':
     with open(args.fens, 'r') as f:
         fens = json.load(f)
         
-    for name, fen in fens.items():
-        create_board(fen, os.path.join(args.outdir, f'{name}.png'), config)
+    for name, fen_data in fens.items():
+        fen_str = fen_data['fen'] if isinstance(fen_data, dict) else fen_data
+        create_board(fen_str, os.path.join(args.outdir, f'{name}.png'), config)
     print(f'Rendered {len(fens)} boards into {args.outdir}')
