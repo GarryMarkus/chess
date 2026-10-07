@@ -1,0 +1,44 @@
+\documentclass[a4paper,11pt,twoside]{article}
+\usepackage{fontspec}
+\usepackage[a4paper, margin=2.0cm]{geometry}
+\usepackage{microtype}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{graphicx}
+\usepackage{enumitem}
+
+\raggedright
+\pagestyle{plain}
+
+\newcommand{\exblock}[4]{%
+  \begin{minipage}[t]{0.48\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{{{EXERCISE_WIDTH}}}
+    \makebox[\linewidth][r]{#4}\par
+    \vspace{2pt}
+    \includegraphics[width=\linewidth]{#1}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{#2 (#3)}
+  \end{minipage}%
+}
+
+\begin{document}
+
+\begin{center}
+  {\Huge \textbf{{{TOPIC}}}\par}
+    \vspace{1.5cm}
+    {\Large Garry Markus\par}
+  \vspace{0.5cm}
+\end{center}
+
+{{EXERCISES}}
+
+\clearpage
+\section*{Solutions}
+\begin{description}[leftmargin=1.5em, labelindent=0pt, itemindent=-1.5em]
+{{SOLUTIONS}}
+\end{description}
+
+\end{document}

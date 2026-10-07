@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
+  <script>
+    async function loadTemplates() {
+      // Fetch the JSON directly
+      const req = await fetch('clusters.json');
+      const templates = await req.json();
+      const grid = document.getElementById('grid');
+      
+      templates.forEach(t => {
+        const div = document.createElement('div');
+        div.className = "flex flex-col items-center p-2 border border-gray-200 rounded";
+        
+        const img = document.createElement('img');
+        const imgName = t.template_path.split('/').pop();
+        img.src = imgName; // local path
+        img.className = "w-16 h-16 object-contain border border-gray-300";
+        
+        const label = document.createElement('div');
+        label.className = "text-xs font-mono mt-1 text-gray-500";
+        label.innerText = `ID: ${t.id} (n=${t.squares.length})`;
+        
+        const input = document.createElement('input');
+        input.type = "text";
+        input.maxLength = 1;
+        input.className = "mt-2 w-10 text-center border border-gray-400 rounded p-1 text-lg font-bold";
+        input.dataset.id = t.id;
+        
+        // Auto-focus next input
+        input.addEventListener('keyup', (e) => {
+            if (e.target.value.length === 1 && e.key !== 'Backspace') {
+                const inputs = Array.from(document.querySelectorAll('input'));
+                const idx = inputs.indexOf(e.target);
+                if (idx < inputs.length - 1) inputs[idx + 1].focus();
+            }
+        });
+        
+        div.appendChild(img);
+        div.appendChild(label);
+        div.appendChild(input);
+        grid.appendChild(div);
+      });
+    }
+
+    function saveLabels() {
+      const inputs = document.querySelectorAll('input');
+      const labels = {};
+      inputs.forEach(input => {
+        if (input.value) {
+          labels[input.dataset.id] = input.value;
+        }
+      });
+      
+      const jsonStr = JSON.stringify(labels, null, 2);
+      const blob = new Blob([jsonStr], { type: "application/json" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = "template_labels.json";
+      a.click();
+    }
+    
+    window.onload = loadTemplates;
+  </script>
+</head>
+<body class="p-8 font-sans bg-gray-50 text-gray-900">
+  <div class="max-w-6xl mx-auto bg-white p-8 rounded-lg shadow">
+    <h1 class="text-2xl font-bold mb-4">Label Chess Templates</h1>
+    <p class="mb-6 text-gray-600">
+      Please enter the piece letter (p,n,b,r,q,k for Black; P,N,B,R,Q,K for White; or _ for empty square).
+      Once done, click "Save Labels" and save the downloaded file to <code>tools/piece_templates/template_labels.json</code>.
+    </p>
+    
+    <div class="sticky top-0 bg-white pb-4 mb-4 border-b">
+        <button onclick="saveLabels()" class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700 font-bold">
+            Save Labels
+        </button>
+    </div>
+    
+    <div id="grid" class="grid grid-cols-10 gap-4"></div>
+  </div>
+</body>
+</html>

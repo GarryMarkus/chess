@@ -1,0 +1,23 @@
+{
+  "board_image": "resources/assets/custom_yellow/yellow.png",
+  "pieces_dir": "resources/assets/custom_yellow/pieces",
+  "piece_mapping": {
+    "P": "wP.png",
+    "N": "wN.png",
+    "B": "wB.png",
+    "R": "wR.png",
+    "Q": "wQ.png",
+    "K": "wK.png",
+    "p": "bP.png",
+    "n": "bN.png",
+    "b": "bB.png",
+    "r": "bR.png",
+    "q": "bQ.png",
+    "k": "bK.png"
+  },
+  "layout": {
+    "theory_width": "0.88\\linewidth",
+    "exercise_width": "0.85\\\\linewidth",
+    "exercises_per_page": 6
+  }
+}

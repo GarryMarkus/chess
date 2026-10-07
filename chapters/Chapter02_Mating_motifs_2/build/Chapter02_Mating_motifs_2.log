@@ -1,0 +1,826 @@
+This is LuaHBTeX, Version 1.25.7 (MiKTeX 26.5) (format=lualatex 2026.10.7)  7 OCT 2026 19:25
+ restricted system commands enabled.
+**Chapter02_Mating_motifs_2.tex
+(./Chapter02_Mating_motifs_2.tex
+LaTeX2e <2026-06-01>
+L3 programming layer <2026-07-20>
+Lua module: luaotfload 2024-12-03 v3.29 Lua based OpenType font support
+Lua module: lualibs 2023-07-13 v2.76 ConTeXt Lua standard libraries.
+Lua module: lualibs-extended 2023-07-13 v2.76 ConTeXt Lua libraries -- extended 
+collection.
+luaotfload | conf : Root cache directory is "C:/Users/prems/AppData/Local/MiKTeX
+/luatex-cache/generic/names".
+luaotfload | init : Loading fontloader "fontloader-2023-12-28.lua" from kpse-res
+olved path "C:/Users/prems/AppData/Local/Programs/MiKTeX/tex/luatex/luaotfload/f
+ontloader-2023-12-28.lua".
+Lua-only attribute luaotfload@noligature = 1
+luaotfload | init : Context OpenType loader version 3.134
+Inserting `luaotfload.node_processor' in `pre_linebreak_filter'.
+Inserting `luaotfload.node_processor' in `hpack_filter'.
+Inserting `luaotfload.glyph_stream' in `glyph_stream_provider'.
+Inserting `luaotfload.define_font' in `define_font'.
+Lua-only attribute luaotfload_color_attribute = 2
+luaotfload | conf : Root cache directory is "C:/Users/prems/AppData/Local/MiKTeX
+/luatex-cache/generic/names".
+Inserting `luaotfload.harf.strip_prefix' in `find_opentype_file'.
+Inserting `luaotfload.harf.strip_prefix' in `find_truetype_file'.
+Removing  `luaotfload.glyph_stream' from `glyph_stream_provider'.
+Inserting `luaotfload.harf.glyphstream' in `glyph_stream_provider'.
+Inserting `luaotfload.harf.finalize_vlist' in `post_linebreak_filter'.
+Inserting `luaotfload.harf.finalize_hlist' in `hpack_filter'.
+Inserting `luaotfload.cleanup_files' in `wrapup_run'.
+Inserting `luaotfload.harf.finalize_unicode' in `finish_pdffile'.
+Inserting `luaotfload.glyphinfo' in `glyph_info'.
+Lua-only attribute luaotfload.letterspace_done = 3
+Inserting `luaotfload.aux.set_sscale_dimens' in `luaotfload.patch_font'.
+Inserting `luaotfload.aux.set_font_index' in `luaotfload.patch_font'.
+Inserting `luaotfload.aux.patch_cambria_domh' in `luaotfload.patch_font'.
+Inserting `luaotfload.aux.fixup_fontdata' in `luaotfload.patch_font_unsafe'.
+Inserting `luaotfload.aux.set_capheight' in `luaotfload.patch_font'.
+Inserting `luaotfload.aux.set_xheight' in `luaotfload.patch_font'.
+Inserting `luaotfload.rewrite_fontname' in `luaotfload.patch_font'.
+Inserting `tracingstacklevels' in `input_level_string'. (C:/Users/prems/AppData
+/Local/Programs/MiKTeX/tex/latex/base/article.cls
+Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
+(C:/Users/prems/AppData/Local/Programs/MiKTeX/tex/latex/base/size12.clo
+File: size12.clo 2025/01/22 v1.4n Standard LaTeX file (size option)
+luaotfload | db : Font names database loaded from C:/Users/prems/AppData/Local/M
+iKTeX/luatex-cache/generic/names/luaotfload-names.luc.gz)
+\c@part=\count274
+\c@section=\count275
+\c@subsection=\count276
+\c@subsubsection=\count277
+\c@paragraph=\count278
+\c@subparagraph=\count279
+\c@figure=\count280
+\c@table=\count281
+\abovecaptionskip=\skip49
+\belowcaptionskip=\skip50
+\bibindent=\dimen149
+)
+(C:/Users/prems/AppData/Local/Programs/MiKTeX/tex/latex/geometry/geometry.sty
+Package: geometry 2026/03/07 v6.0 Page Geometry
+
+(C:/Users/prems/AppData/Local/Programs/MiKTeX/tex/latex/graphics/keyval.sty
+Package: keyval 2026-05-17 v1.15 key=value parser (DPC)
+\KV@toks@=\toks17
+)
+(C:/Users/prems/AppData/Local/Programs/MiKTeX/tex/generic/iftex/ifvtex.sty
+Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
+
+(C:/Users/prems/AppData/Local/Programs/MiKTeX/tex/generic/iftex/iftex.sty
+Package: iftex 2024/12/12 v1.0g TeX engine tests
+))
+\Gm@cnth=\count282
+\Gm@cntv=\count283
+\c@Gm@tempcnt=\count284
+\Gm@bindingoffset=\dimen150
+\Gm@wd@mp=\dimen151
+\Gm@odd@mp=\dimen152
+\Gm@even@mp=\dimen153
+\Gm@layoutwidth=\dimen154
+\Gm@layoutheight=\dimen155
+\Gm@layouthoffset=\dimen156
+\Gm@layoutvoffset=\dimen157
+\Gm@dimlist=\toks18
+
+(C:/Users/prems/AppData/Local/Programs/MiKTeX/tex/latex/geometry/geometry.cfg)) (C:/Users/prems/AppData/Local/Programs/MiKTeX/tex/latex/fontspec/fontspec.sty
+(C:/Users/prems/AppData/Local/Programs/MiKTeX/tex/latex/l3packages/xparse/xpars
+e.sty
+(C:/Users/prems/AppData/Local/Programs/MiKTeX/tex/latex/l3kernel/expl3.sty
+Package: expl3 2026-07-20 L3 programming layer (loader) 
+
+(C:/Users/prems/AppData/Local/Programs/MiKTeX/tex/latex/l3backend/l3backend-lua
+tex.def
+File: l3backend-luatex.def 2026-07-20 L3 backend support: PDF output (LuaTeX)
+\l__color_backend_stack_int=\count285
+Inserting `l3color' in `luaotfload.parse_color'.))
+Package: xparse 2025-10-09 L3 Experimental document command parser
+)
+Package: fontspec 2025/09/29 v2.9g Font selection for XeLaTeX and LuaLaTeX
+Lua module: fontspec 2025/09/29 v2.9g Font selection for XeLaTeX and LuaLaTeX
+(C:/Users/prems/AppData/Local/Programs/MiKTeX/tex/latex/fontspec/fontspec-luate
+x.sty
+Package: fontspec-luatex 2025/09/29 v2.9g Font selection for XeLaTeX and LuaLaT
+eX
+\l__fontspec_script_int=\count286
+\l__fontspec_language_int=\count287
+\l__fontspec_strnum_int=\count288
+\l__fontspec_tmp_int=\count289
+\l__fontspec_tmpa_int=\count290
+\l__fontspec_tmpb_int=\count291
+\l__fontspec_tmpc_int=\count292
+\l__fontspec_em_int=\count293
+\l__fontspec_emdef_int=\count294
+\l__fontspec_strong_int=\count295
+\l__fontspec_strongdef_int=\count296
+\l__fontspec_tmpa_dim=\dimen158
+\l__fontspec_tmpb_dim=\dimen159
+\l__fontspec_tmpc_dim=\dimen160
+ (C:/Users/prems/AppData/Local/Programs/MiKTeX/tex/latex/base/fontenc.sty
+Package: fontenc 2025/07/18 v2.1d Standard LaTeX package
+) (C:/Users/prems/AppData/Local/Programs/MiKTeX/tex/latex/fontspec/fontspec.cfg
+)))
+(C:/Users/prems/AppData/Local/Programs/MiKTeX/tex/latex/graphics/graphicx.sty
+Package: graphicx 2026-05-17 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
+
+(C:/Users/prems/AppData/Local/Programs/MiKTeX/tex/latex/graphics/graphics.sty
+Package: graphics 2026-05-17 v1.4h Standard LaTeX Graphics (DPC,SPQR)
+
+(C:/Users/prems/AppData/Local/Programs/MiKTeX/tex/latex/graphics/trig.sty
+Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
+)
+(C:/Users/prems/AppData/Local/Programs/MiKTeX/tex/latex/graphics-cfg/graphics.c
+fg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: luatex.def on input line 106.
+
+(C:/Users/prems/AppData/Local/Programs/MiKTeX/tex/latex/graphics-def/luatex.def
+File: luatex.def 2025/09/29 v1.2f Graphics/color driver for luatex
+))
+\Gin@req@height=\dimen161
+\Gin@req@width=\dimen162
+)
+(C:/Users/prems/AppData/Local/Programs/MiKTeX/tex/latex/enumitem/enumitem.sty
+Package: enumitem 2025/02/06 v3.11 Customized lists
+\labelindent=\skip51
+\enit@outerparindent=\dimen163
+\enit@toks=\toks19
+\enit@inbox=\box53
+\enit@count@id=\count297
+\enitdp@description=\count298
+)
+(C:/Users/prems/AppData/Local/Programs/MiKTeX/tex/latex/amsfonts/amssymb.sty
+Package: amssymb 2013/01/14 v3.01 AMS font symbols
+
+(C:/Users/prems/AppData/Local/Programs/MiKTeX/tex/latex/amsfonts/amsfonts.sty
+Package: amsfonts 2013/01/14 v3.01 Basic AMSFonts support
+\@emptytoks=\toks20
+\symAMSa=\mathgroup4
+\symAMSb=\mathgroup5
+LaTeX Font Info:    Redeclaring math symbol \hbar on input line 98.
+LaTeX Font Info:    Overwriting math alphabet `\mathfrak' in version `bold'
+(Font)                  U/euf/m/n --> U/euf/b/n on input line 106.
+))
+(C:/Users/prems/AppData/Local/Programs/MiKTeX/tex/latex/microtype/microtype.sty
+Package: microtype 2026/03/01 v3.2d Micro-typographical refinements (RS)
+(C:/Users/prems/AppData/Local/Programs/MiKTeX/tex/latex/etoolbox/etoolbox.sty
+Package: etoolbox 2025/10/02 v2.5m e-TeX tools for LaTeX (JAW)
+\etb@tempcnta=\count299
+)
+\MT@toks=\toks21
+\MT@tempbox=\box54
+\MT@count=\count300
+LaTeX Info: Redefining \noprotrusionifhmode on input line 1084.
+LaTeX Info: Redefining \leftprotrusion on input line 1085.
+\MT@prot@toks=\toks22
+LaTeX Info: Redefining \rightprotrusion on input line 1104.
+LaTeX Info: Redefining \textls on input line 1449.
+\MT@outer@kern=\dimen164
+LaTeX Info: Redefining \microtypecontext on input line 2053.
+LaTeX Info: Redefining \textmicrotypecontext on input line 2070.
+\MT@listname@count=\count301
+
+(C:/Users/prems/AppData/Local/Programs/MiKTeX/tex/latex/microtype/microtype-lua
+tex.def
+File: microtype-luatex.def 2026/03/01 v3.2d Definitions specific to luatex (RS)
+
+Lua module: microtype 2026/03/01 v3.2d microtype module.
+Module microtype Info: overwriting function `keepligature' on input line 63
+LaTeX Info: Redefining \lsstyle on input line 779.
+LaTeX Info: Redefining \lslig on input line 779.
+\MT@outer@space=\skip52
+)
+Package microtype Info: Loading configuration file microtype.cfg.
+
+(C:/Users/prems/AppData/Local/Programs/MiKTeX/tex/latex/microtype/microtype.cfg
+File: microtype.cfg 2026/03/01 v3.2d microtype main configuration file (RS)
+)
+LaTeX Info: Redefining \microtypesetup on input line 3065.
+) (C:/Users/prems/AppData/Local/Programs/MiKTeX/tex/latex/tools/multicol.sty
+Package: multicol 2025/10/21 v2.0b multicolumn formatting (FMi)
+\c@tracingmulticols=\count302
+\mult@box=\box55
+\multicol@leftmargin=\dimen165
+\c@unbalance=\count303
+\c@collectmore=\count304
+\doublecol@number=\count305
+\multicoltolerance=\count306
+\multicolpretolerance=\count307
+\full@width=\dimen166
+\page@free=\dimen167
+\premulticols=\dimen168
+\postmulticols=\dimen169
+\multicolsep=\skip53
+\multicolbaselineskip=\skip54
+\partial@page=\box56
+\last@line=\box57
+\mc@boxedresult=\box58
+\maxbalancingoverflow=\dimen170
+\mult@rightbox=\box59
+\mult@grightbox=\box60
+\mult@firstbox=\box61
+\mult@gfirstbox=\box62
+\@tempa=\box63
+\@tempa=\box64
+\@tempa=\box65
+\@tempa=\box66
+\@tempa=\box67
+\@tempa=\box68
+\@tempa=\box69
+\@tempa=\box70
+\@tempa=\box71
+\@tempa=\box72
+\@tempa=\box73
+\@tempa=\box74
+\@tempa=\box75
+\@tempa=\box76
+\@tempa=\box77
+\@tempa=\box78
+\@tempa=\box79
+\@tempa=\box80
+\@tempa=\box81
+\@tempa=\box82
+\@tempa=\box83
+\@tempa=\box84
+\@tempa=\box85
+\@tempa=\box86
+\@tempa=\box87
+\@tempa=\box88
+\@tempa=\box89
+\@tempa=\box90
+\@tempa=\box91
+\@tempa=\box92
+\@tempa=\box93
+\@tempa=\box94
+\@tempa=\box95
+\@tempa=\box96
+\@tempa=\box97
+\@tempa=\box98
+\c@minrows=\count308
+\c@columnbadness=\count309
+\c@finalcolumnbadness=\count310
+\last@try=\dimen171
+\multicolovershoot=\dimen172
+\multicolundershoot=\dimen173
+\mult@nat@firstbox=\box99
+\colbreak@box=\box100
+\mc@col@check@num=\count311
+\g__mc_curr_col_int=\count312
+)
+(C:/Users/prems/AppData/Local/Programs/MiKTeX/tex/latex/setspace/setspace.sty
+Package: setspace 2022/12/04 v6.7b set line spacing
+)
+(C:/Users/prems/AppData/Local/Programs/MiKTeX/tex/latex/tocloft/tocloft.sty
+Package: tocloft 2026-09-12 v3.0c parameterised ToC, etc., typesetting
+Package tocloft Info: The document has section divisions on input line 64.
+\cftparskip=\skip55
+\cftbeforetoctitleskip=\skip56
+\cftaftertoctitleskip=\skip57
+\cftbeforepartskip=\skip58
+\cftpartnumwidth=\skip59
+\cftpartindent=\skip60
+\cftbeforesecskip=\skip61
+\cftsecindent=\skip62
+\cftsecnumwidth=\skip63
+\cftbeforesubsecskip=\skip64
+\cftsubsecindent=\skip65
+\cftsubsecnumwidth=\skip66
+\cftbeforesubsubsecskip=\skip67
+\cftsubsubsecindent=\skip68
+\cftsubsubsecnumwidth=\skip69
+\cftbeforeparaskip=\skip70
+\cftparaindent=\skip71
+\cftparanumwidth=\skip72
+\cftbeforesubparaskip=\skip73
+\cftsubparaindent=\skip74
+\cftsubparanumwidth=\skip75
+\cftbeforeloftitleskip=\skip76
+\cftafterloftitleskip=\skip77
+\cftbeforefigskip=\skip78
+\cftfigindent=\skip79
+\cftfignumwidth=\skip80
+\c@lofdepth=\count313
+\c@lotdepth=\count314
+\cftbeforelottitleskip=\skip81
+\cftafterlottitleskip=\skip82
+\cftbeforetabskip=\skip83
+\cfttabindent=\skip84
+\cfttabnumwidth=\skip85
+)
+(./Chapter02_Mating_motifs_2.aux)
+\openout1 = Chapter02_Mating_motifs_2.aux
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 27.
+LaTeX Font Info:    ... okay on input line 27.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 27.
+LaTeX Font Info:    ... okay on input line 27.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 27.
+LaTeX Font Info:    ... okay on input line 27.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 27.
+LaTeX Font Info:    ... okay on input line 27.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 27.
+LaTeX Font Info:    ... okay on input line 27.
+LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 27.
+LaTeX Font Info:    ... okay on input line 27.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 27.
+LaTeX Font Info:    ... okay on input line 27.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 27.
+LaTeX Font Info:    ... okay on input line 27.
+
+*geometry* driver: auto-detecting
+*geometry* detected driver: luatex
+*geometry* verbose mode - [ preamble ] result:
+* driver: luatex
+* paper: a4paper
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: twoside 
+* h-part:(L,W,R)=(56.9055pt, 483.69687pt, 56.9055pt)
+* v-part:(T,H,B)=(56.9055pt, 731.23584pt, 56.9055pt)
+* \paperwidth=597.50787pt
+* \paperheight=845.04684pt
+* \textwidth=483.69687pt
+* \textheight=731.23584pt
+* \oddsidemargin=-15.36449pt
+* \evensidemargin=-15.36449pt
+* \topmargin=-52.36449pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=12.0pt
+* \footskip=30.0pt
+* \marginparwidth=95.0pt
+* \marginparsep=10.0pt
+* \columnsep=10.0pt
+* \skip\footins=10.8pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidetrue
+* \@mparswitchtrue
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+
+Package fontspec Info: 
+(fontspec)             Adjusting the maths setup (use [no-math] to avoid
+(fontspec)             this).
+
+\symlegacymaths=\mathgroup6
+LaTeX Font Info:    Overwriting symbol font `legacymaths' in version `bold'
+(Font)                  OT1/cmr/m/n --> OT1/cmr/bx/n on input line 27.
+LaTeX Font Info:    Redeclaring math accent \acute on input line 27.
+LaTeX Font Info:    Redeclaring math accent \grave on input line 27.
+LaTeX Font Info:    Redeclaring math accent \ddot on input line 27.
+LaTeX Font Info:    Redeclaring math accent \tilde on input line 27.
+LaTeX Font Info:    Redeclaring math accent \bar on input line 27.
+LaTeX Font Info:    Redeclaring math accent \breve on input line 27.
+LaTeX Font Info:    Redeclaring math accent \check on input line 27.
+LaTeX Font Info:    Redeclaring math accent \hat on input line 27.
+LaTeX Font Info:    Redeclaring math accent \dot on input line 27.
+LaTeX Font Info:    Redeclaring math accent \mathring on input line 27.
+LaTeX Font Info:    Redeclaring math symbol \colon on input line 27.
+LaTeX Font Info:    Redeclaring math symbol \Gamma on input line 27.
+LaTeX Font Info:    Redeclaring math symbol \Delta on input line 27.
+LaTeX Font Info:    Redeclaring math symbol \Theta on input line 27.
+LaTeX Font Info:    Redeclaring math symbol \Lambda on input line 27.
+LaTeX Font Info:    Redeclaring math symbol \Xi on input line 27.
+LaTeX Font Info:    Redeclaring math symbol \Pi on input line 27.
+LaTeX Font Info:    Redeclaring math symbol \Sigma on input line 27.
+LaTeX Font Info:    Redeclaring math symbol \Upsilon on input line 27.
+LaTeX Font Info:    Redeclaring math symbol \Phi on input line 27.
+LaTeX Font Info:    Redeclaring math symbol \Psi on input line 27.
+LaTeX Font Info:    Redeclaring math symbol \Omega on input line 27.
+LaTeX Font Info:    Redeclaring math symbol \mathdollar on input line 27.
+LaTeX Font Info:    Redeclaring symbol font `operators' on input line 27.
+LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
+(Font)              `operators' in the math version `normal' on input line 27.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
+(Font)                  OT1/cmr/m/n --> TU/lmr/m/n on input line 27.
+LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
+(Font)              `operators' in the math version `bold' on input line 27.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
+(Font)                  OT1/cmr/bx/n --> TU/lmr/m/n on input line 27.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
+(Font)                  TU/lmr/m/n --> TU/lmr/m/n on input line 27.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `normal'
+(Font)                  OT1/cmr/m/it --> TU/lmr/m/it on input line 27.
+LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `normal'
+(Font)                  OT1/cmr/bx/n --> TU/lmr/b/n on input line 27.
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `normal'
+(Font)                  OT1/cmss/m/n --> TU/lmss/m/n on input line 27.
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `normal'
+(Font)                  OT1/cmtt/m/n --> TU/lmtt/m/n on input line 27.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
+(Font)                  TU/lmr/m/n --> TU/lmr/b/n on input line 27.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
+(Font)                  OT1/cmr/bx/it --> TU/lmr/b/it on input line 27.
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
+(Font)                  OT1/cmss/bx/n --> TU/lmss/b/n on input line 27.
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
+(Font)                  OT1/cmtt/m/n --> TU/lmtt/b/n on input line 27.
+
+(C:/Users/prems/AppData/Local/Programs/MiKTeX/tex/context/base/mkii/supp-pdf.mk
+ii
+[Loading MPS to PDF converter (version 2006.09.02).]
+\scratchcounter=\count315
+\scratchdimen=\dimen174
+\scratchbox=\box101
+\nofMPsegments=\count316
+\nofMParguments=\count317
+\everyMPshowfont=\toks23
+\MPscratchCnt=\count318
+\MPscratchDim=\dimen175
+\MPnumerator=\count319
+\makeMPintoPDFobject=\count320
+\everyMPtoPDFconversion=\toks24
+)
+(C:/Users/prems/AppData/Local/Programs/MiKTeX/tex/latex/epstopdf-pkg/epstopdf-b
+ase.sty
+Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
+Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
+85.
+
+(C:/Users/prems/AppData/Local/Programs/MiKTeX/tex/latex/00miktex/epstopdf-sys.c
+fg
+File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
+))
+LaTeX Info: Redefining \microtypecontext on input line 27.
+Package microtype Info: Applying patch `item' on input line 27.
+Package microtype Info: Applying patch `toc' on input line 27.
+Package microtype Info: Applying patch `eqnum' on input line 27.
+Package microtype Info: Applying patch `footnote' on input line 27.
+Package microtype Info: Applying patch `verbatim' on input line 27.
+LaTeX Info: Redefining \microtypesetup on input line 27.
+Package microtype Info: Generating PDF output.
+Package microtype Info: Character protrusion enabled (level 2).
+Package microtype Info: Using default protrusion set `alltext'.
+Package microtype Info: Automatic font expansion enabled (level 2),
+(microtype)             stretch: 20, shrink: 20, step: 1, non-selected.
+Package microtype Info: Using default expansion set `alltext-nott'.
+Package microtype Info: Patching command `\showhyphens'.
+Package microtype Info: No adjustment of tracking.
+Package microtype Info: No adjustment of spacing.
+Package microtype Info: No adjustment of kerning.
+
+(C:/Users/prems/AppData/Local/Programs/MiKTeX/tex/latex/microtype/mt-LatinModer
+nRoman.cfg
+File: mt-LatinModernRoman.cfg 2026/02/26 v1.2 microtype config. file: Latin Mod
+ern Roman (RS)
+) [1
+
+{C:/Users/prems/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}] (./Chapter02
+_Mating_motifs_2.toc
+LaTeX Font Info:    Trying to load font information for U+msa on input line 1.
+
+(C:/Users/prems/AppData/Local/Programs/MiKTeX/tex/latex/amsfonts/umsa.fd
+File: umsa.fd 2013/01/14 v3.01 AMS symbols A
+)
+(C:/Users/prems/AppData/Local/Programs/MiKTeX/tex/latex/microtype/mt-msa.cfg
+File: mt-msa.cfg 2006/02/04 v1.1 microtype config. file: AMS symbols (a) (RS)
+)
+LaTeX Font Info:    Trying to load font information for U+msb on input line 1.
+
+(C:/Users/prems/AppData/Local/Programs/MiKTeX/tex/latex/amsfonts/umsb.fd
+File: umsb.fd 2013/01/14 v3.01 AMS symbols B
+)
+(C:/Users/prems/AppData/Local/Programs/MiKTeX/tex/latex/microtype/mt-msb.cfg
+File: mt-msb.cfg 2005/06/01 v1.0 microtype config. file: AMS symbols (b) (RS)
+)
+(C:/Users/prems/AppData/Local/Programs/MiKTeX/tex/latex/microtype/mt-cmr.cfg
+File: mt-cmr.cfg 2013/05/19 v2.2 microtype config. file: Computer Modern Roman 
+(RS)
+))
+\tf@toc=\write3
+
+\openout3 = Chapter02_Mating_motifs_2.toc
+
+[2
+
+]
+<build/diagrams/2-1.png, id=11, 1706.375pt x 1706.375pt>
+File: build/diagrams/2-1.png Graphic file (type png)
+<use build/diagrams/2-1.png>
+Package luatex.def Info: build/diagrams/2-1.png  used on input line 57.
+(luatex.def)             Requested size: 191.54372pt x 191.52928pt.
+<build/diagrams/2-2.png, id=12, 1706.375pt x 1706.375pt>
+File: build/diagrams/2-2.png Graphic file (type png)
+<use build/diagrams/2-2.png>
+Package luatex.def Info: build/diagrams/2-2.png  used on input line 92.
+(luatex.def)             Requested size: 191.54372pt x 191.52928pt.
+ [3
+
+<./build/diagrams/2-1.png><./build/diagrams/2-2.png>]
+<build/diagrams/2-3.png, id=21, 1706.375pt x 1706.375pt>
+File: build/diagrams/2-3.png Graphic file (type png)
+<use build/diagrams/2-3.png>
+Package luatex.def Info: build/diagrams/2-3.png  used on input line 128.
+(luatex.def)             Requested size: 191.54372pt x 191.52928pt.
+<build/diagrams/2-4.png, id=22, 1706.375pt x 1706.375pt>
+File: build/diagrams/2-4.png Graphic file (type png)
+<use build/diagrams/2-4.png>
+Package luatex.def Info: build/diagrams/2-4.png  used on input line 152.
+(luatex.def)             Requested size: 191.54372pt x 191.52928pt.
+<build/diagrams/2-5.png, id=23, 1706.375pt x 1706.375pt>
+File: build/diagrams/2-5.png Graphic file (type png)
+<use build/diagrams/2-5.png>
+Package luatex.def Info: build/diagrams/2-5.png  used on input line 175.
+(luatex.def)             Requested size: 191.54372pt x 191.52928pt.
+ [4<./build/diagrams/2-3.png><./build/diagrams/2-4.png>]
+<build/diagrams/2-6.png, id=29, 1706.375pt x 1706.375pt>
+File: build/diagrams/2-6.png Graphic file (type png)
+<use build/diagrams/2-6.png>
+Package luatex.def Info: build/diagrams/2-6.png  used on input line 200.
+(luatex.def)             Requested size: 191.54372pt x 191.52928pt.
+<build/diagrams/2-7.png, id=30, 1706.375pt x 1706.375pt>
+File: build/diagrams/2-7.png Graphic file (type png)
+<use build/diagrams/2-7.png>
+Package luatex.def Info: build/diagrams/2-7.png  used on input line 227.
+(luatex.def)             Requested size: 191.54372pt x 191.52928pt.
+ [5<./build/diagrams/2-5.png><./build/diagrams/2-6.png>]
+<build/diagrams/2-8.png, id=36, 1706.375pt x 1706.375pt>
+File: build/diagrams/2-8.png Graphic file (type png)
+<use build/diagrams/2-8.png>
+Package luatex.def Info: build/diagrams/2-8.png  used on input line 253.
+(luatex.def)             Requested size: 191.54372pt x 191.52928pt.
+<build/diagrams/2-9.png, id=37, 1706.375pt x 1706.375pt>
+File: build/diagrams/2-9.png Graphic file (type png)
+<use build/diagrams/2-9.png>
+Package luatex.def Info: build/diagrams/2-9.png  used on input line 278.
+(luatex.def)             Requested size: 191.54372pt x 191.52928pt.
+ [6<./build/diagrams/2-7.png><./build/diagrams/2-8.png><./build/diagrams/2-9.png
+>]
+<build/diagrams/2-10.png, id=44, 1706.375pt x 1706.375pt>
+File: build/diagrams/2-10.png Graphic file (type png)
+<use build/diagrams/2-10.png>
+Package luatex.def Info: build/diagrams/2-10.png  used on input line 312.
+(luatex.def)             Requested size: 191.54372pt x 191.52928pt.
+<build/diagrams/2-11.png, id=45, 1706.375pt x 1706.375pt>
+File: build/diagrams/2-11.png Graphic file (type png)
+<use build/diagrams/2-11.png>
+Package luatex.def Info: build/diagrams/2-11.png  used on input line 338.
+(luatex.def)             Requested size: 191.54372pt x 191.52928pt.
+ [7<./build/diagrams/2-10.png><./build/diagrams/2-11.png>]
+<build/diagrams/2-12.png, id=51, 1706.375pt x 1706.375pt>
+File: build/diagrams/2-12.png Graphic file (type png)
+<use build/diagrams/2-12.png>
+Package luatex.def Info: build/diagrams/2-12.png  used on input line 372.
+(luatex.def)             Requested size: 191.54372pt x 191.52928pt.
+<build/diagrams/2-13.png, id=52, 1706.375pt x 1706.375pt>
+File: build/diagrams/2-13.png Graphic file (type png)
+<use build/diagrams/2-13.png>
+Package luatex.def Info: build/diagrams/2-13.png  used on input line 403.
+(luatex.def)             Requested size: 191.54372pt x 191.52928pt.
+
+[8<./build/diagrams/2-12.png><./build/diagrams/2-13.png>]
+<build/diagrams/2-14.png, id=58, 1706.375pt x 1706.375pt>
+File: build/diagrams/2-14.png Graphic file (type png)
+<use build/diagrams/2-14.png>
+Package luatex.def Info: build/diagrams/2-14.png  used on input line 436.
+(luatex.def)             Requested size: 191.54372pt x 191.52928pt.
+<build/diagrams/2-15.png, id=59, 1706.375pt x 1706.375pt>
+File: build/diagrams/2-15.png Graphic file (type png)
+<use build/diagrams/2-15.png>
+Package luatex.def Info: build/diagrams/2-15.png  used on input line 462.
+(luatex.def)             Requested size: 191.54372pt x 191.52928pt.
+ [9<./build/diagrams/2-14.png><./build/diagrams/2-15.png>]
+<build/diagrams/ex2-1.png, id=65, 1706.375pt x 1706.375pt>
+File: build/diagrams/ex2-1.png Graphic file (type png)
+<use build/diagrams/ex2-1.png>
+Package luatex.def Info: build/diagrams/ex2-1.png  used on input line 500.
+(luatex.def)             Requested size: 185.73865pt x 185.723pt.
+<build/diagrams/ex2-2.png, id=66, 1706.375pt x 1706.375pt>
+File: build/diagrams/ex2-2.png Graphic file (type png)
+<use build/diagrams/ex2-2.png>
+Package luatex.def Info: build/diagrams/ex2-2.png  used on input line 502.
+(luatex.def)             Requested size: 185.73865pt x 185.723pt.
+<build/diagrams/ex2-3.png, id=67, 1706.375pt x 1706.375pt>
+File: build/diagrams/ex2-3.png Graphic file (type png)
+<use build/diagrams/ex2-3.png>
+Package luatex.def Info: build/diagrams/ex2-3.png  used on input line 505.
+(luatex.def)             Requested size: 185.73865pt x 185.723pt.
+<build/diagrams/ex2-4.png, id=68, 1706.375pt x 1706.375pt>
+File: build/diagrams/ex2-4.png Graphic file (type png)
+<use build/diagrams/ex2-4.png>
+Package luatex.def Info: build/diagrams/ex2-4.png  used on input line 507.
+(luatex.def)             Requested size: 185.73865pt x 185.723pt.
+<build/diagrams/ex2-5.png, id=69, 1706.375pt x 1706.375pt>
+File: build/diagrams/ex2-5.png Graphic file (type png)
+<use build/diagrams/ex2-5.png>
+Package luatex.def Info: build/diagrams/ex2-5.png  used on input line 510.
+(luatex.def)             Requested size: 185.73865pt x 185.723pt.
+<build/diagrams/ex2-6.png, id=70, 1706.375pt x 1706.375pt>
+File: build/diagrams/ex2-6.png Graphic file (type png)
+<use build/diagrams/ex2-6.png>
+Package luatex.def Info: build/diagrams/ex2-6.png  used on input line 512.
+(luatex.def)             Requested size: 185.73865pt x 185.723pt.
+ [10
+
+<./build/diagrams/ex2-1.png><./build/diagrams/ex2-2.png><./build/diagrams/ex2-3.
+png><./build/diagrams/ex2-4.png><./build/diagrams/ex2-5.png><./build/diagrams/ex
+2-6.png>]
+<build/diagrams/ex2-7.png, id=81, 1706.375pt x 1706.375pt>
+File: build/diagrams/ex2-7.png Graphic file (type png)
+<use build/diagrams/ex2-7.png>
+Package luatex.def Info: build/diagrams/ex2-7.png  used on input line 516.
+(luatex.def)             Requested size: 185.73865pt x 185.723pt.
+<build/diagrams/ex2-8.png, id=82, 1706.375pt x 1706.375pt>
+File: build/diagrams/ex2-8.png Graphic file (type png)
+<use build/diagrams/ex2-8.png>
+Package luatex.def Info: build/diagrams/ex2-8.png  used on input line 518.
+(luatex.def)             Requested size: 185.73865pt x 185.723pt.
+<build/diagrams/ex2-9.png, id=83, 1706.375pt x 1706.375pt>
+File: build/diagrams/ex2-9.png Graphic file (type png)
+<use build/diagrams/ex2-9.png>
+Package luatex.def Info: build/diagrams/ex2-9.png  used on input line 521.
+(luatex.def)             Requested size: 185.73865pt x 185.723pt.
+<build/diagrams/ex2-10.png, id=84, 1706.375pt x 1706.375pt>
+File: build/diagrams/ex2-10.png Graphic file (type png)
+<use build/diagrams/ex2-10.png>
+Package luatex.def Info: build/diagrams/ex2-10.png  used on input line 523.
+(luatex.def)             Requested size: 185.73865pt x 185.723pt.
+<build/diagrams/ex2-11.png, id=85, 1706.375pt x 1706.375pt>
+File: build/diagrams/ex2-11.png Graphic file (type png)
+<use build/diagrams/ex2-11.png>
+Package luatex.def Info: build/diagrams/ex2-11.png  used on input line 526.
+(luatex.def)             Requested size: 185.73865pt x 185.723pt.
+<build/diagrams/ex2-12.png, id=86, 1706.375pt x 1706.375pt>
+File: build/diagrams/ex2-12.png Graphic file (type png)
+<use build/diagrams/ex2-12.png>
+Package luatex.def Info: build/diagrams/ex2-12.png  used on input line 528.
+(luatex.def)             Requested size: 185.73865pt x 185.723pt.
+ [11
+
+<./build/diagrams/ex2-7.png><./build/diagrams/ex2-8.png><./build/diagrams/ex2-9.
+png><./build/diagrams/ex2-10.png><./build/diagrams/ex2-11.png><./build/diagrams/
+ex2-12.png>]
+<build/diagrams/lic-1.png, id=97, 1706.375pt x 1706.375pt>
+File: build/diagrams/lic-1.png Graphic file (type png)
+<use build/diagrams/lic-1.png>
+Package luatex.def Info: build/diagrams/lic-1.png  used on input line 551.
+(luatex.def)             Requested size: 185.73865pt x 185.723pt.
+<build/diagrams/lic-2.png, id=98, 1706.375pt x 1706.375pt>
+File: build/diagrams/lic-2.png Graphic file (type png)
+<use build/diagrams/lic-2.png>
+Package luatex.def Info: build/diagrams/lic-2.png  used on input line 553.
+(luatex.def)             Requested size: 185.73865pt x 185.723pt.
+<build/diagrams/lic-3.png, id=99, 1706.375pt x 1706.375pt>
+File: build/diagrams/lic-3.png Graphic file (type png)
+<use build/diagrams/lic-3.png>
+Package luatex.def Info: build/diagrams/lic-3.png  used on input line 556.
+(luatex.def)             Requested size: 185.73865pt x 185.723pt.
+<build/diagrams/lic-4.png, id=100, 1706.375pt x 1706.375pt>
+File: build/diagrams/lic-4.png Graphic file (type png)
+<use build/diagrams/lic-4.png>
+Package luatex.def Info: build/diagrams/lic-4.png  used on input line 558.
+(luatex.def)             Requested size: 185.73865pt x 185.723pt.
+<build/diagrams/lic-5.png, id=101, 1706.375pt x 1706.375pt>
+File: build/diagrams/lic-5.png Graphic file (type png)
+<use build/diagrams/lic-5.png>
+Package luatex.def Info: build/diagrams/lic-5.png  used on input line 561.
+(luatex.def)             Requested size: 185.73865pt x 185.723pt.
+<build/diagrams/lic-6.png, id=102, 1706.375pt x 1706.375pt>
+File: build/diagrams/lic-6.png Graphic file (type png)
+<use build/diagrams/lic-6.png>
+Package luatex.def Info: build/diagrams/lic-6.png  used on input line 563.
+(luatex.def)             Requested size: 185.73865pt x 185.723pt.
+<build/diagrams/lic-7.png, id=103, 1706.375pt x 1706.375pt>
+File: build/diagrams/lic-7.png Graphic file (type png)
+<use build/diagrams/lic-7.png>
+Package luatex.def Info: build/diagrams/lic-7.png  used on input line 566.
+(luatex.def)             Requested size: 185.73865pt x 185.723pt.
+<build/diagrams/lic-8.png, id=104, 1706.375pt x 1706.375pt>
+File: build/diagrams/lic-8.png Graphic file (type png)
+<use build/diagrams/lic-8.png>
+Package luatex.def Info: build/diagrams/lic-8.png  used on input line 568.
+(luatex.def)             Requested size: 185.73865pt x 185.723pt.
+<build/diagrams/lic-9.png, id=105, 1706.375pt x 1706.375pt>
+File: build/diagrams/lic-9.png Graphic file (type png)
+<use build/diagrams/lic-9.png>
+Package luatex.def Info: build/diagrams/lic-9.png  used on input line 571.
+(luatex.def)             Requested size: 185.73865pt x 185.723pt.
+<build/diagrams/lic-10.png, id=106, 1706.375pt x 1706.375pt>
+File: build/diagrams/lic-10.png Graphic file (type png)
+<use build/diagrams/lic-10.png>
+Package luatex.def Info: build/diagrams/lic-10.png  used on input line 573.
+(luatex.def)             Requested size: 185.73865pt x 185.723pt.
+<build/diagrams/lic-11.png, id=107, 1706.375pt x 1706.375pt>
+File: build/diagrams/lic-11.png Graphic file (type png)
+<use build/diagrams/lic-11.png>
+Package luatex.def Info: build/diagrams/lic-11.png  used on input line 576.
+(luatex.def)             Requested size: 185.73865pt x 185.723pt.
+<build/diagrams/lic-12.png, id=108, 1706.375pt x 1706.375pt>
+File: build/diagrams/lic-12.png Graphic file (type png)
+<use build/diagrams/lic-12.png>
+Package luatex.def Info: build/diagrams/lic-12.png  used on input line 578.
+(luatex.def)             Requested size: 185.73865pt x 185.723pt.
+<build/diagrams/lic-13.png, id=109, 1706.375pt x 1706.375pt>
+File: build/diagrams/lic-13.png Graphic file (type png)
+<use build/diagrams/lic-13.png>
+Package luatex.def Info: build/diagrams/lic-13.png  used on input line 581.
+(luatex.def)             Requested size: 185.73865pt x 185.723pt.
+<build/diagrams/lic-14.png, id=110, 1706.375pt x 1706.375pt>
+File: build/diagrams/lic-14.png Graphic file (type png)
+<use build/diagrams/lic-14.png>
+Package luatex.def Info: build/diagrams/lic-14.png  used on input line 583.
+(luatex.def)             Requested size: 185.73865pt x 185.723pt.
+<build/diagrams/lic-15.png, id=111, 1706.375pt x 1706.375pt>
+File: build/diagrams/lic-15.png Graphic file (type png)
+<use build/diagrams/lic-15.png>
+Package luatex.def Info: build/diagrams/lic-15.png  used on input line 586.
+(luatex.def)             Requested size: 185.73865pt x 185.723pt.
+<build/diagrams/lic-16.png, id=112, 1706.375pt x 1706.375pt>
+File: build/diagrams/lic-16.png Graphic file (type png)
+<use build/diagrams/lic-16.png>
+Package luatex.def Info: build/diagrams/lic-16.png  used on input line 588.
+(luatex.def)             Requested size: 185.73865pt x 185.723pt.
+<build/diagrams/lic-17.png, id=113, 1706.375pt x 1706.375pt>
+File: build/diagrams/lic-17.png Graphic file (type png)
+<use build/diagrams/lic-17.png>
+Package luatex.def Info: build/diagrams/lic-17.png  used on input line 591.
+(luatex.def)             Requested size: 185.73865pt x 185.723pt.
+<build/diagrams/lic-18.png, id=114, 1706.375pt x 1706.375pt>
+File: build/diagrams/lic-18.png Graphic file (type png)
+<use build/diagrams/lic-18.png>
+Package luatex.def Info: build/diagrams/lic-18.png  used on input line 593.
+(luatex.def)             Requested size: 185.73865pt x 185.723pt.
+<build/diagrams/lic-19.png, id=115, 1706.375pt x 1706.375pt>
+File: build/diagrams/lic-19.png Graphic file (type png)
+<use build/diagrams/lic-19.png>
+Package luatex.def Info: build/diagrams/lic-19.png  used on input line 596.
+(luatex.def)             Requested size: 185.73865pt x 185.723pt.
+<build/diagrams/lic-20.png, id=116, 1706.375pt x 1706.375pt>
+File: build/diagrams/lic-20.png Graphic file (type png)
+<use build/diagrams/lic-20.png>
+Package luatex.def Info: build/diagrams/lic-20.png  used on input line 598.
+(luatex.def)             Requested size: 185.73865pt x 185.723pt.
+<build/diagrams/lic-21.png, id=117, 1706.375pt x 1706.375pt>
+File: build/diagrams/lic-21.png Graphic file (type png)
+<use build/diagrams/lic-21.png>
+Package luatex.def Info: build/diagrams/lic-21.png  used on input line 601.
+(luatex.def)             Requested size: 185.73865pt x 185.723pt.
+<build/diagrams/lic-22.png, id=118, 1706.375pt x 1706.375pt>
+File: build/diagrams/lic-22.png Graphic file (type png)
+<use build/diagrams/lic-22.png>
+Package luatex.def Info: build/diagrams/lic-22.png  used on input line 603.
+(luatex.def)             Requested size: 185.73865pt x 185.723pt.
+<build/diagrams/lic-23.png, id=119, 1706.375pt x 1706.375pt>
+File: build/diagrams/lic-23.png Graphic file (type png)
+<use build/diagrams/lic-23.png>
+Package luatex.def Info: build/diagrams/lic-23.png  used on input line 606.
+(luatex.def)             Requested size: 185.73865pt x 185.723pt.
+<build/diagrams/lic-24.png, id=120, 1706.375pt x 1706.375pt>
+File: build/diagrams/lic-24.png Graphic file (type png)
+<use build/diagrams/lic-24.png>
+Package luatex.def Info: build/diagrams/lic-24.png  used on input line 608.
+(luatex.def)             Requested size: 185.73865pt x 185.723pt.
+ [12
+
+<./build/diagrams/lic-1.png><./build/diagrams/lic-2.png><./build/diagrams/lic-3.
+png><./build/diagrams/lic-4.png><./build/diagrams/lic-5.png><./build/diagrams/li
+c-6.png>] [13<./build/diagrams/lic-7.png><./build/diagrams/lic-8.png><./build/di
+agrams/lic-9.png><./build/diagrams/lic-10.png><./build/diagrams/lic-11.png><./bu
+ild/diagrams/lic-12.png>] [14<./build/diagrams/lic-13.png><./build/diagrams/lic-
+14.png><./build/diagrams/lic-15.png><./build/diagrams/lic-16.png><./build/diagra
+ms/lic-17.png><./build/diagrams/lic-18.png>] [15<./build/diagrams/lic-19.png><./
+build/diagrams/lic-20.png><./build/diagrams/lic-21.png><./build/diagrams/lic-22.
+png><./build/diagrams/lic-23.png><./build/diagrams/lic-24.png>] [16
+
+] [17]
+("C:/Users/prems/OneDrive/Desktop/projects/my courses/chapters/Chapter02_Mating
+_motifs_2/build/Chapter02_Mating_motifs_2.aux")
+ ***********
+LaTeX2e <2026-06-01>
+L3 programming layer <2026-07-20>
+ ***********
+)
+
+Here is how much of LuaTeX's memory you used:
+ 8367 strings out of 475695
+ 125064,794899 words of node,token memory allocated
+ 685 words of node memory still in use:
+   4 hlist, 1 vlist, 1 rule, 1 local_par, 4 glue, 4 kern, 1 penalty, 2 margin_ke
+rn, 5 glyph, 8 attribute, 86 glue_spec, 8 attribute_list, 1 write nodes
+   avail lists: 2:1108,3:344,4:94,5:290,6:123,7:4864,8:3,9:578,10:23,11:198
+ 30934 multiletter control sequences out of 65536+600000
+ 44 fonts using 3288551 bytes
+ 73i,8n,73p,1021b,327s stack positions out of 10000i,1000n,20000p,200000b,200000s
+<c:/users/prems/appdata/local/programs/miktex/fonts/opentype/public/lm/lmroman12
+-italic.otf><c:/users/prems/appdata/local/programs/miktex/fonts/opentype/public/
+lm/lmroman10-bolditalic.otf><c:/users/prems/appdata/local/programs/miktex/fonts/
+opentype/public/lm/lmroman12-regular.otf><c:/users/prems/appdata/local/programs/
+miktex/fonts/opentype/public/lm/lmroman17-regular.otf><c:/users/prems/appdata/lo
+cal/programs/miktex/fonts/opentype/public/lm/lmroman12-bold.otf><C:/Users/prems/
+AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi12.pfb><C:/User
+s/prems/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr12.pfb><
+C:/Users/prems/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy
+10.pfb><C:/Users/prems/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts
+/symbols/msam10.pfb>
+Output written on Chapter02_Mating_motifs_2.pdf (17 pages, 17560461 bytes).
+
+PDF statistics: 213 PDF objects out of 1000 (max. 8388607)
+ 0 named destinations out of 1000 (max. 1048576)
+ 1 words of extra memory for PDF output out of 10000 (max. 100000000)
+
