@@ -1,44 +1,19 @@
-\documentclass[a4paper,11pt,twoside]{article}
-\usepackage{fontspec}
+\documentclass[12pt,twoside]{article}
 \usepackage[a4paper, margin=2.0cm]{geometry}
+\usepackage{fontspec}
 \usepackage{microtype}
-\usepackage{amsmath}
-\usepackage{amssymb}
-\usepackage{graphicx}
-\usepackage{needspace}
 \usepackage{fancyhdr}
-\usepackage{enumitem}
-\usepackage{multicol}
-\usepackage{xcolor}
-\usepackage{setspace}
 \usepackage{tocloft}
+\usepackage{chess_macros}
 
 \raggedright
 \pagestyle{plain}
 \renewcommand{\headrulewidth}{0pt}
 \renewcommand{\footrulewidth}{0pt}
 
-\newcommand{\evalpm}{\(\pm\)}
-\newcommand{\evalmp}{\(\mp\)}
-\newcommand{\evalww}{\(+\mbox{--}\)}
-\newcommand{\evalbb}{\(\mbox{--}+\)}
-\newcommand{\evaleq}{\(=\)}
-
-\newcommand{\exblock}[4]{%
-  \begin{minipage}[t]{0.48\textwidth}
-  \vspace{0pt}
-  \centering
-  \begin{minipage}{{{EXERCISE_WIDTH}}}
-    \makebox[\linewidth][r]{#4}\par
-    \vspace{2pt}
-    \includegraphics[width=\linewidth]{#1}
-  \end{minipage}\\
-  \vspace{1mm}
-  \textbf{#2 (#3)}
-  \end{minipage}%
-}
-
-\raggedbottom
+% Flushbottom along with stretchable spaces in chess_macros allows
+% pages to fill naturally without huge gaps at the bottom.
+\flushbottom
 
 \begin{document}
 

@@ -1,2 +1,34 @@
+# Data & puzzle databases
 *.csv
-*.pdf
+resources/database/
+
+# LaTeX auxiliary & build files
+*.aux
+*.log
+*.toc
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# Computer vision intermediate crops, squares, and templates
+tools/squares/
+tools/boards/
+tools/crops/
+tools/piece_templates/*.png
+tools/test_*.png
+tools/sq_*.png
+test_notation.png
+yusupov_text.txt
+
+# Temporary, scratch, and test build directories
+scratch/
+test_build/
+_archive/
+sources/
+
+# Python cache & environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/

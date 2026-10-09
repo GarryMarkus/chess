@@ -1,42 +1,39 @@
-\documentclass[a4paper,11pt,twoside]{article}
-\usepackage{fontspec}
+\documentclass[12pt,twoside]{article}
 \usepackage[a4paper, margin=2.0cm]{geometry}
+\usepackage{fontspec}
 \usepackage{microtype}
-\usepackage{amsmath}
-\usepackage{amssymb}
-\usepackage{graphicx}
-\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{chess_macros}
 
 \raggedright
 \pagestyle{plain}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
 
-\newcommand{\exblock}[4]{%
-  \begin{minipage}[t]{0.48\textwidth}
-  \vspace{0pt}
-  \centering
-  \begin{minipage}{{{EXERCISE_WIDTH}}}
-    \makebox[\linewidth][r]{#4}\par
-    \vspace{2pt}
-    \includegraphics[width=\linewidth]{#1}
-  \end{minipage}\\
-  \vspace{1mm}
-  \textbf{#2 (#3)}
-  \end{minipage}%
-}
+\flushbottom
 
 \begin{document}
 
-\begin{center}
-  {\Huge \textbf{{{TOPIC}}}\par}
+\begin{titlepage}
+    \centering
+    \vspace*{8cm}
+    {\Huge \textbf{{{TOPIC}}}\par}
     \vspace{1.5cm}
     {\Large Garry Markus\par}
-  \vspace{0.5cm}
-\end{center}
+    \vfill
+\end{titlepage}
+
+\clearpage
+\pagenumbering{arabic}
+\setcounter{page}{1}
+
+\section*{Exercises}
 
 {{EXERCISES}}
 
 \clearpage
 \section*{Solutions}
+
 \begin{description}[leftmargin=1.5em, labelindent=0pt, itemindent=-1.5em]
 {{SOLUTIONS}}
 \end{description}

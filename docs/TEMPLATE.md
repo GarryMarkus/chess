@@ -1,21 +1,18 @@
-# Document Template System
+# Document Template System (v2)
 
 This folder provides a flexible, data-driven approach to constructing chess LaTeX documents.
 
 ## Document Structure
 All documents follow this base structure:
-1. **Preamble**: Uses `a4paper`, `fontspec`, and `geometry`. Strips footers using `\pagestyle{empty}`.
+1. **Preamble**: Uses `a4paper`, `12pt`, `fontspec`, and `geometry` (margin=2.0cm). Strips footers using `\pagestyle{plain}`. Includes `\usepackage{chess_macros}`.
 2. **Cover Page**: Minimalist, containing `{{TOPIC}}`.
 3. **Table of Contents**: Linked.
-4. **Content Sections (Booklet Only)**: Alternating text and `minipage` diagram blocks.
+4. **Content Sections (Booklet Only)**: Alternating text and floating diagram blocks.
 5. **Exercises Section**: Grid layout of puzzles utilizing the `\exblock` macro.
 6. **Solutions Section**: Appended SAN solutions.
 
-## Cover Page
-The cover page cleanly displays the topic title in `\Huge \textbf{}` followed directly by the author attribution (`\Large Garry Markus`), perfectly centered. It does not use a page number.
-
-## Page Numbering
-The document strictly uses `\pagestyle{plain}` globally to cleanly render Arabic page numbers at the bottom center footer of every page (excluding the cover).
+## Page Setup and Fill
+The document uses `\flushbottom` with stretchable glues (`plus` and `minus` in `\parskip` and headings) to naturally fill pages without ugly gaps. Half-empty pages are automatically avoided. `\titlespacing` is used via `titlesec` to ensure headings never sit alone at the bottom of a page.
 
 ## Coach's Notes / Educational Padding
 To solve LaTeX vertical gap pagination issues, theoretical sections are aggressively padded with rich, meticulously accurate supplementary chess explanations. These must be formatted distinctly as prominent blockquotes:
@@ -25,45 +22,30 @@ To solve LaTeX vertical gap pagination issues, theoretical sections are aggressi
 \end{quote}
 ```
 
-## Chess Board Rendering
-The 	ools/render_boards.py engine automatically handles visual packaging:
-- Adds a thick black border around the 8x8 squares.
-- Dynamically writes algebraic coordinates (-h files at top/bottom, 1-8 ranks at left/right) inside the image margins using standard TTF fonts.
-
 ## Diagram Blocks
-- **Theory Block**: 
-  ```latex
-  \begin{minipage}[t]{0.45\textwidth}
-    \vspace{0pt}
-    \centering
-    \begin{minipage}{0.88\linewidth}
-      \makebox[\linewidth][r]{{{SYMBOL}}}\par % SYMBOL must be \square or \blacksquare, not triangles
-      \vspace{2pt}
-      \includegraphics[width=\linewidth]{{{DIAGRAM_PATH}}}
-    \end{minipage}\\
-    \vspace{0.1cm}
-    \textbf{{{CAPTION}}}
-  \end{minipage}
-  ```
+The macro `\theoryblock` ensures diagrams and their accompanying text float elegantly without manual spacing overrides (`\vspace`). It uses the `figure` environment to allow LaTeX to manage page breaks.
+
+- **Theory Block (`\theoryblock`)**: 
+  Usage: `\theoryblock{image_path}{caption}{text}{symbol}{image_width}`
 - **Exercise Block (`\exblock`)**:
-  Wrapped in a `0.48\textwidth` minipage to allow two side-by-side. The image is set to `0.80\linewidth` to ensure 3 rows fit perfectly in A4 without spilling to the next page.
+  Wrapped in a `0.48\textwidth` minipage to allow two side-by-side. The layout script relies on `config.json` parameters.
 
 ## Configuration Data (`config.json`)
-Never hardcode paths. The builder script relies on `config.json` containing:
-- `board_image`: Path to the blank board.
-- `pieces_dir`: Directory of the piece PNGs.
-- `theory_width`: Tuning variable (e.g. `0.88\linewidth`).
-- `exercise_width`: Tuning variable (e.g. `0.80\linewidth`).
+Never hardcode paths or measurements in scripts. The builder script relies on `config.json` containing a `layout` section:
+- `font_size` (e.g. `12pt`)
+- `margin` (e.g. `2.0cm`)
+- `theory_width` (e.g. `0.88\linewidth`)
+- `exercise_width` (e.g. `0.80\linewidth`)
+- `exercises_per_page` (e.g. `6`)
+- `lichess_exercises_per_page` (e.g. `8`)
+- Spacing configurations for headers and paragraphs
 
 ## Folder Layout
 ```
 project/
-├── system/
-│   ├── templates/
-│   │   ├── booklet.tex        # The master template
-│   │   ├── puzzle_set.tex     # Exercises only template
-│   │   └── config.json        # Asset paths and styling
-│   └── tools/
-│       ├── render_boards.py   # Renders FENs to PNG using config
-│       └── builder.py         # Injects content JSON into LaTeX templates
+├── templates/
+│   ├── booklet.tex        # The master template
+│   ├── puzzle_set.tex     # Exercises only template
+│   ├── chess_macros.sty   # Shared macros and layout rules
+│   └── config.json        # Asset paths and styling
 ```
