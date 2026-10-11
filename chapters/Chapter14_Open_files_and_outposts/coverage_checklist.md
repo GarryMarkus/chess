@@ -1,0 +1,36 @@
+# Coverage Checklist: Chapter 14 - Open Files and Outposts
+
+- [x] Heading: CHAPTER 14 Open files and Outposts (Page 139)
+- [x] Contents list: The struggle for the open file, Doubling rooks, Outposts, Controlling the entry square on the 7th (2nd) or 8th (1st) rank, Exploiting the open file – invading the 7th (2nd) or 8th (1st) rank (Page 139)
+- [x] Concept: Why should you occupy an open file? Exploitation and invasion of 7th/8th rank, pawns susceptibility to flank attack, back rank vulnerability (Page 139)
+- [x] Theory Game 1: A. Hellinger – C. Mischke, Bad Wiessee 1999 (Pages 139–141)
+  - [x] Diagram 14-1: After 8...Bd6 (Page 139)
+  - [x] Diagram 14-2: After 16...Rfe8 (Page 139)
+  - [x] Diagram 14-3: After 22...Bc6 (Page 139)
+  - [x] Diagram 14-4: After 24...Nh7 (Page 140)
+  - [x] Diagram 14-5: After 26...Re8 (Page 140)
+  - [x] Diagram 14-6: After 28...Qd7 (Page 140)
+  - [x] Annotations and alternative branches: 9.Qh5!?, 9...f6, 11...Nc6!?, 13...Ba6!, 17...e5, 18.Bh7+, 19.Bg6, 22.f5, 23.f3!, 25.Bxh7!, 26.Re6!, 27.Qh5?!, 29.Ng6!, 30.Ke2?!, 32.Qxe8= draw.
+- [x] Theory Game 2: A. Nimzowitsch – J. Capablanca, New York 1927 (Pages 141–142)
+  - [x] Diagram 14-7: Black to move, before 23...Qa2 (Page 141)
+  - [x] Diagram 14-8: Black to move, after 26.Qa6 (4.Qa6) (Page 141)
+  - [x] Diagram 14-9: Black to move, after 30.Bg3 (8.Bg3) (Page 141)
+  - [x] Complete text & variations: 1...Qa2, 2.Ra1 Qb3, 3.Bd4 Rc2, 4.Qa6 e5!, 5.Bxe5 Rdd2, 6.Qb7 Rxf2, 7.g4 Qe6!, 8.Bg3 Rxh2!, 9.Qf3 Rhg2+, 10.Qxg2 Rxg2+, 11.Kxg2 Qxg4, 12.Rad1 h5!, 13.Rd4 Qg5, 14.Kh2 a5!?, 15.Re2 axb4, 16.axb4 Be7, 17.Re4 Bf6, 18.Rf2 Qd5, 19.Re8+ Kh7, White resigned (0-1).
+- [x] Heading: Book Exercises (Pages 143–144)
+  - [x] Ex. 14-1: M. Taimanov – Y. Averbakh, Zurich 1953 (1 star, White to move)
+  - [x] Ex. 14-2: M. Taimanov – E. Geller, Zurich 1953 (2 stars, White to move)
+  - [x] Ex. 14-3: G. Stahlberg – M. Taimanov, Zurich 1953 (2 stars, Black to move)
+  - [x] Ex. 14-4: M. Botvinnik – N. Sorokin, Moscow 1931 (2 stars, White to move)
+  - [x] Ex. 14-5: A. Karpov – S. Gligoric, San Antonio 1972 (2 stars, White to move)
+  - [x] Ex. 14-6: A. Yusupov – E. Rozentalis, Bundesliga 1995 (1 star, White to move)
+  - [x] Ex. 14-7: C. Lutz – A. Yusupov, Munich 1992 (1 star, Black to move)
+  - [x] Ex. 14-8: M. Taimanov – E. Geller, Zurich 1953 (2 stars, White to move)
+  - [x] Ex. 14-9: A. Karpov – W. Unzicker, Nice Olympiad 1974 (3 stars, White to move)
+  - [x] Ex. 14-10: E. Geller – V. Simagin, Moscow 1951 (2 stars, White to move)
+  - [x] Ex. 14-11: Variation from E. Geller – V. Simagin, Moscow 1951 (1 star, White to move)
+  - [x] Ex. 14-12: T. Petrosian – H. Pilnik, Amsterdam 1956 (1 star, White to move)
+- [x] Supplementary Lichess Exercises: Ex. L-1 to Ex. L-24 (24 open-file, rook infiltration & endgame tactical puzzles across 4 rating bands, sorted by rating)
+- [x] Heading: Solutions (Pages 145–148)
+  - [x] Solutions Ex. 14-1 to Ex. 14-12 with point allocations & commentary
+  - [x] Scoring Table (Maximum 20 points: 17+ Excellent, 14+ Good, 10+ Pass mark)
+  - [x] Solutions Ex. L-1 to Ex. L-24 in SAN notation with theme labels and ratings
