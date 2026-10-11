@@ -1,0 +1,1298 @@
+[Event "Chapter 14: Open Files and Outposts - The Struggle for the File"]
+[Site "Bad Wiessee"]
+[Date "1999.??.??"]
+[Round "14.01"]
+[White "A. Hellinger"]
+[Black "C. Mischke"]
+[Result "1/2-1/2"]
+[FEN "rn1qk2r/pbpn1ppp/1p1bp3/3pN3/3P1B2/3BP3/PPPN1PPP/R2QK2R w KQkq - 8 9"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "14"]
+[Section "Theory"]
+[Topic "The struggle for the open file"]
+
+{ CHAPTER 14: OPEN FILES AND OUTPOSTS
+
+THEORY CONCEPT: THE OPEN FILE
+
+The open file is an important strategic element. Major pieces need an open file to enter the game.
+Why occupy an open file? IN ORDER TO INVADE THE 7TH (2ND) OR 8TH (1ST) RANK!
+From there, rooks attack unprotected enemy pawns from the side and create deadly mating threats.
+
+In the struggle for an open file, three elements are essential:
+1. Doubling rooks
+2. Outposts
+3. Controlling the entry square on the 7th or 8th rank. [%csl Ge5,Gh5][%cal d1h5,d2f3] }
+9. Qh5 $14
+{ 9.Qh5!? g6 10.Qh6 or 9.Qg4 brings the strongest piece into the attack (+-). [%cal d1h5] }
+( 9. Ndf3 $6 { A modest move that slows White's initiative. [%cal d2f3] } 9...
+f6 10. Nxd7 Qxd7 11. O-O Bxf4 12. exf4 O-O 13. c3 Qd6 14. g3 Nd7 15. Qc2 h6
+{ Weakening the dark squares near the king. } 16. Rfe1 Rfe8
+{ Leads to Diagram 14-2. } ) 1/2-1/2
+
+
+
+[Event "Chapter 14: Open Files and Outposts - Doubling Rooks"]
+[Site "Bad Wiessee"]
+[Date "1999.??.??"]
+[Round "14.02"]
+[White "A. Hellinger"]
+[Black "C. Mischke"]
+[Result "1/2-1/2"]
+[FEN "r3r1k1/pbpn2p1/1p1qpp1p/3p4/3P1P2/2PB1NP1/PPQ2P1P/R3R1K1 w - - 2 17"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "14"]
+[Section "Theory"]
+[Topic "Doubling rooks on the semi-open file"]
+
+{ DOUBLING ROOKS ON THE SEMI-OPEN FILE
+
+White prepares to double rooks on the e-file to pressurize e6. [%csl Ge3,Ge1,Ge6][%cal e1e3,a1e1] }
+17. Re3 { White prepares to double on the e-file. [%cal e1e3] } 17... e5
+{ Black seeks central counterplay, but exposes king weaknesses. } 18. Bh7+
+{ [%cal d3h7] } 18... Kh8 19. Rae1
+{ 19.Bg6! Re7 20.Nh4 was more precise. [%cal a1e1] } 19... e4 20. Bg6
+{ [%cal h7g6] } 20... Red8 21. Nh4 { [%cal f3h4] } 21... Nf8 22. f5
+{ [%cal f4f5] } 22... Bc6
+{ Black prepares ...Be8, underestimating White's coming central break. }
+1/2-1/2
+
+
+
+[Event "Chapter 14: Open Files and Outposts - Ripping Open the File"]
+[Site "Bad Wiessee"]
+[Date "1999.??.??"]
+[Round "14.03"]
+[White "A. Hellinger"]
+[Black "C. Mischke"]
+[Result "1/2-1/2"]
+[FEN "r2r1n1k/p1p3p1/1pbq1pBp/3p1P2/3Pp2N/2P1R1P1/PPQ2P1P/4R1K1 w - - 1 23"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "14"]
+[Section "Theory"]
+[Topic "Opening the file with a pawn break"]
+
+{ RIPPING OPEN THE FILE
+
+White plays 23.f3! to blast open the e-file while his rooks are doubled. [%csl Gf3,Ge1,Ge3][%cal f2f3,e3e8] }
+23. f3 $1
+{ White cracks open the e-file! White's major pieces are ready to invade. [%cal f2f3] }
+23... exf3 24. Qf2 $1 { Preparing to recapture and invade. [%cal c2f2] } 24...
+Nh7 { Leads to Diagram 14-4. } 1/2-1/2
+
+
+
+[Event "Chapter 14: Open Files and Outposts - Entry Squares"]
+[Site "Bad Wiessee"]
+[Date "1999.??.??"]
+[Round "14.04"]
+[White "A. Hellinger"]
+[Black "C. Mischke"]
+[Result "1/2-1/2"]
+[FEN "r2r3k/p1p3pn/1pbq1pBp/3p1P2/3P3N/2P1RpP1/PP3Q1P/4R1K1 w - - 2 25"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "14"]
+[Section "Theory"]
+[Topic "Controlling the entry square"]
+
+{ CONTROLLING THE ENTRY SQUARE
+
+White trades bishops to conquer key outpost and invasion squares on e6/e7. [%csl Gh7,Ge6][%cal g6h7,e3e6] }
+25. Bxh7 $1 { Removing the knight before it can jump to g5! [%cal g6h7] } 25...
+Kxh7 26. Qxf3 $6 { 26.Re6! Qd7 27.Re7 Qc8 28.Qxf3 was much stronger (+-). }
+26... Re8 { Black attempts to neutralize the file by challenging rooks. } 27.
+Qh5 $6 { 27.Re6! was still best. } 27... Rxe3 $2
+{ Black also misses the outpost with 27...Re4!. } 28. Rxe3 { [%cal e1e3] }
+28... Qd7 { Leads to Diagram 14-5 / 14-6. } 1/2-1/2
+
+
+
+[Event "Chapter 14: Open Files and Outposts - Challenging the Open File"]
+[Site "Bad Wiessee"]
+[Date "1999.??.??"]
+[Round "14.05"]
+[White "A. Hellinger"]
+[Black "C. Mischke"]
+[Result "1/2-1/2"]
+[FEN "r3r3/p1p3pk/1pbq1p1p/3p1P2/3P3N/2P1RQP1/PP5P/4R1K1 w - - 1 27"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "14"]
+[Section "Theory"]
+[Topic "Challenging rooks on the open file"]
+
+{ CHALLENGING THE OPEN FILE
+
+Black challenges White's doubled rooks with 26...Re8.
+White must choose whether to maintain the outpost or trade rooks. [%csl Ge6,Ge4][%cal e3e6,e8e4] }
+27. Qh5
+{ White attacks, but overlooks the strategic power of 27.Re6!. [%cal f3h5] }
+27... Rxe3 28. Rxe3 { [%cal e1e3] } 28... Qd7 1/2-1/2
+
+
+
+[Event "Chapter 14: Open Files and Outposts - Missed 7th-Rank Infiltration"]
+[Site "Bad Wiessee"]
+[Date "1999.??.??"]
+[Round "14.06"]
+[White "A. Hellinger"]
+[Black "C. Mischke"]
+[Result "1/2-1/2"]
+[FEN "r7/p1pq2pk/1pb2p1p/3p1P1Q/3P3N/2P1R1P1/PP5P/6K1 w - - 1 29"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "14"]
+[Section "Theory"]
+[Topic "Tactical breakthrough to the 7th rank"]
+
+{ CRITICAL TURNING POINT: INVASION OF THE 7TH RANK
+
+White has the chance to decide the game immediately with tactical invasion:
+29.Ng6! Re8 30.Re7! Qd8 (30...Rxe7 31.Nf8+ winning the queen) 31.Nf8+! Rxf8 32.Qg6+ Kh8 33.Qxg7#.
+
+Instead, White played 29.Qe2?, allowing Black to trade off the remaining rooks and draw. [%csl Gg6,Ge7,Gf8][%cal h4g6,e3e7,g6f8] }
+29. Ng6 $1 { The decisive tactical infiltration! [%cal h4g6] } ( 29. Qe2 $2
+{ Missing the tactical win. Merely doubling achieves nothing. [%cal h5e2] }
+29... Re8 30. Kf2 Rxe3 31. Qxe3 Qe8 32. Qxe8
+{ All pieces traded. Draw agreed (1/2-1/2). } ) 29... Re8 30. Re7 $1
+{ Invading the 7th rank! [%cal e3e7] } 30... Qd8 31. Nf8+ $3
+{ Deflection knight sacrifice! [%cal g6f8] } 31... Rxf8 32. Qg6+
+{ [%cal h5g6] } 32... Kh8 33. Qxg7# { Checkmate! [%csl Rg7] } 1/2-1/2
+
+
+
+[Event "Chapter 14: Open Files and Outposts - Capablanca's Masterpiece"]
+[Site "New York"]
+[Date "1927.??.??"]
+[Round "14.07"]
+[White "Aron Nimzowitsch"]
+[Black "Jose Raul Capablanca"]
+[Result "0-1"]
+[FEN "2rr1bk1/p4ppp/1p2p3/3q4/1P6/P3P1P1/1B2QP1P/1R2R1K1 b - - 2 23"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "14"]
+[Section "Theory"]
+[Topic "Invasion of the 2nd rank"]
+
+{ INVASION OF THE 2ND RANK: CAPABLANCA'S MASTERPIECE
+
+Black controls both open files and systematically prepares the invasion of the 2nd rank. [%csl Ga2,Gc2][%cal d5a2,c8c2] }
+23... Qa2 $1
+{ Clever infiltration targeting the a3-pawn and c2-square. [%cal d5a2] } 24.
+Ra1 Qb3 { [%cal a2b3] } 25. Bd4 Rc2 $1
+{ First rook invades the 2nd rank! [%cal c8c2] } 26. Qa6
+{ White tries to counterattack on the queenside, leading to Diagram 14-8. } 0-1
+
+
+
+[Event "Chapter 14: Open Files and Outposts - Clearing the 2nd Rank"]
+[Site "New York"]
+[Date "1927.??.??"]
+[Round "14.08"]
+[White "Aron Nimzowitsch"]
+[Black "Jose Raul Capablanca"]
+[Result "0-1"]
+[FEN "3r1bk1/p4ppp/Qp2p3/8/1P1B4/Pq2P1P1/2r2P1P/R3R1K1 b - - 8 26"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "14"]
+[Section "Theory"]
+[Topic "Clearing lines for doubled rooks on the 2nd rank"]
+
+{ CLEARING THE PATH FOR THE SECOND ROOK
+
+Capablanca unleashes 4...e5!, deflecting the d4-bishop and opening the d-file for the second rook to invade d2! [%csl Ge5,Gd2][%cal e6e5,d8d2] }
+26... e5 $1 { Powerful clearance sacrifice! [%cal e6e5] } 27. Bxe5 Rdd2 $1
+{ Both rooks arrive on the 2nd rank ('pigs on the seventh')! [%cal d8d2] } 28.
+Qb7 Rxf2 { [%cal d2f2] } 29. g4 Qe6 $1
+{ Bringing the queen into the mating net! [%cal b3e6] } 30. Bg3
+{ Leading to Diagram 14-9. } 0-1
+
+
+
+[Event "Chapter 14: Open Files and Outposts - The Final Demolition"]
+[Site "New York"]
+[Date "1927.??.??"]
+[Round "14.09"]
+[White "Aron Nimzowitsch"]
+[Black "Jose Raul Capablanca"]
+[Result "0-1"]
+[FEN "5bk1/pQ3ppp/1p2q3/8/1P4P1/P3P1B1/2r2r1P/R3R1K1 b - - 2 30"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "14"]
+[Section "Theory"]
+[Topic "Demolishing the enemy camp with doubled rooks"]
+
+{ THE FINAL DEMOLITION
+
+White hoped for 8...Qxg4 9.Rf1, but Capablanca strikes with 8...Rxh2!. [%csl Gh2,Gg2][%cal f2h2,c2g2] }
+30... Rxh2 $1
+{ Decisive rook sacrifice shattering White's defense! [%cal f2h2] } 31. Qf3
+Rhg2+ { [%cal h2g2] } 32. Qxg2 Rxg2+ 33. Kxg2 Qxg4 { [%cal e6g4] } 34. Rad1 h5
+$1 { Black's king-side pawns join the attack. [%cal h7h5] } 35. Rd4 Qg5
+{ [%cal g4g5] } 36. Kh2 a5 { [%cal a7a5] } 37. Re2 axb4 38. axb4 Be7
+{ [%cal f8e7] } 39. Re4 Bf6 { [%cal e7f6] } 40. Rf2 Qd5 { [%cal g5d5] } 41.
+Re8+ Kh7 { White resigned (0-1). Complete triumph of 2nd rank invasion. } 0-1
+
+
+
+[Event "Chapter 14: Open Files and Outposts - Book Exercise 14-1"]
+[Site "Zurich Candidates"]
+[Date "1953.??.??"]
+[Round "14.10"]
+[White "Mark Taimanov"]
+[Black "Yuri Averbakh"]
+[Result "1-0"]
+[FEN "3q1rk1/3r1p1p/1p2p1pQ/2p1P3/2P1b3/4P3/1B3PPP/R2R2K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "14"]
+[Section "Book Exercises"]
+[Topic "Occupying the outpost"]
+
+{ EXERCISE 14-1 (1 Star / 1 Point)
+
+Find the best outpost move on the open d-file! [%csl Gd6,Gd1][%cal d1d6,a1d1] }
+1. Rd6 $1 { 1 point! Seizing the outpost on d6. [%cal d1d6] } 1... Bb7 2. Rad1
+$1 { Doubling rooks on the d-file! [%cal a1d1] } 2... Rxd6 3. exd6
+{ Creating a lethal passed pawn on d6 (+-). [%cal e5d6] } 1-0
+
+
+
+[Event "Chapter 14: Open Files and Outposts - Book Exercise 14-2"]
+[Site "Zurich Candidates"]
+[Date "1953.??.??"]
+[Round "14.11"]
+[White "Mark Taimanov"]
+[Black "Efim Geller"]
+[Result "1-0"]
+[FEN "rnbqrnk1/5p2/p2p1bp1/2pPp3/Q1P1P3/P4NPP/3B4/1R1NRBK1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "14"]
+[Section "Book Exercises"]
+[Topic "Doubling on the b-file"]
+
+{ EXERCISE 14-2 (2 Stars / 2 Points)
+
+How does White prepare to double on the open b-file? [%csl Ge3,Gb3][%cal e1e3,e3b3] }
+1. Re3 $14 { 2 points! Thematic rook lift to double on b3. [%cal e1e3] } 1...
+Nh7 2. Reb3 { [%cal e3b3] } 2... Bd7 3. Qa5 { [%cal a4a5] } 3... Qc8 4. Nf2 Bd8
+5. Qc3 { [%cal a5c3] } 5... Ba4 6. R3b2 { [%cal b3b2] } 6... Nd7 7. h4 Ra7 8.
+Bh3 Qc7 9. Ng5 Nxg5 10. Bxg5 Bxg5 11. hxg5 Kg7 12. Qf3 $1
+{ White dominates the kingside (+-). [%cal c3f3] } 12... Qd8
+{ Continued in Exercise 14-8. } 1-0
+
+
+
+[Event "Chapter 14: Open Files and Outposts - Book Exercise 14-3"]
+[Site "Zurich Candidates"]
+[Date "1953.??.??"]
+[Round "14.12"]
+[White "Gideon Stahlberg"]
+[Black "Mark Taimanov"]
+[Result "0-1"]
+[FEN "2r2rk1/p3bppp/bq2pn2/3p4/1p1P4/4P1P1/PP1N1P1P/R1BQRBK1 b - - 2 17"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "14"]
+[Section "Book Exercises"]
+[Topic "Doubling on the c-file"]
+
+{ EXERCISE 14-3 (2 Stars / 2 Points)
+
+Find the move that prepares to double on the open c-file! [%csl Gc6,Gc8,Gc2][%cal c8c6,f8c8] }
+17... Rc6 $1
+{ 2 points! (1...Rc7! also earns 2 points). Preparing ...Rfc8. [%cal c8c6] }
+18. Bxa6 Qxa6 19. Nf3 Rfc8 { Doubled rooks command the c-file! [%cal f8c8] }
+20. Qb3 Ne4 21. Nd2 Rc2 $1 { Invasion of the 2nd rank (-/+). [%cal c6c2] } 0-1
+
+
+
+[Event "Chapter 14: Open Files and Outposts - Book Exercise 14-4"]
+[Site "USSR Ch, Moscow"]
+[Date "1931.??.??"]
+[Round "14.13"]
+[White "Mikhail Botvinnik"]
+[Black "Nikolay Sorokin"]
+[Result "1-0"]
+[FEN "r1b2rk1/1p1nqpp1/p3p2p/7n/P1B5/2N1PN2/1P2QPPP/R2R2K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "14"]
+[Section "Book Exercises"]
+[Topic "Doubling rooks on the d-file"]
+
+{ EXERCISE 14-4 (2 Stars / 2 Points)
+
+How does Botvinnik prepare to double on the d-file?
+1.Rd4 is imprecise (1 point). Find the most accurate move! [%csl Gd2,Gd1][%cal d1d2,a1d1] }
+1. Rd2 $1
+{ 2 points! Safe square to double without being attacked by enemy minors. [%cal d1d2] }
+1... Nb6 2. Rad1 { Doubling on the open d-file! [%cal a1d1] } 2... Qc5 3. Ba2
+{ White controls the board (+-). [%cal c4a2] } 1-0
+
+
+
+[Event "Chapter 14: Open Files and Outposts - Book Exercise 14-5"]
+[Site "San Antonio"]
+[Date "1972.??.??"]
+[Round "14.14"]
+[White "Anatoly Karpov"]
+[Black "Svetozar Gligoric"]
+[Result "1-0"]
+[FEN "3k2rr/1bq2pp1/pn1b4/2pPpPP1/1pP1P1B1/4B3/P2N1K2/2R3QR w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "14"]
+[Section "Book Exercises"]
+[Topic "Profound rook maneuver"]
+
+{ EXERCISE 14-5 (2 Stars / 2 Points)
+
+Find Karpov's deep preparation to dominate files on both wings! [%csl Gh2,Ga2][%cal h1h2,c1a1] }
+1. Rh2 $1 { 2 points! Deep rook lift preparing to swing across. [%cal h1h2] }
+1... Qe7 2. Nb3 { [%cal d2b3] } 2... Bc7 3. Kf3 { [%cal f2f3] } 3... Nd7 4. a3
+$1 { Opening the queenside file! [%cal a2a3] } 4... bxa3 5. Ra2 $1
+{ Rook swings to the second rank on the a-file! [%cal c1a2] } 5... Rh4 6. Rxa3
+{ [%cal a2a3] } 6... Rgh8 { Black doubles on the h-file. } 7. Rb1
+{ White's c1-rook swings to the b-file! [%cal c1b1] } 7... Bb8 8. Qe1
+{ [%cal g1e1] } 8... Rxg4 9. Kxg4 Bc8 10. Qa5+
+{ Black resigned (1-0). [%cal e1a5] } 1-0
+
+
+
+[Event "Chapter 14: Open Files and Outposts - Book Exercise 14-6"]
+[Site "Bundesliga"]
+[Date "1995.??.??"]
+[Round "14.15"]
+[White "Artur Yusupov"]
+[Black "Eduardas Rozentalis"]
+[Result "1-0"]
+[FEN "r3n1k1/5ppp/1p2p3/p7/1Pr1P3/2P2P2/1B4PP/R2R2K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "14"]
+[Section "Book Exercises"]
+[Topic "Invasion of the 7th rank"]
+
+{ EXERCISE 14-6 (1 Star / 1 Point)
+
+How does White immediately invade the 7th rank? [%csl Gd7,Ge8][%cal d1d7] }
+1. Rd7 $1
+{ 1 point! Invading the 7th rank and paralyzing Black's knight. [%cal d1d7] }
+1... Rc7 2. Rad1 $1 { Doubling to maintain the invasion (+-). [%cal a1d1] } 1-0
+
+
+
+[Event "Chapter 14: Open Files and Outposts - Book Exercise 14-7"]
+[Site "Munich"]
+[Date "1992.??.??"]
+[Round "14.16"]
+[White "Christopher Lutz"]
+[Black "Artur Yusupov"]
+[Result "0-1"]
+[FEN "2r3k1/p4pp1/3q1n1p/2pp1B2/8/1P4P1/P1P2PP1/1R2Q1K1 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "14"]
+[Section "Book Exercises"]
+[Topic "Seizing the open file"]
+
+{ EXERCISE 14-7 (1 Star / 1 Point)
+
+Occupying the open e-file with tempo. [%csl Ge8,Ge5][%cal c8e8,d6e5] }
+1... Re8 $1 { 1 point! Seizing the open e-file. [%cal c8e8] } 2. Qd2 Qe5
+{ Doubling on the open file! [%cal d6e5] } 3. Qf4 Qc3
+{ Black holds the initiative (-/+). [%cal e5c3] } 0-1
+
+
+
+[Event "Chapter 14: Open Files and Outposts - Book Exercise 14-8"]
+[Site "Zurich Candidates"]
+[Date "1953.??.??"]
+[Round "14.17"]
+[White "Mark Taimanov"]
+[Black "Efim Geller"]
+[Result "1-0"]
+[FEN "3qr3/r2n1pk1/p2p2p1/2pPp1P1/b1P1P3/P4QPB/1R3N2/1R4K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "14"]
+[Section "Book Exercises"]
+[Topic "Invasion of the 7th rank"]
+
+{ EXERCISE 14-8 (2 Stars / 2 Points)
+
+Continuation of Exercise 14-2. How does White crash through onto the 7th rank? [%csl Gb7,Gg4][%cal b2b7,f2g4] }
+1. Rb7 $1 { 2 points! Powerful invasion of the 7th rank. [%cal b2b7] } 1...
+Rxb7 2. Rxb7 { [%cal b1b7] } 2... Kg8 3. Bxd7 { [%cal h3d7] } 3... Bxd7 4. Ng4
+$1 { Threatening Nf6+ and crushing Black (+-). [%cal f2g4] } 4... Qxg5 5. Rxd7
+f5 6. exf5 Rb8 1-0
+
+
+
+[Event "Chapter 14: Open Files and Outposts - Book Exercise 14-9"]
+[Site "Nice Olympiad"]
+[Date "1974.??.??"]
+[Round "14.18"]
+[White "Anatoly Karpov"]
+[Black "Wolfgang Unzicker"]
+[Result "1-0"]
+[FEN "r1rq1bk1/1n1b1p1p/3p1np1/1p1Pp3/1Pp1P3/2P1BNNP/R2Q1PP1/1B2R1K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "14"]
+[Section "Book Exercises"]
+[Topic "Karpov's immortal outpost maneuver"]
+
+{ EXERCISE 14-9 (3 Stars / 3 Points)
+
+Karpov's famous procedure: doubling rooks behind a piece placed in front of them!
+Find the legendary move! [%csl Ga7,Ga1][%cal b1a7,e1a1] }
+1. Ba7 $1
+{ 3 points! Karpov's immortal wedge sealing the a-file for White's rooks! [%cal b1a7] }
+1... Ne8 2. Bc2 { [%cal a7c2] } 2... Nc7 3. Rea1
+{ Tripling on the open a-file behind the bishop (+-). [%cal e1a1] } 1-0
+
+
+
+[Event "Chapter 14: Open Files and Outposts - Book Exercise 14-10"]
+[Site "USSR Ch, Moscow"]
+[Date "1951.??.??"]
+[Round "14.19"]
+[White "Efim Geller"]
+[Black "Vladimir Simagin"]
+[Result "1-0"]
+[FEN "2rq1rk1/pb1n1p1p/1p2pbp1/8/3PPB2/3B1N2/P3QPPP/2RR2K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "14"]
+[Section "Book Exercises"]
+[Topic "Controlling the entry square"]
+
+{ EXERCISE 14-10 (2 Stars / 2 Points)
+
+White must control the entry square c8 to dominate the open c-file! [%csl Ga6,Gc8,Gc7][%cal d3a6,c1c7] }
+1. Ba6 $1 { 2 points! Controlling c8 and invading. [%cal d3a6] } 1... Bxa6 2.
+Qxa6 { [%cal e2a6] } 2... Rxc1 3. Rxc1 { [%cal d1c1] } 3... Qa8 4. Bd6
+{ [%cal f4d6] } 4... Rd8 5. e5 { [%cal e4e5] } 5... Bg7 6. Rc7 $1
+{ Invading the 7th rank (+-)! [%cal c1c7] } 6... Qe4 7. Nd2 { [%cal f3d2] }
+7... Qe1+ 8. Nf1 { [%cal d2f1] } 8... Nf8 9. Qxa7 { [%cal a6a7] } 9... Bh6 10.
+Rxf7 { [%cal c7f7] } 10... Qb1 11. Qe7 { [%cal a7e7] } 11... Rc8 12. Rxh7
+{ [%cal f7h7] } 12... Nxh7 13. Qxe6+ { [%cal e7e6] } 13... Kg7 14. Qd7+
+{ [%cal e6d7] } 14... Kg8 15. Qxc8+ { [%cal d7c8] } 15... Kg7 16. Qc7+
+{ [%cal c8c7] } 16... Kg8 17. e6 { White wins (1-0). } 1-0
+
+
+
+[Event "Chapter 14: Open Files and Outposts - Book Exercise 14-11"]
+[Site "USSR Ch, Moscow"]
+[Date "1951.??.??"]
+[Round "14.20"]
+[White "Efim Geller"]
+[Black "Vladimir Simagin"]
+[Result "1-0"]
+[FEN "3r2k1/p1Rn1pbp/Qp1Bp1p1/4P3/3q4/8/P2N1PPP/6K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "14"]
+[Section "Book Exercises"]
+[Topic "Tactical deflection on the 7th rank"]
+
+{ EXERCISE 14-11 (1 Star / 1 Point)
+
+White's rook on c7 and bishop on d6 combine decisively.
+Find the winning combination! [%csl Gd7,Gc8,Gf8][%cal c7d7,a6c8] }
+1. Rxd7 $1 { 1 point! Removing the d7 defender. [%cal c7d7] } 1... Rxd7 2. Qc8+
+$1 { Deflecting Black's defense! [%cal a6c8] } 2... Bf8 3. Qxf8#
+{ Checkmate! (1-0). [%csl Rf8] } 1-0
+
+
+
+[Event "Chapter 14: Open Files and Outposts - Book Exercise 14-12"]
+[Site "Amsterdam Candidates"]
+[Date "1956.??.??"]
+[Round "14.21"]
+[White "Tigran Petrosian"]
+[Black "Herman Pilnik"]
+[Result "1-0"]
+[FEN "r1r1nb2/p4pk1/1p1p1qp1/1P1Pp2p/PQ2P3/4N1P1/4BP1P/R1R3K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "14"]
+[Section "Book Exercises"]
+[Topic "Petrosian's iron grip on the outpost"]
+
+{ EXERCISE 14-12 (1 Star / 1 Point)
+
+How does Tigran Petrosian plant an iron outpost on the c-file? [%csl Gc6,Gc1][%cal c1c6,a1c1] }
+1. Rc6 $1 { 1 point! Clamping down on the outpost. [%cal c1c6] } 1... Qd8 2.
+Rac1 { Doubling behind the outpost! [%cal a1c1] } 2... Nf6 3. Bf1
+{ [%cal e2f1] } 3... Rcb8 4. Bh3 { [%cal f1h3] } 4... a6 5. Re1 { [%cal c1e1] }
+5... axb5 6. axb5 { [%cal a4b5] } 6... Nh7 7. Nc4
+{ Total positional domination (+-) (1-0). [%cal e3c4] } 1-0
+
+
+
+[Event "Chapter 14: Open Files and Outposts - Lichess Exercise 01"]
+[Site "https://lichess.org/training/03gtp"]
+[Date "2026.10.11"]
+[Round "14.51"]
+[White "Black to move"]
+[Black "Puzzle #03gtp"]
+[Result "*"]
+[FEN "5rk1/R2P2p1/1p5p/8/3R4/8/PPr3PP/6K1 b - - 0 25"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "14"]
+[Section "Lichess Exercises"]
+[PuzzleId "03gtp"]
+[PuzzleRating "665"]
+[Difficulty "★"]
+[Themes "endgame mate mateIn2 rookEndgame short"]
+
+{ Lichess Tactical Exercise #1
+
+Puzzle ID: 03gtp
+Difficulty Rating: 665 (★)
+Themes: endgame mate mateIn2 rookEndgame short
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gc2,Gc1,Rg1][%cal Gc2c1] }
+25... Rc1+ { Forcing check! [%csl Gc1][%cal Gc2c1] } 26. Rd1
+{ [%csl Gd1][%cal Gd4d1] } 26... Rxd1#
+{ Checkmate! The king has no escape. [%csl Gd1,Rd1][%cal Gc1d1] } *
+
+
+
+[Event "Chapter 14: Open Files and Outposts - Lichess Exercise 02"]
+[Site "https://lichess.org/training/04Ljg"]
+[Date "2026.10.11"]
+[Round "14.52"]
+[White "Black to move"]
+[Black "Puzzle #04Ljg"]
+[Result "*"]
+[FEN "3r4/pp3Rpk/7p/8/3b4/1B6/PPP3PP/2K5 b - - 0 23"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "14"]
+[Section "Lichess Exercises"]
+[PuzzleId "04Ljg"]
+[PuzzleRating "765"]
+[Difficulty "★"]
+[Themes "backRankMate endgame mate mateIn2 short"]
+
+{ Lichess Tactical Exercise #2
+
+Puzzle ID: 04Ljg
+Difficulty Rating: 765 (★)
+Themes: backRankMate endgame mate mateIn2 short
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gd4,Ge3,Rc1,Re1,Rf1,Rg1,Rh1][%cal Gd4e3] }
+23... Be3+ { Forcing check! [%csl Ge3][%cal Gd4e3] } 24. Kb1
+{ [%csl Gb1][%cal Gc1b1] } 24... Rd1#
+{ Checkmate! The king has no escape. [%csl Gd1,Rd1][%cal Gd8d1] } *
+
+
+
+[Event "Chapter 14: Open Files and Outposts - Lichess Exercise 03"]
+[Site "https://lichess.org/training/04tSk"]
+[Date "2026.10.11"]
+[Round "14.53"]
+[White "Black to move"]
+[Black "Puzzle #04tSk"]
+[Result "*"]
+[FEN "r7/6PR/7K/5k1P/8/8/8/8 b - - 0 85"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "14"]
+[Section "Lichess Exercises"]
+[PuzzleId "04tSk"]
+[PuzzleRating "765"]
+[Difficulty "★"]
+[Themes "endgame epauletteMate master mate mateIn1 oneMove rookEndgame"]
+
+{ Lichess Tactical Exercise #3
+
+Puzzle ID: 04tSk
+Difficulty Rating: 765 (★)
+Themes: endgame epauletteMate master mate mateIn1 oneMove rookEndgame
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Ga8,Ga6,Rh6][%cal Ga8a6] }
+85... Ra6# { Checkmate! The king has no escape. [%csl Ga6,Ra6][%cal Ga8a6] } *
+
+
+
+[Event "Chapter 14: Open Files and Outposts - Lichess Exercise 04"]
+[Site "https://lichess.org/training/0579P"]
+[Date "2026.10.11"]
+[Round "14.54"]
+[White "Black to move"]
+[Black "Puzzle #0579P"]
+[Result "*"]
+[FEN "5r2/2p1b1kp/1qPpQ1p1/4p3/1p2R3/1P6/P4PPP/R5K1 b - - 3 29"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "14"]
+[Section "Lichess Exercises"]
+[PuzzleId "0579P"]
+[PuzzleRating "828"]
+[Difficulty "★"]
+[Themes "backRankMate endgame long mate mateIn3 sacrifice"]
+
+{ Lichess Tactical Exercise #4
+
+Puzzle ID: 0579P
+Difficulty Rating: 828 (★)
+Themes: backRankMate endgame long mate mateIn3 sacrifice
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gb6,Gf2,Rg1,Re1,Rf1,Rh1][%cal Gb6f2] }
+29... Qxf2+ { Forcing check! [%csl Gf2][%cal Gb6f2] } 30. Kh1
+{ [%csl Gh1][%cal Gg1h1] } 30... Qf1+ { Forcing check! [%csl Gf1][%cal Gf2f1] }
+31. Rxf1 { [%csl Gf1][%cal Ga1f1] } 31... Rxf1#
+{ Checkmate! The king has no escape. [%csl Gf1,Rf1][%cal Gf8f1] } *
+
+
+
+[Event "Chapter 14: Open Files and Outposts - Lichess Exercise 05"]
+[Site "https://lichess.org/training/04aHd"]
+[Date "2026.10.11"]
+[Round "14.55"]
+[White "White to move"]
+[Black "Puzzle #04aHd"]
+[Result "*"]
+[FEN "7k/6pp/5p2/3p1Q1P/4r3/8/1p1q4/1R5K w - - 0 46"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "14"]
+[Section "Lichess Exercises"]
+[PuzzleId "04aHd"]
+[PuzzleRating "988"]
+[Difficulty "★"]
+[Themes "backRankMate endgame mate mateIn2 short"]
+
+{ Lichess Tactical Exercise #5
+
+Puzzle ID: 04aHd
+Difficulty Rating: 988 (★)
+Themes: backRankMate endgame mate mateIn2 short
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gf5,Gc8,Rh8,Re8,Rf8,Rg8][%cal Gf5c8] }
+46. Qc8+ { Forcing check! [%csl Gc8][%cal Gf5c8] } 46... Re8
+{ [%csl Ge8][%cal Ge4e8] } 47. Qxe8#
+{ Checkmate! The king has no escape. [%csl Ge8,Re8][%cal Gc8e8] } *
+
+
+
+[Event "Chapter 14: Open Files and Outposts - Lichess Exercise 06"]
+[Site "https://lichess.org/training/00oYS"]
+[Date "2026.10.11"]
+[Round "14.56"]
+[White "Black to move"]
+[Black "Puzzle #00oYS"]
+[Result "*"]
+[FEN "8/3KP1k1/8/8/8/8/2p1R3/2r5 b - - 11 59"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "14"]
+[Section "Lichess Exercises"]
+[PuzzleId "00oYS"]
+[PuzzleRating "1010"]
+[Difficulty "★"]
+[Themes "advancedPawn clearance crushing endgame master promotion rookEndgame short"]
+
+{ Lichess Tactical Exercise #6
+
+Puzzle ID: 00oYS
+Difficulty Rating: 1010 (★)
+Themes: advancedPawn clearance crushing endgame master promotion rookEndgame short
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gc1,Gd1][%cal Gc1d1] }
+59... Rd1+ { Forcing check! [%csl Gd1][%cal Gc1d1] } 60. Ke6
+{ [%csl Ge6][%cal Gd7e6] } 60... c1=Q
+{ Winning material and securing a winning position. [%csl Gc1][%cal Gc2c1] } *
+
+
+
+[Event "Chapter 14: Open Files and Outposts - Lichess Exercise 07"]
+[Site "https://lichess.org/training/02FvD"]
+[Date "2026.10.11"]
+[Round "14.57"]
+[White "White to move"]
+[Black "Puzzle #02FvD"]
+[Result "*"]
+[FEN "3R4/5k1p/4p1p1/4q3/pr4PP/2P5/5P2/K2R4 w - - 0 32"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "14"]
+[Section "Lichess Exercises"]
+[PuzzleId "02FvD"]
+[PuzzleRating "1147"]
+[Difficulty "★★"]
+[Themes "endgame epauletteMate mate mateIn2 queenRookEndgame short"]
+
+{ Lichess Tactical Exercise #7
+
+Puzzle ID: 02FvD
+Difficulty Rating: 1147 (★★)
+Themes: endgame epauletteMate mate mateIn2 queenRookEndgame short
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gd1,Gd7,Rf7][%cal Gd1d7] }
+32. R1d7+ { Forcing check! [%csl Gd7][%cal Gd1d7] } 32... Kf6
+{ [%csl Gf6][%cal Gf7f6] } 33. Rf8#
+{ Checkmate! The king has no escape. [%csl Gf8,Rf8][%cal Gd8f8] } *
+
+
+
+[Event "Chapter 14: Open Files and Outposts - Lichess Exercise 08"]
+[Site "https://lichess.org/training/05iRm"]
+[Date "2026.10.11"]
+[Round "14.58"]
+[White "Black to move"]
+[Black "Puzzle #05iRm"]
+[Result "*"]
+[FEN "8/6p1/2p5/R7/8/8/kp1K4/8 b - - 1 43"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "14"]
+[Section "Lichess Exercises"]
+[PuzzleId "05iRm"]
+[PuzzleRating "1443"]
+[Difficulty "★★"]
+[Themes "advancedPawn crushing defensiveMove endgame long promotion rookEndgame"]
+
+{ Lichess Tactical Exercise #8
+
+Puzzle ID: 05iRm
+Difficulty Rating: 1443 (★★)
+Themes: advancedPawn crushing defensiveMove endgame long promotion rookEndgame
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Ga2,Gb3][%cal Ga2b3] }
+43... Kb3 { [%csl Gb3][%cal Ga2b3] } 44. Ra7 { [%csl Ga7][%cal Ga5a7] } 44...
+b1=Q { [%csl Gb1][%cal Gb2b1] } 45. Rb7+
+{ Forcing check! [%csl Gb7][%cal Ga7b7] } 45... Ka2
+{ Winning material and securing a winning position. [%csl Ga2][%cal Gb3a2] } *
+
+
+
+[Event "Chapter 14: Open Files and Outposts - Lichess Exercise 09"]
+[Site "https://lichess.org/training/02gWm"]
+[Date "2026.10.11"]
+[Round "14.59"]
+[White "White to move"]
+[Black "Puzzle #02gWm"]
+[Result "*"]
+[FEN "r2k1r2/pppn2Q1/3p3p/8/8/1PP1R2P/Pq2B2K/8 w - - 4 26"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "14"]
+[Section "Lichess Exercises"]
+[PuzzleId "02gWm"]
+[PuzzleRating "1471"]
+[Difficulty "★★"]
+[Themes "backRankMate long mate mateIn3 middlegame sacrifice"]
+
+{ Lichess Tactical Exercise #9
+
+Puzzle ID: 02gWm
+Difficulty Rating: 1471 (★★)
+Themes: backRankMate long mate mateIn3 middlegame sacrifice
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gg7,Ge7,Rd8,Re8,Rf8,Rg8,Rh8][%cal Gg7e7] }
+26. Qe7+ { Forcing check! [%csl Ge7][%cal Gg7e7] } 26... Kc8
+{ [%csl Gc8][%cal Gd8c8] } 27. Qe8+ { Forcing check! [%csl Ge8][%cal Ge7e8] }
+27... Rxe8 { [%csl Ge8][%cal Gf8e8] } 28. Rxe8#
+{ Checkmate! The king has no escape. [%csl Ge8,Re8][%cal Ge3e8] } *
+
+
+
+[Event "Chapter 14: Open Files and Outposts - Lichess Exercise 10"]
+[Site "https://lichess.org/training/00XTV"]
+[Date "2026.10.11"]
+[Round "14.60"]
+[White "Black to move"]
+[Black "Puzzle #00XTV"]
+[Result "*"]
+[FEN "8/2k4p/p2p2p1/2pP1p2/2P4P/3K4/P3RPP1/4r3 b - - 1 28"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "14"]
+[Section "Lichess Exercises"]
+[PuzzleId "00XTV"]
+[PuzzleRating "1543"]
+[Difficulty "★★"]
+[Themes "crushing endgame master rookEndgame veryLong"]
+
+{ Lichess Tactical Exercise #10
+
+Puzzle ID: 00XTV
+Difficulty Rating: 1543 (★★)
+Themes: crushing endgame master rookEndgame veryLong
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Ge1,Ge2][%cal Ge1e2] }
+28... Rxe2 { [%csl Ge2][%cal Ge1e2] } 29. Kxe2 { [%csl Ge2][%cal Gd3e2] } 29...
+Kb6 { [%csl Gb6][%cal Gc7b6] } 30. Kf3 { [%csl Gf3][%cal Ge2f3] } 30... Ka5
+{ [%csl Ga5][%cal Gb6a5] } 31. a3 { [%csl Ga3][%cal Ga2a3] } 31... Ka4
+{ Winning material and securing a winning position. [%csl Ga4][%cal Ga5a4] } *
+
+
+
+[Event "Chapter 14: Open Files and Outposts - Lichess Exercise 11"]
+[Site "https://lichess.org/training/02A8s"]
+[Date "2026.10.11"]
+[Round "14.61"]
+[White "White to move"]
+[Black "Puzzle #02A8s"]
+[Result "*"]
+[FEN "5k2/7p/3P2p1/1R6/8/7r/K7/8 w - - 1 44"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "14"]
+[Section "Lichess Exercises"]
+[PuzzleId "02A8s"]
+[PuzzleRating "1562"]
+[Difficulty "★★"]
+[Themes "advancedPawn crushing endgame rookEndgame short"]
+
+{ Lichess Tactical Exercise #11
+
+Puzzle ID: 02A8s
+Difficulty Rating: 1562 (★★)
+Themes: advancedPawn crushing endgame rookEndgame short
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gb5,Gb8][%cal Gb5b8] }
+44. Rb8+ { Forcing check! [%csl Gb8][%cal Gb5b8] } 44... Kf7
+{ [%csl Gf7][%cal Gf8f7] } 45. d7
+{ Winning material and securing a winning position. [%csl Gd7][%cal Gd6d7] } *
+
+
+
+[Event "Chapter 14: Open Files and Outposts - Lichess Exercise 12"]
+[Site "https://lichess.org/training/02U6o"]
+[Date "2026.10.11"]
+[Round "14.62"]
+[White "White to move"]
+[Black "Puzzle #02U6o"]
+[Result "*"]
+[FEN "8/6R1/3rk1p1/8/2K5/6P1/8/8 w - - 0 55"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "14"]
+[Section "Lichess Exercises"]
+[PuzzleId "02U6o"]
+[PuzzleRating "1576"]
+[Difficulty "★★"]
+[Themes "crushing defensiveMove endgame rookEndgame veryLong zugzwang"]
+
+{ Lichess Tactical Exercise #12
+
+Puzzle ID: 02U6o
+Difficulty Rating: 1576 (★★)
+Themes: crushing defensiveMove endgame rookEndgame veryLong zugzwang
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gg7,Gg6][%cal Gg7g6] }
+55. Rxg6+ { Forcing check! [%csl Gg6][%cal Gg7g6] } 55... Ke5
+{ [%csl Ge5][%cal Ge6e5] } 56. Rxd6 { [%csl Gd6][%cal Gg6d6] } 56... Kxd6
+{ [%csl Gd6][%cal Ge5d6] } 57. Kd4 { [%csl Gd4][%cal Gc4d4] } 57... Ke6
+{ [%csl Ge6][%cal Gd6e6] } 58. Ke4 { [%csl Ge4][%cal Gd4e4] } 58... Kf6
+{ [%csl Gf6][%cal Ge6f6] } 59. Kf4 { [%csl Gf4][%cal Ge4f4] } 59... Kg6
+{ [%csl Gg6][%cal Gf6g6] } 60. Kg4
+{ Winning material and securing a winning position. [%csl Gg4][%cal Gf4g4] } *
+
+
+
+[Event "Chapter 14: Open Files and Outposts - Lichess Exercise 13"]
+[Site "https://lichess.org/training/02gIr"]
+[Date "2026.10.11"]
+[Round "14.63"]
+[White "White to move"]
+[Black "Puzzle #02gIr"]
+[Result "*"]
+[FEN "4R3/8/6P1/3k1p1p/5P2/p7/1r2p3/4K3 w - - 0 45"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "14"]
+[Section "Lichess Exercises"]
+[PuzzleId "02gIr"]
+[PuzzleRating "1731"]
+[Difficulty "★★★"]
+[Themes "advancedPawn crushing endgame rookEndgame short"]
+
+{ Lichess Tactical Exercise #13
+
+Puzzle ID: 02gIr
+Difficulty Rating: 1731 (★★★)
+Themes: advancedPawn crushing endgame rookEndgame short
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gg6,Gg7][%cal Gg6g7] }
+45. g7 { [%csl Gg7][%cal Gg6g7] } 45... Rb1+
+{ Forcing check! [%csl Gb1][%cal Gb2b1] } 46. Kxe2
+{ Winning material and securing a winning position. [%csl Ge2][%cal Ge1e2] } *
+
+
+
+[Event "Chapter 14: Open Files and Outposts - Lichess Exercise 14"]
+[Site "https://lichess.org/training/04XmB"]
+[Date "2026.10.11"]
+[Round "14.64"]
+[White "White to move"]
+[Black "Puzzle #04XmB"]
+[Result "*"]
+[FEN "7R/p5kp/1p6/3pqp2/3Pp3/PK2P3/1P3P2/8 w - - 0 28"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "14"]
+[Section "Lichess Exercises"]
+[PuzzleId "04XmB"]
+[PuzzleRating "1765"]
+[Difficulty "★★★"]
+[Themes "crushing endgame intermezzo long queenRookEndgame"]
+
+{ Lichess Tactical Exercise #14
+
+Puzzle ID: 04XmB
+Difficulty Rating: 1765 (★★★)
+Themes: crushing endgame intermezzo long queenRookEndgame
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gh8,Gh7][%cal Gh8h7] }
+28. Rxh7+ { Forcing check! [%csl Gh7][%cal Gh8h7] } 28... Kxh7
+{ [%csl Gh7][%cal Gg7h7] } 29. dxe5 { [%csl Ge5][%cal Gd4e5] } 29... d4
+{ [%csl Gd4][%cal Gd5d4] } 30. exd4
+{ Winning material and securing a winning position. [%csl Gd4][%cal Ge3d4] } *
+
+
+
+[Event "Chapter 14: Open Files and Outposts - Lichess Exercise 15"]
+[Site "https://lichess.org/training/05teZ"]
+[Date "2026.10.11"]
+[Round "14.65"]
+[White "Black to move"]
+[Black "Puzzle #05teZ"]
+[Result "*"]
+[FEN "8/8/r7/k6P/2K5/5P2/3p4/1R6 b - - 0 57"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "14"]
+[Section "Lichess Exercises"]
+[PuzzleId "05teZ"]
+[PuzzleRating "1911"]
+[Difficulty "★★★"]
+[Themes "crushing endgame long rookEndgame"]
+
+{ Lichess Tactical Exercise #15
+
+Puzzle ID: 05teZ
+Difficulty Rating: 1911 (★★★)
+Themes: crushing endgame long rookEndgame
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Ga6,Gc6][%cal Ga6c6] }
+57... Rc6+ { Forcing check! [%csl Gc6][%cal Ga6c6] } 58. Kd3
+{ [%csl Gd3][%cal Gc4d3] } 58... Rc1 { [%csl Gc1][%cal Gc6c1] } 59. Kxd2
+{ [%csl Gd2][%cal Gd3d2] } 59... Rxb1
+{ Winning material and securing a winning position. [%csl Gb1][%cal Gc1b1] } *
+
+
+
+[Event "Chapter 14: Open Files and Outposts - Lichess Exercise 16"]
+[Site "https://lichess.org/training/02b5v"]
+[Date "2026.10.11"]
+[Round "14.66"]
+[White "White to move"]
+[Black "Puzzle #02b5v"]
+[Result "*"]
+[FEN "8/5P2/4K3/1R6/8/7p/6k1/5r2 w - - 0 55"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "14"]
+[Section "Lichess Exercises"]
+[PuzzleId "02b5v"]
+[PuzzleRating "1926"]
+[Difficulty "★★★"]
+[Themes "crushing endgame long rookEndgame"]
+
+{ Lichess Tactical Exercise #16
+
+Puzzle ID: 02b5v
+Difficulty Rating: 1926 (★★★)
+Themes: crushing endgame long rookEndgame
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gb5,Gg5][%cal Gb5g5] }
+55. Rg5+ { Forcing check! [%csl Gg5][%cal Gb5g5] } 55... Kh1
+{ [%csl Gh1][%cal Gg2h1] } 56. Rf5 { [%csl Gf5][%cal Gg5f5] } 56... Rxf5
+{ [%csl Gf5][%cal Gf1f5] } 57. Kxf5
+{ Winning material and securing a winning position. [%csl Gf5][%cal Ge6f5] } *
+
+
+
+[Event "Chapter 14: Open Files and Outposts - Lichess Exercise 17"]
+[Site "https://lichess.org/training/02H9Q"]
+[Date "2026.10.11"]
+[Round "14.67"]
+[White "Black to move"]
+[Black "Puzzle #02H9Q"]
+[Result "*"]
+[FEN "8/4Rpk1/5p2/5P2/6P1/3p4/2pKp3/8 b - - 5 51"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "14"]
+[Section "Lichess Exercises"]
+[PuzzleId "02H9Q"]
+[PuzzleRating "1931"]
+[Difficulty "★★★"]
+[Themes "crushing endgame rookEndgame short"]
+
+{ Lichess Tactical Exercise #17
+
+Puzzle ID: 02H9Q
+Difficulty Rating: 1931 (★★★)
+Themes: crushing endgame rookEndgame short
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gg7,Gh6][%cal Gg7h6] }
+51... Kh6 { [%csl Gh6][%cal Gg7h6] } 52. Re4 { [%csl Ge4][%cal Ge7e4] } 52...
+Kg5
+{ Winning material and securing a winning position. [%csl Gg5][%cal Gh6g5] } *
+
+
+
+[Event "Chapter 14: Open Files and Outposts - Lichess Exercise 18"]
+[Site "https://lichess.org/training/01sBy"]
+[Date "2026.10.11"]
+[Round "14.68"]
+[White "White to move"]
+[Black "Puzzle #01sBy"]
+[Result "*"]
+[FEN "8/2p2k2/1r2R2p/3P2p1/2K3P1/8/7P/8 w - - 3 36"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "14"]
+[Section "Lichess Exercises"]
+[PuzzleId "01sBy"]
+[PuzzleRating "1990"]
+[Difficulty "★★★"]
+[Themes "crushing endgame long master rookEndgame"]
+
+{ Lichess Tactical Exercise #18
+
+Puzzle ID: 01sBy
+Difficulty Rating: 1990 (★★★)
+Themes: crushing endgame long master rookEndgame
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Ge6,Gb6][%cal Ge6b6] }
+36. Rxb6 { [%csl Gb6][%cal Ge6b6] } 36... cxb6 { [%csl Gb6][%cal Gc7b6] } 37.
+Kb5 { [%csl Gb5][%cal Gc4b5] } 37... Ke7 { [%csl Ge7][%cal Gf7e7] } 38. Kc6
+{ Winning material and securing a winning position. [%csl Gc6][%cal Gb5c6] } *
+
+
+
+[Event "Chapter 14: Open Files and Outposts - Lichess Exercise 19"]
+[Site "https://lichess.org/training/030R2"]
+[Date "2026.10.11"]
+[Round "14.69"]
+[White "Black to move"]
+[Black "Puzzle #030R2"]
+[Result "*"]
+[FEN "8/8/6k1/7p/1rR2Pp1/3K2P1/8/8 b - - 1 56"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "14"]
+[Section "Lichess Exercises"]
+[PuzzleId "030R2"]
+[PuzzleRating "2104"]
+[Difficulty "★★★"]
+[Themes "crushing endgame long rookEndgame"]
+
+{ Lichess Tactical Exercise #19
+
+Puzzle ID: 030R2
+Difficulty Rating: 2104 (★★★)
+Themes: crushing endgame long rookEndgame
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gb4,Gc4][%cal Gb4c4] }
+56... Rxc4 { [%csl Gc4][%cal Gb4c4] } 57. Kxc4 { [%csl Gc4][%cal Gd3c4] } 57...
+h4 { [%csl Gh4][%cal Gh5h4] } 58. gxh4 { [%csl Gh4][%cal Gg3h4] } 58... g3
+{ Winning material and securing a winning position. [%csl Gg3][%cal Gg4g3] } *
+
+
+
+[Event "Chapter 14: Open Files and Outposts - Lichess Exercise 20"]
+[Site "https://lichess.org/training/06MAj"]
+[Date "2026.10.11"]
+[Round "14.70"]
+[White "White to move"]
+[Black "Puzzle #06MAj"]
+[Result "*"]
+[FEN "8/8/1R4p1/7p/P4krP/8/7K/8 w - - 4 48"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "14"]
+[Section "Lichess Exercises"]
+[PuzzleId "06MAj"]
+[PuzzleRating "2112"]
+[Difficulty "★★★"]
+[Themes "crushing defensiveMove endgame long rookEndgame"]
+
+{ Lichess Tactical Exercise #20
+
+Puzzle ID: 06MAj
+Difficulty Rating: 2112 (★★★)
+Themes: crushing defensiveMove endgame long rookEndgame
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gb6,Gb4][%cal Gb6b4] }
+48. Rb4+ { Forcing check! [%csl Gb4][%cal Gb6b4] } 48... Kf3
+{ [%csl Gf3][%cal Gf4f3] } 49. Rxg4 { [%csl Gg4][%cal Gb4g4] } 49... hxg4
+{ [%csl Gg4][%cal Gh5g4] } 50. Kg1
+{ Winning material and securing a winning position. [%csl Gg1][%cal Gh2g1] } *
+
+
+
+[Event "Chapter 14: Open Files and Outposts - Lichess Exercise 21"]
+[Site "https://lichess.org/training/02bbP"]
+[Date "2026.10.11"]
+[Round "14.71"]
+[White "White to move"]
+[Black "Puzzle #02bbP"]
+[Result "*"]
+[FEN "2r5/pp2kp2/3p4/3P4/3pP2p/3P2rP/PP3R2/5R1K w - - 1 30"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "14"]
+[Section "Lichess Exercises"]
+[PuzzleId "02bbP"]
+[PuzzleRating "2259"]
+[Difficulty "★★★"]
+[Themes "crushing endgame long rookEndgame"]
+
+{ Lichess Tactical Exercise #21
+
+Puzzle ID: 02bbP
+Difficulty Rating: 2259 (★★★)
+Themes: crushing endgame long rookEndgame
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gf2,Gf7][%cal Gf2f7] }
+30. Rxf7+ { Forcing check! [%csl Gf7][%cal Gf2f7] } 30... Kd8
+{ [%csl Gd8][%cal Ge7d8] } 31. Rf8+ { Forcing check! [%csl Gf8][%cal Gf7f8] }
+31... Kc7 { [%csl Gc7][%cal Gd8c7] } 32. Rc1+
+{ Decisive check winning overwhelming material! [%csl Gc1][%cal Gf1c1] } *
+
+
+
+[Event "Chapter 14: Open Files and Outposts - Lichess Exercise 22"]
+[Site "https://lichess.org/training/01we5"]
+[Date "2026.10.11"]
+[Round "14.72"]
+[White "Black to move"]
+[Black "Puzzle #01we5"]
+[Result "*"]
+[FEN "8/8/6k1/2P3P1/p2K1P2/6rp/8/3R4 b - - 0 46"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "14"]
+[Section "Lichess Exercises"]
+[PuzzleId "01we5"]
+[PuzzleRating "2410"]
+[Difficulty "★★★"]
+[Themes "advancedPawn crushing endgame long rookEndgame"]
+
+{ Lichess Tactical Exercise #22
+
+Puzzle ID: 01we5
+Difficulty Rating: 2410 (★★★)
+Themes: advancedPawn crushing endgame long rookEndgame
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Ga4,Ga3][%cal Ga4a3] }
+46... a3 { [%csl Ga3][%cal Ga4a3] } 47. c6 { [%csl Gc6][%cal Gc5c6] } 47... h2
+{ [%csl Gh2][%cal Gh3h2] } 48. Ke5 { [%csl Ge5][%cal Gd4e5] } 48... Rg1
+{ Winning material and securing a winning position. [%csl Gg1][%cal Gg3g1] } *
+
+
+
+[Event "Chapter 14: Open Files and Outposts - Lichess Exercise 23"]
+[Site "https://lichess.org/training/027cG"]
+[Date "2026.10.11"]
+[Round "14.73"]
+[White "Black to move"]
+[Black "Puzzle #027cG"]
+[Result "*"]
+[FEN "7r/5p2/3kp1p1/K2pR1P1/3P1P1r/2P5/1P3R2/8 b - - 0 50"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "14"]
+[Section "Lichess Exercises"]
+[PuzzleId "027cG"]
+[PuzzleRating "2491"]
+[Difficulty "★★★"]
+[Themes "crushing endgame quietMove rookEndgame veryLong"]
+
+{ Lichess Tactical Exercise #23
+
+Puzzle ID: 027cG
+Difficulty Rating: 2491 (★★★)
+Themes: crushing endgame quietMove rookEndgame veryLong
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gh4,Gh1][%cal Gh4h1] }
+50... Rh1 { [%csl Gh1][%cal Gh4h1] } 51. Ka4 { [%csl Ga4][%cal Ga5a4] } 51...
+Rb8 { [%csl Gb8][%cal Gh8b8] } 52. b4 { [%csl Gb4][%cal Gb2b4] } 52... Rb1
+{ [%csl Gb1][%cal Gh1b1] } 53. Rb2 { [%csl Gb2][%cal Gf2b2] } 53... Rxb2
+{ Winning material and securing a winning position. [%csl Gb2][%cal Gb1b2] } *
+
+
+
+[Event "Chapter 14: Open Files and Outposts - Lichess Exercise 24"]
+[Site "https://lichess.org/training/01Lik"]
+[Date "2026.10.11"]
+[Round "14.74"]
+[White "White to move"]
+[Black "Puzzle #01Lik"]
+[Result "*"]
+[FEN "2K5/2P5/8/8/3r1k2/6p1/8/6R1 w - - 0 50"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "14"]
+[Section "Lichess Exercises"]
+[PuzzleId "01Lik"]
+[PuzzleRating "2685"]
+[Difficulty "★★★"]
+[Themes "crushing defensiveMove endgame quietMove rookEndgame short"]
+
+{ Lichess Tactical Exercise #24
+
+Puzzle ID: 01Lik
+Difficulty Rating: 2685 (★★★)
+Themes: crushing defensiveMove endgame quietMove rookEndgame short
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gg1,Gc1][%cal Gg1c1] }
+50. Rc1 { [%csl Gc1][%cal Gg1c1] } 50... g2 { [%csl Gg2][%cal Gg3g2] } 51. Kb8
+{ Winning material and securing a winning position. [%csl Gb8][%cal Gc8b8] } *
+
+
+

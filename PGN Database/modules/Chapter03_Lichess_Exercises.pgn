@@ -1,0 +1,746 @@
+[Event "Chapter 03: Basic Opening Principles - Lichess Exercise 01"]
+[Site "https://lichess.org/training/1MEEn"]
+[Date "2026.10.11"]
+[Round "3.51"]
+[White "Black to move"]
+[Black "Puzzle #1MEEn"]
+[Result "*"]
+[FEN "r1b1k2r/ppp2ppp/2p5/2b5/3q4/2N5/PPPPBPPP/R1BQK2R b KQkq - 2 8"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "3"]
+[Section "Lichess Exercises"]
+[PuzzleId "1MEEn"]
+[PuzzleRating "675"]
+[Difficulty "★"]
+[Themes "attackingF2F7 mate mateIn1 oneMove opening"]
+
+{ Lichess Tactical Exercise #1
+
+Puzzle ID: 1MEEn
+Difficulty Rating: 675 (★)
+Themes: attackingF2F7 mate mateIn1 oneMove opening
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gd4,Gf2,Re1][%cal Gd4f2] }
+8... Qxf2# { Checkmate! The king has no escape. [%csl Gf2,Rf2][%cal Gd4f2] } *
+
+
+
+[Event "Chapter 03: Basic Opening Principles - Lichess Exercise 02"]
+[Site "https://lichess.org/training/0C8Gx"]
+[Date "2026.10.11"]
+[Round "3.52"]
+[White "White to move"]
+[Black "Puzzle #0C8Gx"]
+[Result "*"]
+[FEN "r2qk2r/1p3pbp/2n1P1p1/p1p4n/2p1P3/2PPN2P/PP3QP1/R1B2RK1 w kq - 0 16"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "3"]
+[Section "Lichess Exercises"]
+[PuzzleId "0C8Gx"]
+[PuzzleRating "743"]
+[Difficulty "★"]
+[Themes "attackingF2F7 mate mateIn1 oneMove opening"]
+
+{ Lichess Tactical Exercise #2
+
+Puzzle ID: 0C8Gx
+Difficulty Rating: 743 (★)
+Themes: attackingF2F7 mate mateIn1 oneMove opening
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gf2,Gf7,Re8][%cal Gf2f7] }
+16. Qxf7# { Checkmate! The king has no escape. [%csl Gf7,Rf7][%cal Gf2f7] } *
+
+
+
+[Event "Chapter 03: Basic Opening Principles - Lichess Exercise 03"]
+[Site "https://lichess.org/training/04pCb"]
+[Date "2026.10.11"]
+[Round "3.53"]
+[White "White to move"]
+[Black "Puzzle #04pCb"]
+[Result "*"]
+[FEN "r2qkb1r/pppnpppp/8/1B6/3n4/2N2Q1P/PPP3P1/R1B2RK1 w kq - 0 10"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "3"]
+[Section "Lichess Exercises"]
+[PuzzleId "04pCb"]
+[PuzzleRating "779"]
+[Difficulty "★"]
+[Themes "attackingF2F7 mate mateIn1 oneMove opening"]
+
+{ Lichess Tactical Exercise #3
+
+Puzzle ID: 04pCb
+Difficulty Rating: 779 (★)
+Themes: attackingF2F7 mate mateIn1 oneMove opening
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gf3,Gf7,Re8][%cal Gf3f7] }
+10. Qxf7# { Checkmate! The king has no escape. [%csl Gf7,Rf7][%cal Gf3f7] } *
+
+
+
+[Event "Chapter 03: Basic Opening Principles - Lichess Exercise 04"]
+[Site "https://lichess.org/training/1AuJz"]
+[Date "2026.10.11"]
+[Round "3.54"]
+[White "Black to move"]
+[Black "Puzzle #1AuJz"]
+[Result "*"]
+[FEN "r1b1k1nr/1pp2Np1/p1p4p/2b5/3qP3/P2P4/1PP2PPP/RNBQK2R b KQkq - 0 8"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "3"]
+[Section "Lichess Exercises"]
+[PuzzleId "1AuJz"]
+[PuzzleRating "823"]
+[Difficulty "★"]
+[Themes "attackingF2F7 mate mateIn1 oneMove opening"]
+
+{ Lichess Tactical Exercise #4
+
+Puzzle ID: 1AuJz
+Difficulty Rating: 823 (★)
+Themes: attackingF2F7 mate mateIn1 oneMove opening
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gd4,Gf2,Re1][%cal Gd4f2] }
+8... Qxf2# { Checkmate! The king has no escape. [%csl Gf2,Rf2][%cal Gd4f2] } *
+
+
+
+[Event "Chapter 03: Basic Opening Principles - Lichess Exercise 05"]
+[Site "https://lichess.org/training/09KA8"]
+[Date "2026.10.11"]
+[Round "3.55"]
+[White "White to move"]
+[Black "Puzzle #09KA8"]
+[Result "*"]
+[FEN "rn1qkb1r/ppp1pppp/5n2/4N3/2B1P3/8/PP1P1PPP/RNBbK2R w KQkq - 0 7"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "3"]
+[Section "Lichess Exercises"]
+[PuzzleId "09KA8"]
+[PuzzleRating "1064"]
+[Difficulty "★"]
+[Themes "attackingF2F7 mate mateIn1 oneMove opening"]
+
+{ Lichess Tactical Exercise #5
+
+Puzzle ID: 09KA8
+Difficulty Rating: 1064 (★)
+Themes: attackingF2F7 mate mateIn1 oneMove opening
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gc4,Gf7,Re8][%cal Gc4f7] }
+7. Bxf7# { Checkmate! The king has no escape. [%csl Gf7,Rf7][%cal Gc4f7] } *
+
+
+
+[Event "Chapter 03: Basic Opening Principles - Lichess Exercise 06"]
+[Site "https://lichess.org/training/060cY"]
+[Date "2026.10.11"]
+[Round "3.56"]
+[White "White to move"]
+[Black "Puzzle #060cY"]
+[Result "*"]
+[FEN "r3k1nr/ppn4p/5p2/8/6b1/2P1PN2/PP1B1KPP/RN1q1B1R w kq - 1 12"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "3"]
+[Section "Lichess Exercises"]
+[PuzzleId "060cY"]
+[PuzzleRating "1084"]
+[Difficulty "★"]
+[Themes "advantage discoveredAttack opening short"]
+
+{ Lichess Tactical Exercise #6
+
+Puzzle ID: 060cY
+Difficulty Rating: 1084 (★)
+Themes: advantage discoveredAttack opening short
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gf1,Gb5][%cal Gf1b5] }
+12. Bb5+ { Forcing check! [%csl Gb5][%cal Gf1b5] } 12... Nxb5
+{ [%csl Gb5][%cal Gc7b5] } 13. Rxd1
+{ Winning material and securing a winning position. [%csl Gd1][%cal Gh1d1] } *
+
+
+
+[Event "Chapter 03: Basic Opening Principles - Lichess Exercise 07"]
+[Site "https://lichess.org/training/09wG4"]
+[Date "2026.10.11"]
+[Round "3.57"]
+[White "White to move"]
+[Black "Puzzle #09wG4"]
+[Result "*"]
+[FEN "2kq1b1r/1p1r1ppp/p1n1pn2/1N1p1b2/1P1P1B2/P3P3/3N1PPP/2RQKB1R w K - 1 13"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "3"]
+[Section "Lichess Exercises"]
+[PuzzleId "09wG4"]
+[PuzzleRating "1186"]
+[Difficulty "★★"]
+[Themes "mate mateIn1 oneMove opening pin"]
+
+{ Lichess Tactical Exercise #7
+
+Puzzle ID: 09wG4
+Difficulty Rating: 1186 (★★)
+Themes: mate mateIn1 oneMove opening pin
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gb5,Ga7,Rc8][%cal Gb5a7] }
+13. Na7# { Checkmate! The king has no escape. [%csl Ga7,Ra7][%cal Gb5a7] } *
+
+
+
+[Event "Chapter 03: Basic Opening Principles - Lichess Exercise 08"]
+[Site "https://lichess.org/training/0BPaT"]
+[Date "2026.10.11"]
+[Round "3.58"]
+[White "Black to move"]
+[Black "Puzzle #0BPaT"]
+[Result "*"]
+[FEN "rnb1kbnr/pp2p1pp/2pp4/q4pB1/3PP3/2NB4/PPP2PPP/R2QK1NR b KQkq - 3 5"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "3"]
+[Section "Lichess Exercises"]
+[PuzzleId "0BPaT"]
+[PuzzleRating "1208"]
+[Difficulty "★★"]
+[Themes "advantage discoveredAttack master opening pin short"]
+
+{ Lichess Tactical Exercise #8
+
+Puzzle ID: 0BPaT
+Difficulty Rating: 1208 (★★)
+Themes: advantage discoveredAttack master opening pin short
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gf5,Ge4][%cal Gf5e4] }
+5... fxe4 { [%csl Ge4][%cal Gf5e4] } 6. Bxe4 { [%csl Ge4][%cal Gd3e4] } 6...
+Qxg5
+{ Winning material and securing a winning position. [%csl Gg5][%cal Ga5g5] } *
+
+
+
+[Event "Chapter 03: Basic Opening Principles - Lichess Exercise 09"]
+[Site "https://lichess.org/training/06cLN"]
+[Date "2026.10.11"]
+[Round "3.59"]
+[White "White to move"]
+[Black "Puzzle #06cLN"]
+[Result "*"]
+[FEN "r1b2q1k/ppp1nB2/3pP2p/2b1n2Q/3p4/8/PPP2PPP/RN2R1K1 w - - 2 14"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "3"]
+[Section "Lichess Exercises"]
+[PuzzleId "06cLN"]
+[PuzzleRating "1343"]
+[Difficulty "★★"]
+[Themes "crushing exposedKing fork long opening"]
+
+{ Lichess Tactical Exercise #9
+
+Puzzle ID: 06cLN
+Difficulty Rating: 1343 (★★)
+Themes: crushing exposedKing fork long opening
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Ge1,Ge5,Rc5,Rh5][%cal Ge1e5,Re5c5,Re5h5] }
+14. Rxe5 { [%csl Ge5][%cal Ge1e5] } 14... dxe5 { [%csl Ge5][%cal Gd6e5] } 15.
+Qxe5+ { Forcing check! [%csl Ge5][%cal Gh5e5] } 15... Qg7
+{ [%csl Gg7][%cal Gf8g7] } 16. Qxc5
+{ Winning material and securing a winning position. [%csl Gc5][%cal Ge5c5] } *
+
+
+
+[Event "Chapter 03: Basic Opening Principles - Lichess Exercise 10"]
+[Site "https://lichess.org/training/0VJPE"]
+[Date "2026.10.11"]
+[Round "3.60"]
+[White "White to move"]
+[Black "Puzzle #0VJPE"]
+[Result "*"]
+[FEN "rnb1kb1r/1p2pppp/p4n2/3p4/3P1B2/P1N2N2/1qP2PPP/R2QKB1R w KQkq - 0 8"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "3"]
+[Section "Lichess Exercises"]
+[PuzzleId "0VJPE"]
+[PuzzleRating "1450"]
+[Difficulty "★★"]
+[Themes "crushing opening short trappedPiece"]
+
+{ Lichess Tactical Exercise #10
+
+Puzzle ID: 0VJPE
+Difficulty Rating: 1450 (★★)
+Themes: crushing opening short trappedPiece
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gc3,Ga4][%cal Gc3a4] }
+8. Na4 { [%csl Ga4][%cal Gc3a4] } 8... Qxa1 { [%csl Ga1][%cal Gb2a1] } 9. Qxa1
+{ Winning material and securing a winning position. [%csl Ga1][%cal Gd1a1] } *
+
+
+
+[Event "Chapter 03: Basic Opening Principles - Lichess Exercise 11"]
+[Site "https://lichess.org/training/0XN8l"]
+[Date "2026.10.11"]
+[Round "3.61"]
+[White "White to move"]
+[Black "Puzzle #0XN8l"]
+[Result "*"]
+[FEN "r1bq1rk1/ppp2ppp/1n2p3/4P3/1b1n4/2NB1N2/PP1B1PPP/R2Q1RK1 w - - 2 11"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "3"]
+[Section "Lichess Exercises"]
+[PuzzleId "0XN8l"]
+[PuzzleRating "1674"]
+[Difficulty "★★"]
+[Themes "attraction crushing kingsideAttack opening sacrifice short"]
+
+{ Lichess Tactical Exercise #11
+
+Puzzle ID: 0XN8l
+Difficulty Rating: 1674 (★★)
+Themes: attraction crushing kingsideAttack opening sacrifice short
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gd3,Gh7][%cal Gd3h7] }
+11. Bxh7+ { Forcing check! [%csl Gh7][%cal Gd3h7] } 11... Kxh7
+{ [%csl Gh7][%cal Gg8h7] } 12. Ng5+
+{ Decisive check winning overwhelming material! [%csl Gg5][%cal Gf3g5] } *
+
+
+
+[Event "Chapter 03: Basic Opening Principles - Lichess Exercise 12"]
+[Site "https://lichess.org/training/0Xfif"]
+[Date "2026.10.11"]
+[Round "3.62"]
+[White "Black to move"]
+[Black "Puzzle #0Xfif"]
+[Result "*"]
+[FEN "rnbqkbnr/1p3p1p/p1p1p1p1/3pP3/3P1P2/BP6/P1P3PP/RN1QKBNR b KQkq - 1 6"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "3"]
+[Section "Lichess Exercises"]
+[PuzzleId "0Xfif"]
+[PuzzleRating "1692"]
+[Difficulty "★★"]
+[Themes "advantage exposedKing fork long opening"]
+
+{ Lichess Tactical Exercise #12
+
+Puzzle ID: 0Xfif
+Difficulty Rating: 1692 (★★)
+Themes: advantage exposedKing fork long opening
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gf8,Ga3][%cal Gf8a3] }
+6... Bxa3 { [%csl Ga3][%cal Gf8a3] } 7. Nxa3 { [%csl Ga3][%cal Gb1a3] } 7...
+Qa5+ { Forcing check! [%csl Ga5][%cal Gd8a5] } 8. Qd2
+{ [%csl Gd2][%cal Gd1d2] } 8... Qxa3
+{ Winning material and securing a winning position. [%csl Ga3][%cal Ga5a3] } *
+
+
+
+[Event "Chapter 03: Basic Opening Principles - Lichess Exercise 13"]
+[Site "https://lichess.org/training/0YH7Q"]
+[Date "2026.10.11"]
+[Round "3.63"]
+[White "Black to move"]
+[Black "Puzzle #0YH7Q"]
+[Result "*"]
+[FEN "r1b2rk1/pp1p2pp/2p2n2/4b3/1q6/2NBP3/PPPQ1PPP/R1B2RK1 b - - 1 12"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "3"]
+[Section "Lichess Exercises"]
+[PuzzleId "0YH7Q"]
+[PuzzleRating "1761"]
+[Difficulty "★★★"]
+[Themes "attraction crushing kingsideAttack long opening sacrifice"]
+
+{ Lichess Tactical Exercise #13
+
+Puzzle ID: 0YH7Q
+Difficulty Rating: 1761 (★★★)
+Themes: attraction crushing kingsideAttack long opening sacrifice
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Ge5,Gh2][%cal Ge5h2] }
+12... Bxh2+ { Forcing check! [%csl Gh2][%cal Ge5h2] } 13. Kxh2
+{ [%csl Gh2][%cal Gg1h2] } 13... Qh4+ { Forcing check! [%csl Gh4][%cal Gb4h4] }
+14. Kg1 { [%csl Gg1][%cal Gh2g1] } 14... Ng4
+{ Winning material and securing a winning position. [%csl Gg4][%cal Gf6g4] } *
+
+
+
+[Event "Chapter 03: Basic Opening Principles - Lichess Exercise 14"]
+[Site "https://lichess.org/training/05USr"]
+[Date "2026.10.11"]
+[Round "3.64"]
+[White "Black to move"]
+[Black "Puzzle #05USr"]
+[Result "*"]
+[FEN "r2q1rk1/p1p3pp/2pbbn2/8/3N4/8/PPPPNPPP/R1BQ1RK1 b - - 0 11"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "3"]
+[Section "Lichess Exercises"]
+[PuzzleId "05USr"]
+[PuzzleRating "1805"]
+[Difficulty "★★★"]
+[Themes "advantage attraction kingsideAttack opening sacrifice short"]
+
+{ Lichess Tactical Exercise #14
+
+Puzzle ID: 05USr
+Difficulty Rating: 1805 (★★★)
+Themes: advantage attraction kingsideAttack opening sacrifice short
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gd6,Gh2][%cal Gd6h2] }
+11... Bxh2+ { Forcing check! [%csl Gh2][%cal Gd6h2] } 12. Kxh2
+{ [%csl Gh2][%cal Gg1h2] } 12... Ng4+
+{ Decisive check winning overwhelming material! [%csl Gg4][%cal Gf6g4] } *
+
+
+
+[Event "Chapter 03: Basic Opening Principles - Lichess Exercise 15"]
+[Site "https://lichess.org/training/0aeR1"]
+[Date "2026.10.11"]
+[Round "3.65"]
+[White "White to move"]
+[Black "Puzzle #0aeR1"]
+[Result "*"]
+[FEN "r1bqk1nr/pppp2pp/8/2b1p3/2BnPP2/8/PPP3PP/RNBQK2R w KQkq - 0 7"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "3"]
+[Section "Lichess Exercises"]
+[PuzzleId "0aeR1"]
+[PuzzleRating "1942"]
+[Difficulty "★★★"]
+[Themes "advantage fork opening pin veryLong"]
+
+{ Lichess Tactical Exercise #15
+
+Puzzle ID: 0aeR1
+Difficulty Rating: 1942 (★★★)
+Themes: advantage fork opening pin veryLong
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gd1,Gh5,Rh2,Re5][%cal Gd1h5,Rh5h2,Rh5e5] }
+7. Qh5+ { Forcing check! [%csl Gh5][%cal Gd1h5] } 7... g6
+{ [%csl Gg6][%cal Gg7g6] } 8. Qxe5+ { Forcing check! [%csl Ge5][%cal Gh5e5] }
+8... Qe7 { [%csl Ge7][%cal Gd8e7] } 9. Qxh8 { [%csl Gh8][%cal Ge5h8] } 9...
+Qxe4+ { Forcing check! [%csl Ge4][%cal Ge7e4] } 10. Kf1
+{ [%csl Gf1][%cal Ge1f1] } 10... Nxc2 { [%csl Gc2][%cal Gd4c2] } 11. Qxg8+
+{ Decisive check winning overwhelming material! [%csl Gg8][%cal Gh8g8] } *
+
+
+
+[Event "Chapter 03: Basic Opening Principles - Lichess Exercise 16"]
+[Site "https://lichess.org/training/0PG0S"]
+[Date "2026.10.11"]
+[Round "3.66"]
+[White "White to move"]
+[Black "Puzzle #0PG0S"]
+[Result "*"]
+[FEN "rnbq3r/1p1pkpQp/p3p3/8/3N4/P1n5/1PP2PPP/R3KB1R w KQ - 1 11"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "3"]
+[Section "Lichess Exercises"]
+[PuzzleId "0PG0S"]
+[PuzzleRating "2013"]
+[Difficulty "★★★"]
+[Themes "crushing fork interference long opening sacrifice"]
+
+{ Lichess Tactical Exercise #16
+
+Puzzle ID: 0PG0S
+Difficulty Rating: 2013 (★★★)
+Themes: crushing fork interference long opening sacrifice
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gd4,Gf5,Re7,Rg7][%cal Gd4f5,Rf5e7,Rf5g7] }
+11. Nf5+ { Forcing check! [%csl Gf5][%cal Gd4f5] } 11... exf5
+{ [%csl Gf5][%cal Ge6f5] } 12. Qe5+ { Forcing check! [%csl Ge5][%cal Gg7e5] }
+12... Kf8 { [%csl Gf8][%cal Ge7f8] } 13. Qxh8+
+{ Decisive check winning overwhelming material! [%csl Gh8][%cal Ge5h8] } *
+
+
+
+[Event "Chapter 03: Basic Opening Principles - Lichess Exercise 17"]
+[Site "https://lichess.org/training/08rJ8"]
+[Date "2026.10.11"]
+[Round "3.67"]
+[White "Black to move"]
+[Black "Puzzle #08rJ8"]
+[Result "*"]
+[FEN "r1bqk2r/pn2bpQ1/1p1p2np/8/4P3/5N2/PPP1BPPP/RNB2RK1 b kq - 0 12"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "3"]
+[Section "Lichess Exercises"]
+[PuzzleId "08rJ8"]
+[PuzzleRating "2147"]
+[Difficulty "★★★"]
+[Themes "advantage defensiveMove long opening trappedPiece"]
+
+{ Lichess Tactical Exercise #17
+
+Puzzle ID: 08rJ8
+Difficulty Rating: 2147 (★★★)
+Themes: advantage defensiveMove long opening trappedPiece
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Ge7,Gf6][%cal Ge7f6] }
+12... Bf6 { [%csl Gf6][%cal Ge7f6] } 13. Bb5+
+{ Forcing check! [%csl Gb5][%cal Ge2b5] } 13... Ke7 { [%csl Ge7][%cal Ge8e7] }
+14. Qxf6+ { Forcing check! [%csl Gf6][%cal Gg7f6] } 14... Kxf6
+{ Winning material and securing a winning position. [%csl Gf6][%cal Ge7f6] } *
+
+
+
+[Event "Chapter 03: Basic Opening Principles - Lichess Exercise 18"]
+[Site "https://lichess.org/training/01P1X"]
+[Date "2026.10.11"]
+[Round "3.68"]
+[White "Black to move"]
+[Black "Puzzle #01P1X"]
+[Result "*"]
+[FEN "r1b2rk1/pp2ppbp/5np1/2qP4/1n2P3/P1N2N2/1P1B1PPP/R2QKB1R b KQ - 0 11"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "3"]
+[Section "Lichess Exercises"]
+[PuzzleId "01P1X"]
+[PuzzleRating "2215"]
+[Difficulty "★★★"]
+[Themes "advantage fork long opening sacrifice"]
+
+{ Lichess Tactical Exercise #18
+
+Puzzle ID: 01P1X
+Difficulty Rating: 2215 (★★★)
+Themes: advantage fork long opening sacrifice
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gf6,Ge4,Rd2,Rf2][%cal Gf6e4,Re4d2,Re4f2] }
+11... Nxe4 { [%csl Ge4][%cal Gf6e4] } 12. Nxe4 { [%csl Ge4][%cal Gc3e4] } 12...
+Nc2+ { Forcing check! [%csl Gc2][%cal Gb4c2] } 13. Qxc2
+{ [%csl Gc2][%cal Gd1c2] } 13... Qxc2
+{ Winning material and securing a winning position. [%csl Gc2][%cal Gc5c2] } *
+
+
+
+[Event "Chapter 03: Basic Opening Principles - Lichess Exercise 19"]
+[Site "https://lichess.org/training/0NZEa"]
+[Date "2026.10.11"]
+[Round "3.69"]
+[White "Black to move"]
+[Black "Puzzle #0NZEa"]
+[Result "*"]
+[FEN "rn3rk1/pp4pp/2pb4/3p4/3Nn1q1/2P1P3/PP1N1PB1/R1BQR1K1 b - - 5 15"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "3"]
+[Section "Lichess Exercises"]
+[PuzzleId "0NZEa"]
+[PuzzleRating "2271"]
+[Difficulty "★★★"]
+[Themes "attraction crushing kingsideAttack long opening sacrifice"]
+
+{ Lichess Tactical Exercise #19
+
+Puzzle ID: 0NZEa
+Difficulty Rating: 2271 (★★★)
+Themes: attraction crushing kingsideAttack long opening sacrifice
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gd6,Gh2][%cal Gd6h2] }
+15... Bh2+ { Forcing check! [%csl Gh2][%cal Gd6h2] } 16. Kxh2
+{ [%csl Gh2][%cal Gg1h2] } 16... Qh4+ { Forcing check! [%csl Gh4][%cal Gg4h4] }
+17. Kg1 { [%csl Gg1][%cal Gh2g1] } 17... Qxf2+
+{ Decisive check winning overwhelming material! [%csl Gf2][%cal Gh4f2] } *
+
+
+
+[Event "Chapter 03: Basic Opening Principles - Lichess Exercise 20"]
+[Site "https://lichess.org/training/01lBC"]
+[Date "2026.10.11"]
+[Round "3.70"]
+[White "Black to move"]
+[Black "Puzzle #01lBC"]
+[Result "*"]
+[FEN "r1b1kb1r/ppNp1ppp/2n4n/4P3/8/6B1/PqP1PPPP/R2QKBNR b KQkq - 0 7"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "3"]
+[Section "Lichess Exercises"]
+[PuzzleId "01lBC"]
+[PuzzleRating "2400"]
+[Difficulty "★★★"]
+[Themes "advantage deflection fork opening sacrifice veryLong"]
+
+{ Lichess Tactical Exercise #20
+
+Puzzle ID: 01lBC
+Difficulty Rating: 2400 (★★★)
+Themes: advantage deflection fork opening sacrifice veryLong
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Ge8,Gd8,Rc7,Rd7][%cal Ge8d8,Rd8c7,Rd8d7] }
+7... Kd8 { [%csl Gd8][%cal Ge8d8] } 8. Nd5 { [%csl Gd5][%cal Gc7d5] } 8... Bb4+
+{ Forcing check! [%csl Gb4][%cal Gf8b4] } 9. Nxb4 { [%csl Gb4][%cal Gd5b4] }
+9... Qc3+ { Forcing check! [%csl Gc3][%cal Gb2c3] } 10. Qd2
+{ [%csl Gd2][%cal Gd1d2] } 10... Qxa1+
+{ Decisive check winning overwhelming material! [%csl Ga1][%cal Gc3a1] } *
+
+
+
+[Event "Chapter 03: Basic Opening Principles - Lichess Exercise 21"]
+[Site "https://lichess.org/training/1ESFL"]
+[Date "2026.10.11"]
+[Round "3.71"]
+[White "White to move"]
+[Black "Puzzle #1ESFL"]
+[Result "*"]
+[FEN "rn1q1bnr/pp2pkp1/2p1b2p/8/2B2P2/8/PPPP2PP/R1BQK1NR w KQ - 2 8"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "3"]
+[Section "Lichess Exercises"]
+[PuzzleId "1ESFL"]
+[PuzzleRating "2554"]
+[Difficulty "★★★"]
+[Themes "advantage opening pin sacrifice short"]
+
+{ Lichess Tactical Exercise #21
+
+Puzzle ID: 1ESFL
+Difficulty Rating: 2554 (★★★)
+Themes: advantage opening pin sacrifice short
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gf4,Gf5][%cal Gf4f5] }
+8. f5 { [%csl Gf5][%cal Gf4f5] } 8... Bxc4 { [%csl Gc4][%cal Ge6c4] } 9. Qh5+
+{ Decisive check winning overwhelming material! [%csl Gh5][%cal Gd1h5] } *
+
+
+
+[Event "Chapter 03: Basic Opening Principles - Lichess Exercise 22"]
+[Site "https://lichess.org/training/04TFa"]
+[Date "2026.10.11"]
+[Round "3.72"]
+[White "White to move"]
+[Black "Puzzle #04TFa"]
+[Result "*"]
+[FEN "rn2kb1r/pp3ppp/2p2n2/4p3/8/1B1P1Q1b/PPP2PqP/RNB1K1NR w KQkq - 2 8"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "3"]
+[Section "Lichess Exercises"]
+[PuzzleId "04TFa"]
+[PuzzleRating "2672"]
+[Difficulty "★★★"]
+[Themes "advantage opening sacrifice veryLong"]
+
+{ Lichess Tactical Exercise #22
+
+Puzzle ID: 04TFa
+Difficulty Rating: 2672 (★★★)
+Themes: advantage opening sacrifice veryLong
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gf3,Gh3][%cal Gf3h3] }
+8. Qxh3 { [%csl Gh3][%cal Gf3h3] } 8... Qxh1 { [%csl Gh1][%cal Gg2h1] } 9. Qc8+
+{ Forcing check! [%csl Gc8][%cal Gh3c8] } 9... Ke7 { [%csl Ge7][%cal Ge8e7] }
+10. Kf1 { [%csl Gf1][%cal Ge1f1] } 10... Nbd7 { [%csl Gd7][%cal Gb8d7] } 11.
+Qxa8
+{ Winning material and securing a winning position. [%csl Ga8][%cal Gc8a8] } *
+
+
+
+[Event "Chapter 03: Basic Opening Principles - Lichess Exercise 23"]
+[Site "https://lichess.org/training/0axmS"]
+[Date "2026.10.11"]
+[Round "3.73"]
+[White "White to move"]
+[Black "Puzzle #0axmS"]
+[Result "*"]
+[FEN "2kr1bnr/1pp1pppp/p7/8/1q1nNP1P/4B3/PPP1BP2/R2QK2R w KQ - 2 12"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "3"]
+[Section "Lichess Exercises"]
+[PuzzleId "0axmS"]
+[PuzzleRating "2673"]
+[Difficulty "★★★"]
+[Themes "advantage defensiveMove fork opening sacrifice veryLong"]
+
+{ Lichess Tactical Exercise #23
+
+Puzzle ID: 0axmS
+Difficulty Rating: 2673 (★★★)
+Themes: advantage defensiveMove fork opening sacrifice veryLong
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gc2,Gc3,Rb4,Rd4][%cal Gc2c3,Rc3b4,Rc3d4] }
+12. c3 { [%csl Gc3][%cal Gc2c3] } 12... Nf3+
+{ Forcing check! [%csl Gf3][%cal Gd4f3] } 13. Bxf3 { [%csl Gf3][%cal Ge2f3] }
+13... Rxd1+ { Forcing check! [%csl Gd1][%cal Gd8d1] } 14. Rxd1
+{ [%csl Gd1][%cal Ga1d1] } 14... Qxb2 { [%csl Gb2][%cal Gb4b2] } 15. Nc5
+{ Winning material and securing a winning position. [%csl Gc5][%cal Ge4c5] } *
+
+
+
+[Event "Chapter 03: Basic Opening Principles - Lichess Exercise 24"]
+[Site "https://lichess.org/training/1PMwO"]
+[Date "2026.10.11"]
+[Round "3.74"]
+[White "White to move"]
+[Black "Puzzle #1PMwO"]
+[Result "*"]
+[FEN "rnbq1rk1/pppnbppp/8/4N3/2B5/2P5/P4PPP/RNBQR1K1 w - - 1 11"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "3"]
+[Section "Lichess Exercises"]
+[PuzzleId "1PMwO"]
+[PuzzleRating "2709"]
+[Difficulty "★★★"]
+[Themes "advantage opening pin sacrifice short"]
+
+{ Lichess Tactical Exercise #24
+
+Puzzle ID: 1PMwO
+Difficulty Rating: 2709 (★★★)
+Themes: advantage opening pin sacrifice short
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Ge5,Gf7][%cal Ge5f7] }
+11. Nxf7 { [%csl Gf7][%cal Ge5f7] } 11... Rxf7 { [%csl Gf7][%cal Gf8f7] } 12.
+Qb3
+{ Winning material and securing a winning position. [%csl Gb3][%cal Gd1b3] } *
+
+
+

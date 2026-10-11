@@ -285,7 +285,7 @@
         "to_move": "Black"
     },
     "ex1-1": {
-        "fen": "4rk1q/ppb2n2/2p1Bpp1/3r4/3Q4/2N1p1PP/PPP1P1K1/4R3 w - - 0 1",
+        "fen": "3r1rk1/pp3ppp/2pn4/1qpN4/5PP1/P5PQ/1PP5/1K1R4 w - - 0 1",
         "lines": [
             [
                 "Ne7+",
@@ -304,20 +304,25 @@
                 "Nd5+"
             ]
         ],
-        "to_move": "White"
+        "to_move": "White",
+        "game": "M. Marco \u2013 Salter, Czernowitz 1929",
+        "title": "Anastasia's mate"
     },
     "ex1-2": {
-        "fen": "4r2k/4Q2n/p1p2p1p/1p1rp3/1P2P3/2P2N1Q/P5PP/2KR1R2 w - - 0 1",
+        "fen": "6R1/3pqr1k/1p1p1r1p/p4p2/3P1P2/3P2Q1/PP4P1/2K3R1 w - - 0 1",
         "lines": [
             [
                 "Rh8+",
                 "Kxh8",
                 "Qg8#"
             ]
-        ]
+        ],
+        "to_move": "White",
+        "game": "E. Jackson \u2013 D. Baird, England \u2013 USA 1896",
+        "title": "The queen + rook battery"
     },
     "ex1-3": {
-        "fen": "1q1r2nk/pp1r1p1p/2pb4/1N6/Pn2B3/1P3N2/1PPP1PPP/R1BQ3K w - - 0 1",
+        "fen": "2kr2nr/pp1n1ppp/2p1p3/8/1B1P1B2/2N2Q1P/1PPKBP2/7q w - - 0 1",
         "lines": [
             [
                 "Qxc6+",
@@ -325,10 +330,12 @@
                 "Ba6#"
             ]
         ],
-        "to_move": "White"
+        "to_move": "White",
+        "game": "E. Canal \u2013 N.N., Simultaneous game 1934",
+        "title": "Boden's mate"
     },
     "ex1-4": {
-        "fen": "3r2k1/1p1Q1Npp/p2b1p2/8/1p1p4/3P2PN/PPP2R1P/5RK1 w - - 0 1",
+        "fen": "5r2/p3Qnkp/1p3Np1/2p3P1/3q4/5P2/PP3R1r/4R1K1 w - - 0 1",
         "lines": [
             [
                 "Qxf8+",
@@ -338,26 +345,28 @@
                 "Rg8#"
             ]
         ],
-        "to_move": "White"
+        "to_move": "White",
+        "game": "K. Ojanen \u2013 M. Peretz, Siegen Olympiad 1970",
+        "title": "The Arabian mate"
     },
     "ex1-5": {
-        "fen": "r2bk2r/ppp1npbp/3p2p1/4p3/2PBN3/2N3P1/PP3P1P/R1BQR1K1 b - - 0 1",
+        "fen": "r1b2r1k/ppb2ppB/3q4/8/2PN1n1Q/PP6/2B2PPP/R4RK1 b - - 0 1",
         "lines": [
             [
-                "Nh3+",
-                "gxh3",
-                "Qg2#"
+                "Nh3+"
             ]
         ],
-        "to_move": "Black"
+        "to_move": "Black",
+        "game": "M. Shereshevsky \u2013 V. Kupreichik, Minsk 1976",
+        "title": "The queen + bishop battery"
     },
     "ex1-6": {
-        "fen": "5rk1/p1p2ppp/bp4bn/3p1q2/3P4/2P2N2/PP2PPPP/R1BQRBK1 w - - 0 1",
+        "fen": "5r1k/6p1/p2p1rRp/2pPpq1Q/8/PPp1P3/5P1R/K7 w - - 0 1",
         "lines": [
             [
                 "Qxh6+",
                 "gxh6",
-                "Rxh6#"
+                "Rhxh6#"
             ],
             [
                 "Qxh6+",
@@ -365,10 +374,12 @@
                 "Rxg7#"
             ]
         ],
-        "to_move": "White"
+        "to_move": "White",
+        "game": "M. Gurevich \u2013 N. Short, Rotterdam 1990",
+        "title": "Mate along open lines"
     },
     "ex1-7": {
-        "fen": "r2k1n2/ppp1qppp/2np2b1/8/8/2NP1N2/PPP2PPP/R1BQR1K1 w - - 0 1",
+        "fen": "r1n3k1/pp2q2p/2ppr1pQ/4p3/8/2N4R/PPP3PP/5RK1 w - - 0 1",
         "lines": [
             [
                 "Rf8+",
@@ -376,15 +387,17 @@
                 "Qxh7#"
             ]
         ],
-        "to_move": "White"
+        "to_move": "White",
+        "game": "J. Blackburne \u2013 W. Steinitz, London 1883",
+        "title": "The queen + rook battery"
     },
     "ex1-8": {
-        "fen": "4rr1k/pp3p1p/2p3p1/3p1p2/2bP4/2P3Q1/PP3PPP/R1B1R1K1 w - - 0 1",
+        "fen": "4rr1k/p4pb1/5R1p/1p3q2/3p4/3P2R1/PP1Q2BP/7K w - - 0 1",
         "lines": [
             [
                 "Qxh6+",
-                "Kxh6",
-                "Rxh6#"
+                "Bxh6",
+                "Rh6#"
             ],
             [
                 "Qxh6+",
@@ -392,26 +405,34 @@
                 "Rxg7#"
             ]
         ],
-        "to_move": "White"
+        "to_move": "White",
+        "game": "E. Lobron \u2013 S. Bouaziz, Hanover 1983",
+        "title": "Mate along open lines"
     },
     "ex1-9": {
-        "fen": "r2r2k1/pppn1ppp/6n1/3P4/1p6/2P1N3/PP3PPP/R1BQR1K1 w - - 0 1",
+        "fen": "r4r1k/ppn4p/3p1N2/4P3/3pPN2/5K2/PPP5/6R1 w - - 0 1",
         "lines": [
             [
                 "Ng6+",
                 "hxg6",
-                "Rh3#"
+                "Rh1+",
+                "Kg7",
+                "Rh7#"
             ],
             [
                 "Ng6+",
                 "Kg7",
-                "Nxf8+"
+                "Nxf8+",
+                "Kxf8",
+                "Nxh7+"
             ]
         ],
-        "to_move": "White"
+        "to_move": "White",
+        "game": "J. Loewenthal \u2013 A. Anderssen, London 1851",
+        "title": "The Arabian mate"
     },
     "ex1-10": {
-        "fen": "qr4k1/5ppp/p1p5/3p4/3PnQ2/P1P5/BP3PPP/4RRK1 b - - 0 1",
+        "fen": "k1r5/1p4pq/p7/5n2/3nQ3/P7/RPP2PPP/2B2RK1 b - - 0 1",
         "lines": [
             [
                 "Ng3",
@@ -420,7 +441,11 @@
                 "Kh1",
                 "Qxh2+",
                 "Kxh2",
-                "Rh8+"
+                "Rh8+",
+                "Bh6",
+                "Rxh6+",
+                "Qh4",
+                "Rxh4#"
             ],
             [
                 "Ng3",
@@ -428,10 +453,12 @@
                 "Nde2#"
             ]
         ],
-        "to_move": "Black"
+        "to_move": "Black",
+        "game": "N.N. \u2013 P. Morphy, New Orleans 1857",
+        "title": "Anastasia's mate"
     },
     "ex1-11": {
-        "fen": "5rk1/1p1r1p1p/p1qqbnp1/3p4/1P6/P1N1P1QP/1P3P2/R3R1K1 w - - 0 1",
+        "fen": "5r1k/1p1br2p/pqnbpp2/3p4/3P4/P1NQ1N2/1PB2PPP/R3R1K1 w - - 0 1",
         "lines": [
             [
                 "Nxd5",
@@ -439,10 +466,12 @@
                 "Rxe7"
             ]
         ],
-        "to_move": "White"
+        "to_move": "White",
+        "game": "Gnauk \u2013 B\u00f6m, Prague 1977",
+        "title": "The queen + bishop battery"
     },
     "ex1-12": {
-        "fen": "1q1rr1k1/pp3ppp/2pb1b2/3p4/3P4/2PB1N2/PP3PPP/R2QR1K1 w - - 0 1",
+        "fen": "2kr1r2/pp1n3p/2p1bp2/8/5B2/8/PP2BP1P/2R1K1R1 w - - 0 1",
         "lines": [
             [
                 "Rxc6+",
@@ -450,7 +479,9 @@
                 "Ba6#"
             ]
         ],
-        "to_move": "White"
+        "to_move": "White",
+        "game": "L. Karlsson \u2013 Rogard, Sweden 1978",
+        "title": "Boden's mate"
     },
     "1-13": {
         "lines": [],
