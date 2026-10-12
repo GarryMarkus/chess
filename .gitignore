@@ -2,6 +2,25 @@
 *.csv
 resources/database/
 
+# Chess GUI metadata & index files (ChessBase, Scid, etc.)
+*.ini
+*.pgi
+*.cbh
+*.cbg
+*.cba
+*.cbp
+*.cbj
+*.cbf
+*.cbtt
+*.si4
+*.sn4
+*.sg4
+*.st4
+
+# Legacy directory aliases / junctions
+PGN Databse
+PGN Databse/
+
 # LaTeX auxiliary & build files
 *.aux
 *.log
@@ -11,13 +30,17 @@ resources/database/
 *.fdb_latexmk
 *.synctex.gz
 
-# Computer vision intermediate crops, squares, and templates
+# Computer vision intermediate crops, squares, scans, and debug images
 tools/squares/
 tools/boards/
 tools/crops/
 tools/piece_templates/*.png
-tools/test_*.png
-tools/sq_*.png
+tools/*.png
+tools/page_check/
+tools/*_source_pages/
+tools/*_pages/
+tools/crops_*/
+tools/ex*_squares/
 test_notation.png
 yusupov_text.txt
 
@@ -32,3 +55,13 @@ __pycache__/
 *.py[cod]
 .venv/
 venv/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.idea/
+.vscode/
+*.swp
+*~

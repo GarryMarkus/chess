@@ -1,0 +1,248 @@
+[Event "Chapter 08: Centralizing the Pieces - King & Bishop in Endgame"]
+[Site "San Sebastian"]
+[Date "1912.??.??"]
+[Round "8.01"]
+[White "S.Tarrasch"]
+[Black "A.Rubinstein"]
+[Result "0-1"]
+[FEN "3r4/1r3kp1/b4p2/p2p4/3b1P2/3P1BP1/P1R2NK1/3R4 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "8"]
+[Section "Theory"]
+[Topic "Centralizing the Bishop & King in the Endgame"]
+
+{ CHAPTER 08: CENTRALIZING THE PIECES
+
+THEORY CONCEPT: KING AND BISHOP CENTRALIZATION IN THE ENDGAME
+
+The dark-squared bishop is occupying a powerful post on d4 in the centre, and its influence can be felt on both wings. Rubinstein very cleverly makes use of this advantage by exchanging rooks to activate his king. [%csl Gd4,Ge5,Gd6][%cal d4b2,d4g1,f7e6] }
+1... Rb2 $1
+{ Black wants to exchange rooks to activate his king in the centre. [%csl Gb2][%cal b7b2] }
+2. Rxb2 { White captures on b2. } 2... Bxb2
+{ Black recaptures with the bishop. } 3. Rd2 { White challenges the bishop. }
+3... Bd4 $1
+{ The bishop returns to its dominant central post on d4. [%csl Gd4] } 4. Nh3 $5
+{ 4.Rc2 would be better. } 4... Ke6 $1
+{ The black king marches forward towards the centre! [%csl Ge6][%cal f7e6] } 5.
+Rc2 { White prepares to contest the c-file. } 5... Kd6 $17
+{ Centralization complete! The king controls vital squares d5, c5, e5. [%csl Gd6,Gd4] }
+6. f5 $5 { White tries to disrupt Black's pawns. } 6... Rc8 $1
+{ Black seizes the c-file. [%csl Gc8][%cal d8c8] } 7. Bd1
+{ White retreats the bishop. } 7... Rxc2+
+{ Exchanging the second pair of rooks. } 8. Bxc2 { White recaptures. } 8... Ke5
+$1
+{ The black king invades deeper into the heart of White's camp! [%csl Ge5][%cal d6e5] }
+9. g4 { White plays a waiting pawn move. } 9... Be3
+{ Controlling key diagonals and restraining White's pieces. } 10. Kf3
+{ White's king is forced onto the defense. } 10... Kd4 $17
+{ The king reaches d4! An absolute monster in the endgame. [%csl Gd4][%cal e5d4] }
+0-1
+
+
+
+[Event "Chapter 08: Centralizing the Pieces - King Invasion"]
+[Site "San Sebastian"]
+[Date "1912.??.??"]
+[Round "8.02"]
+[White "S.Tarrasch"]
+[Black "A.Rubinstein"]
+[Result "0-1"]
+[FEN "8/6p1/b4p2/p2p1P2/3k2P1/3PbK1N/P1B5/8 w - - 0 11"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "8"]
+[Section "Theory"]
+[Topic "King invasion decides the endgame"]
+
+{ The king's invasion of the centre decides the game. Black won this endgame easily.
+
+COACH'S NOTE:
+In the endgame, centralizing your king is paramount! From d4 or e5, a centralized king controls key breakout squares, supports friendly passed pawns, and denies the opponent's pieces any counterplay. [%csl Gd4,Ge3][%cal d4d3,e3c1] }
+11. Ke2 { White tries to defend d3. } 11... Bc1 $1
+{ Black infiltrates with the bishop, completely paralyzing White. [%csl Gc1] }
+12. Kd1 { White's king is driven back. } 12... Bb2 $17
+{ Black dominates the entire board. } 0-1
+
+
+
+[Event "Chapter 08: Centralizing the Pieces - Queen Centralization Save"]
+[Site "Curacao"]
+[Date "1962.??.??"]
+[Round "8.03"]
+[White "P.Keres"]
+[Black "R.Fischer"]
+[Result "1/2-1/2"]
+[FEN "8/p2B3k/1p6/1P6/7K/6Q1/6p1/5q2 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "8"]
+[Section "Theory"]
+[Topic "Queen Centralization Saves the Game"]
+
+{ Sudden centralization of his queen saved White in this famous game!
+Fischer was only expecting 1.Bf5+? Qxf5 2.Qxg2 Qf4+! winning for Black.
+Instead, Keres found the extraordinary 1.Qe5!! dominating the board. [%csl Ge5,Gg3][%cal g3e5] }
+1. Qe5 $3
+{ Sudden queen centralization! Controls e8, g7, f6, e7. [%csl Ge5][%cal g3e5] }
+1... Qh1+ { Fischer gives check. } ( 1... Qf2+
+{ The main defensive try for Black. } 2. Kh3 { King steps up. } 2... g1=Q
+{ Promoting to a queen. } 3. Bf5+ $1 { White forces stalemate motifs! } 3...
+Kh6 { If 3...Qxf5+ 4.Qxf5+ Qg6 5.Qxg6+ Kxg6 6.Kg4= with opposition draw. } 4.
+Qf6+ $1
+{ White's queen remains centralized and relentlessly checking. [%csl Qf6] }
+4... Kh5 { King forced to h5. } 5. Bg6+ $1 { Deflection! } 5... Qxg6
+{ Black must take. } 6. Qg5+ $3
+{ Stalemate sacrifice! 6...Kxg5 is stalemate! [%csl Gg5] } ) 2. Bh3
+{ White blocks the check. } 2... Qxh3+ { Black captures on h3. } 3. Kxh3
+{ Recapture. } 3... g1=Q { Black queens the pawn. } 4. Qe7+ $1
+{ Perpetual check or queen trade. [%csl Ge7] } 4... Kh8 { King moves away. } 5.
+Qf8+ { Continuous checks. } 5... Kh7 { King moves. } 6. Qf7+ $10
+{ 6...Qg7 7.Qxg7+ Kxg7 8.Kg3 Kf6 9.Kf4!= with the opposition, drawn pawn ending. }
+1/2-1/2
+
+
+
+[Event "Chapter 08: Centralizing the Pieces - Tactical Centralization"]
+[Site "Kecskemet"]
+[Date "1927.??.??"]
+[Round "8.04"]
+[White "A.Nimzowitsch"]
+[Black "V.Vukovic"]
+[Result "1-0"]
+[FEN "4r1k1/7p/2q5/2p1pQ2/8/P7/6PP/2R4K w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "8"]
+[Section "Theory"]
+[Topic "Tactical Motifs in the Struggle for the Centre"]
+
+{ The black queen on c6 is very active. White exploits tactical motifs to win the struggle in the centre and establish absolute domination. [%csl Gh5,Gc5][%cal f5h5,c1c5] }
+1. Qh5 $1
+{ Threatening to win a pawn after 2.Rxc5 Qxc5 3.Qxe8+. [%csl Gh5][%cal f5h5] }
+1... Re7 { Black protects e8 and defends. } 2. Rd1 $1
+{ Intending Rd8+. [%cal d1d8] } 2... Qg6
+{ Black offers a queen trade to relieve pressure. } 3. Qf3 $1
+{ Intending Qf8+. [%cal f3f8] } 3... Kg7
+{ King moves away from the back rank. } 4. Qd5 $3
+{ The culmination of White's plan: absolute queen centralization! [%csl Gd5][%cal f3d5] }
+1-0
+
+
+
+[Event "Chapter 08: Centralizing the Pieces - Queen Domination"]
+[Site "Kecskemet"]
+[Date "1927.??.??"]
+[Round "8.05"]
+[White "A.Nimzowitsch"]
+[Black "V.Vukovic"]
+[Result "1-0"]
+[FEN "8/4r1kp/6q1/2pQp3/8/P7/6PP/3R3K b - - 0 4"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "8"]
+[Section "Theory"]
+[Topic "Centralized Queen Dominating the Board"]
+
+{ Now compare this position with Diagram 8-4! White's queen has taken command of the ideal central square d5, from which she radiates power in all directions. [%csl Gd5,Gc5,Ge5][%cal d5c5,d5e5] }
+4... Qh5 { Black's queen tries to find an outpost on the flank. } 5. Rd3 $1
+{ White prepares Rg3. [%cal d1d3,d3g3] } 5... Qf7 { Black's queen retreats. }
+6. Rg3+ { Check, driving the king into the corner. } 6... Kh8
+{ King steps aside. } 7. Qxc5 $1
+{ Capturing the c5-pawn while keeping total control. [%csl Gc5] } 7... Qf1+
+{ Spite check. } 8. Qg1 { White calmly blocks. } 8... Rf7 { Rook defends. } 9.
+h3 { Loft for the king. } 9... e4
+{ Black pushes the passed pawn in desperation. } 10. Kh2 $16
+{ King steps to safety. White won easily in the endgame. } 1-0
+
+
+
+[Event "Chapter 08: Centralizing the Pieces - Pillsbury's Strategy"]
+[Site "Paris"]
+[Date "1900.??.??"]
+[Round "8.06"]
+[White "H.Pillsbury"]
+[Black "G.Marco"]
+[Result "1-0"]
+[FEN "rn1q1rk1/pbp1bppp/1p3n2/3pN1B1/3P4/2NBP3/PP3PPP/R2QK2R b KQ - 0 9"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "8"]
+[Section "Theory"]
+[Topic "Posting up a Knight on e5"]
+
+{ PILLSBURY'S FAVOURITE STRATEGY: 'POSTING UP'
+
+1.d4 d5 2.c4 e6 3.Nc3 Nf6 4.Bg5 Be7 5.e3 O-O 6.Nf3 b6 7.Bd3 Bb7 8.cxd5 exd5 9.Ne5
+The knight is supported first by d4 and later by f4. A knight in the centre commands 8 squares and serves as the pivot for kingside assault. [%csl Ge5,Gd4,Gf4][%cal f2f4,e5d7] }
+9... Nbd7 { Developing the knight. } 10. f4 $1
+{ Anchoring the e5-knight permanently with the f-pawn! [%csl Gf4,Ge5] } 10...
+c5 { Challenging the d4-pawn. } 11. O-O $1
+{ White completes kingside development. } 11... c4 $2
+{ A fatal mistake! Releasing central tension frees White's hands on the kingside. }
+12. Bc2 { Bishop retreats safely along the b1-h7 diagonal. } 12... a6
+{ Black prepares queenside expansion. } 13. Qf3 $1
+{ Controls e4 and eyes the kingside. [%csl Qf3][%cal d1f3,f3h3] } 13... b5
+{ Black continues on the flank. } 14. Qh3 $1
+{ Directly threatening h7 and e7. [%csl Qh3][%cal f3h3] } 14... g6
+{ Weakening the dark squares around the king. } 1-0
+
+
+
+[Event "Chapter 08: Centralizing the Pieces - Opening Lines"]
+[Site "Paris"]
+[Date "1900.??.??"]
+[Round "8.07"]
+[White "H.Pillsbury"]
+[Black "G.Marco"]
+[Result "1-0"]
+[FEN "r2q1rk1/1b1nbp1p/p4np1/1p1pN1B1/2pP1P2/2N1P2Q/PPB3PP/R4RK1 w - - 0 15"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "8"]
+[Section "Theory"]
+[Topic "Sacrificial Breakthrough from Central Outpost"]
+
+{ White uses the dominant outpost on e5 to blast open lines against the black king.
+If 14...Nxe5?, then 15.dxe5! Ne4 16.Nxe4 dxe4 17.Rad1 Qe8 18.Bxe7 Qxe7 19.Rd7 wins. [%csl Gf5,Ge5][%cal f4f5,e5d7] }
+15. f5 $1 { White opens lines for the attack! [%csl Gf5][%cal f4f5] } 15... b4
+{ Counter-attacking White's knight. } 16. fxg6 $1 { Opening the f-file. } 16...
+hxg6 { Black recaptures. } 17. Qh4 $1
+{ Setting up devastating pins along the f-file. [%csl Qh4] } 17... bxc3
+{ Black grabs the knight on c3. } 18. Nxd7 $1
+{ Liquidating Black's defensive knight! } 18... Qxd7 { Queen recaptures. } 19.
+Rxf6 $3
+{ Crushing exchange sacrifice destroying Black's defense! [%csl Rf6][%cal f1f6] }
+19... a5 { Black has no defense. } 20. Raf1 $1
+{ Doubling rooks on the open f-file. [%cal a1f1] } 20... Ra6
+{ Desperation defense. } 1-0
+
+
+
+[Event "Chapter 08: Centralizing the Pieces - Finishing Blow"]
+[Site "Paris"]
+[Date "1900.??.??"]
+[Round "8.08"]
+[White "H.Pillsbury"]
+[Black "G.Marco"]
+[Result "1-0"]
+[FEN "5rk1/1b1qbp2/r4Rp1/p2p2B1/2pP3Q/2p1P3/PPB3PP/5RK1 w - - 2 21"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "8"]
+[Section "Theory"]
+[Topic "Decisive Breakthrough on the Kingside"]
+
+{ The final breakthrough! The knight on e5 commanded the entire board, immobilized Black's pieces, and paved the way for this devastating sacrifice. [%csl Gg6,Gf8][%cal c2g6,f6f8] }
+21. Bxg6 $3 { Decisive breakthrough sacrifice! [%csl Gg6][%cal c2g6] } 21...
+fxg6 { Black must take. } 22. Rxf8+ $1 { White captures the rook with check. }
+22... Bxf8 { Bishop takes back. } 23. Rxf8+ $3
+{ Second rook sacrifice delivers the knockout punch! [%csl Gf8][%cal f1f8] }
+23... Kxf8
+{ Black king must capture: 23...Kxf8 24.Qh8+ Kf7 25.Qh7+ Ke8 26.Qxd7+ 1-0. }
+24. Qh8+ $1 { King hunt begins. } 24... Kf7 { King moves. } 25. Qh7+ $1
+{ Drive king to e8. } 25... Ke8 { King steps back. } 26. Qxd7+ $18
+{ White wins the queen with unstoppable mate to follow. } 1-0
+
+
+

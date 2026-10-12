@@ -1,0 +1,1225 @@
+[Event "Chapter 09: Mate in Two Moves - Short Calculation"]
+[Site "USA"]
+[Date "1859.??.??"]
+[Round "9.01"]
+[White "S.Loyd"]
+[Black "Study"]
+[Result "1-0"]
+[FEN "2brrb2/p7/p7/7Q/1p1kpPp1/1P1pN1P1/3K4/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "9"]
+[Section "Theory"]
+[Topic "Calculating short variations - Complete Zugzwang"]
+
+{ CHAPTER 09: MATE IN TWO MOVES
+
+THEORY CONCEPT: CALCULATING SHORT VARIATIONS
+
+The aim of this lesson is to improve your calculation of short variations. It is more important to find a lot of options in the first few moves than to calculate long variations. Most mistakes occur in the early moves in variations.
+
+You must develop your skill at calculating short variations, while at the same time taking into account the possibilities available to your opponent. This skill should reduce blunders.
+
+Samuel Loyd's masterpiece illustrates complete zugzwang where all 15 black legal replies lead to mate on move two! [%csl Gh5,Gd4,Ge3][%cal h5a5,e3d5] }
+1. Qa5 $1
+{ White puts Black in absolute zugzwang! Black has no checks and every single move allows mate. [%csl Ga5,Rd4][%cal a5d5,e3f5] }
+1... Bd7 { Black develops bishop. [%cal c8d7] } ( 1... Be6
+{ Blocking e-file. [%cal c8e6] } 2. Qe5# { Checkmate! [%csl Re5][%cal a5e5] } )
+( 1... Bf5 { Counter-attacking. [%cal c8f5] } 2. Nxf5#
+{ Checkmate! [%csl Rf5][%cal e3f5] } ) ( 1... Bc5
+{ Controlling a1-h8 diagonal. [%cal f8c5] } 2. Qa1#
+{ Checkmate from afar! [%csl Ra1][%cal a5a1] } ) ( 1... Rd5
+{ Interposing rook. [%cal d8d5] } 2. Qxd5# { Checkmate! [%csl Rd5][%cal a5d5] }
+) 2. Qd5# { Checkmate! [%csl Rd5][%cal a5d5] } 1-0
+
+
+
+[Event "Chapter 09: Mate in Two Moves - Cornering the King"]
+[Site "England"]
+[Date "1902.??.??"]
+[Round "9.02"]
+[White "J.Abbott"]
+[Black "Study"]
+[Result "1-0"]
+[FEN "8/7B/5Q2/6p1/6k1/8/5K2/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "9"]
+[Section "Theory"]
+[Topic "Calculating short variations - King net"]
+
+{ Positions with few pieces are basically simpler, but it often happens that, even after thinking for a long time, one does not see the solution. When that happens, you have to check out every possible move. [%csl Gf6,Gh7,Rg4][%cal f6h8,h7f5] }
+1. Qh8 $1
+{ A quiet geometric retreat to the corner, cutting off all escape paths. [%csl Gh8][%cal h8d4,h7f5] }
+1... Kf4 { King ventures into the center. [%cal g4f4] } ( 1... Kh4
+{ King steps to the h-file. [%cal g4h4] } 2. Bf5#
+{ Checkmate by bishop! [%csl Rf5][%cal h7f5] } ) ( 1... Kh3
+{ King steps toward White's camp. [%cal g4h3] } 2. Bf5#
+{ Checkmate! [%csl Rf5][%cal h7f5] } ) ( 1... Kh5
+{ King retreats to h5. [%cal g4h5] } 2. Bf5#
+{ Checkmate! [%csl Rf5][%cal h7f5] } ) 2. Qd4#
+{ Checkmate! [%csl Rd4][%cal h8d4] } 1-0
+
+
+
+[Event "Chapter 09: Mate in Two Moves - Anticipating Underpromotion"]
+[Site "Israel"]
+[Date "1978.??.??"]
+[Round "9.03"]
+[White "Y.Afek"]
+[Black "Study"]
+[Result "1-0"]
+[FEN "8/8/8/4Q3/8/6R1/2n1pkBK/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "9"]
+[Section "Theory"]
+[Topic "Calculating short variations - Underpromotion defenses"]
+
+{ Here are another six positions with mate in two moves to warm up with. To find the solutions here, you need a little imagination (or a lot of patience). [%csl Gg3,Ge5,Rf2][%cal g3d3,e5g3] }
+1. Rd3 $1
+{ Preparing mate while guarding the second rank. [%csl Gd3][%cal d3d2,e5g3] }
+1... Ke1 { King tries to escape to e1. [%cal f2e1] } ( 1... e1=N
+{ Tricky underpromotion to knight! [%cal e2e1] } 2. Rd2#
+{ White checkmates with the rook on d2! [%csl Rd2][%cal d3d2] } ) ( 1... e1=Q
+{ Promoting to queen. [%cal e2e1] } 2. Rf3#
+{ Checkmate! [%csl Rf3][%cal d3f3] } ) 2. Qg3#
+{ Checkmate! [%csl Rg3][%cal e5g3] } 1-0
+
+
+
+[Event "Chapter 09: Mate in Two Moves - Discovered Battery"]
+[Site "USSR"]
+[Date "1959.??.??"]
+[Round "9.04"]
+[White "A.Gurvitch"]
+[Black "Study"]
+[Result "1-0"]
+[FEN "7R/K7/8/k7/Pp6/1r6/8/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "9"]
+[Section "Theory"]
+[Topic "Calculating short variations - Geometric rook mates"]
+
+{ White must construct an inescapable cage around the black king. [%csl Gh8,Ga7,Ra5][%cal h8a8,a7b6] }
+1. Ra8 $1 { Setting up an unmasking file battery. [%csl Ga8][%cal a7b6,a7b7] }
+1... Kxa4 { King captures the pawn. [%cal a5a4] } ( 1... Rb1
+{ Rook tries a distant check. [%cal b3b1] } 2. Kb7#
+{ Discovered mate along the a-file! [%csl Rb7,Ra8][%cal a7b7,a8a5] } ) 2. Kb6#
+{ Discovered checkmate by the king unmasking the rook! [%csl Rb6,Ra8][%cal a7b6,a8a4] }
+1-0
+
+
+
+[Event "Chapter 09: Mate in Two Moves - King Discovered Check"]
+[Site "USSR"]
+[Date "1987.??.??"]
+[Round "9.05"]
+[White "V.Chepizhny"]
+[Black "Study"]
+[Result "1-0"]
+[FEN "8/8/8/8/8/3n1N2/8/3Q1K1k w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "9"]
+[Section "Theory"]
+[Topic "Calculating short variations - Discovered check with the king"]
+
+{ White's queen on d1 and king on f1 form a unique horizontal battery. How can White unmask it decisively? [%csl Gd1,Gf1,Rh1][%cal d1b1,f1f2] }
+1. Qb1 $1
+{ Switching to b1 to create a 1st-rank unmasking battery! [%csl Gb1][%cal f1f2,b1h7] }
+1... Nf4 { Knight tries to flee. [%cal d3f4] } ( 1... Nb2
+{ Knight interposes on the 1st rank. [%cal d3b2] } 2. Qh7#
+{ Checkmate on the h-file! [%csl Rh7][%cal b1h7] } ) 2. Kf2#
+{ Discovered checkmate by king unmasking queen along the 1st rank! [%csl Rf2,Rb1][%cal f1f2,b1h1] }
+1-0
+
+
+
+[Event "Chapter 09: Mate in Two Moves - Corner Queen Decoy"]
+[Site "USA"]
+[Date "1881.??.??"]
+[Round "9.06"]
+[White "S.Loyd"]
+[Black "Study"]
+[Result "1-0"]
+[FEN "8/8/7p/4K1kb/8/7R/7Q/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "9"]
+[Section "Theory"]
+[Topic "Calculating short variations - Geometric precision"]
+
+{ White must precisely triangulate the queen to coordinate with rook and king. [%csl Gh2,Gh3,Rg5][%cal h2a2,a2g8] }
+1. Qa2 $1
+{ Switching the queen to the long diagonal and a-file. [%csl Ga2][%cal a2g8,a2g2] }
+1... Bg4 { Bishop blocks g-file. [%cal h5g4] } ( 1... Bg6
+{ Bishop retreats to g6. [%cal h5g6] } 2. Qg2#
+{ Checkmate on g2! [%csl Rg2][%cal a2g2] } ) 2. Qg8#
+{ Checkmate along the 8th rank! [%csl Rg8][%cal a2g8] } 1-0
+
+
+
+[Event "Chapter 09: Mate in Two Moves - Trapped Corner King"]
+[Site "Vienna"]
+[Date "1881.??.??"]
+[Round "9.07"]
+[White "S.Schett"]
+[Black "Study"]
+[Result "1-0"]
+[FEN "8/1Q6/8/1p6/Np6/Nk6/8/1K6 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "9"]
+[Section "Theory"]
+[Topic "Calculating short variations - Sacrificial deflection"]
+
+{ Black's king is cornered on b3. White offers queen sacrifice to force mate. [%csl Gb7,Ga4,Rb3][%cal b7a6,a4c5] }
+1. Qa6 $1
+{ Stunning queen sacrifice leaving Black completely helpless! [%csl Ga6][%cal a6a3,a4c5] }
+1... Kxa3 { King captures the knight. [%cal b3a3] } ( 1... bxa3
+{ Pawn captures knight. [%cal b4a3] } 2. Qxb5#
+{ Checkmate! [%csl Rb5][%cal a6b5] } ) ( 1... bxa4
+{ Pawn captures knight on a4. [%cal b5a4] } 2. Qd3#
+{ Checkmate! [%csl Rd3][%cal a6d3] } ) 2. Nc5#
+{ Checkmate by knight! [%csl Rc5][%cal a4c5] } 1-0
+
+
+
+[Event "Chapter 09: Mate in Two Moves - Dominating the Outpost"]
+[Site "Netherlands"]
+[Date "1967.??.??"]
+[Round "9.08"]
+[White "M.Lokker"]
+[Black "Study"]
+[Result "1-0"]
+[FEN "8/8/8/k1P5/N6Q/8/2n1B3/7K w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "9"]
+[Section "Theory"]
+[Topic "Calculating short variations - Domination"]
+
+{ In all the positions in the test, you have to find mate in two moves. There is only one single way to achieve mate in two moves. Check out all your opponent's replies with great care! [%csl Ga4,Gh4,Ra5][%cal a4b2,h4d8] }
+1. Nb2 $1
+{ Repositioning knight to guard key squares. [%csl Gb2][%cal h4d8,h4a4] } 1...
+Nb4 { Knight counters by jumping to b4. [%cal c2b4] } ( 1... Nd4
+{ Knight moves to d4. [%cal c2d4] } 2. Qe1#
+{ Checkmate! [%csl Re1][%cal h4e1] } ) ( 1... Ne3
+{ Knight tries e3. [%cal c2e3] } 2. Qa4# { Checkmate! [%csl Ra4][%cal h4a4] } )
+2. Qd8# { Checkmate! [%csl Rd8][%cal h4d8] } 1-0
+
+
+
+[Event "Chapter 09: Book Exercises"]
+[Site "USSR"]
+[Date "1964.??.??"]
+[Round "Ex 9.01"]
+[White "A.Grin"]
+[Black "Study"]
+[Result "1-0"]
+[FEN "7Q/1b5P/8/8/6R1/8/8/K6k w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov"]
+[Difficulty "*"]
+[Points "1"]
+
+{ Ex. 9-1 (*): White to play and mate in two (1 point). } 1. Qa8 $3
+{ Pinning the bishop along the long diagonal! [%csl Ga8][%cal a8h1,h7h8] } 1...
+Bg2 { Bishop interposes. [%cal b7g2] } ( 1... Bxa8
+{ Capturing the queen. [%cal b7a8] } 2. h8=Q#
+{ Promotion to queen delivers checkmate! [%csl Rh8][%cal h7h8] } ) ( 1... Kh2
+{ King flees. [%cal h1h2] } 2. h8=Q# { Checkmate! [%csl Rh8][%cal h7h8] } ) 2.
+Qxg2# { Checkmate! (1 point). [%csl Rg2][%cal a8g2] } 1-0
+
+
+
+[Event "Chapter 09: Book Exercises"]
+[Site "Hungary"]
+[Date "1932.??.??"]
+[Round "Ex 9.02"]
+[White "L.Talaber"]
+[Black "Study"]
+[Result "1-0"]
+[FEN "8/8/3B4/8/8/3Pk1p1/2K3Q1/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov"]
+[Difficulty "*"]
+[Points "1"]
+
+{ Ex. 9-2 (*): White to play and mate in two (1 point). } 1. Be7 $1
+{ Clearing the d-file and preparing queen infiltration. [%csl Ge7][%cal g2e4] }
+1... Kf4 { King tries f4. [%cal e3f4] } ( 1... Kd4
+{ King tries d4. [%cal e3d4] } 2. Qe4# { Checkmate! [%csl Re4][%cal g2e4] } )
+2. Qe4# { Checkmate! (1 point). [%csl Re4][%cal g2e4] } 1-0
+
+
+
+[Event "Chapter 09: Book Exercises"]
+[Site "Hungary"]
+[Date "1928.??.??"]
+[Round "Ex 9.03"]
+[White "E.Szentgyörgyi"]
+[Black "Study"]
+[Result "1-0"]
+[FEN "8/8/8/8/8/2N1p1K1/6B1/2B1r1k1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov"]
+[Difficulty "*"]
+[Points "1"]
+
+{ Ex. 9-3 (*): White to play and mate in two (1 point). } 1. Ba3 $1
+{ Quiet retreat along the c1-a3 diagonal. [%csl Ga3][%cal a3c5,c3e2] } 1... e2
+{ Pawn push. [%cal e3e2] } ( 1... Rc1 { Rook captures bishop. [%cal e1c1] } 2.
+Ne2# { Knight delivers checkmate! [%csl Re2][%cal c3e2] } ) 2. Bc5#
+{ Checkmate! (1 point). [%csl Rc5][%cal a3c5] } 1-0
+
+
+
+[Event "Chapter 09: Book Exercises"]
+[Site "Germany"]
+[Date "1925.??.??"]
+[Round "Ex 9.04"]
+[White "T.Schönberger"]
+[Black "Study"]
+[Result "1-0"]
+[FEN "8/8/8/8/8/5K2/1QBk4/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov"]
+[Difficulty "*"]
+[Points "1"]
+
+{ Ex. 9-4 (*): White to play and mate in two (1 point). } 1. Ba4+ $1
+{ Unmasking queen and controlling escape route. [%csl Ga4][%cal a4b5,b2e2] }
+1... Kd3 { King steps to d3. [%cal d2d3] } ( 1... Ke1
+{ King steps to e1. [%cal d2e1] } 2. Qe2# { Checkmate! [%csl Re2][%cal b2e2] }
+) 2. Bb5# { Checkmate! (1 point). [%csl Rb5][%cal a4b5] } 1-0
+
+
+
+[Event "Chapter 09: Book Exercises"]
+[Site "USSR"]
+[Date "1929.??.??"]
+[Round "Ex 9.05"]
+[White "A.Lebedev"]
+[Black "Study"]
+[Result "1-0"]
+[FEN "B1n5/5RK1/4k3/4p3/8/8/8/3R4 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov"]
+[Difficulty "*"]
+[Points "1"]
+
+{ Ex. 9-5 (*): White to play and mate in two (1 point). } 1. Be4 $1
+{ Dominating the center. [%csl Ge4][%cal f7f6,e4d5] } 1... Ne7
+{ Knight defense. [%cal c8e7] } ( 1... Nd6 { Knight to d6. [%cal c8d6] } 2.
+Bd5# { Checkmate! [%csl Rd5][%cal e4d5] } ) ( 1... Nb6
+{ Knight to b6. [%cal c8b6] } 2. Bf5# { Checkmate! [%csl Rf5][%cal e4f5] } ) 2.
+Rf6# { Checkmate! (1 point). [%csl Rf6][%cal f7f6] } 1-0
+
+
+
+[Event "Chapter 09: Book Exercises"]
+[Site "Russia"]
+[Date "1909.??.??"]
+[Round "Ex 9.06"]
+[White "D.Uljanov"]
+[Black "Study"]
+[Result "1-0"]
+[FEN "2nR4/Q3b3/8/1Pppk3/8/2P2K1B/8/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov"]
+[Difficulty "*"]
+[Points "1"]
+
+{ Ex. 9-6 (*): White to play and mate in two (1 point). } 1. Rd6 $1
+{ Decisive rook sacrifice threatening Re6#. [%csl Gd6][%cal d6e6] } 1... Nxa7
+{ Knight takes queen. [%cal c8a7] } ( 1... Kxd6
+{ King captures rook. [%cal e5d6] } 2. Qb8#
+{ Checkmate! [%csl Rb8][%cal a7b8] } ) ( 1... Bxd6
+{ Bishop captures rook. [%cal e7d6] } 2. Qg7#
+{ Checkmate! [%csl Rg7][%cal a7g7] } ) 2. Re6#
+{ Checkmate! (1 point). [%csl Re6][%cal d6e6] } 1-0
+
+
+
+[Event "Chapter 09: Book Exercises"]
+[Site "Italy"]
+[Date "1921.??.??"]
+[Round "Ex 9.07"]
+[White "A.Bottachi"]
+[Black "Study"]
+[Result "1-0"]
+[FEN "k7/P7/1P1NpP2/1p2q3/4NR2/5B2/4K3/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov"]
+[Difficulty "*"]
+[Points "1"]
+
+{ Ex. 9-7 (*): White to play and mate in two (1 point). } 1. Rg4 $1
+{ Rook slides along the 4th rank, threatening Rg8#. [%csl Gg4][%cal g4g8] }
+1... b4 { Pawn push. [%cal b5b4] } ( 1... Qc5 { Queen interposes. [%cal e5c5] }
+2. Nxc5# { Checkmate! [%csl Rc5][%cal e4c5] } ) ( 1... Qg5
+{ Queen tries g5. [%cal e5g5] } 2. Nxg5# { Checkmate! [%csl Rg5][%cal e4g5] } )
+2. Rg8# { Checkmate! (1 point). [%csl Rg8][%cal g4g8] } 1-0
+
+
+
+[Event "Chapter 09: Book Exercises"]
+[Site "USA"]
+[Date "1923.??.??"]
+[Round "Ex 9.08"]
+[White "H.Bettman"]
+[Black "Study"]
+[Result "1-0"]
+[FEN "br1n4/BkP2n2/2R5/3R4/8/K2B4/8/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov"]
+[Difficulty "*"]
+[Points "1"]
+
+{ Ex. 9-8 (*): White to play and mate in two (1 point). } 1. Rd7 $1
+{ Cutting off the black pieces. [%csl Gd7][%cal c7b8] } 1... Kxc6
+{ King captures rook. [%cal b7c6] } ( 1... Kc8
+{ King steps to c8. [%cal b7c8] } 2. cxd8=Q#
+{ Promotion to queen delivers checkmate! [%csl Rd8][%cal c7d8] } ) ( 1... Kxa7
+{ King captures bishop. [%cal b7a7] } 2. c8=N#
+{ Underpromotion to knight checkmates! [%csl Rc8][%cal c7c8] } ) 2. cxb8=N#
+{ Underpromotion to knight checkmates! (1 point). [%csl Rb8][%cal c7b8] } 1-0
+
+
+
+[Event "Chapter 09: Book Exercises"]
+[Site "Netherlands"]
+[Date "1918.??.??"]
+[Round "Ex 9.09"]
+[White "G.Wennik"]
+[Black "Study"]
+[Result "1-0"]
+[FEN "5Q2/3N4/2K1k2r/7b/4P3/8/8/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov"]
+[Difficulty "*"]
+[Points "1"]
+
+{ Ex. 9-9 (*): White to play and mate in two (1 point). } 1. Kc7 $1
+{ King walks into the fray to create mating net. [%csl Gc7][%cal f8e8,f8f6] }
+1... Bg4 { Bishop tries g4. [%cal h5g4] } ( 1... Bf7
+{ Bishop retreats to f7. [%cal h5f7] } 2. Qd6#
+{ Checkmate! [%csl Rd6][%cal f8d6] } ) ( 1... Rg6
+{ Rook moves to g6. [%cal h6g6] } 2. Qe8# { Checkmate! [%csl Re8][%cal f8e8] }
+) 2. Qe8# { Checkmate! (1 point). [%csl Re8][%cal f8e8] } 1-0
+
+
+
+[Event "Chapter 09: Book Exercises"]
+[Site "Germany"]
+[Date "1960.??.??"]
+[Round "Ex 9.10"]
+[White "W.Speckmann"]
+[Black "Study"]
+[Result "1-0"]
+[FEN "4Q3/8/8/6rR/4N1k1/4K1p1/8/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov"]
+[Difficulty "*"]
+[Points "1"]
+
+{ Ex. 9-10 (*): White to play and mate in two (1 point). } 1. Qg8 $1
+{ Pinning the black rook along the g-file! [%csl Gg8][%cal h5g5,e4f6] } 1...
+Kf5 { King tries f5. [%cal g4f5] } ( 1... Rxg8
+{ Rook captures queen. [%cal g5g8] } 2. Nf6#
+{ Checkmate! [%csl Rf6][%cal e4f6] } ) ( 1... Kxh5
+{ King captures rook. [%cal g4h5] } 2. Qxg5#
+{ Checkmate! [%csl Rg5][%cal g8g5] } ) 2. Rxg5#
+{ Checkmate! (1 point). [%csl Rg5][%cal h5g5] } 1-0
+
+
+
+[Event "Chapter 09: Book Exercises"]
+[Site "USA"]
+[Date "1885.??.??"]
+[Round "Ex 9.11"]
+[White "S.Loyd"]
+[Black "Study"]
+[Result "1-0"]
+[FEN "5Q2/5B1k/6r1/6p1/6N1/6K1/8/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov"]
+[Difficulty "*"]
+[Points "1"]
+
+{ Ex. 9-11 (*): White to play and mate in two (1 point). } 1. Qa8 $1
+{ Quiet long-distance retreat setting up unstoppable zugzwang. [%csl Ga8][%cal a8h1,a8g8] }
+1... Rg7 { Rook steps to g7. [%cal g6g7] } ( 1... Kg7
+{ King moves to g7. [%cal h7g7] } 2. Qg8# { Checkmate! [%csl Rg8][%cal a8g8] }
+) ( 1... Rg8 { Rook moves to g8. [%cal g6g8] } 2. Qxg8#
+{ Checkmate! [%csl Rg8][%cal a8g8] } ) 2. Qh1#
+{ Checkmate from h1! (1 point). [%csl Rh1][%cal a8h1] } 1-0
+
+
+
+[Event "Chapter 09: Book Exercises"]
+[Site "USSR"]
+[Date "1963.??.??"]
+[Round "Ex 9.12"]
+[White "N.Kosolapov"]
+[Black "Study"]
+[Result "1-0"]
+[FEN "2K4Q/8/2N5/1k6/3B4/8/P6P/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov"]
+[Difficulty "*"]
+[Points "1"]
+
+{ Ex. 9-12 (*): White to play and mate in two (1 point). } 1. Qh3 $1
+{ Subtle queen move guarding b3 and preparing mate. [%csl Gh3][%cal h3d7,h3b3] }
+1... Kxc6 { King captures knight. [%cal b5c6] } ( 1... Ka4
+{ King tries a4. [%cal b5a4] } 2. Qb3# { Checkmate! [%csl Rb3][%cal h3b3] } )
+2. Qd7# { Checkmate! (1 point). [%csl Rd7][%cal h3d7] } 1-0
+
+
+
+[Event "Chapter 09: Mate in Two Moves - Lichess Exercise 01"]
+[Site "https://lichess.org/training/0030b"]
+[Date "2026.10.11"]
+[Round "9.51"]
+[White "White to move"]
+[Black "Puzzle #0030b"]
+[Result "*"]
+[FEN "6k1/5ppp/5n2/pp6/4b1rP/5N1Q/Pq2r1P1/3R2RK w - - 5 33"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "9"]
+[Section "Lichess Exercises"]
+[PuzzleId "0030b"]
+[PuzzleRating "538"]
+[Difficulty "★"]
+[Themes "backRankMate mate mateIn2 middlegame short"]
+
+{ Lichess Tactical Exercise #1
+
+Puzzle ID: 0030b
+Difficulty Rating: 538 (★)
+Themes: backRankMate mate mateIn2 middlegame short
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gd1,Gd8,Rg8,Re8,Rf8,Rh8][%cal Gd1d8] }
+33. Rd8+ { Forcing check! [%csl Gd8][%cal Gd1d8] } 33... Ne8
+{ [%csl Ge8][%cal Gf6e8] } 34. Rxe8#
+{ Checkmate! The king has no escape. [%csl Ge8,Re8][%cal Gd8e8] } *
+
+
+
+[Event "Chapter 09: Mate in Two Moves - Lichess Exercise 02"]
+[Site "https://lichess.org/training/00SLR"]
+[Date "2026.10.11"]
+[Round "9.52"]
+[White "Black to move"]
+[Black "Puzzle #00SLR"]
+[Result "*"]
+[FEN "rnbqk1nr/ppppbppp/4p3/8/5PP1/5N2/PPPPP2P/RNBQKB1R b KQkq - 0 3"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "9"]
+[Section "Lichess Exercises"]
+[PuzzleId "00SLR"]
+[PuzzleRating "678"]
+[Difficulty "★"]
+[Themes "mate mateIn2 opening short"]
+
+{ Lichess Tactical Exercise #2
+
+Puzzle ID: 00SLR
+Difficulty Rating: 678 (★)
+Themes: mate mateIn2 opening short
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Ge7,Gh4,Re1][%cal Ge7h4] }
+3... Bh4+ { Forcing check! [%csl Gh4][%cal Ge7h4] } 4. Nxh4
+{ [%csl Gh4][%cal Gf3h4] } 4... Qxh4#
+{ Checkmate! The king has no escape. [%csl Gh4,Rh4][%cal Gd8h4] } *
+
+
+
+[Event "Chapter 09: Mate in Two Moves - Lichess Exercise 03"]
+[Site "https://lichess.org/training/00H8a"]
+[Date "2026.10.11"]
+[Round "9.53"]
+[White "White to move"]
+[Black "Puzzle #00H8a"]
+[Result "*"]
+[FEN "5bk1/2R4p/6p1/8/4NP1P/3bP1K1/r7/8 w - - 3 46"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "9"]
+[Section "Lichess Exercises"]
+[PuzzleId "00H8a"]
+[PuzzleRating "801"]
+[Difficulty "★"]
+[Themes "arabianMate endgame mate mateIn2 short"]
+
+{ Lichess Tactical Exercise #3
+
+Puzzle ID: 00H8a
+Difficulty Rating: 801 (★)
+Themes: arabianMate endgame mate mateIn2 short
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Ge4,Gf6,Rg8][%cal Ge4f6] }
+46. Nf6+ { Forcing check! [%csl Gf6][%cal Ge4f6] } 46... Kh8
+{ [%csl Gh8][%cal Gg8h8] } 47. Rxh7#
+{ Checkmate! The king has no escape. [%csl Gh7,Rh7][%cal Gc7h7] } *
+
+
+
+[Event "Chapter 09: Mate in Two Moves - Lichess Exercise 04"]
+[Site "https://lichess.org/training/00Bse"]
+[Date "2026.10.11"]
+[Round "9.54"]
+[White "White to move"]
+[Black "Puzzle #00Bse"]
+[Result "*"]
+[FEN "8/5p2/1R6/6pk/8/3r2PP/5K2/8 w - - 4 41"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "9"]
+[Section "Lichess Exercises"]
+[PuzzleId "00Bse"]
+[PuzzleRating "830"]
+[Difficulty "★"]
+[Themes "endgame mate mateIn2 rookEndgame short"]
+
+{ Lichess Tactical Exercise #4
+
+Puzzle ID: 00Bse
+Difficulty Rating: 830 (★)
+Themes: endgame mate mateIn2 rookEndgame short
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gg3,Gg4,Rh5][%cal Gg3g4] }
+41. g4+ { Forcing check! [%csl Gg4][%cal Gg3g4] } 41... Kh4
+{ [%csl Gh4][%cal Gh5h4] } 42. Rh6#
+{ Checkmate! The king has no escape. [%csl Gh6,Rh6][%cal Gb6h6] } *
+
+
+
+[Event "Chapter 09: Mate in Two Moves - Lichess Exercise 05"]
+[Site "https://lichess.org/training/00VSe"]
+[Date "2026.10.11"]
+[Round "9.55"]
+[White "Black to move"]
+[Black "Puzzle #00VSe"]
+[Result "*"]
+[FEN "6nr/1pN2ppp/p2Qbk2/4p3/3Bq3/8/PP2BPPP/5K1R b - - 0 19"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "9"]
+[Section "Lichess Exercises"]
+[PuzzleId "00VSe"]
+[PuzzleRating "967"]
+[Difficulty "★"]
+[Themes "mate mateIn2 middlegame short"]
+
+{ Lichess Tactical Exercise #5
+
+Puzzle ID: 00VSe
+Difficulty Rating: 967 (★)
+Themes: mate mateIn2 middlegame short
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Ge4,Gb1,Rf1][%cal Ge4b1] }
+19... Qb1+ { Forcing check! [%csl Gb1][%cal Ge4b1] } 20. Bd1
+{ [%csl Gd1][%cal Ge2d1] } 20... Qxd1#
+{ Checkmate! The king has no escape. [%csl Gd1,Rd1][%cal Gb1d1] } *
+
+
+
+[Event "Chapter 09: Mate in Two Moves - Lichess Exercise 06"]
+[Site "https://lichess.org/training/00OCQ"]
+[Date "2026.10.11"]
+[Round "9.56"]
+[White "Black to move"]
+[Black "Puzzle #00OCQ"]
+[Result "*"]
+[FEN "1rr3k1/5p1p/p5pQ/4p3/4q3/B1P1P3/PP1R1PPP/2KR4 b - - 0 27"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "9"]
+[Section "Lichess Exercises"]
+[PuzzleId "00OCQ"]
+[PuzzleRating "1090"]
+[Difficulty "★"]
+[Themes "mate mateIn2 middlegame queensideAttack sacrifice short"]
+
+{ Lichess Tactical Exercise #6
+
+Puzzle ID: 00OCQ
+Difficulty Rating: 1090 (★)
+Themes: mate mateIn2 middlegame queensideAttack sacrifice short
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gc8,Gc3,Rc1][%cal Gc8c3] }
+27... Rxc3+ { Forcing check! [%csl Gc3][%cal Gc8c3] } 28. bxc3
+{ [%csl Gc3][%cal Gb2c3] } 28... Rb1#
+{ Checkmate! The king has no escape. [%csl Gb1,Rb1][%cal Gb8b1] } *
+
+
+
+[Event "Chapter 09: Mate in Two Moves - Lichess Exercise 07"]
+[Site "https://lichess.org/training/01m5k"]
+[Date "2026.10.11"]
+[Round "9.57"]
+[White "Black to move"]
+[Black "Puzzle #01m5k"]
+[Result "*"]
+[FEN "4r1k1/pp2rp1p/5Rp1/1q6/P7/1P4Q1/5PPP/5RK1 b - - 0 22"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "9"]
+[Section "Lichess Exercises"]
+[PuzzleId "01m5k"]
+[PuzzleRating "1227"]
+[Difficulty "★★"]
+[Themes "attraction endgame mate mateIn2 sacrifice short"]
+
+{ Lichess Tactical Exercise #7
+
+Puzzle ID: 01m5k
+Difficulty Rating: 1227 (★★)
+Themes: attraction endgame mate mateIn2 sacrifice short
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gb5,Gf1,Rg1][%cal Gb5f1] }
+22... Qxf1+ { Forcing check! [%csl Gf1][%cal Gb5f1] } 23. Kxf1
+{ [%csl Gf1][%cal Gg1f1] } 23... Re1#
+{ Checkmate! The king has no escape. [%csl Ge1,Re1][%cal Ge7e1] } *
+
+
+
+[Event "Chapter 09: Mate in Two Moves - Lichess Exercise 08"]
+[Site "https://lichess.org/training/02F1X"]
+[Date "2026.10.11"]
+[Round "9.58"]
+[White "Black to move"]
+[Black "Puzzle #02F1X"]
+[Result "*"]
+[FEN "r2qkr2/ppp4p/5B2/8/3np1bQ/8/PPP2PPP/2KR1B1R b q - 0 13"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "9"]
+[Section "Lichess Exercises"]
+[PuzzleId "02F1X"]
+[PuzzleRating "1232"]
+[Difficulty "★★"]
+[Themes "discoveredAttack mate mateIn2 middlegame queensideAttack short"]
+
+{ Lichess Tactical Exercise #8
+
+Puzzle ID: 02F1X
+Difficulty Rating: 1232 (★★)
+Themes: discoveredAttack mate mateIn2 middlegame queensideAttack short
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gd4,Gb3,Rc1][%cal Gd4b3] }
+13... Nb3+ { Forcing check! [%csl Gb3][%cal Gd4b3] } 14. axb3
+{ [%csl Gb3][%cal Ga2b3] } 14... Qxd1#
+{ Checkmate! The king has no escape. [%csl Gd1,Rd1][%cal Gd8d1] } *
+
+
+
+[Event "Chapter 09: Mate in Two Moves - Lichess Exercise 09"]
+[Site "https://lichess.org/training/00P6j"]
+[Date "2026.10.11"]
+[Round "9.59"]
+[White "White to move"]
+[Black "Puzzle #00P6j"]
+[Result "*"]
+[FEN "r2n2k1/1bq2rpp/1p6/3P4/p3Q3/B3P3/PP3PPP/3R2K1 w - - 0 21"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "9"]
+[Section "Lichess Exercises"]
+[PuzzleId "00P6j"]
+[PuzzleRating "1325"]
+[Difficulty "★★"]
+[Themes "kingsideAttack mate mateIn2 middlegame short"]
+
+{ Lichess Tactical Exercise #9
+
+Puzzle ID: 00P6j
+Difficulty Rating: 1325 (★★)
+Themes: kingsideAttack mate mateIn2 middlegame short
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Ge4,Ge8,Rg8][%cal Ge4e8] }
+21. Qe8+ { Forcing check! [%csl Ge8][%cal Ge4e8] } 21... Rf8
+{ [%csl Gf8][%cal Gf7f8] } 22. Qxf8#
+{ Checkmate! The king has no escape. [%csl Gf8,Rf8][%cal Ge8f8] } *
+
+
+
+[Event "Chapter 09: Mate in Two Moves - Lichess Exercise 10"]
+[Site "https://lichess.org/training/00ROK"]
+[Date "2026.10.11"]
+[Round "9.60"]
+[White "White to move"]
+[Black "Puzzle #00ROK"]
+[Result "*"]
+[FEN "8/p1p2k2/1r2rp2/3p1Q2/2qP2R1/2P4P/6PK/4q3 w - - 0 34"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "9"]
+[Section "Lichess Exercises"]
+[PuzzleId "00ROK"]
+[PuzzleRating "1363"]
+[Difficulty "★★"]
+[Themes "endgame mate mateIn2 short"]
+
+{ Lichess Tactical Exercise #10
+
+Puzzle ID: 00ROK
+Difficulty Rating: 1363 (★★)
+Themes: endgame mate mateIn2 short
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gf5,Gh7,Rf7][%cal Gf5h7] }
+34. Qh7+ { Forcing check! [%csl Gh7][%cal Gf5h7] } 34... Kf8
+{ [%csl Gf8][%cal Gf7f8] } 35. Rg8#
+{ Checkmate! The king has no escape. [%csl Gg8,Rg8][%cal Gg4g8] } *
+
+
+
+[Event "Chapter 09: Mate in Two Moves - Lichess Exercise 11"]
+[Site "https://lichess.org/training/00Bg4"]
+[Date "2026.10.11"]
+[Round "9.61"]
+[White "White to move"]
+[Black "Puzzle #00Bg4"]
+[Result "*"]
+[FEN "3r2k1/1q3ppp/p3p3/Qp1r4/7P/P4P2/1PP3P1/1K1R3R w - - 0 22"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "9"]
+[Section "Lichess Exercises"]
+[PuzzleId "00Bg4"]
+[PuzzleRating "1370"]
+[Difficulty "★★"]
+[Themes "backRankMate endgame mate mateIn2 short xRayAttack"]
+
+{ Lichess Tactical Exercise #11
+
+Puzzle ID: 00Bg4
+Difficulty Rating: 1370 (★★)
+Themes: backRankMate endgame mate mateIn2 short xRayAttack
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Ga5,Gd8,Rg8,Re8,Rf8,Rh8][%cal Ga5d8] }
+22. Qxd8+ { Forcing check! [%csl Gd8][%cal Ga5d8] } 22... Rxd8
+{ [%csl Gd8][%cal Gd5d8] } 23. Rxd8#
+{ Checkmate! The king has no escape. [%csl Gd8,Rd8][%cal Gd1d8] } *
+
+
+
+[Event "Chapter 09: Mate in Two Moves - Lichess Exercise 12"]
+[Site "https://lichess.org/training/009zR"]
+[Date "2026.10.11"]
+[Round "9.62"]
+[White "Black to move"]
+[Black "Puzzle #009zR"]
+[Result "*"]
+[FEN "3Q4/p1p2ppp/4k3/8/5P2/4P3/Prqn2PP/3R1RK1 b - - 0 22"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "9"]
+[Section "Lichess Exercises"]
+[PuzzleId "009zR"]
+[PuzzleRating "1620"]
+[Difficulty "★★"]
+[Themes "discoveredAttack endgame mate mateIn2 short"]
+
+{ Lichess Tactical Exercise #12
+
+Puzzle ID: 009zR
+Difficulty Rating: 1620 (★★)
+Themes: discoveredAttack endgame mate mateIn2 short
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gd2,Gf3,Rg1][%cal Gd2f3] }
+22... Nf3+ { Forcing check! [%csl Gf3][%cal Gd2f3] } 23. Kh1
+{ [%csl Gh1][%cal Gg1h1] } 23... Qxg2#
+{ Checkmate! The king has no escape. [%csl Gg2,Rg2][%cal Gc2g2] } *
+
+
+
+[Event "Chapter 09: Mate in Two Moves - Lichess Exercise 13"]
+[Site "https://lichess.org/training/06oAC"]
+[Date "2026.10.11"]
+[Round "9.63"]
+[White "White to move"]
+[Black "Puzzle #06oAC"]
+[Result "*"]
+[FEN "rn1qk2r/p1b1np1p/1pp3p1/3N4/B2P4/8/PP3PQP/R1B1K3 w Qkq - 1 16"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "9"]
+[Section "Lichess Exercises"]
+[PuzzleId "06oAC"]
+[PuzzleRating "1710"]
+[Difficulty "★★★"]
+[Themes "mate mateIn2 middlegame short"]
+
+{ Lichess Tactical Exercise #13
+
+Puzzle ID: 06oAC
+Difficulty Rating: 1710 (★★★)
+Themes: mate mateIn2 middlegame short
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gd5,Gf6,Re8][%cal Gd5f6] }
+16. Nf6+ { Forcing check! [%csl Gf6][%cal Gd5f6] } 16... Kf8
+{ [%csl Gf8][%cal Ge8f8] } 17. Bh6#
+{ Checkmate! The king has no escape. [%csl Gh6,Rh6][%cal Gc1h6] } *
+
+
+
+[Event "Chapter 09: Mate in Two Moves - Lichess Exercise 14"]
+[Site "https://lichess.org/training/00Se9"]
+[Date "2026.10.11"]
+[Round "9.64"]
+[White "White to move"]
+[Black "Puzzle #00Se9"]
+[Result "*"]
+[FEN "5rk1/pp1n1r2/3p2N1/2pQ4/2P5/4P1P1/qP2KPP1/7R w - - 2 25"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "9"]
+[Section "Lichess Exercises"]
+[PuzzleId "00Se9"]
+[PuzzleRating "1835"]
+[Difficulty "★★★"]
+[Themes "mate mateIn2 middlegame pin short"]
+
+{ Lichess Tactical Exercise #14
+
+Puzzle ID: 00Se9
+Difficulty Rating: 1835 (★★★)
+Themes: mate mateIn2 middlegame pin short
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gg6,Ge7,Rg8][%cal Gg6e7] }
+25. Ne7+ { Forcing check! [%csl Ge7][%cal Gg6e7] } 25... Kg7
+{ [%csl Gg7][%cal Gg8g7] } 26. Qg5#
+{ Checkmate! The king has no escape. [%csl Gg5,Rg5][%cal Gd5g5] } *
+
+
+
+[Event "Chapter 09: Mate in Two Moves - Lichess Exercise 15"]
+[Site "https://lichess.org/training/07syz"]
+[Date "2026.10.11"]
+[Round "9.65"]
+[White "Black to move"]
+[Black "Puzzle #07syz"]
+[Result "*"]
+[FEN "5rk1/p3Rpp1/1p3n1p/3p1qn1/1P1Pp1b1/PN2P1P1/1B1QNP1P/2R3KB b - - 0 26"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "9"]
+[Section "Lichess Exercises"]
+[PuzzleId "07syz"]
+[PuzzleRating "1836"]
+[Difficulty "★★★"]
+[Themes "kingsideAttack mate mateIn2 middlegame short"]
+
+{ Lichess Tactical Exercise #15
+
+Puzzle ID: 07syz
+Difficulty Rating: 1836 (★★★)
+Themes: kingsideAttack mate mateIn2 middlegame short
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gg5,Gh3,Rg1][%cal Gg5h3] }
+26... Nh3+ { Forcing check! [%csl Gh3][%cal Gg5h3] } 27. Kf1
+{ [%csl Gf1][%cal Gg1f1] } 27... Qxf2#
+{ Checkmate! The king has no escape. [%csl Gf2,Rf2][%cal Gf5f2] } *
+
+
+
+[Event "Chapter 09: Mate in Two Moves - Lichess Exercise 16"]
+[Site "https://lichess.org/training/02pdf"]
+[Date "2026.10.11"]
+[Round "9.66"]
+[White "White to move"]
+[Black "Puzzle #02pdf"]
+[Result "*"]
+[FEN "r1b3k1/pp5p/2p3r1/3p4/2Pb3q/3P1R2/PP2Q1B1/R4K2 w - - 0 27"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "9"]
+[Section "Lichess Exercises"]
+[PuzzleId "02pdf"]
+[PuzzleRating "1886"]
+[Difficulty "★★★"]
+[Themes "kingsideAttack mate mateIn2 middlegame short"]
+
+{ Lichess Tactical Exercise #16
+
+Puzzle ID: 02pdf
+Difficulty Rating: 1886 (★★★)
+Themes: kingsideAttack mate mateIn2 middlegame short
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Ge2,Ge8,Rg8][%cal Ge2e8] }
+27. Qe8+ { Forcing check! [%csl Ge8][%cal Ge2e8] } 27... Kg7
+{ [%csl Gg7][%cal Gg8g7] } 28. Qf8#
+{ Checkmate! The king has no escape. [%csl Gf8,Rf8][%cal Ge8f8] } *
+
+
+
+[Event "Chapter 09: Mate in Two Moves - Lichess Exercise 17"]
+[Site "https://lichess.org/training/01JJc"]
+[Date "2026.10.11"]
+[Round "9.67"]
+[White "White to move"]
+[Black "Puzzle #01JJc"]
+[Result "*"]
+[FEN "4k3/4P3/2p1KP1r/2N5/8/8/p7/8 w - - 5 43"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "9"]
+[Section "Lichess Exercises"]
+[PuzzleId "01JJc"]
+[PuzzleRating "2120"]
+[Difficulty "★★★"]
+[Themes "endgame mate mateIn2 quietMove short"]
+
+{ Lichess Tactical Exercise #17
+
+Puzzle ID: 01JJc
+Difficulty Rating: 2120 (★★★)
+Themes: endgame mate mateIn2 quietMove short
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gc5,Ge4,Re8][%cal Gc5e4] }
+43. Ne4 { [%csl Ge4][%cal Gc5e4] } 43... c5 { [%csl Gc5][%cal Gc6c5] } 44. Nd6#
+{ Checkmate! The king has no escape. [%csl Gd6,Rd6][%cal Ge4d6] } *
+
+
+
+[Event "Chapter 09: Mate in Two Moves - Lichess Exercise 18"]
+[Site "https://lichess.org/training/02yab"]
+[Date "2026.10.11"]
+[Round "9.68"]
+[White "Black to move"]
+[Black "Puzzle #02yab"]
+[Result "*"]
+[FEN "8/8/8/8/8/4bk1p/2R2Np1/6K1 b - - 7 62"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "9"]
+[Section "Lichess Exercises"]
+[PuzzleId "02yab"]
+[PuzzleRating "2178"]
+[Difficulty "★★★"]
+[Themes "advancedPawn endgame master mate mateIn2 short"]
+
+{ Lichess Tactical Exercise #18
+
+Puzzle ID: 02yab
+Difficulty Rating: 2178 (★★★)
+Themes: advancedPawn endgame master mate mateIn2 short
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gf3,Gg3,Rg1][%cal Gf3g3] }
+62... Kg3 { [%csl Gg3][%cal Gf3g3] } 63. Rc8 { [%csl Gc8][%cal Gc2c8] } 63...
+h2# { Checkmate! The king has no escape. [%csl Gh2,Rh2][%cal Gh3h2] } *
+
+
+
+[Event "Chapter 09: Mate in Two Moves - Lichess Exercise 19"]
+[Site "https://lichess.org/training/1VdgQ"]
+[Date "2026.10.11"]
+[Round "9.69"]
+[White "Black to move"]
+[Black "Puzzle #1VdgQ"]
+[Result "*"]
+[FEN "3r1rk1/ppN3pp/4b3/4Pn1Q/8/6P1/PP2Kb1P/R1B2B1R b - - 2 17"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "9"]
+[Section "Lichess Exercises"]
+[PuzzleId "1VdgQ"]
+[PuzzleRating "2203"]
+[Difficulty "★★★"]
+[Themes "mate mateIn2 middlegame morphysMate sacrifice short"]
+
+{ Lichess Tactical Exercise #19
+
+Puzzle ID: 1VdgQ
+Difficulty Rating: 2203 (★★★)
+Themes: mate mateIn2 middlegame morphysMate sacrifice short
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gf5,Gg3,Re2][%cal Gf5g3] }
+17... Nxg3+ { Forcing check! [%csl Gg3][%cal Gf5g3] } 18. hxg3
+{ [%csl Gg3][%cal Gh2g3] } 18... Bc4#
+{ Checkmate! The king has no escape. [%csl Gc4,Rc4][%cal Ge6c4] } *
+
+
+
+[Event "Chapter 09: Mate in Two Moves - Lichess Exercise 20"]
+[Site "https://lichess.org/training/0iOsa"]
+[Date "2026.10.11"]
+[Round "9.70"]
+[White "White to move"]
+[Black "Puzzle #0iOsa"]
+[Result "*"]
+[FEN "1k1r3r/1p4b1/pB1p4/N3pbpp/8/1Q3P2/PPq1B1PP/3Rn1K1 w - - 4 26"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "9"]
+[Section "Lichess Exercises"]
+[PuzzleId "0iOsa"]
+[PuzzleRating "2229"]
+[Difficulty "★★★"]
+[Themes "attraction discoveredAttack mate mateIn2 middlegame queensideAttack sacrifice short"]
+
+{ Lichess Tactical Exercise #20
+
+Puzzle ID: 0iOsa
+Difficulty Rating: 2229 (★★★)
+Themes: attraction discoveredAttack mate mateIn2 middlegame queensideAttack sacrifice short
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gb6,Ga7,Rb8][%cal Gb6a7] }
+26. Ba7+ { Forcing check! [%csl Ga7][%cal Gb6a7] } 26... Kxa7
+{ [%csl Ga7][%cal Gb8a7] } 27. Qxb7#
+{ Checkmate! The king has no escape. [%csl Gb7,Rb7][%cal Gb3b7] } *
+
+
+
+[Event "Chapter 09: Mate in Two Moves - Lichess Exercise 21"]
+[Site "https://lichess.org/training/0qxsH"]
+[Date "2026.10.11"]
+[Round "9.71"]
+[White "Black to move"]
+[Black "Puzzle #0qxsH"]
+[Result "*"]
+[FEN "2k4r/2pb1pp1/1p3b2/1P5p/1K1nrB2/P2B2QP/R1P3P1/1N5R b - - 3 24"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "9"]
+[Section "Lichess Exercises"]
+[PuzzleId "0qxsH"]
+[PuzzleRating "2258"]
+[Difficulty "★★★"]
+[Themes "cornerMate discoveredCheck doubleCheck mate mateIn2 middlegame short"]
+
+{ Lichess Tactical Exercise #21
+
+Puzzle ID: 0qxsH
+Difficulty Rating: 2258 (★★★)
+Themes: cornerMate discoveredCheck doubleCheck mate mateIn2 middlegame short
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gd4,Gc6,Rb4][%cal Gd4c6] }
+24... Nc6+ { Forcing check! [%csl Gc6][%cal Gd4c6] } 25. Kb3
+{ [%csl Gb3][%cal Gb4b3] } 25... Na5#
+{ Checkmate! The king has no escape. [%csl Ga5,Ra5][%cal Gc6a5] } *
+
+
+
+[Event "Chapter 09: Mate in Two Moves - Lichess Exercise 22"]
+[Site "https://lichess.org/training/1q0ms"]
+[Date "2026.10.11"]
+[Round "9.72"]
+[White "White to move"]
+[Black "Puzzle #1q0ms"]
+[Result "*"]
+[FEN "7k/4pp1P/3p3B/3P1PN1/3bP2R/4nK2/r7/2q5 w - - 0 41"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "9"]
+[Section "Lichess Exercises"]
+[PuzzleId "1q0ms"]
+[PuzzleRating "2286"]
+[Difficulty "★★★"]
+[Themes "mate mateIn2 middlegame sacrifice short"]
+
+{ Lichess Tactical Exercise #22
+
+Puzzle ID: 1q0ms
+Difficulty Rating: 2286 (★★★)
+Themes: mate mateIn2 middlegame sacrifice short
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gh6,Gg7,Rh8][%cal Gh6g7] }
+41. Bg7+ { Forcing check! [%csl Gg7][%cal Gh6g7] } 41... Bxg7
+{ [%csl Gg7][%cal Gd4g7] } 42. Nxf7#
+{ Checkmate! The king has no escape. [%csl Gf7,Rf7][%cal Gg5f7] } *
+
+
+
+[Event "Chapter 09: Mate in Two Moves - Lichess Exercise 23"]
+[Site "https://lichess.org/training/1Qo6k"]
+[Date "2026.10.11"]
+[Round "9.73"]
+[White "White to move"]
+[Black "Puzzle #1Qo6k"]
+[Result "*"]
+[FEN "r1b2rk1/ppq5/2nbp1B1/2pp1p2/3PnP1B/2P1P1R1/PP4PP/RN1Q2K1 w - - 4 16"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "9"]
+[Section "Lichess Exercises"]
+[PuzzleId "1Qo6k"]
+[PuzzleRating "2304"]
+[Difficulty "★★★"]
+[Themes "attraction discoveredCheck doubleCheck kingsideAttack mate mateIn2 middlegame sacrifice short"]
+
+{ Lichess Tactical Exercise #23
+
+Puzzle ID: 1Qo6k
+Difficulty Rating: 2304 (★★★)
+Themes: attraction discoveredCheck doubleCheck kingsideAttack mate mateIn2 middlegame sacrifice short
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gg6,Gf7,Rg8][%cal Gg6f7] }
+16. Bf7+ { Forcing check! [%csl Gf7][%cal Gg6f7] } 16... Kxf7
+{ [%csl Gf7][%cal Gg8f7] } 17. Qh5#
+{ Checkmate! The king has no escape. [%csl Gh5,Rh5][%cal Gd1h5] } *
+
+
+
+[Event "Chapter 09: Mate in Two Moves - Lichess Exercise 24"]
+[Site "https://lichess.org/training/0zy61"]
+[Date "2026.10.11"]
+[Round "9.74"]
+[White "White to move"]
+[Black "Puzzle #0zy61"]
+[Result "*"]
+[FEN "5k2/1p1q1pbp/2p3pN/p7/2P2Q2/1P3P1b/n4P1P/4R2K w - - 0 29"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "9"]
+[Section "Lichess Exercises"]
+[PuzzleId "0zy61"]
+[PuzzleRating "2319"]
+[Difficulty "★★★"]
+[Themes "mate mateIn2 middlegame short"]
+
+{ Lichess Tactical Exercise #24
+
+Puzzle ID: 0zy61
+Difficulty Rating: 2319 (★★★)
+Themes: mate mateIn2 middlegame short
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gf4,Gb8,Rf8][%cal Gf4b8] }
+29. Qb8+ { Forcing check! [%csl Gb8][%cal Gf4b8] } 29... Qc8
+{ [%csl Gc8][%cal Gd7c8] } 30. Qd6#
+{ Checkmate! The king has no escape. [%csl Gd6,Rd6][%cal Gb8d6] } *
+
+
+

@@ -1,0 +1,214 @@
+[Event "Chapter 09: Mate in Two Moves - Short Calculation"]
+[Site "USA"]
+[Date "1859.??.??"]
+[Round "9.01"]
+[White "S.Loyd"]
+[Black "Study"]
+[Result "1-0"]
+[FEN "2brrb2/p7/p7/7Q/1p1kpPp1/1P1pN1P1/3K4/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "9"]
+[Section "Theory"]
+[Topic "Calculating short variations - Complete Zugzwang"]
+
+{ CHAPTER 09: MATE IN TWO MOVES
+
+THEORY CONCEPT: CALCULATING SHORT VARIATIONS
+
+The aim of this lesson is to improve your calculation of short variations. It is more important to find a lot of options in the first few moves than to calculate long variations. Most mistakes occur in the early moves in variations.
+
+You must develop your skill at calculating short variations, while at the same time taking into account the possibilities available to your opponent. This skill should reduce blunders.
+
+Samuel Loyd's masterpiece illustrates complete zugzwang where all 15 black legal replies lead to mate on move two! [%csl Gh5,Gd4,Ge3][%cal h5a5,e3d5] }
+1. Qa5 $1
+{ White puts Black in absolute zugzwang! Black has no checks and every single move allows mate. [%csl Ga5,Rd4][%cal a5d5,e3f5] }
+1... Bd7 { Black develops bishop. [%cal c8d7] } ( 1... Be6
+{ Blocking e-file. [%cal c8e6] } 2. Qe5# { Checkmate! [%csl Re5][%cal a5e5] } )
+( 1... Bf5 { Counter-attacking. [%cal c8f5] } 2. Nxf5#
+{ Checkmate! [%csl Rf5][%cal e3f5] } ) ( 1... Bc5
+{ Controlling a1-h8 diagonal. [%cal f8c5] } 2. Qa1#
+{ Checkmate from afar! [%csl Ra1][%cal a5a1] } ) ( 1... Rd5
+{ Interposing rook. [%cal d8d5] } 2. Qxd5# { Checkmate! [%csl Rd5][%cal a5d5] }
+) 2. Qd5# { Checkmate! [%csl Rd5][%cal a5d5] } 1-0
+
+
+
+[Event "Chapter 09: Mate in Two Moves - Cornering the King"]
+[Site "England"]
+[Date "1902.??.??"]
+[Round "9.02"]
+[White "J.Abbott"]
+[Black "Study"]
+[Result "1-0"]
+[FEN "8/7B/5Q2/6p1/6k1/8/5K2/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "9"]
+[Section "Theory"]
+[Topic "Calculating short variations - King net"]
+
+{ Positions with few pieces are basically simpler, but it often happens that, even after thinking for a long time, one does not see the solution. When that happens, you have to check out every possible move. [%csl Gf6,Gh7,Rg4][%cal f6h8,h7f5] }
+1. Qh8 $1
+{ A quiet geometric retreat to the corner, cutting off all escape paths. [%csl Gh8][%cal h8d4,h7f5] }
+1... Kf4 { King ventures into the center. [%cal g4f4] } ( 1... Kh4
+{ King steps to the h-file. [%cal g4h4] } 2. Bf5#
+{ Checkmate by bishop! [%csl Rf5][%cal h7f5] } ) ( 1... Kh3
+{ King steps toward White's camp. [%cal g4h3] } 2. Bf5#
+{ Checkmate! [%csl Rf5][%cal h7f5] } ) ( 1... Kh5
+{ King retreats to h5. [%cal g4h5] } 2. Bf5#
+{ Checkmate! [%csl Rf5][%cal h7f5] } ) 2. Qd4#
+{ Checkmate! [%csl Rd4][%cal h8d4] } 1-0
+
+
+
+[Event "Chapter 09: Mate in Two Moves - Anticipating Underpromotion"]
+[Site "Israel"]
+[Date "1978.??.??"]
+[Round "9.03"]
+[White "Y.Afek"]
+[Black "Study"]
+[Result "1-0"]
+[FEN "8/8/8/4Q3/8/6R1/2n1pkBK/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "9"]
+[Section "Theory"]
+[Topic "Calculating short variations - Underpromotion defenses"]
+
+{ Here are another six positions with mate in two moves to warm up with. To find the solutions here, you need a little imagination (or a lot of patience). [%csl Gg3,Ge5,Rf2][%cal g3d3,e5g3] }
+1. Rd3 $1
+{ Preparing mate while guarding the second rank. [%csl Gd3][%cal d3d2,e5g3] }
+1... Ke1 { King tries to escape to e1. [%cal f2e1] } ( 1... e1=N
+{ Tricky underpromotion to knight! [%cal e2e1] } 2. Rd2#
+{ White checkmates with the rook on d2! [%csl Rd2][%cal d3d2] } ) ( 1... e1=Q
+{ Promoting to queen. [%cal e2e1] } 2. Rf3#
+{ Checkmate! [%csl Rf3][%cal d3f3] } ) 2. Qg3#
+{ Checkmate! [%csl Rg3][%cal e5g3] } 1-0
+
+
+
+[Event "Chapter 09: Mate in Two Moves - Discovered Battery"]
+[Site "USSR"]
+[Date "1959.??.??"]
+[Round "9.04"]
+[White "A.Gurvitch"]
+[Black "Study"]
+[Result "1-0"]
+[FEN "7R/K7/8/k7/Pp6/1r6/8/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "9"]
+[Section "Theory"]
+[Topic "Calculating short variations - Geometric rook mates"]
+
+{ White must construct an inescapable cage around the black king. [%csl Gh8,Ga7,Ra5][%cal h8a8,a7b6] }
+1. Ra8 $1 { Setting up an unmasking file battery. [%csl Ga8][%cal a7b6,a7b7] }
+1... Kxa4 { King captures the pawn. [%cal a5a4] } ( 1... Rb1
+{ Rook tries a distant check. [%cal b3b1] } 2. Kb7#
+{ Discovered mate along the a-file! [%csl Rb7,Ra8][%cal a7b7,a8a5] } ) 2. Kb6#
+{ Discovered checkmate by the king unmasking the rook! [%csl Rb6,Ra8][%cal a7b6,a8a4] }
+1-0
+
+
+
+[Event "Chapter 09: Mate in Two Moves - King Discovered Check"]
+[Site "USSR"]
+[Date "1987.??.??"]
+[Round "9.05"]
+[White "V.Chepizhny"]
+[Black "Study"]
+[Result "1-0"]
+[FEN "8/8/8/8/8/3n1N2/8/3Q1K1k w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "9"]
+[Section "Theory"]
+[Topic "Calculating short variations - Discovered check with the king"]
+
+{ White's queen on d1 and king on f1 form a unique horizontal battery. How can White unmask it decisively? [%csl Gd1,Gf1,Rh1][%cal d1b1,f1f2] }
+1. Qb1 $1
+{ Switching to b1 to create a 1st-rank unmasking battery! [%csl Gb1][%cal f1f2,b1h7] }
+1... Nf4 { Knight tries to flee. [%cal d3f4] } ( 1... Nb2
+{ Knight interposes on the 1st rank. [%cal d3b2] } 2. Qh7#
+{ Checkmate on the h-file! [%csl Rh7][%cal b1h7] } ) 2. Kf2#
+{ Discovered checkmate by king unmasking queen along the 1st rank! [%csl Rf2,Rb1][%cal f1f2,b1h1] }
+1-0
+
+
+
+[Event "Chapter 09: Mate in Two Moves - Corner Queen Decoy"]
+[Site "USA"]
+[Date "1881.??.??"]
+[Round "9.06"]
+[White "S.Loyd"]
+[Black "Study"]
+[Result "1-0"]
+[FEN "8/8/7p/4K1kb/8/7R/7Q/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "9"]
+[Section "Theory"]
+[Topic "Calculating short variations - Geometric precision"]
+
+{ White must precisely triangulate the queen to coordinate with rook and king. [%csl Gh2,Gh3,Rg5][%cal h2a2,a2g8] }
+1. Qa2 $1
+{ Switching the queen to the long diagonal and a-file. [%csl Ga2][%cal a2g8,a2g2] }
+1... Bg4 { Bishop blocks g-file. [%cal h5g4] } ( 1... Bg6
+{ Bishop retreats to g6. [%cal h5g6] } 2. Qg2#
+{ Checkmate on g2! [%csl Rg2][%cal a2g2] } ) 2. Qg8#
+{ Checkmate along the 8th rank! [%csl Rg8][%cal a2g8] } 1-0
+
+
+
+[Event "Chapter 09: Mate in Two Moves - Trapped Corner King"]
+[Site "Vienna"]
+[Date "1881.??.??"]
+[Round "9.07"]
+[White "S.Schett"]
+[Black "Study"]
+[Result "1-0"]
+[FEN "8/1Q6/8/1p6/Np6/Nk6/8/1K6 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "9"]
+[Section "Theory"]
+[Topic "Calculating short variations - Sacrificial deflection"]
+
+{ Black's king is cornered on b3. White offers queen sacrifice to force mate. [%csl Gb7,Ga4,Rb3][%cal b7a6,a4c5] }
+1. Qa6 $1
+{ Stunning queen sacrifice leaving Black completely helpless! [%csl Ga6][%cal a6a3,a4c5] }
+1... Kxa3 { King captures the knight. [%cal b3a3] } ( 1... bxa3
+{ Pawn captures knight. [%cal b4a3] } 2. Qxb5#
+{ Checkmate! [%csl Rb5][%cal a6b5] } ) ( 1... bxa4
+{ Pawn captures knight on a4. [%cal b5a4] } 2. Qd3#
+{ Checkmate! [%csl Rd3][%cal a6d3] } ) 2. Nc5#
+{ Checkmate by knight! [%csl Rc5][%cal a4c5] } 1-0
+
+
+
+[Event "Chapter 09: Mate in Two Moves - Dominating the Outpost"]
+[Site "Netherlands"]
+[Date "1967.??.??"]
+[Round "9.08"]
+[White "M.Lokker"]
+[Black "Study"]
+[Result "1-0"]
+[FEN "8/8/8/k1P5/N6Q/8/2n1B3/7K w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "9"]
+[Section "Theory"]
+[Topic "Calculating short variations - Domination"]
+
+{ In all the positions in the test, you have to find mate in two moves. There is only one single way to achieve mate in two moves. Check out all your opponent's replies with great care! [%csl Ga4,Gh4,Ra5][%cal a4b2,h4d8] }
+1. Nb2 $1
+{ Repositioning knight to guard key squares. [%csl Gb2][%cal h4d8,h4a4] } 1...
+Nb4 { Knight counters by jumping to b4. [%cal c2b4] } ( 1... Nd4
+{ Knight moves to d4. [%cal c2d4] } 2. Qe1#
+{ Checkmate! [%csl Re1][%cal h4e1] } ) ( 1... Ne3
+{ Knight tries e3. [%cal c2e3] } 2. Qa4# { Checkmate! [%csl Ra4][%cal h4a4] } )
+2. Qd8# { Checkmate! [%csl Rd8][%cal h4d8] } 1-0
+
+
+

@@ -1,0 +1,114 @@
+{
+  "8-1": {
+    "fen": "3r4/1r3kp1/b4p2/p2p4/3b1P2/3P1BP1/P1R2NK1/3R4 b - - 0 1",
+    "to_move": "Black",
+    "title": "S.Tarrasch \u2013 A.Rubinstein, San Sebastian 1912"
+  },
+  "8-2": {
+    "fen": "8/6p1/b4p2/p2p1P2/3k2P1/3PbK1N/P1B5/8 w - - 0 11",
+    "to_move": "White",
+    "title": "S.Tarrasch \u2013 A.Rubinstein, San Sebastian 1912"
+  },
+  "8-3": {
+    "fen": "8/p2B3k/1p6/1P6/7K/6Q1/6p1/5q2 w - - 0 1",
+    "to_move": "White",
+    "title": "P.Keres \u2013 R.Fischer, Curacao 1962"
+  },
+  "8-4": {
+    "fen": "4r1k1/7p/2q5/2p1pQ2/8/P7/6PP/2R4K w - - 0 1",
+    "to_move": "White",
+    "title": "A.Nimzowitsch \u2013 V.Vukovic, Kecskemet 1927"
+  },
+  "8-5": {
+    "fen": "8/4r1kp/6q1/2pQp3/8/P7/6PP/3R3K b - - 0 4",
+    "to_move": "Black",
+    "title": "A.Nimzowitsch \u2013 V.Vukovic, Kecskemet 1927"
+  },
+  "8-6": {
+    "fen": "rn1q1rk1/pbp1bppp/1p3n2/3pN1B1/3P4/2NBP3/PP3PPP/R2QK2R b KQ - 0 9",
+    "to_move": "Black",
+    "title": "H.Pillsbury \u2013 G.Marco, Paris 1900"
+  },
+  "8-7": {
+    "fen": "r2q1rk1/1b1nbp1p/p4np1/1p1pN1B1/2pP1P2/2N1P2Q/PPB3PP/R4RK1 w - - 0 15",
+    "to_move": "White",
+    "title": "H.Pillsbury \u2013 G.Marco, Paris 1900"
+  },
+  "8-8": {
+    "fen": "5rk1/1b1qbp2/r4Rp1/p2p2B1/2pP3Q/2p1P3/PPB3PP/5RK1 w - - 2 21",
+    "to_move": "White",
+    "title": "H.Pillsbury \u2013 G.Marco, Paris 1900"
+  },
+  "ex8-1": {
+    "fen": "5r1k/pp2b1rp/8/6q1/3QR3/2pN4/P1P2RP1/6K1 w - - 0 1",
+    "to_move": "White",
+    "title": "B.Spassky \u2013 R.Fischer, Mar del Plata 1960",
+    "stars": "\\\\(\\\\star\\\\star\\\\star\\\\)"
+  },
+  "ex8-2": {
+    "fen": "1k1r3r/pp2b1p1/1q2p1p1/3pP3/bP6/8/P1NQ1PPP/R1B2RK1 w - - 0 1",
+    "to_move": "White",
+    "title": "A.Nimzowitsch \u2013 O.Duras, San Sebastian 1912",
+    "stars": "\\\\(\\\\star\\\\star\\\\star\\\\)"
+  },
+  "ex8-3": {
+    "fen": "r1b1kb1r/4p2p/pqp1pnp1/3pB3/3N4/5N2/PPP2PPP/R2Q1RK1 w kq - 0 1",
+    "to_move": "White",
+    "title": "R.Fischer \u2013 F.Olafsson, Belgrade 1959",
+    "stars": "\\\\(\\\\star\\\\star\\\\)"
+  },
+  "ex8-4": {
+    "fen": "r2q1rk1/pb1nbppp/1pp3n1/3pN3/3P4/2NBP1B1/PP3PPP/R2Q1RK1 w - - 0 1",
+    "to_move": "White",
+    "title": "A.Rubinstein \u2013 B.Nikolaev, Russian Ch, Kiev 1903",
+    "stars": "\\\\(\\\\star\\\\star\\\\)"
+  },
+  "ex8-5": {
+    "fen": "4rbk1/1R3pp1/2Q5/6p1/3rn3/q2N2P1/5PBP/5RK1 b - - 0 1",
+    "to_move": "Black",
+    "title": "A.Anastasian \u2013 A.Yusupov, Aeroflot Open, Moscow 2003",
+    "stars": "\\\\(\\\\star\\\\star\\\\)"
+  },
+  "ex8-6": {
+    "fen": "1n1r1rk1/R5p1/5q1p/4p3/8/4P1P1/4Q1BP/R5K1 w - - 0 1",
+    "to_move": "White",
+    "title": "A.Rubinstein \u2013 S.Tarrasch, Karlsbad 1923",
+    "stars": "\\\\(\\\\star\\\\star\\\\)"
+  },
+  "ex8-7": {
+    "fen": "r2b1rk1/2pn3p/1p1pq3/5pp1/1PP5/4NPP1/2Q1PB1P/2RR2K1 w - - 0 1",
+    "to_move": "White",
+    "title": "A.Rubinstein \u2013 F.S\u00e4misch, Marienbad 1925",
+    "stars": "\\\\(\\\\star\\\\star\\\\)"
+  },
+  "ex8-8": {
+    "fen": "R2b4/2pr1q1k/1p1p2n1/1P1N1p1p/2P2Pp1/2Q3P1/1B2P2P/6K1 w - - 0 1",
+    "to_move": "White",
+    "title": "A.Rubinstein \u2013 F.S\u00e4misch, Marienbad 1925",
+    "stars": "\\\\(\\\\star\\\\star\\\\star\\\\)"
+  },
+  "ex8-9": {
+    "fen": "2rq1rk1/4bppp/pn1p4/1p2p1P1/4P2P/2N1BP1R/PPPQ4/1K1R4 w - - 0 1",
+    "to_move": "White",
+    "title": "R.Fischer \u2013 J.Bolbochan, Stockholm 1962",
+    "stars": "\\\\(\\\\star\\\\)"
+  },
+  "ex8-10": {
+    "fen": "2kr1b1r/pp3pp1/2p1pn1p/8/2PPnq1P/2B2NN1/PPQ2PP1/1K1R3R w - - 0 1",
+    "to_move": "White",
+    "title": "R.Fischer \u2013 R.Steinmeyer, USA Ch, New York 1963",
+    "stars": "\\\\(\\\\star\\\\star\\\\)"
+  },
+  "ex8-11": {
+    "fen": "3r3r/kpp3pp/p1pqbpn1/2N5/Q2PP3/5NPP/PP4P1/2R2RK1 w - - 0 1",
+    "to_move": "White",
+    "title": "R.Fischer \u2013 S.Gligoric, Havana 1966",
+    "stars": "\\\\(\\\\star\\\\star\\\\)"
+  },
+  "ex8-12": {
+    "fen": "r3k3/1b4pp/p3B3/2b1p1B1/2p5/3q4/P5PP/4QR1K b - - 0 1",
+    "to_move": "Black",
+    "title": "R.Fischer \u2013 E.Geller, Monte Carlo 1967",
+    "stars": "\\\\(\\\\star\\\\star\\\\star\\\\)"
+  }
+}

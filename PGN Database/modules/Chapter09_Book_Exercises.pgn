@@ -1,0 +1,269 @@
+[Event "Chapter 09: Book Exercises"]
+[Site "USSR"]
+[Date "1964.??.??"]
+[Round "Ex 9.01"]
+[White "A.Grin"]
+[Black "Study"]
+[Result "1-0"]
+[FEN "7Q/1b5P/8/8/6R1/8/8/K6k w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov"]
+[Difficulty "*"]
+[Points "1"]
+
+{ Ex. 9-1 (*): White to play and mate in two (1 point). } 1. Qa8 $3
+{ Pinning the bishop along the long diagonal! [%csl Ga8][%cal a8h1,h7h8] } 1...
+Bg2 { Bishop interposes. [%cal b7g2] } ( 1... Bxa8
+{ Capturing the queen. [%cal b7a8] } 2. h8=Q#
+{ Promotion to queen delivers checkmate! [%csl Rh8][%cal h7h8] } ) ( 1... Kh2
+{ King flees. [%cal h1h2] } 2. h8=Q# { Checkmate! [%csl Rh8][%cal h7h8] } ) 2.
+Qxg2# { Checkmate! (1 point). [%csl Rg2][%cal a8g2] } 1-0
+
+
+
+[Event "Chapter 09: Book Exercises"]
+[Site "Hungary"]
+[Date "1932.??.??"]
+[Round "Ex 9.02"]
+[White "L.Talaber"]
+[Black "Study"]
+[Result "1-0"]
+[FEN "8/8/3B4/8/8/3Pk1p1/2K3Q1/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov"]
+[Difficulty "*"]
+[Points "1"]
+
+{ Ex. 9-2 (*): White to play and mate in two (1 point). } 1. Be7 $1
+{ Clearing the d-file and preparing queen infiltration. [%csl Ge7][%cal g2e4] }
+1... Kf4 { King tries f4. [%cal e3f4] } ( 1... Kd4
+{ King tries d4. [%cal e3d4] } 2. Qe4# { Checkmate! [%csl Re4][%cal g2e4] } )
+2. Qe4# { Checkmate! (1 point). [%csl Re4][%cal g2e4] } 1-0
+
+
+
+[Event "Chapter 09: Book Exercises"]
+[Site "Hungary"]
+[Date "1928.??.??"]
+[Round "Ex 9.03"]
+[White "E.Szentgyörgyi"]
+[Black "Study"]
+[Result "1-0"]
+[FEN "8/8/8/8/8/2N1p1K1/6B1/2B1r1k1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov"]
+[Difficulty "*"]
+[Points "1"]
+
+{ Ex. 9-3 (*): White to play and mate in two (1 point). } 1. Ba3 $1
+{ Quiet retreat along the c1-a3 diagonal. [%csl Ga3][%cal a3c5,c3e2] } 1... e2
+{ Pawn push. [%cal e3e2] } ( 1... Rc1 { Rook captures bishop. [%cal e1c1] } 2.
+Ne2# { Knight delivers checkmate! [%csl Re2][%cal c3e2] } ) 2. Bc5#
+{ Checkmate! (1 point). [%csl Rc5][%cal a3c5] } 1-0
+
+
+
+[Event "Chapter 09: Book Exercises"]
+[Site "Germany"]
+[Date "1925.??.??"]
+[Round "Ex 9.04"]
+[White "T.Schönberger"]
+[Black "Study"]
+[Result "1-0"]
+[FEN "8/8/8/8/8/5K2/1QBk4/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov"]
+[Difficulty "*"]
+[Points "1"]
+
+{ Ex. 9-4 (*): White to play and mate in two (1 point). } 1. Ba4+ $1
+{ Unmasking queen and controlling escape route. [%csl Ga4][%cal a4b5,b2e2] }
+1... Kd3 { King steps to d3. [%cal d2d3] } ( 1... Ke1
+{ King steps to e1. [%cal d2e1] } 2. Qe2# { Checkmate! [%csl Re2][%cal b2e2] }
+) 2. Bb5# { Checkmate! (1 point). [%csl Rb5][%cal a4b5] } 1-0
+
+
+
+[Event "Chapter 09: Book Exercises"]
+[Site "USSR"]
+[Date "1929.??.??"]
+[Round "Ex 9.05"]
+[White "A.Lebedev"]
+[Black "Study"]
+[Result "1-0"]
+[FEN "B1n5/5RK1/4k3/4p3/8/8/8/3R4 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov"]
+[Difficulty "*"]
+[Points "1"]
+
+{ Ex. 9-5 (*): White to play and mate in two (1 point). } 1. Be4 $1
+{ Dominating the center. [%csl Ge4][%cal f7f6,e4d5] } 1... Ne7
+{ Knight defense. [%cal c8e7] } ( 1... Nd6 { Knight to d6. [%cal c8d6] } 2.
+Bd5# { Checkmate! [%csl Rd5][%cal e4d5] } ) ( 1... Nb6
+{ Knight to b6. [%cal c8b6] } 2. Bf5# { Checkmate! [%csl Rf5][%cal e4f5] } ) 2.
+Rf6# { Checkmate! (1 point). [%csl Rf6][%cal f7f6] } 1-0
+
+
+
+[Event "Chapter 09: Book Exercises"]
+[Site "Russia"]
+[Date "1909.??.??"]
+[Round "Ex 9.06"]
+[White "D.Uljanov"]
+[Black "Study"]
+[Result "1-0"]
+[FEN "2nR4/Q3b3/8/1Pppk3/8/2P2K1B/8/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov"]
+[Difficulty "*"]
+[Points "1"]
+
+{ Ex. 9-6 (*): White to play and mate in two (1 point). } 1. Rd6 $1
+{ Decisive rook sacrifice threatening Re6#. [%csl Gd6][%cal d6e6] } 1... Nxa7
+{ Knight takes queen. [%cal c8a7] } ( 1... Kxd6
+{ King captures rook. [%cal e5d6] } 2. Qb8#
+{ Checkmate! [%csl Rb8][%cal a7b8] } ) ( 1... Bxd6
+{ Bishop captures rook. [%cal e7d6] } 2. Qg7#
+{ Checkmate! [%csl Rg7][%cal a7g7] } ) 2. Re6#
+{ Checkmate! (1 point). [%csl Re6][%cal d6e6] } 1-0
+
+
+
+[Event "Chapter 09: Book Exercises"]
+[Site "Italy"]
+[Date "1921.??.??"]
+[Round "Ex 9.07"]
+[White "A.Bottachi"]
+[Black "Study"]
+[Result "1-0"]
+[FEN "k7/P7/1P1NpP2/1p2q3/4NR2/5B2/4K3/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov"]
+[Difficulty "*"]
+[Points "1"]
+
+{ Ex. 9-7 (*): White to play and mate in two (1 point). } 1. Rg4 $1
+{ Rook slides along the 4th rank, threatening Rg8#. [%csl Gg4][%cal g4g8] }
+1... b4 { Pawn push. [%cal b5b4] } ( 1... Qc5 { Queen interposes. [%cal e5c5] }
+2. Nxc5# { Checkmate! [%csl Rc5][%cal e4c5] } ) ( 1... Qg5
+{ Queen tries g5. [%cal e5g5] } 2. Nxg5# { Checkmate! [%csl Rg5][%cal e4g5] } )
+2. Rg8# { Checkmate! (1 point). [%csl Rg8][%cal g4g8] } 1-0
+
+
+
+[Event "Chapter 09: Book Exercises"]
+[Site "USA"]
+[Date "1923.??.??"]
+[Round "Ex 9.08"]
+[White "H.Bettman"]
+[Black "Study"]
+[Result "1-0"]
+[FEN "br1n4/BkP2n2/2R5/3R4/8/K2B4/8/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov"]
+[Difficulty "*"]
+[Points "1"]
+
+{ Ex. 9-8 (*): White to play and mate in two (1 point). } 1. Rd7 $1
+{ Cutting off the black pieces. [%csl Gd7][%cal c7b8] } 1... Kxc6
+{ King captures rook. [%cal b7c6] } ( 1... Kc8
+{ King steps to c8. [%cal b7c8] } 2. cxd8=Q#
+{ Promotion to queen delivers checkmate! [%csl Rd8][%cal c7d8] } ) ( 1... Kxa7
+{ King captures bishop. [%cal b7a7] } 2. c8=N#
+{ Underpromotion to knight checkmates! [%csl Rc8][%cal c7c8] } ) 2. cxb8=N#
+{ Underpromotion to knight checkmates! (1 point). [%csl Rb8][%cal c7b8] } 1-0
+
+
+
+[Event "Chapter 09: Book Exercises"]
+[Site "Netherlands"]
+[Date "1918.??.??"]
+[Round "Ex 9.09"]
+[White "G.Wennik"]
+[Black "Study"]
+[Result "1-0"]
+[FEN "5Q2/3N4/2K1k2r/7b/4P3/8/8/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov"]
+[Difficulty "*"]
+[Points "1"]
+
+{ Ex. 9-9 (*): White to play and mate in two (1 point). } 1. Kc7 $1
+{ King walks into the fray to create mating net. [%csl Gc7][%cal f8e8,f8f6] }
+1... Bg4 { Bishop tries g4. [%cal h5g4] } ( 1... Bf7
+{ Bishop retreats to f7. [%cal h5f7] } 2. Qd6#
+{ Checkmate! [%csl Rd6][%cal f8d6] } ) ( 1... Rg6
+{ Rook moves to g6. [%cal h6g6] } 2. Qe8# { Checkmate! [%csl Re8][%cal f8e8] }
+) 2. Qe8# { Checkmate! (1 point). [%csl Re8][%cal f8e8] } 1-0
+
+
+
+[Event "Chapter 09: Book Exercises"]
+[Site "Germany"]
+[Date "1960.??.??"]
+[Round "Ex 9.10"]
+[White "W.Speckmann"]
+[Black "Study"]
+[Result "1-0"]
+[FEN "4Q3/8/8/6rR/4N1k1/4K1p1/8/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov"]
+[Difficulty "*"]
+[Points "1"]
+
+{ Ex. 9-10 (*): White to play and mate in two (1 point). } 1. Qg8 $1
+{ Pinning the black rook along the g-file! [%csl Gg8][%cal h5g5,e4f6] } 1...
+Kf5 { King tries f5. [%cal g4f5] } ( 1... Rxg8
+{ Rook captures queen. [%cal g5g8] } 2. Nf6#
+{ Checkmate! [%csl Rf6][%cal e4f6] } ) ( 1... Kxh5
+{ King captures rook. [%cal g4h5] } 2. Qxg5#
+{ Checkmate! [%csl Rg5][%cal g8g5] } ) 2. Rxg5#
+{ Checkmate! (1 point). [%csl Rg5][%cal h5g5] } 1-0
+
+
+
+[Event "Chapter 09: Book Exercises"]
+[Site "USA"]
+[Date "1885.??.??"]
+[Round "Ex 9.11"]
+[White "S.Loyd"]
+[Black "Study"]
+[Result "1-0"]
+[FEN "5Q2/5B1k/6r1/6p1/6N1/6K1/8/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov"]
+[Difficulty "*"]
+[Points "1"]
+
+{ Ex. 9-11 (*): White to play and mate in two (1 point). } 1. Qa8 $1
+{ Quiet long-distance retreat setting up unstoppable zugzwang. [%csl Ga8][%cal a8h1,a8g8] }
+1... Rg7 { Rook steps to g7. [%cal g6g7] } ( 1... Kg7
+{ King moves to g7. [%cal h7g7] } 2. Qg8# { Checkmate! [%csl Rg8][%cal a8g8] }
+) ( 1... Rg8 { Rook moves to g8. [%cal g6g8] } 2. Qxg8#
+{ Checkmate! [%csl Rg8][%cal a8g8] } ) 2. Qh1#
+{ Checkmate from h1! (1 point). [%csl Rh1][%cal a8h1] } 1-0
+
+
+
+[Event "Chapter 09: Book Exercises"]
+[Site "USSR"]
+[Date "1963.??.??"]
+[Round "Ex 9.12"]
+[White "N.Kosolapov"]
+[Black "Study"]
+[Result "1-0"]
+[FEN "2K4Q/8/2N5/1k6/3B4/8/P6P/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov"]
+[Difficulty "*"]
+[Points "1"]
+
+{ Ex. 9-12 (*): White to play and mate in two (1 point). } 1. Qh3 $1
+{ Subtle queen move guarding b3 and preparing mate. [%csl Gh3][%cal h3d7,h3b3] }
+1... Kxc6 { King captures knight. [%cal b5c6] } ( 1... Ka4
+{ King tries a4. [%cal b5a4] } 2. Qb3# { Checkmate! [%csl Rb3][%cal h3b3] } )
+2. Qd7# { Checkmate! (1 point). [%csl Rd7][%cal h3d7] } 1-0
+
+
+

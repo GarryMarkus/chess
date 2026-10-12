@@ -12,8 +12,14 @@ A tournament-grade, master-verified digital PGN database containing all theory c
 | **02** | Mating Motifs 2 | 15 | 12 | 24 | **51** |
 | **03** | Basic Opening Principles | 9 | 12 | 24 | **45** |
 | **04** | Simple Pawn Endings | 10 | 12 | 24 | **46** |
+| **05** | Double Check | 10 | 12 | 24 | **46** |
+| **06** | The Value of the Pieces | 8 | 12 | 24 | **44** |
+| **07** | The Discovered Attack | 10 | 12 | 24 | **46** |
+| **08** | Centralizing the Pieces | 8 | 12 | 24 | **44** |
+| **09** | Mate in Two Moves | 8 | 12 | 24 | **44** |
+| **10** | The Opposition | 7 | 12 | 24 | **43** |
 | **14** | Open Files and Outposts | 9 | 12 | 24 | **45** |
-| **TOTAL** | **Complete Course** | **56** | **60** | **120** | **236** |
+| **TOTAL** | **Complete Course** | **107** | **132** | **264** | **503** |
 
 ---
 
@@ -22,15 +28,21 @@ A tournament-grade, master-verified digital PGN database containing all theory c
 ```
 PGN Database/
 │
-├── Complete_Course_All_Chapters.pgn      # Master Database: All 236 games in curriculum order
+├── Complete_Course_All_Chapters.pgn      # Master Database: All games in curriculum order
 │
 ├── Chapter01_Mating_motifs.pgn           # Chapter 1 (49 games)
 ├── Chapter02_Mating_motifs_2.pgn         # Chapter 2 (51 games)
 ├── Chapter03_Basic_opening_principles.pgn # Chapter 3 (45 games)
 ├── Chapter04_Simple_pawn_endings.pgn     # Chapter 4 (46 games)
+├── Chapter05_Double_check.pgn            # Chapter 5 (46 games)
+├── Chapter06_The_value_of_the_pieces.pgn # Chapter 6 (44 games)
+├── Chapter07_The_discovered_attack.pgn   # Chapter 7 (46 games)
+├── Chapter08_Centralizing_the_pieces.pgn # Chapter 8 (44 games)
+├── Chapter09_Mate_in_two_moves.pgn       # Chapter 9 (44 games)
+├── Chapter10_The_opposition.pgn          # Chapter 10 (43 games)
 ├── Chapter14_Open_files_and_outposts.pgn # Chapter 14 (45 games)
 │
-├── modules/                              # 15 Focused modular sub-databases
+├── modules/                              # Focused modular sub-databases
 │   ├── Chapter01_Theory.pgn
 │   ├── Chapter01_Book_Exercises.pgn
 │   ├── Chapter01_Lichess_Exercises.pgn
@@ -43,14 +55,30 @@ PGN Database/
 │   ├── Chapter04_Theory.pgn
 │   ├── Chapter04_Book_Exercises.pgn
 │   ├── Chapter04_Lichess_Exercises.pgn
+│   ├── Chapter05_Theory.pgn
+│   ├── Chapter05_Book_Exercises.pgn
+│   ├── Chapter05_Lichess_Exercises.pgn
+│   ├── Chapter06_Theory.pgn
+│   ├── Chapter06_Book_Exercises.pgn
+│   ├── Chapter06_Lichess_Exercises.pgn
+│   ├── Chapter07_Theory.pgn
+│   ├── Chapter07_Book_Exercises.pgn
+│   ├── Chapter07_Lichess_Exercises.pgn
+│   ├── Chapter08_Theory.pgn
+│   ├── Chapter08_Book_Exercises.pgn
+│   ├── Chapter08_Lichess_Exercises.pgn
+│   ├── Chapter09_Theory.pgn
+│   ├── Chapter09_Book_Exercises.pgn
+│   ├── Chapter09_Lichess_Exercises.pgn
+│   ├── Chapter10_Theory.pgn
+│   ├── Chapter10_Book_Exercises.pgn
+│   ├── Chapter10_Lichess_Exercises.pgn
 │   ├── Chapter14_Theory.pgn
 │   ├── Chapter14_Book_Exercises.pgn
 │   └── Chapter14_Lichess_Exercises.pgn
 │
 └── README.md                             # This documentation guide
 ```
-
-> **Note:** A directory junction `PGN Databse` is also provided to ensure compatibility with alternative path spellings.
 
 ---
 
@@ -118,6 +146,31 @@ All games and studies are enriched with standard ChessBase/Lichess graphical ann
 - **Theory (4.01 – 4.10):** Key squares, direct/distant opposition, outflanking, rook pawn drawing zones, reserve tempi, rule of the square, and Bianchetti's deflection study.
 - **Book Exercises (4.11 – 4.22):** 12 king-and-pawn endgame studies by Grigoriev, Prokes, and Yusupov.
 - **Lichess Exercises (4.51 – 4.74):** 24 precision pawn endgame puzzles.
+
+### Chapter 05: Double Check (46 Games)
+- **Theory (5.01 – 5.10):** Mate by double check, king displacement, tactical deflection, unmasking batteries, Reti – Tartakower, and Dreev – Yusupov.
+- **Book Exercises (5.11 – 5.22):** 12 double-check tactical exercises from Yusupov's textbook with scoring and full refutations.
+- **Lichess Exercises (5.51 – 5.74):** 24 curated double check tactical puzzles graded 994 to 2577 Elo.
+
+### Chapter 06: The Value of the Pieces (44 Games)
+- **Theory (6.01 – 6.08):** Relative strength of pieces vs static values, piece mobility, trapping pieces, bad bishop vs active knight, Horwitz, Tarrasch – Thorold, and Capablanca – Marshall.
+- **Book Exercises (6.09 – 6.20):** 12 tactical exercises focusing on piece values, winning material, trapped pieces, and tactical refutations.
+- **Lichess Exercises (6.51 – 6.74):** 24 curated piece value, trapped piece, and material conversion puzzles graded 846 to 2551 Elo.
+
+### Chapter 07: The Discovered Attack (46 Games)
+- **Theory (7.01 – 7.10):** Line opening, intermediate checks, unmasking heavy batteries, decoy sacrifices into discovered checks, pawn clearances, and double threats. Features classic encounters: Karff – Graf-Stivenson, Zukertort – Blackburne, and S. Reshevsky – R. Byrne.
+- **Book Exercises (7.11 – 7.22):** 12 discovered attack tactical exercises from Yusupov's textbook with scoring and full refutations.
+- **Lichess Exercises (7.51 – 7.74):** 24 curated discovered attack tactical puzzles graded 887 to 2762 Elo.
+
+### Chapter 09: Mate in Two Moves (44 Games)
+- **Theory (9.01 – 9.08):** Calculating short variations with maximum depth and precision, discovering opponent's candidate replies, complete zugzwang, cornering the king, Loyd, Abbott, Afek, Gurvitch, Chepizhny, and Lokker.
+- **Book Exercises (9.09 – 9.20):** 12 mate-in-two tactical exercises from Yusupov's textbook with scoring and full refutations.
+- **Lichess Exercises (9.51 – 9.74):** 24 curated mate-in-two tactical puzzles graded 538 to 2319 Elo.
+
+### Chapter 10: The Opposition (43 Games)
+- **Theory (10.01 – 10.07):** Reserve tempi, flanking manoeuvres, horizontal opposition, Capablanca's distant opposition study (1921), Neustadtl's horizontal distant opposition (1890), and comprehensive corresponding squares.
+- **Book Exercises (10.08 – 10.19):** 12 king-and-pawn endgame studies by Moravec, Mattison, Dritina, Yates – Tartakower, Ban, Cohn, and Salvioli.
+- **Lichess Exercises (10.51 – 10.74):** 24 pure king-and-pawn endgame puzzles graded 507 to 2562 Elo.
 
 ### Chapter 14: Open Files and Outposts (45 Games)
 - **Theory (14.01 – 14.09):** The struggle for the open file, doubling rooks, conquering outpost squares, and Capablanca's invasion of the 2nd rank against Nimzowitsch.

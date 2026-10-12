@@ -1,0 +1,273 @@
+[Event "Chapter 05: Double Check - Mate by Double Check"]
+[Site "USA"]
+[Date "1855.??.??"]
+[Round "5.01"]
+[White "A.Meek"]
+[Black "N.N."]
+[Result "1-0"]
+[FEN "rn1qkbnr/ppp2ppp/8/8/4Np2/5b2/PPPPQ1PP/R1B1KB1R w KQkq - 0 7"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "5"]
+[Section "Theory"]
+[Topic "Mate by double check"]
+
+{ CHAPTER 05: DOUBLE CHECK
+
+THEORY CONCEPT: MATE BY DOUBLE CHECK
+
+Double check is a simultaneous attack in which two pieces check the opposing king. This form of double attack can only be achieved via a discovered check.
+
+A double check is particularly dangerous for your opponent: the only move he can make is a king move! A mate by double check is also easily overlooked.
+
+Black hasn't seen the trap and captured on f3 with 6...Bxf3??. [%csl Ge2,Ge4,Ge8][%cal e2e8,e4f6] }
+7. Nf6# $1
+{ Double check and mate! The knight checks from f6 while unmasking the queen on e2. [%csl Rf6,Re2][%cal f6e8,e2e8] }
+1-0
+
+
+
+[Event "Chapter 05: Double Check - Trap in the Opening"]
+[Site "West German Ch"]
+[Date "1950.??.??"]
+[Round "5.02"]
+[White "H.Lohmann"]
+[Black "R.Teschner"]
+[Result "0-1"]
+[FEN "r1b1q1kr/ppNnb1pp/5n2/8/3P4/8/PPP2PPP/R1BQKB1R b KQ - 0 10"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "5"]
+[Section "Theory"]
+[Topic "Opening trap with double check"]
+
+{ 1.e4 e6 2.d4 d5 3.Nc3 dxe4 4.Nxe4 Nd7 5.Nf3 Ngf6 6.Nfg5 Be7 7.Nxf7 Kxf7 8.Ng5+ Kg8 9.Nxe6 Qe8 10.Nxc7??
+
+A typical mistake: White was obviously only expecting a queen move, neglecting the lethal discovered line along the e-file. [%csl Ge8,Ge7,Ge1][%cal e7b4,e8e1] }
+10... Bb4# $1
+{ Double check and checkmate! The bishop checks from b4 while unmasking the queen on the e-file. [%csl Rb4,Re8][%cal b4e1,e8e1] }
+0-1
+
+
+
+[Event "Chapter 05: Double Check - Decoy Sacrifice"]
+[Site "Paris"]
+[Date "1864.??.??"]
+[Round "5.03"]
+[White "Maczuski"]
+[Black "Kolisch"]
+[Result "1-0"]
+[FEN "r1b1k2r/ppp2ppp/2p5/8/3Qn1q1/8/PPPB2PP/2KR1B1R w kq - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "5"]
+[Section "Theory"]
+[Topic "Decoy queen sacrifice into double check"]
+
+{ THEORY CONCEPT: DECOY SACRIFICES & MATING COMBINATIONS
+
+The double check is often an important part of a mating combination. Since the opponent must move his king, this speeds up the attack decisively.
+
+White prepares a devastating double check by sacrificing the queen. [%csl Gd8,Gd1][%cal d4d8,d1d8] }
+1. Qd8+ $3
+{ A typical decoy sacrifice, enticing the black king onto the fatal d-file. [%csl Rd8][%cal d4d8] }
+1... Kxd8 { Forced capture. [%cal e8d8] } 2. Bg5+
+{ Double check! Bishop checks from g5 while unmasking the rook on d1. [%csl Rg5,Rd1][%cal g5d8,d1d8] }
+2... Ke8 { The only retreat square. [%cal d8e8] } 3. Rd8#
+{ Checkmate! [%csl Rd8][%cal d1d8] } 1-0
+
+
+
+[Event "Chapter 05: Double Check - Double Double Check"]
+[Site "Podjebrad"]
+[Date "1936.??.??"]
+[Round "5.04"]
+[White "P.Frydman"]
+[Black "V.Vukovic"]
+[Result "1-0"]
+[FEN "r3q2k/pp3rp1/1np4p/3pBb2/3P4/4PP1P/PPQ4K/1B2R1R1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "5"]
+[Section "Theory"]
+[Topic "Consecutive double checks"]
+
+{ White launches a decisive mating assault by breaking open the long diagonal e5-h8. [%csl Gg7,Ge5][%cal g1g7,e5h8] }
+1. Rxg7 $3
+{ Breaking open the e5-h8 diagonal! (1.Qxf5 Rxf5 2.Bxf5 Qf8 is less clear). [%csl Rg7][%cal g1g7] }
+1... Bxc2 { Black captures the queen. (If 1...Rxg7 2.Qxf5 +-). [%cal f5c2] } 2.
+Rg6+ $1
+{ Discovered check! But not 2.Rxf7+ Kg8 3.Rg7+ Kf8 4.Bxc2 which is less accurate. [%cal g7g6] }
+2... Kh7
+{ The king must step forward. (If 2...Rf6 3.Bxf6+ Kh7 4.Bxc2! +-). [%cal h8h7] }
+3. Bxc2 $1
+{ Eliminating the bishop. Black has no defence against the upcoming double checks. [%cal b1c2] }
+3... Nc4
+{ If 3...h5 4.Reg1 +-. White now unleashes two consecutive double checks! [%cal b6c4] }
+4. Rg7+
+{ First double check! Rook checks from g7 and bishop from c2. [%csl Rg7,Rc2][%cal g7h7,c2h7] }
+4... Kh8 { Forced. [%cal h7h8] } 5. Rh7+
+{ Second double check! Rook checks from h7 and bishop from c2. [%csl Rh7,Rc2][%cal h7h8,c2h7] }
+5... Kg8 { Forced. [%cal h8g8] } 6. Rh8# { Checkmate! [%csl Rh8][%cal h7h8] }
+1-0
+
+
+
+[Event "Chapter 05: Double Check - Forced Mate in Six"]
+[Site "Ribeirao Pre"]
+[Date "1949.??.??"]
+[Round "5.05"]
+[White "L.Engels"]
+[Black "R.Cardoso"]
+[Result "1-0"]
+[FEN "2r1b1k1/p1q1brp1/1p2p1QB/4p3/4N3/2PBR3/P5PP/6K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "5"]
+[Section "Theory"]
+[Topic "Decoy queen sacrifice into double check"]
+
+{ White has a forced mate in six moves. } 1. Qh7+ $3
+{ Enticing the king onto the fatal d3-h7 diagonal. (1...Kf8 2.Qh8#). [%csl Rh7][%cal g6h7] }
+1... Kxh7 { Forced. [%cal g8h7] } 2. Nf6+ $1
+{ Double check! Knight on f6 and bishop on d3. [%csl Rf6,Rd3][%cal f6h7,d3h7] }
+2... Kh8 { Retreating. If 2...Kxh6 3.Rh3+ Kg5 4.Rg3+ Kxf6 5.Rg6#. [%cal h7h8] }
+3. Bxg7+ $1 { Decisive clearance sacrifice. [%cal h6g7] } 3... Kxg7
+{ If 3...Rxg7 4.Rh3+ Bh5 5.Rxh5+ Rh7 6.Rxh7#. [%cal h8g7] } 4. Rg3+ $1
+{ Bringing the rook into the mating net. [%cal e3g3] } 4... Kxf6
+{ King has no choice. [%cal g7f6] } 5. Rg6#
+{ Checkmate! [%csl Rg6][%cal g3g6] } 1-0
+
+
+
+[Event "Chapter 05: Double Check - King Hunt Combination"]
+[Site "Hungary"]
+[Date "1979.??.??"]
+[Round "5.06"]
+[White "Sugar"]
+[Black "Vegh"]
+[Result "0-1"]
+[FEN "8/5k2/2R1bnpp/2q2p2/5P2/4PB2/3R1KPP/8 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "5"]
+[Section "Theory"]
+[Topic "King hunt concluding in double check mate"]
+
+{ Black launches an imaginative, forcing mating attack. } 1... Ng4+ $1
+{ Beginning the combination. (If 2.Bxg4 Qxc6 -+). [%cal f6g4] } 2. Kg3
+{ King steps up. [%cal f2g3] } 2... Qxe3 { Attacking the rook. [%cal c5e3] } 3.
+Re2 { Guarding the rook. [%cal d2e2] } 3... Qxf4+ $3
+{ What has Black been preparing? A spectacular queen sacrifice! [%csl Rf4][%cal e3f4] }
+4. Kxf4 { Forced capture. [%cal g3f4] } 4... g5+
+{ Driving the white king further. [%cal g6g5] } 5. Kg3 { Retreat. [%cal f4g3] }
+5... f4+ { Closing the net. [%cal f5f4] } 6. Kh3 { Forced. [%cal g3h3] } 6...
+Nf2#
+{ Double check and mate! Knight checks from f2 and bishop from e6. [%csl Rf2,Re6][%cal f2h3,e6h3] }
+0-1
+
+
+
+[Event "Chapter 05: Double Check - Counter-Double Check"]
+[Site "Casual"]
+[Date "1990.??.??"]
+[Round "5.07"]
+[White "Friendly game"]
+[Black "N.N."]
+[Result "1-0"]
+[FEN "r4r1k/1bp4p/p3Pp1B/1pb2P1Q/7N/1P2p1PK/P6P/q7 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "5"]
+[Section "Theory"]
+[Topic "Defending against attack with double check"]
+
+{ White initiates a breakthrough with a knight sacrifice. } 1. Ng6+ $3
+{ The threat is now a discovered check followed by Qh7#. [%csl Rg6][%cal h4g6] }
+1... hxg6 { Forced capture. [%cal h7g6] } 2. fxg6
+{ Threatening discovered check and mate. (2.Bg7+ only leads to a draw after 2...Kxg7 3.Qxg6+ Kh8 4.Qh6+ Kg8 5.Qg6+=). [%cal f5g6] }
+2... Qf1+ { Black tries to counterattack. [%cal a1f1] } 3. Kh4
+{ King escapes. [%cal h3h4] } 3... Qf3
+{ Black attacks the queen, but White replies with a double check! [%cal f1f3] }
+4. Bg7+ $3
+{ Double check! Bishop checks from g7 and queen from h5. [%csl Rg7,Rh5][%cal g7h8,h5h8] }
+4... Kxg7 { King must take. [%cal h8g7] } 5. Qh7#
+{ Checkmate! [%csl Rh7][%cal h5h7] } 1-0
+
+
+
+[Event "Chapter 05: Double Check - Beware of Double Check"]
+[Site "Paris"]
+[Date "1900.??.??"]
+[Round "5.08"]
+[White "Disti"]
+[Black "Rozsypal"]
+[Result "1-0"]
+[FEN "r1b1kb1r/pp2nppp/2pQ4/6B1/2B1P3/2N5/PqP2PPP/R3K2R w KQkq - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "5"]
+[Section "Theory"]
+[Topic "Beware of double check"]
+
+{ Here is another example of the theme: 'Beware of the double check'. } 1. Rd1
+$1 { Threatening immediate mate with Qd8#. [%cal a1d1] } 1... Qxc3+
+{ Greedily grabbing the knight. (1...Bg4 was better). [%cal b2c3] } 2. Bd2 $1
+{ Blocking the check and setting up the trap. [%cal c1d2] } 2... Qxc4 $4
+{ Black does not spot the trap with which we are already familiar! He had to play 2...Nd5 3.Bxc3 Bxd6 4.exd5 +/-. [%cal c3c4] }
+3. Qd8+ $3 { The classic queen sacrifice! [%csl Rd8][%cal d6d8] } 3... Kxd8
+{ Forced capture. [%cal e8d8] } 4. Ba5+
+{ Double check! Bishop on a5 and rook on d1. [%csl Ra5,Rd1][%cal a5d8,d1d8] }
+4... Ke8 { The only move. [%cal d8e8] } 5. Rd8#
+{ Checkmate! [%csl Rd8][%cal d1d8] } 1-0
+
+
+
+[Event "Chapter 05: Double Check - Surviving Double Check"]
+[Site "Aeroflot Open, Moscow"]
+[Date "2003.??.??"]
+[Round "5.09"]
+[White "A.Dreev"]
+[Black "A.Yusupov"]
+[Result "1-0"]
+[FEN "2r4k/4Q1pp/3P4/8/3q4/1B6/P4nPP/5RK1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "5"]
+[Section "Theory"]
+[Topic "Surviving the double check"]
+
+{ Although a double check is a dangerous weapon, it does not always win! White can survive the double check. }
+1. g3 $1
+{ Accurate defense! (1.h3?! Ne4+ 2.Kh2 Qxd6+ is less good. And certainly not 1.d7?? Nh3+ 2.Kh1 Qg1+ 3.Rxg1 Nf2# smothered mate!). [%cal g2g3] }
+1... Nh3+ { Delivering double check. [%cal f2h3] } 2. Kg2
+{ White king steps safely aside and White wins (+-). [%cal g1g2] } 1-0
+
+
+
+[Event "Chapter 05: Double Check - Chandler Mating Motif"]
+[Site "How To Beat Your Dad At Chess"]
+[Date "1998.??.??"]
+[Round "5.10"]
+[White "Chandler"]
+[Black "Classic Motif"]
+[Result "0-1"]
+[FEN "r5k1/pb1p2pp/1p2p3/1N1nn3/P2N4/5qP1/1P3P1P/R2Q1RK1 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "5"]
+[Section "Theory"]
+[Topic "Murray Chandler double-check mating motif"]
+
+{ We finish with an example from Murray Chandler's book How To Beat Your Dad At Chess.
+
+In the test which follows, try to exploit the power of the double check! [%csl Gg2,Gb7,Ge5][%cal f3g2,b7g2,e5f3] }
+1... Qg2+ $3
+{ Brilliant decoy sacrifice onto the firing line of the b7 bishop! [%csl Rg2][%cal f3g2] }
+2. Kxg2 { Forced capture. [%cal g1g2] } 2... Nf4+
+{ Double check! Knight on f4 and bishop on b7. [%csl Rf4,Rb7][%cal f4g2,b7g2] }
+3. Kg1 { The king must retreat. [%cal g2g1] } 3... Nh3#
+{ Checkmate! [%csl Rh3][%cal f4h3] } 0-1
+
+
+

@@ -1,0 +1,746 @@
+[Event "Chapter 10: The Opposition - Lichess Exercise 01"]
+[Site "https://lichess.org/training/05qIk"]
+[Date "2026.10.11"]
+[Round "10.51"]
+[White "Black to move"]
+[Black "Puzzle #05qIk"]
+[Result "*"]
+[FEN "8/8/8/5P2/4K1kp/8/8/8 b - - 0 55"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "10"]
+[Section "Lichess Exercises"]
+[PuzzleId "05qIk"]
+[PuzzleRating "507"]
+[Difficulty "★"]
+[Themes "advancedPawn crushing endgame long pawnEndgame promotion"]
+
+{ Lichess Tactical Exercise #1
+
+Puzzle ID: 05qIk
+Difficulty Rating: 507 (★)
+Themes: advancedPawn crushing endgame long pawnEndgame promotion
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gh4,Gh3][%cal Gh4h3] }
+55... h3 { [%csl Gh3][%cal Gh4h3] } 56. Ke5 { [%csl Ge5][%cal Ge4e5] } 56... h2
+{ [%csl Gh2][%cal Gh3h2] } 57. f6 { [%csl Gf6][%cal Gf5f6] } 57... h1=Q
+{ Winning material and securing a winning position. [%csl Gh1][%cal Gh2h1] } *
+
+
+
+[Event "Chapter 10: The Opposition - Lichess Exercise 02"]
+[Site "https://lichess.org/training/01tUB"]
+[Date "2026.10.11"]
+[Round "10.52"]
+[White "Black to move"]
+[Black "Puzzle #01tUB"]
+[Result "*"]
+[FEN "8/8/p4k2/P2p3p/3P3P/5K2/8/8 b - - 5 48"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "10"]
+[Section "Lichess Exercises"]
+[PuzzleId "01tUB"]
+[PuzzleRating "800"]
+[Difficulty "★"]
+[Themes "crushing endgame pawnEndgame short zugzwang"]
+
+{ Lichess Tactical Exercise #2
+
+Puzzle ID: 01tUB
+Difficulty Rating: 800 (★)
+Themes: crushing endgame pawnEndgame short zugzwang
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gf6,Gf5][%cal Gf6f5] }
+48... Kf5 { [%csl Gf5][%cal Gf6f5] } 49. Ke3 { [%csl Ge3][%cal Gf3e3] } 49...
+Kg4
+{ Winning material and securing a winning position. [%csl Gg4][%cal Gf5g4] } *
+
+
+
+[Event "Chapter 10: The Opposition - Lichess Exercise 03"]
+[Site "https://lichess.org/training/04wvA"]
+[Date "2026.10.11"]
+[Round "10.53"]
+[White "White to move"]
+[Black "Puzzle #04wvA"]
+[Result "*"]
+[FEN "8/5p2/7p/KP3kp1/8/5p2/6P1/8 w - - 0 53"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "10"]
+[Section "Lichess Exercises"]
+[PuzzleId "04wvA"]
+[PuzzleRating "912"]
+[Difficulty "★"]
+[Themes "advancedPawn crushing endgame long pawnEndgame"]
+
+{ Lichess Tactical Exercise #3
+
+Puzzle ID: 04wvA
+Difficulty Rating: 912 (★)
+Themes: advancedPawn crushing endgame long pawnEndgame
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gg2,Gf3][%cal Gg2f3] }
+53. gxf3 { [%csl Gf3][%cal Gg2f3] } 53... h5 { [%csl Gh5][%cal Gh6h5] } 54. b6
+{ [%csl Gb6][%cal Gb5b6] } 54... h4 { [%csl Gh4][%cal Gh5h4] } 55. b7
+{ Winning material and securing a winning position. [%csl Gb7][%cal Gb6b7] } *
+
+
+
+[Event "Chapter 10: The Opposition - Lichess Exercise 04"]
+[Site "https://lichess.org/training/00YhS"]
+[Date "2026.10.11"]
+[Round "10.54"]
+[White "Black to move"]
+[Black "Puzzle #00YhS"]
+[Result "*"]
+[FEN "7K/8/8/5p2/4kP2/6P1/8/8 b - - 0 62"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "10"]
+[Section "Lichess Exercises"]
+[PuzzleId "00YhS"]
+[PuzzleRating "979"]
+[Difficulty "★"]
+[Themes "crushing endgame long pawnEndgame"]
+
+{ Lichess Tactical Exercise #4
+
+Puzzle ID: 00YhS
+Difficulty Rating: 979 (★)
+Themes: crushing endgame long pawnEndgame
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Ge4,Gf3][%cal Ge4f3] }
+62... Kf3 { [%csl Gf3][%cal Ge4f3] } 63. Kg7 { [%csl Gg7][%cal Gh8g7] } 63...
+Kxg3 { [%csl Gg3][%cal Gf3g3] } 64. Kf6 { [%csl Gf6][%cal Gg7f6] } 64... Kxf4
+{ Winning material and securing a winning position. [%csl Gf4][%cal Gg3f4] } *
+
+
+
+[Event "Chapter 10: The Opposition - Lichess Exercise 05"]
+[Site "https://lichess.org/training/01BTT"]
+[Date "2026.10.11"]
+[Round "10.55"]
+[White "White to move"]
+[Black "Puzzle #01BTT"]
+[Result "*"]
+[FEN "8/7p/6pP/p2k1p2/1p1P1P2/PP2K3/8/8 w - - 0 50"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "10"]
+[Section "Lichess Exercises"]
+[PuzzleId "01BTT"]
+[PuzzleRating "1066"]
+[Difficulty "★"]
+[Themes "crushing endgame long pawnEndgame zugzwang"]
+
+{ Lichess Tactical Exercise #5
+
+Puzzle ID: 01BTT
+Difficulty Rating: 1066 (★)
+Themes: crushing endgame long pawnEndgame zugzwang
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Ga3,Gb4][%cal Ga3b4] }
+50. axb4 { [%csl Gb4][%cal Ga3b4] } 50... axb4 { [%csl Gb4][%cal Ga5b4] } 51.
+Kd3 { [%csl Gd3][%cal Ge3d3] } 51... Ke6 { [%csl Ge6][%cal Gd5e6] } 52. Kc4
+{ Winning material and securing a winning position. [%csl Gc4][%cal Gd3c4] } *
+
+
+
+[Event "Chapter 10: The Opposition - Lichess Exercise 06"]
+[Site "https://lichess.org/training/02K78"]
+[Date "2026.10.11"]
+[Round "10.56"]
+[White "White to move"]
+[Black "Puzzle #02K78"]
+[Result "*"]
+[FEN "8/8/5p2/7k/4KP2/8/8/8 w - - 1 66"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "10"]
+[Section "Lichess Exercises"]
+[PuzzleId "02K78"]
+[PuzzleRating "1076"]
+[Difficulty "★"]
+[Themes "crushing endgame master pawnEndgame short"]
+
+{ Lichess Tactical Exercise #6
+
+Puzzle ID: 02K78
+Difficulty Rating: 1076 (★)
+Themes: crushing endgame master pawnEndgame short
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Ge4,Gf5][%cal Ge4f5] }
+66. Kf5 { [%csl Gf5][%cal Ge4f5] } 66... Kh6 { [%csl Gh6][%cal Gh5h6] } 67.
+Kxf6
+{ Winning material and securing a winning position. [%csl Gf6][%cal Gf5f6] } *
+
+
+
+[Event "Chapter 10: The Opposition - Lichess Exercise 07"]
+[Site "https://lichess.org/training/06POa"]
+[Date "2026.10.11"]
+[Round "10.57"]
+[White "Black to move"]
+[Black "Puzzle #06POa"]
+[Result "*"]
+[FEN "8/8/3k2pp/2p2p2/2K2PP1/1P5P/8/8 b - - 0 47"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "10"]
+[Section "Lichess Exercises"]
+[PuzzleId "06POa"]
+[PuzzleRating "1243"]
+[Difficulty "★★"]
+[Themes "crushing endgame pawnEndgame short"]
+
+{ Lichess Tactical Exercise #7
+
+Puzzle ID: 06POa
+Difficulty Rating: 1243 (★★)
+Themes: crushing endgame pawnEndgame short
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gf5,Gg4][%cal Gf5g4] }
+47... fxg4 { [%csl Gg4][%cal Gf5g4] } 48. hxg4 { [%csl Gg4][%cal Gh3g4] } 48...
+h5 { Winning material and securing a winning position. [%csl Gh5][%cal Gh6h5] }
+*
+
+
+
+[Event "Chapter 10: The Opposition - Lichess Exercise 08"]
+[Site "https://lichess.org/training/01Uvy"]
+[Date "2026.10.11"]
+[Round "10.58"]
+[White "White to move"]
+[Black "Puzzle #01Uvy"]
+[Result "*"]
+[FEN "8/7p/6p1/3k4/5KPP/8/8/8 w - - 1 51"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "10"]
+[Section "Lichess Exercises"]
+[PuzzleId "01Uvy"]
+[PuzzleRating "1309"]
+[Difficulty "★★"]
+[Themes "crushing endgame pawnEndgame short"]
+
+{ Lichess Tactical Exercise #8
+
+Puzzle ID: 01Uvy
+Difficulty Rating: 1309 (★★)
+Themes: crushing endgame pawnEndgame short
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gf4,Gg5][%cal Gf4g5] }
+51. Kg5 { [%csl Gg5][%cal Gf4g5] } 51... Ke4 { [%csl Ge4][%cal Gd5e4] } 52. Kh6
+{ Winning material and securing a winning position. [%csl Gh6][%cal Gg5h6] } *
+
+
+
+[Event "Chapter 10: The Opposition - Lichess Exercise 09"]
+[Site "https://lichess.org/training/01Me6"]
+[Date "2026.10.11"]
+[Round "10.59"]
+[White "White to move"]
+[Black "Puzzle #01Me6"]
+[Result "*"]
+[FEN "8/8/8/pK2k3/P7/8/8/8 w - - 2 60"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "10"]
+[Section "Lichess Exercises"]
+[PuzzleId "01Me6"]
+[PuzzleRating "1349"]
+[Difficulty "★★"]
+[Themes "crushing defensiveMove endgame long pawnEndgame"]
+
+{ Lichess Tactical Exercise #9
+
+Puzzle ID: 01Me6
+Difficulty Rating: 1349 (★★)
+Themes: crushing defensiveMove endgame long pawnEndgame
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gb5,Ga5][%cal Gb5a5] }
+60. Kxa5 { [%csl Ga5][%cal Gb5a5] } 60... Kd6 { [%csl Gd6][%cal Ge5d6] } 61.
+Kb6 { [%csl Gb6][%cal Ga5b6] } 61... Kd7 { [%csl Gd7][%cal Gd6d7] } 62. Kb7
+{ Winning material and securing a winning position. [%csl Gb7][%cal Gb6b7] } *
+
+
+
+[Event "Chapter 10: The Opposition - Lichess Exercise 10"]
+[Site "https://lichess.org/training/07VUw"]
+[Date "2026.10.11"]
+[Round "10.60"]
+[White "Black to move"]
+[Black "Puzzle #07VUw"]
+[Result "*"]
+[FEN "8/6pp/2p5/p4kPK/1P5P/1P6/8/8 b - - 0 36"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "10"]
+[Section "Lichess Exercises"]
+[PuzzleId "07VUw"]
+[PuzzleRating "1380"]
+[Difficulty "★★"]
+[Themes "endgame mate mateIn2 pawnEndgame short"]
+
+{ Lichess Tactical Exercise #10
+
+Puzzle ID: 07VUw
+Difficulty Rating: 1380 (★★)
+Themes: endgame mate mateIn2 pawnEndgame short
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Ga5,Gb4,Rh5][%cal Ga5b4] }
+36... axb4 { [%csl Gb4][%cal Ga5b4] } 37. g6 { [%csl Gg6][%cal Gg5g6] } 37...
+hxg6# { Checkmate! The king has no escape. [%csl Gg6,Rg6][%cal Gh7g6] } *
+
+
+
+[Event "Chapter 10: The Opposition - Lichess Exercise 11"]
+[Site "https://lichess.org/training/021cc"]
+[Date "2026.10.11"]
+[Round "10.61"]
+[White "Black to move"]
+[Black "Puzzle #021cc"]
+[Result "*"]
+[FEN "8/8/2p1k1p1/p1KpP3/P4PP1/8/8/8 b - - 1 39"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "10"]
+[Section "Lichess Exercises"]
+[PuzzleId "021cc"]
+[PuzzleRating "1395"]
+[Difficulty "★★"]
+[Themes "crushing deflection endgame pawnEndgame short"]
+
+{ Lichess Tactical Exercise #11
+
+Puzzle ID: 021cc
+Difficulty Rating: 1395 (★★)
+Themes: crushing deflection endgame pawnEndgame short
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gg6,Gg5][%cal Gg6g5] }
+39... g5 { [%csl Gg5][%cal Gg6g5] } 40. fxg5 { [%csl Gg5][%cal Gf4g5] } 40...
+Kxe5
+{ Winning material and securing a winning position. [%csl Ge5][%cal Ge6e5] } *
+
+
+
+[Event "Chapter 10: The Opposition - Lichess Exercise 12"]
+[Site "https://lichess.org/training/05tWI"]
+[Date "2026.10.11"]
+[Round "10.62"]
+[White "Black to move"]
+[Black "Puzzle #05tWI"]
+[Result "*"]
+[FEN "8/2k2p2/2p4p/2p1p1p1/P1P1P1P1/4KPP1/8/8 b - - 2 38"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "10"]
+[Section "Lichess Exercises"]
+[PuzzleId "05tWI"]
+[PuzzleRating "1590"]
+[Difficulty "★★"]
+[Themes "crushing endgame long pawnEndgame"]
+
+{ Lichess Tactical Exercise #12
+
+Puzzle ID: 05tWI
+Difficulty Rating: 1590 (★★)
+Themes: crushing endgame long pawnEndgame
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gc7,Gb6][%cal Gc7b6] }
+38... Kb6 { [%csl Gb6][%cal Gc7b6] } 39. Kd2 { [%csl Gd2][%cal Ge3d2] } 39...
+Ka5 { [%csl Ga5][%cal Gb6a5] } 40. Kc2 { [%csl Gc2][%cal Gd2c2] } 40... Kxa4
+{ Winning material and securing a winning position. [%csl Ga4][%cal Ga5a4] } *
+
+
+
+[Event "Chapter 10: The Opposition - Lichess Exercise 13"]
+[Site "https://lichess.org/training/01AIF"]
+[Date "2026.10.11"]
+[Round "10.63"]
+[White "Black to move"]
+[Black "Puzzle #01AIF"]
+[Result "*"]
+[FEN "8/8/2p4K/1p3kp1/1P6/2P4P/8/8 b - - 0 52"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "10"]
+[Section "Lichess Exercises"]
+[PuzzleId "01AIF"]
+[PuzzleRating "1736"]
+[Difficulty "★★★"]
+[Themes "crushing endgame pawnEndgame short"]
+
+{ Lichess Tactical Exercise #13
+
+Puzzle ID: 01AIF
+Difficulty Rating: 1736 (★★★)
+Themes: crushing endgame pawnEndgame short
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gg5,Gg4][%cal Gg5g4] }
+52... g4 { [%csl Gg4][%cal Gg5g4] } 53. hxg4+
+{ Forcing check! [%csl Gg4][%cal Gh3g4] } 53... Kxg4
+{ Winning material and securing a winning position. [%csl Gg4][%cal Gf5g4] } *
+
+
+
+[Event "Chapter 10: The Opposition - Lichess Exercise 14"]
+[Site "https://lichess.org/training/05uVC"]
+[Date "2026.10.11"]
+[Round "10.64"]
+[White "Black to move"]
+[Black "Puzzle #05uVC"]
+[Result "*"]
+[FEN "8/4kp2/2p4p/p1P2Kp1/6P1/P6P/1P6/8 b - - 0 34"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "10"]
+[Section "Lichess Exercises"]
+[PuzzleId "05uVC"]
+[PuzzleRating "1739"]
+[Difficulty "★★★"]
+[Themes "crushing defensiveMove endgame long pawnEndgame quietMove zugzwang"]
+
+{ Lichess Tactical Exercise #14
+
+Puzzle ID: 05uVC
+Difficulty Rating: 1739 (★★★)
+Themes: crushing defensiveMove endgame long pawnEndgame quietMove zugzwang
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Ga5,Ga4][%cal Ga5a4] }
+34... a4 { [%csl Ga4][%cal Ga5a4] } 35. Ke5 { [%csl Ge5][%cal Gf5e5] } 35...
+f6+ { Forcing check! [%csl Gf6][%cal Gf7f6] } 36. Kf5
+{ [%csl Gf5][%cal Ge5f5] } 36... Kf7
+{ Winning material and securing a winning position. [%csl Gf7][%cal Ge7f7] } *
+
+
+
+[Event "Chapter 10: The Opposition - Lichess Exercise 15"]
+[Site "https://lichess.org/training/015JV"]
+[Date "2026.10.11"]
+[Round "10.65"]
+[White "White to move"]
+[Black "Puzzle #015JV"]
+[Result "*"]
+[FEN "8/p5p1/1p3pk1/4p1p1/3p2P1/1P1P1K1P/P1P2P2/8 w - - 1 38"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "10"]
+[Section "Lichess Exercises"]
+[PuzzleId "015JV"]
+[PuzzleRating "1751"]
+[Difficulty "★★★"]
+[Themes "advantage endgame pawnEndgame short"]
+
+{ Lichess Tactical Exercise #15
+
+Puzzle ID: 015JV
+Difficulty Rating: 1751 (★★★)
+Themes: advantage endgame pawnEndgame short
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gf3,Ge4][%cal Gf3e4] }
+38. Ke4 { [%csl Ge4][%cal Gf3e4] } 38... Kf7 { [%csl Gf7][%cal Gg6f7] } 39. Kd5
+{ Winning material and securing a winning position. [%csl Gd5][%cal Ge4d5] } *
+
+
+
+[Event "Chapter 10: The Opposition - Lichess Exercise 16"]
+[Site "https://lichess.org/training/037Ap"]
+[Date "2026.10.11"]
+[Round "10.66"]
+[White "Black to move"]
+[Black "Puzzle #037Ap"]
+[Result "*"]
+[FEN "8/8/2p2k2/p5p1/Pp1P1pPP/1P3K2/8/8 b - - 0 37"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "10"]
+[Section "Lichess Exercises"]
+[PuzzleId "037Ap"]
+[PuzzleRating "2009"]
+[Difficulty "★★★"]
+[Themes "crushing defensiveMove endgame pawnEndgame short zugzwang"]
+
+{ Lichess Tactical Exercise #16
+
+Puzzle ID: 037Ap
+Difficulty Rating: 2009 (★★★)
+Themes: crushing defensiveMove endgame pawnEndgame short zugzwang
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gg5,Gh4][%cal Gg5h4] }
+37... gxh4 { [%csl Gh4][%cal Gg5h4] } 38. Kxf4 { [%csl Gf4][%cal Gf3f4] } 38...
+Kg6
+{ Winning material and securing a winning position. [%csl Gg6][%cal Gf6g6] } *
+
+
+
+[Event "Chapter 10: The Opposition - Lichess Exercise 17"]
+[Site "https://lichess.org/training/00ZvN"]
+[Date "2026.10.11"]
+[Round "10.67"]
+[White "White to move"]
+[Black "Puzzle #00ZvN"]
+[Result "*"]
+[FEN "8/8/8/4k1pp/5p2/4KPPP/8/8 w - - 0 36"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "10"]
+[Section "Lichess Exercises"]
+[PuzzleId "00ZvN"]
+[PuzzleRating "2210"]
+[Difficulty "★★★"]
+[Themes "crushing defensiveMove endgame long pawnEndgame"]
+
+{ Lichess Tactical Exercise #17
+
+Puzzle ID: 00ZvN
+Difficulty Rating: 2210 (★★★)
+Themes: crushing defensiveMove endgame long pawnEndgame
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gg3,Gf4][%cal Gg3f4] }
+36. gxf4+ { Forcing check! [%csl Gf4][%cal Gg3f4] } 36... gxf4+
+{ Forcing check! [%csl Gf4][%cal Gg5f4] } 37. Kd3 { [%csl Gd3][%cal Ge3d3] }
+37... Kf6 { [%csl Gf6][%cal Ge5f6] } 38. h4
+{ Winning material and securing a winning position. [%csl Gh4][%cal Gh3h4] } *
+
+
+
+[Event "Chapter 10: The Opposition - Lichess Exercise 18"]
+[Site "https://lichess.org/training/00aNB"]
+[Date "2026.10.11"]
+[Round "10.68"]
+[White "Black to move"]
+[Black "Puzzle #00aNB"]
+[Result "*"]
+[FEN "8/7K/pp3k2/2p4P/P7/2P5/8/8 b - - 1 44"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "10"]
+[Section "Lichess Exercises"]
+[PuzzleId "00aNB"]
+[PuzzleRating "2229"]
+[Difficulty "★★★"]
+[Themes "crushing endgame pawnEndgame quietMove veryLong"]
+
+{ Lichess Tactical Exercise #18
+
+Puzzle ID: 00aNB
+Difficulty Rating: 2229 (★★★)
+Themes: crushing endgame pawnEndgame quietMove veryLong
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gc5,Gc4][%cal Gc5c4] }
+44... c4 { [%csl Gc4][%cal Gc5c4] } 45. Kg8 { [%csl Gg8][%cal Gh7g8] } 45...
+Kg5 { [%csl Gg5][%cal Gf6g5] } 46. Kf7 { [%csl Gf7][%cal Gg8f7] } 46... b5
+{ [%csl Gb5][%cal Gb6b5] } 47. axb5 { [%csl Gb5][%cal Ga4b5] } 47... axb5
+{ [%csl Gb5][%cal Ga6b5] } 48. Ke6 { [%csl Ge6][%cal Gf7e6] } 48... b4
+{ Winning material and securing a winning position. [%csl Gb4][%cal Gb5b4] } *
+
+
+
+[Event "Chapter 10: The Opposition - Lichess Exercise 19"]
+[Site "https://lichess.org/training/05r2A"]
+[Date "2026.10.11"]
+[Round "10.69"]
+[White "White to move"]
+[Black "Puzzle #05r2A"]
+[Result "*"]
+[FEN "8/1p6/4k1p1/1pP2p1p/pP2K3/P4P1P/6P1/8 w - - 0 37"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "10"]
+[Section "Lichess Exercises"]
+[PuzzleId "05r2A"]
+[PuzzleRating "2304"]
+[Difficulty "★★★"]
+[Themes "crushing defensiveMove endgame long pawnEndgame quietMove zugzwang"]
+
+{ Lichess Tactical Exercise #19
+
+Puzzle ID: 05r2A
+Difficulty Rating: 2304 (★★★)
+Themes: crushing defensiveMove endgame long pawnEndgame quietMove zugzwang
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Ge4,Gd4][%cal Ge4d4] }
+37. Kd4 { [%csl Gd4][%cal Ge4d4] } 37... h4 { [%csl Gh4][%cal Gh5h4] } 38. f4
+{ [%csl Gf4][%cal Gf3f4] } 38... Kd7 { [%csl Gd7][%cal Ge6d7] } 39. Kd5
+{ Winning material and securing a winning position. [%csl Gd5][%cal Gd4d5] } *
+
+
+
+[Event "Chapter 10: The Opposition - Lichess Exercise 20"]
+[Site "https://lichess.org/training/00LXD"]
+[Date "2026.10.11"]
+[Round "10.70"]
+[White "Black to move"]
+[Black "Puzzle #00LXD"]
+[Result "*"]
+[FEN "8/p7/1p2k1pp/5p2/P2P1P2/4K3/1P5P/8 b - - 0 37"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "10"]
+[Section "Lichess Exercises"]
+[PuzzleId "00LXD"]
+[PuzzleRating "2318"]
+[Difficulty "★★★"]
+[Themes "advantage endgame master pawnEndgame short"]
+
+{ Lichess Tactical Exercise #20
+
+Puzzle ID: 00LXD
+Difficulty Rating: 2318 (★★★)
+Themes: advantage endgame master pawnEndgame short
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gg6,Gg5][%cal Gg6g5] }
+37... g5 { [%csl Gg5][%cal Gg6g5] } 38. fxg5 { [%csl Gg5][%cal Gf4g5] } 38...
+hxg5
+{ Winning material and securing a winning position. [%csl Gg5][%cal Gh6g5] } *
+
+
+
+[Event "Chapter 10: The Opposition - Lichess Exercise 21"]
+[Site "https://lichess.org/training/01zXC"]
+[Date "2026.10.11"]
+[Round "10.71"]
+[White "Black to move"]
+[Black "Puzzle #01zXC"]
+[Result "*"]
+[FEN "8/8/4kpp1/8/5PP1/6K1/8/8 b - - 2 52"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "10"]
+[Section "Lichess Exercises"]
+[PuzzleId "01zXC"]
+[PuzzleRating "2343"]
+[Difficulty "★★★"]
+[Themes "crushing defensiveMove endgame long pawnEndgame quietMove"]
+
+{ Lichess Tactical Exercise #21
+
+Puzzle ID: 01zXC
+Difficulty Rating: 2343 (★★★)
+Themes: crushing defensiveMove endgame long pawnEndgame quietMove
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Ge6,Gd5][%cal Ge6d5] }
+52... Kd5 { [%csl Gd5][%cal Ge6d5] } 53. f5 { [%csl Gf5][%cal Gf4f5] } 53... g5
+{ [%csl Gg5][%cal Gg6g5] } 54. Kf3 { [%csl Gf3][%cal Gg3f3] } 54... Kd4
+{ Winning material and securing a winning position. [%csl Gd4][%cal Gd5d4] } *
+
+
+
+[Event "Chapter 10: The Opposition - Lichess Exercise 22"]
+[Site "https://lichess.org/training/02Ef9"]
+[Date "2026.10.11"]
+[Round "10.72"]
+[White "White to move"]
+[Black "Puzzle #02Ef9"]
+[Result "*"]
+[FEN "8/8/1p2k2p/p3p3/PP2K2P/6P1/8/8 w - - 0 47"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "10"]
+[Section "Lichess Exercises"]
+[PuzzleId "02Ef9"]
+[PuzzleRating "2369"]
+[Difficulty "★★★"]
+[Themes "crushing endgame long pawnEndgame quietMove zugzwang"]
+
+{ Lichess Tactical Exercise #22
+
+Puzzle ID: 02Ef9
+Difficulty Rating: 2369 (★★★)
+Themes: crushing endgame long pawnEndgame quietMove zugzwang
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gb4,Ga5][%cal Gb4a5] }
+47. bxa5 { [%csl Ga5][%cal Gb4a5] } 47... bxa5 { [%csl Ga5][%cal Gb6a5] } 48.
+g4 { [%csl Gg4][%cal Gg3g4] } 48... Kf6 { [%csl Gf6][%cal Ge6f6] } 49. Kd5
+{ Winning material and securing a winning position. [%csl Gd5][%cal Ge4d5] } *
+
+
+
+[Event "Chapter 10: The Opposition - Lichess Exercise 23"]
+[Site "https://lichess.org/training/04rvf"]
+[Date "2026.10.11"]
+[Round "10.73"]
+[White "Black to move"]
+[Black "Puzzle #04rvf"]
+[Result "*"]
+[FEN "8/2p5/1p1p4/8/p1PPk3/P1P5/4K3/8 b - - 0 47"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "10"]
+[Section "Lichess Exercises"]
+[PuzzleId "04rvf"]
+[PuzzleRating "2487"]
+[Difficulty "★★★"]
+[Themes "crushing endgame pawnEndgame quietMove veryLong zugzwang"]
+
+{ Lichess Tactical Exercise #23
+
+Puzzle ID: 04rvf
+Difficulty Rating: 2487 (★★★)
+Themes: crushing endgame pawnEndgame quietMove veryLong zugzwang
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gd6,Gd5][%cal Gd6d5] }
+47... d5 { [%csl Gd5][%cal Gd6d5] } 48. cxd5 { [%csl Gd5][%cal Gc4d5] } 48...
+Kxd5 { [%csl Gd5][%cal Ge4d5] } 49. Kd3 { [%csl Gd3][%cal Ge2d3] } 49... b5
+{ [%csl Gb5][%cal Gb6b5] } 50. Ke3 { [%csl Ge3][%cal Gd3e3] } 50... Kc4
+{ Winning material and securing a winning position. [%csl Gc4][%cal Gd5c4] } *
+
+
+
+[Event "Chapter 10: The Opposition - Lichess Exercise 24"]
+[Site "https://lichess.org/training/05ZV5"]
+[Date "2026.10.11"]
+[Round "10.74"]
+[White "White to move"]
+[Black "Puzzle #05ZV5"]
+[Result "*"]
+[FEN "8/8/3k4/1P2ppp1/2K4p/5PP1/7P/8 w - - 0 37"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "10"]
+[Section "Lichess Exercises"]
+[PuzzleId "05ZV5"]
+[PuzzleRating "2562"]
+[Difficulty "★★★"]
+[Themes "crushing defensiveMove endgame long pawnEndgame"]
+
+{ Lichess Tactical Exercise #24
+
+Puzzle ID: 05ZV5
+Difficulty Rating: 2562 (★★★)
+Themes: crushing defensiveMove endgame long pawnEndgame
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gg3,Gg4][%cal Gg3g4] }
+37. g4 { [%csl Gg4][%cal Gg3g4] } 37... e4 { [%csl Ge4][%cal Ge5e4] } 38. gxf5
+{ [%csl Gf5][%cal Gg4f5] } 38... exf3 { [%csl Gf3][%cal Ge4f3] } 39. Kd3
+{ Winning material and securing a winning position. [%csl Gd3][%cal Gc4d3] } *
+
+
+

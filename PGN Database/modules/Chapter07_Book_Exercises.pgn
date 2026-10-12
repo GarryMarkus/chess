@@ -1,0 +1,329 @@
+[Event "Chapter 07: Book Exercise 7-1"]
+[Site "World Ch, Reykjavik (8)"]
+[Date "1972.??.??"]
+[Round "7.11"]
+[White "R.Fischer"]
+[Black "B.Spassky"]
+[Result "1-0"]
+[FEN "1r4k1/3nppbp/p2p2p1/q7/2b5/2N3P1/P2QPPBP/2RR2K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "7"]
+[Section "Book Exercises"]
+[Difficulty "★"]
+[Points "1"]
+
+{ Ex. 7-1 (1 point)
+
+White to move. Find the decisive discovered attack! [%csl Gc3,Gd2,Gc4,Ge7][%cal c3d5,d2c4] }
+1. Nd5 $1
+{ Discovered attack unmasking White's queen against Black's c4-bishop while attacking e7 (1 point). [%csl Rd5,Rd2][%cal c3d5,d2c4] }
+1... Qxd2 { Black trades queens. } 2. Nxe7+
+{ Intermediate check winning a pawn! } 2... Kf8 { King moves. } 3. Rxd2
+{ Recapturing the queen. } 3... Kxe7 { King takes knight. } 4. Rxc4
+{ White wins a clean pawn with complete control. } 4... Rb1+ { Counter-check. }
+5. Bf1 $18 { White is a pawn ahead with a technically winning endgame (1-0). }
+1-0
+
+
+
+[Event "Chapter 07: Book Exercise 7-2"]
+[Site "Correspondence"]
+[Date "1959.??.??"]
+[Round "7.12"]
+[White "Urdis"]
+[Black "Laiwa"]
+[Result "1-0"]
+[FEN "3kr1r1/ppp2p1p/2bp4/2nNPB2/2P2P2/1P6/P1QB1qPP/R6K w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "7"]
+[Section "Book Exercises"]
+[Difficulty "★★"]
+[Points "2"]
+
+{ Ex. 7-2 (2 points)
+
+White to move. Find the defensive and offensive discovered motif! [%csl Gd2,Gc2,Gg2,Gc7][%cal d2a5,c2g2] }
+1. Ba5 $1
+{ Discovered defence: unmasks White's queen on c2 to guard against 1...Qxg2#, while creating the threat 2.Bxc7# (2 points). But not 1.exd6?? allowing 1...Qxg2# nor 1.Be1?? allowing 1...Qf1#. [%csl Ra5,Rc2][%cal d2a5,c2g2,a5c7] }
+1... Bxd5 { Black removes the knight. } ( 1... Qxc2
+{ Greedy queen capture falls into checkmate. } 2. Bxc7# $1
+{ Checkmate by bishop on c7! } ) 2. Qxf2 { White captures the black queen. }
+2... Bxg2+ { Desperado check. } 3. Qxg2 { Queen takes bishop. } 3... Rxg2
+{ Rook takes queen. } 4. Kxg2 $18
+{ White is a rook ahead and wins easily (1-0). } 1-0
+
+
+
+[Event "Chapter 07: Book Exercise 7-3"]
+[Site "Tartu"]
+[Date "1979.??.??"]
+[Round "7.13"]
+[White "Ravinsch"]
+[Black "Tamm"]
+[Result "0-1"]
+[FEN "8/2p1kp2/1p6/2r5/4r1PK/P2R3P/4n3/4Q3 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "7"]
+[Section "Book Exercises"]
+[Difficulty "★★"]
+[Points "2"]
+
+{ Ex. 7-3 (2 points)
+
+Black to move. Find the decoy and discovered attack combination! [%csl Ge4,Gh4,Ge2,Gc5,Ge1][%cal e4h4,e2f4,c5e1] }
+1... Rh5+ $3 { A superb decoy sacrifice (1 point). [%csl Rh5][%cal e4h5] } 2.
+Kxh5 { White is forced to capture the rook. } 2... Nf4+ $1
+{ The correct discovered attack, unmasking the rook on c5 against White's queen on e1 (1 point). Of course not 2...Ng3+?? 3.Qxg3. [%csl Rf4,Rc5][%cal f4h5,c5e1] }
+3. Kg5 { King retreats. } 3... Ne6+ { Intermediate check! } 4. Kf5
+{ King steps forward. } 4... Rxe1 $15
+{ Black wins White's queen and the game (0-1). } 0-1
+
+
+
+[Event "Chapter 07: Book Exercise 7-4"]
+[Site "London (12)"]
+[Date "1858.??.??"]
+[Round "7.14"]
+[White "P.Morphy"]
+[Black "J.Loewenthal"]
+[Result "1-0"]
+[FEN "r3k2r/pp1n1ppp/2p1b3/3pP3/3P1N2/q2BQ3/P1P3PP/R4RK1 w kq - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "7"]
+[Section "Book Exercises"]
+[Difficulty "★"]
+[Points "1"]
+
+{ Ex. 7-4 (1 point)
+
+White to move. Find the discovered attack that wins Black's queen! [%csl Gd3,Ge3,Ga3,Gf8][%cal f4e6,d3g6,e3a3] }
+1. Nxe6 { Eliminating the defender of g6. } 1... fxe6 { Black recaptures. } 2.
+Bg6+ $1
+{ Discovered attack with check! The bishop gives check on g6, unmasking White's queen on e3 to win Black's queen on a3 (1 point). [%csl Rg6,Re3][%cal g6e8,e3a3] }
+1-0
+
+
+
+[Event "Chapter 07: Book Exercise 7-5"]
+[Site "Manchester"]
+[Date "1890.??.??"]
+[Round "7.15"]
+[White "S.Tarrasch"]
+[Black "J.Blackburne"]
+[Result "1-0"]
+[FEN "3rn2k/ppb2rpp/2ppqp2/5N2/2P1P3/1P5Q/PB3PPP/3RR1K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "7"]
+[Section "Book Exercises"]
+[Difficulty "★★"]
+[Points "2"]
+
+{ Ex. 7-5 (2 points)
+
+White to move. Find the discovered attack on Black's queen! [%csl Gf5,Ge1,Ge6,Gf7][%cal f5h6,e1e6,h6f7] }
+1. Nh6 $1
+{ Discovered attack: the knight attacks f7 while unmasking White's rook on e1 against Black's queen on e6 (1 point). [%csl Rh6,Re1][%cal f5h6,e1e6] }
+1... Qxh3 { Black captures White's queen. } ( 1... gxh6
+{ 1...gxh6 allows a direct queen capture. } 2. Qxe6 $18
+{ White wins Black's queen. } ) ( 1... Re7 { 1...Re7 defends the queen. } 2.
+Qxe6 { White trades queens. } 2... Rxe6 { Black recaptures. } 3. Nf7+
+{ Royal fork! } 3... Kg8 { King moves. } 4. Nxd8 $18
+{ White wins the exchange. } ) 2. Nxf7+
+{ Intermediate fork picking up the rook! } 2... Kg8 { King steps aside. } 3.
+gxh3 { Recapturing Black's queen. } 3... Kxf7 { King recaptures knight. } 4. f4
+$18
+{ White is an exchange and pawn ahead with a completely winning endgame (1 point). }
+1-0
+
+
+
+[Event "Chapter 07: Book Exercise 7-6"]
+[Site "Analysis"]
+[Date "1900.??.??"]
+[Round "7.16"]
+[White "Analysis"]
+[Black "S.Tarrasch"]
+[Result "0-1"]
+[FEN "r1b2rk1/ppp2ppp/1b1p1q2/3P4/BPPp4/8/PB1PQPPP/R4RK1 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "7"]
+[Section "Book Exercises"]
+[Difficulty "★"]
+[Points "1"]
+
+{ Ex. 7-6 (1 point)
+
+Black to move. Find the pawn advance with a discovered attack! [%csl Gd4,Gb6,Gb2,Ge2][%cal d4d3,b6b2] }
+1... d3 $1
+{ Discovered attack: the pawn attacks White's queen on e2 while unmasking Black's bishop on b6 against White's bishop on b2 (1 point). [%csl Rd3,Rb6][%cal d4d3,b6b2] }
+2. Bxf6 { White captures the queen. } ( 2. Qxd3 { 2.Qxd3 recaptures the pawn. }
+2... Qxb2 $15 { Black wins the bishop on b2 and remains a piece ahead. } ) 2...
+dxe2 $15 { Black captures White's queen with a winning position (0-1). } 0-1
+
+
+
+[Event "Chapter 07: Book Exercise 7-7"]
+[Site "Daugavpils"]
+[Date "1980.??.??"]
+[Round "7.17"]
+[White "Domuls"]
+[Black "Kazhoks"]
+[Result "1-0"]
+[FEN "r1b2rk1/2q2ppp/p1pppn2/8/Q1P5/B1PB4/P4PPP/R2R2K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "7"]
+[Section "Book Exercises"]
+[Difficulty "★"]
+[Points "1"]
+
+{ Ex. 7-7 (1 point)
+
+White to move. Find the combination that wins Black's queen! [%csl Ga3,Gd6,Gd3,Gh7,Gd1][%cal a3d6,d3h7,d1d6] }
+1. Bxd6 $1
+{ White captures on d6 (1 point). With the idea 1...Qxd6 2.Bxh7+ Kxh7 3.Rxd6 winning Black's queen. [%csl Rd6][%cal a3d6] }
+1... Qxd6 { Black recaptures the bishop. } 2. Bxh7+ $1
+{ Discovered attack with check! The bishop checks on h7 while unmasking White's rook on d1 against Black's queen on d6. [%csl Rh7,Rd1][%cal h7g8,d1d6] }
+2... Kxh7 { King captures bishop. } 3. Rxd6 $18
+{ White wins Black's queen and the game (1-0). } 1-0
+
+
+
+[Event "Chapter 07: Book Exercise 7-8"]
+[Site "Helsinki"]
+[Date "1957.??.??"]
+[Round "7.18"]
+[White "Bansdorf"]
+[Black "Lipola"]
+[Result "1-0"]
+[FEN "Q1bk4/p5p1/6r1/3p4/8/2P5/2PK1P1P/R4B1q w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "7"]
+[Section "Book Exercises"]
+[Difficulty "★"]
+[Points "1"]
+
+{ Ex. 7-8 (1 point)
+
+White to move. Find the decoy sacrifice that wins Black's queen! [%csl Ga8,Gc8,Gf1,Gh3,Ga1,Gh1][%cal a8c8,f1h3,a1h1] }
+1. Qxc8+ $3
+{ Decoy sacrifice! White gives up the queen to force Black's king onto c8 (1 point). [%csl Rc8][%cal a8c8] }
+1... Kxc8 { Black is forced to recapture with the king. } 2. Bh3+ $1
+{ Discovered attack with check! The bishop checks on h3 while unmasking White's rook on a1 to capture Black's queen on h1 with 3.Rxh1 (1-0). [%csl Rh3,Ra1][%cal h3c8,a1h1] }
+1-0
+
+
+
+[Event "Chapter 07: Book Exercise 7-9"]
+[Site "Leningrad"]
+[Date "1956.??.??"]
+[Round "7.19"]
+[White "A.Tolush"]
+[Black "V.Antoshin"]
+[Result "0-1"]
+[FEN "4r1k1/pb4p1/1pq2nQp/8/2PB1P1R/3R4/P5PP/6K1 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "7"]
+[Section "Book Exercises"]
+[Difficulty "★"]
+[Points "1"]
+
+{ Ex. 7-9 (1 point)
+
+Black to move. Find the combination that wins White's queen! [%csl Ge8,Ge1,Gf6,Ge4,Gc6,Gg6][%cal e8e1,f6e4,c6g6] }
+1... Re1+ { Decisive check dragging White's king into the center. } 2. Kf2
+{ King moves. } 2... Ne4+ $1
+{ Discovered attack with check! The knight checks on e4 while unmasking Black's queen on c6 against White's queen on g6 (1 point). [%csl Re4,Rc6][%cal e4f2,c6g6] }
+3. Kxe1 { King takes rook. } 3... Qxg6 $15
+{ Black wins White's queen and the game (0-1). } 0-1
+
+
+
+[Event "Chapter 07: Book Exercise 7-10"]
+[Site "Stockholm"]
+[Date "1980.??.??"]
+[Round "7.20"]
+[White "P.Votruba"]
+[Black "A.Josephson"]
+[Result "1-0"]
+[FEN "r4rk1/ppqn1pbp/2n1b1p1/3pN3/N2P1B2/P7/1P2BPPP/R2Q1RK1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "7"]
+[Section "Book Exercises"]
+[Difficulty "★"]
+[Points "1"]
+
+{ Ex. 7-10 (1 point)
+
+White to move. Find the discovered attack on Black's queen! [%csl Ge5,Gf4,Gc7,Gg6][%cal e5g6,f4c7] }
+1. Nxg6 $1
+{ Discovered attack: the knight takes on g6, unmasking White's bishop on f4 against Black's queen on c7 (1 point). Black resigned (1-0). [%csl Rg6,Rf4][%cal f4c7] }
+1-0
+
+
+
+[Event "Chapter 07: Book Exercise 7-11"]
+[Site "Correspondence"]
+[Date "1982.??.??"]
+[Round "7.21"]
+[White "Biesbardis"]
+[Black "Borisov"]
+[Result "1-0"]
+[FEN "2rr2k1/1b3ppp/ppqppb2/2n5/2P1P1Q1/1PN3P1/PB3PBP/3RR1K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "7"]
+[Section "Book Exercises"]
+[Difficulty "★"]
+[Points "1"]
+
+{ Ex. 7-11 (1 point)
+
+White to move. Find the discovered attack that wins material! [%csl Gc3,Gg4,Gf6,Gd5][%cal c3d5,g4f6] }
+1. Nd5 $1
+{ Discovered attack: the knight jumps to d5, unmasking White's queen on g4 against Black's bishop on f6 while attacking the queen on c6 (1 point). [%csl Rd5,Rg4][%cal c3d5,g4f6] }
+1... Bxb2 { Black captures White's bishop. } ( 1... exd5
+{ 1...exd5 captures the knight. } 2. Bxf6 { White captures the bishop on f6. }
+2... g6 { Parrying the mate threat on g7. } 3. exd5 $18
+{ White is a piece ahead with a winning attack. } ) 2. Ne7+ { Royal fork! }
+2... Kf8 { King steps aside. } 3. Nxc6 $18
+{ White wins Black's queen and the game (1-0). } 1-0
+
+
+
+[Event "Chapter 07: Book Exercise 7-12"]
+[Site "Hoogovens Beverwijk"]
+[Date "1962.??.??"]
+[Round "7.22"]
+[White "P.Trifunovic"]
+[Black "M.Aaron"]
+[Result "1-0"]
+[FEN "3r1q1k/p5b1/1r3p1p/1ppBpQpP/4P3/2P3P1/PP1R1PK1/3R4 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "7"]
+[Section "Book Exercises"]
+[Difficulty "★"]
+[Points "1"]
+
+{ Ex. 7-12 (1 point)
+
+White to move. Find the crushing clearance move with a double threat! [%csl Gd5,Gg8,Gh7,Gd8,Gd2][%cal d5g8,f5h7,d2d8] }
+1. Bg8 $1
+{ Threatening both 2.Qh7# mate and unmasking White's rook on d2 against Black's rook on d8 (1 point). [%csl Rg8,Rd2][%cal f5h7,d2d8] }
+1... Rxd2 { Black captures the rook. } ( 1... Qxg8
+{ 1...Qxg8 defends against mate. } 2. Rxd8 $18 { White wins Black's queen. } )
+( 1... Kxg8 { 1...Kxg8 takes the bishop. } 2. Rxd8 $18
+{ White wins Black's queen. } ) 2. Qh7# $1 { Checkmate by the queen! } 1-0
+
+
+

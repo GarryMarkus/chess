@@ -1,0 +1,280 @@
+[Event "Chapter 05: Book Exercises"]
+[Site "USSR"]
+[Date "1960.??.??"]
+[Round "Ex 5.01"]
+[White "I.Nei"]
+[Black "T.Petrosian"]
+[Result "1-0"]
+[FEN "3r1n1k/3P3p/pp3q2/2pQp3/P1P3B1/3b2R1/1P5P/6K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov"]
+[Difficulty "*"]
+[Points "1"]
+
+{ Ex. 5-1 (*): White to play and win (1 point). } 1. Qg8+ $3
+{ Drawing the king to the g-file. [%csl Rg8][%cal d5g8] } 1... Kxg8
+{ Forced capture. [%cal h8g8] } 2. Be6+
+{ Double check! Bishop on e6 and rook on g3. [%csl Re6,Rg3][%cal e6g8,g3g8] }
+2... Kh8 { Forced. [%cal g8h8] } 3. Rg8#
+{ Checkmate! (1 point). [%csl Rg8][%cal g3g8] } 1-0
+
+
+
+[Event "Chapter 05: Book Exercises"]
+[Site "USSR"]
+[Date "1965.??.??"]
+[Round "Ex 5.02"]
+[White "Kondrakov"]
+[Black "Gluhouski"]
+[Result "0-1"]
+[FEN "r4rk1/8/p5n1/1p3b2/2q5/P1N1B1Q1/1PPR2PP/5RK1 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov"]
+[Difficulty "*"]
+[Points "1"]
+
+{ Ex. 5-2 (*): Black to play and win (1 point). } 1... Qxf1+ $3
+{ Enticing the king onto the f-file. [%csl Rf1][%cal c4f1] } 2. Kxf1
+{ Forced capture. [%cal g1f1] } 2... Bd3+
+{ Double check! Bishop on d3 and rook on f8. [%csl Rd3,Rf8][%cal d3f1,f8f1] }
+3. Ke1 { 3.Kg1 meets the same fate: 3...Rf1#. [%cal f1e1] } 3... Rf1#
+{ Checkmate! (1 point). [%csl Rf1][%cal f8f1] } 0-1
+
+
+
+[Event "Chapter 05: Book Exercises"]
+[Site "Wolfsberg"]
+[Date "1986.??.??"]
+[Round "Ex 5.03"]
+[White "M.Djurkovic"]
+[Black "L.Cserna"]
+[Result "1-0"]
+[FEN "r4nkr/p3b2p/1pp1p1qB/5Q2/2BP4/2P4P/P5P1/4R1K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov"]
+[Difficulty "*"]
+[Points "1"]
+
+{ Ex. 5-3 (*): White to play and win (1 point). } 1. Rxe6 $3
+{ Opening up the c4-g8 diagonal! (1...Qf7 2.Rg6+ hxg6 3.Qxf7#; 1...Nxe6 2.Bxe6++-). [%csl Re6][%cal e1e6] }
+1... Qxf5 { Black takes the queen. [%cal g6f5] } 2. Rg6#
+{ Mate by double check! (1 point). Rook checks from g6 and bishop from c4. [%csl Rg6,Rc4][%cal g6g8,c4g8] }
+1-0
+
+
+
+[Event "Chapter 05: Book Exercises"]
+[Site "Poland"]
+[Date "1953.??.??"]
+[Round "Ex 5.04"]
+[White "S.Witkowski"]
+[Black "Blaschack"]
+[Result "1-0"]
+[FEN "6r1/p4rkp/3RQ1n1/1pp1p1B1/2p1P3/2P3R1/P4qPK/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov"]
+[Difficulty "**"]
+[Points "2"]
+
+{ Ex. 5-4 (**): White to play and win (2 points). } 1. Qxe5+ $3
+{ Sacrificing the queen! (1.Rd7! also earns 1 point). [%csl Re5][%cal e6e5] }
+1... Nxe5 { If 1...Kf8 2.Rd8# or 1...Rf6 2.Bxf6++-. [%cal g6e5] } 2. Bf6+ $1
+{ First double check! (1 point). But not 2.Bh6+? Kh8. [%csl Rf6,Rd6][%cal f6g7,d6g6] }
+2... Kh6 { If 2...Kf8 3.Rd8#. [%cal g7h6] } 3. Bg7+ $3
+{ Second double check! Bishop on g7 and rook on g3. [%csl Rg7,Rg3][%cal g7h6,g3g6] }
+3... Kh5 { The only retreat. [%cal h6h5] } 4. Rh6#
+{ Checkmate! (another 1 point - total 2 points). [%csl Rh6][%cal d6h6] } 1-0
+
+
+
+[Event "Chapter 05: Book Exercises"]
+[Site "Moscow"]
+[Date "1965.??.??"]
+[Round "Ex 5.05"]
+[White "O.Linder"]
+[Black "A.Kruglikov"]
+[Result "1-0"]
+[FEN "rnb1k2r/pp2ppbp/2p5/3Q4/8/5N2/P1qB1PPP/3RKB1R w Kkq - 0 11"]
+[SetUp "1"]
+[Annotator "Artur Yusupov"]
+[Difficulty "*"]
+[Points "1"]
+
+{ Ex. 5-5 (*): White to play and win (1 point). } 11. Qd8+ $3
+{ A brilliant decoy sacrifice! [%csl Rd8][%cal d5d8] } 11... Kxd8
+{ Black resigned in view of the forced mate. [%cal e8d8] } 12. Ba5+
+{ Double check! Bishop on a5 and rook on d1. [%csl Ra5,Rd1][%cal a5d8,d1d8] }
+12... Ke8 { The only move. [%cal d8e8] } 13. Rd8#
+{ Checkmate! (1 point). [%csl Rd8][%cal d1d8] } 1-0
+
+
+
+[Event "Chapter 05: Book Exercises"]
+[Site "USSR"]
+[Date "1989.??.??"]
+[Round "Ex 5.06"]
+[White "R.Ponomarev"]
+[Black "Pugacev"]
+[Result "0-1"]
+[FEN "r2r2k1/5p2/3p2p1/1N2p1q1/2P2n1p/4N1n1/5RPP/3RQBK1 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov"]
+[Difficulty "*"]
+[Points "1"]
+
+{ Ex. 5-6 (*): Black to play and win (1 point). } 1... Nh3+ $3
+{ Decoy and line-opening sacrifice! [%csl Rh3][%cal f4h3] } 2. gxh3
+{ Forced capture. [%cal g2h3] } 2... Ne2+
+{ Double check! Knight on e2 checks and unmasks queen on g5 along the open g-file. [%csl Re2,Rg5][%cal e2g1,g5g1] }
+3. Kh1 { Forced retreat. [%cal g1h1] } 3... Qg1#
+{ Checkmate! (1 point). [%csl Rg1][%cal g5g1] } 0-1
+
+
+
+[Event "Chapter 05: Book Exercises"]
+[Site "London"]
+[Date "1961.??.??"]
+[Round "Ex 5.07"]
+[White "Mabs"]
+[Black "Alexander"]
+[Result "1-0"]
+[FEN "r1b2r1k/pp3p1p/2n2NpB/q2pQ3/8/7P/PPP3P1/2K4R w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov"]
+[Difficulty "**"]
+[Points "2"]
+
+{ Ex. 5-7 (**): White to play and win (2 points). } 1. Bg7+ $3
+{ Decoy sacrifice! (1 point). [%csl Rg7][%cal h6g7] } 1... Kxg7
+{ Forced. [%cal h8g7] } 2. Ne8+
+{ Double check! Knight on e8 and queen on e5. [%csl Re8,Re5][%cal e8g7,e5g7] }
+2... Kh6 { If 2...Kg8 3.Qg7#. [%cal g7h6] } 3. Qf4+
+{ Continuing the king hunt. (3...Kh5 4.Nf6#). [%cal e5f4] } 3... g5
+{ Desperation block. [%cal g6g5] } 4. Qf6+
+{ Driving the king into the open. [%cal f4f6] } 4... Kh5
+{ Forced. [%cal h6h5] } 5. Ng7+
+{ Decisive check! (1 point - total 2 points). Black resigned. After 5...Kh4 there comes 6.Qf2#. [%cal e8g7] }
+1-0
+
+
+
+[Event "Chapter 05: Book Exercises"]
+[Site "Vienna - Paris"]
+[Date "1910.??.??"]
+[Round "Ex 5.08"]
+[White "R.Reti"]
+[Black "S.Tartakower"]
+[Result "1-0"]
+[FEN "rnb1kb1r/pp3ppp/2p5/4q3/4n3/3Q4/PPPB1PPP/2KR1BNR w kq - 0 9"]
+[SetUp "1"]
+[Annotator "Artur Yusupov"]
+[Difficulty "*"]
+[Points "1"]
+
+{ Ex. 5-8 (*): White to play and win (1 point). A famous position, but shocking all the same. }
+9. Qd8+ $3 { The immortal queen sacrifice! [%csl Rd8][%cal d3d8] } 9... Kxd8
+{ Forced capture. [%cal e8d8] } 10. Bg5+
+{ Double check! (1 point). Black resigned. If 10...Kc7 11.Bd8#, and after 10...Ke8 11.Rd8#. [%csl Rg5,Rd1][%cal g5d8,d1d8] }
+1-0
+
+
+
+[Event "Chapter 05: Book Exercises"]
+[Site "Zagreb"]
+[Date "1920.??.??"]
+[Round "Ex 5.09"]
+[White "V.Vukovic"]
+[Black "Deutsch"]
+[Result "1-0"]
+[FEN "r1b1k2r/ppp3pp/1qp5/2b1Pp2/3Qn3/5N2/PPPBNPPP/3RK2R w Kkq - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov"]
+[Difficulty "**"]
+[Points "2"]
+
+{ Ex. 5-9 (**): White to play and win (2 points). You should know this one by now! }
+1. Qd8+ $3
+{ Decoy sacrifice! (If 1...Kf7 2.e6+ Kxe6 3.Nf4+ Kf7 4.Ne5#). [%csl Rd8][%cal d4d8] }
+1... Kxd8 { Forced. [%cal e8d8] } 2. Bg5+
+{ Double check! (1 point). [%csl Rg5,Rd1][%cal g5d8,d1d8] } 2... Ke8
+{ Retreat. [%cal d8e8] } 3. Rd8+
+{ Driving the king into the open. [%cal d1d8] } 3... Kf7
+{ Only move. [%cal e8f7] } 4. e6+ $1
+{ Sacrificing the pawn to open lines! (1 point). [%cal e5e6] } 4... Kxe6
+{ If 4...Kg6 5.Nf4#, or 4...Bxe6 5.Ne5#. [%cal f7e6] } 5. Nf4+
+{ Checking the exposed king. [%cal e2f4] } 5... Kf7 { Forced. [%cal e6f7] } 6.
+Ne5# { Checkmate! [%csl Re5][%cal f3e5] } 1-0
+
+
+
+[Event "Chapter 05: Book Exercises"]
+[Site "Moscow - Zagreb"]
+[Date "1933.??.??"]
+[Round "Ex 5.10"]
+[White "A.Chistiakov"]
+[Black "W.Kogan"]
+[Result "0-1"]
+[FEN "3rk2r/pp3p1p/6n1/2Qnp3/8/P1Pq4/R3NPPP/2B1K2R b Kk - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov"]
+[Difficulty "*"]
+[Points "1"]
+
+{ Ex. 5-10 (*): Black to play and win (1 point). } 1... Qd1+ $3
+{ White resigned in view of 2.Kxd1 Ne3+ 3.Ke1 Rxd1#. [%csl Rd1][%cal d3d1] } 2.
+Kxd1 { Forced capture. [%cal e1d1] } 2... Ne3+
+{ Double check! Knight on e3 and rook on d8. [%csl Re3,Rd8][%cal e3d1,d8d1] }
+3. Ke1 { Only retreat. [%cal d1e1] } 3... Rd1#
+{ Checkmate! (1 point). [%csl Rd1][%cal d8d1] } 0-1
+
+
+
+[Event "Chapter 05: Book Exercises"]
+[Site "Leeuwarden"]
+[Date "1992.??.??"]
+[Round "Ex 5.11"]
+[White "A.Cramer"]
+[Black "P.Zilverberg"]
+[Result "1-0"]
+[FEN "r2q1rk1/pb3pbp/np4pQ/3p4/1P1N4/P2BP3/1B3PPP/R3K2R w KQ - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov"]
+[Difficulty "*"]
+[Points "1"]
+
+{ Ex. 5-11 (*): White to play and win (1 point). } 1. Qxg7+ $3
+{ The queen is surrendered in a brilliant decoy sacrifice! [%csl Rg7][%cal h6g7] }
+1... Kxg7 { Forced. [%cal g8g7] } 2. Nf5+
+{ Double check! Knight on f5 and bishop on b2. [%csl Rf5,Rb2][%cal f5g7,b2g7] }
+2... Kg8 { Only legal move. [%cal g7g8] } 3. Nh6#
+{ Checkmate! (1 point). [%csl Rh6][%cal f5h6] } 1-0
+
+
+
+[Event "Chapter 05: Book Exercises"]
+[Site "Bad Pistyan"]
+[Date "1922.??.??"]
+[Round "Ex 5.12"]
+[White "Based on S.Tarrasch"]
+[Black "A.Alekhine"]
+[Result "0-1"]
+[FEN "3r3k/6p1/3b4/2pb2qp/8/1P2Pr1P/PB1pQPP1/R2N1NK1 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov"]
+[Difficulty "**"]
+[Points "2"]
+
+{ Ex. 5-12 (**): Black to play and win (2 points). Three consecutive double checks! }
+1... Qxg2+ $3
+{ Drawing the king to the centre of attention! (1 point). [%csl Rg2][%cal g5g2] }
+2. Kxg2 { Forced. [%cal g1g2] } 2... Rg3+
+{ First double check! Rook on g3 and bishop on d5. [%csl Rg3,Rd5][%cal g3g2,d5g2] }
+3. Kh2 { Forced. [%cal g2h2] } 3... Rg2+
+{ Second double check! Rook on g2 and bishop on d6. [%csl Rg2,Rd6][%cal g2h2,d6h2] }
+4. Kh1 { Forced. [%cal h2h1] } 4... Rh2+
+{ Third double check! Rook on h2 and bishop on d5. [%csl Rh2,Rd5][%cal h2h1,d5h1] }
+5. Kg1 { Forced. [%cal h1g1] } 5... Rh1#
+{ Checkmate! (1 point - total 2 points). [%csl Rh1][%cal h2h1] } 0-1
+
+
+

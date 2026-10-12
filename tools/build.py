@@ -31,7 +31,7 @@ def build_and_check(tex_file):
     if os.path.exists(pdf_file) and os.path.exists(log_file):
         print(f"Running layout check on {pdf_file}...")
         check_script = os.path.join(os.path.dirname(__file__), 'check_layout.py')
-        res = subprocess.run(["python", check_script, pdf_file, log_file], cwd=work_dir, text=True)
+        res = subprocess.run([sys.executable, check_script, pdf_file, log_file], cwd=work_dir, text=True)
         if res.returncode == 0:
             print("Layout check passed.")
         else:

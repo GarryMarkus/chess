@@ -1,0 +1,343 @@
+[Event "Chapter 08: Centralizing the Pieces - Book Exercise 01"]
+[Site "Mar del Plata"]
+[Date "1960.??.??"]
+[Round "8.09"]
+[White "B.Spassky"]
+[Black "R.Fischer"]
+[Result "1-0"]
+[FEN "5r1k/pp2b1rp/8/6q1/3QR3/2pN4/P1P2RP1/6K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "8"]
+[Section "Book Exercises"]
+[Difficulty "★★★"]
+[Points "3"]
+
+{ EXERCISE 8-1 (3 points)
+
+White to move. Find the path to centralization and material gain! [%csl Ge5,Gd8][%cal e4e5,f8d8] }
+1. Re5 $3
+{ Centralizing the rook and attacking the queen! (3 points). [%csl Ge5][%cal e4e5] }
+1... Rd8 { Black attacks White's queen. } 2. Qe4 $3
+{ Central queen maneuver keeping all tactical threats alive! [%csl Ge4][%cal d4e4] }
+2... Qh4 { Black queen retreats to h4. } 3. Rf4 $18
+{ Pinning and winning! After 3...Qg3 comes 4.Rxe7+- (1-0). [%csl Gf4][%cal f2f4] }
+1-0
+
+
+
+[Event "Chapter 08: Centralizing the Pieces - Book Exercise 02"]
+[Site "San Sebastian"]
+[Date "1912.??.??"]
+[Round "8.10"]
+[White "A.Nimzowitsch"]
+[Black "O.Duras"]
+[Result "1-0"]
+[FEN "1k1r3r/pp2b1p1/1q2p1p1/3pP3/bP6/8/P1NQ1PPP/R1B2RK1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "8"]
+[Section "Book Exercises"]
+[Difficulty "★★★"]
+[Points "3"]
+
+{ EXERCISE 8-2 (3 points)
+
+White to move. Centralize your pieces to dominate the position! [%csl Gd4,Ge3][%cal c2d4,d2e3] }
+1. Nd4 $3
+{ The knight reaches the dream square d4! (3 points). [%csl Gd4][%cal c2d4] }
+1... Rh5 { Black activates the rook on the h-file. } 2. Qd3
+{ Queen centralization preparing defense and queenside initiative. } 2... Rdh8
+{ Black doubles rooks on the h-file. } 3. h3
+{ Loft and defense against kingside assault. } 3... g5 { Black pushes pawns. }
+4. Be3 { Bishop develops actively to e3. } 4... g4 { Black pushes. } 5. Nf5 $1
+{ Knight jumps into f5 outpost! [%csl Gf5] } 5... Bb5
+{ Black counter-attacks. } 6. Qa3 { Queen hits a6 and b4. } 6... Qa6
+{ Queen trade offered. } 7. Qxa6 { Trading queens. } 7... Bxa6 { Recapture. }
+8. Nxe7 { Winning the bishop. } 8... Bxf1 { Black takes the exchange. } 9. Rxf1
+$16 { White recaptures with overwhelming positional advantage (1-0). } 1-0
+
+
+
+[Event "Chapter 08: Centralizing the Pieces - Book Exercise 03"]
+[Site "Belgrade"]
+[Date "1959.??.??"]
+[Round "8.11"]
+[White "R.Fischer"]
+[Black "F.Olafsson"]
+[Result "1-0"]
+[FEN "r1b1kb1r/4p2p/pqp1pnp1/3pB3/3N4/5N2/PPP2PPP/R2Q1RK1 w kq - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "8"]
+[Section "Book Exercises"]
+[Difficulty "★★"]
+[Points "2"]
+
+{ EXERCISE 8-3 (2 points)
+
+White to move. Strike in the centre to punish Black's backward e6-pawn! [%csl Gg5,Ge6][%cal f3g5,d4e6] }
+1. Ng5 $3 { Attacking the weak e6-pawn! (1 point). [%csl Gg5,Ge6][%cal f3g5] }
+1... Bh6 { Black defends e6. } 2. Ndxe6 $1
+{ Liquidating into a dominant central ending! (1 point). [%csl Ge6][%cal d4e6] }
+2... Bxg5 { Bishop trades. } 3. Nxg5 { Recapture. } 3... O-O { Black castles. }
+4. Qd2 { Developing the queen. } 4... Bf5 { Bishop develops. } 5. Rae1 $16
+{ White has clear positional dominance (+-) (1-0). } 1-0
+
+
+
+[Event "Chapter 08: Centralizing the Pieces - Book Exercise 04"]
+[Site "Russian Ch, Kiev"]
+[Date "1903.??.??"]
+[Round "8.12"]
+[White "A.Rubinstein"]
+[Black "B.Nikolaev"]
+[Result "1-0"]
+[FEN "r2q1rk1/pb1nbppp/1pp3n1/3pN3/3P4/2NBP1B1/PP3PPP/R2Q1RK1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "8"]
+[Section "Book Exercises"]
+[Difficulty "★★"]
+[Points "2"]
+
+{ EXERCISE 8-4 (2 points)
+
+White to move. Consolidate your central knight and launch a kingside offensive! [%csl Gf4,Gh5][%cal f2f4,d1h5] }
+1. f4 $3
+{ Anchoring the e5-knight permanently! (2 points). [%csl Gf4][%cal f2f4] } 1...
+Ndxe5 { Black captures on e5. } 2. fxe5
+{ Opening the f-file with a powerful passed wedge. } 2... Bc8
+{ Bishop retreats. } 3. Qh5 $1
+{ Targeting kingside dark squares. [%csl Gh5][%cal d1h5] } 3... Be6
+{ Black blocks. } 4. Ne2 $1
+{ Knight routes toward f4 and d4. [%cal c3e2,e2f4] } 4... Qd7
+{ Queen develops. } 5. h3 { Preventing Bg4. } 5... Bd8 { Bishop reorganizes. }
+6. Nf4 $16 { Dominating the f4 outpost. [%csl Gf4] } 1-0
+
+
+
+[Event "Chapter 08: Centralizing the Pieces - Book Exercise 05"]
+[Site "Aeroflot Open, Moscow"]
+[Date "2003.??.??"]
+[Round "8.13"]
+[White "A.Anastasian"]
+[Black "A.Yusupov"]
+[Result "0-1"]
+[FEN "4rbk1/1R3pp1/2Q5/6p1/3rn3/q2N2P1/5PBP/5RK1 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "8"]
+[Section "Book Exercises"]
+[Difficulty "★★"]
+[Points "2"]
+
+{ EXERCISE 8-5 (2 points)
+
+Black to move. Find the active central rook move to neutralize White's threats! [%csl Ge6,Gd6][%cal e8e6,e4d6] }
+1... Re6 $3
+{ Decisive rook centralization attacking White's queen! (2 points). [%csl Ge6][%cal e8e6] }
+2. Qc8 { Queen retreats. } 2... Nd6 $18
+{ Dominating the board with an extra piece! (0-1). [%csl Gd6][%cal e4d6] } 0-1
+
+
+
+[Event "Chapter 08: Centralizing the Pieces - Book Exercise 06"]
+[Site "Karlsbad"]
+[Date "1923.??.??"]
+[Round "8.14"]
+[White "A.Rubinstein"]
+[Black "S.Tarrasch"]
+[Result "1-0"]
+[FEN "1n1r1rk1/R5p1/5q1p/4p3/8/4P1P1/4Q1BP/R5K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "8"]
+[Section "Book Exercises"]
+[Difficulty "★★"]
+[Points "2"]
+
+{ EXERCISE 8-6 (2 points)
+
+White to move. Centralize the bishop to dominate the board! [%csl Ge4,Ga8][%cal g2e4,a7a8] }
+1. Be4 $3
+{ Dominating the central e4-square! (2 points). [%csl Ge4][%cal g2e4] } 1...
+Rd7 { Black challenges the 7th rank. } 2. Ra8 $1
+{ Pinning Black's queenside pieces. [%cal a7a8] } 2... Rdd8 { Black defends. }
+3. Rf1 $1 { Controlling the open f-file. [%cal a1f1] } 3... Qd6
+{ Queen retreats. } 4. Rxf8+ { Exchanging rooks. } 4... Rxf8 { Recapture. } 5.
+Kg2 { Consolidating the king. } 5... Qb4 { Black attempts counterplay. } 6. Qd3
+{ Defending e4 and eyeing the kingside. } 6... Kh8 { King steps aside. } 7. Ra7
+$16 { Infiltrating the 7th rank with decisive advantage (1-0). } 1-0
+
+
+
+[Event "Chapter 08: Centralizing the Pieces - Book Exercise 07"]
+[Site "Marienbad"]
+[Date "1925.??.??"]
+[Round "8.15"]
+[White "A.Rubinstein"]
+[Black "F.Sämisch"]
+[Result "1-0"]
+[FEN "r2b1rk1/2pn3p/1p1pq3/5pp1/1PP5/4NPP1/2Q1PB1P/2RR2K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "8"]
+[Section "Book Exercises"]
+[Difficulty "★★"]
+[Points "2"]
+
+{ EXERCISE 8-7 (2 points)
+
+White to move. Restrain Black's queenside and secure the dominant d5-outpost! [%csl Gb5,Gd5][%cal b4b5,e3d5] }
+1. b5 $3
+{ Fixing Black's queenside pawns and securing d5! (2 points). [%csl Gb5,Gd5][%cal b4b5] }
+1... Ne5 { Black centralizes the knight. } 2. Nd5 $16
+{ White plants a knight firmly on d5 with positional dominance. [%csl Gd5][%cal e3d5] }
+2... h6 { Guarding g5. } 3. Ra1 $1 { Controlling the open a-file. [%cal c1a1] }
+3... Rxa1 { Exchanging rooks. } 4. Rxa1 { Recapture. } 4... g4
+{ Black pushes pawns. } 5. f4 $16 { Solidifying central superiority. } 1-0
+
+
+
+[Event "Chapter 08: Centralizing the Pieces - Book Exercise 08"]
+[Site "Marienbad"]
+[Date "1925.??.??"]
+[Round "8.16"]
+[White "A.Rubinstein"]
+[Black "F.Sämisch"]
+[Result "1-0"]
+[FEN "R2b4/2pr1q1k/1p1p2n1/1P1N1p1p/2P2Pp1/2Q3P1/1B2P2P/6K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "8"]
+[Section "Book Exercises"]
+[Difficulty "★★★"]
+[Points "3"]
+
+{ EXERCISE 8-8 (3 points)
+
+White to move. Strike with tactical precision exploiting the d5-outpost! [%csl Ge3,Gf5][%cal d5e3,e3f5] }
+1. Ne3 $3 { Targeting the weak f5-pawn! (3 points). [%csl Ge3,Gf5][%cal d5e3] }
+1... Qf8 { Queen defends. } 2. Nxf5 $1
+{ Winning the pawn with a crushing attack! } 2... d5
+{ Black opens the center in desperation. } 3. cxd5 { Pawn takes back. } 3...
+Qxf5 { Queen takes knight. } 4. Rxd8 $1 { Deflection sacrifice! } 4... Re7
+{ Rook steps aside. } 5. Re8 $18
+{ Infiltrating decisively! 6.e4 Qf7 7.Rh8+ Nxh8 8.Qxh8+ Kg6 9.f5+ Kg5 10.Bc1#. }
+1-0
+
+
+
+[Event "Chapter 08: Centralizing the Pieces - Book Exercise 09"]
+[Site "Stockholm Interzonal"]
+[Date "1962.??.??"]
+[Round "8.17"]
+[White "R.Fischer"]
+[Black "J.Bolbochan"]
+[Result "1-0"]
+[FEN "2rq1rk1/4bppp/pn1p4/1p2p1P1/4P2P/2N1BP1R/PPPQ4/1K1R4 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "8"]
+[Section "Book Exercises"]
+[Difficulty "★"]
+[Points "1"]
+
+{ EXERCISE 8-9 (1 point)
+
+White to move. Eliminate Black's knight to establish total central dominance on d5! [%csl Gb6,Gd5][%cal e3b6,c3d5] }
+1. Bxb6 $1 { Eliminating the defender of d5! (1 point). [%csl Gb6][%cal e3b6] }
+1... Qxb6 { Queen recaptures. } 2. Nd5 $16
+{ The knight lands on d5 with overwhelming authority. [%csl Gd5][%cal c3d5] }
+2... Qd8 { Queen retreats. } 3. f4 $16
+{ White rolls forward on the kingside with decisive advantage. } 3... exf4
+{ Pawn trade. } 4. Qxf4 { Recapture. } 4... Qd7 { Queen steps aside. } 5. Qf5
+$16 { Dominating queen centralization! (1-0). [%csl Gf5] } 1-0
+
+
+
+[Event "Chapter 08: Centralizing the Pieces - Book Exercise 10"]
+[Site "USA Ch, New York"]
+[Date "1963.??.??"]
+[Round "8.18"]
+[White "R.Fischer"]
+[Black "R.Steinmeyer"]
+[Result "1-0"]
+[FEN "2kr1b1r/pp3pp1/2p1pn1p/8/2PPnq1P/2B2NN1/PPQ2PP1/1K1R3R w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "8"]
+[Section "Book Exercises"]
+[Difficulty "★★"]
+[Points "2"]
+
+{ EXERCISE 8-10 (2 points)
+
+White to move. Seize the e5-square and trap Black's overextended queen! [%csl Ge5,Gf1][%cal f3e5,d1f1] }
+1. Ne5 $3
+{ Centralizing the knight on e5! (2 points). Threatens Nxf7. [%csl Ge5][%cal f3e5] }
+1... Nxf2 { Black tries counterplay. } 2. Rdf1 $18
+{ Decisive pin! Black resigned in view of 2...Qxg3 3.Rxf2! (threat Rf3) 3...Qe3 4.Re2 Qf4 5.Nxf7+- (1-0). [%csl Gf1] }
+1-0
+
+
+
+[Event "Chapter 08: Centralizing the Pieces - Book Exercise 11"]
+[Site "Havana Olympiad"]
+[Date "1966.??.??"]
+[Round "8.19"]
+[White "R.Fischer"]
+[Black "S.Gligoric"]
+[Result "1-0"]
+[FEN "3r3r/kpp3pp/p1pqbpn1/2N5/Q2PP3/5NPP/PP4P1/2R2RK1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "8"]
+[Section "Book Exercises"]
+[Difficulty "★★"]
+[Points "2"]
+
+{ EXERCISE 8-11 (2 points)
+
+White to move. Find the crushing knight sacrifice on the flank to blow open the enemy king! [%csl Ga6,Ge5][%cal c5a6,e4e5] }
+1. Nxa6 $3
+{ Crushing sacrifice demolishing Black's king defense! (2 points). [%csl Ga6][%cal c5a6] }
+1... Bxh3 { Desperation counter-attack. } 2. e5 $1
+{ Central pawn push opening the board! [%csl Ge5][%cal e4e5] } 2... Nxe5
+{ Knight takes. } 3. dxe5 { Pawn takes back. } 3... fxe5 { Black recaptures. }
+4. Nc5+ $1 { Discovered check! } 4... Kb8 { King steps to the corner. } 5. gxh3
+{ Capturing the bishop. } 5... e4 { Black pushes. } 6. Nxe4
+{ Knight takes central passed pawn. } 6... Qe7 { Queen steps aside. } 7. Rc3
+{ Rook lift with overwhelming attack. } 7... b5 { Pawn thrust. } 8. Qc2 $18
+{ Total dominance (1-0). } 1-0
+
+
+
+[Event "Chapter 08: Centralizing the Pieces - Book Exercise 12"]
+[Site "Monte Carlo"]
+[Date "1967.??.??"]
+[Round "8.20"]
+[White "R.Fischer"]
+[Black "E.Geller"]
+[Result "0-1"]
+[FEN "r3k3/1b4pp/p3B3/2b1p1B1/2p5/3q4/P5PP/4QR1K b - - 0 1"]
+[SetUp "1"]
+[Annotator "Artur Yusupov / Garry Markus"]
+[Chapter "8"]
+[Section "Book Exercises"]
+[Difficulty "★★★"]
+[Points "3"]
+
+{ EXERCISE 8-12 (3 points)
+
+Black to move. Find the superb bishop centralization that shuts down White's attack! [%csl Ge4,Gb8][%cal c5e4,a8b8] }
+1... Be4 $3
+{ Magnificent centralizing bishop move dominating the board! (3 points). [%csl Ge4][%cal c5e4] }
+2. Bg4 { White defends. } 2... Rb8 { Contesting the open b-file. } 3. Bd1
+{ Threatening Ba4+. } 3... Kd7 { King moves to safety. } 4. Rf7+ { Check. }
+4... Ke6 $18
+{ White resigned in view of 5.Rxg7 Bxg2+ 6.Kxg2 Rb2+ 7.Kh1 Qd5+-+ (0-1). } 0-1
+
+
+
