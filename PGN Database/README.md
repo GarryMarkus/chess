@@ -88,7 +88,7 @@ To guarantee that every position and line can be clicked and replayed on the int
 
 1. **Strict Move-Level Interactivity (Zero Moves in Comments)**:
    - Every move, alternative defense, counter-attack, refutation, or candidate line discussed by the author is encoded as an actual PGN move or Recursive Annotation Variation (RAV — in parentheses `(...)`).
-   - Moves are **NEVER** placed as raw text inside curly brace comments `{ ... }`. In chess GUIs like ChessBase, text comments cannot be clicked or replayed on the board.
+   - Moves are **NEVER** placed as raw text inside curly brace comments `Ellipsis`. In chess GUIs like ChessBase, text comments cannot be clicked or replayed on the board.
 2. **Author Discussion Starting Rule**:
    - Games where the author discusses the opening principles from move 1 (e.g. Chapter 03's Meek vs Morphy) start from the initial board position (Move 1). The opening moves are actual playable moves in the mainline, not static text in a header comment.
    - Games or puzzles starting from a specific tactical diagram or endgame start with the exact diagram FEN (`[SetUp "1"] [FEN "..."]`).

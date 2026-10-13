@@ -2,6 +2,7 @@
 Chapter 3: Basic Opening Principles - Complete PGN Generator
 Theory (3-1 to 3-9), Book Exercises (ex3-1 to ex3-12), and Lichess Exercises (24)
 Includes full explanations, coach's notes, variations, and visual board arrows.
+Strictly adheres to Interactive Move Integrity (zero moves in comments) and Author Starting Point Rule.
 """
 
 import os
@@ -19,6 +20,7 @@ def build_ch03_theory():
 
     # ----------------------------------------------------
     # Diag 3-1: Meek - Morphy (Early Violation of Opening Principles)
+    # Starts from Move 1 (Author Starting Point Rule)
     # ----------------------------------------------------
     g1 = create_game(
         headers={
@@ -29,30 +31,46 @@ def build_ch03_theory():
             "White": "A. Meek",
             "Black": "Paul Morphy",
             "Result": "0-1",
-            "FEN": "r1bqk1nr/pppp1ppp/2n5/2b3N1/2BpP3/8/PPP2PPP/RNBQK2R b KQkq - 3 5",
-            "SetUp": "1",
             "Annotator": "Artur Yusupov / Garry Markus",
             "Chapter": "3",
             "Section": "Theory",
             "Topic": "Rapid development & Fighting for the centre"
         },
-        fen="r1bqk1nr/pppp1ppp/2n5/2b3N1/2BpP3/8/PPP2PPP/RNBQK2R b KQkq - 3 5",
         comment=(
             "CHAPTER 03: BASIC OPENING PRINCIPLES\n\n"
             "THEORY CONCEPT: RAPID DEVELOPMENT & FIGHTING FOR THE CENTRE\n\n"
-            "1.e4 e5 2.Nf3 Nc6 3.d4 exd4 4.Bc4 Bc5 5.Ng5?!\n"
-            "White plays 5.Ng5?!, moving an already developed piece a second time and neglecting the central struggle.\n\n"
-            "Reti's Critique:\n"
-            "1. White moves a second time with an already developed piece, losing a tempo and handing Black the advantage in development.\n"
-            "2. White forgets that the opening is a fight for domination in the centre, relinquishing control to his opponent.\n\n"
-            "Coach's Note: Every strong opening repertoire rests on three pillars: time (rapid piece development), "
-            "space (central control of e4, d4, e5, d5), and king safety (castling and connecting rooks)."
+            "The opening struggle revolves around three foundational pillars: time (rapid piece mobilization), "
+            "space (central control of e4, d4, e5, d5), and king safety (early castling).\n\n"
+            "In this historic game from Mobile 1855, White commits a classic opening mistake by moving an already "
+            "developed piece a second time, neglecting central development. Paul Morphy punishes White with "
+            "laser-like precision."
         ),
-        csl=["Gg5", "Gf7"],
-        cal=["Bc4f7", "Ng5f7"]
+        csl=["Ge4", "Gd4", "Ge5", "Gd5"],
+        cal=["e2e4", "e7e5"]
     )
     b1 = g1.board()
     n1 = g1
+
+    n1, _ = add_san_move(n1, b1, "e4", "White claims central space.", cal=["e2e4"])
+    n1, _ = add_san_move(n1, b1, "e5", "Black establishes equal presence in the centre.", cal=["e7e5"])
+    n1, _ = add_san_move(n1, b1, "Nf3", "Developing with attack.", cal=["g1f3"])
+    n1, _ = add_san_move(n1, b1, "Nc6", "Developing and defending.", cal=["b8c6"])
+    n1, _ = add_san_move(n1, b1, "d4", "The Scotch Game: White challenges Black's centre immediately.", cal=["d2d4"])
+    n1, _ = add_san_move(n1, b1, "exd4")
+    n1, _ = add_san_move(n1, b1, "Bc4", "Scotch Gambit: White aims at the vulnerable f7 square.", cal=["f1c4"])
+    n1, _ = add_san_move(n1, b1, "Bc5", "Black develops actively, controlling key central squares.", cal=["f8c5"])
+    n1, _ = add_san_move(
+        n1, b1, "Ng5?!",
+        "White moves an already developed piece a second time and neglects the central struggle.\n\n"
+        "Reti's Critique:\n"
+        "1. White moves a second time with an already developed piece, losing a tempo and handing Black the advantage in development.\n"
+        "2. White forgets that the opening is a fight for domination in the centre, relinquishing control to his opponent.\n\n"
+        "Coach's Note: Every strong opening repertoire rests on three pillars: time (rapid piece development), "
+        "space (central control of e4, d4, e5, d5), and king safety (castling and connecting rooks).",
+        csl=["Gg5", "Gf7"],
+        cal=["Bc4f7", "Ng5f7"],
+        nags=[14]
+    )
 
     # Sideline 5...Ne5?
     v_ne5_b = b1.copy()
@@ -61,28 +79,28 @@ def build_ch03_theory():
     v_ne5_n, _ = add_san_move(v_ne5_n, v_ne5_b, "Nxf7")
     v_ne5_n, _ = add_san_move(v_ne5_n, v_ne5_b, "Bxf7+", "Check!", nags=[1])
     v_ne5_n, _ = add_san_move(v_ne5_n, v_ne5_b, "Kxf7")
-    v_ne5_n, _ = add_san_move(v_ne5_n, v_ne5_b, "Qh5+", "Forking king and bishop on c5!", cal=["Qd1h5"], nags=[1])
+    v_ne5_n, _ = add_san_move(v_ne5_n, v_ne5_b, "Qh5+", "Forking king and bishop on c5!", cal=["d1h5"], nags=[1])
     v_ne5_n, _ = add_san_move(v_ne5_n, v_ne5_b, "g6")
     v_ne5_n, _ = add_san_move(v_ne5_n, v_ne5_b, "Qxc5", "White has a clear advantage (+-). Compare with Diagram 3-3!")
 
-    # Main line 5...Nh6!
-    n1, _ = add_san_move(n1, b1, "Nh6!", "Black defends f7 with a developing move! Reti: 'Black defends himself with a developing move rather than repeating White's error.'", csl=["Gh6", "Gf7"], cal=["Ng8h6"], nags=[1])
+    # Main line 5...Nh6! (Diagram 3-1)
+    n1, _ = add_san_move(n1, b1, "Nh6!", "Black defends f7 with a developing move! Reti: 'Black defends himself with a developing move rather than repeating White's error.'", csl=["Gh6", "Gf7"], cal=["g8h6"], nags=[1])
 
     # Sideline 6.Qh5
     v_qh5_b = b1.copy()
-    v_qh5_n, _ = add_san_move(n1, v_qh5_b, "Qh5", "Alternative trying to pressure f7.", cal=["Qd1h5"])
+    v_qh5_n, _ = add_san_move(n1, v_qh5_b, "Qh5", "Alternative trying to pressure f7.", cal=["d1h5"])
     
     # 6...Qe7
     v_qe7_b = v_qh5_b.copy()
-    v_qe7_n, _ = add_san_move(v_qh5_n, v_qe7_b, "Qe7!?", "Also good! Meeting 7.Nxf7 with 7...Bb4+.", nags=[14])
+    v_qe7_n, _ = add_san_move(v_qh5_n, v_qe7_b, "Qe7!?", "Also good, preparing an intermediate check with the bishop if White captures on f7.", nags=[14])
     v_qe7_n, _ = add_san_move(v_qe7_n, v_qe7_b, "O-O", "If White castles...")
     v_qe7_n, _ = add_san_move(v_qe7_n, v_qe7_b, "d6", "Black has a solid plus (-/+).")
 
     # 6...Qf6
     v_qf6_b = v_qh5_b.copy()
-    v_qf6_n, _ = add_san_move(v_qh5_n, v_qf6_b, "Qf6!?", "Active defense! If 7.Nxf7 Bb4+! intermediate check.", nags=[14])
+    v_qf6_n, _ = add_san_move(v_qh5_n, v_qf6_b, "Qf6!?", "Active defense, preparing an intermediate check with the bishop if White captures on f7.", nags=[14])
     v_qf6_n, _ = add_san_move(v_qf6_n, v_qf6_b, "Nxf7")
-    v_qf6_n, _ = add_san_move(v_qf6_n, v_qf6_b, "Bb4+", "Zwischenzug!", cal=["Bc5b4"])
+    v_qf6_n, _ = add_san_move(v_qf6_n, v_qf6_b, "Bb4+", "Zwischenzug!", cal=["c5b4"])
 
     # 6...O-O
     v_o_b = v_qh5_b.copy()
@@ -90,15 +108,15 @@ def build_ch03_theory():
     v_o_n, _ = add_san_move(v_o_n, v_o_b, "Bxf7+")
     v_o_n, _ = add_san_move(v_o_n, v_o_b, "Rxf7")
     v_o_n, _ = add_san_move(v_o_n, v_o_b, "Nxf7")
-    v_o_n, _ = add_san_move(v_o_n, v_o_b, "Bb4+", cal=["Bc5b4"])
-    v_o_n, _ = add_san_move(v_o_n, v_o_b, "c3", "Unclear position (infinity).")
+    v_o_n, _ = add_san_move(v_o_n, v_o_b, "Bb4+", cal=["c5b4"])
+    v_o_n, _ = add_san_move(v_o_n, v_o_b, "c3", "Unclear position.")
 
     # 6...Ne5?
     v_ne5_2_b = v_qh5_b.copy()
     v_ne5_2_n, _ = add_san_move(v_qh5_n, v_ne5_2_b, "Ne5?", "Mistake!", nags=[2])
-    v_ne5_2_n, _ = add_san_move(v_ne5_2_n, v_ne5_2_b, "Ne6!!", "Crushing breakthrough!", cal=["Ng5e6"], nags=[3])
+    v_ne5_2_n, _ = add_san_move(v_ne5_2_n, v_ne5_2_b, "Ne6!!", "Crushing breakthrough!", cal=["g5e6"], nags=[3])
     v_ne5_2_n, _ = add_san_move(v_ne5_2_n, v_ne5_2_b, "dxe6")
-    v_ne5_2_n, _ = add_san_move(v_ne5_2_n, v_ne5_2_b, "Qxe5", cal=["Qh5e5"])
+    v_ne5_2_n, _ = add_san_move(v_ne5_2_n, v_ne5_2_b, "Qxe5", cal=["h5e5"])
     v_ne5_2_n, _ = add_san_move(v_ne5_2_n, v_ne5_2_b, "Bf8")
     v_ne5_2_n, _ = add_san_move(v_ne5_2_n, v_ne5_2_b, "Bxh6", "White wins decisively (+-).")
 
@@ -134,13 +152,13 @@ def build_ch03_theory():
         fen="r1bq2nr/pppp1k1p/6p1/2Q5/3pP3/8/PPP2PPP/RNB1K2R b KQ - 0 9",
         comment=(
             "COMPARISON ANALYSIS: THE EFFECT OF A SINGLE TEMPO\n\n"
-            "This position arises after Black plays 5...Ne5? 6.Nxf7! Nxf7 7.Bxf7+ Kxf7 8.Qh5+ g6 9.Qxc5.\n\n"
+            "This position arises in the analysis after Black mistakenly plays the knight a second time with Ne5? and White refutes it.\n\n"
             "Notice that Black's knight is stranded on g8, and Black has zero development to compensate for the displaced king.\n"
             "White has a clear advantage (+-).\n\n"
-            "Now compare this with Diagram 3-3 from the actual game, where Black played 5...Nh6! instead!"
+            "Now compare this with Diagram 3-3 from the actual game, where Black played the knight to h6 instead!"
         ),
         csl=["Gg8", "Rc5"],
-        cal=["Qc5d4"]
+        cal=["c5d4"]
     )
     games.append(g2)
 
@@ -248,7 +266,7 @@ def build_ch03_theory():
     games.append(g3)
 
     # ----------------------------------------------------
-    # Diag 3-4: Meek - Morphy (Central Break 11...d5)
+    # Diag 3-4: Meek - Morphy (Central Break)
     # ----------------------------------------------------
     g4 = create_game(
         headers={
@@ -264,37 +282,38 @@ def build_ch03_theory():
             "Annotator": "Artur Yusupov / Garry Markus",
             "Chapter": "3",
             "Section": "Theory",
-            "Topic": "Striking the centre against uncastled king"
+            "Topic": "Central break against uncastled king"
         },
         fen="r1bqr3/ppp2k1p/2np2p1/8/3pP3/1Q6/PPP2PPP/RNB1K2R b KQ - 3 11",
         comment=(
             "CENTRAL BREAK AGAINST THE UNCASTLED KING\n\n"
             "White has moved the queen repeatedly, neglecting king safety.\n"
-            "Morphy immediately opens the center with 11...d5!"
+            "Morphy immediately strikes in the centre with a thematic pawn break, using the pin on the e-file.\n\n"
+            "Reti: 'In moving about with the queen White is losing some more time. White should certainly have castled.'"
         ),
-        csl=["Gd5", "Ge1"],
+        csl=["Gd5", "Ge4"],
         cal=["d6d5", "e8e4"]
     )
     b4 = g4.board()
     n4 = g4
 
-    # Sideline 11...Be6
+    # Sideline 11...Be6!?
     v_be6_b = b4.copy()
-    v_be6_n, _ = add_san_move(n4, v_be6_b, "Be6!?", "Also a fine alternative with huge initiative.", nags=[14])
+    v_be6_n, _ = add_san_move(n4, v_be6_b, "Be6!?", "Active development with the initiative.", cal=["c8e6"], nags=[14])
     v_be6_n, _ = add_san_move(v_be6_n, v_be6_b, "Qxb7")
-    v_be6_n, _ = add_san_move(v_be6_n, v_be6_b, "Qd7", "Black dominates the board.")
+    v_be6_n, _ = add_san_move(v_be6_n, v_be6_b, "Qd7", "Black holds a dangerous lead in development.")
 
-    # Game line 11...d5
-    n4, _ = add_san_move(n4, b4, "d5", "Morphy strikes the centre!", cal=["d6d5"], nags=[1])
-    
+    # Main line 11...d5
+    n4, _ = add_san_move(n4, b4, "d5", "Morphy rips open the centre!", cal=["d6d5"])
+
     # Sideline 12.O-O
-    v_o_b = b4.copy()
-    v_o_n, _ = add_san_move(n4, v_o_b, "O-O", "Better was castling into safety.")
-    v_o_n, _ = add_san_move(v_o_n, v_o_b, "Rxe4", "Black is clearly better (-/+).")
+    v_o_b2 = b4.copy()
+    v_o_n2, _ = add_san_move(n4, v_o_b2, "O-O", "Better was seeking king safety immediately.", nags=[1])
+    v_o_n2, _ = add_san_move(v_o_n2, v_o_b2, "Rxe4", "Black retains the initiative with an extra pawn (-/+).", cal=["e8e4"])
 
-    # Game line 12.f3
-    n4, _ = add_san_move(n4, b4, "f3", "Weakening the dark squares and king further.")
-    n4, _ = add_san_move(n4, b4, "Na5", "Attacking the queen yet again!", cal=["c6a5"])
+    # Game move 12.f3
+    n4, _ = add_san_move(n4, b4, "f3", "Weakening more light squares around the king.", cal=["f2f3"])
+    n4, _ = add_san_move(n4, b4, "Na5!", "Driving White's queen away once again!", cal=["c6a5"], nags=[1])
     games.append(g4)
 
     # ----------------------------------------------------
@@ -319,57 +338,97 @@ def build_ch03_theory():
         fen="r1bqr3/ppp2k1p/6p1/n2p4/3pP3/1Q3P2/PPP3PP/RNB1K2R w KQ - 1 13",
         comment=(
             "PUNISHING THE LAG IN DEVELOPMENT\n\n"
-            "White must choose where to put the queen.\n"
-            "13.Qa3 was the only move to put up resistance, but White played 13.Qd3?, leading to a decisive assault."
+            "White must choose where to put the queen under attack.\n"
+            "Moving the queen to a3 was the only move to put up stubborn resistance, "
+            "whereas the game continuation quickly succumbs to a decisive attack."
         ),
-        csl=["Gd3", "Ga3"],
-        cal=["b3d3", "b3a3"]
+        csl=["Qa3", "Qd3"],
+        cal=["b3a3", "b3d3"]
     )
     b5 = g5.board()
     n5 = g5
 
     # Sideline 13.Qa3
     v_qa3_b = b5.copy()
-    v_qa3_n, _ = add_san_move(n5, v_qa3_b, "Qa3", "White's only tough defense.", cal=["b3a3"])
+    v_qa3_n, _ = add_san_move(n5, v_qa3_b, "Qa3", "The only tenacious defense.", cal=["b3a3"])
     
-    # 13...Qh4+ variation
+    # 13...Qh4+!? (Best continuation keeping White in the center)
     v_qh4_b = v_qa3_b.copy()
-    v_qh4_n, _ = add_san_move(v_qa3_n, v_qh4_b, "Qh4+!?", "Keeping the king trapped!", cal=["d8h4"], nags=[14])
+    v_qh4_n, _ = add_san_move(v_qa3_n, v_qh4_b, "Qh4+!?", "Keeping the white king trapped in the centre!", cal=["d8h4"], nags=[14])
     v_qh4_n, _ = add_san_move(v_qh4_n, v_qh4_b, "g3")
-    v_qh4_n, _ = add_san_move(v_qh4_n, v_qh4_b, "Qh3", cal=["h4h3"])
+    v_qh4_n, _ = add_san_move(v_qh4_n, v_qh4_b, "Qh3")
     v_qh4_n, _ = add_san_move(v_qh4_n, v_qh4_b, "Qxa5")
     v_qh4_n, _ = add_san_move(v_qh4_n, v_qh4_b, "dxe4")
-    v_qh4_n, _ = add_san_move(v_qh4_n, v_qh4_b, "Qxc7+")
-    v_qh4_n, _ = add_san_move(v_qh4_n, v_qh4_b, "Kg8")
-    v_qh4_n, _ = add_san_move(v_qh4_n, v_qh4_b, "Qc4+")
-    v_qh4_n, _ = add_san_move(v_qh4_n, v_qh4_b, "Be6")
-    v_qh4_n, _ = add_san_move(v_qh4_n, v_qh4_b, "Qf1")
-    v_qh4_n, _ = add_san_move(v_qh4_n, v_qh4_b, "exf3")
-    v_qh4_n, _ = add_san_move(v_qh4_n, v_qh4_b, "Kd1")
-    v_qh4_n, _ = add_san_move(v_qh4_n, v_qh4_b, "f2", cal=["f3f2"])
-    v_qh4_n, _ = add_san_move(v_qh4_n, v_qh4_b, "Qxf2")
-    v_qh4_n, _ = add_san_move(v_qh4_n, v_qh4_b, "Bg4+", cal=["e6g4"], nags=[1])
-    v_qh4_n, _ = add_san_move(v_qh4_n, v_qh4_b, "Kd2")
-    v_qh4_n, _ = add_san_move(v_qh4_n, v_qh4_b, "Re2+", "Black wins decisively (-+).", cal=["e8e2"], nags=[1])
+    
+    # Branch a: 16.Qxc7+
+    v_qxc7_b = v_qh4_b.copy()
+    v_qxc7_n, _ = add_san_move(v_qh4_n, v_qxc7_b, "Qxc7+")
+    v_qxc7_n, _ = add_san_move(v_qxc7_n, v_qxc7_b, "Kg8")
+    v_qxc7_n, _ = add_san_move(v_qxc7_n, v_qxc7_b, "Qc4+")
+    v_qxc7_n, _ = add_san_move(v_qxc7_n, v_qxc7_b, "Be6")
+    v_qxc7_n, _ = add_san_move(v_qxc7_n, v_qxc7_b, "Qf1")
+    v_qxc7_n, _ = add_san_move(v_qxc7_n, v_qxc7_b, "exf3!")
+    v_qxc7_n, _ = add_san_move(v_qxc7_n, v_qxc7_b, "Kd1")
+    v_qxc7_n, _ = add_san_move(v_qxc7_n, v_qxc7_b, "f2")
+    v_qxc7_n, _ = add_san_move(v_qxc7_n, v_qxc7_b, "Qxf2")
+    v_qxc7_n, _ = add_san_move(v_qxc7_n, v_qxc7_b, "Bg4+")
+    v_qxc7_n, _ = add_san_move(v_qxc7_n, v_qxc7_b, "Kd2")
+    v_qxc7_n, _ = add_san_move(v_qxc7_n, v_qxc7_b, "Re2+", "Black wins decisively (-+).")
 
-    # Game move 13.Qd3?
-    n5, _ = add_san_move(n5, b5, "Qd3?", "Losing quickly to central line opening.", cal=["b3d3"], nags=[2])
+    # Branch b: 16.fxe4!?
+    v_fxe4_b = v_qh4_b.copy()
+    v_fxe4_n, _ = add_san_move(v_qh4_n, v_fxe4_b, "fxe4!?")
+    v_fxe4_n, _ = add_san_move(v_fxe4_n, v_fxe4_b, "Rxe4+")
+    v_fxe4_n, _ = add_san_move(v_fxe4_n, v_fxe4_b, "Kf2")
+    v_fxe4_n, _ = add_san_move(v_fxe4_n, v_fxe4_b, "Bf5!", "Mobilizing the last piece!", cal=["c8f5"], nags=[1])
+    v_fxe4_n, _ = add_san_move(v_fxe4_n, v_fxe4_b, "Nd2")
+    v_fxe4_n, _ = add_san_move(v_fxe4_n, v_fxe4_b, "Re2+!", cal=["e4e2"], nags=[1])
+    v_fxe4_n, _ = add_san_move(v_fxe4_n, v_fxe4_b, "Kxe2")
+    v_fxe4_n, _ = add_san_move(v_fxe4_n, v_fxe4_b, "Qg2+")
+    v_fxe4_n, _ = add_san_move(v_fxe4_n, v_fxe4_b, "Ke1")
+    v_fxe4_n, _ = add_san_move(v_fxe4_n, v_fxe4_b, "Re8#", "Mate! A spectacular victory for full piece mobilization.")
+
+    # Other branch from 13.Qa3: 13...dxe4 14.O-O!
+    v_dxe4_b = v_qa3_b.copy()
+    v_dxe4_n, _ = add_san_move(v_qa3_n, v_dxe4_b, "dxe4")
+    v_dxe4_n, _ = add_san_move(v_dxe4_n, v_dxe4_b, "O-O!", cal=["e1g1"], nags=[1])
+    v_dxe4_n, _ = add_san_move(v_dxe4_n, v_dxe4_b, "Nc6")
+    v_dxe4_n, _ = add_san_move(v_dxe4_n, v_dxe4_b, "fxe4+")
+    v_dxe4_n, _ = add_san_move(v_dxe4_n, v_dxe4_b, "Kg7", "Equal chances (=).")
+
+    # Main game move 13.Qd3?
+    n5, _ = add_san_move(n5, b5, "Qd3?", "Fails to resist Morphy's onslaught.", cal=["b3d3"], nags=[2])
     n5, _ = add_san_move(n5, b5, "dxe4")
     n5, _ = add_san_move(n5, b5, "fxe4")
-    n5, _ = add_san_move(n5, b5, "Qh4+", "Denying White any chance to castle!", cal=["d8h4"], nags=[1])
+    n5, _ = add_san_move(n5, b5, "Qh4+!", "Preventing White from ever castling!", cal=["d8h4"], nags=[1])
     n5, _ = add_san_move(n5, b5, "g3")
-    n5, _ = add_san_move(n5, b5, "Rxe4+", "The rook breaks through!", cal=["e8e4"], nags=[1])
-    n5, _ = add_san_move(n5, b5, "Kf2")
-    n5, _ = add_san_move(n5, b5, "Qe7", "Maintaining complete domination.", cal=["h4e7"])
-    n5, _ = add_san_move(n5, b5, "Nd2?!")
-    n5, _ = add_san_move(n5, b5, "Re3!", "Dominating the third rank!", cal=["e4e3"], nags=[1])
+    n5, _ = add_san_move(n5, b5, "Rxe4+", "Morphy sacrifices the exchange to keep the attack burning!", cal=["e8e4"], nags=[1])
+    
+    # Sideline 16.Be3
+    v_be3_b2 = b5.copy()
+    v_be3_n2, _ = add_san_move(n5, v_be3_b2, "Be3!!", "White's only theoretical chance to prolong the battle.", nags=[3])
+    v_be3_n2, _ = add_san_move(v_be3_n2, v_be3_b2, "Qg4")
+    v_be3_n2, _ = add_san_move(v_be3_n2, v_be3_b2, "O-O+")
+    v_be3_n2, _ = add_san_move(v_be3_n2, v_be3_b2, "Bf5")
+    v_be3_n2, _ = add_san_move(v_be3_n2, v_be3_b2, "Bd2")
+    v_be3_n2, _ = add_san_move(v_be3_n2, v_be3_b2, "Nc6")
+    v_be3_n2, _ = add_san_move(v_be3_n2, v_be3_b2, "Qb3+")
+    v_be3_n2, _ = add_san_move(v_be3_n2, v_be3_b2, "Re6")
+    v_be3_n2, _ = add_san_move(v_be3_n2, v_be3_b2, "Qxb7")
+    v_be3_n2, _ = add_san_move(v_be3_n2, v_be3_b2, "Rae8", "Black retains powerful attacking pressure (-/+).")
+
+    # Main game move 16.Kf2
+    n5, _ = add_san_move(n5, b5, "Kf2", "Leaving the king fatally exposed.", cal=["e1f2"])
+    n5, _ = add_san_move(n5, b5, "Qe7")
+    n5, _ = add_san_move(n5, b5, "Nd2?!", cal=["b1d2"], nags=[14])
+    n5, _ = add_san_move(n5, b5, "Re3!", "Driving the white queen away from defending e2!", cal=["e4e3"], nags=[1])
     n5, _ = add_san_move(n5, b5, "Qb5")
-    n5, _ = add_san_move(n5, b5, "c6!", "Kicking the queen again.", cal=["c7c6"], nags=[1])
-    n5, _ = add_san_move(n5, b5, "Qf1", "White's queen is forced back to f1!")
+    n5, _ = add_san_move(n5, b5, "c6!", "Calmly deflecting the queen!", cal=["c7c6"], nags=[1])
+    n5, _ = add_san_move(n5, b5, "Qf1", "White's pieces are utterly trapped on the back rank.")
     games.append(g5)
 
     # ----------------------------------------------------
-    # Diag 3-6: Meek - Morphy (The Final Combination)
+    # Diag 3-6: Meek - Morphy (Final Combination)
     # ----------------------------------------------------
     g6 = create_game(
         headers={
@@ -385,42 +444,55 @@ def build_ch03_theory():
             "Annotator": "Artur Yusupov / Garry Markus",
             "Chapter": "3",
             "Section": "Theory",
-            "Topic": "Bringing the last reserve into battle"
+            "Topic": "Bringing reserves into battle"
         },
         fen="r1b5/pp2qk1p/2p3p1/n7/3p4/4r1P1/PPPN1K1P/R1B2Q1R b - - 1 19",
         comment=(
             "BRINGING RESERVES INTO BATTLE\n\n"
             "Almost all White's pieces are still on their starting squares (a1, c1, f1)!\n"
-            "Morphy wraps up the victory with energetic tactical blows.\n\n"
-            "Reti: 'Beginners who in the heat of the fight only play with pieces already engaged in battle "
-            "and forget to call on their reserves can learn a lesson from 20...Rf8!'"
+            "Morphy wraps up the game with an energetic combination, activating his final reserve rook into the attack.\n\n"
+            "Reti: 'Beginners who, in the heat of the fight only play with pieces that are already engaged in battle "
+            "and often forget to call on their reserves, can learn a lesson from this move.'"
         ),
-        csl=["Gh3", "Gf8"],
+        csl=["Gh3", "Gf8", "Ra1", "Rc1"],
         cal=["c8h3", "a8f8"]
     )
     b6 = g6.board()
     n6 = g6
 
-    n6, _ = add_san_move(n6, b6, "Bh3!", "Decisive combination!", cal=["c8h3"], nags=[1])
+    n6, _ = add_san_move(n6, b6, "Bh3!", "Decisive clearance and deflection sacrifice!", cal=["c8h3"], nags=[1])
     
     # Sideline 20.Qxh3
     v_qxh3_b = b6.copy()
-    v_qxh3_n, _ = add_san_move(n6, v_qxh3_b, "Qxh3", "Taking the bishop allows rapid checkmate.")
-    v_qxh3_n, _ = add_san_move(v_qxh3_n, v_qxh3_b, "Re2+", cal=["e3e2"], nags=[1])
-    v_qxh3_n, _ = add_san_move(v_qxh3_n, v_qxh3_b, "Kf1")
-    v_qxh3_n, _ = add_san_move(v_qxh3_n, v_qxh3_b, "Re1+", cal=["e2e1"], nags=[1])
-    v_qxh3_n, _ = add_san_move(v_qxh3_n, v_qxh3_b, "Kg2")
-    v_qxh3_n, _ = add_san_move(v_qxh3_n, v_qxh3_b, "Qe2#", "Checkmate!", csl=["Re2"])
+    v_qxh3_n, _ = add_san_move(n6, v_qxh3_b, "Qxh3")
+    v_qxh3_n, _ = add_san_move(v_qxh3_n, v_qxh3_b, "Re2+")
+    
+    # Sub-branch 21.Kf3
+    v_kf3_b = v_qxh3_b.copy()
+    v_kf3_n, _ = add_san_move(v_qxh3_n, v_kf3_b, "Kf3")
+    v_kf3_n, _ = add_san_move(v_kf3_n, v_kf3_b, "Qe3+")
+    v_kf3_n, _ = add_san_move(v_kf3_n, v_kf3_b, "Kg4")
+    v_kf3_n, _ = add_san_move(v_kf3_n, v_kf3_b, "h5+")
+    v_kf3_n, _ = add_san_move(v_kf3_n, v_kf3_b, "Kh4")
+    v_kf3_n, _ = add_san_move(v_kf3_n, v_kf3_b, "Qe7#", "Checkmate!")
+
+    # Sub-branch 21.Kf1
+    v_kf1_b = v_qxh3_b.copy()
+    v_kf1_n, _ = add_san_move(v_qxh3_n, v_kf1_b, "Kf1")
+    v_kf1_n, _ = add_san_move(v_kf1_n, v_kf1_b, "Re1+")
+    v_kf1_n, _ = add_san_move(v_kf1_n, v_kf1_b, "Kg2")
+    v_kf1_n, _ = add_san_move(v_kf1_n, v_kf1_b, "Qe2#", "Checkmate!")
 
     # Game move 20.Qd1
     n6, _ = add_san_move(n6, b6, "Qd1")
-    n6, _ = add_san_move(n6, b6, "Rf8", "Reti's famous move: bringing the last reserve into the attack!", cal=["a8f8"], nags=[1])
+    n6, _ = add_san_move(n6, b6, "Rf8!", "Activating the final reserve piece into the assault!", cal=["a8f8"], nags=[1])
     n6, _ = add_san_move(n6, b6, "Nf3")
-    n6, _ = add_san_move(n6, b6, "Ke8", "A witty little finishing touch unpinning the rook. White resigned (0-1).", nags=[1])
+    n6, _ = add_san_move(n6, b6, "Ke8", "A cheeky king move unpinning the rook. White has no defense against the incoming sacrifice on f3 (0-1).", cal=["f7e8"])
     games.append(g6)
 
     # ----------------------------------------------------
     # Diag 3-7: Buecker - Yusupov (Flank Attack Countered)
+    # Starts from Move 1 (Author Starting Point Rule)
     # ----------------------------------------------------
     g7 = create_game(
         headers={
@@ -431,46 +503,48 @@ def build_ch03_theory():
             "White": "S. Buecker",
             "Black": "Artur Yusupov",
             "Result": "0-1",
-            "FEN": "rn1qkbnr/ppp1pppp/8/3p3b/5PP1/1P5P/P1PPP3/RNBQKBNR b KQkq - 0 4",
-            "SetUp": "1",
             "Annotator": "Artur Yusupov / Garry Markus",
             "Chapter": "3",
             "Section": "Theory",
-            "Topic": "Central counter-punch against flank attack"
+            "Topic": "Central counter-punch against premature flank attack"
         },
-        fen="rn1qkbnr/ppp1pppp/8/3p3b/5PP1/1P5P/P1PPP3/RNBQKBNR b KQkq - 0 4",
         comment=(
             "STRUGGLING AGAINST THE OPPONENT'S IDEAS: CENTRAL COUNTER-PUNCH\n\n"
-            "1.f4 d5 2.b3?! Bg4 3.h3? Bh5 4.g4\n"
-            "White launched an unprovoked flank attack on the kingside with h3 and g4.\n\n"
-            "Golden Strategic Rule: Meet a flank attack with a counter-blow in the centre!\n"
-            "Coach's Note: White weakened the kingside and created permanent dark-square holes without contributing anything to development."
+            "White launched an unprepared flank attack, creating kingside weaknesses while completely neglecting the centre. "
+            "Yusupov immediately strikes back in the centre!"
         ),
-        csl=["Ge5", "Gh4"],
+        csl=["Ge5", "Gg4"],
         cal=["e7e5", "d8h4"]
     )
     b7 = g7.board()
     n7 = g7
 
-    n7, _ = add_san_move(n7, b7, "e5!", "Immediate central strike exploiting the weakened e1-h4 diagonal!", cal=["e7e5"], nags=[1])
+    n7, _ = add_san_move(n7, b7, "f4", "Bird's Opening.")
+    n7, _ = add_san_move(n7, b7, "d5", "Black claims the centre.")
+    n7, _ = add_san_move(n7, b7, "b3?!", "Inaccurate fianchetto setup.", nags=[14])
+    n7, _ = add_san_move(n7, b7, "Bg4!", "Restraining Nf3 and hindering natural development.", cal=["c8g4"], nags=[1])
+    n7, _ = add_san_move(n7, b7, "h3?", "Creating kingside weaknesses.", nags=[2])
+    n7, _ = add_san_move(n7, b7, "Bh5")
+    n7, _ = add_san_move(n7, b7, "g4", "Weakening the kingside even further.")
+    n7, _ = add_san_move(n7, b7, "e5!", "A textbook central counter-blow! Striking in the centre while White's flank pushes falter.", cal=["e7e5"], nags=[1])
     
     # Sideline 5.gxh5??
     v_gxh5_b = b7.copy()
-    v_gxh5_n, _ = add_san_move(n7, v_gxh5_b, "gxh5??", "Greedy capture leads to instant mate.", nags=[4])
-    v_gxh5_n, _ = add_san_move(v_gxh5_n, v_gxh5_b, "Qh4#", "Fool's mate pattern!", csl=["Rh4"], cal=["d8h4"])
+    v_gxh5_n, _ = add_san_move(n7, v_gxh5_b, "gxh5??", "Fatal blunder!", nags=[4])
+    v_gxh5_n, _ = add_san_move(v_gxh5_n, v_gxh5_b, "Qh4#", "Checkmate along the exposed diagonal!", csl=["Rh4"])
 
     # Game move 5.Nf3
     n7, _ = add_san_move(n7, b7, "Nf3")
-    n7, _ = add_san_move(n7, b7, "e4!", "Driving the knight away and gaining another tempo!", cal=["e5e4"], nags=[1])
+    n7, _ = add_san_move(n7, b7, "e4!", "Pushing the pawn further and forcing White to move an already developed piece a second time!", cal=["e5e4"], nags=[1])
     n7, _ = add_san_move(n7, b7, "e3")
-    n7, _ = add_san_move(n7, b7, "Bg6", cal=["h5g6"])
+    n7, _ = add_san_move(n7, b7, "Bg6")
     n7, _ = add_san_move(n7, b7, "Ne5")
-    n7, _ = add_san_move(n7, b7, "Bd6", cal=["f8d6"])
+    n7, _ = add_san_move(n7, b7, "Bd6", "Developing another piece with threats against e5.", cal=["f8d6"])
     n7, _ = add_san_move(n7, b7, "Nxg6")
-    n7, _ = add_san_move(n7, b7, "hxg6", cal=["h7g6"])
+    n7, _ = add_san_move(n7, b7, "hxg6")
     n7, _ = add_san_move(n7, b7, "Qe2")
-    n7, _ = add_san_move(n7, b7, "g5!", "Targeting the fractured kingside pawns!", cal=["g6g5"], nags=[1])
-    n7, _ = add_san_move(n7, b7, "Qb5+?!", "Pawn hunting with the queen while uncastled is suicidal!", cal=["e2b5"], nags=[6])
+    n7, _ = add_san_move(n7, b7, "g5!", "Targeting the weakened white kingside structure!", cal=["g6g5"], nags=[1])
+    n7, _ = add_san_move(n7, b7, "Qb5+?!", "White goes pawn hunting with the queen while hopelessly behind in development.", cal=["e2b5"], nags=[14])
     games.append(g7)
 
     # ----------------------------------------------------
@@ -490,13 +564,13 @@ def build_ch03_theory():
             "Annotator": "Artur Yusupov / Garry Markus",
             "Chapter": "3",
             "Section": "Theory",
-            "Topic": "Sacrificing flank pawns for decisive development"
+            "Topic": "Sacrificing flank pawns for development"
         },
         fen="rn1qk1nr/ppp2pp1/3b4/1Q1p2p1/4pPP1/1P2P2P/P1PP4/RNB1KB1R b KQkq - 1 10",
         comment=(
             "SACRIFICING FLANK PAWNS FOR RAPID MOBILIZATION\n\n"
-            "White goes pawn hunting with 10.Qb5+?!.\n"
-            "Black correctly ignores the b7 pawn and develops with tempo: 10...Nc6!."
+            "White goes pawn hunting with an early queen check.\n"
+            "Black correctly ignores the queenside pawns to accelerate development and seize open attacking files."
         ),
         csl=["Gc6", "Rb7"],
         cal=["b8c6", "b5b7"]
@@ -569,6 +643,19 @@ def build_ch03_theory():
     n9, _ = add_san_move(n9, b9, "Nexg4", cal=["e5g4"])
     n9, _ = add_san_move(n9, b9, "Rg1")
     n9, _ = add_san_move(n9, b9, "Nf2+", "Driving the king into the corner!", cal=["g4f2"], nags=[1])
+    
+    # Sideline 21.Kxd2
+    v_kxd2_b = b9.copy()
+    v_kxd2_n, _ = add_san_move(n9, v_kxd2_b, "Kc1")
+    v_kxd2_n, _ = add_san_move(v_kxd2_n, v_kxd2_b, "exd2+")
+    v_kxd2_n, _ = add_san_move(v_kxd2_n, v_kxd2_b, "Kxd2", "If the king takes the pawn...")
+    v_kxd2_n, _ = add_san_move(v_kxd2_n, v_kxd2_b, "Bf4+", cal=["d6f4"])
+    v_kxd2_n, _ = add_san_move(v_kxd2_n, v_kxd2_b, "Ke1")
+    v_kxd2_n, _ = add_san_move(v_kxd2_n, v_kxd2_b, "N2g4+")
+    v_kxd2_n, _ = add_san_move(v_kxd2_n, v_kxd2_b, "Kd1")
+    v_kxd2_n, _ = add_san_move(v_kxd2_n, v_kxd2_b, "Ne3+", "Forking king and queen (-+).")
+
+    # Main line 20.Kc1
     n9, _ = add_san_move(n9, b9, "Kc1")
     n9, _ = add_san_move(n9, b9, "exd2+")
     n9, _ = add_san_move(n9, b9, "Kb1")
@@ -580,7 +667,15 @@ def build_ch03_theory():
     n9, _ = add_san_move(n9, b9, "Qxg7+")
     n9, _ = add_san_move(n9, b9, "Ke7")
     n9, _ = add_san_move(n9, b9, "Rf1")
-    n9, _ = add_san_move(n9, b9, "Kd8", "White resigned (0-1) in view of 26.Qxf7 Nc3+ 27.Kb2 Qd4 followed by discovered check and mate.")
+    n9_end, _ = add_san_move(n9, b9, "Kd8", "White resigned (0-1) in view of the unstoppable mating assault.")
+    
+    # Resignation sibling variation under 25...Kd8
+    v_res_b = b9.copy()
+    v_res_n, _ = add_san_move(n9_end, v_res_b, "Qxf7", "Attempting counterplay.")
+    v_res_n, _ = add_san_move(v_res_n, v_res_b, "Nc3+", "Discovered check!", cal=["e5c3"], nags=[1])
+    v_res_n, _ = add_san_move(v_res_n, v_res_b, "Kb2")
+    v_res_n, _ = add_san_move(v_res_n, v_res_b, "Qd4", "Decisive assault concluding in mate (-+).", cal=["h4d4"])
+
     games.append(g9)
 
     return games
@@ -611,8 +706,7 @@ def build_ch03_book_exercises():
         fen="rnbqk1nr/ppp2ppp/3b4/8/8/2N5/PPPPP1PP/R1BQKBNR b KQkq - 1 4",
         comment=(
             "EXERCISE 3-1 (1 Star / 1 Point)\n\n"
-            "1.f4 e5 2.fxe5 d6 3.exd6 Bxd6 4.Nc3??\n"
-            "White has ignored the safety of his king. Punish White at once!"
+            "White has severely compromised the king's diagonal with reckless opening pawn pushes. Punish White at once!"
         ),
         csl=["Ge1", "Gh4"],
         cal=["d8h4", "d6g3"]
@@ -656,8 +750,8 @@ def build_ch03_book_exercises():
         fen="r1bqk2r/pppp1ppp/1bn2n2/8/2BPP3/5N2/PP3PPP/RNBQK2R w KQkq - 1 7",
         comment=(
             "EXERCISE 3-2 (3 Stars / 3 Points)\n\n"
-            "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 Nf6 5.d4 exd4 6.cxd4 Bb6?\n"
-            "White has many developing moves (Nc3, O-O, Bg5 = 1 point).\n"
+            "White has established a classic pawn duo in the centre.\n"
+            "White has several developing moves (Nc3, O-O, Bg5 = 1 point).\n"
             "What is the most energetic move to extend White's central dominance with tempo?"
         ),
         csl=["Gd5", "Ge5"],
@@ -734,7 +828,7 @@ def build_ch03_book_exercises():
         fen="r2qk2r/pp1nbppp/5n2/1BpPp1B1/4P3/2N2Q2/PPP3PP/R3K2R w KQkq - 6 11",
         comment=(
             "EXERCISE 3-3 (3 Stars / 3 Points)\n\n"
-            "Castling (short or long) earns only 1 point, allowing Black to break the pin with 11...a6.\n"
+            "Castling earns only 1 point, allowing Black time to break the pin with a pawn push to a6.\n"
             "How does White immediately exploit the pins and blast open the d-file?"
         ),
         csl=["Gd6", "Rd7"],
@@ -743,6 +837,12 @@ def build_ch03_book_exercises():
     b3 = g3.board()
     n3 = g3
 
+    # Sideline 11.O-O-O
+    v_ooo_b = b3.copy()
+    v_ooo_n, _ = add_san_move(n3, v_ooo_b, "O-O-O", "1 point only: allowing Black to break the pin.")
+    v_ooo_n, _ = add_san_move(v_ooo_n, v_ooo_b, "a6")
+
+    # Main line 11.d6!
     n3, _ = add_san_move(n3, b3, "d6!", "3 points! Ripping open the d-file immediately!", cal=["d5d6"], nags=[1])
     n3, _ = add_san_move(n3, b3, "Bxd6")
     n3, _ = add_san_move(n3, b3, "O-O-O", "Bringing the rook to the open d-file with tempo! White is winning (+-).", cal=["e1c1"], nags=[1])
@@ -752,51 +852,49 @@ def build_ch03_book_exercises():
     v_be7_n, _ = add_san_move(n3, v_be7_b, "Be7")
     v_be7_n, _ = add_san_move(v_be7_n, v_be7_b, "Bxf6")
     v_be7_n, _ = add_san_move(v_be7_n, v_be7_b, "Bxf6")
-    v_be7_n, _ = add_san_move(v_be7_n, v_be7_b, "Rxd7", "Winning the knight on d7 (+-).")
+    v_be7_n, _ = add_san_move(v_be7_n, v_be7_b, "Rxd7", "Winning a piece (+-).")
 
-    # Main variation 12...Qe7
+    # Main line 12...Qe7
     n3, _ = add_san_move(n3, b3, "Qe7")
-    n3, _ = add_san_move(n3, b3, "Bxf6")
-    n3, _ = add_san_move(n3, b3, "gxf6")
-    n3, _ = add_san_move(n3, b3, "Nd5", cal=["c3d5"])
-    n3, _ = add_san_move(n3, b3, "Qe6")
-    n3, _ = add_san_move(n3, b3, "Nxf6+", "White dominates completely (1-0).")
+    n3, _ = add_san_move(n3, b3, "Bxd7+", cal=["b5d7"], nags=[1])
+    n3, _ = add_san_move(n3, b3, "Kxd7")
+    n3, _ = add_san_move(n3, b3, "Nb5", "Dominating the pinned position! White wins decisive material (1-0).", cal=["c3b5"], nags=[1])
     games.append(g3)
 
     # ----------------------------------------------------
-    # Ex 3-4: P. Morphy - A. Morphy, New Orleans 1849
+    # Ex 3-4: A. Anderssen - J. Minckwitz, Barmen 1869
     # ----------------------------------------------------
     g4 = create_game(
         headers={
             "Event": "Chapter 03: Basic Opening Principles - Book Exercise 3-4",
-            "Site": "New Orleans",
-            "Date": "1849.??.??",
+            "Site": "Barmen",
+            "Date": "1869.??.??",
             "Round": "3.13",
-            "White": "Paul Morphy",
-            "Black": "Alonzo Morphy",
+            "White": "Adolf Anderssen",
+            "Black": "Johannes Minckwitz",
             "Result": "1-0",
             "FEN": "r3k1nr/pppq1ppp/1b2b3/n7/3P4/B1NB1N2/P4PPP/R2Q1RK1 w kq - 0 1",
             "SetUp": "1",
             "Annotator": "Artur Yusupov / Garry Markus",
             "Chapter": "3",
             "Section": "Book Exercises",
-            "Topic": "Exploiting the exposed king"
+            "Topic": "Opening lines against king in centre"
         },
         fen="r3k1nr/pppq1ppp/1b2b3/n7/3P4/B1NB1N2/P4PPP/R2Q1RK1 w kq - 0 1",
         comment=(
             "EXERCISE 3-4 (3 Stars / 3 Points)\n\n"
-            "White has castled and completed development while Black's king remains in the center.\n"
-            "Find the energetic pawn strike to rip open lines!"
+            "Black has delayed development and kept the king in the centre.\n"
+            "How does White smash open the central files?"
         ),
-        csl=["Gd5", "Ge8"],
+        csl=["Gd5", "Ge1"],
         cal=["d4d5", "f1e1"]
     )
     b4 = g4.board()
     n4 = g4
 
-    n4, _ = add_san_move(n4, b4, "d5!", "3 points! Demolishing Black's central barricade.", cal=["d4d5"], nags=[1])
+    n4, _ = add_san_move(n4, b4, "d5!", "3 points! Sacrificing the pawn to blow open the e-file!", cal=["d4d5"], nags=[1])
     n4, _ = add_san_move(n4, b4, "Bxd5")
-    n4, _ = add_san_move(n4, b4, "Nxd5")
+    n4, _ = add_san_move(n4, b4, "Nxd5", cal=["c3d5"])
     n4, _ = add_san_move(n4, b4, "Qxd5")
     n4, _ = add_san_move(n4, b4, "Re1+", "Check on the open e-file! Black is lost.", cal=["f1e1"], nags=[1])
     n4, _ = add_san_move(n4, b4, "Kd8")
@@ -996,7 +1094,7 @@ def build_ch03_book_exercises():
         comment=(
             "EXERCISE 3-8 (2 Stars / 2 Points)\n\n"
             "White has the chance to permanently prevent Black from castling.\n"
-            "Capturing the c4-pawn (1.Bxc4) earns only 1 point because Black plays 1...O-O.\n"
+            "Capturing the c4-pawn earns only 1 point because Black can castle kingside to safety.\n"
             "Find the correct strategic move!"
         ),
         csl=["Gh6", "Gf8"],
@@ -1084,7 +1182,7 @@ def build_ch03_book_exercises():
         fen="r1b1qrk1/p2n2pp/1ppbpn2/3p1p2/2PP4/3N1NP1/PPQ1PPBP/R1B2RK1 w - - 0 12",
         comment=(
             "EXERCISE 3-10 (3 Stars / 3 Points)\n\n"
-            "Black just played 11...b6??. Always calculate forcing moves first!\n"
+            "Black has just weakened the central chain with a premature b-pawn push. Always calculate forcing moves first!\n"
             "How does White immediately win material?"
         ),
         csl=["Gd5", "Gc6"],
@@ -1141,7 +1239,7 @@ def build_ch03_book_exercises():
         fen="r1b1k2r/pp2qppp/2np1n2/2pPp3/2P5/P1PBPN2/2Q2PPP/R1B1K2R b KQkq - 0 10",
         comment=(
             "EXERCISE 3-11 (2 Stars / 2 Points)\n\n"
-            "White pushed 10.d5 attacking Black's knight. Retreating passively (Nb8 or Nd8) gives White the upper hand.\n"
+            "White pushed the d-pawn attacking Black's knight. Retreating passively gives White the upper hand.\n"
             "Find the energetic counter-attack!"
         ),
         csl=["Ge4", "Gf3"],
@@ -1234,7 +1332,7 @@ def build_ch03_book_exercises():
         comment=(
             "EXERCISE 3-12 (3 Stars / 3 Points)\n\n"
             "White has a huge lead in development and must strike before Black mobilizes.\n"
-            "11.Be3 earns 2 points.\n"
+            "Developing the bishop to e3 earns 2 points.\n"
             "What is the most energetic move threatening devastating tactical blows?"
         ),
         csl=["Gc4", "Ge6"],

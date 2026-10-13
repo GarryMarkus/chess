@@ -52,7 +52,7 @@
         "to_move": "White"
     },
     "2-14": {
-        "fen": "r4rk1/p1pn1p1p/1p3p1B/8/3P4/4P3/PP3PqP/R2QK2R w - - 0 1",
+        "fen": "r4rk1/p1pn1p1p/1p3p1B/8/3P4/4P3/PP3PqP/R2QK2R w KQ - 0 1",
         "to_move": "White"
     },
     "2-15": {
@@ -76,15 +76,15 @@
         "to_move": "White"
     },
     "ex2-5": {
-        "fen": "1rb1nrk1/5p1p/p1q1p1p1/1pbp2N1/2P2P2/PP1BP3/1B4PP/1R1QK2R w - - 0 1",
+        "fen": "1rb1nrk1/5p1p/p1q1p1p1/1pbp2N1/2P2P2/PP1BP3/1B4PP/1R1QK2R w K - 0 1",
         "to_move": "White"
     },
     "ex2-6": {
-        "fen": "r1bq1rk1/pp1pb1p1/2n1p3/4P1P1/3P4/2P5/P4PP1/R1BQK2R w - - 0 1",
+        "fen": "r1bq1rk1/pp1pb1p1/2n1p3/4P1P1/3P4/2P5/P4PP1/R1BQK2R w KQ - 0 1",
         "to_move": "White"
     },
     "ex2-7": {
-        "fen": "r1bqk2r/ppp1nppp/2np4/2b1p3/2B1P3/2NP1N2/PPP2PPP/R1BQK2R w - - 0 1",
+        "fen": "r1bqk2r/ppp1nppp/2np4/2b1p3/2B1P3/2NP1N2/PPP2PPP/R1BQK2R w KQkq - 0 1",
         "to_move": "White"
     },
     "ex2-8": {
@@ -96,7 +96,7 @@
         "to_move": "White"
     },
     "ex2-10": {
-        "fen": "r2qkb1r/pp2nppp/3p4/2pNp1B1/2BnP1b1/3P1N2/PPP2PPP/R2QK2R w - - 0 1",
+        "fen": "r2qkb1r/pp2nppp/3p4/2pNp1B1/2BnP1b1/3P1N2/PPP2PPP/R2QK2R w KQkq - 0 1",
         "to_move": "White"
     },
     "ex2-11": {
@@ -104,7 +104,7 @@
         "to_move": "White"
     },
     "ex2-12": {
-        "fen": "r1bn1rk1/ppp1q1pp/1b1p1n2/3Pp1B1/4N2N/2P4P/PP2BPP1/R2QK2R b - - 0 1",
+        "fen": "r1bn1rk1/ppp1q1pp/1b1p1n2/3Pp1B1/4N2N/2P4P/PP2BPP1/R2QK2R b KQ - 0 1",
         "to_move": "Black"
     }
 }

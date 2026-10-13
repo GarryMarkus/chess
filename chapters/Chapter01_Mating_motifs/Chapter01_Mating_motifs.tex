@@ -3,7 +3,7 @@
 \usepackage[a4paper, margin=2.0cm]{geometry}
 \usepackage{microtype}
 \usepackage{amsmath}
-\usepackage{amssymb} % Added for \blacksquare
+\usepackage{amssymb}
 \usepackage{graphicx}
 \usepackage{needspace}
 \usepackage{fancyhdr}
@@ -13,12 +13,10 @@
 \usepackage{setspace}
 \usepackage{tocloft}
 
-% Disable hyphenation for chess text globally or just set raggedright
 \raggedright
 
 \pagestyle{plain}
 \fancyhf{}
-% footer removed
 \renewcommand{\headrulewidth}{0pt}
 \renewcommand{\footrulewidth}{0pt}
 
@@ -29,12 +27,10 @@
 \newcommand{\evalbb}{\(\mbox{--}+\)}
 \newcommand{\evaleq}{\(=\)}
 \newcommand{\evalinf}{\(\infty\)}
-\newcommand{\evalslw}{\(\pm\)} % simple approx
-\newcommand{\evalslb}{\(\mp\)} % simple approx
+\newcommand{\evalslw}{\(\pm\)}
+\newcommand{\evalslb}{\(\mp\)}
 
 \raggedbottom
-
-
 
 \begin{document}
 
@@ -58,41 +54,24 @@
 \section*{Chapter 01: Mating motifs}
 \addcontentsline{toc}{section}{Mating motifs}
 
-In this lesson we shall study various typical mating motifs. This should enable you to exploit any such opportunity in practical play. Recognizing these recurring patterns instantly is one of the most critical skills a chess player can develop. It allows you to navigate complex middlegames and endgames with confidence, spotting game-ending tactics without needing to calculate every variation from scratch.
+In this lesson we shall study various typical mating motifs. Recognizing these recurring patterns instantly is one of the most critical skills a chess player can develop, enabling you to navigate complex middlegames and endgames with confidence and spot game-ending combinations without needing to calculate every variation from scratch.
 
-\vspace{0.5cm}
-\begin{quote}
-\textit{\textbf{General Strategy:} A successful mating attack rarely comes out of nowhere; it is usually the result of a geometric pattern you have seen before. When hunting for a mate, always evaluate the enemy king's safety by looking for these key indicators:}
-\begin{itemize}
-    \item \textit{\textbf{Restricted mobility:} Is the king trapped in the corner or boxed in by its own pawns and pieces?}
-    \item \textit{\textbf{Open lines:} Are there open files, ranks, or diagonals pointing directly towards the king's castled position?}
-    \item \textit{\textbf{Defender displacement:} Has the opponent moved their key defensive pieces away from the king?}
-    \item \textit{\textbf{Forcing moves:} Always calculate checks, captures, and immediate threats first. Forcing moves dictate the pace and severely limit your opponent's defensive options.}
-\end{itemize}
-\textit{Memorizing the typical setups in this chapter will serve as a mental compass, guiding you toward the right sacrifices and attacking ideas even when the position seems chaotic!}
-\end{quote}
-\vspace{0.5cm}
-
-
+\vspace{0.25cm}
 \subsection*{Mate along open lines}
 \addcontentsline{toc}{subsection}{Mate along open lines}
-This is a very well-known and important motif. It involves two major pieces (rook + queen or two rooks) operating along open files or ranks and forcing the opposing king to the edge of the board. Since it has no way out, the king is mated there.
+This is a very well-known and important motif. It involves two major pieces (rook + queen or two rooks) operating along open files or ranks and forcing the opposing king to the edge of the board, where it is mated.
 
-\begin{quote}
-\textit{\textbf{Coach\'s Note:} The power of major pieces on open lines cannot be overstated. Often, these mates occur in the endgame when the board has cleared, but they can just as easily be the climax of a middlegame attack. Recognizing when a file or rank can be forced open---even at the cost of a sacrifice---is a hallmark of tactical mastery. Always look for ways to restrict the enemy king\'s flight squares before delivering the final checks.}
-\end{quote}
-
-\vspace{0.5cm}
+\vspace{0.25cm}
 \noindent
 \begin{minipage}[t]{0.45\textwidth}
 \vspace{0pt}
 \centering
-\begin{minipage}{0.88\linewidth}
+\begin{minipage}{0.78\linewidth}
   \makebox[\linewidth][r]{\(\square\)}\par
   \vspace{2pt}
   \includegraphics[width=\linewidth]{build/diagrams/1-1.png}
 \end{minipage}\\
-\vspace{0.5cm}
+\vspace{1mm}
 \textbf{Diagram 1-1}
 \end{minipage}
 \hfill
@@ -108,21 +87,21 @@ Or 2...Kh6 3.~Rh8\#.\\
 If 4...Kf6, then 5.~Re6\#.\\
 \textbf{5.~Rd4+ Kg3 6.~Re3\#}
 \end{minipage}
-\vspace{0.5cm}
 
+\vspace{0.25cm}
 This theme is still relevant in modern chess, as can be seen in one of Artur Yusupov's games.
 
-\vspace{0.5cm}
+\vspace{0.25cm}
 \noindent
 \begin{minipage}[t]{0.45\textwidth}
 \vspace{0pt}
 \centering
-\begin{minipage}{0.88\linewidth}
+\begin{minipage}{0.78\linewidth}
   \makebox[\linewidth][r]{\(\square\)}\par
   \vspace{2pt}
   \includegraphics[width=\linewidth]{build/diagrams/1-2.png}
 \end{minipage}\\
-\vspace{0.5cm}
+\vspace{1mm}
 \textbf{Diagram 1-2}
 \end{minipage}
 \hfill
@@ -137,27 +116,32 @@ a) 1...Rd7 2.~Rg5+ Kh7 3.~Qg6+ (there is an even quicker win by 3.~Rh5+ Kg8 4.~R
 b) 1...Rf8 2.~Qg6+ Kh8 3.~Rh5\# Typical for mate along open lines.\\
 c) 1...Qc7 2.~Rg5+ Kh7 3.~Qg6+ (or 3.~Rh5+ Kg8 4.~Rh8\#) 3...Kh8 4.~Rh5+ Qh7 5.~Rxh7\#
 \end{minipage}
-\vspace{0.5cm}
 
+\vspace{0.3cm}
+\begin{quote}
+\textit{\textbf{Coach\'s Note:} The power of major pieces on open lines cannot be overstated. When hunting for a mate along open lines, evaluate the enemy king's safety: look for restricted mobility, files or ranks pointing directly towards the king, and forcing checks that eliminate flight squares. Recognizing when a file or rank can be forced open---even at the cost of a sacrifice---is a hallmark of tactical mastery.}
+\end{quote}
+
+\clearpage
 \subsection*{Anastasia's mate}
 \addcontentsline{toc}{subsection}{Anastasia's mate}
 This is a spectacular combination, in which the attacking side uses the combined power of queen, rook and knight.
 
 \begin{quote}
-\textit{\textbf{Mastering Anastasia's Mate:} This pattern typically begins with a knight jump to e2 or e7, checking the king and covering critical escape squares. This is frequently followed by a brilliant queen sacrifice on the h-file to force the king into the open, allowing a rook to deliver the fatal blow along the newly opened file. A keen eye for this geometry is essential when your knight establishes a strong outpost near the enemy castled position.}
+\textit{\textbf{Mastering Anastasia's Mate:} This pattern typically begins with a knight jump to e2 or e7, checking the king and covering critical escape squares (g1/g3 or g8/g6). This is frequently followed by a brilliant queen sacrifice on the h-file to force the king into the open, allowing a rook to deliver the fatal blow along the newly opened file. A keen eye for this geometry is essential when your knight establishes a strong outpost near the enemy castled position.}
 \end{quote}
 
-\vspace{0.5cm}
+\vspace{0.25cm}
 \noindent
 \begin{minipage}[t]{0.45\textwidth}
 \vspace{0pt}
 \centering
-\begin{minipage}{0.88\linewidth}
+\begin{minipage}{0.78\linewidth}
   \makebox[\linewidth][r]{\(\blacksquare\)}\par
   \vspace{2pt}
   \includegraphics[width=\linewidth]{build/diagrams/1-3.png}
 \end{minipage}\\
-\vspace{0.5cm}
+\vspace{1mm}
 \textbf{Diagram 1-3}
 \end{minipage}
 \hfill
@@ -171,21 +155,21 @@ For this mating motif it is important that the knight should occupy the e2-squar
 \textbf{2.~Kh1 Qxh2+!!}\\
 White resigned, in view of 3.~Kxh2 Rh4\#.
 \end{minipage}
-\vspace{0.5cm}
 
+\vspace{0.25cm}
 Next we have a somewhat more complicated example, a variation on the Anastasia theme.
 
-\vspace{0.5cm}
+\vspace{0.25cm}
 \noindent
 \begin{minipage}[t]{0.45\textwidth}
 \vspace{0pt}
 \centering
-\begin{minipage}{0.88\linewidth}
+\begin{minipage}{0.78\linewidth}
   \makebox[\linewidth][r]{\(\blacksquare\)}\par
   \vspace{2pt}
   \includegraphics[width=\linewidth]{build/diagrams/1-4.png}
 \end{minipage}\\
-\vspace{0.5cm}
+\vspace{1mm}
 \textbf{Diagram 1-4}
 \end{minipage}
 \hfill
@@ -198,27 +182,28 @@ Next we have a somewhat more complicated example, a variation on the Anastasia t
 White also loses after 3.~f3 Ng3+ 4.~Kg1, due to 4...Nxf1 5.~Kxf1 (5.~Qxf1 Qf4\evalbb) 5...Rd4.\\
 \textbf{3...Rh5+! 4.~gxh5 Rh4\#}
 \end{minipage}
-\vspace{0.5cm}
 
-\subsection*{The Arabian mate}
-\addcontentsline{toc}{subsection}{The Arabian mate}
-This is a very old motif in which rook and knight deliver the mate.
-
+\vspace{0.3cm}
 \begin{quote}
-\textit{\textbf{Understanding the Geometry:} The Arabian mate is historically one of the oldest known mating patterns. The knight sits on f6 (or f3), perfectly covering both g8 (an escape square) and h7 (supporting the rook). Because the knight and rook coordinate so flawlessly in the corner of the board, the opposing king is entirely paralyzed. A typical mechanism involves sacrificing the queen or a minor piece to shatter the pawn shield and lure the king into this fatal geometric net.}
+\textit{\textbf{Coach's Note:} Notice how the knight on e2 acts as an impenetrable barrier, denying escape squares while the rook delivers the fatal blow down the h-file. When attacking a castled king, look for ways to sacrifice heavy material to clear the files.}
 \end{quote}
 
-\vspace{0.5cm}
+\clearpage
+\subsection*{The Arabian mate}
+\addcontentsline{toc}{subsection}{The Arabian mate}
+This is a very old motif in which rook and knight deliver the mate. The knight on f6 (or f3) covers escape squares and defends the rook on the edge of the board.
+
+\vspace{0.2cm}
 \noindent
 \begin{minipage}[t]{0.45\textwidth}
 \vspace{0pt}
 \centering
-\begin{minipage}{0.88\linewidth}
+\begin{minipage}{0.72\linewidth}
   \makebox[\linewidth][r]{\(\blacksquare\)}\par
-  \vspace{2pt}
+  \vspace{1pt}
   \includegraphics[width=\linewidth]{build/diagrams/1-5.png}
 \end{minipage}\\
-\vspace{0.5cm}
+\vspace{1pt}
 \textbf{Diagram 1-5}
 \end{minipage}
 \hfill
@@ -226,7 +211,7 @@ This is a very old motif in which rook and knight deliver the mate.
 \vspace{0pt}
 \raggedright
 \textbf{T.Casper -- A.Yusupov}\\
-\textit{Bundesliga 1999}\\[0.2cm]
+\textit{Bundesliga 1999}\\[0.15cm]
 \textbf{1...Rxf3!!}\\
 This exchange sacrifice prepares the discovered check. Nothing is achieved by 1...Nxg1, due to 2.~Nxd2.\\
 \textbf{2.~gxf3 Nd4+ 3.~Kh1}\\
@@ -234,41 +219,41 @@ Or 3.~Kg2 Nxf3+ 4.~Kh1 Rd1+ 5.~Rg1 Rxg1\#.\\
 \textbf{3...Nxf3}
 \end{minipage}
 
-\vspace{0.5cm}
+\vspace{0.2cm}
 \noindent
 \begin{minipage}[t]{0.45\textwidth}
 \vspace{0pt}
 \centering
-\begin{minipage}{0.88\linewidth}
+\begin{minipage}{0.72\linewidth}
   \makebox[\linewidth][r]{\(\square\)}\par
-  \vspace{2pt}
+  \vspace{1pt}
   \includegraphics[width=\linewidth]{build/diagrams/1-6.png}
 \end{minipage}\\
-\vspace{0.5cm}
+\vspace{1pt}
 \textbf{Diagram 1-6}
 \end{minipage}
 \hfill
 \begin{minipage}[t]{0.5\textwidth}
 \vspace{0pt}
 \raggedright
-Here we can see the typical situation for the Arabian mate. White has no satisfactory defence to the threat of Rh2\#.\\[0.2cm]
+Here we can see the typical situation for the Arabian mate. White has no satisfactory defence to the threat of Rh2\#.\\[0.15cm]
 After \textbf{4.~Rg2} there comes simply \textbf{4...Rd1+ 5.~Rg1 Rxg1\# 0-1}
 \end{minipage}
-\vspace{0.5cm}
 
-The same mate occured in a game by the first world champion.
+\vspace{0.2cm}
+The same mate occurred in a game by the first world champion.
 
-\vspace{0.5cm}
+\vspace{0.15cm}
 \noindent
 \begin{minipage}[t]{0.45\textwidth}
 \vspace{0pt}
 \centering
-\begin{minipage}{0.88\linewidth}
+\begin{minipage}{0.72\linewidth}
   \makebox[\linewidth][r]{\(\blacksquare\)}\par
-  \vspace{2pt}
+  \vspace{1pt}
   \includegraphics[width=\linewidth]{build/diagrams/1-7.png}
 \end{minipage}\\
-\vspace{0.5cm}
+\vspace{1pt}
 \textbf{Diagram 1-7}
 \end{minipage}
 \hfill
@@ -276,17 +261,17 @@ The same mate occured in a game by the first world champion.
 \vspace{0pt}
 \raggedright
 \textbf{Reiner -- W.Steinitz}\\
-\textit{Vienna 1860}\\[0.2cm]
+\textit{Vienna 1860}\\[0.15cm]
 \textbf{1...Qh4!!}\\
-White is left without a defence after this spectacular move\\
+White is left without a defence after this spectacular move.\\
 \textbf{2.~Rg2}\\
 After 2.~Rxh4 comes 2...Rg1\# while 2.~Kg2 loses to 2...Rxg4+ 3.~Kxf3 Qh3+ 4.~Ke2 d3+ 5.~Kd2 Rxf2\evalbb.\\
 \textbf{2...Qxh2+!}\\
 A deflecting sacrifice.\\
 \textbf{3.~Rxh2 Rg1\#}
 \end{minipage}
-\vspace{0.5cm}
 
+\clearpage
 \subsection*{The queen-bishop battery}
 \addcontentsline{toc}{subsection}{The queen-bishop battery}
 If the queen is placed in front of a bishop on a diagonal (e.g. b1-h7), the defender needs to be doubly careful! The following simple example illustrates the strength of this battery.
@@ -295,17 +280,17 @@ If the queen is placed in front of a bishop on a diagonal (e.g. b1-h7), the defe
 \textit{\textbf{The Power of the Battery:} Building a battery with the queen and bishop on a long diagonal is a classic attacking strategy. It frequently forces structural weaknesses as the opponent is compelled to push pawns (like ...g6 or ...h6) to block the threat. Once those pawns are pushed, they create permanent target hooks for further attacks. If the defender fails to address the alignment, a sudden sacrifice or pawn break can instantly tear open the diagonal, resulting in a devastating checkmate.}
 \end{quote}
 
-\vspace{0.5cm}
+\vspace{0.25cm}
 \noindent
 \begin{minipage}[t]{0.45\textwidth}
 \vspace{0pt}
 \centering
-\begin{minipage}{0.88\linewidth}
+\begin{minipage}{0.78\linewidth}
   \makebox[\linewidth][r]{\(\blacksquare\)}\par
   \vspace{2pt}
   \includegraphics[width=\linewidth]{build/diagrams/1-8.png}
 \end{minipage}\\
-\vspace{0.5cm}
+\vspace{1mm}
 \textbf{Diagram 1-8}
 \end{minipage}
 \hfill
@@ -318,21 +303,21 @@ If the queen is placed in front of a bishop on a diagonal (e.g. b1-h7), the defe
 The knight is attacked and cannot move, in view of the mate on h2. However, White played on until the bitter end.\\
 \textbf{2.~Nfd4?! Qh2\#}
 \end{minipage}
-\vspace{0.5cm}
 
+\vspace{0.25cm}
 The piece which is defending against the queen-bishop battery can also be eliminated or deflected.
 
-\vspace{0.5cm}
+\vspace{0.25cm}
 \noindent
 \begin{minipage}[t]{0.45\textwidth}
 \vspace{0pt}
 \centering
-\begin{minipage}{0.88\linewidth}
+\begin{minipage}{0.78\linewidth}
   \makebox[\linewidth][r]{\(\blacksquare\)}\par
   \vspace{2pt}
   \includegraphics[width=\linewidth]{build/diagrams/1-9.png}
 \end{minipage}\\
-\vspace{0.5cm}
+\vspace{1mm}
 \textbf{Diagram 1-9}
 \end{minipage}
 \hfill
@@ -347,8 +332,13 @@ Thanks to the queen-bishop battery, this simple move wins a piece!\\
 Our theme occurs in the variation 2.~Bxd4 Nd2! 3.~Qd1 (if 3.~Nxd2, then 3...Qxh2\#) 3...Nxf3+ 4.~Bxf3 Qxh2\#.\\
 \textbf{2...Nxc3 3.~Rxc3 Rxe2 0-1}
 \end{minipage}
-\vspace{0.5cm}
 
+\vspace{0.3cm}
+\begin{quote}
+\textit{\textbf{Coach's Note:} Notice how removing the defending knight on f3 or deflecting it immediately unleashes the queen and bishop battery along the long diagonal. Always search for tactics that undermine or deflect the defender!}
+\end{quote}
+
+\clearpage
 \subsection*{The queen-rook battery}
 \addcontentsline{toc}{subsection}{The queen-rook battery}
 The queen + rook battery is of course no less dangerous than the one with queen + bishop.
@@ -357,17 +347,17 @@ The queen + rook battery is of course no less dangerous than the one with queen 
 \textit{\textbf{Heavy Artillery on Open Files:} While a bishop-queen battery slices across diagonals, the rook-queen battery acts like a steamroller down files and across ranks. When these heavy pieces double up, they can effortlessly shatter standard pawn defenses. A common tactical theme involves infiltrating the 7th or 8th rank. The queen often spearheads the attack to deliver close-range checks, while the rook provides unshakeable support from behind. Sacrificing material to open a file for this battery is a frequent and highly rewarding motif.}
 \end{quote}
 
-\vspace{0.5cm}
+\vspace{0.25cm}
 \noindent
 \begin{minipage}[t]{0.45\textwidth}
 \vspace{0pt}
 \centering
-\begin{minipage}{0.88\linewidth}
+\begin{minipage}{0.78\linewidth}
   \makebox[\linewidth][r]{\(\square\)}\par
   \vspace{2pt}
   \includegraphics[width=\linewidth]{build/diagrams/1-10.png}
 \end{minipage}\\
-\vspace{0.5cm}
+\vspace{1mm}
 \textbf{Diagram 1-10}
 \end{minipage}
 \hfill
@@ -380,21 +370,21 @@ The queen + rook battery is of course no less dangerous than the one with queen 
 Black has no defence against Qh8\#.\\
 \textbf{1-0}
 \end{minipage}
-\vspace{0.5cm}
 
+\vspace{0.25cm}
 In the following position White carries out a standard attack.
 
-\vspace{0.5cm}
+\vspace{0.25cm}
 \noindent
 \begin{minipage}[t]{0.45\textwidth}
 \vspace{0pt}
 \centering
-\begin{minipage}{0.88\linewidth}
+\begin{minipage}{0.78\linewidth}
   \makebox[\linewidth][r]{\(\square\)}\par
   \vspace{2pt}
   \includegraphics[width=\linewidth]{build/diagrams/1-11.png}
 \end{minipage}\\
-\vspace{0.5cm}
+\vspace{1mm}
 \textbf{Diagram 1-11}
 \end{minipage}
 \hfill
@@ -408,8 +398,13 @@ In the following position White carries out a standard attack.
 \textbf{1...Rxg7 2.~Rxg7+ Kxg7 3.~Rg1+ Kh8 4.~Qg4\evalww}\\
 And Black cannot protect both the g7- and the g8- squares. (But not 4.~Qh6, because of 4...Rf7.)
 \end{minipage}
-\vspace{0.5cm}
 
+\vspace{0.3cm}
+\begin{quote}
+\textit{\textbf{Coach's Note:} In Yusupov vs Rubinetti, sacrificing the bishop on g7 completely shatters Black's defensive barrier, creating an open g-file for the doubled queen and rook. When calculating battery attacks, consider whether an exchange or piece sacrifice can permanently breach the opposing king's fortress.}
+\end{quote}
+
+\clearpage
 \subsection*{Boden's mate}
 \addcontentsline{toc}{subsection}{Boden's mate}
 The queen and the bishop pair are responsible for this spectacular attack, typically against a queenside castled position.
@@ -418,17 +413,17 @@ The queen and the bishop pair are responsible for this spectacular attack, typic
 \textit{\textbf{The Geometry of Boden's Mate:} Named after Samuel Boden following his famous 1853 game, this motif features two bishops slicing across intersecting diagonals to form a perfect X pattern of control. It almost always occurs when the enemy king has castled queenside, where its own pawns and heavy pieces obstruct its escape. The pattern is frequently set up by a stunning queen sacrifice on c3 or c6, breaking open the crucial long diagonal and allowing the bishops to deliver the final crossfire mate.}
 \end{quote}
 
-\vspace{0.5cm}
+\vspace{0.25cm}
 \noindent
 \begin{minipage}[t]{0.45\textwidth}
 \vspace{0pt}
 \centering
-\begin{minipage}{0.88\linewidth}
+\begin{minipage}{0.78\linewidth}
   \makebox[\linewidth][r]{\(\blacksquare\)}\par
   \vspace{2pt}
   \includegraphics[width=\linewidth]{build/diagrams/1-12.png}
 \end{minipage}\\
-\vspace{0.5cm}
+\vspace{1mm}
 \textbf{Diagram 1-12}
 \end{minipage}
 \hfill
@@ -443,21 +438,21 @@ This move wins at least a piece, but White allowed his opponent to mate him.\\
 The most important element of Boden's mate is the cooperation of the bishops. After the queen sacrifice, the second bishop also comes into the attack.\\
 \textbf{3.~bxc3 Ba3\#}
 \end{minipage}
-\vspace{0.5cm}
 
+\vspace{0.25cm}
 Another example, from modern times.
 
-\vspace{0.5cm}
+\vspace{0.25cm}
 \noindent
 \begin{minipage}[t]{0.45\textwidth}
 \vspace{0pt}
 \centering
-\begin{minipage}{0.88\linewidth}
+\begin{minipage}{0.78\linewidth}
   \makebox[\linewidth][r]{\(\square\)}\par
   \vspace{2pt}
   \includegraphics[width=\linewidth]{build/diagrams/1-13.png}
 \end{minipage}\\
-\vspace{0.5cm}
+\vspace{1mm}
 \textbf{Diagram 1-13}
 \end{minipage}
 \hfill
@@ -477,8 +472,12 @@ The only way to protect the a-pawn. 1...bxa6?? 2.~Bxa6\# would be bad. Nor would
 And Black resigned, on account of 6...Bxf7 7.~Bf4+ Ne5 8.~Bxe5+ Rd6 (8...Bd6 9.~Rxd6 Rxd6 10.~Rd1\evalww) 9.~Rxd6 Bxd6 10.~Bxg7\evalww.
 \end{minipage}
 
+\vspace{0.3cm}
+\begin{quote}
+\textit{\textbf{Coach's Note:} Notice how White's queen sacrifice in Chalupnik vs Solozhenkin used the threat of the Boden mate pattern to completely shatter Black's position. Always look for ways to leverage geometric motif threats to force decisive concessions!}
+\end{quote}
 
-\vspace{0.5cm}
+\clearpage
 \section*{Book Exercises}
 \addcontentsline{toc}{section}{Book Exercises}
 
@@ -487,8 +486,10 @@ And Black resigned, on account of 6...Bxf7 7.~Bf4+ Ne5 8.~Bxe5+ Rd6 (8...Bd6 9.~
     \centering
   \begin{minipage}{0.80\linewidth}
     \makebox[\linewidth][r]{#4}\par
-        \includegraphics[width=\linewidth]{build/diagrams/ex1-#1.png}
+    \vspace{2pt}
+    \includegraphics[width=\linewidth]{build/diagrams/ex1-#1.png}
   \end{minipage}\\
+    \vspace{1mm}
     \textbf{Ex. 1-#1 (#3)}
   \end{minipage}%
 }
@@ -497,33 +498,33 @@ And Black resigned, on account of 6...Bxf7 7.~Bf4+ Ne5 8.~Bxe5+ Rd6 (8...Bd6 9.~
 \exblock{1}{White to move}{\(\star\)}{\(\square\)}
 \hfill
 \exblock{2}{White to move}{\(\star\)}{\(\square\)}
-\vspace{0.5cm}
+\vfill
 \noindent
 \exblock{3}{White to move}{\(\star\)}{\(\square\)}
 \hfill
 \exblock{4}{White to move}{\(\star\)}{\(\square\)}
-\vspace{0.5cm}
+\vfill
 \noindent
 \exblock{5}{Black to move}{\(\star\)}{\(\blacksquare\)}
 \hfill
 \exblock{6}{White to move}{\(\star\)}{\(\square\)}
-\vspace*{\fill}
+\vfill
 \clearpage
 \noindent
 \exblock{7}{White to move}{\(\star\)}{\(\square\)}
 \hfill
 \exblock{8}{White to move}{\(\star\)}{\(\square\)}
-\vspace{0.5cm}
+\vfill
 \noindent
 \exblock{9}{White to move}{\(\star\)}{\(\square\)}
 \hfill
 \exblock{10}{Black to move}{\(\star\star\)}{\(\blacksquare\)}
-\vspace{0.5cm}
+\vfill
 \noindent
 \exblock{11}{White to move}{\(\star\star\)}{\(\square\)}
 \hfill
 \exblock{12}{White to move}{\(\star\)}{\(\square\)}
-
+\vfill
 
 \clearpage
 \section*{Lichess Exercises}
@@ -534,9 +535,11 @@ And Black resigned, on account of 6...Bxf7 7.~Bf4+ Ne5 8.~Bxe5+ Rd6 (8...Bd6 9.~
     \centering
   \begin{minipage}{0.80\linewidth}
     \makebox[\linewidth][r]{#4}\par
-        \includegraphics[width=\linewidth]{build/diagrams/ex2-#1.png}
+    \vspace{2pt}
+    \includegraphics[width=\linewidth]{build/diagrams/ex2-#1.png}
   \end{minipage}\\
-    \textbf{Ex. 2-#1 (#3)}
+    \vspace{1mm}
+    \textbf{Ex. L-#1 (#3)}
   \end{minipage}%
 }
 
@@ -544,115 +547,114 @@ And Black resigned, on account of 6...Bxf7 7.~Bf4+ Ne5 8.~Bxe5+ Rd6 (8...Bd6 9.~
 \exblockB{1}{}{ \(\star\) }{\(\blacksquare\)}
 \hfill
 \exblockB{2}{}{ \(\star\) }{\(\square\)}
-\vspace{0.5cm}
+\vfill
 \noindent
 \exblockB{3}{}{ \(\star\) }{\(\square\)}
 \hfill
 \exblockB{4}{}{ \(\star\) }{\(\blacksquare\)}
-\vspace{0.5cm}
+\vfill
 \noindent
 \exblockB{5}{}{ \(\star\) }{\(\square\)}
 \hfill
 \exblockB{6}{}{ \(\star\) }{\(\blacksquare\)}
-\vspace*{\fill}
+\vfill
 \clearpage
 \noindent
 \exblockB{7}{}{ \(\star\star\) }{\(\blacksquare\)}
 \hfill
 \exblockB{8}{}{ \(\star\star\) }{\(\square\)}
-\vspace{0.5cm}
+\vfill
 \noindent
 \exblockB{9}{}{ \(\star\star\) }{\(\blacksquare\)}
 \hfill
 \exblockB{10}{}{ \(\star\star\) }{\(\square\)}
-\vspace{0.5cm}
+\vfill
 \noindent
 \exblockB{11}{}{ \(\star\star\) }{\(\blacksquare\)}
 \hfill
 \exblockB{12}{}{ \(\star\star\) }{\(\blacksquare\)}
-\vspace*{\fill}
+\vfill
 \clearpage
 \noindent
 \exblockB{13}{}{ \(\star\star\star\) }{\(\blacksquare\)}
 \hfill
 \exblockB{14}{}{ \(\star\star\star\) }{\(\square\)}
-\vspace{0.5cm}
+\vfill
 \noindent
 \exblockB{15}{}{ \(\star\star\star\) }{\(\square\)}
 \hfill
 \exblockB{16}{}{ \(\star\star\star\) }{\(\blacksquare\)}
-\vspace{0.5cm}
+\vfill
 \noindent
 \exblockB{17}{}{ \(\star\star\star\) }{\(\blacksquare\)}
 \hfill
 \exblockB{18}{}{ \(\star\star\star\) }{\(\square\)}
-\vspace*{\fill}
+\vfill
 \clearpage
 \noindent
 \exblockB{19}{}{ \(\star\star\star\) }{\(\square\)}
 \hfill
 \exblockB{20}{}{ \(\star\star\star\) }{\(\blacksquare\)}
-\vspace{0.5cm}
+\vfill
 \noindent
 \exblockB{21}{}{ \(\star\star\star\) }{\(\blacksquare\)}
 \hfill
 \exblockB{22}{}{ \(\star\star\star\) }{\(\blacksquare\)}
-\vspace{0.5cm}
+\vfill
 \noindent
 \exblockB{23}{}{ \(\star\star\star\) }{\(\blacksquare\)}
 \hfill
 \exblockB{24}{}{ \(\star\star\star\) }{\(\square\)}
-
+\vfill
 
 \clearpage
 \section*{Solutions}
 \addcontentsline{toc}{section}{Solutions}
 
-\begin{description}[leftmargin=1.5em, labelindent=0pt, itemindent=-1.5em]
-    \item[Ex. 1-1 (p. 14):] Anastasia's mate. \textbf{1.~Ne7+!} (1.~Qxh7+? Kxh7 2.~Rh1+ Kg6! 3.~Ne7+ Kf6 4.~Nd5+\evaleq) \textbf{1...Kh8 2.~Qxh7+!! Kxh7 3.~Rh1\#} (1 point)
-    \item[Ex. 1-2 (p. 14):] The queen + rook battery. \textbf{1.~Rh8+!! Kxh8 2.~Qg8\#} (1 point)
-    \item[Ex. 1-3 (p. 14):] Boden's mate. \textbf{1.~Qxc6+!! bxc6 2.~Ba6\#} (1 point)
-    \item[Ex. 1-4 (p. 14):] The Arabian mate. \textbf{1.~Qxf8+!!} Black resigned, in view of 1...Kxf8 2.~Re8+ Kg7 3.~Rg8\#. (1 point)
-    \item[Ex. 1-5 (p. 14):] The queen + bishop battery. \textbf{1...Nh3+!} (1...Nxg2? 2.~Kxg2 Nh3+ 3.~Kh1 Qg1+? 4.~Rxg1 Nf2\# doesn't work because of 2.~Bxg2!+-) \textbf{2.~gxh3 Qg1\#} (or 2.~Kh1 Qxh2\#) (1 point)
-    \item[Ex. 1-6 (p. 14):] Mate along open lines. \textbf{1.~Qxh6+!} (1.~Rxg7?? fails to 1...Qe1+) \textbf{1...gxh6} (1...Kg8 2.~Rxg7\#) \textbf{2.~Rxh6\#} (1 point)
-    \item[Ex. 1-7 (p. 15):] The queen + rook battery. \textbf{1.~Rf8+! Qxf8 2.~Qxh7\#} (1 point)
-    \item[Ex. 1-8 (p. 15):] Mate along open lines. \textbf{1.~Qxh6+!} (1.~Rxh6+?! is not so good, due to 1...Kg8.) \textbf{1...Kxh6} (Or 1...Kg8 2.~Rxg7\#.) \textbf{2.~Rxh6\#} (1 point)
-    \item[Ex. 1-9 (p. 15):] The Arabian mate. \textbf{1.~Ng6+! hxg6?} (1...Kg7 is better, but after 2.~Nxf8+) \textbf{2.~Rh3\#} (1 point)
-    \item[Ex. 1-10 (p. 15):] Anastasia's mate. \textbf{1...Ng3!! 2.~Qxd4} (If 2.~Qxh7, then 2...Nde2\#.) \textbf{2...Ne2+ 3.~Kh1 Qxh2+!! 4.~Kxh2 Rh8+} (2 points)
-    \item[Ex. 1-11 (p. 15):] The queen + bishop battery. \textbf{1.~Nxd5! exd5 2.~Rxe7\evalww} (2 points)
-    \item[Ex. 1-12 (p. 15):] Boden's mate. \textbf{1.~Rxc6+!! bxc6 2.~Ba6\#} (1 point)
+\begin{multicols}{2}
+\subsection*{Book Exercises}
+\begin{description}[leftmargin=1.2em, labelindent=0pt, itemindent=-1.2em, itemsep=2pt, parsep=0pt]
+    \item[Ex. 1-1:] Anastasia's mate. \textbf{1.~Ne7+!} (1.~Qxh7+? Kxh7 2.~Rh1+ Kg6! 3.~Ne7+ Kf6 4.~Nd5+\evaleq) \textbf{1...Kh8 2.~Qxh7+!! Kxh7 3.~Rh1\#} (1 point)
+    \item[Ex. 1-2:] The queen + rook battery. \textbf{1.~Rh8+!! Kxh8 2.~Qg8\#} (1 point)
+    \item[Ex. 1-3:] Boden's mate. \textbf{1.~Qxc6+!! bxc6 2.~Ba6\#} (1 point)
+    \item[Ex. 1-4:] The Arabian mate. \textbf{1.~Qxf8+!!} Black resigned, in view of 1...Kxf8 2.~Re8+ Kg7 3.~Rg8\#. (1 point)
+    \item[Ex. 1-5:] The queen + bishop battery. \textbf{1...Nh3+!} (1...Nxg2? 2.~Kxg2 Nh3+ 3.~Kh1 Qg1+? 4.~Rxg1 Nf2\# doesn't work because of 2.~Bxg2!+-) \textbf{2.~gxh3 Qg1\#} (or 2.~Kh1 Qxh2\#) (1 point)
+    \item[Ex. 1-6:] Mate along open lines. \textbf{1.~Qxh6+!} (1.~Rxg7?? fails to 1...Qe1+) \textbf{1...gxh6} (1...Kg8 2.~Rxg7\#) \textbf{2.~Rxh6\#} (1 point)
+    \item[Ex. 1-7:] The queen + rook battery. \textbf{1.~Rf8+! Qxf8 2.~Qxh7\#} (1 point)
+    \item[Ex. 1-8:] Mate along open lines. \textbf{1.~Qxh6+!} (1.~Rxh6+?! is not so good, due to 1...Kg8.) \textbf{1...Kxh6} (Or 1...Kg8 2.~Rxg7\#.) \textbf{2.~Rxh6\#} (1 point)
+    \item[Ex. 1-9:] The Arabian mate. \textbf{1.~Ng6+! hxg6?} (1...Kg7 is better, but after 2.~Nxf8+) \textbf{2.~Rh3\#} (1 point)
+    \item[Ex. 1-10:] Anastasia's mate. \textbf{1...Ng3!! 2.~Qxd4} (If 2.~Qxh7, then 2...Nde2\#.) \textbf{2...Ne2+ 3.~Kh1 Qxh2+!! 4.~Kxh2 Rh8+} (2 points)
+    \item[Ex. 1-11:] The queen + bishop battery. \textbf{1.~Nxd5! exd5 2.~Rxe7\evalww} (2 points)
+    \item[Ex. 1-12:] Boden's mate. \textbf{1.~Rxc6+!! bxc6 2.~Ba6\#} (1 point)
 \end{description}
 
-
-\vspace{0.5cm}
 \subsection*{Lichess Exercises}
-\begin{description}[leftmargin=1.5em, labelindent=0pt, itemindent=-1.5em]
-  \item[Ex. 2-1:] \textbf{1...Qe1+} \textbf{2.~Rxe1} \textbf{Rxe1+} \textbf{3.~Qxe1} \textbf{Rxe1\#}
-  \item[Ex. 2-2:] \textbf{1.~Qf8+} \textbf{Rxf8} \textbf{2.~Rxf8\#}
-  \item[Ex. 2-3:] \textbf{1.~Qf8+} \textbf{Rxf8} \textbf{2.~Rxf8\#}
-  \item[Ex. 2-4:] \textbf{1...Rxh3+} \textbf{2.~gxh3} \textbf{Qxh3\#}
-  \item[Ex. 2-5:] \textbf{1.~Rxh6+} \textbf{gxh6} \textbf{2.~Qxh6\#}
-  \item[Ex. 2-6:] \textbf{1...Qxf2+} \textbf{2.~Kh1} \textbf{Qf1+} \textbf{3.~Rxf1} \textbf{Rxf1\#}
-  \item[Ex. 2-7:] \textbf{1...Qxf2+} \textbf{2.~Kh1} \textbf{Qf1+} \textbf{3.~Rxf1} \textbf{Rxf1\#}
-  \item[Ex. 2-8:] \textbf{1.~Rxh7+} \textbf{Kxh7} \textbf{2.~Qh5\#}
-  \item[Ex. 2-9:] \textbf{1...Qxf2+} \textbf{2.~Kh1} \textbf{Qf1+} \textbf{3.~Rxf1} \textbf{Rxf1\#}
-  \item[Ex. 2-10:] \textbf{1.~Rh8+} \textbf{Kxh8} \textbf{2.~Qh4+} \textbf{Kg8} \textbf{3.~Qh7\#}
-  \item[Ex. 2-11:] \textbf{1...Rxh1+} \textbf{2.~Kxh1} \textbf{Qh4+} \textbf{3.~Kg1} \textbf{Qh2\#}
-  \item[Ex. 2-12:] \textbf{1...Rxf1+} \textbf{2.~Rxf1} \textbf{Qh2\#}
-  \item[Ex. 2-13:] \textbf{1...Qh1+} \textbf{2.~Kg3} \textbf{Nh5+} \textbf{3.~Bxh5} \textbf{Qxh3\#}
-  \item[Ex. 2-14:] \textbf{1.~Qxg6+} \textbf{Ng7} \textbf{2.~Rh8+} \textbf{Kxh8} \textbf{3.~Qh7\#}
-  \item[Ex. 2-15:] \textbf{1.~Rd8+} \textbf{Bf8} \textbf{2.~Rxf8+} \textbf{Kxf8} \textbf{3.~Qd8\#}
-  \item[Ex. 2-16:] \textbf{1...Bxg2+} \textbf{2.~Kxg2} \textbf{Qg3+} \textbf{3.~Kh1} \textbf{Qh2\#}
-  \item[Ex. 2-17:] \textbf{1...Qh2+} \textbf{2.~Kxh2} \textbf{g1=Q+} \textbf{3.~Qxg1} \textbf{Rh4\#}
-  \item[Ex. 2-18:] \textbf{1.~Qg7+} \textbf{Kxg7} \textbf{2.~Rh7+} \textbf{Kf8} \textbf{3.~Rxf7\#}
-  \item[Ex. 2-19:] \textbf{1.~Qg4+} \textbf{Qxg4} \textbf{2.~Rxe8+} \textbf{Bf8} \textbf{3.~Rxf8\#}
-  \item[Ex. 2-20:] \textbf{1...Ng3+} \textbf{2.~Kh2} \textbf{Rxh3+} \textbf{3.~gxh3} \textbf{Qf2\#}
-  \item[Ex. 2-21:] \textbf{1...e2+} \textbf{2.~Rxe2} \textbf{Qxf2+} \textbf{3.~Rxf2} \textbf{Re1\#}
-  \item[Ex. 2-22:] \textbf{1...b3+} \textbf{2.~axb3} \textbf{Nb4+} \textbf{3.~cxb4} \textbf{cxb3\#}
-  \item[Ex. 2-23:] \textbf{1...f5+} \textbf{2.~Kxf5} \textbf{Qd3+} \textbf{3.~Kg4} \textbf{h5+} \textbf{4.~Kxh5} \textbf{Qg6\#}
-  \item[Ex. 2-24:] \textbf{1.~Re3+} \textbf{Kf4} \textbf{2.~Re2} \textbf{Bxe2} \textbf{3.~Ng2+} \textbf{Ke4} \textbf{4.~Re3\#}
+\begin{description}[leftmargin=1.2em, labelindent=0pt, itemindent=-1.2em, itemsep=1.5pt, parsep=0pt]
+  \item[Ex. L-1:] \textbf{1...Qe1+} \textbf{2.~Rxe1} \textbf{Rxe1+} \textbf{3.~Qxe1} \textbf{Rxe1\#}
+  \item[Ex. L-2:] \textbf{1.~Qf8+} \textbf{Rxf8} \textbf{2.~Rxf8\#}
+  \item[Ex. L-3:] \textbf{1.~Qf8+} \textbf{Rxf8} \textbf{2.~Rxf8\#}
+  \item[Ex. L-4:] \textbf{1...Rxh3+} \textbf{2.~gxh3} \textbf{Qxh3\#}
+  \item[Ex. L-5:] \textbf{1.~Rxh6+} \textbf{gxh6} \textbf{2.~Qxh6\#}
+  \item[Ex. L-6:] \textbf{1...Qxf2+} \textbf{2.~Kh1} \textbf{Qf1+} \textbf{3.~Rxf1} \textbf{Rxf1\#}
+  \item[Ex. L-7:] \textbf{1...Qxf2+} \textbf{2.~Kh1} \textbf{Qf1+} \textbf{3.~Rxf1} \textbf{Rxf1\#}
+  \item[Ex. L-8:] \textbf{1.~Rxh7+} \textbf{Kxh7} \textbf{2.~Qh5\#}
+  \item[Ex. L-9:] \textbf{1...Qxf2+} \textbf{2.~Kh1} \textbf{Qf1+} \textbf{3.~Rxf1} \textbf{Rxf1\#}
+  \item[Ex. L-10:] \textbf{1.~Rh8+} \textbf{Kxh8} \textbf{2.~Qh4+} \textbf{Kg8} \textbf{3.~Qh7\#}
+  \item[Ex. L-11:] \textbf{1...Rxh1+} \textbf{2.~Kxh1} \textbf{Qh4+} \textbf{3.~Kg1} \textbf{Qh2\#}
+  \item[Ex. L-12:] \textbf{1...Rxf1+} \textbf{2.~Rxf1} \textbf{Qh2\#}
+  \item[Ex. L-13:] \textbf{1...Qh1+} \textbf{2.~Kg3} \textbf{Nh5+} \textbf{3.~Bxh5} \textbf{Qxh3\#}
+  \item[Ex. L-14:] \textbf{1.~Qxg6+} \textbf{Ng7} \textbf{2.~Rh8+} \textbf{Kxh8} \textbf{3.~Qh7\#}
+  \item[Ex. L-15:] \textbf{1.~Rd8+} \textbf{Bf8} \textbf{2.~Rxf8+} \textbf{Kxf8} \textbf{3.~Qd8\#}
+  \item[Ex. L-16:] \textbf{1...Bxg2+} \textbf{2.~Kxg2} \textbf{Qg3+} \textbf{3.~Kh1} \textbf{Qh2\#}
+  \item[Ex. L-17:] \textbf{1...Qh2+} \textbf{2.~Kxh2} \textbf{g1=Q+} \textbf{3.~Qxg1} \textbf{Rh4\#}
+  \item[Ex. L-18:] \textbf{1.~Qg7+} \textbf{Kxg7} \textbf{2.~Rh7+} \textbf{Kf8} \textbf{3.~Rxf7\#}
+  \item[Ex. L-19:] \textbf{1.~Qg4+} \textbf{Qxg4} \textbf{2.~Rxe8+} \textbf{Bf8} \textbf{3.~Rxf8\#}
+  \item[Ex. L-20:] \textbf{1...Ng3+} \textbf{2.~Kh2} \textbf{Rxh3+} \textbf{3.~gxh3} \textbf{Qf2\#}
+  \item[Ex. L-21:] \textbf{1...e2+} \textbf{2.~Rxe2} \textbf{Qxf2+} \textbf{3.~Rxf2} \textbf{Re1\#}
+  \item[Ex. L-22:] \textbf{1...b3+} \textbf{2.~axb3} \textbf{Nb4+} \textbf{3.~cxb4} \textbf{cxb3\#}
+  \item[Ex. L-23:] \textbf{1...f5+} \textbf{2.~Kxf5} \textbf{Qd3+} \textbf{3.~Kg4} \textbf{h5+} \textbf{4.~Kxh5} \textbf{Qg6\#}
+  \item[Ex. L-24:] \textbf{1.~Re3+} \textbf{Kf4} \textbf{2.~Re2} \textbf{Bxe2} \textbf{3.~Ng2+} \textbf{Ke4} \textbf{4.~Re3\#}
 \end{description}
-
-
+\end{multicols}
 
 \end{document}

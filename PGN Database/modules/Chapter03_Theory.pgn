@@ -5,8 +5,6 @@
 [White "A. Meek"]
 [Black "Paul Morphy"]
 [Result "0-1"]
-[FEN "r1bqk1nr/pppp1ppp/2n5/2b3N1/2BpP3/8/PPP2PPP/RNBQK2R b KQkq - 3 5"]
-[SetUp "1"]
 [Annotator "Artur Yusupov / Garry Markus"]
 [Chapter "3"]
 [Section "Theory"]
@@ -16,8 +14,19 @@
 
 THEORY CONCEPT: RAPID DEVELOPMENT & FIGHTING FOR THE CENTRE
 
-1.e4 e5 2.Nf3 Nc6 3.d4 exd4 4.Bc4 Bc5 5.Ng5?!
-White plays 5.Ng5?!, moving an already developed piece a second time and neglecting the central struggle.
+The opening struggle revolves around three foundational pillars: time (rapid piece mobilization), space (central control of e4, d4, e5, d5), and king safety (early castling).
+
+In this historic game from Mobile 1855, White commits a classic opening mistake by moving an already developed piece a second time, neglecting central development. Paul Morphy punishes White with laser-like precision. [%csl Ge4,Gd4,Ge5,Gd5][%cal e2e4,e7e5] }
+1. e4 { White claims central space. [%cal e2e4] } 1... e5
+{ Black establishes equal presence in the centre. [%cal e7e5] } 2. Nf3
+{ Developing with attack. [%cal g1f3] } 2... Nc6
+{ Developing and defending. [%cal b8c6] } 3. d4
+{ The Scotch Game: White challenges Black's centre immediately. [%cal d2d4] }
+3... exd4 4. Bc4
+{ Scotch Gambit: White aims at the vulnerable f7 square. [%cal f1c4] } 4... Bc5
+{ Black develops actively, controlling key central squares. [%cal f8c5] } 5.
+Ng5 $14
+{ White moves an already developed piece a second time and neglects the central struggle.
 
 Reti's Critique:
 1. White moves a second time with an already developed piece, losing a tempo and handing Black the advantage in development.
@@ -27,21 +36,22 @@ Coach's Note: Every strong opening repertoire rests on three pillars: time (rapi
 5... Ne5 $2
 { Mistake! Black repeats White's error of moving an already developed piece. }
 ( 5... Nh6 $1
-{ Black defends f7 with a developing move! Reti: 'Black defends himself with a developing move rather than repeating White's error.' [%csl Gh6,Gf7][%cal Ng8h6] }
-6. Qh5 { Alternative trying to pressure f7. [%cal Qd1h5] } ( 6. Nxf7 $2
+{ Black defends f7 with a developing move! Reti: 'Black defends himself with a developing move rather than repeating White's error.' [%csl Gh6,Gf7][%cal g8h6] }
+6. Qh5 { Alternative trying to pressure f7. [%cal d1h5] } ( 6. Nxf7 $2
 { Faulty sacrifice that leads to nothing because Black's pieces become hyperactive. }
 6... Nxf7 7. Bxf7+ Kxf7 8. Qh5+ g6 9. Qxc5
 { Reaching the critical comparison position (Diagram 3-3). } ) 6... Qe7 $14
-{ Also good! Meeting 7.Nxf7 with 7...Bb4+. } ( 6... Qf6 $14
-{ Active defense! If 7.Nxf7 Bb4+! intermediate check. } 7. Nxf7 Bb4+
-{ Zwischenzug! [%cal Bc5b4] } ) ( 6... O-O { Leads to complicated play. } 7.
-Bxf7+ Rxf7 8. Nxf7 Bb4+ { [%cal Bc5b4] } 9. c3 { Unclear position (infinity). }
-) ( 6... Ne5 $2 { Mistake! } 7. Ne6 $3 { Crushing breakthrough! [%cal Ng5e6] }
-7... dxe6 8. Qxe5 { [%cal Qh5e5] } 8... Bf8 9. Bxh6
-{ White wins decisively (+-). } ) 7. O-O { If White castles... } 7... d6
-{ Black has a solid plus (-/+). } ) 6. Nxf7 $1 { White seizes the initiative. }
-6... Nxf7 7. Bxf7+ $1 { Check! } 7... Kxf7 8. Qh5+ $1
-{ Forking king and bishop on c5! [%cal Qd1h5] } 8... g6 9. Qxc5
+{ Also good, preparing an intermediate check with the bishop if White captures on f7. }
+( 6... Qf6 $14
+{ Active defense, preparing an intermediate check with the bishop if White captures on f7. }
+7. Nxf7 Bb4+ { Zwischenzug! [%cal c5b4] } ) ( 6... O-O
+{ Leads to complicated play. } 7. Bxf7+ Rxf7 8. Nxf7 Bb4+ { [%cal c5b4] } 9. c3
+{ Unclear position. } ) ( 6... Ne5 $2 { Mistake! } 7. Ne6 $3
+{ Crushing breakthrough! [%cal g5e6] } 7... dxe6 8. Qxe5 { [%cal h5e5] } 8...
+Bf8 9. Bxh6 { White wins decisively (+-). } ) 7. O-O { If White castles... }
+7... d6 { Black has a solid plus (-/+). } ) 6. Nxf7 $1
+{ White seizes the initiative. } 6... Nxf7 7. Bxf7+ $1 { Check! } 7... Kxf7 8.
+Qh5+ $1 { Forking king and bishop on c5! [%cal d1h5] } 8... g6 9. Qxc5
 { White has a clear advantage (+-). Compare with Diagram 3-3! } 0-1
 
 
@@ -62,12 +72,12 @@ Bxf7+ Rxf7 8. Nxf7 Bb4+ { [%cal Bc5b4] } 9. c3 { Unclear position (infinity). }
 
 { COMPARISON ANALYSIS: THE EFFECT OF A SINGLE TEMPO
 
-This position arises after Black plays 5...Ne5? 6.Nxf7! Nxf7 7.Bxf7+ Kxf7 8.Qh5+ g6 9.Qxc5.
+This position arises in the analysis after Black mistakenly plays the knight a second time with Ne5? and White refutes it.
 
 Notice that Black's knight is stranded on g8, and Black has zero development to compensate for the displaced king.
 White has a clear advantage (+-).
 
-Now compare this with Diagram 3-3 from the actual game, where Black played 5...Nh6! instead! [%csl Gg8,Rc5][%cal Qc5d4] }
+Now compare this with Diagram 3-3 from the actual game, where Black played the knight to h6 instead! [%csl Gg8,Rc5][%cal c5d4] }
 1-0
 
 
@@ -131,19 +141,21 @@ dxc3+ $1 { Discovered check! } 14. Kg1 Re1#
 [Annotator "Artur Yusupov / Garry Markus"]
 [Chapter "3"]
 [Section "Theory"]
-[Topic "Striking the centre against uncastled king"]
+[Topic "Central break against uncastled king"]
 
 { CENTRAL BREAK AGAINST THE UNCASTLED KING
 
 White has moved the queen repeatedly, neglecting king safety.
-Morphy immediately opens the center with 11...d5! [%csl Gd5,Ge1][%cal d6d5,e8e4] }
-11... Be6 $14 { Also a fine alternative with huge initiative. } ( 11... d5 $1
-{ Morphy strikes the centre! [%cal d6d5] } 12. O-O
-{ Better was castling into safety. } ( 12. f3
-{ Weakening the dark squares and king further. } 12... Na5
-{ Attacking the queen yet again! [%cal c6a5] } ) 12... Rxe4
-{ Black is clearly better (-/+). } ) 12. Qxb7 Qd7
-{ Black dominates the board. } 0-1
+Morphy immediately strikes in the centre with a thematic pawn break, using the pin on the e-file.
+
+Reti: 'In moving about with the queen White is losing some more time. White should certainly have castled.' [%csl Gd5,Ge4][%cal d6d5,e8e4] }
+11... Be6 $14 { Active development with the initiative. [%cal c8e6] } ( 11...
+d5 { Morphy rips open the centre! [%cal d6d5] } 12. O-O $1
+{ Better was seeking king safety immediately. } ( 12. f3
+{ Weakening more light squares around the king. [%cal f2f3] } 12... Na5 $1
+{ Driving White's queen away once again! [%cal c6a5] } ) 12... Rxe4
+{ Black retains the initiative with an extra pawn (-/+). [%cal e8e4] } ) 12.
+Qxb7 Qd7 { Black holds a dangerous lead in development. } 0-1
 
 
 
@@ -163,20 +175,28 @@ Morphy immediately opens the center with 11...d5! [%csl Gd5,Ge1][%cal d6d5,e8e4]
 
 { PUNISHING THE LAG IN DEVELOPMENT
 
-White must choose where to put the queen.
-13.Qa3 was the only move to put up resistance, but White played 13.Qd3?, leading to a decisive assault. [%csl Gd3,Ga3][%cal b3d3,b3a3] }
-13. Qa3 { White's only tough defense. [%cal b3a3] } ( 13. Qd3 $2
-{ Losing quickly to central line opening. [%cal b3d3] } 13... dxe4 14. fxe4
-Qh4+ $1 { Denying White any chance to castle! [%cal d8h4] } 15. g3 Rxe4+ $1
-{ The rook breaks through! [%cal e8e4] } 16. Kf2 Qe7
-{ Maintaining complete domination. [%cal h4e7] } 17. Nd2 Re3 $1
-{ Dominating the third rank! [%cal e4e3] } 18. Qb5 c6 $1
-{ Kicking the queen again. [%cal c7c6] } 19. Qf1
-{ White's queen is forced back to f1! } ) 13... Qh4+ $14
-{ Keeping the king trapped! [%cal d8h4] } 14. g3 Qh3 { [%cal h4h3] } 15. Qxa5
-dxe4 16. Qxc7+ Kg8 17. Qc4+ Be6 18. Qf1 exf3 19. Kd1 f2 { [%cal f3f2] } 20.
-Qxf2 Bg4+ $1 { [%cal e6g4] } 21. Kd2 Re2+ $1
-{ Black wins decisively (-+). [%cal e8e2] } 0-1
+White must choose where to put the queen under attack.
+Moving the queen to a3 was the only move to put up stubborn resistance, whereas the game continuation quickly succumbs to a decisive attack. [%csl Qa3,Qd3][%cal b3a3,b3d3] }
+13. Qa3 { The only tenacious defense. [%cal b3a3] } ( 13. Qd3 $2
+{ Fails to resist Morphy's onslaught. [%cal b3d3] } 13... dxe4 14. fxe4 Qh4+ $1
+{ Preventing White from ever castling! [%cal d8h4] } 15. g3 Rxe4+ $1
+{ Morphy sacrifices the exchange to keep the attack burning! [%cal e8e4] } 16.
+Be3 $3 { White's only theoretical chance to prolong the battle. } ( 16. Kf2
+{ Leaving the king fatally exposed. [%cal e1f2] } 16... Qe7 17. Nd2 $14
+{ [%cal b1d2] } 17... Re3 $1
+{ Driving the white queen away from defending e2! [%cal e4e3] } 18. Qb5 c6 $1
+{ Calmly deflecting the queen! [%cal c7c6] } 19. Qf1
+{ White's pieces are utterly trapped on the back rank. } ) 16... Qg4 17. O-O+
+Bf5 18. Bd2 Nc6 19. Qb3+ Re6 20. Qxb7 Rae8
+{ Black retains powerful attacking pressure (-/+). } ) 13... Qh4+ $14
+{ Keeping the white king trapped in the centre! [%cal d8h4] } ( 13... dxe4 14.
+O-O $1 { [%cal e1g1] } 14... Nc6 15. fxe4+ Kg7 { Equal chances (=). } ) 14. g3
+Qh3 15. Qxa5 dxe4 16. Qxc7+ ( 16. fxe4 Rxe4+ 17. Kf2 Bf5 $1
+{ Mobilizing the last piece! [%cal c8f5] } 18. Nd2 Re2+ $1 { [%cal e4e2] } 19.
+Kxe2 Qg2+ 20. Ke1 Re8+
+{ Mate! A spectacular victory for full piece mobilization. } ) 16... Kg8 17.
+Qc4+ Be6 18. Qf1 exf3 19. Kd1 f2 20. Qxf2 Bg4+ 21. Kd2 Re2+
+{ Black wins decisively (-+). } 0-1
 
 
 
@@ -192,21 +212,21 @@ Qxf2 Bg4+ $1 { [%cal e6g4] } 21. Kd2 Re2+ $1
 [Annotator "Artur Yusupov / Garry Markus"]
 [Chapter "3"]
 [Section "Theory"]
-[Topic "Bringing the last reserve into battle"]
+[Topic "Bringing reserves into battle"]
 
 { BRINGING RESERVES INTO BATTLE
 
 Almost all White's pieces are still on their starting squares (a1, c1, f1)!
-Morphy wraps up the victory with energetic tactical blows.
+Morphy wraps up the game with an energetic combination, activating his final reserve rook into the attack.
 
-Reti: 'Beginners who in the heat of the fight only play with pieces already engaged in battle and forget to call on their reserves can learn a lesson from 20...Rf8!' [%csl Gh3,Gf8][%cal c8h3,a8f8] }
-19... Bh3 $1 { Decisive combination! [%cal c8h3] } 20. Qxh3
-{ Taking the bishop allows rapid checkmate. } ( 20. Qd1 Rf8 $1
-{ Reti's famous move: bringing the last reserve into the attack! [%cal a8f8] }
-21. Nf3 Ke8 $1
-{ A witty little finishing touch unpinning the rook. White resigned (0-1). } )
-20... Re2+ $1 { [%cal e3e2] } 21. Kf1 Re1+ $1 { [%cal e2e1] } 22. Kg2 Qe2#
-{ Checkmate! [%csl Re2] } 0-1
+Reti: 'Beginners who, in the heat of the fight only play with pieces that are already engaged in battle and often forget to call on their reserves, can learn a lesson from this move.' [%csl Gh3,Gf8,Ra1,Rc1][%cal c8h3,a8f8] }
+19... Bh3 $1 { Decisive clearance and deflection sacrifice! [%cal c8h3] } 20.
+Qxh3 ( 20. Qd1 Rf8 $1
+{ Activating the final reserve piece into the assault! [%cal a8f8] } 21. Nf3
+Ke8
+{ A cheeky king move unpinning the rook. White has no defense against the incoming sacrifice on f3 (0-1). [%cal f7e8] }
+) 20... Re2+ 21. Kf3 ( 21. Kf1 Re1+ 22. Kg2 Qe2# { Checkmate! } ) 21... Qe3+
+22. Kg4 h5+ 23. Kh4 Qe7# { Checkmate! } 0-1
 
 
 
@@ -217,28 +237,28 @@ Reti: 'Beginners who in the heat of the fight only play with pieces already enga
 [White "S. Buecker"]
 [Black "Artur Yusupov"]
 [Result "0-1"]
-[FEN "rn1qkbnr/ppp1pppp/8/3p3b/5PP1/1P5P/P1PPP3/RNBQKBNR b KQkq - 0 4"]
-[SetUp "1"]
 [Annotator "Artur Yusupov / Garry Markus"]
 [Chapter "3"]
 [Section "Theory"]
-[Topic "Central counter-punch against flank attack"]
+[Topic "Central counter-punch against premature flank attack"]
 
 { STRUGGLING AGAINST THE OPPONENT'S IDEAS: CENTRAL COUNTER-PUNCH
 
-1.f4 d5 2.b3?! Bg4 3.h3? Bh5 4.g4
-White launched an unprovoked flank attack on the kingside with h3 and g4.
-
-Golden Strategic Rule: Meet a flank attack with a counter-blow in the centre!
-Coach's Note: White weakened the kingside and created permanent dark-square holes without contributing anything to development. [%csl Ge5,Gh4][%cal e7e5,d8h4] }
-4... e5 $1
-{ Immediate central strike exploiting the weakened e1-h4 diagonal! [%cal e7e5] }
-5. gxh5 $4 { Greedy capture leads to instant mate. } ( 5. Nf3 e4 $1
-{ Driving the knight away and gaining another tempo! [%cal e5e4] } 6. e3 Bg6
-{ [%cal h5g6] } 7. Ne5 Bd6 { [%cal f8d6] } 8. Nxg6 hxg6 { [%cal h7g6] } 9. Qe2
-g5 $1 { Targeting the fractured kingside pawns! [%cal g6g5] } 10. Qb5+ $6
-{ Pawn hunting with the queen while uncastled is suicidal! [%cal e2b5] } ) 5...
-Qh4# { Fool's mate pattern! [%csl Rh4][%cal d8h4] } 0-1
+White launched an unprepared flank attack, creating kingside weaknesses while completely neglecting the centre. Yusupov immediately strikes back in the centre! [%csl Ge5,Gg4][%cal e7e5,d8h4] }
+1. f4 { Bird's Opening. } 1... d5 { Black claims the centre. } 2. b3 $14
+{ Inaccurate fianchetto setup. } 2... Bg4 $1
+{ Restraining Nf3 and hindering natural development. [%cal c8g4] } 3. h3 $2
+{ Creating kingside weaknesses. } 3... Bh5 4. g4
+{ Weakening the kingside even further. } 4... e5 $1
+{ A textbook central counter-blow! Striking in the centre while White's flank pushes falter. [%cal e7e5] }
+5. gxh5 $4 { Fatal blunder! } ( 5. Nf3 e4 $1
+{ Pushing the pawn further and forcing White to move an already developed piece a second time! [%cal e5e4] }
+6. e3 Bg6 7. Ne5 Bd6
+{ Developing another piece with threats against e5. [%cal f8d6] } 8. Nxg6 hxg6
+9. Qe2 g5 $1 { Targeting the weakened white kingside structure! [%cal g6g5] }
+10. Qb5+ $14
+{ White goes pawn hunting with the queen while hopelessly behind in development. [%cal e2b5] }
+) 5... Qh4# { Checkmate along the exposed diagonal! [%csl Rh4] } 0-1
 
 
 
@@ -254,12 +274,12 @@ Qh4# { Fool's mate pattern! [%csl Rh4][%cal d8h4] } 0-1
 [Annotator "Artur Yusupov / Garry Markus"]
 [Chapter "3"]
 [Section "Theory"]
-[Topic "Sacrificing flank pawns for decisive development"]
+[Topic "Sacrificing flank pawns for development"]
 
 { SACRIFICING FLANK PAWNS FOR RAPID MOBILIZATION
 
-White goes pawn hunting with 10.Qb5+?!.
-Black correctly ignores the b7 pawn and develops with tempo: 10...Nc6!. [%csl Gc6,Rb7][%cal b8c6,b5b7] }
+White goes pawn hunting with an early queen check.
+Black correctly ignores the queenside pawns to accelerate development and seize open attacking files. [%csl Gc6,Rb7][%cal b8c6,b5b7] }
 10... Nc6 $1 { Black develops and ignores the b7 pawn! [%cal b8c6] } 11. Qxb7
 { Grabbing the poisoned pawn. } ( 11. Qxd5 gxf4 12. Bb2 fxe3 13. Qxe4+ Kf8
 { The black king is perfectly safe here. } 14. Bd3 Qh4+ $1
@@ -289,11 +309,14 @@ Black correctly ignores the b7 pawn and develops with tempo: 10...Nc6!. [%csl Gc
 
 Black has all forces deployed, while White's rooks are disconnected, king stranded in the centre, and queenside completely undeveloped. [%csl Ge5,Gf6,Rd1][%cal e5g4,f6g4] }
 18. Nc3 Nexg4 { [%cal e5g4] } 19. Rg1 Nf2+ $1
-{ Driving the king into the corner! [%cal g4f2] } 20. Kc1 exd2+ 21. Kb1 Rh7 $1
-{ A cool prophylactic rook move repelling counterplay! [%cal h8h7] } 22. Nd5
-Nxd5 $1 { [%cal f6d5] } 23. Bxg7+ Rxg7 24. Qxg7+ Ke7 25. Rf1 Kd8
-{ White resigned (0-1) in view of 26.Qxf7 Nc3+ 27.Kb2 Qd4 followed by discovered check and mate. }
-0-1
+{ Driving the king into the corner! [%cal g4f2] } 20. Kc1 ( 20. Kc1 exd2+ 21.
+Kb1 Rh7 $1 { A cool prophylactic rook move repelling counterplay! [%cal h8h7] }
+22. Nd5 Nxd5 $1 { [%cal f6d5] } 23. Bxg7+ Rxg7 24. Qxg7+ Ke7 25. Rf1 Kd8
+{ White resigned (0-1) in view of the unstoppable mating assault. } 26. Qxf7
+{ Attempting counterplay. } 26... Nc3+ $1 { Discovered check! [%cal e5c3] } 27.
+Kb2 Qd4 { Decisive assault concluding in mate (-+). [%cal h4d4] } ) 20... exd2+
+21. Kxd2 { If the king takes the pawn... } 21... Bf4+ { [%cal d6f4] } 22. Ke1
+N2g4+ 23. Kd1 Ne3+ { Forking king and queen (-+). } 0-1
 
 
 

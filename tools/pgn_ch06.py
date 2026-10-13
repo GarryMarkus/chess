@@ -1,12 +1,11 @@
 """
-Chapter 6: The Value of the Pieces - Complete PGN Generator
+Chapter 6: The Value of the Pieces - Complete PGN Generator (v2.1 Guideline Compliant)
 Theory (6-1 to 6-8), Book Exercises (ex6-1 to ex6-12), and Lichess Exercises (24)
 Includes full explanations, coach's notes, variations, and visual board arrows.
 """
 
 import os
 import sys
-import io
 import chess
 import chess.pgn
 
@@ -55,7 +54,7 @@ def build_ch06_theory():
     n1, _ = add_san_move(n1, b1, "Bf3+", "Checking the king and driving it to the edge.", csl=["Rf3", "Rh5"], cal=["f3h5"])
     n1, _ = add_san_move(n1, b1, "Kh6", "Forced retreat.", csl=["Yh6"])
     n1, _ = add_san_move(n1, b1, "g4", "Sealing off the escape squares.", csl=["Gg4"])
-    
+
     # Branch 2...Bh7 3.g5#
     b1_alt = b1.copy()
     n1_alt, _ = add_san_move(n1, b1_alt, "Bh7", "If Black tries to free the bishop.", csl=["Yh7"])
@@ -116,12 +115,12 @@ def build_ch06_theory():
 
     # Variation 4...Qxb8 5.Nd7+
     b2_var1 = b2.copy()
-    n2_v1, _ = add_san_move(n2, b2_var1, "Qxb8", "If 4...Qxb8", csl=["Yb8"])
+    n2_v1, _ = add_san_move(n2, b2_var1, "Qxb8", "If Black captures the rook with the queen:", csl=["Yb8"])
     add_san_move(n2_v1, b2_var1, "Nd7+", "White forks king and queen, winning easily.", csl=["Gd7", "Yf8", "Yb8"], cal=["d7f8", "d7b8"])
 
     # Variation 4...Qa7 5.Rxe8+! Kxe8 6.Rc8+ Ke7 7.Nc6+
     b2_var2 = b2.copy()
-    n2_v2, _ = add_san_move(n2, b2_var2, "Qa7", "If 4...Qa7", csl=["Ya7"])
+    n2_v2, _ = add_san_move(n2, b2_var2, "Qa7", "If Black retreats the queen to a7:", csl=["Ya7"])
     n2_v2, _ = add_san_move(n2_v2, b2_var2, "Rxe8+", "Decisive rook sacrifice.", csl=["Ge8"])
     n2_v2, _ = add_san_move(n2_v2, b2_var2, "Kxe8", "")
     n2_v2, _ = add_san_move(n2_v2, b2_var2, "Rc8+", "")
@@ -180,7 +179,7 @@ def build_ch06_theory():
     n3 = g3
     n3, _ = add_san_move(n3, b3, "g3!", "Shattering the defensive barrier.", csl=["Gg3"], nags=[1])
     n3, _ = add_san_move(n3, b3, "hxg3", "Forced capture.", csl=["Yg3"])
-    n3, _ = add_san_move(n3, b3, "hxg3", "Recapturing with lethal threats.", csl=["Gg3"])
+    n3, _ = add_san_move(n3, b3, "hxg3", "Recapturing with lethal threats. Black resigned.", csl=["Gg3"], nags=[1])
 
     # Branch a: 2...Kh6 3.Qh7+ Kg5 4.Qh4#
     b3_a = b3.copy()
@@ -193,8 +192,22 @@ def build_ch06_theory():
     b3_b = b3.copy()
     n3_b, _ = add_san_move(n3, b3_b, "Kh5", "Variation b", csl=["Yh5"])
     n3_b, _ = add_san_move(n3_b, b3_b, "Qh7+", "")
+
+    # Sub-variation 3...Qh6 4.Qf5+ Qg5 5.Qh3#
+    b3_b_sub = b3_b.copy()
+    n3_b_sub, _ = add_san_move(n3_b, b3_b_sub, "Qh6", "Defense with queen.")
+    n3_b_sub, _ = add_san_move(n3_b_sub, b3_b_sub, "Qf5+")
+    n3_b_sub, _ = add_san_move(n3_b_sub, b3_b_sub, "Qg5")
+    add_san_move(n3_b_sub, b3_b_sub, "Qh3#", "Checkmate!")
+
     n3_b, _ = add_san_move(n3_b, b3_b, "Kg4", "")
     n3_b, _ = add_san_move(n3_b, b3_b, "Be2+", "")
+
+    # Sub-variation 4...Kxg3 5.Qh2#
+    b3_b_k = b3_b.copy()
+    n3_b_k, _ = add_san_move(n3_b, b3_b_k, "Kxg3", "King captures pawn.")
+    add_san_move(n3_b_k, b3_b_k, "Qh2#", "Checkmate!")
+
     n3_b, _ = add_san_move(n3_b, b3_b, "Kg5", "")
     add_san_move(n3_b, b3_b, "Qh5#", "Checkmate!", csl=["Gh5"], nags=[1])
 
@@ -241,7 +254,18 @@ def build_ch06_theory():
     n4, _ = add_san_move(n4, b4, "Kg8", "")
     n4, _ = add_san_move(n4, b4, "Qg3+", "Queen enters the attack with crushing force.", csl=["Gg3"])
     n4, _ = add_san_move(n4, b4, "Ng4", "")
-    n4, _ = add_san_move(n4, b4, "Qxg4+", "Winning the piece back. Black resigned in view of 6.Ne7+.", csl=["Gg4"])
+    n4, _ = add_san_move(n4, b4, "Qxg4+", "Winning the piece back. Black resigned in view of the fork on e7.", csl=["Gg4"], nags=[1])
+
+    # Resignation branch 1: 5...Bg5 6.Ne7+
+    b4_res1 = b4.copy()
+    n4_res1, _ = add_san_move(n4, b4_res1, "Bg5", "Interposing the bishop.")
+    add_san_move(n4_res1, b4_res1, "Ne7+", "Forking king and queen winning decisive material (+-).", csl=["Ge7", "Yg8", "Yc8"], cal=["e7g8", "e7c8"])
+
+    # Resignation branch 2: 5...Rg6 6.Ne7+
+    b4_res2 = b4.copy()
+    n4_res2, _ = add_san_move(n4, b4_res2, "Rg6", "Interposing the rook.")
+    add_san_move(n4_res2, b4_res2, "Ne7+", "Forking king and queen winning decisive material (+-).", csl=["Ge7", "Yg8", "Yc8"], cal=["e7g8", "e7c8"])
+
     games.append(g4)
 
     # ----------------------------------------------------
@@ -276,8 +300,25 @@ def build_ch06_theory():
     )
     b5 = g5.board()
     n5 = g5
-    n5, _ = add_san_move(n5, b5, "Ree6!", "The threat is 2...Rh6+, 3...Reg6+, and 4...Rf6.", csl=["Ge6"], nags=[1])
-    n5, _ = add_san_move(n5, b5, "Qd5", "")
+
+    # Sideline 1...Rh6+ 2.Kg5 Ree6!
+    b5_v1 = b5.copy()
+    n5_v1, _ = add_san_move(n5, b5_v1, "Rh6+", "Alternative line winning in similar fashion.")
+    n5_v1, _ = add_san_move(n5_v1, b5_v1, "Kg5")
+    add_san_move(n5_v1, b5_v1, "Ree6", "Black dominates and wins (-+).")
+
+    n5, _ = add_san_move(n5, b5, "Ree6!", "Cutting off the king and preparing a lethal rook battery.", csl=["Ge6"], nags=[1])
+
+    # Threat sideline: White tries 2.Kh4
+    b5_thr = b5.copy()
+    n5_thr, _ = add_san_move(n5, b5_thr, "Kh4", "If White tries a waiting move:")
+    n5_thr, _ = add_san_move(n5_thr, b5_thr, "Rh6+")
+    n5_thr, _ = add_san_move(n5_thr, b5_thr, "Kg4")
+    n5_thr, _ = add_san_move(n5_thr, b5_thr, "Reg6+")
+    n5_thr, _ = add_san_move(n5_thr, b5_thr, "Kf4")
+    add_san_move(n5_thr, b5_thr, "Rf6", "Pinning and winning the queen (-+).")
+
+    n5, _ = add_san_move(n5, b5, "Qd5", "White attacks the rook.")
     n5, _ = add_san_move(n5, b5, "Rh6+", "")
     n5, _ = add_san_move(n5, b5, "Kg4", "")
     n5, _ = add_san_move(n5, b5, "Reg6+", "")
@@ -322,16 +363,22 @@ def build_ch06_theory():
         ("Qd3", ""), ("Nh6", ""), ("Qd6+", ""), ("Kh7", ""), ("Qd3", ""),
         ("g6", ""), ("Qd7", ""), ("Ng4", ""), ("Qa7", ""), ("Kg7", ""),
         ("Qd4+", ""), ("Nf6", ""), ("Qb2", ""), ("Kh7", ""), ("Qb7", ""),
-        ("Nd5", ""), ("Qa7", ""), ("Nxf4", "Winning the f-pawn!"), ("Qd7", ""),
-        ("Ne6", ""), ("Qb7", ""), ("Rf4", ""), ("Qb5", ""), ("h4+", ""),
-        ("Kh3", ""), ("g5", ""), ("Qb7", ""), ("Nf8!", "Sheltering the king on g6."),
-        ("Qd5", ""), ("Kh6", ""), ("Qd6+", ""), ("Ng6", ""), ("Qd2", ""),
-        ("g4+", ""), ("Kg2", ""), ("Kh5", ""), ("Qd5+", ""), ("f5", ""),
-        ("Qd7", ""), ("h3+", ""), ("Kg1", ""), ("g3!", "Crushing pawn wedge."),
-        ("Qh7+", ""), ("Kg5", ""), ("Qxh3", ""), ("Nh4!", "0-1 White resigns.")
+        ("Nd5", ""), ("Qa7", ""), ("Nxf4", ""), ("Qd7", ""), ("Ne6", ""),
+        ("Qb7", ""), ("Rf4", ""), ("Qb5", ""), ("h4+", ""), ("Kh3", ""),
+        ("g5", ""), ("Qb7", ""), ("Nf8!", ""), ("Qd5", ""), ("Kh6", ""),
+        ("Qd6+", ""), ("Ng6", ""), ("Qd2", ""), ("g4+", ""), ("Kg2", ""),
+        ("Kh5", ""), ("Qd5+", ""), ("f5", ""), ("Qd7", ""), ("h3+", ""),
+        ("Kg1", ""), ("g3!", ""), ("Qh7+", ""), ("Kg5", ""), ("Qxh3", ""),
+        ("Nh4!", "White resigned.")
     ]
     for san_m, cmt in moves_6_6:
         n6, _ = add_san_move(n6, b6, san_m, cmt)
+
+    # Resignation refutation branch: 30.Qxg3+ Rg4
+    b6_res = b6.copy()
+    n6_res, _ = add_san_move(n6, b6_res, "Qxg3+")
+    add_san_move(n6_res, b6_res, "Rg4", "Pinning and winning the queen (-+).")
+
     games.append(g6)
 
     # ----------------------------------------------------
@@ -351,28 +398,86 @@ def build_ch06_theory():
             "Annotator": "Artur Yusupov / Garry Markus",
             "Chapter": "6",
             "Section": "Theory",
-            "Topic": "Three pawns against minor piece"
+            "Topic": "Attack on the kingside"
         },
         fen="2bbr3/6kp/1p1q1pp1/r1p5/2BpPN2/3N4/2Q3PP/4RRK1 w - - 0 1",
-        comment="In the middlegame, three pawns are normally weaker than a minor piece. White launches a kingside attack.",
-        csl=["Gc4", "Gf4", "Gd3", "Yg7"],
-        cal=["c2f2", "e4e5"]
+        comment="The correct plan here is an attack on the kingside.",
+        csl=["Gc4", "Gf4", "Gf1"],
+        cal=["c2f2"]
     )
     b7 = g7.board()
     n7 = g7
-    moves_6_7 = [
-        ("Qf2!", "Directing the queen to the kingside assault."),
-        ("Ra7", ""),
-        ("e5!", "Pawn sacrifice opening diagonals and files."),
-        ("fxe5", ""),
-        ("Nxe5!", "Knights converge on Black's weak squares."),
-        ("Rae7", ""),
-        ("Nf7!", "Decisive tactical strike!"),
-        ("Rxf7", ""),
-        ("Rxe8", "1-0 Black resigns.")
-    ]
-    for san_m, cmt in moves_6_7:
-        n7, _ = add_san_move(n7, b7, san_m, cmt)
+    n7, _ = add_san_move(n7, b7, "Qf2!", "Organizing the assault on the f-file.", csl=["Gf2"], nags=[1])
+
+    # Sideline 1...b5
+    b7_v1 = b7.copy()
+    n7_v1, _ = add_san_move(n7, b7_v1, "b5", "Counterattack on queenside arrives too late.")
+    n7_v1, _ = add_san_move(n7_v1, b7_v1, "e5!")
+    n7_v1, _ = add_san_move(n7_v1, b7_v1, "fxe5")
+    n7_v1, _ = add_san_move(n7_v1, b7_v1, "Nxe5!")
+    n7_v1, _ = add_san_move(n7_v1, b7_v1, "bxc4")
+    n7_v1, _ = add_san_move(n7_v1, b7_v1, "Nh5+")
+    n7_v1, _ = add_san_move(n7_v1, b7_v1, "gxh5")
+    add_san_move(n7_v1, b7_v1, "Qf7+", "White wins (+-).")
+
+    n7, _ = add_san_move(n7, b7, "Ra7", "Black prepares defense along the 7th rank.")
+    n7, _ = add_san_move(n7, b7, "e5!", "Pawn break!", csl=["Ge5"], nags=[1])
+    n7, _ = add_san_move(n7, b7, "fxe5", "")
+    n7, _ = add_san_move(n7, b7, "Nxe5!", "Central knight jump.", csl=["Ge5"], nags=[1])
+
+    # Sideline 3...Rxe5
+    b7_v2 = b7.copy()
+    n7_v2, _ = add_san_move(n7, b7_v2, "Rxe5", "Exchanging rooks.")
+    n7_v2, _ = add_san_move(n7_v2, b7_v2, "Rxe5")
+    n7_v2, _ = add_san_move(n7_v2, b7_v2, "Qxe5")
+    n7_v2, _ = add_san_move(n7_v2, b7_v2, "Ne6+")
+    n7_v2, _ = add_san_move(n7_v2, b7_v2, "Kh6")
+    n7_v2, _ = add_san_move(n7_v2, b7_v2, "Qf8+")
+    n7_v2, _ = add_san_move(n7_v2, b7_v2, "Kh5")
+    n7_v2, _ = add_san_move(n7_v2, b7_v2, "Be2+")
+    n7_v2, _ = add_san_move(n7_v2, b7_v2, "Qxe2")
+    add_san_move(n7_v2, b7_v2, "Nf4+", "Winning the queen (+-).")
+
+    # Sideline 3...Bg5
+    b7_v3 = b7.copy()
+    n7_v3, _ = add_san_move(n7, b7_v3, "Bg5", "Bishop sortie.")
+    n7_v3, _ = add_san_move(n7_v3, b7_v3, "Nf7!")
+    n7_v3, _ = add_san_move(n7_v3, b7_v3, "Rxf7")
+    n7_v3, _ = add_san_move(n7_v3, b7_v3, "Nh5+")
+    n7_v3, _ = add_san_move(n7_v3, b7_v3, "Kh6")
+    n7_v3, _ = add_san_move(n7_v3, b7_v3, "Qxf7")
+    n7_v3, _ = add_san_move(n7_v3, b7_v3, "Rxe1")
+    n7_v3, _ = add_san_move(n7_v3, b7_v3, "Rxe1")
+    n7_v3, _ = add_san_move(n7_v3, b7_v3, "gxh5")
+    n7_v3, _ = add_san_move(n7_v3, b7_v3, "Bd3")
+    n7_v3, _ = add_san_move(n7_v3, b7_v3, "Be3+")
+    n7_v3, _ = add_san_move(n7_v3, b7_v3, "Rxe3")
+    n7_v3, _ = add_san_move(n7_v3, b7_v3, "dxe3")
+    n7_v3, _ = add_san_move(n7_v3, b7_v3, "Qxh7+")
+    n7_v3, _ = add_san_move(n7_v3, b7_v3, "Kg5")
+    n7_v3, _ = add_san_move(n7_v3, b7_v3, "Qg7+")
+    n7_v3, _ = add_san_move(n7_v3, b7_v3, "Kh4")
+    n7_v3, _ = add_san_move(n7_v3, b7_v3, "g3+")
+    n7_v3, _ = add_san_move(n7_v3, b7_v3, "Kh3")
+    add_san_move(n7_v3, b7_v3, "Bf1#", "Checkmate!")
+
+    n7, _ = add_san_move(n7, b7, "Rae7", "")
+    n7, _ = add_san_move(n7, b7, "Nf7!", "Forking queen and rook.", csl=["Gf7"], nags=[1])
+
+    # Sideline 4...Qc6
+    b7_v4 = b7.copy()
+    n7_v4, _ = add_san_move(n7, b7_v4, "Qc6")
+    add_san_move(n7_v4, b7_v4, "Nxd8", "White wins material (+-).")
+
+    # Sideline 4...Qc7
+    b7_v5 = b7.copy()
+    n7_v5, _ = add_san_move(n7, b7_v5, "Qc7")
+    n7_v5, _ = add_san_move(n7_v5, b7_v5, "Nh5+")
+    n7_v5, _ = add_san_move(n7_v5, b7_v5, "gxh5")
+    add_san_move(n7_v5, b7_v5, "Qf6+", "Decisive advantage (+-).")
+
+    n7, _ = add_san_move(n7, b7, "Rxf7", "Black gives up the exchange.")
+    n7, _ = add_san_move(n7, b7, "Rxe8", "1-0 Black resigns.")
     games.append(g7)
 
     # ----------------------------------------------------
@@ -395,27 +500,38 @@ def build_ch06_theory():
             "Topic": "Two minor pieces vs rook and pawns"
         },
         fen="4rrk1/ppp2pq1/7p/2P3p1/8/P4PPB/2QB2KP/4R3 w - - 0 1",
-        comment="In the middlegame, two minor pieces are often stronger than a rook and two pawns.",
-        csl=["Gh3", "Gd2", "Yg8"],
+        comment="The black castled position is too open. White organizes a rapid attack.",
+        csl=["Gc2", "Gd2", "Gh3"],
         cal=["d2c3"]
     )
     b8 = g8.board()
     n8 = g8
-    moves_6_8 = [
-        ("Bc3", "The two bishops coordinate on razor-sharp diagonals."),
-        ("f6", ""),
-        ("Be6+", "Checking the king and driving it into the corner."),
-        ("Kh8", ""),
-        ("Qf5", "Pressure builds on f6."),
-        ("c6", ""),
-        ("Rd1", "Bringing the rook into the attack."),
-        ("Re7", ""),
-        ("Rd6!", "Paralysing Black's defense."),
-        ("h5", ""),
-        ("Bc4", "1-0 Black cannot defend the f6-pawn.")
-    ]
-    for san_m, cmt in moves_6_8:
-        n8, _ = add_san_move(n8, b8, san_m, cmt)
+    n8, _ = add_san_move(n8, b8, "Bc3", "Centralizing the bishop with tempo.", csl=["Gc3"])
+
+    # Sideline 1...Rxe1
+    b8_v1 = b8.copy()
+    n8_v1, _ = add_san_move(n8, b8_v1, "Rxe1", "Exchanging rooks.")
+    n8_v1, _ = add_san_move(n8_v1, b8_v1, "Bxg7")
+    n8_v1, _ = add_san_move(n8_v1, b8_v1, "Kxg7")
+    add_san_move(n8_v1, b8_v1, "Qc3+", "White has a clear advantage (+-).")
+
+    # Sideline 1...Qg6
+    b8_v2 = b8.copy()
+    n8_v2, _ = add_san_move(n8, b8_v2, "Qg6")
+    n8_v2, _ = add_san_move(n8_v2, b8_v2, "Bf5")
+    n8_v2, _ = add_san_move(n8_v2, b8_v2, "Qc6")
+    add_san_move(n8_v2, b8_v2, "Bh7#", "Checkmate!")
+
+    n8, _ = add_san_move(n8, b8, "f6", "Closing the diagonal.")
+    n8, _ = add_san_move(n8, b8, "Be6+", "Infiltration check.", csl=["Ge6"])
+    n8, _ = add_san_move(n8, b8, "Kh8", "")
+    n8, _ = add_san_move(n8, b8, "Qf5", "Targeting the f6 pawn.", csl=["Gf5"])
+    n8, _ = add_san_move(n8, b8, "c6", "")
+    n8, _ = add_san_move(n8, b8, "Rd1", "Bringing the rook to the open file.", csl=["Gd1"])
+    n8, _ = add_san_move(n8, b8, "Re7", "")
+    n8, _ = add_san_move(n8, b8, "Rd6!", "Dominating the 6th rank.", csl=["Gd6"], nags=[1])
+    n8, _ = add_san_move(n8, b8, "h5", "")
+    n8, _ = add_san_move(n8, b8, "Bc4", "1-0 Black cannot defend the f6-pawn.")
     games.append(g8)
 
     return games
@@ -443,13 +559,14 @@ def build_ch06_exercises():
             "Difficulty": "**"
         },
         fen="8/4bkp1/8/2r2p2/Kp4p1/1P1Q4/8/8 w - - 0 1",
-        comment="Ex. 6-1: Black has a material advantage and White must fight for a draw.",
-        csl=["Gd3", "Ya4"],
+        comment="Ex. 6-1: White to move and save the game.",
+        csl=["Gd3"],
         cal=["d3f5"]
     )
     b1 = g1.board()
-    n1, _ = add_san_move(g1, b1, "Qxf5+!!", "Brilliant queen sacrifice forcing stalemate!", csl=["Gf5", "Yf7"], nags=[3])
-    add_san_move(n1, b1, "Rxf5", "Stalemate! 1/2-1/2 (2 points)", csl=["Rf5"])
+    n1 = g1
+    n1, _ = add_san_move(n1, b1, "Qxf5+!!", "(2 points) Brilliant stalemate sacrifice!", csl=["Rf5"], cal=["d3f5"], nags=[3])
+    n1, _ = add_san_move(n1, b1, "Rxf5", "1/2-1/2 Stalemate! White has no legal moves.", csl=["Ra4"])
     games.append(g1)
 
     # Ex 6-2: L.Portisch – O.Panno 1973
@@ -471,15 +588,35 @@ def build_ch06_exercises():
             "Difficulty": "**"
         },
         fen="2r5/p3qrk1/4pp1p/np1p2p1/2pP2NP/1PP2NP1/P4P2/R1BQ2K1 w - - 0 1",
-        comment="Ex. 6-2: White exploits the weaknesses in Black's kingside.",
-        csl=["Gg4", "Yh6"],
+        comment="Ex. 6-2: White to move and win material.",
+        csl=["Gg4", "Gf3"],
         cal=["g4h6"]
     )
     b2 = g2.board()
     n2 = g2
+
+    # Sideline 1.b4
+    b2_v1 = b2.copy()
+    n2_v1, _ = add_san_move(n2, b2_v1, "b4", "Equally good way to play.")
+    n2_v1, _ = add_san_move(n2_v1, b2_v1, "Nc6")
+    add_san_move(n2_v1, b2_v1, "Nxh6!", "White wins (+-).")
+
+    n2, _ = add_san_move(n2, b2, "Nxh6!", "Shattering Black's pawn shield.", nags=[1])
+    n2, _ = add_san_move(n2, b2, "Kxh6", "")
+
+    # Sidelines off 2.Nxg5: 2...Rff8
+    b2_v2 = b2.copy()
+    n2_v2, _ = add_san_move(n2, b2_v2, "Nxg5", nags=[1])
+    n2_v2, _ = add_san_move(n2_v2, b2_v2, "Rff8")
+    add_san_move(n2_v2, b2_v2, "Nxe6+", "White has a decisive advantage (+-).")
+
+    # Sidelines off 2.Nxg5: 2...fxg5
+    b2_v3 = b2.copy()
+    n2_v3, _ = add_san_move(n2, b2_v3, "Nxg5", nags=[1])
+    n2_v3, _ = add_san_move(n2_v3, b2_v3, "fxg5")
+    add_san_move(n2_v3, b2_v3, "Bxg5+", "White wins (+-).")
+
     moves_e2 = [
-        ("Nxh6!", "Shattering Black's pawn shield."),
-        ("Kxh6", ""),
         ("Nxg5", "(2 points) Winning back material with decisive advantage."),
         ("Kg7", ""),
         ("Nxf7", ""),
@@ -537,23 +674,49 @@ def build_ch06_exercises():
     )
     b3 = g3.board()
     n3 = g3
-    moves_e3 = [
-        ("Ne5!", "(2 points) Exploiting the loose white position."),
-        ("dxe5", ""),
-        ("Rd7+", ""),
-        ("Ke1", ""),
-        ("Qxc3+", ""),
-        ("Kf2", ""),
-        ("Rd2+", ""),
-        ("Kg3", ""),
-        ("Qxe5+", ""),
-        ("Qf4", ""),
-        ("Qxf4+", ""),
-        ("exf4", ""),
-        ("hxg6", "0-1 Black wins easily.")
-    ]
-    for san_m, cmt in moves_e3:
-        n3, _ = add_san_move(n3, b3, san_m, cmt)
+
+    # Sideline 1...Ne7
+    b3_v1 = b3.copy()
+    n3_v1, _ = add_san_move(n3, b3_v1, "Ne7", "Less convincing attempt.")
+    n3_v1, _ = add_san_move(n3_v1, b3_v1, "Rg2")
+    n3_v1, _ = add_san_move(n3_v1, b3_v1, "Nd5")
+    add_san_move(n3_v1, b3_v1, "Rag1", "White organizes defense.")
+
+    # Sideline 1...Na5
+    b3_v2 = b3.copy()
+    add_san_move(n3, b3_v2, "Na5", "Also earns 1 point, but less precise.")
+
+    n3, _ = add_san_move(n3, b3, "Ne5!", "(2 points) Exploiting the loose white position. White resigned.", nags=[1])
+
+    # Resignation branch 1: 2.dxe5 Rd7+ 3.Ke1 Qxc3+ 4.Kf2 Rd2+ 5.Kg3 Qxe5+ 6.Qf4 Qxf4+ 7.exf4 hxg6
+    b3_res1 = b3.copy()
+    n3_res1, _ = add_san_move(n3, b3_res1, "dxe5")
+    n3_res1, _ = add_san_move(n3_res1, b3_res1, "Rd7+")
+    n3_res1, _ = add_san_move(n3_res1, b3_res1, "Ke1")
+    n3_res1, _ = add_san_move(n3_res1, b3_res1, "Qxc3+")
+    n3_res1, _ = add_san_move(n3_res1, b3_res1, "Kf2")
+    n3_res1, _ = add_san_move(n3_res1, b3_res1, "Rd2+")
+    n3_res1, _ = add_san_move(n3_res1, b3_res1, "Kg3")
+    n3_res1, _ = add_san_move(n3_res1, b3_res1, "Qxe5+")
+    n3_res1, _ = add_san_move(n3_res1, b3_res1, "Qf4")
+    n3_res1, _ = add_san_move(n3_res1, b3_res1, "Qxf4+")
+    n3_res1, _ = add_san_move(n3_res1, b3_res1, "exf4")
+    add_san_move(n3_res1, b3_res1, "hxg6", "Black wins easily (-+).")
+
+    # Resignation branch 2: 2.Rag1
+    b3_res2 = b3.copy()
+    n3_res2, _ = add_san_move(n3, b3_res2, "Rag1")
+    n3_res2, _ = add_san_move(n3_res2, b3_res2, "Nxf3+")
+    n3_res2, _ = add_san_move(n3_res2, b3_res2, "Kd1")
+    add_san_move(n3_res2, b3_res2, "Nxg1", "Black wins (-+).")
+
+    # Resignation branch 3: 2.Rxf6
+    b3_res3 = b3.copy()
+    n3_res3, _ = add_san_move(n3, b3_res3, "Rxf6")
+    n3_res3, _ = add_san_move(n3_res3, b3_res3, "Nxf3+")
+    n3_res3, _ = add_san_move(n3_res3, b3_res3, "Kd1")
+    add_san_move(n3_res3, b3_res3, "Qxc3", "Black wins (-+).")
+
     games.append(g3)
 
     # Ex 6-4: H.Kmoch – Prinz 1940
@@ -580,7 +743,65 @@ def build_ch06_exercises():
         cal=["f1f7"]
     )
     b4 = g4.board()
-    n4, _ = add_san_move(g4, b4, "Rxf7+!", "(1 point) Black resigned. If 1...Rxf7 2.Nxe6++-", csl=["Gf7", "Yg7"], nags=[1])
+    n4 = g4
+    n4, _ = add_san_move(n4, b4, "Rxf7+!", "(1 point) Black resigned.", csl=["Gf7", "Yg7"], nags=[1])
+
+    # Resignation branch a: 1...Rxf7 2.Nxe6+
+    b4_ra = b4.copy()
+    n4_ra, _ = add_san_move(n4, b4_ra, "Rxf7")
+    add_san_move(n4_ra, b4_ra, "Nxe6+", "Forking king and queen (+-).")
+
+    # Resignation branch b: 1...Kg8 2.Nxe6
+    b4_rb = b4.copy()
+    n4_rb, _ = add_san_move(n4, b4_rb, "Kg8")
+    add_san_move(n4_rb, b4_rb, "Nxe6", "White wins (+-).")
+
+    # Resignation branch c: 1...Kh6 2.Rxh7+ Kxg5 3.h4+
+    b4_rc = b4.copy()
+    n4_rc, _ = add_san_move(n4, b4_rc, "Kh6")
+    n4_rc, _ = add_san_move(n4_rc, b4_rc, "Rxh7+")
+    n4_rc, _ = add_san_move(n4_rc, b4_rc, "Kxg5")
+    n4_rc, _ = add_san_move(n4_rc, b4_rc, "h4+")
+
+    # Sub-branch c1: 3...Kf6 4.Rf1#
+    b4_rc1 = b4_rc.copy()
+    n4_rc1, _ = add_san_move(n4_rc, b4_rc1, "Kf6")
+    add_san_move(n4_rc1, b4_rc1, "Rf1#", "Checkmate!")
+
+    # Sub-branch c2: 3...Kg4 4.Be2+ Rf3 5.Bxf3+ Kf5 6.Rf7+ Qf6 7.g4#
+    b4_rc2 = b4_rc.copy()
+    n4_rc2, _ = add_san_move(n4_rc, b4_rc2, "Kg4")
+    n4_rc2, _ = add_san_move(n4_rc2, b4_rc2, "Be2+")
+
+    # Sub-variation 4...Kg3 5.Ne4#
+    b4_rc2_kg3 = b4_rc2.copy()
+    n4_rc2_k, _ = add_san_move(n4_rc2, b4_rc2_kg3, "Kg3")
+    add_san_move(n4_rc2_k, b4_rc2_kg3, "Ne4#", "Checkmate!")
+
+    n4_rc2, _ = add_san_move(n4_rc2, b4_rc2, "Rf3")
+    n4_rc2, _ = add_san_move(n4_rc2, b4_rc2, "Bxf3+")
+    n4_rc2, _ = add_san_move(n4_rc2, b4_rc2, "Kf5")
+    n4_rc2, _ = add_san_move(n4_rc2, b4_rc2, "Rf7+")
+    n4_rc2, _ = add_san_move(n4_rc2, b4_rc2, "Qf6")
+    add_san_move(n4_rc2, b4_rc2, "g4#", "Checkmate!")
+
+    # Sub-branch c3: 3...Kf5 4.Rf1+ Kg4 5.Be2+ Rf3 6.Bxf3+ Kf5 7.Be2#
+    b4_rc3 = b4_rc.copy()
+    n4_rc3, _ = add_san_move(n4_rc, b4_rc3, "Kf5")
+    n4_rc3, _ = add_san_move(n4_rc3, b4_rc3, "Rf1+")
+    n4_rc3, _ = add_san_move(n4_rc3, b4_rc3, "Kg4")
+    n4_rc3, _ = add_san_move(n4_rc3, b4_rc3, "Be2+")
+
+    # Sub-variation 5...Kg3 6.Ne4#
+    b4_rc3_kg3 = b4_rc3.copy()
+    n4_rc3_k, _ = add_san_move(n4_rc3, b4_rc3_kg3, "Kg3")
+    add_san_move(n4_rc3_k, b4_rc3_kg3, "Ne4#", "Checkmate!")
+
+    n4_rc3, _ = add_san_move(n4_rc3, b4_rc3, "Rf3")
+    n4_rc3, _ = add_san_move(n4_rc3, b4_rc3, "Bxf3+")
+    n4_rc3, _ = add_san_move(n4_rc3, b4_rc3, "Kf5")
+    add_san_move(n4_rc3, b4_rc3, "Be2#", "Checkmate!")
+
     games.append(g4)
 
     # Ex 6-5: J.Kling 1851
@@ -607,7 +828,14 @@ def build_ch06_exercises():
         cal=["b5e2"]
     )
     b5 = g5.board()
-    n5, _ = add_san_move(g5, b5, "Qe2!", "(1 point) Pinning the rook against the king.", csl=["Ge2"], nags=[1])
+    n5 = g5
+    n5, _ = add_san_move(n5, b5, "Qe2!", "(1 point) Pinning the rook against the king.", csl=["Ge2"], nags=[1])
+
+    # Sideline 1...Kg3 2.Qg2#
+    b5_v1 = b5.copy()
+    n5_v1, _ = add_san_move(n5, b5_v1, "Kg3")
+    add_san_move(n5_v1, b5_v1, "Qg2#", "Checkmate!")
+
     n5, _ = add_san_move(n5, b5, "h3", "")
     add_san_move(n5, b5, "Kh2!", "1-0 Black is in complete zugzwang!", csl=["Gh2"], nags=[1])
     games.append(g5)
@@ -636,9 +864,22 @@ def build_ch06_exercises():
         cal=["f6d7"]
     )
     b6 = g6.board()
-    n6, _ = add_san_move(g6, b6, "Nd7!", "(1 point) Threatening mate with c3#.", csl=["Gd7"], nags=[1])
+    n6 = g6
+    n6, _ = add_san_move(n6, b6, "Nd7!", "(1 point) Threatening mate with c3#.", csl=["Gd7"], nags=[1])
+
+    # Sideline 1...Be8
+    b6_v1 = b6.copy()
+    n6_v1, _ = add_san_move(n6, b6_v1, "Be8")
+    add_san_move(n6_v1, b6_v1, "c3#", "Checkmate!")
+
     n6, _ = add_san_move(n6, b6, "Bxd3", "")
     n6, _ = add_san_move(n6, b6, "c3+!", "(1 point) Forcing the king onto c4.", csl=["Gc3"], nags=[1])
+
+    # Sideline 2...Ke4
+    b6_v2 = b6.copy()
+    n6_v2, _ = add_san_move(n6, b6_v2, "Ke4")
+    add_san_move(n6_v2, b6_v2, "Nc5+", "Forking king and bishop (+-).")
+
     n6, _ = add_san_move(n6, b6, "Kc4", "")
     add_san_move(n6, b6, "Ne5+", "Forking king and bishop, winning the piece. 1-0", csl=["Ge5", "Yc4", "Yd3"], cal=["e5c4", "e5d3"])
     games.append(g6)
@@ -667,8 +908,23 @@ def build_ch06_exercises():
         cal=["a2b2"]
     )
     b7 = g7.board()
-    n7, _ = add_san_move(g7, b7, "Qb2+", "(1 point) Checking the king.", csl=["Gb2"], nags=[1])
+    n7 = g7
+    n7, _ = add_san_move(n7, b7, "Qb2+", "(1 point) Checking the king.", csl=["Gb2"], nags=[1])
     n7, _ = add_san_move(n7, b7, "Ka6", "")
+
+    # Sideline 2.Qxh8
+    b7_v1 = b7.copy()
+    n7_v1, _ = add_san_move(n7, b7_v1, "Qxh8", "Less convincing queen capture.", nags=[14])
+    n7_v1, _ = add_san_move(n7_v1, b7_v1, "Kxa7")
+    n7_v1, _ = add_san_move(n7_v1, b7_v1, "Qxh5")
+    n7_v1, _ = add_san_move(n7_v1, b7_v1, "Qxd3")
+    n7_v1, _ = add_san_move(n7_v1, b7_v1, "Qa5+")
+    n7_v1, _ = add_san_move(n7_v1, b7_v1, "Kb7")
+    n7_v1, _ = add_san_move(n7_v1, b7_v1, "Qb4+")
+    n7_v1, _ = add_san_move(n7_v1, b7_v1, "Ka6")
+    n7_v1, _ = add_san_move(n7_v1, b7_v1, "Qxf4")
+    add_san_move(n7_v1, b7_v1, "c5", "Equal endgame (=).", nags=[10])
+
     n7, _ = add_san_move(n7, b7, "Qb8!", "(1 point) Forcing Black's rook to capture.", csl=["Gb8"], nags=[1])
     n7, _ = add_san_move(n7, b7, "Rxb8", "")
     add_san_move(n7, b7, "axb8=N+!", "Knight underpromotion fork winning the queen! 1-0", csl=["Gb8", "Ya6", "Yd7"], cal=["b8a6", "b8d7"], nags=[3])
@@ -699,6 +955,31 @@ def build_ch06_exercises():
     )
     b8 = g8.board()
     n8 = g8
+
+    # Sideline 1.Qc3+
+    b8_v1 = b8.copy()
+    n8_v1, _ = add_san_move(n8, b8_v1, "Qc3+")
+    n8_v1, _ = add_san_move(n8_v1, b8_v1, "Qc2")
+    n8_v1, _ = add_san_move(n8_v1, b8_v1, "Qe3+")
+    add_san_move(n8_v1, b8_v1, "Kb2", "Draw (=).", nags=[10])
+
+    # Sideline 1.Qxb1+
+    b8_v2 = b8.copy()
+    n8_v2, _ = add_san_move(n8, b8_v2, "Qxb1+")
+    n8_v2, _ = add_san_move(n8_v2, b8_v2, "Kxb1")
+    n8_v2, _ = add_san_move(n8_v2, b8_v2, "Nd2+")
+    n8_v2, _ = add_san_move(n8_v2, b8_v2, "Kc2")
+    n8_v2, _ = add_san_move(n8_v2, b8_v2, "Nxb3")
+    n8_v2, _ = add_san_move(n8_v2, b8_v2, "Kxb3")
+    n8_v2, _ = add_san_move(n8_v2, b8_v2, "Kf2")
+    n8_v2, _ = add_san_move(n8_v2, b8_v2, "Kc4")
+    n8_v2, _ = add_san_move(n8_v2, b8_v2, "Kf3")
+    n8_v2, _ = add_san_move(n8_v2, b8_v2, "Kd5")
+    n8_v2, _ = add_san_move(n8_v2, b8_v2, "Kg4")
+    n8_v2, _ = add_san_move(n8_v2, b8_v2, "Ke6")
+    n8_v2, _ = add_san_move(n8_v2, b8_v2, "Kxh4")
+    add_san_move(n8_v2, b8_v2, "Kf7", "Draw (=).", nags=[10])
+
     moves_e8 = [
         ("Nd2!", "(2 points) Winning crucial tempi for the pawn ending."),
         ("Qxa1", ""),
@@ -755,8 +1036,22 @@ def build_ch06_exercises():
     )
     b9 = g9.board()
     n9 = g9
+
+    # Sideline 1...Qh1+
+    b9_v1 = b9.copy()
+    n9_v1, _ = add_san_move(n9, b9_v1, "Qh1+", "Less strong check.")
+    add_san_move(n9_v1, b9_v1, "Qf1", "White blocks.")
+
+    n9, _ = add_san_move(n9, b9, "e4!", "(1 point) Freeing the e5 square for the knight.", nags=[1])
+
+    # Sideline 2.Qc5
+    b9_v2 = b9.copy()
+    n9_v2, _ = add_san_move(n9, b9_v2, "Qc5")
+    n9_v2, _ = add_san_move(n9_v2, b9_v2, "Ne5")
+    n9_v2, _ = add_san_move(n9_v2, b9_v2, "Qxe5")
+    add_san_move(n9_v2, b9_v2, "Qh1+", "Black is winning (-+).")
+
     moves_e9 = [
-        ("e4!", "(1 point) Freeing the e5 square for the knight."),
         ("Ke2", ""),
         ("Qh5+", ""),
         ("Ke1", ""),
@@ -793,15 +1088,15 @@ def build_ch06_exercises():
     )
     b10 = g10.board()
     n10 = g10
-    moves_e10 = [
-        ("Qe5+", "(2 points) Checking the king and preparing ...c5."),
-        ("Kd3", ""),
-        ("c5", "Exploiting the pin on the d4-knight."),
-        ("N2f3", ""),
-        ("Qd6", "0-1 White cannot save the knight.")
-    ]
-    for san_m, cmt in moves_e10:
-        n10, _ = add_san_move(n10, b10, san_m, cmt)
+    n10, _ = add_san_move(n10, b10, "Qe5+!", "(2 points) Checking the king and preparing ...c5. White resigned.", nags=[1])
+
+    # Resignation refutation branch off 1...Qe5+!
+    b10_res = b10.copy()
+    n10_res, _ = add_san_move(n10, b10_res, "Kd3")
+    n10_res, _ = add_san_move(n10_res, b10_res, "c5", "Exploiting the pin on the d4-knight.")
+    n10_res, _ = add_san_move(n10_res, b10_res, "N2f3")
+    add_san_move(n10_res, b10_res, "Qd6", "White cannot save the knight (-+).")
+
     games.append(g10)
 
     # Ex 6-11: P.Svidler – V.Anand 1999
@@ -828,7 +1123,18 @@ def build_ch06_exercises():
         cal=["h6h7"]
     )
     b11 = g11.board()
-    n11, _ = add_san_move(g11, b11, "h7", "Pushing the pawn to the brink of promotion.", csl=["Gh7"])
+    n11 = g11
+    n11, _ = add_san_move(n11, b11, "h7", "Pushing the pawn to the brink of promotion.", csl=["Gh7"])
+
+    # Sideline 1...Nd5+
+    b11_v1 = b11.copy()
+    n11_v1, _ = add_san_move(n11, b11_v1, "Nd5+")
+    n11_v1, _ = add_san_move(n11_v1, b11_v1, "Kd6")
+    n11_v1, _ = add_san_move(n11_v1, b11_v1, "Kg7")
+    n11_v1, _ = add_san_move(n11_v1, b11_v1, "Kxd5")
+    n11_v1, _ = add_san_move(n11_v1, b11_v1, "Kxh7")
+    add_san_move(n11_v1, b11_v1, "Ke6", "White wins (+-).")
+
     n11, _ = add_san_move(n11, b11, "Kg7", "")
     add_san_move(n11, b11, "f6+!", "(1 point) Pawn fork winning the knight. 1-0", csl=["Gf6", "Yg7", "Ye7"], cal=["f6g7", "f6e7"], nags=[1])
     games.append(g11)
@@ -858,15 +1164,30 @@ def build_ch06_exercises():
     )
     b12 = g12.board()
     n12 = g12
+    n12, _ = add_san_move(n12, b12, "c6!", "(1 point) Breakthrough with the passed pawns.", nags=[1])
+
+    # Sideline 1...Ra6
+    b12_v1 = b12.copy()
+    n12_v1, _ = add_san_move(n12, b12_v1, "Ra6")
+    n12_v1, _ = add_san_move(n12_v1, b12_v1, "Nb4")
+    n12_v1, _ = add_san_move(n12_v1, b12_v1, "Ra5")
+    add_san_move(n12_v1, b12_v1, "cxd7", "White wins (+-).")
+
+    n12, _ = add_san_move(n12, b12, "dxc6", "")
+    n12, _ = add_san_move(n12, b12, "d7", "")
+    n12, _ = add_san_move(n12, b12, "cxd5", "")
+    n12, _ = add_san_move(n12, b12, "d8=Q", "")
+    n12, _ = add_san_move(n12, b12, "Rc4+", "")
+    n12, _ = add_san_move(n12, b12, "Kd3", "")
+    n12, _ = add_san_move(n12, b12, "Re4", "")
+
+    # Sideline 4...Rxf4 5.Qc7+
+    b12_v2 = b12.copy()
+    b12_v2.pop() # undo Re4
+    n12_v2, _ = add_san_move(n12.parent, b12_v2, "Rxf4")
+    add_san_move(n12_v2, b12_v2, "Qc7+", "White wins (+-).")
+
     moves_e12 = [
-        ("c6!", "(1 point) Breakthrough with the passed pawns."),
-        ("dxc6", ""),
-        ("d7", ""),
-        ("cxd5", ""),
-        ("d8=Q", ""),
-        ("Rc4+", ""),
-        ("Kd3", ""),
-        ("Re4", ""),
         ("h5", ""),
         ("gxh5", ""),
         ("Qxd5", ""),
@@ -912,7 +1233,6 @@ if __name__ == "__main__":
             f.write("\n\n")
     print(f"Saved {out_pgn}")
 
-    # Verify round-trip parse
     count = 0
     with open(out_pgn, "r", encoding="utf-8") as f:
         while True:

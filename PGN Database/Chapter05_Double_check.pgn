@@ -5,8 +5,6 @@
 [White "A.Meek"]
 [Black "N.N."]
 [Result "1-0"]
-[FEN "rn1qkbnr/ppp2ppp/8/8/4Np2/5b2/PPPPQ1PP/R1B1KB1R w KQkq - 0 7"]
-[SetUp "1"]
 [Annotator "Artur Yusupov / Garry Markus"]
 [Chapter "5"]
 [Section "Theory"]
@@ -18,10 +16,10 @@ THEORY CONCEPT: MATE BY DOUBLE CHECK
 
 Double check is a simultaneous attack in which two pieces check the opposing king. This form of double attack can only be achieved via a discovered check.
 
-A double check is particularly dangerous for your opponent: the only move he can make is a king move! A mate by double check is also easily overlooked.
-
-Black hasn't seen the trap and captured on f3 with 6...Bxf3??. [%csl Ge2,Ge4,Ge8][%cal e2e8,e4f6] }
-7. Nf6# $1
+A double check is particularly dangerous for your opponent: the only move he can make is a king move! A mate by double check is also easily overlooked. [%csl Ge2,Ge4,Ge8][%cal e2e8,e4f6] }
+1. e4 e5 2. f4 exf4 3. Nf3 d5 4. Nc3 dxe4 5. Nxe4 Bg4 6. Qe2
+{ White sets a deadly trap along the e-file. [%csl Ge2][%cal e2e8] } 6... Bxf3
+{ Black misses the danger and captures on f3. } 7. Nf6#
 { Double check and mate! The knight checks from f6 while unmasking the queen on e2. [%csl Rf6,Re2][%cal f6e8,e2e8] }
 1-0
 
@@ -34,17 +32,17 @@ Black hasn't seen the trap and captured on f3 with 6...Bxf3??. [%csl Ge2,Ge4,Ge8
 [White "H.Lohmann"]
 [Black "R.Teschner"]
 [Result "0-1"]
-[FEN "r1b1q1kr/ppNnb1pp/5n2/8/3P4/8/PPP2PPP/R1BQKB1R b KQ - 0 10"]
-[SetUp "1"]
 [Annotator "Artur Yusupov / Garry Markus"]
 [Chapter "5"]
 [Section "Theory"]
 [Topic "Opening trap with double check"]
 
-{ 1.e4 e6 2.d4 d5 3.Nc3 dxe4 4.Nxe4 Nd7 5.Nf3 Ngf6 6.Nfg5 Be7 7.Nxf7 Kxf7 8.Ng5+ Kg8 9.Nxe6 Qe8 10.Nxc7??
+{ OPENING TRAP WITH DOUBLE CHECK
 
 A typical mistake: White was obviously only expecting a queen move, neglecting the lethal discovered line along the e-file. [%csl Ge8,Ge7,Ge1][%cal e7b4,e8e1] }
-10... Bb4# $1
+1. e4 e6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nd7 5. Nf3 Ngf6 6. Nfg5 Be7 7. Nxf7 Kxf7
+8. Ng5+ Kg8 9. Nxe6 Qe8 10. Nxc7
+{ Greedily attacking the rook, but walking into a mating pin. } 10... Bb4#
 { Double check and checkmate! The bishop checks from b4 while unmasking the queen on the e-file. [%csl Rb4,Re8][%cal b4e1,e8e1] }
 0-1
 
@@ -93,23 +91,24 @@ White prepares a devastating double check by sacrificing the queen. [%csl Gd8,Gd
 [Topic "Consecutive double checks"]
 
 { White launches a decisive mating assault by breaking open the long diagonal e5-h8. [%csl Gg7,Ge5][%cal g1g7,e5h8] }
-1. Rxg7 $3
-{ Breaking open the e5-h8 diagonal! (1.Qxf5 Rxf5 2.Bxf5 Qf8 is less clear). [%csl Rg7][%cal g1g7] }
-1... Bxc2 { Black captures the queen. (If 1...Rxg7 2.Qxf5 +-). [%cal f5c2] } 2.
-Rg6+ $1
-{ Discovered check! But not 2.Rxf7+ Kg8 3.Rg7+ Kf8 4.Bxc2 which is less accurate. [%cal g7g6] }
-2... Kh7
-{ The king must step forward. (If 2...Rf6 3.Bxf6+ Kh7 4.Bxc2! +-). [%cal h8h7] }
-3. Bxc2 $1
+1. Qxf5 { Alternative queen capture, which is less forcing. } ( 1. Rxg7 $3
+{ Breaking open the e5-h8 diagonal! [%csl Rg7][%cal g1g7] } 1... Rxg7
+{ If Black recaptures the rook. } ( 1... Bxc2
+{ Black captures the queen. [%cal f5c2] } 2. Rxf7+
+{ Less accurate discovered check. } ( 2. Rg6+ $1
+{ Discovered check! [%cal g7g6] } 2... Rf6 { Desperation block. } ( 2... Kh7
+{ The king must step forward. [%cal h8h7] } 3. Bxc2 $1
 { Eliminating the bishop. Black has no defence against the upcoming double checks. [%cal b1c2] }
-3... Nc4
-{ If 3...h5 4.Reg1 +-. White now unleashes two consecutive double checks! [%cal b6c4] }
-4. Rg7+
+3... h5 { Pawn advance try. } ( 3... Nc4
+{ White now unleashes two consecutive double checks! [%cal b6c4] } 4. Rg7+
 { First double check! Rook checks from g7 and bishop from c2. [%csl Rg7,Rc2][%cal g7h7,c2h7] }
 4... Kh8 { Forced. [%cal h7h8] } 5. Rh7+
 { Second double check! Rook checks from h7 and bishop from c2. [%csl Rh7,Rc2][%cal h7h8,c2h7] }
-5... Kg8 { Forced. [%cal h8g8] } 6. Rh8# { Checkmate! [%csl Rh8][%cal h7h8] }
-1-0
+5... Kg8 { Forced. [%cal h8g8] } 6. Rh8# { Checkmate! [%csl Rh8][%cal h7h8] } )
+4. Reg1 { White wins decisively (+-). } ) 3. Bxf6+ Kh7 4. Bxc2
+{ White wins (+-). } ) 2... Kg8 3. Rg7+ Kf8 4. Bxc2 ) 2. Qxf5
+{ White has a decisive advantage (+-). } ) 1... Rxf5 2. Bxf5 Qf8
+{ Black stays solid. } 1-0
 
 
 
@@ -127,16 +126,19 @@ Rg6+ $1
 [Section "Theory"]
 [Topic "Decoy queen sacrifice into double check"]
 
-{ White has a forced mate in six moves. } 1. Qh7+ $3
-{ Enticing the king onto the fatal d3-h7 diagonal. (1...Kf8 2.Qh8#). [%csl Rh7][%cal g6h7] }
-1... Kxh7 { Forced. [%cal g8h7] } 2. Nf6+ $1
+{ White has a forced mate in six moves. } 1. Qh7+ $3 ( 1. Qh7+ $3
+{ Enticing the king onto the fatal d3-h7 diagonal. [%csl Rh7][%cal g6h7] } 1...
+Kxh7 { Forced. [%cal g8h7] } 2. Nf6+ $1 ( 2. Nf6+ $1
 { Double check! Knight on f6 and bishop on d3. [%csl Rf6,Rd3][%cal f6h7,d3h7] }
-2... Kh8 { Retreating. If 2...Kxh6 3.Rh3+ Kg5 4.Rg3+ Kxf6 5.Rg6#. [%cal h7h8] }
-3. Bxg7+ $1 { Decisive clearance sacrifice. [%cal h6g7] } 3... Kxg7
-{ If 3...Rxg7 4.Rh3+ Bh5 5.Rxh5+ Rh7 6.Rxh7#. [%cal h8g7] } 4. Rg3+ $1
+2... Kh8 { Retreating. [%cal h7h8] } 3. Bxg7+ $1 ( 3. Bxg7+ $1
+{ Decisive clearance sacrifice. [%cal h6g7] } 3... Kxg7
+{ Recapture with king. [%cal h8g7] } 4. Rg3+ $1
 { Bringing the rook into the mating net. [%cal e3g3] } 4... Kxf6
 { King has no choice. [%cal g7f6] } 5. Rg6#
-{ Checkmate! [%csl Rg6][%cal g3g6] } 1-0
+{ Checkmate! [%csl Rg6][%cal g3g6] } ) 3... Rxg7 { Capturing with the rook. }
+4. Rh3+ Bh5 5. Rxh5+ Rh7 6. Rxh7# { Checkmate! } ) 2... Kxh6
+{ Capturing the bishop. } 3. Rh3+ Kg5 4. Rg3+ Kxf6 5. Rg6# { Checkmate! } )
+1... Kf8 { Declining the queen. } 2. Qh8# { Checkmate! } 1-0
 
 
 
@@ -155,16 +157,17 @@ Rg6+ $1
 [Topic "King hunt concluding in double check mate"]
 
 { Black launches an imaginative, forcing mating attack. } 1... Ng4+ $1
-{ Beginning the combination. (If 2.Bxg4 Qxc6 -+). [%cal f6g4] } 2. Kg3
-{ King steps up. [%cal f2g3] } 2... Qxe3 { Attacking the rook. [%cal c5e3] } 3.
-Re2 { Guarding the rook. [%cal d2e2] } 3... Qxf4+ $3
+{ Beginning the combination. [%cal f6g4] } 2. Bxg4
+{ If White captures the knight. } ( 2. Kg3 { King steps up. [%cal f2g3] } 2...
+Qxe3 { Attacking the rook. [%cal c5e3] } 3. Re2
+{ Guarding the rook. [%cal d2e2] } 3... Qxf4+ $3
 { What has Black been preparing? A spectacular queen sacrifice! [%csl Rf4][%cal e3f4] }
 4. Kxf4 { Forced capture. [%cal g3f4] } 4... g5+
 { Driving the white king further. [%cal g6g5] } 5. Kg3 { Retreat. [%cal f4g3] }
 5... f4+ { Closing the net. [%cal f5f4] } 6. Kh3 { Forced. [%cal g3h3] } 6...
 Nf2#
 { Double check and mate! Knight checks from f2 and bishop from e6. [%csl Rf2,Re6][%cal f2h3,e6h3] }
-0-1
+) 2... Qxc6 { Black wins decisive material (-+). } 0-1
 
 
 
@@ -184,15 +187,17 @@ Nf2#
 
 { White initiates a breakthrough with a knight sacrifice. } 1. Ng6+ $3
 { The threat is now a discovered check followed by Qh7#. [%csl Rg6][%cal h4g6] }
-1... hxg6 { Forced capture. [%cal h7g6] } 2. fxg6
-{ Threatening discovered check and mate. (2.Bg7+ only leads to a draw after 2...Kxg7 3.Qxg6+ Kh8 4.Qh6+ Kg8 5.Qg6+=). [%cal f5g6] }
-2... Qf1+ { Black tries to counterattack. [%cal a1f1] } 3. Kh4
+1... hxg6 { Forced capture. [%cal h7g6] } 2. Bg7+
+{ Premature discovered check. } ( 2. fxg6
+{ Threatening discovered check and mate. [%cal f5g6] } 2... Qf1+
+{ Black tries to counterattack. [%cal a1f1] } 3. Kh4
 { King escapes. [%cal h3h4] } 3... Qf3
 { Black attacks the queen, but White replies with a double check! [%cal f1f3] }
 4. Bg7+ $3
 { Double check! Bishop checks from g7 and queen from h5. [%csl Rg7,Rh5][%cal g7h8,h5h8] }
 4... Kxg7 { King must take. [%cal h8g7] } 5. Qh7#
-{ Checkmate! [%csl Rh7][%cal h5h7] } 1-0
+{ Checkmate! [%csl Rh7][%cal h5h7] } ) 2... Kxg7 3. Qxg6+ Kh8 4. Qh6+ Kg8 5.
+Qg6+ $10 { Draw by perpetual check (=). } 1-0
 
 
 
@@ -211,15 +216,18 @@ Nf2#
 [Topic "Beware of double check"]
 
 { Here is another example of the theme: 'Beware of the double check'. } 1. Rd1
-$1 { Threatening immediate mate with Qd8#. [%cal a1d1] } 1... Qxc3+
-{ Greedily grabbing the knight. (1...Bg4 was better). [%cal b2c3] } 2. Bd2 $1
-{ Blocking the check and setting up the trap. [%cal c1d2] } 2... Qxc4 $4
-{ Black does not spot the trap with which we are already familiar! He had to play 2...Nd5 3.Bxc3 Bxd6 4.exd5 +/-. [%cal c3c4] }
+$1 { Threatening immediate mate with Qd8#. [%cal a1d1] } 1... Bg4
+{ Better resistance developing a piece. } ( 1... Qxc3+
+{ Greedily grabbing the knight. [%cal b2c3] } 2. Bd2 $1
+{ Blocking the check and setting up the trap. [%cal c1d2] } 2... Nd5
+{ Black avoids the trap. } ( 2... Qxc4 $4
+{ Black does not spot the trap with which we are already familiar! [%cal c3c4] }
 3. Qd8+ $3 { The classic queen sacrifice! [%csl Rd8][%cal d6d8] } 3... Kxd8
 { Forced capture. [%cal e8d8] } 4. Ba5+
 { Double check! Bishop on a5 and rook on d1. [%csl Ra5,Rd1][%cal a5d8,d1d8] }
 4... Ke8 { The only move. [%cal d8e8] } 5. Rd8#
-{ Checkmate! [%csl Rd8][%cal d1d8] } 1-0
+{ Checkmate! [%csl Rd8][%cal d1d8] } ) 3. Bxc3 Bxd6 4. exd5
+{ White has a clear advantage (+/-). } ) 1-0
 
 
 
@@ -238,10 +246,15 @@ $1 { Threatening immediate mate with Qd8#. [%cal a1d1] } 1... Qxc3+
 [Topic "Surviving the double check"]
 
 { Although a double check is a dangerous weapon, it does not always win! White can survive the double check. }
-1. g3 $1
-{ Accurate defense! (1.h3?! Ne4+ 2.Kh2 Qxd6+ is less good. And certainly not 1.d7?? Nh3+ 2.Kh1 Qg1+ 3.Rxg1 Nf2# smothered mate!). [%cal g2g3] }
-1... Nh3+ { Delivering double check. [%cal f2h3] } 2. Kg2
-{ White king steps safely aside and White wins (+-). [%cal g1g2] } 1-0
+1. h3 $14 { Less good pawn push. } ( 1. d7 $4
+{ A fatal blunder walking into smothered mate! } 1... Nh3+ 2. Kh1 Qg1+ 3. Rxg1
+Nf2# { Smothered checkmate! } ) ( 1. Rxf2 $4 { Blunder losing back rank. } 1...
+Rc1+ { Black wins. } ) ( 1. g3 $1 { Accurate defense! [%cal g2g3] } 1... Ne4+
+{ Alternative discovered check. } ( 1... Nh3+
+{ Delivering double check. [%cal f2h3] } 2. Kg2
+{ White king steps safely aside and White wins (+-). [%cal g1g2] } ) 2. Kh1 Nf6
+3. Kg2 { White is winning (+-). } ) 1... Ne4+ 2. Kh2 Qxd6+ 3. Qxd6 Nxd6
+{ White's advantage is reduced. } 1-0
 
 
 
@@ -310,8 +323,9 @@ In the test which follows, try to exploit the power of the double check! [%csl G
 { Enticing the king onto the f-file. [%csl Rf1][%cal c4f1] } 2. Kxf1
 { Forced capture. [%cal g1f1] } 2... Bd3+
 { Double check! Bishop on d3 and rook on f8. [%csl Rd3,Rf8][%cal d3f1,f8f1] }
-3. Ke1 { 3.Kg1 meets the same fate: 3...Rf1#. [%cal f1e1] } 3... Rf1#
-{ Checkmate! (1 point). [%csl Rf1][%cal f8f1] } 0-1
+3. Kg1 { Alternative king retreat. } ( 3. Ke1
+{ King tries to escape. [%cal f1e1] } 3... Rf1#
+{ Checkmate! (1 point). [%csl Rf1][%cal f8f1] } ) 3... Rf1# { Checkmate! } 0-1
 
 
 
@@ -328,10 +342,12 @@ In the test which follows, try to exploit the power of the double check! [%csl G
 [Difficulty "*"]
 [Points "1"]
 
-{ Ex. 5-3 (*): White to play and win (1 point). } 1. Rxe6 $3
-{ Opening up the c4-g8 diagonal! (1...Qf7 2.Rg6+ hxg6 3.Qxf7#; 1...Nxe6 2.Bxe6++-). [%csl Re6][%cal e1e6] }
-1... Qxf5 { Black takes the queen. [%cal g6f5] } 2. Rg6#
+{ Ex. 5-3 (*): White to play and win (1 point). } 1. Rxe6 $3 ( 1. Rxe6 $3 Nxe6
+{ Knight capture. } 2. Bxe6+ { White has a decisive advantage (+-). } ) ( 1.
+Rxe6 $3 { Opening up the c4-g8 diagonal! [%csl Re6][%cal e1e6] } 1... Qxf5
+{ Black takes the queen. [%cal g6f5] } 2. Rg6#
 { Mate by double check! (1 point). Rook checks from g6 and bishop from c4. [%csl Rg6,Rc4][%cal g6g8,c4g8] }
+) 1... Qf7 { Defensive queen retreat. } 2. Rg6+ hxg6 3. Qxf7# { Checkmate! }
 1-0
 
 
@@ -349,14 +365,20 @@ In the test which follows, try to exploit the power of the double check! [%csl G
 [Difficulty "**"]
 [Points "2"]
 
-{ Ex. 5-4 (**): White to play and win (2 points). } 1. Qxe5+ $3
-{ Sacrificing the queen! (1.Rd7! also earns 1 point). [%csl Re5][%cal e6e5] }
-1... Nxe5 { If 1...Kf8 2.Rd8# or 1...Rf6 2.Bxf6++-. [%cal g6e5] } 2. Bf6+ $1
-{ First double check! (1 point). But not 2.Bh6+? Kh8. [%csl Rf6,Rd6][%cal f6g7,d6g6] }
-2... Kh6 { If 2...Kf8 3.Rd8#. [%cal g7h6] } 3. Bg7+ $3
+{ Ex. 5-4 (**): White to play and win (2 points). } 1. Rd7 $1
+{ Also very good, earning 1 point. } ( 1. Rd7 $1 Rxd7 2. Qxd7+ Qf7 3. Bh6+
+{ Decisive advantage (+-). } ) ( 1. Qxe5+ $3 Kf8 { Declining the queen. } 2.
+Rd8# { Checkmate! } ) ( 1. Qxe5+ $3 Rf6 { Rook block. } 2. Bxf6+
+{ White wins decisive material (+-). } ) ( 1. Qxe5+ $3
+{ Sacrificing the queen! [%csl Re5][%cal e6e5] } 1... Nxe5
+{ Knight takes queen. [%cal g6e5] } 2. Bh6+ { Inaccurate discovered check. } (
+2. Bf6+ $1 Kf8 { King steps to f8. } 3. Rd8# { Checkmate! } ) ( 2. Bf6+ $1
+{ First double check! (1 point). [%csl Rf6,Rd6][%cal f6g7,d6g6] } 2... Kh6
+{ King runs to h6. [%cal g7h6] } 3. Bg7+ $3
 { Second double check! Bishop on g7 and rook on g3. [%csl Rg7,Rg3][%cal g7h6,g3g6] }
 3... Kh5 { The only retreat. [%cal h6h5] } 4. Rh6#
-{ Checkmate! (another 1 point - total 2 points). [%csl Rh6][%cal d6h6] } 1-0
+{ Checkmate! (another 1 point - total 2 points). [%csl Rh6][%cal d6h6] } ) 2...
+Kh8 { Black defends successfully. } ) 1... Rf8 2. Rf3 { White wins (+-). } 1-0
 
 
 
@@ -419,15 +441,16 @@ In the test which follows, try to exploit the power of the double check! [%csl G
 
 { Ex. 5-7 (**): White to play and win (2 points). } 1. Bg7+ $3
 { Decoy sacrifice! (1 point). [%csl Rg7][%cal h6g7] } 1... Kxg7
-{ Forced. [%cal h8g7] } 2. Ne8+
+{ Forced. [%cal h8g7] } 2. Ne8+ $1 ( 2. Ne8+
 { Double check! Knight on e8 and queen on e5. [%csl Re8,Re5][%cal e8g7,e5g7] }
-2... Kh6 { If 2...Kg8 3.Qg7#. [%cal g7h6] } 3. Qf4+
-{ Continuing the king hunt. (3...Kh5 4.Nf6#). [%cal e5f4] } 3... g5
+2... Kh6 { King steps to h6. [%cal g7h6] } 3. Qf4+ $1 ( 3. Qf4+
+{ Continuing the king hunt. [%cal e5f4] } 3... g5
 { Desperation block. [%cal g6g5] } 4. Qf6+
 { Driving the king into the open. [%cal f4f6] } 4... Kh5
-{ Forced. [%cal h6h5] } 5. Ng7+
-{ Decisive check! (1 point - total 2 points). Black resigned. After 5...Kh4 there comes 6.Qf2#. [%cal e8g7] }
-1-0
+{ Forced. [%cal h6h5] } 5. Ng7+ $1
+{ Decisive check! (1 point - total 2 points). Black resigned. [%cal e8g7] }
+5... Kh4 { Black's only legal reply. } 6. Qf2# { Checkmate! } ) 3... Kh5 4.
+Nf6# { Checkmate! } ) 2... Kg8 3. Qg7# { Checkmate! } 1-0
 
 
 
@@ -446,9 +469,9 @@ In the test which follows, try to exploit the power of the double check! [%csl G
 
 { Ex. 5-8 (*): White to play and win (1 point). A famous position, but shocking all the same. }
 9. Qd8+ $3 { The immortal queen sacrifice! [%csl Rd8][%cal d3d8] } 9... Kxd8
-{ Forced capture. [%cal e8d8] } 10. Bg5+
-{ Double check! (1 point). Black resigned. If 10...Kc7 11.Bd8#, and after 10...Ke8 11.Rd8#. [%csl Rg5,Rd1][%cal g5d8,d1d8] }
-1-0
+{ Forced capture. [%cal e8d8] } 10. Bg5+ $1
+{ Double check! (1 point). Black resigned. [%csl Rg5,Rd1][%cal g5d8,d1d8] }
+10... Kc7 ( 10... Ke8 11. Rd8# { Checkmate! } ) 11. Bd8# { Checkmate! } 1-0
 
 
 
@@ -466,17 +489,17 @@ In the test which follows, try to exploit the power of the double check! [%csl G
 [Points "2"]
 
 { Ex. 5-9 (**): White to play and win (2 points). You should know this one by now! }
-1. Qd8+ $3
-{ Decoy sacrifice! (If 1...Kf7 2.e6+ Kxe6 3.Nf4+ Kf7 4.Ne5#). [%csl Rd8][%cal d4d8] }
-1... Kxd8 { Forced. [%cal e8d8] } 2. Bg5+
+1. Qd8+ $3 ( 1. Qd8+ $3 { Decoy sacrifice! [%csl Rd8][%cal d4d8] } 1... Kxd8
+{ Forced. [%cal e8d8] } 2. Bg5+
 { Double check! (1 point). [%csl Rg5,Rd1][%cal g5d8,d1d8] } 2... Ke8
 { Retreat. [%cal d8e8] } 3. Rd8+
 { Driving the king into the open. [%cal d1d8] } 3... Kf7
-{ Only move. [%cal e8f7] } 4. e6+ $1
-{ Sacrificing the pawn to open lines! (1 point). [%cal e5e6] } 4... Kxe6
-{ If 4...Kg6 5.Nf4#, or 4...Bxe6 5.Ne5#. [%cal f7e6] } 5. Nf4+
+{ Only move. [%cal e8f7] } 4. e6+ $1 ( 4. e6+ $1 Bxe6 5. Ne5# { Checkmate! } )
+( 4. e6+ $1 { Sacrificing the pawn to open lines! (1 point). [%cal e5e6] } 4...
+Kxe6 { King captures. [%cal f7e6] } 5. Nf4+
 { Checking the exposed king. [%cal e2f4] } 5... Kf7 { Forced. [%cal e6f7] } 6.
-Ne5# { Checkmate! [%csl Re5][%cal f3e5] } 1-0
+Ne5# { Checkmate! [%csl Re5][%cal f3e5] } ) 4... Kg6 5. Nf4# { Checkmate! } )
+1... Kf7 { King runs. } 2. e6+ Kxe6 3. Nf4+ Kf7 4. Ne5# { Checkmate! } 1-0
 
 
 
@@ -494,11 +517,10 @@ Ne5# { Checkmate! [%csl Re5][%cal f3e5] } 1-0
 [Points "1"]
 
 { Ex. 5-10 (*): Black to play and win (1 point). } 1... Qd1+ $3
-{ White resigned in view of 2.Kxd1 Ne3+ 3.Ke1 Rxd1#. [%csl Rd1][%cal d3d1] } 2.
-Kxd1 { Forced capture. [%cal e1d1] } 2... Ne3+
+{ White resigned! (1 point). [%csl Rd1][%cal d3d1] } 2. Kxd1
+{ Forced capture. } 2... Ne3+
 { Double check! Knight on e3 and rook on d8. [%csl Re3,Rd8][%cal e3d1,d8d1] }
-3. Ke1 { Only retreat. [%cal d1e1] } 3... Rd1#
-{ Checkmate! (1 point). [%csl Rd1][%cal d8d1] } 0-1
+3. Ke1 { Only retreat. } 3... Rd1# { Checkmate! [%csl Rd1][%cal d8d1] } 0-1
 
 
 

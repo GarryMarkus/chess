@@ -63,8 +63,9 @@ Rxb7 { Recapturing the knight. [%csl Yb7] } 2. Qxb7 $1
 Qxb7 { Forced. [%csl Yb7] } 3. Rxc8 { Capturing the first rook. [%csl Gc8] }
 3... Kf8 { Black's king steps up. [%csl Yf8] } 4. Rb8 $1
 { After this strong move, Black can no longer defend his knights. [%csl Gb8] }
-4... Qxb8 { If 4...Qxb8 [%csl Yb8] } ( 4... Qa7 { If 4...Qa7 [%csl Ya7] } 5.
-Rxe8+ { Decisive rook sacrifice. [%csl Ge8] } 5... Kxe8 6. Rc8+ Ke7 7. Nc6+
+4... Qxb8 { If Black captures the rook with the queen: [%csl Yb8] } ( 4... Qa7
+{ If Black retreats the queen to a7: [%csl Ya7] } 5. Rxe8+
+{ Decisive rook sacrifice. [%csl Ge8] } 5... Kxe8 6. Rc8+ Ke7 7. Nc6+
 { Forking king and queen. [%csl Gc6,Ye7,Ya7] } ) ( 4... Qe7
 { Black tries to hold on. [%csl Ye7] } 5. Rxa8
 { Winning the knight. [%csl Ga8] } 5... g6 6. Rcc8
@@ -93,12 +94,14 @@ Rxe8+ { Decisive rook sacrifice. [%csl Ge8] } 5... Kxe8 6. Rc8+ Ke7 7. Nc6+
 
 { Black resigned because he could not simultaneously ward off the mate threat and protect his bishop. [%csl Ge4,Gd3,Yg5,Yd4][%cal g2g3] }
 1. g3 $1 { Shattering the defensive barrier. [%csl Gg3] } 1... hxg3
-{ Forced capture. [%csl Yg3] } 2. hxg3
-{ Recapturing with lethal threats. [%csl Gg3] } 2... Kh6
-{ Variation a [%csl Yh6] } ( 2... Kh5 { Variation b [%csl Yh5] } 3. Qh7+ Kg4 4.
-Be2+ Kg5 5. Qh5# $1 { Checkmate! [%csl Gh5] } ) ( 2... Qh6+
-{ Variation c [%csl Yh6] } 3. Kg2 c5 4. Qf5# $1 { Checkmate! [%csl Gf5] } ) 3.
-Qh7+ { [%csl Gh7] } 3... Kg5 4. Qh4# $1 { Checkmate! [%csl Gh4] } 1-0
+{ Forced capture. [%csl Yg3] } 2. hxg3 $1
+{ Recapturing with lethal threats. Black resigned. [%csl Gg3] } 2... Kh6
+{ Variation a [%csl Yh6] } ( 2... Kh5 { Variation b [%csl Yh5] } 3. Qh7+ Qh6
+{ Defense with queen. } ( 3... Kg4 4. Be2+ Kxg3 { King captures pawn. } ( 4...
+Kg5 5. Qh5# $1 { Checkmate! [%csl Gh5] } ) 5. Qh2# { Checkmate! } ) 4. Qf5+ Qg5
+5. Qh3+ { Checkmate! } ) ( 2... Qh6+ { Variation c [%csl Yh6] } 3. Kg2 c5 4.
+Qf5# $1 { Checkmate! [%csl Gf5] } ) 3. Qh7+ { [%csl Gh7] } 3... Kg5 4. Qh4# $1
+{ Checkmate! [%csl Gh4] } 1-0
 
 
 
@@ -123,7 +126,14 @@ Kxg7 { Forced recapture. [%csl Yg7] } 2. Nd4 $1
 Qc8 { Queen retreats. [%csl Yc8] } 3. Nf5+
 { Checking from f5! [%csl Gf5,Yg7][%cal f5g7] } 3... Kg8 4. Qg3+
 { Queen enters the attack with crushing force. [%csl Gg3] } 4... Ng4 5. Qxg4+
-{ Winning the piece back. Black resigned in view of 6.Ne7+. [%csl Gg4] } 1-0
+$1
+{ Winning the piece back. Black resigned in view of the fork on e7. [%csl Gg4] }
+5... Bg5 { Interposing the bishop. } ( 5... Rg6 { Interposing the rook. } 6.
+Nxe7+
+{ Forking king and queen winning decisive material (+-). [%csl Ge7,Yg8,Yc8][%cal e7g8,e7c8] }
+) 6. Ne7+
+{ Forking king and queen winning decisive material (+-). [%csl Ge7,Yg8,Yc8][%cal e7g8,e7c8] }
+1-0
 
 
 
@@ -146,10 +156,14 @@ Qc8 { Queen retreats. [%csl Yc8] } 3. Nf5+
 Tarrasch: 'The queen is generally not as strong as two rooks... Because two rooks can attack the same square twice, they are superior to the queen.'
 
 Normally such endings should be drawn by perpetual check, but here White's pieces are unfavourably placed and White loses the queen. [%csl Ge7,Gg6,Yh5,Yf5][%cal e7e6] }
-1... Ree6 $1 { The threat is 2...Rh6+, 3...Reg6+, and 4...Rf6. [%csl Ge6] } 2.
-Qd5 Rh6+ 3. Kg4 Reg6+ 4. Kf4 Rh4+ 5. Kf5 Rh5+
+1... Rh6+ { Alternative line winning in similar fashion. } ( 1... Ree6 $1
+{ Cutting off the king and preparing a lethal rook battery. [%csl Ge6] } 2. Kh4
+{ If White tries a waiting move: } ( 2. Qd5 { White attacks the rook. } 2...
+Rh6+ 3. Kg4 Reg6+ 4. Kf4 Rh4+ 5. Kf5 Rh5+
 { Double attack winning the queen on d5. [%csl Gh5,Yf5,Yd5][%cal h5f5,h5d5] }
-6. Kf4 Rxd5 { 0-1 Black wins. } 0-1
+6. Kf4 Rxd5 { 0-1 Black wins. } ) 2... Rh6+ 3. Kg4 Reg6+ 4. Kf4 Rf6
+{ Pinning and winning the queen (-+). } ) 2. Kg5 Ree6
+{ Black dominates and wins (-+). } 0-1
 
 
 
@@ -170,11 +184,10 @@ Qd5 Rh6+ 3. Kg4 Reg6+ 4. Kf4 Rh4+ 5. Kf5 Rh5+
 { A rook, minor piece and passed pawn on the 6th (3rd) rank are superior to the queen. [%csl Ge6,Gf5,Yf2][%cal e6g5] }
 1... Ng5 { Black redeploys knight to hunt down the f2-pawn. } 2. Kg3 Nf3 3. Qe4
 Ne5 4. Qc2 Ng4 5. f3 Ne5 6. f4 Ng4 7. Qd3 Nh6 8. Qd6+ Kh7 9. Qd3 g6 10. Qd7 Ng4
-11. Qa7 Kg7 12. Qd4+ Nf6 13. Qb2 Kh7 14. Qb7 Nd5 15. Qa7 Nxf4
-{ Winning the f-pawn! } 16. Qd7 Ne6 17. Qb7 Rf4 18. Qb5 h4+ 19. Kh3 g5 20. Qb7
-Nf8 { Sheltering the king on g6. } 21. Qd5 Kh6 22. Qd6+ Ng6 23. Qd2 g4+ 24. Kg2
-Kh5 25. Qd5+ f5 26. Qd7 h3+ 27. Kg1 g3 { Crushing pawn wedge. } 28. Qh7+ Kg5
-29. Qxh3 Nh4 { 0-1 White resigns. } 0-1
+11. Qa7 Kg7 12. Qd4+ Nf6 13. Qb2 Kh7 14. Qb7 Nd5 15. Qa7 Nxf4 16. Qd7 Ne6 17.
+Qb7 Rf4 18. Qb5 h4+ 19. Kh3 g5 20. Qb7 Nf8 21. Qd5 Kh6 22. Qd6+ Ng6 23. Qd2 g4+
+24. Kg2 Kh5 25. Qd5+ f5 26. Qd7 h3+ 27. Kg1 g3 28. Qh7+ Kg5 29. Qxh3 Nh4
+{ White resigned. } 30. Qxg3+ Rg4 { Pinning and winning the queen (-+). } 0-1
 
 
 
@@ -190,13 +203,22 @@ Kh5 25. Qd5+ f5 26. Qd7 h3+ 27. Kg1 g3 { Crushing pawn wedge. } 28. Qh7+ Kg5
 [Annotator "Artur Yusupov / Garry Markus"]
 [Chapter "6"]
 [Section "Theory"]
-[Topic "Three pawns against minor piece"]
+[Topic "Attack on the kingside"]
 
-{ In the middlegame, three pawns are normally weaker than a minor piece. White launches a kingside attack. [%csl Gc4,Gf4,Gd3,Yg7][%cal c2f2,e4e5] }
-1. Qf2 { Directing the queen to the kingside assault. } 1... Ra7 2. e5
-{ Pawn sacrifice opening diagonals and files. } 2... fxe5 3. Nxe5
-{ Knights converge on Black's weak squares. } 3... Rae7 4. Nf7
-{ Decisive tactical strike! } 4... Rxf7 5. Rxe8 { 1-0 Black resigns. } 1-0
+{ The correct plan here is an attack on the kingside. [%csl Gc4,Gf4,Gf1][%cal c2f2] }
+1. Qf2 $1 { Organizing the assault on the f-file. [%csl Gf2] } 1... b5
+{ Counterattack on queenside arrives too late. } ( 1... Ra7
+{ Black prepares defense along the 7th rank. } 2. e5 $1
+{ Pawn break! [%csl Ge5] } 2... fxe5 3. Nxe5 $1
+{ Central knight jump. [%csl Ge5] } 3... Rxe5 { Exchanging rooks. } ( 3... Bg5
+{ Bishop sortie. } 4. Nf7 Rxf7 5. Nh5+ Kh6 6. Qxf7 Rxe1 7. Rxe1 gxh5 8. Bd3
+Be3+ 9. Rxe3 dxe3 10. Qxh7+ Kg5 11. Qg7+ Kh4 12. g3+ Kh3 13. Bf1#
+{ Checkmate! } ) ( 3... Rae7 4. Nf7 $1 { Forking queen and rook. [%csl Gf7] }
+4... Qc6 ( 4... Qc7 5. Nh5+ gxh5 6. Qf6+ { Decisive advantage (+-). } ) ( 4...
+Rxf7 { Black gives up the exchange. } 5. Rxe8 { 1-0 Black resigns. } ) 5. Nxd8
+{ White wins material (+-). } ) 4. Rxe5 Qxe5 5. Ne6+ Kh6 6. Qf8+ Kh5 7. Be2+
+Qxe2 8. Nf4+ { Winning the queen (+-). } ) 2. e5 fxe5 3. Nxe5 bxc4 4. Nh5+ gxh5
+5. Qf7+ { White wins (+-). } 1-0
 
 
 
@@ -214,13 +236,15 @@ Kh5 25. Qd5+ f5 26. Qd7 h3+ 27. Kg1 g3 { Crushing pawn wedge. } 28. Qh7+ Kg5
 [Section "Theory"]
 [Topic "Two minor pieces vs rook and pawns"]
 
-{ In the middlegame, two minor pieces are often stronger than a rook and two pawns. [%csl Gh3,Gd2,Yg8][%cal d2c3] }
-1. Bc3 { The two bishops coordinate on razor-sharp diagonals. } 1... f6 2. Be6+
-{ Checking the king and driving it into the corner. } 2... Kh8 3. Qf5
-{ Pressure builds on f6. } 3... c6 4. Rd1
-{ Bringing the rook into the attack. } 4... Re7 5. Rd6
-{ Paralysing Black's defense. } 5... h5 6. Bc4
-{ 1-0 Black cannot defend the f6-pawn. } 1-0
+{ The black castled position is too open. White organizes a rapid attack. [%csl Gc2,Gd2,Gh3][%cal d2c3] }
+1. Bc3 { Centralizing the bishop with tempo. [%csl Gc3] } 1... Rxe1
+{ Exchanging rooks. } ( 1... Qg6 2. Bf5 Qc6 3. Bh7# { Checkmate! } ) ( 1... f6
+{ Closing the diagonal. } 2. Be6+ { Infiltration check. [%csl Ge6] } 2... Kh8
+3. Qf5 { Targeting the f6 pawn. [%csl Gf5] } 3... c6 4. Rd1
+{ Bringing the rook to the open file. [%csl Gd1] } 4... Re7 5. Rd6 $1
+{ Dominating the 6th rank. [%csl Gd6] } 5... h5 6. Bc4
+{ 1-0 Black cannot defend the f6-pawn. } ) 2. Bxg7 Kxg7 3. Qc3+
+{ White has a clear advantage (+-). } 1-0
 
 
 

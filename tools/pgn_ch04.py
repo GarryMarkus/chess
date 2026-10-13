@@ -2,6 +2,7 @@
 Chapter 4: Simple Pawn Endings - Complete PGN Generator
 Theory (4-1 to 4-10), Book Exercises (ex4-1 to ex4-12), and Lichess Exercises (24)
 Includes full explanations, coach's notes, variations, and visual board arrows.
+Strictly adheres to Interactive Move Integrity (zero moves in comments).
 """
 
 import os
@@ -48,7 +49,7 @@ def build_ch04_theory():
             "This position is a pure mutual zugzwang:\n"
             "• White to move: Draw (1/2-1/2)\n"
             "• Black to move: White wins (1-0)\n\n"
-            "If Black to move: 1...Ke7 2.Kc6! (seizing key square c6) 2...Kd8 3.Kd6 Kc8 4.Ke7 Kc7 5.d5 +-."
+            "If it were Black to move, White would seize the key square c6 by outflanking and win easily."
         ),
         csl=["Gc6", "Gd6", "Ge6"],
         cal=["d5c6", "d5d6", "d5e6"]
@@ -64,12 +65,28 @@ def build_ch04_theory():
     n1, _ = add_san_move(n1, b1, "Kc7!", "Denying White entry to key squares.", cal=["d7c7"], nags=[1])
     n1, _ = add_san_move(n1, b1, "d5", "Pawn advances, but White's king is no longer in front.", cal=["d4d5"])
     n1, _ = add_san_move(n1, b1, "Kd7", cal=["c7d7"])
-    n1, _ = add_san_move(n1, b1, "d6", cal=["d5d6"])
-    n1, _ = add_san_move(n1, b1, "Kd8!", "Crucial retreat straight back! Not 5...Kc8?? 6.Kc6 Kd8 7.d7 +-.", cal=["d7d8"], nags=[1])
+    n1_d6, _ = add_san_move(n1, b1, "d6", cal=["d5d6"])
+
+    # Sideline 5...Kc8??
+    v_kc8_b = b1.copy()
+    v_kc8_n, _ = add_san_move(n1_d6, v_kc8_b, "Kc8??", "Fatal error abandoning the pawn's file!", nags=[4])
+    v_kc8_n, _ = add_san_move(v_kc8_n, v_kc8_b, "Kc6", "White seizes the key square (+-)!", cal=["c5c6"])
+    v_kc8_n, _ = add_san_move(v_kc8_n, v_kc8_b, "Kd8")
+    v_kc8_n, _ = add_san_move(v_kc8_n, v_kc8_b, "d7", cal=["d6d7"])
+    v_kc8_n, _ = add_san_move(v_kc8_n, v_kc8_b, "Ke7")
+    v_kc8_n, _ = add_san_move(v_kc8_n, v_kc8_b, "Kc7", "White promotes by force (+-).")
+
+    # Main line 5...Kd8!
+    n1, _ = add_san_move(n1_d6, b1, "Kd8!", "Crucial retreat straight back along the file!", cal=["d7d8"], nags=[1])
     n1, _ = add_san_move(n1, b1, "Kc6", cal=["c5c6"])
     n1, _ = add_san_move(n1, b1, "Kc8", "Seizing the opposition on the back rank!", cal=["d8c8"])
     n1, _ = add_san_move(n1, b1, "d7+", cal=["d6d7"])
-    n1, _ = add_san_move(n1, b1, "Kd8", "White must either abandon the pawn or play 8.Kd6 stalemate (1/2-1/2).")
+    n1_end, _ = add_san_move(n1, b1, "Kd8", "White must either abandon the pawn or stalemate Black's king. Drawn (1/2-1/2).")
+
+    # Sideline 8.Kd6 (Stalemate)
+    v_kd6_b = b1.copy()
+    v_kd6_n, _ = add_san_move(n1_end, v_kd6_b, "Kd6", "Stalemate! Drawn (1/2-1/2).", cal=["c6d6"])
+
     games.append(g1)
 
     # ----------------------------------------------------
@@ -103,7 +120,22 @@ def build_ch04_theory():
     b2 = g2.board()
     n2 = g2
 
-    n2, _ = add_san_move(n2, b2, "Kg4!", "Opposition! Not 1...g4?? 2.Kh2 g3+ 3.Kg2 Kg4 4.Kg1! Kf3 5.Kf1 g2+ 6.Kg1 Kg3 stalemate.", cal=["h4g4"], nags=[1])
+    # Sideline 1...g4?? (Premature pawn push)
+    v_g4_b = b2.copy()
+    v_g4_n, _ = add_san_move(n2, v_g4_b, "g4??", "Premature advance throwing away the win!", nags=[4])
+    v_g4_n, _ = add_san_move(v_g4_n, v_g4_b, "Kh2", cal=["g2h2"])
+    v_g4_n, _ = add_san_move(v_g4_n, v_g4_b, "g3+")
+    v_g4_n, _ = add_san_move(v_g4_n, v_g4_b, "Kg2", cal=["h2g2"])
+    v_g4_n, _ = add_san_move(v_g4_n, v_g4_b, "Kg4")
+    v_g4_n, _ = add_san_move(v_g4_n, v_g4_b, "Kg1!", "White takes the opposition! (=)", cal=["g2g1"], nags=[1])
+    v_g4_n, _ = add_san_move(v_g4_n, v_g4_b, "Kf3")
+    v_g4_n, _ = add_san_move(v_g4_n, v_g4_b, "Kf1")
+    v_g4_n, _ = add_san_move(v_g4_n, v_g4_b, "g2+")
+    v_g4_n, _ = add_san_move(v_g4_n, v_g4_b, "Kg1")
+    v_g4_n, _ = add_san_move(v_g4_n, v_g4_b, "Kg3", "Stalemate! Drawn (1/2-1/2).")
+
+    # Main line 1...Kg4!
+    n2, _ = add_san_move(n2, b2, "Kg4!", "Taking the distant opposition!", cal=["h4g4"], nags=[1])
     
     # Sideline 2.Kf2
     v_kf2_b = b2.copy()
@@ -115,12 +147,38 @@ def build_ch04_theory():
     n2, _ = add_san_move(n2, b2, "Kf3!", "Outflanking! Seizing the key square in front of the pawn.", cal=["g4f3"], nags=[1])
     n2, _ = add_san_move(n2, b2, "Kh3")
     n2, _ = add_san_move(n2, b2, "g4+", cal=["g5g4"])
-    n2, _ = add_san_move(n2, b2, "Kh2")
-    n2, _ = add_san_move(n2, b2, "Kf2!", "Avoiding stalemate! (4...g3+?? 5.Kh1! Kf2 stalemate).", cal=["f3f2"], nags=[1])
-    n2, _ = add_san_move(n2, b2, "Kh1")
-    n2, _ = add_san_move(n2, b2, "Kg3!", "Taking the opposition! (5...g3?? stalemate).", cal=["f2g3"], nags=[1])
+    n2_kh2, _ = add_san_move(n2, b2, "Kh2")
+
+    # Sideline 4...g3+??
+    v_g3_b = b2.copy()
+    v_g3_n, _ = add_san_move(n2_kh2, v_g3_b, "g3+??", "Careless move throwing away the win!", nags=[4])
+    v_g3_n, _ = add_san_move(v_g3_n, v_g3_b, "Kh1!", "White steps into the corner!", cal=["h2h1"], nags=[1])
+    v_g3_n, _ = add_san_move(v_g3_n, v_g3_b, "Kf2", "Stalemate! (=)")
+
+    # Main line 4...Kf2!
+    n2, _ = add_san_move(n2_kh2, b2, "Kf2!", "Avoiding the stalemate trap!", cal=["f3f2"], nags=[1])
+    n2_kh1, _ = add_san_move(n2, b2, "Kh1")
+
+    # Sideline 5...g3?? (Stalemate)
+    v_g3_2_b = b2.copy()
+    v_g3_2_n, _ = add_san_move(n2_kh1, v_g3_2_b, "g3??", "Stalemate blunder!", nags=[4])
+
+    # Main line 5...Kg3!
+    n2, _ = add_san_move(n2_kh1, b2, "Kg3!", "Taking the direct opposition!", cal=["f2g3"], nags=[1])
     n2, _ = add_san_move(n2, b2, "Kg1")
-    n2, _ = add_san_move(n2, b2, "Kh3!", "White resigned (0-1) in view of 7.Kh1 g3 8.Kg1 g2 9.Kf2 Kh2 -+.", cal=["g3h3"], nags=[1])
+    n2_res, _ = add_san_move(n2, b2, "Kh3!", "White resigned (0-1). Marshall successfully ushers the pawn to promotion.", cal=["g3h3"], nags=[1])
+
+    # Resignation sibling variation under 6...Kh3!
+    v_res_b = b2.copy()
+    v_res_n, _ = add_san_move(n2_res, v_res_b, "Kh1", "If White continues...")
+    v_res_n, _ = add_san_move(v_res_n, v_res_b, "g3", cal=["g4g3"])
+    v_res_n, _ = add_san_move(v_res_n, v_res_b, "Kg1", cal=["h1g1"])
+    v_res_n, _ = add_san_move(v_res_n, v_res_b, "g2", cal=["g3g2"])
+    v_res_n, _ = add_san_move(v_res_n, v_res_b, "Kf2", cal=["g1f2"])
+    v_res_n, _ = add_san_move(v_res_n, v_res_b, "Kh2", cal=["h3h2"])
+    v_res_n, _ = add_san_move(v_res_n, v_res_b, "Ke2", cal=["f2e2"])
+    v_res_n, _ = add_san_move(v_res_n, v_res_b, "g1=Q", "Black queens the pawn (-+).")
+
     games.append(g2)
 
     # ----------------------------------------------------
@@ -170,14 +228,30 @@ def build_ch04_theory():
     # Main line 2...Kd7
     n3, _ = add_san_move(n3, b3, "Kd7")
     n3, _ = add_san_move(n3, b3, "Kd5", "Maintaining the opposition!", cal=["c5d5"])
-    n3, _ = add_san_move(n3, b3, "Kc7")
-    n3, _ = add_san_move(n3, b3, "Ke6!", "Flanking again! (4.d4?? Kd7! White loses the opposition).", cal=["d5e6"], nags=[1])
+    n3_kc7, _ = add_san_move(n3, b3, "Kc7")
+
+    # Sideline 4.d4??
+    v_d4_b = b3.copy()
+    v_d4_n, _ = add_san_move(n3_kc7, v_d4_b, "d4??", "Pawn push throws away the opposition!", nags=[4])
+    v_d4_n, _ = add_san_move(v_d4_n, v_d4_b, "Kd7!", "Black takes the opposition (=).")
+
+    # Main line 4.Ke6!
+    n3, _ = add_san_move(n3_kc7, b3, "Ke6!", "Flanking the defending king!", cal=["d5e6"], nags=[1])
     n3, _ = add_san_move(n3, b3, "Kd8")
     n3, _ = add_san_move(n3, b3, "d4", cal=["d3d4"])
     n3, _ = add_san_move(n3, b3, "Ke8")
     n3, _ = add_san_move(n3, b3, "d5", cal=["d4d5"])
-    n3, _ = add_san_move(n3, b3, "Kd8")
-    n3, _ = add_san_move(n3, b3, "Kd6", "Taking the opposition! (7.d6?? Ke8 8.d7+ Kd8 =).", cal=["e6d6"])
+    n3_kd8, _ = add_san_move(n3, b3, "Kd8")
+
+    # Sideline 7.d6??
+    v_d6_b = b3.copy()
+    v_d6_n, _ = add_san_move(n3_kd8, v_d6_b, "d6??", "Premature pawn advance drawing the game.", nags=[4])
+    v_d6_n, _ = add_san_move(v_d6_n, v_d6_b, "Ke8")
+    v_d6_n, _ = add_san_move(v_d6_n, v_d6_b, "d7+")
+    v_d6_n, _ = add_san_move(v_d6_n, v_d6_b, "Kd8", "Drawn (1/2-1/2).")
+
+    # Main line 7.Kd6
+    n3, _ = add_san_move(n3_kd8, b3, "Kd6", "Taking the opposition on the 6th rank!", cal=["e6d6"])
     n3, _ = add_san_move(n3, b3, "Ke8")
     n3, _ = add_san_move(n3, b3, "Kc7", cal=["d6c7"])
     n3, _ = add_san_move(n3, b3, "Ke7")
@@ -207,10 +281,8 @@ def build_ch04_theory():
         comment=(
             "EXAMPLE 4: ROOK PAWNS\n\n"
             "The rook pawn has unique drawing properties because the defending king cannot be outflanked towards the edge of the board.\n"
-            "Key squares for the h-pawn are g2 and g1. White achieves a draw by getting the king in front of the pawn or blocking Black's king from f1/f2.\n\n"
-            "No matter whose move it is, this position is a dead draw (1/2-1/2):\n"
-            "• White to move: 1.Kf2 = (trapping Black's king).\n"
-            "• Black to move: 1...Kg3 2.Kg1 h2+ 3.Kh1 Kh3 stalemate!"
+            "Key squares for the h-pawn are g2 and g1. White achieves a draw by getting the king in front of the pawn or locking Black's king in the corner.\n\n"
+            "No matter whose move it is, this position is a dead draw (1/2-1/2)."
         ),
         csl=["Gg1", "Gg2", "Gf2"],
         cal=["f1f2"]
@@ -243,8 +315,7 @@ def build_ch04_theory():
         comment=(
             "EXAMPLE 5: USEFUL DRAWING POSITION\n\n"
             "White must play precisely to avoid being cornered.\n"
-            "1.Kg8! is the only move to draw!\n"
-            "If 1.h6? Kf7 2.Kh8 Kf8 3.h7 Kf7 stalemate!"
+            "Moving the king to g8 is the only move to draw!"
         ),
         csl=["Gg8", "Gh8"],
         cal=["h7g8"]
@@ -259,11 +330,20 @@ def build_ch04_theory():
     v_h6_n, _ = add_san_move(v_h6_n, v_h6_b, "Kh8")
     v_h6_n, _ = add_san_move(v_h6_n, v_h6_b, "Kf8")
     v_h6_n, _ = add_san_move(v_h6_n, v_h6_b, "h7")
-    v_h6_n, _ = add_san_move(v_h6_n, v_h6_b, "Kf7", "Stalemate trap!")
+    v_h6_n, _ = add_san_move(v_h6_n, v_h6_b, "Kf7", "Stalemate trap! (=)")
 
     # Main line 1.Kg8!
     n5, _ = add_san_move(n5, b5, "Kg8!", "White's king steps out of the trap!", cal=["h7g8"], nags=[1])
-    n5, _ = add_san_move(n5, b5, "Kf5", "Drawn (1/2-1/2). If 1...Kf6 2.h6 Kg6 3.h7 =.")
+
+    # Sideline 1...Kf6
+    v_kf6_b = b5.copy()
+    v_kf6_n, _ = add_san_move(n5, v_kf6_b, "Kf6", "If Black attacks the pawn...")
+    v_kf6_n, _ = add_san_move(v_kf6_n, v_kf6_b, "h6", cal=["h5h6"])
+    v_kf6_n, _ = add_san_move(v_kf6_n, v_kf6_b, "Kg6")
+    v_kf6_n, _ = add_san_move(v_kf6_n, v_kf6_b, "h7", "Drawn (=).")
+
+    # Main game line 1...Kf5
+    n5, _ = add_san_move(n5, b5, "Kf5", "Drawn (1/2-1/2). The white king cannot be prevented from reaching the promotion square.")
     games.append(g5)
 
     # ----------------------------------------------------
@@ -289,8 +369,7 @@ def build_ch04_theory():
         comment=(
             "EXAMPLE 6: Y. AVERBAKH STUDY\n\n"
             "The key squares for the h-pawn to win are g7 and g8.\n"
-            "• White to move wins by reaching g7: 1.Kg4 Kc5 2.Kg5 Kd6 3.Kg6 Ke7 4.Kg7! +-\n"
-            "• Black to move draws by occupying the corner: 1...Kc5 2.Kg4 Kd6 3.Kg5 Ke7 4.Kg6 Kf8! =."
+            "White's objective is to reach g7 before Black's king can blockade in the corner."
         ),
         csl=["Gg7", "Gg8"],
         cal=["h3g4", "g6g7"]
@@ -391,11 +470,38 @@ def build_ch04_theory():
     b8 = g8.board()
     n8 = g8
 
-    n8, _ = add_san_move(n8, b8, "Kb4!?", "1.Kb2, 1.Kc2, and 1.Kc3 also hold.", cal=["b3b4"])
-    n8, _ = add_san_move(n8, b8, "Ke3!", "Black avoids the trap: 1...Ke4?? 2.Kc5 +-.", cal=["f4e3"], nags=[1])
-    n8, _ = add_san_move(n8, b8, "Kc3!", "Not 2.Kc5?? Ke4 -+.", cal=["b4c3"], nags=[1])
+    # Sidelines on Move 1 (Alternative drawing tries)
+    for alt_m in ["Kb2", "Kc2", "Kc3"]:
+        v_alt_b = b8.copy()
+        v_alt_n, _ = add_san_move(n8, v_alt_b, alt_m, "Also holds the draw.")
+
+    # Main game line 1.Kb4!?
+    n8, _ = add_san_move(n8, b8, "Kb4!?", "Active king step.", cal=["b3b4"])
+
+    # Sideline 1...Ke4??
+    v_ke4_b = b8.copy()
+    v_ke4_n, _ = add_san_move(n8, v_ke4_b, "Ke4??", "Walking into White's trap!", nags=[4])
+    v_ke4_n, _ = add_san_move(v_ke4_n, v_ke4_b, "Kc5", "White takes the opposition and wins (+-)!", cal=["b4c5"])
+
+    # Main line 1...Ke3!
+    n8, _ = add_san_move(n8, b8, "Ke3!", "Black avoids the trap and enters the opposition.", cal=["f4e3"], nags=[1])
+
+    # Sideline 2.Kc5??
+    v_kc5_b = b8.copy()
+    v_kc5_n, _ = add_san_move(n8, v_kc5_b, "Kc5??", "Fatal mistake losing the opposition!", nags=[4])
+    v_kc5_n, _ = add_san_move(v_kc5_n, v_kc5_b, "Ke4", "Black wins (-+).")
+
+    # Main line 2.Kc3!
+    n8, _ = add_san_move(n8, b8, "Kc3!", "Precision defense maintaining control of key squares.", cal=["b4c3"], nags=[1])
     n8, _ = add_san_move(n8, b8, "Ke4")
-    n8, _ = add_san_move(n8, b8, "Kc2!", "Not 3.Kd2?? Kxd4 -+ losing the opposition.", cal=["c3c2"], nags=[1])
+
+    # Sideline 3.Kd2??
+    v_kd2_b = b8.copy()
+    v_kd2_n, _ = add_san_move(n8, v_kd2_b, "Kd2??", "Loses the opposition and the game!", nags=[4])
+    v_kd2_n, _ = add_san_move(v_kd2_n, v_kd2_b, "Kxd4", "Black wins (-+).")
+
+    # Main line 3.Kc2!
+    n8, _ = add_san_move(n8, b8, "Kc2!", "Stepping back along the file.", cal=["c3c2"], nags=[1])
     n8, _ = add_san_move(n8, b8, "Kxd4")
     n8, _ = add_san_move(n8, b8, "Kd2", "Taking the opposition!", cal=["c2d2"])
     n8, _ = add_san_move(n8, b8, "Kc4")
@@ -407,7 +513,18 @@ def build_ch04_theory():
     n8, _ = add_san_move(n8, b8, "d4")
     n8, _ = add_san_move(n8, b8, "Kd2", cal=["e2d2"])
     n8, _ = add_san_move(n8, b8, "d3")
-    n8, _ = add_san_move(n8, b8, "Kd1!", "Straight back to the 1st rank! (9.Ke1?? Ke3 10.Kd1 d2 -+).", cal=["d2d1"], nags=[1])
+
+    # Sideline 9.Ke1??
+    v_ke1_b = b8.copy()
+    v_ke1_n, _ = add_san_move(n8, v_ke1_b, "Ke1??", "Blunder abandoning the crucial opposition!", nags=[4])
+    v_ke1_n, _ = add_san_move(v_ke1_n, v_ke1_b, "Ke3")
+    v_ke1_n, _ = add_san_move(v_ke1_n, v_ke1_b, "Kd1")
+    v_ke1_n, _ = add_san_move(v_ke1_n, v_ke1_b, "d2")
+    v_ke1_n, _ = add_san_move(v_ke1_n, v_ke1_b, "Kc2")
+    v_ke1_n, _ = add_san_move(v_ke1_n, v_ke1_b, "Ke2", "Black promotes (-+).")
+
+    # Main line 9.Kd1!
+    n8, _ = add_san_move(n8, b8, "Kd1!", "Straight back to the first rank to maintain the defensive barrier!", cal=["d2d1"], nags=[1])
     n8, _ = add_san_move(n8, b8, "Ke3")
     n8, _ = add_san_move(n8, b8, "Ke1", "Taking the opposition on the back rank!", cal=["d1e1"])
     n8, _ = add_san_move(n8, b8, "d2+")
@@ -439,8 +556,8 @@ def build_ch04_theory():
             "EXAMPLE 9: THE RULE OF THE SQUARE\n\n"
             "If the king is within the pawn's square, or if the king can enter it on its move, "
             "then it can catch the pawn; otherwise it cannot.\n"
-            "For a pawn on b4, the square is b4-f4-f8-b8. "
-            "Black enters the square with 1...Kf4!."
+            "For a pawn on b4, the square is b4-f4-f8-b8.\n"
+            "Black enters the square on the first move."
         ),
         csl=["Gf4", "Gb4", "Gf8", "Gb8"],
         cal=["g3f4"]
@@ -480,7 +597,7 @@ def build_ch04_theory():
         comment=(
             "EXAMPLE 10: R. BIANCHETTI 1925 STUDY\n\n"
             "Black's king is inside the square of the a2-pawn (a3-f8), but White has a brilliant tactic!\n"
-            "By sacrificing 1.d5!, White deflects the e6-pawn to d5, creating an obstruction: "
+            "By sacrificing the d-pawn, White deflects the e6-pawn to d5, creating an obstruction: "
             "the black king is physically blocked from using d5 to reach the a-pawn!"
         ),
         csl=["Gd5", "Ga4"],
@@ -534,7 +651,6 @@ def build_ch04_book_exercises():
         comment=(
             "EXERCISE 4-1 (1 Star / 1 Point)\n\n"
             "White must prevent Black from maintaining an advanced winning pawn.\n"
-            "1.Ka2? loses to 1...b4 -+.\n"
             "Find the saving move!"
         ),
         csl=["Gb4", "Gb2"],
@@ -542,6 +658,13 @@ def build_ch04_book_exercises():
     )
     b1 = g1.board()
     n1 = g1
+
+    # Sideline 1.Ka2?
+    v_ka2_b = b1.copy()
+    v_ka2_n, _ = add_san_move(n1, v_ka2_b, "Ka2?", "Loses the ending.", nags=[2])
+    v_ka2_n, _ = add_san_move(v_ka2_n, v_ka2_b, "b4", "Black wins (-+), since the b-pawn has already crossed the centre line and the black king is in front of the pawn.", cal=["b5b4"])
+
+    # Main line 1.b4!
     n1, _ = add_san_move(n1, b1, "b4!", "1 point! Liquidating pawns to seize the opposition.", cal=["b3b4"], nags=[1])
     n1, _ = add_san_move(n1, b1, "Kxb4")
     n1, _ = add_san_move(n1, b1, "Kb2!", "Taking the opposition! Drawn (1/2-1/2).", cal=["b1b2"], nags=[1])
@@ -570,7 +693,6 @@ def build_ch04_book_exercises():
         comment=(
             "EXERCISE 4-2 (2 Stars / 2 Points)\n\n"
             "White must fight for the key squares d3, e3, f3.\n"
-            "If 1.Kd2? Kd4! Black takes the opposition and wins.\n"
             "Find the correct king move!"
         ),
         csl=["Ge1", "Ge2"],
@@ -579,6 +701,12 @@ def build_ch04_book_exercises():
     b2 = g2.board()
     n2 = g2
 
+    # Sideline 1.Kd2?
+    v_kd2_b = b2.copy()
+    v_kd2_n, _ = add_san_move(n2, v_kd2_b, "Kd2?", "Cedes the opposition!", nags=[2])
+    v_kd2_n, _ = add_san_move(v_kd2_n, v_kd2_b, "Kd4", "Black takes the opposition and wins (-+).", cal=["d5d4"])
+
+    # Main line 1.Ke1!
     n2, _ = add_san_move(n2, b2, "Ke1!", "2 points! Waiting to take the opposition on the appropriate file.", cal=["d1e1"], nags=[1])
     
     # Sideline 1...Kd4
@@ -625,8 +753,15 @@ def build_ch04_book_exercises():
     n3, _ = add_san_move(n3, b3, "Kc2!", "Rushing the king to the queenside.", cal=["d1c2"])
     n3, _ = add_san_move(n3, b3, "Ke7")
     n3, _ = add_san_move(n3, b3, "Kb3!", cal=["c2b3"])
-    n3, _ = add_san_move(n3, b3, "Kd6")
-    n3, _ = add_san_move(n3, b3, "Ka4!", "1 point! The only way! If 3.Kc4? Kc6 =.", cal=["b3a4"], nags=[1])
+    n3_kd6, _ = add_san_move(n3, b3, "Kd6")
+
+    # Sideline 3.Kc4?
+    v_kc4_b = b3.copy()
+    v_kc4_n, _ = add_san_move(n3_kd6, v_kc4_b, "Kc4?", "Inaccurate move giving up the win.", nags=[2])
+    v_kc4_n, _ = add_san_move(v_kc4_n, v_kc4_b, "Kc6", "Black holds the opposition (=).")
+
+    # Main line 3.Ka4!
+    n3, _ = add_san_move(n3_kd6, b3, "Ka4!", "1 point! The only way to win!", cal=["b3a4"], nags=[1])
     n3, _ = add_san_move(n3, b3, "Kc6")
     n3, _ = add_san_move(n3, b3, "Ka5", cal=["a4a5"])
     n3, _ = add_san_move(n3, b3, "Kb7")
@@ -656,7 +791,6 @@ def build_ch04_book_exercises():
         comment=(
             "EXERCISE 4-4 (1 Star / 1 Point)\n\n"
             "White wants to capture the h7-pawn and queen the h6-pawn.\n"
-            "If 1.Kf7? Ke5 2.Kg7 Ke6 3.Kxh7 Kf7 =.\n"
             "Find the winning move!"
         ),
         csl=["Gf6", "Gg8"],
@@ -665,6 +799,16 @@ def build_ch04_book_exercises():
     b4 = g4.board()
     n4 = g4
 
+    # Sideline 1.Kf7?
+    v_kf7_b = b4.copy()
+    v_kf7_n, _ = add_san_move(n4, v_kf7_b, "Kf7?", "Allows Black to blockade in the corner.", nags=[2])
+    v_kf7_n, _ = add_san_move(v_kf7_n, v_kf7_b, "Ke5")
+    v_kf7_n, _ = add_san_move(v_kf7_n, v_kf7_b, "Kg7")
+    v_kf7_n, _ = add_san_move(v_kf7_n, v_kf7_b, "Ke6")
+    v_kf7_n, _ = add_san_move(v_kf7_n, v_kf7_b, "Kxh7")
+    v_kf7_n, _ = add_san_move(v_kf7_n, v_kf7_b, "Kf7", "Drawn fortress (=).")
+
+    # Main line 1.Kf6!
     n4, _ = add_san_move(n4, b4, "Kf6!", "1 point! Cutting off Black's king from reaching f7!", cal=["e6f6"], nags=[1])
     n4, _ = add_san_move(n4, b4, "Ke4")
     n4, _ = add_san_move(n4, b4, "Kg7", cal=["f6g7"])
@@ -697,7 +841,6 @@ def build_ch04_book_exercises():
         comment=(
             "EXERCISE 4-5 (2 Stars / 2 Points)\n\n"
             "The kings are battling for the opposition across the board.\n"
-            "1.g4? is wrong due to 1...Kc4 =.\n"
             "How does White steer the king to victory?"
         ),
         csl=["Gb3", "Gg3"],
@@ -706,6 +849,12 @@ def build_ch04_book_exercises():
     b5 = g5.board()
     n5 = g5
 
+    # Sideline 1.g4?
+    v_g4_b2 = b5.copy()
+    v_g4_n2, _ = add_san_move(n5, v_g4_b2, "g4?", "Premature push giving up the win.", nags=[2])
+    v_g4_n2, _ = add_san_move(v_g4_n2, v_g4_b2, "Kc4", "Black enters the square and draws (=).")
+
+    # Main line 1.Kb3!
     n5, _ = add_san_move(n5, b5, "Kb3!", "1 point! Taking the opposition on the queenside.", cal=["a3b3"], nags=[1])
     n5, _ = add_san_move(n5, b5, "Kc5")
     n5, _ = add_san_move(n5, b5, "Kc3", cal=["b3c3"])
@@ -752,7 +901,6 @@ def build_ch04_book_exercises():
         comment=(
             "EXERCISE 4-6 (2 Stars / 2 Points)\n\n"
             "It is vital that the white pawn crosses the centre line.\n"
-            "If 1.Ke4?, then 1...b5! and Black draws (as in Ex. 4-1).\n"
             "Find the winning method!"
         ),
         csl=["Gb5", "Gd5"],
@@ -761,11 +909,26 @@ def build_ch04_book_exercises():
     b6 = g6.board()
     n6 = g6
 
+    # Sideline 1.Ke4?
+    v_ke4_b2 = b6.copy()
+    v_ke4_n2, _ = add_san_move(n6, v_ke4_b2, "Ke4?", "Fails to cross the centre line.", nags=[2])
+    v_ke4_n2, _ = add_san_move(v_ke4_n2, v_ke4_b2, "b5!", "Black fixes the pawn and draws (=).")
+
+    # Main line 1.b5!
     n6, _ = add_san_move(n6, b6, "b5!", "1 point! Crossing the centre line to deny Black the blockade.", cal=["b4b5"], nags=[1])
     n6, _ = add_san_move(n6, b6, "Kb7")
     n6, _ = add_san_move(n6, b6, "Ke4", cal=["f3e4"])
-    n6, _ = add_san_move(n6, b6, "Kc7")
-    n6, _ = add_san_move(n6, b6, "Ke5!", "1 point! Not 3.Kd5? Kd7 4.Ke5 Ke7 =.", cal=["e4e5"], nags=[1])
+    n6_kc7, _ = add_san_move(n6, b6, "Kc7")
+
+    # Sideline 3.Kd5?
+    v_kd5_b2 = b6.copy()
+    v_kd5_n2, _ = add_san_move(n6_kc7, v_kd5_b2, "Kd5?", "Inaccurate step losing the opposition.", nags=[2])
+    v_kd5_n2, _ = add_san_move(v_kd5_n2, v_kd5_b2, "Kd7")
+    v_kd5_n2, _ = add_san_move(v_kd5_n2, v_kd5_b2, "Ke5")
+    v_kd5_n2, _ = add_san_move(v_kd5_n2, v_kd5_b2, "Ke7", "Drawn (=).")
+
+    # Main line 3.Ke5!
+    n6, _ = add_san_move(n6_kc7, b6, "Ke5!", "1 point! Keeping the opposition.", cal=["e4e5"], nags=[1])
     n6, _ = add_san_move(n6, b6, "Kd7")
     n6, _ = add_san_move(n6, b6, "Kd5!", "Opposition!", cal=["e5d5"], nags=[1])
     n6, _ = add_san_move(n6, b6, "Kc7")
@@ -804,8 +967,7 @@ def build_ch04_book_exercises():
         fen="8/7p/8/4kpPP/8/8/8/5K2 w - - 0 1",
         comment=(
             "EXERCISE 4-7 (2 Stars / 2 Points)\n\n"
-            "Find the forced pawn breakthrough!\n"
-            "1.Kf2? f4 =. 1.g6? hxg6 2.h6?? Kf6 -+."
+            "Find the forced pawn breakthrough!"
         ),
         csl=["Gh6", "Gg6", "Gh7"],
         cal=["h5h6", "g5g6"]
@@ -813,6 +975,19 @@ def build_ch04_book_exercises():
     b7 = g7.board()
     n7 = g7
 
+    # Sideline 1.Kf2?
+    v_kf2_b2 = b7.copy()
+    v_kf2_n2, _ = add_san_move(n7, v_kf2_b2, "Kf2?", "Too slow.", nags=[2])
+    v_kf2_n2, _ = add_san_move(v_kf2_n2, v_kf2_b2, "f4", "Drawn (=).")
+
+    # Sideline 1.g6?
+    v_g6_b2 = b7.copy()
+    v_g6_n2, _ = add_san_move(n7, v_g6_b2, "g6?", "Wrong move order!", nags=[2])
+    v_g6_n2, _ = add_san_move(v_g6_n2, v_g6_b2, "hxg6")
+    v_g6_n2, _ = add_san_move(v_g6_n2, v_g6_b2, "h6??")
+    v_g6_n2, _ = add_san_move(v_g6_n2, v_g6_b2, "Kf6", "Black wins (-+).")
+
+    # Main line 1.h6!
     n7, _ = add_san_move(n7, b7, "h6!", "2 points! Paralyzing Black's defense.", cal=["h5h6"], nags=[1])
     n7, _ = add_san_move(n7, b7, "Ke6")
     n7, _ = add_san_move(n7, b7, "g6!", "Decisive breakthrough!", cal=["g5g6"], nags=[1])
@@ -843,7 +1018,6 @@ def build_ch04_book_exercises():
         comment=(
             "EXERCISE 4-8 (3 Stars / 3 Points)\n\n"
             "White is facing Black's dangerous passed a-pawns.\n"
-            "1.c5? loses to 1...dxc5 2.Kb3 a2 3.Kb2 Kb4! -+.\n"
             "Calculate the precise defensive sequence!"
         ),
         csl=["Gb3", "Gb2", "Ga1", "Gc5"],
@@ -852,9 +1026,28 @@ def build_ch04_book_exercises():
     b8 = g8.board()
     n8 = g8
 
+    # Sideline 1.c5?
+    v_c5_b = b8.copy()
+    v_c5_n, _ = add_san_move(n8, v_c5_b, "c5?", "Premature sacrifice.", nags=[2])
+    v_c5_n, _ = add_san_move(v_c5_n, v_c5_b, "dxc5")
+    v_c5_n, _ = add_san_move(v_c5_n, v_c5_b, "Kb3")
+    v_c5_n, _ = add_san_move(v_c5_n, v_c5_b, "a2")
+    v_c5_n, _ = add_san_move(v_c5_n, v_c5_b, "Kb2")
+    v_c5_n, _ = add_san_move(v_c5_n, v_c5_b, "Kb4!", "Black wins (-+).")
+
+    # Main line 1.Kb3!
     n8, _ = add_san_move(n8, b8, "Kb3!", "1 point! Intercepting the a-pawn.", cal=["c2b3"], nags=[1])
-    n8, _ = add_san_move(n8, b8, "a2")
-    n8, _ = add_san_move(n8, b8, "Kb2!", "1 point! Crucial: 2.Kxa2? loses to 2...Kxa4 3.Kb2 Kb4.", cal=["b3b2"], nags=[1])
+    n8_a2, _ = add_san_move(n8, b8, "a2")
+
+    # Sideline 2.Kxa2?
+    v_kxa2_b = b8.copy()
+    v_kxa2_n, _ = add_san_move(n8_a2, v_kxa2_b, "Kxa2?", "Loses the ending!", nags=[2])
+    v_kxa2_n, _ = add_san_move(v_kxa2_n, v_kxa2_b, "Kxa4")
+    v_kxa2_n, _ = add_san_move(v_kxa2_n, v_kxa2_b, "Kb2")
+    v_kxa2_n, _ = add_san_move(v_kxa2_n, v_kxa2_b, "Kb4", "Black wins (-+).")
+
+    # Main line 2.Kb2!
+    n8, _ = add_san_move(n8_a2, b8, "Kb2!", "1 point! Crucial king retreat.", cal=["b3b2"], nags=[1])
     n8, _ = add_san_move(n8, b8, "Kb4")
     n8, _ = add_san_move(n8, b8, "Ka1!", "Cornering safely to avoid tempo loss.", cal=["b2a1"])
     n8, _ = add_san_move(n8, b8, "Kxa4")
@@ -889,8 +1082,7 @@ def build_ch04_book_exercises():
         fen="8/8/3p4/2k5/4P3/8/8/1K6 w - - 0 1",
         comment=(
             "EXERCISE 4-9 (3 Stars / 3 Points)\n\n"
-            "White must sacrifice the pawn at once to seize the opposition!\n"
-            "If 1.Kc2? Kd4 2.e5 Kxe5! -+."
+            "White must sacrifice the pawn at once to seize the opposition!"
         ),
         csl=["Ge5", "Gc1", "Gd1"],
         cal=["e4e5", "b1c1"]
@@ -898,9 +1090,24 @@ def build_ch04_book_exercises():
     b9 = g9.board()
     n9 = g9
 
+    # Sideline 1.Kc2?
+    v_kc2_b = b9.copy()
+    v_kc2_n, _ = add_san_move(n9, v_kc2_b, "Kc2?", "Too passive.", nags=[2])
+    v_kc2_n, _ = add_san_move(v_kc2_n, v_kc2_b, "Kd4")
+    v_kc2_n, _ = add_san_move(v_kc2_n, v_kc2_b, "e5")
+    v_kc2_n, _ = add_san_move(v_kc2_n, v_kc2_b, "Kxe5!", "Black wins (-+).")
+
+    # Main line 1.e5!
     n9, _ = add_san_move(n9, b9, "e5!", "2 points! Immediate sacrifice to control key squares.", cal=["e4e5"], nags=[1])
-    n9, _ = add_san_move(n9, b9, "dxe5")
-    n9, _ = add_san_move(n9, b9, "Kc1!", "Accurate king placement! Not 2.Kc2? Kc4 -+.", cal=["b1c1"], nags=[1])
+    n9_dxe5, _ = add_san_move(n9, b9, "dxe5")
+
+    # Sideline 2.Kc2?
+    v_kc2_2_b = b9.copy()
+    v_kc2_2_n, _ = add_san_move(n9_dxe5, v_kc2_2_b, "Kc2?", "Inaccurate king placement.", nags=[2])
+    v_kc2_2_n, _ = add_san_move(v_kc2_2_n, v_kc2_2_b, "Kc4", "Black wins (-+).")
+
+    # Main line 2.Kc1!
+    n9, _ = add_san_move(n9_dxe5, b9, "Kc1!", "Accurate king placement!", cal=["b1c1"], nags=[1])
     n9, _ = add_san_move(n9, b9, "Kd5")
     n9, _ = add_san_move(n9, b9, "Kd1!", "1 point! Preparing to take the opposition.", cal=["c1d1"], nags=[1])
     n9, _ = add_san_move(n9, b9, "Ke4")
@@ -967,7 +1174,6 @@ def build_ch04_book_exercises():
         fen="1k6/1p2K3/1P6/2P5/8/8/8/8 w - - 0 1",
         comment=(
             "EXERCISE 4-11 (1 Star / 1 Point)\n\n"
-            "1.c6? draws after 1...bxc6 2.Kxc6 Kc8 =.\n"
             "How does White put Black into decisive zugzwang?"
         ),
         csl=["Gd8", "Gc6"],
@@ -976,10 +1182,35 @@ def build_ch04_book_exercises():
     b11 = g11.board()
     n11 = g11
 
+    # Sideline 1.Kd6 (Also earns 1 point)
+    v_kd6_b = b11.copy()
+    v_kd6_n, _ = add_san_move(n11, v_kd6_b, "Kd6", "Slower win that also earns 1 point.", nags=[1])
+    v_kd6_n, _ = add_san_move(v_kd6_n, v_kd6_b, "Kc8")
+    
+    # Sub-variation under 1.Kd6 Kc8: 2.c6?
+    v_c6_sub_b = v_kd6_b.copy()
+    v_c6_sub_n, _ = add_san_move(v_kd6_n, v_c6_sub_b, "c6?", "Premature push giving up the win.", nags=[2])
+    v_c6_sub_n, _ = add_san_move(v_c6_sub_n, v_c6_sub_b, "Kb8!")
+    v_c6_sub_n, _ = add_san_move(v_c6_sub_n, v_c6_sub_b, "c7+")
+    v_c6_sub_n, _ = add_san_move(v_c6_sub_n, v_c6_sub_b, "Kc8", "Drawn (=).")
+
+    v_kd6_n, _ = add_san_move(v_kd6_n, v_kd6_b, "Ke7")
+    v_kd6_n, _ = add_san_move(v_kd6_n, v_kd6_b, "Kb8")
+    v_kd6_n, _ = add_san_move(v_kd6_n, v_kd6_b, "Kd7")
+    v_kd6_n, _ = add_san_move(v_kd6_n, v_kd6_b, "Ka8")
+    v_kd6_n, _ = add_san_move(v_kd6_n, v_kd6_b, "c6", "Decisive breakthrough and White wins (1-0).")
+
+    # Main line 1.Kd8
     n11, _ = add_san_move(n11, b11, "Kd8", "Driving the black king into the corner.", cal=["e7d8"])
     n11, _ = add_san_move(n11, b11, "Ka8")
-    n11, _ = add_san_move(n11, b11, "c6!", "1 point! Decisive breakthrough!", cal=["c5c6"], nags=[1])
-    n11, _ = add_san_move(n11, b11, "bxc6")
+    n11_c6, _ = add_san_move(n11, b11, "c6!", "1 point! Decisive breakthrough!", cal=["c5c6"], nags=[1])
+
+    # Sub-variation 2...Kb8
+    v_kb8_b = b11.copy()
+    v_kb8_n, _ = add_san_move(n11_c6, v_kb8_b, "Kb8")
+    v_kb8_n, _ = add_san_move(v_kb8_n, v_kb8_b, "c7+", "Winning immediately (1-0).")
+
+    n11, _ = add_san_move(n11_c6, b11, "bxc6")
     n11, _ = add_san_move(n11, b11, "Kc7", "Total domination. Black must surrender the promotion (1-0).", cal=["d8c7"])
     games.append(g11)
 
@@ -1006,7 +1237,6 @@ def build_ch04_book_exercises():
         comment=(
             "EXERCISE 4-12 (1 Star / 1 Point)\n\n"
             "White must stop Black from easily promoting the h-pawn.\n"
-            "1.Kd3? loses to 1...Kxh2 2.Ke2 Kg2 -+.\n"
             "Find the deflection move!"
         ),
         csl=["Gh4", "Gf1"],
@@ -1015,6 +1245,14 @@ def build_ch04_book_exercises():
     b12 = g12.board()
     n12 = g12
 
+    # Sideline 1.Kd3?
+    v_kd3_b = b12.copy()
+    v_kd3_n, _ = add_san_move(n12, v_kd3_b, "Kd3?", "Too slow.", nags=[2])
+    v_kd3_n, _ = add_san_move(v_kd3_n, v_kd3_b, "Kxh2")
+    v_kd3_n, _ = add_san_move(v_kd3_n, v_kd3_b, "Ke2")
+    v_kd3_n, _ = add_san_move(v_kd3_n, v_kd3_b, "Kg2", "Black promotes (-+).")
+
+    # Main line 1.h4!
     n12, _ = add_san_move(n12, b12, "h4!", "1 point! Deflecting Black's king away from g2!", cal=["h2h4"], nags=[1])
     n12, _ = add_san_move(n12, b12, "Kg3")
     n12, _ = add_san_move(n12, b12, "Kd3", cal=["c4d3"])

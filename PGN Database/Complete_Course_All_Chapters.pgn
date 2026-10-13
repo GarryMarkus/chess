@@ -1531,8 +1531,6 @@ Objective: Find the forced tactical sequence! [%csl Gf3,Ge3,Re4][%cal Gf3e3] }
 [White "Kermur de Legal"]
 [Black "Saint-Brie"]
 [Result "1-0"]
-[FEN "r2qkbnr/ppp2ppp/2np4/4p2b/2B1P3/2N2N1P/PPPP1PP1/R1BQK2R w - - 0 1"]
-[SetUp "1"]
 [Annotator "Artur Yusupov / Garry Markus"]
 [Chapter "2"]
 [Section "Theory"]
@@ -1545,17 +1543,21 @@ THEORY CONCEPT: LEGAL'S MATE
 This famous combination was first discovered by Sire de Legal and now bears his name. Perhaps it is more typically the defender who sacrifices material by moving a pinned piece. Such moves are very effective and easy to overlook—after all, who expects an opponent to give away their strongest piece!
 
 Coach's Note: A rare and magnificent example of cooperation between three minor pieces. The lesson to learn from this variation is that even a pinned piece can still move, as long as it is not protecting the king! [%csl Ge5,Gf7,Gd5][%cal Nf3e5,Bc4f7,Nc3d5] }
-1. Nxe5 $3
+1. e4 e5 2. Nf3 Nc6 3. Bc4 d6 4. Nc3 Bg4 $6 { Inaccurate pin before castling. }
+5. Nxe5 $2 { Premature combination! Black refutes it immediately. } ( 5. h3
+{ Challenging the bishop. [%cal h2h3] } 5... Be6
+{ Better to develop cleanly and neutralize White's light-squared bishop. } (
+5... Bh5 $2 { Falling directly into Legal's trap! } 6. Nxe5 $3
 { The legendary queen sacrifice! Dynamic unpinning. [%csl Ge5][%cal Nf3e5] }
-1... Nxe5
-{ Better is 6...Nxe5, but White wins a clean pawn after 7.Qxh5 Nxc4 8.Qb5+! c6 9.Qxc4. }
-( 1... Bxd1 { Greedily grabbing the queen allows a brilliant forced mate! } 2.
-Bxf7+ $1 { Check! Forcing the black king forward. [%csl Rf7][%cal Bc4f7] } 2...
-Ke7 3. Nd5#
+6... Nxe5 { Better to capture the knight, but White wins a clean pawn. } ( 6...
+Bxd1 $2 { Greedily grabbing the queen allows a brilliant forced mate! } 7.
+Bxf7+ $1 { Check! Forcing the black king forward. [%csl Rf7][%cal Bc4f7] } 7...
+Ke7 8. Nd5#
 { Checkmate! The three minor pieces weave a perfect net. [%csl Re7][%cal Nc3d5,Ne5d7] }
-) 2. Qxh5 { [%cal Qd1h5] } 2... Nxc4 3. Qb5+
-{ Forking king and knight! [%cal Qh5b5] } 3... c6 4. Qxc4
-{ White remains a healthy pawn up (+-). } 1-0
+) 7. Qxh5 { [%cal Qd1h5] } 7... Nxc4 8. Qb5+
+{ Forking king and knight! [%cal Qh5b5] } 8... c6 9. Qxc4
+{ White remains a healthy pawn up with an active position (+-). } ) ) 5... Nxe5
+$1 { White loses a full piece (-+). } 1-0
 
 
 
@@ -1575,16 +1577,21 @@ Ke7 3. Nd5#
 
 { DYNAMIC UNPINNING IN MODERN PRACTICE
 
-This example by Correspondence World Champion Hans Berliner illustrates another typical dynamic unpinning sacrifice. [%csl Ge5,Gb5][%cal Nf3e5,Bf1b5] }
+This example by Correspondence World Champion Hans Berliner illustrates another typical dynamic unpinning sacrifice.
+
+Coach's Note: A common mistake beginners make when trying to execute a pin or unpin is forgetting about intermediate moves (zwischenzugs). Always calculate forcing moves like checks, captures, and threats before committing your pieces. [%csl Ge5,Gb5][%cal Nf3e5,Bf1b5] }
 1. Nxe5 $1 { Unpinning with tempo and attacking the g4 bishop! [%cal Nf3e5] }
-1... Bxd1 2. Bb5+ $1 { Intermediate check! [%cal Bf1b5] } 2... c6 3. dxc6 $1
+1... Bxd1 2. Bb5+ $1 { Intermediate check! [%cal Bf1b5] } 2... Nd7
+{ Defensive interposition. } ( 2... c6 3. dxc6 $1
 { Threatening discovered check and promotion! Black is helpless. [%cal d5c6] }
-3... a6 { If 3...a6... } ( 3... Qc7 4. cxb7+ $1
-{ Discovered check from the b5 bishop! [%cal c6b7,Bb5e8] } 4... Kd8 5. Nxf7#
+3... a6 { Alternative defense attempting to kick the bishop. } ( 3... Qc7 4.
+cxb7+ $1 { Discovered check from the b5 bishop! [%cal c6b7,Bb5e8] } 4... Nd7
+{ Desperate block. } ( 4... Kd8 5. Nxf7#
 { Checkmate! Legal's mating geometry triumphantly realized. [%csl Re8,Gb5][%cal Ne5f7] }
-) 4. c7+ { Discovered check and queen attack! [%cal c6c7] } 4... axb5 5.
-cxd8=Q+ Rxd8 6. Nxd1 { White emerges with a decisive material advantage (+-). }
-1-0
+) 5. bxa8=Q+ { White promotes with decisive advantage (+-). } ) 4. c7+
+{ Discovered check and queen attack! [%cal c6c7] } 4... axb5 5. cxd8=Q+ Kxd8 6.
+Nxd1 { White emerges with a decisive material advantage (+-). } ) 3. Bxd7+
+{ [%cal Bb5d7] } 3... Qxd7 4. Nxd7 { White wins decisive material (+-). } 1-0
 
 
 
@@ -1632,7 +1639,10 @@ Adianto detonates the kingside defense with a knight sacrifice that completely o
 1... Ng3+ $1 { Knight sacrifice shattering the pawn wall! [%cal Nh5g3] } 2.
 hxg3 hxg3+ 3. Kg1 Ke7
 { Connecting rooks and preparing the double rook sacrifice along the h-file! [%cal Ke8e7] }
-4. Qe1 0-1
+4. Rfe1 { If White tries to create an escape square on f1... } ( 4. Qe1 ) 4...
+Rh1+ $3 { The first rook sacrifice! } 5. Kxh1 Rh8+ 6. Kg1 Rh1+ $3
+{ The second rook sacrifice! } 7. Kxh1 Qh8+ 8. Kg1 Qh2+ 9. Kf1 Qh1+ 10. Bg1
+Qxg1# { Checkmate! } 0-1
 
 
 
@@ -1654,11 +1664,11 @@ hxg3 hxg3+ 3. Kg1 Ke7
 
 Black delivers the fatal rook sacrifice on h1, dragging the white king into the corridor of death. [%csl Gh1,Gh2][%cal Rh8h1,Qa8h8] }
 1... Rh1+ $3
-{ White resigned! The classic Damiano sequence follows: 6.Kxh1 Rh8+ 7.Kg1 Rh1+!! 8.Kxh1 Qh8+ 9.Kg1 Qh2#. [%csl Rh1][%cal Rh8h1] }
-2. Kxh1 Rh8+ { [%cal Rc8h8] } 3. Kg1 Rh1+ $3
-{ The second rook sacrifice! [%cal Rh8h1] } 4. Kxh1 Qh8+ { [%cal Qa8h8] } 5.
-Kg1 Qh2# { Checkmate! Damiano's mate fulfilled. [%csl Rh2,Gg3][%cal Qh8h2] }
-0-1
+{ White resigned! The classic Damiano sequence is unstoppable. [%csl Rh1][%cal Rh8h1] }
+2. Kxh1 { The refutation sequence follows: } 2... Rh8+ { [%cal Rc8h8] } 3. Kg1
+Rh1+ $3 { The second rook sacrifice! [%cal Rh8h1] } 4. Kxh1 Qh8+
+{ [%cal Qa8h8] } 5. Kg1 Qh2#
+{ Checkmate! Damiano's mate fulfilled. [%csl Rh2,Gg3][%cal Qh8h2] } 0-1
 
 
 
@@ -1678,14 +1688,16 @@ Kg1 Qh2# { Checkmate! Damiano's mate fulfilled. [%csl Rh2,Gg3][%cal Qh8h2] }
 
 { CLASSIC DAMIANO COMBINATION
 
-Black must speed up his attack! 1...Qh6? is too slow due to 2.Rxf7+ Kg8 3.Rf8+ Rxf8 4.Rxf8+ Kxf8 5.Qd8+ Kf7 6.Qd7+=.
 Black paves the way with a crucial pawn wedge before executing the rook deflection. [%csl Gg3,Gh1,Gh2][%cal g4g3,Rh8h1,Qe3h6] }
-1... g3 $1 { Pawn thrust threatening mate on h2 or f2! [%cal g4g3] } 2. Rf1
-Rh1+ $3 { The stunning rook deflection sacrifice! [%csl Rh1][%cal Rh8h1] } 3.
-Kxh1 Qh6+ { The queen enters along the open h-file with check! [%cal Qe3h6] }
-4. Kg1 Qh2#
+1... g3 $1 { Pawn thrust threatening mate on h2 or f2! [%cal g4g3] } 2. Rf1 Qh6
+$2
+{ Black must speed up his attack! Attempting to bring the queen directly is too slow. }
+( 2... Rh1+ $3
+{ The stunning rook deflection sacrifice! [%csl Rh1][%cal Rh8h1] } 3. Kxh1 Qh6+
+{ The queen enters along the open h-file with check! [%cal Qe3h6] } 4. Kg1 Qh2#
 { Checkmate! Damiano's mate supported by the g3 wedge pawn. [%csl Rh2,Gg3][%cal Qh6h2] }
-0-1
+) 3. Rxf7+ { [%cal Rf2f7] } 3... Kg8 4. Rf8+ { [%cal Rf7f8] } 4... Rxf8 5.
+Rxf8+ Kxf8 6. Qd8+ Kf7 7. Qd7+ { White secures perpetual check (=). } 0-1
 
 
 
@@ -1696,8 +1708,6 @@ Kxh1 Qh6+ { The queen enters along the open h-file with check! [%cal Qe3h6] }
 [White "N.N."]
 [Black "Gioachino Greco"]
 [Result "0-1"]
-[FEN "r1b2rk1/pppp1ppp/8/2b1P3/2B3nq/5N2/PP3PPP/RNBQR1K1 b - - 0 1"]
-[SetUp "1"]
 [Annotator "Artur Yusupov / Garry Markus"]
 [Chapter "2"]
 [Section "Theory"]
@@ -1706,23 +1716,32 @@ Kxh1 Qh6+ { The queen enters along the open h-file with check! [%cal Qe3h6] }
 { THEORY CONCEPT: GRECO'S MATE
 
 Recorded by Gioachino Greco in 1620. A classic combination showcasing the coordinated power of the c5-bishop, g4-knight, and h4-queen. [%csl Gf2,Gg1,Gh1][%cal Qh4f2,Qg1f2,Bc5f2] }
-1... Qxf2+ $1
-{ Queen sacrifice forcing the king into the corner! [%cal Qh4f2] } 2. Kh1 Qg1+
-$3 { The queen sacrifice deflecting the rook! [%csl Rg1][%cal Qf2g1] } 3. Rxg1
-Nf2# { Smothered checkmate! A true immortal miniature. [%csl Rh1][%cal Ng4f2] }
-0-1
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. O-O Nf6 5. d3
+{ Safer is to solidify the center with the d-pawn. } ( 5. Re1 O-O 6. c3 Nxe4 $1
+{ A stronger central break. } ( 6... Qe7 7. h3
+{ Alternative test of Black's intentions. } ( 7. d4 exd4 8. cxd4
+{ Recapturing with the c-pawn is better. } ( 8. e5 Ng4 9. cxd4 Nxd4 $1
+{ A lovely deflecting sacrifice! } 10. Nxd4 Qh4
+{ Greco has achieved his dream attacking setup! [%cal Qe7h4] } 11. Be3
+{ More resilient defense. } ( 11. Nf3 { Reaching Diagram 2-7. } 11... Qxf2+ $1
+{ Queen sacrifice forcing the king into the corner! [%cal Qh4f2] } 12. Kh1 Qg1+
+$3 { The queen sacrifice deflecting the knight! [%csl Rg1][%cal Qf2g1] } 13.
+Nxg1 Nf2#
+{ Smothered checkmate! A true immortal miniature. [%csl Rh1][%cal Ng4f2] } )
+11... Qxh2+ 12. Kf1 Qh1+ 13. Ke2 Qxg2 { Black maintains a winning assault. } )
+8... Bb4 9. Nc3 { White keeps a slight advantage (+/-). } ) 7... Bxf2+ 8. Kxf2
+Qc5+ 9. d4 Qxc4 10. Bg5 { Unclear tactical struggle. } ) 7. Rxe4 d5
+{ Forking bishop and rook! } ) 0-1
 
 
 
-[Event "Chapter 02: Mating Motifs 2 - Greco's Mate (Example 2)"]
+[Event "Chapter 02: Mating Motifs 2 - Greco's Mate (The Attack)"]
 [Site "Europe"]
-[Date "1900.??.??"]
+[Date "1620.??.??"]
 [Round "2.08"]
-[White "Master"]
-[Black "Amateur"]
+[White "Gioachino Greco"]
+[Black "N.N."]
 [Result "1-0"]
-[FEN "r1bqk2r/ppp2ppp/2n5/3p4/2BPn3/2P2N2/P4PPP/R1BQR1K1 w kq - 0 1"]
-[SetUp "1"]
 [Annotator "Artur Yusupov / Garry Markus"]
 [Chapter "2"]
 [Section "Theory"]
@@ -1731,21 +1750,28 @@ Nf2# { Smothered checkmate! A true immortal miniature. [%csl Rh1][%cal Ng4f2] }
 { GRECO'S MATE: SACRIFICE AND LAUNCH
 
 White unleashes a thematic exchange sacrifice to rapidly mobilize pieces against the enemy king. [%csl Ge4,Gg5,Gh5][%cal Re1e4,Nf3g5,Qd1h5] }
-1. Rxe4+ $5
-{ Risky exchange sacrifice that sparks a decisive attack! [%cal Re1e4] } 1...
-dxe4 2. Ng5 $1 { Attacking f7 and preparing Qh5! [%cal Nf3g5] } 2... O-O
-{ Castling directly into the mating attack! 12...Ne5 was correct. } 3. Qh5
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6
+{ Developing the kingside knight is better. } ( 4... d6 5. d4 exd4 6. cxd4 Bb4+
+7. Nc3 Nf6 8. Bg5 $5 { Developing the bishop with an active pin is stronger. }
+( 8. O-O Bxc3 9. bxc3 Nxe4 10. Re1 d5 { Reaching Diagram 2-8. } 11. Qb3
+{ Alternative approach. } ( 11. Rxe4+ $5
+{ Risky exchange sacrifice that sparks a decisive attack! Fortune favoured the brave. [%cal Re1e4] }
+11... dxe4 12. Ng5 $1 { Attacking f7 and preparing Qh5! [%cal Nf3g5] } 12...
+Ne5 $1 { The correct move, forcing White to prove compensation. } ( 12... O-O
+$2
+{ Castling directly into the mating attack! Centralizing the knight was correct. }
+13. Qh5
 { Reaching Diagram 2-9. Threatening both f7 and h7! [%cal Qd1h5,Qh5h7,Qh5f7] }
-1-0
+) ) 11... O-O 12. Bxd5 Na5 { Equal game (=). } ) ) 1-0
 
 
 
 [Event "Chapter 02: Mating Motifs 2 - Greco's Mate (The Finish)"]
 [Site "Europe"]
-[Date "1900.??.??"]
+[Date "1620.??.??"]
 [Round "2.09"]
-[White "Master"]
-[Black "Amateur"]
+[White "Gioachino Greco"]
+[Black "N.N."]
 [Result "1-0"]
 [FEN "r1bq1rk1/ppp2ppp/2n5/6NQ/2BPp3/2P5/P4PPP/R1B3K1 b - - 0 1"]
 [SetUp "1"]
@@ -1757,10 +1783,13 @@ dxe4 2. Ng5 $1 { Attacking f7 and preparing Qh5! [%cal Nf3g5] } 2... O-O
 { GRECO'S MATE: INESCAPABLE MATING NET
 
 Black has no sensible defence left. The f7- and h7-squares cannot both be protected at the same time. [%csl Gh7,Gf7][%cal Qh5h7,Ng5f7,Bc4f7] }
-1... h6 2. Nxf7 { [%cal Ng5f7] } 2... Qf6 3. Nxh6+
-{ Discovered check! [%cal Nf7h6] } 3... Kh8 4. Nf7+ { [%cal Nh6f7] } 4... Kg8
-5. Qh8# { Checkmate! Greco's motif perfectly realized. [%csl Rg8][%cal Qh5h8] }
-1-0
+1... h6 2. Bxf7+ { Alternative capture. } ( 2. Nxf7 { [%cal Ng5f7] } 2... Rxf7
+{ Defensive sacrifice. } ( 2... Qf6 3. Nxh6+ { Discovered check! [%cal Nf7h6] }
+3... Kh8 4. Nf7+ { [%cal Nh6f7] } 4... Kg8 5. Qh8#
+{ Checkmate! Greco's motif perfectly realized. [%csl Rg8][%cal Qh5h8] } ) 3.
+Bxf7+ Kh8 ( 3... Kf8 4. Ba3+ Ne7 5. Bb3 Qe8 6. Qd5
+{ The threat of Qg8# decides (+-). } ) 4. Bxh6 { White wins decisively (+-). }
+) 2... Rxf7 3. Nxf7 { White has a clear advantage (+/-). } 1-0
 
 
 
@@ -1783,13 +1812,17 @@ Black has no sensible defence left. The f7- and h7-squares cannot both be protec
 First studied by Giambattista Lolli in 1763. It features an advanced pawn on f6 (or f3) wedged into the enemy castled shelter, serving as an anchor for the queen or rook to deliver mate on g7 or h7. [%csl Gf6,Gh6,Gg7][%cal Qf4h6,Nf3g5,Qh6g7] }
 1. Qh6 $1
 { Invading the weakened dark squares around the black king! [%cal Qf4h6] } 1...
-Rg8 2. Nf3 $1
-{ The knight joins the assault. 2.Rc3 would be refuted by 2...e5!. [%cal Nd4f3] }
-2... Qh5 { Black queen seeks to defend along the h-file. } 3. Ng5 $3
+Rg8 2. Rc3 { Premature rook lift. } ( 2. Nf3 $1
+{ The knight joins the assault. An immediate rook lift would be refuted by a central pawn thrust. [%cal Nd4f3] }
+2... g5 { Desperate attempt to block. } ( 2... Qh5
+{ Black queen seeks to defend along the h-file. } 3. Ng5 $3
 { Spectacular sacrifice! Threatening Nxf7#. [%csl Rg5][%cal Nf3g5] } 3... Qxh6
 4. Nxf7#
 { Checkmate! The knight delivers mate thanks to the f6 wedge pawn. [%csl Rh8,Gf6][%cal Nd4f7] }
-1-0
+) 3. h4 $1 Rg6 { If Black attacks the queen... } ( 3... Qf5 4. hxg5 e5 5. g6
+Qxg6 6. Ng5 Qd3 7. Qxh7+ $3 Qxh7 8. Nxf7# { Checkmate! } ) 4. Qf8+ Rg8 5. Qxf7
+{ White wins decisively (+-). } ) 2... e5
+{ Black refutes White's attack with a timely central thrust. } 1-0
 
 
 
@@ -1810,11 +1843,14 @@ Rg8 2. Nf3 $1
 { THEORY CONCEPT: BLACKBURNE'S MATE
 
 Named after the great British attacking player Joseph Henry Blackburne. A knight and two bishops coordinate to execute checkmate against a castled king whose rook has moved. [%csl Gg7,Gh7,Gf6][%cal Bf6g7,Qh6h7,Rf3h3] }
-1. Bxg7+ $1 { Shattering Black's king fortress! [%cal Bf6g7] } 1... Rxg7 2. f6
-$1 { Cutting off the black queen's defense! [%cal f5f6] } 2... Rg8 3. Qxh7+ $3
-{ The decisive queen sacrifice opening the h-file! White forces Rh3#. [%csl Rh7][%cal Qh6h7] }
-3... Kxh7 4. Rh3+ { [%cal Rf3h3] } 4... Rh4 5. Rxh4#
-{ Checkmate along the open h-file! [%csl Rh7][%cal Rh3h4] } 1-0
+1. dxe4 { Capturing the rook is also winning. } ( 1. Rh3 $4
+{ Blunder! Black counters with checkmate. } 1... Re1+ $1 2. Rxe1 Qxg2#
+{ Black checkmates! } ) ( 1. Bxg7+ $1
+{ Shattering Black's king fortress! [%cal Bf6g7] } 1... Rxg7 2. f6 $1
+{ Cutting off the black queen's defense! [%cal f5f6] } 2... Rg8 3. Qxh7+ $3
+{ The decisive queen sacrifice opening the h-file! Black resigned. [%csl Rh7][%cal Qh6h7] }
+3... Kxh7 { The forced mating sequence follows: } 4. Rh3+ { [%cal Rf3h3] } 4...
+Rh4 5. Rxh4# { Checkmate along the open h-file! [%csl Rh7][%cal Rh3h4] } ) 1-0
 
 
 
@@ -1834,12 +1870,19 @@ $1 { Cutting off the black queen's defense! [%cal f5f6] } 2... Rg8 3. Qxh7+ $3
 
 { YUSUPOV'S DOUBLE-BISHOP ATTACK
 
-White uncorks a queen sacrifice based on Blackburne's mating geometry. If 1...gxh5 2.Bxh7#, and if 1...Nxg5 2.Qh8#! [%csl Gh5,Gh7,Gg6][%cal Qh4h5,Bd3h7,Bb2g7] }
+White uncorks a queen sacrifice based on Blackburne's mating geometry. [%csl Gh5,Gh7,Gg6][%cal Qh4h5,Bd3h7,Bb2g7] }
 1. Qxh5 $3
 { Queen sacrifice! Black cannot capture the queen due to Bxh7# or Qh8#. [%csl Rh5][%cal Qh4h5] }
-1... Bxg5 2. Bxg6 $1 { Second sacrifice opening the kingside! [%cal Bd3g6] }
-2... f6 3. f4 $1
-{ White consolidates the assault with a decisive advantage (+-). } 1-0
+1... gxh5 { If Black captures the queen... } ( 1... Nxg5
+{ If Black captures the knight... } 2. Qh8#
+{ Checkmate on the back rank! [%csl Rh8][%cal Qh5h8] } ) ( 1... Bxg5 2. Bxg6 $1
+{ Second sacrifice opening the kingside! [%cal Bd3g6] } 2... f6 3. f4 Qg7 4.
+fxg5 Nxg5 5. h4 Nh7 { If Black retreats the knight... } ( 5... Ne4 6. Bxe4 dxe4
+7. Rf4 $1 { Threatening Rg4. Black resigned. [%cal Rf1f4] } 7... Qh7
+{ Black's best defense... } 8. Qxh7+ Kxh7 9. Rd7+
+{ White wins decisive material (+-). } ) 6. Rd4 $1 f5 7. Bxh7+ Qxh7 8. Rg4+ $1
+fxg4 9. Qg5+ { White has a decisive advantage (+-). } ) 2. Bxh7#
+{ Checkmate with the light-squared bishop! [%csl Rh7][%cal Bd3h7] } 1-0
 
 
 
@@ -1860,10 +1903,14 @@ White uncorks a queen sacrifice based on Blackburne's mating geometry. If 1...gx
 { BLACKBURNE'S MATE: PURE GEOMETRY
 
 White exploits the diagonal coordination between the b2-bishop and kingside knights. [%csl Gh7,Gh6,Gg4][%cal Ne5g4,Qh3h5,Ng4h6] }
-1. Ng4 $1 { Threatening Qxh7#! If 1...Nxg4 2.Qxh7#. [%cal Ne5g4] } 1... Nh5 2.
-Qxh5 $3 { Stunning queen sacrifice! [%csl Rh5][%cal Qh3h5] } 2... gxh5 3. Nh6+
-{ Blackburne's checkmate! The bishop on b2 controls the long diagonal. [%csl Rh8,Gb2][%cal Ng4h6] }
-1-0
+1. Ng4 $1 { Threatening Qxh7#! [%cal Ne5g4] } 1... Nxg4 $2
+{ Greedy capture loses immediately. } ( 1... Nh5 2. Qxh5 $3
+{ Stunning queen sacrifice! [%csl Rh5][%cal Qh3h5] } 2... Bxg5
+{ Alternative defense. } ( 2... gxh5 3. Nh6+ $1
+{ Blackburne's checkmate! Black resigned. [%csl Rh8,Gb2][%cal Ng4h6] } 3...
+Nxh6 { If Black captures the knight... } 4. Bxh7#
+{ Checkmate! The bishop delivers mate on h7. [%csl Rh7,Gb2][%cal Bb1h7] } ) 3.
+Qxg5 { White has a decisive advantage (+-). } ) 2. Qxh7# { Checkmate! } 1-0
 
 
 
@@ -1874,7 +1921,7 @@ Qxh5 $3 { Stunning queen sacrifice! [%csl Rh5][%cal Qh3h5] } 2... gxh5 3. Nh6+
 [White "H. Pillsbury"]
 [Black "F. Lee"]
 [Result "1-0"]
-[FEN "r4rk1/p1pn1p1p/1p3p1B/8/3P4/4P3/PP3PqP/R2QK2R w - - 0 1"]
+[FEN "r4rk1/p1pn1p1p/1p3p1B/8/3P4/4P3/PP3PqP/R2QK2R w KQ - 0 1"]
 [SetUp "1"]
 [Annotator "Artur Yusupov / Garry Markus"]
 [Chapter "2"]
@@ -1884,11 +1931,16 @@ Qxh5 $3 { Stunning queen sacrifice! [%csl Rh5][%cal Qh3h5] } 2... gxh5 3. Nh6+
 { THEORY CONCEPT: PILLSBURY'S MATE
 
 Named after Harry Nelson Pillsbury. A rook delivers mate on the open g-file (or h-file), with a bishop cutting off the king's retreat along the long diagonal. [%csl Gf3,Gg1,Gh8][%cal Qd1f3,Ra1g1,Bh6g7] }
-1. Qf3 $3 { Brilliant deflecting queen sacrifice! [%csl Rf3][%cal Qd1f3] } 1...
-Qxf3 2. Rg1+ $1 { The open g-file is claimed! [%cal Rh1g1] } 2... Kh8 3. Bg7+
+1. Kd2 { Alternative winning plan. } ( 1. Qf3 $3
+{ Brilliant deflecting queen sacrifice! [%csl Rf3][%cal Qd1f3] } 1... Qg6
+{ Attempting to flee. } ( 1... Qxf3 2. Rg1+ $1
+{ The open g-file is claimed! [%cal Rh1g1] } 2... Kh8 3. Bg7+
 { Driving the king into the corner. [%cal Bh6g7] } 3... Kg8 4. Bxf6+
 { Discovered check! [%cal Bg7f6] } 4... Qg4 5. Rxg4#
-{ Pillsbury's checkmate! Textbook execution. [%csl Rh8,Gf6][%cal Rg1g4] } 1-0
+{ Pillsbury's checkmate! Textbook execution. [%csl Rh8,Gf6][%cal Rg1g4] } ) 2.
+Bxf8 Rxf8 3. O-O-O
+{ White is a clean exchange up with complete domination (+-). } ) 1... Qxf2+ 2.
+Kc3 { White threatens both Qg4+ and Rg1+ with a decisive attack. } 1-0
 
 
 
@@ -1910,9 +1962,12 @@ Qxf3 2. Rg1+ $1 { The open g-file is claimed! [%cal Rh1g1] } 2... Kh8 3. Bg7+
 
 Sometimes mating motifs do not lead to immediate mate, but force a decisive win of material. [%csl Gf3,Gg2,Gg5][%cal Ne5f3,Qe7g5,Bh5f3] }
 1... Nf3+ $3 { Knight sacrifice ripping open the white king! [%cal Ne5f3] } 2.
-gxf3 Qg5+ { [%cal Qe7g5] } 3. Ng2 h3 $1
-{ Piling on the pressure! White loses a full piece. [%cal h4h3] } 4. Qxg7+ Qxg7
-5. Bxg7 hxg2 $1 { Black wins decisive material (-+). } 0-1
+gxf3 Qg5+ { [%cal Qe7g5] } 3. Kh1 { If White steps into the corner... } ( 3.
+Ng2 h3 $1 { Piling on the pressure! White loses a full piece. [%cal h4h3] } 4.
+Qxg7+ Qxg7 5. Bxg7 hxg2 $1
+{ Black wins decisive material (-+). White resigned. } 6. Bxf8
+{ If White takes the rook... } 6... gxf1=Q+ 7. Kxf1 Kxf8
+{ Black is a clean piece ahead (-+). } ) 3... Bxf3+ { Checkmate on f3! } 0-1
 
 
 
@@ -1938,10 +1993,10 @@ Difficulty: ★ | Award: 1 point
 To Move: White
 
 Prompt: White to move. Win using Pillsbury's motif! (Difficulty: ★) [%csl Gf3,Gg1][%cal Qd1f3,Rh1g1] }
-1. Qf3
-{ 1.Qf3!! deflecting the black queen! (Not 1.Rf1? Ba6 =+). [%csl Rf3][%cal Qd1f3] }
-1... Qxf3 ( 1... Qg6 { Stubborn try. } 2. Kd2 Qh6+ 3. Kc3 Re8 4. Rag1+ Kf8 5.
-Bg7+ Qxg7 6. Rxg7 Kxg7 7. Qxc6 { Decisive advantage (+-). } ) 2. Rg1+
+1. Qf3 { Deflecting the black queen! [%csl Rf3][%cal Qd1f3] } ( 1. Rf1
+{ Mistake. [%cal Rh1f1] } 1... Ba6 { Black equals (=+). [%cal Bc8a6] } ) 1...
+Qxf3 ( 1... Qg6 { Stubborn try. } 2. Kd2 Qh6+ 3. Kc3 Re8 4. Rag1+ Kf8 5. Bg7+
+Qxg7 6. Rxg7 Kxg7 7. Qxc6 { Decisive advantage (+-). } ) 2. Rg1+
 { Pinning and winning the queen, leading to mate! (1 point) [%csl Rg1,Gf6][%cal Rh1g1] }
 *
 
@@ -1970,8 +2025,10 @@ To Move: White
 
 Prompt: White to move. Find Greco's mating sequence! (Difficulty: ★) [%csl Gg5,Gh7][%cal Ne4g5,Qh5h7] }
 1. Ng5 { Threatening Qxh7# and Qh5#. [%csl Gh7][%cal Ne4g5] } 1... h6 2. Qg6
-{ Black resigned on account of 2...hxg5 3.Qh5# or 2...Qxc4+ 3.Rxc4 hxg5 4.h4!+-. (1 point) [%csl Rg6,Gh7][%cal Qh5g6] }
-*
+{ Black resigned on account of unavoidable mate. (1 point) [%csl Rg6,Gh7][%cal Qh5g6] }
+( 2. Nf7+ { Not so convincing. [%cal Ng5f7] } 2... Rxf7 3. Qxf7 Nc6
+{ Black has counterplay (=+). } ) 2... hxg5 ( 2... Qxc4+ 3. Rxc4 hxg5 4. h4
+{ Decisive advantage (+-). } ) 3. Qh5# { Checkmate! [%csl Rh5][%cal Qg6h5] } *
 
 
 
@@ -1998,7 +2055,9 @@ To Move: Black
 
 Prompt: Black to move. Spot the Damiano finish! (Difficulty: ★) [%csl Gh8,Gh1,Gh2][%cal Rf8h8,Rh8h1] }
 1... Rh8+ { Checking down the h-file! [%cal Rf8h8] } 2. Kg1 Rh1+
-{ White resigned in view of 3.Kxh1 Rh8+ 4.Kg1 Rh1+!! 5.Kxh1 Qh8+ 6.Kg1 Qh2#. (1 point) [%csl Rh1][%cal Rh8h1] }
+{ White resigned! (1 point) [%csl Rh1][%cal Rh8h1] } 3. Kxh1 Rh8+
+{ [%cal Rd8h8] } 4. Kg1 Rh1+ { Second rook sacrifice! [%csl Rh1][%cal Rh8h1] }
+5. Kxh1 Qh8+ { [%cal Qb8h8] } 6. Kg1 Qh2# { Checkmate! [%csl Rh2][%cal Qh8h2] }
 *
 
 
@@ -2025,11 +2084,14 @@ Difficulty: ★★ | Award: 2 points
 To Move: White
 
 Prompt: White to move. Prepare the unstoppable assault! (Difficulty: ★★) [%csl Gf4,Gh6,Gf6][%cal Rf1f4,Qg5h6] }
-1. Rf4
-{ Preparing Rh4 and Qxh7+ followed by Qh4#! 1.Qh6 Rg8 2.Rf4 g5! only gives 1 point. [%csl Gf4,Gh4][%cal Rf1f4] }
-1... Qc2 { Best defence. } 2. Qh6
-{ Paul Keres resigned in view of 2...Qxb1+ 3.Kh2 Rg8 4.Qxh7+! Kxh7 5.Rh4#. (2 points) [%csl Rh6,Gh7][%cal Qg5h6] }
-*
+1. Rf4 { Preparing Rh4 and Qxh7+ followed by Qh4#! [%csl Gf4,Gh4][%cal Rf1f4] }
+( 1. Qh6 { Premature attack. [%cal Qg5h6] } 1... Rg8 2. Rf4 g5
+{ Black wards off White's threats. } ) 1... Qc2 { Best defence. } ( 1... Rg8
+{ Alternative defence. } 2. Rh4
+{ Threatening Qxh7+ followed by Qh4#. [%cal Rf4h4] } ) 2. Qh6
+{ Paul Keres resigned! (2 points) [%csl Rh6,Gh7][%cal Qg5h6] } 2... Qxb1+ 3.
+Kh2 Rg8 4. Qxh7+ { Queen sacrifice! [%csl Rh7][%cal Qh6h7] } 4... Kxh7 5. Rh4#
+{ Checkmate! [%csl Rh4][%cal Rf4h4] } *
 
 
 
@@ -2040,7 +2102,7 @@ Prompt: White to move. Prepare the unstoppable assault! (Difficulty: ★★) [%c
 [White "White to move"]
 [Black "Blackburne's mate"]
 [Result "*"]
-[FEN "1rb1nrk1/5p1p/p1q1p1p1/1pbp2N1/2P2P2/PP1BP3/1B4PP/1R1QK2R w - - 0 1"]
+[FEN "1rb1nrk1/5p1p/p1q1p1p1/1pbp2N1/2P2P2/PP1BP3/1B4PP/1R1QK2R w K - 0 1"]
 [SetUp "1"]
 [Annotator "Artur Yusupov / Garry Markus"]
 [Chapter "2"]
@@ -2055,10 +2117,10 @@ Difficulty: ★ | Award: 1 point
 To Move: White
 
 Prompt: White to move. Strike decisively with Blackburne's motif! (Difficulty: ★) [%csl Gh5,Gh7][%cal Qd1h5,Bd3h7] }
-1. Qh5
-{ Threatening Qxh7#. If 1...Nf6 2.Bxf6 +-; if 1...h6 2.Qxh6 +-. [%csl Rh5,Gh7][%cal Qd1h5] }
-1... gxh5 2. Bxh7#
-{ Blackburne's checkmate! (1 point) [%csl Rh8,Gb2][%cal Bd3h7] } *
+1. Qh5 { Threatening Qxh7#. [%csl Rh5,Gh7][%cal Qd1h5] } 1... gxh5 ( 1... Nf6
+{ Defensive try. } 2. Bxf6 { Decisive advantage (+-). [%cal Bb2f6] } ) ( 1...
+h6 { Defensive try. } 2. Qxh6 { Decisive advantage (+-). [%cal Qh5h6] } ) 2.
+Bxh7# { Blackburne's checkmate! (1 point) [%csl Rh8,Gb2][%cal Bd3h7] } *
 
 
 
@@ -2069,7 +2131,7 @@ Prompt: White to move. Strike decisively with Blackburne's motif! (Difficulty: �
 [White "White to move"]
 [Black "Damiano's mate"]
 [Result "*"]
-[FEN "r1bq1rk1/pp1pb1p1/2n1p3/4P1P1/3P4/2P5/P4PP1/R1BQK2R w - - 0 1"]
+[FEN "r1bq1rk1/pp1pb1p1/2n1p3/4P1P1/3P4/2P5/P4PP1/R1BQK2R w KQ - 0 1"]
 [SetUp "1"]
 [Annotator "Artur Yusupov / Garry Markus"]
 [Chapter "2"]
@@ -2085,9 +2147,10 @@ To Move: White
 
 Prompt: White to move. Rip open the h-file for checkmate! (Difficulty: ★) [%csl Gh8,Gh5,Gg6][%cal Rh1h8,Qd1h5] }
 1. Rh8+
-{ 1.Rh8+!! forces 1...Kxh8 2.Qh5+ Kg8 3.g6 followed by 4.Qh7#. (1 point) [%csl Rh8][%cal Rh1h8] }
-1... Kxh8 2. Qh5+ { [%cal Qd1h5] } 2... Kg8 3. g6
-{ Threatening Qh7#. [%csl Gg6][%cal g5g6] } 3... Re8 4. Qh7+
+{ Brilliant deflection rook sacrifice! (1 point) [%csl Rh8][%cal Rh1h8] } 1...
+Kxh8 ( 1... Kf7 2. Qh5+ { [%cal Qd1h5] } 2... g6 3. Qh7+ { [%cal Qh5h7] } 3...
+Ke8 4. Qxg6# { Checkmate! [%csl Re8][%cal Qh7g6] } ) 2. Qh5+ { [%cal Qd1h5] }
+2... Kg8 3. g6 { Threatening Qh7#. [%csl Gg6][%cal g5g6] } 3... Re8 4. Qh7+
 { Checkmate! [%csl Rh7][%cal Qh5h7] } *
 
 
@@ -2099,7 +2162,7 @@ Prompt: White to move. Rip open the h-file for checkmate! (Difficulty: ★) [%cs
 [White "White to move"]
 [Black "Greco's mate"]
 [Result "*"]
-[FEN "r1bqk2r/ppp1nppp/2np4/2b1p3/2B1P3/2NP1N2/PPP2PPP/R1BQK2R w - - 0 1"]
+[FEN "r1bqk2r/ppp1nppp/2np4/2b1p3/2B1P3/2NP1N2/PPP2PPP/R1BQK2R w KQkq - 0 1"]
 [SetUp "1"]
 [Annotator "Artur Yusupov / Garry Markus"]
 [Chapter "2"]
@@ -2114,9 +2177,12 @@ Difficulty: ★ | Award: 1 point
 To Move: White
 
 Prompt: White to move. Find the aggressive attacking jump! (Difficulty: ★) [%csl Gg5,Gf7][%cal Nf3g5,Bc4f7] }
-1. Ng5
-{ Targeting f7 and h7! If 1...0-0 2.Qh5 h6 3.Nxf7 winning. (1 point) [%csl Gg5,Gf7][%cal Nf3g5] }
-*
+1. Ng5 { Targeting f7 and h7! (1 point) [%csl Gg5,Gf7][%cal Nf3g5] } 1... O-O (
+1... d5 2. exd5 { [%cal e4d5] } 2... Na5 3. Bb5+ { [%cal Bc4b5] } 3... c6 4.
+dxc6 { [%cal d5c6] } 4... bxc6 5. Qe2
+{ White has a decisive advantage (+-). [%cal Qd1e2] } ) 2. Qh5 { [%cal Qd1h5] }
+2... h6 3. Nxf7 { [%cal Ng5f7] } 3... Rxf7 4. Bxf7+
+{ White wins decisive material (+-). [%cal Bc4f7] } *
 
 
 
@@ -2142,8 +2208,8 @@ Difficulty: ★★ | Award: 2 points
 To Move: Black
 
 Prompt: Black to move. Beautiful queen sacrifice! (Difficulty: ★★) [%csl Gf3,Gg2][%cal Qf6f3,Re5g5] }
-1... Qf3
-{ Threatening Qg2#! 1...Bxg2 is not as clean. [%csl Rf3,Gg2][%cal Qf6f3] } 2.
+1... Qf3 { Threatening Qg2#! [%csl Rf3,Gg2][%cal Qf6f3] } ( 1... Bxg2
+{ Not as clean. [%cal Bb7g2] } 2. f4 { White defends (+-). [%cal f2f4] } ) 2.
 gxf3 Rg5+ { Check along the open g-file! [%cal Re5g5] } 3. Kh1 Bxf3#
 { Checkmate! Pillsbury's mate executed. (2 points) [%csl Rh1,Gb7][%cal Bb7f3] }
 *
@@ -2173,9 +2239,10 @@ To Move: White
 
 Prompt: White to move. Unstoppable mating combination! (Difficulty: ★★) [%csl Gh5,Gh7][%cal Qd1h5,Bd3h7] }
 1. Qxh5
-{ Queen sacrifice! If 1...Bxe5 2.Qxh7#; if 1...h6 2.Qxg6 +-; if 1...gxh5 2.Bxh7+ Kh8 3.Ng6#. (2 points) [%csl Rh5,Gh7][%cal Qd1h5] }
-1... gxh5 { If Black captures the queen... } 2. Bxh7+ { [%cal Bd3h7] } 2... Kh8
-3. Ng6# { Blackburne's mate! [%csl Rh8][%cal Ne5g6] } *
+{ Queen sacrifice! Black resigned. (2 points) [%csl Rh5,Gh7][%cal Qd1h5] } 1...
+gxh5 ( 1... Bxe5 2. Qxh7# { Checkmate! [%csl Rh7][%cal Qh5h7] } ) ( 1... h6 2.
+Qxg6 { Decisive advantage (+-). [%cal Qh5g6] } ) 2. Bxh7+ { [%cal Bd3h7] } 2...
+Kh8 3. Ng6# { Blackburne's mate! [%csl Rh8][%cal Ne5g6] } *
 
 
 
@@ -2186,7 +2253,7 @@ Prompt: White to move. Unstoppable mating combination! (Difficulty: ★★) [%cs
 [White "White to move"]
 [Black "Legal's mate"]
 [Result "*"]
-[FEN "r2qkb1r/pp2nppp/3p4/2pNp1B1/2BnP1b1/3P1N2/PPP2PPP/R2QK2R w - - 0 1"]
+[FEN "r2qkb1r/pp2nppp/3p4/2pNp1B1/2BnP1b1/3P1N2/PPP2PPP/R2QK2R w KQkq - 0 1"]
 [SetUp "1"]
 [Annotator "Artur Yusupov / Garry Markus"]
 [Chapter "2"]
@@ -2201,9 +2268,13 @@ Difficulty: ★★ | Award: 2 points
 To Move: White
 
 Prompt: White to move. Find the unpinning tactic! (Difficulty: ★★) [%csl Ge5,Gf6,Gf7][%cal Nf3e5,Nd5f6,Bc4f7] }
-1. Nxe5
-{ 1.Nxe5! (Equally good is 1.Nxd4! Bxd1 2.Bb5+). [%csl Ge5][%cal Nf3e5] } 1...
-Bxd1 2. Nf6+
+1. Nxe5 { The classic unpinning sacrifice! [%csl Ge5][%cal Nf3e5] } ( 1. Nxd4
+{ Equally good unpinning knight move. [%cal Nf3d4] } 1... Bxd1 2. Bb5+
+{ [%cal Bc4b5] } 2... Qd7 3. Bxd7+ { [%cal Bb5d7] } 3... Kxd7 4. Bxe7
+{ [%cal Bg5e7] } 4... Bxe7 5. Kxd1
+{ White wins decisive material (+-). [%cal Ke1d1] } ) 1... Bxd1 ( 1... dxe5
+{ More stubborn defense. } 2. Qxg4 { [%cal Qd1g4] } 2... Qd7
+{ White has an extra pawn in the endgame (+-). } ) 2. Nf6+
 { Intermediate check forcing open the king! [%csl Rf6][%cal Nd5f6] } 2... gxf6
 3. Bxf7#
 { Checkmate! Legal's motif triumphantly realized. (2 points) [%csl Re8][%cal Bc4f7] }
@@ -2234,9 +2305,11 @@ To Move: White
 
 Prompt: White to move. Calculate the decisive breakthrough! (Difficulty: ★★) [%csl Gf6,Gg5,Gf7][%cal Nd1f3,Nf3g5] }
 1. Nf3 { The knight races toward g5! (1 point) [%csl Gf3,Gg5][%cal Nd1f3] }
-1... Qf8 2. Ng5
-{ Black resigned, due to 2...Qxh6 3.Nxf7#. (2 points) [%csl Rg5,Gf7][%cal Nf3g5] }
-*
+1... Qf8 ( 1... g5 2. Nxg5 { [%cal Nf3g5] } 2... Rxg5 3. Qxg5
+{ Decisive advantage (+-). [%cal Qh6g5] } ) 2. Ng5
+{ Black resigned, in view of unstoppable mate. (2 points) [%csl Rg5,Gf7][%cal Nf3g5] }
+2... Qxh6 ( 2... Qe8 3. Qxh7# { Checkmate! [%csl Rh7][%cal Qh6h7] } ) 3. Nxf7#
+{ Lolli's checkmate! [%csl Rh8][%cal Ng5f7] } *
 
 
 
@@ -2247,7 +2320,7 @@ Prompt: White to move. Calculate the decisive breakthrough! (Difficulty: ★★)
 [White "Black to move"]
 [Black "Legal's mate"]
 [Result "*"]
-[FEN "r1bn1rk1/ppp1q1pp/1b1p1n2/3Pp1B1/4N2N/2P4P/PP2BPP1/R2QK2R b - - 0 1"]
+[FEN "r1bn1rk1/ppp1q1pp/1b1p1n2/3Pp1B1/4N2N/2P4P/PP2BPP1/R2QK2R b KQ - 0 1"]
 [SetUp "1"]
 [Annotator "Artur Yusupov / Garry Markus"]
 [Chapter "2"]
@@ -2262,9 +2335,10 @@ Difficulty: ★★ | Award: 2 points
 To Move: Black
 
 Prompt: Black to move. Find the unpinning combination! (Difficulty: ★★) [%csl Ge4,Gf2,Gg3][%cal Nf6e4,Bb6f2,Ne4g3] }
-1... Nxe4
-{ Unpinning knight sacrifice! (Not 1...Bxf2+? due to 2.Nxf2 +-). [%csl Ge4][%cal Nf6e4] }
-2. Bxe7 Bxf2+ { Forcing the king! [%cal Bb6f2] } 3. Kf1 Ng3#
+1... Nxe4 { Unpinning knight sacrifice! [%csl Ge4][%cal Nf6e4] } ( 1... Bxf2+
+{ Premature check. [%cal Bb6f2] } 2. Nxf2
+{ White wins a piece (+-). [%cal Ne4f2] } ) 2. Bxe7 Bxf2+
+{ Forcing the king! [%cal Bb6f2] } 3. Kf1 Ng3#
 { Checkmate! Cooperation between minor pieces. (2 points) [%csl Rf1,Gg3][%cal Ne4g3] }
 *
 
@@ -3038,8 +3112,6 @@ Objective: Find the forced tactical sequence! [%csl Ge4,Gb1,Rg1][%cal Ge4b1] }
 [White "A. Meek"]
 [Black "Paul Morphy"]
 [Result "0-1"]
-[FEN "r1bqk1nr/pppp1ppp/2n5/2b3N1/2BpP3/8/PPP2PPP/RNBQK2R b KQkq - 3 5"]
-[SetUp "1"]
 [Annotator "Artur Yusupov / Garry Markus"]
 [Chapter "3"]
 [Section "Theory"]
@@ -3049,8 +3121,19 @@ Objective: Find the forced tactical sequence! [%csl Ge4,Gb1,Rg1][%cal Ge4b1] }
 
 THEORY CONCEPT: RAPID DEVELOPMENT & FIGHTING FOR THE CENTRE
 
-1.e4 e5 2.Nf3 Nc6 3.d4 exd4 4.Bc4 Bc5 5.Ng5?!
-White plays 5.Ng5?!, moving an already developed piece a second time and neglecting the central struggle.
+The opening struggle revolves around three foundational pillars: time (rapid piece mobilization), space (central control of e4, d4, e5, d5), and king safety (early castling).
+
+In this historic game from Mobile 1855, White commits a classic opening mistake by moving an already developed piece a second time, neglecting central development. Paul Morphy punishes White with laser-like precision. [%csl Ge4,Gd4,Ge5,Gd5][%cal e2e4,e7e5] }
+1. e4 { White claims central space. [%cal e2e4] } 1... e5
+{ Black establishes equal presence in the centre. [%cal e7e5] } 2. Nf3
+{ Developing with attack. [%cal g1f3] } 2... Nc6
+{ Developing and defending. [%cal b8c6] } 3. d4
+{ The Scotch Game: White challenges Black's centre immediately. [%cal d2d4] }
+3... exd4 4. Bc4
+{ Scotch Gambit: White aims at the vulnerable f7 square. [%cal f1c4] } 4... Bc5
+{ Black develops actively, controlling key central squares. [%cal f8c5] } 5.
+Ng5 $14
+{ White moves an already developed piece a second time and neglects the central struggle.
 
 Reti's Critique:
 1. White moves a second time with an already developed piece, losing a tempo and handing Black the advantage in development.
@@ -3060,21 +3143,22 @@ Coach's Note: Every strong opening repertoire rests on three pillars: time (rapi
 5... Ne5 $2
 { Mistake! Black repeats White's error of moving an already developed piece. }
 ( 5... Nh6 $1
-{ Black defends f7 with a developing move! Reti: 'Black defends himself with a developing move rather than repeating White's error.' [%csl Gh6,Gf7][%cal Ng8h6] }
-6. Qh5 { Alternative trying to pressure f7. [%cal Qd1h5] } ( 6. Nxf7 $2
+{ Black defends f7 with a developing move! Reti: 'Black defends himself with a developing move rather than repeating White's error.' [%csl Gh6,Gf7][%cal g8h6] }
+6. Qh5 { Alternative trying to pressure f7. [%cal d1h5] } ( 6. Nxf7 $2
 { Faulty sacrifice that leads to nothing because Black's pieces become hyperactive. }
 6... Nxf7 7. Bxf7+ Kxf7 8. Qh5+ g6 9. Qxc5
 { Reaching the critical comparison position (Diagram 3-3). } ) 6... Qe7 $14
-{ Also good! Meeting 7.Nxf7 with 7...Bb4+. } ( 6... Qf6 $14
-{ Active defense! If 7.Nxf7 Bb4+! intermediate check. } 7. Nxf7 Bb4+
-{ Zwischenzug! [%cal Bc5b4] } ) ( 6... O-O { Leads to complicated play. } 7.
-Bxf7+ Rxf7 8. Nxf7 Bb4+ { [%cal Bc5b4] } 9. c3 { Unclear position (infinity). }
-) ( 6... Ne5 $2 { Mistake! } 7. Ne6 $3 { Crushing breakthrough! [%cal Ng5e6] }
-7... dxe6 8. Qxe5 { [%cal Qh5e5] } 8... Bf8 9. Bxh6
-{ White wins decisively (+-). } ) 7. O-O { If White castles... } 7... d6
-{ Black has a solid plus (-/+). } ) 6. Nxf7 $1 { White seizes the initiative. }
-6... Nxf7 7. Bxf7+ $1 { Check! } 7... Kxf7 8. Qh5+ $1
-{ Forking king and bishop on c5! [%cal Qd1h5] } 8... g6 9. Qxc5
+{ Also good, preparing an intermediate check with the bishop if White captures on f7. }
+( 6... Qf6 $14
+{ Active defense, preparing an intermediate check with the bishop if White captures on f7. }
+7. Nxf7 Bb4+ { Zwischenzug! [%cal c5b4] } ) ( 6... O-O
+{ Leads to complicated play. } 7. Bxf7+ Rxf7 8. Nxf7 Bb4+ { [%cal c5b4] } 9. c3
+{ Unclear position. } ) ( 6... Ne5 $2 { Mistake! } 7. Ne6 $3
+{ Crushing breakthrough! [%cal g5e6] } 7... dxe6 8. Qxe5 { [%cal h5e5] } 8...
+Bf8 9. Bxh6 { White wins decisively (+-). } ) 7. O-O { If White castles... }
+7... d6 { Black has a solid plus (-/+). } ) 6. Nxf7 $1
+{ White seizes the initiative. } 6... Nxf7 7. Bxf7+ $1 { Check! } 7... Kxf7 8.
+Qh5+ $1 { Forking king and bishop on c5! [%cal d1h5] } 8... g6 9. Qxc5
 { White has a clear advantage (+-). Compare with Diagram 3-3! } 0-1
 
 
@@ -3095,12 +3179,12 @@ Bxf7+ Rxf7 8. Nxf7 Bb4+ { [%cal Bc5b4] } 9. c3 { Unclear position (infinity). }
 
 { COMPARISON ANALYSIS: THE EFFECT OF A SINGLE TEMPO
 
-This position arises after Black plays 5...Ne5? 6.Nxf7! Nxf7 7.Bxf7+ Kxf7 8.Qh5+ g6 9.Qxc5.
+This position arises in the analysis after Black mistakenly plays the knight a second time with Ne5? and White refutes it.
 
 Notice that Black's knight is stranded on g8, and Black has zero development to compensate for the displaced king.
 White has a clear advantage (+-).
 
-Now compare this with Diagram 3-3 from the actual game, where Black played 5...Nh6! instead! [%csl Gg8,Rc5][%cal Qc5d4] }
+Now compare this with Diagram 3-3 from the actual game, where Black played the knight to h6 instead! [%csl Gg8,Rc5][%cal c5d4] }
 1-0
 
 
@@ -3164,19 +3248,21 @@ dxc3+ $1 { Discovered check! } 14. Kg1 Re1#
 [Annotator "Artur Yusupov / Garry Markus"]
 [Chapter "3"]
 [Section "Theory"]
-[Topic "Striking the centre against uncastled king"]
+[Topic "Central break against uncastled king"]
 
 { CENTRAL BREAK AGAINST THE UNCASTLED KING
 
 White has moved the queen repeatedly, neglecting king safety.
-Morphy immediately opens the center with 11...d5! [%csl Gd5,Ge1][%cal d6d5,e8e4] }
-11... Be6 $14 { Also a fine alternative with huge initiative. } ( 11... d5 $1
-{ Morphy strikes the centre! [%cal d6d5] } 12. O-O
-{ Better was castling into safety. } ( 12. f3
-{ Weakening the dark squares and king further. } 12... Na5
-{ Attacking the queen yet again! [%cal c6a5] } ) 12... Rxe4
-{ Black is clearly better (-/+). } ) 12. Qxb7 Qd7
-{ Black dominates the board. } 0-1
+Morphy immediately strikes in the centre with a thematic pawn break, using the pin on the e-file.
+
+Reti: 'In moving about with the queen White is losing some more time. White should certainly have castled.' [%csl Gd5,Ge4][%cal d6d5,e8e4] }
+11... Be6 $14 { Active development with the initiative. [%cal c8e6] } ( 11...
+d5 { Morphy rips open the centre! [%cal d6d5] } 12. O-O $1
+{ Better was seeking king safety immediately. } ( 12. f3
+{ Weakening more light squares around the king. [%cal f2f3] } 12... Na5 $1
+{ Driving White's queen away once again! [%cal c6a5] } ) 12... Rxe4
+{ Black retains the initiative with an extra pawn (-/+). [%cal e8e4] } ) 12.
+Qxb7 Qd7 { Black holds a dangerous lead in development. } 0-1
 
 
 
@@ -3196,20 +3282,28 @@ Morphy immediately opens the center with 11...d5! [%csl Gd5,Ge1][%cal d6d5,e8e4]
 
 { PUNISHING THE LAG IN DEVELOPMENT
 
-White must choose where to put the queen.
-13.Qa3 was the only move to put up resistance, but White played 13.Qd3?, leading to a decisive assault. [%csl Gd3,Ga3][%cal b3d3,b3a3] }
-13. Qa3 { White's only tough defense. [%cal b3a3] } ( 13. Qd3 $2
-{ Losing quickly to central line opening. [%cal b3d3] } 13... dxe4 14. fxe4
-Qh4+ $1 { Denying White any chance to castle! [%cal d8h4] } 15. g3 Rxe4+ $1
-{ The rook breaks through! [%cal e8e4] } 16. Kf2 Qe7
-{ Maintaining complete domination. [%cal h4e7] } 17. Nd2 Re3 $1
-{ Dominating the third rank! [%cal e4e3] } 18. Qb5 c6 $1
-{ Kicking the queen again. [%cal c7c6] } 19. Qf1
-{ White's queen is forced back to f1! } ) 13... Qh4+ $14
-{ Keeping the king trapped! [%cal d8h4] } 14. g3 Qh3 { [%cal h4h3] } 15. Qxa5
-dxe4 16. Qxc7+ Kg8 17. Qc4+ Be6 18. Qf1 exf3 19. Kd1 f2 { [%cal f3f2] } 20.
-Qxf2 Bg4+ $1 { [%cal e6g4] } 21. Kd2 Re2+ $1
-{ Black wins decisively (-+). [%cal e8e2] } 0-1
+White must choose where to put the queen under attack.
+Moving the queen to a3 was the only move to put up stubborn resistance, whereas the game continuation quickly succumbs to a decisive attack. [%csl Qa3,Qd3][%cal b3a3,b3d3] }
+13. Qa3 { The only tenacious defense. [%cal b3a3] } ( 13. Qd3 $2
+{ Fails to resist Morphy's onslaught. [%cal b3d3] } 13... dxe4 14. fxe4 Qh4+ $1
+{ Preventing White from ever castling! [%cal d8h4] } 15. g3 Rxe4+ $1
+{ Morphy sacrifices the exchange to keep the attack burning! [%cal e8e4] } 16.
+Be3 $3 { White's only theoretical chance to prolong the battle. } ( 16. Kf2
+{ Leaving the king fatally exposed. [%cal e1f2] } 16... Qe7 17. Nd2 $14
+{ [%cal b1d2] } 17... Re3 $1
+{ Driving the white queen away from defending e2! [%cal e4e3] } 18. Qb5 c6 $1
+{ Calmly deflecting the queen! [%cal c7c6] } 19. Qf1
+{ White's pieces are utterly trapped on the back rank. } ) 16... Qg4 17. O-O+
+Bf5 18. Bd2 Nc6 19. Qb3+ Re6 20. Qxb7 Rae8
+{ Black retains powerful attacking pressure (-/+). } ) 13... Qh4+ $14
+{ Keeping the white king trapped in the centre! [%cal d8h4] } ( 13... dxe4 14.
+O-O $1 { [%cal e1g1] } 14... Nc6 15. fxe4+ Kg7 { Equal chances (=). } ) 14. g3
+Qh3 15. Qxa5 dxe4 16. Qxc7+ ( 16. fxe4 Rxe4+ 17. Kf2 Bf5 $1
+{ Mobilizing the last piece! [%cal c8f5] } 18. Nd2 Re2+ $1 { [%cal e4e2] } 19.
+Kxe2 Qg2+ 20. Ke1 Re8+
+{ Mate! A spectacular victory for full piece mobilization. } ) 16... Kg8 17.
+Qc4+ Be6 18. Qf1 exf3 19. Kd1 f2 20. Qxf2 Bg4+ 21. Kd2 Re2+
+{ Black wins decisively (-+). } 0-1
 
 
 
@@ -3225,21 +3319,21 @@ Qxf2 Bg4+ $1 { [%cal e6g4] } 21. Kd2 Re2+ $1
 [Annotator "Artur Yusupov / Garry Markus"]
 [Chapter "3"]
 [Section "Theory"]
-[Topic "Bringing the last reserve into battle"]
+[Topic "Bringing reserves into battle"]
 
 { BRINGING RESERVES INTO BATTLE
 
 Almost all White's pieces are still on their starting squares (a1, c1, f1)!
-Morphy wraps up the victory with energetic tactical blows.
+Morphy wraps up the game with an energetic combination, activating his final reserve rook into the attack.
 
-Reti: 'Beginners who in the heat of the fight only play with pieces already engaged in battle and forget to call on their reserves can learn a lesson from 20...Rf8!' [%csl Gh3,Gf8][%cal c8h3,a8f8] }
-19... Bh3 $1 { Decisive combination! [%cal c8h3] } 20. Qxh3
-{ Taking the bishop allows rapid checkmate. } ( 20. Qd1 Rf8 $1
-{ Reti's famous move: bringing the last reserve into the attack! [%cal a8f8] }
-21. Nf3 Ke8 $1
-{ A witty little finishing touch unpinning the rook. White resigned (0-1). } )
-20... Re2+ $1 { [%cal e3e2] } 21. Kf1 Re1+ $1 { [%cal e2e1] } 22. Kg2 Qe2#
-{ Checkmate! [%csl Re2] } 0-1
+Reti: 'Beginners who, in the heat of the fight only play with pieces that are already engaged in battle and often forget to call on their reserves, can learn a lesson from this move.' [%csl Gh3,Gf8,Ra1,Rc1][%cal c8h3,a8f8] }
+19... Bh3 $1 { Decisive clearance and deflection sacrifice! [%cal c8h3] } 20.
+Qxh3 ( 20. Qd1 Rf8 $1
+{ Activating the final reserve piece into the assault! [%cal a8f8] } 21. Nf3
+Ke8
+{ A cheeky king move unpinning the rook. White has no defense against the incoming sacrifice on f3 (0-1). [%cal f7e8] }
+) 20... Re2+ 21. Kf3 ( 21. Kf1 Re1+ 22. Kg2 Qe2# { Checkmate! } ) 21... Qe3+
+22. Kg4 h5+ 23. Kh4 Qe7# { Checkmate! } 0-1
 
 
 
@@ -3250,28 +3344,28 @@ Reti: 'Beginners who in the heat of the fight only play with pieces already enga
 [White "S. Buecker"]
 [Black "Artur Yusupov"]
 [Result "0-1"]
-[FEN "rn1qkbnr/ppp1pppp/8/3p3b/5PP1/1P5P/P1PPP3/RNBQKBNR b KQkq - 0 4"]
-[SetUp "1"]
 [Annotator "Artur Yusupov / Garry Markus"]
 [Chapter "3"]
 [Section "Theory"]
-[Topic "Central counter-punch against flank attack"]
+[Topic "Central counter-punch against premature flank attack"]
 
 { STRUGGLING AGAINST THE OPPONENT'S IDEAS: CENTRAL COUNTER-PUNCH
 
-1.f4 d5 2.b3?! Bg4 3.h3? Bh5 4.g4
-White launched an unprovoked flank attack on the kingside with h3 and g4.
-
-Golden Strategic Rule: Meet a flank attack with a counter-blow in the centre!
-Coach's Note: White weakened the kingside and created permanent dark-square holes without contributing anything to development. [%csl Ge5,Gh4][%cal e7e5,d8h4] }
-4... e5 $1
-{ Immediate central strike exploiting the weakened e1-h4 diagonal! [%cal e7e5] }
-5. gxh5 $4 { Greedy capture leads to instant mate. } ( 5. Nf3 e4 $1
-{ Driving the knight away and gaining another tempo! [%cal e5e4] } 6. e3 Bg6
-{ [%cal h5g6] } 7. Ne5 Bd6 { [%cal f8d6] } 8. Nxg6 hxg6 { [%cal h7g6] } 9. Qe2
-g5 $1 { Targeting the fractured kingside pawns! [%cal g6g5] } 10. Qb5+ $6
-{ Pawn hunting with the queen while uncastled is suicidal! [%cal e2b5] } ) 5...
-Qh4# { Fool's mate pattern! [%csl Rh4][%cal d8h4] } 0-1
+White launched an unprepared flank attack, creating kingside weaknesses while completely neglecting the centre. Yusupov immediately strikes back in the centre! [%csl Ge5,Gg4][%cal e7e5,d8h4] }
+1. f4 { Bird's Opening. } 1... d5 { Black claims the centre. } 2. b3 $14
+{ Inaccurate fianchetto setup. } 2... Bg4 $1
+{ Restraining Nf3 and hindering natural development. [%cal c8g4] } 3. h3 $2
+{ Creating kingside weaknesses. } 3... Bh5 4. g4
+{ Weakening the kingside even further. } 4... e5 $1
+{ A textbook central counter-blow! Striking in the centre while White's flank pushes falter. [%cal e7e5] }
+5. gxh5 $4 { Fatal blunder! } ( 5. Nf3 e4 $1
+{ Pushing the pawn further and forcing White to move an already developed piece a second time! [%cal e5e4] }
+6. e3 Bg6 7. Ne5 Bd6
+{ Developing another piece with threats against e5. [%cal f8d6] } 8. Nxg6 hxg6
+9. Qe2 g5 $1 { Targeting the weakened white kingside structure! [%cal g6g5] }
+10. Qb5+ $14
+{ White goes pawn hunting with the queen while hopelessly behind in development. [%cal e2b5] }
+) 5... Qh4# { Checkmate along the exposed diagonal! [%csl Rh4] } 0-1
 
 
 
@@ -3287,12 +3381,12 @@ Qh4# { Fool's mate pattern! [%csl Rh4][%cal d8h4] } 0-1
 [Annotator "Artur Yusupov / Garry Markus"]
 [Chapter "3"]
 [Section "Theory"]
-[Topic "Sacrificing flank pawns for decisive development"]
+[Topic "Sacrificing flank pawns for development"]
 
 { SACRIFICING FLANK PAWNS FOR RAPID MOBILIZATION
 
-White goes pawn hunting with 10.Qb5+?!.
-Black correctly ignores the b7 pawn and develops with tempo: 10...Nc6!. [%csl Gc6,Rb7][%cal b8c6,b5b7] }
+White goes pawn hunting with an early queen check.
+Black correctly ignores the queenside pawns to accelerate development and seize open attacking files. [%csl Gc6,Rb7][%cal b8c6,b5b7] }
 10... Nc6 $1 { Black develops and ignores the b7 pawn! [%cal b8c6] } 11. Qxb7
 { Grabbing the poisoned pawn. } ( 11. Qxd5 gxf4 12. Bb2 fxe3 13. Qxe4+ Kf8
 { The black king is perfectly safe here. } 14. Bd3 Qh4+ $1
@@ -3322,11 +3416,14 @@ Black correctly ignores the b7 pawn and develops with tempo: 10...Nc6!. [%csl Gc
 
 Black has all forces deployed, while White's rooks are disconnected, king stranded in the centre, and queenside completely undeveloped. [%csl Ge5,Gf6,Rd1][%cal e5g4,f6g4] }
 18. Nc3 Nexg4 { [%cal e5g4] } 19. Rg1 Nf2+ $1
-{ Driving the king into the corner! [%cal g4f2] } 20. Kc1 exd2+ 21. Kb1 Rh7 $1
-{ A cool prophylactic rook move repelling counterplay! [%cal h8h7] } 22. Nd5
-Nxd5 $1 { [%cal f6d5] } 23. Bxg7+ Rxg7 24. Qxg7+ Ke7 25. Rf1 Kd8
-{ White resigned (0-1) in view of 26.Qxf7 Nc3+ 27.Kb2 Qd4 followed by discovered check and mate. }
-0-1
+{ Driving the king into the corner! [%cal g4f2] } 20. Kc1 ( 20. Kc1 exd2+ 21.
+Kb1 Rh7 $1 { A cool prophylactic rook move repelling counterplay! [%cal h8h7] }
+22. Nd5 Nxd5 $1 { [%cal f6d5] } 23. Bxg7+ Rxg7 24. Qxg7+ Ke7 25. Rf1 Kd8
+{ White resigned (0-1) in view of the unstoppable mating assault. } 26. Qxf7
+{ Attempting counterplay. } 26... Nc3+ $1 { Discovered check! [%cal e5c3] } 27.
+Kb2 Qd4 { Decisive assault concluding in mate (-+). [%cal h4d4] } ) 20... exd2+
+21. Kxd2 { If the king takes the pawn... } 21... Bf4+ { [%cal d6f4] } 22. Ke1
+N2g4+ 23. Kd1 Ne3+ { Forking king and queen (-+). } 0-1
 
 
 
@@ -3346,8 +3443,7 @@ Nxd5 $1 { [%cal f6d5] } 23. Bxg7+ Rxg7 24. Qxg7+ Ke7 25. Rf1 Kd8
 
 { EXERCISE 3-1 (1 Star / 1 Point)
 
-1.f4 e5 2.fxe5 d6 3.exd6 Bxd6 4.Nc3??
-White has ignored the safety of his king. Punish White at once! [%csl Ge1,Gh4][%cal d8h4,d6g3] }
+White has severely compromised the king's diagonal with reckless opening pawn pushes. Punish White at once! [%csl Ge1,Gh4][%cal d8h4,d6g3] }
 4... Qh4+ $1
 { 1 point. Exploiting the fatally weakened e1-h4 diagonal! [%cal d8h4] } 5. g3
 Bxg3+ $1 { Also mates forcedly! [%cal d6g3] } ( 5... Qxg3+ $1
@@ -3373,8 +3469,8 @@ Bxg3+ $1 { Also mates forcedly! [%cal d6g3] } ( 5... Qxg3+ $1
 
 { EXERCISE 3-2 (3 Stars / 3 Points)
 
-1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 Nf6 5.d4 exd4 6.cxd4 Bb6?
-White has many developing moves (Nc3, O-O, Bg5 = 1 point).
+White has established a classic pawn duo in the centre.
+White has several developing moves (Nc3, O-O, Bg5 = 1 point).
 What is the most energetic move to extend White's central dominance with tempo? [%csl Gd5,Ge5][%cal d4d5,e4e5] }
 7. e5 $14 { 2 points. Strong central thrust. } ( 7. d5 $1
 { 3 points! Gaining space and dislodging Black's knight with tempo. [%cal d4d5] }
@@ -3405,37 +3501,39 @@ Nb4 10. Qa4+ c6 11. O-O { White is clearly better (+-). } 1-0
 
 { EXERCISE 3-3 (3 Stars / 3 Points)
 
-Castling (short or long) earns only 1 point, allowing Black to break the pin with 11...a6.
+Castling earns only 1 point, allowing Black time to break the pin with a pawn push to a6.
 How does White immediately exploit the pins and blast open the d-file? [%csl Gd6,Rd7][%cal d5d6,b5d7,g5f6] }
-11. d6 $1 { 3 points! Ripping open the d-file immediately! [%cal d5d6] } 11...
-Bxd6 12. O-O-O $1
+11. O-O-O { 1 point only: allowing Black to break the pin. } ( 11. d6 $1
+{ 3 points! Ripping open the d-file immediately! [%cal d5d6] } 11... Bxd6 12.
+O-O-O $1
 { Bringing the rook to the open d-file with tempo! White is winning (+-). [%cal e1c1] }
-12... Be7 ( 12... Qe7 13. Bxf6 gxf6 14. Nd5 { [%cal c3d5] } 14... Qe6 15. Nxf6+
-{ White dominates completely (1-0). } ) 13. Bxf6 Bxf6 14. Rxd7
-{ Winning the knight on d7 (+-). } 1-0
+12... Be7 ( 12... Qe7 13. Bxd7+ $1 { [%cal b5d7] } 13... Kxd7 14. Nb5 $1
+{ Dominating the pinned position! White wins decisive material (1-0). [%cal c3b5] }
+) 13. Bxf6 Bxf6 14. Rxd7 { Winning a piece (+-). } ) 11... a6 1-0
 
 
 
 [Event "Chapter 03: Basic Opening Principles - Book Exercise 3-4"]
-[Site "New Orleans"]
-[Date "1849.??.??"]
+[Site "Barmen"]
+[Date "1869.??.??"]
 [Round "3.13"]
-[White "Paul Morphy"]
-[Black "Alonzo Morphy"]
+[White "Adolf Anderssen"]
+[Black "Johannes Minckwitz"]
 [Result "1-0"]
 [FEN "r3k1nr/pppq1ppp/1b2b3/n7/3P4/B1NB1N2/P4PPP/R2Q1RK1 w kq - 0 1"]
 [SetUp "1"]
 [Annotator "Artur Yusupov / Garry Markus"]
 [Chapter "3"]
 [Section "Book Exercises"]
-[Topic "Exploiting the exposed king"]
+[Topic "Opening lines against king in centre"]
 
 { EXERCISE 3-4 (3 Stars / 3 Points)
 
-White has castled and completed development while Black's king remains in the center.
-Find the energetic pawn strike to rip open lines! [%csl Gd5,Ge8][%cal d4d5,f1e1] }
-1. d5 $1 { 3 points! Demolishing Black's central barricade. [%cal d4d5] } 1...
-Bxd5 2. Nxd5 Qxd5 3. Re1+ $1
+Black has delayed development and kept the king in the centre.
+How does White smash open the central files? [%csl Gd5,Ge1][%cal d4d5,f1e1] }
+1. d5 $1
+{ 3 points! Sacrificing the pawn to blow open the e-file! [%cal d4d5] } 1...
+Bxd5 2. Nxd5 { [%cal c3d5] } 2... Qxd5 3. Re1+ $1
 { Check on the open e-file! Black is lost. [%cal f1e1] } 3... Kd8 4. Be4
 { [%cal d3e4] } 4... Qxd1 5. Raxd1+ $1 { [%cal a1d1] } 5... Kc8 6. Bf5+ $1
 { [%cal e4f5] } 6... Kb8 7. Rd8# { Checkmate! [%csl Rd8] } 1-0
@@ -3539,7 +3637,7 @@ Qd3 Qg5 { [%cal c5g5] } 7. Nc2 Bxg2 { [%cal b7g2] } 8. Rg1 Qh4+ $1
 { EXERCISE 3-8 (2 Stars / 2 Points)
 
 White has the chance to permanently prevent Black from castling.
-Capturing the c4-pawn (1.Bxc4) earns only 1 point because Black plays 1...O-O.
+Capturing the c4-pawn earns only 1 point because Black can castle kingside to safety.
 Find the correct strategic move! [%csl Gh6,Gf8][%cal c1h6] }
 1. Bxc4 { 1 point only: Black brings his king to safety. } ( 1. Bh6 $1
 { 2 points! Dominating the f8 square and locking Black's king in the middle (+-). [%cal c1h6] }
@@ -3592,7 +3690,7 @@ Rxd7 14. Rd1 $1 { Bringing the final reserve into the attack! [%cal h1d1] }
 
 { EXERCISE 3-10 (3 Stars / 3 Points)
 
-Black just played 11...b6??. Always calculate forcing moves first!
+Black has just weakened the central chain with a premature b-pawn push. Always calculate forcing moves first!
 How does White immediately win material? [%csl Gd5,Gc6][%cal c4d5,c2c6] }
 12. cxd5 $1 { 3 points! Striking the central chain. [%cal c4d5] } 12... cxd5 (
 12... Bb7 13. dxc6 { [%cal d5c6] } 13... Qc8 14. Ng5 { [%cal f3g5] } 14... Re8
@@ -3618,7 +3716,7 @@ Nxf4 Qd6 20. Qb3 { White wins cleanly with extra material (1-0). } ) 13. Qc6 $1
 
 { EXERCISE 3-11 (2 Stars / 2 Points)
 
-White pushed 10.d5 attacking Black's knight. Retreating passively (Nb8 or Nd8) gives White the upper hand.
+White pushed the d-pawn attacking Black's knight. Retreating passively gives White the upper hand.
 Find the energetic counter-attack! [%csl Ge4,Gf3][%cal e5e4,e4d3] }
 10... e4 $1
 { 2 points! Counter-attacking White's d3-bishop and seizing the initiative! [%cal e5e4] }
@@ -3648,7 +3746,7 @@ c4 33. Bg3 Bxe4 34. Rxe4 Ra1+ { Black is winning easily (0-1). } ) 11... exd3
 { EXERCISE 3-12 (3 Stars / 3 Points)
 
 White has a huge lead in development and must strike before Black mobilizes.
-11.Be3 earns 2 points.
+Developing the bishop to e3 earns 2 points.
 What is the most energetic move threatening devastating tactical blows? [%csl Gc4,Ge6][%cal e2c4,f4e6] }
 11. Be3 { 2 points. Simple rapid mobilization. } ( 11. Qc4 $1
 { 3 points! Threatening Ne6+ winning the black queen! [%cal e2c4] } 11... g5
@@ -4433,19 +4531,22 @@ The Kings are face to face in opposition. Whoever has the move will have to yiel
 • White to move: Draw (1/2-1/2)
 • Black to move: White wins (1-0)
 
-If Black to move: 1...Ke7 2.Kc6! (seizing key square c6) 2...Kd8 3.Kd6 Kc8 4.Ke7 Kc7 5.d5 +-. [%csl Gc6,Gd6,Ge6][%cal d5c6,d5d6,d5e6] }
+If it were Black to move, White would seize the key square c6 by outflanking and win easily. [%csl Gc6,Gd6,Ge6][%cal d5c6,d5d6,d5e6] }
 1. Ke5 { White leaves the opposition. [%cal d5e5] } 1... Ke7 $1
 { Black takes the opposition! Defending the key squares. [%cal d7e7] } 2. Kd5
 { [%cal e5d5] } 2... Kd7 $1 { Maintaining the opposition! [%cal e7d7] } 3. Kc5
 { [%cal d5c5] } 3... Kc7 $1 { Denying White entry to key squares. [%cal d7c7] }
 4. d5 { Pawn advances, but White's king is no longer in front. [%cal d4d5] }
-4... Kd7 { [%cal c7d7] } 5. d6 { [%cal d5d6] } 5... Kd8 $1
-{ Crucial retreat straight back! Not 5...Kc8?? 6.Kc6 Kd8 7.d7 +-. [%cal d7d8] }
-6. Kc6 { [%cal c5c6] } 6... Kc8
+4... Kd7 { [%cal c7d7] } 5. d6 { [%cal d5d6] } 5... Kc8 $4
+{ Fatal error abandoning the pawn's file! } ( 5... Kd8 $1
+{ Crucial retreat straight back along the file! [%cal d7d8] } 6. Kc6
+{ [%cal c5c6] } 6... Kc8
 { Seizing the opposition on the back rank! [%cal d8c8] } 7. d7+ { [%cal d6d7] }
 7... Kd8
-{ White must either abandon the pawn or play 8.Kd6 stalemate (1/2-1/2). }
-1/2-1/2
+{ White must either abandon the pawn or stalemate Black's king. Drawn (1/2-1/2). }
+8. Kd6 { Stalemate! Drawn (1/2-1/2). [%cal c6d6] } ) 6. Kc6
+{ White seizes the key square (+-)! [%cal c5c6] } 6... Kd8 7. d7
+{ [%cal d6d7] } 7... Ke7 8. Kc7 { White promotes by force (+-). } 1/2-1/2
 
 
 
@@ -4467,16 +4568,23 @@ If Black to move: 1...Ke7 2.Kc6! (seizing key square c6) 2...Kd8 3.Kd6 Kc8 4.Ke7
 
 Promoting a knight pawn requires precision to avoid stalemate traps.
 Frank Marshall demonstrates textbook outflanking technique. [%csl Gg4,Gf3][%cal h4g4,g4f3] }
-1... Kg4 $1
-{ Opposition! Not 1...g4?? 2.Kh2 g3+ 3.Kg2 Kg4 4.Kg1! Kf3 5.Kf1 g2+ 6.Kg1 Kg3 stalemate. [%cal h4g4] }
-2. Kf2 { If White steps left... } ( 2. Kh2 Kf3 $1
+1... g4 $4 { Premature advance throwing away the win! } ( 1... Kg4 $1
+{ Taking the distant opposition! [%cal h4g4] } 2. Kf2
+{ If White steps left... } ( 2. Kh2 Kf3 $1
 { Outflanking! Seizing the key square in front of the pawn. [%cal g4f3] } 3.
-Kh3 g4+ { [%cal g5g4] } 4. Kh2 Kf2 $1
-{ Avoiding stalemate! (4...g3+?? 5.Kh1! Kf2 stalemate). [%cal f3f2] } 5. Kh1
-Kg3 $1 { Taking the opposition! (5...g3?? stalemate). [%cal f2g3] } 6. Kg1 Kh3
-$1
-{ White resigned (0-1) in view of 7.Kh1 g3 8.Kg1 g2 9.Kf2 Kh2 -+. [%cal g3h3] }
-) 2... Kh3 { Black flanks right (-+). [%cal g4h3] } 0-1
+Kh3 g4+ { [%cal g5g4] } 4. Kh2 g3+ $4 { Careless move throwing away the win! }
+( 4... Kf2 $1 { Avoiding the stalemate trap! [%cal f3f2] } 5. Kh1 g3 $4
+{ Stalemate blunder! } ( 5... Kg3 $1
+{ Taking the direct opposition! [%cal f2g3] } 6. Kg1 Kh3 $1
+{ White resigned (0-1). Marshall successfully ushers the pawn to promotion. [%cal g3h3] }
+7. Kh1 { If White continues... } 7... g3 { [%cal g4g3] } 8. Kg1 { [%cal h1g1] }
+8... g2 { [%cal g3g2] } 9. Kf2 { [%cal g1f2] } 9... Kh2 { [%cal h3h2] } 10. Ke2
+{ [%cal f2e2] } 10... g1=Q { Black queens the pawn (-+). } ) ) 5. Kh1 $1
+{ White steps into the corner! [%cal h2h1] } 5... Kf2 { Stalemate! (=) } ) 2...
+Kh3 { Black flanks right (-+). [%cal g4h3] } ) 2. Kh2 { [%cal g2h2] } 2... g3+
+3. Kg2 { [%cal h2g2] } 3... Kg4 4. Kg1 $1
+{ White takes the opposition! (=) [%cal g2g1] } 4... Kf3 5. Kf1 g2+ 6. Kg1 Kg3
+{ Stalemate! Drawn (1/2-1/2). } 0-1
 
 
 
@@ -4502,13 +4610,15 @@ White has a pawn on its starting square d2, providing a decisive reserve tempo! 
 { The reserve tempo! Seizing the opposition without moving the king. [%cal d2d3] }
 1... Ke6 2. Kc5 $1 { Outflanking! White seizes the key square c5. [%cal d4c5] }
 2... Ke5 ( 2... Kd7 3. Kd5 { Maintaining the opposition! [%cal c5d5] } 3... Kc7
-4. Ke6 $1
-{ Flanking again! (4.d4?? Kd7! White loses the opposition). [%cal d5e6] } 4...
-Kd8 5. d4 { [%cal d3d4] } 5... Ke8 6. d5 { [%cal d4d5] } 6... Kd8 7. Kd6
-{ Taking the opposition! (7.d6?? Ke8 8.d7+ Kd8 =). [%cal e6d6] } 7... Ke8 8.
-Kc7 { [%cal d6c7] } 8... Ke7 9. d6+
-{ White promotes by force (1-0). [%cal d5d6] } ) 3. d4+ { [%cal d3d4] } 3...
-Ke6 4. Kc6 { [%cal c5c6] } 4... Ke7 5. d5 { Winning comfortably (+-). } 1-0
+4. d4 $4 { Pawn push throws away the opposition! } ( 4. Ke6 $1
+{ Flanking the defending king! [%cal d5e6] } 4... Kd8 5. d4 { [%cal d3d4] }
+5... Ke8 6. d5 { [%cal d4d5] } 6... Kd8 7. d6 $4
+{ Premature pawn advance drawing the game. } ( 7. Kd6
+{ Taking the opposition on the 6th rank! [%cal e6d6] } 7... Ke8 8. Kc7
+{ [%cal d6c7] } 8... Ke7 9. d6+ { White promotes by force (1-0). [%cal d5d6] }
+) 7... Ke8 8. d7+ Kd8 { Drawn (1/2-1/2). } ) 4... Kd7
+{ Black takes the opposition (=). } ) 3. d4+ { [%cal d3d4] } 3... Ke6 4. Kc6
+{ [%cal c5c6] } 4... Ke7 5. d5 { Winning comfortably (+-). } 1-0
 
 
 
@@ -4529,11 +4639,9 @@ Ke6 4. Kc6 { [%cal c5c6] } 4... Ke7 5. d5 { Winning comfortably (+-). } 1-0
 { EXAMPLE 4: ROOK PAWNS
 
 The rook pawn has unique drawing properties because the defending king cannot be outflanked towards the edge of the board.
-Key squares for the h-pawn are g2 and g1. White achieves a draw by getting the king in front of the pawn or blocking Black's king from f1/f2.
+Key squares for the h-pawn are g2 and g1. White achieves a draw by getting the king in front of the pawn or locking Black's king in the corner.
 
-No matter whose move it is, this position is a dead draw (1/2-1/2):
-• White to move: 1.Kf2 = (trapping Black's king).
-• Black to move: 1...Kg3 2.Kg1 h2+ 3.Kh1 Kh3 stalemate! [%csl Gg1,Gg2,Gf2][%cal f1f2] }
+No matter whose move it is, this position is a dead draw (1/2-1/2). [%csl Gg1,Gg2,Gf2][%cal f1f2] }
 1. Kf2
 { White locks the black king on h2. The game is drawn (1/2-1/2). [%cal f1f2] }
 1/2-1/2
@@ -4557,12 +4665,13 @@ No matter whose move it is, this position is a dead draw (1/2-1/2):
 { EXAMPLE 5: USEFUL DRAWING POSITION
 
 White must play precisely to avoid being cornered.
-1.Kg8! is the only move to draw!
-If 1.h6? Kf7 2.Kh8 Kf8 3.h7 Kf7 stalemate! [%csl Gg8,Gh8][%cal h7g8] }
+Moving the king to g8 is the only move to draw! [%csl Gg8,Gh8][%cal h7g8] }
 1. h6 $2 { Careless move allowing Black to box in White's king. } ( 1. Kg8 $1
-{ White's king steps out of the trap! [%cal h7g8] } 1... Kf5
-{ Drawn (1/2-1/2). If 1...Kf6 2.h6 Kg6 3.h7 =. } ) 1... Kf7 2. Kh8 Kf8 3. h7
-Kf7 { Stalemate trap! } 1/2-1/2
+{ White's king steps out of the trap! [%cal h7g8] } 1... Kf6
+{ If Black attacks the pawn... } ( 1... Kf5
+{ Drawn (1/2-1/2). The white king cannot be prevented from reaching the promotion square. }
+) 2. h6 { [%cal h5h6] } 2... Kg6 3. h7 { Drawn (=). } ) 1... Kf7 2. Kh8 Kf8 3.
+h7 Kf7 { Stalemate trap! (=) } 1/2-1/2
 
 
 
@@ -4583,8 +4692,7 @@ Kf7 { Stalemate trap! } 1/2-1/2
 { EXAMPLE 6: Y. AVERBAKH STUDY
 
 The key squares for the h-pawn to win are g7 and g8.
-• White to move wins by reaching g7: 1.Kg4 Kc5 2.Kg5 Kd6 3.Kg6 Ke7 4.Kg7! +-
-• Black to move draws by occupying the corner: 1...Kc5 2.Kg4 Kd6 3.Kg5 Ke7 4.Kg6 Kf8! =. [%csl Gg7,Gg8][%cal h3g4,g6g7] }
+White's objective is to reach g7 before Black's king can blockade in the corner. [%csl Gg7,Gg8][%cal h3g4,g6g7] }
 1. Kg4 { White races towards the key squares. [%cal h3g4] } 1... Kc5 2. Kg5
 { [%cal g4g5] } 2... Kd6 3. Kg6 { [%cal g5g6] } 3... Ke7 4. Kg7 $1
 { Crucial! White seizes the key square g7, denying Black the corner. [%cal g6g7] }
@@ -4637,16 +4745,24 @@ White wins no matter whose move it is. [%csl Ga6,Gb7,Gc7][%cal a5a6,a6b7] }
 { EXAMPLE 8: DEFENDING KING PRECISION
 
 White must surrender the d4-pawn, but can hold the draw by maintaining the opposition and defending the key squares c3, d3, and e3. [%csl Gc3,Gd3,Ge3][%cal b3c3,c3d2] }
-1. Kb4 { 1.Kb2, 1.Kc2, and 1.Kc3 also hold. [%cal b3b4] } 1... Ke3 $1
-{ Black avoids the trap: 1...Ke4?? 2.Kc5 +-. [%cal f4e3] } 2. Kc3 $1
-{ Not 2.Kc5?? Ke4 -+. [%cal b4c3] } 2... Ke4 3. Kc2 $1
-{ Not 3.Kd2?? Kxd4 -+ losing the opposition. [%cal c3c2] } 3... Kxd4 4. Kd2
+1. Kb2 { Also holds the draw. } ( 1. Kc2 { Also holds the draw. } ) ( 1. Kc3
+{ Also holds the draw. } ) ( 1. Kb4 { Active king step. [%cal b3b4] } 1... Ke4
+$4 { Walking into White's trap! } ( 1... Ke3 $1
+{ Black avoids the trap and enters the opposition. [%cal f4e3] } 2. Kc5 $4
+{ Fatal mistake losing the opposition! } ( 2. Kc3 $1
+{ Precision defense maintaining control of key squares. [%cal b4c3] } 2... Ke4
+3. Kd2 $4 { Loses the opposition and the game! } ( 3. Kc2 $1
+{ Stepping back along the file. [%cal c3c2] } 3... Kxd4 4. Kd2
 { Taking the opposition! [%cal c2d2] } 4... Kc4 5. Kc2 { [%cal d2c2] } 5... Kd4
 6. Kd2 { [%cal c2d2] } 6... Ke4 7. Ke2 { [%cal d2e2] } 7... d4 8. Kd2
-{ [%cal e2d2] } 8... d3 9. Kd1 $1
-{ Straight back to the 1st rank! (9.Ke1?? Ke3 10.Kd1 d2 -+). [%cal d2d1] } 9...
-Ke3 10. Ke1 { Taking the opposition on the back rank! [%cal d1e1] } 10... d2+
-11. Kd1 Kd3 { Stalemate! Drawn (1/2-1/2). } 1/2-1/2
+{ [%cal e2d2] } 8... d3 9. Ke1 $4
+{ Blunder abandoning the crucial opposition! } ( 9. Kd1 $1
+{ Straight back to the first rank to maintain the defensive barrier! [%cal d2d1] }
+9... Ke3 10. Ke1 { Taking the opposition on the back rank! [%cal d1e1] } 10...
+d2+ 11. Kd1 Kd3 { Stalemate! Drawn (1/2-1/2). } ) 9... Ke3 10. Kd1 d2 11. Kc2
+Ke2 { Black promotes (-+). } ) 3... Kxd4 { Black wins (-+). } ) 2... Ke4
+{ Black wins (-+). } ) 2. Kc5
+{ White takes the opposition and wins (+-)! [%cal b4c5] } ) 1/2-1/2
 
 
 
@@ -4667,7 +4783,8 @@ Ke3 10. Ke1 { Taking the opposition on the back rank! [%cal d1e1] } 10... d2+
 { EXAMPLE 9: THE RULE OF THE SQUARE
 
 If the king is within the pawn's square, or if the king can enter it on its move, then it can catch the pawn; otherwise it cannot.
-For a pawn on b4, the square is b4-f4-f8-b8. Black enters the square with 1...Kf4!. [%csl Gf4,Gb4,Gf8,Gb8][%cal g3f4] }
+For a pawn on b4, the square is b4-f4-f8-b8.
+Black enters the square on the first move. [%csl Gf4,Gb4,Gf8,Gb8][%cal g3f4] }
 1... Kf4 $1 { Black enters the square of the b4-pawn! [%cal g3f4] } 2. b5 Ke5
 { [%cal f4e5] } 3. b6 Kd6 { [%cal e5d6] } 4. b7 Kc7
 { The pawn is caught! Drawn (1/2-1/2). [%cal d6c7] } 1/2-1/2
@@ -4691,7 +4808,7 @@ For a pawn on b4, the square is b4-f4-f8-b8. Black enters the square with 1...Kf
 { EXAMPLE 10: R. BIANCHETTI 1925 STUDY
 
 Black's king is inside the square of the a2-pawn (a3-f8), but White has a brilliant tactic!
-By sacrificing 1.d5!, White deflects the e6-pawn to d5, creating an obstruction: the black king is physically blocked from using d5 to reach the a-pawn! [%csl Gd5,Ga4][%cal d4d5,a2a4] }
+By sacrificing the d-pawn, White deflects the e6-pawn to d5, creating an obstruction: the black king is physically blocked from using d5 to reach the a-pawn! [%csl Gd5,Ga4][%cal d4d5,a2a4] }
 1. d5 $1
 { Brilliant pawn sacrifice creating an obstruction roadblock! [%cal d4d5] }
 1... exd5 2. a4 { The pawn sprints forward! [%cal a2a4] } 2... d4
@@ -4719,10 +4836,11 @@ By sacrificing 1.d5!, White deflects the e6-pawn to d5, creating an obstruction:
 { EXERCISE 4-1 (1 Star / 1 Point)
 
 White must prevent Black from maintaining an advanced winning pawn.
-1.Ka2? loses to 1...b4 -+.
 Find the saving move! [%csl Gb4,Gb2][%cal b3b4] }
-1. b4 $1 { 1 point! Liquidating pawns to seize the opposition. [%cal b3b4] }
-1... Kxb4 2. Kb2 $1 { Taking the opposition! Drawn (1/2-1/2). [%cal b1b2] }
+1. Ka2 $2 { Loses the ending. } ( 1. b4 $1
+{ 1 point! Liquidating pawns to seize the opposition. [%cal b3b4] } 1... Kxb4
+2. Kb2 $1 { Taking the opposition! Drawn (1/2-1/2). [%cal b1b2] } ) 1... b4
+{ Black wins (-+), since the b-pawn has already crossed the centre line and the black king is in front of the pawn. [%cal b5b4] }
 1/2-1/2
 
 
@@ -4744,13 +4862,13 @@ Find the saving move! [%csl Gb4,Gb2][%cal b3b4] }
 { EXERCISE 4-2 (2 Stars / 2 Points)
 
 White must fight for the key squares d3, e3, f3.
-If 1.Kd2? Kd4! Black takes the opposition and wins.
 Find the correct king move! [%csl Ge1,Ge2][%cal d1e1] }
-1. Ke1 $1
+1. Kd2 $2 { Cedes the opposition! } ( 1. Ke1 $1
 { 2 points! Waiting to take the opposition on the appropriate file. [%cal d1e1] }
 1... Kd4 ( 1... Ke4 2. Ke2 $1
 { Opposition! Defending the key squares (1/2-1/2). [%cal e1e2] } ) 2. Kd2 $1
-{ Taking the opposition! (1/2-1/2). [%cal e1d2] } 1/2-1/2
+{ Taking the opposition! (1/2-1/2). [%cal e1d2] } ) 1... Kd4
+{ Black takes the opposition and wins (-+). [%cal d5d4] } 1/2-1/2
 
 
 
@@ -4773,10 +4891,11 @@ Find the correct king move! [%csl Ge1,Ge2][%cal d1e1] }
 The key squares for the b4-pawn are a6, b6, and c6.
 How does White get the king in front of the pawn to win? [%csl Ga6,Gb6,Gc6][%cal d1c2,c2b3,b3a4] }
 1. Kc2 { Rushing the king to the queenside. [%cal d1c2] } 1... Ke7 2. Kb3
-{ [%cal c2b3] } 2... Kd6 3. Ka4 $1
-{ 1 point! The only way! If 3.Kc4? Kc6 =. [%cal b3a4] } 3... Kc6 4. Ka5
+{ [%cal c2b3] } 2... Kd6 3. Kc4 $2 { Inaccurate move giving up the win. } ( 3.
+Ka4 $1 { 1 point! The only way to win! [%cal b3a4] } 3... Kc6 4. Ka5
 { [%cal a4a5] } 4... Kb7 5. Kb5 $1
-{ 1 point! White takes the opposition and wins (1-0). [%cal a5b5] } 1-0
+{ 1 point! White takes the opposition and wins (1-0). [%cal a5b5] } ) 3... Kc6
+{ Black holds the opposition (=). } 1-0
 
 
 
@@ -4797,12 +4916,12 @@ How does White get the king in front of the pawn to win? [%csl Ga6,Gb6,Gc6][%cal
 { EXERCISE 4-4 (1 Star / 1 Point)
 
 White wants to capture the h7-pawn and queen the h6-pawn.
-If 1.Kf7? Ke5 2.Kg7 Ke6 3.Kxh7 Kf7 =.
 Find the winning move! [%csl Gf6,Gg8][%cal e6f6] }
-1. Kf6 $1 { 1 point! Cutting off Black's king from reaching f7! [%cal e6f6] }
-1... Ke4 2. Kg7 { [%cal f6g7] } 2... Kf5 3. Kxh7 { [%cal g7h7] } 3... Kf6 4.
-Kg8 { Escaping the corner and escorting the pawn to queen (1-0). [%cal h7g8] }
-1-0
+1. Kf7 $2 { Allows Black to blockade in the corner. } ( 1. Kf6 $1
+{ 1 point! Cutting off Black's king from reaching f7! [%cal e6f6] } 1... Ke4 2.
+Kg7 { [%cal f6g7] } 2... Kf5 3. Kxh7 { [%cal g7h7] } 3... Kf6 4. Kg8
+{ Escaping the corner and escorting the pawn to queen (1-0). [%cal h7g8] } )
+1... Ke5 2. Kg7 Ke6 3. Kxh7 Kf7 { Drawn fortress (=). } 1-0
 
 
 
@@ -4823,15 +4942,16 @@ Kg8 { Escaping the corner and escorting the pawn to queen (1-0). [%cal h7g8] }
 { EXERCISE 4-5 (2 Stars / 2 Points)
 
 The kings are battling for the opposition across the board.
-1.g4? is wrong due to 1...Kc4 =.
 How does White steer the king to victory? [%csl Gb3,Gg3][%cal a3b3] }
-1. Kb3 $1 { 1 point! Taking the opposition on the queenside. [%cal a3b3] } 1...
-Kc5 2. Kc3 { [%cal b3c3] } 2... Kd5 3. Kd3 { [%cal c3d3] } 3... Ke5 4. Ke3
+1. g4 $2 { Premature push giving up the win. } ( 1. Kb3 $1
+{ 1 point! Taking the opposition on the queenside. [%cal a3b3] } 1... Kc5 2.
+Kc3 { [%cal b3c3] } 2... Kd5 3. Kd3 { [%cal c3d3] } 3... Ke5 4. Ke3
 { [%cal d3e3] } 4... Kf5 5. Kf3 { [%cal e3f3] } 5... Kg5 6. Kg3 $1
 { 1 point! Taking the critical opposition on the g-file! [%cal f3g3] } 6... Kf5
 7. Kh4 { Flanking! White occupies the key square. [%cal g3h4] } 7... Kf6 8. Kh5
 { [%cal h4h5] } 8... Kg7 9. Kg5 { [%cal h5g5] } 9... Kf7 10. Kh6
-{ [%cal g5h6] } 10... Kg8 11. g4 { The pawn rolls home (1-0). [%cal g2g4] } 1-0
+{ [%cal g5h6] } 10... Kg8 11. g4 { The pawn rolls home (1-0). [%cal g2g4] } )
+1... Kc4 { Black enters the square and draws (=). } 1-0
 
 
 
@@ -4852,16 +4972,17 @@ Kc5 2. Kc3 { [%cal b3c3] } 2... Kd5 3. Kd3 { [%cal c3d3] } 3... Ke5 4. Ke3
 { EXERCISE 4-6 (2 Stars / 2 Points)
 
 It is vital that the white pawn crosses the centre line.
-If 1.Ke4?, then 1...b5! and Black draws (as in Ex. 4-1).
 Find the winning method! [%csl Gb5,Gd5][%cal b4b5,f3e4] }
-1. b5 $1
+1. Ke4 $2 { Fails to cross the centre line. } ( 1. b5 $1
 { 1 point! Crossing the centre line to deny Black the blockade. [%cal b4b5] }
-1... Kb7 2. Ke4 { [%cal f3e4] } 2... Kc7 3. Ke5 $1
-{ 1 point! Not 3.Kd5? Kd7 4.Ke5 Ke7 =. [%cal e4e5] } 3... Kd7 4. Kd5 $1
+1... Kb7 2. Ke4 { [%cal f3e4] } 2... Kc7 3. Kd5 $2
+{ Inaccurate step losing the opposition. } ( 3. Ke5 $1
+{ 1 point! Keeping the opposition. [%cal e4e5] } 3... Kd7 4. Kd5 $1
 { Opposition! [%cal e5d5] } 4... Kc7 5. Ke6 { Flanking. [%cal d5e6] } 5... Kb7
 6. Kd6 { [%cal e6d6] } 6... Kb8 7. Kc6 { [%cal d6c6] } 7... Ka7 8. Kc7
 { [%cal c6c7] } 8... Ka8 9. Kxb6 { [%cal c7b6] } 9... Kb8 10. Ka6
-{ White wins as in Example 2 (1-0). [%cal b6a6] } 1-0
+{ White wins as in Example 2 (1-0). [%cal b6a6] } ) 3... Kd7 4. Ke5 Ke7
+{ Drawn (=). } ) 1... b5 { Black fixes the pawn and draws (=). } 1-0
 
 
 
@@ -4881,11 +5002,13 @@ Find the winning method! [%csl Gb5,Gd5][%cal b4b5,f3e4] }
 
 { EXERCISE 4-7 (2 Stars / 2 Points)
 
-Find the forced pawn breakthrough!
-1.Kf2? f4 =. 1.g6? hxg6 2.h6?? Kf6 -+. [%csl Gh6,Gg6,Gh7][%cal h5h6,g5g6] }
-1. h6 $1 { 2 points! Paralyzing Black's defense. [%cal h5h6] } 1... Ke6 2. g6
-$1 { Decisive breakthrough! [%cal g5g6] } 2... hxg6 3. h7
-{ The pawn promotes unhindered (1-0). [%cal h6h7] } 1-0
+Find the forced pawn breakthrough! [%csl Gh6,Gg6,Gh7][%cal h5h6,g5g6] }
+1. Kf2 $2 { Too slow. } ( 1. g6 $2 { Wrong move order! } 1... hxg6 2. h6 Kf6
+{ Black wins (-+). } ) ( 1. h6 $1
+{ 2 points! Paralyzing Black's defense. [%cal h5h6] } 1... Ke6 2. g6 $1
+{ Decisive breakthrough! [%cal g5g6] } 2... hxg6 3. h7
+{ The pawn promotes unhindered (1-0). [%cal h6h7] } ) 1... f4 { Drawn (=). }
+1-0
 
 
 
@@ -4906,15 +5029,17 @@ $1 { Decisive breakthrough! [%cal g5g6] } 2... hxg6 3. h7
 { EXERCISE 4-8 (3 Stars / 3 Points)
 
 White is facing Black's dangerous passed a-pawns.
-1.c5? loses to 1...dxc5 2.Kb3 a2 3.Kb2 Kb4! -+.
 Calculate the precise defensive sequence! [%csl Gb3,Gb2,Ga1,Gc5][%cal c2b3,c4c5] }
-1. Kb3 $1 { 1 point! Intercepting the a-pawn. [%cal c2b3] } 1... a2 2. Kb2 $1
-{ 1 point! Crucial: 2.Kxa2? loses to 2...Kxa4 3.Kb2 Kb4. [%cal b3b2] } 2... Kb4
-3. Ka1 { Cornering safely to avoid tempo loss. [%cal b2a1] } 3... Kxa4 4. c5 $1
+1. c5 $2 { Premature sacrifice. } ( 1. Kb3 $1
+{ 1 point! Intercepting the a-pawn. [%cal c2b3] } 1... a2 2. Kxa2 $2
+{ Loses the ending! } ( 2. Kb2 $1
+{ 1 point! Crucial king retreat. [%cal b3b2] } 2... Kb4 3. Ka1
+{ Cornering safely to avoid tempo loss. [%cal b2a1] } 3... Kxa4 4. c5 $1
 { 1 point! Decisive pawn sacrifice to dismantle Black's pawn structure! [%cal c4c5] }
 4... dxc5 5. Kxa2 { [%cal a1a2] } 5... Kb4 6. Kb2
 { Taking the opposition! [%cal a2b2] } 6... c4 7. Kc2 { Dead draw (1/2-1/2). }
-1/2-1/2
+) 2... Kxa4 3. Kb2 Kb4 { Black wins (-+). } ) 1... dxc5 2. Kb3 a2 3. Kb2 Kb4
+{ Black wins (-+). } 1/2-1/2
 
 
 
@@ -4934,12 +5059,14 @@ Calculate the precise defensive sequence! [%csl Gb3,Gb2,Ga1,Gc5][%cal c2b3,c4c5]
 
 { EXERCISE 4-9 (3 Stars / 3 Points)
 
-White must sacrifice the pawn at once to seize the opposition!
-If 1.Kc2? Kd4 2.e5 Kxe5! -+. [%csl Ge5,Gc1,Gd1][%cal e4e5,b1c1] }
-1. e5 $1 { 2 points! Immediate sacrifice to control key squares. [%cal e4e5] }
-1... dxe5 2. Kc1 $1 { Accurate king placement! Not 2.Kc2? Kc4 -+. [%cal b1c1] }
-2... Kd5 3. Kd1 $1 { 1 point! Preparing to take the opposition. [%cal c1d1] }
-3... Ke4 4. Ke2 { Opposition secured! Drawn (1/2-1/2). [%cal d1e2] } 1/2-1/2
+White must sacrifice the pawn at once to seize the opposition! [%csl Ge5,Gc1,Gd1][%cal e4e5,b1c1] }
+1. Kc2 $2 { Too passive. } ( 1. e5 $1
+{ 2 points! Immediate sacrifice to control key squares. [%cal e4e5] } 1... dxe5
+2. Kc2 $2 { Inaccurate king placement. } ( 2. Kc1 $1
+{ Accurate king placement! [%cal b1c1] } 2... Kd5 3. Kd1 $1
+{ 1 point! Preparing to take the opposition. [%cal c1d1] } 3... Ke4 4. Ke2
+{ Opposition secured! Drawn (1/2-1/2). [%cal d1e2] } ) 2... Kc4
+{ Black wins (-+). } ) 1... Kd4 2. e5 Kxe5 { Black wins (-+). } 1/2-1/2
 
 
 
@@ -4983,11 +5110,15 @@ Find the energetic king march! [%csl Gg5,Gh6,Gf7][%cal f4g5,g5h6] }
 
 { EXERCISE 4-11 (1 Star / 1 Point)
 
-1.c6? draws after 1...bxc6 2.Kxc6 Kc8 =.
 How does White put Black into decisive zugzwang? [%csl Gd8,Gc6][%cal e7d8,c5c6] }
-1. Kd8 { Driving the black king into the corner. [%cal e7d8] } 1... Ka8 2. c6
-$1 { 1 point! Decisive breakthrough! [%cal c5c6] } 2... bxc6 3. Kc7
-{ Total domination. Black must surrender the promotion (1-0). [%cal d8c7] } 1-0
+1. Kd6 $1 { Slower win that also earns 1 point. } ( 1. Kd8
+{ Driving the black king into the corner. [%cal e7d8] } 1... Ka8 2. c6 $1
+{ 1 point! Decisive breakthrough! [%cal c5c6] } 2... Kb8 ( 2... bxc6 3. Kc7
+{ Total domination. Black must surrender the promotion (1-0). [%cal d8c7] } )
+3. c7+ { Winning immediately (1-0). } ) 1... Kc8 2. c6 $2
+{ Premature push giving up the win. } ( 2. Ke7 Kb8 3. Kd7 Ka8 4. c6
+{ Decisive breakthrough and White wins (1-0). } ) 2... Kb8 3. c7+ Kc8
+{ Drawn (=). } 1-0
 
 
 
@@ -5008,11 +5139,12 @@ $1 { 1 point! Decisive breakthrough! [%cal c5c6] } 2... bxc6 3. Kc7
 { EXERCISE 4-12 (1 Star / 1 Point)
 
 White must stop Black from easily promoting the h-pawn.
-1.Kd3? loses to 1...Kxh2 2.Ke2 Kg2 -+.
 Find the deflection move! [%csl Gh4,Gf1][%cal h2h4,c4d3] }
-1. h4 $1 { 1 point! Deflecting Black's king away from g2! [%cal h2h4] } 1...
-Kg3 2. Kd3 { [%cal c4d3] } 2... Kxh4 3. Ke2 { [%cal d3e2] } 3... Kg3 4. Kf1
-{ Reaching the fortress of Example 4! Drawn (1/2-1/2). [%cal e2f1] } 1/2-1/2
+1. Kd3 $2 { Too slow. } ( 1. h4 $1
+{ 1 point! Deflecting Black's king away from g2! [%cal h2h4] } 1... Kg3 2. Kd3
+{ [%cal c4d3] } 2... Kxh4 3. Ke2 { [%cal d3e2] } 3... Kg3 4. Kf1
+{ Reaching the fortress of Example 4! Drawn (1/2-1/2). [%cal e2f1] } ) 1...
+Kxh2 2. Ke2 Kg2 { Black promotes (-+). } 1/2-1/2
 
 
 
@@ -5781,8 +5913,6 @@ Objective: Find the forced tactical sequence! [%csl Gh4,Gg5][%cal Gh4g5] }
 [White "A.Meek"]
 [Black "N.N."]
 [Result "1-0"]
-[FEN "rn1qkbnr/ppp2ppp/8/8/4Np2/5b2/PPPPQ1PP/R1B1KB1R w KQkq - 0 7"]
-[SetUp "1"]
 [Annotator "Artur Yusupov / Garry Markus"]
 [Chapter "5"]
 [Section "Theory"]
@@ -5794,10 +5924,10 @@ THEORY CONCEPT: MATE BY DOUBLE CHECK
 
 Double check is a simultaneous attack in which two pieces check the opposing king. This form of double attack can only be achieved via a discovered check.
 
-A double check is particularly dangerous for your opponent: the only move he can make is a king move! A mate by double check is also easily overlooked.
-
-Black hasn't seen the trap and captured on f3 with 6...Bxf3??. [%csl Ge2,Ge4,Ge8][%cal e2e8,e4f6] }
-7. Nf6# $1
+A double check is particularly dangerous for your opponent: the only move he can make is a king move! A mate by double check is also easily overlooked. [%csl Ge2,Ge4,Ge8][%cal e2e8,e4f6] }
+1. e4 e5 2. f4 exf4 3. Nf3 d5 4. Nc3 dxe4 5. Nxe4 Bg4 6. Qe2
+{ White sets a deadly trap along the e-file. [%csl Ge2][%cal e2e8] } 6... Bxf3
+{ Black misses the danger and captures on f3. } 7. Nf6#
 { Double check and mate! The knight checks from f6 while unmasking the queen on e2. [%csl Rf6,Re2][%cal f6e8,e2e8] }
 1-0
 
@@ -5810,17 +5940,17 @@ Black hasn't seen the trap and captured on f3 with 6...Bxf3??. [%csl Ge2,Ge4,Ge8
 [White "H.Lohmann"]
 [Black "R.Teschner"]
 [Result "0-1"]
-[FEN "r1b1q1kr/ppNnb1pp/5n2/8/3P4/8/PPP2PPP/R1BQKB1R b KQ - 0 10"]
-[SetUp "1"]
 [Annotator "Artur Yusupov / Garry Markus"]
 [Chapter "5"]
 [Section "Theory"]
 [Topic "Opening trap with double check"]
 
-{ 1.e4 e6 2.d4 d5 3.Nc3 dxe4 4.Nxe4 Nd7 5.Nf3 Ngf6 6.Nfg5 Be7 7.Nxf7 Kxf7 8.Ng5+ Kg8 9.Nxe6 Qe8 10.Nxc7??
+{ OPENING TRAP WITH DOUBLE CHECK
 
 A typical mistake: White was obviously only expecting a queen move, neglecting the lethal discovered line along the e-file. [%csl Ge8,Ge7,Ge1][%cal e7b4,e8e1] }
-10... Bb4# $1
+1. e4 e6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nd7 5. Nf3 Ngf6 6. Nfg5 Be7 7. Nxf7 Kxf7
+8. Ng5+ Kg8 9. Nxe6 Qe8 10. Nxc7
+{ Greedily attacking the rook, but walking into a mating pin. } 10... Bb4#
 { Double check and checkmate! The bishop checks from b4 while unmasking the queen on the e-file. [%csl Rb4,Re8][%cal b4e1,e8e1] }
 0-1
 
@@ -5869,23 +5999,24 @@ White prepares a devastating double check by sacrificing the queen. [%csl Gd8,Gd
 [Topic "Consecutive double checks"]
 
 { White launches a decisive mating assault by breaking open the long diagonal e5-h8. [%csl Gg7,Ge5][%cal g1g7,e5h8] }
-1. Rxg7 $3
-{ Breaking open the e5-h8 diagonal! (1.Qxf5 Rxf5 2.Bxf5 Qf8 is less clear). [%csl Rg7][%cal g1g7] }
-1... Bxc2 { Black captures the queen. (If 1...Rxg7 2.Qxf5 +-). [%cal f5c2] } 2.
-Rg6+ $1
-{ Discovered check! But not 2.Rxf7+ Kg8 3.Rg7+ Kf8 4.Bxc2 which is less accurate. [%cal g7g6] }
-2... Kh7
-{ The king must step forward. (If 2...Rf6 3.Bxf6+ Kh7 4.Bxc2! +-). [%cal h8h7] }
-3. Bxc2 $1
+1. Qxf5 { Alternative queen capture, which is less forcing. } ( 1. Rxg7 $3
+{ Breaking open the e5-h8 diagonal! [%csl Rg7][%cal g1g7] } 1... Rxg7
+{ If Black recaptures the rook. } ( 1... Bxc2
+{ Black captures the queen. [%cal f5c2] } 2. Rxf7+
+{ Less accurate discovered check. } ( 2. Rg6+ $1
+{ Discovered check! [%cal g7g6] } 2... Rf6 { Desperation block. } ( 2... Kh7
+{ The king must step forward. [%cal h8h7] } 3. Bxc2 $1
 { Eliminating the bishop. Black has no defence against the upcoming double checks. [%cal b1c2] }
-3... Nc4
-{ If 3...h5 4.Reg1 +-. White now unleashes two consecutive double checks! [%cal b6c4] }
-4. Rg7+
+3... h5 { Pawn advance try. } ( 3... Nc4
+{ White now unleashes two consecutive double checks! [%cal b6c4] } 4. Rg7+
 { First double check! Rook checks from g7 and bishop from c2. [%csl Rg7,Rc2][%cal g7h7,c2h7] }
 4... Kh8 { Forced. [%cal h7h8] } 5. Rh7+
 { Second double check! Rook checks from h7 and bishop from c2. [%csl Rh7,Rc2][%cal h7h8,c2h7] }
-5... Kg8 { Forced. [%cal h8g8] } 6. Rh8# { Checkmate! [%csl Rh8][%cal h7h8] }
-1-0
+5... Kg8 { Forced. [%cal h8g8] } 6. Rh8# { Checkmate! [%csl Rh8][%cal h7h8] } )
+4. Reg1 { White wins decisively (+-). } ) 3. Bxf6+ Kh7 4. Bxc2
+{ White wins (+-). } ) 2... Kg8 3. Rg7+ Kf8 4. Bxc2 ) 2. Qxf5
+{ White has a decisive advantage (+-). } ) 1... Rxf5 2. Bxf5 Qf8
+{ Black stays solid. } 1-0
 
 
 
@@ -5903,16 +6034,19 @@ Rg6+ $1
 [Section "Theory"]
 [Topic "Decoy queen sacrifice into double check"]
 
-{ White has a forced mate in six moves. } 1. Qh7+ $3
-{ Enticing the king onto the fatal d3-h7 diagonal. (1...Kf8 2.Qh8#). [%csl Rh7][%cal g6h7] }
-1... Kxh7 { Forced. [%cal g8h7] } 2. Nf6+ $1
+{ White has a forced mate in six moves. } 1. Qh7+ $3 ( 1. Qh7+ $3
+{ Enticing the king onto the fatal d3-h7 diagonal. [%csl Rh7][%cal g6h7] } 1...
+Kxh7 { Forced. [%cal g8h7] } 2. Nf6+ $1 ( 2. Nf6+ $1
 { Double check! Knight on f6 and bishop on d3. [%csl Rf6,Rd3][%cal f6h7,d3h7] }
-2... Kh8 { Retreating. If 2...Kxh6 3.Rh3+ Kg5 4.Rg3+ Kxf6 5.Rg6#. [%cal h7h8] }
-3. Bxg7+ $1 { Decisive clearance sacrifice. [%cal h6g7] } 3... Kxg7
-{ If 3...Rxg7 4.Rh3+ Bh5 5.Rxh5+ Rh7 6.Rxh7#. [%cal h8g7] } 4. Rg3+ $1
+2... Kh8 { Retreating. [%cal h7h8] } 3. Bxg7+ $1 ( 3. Bxg7+ $1
+{ Decisive clearance sacrifice. [%cal h6g7] } 3... Kxg7
+{ Recapture with king. [%cal h8g7] } 4. Rg3+ $1
 { Bringing the rook into the mating net. [%cal e3g3] } 4... Kxf6
 { King has no choice. [%cal g7f6] } 5. Rg6#
-{ Checkmate! [%csl Rg6][%cal g3g6] } 1-0
+{ Checkmate! [%csl Rg6][%cal g3g6] } ) 3... Rxg7 { Capturing with the rook. }
+4. Rh3+ Bh5 5. Rxh5+ Rh7 6. Rxh7# { Checkmate! } ) 2... Kxh6
+{ Capturing the bishop. } 3. Rh3+ Kg5 4. Rg3+ Kxf6 5. Rg6# { Checkmate! } )
+1... Kf8 { Declining the queen. } 2. Qh8# { Checkmate! } 1-0
 
 
 
@@ -5931,16 +6065,17 @@ Rg6+ $1
 [Topic "King hunt concluding in double check mate"]
 
 { Black launches an imaginative, forcing mating attack. } 1... Ng4+ $1
-{ Beginning the combination. (If 2.Bxg4 Qxc6 -+). [%cal f6g4] } 2. Kg3
-{ King steps up. [%cal f2g3] } 2... Qxe3 { Attacking the rook. [%cal c5e3] } 3.
-Re2 { Guarding the rook. [%cal d2e2] } 3... Qxf4+ $3
+{ Beginning the combination. [%cal f6g4] } 2. Bxg4
+{ If White captures the knight. } ( 2. Kg3 { King steps up. [%cal f2g3] } 2...
+Qxe3 { Attacking the rook. [%cal c5e3] } 3. Re2
+{ Guarding the rook. [%cal d2e2] } 3... Qxf4+ $3
 { What has Black been preparing? A spectacular queen sacrifice! [%csl Rf4][%cal e3f4] }
 4. Kxf4 { Forced capture. [%cal g3f4] } 4... g5+
 { Driving the white king further. [%cal g6g5] } 5. Kg3 { Retreat. [%cal f4g3] }
 5... f4+ { Closing the net. [%cal f5f4] } 6. Kh3 { Forced. [%cal g3h3] } 6...
 Nf2#
 { Double check and mate! Knight checks from f2 and bishop from e6. [%csl Rf2,Re6][%cal f2h3,e6h3] }
-0-1
+) 2... Qxc6 { Black wins decisive material (-+). } 0-1
 
 
 
@@ -5960,15 +6095,17 @@ Nf2#
 
 { White initiates a breakthrough with a knight sacrifice. } 1. Ng6+ $3
 { The threat is now a discovered check followed by Qh7#. [%csl Rg6][%cal h4g6] }
-1... hxg6 { Forced capture. [%cal h7g6] } 2. fxg6
-{ Threatening discovered check and mate. (2.Bg7+ only leads to a draw after 2...Kxg7 3.Qxg6+ Kh8 4.Qh6+ Kg8 5.Qg6+=). [%cal f5g6] }
-2... Qf1+ { Black tries to counterattack. [%cal a1f1] } 3. Kh4
+1... hxg6 { Forced capture. [%cal h7g6] } 2. Bg7+
+{ Premature discovered check. } ( 2. fxg6
+{ Threatening discovered check and mate. [%cal f5g6] } 2... Qf1+
+{ Black tries to counterattack. [%cal a1f1] } 3. Kh4
 { King escapes. [%cal h3h4] } 3... Qf3
 { Black attacks the queen, but White replies with a double check! [%cal f1f3] }
 4. Bg7+ $3
 { Double check! Bishop checks from g7 and queen from h5. [%csl Rg7,Rh5][%cal g7h8,h5h8] }
 4... Kxg7 { King must take. [%cal h8g7] } 5. Qh7#
-{ Checkmate! [%csl Rh7][%cal h5h7] } 1-0
+{ Checkmate! [%csl Rh7][%cal h5h7] } ) 2... Kxg7 3. Qxg6+ Kh8 4. Qh6+ Kg8 5.
+Qg6+ $10 { Draw by perpetual check (=). } 1-0
 
 
 
@@ -5987,15 +6124,18 @@ Nf2#
 [Topic "Beware of double check"]
 
 { Here is another example of the theme: 'Beware of the double check'. } 1. Rd1
-$1 { Threatening immediate mate with Qd8#. [%cal a1d1] } 1... Qxc3+
-{ Greedily grabbing the knight. (1...Bg4 was better). [%cal b2c3] } 2. Bd2 $1
-{ Blocking the check and setting up the trap. [%cal c1d2] } 2... Qxc4 $4
-{ Black does not spot the trap with which we are already familiar! He had to play 2...Nd5 3.Bxc3 Bxd6 4.exd5 +/-. [%cal c3c4] }
+$1 { Threatening immediate mate with Qd8#. [%cal a1d1] } 1... Bg4
+{ Better resistance developing a piece. } ( 1... Qxc3+
+{ Greedily grabbing the knight. [%cal b2c3] } 2. Bd2 $1
+{ Blocking the check and setting up the trap. [%cal c1d2] } 2... Nd5
+{ Black avoids the trap. } ( 2... Qxc4 $4
+{ Black does not spot the trap with which we are already familiar! [%cal c3c4] }
 3. Qd8+ $3 { The classic queen sacrifice! [%csl Rd8][%cal d6d8] } 3... Kxd8
 { Forced capture. [%cal e8d8] } 4. Ba5+
 { Double check! Bishop on a5 and rook on d1. [%csl Ra5,Rd1][%cal a5d8,d1d8] }
 4... Ke8 { The only move. [%cal d8e8] } 5. Rd8#
-{ Checkmate! [%csl Rd8][%cal d1d8] } 1-0
+{ Checkmate! [%csl Rd8][%cal d1d8] } ) 3. Bxc3 Bxd6 4. exd5
+{ White has a clear advantage (+/-). } ) 1-0
 
 
 
@@ -6014,10 +6154,15 @@ $1 { Threatening immediate mate with Qd8#. [%cal a1d1] } 1... Qxc3+
 [Topic "Surviving the double check"]
 
 { Although a double check is a dangerous weapon, it does not always win! White can survive the double check. }
-1. g3 $1
-{ Accurate defense! (1.h3?! Ne4+ 2.Kh2 Qxd6+ is less good. And certainly not 1.d7?? Nh3+ 2.Kh1 Qg1+ 3.Rxg1 Nf2# smothered mate!). [%cal g2g3] }
-1... Nh3+ { Delivering double check. [%cal f2h3] } 2. Kg2
-{ White king steps safely aside and White wins (+-). [%cal g1g2] } 1-0
+1. h3 $14 { Less good pawn push. } ( 1. d7 $4
+{ A fatal blunder walking into smothered mate! } 1... Nh3+ 2. Kh1 Qg1+ 3. Rxg1
+Nf2# { Smothered checkmate! } ) ( 1. Rxf2 $4 { Blunder losing back rank. } 1...
+Rc1+ { Black wins. } ) ( 1. g3 $1 { Accurate defense! [%cal g2g3] } 1... Ne4+
+{ Alternative discovered check. } ( 1... Nh3+
+{ Delivering double check. [%cal f2h3] } 2. Kg2
+{ White king steps safely aside and White wins (+-). [%cal g1g2] } ) 2. Kh1 Nf6
+3. Kg2 { White is winning (+-). } ) 1... Ne4+ 2. Kh2 Qxd6+ 3. Qxd6 Nxd6
+{ White's advantage is reduced. } 1-0
 
 
 
@@ -6086,8 +6231,9 @@ In the test which follows, try to exploit the power of the double check! [%csl G
 { Enticing the king onto the f-file. [%csl Rf1][%cal c4f1] } 2. Kxf1
 { Forced capture. [%cal g1f1] } 2... Bd3+
 { Double check! Bishop on d3 and rook on f8. [%csl Rd3,Rf8][%cal d3f1,f8f1] }
-3. Ke1 { 3.Kg1 meets the same fate: 3...Rf1#. [%cal f1e1] } 3... Rf1#
-{ Checkmate! (1 point). [%csl Rf1][%cal f8f1] } 0-1
+3. Kg1 { Alternative king retreat. } ( 3. Ke1
+{ King tries to escape. [%cal f1e1] } 3... Rf1#
+{ Checkmate! (1 point). [%csl Rf1][%cal f8f1] } ) 3... Rf1# { Checkmate! } 0-1
 
 
 
@@ -6104,10 +6250,12 @@ In the test which follows, try to exploit the power of the double check! [%csl G
 [Difficulty "*"]
 [Points "1"]
 
-{ Ex. 5-3 (*): White to play and win (1 point). } 1. Rxe6 $3
-{ Opening up the c4-g8 diagonal! (1...Qf7 2.Rg6+ hxg6 3.Qxf7#; 1...Nxe6 2.Bxe6++-). [%csl Re6][%cal e1e6] }
-1... Qxf5 { Black takes the queen. [%cal g6f5] } 2. Rg6#
+{ Ex. 5-3 (*): White to play and win (1 point). } 1. Rxe6 $3 ( 1. Rxe6 $3 Nxe6
+{ Knight capture. } 2. Bxe6+ { White has a decisive advantage (+-). } ) ( 1.
+Rxe6 $3 { Opening up the c4-g8 diagonal! [%csl Re6][%cal e1e6] } 1... Qxf5
+{ Black takes the queen. [%cal g6f5] } 2. Rg6#
 { Mate by double check! (1 point). Rook checks from g6 and bishop from c4. [%csl Rg6,Rc4][%cal g6g8,c4g8] }
+) 1... Qf7 { Defensive queen retreat. } 2. Rg6+ hxg6 3. Qxf7# { Checkmate! }
 1-0
 
 
@@ -6125,14 +6273,20 @@ In the test which follows, try to exploit the power of the double check! [%csl G
 [Difficulty "**"]
 [Points "2"]
 
-{ Ex. 5-4 (**): White to play and win (2 points). } 1. Qxe5+ $3
-{ Sacrificing the queen! (1.Rd7! also earns 1 point). [%csl Re5][%cal e6e5] }
-1... Nxe5 { If 1...Kf8 2.Rd8# or 1...Rf6 2.Bxf6++-. [%cal g6e5] } 2. Bf6+ $1
-{ First double check! (1 point). But not 2.Bh6+? Kh8. [%csl Rf6,Rd6][%cal f6g7,d6g6] }
-2... Kh6 { If 2...Kf8 3.Rd8#. [%cal g7h6] } 3. Bg7+ $3
+{ Ex. 5-4 (**): White to play and win (2 points). } 1. Rd7 $1
+{ Also very good, earning 1 point. } ( 1. Rd7 $1 Rxd7 2. Qxd7+ Qf7 3. Bh6+
+{ Decisive advantage (+-). } ) ( 1. Qxe5+ $3 Kf8 { Declining the queen. } 2.
+Rd8# { Checkmate! } ) ( 1. Qxe5+ $3 Rf6 { Rook block. } 2. Bxf6+
+{ White wins decisive material (+-). } ) ( 1. Qxe5+ $3
+{ Sacrificing the queen! [%csl Re5][%cal e6e5] } 1... Nxe5
+{ Knight takes queen. [%cal g6e5] } 2. Bh6+ { Inaccurate discovered check. } (
+2. Bf6+ $1 Kf8 { King steps to f8. } 3. Rd8# { Checkmate! } ) ( 2. Bf6+ $1
+{ First double check! (1 point). [%csl Rf6,Rd6][%cal f6g7,d6g6] } 2... Kh6
+{ King runs to h6. [%cal g7h6] } 3. Bg7+ $3
 { Second double check! Bishop on g7 and rook on g3. [%csl Rg7,Rg3][%cal g7h6,g3g6] }
 3... Kh5 { The only retreat. [%cal h6h5] } 4. Rh6#
-{ Checkmate! (another 1 point - total 2 points). [%csl Rh6][%cal d6h6] } 1-0
+{ Checkmate! (another 1 point - total 2 points). [%csl Rh6][%cal d6h6] } ) 2...
+Kh8 { Black defends successfully. } ) 1... Rf8 2. Rf3 { White wins (+-). } 1-0
 
 
 
@@ -6195,15 +6349,16 @@ In the test which follows, try to exploit the power of the double check! [%csl G
 
 { Ex. 5-7 (**): White to play and win (2 points). } 1. Bg7+ $3
 { Decoy sacrifice! (1 point). [%csl Rg7][%cal h6g7] } 1... Kxg7
-{ Forced. [%cal h8g7] } 2. Ne8+
+{ Forced. [%cal h8g7] } 2. Ne8+ $1 ( 2. Ne8+
 { Double check! Knight on e8 and queen on e5. [%csl Re8,Re5][%cal e8g7,e5g7] }
-2... Kh6 { If 2...Kg8 3.Qg7#. [%cal g7h6] } 3. Qf4+
-{ Continuing the king hunt. (3...Kh5 4.Nf6#). [%cal e5f4] } 3... g5
+2... Kh6 { King steps to h6. [%cal g7h6] } 3. Qf4+ $1 ( 3. Qf4+
+{ Continuing the king hunt. [%cal e5f4] } 3... g5
 { Desperation block. [%cal g6g5] } 4. Qf6+
 { Driving the king into the open. [%cal f4f6] } 4... Kh5
-{ Forced. [%cal h6h5] } 5. Ng7+
-{ Decisive check! (1 point - total 2 points). Black resigned. After 5...Kh4 there comes 6.Qf2#. [%cal e8g7] }
-1-0
+{ Forced. [%cal h6h5] } 5. Ng7+ $1
+{ Decisive check! (1 point - total 2 points). Black resigned. [%cal e8g7] }
+5... Kh4 { Black's only legal reply. } 6. Qf2# { Checkmate! } ) 3... Kh5 4.
+Nf6# { Checkmate! } ) 2... Kg8 3. Qg7# { Checkmate! } 1-0
 
 
 
@@ -6222,9 +6377,9 @@ In the test which follows, try to exploit the power of the double check! [%csl G
 
 { Ex. 5-8 (*): White to play and win (1 point). A famous position, but shocking all the same. }
 9. Qd8+ $3 { The immortal queen sacrifice! [%csl Rd8][%cal d3d8] } 9... Kxd8
-{ Forced capture. [%cal e8d8] } 10. Bg5+
-{ Double check! (1 point). Black resigned. If 10...Kc7 11.Bd8#, and after 10...Ke8 11.Rd8#. [%csl Rg5,Rd1][%cal g5d8,d1d8] }
-1-0
+{ Forced capture. [%cal e8d8] } 10. Bg5+ $1
+{ Double check! (1 point). Black resigned. [%csl Rg5,Rd1][%cal g5d8,d1d8] }
+10... Kc7 ( 10... Ke8 11. Rd8# { Checkmate! } ) 11. Bd8# { Checkmate! } 1-0
 
 
 
@@ -6242,17 +6397,17 @@ In the test which follows, try to exploit the power of the double check! [%csl G
 [Points "2"]
 
 { Ex. 5-9 (**): White to play and win (2 points). You should know this one by now! }
-1. Qd8+ $3
-{ Decoy sacrifice! (If 1...Kf7 2.e6+ Kxe6 3.Nf4+ Kf7 4.Ne5#). [%csl Rd8][%cal d4d8] }
-1... Kxd8 { Forced. [%cal e8d8] } 2. Bg5+
+1. Qd8+ $3 ( 1. Qd8+ $3 { Decoy sacrifice! [%csl Rd8][%cal d4d8] } 1... Kxd8
+{ Forced. [%cal e8d8] } 2. Bg5+
 { Double check! (1 point). [%csl Rg5,Rd1][%cal g5d8,d1d8] } 2... Ke8
 { Retreat. [%cal d8e8] } 3. Rd8+
 { Driving the king into the open. [%cal d1d8] } 3... Kf7
-{ Only move. [%cal e8f7] } 4. e6+ $1
-{ Sacrificing the pawn to open lines! (1 point). [%cal e5e6] } 4... Kxe6
-{ If 4...Kg6 5.Nf4#, or 4...Bxe6 5.Ne5#. [%cal f7e6] } 5. Nf4+
+{ Only move. [%cal e8f7] } 4. e6+ $1 ( 4. e6+ $1 Bxe6 5. Ne5# { Checkmate! } )
+( 4. e6+ $1 { Sacrificing the pawn to open lines! (1 point). [%cal e5e6] } 4...
+Kxe6 { King captures. [%cal f7e6] } 5. Nf4+
 { Checking the exposed king. [%cal e2f4] } 5... Kf7 { Forced. [%cal e6f7] } 6.
-Ne5# { Checkmate! [%csl Re5][%cal f3e5] } 1-0
+Ne5# { Checkmate! [%csl Re5][%cal f3e5] } ) 4... Kg6 5. Nf4# { Checkmate! } )
+1... Kf7 { King runs. } 2. e6+ Kxe6 3. Nf4+ Kf7 4. Ne5# { Checkmate! } 1-0
 
 
 
@@ -6270,11 +6425,10 @@ Ne5# { Checkmate! [%csl Re5][%cal f3e5] } 1-0
 [Points "1"]
 
 { Ex. 5-10 (*): Black to play and win (1 point). } 1... Qd1+ $3
-{ White resigned in view of 2.Kxd1 Ne3+ 3.Ke1 Rxd1#. [%csl Rd1][%cal d3d1] } 2.
-Kxd1 { Forced capture. [%cal e1d1] } 2... Ne3+
+{ White resigned! (1 point). [%csl Rd1][%cal d3d1] } 2. Kxd1
+{ Forced capture. } 2... Ne3+
 { Double check! Knight on e3 and rook on d8. [%csl Re3,Rd8][%cal e3d1,d8d1] }
-3. Ke1 { Only retreat. [%cal d1e1] } 3... Rd1#
-{ Checkmate! (1 point). [%csl Rd1][%cal d8d1] } 0-1
+3. Ke1 { Only retreat. } 3... Rd1# { Checkmate! [%csl Rd1][%cal d8d1] } 0-1
 
 
 
@@ -7142,8 +7296,9 @@ Rxb7 { Recapturing the knight. [%csl Yb7] } 2. Qxb7 $1
 Qxb7 { Forced. [%csl Yb7] } 3. Rxc8 { Capturing the first rook. [%csl Gc8] }
 3... Kf8 { Black's king steps up. [%csl Yf8] } 4. Rb8 $1
 { After this strong move, Black can no longer defend his knights. [%csl Gb8] }
-4... Qxb8 { If 4...Qxb8 [%csl Yb8] } ( 4... Qa7 { If 4...Qa7 [%csl Ya7] } 5.
-Rxe8+ { Decisive rook sacrifice. [%csl Ge8] } 5... Kxe8 6. Rc8+ Ke7 7. Nc6+
+4... Qxb8 { If Black captures the rook with the queen: [%csl Yb8] } ( 4... Qa7
+{ If Black retreats the queen to a7: [%csl Ya7] } 5. Rxe8+
+{ Decisive rook sacrifice. [%csl Ge8] } 5... Kxe8 6. Rc8+ Ke7 7. Nc6+
 { Forking king and queen. [%csl Gc6,Ye7,Ya7] } ) ( 4... Qe7
 { Black tries to hold on. [%csl Ye7] } 5. Rxa8
 { Winning the knight. [%csl Ga8] } 5... g6 6. Rcc8
@@ -7172,12 +7327,14 @@ Rxe8+ { Decisive rook sacrifice. [%csl Ge8] } 5... Kxe8 6. Rc8+ Ke7 7. Nc6+
 
 { Black resigned because he could not simultaneously ward off the mate threat and protect his bishop. [%csl Ge4,Gd3,Yg5,Yd4][%cal g2g3] }
 1. g3 $1 { Shattering the defensive barrier. [%csl Gg3] } 1... hxg3
-{ Forced capture. [%csl Yg3] } 2. hxg3
-{ Recapturing with lethal threats. [%csl Gg3] } 2... Kh6
-{ Variation a [%csl Yh6] } ( 2... Kh5 { Variation b [%csl Yh5] } 3. Qh7+ Kg4 4.
-Be2+ Kg5 5. Qh5# $1 { Checkmate! [%csl Gh5] } ) ( 2... Qh6+
-{ Variation c [%csl Yh6] } 3. Kg2 c5 4. Qf5# $1 { Checkmate! [%csl Gf5] } ) 3.
-Qh7+ { [%csl Gh7] } 3... Kg5 4. Qh4# $1 { Checkmate! [%csl Gh4] } 1-0
+{ Forced capture. [%csl Yg3] } 2. hxg3 $1
+{ Recapturing with lethal threats. Black resigned. [%csl Gg3] } 2... Kh6
+{ Variation a [%csl Yh6] } ( 2... Kh5 { Variation b [%csl Yh5] } 3. Qh7+ Qh6
+{ Defense with queen. } ( 3... Kg4 4. Be2+ Kxg3 { King captures pawn. } ( 4...
+Kg5 5. Qh5# $1 { Checkmate! [%csl Gh5] } ) 5. Qh2# { Checkmate! } ) 4. Qf5+ Qg5
+5. Qh3+ { Checkmate! } ) ( 2... Qh6+ { Variation c [%csl Yh6] } 3. Kg2 c5 4.
+Qf5# $1 { Checkmate! [%csl Gf5] } ) 3. Qh7+ { [%csl Gh7] } 3... Kg5 4. Qh4# $1
+{ Checkmate! [%csl Gh4] } 1-0
 
 
 
@@ -7202,7 +7359,14 @@ Kxg7 { Forced recapture. [%csl Yg7] } 2. Nd4 $1
 Qc8 { Queen retreats. [%csl Yc8] } 3. Nf5+
 { Checking from f5! [%csl Gf5,Yg7][%cal f5g7] } 3... Kg8 4. Qg3+
 { Queen enters the attack with crushing force. [%csl Gg3] } 4... Ng4 5. Qxg4+
-{ Winning the piece back. Black resigned in view of 6.Ne7+. [%csl Gg4] } 1-0
+$1
+{ Winning the piece back. Black resigned in view of the fork on e7. [%csl Gg4] }
+5... Bg5 { Interposing the bishop. } ( 5... Rg6 { Interposing the rook. } 6.
+Nxe7+
+{ Forking king and queen winning decisive material (+-). [%csl Ge7,Yg8,Yc8][%cal e7g8,e7c8] }
+) 6. Ne7+
+{ Forking king and queen winning decisive material (+-). [%csl Ge7,Yg8,Yc8][%cal e7g8,e7c8] }
+1-0
 
 
 
@@ -7225,10 +7389,14 @@ Qc8 { Queen retreats. [%csl Yc8] } 3. Nf5+
 Tarrasch: 'The queen is generally not as strong as two rooks... Because two rooks can attack the same square twice, they are superior to the queen.'
 
 Normally such endings should be drawn by perpetual check, but here White's pieces are unfavourably placed and White loses the queen. [%csl Ge7,Gg6,Yh5,Yf5][%cal e7e6] }
-1... Ree6 $1 { The threat is 2...Rh6+, 3...Reg6+, and 4...Rf6. [%csl Ge6] } 2.
-Qd5 Rh6+ 3. Kg4 Reg6+ 4. Kf4 Rh4+ 5. Kf5 Rh5+
+1... Rh6+ { Alternative line winning in similar fashion. } ( 1... Ree6 $1
+{ Cutting off the king and preparing a lethal rook battery. [%csl Ge6] } 2. Kh4
+{ If White tries a waiting move: } ( 2. Qd5 { White attacks the rook. } 2...
+Rh6+ 3. Kg4 Reg6+ 4. Kf4 Rh4+ 5. Kf5 Rh5+
 { Double attack winning the queen on d5. [%csl Gh5,Yf5,Yd5][%cal h5f5,h5d5] }
-6. Kf4 Rxd5 { 0-1 Black wins. } 0-1
+6. Kf4 Rxd5 { 0-1 Black wins. } ) 2... Rh6+ 3. Kg4 Reg6+ 4. Kf4 Rf6
+{ Pinning and winning the queen (-+). } ) 2. Kg5 Ree6
+{ Black dominates and wins (-+). } 0-1
 
 
 
@@ -7249,11 +7417,10 @@ Qd5 Rh6+ 3. Kg4 Reg6+ 4. Kf4 Rh4+ 5. Kf5 Rh5+
 { A rook, minor piece and passed pawn on the 6th (3rd) rank are superior to the queen. [%csl Ge6,Gf5,Yf2][%cal e6g5] }
 1... Ng5 { Black redeploys knight to hunt down the f2-pawn. } 2. Kg3 Nf3 3. Qe4
 Ne5 4. Qc2 Ng4 5. f3 Ne5 6. f4 Ng4 7. Qd3 Nh6 8. Qd6+ Kh7 9. Qd3 g6 10. Qd7 Ng4
-11. Qa7 Kg7 12. Qd4+ Nf6 13. Qb2 Kh7 14. Qb7 Nd5 15. Qa7 Nxf4
-{ Winning the f-pawn! } 16. Qd7 Ne6 17. Qb7 Rf4 18. Qb5 h4+ 19. Kh3 g5 20. Qb7
-Nf8 { Sheltering the king on g6. } 21. Qd5 Kh6 22. Qd6+ Ng6 23. Qd2 g4+ 24. Kg2
-Kh5 25. Qd5+ f5 26. Qd7 h3+ 27. Kg1 g3 { Crushing pawn wedge. } 28. Qh7+ Kg5
-29. Qxh3 Nh4 { 0-1 White resigns. } 0-1
+11. Qa7 Kg7 12. Qd4+ Nf6 13. Qb2 Kh7 14. Qb7 Nd5 15. Qa7 Nxf4 16. Qd7 Ne6 17.
+Qb7 Rf4 18. Qb5 h4+ 19. Kh3 g5 20. Qb7 Nf8 21. Qd5 Kh6 22. Qd6+ Ng6 23. Qd2 g4+
+24. Kg2 Kh5 25. Qd5+ f5 26. Qd7 h3+ 27. Kg1 g3 28. Qh7+ Kg5 29. Qxh3 Nh4
+{ White resigned. } 30. Qxg3+ Rg4 { Pinning and winning the queen (-+). } 0-1
 
 
 
@@ -7269,13 +7436,22 @@ Kh5 25. Qd5+ f5 26. Qd7 h3+ 27. Kg1 g3 { Crushing pawn wedge. } 28. Qh7+ Kg5
 [Annotator "Artur Yusupov / Garry Markus"]
 [Chapter "6"]
 [Section "Theory"]
-[Topic "Three pawns against minor piece"]
+[Topic "Attack on the kingside"]
 
-{ In the middlegame, three pawns are normally weaker than a minor piece. White launches a kingside attack. [%csl Gc4,Gf4,Gd3,Yg7][%cal c2f2,e4e5] }
-1. Qf2 { Directing the queen to the kingside assault. } 1... Ra7 2. e5
-{ Pawn sacrifice opening diagonals and files. } 2... fxe5 3. Nxe5
-{ Knights converge on Black's weak squares. } 3... Rae7 4. Nf7
-{ Decisive tactical strike! } 4... Rxf7 5. Rxe8 { 1-0 Black resigns. } 1-0
+{ The correct plan here is an attack on the kingside. [%csl Gc4,Gf4,Gf1][%cal c2f2] }
+1. Qf2 $1 { Organizing the assault on the f-file. [%csl Gf2] } 1... b5
+{ Counterattack on queenside arrives too late. } ( 1... Ra7
+{ Black prepares defense along the 7th rank. } 2. e5 $1
+{ Pawn break! [%csl Ge5] } 2... fxe5 3. Nxe5 $1
+{ Central knight jump. [%csl Ge5] } 3... Rxe5 { Exchanging rooks. } ( 3... Bg5
+{ Bishop sortie. } 4. Nf7 Rxf7 5. Nh5+ Kh6 6. Qxf7 Rxe1 7. Rxe1 gxh5 8. Bd3
+Be3+ 9. Rxe3 dxe3 10. Qxh7+ Kg5 11. Qg7+ Kh4 12. g3+ Kh3 13. Bf1#
+{ Checkmate! } ) ( 3... Rae7 4. Nf7 $1 { Forking queen and rook. [%csl Gf7] }
+4... Qc6 ( 4... Qc7 5. Nh5+ gxh5 6. Qf6+ { Decisive advantage (+-). } ) ( 4...
+Rxf7 { Black gives up the exchange. } 5. Rxe8 { 1-0 Black resigns. } ) 5. Nxd8
+{ White wins material (+-). } ) 4. Rxe5 Qxe5 5. Ne6+ Kh6 6. Qf8+ Kh5 7. Be2+
+Qxe2 8. Nf4+ { Winning the queen (+-). } ) 2. e5 fxe5 3. Nxe5 bxc4 4. Nh5+ gxh5
+5. Qf7+ { White wins (+-). } 1-0
 
 
 
@@ -7293,13 +7469,15 @@ Kh5 25. Qd5+ f5 26. Qd7 h3+ 27. Kg1 g3 { Crushing pawn wedge. } 28. Qh7+ Kg5
 [Section "Theory"]
 [Topic "Two minor pieces vs rook and pawns"]
 
-{ In the middlegame, two minor pieces are often stronger than a rook and two pawns. [%csl Gh3,Gd2,Yg8][%cal d2c3] }
-1. Bc3 { The two bishops coordinate on razor-sharp diagonals. } 1... f6 2. Be6+
-{ Checking the king and driving it into the corner. } 2... Kh8 3. Qf5
-{ Pressure builds on f6. } 3... c6 4. Rd1
-{ Bringing the rook into the attack. } 4... Re7 5. Rd6
-{ Paralysing Black's defense. } 5... h5 6. Bc4
-{ 1-0 Black cannot defend the f6-pawn. } 1-0
+{ The black castled position is too open. White organizes a rapid attack. [%csl Gc2,Gd2,Gh3][%cal d2c3] }
+1. Bc3 { Centralizing the bishop with tempo. [%csl Gc3] } 1... Rxe1
+{ Exchanging rooks. } ( 1... Qg6 2. Bf5 Qc6 3. Bh7# { Checkmate! } ) ( 1... f6
+{ Closing the diagonal. } 2. Be6+ { Infiltration check. [%csl Ge6] } 2... Kh8
+3. Qf5 { Targeting the f6 pawn. [%csl Gf5] } 3... c6 4. Rd1
+{ Bringing the rook to the open file. [%csl Gd1] } 4... Re7 5. Rd6 $1
+{ Dominating the 6th rank. [%csl Gd6] } 5... h5 6. Bc4
+{ 1-0 Black cannot defend the f6-pawn. } ) 2. Bxg7 Kxg7 3. Qc3+
+{ White has a clear advantage (+-). } 1-0
 
 
 
@@ -7318,9 +7496,9 @@ Kh5 25. Qd5+ f5 26. Qd7 h3+ 27. Kg1 g3 { Crushing pawn wedge. } 28. Qh7+ Kg5
 [Exercise "6-1"]
 [Difficulty "**"]
 
-{ Ex. 6-1: Black has a material advantage and White must fight for a draw. [%csl Gd3,Ya4][%cal d3f5] }
-1. Qxf5+ $3 { Brilliant queen sacrifice forcing stalemate! [%csl Gf5,Yf7] }
-1... Rxf5 { Stalemate! 1/2-1/2 (2 points) [%csl Rf5] } 1/2-1/2
+{ Ex. 6-1: White to move and save the game. [%csl Gd3][%cal d3f5] } 1. Qxf5+ $3
+{ (2 points) Brilliant stalemate sacrifice! [%csl Rf5][%cal d3f5] } 1... Rxf5
+{ 1/2-1/2 Stalemate! White has no legal moves. [%csl Ra4] } 1/2-1/2
 
 
 
@@ -7339,12 +7517,15 @@ Kh5 25. Qd5+ f5 26. Qd7 h3+ 27. Kg1 g3 { Crushing pawn wedge. } 28. Qh7+ Kg5
 [Exercise "6-2"]
 [Difficulty "**"]
 
-{ Ex. 6-2: White exploits the weaknesses in Black's kingside. [%csl Gg4,Yh6][%cal g4h6] }
-1. Nxh6 { Shattering Black's pawn shield. } 1... Kxh6 2. Nxg5
-{ (2 points) Winning back material with decisive advantage. } 2... Kg7 3. Nxf7
-Qxf7 4. b4 Nb7 5. Bf4 a5 6. bxa5 Ra8 7. a4 bxa4 8. Rxa4 Rxa5 9. Rb4 Ra8 10. Rb6
-Nd8 11. Qb1 Ra7 12. Kg2 Rb7 13. Rxb7 Nxb7 14. Qb6 Qd7 15. Qc7
-{ 1-0 The exchange of queens leaves the knight marooned on b7. } 1-0
+{ Ex. 6-2: White to move and win material. [%csl Gg4,Gf3][%cal g4h6] } 1. b4
+{ Equally good way to play. } ( 1. Nxh6 $1 { Shattering Black's pawn shield. }
+1... Kxh6 2. Nxg5 $1 ( 2. Nxg5 $1 fxg5 3. Bxg5+ { White wins (+-). } ) ( 2.
+Nxg5 { (2 points) Winning back material with decisive advantage. } 2... Kg7 3.
+Nxf7 Qxf7 4. b4 Nb7 5. Bf4 a5 6. bxa5 Ra8 7. a4 bxa4 8. Rxa4 Rxa5 9. Rb4 Ra8
+10. Rb6 Nd8 11. Qb1 Ra7 12. Kg2 Rb7 13. Rxb7 Nxb7 14. Qb6 Qd7 15. Qc7
+{ 1-0 The exchange of queens leaves the knight marooned on b7. } ) 2... Rff8 3.
+Nxe6+ { White has a decisive advantage (+-). } ) 1... Nc6 2. Nxh6
+{ White wins (+-). } 1-0
 
 
 
@@ -7363,10 +7544,14 @@ Nd8 11. Qb1 Ra7 12. Kg2 Rb7 13. Rxb7 Nxb7 14. Qb6 Qd7 15. Qc7
 [Exercise "6-3"]
 [Difficulty "**"]
 
-{ Ex. 6-3: Black to move. [%csl Gc6][%cal c6e5] } 1... Ne5
-{ (2 points) Exploiting the loose white position. } 2. dxe5 Rd7+ 3. Ke1 Qxc3+
-4. Kf2 Rd2+ 5. Kg3 Qxe5+ 6. Qf4 Qxf4+ 7. exf4 hxg6 { 0-1 Black wins easily. }
-0-1
+{ Ex. 6-3: Black to move. [%csl Gc6][%cal c6e5] } 1... Ne7
+{ Less convincing attempt. } ( 1... Na5
+{ Also earns 1 point, but less precise. } ) ( 1... Ne5 $1
+{ (2 points) Exploiting the loose white position. White resigned. } 2. dxe5 (
+2. Rag1 Nxf3+ 3. Kd1 Nxg1 { Black wins (-+). } ) ( 2. Rxf6 Nxf3+ 3. Kd1 Qxc3
+{ Black wins (-+). } ) 2... Rd7+ 3. Ke1 Qxc3+ 4. Kf2 Rd2+ 5. Kg3 Qxe5+ 6. Qf4
+Qxf4+ 7. exf4 hxg6 { Black wins easily (-+). } ) 2. Rg2 Nd5 3. Rag1
+{ White organizes defense. } 0-1
 
 
 
@@ -7386,7 +7571,12 @@ Nd8 11. Qb1 Ra7 12. Kg2 Rb7 13. Rxb7 Nxb7 14. Qb6 Qd7 15. Qc7
 [Difficulty "*"]
 
 { Ex. 6-4: White to move. [%csl Gf1,Yf7][%cal f1f7] } 1. Rxf7+ $1
-{ (1 point) Black resigned. If 1...Rxf7 2.Nxe6++- [%csl Gf7,Yg7] } 1-0
+{ (1 point) Black resigned. [%csl Gf7,Yg7] } 1... Rxf7 ( 1... Kg8 2. Nxe6
+{ White wins (+-). } ) ( 1... Kh6 2. Rxh7+ Kxg5 3. h4+ Kf6 ( 3... Kg4 4. Be2+
+Kg3 ( 4... Rf3 5. Bxf3+ Kf5 6. Rf7+ Qf6 7. g4# { Checkmate! } ) 5. Ne4#
+{ Checkmate! } ) ( 3... Kf5 4. Rf1+ Kg4 5. Be2+ Kg3 ( 5... Rf3 6. Bxf3+ Kf5 7.
+Be2# { Checkmate! } ) 6. Ne4# { Checkmate! } ) 4. Rf1# { Checkmate! } ) 2.
+Nxe6+ { Forking king and queen (+-). } 1-0
 
 
 
@@ -7406,8 +7596,9 @@ Nd8 11. Qb1 Ra7 12. Kg2 Rb7 13. Rxb7 Nxb7 14. Qb6 Qd7 15. Qc7
 [Difficulty "*"]
 
 { Ex. 6-5: White to move. [%csl Gb5,Yf3][%cal b5e2] } 1. Qe2 $1
-{ (1 point) Pinning the rook against the king. [%csl Ge2] } 1... h3 2. Kh2 $1
-{ 1-0 Black is in complete zugzwang! [%csl Gh2] } 1-0
+{ (1 point) Pinning the rook against the king. [%csl Ge2] } 1... Kg3 ( 1... h3
+2. Kh2 $1 { 1-0 Black is in complete zugzwang! [%csl Gh2] } ) 2. Qg2#
+{ Checkmate! } 1-0
 
 
 
@@ -7427,10 +7618,11 @@ Nd8 11. Qb1 Ra7 12. Kg2 Rb7 13. Rxb7 Nxb7 14. Qb6 Qd7 15. Qc7
 [Difficulty "**"]
 
 { Ex. 6-6: White to move. [%csl Gf6][%cal f6d7] } 1. Nd7 $1
-{ (1 point) Threatening mate with c3#. [%csl Gd7] } 1... Bxd3 2. c3+ $1
-{ (1 point) Forcing the king onto c4. [%csl Gc3] } 2... Kc4 3. Ne5+
+{ (1 point) Threatening mate with c3#. [%csl Gd7] } 1... Be8 ( 1... Bxd3 2. c3+
+$1 { (1 point) Forcing the king onto c4. [%csl Gc3] } 2... Ke4 ( 2... Kc4 3.
+Ne5+
 { Forking king and bishop, winning the piece. 1-0 [%csl Ge5,Yc4,Yd3][%cal e5c4,e5d3] }
-1-0
+) 3. Nc5+ { Forking king and bishop (+-). } ) 2. c3# { Checkmate! } 1-0
 
 
 
@@ -7450,11 +7642,13 @@ Nd8 11. Qb1 Ra7 12. Kg2 Rb7 13. Rxb7 Nxb7 14. Qb6 Qd7 15. Qc7
 [Difficulty "**"]
 
 { Ex. 6-7: White to move. [%csl Ga2,Ga7][%cal a2b2] } 1. Qb2+ $1
-{ (1 point) Checking the king. [%csl Gb2] } 1... Ka6 2. Qb8 $1
+{ (1 point) Checking the king. [%csl Gb2] } 1... Ka6 2. Qxh8 $14
+{ Less convincing queen capture. } ( 2. Qb8 $1
 { (1 point) Forcing Black's rook to capture. [%csl Gb8] } 2... Rxb8 3. axb8=N+
 $3
 { Knight underpromotion fork winning the queen! 1-0 [%csl Gb8,Ya6,Yd7][%cal b8a6,b8d7] }
-1-0
+) 2... Kxa7 3. Qxh5 Qxd3 4. Qa5+ Kb7 5. Qb4+ Ka6 6. Qxf4 c5 $10
+{ Equal endgame (=). } 1-0
 
 
 
@@ -7473,10 +7667,13 @@ $3
 [Exercise "6-8"]
 [Difficulty "**"]
 
-{ Ex. 6-8: White to move. [%csl Gf3][%cal f3d2] } 1. Nd2
+{ Ex. 6-8: White to move. [%csl Gf3][%cal f3d2] } 1. Qc3+ ( 1. Qxb1+ Kxb1 2.
+Nd2+ Kc2 3. Nxb3 Kxb3 4. Kf2 Kc4 5. Kf3 Kd5 6. Kg4 Ke6 7. Kxh4 Kf7 $10
+{ Draw (=). } ) ( 1. Nd2
 { (2 points) Winning crucial tempi for the pawn ending. } 1... Qxa1 2. Nxb3+
 Kb1 3. Nxa1 Kxa1 4. Kg2 Kb2 5. Kf3 Kc3 6. Kg4 Kd4 7. Kxh4 Ke5 8. Kg5 Ke6 9. Kg6
-Ke7 10. Kg7 Ke6 11. h4 Kf5 12. h5 Kg5 13. h6 { 1-0 White promotes first. } 1-0
+Ke7 10. Kg7 Ke6 11. h4 Kf5 12. h5 Kg5 13. h6 { 1-0 White promotes first. } )
+1... Qc2 2. Qe3+ Kb2 $10 { Draw (=). } 1-0
 
 
 
@@ -7496,8 +7693,10 @@ Ke7 10. Kg7 Ke6 11. h4 Kf5 12. h5 Kg5 13. h6 { 1-0 White promotes first. } 1-0
 [Difficulty "*"]
 
 { Ex. 6-9: Black brings his knight into the attack. [%csl Ge5,Gc6][%cal e5e4] }
-1... e4 { (1 point) Freeing the e5 square for the knight. } 2. Ke2 Qh5+ 3. Ke1
-Ne5 4. Qc7 Nd3+ { 0-1 Black wins. } 0-1
+1... Qh1+ { Less strong check. } ( 1... e4 $1
+{ (1 point) Freeing the e5 square for the knight. } 2. Qc5 ( 2. Ke2 Qh5+ 3. Ke1
+Ne5 4. Qc7 Nd3+ { 0-1 Black wins. } ) 2... Ne5 3. Qxe5 Qh1+
+{ Black is winning (-+). } ) 2. Qf1 { White blocks. } 0-1
 
 
 
@@ -7516,10 +7715,10 @@ Ne5 4. Qc7 Nd3+ { 0-1 Black wins. } 0-1
 [Exercise "6-10"]
 [Difficulty "**"]
 
-{ Ex. 6-10: Black to move. [%csl Gd5][%cal d5e5] } 1... Qe5+
-{ (2 points) Checking the king and preparing ...c5. } 2. Kd3 c5
+{ Ex. 6-10: Black to move. [%csl Gd5][%cal d5e5] } 1... Qe5+ $1
+{ (2 points) Checking the king and preparing ...c5. White resigned. } 2. Kd3 c5
 { Exploiting the pin on the d4-knight. } 3. N2f3 Qd6
-{ 0-1 White cannot save the knight. } 0-1
+{ White cannot save the knight (-+). } 0-1
 
 
 
@@ -7539,9 +7738,10 @@ Ne5 4. Qc7 Nd3+ { 0-1 Black wins. } 0-1
 [Difficulty "*"]
 
 { Ex. 6-11: White to move. [%csl Gh6,Gf5][%cal h6h7] } 1. h7
-{ Pushing the pawn to the brink of promotion. [%csl Gh7] } 1... Kg7 2. f6+ $1
+{ Pushing the pawn to the brink of promotion. [%csl Gh7] } 1... Nd5+ ( 1... Kg7
+2. f6+ $1
 { (1 point) Pawn fork winning the knight. 1-0 [%csl Gf6,Yg7,Ye7][%cal f6g7,f6e7] }
-1-0
+) 2. Kd6 Kg7 3. Kxd5 Kxh7 4. Ke6 { White wins (+-). } 1-0
 
 
 
@@ -7561,9 +7761,11 @@ Ne5 4. Qc7 Nd3+ { 0-1 Black wins. } 0-1
 [Difficulty "*"]
 
 { Ex. 6-12: The far advanced pawns decide the game. [%csl Gc5,Gd6][%cal c5c6] }
-1. c6 { (1 point) Breakthrough with the passed pawns. } 1... dxc6 2. d7 cxd5 3.
-d8=Q Rc4+ 4. Kd3 Re4 5. h5 gxh5 6. Qxd5 Kg6 7. Qg8+ Kf6 8. g3 a5 9. Qh7
-{ 1-0 Both of Black's h-pawns fall. } 1-0
+1. c6 $1 { (1 point) Breakthrough with the passed pawns. } 1... Ra6 ( 1... dxc6
+2. d7 cxd5 3. d8=Q Rc4+ 4. Kd3 Re4 ( 4... Rxf4 5. Qc7+ { White wins (+-). } )
+5. h5 gxh5 6. Qxd5 Kg6 7. Qg8+ Kf6 8. g3 a5 9. Qh7
+{ 1-0 Both of Black's h-pawns fall. } ) 2. Nb4 Ra5 3. cxd7 { White wins (+-). }
+1-0
 
 
 

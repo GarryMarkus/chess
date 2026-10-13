@@ -14,8 +14,7 @@
 
 { EXERCISE 3-1 (1 Star / 1 Point)
 
-1.f4 e5 2.fxe5 d6 3.exd6 Bxd6 4.Nc3??
-White has ignored the safety of his king. Punish White at once! [%csl Ge1,Gh4][%cal d8h4,d6g3] }
+White has severely compromised the king's diagonal with reckless opening pawn pushes. Punish White at once! [%csl Ge1,Gh4][%cal d8h4,d6g3] }
 4... Qh4+ $1
 { 1 point. Exploiting the fatally weakened e1-h4 diagonal! [%cal d8h4] } 5. g3
 Bxg3+ $1 { Also mates forcedly! [%cal d6g3] } ( 5... Qxg3+ $1
@@ -41,8 +40,8 @@ Bxg3+ $1 { Also mates forcedly! [%cal d6g3] } ( 5... Qxg3+ $1
 
 { EXERCISE 3-2 (3 Stars / 3 Points)
 
-1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 Nf6 5.d4 exd4 6.cxd4 Bb6?
-White has many developing moves (Nc3, O-O, Bg5 = 1 point).
+White has established a classic pawn duo in the centre.
+White has several developing moves (Nc3, O-O, Bg5 = 1 point).
 What is the most energetic move to extend White's central dominance with tempo? [%csl Gd5,Ge5][%cal d4d5,e4e5] }
 7. e5 $14 { 2 points. Strong central thrust. } ( 7. d5 $1
 { 3 points! Gaining space and dislodging Black's knight with tempo. [%cal d4d5] }
@@ -73,37 +72,39 @@ Nb4 10. Qa4+ c6 11. O-O { White is clearly better (+-). } 1-0
 
 { EXERCISE 3-3 (3 Stars / 3 Points)
 
-Castling (short or long) earns only 1 point, allowing Black to break the pin with 11...a6.
+Castling earns only 1 point, allowing Black time to break the pin with a pawn push to a6.
 How does White immediately exploit the pins and blast open the d-file? [%csl Gd6,Rd7][%cal d5d6,b5d7,g5f6] }
-11. d6 $1 { 3 points! Ripping open the d-file immediately! [%cal d5d6] } 11...
-Bxd6 12. O-O-O $1
+11. O-O-O { 1 point only: allowing Black to break the pin. } ( 11. d6 $1
+{ 3 points! Ripping open the d-file immediately! [%cal d5d6] } 11... Bxd6 12.
+O-O-O $1
 { Bringing the rook to the open d-file with tempo! White is winning (+-). [%cal e1c1] }
-12... Be7 ( 12... Qe7 13. Bxf6 gxf6 14. Nd5 { [%cal c3d5] } 14... Qe6 15. Nxf6+
-{ White dominates completely (1-0). } ) 13. Bxf6 Bxf6 14. Rxd7
-{ Winning the knight on d7 (+-). } 1-0
+12... Be7 ( 12... Qe7 13. Bxd7+ $1 { [%cal b5d7] } 13... Kxd7 14. Nb5 $1
+{ Dominating the pinned position! White wins decisive material (1-0). [%cal c3b5] }
+) 13. Bxf6 Bxf6 14. Rxd7 { Winning a piece (+-). } ) 11... a6 1-0
 
 
 
 [Event "Chapter 03: Basic Opening Principles - Book Exercise 3-4"]
-[Site "New Orleans"]
-[Date "1849.??.??"]
+[Site "Barmen"]
+[Date "1869.??.??"]
 [Round "3.13"]
-[White "Paul Morphy"]
-[Black "Alonzo Morphy"]
+[White "Adolf Anderssen"]
+[Black "Johannes Minckwitz"]
 [Result "1-0"]
 [FEN "r3k1nr/pppq1ppp/1b2b3/n7/3P4/B1NB1N2/P4PPP/R2Q1RK1 w kq - 0 1"]
 [SetUp "1"]
 [Annotator "Artur Yusupov / Garry Markus"]
 [Chapter "3"]
 [Section "Book Exercises"]
-[Topic "Exploiting the exposed king"]
+[Topic "Opening lines against king in centre"]
 
 { EXERCISE 3-4 (3 Stars / 3 Points)
 
-White has castled and completed development while Black's king remains in the center.
-Find the energetic pawn strike to rip open lines! [%csl Gd5,Ge8][%cal d4d5,f1e1] }
-1. d5 $1 { 3 points! Demolishing Black's central barricade. [%cal d4d5] } 1...
-Bxd5 2. Nxd5 Qxd5 3. Re1+ $1
+Black has delayed development and kept the king in the centre.
+How does White smash open the central files? [%csl Gd5,Ge1][%cal d4d5,f1e1] }
+1. d5 $1
+{ 3 points! Sacrificing the pawn to blow open the e-file! [%cal d4d5] } 1...
+Bxd5 2. Nxd5 { [%cal c3d5] } 2... Qxd5 3. Re1+ $1
 { Check on the open e-file! Black is lost. [%cal f1e1] } 3... Kd8 4. Be4
 { [%cal d3e4] } 4... Qxd1 5. Raxd1+ $1 { [%cal a1d1] } 5... Kc8 6. Bf5+ $1
 { [%cal e4f5] } 6... Kb8 7. Rd8# { Checkmate! [%csl Rd8] } 1-0
@@ -207,7 +208,7 @@ Qd3 Qg5 { [%cal c5g5] } 7. Nc2 Bxg2 { [%cal b7g2] } 8. Rg1 Qh4+ $1
 { EXERCISE 3-8 (2 Stars / 2 Points)
 
 White has the chance to permanently prevent Black from castling.
-Capturing the c4-pawn (1.Bxc4) earns only 1 point because Black plays 1...O-O.
+Capturing the c4-pawn earns only 1 point because Black can castle kingside to safety.
 Find the correct strategic move! [%csl Gh6,Gf8][%cal c1h6] }
 1. Bxc4 { 1 point only: Black brings his king to safety. } ( 1. Bh6 $1
 { 2 points! Dominating the f8 square and locking Black's king in the middle (+-). [%cal c1h6] }
@@ -260,7 +261,7 @@ Rxd7 14. Rd1 $1 { Bringing the final reserve into the attack! [%cal h1d1] }
 
 { EXERCISE 3-10 (3 Stars / 3 Points)
 
-Black just played 11...b6??. Always calculate forcing moves first!
+Black has just weakened the central chain with a premature b-pawn push. Always calculate forcing moves first!
 How does White immediately win material? [%csl Gd5,Gc6][%cal c4d5,c2c6] }
 12. cxd5 $1 { 3 points! Striking the central chain. [%cal c4d5] } 12... cxd5 (
 12... Bb7 13. dxc6 { [%cal d5c6] } 13... Qc8 14. Ng5 { [%cal f3g5] } 14... Re8
@@ -286,7 +287,7 @@ Nxf4 Qd6 20. Qb3 { White wins cleanly with extra material (1-0). } ) 13. Qc6 $1
 
 { EXERCISE 3-11 (2 Stars / 2 Points)
 
-White pushed 10.d5 attacking Black's knight. Retreating passively (Nb8 or Nd8) gives White the upper hand.
+White pushed the d-pawn attacking Black's knight. Retreating passively gives White the upper hand.
 Find the energetic counter-attack! [%csl Ge4,Gf3][%cal e5e4,e4d3] }
 10... e4 $1
 { 2 points! Counter-attacking White's d3-bishop and seizing the initiative! [%cal e5e4] }
@@ -316,7 +317,7 @@ c4 33. Bg3 Bxe4 34. Rxe4 Ra1+ { Black is winning easily (0-1). } ) 11... exd3
 { EXERCISE 3-12 (3 Stars / 3 Points)
 
 White has a huge lead in development and must strike before Black mobilizes.
-11.Be3 earns 2 points.
+Developing the bishop to e3 earns 2 points.
 What is the most energetic move threatening devastating tactical blows? [%csl Gc4,Ge6][%cal e2c4,f4e6] }
 11. Be3 { 2 points. Simple rapid mobilization. } ( 11. Qc4 $1
 { 3 points! Threatening Ne6+ winning the black queen! [%cal e2c4] } 11... g5

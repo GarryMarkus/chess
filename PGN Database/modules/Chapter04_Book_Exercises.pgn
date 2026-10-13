@@ -15,10 +15,11 @@
 { EXERCISE 4-1 (1 Star / 1 Point)
 
 White must prevent Black from maintaining an advanced winning pawn.
-1.Ka2? loses to 1...b4 -+.
 Find the saving move! [%csl Gb4,Gb2][%cal b3b4] }
-1. b4 $1 { 1 point! Liquidating pawns to seize the opposition. [%cal b3b4] }
-1... Kxb4 2. Kb2 $1 { Taking the opposition! Drawn (1/2-1/2). [%cal b1b2] }
+1. Ka2 $2 { Loses the ending. } ( 1. b4 $1
+{ 1 point! Liquidating pawns to seize the opposition. [%cal b3b4] } 1... Kxb4
+2. Kb2 $1 { Taking the opposition! Drawn (1/2-1/2). [%cal b1b2] } ) 1... b4
+{ Black wins (-+), since the b-pawn has already crossed the centre line and the black king is in front of the pawn. [%cal b5b4] }
 1/2-1/2
 
 
@@ -40,13 +41,13 @@ Find the saving move! [%csl Gb4,Gb2][%cal b3b4] }
 { EXERCISE 4-2 (2 Stars / 2 Points)
 
 White must fight for the key squares d3, e3, f3.
-If 1.Kd2? Kd4! Black takes the opposition and wins.
 Find the correct king move! [%csl Ge1,Ge2][%cal d1e1] }
-1. Ke1 $1
+1. Kd2 $2 { Cedes the opposition! } ( 1. Ke1 $1
 { 2 points! Waiting to take the opposition on the appropriate file. [%cal d1e1] }
 1... Kd4 ( 1... Ke4 2. Ke2 $1
 { Opposition! Defending the key squares (1/2-1/2). [%cal e1e2] } ) 2. Kd2 $1
-{ Taking the opposition! (1/2-1/2). [%cal e1d2] } 1/2-1/2
+{ Taking the opposition! (1/2-1/2). [%cal e1d2] } ) 1... Kd4
+{ Black takes the opposition and wins (-+). [%cal d5d4] } 1/2-1/2
 
 
 
@@ -69,10 +70,11 @@ Find the correct king move! [%csl Ge1,Ge2][%cal d1e1] }
 The key squares for the b4-pawn are a6, b6, and c6.
 How does White get the king in front of the pawn to win? [%csl Ga6,Gb6,Gc6][%cal d1c2,c2b3,b3a4] }
 1. Kc2 { Rushing the king to the queenside. [%cal d1c2] } 1... Ke7 2. Kb3
-{ [%cal c2b3] } 2... Kd6 3. Ka4 $1
-{ 1 point! The only way! If 3.Kc4? Kc6 =. [%cal b3a4] } 3... Kc6 4. Ka5
+{ [%cal c2b3] } 2... Kd6 3. Kc4 $2 { Inaccurate move giving up the win. } ( 3.
+Ka4 $1 { 1 point! The only way to win! [%cal b3a4] } 3... Kc6 4. Ka5
 { [%cal a4a5] } 4... Kb7 5. Kb5 $1
-{ 1 point! White takes the opposition and wins (1-0). [%cal a5b5] } 1-0
+{ 1 point! White takes the opposition and wins (1-0). [%cal a5b5] } ) 3... Kc6
+{ Black holds the opposition (=). } 1-0
 
 
 
@@ -93,12 +95,12 @@ How does White get the king in front of the pawn to win? [%csl Ga6,Gb6,Gc6][%cal
 { EXERCISE 4-4 (1 Star / 1 Point)
 
 White wants to capture the h7-pawn and queen the h6-pawn.
-If 1.Kf7? Ke5 2.Kg7 Ke6 3.Kxh7 Kf7 =.
 Find the winning move! [%csl Gf6,Gg8][%cal e6f6] }
-1. Kf6 $1 { 1 point! Cutting off Black's king from reaching f7! [%cal e6f6] }
-1... Ke4 2. Kg7 { [%cal f6g7] } 2... Kf5 3. Kxh7 { [%cal g7h7] } 3... Kf6 4.
-Kg8 { Escaping the corner and escorting the pawn to queen (1-0). [%cal h7g8] }
-1-0
+1. Kf7 $2 { Allows Black to blockade in the corner. } ( 1. Kf6 $1
+{ 1 point! Cutting off Black's king from reaching f7! [%cal e6f6] } 1... Ke4 2.
+Kg7 { [%cal f6g7] } 2... Kf5 3. Kxh7 { [%cal g7h7] } 3... Kf6 4. Kg8
+{ Escaping the corner and escorting the pawn to queen (1-0). [%cal h7g8] } )
+1... Ke5 2. Kg7 Ke6 3. Kxh7 Kf7 { Drawn fortress (=). } 1-0
 
 
 
@@ -119,15 +121,16 @@ Kg8 { Escaping the corner and escorting the pawn to queen (1-0). [%cal h7g8] }
 { EXERCISE 4-5 (2 Stars / 2 Points)
 
 The kings are battling for the opposition across the board.
-1.g4? is wrong due to 1...Kc4 =.
 How does White steer the king to victory? [%csl Gb3,Gg3][%cal a3b3] }
-1. Kb3 $1 { 1 point! Taking the opposition on the queenside. [%cal a3b3] } 1...
-Kc5 2. Kc3 { [%cal b3c3] } 2... Kd5 3. Kd3 { [%cal c3d3] } 3... Ke5 4. Ke3
+1. g4 $2 { Premature push giving up the win. } ( 1. Kb3 $1
+{ 1 point! Taking the opposition on the queenside. [%cal a3b3] } 1... Kc5 2.
+Kc3 { [%cal b3c3] } 2... Kd5 3. Kd3 { [%cal c3d3] } 3... Ke5 4. Ke3
 { [%cal d3e3] } 4... Kf5 5. Kf3 { [%cal e3f3] } 5... Kg5 6. Kg3 $1
 { 1 point! Taking the critical opposition on the g-file! [%cal f3g3] } 6... Kf5
 7. Kh4 { Flanking! White occupies the key square. [%cal g3h4] } 7... Kf6 8. Kh5
 { [%cal h4h5] } 8... Kg7 9. Kg5 { [%cal h5g5] } 9... Kf7 10. Kh6
-{ [%cal g5h6] } 10... Kg8 11. g4 { The pawn rolls home (1-0). [%cal g2g4] } 1-0
+{ [%cal g5h6] } 10... Kg8 11. g4 { The pawn rolls home (1-0). [%cal g2g4] } )
+1... Kc4 { Black enters the square and draws (=). } 1-0
 
 
 
@@ -148,16 +151,17 @@ Kc5 2. Kc3 { [%cal b3c3] } 2... Kd5 3. Kd3 { [%cal c3d3] } 3... Ke5 4. Ke3
 { EXERCISE 4-6 (2 Stars / 2 Points)
 
 It is vital that the white pawn crosses the centre line.
-If 1.Ke4?, then 1...b5! and Black draws (as in Ex. 4-1).
 Find the winning method! [%csl Gb5,Gd5][%cal b4b5,f3e4] }
-1. b5 $1
+1. Ke4 $2 { Fails to cross the centre line. } ( 1. b5 $1
 { 1 point! Crossing the centre line to deny Black the blockade. [%cal b4b5] }
-1... Kb7 2. Ke4 { [%cal f3e4] } 2... Kc7 3. Ke5 $1
-{ 1 point! Not 3.Kd5? Kd7 4.Ke5 Ke7 =. [%cal e4e5] } 3... Kd7 4. Kd5 $1
+1... Kb7 2. Ke4 { [%cal f3e4] } 2... Kc7 3. Kd5 $2
+{ Inaccurate step losing the opposition. } ( 3. Ke5 $1
+{ 1 point! Keeping the opposition. [%cal e4e5] } 3... Kd7 4. Kd5 $1
 { Opposition! [%cal e5d5] } 4... Kc7 5. Ke6 { Flanking. [%cal d5e6] } 5... Kb7
 6. Kd6 { [%cal e6d6] } 6... Kb8 7. Kc6 { [%cal d6c6] } 7... Ka7 8. Kc7
 { [%cal c6c7] } 8... Ka8 9. Kxb6 { [%cal c7b6] } 9... Kb8 10. Ka6
-{ White wins as in Example 2 (1-0). [%cal b6a6] } 1-0
+{ White wins as in Example 2 (1-0). [%cal b6a6] } ) 3... Kd7 4. Ke5 Ke7
+{ Drawn (=). } ) 1... b5 { Black fixes the pawn and draws (=). } 1-0
 
 
 
@@ -177,11 +181,13 @@ Find the winning method! [%csl Gb5,Gd5][%cal b4b5,f3e4] }
 
 { EXERCISE 4-7 (2 Stars / 2 Points)
 
-Find the forced pawn breakthrough!
-1.Kf2? f4 =. 1.g6? hxg6 2.h6?? Kf6 -+. [%csl Gh6,Gg6,Gh7][%cal h5h6,g5g6] }
-1. h6 $1 { 2 points! Paralyzing Black's defense. [%cal h5h6] } 1... Ke6 2. g6
-$1 { Decisive breakthrough! [%cal g5g6] } 2... hxg6 3. h7
-{ The pawn promotes unhindered (1-0). [%cal h6h7] } 1-0
+Find the forced pawn breakthrough! [%csl Gh6,Gg6,Gh7][%cal h5h6,g5g6] }
+1. Kf2 $2 { Too slow. } ( 1. g6 $2 { Wrong move order! } 1... hxg6 2. h6 Kf6
+{ Black wins (-+). } ) ( 1. h6 $1
+{ 2 points! Paralyzing Black's defense. [%cal h5h6] } 1... Ke6 2. g6 $1
+{ Decisive breakthrough! [%cal g5g6] } 2... hxg6 3. h7
+{ The pawn promotes unhindered (1-0). [%cal h6h7] } ) 1... f4 { Drawn (=). }
+1-0
 
 
 
@@ -202,15 +208,17 @@ $1 { Decisive breakthrough! [%cal g5g6] } 2... hxg6 3. h7
 { EXERCISE 4-8 (3 Stars / 3 Points)
 
 White is facing Black's dangerous passed a-pawns.
-1.c5? loses to 1...dxc5 2.Kb3 a2 3.Kb2 Kb4! -+.
 Calculate the precise defensive sequence! [%csl Gb3,Gb2,Ga1,Gc5][%cal c2b3,c4c5] }
-1. Kb3 $1 { 1 point! Intercepting the a-pawn. [%cal c2b3] } 1... a2 2. Kb2 $1
-{ 1 point! Crucial: 2.Kxa2? loses to 2...Kxa4 3.Kb2 Kb4. [%cal b3b2] } 2... Kb4
-3. Ka1 { Cornering safely to avoid tempo loss. [%cal b2a1] } 3... Kxa4 4. c5 $1
+1. c5 $2 { Premature sacrifice. } ( 1. Kb3 $1
+{ 1 point! Intercepting the a-pawn. [%cal c2b3] } 1... a2 2. Kxa2 $2
+{ Loses the ending! } ( 2. Kb2 $1
+{ 1 point! Crucial king retreat. [%cal b3b2] } 2... Kb4 3. Ka1
+{ Cornering safely to avoid tempo loss. [%cal b2a1] } 3... Kxa4 4. c5 $1
 { 1 point! Decisive pawn sacrifice to dismantle Black's pawn structure! [%cal c4c5] }
 4... dxc5 5. Kxa2 { [%cal a1a2] } 5... Kb4 6. Kb2
 { Taking the opposition! [%cal a2b2] } 6... c4 7. Kc2 { Dead draw (1/2-1/2). }
-1/2-1/2
+) 2... Kxa4 3. Kb2 Kb4 { Black wins (-+). } ) 1... dxc5 2. Kb3 a2 3. Kb2 Kb4
+{ Black wins (-+). } 1/2-1/2
 
 
 
@@ -230,12 +238,14 @@ Calculate the precise defensive sequence! [%csl Gb3,Gb2,Ga1,Gc5][%cal c2b3,c4c5]
 
 { EXERCISE 4-9 (3 Stars / 3 Points)
 
-White must sacrifice the pawn at once to seize the opposition!
-If 1.Kc2? Kd4 2.e5 Kxe5! -+. [%csl Ge5,Gc1,Gd1][%cal e4e5,b1c1] }
-1. e5 $1 { 2 points! Immediate sacrifice to control key squares. [%cal e4e5] }
-1... dxe5 2. Kc1 $1 { Accurate king placement! Not 2.Kc2? Kc4 -+. [%cal b1c1] }
-2... Kd5 3. Kd1 $1 { 1 point! Preparing to take the opposition. [%cal c1d1] }
-3... Ke4 4. Ke2 { Opposition secured! Drawn (1/2-1/2). [%cal d1e2] } 1/2-1/2
+White must sacrifice the pawn at once to seize the opposition! [%csl Ge5,Gc1,Gd1][%cal e4e5,b1c1] }
+1. Kc2 $2 { Too passive. } ( 1. e5 $1
+{ 2 points! Immediate sacrifice to control key squares. [%cal e4e5] } 1... dxe5
+2. Kc2 $2 { Inaccurate king placement. } ( 2. Kc1 $1
+{ Accurate king placement! [%cal b1c1] } 2... Kd5 3. Kd1 $1
+{ 1 point! Preparing to take the opposition. [%cal c1d1] } 3... Ke4 4. Ke2
+{ Opposition secured! Drawn (1/2-1/2). [%cal d1e2] } ) 2... Kc4
+{ Black wins (-+). } ) 1... Kd4 2. e5 Kxe5 { Black wins (-+). } 1/2-1/2
 
 
 
@@ -279,11 +289,15 @@ Find the energetic king march! [%csl Gg5,Gh6,Gf7][%cal f4g5,g5h6] }
 
 { EXERCISE 4-11 (1 Star / 1 Point)
 
-1.c6? draws after 1...bxc6 2.Kxc6 Kc8 =.
 How does White put Black into decisive zugzwang? [%csl Gd8,Gc6][%cal e7d8,c5c6] }
-1. Kd8 { Driving the black king into the corner. [%cal e7d8] } 1... Ka8 2. c6
-$1 { 1 point! Decisive breakthrough! [%cal c5c6] } 2... bxc6 3. Kc7
-{ Total domination. Black must surrender the promotion (1-0). [%cal d8c7] } 1-0
+1. Kd6 $1 { Slower win that also earns 1 point. } ( 1. Kd8
+{ Driving the black king into the corner. [%cal e7d8] } 1... Ka8 2. c6 $1
+{ 1 point! Decisive breakthrough! [%cal c5c6] } 2... Kb8 ( 2... bxc6 3. Kc7
+{ Total domination. Black must surrender the promotion (1-0). [%cal d8c7] } )
+3. c7+ { Winning immediately (1-0). } ) 1... Kc8 2. c6 $2
+{ Premature push giving up the win. } ( 2. Ke7 Kb8 3. Kd7 Ka8 4. c6
+{ Decisive breakthrough and White wins (1-0). } ) 2... Kb8 3. c7+ Kc8
+{ Drawn (=). } 1-0
 
 
 
@@ -304,11 +318,12 @@ $1 { 1 point! Decisive breakthrough! [%cal c5c6] } 2... bxc6 3. Kc7
 { EXERCISE 4-12 (1 Star / 1 Point)
 
 White must stop Black from easily promoting the h-pawn.
-1.Kd3? loses to 1...Kxh2 2.Ke2 Kg2 -+.
 Find the deflection move! [%csl Gh4,Gf1][%cal h2h4,c4d3] }
-1. h4 $1 { 1 point! Deflecting Black's king away from g2! [%cal h2h4] } 1...
-Kg3 2. Kd3 { [%cal c4d3] } 2... Kxh4 3. Ke2 { [%cal d3e2] } 3... Kg3 4. Kf1
-{ Reaching the fortress of Example 4! Drawn (1/2-1/2). [%cal e2f1] } 1/2-1/2
+1. Kd3 $2 { Too slow. } ( 1. h4 $1
+{ 1 point! Deflecting Black's king away from g2! [%cal h2h4] } 1... Kg3 2. Kd3
+{ [%cal c4d3] } 2... Kxh4 3. Ke2 { [%cal d3e2] } 3... Kg3 4. Kf1
+{ Reaching the fortress of Example 4! Drawn (1/2-1/2). [%cal e2f1] } ) 1...
+Kxh2 2. Ke2 Kg2 { Black promotes (-+). } 1/2-1/2
 
 
 
