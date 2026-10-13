@@ -230,12 +230,76 @@ def process_lichess_exercises(json_path, chapter_num, chapter_title):
     return games
 
 
-def save_pgn_file(games, output_path):
+def check_unparsed_moves_in_comments(game):
+    """
+    Scans a chess.pgn.Game node tree for comments containing unparsed chess moves
+    (e.g., '1...Rd7', '2.Rg5+', 'a) 1...Rf8', '1.e4 e5').
+    Returns a list of warnings with (path, event, round, matches, snippet).
+    """
+    warnings = []
+    # Pattern detects '1.e4', '1...Rd7', 'a) 1...Rf8', '2.Rg5+'
+    move_pattern = re.compile(r'(?:[a-dA-D]\)\s*)?\b\d+\s*(?:\.{1,3})\s*[a-hKQRNB][a-hx1-8\+#=]*')
+    
+    def scan_node(node, path="root"):
+        if node.comment:
+            clean_comm = re.sub(r'\[%(?:csl|cal)[^\]]*\]', '', node.comment)
+            matches = move_pattern.findall(clean_comm)
+            if matches:
+                warnings.append({
+                    "path": path,
+                    "event": node.game().headers.get("Event", "Unknown"),
+                    "round": node.game().headers.get("Round", ""),
+                    "matches": matches,
+                    "snippet": clean_comm[:120].strip()
+                })
+        for var in node.variations:
+            san = node.board().san(var.move) if hasattr(node, 'board') else str(var.move)
+            scan_node(var, f"{path} -> {san}" if path != "root" else san)
+            
+    scan_node(game)
+    return warnings
+
+
+def add_branched_variation(parent_node, base_board, moves_with_comments):
+    """
+    Add a branch (Recursive Annotation Variation) off parent_node using an independent board copy.
+    moves_with_comments: list of tuples (san_str, comment, csl, cal, nags) or (san_str, comment)
+    Returns the leaf node of the newly created variation branch.
+    """
+    branch_board = base_board.copy()
+    curr_node = parent_node
+    
+    for item in moves_with_comments:
+        san_str = item[0]
+        comment = item[1] if len(item) > 1 else None
+        csl = item[2] if len(item) > 2 else None
+        cal = item[3] if len(item) > 3 else None
+        nags = item[4] if len(item) > 4 else None
+        
+        curr_node, _ = add_san_move(curr_node, branch_board, san_str, comment=comment, csl=csl, cal=cal, nags=nags)
+        
+    return curr_node
+
+
+def save_pgn_file(games, output_path, lint=True):
     """
     Write a list of chess.pgn.Game objects to output_path.
     Verifies that the generated file can be parsed back with zero errors.
+    Optionally runs the interactive move linter to warn of moves trapped in text.
     """
     os.makedirs(os.path.dirname(os.path.abspath(output_path)), exist_ok=True)
+    
+    if lint:
+        total_warnings = 0
+        for g in games:
+            warns = check_unparsed_moves_in_comments(g)
+            if warns:
+                for w in warns:
+                    total_warnings += 1
+                    print(f"[PGN LINTER WARNING] Round {w['round']} ({w['event']}): Moves trapped in comment at {w['path']}: {w['matches']}")
+        if total_warnings > 0:
+            print(f"[PGN LINTER] Found {total_warnings} instances of moves trapped in comments. Every move must be a playable PGN variation!")
+
     with open(output_path, "w", encoding="utf-8") as f:
         for i, game in enumerate(games):
             exporter = chess.pgn.FileExporter(f)

@@ -35,7 +35,7 @@
         "to_move": "White"
     },
     "1-2": {
-        "fen": "r2r2k1/bp6/1p2pq2/n1QP4/2P5/8/P4PPP/2R1R1K1 w - - 0 1",
+        "fen": "r2r2k1/pb6/1p2pQ2/n1qP4/2P5/8/P4PPP/3RR1K1 w - - 0 1",
         "lines": [
             [
                 "Re5"
@@ -66,7 +66,7 @@
             ],
             [
                 "Rf8",
-                "Qg5+",
+                "Qg6+",
                 "Kh8",
                 "Rh5#"
             ],

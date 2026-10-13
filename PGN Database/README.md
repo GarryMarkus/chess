@@ -82,6 +82,24 @@ PGN Database/
 
 ---
 
+## 🎯 Interactive Move Integrity & PGN Construction Standards
+
+To guarantee that every position and line can be clicked and replayed on the interactive board in ChessBase, Lichess, Fritz, and mobile readers:
+
+1. **Strict Move-Level Interactivity (Zero Moves in Comments)**:
+   - Every move, alternative defense, counter-attack, refutation, or candidate line discussed by the author is encoded as an actual PGN move or Recursive Annotation Variation (RAV — in parentheses `(...)`).
+   - Moves are **NEVER** placed as raw text inside curly brace comments `{ ... }`. In chess GUIs like ChessBase, text comments cannot be clicked or replayed on the board.
+2. **Author Discussion Starting Rule**:
+   - Games where the author discusses the opening principles from move 1 (e.g. Chapter 03's Meek vs Morphy) start from the initial board position (Move 1). The opening moves are actual playable moves in the mainline, not static text in a header comment.
+   - Games or puzzles starting from a specific tactical diagram or endgame start with the exact diagram FEN (`[SetUp "1"] [FEN "..."]`).
+3. **Resignation Lines & Branching**:
+   - When a game ends in resignation, the mainline terminates at that move with the official result (`1-0` or `0-1`).
+   - All variations explaining why the player resigned (e.g., mating combinations or winning material) branch as clickable sibling variations directly under the final played move.
+4. **Source Verification (`resources/pgn`)**:
+   - Raw source PGNs in `resources/pgn/` are rigorously verified before incorporation to ensure flattened comment variations are re-expanded into interactive PGN trees.
+
+---
+
 ## 🎨 Visual Board Arrows & Color Conventions
 
 All games and studies are enriched with standard ChessBase/Lichess graphical annotation codes:

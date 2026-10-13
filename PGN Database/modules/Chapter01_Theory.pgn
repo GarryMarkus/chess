@@ -25,10 +25,10 @@ In this position, White coordinates both rooks along the open d-file and 7th/8th
 { White finds a forced mate, driving the king away from the back rank. [%cal Gd4d8,Rd8g8] }
 1... Kg7 2. R1d7+ $1
 { The second rook invades the 7th rank, taking away escape squares. [%cal Gd1d7,Rd7g7] }
-2... Kh6 { If Black steps into the corner... [%csl Rh6] } ( 2... Kf6 3. Rf8+ $1
-{ Pushing the king further into the open. [%cal Gd8f8,Rf8f6] } 3... Ke5 4. Re8+
-$1 { Cutting off the e-file. [%cal Gd7e8,Re8e5] } 4... Kf6 { If 4...Kf6... } (
-4... Kf4 5. Rd4+ $1
+2... Kh6 { Defensive try stepping into the corner. [%csl Rh6] } ( 2... Kf6 3.
+Rf8+ $1 { Pushing the king further into the open. [%cal Gd8f8,Rf8f6] } 3... Ke5
+4. Re8+ $1 { Cutting off the e-file. [%cal Gd7e8,Re8e5] } 4... Kf6
+{ Alternative king retreat into the center. } ( 4... Kf4 5. Rd4+ $1
 { Weaving the final mating net around the king. [%cal Gd7d4] } 5... Kg3 6. Re3#
 { Checkmate! The king is completely surrounded and has no escape squares. [%csl Rg3][%cal Ge8e3] }
 ) 5. Re6# { Checkmate with the supported rook! [%csl Rf6][%cal Ge8e6] } ) 3.
@@ -43,7 +43,7 @@ Rh8# { Checkmate along the h-file! [%csl Rh6][%cal Gd8h8] } 1-0
 [White "A. Yusupov"]
 [Black "P. Schlosser"]
 [Result "1-0"]
-[FEN "r2r2k1/bp6/1p2pq2/n1QP4/2P5/8/P4PPP/2R1R1K1 w - - 0 1"]
+[FEN "r2r2k1/pb6/1p2pQ2/n1qP4/2P5/8/P4PPP/3RR1K1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Artur Yusupov / Garry Markus"]
 [Chapter "1"]
@@ -52,16 +52,26 @@ Rh8# { Checkmate along the h-file! [%csl Rh6][%cal Gd8h8] } 1-0
 
 { MATE ALONG OPEN LINES IN MODERN PLAY
 
-This theme remains just as lethal in grandmaster practice. White's pieces are ideally mobilized to exploit the open e-file and transfer heavy artillery toward the black king. [%csl Ge5,Gg5][%cal Ge1e5,Qc5e5] }
+This theme remains just as lethal in grandmaster practice. White's pieces are ideally mobilized to exploit the open e-file and transfer heavy artillery toward the black king. [%csl Ge5,Gg5][%cal Ge1e5,Qf6e5] }
 1. Re5 $1
-{ Threatening Rg5+ and mate in a few moves. Black resigned on account of the following lines:
-a) 1...Rd7 2.Rg5+ Kh7 3.Rh5+ Kg8 4.Rh8#
-b) 1...Rf8 2.Qg5+ Kh8 3.Rh5#
-c) 1...Qe7 2.Rg5+ Kh7 3.Rh5+ Kg8 4.Rh8# (Typical mate along open lines). [%csl Ge5,Gg5][%cal Ge1e5,Re5g5] }
-1... Rd7 { Defensive try bringing the rook to d7. } 2. Rg5+
-{ The decisive check along the g-file! [%cal Re5g5,Rg5g8] } 2... Kh7 3. Rh5+
-{ Forcing the king to the edge. [%cal Rg5h5] } 3... Kg8 4. Rh8+
-{ Heavy pieces dominate the open files! [%csl Rg8][%cal Rh5h8] } 1-0
+{ Threatening Rg5+ and mate in a few moves. Black resigned on account of the variations demonstrating inescapable mate. [%csl Ge5,Gg5][%cal Ge1e5,Re5g5] }
+1... Rd7 { Defensive try bringing the rook to the 7th rank. } ( 1... Rf8
+{ Defending along the f-file. } 2. Qg6+ $1
+{ Queen infiltration taking away retreat squares. [%cal Qf6g6] } 2... Kh8 3.
+Rh5# { Checkmate along open lines! [%csl Rh8][%cal Re5h5] } ) ( 1... Qc7
+{ Covering the c-file and queen diagonals. } 2. Rg5+ $1
+{ Check on the g-file! [%cal Re5g5] } 2... Kh7 3. Rh5+ $1
+{ Fastest mate along the edge files. [%cal Rg5h5] } ( 3. Qg6+ $1
+{ Decisive intrusion. [%cal Qf6g6] } 3... Kh8 4. Rh5+ $1
+{ Forcing the queen block. [%cal Rg5h5] } 4... Qh7 5. Rxh7#
+{ Checkmate! [%csl Rh7][%cal Rh5h7] } ) 3... Kg8 4. Rh8#
+{ Checkmate! [%csl Rg8][%cal Rh5h8] } ) 2. Rg5+ $1
+{ The decisive check along the g-file! [%cal Re5g5,Rg5g8] } 2... Kh7 3. Rh5+ $1
+{ There is an even quicker win by driving the king to the corner. [%cal Rg5h5] }
+( 3. Qg6+ $1 { White invades with queen and rook. [%cal Qf6g6] } 3... Kh8 4.
+Rh5+ $1 { Decisive battery check. [%cal Rg5h5] } 4... Rh7 5. Rxh7#
+{ Checkmate on the h-file! [%csl Rh7][%cal Rh5h7] } ) 3... Kg8 4. Rh8#
+{ Typical mate along open lines! [%csl Rg8][%cal Rh5h8] } 1-0
 
 
 
@@ -87,8 +97,8 @@ Mastering Anastasia's Mate: The pattern begins with a knight jump to e2 (or e7),
 1... Ne2+ $1
 { The knight occupies e2, controlling the vital flight squares g1 and g3! [%csl Ge2,Gg1,Gg3][%cal Nd4e2] }
 2. Kh1 Qxh2+ $3
-{ Brilliant queen sacrifice ripping open the h-file! White resigned in view of 3.Kxh2 Rh4#. [%csl Rh2][%cal Qh4h2] }
-3. Kxh2 Rh4#
+{ Brilliant queen sacrifice ripping open the h-file! White resigned. [%csl Rh2][%cal Qh4h2] }
+3. Kxh2 { White captures the queen. } 3... Rh4#
 { Anastasia's checkmate! The rook and knight perfectly coordinate. [%csl Rh2,Ge2][%cal Ra4h4] }
 0-1
 
@@ -114,7 +124,7 @@ Next we have a somewhat more complicated example, a variation on the Anastasia t
 Black coordinates knight and twin rooks to execute a lethal sacrifice sequence. [%csl Ge2,Gh1,Gh4][%cal Nd4e2,Qf4g4,Re5h5] }
 1... Ne2+ $1 { Forcing the king into the corner. [%cal Nd4e2] } 2. Kh1 Qxg4 $3
 { Brilliant queen sacrifice! Removing the defender. [%cal Qf4g4] } 3. f3
-{ White also loses after 3.f3... } ( 3. hxg4 Rh5+ $1
+{ Weakening defensive try attempting to block the diagonal. } ( 3. hxg4 Rh5+ $1
 { Sacrificing the first rook to tear open the h-file! [%cal Re5h5] } 4. gxh5
 Rh4#
 { Checkmate! The second rook delivers the Anastasia mate blow. [%csl Rh1,Ge2][%cal Re4h4] }
@@ -144,13 +154,13 @@ This is historically one of the oldest known mating patterns, dating back to Sha
 Understanding the Geometry: The knight sits on f3 or f6 (or c3/c6), covering the key escape squares (g1 and h2, or g8 and h7), while the rook delivers the fatal check on the back rank or edge file.
 
 In this game, Yusupov prepares the discovered check with a decisive exchange sacrifice. [%csl Gf3,Gh1][%cal Rf2f3,Ne2d4] }
-1... Rxf3 $3
-{ This exchange sacrifice prepares the discovered check. 1...Nxg1 achieves nothing due to 2.Nxd2. [%cal Rf2f3] }
-2. gxf3 Nd4+
-{ Discovered check! Uncovering the rook on d2. [%cal Ne2d4,Rd2h2] } 3. Kh1
-{ The only legal king square (g2 is controlled by the d2-rook). } 3... Nxf3
+1... Nxg1 { Grabbing the rook immediately accomplishes nothing. } ( 1... Rxf3
+$3 { This exchange sacrifice prepares the discovered check! [%cal Rf2f3] } 2.
+gxf3 Nd4+ { Discovered check! Uncovering the rook on d2. [%cal Ne2d4,Rd2h2] }
+3. Kh1 { The only legal king square (g2 is controlled by the d2-rook). } 3...
+Nxf3
 { Reaching the classic Arabian mate setup (Diagram 1-6). White has no defence against Rh2#. [%csl Gf3,Rh1][%cal Rd2h2] }
-0-1
+) 2. Nxd2 { White recaptures the rook, maintaining the material edge. } 0-1
 
 
 
@@ -198,7 +208,7 @@ Future World Champion Wilhelm Steinitz uncorks one of the most famous tactical c
 With the knight already posted on f3 controlling g1 and h2, Black unleashes a double sacrifice. [%csl Gf3,Gh1,Rg4][%cal Qd8h4,Rg8g1] }
 16... Qh4 $3
 { Spectacular queen sacrifice! Threatening Qxh2# and deflecting the white rook. [%cal Qd8h4,Qh4h2] }
-17. Rxh4 { If White takes the queen... } ( 17. Rg2
+17. Rxh4 { Defensive try capturing the queen. } ( 17. Rg2
 { White attempts to defend h2. } 17... Qxh2+ $1
 { A deflecting sacrifice forcing open the g1-square! [%cal Qh4h2] } 18. Rxh2
 Rg1#
@@ -300,11 +310,13 @@ White coordinates queen and rook along the h-file to create an inescapable mate 
 { STANDARD BATTERY FINISH
 
 In this position White carries out a standard battery attack along the g-file and h6-diagonal. [%csl Gg7,Gg8][%cal Bh6g7,Rg1g7,Qh5g4] }
-1. Bxg7 $1
-{ Smashing through Black's defense! (1.Rxg7+ Rxg7 2.Bxg7 is also good). [%cal Bh6g7] }
-1... Rxg7 2. Rxg7+ Kxg7 3. Rg1+ Kh8 4. Qg4 $1
-{ Forming the lethal battery! Black cannot protect both g7 and g8. Black resigned. (Not 4.Qh6? because of 4...Rf7). [%cal Qh5g4,Qg4g7,Qg4g8] }
-1-0
+1. Rxg7+ $1 { Alternative capture smashing open lines. [%cal Rg1g7] } ( 1. Bxg7
+$1 { Smashing through Black's defense! [%cal Bh6g7] } 1... Rxg7 2. Rxg7+ Kxg7
+3. Rg1+ Kh8 4. Qh6 $2 { Premature queen move allowing Black to defend. } ( 4.
+Qg4 $1
+{ Forming the lethal battery! Black cannot protect both g7 and g8. Black resigned. [%cal Qh5g4,Qg4g7,Qg4g8] }
+) 4... Rf7 { Black successfully parries the threat! } ) 1... Rxg7 2. Bxg7
+{ White has a decisive attack (+-). } 1-0
 
 
 
@@ -352,12 +364,15 @@ Named after Samuel Boden, this mate is delivered by two intersecting bishops on 
 
 The white bishop on f4 is menacing. White uses Boden's geometry to launch a decisive queen infiltration. [%csl Ga6,Gc6][%cal Qe2a6,Bf4c7] }
 11. Qa6 $3
-{ Spectacular queen sacrifice based on Boden's mate! If 1...bxa6 2.Bxa6#. [%csl Ra6][%cal Qe2a6] }
-11... bxa6 { If Black captures the queen... } ( 11... Qc5
+{ Spectacular queen sacrifice based on Boden's mate, deflecting the defensive pawn! [%csl Ra6][%cal Qe2a6] }
+11... bxa6 { Defensive try capturing the queen. } ( 11... Qc5
 { Only move to defend the a-pawn. } 12. Na4 $1
-{ Deflecting the queen! If 12...Qf2 then 13.Qxc6+! bxc6 14.Ba6#. [%cal Nc3a4] }
-12... Qe3+ 13. Bxe3 bxa6 14. Bxa6+ Kb8 15. Ne5 Kc7 16. Nxf7 $1
-{ Decisive material advantage (+-). Black resigned. } ) 12. Bxa6#
+{ Deflecting the queen away from defending the critical entry squares! [%cal Nc3a4] }
+12... Qf2 { Infiltrating counter-attack. } ( 12... Qe3+ 13. Bxe3 bxa6 14. Bxa6+
+Kb8 15. Ne5 Kc7 16. Nxf7 $1
+{ Decisive material advantage (+-). Black resigned. } ) 13. Qxc6+ $1
+{ Sacrificing the queen to force the mate! } 13... bxc6 14. Ba6#
+{ Boden's checkmate! [%csl Rc8] } ) 12. Bxa6#
 { Boden's mate! The bishops cross lethal paths. [%csl Rc8][%cal Bf1a6,Bf4c7] }
 1-0
 

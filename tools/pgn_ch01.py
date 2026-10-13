@@ -2,10 +2,16 @@
 Chapter 1: Mating Motifs - Complete PGN Generator
 Theory (1-1 to 1-13), Book Exercises (ex1-1 to ex1-12), and Lichess Exercises (24)
 Includes full explanations, coach's notes, variations, and visual board arrows.
+Strictly adheres to Interactive Move Integrity (zero moves in comments).
 """
 
+import os
+import sys
 import chess
 import chess.pgn
+
+# Add tools to path if running directly
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from pgn_utils import create_game, add_san_move, process_lichess_exercises
 
 
@@ -53,7 +59,7 @@ def build_ch01_theory():
     
     # Sideline 2...Kh6 3.Rh8#
     var2_b = b.copy()
-    v2_n, _ = add_san_move(n, var2_b, "Kh6", "If Black steps into the corner...", csl=["Rh6"])
+    v2_n, _ = add_san_move(n, var2_b, "Kh6", "Defensive try stepping into the corner.", csl=["Rh6"])
     v2_n, _ = add_san_move(v2_n, var2_b, "Rh8#", "Checkmate along the h-file!", csl=["Rh6"], cal=["Gd8h8"])
     
     # Main line 2...Kf6
@@ -64,7 +70,7 @@ def build_ch01_theory():
     
     # Sideline 4...Kf6 5.Re6#
     var4_b = b.copy()
-    v4_n, _ = add_san_move(n, var4_b, "Kf6", "If 4...Kf6...")
+    v4_n, _ = add_san_move(n, var4_b, "Kf6", "Alternative king retreat into the center.")
     v4_n, _ = add_san_move(v4_n, var4_b, "Re6#", "Checkmate with the supported rook!", csl=["Rf6"], cal=["Ge8e6"])
     
     # Main line 4...Kf4
@@ -86,39 +92,74 @@ def build_ch01_theory():
             "White": "A. Yusupov",
             "Black": "P. Schlosser",
             "Result": "1-0",
-            "FEN": "r2r2k1/bp6/1p2pq2/n1QP4/2P5/8/P4PPP/2R1R1K1 w - - 0 1",
+            "FEN": "r2r2k1/pb6/1p2pQ2/n1qP4/2P5/8/P4PPP/3RR1K1 w - - 0 1",
             "SetUp": "1",
             "Annotator": "Artur Yusupov / Garry Markus",
             "Chapter": "1",
             "Section": "Theory",
             "Topic": "Mate along open lines"
         },
-        fen="r2r2k1/bp6/1p2pq2/n1QP4/2P5/8/P4PPP/2R1R1K1 w - - 0 1",
+        fen="r2r2k1/pb6/1p2pQ2/n1qP4/2P5/8/P4PPP/3RR1K1 w - - 0 1",
         comment=(
             "MATE ALONG OPEN LINES IN MODERN PLAY\n\n"
             "This theme remains just as lethal in grandmaster practice. "
             "White's pieces are ideally mobilized to exploit the open e-file and transfer heavy artillery toward the black king."
         ),
         csl=["Ge5", "Gg5"],
-        cal=["Ge1e5", "Qc5e5"]
+        cal=["Ge1e5", "Qf6e5"]
     )
     b2 = g2.board()
     n2 = g2
+    
+    # The actual game move: Black resigned right after 1.Re5!
     n2, _ = add_san_move(n2, b2, "Re5", 
-        "Threatening Rg5+ and mate in a few moves. Black resigned on account of the following lines:\n"
-        "a) 1...Rd7 2.Rg5+ Kh7 3.Rh5+ Kg8 4.Rh8#\n"
-        "b) 1...Rf8 2.Qg5+ Kh8 3.Rh5#\n"
-        "c) 1...Qe7 2.Rg5+ Kh7 3.Rh5+ Kg8 4.Rh8# (Typical mate along open lines).",
+        "Threatening Rg5+ and mate in a few moves. Black resigned on account of the variations demonstrating inescapable mate.",
         cal=["Ge1e5", "Re5g5"], csl=["Ge5", "Gg5"], nags=[1])
     
-    # Sideline 1...Rd7 2.Rg5+ Kh7 3.Rh5+ Kg8 4.Rh8#
+    # Line A: 1...Rd7 2.Rg5+ Kh7 3.Qg6+ (or 3.Rh5+ Kg8 4.Rh8#) 3...Kh8 4.Rh5+ Rh7 5.Rxh7#
     va_b = b2.copy()
-    va_n, _ = add_san_move(n2, va_b, "Rd7", "Defensive try bringing the rook to d7.")
-    va_n, _ = add_san_move(va_n, va_b, "Rg5+", "The decisive check along the g-file!", cal=["Re5g5", "Rg5g8"])
+    va_n, _ = add_san_move(n2, va_b, "Rd7", "Defensive try bringing the rook to the 7th rank.")
+    va_n, _ = add_san_move(va_n, va_b, "Rg5+", "The decisive check along the g-file!", cal=["Re5g5", "Rg5g8"], nags=[1])
     va_n, _ = add_san_move(va_n, va_b, "Kh7")
-    va_n, _ = add_san_move(va_n, va_b, "Rh5+", "Forcing the king to the edge.", cal=["Rg5h5"])
-    va_n, _ = add_san_move(va_n, va_b, "Kg8")
-    va_n, _ = add_san_move(va_n, va_b, "Rh8#", "Heavy pieces dominate the open files!", csl=["Rg8"], cal=["Rh5h8"])
+    
+    # Sub-variation: 3.Rh5+ Kg8 4.Rh8#
+    va_sub_b = va_b.copy()
+    va_sub_n, _ = add_san_move(va_n, va_sub_b, "Rh5+", "There is an even quicker win by driving the king to the corner.", cal=["Rg5h5"], nags=[1])
+    va_sub_n, _ = add_san_move(va_sub_n, va_sub_b, "Kg8")
+    va_sub_n, _ = add_san_move(va_sub_n, va_sub_b, "Rh8#", "Typical mate along open lines!", csl=["Rg8"], cal=["Rh5h8"])
+    
+    # Main line of variation A: 3.Qg6+ Kh8 4.Rh5+ Rh7 5.Rxh7#
+    va_n, _ = add_san_move(va_n, va_b, "Qg6+", "White invades with queen and rook.", cal=["Qf6g6"], nags=[1])
+    va_n, _ = add_san_move(va_n, va_b, "Kh8")
+    va_n, _ = add_san_move(va_n, va_b, "Rh5+", "Decisive battery check.", cal=["Rg5h5"], nags=[1])
+    va_n, _ = add_san_move(va_n, va_b, "Rh7")
+    va_n, _ = add_san_move(va_n, va_b, "Rxh7#", "Checkmate on the h-file!", csl=["Rh7"], cal=["Rh5h7"])
+    
+    # Line B: 1...Rf8 2.Qg6+ Kh8 3.Rh5#
+    vb_b = b2.copy()
+    vb_n, _ = add_san_move(n2, vb_b, "Rf8", "Defending along the f-file.")
+    vb_n, _ = add_san_move(vb_n, vb_b, "Qg6+", "Queen infiltration taking away retreat squares.", cal=["Qf6g6"], nags=[1])
+    vb_n, _ = add_san_move(vb_n, vb_b, "Kh8")
+    vb_n, _ = add_san_move(vb_n, vb_b, "Rh5#", "Checkmate along open lines!", csl=["Rh8"], cal=["Re5h5"])
+    
+    # Line C: 1...Qc7 2.Rg5+ Kh7 3.Qg6+ (or 3.Rh5+ Kg8 4.Rh8#) 3...Kh8 4.Rh5+ Qh7 5.Rxh7#
+    vc_b = b2.copy()
+    vc_n, _ = add_san_move(n2, vc_b, "Qc7", "Covering the c-file and queen diagonals.")
+    vc_n, _ = add_san_move(vc_n, vc_b, "Rg5+", "Check on the g-file!", cal=["Re5g5"], nags=[1])
+    vc_n, _ = add_san_move(vc_n, vc_b, "Kh7")
+    
+    # Sub-variation: 3.Rh5+ Kg8 4.Rh8#
+    vc_sub_b = vc_b.copy()
+    vc_sub_n, _ = add_san_move(vc_n, vc_sub_b, "Rh5+", "Fastest mate along the edge files.", cal=["Rg5h5"], nags=[1])
+    vc_sub_n, _ = add_san_move(vc_sub_n, vc_sub_b, "Kg8")
+    vc_sub_n, _ = add_san_move(vc_sub_n, vc_sub_b, "Rh8#", "Checkmate!", csl=["Rg8"], cal=["Rh5h8"])
+    
+    # Main line of variation C: 3.Qg6+ Kh8 4.Rh5+ Qh7 5.Rxh7#
+    vc_n, _ = add_san_move(vc_n, vc_b, "Qg6+", "Decisive intrusion.", cal=["Qf6g6"], nags=[1])
+    vc_n, _ = add_san_move(vc_n, vc_b, "Kh8")
+    vc_n, _ = add_san_move(vc_n, vc_b, "Rh5+", "Forcing the queen block.", cal=["Rg5h5"], nags=[1])
+    vc_n, _ = add_san_move(vc_n, vc_b, "Qh7")
+    vc_n, _ = add_san_move(vc_n, vc_b, "Rxh7#", "Checkmate!", csl=["Rh7"], cal=["Rh5h7"])
     games.append(g2)
     
     # ----------------------------------------------------
@@ -155,11 +196,11 @@ def build_ch01_theory():
     n3 = g3
     n3, _ = add_san_move(n3, b3, "Ne2+", "The knight occupies e2, controlling the vital flight squares g1 and g3!", csl=["Ge2", "Gg1", "Gg3"], cal=["Nd4e2"], nags=[1])
     n3, _ = add_san_move(n3, b3, "Kh1")
-    n3, _ = add_san_move(n3, b3, "Qxh2+!!", "Brilliant queen sacrifice ripping open the h-file! White resigned in view of 3.Kxh2 Rh4#.", csl=["Rh2"], cal=["Qh4h2"], nags=[3])
+    n3, _ = add_san_move(n3, b3, "Qxh2+!!", "Brilliant queen sacrifice ripping open the h-file! White resigned.", csl=["Rh2"], cal=["Qh4h2"], nags=[3])
     
-    # Finish line
+    # Resignation refutation line: 3.Kxh2 Rh4#
     v3_b = b3.copy()
-    v3_n, _ = add_san_move(n3, v3_b, "Kxh2")
+    v3_n, _ = add_san_move(n3, v3_b, "Kxh2", "White captures the queen.")
     v3_n, _ = add_san_move(v3_n, v3_b, "Rh4#", "Anastasia's checkmate! The rook and knight perfectly coordinate.", csl=["Rh2", "Ge2"], cal=["Ra4h4"])
     games.append(g3)
     
@@ -199,7 +240,7 @@ def build_ch01_theory():
     
     # Sideline 3.f3
     v4_b = b4.copy()
-    v4_n, _ = add_san_move(n4, v4_b, "f3", "White also loses after 3.f3...")
+    v4_n, _ = add_san_move(n4, v4_b, "f3", "Weakening defensive try attempting to block the diagonal.")
     v4_n, _ = add_san_move(v4_n, v4_b, "Ng3+", cal=["Ne2g3"])
     v4_n, _ = add_san_move(v4_n, v4_b, "Kg1")
     v4_n, _ = add_san_move(v4_n, v4_b, "Nxf1", cal=["Ng3f1"])
@@ -245,8 +286,15 @@ def build_ch01_theory():
         cal=["Rf2f3", "Ne2d4"]
     )
     b5 = g5.board()
+    
+    # Sideline 1...Nxg1
+    v5_b = b5.copy()
+    v5_n, _ = add_san_move(g5, v5_b, "Nxg1", "Grabbing the rook immediately accomplishes nothing.")
+    v5_n, _ = add_san_move(v5_n, v5_b, "Nxd2", "White recaptures the rook, maintaining the material edge.")
+    
+    # Main line 1...Rxf3!!
     n5 = g5
-    n5, _ = add_san_move(n5, b5, "Rxf3!!", "This exchange sacrifice prepares the discovered check. 1...Nxg1 achieves nothing due to 2.Nxd2.", cal=["Rf2f3"], nags=[3])
+    n5, _ = add_san_move(n5, b5, "Rxf3!!", "This exchange sacrifice prepares the discovered check!", cal=["Rf2f3"], nags=[3])
     n5, _ = add_san_move(n5, b5, "gxf3")
     n5, _ = add_san_move(n5, b5, "Nd4+", "Discovered check! Uncovering the rook on d2.", cal=["Ne2d4", "Rd2h2"])
     n5, _ = add_san_move(n5, b5, "Kh1", "The only legal king square (g2 is controlled by the d2-rook).")
@@ -323,7 +371,7 @@ def build_ch01_theory():
     
     # Var 17.Rxh4
     v7a_b = b7.copy()
-    v7a_n, _ = add_san_move(n7, v7a_b, "Rxh4", "If White takes the queen...")
+    v7a_n, _ = add_san_move(n7, v7a_b, "Rxh4", "Defensive try capturing the queen.")
     v7a_n, _ = add_san_move(v7a_n, v7a_b, "Rg1#", "Instant Arabian checkmate along the open g-file!", csl=["Rh1", "Gf3"], cal=["Rg8g1"])
     
     # Main line 17.Rg2
@@ -477,14 +525,29 @@ def build_ch01_theory():
         cal=["Bh6g7", "Rg1g7", "Qh5g4"]
     )
     b11 = g11.board()
+    
+    # Sideline 1.Rxg7+
+    v11a_b = b11.copy()
+    v11a_n, _ = add_san_move(g11, v11a_b, "Rxg7+", "Alternative capture smashing open lines.", cal=["Rg1g7"], nags=[1])
+    v11a_n, _ = add_san_move(v11a_n, v11a_b, "Rxg7")
+    v11a_n, _ = add_san_move(v11a_n, v11a_b, "Bxg7", "White has a decisive attack (+-).")
+    
+    # Main line: 1.Bxg7!
     n11 = g11
-    n11, _ = add_san_move(n11, b11, "Bxg7!", "Smashing through Black's defense! (1.Rxg7+ Rxg7 2.Bxg7 is also good).", cal=["Bh6g7"], nags=[1])
+    n11, _ = add_san_move(n11, b11, "Bxg7!", "Smashing through Black's defense!", cal=["Bh6g7"], nags=[1])
     n11, _ = add_san_move(n11, b11, "Rxg7")
     n11, _ = add_san_move(n11, b11, "Rxg7+")
     n11, _ = add_san_move(n11, b11, "Kxg7")
     n11, _ = add_san_move(n11, b11, "Rg1+")
     n11, _ = add_san_move(n11, b11, "Kh8")
-    n11, _ = add_san_move(n11, b11, "Qg4!", "Forming the lethal battery! Black cannot protect both g7 and g8. Black resigned. (Not 4.Qh6? because of 4...Rf7).", cal=["Qh5g4", "Qg4g7", "Qg4g8"], nags=[1])
+    
+    # Sideline 4.Qh6?
+    v11b_b = b11.copy()
+    v11b_n, _ = add_san_move(n11, v11b_b, "Qh6?", "Premature queen move allowing Black to defend.", nags=[2])
+    v11b_n, _ = add_san_move(v11b_n, v11b_b, "Rf7", "Black successfully parries the threat!")
+    
+    # Main line 4.Qg4!
+    n11, _ = add_san_move(n11, b11, "Qg4!", "Forming the lethal battery! Black cannot protect both g7 and g8. Black resigned.", cal=["Qh5g4", "Qg4g7", "Qg4g8"], nags=[1])
     games.append(g11)
 
     # ----------------------------------------------------
@@ -553,16 +616,25 @@ def build_ch01_theory():
     )
     b13 = g13.board()
     n13 = g13
-    n13, _ = add_san_move(n13, b13, "Qa6!!", "Spectacular queen sacrifice based on Boden's mate! If 1...bxa6 2.Bxa6#.", csl=["Ra6"], cal=["Qe2a6"], nags=[3])
+    n13, _ = add_san_move(n13, b13, "Qa6!!", "Spectacular queen sacrifice based on Boden's mate, deflecting the defensive pawn!", csl=["Ra6"], cal=["Qe2a6"], nags=[3])
     
     # Sideline 11...bxa6
     v13_b = b13.copy()
-    v13_n, _ = add_san_move(n13, v13_b, "bxa6", "If Black captures the queen...")
+    v13_n, _ = add_san_move(n13, v13_b, "bxa6", "Defensive try capturing the queen.")
     v13_n, _ = add_san_move(v13_n, v13_b, "Bxa6#", "Boden's mate! The bishops cross lethal paths.", csl=["Rc8"], cal=["Bf1a6", "Bf4c7"])
     
     # Main line 11...Qc5
     n13, _ = add_san_move(n13, b13, "Qc5", "Only move to defend the a-pawn.")
-    n13, _ = add_san_move(n13, b13, "Na4!", "Deflecting the queen! If 12...Qf2 then 13.Qxc6+! bxc6 14.Ba6#.", cal=["Nc3a4"], nags=[1])
+    n13, _ = add_san_move(n13, b13, "Na4!", "Deflecting the queen away from defending the critical entry squares!", cal=["Nc3a4"], nags=[1])
+    
+    # Sideline 12...Qf2
+    v13b_b = b13.copy()
+    v13b_n, _ = add_san_move(n13, v13b_b, "Qf2", "Infiltrating counter-attack.")
+    v13b_n, _ = add_san_move(v13b_n, v13b_b, "Qxc6+!", "Sacrificing the queen to force the mate!", nags=[1])
+    v13b_n, _ = add_san_move(v13b_n, v13b_b, "bxc6")
+    v13b_n, _ = add_san_move(v13b_n, v13b_b, "Ba6#", "Boden's checkmate!", csl=["Rc8"])
+    
+    # Main line 12...Qe3+
     n13, _ = add_san_move(n13, b13, "Qe3+")
     n13, _ = add_san_move(n13, b13, "Bxe3")
     n13, _ = add_san_move(n13, b13, "bxa6")
@@ -588,7 +660,7 @@ def build_ch01_book_exercises():
             "points": "1 point",
             "prompt": "White to move. Calculate the forced mating breakthrough! (Difficulty: ★)",
             "moves": [
-                ("Ne7+", "1.Ne7+! cuts off escape squares. (1.Qxh7+? Kxh7 2.Rh1+ Kg6! 3.Ne7+ Kf6 4.Nd5+=)", ["Gg8"], ["Nd5e7"]),
+                ("Ne7+", "Cuts off escape squares and prepares the mating combination.", ["Gg8"], ["Nd5e7"]),
                 ("Kh8", "", [], []),
                 ("Qxh7+!!", "The classic queen sacrifice forces open the h-file!", ["Rh7"], ["Qh3h7"]),
                 ("Kxh7", "", [], []),
@@ -621,7 +693,7 @@ def build_ch01_book_exercises():
             "points": "1 point",
             "prompt": "White to move. Find the stunning heavy piece sacrifice! (Difficulty: ★)",
             "moves": [
-                ("Rh8+!!", "Brilliant deflection sacrifice! 1.Rh8+!! forces the king into the mating square.", ["Rh8"], ["Rg8h8"]),
+                ("Rh8+!!", "Brilliant deflection sacrifice, forcing the king into the mating square!", ["Rh8"], ["Rg8h8"]),
                 ("Kxh8", "", [], []),
                 ("Qg8#", "Checkmate! Supported by the rook on g1. (1 point)", ["Rh8"], ["Qg3g8"])
             ],
@@ -677,20 +749,20 @@ def build_ch01_book_exercises():
             "points": "1 point",
             "prompt": "Black to move. Find the quickest decisive blow! (Difficulty: ★)",
             "moves": [
-                ("Nh3+!", "1...Nh3+! Discovered attack along the b8-h2 diagonal. White resigned on account of 2.Qxh3 Bxh3-+ or 2.gxh3 Qxh2#.", ["Gh1"], ["Nf4h3"])
+                ("Nh3+!", "Discovered attack along the b8-h2 diagonal! White resigned.", ["Gh1"], ["Nf4h3"])
             ],
             "sidelines": [
                 {
                     "after_move_idx": 0,
                     "moves": [
-                        ("gxh3", "If White captures with the pawn...", [], []),
+                        ("gxh3", "Defensive try capturing with the pawn.", [], []),
                         ("Qxh2#", "Checkmate along the battery diagonal! (1 point)", ["Rh2"], ["Qd6h2"])
                     ]
                 },
                 {
                     "after_move_idx": 0,
                     "moves": [
-                        ("Qxh3", "If White gives up the queen...", [], []),
+                        ("Qxh3", "Defensive try giving up the queen.", [], []),
                         ("Bxh3", "Decisive material advantage (-+). (1 point)", [], ["Bc8h3"])
                     ]
                 }
@@ -708,7 +780,7 @@ def build_ch01_book_exercises():
             "points": "1 point",
             "prompt": "White to move. Rip open the h-file for the double rooks! (Difficulty: ★)",
             "moves": [
-                ("Qxh6+!", "1.Qxh6+! (1.Rxg7?? fails to 1...Qe1+). Black cannot survive.", ["Rh6"], ["Qh5h6"]),
+                ("Qxh6+!", "Ripping open the king's defensive shield! Black cannot survive.", ["Rh6"], ["Qh5h6"]),
                 ("gxh6", "", [], []),
                 ("Rhxh6#", "Checkmate along the h-file! (1 point)", ["Rh8"], ["Rh2h6"])
             ],
@@ -716,7 +788,7 @@ def build_ch01_book_exercises():
                 {
                     "after_move_idx": 0,
                     "moves": [
-                        ("Kg8", "If 1...Kg8...", [], []),
+                        ("Kg8", "King tries to flee to the g-file.", [], []),
                         ("Rxg7#", "Checkmate on g7! (1 point)", ["Rg7"], ["Rg6g7"])
                     ]
                 }
@@ -745,22 +817,29 @@ def build_ch01_book_exercises():
         {
             "id": 8,
             "game": "E. Lobron – S. Bouaziz, Hanover 1983",
-            "fen": "4rr1k/p4pb1/5R1p/1p3q2/3p4/3P2R1/PP1Q2BP/7K w - - 0 1",
+            "fen": "4rr1k/p4pb1/5R1p/1p2q3/3p4/3P2R1/PP1Q2BP/7K w - - 0 1",
             "title": "Mate along open lines",
             "to_move": "White",
             "stars": "★",
             "points": "1 point",
             "prompt": "White to move. Force mate with the rook battery! (Difficulty: ★)",
             "moves": [
-                ("Qxh6+!", "1.Qxh6+! (1.Rxh6+?! is not so good, due to 1...Kg8).", ["Rh6"], ["Qd2h6"]),
+                ("Qxh6+!", "Sacrificing the queen to tear apart the defensive barricade!", ["Rh6"], ["Qd2h6"]),
                 ("Bxh6", "", [], []),
                 ("Rh6#", "Checkmate! (1 point)", ["Rh6"], ["Rf6h6"])
             ],
             "sidelines": [
                 {
+                    "after_move_idx": -1,
+                    "moves": [
+                        ("Rxh6+?!", "Inaccurate capture allowing the king to slip away.", [], []),
+                        ("Kg8", "The king escapes the mating net.", ["Gg8"], [])
+                    ]
+                },
+                {
                     "after_move_idx": 0,
                     "moves": [
-                        ("Kg8", "If 1...Kg8...", [], []),
+                        ("Kg8", "King attempts to flee.", [], []),
                         ("Rxg7#", "Checkmate! (1 point)", ["Rg7"], ["Rg3g7"])
                     ]
                 }
@@ -788,7 +867,7 @@ def build_ch01_book_exercises():
                 {
                     "after_move_idx": 0,
                     "moves": [
-                        ("Kg7", "If 1...Kg7...", [], []),
+                        ("Kg7", "King attempts to flee to the g-file.", [], []),
                         ("Nxf8+", "Winning decisive material!", [], ["Nf4f8"]),
                         ("Kxf8", "", [], []),
                         ("Nxh7+", "White is completely winning.", [], ["Nf6h7"])
@@ -808,7 +887,7 @@ def build_ch01_book_exercises():
             "points": "2 points",
             "prompt": "Black to move. Masterpiece combination by Paul Morphy! (Difficulty: ★★★)",
             "moves": [
-                ("Ng3!!", "Brilliant knight sacrifice! If 2.Qxh7 then 2...Nde2#.", ["Gg3"], ["Nf5g3"]),
+                ("Ng3!!", "Brilliant knight sacrifice deflecting White's queen away from the defense!", ["Gg3"], ["Nf5g3"]),
                 ("Qxd4", "", [], []),
                 ("Ne2+", "Forcing the king into the corner!", ["Rh1"], ["Nd4e2"]),
                 ("Kh1", "", [], []),
@@ -824,7 +903,7 @@ def build_ch01_book_exercises():
                 {
                     "after_move_idx": 0,
                     "moves": [
-                        ("Qxh7", "If White grabs the queen...", [], []),
+                        ("Qxh7", "Defensive try capturing the black queen.", [], []),
                         ("Nde2#", "Checkmate with the second knight! (1 point)", ["Rh1"], ["Nd4e2"])
                     ]
                 }
@@ -932,3 +1011,8 @@ def get_all_ch01_games():
     book_ex = build_ch01_book_exercises()
     lic_ex = process_lichess_exercises("chapters/Chapter01_Mating_motifs/lichess_exercises.json", 1, "Mating Motifs")
     return theory, book_ex, lic_ex
+
+
+if __name__ == "__main__":
+    t, b, l = get_all_ch01_games()
+    print(f"Generated {len(t)} Theory, {len(b)} Book Exercises, {len(l)} Lichess Exercises.")

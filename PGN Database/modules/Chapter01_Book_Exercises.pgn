@@ -22,7 +22,7 @@ To Move: White
 
 Prompt: White to move. Calculate the forced mating breakthrough! (Difficulty: ★) [%csl Ge7,Gh7,Gg8][%cal Nd5e7,Qh3h7,Rd1h1] }
 1. Ne7+
-{ 1.Ne7+! cuts off escape squares. (1.Qxh7+? Kxh7 2.Rh1+ Kg6! 3.Ne7+ Kf6 4.Nd5+=) [%csl Gg8][%cal Nd5e7] }
+{ Cuts off escape squares and prepares the mating combination. [%csl Gg8][%cal Nd5e7] }
 ( 1. Qxh7+ { Premature sacrifice. [%cal Qh3h7] } 1... Kxh7 2. Rh1+
 { [%cal Rd1h1] } 2... Kg6 { King escapes! [%csl Gg6] } 3. Ne7+ { [%cal Nd5e7] }
 3... Kf6 4. Nd5+ { Perpetual check only (=). [%cal Ne7d5] } ) 1... Kh8 2. Qxh7+
@@ -56,7 +56,7 @@ To Move: White
 
 Prompt: White to move. Find the stunning heavy piece sacrifice! (Difficulty: ★) [%csl Gh8,Gg8][%cal Rg8h8,Qg3g8] }
 1. Rh8+
-{ Brilliant deflection sacrifice! 1.Rh8+!! forces the king into the mating square. [%csl Rh8][%cal Rg8h8] }
+{ Brilliant deflection sacrifice, forcing the king into the mating square! [%csl Rh8][%cal Rg8h8] }
 1... Kxh8 2. Qg8+
 { Checkmate! Supported by the rook on g1. (1 point) [%csl Rh8][%cal Qg3g8] } *
 
@@ -149,9 +149,9 @@ To Move: Black
 
 Prompt: Black to move. Find the quickest decisive blow! (Difficulty: ★) [%csl Gh2,Gh3][%cal Nf4h3,Qd6h2] }
 1... Nh3+
-{ 1...Nh3+! Discovered attack along the b8-h2 diagonal. White resigned on account of 2.Qxh3 Bxh3-+ or 2.gxh3 Qxh2#. [%csl Gh1][%cal Nf4h3] }
-2. gxh3 { If White captures with the pawn... } ( 2. Qxh3
-{ If White gives up the queen... } 2... Bxh3
+{ Discovered attack along the b8-h2 diagonal! White resigned. [%csl Gh1][%cal Nf4h3] }
+2. gxh3 { Defensive try capturing with the pawn. } ( 2. Qxh3
+{ Defensive try giving up the queen. } 2... Bxh3
 { Decisive material advantage (-+). (1 point) [%cal Bc8h3] } ) 2... Qxh2#
 { Checkmate along the battery diagonal! (1 point) [%csl Rh2][%cal Qd6h2] } *
 
@@ -181,8 +181,8 @@ To Move: White
 
 Prompt: White to move. Rip open the h-file for the double rooks! (Difficulty: ★) [%csl Gh6,Gg7][%cal Qh5h6,Rh2h6] }
 1. Qxh6+
-{ 1.Qxh6+! (1.Rxg7?? fails to 1...Qe1+). Black cannot survive. [%csl Rh6][%cal Qh5h6] }
-1... gxh6 ( 1... Kg8 { If 1...Kg8... } 2. Rxg7#
+{ Ripping open the king's defensive shield! Black cannot survive. [%csl Rh6][%cal Qh5h6] }
+1... gxh6 ( 1... Kg8 { King tries to flee to the g-file. } 2. Rxg7#
 { Checkmate on g7! (1 point) [%csl Rg7][%cal Rg6g7] } ) 2. Rhxh6#
 { Checkmate along the h-file! (1 point) [%csl Rh8][%cal Rh2h6] } *
 
@@ -226,7 +226,7 @@ Prompt: White to move. Deflect the defender and deliver mate! (Difficulty: ★) 
 [White "White to move"]
 [Black "Mate along open lines"]
 [Result "*"]
-[FEN "4rr1k/p4pb1/5R1p/1p3q2/3p4/3P2R1/PP1Q2BP/7K w - - 0 1"]
+[FEN "4rr1k/p4pb1/5R1p/1p2q3/3p4/3P2R1/PP1Q2BP/7K w - - 0 1"]
 [SetUp "1"]
 [Annotator "Artur Yusupov / Garry Markus"]
 [Chapter "1"]
@@ -243,9 +243,11 @@ To Move: White
 
 Prompt: White to move. Force mate with the rook battery! (Difficulty: ★) [%csl Gh6,Gg7][%cal Qd2h6,Rf6h6] }
 1. Qxh6+
-{ 1.Qxh6+! (1.Rxh6+?! is not so good, due to 1...Kg8). [%csl Rh6][%cal Qd2h6] }
-1... Bxh6 ( 1... Kg8 { If 1...Kg8... } 2. Rxg7#
-{ Checkmate! (1 point) [%csl Rg7][%cal Rg3g7] } ) 2. Rxh6+
+{ Sacrificing the queen to tear apart the defensive barricade! [%csl Rh6][%cal Qd2h6] }
+( 1. Rxh6+ { Inaccurate capture allowing the king to slip away. } 1... Kg8
+{ The king escapes the mating net. [%csl Gg8] } ) 1... Bxh6 ( 1... Kg8
+{ King attempts to flee. } 2. Rxg7#
+{ Checkmate! (1 point) [%csl Rg7][%cal Rg3g7] } ) 2. Rxh6#
 { Checkmate! (1 point) [%csl Rh6][%cal Rf6h6] } *
 
 
@@ -275,7 +277,7 @@ To Move: White
 Prompt: White to move. Uncork the Arabian mating maneuver! (Difficulty: ★★) [%csl Gg6,Gh1,Gh7][%cal Nf4g6,Rg1h1] }
 1. Ng6+
 { The knight jumps to g6 with check, opening the h-file! [%csl Rg6][%cal Nf4g6] }
-1... hxg6 ( 1... Kg7 { If 1...Kg7... } 2. Nxf8+
+1... hxg6 ( 1... Kg7 { King attempts to flee to the g-file. } 2. Nxf8+
 { Winning decisive material! [%cal Nf4f8] } 2... Kxf8 3. Nxh7+
 { White is completely winning. [%cal Nf6h7] } ) 2. Rh1+
 { Checking along the open h-file! [%cal Rg1h1] } 2... Kg7 3. Rh7#
@@ -308,8 +310,8 @@ To Move: Black
 
 Prompt: Black to move. Masterpiece combination by Paul Morphy! (Difficulty: ★★★) [%csl Gg3,Ge2][%cal Nf5g3,Qh7h2] }
 1... Ng3
-{ Brilliant knight sacrifice! If 2.Qxh7 then 2...Nde2#. [%csl Gg3][%cal Nf5g3] }
-2. Qxd4 ( 2. Qxh7 { If White grabs the queen... } 2... Nde2#
+{ Brilliant knight sacrifice deflecting White's queen away from the defense! [%csl Gg3][%cal Nf5g3] }
+2. Qxd4 ( 2. Qxh7 { Defensive try capturing the black queen. } 2... Nde2#
 { Checkmate with the second knight! (1 point) [%csl Rh1][%cal Nd4e2] } ) 2...
 Ne2+ { Forcing the king into the corner! [%csl Rh1][%cal Nd4e2] } 3. Kh1 Qxh2+
 { The immortal queen sacrifice! [%csl Rh2][%cal Qh7h2] } 4. Kxh2 Rh8+

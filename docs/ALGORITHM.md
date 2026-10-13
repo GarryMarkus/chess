@@ -1,70 +1,160 @@
 # Chess Material Generation Algorithm
 
-This document defines the strict, reproducible procedure for generating pristine chess learning materials (booklets, puzzle sets, etc.).
+This document defines the strict, reproducible procedure for generating pristine chess learning materials: LaTeX booklets, puzzle sets, and tournament-grade interactive PGN databases.
+
+---
 
 ## 1. REQUEST FORMAT
-Whenever requesting a new generation, provide the following parameters (see `USAGE.md` for the template). If a parameter is ambiguous, the agent must ask for clarification.
+Whenever requesting a new generation or chapter re-creation, provide the following parameters (see `USAGE.md` for the template). If a parameter is ambiguous, the agent must ask for clarification.
 
-- **Output Type**: `booklet` (theory + games + exercises) or `puzzle_set` (exercises only).
-- **Chapter/Topic**: e.g., "Mating Motifs", "Chapter 2".
-- **Content Source**: Path to source PDF, PGN, or text file. Page ranges if applicable.
+- **Output Type**: `booklet` (theory + games + exercises), `puzzle_set` (exercises only), or `pgn_database` (standalone interactive PGN modules).
+- **Chapter/Topic**: e.g., "Mating Motifs", "Chapter 3: Basic Opening Principles".
+- **Content Source**: Path to source PDF, book text, or reference PGN in `resources/pgn/`. Page ranges if applicable.
+- **Source PGN Verification**: Mandatory verification protocol for `resources/pgn/` before any ingestion.
+- **Game Starting Position**: Specify whether games/theory start from **Move 1** (initial board) or from a **Diagram FEN** (must match author's discussion scope).
 - **Puzzle Source**: Same as content, or a specific CSV/PGN (e.g., Lichess database).
 - **Board Image**: Path to the blank board PNG (e.g., `assets/yellow.png`).
 - **Pieces Folder**: Path to the piece PNGs (e.g., `assets/pieces/`).
 - **Formatting Options**: Read from `config.json` (font_size, margins, exercises_per_page).
 
+---
+
 ## 2. PIPELINE
-1. **Extraction & Coverage Check**: 
-   - Scan the source document.
-   - Build `coverage_checklist.md` tracking all text blocks, games, and diagrams before writing code.
-2. **Computer Vision FEN Extraction (If from PDF)**:
-   - Extract raw high-res board crops using PyMuPDF.
-   - Run MSE-based template matching to cluster the 64 squares.
-   - Generate `needs_human.md` or a local HTML labeling UI (`label_ui.html`) to classify templates *without guessing*.
-   - Reconstruct FEN strings deterministically from labeled templates.
-3. **Move-Line Replay & Validation**:
-   - Parse all provided variations for each FEN.
-   - Validate using `python-chess`. Every move must be legal, `+` must be check, `#` must be mate.
-4. **Round-Trip Render Check**:
-   - Render the validated FENs using `tools/render_boards.py` onto the target custom board image. The rendering engine must automatically draw a thin black 4px border tightly around the 8x8 squares, and use Latin Modern Roman Bold (size 60) to draw algebraic coordinates strictly on the left (ranks) and bottom (files) in a wide asymmetric margin.
-   - Generate `contact_sheet.pdf` to quickly verify visual parity against the source crops.
-5. **LaTeX Generation & Content Injection**:
-   - Inject the text, games, and exercises into `templates/booklet.tex` or `templates/puzzle_set.tex` using python text conversion.
-   - Convert all engine/UCI solutions to proper SAN format.
-   - Escape LaTeX reserved characters (e.g., convert mate `#` to `\#`).
-6. **Layout Stage**:
-   - Run `tools/build.py` to compile the PDF and run `tools/check_layout.py`.
-   - The layout checker ensures no severe underfull boxes, overfull boxes, or orphaned pages.
-   - The order of automated problem fixing: 1) Let `figure[!htbp]` allow text to flow upward. 2) Allow LaTeX `plus`/`minus` glues to stretch or shrink vertical spacing (`\parskip`, `\titlespacing`).
-   - Run the checker again if adjustments are needed.
+
+### Step 1: Extraction & Coverage Check
+- Scan the source document/chapter.
+- Build `coverage_checklist.md` tracking all text blocks, games, diagrams, and exercises before writing code.
+
+### Step 2: Source Verification (`resources/pgn` & Textbook Verification)
+- `resources/pgn/` contains PGN files for almost all book diagrams and exercises across Artur Yusupov's courses.
+- **MANDATORY VERIFICATION**: Source PGNs from digital repositories (e.g. Chessable exports or online databases) frequently:
+  1. Flatten sub-variations into static text strings inside comment blocks (e.g. `{ Black resigned on account of: A. 1...Rd7 2.Rg5+ ... }`).
+  2. Reset move counters to move 1 on mid-game diagram positions.
+  3. Fragment continuous games into isolated, disconnected single-diagram snippets.
+- Cross-reference every position, move sequence, and annotation against the official book text and diagram before building the final database.
+
+### Step 3: PGN Game Construction & Interactive Tree Building
+Every PGN game must adhere to the **Interactive Move Standard**:
+
+1. **Start Where the Author Starts ("Starting Point Rule")**:
+   - If the author discusses the game from the opening (e.g., Meek vs Morphy in Chapter 3 starting with `1.e4 e5 2.Nf3...`, or Reti/Morphy games), the PGN **MUST start from Move 1** (standard starting chess board). Do NOT initialize a mid-game FEN (e.g. move 5 or 11) and stuff earlier moves into comment text!
+   - If the author begins the discussion from a specific diagram/tabiya (e.g., an endgame, isolated tactical puzzle, or middle-game position where previous moves are neither discussed nor relevant), start with `[SetUp "1"]` and `[FEN "..."]` at that exact diagram position.
+   - When a continuous game spans multiple diagrams across a chapter, maintain the master game tree starting from move 1 with all diagrams, evaluations, and sidelines branched chronologically.
+
+2. **Every Move Must Be a Playable Move (Zero Moves in Comments)**:
+   - **STRICT PROHIBITION**: Never write chess moves as static text inside curly brace comments (e.g. `{ a) 1...Rd7 2.Rg5+ Kh7 3.Rh5+ Kg8 4.Rh8# }` or `{ 1.e4 e5 2.Nf3 Nc6 ... }`).
+   - In chess software (ChessBase, Lichess, Chess.com, Fritz, ChessX), text comments cannot be played on the board. The user cannot access or replay the position.
+   - **MANDATORY**: Every move, defensive try, tactical threat, or refutation discussed by the author MUST be an actual PGN move or Recursive Annotation Variation (RAV — enclosed in parentheses `(...)` / created via `node.add_variation()`).
+
+3. **Handling "Player Resigned" and Explanatory Variations**:
+   - When a game ends because a player resigned (e.g., Yusupov vs Schlosser after `1.Re5!`), the mainline must end on that move with the official result (`1-0` or `0-1`).
+   - Do NOT turn an unplayed defensive line (like `1...Rd7`) into the mainline.
+   - All variations demonstrating why the player resigned (lines a, b, c, etc.) MUST be branched as actual sibling Recursive Annotation Variations (RAVs) directly under that winning move.
+   - Each branch must be fully playable, containing all moves up to checkmate or winning material, enriched with appropriate NAGs and visual arrows.
+
+4. **Rich Visual and Educational Annotations**:
+   - Annotate all key squares and tactical arrows using standard `[%csl ...]` (Color Square Lights) and `[%cal ...]` (Color Arrows).
+   - Use standard NAGs (`$1` = `!`, `$2` = `?`, `$3` = `!!`, `$4` = `??`, `$14` = `!?`).
+   - Include author notes and distinct Coach's Notes for theoretical mastery.
+
+### Step 4: Python-Chess Move-Line Replay & Linter Validation
+- Parse every variation and sideline through `python-chess`.
+- Every move must be strictly legal for the given board state; `+` must be check, `#` must be mate.
+- Run the interactive move linter (`tools/pgn_utils.py`) to confirm zero unparsed move strings remain inside comments.
+
+### Step 5: Computer Vision FEN Extraction (If from PDF)
+- Extract raw high-res board crops using PyMuPDF.
+- Run MSE-based template matching to cluster the 64 squares.
+- Generate `needs_human.md` or a local HTML labeling UI (`label_ui.html`) to classify templates *without guessing*.
+- Reconstruct FEN strings deterministically from labeled templates.
+
+### Step 6: Round-Trip Render Check
+- Render the validated FENs using `tools/render_boards.py` onto the target custom board image.
+- The rendering engine must automatically draw a thin black 4px border tightly around the 8x8 squares, and use Latin Modern Roman Bold (size 60) to draw algebraic coordinates strictly on the left (ranks) and bottom (files) in a wide asymmetric margin.
+- Generate `contact_sheet.pdf` to quickly verify visual parity against source crops.
+
+### Step 7: LaTeX Generation & Content Injection
+- Inject text, games, and exercises into `templates/booklet.tex` or `templates/puzzle_set.tex` using python text conversion.
+- Convert all engine/UCI solutions to proper SAN format.
+- Escape LaTeX reserved characters (e.g., convert mate `#` to `\#`).
+
+### Step 8: Layout & Compilation Stage
+- Run `tools/build.py` to compile the PDF and run `tools/check_layout.py`.
+- The layout checker ensures no severe underfull boxes, overfull boxes, or orphaned pages.
+- Problem fixing order: 1) Let `figure[!htbp]` allow text to flow upward. 2) Allow LaTeX `plus`/`minus` glues to stretch or shrink vertical spacing (`\parskip`, `\titlespacing`).
+
+---
 
 ## 3. QUALITY GATES
-- **Gate 1 (FEN extraction)**: No FEN is accepted from a single visual read. Must use CV template matching + Human labeling, OR external validation.
-- **Gate 2 (Python-Chess)**: If move-replay fails, check if the error is passive-piece misplacement. If the source book text is illegal, add to `verification_report.md` as "Book Error" and preserve the book's intent. Never invent moves to force legality.
-- **Gate 3 (LaTeX Compilation & Layout)**: Must compile with exit code 0. Must pass `tools/check_layout.py`. If `Overfull \hbox` occurs, reduce `\linewidth` dynamically.
 
-## 4. PITFALLS & AUTOMATED FIXES (v2)
-- **Passive Piece Blindness**: Move-replay validates the active quadrant but ignores passive pieces (e.g., a pawn on h3 vs a3). *Check:* Round-trip visual render is mandatory.
-- **Color Inversion**: Empty dark squares vs black pawns; outline pieces vs filled pieces. *Check:* MSE clustering ensures mathematically identical squares share the same label.
-- **Half-Empty Pages**: Large image blocks pushed to the next page used to leave ugly vertical gaps. *Fix:* Handled automatically via `\theoryblock` (floating figure) and `\flushbottom`.
-- **Hashtag Crashing**: SAN notation outputs `#` for checkmate, which throws a fatal LaTeX compiler error. *Fix:* Regex substitute `#` to `\#` exclusively within solution blocks.
-- **Redundant Indicators**: *Fix:* Use `\makebox[\linewidth][r]{\(\square\)}` (for White) or `\makebox[\linewidth][r]{\(\blacksquare\)}` (for Black) to cleanly overlay the turn indicator just outside the top-right edge of the board.
+- **Gate 1 (FEN Extraction & Starting Position)**:
+  - No FEN is accepted from a single visual read. Must use CV template matching + Human labeling, OR verified external PGN.
+  - Starting position must match author scope: if the author discusses the game from move 1, the PGN must start at move 1.
+- **Gate 2 (Python-Chess Legality)**:
+  - If move-replay fails, check if the error is passive-piece misplacement. If the source book text contains an error, record in `verification_report.md` as "Book Error" and preserve the book's intent. Never invent moves to force legality.
+- **Gate 3 (Interactive Move Integrity — ChessBase/GUI Gate)**:
+  - Zero moves trapped in static text comments. Regex scan comments for `\b\d+\.{1,3}\s*[a-hKQRNB]` and algebraic notation.
+  - Resignation variations must be sibling RAV branches under the winning move, fully clickable and playable on the board.
+  - Every game re-opens cleanly in ChessBase, Lichess, and python-chess with zero syntax or tree errors.
+- **Gate 4 (LaTeX Compilation & Layout)**:
+  - Must compile with exit code 0. Must pass `tools/check_layout.py`. If `Overfull \hbox` occurs, reduce `\linewidth` dynamically.
+
+---
+
+## 4. PITFALLS & AUTOMATED FIXES
+
+- **Moves Hidden in Text Comments (ChessBase Blindness)**:
+  - *Problem:* Writing moves inside curly braces `{ a) 1...Rd7 2.Rg5+ Kh7 3.Rh5+ ... }` renders them as inert text in ChessBase/GUIs. Users cannot click or play through them on the board.
+  - *Fix:* Parse every text move into an explicit PGN branch (`add_san_move()` as a child of the parent node). Run automated linter on all generated PGN files.
+- **Artificial Mid-Game Starts (Stripping Move 1 Opening Discussion)**:
+  - *Problem:* Starting a game from an arbitrary diagram FEN (e.g. move 5 or 11) when the author spent paragraphs analyzing the opening moves from move 1.
+  - *Fix:* Start the PGN game from the initial board position (`chess.STARTING_FEN`) and encode opening moves directly in the mainline.
+- **Unplayed Sideline Made Mainline upon Resignation**:
+  - *Problem:* When Black resigns after `1.Re5!`, making `1...Rd7` the mainline continuation.
+  - *Fix:* Terminate the mainline on the actual resignation move (`1.Re5! 1-0`), and branch all explanatory refutations (`1...Rd7`, `1...Rf8`, `1...Qe7`) as sibling RAV variations.
+- **Blind Trust of `resources/pgn`**:
+  - *Problem:* Ingesting digital source PGNs without checking for flattened variations, missing comments, or truncated lines.
+  - *Fix:* Always cross-verify against the textbook/PDF. Treat `resources/pgn` as raw data requiring sanitization.
+- **Passive Piece Blindness**:
+  - *Problem:* Move-replay validates the active quadrant but ignores passive pieces (e.g., pawn on h3 vs a3).
+  - *Fix:* Round-trip visual render is mandatory.
+- **Color Inversion**:
+  - *Problem:* Empty dark squares vs black pawns; outline pieces vs filled pieces.
+  - *Fix:* MSE clustering ensures mathematically identical squares share the same label.
+- **Half-Empty Pages**:
+  - *Problem:* Large image blocks pushed to the next page leave ugly vertical gaps.
+  - *Fix:* Handled automatically via `\theoryblock` (floating figure) and `\flushbottom`, padded with educational "Coach's Notes".
+- **Hashtag Crashing**:
+  - *Problem:* SAN notation outputs `#` for checkmate, throwing a fatal LaTeX error.
+  - *Fix:* Regex substitute `#` to `\#` exclusively within LaTeX solution blocks.
+- **Redundant Indicators**:
+  - *Fix:* Use `\makebox[\linewidth][r]{\(\square\)}` (for White) or `\makebox[\linewidth][r]{\(\blacksquare\)}` (for Black) to cleanly overlay the turn indicator just outside the top-right edge of the board.
+
+---
 
 ## 5. MANUAL TUNING
 Anything that truly cannot be automated goes here:
-- **Stranded Headings**: Should be automatically prevented by `titlesec` spacing rules, but if one occurs, use `\needspace{4\baselineskip}` immediately before the section heading to force it to the next page.
+- **Stranded Headings**: Use `\needspace{4\baselineskip}` immediately before the section heading to force it to the next page if `titlesec` rules fail.
 - **Intentional Page Breaks**: If a specific exercise grid must break early for logical grouping, manually insert `\clearpage` and `\noindent`.
 - **Padding**: To pad out remaining small vertical gaps, inject well-written supplementary text (e.g., "Coach's Notes") formatted in `\begin{quote} \textit{\textbf{...}} \end{quote}`.
 
-## 6. VARIATIONS
-- **Lichess Database Expansion**: When extracting external puzzles (e.g. from lichess_db_puzzle.csv), always extract at least 20+ puzzles (typically 24 for a clean 3-page grid). Filter by matching motifs (e.g. mateIn2, anastasiaMate), sort them *strictly by rating ascending* (spanning ~500 to 2500+). The raw ELO rating must remain purely backend data; front-end difficulty is conveyed via dynamically assigned star icons.
-- **Booklet vs Puzzle Set**: Booklets require `\section*{Theory}` and dense text parsing. Puzzle Sets bypass theory and inject directly into `\exblock` grids.
-- **PDF Scans vs PGN**: PGN completely skips Steps 2 and 4.
-- **Assets**: Different boards require updating the config, not the Python script logic.
+---
+
+## 6. VARIATIONS & SOURCE HANDLING
+- **Using `resources/pgn`**: Scan the corresponding chapter in `resources/pgn/Artur Yusupov Books PGN/`. Extract diagrams and exercises, verify them against the book, convert all comment-embedded moves into interactive RAVs, and structure into standard module format.
+- **Lichess Database Expansion**: When extracting external puzzles (e.g. from `lichess_db_puzzle.csv`), always extract at least 20+ puzzles (typically 24 for a clean 3-page grid). Filter by matching motifs (e.g. mateIn2, anastasiaMate), sort them *strictly by rating ascending* (spanning ~500 to 2500+). The raw Elo rating remains purely backend data; front-end difficulty is conveyed via dynamically assigned star icons.
+- **Booklet vs Puzzle Set vs PGN Database**:
+  - Booklets require LaTeX theory and dense text parsing.
+  - Puzzle Sets bypass theory and inject directly into `\exblock` grids.
+  - PGN Databases generate full `.pgn` files in `PGN Database/` and `PGN Database/modules/` with interactive move trees, annotations, and arrows.
+
+---
 
 ## 7. FINAL REPORT FORMAT
 The session ends by stating:
-1. Total FENs extracted vs Validated.
+1. Total FENs/Games extracted vs Validated.
 2. Number of Book Errors discovered.
-3. Final page count and grid adherence (e.g., "6 per page achieved").
-4. Path to the final compiled PDF and the result of the Layout Checker.
+3. Interactive Move Validation: Confirmation that all lines and resignation variations are playable PGN branches.
+4. Starting Position Fidelity: Confirmation that all games analyzed from move 1 start at move 1.
+5. Final page count and grid adherence (for PDFs).
+6. Paths to the generated PGN files and compiled PDFs.

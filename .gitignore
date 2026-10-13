@@ -1,6 +1,7 @@
 # Data & puzzle databases
 *.csv
 resources/database/
+resources/pgn/
 
 # Chess GUI metadata & index files (ChessBase, Scid, etc.)
 *.ini
@@ -12,6 +13,9 @@ resources/database/
 *.cbj
 *.cbf
 *.cbtt
+*.cbv
+*.cbk
+*.cbe
 *.si4
 *.sn4
 *.sg4
@@ -29,6 +33,10 @@ PGN Databse/
 *.fls
 *.fdb_latexmk
 *.synctex.gz
+*.xdv
+*.bbl
+*.blg
+*.run.xml
 
 # Computer vision intermediate crops, squares, scans, and debug images
 tools/squares/
@@ -55,6 +63,9 @@ __pycache__/
 *.py[cod]
 .venv/
 venv/
+env/
+.pytest_cache/
+.mypy_cache/
 
 # OS & Editor files
 .DS_Store
