@@ -18,9 +18,10 @@ THEORY CONCEPT: RESERVE TEMPI & FLANKING MANOEUVRE
 
 To break down his opponent's defence, White must pass the right to move to his opponent. White wins here, because he has exactly two reserve tempi.
 
-What would be wrong here would be the expansive move 1.a4? which wastes a reserve tempo! [%csl Ga3,Ga4,Gc4][%cal b5a6,b5c6] }
-1. a3 $1 { Correct! White retains the second reserve tempo a4. [%cal a2a3] }
-1... Kc7 { The black king must give way to one side. } 2. Ka6
+Wasting a reserve tempo immediately forfeits the win! [%csl Ga3,Ga4,Gc4][%cal b5a6,b5c6] }
+1. a4 $2 { Wasting a reserve tempo! } ( 1. a3 $1
+{ Correct! White retains the second reserve tempo a4. [%cal a2a3] } 1... Kc7
+{ The black king must give way to one side. } 2. Ka6
 { White begins the flanking manoeuvre. [%cal b5a6] } 2... Kc6
 { Black stays as close as possible. } 3. a4 $1
 { White spends his second reserve tempo! Black is in zugzwang. [%cal a3a4] }
@@ -29,7 +30,10 @@ What would be wrong here would be the expansive move 1.a4? which wastes a reserv
 Kb7 { [%cal b8b7] } 6... Kc5 { [%cal d6c5] } 7. Kc7 { [%cal b7c7] } 7... Kxc4
 { [%cal c5c4] } 8. Kxb6
 { White captures the b-pawn and easily queens the outside passed a-pawn! (1-0) [%cal c7b6] }
-1-0
+) 1... Kc7 $1 { Black takes the opposition. } 2. Ka6 Kc6 3. Ka7 Kc7 4. Ka8 Kc6
+$2 { Blunder allowing White to break through. } ( 4... Kc8 $1
+{ Black seizes the horizontal opposition and holds the draw! (1/2-1/2) } ) 5.
+Kb8 Kc5 6. Kb7 { White wins (+-). } 1-0
 
 
 
@@ -49,11 +53,12 @@ Kb7 { [%cal b8b7] } 6... Kc5 { [%cal d6c5] } 7. Kc7 { [%cal b7c7] } 7... Kxc4
 
 { DIAGRAM 10-2: HORIZONTAL OPPOSITION
 
-This position arose after White erroneously played 1.a4? Kc7! 2.Ka6 Kc6 3.Ka7 Kc7!.
+This position arose after White erroneously wasted a reserve tempo.
 Now White tries to flank, but Black holds the horizontal opposition! [%csl Ga7,Gc7][%cal a7a8,c7c8] }
-4. Ka8 { [%cal a7a8] } 4... Kc8 $1
-{ Black seizes the horizontal opposition and holds the draw! Not 4...Kc6? 5.Kb8 Kc5 6.Kb7 +-. [%cal c7c8] }
-1/2-1/2
+4. Ka8 { [%cal a7a8] } 4... Kc6 $2 { Blunder allowing White to outflank. } (
+4... Kc8 $1
+{ Black seizes the horizontal opposition and holds the draw! (1/2-1/2) [%cal c7c8] }
+) 5. Kb8 Kc5 6. Kb7 { White wins (+-). } 1/2-1/2
 
 
 
@@ -73,7 +78,7 @@ Now White tries to flank, but Black holds the horizontal opposition! [%csl Ga7,G
 
 { DIAGRAM 10-3: OUTFLANKING AFTER RESERVE TEMPO
 
-White has just played 3.a4!, putting Black in mutual zugzwang. Note that 3.Ka7? would blunder away the win due to 3...b5!=. [%csl Ga6,Gc6][%cal a6a7,c6c7] }
+White has just spent the second reserve tempo, putting Black in mutual zugzwang. [%csl Ga6,Gc6][%cal a6a7,c6c7] }
 3... Kc7 4. Ka7 { Horizontal opposition. [%cal a6a7] } 4... Kc6 5. Kb8 $1
 { Flanking around the defense! [%cal a7b8] } 5... Kd6 6. Kb7 { [%cal b8b7] }
 6... Kc5 { [%cal d6c5] } 7. Kc7 { [%cal b7c7] } 7... Kxc4 { [%cal c5c4] } 8.
@@ -99,13 +104,15 @@ Kxb6 { White wins. (1-0) [%cal c7b6] } 1-0
 
 THEORY CONCEPT: DISTANT OPPOSITION
 
-White will win the struggle for the key e5-square, after first gaining the distant opposition.
-
-1.Ke2! seizes the distant opposition along the e-file (5 squares apart). [%csl Ge5][%cal e1e2,e8e7] }
-1. Ke2 $1 { Taking the distant opposition! [%cal e1e2] } 1... Ke7
-{ Black maintains symmetry. } 2. Ke3
+White will win the struggle for the key e5-square, after first gaining the distant opposition. [%csl Ge5][%cal e1e2,e8e7] }
+1. Ke2 $1 { Taking the distant opposition! [%cal e1e2] } 1... Kd7 ( 1... Kd8
+$14 { Flanking attempt. } 2. Kf3 $1 { Shortening the distance! } 2... Ke7 3.
+Ke4 { Direct opposition (+-). } ) ( 1... Ke7 { Black maintains symmetry. } 2.
+Ke3 $2 { Inaccurate. } ( 2. Ke3
 { Maintaining the distant opposition (3 squares apart). [%cal e2e3] } 2... Ke6
-3. Ke4 { Direct opposition! Black must now yield ground. [%cal e3e4] } 1-0
+3. Ke4 { Direct opposition! Black must now yield ground. [%cal e3e4] } ) 2...
+Ke6 3. Ke4 Kd6 { Black draws (=). } ) 2. Kd3 Kc6 3. Ke4 { White invades (+-). }
+1-0
 
 
 
@@ -125,16 +132,21 @@ White will win the struggle for the key e5-square, after first gaining the dista
 
 { DIAGRAM 10-5: THE CRITICAL BREAKTHROUGH
 
-Black has two main defences:
-• Variation A: 3...Kf6 4.Kf4!
-• Variation B: 3...Kd6 4.Kd4!
-
+Black has two main defences: Variation A (king to f6) and Variation B (king to d6).
 In both lines, White takes the opposition and invades via the key square e5. [%csl Ge5][%cal e4f4,e4d4] }
-3... Kf6 { Variation A. } 4. Kf4 $1
-{ Opposition! Not 4.Kd5? Kf5 5.Kc5 Kg4 =. [%cal e4f4] } 4... Kg6 5. Ke5 $1
-{ Invading the key square! [%cal f4e5] } 5... Kg7 6. Kf5 { [%cal e5f5] } 6...
-Kh6 7. Kf6 { [%cal f5f6] } 7... Kh7 8. Kg5
-{ White captures the h5-pawn and wins easily. (1-0) [%cal f6g5] } 1-0
+3... Kd6 { Variation B. } ( 3... Kf6 { Variation A. } 4. Kd5 $2
+{ Premature invasion. } ( 4. Kf4 $1 { Opposition! [%cal e4f4] } 4... Ke6 ( 4...
+Kg6 5. Ke5 $1 { Invading the key square! [%cal f4e5] } 5... Kg7 6. Kf5
+{ [%cal e5f5] } 6... Kh6 7. Kf6 { [%cal f5f6] } 7... Kh7 8. Kg5
+{ White captures the h5-pawn and wins easily. (1-0) [%cal f6g5] } ) 5. Kg5 Kd5
+6. Kxh5 Kc4 7. Kg5 Kxb4 8. h5 Kc4 9. h6 b4 10. h7 b3 11. h8=Q
+{ White queens with check and wins (+-). } ) 4... Kf5 5. Kc5 Kg4 6. Kxb5 Kxh4
+7. Kc5 Kg4 8. b5 h4 9. b6 h3 10. b7 h2 11. b8=Q h1=Q
+{ Both sides queen simultaneously (=). } ) 4. Kd4 $1 { Direct opposition! }
+4... Ke6 ( 4... Kc6 5. Ke5 { Seizing the key square! } 5... Kb6 6. Kd5 Kb7 7.
+Kc5 Ka6 8. Kc6 Ka7 9. Kxb5 Kb7 10. Kc5 Kc7 11. Kd5 Kb6 12. Ke5 Kb5 13. Kf5 Kxb4
+14. Kg5 Kc5 15. Kxh5 Kd6 16. Kg6 Ke7 17. Kg7
+{ White queens the h-pawn and wins (+-). } ) 5. Kc5 { White invades (+-). } 1-0
 
 
 
@@ -155,17 +167,19 @@ Kh6 7. Kf6 { [%cal f5f6] } 7... Kh7 8. Kg5
 { DIAGRAM 10-6: H. NEUSTADTL 1890
 
 Only the distant horizontal opposition can save White!
-1.Kf1? loses to 1...Kd2 2.Kf2 Kd3 3.Kg1 Ke3 4.Kg2 Ke2 -+.
-1.Kg3? loses to 1...Ke1! 2.Kg2 Ke2 3.Kg3 Kf1 4.Kg4 Kf2 -+.
-
-1.Kh1!! seizes the distant horizontal opposition on the 1st rank. [%csl Gh1,Gd1][%cal g2h1] }
-1. Kh1 $3 { Distant horizontal opposition along the 1st rank! [%cal g2h1] }
-1... Ke1 2. Kg1 $1 { Direct horizontal opposition! [%cal h1g1] } 2... Ke2 3.
-Kg2 $1 { Horizontal opposition on the 2nd rank! [%cal g1g2] } 3... Ke3 4. Kg3
-$1 { Horizontal opposition on the 3rd rank! [%cal g2g3] } 4... Kd2 5. Kh2 $1
+White must choose the unique saving square on the 1st rank. [%csl Gh1,Gd1][%cal g2h1] }
+1. Kf1 $2 { Losing move. } ( 1. Kg3 $2 { Fails to distant opposition. } 1...
+Ke1 2. Kg2 Ke2 3. Kg3 Kf1 4. Kg4 Kf2 { Black wins (-+). } ) ( 1. Kh1 $3
+{ Distant horizontal opposition along the 1st rank! [%cal g2h1] } 1... g4
+{ Black pushes the g-pawn. } ( 1... Ke1 2. Kg1 $1
+{ Direct horizontal opposition! [%cal h1g1] } 2... Ke2 3. Kg2 $1
+{ Horizontal opposition on the 2nd rank! [%cal g1g2] } 3... Ke3 4. Kg3 $1
+{ Horizontal opposition on the 3rd rank! [%cal g2g3] } 4... Kd2 5. Kh2 $1
 { Distant horizontal opposition again! [%cal g3h2] } 5... Kd3 6. Kh3 $1
-{ White holds the draw with mathematical perfection! (1/2-1/2) [%cal h2h3] }
-1/2-1/2
+{ White holds the draw with mathematical perfection! (1/2-1/2) [%cal h2h3] } )
+2. Kg2 Kd2 3. fxg4 e4 4. g5 e3 5. g6 e2 6. g7 e1=Q 7. g8=Q
+{ Both sides promote to queen with a drawn endgame (=). } ) 1... Kd2 2. Kf2 Kd3
+3. Kg1 Ke3 4. Kg2 Ke2 { Black wins (-+). } 1/2-1/2
 
 
 
@@ -188,290 +202,386 @@ $1 { Horizontal opposition on the 3rd rank! [%cal g2g3] } 4... Kd2 5. Kh2 $1
 This fundamental endgame illustrates all forms of the opposition: diagonal, distant horizontal, direct horizontal, and vertical opposition.
 
 The black king must remain inside the square of the a-pawn while defending the key squares c4, d4, and e4. The corresponding squares are d3 (f3, h3) -- d5 and e3 (g3) -- e5. [%csl Gc4,Gd4,Ge4][%cal g2f3,d6d5] }
-1. Kf3 { White tests Black. } 1... Kd5 $1
-{ Occupying corresponding square d5. } 2. Kg3 Ke5 $1 { Diagonal opposition! }
-3. Kh3 Kd5 $1 { Corresponding square. } 4. Kh4 Kd4 $1
-{ Distant horizontal opposition on the 4th rank! } 5. Kh5 Kd5 $1 6. Kh6 Kd6 $1
-7. Kh7 Kd7 $1 8. Kh8 Kd8 $1 9. Kg7 Ke7 $1
+1. Kh3 ( 1. Kg3 Ke5 { Diagonal opposition (=). } ) ( 1. Kf3
+{ White tests Black. } 1... Kd5 $1 { Occupying corresponding square d5. } 2.
+Kg3 Ke5 $1 { Diagonal opposition! } 3. Kh3 Kd5 $1 { Corresponding square. } 4.
+Kh4 Kd4 $1 { Distant horizontal opposition on the 4th rank! } 5. Kh5 Kd5 $1 6.
+Kh6 Kd6 $1 7. Kh7 Kd7 $1 8. Kh8 Kd8 $1 9. Kg7 Ke7 $1
 { Direct horizontal opposition on the 7th rank! } 10. Kg6 Ke6 $1 11. Kg5 Ke5 $1
 12. Kg4 Ke4 $1 13. Kg3 Ke5 $1 14. Kf3 Kd5 $1 15. Ke3 Ke5 $1
 { Direct vertical opposition! } 16. Kd3 Kd5 $1 { Maintaining the opposition. }
 17. Ke3 Ke5 $1 18. a5 { White gives up waiting and pushes the pawn. } 18... Kd5
 19. a6 Kc6 20. Kd4 Kb6 21. Kc4 Kxa6 22. Kxb4 Kb6 $1
-{ Seizing the final opposition! A textbook draw. (1/2-1/2) } 1/2-1/2
+{ Seizing the final opposition! A textbook draw. (1/2-1/2) } ) 1... Kd5
+{ Corresponding square (=). } 1/2-1/2
 
 
 
-[Event "Chapter 10: Book Exercises"]
-[Site "Prague"]
-[Date "1952.??.??"]
+[Event "Chapter 10: The Opposition - Exercise 01"]
+[Site "Training Course"]
+[Date "2026.10.11"]
 [Round "10.08"]
-[White "Ex. 10-1: J. Moravec"]
-[Black "Distant Opposition"]
+[White "White to move"]
+[Black "Exercise 10-1"]
 [Result "1/2-1/2"]
 [FEN "8/3k2p1/8/5P2/8/8/8/1K6 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Artur Yusupov / Garry Markus"]
-[Difficulty "3 Stars (3 Points)"]
+[Chapter "10"]
+[Section "Book Exercises"]
+[Source "J. Moravec, 1952"]
+[Points "3 points"]
+[PassMark "60%"]
+[Difficulty "★★★☆☆"]
 
-{ EXERCISE 10-1 (3 Stars, 3 Points)
-White to move and draw.
+{ EXERCISE 10-1: WHITE TO MOVE
+
+Target: White to move and draw (3 points).
 J. Moravec 1952. }
-1. Kc2 $1 { 1 point. Not 1.f6? gxf6 2.Kc2 Ke6 3.Kd3 Kf5 -+. } 1... Kd6
-{ 1...Ke7 2.Kd3 Kf6 3.Ke4 =. } 2. f6 $1
-{ 1 point. Sacrifice to spoil Black's pawn structure! 2.Kd3? loses to 2...Ke5 3.Ke3 Kxf5 -+. }
-2... gxf6 3. Kd2 $1
-{ 1 point. Seizing the distant opposition! 3.Kd3? Kd5 4.Ke3 Ke5 5.Kf3 Kf5 6.Ke3 Kg4 -+. }
+1. f6 $2 { Premature push. } ( 1. Kc2 $1 { 1 point! Approaching calmly. } 1...
+Ke7 ( 1... Kd6 2. Kd3 $2 { Loses opposition. } ( 2. f6 $1
+{ 1 point! Sacrifice to spoil Black's pawn structure! } 2... gxf6 3. Kd3 $2
+{ Yields opposition. } ( 3. Kd2 $1 { 1 point! Seizing the distant opposition! }
 3... Ke6 4. Ke2 { Maintaining the distant opposition. } 4... Kf5 5. Kf3
-{ Direct opposition! Draw. (1/2-1/2) } 1/2-1/2
+{ Direct opposition! Draw. (1/2-1/2) } ) 3... Kd5 4. Ke3 Ke5 5. Kf3 Kf5 6. Ke3
+Kg4 { Black wins (-+). } ) 2... Ke5 3. Ke3 Kxf5 4. Kf3 Kg5 5. Kg3 g6
+{ Black wins (-+). } ) 2. Kd3 Kf6 3. Ke4 { Simple draw (=). } ) 1... gxf6 2.
+Kc2 Ke6 3. Kd3 Kf5 { Black occupies g4 and wins (-+). } 1/2-1/2
 
 
 
-[Event "Chapter 10: Book Exercises"]
-[Site "Riga"]
-[Date "1918.??.??"]
+[Event "Chapter 10: The Opposition - Exercise 02"]
+[Site "Training Course"]
+[Date "2026.10.11"]
 [Round "10.09"]
-[White "Ex. 10-2: H. Mattison"]
-[Black "Endgame Study"]
+[White "White to move"]
+[Black "Exercise 10-2"]
 [Result "1/2-1/2"]
 [FEN "8/5p2/8/6Pk/5P2/8/8/7K w - - 0 1"]
 [SetUp "1"]
 [Annotator "Artur Yusupov / Garry Markus"]
-[Difficulty "3 Stars (3 Points)"]
+[Chapter "10"]
+[Section "Book Exercises"]
+[Source "H. Mattison, 1918"]
+[Points "3 points"]
+[PassMark "60%"]
+[Difficulty "★★★☆☆"]
 
-{ EXERCISE 10-2 (3 Stars, 3 Points)
-White to move and draw.
+{ EXERCISE 10-2: WHITE TO MOVE
+
+Target: White to move and draw (3 points).
 H. Mattison 1918. }
-1. g6 $1
-{ 1 point. Breaking Black's pawn structure. If 1.Kg2? Kg4 2.Kf2 Kxf4 3.Kg2 Kxg5 4.Kg3 f6! 5.Kf3 f5 -+. }
-1... fxg6 2. f5 $1 { 1 point. Clearing the f-pawn to secure the opposition. }
-2... gxf5 3. Kg1 $1 { 1 point. Distant opposition along the g-file! } 3... Kg5
-4. Kf1 { Not 4.Kg2? Kg4 -+. } 4... Kf4 5. Kf2
-{ Direct vertical opposition! Draw. (1/2-1/2) } 1/2-1/2
+1. Kg2 $2 { Inaccurate. } ( 1. g6 $1
+{ 1 point! Breaking Black's pawn structure. } 1... fxg6 2. Kg1 $2 ( 2. Kg2 $2
+Kg4 3. Kf1 Kxf4 4. Kf2 g5 { Black wins (-+). } ) ( 2. f5 $1
+{ 1 point! Clearing the f-pawn to secure the opposition. } 2... gxf5 3. Kg1 $1
+{ 1 point! Distant opposition along the g-file! } 3... Kg5 4. Kg2 $2 ( 4. Kf1
+{ Maintaining distant opposition. } 4... Kf4 5. Kf2
+{ Direct vertical opposition! Draw. (1/2-1/2) } ) 4... Kg4 { Black wins (-+). }
+) 2... Kg4 3. f5 Kxf5 4. Kf2 Kf4 { Black wins (-+). } ) 1... Kg4 2. Kf2 Kxf4 3.
+Kg2 Kxg5 4. Kg3 Kf5 5. Kf3 f6 { Black wins (-+). } 1/2-1/2
 
 
 
-[Event "Chapter 10: Book Exercises"]
-[Site "Prague"]
-[Date "1907.??.??"]
+[Event "Chapter 10: The Opposition - Exercise 03"]
+[Site "Training Course"]
+[Date "2026.10.11"]
 [Round "10.10"]
-[White "Ex. 10-3: I. Dritina"]
-[Black "Flanking Technique"]
+[White "White to move"]
+[Black "Exercise 10-3"]
 [Result "1-0"]
 [FEN "8/5k2/3p4/3P4/2P5/6K1/8/8 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Artur Yusupov / Garry Markus"]
-[Difficulty "3 Stars (3 Points)"]
+[Chapter "10"]
+[Section "Book Exercises"]
+[Source "I. Dritina, 1907"]
+[Points "3 points"]
+[PassMark "60%"]
+[Difficulty "★★★☆☆"]
 
-{ EXERCISE 10-3 (3 Stars, 3 Points)
-White to move and win.
+{ EXERCISE 10-3: WHITE TO MOVE
+
+Target: White to move and win (3 points).
 I. Dritina 1907. }
-1. Kf3 $1 { 1 point. Gaining distant opposition on the f-file. 1.Kf4? Kf6 =. }
-1... Ke7 2. Kg4 $1 { 1 point. Flanking manoeuvre! } 2... Kf6 3. Kf4 $1
-{ 1 point. Direct opposition. } 3... Ke7 4. Kg5 $1 { Flanking again. } 4... Kf7
-5. Kf5 $1 { Direct opposition. } 5... Ke7 6. Kg6 $1 { Flanking around. } 6...
-Ke8 7. Kf6 Kd7 8. Kf7 Kd8 9. Ke6 Kc7 10. Ke7
-{ White wins Black's d6-pawn and the game! (1-0) } 1-0
+1. Kf4 $2 { Premature approach. } ( 1. Kf3 $1
+{ 1 point! Gaining distant opposition on the f-file. } 1... Ke8 ( 1... Ke7 2.
+Kg4 $1 { 1 point! Flanking manoeuvre! } 2... Kf8 ( 2... Kf6 3. Kf4 $1
+{ 1 point! Direct opposition. } 3... Kg6 ( 3... Ke7 4. Kg5 $1
+{ Flanking again. } 4... Kf7 5. Kf5 $1 { Direct opposition. } 5... Ke7 6. Kg6
+$1 { Flanking around. } 6... Ke8 7. Kf6 Kd7 8. Kf7 Kd8 9. Ke6 Kc7 10. Ke7
+{ White wins Black's d6-pawn and the game! (1-0) } ) 4. Ke4 Kf6 5. Kd4 Ke7 6.
+Kc3 Kd7 7. Kb4 Kc7 8. Ka5 Kb7 9. Kb5 { White wins (+-). } ) 3. Kf4 Ke7 4. Kg5
+{ White wins (+-). } ) 2. Ke4 Ke7 3. Kf5 { White wins (+-). } ) 1... Kf6 2. Ke4
+Ke7 3. Kd4 Kd7 4. Kc3 Kc7 5. Kb4 Kb6
+{ Black holds the opposition and draws (=). } 1-0
 
 
 
-[Event "Chapter 10: Book Exercises"]
-[Site "Theory"]
-[Date "2008.??.??"]
+[Event "Chapter 10: The Opposition - Exercise 04"]
+[Site "Training Course"]
+[Date "2026.10.11"]
 [Round "10.11"]
-[White "Ex. 10-4: Theoretical Ending"]
-[Black "Distant Horizontal Opposition"]
+[White "White to move"]
+[Black "Exercise 10-4"]
 [Result "1/2-1/2"]
 [FEN "8/6k1/3K1p2/4p1p1/4P1P1/5P2/8/8 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Artur Yusupov / Garry Markus"]
-[Difficulty "1 Star (1 Point)"]
+[Chapter "10"]
+[Section "Book Exercises"]
+[Source "Theoretical pawn ending"]
+[Points "1 point"]
+[PassMark "60%"]
+[Difficulty "★☆☆☆☆"]
 
-{ EXERCISE 10-4 (1 Star, 1 Point)
-Black to move and draw.
+{ EXERCISE 10-4: BLACK TO MOVE
+
+Target: Black to move and draw (1 point).
 Distant horizontal opposition. }
-1... Kh6 $1
-{ 1 point. Distant horizontal opposition on the 6th rank! Alternatives 1...Kf7?, 1...Kg6?, 1...Kh7? all lose. }
-2. Ke7 Kg7 $1 { Horizontal opposition on the 7th rank. } 3. Ke8 Kg8 $1
+1... Kf7 $2 ( 1... Kg6 $2 2. Ke6 Kg7 3. Ke7 { White wins (+-). } ) ( 1... Kh7
+$2 2. Kd7 Kh6 3. Ke8 Kg7 4. Ke7 Kg6 5. Kf8 { White wins (+-). } ) ( 1... Kh6 $1
+{ 1 point! Distant horizontal opposition on the 6th rank! } 2. Ke7 Kg7 $1
+{ Horizontal opposition on the 7th rank. } 3. Ke8 Kg8 $1
 { Horizontal opposition on the 8th rank. } 4. Kd7 Kh7 $1
-{ Distant horizontal opposition holds the draw! (1/2-1/2) } 1/2-1/2
+{ Distant horizontal opposition holds the draw! (1/2-1/2) } ) 2. Kd7 Kg6 3. Ke6
+Kg7 4. Ke7 Kg6 5. Kf8 Kh6 6. Kf7 { White wins (+-). } 1/2-1/2
 
 
 
-[Event "Chapter 10: Book Exercises"]
-[Site "Theory"]
-[Date "2008.??.??"]
+[Event "Chapter 10: The Opposition - Exercise 05"]
+[Site "Training Course"]
+[Date "2026.10.11"]
 [Round "10.12"]
-[White "Ex. 10-5: Theoretical Ending"]
-[Black "Opposition & Flanking"]
+[White "White to move"]
+[Black "Exercise 10-5"]
 [Result "1-0"]
 [FEN "8/3k4/6p1/5pPp/3K1P1P/8/8/8 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Artur Yusupov / Garry Markus"]
-[Difficulty "1 Star (1 Point)"]
+[Chapter "10"]
+[Section "Book Exercises"]
+[Source "Theoretical pawn ending"]
+[Points "1 point"]
+[PassMark "60%"]
+[Difficulty "★☆☆☆☆"]
 
-{ EXERCISE 10-5 (1 Star, 1 Point)
-White to move and win. } 1. Kd5 $1
-{ 1 point. Seizing the opposition. 1.Ke5? Ke7 =. } 1... Ke7 2. Ke5 $1
-{ Direct opposition. Not 2.Kc6? Ke6! =. } 2... Kf7 3. Kd6 $1 { Flanking. } 3...
-Kf8 4. Ke6 Kg7 5. Ke7 Kg8 6. Kf6 Kh7 7. Kf7 { White wins. (1-0) } 1-0
+{ EXERCISE 10-5: WHITE TO MOVE
+
+Target: White to move and win (1 point). } 1.
+Ke5 $2 ( 1. Kd5 $1 { 1 point! Seizing the opposition. } 1... Ke7 2. Kc6 $2 ( 2.
+Ke5 $1 { Direct opposition. } 2... Kf7 3. Kd6 $1 { Flanking. } 3... Kf8 4. Ke6
+Kg7 5. Ke7 Kg8 6. Kf6 Kh7 7. Kf7 { White wins. (1-0) } ) 2... Ke6
+{ Horizontal opposition draws (=). } ) 1... Ke7
+{ Black takes the opposition (=). } 1-0
 
 
 
-[Event "Chapter 10: Book Exercises"]
-[Site "Theory"]
-[Date "2008.??.??"]
+[Event "Chapter 10: The Opposition - Exercise 06"]
+[Site "Training Course"]
+[Date "2026.10.11"]
 [Round "10.13"]
-[White "Ex. 10-6: Theoretical Ending"]
-[Black "No Corresponding Square"]
+[White "White to move"]
+[Black "Exercise 10-6"]
 [Result "1-0"]
 [FEN "8/2K3k1/6p1/5p1p/5P1P/6P1/8/8 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Artur Yusupov / Garry Markus"]
-[Difficulty "2 Stars (2 Points)"]
+[Chapter "10"]
+[Section "Book Exercises"]
+[Source "Theoretical pawn ending"]
+[Points "2 points"]
+[PassMark "60%"]
+[Difficulty "★★☆☆☆"]
 
-{ EXERCISE 10-6 (2 Stars, 2 Points)
-White to move and win. } 1. Kc6 $1
-{ 1 point. Black has no corresponding square because his pawn on g6 takes away g6. }
+{ EXERCISE 10-6: WHITE TO MOVE
+
+Target: White to move and win (2 points). } 1.
+Kd6 $2 ( 1. Kc6 $1 { 1 point! Black has no corresponding square. } 1... Kf7 (
 1... Kf6 2. Kd6 $1 { Direct vertical opposition. } 2... Kf7 3. Kd7 $1
 { Opposition. } 3... Kf6 4. Ke8 $1 { Flanking on the 8th rank. } 4... Kg7 5.
-Ke7 Kg8 6. Kf6 Kh7 7. Kf7 Kh6 8. Kg8 $1 { 1 point. Decisive zugzwang! } 8... g5
-9. fxg5+ Kg6 10. Kf8 { White wins. (1-0) } 1-0
+Ke7 Kg8 6. Kf6 Kh7 7. Kf7 Kh6 8. Kg8 $1 { 1 point! Decisive zugzwang! } 8... g5
+9. fxg5+ Kg6 10. Kf8 { White wins. (1-0) } ) 2. Kd7 { White wins (+-). } ) 1...
+Kf6 2. Kd7 Kf7 { Horizontal opposition draws (=). } 1-0
 
 
 
-[Event "Chapter 10: Book Exercises"]
-[Site "Theory"]
-[Date "2008.??.??"]
+[Event "Chapter 10: The Opposition - Exercise 07"]
+[Site "Training Course"]
+[Date "2026.10.11"]
 [Round "10.14"]
-[White "Ex. 10-7: Theoretical Ending"]
-[Black "Pawn Breakthrough & Opposition"]
+[White "White to move"]
+[Black "Exercise 10-7"]
 [Result "1-0"]
 [FEN "8/3k4/4p3/4K3/3P1P2/8/8/8 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Artur Yusupov / Garry Markus"]
-[Difficulty "1 Star (1 Point)"]
+[Chapter "10"]
+[Section "Book Exercises"]
+[Source "Theoretical pawn ending"]
+[Points "1 point"]
+[PassMark "60%"]
+[Difficulty "★☆☆☆☆"]
 
-{ EXERCISE 10-7 (1 Star, 1 Point)
-White to move and win. } 1. d5 $1
-{ 1 point. Breakthrough to seize the opposition. 1.Kf6? Kd6 2.Kf7 Kd7 =. } 1...
-exd5 2. Kxd5 $1 { Direct opposition. } 2... Ke7 3. Ke5 $1
+{ EXERCISE 10-7: WHITE TO MOVE
+
+Target: White to move and win (1 point). } 1.
+Kf6 $2 ( 1. d5 $1 { 1 point! Breakthrough to seize the opposition. } 1... exd5
+2. Kxd5 $1 { Direct opposition. } 2... Ke7 3. Ke5 $1
 { Maintaining the opposition. } 3... Kf7 4. Kf5 $1
-{ Outflanking! White wins. (1-0) } 1-0
+{ Outflanking! White wins. (1-0) } ) 1... Kd6 2. Kf7 Kd7 { Black draws (=). }
+1-0
 
 
 
-[Event "Chapter 10: Book Exercises"]
-[Site "Theory"]
-[Date "2008.??.??"]
+[Event "Chapter 10: The Opposition - Exercise 08"]
+[Site "Training Course"]
+[Date "2026.10.11"]
 [Round "10.15"]
-[White "Ex. 10-8: Theoretical Ending"]
-[Black "Holding the Opposition"]
+[White "White to move"]
+[Black "Exercise 10-8"]
 [Result "1/2-1/2"]
 [FEN "8/8/5Kpk/5p2/5P2/6P1/8/8 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Artur Yusupov / Garry Markus"]
-[Difficulty "2 Stars (2 Points)"]
+[Chapter "10"]
+[Section "Book Exercises"]
+[Source "Theoretical pawn ending"]
+[Points "2 points"]
+[PassMark "60%"]
+[Difficulty "★★☆☆☆"]
 
-{ EXERCISE 10-8 (2 Stars, 2 Points)
-Black to move and draw. } 1... Kh7 $1
-{ 1 point. 1...Kh5? loses to 2.Kg7 g5 3.Kf6! +-. } 2. Kf7 Kh6 3. Kg8 g5
+{ EXERCISE 10-8: BLACK TO MOVE
+
+Target: Black to move and draw (2 points). }
+1... Kh5 $2 ( 1... Kh7 $1 { 1 point! Distant opposition. } 2. Kf7 Kh6 3. Kg8 g5
 { Essential liquidating move! } 4. Kf7 gxf4 5. gxf4 Kh7 { Opposition. } 6. Kf6
 Kg8 { Crucial straight retreat. } 7. Kxf5 Kf7 $1
-{ 1 point. Seizing the opposition to secure the draw! (1/2-1/2) } 1/2-1/2
+{ 1 point! Seizing the opposition to secure the draw! (1/2-1/2) } ) 2. Kg7 g5
+3. Kf6 gxf4 4. gxf4 Kg4 5. Ke5 { Zugzwang! White wins (+-). } 1/2-1/2
 
 
 
-[Event "Chapter 10: Book Exercises"]
-[Site "Homburg"]
-[Date "1927.??.??"]
+[Event "Chapter 10: The Opposition - Exercise 09"]
+[Site "Training Course"]
+[Date "2026.10.11"]
 [Round "10.16"]
-[White "Ex. 10-9: F. Yates"]
-[Black "S. Tartakower"]
+[White "White to move"]
+[Black "Exercise 10-9"]
 [Result "1/2-1/2"]
 [FEN "8/8/8/1p6/1Pk5/1p6/1K6/8 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Artur Yusupov / Garry Markus"]
-[Difficulty "2 Stars (2 Points)"]
+[Chapter "10"]
+[Section "Book Exercises"]
+[Source "F. Yates - S. Tartakower, Homburg 1927"]
+[Points "2 points"]
+[PassMark "60%"]
+[Difficulty "★★☆☆☆"]
 
-{ EXERCISE 10-9 (2 Stars, 2 Points)
-White to move and draw.
+{ EXERCISE 10-9: WHITE TO MOVE
+
+Target: White to move and draw (2 points).
 F. Yates – S. Tartakower, Homburg 1927. }
-1. Ka3 $1 { 1 point. 1.Kb1? loses to 1...Kxb4 2.Kb2 Ka4 -+. } 1... b2
-{ If 1...Kc3 stalemate! } 2. Ka2 $1
-{ 1 point. Not 2.Kxb2? on account of 2...Kxb4 yielding the opposition. } 2...
-b1=Q+ 3. Kxb1 Kxb4 4. Kb2 $1 { Direct opposition! Draw. (1/2-1/2) } 1/2-1/2
+1. Kb1 $2 ( 1. Ka3 $1 { 1 point! The only drawing move. } 1... Kc3
+{ Stalemate! (=) } ( 1... b2 2. Kxb2 $2 ( 2. Ka2 $1
+{ 1 point! Maintaining stalemate threats. } 2... b1=Q+ 3. Kxb1 Kxb4 4. Kb2 $1
+{ Direct opposition! Draw agreed! (1/2-1/2) } ) 2... Kxb4 3. Kb1
+{ Black has the opposition and wins (-+). } ) ) 1... Kxb4 2. Kb2 Ka4 3. Kb1 Ka3
+4. Ka1 b2+ 5. Kb1 b4 { Black wins (-+). } 1/2-1/2
 
 
 
-[Event "Chapter 10: Book Exercises"]
-[Site "Budapest"]
-[Date "1949.??.??"]
+[Event "Chapter 10: The Opposition - Exercise 10"]
+[Site "Training Course"]
+[Date "2026.10.11"]
 [Round "10.17"]
-[White "Ex. 10-10: J. Ban"]
-[Black "Pawn Advance Study"]
+[White "White to move"]
+[Black "Exercise 10-10"]
 [Result "1-0"]
 [FEN "5k2/8/3P4/8/6K1/8/8/8 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Artur Yusupov / Garry Markus"]
-[Difficulty "2 Stars (2 Points)"]
+[Chapter "10"]
+[Section "Book Exercises"]
+[Source "J. Ban, 1949"]
+[Points "2 points"]
+[PassMark "60%"]
+[Difficulty "★★☆☆☆"]
 
-{ EXERCISE 10-10 (2 Stars, 2 Points)
-White to move and win.
-J. Ban 1949. } 1.
-Kf5 $1 { 1 point. Heading for the key squares! 1.Kf4? Ke8 2.Ke5 Kd7 =. } 1...
-Kf7 2. Ke5 $1 { Direct opposition. } 2... Kf8 { Or 2...Ke8 3.Ke6 Kd8 4.d7 +-. }
-3. Kf6 $1 { Direct opposition. } 3... Ke8 4. Ke6 { Opposition. } 4... Kd8 5. d7
-$1 { 1 point. White queens and wins! (1-0) } 1-0
+{ EXERCISE 10-10: WHITE TO MOVE
+
+Target: White to move and win (2 points).
+J. Ban 1949. }
+1. Kf4 $2 ( 1. Kf5 $1 { 1 point! Heading for the key squares! } 1... Kf7 2. Ke5
+$1 { Direct opposition. } 2... Ke8 ( 2... Kf8 3. Kf6 $1 { Direct opposition. }
+3... Ke8 4. Ke6 { Opposition. } 4... Kd8 5. d7 $1
+{ 1 point! White queens and wins! (1-0) } ) 3. Ke6 Kd8 4. d7
+{ White wins (+-). } ) 1... Ke8 2. Ke5 Kd7 { Black draws (=). } 1-0
 
 
 
-[Event "Chapter 10: Book Exercises"]
-[Site "Berlin"]
-[Date "1927.??.??"]
+[Event "Chapter 10: The Opposition - Exercise 11"]
+[Site "Training Course"]
+[Date "2026.10.11"]
 [Round "10.18"]
-[White "Ex. 10-11: H. Cohn"]
-[Black "Major Piece Stalemate & Opposition"]
+[White "White to move"]
+[Black "Exercise 10-11"]
 [Result "1/2-1/2"]
 [FEN "8/8/8/3p2k1/6q1/3R4/8/7K w - - 0 1"]
 [SetUp "1"]
 [Annotator "Artur Yusupov / Garry Markus"]
-[Difficulty "4 Stars (4 Points)"]
+[Chapter "10"]
+[Section "Book Exercises"]
+[Source "H. Cohn, 1927"]
+[Points "4 points"]
+[PassMark "60%"]
+[Difficulty "★★★★☆"]
 
-{ EXERCISE 10-11 (4 Stars, 4 Points)
-White to move and draw.
-H. Cohn 1927. } 1.
-Rg3 $3
-{ 2 points. The only saving move! 1...Qxg3 is stalemate. If 1...Kf4 2.Rxg4+ Kxg4 3.Kg2! White holds the opposition and draws. }
-1... d4 2. Kg2 $1
-{ 1 point. Maintaining the pin and preparing king defense. 2.Rxg4+? loses to 2...Kxg4 3.Kg2 d3 4.Kf2 Kf4 5.Kf1 Kf3 -+. }
-2... d3 3. Kf1 $3
-{ 1 point. Brilliant retreat! 3.Rxg4+? loses to 3...Kxg4 4.Kf2 Kf4 5.Kf1 Kf3 -+. }
-3... Qxg3 { Stalemate! (1/2-1/2) } 1/2-1/2
+{ EXERCISE 10-11: WHITE TO MOVE
+
+Target: White to move and draw (4 points).
+H. Cohn 1927. }
+1. Rg3 $3 ( 1. Rg3 $3 Kf4 2. Rxg4+ Kxg4 3. Kg2 Kf4 4. Kf2 Ke4 5. Ke2 Kd4 6. Kd2
+{ White keeps the opposition and draws (=). } ) ( 1. Rg3 $3
+{ 2 points! The only saving move! } 1... d4 2. Rxg4+ $2 ( 2. Kg2 $1
+{ 1 point! Maintaining the pin and preparing king defense. } 2... d3 3. Rxg4+
+$2 ( 3. Kf1 $3 { 1 point! Brilliant retreat! } 3... d2 ( 3... Kf4 4. Rxg4+ Kxg4
+5. Ke1 { Draw (=). } ) ( 3... Qxg3 { Stalemate! (1/2-1/2) } ) 4. Rxg4+ Kxg4 5.
+Ke2 { Draw (=). } ) 3... Kxg4 4. Kf2 Kf4 5. Kf1 Kf3 6. Ke1 Ke3 7. Kd1 d2 8. Kc2
+Ke2 { Black wins (-+). } ) 2... Kxg4 3. Kg2 d3 4. Kf2 Kf4 5. Kf1 Kf3 6. Ke1 Ke3
+7. Kd1 d2 8. Kc2 Ke2 { Black wins (-+). } ) 1... Qxg3 { Stalemate! (=) }
+1/2-1/2
 
 
 
-[Event "Chapter 10: Book Exercises"]
-[Site "Venice"]
-[Date "1887.??.??"]
+[Event "Chapter 10: The Opposition - Exercise 12"]
+[Site "Training Course"]
+[Date "2026.10.11"]
 [Round "10.19"]
-[White "Ex. 10-12: C. Salvioli"]
-[Black "Corner Opposition Defense"]
+[White "White to move"]
+[Black "Exercise 10-12"]
 [Result "1/2-1/2"]
 [FEN "8/k1K5/p7/8/1P6/8/8/8 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Artur Yusupov / Garry Markus"]
-[Difficulty "2 Stars (2 Points)"]
+[Chapter "10"]
+[Section "Book Exercises"]
+[Source "C. Salvioli, 1887"]
+[Points "2 points"]
+[PassMark "60%"]
+[Difficulty "★★☆☆☆"]
 
-{ EXERCISE 10-12 (2 Stars, 2 Points)
-Black to move and draw.
+{ EXERCISE 10-12: BLACK TO MOVE
+
+Target: Black to move and draw (2 points).
 C. Salvioli 1887. }
-1... Ka8 $1
-{ 1 point. Corner retreat! Not 1...a5? 2.b5 a4 3.b6+ Ka6 4.b7 a3 5.b8=Q a2 6.Qb6#. }
-2. Kb6 a5 $1 { Undermining the b-pawn! Not 2...Kb8? 3.Kxa6 +-. } 3. Kxa5
-{ 3.bxa5 Kb8 =; 3.b5 Kb8! 4.Kxa5 Kb7 =. } 3... Ka7 { Seizing the opposition! }
-4. Kb5 Kb7 $1 { 1 point. Maintaining the opposition. Draw agreed! (1/2-1/2) }
-1/2-1/2
+1... a5 $2 ( 1... Ka8 $1 { 1 point! Corner retreat! } 2. Kb6 Kb8 $2 ( 2... a5
+$1 { Undermining the b-pawn! } 3. bxa5 ( 3. b5 Kb8 4. Kxa5 Kb7 { Draw (=). } )
+( 3. Kxa5 Ka7 { Seizing the opposition! } 4. Kb5 Kb7 $1
+{ 1 point! Maintaining the opposition. Draw agreed! (1/2-1/2) } ) 3... Kb8
+{ Draw (=). } ) 3. Kxa6 { White wins (+-). } ) 2. b5 a4 3. b6+ Ka6 4. b7 a3 5.
+b8=Q a2 6. Qb6# { Checkmate! } 1/2-1/2
 
 
 

@@ -5,8 +5,6 @@
 [White "Analysis"]
 [Black "Example 1"]
 [Result "0-1"]
-[FEN "r2qkbnr/pp1b1ppp/2n1p3/1BppP3/3P4/2P2N2/PP3PPP/RNBQK2R b KQkq - 0 6"]
-[SetUp "1"]
 [Annotator "Artur Yusupov / Garry Markus"]
 [Chapter "7"]
 [Section "Theory"]
@@ -16,16 +14,18 @@
 
 THEORY CONCEPT: THE DISCOVERED ATTACK
 
-If, by moving away, a piece opens up a line of attack (file, rank or diagonal) for a piece lying behind it, this is called a discovered attack.
+If, by moving away, a piece opens up a line of attack (file, rank or diagonal) for a friendly piece lying behind it, this is called a discovered attack.
 
-1.e4 e6 2.d4 d5 3.e5 c5 4.c3 Nc6 5.Bb5?! Bd7 6.Nf3?
-Black now unleashes a typical discovered attack that wins a pawn. [%csl Gd7,Gb5,Ge5][%cal d7b5,c6e5] }
-6... Nxe5 $1
-{ This typical discovered attack can easily be overlooked. Black wins a pawn. [%csl Re5,Rd7][%cal d7b5,e5b5] }
-7. Bxd7+ $0 { White trades bishops. } ( 7. Nxe5 $0
-{ White recaptures the knight. } 7... Bxb5 $15
-{ Black captures the bishop on b5 and remains a pawn ahead. } ) 7... Nxd7 $15
-{ Black remains a healthy pawn ahead with a superior position. } 0-1
+The discovered attack is extraordinarily dangerous because the moving piece and the unmasked piece can create two distinct, independent threats at the same time. }
+1. e4 e6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Bb5 $6
+{ This bishop move is slightly inaccurate. } 5... Bd7
+{ Black develops and unpins the knight. } 6. Nf3 $2
+{ White falls into a discovered attack trap. } 6... Nxe5 $1
+{ This typical discovered attack can easily be overlooked. By jumping to e5, the knight unmasks the bishop on d7 against White's bishop on b5, while simultaneously attacking the bishop itself! Black wins a pawn. [%csl Re5,Rd7][%cal d7b5,e5b5] }
+7. Bxd7+ { White trades bishops. } ( 7. Nxe5 { White recaptures the knight. }
+7... Bxb5 $15
+{ Black captures the bishop on b5 and remains a pawn ahead (0-1). } ) 7... Nxd7
+$15 { Black remains a healthy pawn ahead with a superior position (0-1). } 0-1
 
 
 
@@ -36,20 +36,24 @@ Black now unleashes a typical discovered attack that wins a pawn. [%csl Gd7,Gb5,
 [White "Karff"]
 [Black "Graf-Stivenson"]
 [Result "0-1"]
-[FEN "r1b1kb1r/pp1n1ppp/2p1p3/q2p2N1/2PP4/2NBP3/PPQ2PPP/R3K2R b KQkq - 0 9"]
-[SetUp "1"]
 [Annotator "Artur Yusupov / Garry Markus"]
 [Chapter "7"]
 [Section "Theory"]
 [Topic "Opening rank for discovered attack"]
 
-{ 1.d4 d5 2.c4 e6 3.Nc3 Nf6 4.Bg5 c6 5.Nf3 Nbd7 6.e3 Qa5 7.Qc2?! Ne4 8.Bd3?? Nxg5 9.Nxg5
+{ Opening a rank for a discovered attack.
 
-Black now exploits White's loose knight on g5 with a discovered attack. [%csl Ga5,Gg5,Gd5][%cal a5g5,d5c4] }
-9... dxc4 $1
-{ This discovered attack opens the 5th rank for the queen while attacking d3 with the pawn. [%csl Ra5,Rc4][%cal a5g5,c4d3] }
+In this game Black exploits White's loose knight on g5 with a tactical strike along the fifth rank. }
+1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 c6 5. Nf3 Nbd7 6. e3 Qa5 7. cxd5
+{ A safer capture for White. } ( 7. Nd2 { Also a solid alternative. } ) ( 7.
+Qc2 $6 { Careless queen development. } 7... Ne4
+{ Black immediately targets the pinned c3-knight and g5-bishop. } 8. cxd5
+{ This central capture was required. } ( 8. Bd3 $4 { A fatal blunder. } 8...
+Nxg5 { Eliminating the bishop. } 9. Nxg5 { Recapturing. } 9... dxc4 $1
+{ This discovered attack unmasks the black queen along the fifth rank to strike the knight on g5, while simultaneously attacking the bishop on d3 with the pawn. [%csl Ra5,Rc4][%cal a5g5,c4d3] }
 10. Bxc4 { White recaptures the pawn. } 10... Qxg5 $15
-{ White has lost a piece and resigned. } 0-1
+{ White has lost a piece and resigned (0-1). } ) 8... Bb4 $15
+{ Black maintains strong pressure. } ) 0-1
 
 
 
@@ -60,8 +64,6 @@ Black now exploits White's loose knight on g5 with a discovered attack. [%csl Ga
 [White "Analysis"]
 [Black "Milner-Barry Gambit Trap"]
 [Result "1-0"]
-[FEN "r1b1kbnr/pp3ppp/1qn1p3/3pP3/3P4/3B1N2/PP3PPP/RNBQK2R b KQkq - 0 7"]
-[SetUp "1"]
 [Annotator "Artur Yusupov / Garry Markus"]
 [Chapter "7"]
 [Section "Theory"]
@@ -69,15 +71,17 @@ Black now exploits White's loose knight on g5 with a discovered attack. [%csl Ga
 
 { THEORY CONCEPT: DISCOVERED CHECK
 
-A particularly effective form of this attack is the discovered attack with check. The piece which moves away frequently wins material on the next move, because the opponent must first react to the check!
-
-1.e4 e6 2.d4 d5 3.e5 c5 4.c3 Nc6 5.Nf3 Qb6 6.Bd3 cxd4 7.cxd4 [%csl Gb6,Gd4,Gd1][%cal b6d4,d1d4] }
-7... Nxd4 $4
-{ A typical mistake. Black overlooks a discovered attack with check. 7...Bd7 is correct, after which ...Nxd4 is genuinely threatened (8.O-O leads to the Milner-Barry Gambit). }
-8. Nxd4 { White removes the knight. } 8... Qxd4 $2
-{ Black captures on d4, walking into the fatal check. } 9. Bb5+ $1
+A particularly effective form of this attack is the discovered attack with check. The piece which moves away frequently wins material on the next move, because the opponent must first react to the check! }
+1. e4 e6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 Qb6 6. Bd3 cxd4 7. cxd4 Bd7
+{ Black should prepare the threat with this bishop move; castling leads to the Milner-Barry Gambit. }
+( 7... Nxd4 $4 { A typical mistake. Black grabs the pawn prematurely. } 8. Nxd4
+{ White removes the knight. } 8... Qxd4 $2
+{ Black captures on d4, walking into a fatal discovered check. } 9. Bb5+ $1
 { Discovered check! The bishop attacks e8 with check while unmasking White's queen on d1 against Black's queen on d4. White wins the queen! [%csl Rb5,Rd1][%cal b5e8,d1d4] }
-1-0
+9... Bd7 { Black blocks the check. } 10. Bxd7+ { White trades. } 10... Kxd7
+{ King recaptures. } 11. Qxd4 $18
+{ White captures the queen with a decisive material advantage (1-0). } ) 8. O-O
+{ White sacrifices the d4-pawn for rapid development. } 1-0
 
 
 
@@ -88,21 +92,19 @@ A particularly effective form of this attack is the discovered attack with check
 [White "T.Ghitescu"]
 [Black "R.Fischer"]
 [Result "0-1"]
-[FEN "r1bqr1k1/p1p2ppp/3b1n2/2p3B1/3P4/2NQ1N2/PP3PPP/R4RK1 w - - 0 14"]
-[SetUp "1"]
 [Annotator "Artur Yusupov / Garry Markus"]
 [Chapter "7"]
 [Section "Theory"]
 [Topic "Discovered attack with check winning queen"]
 
-{ 1.d4 Nf6 2.c4 e6 3.Nc3 Bb4 4.e3 O-O 5.Bd3 d5 6.Nf3 Nc6 7.O-O dxc4 8.Bxc4 Bd6 9.Bb5 e5 10.Bxc6 exd4! 11.exd4 bxc6 12.Bg5 Re8 13.Qd3 c5!
-
-White now commits a shocking oversight. [%csl Gd3,Gd8,Gd6][%cal d8d3,d6h2] }
-14. dxc5 $4
-{ Even an experienced player can sometimes commit a beginner's mistake! } 14...
-Bxh2+ $1
+{ Even an experienced master can fall victim to a discovered attack with check. }
+1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 O-O 5. Bd3 d5 6. Nf3 Nc6 7. O-O dxc4 8.
+Bxc4 Bd6 9. Bb5 e5 10. Bxc6 exd4 $1 { A strong intermediate move. } 11. exd4
+bxc6 12. Bg5 Re8 13. Qd3 c5 $1 { Challenging White's center. } 14. dxc5 $4
+{ A shocking oversight. } 14... Bxh2+ $1
 { Another typical discovered attack with check. The bishop gives check on h2 while unmasking the black queen on d8 against White's queen on d3. White resigned immediately (0-1). [%csl Rh2,Rd8][%cal h2g1,d8d3] }
-0-1
+15. Nxh2 { If White recaptures the bishop... } 15... Qxd3 $15
+{ Black takes the queen with a decisive advantage (0-1). } 0-1
 
 
 
@@ -113,7 +115,7 @@ Bxh2+ $1
 [White "J.Zukertort"]
 [Black "J.Blackburne"]
 [Result "1-0"]
-[FEN "5k2/pb2q3/1p6/2rPB3/4Q3/1P2R3/P1r3PP/6K1 w - - 0 1"]
+[FEN "5k2/pb2q3/1p6/2pPB3/4Q3/1P2R3/P1r3PP/6K1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Artur Yusupov / Garry Markus"]
 [Chapter "7"]
@@ -126,9 +128,9 @@ White finds a stunning discovered attack to crown one of the greatest games in c
 1. Bg7+ $1
 { This discovered attack wins White the queen and the game. [%csl Rg7,Re4][%cal g7f8,e4e7] }
 1... Kg8 { Black avoids immediate mate. } ( 1... Qxg7
-{ 1...Qxg7 falls into instant mate. } 2. Qe8# $1
+{ Taking the bishop falls into instant mate. } 2. Qe8# $1
 { Checkmate on the back rank! } ) ( 1... Kxg7
-{ 1...Kxg7 allows a simple queen capture with check. } 2. Qxe7+ $18
+{ Taking the bishop allows a simple queen capture with check. } 2. Qxe7+ $18
 { White wins the queen with check. } ) 2. Qxe7 $18
 { White captures the queen with an overwhelming advantage. Black resigned (1-0). }
 1-0
@@ -142,21 +144,24 @@ White finds a stunning discovered attack to crown one of the greatest games in c
 [White "S.Reshevsky"]
 [Black "R.Byrne"]
 [Result "0-1"]
-[FEN "6rk/p5bp/1p1Q4/2p1B3/2P5/1P2R2P/q5PK/8 b - - 0 1"]
+[FEN "6rk/p5bp/1p1Q4/2p1B3/2P5/1P2R3/q5PK/8 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Artur Yusupov / Garry Markus"]
 [Chapter "7"]
 [Section "Theory"]
 [Topic "Decoy queen sacrifice into discovered check"]
 
-{ Black is preparing a devastating discovered attack through a brilliant decoy sacrifice! [%csl Ga2,Gg2,Gg8,Gd6][%cal a2g2,g7e5,g8g2] }
+{ Black prepares a devastating discovered attack through a brilliant decoy sacrifice! [%csl Ga2,Gg2,Gg8,Gd6][%cal a2g2,g7e5,g8g2] }
+1... Bxe5+ $2
+{ Recapturing immediately on e5 is bad on account of White's counter-check. } (
 1... Qxg2+ $3
 { Black sacrifices the queen to lure the white king onto g2! [%csl Rg2][%cal a2g2] }
-( 1... Bxe5+ $2 { 1...Bxe5? would be bad on account of White's counter-check. }
-2. Qxe5+ { Check! } 2... Rg7 { Forced. } 3. Rg3 $18 { White wins. } ) 2. Kxg2
-{ White is forced to capture the queen. } 2... Bxe5+ $1
+2. Kxg2 { White is forced to capture the queen. } 2... Bxe5+ $1
 { Discovered check! The bishop checks on e5 while unmasking the rook on g8 against White's queen on d6. Black regains the queen with interest! White resigned (0-1). [%csl Re5,Rg8][%cal e5g2,g8d6] }
-0-1
+3. Kh3 { King steps aside. } ( 3. Rg3 { White blocks with the rook. } 3... Bxd6
+$15 { Black wins the queen (0-1). } ) 3... Bxd6 $15
+{ Black wins the queen with an easy win (0-1). } ) 2. Qxe5+ { Counter-check! }
+2... Rg7 { Forced. } 3. Rg3 $18 { White wins (1-0). } 0-1
 
 
 
@@ -167,8 +172,6 @@ White finds a stunning discovered attack to crown one of the greatest games in c
 [White "F.Ferraro"]
 [Black "T.Navarro"]
 [Result "1-0"]
-[FEN "rn2kb1r/ppq2ppp/4pn2/4N3/3p1B2/8/PPP2PPP/RN1Q1RK1 w kq - 0 10"]
-[SetUp "1"]
 [Annotator "Artur Yusupov / Garry Markus"]
 [Chapter "7"]
 [Section "Theory"]
@@ -176,12 +179,14 @@ White finds a stunning discovered attack to crown one of the greatest games in c
 
 { THEORY CONCEPT: DISCOVERED ATTACK THREATENS MATE & MATERIAL
 
-A discovered attack is particularly effective if it is linked to a threat of mate, or if a very valuable piece is attacked.
-
-1.e4 c5 2.Nf3 d6 3.Bb5+ Bd7 4.Bxd7+ Qxd7 5.O-O Nf6 6.e5 dxe5 7.Nxe5 Qc7 8.d4!? cxd4 9.Bf4 e6?
-Better is the theoretical 9...Qb6. [%csl Ge5,Gf4,Gc7,Gh8][%cal e5g6,f4c7] }
-10. Ng6 $1
+A discovered attack is particularly effective if it is linked to a threat of mate, or if a very valuable piece is attacked. }
+1. e4 c5 2. Nf3 d6 3. Bb5+ Bd7 4. Bxd7+ Qxd7 5. O-O Nf6 6. e5 dxe5 7. Nxe5 Qc7
+8. d4 $5 { An enterprising central thrust. } 8... cxd4 9. Bf4 Qb6
+{ Better is this theoretical queen move. } ( 9... e6 $2
+{ This advance walks into a discovered attack. } 10. Ng6 $1
 { A typical discovered attack. White unmasks the bishop on f4 against the black queen on c7, while the knight simultaneously attacks the rook on h8. Black resigned (1-0). [%csl Rg6,Rf4][%cal f4c7,g6h8] }
+10... Bd6 { Desperation defense. } 11. Bxd6 { White trades. } 11... Qxd6
+{ Recapturing. } 12. Nxh8 $18 { White wins the exchange and the game (1-0). } )
 1-0
 
 
@@ -193,19 +198,20 @@ Better is the theoretical 9...Qb6. [%csl Ge5,Gf4,Gc7,Gh8][%cal e5g6,f4c7] }
 [White "Medor"]
 [Black "Zunker"]
 [Result "1-0"]
-[FEN "r1br2kb/pp2pp1p/3p1npB/q7/2P1P3/2N5/PP1QBPPP/R4RK1 w - - 0 13"]
-[SetUp "1"]
 [Annotator "Artur Yusupov / Garry Markus"]
 [Chapter "7"]
 [Section "Theory"]
 [Topic "Discovered attack with mate threat"]
 
-{ 1.e4 c5 2.Nf3 Nc6 3.d4 cxd4 4.Nxd4 g6 5.c4 Nf6 6.Nc3 Nxd4 7.Qxd4 d6 8.Bg5 Bg7 9.Be2 O-O 10.Qd2 Qa5 11.O-O Rd8?! 12.Bh6 Bh8??
-
-White executes a crushing discovered attack with a lethal double threat. [%csl Gc3,Gd2,Ga5,Ge7][%cal c3d5,d2a5,d5e7] }
-13. Nd5 $1
-{ With the double threat of mate by 14.Nxe7# and winning the queen by 14.Qxa5. Black cannot meet both threats at once (1-0). [%csl Rd5,Rd2][%cal d5e7,d2a5] }
-1-0
+{ Discovered attack with double threat of mate and queen capture. } 1. e4 c5 2.
+Nf3 Nc6 3. d4 cxd4 4. Nxd4 g6 5. c4 Nf6 6. Nc3 Nxd4 7. Qxd4 d6 8. Bg5 Bg7 9.
+Be2 O-O 10. Qd2 Qa5 11. O-O Rd8 $6 { This rook move is slightly inaccurate. }
+12. Bh6 Bh8 $4 { A blunder that allows a crushing tactical blow. } 13. Nd5 $1
+{ With the double threat of knight checkmate and winning the queen. Black cannot meet both threats at once. Black resigned (1-0). [%csl Rd5,Rd2][%cal d5e7,d2a5] }
+13... Qxd2 { If Black takes the queen... } ( 13... Re8
+{ If Black defends e7... } 14. Qxa5 $18
+{ White simply captures the queen (1-0). } ) 14. Nxe7# $1
+{ Checkmate with the knight! } 1-0
 
 
 
@@ -227,8 +233,13 @@ White executes a crushing discovered attack with a lethal double threat. [%csl G
 
 The bishop on d4 is pinned to the rook on d7 and attacked by White's rook and knight. Believing his bishop was inevitably lost, Georg Marco resigned here! Yet Black could have won the game immediately with a brilliant discovered attack. [%csl Gd4,Gd7,Gd3,Gh2][%cal d4g1,d7d3,e5h2] }
 1... Bg1 $3
-{ A stunning discovered attack! After this brilliant move there are two unstoppable threats: ...Rxd3 winning White's queen, and mate on h2 with ...Qxh2#! White cannot defend against both. [%csl Rg1,Rd7][%cal d7d3,e5h2] }
-0-1
+{ A stunning discovered attack! After this brilliant move there are two unstoppable threats: ...Rxd3 winning White's queen, and mate on h2 with ...Qxh2#! White cannot defend against both. White resigned (0-1). [%csl Rg1,Rd7][%cal d7d3,e5h2] }
+2. Kxg1 { If White takes the bishop... } ( 2. Qh3
+{ If White defends h2 with the queen... } 2... Rxd1 $15
+{ Black wins the rook and remains completely winning (0-1). } ) ( 2. Qg3
+{ If White offers a queen trade... } 2... Qxg3 $15
+{ Black takes the queen (0-1). } ) 2... Rxd3 $15
+{ Black captures the queen (0-1). } 0-1
 
 
 
@@ -239,25 +250,25 @@ The bishop on d4 is pinned to the rook on d7 and attacked by White's rook and kn
 [White "V.Kanzaveli"]
 [Black "J.Running"]
 [Result "1-0"]
-[FEN "rn1q1rk1/pb2bppp/1p1pp3/2p5/2PP4/5NP1/PPQ1PPBP/R1B2RK1 w - - 0 11"]
-[SetUp "1"]
 [Annotator "Artur Yusupov / Garry Markus"]
 [Chapter "7"]
 [Section "Theory"]
 [Topic "Discovered attack with mate threat winning exchange"]
 
-{ 1.Nf3 Nf6 2.c4 e6 3.g3 b6 4.Bg2 Bb7 5.d4 Be7 6.O-O O-O 7.Nc3 Ne4 8.Qc2 Nxc3 9.Qxc3 d6 10.Qc2 c5??
-
-10...f5 was necessary. White now executes a classical tactical trick. [%csl Gf3,Gg2,Gb7,Gh7][%cal f3g5,c2h7,g2b7] }
-11. Ng5 $1
-{ Another typical tactical trick. White threatens 12.Qxh7# mate while unmasking the bishop on g2 against b7. [%csl Rg5,Rg2][%cal c2h7,g2b7] }
-11... Bxg5 { Forced, because of the threat of Qxh7#. } 12. Bxb7
+{ Discovered attack with a mate threat that wins material. } 1. Nf3 Nf6 2. c4
+e6 3. g3 b6 4. Bg2 Bb7 5. d4 Be7 6. O-O O-O 7. Nc3 Ne4 8. Qc2 Nxc3 9. Qxc3 d6
+10. Qc2 f5 { This pawn advance was necessary to prevent Ng5. } ( 10... c5 $4
+{ A decisive tactical mistake. } 11. Ng5 $1
+{ Another typical tactical trick. White threatens mate on h7 while unmasking the bishop on g2 against b7. [%csl Rg5,Rg2][%cal c2h7,g2b7] }
+11... g6 { If Black parries the mate with a pawn move... } ( 11... Bxg5
+{ Forced, to eliminate the checkmate threat. } 12. Bxb7
 { White captures the bishop on b7. } 12... Bxc1
 { Black removes the bishop on c1. } 13. Raxc1 { White recaptures. } 13... Nd7
 { Black develops the knight. } 14. Bxa8
 { White captures the rook, winning the exchange. } 14... Qxa8
 { Black recaptures. } 15. Rfd1 $18
-{ White has won the exchange and the game (1-0). } 1-0
+{ White has won the exchange and the game (1-0). } ) 12. Bxb7 $18
+{ White wins a clean bishop. } ) 1-0
 
 
 
@@ -308,14 +319,16 @@ White to move. Find the decisive discovered attack! [%csl Gc3,Gd2,Gc4,Ge7][%cal 
 { Ex. 7-2 (2 points)
 
 White to move. Find the defensive and offensive discovered motif! [%csl Gd2,Gc2,Gg2,Gc7][%cal d2a5,c2g2] }
+1. exd6 $4 { This blunder allows immediate checkmate. } ( 1. Be1 $4
+{ This blunder allows back-rank mate. } 1... Qf1# $1 { Checkmate on f1! } ) (
 1. Ba5 $1
-{ Discovered defence: unmasks White's queen on c2 to guard against 1...Qxg2#, while creating the threat 2.Bxc7# (2 points). But not 1.exd6?? allowing 1...Qxg2# nor 1.Be1?? allowing 1...Qf1#. [%csl Ra5,Rc2][%cal d2a5,c2g2,a5c7] }
-1... Bxd5 { Black removes the knight. } ( 1... Qxc2
-{ Greedy queen capture falls into checkmate. } 2. Bxc7# $1
-{ Checkmate by bishop on c7! } ) 2. Qxf2 { White captures the black queen. }
-2... Bxg2+ { Desperado check. } 3. Qxg2 { Queen takes bishop. } 3... Rxg2
+{ Discovered defence: unmasks White's queen on c2 to guard against mate on g2, while creating the threat of checkmate on c7 (2 points). [%csl Ra5,Rc2][%cal d2a5,c2g2,a5c7] }
+1... Qxc2 { Greedy queen capture falls into checkmate. } ( 1... Bxd5
+{ Black removes the knight. } 2. Qxf2 { White captures the black queen. } 2...
+Bxg2+ { Desperado check. } 3. Qxg2 { Queen takes bishop. } 3... Rxg2
 { Rook takes queen. } 4. Kxg2 $18
-{ White is a rook ahead and wins easily (1-0). } 1-0
+{ White is a rook ahead and wins easily (1-0). } ) 2. Bxc7# $1
+{ Checkmate by bishop on c7! } ) 1... Qxg2# $1 { Checkmate on g2! } 1-0
 
 
 
@@ -338,11 +351,13 @@ White to move. Find the defensive and offensive discovered motif! [%csl Gd2,Gc2,
 
 Black to move. Find the decoy and discovered attack combination! [%csl Ge4,Gh4,Ge2,Gc5,Ge1][%cal e4h4,e2f4,c5e1] }
 1... Rh5+ $3 { A superb decoy sacrifice (1 point). [%csl Rh5][%cal e4h5] } 2.
-Kxh5 { White is forced to capture the rook. } 2... Nf4+ $1
-{ The correct discovered attack, unmasking the rook on c5 against White's queen on e1 (1 point). Of course not 2...Ng3+?? 3.Qxg3. [%csl Rf4,Rc5][%cal f4h5,c5e1] }
+Kxh5 { White is forced to capture the rook. } 2... Ng3+ $4
+{ The wrong discovered attack. } ( 2... Nf4+ $1
+{ The correct discovered attack, unmasking the rook on c5 against White's queen on e1 (1 point). White resigned (0-1). [%csl Rf4,Rc5][%cal f4h5,c5e1] }
 3. Kg5 { King retreats. } 3... Ne6+ { Intermediate check! } 4. Kf5
 { King steps forward. } 4... Rxe1 $15
-{ Black wins White's queen and the game (0-1). } 0-1
+{ Black wins White's queen and the game (0-1). } ) 3. Qxg3 $18
+{ White simply captures the knight with a winning position. } 0-1
 
 
 
@@ -366,8 +381,9 @@ Kxh5 { White is forced to capture the rook. } 2... Nf4+ $1
 White to move. Find the discovered attack that wins Black's queen! [%csl Gd3,Ge3,Ga3,Gf8][%cal f4e6,d3g6,e3a3] }
 1. Nxe6 { Eliminating the defender of g6. } 1... fxe6 { Black recaptures. } 2.
 Bg6+ $1
-{ Discovered attack with check! The bishop gives check on g6, unmasking White's queen on e3 to win Black's queen on a3 (1 point). [%csl Rg6,Re3][%cal g6e8,e3a3] }
-1-0
+{ Discovered attack with check! The bishop gives check on g6, unmasking White's queen on e3 to win Black's queen on a3 (1 point). Black resigned (1-0). [%csl Rg6,Re3][%cal g6e8,e3a3] }
+2... Kd8 { King steps aside. } 3. Qxa3 $18
+{ White wins Black's queen with an overwhelming advantage (1-0). } 1-0
 
 
 
@@ -391,17 +407,16 @@ Bg6+ $1
 White to move. Find the discovered attack on Black's queen! [%csl Gf5,Ge1,Ge6,Gf7][%cal f5h6,e1e6,h6f7] }
 1. Nh6 $1
 { Discovered attack: the knight attacks f7 while unmasking White's rook on e1 against Black's queen on e6 (1 point). [%csl Rh6,Re1][%cal f5h6,e1e6] }
-1... Qxh3 { Black captures White's queen. } ( 1... gxh6
-{ 1...gxh6 allows a direct queen capture. } 2. Qxe6 $18
-{ White wins Black's queen. } ) ( 1... Re7 { 1...Re7 defends the queen. } 2.
-Qxe6 { White trades queens. } 2... Rxe6 { Black recaptures. } 3. Nf7+
-{ Royal fork! } 3... Kg8 { King moves. } 4. Nxd8 $18
-{ White wins the exchange. } ) 2. Nxf7+
+1... gxh6 { Recapturing the knight allows a direct queen capture. } ( 1... Re7
+{ Defends the queen. } 2. Qxe6 { White trades queens. } 2... Rxe6
+{ Black recaptures. } 3. Nf7+ { Royal fork! } 3... Kg8 { King moves. } 4. Nxd8
+$18 { White wins the exchange (1-0). } ) ( 1... Qxh3
+{ Black captures White's queen. } 2. Nxf7+
 { Intermediate fork picking up the rook! } 2... Kg8 { King steps aside. } 3.
 gxh3 { Recapturing Black's queen. } 3... Kxf7 { King recaptures knight. } 4. f4
 $18
 { White is an exchange and pawn ahead with a completely winning endgame (1 point). }
-1-0
+) 2. Qxe6 $18 { White wins Black's queen (1-0). } 1-0
 
 
 
@@ -425,9 +440,9 @@ $18
 Black to move. Find the pawn advance with a discovered attack! [%csl Gd4,Gb6,Gb2,Ge2][%cal d4d3,b6b2] }
 1... d3 $1
 { Discovered attack: the pawn attacks White's queen on e2 while unmasking Black's bishop on b6 against White's bishop on b2 (1 point). [%csl Rd3,Rb6][%cal d4d3,b6b2] }
-2. Bxf6 { White captures the queen. } ( 2. Qxd3 { 2.Qxd3 recaptures the pawn. }
-2... Qxb2 $15 { Black wins the bishop on b2 and remains a piece ahead. } ) 2...
-dxe2 $15 { Black captures White's queen with a winning position (0-1). } 0-1
+2. Qxd3 { Recaptures the pawn. } ( 2. Bxf6 { White captures the queen. } 2...
+dxe2 $15 { Black captures White's queen with a winning position (0-1). } ) 2...
+Qxb2 $15 { Black wins the bishop on b2 and remains a piece ahead (0-1). } 0-1
 
 
 
@@ -450,7 +465,7 @@ dxe2 $15 { Black captures White's queen with a winning position (0-1). } 0-1
 
 White to move. Find the combination that wins Black's queen! [%csl Ga3,Gd6,Gd3,Gh7,Gd1][%cal a3d6,d3h7,d1d6] }
 1. Bxd6 $1
-{ White captures on d6 (1 point). With the idea 1...Qxd6 2.Bxh7+ Kxh7 3.Rxd6 winning Black's queen. [%csl Rd6][%cal a3d6] }
+{ White captures on d6 (1 point). Discovered attack threat wins Black's queen. Black resigned (1-0). [%csl Rd6][%cal a3d6] }
 1... Qxd6 { Black recaptures the bishop. } 2. Bxh7+ $1
 { Discovered attack with check! The bishop checks on h7 while unmasking White's rook on d1 against Black's queen on d6. [%csl Rh7,Rd1][%cal h7g8,d1d6] }
 2... Kxh7 { King captures bishop. } 3. Rxd6 $18
@@ -479,8 +494,9 @@ White to move. Find the decoy sacrifice that wins Black's queen! [%csl Ga8,Gc8,G
 1. Qxc8+ $3
 { Decoy sacrifice! White gives up the queen to force Black's king onto c8 (1 point). [%csl Rc8][%cal a8c8] }
 1... Kxc8 { Black is forced to recapture with the king. } 2. Bh3+ $1
-{ Discovered attack with check! The bishop checks on h3 while unmasking White's rook on a1 to capture Black's queen on h1 with 3.Rxh1 (1-0). [%csl Rh3,Ra1][%cal h3c8,a1h1] }
-1-0
+{ Discovered attack with check! The bishop checks on h3 while unmasking White's rook on a1 to capture Black's queen on h1. Black resigned (1-0). [%csl Rh3,Ra1][%cal h3c8,a1h1] }
+2... Kd8 { King steps aside. } 3. Rxh1 $18
+{ White captures Black's queen with complete material superiority (1-0). } 1-0
 
 
 
@@ -530,6 +546,9 @@ Black to move. Find the combination that wins White's queen! [%csl Ge8,Ge1,Gf6,G
 White to move. Find the discovered attack on Black's queen! [%csl Ge5,Gf4,Gc7,Gg6][%cal e5g6,f4c7] }
 1. Nxg6 $1
 { Discovered attack: the knight takes on g6, unmasking White's bishop on f4 against Black's queen on c7 (1 point). Black resigned (1-0). [%csl Rg6,Rf4][%cal f4c7] }
+1... Qxf4 { If Black captures the bishop... } ( 1... fxg6
+{ If Black recaptures the knight... } 2. Bxc7 $18
+{ White wins Black's queen (1-0). } ) 2. Ne7+ $1 { Checkmate with the knight! }
 1-0
 
 
@@ -554,12 +573,13 @@ White to move. Find the discovered attack on Black's queen! [%csl Ge5,Gf4,Gc7,Gg
 White to move. Find the discovered attack that wins material! [%csl Gc3,Gg4,Gf6,Gd5][%cal c3d5,g4f6] }
 1. Nd5 $1
 { Discovered attack: the knight jumps to d5, unmasking White's queen on g4 against Black's bishop on f6 while attacking the queen on c6 (1 point). [%csl Rd5,Rg4][%cal c3d5,g4f6] }
-1... Bxb2 { Black captures White's bishop. } ( 1... exd5
-{ 1...exd5 captures the knight. } 2. Bxf6 { White captures the bishop on f6. }
-2... g6 { Parrying the mate threat on g7. } 3. exd5 $18
-{ White is a piece ahead with a winning attack. } ) 2. Ne7+ { Royal fork! }
-2... Kf8 { King steps aside. } 3. Nxc6 $18
-{ White wins Black's queen and the game (1-0). } 1-0
+1... exd5 { Captures the knight. } ( 1... Bxb2
+{ Black captures White's bishop. } 2. Ne7+ { Royal fork! } 2... Kf8
+{ King steps aside. } 3. Nxc6 $18
+{ White wins Black's queen and the game (1-0). } ) 2. Bxf6
+{ White captures the bishop on f6. } 2... g6
+{ Parrying the mate threat on g7. } 3. exd5 $18
+{ White is a piece ahead with a winning attack (1-0). } 1-0
 
 
 
@@ -580,13 +600,15 @@ White to move. Find the discovered attack that wins material! [%csl Gc3,Gg4,Gf6,
 
 { Ex. 7-12 (1 point)
 
-White to move. Find the crushing clearance move with a double threat! [%csl Gd5,Gg8,Gh7,Gd8,Gd2][%cal d5g8,f5h7,d2d8] }
+White to move. Find the lethal discovered attack! [%csl Gd5,Gg8,Gd2,Gd8,Gh7][%cal d5g8,d2d8,f5h7] }
 1. Bg8 $1
-{ Threatening both 2.Qh7# mate and unmasking White's rook on d2 against Black's rook on d8 (1 point). [%csl Rg8,Rd2][%cal f5h7,d2d8] }
-1... Rxd2 { Black captures the rook. } ( 1... Qxg8
-{ 1...Qxg8 defends against mate. } 2. Rxd8 $18 { White wins Black's queen. } )
-( 1... Kxg8 { 1...Kxg8 takes the bishop. } 2. Rxd8 $18
-{ White wins Black's queen. } ) 2. Qh7# $1 { Checkmate by the queen! } 1-0
+{ Threatening both checkmate on h7 and unmasking White's rook on d2 against Black's rook on d8 (1 point). [%csl Rg8,Rd2][%cal f5h7,d2d8] }
+1... Qxg8 { Defends against immediate mate. } ( 1... Kxg8
+{ Captures the bishop. } 2. Rxd8 $18
+{ White wins the queen due to the absolute pin (1-0). } ) ( 1... Rxd2
+{ Black takes the rook. } 2. Qh7# $1 { Checkmate on h7! } ) 2. Rxd8
+{ White wins the rook. } 2... Bf8 { Bishop blocks. } 3. R1d7 $18
+{ White has a decisive material and positional advantage (1-0). } 1-0
 
 
 

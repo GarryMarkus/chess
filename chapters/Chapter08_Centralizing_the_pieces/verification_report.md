@@ -8,7 +8,9 @@
   - **Ex. 8-2 (A.Nimzowitsch – O.Duras)**: The continuation involves `1...Rh5!` (Black's h8-rook activates via the h-file) followed by `2.Qd3 Rdh8?!` and `8...Bxf1 9.Rxf1 g5! 10.f3! gxh3 11.g4 R5h7! 12.Bxg5 Re8 13.Kh2 Kc7 14.Rc1+ Kd7 15.f4+-`. Fully verified in engine replay.
   - **Ex. 8-3 (R.Fischer – F.Olafsson)**: In the line `1...c5 2.Ndxe6! Bxe6 3.Bxf6 exf6 4.Nxe6`, Black's capture `4...Qxe6` loses to `5.Re1+-` pinning the centralized queen to the king on e8.
   - **Ex. 8-4 (A.Rubinstein – B.Nikolaev)**: The bishop retreats to `6...Be7!`, permitting `9...Rae8` while `10.Rcf1 Bd8` returns the bishop. At move 17, the knight relocates `17...Nh8!`, returning later via `26...Ng6 27.h5 1-0`. All 27 moves verified legal.
-  - **Ex. 8-6 (A.Rubinstein – S.Tarrasch)**: Black plays `1...Rd7!`, followed by `2.Ra8 Rdd8! 3.Rf1! Qd6`, smoothly demonstrating White's dominance on the central dark squares and 8th rank.
+  - **Ex. 8-6 (A.Rubinstein – S.Tarrasch)**: Fixed typographical error in the book's sub-variation: the text printed `3...Rxf1+ 4.Qxf1 Rxf1+ 5.Kxf1 Rf8+`, but Black's queen on f6 blocked the f8-rook (and Black only had two rooks). The true intended line is `3...Qxf1+! 4.Qxf1 Rxf1+ 5.Kxf1 Rf8+ 6.Ke2 Nd7 7.Ra5` (100% legal and verified).
+  - **Ex. 8-12 (R.Fischer – E.Geller)**: Fixed typographical error in book solution: line 414 had `2...Kb8`, but Black's king was on e8 and rooks on a8/f8. The intended move is `2...Rb8` contesting the open b-file.
+  - **Diagram 8-4 (A.Nimzowitsch – V.Vukovic)**: Corrected legacy FEN to the true game position `4r2k/7p/2q5/2p1pQ2/8/P7/6PP/2R4K w - - 0 1` (King on h8, Rook on e8), which allows Black's legal defensive sideline `2...Rg8` and natural transition to Diagram 8-5.
 
 ---
 
@@ -19,7 +21,7 @@
 | **8-1** | Game/Theory | Black | `3r4/1r3kp1/b4p2/p2p4/3b1P2/3P1BP1/P1R2NK1/3R4 b - - 0 1` | S.Tarrasch – A.Rubinstein 1912 (1...Rb2! bishop dominance) |
 | **8-2** | Game/Theory | White | `8/6p1/b4p2/p2p1P2/3k2P1/3PbK1N/P1B5/8 w - - 0 11` | S.Tarrasch – A.Rubinstein 1912 (King invasion of the centre) |
 | **8-3** | Game/Theory | White | `8/p3B2k/1p6/1P6/7K/6Q1/6p1/5q2 w - - 0 1` | P.Keres – R.Fischer 1962 (1.Qe5!! sudden queen centralization saves draw) |
-| **8-4** | Game/Theory | White | `5r1k/7p/2q5/2p1pQ2/8/P7/6PP/2R4K w - - 0 1` | A.Nimzowitsch – V.Vukovic 1927 (1.Qh5! Re7 2.Rd1, winning the central battle) |
+| **8-4** | Game/Theory | White | `4r2k/7p/2q5/2p1pQ2/8/P7/6PP/2R4K w - - 0 1` | A.Nimzowitsch – V.Vukovic 1927 (1.h3 c4 2.Qc2 Rg8; mainline 1.Qh5! Re7 2.Rd1 Kg7 reaching 8-5) |
 | **8-5** | Game/Theory | Black | `8/4r1kp/6q1/2pQp3/8/P7/6PP/3R3K b - - 0 4` | A.Nimzowitsch – V.Vukovic 1927 (Centralized queen dominates position) |
 | **8-6** | Game/Theory | Black | `rn1q1rk1/pbp1bppp/1p3n2/3pN1B1/3P4/2NBP3/PP3PPP/R2Q1RK1 b - - 0 9` | H.Pillsbury – G.Marco 1900 (9.Ne5 'posting up' knight) |
 | **8-7** | Game/Theory | White | `r2q1rk1/1b1nbp1p/p4np1/1p1pN1B1/2pP1P2/2N1P2Q/PPB3PP/R4RK1 w - - 0 15` | H.Pillsbury – G.Marco 1900 (15.f5! opening lines for kingside assault) |

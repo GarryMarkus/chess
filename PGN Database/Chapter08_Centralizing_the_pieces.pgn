@@ -22,10 +22,12 @@ The dark-squared bishop is occupying a powerful post on d4 in the centre, and it
 2. Rxb2 { White captures on b2. } 2... Bxb2
 { Black recaptures with the bishop. } 3. Rd2 { White challenges the bishop. }
 3... Bd4 $1
-{ The bishop returns to its dominant central post on d4. [%csl Gd4] } 4. Nh3 $5
-{ 4.Rc2 would be better. } 4... Ke6 $1
+{ The bishop returns to its dominant central post on d4. [%csl Gd4] } 4. Rc2
+{ White contesting the open file would be better. } ( 4. Nh3 $5
+{ White retreats passively. } 4... Ke6 $1
 { The black king marches forward towards the centre! [%csl Ge6][%cal f7e6] } 5.
-Rc2 { White prepares to contest the c-file. } 5... Kd6 $17
+Rc2 { White prepares to contest the c-file. } 5... Bxd3 $4
+{ Pawn grabbing blunders to a pin. } ( 5... Kd6 $17
 { Centralization complete! The king controls vital squares d5, c5, e5. [%csl Gd6,Gd4] }
 6. f5 $5 { White tries to disrupt Black's pawns. } 6... Rc8 $1
 { Black seizes the c-file. [%csl Gc8][%cal d8c8] } 7. Bd1
@@ -36,8 +38,8 @@ $1
 9. g4 { White plays a waiting pawn move. } 9... Be3
 { Controlling key diagonals and restraining White's pieces. } 10. Kf3
 { White's king is forced onto the defense. } 10... Kd4 $17
-{ The king reaches d4! An absolute monster in the endgame. [%csl Gd4][%cal e5d4] }
-0-1
+{ The king reaches d4! An absolute monster in the endgame (0-1). [%csl Gd4][%cal e5d4] }
+) 6. Rd2 $18 { White wins the pinned bishop. } ) 0-1
 
 
 
@@ -62,7 +64,7 @@ In the endgame, centralizing your king is paramount! From d4 or e5, a centralize
 11. Ke2 { White tries to defend d3. } 11... Bc1 $1
 { Black infiltrates with the bishop, completely paralyzing White. [%csl Gc1] }
 12. Kd1 { White's king is driven back. } 12... Bb2 $17
-{ Black dominates the entire board. } 0-1
+{ Black dominates the entire board (0-1). } 0-1
 
 
 
@@ -81,25 +83,48 @@ In the endgame, centralizing your king is paramount! From d4 or e5, a centralize
 [Topic "Queen Centralization Saves the Game"]
 
 { Sudden centralization of his queen saved White in this famous game!
-Fischer was only expecting 1.Bf5+? Qxf5 2.Qxg2 Qf4+! winning for Black.
-Instead, Keres found the extraordinary 1.Qe5!! dominating the board. [%csl Ge5,Gg3][%cal g3e5] }
-1. Qe5 $3
+Fischer was only expecting White to give check, leading to a lost queen ending.
+Instead, Keres found an extraordinary queen centralization dominating the board. [%csl Ge5,Gg3][%cal g3e5] }
+1. Bf5+ $2 { Fischer only expected this check. } ( 1. Bg4 $1
+{ This bishop move would also be good enough for a draw. } 1... g1=Q
+{ Black promotes. } 2. Qxg1 $10 { Draw (1/2-1/2). } ) ( 1. Qe5 $3
 { Sudden queen centralization! Controls e8, g7, f6, e7. [%csl Ge5][%cal g3e5] }
-1... Qh1+ { Fischer gives check. } ( 1... Qf2+
-{ The main defensive try for Black. } 2. Kh3 { King steps up. } 2... g1=Q
-{ Promoting to a queen. } 3. Bf5+ $1 { White forces stalemate motifs! } 3...
-Kh6 { If 3...Qxf5+ 4.Qxf5+ Qg6 5.Qxg6+ Kxg6 6.Kg4= with opposition draw. } 4.
-Qf6+ $1
-{ White's queen remains centralized and relentlessly checking. [%csl Qf6] }
-4... Kh5 { King forced to h5. } 5. Bg6+ $1 { Deflection! } 5... Qxg6
-{ Black must take. } 6. Qg5+ $3
-{ Stalemate sacrifice! 6...Kxg5 is stalemate! [%csl Gg5] } ) 2. Bh3
-{ White blocks the check. } 2... Qxh3+ { Black captures on h3. } 3. Kxh3
-{ Recapture. } 3... g1=Q { Black queens the pawn. } 4. Qe7+ $1
+1... Qf2+ { The alternative queen check. } ( 1... Qh1+ { Fischer gives check. }
+2. Bh3 { White blocks the check. } 2... g1=Q { Black queens immediately. } (
+2... Qxh3+ { Black captures on h3. } 3. Kxh3 { Recapture. } 3... g1=Q
+{ Black queens the pawn. } 4. Qe7+ $1
 { Perpetual check or queen trade. [%csl Ge7] } 4... Kh8 { King moves away. } 5.
 Qf8+ { Continuous checks. } 5... Kh7 { King moves. } 6. Qf7+ $10
-{ 6...Qg7 7.Qxg7+ Kxg7 8.Kg3 Kf6 9.Kf4!= with the opposition, drawn pawn ending. }
-1/2-1/2
+{ Perpetual check secures the draw (1/2-1/2). } 6... Qg7
+{ Black offers a queen trade to avoid perpetual check. } 7. Qxg7+
+{ White trades queens. } 7... Kxg7 { King recaptures. } 8. Kg3
+{ White's king hurries to seize the opposition. } 8... Kf6 { King marches. } 9.
+Kf4 { Opposition seized! The pawn endgame is a dead draw. } 9... Ke6
+{ King steps aside. } 10. Ke4 { Maintaining opposition. } 10... Kd6
+{ King moves. } 11. Kd4 { Maintaining opposition. } 11... Kc7
+{ King tries flank breakout. } 12. Kd5 { Invading. } 12... Kb7
+{ King retreats. } 13. Kc4 { Accurate king placement. } 13... Kc7
+{ King moves. } 14. Kd5 { Repeating opposition. } 14... Kd7
+{ King tries defense. } 15. Ke5 $10 { Drawn pawn ending (1/2-1/2). } ) 3. Qh5+
+{ Check! } 3... Kg7 { King moves. } 4. Qg6+ { Perpetual check! } 4... Kf8
+{ King flees. } 5. Qf6+ { Continuous checks. } 5... Ke8 { King runs. } 6. Qe6+
+{ Check! } 6... Kd8 { King steps to d8. } 7. Qd7# $1 { Checkmate! } ) 2. Kh3
+{ King steps up. } 2... g1=N+ { Underpromotion to knight check. } ( 2... g1=Q
+{ Black queens the pawn. } 3. Bf5+ $1 { White forces stalemate motifs! } 3...
+Qxf5+ { Greedy queen sacrifice. } ( 3... Kh6 { King steps to h6. } 4. Qf6+ $1
+{ White's queen remains centralized and relentlessly checking. [%csl Qf6] }
+4... Kh5 { King forced to h5. } 5. Bg6+ $1 { Brilliant deflection sacrifice! }
+5... Qxg6 { Black must take. } 6. Qg5+ $3
+{ Stalemate sacrifice! Black has no choice but to accept. [%csl Gg5] } 6...
+Kxg5 $10 { Stalemate draw! (1/2-1/2). } ) 4. Qxf5+ { Recapturing. } 4... Qg6
+{ Black blocks. } 5. Qxg6+ { Trading queens. } 5... Kxg6 { Recapturing. } 6.
+Kg4 $10 { Opposition draw (1/2-1/2). } ) 3. Kg4 $10 { Drawn ending (1/2-1/2). }
+) 1... Qxf5 { Black takes the bishop. } 2. Qxg2 { White captures the pawn. }
+2... Qf4+ $1 { Winning check! } 3. Kh3 { King steps to h3. } ( 3. Qg4
+{ White offers queen trade. } 3... Qxg4+ { Trading queens. } 4. Kxg4
+{ Recapture. } 4... Kg6 $15
+{ Black wins the pawn endgame with an extra pawn (0-1). } ) 3... Qh6+ $15
+{ Decisive skewer winning the queen (0-1). } 1/2-1/2
 
 
 
@@ -110,7 +135,7 @@ Qf8+ { Continuous checks. } 5... Kh7 { King moves. } 6. Qf7+ $10
 [White "A.Nimzowitsch"]
 [Black "V.Vukovic"]
 [Result "1-0"]
-[FEN "4r1k1/7p/2q5/2p1pQ2/8/P7/6PP/2R4K w - - 0 1"]
+[FEN "4r2k/7p/2q5/2p1pQ2/8/P7/6PP/2R4K w - - 0 1"]
 [SetUp "1"]
 [Annotator "Artur Yusupov / Garry Markus"]
 [Chapter "8"]
@@ -118,15 +143,20 @@ Qf8+ { Continuous checks. } 5... Kh7 { King moves. } 6. Qf7+ $10
 [Topic "Tactical Motifs in the Struggle for the Centre"]
 
 { The black queen on c6 is very active. White exploits tactical motifs to win the struggle in the centre and establish absolute domination. [%csl Gh5,Gc5][%cal f5h5,c1c5] }
-1. Qh5 $1
-{ Threatening to win a pawn after 2.Rxc5 Qxc5 3.Qxe8+. [%csl Gh5][%cal f5h5] }
-1... Re7 { Black protects e8 and defends. } 2. Rd1 $1
+1. h3 { Passive play would be worse. } ( 1. Qh5 $1
+{ Threatening to win a pawn with a tactical rook capture. [%csl Gh5][%cal f5h5] }
+1... h6 { If Black plays passively on the flank... } ( 1... Kg7
+{ King steps up. } 2. Rc3 $16 { White attacks with the rook lift. } ) ( 1...
+Re7 { Black protects e8 and defends. } 2. Rd1 $1
 { Intending Rd8+. [%cal d1d8] } 2... Qg6
 { Black offers a queen trade to relieve pressure. } 3. Qf3 $1
 { Intending Qf8+. [%cal f3f8] } 3... Kg7
 { King moves away from the back rank. } 4. Qd5 $3
-{ The culmination of White's plan: absolute queen centralization! [%csl Gd5][%cal f3d5] }
-1-0
+{ The culmination of White's plan: absolute queen centralization! (1-0). [%csl Gd5][%cal f3d5] }
+) 2. Rxc5 { White deflects the queen. } 2... Qxc5 { Black takes the rook. } 3.
+Qxe8+ $18 { White wins a clean exchange and pawn (1-0). } ) 1... c4
+{ Black pushes the passed pawn. } 2. Qc2 { Queen moves. } 2... Rg8 $13
+{ Black obtains active counterplay. } 1-0
 
 
 
@@ -153,7 +183,7 @@ Qf8+ { Continuous checks. } 5... Kh7 { King moves. } 6. Qf7+ $10
 { Spite check. } 8. Qg1 { White calmly blocks. } 8... Rf7 { Rook defends. } 9.
 h3 { Loft for the king. } 9... e4
 { Black pushes the passed pawn in desperation. } 10. Kh2 $16
-{ King steps to safety. White won easily in the endgame. } 1-0
+{ King steps to safety. White won easily in the endgame (1-0). } 1-0
 
 
 
@@ -164,8 +194,6 @@ h3 { Loft for the king. } 9... e4
 [White "H.Pillsbury"]
 [Black "G.Marco"]
 [Result "1-0"]
-[FEN "rn1q1rk1/pbp1bppp/1p3n2/3pN1B1/3P4/2NBP3/PP3PPP/R2QK2R b KQ - 0 9"]
-[SetUp "1"]
 [Annotator "Artur Yusupov / Garry Markus"]
 [Chapter "8"]
 [Section "Theory"]
@@ -173,19 +201,29 @@ h3 { Loft for the king. } 9... e4
 
 { PILLSBURY'S FAVOURITE STRATEGY: 'POSTING UP'
 
-1.d4 d5 2.c4 e6 3.Nc3 Nf6 4.Bg5 Be7 5.e3 O-O 6.Nf3 b6 7.Bd3 Bb7 8.cxd5 exd5 9.Ne5
 The knight is supported first by d4 and later by f4. A knight in the centre commands 8 squares and serves as the pivot for kingside assault. [%csl Ge5,Gd4,Gf4][%cal f2f4,e5d7] }
-9... Nbd7 { Developing the knight. } 10. f4 $1
-{ Anchoring the e5-knight permanently with the f-pawn! [%csl Gf4,Ge5] } 10...
-c5 { Challenging the d4-pawn. } 11. O-O $1
-{ White completes kingside development. } 11... c4 $2
+1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 Be7 5. e3 O-O 6. Nf3 h6
+{ Flank pawn move is an active alternative. } ( 6... b6 7. Bd3 Bb7 8. cxd5 exd5
+9. O-O { Castling immediately is the standard alternative. } ( 9. Ne5 $1
+{ Pillsbury's trademark outpost on e5! } 9... c5
+{ Central pawn thrust immediately challenges White's centre. } ( 9... Nbd7 10.
+f4 $1 { Anchoring the e5-knight permanently with the f-pawn! [%csl Gf4,Ge5] }
+10... Ne4 { The only way to put White's strategy to the test. } ( 10... c5
+{ Challenging the d4-pawn. } 11. O-O $1
+{ White completes kingside development. } 11... cxd4
+{ Better is this central exchange. } ( 11... c4 $2
 { A fatal mistake! Releasing central tension frees White's hands on the kingside. }
 12. Bc2 { Bishop retreats safely along the b1-h7 diagonal. } 12... a6
-{ Black prepares queenside expansion. } 13. Qf3 $1
+{ Black prepares queenside expansion. } 13. a4
+{ Flank pawn thrust is also quite playable. } ( 13. Qf3 $1
 { Controls e4 and eyes the kingside. [%csl Qf3][%cal d1f3,f3h3] } 13... b5
 { Black continues on the flank. } 14. Qh3 $1
 { Directly threatening h7 and e7. [%csl Qh3][%cal f3h3] } 14... g6
-{ Weakening the dark squares around the king. } 1-0
+{ Weakening the dark squares around the king (1-0). } ) ) 12. exd4
+{ Recapture. } 12... Ne4 $10 { Central counterplay. } ) 11. Bxe7
+{ White trades bishops. } 11... Qxe7 { Recapture. } 12. Bxe4
+{ White removes the central knight. } 12... dxe4 { Recapture. } 13. O-O
+{ Castling. } 13... f6 $10 { Black achieves a playable position. } ) ) ) 1-0
 
 
 
@@ -203,11 +241,11 @@ c5 { Challenging the d4-pawn. } 11. O-O $1
 [Section "Theory"]
 [Topic "Sacrificial Breakthrough from Central Outpost"]
 
-{ White uses the dominant outpost on e5 to blast open lines against the black king.
-If 14...Nxe5?, then 15.dxe5! Ne4 16.Nxe4 dxe4 17.Rad1 Qe8 18.Bxe7 Qxe7 19.Rd7 wins. [%csl Gf5,Ge5][%cal f4f5,e5d7] }
+{ White uses the dominant outpost on e5 to blast open lines against the black king. [%csl Gf5,Ge5][%cal f4f5,e5d7] }
 15. f5 $1 { White opens lines for the attack! [%csl Gf5][%cal f4f5] } 15... b4
 { Counter-attacking White's knight. } 16. fxg6 $1 { Opening the f-file. } 16...
-hxg6 { Black recaptures. } 17. Qh4 $1
+bxc3 $2 { Greedy capture loses quickly. } ( 16... hxg6 { Black recaptures. }
+17. Nxd7 $1 { Even simpler is this immediate liquidation. } ( 17. Qh4 $1
 { Setting up devastating pins along the f-file. [%csl Qh4] } 17... bxc3
 { Black grabs the knight on c3. } 18. Nxd7 $1
 { Liquidating Black's defensive knight! } 18... Qxd7 { Queen recaptures. } 19.
@@ -215,7 +253,12 @@ Rxf6 $3
 { Crushing exchange sacrifice destroying Black's defense! [%csl Rf6][%cal f1f6] }
 19... a5 { Black has no defense. } 20. Raf1 $1
 { Doubling rooks on the open f-file. [%cal a1f1] } 20... Ra6
-{ Desperation defense. } 1-0
+{ Desperation defense (1-0). } ) 17... Nxd7 { Black recaptures. } 18. Bxg6 $1
+{ Breakthrough sacrifice! } 18... fxg6 { Pawn takes. } 19. Qe6+ { Check! }
+19... Kg7 { King moves. } 20. Bxe7 $18 { White is winning (1-0). } ) 17. Rxf6
+$1 { Sacrificing on f6! } 17... Bxf6 { Recapture. } 18. Bxf6
+{ Bishop recapture. } 18... fxg6 { Pawn takes. } 19. Qe6+ $18
+{ White wins (1-0). } 1-0
 
 
 
@@ -237,12 +280,12 @@ Rxf6 $3
 21. Bxg6 $3 { Decisive breakthrough sacrifice! [%csl Gg6][%cal c2g6] } 21...
 fxg6 { Black must take. } 22. Rxf8+ $1 { White captures the rook with check. }
 22... Bxf8 { Bishop takes back. } 23. Rxf8+ $3
-{ Second rook sacrifice delivers the knockout punch! [%csl Gf8][%cal f1f8] }
-23... Kxf8
-{ Black king must capture: 23...Kxf8 24.Qh8+ Kf7 25.Qh7+ Ke8 26.Qxd7+ 1-0. }
-24. Qh8+ $1 { King hunt begins. } 24... Kf7 { King moves. } 25. Qh7+ $1
-{ Drive king to e8. } 25... Ke8 { King steps back. } 26. Qxd7+ $18
-{ White wins the queen with unstoppable mate to follow. } 1-0
+{ Second rook sacrifice delivers the knockout punch! Black resigned (1-0). [%csl Gf8][%cal f1f8] }
+23... Kxf8 { King must capture. } 24. Qh8+ $1 { King hunt begins. } 24... Kf7
+{ King moves. } 25. Qh7+ $1 { Driving the king to e8. } 25... Ke6
+{ If king runs to e6... } ( 25... Ke8 { King retreats to e8. } 26. Qxd7+ $18
+{ White wins the queen with unstoppable mate to follow (1-0). } ) 26. Qxg6# $1
+{ Checkmate with the queen! } 1-0
 
 
 
@@ -264,13 +307,25 @@ fxg6 { Black must take. } 22. Rxf8+ $1 { White captures the rook with check. }
 { EXERCISE 8-1 (3 points)
 
 White to move. Find the path to centralization and material gain! [%csl Ge5,Gd8][%cal e4e5,f8d8] }
-1. Re5 $3
+1. Rxf8+ $2 { Premature exchange only gets 1 point. } ( 1. Ne5 $2
+{ Premature centralization fails to tactics. } 1... Rxf2
+{ Black sacrifices the rook. } 2. Qxf2 { Recapture. } 2... Bc5 $1
+{ Deadly pin on the queen! } 3. Qxc5 { Forced capture. } 3... Qxg2# $1
+{ Checkmate! } ) ( 1. Re5 $3
 { Centralizing the rook and attacking the queen! (3 points). [%csl Ge5][%cal e4e5] }
-1... Rd8 { Black attacks White's queen. } 2. Qe4 $3
+1... Qg6 { Queen steps aside. } ( 1... Qh4 { Flank retreat. } 2. Rxf8+
+{ Trading rooks with check. } 2... Bxf8 { Recapture. } 3. Qxh4 $18
+{ White wins Black's queen (1-0). } ) ( 1... Qf6 { Defending. } 2. Qd6 $18
+{ Decisive centralization winning a piece (1-0). } ) ( 1... Rd8
+{ Black attacks White's queen. } 2. Qe4 $3
 { Central queen maneuver keeping all tactical threats alive! [%csl Ge4][%cal d4e4] }
 2... Qh4 { Black queen retreats to h4. } 3. Rf4 $18
-{ Pinning and winning! After 3...Qg3 comes 4.Rxe7+- (1-0). [%csl Gf4][%cal f2f4] }
-1-0
+{ Pinning and winning! Black resigned (1-0). [%csl Gf4][%cal f2f4] } 3... Qg3
+{ Desperation try. } 4. Rxe7 $18
+{ White wins a piece with an easily winning position (1-0). } ) 2. Rxe7 $18
+{ White wins a clean bishop with decisive advantage (1-0). } ) 1... Bxf8
+{ Recapture. } 2. Ne5 $4 { Careless knight move allows checkmate. } 2... Qxg2#
+$1 { Checkmate on g2! } 1-0
 
 
 
@@ -292,18 +347,25 @@ White to move. Find the path to centralization and material gain! [%csl Ge5,Gd8]
 { EXERCISE 8-2 (3 points)
 
 White to move. Centralize your pieces to dominate the position! [%csl Gd4,Ge3][%cal c2d4,d2e3] }
-1. Nd4 $3
+1. Qd3 $2 { Premature queen move is bad. } ( 1. Bb2
+{ Allows Black to swap off the strong knight (1 point). } ) ( 1. Nd4 $3
 { The knight reaches the dream square d4! (3 points). [%csl Gd4][%cal c2d4] }
-1... Rh5 { Black activates the rook on the h-file. } 2. Qd3
+1... Bxb4 { Greedy pawn grab opens lines for White. } ( 1... Rh5
+{ Black activates the rook on the h-file. } 2. Qd3
 { Queen centralization preparing defense and queenside initiative. } 2... Rdh8
 { Black doubles rooks on the h-file. } 3. h3
 { Loft and defense against kingside assault. } 3... g5 { Black pushes pawns. }
 4. Be3 { Bishop develops actively to e3. } 4... g4 { Black pushes. } 5. Nf5 $1
-{ Knight jumps into f5 outpost! [%csl Gf5] } 5... Bb5
-{ Black counter-attacks. } 6. Qa3 { Queen hits a6 and b4. } 6... Qa6
-{ Queen trade offered. } 7. Qxa6 { Trading queens. } 7... Bxa6 { Recapture. }
-8. Nxe7 { Winning the bishop. } 8... Bxf1 { Black takes the exchange. } 9. Rxf1
-$16 { White recaptures with overwhelming positional advantage (1-0). } 1-0
+{ Knight jumps into f5 outpost! [%csl Gf5] } 5... Qd8
+{ Passive queen retreat. } ( 5... Bb5 { Black counter-attacks. } 6. Qa3
+{ Queen hits a6 and b4. } 6... Qa6 { Queen trade offered. } 7. Qxa6
+{ Trading queens. } 7... Bxa6 { Recapture. } 8. Nxe7 { Winning the bishop. }
+8... Bxf1 { Black takes the exchange. } 9. Rxf1 $16
+{ White recaptures with overwhelming positional advantage (1-0). } ) 6. Nxe7
+{ Removing the defender. } 6... Qxe7 { Recapture. } 7. Qd4 $16
+{ Dominating queen centralization. } ) 2. Qd3 $16
+{ White obtains a strong queenside attack. } ) 1... Bb5 $15
+{ Black seizes the initiative (0-1). } 1-0
 
 
 
@@ -326,11 +388,16 @@ $16 { White recaptures with overwhelming positional advantage (1-0). } 1-0
 
 White to move. Strike in the centre to punish Black's backward e6-pawn! [%csl Gg5,Ge6][%cal f3g5,d4e6] }
 1. Ng5 $3 { Attacking the weak e6-pawn! (1 point). [%csl Gg5,Ge6][%cal f3g5] }
-1... Bh6 { Black defends e6. } 2. Ndxe6 $1
+1... c5 { Challenging White's knight. } ( 1... Bh6 { Black defends e6. } 2.
+Ndxe6 $1
 { Liquidating into a dominant central ending! (1 point). [%csl Ge6][%cal d4e6] }
 2... Bxg5 { Bishop trades. } 3. Nxg5 { Recapture. } 3... O-O { Black castles. }
 4. Qd2 { Developing the queen. } 4... Bf5 { Bishop develops. } 5. Rae1 $16
-{ White has clear positional dominance (+-) (1-0). } 1-0
+{ White has clear positional dominance (1-0). } ) 2. Ndxe6
+{ Tactical knight sacrifice. } 2... Bxe6 { Recapture. } 3. Bxf6
+{ Removing the defensive knight. } 3... exf6 { Recapture. } 4. Nxe6
+{ Recapturing on e6. } 4... Qxe6 { Taking with queen falls into a pin. } 5. Re1
+$18 { White wins Black's queen (1-0). } 1-0
 
 
 
@@ -352,16 +419,41 @@ White to move. Strike in the centre to punish Black's backward e6-pawn! [%csl Gg
 { EXERCISE 8-4 (2 points)
 
 White to move. Consolidate your central knight and launch a kingside offensive! [%csl Gf4,Gh5][%cal f2f4,d1h5] }
-1. f4 $3
+1. Qh5 { Premature attack only earns 1 point. } ( 1. Nxg6
+{ Trading the outpost knight only earns 1 point. } ) ( 1. f4 $3
 { Anchoring the e5-knight permanently! (2 points). [%csl Gf4][%cal f2f4] } 1...
-Ndxe5 { Black captures on e5. } 2. fxe5
-{ Opening the f-file with a powerful passed wedge. } 2... Bc8
+c5 { Better counterplay for Black. } ( 1... Ndxe5 { Black captures on e5. } 2.
+fxe5 { Opening the f-file with a powerful passed wedge. } 2... Bc8
 { Bishop retreats. } 3. Qh5 $1
 { Targeting kingside dark squares. [%csl Gh5][%cal d1h5] } 3... Be6
 { Black blocks. } 4. Ne2 $1
 { Knight routes toward f4 and d4. [%cal c3e2,e2f4] } 4... Qd7
-{ Queen develops. } 5. h3 { Preventing Bg4. } 5... Bd8 { Bishop reorganizes. }
-6. Nf4 $16 { Dominating the f4 outpost. [%csl Gf4] } 1-0
+{ Queen develops. } 5. h3 { Preventing Bg4. } 5... c5
+{ Challenging the center immediately is better. } ( 5... Bd8
+{ Bishop reorganizes. } 6. Nf4 $14 { Dominating the f4 outpost. [%csl Gf4] }
+6... Be7 { Bishop returns. } 7. Rf3 { Direct rook lift is also very strong. } (
+7. Rac1 { Developing the queen's rook. } 7... c5
+{ Black strikes at the center. } 8. Rf3 { Rook lift toward the kingside. } 8...
+c4 { Black closes the queenside. } 9. Bb1
+{ Bishop preserves the attacking diagonal. } 9... Rae8 { Rook centralizes. }
+10. Rcf1 { Doubling on the open f-file. } 10... Bd8 { Bishop reorganizes. } 11.
+Nxe6 { Liquidating Black's bishop. } 11... Qxe6 { Queen recaptures. } 12. Bf5
+{ Dominating dark squares. } 12... Qe7 { Queen retreats. } 13. h4
+{ Advancing kingside pawns. } 13... a5 { Queenside counterplay. } 14. e4 $1
+{ Decisive central breakthrough! } 14... Qb7 { Queen retreats. } 15. Qg4
+{ Queen centralizes. } 15... dxe4 { Pawn takes. } 16. Bxe4
+{ Bishop dominates. } 16... Qe7 { Queen moves. } 17. Bd5 $1
+{ Central domination! } 17... Nh8 { Knight flees. } 18. Bxc4 { Winning pawns. }
+18... Qb4 { Counter-attack. } 19. b3 { Solidifying. } 19... b5
+{ Pawn advance. } 20. Be1 { Bishop repositions. } 20... Qa3
+{ Queen infiltrates. } 21. Bxb5 { Winning another pawn. } 21... Re7
+{ Rook defends. } 22. Bc4 { Bishop returns. } 22... Bb6 { Pinning d4. } 23. Kh1
+{ King steps aside. } 23... Qxa2 { Desperation pawn grab. } 24. e6
+{ Pawn push breaks open the king. } 24... f6 { Black blocks. } 25. d5
+{ Passed pawns roll. } 25... Bc5 { Bishop retreats. } 26. Bc3 { Pinning. }
+26... Ng6 { Knight returns. } 27. h5 $18
+{ Total annihilation. Black resigned (1-0). } ) ) ) 2. Qf3 $14
+{ White retains a solid edge. } ) 1-0
 
 
 
@@ -383,10 +475,15 @@ Ndxe5 { Black captures on e5. } 2. fxe5
 { EXERCISE 8-5 (2 points)
 
 Black to move. Find the active central rook move to neutralize White's threats! [%csl Ge6,Gd6][%cal e8e6,e4d6] }
-1... Re6 $3
+1... Rd6 { Less accurate rook centralization (1 point). } ( 1... Re6 $3
 { Decisive rook centralization attacking White's queen! (2 points). [%csl Ge6][%cal e8e6] }
 2. Qc8 { Queen retreats. } 2... Nd6 $18
-{ Dominating the board with an extra piece! (0-1). [%csl Gd6][%cal e4d6] } 0-1
+{ Dominating the board with an extra piece! White resigned (0-1). [%csl Gd6][%cal e4d6] }
+) 2. Rd7 { White counter-attacks. } 2... Rc8 $4
+{ Careless defense falls to queen sacrifice. } ( 2... Rxd3
+{ Black takes the knight. } 3. Rd6 { White captures. } 3... Rxd6
+{ Black recaptures. } 4. Qxe8 $10 { Level endgame (1/2-1/2). } ) 3. Qxc8 $18
+{ White wins (1-0). } 0-1
 
 
 
@@ -408,15 +505,36 @@ Black to move. Find the active central rook move to neutralize White's threats! 
 { EXERCISE 8-6 (2 points)
 
 White to move. Centralize the bishop to dominate the board! [%csl Ge4,Ga8][%cal g2e4,a7a8] }
-1. Be4 $3
+1. Rb7 { Doubling rooks on the 7th rank is playable (1 point). } ( 1. Rb1
+{ Preparing to double rooks (1 point). } ) ( 1. Be4 $3
 { Dominating the central e4-square! (2 points). [%csl Ge4][%cal g2e4] } 1...
 Rd7 { Black challenges the 7th rank. } 2. Ra8 $1
 { Pinning Black's queenside pieces. [%cal a7a8] } 2... Rdd8 { Black defends. }
-3. Rf1 $1 { Controlling the open f-file. [%cal a1f1] } 3... Qd6
-{ Queen retreats. } 4. Rxf8+ { Exchanging rooks. } 4... Rxf8 { Recapture. } 5.
-Kg2 { Consolidating the king. } 5... Qb4 { Black attempts counterplay. } 6. Qd3
+3. Rf1 $1 { Controlling the open f-file. [%cal a1f1] } 3... Qxf1+ $2
+{ Desperation queen sacrifice. } ( 3... Qd6 { Queen retreats. } 4. Rxf8+
+{ Exchanging rooks. } 4... Rxf8 { Recapture. } 5. Kg2
+{ Consolidating the king. } 5... Qb4 { Black attempts counterplay. } 6. Qd3
 { Defending e4 and eyeing the kingside. } 6... Kh8 { King steps aside. } 7. Ra7
-$16 { Infiltrating the 7th rank with decisive advantage (1-0). } 1-0
+{ Infiltrating the 7th rank with decisive advantage. } 7... Qb2+
+{ Counter-check. } 8. Kh3 { King steps to h3. } 8... Qb6 { Queen retreats. } 9.
+Ra8 { Pins the knight. } 9... Rd8 { Rook defends. } 10. Qc4
+{ Dominating queen centralization. } 10... Qxe3 $4
+{ Greedy pawn grab loses instantly. } ( 10... Nd7 { Knight develops. } 11. Qc6
+$1 { Dominating penetration! } 11... Qxc6 $4
+{ Greedy queen trade loses to back-rank mate. } ( 11... Rxa8
+{ Black trades rooks. } 12. Qxa8+ { Check! } 12... Nb8 { Knight blocks. } 13.
+Qd5 { Queen centralizes. } 13... Qc7 { Queen defends. } 14. Bf5 $1
+{ Dominating dark squares! } 14... Nc6 { Knight moves. } 15. Qc4 $1
+{ Pinning the knight! } 15... Qb7 { Better defense. } ( 15... Qd6 $2
+{ Queen moves. } 16. Qf7 $1 { Infiltrating with decisive threat! } 16... Qd8
+{ Queen retreats. } 17. Qg6 $18
+{ Black resigned due to unstoppable mate (1-0). } ) 16. Qe6 { Infiltrating. }
+16... Ne7 { Knight defends. } 17. Qxe5 $14 { White is clearly better. } ) 12.
+Rxd8+ $18 { White checkmates (1-0). } ) 11. Qb4 $18 { White wins (1-0). } ) 4.
+Qxf1 { Recapture. } 4... Rxf1+ { Exchanging rooks. } 5. Kxf1
+{ King recaptures. } 5... Rf8+ { Check. } 6. Ke2 { King steps to safety. } 6...
+Nd7 { Developing the knight. } 7. Ra5 $14 { White has a clear advantage. } )
+1-0
 
 
 
@@ -438,13 +556,22 @@ $16 { Infiltrating the 7th rank with decisive advantage (1-0). } 1-0
 { EXERCISE 8-7 (2 points)
 
 White to move. Restrain Black's queenside and secure the dominant d5-outpost! [%csl Gb5,Gd5][%cal b4b5,e3d5] }
-1. b5 $3
+1. Nd5 { Premature jump allows pawns to drive it away (1 point). } ( 1. Rd5
+{ Rook centralization only gets 1 point. } 1... f4 $10
+{ Black achieves equality (1/2-1/2). } ) ( 1. b5 $3
 { Fixing Black's queenside pawns and securing d5! (2 points). [%csl Gb5,Gd5][%cal b4b5] }
-1... Ne5 { Black centralizes the knight. } 2. Nd5 $16
+1... Ne5 { Black centralizes the knight. } 2. Nd5 $14
 { White plants a knight firmly on d5 with positional dominance. [%csl Gd5][%cal e3d5] }
 2... h6 { Guarding g5. } 3. Ra1 $1 { Controlling the open a-file. [%cal c1a1] }
-3... Rxa1 { Exchanging rooks. } 4. Rxa1 { Recapture. } 4... g4
-{ Black pushes pawns. } 5. f4 $16 { Solidifying central superiority. } 1-0
+3... Rxa1 { Exchanging rooks. } 4. Rxa1 { Recapture. } 4... g4 $2
+{ Black pushes pawns. } 5. f4 $18 { Solidifying central superiority! (1-0). }
+5... Ng6 { Knight retreats. } 6. Ra7 { Infiltrating the 7th rank. } 6... Rf7
+{ Rook defends. } 7. Bd4 { Bishop dominates the long diagonal. } 7... Kh7
+{ King moves. } 8. Ra8 { Dominating the 8th rank. } 8... Rd7 { Rook retreats. }
+9. Bb2 { Bishop repositions. } 9... h5 { Pawn advance. } 10. Qc3
+{ Batteries on the diagonal. } 10... Qf7
+{ Black defends. Position reaches Exercise 8-8. } ) 1... c6
+{ Black repels the knight. } 1-0
 
 
 
@@ -466,14 +593,20 @@ White to move. Restrain Black's queenside and secure the dominant d5-outpost! [%
 { EXERCISE 8-8 (3 points)
 
 White to move. Strike with tactical precision exploiting the d5-outpost! [%csl Ge3,Gf5][%cal d5e3,e3f5] }
-1. Ne3 $3 { Targeting the weak f5-pawn! (3 points). [%csl Ge3,Gf5][%cal d5e3] }
-1... Qf8 { Queen defends. } 2. Nxf5 $1
-{ Winning the pawn with a crushing attack! } 2... d5
+1. Qd3 { Centralizing queen intending e2-e4 earns 2 points. } ( 1. Qd4
+{ Centralizing queen intending e2-e4 earns 2 points. } ) ( 1. Ne3 $3
+{ Targeting the weak f5-pawn! (3 points). [%csl Ge3,Gf5][%cal d5e3] } 1... Qf8
+{ Queen defends. } 2. Nxf5 $1 { Winning the pawn with a crushing attack! } 2...
+Qxf5 { Recapturing the knight. } ( 2... d5
 { Black opens the center in desperation. } 3. cxd5 { Pawn takes back. } 3...
 Qxf5 { Queen takes knight. } 4. Rxd8 $1 { Deflection sacrifice! } 4... Re7
-{ Rook steps aside. } 5. Re8 $18
-{ Infiltrating decisively! 6.e4 Qf7 7.Rh8+ Nxh8 8.Qxh8+ Kg6 9.f5+ Kg5 10.Bc1#. }
-1-0
+{ Rook steps aside. } 5. Re8 $1 { Infiltrating decisively! } 5... Rd7
+{ Rook defends. } 6. e4 { Pawn advance opens the center. } 6... Qf7
+{ Queen moves. } 7. Rh8+ $1 { Rook sacrifice dragging knight away! } 7... Nxh8
+{ Knight takes rook. } 8. Qxh8+ $1 { Queen check! } 8... Kg6 { King moves. } 9.
+f5+ $1 { Pawn check! } 9... Kg5 { King forced forward. } 10. Bc1# $1
+{ Checkmate with the bishop! (1-0). } ) 3. Rxd8 $1 { Deflection sacrifice! }
+3... Rxd8 { Rook recaptures. } 4. Qg7# $1 { Checkmate on g7! } ) 1-0
 
 
 
@@ -496,12 +629,18 @@ Qxf5 { Queen takes knight. } 4. Rxd8 $1 { Deflection sacrifice! } 4... Re7
 
 White to move. Eliminate Black's knight to establish total central dominance on d5! [%csl Gb6,Gd5][%cal e3b6,c3d5] }
 1. Bxb6 $1 { Eliminating the defender of d5! (1 point). [%csl Gb6][%cal e3b6] }
-1... Qxb6 { Queen recaptures. } 2. Nd5 $16
+1... Qxb6 { Queen recaptures. } 2. Nd5 $14
 { The knight lands on d5 with overwhelming authority. [%csl Gd5][%cal c3d5] }
-2... Qd8 { Queen retreats. } 3. f4 $16
+2... Qd8 { Queen retreats. } 3. Nxe7+ $2
+{ Premature trade throws away the advantage. } ( 3. f4 $14
 { White rolls forward on the kingside with decisive advantage. } 3... exf4
-{ Pawn trade. } 4. Qxf4 { Recapture. } 4... Qd7 { Queen steps aside. } 5. Qf5
-$16 { Dominating queen centralization! (1-0). [%csl Gf5] } 1-0
+{ Pawn trade. } 4. Qxf4 { Recapture. } 4... Qd7 { Queen steps aside. } 5. Nf6+
+$6 { Premature jump is less clear. } ( 5. Qf5 $14
+{ Dominating queen centralization! (1-0). [%csl Gf5] } ) 5... gxf6
+{ Black takes. } 6. gxf6 { White takes back. } 6... Kh8 $14
+{ Less clear position. } ) 3... Qxe7 { Recapture. } 4. Qxd6 $4
+{ Greedy capture loses to tactics. } 4... Rcd8 $15
+{ Black wins White's queen (0-1). } 1-0
 
 
 
@@ -523,11 +662,22 @@ $16 { Dominating queen centralization! (1-0). [%csl Gf5] } 1-0
 { EXERCISE 8-10 (2 points)
 
 White to move. Seize the e5-square and trap Black's overextended queen! [%csl Ge5,Gf1][%cal f3e5,d1f1] }
-1. Ne5 $3
+1. Ba5 { Developing the bishop only earns 1 point. } ( 1. Nxe4
+{ Trading knights only earns 1 point. } ) ( 1. Ne5 $3
 { Centralizing the knight on e5! (2 points). Threatens Nxf7. [%csl Ge5][%cal f3e5] }
-1... Nxf2 { Black tries counterplay. } 2. Rdf1 $18
-{ Decisive pin! Black resigned in view of 2...Qxg3 3.Rxf2! (threat Rf3) 3...Qe3 4.Re2 Qf4 5.Nxf7+- (1-0). [%csl Gf1] }
-1-0
+1... Nxg3 { Greedy capture. } ( 1... Nxc3+ { Check. } 2. bxc3 { Recapturing. }
+2... Ng4 { Knight jump. } ( 2... Rg8 { Rook moves. } 3. Nxf7 $14
+{ White has a clear advantage. } ) 3. Nh5 { White attacks. } 3... Qf5
+{ Queen steps aside. } 4. Qxf5 { Trades. } 4... exf5 { Recapture. } 5. Nxf7 $14
+{ White wins the exchange. } ) ( 1... Nxf2 $6 { Black tries counterplay. } 2.
+Rdf1 $18 { Decisive pin! Black resigned (1-0). [%csl Gf1] } 2... Qxg3
+{ Desperation queen capture. } 3. Rxf2 { Recapture with deadly threats! } 3...
+Qe3 { Queen flees. } 4. Re2 { Chasing the queen. } 4... Qf4
+{ Queen steps aside. } 5. Nxf7 $18
+{ White wins a full piece with a completely winning position (1-0). } ) 2. fxg3
+{ White takes back. } 2... Qxg3 { Black takes the pawn. } 3. Rd3
+{ Rook lifts. } 3... Qf4 { Queen flees. } 4. Rf3 { Attacking the queen. } 4...
+Qe4 { Queen steps aside. } 5. Nxf7 $18 { White wins (1-0). } ) 1-0
 
 
 
@@ -551,14 +701,21 @@ White to move. Seize the e5-square and trap Black's overextended queen! [%csl Ge
 White to move. Find the crushing knight sacrifice on the flank to blow open the enemy king! [%csl Ga6,Ge5][%cal c5a6,e4e5] }
 1. Nxa6 $3
 { Crushing sacrifice demolishing Black's king defense! (2 points). [%csl Ga6][%cal c5a6] }
-1... Bxh3 { Desperation counter-attack. } 2. e5 $1
-{ Central pawn push opening the board! [%csl Ge5][%cal e4e5] } 2... Nxe5
-{ Knight takes. } 3. dxe5 { Pawn takes back. } 3... fxe5 { Black recaptures. }
-4. Nc5+ $1 { Discovered check! } 4... Kb8 { King steps to the corner. } 5. gxh3
+1... bxa6 { Accepting the sacrifice loses quickly. } ( 1... Bxh3
+{ Desperation counter-attack. } 2. e5 $1
+{ Central pawn push opening the board! [%csl Ge5][%cal e4e5] } 2... fxe5
+{ Recapturing with the f-pawn. } ( 2... Nxe5 { Knight takes. } 3. dxe5
+{ Pawn takes back. } 3... fxe5 { Black recaptures. } 4. Nc5+ $1
+{ Discovered check! } 4... Kb8 { King steps to the corner. } 5. gxh3
 { Capturing the bishop. } 5... e4 { Black pushes. } 6. Nxe4
 { Knight takes central passed pawn. } 6... Qe7 { Queen steps aside. } 7. Rc3
 { Rook lift with overwhelming attack. } 7... b5 { Pawn thrust. } 8. Qc2 $18
-{ Total dominance (1-0). } 1-0
+{ Total dominance (1-0). } ) 3. Nc5+ { Discovered check! } 3... Kb8
+{ King moves. } 4. Rc3 $18 { Intending Ra3 with unstoppable mate (1-0). } ) 2.
+Rxc6 { White takes the pawn with crushing attack. } 2... Qd7
+{ Queen steps aside. } 3. Rxa6+ { Check! } 3... Kb7 { King moves. } 4. Ra7+
+{ Check! } 4... Kb8 { King moves. } 5. Ra8+ { Check! } 5... Kb7 { King moves. }
+6. Qa6# $1 { Checkmate on a6! } 1-0
 
 
 
@@ -580,12 +737,34 @@ White to move. Find the crushing knight sacrifice on the flank to blow open the 
 { EXERCISE 8-12 (3 points)
 
 Black to move. Find the superb bishop centralization that shuts down White's attack! [%csl Ge4,Gb8][%cal c5e4,a8b8] }
-1... Be4 $3
+1... h6 { Weak flank move only gets 2 points. } ( 1... e4
+{ Advancing the pawn allows counterplay. } 2. Qa1 { Queen infiltrates. } 2...
+Bd4 { Bishop blocks. } 3. Qc1 { White gets strong counterplay. } ) ( 1... Qe4
+{ Centralizing the queen only earns 1 point. } ) ( 1... Be4 $3
 { Magnificent centralizing bishop move dominating the board! (3 points). [%csl Ge4][%cal c5e4] }
-2. Bg4 { White defends. } 2... Rb8 { Contesting the open b-file. } 3. Bd1
+2. Bf5 { Counter-attack on the bishop. } ( 2. Bg4 { White defends. } 2... Rb8
+{ Contesting the open b-file. } 3. Be2 { Retreating the bishop. } ( 3. Bd1
 { Threatening Ba4+. } 3... Kd7 { King moves to safety. } 4. Rf7+ { Check. }
-4... Ke6 $18
-{ White resigned in view of 5.Rxg7 Bxg2+ 6.Kxg2 Rb2+ 7.Kh1 Qd5+-+ (0-1). } 0-1
+4... Ke6 $18 { White resigned (0-1). } 5. Rxg7 { If White takes the pawn... } (
+5. Rf1 { If White retreats the rook... } 5... Rb2
+{ Infiltrating with the rook. } 6. Bg4+ { Counter-check. } 6... Kd5
+{ King invades. } 7. Bf3 { Bishop blocks. } 7... Bxf3 { Trades. } 8. gxf3
+{ Recapture. } 8... Rxa2 $15 { Completely winning endgame for Black (0-1). } )
+5... Bxg2+ { Sacrifice on g2! } 6. Kxg2 { Recapture. } 6... Rb2+
+{ Pinning rook check! } 7. Kh1 { King to corner. } 7... Qd5+ $15
+{ Black wins White's queen (0-1). } ) 3... Bxg2+ $1 { Desperado sacrifice! } 4.
+Kxg2 { Recapture. } 4... Rb2 $15 { Decisive pin wins the queen (0-1). } ) 2...
+Bxf5 { Recapture. } 3. Qxe5+ { Check. } 3... Kd7 { King moves. } 4. Qxg7+
+{ Check. } ( 4. Qxf5+ { Queen trade. } 4... Qxf5 { Recapture. } 5. Rxf5
+{ Rook recaptures. } 5... Kc6 $15 { Black wins the endgame (0-1). } ) 4... Kc6
+{ King marches. } 5. Qf6+ { Check. } 5... Bd6 { Bishop blocks. } 6. Qxf5
+{ Queen takes. } 6... Qxf5 { Queen trades. } 7. Rxf5 { Recapture. } 7... Rb8
+$15 { Black has a completely winning position (0-1). } ) 2. Bxc4
+{ White sacrifices. } 2... Qxc4 { Black captures. } 3. Qxe5+ { Check! } 3...
+Kd7 { King moves. } 4. Qxg7+ { Check! } 4... Kc8 { King moves. } 5. Rc1
+{ Pinning. } 5... Bxg2+ { Desperado check. } 6. Kxg2 { King recaptures. } 6...
+Qg4+ { Counter-check. } 7. Kf1 { King moves. } 7... Qg1+ { Check. } 8. Ke2 $13
+{ Unclear double-edged position. } 0-1
 
 
 
