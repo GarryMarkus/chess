@@ -33,7 +33,7 @@ def build_ch14_theory():
             "White": "A. Hellinger",
             "Black": "C. Mischke",
             "Result": "1/2-1/2",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "14",
             "Section": "Theory",
             "Topic": "The struggle for the open file"
@@ -189,7 +189,7 @@ def build_ch14_theory():
             "Result": "1/2-1/2",
             "FEN": "r3r1k1/pbpn2p1/1p1qpp1p/3p4/3P1P2/2PB1NP1/PPQ2P1P/R3R1K1 w - - 2 17",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "14",
             "Section": "Theory",
             "Topic": "Doubling rooks on the semi-open file"
@@ -258,7 +258,7 @@ def build_ch14_theory():
             "Result": "1/2-1/2",
             "FEN": "r2r1n1k/p1p3p1/1pbq1pBp/3p1P2/3Pp2N/2P1R1P1/PPQ2P1P/4R1K1 w - - 1 23",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "14",
             "Section": "Theory",
             "Topic": "Opening the file with a pawn break"
@@ -295,7 +295,7 @@ def build_ch14_theory():
             "Result": "1/2-1/2",
             "FEN": "r2r3k/p1p3pn/1pbq1pBp/3p1P2/3P3N/2P1RpP1/PP3Q1P/4R1K1 w - - 2 25",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "14",
             "Section": "Theory",
             "Topic": "Controlling the entry square"
@@ -381,7 +381,7 @@ def build_ch14_theory():
             "Result": "1/2-1/2",
             "FEN": "r3r3/p1p3pk/1pbq1p1p/3p1P2/3P3N/2P1RQP1/PP5P/4R1K1 w - - 1 27",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "14",
             "Section": "Theory",
             "Topic": "Challenging rooks on the open file"
@@ -429,7 +429,7 @@ def build_ch14_theory():
             "Result": "1/2-1/2",
             "FEN": "r7/p1pq2pk/1pb2p1p/3p1P1Q/3P3N/2P1R1P1/PP5P/6K1 w - - 1 29",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "14",
             "Section": "Theory",
             "Topic": "Tactical breakthrough to the 7th rank"
@@ -495,7 +495,7 @@ def build_ch14_theory():
             "Result": "0-1",
             "FEN": "2rr1bk1/p4ppp/1p2p3/3q4/1P6/P3P1P1/1B2QP1P/1R2R1K1 b - - 2 23",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "14",
             "Section": "Theory",
             "Topic": "Invasion of the 2nd rank"
@@ -544,7 +544,7 @@ def build_ch14_theory():
             "Result": "0-1",
             "FEN": "3r1bk1/p4ppp/Qp2p3/8/1P1B4/Pq2P1P1/2r2P1P/R3R1K1 b - - 8 26",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "14",
             "Section": "Theory",
             "Topic": "Clearing lines for doubled rooks on the 2nd rank"
@@ -599,7 +599,7 @@ def build_ch14_theory():
             "Result": "0-1",
             "FEN": "5bk1/pQ3ppp/1p2q3/8/1P4P1/P3P1B1/2r2r1P/R3R1K1 b - - 2 30",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "14",
             "Section": "Theory",
             "Topic": "Demolishing the enemy camp with doubled rooks"
@@ -689,7 +689,7 @@ def build_ch14_book_exercises():
             "Result": "1-0",
             "FEN": "3q1rk1/3r1p1p/1p2p1pQ/2p1P3/2P1b3/4P3/1B3PPP/R2R2K1 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "14",
             "Section": "Book Exercises",
             "Topic": "Occupying the outpost"
@@ -747,7 +747,7 @@ def build_ch14_book_exercises():
             "Result": "1-0",
             "FEN": "rnbqrnk1/5p2/p2p1bp1/2pPp3/Q1P1P3/P4NPP/3B4/1R1NRBK1 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "14",
             "Section": "Book Exercises",
             "Topic": "Doubling on the b-file"
@@ -814,7 +814,7 @@ def build_ch14_book_exercises():
             "Result": "0-1",
             "FEN": "2r2rk1/p3bppp/bq2pn2/3p4/1p1P4/4P1P1/PP1N1P1P/R1BQRBK1 b - - 2 17",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "14",
             "Section": "Book Exercises",
             "Topic": "Doubling on the c-file"
@@ -863,7 +863,7 @@ def build_ch14_book_exercises():
             "Result": "1-0",
             "FEN": "r1b2rk1/1p1nqpp1/p3p2p/7n/P1B5/2N1PN2/1P2QPPP/R2R2K1 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "14",
             "Section": "Book Exercises",
             "Topic": "Doubling rooks on the d-file"
@@ -938,7 +938,7 @@ def build_ch14_book_exercises():
             "Result": "1-0",
             "FEN": "3k2rr/1bq2pp1/pn1b4/2pPpPP1/1pP1P1B1/4B3/P2N1K2/2R3QR w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "14",
             "Section": "Book Exercises",
             "Topic": "Profound rook maneuver"
@@ -1033,7 +1033,7 @@ def build_ch14_book_exercises():
             "Result": "1-0",
             "FEN": "r3n1k1/5ppp/1p2p3/p7/1Pr1P3/2P2P2/1B4PP/R2R1K2 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "14",
             "Section": "Book Exercises",
             "Topic": "Invasion of the 7th rank"
@@ -1094,7 +1094,7 @@ def build_ch14_book_exercises():
             "Result": "0-1",
             "FEN": "2r3k1/p4pp1/3q1n1p/2pp1B2/8/1P4P1/P1P2PP1/1R2Q1K1 b - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "14",
             "Section": "Book Exercises",
             "Topic": "Seizing the open file"
@@ -1130,7 +1130,7 @@ def build_ch14_book_exercises():
             "Result": "1-0",
             "FEN": "3qr3/r2n1pk1/p2p2p1/2pPp1P1/b1P1P3/P4QPB/1R3N2/1R4K1 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "14",
             "Section": "Book Exercises",
             "Topic": "Invasion of the 7th rank"
@@ -1207,7 +1207,7 @@ def build_ch14_book_exercises():
             "Result": "1-0",
             "FEN": "r1rq1bk1/1n1b1p1p/3p1np1/1p1Pp3/1Pp1P3/2P1BNNP/R2Q1PP1/1B2R1K1 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "14",
             "Section": "Book Exercises",
             "Topic": "Karpov's immortal outpost maneuver"
@@ -1249,7 +1249,7 @@ def build_ch14_book_exercises():
             "Result": "1-0",
             "FEN": "2rq1rk1/pb1n1p1p/1p2pbp1/8/3PPB2/3B1N2/P3QPPP/2RR2K1 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "14",
             "Section": "Book Exercises",
             "Topic": "Controlling the entry square"
@@ -1331,7 +1331,7 @@ def build_ch14_book_exercises():
             "Result": "1-0",
             "FEN": "3r2k1/p1Rn1pbp/Qp1Bp1p1/4P3/3q4/8/P2N1PPP/6K1 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "14",
             "Section": "Book Exercises",
             "Topic": "Tactical deflection on the 7th rank"
@@ -1368,7 +1368,7 @@ def build_ch14_book_exercises():
             "Result": "1-0",
             "FEN": "r1r1nb2/p4pk1/1p1p1qp1/1P1Pp2p/PQ2P3/4N1P1/4BP1P/R1R3K1 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "14",
             "Section": "Book Exercises",
             "Topic": "Petrosian's iron grip on the outpost"
@@ -1429,7 +1429,7 @@ def build_ch14_book_exercises():
 def build_ch14_lichess_exercises():
     json_path = os.path.join(
         os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
-        "chapters", "Chapter14_Open_files_and_outposts", "lichess_exercises.json"
+        "chapters", "yusupov_fundamentals_1", "Chapter14_Open_files_and_outposts", "lichess_exercises.json"
     )
     return process_lichess_exercises(
         json_path=json_path,
@@ -1449,15 +1449,15 @@ def generate_all_pgn():
     theory, book, lichess = get_all_ch14_games()
     all_g = theory + book + lichess
 
-    ch_pgn_path = "chapters/Chapter14_Open_files_and_outposts/Chapter14_Open_files_and_outposts.pgn"
-    db_pgn_path = "PGN Database/Chapter14_Open_files_and_outposts.pgn"
+    ch_pgn_path = "chapters/yusupov_fundamentals_1/Chapter14_Open_files_and_outposts/Chapter14_Open_files_and_outposts.pgn"
+    db_pgn_path = "PGN Database/yusupov_fundamentals_1/Chapter14_Open_files_and_outposts.pgn"
 
     # Save and lint
     save_pgn_file(all_g, ch_pgn_path, lint=True)
     save_pgn_file(all_g, db_pgn_path, lint=False)
-    save_pgn_file(theory, "PGN Database/modules/Chapter14_Theory.pgn", lint=False)
-    save_pgn_file(book, "PGN Database/modules/Chapter14_Book_Exercises.pgn", lint=False)
-    save_pgn_file(lichess, "PGN Database/modules/Chapter14_Lichess_Exercises.pgn", lint=False)
+    save_pgn_file(theory, "PGN Database/yusupov_fundamentals_1/modules/Chapter14_Theory.pgn", lint=False)
+    save_pgn_file(book, "PGN Database/yusupov_fundamentals_1/modules/Chapter14_Book_Exercises.pgn", lint=False)
+    save_pgn_file(lichess, "PGN Database/yusupov_fundamentals_1/modules/Chapter14_Lichess_Exercises.pgn", lint=False)
 
     print(f"Generated Chapter 14 PGN successfully: {len(all_g)} games total "
           f"({len(theory)} theory, {len(book)} exercises, {len(lichess)} lichess). "

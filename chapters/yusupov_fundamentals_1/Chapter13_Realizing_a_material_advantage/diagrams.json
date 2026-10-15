@@ -1,0 +1,317 @@
+{
+  "13-1": {
+    "title": "Chapter 13: Realizing a Material Advantage - Simplification (Example 1)",
+    "fen": "1r2r1k1/p4pp1/2p4p/2R1P3/4N2q/7P/P5P1/1B3QK1 w - - 0 1",
+    "to_move": "White",
+    "source": "Theory Example",
+    "caption": "Simplification (Example 1)"
+  },
+  "13-2": {
+    "title": "Chapter 13: Realizing a Material Advantage - Trading Queens (Part 1)",
+    "fen": "r3r1k1/Bbp2ppn/3b3p/7q/Q3P3/P1N2N1P/1P3PP1/R3R1K1 w - - 0 1",
+    "to_move": "White",
+    "source": "J. Capablanca -- V. Ragozin",
+    "caption": "Trading Queens (Part 1)"
+  },
+  "13-3": {
+    "title": "Chapter 13: Realizing a Material Advantage - Restricting Counterplay (Part 2)",
+    "fen": "5k2/r1p2pp1/4b2p/8/8/P4N1P/1P3PP1/2R3K1 w - - 0 1",
+    "to_move": "White",
+    "source": "J. Capablanca -- V. Ragozin",
+    "caption": "Restricting Counterplay (Part 2)"
+  },
+  "13-4": {
+    "title": "Chapter 13: Realizing a Material Advantage - Retaining Pawns in Endgames",
+    "fen": "8/2R2pk1/6p1/8/2B1K1P1/8/5r2/8 w - - 0 1",
+    "to_move": "White",
+    "source": "Theoretical Endgame",
+    "caption": "Retaining Pawns in Endgames"
+  },
+  "13-5": {
+    "title": "Chapter 13: Realizing a Material Advantage - Returning Material to Defuse Threats",
+    "fen": "4Q3/5p1k/p2p2pb/5r1N/2P1B3/7P/P3RPK1/1r2n3 w - - 0 1",
+    "to_move": "White",
+    "source": "A. Yusupov -- A. Shirov",
+    "caption": "Returning Material to Defuse Threats"
+  },
+  "13-6": {
+    "title": "Chapter 13: Realizing a Material Advantage - Smyslov's Technique (Part 1)",
+    "fen": "2r2rk1/p4ppp/1p2pn2/4p3/2P1P3/1PN3P1/P2R1PK1/R7 b - - 0 1",
+    "to_move": "Black",
+    "source": "S. Gligoric -- V. Smyslov",
+    "caption": "Smyslov's Technique (Part 1)"
+  },
+  "13-7": {
+    "title": "Chapter 13: Realizing a Material Advantage - Smyslov's Technique (Part 2)",
+    "fen": "2r5/p3kppp/1p2pn2/4p3/2P1P3/1PN2PP1/P2R1K2/8 b - - 2 1",
+    "to_move": "Black",
+    "source": "S. Gligoric -- V. Smyslov",
+    "caption": "Smyslov's Technique (Part 2)"
+  },
+  "13-8": {
+    "title": "Chapter 13: Realizing a Material Advantage - Smyslov's Technique (Part 3)",
+    "fen": "8/p3kp2/1p2p3/4p2p/2PrP1n1/1PN3P1/P3K3/5R2 b - - 7 1",
+    "to_move": "Black",
+    "source": "S. Gligoric -- V. Smyslov",
+    "caption": "Smyslov's Technique (Part 3)"
+  },
+  "13-9": {
+    "title": "Chapter 13: Realizing a Material Advantage - Smyslov's Technique (Part 4)",
+    "fen": "8/p4pk1/1p2p3/4p2p/2PrP1n1/1PNR2P1/P3K3/8 b - - 11 1",
+    "to_move": "Black",
+    "source": "S. Gligoric -- V. Smyslov",
+    "caption": "Smyslov's Technique (Part 4)"
+  },
+  "ex13-1": {
+    "title": "Chapter 13: Realizing a Material Advantage - Exercise 13-1",
+    "fen": "8/2pb1p2/r2k2pp/8/1P1K1P2/P3R2P/4N1P1/8 w - - 0 1",
+    "to_move": "White",
+    "source": "J. Capablanca -- V. Ragozin",
+    "caption": "Exercise 13-1"
+  },
+  "ex13-2": {
+    "title": "Chapter 13: Realizing a Material Advantage - Exercise 13-2",
+    "fen": "8/8/6p1/pp1k1p1p/3p3P/1P4P1/P1R1KP2/3r4 b - - 0 1",
+    "to_move": "Black",
+    "source": "M. Glienke -- A. Yusupov",
+    "caption": "Exercise 13-2"
+  },
+  "ex13-3": {
+    "title": "Chapter 13: Realizing a Material Advantage - Exercise 13-3",
+    "fen": "7k/6p1/7p/4RN1r/5K2/6P1/8/8 w - - 0 1",
+    "to_move": "White",
+    "source": "A. Yusupov -- N. Short",
+    "caption": "Exercise 13-3"
+  },
+  "ex13-4": {
+    "title": "Chapter 13: Realizing a Material Advantage - Exercise 13-4",
+    "fen": "3r3k/7p/1pr2b2/p2p4/8/P6Q/1P5P/5R1K w - - 0 1",
+    "to_move": "White",
+    "source": "A. Yusupov -- N. Short",
+    "caption": "Exercise 13-4"
+  },
+  "ex13-5": {
+    "title": "Chapter 13: Realizing a Material Advantage - Exercise 13-5",
+    "fen": "7k/1b5p/2q3p1/5p2/2P4P/8/1P3Q2/2R3K1 w - - 0 1",
+    "to_move": "White",
+    "source": "Zhuravlev",
+    "caption": "Exercise 13-5"
+  },
+  "ex13-6": {
+    "title": "Chapter 13: Realizing a Material Advantage - Exercise 13-6",
+    "fen": "r5b1/8/2k3pp/1N3p2/1K3P2/P3R2P/6P1/8 w - - 0 1",
+    "to_move": "White",
+    "source": "J. Capablanca -- V. Ragozin",
+    "caption": "Exercise 13-6"
+  },
+  "ex13-7": {
+    "title": "Chapter 13: Realizing a Material Advantage - Exercise 13-7",
+    "fen": "8/k1q2p1p/8/1QN5/8/8/P4PPP/4b1K1 w - - 0 1",
+    "to_move": "White",
+    "source": "A. Yusupov -- G. Timoschenko",
+    "caption": "Exercise 13-7"
+  },
+  "ex13-8": {
+    "title": "Chapter 13: Realizing a Material Advantage - Exercise 13-8",
+    "fen": "8/5p2/4p1p1/3nP1Nk/pr3P2/R2K2P1/8/8 b - - 0 1",
+    "to_move": "Black",
+    "source": "B. Smith -- A. Yusupov",
+    "caption": "Exercise 13-8"
+  },
+  "ex13-9": {
+    "title": "Chapter 13: Realizing a Material Advantage - Exercise 13-9",
+    "fen": "8/5Rbk/4p3/3pP2P/1P5p/3r4/3n4/6RK b - - 0 1",
+    "to_move": "Black",
+    "source": "D. Pirrot -- A. Yusupov",
+    "caption": "Exercise 13-9"
+  },
+  "ex13-10": {
+    "title": "Chapter 13: Realizing a Material Advantage - Exercise 13-10",
+    "fen": "4Q3/4p1k1/4Pb2/5Pp1/8/5qNK/5P2/8 w - - 0 1",
+    "to_move": "White",
+    "source": "A. Yusupov -- I. Nemet",
+    "caption": "Exercise 13-10"
+  },
+  "ex13-11": {
+    "title": "Chapter 13: Realizing a Material Advantage - Exercise 13-11",
+    "fen": "4b1k1/1p3p1p/2r1pp2/p7/1P6/P7/B1n2PPP/2R1R1K1 w - - 0 1",
+    "to_move": "White",
+    "source": "A. Yusupov -- E. Lobron",
+    "caption": "Exercise 13-11"
+  },
+  "ex13-12": {
+    "title": "Chapter 13: Realizing a Material Advantage - Exercise 13-12",
+    "fen": "8/8/8/8/1R1P4/2P2kb1/7r/6K1 b - - 0 1",
+    "to_move": "Black",
+    "source": "S. Djuric -- A. Yusupov",
+    "caption": "Exercise 13-12"
+  },
+  "lic-1": {
+    "title": "Chapter 13: Realizing a Material Advantage - Lichess Exercise 01",
+    "fen": "8/8/8/p6p/P1K2k1P/8/8/8 w - - 6 48",
+    "to_move": "White",
+    "source": "Rating 763",
+    "caption": "Lichess #00aU5 (763)"
+  },
+  "lic-2": {
+    "title": "Chapter 13: Realizing a Material Advantage - Lichess Exercise 02",
+    "fen": "8/8/8/2Pk4/pK4p1/3N4/4bP2/8 w - - 8 60",
+    "to_move": "White",
+    "source": "Rating 777",
+    "caption": "Lichess #00K0G (777)"
+  },
+  "lic-3": {
+    "title": "Chapter 13: Realizing a Material Advantage - Lichess Exercise 03",
+    "fen": "8/8/1p1k1n2/4p2p/1PP2pp1/3K4/3N1PPP/8 w - - 0 38",
+    "to_move": "White",
+    "source": "Rating 799",
+    "caption": "Lichess #00HIV (799)"
+  },
+  "lic-4": {
+    "title": "Chapter 13: Realizing a Material Advantage - Lichess Exercise 04",
+    "fen": "1br3k1/4pp1p/p1N3p1/1p6/8/PP2BN1P/6P1/6K1 w - - 1 28",
+    "to_move": "White",
+    "source": "Rating 853",
+    "caption": "Lichess #00f9k (853)"
+  },
+  "lic-5": {
+    "title": "Chapter 13: Realizing a Material Advantage - Lichess Exercise 05",
+    "fen": "6k1/1p3pp1/pB2q2p/2P1b3/1P6/6QP/4r1P1/3R3K w - - 5 34",
+    "to_move": "White",
+    "source": "Rating 1008",
+    "caption": "Lichess #00Nej (1008)"
+  },
+  "lic-6": {
+    "title": "Chapter 13: Realizing a Material Advantage - Lichess Exercise 06",
+    "fen": "8/8/3q3k/8/4pQ2/4P2P/5pK1/8 b - - 1 42",
+    "to_move": "Black",
+    "source": "Rating 1073",
+    "caption": "Lichess #00eLW (1073)"
+  },
+  "lic-7": {
+    "title": "Chapter 13: Realizing a Material Advantage - Lichess Exercise 07",
+    "fen": "3R4/8/8/KB2b3/1p6/1P2k3/3p4/8 b - - 0 58",
+    "to_move": "Black",
+    "source": "Rating 1110",
+    "caption": "Lichess #000rO (1110)"
+  },
+  "lic-8": {
+    "title": "Chapter 13: Realizing a Material Advantage - Lichess Exercise 08",
+    "fen": "8/6kp/p2P2b1/2p5/2P5/P5P1/2rR1K2/8 w - - 0 41",
+    "to_move": "White",
+    "source": "Rating 1347",
+    "caption": "Lichess #00ir2 (1347)"
+  },
+  "lic-9": {
+    "title": "Chapter 13: Realizing a Material Advantage - Lichess Exercise 09",
+    "fen": "8/8/8/6R1/2pk2P1/1r5P/6K1/8 b - - 1 48",
+    "to_move": "Black",
+    "source": "Rating 1349",
+    "caption": "Lichess #00Dxh (1349)"
+  },
+  "lic-10": {
+    "title": "Chapter 13: Realizing a Material Advantage - Lichess Exercise 10",
+    "fen": "8/5pkp/P5p1/1Q2p3/RP1pP3/8/2rq1PPP/5BK1 b - - 1 36",
+    "to_move": "Black",
+    "source": "Rating 1364",
+    "caption": "Lichess #00fVJ (1364)"
+  },
+  "lic-11": {
+    "title": "Chapter 13: Realizing a Material Advantage - Lichess Exercise 11",
+    "fen": "3r2k1/1b4bR/p2P2p1/3p2N1/2p5/2P2N2/PP6/2K5 w - - 0 29",
+    "to_move": "White",
+    "source": "Rating 1401",
+    "caption": "Lichess #00761 (1401)"
+  },
+  "lic-12": {
+    "title": "Chapter 13: Realizing a Material Advantage - Lichess Exercise 12",
+    "fen": "2b5/2Q2p2/k7/1q2P3/1p6/1N3P2/1PP5/2K5 b - - 0 38",
+    "to_move": "Black",
+    "source": "Rating 1654",
+    "caption": "Lichess #00l0K (1654)"
+  },
+  "lic-13": {
+    "title": "Chapter 13: Realizing a Material Advantage - Lichess Exercise 13",
+    "fen": "4q1r1/k2r1Rp1/ppQ4p/3p4/3P4/2P1P3/PP4P1/2K2R2 b - - 0 35",
+    "to_move": "Black",
+    "source": "Rating 1739",
+    "caption": "Lichess #00awL (1739)"
+  },
+  "lic-14": {
+    "title": "Chapter 13: Realizing a Material Advantage - Lichess Exercise 14",
+    "fen": "8/2p3k1/1p1p2Pn/p2P1K1P/P1P5/1P6/8/8 w - - 3 54",
+    "to_move": "White",
+    "source": "Rating 1739",
+    "caption": "Lichess #00hA5 (1739)"
+  },
+  "lic-15": {
+    "title": "Chapter 13: Realizing a Material Advantage - Lichess Exercise 15",
+    "fen": "8/8/5k1p/6pP/1R4P1/1p2KP2/8/1r6 b - - 0 43",
+    "to_move": "Black",
+    "source": "Rating 1890",
+    "caption": "Lichess #003aS (1890)"
+  },
+  "lic-16": {
+    "title": "Chapter 13: Realizing a Material Advantage - Lichess Exercise 16",
+    "fen": "6k1/7p/6p1/5p2/5PP1/7P/1K6/8 b - - 0 42",
+    "to_move": "Black",
+    "source": "Rating 1912",
+    "caption": "Lichess #00aa9 (1912)"
+  },
+  "lic-17": {
+    "title": "Chapter 13: Realizing a Material Advantage - Lichess Exercise 17",
+    "fen": "7r/pppk4/2pN1r2/8/3P2p1/2P5/PP2RPP1/4R1K1 b - - 0 26",
+    "to_move": "Black",
+    "source": "Rating 1949",
+    "caption": "Lichess #0068D (1949)"
+  },
+  "lic-18": {
+    "title": "Chapter 13: Realizing a Material Advantage - Lichess Exercise 18",
+    "fen": "8/1p3p2/1Pp1k3/p1Pn2p1/P2K3p/7P/4BPP1/8 w - - 2 34",
+    "to_move": "White",
+    "source": "Rating 2001",
+    "caption": "Lichess #00NBR (2001)"
+  },
+  "lic-19": {
+    "title": "Chapter 13: Realizing a Material Advantage - Lichess Exercise 19",
+    "fen": "8/7K/pp3k2/2p4P/P7/2P5/8/8 b - - 1 44",
+    "to_move": "Black",
+    "source": "Rating 2229",
+    "caption": "Lichess #00aNB (2229)"
+  },
+  "lic-20": {
+    "title": "Chapter 13: Realizing a Material Advantage - Lichess Exercise 20",
+    "fen": "8/1pp5/p2p3p/3P1Pk1/P5P1/1P3K1R/8/2r5 b - - 2 39",
+    "to_move": "Black",
+    "source": "Rating 2248",
+    "caption": "Lichess #00FHO (2248)"
+  },
+  "lic-21": {
+    "title": "Chapter 13: Realizing a Material Advantage - Lichess Exercise 21",
+    "fen": "8/8/1R5P/2p5/p1k1pP2/4P3/np1K4/8 b - - 1 48",
+    "to_move": "Black",
+    "source": "Rating 2256",
+    "caption": "Lichess #00U2C (2256)"
+  },
+  "lic-22": {
+    "title": "Chapter 13: Realizing a Material Advantage - Lichess Exercise 22",
+    "fen": "5rk1/pR5p/2r1pBp1/4P3/2b5/3p4/P4PPP/4R1K1 b - - 1 27",
+    "to_move": "Black",
+    "source": "Rating 2272",
+    "caption": "Lichess #00KYC (2272)"
+  },
+  "lic-23": {
+    "title": "Chapter 13: Realizing a Material Advantage - Lichess Exercise 23",
+    "fen": "3r2k1/pp3Rq1/6P1/7Q/8/bP5P/P5P1/7K b - - 2 30",
+    "to_move": "Black",
+    "source": "Rating 2364",
+    "caption": "Lichess #00RvC (2364)"
+  },
+  "lic-24": {
+    "title": "Chapter 13: Realizing a Material Advantage - Lichess Exercise 24",
+    "fen": "8/1pp5/8/PP4p1/3k1pP1/3b4/1b1BB3/5K2 w - - 3 42",
+    "to_move": "White",
+    "source": "Rating 2757",
+    "caption": "Lichess #00jmD (2757)"
+  }
+}

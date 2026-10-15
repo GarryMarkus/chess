@@ -1,6 +1,6 @@
 import json
 
-with open('chapters/Chapter04_Simple_pawn_endings/lichess_exercises.json', 'r', encoding='utf-8') as f:
+with open('chapters/yusupov_fundamentals_1/Chapter04_Simple_pawn_endings/lichess_exercises.json', 'r', encoding='utf-8') as f:
     lichess = json.load(f)
 
 tex_content = r'''\documentclass[12pt,twoside]{article}
@@ -488,7 +488,7 @@ tex_content += r'''\end{description}
 \end{document}
 '''
 
-with open('chapters/Chapter04_Simple_pawn_endings/Chapter04_Simple_pawn_endings.tex', 'w', encoding='utf-8') as f:
+with open('chapters/yusupov_fundamentals_1/Chapter04_Simple_pawn_endings/Chapter04_Simple_pawn_endings.tex', 'w', encoding='utf-8') as f:
     f.write(tex_content)
 
 print('Updated Chapter04_Simple_pawn_endings.tex successfully!')

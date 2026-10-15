@@ -88,6 +88,6 @@ def convert(infile, outfile, topic_name):
     with open(outfile, 'w', encoding='utf-8') as f:
         f.write(out_content)
 
-convert('chapters/Chapter01_Mating_motifs/Chapter01_Mating_motifs.tex', 'test_build/Chapter01_Mating_motifs.tex', 'Chapter 01: Mating motifs')
-convert('chapters/Chapter02_Mating_motifs_2/Chapter02_Mating_motifs_2.tex', 'test_build/Chapter02_Mating_motifs_2.tex', 'Chapter 02: Mating motifs 2')
+convert('chapters/yusupov_fundamentals_1/Chapter01_Mating_motifs/Chapter01_Mating_motifs.tex', 'test_build/Chapter01_Mating_motifs.tex', 'Chapter 01: Mating motifs')
+convert('chapters/yusupov_fundamentals_1/Chapter02_Mating_motifs_2/Chapter02_Mating_motifs_2.tex', 'test_build/Chapter02_Mating_motifs_2.tex', 'Chapter 02: Mating motifs 2')
 print("Conversion complete.")

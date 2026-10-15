@@ -218,7 +218,7 @@ def validate_all():
     else:
         print(f"Validation finished with {errors} errors.")
         
-    out_dir = 'chapters/Chapter07_The_discovered_attack'
+    out_dir = 'chapters/yusupov_fundamentals_1/Chapter07_The_discovered_attack'
     os.makedirs(out_dir, exist_ok=True)
     with open(os.path.join(out_dir, 'diagrams.json'), 'w', encoding='utf-8') as f:
         json.dump(diagrams, f, indent=2)

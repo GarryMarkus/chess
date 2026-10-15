@@ -34,7 +34,7 @@ def is_pure_pawn_endgame(fen):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--db', default='resources/database/lichess_db_puzzle.csv')
-    parser.add_argument('--out', default='chapters/Chapter10_The_opposition/lichess_exercises.json')
+    parser.add_argument('--out', default='chapters/yusupov_fundamentals_1/Chapter10_The_opposition/lichess_exercises.json')
     args = parser.parse_args()
 
     csv.field_size_limit(2147483647)

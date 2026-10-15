@@ -11,10 +11,10 @@ def main():
         config = json.load(f)
 
     # 1. Render theory and book exercises from diagrams.json
-    with open('chapters/Chapter10_The_opposition/diagrams.json', 'r', encoding='utf-8') as f:
+    with open('chapters/yusupov_fundamentals_1/Chapter10_The_opposition/diagrams.json', 'r', encoding='utf-8') as f:
         diagrams = json.load(f)
 
-    out_dir = 'chapters/Chapter10_The_opposition/build/diagrams'
+    out_dir = 'chapters/yusupov_fundamentals_1/Chapter10_The_opposition/build/diagrams'
     os.makedirs(out_dir, exist_ok=True)
 
     for name, data in diagrams.items():
@@ -24,7 +24,7 @@ def main():
         create_board(fen, out_file, config)
 
     # 2. Render lichess exercises
-    with open('chapters/Chapter10_The_opposition/lichess_exercises.json', 'r', encoding='utf-8') as f:
+    with open('chapters/yusupov_fundamentals_1/Chapter10_The_opposition/lichess_exercises.json', 'r', encoding='utf-8') as f:
         lichess = json.load(f)
 
     for idx, p in enumerate(lichess, 1):

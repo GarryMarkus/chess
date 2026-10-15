@@ -1,0 +1,975 @@
+[Event "Chapter 01: 1...d5 with an Early ...e6 - Exercise 01"]
+[Site "San Diego"]
+[Date "2026.10.15"]
+[Round "1.21"]
+[White "White to move"]
+[Black "Lakdawala - Ilfeld, San Francisco 2000"]
+[Result "1-0"]
+[FEN "6r1/1q3pk1/1pR1p3/3p1P2/1P1N2pQ/3P4/1n3P2/6K1 w - - 7 34"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "1"]
+[Section "Book Exercises"]
+[Points "2 points"]
+[PassMark "60%"]
+
+{ EXERCISE 1: WHITE TO MOVE
+
+Title: Lakdawala - Ilfeld, San Francisco 2000
+Target: Demolition of King Shelter
+Pass Mark: 2 points }
+34. Nxe6+
+{ The killer knight sacrifice! White demolishes Black's central shield. } 34...
+fxe6 { Forced capture. } 35. Rxe6
+{ Decisive penetration with unstoppable mating threats on g6 and h6. } 1-0
+
+
+
+[Event "Chapter 01: 1...d5 with an Early ...e6 - Exercise 02"]
+[Site "San Diego"]
+[Date "2026.10.15"]
+[Round "1.22"]
+[White "White to move"]
+[Black "McKenna - MacRae, Coulsdon 2002"]
+[Result "1-0"]
+[FEN "r1bq3r/1p2k1pp/p3pb2/1B1pNp2/3P1PP1/8/PPP1Q1P1/2KR3R w - - 0 19"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "1"]
+[Section "Book Exercises"]
+[Points "1 point"]
+[PassMark "60%"]
+
+{ EXERCISE 2: WHITE TO MOVE
+
+Title: McKenna - MacRae, Coulsdon 2002
+Target: Precise Bishop Retreat
+Pass Mark: 1 point }
+19. Ba4 { The only retreat that maintains attacking tension and controls d7. }
+19... Bxe5 { Black parts with the bishop. } 20. Qxe5
+{ White dominates the dark squares with an overwhelming initiative. } 1-0
+
+
+
+[Event "Chapter 01: 1...d5 with an Early ...e6 - Exercise 03"]
+[Site "San Diego"]
+[Date "2026.10.15"]
+[Round "1.23"]
+[White "White to move"]
+[Black "Prié - Flear, Narbonne Plage 2007"]
+[Result "1-0"]
+[FEN "5qk1/5p1p/4p1pP/4P1B1/1pbrP3/4R1Q1/5PPK/8 w - - 4 47"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "1"]
+[Section "Book Exercises"]
+[Points "1 point"]
+[PassMark "60%"]
+
+{ EXERCISE 3: WHITE TO MOVE
+
+Title: Prié - Flear, Narbonne Plage 2007
+Target: Queen Domination & Back-Rank Threat
+Pass Mark: 1 point }
+47. Qh4 { Threatening Be7 followed by Qf6+ with unstoppable mating nets. }
+47... Qb8 { Black tries to defend the back rank. } 48. f4
+{ White solidifies e5 and leaves Black completely paralyzed. } 1-0
+
+
+
+[Event "Chapter 01: 1...d5 with an Early ...e6 - Exercise 04"]
+[Site "San Diego"]
+[Date "2026.10.15"]
+[Round "1.24"]
+[White "White to move"]
+[Black "Prié - Svetushkin, French League 2009"]
+[Result "1-0"]
+[FEN "r4rk1/pp1b1ppp/2n1p3/2qp4/8/2PBP3/PP1N1PPP/R2QK2R w KQ - 0 13"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "1"]
+[Section "Book Exercises"]
+[Points "2 points"]
+[PassMark "60%"]
+
+{ EXERCISE 4: WHITE TO MOVE
+
+Title: Prié - Svetushkin, French League 2009
+Target: The Immortal Greek Gift Sacrifice
+Pass Mark: 2 points }
+13. Bxh7+
+{ The legendary Greek Gift sacrifice! White shatters Black's king defense. }
+13... Kxh7 { Accepted. } 14. Qh5+ { Checking. } 14... Kg8 { King retreats. }
+15. Ne4
+{ The winning point! White utilizes the lateral pin on d5 to invade with Ng5. }
+1-0
+
+
+
+[Event "Chapter 01: 1...d5 with an Early ...e6 - Exercise 05"]
+[Site "San Diego"]
+[Date "2026.10.15"]
+[Round "1.25"]
+[White "White to move"]
+[Black "Larsen - Garcia Padron, Las Palmas 1976"]
+[Result "1-0"]
+[FEN "2r1brk1/pp2bppp/1q2pn2/n2p4/P2P1B2/2P2N1P/1PBN1PP1/RQ2R1K1 w - - 1 15"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "1"]
+[Section "Book Exercises"]
+[Points "1 point"]
+[PassMark "60%"]
+
+{ EXERCISE 5: WHITE TO MOVE
+
+Title: Larsen - Garcia Padron, Las Palmas 1976
+Target: Larsen's Queenside Clamp
+Pass Mark: 1 point }
+15. b4
+{ Clamping down on the queenside, securing the c4 outpost and dominating the c-file. }
+15... Nc4 { Knight invades. } 16. Nxc4 { Eliminating the knight. } 16... Rxc4
+{ Recapturing. } 1-0
+
+
+
+[Event "Chapter 01: 1...d5 with an Early ...e6 - Exercise 06"]
+[Site "San Diego"]
+[Date "2026.10.15"]
+[Round "1.26"]
+[White "White to move"]
+[Black "Stefanova - Rodriguez Lopez, Mondariz 1999"]
+[Result "1-0"]
+[FEN "r1q1r1k1/p3b2p/bp2pnpB/3p4/3P2P1/2PB1N2/PP5P/RQ3RK1 w - - 2 21"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "1"]
+[Section "Book Exercises"]
+[Points "2 points"]
+[PassMark "60%"]
+
+{ EXERCISE 6: WHITE TO MOVE
+
+Title: Stefanova - Rodriguez Lopez, Mondariz 1999
+Target: Tactical Annihilation of g6
+Pass Mark: 2 points }
+21. Bxg6 { Tearing Black's kingside shelter apart! } 21... Bxf1
+{ Desperation exchange capture. } 22. Bxh7+ { The crushing discovered check. }
+22... Kh8 { Forced. } 23. Ne5 { Unstoppable mate on f7 or g6. } 1-0
+
+
+
+[Event "Chapter 01: 1...d5 with an Early ...e6 - Exercise 07"]
+[Site "San Diego"]
+[Date "2026.10.15"]
+[Round "1.27"]
+[White "White to move"]
+[Black "Bruno - Opacic, Verona 2005"]
+[Result "1-0"]
+[FEN "r1bq1rk1/pp2bppp/2n1p3/2pp4/3P1BnP/2PBPN2/PP1N1PP1/R2QK2R w KQ - 1 9"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "1"]
+[Section "Book Exercises"]
+[Points "2 points"]
+[PassMark "60%"]
+
+{ EXERCISE 7: WHITE TO MOVE
+
+Title: Bruno - Opacic, Verona 2005
+Target: The Classic Greek Gift & Rook Deflection
+Pass Mark: 2 points }
+9. Bxh7+ { Decisive Greek Gift sacrifice! } 9... Kxh7 { Forced. } 10. Ng5+
+{ Double attack on king and g4. } 10... Bxg5 { Capturing. } 11. hxg5+
+{ Discovered check opening the h-file. } 11... Kg6 { King runs. } 12. Qxg4
+{ Winning the piece back with a crushing attack. } 12... Rh8 { Defending. } 13.
+Rh6+ { The killer rook deflection forcing mate! } 1-0
+
+
+
+[Event "Chapter 01: 1...d5 with an Early ...e6 - Exercise 08"]
+[Site "San Diego"]
+[Date "2026.10.15"]
+[Round "1.28"]
+[White "White to move"]
+[Black "Agamaliev - Abbasov, Iranian League 2006"]
+[Result "1-0"]
+[FEN "r1b1r1k1/p1q1bppp/1p4n1/2p1P2Q/3pPP2/3B2B1/PP1N2PP/R4RK1 w - - 3 17"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "1"]
+[Section "Book Exercises"]
+[Points "1 point"]
+[PassMark "60%"]
+
+{ EXERCISE 8: WHITE TO MOVE
+
+Title: Agamaliev - Abbasov, Iranian League 2006
+Target: The Decisive Central Break
+Pass Mark: 1 point }
+17. e6 { The thematic central breakthrough, blowing apart Black's defense. }
+17... Bxe6 { Forced capture. } 18. f5
+{ Pawn fork netting material and decisive attack. } 1-0
+
+
+
+[Event "Chapter 01: 1...d5 with an Early ...e6 - Lichess Exercise 01"]
+[Site "https://lichess.org/training/00ad3"]
+[Date "2026.10.11"]
+[Round "1.51"]
+[White "Black to move"]
+[Black "Puzzle #00ad3"]
+[Result "*"]
+[FEN "2kr3r/ppp2p2/2nb1n1p/4q1p1/Q1N5/2P1B3/PP2NPPP/R4RK1 b - - 3 13"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "1"]
+[Section "Lichess Exercises"]
+[PuzzleId "00ad3"]
+[PuzzleRating "653"]
+[Difficulty "★"]
+[Themes "mateIn1 kingsideAttack mate oneMove middlegame"]
+
+{ Lichess Tactical Exercise #1
+
+Puzzle ID: 00ad3
+Difficulty Rating: 653 (★)
+Themes: mateIn1 kingsideAttack mate oneMove middlegame
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Ge5,Gh2,Rg1][%cal Ge5h2] }
+13... Qxh2# { Checkmate! The king has no escape. [%csl Gh2,Rh2][%cal Ge5h2] } *
+
+
+
+[Event "Chapter 01: 1...d5 with an Early ...e6 - Lichess Exercise 02"]
+[Site "https://lichess.org/training/01k4A"]
+[Date "2026.10.11"]
+[Round "1.52"]
+[White "White to move"]
+[Black "Puzzle #01k4A"]
+[Result "*"]
+[FEN "rnbq1rk1/1pp2ppn/p2pp3/6bQ/2PPP3/2N5/PP1N1PP1/R3KB1R w KQ - 0 11"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "1"]
+[Section "Lichess Exercises"]
+[PuzzleId "01k4A"]
+[PuzzleRating "729"]
+[Difficulty "★"]
+[Themes "opening mateIn1 kingsideAttack mate oneMove"]
+
+{ Lichess Tactical Exercise #2
+
+Puzzle ID: 01k4A
+Difficulty Rating: 729 (★)
+Themes: opening mateIn1 kingsideAttack mate oneMove
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gh5,Gh7,Rg8][%cal Gh5h7] }
+11. Qxh7# { Checkmate! The king has no escape. [%csl Gh7,Rh7][%cal Gh5h7] } *
+
+
+
+[Event "Chapter 01: 1...d5 with an Early ...e6 - Lichess Exercise 03"]
+[Site "https://lichess.org/training/01tbt"]
+[Date "2026.10.11"]
+[Round "1.53"]
+[White "Black to move"]
+[Black "Puzzle #01tbt"]
+[Result "*"]
+[FEN "8/pp1k4/3P2P1/2PK1n2/P5N1/7p/8/8 b - - 4 44"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "1"]
+[Section "Lichess Exercises"]
+[PuzzleId "01tbt"]
+[PuzzleRating "987"]
+[Difficulty "★"]
+[Themes "long knightEndgame promotion endgame crushing advancedPawn sacrifice"]
+
+{ Lichess Tactical Exercise #3
+
+Puzzle ID: 01tbt
+Difficulty Rating: 987 (★)
+Themes: long knightEndgame promotion endgame crushing advancedPawn sacrifice
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gf5,Ge3][%cal Gf5e3] }
+44... Ne3+ { Forcing check! [%csl Ge3][%cal Gf5e3] } 45. Nxe3
+{ [%csl Ge3][%cal Gg4e3] } 45... h2 { [%csl Gh2][%cal Gh3h2] } 46. Kd4
+{ [%csl Gd4][%cal Gd5d4] } 46... h1=Q
+{ Winning material and securing a winning position. [%csl Gh1][%cal Gh2h1] } *
+
+
+
+[Event "Chapter 01: 1...d5 with an Early ...e6 - Lichess Exercise 04"]
+[Site "https://lichess.org/training/0192c"]
+[Date "2026.10.11"]
+[Round "1.54"]
+[White "White to move"]
+[Black "Puzzle #0192c"]
+[Result "*"]
+[FEN "2r3k1/1Q3ppp/2pB4/2Pp1b1n/3p3K/P4P2/6qP/R3R3 w - - 0 25"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "1"]
+[Section "Lichess Exercises"]
+[PuzzleId "0192c"]
+[PuzzleRating "989"]
+[Difficulty "★"]
+[Themes "backRankMate mateIn2 short mate sacrifice middlegame"]
+
+{ Lichess Tactical Exercise #4
+
+Puzzle ID: 0192c
+Difficulty Rating: 989 (★)
+Themes: backRankMate mateIn2 short mate sacrifice middlegame
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gb7,Gc8,Rg8,Re8,Rf8,Rh8][%cal Gb7c8] }
+25. Qxc8+ { Forcing check! [%csl Gc8][%cal Gb7c8] } 25... Bxc8
+{ [%csl Gc8][%cal Gf5c8] } 26. Re8#
+{ Checkmate! The king has no escape. [%csl Ge8,Re8][%cal Ge1e8] } *
+
+
+
+[Event "Chapter 01: 1...d5 with an Early ...e6 - Lichess Exercise 05"]
+[Site "https://lichess.org/training/005nD"]
+[Date "2026.10.11"]
+[Round "1.55"]
+[White "White to move"]
+[Black "Puzzle #005nD"]
+[Result "*"]
+[FEN "3rk2r/2qn2p1/p1Q1p3/3n3p/8/8/PP4PP/5R1K w k - 0 24"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "1"]
+[Section "Lichess Exercises"]
+[PuzzleId "005nD"]
+[PuzzleRating "1119"]
+[Difficulty "★★"]
+[Themes "mateIn2 short mate fork middlegame"]
+
+{ Lichess Tactical Exercise #5
+
+Puzzle ID: 005nD
+Difficulty Rating: 1119 (★★)
+Themes: mateIn2 short mate fork middlegame
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gc6,Ge6,Re8,Rd5,Ra6][%cal Gc6e6,Re6d5,Re6a6] }
+24. Qxe6+ { Forcing check! [%csl Ge6][%cal Gc6e6] } 24... Ne7
+{ [%csl Ge7][%cal Gd5e7] } 25. Qf7#
+{ Checkmate! The king has no escape. [%csl Gf7,Rf7][%cal Ge6f7] } *
+
+
+
+[Event "Chapter 01: 1...d5 with an Early ...e6 - Lichess Exercise 06"]
+[Site "https://lichess.org/training/01DJq"]
+[Date "2026.10.11"]
+[Round "1.56"]
+[White "Black to move"]
+[Black "Puzzle #01DJq"]
+[Result "*"]
+[FEN "8/6p1/5bk1/N6p/8/1P6/6PP/3rRK2 b - - 2 45"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "1"]
+[Section "Lichess Exercises"]
+[PuzzleId "01DJq"]
+[PuzzleRating "1146"]
+[Difficulty "★★"]
+[Themes "long attraction endgame crushing fork"]
+
+{ Lichess Tactical Exercise #6
+
+Puzzle ID: 01DJq
+Difficulty Rating: 1146 (★★)
+Themes: long attraction endgame crushing fork
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gd1,Ge1,Rf1][%cal Gd1e1,Re1f1] }
+45... Rxe1+ { Forcing check! [%csl Ge1][%cal Gd1e1] } 46. Kxe1
+{ [%csl Ge1][%cal Gf1e1] } 46... Bc3+ { Forcing check! [%csl Gc3][%cal Gf6c3] }
+47. Kd1 { [%csl Gd1][%cal Ge1d1] } 47... Bxa5
+{ Winning material and securing a winning position. [%csl Ga5][%cal Gc3a5] } *
+
+
+
+[Event "Chapter 01: 1...d5 with an Early ...e6 - Lichess Exercise 07"]
+[Site "https://lichess.org/training/00Yqb"]
+[Date "2026.10.11"]
+[Round "1.57"]
+[White "Black to move"]
+[Black "Puzzle #00Yqb"]
+[Result "*"]
+[FEN "8/6k1/4p1pq/1p1pPp2/p2P1n2/2P1QNP1/PP3P1P/5K2 b - - 0 39"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "1"]
+[Section "Lichess Exercises"]
+[PuzzleId "00Yqb"]
+[PuzzleRating "1156"]
+[Difficulty "★★"]
+[Themes "endgame fork long crushing"]
+
+{ Lichess Tactical Exercise #7
+
+Puzzle ID: 00Yqb
+Difficulty Rating: 1156 (★★)
+Themes: endgame fork long crushing
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gh6,Gh3,Rf1,Rh2][%cal Gh6h3,Rh3f1,Rh3h2] }
+39... Qh3+ { Forcing check! [%csl Gh3][%cal Gh6h3] } 40. Ke1
+{ [%csl Ge1][%cal Gf1e1] } 40... Ng2+ { Forcing check! [%csl Gg2][%cal Gf4g2] }
+41. Kd2 { [%csl Gd2][%cal Ge1d2] } 41... Nxe3
+{ Winning material and securing a winning position. [%csl Ge3][%cal Gg2e3] } *
+
+
+
+[Event "Chapter 01: 1...d5 with an Early ...e6 - Lichess Exercise 08"]
+[Site "https://lichess.org/training/018ZF"]
+[Date "2026.10.11"]
+[Round "1.58"]
+[White "White to move"]
+[Black "Puzzle #018ZF"]
+[Result "*"]
+[FEN "n1r3k1/7p/2bQ2p1/8/q2PP3/5P2/6PP/2R3K1 w - - 0 41"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "1"]
+[Section "Lichess Exercises"]
+[PuzzleId "018ZF"]
+[PuzzleRating "1254"]
+[Difficulty "★★"]
+[Themes "endgame fork short crushing"]
+
+{ Lichess Tactical Exercise #8
+
+Puzzle ID: 018ZF
+Difficulty Rating: 1254 (★★)
+Themes: endgame fork short crushing
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gd6,Ge6,Re4,Rc6][%cal Gd6e6,Re6e4,Re6c6] }
+41. Qe6+ { Forcing check! [%csl Ge6][%cal Gd6e6] } 41... Kg7
+{ [%csl Gg7][%cal Gg8g7] } 42. Qxc8
+{ Winning material and securing a winning position. [%csl Gc8][%cal Ge6c8] } *
+
+
+
+[Event "Chapter 01: 1...d5 with an Early ...e6 - Lichess Exercise 09"]
+[Site "https://lichess.org/training/00iWt"]
+[Date "2026.10.11"]
+[Round "1.59"]
+[White "White to move"]
+[Black "Puzzle #00iWt"]
+[Result "*"]
+[FEN "8/pk5p/1pp1Q3/8/3R2P1/P1P1K2n/2q2r2/8 w - - 0 36"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "1"]
+[Section "Lichess Exercises"]
+[PuzzleId "00iWt"]
+[PuzzleRating "1561"]
+[Difficulty "★★"]
+[Themes "deflection endgame mate veryLong mateIn4"]
+
+{ Lichess Tactical Exercise #9
+
+Puzzle ID: 00iWt
+Difficulty Rating: 1561 (★★)
+Themes: deflection endgame mate veryLong mateIn4
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gd4,Gd7,Rb7][%cal Gd4d7] }
+36. Rd7+ { Forcing check! [%csl Gd7][%cal Gd4d7] } 36... Ka6
+{ [%csl Ga6][%cal Gb7a6] } 37. Qc4+ { Forcing check! [%csl Gc4][%cal Ge6c4] }
+37... b5 { [%csl Gb5][%cal Gb6b5] } 38. Qxc6+
+{ Forcing check! [%csl Gc6][%cal Gc4c6] } 38... Ka5 { [%csl Ga5][%cal Ga6a5] }
+39. Rxa7# { Checkmate! The king has no escape. [%csl Ga7,Ra7][%cal Gd7a7] } *
+
+
+
+[Event "Chapter 01: 1...d5 with an Early ...e6 - Lichess Exercise 10"]
+[Site "https://lichess.org/training/00wUm"]
+[Date "2026.10.11"]
+[Round "1.60"]
+[White "White to move"]
+[Black "Puzzle #00wUm"]
+[Result "*"]
+[FEN "5rk1/pR1Q1ppp/4N3/3p1n2/8/7P/q4rP1/4R1K1 w - - 0 29"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "1"]
+[Section "Lichess Exercises"]
+[PuzzleId "00wUm"]
+[PuzzleRating "1577"]
+[Difficulty "★★"]
+[Themes "long mate mateIn3 sacrifice middlegame"]
+
+{ Lichess Tactical Exercise #10
+
+Puzzle ID: 00wUm
+Difficulty Rating: 1577 (★★)
+Themes: long mate mateIn3 sacrifice middlegame
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gd7,Gf7,Rg8][%cal Gd7f7] }
+29. Qxf7+ { Forcing check! [%csl Gf7][%cal Gd7f7] } 29... Rxf7
+{ [%csl Gf7][%cal Gf8f7] } 30. Rb8+ { Forcing check! [%csl Gb8][%cal Gb7b8] }
+30... Rf8 { [%csl Gf8][%cal Gf7f8] } 31. Rxf8#
+{ Checkmate! The king has no escape. [%csl Gf8,Rf8][%cal Gb8f8] } *
+
+
+
+[Event "Chapter 01: 1...d5 with an Early ...e6 - Lichess Exercise 11"]
+[Site "https://lichess.org/training/01d2J"]
+[Date "2026.10.11"]
+[Round "1.61"]
+[White "White to move"]
+[Black "Puzzle #01d2J"]
+[Result "*"]
+[FEN "r3r1k1/pp5p/2pq2p1/3nNQ1b/3P4/4pP1P/PP2P1B1/1K1R3R w - - 0 20"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "1"]
+[Section "Lichess Exercises"]
+[PuzzleId "01d2J"]
+[PuzzleRating "1672"]
+[Difficulty "★★"]
+[Themes "clearance veryLong crushing fork sacrifice middlegame"]
+
+{ Lichess Tactical Exercise #11
+
+Puzzle ID: 01d2J
+Difficulty Rating: 1672 (★★)
+Themes: clearance veryLong crushing fork sacrifice middlegame
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gf5,Gf7,Rf3,Rd5][%cal Gf5f7,Rf7f3,Rf7d5] }
+20. Qf7+ { Forcing check! [%csl Gf7][%cal Gf5f7] } 20... Kh8
+{ [%csl Gh8][%cal Gg8h8] } 21. Qxe8+ { Forcing check! [%csl Ge8][%cal Gf7e8] }
+21... Rxe8 { [%csl Ge8][%cal Ga8e8] } 22. Nf7+
+{ Forcing check! [%csl Gf7][%cal Ge5f7] } 22... Kg7 { [%csl Gg7][%cal Gh8g7] }
+23. Nxd6
+{ Winning material and securing a winning position. [%csl Gd6][%cal Gf7d6] } *
+
+
+
+[Event "Chapter 01: 1...d5 with an Early ...e6 - Lichess Exercise 12"]
+[Site "https://lichess.org/training/00jgd"]
+[Date "2026.10.11"]
+[Round "1.62"]
+[White "Black to move"]
+[Black "Puzzle #00jgd"]
+[Result "*"]
+[FEN "8/8/3Q4/8/pn6/k6r/8/2K5 b - - 3 83"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "1"]
+[Section "Lichess Exercises"]
+[PuzzleId "00jgd"]
+[PuzzleRating "1739"]
+[Difficulty "★★★"]
+[Themes "long exposedKing endgame crushing fork"]
+
+{ Lichess Tactical Exercise #12
+
+Puzzle ID: 00jgd
+Difficulty Rating: 1739 (★★★)
+Themes: long exposedKing endgame crushing fork
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gh3,Gc3,Rc1,Ra3][%cal Gh3c3,Rc3c1,Rc3a3] }
+83... Rc3+ { Forcing check! [%csl Gc3][%cal Gh3c3] } 84. Kd2
+{ [%csl Gd2][%cal Gc1d2] } 84... Rd3+ { Forcing check! [%csl Gd3][%cal Gc3d3] }
+85. Qxd3+ { Forcing check! [%csl Gd3][%cal Gd6d3] } 85... Nxd3
+{ Winning material and securing a winning position. [%csl Gd3][%cal Gb4d3] } *
+
+
+
+[Event "Chapter 01: 1...d5 with an Early ...e6 - Lichess Exercise 13"]
+[Site "https://lichess.org/training/00h5T"]
+[Date "2026.10.11"]
+[Round "1.63"]
+[White "White to move"]
+[Black "Puzzle #00h5T"]
+[Result "*"]
+[FEN "1r2r1k1/3p1pb1/p2q3p/1p3Pp1/3p4/P6Q/BPP3PP/4RRK1 w - - 0 24"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "1"]
+[Section "Lichess Exercises"]
+[PuzzleId "00h5T"]
+[PuzzleRating "1795"]
+[Difficulty "★★★"]
+[Themes "master short kingsideAttack crushing middlegame"]
+
+{ Lichess Tactical Exercise #13
+
+Puzzle ID: 00h5T
+Difficulty Rating: 1795 (★★★)
+Themes: master short kingsideAttack crushing middlegame
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Ge1,Ge8][%cal Ge1e8] }
+24. Rxe8+ { Forcing check! [%csl Ge8][%cal Ge1e8] } 24... Rxe8
+{ [%csl Ge8][%cal Gb8e8] } 25. f6
+{ Winning material and securing a winning position. [%csl Gf6][%cal Gf5f6] } *
+
+
+
+[Event "Chapter 01: 1...d5 with an Early ...e6 - Lichess Exercise 14"]
+[Site "https://lichess.org/training/007en"]
+[Date "2026.10.11"]
+[Round "1.64"]
+[White "Black to move"]
+[Black "Puzzle #007en"]
+[Result "*"]
+[FEN "rn3rk1/4pp1p/3p2pB/2q4P/3QP1b1/Pp6/1P2B3/1K1R2NR b - - 0 20"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "1"]
+[Section "Lichess Exercises"]
+[PuzzleId "007en"]
+[PuzzleRating "1795"]
+[Difficulty "★★★"]
+[Themes "long mate mateIn3 queensideAttack sacrifice middlegame"]
+
+{ Lichess Tactical Exercise #14
+
+Puzzle ID: 007en
+Difficulty Rating: 1795 (★★★)
+Themes: long mate mateIn3 queensideAttack sacrifice middlegame
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gc5,Gc2,Rb1][%cal Gc5c2] }
+20... Qc2+ { Forcing check! [%csl Gc2][%cal Gc5c2] } 21. Ka1
+{ [%csl Ga1][%cal Gb1a1] } 21... Rxa3+
+{ Forcing check! [%csl Ga3][%cal Ga8a3] } 22. bxa3 { [%csl Ga3][%cal Gb2a3] }
+22... Qa2# { Checkmate! The king has no escape. [%csl Ga2,Ra2][%cal Gc2a2] } *
+
+
+
+[Event "Chapter 01: 1...d5 with an Early ...e6 - Lichess Exercise 15"]
+[Site "https://lichess.org/training/013zx"]
+[Date "2026.10.11"]
+[Round "1.65"]
+[White "White to move"]
+[Black "Puzzle #013zx"]
+[Result "*"]
+[FEN "1r1q1rk1/1b2bppp/p7/1p2pP2/3pp1Q1/P2P2P1/BPP4P/R1B2RK1 w - - 0 17"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "1"]
+[Section "Lichess Exercises"]
+[PuzzleId "013zx"]
+[PuzzleRating "1842"]
+[Difficulty "★★★"]
+[Themes "pin crushing veryLong sacrifice middlegame"]
+
+{ Lichess Tactical Exercise #15
+
+Puzzle ID: 013zx
+Difficulty Rating: 1842 (★★★)
+Themes: pin crushing veryLong sacrifice middlegame
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gc1,Gh6][%cal Gc1h6] }
+17. Bh6 { [%csl Gh6][%cal Gc1h6] } 17... Bf6 { [%csl Gf6][%cal Ge7f6] } 18.
+Bxg7 { [%csl Gg7][%cal Gh6g7] } 18... Bxg7 { [%csl Gg7][%cal Gf6g7] } 19. f6
+{ [%csl Gf6][%cal Gf5f6] } 19... Qxf6 { [%csl Gf6][%cal Gd8f6] } 20. Rxf6
+{ Winning material and securing a winning position. [%csl Gf6][%cal Gf1f6] } *
+
+
+
+[Event "Chapter 01: 1...d5 with an Early ...e6 - Lichess Exercise 16"]
+[Site "https://lichess.org/training/00Wyh"]
+[Date "2026.10.11"]
+[Round "1.66"]
+[White "White to move"]
+[Black "Puzzle #00Wyh"]
+[Result "*"]
+[FEN "2r5/8/8/pNp1r2p/4NppP/1P1k4/2R2K2/8 w - - 0 43"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "1"]
+[Section "Lichess Exercises"]
+[PuzzleId "00Wyh"]
+[PuzzleRating "1896"]
+[Difficulty "★★★"]
+[Themes "mateIn2 short endgame mate sacrifice"]
+
+{ Lichess Tactical Exercise #16
+
+Puzzle ID: 00Wyh
+Difficulty Rating: 1896 (★★★)
+Themes: mateIn2 short endgame mate sacrifice
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gc2,Gd2,Rd3][%cal Gc2d2] }
+43. Rd2+ { Forcing check! [%csl Gd2][%cal Gc2d2] } 43... Kxe4
+{ [%csl Ge4][%cal Gd3e4] } 44. Nd6#
+{ Checkmate! The king has no escape. [%csl Gd6,Rd6][%cal Gb5d6] } *
+
+
+
+[Event "Chapter 01: 1...d5 with an Early ...e6 - Lichess Exercise 17"]
+[Site "https://lichess.org/training/00UJP"]
+[Date "2026.10.11"]
+[Round "1.67"]
+[White "Black to move"]
+[Black "Puzzle #00UJP"]
+[Result "*"]
+[FEN "1r2q1k1/2R4p/3pNp2/3P4/1p3pbb/1BP5/1P3PPK/Q4R2 b - - 0 28"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "1"]
+[Section "Lichess Exercises"]
+[PuzzleId "00UJP"]
+[PuzzleRating "2114"]
+[Difficulty "★★★"]
+[Themes "middlegame veryLong sacrifice crushing"]
+
+{ Lichess Tactical Exercise #17
+
+Puzzle ID: 00UJP
+Difficulty Rating: 2114 (★★★)
+Themes: middlegame veryLong sacrifice crushing
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gh4,Gg3][%cal Gh4g3] }
+28... Bg3+ { Forcing check! [%csl Gg3][%cal Gh4g3] } 29. Kg1
+{ [%csl Gg1][%cal Gh2g1] } 29... Qh5 { [%csl Gh5][%cal Ge8h5] } 30. Rg7+
+{ Forcing check! [%csl Gg7][%cal Gc7g7] } 30... Kh8 { [%csl Gh8][%cal Gg8h8] }
+31. fxg3 { [%csl Gg3][%cal Gf2g3] } 31... fxg3 { [%csl Gg3][%cal Gf4g3] } 32.
+Rf3 { [%csl Gf3][%cal Gf1f3] } 32... Qh2+
+{ Decisive check winning overwhelming material! [%csl Gh2][%cal Gh5h2] } *
+
+
+
+[Event "Chapter 01: 1...d5 with an Early ...e6 - Lichess Exercise 18"]
+[Site "https://lichess.org/training/00mca"]
+[Date "2026.10.11"]
+[Round "1.68"]
+[White "Black to move"]
+[Black "Puzzle #00mca"]
+[Result "*"]
+[FEN "7Q/p3nkpp/3p2q1/3P4/4P3/B1r2B1b/P4PPP/R4RK1 b - - 0 20"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "1"]
+[Section "Lichess Exercises"]
+[PuzzleId "00mca"]
+[PuzzleRating "2242"]
+[Difficulty "★★★"]
+[Themes "middlegame pin short crushing"]
+
+{ Lichess Tactical Exercise #18
+
+Puzzle ID: 00mca
+Difficulty Rating: 2242 (★★★)
+Themes: middlegame pin short crushing
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gc3,Gf3][%cal Gc3f3] }
+20... Rxf3 { [%csl Gf3][%cal Gc3f3] } 21. g3 { [%csl Gg3][%cal Gg2g3] } 21...
+Rxa3
+{ Winning material and securing a winning position. [%csl Ga3][%cal Gf3a3] } *
+
+
+
+[Event "Chapter 01: 1...d5 with an Early ...e6 - Lichess Exercise 19"]
+[Site "https://lichess.org/training/01W9Q"]
+[Date "2026.10.11"]
+[Round "1.69"]
+[White "White to move"]
+[Black "Puzzle #01W9Q"]
+[Result "*"]
+[FEN "4r1k1/1Q4p1/B4p2/P1Pb2p1/1P2pbP1/7P/5PK1/q7 w - - 0 36"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "1"]
+[Section "Lichess Exercises"]
+[PuzzleId "01W9Q"]
+[PuzzleRating "2273"]
+[Difficulty "★★★"]
+[Themes "endgame veryLong fork crushing"]
+
+{ Lichess Tactical Exercise #19
+
+Puzzle ID: 01W9Q
+Difficulty Rating: 2273 (★★★)
+Themes: endgame veryLong fork crushing
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gb7,Gd5,Re4,Rc5][%cal Gb7d5,Rd5e4,Rd5c5] }
+36. Qxd5+ { Forcing check! [%csl Gd5][%cal Gb7d5] } 36... Kh7
+{ [%csl Gh7][%cal Gg8h7] } 37. Qf7 { [%csl Gf7][%cal Gd5f7] } 37... Qc3
+{ [%csl Gc3][%cal Ga1c3] } 38. Qh5+ { Forcing check! [%csl Gh5][%cal Gf7h5] }
+38... Kg8 { [%csl Gg8][%cal Gh7g8] } 39. Qxe8+
+{ Decisive check winning overwhelming material! [%csl Ge8][%cal Gh5e8] } *
+
+
+
+[Event "Chapter 01: 1...d5 with an Early ...e6 - Lichess Exercise 20"]
+[Site "https://lichess.org/training/00sKJ"]
+[Date "2026.10.11"]
+[Round "1.70"]
+[White "White to move"]
+[Black "Puzzle #00sKJ"]
+[Result "*"]
+[FEN "8/1P2pk2/R2b4/N4pp1/8/3K2P1/1r4P1/8 w - - 3 41"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "1"]
+[Section "Lichess Exercises"]
+[PuzzleId "00sKJ"]
+[PuzzleRating "2331"]
+[Difficulty "★★★"]
+[Themes "endgame veryLong quietMove crushing fork sacrifice"]
+
+{ Lichess Tactical Exercise #20
+
+Puzzle ID: 00sKJ
+Difficulty Rating: 2331 (★★★)
+Themes: endgame veryLong quietMove crushing fork sacrifice
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Ga6,Gd6,Rd3][%cal Ga6d6,Rd6d3] }
+41. Rxd6 { [%csl Gd6][%cal Ga6d6] } 41... exd6 { [%csl Gd6][%cal Ge7d6] } 42.
+Nc6 { [%csl Gc6][%cal Ga5c6] } 42... Rxb7 { [%csl Gb7][%cal Gb2b7] } 43. Nd8+
+{ Forcing check! [%csl Gd8][%cal Gc6d8] } 43... Kf6 { [%csl Gf6][%cal Gf7f6] }
+44. Nxb7
+{ Winning material and securing a winning position. [%csl Gb7][%cal Gd8b7] } *
+
+
+
+[Event "Chapter 01: 1...d5 with an Early ...e6 - Lichess Exercise 21"]
+[Site "https://lichess.org/training/00UQj"]
+[Date "2026.10.11"]
+[Round "1.71"]
+[White "Black to move"]
+[Black "Puzzle #00UQj"]
+[Result "*"]
+[FEN "6r1/pp1qbpk1/8/2pPp1r1/2P1Pp2/P1N2QpR/3B2K1/R7 b - - 1 31"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "1"]
+[Section "Lichess Exercises"]
+[PuzzleId "00UQj"]
+[PuzzleRating "2363"]
+[Difficulty "★★★"]
+[Themes "master short crushing advancedPawn sacrifice middlegame"]
+
+{ Lichess Tactical Exercise #21
+
+Puzzle ID: 00UQj
+Difficulty Rating: 2363 (★★★)
+Themes: master short crushing advancedPawn sacrifice middlegame
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gd7,Gh3][%cal Gd7h3] }
+31... Qxh3+ { Forcing check! [%csl Gh3][%cal Gd7h3] } 32. Kxh3
+{ [%csl Gh3][%cal Gg2h3] } 32... g2
+{ Winning material and securing a winning position. [%csl Gg2][%cal Gg3g2] } *
+
+
+
+[Event "Chapter 01: 1...d5 with an Early ...e6 - Lichess Exercise 22"]
+[Site "https://lichess.org/training/00KNB"]
+[Date "2026.10.11"]
+[Round "1.72"]
+[White "White to move"]
+[Black "Puzzle #00KNB"]
+[Result "*"]
+[FEN "3r2k1/2r2p2/4p2p/4N1pQ/1p3P2/4P3/np3P1P/2q2BRK w - - 2 33"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "1"]
+[Section "Lichess Exercises"]
+[PuzzleId "00KNB"]
+[PuzzleRating "2499"]
+[Difficulty "★★★"]
+[Themes "master pin short kingsideAttack crushing middlegame"]
+
+{ Lichess Tactical Exercise #22
+
+Puzzle ID: 00KNB
+Difficulty Rating: 2499 (★★★)
+Themes: master pin short kingsideAttack crushing middlegame
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gh5,Gh6][%cal Gh5h6] }
+33. Qxh6 { [%csl Gh6][%cal Gh5h6] } 33... b1=Q { [%csl Gb1][%cal Gb2b1] } 34.
+Qxg5+ { Decisive check winning overwhelming material! [%csl Gg5][%cal Gh6g5] }
+*
+
+
+
+[Event "Chapter 01: 1...d5 with an Early ...e6 - Lichess Exercise 23"]
+[Site "https://lichess.org/training/01uWs"]
+[Date "2026.10.11"]
+[Round "1.73"]
+[White "Black to move"]
+[Black "Puzzle #01uWs"]
+[Result "*"]
+[FEN "2kr3r/bpp2pp1/2pqbn2/P6p/1N2P3/2PP3P/4BPP1/R1BQK2R b KQ - 0 14"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "1"]
+[Section "Lichess Exercises"]
+[PuzzleId "01uWs"]
+[PuzzleRating "2568"]
+[Difficulty "★★★"]
+[Themes "long discoveredAttack crushing sacrifice middlegame"]
+
+{ Lichess Tactical Exercise #23
+
+Puzzle ID: 01uWs
+Difficulty Rating: 2568 (★★★)
+Themes: long discoveredAttack crushing sacrifice middlegame
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gf6,Ge4][%cal Gf6e4] }
+14... Nxe4 { [%csl Ge4][%cal Gf6e4] } 15. dxe4 { [%csl Ge4][%cal Gd3e4] } 15...
+Qc5 { [%csl Gc5][%cal Gd6c5] } 16. O-O { [%csl Gg1][%cal Ge1g1] } 16... Rxd1
+{ Winning material and securing a winning position. [%csl Gd1][%cal Gd8d1] } *
+
+
+
+[Event "Chapter 01: 1...d5 with an Early ...e6 - Lichess Exercise 24"]
+[Site "https://lichess.org/training/01QK3"]
+[Date "2026.10.11"]
+[Round "1.74"]
+[White "White to move"]
+[Black "Puzzle #01QK3"]
+[Result "*"]
+[FEN "r4rk1/p4p1p/2p1b2R/2q5/2P2Qp1/8/PP4PP/5R1K w - - 1 24"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "1"]
+[Section "Lichess Exercises"]
+[PuzzleId "01QK3"]
+[PuzzleRating "2572"]
+[Difficulty "★★★"]
+[Themes "middlegame pin long crushing"]
+
+{ Lichess Tactical Exercise #24
+
+Puzzle ID: 01QK3
+Difficulty Rating: 2572 (★★★)
+Themes: middlegame pin long crushing
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gf4,Ge4][%cal Gf4e4] }
+24. Qe4 { [%csl Ge4][%cal Gf4e4] } 24... f5 { [%csl Gf5][%cal Gf7f5] } 25.
+Qxe6+ { Forcing check! [%csl Ge6][%cal Ge4e6] } 25... Rf7
+{ [%csl Gf7][%cal Gf8f7] } 26. Rxh7
+{ Winning material and securing a winning position. [%csl Gh7][%cal Gh6h7] } *
+
+
+

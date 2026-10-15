@@ -7,11 +7,11 @@ def main():
     with open(config_path, 'r', encoding='utf-8') as f:
         config = json.load(f)
 
-    out_dir = 'chapters/Chapter09_Mate_in_two_moves/build/diagrams'
+    out_dir = 'chapters/yusupov_fundamentals_1/Chapter09_Mate_in_two_moves/build/diagrams'
     os.makedirs(out_dir, exist_ok=True)
 
     # 1. Render book diagrams
-    diag_path = 'chapters/Chapter09_Mate_in_two_moves/diagrams.json'
+    diag_path = 'chapters/yusupov_fundamentals_1/Chapter09_Mate_in_two_moves/diagrams.json'
     with open(diag_path, 'r', encoding='utf-8') as f:
         diagrams = json.load(f)
 
@@ -22,7 +22,7 @@ def main():
         print(f'Rendered {name} -> {dest}')
 
     # 2. Render lichess exercises
-    lic_path = 'chapters/Chapter09_Mate_in_two_moves/lichess_exercises.json'
+    lic_path = 'chapters/yusupov_fundamentals_1/Chapter09_Mate_in_two_moves/lichess_exercises.json'
     with open(lic_path, 'r', encoding='utf-8') as f:
         lichess = json.load(f)
 

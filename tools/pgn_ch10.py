@@ -32,7 +32,7 @@ def build_ch10_theory():
             "Result": "1-0",
             "FEN": "8/1k6/1p6/1K6/2P5/8/P7/8 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "10",
             "Section": "Theory",
             "Topic": "Reserve tempi & flanking manoeuvre"
@@ -99,7 +99,7 @@ def build_ch10_theory():
             "Result": "1/2-1/2",
             "FEN": "8/K1k5/1p6/8/P1P5/8/8/8 w - - 0 4",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "10",
             "Section": "Theory",
             "Topic": "Horizontal opposition"
@@ -142,7 +142,7 @@ def build_ch10_theory():
             "Result": "1-0",
             "FEN": "8/8/Kpk5/8/P1P5/8/8/8 b - - 0 3",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "10",
             "Section": "Theory",
             "Topic": "Flanking & Breakthrough"
@@ -183,7 +183,7 @@ def build_ch10_theory():
             "Result": "1-0",
             "FEN": "4k3/8/8/1p5p/1P5P/8/8/4K3 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "10",
             "Section": "Theory",
             "Topic": "Distant opposition & key square e5"
@@ -244,7 +244,7 @@ def build_ch10_theory():
             "Result": "1-0",
             "FEN": "8/8/4k3/1p5p/1P2K2P/8/8/8 b - - 0 3",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "10",
             "Section": "Theory",
             "Topic": "Infiltration via key square e5"
@@ -362,7 +362,7 @@ def build_ch10_theory():
             "Result": "1/2-1/2",
             "FEN": "8/8/8/4p1p1/8/5P2/6K1/3k4 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "10",
             "Section": "Theory",
             "Topic": "Distant horizontal opposition"
@@ -445,7 +445,7 @@ def build_ch10_theory():
             "Result": "1/2-1/2",
             "FEN": "8/8/3k4/8/Pp6/1P6/6K1/8 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "10",
             "Section": "Theory",
             "Topic": "All forms of opposition & corresponding squares"
@@ -545,7 +545,7 @@ def build_ch10_book_exercises():
             "Result": "1/2-1/2",
             "FEN": "8/3k2p1/8/5P2/8/8/8/1K6 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "10",
             "Section": "Book Exercises",
             "Source": "J. Moravec, 1952",
@@ -625,7 +625,7 @@ def build_ch10_book_exercises():
             "Result": "1/2-1/2",
             "FEN": "8/5p2/8/6Pk/5P2/8/8/7K w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "10",
             "Section": "Book Exercises",
             "Source": "H. Mattison, 1918",
@@ -704,7 +704,7 @@ def build_ch10_book_exercises():
             "Result": "1-0",
             "FEN": "8/5k2/3p4/3P4/2P5/6K1/8/8 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "10",
             "Section": "Book Exercises",
             "Source": "I. Dritina, 1907",
@@ -798,7 +798,7 @@ def build_ch10_book_exercises():
             "Result": "1/2-1/2",
             "FEN": "8/6k1/3K1p2/4p1p1/4P1P1/5P2/8/8 b - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "10",
             "Section": "Book Exercises",
             "Source": "Theoretical pawn ending",
@@ -867,7 +867,7 @@ def build_ch10_book_exercises():
             "Result": "1-0",
             "FEN": "8/3k4/6p1/5pPp/3K1P1P/8/8/8 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "10",
             "Section": "Book Exercises",
             "Source": "Theoretical pawn ending",
@@ -921,7 +921,7 @@ def build_ch10_book_exercises():
             "Result": "1-0",
             "FEN": "8/2K3k1/6p1/5p1p/5P1P/6P1/8/8 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "10",
             "Section": "Book Exercises",
             "Source": "Theoretical pawn ending",
@@ -983,7 +983,7 @@ def build_ch10_book_exercises():
             "Result": "1-0",
             "FEN": "8/3k4/4p3/4K3/3P1P2/8/8/8 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "10",
             "Section": "Book Exercises",
             "Source": "Theoretical pawn ending",
@@ -1027,7 +1027,7 @@ def build_ch10_book_exercises():
             "Result": "1/2-1/2",
             "FEN": "8/8/5Kpk/5p2/5P2/6P1/8/8 b - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "10",
             "Section": "Book Exercises",
             "Source": "Theoretical pawn ending",
@@ -1081,7 +1081,7 @@ def build_ch10_book_exercises():
             "Result": "1/2-1/2",
             "FEN": "8/8/8/1p6/1Pk5/1p6/1K6/8 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "10",
             "Section": "Book Exercises",
             "Source": "F. Yates - S. Tartakower, Homburg 1927",
@@ -1143,7 +1143,7 @@ def build_ch10_book_exercises():
             "Result": "1-0",
             "FEN": "5k2/8/3P4/8/6K1/8/8/8 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "10",
             "Section": "Book Exercises",
             "Source": "J. Ban, 1949",
@@ -1197,7 +1197,7 @@ def build_ch10_book_exercises():
             "Result": "1/2-1/2",
             "FEN": "8/8/8/3p2k1/6q1/3R4/8/7K w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "10",
             "Section": "Book Exercises",
             "Source": "H. Cohn, 1927",
@@ -1301,7 +1301,7 @@ def build_ch10_book_exercises():
             "Result": "1/2-1/2",
             "FEN": "8/k1K5/p7/8/1P6/8/8/8 b - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "10",
             "Section": "Book Exercises",
             "Source": "C. Salvioli, 1887",
@@ -1360,7 +1360,7 @@ def build_ch10_book_exercises():
 
 
 def build_ch10_lichess_exercises():
-    json_path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "chapters", "Chapter10_The_opposition", "lichess_exercises.json")
+    json_path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "chapters", "yusupov_fundamentals_1", "Chapter10_The_opposition", "lichess_exercises.json")
     return process_lichess_exercises(
         json_path=json_path,
         chapter_num=10,
@@ -1379,15 +1379,15 @@ def generate_all_pgn():
     theory, book, lichess = get_all_ch10_games()
     all_g = theory + book + lichess
 
-    ch_pgn_path = "chapters/Chapter10_The_opposition/Chapter10_The_opposition.pgn"
-    db_pgn_path = "PGN Database/Chapter10_The_opposition.pgn"
+    ch_pgn_path = "chapters/yusupov_fundamentals_1/Chapter10_The_opposition/Chapter10_The_opposition.pgn"
+    db_pgn_path = "PGN Database/yusupov_fundamentals_1/Chapter10_The_opposition.pgn"
 
     # Save and lint
     save_pgn_file(all_g, ch_pgn_path, lint=True)
     save_pgn_file(all_g, db_pgn_path, lint=False)
-    save_pgn_file(theory, "PGN Database/modules/Chapter10_Theory.pgn", lint=False)
-    save_pgn_file(book, "PGN Database/modules/Chapter10_Book_Exercises.pgn", lint=False)
-    save_pgn_file(lichess, "PGN Database/modules/Chapter10_Lichess_Exercises.pgn", lint=False)
+    save_pgn_file(theory, "PGN Database/yusupov_fundamentals_1/modules/Chapter10_Theory.pgn", lint=False)
+    save_pgn_file(book, "PGN Database/yusupov_fundamentals_1/modules/Chapter10_Book_Exercises.pgn", lint=False)
+    save_pgn_file(lichess, "PGN Database/yusupov_fundamentals_1/modules/Chapter10_Lichess_Exercises.pgn", lint=False)
 
     print(f"Generated Chapter 10 PGN successfully: {len(all_g)} games total "
           f"({len(theory)} theory, {len(book)} exercises, {len(lichess)} lichess). "

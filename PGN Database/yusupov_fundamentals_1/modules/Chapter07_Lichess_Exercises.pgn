@@ -1,0 +1,762 @@
+[Event "Chapter 07: The Discovered Attack - Lichess Exercise 01"]
+[Site "https://lichess.org/training/01vlR"]
+[Date "2026.10.11"]
+[Round "7.51"]
+[White "Black to move"]
+[Black "Puzzle #01vlR"]
+[Result "*"]
+[FEN "1r2k1nr/N3pp1p/6p1/8/8/8/PbP2PPP/1RB1K2R b Kk - 1 14"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "7"]
+[Section "Lichess Exercises"]
+[PuzzleId "01vlR"]
+[PuzzleRating "887"]
+[Difficulty "★"]
+[Themes "crushing discoveredAttack middlegame short"]
+
+{ Lichess Tactical Exercise #1
+
+Puzzle ID: 01vlR
+Difficulty Rating: 887 (★)
+Themes: crushing discoveredAttack middlegame short
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gb2,Gc3][%cal Gb2c3] }
+14... Bc3+ { Forcing check! [%csl Gc3][%cal Gb2c3] } 15. Ke2
+{ [%csl Ge2][%cal Ge1e2] } 15... Rxb1
+{ Winning material and securing a winning position. [%csl Gb1][%cal Gb8b1] } *
+
+
+
+[Event "Chapter 07: The Discovered Attack - Lichess Exercise 02"]
+[Site "https://lichess.org/training/03JOC"]
+[Date "2026.10.11"]
+[Round "7.52"]
+[White "Black to move"]
+[Black "Puzzle #03JOC"]
+[Result "*"]
+[FEN "r2r3k/p1p2ppp/2Qb2q1/2p5/2P1p3/1P2P2P/PB3PP1/R2R2K1 b - - 5 21"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "7"]
+[Section "Lichess Exercises"]
+[PuzzleId "03JOC"]
+[PuzzleRating "1023"]
+[Difficulty "★"]
+[Themes "crushing discoveredAttack middlegame short"]
+
+{ Lichess Tactical Exercise #2
+
+Puzzle ID: 03JOC
+Difficulty Rating: 1023 (★)
+Themes: crushing discoveredAttack middlegame short
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gd6,Gh2][%cal Gd6h2] }
+21... Bh2+ { Forcing check! [%csl Gh2][%cal Gd6h2] } 22. Kxh2
+{ [%csl Gh2][%cal Gg1h2] } 22... Qxc6
+{ Winning material and securing a winning position. [%csl Gc6][%cal Gg6c6] } *
+
+
+
+[Event "Chapter 07: The Discovered Attack - Lichess Exercise 03"]
+[Site "https://lichess.org/training/02yoc"]
+[Date "2026.10.11"]
+[Round "7.53"]
+[White "White to move"]
+[Black "Puzzle #02yoc"]
+[Result "*"]
+[FEN "4k3/7R/1pp3r1/8/Pr5p/1B3K2/1PP5/8 w - - 3 51"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "7"]
+[Section "Lichess Exercises"]
+[PuzzleId "02yoc"]
+[PuzzleRating "1052"]
+[Difficulty "★"]
+[Themes "advantage discoveredAttack discoveredCheck endgame fork master short"]
+
+{ Lichess Tactical Exercise #3
+
+Puzzle ID: 02yoc
+Difficulty Rating: 1052 (★)
+Themes: advantage discoveredAttack discoveredCheck endgame fork master short
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gb3,Gf7,Rg6,Re8][%cal Gb3f7,Rf7g6,Rf7e8] }
+51. Bf7+ { Forcing check! [%csl Gf7][%cal Gb3f7] } 51... Ke7
+{ [%csl Ge7][%cal Ge8e7] } 52. Bxg6+
+{ Decisive check winning overwhelming material! [%csl Gg6][%cal Gf7g6] } *
+
+
+
+[Event "Chapter 07: The Discovered Attack - Lichess Exercise 04"]
+[Site "https://lichess.org/training/033FN"]
+[Date "2026.10.11"]
+[Round "7.54"]
+[White "Black to move"]
+[Black "Puzzle #033FN"]
+[Result "*"]
+[FEN "rn2kb1r/p4ppp/1qp2n2/1p2p2b/1P1pP3/1BPP1P2/PB2N1PP/RN1Q1RK1 b kq - 2 11"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "7"]
+[Section "Lichess Exercises"]
+[PuzzleId "033FN"]
+[PuzzleRating "1059"]
+[Difficulty "★"]
+[Themes "advancedPawn crushing discoveredAttack discoveredCheck opening short"]
+
+{ Lichess Tactical Exercise #4
+
+Puzzle ID: 033FN
+Difficulty Rating: 1059 (★)
+Themes: advancedPawn crushing discoveredAttack discoveredCheck opening short
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gd4,Gc3][%cal Gd4c3] }
+11... dxc3+ { Forcing check! [%csl Gc3][%cal Gd4c3] } 12. Kh1
+{ [%csl Gh1][%cal Gg1h1] } 12... cxb2
+{ Winning material and securing a winning position. [%csl Gb2][%cal Gc3b2] } *
+
+
+
+[Event "Chapter 07: The Discovered Attack - Lichess Exercise 05"]
+[Site "https://lichess.org/training/00UHZ"]
+[Date "2026.10.11"]
+[Round "7.55"]
+[White "White to move"]
+[Black "Puzzle #00UHZ"]
+[Result "*"]
+[FEN "6k1/6p1/pp2np1p/8/2r1NR1P/6P1/1PP5/1K6 w - - 2 33"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "7"]
+[Section "Lichess Exercises"]
+[PuzzleId "00UHZ"]
+[PuzzleRating "1071"]
+[Difficulty "★"]
+[Themes "advantage discoveredAttack endgame short"]
+
+{ Lichess Tactical Exercise #5
+
+Puzzle ID: 00UHZ
+Difficulty Rating: 1071 (★)
+Themes: advantage discoveredAttack endgame short
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Ge4,Gf6][%cal Ge4f6] }
+33. Nxf6+ { Forcing check! [%csl Gf6][%cal Ge4f6] } 33... gxf6
+{ [%csl Gf6][%cal Gg7f6] } 34. Rxc4
+{ Winning material and securing a winning position. [%csl Gc4][%cal Gf4c4] } *
+
+
+
+[Event "Chapter 07: The Discovered Attack - Lichess Exercise 06"]
+[Site "https://lichess.org/training/02DOR"]
+[Date "2026.10.11"]
+[Round "7.56"]
+[White "Black to move"]
+[Black "Puzzle #02DOR"]
+[Result "*"]
+[FEN "3r2k1/7p/3b4/p2Q2q1/P4p2/1PN4P/1P4P1/5RK1 b - - 3 33"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "7"]
+[Section "Lichess Exercises"]
+[PuzzleId "02DOR"]
+[PuzzleRating "1119"]
+[Difficulty "★"]
+[Themes "advantage discoveredAttack endgame long"]
+
+{ Lichess Tactical Exercise #6
+
+Puzzle ID: 02DOR
+Difficulty Rating: 1119 (★)
+Themes: advantage discoveredAttack endgame long
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gg5,Gd5][%cal Gg5d5] }
+33... Qxd5 { [%csl Gd5][%cal Gg5d5] } 34. Nxd5 { [%csl Gd5][%cal Gc3d5] } 34...
+Bc5+ { Forcing check! [%csl Gc5][%cal Gd6c5] } 35. Kh2
+{ [%csl Gh2][%cal Gg1h2] } 35... Rxd5
+{ Winning material and securing a winning position. [%csl Gd5][%cal Gd8d5] } *
+
+
+
+[Event "Chapter 07: The Discovered Attack - Lichess Exercise 07"]
+[Site "https://lichess.org/training/011J1"]
+[Date "2026.10.11"]
+[Round "7.57"]
+[White "Black to move"]
+[Black "Puzzle #011J1"]
+[Result "*"]
+[FEN "4R3/5ppk/7p/2p2q2/1B6/3r2P1/5P1P/1Q4K1 b - - 0 35"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "7"]
+[Section "Lichess Exercises"]
+[PuzzleId "011J1"]
+[PuzzleRating "1210"]
+[Difficulty "★★"]
+[Themes "advantage discoveredAttack endgame short"]
+
+{ Lichess Tactical Exercise #7
+
+Puzzle ID: 011J1
+Difficulty Rating: 1210 (★★)
+Themes: advantage discoveredAttack endgame short
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gd3,Gg3][%cal Gd3g3] }
+35... Rxg3+ { Forcing check! [%csl Gg3][%cal Gd3g3] } 36. fxg3
+{ [%csl Gg3][%cal Gf2g3] } 36... Qxb1+
+{ Decisive check winning overwhelming material! [%csl Gb1][%cal Gf5b1] } *
+
+
+
+[Event "Chapter 07: The Discovered Attack - Lichess Exercise 08"]
+[Site "https://lichess.org/training/03rSW"]
+[Date "2026.10.11"]
+[Round "7.58"]
+[White "Black to move"]
+[Black "Puzzle #03rSW"]
+[Result "*"]
+[FEN "2br3k/p3R1pp/1bp5/4B3/2BnP3/2N5/P2K2PP/8 b - - 6 27"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "7"]
+[Section "Lichess Exercises"]
+[PuzzleId "03rSW"]
+[PuzzleRating "1364"]
+[Difficulty "★★"]
+[Themes "advantage discoveredAttack discoveredCheck master middlegame short"]
+
+{ Lichess Tactical Exercise #8
+
+Puzzle ID: 03rSW
+Difficulty Rating: 1364 (★★)
+Themes: advantage discoveredAttack discoveredCheck master middlegame short
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gd4,Gf5][%cal Gd4f5] }
+27... Nf5+ { Forcing check! [%csl Gf5][%cal Gd4f5] } 28. Kc2
+{ [%csl Gc2][%cal Gd2c2] } 28... Nxe7
+{ Winning material and securing a winning position. [%csl Ge7][%cal Gf5e7] } *
+
+
+
+[Event "Chapter 07: The Discovered Attack - Lichess Exercise 09"]
+[Site "https://lichess.org/training/00Dke"]
+[Date "2026.10.11"]
+[Round "7.59"]
+[White "White to move"]
+[Black "Puzzle #00Dke"]
+[Result "*"]
+[FEN "5bk1/2Q2p1p/5qp1/p7/P1Bp4/1P5P/2r2PP1/3R2K1 w - - 6 28"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "7"]
+[Section "Lichess Exercises"]
+[PuzzleId "00Dke"]
+[PuzzleRating "1498"]
+[Difficulty "★★"]
+[Themes "crushing discoveredAttack endgame master short"]
+
+{ Lichess Tactical Exercise #9
+
+Puzzle ID: 00Dke
+Difficulty Rating: 1498 (★★)
+Themes: crushing discoveredAttack endgame master short
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gc4,Gf7][%cal Gc4f7] }
+28. Bxf7+ { Forcing check! [%csl Gf7][%cal Gc4f7] } 28... Kg7
+{ [%csl Gg7][%cal Gg8g7] } 29. Qxc2
+{ Winning material and securing a winning position. [%csl Gc2][%cal Gc7c2] } *
+
+
+
+[Event "Chapter 07: The Discovered Attack - Lichess Exercise 10"]
+[Site "https://lichess.org/training/00EXS"]
+[Date "2026.10.11"]
+[Round "7.60"]
+[White "Black to move"]
+[Black "Puzzle #00EXS"]
+[Result "*"]
+[FEN "r3r1k1/p2Q1p1p/1p2p1p1/8/1P1P4/P3P3/1B2Nb1q/2KR3R b - - 1 19"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "7"]
+[Section "Lichess Exercises"]
+[PuzzleId "00EXS"]
+[PuzzleRating "1548"]
+[Difficulty "★★"]
+[Themes "advantage discoveredAttack middlegame short"]
+
+{ Lichess Tactical Exercise #10
+
+Puzzle ID: 00EXS
+Difficulty Rating: 1548 (★★)
+Themes: advantage discoveredAttack middlegame short
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gf2,Ge3][%cal Gf2e3] }
+19... Bxe3+ { Forcing check! [%csl Ge3][%cal Gf2e3] } 20. Kb1
+{ [%csl Gb1][%cal Gc1b1] } 20... Qxe2
+{ Winning material and securing a winning position. [%csl Ge2][%cal Gh2e2] } *
+
+
+
+[Event "Chapter 07: The Discovered Attack - Lichess Exercise 11"]
+[Site "https://lichess.org/training/051YJ"]
+[Date "2026.10.11"]
+[Round "7.61"]
+[White "White to move"]
+[Black "Puzzle #051YJ"]
+[Result "*"]
+[FEN "7k/pp2q1p1/1n2p1B1/1b3pp1/1n1P3P/8/PP1K1PP1/1Q5R w - - 0 25"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "7"]
+[Section "Lichess Exercises"]
+[PuzzleId "051YJ"]
+[PuzzleRating "1554"]
+[Difficulty "★★"]
+[Themes "attraction discoveredAttack discoveredCheck kingsideAttack mate mateIn5 middlegame sacrifice veryLong"]
+
+{ Lichess Tactical Exercise #11
+
+Puzzle ID: 051YJ
+Difficulty Rating: 1554 (★★)
+Themes: attraction discoveredAttack discoveredCheck kingsideAttack mate mateIn5 middlegame sacrifice veryLong
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gh4,Gg5,Rh8][%cal Gh4g5] }
+25. hxg5+ { Forcing check! [%csl Gg5][%cal Gh4g5] } 25... Kg8
+{ [%csl Gg8][%cal Gh8g8] } 26. Rh8+ { Forcing check! [%csl Gh8][%cal Gh1h8] }
+26... Kxh8 { [%csl Gh8][%cal Gg8h8] } 27. Qh1+
+{ Forcing check! [%csl Gh1][%cal Gb1h1] } 27... Kg8 { [%csl Gg8][%cal Gh8g8] }
+28. Qh7+ { Forcing check! [%csl Gh7][%cal Gh1h7] } 28... Kf8
+{ [%csl Gf8][%cal Gg8f8] } 29. Qh8#
+{ Checkmate! The king has no escape. [%csl Gh8,Rh8][%cal Gh7h8] } *
+
+
+
+[Event "Chapter 07: The Discovered Attack - Lichess Exercise 12"]
+[Site "https://lichess.org/training/019Oa"]
+[Date "2026.10.11"]
+[Round "7.62"]
+[White "Black to move"]
+[Black "Puzzle #019Oa"]
+[Result "*"]
+[FEN "3q4/5kpQ/p1p5/1p1n4/2p3P1/P6P/1PPB4/1K6 b - - 0 33"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "7"]
+[Section "Lichess Exercises"]
+[PuzzleId "019Oa"]
+[PuzzleRating "1565"]
+[Difficulty "★★"]
+[Themes "advantage discoveredAttack endgame short"]
+
+{ Lichess Tactical Exercise #12
+
+Puzzle ID: 019Oa
+Difficulty Rating: 1565 (★★)
+Themes: advantage discoveredAttack endgame short
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gd5,Gf6][%cal Gd5f6] }
+33... Nf6 { [%csl Gf6][%cal Gd5f6] } 34. Qf5 { [%csl Gf5][%cal Gh7f5] } 34...
+Qxd2
+{ Winning material and securing a winning position. [%csl Gd2][%cal Gd8d2] } *
+
+
+
+[Event "Chapter 07: The Discovered Attack - Lichess Exercise 13"]
+[Site "https://lichess.org/training/01Cb9"]
+[Date "2026.10.11"]
+[Round "7.63"]
+[White "Black to move"]
+[Black "Puzzle #01Cb9"]
+[Result "*"]
+[FEN "4r2k/p3q1p1/7p/2R5/2PpN3/6P1/4Q2P/6K1 b - - 0 39"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "7"]
+[Section "Lichess Exercises"]
+[PuzzleId "01Cb9"]
+[PuzzleRating "1730"]
+[Difficulty "★★★"]
+[Themes "crushing discoveredAttack endgame master short"]
+
+{ Lichess Tactical Exercise #13
+
+Puzzle ID: 01Cb9
+Difficulty Rating: 1730 (★★★)
+Themes: crushing discoveredAttack endgame master short
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Ge7,Gc5][%cal Ge7c5] }
+39... Qxc5 { [%csl Gc5][%cal Ge7c5] } 40. Nxc5 { [%csl Gc5][%cal Ge4c5] } 40...
+Rxe2
+{ Winning material and securing a winning position. [%csl Ge2][%cal Ge8e2] } *
+
+
+
+[Event "Chapter 07: The Discovered Attack - Lichess Exercise 14"]
+[Site "https://lichess.org/training/06Ees"]
+[Date "2026.10.11"]
+[Round "7.64"]
+[White "Black to move"]
+[Black "Puzzle #06Ees"]
+[Result "*"]
+[FEN "rb2Q3/p5Bk/1p2p3/2pq1r2/3pN3/P2P3P/1Pn3P1/1R3RK1 b - - 0 21"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "7"]
+[Section "Lichess Exercises"]
+[PuzzleId "06Ees"]
+[PuzzleRating "1763"]
+[Difficulty "★★★"]
+[Themes "crushing discoveredAttack middlegame short"]
+
+{ Lichess Tactical Exercise #14
+
+Puzzle ID: 06Ees
+Difficulty Rating: 1763 (★★★)
+Themes: crushing discoveredAttack middlegame short
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gb8,Gh2][%cal Gb8h2] }
+21... Bh2+ { Forcing check! [%csl Gh2][%cal Gb8h2] } 22. Kxh2
+{ [%csl Gh2][%cal Gg1h2] } 22... Rxe8
+{ Winning material and securing a winning position. [%csl Ge8][%cal Ga8e8] } *
+
+
+
+[Event "Chapter 07: The Discovered Attack - Lichess Exercise 15"]
+[Site "https://lichess.org/training/06rX7"]
+[Date "2026.10.11"]
+[Round "7.65"]
+[White "Black to move"]
+[Black "Puzzle #06rX7"]
+[Result "*"]
+[FEN "r6r/1pN1kppp/p4n2/4p3/Q2nq1b1/2P1B3/PP3PPP/2R1KB1R b K - 2 15"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "7"]
+[Section "Lichess Exercises"]
+[PuzzleId "06rX7"]
+[PuzzleRating "1806"]
+[Difficulty "★★★"]
+[Themes "crushing discoveredAttack middlegame short"]
+
+{ Lichess Tactical Exercise #15
+
+Puzzle ID: 06rX7
+Difficulty Rating: 1806 (★★★)
+Themes: crushing discoveredAttack middlegame short
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gd4,Gf3][%cal Gd4f3] }
+15... Nf3+ { Forcing check! [%csl Gf3][%cal Gd4f3] } 16. gxf3
+{ [%csl Gf3][%cal Gg2f3] } 16... Qxa4
+{ Winning material and securing a winning position. [%csl Ga4][%cal Ge4a4] } *
+
+
+
+[Event "Chapter 07: The Discovered Attack - Lichess Exercise 16"]
+[Site "https://lichess.org/training/02yeg"]
+[Date "2026.10.11"]
+[Round "7.66"]
+[White "White to move"]
+[Black "Puzzle #02yeg"]
+[Result "*"]
+[FEN "r4rk1/p1npqppp/b1n1p3/4P3/1p2N3/3Q1N2/PPB2PPP/R2R2K1 w - - 0 18"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "7"]
+[Section "Lichess Exercises"]
+[PuzzleId "02yeg"]
+[PuzzleRating "1807"]
+[Difficulty "★★★"]
+[Themes "discoveredAttack kingsideAttack mate mateIn2 middlegame sacrifice short"]
+
+{ Lichess Tactical Exercise #16
+
+Puzzle ID: 02yeg
+Difficulty Rating: 1807 (★★★)
+Themes: discoveredAttack kingsideAttack mate mateIn2 middlegame sacrifice short
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Ge4,Gf6,Rg8][%cal Ge4f6] }
+18. Nf6+ { Forcing check! [%csl Gf6][%cal Ge4f6] } 18... gxf6
+{ [%csl Gf6][%cal Gg7f6] } 19. Qxh7#
+{ Checkmate! The king has no escape. [%csl Gh7,Rh7][%cal Gd3h7] } *
+
+
+
+[Event "Chapter 07: The Discovered Attack - Lichess Exercise 17"]
+[Site "https://lichess.org/training/00IYg"]
+[Date "2026.10.11"]
+[Round "7.67"]
+[White "White to move"]
+[Black "Puzzle #00IYg"]
+[Result "*"]
+[FEN "r1b2r2/pp2n1p1/1qn1ppk1/3pP1N1/3P3P/P7/1P1Q1PP1/RN2K2R w KQ - 0 14"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "7"]
+[Section "Lichess Exercises"]
+[PuzzleId "00IYg"]
+[PuzzleRating "1885"]
+[Difficulty "★★★"]
+[Themes "advantage discoveredAttack discoveredCheck long middlegame"]
+
+{ Lichess Tactical Exercise #17
+
+Puzzle ID: 00IYg
+Difficulty Rating: 1885 (★★★)
+Themes: advantage discoveredAttack discoveredCheck long middlegame
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gh4,Gh5][%cal Gh4h5] }
+14. h5+ { Forcing check! [%csl Gh5][%cal Gh4h5] } 14... Kh6
+{ [%csl Gh6][%cal Gg6h6] } 15. Nxe6+ { Forcing check! [%csl Ge6][%cal Gg5e6] }
+15... Kh7 { [%csl Gh7][%cal Gh6h7] } 16. Nxf8+
+{ Decisive check winning overwhelming material! [%csl Gf8][%cal Ge6f8] } *
+
+
+
+[Event "Chapter 07: The Discovered Attack - Lichess Exercise 18"]
+[Site "https://lichess.org/training/02u8i"]
+[Date "2026.10.11"]
+[Round "7.68"]
+[White "White to move"]
+[Black "Puzzle #02u8i"]
+[Result "*"]
+[FEN "5r2/2q1Qpk1/6p1/1p1p1bNn/3P3P/pPr2P2/P3N3/K2R2R1 w - - 4 28"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "7"]
+[Section "Lichess Exercises"]
+[PuzzleId "02u8i"]
+[PuzzleRating "2163"]
+[Difficulty "★★★"]
+[Themes "attraction crushing deflection discoveredAttack master middlegame pin sacrifice veryLong"]
+
+{ Lichess Tactical Exercise #18
+
+Puzzle ID: 02u8i
+Difficulty Rating: 2163 (★★★)
+Themes: attraction crushing deflection discoveredAttack master middlegame pin sacrifice veryLong
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gg5,Ge6][%cal Gg5e6] }
+28. Ne6+ { Forcing check! [%csl Ge6][%cal Gg5e6] } 28... Bxe6
+{ [%csl Ge6][%cal Gf5e6] } 29. Rxg6+ { Forcing check! [%csl Gg6][%cal Gg1g6] }
+29... Kh7 { [%csl Gh7][%cal Gg7h7] } 30. Rh6+
+{ Forcing check! [%csl Gh6][%cal Gg6h6] } 30... Kxh6 { [%csl Gh6][%cal Gh7h6] }
+31. Qg5+ { Forcing check! [%csl Gg5][%cal Ge7g5] } 31... Kh7
+{ [%csl Gh7][%cal Gh6h7] } 32. Qxh5+
+{ Decisive check winning overwhelming material! [%csl Gh5][%cal Gg5h5] } *
+
+
+
+[Event "Chapter 07: The Discovered Attack - Lichess Exercise 19"]
+[Site "https://lichess.org/training/02vxV"]
+[Date "2026.10.11"]
+[Round "7.69"]
+[White "White to move"]
+[Black "Puzzle #02vxV"]
+[Result "*"]
+[FEN "r2qr3/pb3kp1/np2p2p/2p1P3/2P5/P2Bn3/1PQ2PPP/3R1RK1 w - - 0 17"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "7"]
+[Section "Lichess Exercises"]
+[PuzzleId "02vxV"]
+[PuzzleRating "2270"]
+[Difficulty "★★★"]
+[Themes "crushing discoveredAttack discoveredCheck long middlegame"]
+
+{ Lichess Tactical Exercise #19
+
+Puzzle ID: 02vxV
+Difficulty Rating: 2270 (★★★)
+Themes: crushing discoveredAttack discoveredCheck long middlegame
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gf2,Ge3][%cal Gf2e3] }
+17. fxe3+ { Forcing check! [%csl Ge3][%cal Gf2e3] } 17... Kg8
+{ [%csl Gg8][%cal Gf7g8] } 18. Bh7+ { Forcing check! [%csl Gh7][%cal Gd3h7] }
+18... Kh8 { [%csl Gh8][%cal Gg8h8] } 19. Rxd8
+{ Winning material and securing a winning position. [%csl Gd8][%cal Gd1d8] } *
+
+
+
+[Event "Chapter 07: The Discovered Attack - Lichess Exercise 20"]
+[Site "https://lichess.org/training/02fjz"]
+[Date "2026.10.11"]
+[Round "7.70"]
+[White "White to move"]
+[Black "Puzzle #02fjz"]
+[Result "*"]
+[FEN "3r1rk1/pp3p1p/5p2/1q3B1Q/8/1P2p3/P4PPP/2R2K2 w - - 2 23"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "7"]
+[Section "Lichess Exercises"]
+[PuzzleId "02fjz"]
+[PuzzleRating "2321"]
+[Difficulty "★★★"]
+[Themes "advantage defensiveMove discoveredAttack endgame long"]
+
+{ Lichess Tactical Exercise #20
+
+Puzzle ID: 02fjz
+Difficulty Rating: 2321 (★★★)
+Themes: advantage defensiveMove discoveredAttack endgame long
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gf1,Gg1][%cal Gf1g1] }
+23. Kg1 { [%csl Gg1][%cal Gf1g1] } 23... Rfe8 { [%csl Ge8][%cal Gf8e8] } 24.
+Bxh7+ { Forcing check! [%csl Gh7][%cal Gf5h7] } 24... Kg7
+{ [%csl Gg7][%cal Gg8g7] } 25. Qxb5
+{ Winning material and securing a winning position. [%csl Gb5][%cal Gh5b5] } *
+
+
+
+[Event "Chapter 07: The Discovered Attack - Lichess Exercise 21"]
+[Site "https://lichess.org/training/08MbC"]
+[Date "2026.10.11"]
+[Round "7.71"]
+[White "White to move"]
+[Black "Puzzle #08MbC"]
+[Result "*"]
+[FEN "8/5pk1/6q1/1p1pPRp1/1P1B3p/2P4P/6PK/8 w - - 1 50"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "7"]
+[Section "Lichess Exercises"]
+[PuzzleId "08MbC"]
+[PuzzleRating "2369"]
+[Difficulty "★★★"]
+[Themes "advancedPawn advantage discoveredAttack discoveredCheck endgame long master promotion"]
+
+{ Lichess Tactical Exercise #21
+
+Puzzle ID: 08MbC
+Difficulty Rating: 2369 (★★★)
+Themes: advancedPawn advantage discoveredAttack discoveredCheck endgame long master promotion
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Ge5,Ge6][%cal Ge5e6] }
+50. e6+ { Forcing check! [%csl Ge6][%cal Ge5e6] } 50... f6
+{ [%csl Gf6][%cal Gf7f6] } 51. e7 { [%csl Ge7][%cal Ge6e7] } 51... Qxf5
+{ [%csl Gf5][%cal Gg6f5] } 52. e8=Q
+{ Winning material and securing a winning position. [%csl Ge8][%cal Ge7e8] } *
+
+
+
+[Event "Chapter 07: The Discovered Attack - Lichess Exercise 22"]
+[Site "https://lichess.org/training/0618g"]
+[Date "2026.10.11"]
+[Round "7.72"]
+[White "Black to move"]
+[Black "Puzzle #0618g"]
+[Result "*"]
+[FEN "1r1q1r1k/b1p3pp/p7/4pb2/2PnB3/2NP2P1/PP5P/R1BQ1R1K b - - 1 17"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "7"]
+[Section "Lichess Exercises"]
+[PuzzleId "0618g"]
+[PuzzleRating "2396"]
+[Difficulty "★★★"]
+[Themes "advantage deflection discoveredAttack kingsideAttack master middlegame short"]
+
+{ Lichess Tactical Exercise #22
+
+Puzzle ID: 0618g
+Difficulty Rating: 2396 (★★★)
+Themes: advantage deflection discoveredAttack kingsideAttack master middlegame short
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gf5,Gg4][%cal Gf5g4] }
+17... Bg4 { [%csl Gg4][%cal Gf5g4] } 18. Qxg4 { [%csl Gg4][%cal Gd1g4] } 18...
+Rxf1+ { Decisive check winning overwhelming material! [%csl Gf1][%cal Gf8f1] }
+*
+
+
+
+[Event "Chapter 07: The Discovered Attack - Lichess Exercise 23"]
+[Site "https://lichess.org/training/03zQT"]
+[Date "2026.10.11"]
+[Round "7.73"]
+[White "Black to move"]
+[Black "Puzzle #03zQT"]
+[Result "*"]
+[FEN "B4rk1/2ppqppp/8/p1p5/Q7/2P5/P1P2PPP/R1B2bK1 b - - 0 15"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "7"]
+[Section "Lichess Exercises"]
+[PuzzleId "03zQT"]
+[PuzzleRating "2398"]
+[Difficulty "★★★"]
+[Themes "crushing discoveredAttack discoveredCheck middlegame sacrifice veryLong"]
+
+{ Lichess Tactical Exercise #23
+
+Puzzle ID: 03zQT
+Difficulty Rating: 2398 (★★★)
+Themes: crushing discoveredAttack discoveredCheck middlegame sacrifice veryLong
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Ge7,Ge1][%cal Ge7e1] }
+15... Qe1 { [%csl Ge1][%cal Ge7e1] } 16. Bb2 { [%csl Gb2][%cal Gc1b2] } 16...
+Re8 { [%csl Ge8][%cal Gf8e8] } 17. Rxe1 { [%csl Ge1][%cal Ga1e1] } 17... Rxe1
+{ [%csl Ge1][%cal Ge8e1] } 18. f3 { [%csl Gf3][%cal Gf2f3] } 18... Bb5+
+{ Forcing check! [%csl Gb5][%cal Gf1b5] } 19. Kf2 { [%csl Gf2][%cal Gg1f2] }
+19... Rf1+ { Forcing check! [%csl Gf1][%cal Ge1f1] } 20. Ke3
+{ [%csl Ge3][%cal Gf2e3] } 20... Bxa4
+{ Winning material and securing a winning position. [%csl Ga4][%cal Gb5a4] } *
+
+
+
+[Event "Chapter 07: The Discovered Attack - Lichess Exercise 24"]
+[Site "https://lichess.org/training/06fZA"]
+[Date "2026.10.11"]
+[Round "7.74"]
+[White "White to move"]
+[Black "Puzzle #06fZA"]
+[Result "*"]
+[FEN "2kr2r1/2p2p2/3ppq2/R2b4/1QP1P1np/8/4BPPB/1R4K1 w - - 0 24"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "7"]
+[Section "Lichess Exercises"]
+[PuzzleId "06fZA"]
+[PuzzleRating "2762"]
+[Difficulty "★★★"]
+[Themes "crushing discoveredAttack middlegame sacrifice veryLong"]
+
+{ Lichess Tactical Exercise #24
+
+Puzzle ID: 06fZA
+Difficulty Rating: 2762 (★★★)
+Themes: crushing discoveredAttack middlegame sacrifice veryLong
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Ge2,Gg4][%cal Ge2g4] }
+24. Bxg4 { [%csl Gg4][%cal Ge2g4] } 24... Bxe4 { [%csl Ge4][%cal Gd5e4] } 25.
+c5 { [%csl Gc5][%cal Gc4c5] } 25... Rxg4 { [%csl Gg4][%cal Gg8g4] } 26. Qxe4
+{ [%csl Ge4][%cal Gb4e4] } 26... Rxe4 { [%csl Ge4][%cal Gg4e4] } 27. c6
+{ Winning material and securing a winning position. [%csl Gc6][%cal Gc5c6] } *
+
+
+

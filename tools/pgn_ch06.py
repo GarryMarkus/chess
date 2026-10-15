@@ -31,7 +31,7 @@ def build_ch06_theory():
             "Result": "1-0",
             "FEN": "6b1/5p2/2B2K2/7k/8/6P1/8/8 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "6",
             "Section": "Theory",
             "Topic": "Relative strength of the pieces"
@@ -90,7 +90,7 @@ def build_ch06_theory():
             "Result": "1-0",
             "FEN": "n1r1n1k1/1pr1q1pp/p3p3/P1NpNp2/3P1P2/1QR1P3/1P3P1P/2R3K1 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "6",
             "Section": "Theory",
             "Topic": "Active positioning of pieces"
@@ -165,7 +165,7 @@ def build_ch06_theory():
             "Result": "1-0",
             "FEN": "8/pp6/2p2q2/6k1/3bQ2p/3B4/PP4PP/7K w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "6",
             "Section": "Theory",
             "Topic": "Exploiting uncoordinated pieces"
@@ -234,7 +234,7 @@ def build_ch06_theory():
             "Result": "1-0",
             "FEN": "4r1k1/4bpp1/1r2qn1p/p4N2/1pp1PQ2/1P3N1P/P4PP1/R3R1K1 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "6",
             "Section": "Theory",
             "Topic": "Mobility of pieces"
@@ -282,7 +282,7 @@ def build_ch06_theory():
             "Result": "0-1",
             "FEN": "8/4r1k1/6r1/5Q1K/4p3/4P3/8/8 b - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "6",
             "Section": "Theory",
             "Topic": "Queen against two rooks"
@@ -344,7 +344,7 @@ def build_ch06_theory():
             "Result": "0-1",
             "FEN": "8/5pp1/4n1k1/5r1p/8/3Q4/5P1K/8 b - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "6",
             "Section": "Theory",
             "Topic": "Rook + minor piece vs queen"
@@ -395,7 +395,7 @@ def build_ch06_theory():
             "Result": "1-0",
             "FEN": "2bbr3/6kp/1p1q1pp1/r1p5/2BpPN2/3N4/2Q3PP/4RRK1 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "6",
             "Section": "Theory",
             "Topic": "Attack on the kingside"
@@ -494,7 +494,7 @@ def build_ch06_theory():
             "Result": "1-0",
             "FEN": "4rrk1/ppp2pq1/7p/2P3p1/8/P4PPB/2QB2KP/4R3 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "6",
             "Section": "Theory",
             "Topic": "Two minor pieces vs rook and pawns"
@@ -552,7 +552,7 @@ def build_ch06_exercises():
             "Result": "1/2-1/2",
             "FEN": "8/4bkp1/8/2r2p2/Kp4p1/1P1Q4/8/8 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "6",
             "Section": "Exercises",
             "Exercise": "6-1",
@@ -581,7 +581,7 @@ def build_ch06_exercises():
             "Result": "1-0",
             "FEN": "2r5/p3qrk1/4pp1p/np1p2p1/2pP2NP/1PP2NP1/P4P2/R1BQ2K1 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "6",
             "Section": "Exercises",
             "Exercise": "6-2",
@@ -661,7 +661,7 @@ def build_ch06_exercises():
             "Result": "0-1",
             "FEN": "7k/p1p2r1p/bpn1ppRQ/8/3P4/q1P1PP2/P1PK3P/R7 b - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "6",
             "Section": "Exercises",
             "Exercise": "6-3",
@@ -731,7 +731,7 @@ def build_ch06_exercises():
             "Result": "1-0",
             "FEN": "r2q1r2/p4pkp/1p2p1p1/2p3N1/2BP4/2N1P3/PP4PP/3R1RK1 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "6",
             "Section": "Exercises",
             "Exercise": "6-4",
@@ -816,7 +816,7 @@ def build_ch06_exercises():
             "Result": "1-0",
             "FEN": "8/8/8/1Q6/5pkp/4pr2/8/6K1 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "6",
             "Section": "Exercises",
             "Exercise": "6-5",
@@ -852,7 +852,7 @@ def build_ch06_exercises():
             "Result": "1-0",
             "FEN": "8/8/5Nb1/3p4/3k4/3P4/2PK4/8 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "6",
             "Section": "Exercises",
             "Exercise": "6-6",
@@ -896,7 +896,7 @@ def build_ch06_exercises():
             "Result": "1-0",
             "FEN": "7r/P1pq4/2p5/1k5p/5p2/3P1P2/Q5PK/8 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "6",
             "Section": "Exercises",
             "Exercise": "6-7",
@@ -942,7 +942,7 @@ def build_ch06_exercises():
             "Result": "1-0",
             "FEN": "8/8/8/8/7p/1b3N1P/8/Qqk3K1 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "6",
             "Section": "Exercises",
             "Exercise": "6-8",
@@ -1023,7 +1023,7 @@ def build_ch06_exercises():
             "Result": "0-1",
             "FEN": "k2r4/1p5q/p1n5/4p3/2Q5/P3P1P1/1P3PP1/2R1K3 b - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "6",
             "Section": "Exercises",
             "Exercise": "6-9",
@@ -1075,7 +1075,7 @@ def build_ch06_exercises():
             "Result": "0-1",
             "FEN": "6k1/2p3pp/p7/1p1q4/3N4/1P2K3/PB1N2PP/8 b - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "6",
             "Section": "Exercises",
             "Exercise": "6-10",
@@ -1111,7 +1111,7 @@ def build_ch06_exercises():
             "Result": "1-0",
             "FEN": "8/2K1nk2/7P/5P2/8/8/8/8 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "6",
             "Section": "Exercises",
             "Exercise": "6-11",
@@ -1151,7 +1151,7 @@ def build_ch06_exercises():
             "Result": "1-0",
             "FEN": "8/p2p2k1/3P2pp/2PN1p2/r4P1P/2K5/6P1/8 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "6",
             "Section": "Exercises",
             "Exercise": "6-12",
@@ -1209,7 +1209,7 @@ def get_all_ch06_games():
     theory = build_ch06_theory()
     book = build_ch06_exercises()
     lichess = process_lichess_exercises(
-        "chapters/Chapter06_The_value_of_the_pieces/lichess_exercises.json",
+        "chapters/yusupov_fundamentals_1/Chapter06_The_value_of_the_pieces/lichess_exercises.json",
         6,
         "The Value of the Pieces"
     )
@@ -1225,7 +1225,7 @@ if __name__ == "__main__":
     assert len(l) == 24, f"Expected 24 lichess, got {len(l)}"
     assert len(all_g) == 44, f"Expected 44 total, got {len(all_g)}"
 
-    out_pgn = "chapters/Chapter06_The_value_of_the_pieces/Chapter06_The_value_of_the_pieces.pgn"
+    out_pgn = "chapters/yusupov_fundamentals_1/Chapter06_The_value_of_the_pieces/Chapter06_The_value_of_the_pieces.pgn"
     with open(out_pgn, "w", encoding="utf-8") as f:
         exporter = chess.pgn.FileExporter(f)
         for g in all_g:

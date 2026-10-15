@@ -292,6 +292,6 @@ if __name__ == '__main__':
 
     if all_ok:
         print('\nALL 20 CHAPTER 9 DIAGRAMS AND VARIATIONS VALIDATED WITH 100% LEGALITY!')
-        with open('chapters/Chapter09_Mate_in_two_moves/diagrams.json', 'w', encoding='utf-8') as f:
+        with open('chapters/yusupov_fundamentals_1/Chapter09_Mate_in_two_moves/diagrams.json', 'w', encoding='utf-8') as f:
             json.dump(diagrams, f, indent=2)
-        print('Wrote chapters/Chapter09_Mate_in_two_moves/diagrams.json successfully!')
+        print('Wrote chapters/yusupov_fundamentals_1/Chapter09_Mate_in_two_moves/diagrams.json successfully!')

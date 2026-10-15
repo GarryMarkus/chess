@@ -226,6 +226,6 @@ if __name__ == '__main__':
 
     if all_ok:
         print('\nALL 22 DIAGRAMS AND VARIATIONS VALIDATED WITH 100% LEGALITY!')
-        with open('chapters/Chapter05_Double_check/diagrams.json', 'w', encoding='utf-8') as f:
+        with open('chapters/yusupov_fundamentals_1/Chapter05_Double_check/diagrams.json', 'w', encoding='utf-8') as f:
             json.dump(diagrams, f, indent=2)
-        print('Wrote chapters/Chapter05_Double_check/diagrams.json successfully!')
+        print('Wrote chapters/yusupov_fundamentals_1/Chapter05_Double_check/diagrams.json successfully!')

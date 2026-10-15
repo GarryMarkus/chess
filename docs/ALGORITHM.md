@@ -52,10 +52,18 @@ Every PGN game must adhere to the **Interactive Move Standard**:
    - All variations demonstrating why the player resigned (lines a, b, c, etc.) MUST be branched as actual sibling Recursive Annotation Variations (RAVs) directly under that winning move.
    - Each branch must be fully playable, containing all moves up to checkmate or winning material, enriched with appropriate NAGs and visual arrows.
 
-4. **Rich Visual and Educational Annotations**:
+5. **Rich Visual and Educational Annotations**:
    - Annotate all key squares and tactical arrows using standard `[%csl ...]` (Color Square Lights) and `[%cal ...]` (Color Arrows).
    - Use standard NAGs (`$1` = `!`, `$2` = `?`, `$3` = `!!`, `$4` = `??`, `$14` = `!?`).
-   - Include author notes and distinct Coach's Notes for theoretical mastery.
+   - Include clear strategic commentary and distinct Coach's Notes for theoretical mastery.
+
+6. **Course Authorship, Neutrality & Writer Pronoun Elimination Standard**:
+   - **Garry Markus on Cover Pages**: All booklets and course cover pages must prominently display **"Garry Markus"** as the author.
+   - **Elimination of External Book Titles & Authors**: Remove all external reference book titles (e.g., *1 d6 – Move By Move*, *Build up your Chess*) and external author names (e.g., Cyrus Lakdawala, Artur Yusupov) from title pages, headers, footers, and PGN databases.
+   - **Standardized Annotator Tag**: In all PGN headers, `[Annotator "..."]` must be set strictly to `"Chess Analysis"`.
+   - **Repertoire Tree Attribution**: In opening repertoire trees, set `[White "Repertoire for Black"]` and `[Black "Repertoire for Black"]` (or the relevant repertoire side).
+   - **Model Game Historical Names Exception**: Player names in official tournament game headers and PGN tags (e.g. `[White "K. Langeweg"]`, `[Black "Tigran Petrosian"]`, `[White "L. Sussman"]`, `[Black "Cyrus Lakdawala"]`) are retained strictly as objective, factual historical chess records.
+   - **Objective Third-Person Voice**: Eliminate all personal pronouns (`"I"`, `"my"`, `"we"`, `"our"`, `"the author"`) and author persona from instructional commentary, explanations, and Q&A blocks. Rephrase objectively from the player/board perspective (e.g., `"Black attacks boldly"`, `"This repertoire establishes..."`, `"The position simplifies into..."`).
 
 ### Step 4: Python-Chess Move-Line Replay & Linter Validation
 - Parse every variation and sideline through `python-chess`.
@@ -98,6 +106,11 @@ Every PGN game must adhere to the **Interactive Move Standard**:
   - Every game re-opens cleanly in ChessBase, Lichess, and python-chess with zero syntax or tree errors.
 - **Gate 4 (LaTeX Compilation & Layout)**:
   - Must compile with exit code 0. Must pass `tools/check_layout.py`. If `Overfull \hbox` occurs, reduce `\linewidth` dynamically.
+- **Gate 5 (Authorship & Persona Elimination Gate)**:
+  - "Garry Markus" must be the author on the cover page; zero external book titles or external author names (e.g., Cyrus Lakdawala, Artur Yusupov) in titles, headers, or footers.
+  - Zero first-person author pronouns (`"I"`, `"my"`, `"we"`, `"our"`) in instructional commentary or Q&A dialogues.
+  - All PGN `[Annotator]` tags are strictly set to `"Chess Analysis"`.
+  - Player names appear solely in factual historical tournament game citations.
 
 ---
 
@@ -140,21 +153,35 @@ Anything that truly cannot be automated goes here:
 
 ---
 
-## 6. VARIATIONS & SOURCE HANDLING
-- **Using `resources/pgn`**: Scan the corresponding chapter in `resources/pgn/Artur Yusupov Books PGN/`. Extract diagrams and exercises, verify them against the book, convert all comment-embedded moves into interactive RAVs, and structure into standard module format.
-- **Lichess Database Expansion**: When extracting external puzzles (e.g. from `lichess_db_puzzle.csv`), always extract at least 20+ puzzles (typically 24 for a clean 3-page grid). Filter by matching motifs (e.g. mateIn2, anastasiaMate), sort them *strictly by rating ascending* (spanning ~500 to 2500+). The raw Elo rating remains purely backend data; front-end difficulty is conveyed via dynamically assigned star icons.
+## 6. VARIATIONS & MULTI-COURSE SOURCE HANDLING
+- **Multi-Course Directory Organization**:
+  - Each course or reference book is registered in `courses.json`.
+  - Chapter files are organized in `chapters/<course_id>/ChapterXX_<Title>/`.
+  - Generated PGNs are organized in `PGN Database/<course_id>/` and `PGN Database/<course_id>/modules/`.
+  - Source PGNs reside in `resources/pgn/<course_id>/`.
+- **Opening Repertoire Books (e.g. London System, 1...d6 Move by Move)**:
+  - **Move 1 Starting Standard**: All opening illustrative games and repertoire variations start at Move 1.
+  - **Move-by-Move Q&A**: Lakdawala's interactive dialogues ("Question" / "Answer") are structured in PGN comments and as prominent blockquotes in LaTeX. Student questions often introduce candidate moves; these candidate moves must be branched as actual interactive variations.
+  - **Repertoire Tree vs Model Games**: For opening courses, generate:
+    1. `ChapterXX_Repertoire_Tree.pgn`: Distilled variation tree of the chapter's opening tabiya.
+    2. `ChapterXX_Model_Games.pgn`: Complete illustrative games with deep variations and Q&A commentary.
+    3. `ChapterXX_Exercises.pgn`: In-book critical exercise checkpoints and tactical drills.
+- **Using `resources/pgn`**: Scan the corresponding chapter in `resources/pgn/<course_id>/`. Extract diagrams and exercises, verify them against the book, convert all comment-embedded moves into interactive RAVs, and structure into standard module format.
+- **Lichess Database Expansion**: When extracting external puzzles (e.g. from `lichess_db_puzzle.csv`), always extract at least 20+ puzzles (typically 24 for a clean 3-page grid). Filter by matching motifs (e.g. mateIn2, opening traps), sort them *strictly by rating ascending* (spanning ~500 to 2500+). The raw Elo rating remains purely backend data; front-end difficulty is conveyed via dynamically assigned star icons.
 - **Booklet vs Puzzle Set vs PGN Database**:
   - Booklets require LaTeX theory and dense text parsing.
   - Puzzle Sets bypass theory and inject directly into `\exblock` grids.
-  - PGN Databases generate full `.pgn` files in `PGN Database/` and `PGN Database/modules/` with interactive move trees, annotations, and arrows.
+  - PGN Databases generate full `.pgn` files in `PGN Database/<course_id>/` with interactive move trees, annotations, and arrows.
 
 ---
 
 ## 7. FINAL REPORT FORMAT
 The session ends by stating:
-1. Total FENs/Games extracted vs Validated.
-2. Number of Book Errors discovered.
-3. Interactive Move Validation: Confirmation that all lines and resignation variations are playable PGN branches.
-4. Starting Position Fidelity: Confirmation that all games analyzed from move 1 start at move 1.
-5. Final page count and grid adherence (for PDFs).
-6. Paths to the generated PGN files and compiled PDFs.
+1. Course/Book ID and Chapter reference.
+2. Total FENs/Games extracted vs Validated.
+3. Number of Book Errors discovered.
+4. Interactive Move Validation: Confirmation that all lines and resignation variations are playable PGN branches.
+5. Starting Position Fidelity: Confirmation that all games analyzed from move 1 start at move 1.
+6. Final page count and grid adherence (for PDFs).
+7. Paths to the generated PGN files and compiled PDFs.
+

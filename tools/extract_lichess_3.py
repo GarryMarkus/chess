@@ -26,7 +26,7 @@ def uci_to_san_line(fen, uci_moves):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--db', default='resources/database/lichess_db_puzzle.csv')
-    parser.add_argument('--out', default='chapters/Chapter03_Basic_opening_principles/lichess_exercises.json')
+    parser.add_argument('--out', default='chapters/yusupov_fundamentals_1/Chapter03_Basic_opening_principles/lichess_exercises.json')
     parser.add_argument('--count', type=int, default=24)
     args = parser.parse_args()
 

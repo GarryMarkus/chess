@@ -228,7 +228,7 @@ if __name__ == '__main__':
 
     if all_ok:
         print('\nALL 20 DIAGRAMS AND VARIATIONS VALIDATED WITH 100% LEGALITY!')
-        out_dir = 'chapters/Chapter06_The_value_of_the_pieces'
+        out_dir = 'chapters/yusupov_fundamentals_1/Chapter06_The_value_of_the_pieces'
         os.makedirs(out_dir, exist_ok=True)
         with open(os.path.join(out_dir, 'diagrams.json'), 'w', encoding='utf-8') as f:
             json.dump(diagrams, f, indent=2)

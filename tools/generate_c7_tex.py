@@ -1,7 +1,7 @@
 import json
 import os
 
-with open('chapters/Chapter07_The_discovered_attack/lichess_exercises.json', 'r', encoding='utf-8') as f:
+with open('chapters/yusupov_fundamentals_1/Chapter07_The_discovered_attack/lichess_exercises.json', 'r', encoding='utf-8') as f:
     lichess = json.load(f)
 
 tex_content = r'''\documentclass[12pt,twoside]{article}
@@ -483,7 +483,7 @@ tex_content += r'''\end{description}
 \end{document}
 '''
 
-out_path = 'chapters/Chapter07_The_discovered_attack/Chapter07_The_discovered_attack.tex'
+out_path = 'chapters/yusupov_fundamentals_1/Chapter07_The_discovered_attack/Chapter07_The_discovered_attack.tex'
 with open(out_path, 'w', encoding='utf-8') as f:
     f.write(tex_content)
 

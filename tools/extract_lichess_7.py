@@ -27,7 +27,7 @@ def uci_to_san_line(fen, uci_moves):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--db', default='resources/database/lichess_db_puzzle.csv')
-    parser.add_argument('--out', default='chapters/Chapter07_The_discovered_attack/lichess_exercises.json')
+    parser.add_argument('--out', default='chapters/yusupov_fundamentals_1/Chapter07_The_discovered_attack/lichess_exercises.json')
     args = parser.parse_args()
 
     csv.field_size_limit(2147483647)

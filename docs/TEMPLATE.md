@@ -8,7 +8,7 @@ This document provides the standard templates and structural specifications for 
 
 All LaTeX documents follow this base structure:
 1. **Preamble**: Uses `a4paper`, `12pt`, `fontspec`, and `geometry` (margin=2.0cm). Strips footers using `\pagestyle{plain}`. Includes `\usepackage{chess_macros}`.
-2. **Cover Page**: Minimalist, containing `{{TOPIC}}` and author credit.
+2. **Cover Page**: Minimalist, containing `{{TOPIC}}` and "Garry Markus" as the author (zero external book branding or external author credits).
 3. **Table of Contents**: Linked.
 4. **Content Sections (Booklet Only)**: Alternating text and floating diagram blocks.
 5. **Exercises Section**: Grid layout of puzzles utilizing the `\exblock` macro.
@@ -53,7 +53,7 @@ When the author discusses a game or opening principles from move 1 (e.g. Meek vs
 [White "A. Meek"]
 [Black "Paul Morphy"]
 [Result "0-1"]
-[Annotator "Artur Yusupov / Garry Markus"]
+[Annotator "Chess Analysis"]
 [Chapter "3"]
 [Section "Theory"]
 [Topic "Rapid development & Fighting for the centre"]
@@ -93,7 +93,7 @@ When the author analyzes a middlegame combination, endgame study, or isolated ta
 [Result "1-0"]
 [FEN "r2r2k1/bp6/1p2pq2/n1QP4/2P5/8/P4PPP/2R1R1K1 w - - 0 1"]
 [SetUp "1"]
-[Annotator "Artur Yusupov / Garry Markus"]
+[Annotator "Chess Analysis"]
 [Chapter "1"]
 [Section "Theory"]
 [Topic "Mate along open lines"]
@@ -125,7 +125,7 @@ White's pieces are ideally mobilized to exploit the open e-file and transfer hea
 [Result "1-0"]
 [FEN "r1b2rk1/pp1p1ppp/1q1P4/8/2B5/5Q2/PP3PPP/4R1K1 w - - 0 1"]
 [SetUp "1"]
-[Annotator "Artur Yusupov / Garry Markus"]
+[Annotator "Chess Analysis"]
 [Chapter "1"]
 [Section "Book Exercises"]
 [Points "1 point"]
@@ -154,7 +154,7 @@ Pass Mark: 1 point. [%csl Gf7,Ge8][%cal Qf3f7,Re1e8] }
 [Result "*"]
 [FEN "5rk1/pp3ppp/8/8/8/8/PP3PPP/4R1K1 w - - 0 1"]
 [SetUp "1"]
-[Annotator "Artur Yusupov / Garry Markus"]
+[Annotator "Chess Analysis"]
 [Chapter "1"]
 [Section "Lichess Exercises"]
 [PuzzleId "lic_01"]
@@ -173,43 +173,102 @@ Objective: Find the forced tactical sequence! [%csl Ge8,Re8][%cal Ge1e8] }
 1. Re8! Rxe8 2. Rxe8# *
 ```
 
+### E. Opening Repertoire Model Game Template (Move-by-Move Format)
+For opening repertoire books:
+- Starts strictly at **Move 1** (initial board).
+- Full pedagogical commentary: `Question:`, `Answer:`, strategic objectives, and coach's notes.
+- In-game candidate moves from students or opponents are branched as interactive variations.
+- Tactical combination alerts and planning exercises are embedded with interactive solution branches.
+
+```pgn
+[Event "Chapter 01: 1...d5 with early ...e6 - Model Game 02"]
+[Site "San Francisco"]
+[Date "2000.??.??"]
+[Round "1.02"]
+[White "C. Lakdawala"]
+[Black "E. Ilfeld"]
+[Result "1-0"]
+[Annotator "Chess Analysis"]
+[Chapter "1"]
+[Section "Model Games"]
+[Topic "London System vs 1...d5 early ...e6"]
+
+{ CHAPTER 01: 1...d5 WITH AN EARLY ...e6
+
+MODEL GAME 2: LAKDAWALA - ILFELD, SAN FRANCISCO 2000
+
+Opening Strategy: White erects the solid London pawn pyramid (c3-d4-e3) with an active dark-squared bishop on f4.
+When Black plays an early ...Bd6 to challenge f4, White immediately plants a knight on the critical e5 outpost. [%csl Ge5,Gf4][%cal Gf4e5,Gd1e2] }
+1. Nf3 d5 2. d4 e6 3. Bf4 Bd6 4. e3!?
+{ Retaining tension. White offers to double f-pawns in exchange for the semi-open e-file and king attack. }
+( 4... Bxf4! 5. exf4 Qd6! 6. Qd2 Nf6 7. Nc3 O-O { Black has comfortable counterplay against f4. } )
+4... Nf6 5. Nbd2 Bxf4 6. exf4 Qd6 7. g3 O-O 8. Bd3 b6!
+{ Black plans to neutralize White's good bishop via ...Ba6. }
+( 8... c5?! 9. dxc5! Qxc5 10. c3 { White seizes control over the central d4 and e5 outposts. } )
+9. Qe2 a5! 10. O-O Ba6 11. Rac1! Bxd3 12. cxd3 c5 13. Rc2 Na6 14. a3 Rac8 15. Rfc1 Qb8?!
+{ A passive defense. White increases pressure down the semi-open c-file. }
+16. Ne5!
+( 16... cxd4?? { Tactical Trap Alert! Falling into a decisive deflection! }
+  17. Nc6! Qb7 18. Ne7+! Qxe7 19. Rxc8 { White wins decisive material (+-). } )
+16... Qb7 17. Ndf3 Nd7 18. Rc3 1-0
+```
+
+### F. Course Authorship, Neutrality & Writer Pronoun Elimination Standards
+To maintain modules as an extensible, proprietary training curriculum:
+1. **Garry Markus on Cover Pages**: All booklets and course cover pages must prominently display **"Garry Markus"** as the author.
+2. **Zero External Author Branding**: Remove external book author names (e.g. Cyrus Lakdawala, Artur Yusupov) and original book titles from booklet titles, preambles, and PGN databases.
+3. **Standardized Annotator Tag**: In all PGN headers, `[Annotator "..."]` must strictly be `"Chess Analysis"`.
+4. **Repertoire Tree Attribution**: In opening repertoire trees, set `[White "Repertoire for Black"]` / `[Black "Repertoire for Black"]` (or the relevant side).
+5. **Historical Tournament Game Exception**: Player names in Model Game headers (e.g. `[White "K. Langeweg"]`, `[Black "Tigran Petrosian"]`, `[White "L. Sussman"]`, `[Black "Cyrus Lakdawala"]`) remain strictly as factual chess records.
+6. **Objective Analytical Voice**: Eliminate all personal pronouns (`"I"`, `"my"`, `"we"`, `"our"`) and author persona (`"the author"`, `"Lakdawala attacks..."`) from instructional commentary, explanations, and Q&A blocks. Rephrase objectively from the player/board perspective (`"Black attacks..."`, `"This repertoire establishes..."`).
+
 ---
 
-## 3. Configuration Data (`config.json`)
-Never hardcode paths or measurements in scripts. The builder script relies on `config.json` containing a `layout` section:
-- `font_size` (e.g. `12pt`)
-- `margin` (e.g. `2.0cm`)
-- `theory_width` (e.g. `0.88\linewidth`)
-- `exercise_width` (e.g. `0.80\linewidth`)
-- `exercises_per_page` (e.g. `6`)
-- `lichess_exercises_per_page` (e.g. `8`)
-- Spacing configurations for headers and paragraphs
+## 3. Configuration Data (`config.json` & `courses.json`)
+- `courses.json`: Master registry of all registered reference books/courses with IDs, metadata, paths, and chapter indices.
+- `config.json`: Centralized layout parameters (margins, fonts, spacing, exercise widths) for LaTeX compilers.
 
 ---
 
-## 4. Folder Layout
+## 4. Multi-Course Folder Architecture
 ```
 project/
+├── courses.json                          # Central registry of all books & courses
 ├── chapters/
-│   ├── Chapter01_Mating_motifs/
-│   │   ├── Chapter01_Mating_motifs.tex
-│   │   ├── Chapter01_Mating_motifs.pdf
-│   │   ├── Chapter01_Mating_motifs.pgn
-│   │   └── diagrams.json
+│   ├── yusupov_fundamentals_1/           # Artur Yusupov: Build Up Your Chess 1
+│   │   ├── Chapter01_Mating_motifs/
+│   │   │   ├── Chapter01_Mating_motifs.tex
+│   │   │   ├── Chapter01_Mating_motifs.pdf
+│   │   │   ├── Chapter01_Mating_motifs.pgn
+│   │   │   ├── diagrams.json
+│   │   │   └── lichess_exercises.json
+│   │   └── ...
+│   ├── lakdawala_london_system/          # Cyrus Lakdawala: Play the London System
+│   │   ├── Chapter00_Introduction/
+│   │   ├── Chapter01_1_d5_with_early_e6/
+│   │   └── ...
+│   └── lakdawala_1_d6/                   # Cyrus Lakdawala: 1 d6 Move by Move
+│       ├── Chapter01_The_Default_Variation/
+│       └── ...
 ├── docs/
-│   ├── ALGORITHM.md
-│   ├── TEMPLATE.md
-│   └── USAGE.md
+│   ├── ALGORITHM.md                      # Generation pipeline & quality gates
+│   ├── TEMPLATE.md                       # Structural templates & PGN standards
+│   └── USAGE.md                          # Interactive prompt templates & checklists
 ├── PGN Database/
-│   ├── Complete_Course_All_Chapters.pgn
-│   ├── Chapter01_Mating_motifs.pgn
-│   └── modules/
-│       ├── Chapter01_Theory.pgn
-│       ├── Chapter01_Book_Exercises.pgn
-│       └── Chapter01_Lichess_Exercises.pgn
+│   ├── yusupov_fundamentals_1/           # Yusupov Master & Modular PGNs
+│   │   ├── Complete_Course_All_Chapters.pgn
+│   │   ├── Chapter01_Mating_motifs.pgn
+│   │   └── modules/
+│   ├── lakdawala_london_system/          # London System Master & Modular PGNs
+│   └── lakdawala_1_d6/                   # 1 d6 Master & Modular PGNs
 ├── resources/
-│   └── pgn/
-│       └── Artur Yusupov Books PGN/
+│   ├── books/                            # Source reference book PDFs
+│   ├── database/                         # lichess_db_puzzle.csv (tactics database)
+│   ├── assets/                           # Boards and piece PNGs
+│   └── pgn/                              # Source & reference raw PGNs by course
+│       ├── Artur Yusupov Books PGN/
+│       ├── lakdawala_london_system/
+│       └── lakdawala_1_d6/
 ├── templates/
 │   ├── booklet.tex
 │   ├── puzzle_set.tex
@@ -219,5 +278,7 @@ project/
     ├── build.py
     ├── check_layout.py
     ├── pgn_utils.py
-    └── render_boards.py
+    ├── render_boards.py
+    └── generate_pgn_database.py
 ```
+

@@ -1,0 +1,447 @@
+[Event "Chapter 02: Mating Motifs 2 - Legal's Mate"]
+[Site "Paris"]
+[Date "1750.??.??"]
+[Round "2.01"]
+[White "Kermur de Legal"]
+[Black "Saint-Brie"]
+[Result "1-0"]
+[Annotator "Chess Analysis"]
+[Chapter "2"]
+[Section "Theory"]
+[Topic "Legal's mate"]
+
+{ CHAPTER 02: MATING MOTIFS 2
+
+THEORY CONCEPT: LEGAL'S MATE
+
+This famous combination was first discovered by Sire de Legal and now bears his name. Perhaps it is more typically the defender who sacrifices material by moving a pinned piece. Such moves are very effective and easy to overlook—after all, who expects an opponent to give away their strongest piece!
+
+Coach's Note: A rare and magnificent example of cooperation between three minor pieces. The lesson to learn from this variation is that even a pinned piece can still move, as long as it is not protecting the king! [%csl Ge5,Gf7,Gd5][%cal Nf3e5,Bc4f7,Nc3d5] }
+1. e4 e5 2. Nf3 Nc6 3. Bc4 d6 4. Nc3 Bg4 $6 { Inaccurate pin before castling. }
+5. Nxe5 $2 { Premature combination! Black refutes it immediately. } ( 5. h3
+{ Challenging the bishop. [%cal h2h3] } 5... Be6
+{ Better to develop cleanly and neutralize White's light-squared bishop. } (
+5... Bh5 $2 { Falling directly into Legal's trap! } 6. Nxe5 $3
+{ The legendary queen sacrifice! Dynamic unpinning. [%csl Ge5][%cal Nf3e5] }
+6... Nxe5 { Better to capture the knight, but White wins a clean pawn. } ( 6...
+Bxd1 $2 { Greedily grabbing the queen allows a brilliant forced mate! } 7.
+Bxf7+ $1 { Check! Forcing the black king forward. [%csl Rf7][%cal Bc4f7] } 7...
+Ke7 8. Nd5#
+{ Checkmate! The three minor pieces weave a perfect net. [%csl Re7][%cal Nc3d5,Ne5d7] }
+) 7. Qxh5 { [%cal Qd1h5] } 7... Nxc4 8. Qb5+
+{ Forking king and knight! [%cal Qh5b5] } 8... c6 9. Qxc4
+{ White remains a healthy pawn up with an active position (+-). } ) ) 5... Nxe5
+$1 { White loses a full piece (-+). } 1-0
+
+
+
+[Event "Chapter 02: Mating Motifs 2 - Dynamic Unpinning"]
+[Site "Canadian Open, Montreal"]
+[Date "1956.??.??"]
+[Round "2.02"]
+[White "H. Berliner"]
+[Black "Rott"]
+[Result "1-0"]
+[FEN "r2qkb1r/ppp1pppp/1n6/3Pn3/4P1b1/2N2N2/PP3PPP/R1BQKB1R w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "2"]
+[Section "Theory"]
+[Topic "Legal's mate"]
+
+{ DYNAMIC UNPINNING IN MODERN PRACTICE
+
+This example by Correspondence World Champion Hans Berliner illustrates another typical dynamic unpinning sacrifice.
+
+Coach's Note: A common mistake beginners make when trying to execute a pin or unpin is forgetting about intermediate moves (zwischenzugs). Always calculate forcing moves like checks, captures, and threats before committing your pieces. [%csl Ge5,Gb5][%cal Nf3e5,Bf1b5] }
+1. Nxe5 $1 { Unpinning with tempo and attacking the g4 bishop! [%cal Nf3e5] }
+1... Bxd1 2. Bb5+ $1 { Intermediate check! [%cal Bf1b5] } 2... Nd7
+{ Defensive interposition. } ( 2... c6 3. dxc6 $1
+{ Threatening discovered check and promotion! Black is helpless. [%cal d5c6] }
+3... a6 { Alternative defense attempting to kick the bishop. } ( 3... Qc7 4.
+cxb7+ $1 { Discovered check from the b5 bishop! [%cal c6b7,Bb5e8] } 4... Nd7
+{ Desperate block. } ( 4... Kd8 5. Nxf7#
+{ Checkmate! Legal's mating geometry triumphantly realized. [%csl Re8,Gb5][%cal Ne5f7] }
+) 5. bxa8=Q+ { White promotes with decisive advantage (+-). } ) 4. c7+
+{ Discovered check and queen attack! [%cal c6c7] } 4... axb5 5. cxd8=Q+ Kxd8 6.
+Nxd1 { White emerges with a decisive material advantage (+-). } ) 3. Bxd7+
+{ [%cal Bb5d7] } 3... Qxd7 4. Nxd7 { White wins decisive material (+-). } 1-0
+
+
+
+[Event "Chapter 02: Mating Motifs 2 - Damiano's Mate (Preparation)"]
+[Site "Liechtenstein"]
+[Date "1993.??.??"]
+[Round "2.03"]
+[White "A. Baburin"]
+[Black "U. Adianto"]
+[Result "0-1"]
+[FEN "q1r1k2r/1b3pp1/p3pn2/P1b5/1pN1P2p/3B1P2/1P2Q1PP/R1B2R1K b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "2"]
+[Section "Theory"]
+[Topic "Damiano's mate"]
+
+{ THEORY CONCEPT: DAMIANO'S MATE
+
+Damiano's mate is one of the oldest patterns in chess literature, published by Pedro Damiano in 1512. It features heavy piece sacrifices along the h-file (or a-file) followed by queen infiltration supported by a pawn.
+
+In this position, Black aims to forcibly pry open the h-file against White's castled king. [%csl Gh5,Gg3][%cal Nf6h5,Nh5g3] }
+1... Nh5 $1 { Black prepares to force open the h-file with Ng3+! [%cal Nf6h5] }
+2. Be3 0-1
+
+
+
+[Event "Chapter 02: Mating Motifs 2 - Damiano's Mate (The Breakthrough)"]
+[Site "Liechtenstein"]
+[Date "1993.??.??"]
+[Round "2.04"]
+[White "A. Baburin"]
+[Black "U. Adianto"]
+[Result "0-1"]
+[FEN "q1r1k2r/1b3pp1/p3p3/P1b4n/1pN1P2p/3BBP2/1P2Q1PP/R4R1K b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "2"]
+[Section "Theory"]
+[Topic "Damiano's mate"]
+
+{ DAMIANO'S MATE: OPENING THE CORRIDOR
+
+Adianto detonates the kingside defense with a knight sacrifice that completely opens the h-file. [%csl Gg3,Gh1][%cal Nh5g3,Rh8h1] }
+1... Ng3+ $1 { Knight sacrifice shattering the pawn wall! [%cal Nh5g3] } 2.
+hxg3 hxg3+ 3. Kg1 Ke7
+{ Connecting rooks and preparing the double rook sacrifice along the h-file! [%cal Ke8e7] }
+4. Rfe1 { If White tries to create an escape square on f1... } ( 4. Qe1 ) 4...
+Rh1+ $3 { The first rook sacrifice! } 5. Kxh1 Rh8+ 6. Kg1 Rh1+ $3
+{ The second rook sacrifice! } 7. Kxh1 Qh8+ 8. Kg1 Qh2+ 9. Kf1 Qh1+ 10. Bg1
+Qxg1# { Checkmate! } 0-1
+
+
+
+[Event "Chapter 02: Mating Motifs 2 - Damiano's Mate (Double Rook Sacrifice)"]
+[Site "Liechtenstein"]
+[Date "1993.??.??"]
+[Round "2.05"]
+[White "A. Baburin"]
+[Black "U. Adianto"]
+[Result "0-1"]
+[FEN "q1r4r/1b2kpp1/p3p3/P1b5/1pN1P3/3BBPp1/1P4P1/R3QRK1 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "2"]
+[Section "Theory"]
+[Topic "Damiano's mate"]
+
+{ THE DOUBLE ROOK SACRIFICE (DAMIANO FINISH)
+
+Black delivers the fatal rook sacrifice on h1, dragging the white king into the corridor of death. [%csl Gh1,Gh2][%cal Rh8h1,Qa8h8] }
+1... Rh1+ $3
+{ White resigned! The classic Damiano sequence is unstoppable. [%csl Rh1][%cal Rh8h1] }
+2. Kxh1 { The refutation sequence follows: } 2... Rh8+ { [%cal Rc8h8] } 3. Kg1
+Rh1+ $3 { The second rook sacrifice! [%cal Rh8h1] } 4. Kxh1 Qh8+
+{ [%cal Qa8h8] } 5. Kg1 Qh2#
+{ Checkmate! Damiano's mate fulfilled. [%csl Rh2,Gg3][%cal Qh8h2] } 0-1
+
+
+
+[Event "Chapter 02: Mating Motifs 2 - Damiano's Mate in Action"]
+[Site "Leningrad"]
+[Date "1932.??.??"]
+[Round "2.06"]
+[White "A. Model"]
+[Black "G. Goldberg"]
+[Result "0-1"]
+[FEN "2r2k1r/pB3pp1/4p3/Q1p1P3/3P2p1/2P1q3/PP3RP1/R5K1 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "2"]
+[Section "Theory"]
+[Topic "Damiano's mate"]
+
+{ CLASSIC DAMIANO COMBINATION
+
+Black paves the way with a crucial pawn wedge before executing the rook deflection. [%csl Gg3,Gh1,Gh2][%cal g4g3,Rh8h1,Qe3h6] }
+1... g3 $1 { Pawn thrust threatening mate on h2 or f2! [%cal g4g3] } 2. Rf1 Qh6
+$2
+{ Black must speed up his attack! Attempting to bring the queen directly is too slow. }
+( 2... Rh1+ $3
+{ The stunning rook deflection sacrifice! [%csl Rh1][%cal Rh8h1] } 3. Kxh1 Qh6+
+{ The queen enters along the open h-file with check! [%cal Qe3h6] } 4. Kg1 Qh2#
+{ Checkmate! Damiano's mate supported by the g3 wedge pawn. [%csl Rh2,Gg3][%cal Qh6h2] }
+) 3. Rxf7+ { [%cal Rf2f7] } 3... Kg8 4. Rf8+ { [%cal Rf7f8] } 4... Rxf8 5.
+Rxf8+ Kxf8 6. Qd8+ Kf7 7. Qd7+ { White secures perpetual check (=). } 0-1
+
+
+
+[Event "Chapter 02: Mating Motifs 2 - Greco's Mate"]
+[Site "Rome"]
+[Date "1620.??.??"]
+[Round "2.07"]
+[White "N.N."]
+[Black "Gioachino Greco"]
+[Result "0-1"]
+[Annotator "Chess Analysis"]
+[Chapter "2"]
+[Section "Theory"]
+[Topic "Greco's mate"]
+
+{ THEORY CONCEPT: GRECO'S MATE
+
+Recorded by Gioachino Greco in 1620. A classic combination showcasing the coordinated power of the c5-bishop, g4-knight, and h4-queen. [%csl Gf2,Gg1,Gh1][%cal Qh4f2,Qg1f2,Bc5f2] }
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. O-O Nf6 5. d3
+{ Safer is to solidify the center with the d-pawn. } ( 5. Re1 O-O 6. c3 Nxe4 $1
+{ A stronger central break. } ( 6... Qe7 7. h3
+{ Alternative test of Black's intentions. } ( 7. d4 exd4 8. cxd4
+{ Recapturing with the c-pawn is better. } ( 8. e5 Ng4 9. cxd4 Nxd4 $1
+{ A lovely deflecting sacrifice! } 10. Nxd4 Qh4
+{ Greco has achieved his dream attacking setup! [%cal Qe7h4] } 11. Be3
+{ More resilient defense. } ( 11. Nf3 { Reaching Diagram 2-7. } 11... Qxf2+ $1
+{ Queen sacrifice forcing the king into the corner! [%cal Qh4f2] } 12. Kh1 Qg1+
+$3 { The queen sacrifice deflecting the knight! [%csl Rg1][%cal Qf2g1] } 13.
+Nxg1 Nf2#
+{ Smothered checkmate! A true immortal miniature. [%csl Rh1][%cal Ng4f2] } )
+11... Qxh2+ 12. Kf1 Qh1+ 13. Ke2 Qxg2 { Black maintains a winning assault. } )
+8... Bb4 9. Nc3 { White keeps a slight advantage (+/-). } ) 7... Bxf2+ 8. Kxf2
+Qc5+ 9. d4 Qxc4 10. Bg5 { Unclear tactical struggle. } ) 7. Rxe4 d5
+{ Forking bishop and rook! } ) 0-1
+
+
+
+[Event "Chapter 02: Mating Motifs 2 - Greco's Mate (The Attack)"]
+[Site "Europe"]
+[Date "1620.??.??"]
+[Round "2.08"]
+[White "Gioachino Greco"]
+[Black "N.N."]
+[Result "1-0"]
+[Annotator "Chess Analysis"]
+[Chapter "2"]
+[Section "Theory"]
+[Topic "Greco's mate"]
+
+{ GRECO'S MATE: SACRIFICE AND LAUNCH
+
+White unleashes a thematic exchange sacrifice to rapidly mobilize pieces against the enemy king. [%csl Ge4,Gg5,Gh5][%cal Re1e4,Nf3g5,Qd1h5] }
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6
+{ Developing the kingside knight is better. } ( 4... d6 5. d4 exd4 6. cxd4 Bb4+
+7. Nc3 Nf6 8. Bg5 $5 { Developing the bishop with an active pin is stronger. }
+( 8. O-O Bxc3 9. bxc3 Nxe4 10. Re1 d5 { Reaching Diagram 2-8. } 11. Qb3
+{ Alternative approach. } ( 11. Rxe4+ $5
+{ Risky exchange sacrifice that sparks a decisive attack! Fortune favoured the brave. [%cal Re1e4] }
+11... dxe4 12. Ng5 $1 { Attacking f7 and preparing Qh5! [%cal Nf3g5] } 12...
+Ne5 $1 { The correct move, forcing White to prove compensation. } ( 12... O-O
+$2
+{ Castling directly into the mating attack! Centralizing the knight was correct. }
+13. Qh5
+{ Reaching Diagram 2-9. Threatening both f7 and h7! [%cal Qd1h5,Qh5h7,Qh5f7] }
+) ) 11... O-O 12. Bxd5 Na5 { Equal game (=). } ) ) 1-0
+
+
+
+[Event "Chapter 02: Mating Motifs 2 - Greco's Mate (The Finish)"]
+[Site "Europe"]
+[Date "1620.??.??"]
+[Round "2.09"]
+[White "Gioachino Greco"]
+[Black "N.N."]
+[Result "1-0"]
+[FEN "r1bq1rk1/ppp2ppp/2n5/6NQ/2BPp3/2P5/P4PPP/R1B3K1 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "2"]
+[Section "Theory"]
+[Topic "Greco's mate"]
+
+{ GRECO'S MATE: INESCAPABLE MATING NET
+
+Black has no sensible defence left. The f7- and h7-squares cannot both be protected at the same time. [%csl Gh7,Gf7][%cal Qh5h7,Ng5f7,Bc4f7] }
+1... h6 2. Bxf7+ { Alternative capture. } ( 2. Nxf7 { [%cal Ng5f7] } 2... Rxf7
+{ Defensive sacrifice. } ( 2... Qf6 3. Nxh6+ { Discovered check! [%cal Nf7h6] }
+3... Kh8 4. Nf7+ { [%cal Nh6f7] } 4... Kg8 5. Qh8#
+{ Checkmate! Greco's motif perfectly realized. [%csl Rg8][%cal Qh5h8] } ) 3.
+Bxf7+ Kh8 ( 3... Kf8 4. Ba3+ Ne7 5. Bb3 Qe8 6. Qd5
+{ The threat of Qg8# decides (+-). } ) 4. Bxh6 { White wins decisively (+-). }
+) 2... Rxf7 3. Nxf7 { White has a clear advantage (+/-). } 1-0
+
+
+
+[Event "Chapter 02: Mating Motifs 2 - Lolli's Mate"]
+[Site "Analysis"]
+[Date "1763.??.??"]
+[Round "2.10"]
+[White "Giambattista Lolli"]
+[Black "Theoretical Variation"]
+[Result "1-0"]
+[FEN "r1b2r1k/pp3p1p/4pPp1/3q4/3N1Q2/8/P4PPP/2R3KR w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "2"]
+[Section "Theory"]
+[Topic "Lolli's mate"]
+
+{ THEORY CONCEPT: LOLLI'S MATE
+
+First studied by Giambattista Lolli in 1763. It features an advanced pawn on f6 (or f3) wedged into the enemy castled shelter, serving as an anchor for the queen or rook to deliver mate on g7 or h7. [%csl Gf6,Gh6,Gg7][%cal Qf4h6,Nf3g5,Qh6g7] }
+1. Qh6 $1
+{ Invading the weakened dark squares around the black king! [%cal Qf4h6] } 1...
+Rg8 2. Rc3 { Premature rook lift. } ( 2. Nf3 $1
+{ The knight joins the assault. An immediate rook lift would be refuted by a central pawn thrust. [%cal Nd4f3] }
+2... g5 { Desperate attempt to block. } ( 2... Qh5
+{ Black queen seeks to defend along the h-file. } 3. Ng5 $3
+{ Spectacular sacrifice! Threatening Nxf7#. [%csl Rg5][%cal Nf3g5] } 3... Qxh6
+4. Nxf7#
+{ Checkmate! The knight delivers mate thanks to the f6 wedge pawn. [%csl Rh8,Gf6][%cal Nd4f7] }
+) 3. h4 $1 Rg6 { If Black attacks the queen... } ( 3... Qf5 4. hxg5 e5 5. g6
+Qxg6 6. Ng5 Qd3 7. Qxh7+ $3 Qxh7 8. Nxf7# { Checkmate! } ) 4. Qf8+ Rg8 5. Qxf7
+{ White wins decisively (+-). } ) 2... e5
+{ Black refutes White's attack with a timely central thrust. } 1-0
+
+
+
+[Event "Chapter 02: Mating Motifs 2 - Blackburne's Mate"]
+[Site "Frankfurt/Oder"]
+[Date "1977.??.??"]
+[Round "2.11"]
+[White "M. Heintze"]
+[Black "S. Gratias"]
+[Result "1-0"]
+[FEN "6rk/1b3pnp/ppqp1BpQ/n4P2/P1p1r3/3P1R2/BPP3PP/R6K w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "2"]
+[Section "Theory"]
+[Topic "Blackburne's mate"]
+
+{ THEORY CONCEPT: BLACKBURNE'S MATE
+
+Named after the great British attacking player Joseph Henry Blackburne. A knight and two bishops coordinate to execute checkmate against a castled king whose rook has moved. [%csl Gg7,Gh7,Gf6][%cal Bf6g7,Qh6h7,Rf3h3] }
+1. dxe4 { Capturing the rook is also winning. } ( 1. Rh3 $4
+{ Blunder! Black counters with checkmate. } 1... Re1+ $1 2. Rxe1 Qxg2#
+{ Black checkmates! } ) ( 1. Bxg7+ $1
+{ Shattering Black's king fortress! [%cal Bf6g7] } 1... Rxg7 2. f6 $1
+{ Cutting off the black queen's defense! [%cal f5f6] } 2... Rg8 3. Qxh7+ $3
+{ The decisive queen sacrifice opening the h-file! Black resigned. [%csl Rh7][%cal Qh6h7] }
+3... Kxh7 { The forced mating sequence follows: } 4. Rh3+ { [%cal Rf3h3] } 4...
+Rh4 5. Rxh4# { Checkmate along the open h-file! [%csl Rh7][%cal Rh3h4] } ) 1-0
+
+
+
+[Event "Chapter 02: Mating Motifs 2 - Yusupov's Masterpiece"]
+[Site "Plovdiv European Team Ch"]
+[Date "1983.??.??"]
+[Round "2.12"]
+[White "A. Yusupov"]
+[Black "P. Scheeren"]
+[Result "1-0"]
+[FEN "2r2rk1/1b1qbp1n/p3p1p1/1p1p2Np/7Q/1P1BP3/PBP2PPP/3R1RK1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "2"]
+[Section "Theory"]
+[Topic "Blackburne's mate"]
+
+{ YUSUPOV'S DOUBLE-BISHOP ATTACK
+
+White uncorks a queen sacrifice based on Blackburne's mating geometry. [%csl Gh5,Gh7,Gg6][%cal Qh4h5,Bd3h7,Bb2g7] }
+1. Qxh5 $3
+{ Queen sacrifice! Black cannot capture the queen due to Bxh7# or Qh8#. [%csl Rh5][%cal Qh4h5] }
+1... gxh5 { If Black captures the queen... } ( 1... Nxg5
+{ If Black captures the knight... } 2. Qh8#
+{ Checkmate on the back rank! [%csl Rh8][%cal Qh5h8] } ) ( 1... Bxg5 2. Bxg6 $1
+{ Second sacrifice opening the kingside! [%cal Bd3g6] } 2... f6 3. f4 Qg7 4.
+fxg5 Nxg5 5. h4 Nh7 { If Black retreats the knight... } ( 5... Ne4 6. Bxe4 dxe4
+7. Rf4 $1 { Threatening Rg4. Black resigned. [%cal Rf1f4] } 7... Qh7
+{ Black's best defense... } 8. Qxh7+ Kxh7 9. Rd7+
+{ White wins decisive material (+-). } ) 6. Rd4 $1 f5 7. Bxh7+ Qxh7 8. Rg4+ $1
+fxg4 9. Qg5+ { White has a decisive advantage (+-). } ) 2. Bxh7#
+{ Checkmate with the light-squared bishop! [%csl Rh7][%cal Bd3h7] } 1-0
+
+
+
+[Event "Chapter 02: Mating Motifs 2 - Blackburne's Mate in Action"]
+[Site "US Open"]
+[Date "1992.??.??"]
+[Round "2.13"]
+[White "M. Olesen"]
+[Black "W. Buehl"]
+[Result "1-0"]
+[FEN "3b1rk1/p1q2p1p/bp2pnp1/4NnN1/2P5/7Q/PB3PPP/1BR3K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "2"]
+[Section "Theory"]
+[Topic "Blackburne's mate"]
+
+{ BLACKBURNE'S MATE: PURE GEOMETRY
+
+White exploits the diagonal coordination between the b2-bishop and kingside knights. [%csl Gh7,Gh6,Gg4][%cal Ne5g4,Qh3h5,Ng4h6] }
+1. Ng4 $1 { Threatening Qxh7#! [%cal Ne5g4] } 1... Nxg4 $2
+{ Greedy capture loses immediately. } ( 1... Nh5 2. Qxh5 $3
+{ Stunning queen sacrifice! [%csl Rh5][%cal Qh3h5] } 2... Bxg5
+{ Alternative defense. } ( 2... gxh5 3. Nh6+ $1
+{ Blackburne's checkmate! Black resigned. [%csl Rh8,Gb2][%cal Ng4h6] } 3...
+Nxh6 { If Black captures the knight... } 4. Bxh7#
+{ Checkmate! The bishop delivers mate on h7. [%csl Rh7,Gb2][%cal Bb1h7] } ) 3.
+Qxg5 { White has a decisive advantage (+-). } ) 2. Qxh7# { Checkmate! } 1-0
+
+
+
+[Event "Chapter 02: Mating Motifs 2 - Pillsbury's Mate"]
+[Site "London"]
+[Date "1899.??.??"]
+[Round "2.14"]
+[White "H. Pillsbury"]
+[Black "F. Lee"]
+[Result "1-0"]
+[FEN "r4rk1/p1pn1p1p/1p3p1B/8/3P4/4P3/PP3PqP/R2QK2R w KQ - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "2"]
+[Section "Theory"]
+[Topic "Pillsbury's mate"]
+
+{ THEORY CONCEPT: PILLSBURY'S MATE
+
+Named after Harry Nelson Pillsbury. A rook delivers mate on the open g-file (or h-file), with a bishop cutting off the king's retreat along the long diagonal. [%csl Gf3,Gg1,Gh8][%cal Qd1f3,Ra1g1,Bh6g7] }
+1. Kd2 { Alternative winning plan. } ( 1. Qf3 $3
+{ Brilliant deflecting queen sacrifice! [%csl Rf3][%cal Qd1f3] } 1... Qg6
+{ Attempting to flee. } ( 1... Qxf3 2. Rg1+ $1
+{ The open g-file is claimed! [%cal Rh1g1] } 2... Kh8 3. Bg7+
+{ Driving the king into the corner. [%cal Bh6g7] } 3... Kg8 4. Bxf6+
+{ Discovered check! [%cal Bg7f6] } 4... Qg4 5. Rxg4#
+{ Pillsbury's checkmate! Textbook execution. [%csl Rh8,Gf6][%cal Rg1g4] } ) 2.
+Bxf8 Rxf8 3. O-O-O
+{ White is a clean exchange up with complete domination (+-). } ) 1... Qxf2+ 2.
+Kc3 { White threatens both Qg4+ and Rg1+ with a decisive attack. } 1-0
+
+
+
+[Event "Chapter 02: Mating Motifs 2 - Pillsbury Theme in Tactical Defense"]
+[Site "Leningrad"]
+[Date "1934.??.??"]
+[Round "2.15"]
+[White "M. Euwe"]
+[Black "P. Romanovsky"]
+[Result "0-1"]
+[FEN "r4rk1/2p1qpp1/p1p5/2Ppn2b/2PQ1N1p/4P3/PB3PPP/R4RK1 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "2"]
+[Section "Theory"]
+[Topic "Pillsbury's mate"]
+
+{ PILLSBURY'S MATE TACTICAL CONVERSION
+
+Sometimes mating motifs do not lead to immediate mate, but force a decisive win of material. [%csl Gf3,Gg2,Gg5][%cal Ne5f3,Qe7g5,Bh5f3] }
+1... Nf3+ $3 { Knight sacrifice ripping open the white king! [%cal Ne5f3] } 2.
+gxf3 Qg5+ { [%cal Qe7g5] } 3. Kh1 { If White steps into the corner... } ( 3.
+Ng2 h3 $1 { Piling on the pressure! White loses a full piece. [%cal h4h3] } 4.
+Qxg7+ Qxg7 5. Bxg7 hxg2 $1
+{ Black wins decisive material (-+). White resigned. } 6. Bxf8
+{ If White takes the rook... } 6... gxf1=Q+ 7. Kxf1 Kxf8
+{ Black is a clean piece ahead (-+). } ) 3... Bxf3+ { Checkmate on f3! } 0-1
+
+
+

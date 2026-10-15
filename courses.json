@@ -1,0 +1,71 @@
+{
+  "courses": {
+    "yusupov_fundamentals_1": {
+      "id": "yusupov_fundamentals_1",
+      "title": "Build Up Your Chess 1: The Fundamentals",
+      "author": "Artur Yusupov",
+      "series": "Quality Chess Training Course",
+      "type": "fundamentals",
+      "book_pdf": "resources/books/Build up your Chess with Artur Yusupov Volume I The Fundamentals (Artur Yusupov).pdf",
+      "pgn_source": "resources/pgn/Artur Yusupov Books PGN/",
+      "chapters_dir": "chapters/yusupov_fundamentals_1/",
+      "pgn_dir": "PGN Database/yusupov_fundamentals_1/",
+      "total_chapters": 24,
+      "completed_chapters": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+    },
+    "lakdawala_london_system": {
+      "id": "lakdawala_london_system",
+      "title": "Play the London System",
+      "author": "Cyrus Lakdawala",
+      "series": "Everyman Chess",
+      "type": "opening_repertoire",
+      "color": "White",
+      "repertoire": "London System (1.d4, 2.Bf4 / 2.Nf3 & 3.Bf4)",
+      "book_pdf": "resources/books/Play the London System (Cyrus Lakdawala).pdf",
+      "pgn_source": "resources/pgn/lakdawala_london_system/",
+      "chapters_dir": "chapters/lakdawala_london_system/",
+      "pgn_dir": "PGN Database/lakdawala_london_system/",
+      "total_chapters": 10,
+      "completed_chapters": [1, 2, 3],
+      "chapter_names": [
+        "Chapter 00: Introduction & Blackburne Attack",
+        "Chapter 01: 1...d5 with an Early ...e6",
+        "Chapter 02: 1...d5 without an Early ...e6",
+        "Chapter 03: London versus Queen's Indian",
+        "Chapter 04: London versus Grünfeld",
+        "Chapter 05: London versus Reversed Réti",
+        "Chapter 06: London versus King's Indian",
+        "Chapter 07: London versus Dutch",
+        "Chapter 08: London versus Benoni",
+        "Chapter 09: Other Lines",
+        "Chapter 10: An Inconvenient Move Order"
+      ]
+    },
+    "lakdawala_1_d6": {
+      "id": "lakdawala_1_d6",
+      "title": "1 d6 – Move By Move",
+      "author": "Cyrus Lakdawala",
+      "series": "Everyman Chess (Move by Move)",
+      "type": "opening_repertoire",
+      "color": "Black",
+      "repertoire": "Universal 1...d6 (Pribyl / Rat / Czech / Wade Systems)",
+      "book_pdf": "resources/books/1 d6 – Move By Move, Cyrus Lakdawala, Everyman Chess 2011-TLS (Cyrus Lakdawala).pdf",
+      "pgn_source": "resources/pgn/lakdawala_1_d6/",
+      "chapters_dir": "chapters/lakdawala_1_d6/",
+      "pgn_dir": "PGN Database/lakdawala_1_d6/",
+      "total_chapters": 8,
+      "completed_chapters": [1, 2, 3],
+      "chapter_names": [
+        "Chapter 00: Introduction & Format",
+        "Chapter 01: The Default Variation",
+        "Chapter 02: Pribyl/Rat versus the Austrian Attack: 5 e5",
+        "Chapter 03: Pribyl/Rat versus the Austrian Attack: 5 Bd3 and others",
+        "Chapter 04: Fourth Move Alternatives",
+        "Chapter 05: Second and Third Move Alternatives",
+        "Chapter 06: 1 d4 d6 2 c4 e5",
+        "Chapter 07: The Wade Variation: 1 d4 d6 2 Nf3 Bg4",
+        "Chapter 08: English, King's Indian Attack and Others"
+      ]
+    }
+  }
+}

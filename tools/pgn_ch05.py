@@ -29,7 +29,7 @@ def build_ch05_theory():
             "White": "A.Meek",
             "Black": "N.N.",
             "Result": "1-0",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "5",
             "Section": "Theory",
             "Topic": "Mate by double check"
@@ -78,7 +78,7 @@ def build_ch05_theory():
             "White": "H.Lohmann",
             "Black": "R.Teschner",
             "Result": "0-1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "5",
             "Section": "Theory",
             "Topic": "Opening trap with double check"
@@ -133,7 +133,7 @@ def build_ch05_theory():
             "Result": "1-0",
             "FEN": "r1b1k2r/ppp2ppp/2p5/8/3Qn1q1/8/PPPB2PP/2KR1B1R w kq - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "5",
             "Section": "Theory",
             "Topic": "Decoy queen sacrifice into double check"
@@ -171,7 +171,7 @@ def build_ch05_theory():
             "Result": "1-0",
             "FEN": "r3q2k/pp3rp1/1np4p/3pBb2/3P4/4PP1P/PPQ4K/1B2R1R1 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "5",
             "Section": "Theory",
             "Topic": "Consecutive double checks"
@@ -247,7 +247,7 @@ def build_ch05_theory():
             "Result": "1-0",
             "FEN": "2r1b1k1/p1q1brp1/1p2p1QB/4p3/4N3/2PBR3/P5PP/6K1 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "5",
             "Section": "Theory",
             "Topic": "Decoy queen sacrifice into double check"
@@ -311,7 +311,7 @@ def build_ch05_theory():
             "Result": "0-1",
             "FEN": "8/5k2/2R1bnpp/2q2p2/5P2/4PB2/3R1KPP/8 b - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "5",
             "Section": "Theory",
             "Topic": "King hunt concluding in double check mate"
@@ -354,7 +354,7 @@ def build_ch05_theory():
             "Result": "1-0",
             "FEN": "r4r1k/1bp4p/p3Pp1B/1pb2P1Q/7N/1P2p1PK/P6P/q7 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "5",
             "Section": "Theory",
             "Topic": "Defending against attack with double check"
@@ -400,7 +400,7 @@ def build_ch05_theory():
             "Result": "1-0",
             "FEN": "r1b1kb1r/pp2nppp/2pQ4/6B1/2B1P3/2N5/PqP2PPP/R3K2R w KQkq - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "5",
             "Section": "Theory",
             "Topic": "Beware of double check"
@@ -448,7 +448,7 @@ def build_ch05_theory():
             "Result": "1-0",
             "FEN": "2r4k/4Q1pp/3P4/8/3q4/1B6/P4nPP/5RK1 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "5",
             "Section": "Theory",
             "Topic": "Surviving the double check"
@@ -512,7 +512,7 @@ def build_ch05_theory():
             "Result": "0-1",
             "FEN": "r5k1/pb1p2pp/1p2p3/1N1nn3/P2N4/5qP1/1P3P1P/R2Q1RK1 b - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "5",
             "Section": "Theory",
             "Topic": "Murray Chandler double-check mating motif"
@@ -552,7 +552,7 @@ def build_ch05_book_exercises():
             "Result": "1-0",
             "FEN": "3r1n1k/3P3p/pp3q2/2pQp3/P1P3B1/3b2R1/1P5P/6K1 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov",
+            "Annotator": "Chess Analysis",
             "Difficulty": "*",
             "Points": "1"
         },
@@ -580,7 +580,7 @@ def build_ch05_book_exercises():
             "Result": "0-1",
             "FEN": "r4rk1/8/p5n1/1p3b2/2q5/P1N1B1Q1/1PPR2PP/5RK1 b - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov",
+            "Annotator": "Chess Analysis",
             "Difficulty": "*",
             "Points": "1"
         },
@@ -614,7 +614,7 @@ def build_ch05_book_exercises():
             "Result": "1-0",
             "FEN": "r4nkr/p3b2p/1pp1p1qB/5Q2/2BP4/2P4P/P5P1/4R1K1 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov",
+            "Annotator": "Chess Analysis",
             "Difficulty": "*",
             "Points": "1"
         },
@@ -655,7 +655,7 @@ def build_ch05_book_exercises():
             "Result": "1-0",
             "FEN": "6r1/p4rkp/3RQ1n1/1pp1p1B1/2p1P3/2P3R1/P4qPK/8 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov",
+            "Annotator": "Chess Analysis",
             "Difficulty": "**",
             "Points": "2"
         },
@@ -724,7 +724,7 @@ def build_ch05_book_exercises():
             "Result": "1-0",
             "FEN": "rnb1k2r/pp2ppbp/2p5/3Q4/8/5N2/P1qB1PPP/3RKB1R w Kkq - 0 11",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov",
+            "Annotator": "Chess Analysis",
             "Difficulty": "*",
             "Points": "1"
         },
@@ -752,7 +752,7 @@ def build_ch05_book_exercises():
             "Result": "0-1",
             "FEN": "r2r2k1/5p2/3p2p1/1N2p1q1/2P2n1p/4N1n1/5RPP/3RQBK1 b - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov",
+            "Annotator": "Chess Analysis",
             "Difficulty": "*",
             "Points": "1"
         },
@@ -780,7 +780,7 @@ def build_ch05_book_exercises():
             "Result": "1-0",
             "FEN": "r1b2r1k/pp3p1p/2n2NpB/q2pQ3/8/7P/PPP3P1/2K4R w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov",
+            "Annotator": "Chess Analysis",
             "Difficulty": "**",
             "Points": "2"
         },
@@ -832,7 +832,7 @@ def build_ch05_book_exercises():
             "Result": "1-0",
             "FEN": "rnb1kb1r/pp3ppp/2p5/4q3/4n3/3Q4/PPPB1PPP/2KR1BNR w kq - 0 9",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov",
+            "Annotator": "Chess Analysis",
             "Difficulty": "*",
             "Points": "1"
         },
@@ -869,7 +869,7 @@ def build_ch05_book_exercises():
             "Result": "1-0",
             "FEN": "r1b1k2r/ppp3pp/1qp5/2b1Pp2/3Qn3/5N2/PPPBNPPP/3RK2R w Kkq - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov",
+            "Annotator": "Chess Analysis",
             "Difficulty": "**",
             "Points": "2"
         },
@@ -927,7 +927,7 @@ def build_ch05_book_exercises():
             "Result": "0-1",
             "FEN": "3rk2r/pp3p1p/6n1/2Qnp3/8/P1Pq4/R3NPPP/2B1K2R b Kk - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov",
+            "Annotator": "Chess Analysis",
             "Difficulty": "*",
             "Points": "1"
         },
@@ -959,7 +959,7 @@ def build_ch05_book_exercises():
             "Result": "1-0",
             "FEN": "r2q1rk1/pb3pbp/np4pQ/3p4/1P1N4/P2BP3/1B3PPP/R3K2R w KQ - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov",
+            "Annotator": "Chess Analysis",
             "Difficulty": "*",
             "Points": "1"
         },
@@ -987,7 +987,7 @@ def build_ch05_book_exercises():
             "Result": "0-1",
             "FEN": "3r3k/6p1/3b4/2pb2qp/8/1P2Pr1P/PB1pQPP1/R2N1NK1 b - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov",
+            "Annotator": "Chess Analysis",
             "Difficulty": "**",
             "Points": "2"
         },
@@ -1014,7 +1014,7 @@ def get_all_ch05_games():
     theory = build_ch05_theory()
     book = build_ch05_book_exercises()
     lichess = process_lichess_exercises(
-        "chapters/Chapter05_Double_check/lichess_exercises.json",
+        "chapters/yusupov_fundamentals_1/Chapter05_Double_check/lichess_exercises.json",
         5,
         "Double Check"
     )
@@ -1030,7 +1030,7 @@ if __name__ == "__main__":
     assert len(l) == 24, f"Expected 24 lichess, got {len(l)}"
     assert len(all_g) == 46, f"Expected 46 total, got {len(all_g)}"
 
-    out_pgn = "chapters/Chapter05_Double_check/Chapter05_Double_check.pgn"
+    out_pgn = "chapters/yusupov_fundamentals_1/Chapter05_Double_check/Chapter05_Double_check.pgn"
     with open(out_pgn, "w", encoding="utf-8") as f:
         exporter = chess.pgn.FileExporter(f)
         for g in all_g:

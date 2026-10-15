@@ -4,7 +4,7 @@ Builds:
 1. Master combined database: PGN Database/Complete_Course_All_Chapters.pgn (236 games)
 2. Five Chapter databases: PGN Database/ChapterXX_....pgn
 3. Fifteen Modular sub-databases in PGN Database/modules/
-4. Mirrored chapter PGNs in chapters/ChapterXX_.../
+4. Mirrored chapter PGNs in chapters/yusupov_fundamentals_1/ChapterXX_.../
 5. Comprehensive documentation in PGN Database/README.md
 6. Round-trip verification for 100% of all generated files.
 """
@@ -65,9 +65,9 @@ def build_readme(stats):
     total_book = sum(s["book"] for s in stats.values())
     total_lichess = sum(s["lichess"] for s in stats.values())
 
-    content = f"""# Artur Yusupov Training Course — Complete PGN Database
+    content = f"""# Chess Fundamentals: The Training Course — Complete PGN Database
 
-A tournament-grade, master-verified digital PGN database containing all theory concepts, coach's notes, variations, book exercises, and Lichess tactical drills from **Artur Yusupov's Award-Winning Training Course** (*Build Up Your Chess: The Fundamentals*).
+A tournament-grade, master-verified digital PGN database containing all theory concepts, coach's notes, variations, book exercises, and Lichess tactical drills from the comprehensive chess training course (*The Fundamentals*).
 
 ---
 
@@ -214,7 +214,7 @@ All games and studies are enriched with standard ChessBase/Lichess graphical ann
 
 ### Chapter 01: Mating Motifs (49 Games)
 - **Theory (1.01 – 1.13):** Back-rank mate, corridor mate, smothering, Anastasia's mate, Arabian mate, Boden's mate, Damiano's mate.
-- **Book Exercises (1.14 – 1.25):** 12 tactical exercises from Yusupov's textbook with scoring and full refutations.
+- **Book Exercises (1.14 – 1.25):** 12 tactical exercises with scoring and full refutations.
 - **Lichess Exercises (1.51 – 1.74):** 24 curated mating puzzles graded 600 to 2200 Elo.
 
 ### Chapter 02: Mating Motifs 2 (51 Games)
@@ -234,7 +234,7 @@ All games and studies are enriched with standard ChessBase/Lichess graphical ann
 
 ### Chapter 05: Double Check (46 Games)
 - **Theory (5.01 – 5.10):** Mate by double check, king displacement, tactical deflection, unmasking batteries, Reti – Tartakower, and Dreev – Yusupov.
-- **Book Exercises (5.11 – 5.22):** 12 double-check tactical exercises from Yusupov's textbook with scoring and full refutations.
+- **Book Exercises (5.11 – 5.22):** 12 double-check tactical exercises with scoring and full refutations.
 - **Lichess Exercises (5.51 – 5.74):** 24 curated double check tactical puzzles graded 994 to 2577 Elo.
 
 ### Chapter 06: The Value of the Pieces (44 Games)
@@ -244,12 +244,12 @@ All games and studies are enriched with standard ChessBase/Lichess graphical ann
 
 ### Chapter 07: The Discovered Attack (46 Games)
 - **Theory (7.01 – 7.10):** Line opening, intermediate checks, unmasking heavy batteries, decoy sacrifices into discovered checks, pawn clearances, and double threats. Features classic encounters: Karff – Graf-Stivenson, Zukertort – Blackburne, and S. Reshevsky – R. Byrne.
-- **Book Exercises (7.11 – 7.22):** 12 discovered attack tactical exercises from Yusupov's textbook with scoring and full refutations.
+- **Book Exercises (7.11 – 7.22):** 12 discovered attack tactical exercises with scoring and full refutations.
 - **Lichess Exercises (7.51 – 7.74):** 24 curated discovered attack tactical puzzles graded 887 to 2762 Elo.
 
 ### Chapter 09: Mate in Two Moves (44 Games)
 - **Theory (9.01 – 9.08):** Calculating short variations with maximum depth and precision, discovering opponent's candidate replies, complete zugzwang, cornering the king, Loyd, Abbott, Afek, Gurvitch, Chepizhny, and Lokker.
-- **Book Exercises (9.09 – 9.20):** 12 mate-in-two tactical exercises from Yusupov's textbook with scoring and full refutations.
+- **Book Exercises (9.09 – 9.20):** 12 mate-in-two tactical exercises with scoring and full refutations.
 - **Lichess Exercises (9.51 – 9.74):** 24 curated mate-in-two tactical puzzles graded 538 to 2319 Elo.
 
 ### Chapter 10: The Opposition (43 Games)
@@ -280,7 +280,7 @@ Use the PGN sidelines to check alternative moves and see exact point values awar
 
 def main():
     base_dir = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-    pgn_db_dir = os.path.join(base_dir, "PGN Database")
+    pgn_db_dir = os.path.join(base_dir, "PGN Database", "yusupov_fundamentals_1")
     modules_dir = os.path.join(pgn_db_dir, "modules")
     os.makedirs(modules_dir, exist_ok=True)
 
@@ -310,7 +310,7 @@ def main():
             "title": "Mating Motifs",
             "t": ch01_t, "b": ch01_b, "l": ch01_l,
             "all": ch01_t + ch01_b + ch01_l,
-            "source_dir": "chapters/Chapter01_Mating_motifs"
+            "source_dir": "chapters/yusupov_fundamentals_1/Chapter01_Mating_motifs"
         },
         {
             "num": "02",
@@ -318,7 +318,7 @@ def main():
             "title": "Mating Motifs 2",
             "t": ch02_t, "b": ch02_b, "l": ch02_l,
             "all": ch02_t + ch02_b + ch02_l,
-            "source_dir": "chapters/Chapter02_Mating_motifs_2"
+            "source_dir": "chapters/yusupov_fundamentals_1/Chapter02_Mating_motifs_2"
         },
         {
             "num": "03",
@@ -326,7 +326,7 @@ def main():
             "title": "Basic Opening Principles",
             "t": ch03_t, "b": ch03_b, "l": ch03_l,
             "all": ch03_t + ch03_b + ch03_l,
-            "source_dir": "chapters/Chapter03_Basic_opening_principles"
+            "source_dir": "chapters/yusupov_fundamentals_1/Chapter03_Basic_opening_principles"
         },
         {
             "num": "04",
@@ -334,7 +334,7 @@ def main():
             "title": "Simple Pawn Endings",
             "t": ch04_t, "b": ch04_b, "l": ch04_l,
             "all": ch04_t + ch04_b + ch04_l,
-            "source_dir": "chapters/Chapter04_Simple_pawn_endings"
+            "source_dir": "chapters/yusupov_fundamentals_1/Chapter04_Simple_pawn_endings"
         },
         {
             "num": "05",
@@ -342,7 +342,7 @@ def main():
             "title": "Double Check",
             "t": ch05_t, "b": ch05_b, "l": ch05_l,
             "all": ch05_t + ch05_b + ch05_l,
-            "source_dir": "chapters/Chapter05_Double_check"
+            "source_dir": "chapters/yusupov_fundamentals_1/Chapter05_Double_check"
         },
         {
             "num": "06",
@@ -350,7 +350,7 @@ def main():
             "title": "The Value of the Pieces",
             "t": ch06_t, "b": ch06_b, "l": ch06_l,
             "all": ch06_t + ch06_b + ch06_l,
-            "source_dir": "chapters/Chapter06_The_value_of_the_pieces"
+            "source_dir": "chapters/yusupov_fundamentals_1/Chapter06_The_value_of_the_pieces"
         },
         {
             "num": "07",
@@ -358,7 +358,7 @@ def main():
             "title": "The Discovered Attack",
             "t": ch07_t, "b": ch07_b, "l": ch07_l,
             "all": ch07_t + ch07_b + ch07_l,
-            "source_dir": "chapters/Chapter07_The_discovered_attack"
+            "source_dir": "chapters/yusupov_fundamentals_1/Chapter07_The_discovered_attack"
         },
         {
             "num": "08",
@@ -366,7 +366,7 @@ def main():
             "title": "Centralizing the Pieces",
             "t": ch08_t, "b": ch08_b, "l": ch08_l,
             "all": ch08_t + ch08_b + ch08_l,
-            "source_dir": "chapters/Chapter08_Centralizing_the_pieces"
+            "source_dir": "chapters/yusupov_fundamentals_1/Chapter08_Centralizing_the_pieces"
         },
         {
             "num": "09",
@@ -374,7 +374,7 @@ def main():
             "title": "Mate in Two Moves",
             "t": ch09_t, "b": ch09_b, "l": ch09_l,
             "all": ch09_t + ch09_b + ch09_l,
-            "source_dir": "chapters/Chapter09_Mate_in_two_moves"
+            "source_dir": "chapters/yusupov_fundamentals_1/Chapter09_Mate_in_two_moves"
         },
         {
             "num": "10",
@@ -382,7 +382,7 @@ def main():
             "title": "The Opposition",
             "t": ch10_t, "b": ch10_b, "l": ch10_l,
             "all": ch10_t + ch10_b + ch10_l,
-            "source_dir": "chapters/Chapter10_The_opposition"
+            "source_dir": "chapters/yusupov_fundamentals_1/Chapter10_The_opposition"
         },
         {
             "num": "14",
@@ -390,7 +390,7 @@ def main():
             "title": "Open Files and Outposts",
             "t": ch14_t, "b": ch14_b, "l": ch14_l,
             "all": ch14_t + ch14_b + ch14_l,
-            "source_dir": "chapters/Chapter14_Open_files_and_outposts"
+            "source_dir": "chapters/yusupov_fundamentals_1/Chapter14_Open_files_and_outposts"
         }
     ]
 
@@ -423,7 +423,7 @@ def main():
         ch_pgn_path = os.path.join(pgn_db_dir, f"{ch['name']}.pgn")
         export_games_to_pgn(ch["all"], ch_pgn_path)
 
-        # Mirror to chapters/ChapterXX_.../
+        # Mirror to chapters/yusupov_fundamentals_1/ChapterXX_.../
         mirror_path = os.path.join(base_dir, ch["source_dir"], f"{ch['name']}.pgn")
         export_games_to_pgn(ch["all"], mirror_path)
 

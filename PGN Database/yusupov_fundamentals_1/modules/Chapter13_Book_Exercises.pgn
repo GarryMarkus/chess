@@ -1,0 +1,258 @@
+[Event "Exercise 13-1: J. Capablanca -- V. Ragozin"]
+[Site "Moscow 1936"]
+[Date "2008.??.??"]
+[Round "13.E01"]
+[White "J. Capablanca -- V. Ragozin"]
+[Black "Exercise (2 points)"]
+[Result "1-0"]
+[FEN "8/2pb1p2/r2k2pp/8/1P1K1P2/P3R2P/4N1P1/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "13"]
+[Section "Book Exercises"]
+[Topic "Exercise 13-1"]
+
+{ J. Capablanca – V. Ragozin, Moscow 1936 } 1. Nc3
+{ 2 points    The pawns on the queenside are ready to advance. There is also the threat of Ne4+. – M.Dvoretsky  Only 1 point for   g4  or 1 h4. It is more logical to act on the queenside, since White has an extra pawn there. }
+1... f5 2. b5 Ra8
+{ If  Rxa3  , then  Ne4+  fxe4  Rxa3  Bxb5  Rg3  c5+  Kxe4  Bc6+  Kd3+–. } 3.
+Kc4
+{ The immediate  a4  is not so good, on account of  Be6!  and the white king cannot support a further advance of the pawns on the queenside. }
+3... Be6+ 4. Kb4 c5+ 5. bxc6 Bg8 6. Nb5+ Kxc6 { See Ex. 13- } 1-0
+
+
+
+[Event "Exercise 13-2: M. Glienke -- A. Yusupov"]
+[Site "Bremen 1998"]
+[Date "2008.??.??"]
+[Round "13.E02"]
+[White "M. Glienke -- A. Yusupov"]
+[Black "Exercise (2 points)"]
+[Result "0-1"]
+[FEN "8/8/6p1/pp1k1p1p/3p3P/1P4P1/P1R1KP2/3r4 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "13"]
+[Section "Book Exercises"]
+[Topic "Exercise 13-2"]
+
+{ M. Glienke – White, German Ch, Bremen 1998 } 1... d3+
+{ 1 point  Transition to a won pawn ending. After   Rg1  or Rb1, White can reply  Kd3. }
+2. Kxd1 dxc2+ 3. Kxc2 Ke4 4. Kd2 Kf3 5. Ke1 f4 { -+  (1 point) } 6. gxf4 Kxf4
+7. Ke2 Kg4 8. Ke3 Kxh4 9. Kf4 Kh3 10. Kg5 Kg2 11. f4 Kg3 12. Kxg6 Kxf4 13. Kxh5
+Ke3 14. Kg5 Kd3 15. Kf5 Kc3 16. Ke5 b4 17. Kd5 Kb2 0-1
+
+
+
+[Event "Exercise 13-3: A. Yusupov -- N. Short"]
+[Site "Linares 1992"]
+[Date "2008.??.??"]
+[Round "13.E03"]
+[White "A. Yusupov -- N. Short"]
+[Black "Exercise (2 points)"]
+[Result "1-0"]
+[FEN "7k/6p1/7p/4RN1r/5K2/6P1/8/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "13"]
+[Section "Book Exercises"]
+[Topic "Exercise 13-3"]
+
+{ White – N. Short, Linares 1992 } 1. Nh4
+{ +-  (2 points)   Forcing the correct exchange. White now wins easily:   A.  Rxe5  Kxe5  g5   Kh7  Kf5  Kg8  Kg6  Kf8  Nf5+–  Nf3  Kg7  Kf5  Kf7  g4  Kg7  Nd4   Or  Nxg5+–  Kf7  Ne2  Kg7  Ng3  Kf7  Nh5+–   B.  g5+  Kg4+– }
+1-0
+
+
+
+[Event "Exercise 13-4: A. Yusupov -- N. Short"]
+[Site "Dubai 1986"]
+[Date "2008.??.??"]
+[Round "13.E04"]
+[White "A. Yusupov -- N. Short"]
+[Black "Exercise (1 point)"]
+[Result "1-0"]
+[FEN "3r3k/7p/1pr2b2/p2p4/8/P6Q/1P5P/5R1K w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "13"]
+[Section "Book Exercises"]
+[Topic "Exercise 13-4"]
+
+{ White – N. Short, Dubai Olympiad 1986 } 1. Qh6
+{ 1 point   Black cannot fend off White's threats. } 1-0
+
+
+
+[Event "Exercise 13-5: Zhuravlev"]
+[Site "Analysis"]
+[Date "2008.??.??"]
+[Round "13.E05"]
+[White "Zhuravlev"]
+[Black "Exercise (2 points)"]
+[Result "1-0"]
+[FEN "7k/1b5p/2q3p1/5p2/2P4P/8/1P3Q2/2R3K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "13"]
+[Section "Book Exercises"]
+[Topic "Exercise 13-5"]
+
+{ Zhuravlev } 1. Qd4+ Kg8 2. Qd5+
+{ 2 points   Returning part of the material, in order to stifle the counterplay and simplify the game, is the best practical decision. Computers are reluctant to return material, but for humans simplicity is king! }
+2... Qxd5 3. cxd5 Bxd5 4. b4 Kf8 5. b5 Ke7 6. b6 Ke6
+{ Kd6  Rd1!  Kc6  Rxd5!+– } 7. Rc7 h6 { Kd6  Rxh7  Kc6  b7+– } 8. b7 Bxb7 9.
+Rxb7 Ke5 10. Rb6 g5 11. Rxh6 gxh4 12. Rxh4 1-0
+
+
+
+[Event "Exercise 13-6: J. Capablanca -- V. Ragozin"]
+[Site "Moscow 1936"]
+[Date "2008.??.??"]
+[Round "13.E06"]
+[White "J. Capablanca -- V. Ragozin"]
+[Black "Exercise (2 points)"]
+[Result "1-0"]
+[FEN "r5b1/8/2k3pp/1N3p2/1K3P2/P3R2P/6P1/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "13"]
+[Section "Book Exercises"]
+[Topic "Exercise 13-6"]
+
+{ J. Capablanca – V. Ragozin, Moscow 1936 } 1. Rd3
+{ 2 points    This should be noted: White does not push his passed pawn, but turns to attack his opponent's kingside pawns. This corresponds totally to an important principle of exploiting an advantage – the principle of two weaknesses. – M. Dvoretsky }
+1... g5 2. Rd6+ Kb7 3. fxg5
+{ Rxh6  is less precise, due to  gxf4  followed by ...Bd5.  J.Capablanca } 3...
+hxg5 4. Rg6 Rf8 5. Rxg5
+{ White has won a second pawn and went on to win the game. } 1-0
+
+
+
+[Event "Exercise 13-7: A. Yusupov -- G. Timoschenko"]
+[Site "Ashkhabad 1978"]
+[Date "2008.??.??"]
+[Round "13.E07"]
+[White "A. Yusupov -- G. Timoschenko"]
+[Black "Exercise (1 point)"]
+[Result "1-0"]
+[FEN "8/k1q2p1p/8/1QN5/8/8/P4PPP/4b1K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "13"]
+[Section "Book Exercises"]
+[Topic "Exercise 13-7"]
+
+{ White – G. Timoschenko, USSR Ch 1st League, Ashkhabad 1978 } 1. Qd7
+{ 1 point   The simplification of the position by the exchange of queens is the simplest way to victory. }
+1... Kb6 2. Qxc7+ Kxc7 3. Kf1 Ba5 4. Ke2 Kc6 5. Ne4 Bd8 6. f4 h6 7. g4 Kd5 8.
+Ng3 Bf6 9. Kf3 Ke6 10. Ke4 Bc3 11. Nf5 h5 12. gxh5 Kf6 13. Ne3 Kg7 14. Ng4 Ba5
+15. f5 1-0
+
+
+
+[Event "Exercise 13-8: B. Smith -- A. Yusupov"]
+[Site "Cherry Hill 2002"]
+[Date "2008.??.??"]
+[Round "13.E08"]
+[White "B. Smith -- A. Yusupov"]
+[Black "Exercise (2 points)"]
+[Result "0-1"]
+[FEN "8/5p2/4p1p1/3nP1Nk/pr3P2/R2K2P1/8/8 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "13"]
+[Section "Book Exercises"]
+[Topic "Exercise 13-8"]
+
+{ B. Smith – White, US Open, Cherry Hill 2002 } 1... Nxf4+
+{ -+  (2 points)  After   Kg4  there follows  Kd2  and Black has not achieved much  (only 1 point for this move)  .   Rb3+  Rxb3  axb3  Nxf7  gives White good drawing chances, since there are very few pawns left. In fact, Black has a forced win. }
+2. gxf4 Rxf4 { White resigned, in view of  Nh3  Rf3++–. } 0-1
+
+
+
+[Event "Exercise 13-9: D. Pirrot -- A. Yusupov"]
+[Site "Saarbrücken 2002"]
+[Date "2008.??.??"]
+[Round "13.E09"]
+[White "D. Pirrot -- A. Yusupov"]
+[Black "Exercise (2 points)"]
+[Result "0-1"]
+[FEN "8/5Rbk/4p3/3pP2P/1P5p/3r4/3n4/6RK b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "13"]
+[Section "Book Exercises"]
+[Topic "Exercise 13-9"]
+
+{ D. Pirrot – White, German Ch, Saarbrücken 2002 } 1... Rh3+
+{ 2 points   The exchange of rooks gets rid of any counterplay.   Only 1 point for  Rg3  , after that the exchange of rooks is not so forcing. }
+2. Kg2 Rg3+ 3. Kh1 Rxg1+ 4. Kxg1 Kh6 5. b5 Bxe5 6. b6
+{ Or  Kg2  Ne4  Re7  Ng5  b6  Kxh5  b7  h3+  Kg1  Kg4  Re8  d4  b8QBxb8  Rxb8  e5–+. }
+6... Bd4+ 7. Kg2 Bxb6 8. Rf6+ Kxh5 9. Rxe6 Nc4 { White resigned. } 0-1
+
+
+
+[Event "Exercise 13-10: A. Yusupov -- I. Nemet"]
+[Site "Swiss Team Ch 2001"]
+[Date "2008.??.??"]
+[Round "13.E10"]
+[White "A. Yusupov -- I. Nemet"]
+[Black "Exercise (2 points)"]
+[Result "1-0"]
+[FEN "4Q3/4p1k1/4Pb2/5Pp1/8/5qNK/5P2/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "13"]
+[Section "Book Exercises"]
+[Topic "Exercise 13-10"]
+
+{ White – one. Nemet, Swiss Team Ch 2001 } 1. Qg6+
+{ Just as good is   Qf7+  Kh8  Qh5++–.  (1 point) } 1... Kh8 2. Qh5+
+{ 1 point } 2... Qxh5+ 3. Nxh5 Bd4 4. f6 { +- } 1-0
+
+
+
+[Event "Exercise 13-11: A. Yusupov -- E. Lobron"]
+[Site "Stockholm 2003"]
+[Date "2008.??.??"]
+[Round "13.E11"]
+[White "A. Yusupov -- E. Lobron"]
+[Black "Exercise (1 point)"]
+[Result "1-0"]
+[FEN "4b1k1/1p3p1p/2r1pp2/p7/1P6/P7/B1n2PPP/2R1R1K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "13"]
+[Section "Book Exercises"]
+[Topic "Exercise 13-11"]
+
+{ White – E. Lobron, Stockholm 2003 } 1. b5
+{ 1 point   Re4  is bad, due to  axb4  axb4  Nxb4!. } 1... Rc3
+{ Or  Rc7  Bb1!  Nxe1  Rxc7  Bxb5  Rc3!+–. } 2. Bb1
+{ +- Take 1 point if you saw this idea here or after other black rook moves.   The move  Re2  is not so good, because of  Nd4!.   Black resigned, on account of  Nxe1  Rxc3  Bxb5  Re3+–. }
+1-0
+
+
+
+[Event "Exercise 13-12: S. Djuric -- A. Yusupov"]
+[Site "Sarajevo 1984"]
+[Date "2008.??.??"]
+[Round "13.E12"]
+[White "S. Djuric -- A. Yusupov"]
+[Black "Exercise (2 points)"]
+[Result "0-1"]
+[FEN "8/8/8/8/1R1P4/2P2kb1/7r/6K1 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "13"]
+[Section "Book Exercises"]
+[Topic "Exercise 13-12"]
+
+{ S. Djuric – White, Sarajevo 1984 } 1... Rh8
+{ 1 point   The threat is Bf2+. Black must play for mate.   Rh7  (or h6, h5, h4)  is equally good. }
+2. Rb2 Re8
+{ 1 point   Ra8–+  would be just as strong.   White resigned, in view of  Rb1  Bf2+  Kf1  Rh8–+  and then  Rh1#.  The white pawns are just getting in the way of the defence. }
+0-1
+
+
+

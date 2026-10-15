@@ -1,6 +1,7 @@
 # Data & puzzle databases
 *.csv
 resources/database/
+resources/books/
 resources/pgn/
 
 # Chess GUI metadata & index files (ChessBase, Scid, etc.)

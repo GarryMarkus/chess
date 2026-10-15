@@ -1,0 +1,762 @@
+[Event "Chapter 13: Realizing a Material Advantage - Lichess Exercise 01"]
+[Site "https://lichess.org/training/00aU5"]
+[Date "2026.10.11"]
+[Round "13.51"]
+[White "White to move"]
+[Black "Puzzle #00aU5"]
+[Result "*"]
+[FEN "8/8/8/p6p/P1K2k1P/8/8/8 w - - 6 48"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "13"]
+[Section "Lichess Exercises"]
+[PuzzleId "00aU5"]
+[PuzzleRating "763"]
+[Difficulty "★"]
+[Themes "crushing endgame master pawnEndgame short"]
+
+{ Lichess Tactical Exercise #1
+
+Puzzle ID: 00aU5
+Difficulty Rating: 763 (★)
+Themes: crushing endgame master pawnEndgame short
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gc4,Gb5][%cal Gc4b5] }
+48. Kb5 { [%csl Gb5][%cal Gc4b5] } 48... Ke5 { [%csl Ge5][%cal Gf4e5] } 49.
+Kxa5
+{ Winning material and securing a winning position. [%csl Ga5][%cal Gb5a5] } *
+
+
+
+[Event "Chapter 13: Realizing a Material Advantage - Lichess Exercise 02"]
+[Site "https://lichess.org/training/00K0G"]
+[Date "2026.10.11"]
+[Round "13.52"]
+[White "White to move"]
+[Black "Puzzle #00K0G"]
+[Result "*"]
+[FEN "8/8/8/2Pk4/pK4p1/3N4/4bP2/8 w - - 8 60"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "13"]
+[Section "Lichess Exercises"]
+[PuzzleId "00K0G"]
+[PuzzleRating "777"]
+[Difficulty "★"]
+[Themes "crushing endgame fork master short"]
+
+{ Lichess Tactical Exercise #2
+
+Puzzle ID: 00K0G
+Difficulty Rating: 777 (★)
+Themes: crushing endgame fork master short
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gd3,Gf4,Re2,Rd5][%cal Gd3f4,Rf4e2,Rf4d5] }
+60. Nf4+ { Forcing check! [%csl Gf4][%cal Gd3f4] } 60... Kc6
+{ [%csl Gc6][%cal Gd5c6] } 61. Nxe2
+{ Winning material and securing a winning position. [%csl Ge2][%cal Gf4e2] } *
+
+
+
+[Event "Chapter 13: Realizing a Material Advantage - Lichess Exercise 03"]
+[Site "https://lichess.org/training/00HIV"]
+[Date "2026.10.11"]
+[Round "13.53"]
+[White "White to move"]
+[Black "Puzzle #00HIV"]
+[Result "*"]
+[FEN "8/8/1p1k1n2/4p2p/1PP2pp1/3K4/3N1PPP/8 w - - 0 38"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "13"]
+[Section "Lichess Exercises"]
+[PuzzleId "00HIV"]
+[PuzzleRating "799"]
+[Difficulty "★"]
+[Themes "crushing endgame knightEndgame master short"]
+
+{ Lichess Tactical Exercise #3
+
+Puzzle ID: 00HIV
+Difficulty Rating: 799 (★)
+Themes: crushing endgame knightEndgame master short
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gd2,Ge4][%cal Gd2e4] }
+38. Ne4+ { Forcing check! [%csl Ge4][%cal Gd2e4] } 38... Nxe4
+{ [%csl Ge4][%cal Gf6e4] } 39. Kxe4
+{ Winning material and securing a winning position. [%csl Ge4][%cal Gd3e4] } *
+
+
+
+[Event "Chapter 13: Realizing a Material Advantage - Lichess Exercise 04"]
+[Site "https://lichess.org/training/00f9k"]
+[Date "2026.10.11"]
+[Round "13.54"]
+[White "White to move"]
+[Black "Puzzle #00f9k"]
+[Result "*"]
+[FEN "1br3k1/4pp1p/p1N3p1/1p6/8/PP2BN1P/6P1/6K1 w - - 1 28"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "13"]
+[Section "Lichess Exercises"]
+[PuzzleId "00f9k"]
+[PuzzleRating "853"]
+[Difficulty "★"]
+[Themes "crushing endgame fork short"]
+
+{ Lichess Tactical Exercise #4
+
+Puzzle ID: 00f9k
+Difficulty Rating: 853 (★)
+Themes: crushing endgame fork short
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gc6,Ge7,Rg6,Rc8][%cal Gc6e7,Re7g6,Re7c8] }
+28. Nxe7+ { Forcing check! [%csl Ge7][%cal Gc6e7] } 28... Kf8
+{ [%csl Gf8][%cal Gg8f8] } 29. Nxc8
+{ Winning material and securing a winning position. [%csl Gc8][%cal Ge7c8] } *
+
+
+
+[Event "Chapter 13: Realizing a Material Advantage - Lichess Exercise 05"]
+[Site "https://lichess.org/training/00Nej"]
+[Date "2026.10.11"]
+[Round "13.55"]
+[White "White to move"]
+[Black "Puzzle #00Nej"]
+[Result "*"]
+[FEN "6k1/1p3pp1/pB2q2p/2P1b3/1P6/6QP/4r1P1/3R3K w - - 5 34"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "13"]
+[Section "Lichess Exercises"]
+[PuzzleId "00Nej"]
+[PuzzleRating "1008"]
+[Difficulty "★"]
+[Themes "crushing endgame fork long"]
+
+{ Lichess Tactical Exercise #5
+
+Puzzle ID: 00Nej
+Difficulty Rating: 1008 (★)
+Themes: crushing endgame fork long
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gd1,Gd8,Rg8][%cal Gd1d8,Rd8g8] }
+34. Rd8+ { Forcing check! [%csl Gd8][%cal Gd1d8] } 34... Kh7
+{ [%csl Gh7][%cal Gg8h7] } 35. Qd3+ { Forcing check! [%csl Gd3][%cal Gg3d3] }
+35... Qg6 { [%csl Gg6][%cal Ge6g6] } 36. Qxe2
+{ Winning material and securing a winning position. [%csl Ge2][%cal Gd3e2] } *
+
+
+
+[Event "Chapter 13: Realizing a Material Advantage - Lichess Exercise 06"]
+[Site "https://lichess.org/training/00eLW"]
+[Date "2026.10.11"]
+[Round "13.56"]
+[White "Black to move"]
+[Black "Puzzle #00eLW"]
+[Result "*"]
+[FEN "8/8/3q3k/8/4pQ2/4P2P/5pK1/8 b - - 1 42"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "13"]
+[Section "Lichess Exercises"]
+[PuzzleId "00eLW"]
+[PuzzleRating "1073"]
+[Difficulty "★"]
+[Themes "crushing endgame queenEndgame short"]
+
+{ Lichess Tactical Exercise #6
+
+Puzzle ID: 00eLW
+Difficulty Rating: 1073 (★)
+Themes: crushing endgame queenEndgame short
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gd6,Gf4][%cal Gd6f4] }
+42... Qxf4 { [%csl Gf4][%cal Gd6f4] } 43. exf4 { [%csl Gf4][%cal Ge3f4] } 43...
+e3 { Winning material and securing a winning position. [%csl Ge3][%cal Ge4e3] }
+*
+
+
+
+[Event "Chapter 13: Realizing a Material Advantage - Lichess Exercise 07"]
+[Site "https://lichess.org/training/000rO"]
+[Date "2026.10.11"]
+[Round "13.57"]
+[White "Black to move"]
+[Black "Puzzle #000rO"]
+[Result "*"]
+[FEN "3R4/8/8/KB2b3/1p6/1P2k3/3p4/8 b - - 0 58"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "13"]
+[Section "Lichess Exercises"]
+[PuzzleId "000rO"]
+[PuzzleRating "1110"]
+[Difficulty "★★"]
+[Themes "crushing endgame fork master short"]
+
+{ Lichess Tactical Exercise #7
+
+Puzzle ID: 000rO
+Difficulty Rating: 1110 (★★)
+Themes: crushing endgame fork master short
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Ge5,Gc7,Ra5,Rd8][%cal Ge5c7,Rc7a5,Rc7d8] }
+58... Bc7+ { Forcing check! [%csl Gc7][%cal Ge5c7] } 59. Kxb4
+{ [%csl Gb4][%cal Ga5b4] } 59... Bxd8
+{ Winning material and securing a winning position. [%csl Gd8][%cal Gc7d8] } *
+
+
+
+[Event "Chapter 13: Realizing a Material Advantage - Lichess Exercise 08"]
+[Site "https://lichess.org/training/00ir2"]
+[Date "2026.10.11"]
+[Round "13.58"]
+[White "White to move"]
+[Black "Puzzle #00ir2"]
+[Result "*"]
+[FEN "8/6kp/p2P2b1/2p5/2P5/P5P1/2rR1K2/8 w - - 0 41"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "13"]
+[Section "Lichess Exercises"]
+[PuzzleId "00ir2"]
+[PuzzleRating "1347"]
+[Difficulty "★★"]
+[Themes "advancedPawn crushing endgame short"]
+
+{ Lichess Tactical Exercise #8
+
+Puzzle ID: 00ir2
+Difficulty Rating: 1347 (★★)
+Themes: advancedPawn crushing endgame short
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gd2,Gc2][%cal Gd2c2] }
+41. Rxc2 { [%csl Gc2][%cal Gd2c2] } 41... Bxc2 { [%csl Gc2][%cal Gg6c2] } 42.
+d7 { Winning material and securing a winning position. [%csl Gd7][%cal Gd6d7] }
+*
+
+
+
+[Event "Chapter 13: Realizing a Material Advantage - Lichess Exercise 09"]
+[Site "https://lichess.org/training/00Dxh"]
+[Date "2026.10.11"]
+[Round "13.59"]
+[White "Black to move"]
+[Black "Puzzle #00Dxh"]
+[Result "*"]
+[FEN "8/8/8/6R1/2pk2P1/1r5P/6K1/8 b - - 1 48"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "13"]
+[Section "Lichess Exercises"]
+[PuzzleId "00Dxh"]
+[PuzzleRating "1349"]
+[Difficulty "★★"]
+[Themes "advancedPawn crushing endgame master masterVsMaster rookEndgame short"]
+
+{ Lichess Tactical Exercise #9
+
+Puzzle ID: 00Dxh
+Difficulty Rating: 1349 (★★)
+Themes: advancedPawn crushing endgame master masterVsMaster rookEndgame short
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gc4,Gc3][%cal Gc4c3] }
+48... c3 { [%csl Gc3][%cal Gc4c3] } 49. Rg7 { [%csl Gg7][%cal Gg5g7] } 49... c2
+{ Winning material and securing a winning position. [%csl Gc2][%cal Gc3c2] } *
+
+
+
+[Event "Chapter 13: Realizing a Material Advantage - Lichess Exercise 10"]
+[Site "https://lichess.org/training/00fVJ"]
+[Date "2026.10.11"]
+[Round "13.60"]
+[White "Black to move"]
+[Black "Puzzle #00fVJ"]
+[Result "*"]
+[FEN "8/5pkp/P5p1/1Q2p3/RP1pP3/8/2rq1PPP/5BK1 b - - 1 36"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "13"]
+[Section "Lichess Exercises"]
+[PuzzleId "00fVJ"]
+[PuzzleRating "1364"]
+[Difficulty "★★"]
+[Themes "crushing endgame short"]
+
+{ Lichess Tactical Exercise #10
+
+Puzzle ID: 00fVJ
+Difficulty Rating: 1364 (★★)
+Themes: crushing endgame short
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gd2,Gf2][%cal Gd2f2] }
+36... Qxf2+ { Forcing check! [%csl Gf2][%cal Gd2f2] } 37. Kh1
+{ [%csl Gh1][%cal Gg1h1] } 37... Rc1
+{ Winning material and securing a winning position. [%csl Gc1][%cal Gc2c1] } *
+
+
+
+[Event "Chapter 13: Realizing a Material Advantage - Lichess Exercise 11"]
+[Site "https://lichess.org/training/00761"]
+[Date "2026.10.11"]
+[Round "13.61"]
+[White "White to move"]
+[Black "Puzzle #00761"]
+[Result "*"]
+[FEN "3r2k1/1b4bR/p2P2p1/3p2N1/2p5/2P2N2/PP6/2K5 w - - 0 29"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "13"]
+[Section "Lichess Exercises"]
+[PuzzleId "00761"]
+[PuzzleRating "1401"]
+[Difficulty "★★"]
+[Themes "attraction crushing endgame exposedKing fork long sacrifice"]
+
+{ Lichess Tactical Exercise #11
+
+Puzzle ID: 00761
+Difficulty Rating: 1401 (★★)
+Themes: attraction crushing endgame exposedKing fork long sacrifice
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gh7,Gg7,Rg6,Rb7][%cal Gh7g7,Rg7g6,Rg7b7] }
+29. Rxg7+ { Forcing check! [%csl Gg7][%cal Gh7g7] } 29... Kxg7
+{ [%csl Gg7][%cal Gg8g7] } 30. Ne6+ { Forcing check! [%csl Ge6][%cal Gg5e6] }
+30... Kg8 { [%csl Gg8][%cal Gg7g8] } 31. Nxd8
+{ Winning material and securing a winning position. [%csl Gd8][%cal Ge6d8] } *
+
+
+
+[Event "Chapter 13: Realizing a Material Advantage - Lichess Exercise 12"]
+[Site "https://lichess.org/training/00l0K"]
+[Date "2026.10.11"]
+[Round "13.62"]
+[White "Black to move"]
+[Black "Puzzle #00l0K"]
+[Result "*"]
+[FEN "2b5/2Q2p2/k7/1q2P3/1p6/1N3P2/1PP5/2K5 b - - 0 38"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "13"]
+[Section "Lichess Exercises"]
+[PuzzleId "00l0K"]
+[PuzzleRating "1654"]
+[Difficulty "★★"]
+[Themes "crushing deflection endgame skewer veryLong"]
+
+{ Lichess Tactical Exercise #12
+
+Puzzle ID: 00l0K
+Difficulty Rating: 1654 (★★)
+Themes: crushing deflection endgame skewer veryLong
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gb5,Gf1][%cal Gb5f1] }
+38... Qf1+ { Forcing check! [%csl Gf1][%cal Gb5f1] } 39. Kd2
+{ [%csl Gd2][%cal Gc1d2] } 39... Qf2+ { Forcing check! [%csl Gf2][%cal Gf1f2] }
+40. Kd3 { [%csl Gd3][%cal Gd2d3] } 40... Bf5+
+{ Forcing check! [%csl Gf5][%cal Gc8f5] } 41. Kc4 { [%csl Gc4][%cal Gd3c4] }
+41... Qxc2+ { Forcing check! [%csl Gc2][%cal Gf2c2] } 42. Kxb4
+{ [%csl Gb4][%cal Gc4b4] } 42... Qxc7
+{ Winning material and securing a winning position. [%csl Gc7][%cal Gc2c7] } *
+
+
+
+[Event "Chapter 13: Realizing a Material Advantage - Lichess Exercise 13"]
+[Site "https://lichess.org/training/00awL"]
+[Date "2026.10.11"]
+[Round "13.63"]
+[White "Black to move"]
+[Black "Puzzle #00awL"]
+[Result "*"]
+[FEN "4q1r1/k2r1Rp1/ppQ4p/3p4/3P4/2P1P3/PP4P1/2K2R2 b - - 0 35"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "13"]
+[Section "Lichess Exercises"]
+[PuzzleId "00awL"]
+[PuzzleRating "1739"]
+[Difficulty "★★★"]
+[Themes "crushing endgame short"]
+
+{ Lichess Tactical Exercise #13
+
+Puzzle ID: 00awL
+Difficulty Rating: 1739 (★★★)
+Themes: crushing endgame short
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gd7,Gf7][%cal Gd7f7] }
+35... Rxf7 { [%csl Gf7][%cal Gd7f7] } 36. Rxf7+
+{ Forcing check! [%csl Gf7][%cal Gf1f7] } 36... Qxf7
+{ Winning material and securing a winning position. [%csl Gf7][%cal Ge8f7] } *
+
+
+
+[Event "Chapter 13: Realizing a Material Advantage - Lichess Exercise 14"]
+[Site "https://lichess.org/training/00hA5"]
+[Date "2026.10.11"]
+[Round "13.64"]
+[White "White to move"]
+[Black "Puzzle #00hA5"]
+[Result "*"]
+[FEN "8/2p3k1/1p1p2Pn/p2P1K1P/P1P5/1P6/8/8 w - - 3 54"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "13"]
+[Section "Lichess Exercises"]
+[PuzzleId "00hA5"]
+[PuzzleRating "1739"]
+[Difficulty "★★★"]
+[Themes "crushing defensiveMove endgame knightEndgame master short"]
+
+{ Lichess Tactical Exercise #14
+
+Puzzle ID: 00hA5
+Difficulty Rating: 1739 (★★★)
+Themes: crushing defensiveMove endgame knightEndgame master short
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gf5,Ge6][%cal Gf5e6] }
+54. Ke6 { [%csl Ge6][%cal Gf5e6] } 54... Ng8 { [%csl Gg8][%cal Gh6g8] } 55. Kd7
+{ Winning material and securing a winning position. [%csl Gd7][%cal Ge6d7] } *
+
+
+
+[Event "Chapter 13: Realizing a Material Advantage - Lichess Exercise 15"]
+[Site "https://lichess.org/training/003aS"]
+[Date "2026.10.11"]
+[Round "13.65"]
+[White "Black to move"]
+[Black "Puzzle #003aS"]
+[Result "*"]
+[FEN "8/8/5k1p/6pP/1R4P1/1p2KP2/8/1r6 b - - 0 43"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "13"]
+[Section "Lichess Exercises"]
+[PuzzleId "003aS"]
+[PuzzleRating "1890"]
+[Difficulty "★★★"]
+[Themes "advancedPawn crushing defensiveMove endgame long rookEndgame"]
+
+{ Lichess Tactical Exercise #15
+
+Puzzle ID: 003aS
+Difficulty Rating: 1890 (★★★)
+Themes: advancedPawn crushing defensiveMove endgame long rookEndgame
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gb3,Gb2][%cal Gb3b2] }
+43... b2 { [%csl Gb2][%cal Gb3b2] } 44. Rb6+
+{ Forcing check! [%csl Gb6][%cal Gb4b6] } 44... Ke5 { [%csl Ge5][%cal Gf6e5] }
+45. f4+ { Forcing check! [%csl Gf4][%cal Gf3f4] } 45... gxf4+
+{ Decisive check winning overwhelming material! [%csl Gf4][%cal Gg5f4] } *
+
+
+
+[Event "Chapter 13: Realizing a Material Advantage - Lichess Exercise 16"]
+[Site "https://lichess.org/training/00aa9"]
+[Date "2026.10.11"]
+[Round "13.66"]
+[White "Black to move"]
+[Black "Puzzle #00aa9"]
+[Result "*"]
+[FEN "6k1/7p/6p1/5p2/5PP1/7P/1K6/8 b - - 0 42"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "13"]
+[Section "Lichess Exercises"]
+[PuzzleId "00aa9"]
+[PuzzleRating "1912"]
+[Difficulty "★★★"]
+[Themes "crushing endgame long pawnEndgame"]
+
+{ Lichess Tactical Exercise #16
+
+Puzzle ID: 00aa9
+Difficulty Rating: 1912 (★★★)
+Themes: crushing endgame long pawnEndgame
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gf5,Gg4][%cal Gf5g4] }
+42... fxg4 { [%csl Gg4][%cal Gf5g4] } 43. hxg4 { [%csl Gg4][%cal Gh3g4] } 43...
+h5 { [%csl Gh5][%cal Gh7h5] } 44. gxh5 { [%csl Gh5][%cal Gg4h5] } 44... gxh5
+{ Winning material and securing a winning position. [%csl Gh5][%cal Gg6h5] } *
+
+
+
+[Event "Chapter 13: Realizing a Material Advantage - Lichess Exercise 17"]
+[Site "https://lichess.org/training/0068D"]
+[Date "2026.10.11"]
+[Round "13.67"]
+[White "Black to move"]
+[Black "Puzzle #0068D"]
+[Result "*"]
+[FEN "7r/pppk4/2pN1r2/8/3P2p1/2P5/PP2RPP1/4R1K1 b - - 0 26"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "13"]
+[Section "Lichess Exercises"]
+[PuzzleId "0068D"]
+[PuzzleRating "1949"]
+[Difficulty "★★★"]
+[Themes "crushing endgame veryLong"]
+
+{ Lichess Tactical Exercise #17
+
+Puzzle ID: 0068D
+Difficulty Rating: 1949 (★★★)
+Themes: crushing endgame veryLong
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gf6,Gh6][%cal Gf6h6] }
+26... Rfh6 { [%csl Gh6][%cal Gf6h6] } 27. f4 { [%csl Gf4][%cal Gf2f4] } 27...
+g3 { [%csl Gg3][%cal Gg4g3] } 28. Re7+
+{ Forcing check! [%csl Ge7][%cal Ge2e7] } 28... Kxd6 { [%csl Gd6][%cal Gd7d6] }
+29. Kf1 { [%csl Gf1][%cal Gg1f1] } 29... Rh1+
+{ Decisive check winning overwhelming material! [%csl Gh1][%cal Gh6h1] } *
+
+
+
+[Event "Chapter 13: Realizing a Material Advantage - Lichess Exercise 18"]
+[Site "https://lichess.org/training/00NBR"]
+[Date "2026.10.11"]
+[Round "13.68"]
+[White "White to move"]
+[Black "Puzzle #00NBR"]
+[Result "*"]
+[FEN "8/1p3p2/1Pp1k3/p1Pn2p1/P2K3p/7P/4BPP1/8 w - - 2 34"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "13"]
+[Section "Lichess Exercises"]
+[PuzzleId "00NBR"]
+[PuzzleRating "2001"]
+[Difficulty "★★★"]
+[Themes "crushing endgame master short"]
+
+{ Lichess Tactical Exercise #18
+
+Puzzle ID: 00NBR
+Difficulty Rating: 2001 (★★★)
+Themes: crushing endgame master short
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Ge2,Gc4][%cal Ge2c4] }
+34. Bc4 { [%csl Gc4][%cal Ge2c4] } 34... Kd7 { [%csl Gd7][%cal Ge6d7] } 35.
+Bxd5
+{ Winning material and securing a winning position. [%csl Gd5][%cal Gc4d5] } *
+
+
+
+[Event "Chapter 13: Realizing a Material Advantage - Lichess Exercise 19"]
+[Site "https://lichess.org/training/00aNB"]
+[Date "2026.10.11"]
+[Round "13.69"]
+[White "Black to move"]
+[Black "Puzzle #00aNB"]
+[Result "*"]
+[FEN "8/7K/pp3k2/2p4P/P7/2P5/8/8 b - - 1 44"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "13"]
+[Section "Lichess Exercises"]
+[PuzzleId "00aNB"]
+[PuzzleRating "2229"]
+[Difficulty "★★★"]
+[Themes "crushing endgame pawnEndgame quietMove veryLong"]
+
+{ Lichess Tactical Exercise #19
+
+Puzzle ID: 00aNB
+Difficulty Rating: 2229 (★★★)
+Themes: crushing endgame pawnEndgame quietMove veryLong
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gc5,Gc4][%cal Gc5c4] }
+44... c4 { [%csl Gc4][%cal Gc5c4] } 45. Kg8 { [%csl Gg8][%cal Gh7g8] } 45...
+Kg5 { [%csl Gg5][%cal Gf6g5] } 46. Kf7 { [%csl Gf7][%cal Gg8f7] } 46... b5
+{ [%csl Gb5][%cal Gb6b5] } 47. axb5 { [%csl Gb5][%cal Ga4b5] } 47... axb5
+{ [%csl Gb5][%cal Ga6b5] } 48. Ke6 { [%csl Ge6][%cal Gf7e6] } 48... b4
+{ Winning material and securing a winning position. [%csl Gb4][%cal Gb5b4] } *
+
+
+
+[Event "Chapter 13: Realizing a Material Advantage - Lichess Exercise 20"]
+[Site "https://lichess.org/training/00FHO"]
+[Date "2026.10.11"]
+[Round "13.70"]
+[White "Black to move"]
+[Black "Puzzle #00FHO"]
+[Result "*"]
+[FEN "8/1pp5/p2p3p/3P1Pk1/P5P1/1P3K1R/8/2r5 b - - 2 39"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "13"]
+[Section "Lichess Exercises"]
+[PuzzleId "00FHO"]
+[PuzzleRating "2248"]
+[Difficulty "★★★"]
+[Themes "crushing endgame rookEndgame veryLong"]
+
+{ Lichess Tactical Exercise #20
+
+Puzzle ID: 00FHO
+Difficulty Rating: 2248 (★★★)
+Themes: crushing endgame rookEndgame veryLong
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gc1,Gc3][%cal Gc1c3] }
+39... Rc3+ { Forcing check! [%csl Gc3][%cal Gc1c3] } 40. Kg2
+{ [%csl Gg2][%cal Gf3g2] } 40... Rxh3 { [%csl Gh3][%cal Gc3h3] } 41. Kxh3
+{ [%csl Gh3][%cal Gg2h3] } 41... h5 { [%csl Gh5][%cal Gh6h5] } 42. gxh5
+{ [%csl Gh5][%cal Gg4h5] } 42... Kxh5
+{ Winning material and securing a winning position. [%csl Gh5][%cal Gg5h5] } *
+
+
+
+[Event "Chapter 13: Realizing a Material Advantage - Lichess Exercise 21"]
+[Site "https://lichess.org/training/00U2C"]
+[Date "2026.10.11"]
+[Round "13.71"]
+[White "Black to move"]
+[Black "Puzzle #00U2C"]
+[Result "*"]
+[FEN "8/8/1R5P/2p5/p1k1pP2/4P3/np1K4/8 b - - 1 48"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "13"]
+[Section "Lichess Exercises"]
+[PuzzleId "00U2C"]
+[PuzzleRating "2256"]
+[Difficulty "★★★"]
+[Themes "crushing defensiveMove endgame master quietMove veryLong"]
+
+{ Lichess Tactical Exercise #21
+
+Puzzle ID: 00U2C
+Difficulty Rating: 2256 (★★★)
+Themes: crushing defensiveMove endgame master quietMove veryLong
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Ga2,Gb4][%cal Ga2b4] }
+48... Nb4 { [%csl Gb4][%cal Ga2b4] } 49. Rxb4+
+{ Forcing check! [%csl Gb4][%cal Gb6b4] } 49... Kxb4 { [%csl Gb4][%cal Gc4b4] }
+50. Kc2 { [%csl Gc2][%cal Gd2c2] } 50... Ka3 { [%csl Ga3][%cal Gb4a3] } 51. h7
+{ [%csl Gh7][%cal Gh6h7] } 51... Ka2
+{ Winning material and securing a winning position. [%csl Ga2][%cal Ga3a2] } *
+
+
+
+[Event "Chapter 13: Realizing a Material Advantage - Lichess Exercise 22"]
+[Site "https://lichess.org/training/00KYC"]
+[Date "2026.10.11"]
+[Round "13.72"]
+[White "Black to move"]
+[Black "Puzzle #00KYC"]
+[Result "*"]
+[FEN "5rk1/pR5p/2r1pBp1/4P3/2b5/3p4/P4PPP/4R1K1 b - - 1 27"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "13"]
+[Section "Lichess Exercises"]
+[PuzzleId "00KYC"]
+[PuzzleRating "2272"]
+[Difficulty "★★★"]
+[Themes "advancedPawn clearance crushing endgame long master sacrifice"]
+
+{ Lichess Tactical Exercise #22
+
+Puzzle ID: 00KYC
+Difficulty Rating: 2272 (★★★)
+Themes: advancedPawn clearance crushing endgame long master sacrifice
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gf8,Gf6][%cal Gf8f6] }
+27... Rxf6 { [%csl Gf6][%cal Gf8f6] } 28. exf6 { [%csl Gf6][%cal Ge5f6] } 28...
+d2 { [%csl Gd2][%cal Gd3d2] } 29. Rd1 { [%csl Gd1][%cal Ge1d1] } 29... Be2
+{ Winning material and securing a winning position. [%csl Ge2][%cal Gc4e2] } *
+
+
+
+[Event "Chapter 13: Realizing a Material Advantage - Lichess Exercise 23"]
+[Site "https://lichess.org/training/00RvC"]
+[Date "2026.10.11"]
+[Round "13.73"]
+[White "Black to move"]
+[Black "Puzzle #00RvC"]
+[Result "*"]
+[FEN "3r2k1/pp3Rq1/6P1/7Q/8/bP5P/P5P1/7K b - - 2 30"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "13"]
+[Section "Lichess Exercises"]
+[PuzzleId "00RvC"]
+[PuzzleRating "2364"]
+[Difficulty "★★★"]
+[Themes "crushing endgame veryLong"]
+
+{ Lichess Tactical Exercise #23
+
+Puzzle ID: 00RvC
+Difficulty Rating: 2364 (★★★)
+Themes: crushing endgame veryLong
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gg7,Ga1][%cal Gg7a1] }
+30... Qa1+ { Forcing check! [%csl Ga1][%cal Gg7a1] } 31. Kh2
+{ [%csl Gh2][%cal Gh1h2] } 31... Bd6+ { Forcing check! [%csl Gd6][%cal Ga3d6] }
+32. g3 { [%csl Gg3][%cal Gg2g3] } 32... Bxg3+
+{ Forcing check! [%csl Gg3][%cal Gd6g3] } 33. Kg2 { [%csl Gg2][%cal Gh2g2] }
+33... Rd2+
+{ Decisive check winning overwhelming material! [%csl Gd2][%cal Gd8d2] } *
+
+
+
+[Event "Chapter 13: Realizing a Material Advantage - Lichess Exercise 24"]
+[Site "https://lichess.org/training/00jmD"]
+[Date "2026.10.11"]
+[Round "13.74"]
+[White "White to move"]
+[Black "Puzzle #00jmD"]
+[Result "*"]
+[FEN "8/1pp5/8/PP4p1/3k1pP1/3b4/1b1BB3/5K2 w - - 3 42"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "13"]
+[Section "Lichess Exercises"]
+[PuzzleId "00jmD"]
+[PuzzleRating "2757"]
+[Difficulty "★★★"]
+[Themes "bishopEndgame crushing endgame quietMove veryLong"]
+
+{ Lichess Tactical Exercise #24
+
+Puzzle ID: 00jmD
+Difficulty Rating: 2757 (★★★)
+Themes: bishopEndgame crushing endgame quietMove veryLong
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Ge2,Gd3][%cal Ge2d3] }
+42. Bxd3 { [%csl Gd3][%cal Ge2d3] } 42... Kxd3 { [%csl Gd3][%cal Gd4d3] } 43.
+Be1 { [%csl Ge1][%cal Gd2e1] } 43... Kc4 { [%csl Gc4][%cal Gd3c4] } 44. a6
+{ [%csl Ga6][%cal Ga5a6] } 44... bxa6 { [%csl Ga6][%cal Gb7a6] } 45. bxa6
+{ [%csl Ga6][%cal Gb5a6] } 45... Bd4 { [%csl Gd4][%cal Gb2d4] } 46. Bf2
+{ Winning material and securing a winning position. [%csl Gf2][%cal Ge1f2] } *
+
+
+

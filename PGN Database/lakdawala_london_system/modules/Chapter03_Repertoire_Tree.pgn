@@ -1,0 +1,93 @@
+[Event "Chapter 03: London versus Queen's Indian - Master Repertoire Tree"]
+[Site "London"]
+[Date "2010.??.??"]
+[Round "3.01"]
+[White "Repertoire for White"]
+[Black "Repertoire for White"]
+[Result "*"]
+[Annotator "Chess Analysis"]
+[Chapter "3"]
+[Section "Repertoire Tree"]
+[Topic "London System against the Queen's Indian Defense"]
+
+{ CHAPTER 03: LONDON VERSUS QUEEN'S INDIAN
+
+REPERTOIRE CONCEPT: CENTRAL HARMONY & CONTRASTING RECAPTURES
+
+Chapter Three investigates the popular Queen's Indian setup where Black adopts ...b6 and ...Bb7 against the London System. The defining watershed occurs when Black challenges the center with ...c5 and trades pawns on d4.
+
+1) The Asymmetrical Recapture (exd4): White sharpens the struggle by opening the e-file, stationing rooks centrally, and advancing kingside pawns with h3-h4! to create lethal attacking avenues (Games 25-26).
+
+2) The Central Recapture (cxd4): White recaptures towards the center, establishing queenside control on the c-file and preparing the central space surge e3-e4! or French-style clamp e4-e5! (Games 27-29).
+
+3) Confrontational Systems: Blatny's provocative Bd3 ignoring ...Nh5 (Games 32-33) and Miles's classical c2-c4 thrust (Games 34-35).
+
+[%csl Ge4,Gd4,Gc4,Gg5][%cal Gf4h2,Gd1e2,Gf1d3,Ge1g1] [%csl Ge4,Gd4,Gc4,Gg5][%cal f4h2,d1e2,f1d3,e1g1] }
+1. d4 { White establishes central presence with the queen's pawn. [%cal d2d4] }
+1... Nf6
+{ Black prevents e2-e4 and controls key central dark squares. [%cal g8f6] } 2.
+Nf3 { Developing the kingside knight harmoniously. [%cal g1f3] } 2... e6
+{ Preparing to develop the king's bishop or support the queen's bishop on the long diagonal. [%cal e7e6] }
+3. Bf4 { The hallmark bishop development of the London System. [%cal c1f4] }
+3... b6
+{ The Queen's Indian setup, aiming to fianchetto the bishop on b7. [%cal b7b6] }
+4. e3 { Solidifying d4 and creating the central pyramid. [%cal e2e3] } 4... Bb7
+{ Controlling the long a8-h1 diagonal and exerting pressure on e4. [%cal c8b7] }
+5. c4
+{ Miles's aggressive approach, entering Queen's Indian mainline territory with active central pressure. [%cal c2c4] }
+( 5. Bd3
+{ Developing the bishop on its most aggressive post targeting h7. [%cal f1d3] }
+5... Be7 { Developing the bishop. } ( 5... Be7
+{ Developing harmoniously. [%cal f8e7] } 6. h3
+{ Crucial prophylaxis, providing the f4-bishop an escape retreat on h2. [%cal h2h3] }
+6... c5
+{ Black strikes at d4, challenging White's central anchor. [%cal c7c5] } 7. c3
+{ Reinforcing d4 solidly. [%cal c2c3] } 7... O-O
+{ Black castles kingside into safety. [%cal e8g8] } 8. O-O
+{ White castles kingside. [%cal e1g1] } 8... Nc6
+{ Developing the knight with central pressure. [%cal b8c6] } 9. Nbd2
+{ Mobilizing the queenside knight to support central operations. [%cal b1d2] }
+9... cxd4
+{ The defining central capture. White now faces the fundamental recapture choice. [%cal c5d4] }
+10. cxd4
+{ Prié's positional choice! Recapturing towards the center, controlling the c-file, and preparing e3-e4. [%cal c3d4] }
+( 10. exd4
+{ The dynamic asymmetrical recapture! Opening the e-file for heavy piece infiltration and kingside attacking surges. [%cal e3d4] }
+10... d6 { Controlling e5 and preparing kingside defensive setup. [%cal d7d6] }
+11. Re1 { Occupying the open e-file with active rook placement. [%cal f1e1] }
+11... Re8 { Black contests the e-file. } 12. Nc4
+{ Targeting the d6-pawn and freeing d2 for piece coordination. [%cal d2c4] }
+12... Nd5 { Centralizing the knight. } 13. Bg3
+{ Preserving the bishop with active diagonal scope. [%cal f4g3] } 13... g6
+{ Black weakens dark squares to halt White's piece ingress. } 14. a4
+{ Seizing queenside space and restraining ...b6-b5. [%cal a2a4] } 14... a6
+{ Black prepares queen-wing counterplay. } 15. h4
+{ The devastating flank advance! White dismantles Black's kingside shelter. [%cal h3h4] }
+) 10... Rc8 { Black occupies the open c-file. [%cal a8c8] } 11. a3
+{ Restricting Black knight jumps to b4. [%cal a2a3] } 11... d6
+{ Black fortifies the center. } 12. Qe2
+{ Connecting rooks and preparing central expansion. [%cal d1e2] } 12... Qc7
+{ Black coordinates heavy pieces on the c-file. } 13. Rac1
+{ Contesting the open file with superior harmony. [%cal a1c1] } 13... Qb8
+{ Stepping out of the pin. } 14. Bh2
+{ Tucking the bishop safely away on h2. [%cal f4h2] } 14... Qa8
+{ Over-protecting the b7 bishop. } 15. e4
+{ The thematic central breakthrough! White establishes space advantage. [%cal e3e4] }
+) 6. Nbd2 { Developing the queen's knight. [%cal b1d2] } 6... Nh5
+{ Black targets the f4-bishop immediately. } 7. Qe2
+{ Blatny's provocative reply, ignoring the threat to castle queenside! [%cal d1e2] }
+7... d6 { Black solidifies the center. } 8. h4
+{ Launching an immediate kingside pawn storm! [%cal h2h4] } ) 5... Bb4+
+{ Black gives check, seeking rapid piece activity. [%cal f8b4] } 6. Nfd2
+{ Unpinning without conceding doubled pawns. [%cal f3d2] } 6... O-O
+{ Black secures the king. } 7. a3
+{ Asking the question of the b4-bishop. [%cal a2a3] } 7... Be7
+{ Retreating safely. } 8. Nc3
+{ Developing the queen's knight with strong central influence. [%cal b1c3] }
+8... d5 { Black establishes central counter-weight. [%cal d7d5] } 9. cxd5
+{ Liquidating central tension into a favorable pawn structure. [%cal c4d5] }
+9... exd5 { Recapturing. } 10. Bd3
+{ Active piece placement with excellent prospects. [%cal f1d3] } *
+
+
+

@@ -1,0 +1,190 @@
+[Event "Chapter 12: The Double Attack - Three Consecutive Double Attacks (Part 1)"]
+[Site "Moscow 1956"]
+[Date "2008.??.??"]
+[Round "12.01"]
+[White "T. Petrosian -- V. Simagin"]
+[Black "Theory Example"]
+[Result "1-0"]
+[FEN "5k2/p4r1p/3q4/2p1p1N1/P1P5/8/6QB/7K w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "12"]
+[Section "Theory"]
+[Topic "Three Consecutive Double Attacks (Part 1)"]
+
+{ T. Petrosian – V. Simagin, Moscow 1956. The start of a combination with three double attacks. }
+1. Qa8+
+{ The queen checks the king and attacks the undefended rook along the rank. }
+1... Kg7 2. Bxe5+ { A fork by the bishop against king and queen! } 2... Qxe5 3.
+Qh8+ { A skewer by the queen forcing the king onto the f7 fork square. } 3...
+Kxh8 4. Nxf7+
+{ The final decisive knight fork winning the queen back with interest! } 1-0
+
+
+
+[Event "Chapter 12: The Double Attack - Three Consecutive Double Attacks (Part 2)"]
+[Site "Moscow 1956"]
+[Date "2008.??.??"]
+[Round "12.02"]
+[White "T. Petrosian -- V. Simagin"]
+[Black "Theory Example"]
+[Result "1-0"]
+[FEN "7Q/p4rkp/3q4/2p1q1N1/P1P5/8/8/7K b - - 1 3"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "12"]
+[Section "Theory"]
+[Topic "Three Consecutive Double Attacks (Part 2)"]
+
+{ This position illustrates the queen skewer setting up the final knight fork. }
+3... Kxh8 4. Nxf7+ { The knight delivers a lethal royal fork. } 4... Kg7 5.
+Nxe5 { White emerges a knight ahead in a winning endgame. } 1-0
+
+
+
+[Event "Chapter 12: The Double Attack - Geometric Attacks Against the Queen"]
+[Site "Study 1903"]
+[Date "2008.??.??"]
+[Round "12.03"]
+[White "H. Rinck"]
+[Black "Theory Example"]
+[Result "1-0"]
+[FEN "6q1/6p1/2k4p/R6B/p7/8/2P3P1/2K5 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "12"]
+[Section "Theory"]
+[Topic "Geometric Attacks Against the Queen"]
+
+{ H. Rinck, 1903. White wins the opposing queen by a startling array of double attacks and skewers. }
+1. Ra8 Qxa8 ( 1... Qa2 2. Rxa4 Qxa4 ( 2... Qg8 3. Ra8 Qh7 4. Bg6
+{ A brilliant decoy double attack. } 4... Qxg6 5. Ra6+
+{ The final skewer wins the black queen! } ) 3. Be8+
+{ Again skewers the king and queen. } ) 2. Bf3+ { Skewers the king and queen. }
+1-0
+
+
+
+[Event "Chapter 12: The Double Attack - King Double Attack Defense"]
+[Site "Theoretical Study"]
+[Date "2008.??.??"]
+[Round "12.04"]
+[White "Theoretical Study"]
+[Black "Theory Example"]
+[Result "1/2-1/2"]
+[FEN "8/8/2k5/8/6K1/8/6pP/4b3 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "12"]
+[Section "Theory"]
+[Topic "King Double Attack Defense"]
+
+{ White to move secures a draw through king activity and double attack. } 1.
+Kh3 g1=Q { Stalemate! } ( 1... g1=N+
+{ Underpromotion to knight is the only try to avoid stalemate. } 2. Kg2 Ne2 3.
+Kf1 { A double attack by the king on both minor pieces forces a draw. } )
+1/2-1/2
+
+
+
+[Event "Chapter 12: The Double Attack - Attack on the Castled King (Part 1)"]
+[Site "Altenkirchen 1999"]
+[Date "2008.??.??"]
+[Round "12.05"]
+[White "A. Yusupov -- M. Holzhauer"]
+[Black "Theory Example"]
+[Result "1-0"]
+[FEN "r4rk1/1p1qnpp1/p2bbn1p/3p4/3P4/P1N1B1NP/1PBQ1PP1/R4RK1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "12"]
+[Section "Theory"]
+[Topic "Attack on the Castled King (Part 1)"]
+
+{ A double attack often forms part of a combination to rip open the opponent's castled position. }
+1. Bxh6 { A standard sacrifice to shatter Black's kingside pawns. } 1... gxh6
+2. Qxh6 Ng6 3. f4 { Preparing the decisive pawn fork f4-f5. } 1-0
+
+
+
+[Event "Chapter 12: The Double Attack - Attack on the Castled King (Part 2)"]
+[Site "Altenkirchen 1999"]
+[Date "2008.??.??"]
+[Round "12.06"]
+[White "A. Yusupov -- M. Holzhauer"]
+[Black "Theory Example"]
+[Result "1-0"]
+[FEN "r4rk1/1p1q1p2/p2bbn1Q/3p4/3P1P2/P1N1B1NP/1PB3P1/R4RK1 b - - 0 3"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "12"]
+[Section "Theory"]
+[Topic "Attack on the Castled King (Part 2)"]
+
+{ White prepares the advance f4-f5 to fork the bishop on e6 and the knight on g6. }
+3... Qc7 4. Nge2 { Preventing Black's counter-resource ...Bf4. } 4... Rfe8 5.
+f5 { The pawn fork arrives with crushing force! } 1-0
+
+
+
+[Event "Chapter 12: The Double Attack - Attack on the Castled King (Part 3)"]
+[Site "Altenkirchen 1999"]
+[Date "2008.??.??"]
+[Round "12.07"]
+[White "A. Yusupov -- M. Holzhauer"]
+[Black "Theory Example"]
+[Result "1-0"]
+[FEN "r3r1k1/1pq2p2/p2bbnnQ/3p1P2/3P4/P1N4P/1PB1N1P1/R4RK1 b - - 0 5"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "12"]
+[Section "Theory"]
+[Topic "Attack on the Castled King (Part 3)"]
+
+{ The fork on f5 breaks all resistance. } 5... Bf8 6. Qg5 Nh7 7. Qd2 Nh4 8.
+fxe6 { White wins a full piece and the game. } 1-0
+
+
+
+[Event "Chapter 12: The Double Attack - Trapping with Double Attacks"]
+[Site "Study 1909"]
+[Date "2008.??.??"]
+[Round "12.08"]
+[White "L. Kubbel"]
+[Black "Theory Example"]
+[Result "1-0"]
+[FEN "8/1p6/1k1P4/8/3N4/1P6/8/1b1K4 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "12"]
+[Section "Theory"]
+[Topic "Trapping with Double Attacks"]
+
+{ A double attack is particularly effective if one target is the king. } 1. Kc1
+Bd3 2. d7 Kc7 3. Ne6+ Kxd7 4. Nc5+
+{ The knight fork captures the bishop on d3. } 1-0
+
+
+
+[Event "Chapter 12: The Double Attack - Tactical Counter-Tricks"]
+[Site "Leningrad 1975"]
+[Date "2008.??.??"]
+[Round "12.09"]
+[White "V. Bagirov -- A. Yusupov"]
+[Black "Theory Example"]
+[Result "0-1"]
+[FEN "3r2k1/p1b2ppp/bp3q2/3pN3/P2P1P2/1Q6/1P3RPP/1B4K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "12"]
+[Section "Theory"]
+[Topic "Tactical Counter-Tricks"]
+
+{ Double attacks are dangerous, but tactical resources can neutralize them. }
+1. Qc2 { White attacks the bishop on c7 and pawn on h7. } 1... g6
+{ Black parries the mate and prepares a back-rank tactical counter-strike. } 2.
+Qxc7 Rc8 { Attacking the queen and threatening Rc1#. } 3. Qxa7 Rc1+
+{ White loses the rook and the game. } 0-1
+
+
+

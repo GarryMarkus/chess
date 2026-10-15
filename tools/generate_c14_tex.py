@@ -2,9 +2,9 @@ import json
 import os
 
 def generate_tex():
-    tex_path = "chapters/Chapter14_Open_files_and_outposts/Chapter14_Open_files_and_outposts.tex"
+    tex_path = "chapters/yusupov_fundamentals_1/Chapter14_Open_files_and_outposts/Chapter14_Open_files_and_outposts.tex"
 
-    with open("chapters/Chapter14_Open_files_and_outposts/lichess_exercises.json", "r", encoding="utf-8") as f:
+    with open("chapters/yusupov_fundamentals_1/Chapter14_Open_files_and_outposts/lichess_exercises.json", "r", encoding="utf-8") as f:
         lichess_puzzles = json.load(f)
 
     content = r"""\documentclass[12pt,twoside]{article}

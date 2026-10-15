@@ -1,0 +1,747 @@
+[Event "Chapter 11: The Pin - Lichess Exercise 01"]
+[Site "https://lichess.org/training/01gQ1"]
+[Date "2026.10.11"]
+[Round "11.51"]
+[White "White to move"]
+[Black "Puzzle #01gQ1"]
+[Result "*"]
+[FEN "2kr1b1r/pbp5/1pn1q2p/3p1pp1/3P4/P1P1BQ1B/1P3P1P/R3K1R1 w Q - 0 19"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Lichess Exercises"]
+[PuzzleId "01gQ1"]
+[PuzzleRating "908"]
+[Difficulty "★"]
+[Themes "advantage middlegame pin short"]
+
+{ Lichess Tactical Exercise #1
+
+Puzzle ID: 01gQ1
+Difficulty Rating: 908 (★)
+Themes: advantage middlegame pin short
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gh3,Gf5][%cal Gh3f5] }
+19. Bxf5 { [%csl Gf5][%cal Gh3f5] } 19... Qxf5 { [%csl Gf5][%cal Ge6f5] } 20.
+Qxf5+ { Decisive check winning overwhelming material! [%csl Gf5][%cal Gf3f5] }
+*
+
+
+
+[Event "Chapter 11: The Pin - Lichess Exercise 02"]
+[Site "https://lichess.org/training/039vE"]
+[Date "2026.10.11"]
+[Round "11.52"]
+[White "Black to move"]
+[Black "Puzzle #039vE"]
+[Result "*"]
+[FEN "rn2k3/pp3p2/2pp4/4p1Q1/2P1P1b1/2NP2Pq/PP3P1N/R4R1K b q - 0 20"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Lichess Exercises"]
+[PuzzleId "039vE"]
+[PuzzleRating "931"]
+[Difficulty "★"]
+[Themes "kingsideAttack mate mateIn2 middlegame pin short"]
+
+{ Lichess Tactical Exercise #2
+
+Puzzle ID: 039vE
+Difficulty Rating: 931 (★)
+Themes: kingsideAttack mate mateIn2 middlegame pin short
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gg4,Gf3,Rh1][%cal Gg4f3] }
+20... Bf3+ { Forcing check! [%csl Gf3][%cal Gg4f3] } 21. Kg1
+{ [%csl Gg1][%cal Gh1g1] } 21... Qg2#
+{ Checkmate! The king has no escape. [%csl Gg2,Rg2][%cal Gh3g2] } *
+
+
+
+[Event "Chapter 11: The Pin - Lichess Exercise 03"]
+[Site "https://lichess.org/training/01fG3"]
+[Date "2026.10.11"]
+[Round "11.53"]
+[White "White to move"]
+[Black "Puzzle #01fG3"]
+[Result "*"]
+[FEN "1kq1Q3/2p5/1p3p1p/4p3/8/2P1n3/PP1R2rP/7K w - - 4 32"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Lichess Exercises"]
+[PuzzleId "01fG3"]
+[PuzzleRating "999"]
+[Difficulty "★"]
+[Themes "advantage endgame master pin short"]
+
+{ Lichess Tactical Exercise #3
+
+Puzzle ID: 01fG3
+Difficulty Rating: 999 (★)
+Themes: advantage endgame master pin short
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gd2,Gd8][%cal Gd2d8] }
+32. Rd8 { [%csl Gd8][%cal Gd2d8] } 32... Qxd8 { [%csl Gd8][%cal Gc8d8] } 33.
+Qxd8+ { Decisive check winning overwhelming material! [%csl Gd8][%cal Ge8d8] }
+*
+
+
+
+[Event "Chapter 11: The Pin - Lichess Exercise 04"]
+[Site "https://lichess.org/training/01rgi"]
+[Date "2026.10.11"]
+[Round "11.54"]
+[White "White to move"]
+[Black "Puzzle #01rgi"]
+[Result "*"]
+[FEN "r2qkbnr/pp1npppb/2p4p/7P/2P1N3/3B1N2/PP2QPP1/R1B1K2R w KQkq - 1 11"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Lichess Exercises"]
+[PuzzleId "01rgi"]
+[PuzzleRating "1017"]
+[Difficulty "★"]
+[Themes "mate mateIn1 oneMove opening pin smotheredMate"]
+
+{ Lichess Tactical Exercise #4
+
+Puzzle ID: 01rgi
+Difficulty Rating: 1017 (★)
+Themes: mate mateIn1 oneMove opening pin smotheredMate
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Ge4,Gd6,Re8][%cal Ge4d6] }
+11. Nd6# { Checkmate! The king has no escape. [%csl Gd6,Rd6][%cal Ge4d6] } *
+
+
+
+[Event "Chapter 11: The Pin - Lichess Exercise 05"]
+[Site "https://lichess.org/training/03pES"]
+[Date "2026.10.11"]
+[Round "11.55"]
+[White "White to move"]
+[Black "Puzzle #03pES"]
+[Result "*"]
+[FEN "r1b3k1/p4qpp/1pp2p2/8/3P1b2/1QP2N1P/PP3PP1/4R1K1 w - - 0 19"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Lichess Exercises"]
+[PuzzleId "03pES"]
+[PuzzleRating "1037"]
+[Difficulty "★"]
+[Themes "master mate mateIn1 middlegame oneMove pin"]
+
+{ Lichess Tactical Exercise #5
+
+Puzzle ID: 03pES
+Difficulty Rating: 1037 (★)
+Themes: master mate mateIn1 middlegame oneMove pin
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Ge1,Ge8,Rg8][%cal Ge1e8] }
+19. Re8# { Checkmate! The king has no escape. [%csl Ge8,Re8][%cal Ge1e8] } *
+
+
+
+[Event "Chapter 11: The Pin - Lichess Exercise 06"]
+[Site "https://lichess.org/training/030ui"]
+[Date "2026.10.11"]
+[Round "11.56"]
+[White "White to move"]
+[Black "Puzzle #030ui"]
+[Result "*"]
+[FEN "2kr3r/pp1q1ppp/2pb1n2/3p4/6P1/2NB3P/PPPQ1P2/2KRR3 w - - 0 16"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Lichess Exercises"]
+[PuzzleId "030ui"]
+[PuzzleRating "1042"]
+[Difficulty "★"]
+[Themes "advantage middlegame pin short"]
+
+{ Lichess Tactical Exercise #6
+
+Puzzle ID: 030ui
+Difficulty Rating: 1042 (★)
+Themes: advantage middlegame pin short
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gd3,Gf5][%cal Gd3f5] }
+16. Bf5 { [%csl Gf5][%cal Gd3f5] } 16... Qxf5 { [%csl Gf5][%cal Gd7f5] } 17.
+gxf5
+{ Winning material and securing a winning position. [%csl Gf5][%cal Gg4f5] } *
+
+
+
+[Event "Chapter 11: The Pin - Lichess Exercise 07"]
+[Site "https://lichess.org/training/02Hp8"]
+[Date "2026.10.11"]
+[Round "11.57"]
+[White "White to move"]
+[Black "Puzzle #02Hp8"]
+[Result "*"]
+[FEN "5qr1/3R1Qbk/p7/1p5p/2p4P/P7/1PP3P1/7K w - - 0 39"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Lichess Exercises"]
+[PuzzleId "02Hp8"]
+[PuzzleRating "1118"]
+[Difficulty "★★"]
+[Themes "endgame mate mateIn1 oneMove pin"]
+
+{ Lichess Tactical Exercise #7
+
+Puzzle ID: 02Hp8
+Difficulty Rating: 1118 (★★)
+Themes: endgame mate mateIn1 oneMove pin
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gf7,Gh5,Rh7][%cal Gf7h5] }
+39. Qxh5# { Checkmate! The king has no escape. [%csl Gh5,Rh5][%cal Gf7h5] } *
+
+
+
+[Event "Chapter 11: The Pin - Lichess Exercise 08"]
+[Site "https://lichess.org/training/02gvL"]
+[Date "2026.10.11"]
+[Round "11.58"]
+[White "Black to move"]
+[Black "Puzzle #02gvL"]
+[Result "*"]
+[FEN "8/1r1q2kp/R1Rp1pp1/1PpP4/4P3/5P2/1Q3KPr/8 b - - 1 35"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Lichess Exercises"]
+[PuzzleId "02gvL"]
+[PuzzleRating "1479"]
+[Difficulty "★★"]
+[Themes "crushing endgame long pin"]
+
+{ Lichess Tactical Exercise #8
+
+Puzzle ID: 02gvL
+Difficulty Rating: 1479 (★★)
+Themes: crushing endgame long pin
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gd7,Gh3][%cal Gd7h3] }
+35... Qh3 { [%csl Gh3][%cal Gd7h3] } 36. Ke3 { [%csl Ge3][%cal Gf2e3] } 36...
+Rxg2 { [%csl Gg2][%cal Gh2g2] } 37. Qxg2 { [%csl Gg2][%cal Gb2g2] } 37... Qxg2
+{ Winning material and securing a winning position. [%csl Gg2][%cal Gh3g2] } *
+
+
+
+[Event "Chapter 11: The Pin - Lichess Exercise 09"]
+[Site "https://lichess.org/training/01c20"]
+[Date "2026.10.11"]
+[Round "11.59"]
+[White "White to move"]
+[Black "Puzzle #01c20"]
+[Result "*"]
+[FEN "2kr3r/Qpp3pp/6n1/nq1Pp1p1/4B1P1/B1P4P/1P6/2KbR3 w - - 0 25"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Lichess Exercises"]
+[PuzzleId "01c20"]
+[PuzzleRating "1507"]
+[Difficulty "★★"]
+[Themes "mate mateIn2 middlegame pin short"]
+
+{ Lichess Tactical Exercise #9
+
+Puzzle ID: 01c20
+Difficulty Rating: 1507 (★★)
+Themes: mate mateIn2 middlegame pin short
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Ge4,Gf5,Rc8][%cal Ge4f5] }
+25. Bf5+ { Forcing check! [%csl Gf5][%cal Ge4f5] } 25... Rd7
+{ [%csl Gd7][%cal Gd8d7] } 26. Qa8#
+{ Checkmate! The king has no escape. [%csl Ga8,Ra8][%cal Ga7a8] } *
+
+
+
+[Event "Chapter 11: The Pin - Lichess Exercise 10"]
+[Site "https://lichess.org/training/017Vq"]
+[Date "2026.10.11"]
+[Round "11.60"]
+[White "Black to move"]
+[Black "Puzzle #017Vq"]
+[Result "*"]
+[FEN "5q1k/pr4pp/2p4B/4Q3/7P/2P5/P1PK4/4R3 b - - 6 30"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Lichess Exercises"]
+[PuzzleId "017Vq"]
+[PuzzleRating "1593"]
+[Difficulty "★★"]
+[Themes "advantage endgame long pin"]
+
+{ Lichess Tactical Exercise #10
+
+Puzzle ID: 017Vq
+Difficulty Rating: 1593 (★★)
+Themes: advantage endgame long pin
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gb7,Gd7][%cal Gb7d7] }
+30... Rd7+ { Forcing check! [%csl Gd7][%cal Gb7d7] } 31. Ke2
+{ [%csl Ge2][%cal Gd2e2] } 31... Re7 { [%csl Ge7][%cal Gd7e7] } 32. Qxe7
+{ [%csl Ge7][%cal Ge5e7] } 32... Qxe7+
+{ Decisive check winning overwhelming material! [%csl Ge7][%cal Gf8e7] } *
+
+
+
+[Event "Chapter 11: The Pin - Lichess Exercise 11"]
+[Site "https://lichess.org/training/0150p"]
+[Date "2026.10.11"]
+[Round "11.61"]
+[White "Black to move"]
+[Black "Puzzle #0150p"]
+[Result "*"]
+[FEN "8/pp4k1/2b2pr1/3R4/PP1Q4/8/7P/7K b - - 0 31"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Lichess Exercises"]
+[PuzzleId "0150p"]
+[PuzzleRating "1677"]
+[Difficulty "★★"]
+[Themes "crushing endgame long pin"]
+
+{ Lichess Tactical Exercise #11
+
+Puzzle ID: 0150p
+Difficulty Rating: 1677 (★★)
+Themes: crushing endgame long pin
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gg6,Gg5][%cal Gg6g5] }
+31... Rg5 { [%csl Gg5][%cal Gg6g5] } 32. h4 { [%csl Gh4][%cal Gh2h4] } 32...
+Rxd5 { [%csl Gd5][%cal Gg5d5] } 33. Qxd5 { [%csl Gd5][%cal Gd4d5] } 33... Bxd5+
+{ Decisive check winning overwhelming material! [%csl Gd5][%cal Gc6d5] } *
+
+
+
+[Event "Chapter 11: The Pin - Lichess Exercise 12"]
+[Site "https://lichess.org/training/03vcU"]
+[Date "2026.10.11"]
+[Round "11.62"]
+[White "Black to move"]
+[Black "Puzzle #03vcU"]
+[Result "*"]
+[FEN "r2qr3/p1p3k1/6pn/2Q1N3/4P3/2N4b/PPP2PP1/R4RK1 b - - 1 18"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Lichess Exercises"]
+[PuzzleId "03vcU"]
+[PuzzleRating "1685"]
+[Difficulty "★★"]
+[Themes "advantage defensiveMove long middlegame pin"]
+
+{ Lichess Tactical Exercise #12
+
+Puzzle ID: 03vcU
+Difficulty Rating: 1685 (★★)
+Themes: advantage defensiveMove long middlegame pin
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gd8,Gg5][%cal Gd8g5] }
+18... Qg5 { [%csl Gg5][%cal Gd8g5] } 19. Qxc7+
+{ Forcing check! [%csl Gc7][%cal Gc5c7] } 19... Re7 { [%csl Ge7][%cal Ge8e7] }
+20. Qxe7+ { Forcing check! [%csl Ge7][%cal Gc7e7] } 20... Qxe7
+{ Winning material and securing a winning position. [%csl Ge7][%cal Gg5e7] } *
+
+
+
+[Event "Chapter 11: The Pin - Lichess Exercise 13"]
+[Site "https://lichess.org/training/01p79"]
+[Date "2026.10.11"]
+[Round "11.63"]
+[White "White to move"]
+[Black "Puzzle #01p79"]
+[Result "*"]
+[FEN "6k1/p1q3b1/2p3QR/3p4/5r2/4PK2/Pr6/6R1 w - - 0 29"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Lichess Exercises"]
+[PuzzleId "01p79"]
+[PuzzleRating "1774"]
+[Difficulty "★★★"]
+[Themes "crushing defensiveMove long middlegame pin"]
+
+{ Lichess Tactical Exercise #13
+
+Puzzle ID: 01p79
+Difficulty Rating: 1774 (★★★)
+Themes: crushing defensiveMove long middlegame pin
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Ge3,Gf4][%cal Ge3f4] }
+29. exf4 { [%csl Gf4][%cal Ge3f4] } 29... Rf2+
+{ Forcing check! [%csl Gf2][%cal Gb2f2] } 30. Kxf2 { [%csl Gf2][%cal Gf3f2] }
+30... Qxf4+ { Forcing check! [%csl Gf4][%cal Gc7f4] } 31. Ke2
+{ Winning material and securing a winning position. [%csl Ge2][%cal Gf2e2] } *
+
+
+
+[Event "Chapter 11: The Pin - Lichess Exercise 14"]
+[Site "https://lichess.org/training/02Hhq"]
+[Date "2026.10.11"]
+[Round "11.64"]
+[White "Black to move"]
+[Black "Puzzle #02Hhq"]
+[Result "*"]
+[FEN "1b6/p6k/1p5p/3p1p2/PP1QnP2/2P3Pq/7P/4R2K b - - 2 40"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Lichess Exercises"]
+[PuzzleId "02Hhq"]
+[PuzzleRating "1826"]
+[Difficulty "★★★"]
+[Themes "crushing endgame pin short"]
+
+{ Lichess Tactical Exercise #14
+
+Puzzle ID: 02Hhq
+Difficulty Rating: 1826 (★★★)
+Themes: crushing endgame pin short
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Ge4,Gg3][%cal Ge4g3] }
+40... Nxg3+ { Forcing check! [%csl Gg3][%cal Ge4g3] } 41. Kg1
+{ [%csl Gg1][%cal Gh1g1] } 41... Ne4
+{ Winning material and securing a winning position. [%csl Ge4][%cal Gg3e4] } *
+
+
+
+[Event "Chapter 11: The Pin - Lichess Exercise 15"]
+[Site "https://lichess.org/training/04BxX"]
+[Date "2026.10.11"]
+[Round "11.65"]
+[White "Black to move"]
+[Black "Puzzle #04BxX"]
+[Result "*"]
+[FEN "3r3r/bpq3k1/p4ppp/5b2/2B3P1/1P3N1P/PB3P2/RNQ1R1K1 b - - 0 20"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Lichess Exercises"]
+[PuzzleId "04BxX"]
+[PuzzleRating "1861"]
+[Difficulty "★★★"]
+[Themes "crushing kingsideAttack middlegame pin short"]
+
+{ Lichess Tactical Exercise #15
+
+Puzzle ID: 04BxX
+Difficulty Rating: 1861 (★★★)
+Themes: crushing kingsideAttack middlegame pin short
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gc7,Gg3][%cal Gc7g3] }
+20... Qg3+ { Forcing check! [%csl Gg3][%cal Gc7g3] } 21. Kh1
+{ [%csl Gh1][%cal Gg1h1] } 21... Qxf3+
+{ Decisive check winning overwhelming material! [%csl Gf3][%cal Gg3f3] } *
+
+
+
+[Event "Chapter 11: The Pin - Lichess Exercise 16"]
+[Site "https://lichess.org/training/013Kj"]
+[Date "2026.10.11"]
+[Round "11.66"]
+[White "White to move"]
+[Black "Puzzle #013Kj"]
+[Result "*"]
+[FEN "2r2rk1/pp3p2/4p3/3p2q1/3P4/P1N4Q/1PP5/1R4K1 w - - 0 31"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Lichess Exercises"]
+[PuzzleId "013Kj"]
+[PuzzleRating "1912"]
+[Difficulty "★★★"]
+[Themes "advantage clearance defensiveMove endgame long master pin"]
+
+{ Lichess Tactical Exercise #16
+
+Puzzle ID: 013Kj
+Difficulty Rating: 1912 (★★★)
+Themes: advantage clearance defensiveMove endgame long master pin
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gg1,Gh1][%cal Gg1h1] }
+31. Kh1 { [%csl Gh1][%cal Gg1h1] } 31... Qg6 { [%csl Gg6][%cal Gg5g6] } 32. Rg1
+{ [%csl Gg1][%cal Gb1g1] } 32... Kg7 { [%csl Gg7][%cal Gg8g7] } 33. Rxg6+
+{ Decisive check winning overwhelming material! [%csl Gg6][%cal Gg1g6] } *
+
+
+
+[Event "Chapter 11: The Pin - Lichess Exercise 17"]
+[Site "https://lichess.org/training/04CXP"]
+[Date "2026.10.11"]
+[Round "11.67"]
+[White "Black to move"]
+[Black "Puzzle #04CXP"]
+[Result "*"]
+[FEN "6k1/5pp1/4p2p/3b1q2/1Q3B2/5PP1/1Pr1PK1P/7R b - - 2 29"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Lichess Exercises"]
+[PuzzleId "04CXP"]
+[PuzzleRating "1969"]
+[Difficulty "★★★"]
+[Themes "advantage endgame master pin short"]
+
+{ Lichess Tactical Exercise #17
+
+Puzzle ID: 04CXP
+Difficulty Rating: 1969 (★★★)
+Themes: advantage endgame master pin short
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gf5,Gd3][%cal Gf5d3] }
+29... Qd3 { [%csl Gd3][%cal Gf5d3] } 30. Qb8+
+{ Forcing check! [%csl Gb8][%cal Gb4b8] } 30... Kh7
+{ Winning material and securing a winning position. [%csl Gh7][%cal Gg8h7] } *
+
+
+
+[Event "Chapter 11: The Pin - Lichess Exercise 18"]
+[Site "https://lichess.org/training/03M6W"]
+[Date "2026.10.11"]
+[Round "11.68"]
+[White "Black to move"]
+[Black "Puzzle #03M6W"]
+[Result "*"]
+[FEN "7k/ppp3rr/1b1p4/4pQ2/4P1q1/P2P2B1/1PP1RP1P/R5K1 b - - 1 24"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Lichess Exercises"]
+[PuzzleId "03M6W"]
+[PuzzleRating "2041"]
+[Difficulty "★★★"]
+[Themes "kingsideAttack long mate mateIn3 middlegame pin sacrifice"]
+
+{ Lichess Tactical Exercise #18
+
+Puzzle ID: 03M6W
+Difficulty Rating: 2041 (★★★)
+Themes: kingsideAttack long mate mateIn3 middlegame pin sacrifice
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gg4,Gg3,Rg1][%cal Gg4g3] }
+24... Qxg3+ { Forcing check! [%csl Gg3][%cal Gg4g3] } 25. hxg3
+{ [%csl Gg3][%cal Gh2g3] } 25... Rxg3+
+{ Forcing check! [%csl Gg3][%cal Gg7g3] } 26. Kf1 { [%csl Gf1][%cal Gg1f1] }
+26... Rh1# { Checkmate! The king has no escape. [%csl Gh1,Rh1][%cal Gh7h1] } *
+
+
+
+[Event "Chapter 11: The Pin - Lichess Exercise 19"]
+[Site "https://lichess.org/training/02es1"]
+[Date "2026.10.11"]
+[Round "11.69"]
+[White "Black to move"]
+[Black "Puzzle #02es1"]
+[Result "*"]
+[FEN "1nq2r1k/1b1r1p1p/p5p1/3Nb3/2P2B2/N4Q2/PP3PPP/2KR3R b - - 2 22"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Lichess Exercises"]
+[PuzzleId "02es1"]
+[PuzzleRating "2247"]
+[Difficulty "★★★"]
+[Themes "advantage middlegame pin short"]
+
+{ Lichess Tactical Exercise #19
+
+Puzzle ID: 02es1
+Difficulty Rating: 2247 (★★★)
+Themes: advantage middlegame pin short
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Ge5,Gf4][%cal Ge5f4] }
+22... Bxf4+ { Forcing check! [%csl Gf4][%cal Ge5f4] } 23. Qxf4
+{ [%csl Gf4][%cal Gf3f4] } 23... Bxd5
+{ Winning material and securing a winning position. [%csl Gd5][%cal Gb7d5] } *
+
+
+
+[Event "Chapter 11: The Pin - Lichess Exercise 20"]
+[Site "https://lichess.org/training/02yrs"]
+[Date "2026.10.11"]
+[Round "11.70"]
+[White "Black to move"]
+[Black "Puzzle #02yrs"]
+[Result "*"]
+[FEN "2kr1bnr/Bpq2ppp/2p1p3/3pP1N1/8/1P1Q4/P1P2PPP/RN2K2R b KQ - 0 11"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Lichess Exercises"]
+[PuzzleId "02yrs"]
+[PuzzleRating "2310"]
+[Difficulty "★★★"]
+[Themes "advantage fork long opening pin"]
+
+{ Lichess Tactical Exercise #20
+
+Puzzle ID: 02yrs
+Difficulty Rating: 2310 (★★★)
+Themes: advantage fork long opening pin
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gc7,Ge5,Ra1,Re1][%cal Gc7e5,Re5a1,Re5e1] }
+11... Qxe5+ { Forcing check! [%csl Ge5][%cal Gc7e5] } 12. Qe3
+{ [%csl Ge3][%cal Gd3e3] } 12... Qxa1 { [%csl Ga1][%cal Ge5a1] } 13. O-O
+{ [%csl Gg1][%cal Ge1g1] } 13... Qf6
+{ Winning material and securing a winning position. [%csl Gf6][%cal Ga1f6] } *
+
+
+
+[Event "Chapter 11: The Pin - Lichess Exercise 21"]
+[Site "https://lichess.org/training/006XF"]
+[Date "2026.10.11"]
+[Round "11.71"]
+[White "White to move"]
+[Black "Puzzle #006XF"]
+[Result "*"]
+[FEN "r5kr/pp1qb1p1/2p4p/3pP2Q/3Pb3/2P1B3/PP4PP/R4RK1 w - - 2 18"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Lichess Exercises"]
+[PuzzleId "006XF"]
+[PuzzleRating "2372"]
+[Difficulty "★★★"]
+[Themes "advantage long middlegame pin"]
+
+{ Lichess Tactical Exercise #21
+
+Puzzle ID: 006XF
+Difficulty Rating: 2372 (★★★)
+Themes: advantage long middlegame pin
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gh5,Gf7][%cal Gh5f7] }
+18. Qf7+ { Forcing check! [%csl Gf7][%cal Gh5f7] } 18... Kh7
+{ [%csl Gh7][%cal Gg8h7] } 19. Rf6 { [%csl Gf6][%cal Gf1f6] } 19... Bxf6
+{ [%csl Gf6][%cal Ge7f6] } 20. Qxd7
+{ Winning material and securing a winning position. [%csl Gd7][%cal Gf7d7] } *
+
+
+
+[Event "Chapter 11: The Pin - Lichess Exercise 22"]
+[Site "https://lichess.org/training/04gvE"]
+[Date "2026.10.11"]
+[Round "11.72"]
+[White "Black to move"]
+[Black "Puzzle #04gvE"]
+[Result "*"]
+[FEN "5r2/ppp1k2R/6Q1/4P3/5r2/P2P4/1P1q1BK1/4R3 b - - 7 37"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Lichess Exercises"]
+[PuzzleId "04gvE"]
+[PuzzleRating "2373"]
+[Difficulty "★★★"]
+[Themes "crushing defensiveMove long middlegame pin"]
+
+{ Lichess Tactical Exercise #22
+
+Puzzle ID: 04gvE
+Difficulty Rating: 2373 (★★★)
+Themes: crushing defensiveMove long middlegame pin
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Ge7,Gd8][%cal Ge7d8] }
+37... Kd8 { [%csl Gd8][%cal Ge7d8] } 38. Kh1 { [%csl Gh1][%cal Gg2h1] } 38...
+Qxf2 { [%csl Gf2][%cal Gd2f2] } 39. Qg5+
+{ Forcing check! [%csl Gg5][%cal Gg6g5] } 39... Kc8
+{ Winning material and securing a winning position. [%csl Gc8][%cal Gd8c8] } *
+
+
+
+[Event "Chapter 11: The Pin - Lichess Exercise 23"]
+[Site "https://lichess.org/training/010rQ"]
+[Date "2026.10.11"]
+[Round "11.73"]
+[White "White to move"]
+[Black "Puzzle #010rQ"]
+[Result "*"]
+[FEN "r3kb1r/1p1b1p2/p2ppp1p/2q2P1B/2nNP3/2N3R1/P1PQ2PP/1R4K1 w kq - 1 20"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Lichess Exercises"]
+[PuzzleId "010rQ"]
+[PuzzleRating "2425"]
+[Difficulty "★★★"]
+[Themes "advantage long middlegame pin quietMove"]
+
+{ Lichess Tactical Exercise #23
+
+Puzzle ID: 010rQ
+Difficulty Rating: 2425 (★★★)
+Themes: advantage long middlegame pin quietMove
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gd2,Gf2][%cal Gd2f2] }
+20. Qf2 { [%csl Gf2][%cal Gd2f2] } 20... e5 { [%csl Ge5][%cal Ge6e5] } 21. Ne6
+{ [%csl Ge6][%cal Gd4e6] } 21... Qxf2+
+{ Forcing check! [%csl Gf2][%cal Gc5f2] } 22. Kxf2
+{ Winning material and securing a winning position. [%csl Gf2][%cal Gg1f2] } *
+
+
+
+[Event "Chapter 11: The Pin - Lichess Exercise 24"]
+[Site "https://lichess.org/training/049gH"]
+[Date "2026.10.11"]
+[Round "11.74"]
+[White "Black to move"]
+[Black "Puzzle #049gH"]
+[Result "*"]
+[FEN "2krr3/1ppq1pp1/B1n2b1p/2pN1P1n/Q3P2P/5P2/PP3B2/2R1K2R b K - 2 20"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Lichess Exercises"]
+[PuzzleId "049gH"]
+[PuzzleRating "2426"]
+[Difficulty "★★★"]
+[Themes "advantage long middlegame pin quietMove"]
+
+{ Lichess Tactical Exercise #24
+
+Puzzle ID: 049gH
+Difficulty Rating: 2426 (★★★)
+Themes: advantage long middlegame pin quietMove
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gd7,Gd5][%cal Gd7d5] }
+20... Qxd5 { [%csl Gd5][%cal Gd7d5] } 21. O-O { [%csl Gg1][%cal Ge1g1] } 21...
+Qd6 { [%csl Gd6][%cal Gd5d6] } 22. Bxb7+
+{ Forcing check! [%csl Gb7][%cal Ga6b7] } 22... Kxb7
+{ Winning material and securing a winning position. [%csl Gb7][%cal Gc8b7] } *
+
+
+

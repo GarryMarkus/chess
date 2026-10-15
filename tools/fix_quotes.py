@@ -1,6 +1,6 @@
 import re
 
-with open('chapters/Chapter01_Mating_motifs/Chapter01_Mating_motifs.tex', 'r', encoding='utf-8') as f:
+with open('chapters/yusupov_fundamentals_1/Chapter01_Mating_motifs/Chapter01_Mating_motifs.tex', 'r', encoding='utf-8') as f:
     tex = f.read()
 
 pattern = r'\\\\vspace\{0\.2cm\}\n\\\\textbf\{(.*?)\}\s*(.*?)(?=\n\s*\n|\n\s*\\vspace|\n\s*\\begin|\n\s*\\noindent)'
@@ -36,5 +36,5 @@ def an_replacer(match):
 
 tex = re.sub(anastasia_pattern, an_replacer, tex)
 
-with open('chapters/Chapter01_Mating_motifs/Chapter01_Mating_motifs.tex', 'w', encoding='utf-8') as f:
+with open('chapters/yusupov_fundamentals_1/Chapter01_Mating_motifs/Chapter01_Mating_motifs.tex', 'w', encoding='utf-8') as f:
     f.write(tex)

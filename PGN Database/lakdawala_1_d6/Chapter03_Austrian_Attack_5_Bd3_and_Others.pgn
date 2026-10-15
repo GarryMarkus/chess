@@ -1,0 +1,1353 @@
+[Event "Chapter 03: Pribyl/Rat vs Austrian Attack: 5 Bd3 and Others - Master Repertoire Tree"]
+[Site "San Diego"]
+[Date "2011.??.??"]
+[Round "3.01"]
+[White "Repertoire for Black"]
+[Black "Repertoire for Black"]
+[Result "*"]
+[Annotator "Chess Analysis"]
+[Chapter "3"]
+[Section "Repertoire Tree"]
+[Topic "Austrian Attack 5.Bd3 / 5.Bd2 (1.e4 d6 2.d4 Nf6 3.Nc3 c6 4.f4 Qa5)"]
+
+{ CHAPTER 03: PRIBYL/RAT VERSUS THE AUSTRIAN ATTACK: 5 Bd3 AND OTHERS
+
+REPERTOIRE CONCEPT: DISMANTLING THE CLASSICAL SPACE ADVANTAGE WITH CENTRAL COUNTERS
+
+When White avoids the sharp e-pawn thrust and develops the bishop to d3 or d2, Black immediately strikes back with the central counter e7-e5!
+
+Against the bishop development to d3 with an early central challenge, White must choose how to handle the pawn tension:
+1. Developing knights naturally and allowing liquidation on d4: Black adopts a dynamic dragon setup with g6, targeting White's isolated e4-pawn while preparing rapid queenside expansion.
+2. Central exchange on e5 followed by f5 or fxe5: Black seizes the critical e5-square as an unshakeable outpost.
+3. Alternative bishop setups on d2: Black exploits the queen pin on the fourth rank and breaks through dynamically.
+
+Across all variations, Black leverages control of e5, mobile queenside pawn majorities, and sharp tactical deflections. [%csl Ge5,Ge4,Ga5][%cal Gc8g4,Gf6e4,Gd8a5] [%csl Ge5,Ge4,Ga5][%cal c8g4,f6e4,d8a5] }
+1. e4 { White occupies the center. [%cal e2e4] } 1... d6
+{ The flexible universal opening choice. [%cal d7d6] } 2. d4
+{ White claims the full pawn center. [%cal d2d4] } 2... Nf6
+{ Attacking e4 and provoking knight defense. [%csl Ge4][%cal g8f6] } 3. Nc3
+{ Defending e4. [%cal b1c3] } 3... c6
+{ The Pribyl signature, securing d5 and b5. [%csl Gd5,Gb5][%cal c7c6] } 4. f4
+{ The Austrian Attack: White seizes space on the kingside. [%cal f2f4] } 4...
+Qa5 $1
+{ The core pin! Exploiting the absolute pin along the fourth rank. [%csl Ge4][%cal d8a5] }
+5. Bd2 { Unpinning immediately and aiming at Black's queen. [%cal c1d2] } ( 5.
+Bd3 { Developing the bishop and fortifying e4. [%cal f1d3] } 5... e5 $1
+{ The thematic counter-thrust in the center! [%csl Ge5][%cal e7e5] } 6. dxe5
+{ Releasing central tension. [%cal d4e5] } ( 6. Nf3
+{ Developing and maintaining central pressure. [%cal g1f3] } 6... exd4
+{ Liquidating d4 to create a permanent target on e4. [%cal e5d4] } 7. Nxd4
+{ Recapturing. } 7... g6 $1
+{ The modern fianchetto setup, scoring over fifty percent for Black. [%csl Ge4][%cal g7g6] }
+8. Nb3 { Decentralizing the knight. [%cal d4b3] } ( 8. h3
+{ Preventing bishop or knight jumps to g4. [%cal h2h3] } 8... Bg7
+{ Fianchetto. } 9. Be3 { Developing. } 9... O-O { Castling. } 10. O-O
+{ White castles. } 10... Nbd7 { Developing towards c5 and e5. } ) ( 8. O-O
+{ White castles immediately. [%cal e1g1] } 8... Bg7 { Fianchetto. [%cal f8g7] }
+9. Kh1 { Vacating the g1-a7 diagonal. [%cal g1h1] } 9... O-O
+{ King safely castled. [%cal e8g8] } 10. f5 $1
+{ Grand Prix attack: White sacrifices e5 to accelerate kingside pressure. [%cal f4f5] }
+10... Nbd7
+{ Reinforcing f6 while preparing queenside counterplay. [%cal b8d7] } 11. Qe1
+{ Transferring queen towards h4. [%cal d1e1] } 11... a6
+{ Preparing b5 and c5 to unleash the queenside storm. [%cal a7a6] } ) 8... Qc7
+{ Queen steps back to ideal post. } 9. O-O { Castling. } 9... Bg7
+{ Developing bishop. } 10. Kh1 { Prophylaxis. } 10... O-O
+{ King safety secured. } ) 6... dxe5 { Recapturing with strong control of e5. }
+7. f5 { Closing the center and trying to cramp Black. [%cal f4f5] } ( 7. fxe5
+{ Opening lines. } 7... Ng4 $1 { Rushing to the ideal outpost. [%cal f6g4] } 8.
+Nf3 { Developing. } 8... Nxe5
+{ Recapturing with complete dark-square dominance. } 9. Nxe5
+{ Trading knights. } 9... Qxe5 { Centralizing the queen with initiative. } )
+7... b5 { Immediate queenside counterplay. [%cal b7b5] } 8. Bd2 { Developing. }
+8... b4 { Driving the knight back. } 9. Nce2 { Retreating. } 9... Qb6 $1
+{ Dominating the a7-g1 diagonal. [%cal a5b6] } ) 5... e5 $1
+{ Direct central strike! Black disregards discovery threats. [%cal e7e5] } 6.
+Nf3 { Maintaining central tension. [%cal g1f3] } ( 6. fxe5
+{ Opening the f-file. [%cal f4e5] } 6... dxe5 { Recapturing. } 7. Nd5
+{ Discovery on the queen. [%cal c3d5] } 7... Qd8
+{ Queen retreats safely. [%cal a5d8] } 8. Nxf6+ { Trading knights. } 8... Qxf6
+{ Recapturing on the f-file. } 9. Nf3 { Developing with tempo. } 9... exd4 $1
+{ Accepting the challenge and winning a central pawn. [%cal e5d4] } 10. Bc4
+{ Aiming at f7. [%cal f1c4] } 10... Bg4 $1
+{ Pinning the knight and neutralizing White's attack. [%cal c8g4] } ) 6... exd4
+$1 { Liquidating the center to open lines. [%cal e5d4] } 7. Nxd4
+{ Recapturing. } 7... Qb6 { Hitting the d4 knight and b2 pawn. [%cal a5b6] } 8.
+Nb3 { Retreating to safety. } 8... a5 $1
+{ Queenside expansion challenging the white knight. [%cal a7a5] } *
+
+
+
+[Event "Chapter 03: Pribyl/Rat vs Austrian Attack: 5 Bd3 - Model Game 17"]
+[Site "San Roque"]
+[Date "1996.??.??"]
+[Round "3.02"]
+[White "M. Sion Castro"]
+[Black "Z. Azmaiparashvili"]
+[Result "0-1"]
+[Annotator "Chess Analysis"]
+[Chapter "3"]
+[Section "Model Games"]
+[Topic "Austrian 5.Bd3 e5: Rapid 11.f5 Assault & Kingside Counterplay"]
+
+{ CHAPTER 03: PRIBYL/RAT VERSUS THE AUSTRIAN ATTACK: 5 Bd3 AND OTHERS
+
+MODEL GAME 17: SION CASTRO - AZMAIPARASHVILI (SAN ROQUE 1996)
+
+Grandmaster Zurab Azmaiparashvili demonstrates active counterplay against White's aggressive f-pawn thrust. Black absorbs the kingside pressure, organizes central counter-strikes, and pushes passed pawns to victory. }
+1. e4 d6 2. d4 Nf6 3. Nc3 c6 4. f4 Qa5 5. Bd3 e5 6. Nf3 exd4 7. Nxd4 g6 8. Nf3
+Bg7 9. O-O O-O 10. Qe1 Nbd7 11. f5 Nc5 12. Qh4 gxf5 13. Bh6 Ncxe4 14. Bxe4 fxe4
+15. Ng5 Bf5 16. Bxg7 Kxg7 17. Qf4 h6 18. Qxf5 Qxf5 19. Rxf5 hxg5 20. Rxg5+ Kh6
+21. Rf5 Ng4 22. Nxe4 d5 23. Ng3 Kg6 24. c3 Rae8 25. Rf4 Ne3 26. Re1 Re5 27. Re2
+Rfe8 28. Ref2 f5 29. h3 c5 30. Nf1 Nc4 31. Ng3 Nd6 32. R2f3 Re1+ 33. Kh2 R8e5
+34. Rh4 Rb1 35. b4 c4 36. Rh8 Rc1 37. Rg8+ Kf7 38. Rd8 Ke7 39. Ra8 f4 40. Rxf4
+Rxc3 41. Rg8 Rce3 42. Rg7+ Ke8 43. h4 c3 44. Rf2 d4 45. h5 d3 46. h6 Re6 47. h7
+Rh6+ 48. Kg1 c2 0-1
+
+
+
+[Event "Chapter 03: Pribyl/Rat vs Austrian Attack: 5 Bd3 - Model Game 18"]
+[Site "Buenos Aires"]
+[Date "2005.??.??"]
+[Round "3.03"]
+[White "R. Hungaski"]
+[Black "R. Felgaer"]
+[Result "0-1"]
+[Annotator "Chess Analysis"]
+[Chapter "3"]
+[Section "Model Games"]
+[Topic "Castling Line 8.0-0 & Navigating White's Piece Sacrifices"]
+
+{ CHAPTER 03: PRIBYL/RAT VERSUS THE AUSTRIAN ATTACK: 5 Bd3 AND OTHERS
+
+MODEL GAME 18: HUNGASKI - FELGAER (BUENOS AIRES 2005)
+
+Grandmaster Ruben Felgaer navigates a series of sacrifices by White. Black demonstrates rock-solid defensive technique and turns the tables with a material advantage. }
+1. e4 d6 2. d4 Nf6 3. Nc3 c6 4. f4 Qa5 5. Bd3 e5 6. Nf3 exd4 7. Nxd4 g6 8. O-O
+Bg7 9. Kh1 O-O 10. Be3 Re8 11. Qd2 Nbd7 12. a3 Qc7 13. Nf3 b5 14. Bd4 Bh6 15.
+Qf2 Bxf4 16. Qh4 Be5 17. Bxe5 dxe5 18. Ng5 Kg7 19. Nxf7 Ng8 20. Bxb5 cxb5 21.
+Nd5 Qc6 22. Ng5 Ndf6 23. Rxf6 Nxf6 24. Rf1 h6 25. Rxf6 Be6 26. Nf7 Bxd5 27.
+Rxc6 Bxc6 28. Nxh6 Rf8 29. Nf5+ gxf5 30. Qg5+ Kf7 31. Qxf5+ Ke7 32. Qxe5+ Kd7
+33. h3 Rae8 34. Qd4+ Kc8 35. Qc3 Kb7 36. Qg7+ Ka8 37. Qc7 Bxe4 38. Kg1 Bb7 39.
+Qc5 Rc8 40. Qb4 Rg8 0-1
+
+
+
+[Event "Chapter 03: Pribyl/Rat vs Austrian Attack: 5 Bd3 - Model Game 19"]
+[Site "Sakthi"]
+[Date "1996.??.??"]
+[Round "3.04"]
+[White "S. Lovlu"]
+[Black "N. Murshed"]
+[Result "0-1"]
+[Annotator "Chess Analysis"]
+[Chapter "3"]
+[Section "Model Games"]
+[Topic "Early Knight Shift 8.Nb3 & Sicilian-Style Counter-Exploitation"]
+
+{ CHAPTER 03: PRIBYL/RAT VERSUS THE AUSTRIAN ATTACK: 5 Bd3 AND OTHERS
+
+MODEL GAME 19: LOVLU - MURSHED (SAKTHI 1996)
+
+Grandmaster Niaz Murshed dismantles White's premature knight retreat to b3. Black executes a textbook Sicilian-style queenside minority attack and strikes in the center. }
+1. e4 d6 2. d4 Nf6 3. Nc3 c6 4. f4 Qa5 5. Bd3 e5 6. Nf3 exd4 7. Nxd4 g6 8. Nb3
+Qc7 9. O-O Bg7 10. Kh1 O-O 11. Be3 Nbd7 12. a4 b6 13. Qd2 a6 14. Be2 Re8 15.
+Bf3 Bb7 16. Rad1 Bf8 17. g4 b5 18. Qg2 b4 19. g5 bxc3 20. gxf6 Nxf6 21. bxc3
+Bg7 22. Bf2 c5 23. Nd2 Bc6 24. Rfe1 Rad8 25. Ra1 Nd7 26. Ra3 a5 27. Nc4 Nb6 28.
+Nxa5 Bxa4 29. Bh4 Ra8 30. Nb3 Bxc3 31. Rf1 Nc4 32. Rxa4 Rxa4 33. Qf2 Nb6 34. f5
+Bg7 35. Bg5 Raxe4 0-1
+
+
+
+[Event "Chapter 03: Pribyl/Rat vs Austrian Attack: 5 Bd3 - Model Game 20"]
+[Site "Serpukhov"]
+[Date "2008.??.??"]
+[Round "3.05"]
+[White "S. Sjugirov"]
+[Black "D. Bocharov"]
+[Result "0-1"]
+[Annotator "Chess Analysis"]
+[Chapter "3"]
+[Section "Model Games"]
+[Topic "Prophylactic 8.h3 & The Lethal Kingside Mating Net"]
+
+{ CHAPTER 03: PRIBYL/RAT VERSUS THE AUSTRIAN ATTACK: 5 Bd3 AND OTHERS
+
+MODEL GAME 20: SJUGIROV - BOCHAROV (SERPUKHOV 2008)
+
+GM Dmitry Bocharov shows how to punish White's overambitious kingside advance following the prophylactic h-pawn push. A devastating counter-strike in the center culminates in a forced mate in four. }
+1. e4 d6 2. d4 Nf6 3. Nc3 c6 4. f4 Qa5 5. Bd3 e5 6. Nf3 exd4 7. Nxd4 g6 8. h3
+Bg7 9. Be3 O-O 10. O-O Nbd7 11. Qf3 Re8 12. Rad1 Qc7 13. g4 b5 14. g5 Nh5 15.
+f5 Ne5 16. Qg2 Bb7 17. f6 Bf8 18. Be2 b4 19. Nb1 c5 20. Nb3 d5 21. Bxh5 gxh5
+22. exd5 Rad8 23. Bf4 c4 24. Nd4 Rxd5 25. Qg3 Qd7 26. c3 Nd3 27. Rd2 Re4 28.
+Bb8 Rdxd4 29. cxd4 Qxd4+ 30. Kh2 Re3 31. Qc7 Rxh3+ 32. Kxh3 Qg4+ 33. Kh2 Qh4+
+34. Kg1 Qh1# 0-1
+
+
+
+[Event "Chapter 03: Pribyl/Rat vs Austrian Attack: 5 Bd3 - Model Game 21"]
+[Site "Kazan"]
+[Date "2010.??.??"]
+[Round "3.06"]
+[White "M. Vaseptsov"]
+[Black "N. Kabanov"]
+[Result "0-1"]
+[Annotator "Chess Analysis"]
+[Chapter "3"]
+[Section "Model Games"]
+[Topic "Inaccurate 9.Qe2 & Central Simplification"]
+
+{ CHAPTER 03: PRIBYL/RAT VERSUS THE AUSTRIAN ATTACK: 5 Bd3 AND OTHERS
+
+MODEL GAME 21: VASEPTSOV - KABANOV (KAZAN 2010)
+
+White misplaces the queen on e2, allowing Black to rapidly open the central e-file. Black converts a material advantage through flawless centralization. }
+1. e4 d6 2. d4 Nf6 3. Nc3 c6 4. f4 Qa5 5. Bd3 e5 6. Nf3 exd4 7. Nxd4 g6 8. Be3
+Bg7 9. Qe2 O-O 10. Nb3 Qc7 11. O-O b5 12. Rae1 Re8 13. Qf3 b4 14. Nd1 Bg4 15.
+Qg3 Bxd1 16. Rxd1 Nxe4 17. Bxe4 Rxe4 18. f5 Be5 19. Bf4 Rxf4 20. Rxf4 d5 21.
+Rdf1 Nd7 22. Qh4 Bxf4 23. Rxf4 Qe5 24. Rf1 c5 25. Qf2 Qe7 26. Qf3 Qd6 27. h4
+Rf8 28. h5 Nf6 29. h6 Ne4 30. Rd1 Qe5 31. Na5 Re8 32. fxg6 hxg6 33. Nc6 Qc7 34.
+Rxd5 Qxc6 35. h7+ Kg7 0-1
+
+
+
+[Event "Chapter 03: Pribyl/Rat vs Austrian Attack: 5 Bd3 - Model Game 22"]
+[Site "Malaga"]
+[Date "1997.??.??"]
+[Round "3.07"]
+[White "J. Garcia Albarracin"]
+[Black "A. Garcia del Castillo"]
+[Result "0-1"]
+[Annotator "Chess Analysis"]
+[Chapter "3"]
+[Section "Model Games"]
+[Topic "Premature Central Break 9.e5 & Queen Sacrifice Refutation"]
+
+{ CHAPTER 03: PRIBYL/RAT VERSUS THE AUSTRIAN ATTACK: 5 Bd3 AND OTHERS
+
+MODEL GAME 22: GARCIA ALBARRACIN - GARCIA DEL CASTILLO (MALAGA 1997)
+
+White tries a hasty central breakthrough with an early central pawn advance, only to run into an accurate queen sacrifice on f6! Black emerges with a decisive material surplus. }
+1. e4 d6 2. d4 Nf6 3. Nc3 c6 4. f4 Qa5 5. Bd3 e5 6. Nf3 exd4 7. Nxd4 g6 8. Qe2
+Bg7 9. e5 dxe5 10. Nb3 Qc7 11. fxe5 Ng4 12. Bf4 O-O 13. O-O Bxe5 14. g3 Be6 15.
+Ne4 Nd7 16. Rae1 Rae8 17. Nbc5 Nxc5 18. Bxe5 Qxe5 19. Nf6+ Qxf6 20. Rxf6 Nxf6
+21. Qf2 Nxd3 22. cxd3 Bh3 23. Rc1 Ng4 24. Qd2 Re3 25. Re1 Rfe8 26. Rxe3 Rxe3
+27. a4 Rf3 0-1
+
+
+
+[Event "Chapter 03: Pribyl/Rat vs Austrian Attack: 5 Bd3 - Model Game 23"]
+[Site "Kiev"]
+[Date "2010.??.??"]
+[Round "3.08"]
+[White "I. Motsar"]
+[Black "V. Ianov"]
+[Result "0-1"]
+[Annotator "Chess Analysis"]
+[Chapter "3"]
+[Section "Model Games"]
+[Topic "Deep Endgame Defense & Surviving the 10.f5 Storm"]
+
+{ CHAPTER 03: PRIBYL/RAT VERSUS THE AUSTRIAN ATTACK: 5 Bd3 AND OTHERS
+
+MODEL GAME 23: MOTSAR - IANOV (KIEV 2010)
+
+An epic 73-move battle showcasing Black's deep defensive resilience against White's aggressive f-pawn thrust. Black coordinates minor pieces against White's queen and promotes pawns in a marathon endgame. }
+1. e4 d6 2. d4 Nf6 3. Nc3 c6 4. f4 Qa5 5. Bd3 e5 6. Nf3 exd4 7. Nxd4 g6 8. O-O
+Bg7 9. Kh1 O-O 10. f5 Nbd7 11. Qe1 a6 12. Qh4 c5 13. Nf3 b5 14. Nd5 Nxd5 15.
+exd5 c4 16. Be4 Nf6 17. Bd2 Qd8 18. fxg6 fxg6 19. Ng5 Ra7 20. Bc3 Nh5 21. Rxf8+
+Bxf8 22. Qf2 Re7 23. Rf1 Bg7 24. Bxg7 Kxg7 25. Nf7 Qf8 26. Qd4+ Re5 27. Rf3
+Qxf7 28. Rxf7+ Kxf7 29. Qf2+ Nf6 30. Bf3 Ke7 31. Qa7+ Bd7 32. h3 h5 33. Qxa6 g5
+34. g4 hxg4 35. hxg4 Re1+ 36. Kg2 Rc1 37. c3 Rc2+ 38. Kg3 Rxb2 39. Qa7 Rc2 40.
+Qe3+ Kf7 41. a3 Bxg4 42. Qa7+ Bd7 43. Bg4 Rxc3+ 44. Kg2 Ke7 45. Be6 Rd3 46. Qb7
+Rb3 47. Qa7 Rd3 48. Qb7 Rd2+ 49. Kf3 Rb2 50. Bxd7 Rb3+ 51. Ke2 Nxd7 52. Qa7 g4
+53. a4 bxa4 54. Qxa4 Ne5 55. Qa7+ Kd8 56. Qa5+ Kc8 57. Qa6+ Kc7 58. Qa5+ Kb7
+59. Qd8 Rb6 60. Qe7+ Ka6 61. Qe8 Ka5 62. Qa8+ Kb5 63. Ke3 g3 64. Qg8 Kc5 65.
+Ke4 c3 66. Qc8+ Kb4 67. Qc7 Ka5 68. Qxc3+ Rb4+ 69. Kf5 g2 70. Qe1 Nf3 71. Qa1+
+Kb5 72. Qa8 Nd4+ 73. Kf6 0-1
+
+
+
+[Event "Chapter 03: Pribyl/Rat vs Austrian Attack: 5 Bd3 - Model Game 24"]
+[Site "Barcelona"]
+[Date "1992.??.??"]
+[Round "3.09"]
+[White "M. Tal"]
+[Black "M. Rivas Pastor"]
+[Result "1-0"]
+[Annotator "Chess Analysis"]
+[Chapter "3"]
+[Section "Model Games"]
+[Topic "The Critical 5.Bd2 Sideline & Dynamic Queen Raids"]
+
+{ CHAPTER 03: PRIBYL/RAT VERSUS THE AUSTRIAN ATTACK: 5 Bd3 AND OTHERS
+
+MODEL GAME 24: TAL - RIVAS PASTOR (BARCELONA 1992)
+
+Former World Champion Mikhail Tal tests the dark-squared bishop unpinning line. Rivas Pastor puts up fierce resistance with passed pawns, before Tal seals the game with a tactical knight sacrifice. }
+1. e4 d6 2. d4 Nf6 3. Nc3 c6 4. f4 Qa5 5. Bd2 e5 6. Nf3 exd4 7. Nxd4 Qb6 8. Nb3
+a5 9. Rb1 a4 10. Nc1 g6 11. Qf3 Bg7 12. Bd3 O-O 13. N1e2 Bg4 14. Qg3 Bxe2 15.
+Nxe2 Nbd7 16. Qf3 Nc5 17. Be3 Nfxe4 18. Qxe4 Rfe8 19. Bxc5 dxc5 20. Qc4 Qa7 21.
+b4 axb3 22. Qxb3 b5 23. c4 Qa5+ 24. Kf1 Rad8 25. Rd1 Rb8 26. Qc2 bxc4 27. Bxc4
+Rb2 28. Qc1 Qb4 29. h4 Re4 30. a3 Qb8 31. Rh3 Qe8 32. Nc3 Rxc4 33. Qxb2 Rxf4+
+34. Rf3 Rxh4 35. Qe2 Rh1+ 36. Kf2 Bd4+ 37. Rxd4 Qxe2+ 38. Nxe2 cxd4 39. Nxd4 c5
+40. Nc6 Ra1 41. Rc3 Ra2+ 42. Kf3 f5 43. Na7 Kg7 44. Nb5 h5 45. g3 g5 46. Rxc5
+Kf6 47. Rc3 g4+ 48. Kf4 Rf2+ 49. Ke3 Rg2 50. Kd4 f4 51. Rc6+ Kg5 52. Rc5+ Kh6
+53. gxf4 h4 54. Ke5 h3 55. Nd6 h2 56. Nf5+ Kg6 57. Rc6+ Kf7 58. Rc7+ Kg8 59.
+Nh6+ Kf8 60. Kf6 Ke8 61. Nf5 Kd8 1-0
+
+
+
+[Event "Chapter 03: Pribyl/Rat vs Austrian Attack: 5 Bd3 - Model Game 25"]
+[Site "Santa Cruz de la Palma"]
+[Date "2005.??.??"]
+[Round "3.10"]
+[White "F. Andrades Campo"]
+[Black "R. Felgaer"]
+[Result "0-1"]
+[Annotator "Chess Analysis"]
+[Chapter "3"]
+[Section "Model Games"]
+[Topic "Central Exchange 6.fxe5 & Endgame Domination"]
+
+{ CHAPTER 03: PRIBYL/RAT VERSUS THE AUSTRIAN ATTACK: 5 Bd3 AND OTHERS
+
+MODEL GAME 25: ANDRADES CAMPO - FELGAER (SANTA CRUZ 2005)
+
+Black demonstrates how to break White's opening trap with a tactical bishop check on b4 and central recaptures. A masterclass in knight and pawn endgame technique. }
+1. e4 d6 2. d4 Nf6 3. Nc3 c6 4. f4 Qa5 5. Bd2 e5 6. fxe5 dxe5 7. dxe5 Ng4 8.
+Nd5 Qd8 9. Bg5 Qa5+ 10. Bd2 Qd8 11. Bg5 Bb4+ 12. Nxb4 Qxg5 13. Nf3 Qe3+ 14. Qe2
+Qb6 15. Nd3 Ne3 16. b3 Nd7 17. Kd2 Ng4 18. h3 Ngxe5 19. Qe3 Qa5+ 20. c3 O-O 21.
+Kc2 Re8 22. Qd4 Nxd3 23. Bxd3 Nc5 24. Qb4 Qxb4 25. cxb4 Nxe4 26. Rae1 Nf6 27.
+Rxe8+ Nxe8 28. Rf1 Nf6 29. Re1 Kf8 30. b5 cxb5 31. Bxb5 Bf5+ 32. Kb2 Rd8 33.
+Rc1 a6 34. Be2 Nd5 35. g4 Be4 36. Ng5 Bg6 37. Rd1 Re8 38. Bf3 Ne3 39. Rd4 b6
+40. Be4 Bxe4 41. Rxe4 Rxe4 42. Nxe4 Nd5 43. Kc2 Ke7 44. a3 h6 45. Nd2 Ke6 46.
+Nf3 Nf4 47. h4 Kd5 48. g5 h5 49. Kc3 Ng6 50. a4 f6 51. gxf6 gxf6 52. b4 f5 53.
+a5 bxa5 54. bxa5 f4 55. Kd2 Ne5 56. Ng5 Ng6 57. Nf3 Kc5 58. Kc2 Kb4 59. Kd3
+Kxa5 60. Ke4 Kb4 61. Kf5 Nxh4+ 62. Nxh4 a5 63. Kxf4 a4 64. Nf3 0-1
+
+
+
+[Event "Chapter 03: Pribyl/Rat vs Austrian Attack: 5 Bd3 - Model Game 26"]
+[Site "Albacete"]
+[Date "1989.??.??"]
+[Round "3.11"]
+[White "E. Fernandez Aguado"]
+[Black "M. Rivas Pastor"]
+[Result "0-1"]
+[Annotator "Chess Analysis"]
+[Chapter "3"]
+[Section "Model Games"]
+[Topic "The Critical 7.Nd5 Line & Trapping the White Queen"]
+
+{ CHAPTER 03: PRIBYL/RAT VERSUS THE AUSTRIAN ATTACK: 5 Bd3 AND OTHERS
+
+MODEL GAME 26: FERNANDEZ AGUADO - RIVAS PASTOR (ALBACETE 1989)
+
+White plays the critical knight jump to d5, seeking an early kill on f7. Rivas Pastor defends with computer precision, culminating in trapping White's queen in broad daylight on the back rank. }
+1. e4 d6 2. d4 Nf6 3. Nc3 c6 4. f4 Qa5 5. Bd2 e5 6. fxe5 dxe5 7. Nd5 Qd8 8.
+Nxf6+ Qxf6 9. Nf3 exd4 10. Bc4 Bg4 11. O-O Nd7 12. Qe1 Qe7 13. Nxd4 Ne5 14. Bb3
+O-O-O 15. Be3 Qc7 16. Nf5 Bxf5 17. exf5 Ng4 18. Bf4 Bd6 19. Qg3 Bxf4 20. Qxf4
+Ne5 21. f6 gxf6 22. Qxf6 Kb8 23. Rae1 Rhe8 24. h3 a5 25. Bxf7 Nxf7 26. Rxe8
+Rxe8 27. Qxf7 Qb6+ 28. Kh2 Re2 29. Qg7 Rxc2 30. Qe5+ Ka7 31. Rf8 Rxb2 32. a4
+Rb1 33. Kg3 Rd1 34. Qb8+ Ka6 35. Kh4 Qe3 36. Rf4 Qe7+ 37. Kg3 Rd8 0-1
+
+
+
+[Event "Chapter 03: Pribyl/Rat vs Austrian Attack: 5 Bd3 - Model Game 27"]
+[Site "Reykjavik"]
+[Date "2000.??.??"]
+[Round "3.12"]
+[White "M. Schulz"]
+[Black "S. Conquest"]
+[Result "0-1"]
+[Annotator "Chess Analysis"]
+[Chapter "3"]
+[Section "Model Games"]
+[Topic "Handling 7.f5 & Queenside Decisive Breakthrough"]
+
+{ CHAPTER 03: PRIBYL/RAT VERSUS THE AUSTRIAN ATTACK: 5 Bd3 AND OTHERS
+
+MODEL GAME 27: SCHULZ - CONQUEST (REYKJAVIK 2000)
+
+White tries to calcify the structure with an early kingside pawn clamp. Grandmaster Stuart Conquest responds with a rapid queenside pawn surge, shattering White's king position with a decisive bishop sacrifice on b2. }
+1. e4 d6 2. d4 Nf6 3. Nc3 c6 4. f4 Qa5 5. Bd3 e5 6. dxe5 dxe5 7. f5 b5 8. Bd2
+b4 9. Nce2 Qb6 10. Ng3 Bc5 11. Nh3 Nbd7 12. Qe2 a5 13. Nf1 Ba6 14. g4 h5 15. g5
+Ng4 16. g6 fxg6 17. fxg6 Bxd3 18. cxd3 Rf8 19. O-O-O b3 20. a4 Bd4 21. Kb1 c5
+22. Bg5 Qb4 23. Nd2 Nb6 24. Rhf1 Qxa4 25. Kc1 Bxb2+ 0-1
+
+
+
+[Event "Chapter 03: Pribyl/Rat vs Austrian Attack: 5 Bd3 - Model Game 28"]
+[Site "Gausdal"]
+[Date "1994.??.??"]
+[Round "3.13"]
+[White "A. Berg"]
+[Black "R. Ciemniak"]
+[Result "0-1"]
+[Annotator "Chess Analysis"]
+[Chapter "3"]
+[Section "Model Games"]
+[Topic "Central Exchange 7.fxe5 & Dominating the e5 Outpost"]
+
+{ CHAPTER 03: PRIBYL/RAT VERSUS THE AUSTRIAN ATTACK: 5 Bd3 AND OTHERS
+
+MODEL GAME 28: BERG - CIEMNIAK (GAUSDAL 1994)
+
+White surrenders the e5 square with consecutive central pawn trades. Black establishes total control over the central light and dark squares, converting an overwhelmingly superior endgame. }
+1. e4 d6 2. d4 Nf6 3. Nc3 c6 4. f4 Qa5 5. Bd3 e5 6. dxe5 dxe5 7. fxe5 Ng4 8.
+Nf3 Nxe5 9. Nxe5 Qxe5 10. O-O Bd6 11. Bf4 Qd4+ 12. Kh1 Bxf4 13. Rxf4 Be6 14.
+Qh5 Nd7 15. Raf1 Qe5 16. Qe2 Qc5 17. Qf2 Qxf2 18. R4xf2 Ne5 19. h3 Ke7 20. Rd1
+b5 21. Rfd2 h5 22. Kg1 h4 23. Kf2 g5 24. Be2 Rag8 25. Rh1 Rg6 26. Nd1 Rhh6 27.
+Ne3 Rf6+ 28. Ke1 Rf4 29. Bd3 Rhf6 30. b3 a6 31. a4 bxa4 32. bxa4 c5 33. Bxa6
+Rxe4 34. Re2 Rxa4 35. Bd3 Ra1+ 36. Nd1 Nxd3+ 37. cxd3 Kd6 38. Kd2 Rf4 39. Nf2
+Rxh1 40. Nxh1 Bd5 41. Ke1 Ra4 0-1
+
+
+
+[Event "Chapter 03: Book Exercise 01"]
+[Site "Serpukhov 2008"]
+[Date "2008.??.??"]
+[Round "3.14"]
+[White "S. Sjugirov"]
+[Black "D. Bocharov"]
+[Result "*"]
+[Annotator "Chess Analysis"]
+[Chapter "3"]
+[Section "Book Exercises"]
+[Topic "Exercise 3-1: Kingside Mate in Four (31...Rxh3+!)"]
+
+{ EXERCISE 3-1 (Black to move):
+White's queen has just played to c7. Find the forced four-move checkmating combination! [%csl Gh3,Gg4][%cal Gh5h3] }
+1. e4 d6 2. d4 Nf6 3. Nc3 c6 4. f4 Qa5 5. Bd3 e5 6. Nf3 exd4 7. Nxd4 g6 8. h3
+Bg7 9. Be3 O-O 10. O-O Nbd7 11. Qf3 Re8 12. Rad1 Qc7 13. g4 b5 14. g5 Nh5 15.
+f5 Ne5 16. Qg2 Bb7 17. f6 Bf8 18. Be2 b4 19. Nb1 c5 20. Nb3 d5 21. Bxh5 gxh5
+22. exd5 Rad8 23. Bf4 c4 24. Nd4 Rxd5 25. Qg3 Qd7 26. c3 Nd3 27. Rd2 Re4 28.
+Bb8 Rdxd4 29. cxd4 Qxd4+ 30. Kh2 Re3 31. Qc7 Rxh3+ $1
+{ The rook sacrifice opens the king completely! [%cal e3h3] } 32. Kxh3
+{ Forced capture. } 32... Qg4+ $1
+{ Driving the king into the corner. [%cal d7g4] } 33. Kh2 { Forced retreat. }
+33... Qh4+ $1 { Penetrating with check. [%cal g4h4] } 34. Kg1 { Forced. } 34...
+Qh1# $2 { Checkmate! [%cal h4h1] } *
+
+
+
+[Event "Chapter 03: Book Exercise 02"]
+[Site "Buenos Aires 2005"]
+[Date "2005.??.??"]
+[Round "3.15"]
+[White "R. Hungaski"]
+[Black "R. Felgaer"]
+[Result "*"]
+[Annotator "Chess Analysis"]
+[Chapter "3"]
+[Section "Book Exercises"]
+[Topic "Exercise 3-2: Clearance Sacrifice for d5 (20.Bxb5!)"]
+
+{ EXERCISE 3-2 (White to move):
+Black has just retreated the knight to g8. Find White's dynamic clearance sacrifice to bring fresh forces into the attack. [%csl Gb5,Gd5][%cal Gd3b5] }
+1. e4 d6 2. d4 Nf6 3. Nc3 c6 4. f4 Qa5 5. Bd3 e5 6. Nf3 exd4 7. Nxd4 g6 8. O-O
+Bg7 9. Kh1 O-O 10. Be3 Re8 11. Qd2 Nbd7 12. a3 Qc7 13. Nf3 b5 14. Bd4 Bh6 15.
+Qf2 Bxf4 16. Qh4 Be5 17. Bxe5 dxe5 18. Ng5 Kg7 19. Nxf7 Ng8 20. Bxb5 $1
+{ Clearance sacrifice for the c3-knight to reach d5 with tempo! [%cal d3b5] } *
+
+
+
+[Event "Chapter 03: Book Exercise 03"]
+[Site "Sakthi 1996"]
+[Date "1996.??.??"]
+[Round "3.16"]
+[White "S. Lovlu"]
+[Black "N. Murshed"]
+[Result "*"]
+[Annotator "Chess Analysis"]
+[Chapter "3"]
+[Section "Book Exercises"]
+[Topic "Exercise 3-3: Central Counter-Strike & Queen Trap (21...Nxe4!)"]
+
+{ EXERCISE 3-3 (Black to move):
+White has just recaptured on c3, leaving their pawn structure shattered. Find Black's tactical blow that exploits the loose white queen. [%csl Ge4,Ge8][%cal Gf6e4] }
+1. e4 d6 2. d4 Nf6 3. Nc3 c6 4. f4 Qa5 5. Bd3 e5 6. Nf3 exd4 7. Nxd4 g6 8. Nb3
+Qc7 9. O-O Bg7 10. Kh1 O-O 11. Be3 Nbd7 12. a4 b6 13. Qd2 a6 14. Be2 Re8 15.
+Bf3 Bb7 16. Rad1 Bf8 17. g4 b5 18. Qg2 b4 19. g5 bxc3 20. gxf6 Nxf6 21. bxc3
+Nxe4 $1 { Capturing the central pawn with tactical threats! [%cal f6e4] } *
+
+
+
+[Event "Chapter 03: Book Exercise 04"]
+[Site "Malaga 1997"]
+[Date "1997.??.??"]
+[Round "3.17"]
+[White "J. Garcia Albarracin"]
+[Black "A. Garcia del Castillo"]
+[Result "*"]
+[Annotator "Chess Analysis"]
+[Chapter "3"]
+[Section "Book Exercises"]
+[Topic "Exercise 3-4: Queen Sacrifice for Complete Dominance (19...Qxf6!)"]
+
+{ EXERCISE 3-4 (Black to move):
+White plays the knight check to f6, believing they have a winning combination. Should Black retreat the king or accept the queen sacrifice? [%csl Gf6,Ge5][%cal Ge5f6] }
+1. e4 d6 2. d4 Nf6 3. Nc3 c6 4. f4 Qa5 5. Bd3 e5 6. Nf3 exd4 7. Nxd4 g6 8. Qe2
+Bg7 9. e5 dxe5 10. Nb3 Qc7 11. fxe5 Ng4 12. Bf4 O-O 13. O-O Bxe5 14. g3 Be6 15.
+Ne4 Nd7 16. Rae1 Rae8 17. Nbc5 Nxc5 18. Bxe5 Qxe5 19. Nf6+ Qxf6 $1
+{ The queen sacrifice demolishes White's combination! [%cal e5f6] } *
+
+
+
+[Event "Chapter 03: Book Exercise 05"]
+[Site "Barcelona 1992"]
+[Date "1992.??.??"]
+[Round "3.18"]
+[White "M. Tal"]
+[Black "M. Rivas Pastor"]
+[Result "*"]
+[Annotator "Chess Analysis"]
+[Chapter "3"]
+[Section "Book Exercises"]
+[Topic "Exercise 3-5: Tal's Endgame Mating Net (61.Nf5!!)"]
+
+{ EXERCISE 3-5 (White to move):
+Black's king moves to e8. Find Mikhail Tal's brilliant knight maneuver that either forces checkmate or wipes out Black's pawns! [%csl Gf5,Ge8][%cal Gh6f5] }
+1. e4 d6 2. d4 Nf6 3. Nc3 c6 4. f4 Qa5 5. Bd2 e5 6. Nf3 exd4 7. Nxd4 Qb6 8. Nb3
+a5 9. Rb1 a4 10. Nc1 g6 11. Qf3 Bg7 12. Bd3 O-O 13. N1e2 Bg4 14. Qg3 Bxe2 15.
+Nxe2 Nbd7 16. Qf3 Nc5 17. Be3 Nfxe4 18. Qxe4 Rfe8 19. Bxc5 dxc5 20. Qc4 Qa7 21.
+b4 axb3 22. Qxb3 b5 23. c4 Qa5+ 24. Kf1 Rad8 25. Rd1 Rb8 26. Qc2 bxc4 27. Bxc4
+Rb2 28. Qc1 Qb4 29. h4 Re4 30. a3 Qb8 31. Rh3 Qe8 32. Nc3 Rxc4 33. Qxb2 Rxf4+
+34. Rf3 Rxh4 35. Qe2 Rh1+ 36. Kf2 Bd4+ 37. Rxd4 Qxe2+ 38. Nxe2 cxd4 39. Nxd4 c5
+40. Nc6 Ra1 41. Rc3 Ra2+ 42. Kf3 f5 43. Na7 Kg7 44. Nb5 h5 45. g3 g5 46. Rxc5
+Kf6 47. Rc3 g4+ 48. Kf4 Rf2+ 49. Ke3 Rg2 50. Kd4 f4 51. Rc6+ Kg5 52. Rc5+ Kh6
+53. gxf4 h4 54. Ke5 h3 55. Nd6 h2 56. Nf5+ Kg6 57. Rc6+ Kf7 58. Rc7+ Kg8 59.
+Nh6+ Kf8 60. Kf6 Ke8 61. Nf5 $3
+{ The killer knight jump creating unstoppable mating threats! [%cal h6f5] } *
+
+
+
+[Event "Chapter 03: Book Exercise 06"]
+[Site "Albacete 1989"]
+[Date "1989.??.??"]
+[Round "3.19"]
+[White "E. Fernandez Aguado"]
+[Black "M. Rivas Pastor"]
+[Result "*"]
+[Annotator "Chess Analysis"]
+[Chapter "3"]
+[Section "Book Exercises"]
+[Topic "Exercise 3-6: Trapping the White Queen (36...Qe7+!)"]
+
+{ EXERCISE 3-6 (Black to move):
+White has just advanced the rook to f4. Find Black's shocking tactic that traps the white queen in broad daylight! [%csl Ge7,Gd8,Gb8][%cal Ge3e7] }
+1. e4 d6 2. d4 Nf6 3. Nc3 c6 4. f4 Qa5 5. Bd2 e5 6. fxe5 dxe5 7. Nd5 Qd8 8.
+Nxf6+ Qxf6 9. Nf3 exd4 10. Bc4 Bg4 11. O-O Nd7 12. Qe1 Qe7 13. Nxd4 Ne5 14. Bb3
+O-O-O 15. Be3 Qc7 16. Nf5 Bxf5 17. exf5 Ng4 18. Bf4 Bd6 19. Qg3 Bxf4 20. Qxf4
+Ne5 21. f6 gxf6 22. Qxf6 Kb8 23. Rae1 Rhe8 24. h3 a5 25. Bxf7 Nxf7 26. Rxe8
+Rxe8 27. Qxf7 Qb6+ 28. Kh2 Re2 29. Qg7 Rxc2 30. Qe5+ Ka7 31. Rf8 Rxb2 32. a4
+Rb1 33. Kg3 Rd1 34. Qb8+ Ka6 35. Kh4 Qe3 36. Rf4 Qe7+ $1
+{ Checking the king and preparing the queen trap! [%cal e3e7] } 37. Kg3
+{ King steps away. } 37... Rd8 $2
+{ Trapping the white queen on b8! [%cal d1d8] } *
+
+
+
+[Event "Chapter 03: Book Exercise 07"]
+[Site "Reykjavik 2000"]
+[Date "2000.??.??"]
+[Round "3.20"]
+[White "M. Schulz"]
+[Black "S. Conquest"]
+[Result "*"]
+[Annotator "Chess Analysis"]
+[Chapter "3"]
+[Section "Book Exercises"]
+[Topic "Exercise 3-7: Mate in Three Sacrifice (25...Bxb2+!)"]
+
+{ EXERCISE 3-7 (Black to move):
+White has just moved the king to c1. Black to play and force checkmate in three moves! [%csl Gb2,Gc3][%cal Gd4b2] }
+1. e4 d6 2. d4 Nf6 3. Nc3 c6 4. f4 Qa5 5. Bd3 e5 6. dxe5 dxe5 7. f5 b5 8. Bd2
+b4 9. Nce2 Qb6 10. Ng3 Bc5 11. Nh3 Nbd7 12. Qe2 a5 13. Nf1 Ba6 14. g4 h5 15. g5
+Ng4 16. g6 fxg6 17. fxg6 Bxd3 18. cxd3 Rf8 19. O-O-O b3 20. a4 Bd4 21. Kb1 c5
+22. Bg5 Qb4 23. Nd2 Nb6 24. Rhf1 Qxa4 25. Kc1 Bxb2+ $1
+{ Shattering White's king position and forcing mate in three! [%cal d4b2] } *
+
+
+
+[Event "Chapter 03: Book Exercise 08"]
+[Site "Gausdal 1994"]
+[Date "1994.??.??"]
+[Round "3.21"]
+[White "A. Berg"]
+[Black "R. Ciemniak"]
+[Result "*"]
+[Annotator "Chess Analysis"]
+[Chapter "3"]
+[Section "Book Exercises"]
+[Topic "Exercise 3-8: The Decisive Deflection Break (32...c5!)"]
+
+{ EXERCISE 3-8 (Black to move):
+White has just recaptured on a4. How does Black make decisive progress on the queenside? [%csl Gc5,Ge4][%cal Gc6c5] }
+1. e4 d6 2. d4 Nf6 3. Nc3 c6 4. f4 Qa5 5. Bd3 e5 6. dxe5 dxe5 7. fxe5 Ng4 8.
+Nf3 Nxe5 9. Nxe5 Qxe5 10. O-O Bd6 11. Bf4 Qd4+ 12. Kh1 Bxf4 13. Rxf4 Be6 14.
+Qh5 Nd7 15. Raf1 Qe5 16. Qe2 Qc5 17. Qf2 Qxf2 18. R4xf2 Ne5 19. h3 Ke7 20. Rd1
+b5 21. Rfd2 h5 22. Kg1 h4 23. Kf2 g5 24. Be2 Rag8 25. Rh1 Rg6 26. Nd1 Rhh6 27.
+Ne3 Rf6+ 28. Ke1 Rf4 29. Bd3 Rhf6 30. b3 a6 31. a4 bxa4 32. bxa4 c5 $1
+{ Threatening ...c4 to deflect the bishop and win e4! [%cal c6c5] } *
+
+
+
+[Event "Chapter 03: Pribyl/Rat versus Austrian Attack: 5 Bd3 and Others - Lichess Exercise 01"]
+[Site "https://lichess.org/training/007XE"]
+[Date "2026.10.11"]
+[Round "3.51"]
+[White "Black to move"]
+[Black "Puzzle #007XE"]
+[Result "*"]
+[FEN "2kr3r/p1p1Rpp1/2p2n1p/8/8/1P6/P1P2PPP/RNB3K1 b - - 0 16"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "3"]
+[Section "Lichess Exercises"]
+[PuzzleId "007XE"]
+[PuzzleRating "607"]
+[Difficulty "★"]
+[Themes "mateIn2 fork short backRankMate middlegame mate"]
+
+{ Lichess Tactical Exercise #1
+
+Puzzle ID: 007XE
+Difficulty Rating: 607 (★)
+Themes: mateIn2 fork short backRankMate middlegame mate
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gd8,Gd1,Rg1,Re1,Rf1,Rh1,Rc1][%cal Gd8d1,Rd1c1] }
+16... Rd1+ { Forcing check! [%csl Gd1][%cal Gd8d1] } 17. Re1
+{ [%csl Ge1][%cal Ge7e1] } 17... Rxe1#
+{ Checkmate! The king has no escape. [%csl Ge1,Re1][%cal Gd1e1] } *
+
+
+
+[Event "Chapter 03: Pribyl/Rat versus Austrian Attack: 5 Bd3 and Others - Lichess Exercise 02"]
+[Site "https://lichess.org/training/00ad3"]
+[Date "2026.10.11"]
+[Round "3.52"]
+[White "Black to move"]
+[Black "Puzzle #00ad3"]
+[Result "*"]
+[FEN "2kr3r/ppp2p2/2nb1n1p/4q1p1/Q1N5/2P1B3/PP2NPPP/R4RK1 b - - 3 13"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "3"]
+[Section "Lichess Exercises"]
+[PuzzleId "00ad3"]
+[PuzzleRating "653"]
+[Difficulty "★"]
+[Themes "oneMove middlegame mateIn1 mate kingsideAttack"]
+
+{ Lichess Tactical Exercise #2
+
+Puzzle ID: 00ad3
+Difficulty Rating: 653 (★)
+Themes: oneMove middlegame mateIn1 mate kingsideAttack
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Ge5,Gh2,Rg1][%cal Ge5h2] }
+13... Qxh2# { Checkmate! The king has no escape. [%csl Gh2,Rh2][%cal Ge5h2] } *
+
+
+
+[Event "Chapter 03: Pribyl/Rat versus Austrian Attack: 5 Bd3 and Others - Lichess Exercise 03"]
+[Site "https://lichess.org/training/00HEh"]
+[Date "2026.10.11"]
+[Round "3.53"]
+[White "White to move"]
+[Black "Puzzle #00HEh"]
+[Result "*"]
+[FEN "3r2k1/pp3ppp/2p3b1/2n3P1/2B2q1P/5N2/PPP1QP2/4R1K1 w - - 0 24"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "3"]
+[Section "Lichess Exercises"]
+[PuzzleId "00HEh"]
+[PuzzleRating "812"]
+[Difficulty "★"]
+[Themes "mateIn2 short middlegame sacrifice mate kingsideAttack"]
+
+{ Lichess Tactical Exercise #3
+
+Puzzle ID: 00HEh
+Difficulty Rating: 812 (★)
+Themes: mateIn2 short middlegame sacrifice mate kingsideAttack
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Ge2,Ge8,Rg8][%cal Ge2e8] }
+24. Qe8+ { Forcing check! [%csl Ge8][%cal Ge2e8] } 24... Rxe8
+{ [%csl Ge8][%cal Gd8e8] } 25. Rxe8#
+{ Checkmate! The king has no escape. [%csl Ge8,Re8][%cal Ge1e8] } *
+
+
+
+[Event "Chapter 03: Pribyl/Rat versus Austrian Attack: 5 Bd3 and Others - Lichess Exercise 04"]
+[Site "https://lichess.org/training/00eNe"]
+[Date "2026.10.11"]
+[Round "3.54"]
+[White "Black to move"]
+[Black "Puzzle #00eNe"]
+[Result "*"]
+[FEN "4r1k1/p1p2ppp/2p1r3/3q4/P2B4/1P1P4/2Q2PPP/2R1R1K1 b - - 0 21"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "3"]
+[Section "Lichess Exercises"]
+[PuzzleId "00eNe"]
+[PuzzleRating "900"]
+[Difficulty "★"]
+[Themes "mateIn2 short middlegame mate kingsideAttack"]
+
+{ Lichess Tactical Exercise #4
+
+Puzzle ID: 00eNe
+Difficulty Rating: 900 (★)
+Themes: mateIn2 short middlegame mate kingsideAttack
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Ge6,Ge1,Rg1][%cal Ge6e1] }
+21... Rxe1+ { Forcing check! [%csl Ge1][%cal Ge6e1] } 22. Rxe1
+{ [%csl Ge1][%cal Gc1e1] } 22... Rxe1#
+{ Checkmate! The king has no escape. [%csl Ge1,Re1][%cal Ge8e1] } *
+
+
+
+[Event "Chapter 03: Pribyl/Rat versus Austrian Attack: 5 Bd3 and Others - Lichess Exercise 05"]
+[Site "https://lichess.org/training/01KyF"]
+[Date "2026.10.11"]
+[Round "3.55"]
+[White "Black to move"]
+[Black "Puzzle #01KyF"]
+[Result "*"]
+[FEN "5rk1/6bp/1pQ1p1p1/1Pp5/2P4q/4N2P/5PP1/1R4K1 b - - 1 32"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "3"]
+[Section "Lichess Exercises"]
+[PuzzleId "01KyF"]
+[PuzzleRating "1087"]
+[Difficulty "★"]
+[Themes "crushing short fork endgame"]
+
+{ Lichess Tactical Exercise #5
+
+Puzzle ID: 01KyF
+Difficulty Rating: 1087 (★)
+Themes: crushing short fork endgame
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gh4,Gf2,Rg1,Rg2][%cal Gh4f2,Rf2g1,Rf2g2] }
+32... Qxf2+ { Forcing check! [%csl Gf2][%cal Gh4f2] } 33. Kh1
+{ [%csl Gh1][%cal Gg1h1] } 33... Qxe3
+{ Winning material and securing a winning position. [%csl Ge3][%cal Gf2e3] } *
+
+
+
+[Event "Chapter 03: Pribyl/Rat versus Austrian Attack: 5 Bd3 and Others - Lichess Exercise 06"]
+[Site "https://lichess.org/training/01KVi"]
+[Date "2026.10.11"]
+[Round "3.56"]
+[White "White to move"]
+[Black "Puzzle #01KVi"]
+[Result "*"]
+[FEN "2r5/1p6/p2p3R/3qpkP1/4np2/3B4/PP6/1K4R1 w - - 0 32"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "3"]
+[Section "Lichess Exercises"]
+[PuzzleId "01KVi"]
+[PuzzleRating "1252"]
+[Difficulty "★★"]
+[Themes "oneMove epauletteMate endgame mateIn1 pin mate"]
+
+{ Lichess Tactical Exercise #6
+
+Puzzle ID: 01KVi
+Difficulty Rating: 1252 (★★)
+Themes: oneMove epauletteMate endgame mateIn1 pin mate
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gh6,Gf6,Rf5][%cal Gh6f6] }
+32. Rf6# { Checkmate! The king has no escape. [%csl Gf6,Rf6][%cal Gh6f6] } *
+
+
+
+[Event "Chapter 03: Pribyl/Rat versus Austrian Attack: 5 Bd3 and Others - Lichess Exercise 07"]
+[Site "https://lichess.org/training/00ft3"]
+[Date "2026.10.11"]
+[Round "3.57"]
+[White "White to move"]
+[Black "Puzzle #00ft3"]
+[Result "*"]
+[FEN "8/p7/2R3p1/4Nn2/2P2k1p/7K/Pr6/8 w - - 4 51"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "3"]
+[Section "Lichess Exercises"]
+[PuzzleId "00ft3"]
+[PuzzleRating "1264"]
+[Difficulty "★★"]
+[Themes "crushing short fork endgame"]
+
+{ Lichess Tactical Exercise #7
+
+Puzzle ID: 00ft3
+Difficulty Rating: 1264 (★★)
+Themes: crushing short fork endgame
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Ge5,Gd3,Rb2,Rf4][%cal Ge5d3,Rd3b2,Rd3f4] }
+51. Nd3+ { Forcing check! [%csl Gd3][%cal Ge5d3] } 51... Kg5
+{ [%csl Gg5][%cal Gf4g5] } 52. Nxb2
+{ Winning material and securing a winning position. [%csl Gb2][%cal Gd3b2] } *
+
+
+
+[Event "Chapter 03: Pribyl/Rat versus Austrian Attack: 5 Bd3 and Others - Lichess Exercise 08"]
+[Site "https://lichess.org/training/01EMd"]
+[Date "2026.10.11"]
+[Round "3.58"]
+[White "White to move"]
+[Black "Puzzle #01EMd"]
+[Result "*"]
+[FEN "r6k/3nq1pp/3pBp2/2p1nP2/1p2R2Q/1P5P/r5P1/2B1R1K1 w - - 7 32"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "3"]
+[Section "Lichess Exercises"]
+[PuzzleId "01EMd"]
+[PuzzleRating "1328"]
+[Difficulty "★★"]
+[Themes "attraction mateIn2 short middlegame sacrifice pillsburysMate mate kingsideAttack"]
+
+{ Lichess Tactical Exercise #8
+
+Puzzle ID: 01EMd
+Difficulty Rating: 1328 (★★)
+Themes: attraction mateIn2 short middlegame sacrifice pillsburysMate mate kingsideAttack
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gh4,Gh7,Rh8][%cal Gh4h7] }
+32. Qxh7+ { Forcing check! [%csl Gh7][%cal Gh4h7] } 32... Kxh7
+{ [%csl Gh7][%cal Gh8h7] } 33. Rh4#
+{ Checkmate! The king has no escape. [%csl Gh4,Rh4][%cal Ge4h4] } *
+
+
+
+[Event "Chapter 03: Pribyl/Rat versus Austrian Attack: 5 Bd3 and Others - Lichess Exercise 09"]
+[Site "https://lichess.org/training/01LaG"]
+[Date "2026.10.11"]
+[Round "3.59"]
+[White "Black to move"]
+[Black "Puzzle #01LaG"]
+[Result "*"]
+[FEN "6rk/5R2/3p1q1p/3P2pQ/1P2P3/3P1p1P/P1r3PB/1R5K b - - 1 28"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "3"]
+[Section "Lichess Exercises"]
+[PuzzleId "01LaG"]
+[PuzzleRating "1582"]
+[Difficulty "★★"]
+[Themes "advancedPawn long mateIn3 middlegame mate kingsideAttack"]
+
+{ Lichess Tactical Exercise #9
+
+Puzzle ID: 01LaG
+Difficulty Rating: 1582 (★★)
+Themes: advancedPawn long mateIn3 middlegame mate kingsideAttack
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gf3,Gg2,Rh1][%cal Gf3g2] }
+28... fxg2+ { Forcing check! [%csl Gg2][%cal Gf3g2] } 29. Kg1
+{ [%csl Gg1][%cal Gh1g1] } 29... Qd4+ { Forcing check! [%csl Gd4][%cal Gf6d4] }
+30. Rf2 { [%csl Gf2][%cal Gf7f2] } 30... Qxf2#
+{ Checkmate! The king has no escape. [%csl Gf2,Rf2][%cal Gd4f2] } *
+
+
+
+[Event "Chapter 03: Pribyl/Rat versus Austrian Attack: 5 Bd3 and Others - Lichess Exercise 10"]
+[Site "https://lichess.org/training/01bS3"]
+[Date "2026.10.11"]
+[Round "3.60"]
+[White "Black to move"]
+[Black "Puzzle #01bS3"]
+[Result "*"]
+[FEN "3r1rk1/2p2ppp/N1n1p1bq/1p5n/3P4/P1B2P2/1P2B1PP/2RQR2K b - - 0 20"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "3"]
+[Section "Lichess Exercises"]
+[PuzzleId "01bS3"]
+[PuzzleRating "1624"]
+[Difficulty "★★"]
+[Themes "mateIn2 short middlegame pin mate kingsideAttack"]
+
+{ Lichess Tactical Exercise #10
+
+Puzzle ID: 01bS3
+Difficulty Rating: 1624 (★★)
+Themes: mateIn2 short middlegame pin mate kingsideAttack
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gh5,Gg3,Rh1][%cal Gh5g3] }
+20... Ng3+ { Forcing check! [%csl Gg3][%cal Gh5g3] } 21. Kg1
+{ [%csl Gg1][%cal Gh1g1] } 21... Qe3#
+{ Checkmate! The king has no escape. [%csl Ge3,Re3][%cal Gh6e3] } *
+
+
+
+[Event "Chapter 03: Pribyl/Rat versus Austrian Attack: 5 Bd3 and Others - Lichess Exercise 11"]
+[Site "https://lichess.org/training/00Ueq"]
+[Date "2026.10.11"]
+[Round "3.61"]
+[White "White to move"]
+[Black "Puzzle #00Ueq"]
+[Result "*"]
+[FEN "r1b3k1/pp4b1/n1pqprQ1/4p3/2P2PP1/P2B4/1P6/R1B1K2R w KQ - 2 20"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "3"]
+[Section "Lichess Exercises"]
+[PuzzleId "00Ueq"]
+[PuzzleRating "1671"]
+[Difficulty "★★"]
+[Themes "attraction mateIn2 short middlegame sacrifice master pin mate kingsideAttack"]
+
+{ Lichess Tactical Exercise #11
+
+Puzzle ID: 00Ueq
+Difficulty Rating: 1671 (★★)
+Themes: attraction mateIn2 short middlegame sacrifice master pin mate kingsideAttack
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gh1,Gh8,Rg8][%cal Gh1h8] }
+20. Rh8+ { Forcing check! [%csl Gh8][%cal Gh1h8] } 20... Kxh8
+{ [%csl Gh8][%cal Gg8h8] } 21. Qh7#
+{ Checkmate! The king has no escape. [%csl Gh7,Rh7][%cal Gg6h7] } *
+
+
+
+[Event "Chapter 03: Pribyl/Rat versus Austrian Attack: 5 Bd3 and Others - Lichess Exercise 12"]
+[Site "https://lichess.org/training/01H66"]
+[Date "2026.10.11"]
+[Round "3.62"]
+[White "Black to move"]
+[Black "Puzzle #01H66"]
+[Result "*"]
+[FEN "4r3/6K1/8/4R1P1/1PpP4/P1P3k1/8/4b3 b - - 6 52"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "3"]
+[Section "Lichess Exercises"]
+[PuzzleId "01H66"]
+[PuzzleRating "1692"]
+[Difficulty "★★"]
+[Themes "advancedPawn crushing veryLong promotion endgame pin"]
+
+{ Lichess Tactical Exercise #12
+
+Puzzle ID: 01H66
+Difficulty Rating: 1692 (★★)
+Themes: advancedPawn crushing veryLong promotion endgame pin
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Ge8,Ge5][%cal Ge8e5] }
+52... Rxe5 { [%csl Ge5][%cal Ge8e5] } 53. dxe5 { [%csl Ge5][%cal Gd4e5] } 53...
+Bxc3 { [%csl Gc3][%cal Ge1c3] } 54. Kg6 { [%csl Gg6][%cal Gg7g6] } 54... Bxe5
+{ [%csl Ge5][%cal Gc3e5] } 55. Kf5 { [%csl Gf5][%cal Gg6f5] } 55... c3
+{ [%csl Gc3][%cal Gc4c3] } 56. Kxe5 { [%csl Ge5][%cal Gf5e5] } 56... c2
+{ [%csl Gc2][%cal Gc3c2] } 57. g6 { [%csl Gg6][%cal Gg5g6] } 57... c1=Q
+{ Winning material and securing a winning position. [%csl Gc1][%cal Gc2c1] } *
+
+
+
+[Event "Chapter 03: Pribyl/Rat versus Austrian Attack: 5 Bd3 and Others - Lichess Exercise 13"]
+[Site "https://lichess.org/training/01yjb"]
+[Date "2026.10.11"]
+[Round "3.63"]
+[White "White to move"]
+[Black "Puzzle #01yjb"]
+[Result "*"]
+[FEN "4r1k1/pp1b3p/2p1r2B/3p3p/4pQq1/8/P5PP/R4R1K w - - 10 30"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "3"]
+[Section "Lichess Exercises"]
+[PuzzleId "01yjb"]
+[PuzzleRating "1787"]
+[Difficulty "★★★"]
+[Themes "mateIn2 short operaMate middlegame sacrifice mate kingsideAttack"]
+
+{ Lichess Tactical Exercise #13
+
+Puzzle ID: 01yjb
+Difficulty Rating: 1787 (★★★)
+Themes: mateIn2 short operaMate middlegame sacrifice mate kingsideAttack
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gf4,Gf8,Rg8][%cal Gf4f8] }
+30. Qf8+ { Forcing check! [%csl Gf8][%cal Gf4f8] } 30... Rxf8
+{ [%csl Gf8][%cal Ge8f8] } 31. Rxf8#
+{ Checkmate! The king has no escape. [%csl Gf8,Rf8][%cal Gf1f8] } *
+
+
+
+[Event "Chapter 03: Pribyl/Rat versus Austrian Attack: 5 Bd3 and Others - Lichess Exercise 14"]
+[Site "https://lichess.org/training/029pZ"]
+[Date "2026.10.11"]
+[Round "3.64"]
+[White "Black to move"]
+[Black "Puzzle #029pZ"]
+[Result "*"]
+[FEN "r4rk1/ppp2pbp/3q1np1/8/8/1P2PQ2/PBPP2PP/RN3RK1 b - - 4 13"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "3"]
+[Section "Lichess Exercises"]
+[PuzzleId "029pZ"]
+[PuzzleRating "1799"]
+[Difficulty "★★★"]
+[Themes "middlegame discoveredAttack crushing short"]
+
+{ Lichess Tactical Exercise #14
+
+Puzzle ID: 029pZ
+Difficulty Rating: 1799 (★★★)
+Themes: middlegame discoveredAttack crushing short
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gf6,Gg4][%cal Gf6g4] }
+13... Ng4 { [%csl Gg4][%cal Gf6g4] } 14. Qxg4 { [%csl Gg4][%cal Gf3g4] } 14...
+Bxb2
+{ Winning material and securing a winning position. [%csl Gb2][%cal Gg7b2] } *
+
+
+
+[Event "Chapter 03: Pribyl/Rat versus Austrian Attack: 5 Bd3 and Others - Lichess Exercise 15"]
+[Site "https://lichess.org/training/01Wnj"]
+[Date "2026.10.11"]
+[Round "3.65"]
+[White "Black to move"]
+[Black "Puzzle #01Wnj"]
+[Result "*"]
+[FEN "5rk1/p4ppp/1p6/1Qb1P3/8/P4N2/1Pq2PPP/4R1K1 b - - 2 28"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "3"]
+[Section "Lichess Exercises"]
+[PuzzleId "01Wnj"]
+[PuzzleRating "1825"]
+[Difficulty "★★★"]
+[Themes "fork short crushing endgame master"]
+
+{ Lichess Tactical Exercise #15
+
+Puzzle ID: 01Wnj
+Difficulty Rating: 1825 (★★★)
+Themes: fork short crushing endgame master
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gc5,Gf2,Re1,Rg1][%cal Gc5f2,Rf2e1,Rf2g1] }
+28... Bxf2+ { Forcing check! [%csl Gf2][%cal Gc5f2] } 29. Kf1
+{ [%csl Gf1][%cal Gg1f1] } 29... Bxe1
+{ Winning material and securing a winning position. [%csl Ge1][%cal Gf2e1] } *
+
+
+
+[Event "Chapter 03: Pribyl/Rat versus Austrian Attack: 5 Bd3 and Others - Lichess Exercise 16"]
+[Site "https://lichess.org/training/00C3O"]
+[Date "2026.10.11"]
+[Round "3.66"]
+[White "Black to move"]
+[Black "Puzzle #00C3O"]
+[Result "*"]
+[FEN "r2qkbnr/pp4pp/2p2p2/4n2b/2B1P3/2N2N2/PPP1Q1PP/R1B2RK1 b kq - 1 10"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "3"]
+[Section "Lichess Exercises"]
+[PuzzleId "00C3O"]
+[PuzzleRating "2037"]
+[Difficulty "★★★"]
+[Themes "opening crushing short kingsideAttack"]
+
+{ Lichess Tactical Exercise #16
+
+Puzzle ID: 00C3O
+Difficulty Rating: 2037 (★★★)
+Themes: opening crushing short kingsideAttack
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gh5,Gf3][%cal Gh5f3] }
+10... Bxf3 { [%csl Gf3][%cal Gh5f3] } 11. gxf3 { [%csl Gf3][%cal Gg2f3] } 11...
+Qd4+ { Decisive check winning overwhelming material! [%csl Gd4][%cal Gd8d4] } *
+
+
+
+[Event "Chapter 03: Pribyl/Rat versus Austrian Attack: 5 Bd3 and Others - Lichess Exercise 17"]
+[Site "https://lichess.org/training/01zxR"]
+[Date "2026.10.11"]
+[Round "3.67"]
+[White "Black to move"]
+[Black "Puzzle #01zxR"]
+[Result "*"]
+[FEN "7k/r2q4/p5R1/NpPp1r1p/1P1P2nK/3QN1P1/P7/7R b - - 6 36"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "3"]
+[Section "Lichess Exercises"]
+[PuzzleId "01zxR"]
+[PuzzleRating "2083"]
+[Difficulty "★★★"]
+[Themes "fork middlegame crushing veryLong defensiveMove"]
+
+{ Lichess Tactical Exercise #17
+
+Puzzle ID: 01zxR
+Difficulty Rating: 2083 (★★★)
+Themes: fork middlegame crushing veryLong defensiveMove
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gd7,Ge7,Re3,Rh4][%cal Gd7e7,Re7e3,Re7h4] }
+36... Qe7+ { Forcing check! [%csl Ge7][%cal Gd7e7] } 37. Kh3
+{ [%csl Gh3][%cal Gh4h3] } 37... Nf2+ { Forcing check! [%csl Gf2][%cal Gg4f2] }
+38. Kh2 { [%csl Gh2][%cal Gh3h2] } 38... Nxd3 { [%csl Gd3][%cal Gf2d3] } 39.
+Rh6+ { Forcing check! [%csl Gh6][%cal Gg6h6] } 39... Kg8
+{ Winning material and securing a winning position. [%csl Gg8][%cal Gh8g8] } *
+
+
+
+[Event "Chapter 03: Pribyl/Rat versus Austrian Attack: 5 Bd3 and Others - Lichess Exercise 18"]
+[Site "https://lichess.org/training/00wiq"]
+[Date "2026.10.11"]
+[Round "3.68"]
+[White "White to move"]
+[Black "Puzzle #00wiq"]
+[Result "*"]
+[FEN "8/2N5/8/1p4p1/1P3k1p/P4b1P/5K2/8 w - - 0 54"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "3"]
+[Section "Lichess Exercises"]
+[PuzzleId "00wiq"]
+[PuzzleRating "2092"]
+[Difficulty "★★★"]
+[Themes "veryLong deflection crushing endgame"]
+
+{ Lichess Tactical Exercise #18
+
+Puzzle ID: 00wiq
+Difficulty Rating: 2092 (★★★)
+Themes: veryLong deflection crushing endgame
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gc7,Ge6][%cal Gc7e6] }
+54. Ne6+ { Forcing check! [%csl Ge6][%cal Gc7e6] } 54... Ke5
+{ [%csl Ge5][%cal Gf4e5] } 55. Nxg5 { [%csl Gg5][%cal Ge6g5] } 55... Bc6
+{ [%csl Gc6][%cal Gf3c6] } 56. Nf3+ { Forcing check! [%csl Gf3][%cal Gg5f3] }
+56... Ke4 { [%csl Ge4][%cal Ge5e4] } 57. Nxh4
+{ Winning material and securing a winning position. [%csl Gh4][%cal Gf3h4] } *
+
+
+
+[Event "Chapter 03: Pribyl/Rat versus Austrian Attack: 5 Bd3 and Others - Lichess Exercise 19"]
+[Site "https://lichess.org/training/01vLC"]
+[Date "2026.10.11"]
+[Round "3.69"]
+[White "White to move"]
+[Black "Puzzle #01vLC"]
+[Result "*"]
+[FEN "3r2k1/5p2/1p2p2p/q3P3/5P1p/P4Q2/6PK/2R5 w - - 0 35"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "3"]
+[Section "Lichess Exercises"]
+[PuzzleId "01vLC"]
+[PuzzleRating "2127"]
+[Difficulty "★★★"]
+[Themes "long crushing pin endgame"]
+
+{ Lichess Tactical Exercise #19
+
+Puzzle ID: 01vLC
+Difficulty Rating: 2127 (★★★)
+Themes: long crushing pin endgame
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gf3,Gg4][%cal Gf3g4] }
+35. Qg4+ { Forcing check! [%csl Gg4][%cal Gf3g4] } 35... Kh7
+{ [%csl Gh7][%cal Gg8h7] } 36. Rc7 { [%csl Gc7][%cal Gc1c7] } 36... Rf8
+{ [%csl Gf8][%cal Gd8f8] } 37. Qxe6
+{ Winning material and securing a winning position. [%csl Ge6][%cal Gg4e6] } *
+
+
+
+[Event "Chapter 03: Pribyl/Rat versus Austrian Attack: 5 Bd3 and Others - Lichess Exercise 20"]
+[Site "https://lichess.org/training/00Gz6"]
+[Date "2026.10.11"]
+[Round "3.70"]
+[White "White to move"]
+[Black "Puzzle #00Gz6"]
+[Result "*"]
+[FEN "r7/p4kp1/1p4p1/2qNn3/Q7/4PP2/PP3K2/6R1 w - - 1 26"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "3"]
+[Section "Lichess Exercises"]
+[PuzzleId "00Gz6"]
+[PuzzleRating "2264"]
+[Difficulty "★★★"]
+[Themes "long fork crushing endgame pin"]
+
+{ Lichess Tactical Exercise #20
+
+Puzzle ID: 00Gz6
+Difficulty Rating: 2264 (★★★)
+Themes: long fork crushing endgame pin
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Ga4,Gf4,Re3,Rf3][%cal Ga4f4,Rf4e3,Rf4f3] }
+26. Qf4+ { Forcing check! [%csl Gf4][%cal Ga4f4] } 26... Ke6
+{ [%csl Ge6][%cal Gf7e6] } 27. Qe4 { [%csl Ge4][%cal Gf4e4] } 27... Rf8
+{ [%csl Gf8][%cal Ga8f8] } 28. Rxg6+
+{ Decisive check winning overwhelming material! [%csl Gg6][%cal Gg1g6] } *
+
+
+
+[Event "Chapter 03: Pribyl/Rat versus Austrian Attack: 5 Bd3 and Others - Lichess Exercise 21"]
+[Site "https://lichess.org/training/01TCa"]
+[Date "2026.10.11"]
+[Round "3.71"]
+[White "Black to move"]
+[Black "Puzzle #01TCa"]
+[Result "*"]
+[FEN "2n5/p1k5/7p/5Kp1/P1B2pP1/5P2/7P/8 b - - 1 46"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "3"]
+[Section "Lichess Exercises"]
+[PuzzleId "01TCa"]
+[PuzzleRating "2417"]
+[Difficulty "★★★"]
+[Themes "fork crushing veryLong defensiveMove endgame"]
+
+{ Lichess Tactical Exercise #21
+
+Puzzle ID: 01TCa
+Difficulty Rating: 2417 (★★★)
+Themes: fork crushing veryLong defensiveMove endgame
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gc8,Gd6,Rc4,Rf5][%cal Gc8d6,Rd6c4,Rd6f5] }
+46... Nd6+ { Forcing check! [%csl Gd6][%cal Gc8d6] } 47. Kg6
+{ [%csl Gg6][%cal Gf5g6] } 47... Nxc4 { [%csl Gc4][%cal Gd6c4] } 48. Kxh6
+{ [%csl Gh6][%cal Gg6h6] } 48... Kd6 { [%csl Gd6][%cal Gc7d6] } 49. Kxg5
+{ [%csl Gg5][%cal Gh6g5] } 49... Ke5
+{ Winning material and securing a winning position. [%csl Ge5][%cal Gd6e5] } *
+
+
+
+[Event "Chapter 03: Pribyl/Rat versus Austrian Attack: 5 Bd3 and Others - Lichess Exercise 22"]
+[Site "https://lichess.org/training/01y0W"]
+[Date "2026.10.11"]
+[Round "3.72"]
+[White "Black to move"]
+[Black "Puzzle #01y0W"]
+[Result "*"]
+[FEN "1k3q1r/1p3P2/p1p1Q3/3pb3/4p3/8/PP4PP/1R3R1K b - - 2 28"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "3"]
+[Section "Lichess Exercises"]
+[PuzzleId "01y0W"]
+[PuzzleRating "2418"]
+[Difficulty "★★★"]
+[Themes "attraction long crushing sacrifice endgame"]
+
+{ Lichess Tactical Exercise #22
+
+Puzzle ID: 01y0W
+Difficulty Rating: 2418 (★★★)
+Themes: attraction long crushing sacrifice endgame
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gh8,Gh2][%cal Gh8h2] }
+28... Rxh2+ { Forcing check! [%csl Gh2][%cal Gh8h2] } 29. Kg1
+{ [%csl Gg1][%cal Gh1g1] } 29... Rxg2+
+{ Forcing check! [%csl Gg2][%cal Gh2g2] } 30. Kxg2 { [%csl Gg2][%cal Gg1g2] }
+30... Qg7+
+{ Decisive check winning overwhelming material! [%csl Gg7][%cal Gf8g7] } *
+
+
+
+[Event "Chapter 03: Pribyl/Rat versus Austrian Attack: 5 Bd3 and Others - Lichess Exercise 23"]
+[Site "https://lichess.org/training/01icD"]
+[Date "2026.10.11"]
+[Round "3.73"]
+[White "White to move"]
+[Black "Puzzle #01icD"]
+[Result "*"]
+[FEN "3r1rk1/2p1q1p1/p7/Q2Rp2b/7P/2N1P1B1/PP3P2/2K5 w - - 2 25"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "3"]
+[Section "Lichess Exercises"]
+[PuzzleId "01icD"]
+[PuzzleRating "2558"]
+[Difficulty "★★★"]
+[Themes "fork short crushing middlegame masterVsMaster master"]
+
+{ Lichess Tactical Exercise #23
+
+Puzzle ID: 01icD
+Difficulty Rating: 2558 (★★★)
+Themes: fork short crushing middlegame masterVsMaster master
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gd5,Ge5,Re3,Ra5][%cal Gd5e5,Re5e3,Re5a5] }
+25. Rxe5 { [%csl Ge5][%cal Gd5e5] } 25... Qd7 { [%csl Gd7][%cal Ge7d7] } 26.
+Rd5
+{ Winning material and securing a winning position. [%csl Gd5][%cal Ge5d5] } *
+
+
+
+[Event "Chapter 03: Pribyl/Rat versus Austrian Attack: 5 Bd3 and Others - Lichess Exercise 24"]
+[Site "https://lichess.org/training/004zh"]
+[Date "2026.10.11"]
+[Round "3.74"]
+[White "White to move"]
+[Black "Puzzle #004zh"]
+[Result "*"]
+[FEN "4b1k1/4Pr2/3R2pp/1ppBP2q/8/PP4P1/2P4P/3R3K w - - 3 39"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "3"]
+[Section "Lichess Exercises"]
+[PuzzleId "004zh"]
+[PuzzleRating "2624"]
+[Difficulty "★★★"]
+[Themes "attraction advancedPawn crushing veryLong exposedKing endgame promotion pin quietMove intermezzo"]
+
+{ Lichess Tactical Exercise #24
+
+Puzzle ID: 004zh
+Difficulty Rating: 2624 (★★★)
+Themes: attraction advancedPawn crushing veryLong exposedKing endgame promotion pin quietMove intermezzo
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gd1,Gf1][%cal Gd1f1] }
+39. Rf1 { [%csl Gf1][%cal Gd1f1] } 39... Kg7 { [%csl Gg7][%cal Gg8g7] } 40.
+Bxf7 { [%csl Gf7][%cal Gd5f7] } 40... Bxf7 { [%csl Gf7][%cal Ge8f7] } 41. Rd8
+{ [%csl Gd8][%cal Gd6d8] } 41... Qxe5 { [%csl Ge5][%cal Gh5e5] } 42. Rxf7+
+{ Forcing check! [%csl Gf7][%cal Gf1f7] } 42... Kxf7 { [%csl Gf7][%cal Gg7f7] }
+43. e8=Q+ { Forcing check! [%csl Ge8][%cal Ge7e8] } 43... Qxe8
+{ [%csl Ge8][%cal Ge5e8] } 44. Rxe8
+{ Winning material and securing a winning position. [%csl Ge8][%cal Gd8e8] } *
+
+
+

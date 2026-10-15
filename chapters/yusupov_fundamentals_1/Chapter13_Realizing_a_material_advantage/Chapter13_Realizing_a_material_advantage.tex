@@ -1,0 +1,482 @@
+\documentclass[12pt,twoside]{article}
+\usepackage[a4paper, margin=2.0cm]{geometry}
+\usepackage{fontspec}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+\usepackage{tocloft}
+\usepackage{chess_macros}
+
+\raggedright
+\pagestyle{plain}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\flushbottom
+
+\begin{document}
+
+\begin{titlepage}
+    \centering
+    \vspace*{8cm}
+    {\Huge \textbf{Chapter 13: Realizing a Material Advantage}\par}
+    \vspace{1.5cm}
+    {\Large Garry Markus\par}
+    \vfill
+\end{titlepage}
+
+\clearpage
+\pagenumbering{roman}
+\tableofcontents
+\clearpage
+
+\pagenumbering{arabic}
+\setcounter{page}{1}
+
+\section*{Chapter 13: Realizing a Material Advantage}
+\addcontentsline{toc}{section}{Realizing a Material Advantage}
+
+Converting a material advantage into victory is one of the most vital practical skills in chess. Many games are brilliantly conducted in the opening and middlegame, only to be squandered through careless, hurried, or overly passive technique.
+
+The core principles of converting a material plus are:
+\begin{enumerate}
+  \item \textbf{Simplify through piece exchanges:} The player with extra material should actively seek to exchange pieces while retaining pawns on the board.
+  \item \textbf{Prevent the opponent's counterplay:} Do not wait passively for the opponent to resign; systematically restrict and eliminate their active possibilities.
+  \item \textbf{Return material when advantageous:} Returning a portion of your material advantage to neutralize danger or transition into a won ending is often the cleanest path to victory.
+\end{enumerate}
+
+\subsection*{Simplification \& Exchanging Queens}
+\addcontentsline{toc}{subsection}{Simplification \& Exchanging Queens}
+
+When ahead in material, exchanging pieces diminishes the opponent's attacking potential and increases the relative weight of your extra units.
+
+\noindent
+\begin{minipage}[t]{0.45\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{0.76\linewidth}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{2pt}
+    \includegraphics[width=\linewidth]{build/diagrams/13-1.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{Diagram 13-1}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.5\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{Example 1: Simplification}\\
+  \textit{White to move wins: \evalww}\\[0.15cm]
+  With extra material, the cleanest route is forcing trades:\\
+  \textbf{1.~Nd6!}\\
+  Threatening the black queen and creating a fork against f7 and e8.\\
+  \textbf{1...Qd4+ 2.~Qf2!}\\
+  Offering a queen trade that extinguishes all threats.\\
+  \textbf{2...Qxf2+ 3.~Kxf2 Rxb1 4.~Nxe8!\evalww}\\
+  White wins the exchange and enters a completely won endgame.
+\end{minipage}
+
+\vspace{0.3cm}
+\noindent
+\begin{minipage}[t]{0.45\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{0.76\linewidth}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{2pt}
+    \includegraphics[width=\linewidth]{build/diagrams/13-2.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{Diagram 13-2}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.5\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{Example 2: Capablanca -- Ragozin, 1936}\\
+  \textit{Trading Queens (Part 1): \evalww}\\[0.15cm]
+  Capablanca provides a classic demonstration of technique:\\
+  \textbf{1.~Qb5!}\\
+  With two extra pawns, White offers a queen exchange that eliminates Black's tactical counterplay.\\
+  \textbf{1...Qxb5 2.~Nxb5 Bf4 3.~Be3!}\\
+  Neutralizing Black's bishop pair.\\
+  \textbf{3...Bxe3 4.~Rxe3!\evalww}\\
+  White consolidates his central pawns without allowing any counterplay.
+\end{minipage}
+
+\clearpage
+\subsection*{Restricting Counterplay \& Retaining Pawns}
+\addcontentsline{toc}{subsection}{Restricting Counterplay \& Retaining Pawns}
+
+Do not allow the defending pieces to gain active outpost squares, and be careful not to trade away your pawns unnecessarily.
+
+\noindent
+\begin{minipage}[t]{0.45\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{0.76\linewidth}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{2pt}
+    \includegraphics[width=\linewidth]{build/diagrams/13-3.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{Diagram 13-3}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.5\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{Example 2 (continued)}\\
+  \textit{Restricting Counterplay (Part 2): \evalww}\\[0.15cm]
+  White's plan consists of preventing the activation of Black's pieces:\\
+  \textbf{1.~Nd4!}\\
+  Centralizing the knight and depriving Black of active squares.\\
+  \textbf{1...Bd7 2.~Rc3 Ke7 3.~b4!}\\
+  Expanding on the queenside to fix Black's backward c-pawn.\\
+  \textbf{3...Kd6 4.~f4!\evalww}\\
+  Solidifying central control and preparing a king march.
+\end{minipage}
+
+\vspace{0.3cm}
+\noindent
+\begin{minipage}[t]{0.45\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{0.76\linewidth}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{2pt}
+    \includegraphics[width=\linewidth]{build/diagrams/13-4.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{Diagram 13-4}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.5\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{Example 3: Retaining Pawns}\\
+  \textit{White to move wins: \evalww}\\[0.15cm]
+  \textbf{Exchange pieces, but avoid exchanging pawns!}\\
+  Many endgames with an extra piece but without pawns are drawn. Retaining pawns preserves winning chances:\\
+  \textbf{1.~g5!}\\
+  Fixing Black's pawns on dark squares.\\
+  \textbf{1...Rf5 2.~Rxf7+! Rxf7 3.~Bxf7 Kxf7 4.~Kd5!\evalww}\\
+  White takes the opposition in a known winning pawn ending!
+\end{minipage}
+
+\begin{quote}
+\textit{\textbf{Coach's Note:} The rule `exchange pieces, not pawns' is essential! A piece advantage in a pure minor piece ending without pawns is often an insufficient mating material draw. By preserving pawns, your extra piece can escort a pawn to promotion.}
+\end{quote}
+
+\clearpage
+\subsection*{Returning Material to Defuse Threats}
+\addcontentsline{toc}{subsection}{Returning Material to Defuse Threats}
+
+Greed is the enemy of technique. Returning a small portion of your material advantage to snuff out the opponent's initiative is the hallmark of master-level realization.
+
+\noindent
+\begin{minipage}[t]{0.45\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{0.76\linewidth}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{2pt}
+    \includegraphics[width=\linewidth]{build/diagrams/13-5.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{Diagram 13-5}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.5\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{Example 4: Moscow 1992}\\
+  \textit{White to move wins: \evalww}\\[0.15cm]
+  White returns material to extinguish all tactical counterplay:\\
+  \textbf{1.~Rxe1!}\\
+  Eliminating Black's dangerous passed knight.\\
+  \textbf{1...Rxe1 2.~Bxf5!}\\
+  Winning the exchange and entering a simplified position.\\
+  \textbf{2...Rxe8 3.~Nf6+! Kg7 4.~Nxe8+ Kf8 5.~Bd7!\evalww}\\
+  Black resigned facing an insurmountable material deficit.
+\end{minipage}
+
+\vspace{0.3cm}
+\noindent
+\begin{minipage}[t]{0.45\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{0.76\linewidth}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{2pt}
+    \includegraphics[width=\linewidth]{build/diagrams/13-6.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{Diagram 13-6}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.5\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{Example 5: Gligoric -- Smyslov, 1953}\\
+  \textit{Smyslov's Masterclass (Part 1): \evalbb}\\[0.15cm]
+  Smyslov demonstrates patient technical realization:\\
+  \textbf{1...Rfd8!}\\
+  Contesting the open d-file and preparing to trade rooks.\\
+  \textbf{2.~Rad1 Rxd2! 3.~Rxd2 Kf8!}\\
+  With one pair of rooks exchanged, White has far fewer counter-chances. Black begins centralizing the king.\\
+  \textbf{4.~f3 Ke7} (Diagram 13-7)
+\end{minipage}
+
+\begin{quote}
+\textit{\textbf{Coach's Note:} When ahead in material, do not let your opponent generate complicated tactics. By exchanging one pair of rooks, Smyslov drastically reduced White's counterplay while maintaining total control of the position.}
+\end{quote}
+
+\clearpage
+\subsection*{Smyslov's Masterclass in Realization}
+\addcontentsline{toc}{subsection}{Smyslov's Masterclass in Realization}
+
+Technique requires harmony between advancing on your strong wing while strictly containing the opponent's counterplay.
+
+\noindent
+\begin{minipage}[t]{0.45\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{0.76\linewidth}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{2pt}
+    \includegraphics[width=\linewidth]{build/diagrams/13-7.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{Diagram 13-7}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.5\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{Example 5 (continued)}\\
+  \textit{Smyslov's Masterclass (Part 2): \evalbb}\\[0.15cm]
+  White is strong on the queenside, Black on the kingside:\\
+  \textbf{1...h5! 2.~Ke3 g5 3.~Rh2 Rd8!}\\
+  Black methodically improves his position without haste.\\
+  \textbf{4.~Rh1 g4!}\\
+  Fixing White's kingside pawn structure and tying White down to passive defense.
+\end{minipage}
+
+\vspace{0.3cm}
+\noindent
+\begin{minipage}[t]{0.45\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{0.76\linewidth}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{2pt}
+    \includegraphics[width=\linewidth]{build/diagrams/13-8.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{Diagram 13-8}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.5\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{Example 5 (continued)}\\
+  \textit{Smyslov's Masterclass (Part 3): \evalbb}\\[0.15cm]
+  \textbf{1...Kf8!}\\
+  A profound retreat! Black transfers his king to safety on g7 and f6, unburdening his pieces from defensive duties.\\
+  \textbf{2.~Rd1 Ke7 3.~Rxd4 exd4 4.~Nb5 a6!\evalbb}\\
+  Black keeps everything under strict control.
+\end{minipage}
+
+\begin{quote}
+\textit{\textbf{Coach's Note:} Notice Smyslov's calm king manoeuvre 1...Kf8!. In the endgame, the king is both an attacker and defender; placing it on an invulnerable square unleashes the remaining pieces.}
+\end{quote}
+
+\clearpage
+\subsection*{The Final Technical Conversion}
+\addcontentsline{toc}{subsection}{The Final Technical Conversion}
+
+Once the opponent's counterplay has been thoroughly extinguished, the final breakthrough can be executed with precision.
+
+\noindent
+\begin{minipage}[t]{0.45\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{0.76\linewidth}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{2pt}
+    \includegraphics[width=\linewidth]{build/diagrams/13-9.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{Diagram 13-9}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.5\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{Example 5 (concluded)}\\
+  \textit{Smyslov's Masterclass (Part 4): \evalbb}\\[0.15cm]
+  White tries to generate counterplay on the queenside, but Black forces the final liquidation:\\
+  \textbf{1...Kf6! 2.~Nb5}\\
+  White has no good moves.\\
+  \textbf{2...Rxd3 3.~Kxd3 a5!\evalbb}\\
+  Fixing the queenside pawns! Black went on to win smoothly with his outside passed pawns.
+\end{minipage}
+
+\begin{quote}
+\textit{\textbf{Coach's Note:} Never allow your concentration to slip when you have a winning material advantage! Treat every move with the utmost seriousness, extinguish your opponent's counter-chances, and victory will take care of itself.}
+\end{quote}
+
+\clearpage
+\section*{Book Exercises}
+\addcontentsline{toc}{section}{Book Exercises}
+
+\noindent
+\exblock{build/diagrams/ex13-1.png}{Ex. 13-1}{\(\star\star\)}{\(\square\)}
+\hfill
+\exblock{build/diagrams/ex13-2.png}{Ex. 13-2}{\(\star\star\)}{\(\blacksquare\)}
+\par\vspace{0.5cm}\noindent
+\exblock{build/diagrams/ex13-3.png}{Ex. 13-3}{\(\star\star\)}{\(\square\)}
+\hfill
+\exblock{build/diagrams/ex13-4.png}{Ex. 13-4}{\(\star\)}{\(\square\)}
+\par\vspace{0.5cm}\noindent
+\exblock{build/diagrams/ex13-5.png}{Ex. 13-5}{\(\star\star\)}{\(\square\)}
+\hfill
+\exblock{build/diagrams/ex13-6.png}{Ex. 13-6}{\(\star\star\)}{\(\square\)}
+\vspace*{\fill}
+\clearpage
+\noindent
+\exblock{build/diagrams/ex13-7.png}{Ex. 13-7}{\(\star\)}{\(\square\)}
+\hfill
+\exblock{build/diagrams/ex13-8.png}{Ex. 13-8}{\(\star\star\)}{\(\blacksquare\)}
+\par\vspace{0.5cm}\noindent
+\exblock{build/diagrams/ex13-9.png}{Ex. 13-9}{\(\star\star\)}{\(\blacksquare\)}
+\hfill
+\exblock{build/diagrams/ex13-10.png}{Ex. 13-10}{\(\star\star\)}{\(\square\)}
+\par\vspace{0.5cm}\noindent
+\exblock{build/diagrams/ex13-11.png}{Ex. 13-11}{\(\star\)}{\(\square\)}
+\hfill
+\exblock{build/diagrams/ex13-12.png}{Ex. 13-12}{\(\star\star\)}{\(\blacksquare\)}
+
+\clearpage
+\section*{Lichess Exercises}
+\addcontentsline{toc}{section}{Lichess Exercises}
+
+\noindent
+\exblockB{build/diagrams/lic-1.png}{Ex. L-1}{\(\star\)}{\(\square\)}
+\hfill
+\exblockB{build/diagrams/lic-2.png}{Ex. L-2}{\(\star\)}{\(\square\)}
+\par\vspace{0.5cm}\noindent
+\exblockB{build/diagrams/lic-3.png}{Ex. L-3}{\(\star\)}{\(\square\)}
+\hfill
+\exblockB{build/diagrams/lic-4.png}{Ex. L-4}{\(\star\)}{\(\square\)}
+\par\vspace{0.5cm}\noindent
+\exblockB{build/diagrams/lic-5.png}{Ex. L-5}{\(\star\)}{\(\square\)}
+\hfill
+\exblockB{build/diagrams/lic-6.png}{Ex. L-6}{\(\star\)}{\(\blacksquare\)}
+\vspace*{\fill}
+\clearpage
+\noindent
+\exblockB{build/diagrams/lic-7.png}{Ex. L-7}{\(\star\star\)}{\(\blacksquare\)}
+\hfill
+\exblockB{build/diagrams/lic-8.png}{Ex. L-8}{\(\star\star\)}{\(\square\)}
+\par\vspace{0.5cm}\noindent
+\exblockB{build/diagrams/lic-9.png}{Ex. L-9}{\(\star\star\)}{\(\blacksquare\)}
+\hfill
+\exblockB{build/diagrams/lic-10.png}{Ex. L-10}{\(\star\star\)}{\(\blacksquare\)}
+\par\vspace{0.5cm}\noindent
+\exblockB{build/diagrams/lic-11.png}{Ex. L-11}{\(\star\star\)}{\(\square\)}
+\hfill
+\exblockB{build/diagrams/lic-12.png}{Ex. L-12}{\(\star\star\)}{\(\blacksquare\)}
+\vspace*{\fill}
+\clearpage
+\noindent
+\exblockB{build/diagrams/lic-13.png}{Ex. L-13}{\(\star\star\star\)}{\(\blacksquare\)}
+\hfill
+\exblockB{build/diagrams/lic-14.png}{Ex. L-14}{\(\star\star\star\)}{\(\square\)}
+\par\vspace{0.5cm}\noindent
+\exblockB{build/diagrams/lic-15.png}{Ex. L-15}{\(\star\star\star\)}{\(\blacksquare\)}
+\hfill
+\exblockB{build/diagrams/lic-16.png}{Ex. L-16}{\(\star\star\star\)}{\(\blacksquare\)}
+\par\vspace{0.5cm}\noindent
+\exblockB{build/diagrams/lic-17.png}{Ex. L-17}{\(\star\star\star\)}{\(\blacksquare\)}
+\hfill
+\exblockB{build/diagrams/lic-18.png}{Ex. L-18}{\(\star\star\star\)}{\(\square\)}
+\vspace*{\fill}
+\clearpage
+\noindent
+\exblockB{build/diagrams/lic-19.png}{Ex. L-19}{\(\star\star\star\)}{\(\blacksquare\)}
+\hfill
+\exblockB{build/diagrams/lic-20.png}{Ex. L-20}{\(\star\star\star\)}{\(\blacksquare\)}
+\par\vspace{0.5cm}\noindent
+\exblockB{build/diagrams/lic-21.png}{Ex. L-21}{\(\star\star\star\)}{\(\blacksquare\)}
+\hfill
+\exblockB{build/diagrams/lic-22.png}{Ex. L-22}{\(\star\star\star\)}{\(\blacksquare\)}
+\par\vspace{0.5cm}\noindent
+\exblockB{build/diagrams/lic-23.png}{Ex. L-23}{\(\star\star\star\)}{\(\blacksquare\)}
+\hfill
+\exblockB{build/diagrams/lic-24.png}{Ex. L-24}{\(\star\star\star\)}{\(\square\)}
+
+\clearpage
+\section*{Solutions}
+\addcontentsline{toc}{section}{Solutions}
+
+\subsection*{Book Exercises}
+\begin{description}[leftmargin=1.5em, labelindent=0pt, itemindent=-1.5em]
+  \item[Ex. 13-1:] \textit{J.Capablanca -- V.Ragozin, Moscow 1936:} \textbf{1.~Nc3!} (2 points). The pawns on the queenside are fixed. After \textbf{1...f5 2.~b5! Ra8} (if 2...Rxa3 3.~Ne4+! fxe4 4.~Rxa3\evalww) \textbf{3.~Kc4! Be6+ 4.~Kb4 c5+ 5.~bxc6 Bg8 6.~Nb5+ Kxc6} White dominates. (2 points total).
+
+  \item[Ex. 13-2:] \textit{M.Glienke -- A.Yusupov, Bremen 1998:} \textbf{1...d3+!} (1 point). Transition to a won pawn ending! (After 1...Rg1 or 1...Re1 2.~Rc3 Black's advantage is reduced). \textbf{2.~Kxd1 dxc2+ 3.~Kxc2 Ke4 4.~Kd2 Kf3 5.~Ke1 f4!\evalbb} (1 point). \textbf{6.~gxf4 Kxf4 7.~Ke2 Kg4 8.~Ke3 Kxh4\evalbb} Black wins easily. (2 points total).
+
+  \item[Ex. 13-3:] \textit{A.Yusupov -- N.Short, Linares 1992:} \textbf{1.~Nh4!\evalww} (2 points). Forcing the correct exchange! If 1...Rxh4 2.~Re8+ Kh7 3.~gxh4\evalww; while 1...Rh1 2.~Nf3\evalww{} leaves Black completely paralyzed. (2 points total).
+
+  \item[Ex. 13-4:] \textit{A.Yusupov -- N.Short, Dubai 1986:} \textbf{1.~Qh6!\evalww} (1 point). Black cannot parry White's threats along the back rank and f-file: if 1...Be7 2.~Rf8+! Bxf8 3.~Qxf8\#; while 1...Qd7 drops the bishop to 2.~Qxf6+\evalww. (1 point total).
+
+  \item[Ex. 13-5:] \textit{Zhuravlev:} \textbf{1.~Qd4+ Kg8 2.~Qd5+!\evalww} (2 points). Returning part of the material to stifle all counterplay and reach an easily won ending: \textbf{2...Qxd5 3.~cxd5 Bxd5 4.~b4! Kf8 5.~b5 Ke7 6.~b6 Ke6 7.~Rc7!\evalww} and the b-pawn queens. (2 points total).
+
+  \item[Ex. 13-6:] \textit{J.Capablanca -- V.Ragozin, Moscow 1936:} \textbf{1.~Rd3!\evalww} (2 points). White does not rush: \textbf{1...g5 2.~Rd6+ Kb7 3.~fxg5! hxg5 4.~Rg6 Rf8 5.~Rxg5\evalww} White wins a second pawn and the game. (2 points total).
+
+  \item[Ex. 13-7:] \textit{A.Yusupov -- G.Timoschenko, Ashkhabad 1978:} \textbf{1.~Qd7!\evalww} (1 point). Simplifying by exchanging queens: \textbf{1...Kb6 2.~Qxc7+ Kxc7 3.~Kf1 Ba5 4.~Ke2 Kc6 5.~Ne4 Bd8 6.~f4 h6 7.~g4 Kd5 8.~Ng3\evalww}. (1 point total).
+
+  \item[Ex. 13-8:] \textit{B.Smith -- A.Yusupov, Cherry Hill 2002:} \textbf{1...Nxf4+!\evalbb} (2 points). Decisive tactical liquidation. After \textbf{2.~gxf4 Rxf4!} White resigned in view of 3.~Nh3 Rf3+\evalbb. (2 points total).
+
+  \item[Ex. 13-9:] \textit{D.Pirrot -- A.Yusupov, Saarbrucken 2002:} \textbf{1...Rh3+! 2.~Kg2 Rg3+! 3.~Kh1 Rxg1+ 4.~Kxg1 Kh6!\evalbb} (2 points). The exchange of rooks eliminates all counterplay: \textbf{5.~b5 Bxe5 6.~b6 Bd4+ 7.~Kg2 Bxb6 8.~Rf6+ Kxh5\evalbb} Black wins easily. (2 points total).
+
+  \item[Ex. 13-10:] \textit{A.Yusupov -- I.Nemet, Swiss Team Ch 2001:} \textbf{1.~Qg6+! Kh8 2.~Qh5+!\evalww} (2 points; also 1.~Qf7+ Kh8 2.~Qh5+ receives 2 points). \textbf{2...Qxh5+ 3.~Nxh5 Bd4 4.~f6!\evalww}. (2 points total).
+
+  \item[Ex. 13-11:] \textit{A.Yusupov -- E.Lobron, Stockholm 2003:} \textbf{1.~b5!\evalww} (1 point). (1.~Re4? fails to 1...axb4 2.~axb4 Nxb4!). After \textbf{1...Rc3 2.~Bb1!\evalww} White wins the trapped knight. (1 point total).
+
+  \item[Ex. 13-12:] \textit{S.Djuric -- A.Yusupov, Sarajevo 1984:} \textbf{1...Rh8! 2.~Rb2 Re8!\evalbb} (2 points: 1 pt for 1...Rh8, 1 pt for 2...Re8; 2...Ra8 also receives full credit). Black plays for a mating net with ...Bf2+ and ...Rh8\#. White resigned. (2 points total).
+\end{description}
+
+\textit{\textbf{Scoring:} Maximum number of points is \textbf{21}: 18 points and above $\rightarrow$ \textbf{Excellent}; 15 points and above $\rightarrow$ \textbf{Good}; 11 points $\rightarrow$ \textbf{Pass mark}.}
+
+\vspace{0.4cm}
+\subsection*{Lichess Exercises}
+\begin{description}[leftmargin=1.5em, labelindent=0pt, itemindent=-1.5em]
+  \item[Ex. L-1:] \textbf{48.~Kb5} \textbf{Ke5} \textbf{49.~Kxa5}
+  \item[Ex. L-2:] \textbf{60.~Nf4+} \textbf{Kc6} \textbf{61.~Nxe2}
+  \item[Ex. L-3:] \textbf{38.~Ne4+} \textbf{Nxe4} \textbf{39.~Kxe4}
+  \item[Ex. L-4:] \textbf{28.~Nxe7+} \textbf{Kf8} \textbf{29.~Nxc8}
+  \item[Ex. L-5:] \textbf{34.~Rd8+} \textbf{Kh7} \textbf{35.~Qd3+} \textbf{Qg6} \textbf{36.~Qxe2}
+  \item[Ex. L-6:] \textbf{42...Qxf4} \textbf{43.~exf4} \textbf{e3}
+  \item[Ex. L-7:] \textbf{58...Bc7+} \textbf{59.~Kxb4} \textbf{Bxd8}
+  \item[Ex. L-8:] \textbf{41.~Rxc2} \textbf{Bxc2} \textbf{42.~d7}
+  \item[Ex. L-9:] \textbf{48...c3} \textbf{49.~Rg7} \textbf{c2}
+  \item[Ex. L-10:] \textbf{36...Qxf2+} \textbf{37.~Kh1} \textbf{Rc1}
+  \item[Ex. L-11:] \textbf{29.~Rxg7+} \textbf{Kxg7} \textbf{30.~Ne6+} \textbf{Kg8} \textbf{31.~Nxd8}
+  \item[Ex. L-12:] \textbf{38...Qf1+} \textbf{39.~Kd2} \textbf{Qf2+} \textbf{40.~Kd3} \textbf{Bf5+} \textbf{41.~Kc4} \textbf{Qxc2+} \textbf{42.~Kxb4} \textbf{Qxc7}
+  \item[Ex. L-13:] \textbf{35...Rxf7} \textbf{36.~Rxf7+} \textbf{Qxf7}
+  \item[Ex. L-14:] \textbf{54.~Ke6} \textbf{Ng8} \textbf{55.~Kd7}
+  \item[Ex. L-15:] \textbf{43...b2} \textbf{44.~Rb6+} \textbf{Ke5} \textbf{45.~f4+} \textbf{gxf4+}
+  \item[Ex. L-16:] \textbf{42...fxg4} \textbf{43.~hxg4} \textbf{h5} \textbf{44.~gxh5} \textbf{gxh5}
+  \item[Ex. L-17:] \textbf{26...Rfh6} \textbf{27.~f4} \textbf{g3} \textbf{28.~Re7+} \textbf{Kxd6} \textbf{29.~Kf1} \textbf{Rh1+}
+  \item[Ex. L-18:] \textbf{34.~Bc4} \textbf{Kd7} \textbf{35.~Bxd5}
+  \item[Ex. L-19:] \textbf{44...c4} \textbf{45.~Kg8} \textbf{Kg5} \textbf{46.~Kf7} \textbf{b5} \textbf{47.~axb5} \textbf{axb5} \textbf{48.~Ke6} \textbf{b4}
+  \item[Ex. L-20:] \textbf{39...Rc3+} \textbf{40.~Kg2} \textbf{Rxh3} \textbf{41.~Kxh3} \textbf{h5} \textbf{42.~gxh5} \textbf{Kxh5}
+  \item[Ex. L-21:] \textbf{48...Nb4} \textbf{49.~Rxb4+} \textbf{Kxb4} \textbf{50.~Kc2} \textbf{Ka3} \textbf{51.~h7} \textbf{Ka2}
+  \item[Ex. L-22:] \textbf{27...Rxf6} \textbf{28.~exf6} \textbf{d2} \textbf{29.~Rd1} \textbf{Be2}
+  \item[Ex. L-23:] \textbf{30...Qa1+} \textbf{31.~Kh2} \textbf{Bd6+} \textbf{32.~g3} \textbf{Bxg3+} \textbf{33.~Kg2} \textbf{Rd2+}
+  \item[Ex. L-24:] \textbf{42.~Bxd3} \textbf{Kxd3} \textbf{43.~Be1} \textbf{Kc4} \textbf{44.~a6} \textbf{bxa6} \textbf{45.~bxa6} \textbf{Bd4} \textbf{46.~Bf2}
+\end{description}
+
+\end{document}

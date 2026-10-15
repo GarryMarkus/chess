@@ -1,0 +1,243 @@
+[Event "Exercise 11-1: I. Bondarevsky -- M. Botvinnik"]
+[Site "Leningrad 1941"]
+[Date "2008.??.??"]
+[Round "11.E01"]
+[White "I. Bondarevsky -- M. Botvinnik"]
+[Black "Exercise (1 point)"]
+[Result "0-1"]
+[FEN "4r1k1/pp1q1ppp/2p1rnn1/8/2PP4/P2QPR2/6PP/1N2BRK1 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Book Exercises"]
+[Topic "Exercise 11-1"]
+
+{ one. Bondarevsky – M. Botvinnik, Leningrad 1941  (Variation from the game) }
+1... Ne5
+{ 1 point   Black utilizes the pin on the d4-pawn and wins the exchange. } 0-1
+
+
+
+[Event "Exercise 11-2: Theoretical Endgame"]
+[Site "Analysis"]
+[Date "2008.??.??"]
+[Round "11.E02"]
+[White "Theoretical Endgame"]
+[Black "Exercise (1 point)"]
+[Result "1/2-1/2"]
+[FEN "8/8/3r4/4k3/1B1r4/4K3/8/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Book Exercises"]
+[Topic "Exercise 11-2"]
+
+1. Bc3
+{ =  (1 point)   Black cannot unpin the rook on d4. After Rd8 the white bishop will simply remain on the a1-c3 diagonal. All that Black can do is surrender the rook, but then the ending of rook against bishop is objectively drawn. }
+1/2-1/2
+
+
+
+[Event "Exercise 11-3: V. Mikenas -- L. Aronin"]
+[Site "Moscow 1957"]
+[Date "2008.??.??"]
+[Round "11.E03"]
+[White "V. Mikenas -- L. Aronin"]
+[Black "Exercise (1 point)"]
+[Result "0-1"]
+[FEN "2r3k1/5ppp/4p3/5q2/8/Pp1Q4/1P4PP/1K1R4 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Book Exercises"]
+[Topic "Exercise 11-3"]
+
+{ V. Mikenas – L. Aronin, USSR Ch, Moscow 1957 } 1... Rd8
+{ -+  (1 point)   Exploiting the pin on the diagonal. White resigned, in view of  Qxf5  Rxd1#. }
+0-1
+
+
+
+[Event "Exercise 11-4: L. Kubbel"]
+[Site "Study 1921"]
+[Date "2008.??.??"]
+[Round "11.E04"]
+[White "L. Kubbel"]
+[Black "Exercise (2 points)"]
+[Result "1/2-1/2"]
+[FEN "7b/8/8/3k4/3q4/2R5/K2P4/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Book Exercises"]
+[Topic "Exercise 11-4"]
+
+{ L. Kubbel, 1921 } 1. Rd3 { =  (2 points)  White has a stalemate defence. }
+1... Qxd3 { Stalemate. } 1/2-1/2
+
+
+
+[Event "Exercise 11-5: A. Kotov -- M. Botvinnik"]
+[Site "Leningrad 1939"]
+[Date "2008.??.??"]
+[Round "11.E05"]
+[White "A. Kotov -- M. Botvinnik"]
+[Black "Exercise (2 points)"]
+[Result "0-1"]
+[FEN "4r3/1p4pk/2b2pq1/7p/3B1P2/7P/4RQP1/7K b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Book Exercises"]
+[Topic "Exercise 11-5"]
+
+{ A. Kotov – M. Botvinnik, USSR Ch, Leningrad 1939 } 1... Qxg2+ 2. Qxg2 Rxe2
+{ 2 points } 0-1
+
+
+
+[Event "Exercise 11-6: A. Troitzky"]
+[Site "Study 1930"]
+[Date "2008.??.??"]
+[Round "11.E06"]
+[White "A. Troitzky"]
+[Black "Exercise (2 points)"]
+[Result "1-0"]
+[FEN "3q3k/5p1p/3B4/8/1p6/6Q1/1K6/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Book Exercises"]
+[Topic "Exercise 11-6"]
+
+{ A. Troitzky, 1930 } 1. Be5+ f6 2. Qg5
+{ +-  (2 points)   A very pretty cross-pinning motif. } 1-0
+
+
+
+[Event "Exercise 11-7: H. Mattison"]
+[Site "Study 1930"]
+[Date "2008.??.??"]
+[Round "11.E07"]
+[White "H. Mattison"]
+[Black "Exercise (2 points)"]
+[Result "1-0"]
+[FEN "8/5B2/6r1/7k/8/3pB2K/8/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Book Exercises"]
+[Topic "Exercise 11-7"]
+
+{ H. Mattison, 1930 } 1. Kh2
+{ 2 points   But not  Bf4?  , on account of  d2  Bxd2  stalemate.  White now wins the g6-rook, due to zugzwang. }
+1... d2 2. Bxd2 { ⨀ } 2... Kh4 3. Bxg6 1-0
+
+
+
+[Event "Exercise 11-8: C. Van den Berg -- E. Eliskases"]
+[Site "Beverwijk 1959"]
+[Date "2008.??.??"]
+[Round "11.E08"]
+[White "C. Van den Berg -- E. Eliskases"]
+[Black "Exercise (2 points)"]
+[Result "1-0"]
+[FEN "2r5/pp1bkp2/3q1p2/3Pp3/7Q/1B6/P1P3PP/1K3R2 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Book Exercises"]
+[Topic "Exercise 11-8"]
+
+{ C. Van den Berg – E. Eliskases, Hoogovens Beverwijk 1959  (Variation from the game) }
+1. Rxf6 Qxf6 2. d6+ { +-  (2 points)   Deflection is used to exploit the pin. }
+1-0
+
+
+
+[Event "Exercise 11-9: M. Makogonov -- V. Chekhover"]
+[Site "Tbilisi 1937"]
+[Date "2008.??.??"]
+[Round "11.E09"]
+[White "M. Makogonov -- V. Chekhover"]
+[Black "Exercise (2 points)"]
+[Result "0-1"]
+[FEN "4r1k1/8/3R1Qpp/2p5/2P1p1q1/P3P3/1P2PK2/8 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Book Exercises"]
+[Topic "Exercise 11-9"]
+
+{ M. Makogonov – V. Chekhover, Tbilisi 1937 } 1... Rf8
+{ 1 point   This pins the white queen on the f-file. } 2. Rd8 { □ } 2... Qh4+
+{ -+  (1 point)   This way Black exploits the absolute pin, next comes Qxf6. }
+0-1
+
+
+
+[Event "Exercise 11-10: A. Yusupov -- G. Sax"]
+[Site "Vrbas 1980"]
+[Date "2008.??.??"]
+[Round "11.E10"]
+[White "A. Yusupov -- G. Sax"]
+[Black "Exercise (2 points)"]
+[Result "1-0"]
+[FEN "r1b2rk1/pp2ppbp/6p1/q7/1n1PP3/5N2/P1R1BPPP/2BQ1RK1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Book Exercises"]
+[Topic "Exercise 11-10"]
+
+{ White – G. Sax, Vrbas 1980 } 1. Bd2
+{ 2 points   White pins the knight. Black cannot avoid losing material. } 1...
+Qb6 { If  Qa3  , then  Rc3  Qxa2  Bc4  Qb2   Or  Qa5  Rb3+–  Rb3+–. } 2. Rb2
+{ Black resigned in view of   a5  a3  (attacking the pinned piece with a pawn)  Bxd4  Rb1+– }
+1-0
+
+
+
+[Event "Exercise 11-11: J. Capablanca -- A. Alekhine"]
+[Site "Buenos Aires 1927"]
+[Date "2008.??.??"]
+[Round "11.E11"]
+[White "J. Capablanca -- A. Alekhine"]
+[Black "Exercise (2 points)"]
+[Result "0-1"]
+[FEN "r3r1k1/ppp2ppp/3b4/3p1q2/1n1P1N2/1Q2B3/PPP2PPP/2R1R1K1 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Book Exercises"]
+[Topic "Exercise 11-11"]
+
+{ J. Capablanca – A. Alekhine, World Ch, Buenos Aires  (1)  1927 } 1... Nxc2
+{ 2 points   Black wins a pawn by a combination which exploits the weakness of the back rank.  A participant in the distance learning programme – David Uhlmann – found another solution here:   a5!  (also 2 points)  a3  Or   c3  a4  Qd1  Nxa2  Ra1  Bxf4–+   If  Nd3  , then  a4–+  a4  Qc3  Na2–+  winning the exchange. }
+2. Rxc2 { Or  Qxc2  Qxc2  Rxc2  Bxf4–+. } 2... Qxf4
+{ The bishop on e3 is pinned, because of the possibility of a back rank mate! }
+3. g3 Qf5 0-1
+
+
+
+[Event "Exercise 11-12: A. Kotov -- R. Kholmov"]
+[Site "Moscow 1971"]
+[Date "2008.??.??"]
+[Round "11.E12"]
+[White "A. Kotov -- R. Kholmov"]
+[Black "Exercise (2 points)"]
+[Result "1-0"]
+[FEN "2r3k1/q5pp/4p3/2rp1p2/1p1B1P2/1P1QP3/P1R3PP/6K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Book Exercises"]
+[Topic "Exercise 11-12"]
+
+{ A. Kotov – R. Kholmov, Moscow 1971 } 1. Qb5
+{ 2 points   But not  Bxc5  Rxc5  Qd4  , due to  Rc7  and Black successfully unpins. }
+1... Rxc2 { If  Rxb5  , then  Rxc8+  Kf7  Bxa7+–. } 2. Bxa7 Rxa2 3. Bc5 h6 4.
+h4 1-0
+
+
+

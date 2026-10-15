@@ -31,7 +31,7 @@ def build_ch02_theory():
             "White": "Kermur de Legal",
             "Black": "Saint-Brie",
             "Result": "1-0",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "2",
             "Section": "Theory",
             "Topic": "Legal's mate"
@@ -104,7 +104,7 @@ def build_ch02_theory():
             "Result": "1-0",
             "FEN": "r2qkb1r/ppp1pppp/1n6/3Pn3/4P1b1/2N2N2/PP3PPP/R1BQKB1R w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "2",
             "Section": "Theory",
             "Topic": "Legal's mate"
@@ -171,7 +171,7 @@ def build_ch02_theory():
             "Result": "0-1",
             "FEN": "q1r1k2r/1b3pp1/p3pn2/P1b5/1pN1P2p/3B1P2/1P2Q1PP/R1B2R1K b - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "2",
             "Section": "Theory",
             "Topic": "Damiano's mate"
@@ -206,7 +206,7 @@ def build_ch02_theory():
             "Result": "0-1",
             "FEN": "q1r1k2r/1b3pp1/p3p3/P1b4n/1pN1P2p/3BBP2/1P2Q1PP/R4R1K b - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "2",
             "Section": "Theory",
             "Topic": "Damiano's mate"
@@ -261,7 +261,7 @@ def build_ch02_theory():
             "Result": "0-1",
             "FEN": "q1r4r/1b2kpp1/p3p3/P1b5/1pN1P3/3BBPp1/1P4P1/R3QRK1 b - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "2",
             "Section": "Theory",
             "Topic": "Damiano's mate"
@@ -304,7 +304,7 @@ def build_ch02_theory():
             "Result": "0-1",
             "FEN": "2r2k1r/pB3pp1/4p3/Q1p1P3/3P2p1/2P1q3/PP3RP1/R5K1 b - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "2",
             "Section": "Theory",
             "Topic": "Damiano's mate"
@@ -355,7 +355,7 @@ def build_ch02_theory():
             "White": "N.N.",
             "Black": "Gioachino Greco",
             "Result": "0-1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "2",
             "Section": "Theory",
             "Topic": "Greco's mate"
@@ -451,7 +451,7 @@ def build_ch02_theory():
             "White": "Gioachino Greco",
             "Black": "N.N.",
             "Result": "1-0",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "2",
             "Section": "Theory",
             "Topic": "Greco's mate"
@@ -529,7 +529,7 @@ def build_ch02_theory():
             "Result": "1-0",
             "FEN": "r1bq1rk1/ppp2ppp/2n5/6NQ/2BPp3/2P5/P4PPP/R1B3K1 b - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "2",
             "Section": "Theory",
             "Topic": "Greco's mate"
@@ -593,7 +593,7 @@ def build_ch02_theory():
             "Result": "1-0",
             "FEN": "r1b2r1k/pp3p1p/4pPp1/3q4/3N1Q2/8/P4PPP/2R3KR w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "2",
             "Section": "Theory",
             "Topic": "Lolli's mate"
@@ -662,7 +662,7 @@ def build_ch02_theory():
             "Result": "1-0",
             "FEN": "6rk/1b3pnp/ppqp1BpQ/n4P2/P1p1r3/3P1R2/BPP3PP/R6K w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "2",
             "Section": "Theory",
             "Topic": "Blackburne's mate"
@@ -718,7 +718,7 @@ def build_ch02_theory():
             "Result": "1-0",
             "FEN": "2r2rk1/1b1qbp1n/p3p1p1/1p1p2Np/7Q/1P1BP3/PBP2PPP/3R1RK1 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "2",
             "Section": "Theory",
             "Topic": "Blackburne's mate"
@@ -791,7 +791,7 @@ def build_ch02_theory():
             "Result": "1-0",
             "FEN": "3b1rk1/p1q2p1p/bp2pnp1/4NnN1/2P5/7Q/PB3PPP/1BR3K1 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "2",
             "Section": "Theory",
             "Topic": "Blackburne's mate"
@@ -844,7 +844,7 @@ def build_ch02_theory():
             "Result": "1-0",
             "FEN": "r4rk1/p1pn1p1p/1p3p1B/8/3P4/4P3/PP3PqP/R2QK2R w KQ - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "2",
             "Section": "Theory",
             "Topic": "Pillsbury's mate"
@@ -900,7 +900,7 @@ def build_ch02_theory():
             "Result": "0-1",
             "FEN": "r4rk1/2p1qpp1/p1p5/2Ppn2b/2PQ1N1p/4P3/PB3PPP/R4RK1 b - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "2",
             "Section": "Theory",
             "Topic": "Pillsbury's mate"
@@ -1405,7 +1405,7 @@ def build_ch02_book_exercises():
             "Result": "*",
             "FEN": ex['fen'],
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "2",
             "Section": "Book Exercises",
             "ExerciseNumber": f"2-{ex['id']}",
@@ -1452,5 +1452,5 @@ def get_all_ch02_games():
     """Return all games for Chapter 2: Theory + Book Exercises + Lichess Exercises."""
     theory = build_ch02_theory()
     book_ex = build_ch02_book_exercises()
-    lic_ex = process_lichess_exercises("chapters/Chapter02_Mating_motifs_2/lichess_exercises.json", 2, "Mating Motifs 2")
+    lic_ex = process_lichess_exercises("chapters/yusupov_fundamentals_1/Chapter02_Mating_motifs_2/lichess_exercises.json", 2, "Mating Motifs 2")
     return theory, book_ex, lic_ex

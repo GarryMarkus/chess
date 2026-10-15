@@ -1,6 +1,6 @@
 import json
 
-with open('chapters/Chapter05_Double_check/lichess_exercises.json', 'r', encoding='utf-8') as f:
+with open('chapters/yusupov_fundamentals_1/Chapter05_Double_check/lichess_exercises.json', 'r', encoding='utf-8') as f:
     lichess = json.load(f)
 
 tex_content = r'''\documentclass[12pt,twoside]{article}
@@ -457,7 +457,7 @@ tex_content += r'''\end{description}
 \end{document}
 '''
 
-with open('chapters/Chapter05_Double_check/Chapter05_Double_check.tex', 'w', encoding='utf-8') as f:
+with open('chapters/yusupov_fundamentals_1/Chapter05_Double_check/Chapter05_Double_check.tex', 'w', encoding='utf-8') as f:
     f.write(tex_content)
 
 print('Generated Chapter05_Double_check.tex successfully!')

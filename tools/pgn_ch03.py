@@ -31,7 +31,7 @@ def build_ch03_theory():
             "White": "A. Meek",
             "Black": "Paul Morphy",
             "Result": "0-1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "3",
             "Section": "Theory",
             "Topic": "Rapid development & Fighting for the centre"
@@ -144,7 +144,7 @@ def build_ch03_theory():
             "Result": "1-0",
             "FEN": "r1bq2nr/pppp1k1p/6p1/2Q5/3pP3/8/PPP2PPP/RNB1K2R b KQ - 0 9",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "3",
             "Section": "Theory",
             "Topic": "The cost of wasted tempi"
@@ -176,7 +176,7 @@ def build_ch03_theory():
             "Result": "0-1",
             "FEN": "r1bq3r/pppp1k1p/2n3p1/2Q5/3pP3/8/PPP2PPP/RNB1K2R b KQ - 0 9",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "3",
             "Section": "Theory",
             "Topic": "Exploiting queen exposure with tempo"
@@ -279,7 +279,7 @@ def build_ch03_theory():
             "Result": "0-1",
             "FEN": "r1bqr3/ppp2k1p/2np2p1/8/3pP3/1Q6/PPP2PPP/RNB1K2R b KQ - 3 11",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "3",
             "Section": "Theory",
             "Topic": "Central break against uncastled king"
@@ -330,7 +330,7 @@ def build_ch03_theory():
             "Result": "0-1",
             "FEN": "r1bqr3/ppp2k1p/6p1/n2p4/3pP3/1Q3P2/PPP3PP/RNB1K2R w KQ - 1 13",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "3",
             "Section": "Theory",
             "Topic": "Punishing lag in development"
@@ -441,7 +441,7 @@ def build_ch03_theory():
             "Result": "0-1",
             "FEN": "r1b5/pp2qk1p/2p3p1/n7/3p4/4r1P1/PPPN1K1P/R1B2Q1R b - - 1 19",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "3",
             "Section": "Theory",
             "Topic": "Bringing reserves into battle"
@@ -503,7 +503,7 @@ def build_ch03_theory():
             "White": "S. Buecker",
             "Black": "Artur Yusupov",
             "Result": "0-1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "3",
             "Section": "Theory",
             "Topic": "Central counter-punch against premature flank attack"
@@ -561,7 +561,7 @@ def build_ch03_theory():
             "Result": "0-1",
             "FEN": "rn1qk1nr/ppp2pp1/3b4/1Q1p2p1/4pPP1/1P2P2P/P1PP4/RNB1KB1R b KQkq - 1 10",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "3",
             "Section": "Theory",
             "Topic": "Sacrificing flank pawns for development"
@@ -622,7 +622,7 @@ def build_ch03_theory():
             "Result": "0-1",
             "FEN": "4rk1r/ppp2pp1/3b1n2/4n3/6Pq/1P2p2P/PBPPB1Q1/RN1K3R w - - 9 18",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "3",
             "Section": "Theory",
             "Topic": "Total mobilization crushes uncoordinated defense"
@@ -698,7 +698,7 @@ def build_ch03_book_exercises():
             "Result": "0-1",
             "FEN": "rnbqk1nr/ppp2ppp/3b4/8/8/2N5/PPPPP1PP/R1BQKBNR b KQkq - 1 4",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "3",
             "Section": "Book Exercises",
             "Topic": "King safety neglected"
@@ -742,7 +742,7 @@ def build_ch03_book_exercises():
             "Result": "1-0",
             "FEN": "r1bqk2r/pppp1ppp/1bn2n2/8/2BPP3/5N2/PP3PPP/RNBQK2R w KQkq - 1 7",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "3",
             "Section": "Book Exercises",
             "Topic": "Central expansion with tempo"
@@ -820,7 +820,7 @@ def build_ch03_book_exercises():
             "Result": "1-0",
             "FEN": "r2qk2r/pp1nbppp/5n2/1BpPp1B1/4P3/2N2Q2/PPP3PP/R3K2R w KQkq - 6 11",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "3",
             "Section": "Book Exercises",
             "Topic": "Exploiting pins by opening files"
@@ -875,7 +875,7 @@ def build_ch03_book_exercises():
             "Result": "1-0",
             "FEN": "r3k1nr/pppq1ppp/1b2b3/n7/3P4/B1NB1N2/P4PPP/R2Q1RK1 w kq - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "3",
             "Section": "Book Exercises",
             "Topic": "Opening lines against king in centre"
@@ -921,7 +921,7 @@ def build_ch03_book_exercises():
             "Result": "1-0",
             "FEN": "rnb1k2r/ppp2p1p/3p4/8/3PqB2/8/PPP2KP1/R2Q1B1R w kq - 0 13",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "3",
             "Section": "Book Exercises",
             "Topic": "Exploiting the unsafe central king"
@@ -963,7 +963,7 @@ def build_ch03_book_exercises():
             "Result": "0-1",
             "FEN": "r2qkb1r/5p1p/p1np4/1p1Npb2/8/N4Q2/PPP2PPP/R3KB1R b KQkq - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "3",
             "Section": "Book Exercises",
             "Topic": "Dynamic tactical counter-strike"
@@ -1036,7 +1036,7 @@ def build_ch03_book_exercises():
             "Result": "0-1",
             "FEN": "r5k1/1b2qpbp/3p4/1B2p3/1N6/2P2P2/1P4PP/3QK2R b K - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "3",
             "Section": "Book Exercises",
             "Topic": "Preventing the opponent from castling"
@@ -1085,7 +1085,7 @@ def build_ch03_book_exercises():
             "Result": "1-0",
             "FEN": "r2qk2r/2nbpp1p/p2p1bp1/2pP4/P1p5/2N5/1PP1BPPP/R1BQ1RK1 w kq - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "3",
             "Section": "Book Exercises",
             "Topic": "Preventing opponent's castling"
@@ -1126,7 +1126,7 @@ def build_ch03_book_exercises():
             "Result": "1-0",
             "FEN": "rn2kb1r/p3qppp/2p2n2/1p2p1B1/2B1P3/1QN5/PPP2PPP/R3K2R w KQkq - 0 10",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "3",
             "Section": "Book Exercises",
             "Topic": "The immortal Opera Game sacrifice"
@@ -1174,7 +1174,7 @@ def build_ch03_book_exercises():
             "Result": "1-0",
             "FEN": "r1b1qrk1/p2n2pp/1ppbpn2/3p1p2/2PP4/3N1NP1/PPQ1PPBP/R1B2RK1 w - - 0 12",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "3",
             "Section": "Book Exercises",
             "Topic": "Direct central breakthrough"
@@ -1231,7 +1231,7 @@ def build_ch03_book_exercises():
             "Result": "0-1",
             "FEN": "r1b1k2r/pp2qppp/2np1n2/2pPp3/2P5/P1PBPN2/2Q2PPP/R1B1K2R b KQkq - 0 10",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "3",
             "Section": "Book Exercises",
             "Topic": "Fighting for the initiative"
@@ -1323,7 +1323,7 @@ def build_ch03_book_exercises():
             "Result": "1-0",
             "FEN": "rnb2k1r/pppp1ppp/5n2/8/5N1q/2P2B2/PPP1QP1P/R1B1K2R w KQ - 6 11",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "3",
             "Section": "Book Exercises",
             "Topic": "Energetic assault against uncastled king"
@@ -1370,7 +1370,7 @@ def get_all_ch03_games():
     theory = build_ch03_theory()
     book = build_ch03_book_exercises()
     lichess = process_lichess_exercises(
-        "chapters/Chapter03_Basic_opening_principles/lichess_exercises.json",
+        "chapters/yusupov_fundamentals_1/Chapter03_Basic_opening_principles/lichess_exercises.json",
         3,
         "Basic Opening Principles"
     )

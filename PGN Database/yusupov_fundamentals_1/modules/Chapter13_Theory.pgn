@@ -1,0 +1,186 @@
+[Event "Chapter 13: Realizing a Material Advantage - Simplification (Example 1)"]
+[Site "Analysis"]
+[Date "2008.??.??"]
+[Round "13.01"]
+[White "Theory Example"]
+[Black "Theory Example"]
+[Result "1-0"]
+[FEN "1r2r1k1/p4pp1/2p4p/2R1P3/4N2q/7P/P5P1/1B3QK1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "13"]
+[Section "Theory"]
+[Topic "Simplification (Example 1)"]
+
+{ With a material advantage, the simplest route to victory is systematic simplification. }
+1. Nd6 { White creates a fork against f7 and e8 while threatening the queen. }
+1... Qd4+ 2. Qf2 { Offering queen trade. } 2... Qxf2+ 3. Kxf2 Rxb1 4. Nxe8
+{ White captures the rook and secures a trivial technical win. } 1-0
+
+
+
+[Event "Chapter 13: Realizing a Material Advantage - Trading Queens (Part 1)"]
+[Site "Moscow 1936"]
+[Date "2008.??.??"]
+[Round "13.02"]
+[White "J. Capablanca -- V. Ragozin"]
+[Black "Theory Example"]
+[Result "1-0"]
+[FEN "r3r1k1/Bbp2ppn/3b3p/7q/Q3P3/P1N2N1P/1P3PP1/R3R1K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "13"]
+[Section "Theory"]
+[Topic "Trading Queens (Part 1)"]
+
+{ Capablanca demonstrates the principle: with two extra pawns, White aims for total simplification. }
+1. Qb5 { Offering a queen exchange that eliminates Black's active chances. }
+1... Qxb5 2. Nxb5 Bf4 3. Be3 { Neutralizing the bishop pair. } 3... Bxe3 4.
+Rxe3 { White's central pawns are completely secure. } 1-0
+
+
+
+[Event "Chapter 13: Realizing a Material Advantage - Restricting Counterplay (Part 2)"]
+[Site "Moscow 1936"]
+[Date "2008.??.??"]
+[Round "13.03"]
+[White "J. Capablanca -- V. Ragozin"]
+[Black "Theory Example"]
+[Result "1-0"]
+[FEN "5k2/r1p2pp1/4b2p/8/8/P4N1P/1P3PP1/2R3K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "13"]
+[Section "Theory"]
+[Topic "Restricting Counterplay (Part 2)"]
+
+{ White's plan consists of preventing the activation of Black's pieces. } 1.
+Nd4 { Centralizing the knight and taking away active squares. } 1... Bd7 2. Rc3
+Ke7 3. b4 { Expanding on the queenside to fix Black's backward c-pawn. } 3...
+Kd6 4. f4 { Solidifying central control. } 1-0
+
+
+
+[Event "Chapter 13: Realizing a Material Advantage - Retaining Pawns in Endgames"]
+[Site "Analysis"]
+[Date "2008.??.??"]
+[Round "13.04"]
+[White "Theoretical Endgame"]
+[Black "Theory Example"]
+[Result "1-0"]
+[FEN "8/2R2pk1/6p1/8/2B1K1P1/8/5r2/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "13"]
+[Section "Theory"]
+[Topic "Retaining Pawns in Endgames"]
+
+{ Exchange pieces, but avoid exchanging pawns! Retaining pawns guarantees winning chances. }
+1. g5 { Fixing Black's pawns on dark squares. } 1... Rf5 2. Rxf7+
+{ Trading into a known winning pawn ending. } 2... Rxf7 3. Bxf7 Kxf7 4. Kd5
+{ White seizes the opposition and wins trivially. } 1-0
+
+
+
+[Event "Chapter 13: Realizing a Material Advantage - Returning Material to Defuse Threats"]
+[Site "Moscow 1992"]
+[Date "2008.??.??"]
+[Round "13.05"]
+[White "A. Yusupov -- A. Shirov"]
+[Black "Theory Example"]
+[Result "1-0"]
+[FEN "4Q3/5p1k/p2p2pb/5r1N/2P1B3/7P/P3RPK1/1r2n3 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "13"]
+[Section "Theory"]
+[Topic "Returning Material to Defuse Threats"]
+
+{ Returning a portion of extra material can extinguish all enemy counterplay. }
+1. Rxe1 { Eliminating Black's dangerous passed knight. } 1... Rxe1 2. Bxf5
+{ Winning the exchange. } 2... Rxe8 3. Nf6+ Kg7 4. Nxe8+ Kf8 5. Bd7
+{ Black resigned due to decisive material deficit. } 1-0
+
+
+
+[Event "Chapter 13: Realizing a Material Advantage - Smyslov's Technique (Part 1)"]
+[Site "Zurich 1953"]
+[Date "2008.??.??"]
+[Round "13.06"]
+[White "S. Gligoric -- V. Smyslov"]
+[Black "Theory Example"]
+[Result "0-1"]
+[FEN "2r2rk1/p4ppp/1p2pn2/4p3/2P1P3/1PN3P1/P2R1PK1/R7 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "13"]
+[Section "Theory"]
+[Topic "Smyslov's Technique (Part 1)"]
+
+{ Smyslov demonstrates how methodical trading limits counter-chances. } 1...
+Rfd8 { Contesting the open d-file. } 2. Rad1 Rxd2
+{ White has fewer chances with one pair of rooks exchanged. } 3. Rxd2 Kf8
+{ Centralizing the king in the endgame. } 4. f3 Ke7 0-1
+
+
+
+[Event "Chapter 13: Realizing a Material Advantage - Smyslov's Technique (Part 2)"]
+[Site "Zurich 1953"]
+[Date "2008.??.??"]
+[Round "13.07"]
+[White "S. Gligoric -- V. Smyslov"]
+[Black "Theory Example"]
+[Result "0-1"]
+[FEN "2r5/p3kppp/1p2pn2/4p3/2P1P3/1PN2PP1/P2R1K2/8 b - - 2 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "13"]
+[Section "Theory"]
+[Topic "Smyslov's Technique (Part 2)"]
+
+{ Black advances on the kingside while keeping White contained on the queenside. }
+1... h5 2. Ke3 g5 3. Rh2 Rd8
+{ Black methodically improves his position without haste. } 4. Rh1 g4
+{ Fixing White's kingside pawn structure. } 0-1
+
+
+
+[Event "Chapter 13: Realizing a Material Advantage - Smyslov's Technique (Part 3)"]
+[Site "Zurich 1953"]
+[Date "2008.??.??"]
+[Round "13.08"]
+[White "S. Gligoric -- V. Smyslov"]
+[Black "Theory Example"]
+[Result "0-1"]
+[FEN "8/p3kp2/1p2p3/4p2p/2PrP1n1/1PN3P1/P3K3/5R2 b - - 7 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "13"]
+[Section "Theory"]
+[Topic "Smyslov's Technique (Part 3)"]
+
+{ Black transfers the king to safety to unburden his pieces. } 1... Kf8
+{ Heading toward g7 and f6. } 2. Rd1 Ke7 3. Rxd4 exd4 4. Nb5 a6 0-1
+
+
+
+[Event "Chapter 13: Realizing a Material Advantage - Smyslov's Technique (Part 4)"]
+[Site "Zurich 1953"]
+[Date "2008.??.??"]
+[Round "13.09"]
+[White "S. Gligoric -- V. Smyslov"]
+[Black "Theory Example"]
+[Result "0-1"]
+[FEN "8/p4pk1/1p2p3/4p2p/2PrP1n1/1PNR2P1/P3K3/8 b - - 11 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "13"]
+[Section "Theory"]
+[Topic "Smyslov's Technique (Part 4)"]
+
+{ The final technical stage: trading off White's active rook. } 1... Kf6
+{ Protecting the pawn and driving away White's pieces. } 2. Nb5 Rxd3 3. Kxd3 a5
+{ Fixing the queenside pawns and winning with outside pawn advances. } 0-1
+
+
+

@@ -35,7 +35,7 @@ def build_ch08_theory():
             "Result": "0-1",
             "FEN": "3r4/1r3kp1/b4p2/p2p4/3b1P2/3P1BP1/P1R2NK1/3R4 b - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "8",
             "Section": "Theory",
             "Topic": "Centralizing the Bishop & King in the Endgame"
@@ -99,7 +99,7 @@ def build_ch08_theory():
             "Result": "0-1",
             "FEN": "8/6p1/b4p2/p2p1P2/3k2P1/3PbK1N/P1B5/8 w - - 0 11",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "8",
             "Section": "Theory",
             "Topic": "King invasion decides the endgame"
@@ -137,7 +137,7 @@ def build_ch08_theory():
             "Result": "1/2-1/2",
             "FEN": "8/p2B3k/1p6/1P6/7K/6Q1/6p1/5q2 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "8",
             "Section": "Theory",
             "Topic": "Queen Centralization Saves the Game"
@@ -272,7 +272,7 @@ def build_ch08_theory():
             "Result": "1-0",
             "FEN": "4r2k/7p/2q5/2p1pQ2/8/P7/6PP/2R4K w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "8",
             "Section": "Theory",
             "Topic": "Tactical Motifs in the Struggle for the Centre"
@@ -331,7 +331,7 @@ def build_ch08_theory():
             "Result": "1-0",
             "FEN": "8/4r1kp/6q1/2pQp3/8/P7/6PP/3R3K b - - 0 4",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "8",
             "Section": "Theory",
             "Topic": "Centralized Queen Dominating the Board"
@@ -373,7 +373,7 @@ def build_ch08_theory():
             "White": "H.Pillsbury",
             "Black": "G.Marco",
             "Result": "1-0",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "8",
             "Section": "Theory",
             "Topic": "Posting up a Knight on e5"
@@ -470,7 +470,7 @@ def build_ch08_theory():
             "Result": "1-0",
             "FEN": "r2q1rk1/1b1nbp1p/p4np1/1p1pN1B1/2pP1P2/2N1P2Q/PPB3PP/R4RK1 w - - 0 15",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "8",
             "Section": "Theory",
             "Topic": "Sacrificial Breakthrough from Central Outpost"
@@ -534,7 +534,7 @@ def build_ch08_theory():
             "Result": "1-0",
             "FEN": "5rk1/1b1qbp2/r4Rp1/p2p2B1/2pP3Q/2p1P3/PPB3PP/5RK1 w - - 2 21",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "8",
             "Section": "Theory",
             "Topic": "Decisive Breakthrough on the Kingside"
@@ -592,7 +592,7 @@ def build_ch08_book_exercises():
             "Result": "1-0",
             "FEN": "5r1k/pp2b1rp/8/6q1/3QR3/2pN4/P1P2RP1/6K1 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "8",
             "Section": "Book Exercises",
             "Difficulty": "★★★",
@@ -670,7 +670,7 @@ def build_ch08_book_exercises():
             "Result": "1-0",
             "FEN": "1k1r3r/pp2b1p1/1q2p1p1/3pP3/bP6/8/P1NQ1PPP/R1B2RK1 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "8",
             "Section": "Book Exercises",
             "Difficulty": "★★★",
@@ -743,7 +743,7 @@ def build_ch08_book_exercises():
             "Result": "1-0",
             "FEN": "r1b1kb1r/4p2p/pqp1pnp1/3pB3/3N4/5N2/PPP2PPP/R2Q1RK1 w kq - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "8",
             "Section": "Book Exercises",
             "Difficulty": "★★",
@@ -797,7 +797,7 @@ def build_ch08_book_exercises():
             "Result": "1-0",
             "FEN": "r2q1rk1/pb1nbppp/1pp3n1/3pN3/3P4/2NBP1B1/PP3PPP/R2Q1RK1 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "8",
             "Section": "Book Exercises",
             "Difficulty": "★★",
@@ -905,7 +905,7 @@ def build_ch08_book_exercises():
             "Result": "0-1",
             "FEN": "4rbk1/1R3pp1/2Q5/6p1/3rn3/q2N2P1/5PBP/5RK1 b - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "8",
             "Section": "Book Exercises",
             "Difficulty": "★★",
@@ -954,7 +954,7 @@ def build_ch08_book_exercises():
             "Result": "1-0",
             "FEN": "1n1r1rk1/R5p1/5q1p/4p3/8/4P1P1/4Q1BP/R5K1 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "8",
             "Section": "Book Exercises",
             "Difficulty": "★★",
@@ -1059,7 +1059,7 @@ def build_ch08_book_exercises():
             "Result": "1-0",
             "FEN": "r2b1rk1/2pn3p/1p1pq3/5pp1/1PP5/4NPP1/2Q1PB1P/2RR2K1 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "8",
             "Section": "Book Exercises",
             "Difficulty": "★★",
@@ -1121,7 +1121,7 @@ def build_ch08_book_exercises():
             "Result": "1-0",
             "FEN": "R2b4/2pr1q1k/1p1p2n1/1P1N1p1p/2P2Pp1/2Q3P1/1B2P2P/6K1 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "8",
             "Section": "Book Exercises",
             "Difficulty": "★★★",
@@ -1187,7 +1187,7 @@ def build_ch08_book_exercises():
             "Result": "1-0",
             "FEN": "2rq1rk1/4bppp/pn1p4/1p2p1P1/4P2P/2N1BP1R/PPPQ4/1K1R4 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "8",
             "Section": "Book Exercises",
             "Difficulty": "★",
@@ -1244,7 +1244,7 @@ def build_ch08_book_exercises():
             "Result": "1-0",
             "FEN": "2kr1b1r/pp3pp1/2p1pn1p/8/2PPnq1P/2B2NN1/PPQ2PP1/1K1R3R w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "8",
             "Section": "Book Exercises",
             "Difficulty": "★★",
@@ -1323,7 +1323,7 @@ def build_ch08_book_exercises():
             "Result": "1-0",
             "FEN": "3r3r/kpp3pp/p1pqbpn1/2N5/Q2PP3/5NPP/PP4P1/2R2RK1 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "8",
             "Section": "Book Exercises",
             "Difficulty": "★★",
@@ -1392,7 +1392,7 @@ def build_ch08_book_exercises():
             "Result": "0-1",
             "FEN": "r3k3/1b4pp/p3B3/2b1p1B1/2p5/3q4/P5PP/4QR1K b - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "8",
             "Section": "Book Exercises",
             "Difficulty": "★★★",
@@ -1503,7 +1503,7 @@ def build_ch08_book_exercises():
 def get_all_ch08_games():
     theory_games = build_ch08_theory()
     book_games = build_ch08_book_exercises()
-    lichess_json = os.path.join(os.path.dirname(__file__), "..", "chapters", "Chapter08_Centralizing_the_pieces", "lichess_exercises.json")
+    lichess_json = os.path.join(os.path.dirname(__file__), "..", "chapters", "yusupov_fundamentals_1", "Chapter08_Centralizing_the_pieces", "lichess_exercises.json")
     lichess_games = process_lichess_exercises(lichess_json, 8, "Centralizing the Pieces")
     return theory_games, book_games, lichess_games
 
@@ -1514,7 +1514,7 @@ def main():
     print(f"Built {len(theory)} Theory games.")
     book = build_ch08_book_exercises()
     print(f"Built {len(book)} Book Exercise games.")
-    lichess_json = os.path.join(os.path.dirname(__file__), "..", "chapters", "Chapter08_Centralizing_the_pieces", "lichess_exercises.json")
+    lichess_json = os.path.join(os.path.dirname(__file__), "..", "chapters", "yusupov_fundamentals_1", "Chapter08_Centralizing_the_pieces", "lichess_exercises.json")
     lichess = process_lichess_exercises(lichess_json, 8, "Centralizing the Pieces")
     print(f"Built {len(lichess)} Lichess Exercise games.")
 
@@ -1522,15 +1522,15 @@ def main():
     print(f"Total Chapter 08 games: {len(all_games)}")
 
     # 1. Output to chapter folder
-    ch_pgn = os.path.join(os.path.dirname(__file__), "..", "chapters", "Chapter08_Centralizing_the_pieces", "Chapter08_Centralizing_the_pieces.pgn")
+    ch_pgn = os.path.join(os.path.dirname(__file__), "..", "chapters", "yusupov_fundamentals_1", "Chapter08_Centralizing_the_pieces", "Chapter08_Centralizing_the_pieces.pgn")
     save_pgn_file(all_games, ch_pgn)
 
     # 2. Output to PGN Database folder
-    db_pgn = os.path.join(os.path.dirname(__file__), "..", "PGN Database", "Chapter08_Centralizing_the_pieces.pgn")
+    db_pgn = os.path.join(os.path.dirname(__file__), "..", "PGN Database", "yusupov_fundamentals_1", "Chapter08_Centralizing_the_pieces.pgn")
     save_pgn_file(all_games, db_pgn)
 
     # 3. Output modular sub-databases
-    modules_dir = os.path.join(os.path.dirname(__file__), "..", "PGN Database", "modules")
+    modules_dir = os.path.join(os.path.dirname(__file__), "..", "PGN Database", "yusupov_fundamentals_1", "modules")
     save_pgn_file(theory, os.path.join(modules_dir, "Chapter08_Theory.pgn"))
     save_pgn_file(book, os.path.join(modules_dir, "Chapter08_Book_Exercises.pgn"))
     save_pgn_file(lichess, os.path.join(modules_dir, "Chapter08_Lichess_Exercises.pgn"))

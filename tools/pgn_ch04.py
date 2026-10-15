@@ -32,7 +32,7 @@ def build_ch04_theory():
             "Result": "1/2-1/2",
             "FEN": "8/3k4/8/3K4/3P4/8/8/8 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "4",
             "Section": "Theory",
             "Topic": "Key squares & the opposition"
@@ -103,7 +103,7 @@ def build_ch04_theory():
             "Result": "0-1",
             "FEN": "8/8/8/6p1/7k/8/6K1/8 b - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "4",
             "Section": "Theory",
             "Topic": "The opposition & outflanking"
@@ -195,7 +195,7 @@ def build_ch04_theory():
             "Result": "1-0",
             "FEN": "8/8/3k4/8/3K4/8/3P4/8 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "4",
             "Section": "Theory",
             "Topic": "Reserve tempo & outflanking"
@@ -272,7 +272,7 @@ def build_ch04_theory():
             "Result": "1/2-1/2",
             "FEN": "8/8/8/8/8/7p/7k/5K2 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "4",
             "Section": "Theory",
             "Topic": "Rook pawn drawing zone"
@@ -306,7 +306,7 @@ def build_ch04_theory():
             "Result": "1/2-1/2",
             "FEN": "8/7K/4k3/7P/8/8/8/8 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "4",
             "Section": "Theory",
             "Topic": "Useful drawing position"
@@ -360,7 +360,7 @@ def build_ch04_theory():
             "Result": "1-0",
             "FEN": "8/8/8/8/1k6/7K/7P/8 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "4",
             "Section": "Theory",
             "Topic": "Rook pawn key squares g7 and g8"
@@ -406,7 +406,7 @@ def build_ch04_theory():
             "Result": "1-0",
             "FEN": "8/2k5/3p4/K2P4/8/8/8/8 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "4",
             "Section": "Theory",
             "Topic": "Pawn on 5th rank wins unconditionally"
@@ -453,7 +453,7 @@ def build_ch04_theory():
             "Result": "1/2-1/2",
             "FEN": "8/8/8/3p4/3P1k2/1K6/8/8 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "4",
             "Section": "Theory",
             "Topic": "Defending against an extra pawn"
@@ -546,7 +546,7 @@ def build_ch04_theory():
             "Result": "1/2-1/2",
             "FEN": "8/8/8/8/1P6/6k1/8/6K1 b - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "4",
             "Section": "Theory",
             "Topic": "The rule of the square"
@@ -588,7 +588,7 @@ def build_ch04_theory():
             "Result": "1-0",
             "FEN": "8/5p2/4p3/8/3P4/5k2/P7/5K2 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "4",
             "Section": "Theory",
             "Topic": "Obstruction and deflection tactics"
@@ -642,7 +642,7 @@ def build_ch04_book_exercises():
             "Result": "1/2-1/2",
             "FEN": "8/8/8/1p6/8/1Pk5/8/1K6 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "4",
             "Section": "Book Exercises",
             "Topic": "Pawn advance to secure the opposition"
@@ -684,7 +684,7 @@ def build_ch04_book_exercises():
             "Result": "1/2-1/2",
             "FEN": "8/8/8/3kp3/8/8/8/3K4 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "4",
             "Section": "Book Exercises",
             "Topic": "Distant opposition against key squares"
@@ -733,7 +733,7 @@ def build_ch04_book_exercises():
             "Result": "1-0",
             "FEN": "4k3/8/8/8/1P6/8/8/3K4 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "4",
             "Section": "Book Exercises",
             "Topic": "Outflanking to key squares"
@@ -782,7 +782,7 @@ def build_ch04_book_exercises():
             "Result": "1-0",
             "FEN": "8/7p/4K2P/8/5k2/8/8/8 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "4",
             "Section": "Book Exercises",
             "Topic": "Barring the defending king"
@@ -832,7 +832,7 @@ def build_ch04_book_exercises():
             "Result": "1-0",
             "FEN": "8/8/8/1k6/8/K7/6P1/8 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "4",
             "Section": "Book Exercises",
             "Topic": "Battling for the opposition across the board"
@@ -892,7 +892,7 @@ def build_ch04_book_exercises():
             "Result": "1-0",
             "FEN": "k7/8/1p6/8/1P6/5K2/8/8 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "4",
             "Section": "Book Exercises",
             "Topic": "Crossing the centre line with the pawn"
@@ -959,7 +959,7 @@ def build_ch04_book_exercises():
             "Result": "1-0",
             "FEN": "8/7p/8/4kpPP/8/8/8/5K2 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "4",
             "Section": "Book Exercises",
             "Topic": "Pawn breakthrough"
@@ -1009,7 +1009,7 @@ def build_ch04_book_exercises():
             "Result": "1/2-1/2",
             "FEN": "8/8/3p4/k7/P1P5/p7/2K5/8 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "4",
             "Section": "Book Exercises",
             "Topic": "Pawn sacrifice to save the ending"
@@ -1074,7 +1074,7 @@ def build_ch04_book_exercises():
             "Result": "1/2-1/2",
             "FEN": "8/8/3p4/2k5/4P3/8/8/1K6 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "4",
             "Section": "Book Exercises",
             "Topic": "Defensive pawn sacrifice"
@@ -1128,7 +1128,7 @@ def build_ch04_book_exercises():
             "Result": "1-0",
             "FEN": "8/7k/5Pp1/8/5K2/8/8/8 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "4",
             "Section": "Book Exercises",
             "Topic": "Shouldering the enemy king"
@@ -1166,7 +1166,7 @@ def build_ch04_book_exercises():
             "Result": "1-0",
             "FEN": "1k6/1p2K3/1P6/2P5/8/8/8/8 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "4",
             "Section": "Book Exercises",
             "Topic": "Zugzwang and pawn breakthrough"
@@ -1228,7 +1228,7 @@ def build_ch04_book_exercises():
             "Result": "1/2-1/2",
             "FEN": "8/8/8/7p/2K5/8/6kP/8 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "4",
             "Section": "Book Exercises",
             "Topic": "Deflecting the king to draw with rook pawn"
@@ -1269,7 +1269,7 @@ def get_all_ch04_games():
     theory = build_ch04_theory()
     book = build_ch04_book_exercises()
     lichess = process_lichess_exercises(
-        "chapters/Chapter04_Simple_pawn_endings/lichess_exercises.json",
+        "chapters/yusupov_fundamentals_1/Chapter04_Simple_pawn_endings/lichess_exercises.json",
         4,
         "Simple Pawn Endings"
     )

@@ -1,0 +1,264 @@
+[Event "Chapter 11: The Pin - The Absolute Pin (Example 1)"]
+[Site "Amsterdam 1928"]
+[Date "2008.??.??"]
+[Round "11.01"]
+[White "S. Tarrasch -- M. Euwe"]
+[Black "Theory Example"]
+[Result "0-1"]
+[FEN "7k/pb5q/1p3p2/2p1p1p1/6P1/QP5R/P4PPK/1B1r4 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Theory"]
+[Topic "The Absolute Pin (Example 1)"]
+
+{ The Absolute Pin  An absolute pin is particularly strong and dangerous since the piece behind the pinned piece is the king.   @@StartBlockQuote@@The protection offered by a piece which is pinned is purely imaginary! It is only pretending to protect, in reality, it is crippled and immobile. – A. Nimzowitsch@@EndBlockQuote@@Schatz – Giegold, Hof 1928  Black has a combination, which is based on a pin. }
+1... Rh1+ 2. Kg3
+{ If  Kxh1  , then  Qxh3+–+  exploits the absolute pin on the g2-pawn along the diagonal. }
+2... Qh4+ { Also good enough is  Rxh3+  gxh3  Qh4+  Kh2  Qxf2#. } 3. Rxh4+
+gxh4# 0-1
+
+
+
+[Event "Chapter 11: The Pin - The Absolute Pin (Example 2)"]
+[Site "Analysis"]
+[Date "2008.??.??"]
+[Round "11.02"]
+[White "Theory Example"]
+[Black "Theory Example"]
+[Result "1-0"]
+[FEN "4r1k1/5ppp/p1q3b1/1ppNr3/2P1P3/1P4QP/P4PP1/4RRK1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Theory"]
+[Topic "The Absolute Pin (Example 2)"]
+
+{ F. Olafsson – O. Bazan, Mar del Plata 1960  White finds a little combination, which exploits the various tactical nuances in the position. }
+1. f4 Rxe4 2. f5 Bxf5
+{ If  Bh5  , then  Rxe4  Rxe4  Nf6+!  Qxf6  Qb8++–.   Neither is  Rxe1  Rxe1  Rxe1+  Qxe1  Bxf5  any good, on account of  Ne7++–. }
+3. Rxe4 Bxe4 4. Nf6+ { The g7-pawn is now pinned. } 4... Kh8 5. Nxe8 Qxe8 6.
+Qc7 bxc4 7. Rd1
+{ Black resigned. The threat is 8 Rd8, and after   Bd3  there follows simply  bxc4  with an easy win. }
+1-0
+
+
+
+[Event "Chapter 11: The Pin - Winning Material by Means of a Pin"]
+[Site "Munich 1994"]
+[Date "2008.??.??"]
+[Round "11.03"]
+[White "A. Yusupov -- P. Nikolic"]
+[Black "Theory Example"]
+[Result "1-0"]
+[FEN "8/1r3kpp/pn2p3/5pPP/8/P3P3/4KP2/B2R4 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Theory"]
+[Topic "Winning Material by Means of a Pin"]
+
+{ Winning Material By Means Of A Pin  The pin is often an important part of tactical operations. A pin can frequently lead to gaining an advantage in material.  White – J. Lautier, Amsterdam 1994  (Variation from the game) }
+1. Rb1 { This pins the knight. The threat is 2 Bd4. } 1... Rb8
+{ Black wants to unpin with Nd7!, but White employs a typical idea to prevent that. }
+2. Be5 Rb7 3. Bd4 { White wins a piece. } 1-0
+
+
+
+[Event "Chapter 11: The Pin - Winning Material (Part 2)"]
+[Site "Munich 1994"]
+[Date "2008.??.??"]
+[Round "11.04"]
+[White "A. Yusupov -- P. Nikolic"]
+[Black "Theory Example"]
+[Result "1-0"]
+[FEN "8/2r2kpp/2N1p3/5p2/4n3/1b2PB1P/1R3PP1/6K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Theory"]
+[Topic "Winning Material (Part 2)"]
+
+{ White – P. Nikolic, Munich 1994  During a tactical exchange of pieces, White uses the pin to win the game. }
+1. Bxe4 { Nothing is achieved by  Rxb3  Rxc6.   And if  Ne5+  , then  Kf6. }
+1... Ba4 { Or  fxe4  Ne5+  Kf6  Ng4+  Kf5  Rxb3  Rc1+  Kh2  h5  Rb5++–. } 2.
+Bf3 Rxc6
+{ The main variation would go  Bxc6  Rc2+–  and White wins the pinned piece. }
+3. Rb7+ Kf6 4. Bxc6 1-0
+
+
+
+[Event "Chapter 11: The Pin - Attacking the Pinned Piece with a Pawn"]
+[Site "Can Picafort 1981"]
+[Date "2008.??.??"]
+[Round "11.05"]
+[White "A. Yusupov -- B. Martin"]
+[Black "Theory Example"]
+[Result "1-0"]
+[FEN "r2qnr2/6bk/p2p3p/2pPnp2/Pp6/4NP2/1P1QBBPP/R4RK1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Theory"]
+[Topic "Attacking the Pinned Piece with a Pawn"]
+
+{ Attacking The Pinned Piece With A Pawn  White – B. Martin, Can Picafort 1981 }
+1. Nxf5 { Much more energetic than  f4  Ng6  Bd3  +=. } 1... Rxf5 2. Qc2
+{ But not  Bd3  Qd7  g4??  , in view of  Nxf3+  Kg2  Nxd2  Bxf5+  Qxf5  gxf5  Nxf1–+. }
+2... Qg5 3. g4 { A typical pawn attack on the pinned piece. } 3... Ng6 4. Qxf5
+Qxf5 5. gxf5 Nf4 6. Bc4 Bxb2 7. Rae1 1-0
+
+
+
+[Event "Chapter 11: The Pin - Double Pin Exploit"]
+[Site "USSR 1956"]
+[Date "2008.??.??"]
+[Round "11.06"]
+[White "Bastrikov -- Jakovlev"]
+[Black "Theory Example"]
+[Result "1-0"]
+[FEN "1r4k1/3r2p1/1p1p2p1/1R2p1p1/P1P5/1P5P/5PP1/3R2K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Theory"]
+[Topic "Double Pin Exploit"]
+
+{ Bastrikov – Jakovlev, USSR 1956  White has various ways to turn his decisive positional advantage into a material one. The game went: }
+1. c5
+{ A pretty move, which simultaneously exploits the pins on both the b- and d-pawns. Black loses a pawn and the game.   White could also exploit the pin on the b-pawn by  a5!  Rdb7  a6  Ra7  Rxd6+–.   The pin on the d-pawn even gives White a third way to win a pawn, by  Rxe5!  dxe5  Rxd7. }
+1-0
+
+
+
+[Event "Chapter 11: The Pin - Exchanging on the Pinning Square"]
+[Site "Study"]
+[Date "2008.??.??"]
+[Round "11.07"]
+[White "A. Nimzowitsch"]
+[Black "Theory Example"]
+[Result "1-0"]
+[FEN "8/p4rk1/5b2/P7/8/1P3R2/1B6/7K w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Theory"]
+[Topic "Exchanging on the Pinning Square"]
+
+{ Exchanging On The Pinning Square  A. Nimzowitsch } 1. Rxf6
+{ With this move, White links two typical motifs: he gets an absolute pin and wins a tempo after general exchanges.   Bxf6+  Rxf6  Rxf6  Kxf6  b4  Ke5  b5  Kd6  leads only to a draw. }
+1... Rxf6 2. b4 Kf7 { a6  b5  axb5  a6+– } 3. Bxf6 Kxf6 4. b5 Ke6 5. b6 axb6 6.
+a6 { White wins. } 1-0
+
+
+
+[Event "Chapter 11: The Pin - Exploiting the Pin by Zugzwang"]
+[Site "Vilnius 1980"]
+[Date "2008.??.??"]
+[Round "11.08"]
+[White "V. Kupreichik -- S. Dolmatov"]
+[Black "Theory Example"]
+[Result "0-1"]
+[FEN "6k1/pp1b2pp/1b4r1/8/5P2/3p1K2/PP1B3P/R3R3 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Theory"]
+[Topic "Exploiting the Pin by Zugzwang"]
+
+{ Exploiting The Pin By Zugzwang  V. Kupreichik – S. Dolmatov, USSR Ch, Vilnius 1980  After the obvious moves... }
+1... Bc6+ 2. Re4 Re6 3. Re1 { Black plays } 3... g6
+{ White can no longer unpin with f4-f5 and Kf4. } 4. Bc3 Kf7 5. h4 Rxe4 6. Rxe4
+h5 7. a4 a5 8. b3 Bd5
+{ White is in zugzwang. After  Be5  there comes  d2.   While after  Bd2  the win is achieved by  Kf6  then  Kf5. }
+0-1
+
+
+
+[Event "Chapter 11: The Pin - Pinning Combinations (Example 1)"]
+[Site "Study"]
+[Date "2008.??.??"]
+[Round "11.09"]
+[White "S. Tarrasch"]
+[Black "Theory Example"]
+[Result "0-1"]
+[FEN "5rk1/pq2b1pp/3pprn1/8/Np3PQ1/1P4P1/2P1RB1P/5RK1 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Theory"]
+[Topic "Pinning Combinations (Example 1)"]
+
+{ A few more examples with pinning combinations, which are sometimes rather hard to see.  S. Tarrasch  The following combination occurs frequently. }
+1... Nxf4 2. gxf4 Rg6 { Black wins the queen. } 0-1
+
+
+
+[Event "Chapter 11: The Pin - Pinning Combinations (Example 2)"]
+[Site "Bagneux 1978"]
+[Date "2008.??.??"]
+[Round "11.10"]
+[White "K. Pytel -- P. Ostojic"]
+[Black "Theory Example"]
+[Result "1-0"]
+[FEN "rnb1r1k1/4qppp/3p1n2/p1p5/2P1p3/PPQ1P3/1B1NBPPP/R3K2R w KQ - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Theory"]
+[Topic "Pinning Combinations (Example 2)"]
+
+{ K. Pytel – P. Ostojic, Bagneux 1978 } 1. Nxe4
+{ The knight on f6 is pinned because it has to block access to the crucial square g7.   If  g4  , then Black defends by  Qf8!. }
+1... Nbd7
+{ Black must accept the loss of the e4-pawn.   After  Qxe4  comes  Bf3+–  , and when the queen retreats, White wins the rook on  a8.   If  Nxe4??  , then, of course,  Qxg7#. }
+2. Rd1 Ra6 3. Ng3 Bb7 4. O-O
+{ If the pinned piece is not covering the king, but a stronger piece, it can, however, move away. Moves like that, which uncover a stronger piece, are very easy to overlook. See Chapter 7 – The discovered attack. }
+1-0
+
+
+
+[Event "Chapter 11: The Pin - The Pin as a Positional Device (Example 1)"]
+[Site "Analysis"]
+[Date "2008.??.??"]
+[Round "11.11"]
+[White "Positional Study"]
+[Black "Theory Example"]
+[Result "1-0"]
+[FEN "r2q1rk1/ppp2ppp/2np1n2/4p1B1/4P3/2NP4/PPP2PPP/R2Q1RK1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Theory"]
+[Topic "The Pin as a Positional Device (Example 1)"]
+
+{ The pin is not only a tactical motif but is also an important positional device  Example 1  Here, the pin on the f6-knight brings White a great advantage. It can lead to the destruction of the castled position. }
+1. Nd5 { f4!?  is another standard idea to exploit the pin. } 1... Nd4
+{ If  Kh8   Or  Re8  Then  f4!   While after  h6  there comes  Nxf6+  gxf6  Bxh6+–. }
+2. Nxf6+ gxf6 3. Bh6
+{ Because of the threat of Qg4+, Black has to surrender the exchange. } 1-0
+
+
+
+[Event "Chapter 11: The Pin - The Pin as a Positional Device (Example 2)"]
+[Site "Analysis"]
+[Date "2008.??.??"]
+[Round "11.12"]
+[White "Endgame Study"]
+[Black "Theory Example"]
+[Result "1-0"]
+[FEN "rn4k1/p5pp/1p3p2/4p3/8/5N2/PP2KPPP/2R5 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Theory"]
+[Topic "The Pin as a Positional Device (Example 2)"]
+
+{ Example 2 } 1. Rc8+
+{ Although White has one pawn less, the pin on the knight signifies a clear advantage to White. Black cannot bring his pieces on the queenside into play. }
+1... Kf7 2. g4 Ke6 3. Rh8 h6 4. Nh4
+{ The pin can often bring about a tactical or a positional advantage. For that reason, you must fight against any pin with due urgency, or even prevent one occurring.  Test your understanding with the following twelve exercises about the pin. }
+1-0
+
+
+

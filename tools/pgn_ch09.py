@@ -32,7 +32,7 @@ def build_ch09_theory():
             "Result": "1-0",
             "FEN": "2brrb2/p7/p7/7Q/1p1kpPp1/1P1pN1P1/3K4/8 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "9",
             "Section": "Theory",
             "Topic": "Calculating short variations - Complete Zugzwang"
@@ -95,7 +95,7 @@ def build_ch09_theory():
             "Result": "1-0",
             "FEN": "8/7B/5Q2/6p1/6k1/8/5K2/8 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "9",
             "Section": "Theory",
             "Topic": "Calculating short variations - King net"
@@ -139,7 +139,7 @@ def build_ch09_theory():
             "Result": "1-0",
             "FEN": "8/8/8/4Q3/8/6R1/2n1pkBK/8 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "9",
             "Section": "Theory",
             "Topic": "Calculating short variations - Underpromotion defenses"
@@ -185,7 +185,7 @@ def build_ch09_theory():
             "Result": "1-0",
             "FEN": "7R/K7/8/k7/Pp6/1r6/8/8 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "9",
             "Section": "Theory",
             "Topic": "Calculating short variations - Geometric rook mates"
@@ -225,7 +225,7 @@ def build_ch09_theory():
             "Result": "1-0",
             "FEN": "8/8/8/8/8/3n1N2/8/3Q1K1k w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "9",
             "Section": "Theory",
             "Topic": "Calculating short variations - Discovered check with the king"
@@ -273,7 +273,7 @@ def build_ch09_theory():
             "Result": "1-0",
             "FEN": "8/8/7p/4K1kb/8/7R/7Q/8 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "9",
             "Section": "Theory",
             "Topic": "Calculating short variations - Geometric precision"
@@ -319,7 +319,7 @@ def build_ch09_theory():
             "Result": "1-0",
             "FEN": "8/1Q6/8/1p6/Np6/Nk6/8/1K6 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "9",
             "Section": "Theory",
             "Topic": "Calculating short variations - Sacrificial deflection"
@@ -359,7 +359,7 @@ def build_ch09_theory():
             "Result": "1-0",
             "FEN": "8/8/8/k1P5/N6Q/8/2n1B3/7K w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "9",
             "Section": "Theory",
             "Topic": "Calculating short variations - Domination"
@@ -412,7 +412,7 @@ def build_ch09_book_exercises():
             "Result": "1-0",
             "FEN": "7Q/1b5P/8/8/6R1/8/8/K6k w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "9",
             "Section": "Book Exercises",
             "Source": "A. Grin, 1964",
@@ -456,7 +456,7 @@ def build_ch09_book_exercises():
             "Result": "1-0",
             "FEN": "8/8/3B4/8/8/3Pk1p1/2K3Q1/8 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "9",
             "Section": "Book Exercises",
             "Source": "L. Talaber, 1932",
@@ -498,7 +498,7 @@ def build_ch09_book_exercises():
             "Result": "1-0",
             "FEN": "8/8/8/8/8/2N1p1K1/6B1/2B1r1k1 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "9",
             "Section": "Book Exercises",
             "Source": "E. Szentgyorgyi, 1928",
@@ -542,7 +542,7 @@ def build_ch09_book_exercises():
             "Result": "1-0",
             "FEN": "8/8/8/8/8/5K2/1QBk4/8 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "9",
             "Section": "Book Exercises",
             "Source": "T. Schonberger, 1925",
@@ -584,7 +584,7 @@ def build_ch09_book_exercises():
             "Result": "1-0",
             "FEN": "B1n5/5RK1/4k3/4p3/8/8/8/3R4 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "9",
             "Section": "Book Exercises",
             "Source": "A. Lebedev, 1929",
@@ -628,7 +628,7 @@ def build_ch09_book_exercises():
             "Result": "1-0",
             "FEN": "2nR4/Q3b3/8/1Pppk3/8/2P2K1B/8/8 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "9",
             "Section": "Book Exercises",
             "Source": "D. Uljanov, 1909",
@@ -676,7 +676,7 @@ def build_ch09_book_exercises():
             "Result": "1-0",
             "FEN": "k7/P7/1P1NpP2/1p2q3/4NR2/5B2/4K3/8 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "9",
             "Section": "Book Exercises",
             "Source": "A. Bottachi, 1921",
@@ -732,7 +732,7 @@ def build_ch09_book_exercises():
             "Result": "1-0",
             "FEN": "br1n4/BkP2n2/2R5/3R4/8/K2B4/8/8 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "9",
             "Section": "Book Exercises",
             "Source": "H. Bettman, 1923",
@@ -778,7 +778,7 @@ def build_ch09_book_exercises():
             "Result": "1-0",
             "FEN": "5Q2/3N4/2K1k2r/7b/4P3/8/8/8 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "9",
             "Section": "Book Exercises",
             "Source": "G. Wennik, 1918",
@@ -829,7 +829,7 @@ def build_ch09_book_exercises():
             "Result": "1-0",
             "FEN": "4Q3/8/8/6rR/4N1k1/4K1p1/8/8 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "9",
             "Section": "Book Exercises",
             "Source": "W. Speckmann",
@@ -875,7 +875,7 @@ def build_ch09_book_exercises():
             "Result": "1-0",
             "FEN": "5Q2/5B1k/6r1/6p1/6N1/6K1/8/8 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "9",
             "Section": "Book Exercises",
             "Source": "S. Loyd, 1885",
@@ -925,7 +925,7 @@ def build_ch09_book_exercises():
             "Result": "1-0",
             "FEN": "2K4Q/8/2N5/1k6/3B4/8/P6P/8 w - - 0 1",
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": "Chess Analysis",
             "Chapter": "9",
             "Section": "Book Exercises",
             "Source": "N. Kosolapov, 1963",
@@ -962,7 +962,7 @@ def get_all_ch09_games():
     theory = build_ch09_theory()
     book = build_ch09_book_exercises()
     lichess = process_lichess_exercises(
-        "chapters/Chapter09_Mate_in_two_moves/lichess_exercises.json",
+        "chapters/yusupov_fundamentals_1/Chapter09_Mate_in_two_moves/lichess_exercises.json",
         9,
         "Mate in Two Moves"
     )
@@ -974,15 +974,15 @@ def generate_all_pgn():
     all_games = theory_games + exercise_games + lichess_games
 
     # Paths
-    ch_pgn_path = "chapters/Chapter09_Mate_in_two_moves/Chapter09_Mate_in_two_moves.pgn"
-    db_pgn_path = "PGN Database/Chapter09_Mate_in_two_moves.pgn"
+    ch_pgn_path = "chapters/yusupov_fundamentals_1/Chapter09_Mate_in_two_moves/Chapter09_Mate_in_two_moves.pgn"
+    db_pgn_path = "PGN Database/yusupov_fundamentals_1/Chapter09_Mate_in_two_moves.pgn"
 
     # Save and lint
     save_pgn_file(all_games, ch_pgn_path, lint=True)
     save_pgn_file(all_games, db_pgn_path, lint=False)
-    save_pgn_file(theory_games, "PGN Database/modules/Chapter09_Theory.pgn", lint=False)
-    save_pgn_file(exercise_games, "PGN Database/modules/Chapter09_Book_Exercises.pgn", lint=False)
-    save_pgn_file(lichess_games, "PGN Database/modules/Chapter09_Lichess_Exercises.pgn", lint=False)
+    save_pgn_file(theory_games, "PGN Database/yusupov_fundamentals_1/modules/Chapter09_Theory.pgn", lint=False)
+    save_pgn_file(exercise_games, "PGN Database/yusupov_fundamentals_1/modules/Chapter09_Book_Exercises.pgn", lint=False)
+    save_pgn_file(lichess_games, "PGN Database/yusupov_fundamentals_1/modules/Chapter09_Lichess_Exercises.pgn", lint=False)
 
     print(f"Generated Chapter 9 PGN successfully: {len(all_games)} games total "
           f"({len(theory_games)} theory, {len(exercise_games)} exercises, {len(lichess_games)} lichess). "

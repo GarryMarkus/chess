@@ -148,7 +148,7 @@ def deduce_lichess_arrows(fen, solution_moves, themes):
     return csl, cal
 
 
-def process_lichess_exercises(json_path, chapter_num, chapter_title):
+def process_lichess_exercises(json_path, chapter_num, chapter_title, annotator="Chess Analysis"):
     """
     Read lichess_exercises.json and convert all 24 puzzles into rich PGN games.
     """
@@ -178,7 +178,7 @@ def process_lichess_exercises(json_path, chapter_num, chapter_title):
             "Result": "*",
             "FEN": fen,
             "SetUp": "1",
-            "Annotator": "Artur Yusupov / Garry Markus",
+            "Annotator": annotator,
             "Chapter": str(chapter_num),
             "Section": "Lichess Exercises",
             "PuzzleId": puzzle_id,

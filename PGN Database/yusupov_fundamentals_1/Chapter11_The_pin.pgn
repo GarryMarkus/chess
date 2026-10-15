@@ -1,0 +1,1254 @@
+[Event "Chapter 11: The Pin - The Absolute Pin (Example 1)"]
+[Site "Amsterdam 1928"]
+[Date "2008.??.??"]
+[Round "11.01"]
+[White "S. Tarrasch -- M. Euwe"]
+[Black "Theory Example"]
+[Result "0-1"]
+[FEN "7k/pb5q/1p3p2/2p1p1p1/6P1/QP5R/P4PPK/1B1r4 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Theory"]
+[Topic "The Absolute Pin (Example 1)"]
+
+{ The Absolute Pin  An absolute pin is particularly strong and dangerous since the piece behind the pinned piece is the king.   @@StartBlockQuote@@The protection offered by a piece which is pinned is purely imaginary! It is only pretending to protect, in reality, it is crippled and immobile. – A. Nimzowitsch@@EndBlockQuote@@Schatz – Giegold, Hof 1928  Black has a combination, which is based on a pin. }
+1... Rh1+ 2. Kg3
+{ If  Kxh1  , then  Qxh3+–+  exploits the absolute pin on the g2-pawn along the diagonal. }
+2... Qh4+ { Also good enough is  Rxh3+  gxh3  Qh4+  Kh2  Qxf2#. } 3. Rxh4+
+gxh4# 0-1
+
+
+
+[Event "Chapter 11: The Pin - The Absolute Pin (Example 2)"]
+[Site "Analysis"]
+[Date "2008.??.??"]
+[Round "11.02"]
+[White "Theory Example"]
+[Black "Theory Example"]
+[Result "1-0"]
+[FEN "4r1k1/5ppp/p1q3b1/1ppNr3/2P1P3/1P4QP/P4PP1/4RRK1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Theory"]
+[Topic "The Absolute Pin (Example 2)"]
+
+{ F. Olafsson – O. Bazan, Mar del Plata 1960  White finds a little combination, which exploits the various tactical nuances in the position. }
+1. f4 Rxe4 2. f5 Bxf5
+{ If  Bh5  , then  Rxe4  Rxe4  Nf6+!  Qxf6  Qb8++–.   Neither is  Rxe1  Rxe1  Rxe1+  Qxe1  Bxf5  any good, on account of  Ne7++–. }
+3. Rxe4 Bxe4 4. Nf6+ { The g7-pawn is now pinned. } 4... Kh8 5. Nxe8 Qxe8 6.
+Qc7 bxc4 7. Rd1
+{ Black resigned. The threat is 8 Rd8, and after   Bd3  there follows simply  bxc4  with an easy win. }
+1-0
+
+
+
+[Event "Chapter 11: The Pin - Winning Material by Means of a Pin"]
+[Site "Munich 1994"]
+[Date "2008.??.??"]
+[Round "11.03"]
+[White "A. Yusupov -- P. Nikolic"]
+[Black "Theory Example"]
+[Result "1-0"]
+[FEN "8/1r3kpp/pn2p3/5pPP/8/P3P3/4KP2/B2R4 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Theory"]
+[Topic "Winning Material by Means of a Pin"]
+
+{ Winning Material By Means Of A Pin  The pin is often an important part of tactical operations. A pin can frequently lead to gaining an advantage in material.  White – J. Lautier, Amsterdam 1994  (Variation from the game) }
+1. Rb1 { This pins the knight. The threat is 2 Bd4. } 1... Rb8
+{ Black wants to unpin with Nd7!, but White employs a typical idea to prevent that. }
+2. Be5 Rb7 3. Bd4 { White wins a piece. } 1-0
+
+
+
+[Event "Chapter 11: The Pin - Winning Material (Part 2)"]
+[Site "Munich 1994"]
+[Date "2008.??.??"]
+[Round "11.04"]
+[White "A. Yusupov -- P. Nikolic"]
+[Black "Theory Example"]
+[Result "1-0"]
+[FEN "8/2r2kpp/2N1p3/5p2/4n3/1b2PB1P/1R3PP1/6K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Theory"]
+[Topic "Winning Material (Part 2)"]
+
+{ White – P. Nikolic, Munich 1994  During a tactical exchange of pieces, White uses the pin to win the game. }
+1. Bxe4 { Nothing is achieved by  Rxb3  Rxc6.   And if  Ne5+  , then  Kf6. }
+1... Ba4 { Or  fxe4  Ne5+  Kf6  Ng4+  Kf5  Rxb3  Rc1+  Kh2  h5  Rb5++–. } 2.
+Bf3 Rxc6
+{ The main variation would go  Bxc6  Rc2+–  and White wins the pinned piece. }
+3. Rb7+ Kf6 4. Bxc6 1-0
+
+
+
+[Event "Chapter 11: The Pin - Attacking the Pinned Piece with a Pawn"]
+[Site "Can Picafort 1981"]
+[Date "2008.??.??"]
+[Round "11.05"]
+[White "A. Yusupov -- B. Martin"]
+[Black "Theory Example"]
+[Result "1-0"]
+[FEN "r2qnr2/6bk/p2p3p/2pPnp2/Pp6/4NP2/1P1QBBPP/R4RK1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Theory"]
+[Topic "Attacking the Pinned Piece with a Pawn"]
+
+{ Attacking The Pinned Piece With A Pawn  White – B. Martin, Can Picafort 1981 }
+1. Nxf5 { Much more energetic than  f4  Ng6  Bd3  +=. } 1... Rxf5 2. Qc2
+{ But not  Bd3  Qd7  g4??  , in view of  Nxf3+  Kg2  Nxd2  Bxf5+  Qxf5  gxf5  Nxf1–+. }
+2... Qg5 3. g4 { A typical pawn attack on the pinned piece. } 3... Ng6 4. Qxf5
+Qxf5 5. gxf5 Nf4 6. Bc4 Bxb2 7. Rae1 1-0
+
+
+
+[Event "Chapter 11: The Pin - Double Pin Exploit"]
+[Site "USSR 1956"]
+[Date "2008.??.??"]
+[Round "11.06"]
+[White "Bastrikov -- Jakovlev"]
+[Black "Theory Example"]
+[Result "1-0"]
+[FEN "1r4k1/3r2p1/1p1p2p1/1R2p1p1/P1P5/1P5P/5PP1/3R2K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Theory"]
+[Topic "Double Pin Exploit"]
+
+{ Bastrikov – Jakovlev, USSR 1956  White has various ways to turn his decisive positional advantage into a material one. The game went: }
+1. c5
+{ A pretty move, which simultaneously exploits the pins on both the b- and d-pawns. Black loses a pawn and the game.   White could also exploit the pin on the b-pawn by  a5!  Rdb7  a6  Ra7  Rxd6+–.   The pin on the d-pawn even gives White a third way to win a pawn, by  Rxe5!  dxe5  Rxd7. }
+1-0
+
+
+
+[Event "Chapter 11: The Pin - Exchanging on the Pinning Square"]
+[Site "Study"]
+[Date "2008.??.??"]
+[Round "11.07"]
+[White "A. Nimzowitsch"]
+[Black "Theory Example"]
+[Result "1-0"]
+[FEN "8/p4rk1/5b2/P7/8/1P3R2/1B6/7K w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Theory"]
+[Topic "Exchanging on the Pinning Square"]
+
+{ Exchanging On The Pinning Square  A. Nimzowitsch } 1. Rxf6
+{ With this move, White links two typical motifs: he gets an absolute pin and wins a tempo after general exchanges.   Bxf6+  Rxf6  Rxf6  Kxf6  b4  Ke5  b5  Kd6  leads only to a draw. }
+1... Rxf6 2. b4 Kf7 { a6  b5  axb5  a6+– } 3. Bxf6 Kxf6 4. b5 Ke6 5. b6 axb6 6.
+a6 { White wins. } 1-0
+
+
+
+[Event "Chapter 11: The Pin - Exploiting the Pin by Zugzwang"]
+[Site "Vilnius 1980"]
+[Date "2008.??.??"]
+[Round "11.08"]
+[White "V. Kupreichik -- S. Dolmatov"]
+[Black "Theory Example"]
+[Result "0-1"]
+[FEN "6k1/pp1b2pp/1b4r1/8/5P2/3p1K2/PP1B3P/R3R3 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Theory"]
+[Topic "Exploiting the Pin by Zugzwang"]
+
+{ Exploiting The Pin By Zugzwang  V. Kupreichik – S. Dolmatov, USSR Ch, Vilnius 1980  After the obvious moves... }
+1... Bc6+ 2. Re4 Re6 3. Re1 { Black plays } 3... g6
+{ White can no longer unpin with f4-f5 and Kf4. } 4. Bc3 Kf7 5. h4 Rxe4 6. Rxe4
+h5 7. a4 a5 8. b3 Bd5
+{ White is in zugzwang. After  Be5  there comes  d2.   While after  Bd2  the win is achieved by  Kf6  then  Kf5. }
+0-1
+
+
+
+[Event "Chapter 11: The Pin - Pinning Combinations (Example 1)"]
+[Site "Study"]
+[Date "2008.??.??"]
+[Round "11.09"]
+[White "S. Tarrasch"]
+[Black "Theory Example"]
+[Result "0-1"]
+[FEN "5rk1/pq2b1pp/3pprn1/8/Np3PQ1/1P4P1/2P1RB1P/5RK1 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Theory"]
+[Topic "Pinning Combinations (Example 1)"]
+
+{ A few more examples with pinning combinations, which are sometimes rather hard to see.  S. Tarrasch  The following combination occurs frequently. }
+1... Nxf4 2. gxf4 Rg6 { Black wins the queen. } 0-1
+
+
+
+[Event "Chapter 11: The Pin - Pinning Combinations (Example 2)"]
+[Site "Bagneux 1978"]
+[Date "2008.??.??"]
+[Round "11.10"]
+[White "K. Pytel -- P. Ostojic"]
+[Black "Theory Example"]
+[Result "1-0"]
+[FEN "rnb1r1k1/4qppp/3p1n2/p1p5/2P1p3/PPQ1P3/1B1NBPPP/R3K2R w KQ - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Theory"]
+[Topic "Pinning Combinations (Example 2)"]
+
+{ K. Pytel – P. Ostojic, Bagneux 1978 } 1. Nxe4
+{ The knight on f6 is pinned because it has to block access to the crucial square g7.   If  g4  , then Black defends by  Qf8!. }
+1... Nbd7
+{ Black must accept the loss of the e4-pawn.   After  Qxe4  comes  Bf3+–  , and when the queen retreats, White wins the rook on  a8.   If  Nxe4??  , then, of course,  Qxg7#. }
+2. Rd1 Ra6 3. Ng3 Bb7 4. O-O
+{ If the pinned piece is not covering the king, but a stronger piece, it can, however, move away. Moves like that, which uncover a stronger piece, are very easy to overlook. See Chapter 7 – The discovered attack. }
+1-0
+
+
+
+[Event "Chapter 11: The Pin - The Pin as a Positional Device (Example 1)"]
+[Site "Analysis"]
+[Date "2008.??.??"]
+[Round "11.11"]
+[White "Positional Study"]
+[Black "Theory Example"]
+[Result "1-0"]
+[FEN "r2q1rk1/ppp2ppp/2np1n2/4p1B1/4P3/2NP4/PPP2PPP/R2Q1RK1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Theory"]
+[Topic "The Pin as a Positional Device (Example 1)"]
+
+{ The pin is not only a tactical motif but is also an important positional device  Example 1  Here, the pin on the f6-knight brings White a great advantage. It can lead to the destruction of the castled position. }
+1. Nd5 { f4!?  is another standard idea to exploit the pin. } 1... Nd4
+{ If  Kh8   Or  Re8  Then  f4!   While after  h6  there comes  Nxf6+  gxf6  Bxh6+–. }
+2. Nxf6+ gxf6 3. Bh6
+{ Because of the threat of Qg4+, Black has to surrender the exchange. } 1-0
+
+
+
+[Event "Chapter 11: The Pin - The Pin as a Positional Device (Example 2)"]
+[Site "Analysis"]
+[Date "2008.??.??"]
+[Round "11.12"]
+[White "Endgame Study"]
+[Black "Theory Example"]
+[Result "1-0"]
+[FEN "rn4k1/p5pp/1p3p2/4p3/8/5N2/PP2KPPP/2R5 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Theory"]
+[Topic "The Pin as a Positional Device (Example 2)"]
+
+{ Example 2 } 1. Rc8+
+{ Although White has one pawn less, the pin on the knight signifies a clear advantage to White. Black cannot bring his pieces on the queenside into play. }
+1... Kf7 2. g4 Ke6 3. Rh8 h6 4. Nh4
+{ The pin can often bring about a tactical or a positional advantage. For that reason, you must fight against any pin with due urgency, or even prevent one occurring.  Test your understanding with the following twelve exercises about the pin. }
+1-0
+
+
+
+[Event "Exercise 11-1: I. Bondarevsky -- M. Botvinnik"]
+[Site "Leningrad 1941"]
+[Date "2008.??.??"]
+[Round "11.E01"]
+[White "I. Bondarevsky -- M. Botvinnik"]
+[Black "Exercise (1 point)"]
+[Result "0-1"]
+[FEN "4r1k1/pp1q1ppp/2p1rnn1/8/2PP4/P2QPR2/6PP/1N2BRK1 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Book Exercises"]
+[Topic "Exercise 11-1"]
+
+{ one. Bondarevsky – M. Botvinnik, Leningrad 1941  (Variation from the game) }
+1... Ne5
+{ 1 point   Black utilizes the pin on the d4-pawn and wins the exchange. } 0-1
+
+
+
+[Event "Exercise 11-2: Theoretical Endgame"]
+[Site "Analysis"]
+[Date "2008.??.??"]
+[Round "11.E02"]
+[White "Theoretical Endgame"]
+[Black "Exercise (1 point)"]
+[Result "1/2-1/2"]
+[FEN "8/8/3r4/4k3/1B1r4/4K3/8/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Book Exercises"]
+[Topic "Exercise 11-2"]
+
+1. Bc3
+{ =  (1 point)   Black cannot unpin the rook on d4. After Rd8 the white bishop will simply remain on the a1-c3 diagonal. All that Black can do is surrender the rook, but then the ending of rook against bishop is objectively drawn. }
+1/2-1/2
+
+
+
+[Event "Exercise 11-3: V. Mikenas -- L. Aronin"]
+[Site "Moscow 1957"]
+[Date "2008.??.??"]
+[Round "11.E03"]
+[White "V. Mikenas -- L. Aronin"]
+[Black "Exercise (1 point)"]
+[Result "0-1"]
+[FEN "2r3k1/5ppp/4p3/5q2/8/Pp1Q4/1P4PP/1K1R4 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Book Exercises"]
+[Topic "Exercise 11-3"]
+
+{ V. Mikenas – L. Aronin, USSR Ch, Moscow 1957 } 1... Rd8
+{ -+  (1 point)   Exploiting the pin on the diagonal. White resigned, in view of  Qxf5  Rxd1#. }
+0-1
+
+
+
+[Event "Exercise 11-4: L. Kubbel"]
+[Site "Study 1921"]
+[Date "2008.??.??"]
+[Round "11.E04"]
+[White "L. Kubbel"]
+[Black "Exercise (2 points)"]
+[Result "1/2-1/2"]
+[FEN "7b/8/8/3k4/3q4/2R5/K2P4/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Book Exercises"]
+[Topic "Exercise 11-4"]
+
+{ L. Kubbel, 1921 } 1. Rd3 { =  (2 points)  White has a stalemate defence. }
+1... Qxd3 { Stalemate. } 1/2-1/2
+
+
+
+[Event "Exercise 11-5: A. Kotov -- M. Botvinnik"]
+[Site "Leningrad 1939"]
+[Date "2008.??.??"]
+[Round "11.E05"]
+[White "A. Kotov -- M. Botvinnik"]
+[Black "Exercise (2 points)"]
+[Result "0-1"]
+[FEN "4r3/1p4pk/2b2pq1/7p/3B1P2/7P/4RQP1/7K b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Book Exercises"]
+[Topic "Exercise 11-5"]
+
+{ A. Kotov – M. Botvinnik, USSR Ch, Leningrad 1939 } 1... Qxg2+ 2. Qxg2 Rxe2
+{ 2 points } 0-1
+
+
+
+[Event "Exercise 11-6: A. Troitzky"]
+[Site "Study 1930"]
+[Date "2008.??.??"]
+[Round "11.E06"]
+[White "A. Troitzky"]
+[Black "Exercise (2 points)"]
+[Result "1-0"]
+[FEN "3q3k/5p1p/3B4/8/1p6/6Q1/1K6/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Book Exercises"]
+[Topic "Exercise 11-6"]
+
+{ A. Troitzky, 1930 } 1. Be5+ f6 2. Qg5
+{ +-  (2 points)   A very pretty cross-pinning motif. } 1-0
+
+
+
+[Event "Exercise 11-7: H. Mattison"]
+[Site "Study 1930"]
+[Date "2008.??.??"]
+[Round "11.E07"]
+[White "H. Mattison"]
+[Black "Exercise (2 points)"]
+[Result "1-0"]
+[FEN "8/5B2/6r1/7k/8/3pB2K/8/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Book Exercises"]
+[Topic "Exercise 11-7"]
+
+{ H. Mattison, 1930 } 1. Kh2
+{ 2 points   But not  Bf4?  , on account of  d2  Bxd2  stalemate.  White now wins the g6-rook, due to zugzwang. }
+1... d2 2. Bxd2 { ⨀ } 2... Kh4 3. Bxg6 1-0
+
+
+
+[Event "Exercise 11-8: C. Van den Berg -- E. Eliskases"]
+[Site "Beverwijk 1959"]
+[Date "2008.??.??"]
+[Round "11.E08"]
+[White "C. Van den Berg -- E. Eliskases"]
+[Black "Exercise (2 points)"]
+[Result "1-0"]
+[FEN "2r5/pp1bkp2/3q1p2/3Pp3/7Q/1B6/P1P3PP/1K3R2 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Book Exercises"]
+[Topic "Exercise 11-8"]
+
+{ C. Van den Berg – E. Eliskases, Hoogovens Beverwijk 1959  (Variation from the game) }
+1. Rxf6 Qxf6 2. d6+ { +-  (2 points)   Deflection is used to exploit the pin. }
+1-0
+
+
+
+[Event "Exercise 11-9: M. Makogonov -- V. Chekhover"]
+[Site "Tbilisi 1937"]
+[Date "2008.??.??"]
+[Round "11.E09"]
+[White "M. Makogonov -- V. Chekhover"]
+[Black "Exercise (2 points)"]
+[Result "0-1"]
+[FEN "4r1k1/8/3R1Qpp/2p5/2P1p1q1/P3P3/1P2PK2/8 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Book Exercises"]
+[Topic "Exercise 11-9"]
+
+{ M. Makogonov – V. Chekhover, Tbilisi 1937 } 1... Rf8
+{ 1 point   This pins the white queen on the f-file. } 2. Rd8 { □ } 2... Qh4+
+{ -+  (1 point)   This way Black exploits the absolute pin, next comes Qxf6. }
+0-1
+
+
+
+[Event "Exercise 11-10: A. Yusupov -- G. Sax"]
+[Site "Vrbas 1980"]
+[Date "2008.??.??"]
+[Round "11.E10"]
+[White "A. Yusupov -- G. Sax"]
+[Black "Exercise (2 points)"]
+[Result "1-0"]
+[FEN "r1b2rk1/pp2ppbp/6p1/q7/1n1PP3/5N2/P1R1BPPP/2BQ1RK1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Book Exercises"]
+[Topic "Exercise 11-10"]
+
+{ White – G. Sax, Vrbas 1980 } 1. Bd2
+{ 2 points   White pins the knight. Black cannot avoid losing material. } 1...
+Qb6 { If  Qa3  , then  Rc3  Qxa2  Bc4  Qb2   Or  Qa5  Rb3+–  Rb3+–. } 2. Rb2
+{ Black resigned in view of   a5  a3  (attacking the pinned piece with a pawn)  Bxd4  Rb1+– }
+1-0
+
+
+
+[Event "Exercise 11-11: J. Capablanca -- A. Alekhine"]
+[Site "Buenos Aires 1927"]
+[Date "2008.??.??"]
+[Round "11.E11"]
+[White "J. Capablanca -- A. Alekhine"]
+[Black "Exercise (2 points)"]
+[Result "0-1"]
+[FEN "r3r1k1/ppp2ppp/3b4/3p1q2/1n1P1N2/1Q2B3/PPP2PPP/2R1R1K1 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Book Exercises"]
+[Topic "Exercise 11-11"]
+
+{ J. Capablanca – A. Alekhine, World Ch, Buenos Aires  (1)  1927 } 1... Nxc2
+{ 2 points   Black wins a pawn by a combination which exploits the weakness of the back rank.  A participant in the distance learning programme – David Uhlmann – found another solution here:   a5!  (also 2 points)  a3  Or   c3  a4  Qd1  Nxa2  Ra1  Bxf4–+   If  Nd3  , then  a4–+  a4  Qc3  Na2–+  winning the exchange. }
+2. Rxc2 { Or  Qxc2  Qxc2  Rxc2  Bxf4–+. } 2... Qxf4
+{ The bishop on e3 is pinned, because of the possibility of a back rank mate! }
+3. g3 Qf5 0-1
+
+
+
+[Event "Exercise 11-12: A. Kotov -- R. Kholmov"]
+[Site "Moscow 1971"]
+[Date "2008.??.??"]
+[Round "11.E12"]
+[White "A. Kotov -- R. Kholmov"]
+[Black "Exercise (2 points)"]
+[Result "1-0"]
+[FEN "2r3k1/q5pp/4p3/2rp1p2/1p1B1P2/1P1QP3/P1R3PP/6K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Book Exercises"]
+[Topic "Exercise 11-12"]
+
+{ A. Kotov – R. Kholmov, Moscow 1971 } 1. Qb5
+{ 2 points   But not  Bxc5  Rxc5  Qd4  , due to  Rc7  and Black successfully unpins. }
+1... Rxc2 { If  Rxb5  , then  Rxc8+  Kf7  Bxa7+–. } 2. Bxa7 Rxa2 3. Bc5 h6 4.
+h4 1-0
+
+
+
+[Event "Chapter 11: The Pin - Lichess Exercise 01"]
+[Site "https://lichess.org/training/01gQ1"]
+[Date "2026.10.11"]
+[Round "11.51"]
+[White "White to move"]
+[Black "Puzzle #01gQ1"]
+[Result "*"]
+[FEN "2kr1b1r/pbp5/1pn1q2p/3p1pp1/3P4/P1P1BQ1B/1P3P1P/R3K1R1 w Q - 0 19"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Lichess Exercises"]
+[PuzzleId "01gQ1"]
+[PuzzleRating "908"]
+[Difficulty "★"]
+[Themes "advantage middlegame pin short"]
+
+{ Lichess Tactical Exercise #1
+
+Puzzle ID: 01gQ1
+Difficulty Rating: 908 (★)
+Themes: advantage middlegame pin short
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gh3,Gf5][%cal Gh3f5] }
+19. Bxf5 { [%csl Gf5][%cal Gh3f5] } 19... Qxf5 { [%csl Gf5][%cal Ge6f5] } 20.
+Qxf5+ { Decisive check winning overwhelming material! [%csl Gf5][%cal Gf3f5] }
+*
+
+
+
+[Event "Chapter 11: The Pin - Lichess Exercise 02"]
+[Site "https://lichess.org/training/039vE"]
+[Date "2026.10.11"]
+[Round "11.52"]
+[White "Black to move"]
+[Black "Puzzle #039vE"]
+[Result "*"]
+[FEN "rn2k3/pp3p2/2pp4/4p1Q1/2P1P1b1/2NP2Pq/PP3P1N/R4R1K b q - 0 20"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Lichess Exercises"]
+[PuzzleId "039vE"]
+[PuzzleRating "931"]
+[Difficulty "★"]
+[Themes "kingsideAttack mate mateIn2 middlegame pin short"]
+
+{ Lichess Tactical Exercise #2
+
+Puzzle ID: 039vE
+Difficulty Rating: 931 (★)
+Themes: kingsideAttack mate mateIn2 middlegame pin short
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gg4,Gf3,Rh1][%cal Gg4f3] }
+20... Bf3+ { Forcing check! [%csl Gf3][%cal Gg4f3] } 21. Kg1
+{ [%csl Gg1][%cal Gh1g1] } 21... Qg2#
+{ Checkmate! The king has no escape. [%csl Gg2,Rg2][%cal Gh3g2] } *
+
+
+
+[Event "Chapter 11: The Pin - Lichess Exercise 03"]
+[Site "https://lichess.org/training/01fG3"]
+[Date "2026.10.11"]
+[Round "11.53"]
+[White "White to move"]
+[Black "Puzzle #01fG3"]
+[Result "*"]
+[FEN "1kq1Q3/2p5/1p3p1p/4p3/8/2P1n3/PP1R2rP/7K w - - 4 32"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Lichess Exercises"]
+[PuzzleId "01fG3"]
+[PuzzleRating "999"]
+[Difficulty "★"]
+[Themes "advantage endgame master pin short"]
+
+{ Lichess Tactical Exercise #3
+
+Puzzle ID: 01fG3
+Difficulty Rating: 999 (★)
+Themes: advantage endgame master pin short
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gd2,Gd8][%cal Gd2d8] }
+32. Rd8 { [%csl Gd8][%cal Gd2d8] } 32... Qxd8 { [%csl Gd8][%cal Gc8d8] } 33.
+Qxd8+ { Decisive check winning overwhelming material! [%csl Gd8][%cal Ge8d8] }
+*
+
+
+
+[Event "Chapter 11: The Pin - Lichess Exercise 04"]
+[Site "https://lichess.org/training/01rgi"]
+[Date "2026.10.11"]
+[Round "11.54"]
+[White "White to move"]
+[Black "Puzzle #01rgi"]
+[Result "*"]
+[FEN "r2qkbnr/pp1npppb/2p4p/7P/2P1N3/3B1N2/PP2QPP1/R1B1K2R w KQkq - 1 11"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Lichess Exercises"]
+[PuzzleId "01rgi"]
+[PuzzleRating "1017"]
+[Difficulty "★"]
+[Themes "mate mateIn1 oneMove opening pin smotheredMate"]
+
+{ Lichess Tactical Exercise #4
+
+Puzzle ID: 01rgi
+Difficulty Rating: 1017 (★)
+Themes: mate mateIn1 oneMove opening pin smotheredMate
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Ge4,Gd6,Re8][%cal Ge4d6] }
+11. Nd6# { Checkmate! The king has no escape. [%csl Gd6,Rd6][%cal Ge4d6] } *
+
+
+
+[Event "Chapter 11: The Pin - Lichess Exercise 05"]
+[Site "https://lichess.org/training/03pES"]
+[Date "2026.10.11"]
+[Round "11.55"]
+[White "White to move"]
+[Black "Puzzle #03pES"]
+[Result "*"]
+[FEN "r1b3k1/p4qpp/1pp2p2/8/3P1b2/1QP2N1P/PP3PP1/4R1K1 w - - 0 19"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Lichess Exercises"]
+[PuzzleId "03pES"]
+[PuzzleRating "1037"]
+[Difficulty "★"]
+[Themes "master mate mateIn1 middlegame oneMove pin"]
+
+{ Lichess Tactical Exercise #5
+
+Puzzle ID: 03pES
+Difficulty Rating: 1037 (★)
+Themes: master mate mateIn1 middlegame oneMove pin
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Ge1,Ge8,Rg8][%cal Ge1e8] }
+19. Re8# { Checkmate! The king has no escape. [%csl Ge8,Re8][%cal Ge1e8] } *
+
+
+
+[Event "Chapter 11: The Pin - Lichess Exercise 06"]
+[Site "https://lichess.org/training/030ui"]
+[Date "2026.10.11"]
+[Round "11.56"]
+[White "White to move"]
+[Black "Puzzle #030ui"]
+[Result "*"]
+[FEN "2kr3r/pp1q1ppp/2pb1n2/3p4/6P1/2NB3P/PPPQ1P2/2KRR3 w - - 0 16"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Lichess Exercises"]
+[PuzzleId "030ui"]
+[PuzzleRating "1042"]
+[Difficulty "★"]
+[Themes "advantage middlegame pin short"]
+
+{ Lichess Tactical Exercise #6
+
+Puzzle ID: 030ui
+Difficulty Rating: 1042 (★)
+Themes: advantage middlegame pin short
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gd3,Gf5][%cal Gd3f5] }
+16. Bf5 { [%csl Gf5][%cal Gd3f5] } 16... Qxf5 { [%csl Gf5][%cal Gd7f5] } 17.
+gxf5
+{ Winning material and securing a winning position. [%csl Gf5][%cal Gg4f5] } *
+
+
+
+[Event "Chapter 11: The Pin - Lichess Exercise 07"]
+[Site "https://lichess.org/training/02Hp8"]
+[Date "2026.10.11"]
+[Round "11.57"]
+[White "White to move"]
+[Black "Puzzle #02Hp8"]
+[Result "*"]
+[FEN "5qr1/3R1Qbk/p7/1p5p/2p4P/P7/1PP3P1/7K w - - 0 39"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Lichess Exercises"]
+[PuzzleId "02Hp8"]
+[PuzzleRating "1118"]
+[Difficulty "★★"]
+[Themes "endgame mate mateIn1 oneMove pin"]
+
+{ Lichess Tactical Exercise #7
+
+Puzzle ID: 02Hp8
+Difficulty Rating: 1118 (★★)
+Themes: endgame mate mateIn1 oneMove pin
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gf7,Gh5,Rh7][%cal Gf7h5] }
+39. Qxh5# { Checkmate! The king has no escape. [%csl Gh5,Rh5][%cal Gf7h5] } *
+
+
+
+[Event "Chapter 11: The Pin - Lichess Exercise 08"]
+[Site "https://lichess.org/training/02gvL"]
+[Date "2026.10.11"]
+[Round "11.58"]
+[White "Black to move"]
+[Black "Puzzle #02gvL"]
+[Result "*"]
+[FEN "8/1r1q2kp/R1Rp1pp1/1PpP4/4P3/5P2/1Q3KPr/8 b - - 1 35"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Lichess Exercises"]
+[PuzzleId "02gvL"]
+[PuzzleRating "1479"]
+[Difficulty "★★"]
+[Themes "crushing endgame long pin"]
+
+{ Lichess Tactical Exercise #8
+
+Puzzle ID: 02gvL
+Difficulty Rating: 1479 (★★)
+Themes: crushing endgame long pin
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gd7,Gh3][%cal Gd7h3] }
+35... Qh3 { [%csl Gh3][%cal Gd7h3] } 36. Ke3 { [%csl Ge3][%cal Gf2e3] } 36...
+Rxg2 { [%csl Gg2][%cal Gh2g2] } 37. Qxg2 { [%csl Gg2][%cal Gb2g2] } 37... Qxg2
+{ Winning material and securing a winning position. [%csl Gg2][%cal Gh3g2] } *
+
+
+
+[Event "Chapter 11: The Pin - Lichess Exercise 09"]
+[Site "https://lichess.org/training/01c20"]
+[Date "2026.10.11"]
+[Round "11.59"]
+[White "White to move"]
+[Black "Puzzle #01c20"]
+[Result "*"]
+[FEN "2kr3r/Qpp3pp/6n1/nq1Pp1p1/4B1P1/B1P4P/1P6/2KbR3 w - - 0 25"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Lichess Exercises"]
+[PuzzleId "01c20"]
+[PuzzleRating "1507"]
+[Difficulty "★★"]
+[Themes "mate mateIn2 middlegame pin short"]
+
+{ Lichess Tactical Exercise #9
+
+Puzzle ID: 01c20
+Difficulty Rating: 1507 (★★)
+Themes: mate mateIn2 middlegame pin short
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Ge4,Gf5,Rc8][%cal Ge4f5] }
+25. Bf5+ { Forcing check! [%csl Gf5][%cal Ge4f5] } 25... Rd7
+{ [%csl Gd7][%cal Gd8d7] } 26. Qa8#
+{ Checkmate! The king has no escape. [%csl Ga8,Ra8][%cal Ga7a8] } *
+
+
+
+[Event "Chapter 11: The Pin - Lichess Exercise 10"]
+[Site "https://lichess.org/training/017Vq"]
+[Date "2026.10.11"]
+[Round "11.60"]
+[White "Black to move"]
+[Black "Puzzle #017Vq"]
+[Result "*"]
+[FEN "5q1k/pr4pp/2p4B/4Q3/7P/2P5/P1PK4/4R3 b - - 6 30"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Lichess Exercises"]
+[PuzzleId "017Vq"]
+[PuzzleRating "1593"]
+[Difficulty "★★"]
+[Themes "advantage endgame long pin"]
+
+{ Lichess Tactical Exercise #10
+
+Puzzle ID: 017Vq
+Difficulty Rating: 1593 (★★)
+Themes: advantage endgame long pin
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gb7,Gd7][%cal Gb7d7] }
+30... Rd7+ { Forcing check! [%csl Gd7][%cal Gb7d7] } 31. Ke2
+{ [%csl Ge2][%cal Gd2e2] } 31... Re7 { [%csl Ge7][%cal Gd7e7] } 32. Qxe7
+{ [%csl Ge7][%cal Ge5e7] } 32... Qxe7+
+{ Decisive check winning overwhelming material! [%csl Ge7][%cal Gf8e7] } *
+
+
+
+[Event "Chapter 11: The Pin - Lichess Exercise 11"]
+[Site "https://lichess.org/training/0150p"]
+[Date "2026.10.11"]
+[Round "11.61"]
+[White "Black to move"]
+[Black "Puzzle #0150p"]
+[Result "*"]
+[FEN "8/pp4k1/2b2pr1/3R4/PP1Q4/8/7P/7K b - - 0 31"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Lichess Exercises"]
+[PuzzleId "0150p"]
+[PuzzleRating "1677"]
+[Difficulty "★★"]
+[Themes "crushing endgame long pin"]
+
+{ Lichess Tactical Exercise #11
+
+Puzzle ID: 0150p
+Difficulty Rating: 1677 (★★)
+Themes: crushing endgame long pin
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gg6,Gg5][%cal Gg6g5] }
+31... Rg5 { [%csl Gg5][%cal Gg6g5] } 32. h4 { [%csl Gh4][%cal Gh2h4] } 32...
+Rxd5 { [%csl Gd5][%cal Gg5d5] } 33. Qxd5 { [%csl Gd5][%cal Gd4d5] } 33... Bxd5+
+{ Decisive check winning overwhelming material! [%csl Gd5][%cal Gc6d5] } *
+
+
+
+[Event "Chapter 11: The Pin - Lichess Exercise 12"]
+[Site "https://lichess.org/training/03vcU"]
+[Date "2026.10.11"]
+[Round "11.62"]
+[White "Black to move"]
+[Black "Puzzle #03vcU"]
+[Result "*"]
+[FEN "r2qr3/p1p3k1/6pn/2Q1N3/4P3/2N4b/PPP2PP1/R4RK1 b - - 1 18"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Lichess Exercises"]
+[PuzzleId "03vcU"]
+[PuzzleRating "1685"]
+[Difficulty "★★"]
+[Themes "advantage defensiveMove long middlegame pin"]
+
+{ Lichess Tactical Exercise #12
+
+Puzzle ID: 03vcU
+Difficulty Rating: 1685 (★★)
+Themes: advantage defensiveMove long middlegame pin
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gd8,Gg5][%cal Gd8g5] }
+18... Qg5 { [%csl Gg5][%cal Gd8g5] } 19. Qxc7+
+{ Forcing check! [%csl Gc7][%cal Gc5c7] } 19... Re7 { [%csl Ge7][%cal Ge8e7] }
+20. Qxe7+ { Forcing check! [%csl Ge7][%cal Gc7e7] } 20... Qxe7
+{ Winning material and securing a winning position. [%csl Ge7][%cal Gg5e7] } *
+
+
+
+[Event "Chapter 11: The Pin - Lichess Exercise 13"]
+[Site "https://lichess.org/training/01p79"]
+[Date "2026.10.11"]
+[Round "11.63"]
+[White "White to move"]
+[Black "Puzzle #01p79"]
+[Result "*"]
+[FEN "6k1/p1q3b1/2p3QR/3p4/5r2/4PK2/Pr6/6R1 w - - 0 29"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Lichess Exercises"]
+[PuzzleId "01p79"]
+[PuzzleRating "1774"]
+[Difficulty "★★★"]
+[Themes "crushing defensiveMove long middlegame pin"]
+
+{ Lichess Tactical Exercise #13
+
+Puzzle ID: 01p79
+Difficulty Rating: 1774 (★★★)
+Themes: crushing defensiveMove long middlegame pin
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Ge3,Gf4][%cal Ge3f4] }
+29. exf4 { [%csl Gf4][%cal Ge3f4] } 29... Rf2+
+{ Forcing check! [%csl Gf2][%cal Gb2f2] } 30. Kxf2 { [%csl Gf2][%cal Gf3f2] }
+30... Qxf4+ { Forcing check! [%csl Gf4][%cal Gc7f4] } 31. Ke2
+{ Winning material and securing a winning position. [%csl Ge2][%cal Gf2e2] } *
+
+
+
+[Event "Chapter 11: The Pin - Lichess Exercise 14"]
+[Site "https://lichess.org/training/02Hhq"]
+[Date "2026.10.11"]
+[Round "11.64"]
+[White "Black to move"]
+[Black "Puzzle #02Hhq"]
+[Result "*"]
+[FEN "1b6/p6k/1p5p/3p1p2/PP1QnP2/2P3Pq/7P/4R2K b - - 2 40"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Lichess Exercises"]
+[PuzzleId "02Hhq"]
+[PuzzleRating "1826"]
+[Difficulty "★★★"]
+[Themes "crushing endgame pin short"]
+
+{ Lichess Tactical Exercise #14
+
+Puzzle ID: 02Hhq
+Difficulty Rating: 1826 (★★★)
+Themes: crushing endgame pin short
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Ge4,Gg3][%cal Ge4g3] }
+40... Nxg3+ { Forcing check! [%csl Gg3][%cal Ge4g3] } 41. Kg1
+{ [%csl Gg1][%cal Gh1g1] } 41... Ne4
+{ Winning material and securing a winning position. [%csl Ge4][%cal Gg3e4] } *
+
+
+
+[Event "Chapter 11: The Pin - Lichess Exercise 15"]
+[Site "https://lichess.org/training/04BxX"]
+[Date "2026.10.11"]
+[Round "11.65"]
+[White "Black to move"]
+[Black "Puzzle #04BxX"]
+[Result "*"]
+[FEN "3r3r/bpq3k1/p4ppp/5b2/2B3P1/1P3N1P/PB3P2/RNQ1R1K1 b - - 0 20"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Lichess Exercises"]
+[PuzzleId "04BxX"]
+[PuzzleRating "1861"]
+[Difficulty "★★★"]
+[Themes "crushing kingsideAttack middlegame pin short"]
+
+{ Lichess Tactical Exercise #15
+
+Puzzle ID: 04BxX
+Difficulty Rating: 1861 (★★★)
+Themes: crushing kingsideAttack middlegame pin short
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gc7,Gg3][%cal Gc7g3] }
+20... Qg3+ { Forcing check! [%csl Gg3][%cal Gc7g3] } 21. Kh1
+{ [%csl Gh1][%cal Gg1h1] } 21... Qxf3+
+{ Decisive check winning overwhelming material! [%csl Gf3][%cal Gg3f3] } *
+
+
+
+[Event "Chapter 11: The Pin - Lichess Exercise 16"]
+[Site "https://lichess.org/training/013Kj"]
+[Date "2026.10.11"]
+[Round "11.66"]
+[White "White to move"]
+[Black "Puzzle #013Kj"]
+[Result "*"]
+[FEN "2r2rk1/pp3p2/4p3/3p2q1/3P4/P1N4Q/1PP5/1R4K1 w - - 0 31"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Lichess Exercises"]
+[PuzzleId "013Kj"]
+[PuzzleRating "1912"]
+[Difficulty "★★★"]
+[Themes "advantage clearance defensiveMove endgame long master pin"]
+
+{ Lichess Tactical Exercise #16
+
+Puzzle ID: 013Kj
+Difficulty Rating: 1912 (★★★)
+Themes: advantage clearance defensiveMove endgame long master pin
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gg1,Gh1][%cal Gg1h1] }
+31. Kh1 { [%csl Gh1][%cal Gg1h1] } 31... Qg6 { [%csl Gg6][%cal Gg5g6] } 32. Rg1
+{ [%csl Gg1][%cal Gb1g1] } 32... Kg7 { [%csl Gg7][%cal Gg8g7] } 33. Rxg6+
+{ Decisive check winning overwhelming material! [%csl Gg6][%cal Gg1g6] } *
+
+
+
+[Event "Chapter 11: The Pin - Lichess Exercise 17"]
+[Site "https://lichess.org/training/04CXP"]
+[Date "2026.10.11"]
+[Round "11.67"]
+[White "Black to move"]
+[Black "Puzzle #04CXP"]
+[Result "*"]
+[FEN "6k1/5pp1/4p2p/3b1q2/1Q3B2/5PP1/1Pr1PK1P/7R b - - 2 29"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Lichess Exercises"]
+[PuzzleId "04CXP"]
+[PuzzleRating "1969"]
+[Difficulty "★★★"]
+[Themes "advantage endgame master pin short"]
+
+{ Lichess Tactical Exercise #17
+
+Puzzle ID: 04CXP
+Difficulty Rating: 1969 (★★★)
+Themes: advantage endgame master pin short
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gf5,Gd3][%cal Gf5d3] }
+29... Qd3 { [%csl Gd3][%cal Gf5d3] } 30. Qb8+
+{ Forcing check! [%csl Gb8][%cal Gb4b8] } 30... Kh7
+{ Winning material and securing a winning position. [%csl Gh7][%cal Gg8h7] } *
+
+
+
+[Event "Chapter 11: The Pin - Lichess Exercise 18"]
+[Site "https://lichess.org/training/03M6W"]
+[Date "2026.10.11"]
+[Round "11.68"]
+[White "Black to move"]
+[Black "Puzzle #03M6W"]
+[Result "*"]
+[FEN "7k/ppp3rr/1b1p4/4pQ2/4P1q1/P2P2B1/1PP1RP1P/R5K1 b - - 1 24"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Lichess Exercises"]
+[PuzzleId "03M6W"]
+[PuzzleRating "2041"]
+[Difficulty "★★★"]
+[Themes "kingsideAttack long mate mateIn3 middlegame pin sacrifice"]
+
+{ Lichess Tactical Exercise #18
+
+Puzzle ID: 03M6W
+Difficulty Rating: 2041 (★★★)
+Themes: kingsideAttack long mate mateIn3 middlegame pin sacrifice
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gg4,Gg3,Rg1][%cal Gg4g3] }
+24... Qxg3+ { Forcing check! [%csl Gg3][%cal Gg4g3] } 25. hxg3
+{ [%csl Gg3][%cal Gh2g3] } 25... Rxg3+
+{ Forcing check! [%csl Gg3][%cal Gg7g3] } 26. Kf1 { [%csl Gf1][%cal Gg1f1] }
+26... Rh1# { Checkmate! The king has no escape. [%csl Gh1,Rh1][%cal Gh7h1] } *
+
+
+
+[Event "Chapter 11: The Pin - Lichess Exercise 19"]
+[Site "https://lichess.org/training/02es1"]
+[Date "2026.10.11"]
+[Round "11.69"]
+[White "Black to move"]
+[Black "Puzzle #02es1"]
+[Result "*"]
+[FEN "1nq2r1k/1b1r1p1p/p5p1/3Nb3/2P2B2/N4Q2/PP3PPP/2KR3R b - - 2 22"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Lichess Exercises"]
+[PuzzleId "02es1"]
+[PuzzleRating "2247"]
+[Difficulty "★★★"]
+[Themes "advantage middlegame pin short"]
+
+{ Lichess Tactical Exercise #19
+
+Puzzle ID: 02es1
+Difficulty Rating: 2247 (★★★)
+Themes: advantage middlegame pin short
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Ge5,Gf4][%cal Ge5f4] }
+22... Bxf4+ { Forcing check! [%csl Gf4][%cal Ge5f4] } 23. Qxf4
+{ [%csl Gf4][%cal Gf3f4] } 23... Bxd5
+{ Winning material and securing a winning position. [%csl Gd5][%cal Gb7d5] } *
+
+
+
+[Event "Chapter 11: The Pin - Lichess Exercise 20"]
+[Site "https://lichess.org/training/02yrs"]
+[Date "2026.10.11"]
+[Round "11.70"]
+[White "Black to move"]
+[Black "Puzzle #02yrs"]
+[Result "*"]
+[FEN "2kr1bnr/Bpq2ppp/2p1p3/3pP1N1/8/1P1Q4/P1P2PPP/RN2K2R b KQ - 0 11"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Lichess Exercises"]
+[PuzzleId "02yrs"]
+[PuzzleRating "2310"]
+[Difficulty "★★★"]
+[Themes "advantage fork long opening pin"]
+
+{ Lichess Tactical Exercise #20
+
+Puzzle ID: 02yrs
+Difficulty Rating: 2310 (★★★)
+Themes: advantage fork long opening pin
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gc7,Ge5,Ra1,Re1][%cal Gc7e5,Re5a1,Re5e1] }
+11... Qxe5+ { Forcing check! [%csl Ge5][%cal Gc7e5] } 12. Qe3
+{ [%csl Ge3][%cal Gd3e3] } 12... Qxa1 { [%csl Ga1][%cal Ge5a1] } 13. O-O
+{ [%csl Gg1][%cal Ge1g1] } 13... Qf6
+{ Winning material and securing a winning position. [%csl Gf6][%cal Ga1f6] } *
+
+
+
+[Event "Chapter 11: The Pin - Lichess Exercise 21"]
+[Site "https://lichess.org/training/006XF"]
+[Date "2026.10.11"]
+[Round "11.71"]
+[White "White to move"]
+[Black "Puzzle #006XF"]
+[Result "*"]
+[FEN "r5kr/pp1qb1p1/2p4p/3pP2Q/3Pb3/2P1B3/PP4PP/R4RK1 w - - 2 18"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Lichess Exercises"]
+[PuzzleId "006XF"]
+[PuzzleRating "2372"]
+[Difficulty "★★★"]
+[Themes "advantage long middlegame pin"]
+
+{ Lichess Tactical Exercise #21
+
+Puzzle ID: 006XF
+Difficulty Rating: 2372 (★★★)
+Themes: advantage long middlegame pin
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gh5,Gf7][%cal Gh5f7] }
+18. Qf7+ { Forcing check! [%csl Gf7][%cal Gh5f7] } 18... Kh7
+{ [%csl Gh7][%cal Gg8h7] } 19. Rf6 { [%csl Gf6][%cal Gf1f6] } 19... Bxf6
+{ [%csl Gf6][%cal Ge7f6] } 20. Qxd7
+{ Winning material and securing a winning position. [%csl Gd7][%cal Gf7d7] } *
+
+
+
+[Event "Chapter 11: The Pin - Lichess Exercise 22"]
+[Site "https://lichess.org/training/04gvE"]
+[Date "2026.10.11"]
+[Round "11.72"]
+[White "Black to move"]
+[Black "Puzzle #04gvE"]
+[Result "*"]
+[FEN "5r2/ppp1k2R/6Q1/4P3/5r2/P2P4/1P1q1BK1/4R3 b - - 7 37"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Lichess Exercises"]
+[PuzzleId "04gvE"]
+[PuzzleRating "2373"]
+[Difficulty "★★★"]
+[Themes "crushing defensiveMove long middlegame pin"]
+
+{ Lichess Tactical Exercise #22
+
+Puzzle ID: 04gvE
+Difficulty Rating: 2373 (★★★)
+Themes: crushing defensiveMove long middlegame pin
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Ge7,Gd8][%cal Ge7d8] }
+37... Kd8 { [%csl Gd8][%cal Ge7d8] } 38. Kh1 { [%csl Gh1][%cal Gg2h1] } 38...
+Qxf2 { [%csl Gf2][%cal Gd2f2] } 39. Qg5+
+{ Forcing check! [%csl Gg5][%cal Gg6g5] } 39... Kc8
+{ Winning material and securing a winning position. [%csl Gc8][%cal Gd8c8] } *
+
+
+
+[Event "Chapter 11: The Pin - Lichess Exercise 23"]
+[Site "https://lichess.org/training/010rQ"]
+[Date "2026.10.11"]
+[Round "11.73"]
+[White "White to move"]
+[Black "Puzzle #010rQ"]
+[Result "*"]
+[FEN "r3kb1r/1p1b1p2/p2ppp1p/2q2P1B/2nNP3/2N3R1/P1PQ2PP/1R4K1 w kq - 1 20"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Lichess Exercises"]
+[PuzzleId "010rQ"]
+[PuzzleRating "2425"]
+[Difficulty "★★★"]
+[Themes "advantage long middlegame pin quietMove"]
+
+{ Lichess Tactical Exercise #23
+
+Puzzle ID: 010rQ
+Difficulty Rating: 2425 (★★★)
+Themes: advantage long middlegame pin quietMove
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gd2,Gf2][%cal Gd2f2] }
+20. Qf2 { [%csl Gf2][%cal Gd2f2] } 20... e5 { [%csl Ge5][%cal Ge6e5] } 21. Ne6
+{ [%csl Ge6][%cal Gd4e6] } 21... Qxf2+
+{ Forcing check! [%csl Gf2][%cal Gc5f2] } 22. Kxf2
+{ Winning material and securing a winning position. [%csl Gf2][%cal Gg1f2] } *
+
+
+
+[Event "Chapter 11: The Pin - Lichess Exercise 24"]
+[Site "https://lichess.org/training/049gH"]
+[Date "2026.10.11"]
+[Round "11.74"]
+[White "Black to move"]
+[Black "Puzzle #049gH"]
+[Result "*"]
+[FEN "2krr3/1ppq1pp1/B1n2b1p/2pN1P1n/Q3P2P/5P2/PP3B2/2R1K2R b K - 2 20"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "11"]
+[Section "Lichess Exercises"]
+[PuzzleId "049gH"]
+[PuzzleRating "2426"]
+[Difficulty "★★★"]
+[Themes "advantage long middlegame pin quietMove"]
+
+{ Lichess Tactical Exercise #24
+
+Puzzle ID: 049gH
+Difficulty Rating: 2426 (★★★)
+Themes: advantage long middlegame pin quietMove
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gd7,Gd5][%cal Gd7d5] }
+20... Qxd5 { [%csl Gd5][%cal Gd7d5] } 21. O-O { [%csl Gg1][%cal Ge1g1] } 21...
+Qd6 { [%csl Gd6][%cal Gd5d6] } 22. Bxb7+
+{ Forcing check! [%csl Gb7][%cal Ga6b7] } 22... Kxb7
+{ Winning material and securing a winning position. [%csl Gb7][%cal Gc8b7] } *
+
+
+
