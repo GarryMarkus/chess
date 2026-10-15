@@ -1,0 +1,754 @@
+[Event "Chapter 17: Stalemate Motifs - Lichess Exercise 01"]
+[Site "https://lichess.org/training/09iFa"]
+[Date "2026.10.11"]
+[Round "17.51"]
+[White "White to move"]
+[Black "Puzzle #09iFa"]
+[Result "*"]
+[FEN "k7/8/pK4p1/6P1/6P1/8/8/8 w - - 0 55"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "17"]
+[Section "Lichess Exercises"]
+[PuzzleId "09iFa"]
+[PuzzleRating "836"]
+[Difficulty "★"]
+[Themes "crushing defensiveMove endgame master pawnEndgame veryLong"]
+
+{ Lichess Tactical Exercise #1
+
+Puzzle ID: 09iFa
+Difficulty Rating: 836 (★)
+Themes: crushing defensiveMove endgame master pawnEndgame veryLong
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gb6,Ga6][%cal Gb6a6] }
+55. Kxa6 { [%csl Ga6][%cal Gb6a6] } 55... Kb8 { [%csl Gb8][%cal Ga8b8] } 56.
+Kb6 { [%csl Gb6][%cal Ga6b6] } 56... Kc8 { [%csl Gc8][%cal Gb8c8] } 57. Kc6
+{ [%csl Gc6][%cal Gb6c6] } 57... Kd8 { [%csl Gd8][%cal Gc8d8] } 58. Kd6
+{ Winning material and securing a winning position. [%csl Gd6][%cal Gc6d6] } *
+
+
+
+[Event "Chapter 17: Stalemate Motifs - Lichess Exercise 02"]
+[Site "https://lichess.org/training/08NWB"]
+[Date "2026.10.11"]
+[Round "17.52"]
+[White "Black to move"]
+[Black "Puzzle #08NWB"]
+[Result "*"]
+[FEN "8/Rkp5/8/2K3p1/8/7P/8/8 b - - 0 51"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "17"]
+[Section "Lichess Exercises"]
+[PuzzleId "08NWB"]
+[PuzzleRating "857"]
+[Difficulty "★"]
+[Themes "crushing defensiveMove endgame short"]
+
+{ Lichess Tactical Exercise #2
+
+Puzzle ID: 08NWB
+Difficulty Rating: 857 (★)
+Themes: crushing defensiveMove endgame short
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gb7,Ga7][%cal Gb7a7] }
+51... Kxa7 { [%csl Ga7][%cal Gb7a7] } 52. Kc6 { [%csl Gc6][%cal Gc5c6] } 52...
+Kb8
+{ Winning material and securing a winning position. [%csl Gb8][%cal Ga7b8] } *
+
+
+
+[Event "Chapter 17: Stalemate Motifs - Lichess Exercise 03"]
+[Site "https://lichess.org/training/08z9j"]
+[Date "2026.10.11"]
+[Round "17.53"]
+[White "Black to move"]
+[Black "Puzzle #08z9j"]
+[Result "*"]
+[FEN "8/4k3/6R1/p5K1/5P1P/8/8/r7 b - - 0 45"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "17"]
+[Section "Lichess Exercises"]
+[PuzzleId "08z9j"]
+[PuzzleRating "876"]
+[Difficulty "★"]
+[Themes "crushing defensiveMove endgame long rookEndgame"]
+
+{ Lichess Tactical Exercise #3
+
+Puzzle ID: 08z9j
+Difficulty Rating: 876 (★)
+Themes: crushing defensiveMove endgame long rookEndgame
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Ga1,Gg1][%cal Ga1g1] }
+45... Rg1+ { Forcing check! [%csl Gg1][%cal Ga1g1] } 46. Kf5
+{ [%csl Gf5][%cal Gg5f5] } 46... Rxg6 { [%csl Gg6][%cal Gg1g6] } 47. Kxg6
+{ [%csl Gg6][%cal Gf5g6] } 47... a4
+{ Winning material and securing a winning position. [%csl Ga4][%cal Ga5a4] } *
+
+
+
+[Event "Chapter 17: Stalemate Motifs - Lichess Exercise 04"]
+[Site "https://lichess.org/training/01mGq"]
+[Date "2026.10.11"]
+[Round "17.54"]
+[White "Black to move"]
+[Black "Puzzle #01mGq"]
+[Result "*"]
+[FEN "8/8/p1k3p1/P1P2P2/2K4p/7P/8/8 b - - 0 51"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "17"]
+[Section "Lichess Exercises"]
+[PuzzleId "01mGq"]
+[PuzzleRating "894"]
+[Difficulty "★"]
+[Themes "crushing defensiveMove endgame pawnEndgame short"]
+
+{ Lichess Tactical Exercise #4
+
+Puzzle ID: 01mGq
+Difficulty Rating: 894 (★)
+Themes: crushing defensiveMove endgame pawnEndgame short
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gg6,Gf5][%cal Gg6f5] }
+51... gxf5 { [%csl Gf5][%cal Gg6f5] } 52. Kd4 { [%csl Gd4][%cal Gc4d4] } 52...
+f4 { Winning material and securing a winning position. [%csl Gf4][%cal Gf5f4] }
+*
+
+
+
+[Event "Chapter 17: Stalemate Motifs - Lichess Exercise 05"]
+[Site "https://lichess.org/training/08Ag8"]
+[Date "2026.10.11"]
+[Round "17.55"]
+[White "Black to move"]
+[Black "Puzzle #08Ag8"]
+[Result "*"]
+[FEN "r4rk1/4npR1/p2p4/2p1p3/4P3/1BPPQNPq/P3K2N/8 b - - 0 28"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "17"]
+[Section "Lichess Exercises"]
+[PuzzleId "08Ag8"]
+[PuzzleRating "1007"]
+[Difficulty "★"]
+[Themes "advantage defensiveMove hangingPiece middlegame short"]
+
+{ Lichess Tactical Exercise #5
+
+Puzzle ID: 08Ag8
+Difficulty Rating: 1007 (★)
+Themes: advantage defensiveMove hangingPiece middlegame short
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gg8,Gg7][%cal Gg8g7] }
+28... Kxg7 { [%csl Gg7][%cal Gg8g7] } 29. Qg5+
+{ Forcing check! [%csl Gg5][%cal Ge3g5] } 29... Ng6
+{ Winning material and securing a winning position. [%csl Gg6][%cal Ge7g6] } *
+
+
+
+[Event "Chapter 17: Stalemate Motifs - Lichess Exercise 06"]
+[Site "https://lichess.org/training/06Pl7"]
+[Date "2026.10.11"]
+[Round "17.56"]
+[White "Black to move"]
+[Black "Puzzle #06Pl7"]
+[Result "*"]
+[FEN "8/4R3/1BQ3k1/2P2n2/2K5/5r1p/5q1P/8 b - - 7 55"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "17"]
+[Section "Lichess Exercises"]
+[PuzzleId "06Pl7"]
+[PuzzleRating "1097"]
+[Difficulty "★"]
+[Themes "crushing defensiveMove endgame short"]
+
+{ Lichess Tactical Exercise #6
+
+Puzzle ID: 06Pl7
+Difficulty Rating: 1097 (★)
+Themes: crushing defensiveMove endgame short
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gg6,Gg5][%cal Gg6g5] }
+55... Kg5 { [%csl Gg5][%cal Gg6g5] } 56. Qxf3 { [%csl Gf3][%cal Gc6f3] } 56...
+Qxf3
+{ Winning material and securing a winning position. [%csl Gf3][%cal Gf2f3] } *
+
+
+
+[Event "Chapter 17: Stalemate Motifs - Lichess Exercise 07"]
+[Site "https://lichess.org/training/06AH0"]
+[Date "2026.10.11"]
+[Round "17.57"]
+[White "White to move"]
+[Black "Puzzle #06AH0"]
+[Result "*"]
+[FEN "4r1k1/pp3p1p/3p2p1/8/3n4/P2RN1q1/1P6/1B1Q2K1 w - - 1 34"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "17"]
+[Section "Lichess Exercises"]
+[PuzzleId "06AH0"]
+[PuzzleRating "1259"]
+[Difficulty "★★"]
+[Themes "advantage defensiveMove long middlegame"]
+
+{ Lichess Tactical Exercise #7
+
+Puzzle ID: 06AH0
+Difficulty Rating: 1259 (★★)
+Themes: advantage defensiveMove long middlegame
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Ge3,Gg2][%cal Ge3g2] }
+34. Ng2 { [%csl Gg2][%cal Ge3g2] } 34... Ne2+
+{ Forcing check! [%csl Ge2][%cal Gd4e2] } 35. Qxe2 { [%csl Ge2][%cal Gd1e2] }
+35... Rxe2 { [%csl Ge2][%cal Ge8e2] } 36. Rxg3
+{ Winning material and securing a winning position. [%csl Gg3][%cal Gd3g3] } *
+
+
+
+[Event "Chapter 17: Stalemate Motifs - Lichess Exercise 08"]
+[Site "https://lichess.org/training/03Myn"]
+[Date "2026.10.11"]
+[Round "17.58"]
+[White "White to move"]
+[Black "Puzzle #03Myn"]
+[Result "*"]
+[FEN "6k1/5pp1/p2p3p/2bN4/2p1rP2/P6K/1P1Q2R1/5q2 w - - 0 46"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "17"]
+[Section "Lichess Exercises"]
+[PuzzleId "03Myn"]
+[PuzzleRating "1439"]
+[Difficulty "★★"]
+[Themes "advantage defensiveMove endgame long pin"]
+
+{ Lichess Tactical Exercise #8
+
+Puzzle ID: 03Myn
+Difficulty Rating: 1439 (★★)
+Themes: advantage defensiveMove endgame long pin
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gd5,Gf6][%cal Gd5f6] }
+46. Nf6+ { Forcing check! [%csl Gf6][%cal Gd5f6] } 46... Kf8
+{ [%csl Gf8][%cal Gg8f8] } 47. Nxe4 { [%csl Ge4][%cal Gf6e4] } 47... Qf3+
+{ Forcing check! [%csl Gf3][%cal Gf1f3] } 48. Ng3
+{ Winning material and securing a winning position. [%csl Gg3][%cal Ge4g3] } *
+
+
+
+[Event "Chapter 17: Stalemate Motifs - Lichess Exercise 09"]
+[Site "https://lichess.org/training/039rW"]
+[Date "2026.10.11"]
+[Round "17.59"]
+[White "Black to move"]
+[Black "Puzzle #039rW"]
+[Result "*"]
+[FEN "8/6k1/8/1K4pP/1R5r/P7/1P6/8 b - - 0 45"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "17"]
+[Section "Lichess Exercises"]
+[PuzzleId "039rW"]
+[PuzzleRating "1595"]
+[Difficulty "★★"]
+[Themes "crushing defensiveMove endgame rookEndgame short"]
+
+{ Lichess Tactical Exercise #9
+
+Puzzle ID: 039rW
+Difficulty Rating: 1595 (★★)
+Themes: crushing defensiveMove endgame rookEndgame short
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gh4,Gb4][%cal Gh4b4] }
+45... Rxb4+ { Forcing check! [%csl Gb4][%cal Gh4b4] } 46. Kxb4
+{ [%csl Gb4][%cal Gb5b4] } 46... g4
+{ Winning material and securing a winning position. [%csl Gg4][%cal Gg5g4] } *
+
+
+
+[Event "Chapter 17: Stalemate Motifs - Lichess Exercise 10"]
+[Site "https://lichess.org/training/02LQB"]
+[Date "2026.10.11"]
+[Round "17.60"]
+[White "White to move"]
+[Black "Puzzle #02LQB"]
+[Result "*"]
+[FEN "r5k1/5pp1/7p/r1Q5/7P/8/3q1PP1/R2R2K1 w - - 0 27"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "17"]
+[Section "Lichess Exercises"]
+[PuzzleId "02LQB"]
+[PuzzleRating "1625"]
+[Difficulty "★★"]
+[Themes "crushing defensiveMove endgame short"]
+
+{ Lichess Tactical Exercise #10
+
+Puzzle ID: 02LQB
+Difficulty Rating: 1625 (★★)
+Themes: crushing defensiveMove endgame short
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gd1,Gd2][%cal Gd1d2] }
+27. Rxd2 { [%csl Gd2][%cal Gd1d2] } 27... Rxa1+
+{ Forcing check! [%csl Ga1][%cal Ga5a1] } 28. Kh2
+{ Winning material and securing a winning position. [%csl Gh2][%cal Gg1h2] } *
+
+
+
+[Event "Chapter 17: Stalemate Motifs - Lichess Exercise 11"]
+[Site "https://lichess.org/training/037qV"]
+[Date "2026.10.11"]
+[Round "17.61"]
+[White "White to move"]
+[Black "Puzzle #037qV"]
+[Result "*"]
+[FEN "7k/6p1/2p3qp/1pQpP3/3Pp3/7P/r3BPPK/8 w - - 6 43"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "17"]
+[Section "Lichess Exercises"]
+[PuzzleId "037qV"]
+[PuzzleRating "1638"]
+[Difficulty "★★"]
+[Themes "advantage defensiveMove endgame short"]
+
+{ Lichess Tactical Exercise #11
+
+Puzzle ID: 037qV
+Difficulty Rating: 1638 (★★)
+Themes: advantage defensiveMove endgame short
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gc5,Gf8][%cal Gc5f8] }
+43. Qf8+ { Forcing check! [%csl Gf8][%cal Gc5f8] } 43... Kh7
+{ [%csl Gh7][%cal Gh8h7] } 44. Bg4
+{ Winning material and securing a winning position. [%csl Gg4][%cal Ge2g4] } *
+
+
+
+[Event "Chapter 17: Stalemate Motifs - Lichess Exercise 12"]
+[Site "https://lichess.org/training/00XZR"]
+[Date "2026.10.11"]
+[Round "17.62"]
+[White "White to move"]
+[Black "Puzzle #00XZR"]
+[Result "*"]
+[FEN "8/2p5/p1n5/1pP1p2k/1P1p4/P2P3q/5P2/R4KR1 w - - 0 35"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "17"]
+[Section "Lichess Exercises"]
+[PuzzleId "00XZR"]
+[PuzzleRating "1641"]
+[Difficulty "★★"]
+[Themes "crushing defensiveMove endgame long pin"]
+
+{ Lichess Tactical Exercise #12
+
+Puzzle ID: 00XZR
+Difficulty Rating: 1641 (★★)
+Themes: crushing defensiveMove endgame long pin
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gf1,Ge2][%cal Gf1e2] }
+35. Ke2 { [%csl Ge2][%cal Gf1e2] } 35... e4 { [%csl Ge4][%cal Ge5e4] } 36. Rh1
+{ [%csl Gh1][%cal Gg1h1] } 36... exd3+
+{ Forcing check! [%csl Gd3][%cal Ge4d3] } 37. Kd2
+{ Winning material and securing a winning position. [%csl Gd2][%cal Ge2d2] } *
+
+
+
+[Event "Chapter 17: Stalemate Motifs - Lichess Exercise 13"]
+[Site "https://lichess.org/training/04acU"]
+[Date "2026.10.11"]
+[Round "17.63"]
+[White "White to move"]
+[Black "Puzzle #04acU"]
+[Result "*"]
+[FEN "2r5/3n2k1/1R3p2/p2p4/2bP4/2P5/2B2KPP/8 w - - 4 32"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "17"]
+[Section "Lichess Exercises"]
+[PuzzleId "04acU"]
+[PuzzleRating "1755"]
+[Difficulty "★★★"]
+[Themes "endgame equality pin short"]
+
+{ Lichess Tactical Exercise #13
+
+Puzzle ID: 04acU
+Difficulty Rating: 1755 (★★★)
+Themes: endgame equality pin short
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gb6,Gb7][%cal Gb6b7] }
+32. Rb7 { [%csl Gb7][%cal Gb6b7] } 32... Rb8 { [%csl Gb8][%cal Gc8b8] } 33.
+Rxd7+ { Decisive check winning overwhelming material! [%csl Gd7][%cal Gb7d7] }
+*
+
+
+
+[Event "Chapter 17: Stalemate Motifs - Lichess Exercise 14"]
+[Site "https://lichess.org/training/01aSR"]
+[Date "2026.10.11"]
+[Round "17.64"]
+[White "White to move"]
+[Black "Puzzle #01aSR"]
+[Result "*"]
+[FEN "8/1p2qkpQ/p2p2rp/3Pp3/7P/3R4/PPr2P2/5RK1 w - - 2 27"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "17"]
+[Section "Lichess Exercises"]
+[PuzzleId "01aSR"]
+[PuzzleRating "1758"]
+[Difficulty "★★★"]
+[Themes "crushing defensiveMove endgame long"]
+
+{ Lichess Tactical Exercise #14
+
+Puzzle ID: 01aSR
+Difficulty Rating: 1758 (★★★)
+Themes: crushing defensiveMove endgame long
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gd3,Gg3][%cal Gd3g3] }
+27. Rg3 { [%csl Gg3][%cal Gd3g3] } 27... Qf6 { [%csl Gf6][%cal Ge7f6] } 28. h5
+{ [%csl Gh5][%cal Gh4h5] } 28... Rg5 { [%csl Gg5][%cal Gg6g5] } 29. Qxc2
+{ Winning material and securing a winning position. [%csl Gc2][%cal Gh7c2] } *
+
+
+
+[Event "Chapter 17: Stalemate Motifs - Lichess Exercise 15"]
+[Site "https://lichess.org/training/01p79"]
+[Date "2026.10.11"]
+[Round "17.65"]
+[White "White to move"]
+[Black "Puzzle #01p79"]
+[Result "*"]
+[FEN "6k1/p1q3b1/2p3QR/3p4/5r2/4PK2/Pr6/6R1 w - - 0 29"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "17"]
+[Section "Lichess Exercises"]
+[PuzzleId "01p79"]
+[PuzzleRating "1774"]
+[Difficulty "★★★"]
+[Themes "crushing defensiveMove long middlegame pin"]
+
+{ Lichess Tactical Exercise #15
+
+Puzzle ID: 01p79
+Difficulty Rating: 1774 (★★★)
+Themes: crushing defensiveMove long middlegame pin
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Ge3,Gf4][%cal Ge3f4] }
+29. exf4 { [%csl Gf4][%cal Ge3f4] } 29... Rf2+
+{ Forcing check! [%csl Gf2][%cal Gb2f2] } 30. Kxf2 { [%csl Gf2][%cal Gf3f2] }
+30... Qxf4+ { Forcing check! [%csl Gf4][%cal Gc7f4] } 31. Ke2
+{ Winning material and securing a winning position. [%csl Ge2][%cal Gf2e2] } *
+
+
+
+[Event "Chapter 17: Stalemate Motifs - Lichess Exercise 16"]
+[Site "https://lichess.org/training/01Uzs"]
+[Date "2026.10.11"]
+[Round "17.66"]
+[White "White to move"]
+[Black "Puzzle #01Uzs"]
+[Result "*"]
+[FEN "rnbqk2r/ppp2ppp/3bp3/8/4n3/1BN5/PPPP2PP/R1BQK1NR w KQkq - 0 7"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "17"]
+[Section "Lichess Exercises"]
+[PuzzleId "01Uzs"]
+[PuzzleRating "1847"]
+[Difficulty "★★★"]
+[Themes "advantage defensiveMove hangingPiece master opening short"]
+
+{ Lichess Tactical Exercise #16
+
+Puzzle ID: 01Uzs
+Difficulty Rating: 1847 (★★★)
+Themes: advantage defensiveMove hangingPiece master opening short
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gc3,Ge4][%cal Gc3e4] }
+7. Nxe4 { [%csl Ge4][%cal Gc3e4] } 7... Qh4+
+{ Forcing check! [%csl Gh4][%cal Gd8h4] } 8. Nf2
+{ Winning material and securing a winning position. [%csl Gf2][%cal Ge4f2] } *
+
+
+
+[Event "Chapter 17: Stalemate Motifs - Lichess Exercise 17"]
+[Site "https://lichess.org/training/00nAo"]
+[Date "2026.10.11"]
+[Round "17.67"]
+[White "Black to move"]
+[Black "Puzzle #00nAo"]
+[Result "*"]
+[FEN "8/p2k4/2p5/8/Q7/2BK1p2/PP3q2/8 b - - 1 40"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "17"]
+[Section "Lichess Exercises"]
+[PuzzleId "00nAo"]
+[PuzzleRating "1911"]
+[Difficulty "★★★"]
+[Themes "advancedPawn crushing defensiveMove endgame long"]
+
+{ Lichess Tactical Exercise #17
+
+Puzzle ID: 00nAo
+Difficulty Rating: 1911 (★★★)
+Themes: advancedPawn crushing defensiveMove endgame long
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gf2,Ge2][%cal Gf2e2] }
+40... Qe2+ { Forcing check! [%csl Ge2][%cal Gf2e2] } 41. Kd4
+{ [%csl Gd4][%cal Gd3d4] } 41... f2 { [%csl Gf2][%cal Gf3f2] } 42. Qxa7+
+{ Forcing check! [%csl Ga7][%cal Ga4a7] } 42... Ke6
+{ Winning material and securing a winning position. [%csl Ge6][%cal Gd7e6] } *
+
+
+
+[Event "Chapter 17: Stalemate Motifs - Lichess Exercise 18"]
+[Site "https://lichess.org/training/038pq"]
+[Date "2026.10.11"]
+[Round "17.68"]
+[White "Black to move"]
+[Black "Puzzle #038pq"]
+[Result "*"]
+[FEN "8/8/1kn5/ppRP4/4K3/P7/8/8 b - - 0 47"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "17"]
+[Section "Lichess Exercises"]
+[PuzzleId "038pq"]
+[PuzzleRating "1918"]
+[Difficulty "★★★"]
+[Themes "crushing defensiveMove endgame long"]
+
+{ Lichess Tactical Exercise #18
+
+Puzzle ID: 038pq
+Difficulty Rating: 1918 (★★★)
+Themes: crushing defensiveMove endgame long
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gb6,Gc5][%cal Gb6c5] }
+47... Kxc5 { [%csl Gc5][%cal Gb6c5] } 48. dxc6 { [%csl Gc6][%cal Gd5c6] } 48...
+Kxc6 { [%csl Gc6][%cal Gc5c6] } 49. Kd4 { [%csl Gd4][%cal Ge4d4] } 49... Kd6
+{ Winning material and securing a winning position. [%csl Gd6][%cal Gc6d6] } *
+
+
+
+[Event "Chapter 17: Stalemate Motifs - Lichess Exercise 19"]
+[Site "https://lichess.org/training/01VB3"]
+[Date "2026.10.11"]
+[Round "17.69"]
+[White "Black to move"]
+[Black "Puzzle #01VB3"]
+[Result "*"]
+[FEN "8/4B3/2k5/2P1Kp2/3P1Pp1/4n3/8/8 b - - 0 45"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "17"]
+[Section "Lichess Exercises"]
+[PuzzleId "01VB3"]
+[PuzzleRating "2211"]
+[Difficulty "★★★"]
+[Themes "crushing defensiveMove endgame short"]
+
+{ Lichess Tactical Exercise #19
+
+Puzzle ID: 01VB3
+Difficulty Rating: 2211 (★★★)
+Themes: crushing defensiveMove endgame short
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gg4,Gg3][%cal Gg4g3] }
+45... g3 { [%csl Gg3][%cal Gg4g3] } 46. d5+
+{ Forcing check! [%csl Gd5][%cal Gd4d5] } 46... Kd7
+{ Winning material and securing a winning position. [%csl Gd7][%cal Gc6d7] } *
+
+
+
+[Event "Chapter 17: Stalemate Motifs - Lichess Exercise 20"]
+[Site "https://lichess.org/training/01QvL"]
+[Date "2026.10.11"]
+[Round "17.70"]
+[White "Black to move"]
+[Black "Puzzle #01QvL"]
+[Result "*"]
+[FEN "1R6/2k2N2/5Pp1/3P2Pp/r3PK2/8/6b1/8 b - - 0 46"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "17"]
+[Section "Lichess Exercises"]
+[PuzzleId "01QvL"]
+[PuzzleRating "2228"]
+[Difficulty "★★★"]
+[Themes "crushing defensiveMove endgame veryLong"]
+
+{ Lichess Tactical Exercise #20
+
+Puzzle ID: 01QvL
+Difficulty Rating: 2228 (★★★)
+Themes: crushing defensiveMove endgame veryLong
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Ga4,Ge4][%cal Ga4e4] }
+46... Rxe4+ { Forcing check! [%csl Ge4][%cal Ga4e4] } 47. Kg3
+{ [%csl Gg3][%cal Gf4g3] } 47... Rg4+ { Forcing check! [%csl Gg4][%cal Ge4g4] }
+48. Kf2 { [%csl Gf2][%cal Gg3f2] } 48... Kxb8 { [%csl Gb8][%cal Gc7b8] } 49. d6
+{ [%csl Gd6][%cal Gd5d6] } 49... Bc6
+{ Winning material and securing a winning position. [%csl Gc6][%cal Gg2c6] } *
+
+
+
+[Event "Chapter 17: Stalemate Motifs - Lichess Exercise 21"]
+[Site "https://lichess.org/training/01NGp"]
+[Date "2026.10.11"]
+[Round "17.71"]
+[White "Black to move"]
+[Black "Puzzle #01NGp"]
+[Result "*"]
+[FEN "8/4k3/4p3/4b1p1/6P1/6p1/p1NN2K1/8 b - - 3 47"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "17"]
+[Section "Lichess Exercises"]
+[PuzzleId "01NGp"]
+[PuzzleRating "2296"]
+[Difficulty "★★★"]
+[Themes "advantage defensiveMove endgame master masterVsMaster short"]
+
+{ Lichess Tactical Exercise #21
+
+Puzzle ID: 01NGp
+Difficulty Rating: 2296 (★★★)
+Themes: advantage defensiveMove endgame master masterVsMaster short
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Ge7,Gd6][%cal Ge7d6] }
+47... Kd6 { [%csl Gd6][%cal Ge7d6] } 48. Nb3 { [%csl Gb3][%cal Gd2b3] } 48...
+Kd5
+{ Winning material and securing a winning position. [%csl Gd5][%cal Gd6d5] } *
+
+
+
+[Event "Chapter 17: Stalemate Motifs - Lichess Exercise 22"]
+[Site "https://lichess.org/training/01bzQ"]
+[Date "2026.10.11"]
+[Round "17.72"]
+[White "Black to move"]
+[Black "Puzzle #01bzQ"]
+[Result "*"]
+[FEN "8/pQ3pkp/4r3/2BNb1p1/8/1R4q1/P5P1/5K2 b - - 2 34"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "17"]
+[Section "Lichess Exercises"]
+[PuzzleId "01bzQ"]
+[PuzzleRating "2314"]
+[Difficulty "★★★"]
+[Themes "advantage clearance defensiveMove middlegame short"]
+
+{ Lichess Tactical Exercise #22
+
+Puzzle ID: 01bzQ
+Difficulty Rating: 2314 (★★★)
+Themes: advantage clearance defensiveMove middlegame short
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gg3,Gg4][%cal Gg3g4] }
+34... Qg4 { [%csl Gg4][%cal Gg3g4] } 35. Ne3 { [%csl Ge3][%cal Gd5e3] } 35...
+Bg3
+{ Winning material and securing a winning position. [%csl Gg3][%cal Ge5g3] } *
+
+
+
+[Event "Chapter 17: Stalemate Motifs - Lichess Exercise 23"]
+[Site "https://lichess.org/training/021J6"]
+[Date "2026.10.11"]
+[Round "17.73"]
+[White "Black to move"]
+[Black "Puzzle #021J6"]
+[Result "*"]
+[FEN "8/6p1/Pk5p/1B1n1P2/K7/8/7P/8 b - - 4 42"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "17"]
+[Section "Lichess Exercises"]
+[PuzzleId "021J6"]
+[PuzzleRating "2435"]
+[Difficulty "★★★"]
+[Themes "crushing defensiveMove deflection endgame long"]
+
+{ Lichess Tactical Exercise #23
+
+Puzzle ID: 021J6
+Difficulty Rating: 2435 (★★★)
+Themes: crushing defensiveMove deflection endgame long
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gd5,Gc3][%cal Gd5c3] }
+42... Nc3+ { Forcing check! [%csl Gc3][%cal Gd5c3] } 43. Kb3
+{ [%csl Gb3][%cal Ga4b3] } 43... Nxb5 { [%csl Gb5][%cal Gc3b5] } 44. Kc4
+{ [%csl Gc4][%cal Gb3c4] } 44... Kc6
+{ Winning material and securing a winning position. [%csl Gc6][%cal Gb6c6] } *
+
+
+
+[Event "Chapter 17: Stalemate Motifs - Lichess Exercise 24"]
+[Site "https://lichess.org/training/01YTQ"]
+[Date "2026.10.11"]
+[Round "17.74"]
+[White "Black to move"]
+[Black "Puzzle #01YTQ"]
+[Result "*"]
+[FEN "8/6p1/2k4p/p1r5/3K4/1PR2P1P/8/8 b - - 13 46"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "17"]
+[Section "Lichess Exercises"]
+[PuzzleId "01YTQ"]
+[PuzzleRating "2550"]
+[Difficulty "★★★"]
+[Themes "crushing defensiveMove endgame rookEndgame short"]
+
+{ Lichess Tactical Exercise #24
+
+Puzzle ID: 01YTQ
+Difficulty Rating: 2550 (★★★)
+Themes: crushing defensiveMove endgame rookEndgame short
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gc5,Gc3][%cal Gc5c3] }
+46... Rxc3 { [%csl Gc3][%cal Gc5c3] } 47. Kxc3 { [%csl Gc3][%cal Gd4c3] } 47...
+g5 { Winning material and securing a winning position. [%csl Gg5][%cal Gg7g5] }
+*
+
+
+

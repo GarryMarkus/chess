@@ -134,9 +134,19 @@ Every PGN game must adhere to the **Interactive Move Standard**:
 - **Color Inversion**:
   - *Problem:* Empty dark squares vs black pawns; outline pieces vs filled pieces.
   - *Fix:* MSE clustering ensures mathematically identical squares share the same label.
-- **Half-Empty Pages**:
-  - *Problem:* Large image blocks pushed to the next page leave ugly vertical gaps.
-  - *Fix:* Handled automatically via `\theoryblock` (floating figure) and `\flushbottom`, padded with educational "Coach's Notes".
+- **Half-Empty Pages & Excessive Vertical Gap Stretching (Flushbottom Distortion)**:
+  - *Problem:* Under `\flushbottom`, when a theory page lacks enough vertical content (e.g. only 1 diagram with brief commentary, or when Diagram 2 overflows to the next page leaving an orphaned diagram followed by `\clearpage`), LaTeX forcibly expands vertical rubber lengths (`\parskip`, `\itemsep`, `\topsep`, and section spacing) across the full 25.7cm page height. This generates jarring, ugly gaps between lines, paragraphs, and list items.
+  - *Strict Theory Page Budget Standard:*
+    1. **Page 1 Budget**: If Page 1 contains the chapter title, introductory text, and an enumerate list, it must accommodate exactly **TWO** diagrams (Diagram 1 and Diagram 2). To prevent Diagram 2 from spilling onto Page 2:
+       - Enforce tight list spacing: `\begin{enumerate}[noitemsep,topsep=2pt]` (globally configured via `\setlist` in `chess_macros.sty`).
+       - Keep introductory text to 2 concise paragraphs.
+       - Keep Diagram 1 move analysis concise (~6-10 lines).
+       - Never place a Coach's Note on Page 1 if there are 2 diagrams.
+    2. **Single-Diagram Page 1 Exception**: If Page 1 contains only **ONE** diagram (e.g. Chapter 14), it MUST contain an extensive master game text with ~8+ opening moves analyzed before the diagram to naturally fill the 25.7cm height. Never leave Page 1 with 1 short diagram and 2 brief paragraphs.
+    3. **Pages 2 and 3 Budget**: Must contain exactly **THREE** diagrams per page (or 2 diagrams with deep multi-move game annotations).
+    4. **Coach's Note Placement**: Coach's Notes belong strictly at the end of the theory section (bottom of Page 3 below the final diagram) where natural vertical space exists, or on pages with exactly 2 diagrams.
+    5. **No Blind `\clearpage`**: Never place a `\clearpage` that leaves an orphaned theory page with `fill_ratio < 0.58`.
+    6. **Automated Enforcement**: `tools/check_layout.py` automatically validates `fill_ratio >= 0.58` on all theory pages and fails if abnormal vertical gaps (> 45pt) occur.
 - **Hashtag Crashing**:
   - *Problem:* SAN notation outputs `#` for checkmate, throwing a fatal LaTeX error.
   - *Fix:* Regex substitute `#` to `\#` exclusively within LaTeX solution blocks.

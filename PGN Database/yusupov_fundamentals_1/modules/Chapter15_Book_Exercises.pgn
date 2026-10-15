@@ -1,0 +1,253 @@
+[Event "Exercise 15-1: Decisive Queen Hunt"]
+[Site "Leningrad 1925"]
+[Date "2008.??.??"]
+[Round "15.E01"]
+[White "Ljutov -- M. Botvinnik"]
+[Black "Exercise (2 points)"]
+[Result "0-1"]
+[FEN "8/p5kp/1p3p2/6p1/8/1P3QPK/P2N4/6q1 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "15"]
+[Section "Book Exercises"]
+[Topic "Decisive Queen Hunt"]
+[Points "2 points"]
+
+{ Ljutov – M. Botvinnik, Leningrad 1925 } 1... h5
+{ 1 point   But not  g4+??  Qxg4+. } 2. Qxh5
+{ g4  hxg4+  Qxg4  Qh1+  Kg3  Qe1+–+ } 2... Qh1+ 3. Kg4 Qd1+ 4. Nf3 Qd7#
+{ 1 point } 0-1
+
+
+
+[Event "Exercise 15-2: Back-Rank Deflection"]
+[Site "New York 1924"]
+[Date "2008.??.??"]
+[Round "15.E02"]
+[White "A. Alekhine -- Freyman"]
+[Black "Exercise (2 points)"]
+[Result "1-0"]
+[FEN "6k1/pr3ppp/1p3qn1/5NQ1/2p5/8/P4PPP/4R1K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "15"]
+[Section "Book Exercises"]
+[Topic "Back-Rank Deflection"]
+[Points "2 points"]
+
+{ A. Alekhine – Freyman, New York 1924 } 1. Re8+ { 1 point } 1... Nf8 2. Nh6+
+Qxh6 3. Rxf8+ Kxf8 4. Qd8# { 1 point } 1-0
+
+
+
+[Event "Exercise 15-3: Rook Deflection on d8"]
+[Site "Vienna 1907"]
+[Date "2008.??.??"]
+[Round "15.E03"]
+[White "O. Duras -- R. Spielmann"]
+[Black "Exercise (1 point)"]
+[Result "1-0"]
+[FEN "2k1r3/2p2pp1/1n6/N1q3Pp/Pn6/4B3/4QP1P/1K1R4 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "15"]
+[Section "Book Exercises"]
+[Topic "Rook Deflection on d8"]
+[Points "1 point"]
+
+{ O. Duras – R. Spielmann, Vienna 1907 } 1. Rd8+
+{ 1 point   Black resigned.   Rxd8   Or  Kxd8  Nb7++–  Bxc5+– } 1-0
+
+
+
+[Event "Exercise 15-4: Deflection and Pawn Promotion"]
+[Site "Barmen 1905"]
+[Date "2008.??.??"]
+[Round "15.E04"]
+[White "J. Mieses -- C. Von Bardeleben"]
+[Black "Exercise (2 points)"]
+[Result "1-0"]
+[FEN "k5r1/p4b2/2P5/5p2/3P1P2/4QBrq/P5P1/4R1K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "15"]
+[Section "Book Exercises"]
+[Topic "Deflection and Pawn Promotion"]
+[Points "2 points"]
+
+{ J. Mieses – C. Von Bardeleben, Barmen 1905 } 1. Qe8+
+{ 1 point   White can also play his moves in a different order:  c7+!  Rxf3  Qe8+!  Rxe8  Rxe8+  Kb7  c8Q++– 1 point.  The passive move   Re2  would be bad, due to either  Rxf3  Or Rxg2+ Bxg2 Rxg2+–+ }
+1... Rxe8 2. Rxe8+ Bxe8 3. c7+ Rxf3 4. c8=Q# { 1 point } 1-0
+
+
+
+[Event "Exercise 15-5: Rook Sacrifice on f1"]
+[Site "San Remo 1930"]
+[Date "2008.??.??"]
+[Round "15.E05"]
+[White "E. Bogoljubow -- Monticelli"]
+[Black "Exercise (2 points)"]
+[Result "0-1"]
+[FEN "2k2r2/2p5/1pq5/p1p1n3/P1P4B/1R4Pp/2Q1R3/6K1 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "15"]
+[Section "Book Exercises"]
+[Topic "Rook Sacrifice on f1"]
+[Points "2 points"]
+
+{ E. Bogoljubow – Monticelli, San Remo 1930 } 1... Rf1+
+{ But certainly not  Qh1+??  Kxh1  Rf1+  Kh2  Ng4+  , since White can capture on  h3! }
+2. Kxf1 Qh1+ 3. Kf2 Ng4# { 2 points } 0-1
+
+
+
+[Event "Exercise 15-6: Knight Deflection on g4"]
+[Site "Leipzig 1883"]
+[Date "2008.??.??"]
+[Round "15.E06"]
+[White "Riemann -- S. Tarrasch"]
+[Black "Exercise (2 points)"]
+[Result "0-1"]
+[FEN "6k1/ppp3pp/8/8/8/2Nqn1QP/PP4PK/5r1R b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "15"]
+[Section "Book Exercises"]
+[Topic "Knight Deflection on g4"]
+[Points "2 points"]
+
+{ Riemann – S. Tarrasch, Leipzig 1883 } 1... Ng4+
+{ 1 point   But not  Nd1??  Qxd3  Rxh1+  Kg3!. } 2. Qxg4
+{ hxg4  Rxh1+  Kxh1  Qxg3–+ } 2... Qd6+ 3. g3 { Or  Qg3  Rxh1+–+. } 3... Qd2+
+4. Ne2 { Qe2  also loses to  Rf2+–+. } 4... Rf2+ 5. Kg1 Qe1# { 1 point } 0-1
+
+
+
+[Event "Exercise 15-7: Decisive Bishop Clearance"]
+[Site "Neuchatel 1996"]
+[Date "2008.??.??"]
+[Round "15.E07"]
+[White "G. Siegel -- V. Mikhalevski"]
+[Black "Exercise (2 points)"]
+[Result "0-1"]
+[FEN "8/4bk1p/pQ4p1/1N1pB3/5PP1/4P1KP/2q5/8 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "15"]
+[Section "Book Exercises"]
+[Topic "Decisive Bishop Clearance"]
+[Points "2 points"]
+
+{ G. Siegel –V. Mikhalevski, Neuchatel 1996 } 1... Bh4+
+{ In the game White resigned, in view of } 2. Kxh4 { Or  Kf3  Qf2# } 2... Qf2+
+3. Kg5 h6+ 4. Kxh6 Qh4# { 1 point } 0-1
+
+
+
+[Event "Exercise 15-8: Queen Sacrifice for Discovered Check"]
+[Site "Nuremberg 1887"]
+[Date "2008.??.??"]
+[Round "15.E08"]
+[White "Eckart -- S. Tarrasch"]
+[Black "Exercise (1 point)"]
+[Result "0-1"]
+[FEN "6nr/pQ4pp/2Bk4/2b5/3r1pbq/2N5/PPP3PP/R1B2K1R b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "15"]
+[Section "Book Exercises"]
+[Topic "Queen Sacrifice for Discovered Check"]
+[Points "1 point"]
+
+{ Eckart – S. Tarrasch, Nuremberg 1887 } 1... Qf2+
+{ But not  Rd1+??  due to  Nxd1  , and  Qf2+?  is unfortunately not mate. } 2.
+Kxf2 Rd1+ { 1 point   Followed by mate. } 0-1
+
+
+
+[Event "Exercise 15-9: Smothered Mate Combination"]
+[Site "USSR 1982"]
+[Date "2008.??.??"]
+[Round "15.E09"]
+[White "Kratkovsky -- Lapshis"]
+[Black "Exercise (2 points)"]
+[Result "1-0"]
+[FEN "5b1k/6np/pq1p2p1/1pr1p3/4P1N1/PQ1P4/1P4PP/2R3K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "15"]
+[Section "Book Exercises"]
+[Topic "Smothered Mate Combination"]
+[Points "2 points"]
+
+{ Kratkovsky – Lapshis, USSR 1982 } 1. Qg8+
+{ Certainly not 'first'  Rxc5  , in view of  Qxc5+  - with check! } 1... Kxg8
+2. Nh6+ Kh8 3. Nf7+ { 2 points } 1-0
+
+
+
+[Event "Exercise 15-10: Rook Penetration on f7"]
+[Site "Copenhagen 2003"]
+[Date "2008.??.??"]
+[Round "15.E10"]
+[White "A. Yusupov -- M. Carlsen"]
+[Black "Exercise (2 points)"]
+[Result "1-0"]
+[FEN "2r1r3/1b1n2kp/1p2q1pN/p7/P1pPp1PB/2P1P2P/2Q5/2R2RK1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "15"]
+[Section "Book Exercises"]
+[Topic "Rook Penetration on f7"]
+[Points "2 points"]
+
+{ White – M. Carlsen, Politiken Cup, Copenhagen 2003 } 1. Rf7+ Kxh6
+{ If  Qxf7  Nxf7  Kxf7  , then  Rf1++–.  And if   Kh8  ,  then  Rxd7!  (1 point)  with the idea  Qxd7  Bf6++–. }
+2. g5+ Kh5 3. Rxh7# { 1 point } 1-0
+
+
+
+[Event "Exercise 15-11: Deflection Sacrifice on e7"]
+[Site "Kirov 1981"]
+[Date "2008.??.??"]
+[Round "15.E11"]
+[White "Nikonov -- Hardin"]
+[Black "Exercise (2 points)"]
+[Result "1-0"]
+[FEN "4r1k1/5ppn/6q1/pp2pN2/4P3/P6Q/1PP2P2/4K2R w K - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "15"]
+[Section "Book Exercises"]
+[Topic "Deflection Sacrifice on e7"]
+[Points "2 points"]
+
+{ Nikonov – Hardin, Kirov 1981 } 1. Ne7+ { 1 point } 1... Rxe7 2. Qc8+ Nf8
+{ Or  Re8  Qxe8+  Nf8  Qxe5+–. } 3. Qxf8+ Kxf8 4. Rh8# { 1 point } 1-0
+
+
+
+[Event "Exercise 15-12: Deflecting the Queen with 1...b6"]
+[Site "Stockholm 2002"]
+[Date "2008.??.??"]
+[Round "15.E12"]
+[White "Celander -- A. Yusupov"]
+[Black "Exercise (2 points)"]
+[Result "0-1"]
+[FEN "1k1q1b2/pp4p1/8/Q4b2/7r/4Pn2/PP1B1P1P/2RK3R b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "15"]
+[Section "Book Exercises"]
+[Topic "Deflecting the Queen with 1...b6"]
+[Points "2 points"]
+
+{ Celander – White, Rilton Cup, Stockholm 2002 } 1... b6
+{ 1 point   The queen cannot leave the a5-d2 diagonal!   Qxd2+  is not so strong, since White can put up a better defence in the endgame.   Only 1 point for  Qd6–+  (Or Qd7.) }
+2. Qc3 { Qxf5  Qxd2# } 2... Rc4
+{ -+  (1 point)   Another equally good move is  Bb4–+.   After  Rc4  White resigned, on account of  Qxc4  Qxd2#. }
+0-1
+
+
+

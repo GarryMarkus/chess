@@ -1,0 +1,156 @@
+[Event "Chapter 16: Queen Against Pawn - Central/Knight Pawn Technique (Example 1)"]
+[Site "Analysis"]
+[Date "2008.??.??"]
+[Round "16.01"]
+[White "Theoretical Endgame"]
+[Black "Theory Example"]
+[Result "1-0"]
+[FEN "K2Q4/8/8/8/8/8/3pk3/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "16"]
+[Section "Theory"]
+[Topic "Central/Knight Pawn Technique (Example 1)"]
+
+{ The winning method is simple: the queen gives checks or attacks the pawn, forcing the opposing king in front of it. Then the stronger side's king steps closer. }
+1. Qe8+ { Checking the king. } 1... Kf2 2. Qa4 { Pinning/attacking the pawn. }
+2... Ke2 3. Qe4+ { Driving the king. } 3... Kf2 4. Qd3 Ke1 5. Qe3+
+{ Forcing the king in front of the pawn. } 5... Kd1
+{ The pawn is blocked; now the white king advances. } 6. Kb7 Kc2 7. Qe4+ Kc1 8.
+Qc4+ Kb2 9. Qd3 Kc1 10. Qc3+ Kd1 11. Kc6 { The white king continues to march. }
+11... Ke2 12. Qc2 Ke1 13. Qe4+ Kf2 14. Qd3 Ke1 15. Qe3+ Kd1 16. Kd5 Kc2 17.
+Qe4+ Kc1 18. Qc4+ Kb1 19. Qd3+ Kc1 20. Qc3+ Kd1 21. Ke4 Ke2 22. Qe3+ Kd1 23.
+Kd3 { White captures the pawn next move with an easy win. } 1-0
+
+
+
+[Event "Chapter 16: Queen Against Pawn - Mating Resource (Example 2)"]
+[Site "Analysis"]
+[Date "2008.??.??"]
+[Round "16.02"]
+[White "Theoretical Endgame"]
+[Black "Theory Example"]
+[Result "1-0"]
+[FEN "8/8/8/8/3Q4/8/3pk3/7K w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "16"]
+[Section "Theory"]
+[Topic "Mating Resource (Example 2)"]
+
+{ When the defending king tries to escape stalemate tricks, the stronger side switches directly to a mating assault. }
+1. Qe4+ { Centralizing with check. } 1... Kf2 2. Qd3 Ke1 3. Qe3+ Kf1
+{ An unexpected resource: White cannot capture due to stalemate, but White plays for mate! }
+4. Qf3+ Ke1 5. Kg2 { Preparing Qf2#! } 5... d1=Q 6. Qf2# { Checkmate! } 1-0
+
+
+
+[Event "Chapter 16: Queen Against Pawn - Rook Pawn Technique (Example 3)"]
+[Site "Analysis"]
+[Date "1763.??.??"]
+[Round "16.03"]
+[White "G. Lolli"]
+[Black "Theoretical Endgame"]
+[Result "1-0"]
+[FEN "8/KQ6/8/8/8/8/p7/k7 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "16"]
+[Section "Theory"]
+[Topic "Rook Pawn Technique (Example 3)"]
+
+{ Against a rook pawn, the normal winning method does not work due to the corner stalemate defense. Lolli's classic technique shows how to breach the fortress. }
+1. Kb6 { The only winning path. Moving the queen leads to a draw. } 1... Kb2 2.
+Ka5+ { Discovered check! } 2... Kc1 3. Qh1+ Kb2 4. Qg2+ Kb1 5. Ka4
+{ Heading to b3! } 5... a1=Q+ 6. Kb3
+{ Diagram 16-4: Black cannot avert the impending checkmate. } 1-0
+
+
+
+[Event "Chapter 16: Queen Against Pawn - Bishop Pawn Stalemate Defense (Example 4)"]
+[Site "Analysis"]
+[Date "2008.??.??"]
+[Round "16.04"]
+[White "Theoretical Endgame"]
+[Black "Theory Example"]
+[Result "1/2-1/2"]
+[FEN "8/8/8/2QK4/8/8/1kp5/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "16"]
+[Section "Theory"]
+[Topic "Bishop Pawn Stalemate Defense (Example 4)"]
+
+{ With a bishop pawn on the 7th rank and the attacking king outside the winning zone, Black saves the draw with stalemate resources. }
+1. Qb4+ { Checking the black king. } 1... Ka2 2. Qd2 { Alternative try. } ( 2.
+Qc3 Kb1 3. Qb3+ Ka1 { The crucial stalemate defense! } 4. Qxc2
+{ Stalemate! Game drawn. } ) 2... Kb1 { Drawing easily. } 3. Qd3 Ka1
+{ Stalemate defense holds. } 1/2-1/2
+
+
+
+[Event "Chapter 16: Queen Against Pawn - Defending King on the Wrong Side (Example 5)"]
+[Site "Analysis"]
+[Date "2008.??.??"]
+[Round "16.05"]
+[White "Theoretical Endgame"]
+[Black "Theory Example"]
+[Result "1-0"]
+[FEN "8/8/8/2QK4/8/8/2pk4/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "16"]
+[Section "Theory"]
+[Topic "Defending King on the Wrong Side (Example 5)"]
+
+{ If the defending king is situated on the wrong side of the bishop pawn, the stalemate defense is unavailable and White wins. }
+1. Qd4+ { Driving the king. } 1... Ke2 2. Qc3 Kd1 3. Qd3+ Kc1
+{ Black has no stalemate resource here. } 4. Kc4
+{ White's king reaches the key square b3. } 4... Kb2 5. Qd2 Kb1 6. Kb3 c1=Q 7.
+Qa2# { Checkmate! } 1-0
+
+
+
+[Event "Chapter 16: Queen Against Pawn - Bishop Pawn Winning Method (Example 6)"]
+[Site "Analysis"]
+[Date "2008.??.??"]
+[Round "16.06"]
+[White "Theoretical Endgame"]
+[Black "Theory Example"]
+[Result "1-0"]
+[FEN "8/8/8/2Q5/8/8/2pk4/6K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "16"]
+[Section "Theory"]
+[Topic "Bishop Pawn Winning Method (Example 6)"]
+
+{ White exploits tempo and the open diagonal to force the black king into submission. }
+1. Qd4+ Ke2 { Trying the other side. } ( 1... Kc1 2. Qa1+ Kd2 3. Qb2 Kd1 4. Kf2
+Kd2 5. Qd4+ Kc1 6. Ke2 Kb1 7. Qb4+ Ka2 8. Kd2
+{ White controls all squares and wins the pawn. } ) 2. Qb2 Kd1 3. Kf2
+{ White wins effortlessly. } 1-0
+
+
+
+[Event "Chapter 16: Queen Against Pawn - Pawn on the 6th Rank (Example 7)"]
+[Site "Analysis"]
+[Date "1965.??.??"]
+[Round "16.07"]
+[White "I. Horowitz"]
+[Black "Theoretical Endgame"]
+[Result "1-0"]
+[FEN "8/6K1/7Q/8/8/2p5/1k6/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "16"]
+[Section "Theory"]
+[Topic "Pawn on the 6th Rank (Example 7)"]
+
+{ With the passed pawn on the 6th rank, the task is much simpler as no immediate stalemate threat exists. }
+1. Qf6 { Pinning the pawn on the long diagonal! } 1... Kb3 2. Qd4
+{ Centralizing the queen. } 2... c2 3. Qa1
+{ Blocking the pawn completely; White wins easily. } 1-0
+
+
+

@@ -1,0 +1,1221 @@
+[Event "Chapter 15: Combinations - Forcing Mating Attack (Example 1)"]
+[Site "Budapest"]
+[Date "2003.??.??"]
+[Round "15.01"]
+[White "N. Short"]
+[Black "C. Lutz"]
+[Result "1-0"]
+[FEN "3b1kr1/3p1p1R/q1rP4/3R2P1/4QP2/PK6/1P6/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "15"]
+[Section "Theory"]
+[Topic "Forcing Mating Attack (Example 1)"]
+
+{ A combination is a sequence of forcing moves with a specific goal, grounded in tactics. White calculates a decisive assault against the uncastled king. }
+1. Rxf7+ { Sacrificing the rook to expose the king! } 1... Kxf7 2. Qf5+
+{ Checking with decisive tempo. } 2... Ke8 { Defending on the back rank. } (
+2... Kg7 3. Qxd7+ { White recaptures with check. } 3... Be7
+{ Interposing the bishop. } ( 3... Kg6 4. Qe6+
+{ Black resigned. The mate cannot be averted. } 4... Kh5
+{ Trying to escape forward. } ( 4... Bf6 { Blocking with the bishop. } 5. Qf5+
+Kh5 6. Qh3+ Kg6 7. Qh6+ Kf7 8. Qxf6+ Ke8 9. Qe7# { Checkmate! } ) 5. Qh3+ Kg6
+6. Qh6+ Kf7 7. Rf5+ Ke8 8. Qe6+ { Checkmate! } ) 4. Qxe7+ Kh8 5. Qf6+ Rg7 6.
+Qf8+ Kh7 7. g6+ Kh6 8. Qh8+ Kxg6 9. Qh5+ { Driving the king into the open. }
+9... Kf6 10. Qf5# { Checkmate! } ) 3. Re5+ Be7 4. Rxe7+ Kd8 5. Qxd7#
+{ Forced checkmate. } 1-0
+
+
+
+[Event "Chapter 15: Combinations - Rook Sacrifice for Open File (Example 2)"]
+[Site "Budapest"]
+[Date "2003.??.??"]
+[Round "15.02"]
+[White "J. Polgar"]
+[Black "F. Berkes"]
+[Result "1-0"]
+[FEN "1r1q1r2/pbpnbpk1/1p2p1p1/6P1/3PBQP1/5N2/PPP2P2/2KR3R w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "15"]
+[Section "Theory"]
+[Topic "Rook Sacrifice for Open File (Example 2)"]
+
+{ White sacrifices a whole rook to bring the queen onto the open h-file with devastating tempo. }
+1. Rh7+ { The spectacular thematic sacrifice! } 1... Kxh7 2. Qh2+
+{ Transferring the queen with check. } 2... Kg7
+{ Remaining on the g-file is even worse. } ( 2... Kg8 3. Rh1
+{ Threatening Qh8# or Qh7#. Black must surrender the queen. } 3... Bxg5+ 4.
+Nxg5 Kg7 { Trying to flee. } ( 4... Qxg5+ 5. f4 Qxf4+ 6. Qxf4 Bxe4 7. Qxe4
+{ White wins with a decisive material and positional plus. } ) 5. Nxe6+
+{ Decisive breakthrough! } 5... fxe6 6. Qh7+ Kf6 7. g5+ Kxg5 8. Qh4#
+{ Checkmate! } ) 3. Qh6+ { Checkmate! } 1-0
+
+
+
+[Event "Chapter 15: Combinations - Stalemate Combination (Example 3)"]
+[Site "Correspondence"]
+[Date "1957.??.??"]
+[Round "15.03"]
+[White "Enit"]
+[Black "Effel"]
+[Result "1/2-1/2"]
+[FEN "1r4k1/R5p1/6Pp/5p2/5P2/3pnP1q/5Q2/6K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "15"]
+[Section "Theory"]
+[Topic "Stalemate Combination (Example 3)"]
+
+{ The goal of a combination is not solely mate; saving a lost game via stalemate is an equally beautiful objective. }
+1. Ra8 { Deflecting Black's rook! } 1... Rxa8 2. Qa2+
+{ Checking while forcing stalemate! } 2... Kf8 { Attempting to decline. } (
+2... Rxa2 { Stalemate! The white king has no legal moves. } ) 3. Qf7#
+{ Punishing checkmate. } 1/2-1/2
+
+
+
+[Event "Chapter 15: Combinations - Active Moves in Tactics (Example 4)"]
+[Site "Kemeri"]
+[Date "1937.??.??"]
+[Round "15.04"]
+[White "A. Alekhine"]
+[Black "V. Mikenas"]
+[Result "0-1"]
+[FEN "2rr2k1/1p2ppbp/6p1/pP1nPb2/4N1q1/P4NP1/1B2QP1P/R3R2K b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "15"]
+[Section "Theory"]
+[Topic "Active Moves in Tactics (Example 4)"]
+
+{ In a combination, calculate active moves first: checks, captures, and threats. Black missed the immediate combination in the game. }
+1... Rc2 { Attacking the queen and deflecting White's defensive piece! } 2.
+Qxc2 Qxf3+ { Decisive capture with check! } 3. Kg1 Bh3
+{ Unstoppable mate threat on g2. } 4. Nf6+ Nxf6 { Black wins immediately. } 0-1
+
+
+
+[Event "Chapter 15: Combinations - Checks Take Highest Priority (Example 5)"]
+[Site "Leningrad"]
+[Date "1951.??.??"]
+[Round "15.05"]
+[White "N. Krogius"]
+[Black "G. Lisitsin"]
+[Result "0-1"]
+[FEN "6k1/2r1q1n1/4pR1Q/p2pP1Pp/7P/1r6/1P6/1K3R2 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "15"]
+[Section "Theory"]
+[Topic "Checks Take Highest Priority (Example 5)"]
+
+{ Highest priority must always be given to checks when calculating attacking combinations. }
+1... Rxb2+ { Forcing the king out into the open! } 2. Kxb2 Qb4+ 3. Ka2
+{ Stepping to a2. } ( 3. Ka1 Qa3+ 4. Kb1 Rb7+ 5. Kc2 Rb2+ 6. Kc1 Qa1#
+{ Checkmate! } ) 3... Rc2+ 4. Ka1 Qb2# { Checkmate! } 0-1
+
+
+
+[Event "Chapter 15: Combinations - Attack and Demolition of King (Example 6)"]
+[Site "Ukrainian Ch"]
+[Date "1947.??.??"]
+[Round "15.06"]
+[White "Kofman"]
+[Black "Kotlerman"]
+[Result "1-0"]
+[FEN "7r/p1rbpk2/3q1p2/3P4/1p2QNPp/1P5P/P1P2R1K/4R3 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "15"]
+[Section "Theory"]
+[Topic "Attack and Demolition of King (Example 6)"]
+
+{ White demonstrates how active attacking moves overwhelm defensive coordinates. }
+1. Qg6+ Kf8 2. Re6
+{ An energetic interference and attack against the black queen! } 2... Bxe6
+{ Capturing the rook. } ( 2... Qc5 3. Rxf6+
+{ Demolishing the defensive pawn barrier! } 3... exf6 4. Qxf6+ Ke8
+{ Escaping toward the center. } ( 4... Kg8 5. Qg6+ Kf8 6. Ne6+ Ke7 7. Qf6+ Ke8
+{ Fleeing to e8. } ( 7... Kd6 8. Nf4+ Be6 9. Qxe6# { Checkmate! } ) 8. Ng7#
+{ Smothered checkmate! } ) 5. Qxh8+ { Winning the rook with check. } ) 3. dxe6
+{ Black cannot defend against mate on f7. } 1-0
+
+
+
+[Event "Chapter 15: Combinations - Pursuing the Attack (Example 7)"]
+[Site "Buenos Aires"]
+[Date "1927.??.??"]
+[Round "15.07"]
+[White "J. Capablanca"]
+[Black "A. Alekhine"]
+[Result "0-1"]
+[FEN "1R6/4qp1k/1p4p1/2p1r3/P2p3P/3Q2P1/1P3P2/6K1 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "15"]
+[Section "Theory"]
+[Topic "Pursuing the Attack (Example 7)"]
+
+{ Do not break off calculations prematurely when material is sacrificed. Follow the active moves to their conclusion. }
+1... Qc7 { Attacking the rook! } 2. Qb3 { Counterattacking the f7-pawn. } ( 2.
+Ra8 { Retreating the rook. } 2... Qc6
+{ Attacking the rook and preparing Re1+. } ) ( 2. Rf8 Kg7 3. Ra8 Re1+ 4. Kh2
+Qc6 { Creating a double attack on the a8-rook and mate on h1. } ) 2... Qxb8 3.
+Qxf7+ Kh6 { Black escapes all checks and remains a full rook ahead. } 0-1
+
+
+
+[Event "Chapter 15: Combinations - Pin and Skewer Decoy (Example 8)"]
+[Site "Moscow"]
+[Date "1936.??.??"]
+[Round "15.08"]
+[White "Em. Lasker"]
+[Black "V. Ragozin"]
+[Result "0-1"]
+[FEN "2r3k1/1q3p1p/p2R2p1/bp6/6P1/P6P/1PP2QP1/5BK1 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "15"]
+[Section "Theory"]
+[Topic "Pin and Skewer Decoy (Example 8)"]
+
+{ Ragozin coordinates his pieces to exploit tactical geometry against the white queen and rook. }
+1... Bc7 { Attacking the rook and clearing the a5-square. } 2. Rd7
+{ Countering with an attack on f7. } ( 2. Rf6 { Protecting b6. } 2... Bd8
+{ Retreating with tempo to reposition. } 3. Rd6 Be7 4. Rb6 Qxb6 5. Qxb6 Bc5+
+{ Decisive skewer winning the exchange and the game. } ) 2... Bb6
+{ Pinning the queen to the king! } 3. Rxb7 Bxf2+ 4. Kxf2 Rxc2+
+{ Winning decisively. } 0-1
+
+
+
+[Event "Exercise 15-1: Decisive Queen Hunt"]
+[Site "Leningrad 1925"]
+[Date "2008.??.??"]
+[Round "15.E01"]
+[White "Ljutov -- M. Botvinnik"]
+[Black "Exercise (2 points)"]
+[Result "0-1"]
+[FEN "8/p5kp/1p3p2/6p1/8/1P3QPK/P2N4/6q1 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "15"]
+[Section "Book Exercises"]
+[Topic "Decisive Queen Hunt"]
+[Points "2 points"]
+
+{ Ljutov – M. Botvinnik, Leningrad 1925 } 1... h5
+{ 1 point   But not  g4+??  Qxg4+. } 2. Qxh5
+{ g4  hxg4+  Qxg4  Qh1+  Kg3  Qe1+–+ } 2... Qh1+ 3. Kg4 Qd1+ 4. Nf3 Qd7#
+{ 1 point } 0-1
+
+
+
+[Event "Exercise 15-2: Back-Rank Deflection"]
+[Site "New York 1924"]
+[Date "2008.??.??"]
+[Round "15.E02"]
+[White "A. Alekhine -- Freyman"]
+[Black "Exercise (2 points)"]
+[Result "1-0"]
+[FEN "6k1/pr3ppp/1p3qn1/5NQ1/2p5/8/P4PPP/4R1K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "15"]
+[Section "Book Exercises"]
+[Topic "Back-Rank Deflection"]
+[Points "2 points"]
+
+{ A. Alekhine – Freyman, New York 1924 } 1. Re8+ { 1 point } 1... Nf8 2. Nh6+
+Qxh6 3. Rxf8+ Kxf8 4. Qd8# { 1 point } 1-0
+
+
+
+[Event "Exercise 15-3: Rook Deflection on d8"]
+[Site "Vienna 1907"]
+[Date "2008.??.??"]
+[Round "15.E03"]
+[White "O. Duras -- R. Spielmann"]
+[Black "Exercise (1 point)"]
+[Result "1-0"]
+[FEN "2k1r3/2p2pp1/1n6/N1q3Pp/Pn6/4B3/4QP1P/1K1R4 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "15"]
+[Section "Book Exercises"]
+[Topic "Rook Deflection on d8"]
+[Points "1 point"]
+
+{ O. Duras – R. Spielmann, Vienna 1907 } 1. Rd8+
+{ 1 point   Black resigned.   Rxd8   Or  Kxd8  Nb7++–  Bxc5+– } 1-0
+
+
+
+[Event "Exercise 15-4: Deflection and Pawn Promotion"]
+[Site "Barmen 1905"]
+[Date "2008.??.??"]
+[Round "15.E04"]
+[White "J. Mieses -- C. Von Bardeleben"]
+[Black "Exercise (2 points)"]
+[Result "1-0"]
+[FEN "k5r1/p4b2/2P5/5p2/3P1P2/4QBrq/P5P1/4R1K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "15"]
+[Section "Book Exercises"]
+[Topic "Deflection and Pawn Promotion"]
+[Points "2 points"]
+
+{ J. Mieses – C. Von Bardeleben, Barmen 1905 } 1. Qe8+
+{ 1 point   White can also play his moves in a different order:  c7+!  Rxf3  Qe8+!  Rxe8  Rxe8+  Kb7  c8Q++– 1 point.  The passive move   Re2  would be bad, due to either  Rxf3  Or Rxg2+ Bxg2 Rxg2+–+ }
+1... Rxe8 2. Rxe8+ Bxe8 3. c7+ Rxf3 4. c8=Q# { 1 point } 1-0
+
+
+
+[Event "Exercise 15-5: Rook Sacrifice on f1"]
+[Site "San Remo 1930"]
+[Date "2008.??.??"]
+[Round "15.E05"]
+[White "E. Bogoljubow -- Monticelli"]
+[Black "Exercise (2 points)"]
+[Result "0-1"]
+[FEN "2k2r2/2p5/1pq5/p1p1n3/P1P4B/1R4Pp/2Q1R3/6K1 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "15"]
+[Section "Book Exercises"]
+[Topic "Rook Sacrifice on f1"]
+[Points "2 points"]
+
+{ E. Bogoljubow – Monticelli, San Remo 1930 } 1... Rf1+
+{ But certainly not  Qh1+??  Kxh1  Rf1+  Kh2  Ng4+  , since White can capture on  h3! }
+2. Kxf1 Qh1+ 3. Kf2 Ng4# { 2 points } 0-1
+
+
+
+[Event "Exercise 15-6: Knight Deflection on g4"]
+[Site "Leipzig 1883"]
+[Date "2008.??.??"]
+[Round "15.E06"]
+[White "Riemann -- S. Tarrasch"]
+[Black "Exercise (2 points)"]
+[Result "0-1"]
+[FEN "6k1/ppp3pp/8/8/8/2Nqn1QP/PP4PK/5r1R b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "15"]
+[Section "Book Exercises"]
+[Topic "Knight Deflection on g4"]
+[Points "2 points"]
+
+{ Riemann – S. Tarrasch, Leipzig 1883 } 1... Ng4+
+{ 1 point   But not  Nd1??  Qxd3  Rxh1+  Kg3!. } 2. Qxg4
+{ hxg4  Rxh1+  Kxh1  Qxg3–+ } 2... Qd6+ 3. g3 { Or  Qg3  Rxh1+–+. } 3... Qd2+
+4. Ne2 { Qe2  also loses to  Rf2+–+. } 4... Rf2+ 5. Kg1 Qe1# { 1 point } 0-1
+
+
+
+[Event "Exercise 15-7: Decisive Bishop Clearance"]
+[Site "Neuchatel 1996"]
+[Date "2008.??.??"]
+[Round "15.E07"]
+[White "G. Siegel -- V. Mikhalevski"]
+[Black "Exercise (2 points)"]
+[Result "0-1"]
+[FEN "8/4bk1p/pQ4p1/1N1pB3/5PP1/4P1KP/2q5/8 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "15"]
+[Section "Book Exercises"]
+[Topic "Decisive Bishop Clearance"]
+[Points "2 points"]
+
+{ G. Siegel –V. Mikhalevski, Neuchatel 1996 } 1... Bh4+
+{ In the game White resigned, in view of } 2. Kxh4 { Or  Kf3  Qf2# } 2... Qf2+
+3. Kg5 h6+ 4. Kxh6 Qh4# { 1 point } 0-1
+
+
+
+[Event "Exercise 15-8: Queen Sacrifice for Discovered Check"]
+[Site "Nuremberg 1887"]
+[Date "2008.??.??"]
+[Round "15.E08"]
+[White "Eckart -- S. Tarrasch"]
+[Black "Exercise (1 point)"]
+[Result "0-1"]
+[FEN "6nr/pQ4pp/2Bk4/2b5/3r1pbq/2N5/PPP3PP/R1B2K1R b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "15"]
+[Section "Book Exercises"]
+[Topic "Queen Sacrifice for Discovered Check"]
+[Points "1 point"]
+
+{ Eckart – S. Tarrasch, Nuremberg 1887 } 1... Qf2+
+{ But not  Rd1+??  due to  Nxd1  , and  Qf2+?  is unfortunately not mate. } 2.
+Kxf2 Rd1+ { 1 point   Followed by mate. } 0-1
+
+
+
+[Event "Exercise 15-9: Smothered Mate Combination"]
+[Site "USSR 1982"]
+[Date "2008.??.??"]
+[Round "15.E09"]
+[White "Kratkovsky -- Lapshis"]
+[Black "Exercise (2 points)"]
+[Result "1-0"]
+[FEN "5b1k/6np/pq1p2p1/1pr1p3/4P1N1/PQ1P4/1P4PP/2R3K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "15"]
+[Section "Book Exercises"]
+[Topic "Smothered Mate Combination"]
+[Points "2 points"]
+
+{ Kratkovsky – Lapshis, USSR 1982 } 1. Qg8+
+{ Certainly not 'first'  Rxc5  , in view of  Qxc5+  - with check! } 1... Kxg8
+2. Nh6+ Kh8 3. Nf7+ { 2 points } 1-0
+
+
+
+[Event "Exercise 15-10: Rook Penetration on f7"]
+[Site "Copenhagen 2003"]
+[Date "2008.??.??"]
+[Round "15.E10"]
+[White "A. Yusupov -- M. Carlsen"]
+[Black "Exercise (2 points)"]
+[Result "1-0"]
+[FEN "2r1r3/1b1n2kp/1p2q1pN/p7/P1pPp1PB/2P1P2P/2Q5/2R2RK1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "15"]
+[Section "Book Exercises"]
+[Topic "Rook Penetration on f7"]
+[Points "2 points"]
+
+{ White – M. Carlsen, Politiken Cup, Copenhagen 2003 } 1. Rf7+ Kxh6
+{ If  Qxf7  Nxf7  Kxf7  , then  Rf1++–.  And if   Kh8  ,  then  Rxd7!  (1 point)  with the idea  Qxd7  Bf6++–. }
+2. g5+ Kh5 3. Rxh7# { 1 point } 1-0
+
+
+
+[Event "Exercise 15-11: Deflection Sacrifice on e7"]
+[Site "Kirov 1981"]
+[Date "2008.??.??"]
+[Round "15.E11"]
+[White "Nikonov -- Hardin"]
+[Black "Exercise (2 points)"]
+[Result "1-0"]
+[FEN "4r1k1/5ppn/6q1/pp2pN2/4P3/P6Q/1PP2P2/4K2R w K - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "15"]
+[Section "Book Exercises"]
+[Topic "Deflection Sacrifice on e7"]
+[Points "2 points"]
+
+{ Nikonov – Hardin, Kirov 1981 } 1. Ne7+ { 1 point } 1... Rxe7 2. Qc8+ Nf8
+{ Or  Re8  Qxe8+  Nf8  Qxe5+–. } 3. Qxf8+ Kxf8 4. Rh8# { 1 point } 1-0
+
+
+
+[Event "Exercise 15-12: Deflecting the Queen with 1...b6"]
+[Site "Stockholm 2002"]
+[Date "2008.??.??"]
+[Round "15.E12"]
+[White "Celander -- A. Yusupov"]
+[Black "Exercise (2 points)"]
+[Result "0-1"]
+[FEN "1k1q1b2/pp4p1/8/Q4b2/7r/4Pn2/PP1B1P1P/2RK3R b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "15"]
+[Section "Book Exercises"]
+[Topic "Deflecting the Queen with 1...b6"]
+[Points "2 points"]
+
+{ Celander – White, Rilton Cup, Stockholm 2002 } 1... b6
+{ 1 point   The queen cannot leave the a5-d2 diagonal!   Qxd2+  is not so strong, since White can put up a better defence in the endgame.   Only 1 point for  Qd6–+  (Or Qd7.) }
+2. Qc3 { Qxf5  Qxd2# } 2... Rc4
+{ -+  (1 point)   Another equally good move is  Bb4–+.   After  Rc4  White resigned, on account of  Qxc4  Qxd2#. }
+0-1
+
+
+
+[Event "Chapter 15: Combinations - Lichess Exercise 01"]
+[Site "https://lichess.org/training/023Pt"]
+[Date "2026.10.11"]
+[Round "15.51"]
+[White "Black to move"]
+[Black "Puzzle #023Pt"]
+[Result "*"]
+[FEN "4r2k/pp2r1p1/2p1qp1p/2P5/3P1P2/2Q5/2R2NPP/3R2K1 b - - 3 28"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "15"]
+[Section "Lichess Exercises"]
+[PuzzleId "023Pt"]
+[PuzzleRating "553"]
+[Difficulty "★"]
+[Themes "backRankMate long mate mateIn3 middlegame sacrifice"]
+
+{ Lichess Tactical Exercise #1
+
+Puzzle ID: 023Pt
+Difficulty Rating: 553 (★)
+Themes: backRankMate long mate mateIn3 middlegame sacrifice
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Ge6,Ge1,Rg1,Rf1,Rh1][%cal Ge6e1] }
+28... Qe1+ { Forcing check! [%csl Ge1][%cal Ge6e1] } 29. Rxe1
+{ [%csl Ge1][%cal Gd1e1] } 29... Rxe1+
+{ Forcing check! [%csl Ge1][%cal Ge7e1] } 30. Qxe1 { [%csl Ge1][%cal Gc3e1] }
+30... Rxe1# { Checkmate! The king has no escape. [%csl Ge1,Re1][%cal Ge8e1] } *
+
+
+
+[Event "Chapter 15: Combinations - Lichess Exercise 02"]
+[Site "https://lichess.org/training/00awK"]
+[Date "2026.10.11"]
+[Round "15.52"]
+[White "White to move"]
+[Black "Puzzle #00awK"]
+[Result "*"]
+[FEN "r6k/2p2Qpp/p7/4b3/8/8/1PP1KR2/2q5 w - - 1 25"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "15"]
+[Section "Lichess Exercises"]
+[PuzzleId "00awK"]
+[PuzzleRating "569"]
+[Difficulty "★"]
+[Themes "backRankMate endgame mate mateIn2 sacrifice short"]
+
+{ Lichess Tactical Exercise #2
+
+Puzzle ID: 00awK
+Difficulty Rating: 569 (★)
+Themes: backRankMate endgame mate mateIn2 sacrifice short
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gf7,Gf8,Rh8,Re8,Rg8][%cal Gf7f8] }
+25. Qf8+ { Forcing check! [%csl Gf8][%cal Gf7f8] } 25... Rxf8
+{ [%csl Gf8][%cal Ga8f8] } 26. Rxf8#
+{ Checkmate! The king has no escape. [%csl Gf8,Rf8][%cal Gf2f8] } *
+
+
+
+[Event "Chapter 15: Combinations - Lichess Exercise 03"]
+[Site "https://lichess.org/training/02zOY"]
+[Date "2026.10.11"]
+[Round "15.53"]
+[White "Black to move"]
+[Black "Puzzle #02zOY"]
+[Result "*"]
+[FEN "r4r1k/ppp3pp/1q1pQ3/3P2B1/4R3/8/PP3PPP/R5K1 b - - 0 23"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "15"]
+[Section "Lichess Exercises"]
+[PuzzleId "02zOY"]
+[PuzzleRating "852"]
+[Difficulty "★"]
+[Themes "backRankMate long mate mateIn3 middlegame sacrifice"]
+
+{ Lichess Tactical Exercise #3
+
+Puzzle ID: 02zOY
+Difficulty Rating: 852 (★)
+Themes: backRankMate long mate mateIn3 middlegame sacrifice
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gb6,Gf2,Rg1,Re1,Rf1,Rh1][%cal Gb6f2] }
+23... Qxf2+ { Forcing check! [%csl Gf2][%cal Gb6f2] } 24. Kh1
+{ [%csl Gh1][%cal Gg1h1] } 24... Qf1+ { Forcing check! [%csl Gf1][%cal Gf2f1] }
+25. Rxf1 { [%csl Gf1][%cal Ga1f1] } 25... Rxf1#
+{ Checkmate! The king has no escape. [%csl Gf1,Rf1][%cal Gf8f1] } *
+
+
+
+[Event "Chapter 15: Combinations - Lichess Exercise 04"]
+[Site "https://lichess.org/training/01IFU"]
+[Date "2026.10.11"]
+[Round "15.54"]
+[White "Black to move"]
+[Black "Puzzle #01IFU"]
+[Result "*"]
+[FEN "r1b2rk1/pp3pp1/3b3p/3Bn3/P4q2/2P4P/1P2NPP1/RN1Q1RK1 b - - 2 17"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "15"]
+[Section "Lichess Exercises"]
+[PuzzleId "01IFU"]
+[PuzzleRating "989"]
+[Difficulty "★"]
+[Themes "kingsideAttack mate mateIn2 opening sacrifice short"]
+
+{ Lichess Tactical Exercise #4
+
+Puzzle ID: 01IFU
+Difficulty Rating: 989 (★)
+Themes: kingsideAttack mate mateIn2 opening sacrifice short
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Ge5,Gf3,Rg1][%cal Ge5f3] }
+17... Nf3+ { Forcing check! [%csl Gf3][%cal Ge5f3] } 18. gxf3
+{ [%csl Gf3][%cal Gg2f3] } 18... Qh2#
+{ Checkmate! The king has no escape. [%csl Gh2,Rh2][%cal Gf4h2] } *
+
+
+
+[Event "Chapter 15: Combinations - Lichess Exercise 05"]
+[Site "https://lichess.org/training/00MDG"]
+[Date "2026.10.11"]
+[Round "15.55"]
+[White "White to move"]
+[Black "Puzzle #00MDG"]
+[Result "*"]
+[FEN "3r2k1/4ppnp/pp4p1/2p5/4q3/3rP3/P2P1QPP/3R1RK1 w - - 0 29"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "15"]
+[Section "Lichess Exercises"]
+[PuzzleId "00MDG"]
+[PuzzleRating "1054"]
+[Difficulty "★"]
+[Themes "backRankMate long mate mateIn3 middlegame sacrifice"]
+
+{ Lichess Tactical Exercise #5
+
+Puzzle ID: 00MDG
+Difficulty Rating: 1054 (★)
+Themes: backRankMate long mate mateIn3 middlegame sacrifice
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gf2,Gf7,Rg8,Re8,Rf8,Rh8][%cal Gf2f7] }
+29. Qxf7+ { Forcing check! [%csl Gf7][%cal Gf2f7] } 29... Kh8
+{ [%csl Gh8][%cal Gg8h8] } 30. Qf8+ { Forcing check! [%csl Gf8][%cal Gf7f8] }
+30... Rxf8 { [%csl Gf8][%cal Gd8f8] } 31. Rxf8#
+{ Checkmate! The king has no escape. [%csl Gf8,Rf8][%cal Gf1f8] } *
+
+
+
+[Event "Chapter 15: Combinations - Lichess Exercise 06"]
+[Site "https://lichess.org/training/02x4y"]
+[Date "2026.10.11"]
+[Round "15.56"]
+[White "White to move"]
+[Black "Puzzle #02x4y"]
+[Result "*"]
+[FEN "3r2k1/pp3pp1/2p1p2p/4P1q1/4B3/4PQ2/PPPr2PP/5R1K w - - 6 24"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "15"]
+[Section "Lichess Exercises"]
+[PuzzleId "02x4y"]
+[PuzzleRating "1075"]
+[Difficulty "★"]
+[Themes "endgame kingsideAttack long mate mateIn3 pillsburysMate sacrifice"]
+
+{ Lichess Tactical Exercise #6
+
+Puzzle ID: 02x4y
+Difficulty Rating: 1075 (★)
+Themes: endgame kingsideAttack long mate mateIn3 pillsburysMate sacrifice
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gf3,Gf7,Rg8][%cal Gf3f7] }
+24. Qxf7+ { Forcing check! [%csl Gf7][%cal Gf3f7] } 24... Kh8
+{ [%csl Gh8][%cal Gg8h8] } 25. Qf8+ { Forcing check! [%csl Gf8][%cal Gf7f8] }
+25... Rxf8 { [%csl Gf8][%cal Gd8f8] } 26. Rxf8#
+{ Checkmate! The king has no escape. [%csl Gf8,Rf8][%cal Gf1f8] } *
+
+
+
+[Event "Chapter 15: Combinations - Lichess Exercise 07"]
+[Site "https://lichess.org/training/01s5n"]
+[Date "2026.10.11"]
+[Round "15.57"]
+[White "Black to move"]
+[Black "Puzzle #01s5n"]
+[Result "*"]
+[FEN "3r4/p4ppk/2q4p/2NpPb2/1PPQ4/5P2/P6P/3R3K b - - 0 41"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "15"]
+[Section "Lichess Exercises"]
+[PuzzleId "01s5n"]
+[PuzzleRating "1102"]
+[Difficulty "★★"]
+[Themes "advantage discoveredAttack endgame pin sacrifice short"]
+
+{ Lichess Tactical Exercise #7
+
+Puzzle ID: 01s5n
+Difficulty Rating: 1102 (★★)
+Themes: advantage discoveredAttack endgame pin sacrifice short
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gd5,Gc4][%cal Gd5c4] }
+41... dxc4 { [%csl Gc4][%cal Gd5c4] } 42. Qxd8 { [%csl Gd8][%cal Gd4d8] } 42...
+Qxf3+ { Decisive check winning overwhelming material! [%csl Gf3][%cal Gc6f3] }
+*
+
+
+
+[Event "Chapter 15: Combinations - Lichess Exercise 08"]
+[Site "https://lichess.org/training/01Vrb"]
+[Date "2026.10.11"]
+[Round "15.58"]
+[White "Black to move"]
+[Black "Puzzle #01Vrb"]
+[Result "*"]
+[FEN "2k5/pp4pp/4pr2/2qp1n2/8/2PN2P1/PP4PP/R2Q1R1K b - - 3 20"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "15"]
+[Section "Lichess Exercises"]
+[PuzzleId "01Vrb"]
+[PuzzleRating "1199"]
+[Difficulty "★★"]
+[Themes "kingsideAttack long mate mateIn3 middlegame sacrifice"]
+
+{ Lichess Tactical Exercise #8
+
+Puzzle ID: 01Vrb
+Difficulty Rating: 1199 (★★)
+Themes: kingsideAttack long mate mateIn3 middlegame sacrifice
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gf5,Gg3,Rh1][%cal Gf5g3] }
+20... Nxg3+ { Forcing check! [%csl Gg3][%cal Gf5g3] } 21. hxg3
+{ [%csl Gg3][%cal Gh2g3] } 21... Rh6+ { Forcing check! [%csl Gh6][%cal Gf6h6] }
+22. Qh5 { [%csl Gh5][%cal Gd1h5] } 22... Rxh5#
+{ Checkmate! The king has no escape. [%csl Gh5,Rh5][%cal Gh6h5] } *
+
+
+
+[Event "Chapter 15: Combinations - Lichess Exercise 09"]
+[Site "https://lichess.org/training/029wQ"]
+[Date "2026.10.11"]
+[Round "15.59"]
+[White "White to move"]
+[Black "Puzzle #029wQ"]
+[Result "*"]
+[FEN "r7/pp1q3k/3p2p1/2pNb2p/2Pn1Q2/3P3P/PP4PN/R5K1 w - - 1 23"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "15"]
+[Section "Lichess Exercises"]
+[PuzzleId "029wQ"]
+[PuzzleRating "1519"]
+[Difficulty "★★"]
+[Themes "advantage fork long middlegame sacrifice"]
+
+{ Lichess Tactical Exercise #9
+
+Puzzle ID: 029wQ
+Difficulty Rating: 1519 (★★)
+Themes: advantage fork long middlegame sacrifice
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gf4,Ge5,Rh2,Rd4][%cal Gf4e5,Re5h2,Re5d4] }
+23. Qxe5 { [%csl Ge5][%cal Gf4e5] } 23... dxe5 { [%csl Ge5][%cal Gd6e5] } 24.
+Nf6+ { Forcing check! [%csl Gf6][%cal Gd5f6] } 24... Kh6
+{ [%csl Gh6][%cal Gh7h6] } 25. Nxd7
+{ Winning material and securing a winning position. [%csl Gd7][%cal Gf6d7] } *
+
+
+
+[Event "Chapter 15: Combinations - Lichess Exercise 10"]
+[Site "https://lichess.org/training/01Y67"]
+[Date "2026.10.11"]
+[Round "15.60"]
+[White "White to move"]
+[Black "Puzzle #01Y67"]
+[Result "*"]
+[FEN "3rr3/3q2pk/5b1p/pppB1b1Q/2P5/KP1n4/P4P2/2B3RR w - - 0 34"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "15"]
+[Section "Lichess Exercises"]
+[PuzzleId "01Y67"]
+[PuzzleRating "1614"]
+[Difficulty "★★"]
+[Themes "mate mateIn2 middlegame operaMate sacrifice short"]
+
+{ Lichess Tactical Exercise #10
+
+Puzzle ID: 01Y67
+Difficulty Rating: 1614 (★★)
+Themes: mate mateIn2 middlegame operaMate sacrifice short
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gh5,Gh6,Rh7][%cal Gh5h6] }
+34. Qxh6+ { Forcing check! [%csl Gh6][%cal Gh5h6] } 34... gxh6
+{ [%csl Gh6][%cal Gg7h6] } 35. Rxh6#
+{ Checkmate! The king has no escape. [%csl Gh6,Rh6][%cal Gh1h6] } *
+
+
+
+[Event "Chapter 15: Combinations - Lichess Exercise 11"]
+[Site "https://lichess.org/training/01hEk"]
+[Date "2026.10.11"]
+[Round "15.61"]
+[White "Black to move"]
+[Black "Puzzle #01hEk"]
+[Result "*"]
+[FEN "4r2r/p1p2kp1/2p2p2/2Qb4/8/2B3Nq/PPP2R1P/5RK1 b - - 11 30"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "15"]
+[Section "Lichess Exercises"]
+[PuzzleId "01hEk"]
+[PuzzleRating "1656"]
+[Difficulty "★★"]
+[Themes "clearance kingsideAttack mate mateIn2 middlegame operaMate sacrifice short"]
+
+{ Lichess Tactical Exercise #11
+
+Puzzle ID: 01hEk
+Difficulty Rating: 1656 (★★)
+Themes: clearance kingsideAttack mate mateIn2 middlegame operaMate sacrifice short
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gh3,Gg3,Rg1][%cal Gh3g3] }
+30... Qxg3+ { Forcing check! [%csl Gg3][%cal Gh3g3] } 31. hxg3
+{ [%csl Gg3][%cal Gh2g3] } 31... Rh1#
+{ Checkmate! The king has no escape. [%csl Gh1,Rh1][%cal Gh8h1] } *
+
+
+
+[Event "Chapter 15: Combinations - Lichess Exercise 12"]
+[Site "https://lichess.org/training/001XA"]
+[Date "2026.10.11"]
+[Round "15.62"]
+[White "White to move"]
+[Black "Puzzle #001XA"]
+[Result "*"]
+[FEN "2r2rk1/pbq1bppp/8/8/2p1N3/P1Bn2P1/2Q2PBP/1R3RK1 w - - 4 24"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "15"]
+[Section "Lichess Exercises"]
+[PuzzleId "001XA"]
+[PuzzleRating "1687"]
+[Difficulty "★★"]
+[Themes "crushing discoveredAttack long master middlegame sacrifice"]
+
+{ Lichess Tactical Exercise #12
+
+Puzzle ID: 001XA
+Difficulty Rating: 1687 (★★)
+Themes: crushing discoveredAttack long master middlegame sacrifice
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gb1,Gb7][%cal Gb1b7] }
+24. Rxb7 { [%csl Gb7][%cal Gb1b7] } 24... Qxb7 { [%csl Gb7][%cal Gc7b7] } 25.
+Nf6+ { Forcing check! [%csl Gf6][%cal Ge4f6] } 25... Bxf6
+{ [%csl Gf6][%cal Ge7f6] } 26. Bxb7
+{ Winning material and securing a winning position. [%csl Gb7][%cal Gg2b7] } *
+
+
+
+[Event "Chapter 15: Combinations - Lichess Exercise 13"]
+[Site "https://lichess.org/training/01faz"]
+[Date "2026.10.11"]
+[Round "15.63"]
+[White "White to move"]
+[Black "Puzzle #01faz"]
+[Result "*"]
+[FEN "3nrr1k/1ppR2p1/p6p/6NQ/2B2p1P/1P6/P1PK1PP1/7q w - - 0 23"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "15"]
+[Section "Lichess Exercises"]
+[PuzzleId "01faz"]
+[PuzzleRating "1810"]
+[Difficulty "★★★"]
+[Themes "kingsideAttack mate mateIn2 middlegame pillsburysMate sacrifice short"]
+
+{ Lichess Tactical Exercise #13
+
+Puzzle ID: 01faz
+Difficulty Rating: 1810 (★★★)
+Themes: kingsideAttack mate mateIn2 middlegame pillsburysMate sacrifice short
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gh5,Gh6,Rh8][%cal Gh5h6] }
+23. Qxh6+ { Forcing check! [%csl Gh6][%cal Gh5h6] } 23... gxh6
+{ [%csl Gh6][%cal Gg7h6] } 24. Rh7#
+{ Checkmate! The king has no escape. [%csl Gh7,Rh7][%cal Gd7h7] } *
+
+
+
+[Event "Chapter 15: Combinations - Lichess Exercise 14"]
+[Site "https://lichess.org/training/02LgW"]
+[Date "2026.10.11"]
+[Round "15.64"]
+[White "White to move"]
+[Black "Puzzle #02LgW"]
+[Result "*"]
+[FEN "2r5/p4k1p/1p4p1/2P1pp2/8/1P2K3/P4PPP/2R5 w - - 1 28"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "15"]
+[Section "Lichess Exercises"]
+[PuzzleId "02LgW"]
+[PuzzleRating "1908"]
+[Difficulty "★★★"]
+[Themes "advancedPawn crushing endgame master rookEndgame sacrifice short"]
+
+{ Lichess Tactical Exercise #14
+
+Puzzle ID: 02LgW
+Difficulty Rating: 1908 (★★★)
+Themes: advancedPawn crushing endgame master rookEndgame sacrifice short
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gc5,Gb6][%cal Gc5b6] }
+28. cxb6 { [%csl Gb6][%cal Gc5b6] } 28... Rxc1 { [%csl Gc1][%cal Gc8c1] } 29.
+b7 { Winning material and securing a winning position. [%csl Gb7][%cal Gb6b7] }
+*
+
+
+
+[Event "Chapter 15: Combinations - Lichess Exercise 15"]
+[Site "https://lichess.org/training/00H87"]
+[Date "2026.10.11"]
+[Round "15.65"]
+[White "White to move"]
+[Black "Puzzle #00H87"]
+[Result "*"]
+[FEN "6k1/4pp2/p5pB/2p4n/3pP1Q1/P2P2qP/1r4P1/5RK1 w - - 2 31"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "15"]
+[Section "Lichess Exercises"]
+[PuzzleId "00H87"]
+[PuzzleRating "1912"]
+[Difficulty "★★★"]
+[Themes "attraction crushing deflection endgame sacrifice skewer veryLong"]
+
+{ Lichess Tactical Exercise #15
+
+Puzzle ID: 00H87
+Difficulty Rating: 1912 (★★★)
+Themes: attraction crushing deflection endgame sacrifice skewer veryLong
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gg4,Gc8][%cal Gg4c8] }
+31. Qc8+ { Forcing check! [%csl Gc8][%cal Gg4c8] } 31... Kh7
+{ [%csl Gh7][%cal Gg8h7] } 32. Rxf7+ { Forcing check! [%csl Gf7][%cal Gf1f7] }
+32... Ng7 { [%csl Gg7][%cal Gh5g7] } 33. Rxg7+
+{ Forcing check! [%csl Gg7][%cal Gf7g7] } 33... Kxh6 { [%csl Gh6][%cal Gh7h6] }
+34. Qh8+ { Forcing check! [%csl Gh8][%cal Gc8h8] } 34... Kg5
+{ [%csl Gg5][%cal Gh6g5] } 35. Rxg6+ { Forcing check! [%csl Gg6][%cal Gg7g6] }
+35... Kxg6 { [%csl Gg6][%cal Gg5g6] } 36. Qg8+
+{ Forcing check! [%csl Gg8][%cal Gh8g8] } 36... Kf6 { [%csl Gf6][%cal Gg6f6] }
+37. Qxg3
+{ Winning material and securing a winning position. [%csl Gg3][%cal Gg8g3] } *
+
+
+
+[Event "Chapter 15: Combinations - Lichess Exercise 16"]
+[Site "https://lichess.org/training/03A1J"]
+[Date "2026.10.11"]
+[Round "15.66"]
+[White "White to move"]
+[Black "Puzzle #03A1J"]
+[Result "*"]
+[FEN "7k/1p1r2p1/p2P3p/2P5/P1P5/4B2P/1R4PK/4r3 w - - 3 38"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "15"]
+[Section "Lichess Exercises"]
+[PuzzleId "03A1J"]
+[PuzzleRating "2023"]
+[Difficulty "★★★"]
+[Themes "crushing endgame sacrifice short"]
+
+{ Lichess Tactical Exercise #16
+
+Puzzle ID: 03A1J
+Difficulty Rating: 2023 (★★★)
+Themes: crushing endgame sacrifice short
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gb2,Gb7][%cal Gb2b7] }
+38. Rxb7 { [%csl Gb7][%cal Gb2b7] } 38... Rxb7 { [%csl Gb7][%cal Gd7b7] } 39.
+c6 { Winning material and securing a winning position. [%csl Gc6][%cal Gc5c6] }
+*
+
+
+
+[Event "Chapter 15: Combinations - Lichess Exercise 17"]
+[Site "https://lichess.org/training/01OkZ"]
+[Date "2026.10.11"]
+[Round "15.67"]
+[White "White to move"]
+[Black "Puzzle #01OkZ"]
+[Result "*"]
+[FEN "8/8/8/p1p3P1/3k1N1P/6K1/8/3b4 w - - 0 43"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "15"]
+[Section "Lichess Exercises"]
+[PuzzleId "01OkZ"]
+[PuzzleRating "2171"]
+[Difficulty "★★★"]
+[Themes "crushing defensiveMove endgame master masterVsMaster quietMove sacrifice veryLong"]
+
+{ Lichess Tactical Exercise #17
+
+Puzzle ID: 01OkZ
+Difficulty Rating: 2171 (★★★)
+Themes: crushing defensiveMove endgame master masterVsMaster quietMove sacrifice veryLong
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gh4,Gh5][%cal Gh4h5] }
+43. h5 { [%csl Gh5][%cal Gh4h5] } 43... Ke5 { [%csl Ge5][%cal Gd4e5] } 44. h6
+{ [%csl Gh6][%cal Gh5h6] } 44... Bc2 { [%csl Gc2][%cal Gd1c2] } 45. Kg4
+{ [%csl Gg4][%cal Gg3g4] } 45... Bf5+ { Forcing check! [%csl Gf5][%cal Gc2f5] }
+46. Kh5 { [%csl Gh5][%cal Gg4h5] } 46... Kxf4 { [%csl Gf4][%cal Ge5f4] } 47. g6
+{ Winning material and securing a winning position. [%csl Gg6][%cal Gg5g6] } *
+
+
+
+[Event "Chapter 15: Combinations - Lichess Exercise 18"]
+[Site "https://lichess.org/training/019PB"]
+[Date "2026.10.11"]
+[Round "15.68"]
+[White "White to move"]
+[Black "Puzzle #019PB"]
+[Result "*"]
+[FEN "5rk1/5p1p/1qp2p2/p2pb2Q/P7/1r5P/4R1P1/4RN1K w - - 0 33"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "15"]
+[Section "Lichess Exercises"]
+[PuzzleId "019PB"]
+[PuzzleRating "2199"]
+[Difficulty "★★★"]
+[Themes "advantage long middlegame sacrifice"]
+
+{ Lichess Tactical Exercise #18
+
+Puzzle ID: 019PB
+Difficulty Rating: 2199 (★★★)
+Themes: advantage long middlegame sacrifice
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Ge2,Ge5][%cal Ge2e5] }
+33. Rxe5 { [%csl Ge5][%cal Ge2e5] } 33... fxe5 { [%csl Ge5][%cal Gf6e5] } 34.
+Qg5+ { Forcing check! [%csl Gg5][%cal Gh5g5] } 34... Kh8
+{ [%csl Gh8][%cal Gg8h8] } 35. Qf6+
+{ Decisive check winning overwhelming material! [%csl Gf6][%cal Gg5f6] } *
+
+
+
+[Event "Chapter 15: Combinations - Lichess Exercise 19"]
+[Site "https://lichess.org/training/01P1X"]
+[Date "2026.10.11"]
+[Round "15.69"]
+[White "Black to move"]
+[Black "Puzzle #01P1X"]
+[Result "*"]
+[FEN "r1b2rk1/pp2ppbp/5np1/2qP4/1n2P3/P1N2N2/1P1B1PPP/R2QKB1R b KQ - 0 11"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "15"]
+[Section "Lichess Exercises"]
+[PuzzleId "01P1X"]
+[PuzzleRating "2215"]
+[Difficulty "★★★"]
+[Themes "advantage fork long opening sacrifice"]
+
+{ Lichess Tactical Exercise #19
+
+Puzzle ID: 01P1X
+Difficulty Rating: 2215 (★★★)
+Themes: advantage fork long opening sacrifice
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gf6,Ge4,Rd2,Rf2][%cal Gf6e4,Re4d2,Re4f2] }
+11... Nxe4 { [%csl Ge4][%cal Gf6e4] } 12. Nxe4 { [%csl Ge4][%cal Gc3e4] } 12...
+Nc2+ { Forcing check! [%csl Gc2][%cal Gb4c2] } 13. Qxc2
+{ [%csl Gc2][%cal Gd1c2] } 13... Qxc2
+{ Winning material and securing a winning position. [%csl Gc2][%cal Gc5c2] } *
+
+
+
+[Event "Chapter 15: Combinations - Lichess Exercise 20"]
+[Site "https://lichess.org/training/038Be"]
+[Date "2026.10.11"]
+[Round "15.70"]
+[White "Black to move"]
+[Black "Puzzle #038Be"]
+[Result "*"]
+[FEN "2r2rk1/pb3ppp/1p2p3/3nNn2/3PR2q/P1N5/BP1Q1PPP/2R3K1 b - - 9 19"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "15"]
+[Section "Lichess Exercises"]
+[PuzzleId "038Be"]
+[PuzzleRating "2294"]
+[Difficulty "★★★"]
+[Themes "crushing long middlegame sacrifice"]
+
+{ Lichess Tactical Exercise #20
+
+Puzzle ID: 038Be
+Difficulty Rating: 2294 (★★★)
+Themes: crushing long middlegame sacrifice
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gd5,Gc3][%cal Gd5c3] }
+19... Nxc3 { [%csl Gc3][%cal Gd5c3] } 20. Rxh4 { [%csl Gh4][%cal Ge4h4] } 20...
+Ne2+ { Forcing check! [%csl Ge2][%cal Gc3e2] } 21. Kf1
+{ [%csl Gf1][%cal Gg1f1] } 21... Nxc1
+{ Winning material and securing a winning position. [%csl Gc1][%cal Ge2c1] } *
+
+
+
+[Event "Chapter 15: Combinations - Lichess Exercise 21"]
+[Site "https://lichess.org/training/02I9S"]
+[Date "2026.10.11"]
+[Round "15.71"]
+[White "White to move"]
+[Black "Puzzle #02I9S"]
+[Result "*"]
+[FEN "1r3rk1/3b1pp1/p1p2b1p/P1Pq4/1P1Np3/2Q1P1R1/1B3P1P/4K1R1 w - - 6 26"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "15"]
+[Section "Lichess Exercises"]
+[PuzzleId "02I9S"]
+[PuzzleRating "2511"]
+[Difficulty "★★★"]
+[Themes "crushing deflection kingsideAttack middlegame sacrifice veryLong"]
+
+{ Lichess Tactical Exercise #21
+
+Puzzle ID: 02I9S
+Difficulty Rating: 2511 (★★★)
+Themes: crushing deflection kingsideAttack middlegame sacrifice veryLong
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gg3,Gg7][%cal Gg3g7] }
+26. Rxg7+ { Forcing check! [%csl Gg7][%cal Gg3g7] } 26... Kh8
+{ [%csl Gh8][%cal Gg8h8] } 27. Nf5 { [%csl Gf5][%cal Gd4f5] } 27... Bxc3+
+{ Forcing check! [%csl Gc3][%cal Gf6c3] } 28. Bxc3 { [%csl Gc3][%cal Gb2c3] }
+28... f6 { [%csl Gf6][%cal Gf7f6] } 29. R7g6 { [%csl Gg6][%cal Gg7g6] } 29...
+Qxf5 { [%csl Gf5][%cal Gd5f5] } 30. Rxh6+
+{ Forcing check! [%csl Gh6][%cal Gg6h6] } 30... Qh7 { [%csl Gh7][%cal Gf5h7] }
+31. Rxf6 { [%csl Gf6][%cal Gh6f6] } 31... Rxf6 { [%csl Gf6][%cal Gf8f6] } 32.
+Bxf6+ { Decisive check winning overwhelming material! [%csl Gf6][%cal Gc3f6] }
+*
+
+
+
+[Event "Chapter 15: Combinations - Lichess Exercise 22"]
+[Site "https://lichess.org/training/00eYd"]
+[Date "2026.10.11"]
+[Round "15.72"]
+[White "White to move"]
+[Black "Puzzle #00eYd"]
+[Result "*"]
+[FEN "r4rk1/1pq2ppp/p2p2n1/3Bp3/4P1R1/P3QPR1/1P3P2/7K w - - 1 25"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "15"]
+[Section "Lichess Exercises"]
+[PuzzleId "00eYd"]
+[PuzzleRating "2645"]
+[Difficulty "★★★"]
+[Themes "advantage long master middlegame pin sacrifice"]
+
+{ Lichess Tactical Exercise #22
+
+Puzzle ID: 00eYd
+Difficulty Rating: 2645 (★★★)
+Themes: advantage long master middlegame pin sacrifice
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gg4,Gg6][%cal Gg4g6] }
+25. Rxg6 { [%csl Gg6][%cal Gg4g6] } 25... hxg6 { [%csl Gg6][%cal Gh7g6] } 26.
+Qg5 { [%csl Gg5][%cal Ge3g5] } 26... Qd8 { [%csl Gd8][%cal Gc7d8] } 27. Qxg6
+{ Winning material and securing a winning position. [%csl Gg6][%cal Gg5g6] } *
+
+
+
+[Event "Chapter 15: Combinations - Lichess Exercise 23"]
+[Site "https://lichess.org/training/03NIM"]
+[Date "2026.10.11"]
+[Round "15.73"]
+[White "Black to move"]
+[Black "Puzzle #03NIM"]
+[Result "*"]
+[FEN "r1b1r2k/pp2q3/2pp1NQP/6P1/1bP5/7N/P2P2P1/R2K1R2 b - - 0 21"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "15"]
+[Section "Lichess Exercises"]
+[PuzzleId "03NIM"]
+[PuzzleRating "2655"]
+[Difficulty "★★★"]
+[Themes "advantage fork middlegame sacrifice veryLong"]
+
+{ Lichess Tactical Exercise #23
+
+Puzzle ID: 03NIM
+Difficulty Rating: 2655 (★★★)
+Themes: advantage fork middlegame sacrifice veryLong
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Ge7,Ge2,Rd1,Rf1][%cal Ge7e2,Re2d1,Re2f1] }
+21... Qe2+ { Forcing check! [%csl Ge2][%cal Ge7e2] } 22. Kc2
+{ [%csl Gc2][%cal Gd1c2] } 22... Qxc4+
+{ Forcing check! [%csl Gc4][%cal Ge2c4] } 23. Kb2 { [%csl Gb2][%cal Gc2b2] }
+23... Bc3+ { Forcing check! [%csl Gc3][%cal Gb4c3] } 24. dxc3
+{ [%csl Gc3][%cal Gd2c3] } 24... Re2+
+{ Decisive check winning overwhelming material! [%csl Ge2][%cal Ge8e2] } *
+
+
+
+[Event "Chapter 15: Combinations - Lichess Exercise 24"]
+[Site "https://lichess.org/training/02gol"]
+[Date "2026.10.11"]
+[Round "15.74"]
+[White "White to move"]
+[Black "Puzzle #02gol"]
+[Result "*"]
+[FEN "4k3/1K3p2/4pPp1/1P2N2p/5P2/8/7P/1r6 w - - 11 47"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "15"]
+[Section "Lichess Exercises"]
+[PuzzleId "02gol"]
+[PuzzleRating "2753"]
+[Difficulty "★★★"]
+[Themes "advancedPawn crushing defensiveMove endgame promotion quietMove sacrifice veryLong"]
+
+{ Lichess Tactical Exercise #24
+
+Puzzle ID: 02gol
+Difficulty Rating: 2753 (★★★)
+Themes: advancedPawn crushing defensiveMove endgame promotion quietMove sacrifice veryLong
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gb5,Gb6][%cal Gb5b6] }
+47. b6 { [%csl Gb6][%cal Gb5b6] } 47... Rh1 { [%csl Gh1][%cal Gb1h1] } 48. Kc6
+{ [%csl Gc6][%cal Gb7c6] } 48... Rxh2 { [%csl Gh2][%cal Gh1h2] } 49. Nc4
+{ [%csl Gc4][%cal Ge5c4] } 49... Rc2 { [%csl Gc2][%cal Gh2c2] } 50. b7
+{ [%csl Gb7][%cal Gb6b7] } 50... Rxc4+
+{ Forcing check! [%csl Gc4][%cal Gc2c4] } 51. Kb5 { [%csl Gb5][%cal Gc6b5] }
+51... Kd7 { [%csl Gd7][%cal Ge8d7] } 52. b8=Q
+{ Winning material and securing a winning position. [%csl Gb8][%cal Gb7b8] } *
+
+
+

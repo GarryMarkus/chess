@@ -1,0 +1,192 @@
+[Event "Chapter 15: Combinations - Forcing Mating Attack (Example 1)"]
+[Site "Budapest"]
+[Date "2003.??.??"]
+[Round "15.01"]
+[White "N. Short"]
+[Black "C. Lutz"]
+[Result "1-0"]
+[FEN "3b1kr1/3p1p1R/q1rP4/3R2P1/4QP2/PK6/1P6/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "15"]
+[Section "Theory"]
+[Topic "Forcing Mating Attack (Example 1)"]
+
+{ A combination is a sequence of forcing moves with a specific goal, grounded in tactics. White calculates a decisive assault against the uncastled king. }
+1. Rxf7+ { Sacrificing the rook to expose the king! } 1... Kxf7 2. Qf5+
+{ Checking with decisive tempo. } 2... Ke8 { Defending on the back rank. } (
+2... Kg7 3. Qxd7+ { White recaptures with check. } 3... Be7
+{ Interposing the bishop. } ( 3... Kg6 4. Qe6+
+{ Black resigned. The mate cannot be averted. } 4... Kh5
+{ Trying to escape forward. } ( 4... Bf6 { Blocking with the bishop. } 5. Qf5+
+Kh5 6. Qh3+ Kg6 7. Qh6+ Kf7 8. Qxf6+ Ke8 9. Qe7# { Checkmate! } ) 5. Qh3+ Kg6
+6. Qh6+ Kf7 7. Rf5+ Ke8 8. Qe6+ { Checkmate! } ) 4. Qxe7+ Kh8 5. Qf6+ Rg7 6.
+Qf8+ Kh7 7. g6+ Kh6 8. Qh8+ Kxg6 9. Qh5+ { Driving the king into the open. }
+9... Kf6 10. Qf5# { Checkmate! } ) 3. Re5+ Be7 4. Rxe7+ Kd8 5. Qxd7#
+{ Forced checkmate. } 1-0
+
+
+
+[Event "Chapter 15: Combinations - Rook Sacrifice for Open File (Example 2)"]
+[Site "Budapest"]
+[Date "2003.??.??"]
+[Round "15.02"]
+[White "J. Polgar"]
+[Black "F. Berkes"]
+[Result "1-0"]
+[FEN "1r1q1r2/pbpnbpk1/1p2p1p1/6P1/3PBQP1/5N2/PPP2P2/2KR3R w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "15"]
+[Section "Theory"]
+[Topic "Rook Sacrifice for Open File (Example 2)"]
+
+{ White sacrifices a whole rook to bring the queen onto the open h-file with devastating tempo. }
+1. Rh7+ { The spectacular thematic sacrifice! } 1... Kxh7 2. Qh2+
+{ Transferring the queen with check. } 2... Kg7
+{ Remaining on the g-file is even worse. } ( 2... Kg8 3. Rh1
+{ Threatening Qh8# or Qh7#. Black must surrender the queen. } 3... Bxg5+ 4.
+Nxg5 Kg7 { Trying to flee. } ( 4... Qxg5+ 5. f4 Qxf4+ 6. Qxf4 Bxe4 7. Qxe4
+{ White wins with a decisive material and positional plus. } ) 5. Nxe6+
+{ Decisive breakthrough! } 5... fxe6 6. Qh7+ Kf6 7. g5+ Kxg5 8. Qh4#
+{ Checkmate! } ) 3. Qh6+ { Checkmate! } 1-0
+
+
+
+[Event "Chapter 15: Combinations - Stalemate Combination (Example 3)"]
+[Site "Correspondence"]
+[Date "1957.??.??"]
+[Round "15.03"]
+[White "Enit"]
+[Black "Effel"]
+[Result "1/2-1/2"]
+[FEN "1r4k1/R5p1/6Pp/5p2/5P2/3pnP1q/5Q2/6K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "15"]
+[Section "Theory"]
+[Topic "Stalemate Combination (Example 3)"]
+
+{ The goal of a combination is not solely mate; saving a lost game via stalemate is an equally beautiful objective. }
+1. Ra8 { Deflecting Black's rook! } 1... Rxa8 2. Qa2+
+{ Checking while forcing stalemate! } 2... Kf8 { Attempting to decline. } (
+2... Rxa2 { Stalemate! The white king has no legal moves. } ) 3. Qf7#
+{ Punishing checkmate. } 1/2-1/2
+
+
+
+[Event "Chapter 15: Combinations - Active Moves in Tactics (Example 4)"]
+[Site "Kemeri"]
+[Date "1937.??.??"]
+[Round "15.04"]
+[White "A. Alekhine"]
+[Black "V. Mikenas"]
+[Result "0-1"]
+[FEN "2rr2k1/1p2ppbp/6p1/pP1nPb2/4N1q1/P4NP1/1B2QP1P/R3R2K b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "15"]
+[Section "Theory"]
+[Topic "Active Moves in Tactics (Example 4)"]
+
+{ In a combination, calculate active moves first: checks, captures, and threats. Black missed the immediate combination in the game. }
+1... Rc2 { Attacking the queen and deflecting White's defensive piece! } 2.
+Qxc2 Qxf3+ { Decisive capture with check! } 3. Kg1 Bh3
+{ Unstoppable mate threat on g2. } 4. Nf6+ Nxf6 { Black wins immediately. } 0-1
+
+
+
+[Event "Chapter 15: Combinations - Checks Take Highest Priority (Example 5)"]
+[Site "Leningrad"]
+[Date "1951.??.??"]
+[Round "15.05"]
+[White "N. Krogius"]
+[Black "G. Lisitsin"]
+[Result "0-1"]
+[FEN "6k1/2r1q1n1/4pR1Q/p2pP1Pp/7P/1r6/1P6/1K3R2 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "15"]
+[Section "Theory"]
+[Topic "Checks Take Highest Priority (Example 5)"]
+
+{ Highest priority must always be given to checks when calculating attacking combinations. }
+1... Rxb2+ { Forcing the king out into the open! } 2. Kxb2 Qb4+ 3. Ka2
+{ Stepping to a2. } ( 3. Ka1 Qa3+ 4. Kb1 Rb7+ 5. Kc2 Rb2+ 6. Kc1 Qa1#
+{ Checkmate! } ) 3... Rc2+ 4. Ka1 Qb2# { Checkmate! } 0-1
+
+
+
+[Event "Chapter 15: Combinations - Attack and Demolition of King (Example 6)"]
+[Site "Ukrainian Ch"]
+[Date "1947.??.??"]
+[Round "15.06"]
+[White "Kofman"]
+[Black "Kotlerman"]
+[Result "1-0"]
+[FEN "7r/p1rbpk2/3q1p2/3P4/1p2QNPp/1P5P/P1P2R1K/4R3 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "15"]
+[Section "Theory"]
+[Topic "Attack and Demolition of King (Example 6)"]
+
+{ White demonstrates how active attacking moves overwhelm defensive coordinates. }
+1. Qg6+ Kf8 2. Re6
+{ An energetic interference and attack against the black queen! } 2... Bxe6
+{ Capturing the rook. } ( 2... Qc5 3. Rxf6+
+{ Demolishing the defensive pawn barrier! } 3... exf6 4. Qxf6+ Ke8
+{ Escaping toward the center. } ( 4... Kg8 5. Qg6+ Kf8 6. Ne6+ Ke7 7. Qf6+ Ke8
+{ Fleeing to e8. } ( 7... Kd6 8. Nf4+ Be6 9. Qxe6# { Checkmate! } ) 8. Ng7#
+{ Smothered checkmate! } ) 5. Qxh8+ { Winning the rook with check. } ) 3. dxe6
+{ Black cannot defend against mate on f7. } 1-0
+
+
+
+[Event "Chapter 15: Combinations - Pursuing the Attack (Example 7)"]
+[Site "Buenos Aires"]
+[Date "1927.??.??"]
+[Round "15.07"]
+[White "J. Capablanca"]
+[Black "A. Alekhine"]
+[Result "0-1"]
+[FEN "1R6/4qp1k/1p4p1/2p1r3/P2p3P/3Q2P1/1P3P2/6K1 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "15"]
+[Section "Theory"]
+[Topic "Pursuing the Attack (Example 7)"]
+
+{ Do not break off calculations prematurely when material is sacrificed. Follow the active moves to their conclusion. }
+1... Qc7 { Attacking the rook! } 2. Qb3 { Counterattacking the f7-pawn. } ( 2.
+Ra8 { Retreating the rook. } 2... Qc6
+{ Attacking the rook and preparing Re1+. } ) ( 2. Rf8 Kg7 3. Ra8 Re1+ 4. Kh2
+Qc6 { Creating a double attack on the a8-rook and mate on h1. } ) 2... Qxb8 3.
+Qxf7+ Kh6 { Black escapes all checks and remains a full rook ahead. } 0-1
+
+
+
+[Event "Chapter 15: Combinations - Pin and Skewer Decoy (Example 8)"]
+[Site "Moscow"]
+[Date "1936.??.??"]
+[Round "15.08"]
+[White "Em. Lasker"]
+[Black "V. Ragozin"]
+[Result "0-1"]
+[FEN "2r3k1/1q3p1p/p2R2p1/bp6/6P1/P6P/1PP2QP1/5BK1 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "15"]
+[Section "Theory"]
+[Topic "Pin and Skewer Decoy (Example 8)"]
+
+{ Ragozin coordinates his pieces to exploit tactical geometry against the white queen and rook. }
+1... Bc7 { Attacking the rook and clearing the a5-square. } 2. Rd7
+{ Countering with an attack on f7. } ( 2. Rf6 { Protecting b6. } 2... Bd8
+{ Retreating with tempo to reposition. } 3. Rd6 Be7 4. Rb6 Qxb6 5. Qxb6 Bc5+
+{ Decisive skewer winning the exchange and the game. } ) 2... Bb6
+{ Pinning the queen to the king! } 3. Rxb7 Bxf2+ 4. Kxf2 Rxc2+
+{ Winning decisively. } 0-1
+
+
+

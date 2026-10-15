@@ -16,7 +16,11 @@ chapters = [
     "Chapter11_The_pin.pgn",
     "Chapter12_The_double_attack.pgn",
     "Chapter13_Realizing_a_material_advantage.pgn",
-    "Chapter14_Open_files_and_outposts.pgn"
+    "Chapter14_Open_files_and_outposts.pgn",
+    "Chapter15_Combinations.pgn",
+    "Chapter16_Queen_against_pawn.pgn",
+    "Chapter17_Stalemate_motifs.pgn",
+    "Chapter18_Forced_variations.pgn"
 ]
 
 db_dir = "PGN Database/yusupov_fundamentals_1"

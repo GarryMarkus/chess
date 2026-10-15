@@ -14,14 +14,19 @@ All LaTeX documents follow this base structure:
 5. **Exercises Section**: Grid layout of puzzles utilizing the `\exblock` macro.
 6. **Solutions Section**: Appended SAN solutions with scores.
 
-### Page Setup and Fill
-The document uses `\flushbottom` with stretchable glues (`plus` and `minus` in `\parskip` and headings) to naturally fill pages without ugly gaps. Half-empty pages are automatically avoided. `\titlespacing` is used via `titlesec` to ensure headings never sit alone at the bottom of a page.
+### Page Setup, Theory Budget & Anti-Vertical-Gap Standards
+The document uses `\flushbottom` for consistent two-sided typography. To prevent LaTeX from artificially expanding vertical spacing (`\parskip`, `\itemsep`) into huge gaps:
+1. **List Environments**: Must use tight spacing (`[noitemsep,topsep=2pt]`), globally configured in `chess_macros.sty` via `\setlist`.
+2. **Page 1 Layout Budget**: Accommodates Title + Intro (max 2 paragraphs) + Enumerate + exactly **TWO** diagrams (Diagram 1 and Diagram 2). Diagram 1 annotations must remain concise (~6-10 lines) so Diagram 2 never overflows.
+3. **Pages 2 and 3 Layout Budget**: Exactly **THREE** diagrams per page (or 2 diagrams with deep game analysis).
+4. **Coach's Note Placement**: Belongs at the end of the theory section (bottom of Page 3 below the final diagram) where natural vertical space exists. Never place a Coach's Note on Page 1 if 2 diagrams are present.
+5. **No Blind `\clearpage`**: Never place a `\clearpage` that creates an under-filled theory page (`fill_ratio < 0.58`).
 
 ### Coach's Notes / Educational Padding
-To solve LaTeX vertical gap pagination issues, theoretical sections are aggressively padded with rich, meticulously accurate supplementary chess explanations. These must be formatted distinctly as prominent blockquotes:
+To solve LaTeX vertical gap pagination issues, theoretical sections are padded with rich, meticulously accurate supplementary chess explanations. These must be formatted distinctly as prominent blockquotes:
 ```latex
 \begin{quote}
-\textit{\textbf{Coach's Note:} The power of major pieces on open lines...}
+\textit{\textbf{Coach's Note:} When the opposing king steps away from the blocking square onto the bishop or rook file to play for stalemate, immediately look for a mating net with your king and queen.}
 \end{quote}
 ```
 

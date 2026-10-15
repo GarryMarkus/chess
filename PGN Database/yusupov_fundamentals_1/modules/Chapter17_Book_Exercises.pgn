@@ -1,0 +1,240 @@
+[Event "Chapter 17: Exercise 17-1"]
+[Site "Quality Chess"]
+[Date "1927.??.??"]
+[Round "17.11"]
+[White "R. Reti"]
+[Black "Exercise 17-1"]
+[Result "1/2-1/2"]
+[FEN "6K1/3nkP2/8/5P2/8/2b5/8/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "17"]
+[Section "Exercises"]
+[Topic "Exercise 17-1 [**]"]
+
+{ White to move and draw [**]. Maximum 2 points. } 1. f6+ ( 1. f8=Q+
+{ 1 point. Promoting with check is required. } 1... Nxf8 2. f6+
+{ Deflecting the bishop or king. } 2... Bxf6 { Stalemate. } ( 2... Ke8 3. f7+
+{ 1 point. Forcing stalemate. } 3... Ke7 { Stalemate. } ) ) 1... Nxf6+ 1/2-1/2
+
+
+
+[Event "Chapter 17: Exercise 17-2"]
+[Site "Quality Chess"]
+[Date "1902.??.??"]
+[Round "17.12"]
+[White "H. Rinck"]
+[Black "Exercise 17-2"]
+[Result "1/2-1/2"]
+[FEN "8/3N3p/8/b6K/4p3/7k/8/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "17"]
+[Section "Exercises"]
+[Topic "Exercise 17-2 [*]"]
+
+{ White to move and draw [*]. 1 point. } 1. Nf6 e3 2. Nd5 e2 ( 2... Bd2 3. Nxe3
+Bxe3 { 1 point. Stalemate. } ) 3. Nf4+ Kg3 4. Nxe2+ 1/2-1/2
+
+
+
+[Event "Chapter 17: Exercise 17-3"]
+[Site "Quality Chess"]
+[Date "1979.??.??"]
+[Round "17.13"]
+[White "V. Bron"]
+[Black "Exercise 17-3"]
+[Result "1/2-1/2"]
+[FEN "6bB/3P4/5K2/7k/8/8/8/7q w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "17"]
+[Section "Exercises"]
+[Topic "Exercise 17-3 [*]"]
+
+{ White to move and draw [*]. 1 point. } 1. d8=Q Qh4+ 2. Kg7 Qxd8
+{ 1 point. Stalemate. } 1/2-1/2
+
+
+
+[Event "Chapter 17: Exercise 17-4"]
+[Site "Quality Chess"]
+[Date "1983.??.??"]
+[Round "17.14"]
+[White "Y. Afek"]
+[Black "Exercise 17-4"]
+[Result "1/2-1/2"]
+[FEN "8/r4KP1/6Pk/8/8/8/8/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "17"]
+[Section "Exercises"]
+[Topic "Exercise 17-4 [**]"]
+
+{ White to move and draw [**]. Maximum 2 points. } 1. Kg8 { 1 point. } 1...
+Kxg6 ( 1... Rxg7+ 2. Kh8 Kxg6 { Stalemate. } ( 2... Ra7 3. g7 { 1 point. } 3...
+Rxg7 { Stalemate. } ) ) 2. Kh8 Rxg7 { Stalemate. } 1/2-1/2
+
+
+
+[Event "Chapter 17: Exercise 17-5"]
+[Site "Quality Chess"]
+[Date "1911.??.??"]
+[Round "17.15"]
+[White "H. Rinck"]
+[Black "Exercise 17-5"]
+[Result "1/2-1/2"]
+[FEN "8/8/3p4/7p/6pP/6K1/4P3/7k w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "17"]
+[Section "Exercises"]
+[Topic "Exercise 17-5 [*]"]
+
+{ White to move and draw [*]. 1 point. } 1. e4 Kg1 2. e5 dxe5
+{ 1 point. Stalemate. } 1/2-1/2
+
+
+
+[Event "Chapter 17: Exercise 17-6"]
+[Site "Ljubljana"]
+[Date "1945.??.??"]
+[Round "17.16"]
+[White "Tomovic"]
+[Black "M. Vidmar"]
+[Result "1/2-1/2"]
+[FEN "8/R4p2/3K3k/4PPp1/6P1/8/8/4r3 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "17"]
+[Section "Exercises"]
+[Topic "Exercise 17-6 [*]"]
+
+{ Black to move and draw [*]. 1 point. } 1... Rxe5 2. Rxf7 ( 2. Kxe5 f6+
+{ 1 point. Stalemate. } ) 2... Rd5+ 1/2-1/2
+
+
+
+[Event "Chapter 17: Exercise 17-7"]
+[Site "Ostend"]
+[Date "1905.??.??"]
+[Round "17.17"]
+[White "M. Chigorin"]
+[Black "C. Schlechter"]
+[Result "1/2-1/2"]
+[FEN "1k6/2q2p2/1Q3p2/KP3P1p/P6P/8/8/8 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "17"]
+[Section "Exercises"]
+[Topic "Exercise 17-7 [*]"]
+
+{ Black to move and draw [*]. 1 point. } 1... Ka8
+{ 1 point. Draws immediately. } 2. Ka6 ( 2. Qxc7 { Stalemate. } ) 2... Qc8+ 3.
+Ka5 Qc7 1/2-1/2
+
+
+
+[Event "Chapter 17: Exercise 17-8"]
+[Site "Rostov on Don"]
+[Date "1941.??.??"]
+[Round "17.18"]
+[White "Stolberg"]
+[Black "Pimenov"]
+[Result "1/2-1/2"]
+[FEN "1R6/4Q1pk/2p5/5p1p/4pPqP/8/3r4/1R5K w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "17"]
+[Section "Exercises"]
+[Topic "Exercise 17-8 [*]"]
+
+{ White to move and draw [*]. 1 point. } 1. Qg5 ( 1. Rh8+
+{ 1 point. White must sacrifice both rooks and queen. } 1... Kg6 ( 1... Kxh8 2.
+Rb8+ Kh7 3. Rh8+ Kxh8 4. Qxg7+ Kxg7 { Stalemate. } ) 2. Qe6# ) 1... Qf3+ 2. Kg1
+Qf2+ 3. Kh1 Qh2# 1/2-1/2
+
+
+
+[Event "Chapter 17: Exercise 17-9"]
+[Site "Moscow"]
+[Date "1963.??.??"]
+[Round "17.19"]
+[White "V. Titenko"]
+[Black "J. Murey"]
+[Result "1/2-1/2"]
+[FEN "2Q5/8/p3R3/P5pP/3p2P1/3k4/3q4/6K1 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "17"]
+[Section "Exercises"]
+[Topic "Exercise 17-9 [*]"]
+
+{ Black to move and draw [*]. 1 point. } 1... Qh2+
+{ Does not lead to stalemate as Kd2 is available. } ( 1... Qc1+
+{ 1 point. Forcing stalemate after White recaptures. } 2. Qxc1 { Stalemate. } )
+2. Kf1 1/2-1/2
+
+
+
+[Event "Chapter 17: Exercise 17-10"]
+[Site "Leningrad"]
+[Date "1950.??.??"]
+[Round "17.20"]
+[White "G. Lisitsin"]
+[Black "I. Bondarevsky"]
+[Result "1/2-1/2"]
+[FEN "8/4R3/8/3k1p2/3np3/4K3/r5B1/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "17"]
+[Section "Exercises"]
+[Topic "Exercise 17-10 [**]"]
+
+{ White to move and draw [**]. Maximum 2 points. } 1. Re5+ ( 1. Bxe4+
+{ 1 point. } 1... fxe4 2. Re5+ { 1 point. } 2... Kxe5 { Stalemate. } ( 2... Kd6
+3. Rxe4 { Theoretical draw (Rook vs Rook and Knight). } ) ) 1... Kxe5 2. Bxe4
+Re2+ 3. Kd3 fxe4+ { Black does not take the bishop, winning easily. } 1/2-1/2
+
+
+
+[Event "Chapter 17: Exercise 17-11"]
+[Site "Berlin"]
+[Date "1963.??.??"]
+[Round "17.21"]
+[White "W. Pietzsch"]
+[Black "R. Fuchs"]
+[Result "1/2-1/2"]
+[FEN "6k1/8/2q1n3/2p1BK1Q/p1Pp4/P2P4/1P6/8 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "17"]
+[Section "Exercises"]
+[Topic "Exercise 17-11 [*]"]
+
+{ Black to move and draw [*]. 1 point. } 1... Ng7+ 2. Bxg7 Qg6+ { 1 point. } 3.
+Kxg6 { Stalemate. } 1/2-1/2
+
+
+
+[Event "Chapter 17: Exercise 17-12"]
+[Site "Bucharest"]
+[Date "1974.??.??"]
+[Round "17.22"]
+[White "Rodriguez"]
+[Black "Weisman"]
+[Result "1/2-1/2"]
+[FEN "8/8/2PQ4/4p2k/4P1qP/4Bp1n/8/5B1K b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "17"]
+[Section "Exercises"]
+[Topic "Exercise 17-12 [*]"]
+
+{ Black to move and draw [*]. 1 point. } 1... Nf2+ ( 1... Nf2+ 2. Bxf2 Qh3+
+{ 1 point. } 3. Bxh3 { Stalemate. } ( 3. Kg1 Qg4+ 4. Bg3 ( 4. Kh2 Qh3+
+{ Perpetual check or stalemate. } ) 4... Qxg3+ 5. Kh1 Qxh4+ 6. Kg1 Qg3+ ) ) 2.
+Kh2 Qxh4+ 3. Kg1 Qg3+ 1/2-1/2
+
+
+

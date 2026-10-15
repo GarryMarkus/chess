@@ -1,0 +1,244 @@
+[Event "Chapter 18: Exercise 18-1"]
+[Site "Marienbad"]
+[Date "1925.??.??"]
+[Round "18.10"]
+[White "R. Spielmann"]
+[Black "S. Tartakower"]
+[Result "1-0"]
+[FEN "5rk1/1b3p1p/pp3p2/3n1N2/1P6/P1qB1PP1/3Q3P/4R1K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "18"]
+[Section "Exercises"]
+[Topic "Exercise 18-1 [*]"]
+
+{ White to move and win [*]. 1 point. } 1. Qh6 Qxe1+ 2. Kg2 ( 2. Bf1
+{ 1 point. Safe retreat shutting down all checks. } 2... Qe3+ ( 2... Re8 3.
+Qg7# { Checkmate! } ) 3. Nxe3 ) 2... Ne3+ 3. Kh3 1-0
+
+
+
+[Event "Chapter 18: Exercise 18-2"]
+[Site "Vienna"]
+[Date "1929.??.??"]
+[Round "18.11"]
+[White "R. Spielmann"]
+[Black "Gerlinger"]
+[Result "1-0"]
+[FEN "2r1nrk1/p4p1p/1p2p1pQ/nPqbRN2/8/P2B4/1BP2PPP/6K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "18"]
+[Section "Exercises"]
+[Topic "Exercise 18-2 [**]"]
+
+{ White to move and win [**]. Maximum 2 points. } 1. Ne7+
+{ Forcing check to deflect. } 1... Qxe7 2. Rh5 ( 2. Qxh7+
+{ 1 point. Queen sacrifice. } 2... Kxh7 3. Rh5+ Kg8 4. Rh8#
+{ 1 point. Checkmate! } ) 2... f5 1-0
+
+
+
+[Event "Chapter 18: Exercise 18-3"]
+[Site "Quality Chess"]
+[Date "2008.??.??"]
+[Round "18.12"]
+[White "Paul Morphy"]
+[Black "Exercise 18-3"]
+[Result "1-0"]
+[FEN "1k1q1Q1r/1pp1n1pp/1P6/4p3/3p4/7P/6P1/R4RK1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "18"]
+[Section "Exercises"]
+[Topic "Exercise 18-3 [***]"]
+
+{ White to move and win [***]. Maximum 3 points. } 1. bxc7+ ( 1. Ra8+
+{ 2 points. Brilliant clearance sacrifice. } 1... Kxa8 2. Qxd8+ ( 2. bxc7
+{ 1 point. Decisive pawn fork. } 2... Qxf8 3. Ra1# { Checkmate! } ) 2... Rxd8
+3. bxc7 Rd6 ) 1... Kxc7 2. Qxg7 1-0
+
+
+
+[Event "Chapter 18: Exercise 18-4"]
+[Site "Havana"]
+[Date "1892.??.??"]
+[Round "18.13"]
+[White "W. Steinitz"]
+[Black "M. Chigorin"]
+[Result "1-0"]
+[FEN "4rr2/1ppb2k1/2q3p1/p7/3n4/1BP1B3/PP3PP1/2K4Q w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "18"]
+[Section "Exercises"]
+[Topic "Exercise 18-4 [**]"]
+
+{ White to move and win [**]. Maximum 2 points. } 1. Qh6+ ( 1. Bh6+
+{ 1 point. } 1... Kh7 ( 1... Kf6 2. Qh4+ Ke5 3. Qxd4+ { 1 point. } 3... Kf5 4.
+Qf4# { Checkmate! } ) 2. Bxf8+ { Checkmate! } ) 1... Kf6 2. Qh4+ 1-0
+
+
+
+[Event "Chapter 18: Exercise 18-5"]
+[Site "Hastings"]
+[Date "1965.??.??"]
+[Round "18.14"]
+[White "E. Vasiukov"]
+[Black "H. Pfleger"]
+[Result "1-0"]
+[FEN "r3r1kb/5p1p/p1q3pB/1p1bP3/4N2Q/5N1P/PP3PP1/3R2K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "18"]
+[Section "Exercises"]
+[Topic "Exercise 18-5 [*]"]
+
+{ White to move and win [*]. 1 point. } 1. Rxd5
+{ 1 point. Eliminating the key defender; Black resigned. } 1... Qxd5 2. Nf6+
+Bxf6 3. Qxf6 Qd1+ 4. Kh2 { Mate on g7 cannot be prevented. } 1-0
+
+
+
+[Event "Chapter 18: Exercise 18-6"]
+[Site "Warsaw"]
+[Date "1882.??.??"]
+[Round "18.15"]
+[White "S. Winawer"]
+[Black "M. Chigorin"]
+[Result "0-1"]
+[FEN "r5k1/pppb1rpp/3p4/3P3q/3QN3/5P2/PB3P1P/R5RK b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "18"]
+[Section "Exercises"]
+[Topic "Exercise 18-6 [*]"]
+
+{ Black to move and win [*]. 1 point. } 1... Qxf3+ 2. Rg2 Bh3 3. Rg1 Re8
+{ 1 point. } 4. Ng3 ( 4. Qe3 Bxg2+ 5. Rxg2 Qxe4 ) ( 4. Qc3 Bxg2+ 5. Rxg2 Rxe4
+{ Black wins decisive material. } ) 4... Bxg2+ 5. Rxg2 Re1+ 0-1
+
+
+
+[Event "Chapter 18: Exercise 18-7"]
+[Site "Berlin"]
+[Date "1951.??.??"]
+[Round "18.16"]
+[White "Pavelchak"]
+[Black "N.N."]
+[Result "1-0"]
+[FEN "1q4r1/p5pk/1p2r2p/3pNp1P/P2P4/1P4Q1/2P5/K5R1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "18"]
+[Section "Exercises"]
+[Topic "Exercise 18-7 [*]"]
+
+{ White to move and win [*]. 1 point. } 1. Qg6+ { Queen sacrifice. } 1... Rxg6
+2. hxg6+ Kh8 3. Nf7# { 1 point. Checkmate! } 1-0
+
+
+
+[Event "Chapter 18: Exercise 18-8"]
+[Site "Quality Chess"]
+[Date "1904.??.??"]
+[Round "18.17"]
+[White "H. Rinck"]
+[Black "Exercise 18-8"]
+[Result "1/2-1/2"]
+[FEN "8/5k2/4N3/8/8/2p2p1p/7P/7K w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "18"]
+[Section "Exercises"]
+[Topic "Exercise 18-8 [***]"]
+
+{ White to move and draw [***]. Maximum 3 points. } 1. Ng5+ { 1 point. } 1...
+Kf6 2. Ne4+ ( 2. Nxf3 { 1 point. } 2... c2 3. Ng1
+{ 1 point. White stops the pawn via Ne2 if Black does not promote. } 3... c1=Q
+{ Stalemate. } ) 2... Ke5 3. Nxc3 f2 1/2-1/2
+
+
+
+[Event "Chapter 18: Exercise 18-9"]
+[Site "Quality Chess"]
+[Date "1927.??.??"]
+[Round "18.18"]
+[White "A. Selesniev"]
+[Black "Exercise 18-9"]
+[Result "1-0"]
+[FEN "8/8/8/p2Pkp2/2K5/8/8/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "18"]
+[Section "Exercises"]
+[Topic "Exercise 18-9 [***]"]
+
+{ White to move and win [***]. Maximum 3 points. } 1. Kc5 { 1 point. } 1... a4
+( 1... f4 2. d6 Ke6 ( 2... f3 3. d7 f2 4. d8=Q f1=Q 5. Qe8+ Kf4 6. Qf8+
+{ 1 point. Skewering the king and queen. } ) 3. Kc6 f3 4. d7 f2 5. d8=Q f1=Q 6.
+Qe8+ Kf6 7. Qf8+ ) 2. d6 Ke6 3. Kc6 a3 4. d7 a2 5. d8=Q a1=Q 6. Qe8+ Kf6 7.
+Qh8+ 1-0
+
+
+
+[Event "Chapter 18: Exercise 18-10"]
+[Site "Prague"]
+[Date "1962.??.??"]
+[Round "18.19"]
+[White "Kruta"]
+[Black "Basl"]
+[Result "1-0"]
+[FEN "r1b1Q3/1p4pk/p3pr1p/8/P3pPB1/2b4R/1qP4P/6RK w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "18"]
+[Section "Exercises"]
+[Topic "Exercise 18-10 [**]"]
+
+{ White to move and win [**]. Maximum 2 points. } 1. Bf5+ Rxf5 ( 1... exf5 2.
+Rxg7+ Kxg7 3. Rg3+ Rg6 4. Rxg6+ Kh7 5. Qg8# { 1 point. Checkmate! } ) 2. Rxh6+
+Kxh6 ( 2... gxh6 3. Qg8# ) 3. Qg6# 1-0
+
+
+
+[Event "Chapter 18: Exercise 18-11"]
+[Site "Budapest"]
+[Date "1957.??.??"]
+[Round "18.20"]
+[White "Forintos"]
+[Black "Tomovic"]
+[Result "1-0"]
+[FEN "7k/1p3p2/1p4pp/r3P3/PQ4P1/3B1b1K/1P5P/6q1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "18"]
+[Section "Exercises"]
+[Topic "Exercise 18-11 [**]"]
+
+{ White to move and win [**]. Maximum 2 points. } 1. Qf8+ Kh7 2. Bxg6+ ( 2.
+Qxf7+ { 1 point. } 2... Kh8 3. Qf8+ Kh7 4. Bxg6+ Kxg6 5. Qg8#
+{ 1 point. Checkmate! } ) 2... fxg6 1-0
+
+
+
+[Event "Chapter 18: Exercise 18-12"]
+[Site "Moscow"]
+[Date "1980.??.??"]
+[Round "18.21"]
+[White "A. Yusupov"]
+[Black "A. Suetin"]
+[Result "1-0"]
+[FEN "1n1r1r1k/4qp1p/p3p1pb/2p1Pn2/2P3NN/2B3P1/P1Q2PBP/4R1K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "18"]
+[Section "Exercises"]
+[Topic "Exercise 18-12 [**]"]
+
+{ White to move and win [**]. Maximum 2 points. } 1. Nxf5 gxf5 2. Nxh6
+{ 1 point. } 2... Kg7 ( 2... Qg5 3. Nxf5 { 1 point. Black resigned. } 3... Qxf5
+4. Qxf5 exf5 5. e6+ Kg8 6. e7 ) 3. Bd2 1-0
+
+
+

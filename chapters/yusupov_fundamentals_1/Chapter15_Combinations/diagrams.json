@@ -1,0 +1,310 @@
+{
+  "15-1": {
+    "title": "Chapter 15: Combinations - Forcing Mating Attack (Example 1)",
+    "fen": "3b1kr1/3p1p1R/q1rP4/3R2P1/4QP2/PK6/1P6/8 w - - 0 1",
+    "to_move": "White",
+    "source": "N. Short -- C. Lutz",
+    "caption": "Forcing Mating Attack (Example 1)"
+  },
+  "15-2": {
+    "title": "Chapter 15: Combinations - Rook Sacrifice for Open File (Example 2)",
+    "fen": "1r1q1r2/pbpnbpk1/1p2p1p1/6P1/3PBQP1/5N2/PPP2P2/2KR3R w - - 0 1",
+    "to_move": "White",
+    "source": "J. Polgar -- F. Berkes",
+    "caption": "Rook Sacrifice for Open File (Example 2)"
+  },
+  "15-3": {
+    "title": "Chapter 15: Combinations - Stalemate Combination (Example 3)",
+    "fen": "1r4k1/R5p1/6Pp/5p2/5P2/3pnP1q/5Q2/6K1 w - - 0 1",
+    "to_move": "White",
+    "source": "Enit -- Effel",
+    "caption": "Stalemate Combination (Example 3)"
+  },
+  "15-4": {
+    "title": "Chapter 15: Combinations - Active Moves in Tactics (Example 4)",
+    "fen": "2rr2k1/1p2ppbp/6p1/pP1nPb2/4N1q1/P4NP1/1B2QP1P/R3R2K b - - 0 1",
+    "to_move": "Black",
+    "source": "A. Alekhine -- V. Mikenas",
+    "caption": "Active Moves in Tactics (Example 4)"
+  },
+  "15-5": {
+    "title": "Chapter 15: Combinations - Checks Take Highest Priority (Example 5)",
+    "fen": "6k1/2r1q1n1/4pR1Q/p2pP1Pp/7P/1r6/1P6/1K3R2 b - - 0 1",
+    "to_move": "Black",
+    "source": "N. Krogius -- G. Lisitsin",
+    "caption": "Checks Take Highest Priority (Example 5)"
+  },
+  "15-6": {
+    "title": "Chapter 15: Combinations - Attack and Demolition of King (Example 6)",
+    "fen": "7r/p1rbpk2/3q1p2/3P4/1p2QNPp/1P5P/P1P2R1K/4R3 w - - 0 1",
+    "to_move": "White",
+    "source": "Kofman -- Kotlerman",
+    "caption": "Attack and Demolition of King (Example 6)"
+  },
+  "15-7": {
+    "title": "Chapter 15: Combinations - Pursuing the Attack (Example 7)",
+    "fen": "1R6/4qp1k/1p4p1/2p1r3/P2p3P/3Q2P1/1P3P2/6K1 b - - 0 1",
+    "to_move": "Black",
+    "source": "J. Capablanca -- A. Alekhine",
+    "caption": "Pursuing the Attack (Example 7)"
+  },
+  "15-8": {
+    "title": "Chapter 15: Combinations - Pin and Skewer Decoy (Example 8)",
+    "fen": "2r3k1/1q3p1p/p2R2p1/bp6/6P1/P6P/1PP2QP1/5BK1 b - - 0 1",
+    "to_move": "Black",
+    "source": "Em. Lasker -- V. Ragozin",
+    "caption": "Pin and Skewer Decoy (Example 8)"
+  },
+  "ex15-1": {
+    "title": "Chapter 15: Combinations - Decisive Queen Hunt",
+    "fen": "8/p5kp/1p3p2/6p1/8/1P3QPK/P2N4/6q1 b - - 0 1",
+    "to_move": "Black",
+    "source": "Ljutov -- M. Botvinnik",
+    "caption": "Decisive Queen Hunt"
+  },
+  "ex15-2": {
+    "title": "Chapter 15: Combinations - Back-Rank Deflection",
+    "fen": "6k1/pr3ppp/1p3qn1/5NQ1/2p5/8/P4PPP/4R1K1 w - - 0 1",
+    "to_move": "White",
+    "source": "A. Alekhine -- Freyman",
+    "caption": "Back-Rank Deflection"
+  },
+  "ex15-3": {
+    "title": "Chapter 15: Combinations - Rook Deflection on d8",
+    "fen": "2k1r3/2p2pp1/1n6/N1q3Pp/Pn6/4B3/4QP1P/1K1R4 w - - 0 1",
+    "to_move": "White",
+    "source": "O. Duras -- R. Spielmann",
+    "caption": "Rook Deflection on d8"
+  },
+  "ex15-4": {
+    "title": "Chapter 15: Combinations - Deflection and Pawn Promotion",
+    "fen": "k5r1/p4b2/2P5/5p2/3P1P2/4QBrq/P5P1/4R1K1 w - - 0 1",
+    "to_move": "White",
+    "source": "J. Mieses -- C. Von Bardeleben",
+    "caption": "Deflection and Pawn Promotion"
+  },
+  "ex15-5": {
+    "title": "Chapter 15: Combinations - Rook Sacrifice on f1",
+    "fen": "2k2r2/2p5/1pq5/p1p1n3/P1P4B/1R4Pp/2Q1R3/6K1 b - - 0 1",
+    "to_move": "Black",
+    "source": "E. Bogoljubow -- Monticelli",
+    "caption": "Rook Sacrifice on f1"
+  },
+  "ex15-6": {
+    "title": "Chapter 15: Combinations - Knight Deflection on g4",
+    "fen": "6k1/ppp3pp/8/8/8/2Nqn1QP/PP4PK/5r1R b - - 0 1",
+    "to_move": "Black",
+    "source": "Riemann -- S. Tarrasch",
+    "caption": "Knight Deflection on g4"
+  },
+  "ex15-7": {
+    "title": "Chapter 15: Combinations - Decisive Bishop Clearance",
+    "fen": "8/4bk1p/pQ4p1/1N1pB3/5PP1/4P1KP/2q5/8 b - - 0 1",
+    "to_move": "Black",
+    "source": "G. Siegel -- V. Mikhalevski",
+    "caption": "Decisive Bishop Clearance"
+  },
+  "ex15-8": {
+    "title": "Chapter 15: Combinations - Queen Sacrifice for Discovered Check",
+    "fen": "6nr/pQ4pp/2Bk4/2b5/3r1pbq/2N5/PPP3PP/R1B2K1R b - - 0 1",
+    "to_move": "Black",
+    "source": "Eckart -- S. Tarrasch",
+    "caption": "Queen Sacrifice for Discovered Check"
+  },
+  "ex15-9": {
+    "title": "Chapter 15: Combinations - Smothered Mate Combination",
+    "fen": "5b1k/6np/pq1p2p1/1pr1p3/4P1N1/PQ1P4/1P4PP/2R3K1 w - - 0 1",
+    "to_move": "White",
+    "source": "Kratkovsky -- Lapshis",
+    "caption": "Smothered Mate Combination"
+  },
+  "ex15-10": {
+    "title": "Chapter 15: Combinations - Rook Penetration on f7",
+    "fen": "2r1r3/1b1n2kp/1p2q1pN/p7/P1pPp1PB/2P1P2P/2Q5/2R2RK1 w - - 0 1",
+    "to_move": "White",
+    "source": "A. Yusupov -- M. Carlsen",
+    "caption": "Rook Penetration on f7"
+  },
+  "ex15-11": {
+    "title": "Chapter 15: Combinations - Deflection Sacrifice on e7",
+    "fen": "4r1k1/5ppn/6q1/pp2pN2/4P3/P6Q/1PP2P2/4K2R w K - 0 1",
+    "to_move": "White",
+    "source": "Nikonov -- Hardin",
+    "caption": "Deflection Sacrifice on e7"
+  },
+  "ex15-12": {
+    "title": "Chapter 15: Combinations - Deflecting the Queen with 1...b6",
+    "fen": "1k1q1b2/pp4p1/8/Q4b2/7r/4Pn2/PP1B1P1P/2RK3R b - - 0 1",
+    "to_move": "Black",
+    "source": "Celander -- A. Yusupov",
+    "caption": "Deflecting the Queen with 1...b6"
+  },
+  "lic-1": {
+    "title": "Chapter 15: Combinations - Lichess Exercise 01",
+    "fen": "4r2k/pp2r1p1/2p1qp1p/2P5/3P1P2/2Q5/2R2NPP/3R2K1 b - - 3 28",
+    "to_move": "Black",
+    "source": "Rating 553",
+    "caption": "Lichess #023Pt (553)"
+  },
+  "lic-2": {
+    "title": "Chapter 15: Combinations - Lichess Exercise 02",
+    "fen": "r6k/2p2Qpp/p7/4b3/8/8/1PP1KR2/2q5 w - - 1 25",
+    "to_move": "White",
+    "source": "Rating 569",
+    "caption": "Lichess #00awK (569)"
+  },
+  "lic-3": {
+    "title": "Chapter 15: Combinations - Lichess Exercise 03",
+    "fen": "r4r1k/ppp3pp/1q1pQ3/3P2B1/4R3/8/PP3PPP/R5K1 b - - 0 23",
+    "to_move": "Black",
+    "source": "Rating 852",
+    "caption": "Lichess #02zOY (852)"
+  },
+  "lic-4": {
+    "title": "Chapter 15: Combinations - Lichess Exercise 04",
+    "fen": "r1b2rk1/pp3pp1/3b3p/3Bn3/P4q2/2P4P/1P2NPP1/RN1Q1RK1 b - - 2 17",
+    "to_move": "Black",
+    "source": "Rating 989",
+    "caption": "Lichess #01IFU (989)"
+  },
+  "lic-5": {
+    "title": "Chapter 15: Combinations - Lichess Exercise 05",
+    "fen": "3r2k1/4ppnp/pp4p1/2p5/4q3/3rP3/P2P1QPP/3R1RK1 w - - 0 29",
+    "to_move": "White",
+    "source": "Rating 1054",
+    "caption": "Lichess #00MDG (1054)"
+  },
+  "lic-6": {
+    "title": "Chapter 15: Combinations - Lichess Exercise 06",
+    "fen": "3r2k1/pp3pp1/2p1p2p/4P1q1/4B3/4PQ2/PPPr2PP/5R1K w - - 6 24",
+    "to_move": "White",
+    "source": "Rating 1075",
+    "caption": "Lichess #02x4y (1075)"
+  },
+  "lic-7": {
+    "title": "Chapter 15: Combinations - Lichess Exercise 07",
+    "fen": "3r4/p4ppk/2q4p/2NpPb2/1PPQ4/5P2/P6P/3R3K b - - 0 41",
+    "to_move": "Black",
+    "source": "Rating 1102",
+    "caption": "Lichess #01s5n (1102)"
+  },
+  "lic-8": {
+    "title": "Chapter 15: Combinations - Lichess Exercise 08",
+    "fen": "2k5/pp4pp/4pr2/2qp1n2/8/2PN2P1/PP4PP/R2Q1R1K b - - 3 20",
+    "to_move": "Black",
+    "source": "Rating 1199",
+    "caption": "Lichess #01Vrb (1199)"
+  },
+  "lic-9": {
+    "title": "Chapter 15: Combinations - Lichess Exercise 09",
+    "fen": "r7/pp1q3k/3p2p1/2pNb2p/2Pn1Q2/3P3P/PP4PN/R5K1 w - - 1 23",
+    "to_move": "White",
+    "source": "Rating 1519",
+    "caption": "Lichess #029wQ (1519)"
+  },
+  "lic-10": {
+    "title": "Chapter 15: Combinations - Lichess Exercise 10",
+    "fen": "3rr3/3q2pk/5b1p/pppB1b1Q/2P5/KP1n4/P4P2/2B3RR w - - 0 34",
+    "to_move": "White",
+    "source": "Rating 1614",
+    "caption": "Lichess #01Y67 (1614)"
+  },
+  "lic-11": {
+    "title": "Chapter 15: Combinations - Lichess Exercise 11",
+    "fen": "4r2r/p1p2kp1/2p2p2/2Qb4/8/2B3Nq/PPP2R1P/5RK1 b - - 11 30",
+    "to_move": "Black",
+    "source": "Rating 1656",
+    "caption": "Lichess #01hEk (1656)"
+  },
+  "lic-12": {
+    "title": "Chapter 15: Combinations - Lichess Exercise 12",
+    "fen": "2r2rk1/pbq1bppp/8/8/2p1N3/P1Bn2P1/2Q2PBP/1R3RK1 w - - 4 24",
+    "to_move": "White",
+    "source": "Rating 1687",
+    "caption": "Lichess #001XA (1687)"
+  },
+  "lic-13": {
+    "title": "Chapter 15: Combinations - Lichess Exercise 13",
+    "fen": "3nrr1k/1ppR2p1/p6p/6NQ/2B2p1P/1P6/P1PK1PP1/7q w - - 0 23",
+    "to_move": "White",
+    "source": "Rating 1810",
+    "caption": "Lichess #01faz (1810)"
+  },
+  "lic-14": {
+    "title": "Chapter 15: Combinations - Lichess Exercise 14",
+    "fen": "2r5/p4k1p/1p4p1/2P1pp2/8/1P2K3/P4PPP/2R5 w - - 1 28",
+    "to_move": "White",
+    "source": "Rating 1908",
+    "caption": "Lichess #02LgW (1908)"
+  },
+  "lic-15": {
+    "title": "Chapter 15: Combinations - Lichess Exercise 15",
+    "fen": "6k1/4pp2/p5pB/2p4n/3pP1Q1/P2P2qP/1r4P1/5RK1 w - - 2 31",
+    "to_move": "White",
+    "source": "Rating 1912",
+    "caption": "Lichess #00H87 (1912)"
+  },
+  "lic-16": {
+    "title": "Chapter 15: Combinations - Lichess Exercise 16",
+    "fen": "7k/1p1r2p1/p2P3p/2P5/P1P5/4B2P/1R4PK/4r3 w - - 3 38",
+    "to_move": "White",
+    "source": "Rating 2023",
+    "caption": "Lichess #03A1J (2023)"
+  },
+  "lic-17": {
+    "title": "Chapter 15: Combinations - Lichess Exercise 17",
+    "fen": "8/8/8/p1p3P1/3k1N1P/6K1/8/3b4 w - - 0 43",
+    "to_move": "White",
+    "source": "Rating 2171",
+    "caption": "Lichess #01OkZ (2171)"
+  },
+  "lic-18": {
+    "title": "Chapter 15: Combinations - Lichess Exercise 18",
+    "fen": "5rk1/5p1p/1qp2p2/p2pb2Q/P7/1r5P/4R1P1/4RN1K w - - 0 33",
+    "to_move": "White",
+    "source": "Rating 2199",
+    "caption": "Lichess #019PB (2199)"
+  },
+  "lic-19": {
+    "title": "Chapter 15: Combinations - Lichess Exercise 19",
+    "fen": "r1b2rk1/pp2ppbp/5np1/2qP4/1n2P3/P1N2N2/1P1B1PPP/R2QKB1R b KQ - 0 11",
+    "to_move": "Black",
+    "source": "Rating 2215",
+    "caption": "Lichess #01P1X (2215)"
+  },
+  "lic-20": {
+    "title": "Chapter 15: Combinations - Lichess Exercise 20",
+    "fen": "2r2rk1/pb3ppp/1p2p3/3nNn2/3PR2q/P1N5/BP1Q1PPP/2R3K1 b - - 9 19",
+    "to_move": "Black",
+    "source": "Rating 2294",
+    "caption": "Lichess #038Be (2294)"
+  },
+  "lic-21": {
+    "title": "Chapter 15: Combinations - Lichess Exercise 21",
+    "fen": "1r3rk1/3b1pp1/p1p2b1p/P1Pq4/1P1Np3/2Q1P1R1/1B3P1P/4K1R1 w - - 6 26",
+    "to_move": "White",
+    "source": "Rating 2511",
+    "caption": "Lichess #02I9S (2511)"
+  },
+  "lic-22": {
+    "title": "Chapter 15: Combinations - Lichess Exercise 22",
+    "fen": "r4rk1/1pq2ppp/p2p2n1/3Bp3/4P1R1/P3QPR1/1P3P2/7K w - - 1 25",
+    "to_move": "White",
+    "source": "Rating 2645",
+    "caption": "Lichess #00eYd (2645)"
+  },
+  "lic-23": {
+    "title": "Chapter 15: Combinations - Lichess Exercise 23",
+    "fen": "r1b1r2k/pp2q3/2pp1NQP/6P1/1bP5/7N/P2P2P1/R2K1R2 b - - 0 21",
+    "to_move": "Black",
+    "source": "Rating 2655",
+    "caption": "Lichess #03NIM (2655)"
+  },
+  "lic-24": {
+    "title": "Chapter 15: Combinations - Lichess Exercise 24",
+    "fen": "4k3/1K3p2/4pPp1/1P2N2p/5P2/8/7P/1r6 w - - 11 47",
+    "to_move": "White",
+    "source": "Rating 2753",
+    "caption": "Lichess #02gol (2753)"
+  }
+}

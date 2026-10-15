@@ -1,0 +1,242 @@
+[
+  {
+    "id": "02yHD",
+    "fen": "3Q4/P6p/8/6pk/8/5pPK/5P1P/8 b - - 0 60",
+    "to_move": "Black",
+    "solution": "g5g4",
+    "themes": "endgame mate mateIn1 oneMove queenEndgame",
+    "rating": 550,
+    "stars": "\\(\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "054YX",
+    "fen": "8/2p5/kp6/1q6/4Q3/8/5K2/8 w - - 4 58",
+    "to_move": "White",
+    "solution": "e4a8",
+    "themes": "endgame mate mateIn1 oneMove queenEndgame",
+    "rating": 751,
+    "stars": "\\(\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "03cDB",
+    "fen": "8/8/5p1p/5Q2/6p1/6Pk/2pq1P1P/6K1 w - - 0 53",
+    "to_move": "White",
+    "solution": "f5h5",
+    "themes": "endgame mate mateIn1 oneMove queenEndgame",
+    "rating": 872,
+    "stars": "\\(\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "01ImN",
+    "fen": "8/8/p2K3p/5p1P/P3k3/2P5/8/8 b - - 1 43",
+    "to_move": "Black",
+    "solution": "f5f4 c3c4 f4f3 c4c5 f3f2 c5c6 f2f1q",
+    "themes": "advancedPawn crushing endgame pawnEndgame promotion quietMove veryLong",
+    "rating": 941,
+    "stars": "\\(\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "01RPQ",
+    "fen": "1Q6/2Pk4/p1q1pp1p/6p1/1p6/1P2P1P1/5P1P/6K1 w - - 3 43",
+    "to_move": "White",
+    "solution": "b8d8",
+    "themes": "endgame mate mateIn1 oneMove queenEndgame",
+    "rating": 1021,
+    "stars": "\\(\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "04o8O",
+    "fen": "1Q6/5N1p/6p1/2P5/8/4k3/3p1r2/6K1 b - - 0 62",
+    "to_move": "Black",
+    "solution": "d2d1q",
+    "themes": "advancedPawn endgame mate mateIn1 oneMove promotion",
+    "rating": 1047,
+    "stars": "\\(\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "06T7w",
+    "fen": "6rq/pp1Pk3/2p3R1/2P1Pp2/4p3/8/PP4PP/3R2K1 w - - 1 35",
+    "to_move": "White",
+    "solution": "g6g8 h8g8 d7d8q g8d8 d1d8",
+    "themes": "advancedPawn crushing endgame exposedKing long promotion queenRookEndgame",
+    "rating": 1361,
+    "stars": "\\(\\star\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "03I4O",
+    "fen": "8/2QP1rk1/1p4p1/1Bp4p/2Pqp2P/6PK/5P2/8 w - - 5 53",
+    "to_move": "White",
+    "solution": "d7d8q f7c7 d8c7",
+    "themes": "advancedPawn crushing endgame master masterVsMaster pin promotion short",
+    "rating": 1396,
+    "stars": "\\(\\star\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "01N7F",
+    "fen": "6k1/8/6p1/2Q4p/P6P/1P3qPK/2P5/8 b - - 0 46",
+    "to_move": "Black",
+    "solution": "f3h1",
+    "themes": "endgame mate mateIn1 oneMove queenEndgame",
+    "rating": 1420,
+    "stars": "\\(\\star\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "06IxM",
+    "fen": "4r3/1R4Pk/8/3p4/2nq3P/p7/PP6/K3R3 w - - 1 38",
+    "to_move": "White",
+    "solution": "g7g8q h7g8 e1e8",
+    "themes": "advancedPawn attraction discoveredCheck doubleCheck endgame mate mateIn2 promotion short",
+    "rating": 1505,
+    "stars": "\\(\\star\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "037GX",
+    "fen": "5Q2/7p/6p1/8/6Pk/P3q2P/1P5K/3q4 w - - 1 49",
+    "to_move": "White",
+    "solution": "f8f6 e3g5 f6f2",
+    "themes": "endgame mate mateIn2 queenEndgame short",
+    "rating": 1638,
+    "stars": "\\(\\star\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "04U7q",
+    "fen": "7k/r5p1/3P3p/8/1p6/4KB2/1P4PP/8 w - - 1 35",
+    "to_move": "White",
+    "solution": "f3c6 a7a6 d6d7 a6c6 d7d8q",
+    "themes": "advancedPawn crushing endgame long promotion quietMove",
+    "rating": 1639,
+    "stars": "\\(\\star\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "03PDd",
+    "fen": "1k6/1pp5/p7/5q2/2P2Q2/3P2P1/6K1/8 b - - 1 40",
+    "to_move": "Black",
+    "solution": "f5f4 g3f4 a6a5 g2f3 a5a4",
+    "themes": "crushing defensiveMove endgame long queenEndgame quietMove",
+    "rating": 1720,
+    "stars": "\\(\\star\\star\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "035Fa",
+    "fen": "8/2P5/5k2/p7/P3K3/8/2r2Rp1/8 b - - 0 38",
+    "to_move": "Black",
+    "solution": "c2f2 c7c8q g2g1q c8f8 f6e6",
+    "themes": "advancedPawn crushing defensiveMove endgame hangingPiece long promotion rookEndgame",
+    "rating": 1735,
+    "stars": "\\(\\star\\star\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "05XHe",
+    "fen": "7k/6p1/3Q3p/6P1/2pKP2P/8/P1qp4/8 w - - 0 52",
+    "to_move": "White",
+    "solution": "d6f8 h8h7 g5g6 h7g6 f8f5",
+    "themes": "attraction endgame long mate mateIn3 queenEndgame",
+    "rating": 1802,
+    "stars": "\\(\\star\\star\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "0501P",
+    "fen": "3k4/1p4pp/3P4/pBP1rp2/8/r4P2/1R4PP/5K2 w - - 1 40",
+    "to_move": "White",
+    "solution": "c5c6 b7c6 b5c6 d8c8 d6d7 c8c7 b2b7 c7c6 d7d8q c6b7 d8d7",
+    "themes": "advancedPawn advantage deflection endgame exposedKing promotion veryLong",
+    "rating": 1965,
+    "stars": "\\(\\star\\star\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "02YSF",
+    "fen": "8/p5k1/2p1R1P1/3p4/3P4/r7/2r5/5RK1 w - - 6 33",
+    "to_move": "White",
+    "solution": "f1f7 g7h6 g6g7 h6h7 e6h6 h7h6 g7g8q",
+    "themes": "advancedPawn crushing deflection discoveredAttack discoveredCheck endgame exposedKing promotion rookEndgame veryLong",
+    "rating": 1970,
+    "stars": "\\(\\star\\star\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "0682Z",
+    "fen": "8/2Qqk1p1/1p3p1p/4p2P/P3PP2/5KP1/8/8 w - - 5 44",
+    "to_move": "White",
+    "solution": "c7d7 e7d7 f4e5",
+    "themes": "crushing endgame queenEndgame short",
+    "rating": 2063,
+    "stars": "\\(\\star\\star\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "06MK9",
+    "fen": "8/3nkpQ1/p3bp1P/1p6/8/P5P1/1q2PPB1/6K1 w - - 0 33",
+    "to_move": "White",
+    "solution": "h6h7 b2c1 g1h2 d7e5 h7h8q e5g4 h2h3",
+    "themes": "advancedPawn advantage endgame promotion veryLong",
+    "rating": 2247,
+    "stars": "\\(\\star\\star\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "06H5H",
+    "fen": "5k2/6p1/3q3p/p1p5/1p3Q1P/1P2KP2/P5P1/8 b - - 14 41",
+    "to_move": "Black",
+    "solution": "d6f4 e3f4 c5c4 f4e4 c4c3",
+    "themes": "crushing endgame long queenEndgame",
+    "rating": 2312,
+    "stars": "\\(\\star\\star\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "04v5S",
+    "fen": "8/2k2p2/p3p1p1/1p1qP1Pp/5P1P/P4Q2/KP6/8 w - - 0 41",
+    "to_move": "White",
+    "solution": "f3d5 e6d5 a2b3 c7d7 b3c3 d7e6 c3d4 e6f5 d4d5",
+    "themes": "crushing endgame queenEndgame veryLong",
+    "rating": 2456,
+    "stars": "\\(\\star\\star\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "02Q6Q",
+    "fen": "7R/bP4k1/3q2p1/1Q1p1p2/4p3/7P/6P1/r4N1K w - - 3 40",
+    "to_move": "White",
+    "solution": "b5b2 d6f6 b7b8q a7b8 b2b8",
+    "themes": "advancedPawn advantage deflection endgame fork long promotion",
+    "rating": 2730,
+    "stars": "\\(\\star\\star\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "02xoa",
+    "fen": "8/1p3Q2/p1p5/P2r1k1P/1P6/4qpP1/2K5/3R4 b - - 5 62",
+    "to_move": "Black",
+    "solution": "f5g4 d1d5 c6d5 f7d7 g4g3 d7g7 g3f2 h5h6 d5d4 h6h7 d4d3 c2b2 d3d2 h7h8q d2d1q h8h2 f2f1 h2h1 f1e2",
+    "themes": "advancedPawn crushing defensiveMove endgame exposedKing master masterVsMaster promotion quietMove veryLong",
+    "rating": 2755,
+    "stars": "\\(\\star\\star\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "03RCx",
+    "fen": "4r3/p2RP3/2kP4/7p/8/5pr1/5R2/1K6 w - - 1 53",
+    "to_move": "White",
+    "solution": "d7d8 g3g1 b1a2 g1g2 f2g2 f3g2 d8e8 g2g1q e8c8 c6d6 e7e8q",
+    "themes": "advancedPawn clearance crushing defensiveMove endgame exposedKing promotion rookEndgame veryLong",
+    "rating": 2793,
+    "stars": "\\(\\star\\star\\star\\)",
+    "caption": ""
+  }
+]

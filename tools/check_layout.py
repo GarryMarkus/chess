@@ -42,9 +42,34 @@ def check_layout(pdf_path, log_path):
             fill_ratio = bottom_y / rect.height
             
             text = page.get_text()
-            if fill_ratio < 0.6:
+            if "Contents" in text or "Table of Contents" in text: continue
+
+            # Check for orphaned under-filled pages in theory sections
+            if fill_ratio < 0.58:
                 if "Solutions" not in text and "Lichess" not in text and "Exercises" not in text:
-                    print(f"WARNING: Page {i+1} is under-filled (Fill ratio: {fill_ratio:.2f})")
+                    print(f"ERROR: Page {i+1} is under-filled (Fill ratio: {fill_ratio:.2f} < 0.58). Theory pages must be balanced across 2 or 3 diagrams.")
+                    passed = False
+
+            # 3. Detect extreme vertical gap stretching on theory intro pages
+            # Exclude cover, TOC, exercises, and pages with tables/quotes
+            if i == 2 and "Exercises" not in text and "Table" not in text:
+                raw_blocks = page.get_text("blocks")
+                # Collect all text blocks on the page before diagrams (y < 320)
+                intro_blocks = [b for b in raw_blocks if b[1] < 320 and b[4].strip()]
+                intro_blocks.sort(key=lambda b: b[1])
+                # Check gaps between body paragraphs/items (skip the gap directly after main chapter title)
+                for idx in range(len(intro_blocks) - 1):
+                    b1, b2 = intro_blocks[idx], intro_blocks[idx+1]
+                    if "Chapter" in b1[4]: continue
+                    # Check vertical distance if b2 is below b1
+                    if b2[1] > b1[3]:
+                        gap = b2[1] - b1[3]
+                        # Normal paragraph gap is 8-15pt. Gaps > 45pt indicate severe stretching.
+                        if gap > 45.0:
+                            b1_txt = b1[4].strip().replace('\n', ' ')[:30]
+                            b2_txt = b2[4].strip().replace('\n', ' ')[:30]
+                            print(f"ERROR: Page {i+1} exhibits severe vertical gap stretching ({gap:.1f}pt > 45pt) between '{b1_txt}' and '{b2_txt}'.")
+                            passed = False
                     
     except Exception as e:
         print(f"Error reading PDF: {e}")

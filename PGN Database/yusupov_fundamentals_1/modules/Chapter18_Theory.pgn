@@ -1,0 +1,183 @@
+[Event "Chapter 18: Forced Variations - Passed Pawn Race (Example 1)"]
+[Site "Analysis"]
+[Date "1930.??.??"]
+[Round "18.01"]
+[White "N. Grigoriev"]
+[Black "Study"]
+[Result "1-0"]
+[FEN "8/p2p4/8/8/8/k7/5P1P/7K w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "18"]
+[Section "Theory"]
+[Topic "Forced Passed Pawn Race (Example 1)"]
+
+{ White has more dangerous passed pawns and forces a decisive win. } 1. f4
+{ Advancing the passed pawn. } 1... d5 ( 1... Kb4
+{ Black enters the square of the f-pawn. } 2. h4
+{ Launching the second passed pawn. } 2... a5 ( 2... d5 3. h5 ( 3. f5 Kc5 4. h5
+d4 5. Kg2 ( 5. f6 { The more elegant and direct breakthrough. } 5... Kd6 6. h6
+d3 7. f7 Ke7 8. h7 d2 9. f8=Q+
+{ Enticing the king to the 8th rank so the h-pawn promotes with check! } 9...
+Kxf8 10. h8=Q+ { White promotes with decisive check. } ) 5... Kc4 6. Kf2 Kb3 7.
+f6 d3 8. f7 d2 9. f8=Q d1=Q 10. Qf3+ Qxf3+ 11. Kxf3 a5 12. h6 a4 13. h7 a3 14.
+h8=Q a2 15. Qa1 ) 3... d4 ) 3. h5 a4 4. h6 a3 5. h7 a2 6. h8=Q
+{ The queen controls the queening square a1. } ) 2. f5 d4 3. f6 d3 4. f7 d2 5.
+f8=Q+ { White promotes with check and wins easily. } 1-0
+
+
+
+[Event "Chapter 18: Forced Variations - Capablanca vs Yates 1924 (Example 2)"]
+[Site "New York"]
+[Date "1924.??.??"]
+[Round "18.02"]
+[White "J. Capablanca"]
+[Black "F. Yates"]
+[Result "1-0"]
+[FEN "8/3b2kp/4p1p1/pr1n4/N1N4P/1P4P1/1K3P2/3R4 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "18"]
+[Section "Theory"]
+[Topic "Forced Attack on a5-Pawn (Example 2)"]
+
+{ Capablanca finds a way to win the a5-pawn by force. } 1. Nc3
+{ Attacking the rook. } 1... Rc5 2. Ne4 { Threatening the rook and fork. } 2...
+Rb5 3. Ra1 ( 3. Ned6 { Even stronger than Ra1. } 3... Rc5 4. Nb7
+{ A decisive double attack on rook and a5. } 4... Rc7 5. Nbxa5
+{ White wins the key pawn. } ) 3... Nb6 4. Nxb6 Rxb6 5. Rxa5 Bc6 1-0
+
+
+
+[Event "Chapter 18: Forced Variations - Euwe vs Alekhine 1934 (Example 3)"]
+[Site "Zürich"]
+[Date "1934.??.??"]
+[Round "18.03"]
+[White "M. Euwe"]
+[Black "A. Alekhine"]
+[Result "1-0"]
+[FEN "r1b2rk1/2p1nppp/pp1q1n2/3p4/3P4/P1NBP3/1PQ1NPPP/R3K2R w KQ - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "18"]
+[Section "Theory"]
+[Topic "Forcing Central Pawn Break (Example 3)"]
+
+{ White could have won a pawn with an energetic central breakthrough. } 1. e4
+{ Threatening the double attack e4-e5. } 1... Qd8 ( 1... Nh5 ) ( 1... dxe4 2.
+Nxe4 Nxe4 3. Bxe4 { Forking the rook on a8 and pawn on h7. } 3... Nd5 4. Bxh7+
+{ White wins a clean pawn. } ) 2. e5 1-0
+
+
+
+[Event "Chapter 18: Forced Variations - Larsen vs Model Game 2003 (Example 4)"]
+[Site "Copenhagen"]
+[Date "2003.??.??"]
+[Round "18.04"]
+[White "S. Larsen"]
+[Black "Model Game"]
+[Result "0-1"]
+[FEN "3rr1k1/5p1p/1p4p1/8/1Pbp4/5BP1/4PP2/3RR1K1 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "18"]
+[Section "Theory"]
+[Topic "Forced Liquidation to Won Endgame (Example 4)"]
+
+{ Black calculates a precise forcing variation to achieve a won endgame. } 1...
+Kg7 { Prepares the king for subsequent exchanges. } 2. Rd2 d3
+{ Depriving White of counterplay against the d-pawn. } 3. e3
+{ Positionally good for Black. } ( 3. Red1 dxe2 4. Rxd8 Rxd8 ( 4... e1=Q+ 5.
+Rxe1 Rxe1+ 6. Kh2 Rb1 { Black wins a second pawn. } 7. Rd4 b5 8. Bd5 Rxb4 9.
+Bxc4 Rxc4 10. Rd6 h5 11. Rb6 b4 12. Kg2 g5 13. Kh2 h4 14. Kh3 hxg3 15. fxg3 Kf8
+16. Rb5 f6 17. Rb7 Ke8 18. Ra7 b3 19. Rb7 Rc3 20. Kg4 Kd8 21. Kf5 Kc8 22. Rb4
+Rxg3 23. Kxf6 Kd7 24. Ke5 Kc6 25. Rb8 Kc5 { White resigned. } ) 5. Bxe2 ) 0-1
+
+
+
+[Event "Chapter 18: Forced Variations - Hansen vs Model Game 2003 (Example 5)"]
+[Site "Copenhagen"]
+[Date "2003.??.??"]
+[Round "18.05"]
+[White "R. Hansen"]
+[Black "Model Game"]
+[Result "0-1"]
+[FEN "6k1/6p1/1p2q2p/4P3/P2Qp3/1P2r2P/6P1/1KR5 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "18"]
+[Section "Theory"]
+[Topic "Forcing King Hunt & Mating Net (Example 5)"]
+
+{ Black wins by force with energetic attacking moves. } 1... Rxb3+
+{ Shattering White's king position. } 2. Ka1 ( 2. Kc2 Rd3
+{ Attacking the queen and threatening mate on b3. } 3. Qb4 ( 3. Qb2 Qd5
+{ Renewing the threat of ...Rd2+. } 4. Qxb6 ( 4. Qb4 Qa2+ { White resigned. } )
+4... Qa2+ ) 3... Qa2+ 4. Qb2 Rd2+ ) 2... Ra3+ 3. Kb1 Qb3+ 0-1
+
+
+
+[Event "Chapter 18: Forced Variations - Chaplinsky vs Ustinov 1951 (Example 6)"]
+[Site "Leningrad"]
+[Date "1951.??.??"]
+[Round "18.06"]
+[White "Chaplinsky"]
+[Black "Ustinov"]
+[Result "1-0"]
+[FEN "1r3k2/2q2b1p/5Qp1/1p2n3/p3P3/8/PPP3PP/1K1R1R2 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "18"]
+[Section "Theory"]
+[Topic "Intermediate Check & Deflection (Example 6)"]
+
+{ White forces the game with an intermediate check and deflection. } 1. Rd5 (
+1. Rd7 { Decisive sacrifice. } 1... Qxd7 2. Qh8+ Ke7 3. Qxe5+ Qe6 4. Qxb8 ( 4.
+Qc7+ { An essential intermediate check. } 4... Qd7 ( 4... Kf8 5. Qxb8+
+{ Black resigned. } ) 5. Rxf7+ ) 4... Qxa2+ 5. Kc1 Qa1+ 6. Kd2 Qxf1 ) 1-0
+
+
+
+[Event "Chapter 18: Forced Variations - Bogoljubow vs Spielmann 1927 (Example 7)"]
+[Site "Magdeburg"]
+[Date "1927.??.??"]
+[Round "18.07"]
+[White "E. Bogoljubow"]
+[Black "R. Spielmann"]
+[Result "0-1"]
+[FEN "5r1k/pp4pp/5r2/2b5/3qp3/1B4Q1/P3RPPP/5RK1 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "18"]
+[Section "Theory"]
+[Topic "Decisive Forcing Rook Sacrifice (Example 7)"]
+
+{ Black finds a forced win on the f2-square. } 1... Rxf2
+{ Striking at the pinned point. } 2. Rfxf2 ( 2. Rexf2 Rxf2 3. Qb8+ ( 3. Rxf2
+Qa1+ ) ( 3. Qxf2 Qe5 { Pinning and winning the queen. } ) 3... Rf8+ ) 2... Qa1+
+0-1
+
+
+
+[Event "Chapter 18: Forced Variations - Spielmann vs Grünfeld 1929 (Example 8)"]
+[Site "Karlsbad"]
+[Date "1929.??.??"]
+[Round "18.08"]
+[White "R. Spielmann"]
+[Black "E. Grünfeld"]
+[Result "1-0"]
+[FEN "r4rk1/1q3ppp/p1b1p1n1/1p6/3BP2P/1BP1Q1P1/P4P2/R2R2K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "18"]
+[Section "Theory"]
+[Topic "Pawn Storm & Decisive Bishop Sacrifice (Example 8)"]
+
+{ White attacks forcefully and wins the game. } 1. h5 { Driving the defender. }
+1... e5 ( 1... Ne7 2. Qg5 ( 2. Bxg7 { Demolishing Black's king shelter. } 2...
+Kxg7 3. Qg5+ Ng6 4. h6+
+{ Black has no defense against Qf6 followed by mate on g7. } ) 2... f6 3. Bxe6+
+Kh8 4. h6 ) 2. hxg6 exd4 3. gxf7+ Kh8 4. Rxd4 1-0
+
+
+

@@ -55,8 +55,9 @@ def add_san_move(parent_node, board, san_str, comment=None, csl=None, cal=None, 
     and attach comment/arrows/nags.
     Returns (new_node, move).
     """
-    # Clean up SAN string (remove trailing punctuation that might confuse parser, or let chess parse)
-    san_clean = san_str.replace("~", "").replace("\\#", "#").replace("?", "").replace("!", "").strip()
+    # Clean up SAN string (remove trailing punctuation and evaluations that confuse parser)
+    san_clean = re.sub(r'(\+\-|\-\+|\=\+|\+\=|\=|\?|\!|~)+$', '', san_str).strip()
+    san_clean = san_clean.replace("?", "").replace("!", "").replace("~", "").replace("=", "").replace("\\#", "#").strip()
     # Try direct parse or fuzzy parse
     try:
         move = board.parse_san(san_str.replace("~", ""))
