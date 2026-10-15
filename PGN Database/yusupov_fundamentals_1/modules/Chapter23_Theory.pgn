@@ -1,0 +1,234 @@
+[Event "Chapter 23: Smothered Mate - Lucena 1497"]
+[Site "Analysis"]
+[Date "1497.??.??"]
+[Round "23.01"]
+[White "Lucena"]
+[Black "Study"]
+[Result "1-0"]
+[FEN "rr4k1/6pp/2Q5/3KN3/q7/8/8/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "23"]
+[Section "Theory"]
+[Topic "The Classic Smothered Mate"]
+
+{ The classic smothered mate: A single knight mates the king, whose own pieces block its escape squares. }
+1. Qe6+ Kf8 ( 1... Kh8 2. Nf7+ Kg8 3. Nh6+
+{ An important double check. The black king cannot move to f8 in view of Qf7#. }
+3... Kf8 ( 3... Kh8 4. Qg8+
+{ A sacrifice involving decoying forces the rook to block the g8-square. } 4...
+Rxg8 5. Nf7#
+{ This is one of the oldest and most famous mating combinations in chess. } )
+4. Qf7# ) 2. Qf7# 1-0
+
+
+
+[Event "Chapter 23: Smothered Mate - Giese vs Buescher 1990"]
+[Site "Bremen"]
+[Date "1990.??.??"]
+[Round "23.02"]
+[White "F. Giese"]
+[Black "A. Buescher"]
+[Result "1-0"]
+[FEN "5r1k/q2bpQbp/3p2p1/6N1/2B5/P6P/5PP1/2R3K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "23"]
+[Section "Theory"]
+[Topic "Decoy Queen Sacrifice on g8"]
+
+{ In this case, the decoy sacrifice only works because the bishop helps by controlling the g8-square. }
+1. Qg8+ Rxg8 2. Nf7# 1-0
+
+
+
+[Event "Chapter 23: Smothered Mate - Greco 1620"]
+[Site "Europe"]
+[Date "1620.??.??"]
+[Round "23.03"]
+[White "N.N."]
+[Black "G. Greco"]
+[Result "0-1"]
+[FEN "rn1k1b2/pppb2p1/8/3Q1P2/6n1/5Nq1/PPPPB3/RNBK4 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "23"]
+[Section "Theory"]
+[Topic "Smothered Mate in the Centre"]
+
+{ It is not necessary for the king to be in the corner for you to be able to deliver a smothered mate! }
+1... Nf2+ 2. Ke1 Nd3+ 3. Kf1 ( 3. Kd1 Qe1+ { Once again - decoying! } 4. Nxe1
+Nf2# ) 3... Qf2# 0-1
+
+
+
+[Event "Chapter 23: Smothered Mate - Morphy 1859"]
+[Site "Paris"]
+[Date "1859.??.??"]
+[Round "23.04"]
+[White "P. Morphy"]
+[Black "N.N."]
+[Result "1-0"]
+[FEN "r1k4r/ppp1bq1p/2n1N3/6B1/3p2Q1/8/PPP2PPP/R5K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "23"]
+[Section "Theory"]
+[Topic "Smothered Mate on the Queenside"]
+
+{ This variation on the theme by Paul Morphy is particularly pretty. } 1. Nc5+
+Kd8 ( 1... Kb8 2. Nd7+ Kc8 3. Nb6+ Kd8 ( 3... Kb8 4. Qc8+ Rxc8 5. Nd7#
+{ The king is blocked in by five of its own pieces! } ) 4. Qd7# ) 2. Qd7# 1-0
+
+
+
+[Event "Chapter 23: Smothered Mate - Tal vs Portisch 1976"]
+[Site "Biel"]
+[Date "1976.??.??"]
+[Round "23.05"]
+[White "M. Tal"]
+[Black "L. Portisch"]
+[Result "1-0"]
+[FEN "1nq1r2k/5Qpp/pn2Pb2/1p3NN1/2p3PP/1P6/P4PK1/3R4 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "23"]
+[Section "Theory"]
+[Topic "Preparation of Smothered Mate"]
+
+{ In the next two examples, White demonstrates methods for the preparation of a smothered mate. }
+1. Nh6
+{ Black can only fend off the mating threat at the cost of huge material losses. }
+1... gxh6 ( 1... Rxe6 2. Nxe6 ) 2. Qxh7# 1-0
+
+
+
+[Event "Chapter 23: Smothered Mate - Dragunov vs Odrukovskij 1961"]
+[Site "Donetsk"]
+[Date "1961.??.??"]
+[Round "23.06"]
+[White "Dragunov"]
+[Black "Odrukovskij"]
+[Result "1-0"]
+[FEN "r1b1rbk1/pp1n1ppp/5p2/q1p2N2/3P4/2PB1Q2/PP3PPP/R1B2RK1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "23"]
+[Section "Theory"]
+[Topic "Opening Up the Kingside"]
+
+{ White prepares the smothered mate by breaking open lines toward the black king. }
+1. b4 cxb4 2. Qh5
+{ Threatening a discovered attack winning the queen or mating on h7/h8. } 2...
+b6 ( 2... Kh8 3. Qxf7 Qd8 4. Bc4 { Also good, threatening mate on g8. } ( 4.
+Nh6 { Threatens the smothered mate. } 4... gxh6 ( 4... Bd6 5. Qg8+ Rxg8 6. Nf7#
+) 5. Qxh7# ) ) 3. Ne7+ Bxe7 4. Qxh7+ Kf8 5. Qh8# 1-0
+
+
+
+[Event "Chapter 23: Smothered Mate - Alekhine 1933"]
+[Site "Pressburg"]
+[Date "1933.??.??"]
+[Round "23.07"]
+[White "A. Alekhine"]
+[Black "N.N."]
+[Result "1-0"]
+[FEN "r2br2k/pbqn2p1/1p2Qn1p/2p5/3P1P1N/P1PB4/1P1B2PP/3R1RK1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "23"]
+[Section "Theory"]
+[Topic "Partially Hemmed-in King"]
+
+{ Sometimes the defending king is only partially hemmed in by its own pieces, but the opposing pieces control key escape squares. }
+1. Ng6+ Kh7 2. Ne5+ Be4 ( 2... Kh8 3. Nf7+ Kg8 4. Nxh6+ Kh8 5. Qg8+ Rxg8 6.
+Nf7# { The bishop on d3 controls the h7-square. } ) 3. Bxe4+ Nxe4 4. Qg6+ Kg8
+5. Qxe8+ 1-0
+
+
+
+[Event "Chapter 23: Smothered Mate - Chennikov vs Radchenko 1960"]
+[Site "Krasnodar"]
+[Date "1960.??.??"]
+[Round "23.08"]
+[White "Chennikov"]
+[Black "Radchenko"]
+[Result "0-1"]
+[FEN "r3k2r/p1p3pp/3b4/1p2N3/2PP1n2/1B3P1q/PP2nR1P/RNB1Q2K b kq - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "23"]
+[Section "Theory"]
+[Topic "Knight Controlling f1 and h1"]
+
+{ From g3, the black knight controls the escape squares f1 and h1. } 1... Ng3+
+2. Kg1 Qg2+ { A typical decoy! } 3. Rxg2 Nh3# 0-1
+
+
+
+[Event "Chapter 23: Smothered Mate - Kandolin vs Ojanen 1962"]
+[Site "Helsinki"]
+[Date "1962.??.??"]
+[Round "23.09"]
+[White "Kandolin"]
+[Black "K. Ojanen"]
+[Result "0-1"]
+[FEN "r2q1rk1/pb2bppp/4pn2/1p4B1/2pnP3/6N1/PPPN2PP/R1Q1RBK1 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "23"]
+[Section "Theory"]
+[Topic "Knight + Queen Battery"]
+
+{ Demonstrating the strength of the discovered battery comprising knight + queen. }
+1... Ng4 { Not the only way to win, but the quickest way. } 2. Bxe7 Qb6
+{ Never just make a recapture automatically! Threatens ...Nf3+ and ...Qg1#. }
+3. Re3 ( 3. Kh1 Nf2+ 4. Kg1 Ne2+ 5. Bxe2 Nh3+ 6. Kh1 Qg1+ 7. Rxg1 Nf2# ) 3...
+Ne2+ 4. Bxe2 Qxe3+ 5. Kh1 Nf2+ 6. Kg1 Nxe4+ 7. Kh1 Nf2+ 8. Kg1 Nd3+ 9. Kh1 Nxc1
+0-1
+
+
+
+[Event "Chapter 23: Smothered Mate - Bernstein vs Metger 1907"]
+[Site "Ostend"]
+[Date "1907.??.??"]
+[Round "23.10"]
+[White "O. Bernstein"]
+[Black "J. Metger"]
+[Result "1-0"]
+[FEN "r6k/ppRrb1pp/5p2/nP2p3/4N3/P2P1NPq/Q3PP1P/5RK1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "23"]
+[Section "Theory"]
+[Topic "Threat of Discovered Check and Smothered Mate"]
+
+{ White creates unstoppable threats of discovered check and smothered mate. }
+1. Neg5 { The threat is not only Nxh3 but also Nf7+! } 1... fxg5 2. Nxe5
+{ Not so good, allowing black to activate the bishop with tempo. } ( 2. Rxd7
+Qxd7 3. Nxe5
+{ Black resigned. All queen moves lose to a discovered check or smothered mate. }
+) 2... Bd6 1-0
+
+
+
+[Event "Chapter 23: Smothered Mate - Lone Knight Endgame"]
+[Site "Analysis"]
+[Date "????.??.??"]
+[Round "23.11"]
+[White "Theory"]
+[Black "Study"]
+[Result "1-0"]
+[FEN "8/8/8/8/8/4N2p/5K1k/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "23"]
+[Section "Theory"]
+[Topic "Lone Knight Smothered Mate"]
+
+{ A lone knight, with the modest help of the king, mates the opposing king which is hemmed in. }
+1. Ng4+ Kh1 2. Kf1 { Black is in zugzwang and must block in his own king. }
+2... h2 3. Nf2# 1-0
+
+
+

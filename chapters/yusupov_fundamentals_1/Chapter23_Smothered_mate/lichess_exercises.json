@@ -1,0 +1,399 @@
+[
+  {
+    "id": "0B6OL",
+    "fen": "rn4rk/p5pp/q1p2p1N/2R5/3P4/4P3/PP3PPP/2R3K1 w - - 0 23",
+    "solution": "h6f7",
+    "rating": 815,
+    "stars": "\\(\\star\\)",
+    "themes": [
+      "master",
+      "mate",
+      "mateIn1",
+      "middlegame",
+      "oneMove",
+      "smotheredMate"
+    ],
+    "to_move": "White"
+  },
+  {
+    "id": "0GKhh",
+    "fen": "2r1r1k1/1p2b1pp/p7/6N1/4pP2/7n/PP1B2PP/RQ4RK b - - 0 26",
+    "solution": "h3f2",
+    "rating": 896,
+    "stars": "\\(\\star\\)",
+    "themes": [
+      "mate",
+      "mateIn1",
+      "middlegame",
+      "oneMove",
+      "smotheredMate"
+    ],
+    "to_move": "Black"
+  },
+  {
+    "id": "0AN77",
+    "fen": "r1b2rk1/pp3ppp/2n5/3Q4/1P6/2P2N1n/P3B1PP/RN4RK b - - 0 17",
+    "solution": "h3f2",
+    "rating": 915,
+    "stars": "\\(\\star\\)",
+    "themes": [
+      "mate",
+      "mateIn1",
+      "oneMove",
+      "opening",
+      "smotheredMate"
+    ],
+    "to_move": "Black"
+  },
+  {
+    "id": "0SI7q",
+    "fen": "r1bqkb1r/1p3ppp/p4n2/3pn3/2P5/1P6/PB1NNPPP/R2QKB1R b KQkq - 0 10",
+    "solution": "e5d3",
+    "rating": 919,
+    "stars": "\\(\\star\\)",
+    "themes": [
+      "mate",
+      "mateIn1",
+      "oneMove",
+      "opening",
+      "smotheredMate"
+    ],
+    "to_move": "Black"
+  },
+  {
+    "id": "0NyiD",
+    "fen": "r2qkbnr/p2bpppp/1pn5/1Bp5/4NP2/8/PPPPQ1PP/R1B1K1NR w KQkq - 4 7",
+    "solution": "e4d6",
+    "rating": 1164,
+    "stars": "\\(\\star\\)",
+    "themes": [
+      "mate",
+      "mateIn1",
+      "oneMove",
+      "opening",
+      "pin",
+      "smotheredMate"
+    ],
+    "to_move": "White"
+  },
+  {
+    "id": "0AlT8",
+    "fen": "r1bqkb1r/pp1pnpp1/4p3/1B2P1p1/3PN3/8/PP3PPP/R2Q1RK1 w kq - 0 12",
+    "solution": "e4d6",
+    "rating": 1187,
+    "stars": "\\(\\star\\)",
+    "themes": [
+      "mate",
+      "mateIn1",
+      "oneMove",
+      "opening",
+      "smotheredMate"
+    ],
+    "to_move": "White"
+  },
+  {
+    "id": "0bd00",
+    "fen": "2r1k2r/1p2p1bp/p2pp1p1/2n1P3/3B1P2/2N5/qPPQ2PP/2KR1B1R b k - 1 15",
+    "solution": "a2a1 c3b1 c5b3",
+    "rating": 1212,
+    "stars": "\\(\\star\\star\\)",
+    "themes": [
+      "mate",
+      "mateIn2",
+      "middlegame",
+      "pin",
+      "queensideAttack",
+      "short",
+      "smotheredMate"
+    ],
+    "to_move": "Black"
+  },
+  {
+    "id": "05bKI",
+    "fen": "r1b1k2N/pppp2pp/8/2q1p3/2B1n3/5n2/PPP3PP/RNBQ1R1K b q - 2 11",
+    "solution": "c5g1 f1g1 e4f2",
+    "rating": 1372,
+    "stars": "\\(\\star\\star\\)",
+    "themes": [
+      "kingsideAttack",
+      "mate",
+      "mateIn2",
+      "middlegame",
+      "sacrifice",
+      "short",
+      "smotheredMate"
+    ],
+    "to_move": "Black"
+  },
+  {
+    "id": "0AuRM",
+    "fen": "k3r2r/ppQ1n1pp/2n2p2/1N1p4/3P4/2PB2B1/PPK2P1P/q7 w - - 3 21",
+    "solution": "c7b8 c6b8 b5c7",
+    "rating": 1395,
+    "stars": "\\(\\star\\star\\)",
+    "themes": [
+      "mate",
+      "mateIn2",
+      "middlegame",
+      "queensideAttack",
+      "sacrifice",
+      "short",
+      "smotheredMate"
+    ],
+    "to_move": "White"
+  },
+  {
+    "id": "1IUjV",
+    "fen": "2R2rk1/3Q1ppp/p3p3/1p2P3/1P2n3/P3bN2/1B2BqPP/4R2K b - - 0 20",
+    "solution": "f2g1 e1g1 e4f2",
+    "rating": 1496,
+    "stars": "\\(\\star\\star\\)",
+    "themes": [
+      "kingsideAttack",
+      "mate",
+      "mateIn2",
+      "middlegame",
+      "sacrifice",
+      "short",
+      "smotheredMate"
+    ],
+    "to_move": "Black"
+  },
+  {
+    "id": "1ETg4",
+    "fen": "5rk1/p1Q2pp1/1pN1p3/3p3p/3q2n1/PP6/6PP/2R1R2K b - - 5 25",
+    "solution": "g4f2 h1g1 f2h3 g1h1 d4g1 e1g1 h3f2",
+    "rating": 1548,
+    "stars": "\\(\\star\\star\\)",
+    "themes": [
+      "discoveredCheck",
+      "doubleCheck",
+      "kingsideAttack",
+      "mate",
+      "mateIn4",
+      "middlegame",
+      "sacrifice",
+      "smotheredMate",
+      "veryLong"
+    ],
+    "to_move": "Black"
+  },
+  {
+    "id": "0vFLA",
+    "fen": "Q7/b1p3pk/p3b1Np/1p6/4nN2/4q3/PPP3PP/3R1R1K b - - 8 23",
+    "solution": "e3g1 f1g1 e4f2",
+    "rating": 1648,
+    "stars": "\\(\\star\\star\\)",
+    "themes": [
+      "kingsideAttack",
+      "mate",
+      "mateIn2",
+      "middlegame",
+      "sacrifice",
+      "short",
+      "smotheredMate"
+    ],
+    "to_move": "Black"
+  },
+  {
+    "id": "BatcX",
+    "fen": "7k/6pp/8/r3p1N1/8/bb6/5PPP/2R3K1 w - - 6 36",
+    "solution": "c1c8 a3f8 c8f8 b3g8 g5f7",
+    "rating": 1660,
+    "stars": "\\(\\star\\star\\star\\)",
+    "themes": [
+      "endgame",
+      "long",
+      "mate",
+      "mateIn3",
+      "smotheredMate"
+    ],
+    "to_move": "White"
+  },
+  {
+    "id": "7wVAA",
+    "fen": "6k1/1P2Qpp1/4p2p/3p4/3PnP2/5N2/1q4PP/4N1K1 b - - 0 29",
+    "solution": "b2f2 g1h1 f2f1 f3g1 e4f2",
+    "rating": 1694,
+    "stars": "\\(\\star\\star\\star\\)",
+    "themes": [
+      "endgame",
+      "long",
+      "mate",
+      "mateIn3",
+      "smotheredMate"
+    ],
+    "to_move": "Black"
+  },
+  {
+    "id": "A0QUX",
+    "fen": "3Q4/4r1kp/6p1/5p2/1PP5/3nqB1N/6PP/6RK b - - 0 33",
+    "solution": "e3g1 h3g1 d3f2",
+    "rating": 1871,
+    "stars": "\\(\\star\\star\\star\\)",
+    "themes": [
+      "mate",
+      "mateIn2",
+      "middlegame",
+      "sacrifice",
+      "short",
+      "smotheredMate"
+    ],
+    "to_move": "Black"
+  },
+  {
+    "id": "5teid",
+    "fen": "r4rk1/1b4pp/4p1p1/4N3/P1B1nP2/7Q/1P1q3P/2R3K1 w - - 3 33",
+    "solution": "h3e6 f8f7 e6f7 g8h8 f7g8 a8g8 e5f7",
+    "rating": 1948,
+    "stars": "\\(\\star\\star\\star\\)",
+    "themes": [
+      "fork",
+      "mate",
+      "mateIn4",
+      "middlegame",
+      "sacrifice",
+      "smotheredMate",
+      "veryLong"
+    ],
+    "to_move": "White"
+  },
+  {
+    "id": "01oma",
+    "fen": "r4q1k/1p4pp/1n2Q1pN/p3P3/Pbp1P3/8/1P2p1PP/5RK1 w - - 0 26",
+    "solution": "f1f8 a8f8 e6g8 f8g8 h6f7",
+    "rating": 2007,
+    "stars": "\\(\\star\\star\\star\\)",
+    "themes": [
+      "kingsideAttack",
+      "long",
+      "mate",
+      "mateIn3",
+      "middlegame",
+      "sacrifice",
+      "smotheredMate"
+    ],
+    "to_move": "White"
+  },
+  {
+    "id": "GI0Kh",
+    "fen": "r1b2rk1/1p2pp1p/pq1p2p1/8/2NnPPn1/2NB4/PPPQ2PP/R4RK1 b - - 3 15",
+    "solution": "d4e2 g1h1 b6g1 f1g1 g4f2",
+    "rating": 2074,
+    "stars": "\\(\\star\\star\\star\\)",
+    "themes": [
+      "discoveredCheck",
+      "doubleCheck",
+      "kingsideAttack",
+      "long",
+      "mate",
+      "mateIn3",
+      "middlegame",
+      "sacrifice",
+      "smotheredMate"
+    ],
+    "to_move": "Black"
+  },
+  {
+    "id": "4KiYz",
+    "fen": "Q4b1B/4kp1p/4b1p1/1p6/4n3/8/PPP2qPP/RN1K3R b - - 1 17",
+    "solution": "e6g4 d1c1 f8h6 b1d2 f2d2 c1b1 d2c1 h1c1 e4d2",
+    "rating": 2120,
+    "stars": "\\(\\star\\star\\star\\)",
+    "themes": [
+      "mate",
+      "mateIn5",
+      "middlegame",
+      "sacrifice",
+      "smotheredMate",
+      "veryLong"
+    ],
+    "to_move": "Black"
+  },
+  {
+    "id": "0BSZ7",
+    "fen": "r3k2r/1p2ppbp/pq1p2p1/3N4/3nPPn1/3B4/PPPQ2PP/R1B2RK1 b kq - 3 16",
+    "solution": "d4e2 g1h1 b6g1 f1g1 g4f2",
+    "rating": 2186,
+    "stars": "\\(\\star\\star\\star\\)",
+    "themes": [
+      "discoveredCheck",
+      "doubleCheck",
+      "kingsideAttack",
+      "long",
+      "mate",
+      "mateIn3",
+      "middlegame",
+      "sacrifice",
+      "smotheredMate"
+    ],
+    "to_move": "Black"
+  },
+  {
+    "id": "nn8yH",
+    "fen": "kr3bnr/pp2p1pp/1q6/QN2pb2/3P4/4PB2/PP1K2PP/7R w - - 6 20",
+    "solution": "a5a7 b6a7 b5c7",
+    "rating": 2195,
+    "stars": "\\(\\star\\star\\star\\)",
+    "themes": [
+      "mate",
+      "mateIn2",
+      "middlegame",
+      "queensideAttack",
+      "sacrifice",
+      "short",
+      "smotheredMate"
+    ],
+    "to_move": "White"
+  },
+  {
+    "id": "tyuig",
+    "fen": "r3k2r/2p2p2/p1ppb3/2b1P1Q1/3q2n1/2NB2B1/PPP3PP/R4R1K b kq - 0 17",
+    "solution": "d4g1 f1g1 h8h2 g3h2 g4f2",
+    "rating": 2222,
+    "stars": "\\(\\star\\star\\star\\)",
+    "themes": [
+      "kingsideAttack",
+      "long",
+      "mate",
+      "mateIn3",
+      "middlegame",
+      "sacrifice",
+      "smotheredMate"
+    ],
+    "to_move": "Black"
+  },
+  {
+    "id": "ZOLhk",
+    "fen": "rn1q3r/1pk3pp/1bp5/4N3/P1BPn1Q1/B1p5/6PP/RN3RK1 b - - 0 18",
+    "solution": "d8d4 g1h1 d4g1 f1g1 e4f2",
+    "rating": 2251,
+    "stars": "\\(\\star\\star\\star\\)",
+    "themes": [
+      "long",
+      "mate",
+      "mateIn3",
+      "middlegame",
+      "sacrifice",
+      "smotheredMate"
+    ],
+    "to_move": "Black"
+  },
+  {
+    "id": "XE66S",
+    "fen": "r4r1k/ppp1p1bp/4Q1b1/P1P3N1/2Bq2n1/3p4/1P3PP1/R1B1K2R w KQ - 3 22",
+    "solution": "e6g8 f8g8 h1h7 g6h7 g5f7",
+    "rating": 2349,
+    "stars": "\\(\\star\\star\\star\\)",
+    "themes": [
+      "kingsideAttack",
+      "long",
+      "mate",
+      "mateIn3",
+      "middlegame",
+      "sacrifice",
+      "smotheredMate"
+    ],
+    "to_move": "White"
+  }
+]
