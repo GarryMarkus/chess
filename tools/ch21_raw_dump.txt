@@ -1,0 +1,283 @@
+============================================================
+Annotator: None | Round: ? | White: Pawn Combinations | Black: Pawn Combinations
+FEN: None
+Root comment: @@HeaderStart@@Contents@@HeaderEnd@@✔ Underpromotion  ✔ Two connected passed pawns on the 6th  (3rd)  rank  ✔ The pawn phalanx  ✔ The pawn fork  ✔ Mating motifs with pawns  @@HeaderStart@@Chapter 21: Pawn Combinations@@HeaderEnd@@   (Tactics 10)   The famous French chess master François-André Philidor called the pawn the soul of chess. In the chapters on 'Combinations involving promotion' and 'The double attack,' we have already learned something about the capacities of the pawns. These pawns are very important tactical elements, as we shall also learn in this lesson.
+--
+============================================================
+Annotator: None | Round: ? | White: Pawn Combinations | Black: Underpromotion 21-1
+FEN: 1k1r4/pP2q3/8/Q7/8/6bP/6P1/2R4K w - - 0 1
+Root comment: Underpromotion  An especially spectacular tactic is an underpromotion, when the pawn does not promote to a queen, but to a rook, bishop or knight. The last case is the most frequent underpromotion and is linked to a gain of tempo by check or to a knight fork.  Em. Lasker, 1900
+Rc8+
+  Rxc8 {If  1...Kxb7  , then  2.Rxd8+–.   But not  2.Qxd8??  due to  2...Qe1#.}
+    Qxa7+
+      Kxa7 {Or  2...Kc7  3. bxc8Q++–.}
+        bxc8=N+ {+- With a winning knight fork.   3. bxc8Q?? would allow  3...Qe1#.}
+============================================================
+Annotator: None | Round: ? | White: Pawn Combinations | Black: Underpromotion 21-2
+FEN: r1bn4/pp2k3/4P3/7K/3N4/PB6/1PP3r1/4R3 w - - 0 1
+Root comment: K. Richter – N.N., Berlin 1930
+Nf5+ {White wants to employ his well-coordinated forces for a final attack on the black king before Black can manage to bring his extra material into play.}
+  Kf6 {But apparently Black has found the only way to win.   1...Ke8  leads only to a repetition of moves:  2.Nd6+   But not  2.e7??  Bxf5  3.Ba4+  Nc6–+  2...Ke7  3.Nf5+}
+    e7
+      Bxf5 {A fatal error in a won position. Black was reckoning simply on  3. e8QRh2#  and had completely forgotten the motif of underpromotion.   The correct move is  2...Bd7  and Black is winning.   The spectacular  2...Ne6!?  works as well:  3. e8QNg7+!–+  4.Nxg7  Rh2#}
+        e8=N#
+============================================================
+Annotator: None | Round: ? | White: Pawn Combinations | Black: Two Connected Passed Pawns 21-3
+FEN: 7k/8/8/8/1p6/r1p5/P1R5/5K2 b - - 0 1
+Root comment: Two Connected Passed Pawns  Two connected passed pawns are much stronger than a single passed pawn because they can offer each other mutual support. In the endgame, a rook cannot stop two connected passed pawns on the 6th  (or 3rd)  rank  (or one on the 7th and the other on the 5th rank)  .
+Rxa2
+  Rxa2
+    b3
+      Ra8+
+        Kg7
+          Ke2 {If  4.Rb8  , then  4...c2–+   While after  4.Rc8  there comes  4...b2–+}
+            b2
+              Rb8
+                c2
+============================================================
+Annotator: None | Round: ? | White: Pawn Combinations | Black: The Pawn Phalanx 21-4
+FEN: 2b5/1r6/2kBp1p1/p2pP1P1/2pP4/1pP3K1/1R3P2/8 b - - 0 1
+Root comment: The Pawn Phalanx  In the next example, Aron Nimzowitsch made superb use of the penetrative power of a pawn phalanx against the author of Pawn Power in Chess.  H. Kmoch – A. Nimzowitsch, Bad Niendorf 1927  How can Black break down the blockade on the queenside and conduct his pawns to their much-desired promotion?
+Rb4 {Nimzowitsch sacrifices his strongest piece! The threat is ...Ra4-a2, followed by ...a5-a4-a3.}
+  cxb4
+    a4
+      b5+
+        Kxb5 {The three connected passed pawns simply cannot be stopped.}
+          Ba3
+            c3
+              Rb1
+                Kc4
+                  f4
+                    Kxd4 {This is the simplest. Now Black has obtained a fourth connected passed pawn!}
+                      Kf2
+                        Kc4
+                          Ke1
+                            d4
+                              Ke2
+                                Kd5
+                                  Kf3 {If  10.Kd3  , then  10...Ba6#.}
+                                    Bb7 {Don’t be too hasty! Black brings his bishop into the game.}
+                                      Re1
+                                        Kc4+
+                                          Kf2
+                                            b2
+                                              f5
+                                                exf5
+                                                  e6
+                                                    Bc6 {For example,}
+                                                      e7
+                                                        Kb3
+                                                          Re6
+                                                            Be8
+============================================================
+Annotator: None | Round: ? | White: Pawn Combinations | Black: The Pawn Fork 21-5
+FEN: r2q1rk1/ppp1bppp/2bp1n2/8/2BQPP2/2N1B2P/PPP3P1/R4RK1 b - - 0 1
+Root comment: The Pawn Fork  The following typical exchanging combination uses the pawn fork to win the piece back and destroy the opposing centre.  R. Spielmann – E. Cohn, Ostend 1907
+Nxe4
+  Nxe4
+    d5
+      Ng5
+        dxc4
+          Qxc4
+            Qd7 {Black has the bishop pair and stands better. The c6-bishop is particularly strong.}
+============================================================
+Annotator: None | Round: ? | White: Pawn Combinations | Black: The Pawn Fork 21-6
+FEN: None
+Root comment: S. Tarrasch – Em. Lasker, Berlin 1916
+e4
+  e5
+    Nf3
+      Nc6
+        Bc4
+          Nf6
+            Nc3 {Diagram 21-6   There is a standard reply to this variation.}
+              Nxe4
+                Nxe4 {5.Bxf7+  Kxf7  6.Nxe4  d5  7.Neg5+  Kg8  is even better for Black.}
+                  d5
+                    Bd3
+                      dxe4
+                        Bxe4
+                          Bd6 {Black has no opening problems.}
+============================================================
+Annotator: None | Round: ? | White: Pawn Combinations | Black: Mating Motifs With Pawns 21-7
+FEN: 8/5p2/8/5pPp/6kB/7p/5K1P/8 w - - 0 1
+Root comment: Mating Motifs With Pawns  Pawns are not only superb at supporting attacks when the occasion arises they can also deliver mate themselves. Here are two spectacular examples.  R. Skuja, 1956
+Ke3 {1.Bg3?  is bad, on account of  1...f4.}
+  Kxh4 {If  1...f4+  2.Ke4  f3   2...Kxh4  3.g6!  – see the main variation.  Then  3.Bf2+–.}
+    g6 {White is aiming for a zugzwang position.}
+      f4+ {Or  2...fxg6  3.Kf4  wins similarly.}
+        Kf3
+          fxg6
+            Kxf4 {⨀}
+              g5+
+                Kf3
+                  g4+
+                    Kf4
+                      g3
+                        hxg3#
+============================================================
+Annotator: None | Round: ? | White: Pawn Combinations | Black: Mating Motifs With Pawns 21-8
+FEN: 8/8/R7/pp5p/2bK3k/2P5/6P1/8 w - - 0 1
+Root comment: Moldojarov – Samochanov, Correspondence 1974
+Rg6 {White is playing for mate.   1.Rxa5?  Kg3=  would only lead to a draw.}
+  a4
+    Ke3
+      a3
+        Kf4
+          a2
+            Rg3 {Threatening Rh3#.}
+              Be6
+                Rh3+
+                  Bxh3
+                    g3#
+============================================================
+Annotator: None | Round: ? | White: Pawn Combinations | Black: Exercise 21-1 *
+FEN: 6r1/5p1p/5Kpk/6R1/7P/p7/6P1/8 w - - 0 1
+Root comment: 
+g4 {But not  1.Ra5  Rb8  2.g4  Rb6+  3.Kxf7  Rb7+=.}
+  a2
+    Rh5+
+      gxh5
+        g5+
+          Rxg5
+            hxg5# {1 point}
+============================================================
+Annotator: None | Round: ? | White: Pawn Combinations | Black: Exercise 21-2 *
+FEN: 8/8/8/6K1/2kp3P/2p5/2Pr4/2R5 b - - 0 1
+Root comment: 
+Rxc2 {1...d3?  2.cxd3+  Kxd3  3.h5  c2  4.h6  Rd1  5.Rxc2=}
+  Rxc2
+    d3 {1 point}
+      Rc1 {Or  3.Rxc3+  Kxc3  4.h5  d2  5.h6  d1Q  6.h7  Qd4–+.}
+        d2
+          Rd1
+            c2
+============================================================
+Annotator: None | Round: ? | White: Pawn Combinations | Black: Exercise 21-3 *
+FEN: 8/2k5/8/8/R4b2/4p1p1/5rP1/4B1K1 b - - 0 1
+Root comment: Woizechowski – Sandler, Riga 1982
+e2
+  Bxf2 {Or  2.Rxf4  Rxf4  3.Bxg3  Kc6–+.}
+    Be3 {1 point}
+      Ra1
+        gxf2+ {But not  3...Bxf2+?  4.Kh1  e1Q+  5.Rxe1  Bxe1  and White has set up a drawing fortress.}
+============================================================
+Annotator: None | Round: ? | White: Pawn Combinations | Black: Exercise 21-4 **
+FEN: 2r3k1/5pp1/7p/b2q1p2/3P4/pRPQ2B1/P5PP/6K1 b - - 0 1
+Root comment: G. Stahlberg – V. Menchik, Moscow 1935
+Qxb3 {1 point   In the game, Menchik played  1...Bc7?.  Instead, the Women’s World Champion could have won the game with a promotion combination.}
+  axb3
+    a2 {1 point   But not  2...Bxc3  , because of  3.Qa6.}
+      Qd1
+        Bxc3
+============================================================
+Annotator: None | Round: ? | White: Pawn Combinations | Black: Exercise 21-5 **
+FEN: 3r2k1/p6p/b2r2p1/2qPQp2/2P2P2/8/6BP/R4R1K w - - 0 1
+Root comment: V. Panov – M. Taimanov, Moscow 1952
+Rxa6 {White now creates a pawn phalanx and wins the game.   1.Qe7  is not so energetic  (only 1 point)  .}
+  Rxa6
+    d6 {2 points}
+      Qxe5 {If  2...Qxd6  , then  3.Bd5+  Kf8  4.Qh8+  Ke7  5.Qg7+  Ke8  6.Qf7#.}
+        fxe5
+          Ra5
+            Bd5+
+              Kf8
+                Rb1
+============================================================
+Annotator: None | Round: ? | White: Pawn Combinations | Black: Exercise 21-6 ***
+FEN: 5r1k/p6p/1p1p1qp1/2pQpr2/8/2PP2P1/PP2RPKP/5R2 b - - 0 1
+Root comment: A. Medina Garcia – H. Mecking, Palma de Mallorca 1969
+e4 {2 points   Black seizes his chance and activates his pawns in the centre.   Only 1 point for  1...Rf3.}
+  Qc4 {If   2.Qxe4  ,  then  2...Re5  3.Qg4  h5–+.  (1 point)}
+    d5
+      Qb5
+        e3
+          f4 {4.Rxe3  Rxf2+  5.Rxf2  Qxf2+–+   But White had a last chance to save the game with  4.d4!!  Rxf2  5.Rexf2  exf2  6.Qd3  , when he would win the f2-pawn back and be able to scrape home with a draw eventually.}
+            d4 {Another very strong move is  4...Qe6.}
+              Rc1
+                g5 {-+}
+                  cxd4
+                    gxf4
+                      Kh1
+                        fxg3
+                          Qd7
+                            cxd4
+                              Rg1
+                                Rf2
+============================================================
+Annotator: None | Round: ? | White: Pawn Combinations | Black: Exercise 21-7 **
+FEN: 8/3P1pkp/2n2Np1/8/5b2/B6P/5PP1/6K1 w - - 0 1
+Root comment: I. Csom – T. Ghitescu, Siegen Olympiad 1970
+Be7 {1 point}
+  Bg5 {Other moves lose more simply:  1...Bc7  2.Ne8++–   Or  1...Nxe7  2.Ne8+  Kf8  3. d8Q+–.}
+    Ne8+
+      Kh6
+        Bf8+
+          Kh5
+            Ng7+ {1 point}
+              Kh4 {Or  4...Kh6  5.Nf5+  Kh5  6.g4#.}
+                Kh2 {Threatening g3#.}
+                  Bd8 {Or  5...Bf4+  6.g3++–.}
+                    f4 {Threatening g3# once more, this time decisively.}
+============================================================
+Annotator: None | Round: ? | White: Pawn Combinations | Black: Exercise 21-8 **
+FEN: 4r1k1/4P1p1/7p/1pp1N3/7P/4q2n/P5Q1/5R1K w - - 0 1
+Root comment: B. Gulko – K. Grigorian, USSR 1971
+Rf8+ {1.Ng6!?+–  (1 point)  is also good enough, but the move in the game wins in a more forcing manner.}
+  Rxf8 {1...Kh7  2.Qg6#}
+    Qd5+ {1 point}
+      Kh7 {2...Kh8  3. exf8Q++–}
+        exf8=N+ {1 point}
+          Kh8
+            Neg6#
+============================================================
+Annotator: None | Round: ? | White: Pawn Combinations | Black: Exercise 21-9 *
+FEN: 3Q4/p3b1k1/2p2rPp/2q5/4B3/P2P4/7P/6RK w - - 0 1
+Root comment: Piotrowski – Tannenberg, Lemberg 1926
+Qh8+
+  Kxh8
+    g7+
+      Kg8
+        Bh7+
+          Kxh7
+            g8=Q# {1 point}
+============================================================
+Annotator: None | Round: ? | White: Pawn Combinations | Black: Exercise 21-10 **
+FEN: 8/5p2/8/5KPp/7k/7p/7P/8 w - - 0 1
+Root comment: E. Melnichenko, 1979
+g6 {1.Kf4  would be wrong, on account of  1...f5!=.}
+  fxg6+ {1...f6  2.Kxf6+–}
+    Kf4 {⨀}
+      g5+
+        Kf3 {Or  3.Kf5  g4  4.Kf4  g3  5.hxg3#.}
+          g4+
+            Kf4
+              g3
+                hxg3# {2 points}
+============================================================
+Annotator: None | Round: ? | White: Pawn Combinations | Black: Exercise 21-11 *
+FEN: r1bq1rk1/ppp2pp1/1bnp1n1p/8/2BPP3/2N1BN1P/PP3PP1/R2Q1RK1 b - - 0 1
+Root comment: R. Spielmann – L. Forgacs, Ostend 1907
+Nxe4 {1 point}
+  Nxe4
+    d5
+      Bxd5
+        Qxd5
+          Nc3
+            Qd6
+============================================================
+Annotator: None | Round: ? | White: Pawn Combinations | Black: Exercise 21-12 *
+FEN: 1nk1r1r1/pp2n1pp/4p3/q2pPp1N/b1pP1P2/B1P2R2/2P1B1PP/R2Q2K1 w - - 0 1
+Root comment: Goljak – Gajduk, Moscow 1949
+Bb4 {1.Nf6 !?  gxf6  2.exf6  (1 point)  2...Rgf8 ?!   If  2...Nec6  , then  3.f7+–   But a more stubborn defence would be  2...Ng6  3.f7  Qc7!  4.fxe8=Q+  Rxe8  +=  3.Bxe7  Rf7  4.Re3  (∆ Bh5)  Nd7  5.Bh5  Rexe7  6.fxe7  Rxe7  7.Qe1  +-  Was the game. It has the right idea, but it was more precise to include 1. Bb4!}
+  Qb5 {Before playing}
+    Nf6
+      gxf6
+        exf6
+          Ng6
+            f7 {Also 1 point. The game gives Black more defensive resources.}
+============================================================
+Annotator: None | Round: ? | White: Pawn Combinations | Black: Scoring
+FEN: None
+Root comment: @@HeaderStart@@Scoring@@HeaderEnd@@  Maximum number of points is 19  16 points and above: Excellent  13 points and above: Good  9 points: Pass mark  If you scored less than 9 points, we recommend that you read the chapter again and repeat the exercises which you got wrong.
+--

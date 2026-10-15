@@ -1,0 +1,178 @@
+[Event "Chapter 21: Pawn Combinations - Em. Lasker 1900"]
+[Site "Analysis"]
+[Date "1900.??.??"]
+[Round "21.01"]
+[White "Em. Lasker"]
+[Black "Study"]
+[Result "1-0"]
+[FEN "1k1r4/pP2q3/8/Q7/8/6bP/6P1/2R4K w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "21"]
+[Section "Theory"]
+[Topic "Underpromotion to Knight Fork"]
+
+{ Underpromotion: An especially spectacular tactic is an underpromotion. } 1.
+Rc8+ Kxb7 { King capture allows the rook capture. } ( 1... Rxc8 2. Qxa7+ Kc7 (
+2... Kxa7 3. bxc8=N+ { Winning knight fork. } ( 3. bxc8=Q
+{ Promoting to queen blunders checkmate. } 3... Qe1# ) ) 3. bxc8=Q+
+{ Winning easily. } ) 2. Rxd8
+{ Decisive material advantage; capturing with the queen blunders checkmate. }
+2... Qxd8 { A fatal blunder allowing back rank checkmate. } 3. Qe1 1-0
+
+
+
+[Event "Chapter 21: Pawn Combinations - Richter vs N.N. 1930"]
+[Site "Berlin"]
+[Date "1930.??.??"]
+[Round "21.02"]
+[White "K. Richter"]
+[Black "N.N."]
+[Result "1-0"]
+[FEN "r1bn4/pp2k3/4P3/7K/3N4/PB6/1PP3r1/4R3 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "21"]
+[Section "Theory"]
+[Topic "Underpromotion Mate"]
+
+{ White launches a final attack before Black can mobilize his extra material. }
+1. Nf5+ Ke8 { Leads to repetition. } ( 1... Kf6 2. e7 Bd7
+{ The correct defence, winning for Black. } ( 2... Ne6 3. e8=Q Ng7+ 4. Nxg7
+Rh2# ) ( 2... Bxf5 { Fatal error in a won position. } 3. e8=N#
+{ Underpromotion checkmate! } ) ) 2. e7 { Blunder. } ( 2. Nd6+ Ke7 3. Nf5+ )
+2... Bxf5 3. Ba4+ Nc6 { Winning for Black. } 1-0
+
+
+
+[Event "Chapter 21: Pawn Combinations - Two Connected Passed Pawns"]
+[Site "Analysis"]
+[Date "1980.??.??"]
+[Round "21.03"]
+[White "Theory"]
+[Black "Connected Pawns"]
+[Result "0-1"]
+[FEN "7k/8/8/8/1p6/r1p5/P1R5/5K2 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "21"]
+[Section "Theory"]
+[Topic "Two Connected Passed Pawns on the 6th (3rd) Rank"]
+
+{ Two connected passed pawns on the 6th or 3rd rank cannot be stopped by a lone rook. }
+1... Rxa2 2. Rxa2 b3 3. Ra8+ Kg7 4. Rb8 ( 4. Rc8 b2 { Unstoppable promotion. }
+) ( 4. Ke2 b2 5. Rb8 c2 { Black promotes and wins. } ) 4... c2
+{ Unstoppable promotion. } 0-1
+
+
+
+[Event "Chapter 21: Pawn Combinations - Kmoch vs Nimzowitsch 1927"]
+[Site "Bad Niendorf"]
+[Date "1927.??.??"]
+[Round "21.04"]
+[White "H. Kmoch"]
+[Black "A. Nimzowitsch"]
+[Result "0-1"]
+[FEN "2b5/1r6/2kBp1p1/p2pP1P1/2pP4/1pP3K1/1R3P2/8 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "21"]
+[Section "Theory"]
+[Topic "The Pawn Phalanx Breakthrough"]
+
+{ Nimzowitsch makes superb use of the penetrative power of a pawn phalanx. }
+1... Rb4 { Sacrificing the strongest piece to free the connected pawns. } 2.
+cxb4 a4 3. b5+ Kxb5 4. Ba3 c3 5. Rb1 Kc4 6. f4 Kxd4
+{ Obtaining a fourth connected passed pawn. } 7. Kf2 Kc4 8. Ke1 d4 9. Ke2 Kd5
+10. Kd3 ( 10. Kf3 Bb7 { Activating the bishop. } 11. Re1 Kc4+ 12. Kf2 b2 13. f5
+exf5 14. e6 Bc6 15. e7 Kb3 16. Re6 Be8 { The pawns promote decisively. } )
+10... Ba6# 0-1
+
+
+
+[Event "Chapter 21: Pawn Combinations - Spielmann vs Cohn 1907"]
+[Site "Ostend"]
+[Date "1907.??.??"]
+[Round "21.05"]
+[White "R. Spielmann"]
+[Black "E. Cohn"]
+[Result "0-1"]
+[FEN "r2q1rk1/ppp1bppp/2bp1n2/8/2BQPP2/2N1B2P/PPP3P1/R4RK1 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "21"]
+[Section "Theory"]
+[Topic "Central Exchanging Combination with Pawn Fork"]
+
+{ A typical exchanging combination using the pawn fork to destroy the opposing centre. }
+1... Nxe4 2. Nxe4 d5 3. Ng5 dxc4 4. Qxc4 Qd7
+{ Black has the bishop pair and stands better. } 0-1
+
+
+
+[Event "Chapter 21: Pawn Combinations - Tarrasch vs Lasker 1916"]
+[Site "Berlin"]
+[Date "1916.??.??"]
+[Round "21.06"]
+[White "S. Tarrasch"]
+[Black "Em. Lasker"]
+[Result "0-1"]
+[FEN "r1bqkb1r/pppp1ppp/2n2n2/4p3/2B1P3/2N2N2/PPPP1PPP/R1BQK2R b KQkq - 4 4"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "21"]
+[Section "Theory"]
+[Topic "Pawn Fork in the Four Knights Opening"]
+
+{ There is a standard reply to this variation: the pawn fork. } 4... Nxe4 5.
+Bxf7+ ( 5. Nxe4 d5 6. Bd3 dxe4 7. Bxe4 Bd6
+{ Black has equalized easily with active play. } ) 5... Kxf7 6. Nxe4 d5 7.
+Neg5+ Kg8 { Even better for Black. } 0-1
+
+
+
+[Event "Chapter 21: Pawn Combinations - R. Skuja 1956"]
+[Site "Analysis"]
+[Date "1956.??.??"]
+[Round "21.07"]
+[White "R. Skuja"]
+[Black "Study"]
+[Result "1-0"]
+[FEN "8/5p2/8/5pPp/6kB/7p/5K1P/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "21"]
+[Section "Theory"]
+[Topic "Pawn Checkmate / Zugzwang"]
+
+{ Pawns can deliver mate themselves in spectacular fashion. } 1. Bg3
+{ Losing the bishop. } ( 1. Ke3 f4+ ( 1... Kxh4 2. g6
+{ Aiming for a zugzwang position. } 2... fxg6 ( 2... f4+ 3. Kf3 fxg6 4. Kxf4
+{ Mutual zugzwang. } 4... g5+ 5. Kf3 g4+ 6. Kf4 g3 7. hxg3#
+{ Checkmate delivered by a pawn! } ) 3. Kf4 { Wins similarly. } ) 2. Ke4 f3 3.
+Bf2 { White wins. } ) 1... f4 1-0
+
+
+
+[Event "Chapter 21: Pawn Combinations - Moldojarov vs Samochanov 1974"]
+[Site "Correspondence"]
+[Date "1974.??.??"]
+[Round "21.08"]
+[White "Moldojarov"]
+[Black "Samochanov"]
+[Result "1-0"]
+[FEN "8/8/R7/pp5p/2bK3k/2P5/6P1/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "21"]
+[Section "Theory"]
+[Topic "Mating Net Completed by Pawn"]
+
+{ White weaves a mating net using the rook and king, finished by the g-pawn. }
+1. Rxa5 { Passive pawn capture allows Black to draw. } ( 1. Rg6
+{ Playing for mate. } 1... a4 2. Ke3 a3 3. Kf4 a2 4. Rg3 { Threatening Rh3#. }
+4... Be6 5. Rh3+ Bxh3 6. g3# { Pawn checkmate! } ) 1... Kg3 { Equal endgame. }
+1-0
+
+
+

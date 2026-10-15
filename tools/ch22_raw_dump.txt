@@ -1,0 +1,264 @@
+============================================================
+Annotator: None | Round: ? | White: The Wrong Bishop | Black: The Wrong Bishop
+FEN: None
+Root comment: @@HeaderStart@@Contents@@HeaderEnd@@✔ Fortress I  ✔ Cutting off from the ‘saving corner’  ✔ Fortress II  @@HeaderStart@@Chapter 22: The Wrong Bishop@@HeaderEnd@@   (Endgame 4)   Sometimes in a game of chess, quite a large material advantage is not sufficient for victory. One example of this will be found in this lesson: an elementary defensive fortress based on the concept of the wrong bishop.
+--
+============================================================
+Annotator: None | Round: ? | White: The Wrong Bishop | Black: The Wrong Bishop 22-1
+FEN: 7k/8/8/6KP/4B3/8/8/8 w - - 0 1
+Root comment: Fortress 1 =  Although White is ahead by a bishop and a pawn, he cannot win the game. The defence is very simple: all the black king has to do is remain in the corner. The white king and the light-squared bishop are not in a position to drive the black king out of the dark corner square h8.  So we say that White has the wrong bishop. In fact, if White had a dark-squared bishop, the win would be a very easy one.  It is very important to point out here that White has a rook pawn. In every other case, White could win with the help of a simple zugzwang.
+Kf6
+  Kg8
+    h6
+      Kh8 {White can only go for stalemate.}
+        h7 {Even if White had some more pawns on the h-file, the position would remain a draw!}
+============================================================
+Annotator: None | Round: ? | White: The Wrong Bishop | Black: The Wrong Bishop 22-2
+FEN: 5k2/8/7P/8/8/8/8/1B2K3 w - - 0 1
+Root comment: It is only when the stronger side manages to cut the opposing king off from the saving corner that one can hope for a win.  Example 1 +-
+Ba2 {+- The black king cannot get into the corner and White wins by zugzwang.   1.Bh7?  Kf7  2.Kf2  would not be so good here, on account of  2...Kf6!  with the threat of ...Kg5. White would win in this position if his king could reach the f4-square. But here he cannot avoid a repetition of moves:  3.Be4  Kf7  (∆ ...Kg8)  4.Bh7  Kf6=  This is an important king manoeuvre, which we shall see again.}
+============================================================
+Annotator: None | Round: ? | White: The Wrong Bishop | Black: The Wrong Bishop 22-3
+FEN: 8/8/5k1P/8/8/8/8/3BK3 w - - 0 1
+Root comment: Example 2 +–
+Bh5 {+- White cuts the black king off along the e8-h5 diagonal.   Of course not  1.Bc2  , in view of  1...Kf7  with a draw, as in the previous example.}
+============================================================
+Annotator: None | Round: ? | White: The Wrong Bishop | Black: The Wrong Bishop 22-4
+FEN: 8/8/8/8/p7/k7/b2K4/8 w - - 0 1
+Root comment: The motif 'rook pawn and wrong bishop' sometimes offers the defending side surprising opportunities for a draw.  C. De Feijter, 1940
+Kc2 {⨀ = This is the only move which saves the game.   1.Kc3??  loses after  1...Bb3–+   And  1.Kc1??  is bad due to  1...Kb3–+.  This is an instructive position of mutual zugzwang. With Black to move, the position is drawn, since Black has to let the opposing king into the saving corner. With White to move, Black wins.}
+============================================================
+Annotator: None | Round: ? | White: The Wrong Bishop | Black: K. Smith â M. Campos, San Antonio 1972
+FEN: 8/8/1r3kp1/4b3/8/6P1/2R3KP/8 b - - 0 1
+Root comment: The transition to an endgame with the wrong bishop and a rook pawn is an important defensive resource. When he has the wrong bishop, the stronger side must play with great care to prevent this drawing fortress.  The following instructive endgame, which appeared in my book Schachunterricht with faulty comments, illustrates the serious technical problems which both sides face.  K. Smith – M. Campos, San Antonio 1972   (Diagram 22-5)
+Rb2 {This move was criticized, but it is not easy to find another plan.   For example,  1...g5?!  2.Kf3  Kf5  3.Kg2  and Black cannot make any progress.}
+  Rxb2
+    Bxb2
+      Kf3 {To achieve a draw, White must either swap off the pawn on g6 or entice it on to the h-file.  Black then has the wrong bishop!   White can achieve this second aim if he first immobilizes Black’s g6-pawn, with the moves h4, g4 and g5, and then attacks it with h4-h5. However, putting this plan into action too hastily would grant Black an opportunity to win.    After   3.h4?  Black has to find the only route to victory:  3...Kg7!  (∆ ...Kh6-h5)  ()  (Diagram 22-6 Analysis)  ()  This is the only redeployment which draws the sting from White's defensive idea.  A draw would be the result after   3...Kf5?  4.Kf3  Ke6  5.g4  Bc3  6.g5  Kf5  7.h5!=.  4. g4  The following variation shows how Black can win against passive defence:   4.Kf3  Kh6  5.Kg4  Be5  6.Kh3  Kh5  7.g4+  Kh6  8.Kg2  Bc7  9.Kf3  Bd8  10.Kg3  Be7  11.Kh3  Bb4  12.Kg3  Be1+  13.Kh3  Bf2–+  White is in zugzwang.  4...Kh6!  5.Kf3  Bc3  6.Ke4  Be1  7.h5  g5  8.Kf5  Bc3  9.Ke6  Kg7!  Of course not   9...Bd4?  ,  on account of  10.Kf7  Kh7  11.Kf8  Bc3  12.Kf7  Bg7  13.Ke6  Kg8  14.Kf5=.  Black must not allow the opposing king to get to f7.  10.Kf5  Bd2  11.Ke6  Bc1  12.Ke7  Or   12.Ke5  Kf7  13.Kf5  Bf4–+.  12...Bb2  13.Ke6  Bf6  14.Kf5  Kf7–+  We now return to the position in the game after 3 Kf3.   (Diagram  22-7)}
+        Kf5 {After this move White can realize his main idea at once.   Another bad move is  3...g5?  , due to  4.h4!=.  However, more problems arise after either 3...Kg5 or 3...Bc3. After   3...Kg5   3...Bc3  4.h3  Kg5  leads to the same thing.  4.h3   4.h4+?  loses after  4...Kh5.  4...Bc3  ,  Black aims to bring his bishop to e1. White has two ways to reach a draw:  ()  A. The passive  5.Kg2  is possible.  B.   5.Ke2!?  Kf5  6.Kf2  Ke4  7.Kg2!   7.Ke2?  Bd4!  cuts off the white king.  And now:  ()  B1.  7...g5  B2.   7...Be1  8.h4!  Ke5  9.Kh3!=  ,  and then g4-g5 and h5.  8.Kf2=  ,  intending g4 and then h4.  But not   8.g4?  ,  due to  8...Be1!  and the idea of h4 is defused.  After  5...Be1  6.Kf3  Kf5  7.Kg2  g5  Or   7...Ke4  8.h4!  See line b2.  There follows  8.Kf3  (Diagram 22-8 Analysis)   This is a position of mutual zugzwang.  Find out for yourself how Black wins if it is White's move!  If Black moves his king, White immediately plays h4. After a bishop move, White first plays g4+ and then h4, forcing the drawing position with the rook pawn and the wrong bishop.}
+          h4 {White realizes his plan, as described above, and brings about by force the position with the wrong bishop.   Not  4.g4+?  Kg5–+.}
+            Bc3
+              g4+
+                Kf6
+                  g5+ {6.h5?  g5–+}
+                    Kf5 {Diagram 22-9}
+                      h5
+                        gxh5
+                          Kg2
+                            Kxg5 {White has reached the classic drawing position.}
+============================================================
+Annotator: None | Round: ? | White: The Wrong Bishop | Black: The Wrong Bishop 22-5
+FEN: 8/8/5kp1/4b3/8/6P1/1rR3KP/8 w - - 1 1
+Root comment: K. Smith – M. Campos, San Antonio 1972
+Rxb2
+  Bxb2
+    Kf3 {To achieve a draw, White must either swap off the pawn on g6 or entice it on to the h-file.  Black then has the wrong bishop!   White can achieve this second aim if he first immobilizes Black’s g6-pawn, with the moves h4, g4 and g5, and then attacks it with h4-h5. However, putting this plan into action too hastily would grant Black an opportunity to win.}
+============================================================
+Annotator: None | Round: ? | White: The Wrong Bishop | Black: The Wrong Bishop 22-6
+FEN: 8/8/5kp1/8/8/6P1/1b4KP/8 w - - 0 1
+Root comment: K. Smith - M. Campos, San Antonio 1972  After
+h4 {Black has to find the only route to victory:}
+  Kg7 {∆ ...Kh6-h5   This is the only redeployment which draws the sting from White's defensive idea.}
+    g4
+      Kh6
+        Kf3
+          Bc3
+            Ke4
+              Be1
+                h5
+                  g5
+============================================================
+Annotator: None | Round: ? | White: The Wrong Bishop | Black: The Wrong Bishop 22-7
+FEN: 8/8/5kp1/8/8/5KP1/1b5P/8 b - - 2 1
+Root comment: K. Smith - M. Campos, San Antonio 1972
+Kf5 {After this move White can realize his main idea at once.}
+  h4 {White realizes his plan, as described above, and brings about by force the position with the wrong bishop.}
+    Bc3
+      g4+
+        Kf6
+          g5+
+============================================================
+Annotator: None | Round: ? | White: The Wrong Bishop | Black: The Wrong Bishop 22-8
+FEN: 8/8/8/5kp1/8/6PP/6K1/4b3 w - - 0 1
+Root comment: K. Smith - M. Campos, San Antonio 1972
+Kf3 {This is a position of mutual zugzwang.  Find out for yourself how Black wins if it is White's move!  If Black moves his king, White immediately plays h4. After a bishop move, White first plays g4 and then h4, forcing the drawing position with the rook pawn and the wrong bishop.}
+============================================================
+Annotator: None | Round: ? | White: The Wrong Bishop | Black: The Wrong Bishop 22-9
+FEN: 8/8/6p1/5kP1/7P/2b2K2/8/8 w - - 2 1
+Root comment: K. Smith – M. Campos, San Antonio 1972
+h5
+  gxh5
+    Kg2
+      Kxg5 {White has reached the classic drawing position.}
+============================================================
+Annotator: None | Round: ? | White: The Wrong Bishop | Black: The Wrong Bishop 22-10
+FEN: 8/8/8/2k5/p1b5/8/1P1K4/8 w - - 0 1
+Root comment: The presence of other pawns on the defender's side can also have a negative effect, either changing the evaluation of the position or adding important new details.  W. Von Holzhausen, 1910
+Kc2 {Without the b-pawn, the white king would find it easier to reach the saving corner.   For example,  1.Kc1??  loses to  1...Bd3  , as after  2.b4+  there comes  2...axb3!–+.}
+  Ba2 {If the white king reaches the saving corner, the draw becomes obvious:  1...Kb4  2.Kb1  Kb3  3.Ka1  Kc2   Or  3...Bd3  stalemate.  4.b4=}
+    b4+ {2.b3??  loses, on account of  2...a3  3.Kc3  Kb5  4.b4  Ka4  and White is in zugzwang.}
+      axb3+ {Or  2...Kxb4  3.Kb2=.}
+        Kb2
+============================================================
+Annotator: None | Round: ? | White: The Wrong Bishop | Black: The Wrong Bishop 22-11
+FEN: 8/8/8/2k5/8/1p6/bK6/8 b - - 0 1
+Root comment: Fortress 2 =  Another important theoretical fortress. Black cannot win, because of the bad position of the bishop.
+Kb4
+  Ka1
+    Kc3 {Stalemate.}
+============================================================
+Annotator: None | Round: ? | White: The Wrong Bishop | Black: The Wrong Bishop 22-12
+FEN: 8/8/p7/1b6/1P6/8/1P2k3/2K5 b - - 0 1
+Root comment: In the final example of this chapter, we shall see how a World Champion in his prime was able to impose his will on a very tenacious opponent, despite the apparently drawish nature of the position caused by the wrong bishop.  N. Short – G. Kasparov, Belgrade 1989
+Bd3 {Forcing White to move the b2-pawn.}
+  b3
+    Ke1
+      Kb2
+        Kd2
+          Ka1
+            Kc2
+              Ka2
+                Kc1
+                  Ka1
+                    Bb1 {White is in zugzwang and must move the b4-pawn. This will give Black a b-pawn, but as White still has the b3-pawn, he will not be stalemated and will therefore lose.}
+============================================================
+Annotator: None | Round: ? | White: The Wrong Bishop | Black: Exercise 22-1 *
+FEN: 8/8/k7/8/4K3/7p/7b/8 b - - 0 1
+Root comment: 
+Bg3 {1 point   But not  1...Bf4?  2.Kf3=.}
+  Kf3
+    Bh4 {Or  2...Be1–+  , cutting off the king, as in Example  2.}
+============================================================
+Annotator: None | Round: ? | White: The Wrong Bishop | Black: Exercise 22-2 ***
+FEN: 8/1p1p3b/2k5/P1p1K3/8/8/8/3B4 w - - 0 1
+Root comment: J. Perlis, 1901
+Ba4+ {1 point}
+  Kc7
+    Bxd7 {1 point   But not  2.Kd5  d6  , and Black's two extra pawns will win without incident.}
+      Kxd7
+        a6 {1 point   3.Kd5?  loses, due to  3...Bd3–+.  Black can maintain his pawn on the b-file and therefore he wins since the concept of the wrong bishop only exists when there is a rook pawn!}
+          bxa6
+            Kd5 {The king runs into the saving corner and White constructs Fortress 1.}
+============================================================
+Annotator: None | Round: ? | White: The Wrong Bishop | Black: Exercise 22-3 **
+FEN: 4k3/1p4K1/5P2/P7/2b5/8/8/8 w - - 0 1
+Root comment: K. Emmrich, 1921
+a6 {The order of moves is important.   1.f7+  would be wrong in view of  1...Bxf7  And if  2.a6  (1 consolation point)  , then  2...b5!  3.a7  Bd5–+.}
+  bxa6
+    f7+
+      Bxf7
+        Kf6 {2 points}
+============================================================
+Annotator: None | Round: ? | White: The Wrong Bishop | Black: Exercise 22-4 ***
+FEN: 8/2bk4/8/8/7p/8/4K1P1/8 w - - 0 1
+Root comment: M. Lewitt, 1928
+Kf2 {2 points   1.Kf3?  Bg3!  2.Ke2  Ke6  3.Kf1  Bh2  4.g4  h3–+  would be wrong. The black king reaches g5 with a win. You get 1 consolation point if you did not find the draw but did suggest this variation.   1.Kf1?  loses an important tempo compared to the main variation  (1 consolation point)  .}
+  Bh2
+    g4
+      h3 {2...hxg3+  3.Kg2=  with Fortress 2.}
+        Kf3
+          Ke6
+            g5
+              Kf5
+                g6
+                  Kxg6
+                    Kg4 {1 point   Compare this exercise with the example from Diagram 22-10.}
+============================================================
+Annotator: None | Round: ? | White: The Wrong Bishop | Black: Exercise 22-5 **
+FEN: 7k/5Ppp/3b4/4N3/8/8/8/1K6 w - - 0 1
+Root comment: A. Dall Ava, 1929
+f8=Q+ {1 point   White can also save himself by  1.Nd7  g5  2. f8Q+Bxf8  3.Nxf8  Kg7  4.Ne6+  Kf6  5.Nc5   Or  5.Nd4  Only 1 point for this variation.  (But the main line is much simpler.)}
+  Bxf8
+    Nf7+
+      Kg8
+        Nh6+
+          gxh6
+            Kc2 {=  (1 point)}
+============================================================
+Annotator: None | Round: ? | White: The Wrong Bishop | Black: Exercise 22-6 **
+FEN: 8/8/8/8/1p2k3/8/b1PK4/8 w - - 0 1
+Root comment: J. Uchoa, 1936
+c3 {1 point   This is the only way for White to exploit the bad position of the bishop.}
+  b3
+    Kc1
+      Kd3
+        Kb2
+          Kc4
+            Ka1 {1 point}
+              Kb5
+                Kb2
+                  Ka4
+                    c4
+                      Kb4
+                        c5
+                          Kxc5 {Fortress 2.}
+============================================================
+Annotator: None | Round: ? | White: The Wrong Bishop | Black: Exercise 22-7 ***
+FEN: 8/8/3k4/8/p7/7b/8/4K3 w - - 0 1
+Root comment: L. Prokes, 1947
+Kd2 {1 point  But not   1.Kd1?  Bf5!  2.Kd2  a3  3.Kc3  Be6  4.Kc2  Ba2  5.Kc3  Kc5–+  (see Example 1)  .}
+  a3 {Or   1...Bf5  2.Kc3!   2.Kc1?  a3–+  2...Kc5  3.Kb2=.  (1 point)}
+    Kc2 {1 point   Other moves lose:  2.Kc1?  Bf5–+   Or  2.Kc3?  Be6  3.Kc2  Ba2  4.Kc3  Kc5–+.}
+      Bf5+ {Or  2...Be6  3.Kb1=.}
+        Kb3
+============================================================
+Annotator: None | Round: ? | White: The Wrong Bishop | Black: Exercise 22-8 **
+FEN: 1N6/p7/3k4/8/1pb5/8/PK6/8 w - - 0 1
+Root comment: B. Avtsarov, 1951
+Na6 {1 point   1.a3?  is not so good  (1 consolation point)  , on account of  1...a5!  2.axb4  axb4  3.Kc2  Bb5!  4.Kb2  Kd5  5.Kb3  Kc5  6.Kb2   Or  6.Kc2  Kc4  7.Kb2  b3  8.Ka3  Kc3  9.Nd7  b2–+  6...Kc4  7.Kc2  b3+  8.Kb2  Kb4  9.Kb1  Kc3–+.}
+  Bxa6
+    a3 {1 point   2.Kb3?  would be wrong, due to  2...Kc5  3.a3  Bc4+–+.  With 2 a3, White swaps off the dangerous b-pawn and set up Fortress 1.}
+      bxa3+ {Even if Black leaves the last white pawn on the board, he cannot crack open White's fortress. You can check it out for yourself on a chess board.}
+        Kxa3
+============================================================
+Annotator: None | Round: ? | White: The Wrong Bishop | Black: Exercise 22-9 **
+FEN: 8/8/5k2/ppP5/8/8/8/3BK2b w - - 0 1
+Root comment: A. Ojanen, 1957
+c6 {1 point   Once again White finds a way to destroy the dangerous b-pawn and thus reach the drawing position we know so well.}
+  Bxc6 {Or  1...Ke7  2.c7  Kd7  3.Ba4!}
+    Ba4
+      bxa4
+        Kd2 {1 point   But not  3.Kd1?  , due to  3...Be4!  4.Kc1  a3–+.}
+          a3 {Or  3...Be4  4.Kc3!}
+            Kc2 {= As in Exercise 22-7.}
+============================================================
+Annotator: None | Round: ? | White: The Wrong Bishop | Black: Exercise 22-10 **
+FEN: 8/8/2K5/p3k3/8/8/1P6/3b4 w - - 0 1
+Root comment: A. Koranyi, 1962
+b3 {1 point   1.Kb5?  a4  and Black wins since the white king cannot make it into the saving corner:  ()  A.  2.Kc4  B.   2.Kb4  Kd4  3.Ka3  Bb3  4.Kb4  Kd3–+  2...Ke4  3.Kc3  Ke3  4.Kb4   4.b3  axb3–+  4...Kd3  5.Ka3  Bb3  6.Kb4  Kc2–+}
+  Bxb3
+    Kb5
+      a4
+        Kb4
+          Kd4
+            Ka3
+              Kc3 {1 point   Stalemate.}
+============================================================
+Annotator: None | Round: ? | White: The Wrong Bishop | Black: Exercise 22-11 *
+FEN: 3N4/8/1p1k4/8/8/1b6/8/4K3 w - - 0 1
+Root comment: E. Belikov, 1966
+Nb7+
+  Kc6 {Or  1...Kc7  2.Na5  Bd5  3.Kd2  Kd6  4.Kc2!  Kc5  5.Kc3=.}
+    Na5+ {1 point}
+      bxa5
+        Kd2
+          Kc5
+            Kc3
+              a4
+                Kb2
+============================================================
+Annotator: None | Round: ? | White: The Wrong Bishop | Black: Exercise 22-12 **
+FEN: 8/8/8/8/8/2k5/7P/K2B4 w - - 0 1
+Root comment: K. Junker, 1976
+h4
+  Kd4
+    h5
+      Ke5
+        h6
+          Kf6
+            Bh5 {+-  (2 points)  But not   4.Bc2  ,  on account of  4...Kf7=  (see Example 2)  .}
+============================================================
+Annotator: None | Round: ? | White: The Wrong Bishop | Black: Scoring
+FEN: None
+Root comment: @@HeaderStart@@Scoring@@HeaderEnd@@Maximum number of points is 25  22 points and above: Excellent  18 points and above: Good  13 points: Pass mark  If you scored less than 13 points, we recommend that you read the chapter again and repeat the exercises which you got wrong.
+--

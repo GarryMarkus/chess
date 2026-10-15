@@ -1,0 +1,755 @@
+[Event "Chapter 21: Pawn Combinations - Lichess Exercise 01"]
+[Site "https://lichess.org/training/02n7t"]
+[Date "2026.10.11"]
+[Round "21.51"]
+[White "Black to move"]
+[Black "Puzzle #02n7t"]
+[Result "*"]
+[FEN "8/6K1/8/5k1p/7P/8/8/8 b - - 0 54"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "21"]
+[Section "Lichess Exercises"]
+[PuzzleId "02n7t"]
+[PuzzleRating "736"]
+[Difficulty "★"]
+[Themes "['crushing', 'endgame', 'long', 'pawnEndgame']"]
+
+{ Lichess Tactical Exercise #1
+
+Puzzle ID: 02n7t
+Difficulty Rating: 736 (★)
+Themes: ['crushing', 'endgame', 'long', 'pawnEndgame']
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gf5,Gg4][%cal Gf5g4] }
+54... Kg4 { [%csl Gg4][%cal Gf5g4] } 55. Kf6 { [%csl Gf6][%cal Gg7f6] } 55...
+Kxh4 { [%csl Gh4][%cal Gg4h4] } 56. Kf5 { [%csl Gf5][%cal Gf6f5] } 56... Kg3
+{ Winning material and securing a winning position. [%csl Gg3][%cal Gh4g3] } *
+
+
+
+[Event "Chapter 21: Pawn Combinations - Lichess Exercise 02"]
+[Site "https://lichess.org/training/00aU5"]
+[Date "2026.10.11"]
+[Round "21.52"]
+[White "White to move"]
+[Black "Puzzle #00aU5"]
+[Result "*"]
+[FEN "8/8/8/p6p/P1K2k1P/8/8/8 w - - 6 48"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "21"]
+[Section "Lichess Exercises"]
+[PuzzleId "00aU5"]
+[PuzzleRating "763"]
+[Difficulty "★"]
+[Themes "['crushing', 'endgame', 'master', 'pawnEndgame', 'short']"]
+
+{ Lichess Tactical Exercise #2
+
+Puzzle ID: 00aU5
+Difficulty Rating: 763 (★)
+Themes: ['crushing', 'endgame', 'master', 'pawnEndgame', 'short']
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gc4,Gb5][%cal Gc4b5] }
+48. Kb5 { [%csl Gb5][%cal Gc4b5] } 48... Ke5 { [%csl Ge5][%cal Gf4e5] } 49.
+Kxa5
+{ Winning material and securing a winning position. [%csl Ga5][%cal Gb5a5] } *
+
+
+
+[Event "Chapter 21: Pawn Combinations - Lichess Exercise 03"]
+[Site "https://lichess.org/training/00AOH"]
+[Date "2026.10.11"]
+[Round "21.53"]
+[White "Black to move"]
+[Black "Puzzle #00AOH"]
+[Result "*"]
+[FEN "6k1/8/1R2p1pp/4P3/p1N2P2/6PK/7P/1r6 b - - 0 48"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "21"]
+[Section "Lichess Exercises"]
+[PuzzleId "00AOH"]
+[PuzzleRating "866"]
+[Difficulty "★"]
+[Themes "['advancedPawn', 'advantage', 'endgame', 'long']"]
+
+{ Lichess Tactical Exercise #3
+
+Puzzle ID: 00AOH
+Difficulty Rating: 866 (★)
+Themes: ['advancedPawn', 'advantage', 'endgame', 'long']
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gb1,Gb6][%cal Gb1b6] }
+48... Rxb6 { [%csl Gb6][%cal Gb1b6] } 49. Nxb6 { [%csl Gb6][%cal Gc4b6] } 49...
+a3 { [%csl Ga3][%cal Ga4a3] } 50. Nd7 { [%csl Gd7][%cal Gb6d7] } 50... a2
+{ Winning material and securing a winning position. [%csl Ga2][%cal Ga3a2] } *
+
+
+
+[Event "Chapter 21: Pawn Combinations - Lichess Exercise 04"]
+[Site "https://lichess.org/training/02SpU"]
+[Date "2026.10.11"]
+[Round "21.54"]
+[White "Black to move"]
+[Black "Puzzle #02SpU"]
+[Result "*"]
+[FEN "6k1/ppKPR3/8/1P5p/P4P2/2p5/7P/3r4 b - - 2 50"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "21"]
+[Section "Lichess Exercises"]
+[PuzzleId "02SpU"]
+[PuzzleRating "1042"]
+[Difficulty "★"]
+[Themes "['advancedPawn', 'crushing', 'endgame', 'master', 'promotion', 'rookEndgame', 'short']"]
+
+{ Lichess Tactical Exercise #4
+
+Puzzle ID: 02SpU
+Difficulty Rating: 1042 (★)
+Themes: ['advancedPawn', 'crushing', 'endgame', 'master', 'promotion', 'rookEndgame', 'short']
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gc3,Gc2][%cal Gc3c2] }
+50... c2 { [%csl Gc2][%cal Gc3c2] } 51. Kxb7 { [%csl Gb7][%cal Gc7b7] } 51...
+c1=Q
+{ Winning material and securing a winning position. [%csl Gc1][%cal Gc2c1] } *
+
+
+
+[Event "Chapter 21: Pawn Combinations - Lichess Exercise 05"]
+[Site "https://lichess.org/training/01Hzj"]
+[Date "2026.10.11"]
+[Round "21.55"]
+[White "White to move"]
+[Black "Puzzle #01Hzj"]
+[Result "*"]
+[FEN "8/8/RP6/pkb5/r7/8/5PP1/5K2 w - - 1 41"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "21"]
+[Section "Lichess Exercises"]
+[PuzzleId "01Hzj"]
+[PuzzleRating "1049"]
+[Difficulty "★"]
+[Themes "['advancedPawn', 'advantage', 'endgame', 'long', 'master', 'promotion']"]
+
+{ Lichess Tactical Exercise #5
+
+Puzzle ID: 01Hzj
+Difficulty Rating: 1049 (★)
+Themes: ['advancedPawn', 'advantage', 'endgame', 'long', 'master', 'promotion']
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gb6,Gb7][%cal Gb6b7] }
+41. b7 { [%csl Gb7][%cal Gb6b7] } 41... Kxa6 { [%csl Ga6][%cal Gb5a6] } 42.
+b8=Q { [%csl Gb8][%cal Gb7b8] } 42... Ra1+
+{ Forcing check! [%csl Ga1][%cal Ga4a1] } 43. Ke2
+{ Winning material and securing a winning position. [%csl Ge2][%cal Gf1e2] } *
+
+
+
+[Event "Chapter 21: Pawn Combinations - Lichess Exercise 06"]
+[Site "https://lichess.org/training/02hRj"]
+[Date "2026.10.11"]
+[Round "21.56"]
+[White "White to move"]
+[Black "Puzzle #02hRj"]
+[Result "*"]
+[FEN "8/R2P4/5p2/p2rk1p1/8/8/6P1/5K2 w - - 0 43"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "21"]
+[Section "Lichess Exercises"]
+[PuzzleId "02hRj"]
+[PuzzleRating "1094"]
+[Difficulty "★"]
+[Themes "['advancedPawn', 'advantage', 'deflection', 'endgame', 'pin', 'promotion', 'rookEndgame', 'short']"]
+
+{ Lichess Tactical Exercise #6
+
+Puzzle ID: 02hRj
+Difficulty Rating: 1094 (★)
+Themes: ['advancedPawn', 'advantage', 'deflection', 'endgame', 'pin', 'promotion', 'rookEndgame', 'short']
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Ga7,Ga5][%cal Ga7a5] }
+43. Rxa5 { [%csl Ga5][%cal Ga7a5] } 43... Rxa5 { [%csl Ga5][%cal Gd5a5] } 44.
+d8=Q
+{ Winning material and securing a winning position. [%csl Gd8][%cal Gd7d8] } *
+
+
+
+[Event "Chapter 21: Pawn Combinations - Lichess Exercise 07"]
+[Site "https://lichess.org/training/01f3b"]
+[Date "2026.10.11"]
+[Round "21.57"]
+[White "White to move"]
+[Black "Puzzle #01f3b"]
+[Result "*"]
+[FEN "6k1/8/2P3rp/1p1pp3/1P1N4/2P2Pn1/1P4P1/1K3n2 w - - 0 36"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "21"]
+[Section "Lichess Exercises"]
+[PuzzleId "01f3b"]
+[PuzzleRating "1140"]
+[Difficulty "★★"]
+[Themes "['advancedPawn', 'advantage', 'endgame', 'promotion', 'short']"]
+
+{ Lichess Tactical Exercise #7
+
+Puzzle ID: 01f3b
+Difficulty Rating: 1140 (★★)
+Themes: ['advancedPawn', 'advantage', 'endgame', 'promotion', 'short']
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gc6,Gc7][%cal Gc6c7] }
+36. c7 { [%csl Gc7][%cal Gc6c7] } 36... exd4 { [%csl Gd4][%cal Ge5d4] } 37.
+c8=Q+ { Decisive check winning overwhelming material! [%csl Gc8][%cal Gc7c8] }
+*
+
+
+
+[Event "Chapter 21: Pawn Combinations - Lichess Exercise 08"]
+[Site "https://lichess.org/training/01nyk"]
+[Date "2026.10.11"]
+[Round "21.58"]
+[White "Black to move"]
+[Black "Puzzle #01nyk"]
+[Result "*"]
+[FEN "8/1k6/1P1Kp1p1/3pP3/7P/8/8/8 b - - 2 48"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "21"]
+[Section "Lichess Exercises"]
+[PuzzleId "01nyk"]
+[PuzzleRating "1156"]
+[Difficulty "★★"]
+[Themes "['crushing', 'endgame', 'pawnEndgame', 'quietMove', 'short']"]
+
+{ Lichess Tactical Exercise #8
+
+Puzzle ID: 01nyk
+Difficulty Rating: 1156 (★★)
+Themes: ['crushing', 'endgame', 'pawnEndgame', 'quietMove', 'short']
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gd5,Gd4][%cal Gd5d4] }
+48... d4 { [%csl Gd4][%cal Gd5d4] } 49. Kxe6 { [%csl Ge6][%cal Gd6e6] } 49...
+d3 { Winning material and securing a winning position. [%csl Gd3][%cal Gd4d3] }
+*
+
+
+
+[Event "Chapter 21: Pawn Combinations - Lichess Exercise 09"]
+[Site "https://lichess.org/training/00QBx"]
+[Date "2026.10.11"]
+[Round "21.59"]
+[White "Black to move"]
+[Black "Puzzle #00QBx"]
+[Result "*"]
+[FEN "rn1qk2r/pb3ppp/5n2/2b5/8/2N1p1P1/PP1PPPNP/R1BQKB1R b KQkq - 1 9"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "21"]
+[Section "Lichess Exercises"]
+[PuzzleId "00QBx"]
+[PuzzleRating "1163"]
+[Difficulty "★★"]
+[Themes "['advancedPawn', 'attackingF2F7', 'mate', 'mateIn1', 'oneMove', 'opening']"]
+
+{ Lichess Tactical Exercise #9
+
+Puzzle ID: 00QBx
+Difficulty Rating: 1163 (★★)
+Themes: ['advancedPawn', 'attackingF2F7', 'mate', 'mateIn1', 'oneMove', 'opening']
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Ge3,Gf2,Re1][%cal Ge3f2] }
+9... exf2# { Checkmate! The king has no escape. [%csl Gf2,Rf2][%cal Ge3f2] } *
+
+
+
+[Event "Chapter 21: Pawn Combinations - Lichess Exercise 10"]
+[Site "https://lichess.org/training/02WmK"]
+[Date "2026.10.11"]
+[Round "21.60"]
+[White "White to move"]
+[Black "Puzzle #02WmK"]
+[Result "*"]
+[FEN "8/8/2p5/P7/1k6/3K1p2/8/8 w - - 0 51"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "21"]
+[Section "Lichess Exercises"]
+[PuzzleId "02WmK"]
+[PuzzleRating "1375"]
+[Difficulty "★★"]
+[Themes "['advancedPawn', 'crushing', 'endgame', 'long', 'pawnEndgame']"]
+
+{ Lichess Tactical Exercise #10
+
+Puzzle ID: 02WmK
+Difficulty Rating: 1375 (★★)
+Themes: ['advancedPawn', 'crushing', 'endgame', 'long', 'pawnEndgame']
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Ga5,Ga6][%cal Ga5a6] }
+51. a6 { [%csl Ga6][%cal Ga5a6] } 51... f2 { [%csl Gf2][%cal Gf3f2] } 52. Ke2
+{ [%csl Ge2][%cal Gd3e2] } 52... Kc5 { [%csl Gc5][%cal Gb4c5] } 53. a7
+{ Winning material and securing a winning position. [%csl Ga7][%cal Ga6a7] } *
+
+
+
+[Event "Chapter 21: Pawn Combinations - Lichess Exercise 11"]
+[Site "https://lichess.org/training/01wap"]
+[Date "2026.10.11"]
+[Round "21.61"]
+[White "Black to move"]
+[Black "Puzzle #01wap"]
+[Result "*"]
+[FEN "8/5p2/4k3/6p1/4P1P1/3K4/8/8 b - - 6 56"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "21"]
+[Section "Lichess Exercises"]
+[PuzzleId "01wap"]
+[PuzzleRating "1464"]
+[Difficulty "★★"]
+[Themes "['crushing', 'endgame', 'long', 'master', 'pawnEndgame', 'quietMove', 'zugzwang']"]
+
+{ Lichess Tactical Exercise #11
+
+Puzzle ID: 01wap
+Difficulty Rating: 1464 (★★)
+Themes: ['crushing', 'endgame', 'long', 'master', 'pawnEndgame', 'quietMove', 'zugzwang']
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Ge6,Ge5][%cal Ge6e5] }
+56... Ke5 { [%csl Ge5][%cal Ge6e5] } 57. Ke3 { [%csl Ge3][%cal Gd3e3] } 57...
+f6 { [%csl Gf6][%cal Gf7f6] } 58. Kf3 { [%csl Gf3][%cal Ge3f3] } 58... Kd4
+{ Winning material and securing a winning position. [%csl Gd4][%cal Ge5d4] } *
+
+
+
+[Event "Chapter 21: Pawn Combinations - Lichess Exercise 12"]
+[Site "https://lichess.org/training/00rL0"]
+[Date "2026.10.11"]
+[Round "21.62"]
+[White "White to move"]
+[Black "Puzzle #00rL0"]
+[Result "*"]
+[FEN "8/3r4/P1k2p1p/1pq1pNp1/2b1P1P1/2P2P1P/3r2BK/R5Q1 w - - 5 41"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "21"]
+[Section "Lichess Exercises"]
+[PuzzleId "00rL0"]
+[PuzzleRating "1640"]
+[Difficulty "★★"]
+[Themes "['advancedPawn', 'advantage', 'middlegame', 'veryLong']"]
+
+{ Lichess Tactical Exercise #12
+
+Puzzle ID: 00rL0
+Difficulty Rating: 1640 (★★)
+Themes: ['advancedPawn', 'advantage', 'middlegame', 'veryLong']
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gg1,Gc5][%cal Gg1c5] }
+41. Qxc5+ { Forcing check! [%csl Gc5][%cal Gg1c5] } 41... Kxc5
+{ [%csl Gc5][%cal Gc6c5] } 42. a7 { [%csl Ga7][%cal Ga6a7] } 42... Rxa7
+{ [%csl Ga7][%cal Gd7a7] } 43. Rxa7 { [%csl Ga7][%cal Ga1a7] } 43... Bf1
+{ [%csl Gf1][%cal Gc4f1] } 44. Ne3 { [%csl Ge3][%cal Gf5e3] } 44... Bxg2
+{ [%csl Gg2][%cal Gf1g2] } 45. Nxg2
+{ Winning material and securing a winning position. [%csl Gg2][%cal Ge3g2] } *
+
+
+
+[Event "Chapter 21: Pawn Combinations - Lichess Exercise 13"]
+[Site "https://lichess.org/training/00eXL"]
+[Date "2026.10.11"]
+[Round "21.63"]
+[White "White to move"]
+[Black "Puzzle #00eXL"]
+[Result "*"]
+[FEN "8/8/3RP3/2Pn4/ppN1k2p/8/rP1K4/8 w - - 0 41"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "21"]
+[Section "Lichess Exercises"]
+[PuzzleId "00eXL"]
+[PuzzleRating "1669"]
+[Difficulty "★★★"]
+[Themes "['advancedPawn', 'advantage', 'endgame', 'sacrifice', 'short']"]
+
+{ Lichess Tactical Exercise #13
+
+Puzzle ID: 00eXL
+Difficulty Rating: 1669 (★★★)
+Themes: ['advancedPawn', 'advantage', 'endgame', 'sacrifice', 'short']
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gd6,Gd5][%cal Gd6d5] }
+41. Rxd5 { [%csl Gd5][%cal Gd6d5] } 41... Kxd5 { [%csl Gd5][%cal Ge4d5] } 42.
+e7 { Winning material and securing a winning position. [%csl Ge7][%cal Ge6e7] }
+*
+
+
+
+[Event "Chapter 21: Pawn Combinations - Lichess Exercise 14"]
+[Site "https://lichess.org/training/00DUp"]
+[Date "2026.10.11"]
+[Round "21.64"]
+[White "Black to move"]
+[Black "Puzzle #00DUp"]
+[Result "*"]
+[FEN "8/8/1p2k1p1/4P2p/P2K1p1P/5P2/8/8 b - - 0 66"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "21"]
+[Section "Lichess Exercises"]
+[PuzzleId "00DUp"]
+[PuzzleRating "1693"]
+[Difficulty "★★★"]
+[Themes "['crushing', 'endgame', 'pawnEndgame', 'short']"]
+
+{ Lichess Tactical Exercise #14
+
+Puzzle ID: 00DUp
+Difficulty Rating: 1693 (★★★)
+Themes: ['crushing', 'endgame', 'pawnEndgame', 'short']
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gg6,Gg5][%cal Gg6g5] }
+66... g5 { [%csl Gg5][%cal Gg6g5] } 67. Ke4 { [%csl Ge4][%cal Gd4e4] } 67...
+gxh4
+{ Winning material and securing a winning position. [%csl Gh4][%cal Gg5h4] } *
+
+
+
+[Event "Chapter 21: Pawn Combinations - Lichess Exercise 15"]
+[Site "https://lichess.org/training/00YbG"]
+[Date "2026.10.11"]
+[Round "21.65"]
+[White "White to move"]
+[Black "Puzzle #00YbG"]
+[Result "*"]
+[FEN "8/7p/2k3p1/p5P1/P2K4/8/8/8 w - - 5 48"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "21"]
+[Section "Lichess Exercises"]
+[PuzzleId "00YbG"]
+[PuzzleRating "1855"]
+[Difficulty "★★★"]
+[Themes "['crushing', 'endgame', 'pawnEndgame', 'short', 'zugzwang']"]
+
+{ Lichess Tactical Exercise #15
+
+Puzzle ID: 00YbG
+Difficulty Rating: 1855 (★★★)
+Themes: ['crushing', 'endgame', 'pawnEndgame', 'short', 'zugzwang']
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gd4,Gc4][%cal Gd4c4] }
+48. Kc4 { [%csl Gc4][%cal Gd4c4] } 48... Kd6 { [%csl Gd6][%cal Gc6d6] } 49. Kb5
+{ Winning material and securing a winning position. [%csl Gb5][%cal Gc4b5] } *
+
+
+
+[Event "Chapter 21: Pawn Combinations - Lichess Exercise 16"]
+[Site "https://lichess.org/training/01s7f"]
+[Date "2026.10.11"]
+[Round "21.66"]
+[White "Black to move"]
+[Black "Puzzle #01s7f"]
+[Result "*"]
+[FEN "2k2N2/pp2N3/3P4/2p5/P3Pqp1/2P2r1r/1P2Q1Kp/5R1R b - - 2 35"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "21"]
+[Section "Lichess Exercises"]
+[PuzzleId "01s7f"]
+[PuzzleRating "1905"]
+[Difficulty "★★★"]
+[Themes "['advancedPawn', 'crushing', 'exposedKing', 'fork', 'long', 'master', 'middlegame']"]
+
+{ Lichess Tactical Exercise #16
+
+Puzzle ID: 01s7f
+Difficulty Rating: 1905 (★★★)
+Themes: ['advancedPawn', 'crushing', 'exposedKing', 'fork', 'long', 'master', 'middlegame']
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gc8,Gb8,Ra7,Rb7][%cal Gc8b8,Rb8a7,Rb8b7] }
+35... Kb8 { [%csl Gb8][%cal Gc8b8] } 36. Rxf3 { [%csl Gf3][%cal Gf1f3] } 36...
+gxf3+ { Forcing check! [%csl Gf3][%cal Gg4f3] } 37. Kxh3
+{ [%csl Gh3][%cal Gg2h3] } 37... fxe2
+{ Winning material and securing a winning position. [%csl Ge2][%cal Gf3e2] } *
+
+
+
+[Event "Chapter 21: Pawn Combinations - Lichess Exercise 17"]
+[Site "https://lichess.org/training/01pSj"]
+[Date "2026.10.11"]
+[Round "21.67"]
+[White "Black to move"]
+[Black "Puzzle #01pSj"]
+[Result "*"]
+[FEN "8/5k2/8/2N1p1p1/1P2Pn1p/2P2P1P/5RPK/1r6 b - - 5 37"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "21"]
+[Section "Lichess Exercises"]
+[PuzzleId "01pSj"]
+[PuzzleRating "2020"]
+[Difficulty "★★★"]
+[Themes "['advancedPawn', 'crushing', 'endgame', 'fork', 'long', 'quietMove']"]
+
+{ Lichess Tactical Exercise #17
+
+Puzzle ID: 01pSj
+Difficulty Rating: 2020 (★★★)
+Themes: ['advancedPawn', 'crushing', 'endgame', 'fork', 'long', 'quietMove']
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gf4,Gh5][%cal Gf4h5] }
+37... Nh5 { [%csl Gh5][%cal Gf4h5] } 38. g3 { [%csl Gg3][%cal Gg2g3] } 38...
+hxg3+ { Forcing check! [%csl Gg3][%cal Gh4g3] } 39. Kg2
+{ [%csl Gg2][%cal Gh2g2] } 39... gxf2
+{ Winning material and securing a winning position. [%csl Gf2][%cal Gg3f2] } *
+
+
+
+[Event "Chapter 21: Pawn Combinations - Lichess Exercise 18"]
+[Site "https://lichess.org/training/01gpx"]
+[Date "2026.10.11"]
+[Round "21.68"]
+[White "White to move"]
+[Black "Puzzle #01gpx"]
+[Result "*"]
+[FEN "4k3/7r/p1PPK3/4P2p/8/1p6/7P/8 w - - 0 52"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "21"]
+[Section "Lichess Exercises"]
+[PuzzleId "01gpx"]
+[PuzzleRating "2041"]
+[Difficulty "★★★"]
+[Themes "['advancedPawn', 'crushing', 'defensiveMove', 'endgame', 'rookEndgame', 'veryLong']"]
+
+{ Lichess Tactical Exercise #18
+
+Puzzle ID: 01gpx
+Difficulty Rating: 2041 (★★★)
+Themes: ['advancedPawn', 'crushing', 'defensiveMove', 'endgame', 'rookEndgame', 'veryLong']
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gd6,Gd7][%cal Gd6d7] }
+52. d7+ { Forcing check! [%csl Gd7][%cal Gd6d7] } 52... Kd8
+{ [%csl Gd8][%cal Ge8d8] } 53. Kd6 { [%csl Gd6][%cal Ge6d6] } 53... Rh6+
+{ Forcing check! [%csl Gh6][%cal Gh7h6] } 54. e6 { [%csl Ge6][%cal Ge5e6] }
+54... Rxe6+ { Forcing check! [%csl Ge6][%cal Gh6e6] } 55. Kxe6
+{ [%csl Ge6][%cal Gd6e6] } 55... Kc7 { [%csl Gc7][%cal Gd8c7] } 56. Ke7
+{ Winning material and securing a winning position. [%csl Ge7][%cal Ge6e7] } *
+
+
+
+[Event "Chapter 21: Pawn Combinations - Lichess Exercise 19"]
+[Site "https://lichess.org/training/02I54"]
+[Date "2026.10.11"]
+[Round "21.69"]
+[White "White to move"]
+[Black "Puzzle #02I54"]
+[Result "*"]
+[FEN "8/8/8/2pkpP1p/p1p4P/P1P1K3/1P6/8 w - - 0 35"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "21"]
+[Section "Lichess Exercises"]
+[PuzzleId "02I54"]
+[PuzzleRating "2249"]
+[Difficulty "★★★"]
+[Themes "['crushing', 'defensiveMove', 'endgame', 'pawnEndgame', 'veryLong', 'zugzwang']"]
+
+{ Lichess Tactical Exercise #19
+
+Puzzle ID: 02I54
+Difficulty Rating: 2249 (★★★)
+Themes: ['crushing', 'defensiveMove', 'endgame', 'pawnEndgame', 'veryLong', 'zugzwang']
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Ge3,Gf3][%cal Ge3f3] }
+35. Kf3 { [%csl Gf3][%cal Ge3f3] } 35... e4+
+{ Forcing check! [%csl Ge4][%cal Ge5e4] } 36. Kf4 { [%csl Gf4][%cal Gf3f4] }
+36... e3 { [%csl Ge3][%cal Ge4e3] } 37. Kxe3 { [%csl Ge3][%cal Gf4e3] } 37...
+Ke5 { [%csl Ge5][%cal Gd5e5] } 38. f6 { [%csl Gf6][%cal Gf5f6] } 38... Kxf6
+{ [%csl Gf6][%cal Ge5f6] } 39. Kf4
+{ Winning material and securing a winning position. [%csl Gf4][%cal Ge3f4] } *
+
+
+
+[Event "Chapter 21: Pawn Combinations - Lichess Exercise 20"]
+[Site "https://lichess.org/training/024N7"]
+[Date "2026.10.11"]
+[Round "21.70"]
+[White "White to move"]
+[Black "Puzzle #024N7"]
+[Result "*"]
+[FEN "8/p3k3/1p2pp1p/1Pb1P1P1/P1K1B2P/8/8/8 w - - 0 42"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "21"]
+[Section "Lichess Exercises"]
+[PuzzleId "024N7"]
+[PuzzleRating "2357"]
+[Difficulty "★★★"]
+[Themes "['advancedPawn', 'bishopEndgame', 'crushing', 'endgame', 'long']"]
+
+{ Lichess Tactical Exercise #20
+
+Puzzle ID: 024N7
+Difficulty Rating: 2357 (★★★)
+Themes: ['advancedPawn', 'bishopEndgame', 'crushing', 'endgame', 'long']
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gg5,Gh6][%cal Gg5h6] }
+42. gxh6 { [%csl Gh6][%cal Gg5h6] } 42... Kf7 { [%csl Gf7][%cal Ge7f7] } 43. h7
+{ [%csl Gh7][%cal Gh6h7] } 43... Kg7 { [%csl Gg7][%cal Gf7g7] } 44. exf6+
+{ Decisive check winning overwhelming material! [%csl Gf6][%cal Ge5f6] } *
+
+
+
+[Event "Chapter 21: Pawn Combinations - Lichess Exercise 21"]
+[Site "https://lichess.org/training/00KgF"]
+[Date "2026.10.11"]
+[Round "21.71"]
+[White "White to move"]
+[Black "Puzzle #00KgF"]
+[Result "*"]
+[FEN "4r3/p6k/1p5P/1P2P1K1/8/5N2/8/8 w - - 1 43"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "21"]
+[Section "Lichess Exercises"]
+[PuzzleId "00KgF"]
+[PuzzleRating "2397"]
+[Difficulty "★★★"]
+[Themes "['advancedPawn', 'crushing', 'endgame', 'quietMove', 'sacrifice', 'veryLong']"]
+
+{ Lichess Tactical Exercise #21
+
+Puzzle ID: 00KgF
+Difficulty Rating: 2397 (★★★)
+Themes: ['advancedPawn', 'crushing', 'endgame', 'quietMove', 'sacrifice', 'veryLong']
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gg5,Gh5][%cal Gg5h5] }
+43. Kh5 { [%csl Gh5][%cal Gg5h5] } 43... Kg8 { [%csl Gg8][%cal Gh7g8] } 44. Ng5
+{ [%csl Gg5][%cal Gf3g5] } 44... Rxe5 { [%csl Ge5][%cal Ge8e5] } 45. Kg6
+{ [%csl Gg6][%cal Gh5g6] } 45... Rxb5 { [%csl Gb5][%cal Ge5b5] } 46. h7+
+{ Decisive check winning overwhelming material! [%csl Gh7][%cal Gh6h7] } *
+
+
+
+[Event "Chapter 21: Pawn Combinations - Lichess Exercise 22"]
+[Site "https://lichess.org/training/02cCF"]
+[Date "2026.10.11"]
+[Round "21.72"]
+[White "White to move"]
+[Black "Puzzle #02cCF"]
+[Result "*"]
+[FEN "8/5pk1/1PK5/R5pp/8/8/8/2r5 w - - 2 41"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "21"]
+[Section "Lichess Exercises"]
+[PuzzleId "02cCF"]
+[PuzzleRating "2527"]
+[Difficulty "★★★"]
+[Themes "['advancedPawn', 'clearance', 'crushing', 'defensiveMove', 'endgame', 'master', 'rookEndgame', 'veryLong']"]
+
+{ Lichess Tactical Exercise #22
+
+Puzzle ID: 02cCF
+Difficulty Rating: 2527 (★★★)
+Themes: ['advancedPawn', 'clearance', 'crushing', 'defensiveMove', 'endgame', 'master', 'rookEndgame', 'veryLong']
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Ga5,Gc5][%cal Ga5c5] }
+41. Rc5 { [%csl Gc5][%cal Ga5c5] } 41... Re1 { [%csl Ge1][%cal Gc1e1] } 42. b7
+{ [%csl Gb7][%cal Gb6b7] } 42... Re6+ { Forcing check! [%csl Ge6][%cal Ge1e6] }
+43. Kb5 { [%csl Gb5][%cal Gc6b5] } 43... Re8 { [%csl Ge8][%cal Ge6e8] } 44. Rc8
+{ Winning material and securing a winning position. [%csl Gc8][%cal Gc5c8] } *
+
+
+
+[Event "Chapter 21: Pawn Combinations - Lichess Exercise 23"]
+[Site "https://lichess.org/training/00cZE"]
+[Date "2026.10.11"]
+[Round "21.73"]
+[White "Black to move"]
+[Black "Puzzle #00cZE"]
+[Result "*"]
+[FEN "4k3/5p2/3r4/p1R3Pp/2P1p3/6P1/1KP4P/8 b - - 0 31"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "21"]
+[Section "Lichess Exercises"]
+[PuzzleId "00cZE"]
+[PuzzleRating "2591"]
+[Difficulty "★★★"]
+[Themes "['advancedPawn', 'crushing', 'endgame', 'long', 'rookEndgame']"]
+
+{ Lichess Tactical Exercise #23
+
+Puzzle ID: 00cZE
+Difficulty Rating: 2591 (★★★)
+Themes: ['advancedPawn', 'crushing', 'endgame', 'long', 'rookEndgame']
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Ge4,Ge3][%cal Ge4e3] }
+31... e3 { [%csl Ge3][%cal Ge4e3] } 32. g6 { [%csl Gg6][%cal Gg5g6] } 32... Kf8
+{ [%csl Gf8][%cal Ge8f8] } 33. Rxa5 { [%csl Ga5][%cal Gc5a5] } 33... e2
+{ Winning material and securing a winning position. [%csl Ge2][%cal Ge3e2] } *
+
+
+
+[Event "Chapter 21: Pawn Combinations - Lichess Exercise 24"]
+[Site "https://lichess.org/training/026Tf"]
+[Date "2026.10.11"]
+[Round "21.74"]
+[White "White to move"]
+[Black "Puzzle #026Tf"]
+[Result "*"]
+[FEN "8/8/1p1k2pp/p2p4/3K1PPP/1PP5/8/8 w - - 1 38"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "21"]
+[Section "Lichess Exercises"]
+[PuzzleId "026Tf"]
+[PuzzleRating "2649"]
+[Difficulty "★★★"]
+[Themes "['advantage', 'endgame', 'pawnEndgame', 'short']"]
+
+{ Lichess Tactical Exercise #24
+
+Puzzle ID: 026Tf
+Difficulty Rating: 2649 (★★★)
+Themes: ['advantage', 'endgame', 'pawnEndgame', 'short']
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gc3,Gc4][%cal Gc3c4] }
+38. c4 { [%csl Gc4][%cal Gc3c4] } 38... dxc4 { [%csl Gc4][%cal Gd5c4] } 39.
+Kxc4
+{ Winning material and securing a winning position. [%csl Gc4][%cal Gd4c4] } *
+
+
+

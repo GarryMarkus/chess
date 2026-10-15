@@ -1,0 +1,338 @@
+{
+  "22-1": {
+    "title": "Chapter 22: The Wrong Bishop - Fortress 1",
+    "fen": "7k/8/8/6KP/4B3/8/8/8 w - - 0 1",
+    "to_move": "White",
+    "source": "Theoretical Endgame",
+    "caption": "Fortress 1"
+  },
+  "22-2": {
+    "title": "Chapter 22: The Wrong Bishop - Example 1",
+    "fen": "5k2/8/7P/8/8/8/8/1B2K3 w - - 0 1",
+    "to_move": "White",
+    "source": "Theoretical Endgame",
+    "caption": "Cutting Off from Saving Corner (Example 1)"
+  },
+  "22-3": {
+    "title": "Chapter 22: The Wrong Bishop - Example 2",
+    "fen": "8/8/5k1P/8/8/8/8/3BK3 w - - 0 1",
+    "to_move": "White",
+    "source": "Theoretical Endgame",
+    "caption": "Cutting Off Along Diagonal (Example 2)"
+  },
+  "22-4": {
+    "title": "Chapter 22: The Wrong Bishop - C. De Feijter 1940",
+    "fen": "8/8/8/8/p7/k7/b2K4/8 w - - 0 1",
+    "to_move": "White",
+    "source": "C. De Feijter, 1940",
+    "caption": "Mutual Zugzwang with Rook Pawn"
+  },
+  "22-5": {
+    "title": "Chapter 22: The Wrong Bishop - Smith vs Campos 1972",
+    "fen": "8/8/1r3kp1/4b3/8/6P1/2R3KP/8 b - - 0 1",
+    "to_move": "Black",
+    "source": "K. Smith \u2013 M. Campos, San Antonio 1972",
+    "caption": "Transition to Wrong Bishop Endgame"
+  },
+  "22-6": {
+    "title": "Chapter 22: The Wrong Bishop - Smith vs Campos (Analysis)",
+    "fen": "8/8/5kp1/8/8/6P1/1b4KP/8 w - - 0 1",
+    "to_move": "White",
+    "source": "K. Smith \u2013 M. Campos (Analysis)",
+    "caption": "Analysis after 3.h4? Kg7!"
+  },
+  "22-7": {
+    "title": "Chapter 22: The Wrong Bishop - Smith vs Campos (Game)",
+    "fen": "8/8/5kp1/8/8/5KP1/1b5P/8 b - - 2 1",
+    "to_move": "Black",
+    "source": "K. Smith \u2013 M. Campos (Game)",
+    "caption": "Position after 3.Kf3 Kf5"
+  },
+  "22-8": {
+    "title": "Chapter 22: The Wrong Bishop - Smith vs Campos (Mutual Zugzwang)",
+    "fen": "8/8/8/5kp1/8/6PP/6K1/4b3 w - - 0 1",
+    "to_move": "White",
+    "source": "K. Smith \u2013 M. Campos (Analysis)",
+    "caption": "Mutual Zugzwang after 8.Kf3"
+  },
+  "22-9": {
+    "title": "Chapter 22: The Wrong Bishop - Smith vs Campos (Drawing Position)",
+    "fen": "8/8/6p1/5kP1/7P/2b2K2/8/8 w - - 2 1",
+    "to_move": "White",
+    "source": "K. Smith \u2013 M. Campos",
+    "caption": "Reaching the Fortress after 6...Kf5"
+  },
+  "22-10": {
+    "title": "Chapter 22: The Wrong Bishop - W. von Holzhausen 1910",
+    "fen": "8/8/8/2k5/p1b5/8/1P1K4/8 w - - 0 1",
+    "to_move": "White",
+    "source": "W. von Holzhausen, 1910",
+    "caption": "Defending Pawn Influences the Fortress"
+  },
+  "22-11": {
+    "title": "Chapter 22: The Wrong Bishop - Fortress 2",
+    "fen": "8/8/8/2k5/8/1p6/bK6/8 b - - 0 1",
+    "to_move": "Black",
+    "source": "Theoretical Endgame",
+    "caption": "Fortress 2"
+  },
+  "22-12": {
+    "title": "Chapter 22: The Wrong Bishop - Short vs Kasparov 1989",
+    "fen": "8/8/p7/1b6/1P6/8/1P2k3/2K5 b - - 0 1",
+    "to_move": "Black",
+    "source": "N. Short \u2013 G. Kasparov, Belgrade 1989",
+    "caption": "Avoiding Stalemate in Wrong Bishop Structure"
+  },
+  "ex22-1": {
+    "title": "Exercise 22-1",
+    "fen": "8/8/k7/8/4K3/7p/7b/8 b - - 0 1",
+    "to_move": "Black",
+    "stars": "\\(\\star\\)",
+    "caption": "Exercise 22-1"
+  },
+  "ex22-2": {
+    "title": "Exercise 22-2 - J. Perlis 1901",
+    "fen": "8/1p1p3b/2k5/P1p1K3/8/8/8/3B4 w - - 0 1",
+    "to_move": "White",
+    "stars": "\\(\\star\\star\\star\\)",
+    "caption": "Exercise 22-2"
+  },
+  "ex22-3": {
+    "title": "Exercise 22-3 - K. Emmrich 1921",
+    "fen": "4k3/1p4K1/5P2/P7/2b5/8/8/8 w - - 0 1",
+    "to_move": "White",
+    "stars": "\\(\\star\\star\\)",
+    "caption": "Exercise 22-3"
+  },
+  "ex22-4": {
+    "title": "Exercise 22-4 - M. Lewitt 1928",
+    "fen": "8/2bk4/8/8/7p/8/4K1P1/8 w - - 0 1",
+    "to_move": "White",
+    "stars": "\\(\\star\\star\\star\\)",
+    "caption": "Exercise 22-4"
+  },
+  "ex22-5": {
+    "title": "Exercise 22-5 - A. Dall Ava 1929",
+    "fen": "7k/5Ppp/3b4/4N3/8/8/8/1K6 w - - 0 1",
+    "to_move": "White",
+    "stars": "\\(\\star\\star\\)",
+    "caption": "Exercise 22-5"
+  },
+  "ex22-6": {
+    "title": "Exercise 22-6 - J. Uchoa 1936",
+    "fen": "8/8/8/8/1p2k3/8/b1PK4/8 w - - 0 1",
+    "to_move": "White",
+    "stars": "\\(\\star\\star\\)",
+    "caption": "Exercise 22-6"
+  },
+  "ex22-7": {
+    "title": "Exercise 22-7 - L. Prokes 1947",
+    "fen": "8/8/3k4/8/p7/7b/8/4K3 w - - 0 1",
+    "to_move": "White",
+    "stars": "\\(\\star\\star\\star\\)",
+    "caption": "Exercise 22-7"
+  },
+  "ex22-8": {
+    "title": "Exercise 22-8 - B. Avtsarov 1951",
+    "fen": "1N6/p7/3k4/8/1pb5/8/PK6/8 w - - 0 1",
+    "to_move": "White",
+    "stars": "\\(\\star\\star\\)",
+    "caption": "Exercise 22-8"
+  },
+  "ex22-9": {
+    "title": "Exercise 22-9 - A. Ojanen 1957",
+    "fen": "8/8/5k2/ppP5/8/8/8/3BK2b w - - 0 1",
+    "to_move": "White",
+    "stars": "\\(\\star\\star\\)",
+    "caption": "Exercise 22-9"
+  },
+  "ex22-10": {
+    "title": "Exercise 22-10 - A. Koranyi 1962",
+    "fen": "8/8/2K5/p3k3/8/8/1P6/3b4 w - - 0 1",
+    "to_move": "White",
+    "stars": "\\(\\star\\star\\)",
+    "caption": "Exercise 22-10"
+  },
+  "ex22-11": {
+    "title": "Exercise 22-11 - E. Belikov 1966",
+    "fen": "3N4/8/1p1k4/8/8/1b6/8/4K3 w - - 0 1",
+    "to_move": "White",
+    "stars": "\\(\\star\\)",
+    "caption": "Exercise 22-11"
+  },
+  "ex22-12": {
+    "title": "Exercise 22-12 - K. Junker 1976",
+    "fen": "8/8/8/8/8/2k5/7P/K2B4 w - - 0 1",
+    "to_move": "White",
+    "stars": "\\(\\star\\star\\)",
+    "caption": "Exercise 22-12"
+  },
+  "lic-1": {
+    "title": "Lichess Exercise 1",
+    "fen": "8/8/8/KP6/5p1P/5k2/4bP2/8 w - - 1 50",
+    "to_move": "White",
+    "stars": "\\(\\star\\)",
+    "caption": "Lichess Exercise 1"
+  },
+  "lic-2": {
+    "title": "Lichess Exercise 2",
+    "fen": "8/1p4b1/p5P1/2P4K/PP6/2k5/8/8 w - - 0 46",
+    "to_move": "White",
+    "stars": "\\(\\star\\)",
+    "caption": "Lichess Exercise 2"
+  },
+  "lic-3": {
+    "title": "Lichess Exercise 3",
+    "fen": "8/8/p1k3p1/P1P2P2/2K4p/7P/8/8 b - - 0 51",
+    "to_move": "Black",
+    "stars": "\\(\\star\\)",
+    "caption": "Lichess Exercise 3"
+  },
+  "lic-4": {
+    "title": "Lichess Exercise 4",
+    "fen": "8/6k1/2bb2pp/4pP2/6P1/3BBPKP/8/8 b - - 0 38",
+    "to_move": "Black",
+    "stars": "\\(\\star\\)",
+    "caption": "Lichess Exercise 4"
+  },
+  "lic-5": {
+    "title": "Lichess Exercise 5",
+    "fen": "6k1/6p1/2p1Rp1p/2Pp1Q2/3P4/2r3PP/5P2/q5K1 w - - 2 34",
+    "to_move": "White",
+    "stars": "\\(\\star\\)",
+    "caption": "Lichess Exercise 5"
+  },
+  "lic-6": {
+    "title": "Lichess Exercise 6",
+    "fen": "8/8/5k2/6p1/3rK1P1/5P2/8/8 w - - 0 69",
+    "to_move": "White",
+    "stars": "\\(\\star\\)",
+    "caption": "Lichess Exercise 6"
+  },
+  "lic-7": {
+    "title": "Lichess Exercise 7",
+    "fen": "8/1b4p1/1k3pPp/4K2P/4PP2/8/8/8 w - - 0 47",
+    "to_move": "White",
+    "stars": "\\(\\star\\star\\)",
+    "caption": "Lichess Exercise 7"
+  },
+  "lic-8": {
+    "title": "Lichess Exercise 8",
+    "fen": "8/6p1/3p1k1p/3P4/4P1P1/2b4P/2K5/8 w - - 1 50",
+    "to_move": "White",
+    "stars": "\\(\\star\\star\\)",
+    "caption": "Lichess Exercise 8"
+  },
+  "lic-9": {
+    "title": "Lichess Exercise 9",
+    "fen": "4R3/1p6/1Pp4K/5k2/P4r2/8/8/8 w - - 0 51",
+    "to_move": "White",
+    "stars": "\\(\\star\\star\\)",
+    "caption": "Lichess Exercise 9"
+  },
+  "lic-10": {
+    "title": "Lichess Exercise 10",
+    "fen": "2kr4/p1p1N2p/8/5b2/2Pb4/8/PP3PPP/R2K4 b - - 2 21",
+    "to_move": "Black",
+    "stars": "\\(\\star\\star\\)",
+    "caption": "Lichess Exercise 10"
+  },
+  "lic-11": {
+    "title": "Lichess Exercise 11",
+    "fen": "8/5k2/4p1p1/pp1pP2N/2pP3P/P1P5/1P6/5K2 b - - 0 36",
+    "to_move": "Black",
+    "stars": "\\(\\star\\star\\)",
+    "caption": "Lichess Exercise 11"
+  },
+  "lic-12": {
+    "title": "Lichess Exercise 12",
+    "fen": "7k/6p1/2p3qp/1pQpP3/3Pp3/7P/r3BPPK/8 w - - 6 43",
+    "to_move": "White",
+    "stars": "\\(\\star\\star\\)",
+    "caption": "Lichess Exercise 12"
+  },
+  "lic-13": {
+    "title": "Lichess Exercise 13",
+    "fen": "3k4/2b5/1KP5/p4p2/7p/1P5P/P5P1/8 w - - 5 55",
+    "to_move": "White",
+    "stars": "\\(\\star\\star\\star\\)",
+    "caption": "Lichess Exercise 13"
+  },
+  "lic-14": {
+    "title": "Lichess Exercise 14",
+    "fen": "1Q1R1bk1/p4p1p/2B1b1p1/8/8/q5P1/4PP1P/6K1 b - - 3 27",
+    "to_move": "Black",
+    "stars": "\\(\\star\\star\\star\\)",
+    "caption": "Lichess Exercise 14"
+  },
+  "lic-15": {
+    "title": "Lichess Exercise 15",
+    "fen": "8/8/5p1p/p1k3p1/P1P4P/3K4/6P1/8 w - - 0 38",
+    "to_move": "White",
+    "stars": "\\(\\star\\star\\star\\)",
+    "caption": "Lichess Exercise 15"
+  },
+  "lic-16": {
+    "title": "Lichess Exercise 16",
+    "fen": "2r2rk1/pp3p2/4p3/3p2q1/3P4/P1N4Q/1PP5/1R4K1 w - - 0 31",
+    "to_move": "White",
+    "stars": "\\(\\star\\star\\star\\)",
+    "caption": "Lichess Exercise 16"
+  },
+  "lic-17": {
+    "title": "Lichess Exercise 17",
+    "fen": "5R2/1P5P/2K5/6k1/5p2/1r6/4p3/8 b - - 0 65",
+    "to_move": "Black",
+    "stars": "\\(\\star\\star\\star\\)",
+    "caption": "Lichess Exercise 17"
+  },
+  "lic-18": {
+    "title": "Lichess Exercise 18",
+    "fen": "8/8/2p1p1b1/p1P1Pp1k/Pp1PP1pP/1B4K1/8/8 b - - 2 45",
+    "to_move": "Black",
+    "stars": "\\(\\star\\star\\star\\)",
+    "caption": "Lichess Exercise 18"
+  },
+  "lic-19": {
+    "title": "Lichess Exercise 19",
+    "fen": "8/4B3/2k5/2P1Kp2/3P1Pp1/4n3/8/8 b - - 0 45",
+    "to_move": "Black",
+    "stars": "\\(\\star\\star\\star\\)",
+    "caption": "Lichess Exercise 19"
+  },
+  "lic-20": {
+    "title": "Lichess Exercise 20",
+    "fen": "8/4k3/4p3/4b1p1/6P1/6p1/p1NN2K1/8 b - - 3 47",
+    "to_move": "Black",
+    "stars": "\\(\\star\\star\\star\\)",
+    "caption": "Lichess Exercise 20"
+  },
+  "lic-21": {
+    "title": "Lichess Exercise 21",
+    "fen": "8/8/5P2/1kr4R/8/6K1/8/8 b - - 0 52",
+    "to_move": "Black",
+    "stars": "\\(\\star\\star\\star\\)",
+    "caption": "Lichess Exercise 21"
+  },
+  "lic-22": {
+    "title": "Lichess Exercise 22",
+    "fen": "8/p3k3/1p2pp1p/1Pb1P1P1/P1K1B2P/8/8/8 w - - 0 42",
+    "to_move": "White",
+    "stars": "\\(\\star\\star\\star\\)",
+    "caption": "Lichess Exercise 22"
+  },
+  "lic-23": {
+    "title": "Lichess Exercise 23",
+    "fen": "8/3k4/8/pp1PPK2/6Pb/8/P7/8 w - - 2 44",
+    "to_move": "White",
+    "stars": "\\(\\star\\star\\star\\)",
+    "caption": "Lichess Exercise 23"
+  },
+  "lic-24": {
+    "title": "Lichess Exercise 24",
+    "fen": "5k2/5pp1/p7/1p1p2p1/2bP2P1/4RPK1/P5RP/6r1 b - - 5 34",
+    "to_move": "Black",
+    "stars": "\\(\\star\\star\\star\\)",
+    "caption": "Lichess Exercise 24"
+  }
+}
