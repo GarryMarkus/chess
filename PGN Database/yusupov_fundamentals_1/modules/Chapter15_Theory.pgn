@@ -21,9 +21,11 @@
 { Trying to escape forward. } ( 4... Bf6 { Blocking with the bishop. } 5. Qf5+
 Kh5 6. Qh3+ Kg6 7. Qh6+ Kf7 8. Qxf6+ Ke8 9. Qe7# { Checkmate! } ) 5. Qh3+ Kg6
 6. Qh6+ Kf7 7. Rf5+ Ke8 8. Qe6+ { Checkmate! } ) 4. Qxe7+ Kh8 5. Qf6+ Rg7 6.
-Qf8+ Kh7 7. g6+ Kh6 8. Qh8+ Kxg6 9. Qh5+ { Driving the king into the open. }
-9... Kf6 10. Qf5# { Checkmate! } ) 3. Re5+ Be7 4. Rxe7+ Kd8 5. Qxd7#
-{ Forced checkmate. } 1-0
+Qf8+ Rg8 { Retreating the rook. } ( 6... Kh7 7. g6+ Kxg6 ( 7... Rxg6 8. Rh5+
+{ Followed by mate. } ) ( 7... Kh6 8. Qh8+ Kxg6 9. Qh5+
+{ Driving the king into the open. } 9... Kf6 10. Qf5# { Checkmate! } ) 8. Rg5+
+{ Decisive rook check. } ) 7. Qh6# { Mate! } ) 3. Re5+ Be7 4. Rxe7+ Kd8 5.
+Qxd7# { Forced checkmate. } 1-0
 
 
 
@@ -45,9 +47,11 @@ Qf8+ Kh7 7. g6+ Kh6 8. Qh8+ Kxg6 9. Qh5+ { Driving the king into the open. }
 1. Rh7+ { The spectacular thematic sacrifice! } 1... Kxh7 2. Qh2+
 { Transferring the queen with check. } 2... Kg7
 { Remaining on the g-file is even worse. } ( 2... Kg8 3. Rh1
-{ Threatening Qh8# or Qh7#. Black must surrender the queen. } 3... Bxg5+ 4.
-Nxg5 Kg7 { Trying to flee. } ( 4... Qxg5+ 5. f4 Qxf4+ 6. Qxf4 Bxe4 7. Qxe4
-{ White wins with a decisive material and positional plus. } ) 5. Nxe6+
+{ Threatening Qh8# or Qh7#. Black must surrender the queen to prevent mate. }
+3... Bxg5+ 4. Nxg5 Kg7 { Trying to flee. } ( 4... Qxg5+ 5. f4 Qxf4+ 6. Qxf4
+Bxe4 7. Qh6 { Blunder trying to deliver mate prematurely! } ( 7. Qxe4
+{ White has a decisive material and positional advantage. Black may have resigned too early, but White should win in the long run. }
+) 7... Bxh1 { Black captures the rook and wins. } ) 5. Nxe6+
 { Decisive breakthrough! } 5... fxe6 6. Qh7+ Kf6 7. g5+ Kxg5 8. Qh4#
 { Checkmate! } ) 3. Qh6+ { Checkmate! } 1-0
 
@@ -90,9 +94,12 @@ Nxg5 Kg7 { Trying to flee. } ( 4... Qxg5+ 5. f4 Qxf4+ 6. Qxf4 Bxe4 7. Qxe4
 [Topic "Active Moves in Tactics (Example 4)"]
 
 { In a combination, calculate active moves first: checks, captures, and threats. Black missed the immediate combination in the game. }
-1... Rc2 { Attacking the queen and deflecting White's defensive piece! } 2.
-Qxc2 Qxf3+ { Decisive capture with check! } 3. Kg1 Bh3
-{ Unstoppable mate threat on g2. } 4. Nf6+ Nxf6 { Black wins immediately. } 0-1
+1... Bxe4
+{ In the game Black played this and obtained only a small advantage. } ( 1...
+Rc2 { Attacking the queen and deflecting White's defensive piece! } 2. Qxc2
+Qxf3+ { Decisive capture with check! } 3. Kg1 Bh3
+{ Unstoppable mate threat on g2. } 4. Nf6+ Nxf6 { Black wins immediately. } )
+0-1
 
 
 
@@ -160,8 +167,9 @@ Qxc2 Qxf3+ { Decisive capture with check! } 3. Kg1 Bh3
 { Do not break off calculations prematurely when material is sacrificed. Follow the active moves to their conclusion. }
 1... Qc7 { Attacking the rook! } 2. Qb3 { Counterattacking the f7-pawn. } ( 2.
 Ra8 { Retreating the rook. } 2... Qc6
-{ Attacking the rook and preparing Re1+. } ) ( 2. Rf8 Kg7 3. Ra8 Re1+ 4. Kh2
-Qc6 { Creating a double attack on the a8-rook and mate on h1. } ) 2... Qxb8 3.
+{ Attacking the rook and preparing Re1+. } ) ( 2. Rf8 Kg7 3. Ra8 Qc6
+{ Alternative move order. } ( 3... Re1+ 4. Kh2 Qc6
+{ Creating a double attack on the a8-rook and mate on h1. } ) ) 2... Qxb8 3.
 Qxf7+ Kh6 { Black escapes all checks and remains a full rook ahead. } 0-1
 
 
@@ -181,12 +189,10 @@ Qxf7+ Kh6 { Black escapes all checks and remains a full rook ahead. } 0-1
 [Topic "Pin and Skewer Decoy (Example 8)"]
 
 { Ragozin coordinates his pieces to exploit tactical geometry against the white queen and rook. }
-1... Bc7 { Attacking the rook and clearing the a5-square. } 2. Rd7
-{ Countering with an attack on f7. } ( 2. Rf6 { Protecting b6. } 2... Bd8
-{ Retreating with tempo to reposition. } 3. Rd6 Be7 4. Rb6 Qxb6 5. Qxb6 Bc5+
-{ Decisive skewer winning the exchange and the game. } ) 2... Bb6
-{ Pinning the queen to the king! } 3. Rxb7 Bxf2+ 4. Kxf2 Rxc2+
-{ Winning decisively. } 0-1
+1... Bc7 { Attacking the rook and clearing the a5-square. } 2. Rf6
+{ The rook must protect the b6-square! } 2... Bd8 { Decisive retreat to d8. }
+3. Rd6 Be7 4. Rb6 Qxb6 5. Qxb6 Bc5+
+{ Decisive skewer winning the exchange and the game. } 0-1
 
 
 

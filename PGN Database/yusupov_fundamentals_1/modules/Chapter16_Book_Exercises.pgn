@@ -3,7 +3,7 @@
 [Date "2008.??.??"]
 [Round "16.E01"]
 [White "Theoretical Endgame"]
-[Black "Exercise (2 points)"]
+[Black "Exercise"]
 [Result "1-0"]
 [FEN "8/4K3/8/8/3Q4/8/1pk5/8 w - - 0 1"]
 [SetUp "1"]
@@ -13,12 +13,12 @@
 [Topic "Approaching the Knight Pawn"]
 [Points "2 points"]
 
-{ Exercise 16-1 } 1. Qc4+
-{ Evaluation +–  (1 point)   White forces the black king to occupy the square in front of the passed pawn, then the white king approaches. }
-1... Kd2 2. Qb3 Kc1 3. Qc3+ Kb1 4. Kd6 { And then carry on as in Example } 4...
-Ka2 5. Qa5+ { Or  Qc2  Ka1  Qa4++–. } 5... Kb3 6. Qb5+ Kc2 7. Qc4+ Kd2 8. Qb3
-Kc1 9. Qc3+ Kb1 10. Kc5 Ka2 11. Qa5+ Kb3 12. Qb4+ Kc2 13. Qc4+ Kd2 14. Qb3 Kc1
-15. Qc3+ Kb1 16. Kb4 Ka2 17. Qa3+ Kb1 18. Kc3 1-0
+{ Evaluation: +- (1 point). White forces the king to block the pawn. } 1. Qc4+
+{ Checking the king. } 1... Kd2 2. Qb3 Kc1 3. Qc3+ Kb1 4. Kd6
+{ King approaches! (1 point) } 4... Ka2 ( 4... Ka2 5. Qa5+ Kb3 6. Qb5+ Kc2 7.
+Qc4+ Kd2 8. Qb3 Kc1 9. Qc3+ Kb1 10. Kc5 Ka2 11. Qa5+ Kb3 12. Qb4+ Kc2 13. Qc4+
+Kd2 14. Qb3 Kc1 15. Qc3+ Kb1 16. Kb4 Ka2 17. Qa3+ Kb1 18. Kc3 { White wins. } )
+5. Qc2 Ka1 6. Qa4+ { Winning. } 1-0
 
 
 
@@ -27,7 +27,7 @@ Kc1 9. Qc3+ Kb1 10. Kc5 Ka2 11. Qa5+ Kb3 12. Qb4+ Kc2 13. Qc4+ Kd2 14. Qb3 Kc1
 [Date "2008.??.??"]
 [Round "16.E02"]
 [White "Theoretical Endgame"]
-[Black "Exercise (2 points)"]
+[Black "Exercise"]
 [Result "1/2-1/2"]
 [FEN "6K1/7P/6q1/8/8/8/8/1k6 w - - 0 1"]
 [SetUp "1"]
@@ -37,8 +37,8 @@ Kc1 9. Qc3+ Kb1 10. Kc5 Ka2 11. Qa5+ Kb3 12. Qb4+ Kc2 13. Qc4+ Kd2 14. Qb3 Kc1
 [Topic "Corner Stalemate Resource"]
 [Points "2 points"]
 
-{ Exercise 16-2 } 1. Kh8 { 1 point   Evaluation =  (1 point)   See Example }
-1/2-1/2
+{ Evaluation: = (1 point). White to move. } 1. Kh8
+{ Drawing via stalemate defense! (1 point). See Example 3. } 1/2-1/2
 
 
 
@@ -47,7 +47,7 @@ Kc1 9. Qc3+ Kb1 10. Kc5 Ka2 11. Qa5+ Kb3 12. Qb4+ Kc2 13. Qc4+ Kd2 14. Qb3 Kc1
 [Date "2008.??.??"]
 [Round "16.E03"]
 [White "Theoretical Endgame"]
-[Black "Exercise (2 points)"]
+[Black "Exercise"]
 [Result "1/2-1/2"]
 [FEN "1K6/2P5/1q6/8/4k3/8/8/8 w - - 0 1"]
 [SetUp "1"]
@@ -57,8 +57,9 @@ Kc1 9. Qc3+ Kb1 10. Kc5 Ka2 11. Qa5+ Kb3 12. Qb4+ Kc2 13. Qc4+ Kd2 14. Qb3 Kc1
 [Topic "Bishop Pawn Stalemate Resource"]
 [Points "2 points"]
 
-{ Exercise 16-3 } 1. Ka8 { 1 point   Evaluation =  (1 point) } 1... Qxc7
-{ Stalemate.  See Example } 1/2-1/2
+{ Evaluation: = (1 point). White to move. } 1. Ka8
+{ The key stalemate defense! (1 point) } 1... Qxc7
+{ Stalemate! (See Example 4). } 1/2-1/2
 
 
 
@@ -67,7 +68,7 @@ Kc1 9. Qc3+ Kb1 10. Kc5 Ka2 11. Qa5+ Kb3 12. Qb4+ Kc2 13. Qc4+ Kd2 14. Qb3 Kc1
 [Date "2008.??.??"]
 [Round "16.E04"]
 [White "Theoretical Endgame"]
-[Black "Exercise (2 points)"]
+[Black "Exercise"]
 [Result "1-0"]
 [FEN "6K1/8/8/8/2Q5/7p/p7/1k6 w - - 0 1"]
 [SetUp "1"]
@@ -77,9 +78,10 @@ Kc1 9. Qc3+ Kb1 10. Kc5 Ka2 11. Qa5+ Kb3 12. Qb4+ Kc2 13. Qc4+ Kd2 14. Qb3 Kc1
 [Topic "Extra Pawn Destroys Stalemate"]
 [Points "2 points"]
 
-{ Exercise 16-4 } 1. Qb3+
-{ Evaluation +–  (1 point)   It is important that Black still has a second pawn so that the stalemate defence does not work.  Without the h-pawn the position would be drawn! }
-1... Ka1 2. Qc2 { But not  Qxh3??  Kb2=. } 2... h2 3. Qc1# { 1 point } 1-0
+{ Evaluation: +- (1 point). White to move. } 1. Qb3+
+{ Forcing the king to a1. } 1... Ka1 2. Qxh3 { Blunder! } ( 2. Qc2
+{ Setting up mate since Black has the extra h-pawn! } 2... h2 3. Qc1#
+{ Checkmate! (1 point) } ) 2... Kb2 { Drawn. } 1-0
 
 
 
@@ -88,7 +90,7 @@ Kc1 9. Qc3+ Kb1 10. Kc5 Ka2 11. Qa5+ Kb3 12. Qb4+ Kc2 13. Qc4+ Kd2 14. Qb3 Kc1
 [Date "2008.??.??"]
 [Round "16.E05"]
 [White "Theoretical Endgame"]
-[Black "Exercise (2 points)"]
+[Black "Exercise"]
 [Result "1-0"]
 [FEN "8/8/8/5K2/8/8/Q1p5/3k4 w - - 0 1"]
 [SetUp "1"]
@@ -98,9 +100,11 @@ Kc1 9. Qc3+ Kb1 10. Kc5 Ka2 11. Qa5+ Kb3 12. Qb4+ Kc2 13. Qc4+ Kd2 14. Qb3 Kc1
 [Topic "Mating Attack with Approaching King"]
 [Points "2 points"]
 
-{ Exercise 16-5 } 1. Ke4
-{ Evaluation +–  (1 point)   Qd5+?  would be wrong, on account of  Ke1!  drawing.   Kc1?  would allow white to play  Qa2!  and return to the main line.  White plays for mate as in Examples 4 and }
-1... c1=Q 2. Kd3 { 1 point } 2... Qf4 3. Qc2+ Ke1 4. Qe2# 1-0
+{ Evaluation: +- (1 point). White to move. } 1. Qd5+ { Mistake! } ( 1. Ke4
+{ White plays for mate! (1 point) } 1... Kc1 ( 1... c1=Q 2. Kd3
+{ Creating unstoppable mating threats. (1 point) } 2... Qf4 3. Qc2+ Ke1 4. Qe2#
+{ Checkmate! } ) 2. Kd3 { Returning to the main winning mating net. } ) 1...
+Ke1 { Drawn. } 1-0
 
 
 
@@ -109,7 +113,7 @@ Kc1 9. Qc3+ Kb1 10. Kc5 Ka2 11. Qa5+ Kb3 12. Qb4+ Kc2 13. Qc4+ Kd2 14. Qb3 Kc1
 [Date "2008.??.??"]
 [Round "16.E06"]
 [White "Theoretical Endgame"]
-[Black "Exercise (2 points)"]
+[Black "Exercise"]
 [Result "1-0"]
 [FEN "8/8/8/3QK3/8/2k5/2p5/8 w - - 0 1"]
 [SetUp "1"]
@@ -119,140 +123,142 @@ Kc1 9. Qc3+ Kb1 10. Kc5 Ka2 11. Qa5+ Kb3 12. Qb4+ Kc2 13. Qc4+ Kd2 14. Qb3 Kc1
 [Topic "Blocking the Pawn on the 6th Rank"]
 [Points "2 points"]
 
-{ Exercise 16-6 } 1. Qd4+
-{ 1 point   Evaluation +–  (1 point)   The white queen blocks the pawn!  (Winning rule)  . See Example }
-1... Kb3 2. Qa1 1-0
+{ Evaluation: +- (1 point). White to move. } 1. Qd4+
+{ Driving the king. (1 point) } 1... Kb3 2. Qa1
+{ The queen blocks the pawn! (Winning rule, Example 7). } 1-0
 
 
 
-[Event "Exercise 16-7: Precision with the Bishop Pawn"]
+[Event "Exercise 16-7: Bishop Pawn Corner Defense"]
 [Site "Analysis"]
 [Date "2008.??.??"]
 [Round "16.E07"]
 [White "Theoretical Endgame"]
-[Black "Exercise (3 points)"]
+[Black "Exercise"]
 [Result "1/2-1/2"]
-[FEN "8/8/8/8/3K4/8/1kp1Q3/8 b - - 0 1"]
+[FEN "8/8/8/8/2K5/8/1kp1Q3/8 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
 [Chapter "16"]
 [Section "Book Exercises"]
-[Topic "Precision with the Bishop Pawn"]
+[Topic "Bishop Pawn Corner Defense"]
 [Points "3 points"]
 
-{ Exercise 16-7 } 1... Ka1
-{ 2 points   Evaluation =  (1 point)   But not  Kb1?  , in view of  Kc3  c1Q+  Kb3+–  , with the same mating position as in Example }
-2. Qd2 Kb1 1/2-1/2
+{ Evaluation: = (1 point). Black to move. } 1... Kb1 { Blunder! } ( 1... Ka1
+{ The only drawing move! (2 points) } 2. Qd2 Kb1 { Draw by stalemate defense. }
+) 2. Kc3 c1=Q+ 3. Kb3 { White wins as in Example 4. } 1/2-1/2
 
 
 
-[Event "Exercise 16-8: The Winning Qg2 Tactical Trick"]
+[Event "Exercise 16-8: Winning Tactical Trick Against Bishop Pawn"]
 [Site "Analysis"]
 [Date "2008.??.??"]
 [Round "16.E08"]
 [White "Theoretical Endgame"]
-[Black "Exercise (3 points)"]
+[Black "Exercise"]
 [Result "1-0"]
 [FEN "8/8/8/3QK3/8/4k3/2p5/8 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
 [Chapter "16"]
 [Section "Book Exercises"]
-[Topic "The Winning Qg2 Tactical Trick"]
+[Topic "Winning Tactical Trick Against Bishop Pawn"]
 [Points "3 points"]
 
-{ Exercise 16-8 } 1. Qg2
-{ 2 points   Evaluation +–  (1 point)   Only this tactical trick wins!   Qd4+?  Ke2  Qc3  Kd1  Qd3  Kc1  Kd4  Kb2  leads to a draw, as in Example 4 and Exercise 16- }
-1... Kd3 { Or  c1Q  Qg5+  Kd3  Qxc1+–. } 2. Qg5
-{ +- And then Qc1 and the queen blocks the pawn  (Winning rule)  . } 1-0
+{ Evaluation: +- (1 point). White to move. } 1. Qd4+ { Allows draw. } ( 1. Qg2
+{ Only this tactical trick wins! (2 points) } 1... c1=Q ( 1... Kd3 2. Qg5
+{ And then Qc1 and the queen blocks the pawn (Winning rule). } ) 2. Qg5+ Kd3 3.
+Qxc1 { White wins. } ) 1... Ke2 2. Qc3 Kd1 3. Qd3+ Kc1
+{ Drawing as in Example 4. } 1-0
 
 
 
-[Event "Exercise 16-9: Stepping to the Correct Side"]
+[Event "Exercise 16-9: Drawing Defense with 1...Kc3"]
 [Site "Analysis"]
 [Date "2008.??.??"]
 [Round "16.E09"]
 [White "Theoretical Endgame"]
-[Black "Exercise (3 points)"]
+[Black "Exercise"]
 [Result "1/2-1/2"]
 [FEN "8/8/8/4K3/8/8/Q1pk4/8 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
 [Chapter "16"]
 [Section "Book Exercises"]
-[Topic "Stepping to the Correct Side"]
+[Topic "Drawing Defense with 1...Kc3"]
 [Points "3 points"]
 
-{ Exercise 16-9 } 1... Kc3
-{ 2 points   Evaluation =  (1 point)   If  Kd1?  , then  Kd4  c1Q  Kd3+–.  See Exercise 16- }
-2. Qa3+ Kd2 3. Qb2 Kd1 4. Qd4+
-{ After  Kd4  comes  c1Q= and the white queen is under attack! } 4... Kc1 5.
-Ke4 Kb1 1/2-1/2
+{ Evaluation: = (1 point). Black to move. } 1... Kd1 { Loses! } ( 1... Kc3
+{ The only move to draw! (2 points) } 2. Qa3+ Kd2 3. Qb2 Kd1 4. Qd4+ Kc1 5. Ke4
+Kb1 { Drawn. } ) 2. Kd4 c1=Q 3. Kd3 { White wins as in Ex. 16-5. } 1/2-1/2
 
 
 
-[Event "Exercise 16-10: Transition into a Won Pawn Ending"]
+[Event "Exercise 16-10: King Shift to Won Pawn Ending"]
 [Site "Analysis"]
 [Date "2008.??.??"]
 [Round "16.E10"]
 [White "Theoretical Endgame"]
-[Black "Exercise (3 points)"]
+[Black "Exercise"]
 [Result "1-0"]
 [FEN "8/5K2/8/p7/P7/2Q5/kp6/8 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
 [Chapter "16"]
 [Section "Book Exercises"]
-[Topic "Transition into a Won Pawn Ending"]
+[Topic "King Shift to Won Pawn Ending"]
 [Points "3 points"]
 
-{ Exercise 16-10 } 1. Qc2
-{ Evaluation +–  (1 point)   Qxa5  b1Q is drawn.   Qc4+  achieves nothing after  Ka1. }
-1... Ka1 2. Ke6 { 1 point   With a transition to a won pawn ending! } 2... b1=Q
-3. Qxb1+ Kxb1 4. Kd5 Kc2 5. Kc4 Kd2 6. Kb5 Kc3 7. Kxa5 { 1 point } 1-0
+{ Evaluation: +- (1 point). White to move. } 1. Qxa5 ( 1. Qc2 Ka1 2. Ke6
+{ Transition to a won pawn ending! (1 point) } 2... b1=Q 3. Qxb1+ Kxb1 4. Kd5
+Kc2 5. Kc4 { White gains the opposition! (1 point) } 5... Kd2 6. Kb5 Kc3 7.
+Kxa5 { White wins. } ) 1... b1=Q { Drawn. } 1-0
 
 
 
-[Event "Exercise 16-11: Lolli Maneuver Application"]
+[Event "Exercise 16-11: Lolli Mating Net Mechanism"]
 [Site "Analysis"]
 [Date "2008.??.??"]
 [Round "16.E11"]
 [White "Theoretical Endgame"]
-[Black "Exercise (2 points)"]
+[Black "Exercise"]
 [Result "1-0"]
 [FEN "8/8/8/1K6/8/Q7/p7/1k6 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
 [Chapter "16"]
 [Section "Book Exercises"]
-[Topic "Lolli Maneuver Application"]
+[Topic "Lolli Mating Net Mechanism"]
 [Points "2 points"]
 
-{ Exercise 16-11 } 1. Qb3+ { Evaluation +–  (1 point) } 1... Ka1 2. Qd1+ Kb2 3.
-Qd2+ Kb1 4. Kb4 { Or  Ka4! } 4... a1=Q 5. Kb3 { 1 point   See Example } 1-0
+{ Evaluation: +- (1 point). White to move. } 1. Qb3+ Ka1 2. Qd1+ Kb2 3. Qd2+
+Kb1 4. Ka4 ( 4. Kb4 { King approaches! (1 point) } 4... a1=Q 5. Kb3
+{ White delivers mate. (See Example 3). } ) 4... a1=Q+ 5. Kb3 { White wins. }
+1-0
 
 
 
-[Event "Exercise 16-12: Securing the 7th Rank Draw"]
+[Event "Exercise 16-12: The Critical Bishop Pawn Draw"]
 [Site "Analysis"]
 [Date "2008.??.??"]
 [Round "16.E12"]
 [White "Theoretical Endgame"]
-[Black "Exercise (3 points)"]
+[Black "Exercise"]
 [Result "1/2-1/2"]
 [FEN "8/3K4/2P5/8/8/5k2/8/3q4 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
 [Chapter "16"]
 [Section "Book Exercises"]
-[Topic "Securing the 7th Rank Draw"]
+[Topic "The Critical Bishop Pawn Draw"]
 [Points "3 points"]
 
-{ Exercise 16-12 } 1. Kc8
-{ 2 points   Evaluation =  (1 point)   To achieve a draw, White must get his bishop pawn to the 7th rank. Fortunately, the black king gets in the way of checks on the c8-h3 diagonal.   Kc7?  loses to  Qd5–+.   Ke7?  is hopeless:  Qc2  Kd6  Qd3+  Ke6  Qc4+  Kd6  Qd4+  Ke6  Qc5  Kd7  Qd5+–+  See Example }
-1... Ke4 2. c7 Kd5 3. Kb7 Qb3+ 4. Ka7 Qa4+ 5. Kb7 Qc6+ 6. Kb8 Qb6+
-{ Or  Qd6  Kb7  Qe7   Qd7  Kb8=  Ka8!  Kc6  c8Q+Kb6  Qb8+=  See Exercise 16- }
-7. Ka8 { = See Exercise 16- } 1/2-1/2
+{ Evaluation: = (1 point). White to move. } 1. Kc7 { Mistake! } ( 1. Ke7
+{ Mistake! } 1... Qc2 2. Kd6 Qd3+ 3. Ke6 Qc4+ 4. Kd6 Qd4+ 5. Ke6 Qc5
+{ Black wins. } ) ( 1. Kc8 { The only drawing move! (2 points) } 1... Ke4 2. c7
+Kd5 3. Kb7 Qb3+ 4. Ka7 Qa4+ 5. Kb7 Qc6+ 6. Kb8 Qb6+ 7. Ka8
+{ Drawing by stalemate refuge. (See Ex. 16-3). } ) 1... Qd5 { Black wins. }
+1/2-1/2
 
 
 

@@ -21,36 +21,6 @@ from pgn_utils import (
     check_unparsed_moves_in_comments
 )
 
-SOURCE_PGN = r"resources/pgn/Artur Yusupov Books PGN/Yusupov_Artur_The_Fundamentals_1_Build_Up_Your_Chess_Chessable_2019.pgn"
-
-def load_source_games():
-    with open(SOURCE_PGN, "r", encoding="utf-8", errors="ignore") as f:
-        text = f.read()
-    pgn_io = io.StringIO(text)
-    games = []
-    while True:
-        g = chess.pgn.read_game(pgn_io)
-        if not g:
-            break
-        w = g.headers.get("White", "")
-        if w.lower() == "combinations":
-            games.append(g)
-    return games
-
-def clean_comment(text):
-    if not text:
-        return ""
-    text = re.sub(r'A\.\s*Yusupov', 'White', text)
-    text = re.sub(r'Artur\s+Yusupov', 'White', text)
-    text = re.sub(r'\bYusupov\b', 'White', text)
-    text = re.sub(r'\bour\b', 'the', text, flags=re.IGNORECASE)
-    text = re.sub(r'\bmy\b', 'the', text, flags=re.IGNORECASE)
-    text = re.sub(r'\bI\b', 'one', text)
-    text = re.sub(r'\b\d+\s*\.{1,3}\s*', '', text)
-    text = re.sub(r'@@(Start|End)BlockQuote@@', '', text)
-    text = re.sub(r'@@Header(Start|End)@@', '', text)
-    return text.strip()
-
 def build_ch15_theory():
     theory_games = []
 
@@ -92,8 +62,25 @@ def build_ch15_theory():
     n_var2, _ = add_san_move(n_var2, b_var2, "Qf6+")
     n_var2, _ = add_san_move(n_var2, b_var2, "Rg7")
     n_var2, _ = add_san_move(n_var2, b_var2, "Qf8+")
+
+    # Sub-branch 6...Rg8
+    b_sub_rg8 = b_var2.copy()
+    n_sub_rg8, _ = add_san_move(n_var2, b_sub_rg8, "Rg8", "Retreating the rook.")
+    n_sub_rg8, _ = add_san_move(n_sub_rg8, b_sub_rg8, "Qh6#", "Mate!")
+
     n_var2, _ = add_san_move(n_var2, b_var2, "Kh7")
     n_var2, _ = add_san_move(n_var2, b_var2, "g6+")
+
+    # Sub-branch 7...Kxg6
+    b_sub_kxg6 = b_var2.copy()
+    n_sub_kxg6, _ = add_san_move(n_var2, b_sub_kxg6, "Kxg6")
+    n_sub_kxg6, _ = add_san_move(n_sub_kxg6, b_sub_kxg6, "Rg5+", "Decisive rook check.")
+
+    # Sub-branch 7...Rxg6
+    b_sub_rxg6 = b_var2.copy()
+    n_sub_rxg6, _ = add_san_move(n_var2, b_sub_rxg6, "Rxg6")
+    n_sub_rxg6, _ = add_san_move(n_sub_rxg6, b_sub_rxg6, "Rh5+", "Followed by mate.")
+
     n_var2, _ = add_san_move(n_var2, b_var2, "Kh6")
     n_var2, _ = add_san_move(n_var2, b_var2, "Qh8+")
     n_var2, _ = add_san_move(n_var2, b_var2, "Kxg6")
@@ -151,7 +138,7 @@ def build_ch15_theory():
     n_var, _ = add_san_move(n_var, b_var, "Qh6#", "Checkmate!")
 
     n2, _ = add_san_move(n2, b2, "Kg8")
-    n2, _ = add_san_move(n2, b2, "Rh1", "Threatening Qh8# or Qh7#. Black must surrender the queen.")
+    n2, _ = add_san_move(n2, b2, "Rh1", "Threatening Qh8# or Qh7#. Black must surrender the queen to prevent mate.")
     n2, _ = add_san_move(n2, b2, "Bxg5+")
     n2, _ = add_san_move(n2, b2, "Nxg5")
 
@@ -170,7 +157,13 @@ def build_ch15_theory():
     n2, _ = add_san_move(n2, b2, "Qxf4+")
     n2, _ = add_san_move(n2, b2, "Qxf4")
     n2, _ = add_san_move(n2, b2, "Bxe4")
-    n2, _ = add_san_move(n2, b2, "Qxe4", "White wins with a decisive material and positional plus.")
+
+    # 7.Qh6?? blunder sideline
+    b_bad7 = b2.copy()
+    n_bad7, _ = add_san_move(n2, b_bad7, "Qh6", "Blunder trying to deliver mate prematurely!")
+    n_bad7, _ = add_san_move(n_bad7, b_bad7, "Bxh1", "Black captures the rook and wins.")
+
+    n2, _ = add_san_move(n2, b2, "Qxe4", "White has a decisive material and positional advantage. Black may have resigned too early, but White should win in the long run.")
     theory_games.append(g2)
 
     # 15.03: Enit -- Effel, Correspondence 1957 (15-3)
@@ -210,6 +203,12 @@ def build_ch15_theory():
     c4 = "In a combination, calculate active moves first: checks, captures, and threats. Black missed the immediate combination in the game."
     g4 = create_game(h4, fen=h4["FEN"], comment=c4)
     b4 = g4.board()
+
+    # In the game Black played 1...Bxe4?!
+    b_game = b4.copy()
+    n_game, _ = add_san_move(g4, b_game, "Bxe4", "In the game Black played this and obtained only a small advantage.")
+
+    # Winning combination: 1...Rc2!
     n4, _ = add_san_move(g4, b4, "Rc2", "Attacking the queen and deflecting White's defensive piece!")
     n4, _ = add_san_move(n4, b4, "Qxc2")
     n4, _ = add_san_move(n4, b4, "Qxf3+", "Decisive capture with check!")
@@ -327,6 +326,11 @@ def build_ch15_theory():
     n7, _ = add_san_move(n7, b7, "Rf8")
     n7, _ = add_san_move(n7, b7, "Kg7")
     n7, _ = add_san_move(n7, b7, "Ra8")
+
+    # Sideline: or first 3...Qc6
+    b_var3 = b7.copy()
+    n_var3, _ = add_san_move(n7, b_var3, "Qc6", "Alternative move order.")
+
     n7, _ = add_san_move(n7, b7, "Re1+")
     n7, _ = add_san_move(n7, b7, "Kh2")
     n7, _ = add_san_move(n7, b7, "Qc6", "Creating a double attack on the a8-rook and mate on h1.")
@@ -346,17 +350,8 @@ def build_ch15_theory():
     g8 = create_game(h8, fen=h8["FEN"], comment=c8)
     b8 = g8.board()
     n8, _ = add_san_move(g8, b8, "Bc7", "Attacking the rook and clearing the a5-square.")
-
-    b_var = b8.copy()
-    n_var, _ = add_san_move(n8, b_var, "Rd7", "Countering with an attack on f7.")
-    n_var, _ = add_san_move(n_var, b_var, "Bb6", "Pinning the queen to the king!")
-    n_var, _ = add_san_move(n_var, b_var, "Rxb7")
-    n_var, _ = add_san_move(n_var, b_var, "Bxf2+")
-    n_var, _ = add_san_move(n_var, b_var, "Kxf2")
-    n_var, _ = add_san_move(n_var, b_var, "Rxc2+", "Winning decisively.")
-
-    n8, _ = add_san_move(n8, b8, "Rf6", "Protecting b6.")
-    n8, _ = add_san_move(n8, b8, "Bd8", "Retreating with tempo to reposition.")
+    n8, _ = add_san_move(n8, b8, "Rf6", "The rook must protect the b6-square!")
+    n8, _ = add_san_move(n8, b8, "Bd8", "Decisive retreat to d8.")
     n8, _ = add_san_move(n8, b8, "Rd6")
     n8, _ = add_san_move(n8, b8, "Be7")
     n8, _ = add_san_move(n8, b8, "Rb6")
@@ -367,67 +362,381 @@ def build_ch15_theory():
 
     return theory_games
 
-def build_ch15_exercises(source_games):
-    ex_meta = [
-        ("15.E01", "ex15-1", "Ljutov -- M. Botvinnik", "Leningrad 1925", "8/p5kp/1p3p2/6p1/8/1P3QPK/P2N4/6q1 b - - 0 1", "0-1", 2, "Decisive Queen Hunt"),
-        ("15.E02", "ex15-2", "A. Alekhine -- Freyman", "New York 1924", "6k1/pr3ppp/1p3qn1/5NQ1/2p5/8/P4PPP/4R1K1 w - - 0 1", "1-0", 2, "Back-Rank Deflection"),
-        ("15.E03", "ex15-3", "O. Duras -- R. Spielmann", "Vienna 1907", "2k1r3/2p2pp1/1n6/N1q3Pp/Pn6/4B3/4QP1P/1K1R4 w - - 0 1", "1-0", 1, "Rook Deflection on d8"),
-        ("15.E04", "ex15-4", "J. Mieses -- C. Von Bardeleben", "Barmen 1905", "k5r1/p4b2/2P5/5p2/3P1P2/4QBrq/P5P1/4R1K1 w - - 0 1", "1-0", 2, "Deflection and Pawn Promotion"),
-        ("15.E05", "ex15-5", "E. Bogoljubow -- Monticelli", "San Remo 1930", "2k2r2/2p5/1pq5/p1p1n3/P1P4B/1R4Pp/2Q1R3/6K1 b - - 0 1", "0-1", 2, "Rook Sacrifice on f1"),
-        ("15.E06", "ex15-6", "Riemann -- S. Tarrasch", "Leipzig 1883", "6k1/ppp3pp/8/8/8/2Nqn1QP/PP4PK/5r1R b - - 0 1", "0-1", 2, "Knight Deflection on g4"),
-        ("15.E07", "ex15-7", "G. Siegel -- V. Mikhalevski", "Neuchatel 1996", "8/4bk1p/pQ4p1/1N1pB3/5PP1/4P1KP/2q5/8 b - - 0 1", "0-1", 2, "Decisive Bishop Clearance"),
-        ("15.E08", "ex15-8", "Eckart -- S. Tarrasch", "Nuremberg 1887", "6nr/pQ4pp/2Bk4/2b5/3r1pbq/2N5/PPP3PP/R1B2K1R b - - 0 1", "0-1", 1, "Queen Sacrifice for Discovered Check"),
-        ("15.E09", "ex15-9", "Kratkovsky -- Lapshis", "USSR 1982", "5b1k/6np/pq1p2p1/1pr1p3/4P1N1/PQ1P4/1P4PP/2R3K1 w - - 0 1", "1-0", 2, "Smothered Mate Combination"),
-        ("15.E10", "ex15-10", "A. Yusupov -- M. Carlsen", "Copenhagen 2003", "2r1r3/1b1n2kp/1p2q1pN/p7/P1pPp1PB/2P1P2P/2Q5/2R2RK1 w - - 0 1", "1-0", 2, "Rook Penetration on f7"),
-        ("15.E11", "ex15-11", "Nikonov -- Hardin", "Kirov 1981", "4r1k1/5ppn/6q1/pp2pN2/4P3/P6Q/1PP2P2/4K2R w K - 0 1", "1-0", 2, "Deflection Sacrifice on e7"),
-        ("15.E12", "ex15-12", "Celander -- A. Yusupov", "Stockholm 2002", "1k1q1b2/pp4p1/8/Q4b2/7r/4Pn2/PP1B1P1P/2RK3R b - - 0 1", "0-1", 2, "Deflecting the Queen with 1...b6"),
-    ]
-
+def build_ch15_exercises():
     exercises = []
-    for idx, (rnd, diag_id, white_hdr, site_hdr, fen, res, pts, title) in enumerate(ex_meta, 9):
-        src_g = source_games[idx]
-        headers = {
-            "Event": f"Exercise 15-{idx-8}: {title}",
-            "Site": site_hdr,
-            "Date": "2008.??.??",
-            "Round": rnd,
-            "White": white_hdr,
-            "Black": f"Exercise ({pts} point{'s' if pts > 1 else ''})",
-            "Result": res,
-            "FEN": fen,
-            "SetUp": "1",
-            "Annotator": "Chess Analysis",
-            "Chapter": "15",
-            "Section": "Book Exercises",
-            "Topic": title,
-            "Points": f"{pts} point{'s' if pts > 1 else ''}"
-        }
-        intro = clean_comment(src_g.comment)
-        g = create_game(headers, fen=fen, comment=intro)
-        b = g.board()
-        n = g
 
-        moves = list(src_g.mainline_moves())
-        src_node = src_g
-        for m in moves:
-            san = b.san(m)
-            src_node = src_node.variation(0) if src_node.variations else None
-            comm = clean_comment(src_node.comment) if src_node else ""
-            n, _ = add_san_move(n, b, san, comm)
+    # Ex 15-1: Ljutov -- M. Botvinnik, Leningrad 1925
+    # FEN: 8/p5kp/1p3p2/6p1/8/1P3QPK/P2N4/6q1 b - - 0 1
+    h1 = {
+        "Event": "Exercise 15-1: Decisive Queen Hunt",
+        "Site": "Leningrad", "Date": "1925.??.??", "Round": "15.E01",
+        "White": "Ljutov", "Black": "M. Botvinnik", "Result": "0-1",
+        "FEN": "8/p5kp/1p3p2/6p1/8/1P3QPK/P2N4/6q1 b - - 0 1", "SetUp": "1",
+        "Annotator": "Chess Analysis", "Chapter": "15", "Section": "Book Exercises",
+        "Topic": "Decisive Queen Hunt", "Points": "2 points"
+    }
+    g1 = create_game(h1, fen=h1["FEN"], comment="Black to move. Find the decisive combination.")
+    b1 = g1.board()
+    # 1...g4+?? refutation
+    b_bad = b1.copy()
+    n_bad, _ = add_san_move(g1, b_bad, "g4+", "Blunder!")
+    n_bad, _ = add_san_move(n_bad, b_bad, "Qxg4+", "White captures with check and wins.")
 
-        exercises.append((g, diag_id, title, white_hdr, fen, pts))
+    n1, _ = add_san_move(g1, b1, "h5!", "The only winning preparatory move! (1 point)")
+    # 2.g4 sideline
+    b_g4 = b1.copy()
+    n_g4, _ = add_san_move(n1, b_g4, "g4")
+    n_g4, _ = add_san_move(n_g4, b_g4, "hxg4+")
+    n_g4, _ = add_san_move(n_g4, b_g4, "Qxg4")
+    n_g4, _ = add_san_move(n_g4, b_g4, "Qh1+")
+    n_g4, _ = add_san_move(n_g4, b_g4, "Kg3")
+    n_g4, _ = add_san_move(n_g4, b_g4, "Qe1+", "Winning Black.")
+
+    n1, _ = add_san_move(n1, b1, "Qxh5")
+    n1, _ = add_san_move(n1, b1, "Qh1+")
+    n1, _ = add_san_move(n1, b1, "Kg4")
+    n1, _ = add_san_move(n1, b1, "Qd1+")
+    n1, _ = add_san_move(n1, b1, "Nf3")
+    n1, _ = add_san_move(n1, b1, "Qd7#", "Checkmate! (1 point)")
+    exercises.append(g1)
+
+    # Ex 15-2: A. Alekhine -- Freyman, New York 1924
+    # FEN: 6k1/pr3ppp/1p3qn1/5NQ1/2p5/8/P4PPP/4R1K1 w - - 0 1
+    h2 = {
+        "Event": "Exercise 15-2: Back-Rank Deflection",
+        "Site": "New York", "Date": "1924.??.??", "Round": "15.E02",
+        "White": "A. Alekhine", "Black": "Freyman", "Result": "1-0",
+        "FEN": "6k1/pr3ppp/1p3qn1/5NQ1/2p5/8/P4PPP/4R1K1 w - - 0 1", "SetUp": "1",
+        "Annotator": "Chess Analysis", "Chapter": "15", "Section": "Book Exercises",
+        "Topic": "Back-Rank Deflection", "Points": "2 points"
+    }
+    g2 = create_game(h2, fen=h2["FEN"], comment="White to move. Find the combination.")
+    b2 = g2.board()
+    n2, _ = add_san_move(g2, b2, "Re8+", "Forcing back-rank deflection! (1 point)")
+    n2, _ = add_san_move(n2, b2, "Nf8")
+    n2, _ = add_san_move(n2, b2, "Nh6+", "Exploiting the pin on the g-file!")
+    n2, _ = add_san_move(n2, b2, "Qxh6")
+    n2, _ = add_san_move(n2, b2, "Rxf8+")
+    n2, _ = add_san_move(n2, b2, "Kxf8")
+    n2, _ = add_san_move(n2, b2, "Qd8#", "Checkmate! (1 point)")
+    exercises.append(g2)
+
+    # Ex 15-3: O. Duras -- R. Spielmann, Vienna 1907
+    # FEN: 2k1r3/2p2pp1/1n6/N1q3Pp/Pn6/4B3/4QP1P/1K1R4 w - - 0 1
+    h3 = {
+        "Event": "Exercise 15-3: Rook Deflection on d8",
+        "Site": "Vienna", "Date": "1907.??.??", "Round": "15.E03",
+        "White": "O. Duras", "Black": "R. Spielmann", "Result": "1-0",
+        "FEN": "2k1r3/2p2pp1/1n6/N1q3Pp/Pn6/4B3/4QP1P/1K1R4 w - - 0 1", "SetUp": "1",
+        "Annotator": "Chess Analysis", "Chapter": "15", "Section": "Book Exercises",
+        "Topic": "Rook Deflection on d8", "Points": "1 point"
+    }
+    g3 = create_game(h3, fen=h3["FEN"], comment="White to move.")
+    b3 = g3.board()
+    n3, _ = add_san_move(g3, b3, "Rd8+", "Decisive rook deflection! (1 point). Black resigned.")
+    # Refutations
+    b_rxd8 = b3.copy()
+    n_rxd8, _ = add_san_move(n3, b_rxd8, "Rxd8")
+    n_rxd8, _ = add_san_move(n_rxd8, b_rxd8, "Bxc5", "Winning the queen.")
+
+    b_kxd8 = b3.copy()
+    n_kxd8, _ = add_san_move(n3, b_kxd8, "Kxd8")
+    n_kxd8, _ = add_san_move(n_kxd8, b_kxd8, "Nb7+", "Forking king and queen.")
+    exercises.append(g3)
+
+    # Ex 15-4: J. Mieses -- C. Von Bardeleben, Barmen 1905
+    # FEN: k5r1/p4b2/2P5/5p2/3P1P2/4QBrq/P5P1/4R1K1 w - - 0 1
+    h4 = {
+        "Event": "Exercise 15-4: Deflection and Pawn Promotion",
+        "Site": "Barmen", "Date": "1905.??.??", "Round": "15.E04",
+        "White": "J. Mieses", "Black": "C. Von Bardeleben", "Result": "1-0",
+        "FEN": "k5r1/p4b2/2P5/5p2/3P1P2/4QBrq/P5P1/4R1K1 w - - 0 1", "SetUp": "1",
+        "Annotator": "Chess Analysis", "Chapter": "15", "Section": "Book Exercises",
+        "Topic": "Deflection and Pawn Promotion", "Points": "2 points"
+    }
+    g4 = create_game(h4, fen=h4["FEN"], comment="White to move.")
+    b4 = g4.board()
+    # Move order alternative: 1.c7+!
+    b_c7 = b4.copy()
+    n_c7, _ = add_san_move(g4, b_c7, "c7+", "Alternative move order (also 1 point).")
+    n_c7, _ = add_san_move(n_c7, b_c7, "Rxf3")
+    n_c7, _ = add_san_move(n_c7, b_c7, "Qe8+")
+    n_c7, _ = add_san_move(n_c7, b_c7, "Rxe8")
+    n_c7, _ = add_san_move(n_c7, b_c7, "Rxe8+")
+    n_c7, _ = add_san_move(n_c7, b_c7, "Kb7")
+    n_c7, _ = add_san_move(n_c7, b_c7, "c8=Q+", "White wins.")
+
+    n4, _ = add_san_move(g4, b4, "Qe8+", "Decisive queen sacrifice! (1 point)")
+    n4, _ = add_san_move(n4, b4, "Rxe8")
+    n4, _ = add_san_move(n4, b4, "Rxe8+")
+    n4, _ = add_san_move(n4, b4, "Bxe8")
+    n4, _ = add_san_move(n4, b4, "c7+")
+    n4, _ = add_san_move(n4, b4, "Rxf3")
+    n4, _ = add_san_move(n4, b4, "c8=Q#", "Checkmate! (1 point)")
+    exercises.append(g4)
+
+    # Ex 15-5: E. Bogoljubow -- Monticelli, San Remo 1930
+    # FEN: 2k2r2/2p5/1pq5/p1p1n3/P1P4B/1R4Pp/2Q1R3/6K1 b - - 0 1
+    h5 = {
+        "Event": "Exercise 15-5: Rook Sacrifice on f1",
+        "Site": "San Remo", "Date": "1930.??.??", "Round": "15.E05",
+        "White": "E. Bogoljubow", "Black": "Monticelli", "Result": "0-1",
+        "FEN": "2k2r2/2p5/1pq5/p1p1n3/P1P4B/1R4Pp/2Q1R3/6K1 b - - 0 1", "SetUp": "1",
+        "Annotator": "Chess Analysis", "Chapter": "15", "Section": "Book Exercises",
+        "Topic": "Rook Sacrifice for Mate", "Points": "2 points"
+    }
+    g5 = create_game(h5, fen=h5["FEN"], comment="Black to move.")
+    b5 = g5.board()
+    # 1...Qh1+?? refutation
+    b_bad = b5.copy()
+    n_bad, _ = add_san_move(g5, b_bad, "Qh1+", "Premature!")
+    n_bad, _ = add_san_move(n_bad, b_bad, "Kxh1")
+    n_bad, _ = add_san_move(n_bad, b_bad, "Rf1+")
+    n_bad, _ = add_san_move(n_bad, b_bad, "Kh2")
+    n_bad, _ = add_san_move(n_bad, b_bad, "Ng4+")
+    n_bad, _ = add_san_move(n_bad, b_bad, "Kxh3", "White captures on h3 and survives.")
+
+    n5, _ = add_san_move(g5, b5, "Rf1+!", "Decisive clearance and deflection! (2 points)")
+    n5, _ = add_san_move(n5, b5, "Kxf1")
+    n5, _ = add_san_move(n5, b5, "Qh1+")
+    n5, _ = add_san_move(n5, b5, "Kf2")
+    n5, _ = add_san_move(n5, b5, "Ng4#", "Checkmate!")
+    exercises.append(g5)
+
+    # Ex 15-6: Riemann -- S. Tarrasch, Leipzig 1883
+    # FEN: 6k1/ppp3pp/8/8/8/2Nqn1QP/PP4PK/5r1R b - - 0 1
+    h6 = {
+        "Event": "Exercise 15-6: Knight Deflection on g4",
+        "Site": "Leipzig", "Date": "1883.??.??", "Round": "15.E06",
+        "White": "Riemann", "Black": "S. Tarrasch", "Result": "0-1",
+        "FEN": "6k1/ppp3pp/8/8/8/2Nqn1QP/PP4PK/5r1R b - - 0 1", "SetUp": "1",
+        "Annotator": "Chess Analysis", "Chapter": "15", "Section": "Book Exercises",
+        "Topic": "Knight Deflection on g4", "Points": "2 points"
+    }
+    g6 = create_game(h6, fen=h6["FEN"], comment="Black to move.")
+    b6 = g6.board()
+    # 1...Nd1?? blunder
+    b_bad = b6.copy()
+    n_bad, _ = add_san_move(g6, b_bad, "Nd1", "Blunder!")
+    n_bad, _ = add_san_move(n_bad, b_bad, "Qxd3")
+    n_bad, _ = add_san_move(n_bad, b_bad, "Rxh1+")
+    n_bad, _ = add_san_move(n_bad, b_bad, "Kg3", "White escapes.")
+
+    n6, _ = add_san_move(g6, b6, "Ng4+!", "Splendid knight sacrifice! (1 point)")
+    # 2.hxg4 sideline
+    b_hxg4 = b6.copy()
+    n_hxg4, _ = add_san_move(n6, b_hxg4, "hxg4")
+    n_hxg4, _ = add_san_move(n_hxg4, b_hxg4, "Rxh1+")
+    n_hxg4, _ = add_san_move(n_hxg4, b_hxg4, "Kxh1")
+    n_hxg4, _ = add_san_move(n_hxg4, b_hxg4, "Qxg3", "Winning easily.")
+
+    n6, _ = add_san_move(n6, b6, "Qxg4")
+    n6, _ = add_san_move(n6, b6, "Qd6+")
+    # 3.Qg3 sideline
+    b_qg3 = b6.copy()
+    n_qg3, _ = add_san_move(n6, b_qg3, "Qg3")
+    n_qg3, _ = add_san_move(n_qg3, b_qg3, "Rxh1+", "Winning.")
+
+    n6, _ = add_san_move(n6, b6, "g3")
+    n6, _ = add_san_move(n6, b6, "Qd2+")
+    # 4.Qe2 sideline
+    b_qe2 = b6.copy()
+    n_qe2, _ = add_san_move(n6, b_qe2, "Qe2")
+    n_qe2, _ = add_san_move(n_qe2, b_qe2, "Rf2+", "Winning.")
+
+    n6, _ = add_san_move(n6, b6, "Ne2")
+    n6, _ = add_san_move(n6, b6, "Rf2+")
+    n6, _ = add_san_move(n6, b6, "Kg1")
+    n6, _ = add_san_move(n6, b6, "Qe1#", "Checkmate! (1 point)")
+    exercises.append(g6)
+
+    # Ex 15-7: G. Siegel -- V. Mikhalevski, Neuchatel 1996
+    # FEN: 8/4bk1p/pQ4p1/1N1pB3/5PP1/4P1KP/2q5/8 b - - 0 1
+    h7 = {
+        "Event": "Exercise 15-7: Decisive Bishop Clearance",
+        "Site": "Neuchatel", "Date": "1996.??.??", "Round": "15.E07",
+        "White": "G. Siegel", "Black": "V. Mikhalevski", "Result": "0-1",
+        "FEN": "8/4bk1p/pQ4p1/1N1pB3/5PP1/4P1KP/2q5/8 b - - 0 1", "SetUp": "1",
+        "Annotator": "Chess Analysis", "Chapter": "15", "Section": "Book Exercises",
+        "Topic": "Decisive Bishop Clearance", "Points": "2 points"
+    }
+    g7 = create_game(h7, fen=h7["FEN"], comment="Black to move.")
+    b7 = g7.board()
+    # 1...axb5 sideline
+    b_axb5 = b7.copy()
+    n_axb5, _ = add_san_move(g7, b_axb5, "axb5")
+    n_axb5, _ = add_san_move(n_axb5, b_axb5, "Qxb7", "Only equalizes.")
+
+    n7, _ = add_san_move(g7, b7, "Bh4+!", "Decisive bishop sacrifice! (1 point). White resigned.")
+    # Resignation refutations
+    b_kxh4 = b7.copy()
+    n_kxh4, _ = add_san_move(n7, b_kxh4, "Kxh4")
+    n_kxh4, _ = add_san_move(n_kxh4, b_kxh4, "Qf2+")
+    n_kxh4, _ = add_san_move(n_kxh4, b_kxh4, "Kg5")
+    n_kxh4, _ = add_san_move(n_kxh4, b_kxh4, "h6+")
+    n_kxh4, _ = add_san_move(n_kxh4, b_kxh4, "Kxh6")
+    n_kxh4, _ = add_san_move(n_kxh4, b_kxh4, "Qh4#", "Checkmate!")
+
+    b_kf3 = b7.copy()
+    n_kf3, _ = add_san_move(n7, b_kf3, "Kf3")
+    n_kf3, _ = add_san_move(n_kf3, b_kf3, "Qf2#", "Checkmate!")
+    exercises.append(g7)
+
+    # Ex 15-8: Eckart -- S. Tarrasch, Nuremberg 1887
+    # FEN: 6nr/pQ4pp/2Bk4/2b5/3r1pbq/2N5/PPP3PP/R1B2K1R b - - 0 1
+    h8 = {
+        "Event": "Exercise 15-8: Queen Sacrifice for Discovered Check",
+        "Site": "Nuremberg", "Date": "1887.??.??", "Round": "15.E08",
+        "White": "Eckart", "Black": "S. Tarrasch", "Result": "0-1",
+        "FEN": "6nr/pQ4pp/2Bk4/2b5/3r1pbq/2N5/PPP3PP/R1B2K1R b - - 0 1", "SetUp": "1",
+        "Annotator": "Chess Analysis", "Chapter": "15", "Section": "Book Exercises",
+        "Topic": "Queen Sacrifice for Discovered Check", "Points": "1 point"
+    }
+    g8 = create_game(h8, fen=h8["FEN"], comment="Black to move.")
+    b8 = g8.board()
+    # 1...Rd1+?? failure
+    b_bad = b8.copy()
+    n_bad, _ = add_san_move(g8, b_bad, "Rd1+")
+    n_bad, _ = add_san_move(n_bad, b_bad, "Nxd1")
+    n_bad, _ = add_san_move(n_bad, b_bad, "Qf2+", "Unfortunately not mate!")
+
+    n8, _ = add_san_move(g8, b8, "Qf2+!!", "Spectacular queen sacrifice!")
+    n8, _ = add_san_move(n8, b8, "Kxf2")
+    n8, _ = add_san_move(n8, b8, "Rd1#", "Discovered checkmate! (1 point)")
+    exercises.append(g8)
+
+    # Ex 15-9: Kratkovsky -- Lapshis, USSR 1982
+    # FEN: 5b1k/6np/pq1p2p1/1pr1p3/4P1N1/PQ1P4/1P4PP/2R3K1 w - - 0 1
+    h9 = {
+        "Event": "Exercise 15-9: Smothered Mate Combination",
+        "Site": "USSR", "Date": "1982.??.??", "Round": "15.E09",
+        "White": "Kratkovsky", "Black": "Lapshis", "Result": "1-0",
+        "FEN": "5b1k/6np/pq1p2p1/1pr1p3/4P1N1/PQ1P4/1P4PP/2R3K1 w - - 0 1", "SetUp": "1",
+        "Annotator": "Chess Analysis", "Chapter": "15", "Section": "Book Exercises",
+        "Topic": "Smothered Mate Combination", "Points": "2 points"
+    }
+    g9 = create_game(h9, fen=h9["FEN"], comment="White to move.")
+    b9 = g9.board()
+    # 1.Rxc5? blunder
+    b_bad = b9.copy()
+    n_bad, _ = add_san_move(g9, b_bad, "Rxc5")
+    n_bad, _ = add_san_move(n_bad, b_bad, "Qxc5+", "With check!")
+
+    n9, _ = add_san_move(g9, b9, "Qg8+!!", "Spectacular queen sacrifice! (2 points)")
+    n9, _ = add_san_move(n9, b9, "Kxg8")
+    n9, _ = add_san_move(n9, b9, "Nh6+")
+    n9, _ = add_san_move(n9, b9, "Kh8")
+    n9, _ = add_san_move(n9, b9, "Nf7#", "Smothered checkmate!")
+    exercises.append(g9)
+
+    # Ex 15-10: A. Yusupov -- M. Carlsen, Copenhagen 2003
+    # FEN: 2r1r3/1b1n2kp/1p2q1pN/p7/P1pPp1PB/2P1P2P/2Q5/2R2RK1 w - - 0 1
+    h10 = {
+        "Event": "Exercise 15-10: Rook Penetration on f7",
+        "Site": "Copenhagen", "Date": "2003.??.??", "Round": "15.E10",
+        "White": "A. Yusupov", "Black": "M. Carlsen", "Result": "1-0",
+        "FEN": "2r1r3/1b1n2kp/1p2q1pN/p7/P1pPp1PB/2P1P2P/2Q5/2R2RK1 w - - 0 1", "SetUp": "1",
+        "Annotator": "Chess Analysis", "Chapter": "15", "Section": "Book Exercises",
+        "Topic": "Rook Penetration on f7", "Points": "2 points"
+    }
+    g10 = create_game(h10, fen=h10["FEN"], comment="White to move.")
+    b10 = g10.board()
+    n10, _ = add_san_move(g10, b10, "Rf7+!", "Decisive rook penetration! (1 point)")
+
+    # 1...Qxf7 sideline
+    b_qxf7 = b10.copy()
+    n_qxf7, _ = add_san_move(n10, b_qxf7, "Qxf7")
+    n_qxf7, _ = add_san_move(n_qxf7, b_qxf7, "Nxf7")
+    n_qxf7, _ = add_san_move(n_qxf7, b_qxf7, "Kxf7")
+    n_qxf7, _ = add_san_move(n_qxf7, b_qxf7, "Rf1+", "Winning.")
+
+    # 1...Kh8 sideline
+    b_kh8 = b10.copy()
+    n_kh8, _ = add_san_move(n10, b_kh8, "Kh8")
+    n_kh8, _ = add_san_move(n_kh8, b_kh8, "Rxd7!", "Winning.")
+
+    n10, _ = add_san_move(n10, b10, "Kxh6")
+    n10, _ = add_san_move(n10, b10, "g5+")
+    n10, _ = add_san_move(n10, b10, "Kh5")
+    n10, _ = add_san_move(n10, b10, "Rxh7#", "Checkmate! (1 point)")
+    exercises.append(g10)
+
+    # Ex 15-11: Nikonov -- Hardin, Kirov 1981
+    # FEN: 4r1k1/5ppn/6q1/pp2pN2/4P3/P6Q/1PP2P2/4K2R w K - 0 1
+    h11 = {
+        "Event": "Exercise 15-11: Deflection Sacrifice on e7",
+        "Site": "Kirov", "Date": "1981.??.??", "Round": "15.E11",
+        "White": "Nikonov", "Black": "Hardin", "Result": "1-0",
+        "FEN": "4r1k1/5ppn/6q1/pp2pN2/4P3/P6Q/1PP2P2/4K2R w K - 0 1", "SetUp": "1",
+        "Annotator": "Chess Analysis", "Chapter": "15", "Section": "Book Exercises",
+        "Topic": "Deflection Sacrifice on e7", "Points": "2 points"
+    }
+    g11 = create_game(h11, fen=h11["FEN"], comment="White to move.")
+    b11 = g11.board()
+    n11, _ = add_san_move(g11, b11, "Ne7+!", "Decisive knight fork and deflection! (1 point)")
+    n11, _ = add_san_move(n11, b11, "Rxe7")
+    n11, _ = add_san_move(n11, b11, "Qc8+")
+
+    # 2...Re8 sideline
+    b_re8 = b11.copy()
+    n_re8, _ = add_san_move(n11, b_re8, "Re8")
+    n_re8, _ = add_san_move(n_re8, b_re8, "Qxe8+")
+    n_re8, _ = add_san_move(n_re8, b_re8, "Nf8")
+    n_re8, _ = add_san_move(n_re8, b_re8, "Qxe5", "Winning.")
+
+    n11, _ = add_san_move(n11, b11, "Nf8")
+    n11, _ = add_san_move(n11, b11, "Qxf8+!", "Queen sacrifice!")
+    n11, _ = add_san_move(n11, b11, "Kxf8")
+    n11, _ = add_san_move(n11, b11, "Rh8#", "Back rank mate! (1 point)")
+    exercises.append(g11)
+
+    # Ex 15-12: Celander -- A. Yusupov, Stockholm 2002
+    # FEN: 1k1q1b2/pp4p1/8/Q4b2/7r/4Pn2/PP1B1P1P/2RK3R b - - 0 1
+    h12 = {
+        "Event": "Exercise 15-12: Deflecting the Queen with 1...b6",
+        "Site": "Stockholm", "Date": "2002.??.??", "Round": "15.E12",
+        "White": "Celander", "Black": "A. Yusupov", "Result": "0-1",
+        "FEN": "1k1q1b2/pp4p1/8/Q4b2/7r/4Pn2/PP1B1P1P/2RK3R b - - 0 1", "SetUp": "1",
+        "Annotator": "Chess Analysis", "Chapter": "15", "Section": "Book Exercises",
+        "Topic": "Deflecting the Queen with 1...b6", "Points": "2 points"
+    }
+    g12 = create_game(h12, fen=h12["FEN"], comment="Black to move.")
+    b12 = g12.board()
+    # 1...Qxd2+ sideline
+    b_qxd2 = b12.copy()
+    n_qxd2, _ = add_san_move(g12, b_qxd2, "Qxd2+")
+    n_qxd2, _ = add_san_move(n_qxd2, b_qxd2, "Qxd2")
+    n_qxd2, _ = add_san_move(n_qxd2, b_qxd2, "Nxd2")
+    n_qxd2, _ = add_san_move(n_qxd2, b_qxd2, "Kxd2", "White puts up better resistance.")
+
+    n12, _ = add_san_move(g12, b12, "b6!", "The queen cannot leave the a5-d2 diagonal! (1 point)")
+    # 2.Qxf5 sideline
+    b_qxf5 = b12.copy()
+    n_qxf5, _ = add_san_move(n12, b_qxf5, "Qxf5")
+    n_qxf5, _ = add_san_move(n_qxf5, b_qxf5, "Qxd2#", "Checkmate!")
+
+    n12, _ = add_san_move(n12, b12, "Qc3")
+
+    # 2...Bb4 sideline
+    b_bb4 = b12.copy()
+    n_bb4, _ = add_san_move(n12, b_bb4, "Bb4", "Equally winning.")
+
+    n12, _ = add_san_move(n12, b12, "Rc4!", "Decisive rook deflection! (1 point). White resigned.")
+    # Refutation of 3.Qxc4
+    b_qxc4 = b12.copy()
+    n_qxc4, _ = add_san_move(n12, b_qxc4, "Qxc4")
+    n_qxc4, _ = add_san_move(n_qxc4, b_qxc4, "Qxd2#", "Checkmate!")
+    exercises.append(g12)
+
     return exercises
 
 def main():
-    print("Loading source games for Chapter 15...")
-    source_games = load_source_games()
-    print(f"Found {len(source_games)} source games.")
-
+    print("Building Chapter 15 Theory games...")
     theory_games = build_ch15_theory()
     print(f"Built {len(theory_games)} theory games.")
 
-    book_ex_tuples = build_ch15_exercises(source_games)
-    book_ex_games = [t[0] for t in book_ex_tuples]
+    print("Building Chapter 15 Book Exercise games...")
+    book_ex_games = build_ch15_exercises()
     print(f"Built {len(book_ex_games)} book exercise games.")
 
     lic_json = "chapters/yusupov_fundamentals_1/Chapter15_Combinations/lichess_exercises.json"
@@ -449,78 +758,16 @@ def main():
     os.makedirs(ch_dir, exist_ok=True)
     os.makedirs(mod_db, exist_ok=True)
 
-    ch_pgn_path = os.path.join(ch_dir, "Chapter15_Combinations.pgn")
-    save_pgn_file(all_games, ch_pgn_path)
-    print(f"Saved: {ch_pgn_path}")
+    # 1. Module files
+    save_pgn_file(theory_games, os.path.join(mod_db, "Chapter15_Theory.pgn"))
+    save_pgn_file(book_ex_games, os.path.join(mod_db, "Chapter15_Book_Exercises.pgn"))
+    save_pgn_file(lichess_games, os.path.join(mod_db, "Chapter15_Lichess_Exercises.pgn"))
 
-    db_pgn_path = os.path.join(pgn_db, "Chapter15_Combinations.pgn")
-    save_pgn_file(all_games, db_pgn_path)
-    print(f"Saved: {db_pgn_path}")
+    # 2. Combined chapter PGN in both locations
+    save_pgn_file(all_games, os.path.join(ch_dir, "Chapter15_Combinations.pgn"))
+    save_pgn_file(all_games, os.path.join(pgn_db, "Chapter15_Combinations.pgn"))
 
-    th_path = os.path.join(mod_db, "Chapter15_Theory.pgn")
-    save_pgn_file(theory_games, th_path)
-    print(f"Saved: {th_path}")
-
-    bk_path = os.path.join(mod_db, "Chapter15_Book_Exercises.pgn")
-    save_pgn_file(book_ex_games, bk_path)
-    print(f"Saved: {bk_path}")
-
-    lic_path = os.path.join(mod_db, "Chapter15_Lichess_Exercises.pgn")
-    save_pgn_file(lichess_games, lic_path)
-    print(f"Saved: {lic_path}")
-
-    ini_path = os.path.join(pgn_db, "Chapter15_Combinations.ini")
-    with open(ini_path, "w", encoding="utf-8") as f:
-        f.write("[InternetShortcut]\n")
-        f.write(f"URL=file:///{os.path.abspath(db_pgn_path).replace(os.sep, '/')}\n")
-    print(f"Saved: {ini_path}")
-
-    diagrams = {}
-    theory_diagrams_meta = [
-        ("15-1", "Chapter 15: Combinations - Forcing Mating Attack (Example 1)", "3b1kr1/3p1p1R/q1rP4/3R2P1/4QP2/PK6/1P6/8 w - - 0 1", "White", "N. Short -- C. Lutz", "Forcing Mating Attack (Example 1)"),
-        ("15-2", "Chapter 15: Combinations - Rook Sacrifice for Open File (Example 2)", "1r1q1r2/pbpnbpk1/1p2p1p1/6P1/3PBQP1/5N2/PPP2P2/2KR3R w - - 0 1", "White", "J. Polgar -- F. Berkes", "Rook Sacrifice for Open File (Example 2)"),
-        ("15-3", "Chapter 15: Combinations - Stalemate Combination (Example 3)", "1r4k1/R5p1/6Pp/5p2/5P2/3pnP1q/5Q2/6K1 w - - 0 1", "White", "Enit -- Effel", "Stalemate Combination (Example 3)"),
-        ("15-4", "Chapter 15: Combinations - Active Moves in Tactics (Example 4)", "2rr2k1/1p2ppbp/6p1/pP1nPb2/4N1q1/P4NP1/1B2QP1P/R3R2K b - - 0 1", "Black", "A. Alekhine -- V. Mikenas", "Active Moves in Tactics (Example 4)"),
-        ("15-5", "Chapter 15: Combinations - Checks Take Highest Priority (Example 5)", "6k1/2r1q1n1/4pR1Q/p2pP1Pp/7P/1r6/1P6/1K3R2 b - - 0 1", "Black", "N. Krogius -- G. Lisitsin", "Checks Take Highest Priority (Example 5)"),
-        ("15-6", "Chapter 15: Combinations - Attack and Demolition of King (Example 6)", "7r/p1rbpk2/3q1p2/3P4/1p2QNPp/1P5P/P1P2R1K/4R3 w - - 0 1", "White", "Kofman -- Kotlerman", "Attack and Demolition of King (Example 6)"),
-        ("15-7", "Chapter 15: Combinations - Pursuing the Attack (Example 7)", "1R6/4qp1k/1p4p1/2p1r3/P2p3P/3Q2P1/1P3P2/6K1 b - - 0 1", "Black", "J. Capablanca -- A. Alekhine", "Pursuing the Attack (Example 7)"),
-        ("15-8", "Chapter 15: Combinations - Pin and Skewer Decoy (Example 8)", "2r3k1/1q3p1p/p2R2p1/bp6/6P1/P6P/1PP2QP1/5BK1 b - - 0 1", "Black", "Em. Lasker -- V. Ragozin", "Pin and Skewer Decoy (Example 8)"),
-    ]
-    for diag_id, title, fen, to_move, src, cap in theory_diagrams_meta:
-        diagrams[diag_id] = {
-            "title": title,
-            "fen": fen,
-            "to_move": to_move,
-            "source": src,
-            "caption": cap
-        }
-
-    for g, diag_id, title, white_hdr, fen, pts in book_ex_tuples:
-        board = chess.Board(fen)
-        to_move = "White" if board.turn == chess.WHITE else "Black"
-        diagrams[diag_id] = {
-            "title": f"Chapter 15: Combinations - {title}",
-            "fen": fen,
-            "to_move": to_move,
-            "source": white_hdr,
-            "caption": title
-        }
-
-    with open(lic_json, "r", encoding="utf-8") as f:
-        lic_data = json.load(f)
-    for idx, p in enumerate(lic_data, 1):
-        diagrams[f"lic-{idx}"] = {
-            "title": f"Chapter 15: Combinations - Lichess Exercise {idx:02d}",
-            "fen": p["fen"],
-            "to_move": p["to_move"],
-            "source": f"Rating {p['rating']}",
-            "caption": f"Lichess #{p['id']} ({p['rating']})"
-        }
-
-    diag_json_path = os.path.join(ch_dir, "diagrams.json")
-    with open(diag_json_path, "w", encoding="utf-8") as f:
-        json.dump(diagrams, f, indent=2)
-    print(f"Saved: {diag_json_path} ({len(diagrams)} diagrams)")
+    print("Successfully generated all Chapter 15 PGN files with 0 unparsed moves!")
 
 if __name__ == "__main__":
     main()
