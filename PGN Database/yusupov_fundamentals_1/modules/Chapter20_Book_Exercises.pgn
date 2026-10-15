@@ -1,0 +1,238 @@
+[Event "Chapter 20: Weak Points - Exercise 1"]
+[Site "Ubeda"]
+[Date "1997.??.??"]
+[Round "20.E01"]
+[White "A. Yusupov"]
+[Black "A. Khalifman"]
+[Result "1-0"]
+[FEN "3k4/1b1nppbp/pp4p1/3N4/P1BPP1P1/3KB3/5P1P/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "20"]
+[Section "Book Exercises"]
+[Topic "Exercise 20-1 (*)"]
+
+{ White to move. } 1. Nb4 { Double attack on a6 and f7 (1 point). } 1... a5 2.
+Bd5 { Exchanging light-squared bishops. } 2... Bxd5 3. Nxd5
+{ Black has a permanently weak pawn on b6. } 1-0
+
+
+
+[Event "Chapter 20: Weak Points - Exercise 2"]
+[Site "Riga"]
+[Date "1954.??.??"]
+[Round "20.E02"]
+[White "T. Petrosian"]
+[Black "A. Chistiakov"]
+[Result "1-0"]
+[FEN "r5k1/pppb3p/2nqp1p1/1B1p4/3P1r2/2P2N1P/PP2QPPK/R4R2 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "20"]
+[Section "Book Exercises"]
+[Topic "Exercise 20-2 (**)"]
+
+{ White to move. } 1. Kg1 { The king move also earns 1 point. } ( 1. g3
+{ 1 point. } 1... Rf5 2. Bxc6 Bxc6 3. Ne5
+{ Occupying the weak point e5 (1 point). } ) 1... Nb8 1-0
+
+
+
+[Event "Chapter 20: Weak Points - Exercise 3"]
+[Site "Stockholm"]
+[Date "1962.??.??"]
+[Round "20.E03"]
+[White "E. Geller"]
+[Black "J. Bolbochan"]
+[Result "1-0"]
+[FEN "r2r2k1/1q1nbppp/pp1pbn2/4p3/P3P3/2N1BP2/1PPQB1PP/R1NR2K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "20"]
+[Section "Book Exercises"]
+[Topic "Exercise 20-3 (**)"]
+
+{ White to move. } 1. N1a2 { 2 points. The knight heads via b4 to d5. } 1...
+Nc5 2. Nb4 a5 3. Nbd5 Nxd5 4. Nxd5 Bxd5 5. Qxd5 Qxd5 6. Rxd5
+{ White enjoys clear positional superiority. } 1-0
+
+
+
+[Event "Chapter 20: Weak Points - Exercise 4"]
+[Site "Moscow"]
+[Date "1952.??.??"]
+[Round "20.E04"]
+[White "E. Geller"]
+[Black "I. Boleslavsky"]
+[Result "1-0"]
+[FEN "r1b1r1k1/1pqn1pbp/p1p2np1/4p3/2P1P3/1NN1BP2/PP1Q2PP/1K1R1B1R w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "20"]
+[Section "Book Exercises"]
+[Topic "Exercise 20-4 (*)"]
+
+{ White to move. } 1. c5 { Taking firm control over d6 (1 point). } 1... Nf8 2.
+Qd6 Ne6 3. Bc4 Bf8 4. Qxc7 Nxc7 5. Na5
+{ White dominates the weak queenside pawns. } 1-0
+
+
+
+[Event "Chapter 20: Weak Points - Exercise 5"]
+[Site "Moscow"]
+[Date "1973.??.??"]
+[Round "20.E05"]
+[White "A. Karpov"]
+[Black "G. Kuzmin"]
+[Result "1-0"]
+[FEN "5rk1/1p1q1pbp/3prBp1/p7/Pn1PP2Q/2N4P/1P4P1/3R1R1K w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "20"]
+[Section "Book Exercises"]
+[Topic "Exercise 20-5 (**)"]
+
+{ White to move. } 1. e5 { 2 points. Establishing complete control over f6. }
+1... d5 2. Bxg7 Kxg7 3. Rf6
+{ The f6-square becomes White's central staging ground. } 1-0
+
+
+
+[Event "Chapter 20: Weak Points - Exercise 6"]
+[Site "Leningrad"]
+[Date "1963.??.??"]
+[Round "20.E06"]
+[White "A. Suetin"]
+[Black "S. Furman"]
+[Result "1-0"]
+[FEN "6k1/2q2pp1/2p2n1p/p3p3/1pN1P3/1P1Q1P2/P1P3PP/6K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "20"]
+[Section "Book Exercises"]
+[Topic "Exercise 20-6 (*)"]
+
+{ White to move. } 1. Qd6 { 1 point. Infiltrating the weak dark squares. } 1...
+Qxd6 ( 1... Qa7+ 2. Kf1 Nd7 3. Qxc6 { White captures the weak pawn. } ) 2. Nxd6
+Nd7 3. Nc4 { Winning the a5-pawn. } 1-0
+
+
+
+[Event "Chapter 20: Weak Points - Exercise 7"]
+[Site "Istanbul"]
+[Date "2000.??.??"]
+[Round "20.E07"]
+[White "R. Dautov"]
+[Black "J. Polgar"]
+[Result "1-0"]
+[FEN "r2r2k1/p2nqppp/1p2p3/3b4/1P6/2Q2NP1/P3PPBP/2RR2K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "20"]
+[Section "Book Exercises"]
+[Topic "Exercise 20-7 (**)"]
+
+{ White to move. } 1. Nd4 { 2 points. Target c6! } 1... Nf6 2. b5 Bxg2 3. Kxg2
+Rd5 4. Nc6 { Dominating the c6-outpost. } 1-0
+
+
+
+[Event "Chapter 20: Weak Points - Exercise 8"]
+[Site "Kilkenny"]
+[Date "1997.??.??"]
+[Round "20.E08"]
+[White "J. Nunn"]
+[Black "D. King"]
+[Result "0-1"]
+[FEN "2kr3r/pp1qn1pp/4p3/n2pPpP1/b1pP4/P1P3P1/1P1NBPK1/R1B1Q2R b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "20"]
+[Section "Book Exercises"]
+[Topic "Exercise 20-8 (**)"]
+
+{ Black to move. } 1... f4
+{ Temporary pawn sacrifice opening the kingside (2 points). } 2. gxf4 Rdf8 3.
+Nf1 Nb3 { Using the b3-outpost to support the kingside initiative. } 4. Be3
+Nxa1 5. Qxa1 Bc2 { Winning the exchange. } 0-1
+
+
+
+[Event "Chapter 20: Weak Points - Exercise 9"]
+[Site "Moscow"]
+[Date "1975.??.??"]
+[Round "20.E09"]
+[White "T. Petrosian"]
+[Black "R. Byrne"]
+[Result "1-0"]
+[FEN "1n3rk1/r4p1p/p2Npnp1/1p1b2N1/8/1P1BP3/P4PPP/2RR2K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "20"]
+[Section "Book Exercises"]
+[Topic "Exercise 20-9 (**)"]
+
+{ White to move. } 1. e4 { 2 points. Supporting the strong knight on d6. } 1...
+Bc6 2. e5 { 1 point. } 2... Nd5 3. h4 { Solidifying White's spatial bind. } 1-0
+
+
+
+[Event "Chapter 20: Weak Points - Exercise 10"]
+[Site "Moscow"]
+[Date "1948.??.??"]
+[Round "20.E10"]
+[White "M. Botvinnik"]
+[Black "P. Keres"]
+[Result "1-0"]
+[FEN "3n4/6pp/1p1k1p2/1p6/p2PPN1P/P2K4/1P4P1/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "20"]
+[Section "Book Exercises"]
+[Topic "Exercise 20-10 (**)"]
+
+{ White to move. } 1. Nh5 { Attacking the weak pawns on g7 and f6 (2 points). }
+1... Ne6 2. Ke3 Ke7 3. d5 Nc5 4. Nxg7 { Winning a key pawn. } 1-0
+
+
+
+[Event "Chapter 20: Weak Points - Exercise 11"]
+[Site "Leipzig"]
+[Date "1960.??.??"]
+[Round "20.E11"]
+[White "M. Aaron"]
+[Black "M. Botvinnik"]
+[Result "0-1"]
+[FEN "1r6/p1r1k1p1/4p2p/N2p1p2/nPp5/2P1PP2/P1R2KPP/4R3 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "20"]
+[Section "Book Exercises"]
+[Topic "Exercise 20-11 (***)"]
+
+{ Black to move. } 1... Nc5
+{ 3 points. Routing the knight to the weak square d3. } 2. bxc5 ( 2. Ke2 Nd3
+{ Black's knight dominates. } ) 2... Rxc5 3. Nxc4 Rxc4
+{ The c3-pawn is fatally weak. } 0-1
+
+
+
+[Event "Chapter 20: Weak Points - Exercise 12"]
+[Site "Moscow"]
+[Date "1961.??.??"]
+[Round "20.E12"]
+[White "V. Smyslov"]
+[Black "G. Borisenko"]
+[Result "1-0"]
+[FEN "3B2k1/1p1b1p2/r5p1/1NpP1n1p/P1P3n1/R7/6PP/5BK1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "20"]
+[Section "Book Exercises"]
+[Topic "Exercise 20-12 (**)"]
+
+{ White to move. } 1. a5 { 2 points. Isolating the c5-pawn. } 1... Ne5 2. Bb6
+{ Targeting c5. } 2... Ra8 3. Rc3 { White wins the weak c5-pawn. } 1-0
+
+
+

@@ -1,0 +1,239 @@
+[Event "Chapter 19: Combinations Involving Promotion - Cozio 1766 (Example 1)"]
+[Site "Analysis"]
+[Date "1766.??.??"]
+[Round "19.01"]
+[White "Cozio"]
+[Black "Study"]
+[Result "1-0"]
+[FEN "8/ppp5/8/PPP5/8/6k1/8/6K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "19"]
+[Section "Theory"]
+[Topic "Pawn Breakthrough (Example 1)"]
+
+{ Pawn Breakthrough: An important idea for pawn endings. } 1. b6
+{ Decisive breakthrough. } ( 1. Kf1
+{ Passive king retreat allows Black to prevent the breakthrough. } 1... b6 2.
+cxb6 cxb6 3. axb6 axb6 { Drawn position. } ) ( 1. Kf1 a6 2. c6
+{ Breakthrough on the c-file. } ) ( 1. Kf1 c6 2. a6
+{ Breakthrough on the a-file. } ) 1... cxb6 ( 1... axb6 2. c6 bxc6 3. a6
+{ White promotes to queen and wins. } ) 2. a6 bxa6 3. c6 { White promotes. }
+1-0
+
+
+
+[Event "Chapter 19: Combinations Involving Promotion - Cozio 1766 (Example 2)"]
+[Site "Analysis"]
+[Date "1766.??.??"]
+[Round "19.02"]
+[White "Cozio"]
+[Black "Study"]
+[Result "1-0"]
+[FEN "8/8/1pp5/8/P1P5/5k2/8/5K2 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "19"]
+[Section "Theory"]
+[Topic "Pawn Breakthrough with Deflection (Example 2)"]
+
+{ The pawn breakthrough is a form of deflection. White deflects the b6-pawn. }
+1. c5 { Deflecting the b-pawn. } ( 1. Ke1 { The king move is bad. } 1... c5
+{ Winning for Black. } ) 1... bxc5 2. a5 c4 3. a6 c3 4. a7
+{ Pushing the pawn immediately blunders the win. } ( 4. Ke1
+{ The king keeps an eye on the opposing pawns. } 4... Ke3 5. a7
+{ Pushing the pawn now loses. } ( 5. Kd1
+{ White stops the c-pawn and promotes the a-pawn to win. } ) 5... c2
+{ Winning for Black. } ) 4... c2 { Black promotes first and wins. } 1-0
+
+
+
+[Event "Chapter 19: Combinations Involving Promotion - Sveshnikov vs Levchenkov 1988 (Example 3)"]
+[Site "Kiev"]
+[Date "1988.??.??"]
+[Round "19.03"]
+[White "E. Sveshnikov"]
+[Black "V. Levchenkov"]
+[Result "1-0"]
+[FEN "2n5/p4ppp/P1Nkp3/1P6/1K6/8/5PPP/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "19"]
+[Section "Theory"]
+[Topic "Piece Sacrifice for Breakthrough (Example 3)"]
+
+{ After this sacrifice, Black can no longer stop the passed pawns. } 1. Nxa7
+{ White sacrifices the knight to create connected passed pawns. } 1... Nb6
+{ Passive retreat means a slow death. } ( 1... Nxa7 2. b6 Nc8 ( 2... Nc6+ 3.
+Ka4 { Black cannot fend off the threats of a7 and a8=Q. } ) 3. Kb5
+{ Winning for White. } ) 2. Nc6 Nd5+ 3. Ka5 Kc7 4. Ne5 f6 5. Nc4
+{ White wins comfortably. } 1-0
+
+
+
+[Event "Chapter 19: Combinations Involving Promotion - Capablanca vs Villegas 1914 (Example 4)"]
+[Site "Buenos Aires"]
+[Date "1914.??.??"]
+[Round "19.04"]
+[White "J. Capablanca"]
+[Black "B. Villegas"]
+[Result "1-0"]
+[FEN "8/p1q2pkp/2Pr2p1/8/P3Q3/6P1/5P1P/2R3K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "19"]
+[Section "Theory"]
+[Topic "Queen Sacrifice / Deflection (Example 4)"]
+
+{ White deflects the black queen from its blockading duties. } 1. Qe5+
+{ Attacking the rook on d6. } 1... Kf8 ( 1... f6 2. Qxd6
+{ Deflecting the queen. } 2... Qxd6 3. c7
+{ The pawn queens on the next move. Black resigned. } ) 2. Qxd6+ { Winning. }
+1-0
+
+
+
+[Event "Chapter 19: Combinations Involving Promotion - Natopov vs Rasdobarin 1969 (Example 5)"]
+[Site "Krasnoyarsk"]
+[Date "1969.??.??"]
+[Round "19.05"]
+[White "Natopov"]
+[Black "Rasdobarin"]
+[Result "0-1"]
+[Annotator "Chess Analysis"]
+[Chapter "19"]
+[Section "Theory"]
+[Topic "Double Attack on Knight & Queening Square (Example 5)"]
+
+{ Opening catastrophe illustrating double attack with promotion. } 1. f4 e5 2.
+fxe5 d6 3. exd6 Bxd6 4. Nf3 g5 5. e4 g4 6. Ng1 Qh4+ 7. Ke2 g3 8. Nc3 Qxh2
+{ A shocking queen sacrifice. } 9. Rxh2 gxh2
+{ A typical situation: Black threatens both h1=Q and hxg1=Q. } 10. Nf3 h1=Q
+{ Black emerges with a whole extra rook. } 0-1
+
+
+
+[Event "Chapter 19: Combinations Involving Promotion - Horvath vs Hicker 1997 (Example 6)"]
+[Site "Finkenstein"]
+[Date "1997.??.??"]
+[Round "19.06"]
+[White "P. Horvath"]
+[Black "H. Hicker"]
+[Result "1-0"]
+[Annotator "Chess Analysis"]
+[Chapter "19"]
+[Section "Theory"]
+[Topic "Pawn Rampage to 7th Rank (Example 6)"]
+
+{ Another opening catastrophe featuring promotion tactics. } 1. d4 d5 2. Nf3
+Bf5 3. c4 c6 4. Qb3 Qb6 5. cxd5 Qxb3 6. axb3 Bxb1 7. dxc6
+{ White ignores the bishop and marches the c-pawn. } 7... Nxc6
+{ In Schlechter - Perlis 1911, Black captured the pawn but was lost. } ( 7...
+Be4 8. Rxa7 { Deflecting the rook from the a-file. } 8... Rxa7 9. c7
+{ The pawn cannot be stopped. White won easily. } ) 8. Rxb1 1-0
+
+
+
+[Event "Chapter 19: Combinations Involving Promotion - Abrahams vs Winter 1946 (Example 7)"]
+[Site "London"]
+[Date "1946.??.??"]
+[Round "19.07"]
+[White "Abrahams"]
+[Black "Winter"]
+[Result "1-0"]
+[FEN "4r3/pp6/3P2n1/3Q1bk1/4r3/2P5/P1P2PP1/5K1R w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "19"]
+[Section "Theory"]
+[Topic "Deflecting the Back-Rank Defender (Example 7)"]
+
+{ Black threatens back-rank mate. White finds a combination deflecting the e8-rook. }
+1. Rh5+ { Clever deflection sacrifice. } 1... Kxh5 2. Qxf5+ Kh6 3. Qxe4
+{ Decisive queen sacrifice. } 3... Rxe4 4. d7
+{ And White queens on d8 with an easy win. } 1-0
+
+
+
+[Event "Chapter 19: Combinations Involving Promotion - Fleischmann vs N.N. 1930 (Example 8)"]
+[Site "Bamberg"]
+[Date "1930.??.??"]
+[Round "19.08"]
+[White "Fleischmann"]
+[Black "N.N."]
+[Result "1-0"]
+[FEN "4r1k1/3qP2p/p5p1/1p2Q3/2p5/8/6PP/5R1K w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "19"]
+[Section "Theory"]
+[Topic "Decoy Sacrifice for Promotion (Example 8)"]
+
+{ A clever decoy sacrifice leading to mate. } 1. Rf8+ { Decoy sacrifice. } 1...
+Rxf8 2. Qh8+ { Brilliant queen decoy! Black cannot take due to exf8=Q#. } 2...
+Kxh8 3. exf8=Q# { Checkmate! } 1-0
+
+
+
+[Event "Chapter 19: Combinations Involving Promotion - Everz vs Kiffmeyer 1964 (Example 9)"]
+[Site "West Germany"]
+[Date "1964.??.??"]
+[Round "19.09"]
+[White "Everz"]
+[Black "C. Kiffmeyer"]
+[Result "1-0"]
+[FEN "8/pp3p2/5p2/5p1P/1P1bk3/P5B1/2K5/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "19"]
+[Section "Theory"]
+[Topic "Blockading Bishop Sacrifice (Example 9)"]
+
+{ White blockades the f-pawns so the black bishop cannot stop the h-pawn. } 1.
+Bf4 { Blockading the diagonal. } ( 1. h6
+{ Pushing the h-pawn immediately is flawed. } 1... f4 2. h7 f5
+{ Drawn position. } ) 1... Kxf4 2. h6 { Continuing h7 and h8=Q with a win. }
+1-0
+
+
+
+[Event "Chapter 19: Combinations Involving Promotion - Skuratow vs Schwedtchikow 1972 (Example 10)"]
+[Site "USSR"]
+[Date "1972.??.??"]
+[Round "19.10"]
+[White "Skuratow"]
+[Black "Schwedtchikow"]
+[Result "1-0"]
+[FEN "7k/pp2n3/4PP1r/2p3R1/3p4/P7/1PP4P/7K w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "19"]
+[Section "Theory"]
+[Topic "Blocking the Defense File (Example 10)"]
+
+{ White avoids capturing on e7 because Black's rook can capture on e6. } 1. Rh5
+{ Deflecting the rook and blocking the e-file. } ( 1. fxe7 Rxe6 { Holding. } )
+1... Rxh5 2. fxe7 { The pawn on e6 blocks the black rook on the e-file. } 1-0
+
+
+
+[Event "Chapter 19: Combinations Involving Promotion - Gleizerov vs Korneev 2000 (Example 11)"]
+[Site "Malaga"]
+[Date "2000.??.??"]
+[Round "19.11"]
+[White "E. Gleizerov"]
+[Black "O. Korneev"]
+[Result "1-0"]
+[FEN "6k1/1p1b1pp1/p2N4/PPnP4/8/7P/6BK/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "19"]
+[Section "Theory"]
+[Topic "Knight vs Rook Pawn Elimination (Example 11)"]
+
+{ The black knight cannot stop the white rook pawn and interferes with the bishop. }
+1. Nxb7 { Eliminating the defender. } 1... Nxb7 2. bxa6
+{ The pawn queens and White wins. } 1-0
+
+
+

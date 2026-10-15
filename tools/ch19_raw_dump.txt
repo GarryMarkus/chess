@@ -1,0 +1,236 @@
+============================================================
+Annotator: None | Round: ? | White: Combinations Involving Promotion | Black: Combinations Involving Promotion
+FEN: None
+Root comment: @@HeaderStart@@Contents@@HeaderEnd@@✔ Pawn promotion  ✔ Pawn breakthrough  ✔ Breakthrough  ✔ Double attack on a knight along with promotion  ✔ Various tactical procedures  @@HeaderStart@@Chapter 19: Combinations Involving Promotion@@HeaderEnd@@   (Tactics 9)   An important part of chess strategy is the promotion of pawns. The value of the pawn increases dramatically as it nears the queening square. Your opponent will do all he can to stop the dangerous pawn, but this is often possible only at the cost of great material losses. Of course, the strong pawn needs the support of the other pieces. Since promotion to a queen involves a great material advantage, one is also ready to sacrifice something to achieve it. Naturally, combinations are not always necessary, but sometime we must use such tactical means.  In this lesson, we shall look at some typical combinations involving promotion. They are often part of endgame play, but you can also make use of far advanced pawns in the middlegame.  A passed pawn can also be created without a sacrifice, for example, if you have a pawn majority on one side of the board. But sometimes tactical operations are required.
+--
+============================================================
+Annotator: None | Round: ? | White: Combinations Involving Promotion | Black: Pawn Breakthrough 19-1
+FEN: 8/ppp5/8/PPP5/8/6k1/8/6K1 w - - 0 1
+Root comment: Pawn Breakthrough  Let's start with two well-known pawn endings.  Cozio, 1766
+b6 {An important idea for pawn endings.   After  1.Kf1?  , Black can prevent the breakthrough:  1...b6!   But not  1...a6?  due to  2.c6.   Nor  1...c6?  due to  2.a6  2.cxb6  cxb6  3.axb6  axb6=.}
+  axb6 {Or  1...cxb6  2.a6!  bxa6  3.c6+–.}
+    c6
+      bxc6
+        a6
+============================================================
+Annotator: None | Round: ? | White: Combinations Involving Promotion | Black: Pawn Breakthrough 19-2
+FEN: 8/8/1pp5/8/P1P5/5k2/8/5K2 w - - 0 1
+Root comment: Cozio, 1766
+c5 {The pawn breakthrough is, of course, a form of deflection. Here, White must deflect the b6-pawn from its post.   1.Ke1?  is bad, on account of  1...c5!–+.}
+  bxc5
+    a5
+      c4
+        a6
+          c3
+            Ke1 {The king must keep an eye on the opposing pawns.   Not  4.a7??  , in view of  4...c2–+.}
+              Ke3
+                Kd1 {+-   Once more, not  5.a7??  c2–+.}
+============================================================
+Annotator: None | Round: ? | White: Combinations Involving Promotion | Black: Breakthrough 19-3
+FEN: 2n5/p4ppp/P1Nkp3/1P6/1K6/8/5PPP/8 w - - 0 1
+Root comment: Breakthrough  E. Sveshnikov – V. Levchenkov, Kiev 1988
+Nxa7 {After this sacrifice, Black can no longer stop the pawns.}
+  Nxa7 {1...Nb6?!  would mean a 'slow death' after  2.Nc6  Nd5+  3.Ka5  Kc7  4.Ne5  f6  5.Nc4+–.}
+    b6
+      Nc6+ {Or  2...Nc8  3.Kb5+–.}
+        Ka4 {Black cannot fend off the threat of a7 and a8Q.}
+============================================================
+Annotator: None | Round: ? | White: Combinations Involving Promotion | Black: Breakthrough 19-4
+FEN: 8/p1q2pkp/2Pr2p1/8/P3Q3/6P1/5P1P/2R3K1 w - - 0 1
+Root comment: J. Capablanca – B. Villegas, Buenos Aires 1914
+Qe5+
+  f6 {1...Kf8  2.Qxd6++–}
+    Qxd6 {White deflects the black queen from its job as a blockader.}
+      Qxd6
+        c7
+============================================================
+Annotator: None | Round: ? | White: Combinations Involving Promotion | Black: Double Attack 19-5
+FEN: None
+Root comment: Double Attack: Threatening A Knight Along With Promotion  Let us consider two opening catastrophes.  Natopov – Rasdobarin, Krasnoyarsk 1969
+f4
+  e5
+    fxe5
+      d6
+        exd6
+          Bxd6
+            Nf3
+              g5
+                e4 {Better is  5.d4.}
+                  g4
+                    Ng1 {6.Nd4  was necessary.}
+                      Qh4+
+                        Ke2
+                          g3 {Threatening ...Qxe4#.}
+                            Nc3 {Diagram 19-5}
+                              Qxh2
+                                Rxh2
+                                  gxh2 {A typical situation. The threat is ...h1Q, as well as ...hxg1Q, and White cannot ward off both threats at the same time.}
+                                    Nf3
+                                      h1=Q {White has lost a whole rook.}
+============================================================
+Annotator: None | Round: ? | White: Combinations Involving Promotion | Black: Double Attack 19-6
+FEN: None
+Root comment: P. Horvath – H. Hicker, Finkenstein 1997
+d4
+  d5
+    Nf3
+      Bf5
+        c4
+          c6
+            Qb3
+              Qb6
+                cxd5
+                  Qxb3
+                    axb3
+                      Bxb1 {The correct move is  6...cxd5  7.Nc3  +=.  (Diagram 19-6)}
+                        dxc6
+                          Be4 {In an old game, Black realized his mistake and played  7...Nxc6  , but was lost anyway after  8.Rxb1  , C. Schlechter – J. Perlis, Karlsbad 1911.}
+                            Rxa7
+                              Rxa7
+                                c7 {The pawn cannot be stopped. White won with his queen after 34 moves.}
+============================================================
+Annotator: None | Round: ? | White: Combinations Involving Promotion | Black: Various Tactical Procedures 19-7
+FEN: 4r3/pp6/3P2n1/3Q1bk1/4r3/2P5/P1P2PP1/5K1R w - - 0 1
+Root comment: Here are a few more examples, which additionally illustrate various tactical procedures: deflection, decoying, blockade, blocking, knight against rook pawn.  Abrahams – Winter, London 1946  The threat is 1...Re1#. White finds a combination which deflects the rook on e8 away from the back rank.
+Rh5+
+  Kxh5
+    Qxf5+
+      Kh6
+        Qxe4 {After}
+          Rxe4 {There comes}
+            d7 {And then d8Q.}
+============================================================
+Annotator: None | Round: ? | White: Combinations Involving Promotion | Black: Various Tactical Procedures 19-8
+FEN: 4r1k1/3qP2p/p5p1/1p2Q3/2p5/8/6PP/5R1K w - - 0 1
+Root comment: Fleischmann – N.N., Bamberg 1930
+Rf8+ {A clever decoy.}
+  Rxf8
+    Qh8+ {+- Black cannot take the queen, due to 3 exf8Q#, but not taking it is equally painful.}
+============================================================
+Annotator: None | Round: ? | White: Combinations Involving Promotion | Black: Various Tactical Procedures 19-9
+FEN: 8/pp3p2/5p2/5p1P/1P1bk3/P5B1/2K5/8 w - - 0 1
+Root comment: Everz – C. Kiffmeyer, West Germany 1964
+Bf4 {White blockades the f-pawns, so the black bishop can no longer stop the h-pawn.   But not  1.h6?  , in view of  1...f4  2.h7  f5  =.}
+  Kxf4
+    h6 {Continuing h6-h7-h8Q.}
+============================================================
+Annotator: None | Round: ? | White: Combinations Involving Promotion | Black: Various Tactical Procedures 19-10
+FEN: 7k/pp2n3/4PP1r/2p3R1/3p4/P7/1PP4P/7K w - - 0 1
+Root comment: Skuratow – Schwedtchikow, USSR 1972
+Rh5 {Not  1.fxe7?  when Black has  1...Rxe6.}
+  Rxh5
+    fxe7 {The pawn on e6 blocks the e-file.}
+============================================================
+Annotator: None | Round: ? | White: Combinations Involving Promotion | Black: Various Tactical Procedures 19-11
+FEN: 6k1/1p1b1pp1/p2N4/PPnP4/8/7P/6BK/8 w - - 0 1
+Root comment: E. Gleizerov – O. Korneev, Malaga 2000  White carries out a typical combination.
+Nxb7 {An important position. The black knight cannot stop the white rook pawn and even gets in the way of its own bishop.}
+  Nxb7
+    bxa6
+============================================================
+Annotator: None | Round: ? | White: Combinations Involving Promotion | Black: Exercise 19-1 *
+FEN: 6k1/1p3p2/p2prPq1/8/7p/2Q5/PP3RP1/6K1 w - - 0 1
+Root comment: B. Spassky – B. Larsen, Palma de Mallorca 1969
+Qc8+
+  Kh7
+    Qxe6
+      fxe6
+        f7 {1 point}
+============================================================
+Annotator: None | Round: ? | White: Combinations Involving Promotion | Black: Exercise 19-2 *
+FEN: 4r2k/8/p6p/2P5/PR6/3N1p2/1p5P/1n5K b - - 0 1
+Root comment: U. Bönsch – L. Psakhis, Trnava 1988
+Re1+ {White resigned, in view of}
+  Nxe1
+    f2
+============================================================
+Annotator: None | Round: ? | White: Combinations Involving Promotion | Black: Exercise 19-3 **
+FEN: 1r3k2/3p1ppp/RP2p3/8/1PR5/6P1/3rPP1P/6K1 w - - 0 1
+Root comment: M. Dlugy – P. Popovic, Paris 1987
+Ra8 {1.Rc8+!!  Rxc8  2.b7  Rdc2  3.Ra8  +–  is equally good  (also 2 points)  .   However, if  1.Rc7?  , then  1...Ke7   Or  1...Rd6  2.b7  Rxa6  3.Rc8+  Ke7  4.Rxb8  Rb6  2.b7  Kd8  3.Rc8+  Rxc8  4.Ra8  Rdc2.}
+  Rxa8
+    b7 {+-  (2 points)   With the idea of Rc8+ next.}
+============================================================
+Annotator: None | Round: ? | White: Combinations Involving Promotion | Black: Exercise 19-4 **
+FEN: 2r2rk1/p1N2p1p/2P1p1p1/1Pp3q1/3b4/5Q2/P1P3PP/4RR1K w - - 0 1
+Root comment: A. Kapengut – M. Shereshevsky, USSR 1969
+Nxe6
+  fxe6
+    Qxf8+
+      Rxf8
+        Rxf8+ {2 points}
+          Kg7 {Or  3...Kxf8  4.c7  and then 5 c8Q.}
+            c7 {∆  5.c8Q}
+============================================================
+Annotator: None | Round: ? | White: Combinations Involving Promotion | Black: Exercise 19-5 **
+FEN: 7r/1pR5/6k1/3p4/p5n1/4P1p1/PPP3P1/5RK1 b - - 0 1
+Root comment: Madl – Johner, 1910
+Nf2
+  Rxf2
+    Rh1+
+      Kxh1
+        gxf2 {2 points}
+============================================================
+Annotator: None | Round: ? | White: Combinations Involving Promotion | Black: Exercise 19-6 *
+FEN: 8/2n5/3p4/2kPp3/4Pp2/N1K2Pp1/6P1/8 b - - 0 1
+Root comment: Scholz – Lorenz, 1964
+Nxd5+ {White resigned, on account of}
+  exd5
+    e4
+      fxe4 {If  3.Nc2  exf3  4.Ne1  , then  4...f2–+}
+        f3
+============================================================
+Annotator: None | Round: ? | White: Combinations Involving Promotion | Black: Exercise 19-7 *
+FEN: 1n6/R7/P1r2pk1/7p/8/5P2/7P/6K1 w - - 0 1
+Root comment: Heuäcker – N.N., Münster 1936
+Rg7+
+  Kxg7
+    a7 {1 point}
+============================================================
+Annotator: None | Round: ? | White: Combinations Involving Promotion | Black: Exercise 19-8 **
+FEN: 6k1/5pp1/8/B2n4/5P2/P4QPp/4K3/7q b - - 0 1
+Root comment: A. Medina Garcia – M. Tal, Palma de Mallorca 1966
+Qxf3+
+  Kxf3 {White resigned, facing the prospect of}
+    Ne3 {-+  (2 points)}
+============================================================
+Annotator: None | Round: ? | White: Combinations Involving Promotion | Black: Exercise 19-9 **
+FEN: rkb4r/4Rp1p/p1PR1p1b/8/8/5N2/P4PPP/6K1 w - - 0 1
+Root comment: A. Sznapik – R. Bernard, Polish Ch, Poznan 1971
+Rd8 {2 points   The game continuation was  1.c7+?  Ka7  2.Rxf6  Bf8  3.Rexf7  Bb7  4.Ne5  Rc8  ∞.  Instead of that, White should play 1. Rd8!}
+  Ra7 {1...Rxd8  2.c7++–   Or  1...Bf8  2.Rb7#}
+    Rxa7
+      Rxd8 {Or  2...Kxa7  3.Rxh8+–.}
+        c7+
+============================================================
+Annotator: None | Round: ? | White: Combinations Involving Promotion | Black: Exercise 19-10 **
+FEN: 8/8/3K1k2/5p1p/4p1p1/4P1P1/5PP1/8 b - - 0 1
+Root comment: A. Pomar Salamanca – J. Cuadras, Olot 1974
+f4 {2 points   This typical pawn breakthrough leads to the win of the game.   1...Kg6??  would be wrong:  2.Ke6  Kg5  3.Kf7  h4   3...f4  4.gxf4+  Kf5  5.g3+–  4.gxh4+  Kxh4  5.g3+  Kh3  6.Kf6  Kg2  7.Kxf5  Kxf2  8.Kf4  ⨀ +-  (analysis by Y. Averbakh)  .}
+  Kd5 {If  2.exf4  , then  2...h4!  3.gxh4  g3–+.   After  2.gxf4  there follows simply  2...h4–+.}
+    h4
+      Kxe4 {3.gxf4  h3–+   Or  3.gxh4  g3  4.fxg3  fxe3–+.}
+        f3 {3...h3??  4.gxh3  gxh3  5.Kf3+–}
+          gxf3
+            h3
+============================================================
+Annotator: None | Round: ? | White: Combinations Involving Promotion | Black: Exercise 19-11 *
+FEN: 8/2k5/6p1/3P1q2/6Bp/7P/5PN1/4K3 b - - 0 1
+Root comment: Y. Balashov – A. Yusupov, Minsk 1982  (Variation from the game)
+Qxg4 {1 point}
+  hxg4
+    h3
+============================================================
+Annotator: None | Round: ? | White: Combinations Involving Promotion | Black: Exercise 19-12 ***
+FEN: 5rk1/p5pp/8/8/2Pbp3/1P4P1/7P/4RN1K b - - 0 1
+Root comment: Hahn – S. Tarrasch, Halle 1883
+Bc3 {1 point   Not the immediate  1...Rxf1+?  2.Rxf1  Bc3  , because of  3.Kg2  e3  4.Kf3  and the pawn is stopped. Black must first win a tempo by attacking the rook with his bishop!}
+  Rd1
+    Rxf1+ {2 points}
+      Rxf1
+        e3 {And all White can do is give up his rook for the e-pawn after  4.Kg2  e2.}
+============================================================
+Annotator: None | Round: ? | White: Combinations Involving Promotion | Black: Scoring
+FEN: None
+Root comment: @@HeaderStart@@Scoring@@HeaderEnd@@Maximum number of points is 20  18 points and above: Excellent  15 points and above: Good  11 points: Pass mark  If you scored less than 11 points, we recommend that you read the chapter again and repeat the exercises which you got wrong.
+--

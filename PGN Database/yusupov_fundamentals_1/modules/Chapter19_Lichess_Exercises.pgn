@@ -1,0 +1,760 @@
+[Event "Chapter 19: Combinations Involving Promotion - Lichess Exercise 01"]
+[Site "https://lichess.org/training/03Ejm"]
+[Date "2026.10.11"]
+[Round "19.51"]
+[White "White to move"]
+[Black "Puzzle #03Ejm"]
+[Result "*"]
+[FEN "6k1/6pp/4p3/2Pp4/8/1n3PP1/7P/6K1 w - - 0 39"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "19"]
+[Section "Lichess Exercises"]
+[PuzzleId "03Ejm"]
+[PuzzleRating "576"]
+[Difficulty "★"]
+[Themes "['advancedPawn', 'advantage', 'endgame', 'knightEndgame', 'short']"]
+
+{ Lichess Tactical Exercise #1
+
+Puzzle ID: 03Ejm
+Difficulty Rating: 576 (★)
+Themes: ['advancedPawn', 'advantage', 'endgame', 'knightEndgame', 'short']
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gc5,Gc6][%cal Gc5c6] }
+39. c6 { [%csl Gc6][%cal Gc5c6] } 39... Nd2 { [%csl Gd2][%cal Gb3d2] } 40. c7
+{ Winning material and securing a winning position. [%csl Gc7][%cal Gc6c7] } *
+
+
+
+[Event "Chapter 19: Combinations Involving Promotion - Lichess Exercise 02"]
+[Site "https://lichess.org/training/01cFH"]
+[Date "2026.10.11"]
+[Round "19.52"]
+[White "White to move"]
+[Black "Puzzle #01cFH"]
+[Result "*"]
+[FEN "8/8/p7/5p1P/4pk2/8/6P1/3K4 w - - 1 43"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "19"]
+[Section "Lichess Exercises"]
+[PuzzleId "01cFH"]
+[PuzzleRating "615"]
+[Difficulty "★"]
+[Themes "['advancedPawn', 'crushing', 'endgame', 'pawnEndgame', 'short']"]
+
+{ Lichess Tactical Exercise #2
+
+Puzzle ID: 01cFH
+Difficulty Rating: 615 (★)
+Themes: ['advancedPawn', 'crushing', 'endgame', 'pawnEndgame', 'short']
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gh5,Gh6][%cal Gh5h6] }
+43. h6 { [%csl Gh6][%cal Gh5h6] } 43... Ke5 { [%csl Ge5][%cal Gf4e5] } 44. h7
+{ Winning material and securing a winning position. [%csl Gh7][%cal Gh6h7] } *
+
+
+
+[Event "Chapter 19: Combinations Involving Promotion - Lichess Exercise 03"]
+[Site "https://lichess.org/training/03AhR"]
+[Date "2026.10.11"]
+[Round "19.53"]
+[White "Black to move"]
+[Black "Puzzle #03AhR"]
+[Result "*"]
+[FEN "8/8/2R5/2k4P/8/5PK1/2p3P1/8 b - - 2 59"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "19"]
+[Section "Lichess Exercises"]
+[PuzzleId "03AhR"]
+[PuzzleRating "823"]
+[Difficulty "★"]
+[Themes "['advancedPawn', 'crushing', 'endgame', 'hangingPiece', 'promotion', 'short']"]
+
+{ Lichess Tactical Exercise #3
+
+Puzzle ID: 03AhR
+Difficulty Rating: 823 (★)
+Themes: ['advancedPawn', 'crushing', 'endgame', 'hangingPiece', 'promotion', 'short']
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gc5,Gc6][%cal Gc5c6] }
+59... Kxc6 { [%csl Gc6][%cal Gc5c6] } 60. h6 { [%csl Gh6][%cal Gh5h6] } 60...
+c1=Q
+{ Winning material and securing a winning position. [%csl Gc1][%cal Gc2c1] } *
+
+
+
+[Event "Chapter 19: Combinations Involving Promotion - Lichess Exercise 04"]
+[Site "https://lichess.org/training/02tM3"]
+[Date "2026.10.11"]
+[Round "19.54"]
+[White "Black to move"]
+[Black "Puzzle #02tM3"]
+[Result "*"]
+[FEN "6k1/5p2/1K3P2/6p1/P7/8/8/8 b - - 1 56"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "19"]
+[Section "Lichess Exercises"]
+[PuzzleId "02tM3"]
+[PuzzleRating "925"]
+[Difficulty "★"]
+[Themes "['advancedPawn', 'crushing', 'endgame', 'long', 'master', 'pawnEndgame', 'quietMove']"]
+
+{ Lichess Tactical Exercise #4
+
+Puzzle ID: 02tM3
+Difficulty Rating: 925 (★)
+Themes: ['advancedPawn', 'crushing', 'endgame', 'long', 'master', 'pawnEndgame', 'quietMove']
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gg5,Gg4][%cal Gg5g4] }
+56... g4 { [%csl Gg4][%cal Gg5g4] } 57. Kc5 { [%csl Gc5][%cal Gb6c5] } 57... g3
+{ [%csl Gg3][%cal Gg4g3] } 58. Kd4 { [%csl Gd4][%cal Gc5d4] } 58... g2
+{ Winning material and securing a winning position. [%csl Gg2][%cal Gg3g2] } *
+
+
+
+[Event "Chapter 19: Combinations Involving Promotion - Lichess Exercise 05"]
+[Site "https://lichess.org/training/00WNb"]
+[Date "2026.10.11"]
+[Round "19.55"]
+[White "White to move"]
+[Black "Puzzle #00WNb"]
+[Result "*"]
+[FEN "8/8/1KpB4/Pb6/1P5p/8/6k1/8 w - - 4 56"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "19"]
+[Section "Lichess Exercises"]
+[PuzzleId "00WNb"]
+[PuzzleRating "1051"]
+[Difficulty "★"]
+[Themes "['advancedPawn', 'bishopEndgame', 'crushing', 'endgame', 'master', 'short']"]
+
+{ Lichess Tactical Exercise #5
+
+Puzzle ID: 00WNb
+Difficulty Rating: 1051 (★)
+Themes: ['advancedPawn', 'bishopEndgame', 'crushing', 'endgame', 'master', 'short']
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Ga5,Ga6][%cal Ga5a6] }
+56. a6 { [%csl Ga6][%cal Ga5a6] } 56... Kf3 { [%csl Gf3][%cal Gg2f3] } 57. a7
+{ Winning material and securing a winning position. [%csl Ga7][%cal Ga6a7] } *
+
+
+
+[Event "Chapter 19: Combinations Involving Promotion - Lichess Exercise 06"]
+[Site "https://lichess.org/training/03FbU"]
+[Date "2026.10.11"]
+[Round "19.56"]
+[White "Black to move"]
+[Black "Puzzle #03FbU"]
+[Result "*"]
+[FEN "8/8/p7/2K1p3/1pP5/1P1k4/P7/8 b - - 0 42"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "19"]
+[Section "Lichess Exercises"]
+[PuzzleId "03FbU"]
+[PuzzleRating "1075"]
+[Difficulty "★"]
+[Themes "['advancedPawn', 'crushing', 'endgame', 'long', 'pawnEndgame', 'quietMove']"]
+
+{ Lichess Tactical Exercise #6
+
+Puzzle ID: 03FbU
+Difficulty Rating: 1075 (★)
+Themes: ['advancedPawn', 'crushing', 'endgame', 'long', 'pawnEndgame', 'quietMove']
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Ge5,Ge4][%cal Ge5e4] }
+42... e4 { [%csl Ge4][%cal Ge5e4] } 43. Kb6 { [%csl Gb6][%cal Gc5b6] } 43... e3
+{ [%csl Ge3][%cal Ge4e3] } 44. c5 { [%csl Gc5][%cal Gc4c5] } 44... e2
+{ Winning material and securing a winning position. [%csl Ge2][%cal Ge3e2] } *
+
+
+
+[Event "Chapter 19: Combinations Involving Promotion - Lichess Exercise 07"]
+[Site "https://lichess.org/training/01M89"]
+[Date "2026.10.11"]
+[Round "19.57"]
+[White "Black to move"]
+[Black "Puzzle #01M89"]
+[Result "*"]
+[FEN "8/2p5/1p2B3/p7/5r2/P4p2/1PP1N2k/1K4R1 b - - 2 59"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "19"]
+[Section "Lichess Exercises"]
+[PuzzleId "01M89"]
+[PuzzleRating "1161"]
+[Difficulty "★★"]
+[Themes "['advancedPawn', 'crushing', 'endgame', 'hangingPiece', 'long', 'pin']"]
+
+{ Lichess Tactical Exercise #7
+
+Puzzle ID: 01M89
+Difficulty Rating: 1161 (★★)
+Themes: ['advancedPawn', 'crushing', 'endgame', 'hangingPiece', 'long', 'pin']
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gf3,Ge2][%cal Gf3e2] }
+59... fxe2 { [%csl Ge2][%cal Gf3e2] } 60. Re1 { [%csl Ge1][%cal Gg1e1] } 60...
+Rf1 { [%csl Gf1][%cal Gf4f1] } 61. Kc1 { [%csl Gc1][%cal Gb1c1] } 61... Rxe1+
+{ Decisive check winning overwhelming material! [%csl Ge1][%cal Gf1e1] } *
+
+
+
+[Event "Chapter 19: Combinations Involving Promotion - Lichess Exercise 08"]
+[Site "https://lichess.org/training/02Vx1"]
+[Date "2026.10.11"]
+[Round "19.58"]
+[White "White to move"]
+[Black "Puzzle #02Vx1"]
+[Result "*"]
+[FEN "r2r1bk1/1b5p/p4Pp1/1p2N1P1/4P2Q/1PPpq2P/6K1/R4R2 w - - 1 31"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "19"]
+[Section "Lichess Exercises"]
+[PuzzleId "02Vx1"]
+[PuzzleRating "1259"]
+[Difficulty "★★"]
+[Themes "['advancedPawn', 'kingsideAttack', 'long', 'mate', 'mateIn3', 'middlegame', 'pin']"]
+
+{ Lichess Tactical Exercise #8
+
+Puzzle ID: 02Vx1
+Difficulty Rating: 1259 (★★)
+Themes: ['advancedPawn', 'kingsideAttack', 'long', 'mate', 'mateIn3', 'middlegame', 'pin']
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gf6,Gf7,Rg8][%cal Gf6f7] }
+31. f7+ { Forcing check! [%csl Gf7][%cal Gf6f7] } 31... Kh8
+{ [%csl Gh8][%cal Gg8h8] } 32. Nxg6+ { Forcing check! [%csl Gg6][%cal Ge5g6] }
+32... Kg7 { [%csl Gg7][%cal Gh8g7] } 33. Qh6#
+{ Checkmate! The king has no escape. [%csl Gh6,Rh6][%cal Gh4h6] } *
+
+
+
+[Event "Chapter 19: Combinations Involving Promotion - Lichess Exercise 09"]
+[Site "https://lichess.org/training/02eeX"]
+[Date "2026.10.11"]
+[Round "19.59"]
+[White "Black to move"]
+[Black "Puzzle #02eeX"]
+[Result "*"]
+[FEN "7k/6R1/p6p/1p1p4/1P4Q1/P1r1q3/4p1PP/5R1K b - - 0 43"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "19"]
+[Section "Lichess Exercises"]
+[PuzzleId "02eeX"]
+[PuzzleRating "1271"]
+[Difficulty "★★"]
+[Themes "['advancedPawn', 'endgame', 'mate', 'mateIn1', 'oneMove', 'promotion']"]
+
+{ Lichess Tactical Exercise #9
+
+Puzzle ID: 02eeX
+Difficulty Rating: 1271 (★★)
+Themes: ['advancedPawn', 'endgame', 'mate', 'mateIn1', 'oneMove', 'promotion']
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Ge2,Gf1,Rh1][%cal Ge2f1] }
+43... exf1=Q# { Checkmate! The king has no escape. [%csl Gf1,Rf1][%cal Ge2f1] }
+*
+
+
+
+[Event "Chapter 19: Combinations Involving Promotion - Lichess Exercise 10"]
+[Site "https://lichess.org/training/023GF"]
+[Date "2026.10.11"]
+[Round "19.60"]
+[White "Black to move"]
+[Black "Puzzle #023GF"]
+[Result "*"]
+[FEN "5k2/3R2pp/4pp2/8/2p5/1p2N1P1/1P3PKP/2r5 b - - 1 31"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "19"]
+[Section "Lichess Exercises"]
+[PuzzleId "023GF"]
+[PuzzleRating "1296"]
+[Difficulty "★★"]
+[Themes "['advancedPawn', 'crushing', 'endgame', 'short']"]
+
+{ Lichess Tactical Exercise #10
+
+Puzzle ID: 023GF
+Difficulty Rating: 1296 (★★)
+Themes: ['advancedPawn', 'crushing', 'endgame', 'short']
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gc4,Gc3][%cal Gc4c3] }
+31... c3 { [%csl Gc3][%cal Gc4c3] } 32. bxc3 { [%csl Gc3][%cal Gb2c3] } 32...
+b2 { Winning material and securing a winning position. [%csl Gb2][%cal Gb3b2] }
+*
+
+
+
+[Event "Chapter 19: Combinations Involving Promotion - Lichess Exercise 11"]
+[Site "https://lichess.org/training/01mqD"]
+[Date "2026.10.11"]
+[Round "19.61"]
+[White "White to move"]
+[Black "Puzzle #01mqD"]
+[Result "*"]
+[FEN "4B1k1/2p2p1p/1p1p1P1K/p2P2P1/2P5/1n6/8/8 w - - 0 40"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "19"]
+[Section "Lichess Exercises"]
+[PuzzleId "01mqD"]
+[PuzzleRating "1510"]
+[Difficulty "★★"]
+[Themes "['advancedPawn', 'advantage', 'deflection', 'endgame', 'sacrifice', 'veryLong']"]
+
+{ Lichess Tactical Exercise #11
+
+Puzzle ID: 01mqD
+Difficulty Rating: 1510 (★★)
+Themes: ['advancedPawn', 'advantage', 'deflection', 'endgame', 'sacrifice', 'veryLong']
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Ge8,Gf7][%cal Ge8f7] }
+40. Bxf7+ { Forcing check! [%csl Gf7][%cal Ge8f7] } 40... Kxf7
+{ [%csl Gf7][%cal Gg8f7] } 41. Kxh7 { [%csl Gh7][%cal Gh6h7] } 41... Nd2
+{ [%csl Gd2][%cal Gb3d2] } 42. g6+ { Forcing check! [%csl Gg6][%cal Gg5g6] }
+42... Kxf6 { [%csl Gf6][%cal Gf7f6] } 43. g7
+{ Winning material and securing a winning position. [%csl Gg7][%cal Gg6g7] } *
+
+
+
+[Event "Chapter 19: Combinations Involving Promotion - Lichess Exercise 12"]
+[Site "https://lichess.org/training/02pOn"]
+[Date "2026.10.11"]
+[Round "19.62"]
+[White "Black to move"]
+[Black "Puzzle #02pOn"]
+[Result "*"]
+[FEN "6k1/8/5Q2/4p2P/4P1KN/2p2P2/3q2P1/8 b - - 0 52"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "19"]
+[Section "Lichess Exercises"]
+[PuzzleId "02pOn"]
+[PuzzleRating "1642"]
+[Difficulty "★★"]
+[Themes "['advancedPawn', 'advantage', 'endgame', 'long']"]
+
+{ Lichess Tactical Exercise #12
+
+Puzzle ID: 02pOn
+Difficulty Rating: 1642 (★★)
+Themes: ['advancedPawn', 'advantage', 'endgame', 'long']
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gd2,Gf4][%cal Gd2f4] }
+52... Qf4+ { Forcing check! [%csl Gf4][%cal Gd2f4] } 53. Qxf4
+{ [%csl Gf4][%cal Gf6f4] } 53... exf4 { [%csl Gf4][%cal Ge5f4] } 54. Kxf4
+{ [%csl Gf4][%cal Gg4f4] } 54... c2
+{ Winning material and securing a winning position. [%csl Gc2][%cal Gc3c2] } *
+
+
+
+[Event "Chapter 19: Combinations Involving Promotion - Lichess Exercise 13"]
+[Site "https://lichess.org/training/01kNt"]
+[Date "2026.10.11"]
+[Round "19.63"]
+[White "Black to move"]
+[Black "Puzzle #01kNt"]
+[Result "*"]
+[FEN "1rr3k1/5p2/3p2p1/3PP3/1p5R/2p2P2/2Q3PP/6K1 b - - 1 32"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "19"]
+[Section "Lichess Exercises"]
+[PuzzleId "01kNt"]
+[PuzzleRating "1800"]
+[Difficulty "★★★"]
+[Themes "['advancedPawn', 'crushing', 'endgame', 'promotion', 'queenRookEndgame', 'veryLong']"]
+
+{ Lichess Tactical Exercise #13
+
+Puzzle ID: 01kNt
+Difficulty Rating: 1800 (★★★)
+Themes: ['advancedPawn', 'crushing', 'endgame', 'promotion', 'queenRookEndgame', 'veryLong']
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gb4,Gb3][%cal Gb4b3] }
+32... b3 { [%csl Gb3][%cal Gb4b3] } 33. Qc1 { [%csl Gc1][%cal Gc2c1] } 33... b2
+{ [%csl Gb2][%cal Gb3b2] } 34. Qh6 { [%csl Gh6][%cal Gc1h6] } 34... b1=Q+
+{ Forcing check! [%csl Gb1][%cal Gb2b1] } 35. Kf2 { [%csl Gf2][%cal Gg1f2] }
+35... Rb2+ { Forcing check! [%csl Gb2][%cal Gb8b2] } 36. Kg3
+{ [%csl Gg3][%cal Gf2g3] } 36... Qe1+ { Forcing check! [%csl Ge1][%cal Gb1e1] }
+37. Kh3 { [%csl Gh3][%cal Gg3h3] } 37... Qxh4+
+{ Decisive check winning overwhelming material! [%csl Gh4][%cal Ge1h4] } *
+
+
+
+[Event "Chapter 19: Combinations Involving Promotion - Lichess Exercise 14"]
+[Site "https://lichess.org/training/02NZ5"]
+[Date "2026.10.11"]
+[Round "19.64"]
+[White "White to move"]
+[Black "Puzzle #02NZ5"]
+[Result "*"]
+[FEN "4r1k1/1p2q3/n2RP1pp/2p5/1PP1p1p1/P3P3/1Q2B3/1K5n w - - 1 27"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "19"]
+[Section "Lichess Exercises"]
+[PuzzleId "02NZ5"]
+[PuzzleRating "1808"]
+[Difficulty "★★★"]
+[Themes "['advancedPawn', 'advantage', 'kingsideAttack', 'long', 'middlegame']"]
+
+{ Lichess Tactical Exercise #14
+
+Puzzle ID: 02NZ5
+Difficulty Rating: 1808 (★★★)
+Themes: ['advancedPawn', 'advantage', 'kingsideAttack', 'long', 'middlegame']
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gd6,Gd7][%cal Gd6d7] }
+27. Rd7 { [%csl Gd7][%cal Gd6d7] } 27... Qf8 { [%csl Gf8][%cal Ge7f8] } 28. Rf7
+{ [%csl Gf7][%cal Gd7f7] } 28... Qxf7 { [%csl Gf7][%cal Gf8f7] } 29. exf7+
+{ Decisive check winning overwhelming material! [%csl Gf7][%cal Ge6f7] } *
+
+
+
+[Event "Chapter 19: Combinations Involving Promotion - Lichess Exercise 15"]
+[Site "https://lichess.org/training/00FND"]
+[Date "2026.10.11"]
+[Round "19.65"]
+[White "Black to move"]
+[Black "Puzzle #00FND"]
+[Result "*"]
+[FEN "8/1P6/8/7p/3P4/3k1p1P/4p3/4K3 b - - 1 49"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "19"]
+[Section "Lichess Exercises"]
+[PuzzleId "00FND"]
+[PuzzleRating "1828"]
+[Difficulty "★★★"]
+[Themes "['advancedPawn', 'endgame', 'mate', 'mateIn2', 'pawnEndgame', 'short']"]
+
+{ Lichess Tactical Exercise #15
+
+Puzzle ID: 00FND
+Difficulty Rating: 1828 (★★★)
+Themes: ['advancedPawn', 'endgame', 'mate', 'mateIn2', 'pawnEndgame', 'short']
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gd3,Ge3,Re1][%cal Gd3e3] }
+49... Ke3 { [%csl Ge3][%cal Gd3e3] } 50. h4 { [%csl Gh4][%cal Gh3h4] } 50...
+f2# { Checkmate! The king has no escape. [%csl Gf2,Rf2][%cal Gf3f2] } *
+
+
+
+[Event "Chapter 19: Combinations Involving Promotion - Lichess Exercise 16"]
+[Site "https://lichess.org/training/02gjP"]
+[Date "2026.10.11"]
+[Round "19.66"]
+[White "White to move"]
+[Black "Puzzle #02gjP"]
+[Result "*"]
+[FEN "8/7k/1p2p2P/3p1pr1/p4P2/P1P5/1P1nr3/KR5R w - - 0 46"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "19"]
+[Section "Lichess Exercises"]
+[PuzzleId "02gjP"]
+[PuzzleRating "1850"]
+[Difficulty "★★★"]
+[Themes "['advancedPawn', 'crushing', 'endgame', 'exposedKing', 'long', 'master']"]
+
+{ Lichess Tactical Exercise #16
+
+Puzzle ID: 02gjP
+Difficulty Rating: 1850 (★★★)
+Themes: ['advancedPawn', 'crushing', 'endgame', 'exposedKing', 'long', 'master']
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gf4,Gg5][%cal Gf4g5] }
+46. fxg5 { [%csl Gg5][%cal Gf4g5] } 46... Nxb1 { [%csl Gb1][%cal Gd2b1] } 47.
+g6+ { Forcing check! [%csl Gg6][%cal Gg5g6] } 47... Kxg6
+{ [%csl Gg6][%cal Gh7g6] } 48. h7
+{ Winning material and securing a winning position. [%csl Gh7][%cal Gh6h7] } *
+
+
+
+[Event "Chapter 19: Combinations Involving Promotion - Lichess Exercise 17"]
+[Site "https://lichess.org/training/01UyQ"]
+[Date "2026.10.11"]
+[Round "19.67"]
+[White "Black to move"]
+[Black "Puzzle #01UyQ"]
+[Result "*"]
+[FEN "4rR2/3NP1kp/2p3p1/5p2/8/2rp3P/5PP1/4R1K1 b - - 3 34"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "19"]
+[Section "Lichess Exercises"]
+[PuzzleId "01UyQ"]
+[PuzzleRating "1857"]
+[Difficulty "★★★"]
+[Themes "['advancedPawn', 'crushing', 'endgame', 'long', 'pin']"]
+
+{ Lichess Tactical Exercise #17
+
+Puzzle ID: 01UyQ
+Difficulty Rating: 1857 (★★★)
+Themes: ['advancedPawn', 'crushing', 'endgame', 'long', 'pin']
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gd3,Gd2][%cal Gd3d2] }
+34... d2 { [%csl Gd2][%cal Gd3d2] } 35. Rd1 { [%csl Gd1][%cal Ge1d1] } 35...
+Rc1 { [%csl Gc1][%cal Gc3c1] } 36. Kh2 { [%csl Gh2][%cal Gg1h2] } 36... Rxd1
+{ Winning material and securing a winning position. [%csl Gd1][%cal Gc1d1] } *
+
+
+
+[Event "Chapter 19: Combinations Involving Promotion - Lichess Exercise 18"]
+[Site "https://lichess.org/training/00aZ3"]
+[Date "2026.10.11"]
+[Round "19.68"]
+[White "White to move"]
+[Black "Puzzle #00aZ3"]
+[Result "*"]
+[FEN "8/6k1/8/1K1np1p1/P5P1/1B3r2/1PP5/8 w - - 2 37"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "19"]
+[Section "Lichess Exercises"]
+[PuzzleId "00aZ3"]
+[PuzzleRating "2055"]
+[Difficulty "★★★"]
+[Themes "['advancedPawn', 'crushing', 'endgame', 'hangingPiece', 'quietMove', 'veryLong']"]
+
+{ Lichess Tactical Exercise #18
+
+Puzzle ID: 00aZ3
+Difficulty Rating: 2055 (★★★)
+Themes: ['advancedPawn', 'crushing', 'endgame', 'hangingPiece', 'quietMove', 'veryLong']
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Gb3,Gd5][%cal Gb3d5] }
+37. Bxd5 { [%csl Gd5][%cal Gb3d5] } 37... Rf4 { [%csl Gf4][%cal Gf3f4] } 38. a5
+{ [%csl Ga5][%cal Ga4a5] } 38... e4 { [%csl Ge4][%cal Ge5e4] } 39. a6
+{ [%csl Ga6][%cal Ga5a6] } 39... e3 { [%csl Ge3][%cal Ge4e3] } 40. a7
+{ Winning material and securing a winning position. [%csl Ga7][%cal Ga6a7] } *
+
+
+
+[Event "Chapter 19: Combinations Involving Promotion - Lichess Exercise 19"]
+[Site "https://lichess.org/training/00Ac7"]
+[Date "2026.10.11"]
+[Round "19.69"]
+[White "White to move"]
+[Black "Puzzle #00Ac7"]
+[Result "*"]
+[FEN "8/2p1pk1p/Pp4p1/8/2P2P2/p2r2P1/3PR2P/3K4 w - - 0 34"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "19"]
+[Section "Lichess Exercises"]
+[PuzzleId "00Ac7"]
+[PuzzleRating "2125"]
+[Difficulty "★★★"]
+[Themes "['advancedPawn', 'advantage', 'endgame', 'long', 'rookEndgame']"]
+
+{ Lichess Tactical Exercise #19
+
+Puzzle ID: 00Ac7
+Difficulty Rating: 2125 (★★★)
+Themes: ['advancedPawn', 'advantage', 'endgame', 'long', 'rookEndgame']
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Ga6,Ga7][%cal Ga6a7] }
+34. a7 { [%csl Ga7][%cal Ga6a7] } 34... Rd8 { [%csl Gd8][%cal Gd3d8] } 35. Re3
+{ [%csl Ge3][%cal Ge2e3] } 35... a2 { [%csl Ga2][%cal Ga3a2] } 36. Ra3
+{ Winning material and securing a winning position. [%csl Ga3][%cal Ge3a3] } *
+
+
+
+[Event "Chapter 19: Combinations Involving Promotion - Lichess Exercise 20"]
+[Site "https://lichess.org/training/00pWF"]
+[Date "2026.10.11"]
+[Round "19.70"]
+[White "Black to move"]
+[Black "Puzzle #00pWF"]
+[Result "*"]
+[FEN "8/8/p3k3/1p1pP3/5P2/1P3K2/8/8 b - - 1 53"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "19"]
+[Section "Lichess Exercises"]
+[PuzzleId "00pWF"]
+[PuzzleRating "2154"]
+[Difficulty "★★★"]
+[Themes "['advancedPawn', 'crushing', 'endgame', 'pawnEndgame', 'quietMove', 'veryLong']"]
+
+{ Lichess Tactical Exercise #20
+
+Puzzle ID: 00pWF
+Difficulty Rating: 2154 (★★★)
+Themes: ['advancedPawn', 'crushing', 'endgame', 'pawnEndgame', 'quietMove', 'veryLong']
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Ga6,Ga5][%cal Ga6a5] }
+53... a5 { [%csl Ga5][%cal Ga6a5] } 54. Ke3 { [%csl Ge3][%cal Gf3e3] } 54... a4
+{ [%csl Ga4][%cal Ga5a4] } 55. bxa4 { [%csl Ga4][%cal Gb3a4] } 55... bxa4
+{ [%csl Ga4][%cal Gb5a4] } 56. Kd4 { [%csl Gd4][%cal Ge3d4] } 56... a3
+{ [%csl Ga3][%cal Ga4a3] } 57. Kc3 { [%csl Gc3][%cal Gd4c3] } 57... d4+
+{ Forcing check! [%csl Gd4][%cal Gd5d4] } 58. Kxd4 { [%csl Gd4][%cal Gc3d4] }
+58... a2
+{ Winning material and securing a winning position. [%csl Ga2][%cal Ga3a2] } *
+
+
+
+[Event "Chapter 19: Combinations Involving Promotion - Lichess Exercise 21"]
+[Site "https://lichess.org/training/00vZ1"]
+[Date "2026.10.11"]
+[Round "19.71"]
+[White "Black to move"]
+[Black "Puzzle #00vZ1"]
+[Result "*"]
+[FEN "2r3k1/6p1/R3p1r1/8/P2PPp2/2P2P1p/2R3P1/6K1 b - - 0 36"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "19"]
+[Section "Lichess Exercises"]
+[PuzzleId "00vZ1"]
+[PuzzleRating "2244"]
+[Difficulty "★★★"]
+[Themes "['advancedPawn', 'advantage', 'endgame', 'pin', 'quietMove', 'rookEndgame', 'short']"]
+
+{ Lichess Tactical Exercise #21
+
+Puzzle ID: 00vZ1
+Difficulty Rating: 2244 (★★★)
+Themes: ['advancedPawn', 'advantage', 'endgame', 'pin', 'quietMove', 'rookEndgame', 'short']
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gc8,Gb8][%cal Gc8b8] }
+36... Rb8 { [%csl Gb8][%cal Gc8b8] } 37. Kh2 { [%csl Gh2][%cal Gg1h2] } 37...
+hxg2
+{ Winning material and securing a winning position. [%csl Gg2][%cal Gh3g2] } *
+
+
+
+[Event "Chapter 19: Combinations Involving Promotion - Lichess Exercise 22"]
+[Site "https://lichess.org/training/01M2U"]
+[Date "2026.10.11"]
+[Round "19.72"]
+[White "Black to move"]
+[Black "Puzzle #01M2U"]
+[Result "*"]
+[FEN "1k5r/pp4p1/7r/3p2p1/3P2R1/2P1pP1P/PP3b2/K4B1R b - - 1 38"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "19"]
+[Section "Lichess Exercises"]
+[PuzzleId "01M2U"]
+[PuzzleRating "2279"]
+[Difficulty "★★★"]
+[Themes "['advancedPawn', 'advantage', 'endgame', 'long', 'master', 'sacrifice']"]
+
+{ Lichess Tactical Exercise #22
+
+Puzzle ID: 01M2U
+Difficulty Rating: 2279 (★★★)
+Themes: ['advancedPawn', 'advantage', 'endgame', 'long', 'master', 'sacrifice']
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gh6,Gh3][%cal Gh6h3] }
+38... Rxh3 { [%csl Gh3][%cal Gh6h3] } 39. Bxh3 { [%csl Gh3][%cal Gf1h3] } 39...
+e2 { [%csl Ge2][%cal Ge3e2] } 40. Rb1 { [%csl Gb1][%cal Gh1b1] } 40... Rxh3
+{ Winning material and securing a winning position. [%csl Gh3][%cal Gh8h3] } *
+
+
+
+[Event "Chapter 19: Combinations Involving Promotion - Lichess Exercise 23"]
+[Site "https://lichess.org/training/00lex"]
+[Date "2026.10.11"]
+[Round "19.73"]
+[White "White to move"]
+[Black "Puzzle #00lex"]
+[Result "*"]
+[FEN "8/8/8/ppp2kPp/P6P/5K2/8/8 w - - 0 44"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "19"]
+[Section "Lichess Exercises"]
+[PuzzleId "00lex"]
+[PuzzleRating "2362"]
+[Difficulty "★★★"]
+[Themes "['advancedPawn', 'crushing', 'endgame', 'pawnEndgame', 'promotion', 'veryLong']"]
+
+{ Lichess Tactical Exercise #23
+
+Puzzle ID: 00lex
+Difficulty Rating: 2362 (★★★)
+Themes: ['advancedPawn', 'crushing', 'endgame', 'pawnEndgame', 'promotion', 'veryLong']
+To Move: White
+
+Objective: Find the forced tactical sequence! [%csl Ga4,Gb5][%cal Ga4b5] }
+44. axb5 { [%csl Gb5][%cal Ga4b5] } 44... a4 { [%csl Ga4][%cal Ga5a4] } 45. b6
+{ [%csl Gb6][%cal Gb5b6] } 45... a3 { [%csl Ga3][%cal Ga4a3] } 46. b7
+{ [%csl Gb7][%cal Gb6b7] } 46... a2 { [%csl Ga2][%cal Ga3a2] } 47. b8=Q
+{ [%csl Gb8][%cal Gb7b8] } 47... a1=Q { [%csl Ga1][%cal Ga2a1] } 48. Qc8+
+{ Forcing check! [%csl Gc8][%cal Gb8c8] } 48... Kg6 { [%csl Gg6][%cal Gf5g6] }
+49. Qg8+
+{ Decisive check winning overwhelming material! [%csl Gg8][%cal Gc8g8] } *
+
+
+
+[Event "Chapter 19: Combinations Involving Promotion - Lichess Exercise 24"]
+[Site "https://lichess.org/training/02u6i"]
+[Date "2026.10.11"]
+[Round "19.74"]
+[White "Black to move"]
+[Black "Puzzle #02u6i"]
+[Result "*"]
+[FEN "8/1p6/2b5/p2PPk2/4pp2/8/P3KPr1/3Q4 b - - 0 44"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Chapter "19"]
+[Section "Lichess Exercises"]
+[PuzzleId "02u6i"]
+[PuzzleRating "2724"]
+[Difficulty "★★★"]
+[Themes "['advancedPawn', 'crushing', 'defensiveMove', 'endgame', 'pin', 'sacrifice', 'veryLong']"]
+
+{ Lichess Tactical Exercise #24
+
+Puzzle ID: 02u6i
+Difficulty Rating: 2724 (★★★)
+Themes: ['advancedPawn', 'crushing', 'defensiveMove', 'endgame', 'pin', 'sacrifice', 'veryLong']
+To Move: Black
+
+Objective: Find the forced tactical sequence! [%csl Gc6,Gb5][%cal Gc6b5] }
+44... Bb5+ { Forcing check! [%csl Gb5][%cal Gc6b5] } 45. Kd2
+{ [%csl Gd2][%cal Ge2d2] } 45... e3+ { Forcing check! [%csl Ge3][%cal Ge4e3] }
+46. Kc3 { [%csl Gc3][%cal Gd2c3] } 46... exf2 { [%csl Gf2][%cal Ge3f2] } 47.
+Qb1+ { Forcing check! [%csl Gb1][%cal Gd1b1] } 47... Kg5
+{ [%csl Gg5][%cal Gf5g5] } 48. Qxb5 { [%csl Gb5][%cal Gb1b5] } 48... Rg1
+{ Winning material and securing a winning position. [%csl Gg1][%cal Gg2g1] } *
+
+
+
