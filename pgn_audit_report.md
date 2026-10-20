@@ -1028,3 +1028,88 @@ The following 19 positions from Chapter 3 are given purely as tactical diagrams 
 - **Automated PGN Linter (`docs/validate_pgn.py`):** **0 issues across all 5 files.**
 - **Move Legality & Board Consistency:** **100% legal moves verified under `python-chess`.**
 - **Clean Encoding:** UTF-8 verified, zero replacement glyphs.
+
+---
+
+## 🔍 Module 12 Detailed Audit & Editing Report
+
+- **Course:** `yusupov_fundamentals_1` (*Build Up Your Chess 1: The Fundamentals*)
+- **Module:** Module 12: The double attack
+- **Source Chapter:** Chapter 12: The double attack (Book pages 120–128, PDF pages 121–129)
+- **Matching Booklet PDF:** [`Chapter12_The_double_attack.pdf`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/chapters/yusupov_fundamentals_1/Chapter12_The_double_attack/Chapter12_The_double_attack.pdf)
+- **Edited PGN Files:**
+  1. [`chapters/yusupov_fundamentals_1/Chapter12_The_double_attack/Chapter12_The_double_attack.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/chapters/yusupov_fundamentals_1/Chapter12_The_double_attack/Chapter12_The_double_attack.pgn)
+  2. [`PGN Database/yusupov_fundamentals_1/Chapter12_The_double_attack.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/Chapter12_The_double_attack.pgn)
+  3. [`PGN Database/yusupov_fundamentals_1/modules/Chapter12_Theory.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/modules/Chapter12_Theory.pgn)
+  4. [`PGN Database/yusupov_fundamentals_1/modules/Chapter12_Book_Exercises.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/modules/Chapter12_Book_Exercises.pgn)
+  5. [`PGN Database/yusupov_fundamentals_1/modules/Chapter12_Lichess_Exercises.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/modules/Chapter12_Lichess_Exercises.pgn)
+  6. Synchronized master: [`PGN Database/yusupov_fundamentals_1/Complete_Course_All_Chapters.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/Complete_Course_All_Chapters.pgn)
+
+### 1. Games and Exercises Checked
+- **Total games audited:** **45**
+  - **Theory Examples:** 9 (Diagrams 12-1 to 12-9)
+  - **Book Exercises:** 12 (Exercises 12-1 to 12-12)
+  - **Practice Exercises:** 24 (Lichess tactical puzzles 01 to 24)
+
+### 2. Move 1 Reconstruction & Diagram-Only Positions (Rule B)
+- **Diagram Positions & Studies:** All 9 theory examples and 12 book exercises in Chapter 12 are tactical combinations, endgame studies, or middle-game fragments presented as diagrams without preceding opening scores.
+- **Diagram-Only Compliance:** Each game correctly maintains `[SetUp "1"]`, `[FEN "..."]`, and the mandatory starting comment notice: `Position given as a starting diagram.`
+  - **Theory Examples:**
+    - 12-1: T. Petrosian vs. V. Simagin, Moscow 1956 (`5k2/p4r1p/3q4/2p1p1N1/P1P5/8/6QB/7K w - - 0 1`)
+    - 12-2: T. Petrosian vs. V. Simagin (concluded) (`7Q/p4rkp/3q4/2p1q1N1/P1P5/8/8/7K b - - 1 3`)
+    - 12-3: H. Rinck Study 1903 (`6q1/6p1/2k4p/R6B/p7/8/2P3P1/2K5 w - - 0 1`)
+    - 12-4: King Double Attack Defense (`8/8/2k5/8/6K1/8/6pP/4b3 w - - 0 1`)
+    - 12-5: White vs. M. Holzhauer, Altenkirchen 1999 (Part 1) (`r4rk1/1p1qnpp1/p2bbn1p/3p4/3P4/P1N1B1NP/1PBQ1PP1/R4RK1 w - - 0 1`)
+    - 12-6: White vs. M. Holzhauer, Altenkirchen 1999 (Part 2) (`r4rk1/1p1q1p2/p2bbnnQ/3p4/3P1P2/P1N3NP/1PB3P1/R4RK1 b - - 0 3`)
+    - 12-7: White vs. M. Holzhauer, Altenkirchen 1999 (Part 3) (`r3r1k1/1pq2p2/p2bbnnQ/3p1P2/3P4/P1N4P/1PB1N1P1/R4RK1 b - - 0 5`)
+    - 12-8: L. Kubbel Study 1909 (`8/1p6/1k1P4/8/3N4/1P6/8/1b1K4 w - - 0 1`)
+    - 12-9: V. Bagirov vs. Black, Leningrad 1975 (`3r2k1/p1b2ppp/bp3q2/3pN3/P2P1P2/1Q6/1P3RPP/1B4K1 w - - 0 1`)
+  - **Book Exercises:** Exercises 12-1 to 12-12.
+  - **Lichess Exercises:** Practice 01 through 24.
+
+### 3. Moves Hidden in Comments & Mainline Inversion Corrections (Rule A)
+- **Mainline Construction Guarantee:** All exercise textbook solutions are added as the primary continuation:
+  - Ex 12-1: `1...Qb8!` restored as mainline with double attack.
+  - Ex 12-2: `1...f5+! 2.exf6+ Nxf6+!` restored as mainline royal fork.
+  - Ex 12-3: `1...Qxh3+! 2.Kf3 Qf5+ 3.Ke3 Nxc3 4.bxc3 Qe6+` restored as mainline; `2.Kxh3 Nxf2+` branched as sideline.
+  - Ex 12-4: `1.Qc1!` restored as mainline double attack on both rooks.
+  - Ex 12-5: `1...d3! 2.Bxd3 e4!` restored as mainline pawn fork; `3.Bxf6` branched as sideline.
+  - Ex 12-6: `1.Qd4!` restored as mainline triple attack; `1...Qxd4 2.Ne7+ Kh8 3.Rxf8#`, `1...Rxf5`, `1.Qxd5+??`, and `1.e4?` branched as sidelines.
+  - Ex 12-7: `1.Nf6+! Nxf6 2.Bxe5!` restored as mainline; `1...Bxf6` and `2...Qd8` branched as sidelines.
+  - Ex 12-8: `1.Qc5!` restored as mainline; candidate tries `1.Qb4` and `1.Qa3` branched as sidelines.
+  - Ex 12-9: `1.Qa2!! Rxa2 2.Bxc4+` restored as mainline; `1...Rac1` and `1.Qd2` branched as sidelines.
+  - Ex 12-10: `1.Bxe6+! Bxe6 2.Qf8+! Kxf8 3.Nxe6+ Ke7 4.Nxc7 Kd6 5.Ne8+ Ke7 6.Nxg7` restored as mainline.
+  - Ex 12-11: `1.Bxf6! Bxf6 2.Qe4!` restored as mainline; `2.Bxh7+` branched as sideline.
+  - Ex 12-12: `1.Qh8+!` restored as mainline; `1...Kxh8 2.Nxf7+ Kg7 3.Nxg5` branched as sideline.
+- **Interactive Sidelines:** Branched all candidate mistakes and defensive tries into playable RAV trees:
+  - Diag 12-1: `1...Ke7 2.Qxa7+` and `3...Kxh8 4.Nxf7+`.
+  - Diag 12-3: `1...Qxa8 2.Bf3+`, `1...Qe6 2.Ra6+`, `1...Qd5 2.Bf3`, `1...Qc4 2.Rc8+`, `1...Qh7 2.Bg6!! Qxg6 3.Ra6+`, `2...Qxa4 3.Be8+`.
+  - Diag 12-4: `1...g1=Q` (stalemate), `1...g1=R` (stalemate), `1...g1=B`.
+  - Diag 12-5: `2...Bxg3 3.fxg3 Ne4 4.Bxe4 dxe4 5.Qg5+ Kh7 6.d5 Nxd5 7.Rad1 f5 8.Nxd5 Bxd5 9.Rf4`.
+  - Diag 12-6: `3...Rac8 4.f5! Bxg3 5.fxe6 Qxe6 6.Bxg6`, `4...Bd7 5.f5 Ne7 6.Qxf6`.
+  - Diag 12-8: `1.d7? Kc7 2.Kc1 Ba2! 3.Kb2 Bxb3 =`, `1...Ba2 2.Kb2`, `1...Be4 2.d7 Kc7 3.Ne6+`, `1...Bg6 2.d7 Kc7 3.Ne6+`, `1...Bh7 2.d7 Kc7 3.Ne6+`.
+  - Diag 12-9: `1.Bd3`.
+- **Elimination of Hidden Move Notations:** All move references in comments converted into playable moves or neutral descriptive prose.
+
+### 4. Theory Added & Self-Contained Pedagogy (Rules C & D)
+- **Theoretical Fundamentals:** Integrated comprehensive instructional introductions:
+  - Definition of double attack: an attack on two or more pieces with a single move.
+  - Forms: forks (knights, pawns, kings), skewers, and simultaneous attacks against loose pieces.
+  - Double attacks in forcing combinations (three consecutive double attacks in Petrosian vs. Simagin).
+  - Geometric attacks and skewers against the enemy queen (H. Rinck 1903).
+  - King double attacks in the endgame as a drawing resource.
+  - Preparing pawn forks and opening king shelters (Altenkirchen 1999).
+  - Trapping pieces through double attacks (L. Kubbel 1909).
+  - Tactical counter-tricks against double attacks and defending loose units (V. Bagirov vs. Black).
+- **Scoring Rubric:** Attached the 17-point scoring guide and evaluation rubric to Exercise 12.
+- **Visual Board Annotations:** Standardized visual arrows (`%cal`) and highlights (`%csl`).
+
+### 5. Clean Text & Tone (Rule E)
+- Purged all `Chapter 12:` prefixes and forbidden `[Chapter]` tags.
+- Replaced author names: Yusupov replaced with "White" in Diag 12-5, 12-6, 12-7; with "Black" in Diag 12-9 and Ex 12-3.
+- Standardized event headers to `[Event "The Double Attack - Example 01"]`, `[Event "The Double Attack - Exercise 01"]`, and `[Event "The Double Attack - Practice 01"]`.
+
+### 6. Validation Sign-Off
+- **Automated PGN Linter (`docs/validate_pgn.py`):** **0 issues across all 5 files.**
+- **Move Legality & Board Consistency:** **100% legal moves verified under `python-chess`.**
+- **Clean Encoding:** UTF-8 verified, zero replacement glyphs.

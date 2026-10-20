@@ -1,459 +1,594 @@
-[Event "Chapter 12: The Double Attack - Three Consecutive Double Attacks (Part 1)"]
-[Site "Moscow 1956"]
-[Date "2008.??.??"]
+[Event "The Double Attack - Example 01"]
+[Site "Moscow"]
+[Date "1956.??.??"]
 [Round "12.01"]
-[White "T. Petrosian -- V. Simagin"]
-[Black "Theory Example"]
+[White "T. Petrosian"]
+[Black "V. Simagin"]
 [Result "1-0"]
 [FEN "5k2/p4r1p/3q4/2p1p1N1/P1P5/8/6QB/7K w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "12"]
 [Section "Theory"]
 [Topic "Three Consecutive Double Attacks (Part 1)"]
 
-{ T. Petrosian – V. Simagin, Moscow 1956. The start of a combination with three double attacks. }
-1. Qa8+
-{ The queen checks the king and attacks the undefended rook along the rank. }
-1... Kg7 2. Bxe5+ { A fork by the bishop against king and queen! } 2... Qxe5 3.
-Qh8+ { A skewer by the queen forcing the king onto the f7 fork square. } 3...
-Kxh8 4. Nxf7+
-{ The final decisive knight fork winning the queen back with interest! } 1-0
+{ The Double Attack: Three Consecutive Double Attacks.
+Position given as a starting diagram.
+
+An attack on two or more pieces with a single move is called a double attack. The most common form is the fork, but there is also the skewer, where two pieces lie on the same line and the second is attacked through the first.
+
+A double attack is a very important and effective tactic. It often leads to an immediate win of material, because the opponent is not able to fend off several threats simultaneously.
+
+White initiates a brilliant tactical combination featuring three consecutive double attacks. [%csl Gf7,Gf8][%cal a8f8,a8f7] }
+1. Qa8+ $1
+{ The first double attack: checking the black king and simultaneously attacking the unprotected f7-rook! [%csl Gf8,Gf7][%cal a8f8,a8f7] }
+1... Ke7 { Stepping forward into immediate queen checks. } ( 1... Kg7 2. Bxe5+
+$1
+{ The second double attack! A bishop fork simultaneously striking king and queen! [%csl Gg7,Ge5][%cal e5g7,e5d6] }
+2... Qxe5 3. Qh8+ $3
+{ A lethal queen skewer compelling the black king onto the fatal fork square! [%csl Gh8][%cal h8h8] }
+3... Kxh8 4. Nxf7+
+{ The third and final double attack: a royal fork winning the queen back with a knight advantage (+-). }
+) 2. Qxa7+ { White captures the pawn with decisive threats (+-). } 1-0
 
 
 
-[Event "Chapter 12: The Double Attack - Three Consecutive Double Attacks (Part 2)"]
-[Site "Moscow 1956"]
-[Date "2008.??.??"]
+[Event "The Double Attack - Example 02"]
+[Site "Moscow"]
+[Date "1956.??.??"]
 [Round "12.02"]
-[White "T. Petrosian -- V. Simagin"]
-[Black "Theory Example"]
+[White "T. Petrosian"]
+[Black "V. Simagin"]
 [Result "1-0"]
 [FEN "7Q/p4rkp/3q4/2p1q1N1/P1P5/8/8/7K b - - 1 3"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "12"]
 [Section "Theory"]
 [Topic "Three Consecutive Double Attacks (Part 2)"]
 
-{ This position illustrates the queen skewer setting up the final knight fork. }
-3... Kxh8 4. Nxf7+ { The knight delivers a lethal royal fork. } 4... Kg7 5.
-Nxe5 { White emerges a knight ahead in a winning endgame. } 1-0
+{ The Decisive Fork: Moscow 1956.
+Position given as a starting diagram.
+
+This position illustrates the skewer setting up the final knight fork. [%csl Gf7,Ge5,Gh8][%cal g5f7,f7h8,f7e5] }
+3... Kxh8 { Forced capture of the checking queen. } 4. Nxf7+ $1
+{ The third and final double attack: a royal fork against the king and queen! [%csl Gh8,Ge5][%cal f7h8,f7e5] }
+4... Kg7 5. Nxe5
+{ White emerges a full knight ahead in a completely winning endgame (+-). } 1-0
 
 
 
-[Event "Chapter 12: The Double Attack - Geometric Attacks Against the Queen"]
-[Site "Study 1903"]
-[Date "2008.??.??"]
+[Event "The Double Attack - Example 03"]
+[Site "Study"]
+[Date "1903.??.??"]
 [Round "12.03"]
 [White "H. Rinck"]
-[Black "Theory Example"]
+[Black "Study"]
 [Result "1-0"]
 [FEN "6q1/6p1/2k4p/R6B/p7/8/2P3P1/2K5 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "12"]
 [Section "Theory"]
 [Topic "Geometric Attacks Against the Queen"]
 
-{ H. Rinck, 1903. White wins the opposing queen by a startling array of double attacks and skewers. }
-1. Ra8 Qxa8 ( 1... Qa2 2. Rxa4 Qxa4 ( 2... Qg8 3. Ra8 Qh7 4. Bg6
-{ A brilliant decoy double attack. } 4... Qxg6 5. Ra6+
-{ The final skewer wins the black queen! } ) 3. Be8+
-{ Again skewers the king and queen. } ) 2. Bf3+ { Skewers the king and queen. }
-1-0
+{ Geometric Attacks Against the Queen: H. Rinck 1903.
+Position given as a starting diagram.
+
+Because of the queen's vast power, it is also vulnerable to geometric double attacks and skewers whenever it lacks comfortable retreat squares. White wins the opposing queen by a startling array of skewers and double attacks. [%csl Gg8,Gc6][%cal a5a8,a8c8] }
+1. Ra8 $3 { Setting up geometric traps against the black queen! [%cal a5a8] }
+1... Qxa8 { Capturing the rook allows an immediate skewer. } ( 1... Qe6 2. Ra6+
+$1 { Horizontal skewer winning the queen (+-). } ) ( 1... Qd5 2. Bf3
+{ Pinning and winning the queen (+-). } ) ( 1... Qc4 2. Rc8+ $1
+{ Skewer winning the queen (+-). } ) ( 1... Qh7 2. Bg6 { Decoy deflection! }
+2... Qxg6 3. Ra6+ { Winning the queen (+-). } ) ( 1... Qa2
+{ The only square not immediately losing to a skewer. } 2. Rxa4 $1
+{ Clearing the 4th rank and setting up further traps. } 2... Qxa4 ( 2... Qg8 3.
+Ra8 { Pursuing the trapped queen. } 3... Qh7 4. Bg6 $3
+{ A brilliant decoy double attack deflecting the queen! [%cal h5g6] } 4... Qxg6
+5. Ra6+ $1 { The final skewer wins the black queen and the game (+-). } ) 3.
+Be8+ $1 { Skewering the king and queen (+-). } ) 2. Bf3+ $1
+{ Diagonal skewer winning the queen (+-). } 1-0
 
 
 
-[Event "Chapter 12: The Double Attack - King Double Attack Defense"]
+[Event "The Double Attack - Example 04"]
 [Site "Theoretical Study"]
 [Date "2008.??.??"]
 [Round "12.04"]
-[White "Theoretical Study"]
-[Black "Theory Example"]
+[White "White"]
+[Black "Theoretical Study"]
 [Result "1/2-1/2"]
 [FEN "8/8/2k5/8/6K1/8/6pP/4b3 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "12"]
 [Section "Theory"]
 [Topic "King Double Attack Defense"]
 
-{ White to move secures a draw through king activity and double attack. } 1.
-Kh3 g1=Q { Stalemate! } ( 1... g1=N+
+{ King Double Attack Defense: Theoretical Study.
+Position given as a starting diagram.
+
+Even the king can execute a saving double attack in the endgame! White to move secures a draw through king activity and a double attack. [%csl Gg4,Ge1,Gg1][%cal g4h3,h3g2] }
+1. Kh3 $1 { White aims for stalemate defenses! [%cal g4h3] } 1... g1=Q
+{ Stalemate! The white king has no legal moves (=). } ( 1... g1=R
+{ Stalemate (=). } ) ( 1... g1=B 2. Kg2
+{ Two opposite-coloured bishops lead only to an easy theoretical draw (=). } )
+( 1... g1=N+ $1
 { Underpromotion to knight is the only try to avoid stalemate. } 2. Kg2 Ne2 3.
-Kf1 { A double attack by the king on both minor pieces forces a draw. } )
-1/2-1/2
+Kf1 $1
+{ A double attack by the king against both minor pieces simultaneously! Black cannot protect both, securing the draw (=). [%csl Ge2,Ge1][%cal f1e2,f1e1] }
+) 1/2-1/2
 
 
 
-[Event "Chapter 12: The Double Attack - Attack on the Castled King (Part 1)"]
-[Site "Altenkirchen 1999"]
-[Date "2008.??.??"]
+[Event "The Double Attack - Example 05"]
+[Site "Altenkirchen"]
+[Date "1999.??.??"]
 [Round "12.05"]
-[White "A. Yusupov -- M. Holzhauer"]
-[Black "Theory Example"]
+[White "White"]
+[Black "M. Holzhauer"]
 [Result "1-0"]
 [FEN "r4rk1/1p1qnpp1/p2bbn1p/3p4/3P4/P1N1B1NP/1PBQ1PP1/R4RK1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "12"]
 [Section "Theory"]
 [Topic "Attack on the Castled King (Part 1)"]
 
-{ A double attack often forms part of a combination to rip open the opponent's castled position. }
-1. Bxh6 { A standard sacrifice to shatter Black's kingside pawns. } 1... gxh6
-2. Qxh6 Ng6 3. f4 { Preparing the decisive central pawn fork. } 1-0
+{ Attack on the Castled King: Altenkirchen 1999.
+Position given as a starting diagram.
+
+A double attack often forms part of a combination. White initiates a standard sacrifice designed to break open the castled position. [%csl Gh6,Gg7][%cal e3h6,d2h6] }
+1. Bxh6 $1
+{ A standard sacrifice designed to break open the castled position. [%cal e3h6] }
+1... gxh6 ( 1... gxh6 2. Qxh6 Ng6 3. f4 $1
+{ An important move preparing the threat of a pawn fork with f4-f5! [%csl Gf5][%cal f4f5] }
+) 2. Qxh6 Bxg3 3. fxg3 Ne4 4. Bxe4 dxe4 5. Qg5+ Kh7 6. d5 Nxd5 7. Rad1 f5 8.
+Nxd5 Bxd5 9. Rf4 { White's attack breaks through (+-). } 1-0
 
 
 
-[Event "Chapter 12: The Double Attack - Attack on the Castled King (Part 2)"]
-[Site "Altenkirchen 1999"]
-[Date "2008.??.??"]
+[Event "The Double Attack - Example 06"]
+[Site "Altenkirchen"]
+[Date "1999.??.??"]
 [Round "12.06"]
-[White "A. Yusupov -- M. Holzhauer"]
-[Black "Theory Example"]
+[White "White"]
+[Black "M. Holzhauer"]
 [Result "1-0"]
-[FEN "r4rk1/1p1q1p2/p2bbn1Q/3p4/3P1P2/P1N1B1NP/1PB3P1/R4RK1 b - - 0 3"]
+[FEN "r4rk1/1p1q1p2/p2bbnnQ/3p4/3P1P2/P1N3NP/1PB3P1/R4RK1 b - - 0 3"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "12"]
 [Section "Theory"]
 [Topic "Attack on the Castled King (Part 2)"]
 
-{ White prepares the central pawn advance to fork the bishop and knight. } 3...
-Qc7 4. Nge2 { Preventing Black's counter-resource ...Bf4. } 4... Rfe8 5. f5
-{ The pawn fork arrives with crushing force! } 1-0
+{ Preparing the Pawn Fork: Altenkirchen 1999.
+Position given as a starting diagram.
+
+White prepares the central pawn advance to fork the bishop and knight. Pawns are the most efficient forkers in chess: because pawns cost only one point, a pawn fork against two enemy minor pieces is almost invariably decisive. [%csl Ge6,Gg6,Gf5][%cal f4f5] }
+3... Rac8 ( 3... Qc7 4. Nge2 $1
+{ Precise preparation: preventing Black's counter-resource with the bishop check on f4 before executing the fork! }
+4... Bd7 ( 4... Rfe8 5. f5 $1
+{ The pawn fork arrives with crushing force, attacking the e6-bishop and g6-knight simultaneously (+-)! [%csl Ge6,Gg6][%cal f5e6,f5g6] }
+) 5. f5 Ne7 6. Qxf6 { White wins decisive material (+-). } ) 4. f5 Bxg3 5. fxe6
+Qxe6 6. Bxg6 { White wins (+-). } 1-0
 
 
 
-[Event "Chapter 12: The Double Attack - Attack on the Castled King (Part 3)"]
-[Site "Altenkirchen 1999"]
-[Date "2008.??.??"]
+[Event "The Double Attack - Example 07"]
+[Site "Altenkirchen"]
+[Date "1999.??.??"]
 [Round "12.07"]
-[White "A. Yusupov -- M. Holzhauer"]
-[Black "Theory Example"]
+[White "White"]
+[Black "M. Holzhauer"]
 [Result "1-0"]
 [FEN "r3r1k1/1pq2p2/p2bbnnQ/3p1P2/3P4/P1N4P/1PB1N1P1/R4RK1 b - - 0 5"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "12"]
 [Section "Theory"]
 [Topic "Attack on the Castled King (Part 3)"]
 
-{ The fork on f5 breaks all resistance. } 5... Bf8 6. Qg5 Nh7 7. Qd2 Nh4 8.
-fxe6 { White wins a full piece and the game. } 1-0
+{ Converting the Pawn Fork: Altenkirchen 1999.
+Position given as a starting diagram.
+
+The pawn fork on f5 breaks all resistance. White converts the material advantage. [%csl Ge6,Gg6][%cal f5e6,f5g6] }
+5... Bf8 6. Qg5 Nh7 7. Qd2 Nh4 8. fxe6 $1
+{ White wins a full minor piece and maintains a decisive attack (+-). } 1-0
 
 
 
-[Event "Chapter 12: The Double Attack - Trapping with Double Attacks"]
-[Site "Study 1909"]
-[Date "2008.??.??"]
+[Event "The Double Attack - Example 08"]
+[Site "Study"]
+[Date "1909.??.??"]
 [Round "12.08"]
 [White "L. Kubbel"]
-[Black "Theory Example"]
+[Black "Study"]
 [Result "1-0"]
 [FEN "8/1p6/1k1P4/8/3N4/1P6/8/1b1K4 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "12"]
 [Section "Theory"]
 [Topic "Trapping with Double Attacks"]
 
-{ A double attack is particularly effective if one target is the king. } 1. Kc1
-Bd3 2. d7 Kc7 3. Ne6+ Kxd7 4. Nc5+
-{ The knight fork captures the bishop on d3. } 1-0
+{ Trapping with Double Attacks: L. Kubbel 1909.
+Position given as a starting diagram.
+
+A double attack is particularly effective if one of the pieces under attack is the king. After White's first move, the black bishop cannot find a safe square on the diagonal and becomes the inevitable victim of a double attack. [%csl Gb1,Gb6][%cal d1c1,d4c6] }
+1. Kc1 $1
+{ After this quiet king move, the bishop has no safe square on the diagonal! [%cal d1c1] }
+( 1. d7 { Premature pawn push lets Black escape. } 1... Kc7 2. Kc1 Ba2 3. Kb2
+Bxb3 { Black holds the draw (=). } ) 1... Ba2 ( 1... Be4 2. d7 Kc7 3. Ne6+ Kxd7
+4. Nc5+ { Fork winning the bishop (+-). } ) ( 1... Bg6 2. d7 Kc7 3. Ne6+ Kxd7
+4. Nf8+ { Fork winning the bishop (+-). } ) ( 1... Bh7 2. d7 Kc7 3. Ne6+ Kxd7
+4. Nf8+ { Fork winning the bishop (+-). } ) ( 1... Bd3 2. d7 Kc7 3. Ne6+ Kxd7
+4. Nc5+ $1
+{ The royal knight fork captures the bishop on d3 (+-)! [%csl Gd7,Gd3][%cal c5d7,c5d3] }
+) 2. Kb2 { Trapping the bishop on the edge (+-). } 1-0
 
 
 
-[Event "Chapter 12: The Double Attack - Tactical Counter-Tricks"]
-[Site "Leningrad 1975"]
-[Date "2008.??.??"]
+[Event "The Double Attack - Example 09"]
+[Site "Leningrad"]
+[Date "1975.??.??"]
 [Round "12.09"]
-[White "V. Bagirov -- A. Yusupov"]
-[Black "Theory Example"]
+[White "V. Bagirov"]
+[Black "Black"]
 [Result "0-1"]
 [FEN "3r2k1/p1b2ppp/bp3q2/3pN3/P2P1P2/1Q6/1P3RPP/1B4K1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "12"]
 [Section "Theory"]
 [Topic "Tactical Counter-Tricks"]
 
-{ Double attacks are dangerous, but tactical resources can neutralize them. }
-1. Qc2 { White attacks the bishop on c7 and pawn on h7. } 1... g6
-{ Black parries the mate and prepares a back-rank tactical counter-strike. } 2.
-Qxc7 Rc8 { Attacking the queen and threatening Rc1#. } 3. Qxa7 Rc1+
-{ White loses the rook and the game. } 0-1
+{ Tactical Counter-Tricks: Leningrad 1975.
+Position given as a starting diagram.
+
+Double attacks are dangerous, but they do not always win by default! Before launching a double attack, ensure your opponent does not possess a stronger counter-strike.
+
+To protect yourself against double attacks by your opponent, try not to leave any pieces unprotected. Opposing pieces which have no defenders are the natural targets for double attacks! [%csl Gc7,Gh7][%cal b3c2,c2h7,c2c7] }
+1. Qc2
+{ A double attack on the c7-bishop and the h7-pawn, but Black parries with a devastating tactical counter-blow! [%csl Gc7,Gh7][%cal c2c7,c2h7] }
+( 1. Bd3 { Simple and sound, preserving equality (=). } ) 1... g6 $1
+{ Parrying the checkmate threat on h7 and setting up a counter-attack on the c-file! [%csl Gh7] }
+2. Qxc7 { White falls into the tactical trap. } 2... Rc8 $1
+{ Attacking the queen and exploiting the undefended white back rank! [%csl Gc1][%cal c8c1] }
+3. Qxa7 Rc1+ $1 { White loses a full rook and resigns (-+). [%cal c8c1] } 0-1
 
 
 
-[Event "Exercise 12-1: A. Chernin -- I. Stohl"]
-[Site "Hungarian Team Ch 1997"]
-[Date "2008.??.??"]
-[Round "12.E01"]
-[White "A. Chernin -- I. Stohl"]
-[Black "Exercise (1 point)"]
+[Event "The Double Attack - Exercise 01"]
+[Site "Hungarian Team Ch"]
+[Date "1997.??.??"]
+[Round "12.10"]
+[White "Black to move"]
+[Black "Exercise 12-01"]
 [Result "0-1"]
 [FEN "4B1k1/5p1p/5pp1/p2Pn3/3QP3/7P/5PPK/1q6 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "12"]
 [Section "Book Exercises"]
-[Topic "Exercise 12-1"]
+[Difficulty "★"]
+[Points "1"]
 
-{ Exercise 12-1 (1 point). Black to move. Find the double attack threat! } 1...
-Qb8 { 1 point. Black creates decisive threats of discovered checks (-+). } 0-1
+{ EXERCISE 12-1 (1 point)
+Position given as a starting diagram.
 
-
-
-[Event "Exercise 12-2: E. Hansen -- A. Nimzowitsch"]
-[Site "Copenhagen 1928"]
-[Date "2008.??.??"]
-[Round "12.E02"]
-[White "E. Hansen -- A. Nimzowitsch"]
-[Black "Exercise (1 point)"]
-[Result "0-1"]
-[FEN "8/B3kppp/4p3/3nP3/4RPK1/P1r5/7P/8 b - - 0 1"]
-[SetUp "1"]
-[Annotator "Chess Analysis"]
-[Chapter "12"]
-[Section "Book Exercises"]
-[Topic "Exercise 12-2"]
-
-{ Exercise 12-2 (1 point). Black to move. Win material with a double attack! }
-1... f5+ 2. exf6+ Nxf6+ { 1 point. The knight fork wins the rook on e4 (-+). }
+Black to move and win.
+Target: Find the double attack threat! }
+1... Qb8 $1
+{ A decisive double attack on the e8-bishop and threatening discovered check along the diagonal! (1 point). [%csl Ge8,Gh2][%cal b1e8,b1h7] }
 0-1
 
 
 
-[Event "Exercise 12-3: M. Gurevich -- A. Yusupov"]
-[Site "Moscow 1988"]
-[Date "2008.??.??"]
-[Round "12.E03"]
-[White "M. Gurevich -- A. Yusupov"]
-[Black "Exercise (1 point)"]
+[Event "The Double Attack - Exercise 02"]
+[Site "Copenhagen"]
+[Date "1928.??.??"]
+[Round "12.11"]
+[White "Black to move"]
+[Black "Exercise 12-02"]
+[Result "0-1"]
+[FEN "8/B3kppp/4p3/3nP3/4RPK1/P1r5/7P/8 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Difficulty "★"]
+[Points "1"]
+
+{ EXERCISE 12-2 (1 point)
+Position given as a starting diagram.
+
+Black to move and win.
+Target: Win material with a double attack! }
+1... f5+ $1
+{ Deflecting the white e-pawn to clear the f6-square! (1 point). [%cal f7f5] }
+2. exf6+ Nxf6+ $1
+{ The royal knight fork simultaneously attacks the white king and the unprotected e4-rook (-+)! [%csl Gg4,Ge4][%cal f6g4,f6e4] }
+0-1
+
+
+
+[Event "The Double Attack - Exercise 03"]
+[Site "Moscow"]
+[Date "1988.??.??"]
+[Round "12.12"]
+[White "Black to move"]
+[Black "Exercise 12-03"]
 [Result "0-1"]
 [FEN "6k1/p4p2/1p1bq1p1/2p5/4n3/2BQ2PP/PP1N1PK1/8 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "12"]
 [Section "Book Exercises"]
-[Topic "Exercise 12-3"]
+[Difficulty "★"]
+[Points "1"]
 
-{ Exercise 12-3 (1 point). Black to move. Spot the tactical blow! } 1... Qxh3+
-{ 1 point. A brilliant queen sacrifice exploiting a subsequent knight fork. }
+{ EXERCISE 12-3 (1 point)
+Position given as a starting diagram.
+
+Black to move and win.
+Target: Spot the tactical blow! }
+1... Qxh3+ $3
+{ A brilliant queen sacrifice setting up a decisive knight fork! (1 point). [%csl Gh3][%cal e6h3] }
 2. Kxh3 ( 2. Kf3 Qf5+ 3. Ke3 Nxc3 4. bxc3 Qe6+
 { Black remains a healthy pawn ahead with a dominating queen (-+). } ) 2...
-Nxf2+ { The knight fork recovers the queen with an extra piece (-+). } 0-1
+Nxf2+
+{ The knight fork recovers the queen with an extra piece (-+). [%csl Gh3,Gd3][%cal f2h3,f2d3] }
+0-1
 
 
 
-[Event "Exercise 12-4: M. Wahls -- E. Rozentalis"]
-[Site "Bundesliga 1992"]
-[Date "2008.??.??"]
-[Round "12.E04"]
-[White "M. Wahls -- E. Rozentalis"]
-[Black "Exercise (1 point)"]
+[Event "The Double Attack - Exercise 04"]
+[Site "Bundesliga"]
+[Date "1992.??.??"]
+[Round "12.13"]
+[White "White to move"]
+[Black "Exercise 12-04"]
 [Result "1-0"]
 [FEN "1n1q2k1/5p1p/1p4p1/1B1PN3/2QP1r2/r7/P4PP1/5RK1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "12"]
 [Section "Book Exercises"]
-[Topic "Exercise 12-4"]
+[Difficulty "★"]
+[Points "1"]
 
-{ Exercise 12-4 (1 point). White to move. Double attack the loose pieces! } 1.
-Qc1
-{ 1 point. White initiates a decisive double attack against both undefended rooks (+-). }
+{ EXERCISE 12-4 (1 point)
+Position given as a starting diagram.
+
+White to move and win.
+Target: Double attack the loose pieces! }
+1. Qc1 $1
+{ A double attack targeting both the undefended a3-rook and the unprotected f4-rook! (1 point). [%csl Ga3,Gf4][%cal c1a3,c1f4] }
 1-0
 
 
 
-[Event "Exercise 12-5: J. Pinter -- H. Hurme"]
-[Site "Helsinki 1983"]
-[Date "2008.??.??"]
-[Round "12.E05"]
-[White "J. Pinter -- H. Hurme"]
-[Black "Exercise (1 point)"]
+[Event "The Double Attack - Exercise 05"]
+[Site "Helsinki"]
+[Date "1983.??.??"]
+[Round "12.14"]
+[White "Black to move"]
+[Black "Exercise 12-05"]
 [Result "0-1"]
 [FEN "r1b1r1k1/pp2qppp/2n2n2/4p1B1/2Pp4/P3PN2/1PQ1BPPP/3RK2R b K - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "12"]
 [Section "Book Exercises"]
-[Topic "Exercise 12-5"]
+[Difficulty "★"]
+[Points "1"]
 
-{ Exercise 12-5 (1 point). Black to move. Create a pawn fork! } 1... d3 2. Bxd3
-e4 { 1 point. The pawn fork wins a minor piece. } 3. Bxf6 ( 3. Be2 exf3 4. gxf3
-Qe5 5. f4 Qa5+ { Black maintains a decisive material advantage (-+). } ) 3...
-exd3 { Eliminating the queen first before retaking on f6 (-+). } 0-1
+{ EXERCISE 12-5 (1 point)
+Position given as a starting diagram.
+
+Black to move and win.
+Target: Create a pawn fork! }
+1... d3 $1
+{ Deflecting the white bishop to set up the central pawn fork! (1 point). [%cal d4d3] }
+2. Bxd3 e4 $1
+{ The pawn fork simultaneously attacks the d3-bishop and the f3-knight, winning a piece (-+)! [%csl Gd3,Gf3][%cal e4d3,e4f3] }
+3. Bxf6 ( 3. Be2 exf3 4. gxf3 Qe5 5. f4 Qa5+
+{ Black maintains a decisive material advantage (-+). } ) 3... exd3
+{ Eliminating the white queen first before recapturing on f6 (-+). } 0-1
 
 
 
-[Event "Exercise 12-6: B. Jansson -- K. Pytel"]
-[Site "Stockholm 1975"]
-[Date "2008.??.??"]
-[Round "12.E06"]
-[White "B. Jansson -- K. Pytel"]
-[Black "Exercise (2 points)"]
+[Event "The Double Attack - Exercise 06"]
+[Site "Stockholm"]
+[Date "1975.??.??"]
+[Round "12.15"]
+[White "White to move"]
+[Black "Exercise 12-06"]
 [Result "1-0"]
 [FEN "5rk1/6pp/8/p1qp1N2/1p4n1/1P4P1/P3P2P/3Q1R1K w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "12"]
 [Section "Book Exercises"]
-[Topic "Exercise 12-6"]
+[Difficulty "★★"]
+[Points "2"]
 
-{ Exercise 12-6 (2 points). White to move. Find the geometric triple attack! }
-1. Qd4
-{ 2 points. A lethal triple attack creating simultaneous threats against the queen, the knight, and the opposing king. }
-( 1. Qxd5+ { Blunder! White exposes their own king to check. } 1... Qxd5+
-{ Black wins the queen with check (-+). } ) ( 1. e4 { Inaccurate move. } 1...
-Nf2+ { Black forks king and queen (-+). } ) 1... Qxd4 ( 1... Rxf5 2. Qxc5 Rxf1+
-3. Kg2 Rf2+ 4. Kg1 { White emerges with a decisive material advantage (+-). } )
-2. Ne7+ Kh8 3. Rxf8# { Checkmate on the back rank! } 1-0
+{ EXERCISE 12-6 (2 points)
+Position given as a starting diagram.
+
+White to move and win.
+Target: Find the geometric triple attack! }
+1. Qd4 $1
+{ A devastating triple attack creating simultaneous threats against queen, knight, and king! (2 points). [%csl Gc5,Gg4,Gg7][%cal d4c5,d4g4,d4g7] }
+( 1. Qxd5+ { Blunder! Exposing the white king to a lethal counter-check. } 1...
+Qxd5+ { Black wins the queen with check (-+). } ) ( 1. e4 { Inaccurate move. }
+1... Nf2+ { Black forks king and queen (-+). } ) 1... Qxd4 ( 1... Rxf5 2. Qxc5
+Rxf1+ 3. Kg2 Rf2+ 4. Kg1
+{ White emerges with a decisive material advantage (+-). } ) 2. Ne7+ Kh8 3.
+Rxf8# { Back-rank checkmate! } 1-0
 
 
 
-[Event "Exercise 12-7: G. Szamoskozi -- K. Nagyroczei"]
-[Site "Budapest 2001"]
-[Date "2008.??.??"]
-[Round "12.E07"]
-[White "G. Szamoskozi -- K. Nagyroczei"]
-[Black "Exercise (1 point)"]
+[Event "The Double Attack - Exercise 07"]
+[Site "Budapest"]
+[Date "2001.??.??"]
+[Round "12.16"]
+[White "White to move"]
+[Black "Exercise 12-07"]
 [Result "1-0"]
 [FEN "1rb1k1nr/p1qp1p1p/2p1p1p1/4b3/2B1NB2/8/PPP1QPPP/R4RK1 w k - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "12"]
 [Section "Book Exercises"]
-[Topic "Exercise 12-7"]
+[Difficulty "★"]
+[Points "1"]
 
-{ Exercise 12-7 (1 point). White to move. Unleash tactical double threats! } 1.
-Nf6+ Bxf6 ( 1... Nxf6 2. Bxe5
-{ 1 point. Double attack against queen and rook. } 2... Qd8 ( 2... d6 3. Bxf6
-{ White wins a full piece (+-). } ) 3. Bxb8 { Nets White a rook (+-). } ) 2.
-Bxc7 { Winning the black queen (+-). } 1-0
+{ EXERCISE 12-7 (1 point)
+Position given as a starting diagram.
+
+White to move and win.
+Target: Unleash tactical double threats! }
+1. Nf6+ $1 { Deflecting the defender! (1 point). [%cal e4f6] } 1... Bxf6 ( 1...
+Nxf6 2. Bxe5 $1
+{ A double attack against the c7-queen and the b8-rook! [%csl Gc7,Gb8][%cal e5c7,e5b8] }
+2... Qd8 ( 2... d6 3. Bxf6 { White wins a full minor piece (+-). } ) 3. Bxb8
+{ Nets White a rook (+-). } ) 2. Bxc7 { Winning the black queen (+-). } 1-0
 
 
 
-[Event "Exercise 12-8: M. Chigorin -- D. Janowski"]
-[Site "Paris 1900"]
-[Date "2008.??.??"]
-[Round "12.E08"]
-[White "M. Chigorin -- D. Janowski"]
-[Black "Exercise (2 points)"]
+[Event "The Double Attack - Exercise 08"]
+[Site "Paris"]
+[Date "1900.??.??"]
+[Round "12.17"]
+[White "White to move"]
+[Black "Exercise 12-08"]
 [Result "1-0"]
 [FEN "3R4/pp3pkp/2p1rpq1/5b2/8/2Q3N1/PPP3PP/6K1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "12"]
 [Section "Book Exercises"]
-[Topic "Exercise 12-8"]
+[Difficulty "★★"]
+[Points "2"]
 
-{ Exercise 12-8 (2 points). White to move. Find the decisive double attack! }
-1. Qc5
-{ 2 points. A decisive double attack threatening both the bishop and checkmate on the back rank (+-). }
-( 1. Qb4
-{ 1 point. Attacking the queenside pawn rather than the bishop, though less direct. }
-) ( 1. Qa3
-{ 1 point. Attacking the a-pawn, but targeting stronger enemy pieces directly is superior. }
+{ EXERCISE 12-8 (2 points)
+Position given as a starting diagram.
+
+White to move and win.
+Target: Find the decisive double attack! }
+1. Qc5 $1
+{ A lethal double attack threatening both the f5-bishop and checkmate on f8! (2 points). [%csl Gf5,Gf8][%cal c5f5,c5f8] }
+( 1. Qb4 { Attacking a queenside pawn rather than the bishop gives 1 point. } )
+( 1. Qa3
+{ Attacking the a-pawn gives 1 point. Targeting stronger pieces directly is superior. }
 ) 1-0
 
 
 
-[Event "Exercise 12-9: T. Paehtz -- Fernandez"]
-[Site "Albena 1989"]
-[Date "2008.??.??"]
-[Round "12.E09"]
-[White "T. Paehtz -- Fernandez"]
-[Black "Exercise (2 points)"]
+[Event "The Double Attack - Exercise 09"]
+[Site "Albena"]
+[Date "1989.??.??"]
+[Round "12.18"]
+[White "White to move"]
+[Black "Exercise 12-09"]
 [Result "1-0"]
 [FEN "6k1/1b4pp/1B3p2/4p3/1Pr5/5P2/5QPP/r4BK1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "12"]
 [Section "Book Exercises"]
-[Topic "Exercise 12-9"]
+[Difficulty "★★"]
+[Points "2"]
 
-{ Exercise 12-9 (2 points). White to move. Defend the back rank with a pin and fork! }
-1. Qa2
-{ 2 points. Pinning the rook along the diagonal to neutralize back-rank threats. }
-( 1. Qd2
-{ 1 point. Intending queen penetration, but allowing defensive counterplay. } )
-1... Rc1 ( 1... Rxa2 2. Bxc4+
-{ White wins the rook with a decisive bishop fork (+-). } ) 2. Qxc4+
-{ White trades into a completely winning endgame (+-). } 1-0
+{ EXERCISE 12-9 (2 points)
+Position given as a starting diagram.
+
+White to move and win.
+Target: Defend the back rank with a pin and fork! }
+1. Qa2 $3
+{ Pinning the rook along the a2-g8 diagonal to neutralize back-rank threats! (2 points). [%csl Gc4,Gg8][%cal a2g8] }
+( 1. Qd2 { Intending queen penetration gives 1 point, though less precise. } )
+1... Rc1 ( 1... Rxa2 2. Bxc4+ $1
+{ White wins the rook with a decisive bishop fork (+-)! [%csl Ga2,Gg8][%cal c4g8,c4a2] }
+) 2. Qxc4+ { White trades into a completely winning endgame (+-). } 1-0
 
 
 
-[Event "Exercise 12-10: Y. Seirawan -- B. Kogan"]
-[Site "Philadelphia 1986"]
-[Date "2008.??.??"]
-[Round "12.E10"]
-[White "Y. Seirawan -- B. Kogan"]
-[Black "Exercise (2 points)"]
+[Event "The Double Attack - Exercise 10"]
+[Site "Philadelphia"]
+[Date "1986.??.??"]
+[Round "12.19"]
+[White "White to move"]
+[Black "Exercise 12-10"]
 [Result "1-0"]
 [FEN "1n6/2qb1kp1/1p2pp1p/1P1p4/1Q1P1N2/4P1PB/5P1P/6K1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "12"]
 [Section "Book Exercises"]
-[Topic "Exercise 12-10"]
+[Difficulty "★★"]
+[Points "2"]
 
-{ Exercise 12-10 (2 points). White to move. Break through with a combination! }
-1. Bxe6+ { 2 points. Shattering Black's defense. } 1... Bxe6 2. Qf8+ Kxf8 3.
-Nxe6+ Ke7 4. Nxc7 Kd6 5. Ne8+ Ke7 6. Nxg7
+{ EXERCISE 12-10 (2 points)
+Position given as a starting diagram.
+
+White to move and win.
+Target: Break through with a combination! }
+1. Bxe6+ $1 { Shattering the defensive barrier! (2 points). [%cal h3e6] } 1...
+Bxe6 2. Qf8+ $3
+{ The queen sacrifice deflecting the black king onto the fork square! [%cal b4f8] }
+2... Kxf8 3. Nxe6+ $1
+{ The royal knight fork recovers the queen with interest! [%csl Gf8,Gc7][%cal e6f8,e6c7] }
+3... Ke7 4. Nxc7 Kd6 5. Ne8+ Ke7 6. Nxg7
 { White emerges two pawns ahead in a completely winning endgame (+-). } 1-0
 
 
 
-[Event "Exercise 12-11: French Defence Combination"]
-[Site "Analysis"]
+[Event "The Double Attack - Exercise 11"]
+[Site "Theoretical Study"]
 [Date "2008.??.??"]
-[Round "12.E11"]
-[White "French Defence Combination"]
-[Black "Exercise (2 points)"]
+[Round "12.20"]
+[White "White to move"]
+[Black "Exercise 12-11"]
 [Result "1-0"]
 [FEN "r1bq1rk1/p1p1bppp/1p2pn2/6B1/3P4/3B1N2/PPP1QPPP/R3K2R w KQ - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "12"]
 [Section "Book Exercises"]
-[Topic "Exercise 12-11"]
+[Difficulty "★★"]
+[Points "2"]
 
-{ Exercise 12-11 (2 points). White to move. Launch the double attack! } 1. Bxf6
-Bxf6 2. Qe4
-{ 2 points. A decisive double attack creating dual threats against h7 and the rook on a8 (+-). }
-( 2. Bxh7+ { 1 point. } 2... Kxh7 3. Qe4+ Kg8 4. Qxa8
+{ EXERCISE 12-11 (2 points)
+Position given as a starting diagram.
+
+White to move and win.
+Target: Launch the double attack! }
+1. Bxf6 $1 { Eliminating the defensive knight! (2 points). [%cal g5f6] } 1...
+Bxf6 2. Qe4 $1
+{ A decisive double attack creating dual threats against h7 and the unprotected rook on a8 (+-)! [%csl Gh7,Ga8][%cal e4h7,e4a8] }
+( 2. Bxh7+ { 1 point for this check. } 2... Kxh7 3. Qe4+ Kg8 4. Qxa8
 { White wins an exchange, though the main line wins more decisively. } ) 1-0
 
 
 
-[Event "Exercise 12-12: T. Petrosian -- B. Spassky"]
-[Site "World Ch, Moscow 1966"]
-[Date "2008.??.??"]
-[Round "12.E12"]
-[White "T. Petrosian -- B. Spassky"]
-[Black "Exercise (1 point)"]
+[Event "The Double Attack - Exercise 12"]
+[Site "Moscow"]
+[Date "1966.??.??"]
+[Round "12.21"]
+[White "White to move"]
+[Black "Exercise 12-12"]
 [Result "1-0"]
 [FEN "6k1/5r1p/p2N4/nppP2q1/2P5/1P2N3/PQ5P/7K w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "12"]
 [Section "Book Exercises"]
-[Topic "Exercise 12-12"]
+[Difficulty "★"]
+[Points "1"]
 
-{ Exercise 12-12 (1 point). White to move. Deflect the king into a fork! } 1.
-Qh8+
-{ 1 point. A stunning queen sacrifice deflecting the black king onto the fork square. }
+{ EXERCISE 12-12 (1 point)
+Position given as a starting diagram.
+
+White to move and win.
+Target: Deflect the king into a fork!
+
+Scoring Guide:
+Maximum score: 17 points.
+15 points and above: Excellent.
+13 points and above: Good.
+10 points: Pass mark.
+If you scored less than 10 points, review the theory and retry the exercises. }
+1. Qh8+ $3
+{ A stunning queen sacrifice deflecting the black king onto the fork square! (1 point). [%csl Gh8][%cal b2h8] }
 1... Kxh8 2. Nxf7+ Kg7 3. Nxg5
-{ White wins a full knight and easily converts the endgame (+-). } 1-0
+{ White emerges a clean piece ahead in a winning endgame (+-). } 1-0
 
 
 
-[Event "Chapter 12: The Double Attack - Lichess Exercise 01"]
+[Event "The Double Attack - Practice 01"]
 [Site "https://lichess.org/training/00TOX"]
 [Date "2026.10.11"]
 [Round "12.51"]
@@ -463,20 +598,20 @@ Qh8+
 [FEN "b7/2k1pp2/ppn2qp1/8/4B3/1PNR4/P1P2PP1/5K2 w - - 0 27"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "12"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00TOX"]
 [PuzzleRating "802"]
 [Difficulty "★"]
 [Themes "crushing endgame fork short"]
 
-{ Lichess Tactical Exercise #1
+{ PRACTICE EXERCISE #01
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 00TOX
 Difficulty Rating: 802 (★)
 Themes: crushing endgame fork short
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gc3,Gd5,Rb6,Rf6][%cal Gc3d5,Rd5b6,Rd5f6] }
 27. Nd5+ { Forcing check! [%csl Gd5][%cal Gc3d5] } 27... Kb8
 { [%csl Gb8][%cal Gc7b8] } 28. Nxf6
@@ -484,7 +619,7 @@ Objective: Find the forced tactical sequence! [%csl Gc3,Gd5,Rb6,Rf6][%cal Gc3d5,
 
 
 
-[Event "Chapter 12: The Double Attack - Lichess Exercise 02"]
+[Event "The Double Attack - Practice 02"]
 [Site "https://lichess.org/training/01PhQ"]
 [Date "2026.10.11"]
 [Round "12.52"]
@@ -494,20 +629,20 @@ Objective: Find the forced tactical sequence! [%csl Gc3,Gd5,Rb6,Rf6][%cal Gc3d5,
 [FEN "1kr5/3n1b2/1p1Pp1p1/p3n3/2P2Q2/1P6/PK6/7R b - - 1 34"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "12"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01PhQ"]
 [PuzzleRating "828"]
 [Difficulty "★"]
 [Themes "crushing endgame fork master short"]
 
-{ Lichess Tactical Exercise #2
+{ PRACTICE EXERCISE #02
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 01PhQ
 Difficulty Rating: 828 (★)
 Themes: crushing endgame fork master short
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Ge5,Gd3,Rb2,Rf4][%cal Ge5d3,Rd3b2,Rd3f4] }
 34... Nd3+ { Forcing check! [%csl Gd3][%cal Ge5d3] } 35. Ka1
 { [%csl Ga1][%cal Gb2a1] } 35... Nxf4
@@ -515,7 +650,7 @@ Objective: Find the forced tactical sequence! [%csl Ge5,Gd3,Rb2,Rf4][%cal Ge5d3,
 
 
 
-[Event "Chapter 12: The Double Attack - Lichess Exercise 03"]
+[Event "The Double Attack - Practice 03"]
 [Site "https://lichess.org/training/00d6g"]
 [Date "2026.10.11"]
 [Round "12.53"]
@@ -525,20 +660,20 @@ Objective: Find the forced tactical sequence! [%csl Ge5,Gd3,Rb2,Rf4][%cal Ge5d3,
 [FEN "r7/1p4pk/2p1n3/p2p1nPp/7P/3P1P1B/PP6/2K4R w - - 0 24"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "12"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00d6g"]
 [PuzzleRating "949"]
 [Difficulty "★"]
 [Themes "advantage endgame fork hangingPiece short"]
 
-{ Lichess Tactical Exercise #3
+{ PRACTICE EXERCISE #03
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 00d6g
 Difficulty Rating: 949 (★)
 Themes: advantage endgame fork hangingPiece short
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gh3,Gf5,Rd3,Re6][%cal Gh3f5,Rf5d3,Rf5e6] }
 24. Bxf5+ { Forcing check! [%csl Gf5][%cal Gh3f5] } 24... g6
 { [%csl Gg6][%cal Gg7g6] } 25. Bxe6
@@ -546,7 +681,7 @@ Objective: Find the forced tactical sequence! [%csl Gh3,Gf5,Rd3,Re6][%cal Gh3f5,
 
 
 
-[Event "Chapter 12: The Double Attack - Lichess Exercise 04"]
+[Event "The Double Attack - Practice 04"]
 [Site "https://lichess.org/training/01Zrc"]
 [Date "2026.10.11"]
 [Round "12.54"]
@@ -556,20 +691,20 @@ Objective: Find the forced tactical sequence! [%csl Gh3,Gf5,Rd3,Re6][%cal Gh3f5,
 [FEN "3r3k/5p1p/4n3/pp2N1Pp/8/3P2R1/PP4b1/6K1 w - - 0 35"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "12"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01Zrc"]
 [PuzzleRating "952"]
 [Difficulty "★"]
 [Themes "crushing endgame fork short"]
 
-{ Lichess Tactical Exercise #4
+{ PRACTICE EXERCISE #04
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 01Zrc
 Difficulty Rating: 952 (★)
 Themes: crushing endgame fork short
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Ge5,Gf7,Rg5,Rd8][%cal Ge5f7,Rf7g5,Rf7d8] }
 35. Nxf7+ { Forcing check! [%csl Gf7][%cal Ge5f7] } 35... Kg7
 { [%csl Gg7][%cal Gh8g7] } 36. Nxd8
@@ -577,7 +712,7 @@ Objective: Find the forced tactical sequence! [%csl Ge5,Gf7,Rg5,Rd8][%cal Ge5f7,
 
 
 
-[Event "Chapter 12: The Double Attack - Lichess Exercise 05"]
+[Event "The Double Attack - Practice 05"]
 [Site "https://lichess.org/training/00eB8"]
 [Date "2026.10.11"]
 [Round "12.55"]
@@ -587,20 +722,20 @@ Objective: Find the forced tactical sequence! [%csl Ge5,Gf7,Rg5,Rd8][%cal Ge5f7,
 [FEN "4r3/2p1q2k/p1Pp2pb/1p1Q3p/7P/2P2R2/PP4P1/1K6 w - - 2 35"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "12"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00eB8"]
 [PuzzleRating "981"]
 [Difficulty "★"]
 [Themes "advantage endgame fork short"]
 
-{ Lichess Tactical Exercise #5
+{ PRACTICE EXERCISE #05
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 00eB8
 Difficulty Rating: 981 (★)
 Themes: advantage endgame fork short
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gf3,Gf7,Re7,Rh7][%cal Gf3f7,Rf7e7,Rf7h7] }
 35. Rf7+ { Forcing check! [%csl Gf7][%cal Gf3f7] } 35... Bg7
 { [%csl Gg7][%cal Gh6g7] } 36. Rxe7
@@ -608,7 +743,7 @@ Objective: Find the forced tactical sequence! [%csl Gf3,Gf7,Re7,Rh7][%cal Gf3f7,
 
 
 
-[Event "Chapter 12: The Double Attack - Lichess Exercise 06"]
+[Event "The Double Attack - Practice 06"]
 [Site "https://lichess.org/training/01MaH"]
 [Date "2026.10.11"]
 [Round "12.56"]
@@ -618,20 +753,20 @@ Objective: Find the forced tactical sequence! [%csl Gf3,Gf7,Re7,Rh7][%cal Gf3f7,
 [FEN "7k/p4pp1/8/1q1p3n/6B1/P7/2QB1PPb/5K2 w - - 1 30"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "12"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01MaH"]
 [PuzzleRating "1061"]
 [Difficulty "★"]
 [Themes "advantage defensiveMove endgame fork short"]
 
-{ Lichess Tactical Exercise #6
+{ PRACTICE EXERCISE #06
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 01MaH
 Difficulty Rating: 1061 (★)
 Themes: advantage defensiveMove endgame fork short
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gg4,Ge2,Rf1,Rb5][%cal Gg4e2,Re2f1,Re2b5] }
 30. Be2 { [%csl Ge2][%cal Gg4e2] } 30... Ng3+
 { Forcing check! [%csl Gg3][%cal Gh5g3] } 31. fxg3
@@ -639,7 +774,7 @@ Objective: Find the forced tactical sequence! [%csl Gg4,Ge2,Rf1,Rb5][%cal Gg4e2,
 
 
 
-[Event "Chapter 12: The Double Attack - Lichess Exercise 07"]
+[Event "The Double Attack - Practice 07"]
 [Site "https://lichess.org/training/01UpP"]
 [Date "2026.10.11"]
 [Round "12.57"]
@@ -649,20 +784,20 @@ Objective: Find the forced tactical sequence! [%csl Gg4,Ge2,Rf1,Rb5][%cal Gg4e2,
 [FEN "8/pB5p/6pk/5p2/PP3P1P/4r1n1/3R3K/8 b - - 0 41"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "12"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01UpP"]
 [PuzzleRating "1118"]
 [Difficulty "★★"]
 [Themes "crushing endgame fork short"]
 
-{ Lichess Tactical Exercise #7
+{ PRACTICE EXERCISE #07
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 01UpP
 Difficulty Rating: 1118 (★★)
 Themes: crushing endgame fork short
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gg3,Gf1,Rd2,Rh2][%cal Gg3f1,Rf1d2,Rf1h2] }
 41... Nf1+ { Forcing check! [%csl Gf1][%cal Gg3f1] } 42. Kg2
 { [%csl Gg2][%cal Gh2g2] } 42... Nxd2
@@ -670,7 +805,7 @@ Objective: Find the forced tactical sequence! [%csl Gg3,Gf1,Rd2,Rh2][%cal Gg3f1,
 
 
 
-[Event "Chapter 12: The Double Attack - Lichess Exercise 08"]
+[Event "The Double Attack - Practice 08"]
 [Site "https://lichess.org/training/005nD"]
 [Date "2026.10.11"]
 [Round "12.58"]
@@ -680,20 +815,20 @@ Objective: Find the forced tactical sequence! [%csl Gg3,Gf1,Rd2,Rh2][%cal Gg3f1,
 [FEN "3rk2r/2qn2p1/p1Q1p3/3n3p/8/8/PP4PP/5R1K w k - 0 24"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "12"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "005nD"]
 [PuzzleRating "1119"]
 [Difficulty "★★"]
 [Themes "fork mate mateIn2 middlegame short"]
 
-{ Lichess Tactical Exercise #8
+{ PRACTICE EXERCISE #08
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 005nD
 Difficulty Rating: 1119 (★★)
 Themes: fork mate mateIn2 middlegame short
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gc6,Ge6,Re8,Rd5,Ra6][%cal Gc6e6,Re6d5,Re6a6] }
 24. Qxe6+ { Forcing check! [%csl Ge6][%cal Gc6e6] } 24... Ne7
 { [%csl Ge7][%cal Gd5e7] } 25. Qf7#
@@ -701,7 +836,7 @@ Objective: Find the forced tactical sequence! [%csl Gc6,Ge6,Re8,Rd5,Ra6][%cal Gc
 
 
 
-[Event "Chapter 12: The Double Attack - Lichess Exercise 09"]
+[Event "The Double Attack - Practice 09"]
 [Site "https://lichess.org/training/01P93"]
 [Date "2026.10.11"]
 [Round "12.59"]
@@ -711,20 +846,20 @@ Objective: Find the forced tactical sequence! [%csl Gc6,Ge6,Re8,Rd5,Ra6][%cal Gc
 [FEN "5r2/ppr3kp/2n1p1p1/3p1qNn/3P3P/5P2/PPPQ4/2K1R2R w - - 0 19"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "12"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01P93"]
 [PuzzleRating "1135"]
 [Difficulty "★★"]
 [Themes "advantage fork master middlegame short"]
 
-{ Lichess Tactical Exercise #9
+{ PRACTICE EXERCISE #09
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 01P93
 Difficulty Rating: 1135 (★★)
 Themes: advantage fork master middlegame short
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gg5,Ge6,Rd4,Rc7][%cal Gg5e6,Re6d4,Re6c7] }
 19. Nxe6+ { Forcing check! [%csl Ge6][%cal Gg5e6] } 19... Kg8
 { [%csl Gg8][%cal Gg7g8] } 20. Nxc7
@@ -732,7 +867,7 @@ Objective: Find the forced tactical sequence! [%csl Gg5,Ge6,Rd4,Rc7][%cal Gg5e6,
 
 
 
-[Event "Chapter 12: The Double Attack - Lichess Exercise 10"]
+[Event "The Double Attack - Practice 10"]
 [Site "https://lichess.org/training/00OxK"]
 [Date "2026.10.11"]
 [Round "12.60"]
@@ -742,20 +877,20 @@ Objective: Find the forced tactical sequence! [%csl Gg5,Ge6,Rd4,Rc7][%cal Gg5e6,
 [FEN "3r2k1/1p3p2/p1n2P2/2P3P1/1PR1p3/P2pP3/3B4/6K1 b - - 1 33"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "12"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00OxK"]
 [PuzzleRating "1149"]
 [Difficulty "★★"]
 [Themes "advantage endgame exposedKing fork long"]
 
-{ Lichess Tactical Exercise #10
+{ PRACTICE EXERCISE #10
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 00OxK
 Difficulty Rating: 1149 (★★)
 Themes: advantage endgame exposedKing fork long
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gc6,Ge5,Rd3,Rc4][%cal Gc6e5,Re5d3,Re5c4] }
 33... Ne5 { [%csl Ge5][%cal Gc6e5] } 34. Rxe4 { [%csl Ge4][%cal Gc4e4] } 34...
 Nf3+ { Forcing check! [%csl Gf3][%cal Ge5f3] } 35. Kf2
@@ -764,7 +899,7 @@ Nf3+ { Forcing check! [%csl Gf3][%cal Ge5f3] } 35. Kf2
 
 
 
-[Event "Chapter 12: The Double Attack - Lichess Exercise 11"]
+[Event "The Double Attack - Practice 11"]
 [Site "https://lichess.org/training/005do"]
 [Date "2026.10.11"]
 [Round "12.61"]
@@ -774,20 +909,20 @@ Nf3+ { Forcing check! [%csl Gf3][%cal Ge5f3] } 35. Kf2
 [FEN "5r2/pp1k4/4p1b1/3pP1Np/3P1P1K/8/P7/2R5 w - - 8 43"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "12"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "005do"]
 [PuzzleRating "1433"]
 [Difficulty "★★"]
 [Themes "attraction crushing deflection endgame fork long sacrifice"]
 
-{ Lichess Tactical Exercise #11
+{ PRACTICE EXERCISE #11
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 005do
 Difficulty Rating: 1433 (★★)
 Themes: attraction crushing deflection endgame fork long sacrifice
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gc1,Gc7,Rb7,Rd7][%cal Gc1c7,Rc7b7,Rc7d7] }
 43. Rc7+ { Forcing check! [%csl Gc7][%cal Gc1c7] } 43... Kxc7
 { [%csl Gc7][%cal Gd7c7] } 44. Nxe6+ { Forcing check! [%csl Ge6][%cal Gg5e6] }
@@ -796,7 +931,7 @@ Objective: Find the forced tactical sequence! [%csl Gc1,Gc7,Rb7,Rd7][%cal Gc1c7,
 
 
 
-[Event "Chapter 12: The Double Attack - Lichess Exercise 12"]
+[Event "The Double Attack - Practice 12"]
 [Site "https://lichess.org/training/00xWV"]
 [Date "2026.10.11"]
 [Round "12.62"]
@@ -806,20 +941,20 @@ Objective: Find the forced tactical sequence! [%csl Gc1,Gc7,Rb7,Rd7][%cal Gc1c7,
 [FEN "6k1/4b3/p4pPq/1p2p2P/2p3Q1/P7/1PP5/1K6 w - - 1 39"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "12"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00xWV"]
 [PuzzleRating "1560"]
 [Difficulty "★★"]
 [Themes "crushing endgame fork master short"]
 
-{ Lichess Tactical Exercise #12
+{ PRACTICE EXERCISE #12
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 00xWV
 Difficulty Rating: 1560 (★★)
 Themes: crushing endgame fork master short
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gg4,Ge6,Rc4,Re5][%cal Gg4e6,Re6c4,Re6e5] }
 39. Qe6+ { Forcing check! [%csl Ge6][%cal Gg4e6] } 39... Kh8
 { [%csl Gh8][%cal Gg8h8] } 40. Qxe7
@@ -827,7 +962,7 @@ Objective: Find the forced tactical sequence! [%csl Gg4,Ge6,Rc4,Re5][%cal Gg4e6,
 
 
 
-[Event "Chapter 12: The Double Attack - Lichess Exercise 13"]
+[Event "The Double Attack - Practice 13"]
 [Site "https://lichess.org/training/0128O"]
 [Date "2026.10.11"]
 [Round "12.63"]
@@ -837,20 +972,20 @@ Objective: Find the forced tactical sequence! [%csl Gg4,Ge6,Rc4,Re5][%cal Gg4e6,
 [FEN "r4rk1/1q1p2pp/p3p3/2p1Q3/8/1B6/PPP2PbP/3RR1K1 w - - 0 22"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "12"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "0128O"]
 [PuzzleRating "1748"]
 [Difficulty "★★★"]
 [Themes "advantage attraction fork long middlegame sacrifice"]
 
-{ Lichess Tactical Exercise #13
+{ PRACTICE EXERCISE #13
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 0128O
 Difficulty Rating: 1748 (★★★)
 Themes: advantage attraction fork long middlegame sacrifice
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gd1,Gd7,Rb7,Rg7][%cal Gd1d7,Rd7b7,Rd7g7] }
 22. Rxd7 { [%csl Gd7][%cal Gd1d7] } 22... Qxd7 { [%csl Gd7][%cal Gb7d7] } 23.
 Bxe6+ { Forcing check! [%csl Ge6][%cal Gb3e6] } 23... Kh8
@@ -859,7 +994,7 @@ Bxe6+ { Forcing check! [%csl Ge6][%cal Gb3e6] } 23... Kh8
 
 
 
-[Event "Chapter 12: The Double Attack - Lichess Exercise 14"]
+[Event "The Double Attack - Practice 14"]
 [Site "https://lichess.org/training/00oGl"]
 [Date "2026.10.11"]
 [Round "12.64"]
@@ -869,20 +1004,20 @@ Bxe6+ { Forcing check! [%csl Ge6][%cal Gb3e6] } 23... Kh8
 [FEN "4rbk1/Bpq2rpp/2p2n2/8/8/1Q4N1/PPP2PPP/R3R1K1 b - - 0 18"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "12"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00oGl"]
 [PuzzleRating "1877"]
 [Difficulty "★★★"]
 [Themes "advantage fork long master middlegame"]
 
-{ Lichess Tactical Exercise #14
+{ PRACTICE EXERCISE #14
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 00oGl
 Difficulty Rating: 1877 (★★★)
 Themes: advantage fork long master middlegame
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Ge8,Ge1,Ra1,Rg1][%cal Ge8e1,Re1a1,Re1g1] }
 18... Rxe1+ { Forcing check! [%csl Ge1][%cal Ge8e1] } 19. Rxe1
 { [%csl Ge1][%cal Ga1e1] } 19... Qa5 { [%csl Ga5][%cal Gc7a5] } 20. Re2
@@ -891,7 +1026,7 @@ Objective: Find the forced tactical sequence! [%csl Ge8,Ge1,Ra1,Rg1][%cal Ge8e1,
 
 
 
-[Event "Chapter 12: The Double Attack - Lichess Exercise 15"]
+[Event "The Double Attack - Practice 15"]
 [Site "https://lichess.org/training/01jBT"]
 [Date "2026.10.11"]
 [Round "12.65"]
@@ -901,20 +1036,20 @@ Objective: Find the forced tactical sequence! [%csl Ge8,Ge1,Ra1,Rg1][%cal Ge8e1,
 [FEN "2r3k1/pp3ppp/5n2/3p4/3P4/1P3QP1/PB3RBK/4q3 b - - 4 23"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "12"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01jBT"]
 [PuzzleRating "1905"]
 [Difficulty "★★★"]
 [Themes "advantage attraction fork long middlegame sacrifice"]
 
-{ Lichess Tactical Exercise #15
+{ PRACTICE EXERCISE #15
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 01jBT
 Difficulty Rating: 1905 (★★★)
 Themes: advantage attraction fork long middlegame sacrifice
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Ge1,Gf2,Rb2,Rg2][%cal Ge1f2,Rf2b2,Rf2g2] }
 23... Qxf2 { [%csl Gf2][%cal Ge1f2] } 24. Qxf2 { [%csl Gf2][%cal Gf3f2] } 24...
 Ng4+ { Forcing check! [%csl Gg4][%cal Gf6g4] } 25. Kg1
@@ -923,7 +1058,7 @@ Ng4+ { Forcing check! [%csl Gg4][%cal Gf6g4] } 25. Kg1
 
 
 
-[Event "Chapter 12: The Double Attack - Lichess Exercise 16"]
+[Event "The Double Attack - Practice 16"]
 [Site "https://lichess.org/training/01s7f"]
 [Date "2026.10.11"]
 [Round "12.66"]
@@ -933,20 +1068,20 @@ Ng4+ { Forcing check! [%csl Gg4][%cal Gf6g4] } 25. Kg1
 [FEN "2k2N2/pp2N3/3P4/2p5/P3Pqp1/2P2r1r/1P2Q1Kp/5R1R b - - 2 35"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "12"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01s7f"]
 [PuzzleRating "1905"]
 [Difficulty "★★★"]
 [Themes "advancedPawn crushing exposedKing fork long master middlegame"]
 
-{ Lichess Tactical Exercise #16
+{ PRACTICE EXERCISE #16
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 01s7f
 Difficulty Rating: 1905 (★★★)
 Themes: advancedPawn crushing exposedKing fork long master middlegame
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gc8,Gb8,Ra7,Rb7][%cal Gc8b8,Rb8a7,Rb8b7] }
 35... Kb8 { [%csl Gb8][%cal Gc8b8] } 36. Rxf3 { [%csl Gf3][%cal Gf1f3] } 36...
 gxf3+ { Forcing check! [%csl Gf3][%cal Gg4f3] } 37. Kxh3
@@ -955,7 +1090,7 @@ gxf3+ { Forcing check! [%csl Gf3][%cal Gg4f3] } 37. Kxh3
 
 
 
-[Event "Chapter 12: The Double Attack - Lichess Exercise 17"]
+[Event "The Double Attack - Practice 17"]
 [Site "https://lichess.org/training/01s0p"]
 [Date "2026.10.11"]
 [Round "12.67"]
@@ -965,20 +1100,20 @@ gxf3+ { Forcing check! [%csl Gf3][%cal Gg4f3] } 37. Kxh3
 [FEN "r4rk1/pp6/2p1p1pQ/3pP2n/3P1q2/2PB1p2/PP5R/7K w - - 0 24"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "12"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01s0p"]
 [PuzzleRating "1951"]
 [Difficulty "★★★"]
 [Themes "attraction exposedKing fork long mate mateIn3 middlegame sacrifice"]
 
-{ Lichess Tactical Exercise #17
+{ PRACTICE EXERCISE #17
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 01s0p
 Difficulty Rating: 1951 (★★★)
 Themes: attraction exposedKing fork long mate mateIn3 middlegame sacrifice
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gh6,Gg6,Rg8,Rd3,Rh5][%cal Gh6g6,Rg6d3,Rg6h5] }
 24. Qxg6+ { Forcing check! [%csl Gg6][%cal Gh6g6] } 24... Ng7
 { [%csl Gg7][%cal Gh5g7] } 25. Rh8+ { Forcing check! [%csl Gh8][%cal Gh2h8] }
@@ -987,7 +1122,7 @@ Objective: Find the forced tactical sequence! [%csl Gh6,Gg6,Rg8,Rd3,Rh5][%cal Gh
 
 
 
-[Event "Chapter 12: The Double Attack - Lichess Exercise 18"]
+[Event "The Double Attack - Practice 18"]
 [Site "https://lichess.org/training/01DBx"]
 [Date "2026.10.11"]
 [Round "12.68"]
@@ -997,20 +1132,20 @@ Objective: Find the forced tactical sequence! [%csl Gh6,Gg6,Rg8,Rd3,Rh5][%cal Gh
 [FEN "3r2k1/1q4p1/p2p2p1/1pp5/6Q1/2P5/PP1r2PP/1R2R2K w - - 0 26"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "12"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01DBx"]
 [PuzzleRating "2065"]
 [Difficulty "★★★"]
 [Themes "crushing endgame fork long"]
 
-{ Lichess Tactical Exercise #18
+{ PRACTICE EXERCISE #18
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 01DBx
 Difficulty Rating: 2065 (★★★)
 Themes: crushing endgame fork long
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gg4,Gg5,Rd2,Rg2][%cal Gg4g5,Rg5d2,Rg5g2] }
 26. Qg5 { [%csl Gg5][%cal Gg4g5] } 26... Qxg2+
 { Forcing check! [%csl Gg2][%cal Gb7g2] } 27. Qxg2 { [%csl Gg2][%cal Gg5g2] }
@@ -1019,7 +1154,7 @@ Objective: Find the forced tactical sequence! [%csl Gg4,Gg5,Rd2,Rg2][%cal Gg4g5,
 
 
 
-[Event "Chapter 12: The Double Attack - Lichess Exercise 19"]
+[Event "The Double Attack - Practice 19"]
 [Site "https://lichess.org/training/01aGQ"]
 [Date "2026.10.11"]
 [Round "12.69"]
@@ -1029,20 +1164,20 @@ Objective: Find the forced tactical sequence! [%csl Gg4,Gg5,Rd2,Rg2][%cal Gg4g5,
 [FEN "1Q6/p5k1/2q4p/1p4p1/4R3/2P3P1/r6P/6K1 w - - 2 37"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "12"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01aGQ"]
 [PuzzleRating "2302"]
 [Difficulty "★★★"]
 [Themes "crushing endgame fork veryLong"]
 
-{ Lichess Tactical Exercise #19
+{ PRACTICE EXERCISE #19
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 01aGQ
 Difficulty Rating: 2302 (★★★)
 Themes: crushing endgame fork veryLong
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Ge4,Ge7,Ra7,Rg7][%cal Ge4e7,Re7a7,Re7g7] }
 37. Re7+ { Forcing check! [%csl Ge7][%cal Ge4e7] } 37... Kg6
 { [%csl Gg6][%cal Gg7g6] } 38. Qg8+ { Forcing check! [%csl Gg8][%cal Gb8g8] }
@@ -1055,7 +1190,7 @@ Objective: Find the forced tactical sequence! [%csl Ge4,Ge7,Ra7,Rg7][%cal Ge4e7,
 
 
 
-[Event "Chapter 12: The Double Attack - Lichess Exercise 20"]
+[Event "The Double Attack - Practice 20"]
 [Site "https://lichess.org/training/01lBC"]
 [Date "2026.10.11"]
 [Round "12.70"]
@@ -1065,20 +1200,20 @@ Objective: Find the forced tactical sequence! [%csl Ge4,Ge7,Ra7,Rg7][%cal Ge4e7,
 [FEN "r1b1kb1r/ppNp1ppp/2n4n/4P3/8/6B1/PqP1PPPP/R2QKBNR b KQkq - 0 7"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "12"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01lBC"]
 [PuzzleRating "2400"]
 [Difficulty "★★★"]
 [Themes "advantage deflection fork opening sacrifice veryLong"]
 
-{ Lichess Tactical Exercise #20
+{ PRACTICE EXERCISE #20
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 01lBC
 Difficulty Rating: 2400 (★★★)
 Themes: advantage deflection fork opening sacrifice veryLong
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Ge8,Gd8,Rc7,Rd7][%cal Ge8d8,Rd8c7,Rd8d7] }
 7... Kd8 { [%csl Gd8][%cal Ge8d8] } 8. Nd5 { [%csl Gd5][%cal Gc7d5] } 8... Bb4+
 { Forcing check! [%csl Gb4][%cal Gf8b4] } 9. Nxb4 { [%csl Gb4][%cal Gd5b4] }
@@ -1088,7 +1223,7 @@ Objective: Find the forced tactical sequence! [%csl Ge8,Gd8,Rc7,Rd7][%cal Ge8d8,
 
 
 
-[Event "Chapter 12: The Double Attack - Lichess Exercise 21"]
+[Event "The Double Attack - Practice 21"]
 [Site "https://lichess.org/training/01TCa"]
 [Date "2026.10.11"]
 [Round "12.71"]
@@ -1098,20 +1233,20 @@ Objective: Find the forced tactical sequence! [%csl Ge8,Gd8,Rc7,Rd7][%cal Ge8d8,
 [FEN "2n5/p1k5/7p/5Kp1/P1B2pP1/5P2/7P/8 b - - 1 46"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "12"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01TCa"]
 [PuzzleRating "2417"]
 [Difficulty "★★★"]
 [Themes "crushing defensiveMove endgame fork veryLong"]
 
-{ Lichess Tactical Exercise #21
+{ PRACTICE EXERCISE #21
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 01TCa
 Difficulty Rating: 2417 (★★★)
 Themes: crushing defensiveMove endgame fork veryLong
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gc8,Gd6,Rc4,Rf5][%cal Gc8d6,Rd6c4,Rd6f5] }
 46... Nd6+ { Forcing check! [%csl Gd6][%cal Gc8d6] } 47. Kg6
 { [%csl Gg6][%cal Gf5g6] } 47... Nxc4 { [%csl Gc4][%cal Gd6c4] } 48. Kxh6
@@ -1121,7 +1256,7 @@ Objective: Find the forced tactical sequence! [%csl Gc8,Gd6,Rc4,Rf5][%cal Gc8d6,
 
 
 
-[Event "Chapter 12: The Double Attack - Lichess Exercise 22"]
+[Event "The Double Attack - Practice 22"]
 [Site "https://lichess.org/training/0122Z"]
 [Date "2026.10.11"]
 [Round "12.72"]
@@ -1131,20 +1266,20 @@ Objective: Find the forced tactical sequence! [%csl Gc8,Gd6,Rc4,Rf5][%cal Gc8d6,
 [FEN "r1bqkr2/1pp3pN/p1np4/4pp2/2B1n3/P1NPK2P/1PP3P1/R1BQ3R b q - 1 11"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "12"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "0122Z"]
 [PuzzleRating "2430"]
 [Difficulty "★★★"]
 [Themes "advantage fork long middlegame sacrifice"]
 
-{ Lichess Tactical Exercise #22
+{ PRACTICE EXERCISE #22
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 0122Z
 Difficulty Rating: 2430 (★★★)
 Themes: advantage fork long middlegame sacrifice
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gf5,Gf4,Re3][%cal Gf5f4,Rf4e3] }
 11... f4+ { Forcing check! [%csl Gf4][%cal Gf5f4] } 12. Kxe4
 { [%csl Ge4][%cal Ge3e4] } 12... Bf5+ { Forcing check! [%csl Gf5][%cal Gc8f5] }
@@ -1153,7 +1288,7 @@ Objective: Find the forced tactical sequence! [%csl Gf5,Gf4,Re3][%cal Gf5f4,Rf4e
 
 
 
-[Event "Chapter 12: The Double Attack - Lichess Exercise 23"]
+[Event "The Double Attack - Practice 23"]
 [Site "https://lichess.org/training/02eak"]
 [Date "2026.10.11"]
 [Round "12.73"]
@@ -1163,20 +1298,20 @@ Objective: Find the forced tactical sequence! [%csl Gf5,Gf4,Re3][%cal Gf5f4,Rf4e
 [FEN "3Q4/1N4pk/p2P3p/1b3p2/3q4/P3R2P/2P2KP1/8 b - - 1 37"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "12"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "02eak"]
 [PuzzleRating "2576"]
 [Difficulty "★★★"]
 [Themes "crushing endgame fork long"]
 
-{ Lichess Tactical Exercise #23
+{ PRACTICE EXERCISE #23
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 02eak
 Difficulty Rating: 2576 (★★★)
 Themes: crushing endgame fork long
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gd4,Gd2,Rc2,Rf2][%cal Gd4d2,Rd2c2,Rd2f2] }
 37... Qd2+ { Forcing check! [%csl Gd2][%cal Gd4d2] } 38. Kf3
 { [%csl Gf3][%cal Gf2f3] } 38... Bc6+ { Forcing check! [%csl Gc6][%cal Gb5c6] }
@@ -1185,7 +1320,7 @@ Objective: Find the forced tactical sequence! [%csl Gd4,Gd2,Rc2,Rf2][%cal Gd4d2,
 
 
 
-[Event "Chapter 12: The Double Attack - Lichess Exercise 24"]
+[Event "The Double Attack - Practice 24"]
 [Site "https://lichess.org/training/03PVp"]
 [Date "2026.10.11"]
 [Round "12.74"]
@@ -1195,20 +1330,20 @@ Objective: Find the forced tactical sequence! [%csl Gd4,Gd2,Rc2,Rf2][%cal Gd4d2,
 [FEN "6rk/1p1br3/p1p2p1p/3n1B2/3P4/P7/1PQ3PP/5RK1 b - - 2 25"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "12"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "03PVp"]
 [PuzzleRating "2798"]
 [Difficulty "★★★"]
 [Themes "advantage fork middlegame quietMove veryLong"]
 
-{ Lichess Tactical Exercise #24
+{ PRACTICE EXERCISE #24
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 03PVp
 Difficulty Rating: 2798 (★★★)
 Themes: advantage fork middlegame quietMove veryLong
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gd5,Ge3,Rf1,Rc2][%cal Gd5e3,Re3f1,Re3c2] }
 25... Ne3 { [%csl Ge3][%cal Gd5e3] } 26. Qc5 { [%csl Gc5][%cal Gc2c5] } 26...
 Rxg2+ { Forcing check! [%csl Gg2][%cal Gg8g2] } 27. Kh1
