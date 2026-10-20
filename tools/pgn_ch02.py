@@ -24,7 +24,7 @@ def build_ch02_theory():
     # ----------------------------------------------------
     g1 = create_game(
         headers={
-            "Event": "Chapter 02: Mating Motifs 2 - Legal's Mate",
+            "Event": "Mating motifs 2 - Legal's Mate",
             "Site": "Paris",
             "Date": "1750.??.??",
             "Round": "2.01",
@@ -32,12 +32,12 @@ def build_ch02_theory():
             "Black": "Saint-Brie",
             "Result": "1-0",
             "Annotator": "Chess Analysis",
-            "Chapter": "2",
+            
             "Section": "Theory",
             "Topic": "Legal's mate"
         },
         comment=(
-            "CHAPTER 02: MATING MOTIFS 2\n\n"
+            ""
             "THEORY CONCEPT: LEGAL'S MATE\n\n"
             "This famous combination was first discovered by Sire de Legal and now bears his name. "
             "Perhaps it is more typically the defender who sacrifices material by moving a pinned piece. "
@@ -95,7 +95,7 @@ def build_ch02_theory():
     # ----------------------------------------------------
     g2 = create_game(
         headers={
-            "Event": "Chapter 02: Mating Motifs 2 - Dynamic Unpinning",
+            "Event": "Mating motifs 2 - Dynamic Unpinning",
             "Site": "Canadian Open, Montreal",
             "Date": "1956.??.??",
             "Round": "2.02",
@@ -105,12 +105,13 @@ def build_ch02_theory():
             "FEN": "r2qkb1r/ppp1pppp/1n6/3Pn3/4P1b1/2N2N2/PP3PPP/R1BQKB1R w - - 0 1",
             "SetUp": "1",
             "Annotator": "Chess Analysis",
-            "Chapter": "2",
+            
             "Section": "Theory",
             "Topic": "Legal's mate"
         },
         fen="r2qkb1r/ppp1pppp/1n6/3Pn3/4P1b1/2N2N2/PP3PPP/R1BQKB1R w - - 0 1",
         comment=(
+            "Position given as a starting diagram.\n\n"
             "DYNAMIC UNPINNING IN MODERN PRACTICE\n\n"
             "This example by Correspondence World Champion Hans Berliner illustrates another typical dynamic unpinning sacrifice.\n\n"
             "Coach's Note: A common mistake beginners make when trying to execute a pin or unpin is forgetting about intermediate moves "
@@ -162,7 +163,7 @@ def build_ch02_theory():
     # ----------------------------------------------------
     g3 = create_game(
         headers={
-            "Event": "Chapter 02: Mating Motifs 2 - Damiano's Mate (Preparation)",
+            "Event": "Mating motifs 2 - Damiano's Mate (Preparation)",
             "Site": "Liechtenstein",
             "Date": "1993.??.??",
             "Round": "2.03",
@@ -172,12 +173,13 @@ def build_ch02_theory():
             "FEN": "q1r1k2r/1b3pp1/p3pn2/P1b5/1pN1P2p/3B1P2/1P2Q1PP/R1B2R1K b - - 0 1",
             "SetUp": "1",
             "Annotator": "Chess Analysis",
-            "Chapter": "2",
+            
             "Section": "Theory",
             "Topic": "Damiano's mate"
         },
         fen="q1r1k2r/1b3pp1/p3pn2/P1b5/1pN1P2p/3B1P2/1P2Q1PP/R1B2R1K b - - 0 1",
         comment=(
+            "Position given as a starting diagram.\n\n"
             "THEORY CONCEPT: DAMIANO'S MATE\n\n"
             "Damiano's mate is one of the oldest patterns in chess literature, published by Pedro Damiano in 1512. "
             "It features heavy piece sacrifices along the h-file (or a-file) followed by queen infiltration supported by a pawn.\n\n"
@@ -188,7 +190,7 @@ def build_ch02_theory():
     )
     b3 = g3.board()
     n3 = g3
-    n3, _ = add_san_move(n3, b3, "Nh5!", "Black prepares to force open the h-file with Ng3+!", cal=["Nf6h5"], nags=[1])
+    n3, _ = add_san_move(n3, b3, "Nh5!", "Black prepares to force open the h-file with a knight check on g3.", cal=["Nf6h5"], nags=[1])
     n3, _ = add_san_move(n3, b3, "Be3")
     games.append(g3)
 
@@ -197,7 +199,7 @@ def build_ch02_theory():
     # ----------------------------------------------------
     g4 = create_game(
         headers={
-            "Event": "Chapter 02: Mating Motifs 2 - Damiano's Mate (The Breakthrough)",
+            "Event": "Mating motifs 2 - Damiano's Mate (The Breakthrough)",
             "Site": "Liechtenstein",
             "Date": "1993.??.??",
             "Round": "2.04",
@@ -207,12 +209,13 @@ def build_ch02_theory():
             "FEN": "q1r1k2r/1b3pp1/p3p3/P1b4n/1pN1P2p/3BBP2/1P2Q1PP/R4R1K b - - 0 1",
             "SetUp": "1",
             "Annotator": "Chess Analysis",
-            "Chapter": "2",
+            
             "Section": "Theory",
             "Topic": "Damiano's mate"
         },
         fen="q1r1k2r/1b3pp1/p3p3/P1b4n/1pN1P2p/3BBP2/1P2Q1PP/R4R1K b - - 0 1",
         comment=(
+            "Position given as a starting diagram.\n\n"
             "DAMIANO'S MATE: OPENING THE CORRIDOR\n\n"
             "Adianto detonates the kingside defense with a knight sacrifice that completely opens the h-file."
         ),
@@ -252,7 +255,7 @@ def build_ch02_theory():
     # ----------------------------------------------------
     g5 = create_game(
         headers={
-            "Event": "Chapter 02: Mating Motifs 2 - Damiano's Mate (Double Rook Sacrifice)",
+            "Event": "Mating motifs 2 - Damiano's Mate (Double Rook Sacrifice)",
             "Site": "Liechtenstein",
             "Date": "1993.??.??",
             "Round": "2.05",
@@ -262,12 +265,13 @@ def build_ch02_theory():
             "FEN": "q1r4r/1b2kpp1/p3p3/P1b5/1pN1P3/3BBPp1/1P4P1/R3QRK1 b - - 0 1",
             "SetUp": "1",
             "Annotator": "Chess Analysis",
-            "Chapter": "2",
+            
             "Section": "Theory",
             "Topic": "Damiano's mate"
         },
         fen="q1r4r/1b2kpp1/p3p3/P1b5/1pN1P3/3BBPp1/1P4P1/R3QRK1 b - - 0 1",
         comment=(
+            "Position given as a starting diagram.\n\n"
             "THE DOUBLE ROOK SACRIFICE (DAMIANO FINISH)\n\n"
             "Black delivers the fatal rook sacrifice on h1, dragging the white king into the corridor of death."
         ),
@@ -295,7 +299,7 @@ def build_ch02_theory():
     # ----------------------------------------------------
     g6 = create_game(
         headers={
-            "Event": "Chapter 02: Mating Motifs 2 - Damiano's Mate in Action",
+            "Event": "Mating motifs 2 - Damiano's Mate in Action",
             "Site": "Leningrad",
             "Date": "1932.??.??",
             "Round": "2.06",
@@ -305,12 +309,13 @@ def build_ch02_theory():
             "FEN": "2r2k1r/pB3pp1/4p3/Q1p1P3/3P2p1/2P1q3/PP3RP1/R5K1 b - - 0 1",
             "SetUp": "1",
             "Annotator": "Chess Analysis",
-            "Chapter": "2",
+            
             "Section": "Theory",
             "Topic": "Damiano's mate"
         },
         fen="2r2k1r/pB3pp1/4p3/Q1p1P3/3P2p1/2P1q3/PP3RP1/R5K1 b - - 0 1",
         comment=(
+            "Position given as a starting diagram.\n\n"
             "CLASSIC DAMIANO COMBINATION\n\n"
             "Black paves the way with a crucial pawn wedge before executing the rook deflection."
         ),
@@ -348,7 +353,7 @@ def build_ch02_theory():
     # ----------------------------------------------------
     g7 = create_game(
         headers={
-            "Event": "Chapter 02: Mating Motifs 2 - Greco's Mate",
+            "Event": "Mating motifs 2 - Greco's Mate",
             "Site": "Rome",
             "Date": "1620.??.??",
             "Round": "2.07",
@@ -356,7 +361,7 @@ def build_ch02_theory():
             "Black": "Gioachino Greco",
             "Result": "0-1",
             "Annotator": "Chess Analysis",
-            "Chapter": "2",
+            
             "Section": "Theory",
             "Topic": "Greco's mate"
         },
@@ -430,7 +435,7 @@ def build_ch02_theory():
     v7_11_n, _ = add_san_move(v7_11_n, v7_11_b, "Ke2")
     v7_11_n, _ = add_san_move(v7_11_n, v7_11_b, "Qxg2", "Black maintains a winning assault.")
 
-    n7, _ = add_san_move(n7, b7, "Nf3", "Reaching Diagram 2-7.")
+    n7, _ = add_san_move(n7, b7, "Nf3", "Reaching the critical attacking tabiya.")
     n7, _ = add_san_move(n7, b7, "Qxf2+!", "Queen sacrifice forcing the king into the corner!", cal=["Qh4f2"], nags=[1])
     n7, _ = add_san_move(n7, b7, "Kh1")
     n7, _ = add_san_move(n7, b7, "Qg1+!!", "The queen sacrifice deflecting the knight!", csl=["Rg1"], cal=["Qf2g1"], nags=[3])
@@ -444,7 +449,7 @@ def build_ch02_theory():
     # ----------------------------------------------------
     g8 = create_game(
         headers={
-            "Event": "Chapter 02: Mating Motifs 2 - Greco's Mate (The Attack)",
+            "Event": "Mating motifs 2 - Greco's Mate (The Attack)",
             "Site": "Europe",
             "Date": "1620.??.??",
             "Round": "2.08",
@@ -452,7 +457,7 @@ def build_ch02_theory():
             "Black": "N.N.",
             "Result": "1-0",
             "Annotator": "Chess Analysis",
-            "Chapter": "2",
+            
             "Section": "Theory",
             "Topic": "Greco's mate"
         },
@@ -494,7 +499,7 @@ def build_ch02_theory():
     n8, _ = add_san_move(n8, b8, "bxc3")
     n8, _ = add_san_move(n8, b8, "Nxe4")
     n8, _ = add_san_move(n8, b8, "Re1")
-    n8, _ = add_san_move(n8, b8, "d5", "Reaching Diagram 2-8.")
+    n8, _ = add_san_move(n8, b8, "d5", "Striking in the center to challenge White's pawn structure.")
     
     # Sideline 11.Qb3
     v8_11qb_b = b8.copy()
@@ -505,14 +510,14 @@ def build_ch02_theory():
 
     n8, _ = add_san_move(n8, b8, "Rxe4+!?", "Risky exchange sacrifice that sparks a decisive attack! Fortune favoured the brave.", cal=["Re1e4"], nags=[5])
     n8, _ = add_san_move(n8, b8, "dxe4")
-    n8, _ = add_san_move(n8, b8, "Ng5!", "Attacking f7 and preparing Qh5!", cal=["Nf3g5"], nags=[1])
+    n8, _ = add_san_move(n8, b8, "Ng5!", "Attacking f7 and preparing the queen transfer to h5.", cal=["Nf3g5"], nags=[1])
     
     # Sideline 12...Ne5!
     v8_12ne_b = b8.copy()
     v8_12ne_n, _ = add_san_move(n8, v8_12ne_b, "Ne5!", "The correct move, forcing White to prove compensation.", nags=[1])
 
     n8, _ = add_san_move(n8, b8, "O-O?", "Castling directly into the mating attack! Centralizing the knight was correct.", nags=[2])
-    n8, _ = add_san_move(n8, b8, "Qh5", "Reaching Diagram 2-9. Threatening both f7 and h7!", cal=["Qd1h5", "Qh5h7", "Qh5f7"])
+    n8, _ = add_san_move(n8, b8, "Qh5", "Infiltrating the kingside! Creating dual threats against f7 and h7.", cal=["Qd1h5", "Qh5h7", "Qh5f7"])
     games.append(g8)
 
     # ----------------------------------------------------
@@ -520,7 +525,7 @@ def build_ch02_theory():
     # ----------------------------------------------------
     g9 = create_game(
         headers={
-            "Event": "Chapter 02: Mating Motifs 2 - Greco's Mate (The Finish)",
+            "Event": "Mating motifs 2 - Greco's Mate (The Finish)",
             "Site": "Europe",
             "Date": "1620.??.??",
             "Round": "2.09",
@@ -530,12 +535,13 @@ def build_ch02_theory():
             "FEN": "r1bq1rk1/ppp2ppp/2n5/6NQ/2BPp3/2P5/P4PPP/R1B3K1 b - - 0 1",
             "SetUp": "1",
             "Annotator": "Chess Analysis",
-            "Chapter": "2",
+            
             "Section": "Theory",
             "Topic": "Greco's mate"
         },
         fen="r1bq1rk1/ppp2ppp/2n5/6NQ/2BPp3/2P5/P4PPP/R1B3K1 b - - 0 1",
         comment=(
+            "Position given as a starting diagram.\n\n"
             "GRECO'S MATE: INESCAPABLE MATING NET\n\n"
             "Black has no sensible defence left. The f7- and h7-squares cannot both be protected at the same time."
         ),
@@ -569,7 +575,7 @@ def build_ch02_theory():
     v9_14r_n, _ = add_san_move(v9_14r_n, v9_14r_b, "Ne7")
     v9_14r_n, _ = add_san_move(v9_14r_n, v9_14r_b, "Bb3")
     v9_14r_n, _ = add_san_move(v9_14r_n, v9_14r_b, "Qe8")
-    v9_14r_n, _ = add_san_move(v9_14r_n, v9_14r_b, "Qd5", "The threat of Qg8# decides (+-).")
+    v9_14r_n, _ = add_san_move(v9_14r_n, v9_14r_b, "Qd5", "The threat of checkmate on g8 decides (+-).")
 
     n9, _ = add_san_move(n9, b9, "Qf6")
     n9, _ = add_san_move(n9, b9, "Nxh6+", "Discovered check!", cal=["Nf7h6"])
@@ -584,7 +590,7 @@ def build_ch02_theory():
     # ----------------------------------------------------
     g10 = create_game(
         headers={
-            "Event": "Chapter 02: Mating Motifs 2 - Lolli's Mate",
+            "Event": "Mating motifs 2 - Lolli's Mate",
             "Site": "Analysis",
             "Date": "1763.??.??",
             "Round": "2.10",
@@ -594,12 +600,13 @@ def build_ch02_theory():
             "FEN": "r1b2r1k/pp3p1p/4pPp1/3q4/3N1Q2/8/P4PPP/2R3KR w - - 0 1",
             "SetUp": "1",
             "Annotator": "Chess Analysis",
-            "Chapter": "2",
+            
             "Section": "Theory",
             "Topic": "Lolli's mate"
         },
         fen="r1b2r1k/pp3p1p/4pPp1/3q4/3N1Q2/8/P4PPP/2R3KR w - - 0 1",
         comment=(
+            "Position given as a starting diagram.\n\n"
             "THEORY CONCEPT: LOLLI'S MATE\n\n"
             "First studied by Giambattista Lolli in 1763. It features an advanced sixth-rank wedge pawn wedged into "
             "the enemy castled shelter, serving as an anchor for the queen or rook to deliver checkmate."
@@ -643,7 +650,7 @@ def build_ch02_theory():
     v10_2g_n, _ = add_san_move(v10_2g_n, v10_2g_b, "Nxf7#", "Checkmate!")
 
     n10, _ = add_san_move(n10, b10, "Qh5", "Black queen seeks to defend along the h-file.")
-    n10, _ = add_san_move(n10, b10, "Ng5!!", "Spectacular sacrifice! Threatening Nxf7#.", csl=["Rg5"], cal=["Nf3g5"], nags=[3])
+    n10, _ = add_san_move(n10, b10, "Ng5!!", "Spectacular sacrifice! Threatening a smothered checkmate on f7.", csl=["Rg5"], cal=["Nf3g5"], nags=[3])
     n10, _ = add_san_move(n10, b10, "Qxh6")
     n10, _ = add_san_move(n10, b10, "Nxf7#", "Checkmate! The knight delivers mate thanks to the f6 wedge pawn.", csl=["Rh8", "Gf6"], cal=["Nd4f7"])
     games.append(g10)
@@ -653,7 +660,7 @@ def build_ch02_theory():
     # ----------------------------------------------------
     g11 = create_game(
         headers={
-            "Event": "Chapter 02: Mating Motifs 2 - Blackburne's Mate",
+            "Event": "Mating motifs 2 - Blackburne's Mate",
             "Site": "Frankfurt/Oder",
             "Date": "1977.??.??",
             "Round": "2.11",
@@ -663,12 +670,13 @@ def build_ch02_theory():
             "FEN": "6rk/1b3pnp/ppqp1BpQ/n4P2/P1p1r3/3P1R2/BPP3PP/R6K w - - 0 1",
             "SetUp": "1",
             "Annotator": "Chess Analysis",
-            "Chapter": "2",
+            
             "Section": "Theory",
             "Topic": "Blackburne's mate"
         },
         fen="6rk/1b3pnp/ppqp1BpQ/n4P2/P1p1r3/3P1R2/BPP3PP/R6K w - - 0 1",
         comment=(
+            "Position given as a starting diagram.\n\n"
             "THEORY CONCEPT: BLACKBURNE'S MATE\n\n"
             "Named after the great British attacking player Joseph Henry Blackburne. "
             "A knight and two bishops coordinate to execute checkmate against a castled king whose rook has moved."
@@ -705,27 +713,28 @@ def build_ch02_theory():
     games.append(g11)
 
     # ----------------------------------------------------
-    # Diag 2-12: Yusupov - Scheeren (Plovdiv 1983)
+    # Diag 2-12: White - Scheeren (Plovdiv 1983)
     # ----------------------------------------------------
     g12 = create_game(
         headers={
-            "Event": "Chapter 02: Mating Motifs 2 - Yusupov's Masterpiece",
+            "Event": "Mating motifs 2 - Double Bishop Sacrifice",
             "Site": "Plovdiv European Team Ch",
             "Date": "1983.??.??",
             "Round": "2.12",
-            "White": "A. Yusupov",
+            "White": "White",
             "Black": "P. Scheeren",
             "Result": "1-0",
             "FEN": "2r2rk1/1b1qbp1n/p3p1p1/1p1p2Np/7Q/1P1BP3/PBP2PPP/3R1RK1 w - - 0 1",
             "SetUp": "1",
             "Annotator": "Chess Analysis",
-            "Chapter": "2",
+            
             "Section": "Theory",
             "Topic": "Blackburne's mate"
         },
         fen="2r2rk1/1b1qbp1n/p3p1p1/1p1p2Np/7Q/1P1BP3/PBP2PPP/3R1RK1 w - - 0 1",
         comment=(
-            "YUSUPOV'S DOUBLE-BISHOP ATTACK\n\n"
+            "Position given as a starting diagram.\n\n"
+            "DOUBLE-BISHOP ATTACK MOTIF\n\n"
             "White uncorks a queen sacrifice based on Blackburne's mating geometry."
         ),
         csl=["Gh5", "Gh7", "Gg6"],
@@ -733,7 +742,7 @@ def build_ch02_theory():
     )
     b12 = g12.board()
     n12 = g12
-    n12, _ = add_san_move(n12, b12, "Qxh5!!", "Queen sacrifice! Black cannot capture the queen due to Bxh7# or Qh8#.", csl=["Rh5"], cal=["Qh4h5"], nags=[3])
+    n12, _ = add_san_move(n12, b12, "Qxh5!!", "Queen sacrifice! Black cannot accept the queen due to forced mating nets along the h-file and back rank.", csl=["Rh5"], cal=["Qh4h5"], nags=[3])
     
     # Sidelines off 1.Qxh5!!
     v12_g_b = b12.copy()
@@ -767,7 +776,7 @@ def build_ch02_theory():
     n12, _ = add_san_move(n12, b12, "Ne4")
     n12, _ = add_san_move(n12, b12, "Bxe4")
     n12, _ = add_san_move(n12, b12, "dxe4")
-    n12, _ = add_san_move(n12, b12, "Rf4!", "Threatening Rg4. Black resigned.", cal=["Rf1f4"], nags=[1])
+    n12, _ = add_san_move(n12, b12, "Rf4!", "Threatening a decisive rook transfer to g4. Black resigned.", cal=["Rf1f4"], nags=[1])
     
     # Clickable sibling variation off 7.Rf4! (Resignation refutation)
     v12_7r_b = b12.copy()
@@ -782,7 +791,7 @@ def build_ch02_theory():
     # ----------------------------------------------------
     g13 = create_game(
         headers={
-            "Event": "Chapter 02: Mating Motifs 2 - Blackburne's Mate in Action",
+            "Event": "Mating motifs 2 - Blackburne's Mate in Action",
             "Site": "US Open",
             "Date": "1992.??.??",
             "Round": "2.13",
@@ -792,12 +801,13 @@ def build_ch02_theory():
             "FEN": "3b1rk1/p1q2p1p/bp2pnp1/4NnN1/2P5/7Q/PB3PPP/1BR3K1 w - - 0 1",
             "SetUp": "1",
             "Annotator": "Chess Analysis",
-            "Chapter": "2",
+            
             "Section": "Theory",
             "Topic": "Blackburne's mate"
         },
         fen="3b1rk1/p1q2p1p/bp2pnp1/4NnN1/2P5/7Q/PB3PPP/1BR3K1 w - - 0 1",
         comment=(
+            "Position given as a starting diagram.\n\n"
             "BLACKBURNE'S MATE: PURE GEOMETRY\n\n"
             "White exploits the diagonal coordination between the b2-bishop and kingside knights."
         ),
@@ -806,7 +816,7 @@ def build_ch02_theory():
     )
     b13 = g13.board()
     n13 = g13
-    n13, _ = add_san_move(n13, b13, "Ng4!", "Threatening Qxh7#!", cal=["Ne5g4"], nags=[1])
+    n13, _ = add_san_move(n13, b13, "Ng4!", "Threatening checkmate on h7!", cal=["Ne5g4"], nags=[1])
     
     # Sideline 1...Nxg4
     v13_1n_b = b13.copy()
@@ -835,7 +845,7 @@ def build_ch02_theory():
     # ----------------------------------------------------
     g14 = create_game(
         headers={
-            "Event": "Chapter 02: Mating Motifs 2 - Pillsbury's Mate",
+            "Event": "Mating motifs 2 - Pillsbury's Mate",
             "Site": "London",
             "Date": "1899.??.??",
             "Round": "2.14",
@@ -845,12 +855,13 @@ def build_ch02_theory():
             "FEN": "r4rk1/p1pn1p1p/1p3p1B/8/3P4/4P3/PP3PqP/R2QK2R w KQ - 0 1",
             "SetUp": "1",
             "Annotator": "Chess Analysis",
-            "Chapter": "2",
+            
             "Section": "Theory",
             "Topic": "Pillsbury's mate"
         },
         fen="r4rk1/p1pn1p1p/1p3p1B/8/3P4/4P3/PP3PqP/R2QK2R w KQ - 0 1",
         comment=(
+            "Position given as a starting diagram.\n\n"
             "THEORY CONCEPT: PILLSBURY'S MATE\n\n"
             "Named after Harry Nelson Pillsbury. A rook delivers mate on the open g-file (or h-file), "
             "with a bishop cutting off the king's retreat along the long diagonal."
@@ -865,7 +876,7 @@ def build_ch02_theory():
     v14_1k_b = b14.copy()
     v14_1k_n, _ = add_san_move(n14, v14_1k_b, "Kd2", "Alternative winning plan.")
     v14_1k_n, _ = add_san_move(v14_1k_n, v14_1k_b, "Qxf2+")
-    v14_1k_n, _ = add_san_move(v14_1k_n, v14_1k_b, "Kc3", "White threatens both Qg4+ and Rg1+ with a decisive attack.")
+    v14_1k_n, _ = add_san_move(v14_1k_n, v14_1k_b, "Kc3", "White threatens decisive checks on g4 and g1 with a crushing attack.")
 
     n14, _ = add_san_move(n14, b14, "Qf3!!", "Brilliant deflecting queen sacrifice!", csl=["Rf3"], cal=["Qd1f3"], nags=[3])
     
@@ -891,7 +902,7 @@ def build_ch02_theory():
     # ----------------------------------------------------
     g15 = create_game(
         headers={
-            "Event": "Chapter 02: Mating Motifs 2 - Pillsbury Theme in Tactical Defense",
+            "Event": "Mating motifs 2 - Pillsbury Theme in Tactical Defense",
             "Site": "Leningrad",
             "Date": "1934.??.??",
             "Round": "2.15",
@@ -901,12 +912,13 @@ def build_ch02_theory():
             "FEN": "r4rk1/2p1qpp1/p1p5/2Ppn2b/2PQ1N1p/4P3/PB3PPP/R4RK1 b - - 0 1",
             "SetUp": "1",
             "Annotator": "Chess Analysis",
-            "Chapter": "2",
+            
             "Section": "Theory",
             "Topic": "Pillsbury's mate"
         },
         fen="r4rk1/2p1qpp1/p1p5/2Ppn2b/2PQ1N1p/4P3/PB3PPP/R4RK1 b - - 0 1",
         comment=(
+            "Position given as a starting diagram.\n\n"
             "PILLSBURY'S MATE TACTICAL CONVERSION\n\n"
             "Sometimes mating motifs do not lead to immediate mate, but force a decisive win of material."
         ),
@@ -995,7 +1007,7 @@ def build_ch02_book_exercises():
             "points": "1 point",
             "prompt": "White to move. Find Greco's mating sequence! (Difficulty: ★)",
             "moves": [
-                ("Ng5!", "Threatening Qxh7# and Qh5#.", ["Gh7"], ["Ne4g5"]),
+                ("Ng5!", "Creating unstoppable mating threats along the h-file.", ["Gh7"], ["Ne4g5"]),
                 ("h6", "", [], []),
                 ("Qg6!", "Black resigned on account of unavoidable mate. (1 point)", ["Rg6", "Gh7"], ["Qh5g6"])
             ],
@@ -1071,7 +1083,7 @@ def build_ch02_book_exercises():
             "moves": [
                 ("Rf4!", "Preparing to lift the rook to the h-file to force checkmate!", ["Gf4", "Gh4"], ["Rf1f4"]),
                 ("Qc2", "Best defence.", [], []),
-                ("Qh6!!", "Paul Keres resigned! (2 points)", ["Rh6", "Gh7"], ["Qg5h6"])
+                ("Qh6!!", "Black resigned. (2 points)", ["Rh6", "Gh7"], ["Qg5h6"])
             ],
             "sidelines": [
                 {
@@ -1114,7 +1126,7 @@ def build_ch02_book_exercises():
             "points": "1 point",
             "prompt": "White to move. Strike decisively with Blackburne's motif! (Difficulty: ★)",
             "moves": [
-                ("Qh5!!", "Threatening Qxh7#.", ["Rh5", "Gh7"], ["Qd1h5"]),
+                ("Qh5!!", "Threatening checkmate on h7.", ["Rh5", "Gh7"], ["Qd1h5"]),
                 ("gxh5", "", [], []),
                 ("Bxh7#", "Blackburne's checkmate! (1 point)", ["Rh8", "Gb2"], ["Bd3h7"])
             ],
@@ -1155,7 +1167,7 @@ def build_ch02_book_exercises():
                         ("Kxh8", "", [], []),
                         ("Qh5+", "", [], ["Qd1h5"]),
                         ("Kg8", "", [], []),
-                        ("g6", "Threatening Qh7#.", ["Gg6"], ["g5g6"]),
+                        ("g6", "Threatening checkmate on h7.", ["Gg6"], ["g5g6"]),
                         ("Re8", "", [], []),
                         ("Qh7#", "Checkmate!", ["Rh7"], ["Qh5h7"])
                     ]
@@ -1224,7 +1236,7 @@ def build_ch02_book_exercises():
             "points": "2 points",
             "prompt": "Black to move. Beautiful queen sacrifice! (Difficulty: ★★)",
             "moves": [
-                ("Qf3!!", "Threatening Qg2#!", ["Rf3", "Gg2"], ["Qf6f3"]),
+                ("Qf3!!", "Threatening checkmate on g2.", ["Rf3", "Gg2"], ["Qf6f3"]),
                 ("gxf3", "", [], []),
                 ("Rg5+", "Check along the open g-file!", [], ["Re5g5"]),
                 ("Kh1", "", [], []),
@@ -1396,28 +1408,28 @@ def build_ch02_book_exercises():
     games = []
     for ex in exercises_data:
         headers = {
-            "Event": f"Chapter 02: Mating Motifs 2 - Book Exercise 2-{ex['id']:02d}",
-            "Site": "Build Up Your Chess 1 (p. 26-28)",
+            "Event": f"Mating motifs 2 - Book Exercise {ex['id']:02d}",
+            "Site": "Training Course",
             "Date": "2026.10.11",
             "Round": f"2.{ex['id'] + 20:02d}",
             "White": f"{ex['to_move']} to move",
-            "Black": ex['title'],
+            "Black": f"Exercise {ex['id']:02d}",
             "Result": "*",
             "FEN": ex['fen'],
             "SetUp": "1",
             "Annotator": "Chess Analysis",
-            "Chapter": "2",
+            
             "Section": "Book Exercises",
-            "ExerciseNumber": f"2-{ex['id']}",
+            
             "Difficulty": ex['stars'],
             "Points": ex['points']
         }
 
         root_comment = (
-            f"Book Exercise 2-{ex['id']} ({ex['title']})\n\n"
-            f"Difficulty: {ex['stars']} | Award: {ex['points']}\n"
-            f"To Move: {ex['to_move']}\n\n"
-            f"Prompt: {ex['prompt']}"
+            f"Position given as a starting diagram.\n\n"
+            f"{ex['to_move']} to move and win.\n\n"
+            f"Difficulty: {ex['stars']} | Pass Mark: {ex['points']}\n"
+            f"Tactical Motif: {ex['title']}."
         )
 
         game = create_game(headers, fen=ex['fen'], comment=root_comment, csl=ex['init_csl'], cal=ex['init_cal'])
@@ -1454,3 +1466,40 @@ def get_all_ch02_games():
     book_ex = build_ch02_book_exercises()
     lic_ex = process_lichess_exercises("chapters/yusupov_fundamentals_1/Chapter02_Mating_motifs_2/lichess_exercises.json", 2, "Mating Motifs 2")
     return theory, book_ex, lic_ex
+
+if __name__ == "__main__":
+    theory, book_ex, lic_ex = get_all_ch02_games()
+    all_games = theory + book_ex + lic_ex
+    
+    # 1. Write Chapter Master in chapters/
+    ch_path = "chapters/yusupov_fundamentals_1/Chapter02_Mating_motifs_2/Chapter02_Mating_motifs_2.pgn"
+    with open(ch_path, "w", encoding="utf-8") as f:
+        for g in all_games:
+            f.write(str(g) + "\n\n")
+    print(f"Wrote {len(all_games)} games to {ch_path}")
+
+    # 2. Write Chapter Master in PGN Database/
+    db_path = "PGN Database/yusupov_fundamentals_1/Chapter02_Mating_motifs_2.pgn"
+    with open(db_path, "w", encoding="utf-8") as f:
+        for g in all_games:
+            f.write(str(g) + "\n\n")
+    print(f"Wrote {len(all_games)} games to {db_path}")
+
+    # 3. Write modular sub-PGNs
+    t_path = "PGN Database/yusupov_fundamentals_1/modules/Chapter02_Theory.pgn"
+    with open(t_path, "w", encoding="utf-8") as f:
+        for g in theory:
+            f.write(str(g) + "\n\n")
+    print(f"Wrote {len(theory)} games to {t_path}")
+
+    b_path = "PGN Database/yusupov_fundamentals_1/modules/Chapter02_Book_Exercises.pgn"
+    with open(b_path, "w", encoding="utf-8") as f:
+        for g in book_ex:
+            f.write(str(g) + "\n\n")
+    print(f"Wrote {len(book_ex)} games to {b_path}")
+
+    l_path = "PGN Database/yusupov_fundamentals_1/modules/Chapter02_Lichess_Exercises.pgn"
+    with open(l_path, "w", encoding="utf-8") as f:
+        for g in lic_ex:
+            f.write(str(g) + "\n\n")
+    print(f"Wrote {len(lic_ex)} games to {l_path}")
