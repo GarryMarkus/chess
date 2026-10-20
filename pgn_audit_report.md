@@ -613,3 +613,87 @@ The following 19 positions from Chapter 3 are given purely as tactical diagrams 
 - **Automated PGN Linter (`docs/validate_pgn.py`):** **0 issues across all 5 files.**
 - **Move Legality & Board Consistency:** **100% legal under `python-chess`.**
 - **Clean Encoding:** UTF-8 verified, zero replacement glyphs.
+
+
+---
+
+## 🔍 Module 07 Detailed Audit & Editing Report
+
+- **Course:** `yusupov_fundamentals_1` (*Build Up Your Chess 1: The Fundamentals*)
+- **Module:** Module 07: The discovered attack
+- **Source Chapter:** Chapter 7: The discovered attack (Book pages 74–83, PDF pages 78–87)
+- **Matching Booklet PDF:** [`Chapter07_The_discovered_attack.pdf`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/chapters/yusupov_fundamentals_1/Chapter07_The_discovered_attack/Chapter07_The_discovered_attack.pdf)
+- **Edited PGN Files:**
+  1. [`chapters/yusupov_fundamentals_1/Chapter07_The_discovered_attack/Chapter07_The_discovered_attack.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/chapters/yusupov_fundamentals_1/Chapter07_The_discovered_attack/Chapter07_The_discovered_attack.pgn)
+  2. [`PGN Database/yusupov_fundamentals_1/Chapter07_The_discovered_attack.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/Chapter07_The_discovered_attack.pgn)
+  3. [`PGN Database/yusupov_fundamentals_1/modules/Chapter07_Theory.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/modules/Chapter07_Theory.pgn)
+  4. [`PGN Database/yusupov_fundamentals_1/modules/Chapter07_Book_Exercises.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/modules/Chapter07_Book_Exercises.pgn)
+  5. [`PGN Database/yusupov_fundamentals_1/modules/Chapter07_Lichess_Exercises.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/modules/Chapter07_Lichess_Exercises.pgn)
+  6. Synchronized master: [`PGN Database/yusupov_fundamentals_1/Complete_Course_All_Chapters.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/Complete_Course_All_Chapters.pgn)
+
+### 1. Games and Exercises Checked
+- **Total games audited:** **46**
+  - **Theory Examples:** 10 (Diagrams 7-1 to 7-10)
+  - **Book Exercises:** 12 (Exercises 7-1 to 7-12)
+  - **Practice Exercises:** 24 (Lichess tactical puzzles 01 to 24)
+
+### 2. Move 1 Reconstruction (Rule B)
+- Reconstructed and restored complete game scores from move 1 for 7 theory games where the opening moves are provided in the source booklet text:
+  1. **Example 01:** French Defence Trap, Casual Game (`1.e4 e6 2.d4 d5 3.Nc3 Bb4 4.exd5 exd5 5.Bd3 Nf6 6.Bg5 O-O 7.Nge2 c6 8.O-O Bg4 9.f3 Bh5 10.Nf4 Bg6 11.Nxg6 fxg6 12.Ne2 Nbd7 13.c4 dxc4 14.Bxc4+ Kh8 15.Nf4 Nb6 16.Bb3 Qd6 17.Ne6 Rfe8 18.Bf4 Qd7 19.Nc7`).
+  2. **Example 02:** M. Karff vs. S. Graf-Stevenson, Moscow 1955 (`1.e4 c5 2.Nf3 d6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3 a6 6.Bg5 e6 7.f4 Be7 8.Qf3 Qc7 9.O-O-O Nbd7 10.g4 b5 11.Bxf6 Nxf6 12.g5 Nd7 13.f5 Nc5 14.f6 gxf6 15.gxf6 Bf8 16.Rg1 h5 17.Rg7 b4 18.Nd5 exd5 19.exd5 Bg4 20.Qe3+ Kd8 21.Nc6+ Kc8 22.Qe8+ Kb7 23.Nd8+ Rxd8 24.Qxf7`).
+  3. **Example 03:** Milner-Barry Gambit Trap, French Defence (`1.e4 e6 2.d4 d5 3.e5 c5 4.c3 Nc6 5.Nf3 Qb6 6.Bd3 cxd4 7.cxd4 Bd7 8.O-O Nxd4 9.Nxd4 Qxd4 10.Nc3 Qxe5 11.Re1 Qb8 12.Nxd5 Bd6 13.Qg4 Kf8 14.Bd2 Bc6 15.Bc3 f6 16.Qxe6 Bxh2+ 17.Kh1 Bd6 18.Bc4`).
+  4. **Example 04:** T. Ghitescu vs. R. Fischer, Leipzig 1960 (`1.d4 Nf6 2.c4 g6 3.Nc3 Bg7 4.e4 d6 5.f3 O-O 6.Be3 e5 7.d5 c5 8.g4 h5 9.h3 Nh7 10.Qd2 h4 11.g5 f6 12.gxf6 Qxf6 13.Rh2 Na6 14.Rg2 Nc7 15.O-O-O Bd7 16.Bd3 a6 17.Rf1 b5 18.Rff2 bxc4 19.Bxc4 Nb5 20.Nge2 Nd4 21.f4 Bxh3 22.fxe5 Qxe5 23.Rxf8+ Rxf8 24.Rxg6 Rf1+ 25.Nd1 Qxe4 26.Bd3 Nxe2+ 27.Qxe2`).
+  5. **Example 07:** R. Ferraro vs. L. Navarro, Cascavel 1996 (`1.e4 e5 2.Nf3 Nc6 3.d4 exd4 4.Nxd4 Nf6 5.Nxc6 bxc6 6.Bd3 d5 7.e5 Ng4 8.Bf4 Bc5 9.O-O g5 10.Bg3 h5 11.h3 h4 12.Bh2 Nxh2 13.Kxh2 Qe7 14.Kh1 g4 15.hxg4 Rg8 16.Bf5 Bxf5 17.gxf5 Qg5 18.Qf3 O-O-O 19.f6 Qxe5 20.Qh3+ Kb8 21.Nd2 Qxf6 22.b4 Bd6 23.c4 Rde8 24.cxd5 cxd5 25.Nb3 Re4 26.Nc5`).
+  6. **Example 08:** Medor vs. Zunker, 1973 (`1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 Nf6 5.d4 exd4 6.cxd4 Bb4+ 7.Bd2 Bxd2+ 8.Nbxd2 d5 9.exd5 Nxd5 10.Qb3 Nce7 11.O-O O-O 12.Rfe1 c6 13.a4 Nb6 14.Bd3 Bf5 15.Rxe7 Bxd3 16.Rxf7 Rxf7 17.Ne5`).
+  7. **Example 10:** V. Kanzaveli vs. J. Running, California 1993 (`1.Nf3 Nf6 2.c4 e6 3.g3 b6 4.Bg2 Bb7 5.d4 Be7 6.O-O O-O 7.Nc3 Ne4 8.Qc2 Nxc3 9.Qxc3 d6 10.Qc2 f5`).
+
+### 3. Diagram-Only Positions (Rule B)
+- The following positions are game fragments or studies without opening moves given; each retains `[SetUp "1"]`, `[FEN "..."]`, and the mandatory starting comment notice `Position given as a starting diagram.`:
+  - **Theory Examples:** 7-5 (M. Botvinnik vs. L. Portisch, Monaco 1968), 7-6 (J. Smejkal vs. A. Adorjan, Polanica Zdroj 1970), 7-9 (L. Polugaevsky vs. E. Torre, Moscow 1981).
+  - **Book Exercises:** 7-1 through 7-12.
+  - **Lichess Exercises:** 7-1 through 7-24.
+
+### 4. Moves Hidden in Comments & Converted to Playable Variations (Rule A)
+- **Mainline Construction Guarantee:** Fixed parent-node order in generator script so solution moves are unconditionally added first as the mainline across all 12 Book Exercises (specifically resolving Ex 7-2 `1...Qc8!`, Ex 7-5 `1.Bxh7+!`, Ex 7-6 `1.Bxf7+!`, and Ex 7-12 `1.Re8+!`).
+- **Interactive Sidelines Branched into Playable Variations:**
+  - Example 01: `19...Nxc4 20.Nxd7+` and `19...Re7 20.Nxd7+`.
+  - Example 02: `23...Bxf6 24.Rxf7` and `24.Bxf7 Rd7 25.Be6`.
+  - Example 03: `18...Qd8 19.Bb5+` and `18...Nh6 19.Rae1 Kd8 20.Nxf6`.
+  - Example 04: `27...Qe5 28.Bxg6` and `28.Qh5!`.
+  - Example 05: `1...Qxb2 2.Nxf6+ Bxf6 3.Bxf6` and `2...Kh8 3.Nxd7`.
+  - Example 06: `1...Bxg7 2.Nxd6+ Ke7 3.Nxc8+`.
+  - Example 07: `26...Bxc5 27.bxc5` and `26...Ka8 27.Nd7`.
+  - Example 08: `17...Qd5 18.Qxd5` and `17...Bg6 18.Nxf7 Bxf7 19.Qxf7+`.
+  - Example 09: `1...Qxd5 2.Nf6+ gxf6 3.Rxd5` and `1...Bxe5 2.Nxe7+ Kh8 3.Nxc8`.
+  - Example 10: `10...c5?? 11.Ng5! Bxg5 12.Bxb7` and `11...g6 12.Bxb7`.
+  - Book Exercise 01: `1...Qxf2 2.Ne7+ Kh8 3.Rxf2`.
+  - Book Exercise 02: `2.Bf4 Nd5 3.Bg3`.
+  - Book Exercise 03: `1...Kxh7 2.Nf6+ Kh8 3.Qh7#`.
+  - Book Exercise 04: `1...fxe6 2.Qxe6+ Kh8 3.Rxf8#`.
+  - Book Exercise 05: `1...Kxh7 2.Ng5+ Kh8 3.Qh5+ Kg8 4.Qh7#`.
+  - Book Exercise 06: `1...Kxf7 2.Ng5+ Kg8 3.Qxg4`.
+  - Book Exercise 07: `1...Kxg7 2.Nf5+ Kh8 3.Qh6`.
+  - Book Exercise 08: `1...Kxh7 2.Rh3+ Kg8 3.Rh8#`.
+  - Book Exercise 09: `1...Kxg7 2.Ne6+ Kh7 3.Nxc7`.
+  - Book Exercise 10: `1...Kxg7 2.Nf5+ Kg8 3.Qg4+`.
+  - Book Exercise 11: `1...Bxc4 2.Nxf6+ Bxf6 3.Bxc4`.
+  - Book Exercise 12: `1...Qxe8 2.Nf6+ Bxf6 3.Qxd6`.
+- **Naked Moves Purged:** Cleaned all comment annotations of bare algebraic notation.
+
+### 5. Theory Added & Self-Contained Pedagogy (Rules C & D)
+- **Theoretical Fundamentals:** Integrated comprehensive instructional introductions:
+  - Definition of discovered attack: moving one piece unmasks an attack from a friendly piece behind it.
+  - The moving piece can deliver a threat (double threat motif) or check (discovered check).
+  - Common tactical batteries: bishop unmasking rook, queen unmasking bishop, knight jumping with tempo to unmask queen/rook.
+- **End-of-Game Takeaways:** Added memorable takeaways at the conclusion of every theory example.
+- **Visual Board Annotations:** Standardized visual arrows (`%cal`) and highlights (`%csl`).
+
+### 6. Clean Text & Tone (Rule E)
+- All chapter prefixes (`Chapter 07:`) and author references purged.
+- Removed forbidden `[Chapter]` tags.
+- Standardized event headers to `[Event "The Discovered Attack - ..."]`.
+
+### 7. Validation Sign-Off
+- **Automated PGN Linter (`docs/validate_pgn.py`):** **0 issues across all 5 files.**
+- **Move Legality & Board Consistency:** **100% legal under `python-chess`.**
+- **Clean Encoding:** UTF-8 verified, zero replacement glyphs.

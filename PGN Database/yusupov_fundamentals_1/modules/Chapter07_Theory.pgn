@@ -1,18 +1,15 @@
-[Event "Chapter 07: The Discovered Attack - Definition"]
+[Event "The Discovered Attack - Example 01"]
 [Site "Opening Analysis"]
 [Date "2008.??.??"]
 [Round "7.01"]
-[White "Analysis"]
-[Black "Example 1"]
+[White "White"]
+[Black "Black"]
 [Result "0-1"]
 [Annotator "Chess Analysis"]
-[Chapter "7"]
 [Section "Theory"]
 [Topic "The discovered attack"]
 
-{ CHAPTER 07: THE DISCOVERED ATTACK
-
-THEORY CONCEPT: THE DISCOVERED ATTACK
+{ The discovered attack: French Defence Trap.
 
 If, by moving away, a piece opens up a line of attack (file, rank or diagonal) for a friendly piece lying behind it, this is called a discovered attack.
 
@@ -24,24 +21,27 @@ The discovered attack is extraordinarily dangerous because the moving piece and 
 { This typical discovered attack can easily be overlooked. By capturing in the center, the knight unmasks the c8-h3 diagonal battery against White's bishop, while simultaneously attacking the bishop itself! Black wins a pawn. [%csl Re5,Rd7][%cal d7b5,e5b5] }
 7. Bxd7+ { White trades bishops. } ( 7. Nxe5 { White recaptures the knight. }
 7... Bxb5 $15
-{ Black captures the bishop on b5 and remains a pawn ahead (0-1). } ) 7... Nxd7
-$15 { Black remains a healthy pawn ahead with a superior position (0-1). } 0-1
+{ Black captures the bishop on b5 and remains a pawn ahead (-+). } ) 7... Nxd7
+$15
+{ Black remains a healthy pawn ahead with a superior position.
+
+Takeaway: Before developing a piece to an apparently active square, verify whether an opponent can uncover a latent attack against it with tempo. }
+0-1
 
 
 
-[Event "Chapter 07: The Discovered Attack - Line Clearance"]
+[Event "The Discovered Attack - Example 02"]
 [Site "Moscow"]
 [Date "1955.??.??"]
 [Round "7.02"]
-[White "Karff"]
+[White "Mona May Karff"]
 [Black "Graf-Stivenson"]
 [Result "0-1"]
 [Annotator "Chess Analysis"]
-[Chapter "7"]
 [Section "Theory"]
 [Topic "Opening rank for discovered attack"]
 
-{ Opening a rank for a discovered attack.
+{ Opening a rank for a discovered attack: Karff vs. Graf-Stivenson, Moscow 1955.
 
 In this game Black exploits White's loose knight on g5 with a tactical strike along the fifth rank. }
 1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 c6 5. Nf3 Nbd7 6. e3 Qa5 7. cxd5
@@ -52,24 +52,25 @@ Qc2 $6 { Careless queen development. } 7... Ne4
 Nxg5 { Eliminating the bishop. } 9. Nxg5 { Recapturing. } 9... dxc4 $1
 { This discovered attack unmasks the black queen along the fifth rank to strike the knight on g5, while simultaneously attacking the bishop on d3 with the pawn. [%csl Ra5,Rc4][%cal a5g5,c4d3] }
 10. Bxc4 { White recaptures the pawn. } 10... Qxg5 $15
-{ White has lost a piece and resigned (0-1). } ) 8... Bb4 $15
-{ Black maintains strong pressure. } ) 0-1
+{ White has lost a piece and resigned.
+
+Takeaway: Unmasking a horizontal line of attack along a rank can be just as deadly as opening a file or diagonal. }
+) 8... Bb4 $15 { Black maintains strong pressure (-+). } ) 0-1
 
 
 
-[Event "Chapter 07: The Discovered Attack - Discovered Check"]
+[Event "The Discovered Attack - Example 03"]
 [Site "Opening Analysis"]
 [Date "2008.??.??"]
 [Round "7.03"]
-[White "Analysis"]
-[Black "Milner-Barry Gambit Trap"]
+[White "White"]
+[Black "Black"]
 [Result "1-0"]
 [Annotator "Chess Analysis"]
-[Chapter "7"]
 [Section "Theory"]
 [Topic "Discovered attack with check"]
 
-{ THEORY CONCEPT: DISCOVERED CHECK
+{ Discovered check: Milner-Barry Gambit Trap.
 
 A particularly effective form of this attack is the discovered attack with check. The piece which moves away frequently wins material on the next move, because the opponent must first react to the check! }
 1. e4 e6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 Qb6 6. Bd3 cxd4 7. cxd4 Bd7
@@ -80,185 +81,211 @@ A particularly effective form of this attack is the discovered attack with check
 { Discovered check! The bishop checks the enemy king while unmasking the d-file battery against Black's unprotected queen. White wins the queen! [%csl Rb5,Rd1][%cal b5e8,d1d4] }
 9... Bd7 { Black blocks the check. } 10. Bxd7+ { White trades. } 10... Kxd7
 { King recaptures. } 11. Qxd4 $18
-{ White captures the queen with a decisive material advantage (1-0). } ) 8. O-O
-{ White sacrifices the d4-pawn for rapid development. } 1-0
+{ White captures the queen with a decisive material advantage.
+
+Takeaway: A discovered check leaves the defender zero time to save an unprotected piece because parrying the check is legally mandatory. }
+) 8. O-O { White sacrifices the d4-pawn for rapid development. } 1-0
 
 
 
-[Event "Chapter 07: The Discovered Attack - Grandmaster Blunder"]
+[Event "The Discovered Attack - Example 04"]
 [Site "Leipzig Olympiad"]
 [Date "1960.??.??"]
 [Round "7.04"]
-[White "T.Ghitescu"]
-[Black "R.Fischer"]
+[White "Theodor Ghitescu"]
+[Black "Robert James Fischer"]
 [Result "0-1"]
 [Annotator "Chess Analysis"]
-[Chapter "7"]
 [Section "Theory"]
 [Topic "Discovered attack with check winning queen"]
 
-{ Even an experienced master can fall victim to a discovered attack with check. }
+{ Discovered attack with check: T. Ghitescu vs. R. Fischer, Leipzig Olympiad 1960.
+
+Even an experienced grandmaster can sometimes commit a beginner's mistake when lines open unexpectedly. }
 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 O-O 5. Bd3 d5 6. Nf3 Nc6 7. O-O dxc4 8.
 Bxc4 Bd6 9. Bb5 e5 10. Bxc6 exd4 $1 { A strong intermediate move. } 11. exd4
 bxc6 12. Bg5 Re8 13. Qd3 c5 $1 { Challenging White's center. } 14. dxc5 $4
 { A shocking oversight. } 14... Bxh2+ $1
-{ Another typical discovered attack with check. The bishop gives check on the kingside while unmasking the queen battery along the open d-file. White resigned immediately (0-1). [%csl Rh2,Rd8][%cal h2g1,d8d3] }
+{ Another typical discovered attack with check. The bishop gives check on the kingside while unmasking the queen battery along the open d-file. White resigned immediately. [%csl Rh2,Rd8][%cal h2g1,d8d3] }
 15. Nxh2 { If White recaptures the bishop... } 15... Qxd3 $15
-{ Black takes the queen with a decisive advantage (0-1). } 0-1
+{ Black takes the queen with a decisive advantage (-+).
+
+Takeaway: Unprotected major pieces on open files are tactical accidents waiting to happen. Always watch for sacrificial discovered checks that expose them. }
+0-1
 
 
 
-[Event "Chapter 07: The Discovered Attack - Decoy & Queen Win"]
+[Event "The Discovered Attack - Example 05"]
 [Site "London"]
 [Date "1883.??.??"]
 [Round "7.05"]
-[White "J.Zukertort"]
-[Black "J.Blackburne"]
+[White "Johannes Zukertort"]
+[Black "Joseph Henry Blackburne"]
 [Result "1-0"]
-[FEN "5k2/pb2q3/1p6/2pPB3/4Q3/1P2R3/P1r3PP/6K1 w - - 0 1"]
+[FEN "5k2/pb2q3/1p6/2rPB3/4Q3/1P2R3/P1r3PP/6K1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "7"]
 [Section "Theory"]
 [Topic "Decoy tactics and queen win"]
 
-{ THEORY CONCEPT: DECOY TACTICS & WINNING THE QUEEN
+{ Position given as a starting diagram.
 
-White finds a stunning discovered attack to crown one of the greatest games in chess history. [%csl Ge5,Gf8,Ge4,Ge7][%cal e5g7,e4e7] }
+Decoy tactics and winning the queen: J. Zukertort vs. J. Blackburne, London 1883.
+
+White finds a stunning discovered attack to crown one of the greatest attacking masterpieces in chess history. [%csl Ge5,Gf8,Ge4,Ge7][%cal e5g7,e4e7] }
 1. Bg7+ $1
 { This discovered attack wins White the queen and the game. [%csl Rg7,Re4][%cal g7f8,e4e7] }
 1... Kg8 { Black avoids immediate mate. } ( 1... Qxg7
 { Taking the bishop falls into instant mate. } 2. Qe8# $1
 { Checkmate on the back rank! } ) ( 1... Kxg7
 { Taking the bishop allows a simple queen capture with check. } 2. Qxe7+ $18
-{ White wins the queen with check. } ) 2. Qxe7 $18
-{ White captures the queen with an overwhelming advantage. Black resigned (1-0). }
+{ White wins the queen with check (+-). } ) 2. Qxe7 $18
+{ White captures the queen with an overwhelming advantage. Black resigned.
+
+Takeaway: When setting up a discovered attack, examine candidate moves that deliver check while uncovering an attack on a high-value piece. }
 1-0
 
 
 
-[Event "Chapter 07: The Discovered Attack - Queen Sacrifice into Discovered Check"]
-[Site "USA Ch, Chicago"]
+[Event "The Discovered Attack - Example 06"]
+[Site "Chicago"]
 [Date "1973.??.??"]
 [Round "7.06"]
-[White "S.Reshevsky"]
-[Black "R.Byrne"]
+[White "Samuel Reshevsky"]
+[Black "Robert Byrne"]
 [Result "0-1"]
-[FEN "6rk/p5bp/1p1Q4/2p1B3/2P5/1P2R3/q5PK/8 b - - 0 1"]
+[FEN "6rk/p5bp/1p1Q4/2p1B3/2P5/1P2R2P/q5PK/8 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "7"]
 [Section "Theory"]
 [Topic "Decoy queen sacrifice into discovered check"]
 
-{ Black prepares a devastating discovered attack through a brilliant decoy sacrifice! [%csl Ga2,Gg2,Gg8,Gd6][%cal a2g2,g7e5,g8g2] }
-1... Bxe5+ $2
-{ Recapturing immediately on e5 is bad on account of White's counter-check. } (
+{ Position given as a starting diagram.
+
+Decoy queen sacrifice into discovered check: S. Reshevsky vs. R. Byrne, Chicago 1973.
+
+Black prepares a devastating discovered attack through a brilliant queen sacrifice on g2! [%csl Ga2,Gg2,Gg8,Gd6][%cal a2g2,g7e5,g8g2] }
 1... Qxg2+ $3
 { Black sacrifices the queen to lure the white king onto g2! [%csl Rg2][%cal a2g2] }
-2. Kxg2 { White is forced to capture the queen. } 2... Bxe5+ $1
-{ Discovered check! The bishop unmasks the g-file rook against White's queen while delivering check! Black regains the queen with interest! White resigned (0-1). [%csl Re5,Rg8][%cal e5g2,g8d6] }
-3. Kh3 { King steps aside. } ( 3. Rg3 { White blocks with the rook. } 3... Bxd6
-$15 { Black wins the queen (0-1). } ) 3... Bxd6 $15
-{ Black wins the queen with an easy win (0-1). } ) 2. Qxe5+ { Counter-check! }
-2... Rg7 { Forced. } 3. Rg3 $18 { White wins (1-0). } 0-1
+( 1... Bxe5+ $2
+{ Recapturing immediately on e5 is bad on account of White's counter-check. }
+2. Qxe5+ { Counter-check! } 2... Rg7 { Forced. } 3. Rg3 $18
+{ White wins (+-). } ) 2. Kxg2 { White is forced to capture the queen. } 2...
+Bxe5+ $1
+{ Discovered check! The bishop unmasks the g-file rook against White's queen while delivering check! Black regains the queen with interest! White resigned. [%csl Re5,Rg8][%cal e5g2,g8d6] }
+3. Kh1 { King steps aside. } ( 3. Rg3 { White blocks with the rook. } 3... Bxd6
+$15 { Black wins the queen (-+). } ) 3... Bxd6 $15
+{ Black wins the queen with an easy win (-+).
+
+Takeaway: When calculating discovered attacks, consider bold decoy sacrifices that pull the opposing king onto an unmasked diagonal or file. }
+0-1
 
 
 
-[Event "Chapter 07: The Discovered Attack - Queen and Rook Fork"]
+[Event "The Discovered Attack - Example 07"]
 [Site "Cascavel"]
 [Date "1996.??.??"]
 [Round "7.07"]
-[White "F.Ferraro"]
-[Black "T.Navarro"]
+[White "F. Ferraro"]
+[Black "T. Navarro"]
 [Result "1-0"]
 [Annotator "Chess Analysis"]
-[Chapter "7"]
 [Section "Theory"]
 [Topic "The discovered attack threatens mate and material"]
 
-{ THEORY CONCEPT: DISCOVERED ATTACK THREATENS MATE & MATERIAL
+{ Discovered attack threatens mate & material: F. Ferraro vs. T. Navarro, Cascavel 1996.
 
-A discovered attack is particularly effective if it is linked to a threat of mate, or if a very valuable piece is attacked. }
+A discovered attack is particularly effective if it is linked to a threat of mate, or if a very valuable piece is simultaneously attacked. }
 1. e4 c5 2. Nf3 d6 3. Bb5+ Bd7 4. Bxd7+ Qxd7 5. O-O Nf6 6. e5 dxe5 7. Nxe5 Qc7
 8. d4 $5 { An enterprising central thrust. } 8... cxd4 9. Bf4 Qb6
 { Better is this theoretical queen move. } ( 9... e6 $2
 { This advance walks into a discovered attack. } 10. Ng6 $1
-{ A typical discovered attack. White unmasks the dark-squared bishop against Black's queen, while the jumping knight simultaneously forks the corner rook. Black resigned (1-0). [%csl Rg6,Rf4][%cal f4c7,g6h8] }
+{ A typical discovered attack. White unmasks the dark-squared bishop against Black's queen, while the jumping knight simultaneously forks the corner rook. Black resigned.
+
+Takeaway: Discovered attacks that combine threats against the queen with secondary captures leave the defender with no good escape. [%csl Rg6,Rf4][%cal f4c7,g6h8] }
 10... Bd6 { Desperation defense. } 11. Bxd6 { White trades. } 11... Qxd6
-{ Recapturing. } 12. Nxh8 $18 { White wins the exchange and the game (1-0). } )
+{ Recapturing. } 12. Nxh8 $18 { White wins the exchange and the game (+-). } )
 1-0
 
 
 
-[Event "Chapter 07: The Discovered Attack - Double Threat of Mate and Queen"]
-[Site "Corr."]
+[Event "The Discovered Attack - Example 08"]
+[Site "Correspondence"]
 [Date "1973.??.??"]
 [Round "7.08"]
 [White "Medor"]
 [Black "Zunker"]
 [Result "1-0"]
 [Annotator "Chess Analysis"]
-[Chapter "7"]
 [Section "Theory"]
 [Topic "Discovered attack with mate threat"]
 
-{ Discovered attack with double threat of mate and queen capture. } 1. e4 c5 2.
-Nf3 Nc6 3. d4 cxd4 4. Nxd4 g6 5. c4 Nf6 6. Nc3 Nxd4 7. Qxd4 d6 8. Bg5 Bg7 9.
-Be2 O-O 10. Qd2 Qa5 11. O-O Rd8 $6 { This rook move is slightly inaccurate. }
-12. Bh6 Bh8 $4 { A blunder that allows a crushing tactical blow. } 13. Nd5 $1
-{ With the double threat of knight checkmate and winning the queen. Black cannot meet both threats at once. Black resigned (1-0). [%csl Rd5,Rd2][%cal d5e7,d2a5] }
+{ Discovered attack with double threat of mate and queen: Medor vs. Zunker, 1973.
+
+White executes a crushing discovered attack where the unmasked piece threatens mate and the leaping piece wins the queen. }
+1. e4 c5 2. Nf3 Nc6 3. d4 cxd4 4. Nxd4 g6 5. c4 Nf6 6. Nc3 Nxd4 7. Qxd4 d6 8.
+Bg5 Bg7 9. Be2 O-O 10. Qd2 Qa5 11. O-O Rd8 $6
+{ This rook move is slightly inaccurate. } 12. Bh6 Bh8 $4
+{ A blunder that allows a crushing tactical blow. } 13. Nd5 $1
+{ With the double threat of knight checkmate and winning the queen. Black cannot meet both threats at once. Black resigned.
+
+Takeaway: Whenever an enemy queen ventures to an unprotected square on the flank, look for central knight jumps that unmask lines against it while threatening checkmate. [%csl Rd5,Rd2][%cal d5e7,d2a5] }
 13... Qxd2 { If Black takes the queen... } ( 13... Re8
 { If Black defends e7... } 14. Qxa5 $18
-{ White simply captures the queen (1-0). } ) 14. Nxe7# $1
+{ White simply captures the queen (+-). } ) 14. Nxe7# $1
 { Checkmate with the knight! } 1-0
 
 
 
-[Event "Chapter 07: The Discovered Attack - The Popiel-Marco Motif"]
+[Event "The Discovered Attack - Example 09"]
 [Site "Monte Carlo"]
 [Date "1902.??.??"]
 [Round "7.09"]
-[White "I.Von Popiel"]
-[Black "G.Marco"]
+[White "Ignatz von Popiel"]
+[Black "Georg Marco"]
 [Result "0-1"]
 [FEN "7k/1b1r2p1/p6p/1p2qN2/3bP3/3Q4/P5PP/1B1R3K b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "7"]
 [Section "Theory"]
 [Topic "Discovered attack with double threat of mate and queen"]
 
-{ THEORY CONCEPT: TACTICAL MASTERY & OVERLOOKED ATTACKS
+{ Position given as a starting diagram.
+
+Overlooked discovered attack: I. von Popiel vs. G. Marco, Monte Carlo 1902.
 
 The bishop on d4 is pinned to the rook on d7 and attacked by White's rook and knight. Believing his bishop was inevitably lost, Georg Marco resigned here! Yet Black could have won the game immediately with a brilliant discovered attack. [%csl Gd4,Gd7,Gd3,Gh2][%cal d4g1,d7d3,e5h2] }
 1... Bg1 $3
-{ A stunning discovered attack! After this brilliant move there are two unstoppable threats: winning White's queen along the open file, and forced checkmate against the white king! White cannot defend against both. White resigned (0-1). [%csl Rg1,Rd7][%cal d7d3,e5h2] }
+{ A stunning discovered attack! After this brilliant move there are two unstoppable threats: winning White's queen along the open file, and forced checkmate against the white king! White resigned.
+
+Takeaway: Never assume a piece is lost just because it is pinned. Look for active discovered counter-strikes that create threats larger than the pin. [%csl Rg1,Rd7][%cal d7d3,e5h2] }
 2. Kxg1 { If White takes the bishop... } ( 2. Qh3
 { If White defends h2 with the queen... } 2... Rxd1 $15
-{ Black wins the rook and remains completely winning (0-1). } ) ( 2. Qg3
+{ Black wins the rook and remains completely winning (-+). } ) ( 2. Qg3
 { If White offers a queen trade... } 2... Qxg3 $15
-{ Black takes the queen (0-1). } ) 2... Rxd3 $15
-{ Black captures the queen (0-1). } 0-1
+{ Black takes the queen (-+). } ) 2... Rxd3 $15
+{ Black captures the queen (-+). } 0-1
 
 
 
-[Event "Chapter 07: The Discovered Attack - Mate Threat and Exchange Win"]
+[Event "The Discovered Attack - Example 10"]
 [Site "California"]
 [Date "1993.??.??"]
 [Round "7.10"]
-[White "V.Kanzaveli"]
-[Black "J.Running"]
+[White "V. Kanzaveli"]
+[Black "J. Running"]
 [Result "1-0"]
 [Annotator "Chess Analysis"]
-[Chapter "7"]
 [Section "Theory"]
 [Topic "Discovered attack with mate threat winning exchange"]
 
-{ Discovered attack with a mate threat that wins material. } 1. Nf3 Nf6 2. c4
-e6 3. g3 b6 4. Bg2 Bb7 5. d4 Be7 6. O-O O-O 7. Nc3 Ne4 8. Qc2 Nxc3 9. Qxc3 d6
-10. Qc2 f5 { This pawn advance was necessary to prevent Ng5. } ( 10... c5 $4
-{ A decisive tactical mistake. } 11. Ng5 $1
+{ Discovered attack with mate threat: V. Kanzaveli vs. J. Running, California 1993.
+
+White demonstrates a classical discovered trick, creating an unstoppable checkmate threat that wins decisive material. }
+1. Nf3 Nf6 2. c4 e6 3. g3 b6 4. Bg2 Bb7 5. d4 Be7 6. O-O O-O 7. Nc3 Ne4 8. Qc2
+Nxc3 9. Qxc3 d6 10. Qc2 f5
+{ This pawn advance was necessary to prevent White's knight from leaping to g5. }
+( 10... c5 $4 { A decisive tactical mistake. } 11. Ng5 $1
 { Another typical tactical trick. White creates a mating threat along the b1-h7 diagonal while unmasking the fianchettoed bishop against Black's queenside bishop. [%csl Rg5,Rg2][%cal c2h7,g2b7] }
 11... g6 { If Black parries the mate with a pawn move... } ( 11... Bxg5
 { Forced, to eliminate the checkmate threat. } 12. Bxb7
@@ -267,8 +294,10 @@ e6 3. g3 b6 4. Bg2 Bb7 5. d4 Be7 6. O-O O-O 7. Nc3 Ne4 8. Qc2 Nxc3 9. Qxc3 d6
 { Black develops the knight. } 14. Bxa8
 { White captures the rook, winning the exchange. } 14... Qxa8
 { Black recaptures. } 15. Rfd1 $18
-{ White has won the exchange and the game (1-0). } ) 12. Bxb7 $18
-{ White wins a clean bishop. } ) 1-0
+{ White has won the exchange and the game.
+
+Takeaway: Aligning your queen and bishop in a battery while unmasking another diagonal is a lethal double threat that wins decisive material. }
+) 12. Bxb7 $18 { White wins a clean bishop (+-). } ) 1-0
 
 
 

@@ -1,33 +1,37 @@
-[Event "Chapter 07: Book Exercise 7-1"]
-[Site "World Ch, Reykjavik (8)"]
+[Event "The Discovered Attack - Book Exercise 01"]
+[Site "Reykjavik"]
 [Date "1972.??.??"]
 [Round "7.11"]
-[White "R.Fischer"]
-[Black "B.Spassky"]
+[White "Robert James Fischer"]
+[Black "Boris Spassky"]
 [Result "1-0"]
 [FEN "1r4k1/3nppbp/p2p2p1/q7/2b5/2N3P1/P2QPPBP/2RR2K1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "7"]
 [Section "Book Exercises"]
+[Topic "Discovered attack winning material"]
 [Difficulty "★"]
-[Points "1"]
+[Points "1 point"]
 
-{ Ex. 7-1 (1 point)
+{ Position given as a starting diagram.
 
-White to move. Find the decisive discovered attack! [%csl Gc3,Gd2,Gc4,Ge7][%cal c3d5,d2c4] }
+White to move and win.
+
+Difficulty: ★ | Pass Mark: 1 point
+Topic: Discovered attack winning material.
+
+Find the decisive discovered attack that unmasks the white queen and wins material! [%csl Gc3,Gd2,Gc4,Ge7][%cal c3d5,d2c4] }
 1. Nd5 $1
-{ Discovered attack unmasking White's queen against Black's c4-bishop while attacking e7 (1 point). [%csl Rd5,Rd2][%cal c3d5,d2c4] }
+{ 1 point! Discovered attack unmasking White's queen against Black's c4-bishop while attacking e7. [%csl Rd5,Rd2][%cal c3d5,d2c4] }
 1... Qxd2 { Black trades queens. } 2. Nxe7+
 { Intermediate check winning a pawn! } 2... Kf8 { King moves. } 3. Rxd2
 { Recapturing the queen. } 3... Kxe7 { King takes knight. } 4. Rxc4
 { White wins a clean pawn with complete control. } 4... Rb1+ { Counter-check. }
-5. Bf1 $18 { White is a pawn ahead with a technically winning endgame (1-0). }
-1-0
+5. Bf1 $18 { White is a pawn ahead with a technically winning endgame. } 1-0
 
 
 
-[Event "Chapter 07: Book Exercise 7-2"]
+[Event "The Discovered Attack - Book Exercise 02"]
 [Site "Correspondence"]
 [Date "1959.??.??"]
 [Round "7.12"]
@@ -37,28 +41,33 @@ White to move. Find the decisive discovered attack! [%csl Gc3,Gd2,Gc4,Ge7][%cal 
 [FEN "3kr1r1/ppp2p1p/2bp4/2nNPB2/2P2P2/1P6/P1QB1qPP/R6K w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "7"]
 [Section "Book Exercises"]
+[Topic "Discovered defense and mating threat"]
 [Difficulty "★★"]
-[Points "2"]
+[Points "2 points"]
 
-{ Ex. 7-2 (2 points)
+{ Position given as a starting diagram.
 
-White to move. Find the defensive and offensive discovered motif! [%csl Gd2,Gc2,Gg2,Gc7][%cal d2a5,c2g2] }
-1. exd6 $4 { This blunder allows immediate checkmate. } ( 1. Be1 $4
-{ This blunder allows back-rank mate. } 1... Qf1# $1 { Checkmate on f1! } ) (
+White to move and win.
+
+Difficulty: ★★ | Pass Mark: 2 points
+Topic: Discovered defense and mating threat.
+
+White's king is under mortal threat. Find the simultaneous defensive and offensive discovered motif! [%csl Gd2,Gc2,Gg2,Gc7][%cal d2a5,c2g2] }
 1. Ba5 $1
-{ Discovered defence: unmasks White's queen along the second rank to guard against mate, while simultaneously creating a deadly checkmating threat of White's own (2 points). [%csl Ra5,Rc2][%cal d2a5,c2g2,a5c7] }
-1... Qxc2 { Greedy queen capture falls into checkmate. } ( 1... Bxd5
-{ Black removes the knight. } 2. Qxf2 { White captures the black queen. } 2...
-Bxg2+ { Desperado check. } 3. Qxg2 { Queen takes bishop. } 3... Rxg2
-{ Rook takes queen. } 4. Kxg2 $18
-{ White is a rook ahead and wins easily (1-0). } ) 2. Bxc7# $1
-{ Checkmate by bishop on c7! } ) 1... Qxg2# $1 { Checkmate on g2! } 1-0
+{ 2 points! Discovered defence: unmasks White's queen along the second rank to guard against mate, while simultaneously creating a deadly checkmating threat of White's own. [%csl Ra5,Rc2][%cal d2a5,c2g2,a5c7] }
+( 1. exd6 $4 { This blunder allows immediate checkmate. } 1... Qxg2# $1
+{ Checkmate on g2! } ) ( 1. Be1 $4 { This blunder allows back-rank mate. } 1...
+Qf1# $1 { Checkmate on f1! } ) 1... Bxd5 { Black removes the knight. } ( 1...
+Qxc2 { Greedy queen capture falls into checkmate. } 2. Bxc7# $1
+{ Checkmate by bishop on c7! } ) 2. Qxf2 { White captures the black queen. }
+2... Bxg2+ { Desperado check. } 3. Qxg2 { Queen takes bishop. } 3... Rxg2
+{ Rook takes queen. } 4. Kxg2 $18 { White is a rook ahead and wins easily. }
+1-0
 
 
 
-[Event "Chapter 07: Book Exercise 7-3"]
+[Event "The Discovered Attack - Book Exercise 03"]
 [Site "Tartu"]
 [Date "1979.??.??"]
 [Round "7.13"]
@@ -68,111 +77,131 @@ Bxg2+ { Desperado check. } 3. Qxg2 { Queen takes bishop. } 3... Rxg2
 [FEN "8/2p1kp2/1p6/2r5/4r1PK/P2R3P/4n3/4Q3 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "7"]
 [Section "Book Exercises"]
+[Topic "Decoy and discovered attack combination"]
 [Difficulty "★★"]
-[Points "2"]
+[Points "2 points"]
 
-{ Ex. 7-3 (2 points)
+{ Position given as a starting diagram.
 
-Black to move. Find the decoy and discovered attack combination! [%csl Ge4,Gh4,Ge2,Gc5,Ge1][%cal e4h4,e2f4,c5e1] }
-1... Rh5+ $3 { A superb decoy sacrifice (1 point). [%csl Rh5][%cal e4h5] } 2.
-Kxh5 { White is forced to capture the rook. } 2... Ng3+ $4
-{ The wrong discovered attack. } ( 2... Nf4+ $1
-{ The correct discovered attack, unmasking the rook on c5 against White's queen on e1 (1 point). White resigned (0-1). [%csl Rf4,Rc5][%cal f4h5,c5e1] }
-3. Kg5 { King retreats. } 3... Ne6+ { Intermediate check! } 4. Kf5
+Black to move and win.
+
+Difficulty: ★★ | Pass Mark: 2 points (1 point for the initial decoy sacrifice, 1 point for the discovered check)
+Topic: Decoy and discovered attack combination.
+
+Find the forced sequence that wins White's queen! [%csl Ge4,Gh4,Ge2,Gc5,Ge1][%cal e4h4,e2f4,c5e1] }
+1... Rh5+ $3 { 1 point! A superb decoy sacrifice. [%csl Rh5][%cal e4h5] } 2.
+Kxh5 { White is forced to capture the rook. } 2... Nf4+ $1
+{ 1 point! The correct discovered attack, unmasking the rook on c5 against White's queen on e1. White resigned. [%csl Rf4,Rc5][%cal f4h5,c5e1] }
+( 2... Ng3+ $4 { The wrong discovered attack. } 3. Qxg3 $18
+{ White simply captures the knight with a winning position (+-). } ) 3. Kg5
+{ King retreats. } 3... Ne6+ { Intermediate check! } 4. Kf5
 { King steps forward. } 4... Rxe1 $15
-{ Black wins White's queen and the game (0-1). } ) 3. Qxg3 $18
-{ White simply captures the knight with a winning position. } 0-1
+{ Black wins White's queen and the game (-+). } 0-1
 
 
 
-[Event "Chapter 07: Book Exercise 7-4"]
-[Site "London (12)"]
+[Event "The Discovered Attack - Book Exercise 04"]
+[Site "London"]
 [Date "1858.??.??"]
 [Round "7.14"]
-[White "P.Morphy"]
-[Black "J.Loewenthal"]
+[White "Paul Morphy"]
+[Black "Johann Loewenthal"]
 [Result "1-0"]
 [FEN "r3k2r/pp1n1ppp/2p1b3/3pP3/3P1N2/q2BQ3/P1P3PP/R4RK1 w kq - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "7"]
 [Section "Book Exercises"]
+[Topic "Discovered attack with check winning queen"]
 [Difficulty "★"]
-[Points "1"]
+[Points "1 point"]
 
-{ Ex. 7-4 (1 point)
+{ Position given as a starting diagram.
 
-White to move. Find the discovered attack that wins Black's queen! [%csl Gd3,Ge3,Ga3,Gf8][%cal f4e6,d3g6,e3a3] }
+White to move and win.
+
+Difficulty: ★ | Pass Mark: 1 point
+Topic: Discovered attack with check winning queen.
+
+Find the discovered attack that wins Black's queen! [%csl Gd3,Ge3,Ga3,Gf8][%cal f4e6,d3g6,e3a3] }
 1. Nxe6 { Eliminating the defender of g6. } 1... fxe6 { Black recaptures. } 2.
 Bg6+ $1
-{ Discovered attack with check! The bishop delivers check, unmasking White's queen to capture Black's unprotected queen (1 point). Black resigned (1-0). [%csl Rg6,Re3][%cal g6e8,e3a3] }
+{ 1 point! Discovered attack with check! The bishop delivers check, unmasking White's queen to capture Black's unprotected queen. Black resigned. [%csl Rg6,Re3][%cal g6e8,e3a3] }
 2... Kd8 { King steps aside. } 3. Qxa3 $18
-{ White wins Black's queen with an overwhelming advantage (1-0). } 1-0
+{ White wins Black's queen with an overwhelming advantage (+-). } 1-0
 
 
 
-[Event "Chapter 07: Book Exercise 7-5"]
+[Event "The Discovered Attack - Book Exercise 05"]
 [Site "Manchester"]
 [Date "1890.??.??"]
 [Round "7.15"]
-[White "S.Tarrasch"]
-[Black "J.Blackburne"]
+[White "Siegbert Tarrasch"]
+[Black "Joseph Henry Blackburne"]
 [Result "1-0"]
 [FEN "3rn2k/ppb2rpp/2ppqp2/5N2/2P1P3/1P5Q/PB3PPP/3RR1K1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "7"]
 [Section "Book Exercises"]
+[Topic "Discovered attack on the queen"]
 [Difficulty "★★"]
-[Points "2"]
+[Points "2 points"]
 
-{ Ex. 7-5 (2 points)
+{ Position given as a starting diagram.
 
-White to move. Find the discovered attack on Black's queen! [%csl Gf5,Ge1,Ge6,Gf7][%cal f5h6,e1e6,h6f7] }
+White to move and win.
+
+Difficulty: ★★ | Pass Mark: 2 points (1 point for the initial jump, 1 point for the intermediate check)
+Topic: Discovered attack on the queen.
+
+Find the tactical strike that unmasks White's rook against Black's queen! [%csl Gf5,Ge1,Ge6,Gf7][%cal f5h6,e1e6,h6f7] }
 1. Nh6 $1
-{ Discovered attack: the knight attacks the rook while unmasking White's e-file rook against Black's queen (1 point). [%csl Rh6,Re1][%cal f5h6,e1e6] }
-1... gxh6 { Recapturing the knight allows a direct queen capture. } ( 1... Re7
-{ Defends the queen. } 2. Qxe6 { White trades queens. } 2... Rxe6
-{ Black recaptures. } 3. Nf7+ { Royal fork! } 3... Kg8 { King moves. } 4. Nxd8
-$18 { White wins the exchange (1-0). } ) ( 1... Qxh3
-{ Black captures White's queen. } 2. Nxf7+
-{ Intermediate fork picking up the rook! } 2... Kg8 { King steps aside. } 3.
-gxh3 { Recapturing Black's queen. } 3... Kxf7 { King recaptures knight. } 4. f4
-$18
-{ White is an exchange and pawn ahead with a completely winning endgame (1 point). }
-) 2. Qxe6 $18 { White wins Black's queen (1-0). } 1-0
+{ 1 point! Discovered attack: the knight attacks the rook while unmasking White's e-file rook against Black's queen. [%csl Rh6,Re1][%cal f5h6,e1e6] }
+1... Qxh3 { Black captures White's queen. } ( 1... gxh6
+{ Recapturing the knight allows a direct queen capture. } 2. Qxe6 $18
+{ White wins Black's queen (+-). } ) ( 1... Re7 { Defends the queen. } 2. Qxe6
+{ White trades queens. } 2... Rxe6 { Black recaptures. } 3. Nf7+
+{ Royal fork! } 3... Kg8 { King moves. } 4. Nxd8 $18
+{ White wins the exchange (+-). } ) 2. Nxf7+
+{ 1 point! Intermediate fork picking up the rook! } 2... Kg8
+{ King steps aside. } 3. gxh3 { Recapturing Black's queen. } 3... Kxf7
+{ King recaptures knight. } 4. f4 $18
+{ White is an exchange and pawn ahead with a completely winning endgame. } 1-0
 
 
 
-[Event "Chapter 07: Book Exercise 7-6"]
+[Event "The Discovered Attack - Book Exercise 06"]
 [Site "Analysis"]
 [Date "1900.??.??"]
 [Round "7.16"]
-[White "Analysis"]
-[Black "S.Tarrasch"]
+[White "White"]
+[Black "Siegbert Tarrasch"]
 [Result "0-1"]
 [FEN "r1b2rk1/ppp2ppp/1b1p1q2/3P4/BPPp4/8/PB1PQPPP/R4RK1 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "7"]
 [Section "Book Exercises"]
+[Topic "Discovered attack with pawn push"]
 [Difficulty "★"]
-[Points "1"]
+[Points "1 point"]
 
-{ Ex. 7-6 (1 point)
+{ Position given as a starting diagram.
 
-Black to move. Find the pawn advance with a discovered attack! [%csl Gd4,Gb6,Gb2,Ge2][%cal d4d3,b6b2] }
+Black to move and win.
+
+Difficulty: ★ | Pass Mark: 1 point
+Topic: Discovered attack with pawn push.
+
+Find the pawn advance with an unmasking discovered attack! [%csl Gd4,Gb6,Gb2,Ge2][%cal d4d3,b6b2] }
 1... d3 $1
-{ Discovered attack: the pawn attacks White's queen while unmasking the dark-squared bishop against White's bishop (1 point). [%csl Rd3,Rb6][%cal d4d3,b6b2] }
-2. Qxd3 { Recaptures the pawn. } ( 2. Bxf6 { White captures the queen. } 2...
-dxe2 $15 { Black captures White's queen with a winning position (0-1). } ) 2...
-Qxb2 $15 { Black wins the bishop on b2 and remains a piece ahead (0-1). } 0-1
+{ 1 point! Discovered attack: the pawn attacks White's queen while unmasking the dark-squared bishop against White's bishop. [%csl Rd3,Rb6][%cal d4d3,b6b2] }
+2. Bxf6 { White captures the queen. } ( 2. Qxd3 { Recaptures the pawn. } 2...
+Qxb2 $15 { Black wins the bishop on b2 and remains a piece ahead (-+). } ) 2...
+dxe2 $15 { Black captures White's queen with a winning position (-+). } 0-1
 
 
 
-[Event "Chapter 07: Book Exercise 7-7"]
+[Event "The Discovered Attack - Book Exercise 07"]
 [Site "Daugavpils"]
 [Date "1980.??.??"]
 [Round "7.17"]
@@ -182,24 +211,29 @@ Qxb2 $15 { Black wins the bishop on b2 and remains a piece ahead (0-1). } 0-1
 [FEN "r1b2rk1/2q2ppp/p1pppn2/8/Q1P5/B1PB4/P4PPP/R2R2K1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "7"]
 [Section "Book Exercises"]
+[Topic "Discovered attack with check winning queen"]
 [Difficulty "★"]
-[Points "1"]
+[Points "1 point"]
 
-{ Ex. 7-7 (1 point)
+{ Position given as a starting diagram.
 
-White to move. Find the combination that wins Black's queen! [%csl Ga3,Gd6,Gd3,Gh7,Gd1][%cal a3d6,d3h7,d1d6] }
+White to move and win.
+
+Difficulty: ★ | Pass Mark: 1 point
+Topic: Discovered attack with check winning queen.
+
+Find the combination that wins Black's queen! [%csl Ga3,Gd6,Gd3,Gh7,Gd1][%cal a3d6,d3h7,d1d6] }
 1. Bxd6 $1
-{ White captures on d6 (1 point). Discovered attack threat wins Black's queen. Black resigned (1-0). [%csl Rd6][%cal a3d6] }
+{ 1 point! White captures on d6. Discovered attack threat wins Black's queen. Black resigned. [%csl Rd6][%cal a3d6] }
 1... Qxd6 { Black recaptures the bishop. } 2. Bxh7+ $1
 { Discovered attack with check! The bishop checks with a sacrifice, unmasking White's open-file rook against Black's queen. [%csl Rh7,Rd1][%cal h7g8,d1d6] }
 2... Kxh7 { King captures bishop. } 3. Rxd6 $18
-{ White wins Black's queen and the game (1-0). } 1-0
+{ White wins Black's queen and the game (+-). } 1-0
 
 
 
-[Event "Chapter 07: Book Exercise 7-8"]
+[Event "The Discovered Attack - Book Exercise 08"]
 [Site "Helsinki"]
 [Date "1957.??.??"]
 [Round "7.18"]
@@ -209,77 +243,92 @@ White to move. Find the combination that wins Black's queen! [%csl Ga3,Gd6,Gd3,G
 [FEN "Q1bk4/p5p1/6r1/3p4/8/2P5/2PK1P1P/R4B1q w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "7"]
 [Section "Book Exercises"]
+[Topic "Decoy sacrifice into discovered check"]
 [Difficulty "★"]
-[Points "1"]
+[Points "1 point"]
 
-{ Ex. 7-8 (1 point)
+{ Position given as a starting diagram.
 
-White to move. Find the decoy sacrifice that wins Black's queen! [%csl Ga8,Gc8,Gf1,Gh3,Ga1,Gh1][%cal a8c8,f1h3,a1h1] }
+White to move and win.
+
+Difficulty: ★ | Pass Mark: 1 point
+Topic: Decoy sacrifice into discovered check.
+
+Find the decoy sacrifice that wins Black's queen! [%csl Ga8,Gc8,Gf1,Gh3,Ga1,Gh1][%cal a8c8,f1h3,a1h1] }
 1. Qxc8+ $3
-{ Decoy sacrifice! White gives up the queen to force Black's king onto c8 (1 point). [%csl Rc8][%cal a8c8] }
+{ 1 point! Decoy sacrifice! White gives up the queen to force Black's king onto c8. [%csl Rc8][%cal a8c8] }
 1... Kxc8 { Black is forced to recapture with the king. } 2. Bh3+ $1
-{ Discovered attack with check! The bishop delivers check, unmasking White's corner rook to capture Black's undefended queen. Black resigned (1-0). [%csl Rh3,Ra1][%cal h3c8,a1h1] }
+{ Discovered attack with check! The bishop delivers check, unmasking White's corner rook to capture Black's undefended queen. Black resigned. [%csl Rh3,Ra1][%cal h3c8,a1h1] }
 2... Kd8 { King steps aside. } 3. Rxh1 $18
-{ White captures Black's queen with complete material superiority (1-0). } 1-0
+{ White captures Black's queen with complete material superiority (+-). } 1-0
 
 
 
-[Event "Chapter 07: Book Exercise 7-9"]
+[Event "The Discovered Attack - Book Exercise 09"]
 [Site "Leningrad"]
 [Date "1956.??.??"]
 [Round "7.19"]
-[White "A.Tolush"]
-[Black "V.Antoshin"]
+[White "Alexander Tolush"]
+[Black "Vladimir Antoshin"]
 [Result "0-1"]
 [FEN "4r1k1/pb4p1/1pq2nQp/8/2PB1P1R/3R4/P5PP/6K1 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "7"]
 [Section "Book Exercises"]
+[Topic "Discovered attack with check winning queen"]
 [Difficulty "★"]
-[Points "1"]
+[Points "1 point"]
 
-{ Ex. 7-9 (1 point)
+{ Position given as a starting diagram.
 
-Black to move. Find the combination that wins White's queen! [%csl Ge8,Ge1,Gf6,Ge4,Gc6,Gg6][%cal e8e1,f6e4,c6g6] }
+Black to move and win.
+
+Difficulty: ★ | Pass Mark: 1 point
+Topic: Discovered attack with check winning queen.
+
+Find the combination that wins White's queen! [%csl Ge8,Ge1,Gf6,Ge4,Gc6,Gg6][%cal e8e1,f6e4,c6g6] }
 1... Re1+ { Decisive check dragging White's king into the center. } 2. Kf2
 { King moves. } 2... Ne4+ $1
-{ Discovered attack with check! The knight delivers check while unmasking Black's queen along the rank against White's queen (1 point). [%csl Re4,Rc6][%cal e4f2,c6g6] }
+{ 1 point! Discovered attack with check! The knight delivers check while unmasking Black's queen along the rank against White's queen. [%csl Re4,Rc6][%cal e4f2,c6g6] }
 3. Kxe1 { King takes rook. } 3... Qxg6 $15
-{ Black wins White's queen and the game (0-1). } 0-1
+{ Black wins White's queen and the game (-+). } 0-1
 
 
 
-[Event "Chapter 07: Book Exercise 7-10"]
+[Event "The Discovered Attack - Book Exercise 10"]
 [Site "Stockholm"]
 [Date "1980.??.??"]
 [Round "7.20"]
-[White "P.Votruba"]
-[Black "A.Josephson"]
+[White "Pavel Votruba"]
+[Black "A. Josephson"]
 [Result "1-0"]
 [FEN "r4rk1/ppqn1pbp/2n1b1p1/3pN3/N2P1B2/P7/1P2BPPP/R2Q1RK1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "7"]
 [Section "Book Exercises"]
+[Topic "Discovered attack threatening mate and queen"]
 [Difficulty "★"]
-[Points "1"]
+[Points "1 point"]
 
-{ Ex. 7-10 (1 point)
+{ Position given as a starting diagram.
 
-White to move. Find the discovered attack on Black's queen! [%csl Ge5,Gf4,Gc7,Gg6][%cal e5g6,f4c7] }
+White to move and win.
+
+Difficulty: ★ | Pass Mark: 1 point
+Topic: Discovered attack threatening mate and queen.
+
+Find the discovered attack on Black's queen! [%csl Ge5,Gf4,Gc7,Gg6][%cal e5g6,f4c7] }
 1. Nxg6 $1
-{ Discovered attack: the knight captures with check threats, unmasking White's bishop against Black's queen (1 point). Black resigned (1-0). [%csl Rg6,Rf4][%cal f4c7] }
+{ 1 point! Discovered attack: the knight captures with check threats, unmasking White's bishop against Black's queen. Black resigned. [%csl Rg6,Rf4][%cal f4c7] }
 1... Qxf4 { If Black captures the bishop... } ( 1... fxg6
 { If Black recaptures the knight... } 2. Bxc7 $18
-{ White wins Black's queen (1-0). } ) 2. Ne7+ $1 { Checkmate with the knight! }
+{ White wins Black's queen (+-). } ) 2. Ne7+ $1 { Checkmate with the knight! }
 1-0
 
 
 
-[Event "Chapter 07: Book Exercise 7-11"]
+[Event "The Discovered Attack - Book Exercise 11"]
 [Site "Correspondence"]
 [Date "1982.??.??"]
 [Round "7.21"]
@@ -289,52 +338,62 @@ White to move. Find the discovered attack on Black's queen! [%csl Ge5,Gf4,Gc7,Gg
 [FEN "2rr2k1/1b3ppp/ppqppb2/2n5/2P1P1Q1/1PN3P1/PB3PBP/3RR1K1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "7"]
 [Section "Book Exercises"]
+[Topic "Discovered attack with tactical jump"]
 [Difficulty "★"]
-[Points "1"]
+[Points "1 point"]
 
-{ Ex. 7-11 (1 point)
+{ Position given as a starting diagram.
 
-White to move. Find the discovered attack that wins material! [%csl Gc3,Gg4,Gf6,Gd5][%cal c3d5,g4f6] }
+White to move and win.
+
+Difficulty: ★ | Pass Mark: 1 point
+Topic: Discovered attack with tactical jump.
+
+Find the discovered attack that wins material! [%csl Gc3,Gg4,Gf6,Gd5][%cal c3d5,g4f6] }
 1. Nd5 $1
-{ Discovered attack: the knight leaps to the center, unmasking White's queen against Black's bishop while attacking the enemy queen (1 point). [%csl Rd5,Rg4][%cal c3d5,g4f6] }
-1... exd5 { Captures the knight. } ( 1... Bxb2
-{ Black captures White's bishop. } 2. Ne7+ { Royal fork! } 2... Kf8
-{ King steps aside. } 3. Nxc6 $18
-{ White wins Black's queen and the game (1-0). } ) 2. Bxf6
-{ White captures the bishop on f6. } 2... g6
+{ 1 point! Discovered attack: the knight leaps to the center, unmasking White's queen against Black's bishop while attacking the enemy queen. [%csl Rd5,Rg4][%cal c3d5,g4f6] }
+1... Bxb2 { Black captures White's bishop. } ( 1... exd5
+{ Captures the knight. } 2. Bxf6 { White captures the bishop on f6. } 2... g6
 { Parrying the mate threat on g7. } 3. exd5 $18
-{ White is a piece ahead with a winning attack (1-0). } 1-0
+{ White is a piece ahead with a winning attack (+-). } ) 2. Ne7+
+{ Royal fork! } 2... Kf8 { King steps aside. } 3. Nxc6 $18
+{ White wins Black's queen and the game. } 1-0
 
 
 
-[Event "Chapter 07: Book Exercise 7-12"]
-[Site "Hoogovens Beverwijk"]
+[Event "The Discovered Attack - Book Exercise 12"]
+[Site "Beverwijk"]
 [Date "1962.??.??"]
 [Round "7.22"]
-[White "P.Trifunovic"]
-[Black "M.Aaron"]
+[White "Petar Trifunovic"]
+[Black "Manuel Aaron"]
 [Result "1-0"]
 [FEN "3r1q1k/p5b1/1r3p1p/1ppBpQpP/4P3/2P3P1/PP1R1PK1/3R4 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "7"]
 [Section "Book Exercises"]
+[Topic "Discovered attack with mate and rook threat"]
 [Difficulty "★"]
-[Points "1"]
+[Points "1 point"]
 
-{ Ex. 7-12 (1 point)
+{ Position given as a starting diagram.
 
-White to move. Find the lethal discovered attack! [%csl Gd5,Gg8,Gd2,Gd8,Gh7][%cal d5g8,d2d8,f5h7] }
+White to move and win.
+
+Difficulty: ★ | Pass Mark: 1 point
+Topic: Discovered attack with mate and rook threat.
+
+Find the lethal discovered attack that threatens checkmate and wins material! [%csl Gd5,Gg8,Gd2,Gd8,Gh7][%cal d5g8,d2d8,f5h7] }
 1. Bg8 $1
-{ Threatening both checkmate on the kingside and unmasking White's doubled rooks along the d-file against Black's rook (1 point). [%csl Rg8,Rd2][%cal f5h7,d2d8] }
-1... Qxg8 { Defends against immediate mate. } ( 1... Kxg8
+{ 1 point! Threatening both checkmate on the kingside and unmasking White's doubled rooks along the d-file against Black's rook. [%csl Rg8,Rd2][%cal f5h7,d2d8] }
+1... Rxd2 { Black takes the rook. } ( 1... Qxg8
+{ Defends against immediate mate. } 2. Rxd8 { White wins the rook. } 2... Bf8
+{ Bishop blocks. } 3. R1d7 $18
+{ White has a decisive material and positional advantage (+-). } ) ( 1... Kxg8
 { Captures the bishop. } 2. Rxd8 $18
-{ White wins the queen due to the absolute pin (1-0). } ) ( 1... Rxd2
-{ Black takes the rook. } 2. Qh7# $1 { Checkmate on h7! } ) 2. Rxd8
-{ White wins the rook. } 2... Bf8 { Bishop blocks. } 3. R1d7 $18
-{ White has a decisive material and positional advantage (1-0). } 1-0
+{ White wins the queen due to the absolute pin (+-). } ) 2. Qh7# $1
+{ Checkmate on h7! } 1-0
 
 
 
