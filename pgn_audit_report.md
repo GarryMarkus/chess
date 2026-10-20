@@ -363,3 +363,86 @@ The following 19 positions from Chapter 3 are given purely as tactical diagrams 
 - **Automated PGN Linter (`docs/validate_pgn.py`):** **0 issues across all 5 files.**
 - **Move Legality & Board Consistency:** **100% legal under `python-chess`.**
 - **Clean Encoding:** UTF-8 verified, zero replacement glyphs.
+
+
+---
+
+## 🔍 Module 04 Detailed Audit & Editing Report
+
+- **Course:** `yusupov_fundamentals_1` (*Build Up Your Chess 1: The Fundamentals*)
+- **Module:** Module 04: Simple pawn endings
+- **Source Chapter:** Chapter 4: Simple pawn endings (Book pages 37–46, PDF pages 41–50)
+- **Matching Booklet PDF:** [`Chapter04_Simple_pawn_endings.pdf`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/chapters/yusupov_fundamentals_1/Chapter04_Simple_pawn_endings/Chapter04_Simple_pawn_endings.pdf)
+- **Edited PGN Files:**
+  1. [`chapters/yusupov_fundamentals_1/Chapter04_Simple_pawn_endings/Chapter04_Simple_pawn_endings.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/chapters/yusupov_fundamentals_1/Chapter04_Simple_pawn_endings/Chapter04_Simple_pawn_endings.pgn)
+  2. [`PGN Database/yusupov_fundamentals_1/Chapter04_Simple_pawn_endings.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/Chapter04_Simple_pawn_endings.pgn)
+  3. [`PGN Database/yusupov_fundamentals_1/modules/Chapter04_Theory.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/modules/Chapter04_Theory.pgn)
+  4. [`PGN Database/yusupov_fundamentals_1/modules/Chapter04_Book_Exercises.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/modules/Chapter04_Book_Exercises.pgn)
+  5. [`PGN Database/yusupov_fundamentals_1/modules/Chapter04_Lichess_Exercises.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/modules/Chapter04_Lichess_Exercises.pgn)
+  6. Synchronized master: [`PGN Database/yusupov_fundamentals_1/Complete_Course_All_Chapters.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/Complete_Course_All_Chapters.pgn)
+
+### 1. Games and Exercises Checked
+- **Total games audited:** **46**
+  - **Theory Examples:** 10 (Diagrams 4-1 to 4-10)
+  - **Book Exercises:** 12 (Exercises 4-1 to 4-12)
+  - **Practice Exercises:** 24 (Lichess tactical puzzles 01 to 24)
+
+### 2. Games Not Starting at Move 1 & How They Were Resolved (Rule B)
+- All positions in Chapter 4 are endgame study positions and tactical tabiyas presented as starting diagrams.
+- Retained `[SetUp "1"]` and `[FEN "..."]` with the mandatory notice in every root comment:
+  `Position given as a starting diagram.`
+- Fully rectified historical/study attributions:
+  - Example 02: G. Maroczy vs. F. Marshall, Monte Carlo 1903.
+  - Example 06: Yuri Averbakh Study (1954).
+  - Example 10: R. Bianchetti Study (1925).
+  - Book Exercises 01, 05, 06, 08: N. Grigoriev studies (1923, 1925, 1930).
+  - Book Exercise 10: L. Prokes study (1940).
+
+### 3. Critical FEN & Diagram Alignments
+- Completely overhauled and corrected the theory diagrams against `Chapter04_Simple_pawn_endings.tex` and official Chessable reference files:
+  - **Diagram 4-4 (Rook Pawns):** Corrected Black king position to h2 (`8/8/8/8/8/7p/7k/5K2 w - - 0 1`), allowing legal `1.Kf2!`.
+  - **Diagram 4-5 (Corner Stalemate Trap):** Corrected FEN to `8/7K/5k2/7P/8/8/8/8 w - - 0 1` (`1.Kg8! Kg5`).
+  - **Diagram 4-6 (Averbakh Study):** Corrected FEN to `8/8/8/8/1k6/7K/7P/8 w - - 0 1` (`1.Kg4 Kc5 2.Kg5 Kd6 3.Kg6 Ke7 4.Kg7!`).
+  - **Diagram 4-7 (Outflanking):** Corrected FEN to `8/2k5/3p4/1K1P4/8/8/8/8 w - - 0 1` (`1.Ka6! Kd7 2.Kb7 Ke7 3.Kc7`).
+  - **Diagram 4-8 (Defensive Opposition):** Corrected FEN to `8/8/8/3p4/3P1k2/1K6/8/8 w - - 0 1` (`1.Kb4 Ke3! 2.Kc3! Ke4 3.Kc2!`).
+  - **Diagram 4-9 (Rule of the Square):** Corrected FEN to `8/8/8/8/1P6/6k1/8/6K1 b - - 0 1` (`1...Kf4! 2.b5 Ke5 3.b6 Kd6 4.b7 Kc7`).
+  - **Diagram 4-10 (Bianchetti Obstruction):** Corrected FEN to `8/5p2/4p3/8/3P4/5k2/P7/5K2 w - - 0 1` (`1.d5! exd5 2.a4 Ke4 3.a5`).
+  - **Book Exercise 03:** Corrected Black king placement to f8 (`5k2/8/8/8/1P6/8/8/3K4 w - - 0 1`).
+  - **Book Exercise 11:** Corrected White king placement to d7 (`1k6/1p1K4/1P6/2P5/8/8/8/8 w - - 0 1`).
+
+### 4. Moves Hidden in Comments & Converted to Playable Variations (Rule A)
+- **Mainline Construction Guarantee:** Fixed parent-node branching in `python-chess` across all Book Exercises so that solution moves are unconditionally added as the primary continuation rather than sidelines.
+- **Zero Hidden Moves:** Purged all naked move notations from root comments and pass-mark rubrics (e.g. converting `(1 point for 3.Ka4)` to descriptive pedagogical prose `(1 point for finding the key outflanking move)`).
+- **Interactive Sidelines:** Branched all candidate mistakes and refutations into playable RAV trees:
+  - Example 01: `5...Kc8?? 6.Kc6 Kd8 7.d7 Ke7 8.Kc7`.
+  - Example 02: `1...g4?? 2.Kh2 g3+ 3.Kg2 Kg4 4.Kg1! Kf3 5.Kf1 g2+ 6.Kg1 Kg3 =`.
+  - Example 03: `2...Ke5 3.d4+`, `4.d4?? Kd7! =`, and `7.d6?? Ke8 =`.
+  - Example 05: `1.h6? Kf7 2.Kh8 Kf8 3.h7 Kf7 =` stalemate refutation.
+  - Example 06: `3...Ke6 4.h4! Ke7 5.Kg7! +- (4.Kg7? Kf5 =)` and `3.Kf6 +-`.
+  - Example 08: `1.Kb2`, `1.Kc2`, `1.Kc3`, `1...Ke4?? 2.Kc5 +-`, `2.Kc5?? Ke4 -+`, `3.Kd2?? -+`, and `9.Ke1?? -+`.
+  - Example 10: `1.a4? Ke4 =` and `2...d4 3.a5 d3 4.Ke1! +-`.
+  - Book Exercise 01: `1.Ka2? b4 -+`.
+  - Book Exercise 02: `1.Kd2? Kd4 2.Ke2 Ke4 3.Kf2 Kd3 4.Ke1 Ke3 -+` and `1...Kd4 2.Kd2! =`.
+  - Book Exercise 08: `1.c5? dxc5 2.Kb3 a2 3.Kb2 Kb4 4.Ka1 Kb3 5.a5 c4 6.a6 c3 7.a7 c2 8.a8=Q c1=Q#` checkmate line.
+  - Book Exercise 11: `1.Kd6 Kc8 2.Ke7 Kb8 3.Kd7 Ka8 4.c6 +-` and `1.c6? bxc6 2.Kxc6 Kc8 =`.
+
+### 5. Theory Added & Self-Contained Pedagogy (Rule C & D)
+- **Pedagogical Intros:** Integrated all foundational rules into root comments:
+  - *Key squares rule* for 2nd–4th rank pawns (2 ranks ahead) vs. 5th rank pawns (6 expanded key squares).
+  - *Direct and distant opposition* mechanics.
+  - *Outflanking* techniques to force the defender's king to give ground.
+  - *Rook pawn drawing zone* and stalemate corner fortresses.
+  - *The reserve tempo* to break mutual zugzwang.
+  - *The rule of the square* geometric calculation.
+- **End-of-Game Takeaways:** Added memorable summary rules at the end of each illustrative theory ending.
+- **Visual Board Annotations:** Standardized arrows (`%cal`) and highlights (`%csl`) using green for plans, red for weaknesses, and yellow for opposition.
+
+### 6. Author/Book Mentions Removed & Tone Cleanliness (Rule E)
+- All `[Chapter "4"]` headers and `Chapter 04:` prefixes purged.
+- Purely objective third-person instructional voice throughout.
+- Headers standardized to `[Event "Simple Pawn Endings - ..."]`.
+
+### 7. Validation Sign-Off
+- **Automated PGN Linter (`docs/validate_pgn.py`):** **0 issues across all 5 files.**
+- **Move Legality & Board Consistency:** **100% legal under `python-chess`.**
+- **Clean Encoding:** UTF-8 verified, zero replacement glyphs.

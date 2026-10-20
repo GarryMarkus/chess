@@ -1,49 +1,31 @@
-[Event "Chapter 04: Simple Pawn Endings - Key Squares & Opposition"]
+[Event "Simple Pawn Endings - Key Squares & Opposition"]
 [Site "Practice"]
 [Date "2008.??.??"]
 [Round "4.01"]
-[White "Example 1 (Theory)"]
+[White "Theory"]
 [Black "Mutual Zugzwang"]
 [Result "1/2-1/2"]
 [FEN "8/3k4/8/3K4/3P4/8/8/8 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "4"]
 [Section "Theory"]
 [Topic "Key squares & the opposition"]
 
-{ CHAPTER 04: SIMPLE PAWN ENDINGS
+{ Position given as a starting diagram.
 
-THEORY CONCEPT: PROMOTING THE PAWN & KEY SQUARES
+Promoting the pawn & Key squares.
 
-The best way for the king to fight against a pawn is by occupying a square in its path. In this case the stronger side must try to position his own king in front of his pawn.
+The best way for the king to fight against a pawn is by occupying a square in its path. In this case the stronger side must position their own king in front of the pawn.
 
-Key squares are those which, when controlled by the king, make the win possible. Here the key squares for the advanced pawn lie two ranks ahead on the c-, d-, and e-files.
+Key squares are those which, when occupied by the attacking king, guarantee the pawn's promotion regardless of who has the move. For a pawn on the fourth rank, the key squares lie two ranks ahead (c6, d6, e6).
 
-The Kings are face to face in opposition. Whoever has the move will have to yield the opposition! This position is a pure mutual zugzwang:
+The kings stand face to face in opposition. Whoever has the move must yield the opposition:
 • White to move: Draw (1/2-1/2)
-• Black to move: White wins (1-0)
+• Black to move: White wins (1-0) [%csl Gc6,Gd6,Ge6][%cal d5c6,d5d6,d5e6] } 1. Ke5 { White leaves the opposition. [%cal d5e5] } 1... Ke7 $1 { Black takes the opposition, defending the key squares. [%cal d7e7] } 2. Kd5 { [%cal e5d5] } 2... Kd7 $1 { Maintaining the opposition! [%cal e7d7] } 3. Kc5 { [%cal d5c5] } 3... Kc7 $1 { Denying White entry to key squares. [%cal d7c7] } 4. d5 { Pawn advances, but White's king is no longer in front. [%cal d4d5] } 4... Kd7 { [%cal c7d7] } 5. d6 { [%cal d5d6] } 5... Kd8 $1 { Crucial retreat straight back along the file! [%cal d7d8] } ( 5... Kc8 $4 { Fatal error abandoning the pawn's file! } 6. Kc6 { White seizes the key square (+-)! [%cal c5c6] } 6... Kd8 7. d7 { [%cal d6d7] } 7... Ke7 8. Kc7 { White promotes by force (+-). } ) 6. Kc6 { [%cal c5c6] } 6... Kc8 { Seizing the opposition on the back rank! [%cal d8c8] } 7. d7+ { [%cal d6d7] } 7... Kd8 { [%cal c8d8] } 8. Kd6 { Stalemate! The position is drawn (1/2-1/2).
 
-If it were Black to move, White would seize the critical entry square by outflanking and win easily. [%csl Gc6,Gd6,Ge6][%cal d5c6,d5d6,d5e6] }
-1. Ke5 { White leaves the opposition. [%cal d5e5] } 1... Ke7 $1
-{ Black takes the opposition! Defending the key squares. [%cal d7e7] } 2. Kd5
-{ [%cal e5d5] } 2... Kd7 $1 { Maintaining the opposition! [%cal e7d7] } 3. Kc5
-{ [%cal d5c5] } 3... Kc7 $1 { Denying White entry to key squares. [%cal d7c7] }
-4. d5 { Pawn advances, but White's king is no longer in front. [%cal d4d5] }
-4... Kd7 { [%cal c7d7] } 5. d6 { [%cal d5d6] } 5... Kc8 $4
-{ Fatal error abandoning the pawn's file! } ( 5... Kd8 $1
-{ Crucial retreat straight back along the file! [%cal d7d8] } 6. Kc6
-{ [%cal c5c6] } 6... Kc8
-{ Seizing the opposition on the back rank! [%cal d8c8] } 7. d7+ { [%cal d6d7] }
-7... Kd8
-{ White must either abandon the pawn or stalemate Black's king. Drawn (1/2-1/2). }
-8. Kd6 { Stalemate! Drawn (1/2-1/2). [%cal c6d6] } ) 6. Kc6
-{ White seizes the key square (+-)! [%cal c5c6] } 6... Kd8 7. d7
-{ [%cal d6d7] } 7... Ke7 8. Kc7 { White promotes by force (+-). } 1/2-1/2
+Takeaway: For a pawn on the second, third, or fourth rank, the key squares lie two ranks ahead of the pawn. Controlling any key square guarantees promotion. } 1/2-1/2
 
-
-
-[Event "Chapter 04: Simple Pawn Endings - Opposition & Flanking"]
+[Event "Simple Pawn Endings - Opposition & Flanking"]
 [Site "Monte Carlo"]
 [Date "1903.??.??"]
 [Round "4.02"]
@@ -53,238 +35,171 @@ If it were Black to move, White would seize the critical entry square by outflan
 [FEN "8/8/8/6p1/7k/8/6K1/8 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "4"]
 [Section "Theory"]
 [Topic "The opposition & outflanking"]
 
-{ EXAMPLE 2: THE OPPOSITION & OUTFLANKING
+{ Position given as a starting diagram.
 
-Promoting a knight pawn requires precision to avoid stalemate traps.
-Frank Marshall demonstrates textbook outflanking technique. [%csl Gg4,Gf3][%cal h4g4,g4f3] }
-1... g4 $4 { Premature advance throwing away the win! } ( 1... Kg4 $1
-{ Taking the distant opposition! [%cal h4g4] } 2. Kf2
-{ If White steps left... } ( 2. Kh2 Kf3 $1
-{ Outflanking! Seizing the key square in front of the pawn. [%cal g4f3] } 3.
-Kh3 g4+ { [%cal g5g4] } 4. Kh2 g3+ $4 { Careless move throwing away the win! }
-( 4... Kf2 $1 { Avoiding the stalemate trap! [%cal f3f2] } 5. Kh1 g3 $4
-{ Stalemate blunder! } ( 5... Kg3 $1
-{ Taking the direct opposition! [%cal f2g3] } 6. Kg1 Kh3 $1
-{ White resigned (0-1). Marshall successfully ushers the pawn to promotion. [%cal g3h3] }
-7. Kh1 { If White continues... } 7... g3 { [%cal g4g3] } 8. Kg1 { [%cal h1g1] }
-8... g2 { [%cal g3g2] } 9. Kf2 { [%cal g1f2] } 9... Kh2 { [%cal h3h2] } 10. Ke2
-{ [%cal f2e2] } 10... g1=Q { Black queens the pawn (-+). } ) ) 5. Kh1 $1
-{ White steps into the corner! [%cal h2h1] } 5... Kf2 { Stalemate! (=) } ) 2...
-Kh3 { Black flanks right (-+). [%cal g4h3] } ) 2. Kh2 { [%cal g2h2] } 2... g3+
-3. Kg2 { [%cal h2g2] } 3... Kg4 4. Kg1 $1
-{ White takes the opposition! (=) [%cal g2g1] } 4... Kf3 5. Kf1 g2+ 6. Kg1 Kg3
-{ Stalemate! Drawn (1/2-1/2). } 0-1
+The opposition and outflanking.
 
+Promoting a knight pawn requires extra precision to avoid stalemate traps in the corner. Frank Marshall demonstrates textbook outflanking technique. [%csl Gg4,Gf3][%cal h4g4,g4f3] } 1... Kg4 $1 { Taking the distant opposition! [%cal h4g4] } ( 1... g4 $4 { Premature advance throwing away the win! } 2. Kh2 { [%cal g2h2] } 2... g3+ 3. Kg2 { [%cal h2g2] } 3... Kg4 4. Kg1 $1 { White takes the opposition! (=) [%cal g2g1] } 4... Kf3 5. Kf1 g2+ 6. Kg1 Kg3 { Stalemate! Drawn (1/2-1/2). } ) 2. Kf2 { If White steps left... } ( 2. Kh2 Kf3 $1 { Outflanking! Seizing the key square in front of the pawn. [%cal g4f3] } 3. Kh3 g4+ { [%cal g5g4] } 4. Kh2 Kf2 $1 { Avoiding the stalemate trap! [%cal f3f2] } ( 4... g3+ $4 { Careless move throwing away the win! } 5. Kh1 $1 { White steps into the corner! [%cal h2h1] } 5... Kf2 { Stalemate! (=) } ) 5. Kh1 Kg3 $1 { Taking the direct opposition! [%cal f2g3] } ( 5... g3 $4 { Stalemate blunder! } ) 6. Kg1 Kh3 $1 { White resigned (0-1). Marshall successfully ushers the pawn to promotion.
 
+Takeaway: Use outflanking to make progress when direct advance is blocked. By stepping to the flank, you force the opponent's king to give ground. [%cal g3h3] } 7. Kh1 { If White continues... } 7... g3 { [%cal g4g3] } 8. Kg1 { [%cal h1g1] } 8... g2 { [%cal g3g2] } 9. Kf2 { [%cal g1f2] } 9... Kh2 { [%cal h3h2] } 10. Ke2 { [%cal f2e2] } 10... g1=Q { Black queens the pawn (-+). } ) 2... Kh3 { Black flanks right (-+). [%cal g4h3] } 0-1
 
-[Event "Chapter 04: Simple Pawn Endings - Reserve Tempo"]
+[Event "Simple Pawn Endings - Reserve Tempo"]
 [Site "Practice"]
 [Date "2008.??.??"]
 [Round "4.03"]
-[White "Example 3 (Theory)"]
+[White "Theory"]
 [Black "Reserve Tempo"]
 [Result "1-0"]
 [FEN "8/8/3k4/8/3K4/8/3P4/8 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "4"]
 [Section "Theory"]
-[Topic "Reserve tempo & outflanking"]
+[Topic "The reserve tempo"]
 
-{ EXAMPLE 3: THE RESERVE TEMPO
+{ Position given as a starting diagram.
 
-In order to seize the key square you often have to push the opposing king out of the way.
-White has a pawn on its starting square d2, providing a decisive reserve tempo! [%csl Gd3,Gc5][%cal d2d3,d4c5] }
-1. d3 $1
-{ The reserve tempo! Seizing the opposition without moving the king. [%cal d2d3] }
-1... Ke6 2. Kc5 $1 { Outflanking! White seizes the key square c5. [%cal d4c5] }
-2... Ke5 ( 2... Kd7 3. Kd5 { Maintaining the opposition! [%cal c5d5] } 3... Kc7
-4. d4 $4 { Pawn push throws away the opposition! } ( 4. Ke6 $1
-{ Flanking the defending king! [%cal d5e6] } 4... Kd8 5. d4 { [%cal d3d4] }
-5... Ke8 6. d5 { [%cal d4d5] } 6... Kd8 7. d6 $4
-{ Premature pawn advance drawing the game. } ( 7. Kd6
-{ Taking the opposition on the 6th rank! [%cal e6d6] } 7... Ke8 8. Kc7
-{ [%cal d6c7] } 8... Ke7 9. d6+ { White promotes by force (1-0). [%cal d5d6] }
-) 7... Ke8 8. d7+ Kd8 { Drawn (1/2-1/2). } ) 4... Kd7
-{ Black takes the opposition (=). } ) 3. d4+ { [%cal d3d4] } 3... Ke6 4. Kc6
-{ [%cal c5c6] } 4... Ke7 5. d5 { Winning comfortably (+-). } 1-0
+The reserve tempo.
 
+In order to seize key squares, you often have to push the opposing king out of the way. Having a pawn move in reserve allows you to pass the move to the opponent, turning mutual zugzwang in your favor. [%csl Gc5,Ge6,Gd3][%cal d2d3,d4c5] } 1. d3 $1 { White has a tempo in reserve and gains the opposition! [%cal d2d3] } 1... Ke6 2. Kc5 $1 { Flanking, and the key c5-square has been seized! [%cal d4c5] } 2... Kd7 ( 2... Ke5 3. d4+ { [%cal d3d4] } 3... Ke6 4. Kc6 { [%cal c5c6] } 4... Ke7 5. d5 { White promotes (+-). } ) 3. Kd5 { [%cal c5d5] } 3... Kc7 4. Ke6 $1 { Flanking again! [%cal d5e6] } ( 4. d4 $4 { Premature pawn push yielding the opposition! } 4... Kd7 { Black takes the opposition and draws (=). } ) 4... Kd8 5. d4 { [%cal d3d4] } 5... Ke8 6. d5 { [%cal d4d5] } 6... Kd8 7. Kd6 { [%cal e6d6] } ( 7. d6 $4 { Stalemate trap blunder! } 7... Ke8 8. d7+ Kd8 { Drawn (=). } ) 7... Ke8 8. Kc7 { [%cal d6c7] } 8... Ke7 9. d6+ { White wins comfortably (1-0).
 
+Takeaway: A reserve pawn tempo is one of the most powerful tactical resources in pawn endings. It allows you to pass the move to the defender and seize the opposition. [%cal d5d6] } 1-0
 
-[Event "Chapter 04: Simple Pawn Endings - Rook Pawns"]
+[Event "Simple Pawn Endings - Rook Pawns"]
 [Site "Practice"]
 [Date "2008.??.??"]
 [Round "4.04"]
-[White "Example 4 (Theory)"]
-[Black "Rook Pawns"]
+[White "Theory"]
+[Black "Rook Pawn Drawing Zone"]
 [Result "1/2-1/2"]
 [FEN "8/8/8/8/8/7p/7k/5K2 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "4"]
 [Section "Theory"]
 [Topic "Rook pawn drawing zone"]
 
-{ EXAMPLE 4: ROOK PAWNS
+{ Position given as a starting diagram.
 
-The rook pawn has unique drawing properties because the defending king cannot be outflanked towards the edge of the board.
-Key squares for the h-pawn are g2 and g1. White achieves a draw by getting the king in front of the pawn or locking Black's king in the corner.
+Rook pawns: The drawing zone.
 
-No matter whose move it is, this position is a dead draw (1/2-1/2). [%csl Gg1,Gg2,Gf2][%cal f1f2] }
-1. Kf2
-{ White locks the black king on h2. The game is drawn (1/2-1/2). [%cal f1f2] }
-1/2-1/2
+The rook pawn has unique drawing properties because the edge of the board limits outflanking maneuvers and provides stalemate resources. For an h-pawn, the key squares are g2 and g1 for defense.
 
+White achieves a draw if the king reaches the corner or locks Black's king on the rook file. Regardless of who has the move, the position is drawn. [%csl Gf2,Gh2][%cal f1f2] } 1. Kf2 $1 { White locks the black king on h2. The game is drawn (1/2-1/2).
 
+Takeaway: Against a rook pawn, the defender draws if their king can reach the corner square or block the pawn directly. [%cal f1f2] } 1/2-1/2
 
-[Event "Chapter 04: Simple Pawn Endings - Corner Stalemate Trap"]
+[Event "Simple Pawn Endings - Corner Stalemate Trap"]
 [Site "Practice"]
 [Date "2008.??.??"]
 [Round "4.05"]
-[White "Example 5 (Theory)"]
-[Black "Corner Stalemate"]
+[White "Theory"]
+[Black "Corner Stalemate Trap"]
 [Result "1/2-1/2"]
-[FEN "8/7K/4k3/7P/8/8/8/8 w - - 0 1"]
+[FEN "8/7K/5k2/7P/8/8/8/8 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "4"]
 [Section "Theory"]
 [Topic "Useful drawing position"]
 
-{ EXAMPLE 5: USEFUL DRAWING POSITION
+{ Position given as a starting diagram.
 
-White must play precisely to avoid being cornered.
-Moving the king to g8 is the only move to draw! [%csl Gg8,Gh8][%cal h7g8] }
-1. h6 $2 { Careless move allowing Black to box in White's king. } ( 1. Kg8 $1
-{ White's king steps out of the trap! [%cal h7g8] } 1... Kf6
-{ If Black attacks the pawn... } ( 1... Kf5
-{ Drawn (1/2-1/2). The white king cannot be prevented from reaching the promotion square. }
-) 2. h6 { [%cal h5h6] } 2... Kg6 3. h7 { Drawn (=). } ) 1... Kf7 2. Kh8 Kf8 3.
-h7 Kf7 { Stalemate trap! (=) } 1/2-1/2
+A useful drawing position.
 
+White uses the corner to secure a draw. By stepping to g8, White leaves Black with no way to make progress without allowing stalemate. [%csl Gg8,Gh8][%cal h7g8] } 1. Kg8 $1 { White heads for the corner to ensure the draw. [%cal h7g8] } ( 1. h6 $2 { Throws away the draw into stalemate. } 1... Kf7 2. Kh8 Kf8 3. h7 Kf7 { Stalemate! (=) } ) 1... Kg5 { The game is drawn (1/2-1/2).
 
+Takeaway: In rook pawn endings, trapping the king or heading for the corner allows the weaker side to escape with a draw. } ( 1... Kf5 { Also drawn (=). } ) 1/2-1/2
 
-[Event "Chapter 04: Simple Pawn Endings - Rook Pawn Key Squares"]
-[Site "Practice"]
-[Date "2008.??.??"]
+[Event "Simple Pawn Endings - Rook Pawn Key Squares"]
+[Site "Study"]
+[Date "1954.??.??"]
 [Round "4.06"]
 [White "Yuri Averbakh"]
-[Black "Theory Example 6"]
+[Black "Theory Example 06"]
 [Result "1-0"]
 [FEN "8/8/8/8/1k6/7K/7P/8 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "4"]
 [Section "Theory"]
-[Topic "Rook pawn key squares g7 and g8"]
+[Topic "Rook pawn key squares"]
 
-{ EXAMPLE 6: Y. AVERBAKH STUDY
+{ Position given as a starting diagram.
 
-The key squares for the h-pawn to promote are the critical squares on the adjacent g-file.
-White's objective is to escort the pawn safely before Black's king can blockade in the corner. [%csl Gg7,Gg8][%cal h3g4,g6g7] }
-1. Kg4 { White races towards the key squares. [%cal h3g4] } 1... Kc5 2. Kg5
-{ [%cal g4g5] } 2... Kd6 3. Kg6 { [%cal g5g6] } 3... Ke7 4. Kg7 $1
-{ Crucial! White seizes the key square g7, denying Black the corner. [%cal g6g7] }
-4... Ke6 5. h4 { [%cal h2h4] } 5... Kf5 6. h5 { [%cal h4h5] } 6... Kg5 7. h6
-{ The h-pawn marches safely to queen (1-0). [%cal h5h6] } 1-0
+Rook pawn key squares: Averbakh study (1954).
 
+The key squares for the h-pawn are g7 and g8. If the attacking king controls either g7 or g8, the pawn promotes.
+• White to move wins (1-0) by marching directly toward the key squares.
+• Black to move draws (1/2-1/2) by rushing the king toward the corner to set up a stalemate defense. [%csl Gg7,Gg8][%cal h3g4] } 1. Kg4 { Heading directly for g7/g8! [%cal h3g4] } 1... Kc5 2. Kg5 { [%cal g4g5] } 2... Kd6 3. Kg6 { [%cal g5g6] } ( 3. Kf6 { Also good and winning (+-). } ) 3... Ke7 ( 3... Ke6 4. h4 $1 { Only move to keep Black's king away! [%cal h2h4] } ( 4. Kg7 $2 { Mistake allowing Black to attack the h-pawn. } 4... Kf5 { Drawn (=). } ) 4... Ke7 5. Kg7 $1 { Seizing g7 and winning (+-). [%cal g6g7] } ) 4. Kg7 $1 { White seizes the key square g7! [%cal g6g7] } 4... Ke6 5. h4 { [%cal h2h4] } 5... Kf5 6. h5 { [%cal h4h5] } 6... Kg5 7. h6 { The h-pawn marches safely to queen (1-0).
 
+Takeaway: For a rook pawn, the only key squares are the two squares on the adjacent file next to the promotion square (g7 and g8). Reaching either one guarantees promotion. [%cal h5h6] } 1-0
 
-[Event "Chapter 04: Simple Pawn Endings - The 5th Rank Advance"]
+[Event "Simple Pawn Endings - Outflanking the Blockade"]
 [Site "Practice"]
 [Date "2008.??.??"]
 [Round "4.07"]
-[White "Example 7 (Theory)"]
-[Black "Pawn on 5th Rank"]
+[White "Theory"]
+[Black "Elementary Ending 4-7"]
 [Result "1-0"]
-[FEN "8/2k5/3p4/K2P4/8/8/8/8 w - - 0 1"]
+[FEN "8/2k5/3p4/1K1P4/8/8/8/8 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "4"]
 [Section "Theory"]
-[Topic "Pawn on 5th rank wins unconditionally"]
+[Topic "Outflanking the blockade"]
 
-{ EXAMPLE 7: THE 5TH RANK ADVANCE
+{ Position given as a starting diagram.
 
-Once a pawn has crossed the halfway line (reaches the 5th rank), the opposition is no longer required for the win!
-White wins no matter whose move it is. [%csl Ga6,Gb7,Gc7][%cal a5a6,a6b7] }
-1. Ka6 $1 { Flanking around the defending king. [%cal a5a6] } 1... Kd7 2. Kb7
-{ [%cal a6b7] } 2... Ke7 3. Kc7 { Winning the d6 pawn. [%cal b7c7] } 3... Ke8
-4. Kxd6 { [%cal c7d6] } 4... Kd8 5. Ke6
-{ Flanking! Opposition does not help Black here. [%cal d6e6] } 5... Ke8 6. d6
-{ [%cal d5d6] } 6... Kd8 7. d7
-{ Black's king must yield c7 or e7 (1-0). [%cal d6d7] } 1-0
+Elementary endings: Outflanking the blockade.
 
+These elementary endings must be thoroughly understood. Once the pawn has reached the 5th rank, the opposition is no longer required to win if you can outflank the defender. [%csl Ga6,Gb7,Gc7][%cal b5a6] } 1. Ka6 $1 { Outflanking to win the d6-pawn. [%cal b5a6] } 1... Kd7 2. Kb7 { [%cal a6b7] } 2... Ke7 3. Kc7 { White wins the d-pawn. [%cal b7c7] } 3... Ke8 4. Kxd6 { [%cal c7d6] } 4... Kd8 5. Ke6 { [%cal d6e6] } 5... Ke8 6. d6 { [%cal d5d6] } 6... Kd8 7. d7 { White promotes by force (1-0).
 
+Takeaway: When the pawn reaches the 5th rank, the opposition is not strictly necessary for the attacker. Outflanking allows the king to win the opposing pawn and advance. [%cal d6d7] } 1-0
 
-[Event "Chapter 04: Simple Pawn Endings - Defending King Precision"]
+[Event "Simple Pawn Endings - The Defensive Opposition"]
 [Site "Practice"]
 [Date "2008.??.??"]
 [Round "4.08"]
-[White "Example 8 (Theory)"]
-[Black "Defending King"]
+[White "Theory"]
+[Black "Elementary Ending 4-8"]
 [Result "1/2-1/2"]
 [FEN "8/8/8/3p4/3P1k2/1K6/8/8 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "4"]
 [Section "Theory"]
-[Topic "Defending against an extra pawn"]
+[Topic "Defensive opposition"]
 
-{ EXAMPLE 8: DEFENDING KING PRECISION
+{ Position given as a starting diagram.
 
-White must surrender the pawn, but can hold the draw by maintaining the opposition and defending the critical third-rank breakthrough squares. [%csl Gc3,Gd3,Ge3][%cal b3c3,c3d2] }
-1. Kb2 { Also holds the draw. } ( 1. Kc2 { Also holds the draw. } ) ( 1. Kc3
-{ Also holds the draw. } ) ( 1. Kb4 { Active king step. [%cal b3b4] } 1... Ke4
-$4 { Walking into White's trap! } ( 1... Ke3 $1
-{ Black avoids the trap and enters the opposition. [%cal f4e3] } 2. Kc5 $4
-{ Fatal mistake losing the opposition! } ( 2. Kc3 $1
-{ Precision defense maintaining control of key squares. [%cal b4c3] } 2... Ke4
-3. Kd2 $4 { Loses the opposition and the game! } ( 3. Kc2 $1
-{ Stepping back along the file. [%cal c3c2] } 3... Kxd4 4. Kd2
-{ Taking the opposition! [%cal c2d2] } 4... Kc4 5. Kc2 { [%cal d2c2] } 5... Kd4
-6. Kd2 { [%cal c2d2] } 6... Ke4 7. Ke2 { [%cal d2e2] } 7... d4 8. Kd2
-{ [%cal e2d2] } 8... d3 9. Ke1 $4
-{ Blunder abandoning the crucial opposition! } ( 9. Kd1 $1
-{ Straight back to the first rank to maintain the defensive barrier! [%cal d2d1] }
-9... Ke3 10. Ke1 { Taking the opposition on the back rank! [%cal d1e1] } 10...
-d2+ 11. Kd1 Kd3 { Stalemate! Drawn (1/2-1/2). } ) 9... Ke3 10. Kd1 d2 11. Kc2
-Ke2 { Black promotes (-+). } ) 3... Kxd4 { Black wins (-+). } ) 2... Ke4
-{ Black wins (-+). } ) 2. Kc5
-{ White takes the opposition and wins (+-)! [%cal b4c5] } ) 1/2-1/2
+Elementary endings: The defensive opposition.
 
+White loses the d-pawn, but can keep the opposition and defend the key squares c3, d3, and e3. [%csl Gc3,Gd3,Ge3][%cal b3b4] } 1. Kb4 { [%cal b3b4] } ( 1. Kb2 { Also draws (=). } ) ( 1. Kc2 { Also draws (=). } ) ( 1. Kc3 { Also draws (=). } ) 1... Ke3 $1 { Black spots the trap! [%cal f4e3] } ( 1... Ke4 $4 { Blunder falling into mutual zugzwang! } 2. Kc5 { White wins (+-). [%cal b4c5] } ) 2. Kc3 $1 { Maintaining the opposition! [%cal b4c3] } ( 2. Kc5 $4 { Fatal error! } 2... Ke4 { Black wins (-+). } ) 2... Ke4 3. Kc2 $1 { Heading for the key defensive square d2. [%cal c3c2] } ( 3. Kd2 $4 { Yielding the opposition loses! } 3... Kxd4 { Black wins (-+). } ) 3... Kxd4 4. Kd2 { Taking the opposition! [%cal c2d2] } 4... Kc4 5. Kc2 { [%cal d2c2] } 5... Kd4 6. Kd2 { [%cal c2d2] } 6... Ke4 7. Ke2 { [%cal d2e2] } 7... d4 8. Kd2 { [%cal e2d2] } 8... d3 9. Kd1 $1 { Crucial retreat straight back! [%cal d2d1] } ( 9. Ke1 $4 { Losing retreat! } 9... Ke3 10. Kd1 d2 { Black wins (-+). } ) 9... Ke3 10. Ke1 { [%cal d1e1] } 10... d2+ 11. Kd1 { [%cal e1d1] } 11... Kd3 { Stalemate! The game is drawn (1/2-1/2).
 
+Takeaway: Even after losing a pawn, maintaining the opposition and retreating straight back to the 1st rank ensures a fortress draw. } 1/2-1/2
 
-[Event "Chapter 04: Simple Pawn Endings - The Rule of the Square"]
+[Event "Simple Pawn Endings - The Rule of the Square"]
 [Site "Practice"]
 [Date "2008.??.??"]
 [Round "4.09"]
-[White "Example 9 (Theory)"]
-[Black "Rule of the Square"]
+[White "Theory"]
+[Black "The Rule of the Square"]
 [Result "1/2-1/2"]
 [FEN "8/8/8/8/1P6/6k1/8/6K1 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "4"]
 [Section "Theory"]
 [Topic "The rule of the square"]
 
-{ EXAMPLE 9: THE RULE OF THE SQUARE
+{ Position given as a starting diagram.
 
+The rule of the square.
+
+For situations in which both kings are far away from the pawn, the rule of the square is a useful concept.
 If the king is within the pawn's square, or if the king can enter it on its move, then it can catch the pawn; otherwise it cannot.
-For this passed pawn, the geometric bounding box extends five ranks and files toward the promotion corner.
-Black enters the square on the first move. [%csl Gf4,Gb4,Gf8,Gb8][%cal g3f4] }
-1... Kf4 $1 { Black enters the square of the b4-pawn! [%cal g3f4] } 2. b5 Ke5
-{ [%cal f4e5] } 3. b6 Kd6 { [%cal e5d6] } 4. b7 Kc7
-{ The pawn is caught! Drawn (1/2-1/2). [%cal d6c7] } 1/2-1/2
+The square for a pawn on b4 is b4-f4-f8-b8. [%csl Gb4,Gf4,Gf8,Gb8][%cal g3f4] } 1... Kf4 $1 { Black enters the square of the b4-pawn (b4-f4-f8-b8)! [%cal g3f4] } 2. b5 { [%cal b4b5] } 2... Ke5 { [%cal f4e5] } 3. b6 { [%cal b5b6] } 3... Kd6 { [%cal e5d6] } 4. b7 { [%cal b6b7] } 4... Kc7 { Black catches the pawn and draws (1/2-1/2).
 
+Takeaway: To construct the square of a pawn, count the number of squares from the pawn to its promotion rank. If the defending king can step into that square, it catches the pawn. } 1/2-1/2
 
-
-[Event "Chapter 04: Simple Pawn Endings - Bianchetti Obstruction"]
+[Event "Simple Pawn Endings - Bianchetti Obstruction"]
 [Site "Study"]
 [Date "1925.??.??"]
 [Round "4.10"]
@@ -294,21 +209,14 @@ Black enters the square on the first move. [%csl Gf4,Gb4,Gf8,Gb8][%cal g3f4] }
 [FEN "8/5p2/4p3/8/3P4/5k2/P7/5K2 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "4"]
 [Section "Theory"]
-[Topic "Obstruction and deflection tactics"]
+[Topic "Deflection & obstruction tactics"]
 
-{ EXAMPLE 10: R. BIANCHETTI 1925 STUDY
+{ Position given as a starting diagram.
 
-Black's king is inside the geometric square of the passed a-pawn, but White has a brilliant tactic!
-By sacrificing the central pawn, White deflects Black's pawn to create an obstruction: the defending king is physically blocked from using the central file to reach the passed pawn! [%csl Gd5,Ga4][%cal d4d5,a2a4] }
-1. d5 $1
-{ Brilliant pawn sacrifice creating an obstruction roadblock! [%cal d4d5] }
-1... exd5 2. a4 { The pawn sprints forward! [%cal a2a4] } 2... d4
-{ Counter-advance. } ( 2... Ke4 3. a5
-{ The black pawn on d5 blocks the king! White queens by force (1-0). [%cal a4a5] }
-) 3. a5 d3 4. Ke1 $1
-{ White stops Black's pawn while the a-pawn queens (+-). [%cal f1e1] } 1-0
+R. Bianchetti Study (1925): Deflection and obstruction.
 
+The black king is inside the square of the a-pawn (a3-f8), but White has a brilliant tactic: sacrificing a pawn to obstruct the defending king's path! [%csl Gd5,Ga4][%cal d4d5] } 1. d5 $1 { The thematic obstruction sacrifice! [%cal d4d5] } ( 1. a4 $2 { Blunder allowing Black to enter the square. } 1... Ke4 { Drawn (=). } ) 1... exd5 2. a4 { [%cal a2a4] } 2... Ke4 ( 2... d4 3. a5 { [%cal a4a5] } 3... d3 { [%cal d4d3] } 4. Ke1 $1 { White wins (+-). [%cal f1e1] } ) 3. a5 { White promotes the a-pawn (1-0). The black pawn on d5 blocks the king's path into the square of the a5-pawn!
 
+Takeaway: Use tactical sacrifices to obstruct the enemy king from entering the square of your passed pawn. [%cal a4a5] } 1-0
 
