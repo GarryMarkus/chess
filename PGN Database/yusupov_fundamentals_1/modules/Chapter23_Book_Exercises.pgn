@@ -1,238 +1,298 @@
-[Event "Chapter 23: Smothered Mate - Exercise 23.01"]
+[Event "Smothered Mate - Exercise 01"]
 [Site "Copenhagen"]
 [Date "1967.??.??"]
-[Round "23.E01"]
+[Round "23.12"]
 [White "M. Taimanov"]
 [Black "Jakobsen"]
 [Result "1-0"]
 [FEN "4nrkn/r2q1p1p/3p2pQ/NppPpN1P/1P2P3/2P3P1/5P2/R3K2R w KQ - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "23"]
-[Section "Exercises"]
-[Award "1 point"]
+[Section "Book Exercises"]
+[Topic "Exercise 23-1 (*)"]
 
-1. Qg7+ Nxg7 2. Nh6# { 1 point. } 1-0
+{ Position given as a starting diagram.
+
+White to move and win.
+Exercise 23-1 (*) [%csl Gg7,Gh6][%cal Wh6g7] }
+1. Qg7+ { Queen sacrifice deflecting the knight. } 1... Nxg7 2. Nh6#
+{ Smothered mate! (1 point). } 1-0
 
 
 
-[Event "Chapter 23: Smothered Mate - Exercise 23.02"]
+[Event "Smothered Mate - Exercise 02"]
 [Site "Prague"]
 [Date "1899.??.??"]
-[Round "23.E02"]
+[Round "23.13"]
 [White "Pilar"]
 [Black "Kvicala"]
 [Result "0-1"]
 [FEN "r5k1/p1q2pp1/2p4p/7n/1PPP2N1/3QBN2/P3n1P1/R6K b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "23"]
-[Section "Exercises"]
-[Award "1 point"]
+[Section "Book Exercises"]
+[Topic "Exercise 23-2 (*)"]
 
-1... Nhg3+ 2. Kh2 Nf1+ 3. Kh3 ( 3. Kh1 Qh2+ 4. Ngxh2 ( 4. Nfxh2 Nfg3#
-{ 1 point. } ) 4... Nfg3# ) 3... Qg3# 0-1
+{ Position given as a starting diagram.
+
+Black to move and win.
+Exercise 23-2 (*) [%csl Gg3,Gh2][%cal Wh5g3,Wc7h2] }
+1... Nhg3+ 2. Kh2 Nf1+ 3. Kh1 ( 3. Kh3 Qg3# { Checkmate. } ) 3... Qh2+
+{ Decoy sacrifice. } 4. Nfxh2 ( 4. Ngxh2 Nfg3# { Smothered mate. } ) 4... Nfg3#
+{ Smothered mate! (1 point). } 0-1
 
 
 
-[Event "Chapter 23: Smothered Mate - Exercise 23.03"]
+[Event "Smothered Mate - Exercise 03"]
 [Site "Study"]
 [Date "1914.??.??"]
-[Round "23.E03"]
+[Round "23.14"]
 [White "F. Kohnlein"]
 [Black "Study"]
 [Result "1-0"]
 [FEN "2r2r2/ppk3pp/3NQ1p1/4p3/n7/8/2PP2q1/2KR4 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "23"]
-[Section "Exercises"]
-[Award "2 points"]
+[Section "Book Exercises"]
+[Topic "Exercise 23-3 (**)"]
 
-1. Nb5+ Kb8 ( 1... Kd8 2. Qd6+ Ke8 3. Qxe5+ Kd8 ( 3... Kf7 4. Nd6+ Kg8 5. Qe6+
-Kh8 6. Nf7+ Rxf7 ( 6... Kg8 7. Nh6+ Kh8 8. Qg8+ Rxg8 9. Nf7#
-{ 1 point (2 points in total). } ) 7. Qxc8+ ) 4. Qd6+ Ke8 5. Re1+ Kf7 6. Qe6# )
-2. Qd6+ Ka8 3. Nc7+ Rxc7 ( 3... Kb8 4. Na6+ Ka8 5. Qb8+ Rxb8 6. Nc7#
-{ 1 point. } ) 4. Qxf8+ 1-0
+{ Position given as a starting diagram.
+
+White to move and win.
+Exercise 23-3 (**) [%csl Gb5,Gc7][%cal Wd6b5] }
+1. Nb5+ Kd8 ( 1... Kb8 2. Qd6+ Ka8 3. Nc7+ Rxc7 ( 3... Kb8 4. Na6+ Ka8 5. Qb8+
+Rxb8 6. Nc7# { Smothered mate (1 point). } ) 4. Qxf8+
+{ Winning the rook with check. } ) 2. Qd6+ Ke8 3. Qxe5+ Kf7 ( 3... Kd8 4. Qd6+
+Ke8 5. Re1+ Kf7 6. Qe6# { Checkmate. } ) 4. Nd6+ Kg8 5. Qe6+ Kh8 6. Nf7+ Kg8 (
+6... Rxf7 7. Qxc8+ { Winning the rook with check. } ) 7. Nh6+ Kh8 8. Qg8+ Rxg8
+9. Nf7# { Smothered mate! (1 point, 2 points in total). } 1-0
 
 
 
-[Event "Chapter 23: Smothered Mate - Exercise 23.04"]
+[Event "Smothered Mate - Exercise 04"]
 [Site "New York"]
 [Date "1859.??.??"]
-[Round "23.E04"]
+[Round "23.15"]
 [White "P. Morphy"]
 [Black "Bryan"]
 [Result "1-0"]
 [FEN "r4k1r/p1p2ppp/1bN1bq2/8/Q3P3/2P5/P4PPP/RN3RK1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "23"]
-[Section "Exercises"]
-[Award "2 points"]
+[Section "Book Exercises"]
+[Topic "Exercise 23-4 (**)"]
 
-1. Qb4+ { Equally good. } ( 1. e5 Qg5 2. h4 Qg4 3. Qa3+ Ke8 ( 3... Kg8 4. Ne7+
-Kf8 5. Ng6+ Kg8 6. Qf8+ Rxf8 7. Ne7# { 2 points. } ) 4. Qe7# ) 1... Ke8 2. e5
-Qg5 3. h4 a5 4. Qxb6 1-0
+{ Position given as a starting diagram.
+
+White to move and win.
+Exercise 23-4 (**) [%csl Ge5,Ge7][%cal We4e5] }
+1. e5 { Gaining space and attacking the queen. } ( 1. Qb4+
+{ Equally good continuation. } 1... Ke8 2. e5 Qg5 3. h4 a5 4. Qxb6
+{ Winning material. } ) 1... Qg5 2. h4 Qg4 3. Qa3+ Kg8 ( 3... Ke8 4. Qe7#
+{ Immediate checkmate. } ) 4. Ne7+ Kf8 5. Ng6+ Kg8 6. Qf8+ Rxf8 7. Ne7#
+{ Smothered mate! (2 points). } 1-0
 
 
 
-[Event "Chapter 23: Smothered Mate - Exercise 23.05"]
+[Event "Smothered Mate - Exercise 05"]
 [Site "Roskilde"]
 [Date "1978.??.??"]
-[Round "23.E05"]
+[Round "23.16"]
 [White "Fedder"]
 [Black "H. Westerinen"]
 [Result "0-1"]
 [FEN "6rk/p2b4/3p1Nqp/2pPpn2/P1P4p/5P1P/Q2B1NP1/6RK b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "23"]
-[Section "Exercises"]
-[Award "1 point"]
+[Section "Book Exercises"]
+[Topic "Exercise 23-5 (**)"]
 
-1... Ng3+ 2. Kh2 Nf1+ { 1 point. } 3. Rxf1 ( 3. Kh1 Qg3
-{ White resigned in view of the forced smothered mate. } 4. Bf4 ( 4. N6g4 Qh2+
-5. Nxh2 Ng3# ) 4... exf4 { Decisive advantage. } ) 3... Qxg2# 0-1
+{ Position given as a starting diagram.
+
+Black to move and win.
+Exercise 23-5 (**) [%csl Gg3,Gf1][%cal Wf5g3] }
+1... Ng3+ 2. Kh2 Nf1+ { 1 point. } 3. Kh1 ( 3. Rxf1 Qxg2# { Checkmate. } ) 3...
+Qg3 { Threatening mate on h2. } 4. N6g4 ( 4. Bf4 exf4
+{ Decisive advantage for Black. } ) 4... Qh2+ 5. Nxh2 Ng3# { Smothered mate. }
+0-1
 
 
 
-[Event "Chapter 23: Smothered Mate - Exercise 23.06"]
+[Event "Smothered Mate - Exercise 06"]
 [Site "Paris"]
 [Date "1900.??.??"]
-[Round "23.E06"]
+[Round "23.17"]
 [White "D. Janowski"]
 [Black "N.N."]
 [Result "1-0"]
 [FEN "1kr5/p1pR4/2P3pp/5p2/1N6/KP2p2P/2P2r2/8 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "23"]
-[Section "Exercises"]
-[Award "2 points"]
+[Section "Book Exercises"]
+[Topic "Exercise 23-6 (**)"]
 
-1. Na6+ Ka8 2. Nxc7+ { 1 point. } 2... Rxc7 ( 2... Kb8 3. Na6+ Ka8 4. Rb7
-{ +- (1 point, 2 in total). White threatens Rb8+. } 4... e2 5. Rb8+ Rxb8 6.
-Nc7# ) 3. Rd8+ 1-0
+{ Position given as a starting diagram.
+
+White to move and win.
+Exercise 23-6 (**) [%csl Ga6,Gc7][%cal Wb4a6] }
+1. Na6+ Ka8 2. Nxc7+ { 1 point. } 2... Kb8 ( 2... Rxc7 3. Rd8+
+{ Winning the rook and mating. } ) 3. Na6+ Ka8 4. Rb7
+{ 1 point (2 points in total). Threatening checkmate on b8. } 4... e2 5. Rb8+
+Rxb8 6. Nc7# { Smothered mate. } 1-0
 
 
 
-[Event "Chapter 23: Smothered Mate - Exercise 23.07"]
-[Site "Corr."]
+[Event "Smothered Mate - Exercise 07"]
+[Site "Correspondence"]
 [Date "1963.??.??"]
-[Round "23.E07"]
+[Round "23.18"]
 [White "Nikolov"]
 [Black "Slavcev"]
 [Result "1-0"]
 [FEN "2r4k/5Rbp/2rNQ1p1/p6q/Pp4n1/1B6/4KP2/3R4 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "23"]
-[Section "Exercises"]
-[Award "1 point"]
+[Section "Book Exercises"]
+[Topic "Exercise 23-7 (*)"]
 
-1. Rf8+ Bxf8 ( 1... Rxf8 2. Qg8+ Rxg8 3. Nf7# { 1 point. } ) 2. Qg8# 1-0
+{ Position given as a starting diagram.
+
+White to move and win.
+Exercise 23-7 (*) [%csl Gf8,Gf7][%cal Wf7f8] }
+1. Rf8+ { Deflection check (1 point). } 1... Rxf8 ( 1... Bxf8 2. Qg8#
+{ Checkmate. } ) 2. Qg8+ Rxg8 3. Nf7# { Smothered mate. } 1-0
 
 
 
-[Event "Chapter 23: Smothered Mate - Exercise 23.08"]
+[Event "Smothered Mate - Exercise 08"]
 [Site "Study"]
 [Date "1933.??.??"]
-[Round "23.E08"]
+[Round "23.19"]
 [White "A. Seletsky"]
 [Black "Study"]
 [Result "1-0"]
 [FEN "k4q2/n7/B1b5/2N5/8/6Q1/8/6K1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "23"]
-[Section "Exercises"]
-[Award "2 points"]
+[Section "Book Exercises"]
+[Topic "Exercise 23-8 (**)"]
 
-1. Ne6 ( 1. Bb7+ { 1 point. } 1... Bxb7 2. Ne6 ( 2. Nd7
-{ +- (1 point, 2 in total). } 2... Qd8 3. Qb8+ Qxb8 4. Nb6# ) 2... Qf7 3. Nc7+
-Kb8 4. Na6+ Kc8 5. Qb8+ Kd7 6. Qxb7+ Ke6 ) 1... Qf3 2. Qg8+ Nc8 3. Qxc8+ Ka7
+{ Position given as a starting diagram.
+
+White to move and win.
+Exercise 23-8 (**) [%csl Gb7,Gd7][%cal Wa6b7,Wc5d7] }
+1. Bb7+ { 1 point. } ( 1. Ne6 { Inaccurate move leading only to a draw. } 1...
+Qf3 2. Qg8+ Nc8 3. Qxc8+ Ka7 { Draw. } ) 1... Bxb7 2. Nd7
+{ 1 point (2 points in total). } ( 2. Ne6 Qf7 3. Nc7+ Kb8 4. Na6+ Kc8 5. Qb8+
+Kd7 6. Qxb7+ Ke6 { Draw. } ) 2... Qd8 3. Qb8+ Qxb8 4. Nb6# { Smothered mate. }
 1-0
 
 
 
-[Event "Chapter 23: Smothered Mate - Exercise 23.09"]
-[Site "Corr."]
+[Event "Smothered Mate - Exercise 09"]
+[Site "Correspondence"]
 [Date "1979.??.??"]
-[Round "23.E09"]
+[Round "23.20"]
 [White "Oltschewski"]
 [Black "Tschernik"]
 [Result "1-0"]
 [FEN "5rk1/p1p3pp/4P3/4N3/2pq4/5Q2/P4P1P/6K1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "23"]
-[Section "Exercises"]
-[Award "1 point"]
+[Section "Book Exercises"]
+[Topic "Exercise 23-9 (*)"]
 
-1. e7 Rxf3 2. e8=Q+ Rf8 3. Qe6+ Kh8 4. Nf7+ Rxf7 ( 4... Kg8 5. Nh6+ Kh8 6. Qg8+
-Rxg8 7. Nf7# { 1 point. } ) 5. Qe8+ Rf8 6. Qxf8# 1-0
+{ Position given as a starting diagram.
+
+White to move and win.
+Exercise 23-9 (*) [%csl Ge7,Gf7][%cal We6e7] }
+1. e7 { Decisive promotion push. } 1... Rxf3 2. e8=Q+ Rf8 3. Qe6+ Kh8 4. Nf7+
+Kg8 ( 4... Rxf7 5. Qe8+ Rf8 6. Qxf8# { Checkmate. } ) 5. Nh6+ Kh8 6. Qg8+ Rxg8
+7. Nf7# { Smothered mate! (1 point). } 1-0
 
 
 
-[Event "Chapter 23: Smothered Mate - Exercise 23.10"]
+[Event "Smothered Mate - Exercise 10"]
 [Site "USSR"]
 [Date "1979.??.??"]
-[Round "23.E10"]
+[Round "23.21"]
 [White "Scheschukov"]
 [Black "Garmaschev"]
 [Result "0-1"]
 [FEN "3rr1k1/1pp3pp/5q2/p1b1n3/2P5/1P1b1NP1/R2N1PBP/Q3R1K1 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "23"]
-[Section "Exercises"]
-[Award "2 points"]
+[Section "Book Exercises"]
+[Topic "Exercise 23-10 (**)"]
 
-1... Ng4 { Not so good. } ( 1... Bxf2+ { 1 point. } 2. Kh1 ( 2. Kxf2 Qb6+
-{ Equally good. } ( 2... Ng4+ 3. Kg1 Qb6+ { 1 point (2 points in total). } 4.
-Nd4 ( 4. Kh1 Nf2+ 5. Kg1 Nh3+ 6. Kh1 Qg1+ 7. Rxg1 Nf2# ) 4... Qxd4+ 5. Qxd4
-Rxe1+ 6. Bf1 Rxd4 ) 3. Nd4 Ng4+ ) 2... Bxe1 ) 2. Qxf6 Bxf2+ 3. Kh1 Nxf6 0-1
+{ Position given as a starting diagram.
+
+Black to move and win.
+Exercise 23-10 (**) [%csl Gf2,Gg4][%cal Wc5f2] }
+1... Bxf2+ { Sacrifice on f2 opening lines (1 point). } ( 1... Ng4
+{ Not as accurate. } 2. Qxf6 Bxf2+ 3. Kh1 Nxf6
+{ Black has an edge but missed the forced mate. } ) 2. Kxf2 ( 2. Kh1 Bxe1
+{ Winning the exchange with a decisive attack. } ) 2... Ng4+ ( 2... Qb6+
+{ Equally good continuation. } 3. Nd4 Ng4+ { Winning decisively. } ) 3. Kg1
+Qb6+ { 1 point (2 points in total). } 4. Kh1 ( 4. Nd4 Qxd4+ 5. Qxd4 Rxe1+ 6.
+Bf1 Rxd4 { Decisive material advantage. } ) 4... Nf2+ 5. Kg1 Nh3+ 6. Kh1 Qg1+
+7. Rxg1 Nf2# { Smothered mate. } 0-1
 
 
 
-[Event "Chapter 23: Smothered Mate - Exercise 23.11"]
+[Event "Smothered Mate - Exercise 11"]
 [Site "Study"]
 [Date "1792.??.??"]
-[Round "23.E11"]
+[Round "23.22"]
 [White "A. Salvio"]
 [Black "Study"]
 [Result "1-0"]
 [FEN "8/8/8/8/8/p2N4/k7/2K5 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "23"]
-[Section "Exercises"]
-[Award "1 point"]
+[Section "Book Exercises"]
+[Topic "Exercise 23-11 (*)"]
 
-1. Nc5 { Also 1 point. } ( 1. Kc2 Ka1 2. Nc1 a2 3. Nb3# { 1 point. } ) 1... Ka1
-2. Kc2 Ka2 3. Nd3 Ka1 4. Nc1 a2 5. Nb3# 1-0
+{ Position given as a starting diagram.
+
+White to move and win.
+Exercise 23-11 (*) [%csl Gc2,Gb3][%cal Wc1c2] }
+1. Kc2 { 1 point. } ( 1. Nc5 { Also earns 1 point. } 1... Ka1 2. Kc2 Ka2 3. Nd3
+Ka1 4. Nc1 a2 5. Nb3# { Checkmate. } ) 1... Ka1 2. Nc1 a2 3. Nb3#
+{ Smothered mate! (1 point). } 1-0
 
 
 
-[Event "Chapter 23: Smothered Mate - Exercise 23.12"]
+[Event "Smothered Mate - Exercise 12"]
 [Site "Study"]
 [Date "1792.??.??"]
-[Round "23.E12"]
+[Round "23.23"]
 [White "D. Ponziani"]
 [Black "Study"]
 [Result "1-0"]
 [FEN "8/8/8/8/8/7p/N4K1k/8 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "23"]
-[Section "Exercises"]
-[Award "2 points"]
+[Section "Book Exercises"]
+[Topic "Exercise 23-12 (**)"]
 
-1. Nc1 { Takes two more moves to mate. Only 1 point. } ( 1. Nc3 { 1 point. }
-1... Kh1 2. Ne2 { The mate takes longer. } ( 2. Ne4 h2 ( 2... Kh2 3. Nd2 Kh1 4.
-Nf1 h2 5. Ng3# { 1 point (2 points in total). } ) 3. Ng3# ) 2... Kh2 3. Nd4 Kh1
-4. Nf5 Kh2 5. Ne3 Kh1 6. Nf1 h2 7. Ng3# ) 1-0
+{ Position given as a starting diagram.
+
+White to move and win.
+Exercise 23-12 (**)
+
+SCORING RUBRIC:
+Total Maximum: 19 points
+- 17 to 19 points: Excellent (Masterful calculation of smothered mates)
+- 14 to 16 points: Good (Solid grasp of knight mating geometry)
+- 10 to 13 points: Pass mark (Adequate basic tactical vision)
+Below 10 points: Repeat the chapter and exercises. [%csl Gc3,Gg3][%cal Wa2c3] }
+1. Nc3 { Fastest route to mate (1 point). } ( 1. Nc1
+{ Takes two more moves to mate. Only 1 point. } ) 1... Kh1 2. Ne4 ( 2. Ne2
+{ The mate takes longer. } 2... Kh2 3. Nd4 Kh1 4. Nf5 Kh2 5. Ne3 Kh1 6. Nf1 h2
+7. Ng3# { Checkmate. } ) 2... Kh2 ( 2... h2 3. Ng3#
+{ Immediate smothered mate. } ) 3. Nd2 Kh1 4. Nf1 h2 5. Ng3#
+{ Smothered mate! (1 point, 2 points in total). } 1-0
 
 
 

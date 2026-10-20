@@ -1,4 +1,4 @@
-[Event "Chapter 23: Smothered Mate - Lichess Exercise 01"]
+[Event "Smothered Mate - Practice 01"]
 [Site "https://lichess.org/training/0B6OL"]
 [Date "2026.10.11"]
 [Round "23.51"]
@@ -8,26 +8,26 @@
 [FEN "rn4rk/p5pp/q1p2p1N/2R5/3P4/4P3/PP3PPP/2R3K1 w - - 0 23"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "23"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "0B6OL"]
 [PuzzleRating "815"]
 [Difficulty "★"]
 [Themes "['master', 'mate', 'mateIn1', 'middlegame', 'oneMove', 'smotheredMate']"]
 
-{ Lichess Tactical Exercise #1
+{ PRACTICE EXERCISE #01
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 0B6OL
 Difficulty Rating: 815 (★)
 Themes: ['master', 'mate', 'mateIn1', 'middlegame', 'oneMove', 'smotheredMate']
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gh6,Gf7,Rh8][%cal Gh6f7] }
 23. Nf7# { Checkmate! The king has no escape. [%csl Gf7,Rf7][%cal Gh6f7] } *
 
 
 
-[Event "Chapter 23: Smothered Mate - Lichess Exercise 02"]
+[Event "Smothered Mate - Practice 02"]
 [Site "https://lichess.org/training/0GKhh"]
 [Date "2026.10.11"]
 [Round "23.52"]
@@ -37,26 +37,26 @@ Objective: Find the forced tactical sequence! [%csl Gh6,Gf7,Rh8][%cal Gh6f7] }
 [FEN "2r1r1k1/1p2b1pp/p7/6N1/4pP2/7n/PP1B2PP/RQ4RK b - - 0 26"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "23"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "0GKhh"]
 [PuzzleRating "896"]
 [Difficulty "★"]
 [Themes "['mate', 'mateIn1', 'middlegame', 'oneMove', 'smotheredMate']"]
 
-{ Lichess Tactical Exercise #2
+{ PRACTICE EXERCISE #02
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 0GKhh
 Difficulty Rating: 896 (★)
 Themes: ['mate', 'mateIn1', 'middlegame', 'oneMove', 'smotheredMate']
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gh3,Gf2,Rh1][%cal Gh3f2] }
 26... Nf2# { Checkmate! The king has no escape. [%csl Gf2,Rf2][%cal Gh3f2] } *
 
 
 
-[Event "Chapter 23: Smothered Mate - Lichess Exercise 03"]
+[Event "Smothered Mate - Practice 03"]
 [Site "https://lichess.org/training/0AN77"]
 [Date "2026.10.11"]
 [Round "23.53"]
@@ -66,26 +66,26 @@ Objective: Find the forced tactical sequence! [%csl Gh3,Gf2,Rh1][%cal Gh3f2] }
 [FEN "r1b2rk1/pp3ppp/2n5/3Q4/1P6/2P2N1n/P3B1PP/RN4RK b - - 0 17"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "23"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "0AN77"]
 [PuzzleRating "915"]
 [Difficulty "★"]
 [Themes "['mate', 'mateIn1', 'oneMove', 'opening', 'smotheredMate']"]
 
-{ Lichess Tactical Exercise #3
+{ PRACTICE EXERCISE #03
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 0AN77
 Difficulty Rating: 915 (★)
 Themes: ['mate', 'mateIn1', 'oneMove', 'opening', 'smotheredMate']
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gh3,Gf2,Rh1][%cal Gh3f2] }
 17... Nf2# { Checkmate! The king has no escape. [%csl Gf2,Rf2][%cal Gh3f2] } *
 
 
 
-[Event "Chapter 23: Smothered Mate - Lichess Exercise 04"]
+[Event "Smothered Mate - Practice 04"]
 [Site "https://lichess.org/training/0SI7q"]
 [Date "2026.10.11"]
 [Round "23.54"]
@@ -95,26 +95,26 @@ Objective: Find the forced tactical sequence! [%csl Gh3,Gf2,Rh1][%cal Gh3f2] }
 [FEN "r1bqkb1r/1p3ppp/p4n2/3pn3/2P5/1P6/PB1NNPPP/R2QKB1R b KQkq - 0 10"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "23"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "0SI7q"]
 [PuzzleRating "919"]
 [Difficulty "★"]
 [Themes "['mate', 'mateIn1', 'oneMove', 'opening', 'smotheredMate']"]
 
-{ Lichess Tactical Exercise #4
+{ PRACTICE EXERCISE #04
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 0SI7q
 Difficulty Rating: 919 (★)
 Themes: ['mate', 'mateIn1', 'oneMove', 'opening', 'smotheredMate']
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Ge5,Gd3,Re1][%cal Ge5d3] }
 10... Nd3# { Checkmate! The king has no escape. [%csl Gd3,Rd3][%cal Ge5d3] } *
 
 
 
-[Event "Chapter 23: Smothered Mate - Lichess Exercise 05"]
+[Event "Smothered Mate - Practice 05"]
 [Site "https://lichess.org/training/0NyiD"]
 [Date "2026.10.11"]
 [Round "23.55"]
@@ -124,26 +124,26 @@ Objective: Find the forced tactical sequence! [%csl Ge5,Gd3,Re1][%cal Ge5d3] }
 [FEN "r2qkbnr/p2bpppp/1pn5/1Bp5/4NP2/8/PPPPQ1PP/R1B1K1NR w KQkq - 4 7"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "23"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "0NyiD"]
 [PuzzleRating "1164"]
 [Difficulty "★"]
 [Themes "['mate', 'mateIn1', 'oneMove', 'opening', 'pin', 'smotheredMate']"]
 
-{ Lichess Tactical Exercise #5
+{ PRACTICE EXERCISE #05
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 0NyiD
 Difficulty Rating: 1164 (★)
 Themes: ['mate', 'mateIn1', 'oneMove', 'opening', 'pin', 'smotheredMate']
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Ge4,Gd6,Re8][%cal Ge4d6] }
 7. Nd6# { Checkmate! The king has no escape. [%csl Gd6,Rd6][%cal Ge4d6] } *
 
 
 
-[Event "Chapter 23: Smothered Mate - Lichess Exercise 06"]
+[Event "Smothered Mate - Practice 06"]
 [Site "https://lichess.org/training/0AlT8"]
 [Date "2026.10.11"]
 [Round "23.56"]
@@ -153,26 +153,26 @@ Objective: Find the forced tactical sequence! [%csl Ge4,Gd6,Re8][%cal Ge4d6] }
 [FEN "r1bqkb1r/pp1pnpp1/4p3/1B2P1p1/3PN3/8/PP3PPP/R2Q1RK1 w kq - 0 12"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "23"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "0AlT8"]
 [PuzzleRating "1187"]
 [Difficulty "★"]
 [Themes "['mate', 'mateIn1', 'oneMove', 'opening', 'smotheredMate']"]
 
-{ Lichess Tactical Exercise #6
+{ PRACTICE EXERCISE #06
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 0AlT8
 Difficulty Rating: 1187 (★)
 Themes: ['mate', 'mateIn1', 'oneMove', 'opening', 'smotheredMate']
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Ge4,Gd6,Re8][%cal Ge4d6] }
 12. Nd6# { Checkmate! The king has no escape. [%csl Gd6,Rd6][%cal Ge4d6] } *
 
 
 
-[Event "Chapter 23: Smothered Mate - Lichess Exercise 07"]
+[Event "Smothered Mate - Practice 07"]
 [Site "https://lichess.org/training/0bd00"]
 [Date "2026.10.11"]
 [Round "23.57"]
@@ -182,20 +182,20 @@ Objective: Find the forced tactical sequence! [%csl Ge4,Gd6,Re8][%cal Ge4d6] }
 [FEN "2r1k2r/1p2p1bp/p2pp1p1/2n1P3/3B1P2/2N5/qPPQ2PP/2KR1B1R b k - 1 15"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "23"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "0bd00"]
 [PuzzleRating "1212"]
 [Difficulty "★★"]
 [Themes "['mate', 'mateIn2', 'middlegame', 'pin', 'queensideAttack', 'short', 'smotheredMate']"]
 
-{ Lichess Tactical Exercise #7
+{ PRACTICE EXERCISE #07
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 0bd00
 Difficulty Rating: 1212 (★★)
 Themes: ['mate', 'mateIn2', 'middlegame', 'pin', 'queensideAttack', 'short', 'smotheredMate']
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Ga2,Ga1,Rc1][%cal Ga2a1] }
 15... Qa1+ { Forcing check! [%csl Ga1][%cal Ga2a1] } 16. Nb1
 { [%csl Gb1][%cal Gc3b1] } 16... Nb3#
@@ -203,7 +203,7 @@ Objective: Find the forced tactical sequence! [%csl Ga2,Ga1,Rc1][%cal Ga2a1] }
 
 
 
-[Event "Chapter 23: Smothered Mate - Lichess Exercise 08"]
+[Event "Smothered Mate - Practice 08"]
 [Site "https://lichess.org/training/05bKI"]
 [Date "2026.10.11"]
 [Round "23.58"]
@@ -213,20 +213,20 @@ Objective: Find the forced tactical sequence! [%csl Ga2,Ga1,Rc1][%cal Ga2a1] }
 [FEN "r1b1k2N/pppp2pp/8/2q1p3/2B1n3/5n2/PPP3PP/RNBQ1R1K b q - 2 11"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "23"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "05bKI"]
 [PuzzleRating "1372"]
 [Difficulty "★★"]
 [Themes "['kingsideAttack', 'mate', 'mateIn2', 'middlegame', 'sacrifice', 'short', 'smotheredMate']"]
 
-{ Lichess Tactical Exercise #8
+{ PRACTICE EXERCISE #08
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 05bKI
 Difficulty Rating: 1372 (★★)
 Themes: ['kingsideAttack', 'mate', 'mateIn2', 'middlegame', 'sacrifice', 'short', 'smotheredMate']
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gc5,Gg1,Rh1][%cal Gc5g1] }
 11... Qg1+ { Forcing check! [%csl Gg1][%cal Gc5g1] } 12. Rxg1
 { [%csl Gg1][%cal Gf1g1] } 12... Nf2#
@@ -234,7 +234,7 @@ Objective: Find the forced tactical sequence! [%csl Gc5,Gg1,Rh1][%cal Gc5g1] }
 
 
 
-[Event "Chapter 23: Smothered Mate - Lichess Exercise 09"]
+[Event "Smothered Mate - Practice 09"]
 [Site "https://lichess.org/training/0AuRM"]
 [Date "2026.10.11"]
 [Round "23.59"]
@@ -244,20 +244,20 @@ Objective: Find the forced tactical sequence! [%csl Gc5,Gg1,Rh1][%cal Gc5g1] }
 [FEN "k3r2r/ppQ1n1pp/2n2p2/1N1p4/3P4/2PB2B1/PPK2P1P/q7 w - - 3 21"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "23"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "0AuRM"]
 [PuzzleRating "1395"]
 [Difficulty "★★"]
 [Themes "['mate', 'mateIn2', 'middlegame', 'queensideAttack', 'sacrifice', 'short', 'smotheredMate']"]
 
-{ Lichess Tactical Exercise #9
+{ PRACTICE EXERCISE #09
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 0AuRM
 Difficulty Rating: 1395 (★★)
 Themes: ['mate', 'mateIn2', 'middlegame', 'queensideAttack', 'sacrifice', 'short', 'smotheredMate']
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gc7,Gb8,Ra8][%cal Gc7b8] }
 21. Qb8+ { Forcing check! [%csl Gb8][%cal Gc7b8] } 21... Nxb8
 { [%csl Gb8][%cal Gc6b8] } 22. Nc7#
@@ -265,7 +265,7 @@ Objective: Find the forced tactical sequence! [%csl Gc7,Gb8,Ra8][%cal Gc7b8] }
 
 
 
-[Event "Chapter 23: Smothered Mate - Lichess Exercise 10"]
+[Event "Smothered Mate - Practice 10"]
 [Site "https://lichess.org/training/1IUjV"]
 [Date "2026.10.11"]
 [Round "23.60"]
@@ -275,20 +275,20 @@ Objective: Find the forced tactical sequence! [%csl Gc7,Gb8,Ra8][%cal Gc7b8] }
 [FEN "2R2rk1/3Q1ppp/p3p3/1p2P3/1P2n3/P3bN2/1B2BqPP/4R2K b - - 0 20"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "23"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "1IUjV"]
 [PuzzleRating "1496"]
 [Difficulty "★★"]
 [Themes "['kingsideAttack', 'mate', 'mateIn2', 'middlegame', 'sacrifice', 'short', 'smotheredMate']"]
 
-{ Lichess Tactical Exercise #10
+{ PRACTICE EXERCISE #10
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 1IUjV
 Difficulty Rating: 1496 (★★)
 Themes: ['kingsideAttack', 'mate', 'mateIn2', 'middlegame', 'sacrifice', 'short', 'smotheredMate']
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gf2,Gg1,Rh1][%cal Gf2g1] }
 20... Qg1+ { Forcing check! [%csl Gg1][%cal Gf2g1] } 21. Rxg1
 { [%csl Gg1][%cal Ge1g1] } 21... Nf2#
@@ -296,7 +296,7 @@ Objective: Find the forced tactical sequence! [%csl Gf2,Gg1,Rh1][%cal Gf2g1] }
 
 
 
-[Event "Chapter 23: Smothered Mate - Lichess Exercise 11"]
+[Event "Smothered Mate - Practice 11"]
 [Site "https://lichess.org/training/1ETg4"]
 [Date "2026.10.11"]
 [Round "23.61"]
@@ -306,20 +306,20 @@ Objective: Find the forced tactical sequence! [%csl Gf2,Gg1,Rh1][%cal Gf2g1] }
 [FEN "5rk1/p1Q2pp1/1pN1p3/3p3p/3q2n1/PP6/6PP/2R1R2K b - - 5 25"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "23"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "1ETg4"]
 [PuzzleRating "1548"]
 [Difficulty "★★"]
 [Themes "['discoveredCheck', 'doubleCheck', 'kingsideAttack', 'mate', 'mateIn4', 'middlegame', 'sacrifice', 'smotheredMate', 'veryLong']"]
 
-{ Lichess Tactical Exercise #11
+{ PRACTICE EXERCISE #11
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 1ETg4
 Difficulty Rating: 1548 (★★)
 Themes: ['discoveredCheck', 'doubleCheck', 'kingsideAttack', 'mate', 'mateIn4', 'middlegame', 'sacrifice', 'smotheredMate', 'veryLong']
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gg4,Gf2,Rh1][%cal Gg4f2] }
 25... Nf2+ { Forcing check! [%csl Gf2][%cal Gg4f2] } 26. Kg1
 { [%csl Gg1][%cal Gh1g1] } 26... Nh3+ { Forcing check! [%csl Gh3][%cal Gf2h3] }
@@ -329,7 +329,7 @@ Objective: Find the forced tactical sequence! [%csl Gg4,Gf2,Rh1][%cal Gg4f2] }
 
 
 
-[Event "Chapter 23: Smothered Mate - Lichess Exercise 12"]
+[Event "Smothered Mate - Practice 12"]
 [Site "https://lichess.org/training/0vFLA"]
 [Date "2026.10.11"]
 [Round "23.62"]
@@ -339,20 +339,20 @@ Objective: Find the forced tactical sequence! [%csl Gg4,Gf2,Rh1][%cal Gg4f2] }
 [FEN "Q7/b1p3pk/p3b1Np/1p6/4nN2/4q3/PPP3PP/3R1R1K b - - 8 23"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "23"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "0vFLA"]
 [PuzzleRating "1648"]
 [Difficulty "★★"]
 [Themes "['kingsideAttack', 'mate', 'mateIn2', 'middlegame', 'sacrifice', 'short', 'smotheredMate']"]
 
-{ Lichess Tactical Exercise #12
+{ PRACTICE EXERCISE #12
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 0vFLA
 Difficulty Rating: 1648 (★★)
 Themes: ['kingsideAttack', 'mate', 'mateIn2', 'middlegame', 'sacrifice', 'short', 'smotheredMate']
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Ge3,Gg1,Rh1][%cal Ge3g1] }
 23... Qg1+ { Forcing check! [%csl Gg1][%cal Ge3g1] } 24. Rxg1
 { [%csl Gg1][%cal Gf1g1] } 24... Nf2#
@@ -360,7 +360,7 @@ Objective: Find the forced tactical sequence! [%csl Ge3,Gg1,Rh1][%cal Ge3g1] }
 
 
 
-[Event "Chapter 23: Smothered Mate - Lichess Exercise 13"]
+[Event "Smothered Mate - Practice 13"]
 [Site "https://lichess.org/training/BatcX"]
 [Date "2026.10.11"]
 [Round "23.63"]
@@ -370,20 +370,20 @@ Objective: Find the forced tactical sequence! [%csl Ge3,Gg1,Rh1][%cal Ge3g1] }
 [FEN "7k/6pp/8/r3p1N1/8/bb6/5PPP/2R3K1 w - - 6 36"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "23"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "BatcX"]
 [PuzzleRating "1660"]
 [Difficulty "★★★"]
 [Themes "['endgame', 'long', 'mate', 'mateIn3', 'smotheredMate']"]
 
-{ Lichess Tactical Exercise #13
+{ PRACTICE EXERCISE #13
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: BatcX
 Difficulty Rating: 1660 (★★★)
 Themes: ['endgame', 'long', 'mate', 'mateIn3', 'smotheredMate']
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gc1,Gc8,Rh8][%cal Gc1c8] }
 36. Rc8+ { Forcing check! [%csl Gc8][%cal Gc1c8] } 36... Bf8
 { [%csl Gf8][%cal Ga3f8] } 37. Rxf8+ { Forcing check! [%csl Gf8][%cal Gc8f8] }
@@ -392,7 +392,7 @@ Objective: Find the forced tactical sequence! [%csl Gc1,Gc8,Rh8][%cal Gc1c8] }
 
 
 
-[Event "Chapter 23: Smothered Mate - Lichess Exercise 14"]
+[Event "Smothered Mate - Practice 14"]
 [Site "https://lichess.org/training/7wVAA"]
 [Date "2026.10.11"]
 [Round "23.64"]
@@ -402,20 +402,20 @@ Objective: Find the forced tactical sequence! [%csl Gc1,Gc8,Rh8][%cal Gc1c8] }
 [FEN "6k1/1P2Qpp1/4p2p/3p4/3PnP2/5N2/1q4PP/4N1K1 b - - 0 29"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "23"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "7wVAA"]
 [PuzzleRating "1694"]
 [Difficulty "★★★"]
 [Themes "['endgame', 'long', 'mate', 'mateIn3', 'smotheredMate']"]
 
-{ Lichess Tactical Exercise #14
+{ PRACTICE EXERCISE #14
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 7wVAA
 Difficulty Rating: 1694 (★★★)
 Themes: ['endgame', 'long', 'mate', 'mateIn3', 'smotheredMate']
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gb2,Gf2,Rg1][%cal Gb2f2] }
 29... Qf2+ { Forcing check! [%csl Gf2][%cal Gb2f2] } 30. Kh1
 { [%csl Gh1][%cal Gg1h1] } 30... Qf1+ { Forcing check! [%csl Gf1][%cal Gf2f1] }
@@ -424,7 +424,7 @@ Objective: Find the forced tactical sequence! [%csl Gb2,Gf2,Rg1][%cal Gb2f2] }
 
 
 
-[Event "Chapter 23: Smothered Mate - Lichess Exercise 15"]
+[Event "Smothered Mate - Practice 15"]
 [Site "https://lichess.org/training/A0QUX"]
 [Date "2026.10.11"]
 [Round "23.65"]
@@ -434,20 +434,20 @@ Objective: Find the forced tactical sequence! [%csl Gb2,Gf2,Rg1][%cal Gb2f2] }
 [FEN "3Q4/4r1kp/6p1/5p2/1PP5/3nqB1N/6PP/6RK b - - 0 33"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "23"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "A0QUX"]
 [PuzzleRating "1871"]
 [Difficulty "★★★"]
 [Themes "['mate', 'mateIn2', 'middlegame', 'sacrifice', 'short', 'smotheredMate']"]
 
-{ Lichess Tactical Exercise #15
+{ PRACTICE EXERCISE #15
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: A0QUX
 Difficulty Rating: 1871 (★★★)
 Themes: ['mate', 'mateIn2', 'middlegame', 'sacrifice', 'short', 'smotheredMate']
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Ge3,Gg1,Rh1][%cal Ge3g1] }
 33... Qxg1+ { Forcing check! [%csl Gg1][%cal Ge3g1] } 34. Nxg1
 { [%csl Gg1][%cal Gh3g1] } 34... Nf2#
@@ -455,7 +455,7 @@ Objective: Find the forced tactical sequence! [%csl Ge3,Gg1,Rh1][%cal Ge3g1] }
 
 
 
-[Event "Chapter 23: Smothered Mate - Lichess Exercise 16"]
+[Event "Smothered Mate - Practice 16"]
 [Site "https://lichess.org/training/5teid"]
 [Date "2026.10.11"]
 [Round "23.66"]
@@ -465,20 +465,20 @@ Objective: Find the forced tactical sequence! [%csl Ge3,Gg1,Rh1][%cal Ge3g1] }
 [FEN "r4rk1/1b4pp/4p1p1/4N3/P1B1nP2/7Q/1P1q3P/2R3K1 w - - 3 33"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "23"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "5teid"]
 [PuzzleRating "1948"]
 [Difficulty "★★★"]
 [Themes "['fork', 'mate', 'mateIn4', 'middlegame', 'sacrifice', 'smotheredMate', 'veryLong']"]
 
-{ Lichess Tactical Exercise #16
+{ PRACTICE EXERCISE #16
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 5teid
 Difficulty Rating: 1948 (★★★)
 Themes: ['fork', 'mate', 'mateIn4', 'middlegame', 'sacrifice', 'smotheredMate', 'veryLong']
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gh3,Ge6,Rg8,Rc4,Re5][%cal Gh3e6,Re6c4,Re6e5] }
 33. Qxe6+ { Forcing check! [%csl Ge6][%cal Gh3e6] } 33... Rf7
 { [%csl Gf7][%cal Gf8f7] } 34. Qxf7+ { Forcing check! [%csl Gf7][%cal Ge6f7] }
@@ -488,7 +488,7 @@ Objective: Find the forced tactical sequence! [%csl Gh3,Ge6,Rg8,Rc4,Re5][%cal Gh
 
 
 
-[Event "Chapter 23: Smothered Mate - Lichess Exercise 17"]
+[Event "Smothered Mate - Practice 17"]
 [Site "https://lichess.org/training/01oma"]
 [Date "2026.10.11"]
 [Round "23.67"]
@@ -498,20 +498,20 @@ Objective: Find the forced tactical sequence! [%csl Gh3,Ge6,Rg8,Rc4,Re5][%cal Gh
 [FEN "r4q1k/1p4pp/1n2Q1pN/p3P3/Pbp1P3/8/1P2p1PP/5RK1 w - - 0 26"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "23"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01oma"]
 [PuzzleRating "2007"]
 [Difficulty "★★★"]
 [Themes "['kingsideAttack', 'long', 'mate', 'mateIn3', 'middlegame', 'sacrifice', 'smotheredMate']"]
 
-{ Lichess Tactical Exercise #17
+{ PRACTICE EXERCISE #17
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 01oma
 Difficulty Rating: 2007 (★★★)
 Themes: ['kingsideAttack', 'long', 'mate', 'mateIn3', 'middlegame', 'sacrifice', 'smotheredMate']
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gf1,Gf8,Rh8][%cal Gf1f8] }
 26. Rxf8+ { Forcing check! [%csl Gf8][%cal Gf1f8] } 26... Rxf8
 { [%csl Gf8][%cal Ga8f8] } 27. Qg8+ { Forcing check! [%csl Gg8][%cal Ge6g8] }
@@ -520,7 +520,7 @@ Objective: Find the forced tactical sequence! [%csl Gf1,Gf8,Rh8][%cal Gf1f8] }
 
 
 
-[Event "Chapter 23: Smothered Mate - Lichess Exercise 18"]
+[Event "Smothered Mate - Practice 18"]
 [Site "https://lichess.org/training/GI0Kh"]
 [Date "2026.10.11"]
 [Round "23.68"]
@@ -530,20 +530,20 @@ Objective: Find the forced tactical sequence! [%csl Gf1,Gf8,Rh8][%cal Gf1f8] }
 [FEN "r1b2rk1/1p2pp1p/pq1p2p1/8/2NnPPn1/2NB4/PPPQ2PP/R4RK1 b - - 3 15"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "23"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "GI0Kh"]
 [PuzzleRating "2074"]
 [Difficulty "★★★"]
 [Themes "['discoveredCheck', 'doubleCheck', 'kingsideAttack', 'long', 'mate', 'mateIn3', 'middlegame', 'sacrifice', 'smotheredMate']"]
 
-{ Lichess Tactical Exercise #18
+{ PRACTICE EXERCISE #18
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: GI0Kh
 Difficulty Rating: 2074 (★★★)
 Themes: ['discoveredCheck', 'doubleCheck', 'kingsideAttack', 'long', 'mate', 'mateIn3', 'middlegame', 'sacrifice', 'smotheredMate']
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gd4,Ge2,Rg1][%cal Gd4e2] }
 15... Ne2+ { Forcing check! [%csl Ge2][%cal Gd4e2] } 16. Kh1
 { [%csl Gh1][%cal Gg1h1] } 16... Qg1+ { Forcing check! [%csl Gg1][%cal Gb6g1] }
@@ -552,7 +552,7 @@ Objective: Find the forced tactical sequence! [%csl Gd4,Ge2,Rg1][%cal Gd4e2] }
 
 
 
-[Event "Chapter 23: Smothered Mate - Lichess Exercise 19"]
+[Event "Smothered Mate - Practice 19"]
 [Site "https://lichess.org/training/4KiYz"]
 [Date "2026.10.11"]
 [Round "23.69"]
@@ -562,20 +562,20 @@ Objective: Find the forced tactical sequence! [%csl Gd4,Ge2,Rg1][%cal Gd4e2] }
 [FEN "Q4b1B/4kp1p/4b1p1/1p6/4n3/8/PPP2qPP/RN1K3R b - - 1 17"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "23"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "4KiYz"]
 [PuzzleRating "2120"]
 [Difficulty "★★★"]
 [Themes "['mate', 'mateIn5', 'middlegame', 'sacrifice', 'smotheredMate', 'veryLong']"]
 
-{ Lichess Tactical Exercise #19
+{ PRACTICE EXERCISE #19
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 4KiYz
 Difficulty Rating: 2120 (★★★)
 Themes: ['mate', 'mateIn5', 'middlegame', 'sacrifice', 'smotheredMate', 'veryLong']
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Ge6,Gg4,Rd1][%cal Ge6g4] }
 17... Bg4+ { Forcing check! [%csl Gg4][%cal Ge6g4] } 18. Kc1
 { [%csl Gc1][%cal Gd1c1] } 18... Bh6+ { Forcing check! [%csl Gh6][%cal Gf8h6] }
@@ -587,7 +587,7 @@ Objective: Find the forced tactical sequence! [%csl Ge6,Gg4,Rd1][%cal Ge6g4] }
 
 
 
-[Event "Chapter 23: Smothered Mate - Lichess Exercise 20"]
+[Event "Smothered Mate - Practice 20"]
 [Site "https://lichess.org/training/0BSZ7"]
 [Date "2026.10.11"]
 [Round "23.70"]
@@ -597,20 +597,20 @@ Objective: Find the forced tactical sequence! [%csl Ge6,Gg4,Rd1][%cal Ge6g4] }
 [FEN "r3k2r/1p2ppbp/pq1p2p1/3N4/3nPPn1/3B4/PPPQ2PP/R1B2RK1 b kq - 3 16"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "23"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "0BSZ7"]
 [PuzzleRating "2186"]
 [Difficulty "★★★"]
 [Themes "['discoveredCheck', 'doubleCheck', 'kingsideAttack', 'long', 'mate', 'mateIn3', 'middlegame', 'sacrifice', 'smotheredMate']"]
 
-{ Lichess Tactical Exercise #20
+{ PRACTICE EXERCISE #20
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 0BSZ7
 Difficulty Rating: 2186 (★★★)
 Themes: ['discoveredCheck', 'doubleCheck', 'kingsideAttack', 'long', 'mate', 'mateIn3', 'middlegame', 'sacrifice', 'smotheredMate']
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gd4,Ge2,Rg1][%cal Gd4e2] }
 16... Ne2+ { Forcing check! [%csl Ge2][%cal Gd4e2] } 17. Kh1
 { [%csl Gh1][%cal Gg1h1] } 17... Qg1+ { Forcing check! [%csl Gg1][%cal Gb6g1] }
@@ -619,7 +619,7 @@ Objective: Find the forced tactical sequence! [%csl Gd4,Ge2,Rg1][%cal Gd4e2] }
 
 
 
-[Event "Chapter 23: Smothered Mate - Lichess Exercise 21"]
+[Event "Smothered Mate - Practice 21"]
 [Site "https://lichess.org/training/nn8yH"]
 [Date "2026.10.11"]
 [Round "23.71"]
@@ -629,20 +629,20 @@ Objective: Find the forced tactical sequence! [%csl Gd4,Ge2,Rg1][%cal Gd4e2] }
 [FEN "kr3bnr/pp2p1pp/1q6/QN2pb2/3P4/4PB2/PP1K2PP/7R w - - 6 20"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "23"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "nn8yH"]
 [PuzzleRating "2195"]
 [Difficulty "★★★"]
 [Themes "['mate', 'mateIn2', 'middlegame', 'queensideAttack', 'sacrifice', 'short', 'smotheredMate']"]
 
-{ Lichess Tactical Exercise #21
+{ PRACTICE EXERCISE #21
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: nn8yH
 Difficulty Rating: 2195 (★★★)
 Themes: ['mate', 'mateIn2', 'middlegame', 'queensideAttack', 'sacrifice', 'short', 'smotheredMate']
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Ga5,Ga7,Ra8][%cal Ga5a7] }
 20. Qxa7+ { Forcing check! [%csl Ga7][%cal Ga5a7] } 20... Qxa7
 { [%csl Ga7][%cal Gb6a7] } 21. Nc7#
@@ -650,7 +650,7 @@ Objective: Find the forced tactical sequence! [%csl Ga5,Ga7,Ra8][%cal Ga5a7] }
 
 
 
-[Event "Chapter 23: Smothered Mate - Lichess Exercise 22"]
+[Event "Smothered Mate - Practice 22"]
 [Site "https://lichess.org/training/tyuig"]
 [Date "2026.10.11"]
 [Round "23.72"]
@@ -660,20 +660,20 @@ Objective: Find the forced tactical sequence! [%csl Ga5,Ga7,Ra8][%cal Ga5a7] }
 [FEN "r3k2r/2p2p2/p1ppb3/2b1P1Q1/3q2n1/2NB2B1/PPP3PP/R4R1K b kq - 0 17"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "23"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "tyuig"]
 [PuzzleRating "2222"]
 [Difficulty "★★★"]
 [Themes "['kingsideAttack', 'long', 'mate', 'mateIn3', 'middlegame', 'sacrifice', 'smotheredMate']"]
 
-{ Lichess Tactical Exercise #22
+{ PRACTICE EXERCISE #22
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: tyuig
 Difficulty Rating: 2222 (★★★)
 Themes: ['kingsideAttack', 'long', 'mate', 'mateIn3', 'middlegame', 'sacrifice', 'smotheredMate']
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gd4,Gg1,Rh1][%cal Gd4g1] }
 17... Qg1+ { Forcing check! [%csl Gg1][%cal Gd4g1] } 18. Rxg1
 { [%csl Gg1][%cal Gf1g1] } 18... Rxh2+
@@ -682,7 +682,7 @@ Objective: Find the forced tactical sequence! [%csl Gd4,Gg1,Rh1][%cal Gd4g1] }
 
 
 
-[Event "Chapter 23: Smothered Mate - Lichess Exercise 23"]
+[Event "Smothered Mate - Practice 23"]
 [Site "https://lichess.org/training/ZOLhk"]
 [Date "2026.10.11"]
 [Round "23.73"]
@@ -692,20 +692,20 @@ Objective: Find the forced tactical sequence! [%csl Gd4,Gg1,Rh1][%cal Gd4g1] }
 [FEN "rn1q3r/1pk3pp/1bp5/4N3/P1BPn1Q1/B1p5/6PP/RN3RK1 b - - 0 18"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "23"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "ZOLhk"]
 [PuzzleRating "2251"]
 [Difficulty "★★★"]
 [Themes "['long', 'mate', 'mateIn3', 'middlegame', 'sacrifice', 'smotheredMate']"]
 
-{ Lichess Tactical Exercise #23
+{ PRACTICE EXERCISE #23
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: ZOLhk
 Difficulty Rating: 2251 (★★★)
 Themes: ['long', 'mate', 'mateIn3', 'middlegame', 'sacrifice', 'smotheredMate']
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gd8,Gd4,Rg1][%cal Gd8d4] }
 18... Qxd4+ { Forcing check! [%csl Gd4][%cal Gd8d4] } 19. Kh1
 { [%csl Gh1][%cal Gg1h1] } 19... Qg1+ { Forcing check! [%csl Gg1][%cal Gd4g1] }
@@ -714,7 +714,7 @@ Objective: Find the forced tactical sequence! [%csl Gd8,Gd4,Rg1][%cal Gd8d4] }
 
 
 
-[Event "Chapter 23: Smothered Mate - Lichess Exercise 24"]
+[Event "Smothered Mate - Practice 24"]
 [Site "https://lichess.org/training/XE66S"]
 [Date "2026.10.11"]
 [Round "23.74"]
@@ -724,20 +724,20 @@ Objective: Find the forced tactical sequence! [%csl Gd8,Gd4,Rg1][%cal Gd8d4] }
 [FEN "r4r1k/ppp1p1bp/4Q1b1/P1P3N1/2Bq2n1/3p4/1P3PP1/R1B1K2R w KQ - 3 22"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "23"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "XE66S"]
 [PuzzleRating "2349"]
 [Difficulty "★★★"]
 [Themes "['kingsideAttack', 'long', 'mate', 'mateIn3', 'middlegame', 'sacrifice', 'smotheredMate']"]
 
-{ Lichess Tactical Exercise #24
+{ PRACTICE EXERCISE #24
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: XE66S
 Difficulty Rating: 2349 (★★★)
 Themes: ['kingsideAttack', 'long', 'mate', 'mateIn3', 'middlegame', 'sacrifice', 'smotheredMate']
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Ge6,Gg8,Rh8][%cal Ge6g8] }
 22. Qg8+ { Forcing check! [%csl Gg8][%cal Ge6g8] } 22... Rxg8
 { [%csl Gg8][%cal Gf8g8] } 23. Rxh7+ { Forcing check! [%csl Gh7][%cal Gh1h7] }

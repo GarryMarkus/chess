@@ -1793,3 +1793,74 @@ The following 19 positions from Chapter 3 are given purely as tactical diagrams 
 - **Automated PGN Linter (`docs/validate_pgn.py`):** **0 issues across all 5 files.**
 - **Move Legality & Board Consistency:** **100% legal moves verified under `python-chess`.**
 - **Course Master Verification:** Rebuilt `Complete_Course_All_Chapters.pgn` with exactly 1,079 games verified.
+
+
+---
+
+## 🔍 Module 23 Detailed Audit & Editing Report
+
+- **Course:** `yusupov_fundamentals_1` (*Build Up Your Chess 1: The Fundamentals*)
+- **Module:** Module 23: Smothered mate
+- **Source Chapter:** Chapter 23: Smothered mate (Book pages 248–257, PDF pages 252–261)
+- **Matching Booklet PDF:** [`Chapter23_Smothered_mate.pdf`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/chapters/yusupov_fundamentals_1/Chapter23_Smothered_mate/Chapter23_Smothered_mate.pdf)
+- **Edited PGN Files:**
+  1. [`chapters/yusupov_fundamentals_1/Chapter23_Smothered_mate/Chapter23_Smothered_mate.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/chapters/yusupov_fundamentals_1/Chapter23_Smothered_mate/Chapter23_Smothered_mate.pgn)
+  2. [`PGN Database/yusupov_fundamentals_1/Chapter23_Smothered_mate.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/Chapter23_Smothered_mate.pgn)
+  3. [`PGN Database/yusupov_fundamentals_1/modules/Chapter23_Theory.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/modules/Chapter23_Theory.pgn)
+  4. [`PGN Database/yusupov_fundamentals_1/modules/Chapter23_Book_Exercises.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/modules/Chapter23_Book_Exercises.pgn)
+  5. [`PGN Database/yusupov_fundamentals_1/modules/Chapter23_Lichess_Exercises.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/modules/Chapter23_Lichess_Exercises.pgn)
+  6. Synchronized master: [`PGN Database/yusupov_fundamentals_1/Complete_Course_All_Chapters.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/Complete_Course_All_Chapters.pgn)
+
+### 1. Games and Exercises Checked
+- **Total games audited:** **47**
+  - **Theory Examples:** 11 (Diagrams 23-1 to 23-12, Lucena 1497, Giese vs. Buescher 1990, Greco 1620, Morphy vs. Schrufer 1859, Tal vs. Portisch 1976, Dragunov vs. Odrukovskij 1961, Alekhine vs. N.N. 1933, Chennikov vs. Radchenko 1960, Kandolin vs. Ojanen 1962, Bernstein vs. Metger 1907, Lone Knight Endgame)
+  - **Book Exercises:** 12 (Exercises 23-1 to 23-12)
+  - **Practice Exercises:** 24 (Lichess tactical puzzles 01 to 24)
+
+### 2. Move 1 Reconstruction & Diagram-Only Positions (Rule B)
+- **Move 1 Full Game Reconstruction:** Example 04 (P. Morphy vs. F. Schrufer, Paris 1859) reconstructed from Move 1 (`1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.d4 exd4 5.O-O Nxe4 6.Re1 d5 7.Bxd5 Qxd5 8.Nc3 Qh5 9.Nxe4 Be6 10.Neg5 Bb4 11.Rxe6+ fxe6 12.Nxe6 Qf7 13.Nfg5 Qe7 14.Qe2 Bd6 15.Nxg7+ Kd7 16.Qg4+ Kd8 17.Nf7+ Qxf7 18.Bg5+ Be7 19.Ne6+ Kc8`) seamlessly connecting to the famous queenside smothered mate finish (`20.Nc5+! Kb8 21.Nd7+ Kc8 22.Nb6+! Kb8 23.Qc8+! Rxc8 24.Nd7#`).
+- **Diagram-Only Compliance:** Examples 1-3, 5-11, and Exercises 1-12 retain `[SetUp "1"]`, `[FEN "..."]`, and the mandatory starting comment notice: `Position given as a starting diagram.`
+- All 24 practice exercises also maintain `[SetUp "1"]`, `[FEN "..."]`, and `Position given as a starting diagram.`
+
+### 3. Moves Hidden in Comments & Mainline Inversion Corrections (Rule A)
+- **Mainline Construction Guarantee:** Fixed parent-node branching in `tools/pgn_ch23.py` so that textbook solutions and winning variations are unconditionally added first (`variations[0]`), branching candidate mistakes and defensive tries into secondary sidelines:
+  - Example 01 (Lucena 1497): Restored `1...Kh8` off `1.Qe6+!`, branching `1...Kf8` into a sideline. Restored `3...Kh8` off `3.Nh6+!`, branching `3...Kf8` into a sideline.
+  - Example 03 (Greco 1620): Restored `3.Kd1` off `2...Nd3+`, branching `3.Kf1` into a sideline.
+  - Example 04 (Morphy vs. Schrufer 1859): Restored `20...Kb8` off `20.Nc5+!`, branching `20...Kd8` into a sideline. Restored `22...Kb8` off `22.Nb6+!`, branching `22...Kd8` into a sideline.
+  - Example 05 (Tal vs. Portisch 1976): Restored `1...Rxe6` off `1.Nh6!`, branching `1...gxh6` into a sideline.
+  - Example 06 (Dragunov vs. Odrukovskij 1961): Restored `2...Kh8` off `2.Qh5!`, branching `2...b6` into a sideline. Restored `4.Nh6!` off `3...Qd8`, branching `4.Bc4!` into a sideline. Restored `4...Bd6` off `4.Nh6!`, branching `4...gxh6` into a sideline.
+  - Example 07 (Alekhine vs. N.N. 1933): Restored `2...Kh8` off `2.Ne5+!`, branching `2...Be4` into a sideline.
+  - Example 09 (Kandolin vs. Ojanen 1962): Restored `3.Kh1` off `2...Qb6!`, branching `3.Re3` into a sideline.
+  - Example 10 (Bernstein vs. Metger 1907): Restored `2.Rxd7!` off `1...fxg5`, branching `2.Nxe5` into a sideline.
+  - Ex 23-2 (Pilar vs. Kvicala 1899): Restored `3.Kh1` off `2...Nf1+`, branching `3.Kh3` into a sideline. Restored `4.Nfxh2` off `3...Qh2+!`, branching `4.Ngxh2` into a sideline.
+  - Ex 23-3 (F. Kohnlein 1914): Restored `1...Kd8` off `1.Nb5+!` as primary mainline (2 points), branching `1...Kb8` (1 point) into a sideline. Restored `3...Kf7` off `3.Qxe5+`, branching `3...Kd8` into a sideline. Restored `6...Kg8` off `6.Nf7+`, branching `6...Rxf7` into a sideline.
+  - Ex 23-4 (Morphy vs. Bryan 1859): Restored `1.e5!` on root node as primary mainline first, branching `1.Qb4+` into a sideline. Restored `3...Kg8` off `3.Qa3+!`, branching `3...Ke8` into a sideline.
+  - Ex 23-5 (Fedder vs. Westerinen 1978): Restored `3.Kh1` off `2...Nf1+!`, branching `3.Rxf1` into a sideline. Restored `4.N6g4` off `3...Qg3!`, branching `4.Bf4` into a sideline.
+  - Ex 23-6 (Janowski vs. N.N. 1900): Restored `2...Kb8` off `2.Nxc7+!`, branching `2...Rxc7` into a sideline.
+  - Ex 23-7 (Nikolov vs. Slavcev 1963): Restored `1...Rxf8` off `1.Rf8+!`, branching `1...Bxf8` into a sideline.
+  - Ex 23-8 (A. Seletsky 1933): Restored `1.Bb7+!` on root node as primary mainline first, branching `1.Ne6?` into a sideline. Restored `2.Nd7!` off `1...Bxb7`, branching `2.Ne6?` into a sideline.
+  - Ex 23-9 (Oltschewski vs. Tschernik 1979): Restored `4...Kg8` off `4.Nf7+`, branching `4...Rxf7` into a sideline.
+  - Ex 23-10 (Scheschukov vs. Garmaschev 1979): Restored `1...Bxf2+!` on root node as primary mainline first, branching `1...Ng4` into a sideline. Restored `2.Kxf2` off `1...Bxf2+!`, branching `2.Kh1` into a sideline. Restored `2...Ng4+` off `2.Kxf2`, branching `2...Qb6+` into a sideline. Restored `4.Kh1` off `3...Qb6+!`, branching `4.Nd4` into a sideline.
+  - Ex 23-11 (A. Salvio 1792): Restored `1.Kc2!` on root node as primary mainline first, branching `1.Nc5` into a sideline.
+  - Ex 23-12 (D. Ponziani 1792): Restored `1.Nc3!` on root node as primary mainline first, branching `1.Nc1` into a sideline. Restored `2.Ne4!` off `1...Kh1`, branching `2.Ne2` into a sideline. Restored `2...Kh2` off `2.Ne4!`, branching `2...h2` into a sideline.
+- **Zero Hidden Moves:** Purged all unparsed moves and SAN notation tokens from comments across all games and exercises.
+
+### 4. Theory Added & Self-Contained Pedagogy (Rules C & D)
+- **Pedagogical Foundations:** Integrated deep instructional notes on smothered mate geometry:
+  - Lucena's classic combination: the sequence of checks, double check, decoy queen sacrifice, and smothered mate.
+  - Smothered mate in the center: executing the pattern without requiring a corner square (Greco 1620).
+  - Queenside smothered mates: trapping the king hemmed in by its own c- and d-pawns and pieces (Morphy vs. Schrufer 1859).
+  - Preparation and line-opening techniques: breaking open the position to force the defending king into the mating net (Tal vs. Portisch 1976, Dragunov vs. Odrukovskij 1961).
+  - Endgame smothered mates with a lone knight and king: forcing zugzwang to induce the defending pawn to encage its own king (Salvio 1792, Ponziani 1792).
+- **Scoring Rubric:** Attached the 19-point scoring guide and evaluation rubric to Book Exercise 12.
+- **Visual Board Annotations:** Standardized visual arrows (`%cal`) and highlights (`%csl`).
+
+### 5. Clean Text & Tone (Rule E)
+- Purged all `Chapter 23:` prefixes in Event tags.
+- Purged all forbidden `[Chapter "23"]` headers.
+- Standardized event headers to `[Event "Smothered Mate - Lucena 1497"]`, `[Event "Smothered Mate - Exercise 01"]`, and `[Event "Smothered Mate - Practice 01"]`.
+
+### 6. Validation Sign-Off
+- **Automated PGN Linter (`docs/validate_pgn.py`):** **0 issues across all 5 files.**
+- **Move Legality & Board Consistency:** **100% legal moves verified under `python-chess`.**
+- **Course Master Verification:** Rebuilt `Complete_Course_All_Chapters.pgn` with exactly 1,079 games verified.
