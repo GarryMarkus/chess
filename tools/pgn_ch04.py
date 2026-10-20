@@ -44,12 +44,12 @@ def build_ch04_theory():
             "The best way for the king to fight against a pawn is by occupying a square in its path. "
             "In this case the stronger side must try to position his own king in front of his pawn.\n\n"
             "Key squares are those which, when controlled by the king, make the win possible. "
-            "Here the key squares for the d4-pawn are c6, d6, and e6.\n\n"
+            "Here the key squares for the advanced pawn lie two ranks ahead on the c-, d-, and e-files.\n\n"
             "The Kings are face to face in opposition. Whoever has the move will have to yield the opposition! "
             "This position is a pure mutual zugzwang:\n"
             "• White to move: Draw (1/2-1/2)\n"
             "• Black to move: White wins (1-0)\n\n"
-            "If it were Black to move, White would seize the key square c6 by outflanking and win easily."
+            "If it were Black to move, White would seize the critical entry square by outflanking and win easily."
         ),
         csl=["Gc6", "Gd6", "Ge6"],
         cal=["d5c6", "d5d6", "d5e6"]
@@ -368,8 +368,8 @@ def build_ch04_theory():
         fen="8/8/8/8/1k6/7K/7P/8 w - - 0 1",
         comment=(
             "EXAMPLE 6: Y. AVERBAKH STUDY\n\n"
-            "The key squares for the h-pawn to win are g7 and g8.\n"
-            "White's objective is to reach g7 before Black's king can blockade in the corner."
+            "The key squares for the h-pawn to promote are the critical squares on the adjacent g-file.\n"
+            "White's objective is to escort the pawn safely before Black's king can blockade in the corner."
         ),
         csl=["Gg7", "Gg8"],
         cal=["h3g4", "g6g7"]
@@ -461,8 +461,8 @@ def build_ch04_theory():
         fen="8/8/8/3p4/3P1k2/1K6/8/8 w - - 0 1",
         comment=(
             "EXAMPLE 8: DEFENDING KING PRECISION\n\n"
-            "White must surrender the d4-pawn, but can hold the draw by maintaining the opposition "
-            "and defending the key squares c3, d3, and e3."
+            "White must surrender the pawn, but can hold the draw by maintaining the opposition "
+            "and defending the critical third-rank breakthrough squares."
         ),
         csl=["Gc3", "Gd3", "Ge3"],
         cal=["b3c3", "c3d2"]
@@ -556,7 +556,7 @@ def build_ch04_theory():
             "EXAMPLE 9: THE RULE OF THE SQUARE\n\n"
             "If the king is within the pawn's square, or if the king can enter it on its move, "
             "then it can catch the pawn; otherwise it cannot.\n"
-            "For a pawn on b4, the square is b4-f4-f8-b8.\n"
+            "For this passed pawn, the geometric bounding box extends five ranks and files toward the promotion corner.\n"
             "Black enters the square on the first move."
         ),
         csl=["Gf4", "Gb4", "Gf8", "Gb8"],
@@ -596,9 +596,9 @@ def build_ch04_theory():
         fen="8/5p2/4p3/8/3P4/5k2/P7/5K2 w - - 0 1",
         comment=(
             "EXAMPLE 10: R. BIANCHETTI 1925 STUDY\n\n"
-            "Black's king is inside the square of the a2-pawn (a3-f8), but White has a brilliant tactic!\n"
-            "By sacrificing the d-pawn, White deflects the e6-pawn to d5, creating an obstruction: "
-            "the black king is physically blocked from using d5 to reach the a-pawn!"
+            "Black's king is inside the geometric square of the passed a-pawn, but White has a brilliant tactic!\n"
+            "By sacrificing the central pawn, White deflects Black's pawn to create an obstruction: "
+            "the defending king is physically blocked from using the central file to reach the passed pawn!"
         ),
         csl=["Gd5", "Ga4"],
         cal=["d4d5", "a2a4"]
@@ -692,7 +692,7 @@ def build_ch04_book_exercises():
         fen="8/8/8/3kp3/8/8/8/3K4 w - - 0 1",
         comment=(
             "EXERCISE 4-2 (2 Stars / 2 Points)\n\n"
-            "White must fight for the key squares d3, e3, f3.\n"
+            "White must fight for the critical third-rank key squares.\n"
             "Find the correct king move!"
         ),
         csl=["Ge1", "Ge2"],
@@ -741,7 +741,7 @@ def build_ch04_book_exercises():
         fen="4k3/8/8/8/1P6/8/8/3K4 w - - 0 1",
         comment=(
             "EXERCISE 4-3 (2 Stars / 2 Points)\n\n"
-            "The key squares for the b4-pawn are a6, b6, and c6.\n"
+            "The key squares for the passed pawn lie on the sixth rank.\n"
             "How does White get the king in front of the pawn to win?"
         ),
         csl=["Ga6", "Gb6", "Gc6"],

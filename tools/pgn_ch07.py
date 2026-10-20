@@ -63,7 +63,7 @@ def build_ch07_theory():
     n1, _ = add_san_move(n1, b1, "Nf3", "White falls into a discovered attack trap.", nags=[2])
     n1, _ = add_san_move(
         n1, b1, "Nxe5",
-        "This typical discovered attack can easily be overlooked. By jumping to e5, the knight unmasks the bishop on d7 against White's bishop on b5, while simultaneously attacking the bishop itself! Black wins a pawn.",
+        "This typical discovered attack can easily be overlooked. By capturing in the center, the knight unmasks the c8-h3 diagonal battery against White's bishop, while simultaneously attacking the bishop itself! Black wins a pawn.",
         csl=["Re5", "Rd7"], cal=["d7b5", "e5b5"], nags=[1]
     )
 
@@ -194,7 +194,7 @@ def build_ch07_theory():
     n3, _ = add_san_move(n3, b3, "Qxd4", "Black captures on d4, walking into a fatal discovered check.", nags=[2])
     n3, _ = add_san_move(
         n3, b3, "Bb5+",
-        "Discovered check! The bishop attacks e8 with check while unmasking White's queen on d1 against Black's queen on d4. White wins the queen!",
+        "Discovered check! The bishop checks the enemy king while unmasking the d-file battery against Black's unprotected queen. White wins the queen!",
         csl=["Rb5", "Rd1"], cal=["b5e8", "d1d4"], nags=[1]
     )
 
@@ -260,7 +260,7 @@ def build_ch07_theory():
     n4, _ = add_san_move(n4, b4, "dxc5", "A shocking oversight.", nags=[4])
     n4, _ = add_san_move(
         n4, b4, "Bxh2+",
-        "Another typical discovered attack with check. The bishop gives check on h2 while unmasking the black queen on d8 against White's queen on d3. White resigned immediately (0-1).",
+        "Another typical discovered attack with check. The bishop gives check on the kingside while unmasking the queen battery along the open d-file. White resigned immediately (0-1).",
         csl=["Rh2", "Rd8"], cal=["h2g1", "d8d3"], nags=[1]
     )
 
@@ -359,7 +359,7 @@ def build_ch07_theory():
     n6, _ = add_san_move(n6, b6, "Kxg2", "White is forced to capture the queen.")
     n6, _ = add_san_move(
         n6, b6, "Bxe5+",
-        "Discovered check! The bishop checks on e5 while unmasking the rook on g8 against White's queen on d6. Black regains the queen with interest! White resigned (0-1).",
+        "Discovered check! The bishop unmasks the g-file rook against White's queen while delivering check! Black regains the queen with interest! White resigned (0-1).",
         csl=["Re5", "Rg8"], cal=["e5g2", "g8d6"], nags=[1]
     )
 
@@ -425,7 +425,7 @@ def build_ch07_theory():
     n7, _ = add_san_move(n7, b7, "e6", "This advance walks into a discovered attack.", nags=[2])
     n7, _ = add_san_move(
         n7, b7, "Ng6",
-        "A typical discovered attack. White unmasks the bishop on f4 against the black queen on c7, while the knight simultaneously attacks the rook on h8. Black resigned (1-0).",
+        "A typical discovered attack. White unmasks the dark-squared bishop against Black's queen, while the jumping knight simultaneously forks the corner rook. Black resigned (1-0).",
         csl=["Rg6", "Rf4"], cal=["f4c7", "g6h8"], nags=[1]
     )
 
@@ -537,7 +537,7 @@ def build_ch07_theory():
     n9 = g9
     n9, _ = add_san_move(
         n9, b9, "Bg1",
-        "A stunning discovered attack! After this brilliant move there are two unstoppable threats: ...Rxd3 winning White's queen, and mate on h2 with ...Qxh2#! White cannot defend against both. White resigned (0-1).",
+        "A stunning discovered attack! After this brilliant move there are two unstoppable threats: winning White's queen along the open file, and forced checkmate against the white king! White cannot defend against both. White resigned (0-1).",
         csl=["Rg1", "Rd7"], cal=["d7d3", "e5h2"], nags=[3]
     )
 
@@ -607,7 +607,7 @@ def build_ch07_theory():
     n10, _ = add_san_move(n10, b10, "c5", "A decisive tactical mistake.", nags=[4])
     n10, _ = add_san_move(
         n10, b10, "Ng5",
-        "Another typical tactical trick. White threatens mate on h7 while unmasking the bishop on g2 against b7.",
+        "Another typical tactical trick. White creates a mating threat along the b1-h7 diagonal while unmasking the fianchettoed bishop against Black's queenside bishop.",
         csl=["Rg5", "Rg2"], cal=["c2h7", "g2b7"], nags=[1]
     )
 
@@ -710,7 +710,7 @@ def build_ch07_book_exercises():
 
     n2, _ = add_san_move(
         n2, b2, "Ba5",
-        "Discovered defence: unmasks White's queen on c2 to guard against mate on g2, while creating the threat of checkmate on c7 (2 points).",
+        "Discovered defence: unmasks White's queen along the second rank to guard against mate, while simultaneously creating a deadly checkmating threat of White's own (2 points).",
         csl=["Ra5", "Rc2"], cal=["d2a5", "c2g2", "a5c7"], nags=[1]
     )
 
@@ -811,7 +811,7 @@ def build_ch07_book_exercises():
     n4, _ = add_san_move(n4, b4, "fxe6", "Black recaptures.")
     n4, _ = add_san_move(
         n4, b4, "Bg6+",
-        "Discovered attack with check! The bishop gives check on g6, unmasking White's queen on e3 to win Black's queen on a3 (1 point). Black resigned (1-0).",
+        "Discovered attack with check! The bishop delivers check, unmasking White's queen to capture Black's unprotected queen (1 point). Black resigned (1-0).",
         csl=["Rg6", "Re3"], cal=["g6e8", "e3a3"], nags=[1]
     )
 
@@ -849,7 +849,7 @@ def build_ch07_book_exercises():
     )
     b5 = g5.board()
     n5 = g5
-    n5, _ = add_san_move(n5, b5, "Nh6", "Discovered attack: the knight attacks f7 while unmasking White's rook on e1 against Black's queen on e6 (1 point).", csl=["Rh6", "Re1"], cal=["f5h6", "e1e6"], nags=[1])
+    n5, _ = add_san_move(n5, b5, "Nh6", "Discovered attack: the knight attacks the rook while unmasking White's e-file rook against Black's queen (1 point).", csl=["Rh6", "Re1"], cal=["f5h6", "e1e6"], nags=[1])
 
     # Variation: 1...gxh6 2.Qxe6
     v1_b = b5.copy()
@@ -903,7 +903,7 @@ def build_ch07_book_exercises():
     )
     b6 = g6.board()
     n6 = g6
-    n6, _ = add_san_move(n6, b6, "d3", "Discovered attack: the pawn attacks White's queen on e2 while unmasking Black's bishop on b6 against White's bishop on b2 (1 point).", csl=["Rd3", "Rb6"], cal=["d4d3", "b6b2"], nags=[1])
+    n6, _ = add_san_move(n6, b6, "d3", "Discovered attack: the pawn attacks White's queen while unmasking the dark-squared bishop against White's bishop (1 point).", csl=["Rd3", "Rb6"], cal=["d4d3", "b6b2"], nags=[1])
 
     # Variation: 2.Qxd3 Qxb2
     v_b = b6.copy()
@@ -953,7 +953,7 @@ def build_ch07_book_exercises():
     # Sibling resignation refutation
     v_res_b7 = b7.copy()
     v_res_n7, _ = add_san_move(n7, v_res_b7, "Qxd6", "Black recaptures the bishop.")
-    v_res_n7, _ = add_san_move(v_res_n7, v_res_b7, "Bxh7+", "Discovered attack with check! The bishop checks on h7 while unmasking White's rook on d1 against Black's queen on d6.", csl=["Rh7", "Rd1"], cal=["h7g8", "d1d6"], nags=[1])
+    v_res_n7, _ = add_san_move(v_res_n7, v_res_b7, "Bxh7+", "Discovered attack with check! The bishop checks with a sacrifice, unmasking White's open-file rook against Black's queen.", csl=["Rh7", "Rd1"], cal=["h7g8", "d1d6"], nags=[1])
     v_res_n7, _ = add_san_move(v_res_n7, v_res_b7, "Kxh7", "King captures bishop.")
     add_san_move(v_res_n7, v_res_b7, "Rxd6", "White wins Black's queen and the game (1-0).", nags=[18])
 
@@ -990,7 +990,7 @@ def build_ch07_book_exercises():
     n8, _ = add_san_move(n8, b8, "Kxc8", "Black is forced to recapture with the king.")
     n8, _ = add_san_move(
         n8, b8, "Bh3+",
-        "Discovered attack with check! The bishop checks on h3 while unmasking White's rook on a1 to capture Black's queen on h1. Black resigned (1-0).",
+        "Discovered attack with check! The bishop delivers check, unmasking White's corner rook to capture Black's undefended queen. Black resigned (1-0).",
         csl=["Rh3", "Ra1"], cal=["h3c8", "a1h1"], nags=[1]
     )
 
@@ -1030,7 +1030,7 @@ def build_ch07_book_exercises():
     n9 = g9
     n9, _ = add_san_move(n9, b9, "Re1+", "Decisive check dragging White's king into the center.")
     n9, _ = add_san_move(n9, b9, "Kf2", "King moves.")
-    n9, _ = add_san_move(n9, b9, "Ne4+", "Discovered attack with check! The knight checks on e4 while unmasking Black's queen on c6 against White's queen on g6 (1 point).", csl=["Re4", "Rc6"], cal=["e4f2", "c6g6"], nags=[1])
+    n9, _ = add_san_move(n9, b9, "Ne4+", "Discovered attack with check! The knight delivers check while unmasking Black's queen along the rank against White's queen (1 point).", csl=["Re4", "Rc6"], cal=["e4f2", "c6g6"], nags=[1])
     n9, _ = add_san_move(n9, b9, "Kxe1", "King takes rook.")
     n9, _ = add_san_move(n9, b9, "Qxg6", "Black wins White's queen and the game (0-1).", nags=[15])
     games.append(g9)
@@ -1064,7 +1064,7 @@ def build_ch07_book_exercises():
     n10 = g10
     n10, _ = add_san_move(
         n10, b10, "Nxg6",
-        "Discovered attack: the knight takes on g6, unmasking White's bishop on f4 against Black's queen on c7 (1 point). Black resigned (1-0).",
+        "Discovered attack: the knight captures with check threats, unmasking White's bishop against Black's queen (1 point). Black resigned (1-0).",
         csl=["Rg6", "Rf4"], cal=["f4c7"], nags=[1]
     )
 
@@ -1107,7 +1107,7 @@ def build_ch07_book_exercises():
     )
     b11 = g11.board()
     n11 = g11
-    n11, _ = add_san_move(n11, b11, "Nd5", "Discovered attack: the knight jumps to d5, unmasking White's queen on g4 against Black's bishop on f6 while attacking the queen on c6 (1 point).", csl=["Rd5", "Rg4"], cal=["c3d5", "g4f6"], nags=[1])
+    n11, _ = add_san_move(n11, b11, "Nd5", "Discovered attack: the knight leaps to the center, unmasking White's queen against Black's bishop while attacking the enemy queen (1 point).", csl=["Rd5", "Rg4"], cal=["c3d5", "g4f6"], nags=[1])
 
     # Variation: 1...exd5 2.Bxf6 g6 3.exd5
     v_b = b11.copy()
@@ -1152,7 +1152,7 @@ def build_ch07_book_exercises():
     )
     b12 = g12.board()
     n12 = g12
-    n12, _ = add_san_move(n12, b12, "Bg8", "Threatening both checkmate on h7 and unmasking White's rook on d2 against Black's rook on d8 (1 point).", csl=["Rg8", "Rd2"], cal=["f5h7", "d2d8"], nags=[1])
+    n12, _ = add_san_move(n12, b12, "Bg8", "Threatening both checkmate on the kingside and unmasking White's doubled rooks along the d-file against Black's rook (1 point).", csl=["Rg8", "Rd2"], cal=["f5h7", "d2d8"], nags=[1])
 
     # Variation 1: 1...Qxg8 2.Rxd8 Bf8 3.R1d7
     v1_b12 = b12.copy()

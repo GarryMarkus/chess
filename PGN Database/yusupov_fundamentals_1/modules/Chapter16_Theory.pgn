@@ -85,7 +85,7 @@ Ka5+ { Discovered check! } 2... Kc1 3. Qh1+ Kb2 4. Qg2+ Kb1 5. Ka4
 [Section "Theory"]
 [Topic "Bishop Pawn Stalemate Defense (Example 4)"]
 
-{ Here the white king is outside the winning zone (a4-c4-d3-e3-e1). The position is drawn, though Black must play carefully. }
+{ Here the white king is outside the theoretical winning zone. The position is drawn, though Black must play carefully. }
 1. Qb4+ { Checking the black king. } 1... Ka2 2. Qd2 ( 2. Qc3 Kb1 3. Qb3+ Ka1
 { An important stalemate defence. } 4. Qxc2 { Stalemate! } ) 2... Ka1
 { Blunder! } ( 2... Kb1 3. Qd3 Kb2 ( 3... Ka1
@@ -108,7 +108,7 @@ Qc1+ { Checkmate! } 1/2-1/2
 [Section "Theory"]
 [Topic "Defending King on the Wrong Side (Example 5)"]
 
-{ The black king is on the wrong side of the pawn. So the winning zone is bigger here: a5-d5-e4-g4-g1. }
+{ The black king is on the wrong side of the pawn, significantly expanding the boundaries of the theoretical winning zone. }
 1. Qd4+ { Driving the king. } 1... Ke2 2. Qc3 Kd1 3. Qd3+ Kc1
 { Black does not yet have a stalemate defence. } 4. Kc4
 { The white king is now close enough to the b3-square. } 4... Kb2 5. Qd2 Ka1 (

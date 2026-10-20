@@ -14,13 +14,13 @@
 
 REPERTOIRE CONCEPT: THE CLASSICAL LONDON WALL & DYNAMIC KINGSIDE ASSAULT
 
-Chapter One deals with Black's most common stance against the London System: responding with ...d5 followed by an early ...e6. Players adopting this setup are usually Queen's Gambit Declined or Tarrasch enthusiasts aiming for solid central control. The dividing strategic line is whether Black develops the king's bishop to d6 or e7.
+Chapter One deals with Black's most common stance against the London System: responding with solid central pawn play. Players adopting this setup are usually classical enthusiasts aiming for solid central control. The dividing strategic line is how Black develops the king's bishop.
 
-1) Bishop to d6: Black immediately challenges White's dark-squared bishop. White has two premier plans: planting an unyielding knight on e5 to initiate a kingside storm (Prié - Flear), or retreating to g3 to create a Reversed Stonewall Dutch structure with f2-f4.
+1) Active Bishop Development: Black immediately challenges White's London bishop. White has two premier plans: planting an unyielding knight on the central outpost to initiate a kingside storm, or retreating to safety to create a Reversed Stonewall Dutch structure with kingside pawn support.
 
-2) Bishop to e7: Black plays classical QGD style. White establishes a queenside clamp with c2-c3 and b2-b4 (Larsen - Garcia Padron), or launches a devastating kingside barrage using the h-file and the f4-bishop (Bruno - Opacic, Agamaliev - Abbasov).
+2) Quiet Bishop Development: Black plays classical style. White establishes a queenside clamp with pawn chains, or launches a devastating kingside barrage using the open rook file and active piece play.
 
-Coach's Note: When Black plays an early ...e6, the light-squared bishop is permanently locked behind the pawn chain. White's goal is to control e5, exploit spatial superiority, and punish premature flank counterplay with thematic central pawn breaks. [%csl Ge5,Gd4,Gf4][%cal Gd2d4,Gf1d3,Gg1f3,Gc1f4] [%csl Ge5,Gd4,Gf4][%cal d2d4,f1d3,g1f3,c1f4] }
+Coach's Note: When Black locks the central pawns, the light-squared bishop is permanently locked behind the chain. White's goal is to control key central outposts, exploit spatial superiority, and punish premature flank counterplay with thematic central breaks. [%csl Ge5,Gd4,Gf4][%cal Gd2d4,Gf1d3,Gg1f3,Gc1f4] [%csl Ge5,Gd4,Gf4][%cal d2d4,f1d3,g1f3,c1f4] }
 1. d4
 { White occupies the center, establishing the foundation of Queen's Pawn systems. [%cal d2d4] }
 1... d5 { Black stakes an equal claim in the center. [%cal d7d5] } 2. Nf3
@@ -35,7 +35,7 @@ Coach's Note: When Black plays an early ...e6, the light-squared bishop is perma
 4... Nc6 { Black increases pressure against d4. [%cal b8c6] } 5. Nd2
 { Flexible knight placement, retaining the option of recapturing on c4 or supporting e4. [%cal b1d2] }
 5... e6
-{ Black locks the pawn triangle d5-e6-c5, reaching the fundamental tabiya. [%cal e7e6] }
+{ Black locks the central pawn triangle, reaching the fundamental tabiya. [%cal e7e6] }
 6. Ngf3
 { Completing kingside knight development and securing the e5 outpost. [%cal g1f3] }
 6... Bd6
@@ -121,21 +121,21 @@ Qxc5 { Recapturing. } 13. Bxh7+ $1
 [Section "Model Games"]
 [Topic "Handling Early ...Bd6 & Kingside Pawn Storm (Game 2)"]
 
-{ MODEL GAME 2: HANDLING EARLY ...Bd6 & KINGSIDE PAWN STORM
+{ MODEL GAME 2: HANDLING EARLY BISHOP CHALLENGES & KINGSIDE PAWN STORM
 
 White: C. Lakdawala
 Black: E. Ilfeld
 Tournament: Koltanowski Memorial, San Francisco 2000
 Result: 1-0
 
-Strategic Theme: Black challenges White's London bishop on move 3 with ...Bd6. White plays solidly with e2-e3 and Nbd2, accepting the doubled f-pawns after ...Bxf4 exf4, which provides a firm grip over the critical e5 square. White then launches an unstoppable kingside attack. }
+Strategic Theme: Black challenges White's London bishop early with active bishop development. White plays solidly with harmonious knight development, accepting doubled pawns upon bishop exchanges, which provides a firm grip over the critical central outpost. White then launches an unstoppable kingside attack. }
 1. Nf3 { Retaining flexibility before committing the d-pawn. } 1... d5
 { Black claims central space. } 2. d4
 { White establishes the classical pawn center. } 2... e6
 { Black chooses the solid ...e6 stance. } 3. Bf4
 { The London System bishop development. } 3... Bd6
 { Black immediately challenges the f4-bishop. } 4. e3
-{ Reinforcing the bishop. White is unconcerned by ...Bxf4 as exf4 tightens control over e5. }
+{ Reinforcing the bishop. White is unconcerned by bishop trades, as recapturing with the pawn tightens central light-square control. }
 4... Nf6 { Developing the knight. } 5. Nbd2
 { Developing the queen's knight to support central operations. } 5... Bxf4
 { Black decides to double White's f-pawns. } 6. exf4
@@ -212,14 +212,14 @@ fxe6 { Forced recapture. } 35. Rxe6 $1
 [Section "Model Games"]
 [Topic "Punishing Premature ...f5 & Exploiting the Weak e5 Outpost (Game 3)"]
 
-{ MODEL GAME 3: PUNISHING PREMATURE ...f5 & THE OPEN h-FILE
+{ MODEL GAME 3: PUNISHING PREMATURE FLANK PUSHES & THE OPEN FILE
 
 White: J. McKenna
 Black: J. MacRae
 Tournament: Ron Banwell Memorial, Coulsdon 2002
 Result: 1-0
 
-Strategic Theme: When Black plays an early ...Ne4 followed by ...Nxg3, White recaptures hxg3, securing an open h-file without any castling concessions. Black then plays the reckless ...f5?, permanently weakening e5 and sealing his king in the center. }
+Strategic Theme: When Black plays an early knight hop followed by a capture on the bishop, White recaptures towards the center, securing an open rook file without any castling concessions. Black then plays a reckless flank pawn push, permanently weakening central outposts and sealing the king in the center. }
 1. d4 { Queen's pawn opening. } 1... d5 { Symmetrical central control. } 2. Nf3
 { Developing the king's knight. } 2... Nf6 { Developing. } 3. Bf4
 { The London System bishop. } 3... e6 { Solidifying d5. } 4. e3
@@ -290,7 +290,7 @@ Black: G. Flear
 Tournament: Narbonne Plage 2007
 Result: 1-0
 
-Strategic Theme: Grandmaster Eric Prié demonstrates the pinnacle of London System technique. When Black counters with early ...Bd6 and prepares ...e5 with ...Re8, White plants a knight on e5, recaptures with dxe5, and establishes an immovable Stonewall pawn wedge on the kingside. }
+Strategic Theme: Grandmaster Eric Prié demonstrates the pinnacle of London System technique. When Black counters with early bishop development and prepares central breaks, White plants a knight on the central outpost, recaptures with the pawn, and establishes an immovable Stonewall pawn wedge on the kingside. }
 1. d4 { Opening with the queen's pawn. } 1... d5
 { Black establishes central presence. } 2. Bf4
 { The preferred move order over Nf3 on move 2, avoiding early ...Qb6 subtleties. }
@@ -299,8 +299,8 @@ Strategic Theme: Grandmaster Eric Prié demonstrates the pinnacle of London Syst
 { Developing. } 5. Nd2 { Flexible knight placement. } 5... e6
 { Committing to the ...e6 pawn chain. } 6. Ngf3 { Developing. } 6... Bd6
 { Challenging White's dark-squared bishop. } 7. Bg3
-{ White retreats to g3, ready to meet ...Bxg3 with hxg3. } 7... O-O
-{ Black castles. } 8. Bd3
+{ White retreats the bishop safely, ready to open the rook file if Black captures. }
+7... O-O { Black castles. } 8. Bd3
 { Developing the light-squared bishop along the b1-h7 diagonal. } 8... Re8
 { Black prepares the central freeing thrust ...e5. } 9. Ne5
 { White halts ...e5 by seizing the outpost. [%csl Ge5][%cal f3e5] } 9... Bxe5
@@ -413,7 +413,7 @@ Black: D. Svetushkin
 Tournament: French League 2009
 Result: 1-0
 
-Strategic Theme: One of the most famous tactical masterpieces in modern London System history! When Black adopts the ...Qe7 setup and plays ...Nd7?!, White uncorks four consecutive brilliant moves: Nxd7!, Bxd6!, dxc5!, and the legendary Bxh7+!! Greek Gift sacrifice! }
+Strategic Theme: One of the most famous tactical masterpieces in modern London System history! When Black adopts an early queen setup and slips with passive knight moves, White uncorks four consecutive brilliant tactical blows, culminating in the legendary Greek Gift bishop sacrifice! }
 1. d4 { Queen's pawn opening. } 1... Nf6 { Flexible knight development. } 2.
 Bf4 { The London bishop. } 2... e6 { Solid pawn setup. } 3. e3
 { Supporting d4. } 3... c5 { Challenging the center. } 4. c3
@@ -448,7 +448,7 @@ Bxh7+ $3
 { Capturing with check. [%cal h5f7] } 17... Kh8 { Forced. } 18. Qh5+
 { Checking again. } 18... Kg8 { Forced. } 19. Qf7+
 { Repeating to gain time on the clock. } 19... Kh8 { Forced. } 20. h4 $1
-{ The killer move! Preparing h4-h5-h6 to eliminate any king defense. [%cal h2h4] }
+{ The killer move! Preparing an aggressive flank pawn thrust to dismantle the enemy king defense. [%cal h2h4] }
 20... Ne5 { Black tries to intervene. } 21. Qh5+ { Checking. } 21... Kg8
 { Forced. } 22. O-O-O $1
 { White castles queenside, bringing the d1-rook to the attack! [%cal e1c1] }
@@ -497,7 +497,7 @@ Black: J. Garcia Padron
 Tournament: Las Palmas 1976
 Result: 1-0
 
-Strategic Theme: Bent Larsen demonstrates the positional genius of the London System. Against ...Be7 and ...Qb6, Larsen avoids tactical panic, meets ...Qb6 with Qb1!, clamps the queenside with b4!, and conducts a legendary slow-squeeze manoeuvering clinic. }
+Strategic Theme: Bent Larsen demonstrates the positional genius of the London System. Against quiet bishop development and early queen sorties, Larsen avoids tactical panic, meets the queen probe with calm defense, clamps the queenside with pawn advances, and conducts a legendary slow-squeeze manoeuvering clinic. }
 1. Nf3 { Larsen's flexible move order. } 1... Nf6 { Developing. } 2. d4
 { Transposing into queen's pawn territory. } 2... d5
 { Controlling the center. } 3. Bf4 { The London bishop. } 3... e6
@@ -507,7 +507,7 @@ Strategic Theme: Bent Larsen demonstrates the positional genius of the London Sy
 { Black chooses the classical solid ...Be7 setup. } 7. Bd3
 { Developing actively along the b1-h7 diagonal. } 7... Qb6
 { Black attacks b2 immediately. } 8. Qb1 $1
-{ Larsen's signature move! Protecting b2 while maintaining pressure along the b1-h7 diagonal. [%cal d1b1] }
+{ Larsen's signature move! Protecting the queenside pawn while maintaining long-diagonal battery pressure. [%cal d1b1] }
 8... Bd7 { Developing the bishop. } 9. h3
 { Preventing any enemy pieces from accessing g4. [%cal h2h3] } 9... Rc8
 { Black occupies the semi-open c-file. } 10. O-O
@@ -610,7 +610,7 @@ Black: R. Rodriguez Lopez
 Tournament: Mondariz Balneario 1999
 Result: 1-0
 
-Strategic Theme: Future Women's World Champion Antoaneta Stefanova demonstrates how to dismantle Black's ...b6 queenside fianchetto. By maneuvering the queen to b1 and establishing a Reversed Stonewall with Ne5 and f2-f4, Stefanova uncorks the devastating piece sacrifice Bxg6!. }
+Strategic Theme: Future Women's World Champion Antoaneta Stefanova demonstrates how to dismantle Black's queenside fianchetto. By maneuvering the queen to form a battery and establishing a Reversed Stonewall with central outposts and pawn support, Stefanova uncorks a devastating piece sacrifice to breach the fortress. }
 1. d4 { Queen's pawn opening. } 1... e6 { French move order. } 2. Nf3
 { Developing the knight. } 2... c5 { Challenging the center. } 3. c3
 { Pyramid pawn structure. } 3... d5
@@ -625,8 +625,8 @@ Bd3 { Active light-squared bishop along the b1-h7 diagonal. } 7... O-O
 9... Bb7 { Fianchetto completed. } 10. Ne5
 { Seizing the central outpost. [%csl Ge5][%cal f3e5] } 10... Qc8
 { Preparing to trade bishops via a6. } 11. Bg3
-{ Retreating the bishop to g3 to prepare f2-f4. [%cal f4g3] } 11... g6
-{ Weakening dark squares. } 12. f4
+{ Retreating the bishop to safety to prepare kingside pawn expansion. [%cal f4g3] }
+11... g6 { Weakening dark squares. } 12. f4
 { Establishing the powerful Reversed Stonewall Dutch structure! [%csl Ge5,Gf4][%cal f2f4] }
 12... Nh5 { Black challenges the bishop. } 13. Be1
 { Preserving the bishop on the board. [%cal g3e1] } 13... cxd4
@@ -666,14 +666,14 @@ Bd3 { Active light-squared bishop along the b1-h7 diagonal. } 7... O-O
 [Section "Model Games"]
 [Topic "The Caveman 8.h4!? Attack & Quick Annihilation (Game 8)"]
 
-{ MODEL GAME 8: THE CAVEMAN FLANK ATTACK (h4!?) & QUICK ANNIHILATION
+{ MODEL GAME 8: THE CAVEMAN FLANK ATTACK & QUICK ANNIHILATION
 
 White: F. Bruno
 Black: A. Opacic
 Tournament: Verona 2005
 Result: 1-0
 
-Strategic Theme: An explosive demonstration of White's attacking potential. Against solid ...Be7 and castling kingside, White uncorks the hyper-aggressive h4!? flank thrust. When Black naively jumps into ...Ng4?, White punishes him with the thematic sacrifice Bxh7+! and the brilliant rook sacrifice Rh6+!. }
+Strategic Theme: An explosive demonstration of White's attacking potential. Against solid development and castling kingside, White uncorks a hyper-aggressive flank pawn thrust. When Black naively jumps forward, White punishes him with a thematic bishop sacrifice and a brilliant rook clearance. }
 1. d4 { Queen's pawn opening. } 1... d5 { Classical defense. } 2. Nf3
 { Developing. } 2... Nf6 { Developing. } 3. Bf4 { The London bishop. } 3... e6
 { Solid pawn structure. } 4. e3 { Supporting d4. } 4... Be7
@@ -716,7 +716,7 @@ Black: F. Abbasov
 Tournament: Iranian League 2006
 Result: 1-0
 
-Strategic Theme: When Black plays the fianchetto ...b6, White seizes e5 with Ne5 and answers the trade with c4!?. White then launches the central avalanche with e3-e4 and f2-f4, culminating in the crushing breakthrough e6!. }
+Strategic Theme: When Black plays the queenside fianchetto, White seizes the central outpost and answers the trade with central expansion. White then launches a central avalanche with rolling pawn advances, culminating in a crushing central breakthrough. }
 1. d4 { Queen's pawn opening. } 1... Nf6 { Developing. } 2. Nf3 { Developing. }
 2... e6 { Solid pawn stance. } 3. Bf4 { The London bishop. } 3... c5
 { Challenging the center. } 4. e3 { Supporting d4. } 4... Nc6 { Developing. }
@@ -765,14 +765,14 @@ Rxe6 { Recapturing with the rook. } 22. Qxh7+ $1
 [Section "Model Games"]
 [Topic "Countering 7...Nh5 & Cracking Opposite-Wing Castling (Game 10)"]
 
-{ MODEL GAME 10: COUNTERING THE Nh5 SORTIE & CRACKING OPPOSITE-WING CASTLING
+{ MODEL GAME 10: COUNTERING KNIGHT SORTIES & CRACKING OPPOSITE-WING CASTLING
 
 White: R. Bitoon
 Black: X. Wang
 Tournament: Manila 2008
 Result: 1-0
 
-Strategic Theme: Black attempts to punish White's bishop with the foray ...Nh5!? and castling queenside. White calmly retreats Bg3, absorbs the trade with hxg3, and detonates the queenside with dxc5!, b4!, and the brilliant temporary piece sacrifice b6!. }
+Strategic Theme: Black attempts to harass White's bishop with a flank knight foray and castling queenside. White calmly retreats the bishop, absorbs the trade to open the rook file, and detonates the queenside with central pawn captures and a brilliant temporary piece sacrifice. }
 1. d4 { Queen's pawn opening. } 1... Nf6 { Developing. } 2. Nf3 { Developing. }
 2... e6 { Solid pawn structure. } 3. Bf4 { The London bishop. } 3... d5
 { Classical center. } 4. Nbd2 { Flexible knight development. } 4... c5
@@ -858,7 +858,7 @@ Black: P. Graves
 Tournament: Gambito (rapid), San Diego 2009
 Result: 1-0
 
-Strategic Theme: An invaluable weapon against opponents using ...e6 and ...Be7 move orders. White transposes smoothly into a Queen's Gambit Declined, Bf4 variation with c4!, punishes Black's early ...Qe7? with Rd1! and Bg5!, and secures overwhelming central dominance. }
+Strategic Theme: An invaluable weapon against opponents using solid classical move orders. White transposes smoothly into a Queen's Gambit Declined structure with central expansion, punishes Black's early queen sortie with rapid rook mobilization and pin pressure, and secures overwhelming central dominance. }
 1. d4 { Queen's pawn opening. } 1... e6 { French move order. } 2. Nf3
 { Developing. } 2... d5 { Classical center. } 3. Bf4 { The London bishop. }
 3... Nf6 { Developing. } 4. e3 { Supporting d4. } 4... Be7

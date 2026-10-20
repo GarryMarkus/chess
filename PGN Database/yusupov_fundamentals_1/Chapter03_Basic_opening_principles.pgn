@@ -14,7 +14,7 @@
 
 THEORY CONCEPT: RAPID DEVELOPMENT & FIGHTING FOR THE CENTRE
 
-The opening struggle revolves around three foundational pillars: time (rapid piece mobilization), space (central control of e4, d4, e5, d5), and king safety (early castling).
+The opening struggle revolves around three foundational pillars: time (rapid piece mobilization), space (domination of the central squares), and king safety (early castling).
 
 In this historic game from Mobile 1855, White commits a classic opening mistake by moving an already developed piece a second time, neglecting central development. Paul Morphy punishes White with laser-like precision. [%csl Ge4,Gd4,Ge5,Gd5][%cal e2e4,e7e5] }
 1. e4 { White claims central space. [%cal e2e4] } 1... e5
@@ -32,7 +32,7 @@ Reti's Critique:
 1. White moves a second time with an already developed piece, losing a tempo and handing Black the advantage in development.
 2. White forgets that the opening is a fight for domination in the centre, relinquishing control to his opponent.
 
-Coach's Note: Every strong opening repertoire rests on three pillars: time (rapid piece development), space (central control of e4, d4, e5, d5), and king safety (castling and connecting rooks). [%csl Gg5,Gf7][%cal Bc4f7,Ng5f7] }
+Coach's Note: Every strong opening repertoire rests on three pillars: time (rapid piece development), space (domination of the key central squares), and king safety (castling and connecting rooks). [%csl Gg5,Gf7][%cal Bc4f7,Ng5f7] }
 5... Ne5 $2
 { Mistake! Black repeats White's error of moving an already developed piece. }
 ( 5... Nh6 $1
@@ -72,12 +72,12 @@ Qh5+ $1 { Forking king and bishop on c5! [%cal d1h5] } 8... g6 9. Qxc5
 
 { COMPARISON ANALYSIS: THE EFFECT OF A SINGLE TEMPO
 
-This position arises in the analysis after Black mistakenly plays the knight a second time with Ne5? and White refutes it.
+This position arises in the analysis after Black mistakenly moves the knight a second time and White refutes it.
 
-Notice that Black's knight is stranded on g8, and Black has zero development to compensate for the displaced king.
+Notice that Black's kingside knight remains stranded on its original square, and Black has zero development to compensate for the displaced king.
 White has a clear advantage (+-).
 
-Now compare this with Diagram 3-3 from the actual game, where Black played the knight to h6 instead! [%csl Gg8,Rc5][%cal c5d4] }
+Now compare this with Diagram 3-3 from the actual game, where Black developed the knight toward the flank instead! [%csl Gg8,Rc5][%cal c5d4] }
 1-0
 
 
@@ -216,7 +216,7 @@ Qc4+ Be6 18. Qf1 exf3 19. Kd1 f2 20. Qxf2 Bg4+ 21. Kd2 Re2+
 
 { BRINGING RESERVES INTO BATTLE
 
-Almost all White's pieces are still on their starting squares (a1, c1, f1)!
+Almost all White's army remains paralyzed on the home rank!
 Morphy wraps up the game with an energetic combination, activating his final reserve rook into the attack.
 
 Reti: 'Beginners who, in the heat of the fight only play with pieces that are already engaged in battle and often forget to call on their reserves, can learn a lesson from this move.' [%csl Gh3,Gf8,Ra1,Rc1][%cal c8h3,a8f8] }
@@ -363,9 +363,12 @@ Bxg3+ $1 { Also mates forcedly! [%cal d6g3] } ( 5... Qxg3+ $1
 { EXERCISE 3-2 (3 Stars / 3 Points)
 
 White has established a classic pawn duo in the centre.
-White has several developing moves (Nc3, O-O, Bg5 = 1 point).
+White has several developing alternatives (1 point for developing moves).
 What is the most energetic move to extend White's central dominance with tempo? [%csl Gd5,Ge5][%cal d4d5,e4e5] }
-7. e5 $14 { 2 points. Strong central thrust. } ( 7. d5 $1
+7. Nc3 { 1 point. Natural piece development. } ( 7. O-O
+{ 1 point. King safety. } ) ( 7. Bg5 { 1 point. Active pin development. } ) (
+7. e5 $14 { 2 points. Strong central thrust. } 7... d5 8. exf6 dxc4 9. d5 Nb4
+10. Qa4+ c6 11. O-O { White is clearly better (+-). } ) ( 7. d5 $1
 { 3 points! Gaining space and dislodging Black's knight with tempo. [%cal d4d5] }
 7... Ne7 8. e5 $1 { Pounding the center! [%cal e4e5] } 8... Ne4 9. O-O $1
 { [%cal e1g1] } 9... O-O 10. Qe2 { [%cal d1e2] } 10... Nc5 11. b4
@@ -373,8 +376,7 @@ What is the most energetic move to extend White's central dominance with tempo? 
 { Pawn wedge completely choking Black's camp! [%cal d5d6] } 12... cxd6 13. exd6
 Ng6 14. Bg5 { [%cal c1g5] } 14... Qe8 15. Be7 { [%cal g5e7] } 15... Kh8 16. Nc3
 Nxb4 17. Rae1 Nc6 18. Bxf8 Qxe2 19. Rxe2 Nxf8 20. Re8 Kg8 21. Nd5 g6 22. Ne7+
-{ White wins a full piece and the game (1-0). } ) 7... d5 8. exf6 dxc4 9. d5
-Nb4 10. Qa4+ c6 11. O-O { White is clearly better (+-). } 1-0
+{ White wins a full piece and the game (1-0). } ) 1-0
 
 
 

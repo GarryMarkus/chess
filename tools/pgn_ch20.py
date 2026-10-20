@@ -40,7 +40,7 @@ def build_ch20_theory():
 
     n1, _ = add_san_move(g1, b1, "c5!", "An excellent decision securing the d6-square for the knight.")
     n1, _ = add_san_move(n1, b1, "a5", "Directed against b3-b4.")
-    n1, _ = add_san_move(n1, b1, "Nb1", "Beginning the knight maneuver Nb1-a3-c4-d6.")
+    n1, _ = add_san_move(n1, b1, "Nb1", "Rerouting the knight via the queenside toward the d6-outpost.")
 
     # Sideline: 2...Rd5!! 3.Na3 b6! (Simen Agdestein)
     b_rd5 = b1.copy()

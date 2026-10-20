@@ -14,13 +14,13 @@
 
 REPERTOIRE CONCEPT: CENTRAL HARMONY & CONTRASTING RECAPTURES
 
-Chapter Three investigates the popular Queen's Indian setup where Black adopts ...b6 and ...Bb7 against the London System. The defining watershed occurs when Black challenges the center with ...c5 and trades pawns on d4.
+Chapter Three investigates the popular Queen's Indian setup where Black adopts queenside fianchetto development against the London System. The defining watershed occurs when Black challenges the center and trades pawns.
 
-1) The Asymmetrical Recapture (exd4): White sharpens the struggle by opening the e-file, stationing rooks centrally, and advancing kingside pawns with h3-h4! to create lethal attacking avenues (Games 25-26).
+1) The Asymmetrical Recapture: White sharpens the struggle by opening the king-file, stationing rooks centrally, and advancing kingside pawns to create lethal attacking avenues (Games 25-26).
 
-2) The Central Recapture (cxd4): White recaptures towards the center, establishing queenside control on the c-file and preparing the central space surge e3-e4! or French-style clamp e4-e5! (Games 27-29).
+2) The Central Recapture: White recaptures towards the center, establishing queenside control along the open file and preparing aggressive central pawn surges (Games 27-29).
 
-3) Confrontational Systems: Blatny's provocative Bd3 ignoring ...Nh5 (Games 32-33) and Miles's classical c2-c4 thrust (Games 34-35).
+3) Confrontational Systems: Provocative piece deployments ignoring flank knight probes (Games 32-33) and classical central pawn thrusts (Games 34-35).
 
 [%csl Ge4,Gd4,Gc4,Gg5][%cal Gf4h2,Gd1e2,Gf1d3,Ge1g1] [%csl Ge4,Gd4,Gc4,Gg5][%cal f4h2,d1e2,f1d3,e1g1] }
 1. d4 { White establishes central presence with the queen's pawn. [%cal d2d4] }
@@ -32,8 +32,8 @@ Nf3 { Developing the kingside knight harmoniously. [%cal g1f3] } 2... e6
 3... b6
 { The Queen's Indian setup, aiming to fianchetto the bishop on b7. [%cal b7b6] }
 4. e3 { Solidifying d4 and creating the central pyramid. [%cal e2e3] } 4... Bb7
-{ Controlling the long a8-h1 diagonal and exerting pressure on e4. [%cal c8b7] }
-5. c4
+{ Controlling the long diagonal and exerting central pressure. [%cal c8b7] } 5.
+c4
 { Miles's aggressive approach, entering Queen's Indian mainline territory with active central pressure. [%cal c2c4] }
 ( 5. Bd3
 { Developing the bishop on its most aggressive post targeting h7. [%cal f1d3] }

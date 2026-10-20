@@ -48,7 +48,7 @@ White to move. Find the defensive and offensive discovered motif! [%csl Gd2,Gc2,
 1. exd6 $4 { This blunder allows immediate checkmate. } ( 1. Be1 $4
 { This blunder allows back-rank mate. } 1... Qf1# $1 { Checkmate on f1! } ) (
 1. Ba5 $1
-{ Discovered defence: unmasks White's queen on c2 to guard against mate on g2, while creating the threat of checkmate on c7 (2 points). [%csl Ra5,Rc2][%cal d2a5,c2g2,a5c7] }
+{ Discovered defence: unmasks White's queen along the second rank to guard against mate, while simultaneously creating a deadly checkmating threat of White's own (2 points). [%csl Ra5,Rc2][%cal d2a5,c2g2,a5c7] }
 1... Qxc2 { Greedy queen capture falls into checkmate. } ( 1... Bxd5
 { Black removes the knight. } 2. Qxf2 { White captures the black queen. } 2...
 Bxg2+ { Desperado check. } 3. Qxg2 { Queen takes bishop. } 3... Rxg2
@@ -107,7 +107,7 @@ Kxh5 { White is forced to capture the rook. } 2... Ng3+ $4
 White to move. Find the discovered attack that wins Black's queen! [%csl Gd3,Ge3,Ga3,Gf8][%cal f4e6,d3g6,e3a3] }
 1. Nxe6 { Eliminating the defender of g6. } 1... fxe6 { Black recaptures. } 2.
 Bg6+ $1
-{ Discovered attack with check! The bishop gives check on g6, unmasking White's queen on e3 to win Black's queen on a3 (1 point). Black resigned (1-0). [%csl Rg6,Re3][%cal g6e8,e3a3] }
+{ Discovered attack with check! The bishop delivers check, unmasking White's queen to capture Black's unprotected queen (1 point). Black resigned (1-0). [%csl Rg6,Re3][%cal g6e8,e3a3] }
 2... Kd8 { King steps aside. } 3. Qxa3 $18
 { White wins Black's queen with an overwhelming advantage (1-0). } 1-0
 
@@ -132,7 +132,7 @@ Bg6+ $1
 
 White to move. Find the discovered attack on Black's queen! [%csl Gf5,Ge1,Ge6,Gf7][%cal f5h6,e1e6,h6f7] }
 1. Nh6 $1
-{ Discovered attack: the knight attacks f7 while unmasking White's rook on e1 against Black's queen on e6 (1 point). [%csl Rh6,Re1][%cal f5h6,e1e6] }
+{ Discovered attack: the knight attacks the rook while unmasking White's e-file rook against Black's queen (1 point). [%csl Rh6,Re1][%cal f5h6,e1e6] }
 1... gxh6 { Recapturing the knight allows a direct queen capture. } ( 1... Re7
 { Defends the queen. } 2. Qxe6 { White trades queens. } 2... Rxe6
 { Black recaptures. } 3. Nf7+ { Royal fork! } 3... Kg8 { King moves. } 4. Nxd8
@@ -165,7 +165,7 @@ $18
 
 Black to move. Find the pawn advance with a discovered attack! [%csl Gd4,Gb6,Gb2,Ge2][%cal d4d3,b6b2] }
 1... d3 $1
-{ Discovered attack: the pawn attacks White's queen on e2 while unmasking Black's bishop on b6 against White's bishop on b2 (1 point). [%csl Rd3,Rb6][%cal d4d3,b6b2] }
+{ Discovered attack: the pawn attacks White's queen while unmasking the dark-squared bishop against White's bishop (1 point). [%csl Rd3,Rb6][%cal d4d3,b6b2] }
 2. Qxd3 { Recaptures the pawn. } ( 2. Bxf6 { White captures the queen. } 2...
 dxe2 $15 { Black captures White's queen with a winning position (0-1). } ) 2...
 Qxb2 $15 { Black wins the bishop on b2 and remains a piece ahead (0-1). } 0-1
@@ -193,7 +193,7 @@ White to move. Find the combination that wins Black's queen! [%csl Ga3,Gd6,Gd3,G
 1. Bxd6 $1
 { White captures on d6 (1 point). Discovered attack threat wins Black's queen. Black resigned (1-0). [%csl Rd6][%cal a3d6] }
 1... Qxd6 { Black recaptures the bishop. } 2. Bxh7+ $1
-{ Discovered attack with check! The bishop checks on h7 while unmasking White's rook on d1 against Black's queen on d6. [%csl Rh7,Rd1][%cal h7g8,d1d6] }
+{ Discovered attack with check! The bishop checks with a sacrifice, unmasking White's open-file rook against Black's queen. [%csl Rh7,Rd1][%cal h7g8,d1d6] }
 2... Kxh7 { King captures bishop. } 3. Rxd6 $18
 { White wins Black's queen and the game (1-0). } 1-0
 
@@ -220,7 +220,7 @@ White to move. Find the decoy sacrifice that wins Black's queen! [%csl Ga8,Gc8,G
 1. Qxc8+ $3
 { Decoy sacrifice! White gives up the queen to force Black's king onto c8 (1 point). [%csl Rc8][%cal a8c8] }
 1... Kxc8 { Black is forced to recapture with the king. } 2. Bh3+ $1
-{ Discovered attack with check! The bishop checks on h3 while unmasking White's rook on a1 to capture Black's queen on h1. Black resigned (1-0). [%csl Rh3,Ra1][%cal h3c8,a1h1] }
+{ Discovered attack with check! The bishop delivers check, unmasking White's corner rook to capture Black's undefended queen. Black resigned (1-0). [%csl Rh3,Ra1][%cal h3c8,a1h1] }
 2... Kd8 { King steps aside. } 3. Rxh1 $18
 { White captures Black's queen with complete material superiority (1-0). } 1-0
 
@@ -246,7 +246,7 @@ White to move. Find the decoy sacrifice that wins Black's queen! [%csl Ga8,Gc8,G
 Black to move. Find the combination that wins White's queen! [%csl Ge8,Ge1,Gf6,Ge4,Gc6,Gg6][%cal e8e1,f6e4,c6g6] }
 1... Re1+ { Decisive check dragging White's king into the center. } 2. Kf2
 { King moves. } 2... Ne4+ $1
-{ Discovered attack with check! The knight checks on e4 while unmasking Black's queen on c6 against White's queen on g6 (1 point). [%csl Re4,Rc6][%cal e4f2,c6g6] }
+{ Discovered attack with check! The knight delivers check while unmasking Black's queen along the rank against White's queen (1 point). [%csl Re4,Rc6][%cal e4f2,c6g6] }
 3. Kxe1 { King takes rook. } 3... Qxg6 $15
 { Black wins White's queen and the game (0-1). } 0-1
 
@@ -271,7 +271,7 @@ Black to move. Find the combination that wins White's queen! [%csl Ge8,Ge1,Gf6,G
 
 White to move. Find the discovered attack on Black's queen! [%csl Ge5,Gf4,Gc7,Gg6][%cal e5g6,f4c7] }
 1. Nxg6 $1
-{ Discovered attack: the knight takes on g6, unmasking White's bishop on f4 against Black's queen on c7 (1 point). Black resigned (1-0). [%csl Rg6,Rf4][%cal f4c7] }
+{ Discovered attack: the knight captures with check threats, unmasking White's bishop against Black's queen (1 point). Black resigned (1-0). [%csl Rg6,Rf4][%cal f4c7] }
 1... Qxf4 { If Black captures the bishop... } ( 1... fxg6
 { If Black recaptures the knight... } 2. Bxc7 $18
 { White wins Black's queen (1-0). } ) 2. Ne7+ $1 { Checkmate with the knight! }
@@ -298,7 +298,7 @@ White to move. Find the discovered attack on Black's queen! [%csl Ge5,Gf4,Gc7,Gg
 
 White to move. Find the discovered attack that wins material! [%csl Gc3,Gg4,Gf6,Gd5][%cal c3d5,g4f6] }
 1. Nd5 $1
-{ Discovered attack: the knight jumps to d5, unmasking White's queen on g4 against Black's bishop on f6 while attacking the queen on c6 (1 point). [%csl Rd5,Rg4][%cal c3d5,g4f6] }
+{ Discovered attack: the knight leaps to the center, unmasking White's queen against Black's bishop while attacking the enemy queen (1 point). [%csl Rd5,Rg4][%cal c3d5,g4f6] }
 1... exd5 { Captures the knight. } ( 1... Bxb2
 { Black captures White's bishop. } 2. Ne7+ { Royal fork! } 2... Kf8
 { King steps aside. } 3. Nxc6 $18
@@ -328,7 +328,7 @@ White to move. Find the discovered attack that wins material! [%csl Gc3,Gg4,Gf6,
 
 White to move. Find the lethal discovered attack! [%csl Gd5,Gg8,Gd2,Gd8,Gh7][%cal d5g8,d2d8,f5h7] }
 1. Bg8 $1
-{ Threatening both checkmate on h7 and unmasking White's rook on d2 against Black's rook on d8 (1 point). [%csl Rg8,Rd2][%cal f5h7,d2d8] }
+{ Threatening both checkmate on the kingside and unmasking White's doubled rooks along the d-file against Black's rook (1 point). [%csl Rg8,Rd2][%cal f5h7,d2d8] }
 1... Qxg8 { Defends against immediate mate. } ( 1... Kxg8
 { Captures the bishop. } 2. Rxd8 $18
 { White wins the queen due to the absolute pin (1-0). } ) ( 1... Rxd2

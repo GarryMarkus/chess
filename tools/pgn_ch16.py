@@ -173,7 +173,7 @@ def build_ch16_theory():
         "Annotator": "Chess Analysis", "Chapter": "16", "Section": "Theory",
         "Topic": "Bishop Pawn Stalemate Defense (Example 4)"
     }
-    c4 = "Here the white king is outside the winning zone (a4-c4-d3-e3-e1). The position is drawn, though Black must play carefully."
+    c4 = "Here the white king is outside the theoretical winning zone. The position is drawn, though Black must play carefully."
     g4 = create_game(h4, fen=h4["FEN"], comment=c4)
     b4 = g4.board()
     n4, _ = add_san_move(g4, b4, "Qb4+", "Checking the black king.")
@@ -220,7 +220,7 @@ def build_ch16_theory():
         "Annotator": "Chess Analysis", "Chapter": "16", "Section": "Theory",
         "Topic": "Defending King on the Wrong Side (Example 5)"
     }
-    c5 = "The black king is on the wrong side of the pawn. So the winning zone is bigger here: a5-d5-e4-g4-g1."
+    c5 = "The black king is on the wrong side of the pawn, significantly expanding the boundaries of the theoretical winning zone."
     g5 = create_game(h5, fen=h5["FEN"], comment=c5)
     b5 = g5.board()
     n5, _ = add_san_move(g5, b5, "Qd4+", "Driving the king.")

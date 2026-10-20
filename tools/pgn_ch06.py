@@ -254,7 +254,7 @@ def build_ch06_theory():
     n4, _ = add_san_move(n4, b4, "Kg8", "")
     n4, _ = add_san_move(n4, b4, "Qg3+", "Queen enters the attack with crushing force.", csl=["Gg3"])
     n4, _ = add_san_move(n4, b4, "Ng4", "")
-    n4, _ = add_san_move(n4, b4, "Qxg4+", "Winning the piece back. Black resigned in view of the fork on e7.", csl=["Gg4"], nags=[1])
+    n4, _ = add_san_move(n4, b4, "Qxg4+", "Winning the piece back with decisive royal fork threats.", csl=["Gg4"], nags=[1])
 
     # Resignation branch 1: 5...Bg5 6.Ne7+
     b4_res1 = b4.copy()

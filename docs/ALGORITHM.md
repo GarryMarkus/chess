@@ -8,10 +8,10 @@ This document defines the strict, reproducible procedure for generating pristine
 Whenever requesting a new generation or chapter re-creation, provide the following parameters (see `USAGE.md` for the template). If a parameter is ambiguous, the agent must ask for clarification.
 
 - **Output Type**: `booklet` (theory + games + exercises), `puzzle_set` (exercises only), or `pgn_database` (standalone interactive PGN modules).
-- **Chapter/Topic**: e.g., "Mating Motifs", "Chapter 3: Basic Opening Principles".
+- **Chapter/Topic**: e.g., "Mating Motifs", "Basic Opening Principles".
 - **Content Source**: Path to source PDF, book text, or reference PGN in `resources/pgn/`. Page ranges if applicable.
 - **Source PGN Verification**: Mandatory verification protocol for `resources/pgn/` before any ingestion.
-- **Game Starting Position**: Specify whether games/theory start from **Move 1** (initial board) or from a **Diagram FEN** (must match author's discussion scope).
+- **Game Starting Position**: Every demonstrated game starts from **Move 1** (initial board) wherever the full score is available anywhere in the source literature. `[SetUp "1"]` and `[FEN "..."]` are used strictly for diagram-only positions (tabiyas, endgame studies, exercises), and these must be explicitly noted in the module notes as "diagram-only positions".
 - **Puzzle Source**: Same as content, or a specific CSV/PGN (e.g., Lichess database).
 - **Board Image**: Path to the blank board PNG (e.g., `assets/yellow.png`).
 - **Pieces Folder**: Path to the piece PNGs (e.g., `assets/pieces/`).
@@ -19,109 +19,237 @@ Whenever requesting a new generation or chapter re-creation, provide the followi
 
 ---
 
-## 2. PIPELINE
+## 2. PIPELINE & WORKFLOW
 
-### Step 1: Extraction & Coverage Check
-- Scan the source document/chapter.
-- Build `coverage_checklist.md` tracking all text blocks, games, diagrams, and exercises before writing code.
+Creating or updating a module follows this strict six-phase workflow (Steps A through F) so that LaTeX booklets and interactive PGN databases are generated as a unified, synchronized curriculum:
 
-### Step 2: Source Verification (`resources/pgn` & Textbook Verification)
-- `resources/pgn/` contains PGN files for almost all book diagrams and exercises across Artur Yusupov's courses.
-- **MANDATORY VERIFICATION**: Source PGNs from digital repositories (e.g. Chessable exports or online databases) frequently:
-  1. Flatten sub-variations into static text strings inside comment blocks (e.g. `{ Black resigned on account of: A. 1...Rd7 2.Rg5+ ... }`).
-  2. Reset move counters to move 1 on mid-game diagram positions.
-  3. Fragment continuous games into isolated, disconnected single-diagram snippets.
-- Cross-reference every position, move sequence, and annotation against the official book text and diagram before building the final database.
+### Step A: Source Inventory & Coverage Check
+- Read the matching source chapter in the reference literature and module outline.
+- Catalog every element into `coverage_checklist.md`: every theory concept, game, diagram, exercise/puzzle, and theory box before writing any code or formatting.
 
-### Step 3: PGN Game Construction & Interactive Tree Building
-Every PGN game must adhere to the **Interactive Move Standard**:
+### Step B: Full Score Collection (Move 1 Rule)
+- Collect full game scores from Move 1 for every demonstrated game before writing commentary.
+- Check the source PDF thoroughly: inspect the game header, footnotes, appendices, and the back-of-the-book Index of Games.
+- If the book only features a mid-game fragment (e.g. starting at move 14) but the full score exists in the literature or game index, obtain the full score and anchor the featured moment with a comment.
+- If and only if the source truly presents an isolated diagram without opening moves anywhere, mark it as a "diagram-only position" for FEN initialization.
 
-1. **Start Where the Author Starts ("Starting Point Rule")**:
-   - If the author discusses the game from the opening (e.g., Meek vs Morphy in Chapter 3 starting with `1.e4 e5 2.Nf3...`, or Reti/Morphy games), the PGN **MUST start from Move 1** (standard starting chess board). Do NOT initialize a mid-game FEN (e.g. move 5 or 11) and stuff earlier moves into comment text!
-   - If the author begins the discussion from a specific diagram/tabiya (e.g., an endgame, isolated tactical puzzle, or middle-game position where previous moves are neither discussed nor relevant), start with `[SetUp "1"]` and `[FEN "..."]` at that exact diagram position.
-   - When a continuous game spans multiple diagrams across a chapter, maintain the master game tree starting from move 1 with all diagrams, evaluations, and sidelines branched chronologically.
+### Step C: Build the Module Booklet (PDF/LaTeX Pipeline)
+*(Existing LaTeX compilation and layout pipeline, preserved intact:)*
+1. **Computer Vision FEN Extraction (If from PDF)**:
+   - Extract raw high-res board crops using PyMuPDF.
+   - Run MSE-based template matching to cluster the 64 squares.
+   - Generate `needs_human.md` or a local HTML labeling UI (`label_ui.html`) to classify templates *without guessing*.
+   - Reconstruct FEN strings deterministically from labeled templates.
+2. **Round-Trip Render Check**:
+   - Render validated FENs using `tools/render_boards.py` onto the target custom board image.
+   - Draw 4px border and Latin Modern Roman Bold coordinates on the left and bottom margins.
+   - Generate `contact_sheet.pdf` to visually verify parity against source crops.
+3. **LaTeX Generation & Content Injection**:
+   - Inject text, games, and exercises into `templates/booklet.tex` or `templates/puzzle_set.tex`.
+   - Convert all engine/UCI solutions to proper SAN format.
+   - Escape LaTeX reserved characters (e.g., convert mate `#` to `\#`).
+4. **Layout & Compilation Stage**:
+   - Run `tools/build.py` to compile the PDF and run `tools/check_layout.py`.
+   - Ensure `fill_ratio >= 0.58` on all theory pages, zero overfull boxes, zero orphaned pages, and no vertical gaps exceeding 45pt under `\flushbottom`.
 
-2. **Every Move Must Be a Playable Move (Zero Moves in Comments)**:
-   - **STRICT PROHIBITION**: Never write chess moves as static text inside curly brace comments (e.g. `{ a) 1...Rd7 2.Rg5+ Kh7 3.Rh5+ Kg8 4.Rh8# }` or `{ 1.e4 e5 2.Nf3 Nc6 ... }`).
-   - In chess software (ChessBase, Lichess, Chess.com, Fritz, ChessX), text comments cannot be played on the board. The user cannot access or replay the position.
-   - **MANDATORY**: Every move, defensive try, tactical threat, or refutation discussed by the author MUST be an actual PGN move or Recursive Annotation Variation (RAV — enclosed in parentheses `(...)` / created via `node.add_variation()`).
+### Step D: Build or Update the Module PGN
+- Generate or edit the module's PGN files in place using the exact inventory from Step A so that nothing from the module PDF is missing from the PGN.
+- Enforce all 7 PGN Standards (Section 3): interactive variation trees, zero moves in comments, self-contained theory intros and takeaways, standardized visual annotations, neutral voice, and clean headers.
 
-3. **Handling "Player Resigned" and Explanatory Variations**:
-   - When a game ends because a player resigned (e.g., Yusupov vs Schlosser after `1.Re5!`), the mainline must end on that move with the official result (`1-0` or `0-1`).
-   - Do NOT turn an unplayed defensive line (like `1...Rd7`) into the mainline.
-   - All variations demonstrating why the player resigned (lines a, b, c, etc.) MUST be branched as actual sibling Recursive Annotation Variations (RAVs) directly under that winning move.
-   - Each branch must be fully playable, containing all moves up to checkmate or winning material, enriched with appropriate NAGs and visual arrows.
+### Step E: Automated PGN Validation & Linting
+- Execute the validation script (`docs/validate_pgn.py`) against all created/edited PGN files.
+- Resolve 100% of reported issues: illegal moves, hidden moves in comments, forbidden author names, book titles, or author voice.
+- Re-run until the validation script exits with code 0.
 
-5. **Rich Visual and Educational Annotations**:
-   - Annotate all key squares and tactical arrows using standard `[%csl ...]` (Color Square Lights) and `[%cal ...]` (Color Arrows).
-   - Use standard NAGs (`$1` = `!`, `$2` = `?`, `$3` = `!!`, `$4` = `??`, `$14` = `!?`).
-   - Include clear strategic commentary and distinct Coach's Notes for theoretical mastery.
-
-6. **Course Authorship, Neutrality & Writer Pronoun Elimination Standard**:
-   - **Garry Markus on Cover Pages**: All booklets and course cover pages must prominently display **"Garry Markus"** as the author.
-   - **Elimination of External Book Titles & Authors**: Remove all external reference book titles (e.g., *1 d6 – Move By Move*, *Build up your Chess*) and external author names (e.g., Cyrus Lakdawala, Artur Yusupov) from title pages, headers, footers, and PGN databases.
-   - **Standardized Annotator Tag**: In all PGN headers, `[Annotator "..."]` must be set strictly to `"Chess Analysis"`.
-   - **Repertoire Tree Attribution**: In opening repertoire trees, set `[White "Repertoire for Black"]` and `[Black "Repertoire for Black"]` (or the relevant repertoire side).
-   - **Model Game Historical Names Exception**: Player names in official tournament game headers and PGN tags (e.g. `[White "K. Langeweg"]`, `[Black "Tigran Petrosian"]`, `[White "L. Sussman"]`, `[Black "Cyrus Lakdawala"]`) are retained strictly as objective, factual historical chess records.
-   - **Objective Third-Person Voice**: Eliminate all personal pronouns (`"I"`, `"my"`, `"we"`, `"our"`, `"the author"`) and author persona from instructional commentary, explanations, and Q&A blocks. Rephrase objectively from the player/board perspective (e.g., `"Black attacks boldly"`, `"This repertoire establishes..."`, `"The position simplifies into..."`).
-
-### Step 4: Python-Chess Move-Line Replay & Linter Validation
-- Parse every variation and sideline through `python-chess`.
-- Every move must be strictly legal for the given board state; `+` must be check, `#` must be mate.
-- Run the interactive move linter (`tools/pgn_utils.py`) to confirm zero unparsed move strings remain inside comments.
-
-### Step 5: Computer Vision FEN Extraction (If from PDF)
-- Extract raw high-res board crops using PyMuPDF.
-- Run MSE-based template matching to cluster the 64 squares.
-- Generate `needs_human.md` or a local HTML labeling UI (`label_ui.html`) to classify templates *without guessing*.
-- Reconstruct FEN strings deterministically from labeled templates.
-
-### Step 6: Round-Trip Render Check
-- Render the validated FENs using `tools/render_boards.py` onto the target custom board image.
-- The rendering engine must automatically draw a thin black 4px border tightly around the 8x8 squares, and use Latin Modern Roman Bold (size 60) to draw algebraic coordinates strictly on the left (ranks) and bottom (files) in a wide asymmetric margin.
-- Generate `contact_sheet.pdf` to quickly verify visual parity against source crops.
-
-### Step 7: LaTeX Generation & Content Injection
-- Inject text, games, and exercises into `templates/booklet.tex` or `templates/puzzle_set.tex` using python text conversion.
-- Convert all engine/UCI solutions to proper SAN format.
-- Escape LaTeX reserved characters (e.g., convert mate `#` to `\#`).
-
-### Step 8: Layout & Compilation Stage
-- Run `tools/build.py` to compile the PDF and run `tools/check_layout.py`.
-- The layout checker ensures no severe underfull boxes, overfull boxes, or orphaned pages.
-- Problem fixing order: 1) Let `figure[!htbp]` allow text to flow upward. 2) Allow LaTeX `plus`/`minus` glues to stretch or shrink vertical spacing (`\parskip`, `\titlespacing`).
+### Step F: Per-Module Audit Note & Hand-off
+- Produce a short per-module summary (in `verification_report.md` or `pgn_audit_report.md`) detailing:
+  1. Total games and exercises checked.
+  2. Games resolved to start at move 1 vs verified diagram-only positions (`[SetUp "1"]`).
+  3. Moves converted from comment text into interactive variations.
+  4. Theory concepts and takeaways added.
+  5. Author/book references purged.
+  6. Any unreadable source pages, conflicting scores, or items requiring manual coach review.
 
 ---
 
-## 3. QUALITY GATES
+## 3. PGN CURRICULUM STANDARDS
 
-- **Gate 1 (FEN Extraction & Starting Position)**:
-  - No FEN is accepted from a single visual read. Must use CV template matching + Human labeling, OR verified external PGN.
-  - Starting position must match author scope: if the author discusses the game from move 1, the PGN must start at move 1.
+Every module PGN file must strictly satisfy the following 7 core standards. A coach must never need to open the module PDF while teaching directly from the PGN.
+
+### Standard A: Zero Moves Hidden in Comments (Strict Move-Level Interactivity)
+- **Comments are for explanation only.** A comment must never be the only place a move or line appears.
+- If a comment mentions a move, refutation, candidate move, or sequence (e.g., `"Nf3"`, `"Qxh7+"`, `"O-O"`, `"...Rxe5"`, `"if 1...Kh8 2.Qxh7#"`, `"the better 15.Bxf7+ wins"`), it **MUST** be converted into a real PGN move:
+  - The main continuation belongs in the mainline.
+  - Alternatives, "what if" lines, candidate tries, and refutations belong in proper variations in parentheses `(...)`.
+- Every variation must be legal from the position where it starts, with correct move numbering (e.g. `12...` for Black).
+- Plain references to squares or pieces in descriptive prose are permitted (e.g., `"the knight on f3"`, `"the weak square e6"`, `"pressure on the a-file"`, `"threat of checkmate on h7"`). Standalone move notation and move sequences are strictly forbidden in comments.
+- Mistakes mentioned in the source (*"Black cannot play X because Y"*) must appear as a real variation showing move `X`, with a short comment explaining why it fails.
+- **Handling Resignations**: When a game ends because a player resigned, the mainline terminates on that winning move with the official result (`1-0` or `0-1`). Do not turn an unplayed defense into the mainline. All lines showing why the player resigned (refutations, forced mates, winning material) must be branched as clickable sibling variations directly under the winning move.
+- **Strict Prohibition Against Regex Stripping**: Never use regular expressions (e.g., `re.sub(r'\b\d+\s*\.{1,3}\s*', '', text)`) to strip move numbers to pass linters. Disguising naked moves inside comments is an immediate failure.
+
+### Standard B: Move 1 Starting Fidelity
+- Wherever the book gives a full game (or opening moves are available anywhere in the source literature, footnotes, or game index), the PGN **MUST contain the game from move 1**, with no `[SetUp]`/`[FEN]` shortcut.
+- If the book shows only a game fragment (e.g., starts at move 14) but the full score is obtainable, build the complete game from move 1 and highlight the book's featured moment with a comment.
+- Only if the source truly presents an isolated diagram (no moves leading to it available anywhere in the book or index), use `[SetUp "1"]` and `[FEN "..."]` and add the mandatory comment before move 1:
+  `{ Position given as a starting diagram. }`
+  In that case, list it in the module audit notes under "diagram-only positions".
+
+### Standard C: Self-Contained Pedagogy (Theory + Practice in One File)
+- The PGN must contain all teaching content from the module:
+  1. **Before Move 1 (Game-Start Root Comment)**: The topic/idea of the example in 1–3 clear sentences, plus context such as opening or setup.
+  2. **At Key Moves**: Why the move works, tactical/positional themes, pattern names, threats, and typical mistakes.
+  3. **End of Game**: A concise takeaway summarizing what to remember from this example.
+  4. **Theory Sections without a Game**: Definitions, rules, checklists, and summary boxes must be attached as comments to the most relevant example, or as an intro comment at the start of the first relevant game. No theory from the module booklet may be lost.
+  5. **Practice Material (Exercises & Puzzles)**:
+     - Use `[SetUp "1"]` and `[FEN "..."]` for the diagram position.
+     - Put the task in the starting root comment before the solution moves (e.g., `{ White to move and win. }` or `{ Black to move and gain a decisive advantage. }`). The student must be able to read the task before seeing any moves.
+     - The solution must be real moves in the mainline.
+     - Wrong tries discussed in the source must be branched as interactive variations.
+     - Pedagogical explanations belong on the solution moves.
+- Keep text coach-friendly: short, plain English, one idea per comment. No dense walls of text.
+
+### Standard D: Visual Annotations (Standardized Arrows & Highlights)
+- Enrich positions with native visual annotations inside comments:
+  - Arrows: `[%cal Ge2e4,Rd1h5,Yc3d5]`
+  - Square highlights: `[%csl Gd5,Re8]`
+- **Color Convention**:
+  - **Green (`G`)**: The idea, planned move, or played move.
+  - **Red (`R`)**: Threat, target, blunder, or critical weakness.
+  - **Yellow (`Y`)**: Supporting pieces, defensive guards, or alternative tries.
+  - **Blue (`B`)**: Optional extra or secondary feature.
+- **Restraint**: 1–4 arrows per position where they genuinely clarify (paths, pins, skewers, mating nets). Do not clutter the board.
+
+### Standard E: Clean Text & Neutral Instructional Voice
+- **Eliminate External Branding**: Remove every mention of the book title, series name, author name, publisher, and specific page/diagram/chapter/exercise references (e.g., *"see diagram 12"*, *"as shown on page 45"*, *"in Chapter 3"*, *"exercise 7"*) from comments and header tags.
+- **Eliminate Author Voice**: Remove first-person pronouns and autobiographical anecdotes (*"in this game of mine"*, *"I played"*, *"my opponent"*, *"I was young then"*, *"as I explained"*). Rewrite neutrally and simply from the board perspective: `"White plays..."`, `"Black defends..."`, `"The key positional idea is..."`.
+- **Author as Player**: If the source author was one of the players in an illustrative game, replace their name in the PGN headers with `"White"` or `"Black"` as appropriate (keep the opponent's name only if it is a famous master game and the opponent is not the author). Do not leave the author's name anywhere in the file.
+- Summarise instructional points in your own simple wording; never copy long narrative passages word for word.
+
+### Standard F: Technical Quality & PGN Specifications
+- 100% legal moves in standard SAN, verified through `python-chess`.
+- Proper nesting of parentheses `(...)` for variations; zero closing braces `}` inside comments.
+- Standard mandatory headers:
+  ```pgn
+  [Event "<Module topic - Example/Exercise number>"]
+  [Site "City or Training Course"]
+  [Date "YYYY.MM.DD"]
+  [Round "X.YY"]
+  [White "Player or Side to move"]
+  [Black "Player or Exercise label"]
+  [Result "1-0 | 0-1 | 1/2-1/2 | *"]
+  [Annotator "Chess Analysis"]
+  ```
+- The `[Event]` tag must never mention the book title or `"Chapter XX:"`. Use the clean topic name (e.g. `[Event "Mating Motifs - Example 01"]`).
+- Files must be strictly encoded in clean UTF-8 (zero replacement characters `\ufffd` or mangled evaluation symbols).
+
+### Standard G: One PGN per Module (File Integrity)
+- Each module has its matching PGN following the same naming pattern (matching module number and topic).
+- Existing PGN files are edited in place. Never create duplicate, split, merged, or renamed PGN files. Existing correct content is preserved and enriched.
+
+---
+
+## 4. QUALITY GATES
+
+- **Gate 1 (Starting Position Fidelity & FEN Extraction)**:
+  - Every demonstrated game starts from Move 1 wherever the full score is obtainable in the source literature or game index.
+  - Diagram-only positions and exercises require `[SetUp "1"]` + `[FEN "..."]` and must carry the explicit declaration `{ Position given as a starting diagram. }` in the root comment.
+  - No FEN is accepted from a single visual read. Must use CV template matching + Human labeling, OR verified source PGN.
 - **Gate 2 (Python-Chess Legality)**:
-  - If move-replay fails, check if the error is passive-piece misplacement. If the source book text contains an error, record in `verification_report.md` as "Book Error" and preserve the book's intent. Never invent moves to force legality.
-- **Gate 3 (Interactive Move Integrity — ChessBase/GUI Gate)**:
-  - Zero moves trapped in static text comments. Regex scan comments for `\b\d+\.{1,3}\s*[a-hKQRNB]` and algebraic notation.
+  - Every move in mainline and variations must be 100% legal for the given board state; `+` must be check, `#` must be mate.
+  - If the source book text contains an error, record in `verification_report.md` as "Book Error" and preserve the book's intent. Never invent moves to force legality.
+- **Gate 3 (Interactive Move Integrity & Zero-Moves-in-Comments Gate)**:
+  - Zero moves trapped in static text comments. The interactive linter scans comments for:
+    1. Numbered algebraic notation: `\b\d+\s*\.{1,3}\s*[a-zA-Z0-9\+#=]+`
+    2. Bare SAN move sequences and standalone piece moves: `[KQRNB][a-h1-8]?[a-h][1-8]`, `O-O`, `O-O-O`, etc.
+    3. Resignation lines and refutations: `in view of`, `on account of`, `better is`, `if ... then` followed by moves.
+  - Zero regex-stripped move comments: applying `re.sub(r'\b\d+\s*\.{1,3}\s*', '', text)` to disguise moves from linters is an immediate gate failure.
   - Resignation variations must be sibling RAV branches under the winning move, fully clickable and playable on the board.
-  - Every game re-opens cleanly in ChessBase, Lichess, and python-chess with zero syntax or tree errors.
-- **Gate 4 (LaTeX Compilation & Layout)**:
+  - Every game re-opens cleanly in ChessBase, Lichess, and python-chess with zero syntax, encoding, or tree errors.
+- **Gate 4 (Full Textbook Coverage & Theory/Practice Parity Gate)**:
+  - The PGN must contain 100% of the games, exercises, and theory concepts from the source chapter.
+  - Theory introductions must appear before move 1; key move explanations must be present; takeaways must conclude each example.
+  - In exercises, the task must appear in the root comment before the solution moves.
+  - All Move-by-Move Q&A candidate moves and student questions must be branched as interactive variations.
+- **Gate 5 (LaTeX Compilation & Layout)**:
   - Must compile with exit code 0. Must pass `tools/check_layout.py`. If `Overfull \hbox` occurs, reduce `\linewidth` dynamically.
-- **Gate 5 (Authorship & Persona Elimination Gate)**:
+  - Theory pages must satisfy `fill_ratio >= 0.58` with no vertical gap stretching under `\flushbottom`.
+- **Gate 6 (Authorship, Neutrality & Clean Text Gate)**:
   - "Garry Markus" must be the author on the cover page; zero external book titles or external author names (e.g., Cyrus Lakdawala, Artur Yusupov) in titles, headers, or footers.
   - Zero first-person author pronouns (`"I"`, `"my"`, `"we"`, `"our"`) in instructional commentary or Q&A dialogues.
   - All PGN `[Annotator]` tags are strictly set to `"Chess Analysis"`.
-  - Player names appear solely in factual historical tournament game citations.
+  - If the author was a player in an illustrative game, their name is replaced with `"White"` or `"Black"` in PGN headers.
+  - Player names appear solely in factual historical tournament game citations where neither player is the course author.
+  - Clean UTF-8 encoding: zero `\ufffd` replacement characters, zero mangled evaluation glyphs.
+- **Gate 7 (Automated PGN Validation Script Gate)**:
+  - Every generated or edited PGN file must pass `python docs/validate_pgn.py <path>` with 0 errors before a module is marked complete.
 
 ---
 
-## 4. PITFALLS & AUTOMATED FIXES
+## 5. COMMON MISTAKES TO AVOID (LESSONS FROM AUDIT)
+
+Practical rules based on real issues identified during full-curriculum audits:
+
+1. **Hidden lines in comments**: Never write moves (e.g. `3.f3 Ng3+ 4.Kg1`, `2.Bxd4 Nd2`) inside comment text; convert every sequence into playable RAV branches.
+2. **Naked move threats in prose**: Avoid writing standalone moves like `threatening Rg5+` or `no defence against Rh2#` inside comments; phrase as `threat of a rook check on g5` or `no defence against mate on h2`, or add the threat as an interactive variation.
+3. **Resignation refutations trapped in comments**: When a player resigns, never explain the refutation in prose; branch the winning refutations as sibling variations off the resignation move.
+4. **Premature diagram starting points**: Never start a game at a mid-game FEN when the source book or its index contains the full score from move 1.
+5. **Author names in player headers**: Never leave author names (e.g. `A. Yusupov`, `C. Lakdawala`) in `[White]` or `[Black]` tags; substitute with `"White"` or `"Black"`.
+6. **Chapter or book references in headers/text**: Never include `"Chapter XX:"` in `[Event]` tags, never use `[Chapter "XX"]` tags, and never write `"see diagram 12"` or `"on page 45"` in comments.
+7. **First-person author voice**: Eliminate autobiographical stories (`"my game"`, `"I played"`, `"my opponent"`) in favor of neutral analysis (`"White attacks..."`, `"The plan is..."`).
+8. **Regex stripping anti-pattern**: Never strip move numbers with regular expressions to fool linters while leaving naked moves in comments.
+9. **Ambiguous square tokens**: Do not write square lists like `g1/g3` that match pawn moves in linters; use descriptive text like `the g-file flight squares`.
+10. **Missing exercise candidate tries**: Do not give only the mainline solution in exercises; branch the wrong tries and student blunders discussed in the source solutions.
+11. **Missing starting diagram declaration**: Always include `{ Position given as a starting diagram. }` in the root comment of diagram-only positions.
+
+---
+
+## 6. VALIDATION PROCEDURE & CHECKLIST
+
+### Automated Validation Command
+Run the single-command validation script against any PGN file or directory:
+```bash
+python docs/validate_pgn.py "PGN Database/yusupov_fundamentals_1/Chapter01_Mating_motifs.pgn"
+```
+Or validate an entire course directory:
+```bash
+python docs/validate_pgn.py "PGN Database/yusupov_fundamentals_1/"
+```
+
+The script automatically verifies:
+1. Full python-chess parsing and legality of all mainline moves and variations.
+2. Regex scan of all comments for hidden moves (SAN patterns, castling, numbered moves).
+3. Text scan for forbidden author names, book titles, first-person voice, and book references (`diagram`, `page`, `chapter`).
+4. Header formatting compliance (`[Event]` topic naming, absence of author names, absence of forbidden tags).
+
+### "Before Finishing a Module" Quality Checklist
+Before marking any module complete, verify every item:
+- [ ] **1. Source Coverage**: 100% of theory examples, model games, and exercises from the source chapter are present.
+- [ ] **2. Starting Point Fidelity**: All games with available full scores start at Move 1. Diagram-only positions carry `[SetUp "1"]` and `{ Position given as a starting diagram. }`.
+- [ ] **3. Move-Level Interactivity**: Zero moves exist only in comments. All candidate tries, refutations, and resignation reasons are playable RAV branches.
+- [ ] **4. Self-Contained Teaching**: Intro comment before move 1, pedagogical notes on key moves, takeaway at end, exercises have tasks readable before moves.
+- [ ] **5. Visual Markup**: Arrows (`[%cal ...]`) and highlights (`[%csl ...]`) follow the Green/Red/Yellow/Blue color convention with 1–4 annotations per position.
+- [ ] **6. Clean Text & Voice**: Zero book titles, author names, chapter/page/diagram numbers, or first-person pronouns. Author player tags replaced with "White" or "Black".
+- [ ] **7. Technical PGN Quality**: Standard SAN, valid python-chess parse, legal moves, proper variation nesting, no `}` inside comments, clean UTF-8.
+- [ ] **8. File Integrity**: One PGN per module with matching topic name, edited in place without duplicate, split, or renamed files.
+- [ ] **9. Automated Validation**: `python docs/validate_pgn.py <file>` exits with code 0 (zero issues).
+- [ ] **10. Audit Documentation**: Module audit details recorded with game counts, Move 1 resolutions, and diagram-only positions.
+
+---
+
+## 7. PITFALLS & AUTOMATED FIXES
 
 - **Moves Hidden in Text Comments (ChessBase Blindness)**:
   - *Problem:* Writing moves inside curly braces `{ a) 1...Rd7 2.Rg5+ Kh7 3.Rh5+ ... }` renders them as inert text in ChessBase/GUIs. Users cannot click or play through them on the board.
   - *Fix:* Parse every text move into an explicit PGN branch (`add_san_move()` as a child of the parent node). Run automated linter on all generated PGN files.
+- **Naive Regex Stripping of Move Numbers (Linter Evasion Anti-Pattern)**:
+  - *Problem:* Running `text = re.sub(r'\b\d+\s*\.{1,3}\s*', '', text)` to strip numbers (e.g., `1.` or `1...`) so that a naive move-number regex won't trigger. This leaves bare moves like `Ne4+ fxe4 Rxa3...` or `Kd6 Rd1! Kc6 Rxd5!` inside comments as plain text, completely defeating the purpose of interactive PGNs.
+  - *Fix:* Strictly prohibit regex-stripping move numbers. Parse variations with `python-chess` into actual RAV branches (`node.add_variation()`). The linter must inspect comments for bare piece moves and variation sequences.
 - **Artificial Mid-Game Starts (Stripping Move 1 Opening Discussion)**:
   - *Problem:* Starting a game from an arbitrary diagram FEN (e.g. move 5 or 11) when the author spent paragraphs analyzing the opening moves from move 1.
   - *Fix:* Start the PGN game from the initial board position (`chess.STARTING_FEN`) and encode opening moves directly in the mainline.
+- **Omission of Book Subsections or Games**:
+  - *Problem:* Generating the first portion of a chapter (e.g. Games 17 to 28) and accidentally skipping the remainder of the chapter (Games 29 to 32).
+  - *Fix:* Verify every game number and player matchup against the source textbook's Index of Complete Games or Table of Contents before marking a chapter complete.
 - **Unplayed Sideline Made Mainline upon Resignation**:
   - *Problem:* When Black resigns after `1.Re5!`, making `1...Rd7` the mainline continuation.
   - *Fix:* Terminate the mainline on the actual resignation move (`1.Re5! 1-0`), and branch all explanatory refutations (`1...Rd7`, `1...Rf8`, `1...Qe7`) as sibling RAV variations.
@@ -155,7 +283,7 @@ Every PGN game must adhere to the **Interactive Move Standard**:
 
 ---
 
-## 5. MANUAL TUNING
+## 8. MANUAL TUNING
 Anything that truly cannot be automated goes here:
 - **Stranded Headings**: Use `\needspace{4\baselineskip}` immediately before the section heading to force it to the next page if `titlesec` rules fail.
 - **Intentional Page Breaks**: If a specific exercise grid must break early for logical grouping, manually insert `\clearpage` and `\noindent`.
@@ -163,7 +291,7 @@ Anything that truly cannot be automated goes here:
 
 ---
 
-## 6. VARIATIONS & MULTI-COURSE SOURCE HANDLING
+## 9. VARIATIONS & MULTI-COURSE SOURCE HANDLING
 - **Multi-Course Directory Organization**:
   - Each course or reference book is registered in `courses.json`.
   - Chapter files are organized in `chapters/<course_id>/ChapterXX_<Title>/`.
@@ -185,7 +313,7 @@ Anything that truly cannot be automated goes here:
 
 ---
 
-## 7. FINAL REPORT FORMAT
+## 10. FINAL REPORT FORMAT
 The session ends by stating:
 1. Course/Book ID and Chapter reference.
 2. Total FENs/Games extracted vs Validated.
@@ -194,4 +322,9 @@ The session ends by stating:
 5. Starting Position Fidelity: Confirmation that all games analyzed from move 1 start at move 1.
 6. Final page count and grid adherence (for PDFs).
 7. Paths to the generated PGN files and compiled PDFs.
+
+---
+
+### Change Log
+- 2026-10-20: PGN standards added
 

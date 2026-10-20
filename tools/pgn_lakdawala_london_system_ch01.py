@@ -59,16 +59,16 @@ def build_ch01_repertoire_tree():
     root_comment = (
         "CHAPTER 01: 1 d5 WITH AN EARLY e6\n\n"
         "REPERTOIRE CONCEPT: THE CLASSICAL LONDON WALL & DYNAMIC KINGSIDE ASSAULT\n\n"
-        "Chapter One deals with Black's most common stance against the London System: responding with ...d5 followed by an early ...e6. "
-        "Players adopting this setup are usually Queen's Gambit Declined or Tarrasch enthusiasts aiming for solid central control. "
-        "The dividing strategic line is whether Black develops the king's bishop to d6 or e7.\n\n"
-        "1) Bishop to d6: Black immediately challenges White's dark-squared bishop. White has two premier plans: "
-        "planting an unyielding knight on e5 to initiate a kingside storm (Prié - Flear), or retreating to g3 to create "
-        "a Reversed Stonewall Dutch structure with f2-f4.\n\n"
-        "2) Bishop to e7: Black plays classical QGD style. White establishes a queenside clamp with c2-c3 and b2-b4 (Larsen - Garcia Padron), "
-        "or launches a devastating kingside barrage using the h-file and the f4-bishop (Bruno - Opacic, Agamaliev - Abbasov).\n\n"
-        "Coach's Note: When Black plays an early ...e6, the light-squared bishop is permanently locked behind the pawn chain. "
-        "White's goal is to control e5, exploit spatial superiority, and punish premature flank counterplay with thematic central pawn breaks. "
+        "Chapter One deals with Black's most common stance against the London System: responding with solid central pawn play. "
+        "Players adopting this setup are usually classical enthusiasts aiming for solid central control. "
+        "The dividing strategic line is how Black develops the king's bishop.\n\n"
+        "1) Active Bishop Development: Black immediately challenges White's London bishop. White has two premier plans: "
+        "planting an unyielding knight on the central outpost to initiate a kingside storm, or retreating to safety to create "
+        "a Reversed Stonewall Dutch structure with kingside pawn support.\n\n"
+        "2) Quiet Bishop Development: Black plays classical style. White establishes a queenside clamp with pawn chains, "
+        "or launches a devastating kingside barrage using the open rook file and active piece play.\n\n"
+        "Coach's Note: When Black locks the central pawns, the light-squared bishop is permanently locked behind the chain. "
+        "White's goal is to control key central outposts, exploit spatial superiority, and punish premature flank counterplay with thematic central breaks. "
         "[%csl Ge5,Gd4,Gf4][%cal Gd2d4,Gf1d3,Gg1f3,Gc1f4]"
     )
 
@@ -103,7 +103,7 @@ def build_ch01_repertoire_tree():
 
     # 5.Nd2 e6
     n, _ = add_san_move(n, b, "Nd2", "Flexible knight placement, retaining the option of recapturing on c4 or supporting e4.", cal=["b1d2"])
-    n, _ = add_san_move(n, b, "e6", "Black locks the pawn triangle d5-e6-c5, reaching the fundamental tabiya.", cal=["e7e6"])
+    n, _ = add_san_move(n, b, "e6", "Black locks the central pawn triangle, reaching the fundamental tabiya.", cal=["e7e6"])
 
     # 6.Ngf3
     n, _ = add_san_move(n, b, "Ngf3", "Completing kingside knight development and securing the e5 outpost.", cal=["g1f3"])
@@ -225,14 +225,14 @@ def build_ch01_model_games():
         "Topic": "Handling Early ...Bd6 & Kingside Pawn Storm (Game 2)"
     }
     c2 = (
-        "MODEL GAME 2: HANDLING EARLY ...Bd6 & KINGSIDE PAWN STORM\n\n"
+        "MODEL GAME 2: HANDLING EARLY BISHOP CHALLENGES & KINGSIDE PAWN STORM\n\n"
         "White: C. Lakdawala\n"
         "Black: E. Ilfeld\n"
         "Tournament: Koltanowski Memorial, San Francisco 2000\n"
         "Result: 1-0\n\n"
-        "Strategic Theme: Black challenges White's London bishop on move 3 with ...Bd6. "
-        "White plays solidly with e2-e3 and Nbd2, accepting the doubled f-pawns after ...Bxf4 exf4, "
-        "which provides a firm grip over the critical e5 square. White then launches an unstoppable kingside attack."
+        "Strategic Theme: Black challenges White's London bishop early with active bishop development. "
+        "White plays solidly with harmonious knight development, accepting doubled pawns upon bishop exchanges, "
+        "which provides a firm grip over the critical central outpost. White then launches an unstoppable kingside attack."
     )
     g2 = create_game(h2, comment=c2)
     b2 = g2.board()
@@ -245,7 +245,7 @@ def build_ch01_model_games():
         step("e6", "Black chooses the solid ...e6 stance."),
         step("Bf4", "The London System bishop development."),
         step("Bd6", "Black immediately challenges the f4-bishop."),
-        step("e3", "Reinforcing the bishop. White is unconcerned by ...Bxf4 as exf4 tightens control over e5."),
+        step("e3", "Reinforcing the bishop. White is unconcerned by bishop trades, as recapturing with the pawn tightens central light-square control."),
         step("Nf6", "Developing the knight."),
         step("Nbd2", "Developing the queen's knight to support central operations."),
         step("Bxf4", "Black decides to double White's f-pawns."),
@@ -332,14 +332,14 @@ def build_ch01_model_games():
         "Topic": "Punishing Premature ...f5 & Exploiting the Weak e5 Outpost (Game 3)"
     }
     c3 = (
-        "MODEL GAME 3: PUNISHING PREMATURE ...f5 & THE OPEN h-FILE\n\n"
+        "MODEL GAME 3: PUNISHING PREMATURE FLANK PUSHES & THE OPEN FILE\n\n"
         "White: J. McKenna\n"
         "Black: J. MacRae\n"
         "Tournament: Ron Banwell Memorial, Coulsdon 2002\n"
         "Result: 1-0\n\n"
-        "Strategic Theme: When Black plays an early ...Ne4 followed by ...Nxg3, White recaptures hxg3, "
-        "securing an open h-file without any castling concessions. Black then plays the reckless ...f5?, "
-        "permanently weakening e5 and sealing his king in the center."
+        "Strategic Theme: When Black plays an early knight hop followed by a capture on the bishop, White recaptures towards the center, "
+        "securing an open rook file without any castling concessions. Black then plays a reckless flank pawn push, "
+        "permanently weakening central outposts and sealing the king in the center."
     )
     g3 = create_game(h3, comment=c3)
     b3 = g3.board()
@@ -429,8 +429,8 @@ def build_ch01_model_games():
         "Tournament: Narbonne Plage 2007\n"
         "Result: 1-0\n\n"
         "Strategic Theme: Grandmaster Eric Prié demonstrates the pinnacle of London System technique. "
-        "When Black counters with early ...Bd6 and prepares ...e5 with ...Re8, White plants a knight on e5, "
-        "recaptures with dxe5, and establishes an immovable Stonewall pawn wedge on the kingside."
+        "When Black counters with early bishop development and prepares central breaks, White plants a knight on the central outpost, "
+        "recaptures with the pawn, and establishes an immovable Stonewall pawn wedge on the kingside."
     )
     g4 = create_game(h4, comment=c4)
     b4 = g4.board()
@@ -449,7 +449,7 @@ def build_ch01_model_games():
         step("e6", "Committing to the ...e6 pawn chain."),
         step("Ngf3", "Developing."),
         step("Bd6", "Challenging White's dark-squared bishop."),
-        step("Bg3", "White retreats to g3, ready to meet ...Bxg3 with hxg3."),
+        step("Bg3", "White retreats the bishop safely, ready to open the rook file if Black captures."),
         step("O-O", "Black castles."),
         step("Bd3", "Developing the light-squared bishop along the b1-h7 diagonal."),
         step("Re8", "Black prepares the central freeing thrust ...e5."),
@@ -608,8 +608,8 @@ def build_ch01_model_games():
         "Tournament: French League 2009\n"
         "Result: 1-0\n\n"
         "Strategic Theme: One of the most famous tactical masterpieces in modern London System history! "
-        "When Black adopts the ...Qe7 setup and plays ...Nd7?!, White uncorks four consecutive brilliant moves: "
-        "Nxd7!, Bxd6!, dxc5!, and the legendary Bxh7+!! Greek Gift sacrifice!"
+        "When Black adopts an early queen setup and slips with passive knight moves, White uncorks four consecutive brilliant tactical blows, "
+        "culminating in the legendary Greek Gift bishop sacrifice!"
     )
     g5 = create_game(h5, comment=c5)
     b5 = g5.board()
@@ -654,7 +654,7 @@ def build_ch01_model_games():
         step("Kg8", "Forced."),
         step("Qf7+", "Repeating to gain time on the clock."),
         step("Kh8", "Forced."),
-        step("h4", "The killer move! Preparing h4-h5-h6 to eliminate any king defense.", cal=["h2h4"], nags=[1]),
+        step("h4", "The killer move! Preparing an aggressive flank pawn thrust to dismantle the enemy king defense.", cal=["h2h4"], nags=[1]),
         step("Ne5", "Black tries to intervene."),
         step("Qh5+", "Checking."),
         step("Kg8", "Forced."),
@@ -715,8 +715,8 @@ def build_ch01_model_games():
         "Tournament: Las Palmas 1976\n"
         "Result: 1-0\n\n"
         "Strategic Theme: Bent Larsen demonstrates the positional genius of the London System. "
-        "Against ...Be7 and ...Qb6, Larsen avoids tactical panic, meets ...Qb6 with Qb1!, "
-        "clamps the queenside with b4!, and conducts a legendary slow-squeeze manoeuvering clinic."
+        "Against quiet bishop development and early queen sorties, Larsen avoids tactical panic, meets the queen probe with calm defense, "
+        "clamps the queenside with pawn advances, and conducts a legendary slow-squeeze manoeuvering clinic."
     )
     g6 = create_game(h6, comment=c6)
     b6 = g6.board()
@@ -737,7 +737,7 @@ def build_ch01_model_games():
         step("Be7", "Black chooses the classical solid ...Be7 setup."),
         step("Bd3", "Developing actively along the b1-h7 diagonal."),
         step("Qb6", "Black attacks b2 immediately."),
-        step("Qb1", "Larsen's signature move! Protecting b2 while maintaining pressure along the b1-h7 diagonal.", cal=["d1b1"], nags=[1]),
+        step("Qb1", "Larsen's signature move! Protecting the queenside pawn while maintaining long-diagonal battery pressure.", cal=["d1b1"], nags=[1]),
         step("Bd7", "Developing the bishop."),
         step("h3", "Preventing any enemy pieces from accessing g4.", cal=["h2h3"]),
         step("Rc8", "Black occupies the semi-open c-file."),
@@ -886,8 +886,8 @@ def build_ch01_model_games():
         "Tournament: Mondariz Balneario 1999\n"
         "Result: 1-0\n\n"
         "Strategic Theme: Future Women's World Champion Antoaneta Stefanova demonstrates how to dismantle "
-        "Black's ...b6 queenside fianchetto. By maneuvering the queen to b1 and establishing a Reversed Stonewall "
-        "with Ne5 and f2-f4, Stefanova uncorks the devastating piece sacrifice Bxg6!."
+        "Black's queenside fianchetto. By maneuvering the queen to form a battery and establishing a Reversed Stonewall "
+        "with central outposts and pawn support, Stefanova uncorks a devastating piece sacrifice to breach the fortress."
     )
     g7 = create_game(h7, comment=c7)
     b7 = g7.board()
@@ -914,7 +914,7 @@ def build_ch01_model_games():
         step("Bb7", "Fianchetto completed."),
         step("Ne5", "Seizing the central outpost.", cal=["f3e5"], csl=["Ge5"]),
         step("Qc8", "Preparing to trade bishops via a6."),
-        step("Bg3", "Retreating the bishop to g3 to prepare f2-f4.", cal=["f4g3"]),
+        step("Bg3", "Retreating the bishop to safety to prepare kingside pawn expansion.", cal=["f4g3"]),
         step("g6", "Weakening dark squares."),
         step("f4", "Establishing the powerful Reversed Stonewall Dutch structure!", cal=["f2f4"], csl=["Ge5", "Gf4"]),
         step("Nh5", "Black challenges the bishop."),
@@ -963,14 +963,14 @@ def build_ch01_model_games():
         "Topic": "The Caveman 8.h4!? Attack & Quick Annihilation (Game 8)"
     }
     c8 = (
-        "MODEL GAME 8: THE CAVEMAN FLANK ATTACK (h4!?) & QUICK ANNIHILATION\n\n"
+        "MODEL GAME 8: THE CAVEMAN FLANK ATTACK & QUICK ANNIHILATION\n\n"
         "White: F. Bruno\n"
         "Black: A. Opacic\n"
         "Tournament: Verona 2005\n"
         "Result: 1-0\n\n"
         "Strategic Theme: An explosive demonstration of White's attacking potential. "
-        "Against solid ...Be7 and castling kingside, White uncorks the hyper-aggressive h4!? flank thrust. "
-        "When Black naively jumps into ...Ng4?, White punishes him with the thematic sacrifice Bxh7+! and the brilliant rook sacrifice Rh6+!."
+        "Against solid development and castling kingside, White uncorks a hyper-aggressive flank pawn thrust. "
+        "When Black naively jumps forward, White punishes him with a thematic bishop sacrifice and a brilliant rook clearance."
     )
     g8 = create_game(h8, comment=c8)
     b8 = g8.board()
@@ -1031,8 +1031,8 @@ def build_ch01_model_games():
         "Black: F. Abbasov\n"
         "Tournament: Iranian League 2006\n"
         "Result: 1-0\n\n"
-        "Strategic Theme: When Black plays the fianchetto ...b6, White seizes e5 with Ne5 and answers the trade with c4!?. "
-        "White then launches the central avalanche with e3-e4 and f2-f4, culminating in the crushing breakthrough e6!."
+        "Strategic Theme: When Black plays the queenside fianchetto, White seizes the central outpost and answers the trade with central expansion. "
+        "White then launches a central avalanche with rolling pawn advances, culminating in a crushing central breakthrough."
     )
     g9 = create_game(h9, comment=c9)
     b9 = g9.board()
@@ -1106,14 +1106,14 @@ def build_ch01_model_games():
         "Topic": "Countering 7...Nh5 & Cracking Opposite-Wing Castling (Game 10)"
     }
     c10 = (
-        "MODEL GAME 10: COUNTERING THE Nh5 SORTIE & CRACKING OPPOSITE-WING CASTLING\n\n"
+        "MODEL GAME 10: COUNTERING KNIGHT SORTIES & CRACKING OPPOSITE-WING CASTLING\n\n"
         "White: R. Bitoon\n"
         "Black: X. Wang\n"
         "Tournament: Manila 2008\n"
         "Result: 1-0\n\n"
-        "Strategic Theme: Black attempts to punish White's bishop with the foray ...Nh5!? and castling queenside. "
-        "White calmly retreats Bg3, absorbs the trade with hxg3, and detonates the queenside with dxc5!, b4!, "
-        "and the brilliant temporary piece sacrifice b6!."
+        "Strategic Theme: Black attempts to harass White's bishop with a flank knight foray and castling queenside. "
+        "White calmly retreats the bishop, absorbs the trade to open the rook file, and detonates the queenside with central pawn captures "
+        "and a brilliant temporary piece sacrifice."
     )
     g10 = create_game(h10, comment=c10)
     b10 = g10.board()
@@ -1246,9 +1246,9 @@ def build_ch01_model_games():
         "Black: P. Graves\n"
         "Tournament: Gambito (rapid), San Diego 2009\n"
         "Result: 1-0\n\n"
-        "Strategic Theme: An invaluable weapon against opponents using ...e6 and ...Be7 move orders. "
-        "White transposes smoothly into a Queen's Gambit Declined, Bf4 variation with c4!, "
-        "punishes Black's early ...Qe7? with Rd1! and Bg5!, and secures overwhelming central dominance."
+        "Strategic Theme: An invaluable weapon against opponents using solid classical move orders. "
+        "White transposes smoothly into a Queen's Gambit Declined structure with central expansion, "
+        "punishes Black's early queen sortie with rapid rook mobilization and pin pressure, and secures overwhelming central dominance."
     )
     g11 = create_game(h11, comment=c11)
     b11 = g11.board()

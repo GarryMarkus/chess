@@ -14,13 +14,13 @@
 
 REPERTOIRE CONCEPT: CENTRAL HARMONY & CONTRASTING RECAPTURES
 
-Chapter Three investigates the popular Queen's Indian setup where Black adopts ...b6 and ...Bb7 against the London System. The defining watershed occurs when Black challenges the center with ...c5 and trades pawns on d4.
+Chapter Three investigates the popular Queen's Indian setup where Black adopts queenside fianchetto development against the London System. The defining watershed occurs when Black challenges the center and trades pawns.
 
-1) The Asymmetrical Recapture (exd4): White sharpens the struggle by opening the e-file, stationing rooks centrally, and advancing kingside pawns with h3-h4! to create lethal attacking avenues (Games 25-26).
+1) The Asymmetrical Recapture: White sharpens the struggle by opening the king-file, stationing rooks centrally, and advancing kingside pawns to create lethal attacking avenues (Games 25-26).
 
-2) The Central Recapture (cxd4): White recaptures towards the center, establishing queenside control on the c-file and preparing the central space surge e3-e4! or French-style clamp e4-e5! (Games 27-29).
+2) The Central Recapture: White recaptures towards the center, establishing queenside control along the open file and preparing aggressive central pawn surges (Games 27-29).
 
-3) Confrontational Systems: Blatny's provocative Bd3 ignoring ...Nh5 (Games 32-33) and Miles's classical c2-c4 thrust (Games 34-35).
+3) Confrontational Systems: Provocative piece deployments ignoring flank knight probes (Games 32-33) and classical central pawn thrusts (Games 34-35).
 
 [%csl Ge4,Gd4,Gc4,Gg5][%cal Gf4h2,Gd1e2,Gf1d3,Ge1g1] [%csl Ge4,Gd4,Gc4,Gg5][%cal f4h2,d1e2,f1d3,e1g1] }
 1. d4 { White establishes central presence with the queen's pawn. [%cal d2d4] }
@@ -32,8 +32,8 @@ Nf3 { Developing the kingside knight harmoniously. [%cal g1f3] } 2... e6
 3... b6
 { The Queen's Indian setup, aiming to fianchetto the bishop on b7. [%cal b7b6] }
 4. e3 { Solidifying d4 and creating the central pyramid. [%cal e2e3] } 4... Bb7
-{ Controlling the long a8-h1 diagonal and exerting pressure on e4. [%cal c8b7] }
-5. c4
+{ Controlling the long diagonal and exerting central pressure. [%cal c8b7] } 5.
+c4
 { Miles's aggressive approach, entering Queen's Indian mainline territory with active central pressure. [%cal c2c4] }
 ( 5. Bd3
 { Developing the bishop on its most aggressive post targeting h7. [%cal f1d3] }
@@ -105,9 +105,9 @@ Nf3 { Developing the kingside knight harmoniously. [%cal g1f3] } 2... e6
 
 { Model Game 25: L. Christiansen vs. G. Peter (Bad Mergentheim 1988)
 
-Topic: The exd4 Asymmetrical Recapture & Flank Assault -- Result: 1-0
+Topic: The Asymmetrical Recapture & Flank Assault -- Result: 1-0
 
-When Black adopts the Queen's Indian setup and swaps on d4, White can choose the dynamic asymmetrical recapture exd4. This activates the e-file, coordinates rooks, and facilitates an unrelenting kingside attack with h3-h4! culminating in the spectacular exchange sacrifice Rxe5!!. }
+When Black adopts the Queen's Indian setup and swaps centrally, White can choose the dynamic asymmetrical recapture. This activates the king-file, coordinates rooks, and facilitates an unrelenting kingside attack culminating in a spectacular exchange sacrifice. }
 1. d4 { White establishes central presence with d4. [%cal d2d4] } 1... Nf6 2.
 Nf3 e6 3. Bf4 b6 4. e3 Bb7 5. Bd3 Be7 { The defining capture in the center. }
 6. h3 c5 7. c3 O-O 8. O-O Nc6 9. Nbd2 cxd4 10. exd4 d6
@@ -118,14 +118,14 @@ g6 14. a4 a6 15. h4
 15... Na5 16. Ncd2 Nf6 17. b4
 { The thematic flank advance, prying open lines against Black's king. [%cal h3h4] }
 17... Nc6 18. Ng5 Nh5 19. Bh2
-{ Eyeing dark-square sacrifices on f7, h7, and e6. [%cal f3g5] } 19... e5 20.
-d5 Nb8 21. Qf3
+{ Eyeing dark-square sacrifices on weak enemy kingside squares. [%cal f3g5] }
+19... e5 20. d5 Nb8 21. Qf3
 { Central pawn clamp shutting down Black's queenside pieces. [%cal d4d5] }
 21... Rf8 22. Nxh7 Kxh7 23. Qxh5+
 { Shattering the defensive barrier with a kingside piece sacrifice. [%cal g5h7] }
 23... Kg7 24. Qf3 Bxh4 25. Nc4 Be7 26. a5 Nd7 27. axb6 Nxb6 28. Nxb6 Qxb6 29.
 c4 Qxb4 30. Rab1 Qa5 31. Rxe5
-{ Exercise 3-1: White unleashes the crushing exchange sacrifice Rxe5!! demolishing Black's defense. [%csl Ge5][%cal e1e5] }
+{ Exercise 3-1: White unleashes a crushing exchange sacrifice demolishing Black's central defense. [%csl Ge5][%cal e1e5] }
 31... dxe5 32. Bxe5+
 { Check! Opening lines against the exposed monarch. [%cal d3e5] } 32... f6 33.
 Qg4 { Targeting the weakened g6 pawn with lethal force. [%cal f3g4] } 33... Rf7
@@ -151,7 +151,7 @@ Bxd2 38. Rxb7 Qa1+ 39. Bf1 1-0
 
 Topic: Probing Kingside Weaknesses & Converting to Positional Domination -- Result: 1-0
 
-Even when Black defends solidly against the exd4 kingside offensive, White retains persistent positional trumps. By inducing pawn weaknesses such as ...h6 and ...f5, White forces strategic concessions and transitions smoothly into a winning ending. }
+Even when Black defends solidly against the kingside offensive, White retains persistent positional trumps. By inducing pawn weaknesses, White forces strategic concessions and transitions smoothly into a winning ending. }
 1. d4 e6 2. Nf3 Nf6 3. Bf4 b6 4. e3 Bb7 5. Nbd2 Be7 6. h3 c5 7. c3 O-O 8. Bd3
 cxd4 9. exd4 d6
 { Recapturing with the e-pawn to keep kingside attacking possibilities alive. [%cal e3d4] }
@@ -189,9 +189,9 @@ Kh7 44. Kg3 Rc7 45. Kf4 Bh5 46. f3 Rcc8 47. h4 Ra8 48. Rxa8 Rxa8 49. Rb5
 
 { Model Game 27: E. Prié vs. S. Garza Marco (Castell de Sant Ferran 2008)
 
-Topic: The Prié Method: cxd4 Recapture & Central Space Advantage -- Result: 1-0
+Topic: The Prié Method: Central Space Advantage -- Result: 1-0
 
-Recapturing towards the center with cxd4 gives White a risk-free positional edge. When Black plays ...d6 and later ...d5, White surges forward with e3-e4 and e4-e5, locking Black into a cramped, passive French-style defense. }
+Recapturing towards the center gives White a risk-free positional edge. When Black strikes in the center, White surges forward with central pawn advances, locking Black into a cramped, passive French-style defense. }
 1. d4 e6 2. Nf3 Nf6 3. Bf4 b6 4. e3 Bb7 5. Bd3 c5 6. c3 Be7 7. h3 O-O 8. Nbd2
 cxd4 9. cxd4
 { The central recapture! White secures the c-file and prepares central expansion. [%cal c3d4] }
@@ -228,12 +228,13 @@ Rf7 24. Ng5 Bxg5 25. Bxg5 Nb6 26. Nf3 Nc4 27. Qf4 Nxb2 28. h5 Nc4 29. hxg6 hxg6
 
 { Model Game 28: E. Prié vs. P. Braun (Bad Kreuznach 2006)
 
-Topic: Exploiting Premature ...cxd4 via Active Knight Outposts -- Result: 1-0
+Topic: Exploiting Premature Central Exchanging via Active Knight Outposts -- Result: 1-0
 
-When Black captures on d4 prematurely before White has committed the knight to d2, White recaptures cxd4 and immediately places the knight on the superior c3-square. White follows up with e4, an outpost on d6, and tactical destruction. }
+When Black captures centrally prematurely before White has committed the knight, White recaptures towards the center and immediately places the knight on the superior natural outpost. White follows up with a central space wedge, an outpost on the sixth rank, and tactical destruction. }
 1. d4 Nf6 2. Nf3 e6 3. Bf4 b6 4. e3 Bb7 5. h3 c5 6. c3 cxd4 7. cxd4
 { Recapturing towards the center with the c-pawn. [%cal c3d4] } 7... Be7 8. a3
-O-O 9. Nc3 { Developing the knight actively on c3 instead of d2. [%cal b1c3] }
+O-O 9. Nc3
+{ Developing the knight actively to its most natural outpost. [%cal b1c3] }
 9... d6 10. Bd3 Nbd7 11. O-O Re8 12. e4
 { Central advance seizing space in the center. [%cal e3e4] } 12... Nf8 13. Re1
 a6 14. Qd2 b5 15. Rad1 Rc8 16. Bh2
@@ -243,7 +244,7 @@ dxe5 19. dxe5 b4 20. Nd6
 { Outpost on d6 paralyzing Black's coordination. [%cal e4d6] } 20... Bxd6 21.
 exd6 Red8 22. Ne5 Nd7 23. Nxd7 Rxd7 24. Rc1 Rdd8 25. Bc4 a5 26. Be5 h6 27. Qd3
 f6 28. Bxf6
-{ Exercise 3-3: Bxf6! demolishes Black's pawn cover. [%csl Gf6][%cal e5f6] }
+{ Exercise 3-3: The thematic piece sacrifice demolishes Black's pawn cover. [%csl Gf6][%cal e5f6] }
 28... Nxf6 29. Bxe6+ Kh8 30. Bxc8 Bxc8 31. Re7 Ng8 32. Qg6 Qd4 33. Re8 Rxe8 34.
 Qxe8 Bb7 35. d7 Qd5 36. f3 Qd4+ 37. Kh1 Qd2 38. Rg1
 { Promoting the advanced d-pawn to a queen. [%cal d7d8q] } 38... Bc6 39. d8=Q
@@ -265,9 +266,9 @@ Bxe8 40. Qxd2 { White wins with decisive material superiority. 1- } 1-0
 
 { Model Game 29: E. Prié vs. A. Karpov (Ajaccio 2007)
 
-Topic: Tactical Accuracy in the cxd4 Line Against Elite Defense -- Result: 1/2-1/2
+Topic: Tactical Accuracy in the Central Recapture Line Against Elite Defense -- Result: 1/2-1/2
 
-Even facing 12th World Champion Anatoly Karpov, the cxd4 London setup proves rock-solid and tactically lethal. White finds the Greek Gift breakthrough Bxh7+! followed by the decisive in-between move Bxd6!, securing an endgame advantage. }
+Even facing 12th World Champion Anatoly Karpov, the central recapture setup proves rock-solid and tactically lethal. White finds the classical Greek Gift breakthrough followed by a decisive in-between capture, securing an endgame advantage. }
 1. d4 Nf6 2. Nf3 e6 3. Bf4 b6 4. e3 Bb7 5. h3 c5 6. c3 cxd4 7. cxd4
 { Recapturing towards the center, ensuring long-term queenside pressure. [%cal c3d4] }
 7... Nc6 8. a3 Be7 9. Nc3
@@ -276,7 +277,7 @@ O-O 11. O-O Rc8 12. Qe2 Na5 13. Ne5
 { Controlling the open c-file. [%cal a1c1] } 13... Nd7 14. Rfe1 Nxe5 15. Bxe5
 Nc4 16. Bg3 Nd6 17. Rac1 Qd7 18. Rc2 Nc4 19. Rec1 a6 20. Nb1 b5 21. b3 Nd6 22.
 Rc5 Rc6 23. Rxc6 Bxc6 24. Bxh7+
-{ Exercise 3-4: Bxh7+! Kxh7 Bxd6! nets a clean pawn and dominates the c-file. [%csl Gh7][%cal d3h7] }
+{ Exercise 3-4: The classical bishop sacrifice nets a clean pawn and dominates the open file. [%csl Gh7][%cal d3h7] }
 24... Kxh7 25. Qc2+
 { The critical in-between capture dismantling Black's piece coordination. [%cal g3d6] }
 25... Ne4 26. Qxc6
@@ -303,7 +304,7 @@ Rc6 Be7 33. Rc7 { Peace is agreed after perpetual repetition. Draw. 1/2-1/ }
 
 Topic: Deep Calculation & Endgame Penetration in the Exchange Slav Transposition -- Result: 1-0
 
-David Bronstein demonstrates how to handle the quiet Exchange Slav-type structure arising from Queen's Indian lines. After seizing the open a-file and seventh rank, White finishes with the astonishing king march Kg5!! and temporary rook sacrifice Rxg7!. }
+David Bronstein demonstrates how to handle the quiet Exchange Slav-type structure arising from Queen's Indian lines. After seizing the open file and seventh rank, White finishes with an astonishing king march and temporary rook sacrifice. }
 1. d4 Nf6 2. Nf3 e6 3. Bf4 b6 4. e3 Bb7 5. h3 d6 6. Bd3 Nbd7 7. O-O Be7 8. Nbd2
 O-O 9. Bh2
 { Tucking the bishop to h2, keeping diagonal influence alive. [%cal f4h2] }
@@ -342,11 +343,11 @@ g8=Q { The newly crowned queen seals Black's fate. 1-[%cal g7g8q] } 57... Rg4+
 
 { Model Game 31: J. Andersen vs. S. Christensen (Aarhus 1999)
 
-Topic: Exploiting the Semi-Open h-file with Opposite-Wing Castling -- Result: 1-0
+Topic: Exploiting the Semi-Open File with Opposite-Wing Castling -- Result: 1-0
 
-When Black plays an early ...d6, White can retreat the bishop to g3. If Black trades on g3, White gains an automatic open h-file for the rook. White castles queenside, dominates central outposts, and strikes with Nxd7!. }
+When Black plays an early central pawn step, White can retreat the bishop to safety. If Black trades, White gains an automatic open rook file. White castles queenside, dominates central outposts, and strikes with a decisive knight capture. }
 1. d4 Nf6 2. Nf3 e6 3. Bf4 b6 4. Nbd2 Bb7 5. e3 Bd6 6. Bg3
-{ Preserving the bishop without needing h2-h3, welcoming captures on g3. [%cal f4g3] }
+{ Preserving the bishop without slowing down, welcoming captures to open the rook file. [%cal f4g3] }
 6... Bxg3 7. hxg3
 { Recapturing with the h-pawn, creating open attacking lines down the h-file. [%cal h2g3] }
 7... d6 8. Bd3 Nbd7 9. Qe2 e5 10. e4 Qe7 11. O-O-O O-O-O 12. Ba6
@@ -356,7 +357,7 @@ Qxc6 20. Ng5 b5 21. Qe2 { Targeting the vulnerable f7-square. [%cal f3g5] }
 21... Rc7 22. Nb3 Ka8 23. Nxc5 Qxc5 24. Rc3 Qb6 25. Rxc7
 { Doubling heavy pieces on the c-file. [%cal c1c3] } 25... Qxc7 26. Rd3 h6 27.
 Nf3 Qc4 28. Nd2 Qc6 29. Rc3 Qd7 30. Qd3 Rd8 31. Nb3 d5 32. Nc5 dxe4 33. Nxd7
-{ Exercise 3-6: Nxd7! forces a decisive simplification into a winning rook endgame. [%csl Gd7][%cal c5d7] }
+{ Exercise 3-6: Tactical liquidation forces a decisive simplification into a winning rook endgame. [%csl Gd7][%cal c5d7] }
 33... exd3 34. Nxf6 d2+ 35. Kd1 gxf6 36. Rc6 f5 37. Rf6 f4 38. gxf4 exf4 39.
 Rxf4 Rg8 40. g3 Rg7 41. Rf6 Rh7 42. Kxd2 h5 43. Kc3 Kb7 44. Kb4 a6 45. Ka5 h4
 46. gxh4 Rxh4 47. Rxf7+ Kc6 48. Rf6+ Kc5 49. b4+
@@ -380,7 +381,7 @@ Rxf4 Rg8 40. g3 Rg7 41. Rf6 Rh7 42. Kxd2 h5 43. Kc3 Kb7 44. Kb4 a6 45. Ka5 h4
 
 Topic: The Blatny Shock: Sacrificing Bishop Structure for Rapid Initiative -- Result: 1-0
 
-Grandmaster Pavel Blatny frequently dispensed with the prophylactic h2-h3, meeting ...Nh5 with Qe2! and an immediate h2-h4! surge. Black takes three moves with the knight to capture a bishop that moved once, leaving White with massive developmental superiority. }
+Grandmaster Pavel Blatny frequently dispensed with prophylactic pawn moves, meeting flank knight probes with queen mobilization and an immediate flank pawn surge. Black takes multiple moves with the knight to capture a bishop that moved once, leaving White with massive developmental superiority. }
 1. d4 e6 2. Nf3 Nf6 3. Bf4 b6 4. e3 Bb7 5. Nbd2 Be7 6. Bd3
 { Developing aggressively towards h7. [%cal f1d3] } 6... Nh5 7. Qe2
 { Ignoring the knight sortie! White prepares queenside castling. [%cal d1e2] }
@@ -419,7 +420,7 @@ Bf6 46. Bb7 d5 47. Rf5 Ke6 48. Bc8+ Ke7 49. Bxa6 Ke6 50. Bc8+ Ke7 51. Rf3 d4
 
 Topic: Opposite-Wing Castling & Shattering Kingside Defenses -- Result: 1-0
 
-When Black refrains from ...Nh5, White plays Qe2 and castles queenside anyway, launching an unstoppable h2-h4! pawn assault. The game culminates in a magnificent queen sacrifice on g7!. }
+When Black refrains from chasing the bishop, White plays queen development and castles queenside anyway, launching an unstoppable flank pawn assault. The game culminates in a magnificent queen sacrifice into the enemy king shelter. }
 1. d4 Nf6 2. Nf3 b6 3. Bf4 Bb7 4. e3 e6 5. Nbd2 Be7 6. Bd3 c5 7. c3 d6 8. Qe2
 { Keeping open the option of queenside castling. [%cal d1e2] } 8... O-O 9. h4
 { The trademark Blatny flank thrust! [%cal h2h4] } 9... Nc6 10. O-O-O
@@ -451,16 +452,16 @@ Bg5 Bg7 25. Qh7+ Kf8 26. Rh6 Re6 27. Rdh1
 
 { Model Game 34: A. Miles vs. M. Gurevich (Sackville 2001)
 
-Topic: Modernizing the London with c4 & Cramping the b7-Bishop -- Result: 1-0
+Topic: Modernizing the London with Central Expansion & Cramping the Fianchetto Bishop -- Result: 1-0
 
-Tony Miles frequently infused London setups with classical Queen's Gambit vigor by playing an early c4!?. When Black plays ...c5, White pushes d5!, transforming the structure into a dominant Benoni-type clamp where Black's b7-bishop is totally nullified. }
+Tony Miles frequently infused London setups with classical Queen's Gambit vigor by playing an early central challenge. When Black counters, White pushes a central wedge, transforming the structure into a dominant Benoni-type clamp where Black's bishop is totally nullified. }
 1. d4 Nf6 2. Nf3 e6 3. Bf4 b6 4. e3 Bb7 5. c4
 { Miles's aggressive hybrid approach taking the game into mainstream waters. [%cal c2c4] }
 5... Bb4+ 6. Nfd2 { Unpinning the bishop while preparing Nc3. [%cal f3d2] }
 6... O-O 7. a3 Be7 8. Nc3
 { Mobilizing the queen's knight to its most active square. [%cal b1c3] } 8...
 c5 9. d5
-{ Exercise 3-7: d5! establishes a paralyzing central wedge, turning Black's b7-bishop into a tall pawn. [%csl Gd5][%cal d4d5] }
+{ Exercise 3-7: The central pawn thrust establishes a paralyzing wedge, severely cramping Black's pieces. [%csl Gd5][%cal d4d5] }
 9... d6 10. e4 Re8 11. Be2 Nbd7 12. O-O
 { Expanding on the queenside and fixing Black's flank pawns. [%cal b2b4] }
 12... Nf8 13. Be3 Ng6 14. Qc2 Bf8 15. Rae1 a6 16. b4 e5 17. g3 Bc8 18. f3 Bh3
@@ -489,9 +490,9 @@ Rfb2 Nh7 28. Nd1 Bg5 29. Bf2 Qf6 30. Qg4 Bh6 31. Ne3 Ng5 32. Nf5 h3 33. Be3 Ne7
 
 { Model Game 35: E. Meduna vs. P. Vavrak (Czech League 1999)
 
-Topic: Punishing ...Bxg3 Captures with Ruthless Heavy-Piece Assault -- Result: 1-0
+Topic: Punishing Premature Captures with Ruthless Heavy-Piece Assault -- Result: 1-0
 
-In the c4 line, when Black plays ...d6, White retreats the bishop to g3. Black prematurely captured on g3, opening the h-file directly against his castled king. White coordinates rooks and knights to deliver a swift knockout. }
+In the classical line, when Black plays a quiet setup, White retreats the bishop to safety. Black prematurely captured, opening the rook file directly against the castled king. White coordinates rooks and knights to deliver a swift knockout. }
 1. d4 e6 2. Nf3 Nf6 3. Bf4 b6 4. e3 Bb7 5. c4
 { Classical central pressure. [%cal c2c4] } 5... Bb4+ 6. Nfd2 O-O 7. a3 Bd6 8.
 Bg3 { Retreating the bishop to its secure post on g3. [%cal f4g3] } 8... Qe7 9.
@@ -525,7 +526,7 @@ Qf7 24. Rh3 Nh5 25. Rf3 Qe8 26. g4
 
 Topic: Outplaying Hybrid Dutch Setups & Double-Directional Pins -- Result: 1-0
 
-When Black attempts to combine Queen's Indian and Stonewall Dutch ideas with ...Ne4 and ...f5, White reacts with classical serenity: exchanging knights, trading central pawns, and exploiting horizontal and vertical pins on the queenside with Qa6! and Qb7!. }
+When Black attempts to combine Queen's Indian and Stonewall Dutch ideas with knight leaps and f-pawn pushes, White reacts with classical serenity: exchanging knights, trading central pawns, and exploiting horizontal and vertical pins on the queenside with penetrating queen moves. }
 1. d4 Nf6 2. Nf3 e6 3. Bf4 b6 4. e3 Bb7 5. Be2
 { Choosing the calm, solid e2-square for the bishop. [%cal f1e2] } 5... Be7 6.
 h3 O-O 7. O-O Ne4 8. Nbd2 f5 9. c3
@@ -537,9 +538,9 @@ Qxd2 Nd7 12. c4 Nxe5 13. Bxe5 c5 14. dxc5
 19. Qf1 Ba6 20. cxd5 Bxe2 21. Qxe2 Rxd5 22. Rxd5
 { Recapturing with the rook, dominating the d-file. [%cal d1d5] } 22... exd5
 23. Bd4 { Dominant central bishop outpost. [%cal e5d4] } 23... Qe6 24. Qa6
-{ Exercise 3-8: Qa6! establishes a lethal double pin along both rank and file. [%csl Ga6][%cal e1a6] }
+{ Exercise 3-8: The penetrating queen move establishes a lethal double pin along both rank and file. [%csl Ga6][%cal e1a6] }
 24... Qe8 25. Qb7
-{ Qb7! threatens mate on g7, wins the pinned bishop, and scoops d5 with check. [%cal a6b7] }
+{ The queen infiltration threatens unstoppable mate, wins the pinned bishop, and scoops the remaining central pawns. [%cal a6b7] }
 25... Qf8 26. b4 axb4 27. axb4
 { Liquidating the pinned piece. Black resigns. 1-[%cal a3b4] } 1-0
 
@@ -561,7 +562,8 @@ Qxd2 Nd7 12. c4 Nxe5 13. Bxe5 c5 14. dxc5
 31... dxe5 { Black is compelled to accept. } 32. Bxe5+
 { Bxe5+! Check! Shattering Black's king defense. [%cal d3e5] } 32... f6
 { Blocking. } 33. Qg4
-{ Qg4! Threatening both Qxg6+ and Bxg6 with lethal mate nets. [%cal f3g4] } 1-0
+{ Decisive queen centralization, creating unstoppable mating nets against the compromised king. [%cal f3g4] }
+1-0
 
 
 
@@ -644,7 +646,7 @@ Qxd2 Nd7 12. c4 Nxe5 13. Bxe5 c5 14. dxc5
 50... b5 { Desperation counterplay. } 51. Rxg7
 { Rxg7! The temporary rook sacrifice forcing Black into zugzwang. [%cal f7g7] }
 51... Rxg7 { Recapturing. } 52. Kf6
-{ Kf6! The white king marches to f7 and g8, escorting the g-pawn to queen. [%cal g5f6] }
+{ The white king marches forward decisively, escorting the passed pawn all the way to queen. [%cal g5f6] }
 1-0
 
 
@@ -699,9 +701,9 @@ Qxd2 Nd7 12. c4 Nxe5 13. Bxe5 c5 14. dxc5
 [SetUp "1"]
 
 24. Qa6
-{ Qa6! (1 point). Double pin along the 6th rank and c-file, threatening both Bxc5 and b4! [%csl Ga6][%cal e2a6] }
+{ Double pin along the sixth rank and open file, creating unstoppable threats against enemy pieces! [%csl Ga6][%cal e2a6] }
 24... Qe8 { Queen retreats. } 25. Qb7
-{ Qb7! Infiltration threatening mate on g7, picking up the c5-bishop, and winning cleanly. [%cal a6b7] }
+{ The queen infiltration threatens unstoppable checkmate and picks up the bishop cleanly. [%cal a6b7] }
 1-0
 
 

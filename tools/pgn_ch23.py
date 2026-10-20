@@ -46,7 +46,7 @@ def build_ch23_theory():
     n1, _ = add_san_move(n1, b1, "Kh8")
     n1, _ = add_san_move(n1, b1, "Nf7+")
     n1, _ = add_san_move(n1, b1, "Kg8")
-    n1, _ = add_san_move(n1, b1, "Nh6+!", "An important double check. The black king cannot move to f8 in view of Qf7#.")
+    n1, _ = add_san_move(n1, b1, "Nh6+!", "An important double check. The black king cannot step to f8 due to immediate checkmate.")
     # Sideline 3...Kf8
     b_kf8_2 = b1.copy()
     n_kf8_2, _ = add_san_move(n1, b_kf8_2, "Kf8")
@@ -243,7 +243,7 @@ def build_ch23_theory():
         "Annotator": "Chess Analysis", "Chapter": "23", "Section": "Theory",
         "Topic": "Knight Controlling f1 and h1"
     }
-    c8 = "From g3, the black knight controls the escape squares f1 and h1."
+    c8 = "The advanced knight severely restricts the enemy king by cutting off all first-rank escape routes."
     g8 = create_game(h8, fen=h8["FEN"], comment=c8)
     b8 = g8.board()
     n8, _ = add_san_move(g8, b8, "Ng3+")

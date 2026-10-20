@@ -4,22 +4,30 @@ To commission a new chess module or recreate an existing chapter, copy and paste
 
 ```text
 Follow ALGORITHM.md and TEMPLATE.md.
-Course / Book: [e.g., yusupov_fundamentals_1 | lakdawala_london_system | lakdawala_1_d6 | <custom>]
+Course / Book: [e.g., yusupov_fundamentals_1 | yusupov_boost_1 | lakdawala_london_system | lakdawala_1_d6 | <custom>]
 Output type: [booklet | puzzle_set | pgn_database | full_chapter]
 Chapter/topic: [e.g., Chapter 1: 1...d5 with an Early ...e6, or Chapter 3: Basic Opening Principles]
 Content source: [e.g., resources/books/Play the London System (Cyrus Lakdawala).pdf]
 Puzzle source: [e.g., in-book exercises, or resources/database/lichess_db_puzzle.csv]
-Start position rule: [Move 1 for opening repertoires / games | Diagram FEN if mid-game/endgame]
-Interactive move standard: [MANDATORY: All lines, refutations, and resignation reasons must be playable PGN branches]
+Start position rule: [Move 1 for all games with full score in book/index | Diagram FEN for diagram-only positions and exercises]
+PGN standards: [MANDATORY: 7 PGN standards (zero moves in comments, theory+practice included, arrows/highlights, neutral voice, author player tags -> White/Black)]
 Board/Piece styling: [Default yellow in config.json or specify]
 Extra requirements: [e.g., include Move-by-Move Q&A, coach notes, verify against source]
 ```
 
 ## Checklist Before Generating / Recreating Chapters:
-1. **Course & Folder Target**: Confirm target course slug (`yusupov_fundamentals_1`, `lakdawala_london_system`, `lakdawala_1_d6`) defined in `courses.json`. Chapters reside under `chapters/<course_id>/` and PGNs under `PGN Database/<course_id>/`.
-2. **Opening Games Start Point**: For opening repertoire books (London System, 1...d6), **every game starts at Move 1**. Never use mid-game FENs for complete games or opening discussions.
-3. **Move-Level Fidelity (Zero Moves in Comments)**: Verify that every move mentioned by the author in sidelines, blunders, or tactical examples is an interactive PGN move (`add_variation()`), not static text inside `{ ... }`.
-4. **Move-by-Move Format**: For Cyrus Lakdawala books, format `Question:` and `Answer:` dialogues as dedicated comments and Coach's Notes, with student candidate moves branched interactively.
-5. **Resignation Handlers**: When a game ends in resignation, verify that the mainline ends on that move, with explanatory lines branched as sibling variations.
-6. **Layout & Compilation (For Booklets)**: Run `tools/build.py` to ensure clean XeLaTeX compilation and zero underfull/overfull box warnings via `tools/check_layout.py`.
-7. **Authorship & Persona Elimination**: Ensure "Garry Markus" is prominently displayed on the cover page; zero external book titles, zero external author names in headers or PGN tags, all `[Annotator]` tags set strictly to `"Chess Analysis"`, and zero first-person writer pronouns (`"I"`, `"we"`, `"our"`, `"my"`) in commentary or Q&A. Player names appear solely in factual historical tournament game headers.
+1. **Course & Folder Target**: Confirm target course slug (`yusupov_fundamentals_1`, `yusupov_boost_1`, `lakdawala_london_system`, `lakdawala_1_d6`) defined in `courses.json`. Chapters reside under `chapters/<course_id>/` and PGNs under `PGN Database/<course_id>/`.
+2. **Step A Source Inventory**: Build `coverage_checklist.md` listing every game, exercise, and theory box before writing any code.
+3. **Move 1 Starting Point (Rule B)**: Every demonstrated game starts from Move 1 if the opening moves exist anywhere in the source literature, footnotes, or back-of-the-book game index. FEN is used strictly for diagram-only positions and exercises, with `{ Position given as a starting diagram. }` in the root comment.
+4. **Move-Level Fidelity (Rule A)**: Verify that every move, candidate line, or refutation discussed in commentary is an interactive PGN move (`add_variation()`), not static text inside `{ ... }`. Plain prose references to squares or pieces are permitted, but naked move tokens are strictly forbidden. Never use regex to strip move numbers to evade linters.
+5. **Self-Contained Pedagogy (Rule C)**: The PGN contains all necessary theory and practice: intro before move 1, pedagogical explanations on key moves, takeaway at the end, and exercises with the task statement placed in the root comment before solution moves.
+6. **Visual Annotations (Rule D)**: Standardized arrows (`[%cal ...]`) and highlights (`[%csl ...]`) follow the Green (played/plan), Red (threat/weakness), Yellow (supporting/alternative), Blue (extra) color convention (1–4 per position).
+7. **Authorship & Persona Elimination (Rule E)**: Ensure "Garry Markus" is prominently displayed on the cover page; zero external book titles, zero external author names in headers, tags, or comments; if the author was a player in an illustrative game, replace their name with `"White"` or `"Black"`; objective third-person analytical voice throughout.
+8. **Technical PGN Quality (Rule F & G)**: All moves legal SAN, properly nested variations, no `}` inside comments, clean UTF-8. One PGN per module, edited in place with matching module name.
+9. **Layout & Compilation (For Booklets)**: Run `tools/build.py` to ensure clean XeLaTeX compilation and zero underfull/overfull box warnings via `tools/check_layout.py` (`fill_ratio >= 0.58` on theory pages).
+10. **Automated Validation**: Run `python docs/validate_pgn.py <path_to_pgn>` to verify zero linter errors before completion.
+
+---
+
+### Change Log
+- 2026-10-20: PGN standards added

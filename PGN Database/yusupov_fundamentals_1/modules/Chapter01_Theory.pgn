@@ -1,4 +1,4 @@
-[Event "Chapter 01: Mating Motifs - Mate Along Open Lines"]
+[Event "Mating Motifs - Example 01"]
 [Site "Prague"]
 [Date "1900.??.??"]
 [Round "1.01"]
@@ -8,17 +8,16 @@
 [FEN "6k1/8/p7/r1r2Pp1/3R2Pp/1p6/1P4P1/3R2K1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Theory"]
 [Topic "Mate along open lines"]
 
-{ CHAPTER 01: MATING MOTIFS
+{ THEORY CONCEPT: MATE ALONG OPEN LINES
 
-THEORY CONCEPT: MATE ALONG OPEN LINES
+Position given as a starting diagram.
 
-This is a fundamental and powerful mating motif. It involves two major pieces (rook + queen or two rooks) operating along open files or ranks, methodically restricting and forcing the enemy king to the edge of the board.
+Mate along open lines is a fundamental and powerful mating motif. It involves two major pieces (rook and queen, or two rooks) operating along open files or ranks, methodically restricting the enemy king and forcing it to the edge of the board where it is mated.
 
-Coach's Note: The power of major pieces on open lines cannot be overstated. Recognizing when a file or rank can be forced open is a hallmark of tactical mastery. Always look for ways to restrict the enemy king's flight squares before delivering the final checks.
+Coach's Note: The power of major pieces on open lines cannot be overstated. When hunting for a mate along open lines, evaluate the enemy king's safety: look for restricted mobility, files or ranks pointing directly towards the king, and forcing checks that eliminate flight squares. Recognizing when a file or rank can be forced open—even at the cost of a sacrifice—is a hallmark of tactical mastery.
 
 In this position, White coordinates both rooks along the open d-file and 7th/8th ranks to construct an inescapable mating net. [%csl Gg8,Rd4,Rd1][%cal Gd4d8,Gd1d7] }
 1. Rd8+ $1
@@ -30,31 +29,32 @@ Rf8+ $1 { Pushing the king further into the open. [%cal Gd8f8,Rf8f6] } 3... Ke5
 4. Re8+ $1 { Cutting off the e-file. [%cal Gd7e8,Re8e5] } 4... Kf6
 { Alternative king retreat into the center. } ( 4... Kf4 5. Rd4+ $1
 { Weaving the final mating net around the king. [%cal Gd7d4] } 5... Kg3 6. Re3#
-{ Checkmate! The king is completely surrounded and has no escape squares. [%csl Rg3][%cal Ge8e3] }
+{ Checkmate! The king is completely surrounded and has no escape squares. Takeaway: Two active rooks on open files restrict the king completely and force mate even with limited remaining material. [%csl Rg3][%cal Ge8e3] }
 ) 5. Re6# { Checkmate with the supported rook! [%csl Rf6][%cal Ge8e6] } ) 3.
 Rh8# { Checkmate along the h-file! [%csl Rh6][%cal Gd8h8] } 1-0
 
 
 
-[Event "Chapter 01: Mating Motifs - Open Lines Infiltration"]
+[Event "Mating Motifs - Example 02"]
 [Site "Bundesliga"]
 [Date "1997.??.??"]
 [Round "1.02"]
-[White "A. Yusupov"]
+[White "White"]
 [Black "P. Schlosser"]
 [Result "1-0"]
 [FEN "r2r2k1/pb6/1p2pQ2/n1qP4/2P5/8/P4PPP/3RR1K1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Theory"]
 [Topic "Mate along open lines"]
 
 { MATE ALONG OPEN LINES IN MODERN PLAY
 
+Position given as a starting diagram.
+
 This theme remains just as lethal in grandmaster practice. White's pieces are ideally mobilized to exploit the open e-file and transfer heavy artillery toward the black king. [%csl Ge5,Gg5][%cal Ge1e5,Qf6e5] }
 1. Re5 $1
-{ Threatening Rg5+ and mate in a few moves. Black resigned on account of the variations demonstrating inescapable mate. [%csl Ge5,Gg5][%cal Ge1e5,Re5g5] }
+{ Threatening Rg5+ and mate in a few moves. Black resigned on account of inescapable mating lines. Takeaway: Invading open files with heavy pieces creates unstoppable threats when the defender's pieces are disconnected. [%csl Ge5,Gg5][%cal Ge1e5,Re5g5] }
 1... Rd7 { Defensive try bringing the rook to the 7th rank. } ( 1... Rf8
 { Defending along the f-file. } 2. Qg6+ $1
 { Queen infiltration taking away retreat squares. [%cal Qf6g6] } 2... Kh8 3.
@@ -75,151 +75,159 @@ Rh5+ $1 { Decisive battery check. [%cal Rg5h5] } 4... Rh7 5. Rxh7#
 
 
 
-[Event "Chapter 01: Mating Motifs - Anastasia's Mate"]
+[Event "Mating Motifs - Example 03"]
 [Site "Berne"]
 [Date "1987.??.??"]
 [Round "1.03"]
 [White "J. Gast"]
 [Black "E. Bhend"]
 [Result "0-1"]
-[FEN "8/8/8/8/r2n3q/8/6PP/5RK1 b - - 0 1"]
+[FEN "1q3rbk/Q5pp/8/3P4/1r3n2/R3N3/2B2PPP/5RK1 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Theory"]
 [Topic "Anastasia's mate"]
 
 { THEORY CONCEPT: ANASTASIA'S MATE
 
-This is a spectacular combination in which the attacking side uses the combined power of queen, rook and knight.
+Position given as a starting diagram.
 
-Mastering Anastasia's Mate: The pattern begins with a knight jump to e2 (or e7), checking the king and covering critical escape squares (g1 and g3). This is followed by a brilliant queen sacrifice on the h-file to force the king into the open, allowing a rook to deliver the fatal blow along the newly opened file. [%csl Ge2,Gh2,Gg1,Gg3][%cal Nd4e2,Qh4h2,Ra4h4] }
+Anastasia's mate is a spectacular combination in which the attacking side uses the combined power of queen, rook, and knight.
+
+Mastering Anastasia's Mate: The pattern typically begins with a knight checking the king and covering critical escape squares on the adjacent file (such as the g-file flight squares). This is followed by a brilliant queen sacrifice on the rook file to force the king into the open, allowing a rook to deliver the fatal blow along the newly opened file. [%csl Ge2,Gh2,Gg1,Gg3][%cal Nf4e2,Qb8h2,Rb4h4] }
 1... Ne2+ $1
-{ The knight occupies e2, controlling the vital flight squares g1 and g3! [%csl Ge2,Gg1,Gg3][%cal Nd4e2] }
+{ For this mating motif it is essential that the knight occupies the e2-square, taking away flight squares. [%csl Ge2,Gg1,Gg3][%cal Nf4e2] }
 2. Kh1 Qxh2+ $3
-{ Brilliant queen sacrifice ripping open the h-file! White resigned. [%csl Rh2][%cal Qh4h2] }
+{ Brilliant queen sacrifice ripping open the h-file! White resigned. Takeaway: Anastasia's mate combines a knight outpost denying escape squares with an open h-file rook delivery. [%csl Rh2][%cal Qb8h2] }
 3. Kxh2 { White captures the queen. } 3... Rh4#
-{ Anastasia's checkmate! The rook and knight perfectly coordinate. [%csl Rh2,Ge2][%cal Ra4h4] }
+{ Anastasia's checkmate! The rook and knight perfectly coordinate. [%csl Rh2,Ge2][%cal Rb4h4] }
 0-1
 
 
 
-[Event "Chapter 01: Mating Motifs - Anastasia's Mate Variation"]
+[Event "Mating Motifs - Example 04"]
 [Site "Leningrad"]
 [Date "1936.??.??"]
 [Round "1.04"]
 [White "Kamyshev"]
 [Black "A. Sokolsky"]
 [Result "0-1"]
-[FEN "6k1/p4p1p/3p1p2/2p1r3/2PnrqN1/P6P/1P1Q1PP1/4RRK1 b - - 0 1"]
+[FEN "6k1/p4p1p/3p1p2/2p1r3/2PnrqN1/P6P/1P1Q1PP1/3R1RK1 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Theory"]
 [Topic "Anastasia's mate"]
 
-{ ANASTASIA'S MATE VARIATION
+{ ANASTASIA'S MATE: SACRIFICIAL VARIATION
 
-Next we have a somewhat more complicated example, a variation on the Anastasia theme.
-Black coordinates knight and twin rooks to execute a lethal sacrifice sequence. [%csl Ge2,Gh1,Gh4][%cal Nd4e2,Qf4g4,Re5h5] }
+Position given as a starting diagram.
+
+This is a more complex variation on the Anastasia theme. Black coordinates the knight and twin rooks to execute a lethal sacrifice sequence. [%csl Ge2,Gh1,Gh4][%cal Nd4e2,Qf4g4,Re5h5] }
 1... Ne2+ $1 { Forcing the king into the corner. [%cal Nd4e2] } 2. Kh1 Qxg4 $3
-{ Brilliant queen sacrifice! Removing the defender. [%cal Qf4g4] } 3. f3
-{ Weakening defensive try attempting to block the diagonal. } ( 3. hxg4 Rh5+ $1
+{ Brilliant queen sacrifice removing the g4 defender! [%cal Qf4g4] } 3. f3
+{ Defensive try attempting to block the diagonal. } ( 3. hxg4 Rh5+ $1
 { Sacrificing the first rook to tear open the h-file! [%cal Re5h5] } 4. gxh5
 Rh4#
-{ Checkmate! The second rook delivers the Anastasia mate blow. [%csl Rh1,Ge2][%cal Re4h4] }
-) 3... Ng3+ { [%cal Ne2g3] } 4. Kg1 Nxf1 { [%cal Ng3f1] } 5. Kxf1 Rd4
+{ Checkmate! The second rook delivers the Anastasia blow. Takeaway: Queen and rook sacrifices are fully justified when they clear the final barrier for the mating piece. [%csl Rh1,Ge2][%cal Re4h4] }
+) 3... Ng3+ { [%cal Ne2g3] } 4. Kg1 Nxf1 { [%cal Ng3f1] } 5. Kxf1
+{ King recaptures the knight. } ( 5. Rxf1 { Rook captures the knight. } 5...
+Rd4 { Black is completely winning (-+). } ) 5... Qf4
 { Black is completely winning (-+). } 0-1
 
 
 
-[Event "Chapter 01: Mating Motifs - The Arabian Mate (Part 1)"]
+[Event "Mating Motifs - Example 05"]
 [Site "Bundesliga"]
 [Date "1999.??.??"]
 [Round "1.05"]
 [White "T. Casper"]
-[Black "A. Yusupov"]
+[Black "Black"]
 [Result "0-1"]
 [FEN "6k1/5pp1/8/5P2/R6p/1P3N1P/3rnrPK/6R1 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Theory"]
 [Topic "The Arabian mate"]
 
 { THEORY CONCEPT: THE ARABIAN MATE
 
-This is historically one of the oldest known mating patterns, dating back to Shatranj. Rook and knight cooperate in perfect harmony to trap the enemy king in the corner.
+Position given as a starting diagram.
 
-Understanding the Geometry: The knight sits on f3 or f6 (or c3/c6), covering the key escape squares (g1 and h2, or g8 and h7), while the rook delivers the fatal check on the back rank or edge file.
+The Arabian mate is one of the oldest known mating motifs in chess, where rook and knight coordinate to trap and mate the enemy king in the corner.
 
-In this game, Yusupov prepares the discovered check with a decisive exchange sacrifice. [%csl Gf3,Gh1][%cal Rf2f3,Ne2d4] }
+Geometry of the Pattern: The knight sits on an advanced outpost (such as f6 or f3), covering key escape squares and protecting the rook, while the rook delivers the fatal check on the edge of the board.
+
+In this encounter, an exchange sacrifice prepares the decisive discovered check. [%csl Gf3,Gh1][%cal Rf2f3,Ne2d4] }
 1... Nxg1 { Grabbing the rook immediately accomplishes nothing. } ( 1... Rxf3
 $3 { This exchange sacrifice prepares the discovered check! [%cal Rf2f3] } 2.
-gxf3 Nd4+ { Discovered check! Uncovering the rook on d2. [%cal Ne2d4,Rd2h2] }
-3. Kh1 { The only legal king square (g2 is controlled by the d2-rook). } 3...
-Nxf3
-{ Reaching the classic Arabian mate setup (Diagram 1-6). White has no defence against Rh2#. [%csl Gf3,Rh1][%cal Rd2h2] }
+gxf3 Nd4+ { Discovered check uncovering the rook on d2. [%cal Ne2d4,Rd2h2] } 3.
+Kh1 { The only legal king square (g2 is controlled by the d2-rook). } 3... Nxf3
+{ Reaching the classic Arabian mate setup. White has no defence against Rh2#. Takeaway: The knight on the 6th/3rd rank controls flight squares, allowing the rook to deliver checkmate on the edge. [%csl Gf3,Rh1][%cal Rd2h2] }
 ) 2. Nxd2 { White recaptures the rook, maintaining the material edge. } 0-1
 
 
 
-[Event "Chapter 01: Mating Motifs - The Arabian Mate (Finishing Technique)"]
+[Event "Mating Motifs - Example 06"]
 [Site "Bundesliga"]
 [Date "1999.??.??"]
 [Round "1.06"]
 [White "T. Casper"]
-[Black "A. Yusupov"]
+[Black "Black"]
 [Result "0-1"]
-[FEN "6k1/5pp1/8/5P2/R6p/1P3n1P/3r4/6RK w - - 0 4"]
+[FEN "6k1/5pp1/8/5P2/R6p/1P3n1P/3r4/6RK w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Theory"]
 [Topic "The Arabian mate"]
 
-{ DIAGRAM 1-6: THE ARABIAN MATE EXECUTION
+{ THE ARABIAN MATE: FINISHING TECHNIQUE
 
-Here we can see the typical situation for the Arabian mate. White has no satisfactory defence to the threat of ...Rh2#. The knight on f3 controls both g1 and h2, immobilizing White's king. [%csl Gf3,Gh1,Gh2][%cal Rd2h2,Nf3g1,Nf3h2] }
-4. Rg2 { White tries desperately to interpose. [%cal Rg1g2] } 4... Rd1+
-{ Back rank check! [%cal Rd2d1] } 5. Rg1 Rxg1#
-{ Checkmate! The Arabian mate triumphantly concluded. [%csl Rh1,Gf3][%cal Rd1g1] }
+Position given as a starting diagram.
+
+Here we see the typical finishing position for the Arabian mate. White has no satisfactory defence to the mating threat. The knight controls all flight squares, immobilizing the king. [%csl Gf3,Gh1,Gh2][%cal Rd2h2,Nf3g1,Nf3h2] }
+1. Rg2 { White tries desperately to interpose. [%cal Rg1g2] } 1... Rd1+
+{ Back rank check! [%cal Rd2d1] } 2. Rg1 Rxg1#
+{ Checkmate! The Arabian mate triumphantly concluded. Takeaway: When king escapes are sealed by the knight, back-rank checks force decisive deflection. [%csl Rh1,Gf3][%cal Rd1g1] }
 0-1
 
 
 
-[Event "Chapter 01: Mating Motifs - Arabian Mate (Steinitz's Masterpiece)"]
+[Event "Mating Motifs - Example 07"]
 [Site "Vienna"]
 [Date "1860.??.??"]
 [Round "1.07"]
 [White "Reiner"]
 [Black "W. Steinitz"]
 [Result "0-1"]
-[FEN "r2q2rk/ppp4p/3p4/2b2Q2/3pPPR1/2P2n2/PP3P1P/RNB4K b - - 0 16"]
+[FEN "r2q2rk/ppp4p/3p4/2b2Q2/3pPPR1/2P2n2/PP3P1P/RNB4K b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Theory"]
 [Topic "The Arabian mate"]
 
 { STEINITZ'S ARABIAN MATE COMBINATION
 
-Future World Champion Wilhelm Steinitz uncorks one of the most famous tactical combinations in chess history.
-With the knight already posted on f3 controlling g1 and h2, Black unleashes a double sacrifice. [%csl Gf3,Gh1,Rg4][%cal Qd8h4,Rg8g1] }
-16... Qh4 $3
+Position given as a starting diagram.
+
+Wilhelm Steinitz uncorks one of the most famous tactical combinations in chess history.
+With the knight already posted controlling flight squares, Black unleashes a double sacrifice. [%csl Gf3,Gh1,Rg4][%cal Qd8h4,Rg8g1] }
+1... Qh4 $3
 { Spectacular queen sacrifice! Threatening Qxh2# and deflecting the white rook. [%cal Qd8h4,Qh4h2] }
-17. Rxh4 { Defensive try capturing the queen. } ( 17. Rg2
-{ White attempts to defend h2. } 17... Qxh2+ $1
-{ A deflecting sacrifice forcing open the g1-square! [%cal Qh4h2] } 18. Rxh2
+2. Rxh4 { Defensive try capturing the queen. } ( 2. Kg2
+{ King steps away trying to escape. } 2... Rxg4+ { [%cal Rg8g4] } 3. Kxf3 Qh3+
+{ [%cal Qh4h3] } 4. Ke2 d3+ { [%cal d4d3] } 5. Kd2 Bxf2
+{ Black is completely winning (-+). } ) ( 2. Rg2
+{ White attempts to defend h2. } 2... Qxh2+ $1
+{ A deflecting sacrifice forcing open the g1-square! [%cal Qh4h2] } 3. Rxh2
 Rg1#
-{ Arabian mate! Steinitz finishes with textbook elegance. [%csl Rh1,Gf3][%cal Rg8g1] }
-) 17... Rg1#
+{ Arabian mate! Black finishes with textbook elegance. Takeaway: Even an undeveloped army can be overwhelmed when knight and queen coordinate against an exposed king. [%csl Rh1,Gf3][%cal Rg8g1] }
+) 2... Rg1#
 { Instant Arabian checkmate along the open g-file! [%csl Rh1,Gf3][%cal Rg8g1] }
 0-1
 
 
 
-[Event "Chapter 01: Mating Motifs - Queen-Bishop Battery"]
+[Event "Mating Motifs - Example 08"]
 [Site "Stockholm"]
 [Date "1897.??.??"]
 [Round "1.08"]
@@ -229,150 +237,177 @@ Rg1#
 [FEN "r4rk1/1pb2ppp/p2qbnn1/3pp3/1P6/1BP2N1P/PBN2PP1/R2Q1RK1 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Theory"]
 [Topic "The queen-bishop battery"]
 
 { THEORY CONCEPT: THE QUEEN-BISHOP BATTERY
 
-If the queen is placed in front of a bishop on a diagonal (e.g. b8-h2), the defender must be doubly vigilant!
+Position given as a starting diagram.
 
-The piece defending against the mate (here, White's knight on f3) is pinned to the mating square. Attacking this defender with a pawn creates an unstoppable threat. [%csl Gh2,Gf3][%cal Qd6h2,Bc7h2,e5e4] }
+When a queen is placed in front of a bishop along an open diagonal (such as b1-h7), the battery creates a lethal mating threat that the defender must respect.
+
+The piece defending against the mate is pinned to the mating square. Attacking this defender with a pawn creates an unstoppable threat. [%csl Gh2,Gf3][%cal Qd6h2,Bc7h2,e5e4] }
 1... e4 $1
 { The knight is attacked and cannot move without allowing instant mate on h2! [%cal e5e4,e4f3] }
 2. Nfd4 { White plays on in desperation. } 2... Qh2#
-{ Checkmate! The battery strikes decisively. [%csl Rh1][%cal Qd6h2] } 0-1
+{ Checkmate! The battery strikes decisively. Takeaway: A queen-bishop battery creates an immediate mating threat that severely restricts the opponent's counterplay. [%csl Rh1][%cal Qd6h2] }
+0-1
 
 
 
-[Event "Chapter 01: Mating Motifs - Battery Overload"]
-[Site "Bad Kissingen"]
-[Date "1981.??.??"]
+[Event "Mating Motifs - Example 09"]
+[Site "Bad Lauterberg"]
+[Date "1977.??.??"]
 [Round "1.09"]
 [White "M. Gerusel"]
 [Black "G. Sosonko"]
 [Result "0-1"]
-[FEN "rb2r1k1/1p1b1ppp/p1nq4/3p4/3Nn3/1QB1PN2/PP2BPPP/2R2RK1 b - - 7 17"]
+[FEN "rb2r1k1/1p1b1ppp/p1nq4/3p4/3Nn3/1QB1PN2/PP2BPPP/2R2RK1 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Theory"]
 [Topic "The queen-bishop battery"]
 
 { BATTERY OVERLOAD AND DEFENDER REMOVAL
 
-Sosonko utilizes a battery on the b8-h2 diagonal. The knight on f3 is overworked defending h2. [%csl Gh2,Gf3,Gd4][%cal Qd6h2,Bb8h2,Nc6d4] }
-17... Nxd4 $1 { Deflecting White's defenses. [%cal Nc6d4] } 18. Bxd4 ( 18. exd4
-Nxc3 19. Rxc3 Rxe2 $1 { Winning a full piece! White resigned. } ) 18... Nd2 $1
-{ Removing the f3 knight with check! [%cal Ne4d2] } 19. Qd1 Nxf3+ 20. Bxf3
-Qxh2# { Checkmate! [%csl Rh2][%cal Qd6h2] } 0-1
+Position given as a starting diagram.
+
+The piece which is defending against the queen-bishop battery can also be eliminated or deflected. Black uses tactical overloading to win material. [%csl Gh2,Gf3,Gd4][%cal Qd6h2,Bb8h2,Nc6d4] }
+1... Nxd4 $1
+{ Deflecting White's defenses and removing the guard. [%cal Nc6d4] } 2. Bxd4
+{ Recapturing with the bishop. } ( 2. exd4 Nxc3 3. Rxc3 Rxe2 $1
+{ Winning a full piece! White resigned. Takeaway: Deflecting or eliminating the piece guarding the battery diagonal instantly breaks through. }
+) 2... Nd2 $1 { Decisive jump deflecting the knight or queen! [%cal Ne4d2] } 3.
+Nxd2 { White captures the knight, abandoning h2. } ( 3. Qd1
+{ Queen steps aside. } 3... Nxf3+
+{ Removing the final defender of h2! [%cal Nd2f3] } 4. Bxf3 Qxh2#
+{ Checkmate along the battery diagonal! [%csl Rh2][%cal Qd6h2] } ) 3... Qxh2#
+{ Checkmate on the battery diagonal! [%csl Rh2][%cal Qd6h2] } 0-1
 
 
 
-[Event "Chapter 01: Mating Motifs - Queen-Rook Battery"]
+[Event "Mating Motifs - Example 10"]
 [Site "London"]
 [Date "1818.??.??"]
 [Round "1.10"]
 [White "J. Cazenove"]
 [Black "Hull"]
 [Result "1-0"]
-[FEN "5rk1/pp1nqr1p/2p3p1/4p3/4P1P1/1BP2P2/PP2Q3/3R1K1R w - - 0 1"]
+[FEN "5rk1/pp1nqrp1/2p3p1/4p3/4P1P1/1BP2P2/PP2Q3/3RK2R w K - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Theory"]
 [Topic "The queen-rook battery"]
 
 { THEORY CONCEPT: THE QUEEN-ROOK BATTERY
 
-The queen + rook battery is of course no less dangerous than the one with queen + bishop.
-White coordinates queen and rook along the h-file to create an inescapable mate threat. [%csl Gh2,Gh8][%cal Qe2h2,Rh1h8] }
+Position given as a starting diagram.
+
+The queen and rook battery along an open file is no less dangerous than the queen and bishop battery. Operating along the h-file or g-file, it often forces decisive concessions or unstoppable checkmate. [%csl Gh2,Gh8][%cal Qe2h2,Rh1h8] }
 1. Qh2 $1
-{ Forming the battery! Black has no defence against Qh8#. Black resigned. [%csl Gh8][%cal Qe2h2,Qh2h8] }
+{ Forming the battery! Black has no defence against Qh8#. Black resigned. Takeaway: Battery infiltration on the h-file leaves the defending king with no escape. [%csl Gh8][%cal Qe2h2,Qh2h8] }
 1-0
 
 
 
-[Event "Chapter 01: Mating Motifs - Standard Battery Attack"]
+[Event "Mating Motifs - Example 11"]
 [Site "Toluca Interzonal"]
 [Date "1982.??.??"]
 [Round "1.11"]
-[White "A. Yusupov"]
+[White "White"]
 [Black "J. Rubinetti"]
 [Result "1-0"]
-[FEN "5rk1/qp1r2pp/1bp2p1B/p1nPPP1Q/P1P5/2N4P/1P3P1K/1R4R1 w - - 0 1"]
+[FEN "5rk1/qp1r2pp/1bpp1p1B/p1nPpP1Q/P1P1P3/2N4P/1P3P1K/1R4R1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Theory"]
 [Topic "The queen-rook battery"]
 
-{ STANDARD BATTERY FINISH
+{ STANDARD BATTERY ATTACK
+
+Position given as a starting diagram.
 
 In this position White carries out a standard battery attack along the g-file and h6-diagonal. [%csl Gg7,Gg8][%cal Bh6g7,Rg1g7,Qh5g4] }
 1. Rxg7+ $1 { Alternative capture smashing open lines. [%cal Rg1g7] } ( 1. Bxg7
 $1 { Smashing through Black's defense! [%cal Bh6g7] } 1... Rxg7 2. Rxg7+ Kxg7
 3. Rg1+ Kh8 4. Qh6 $2 { Premature queen move allowing Black to defend. } ( 4.
 Qg4 $1
-{ Forming the lethal battery! Black cannot protect both g7 and g8. Black resigned. [%cal Qh5g4,Qg4g7,Qg4g8] }
+{ Forming the lethal battery! Black cannot protect both g7 and g8. Black resigned. Takeaway: Battery pressure forces defensive collapse on the adjacent file squares. [%cal Qh5g4,Qg4g7,Qg4g8] }
 ) 4... Rf7 { Black successfully parries the threat! } ) 1... Rxg7 2. Bxg7
 { White has a decisive attack (+-). } 1-0
 
 
 
-[Event "Chapter 01: Mating Motifs - Boden's Mate"]
+[Event "Mating Motifs - Example 12"]
 [Site "London"]
-[Date "1853.??.??"]
+[Date "1860.??.??"]
 [Round "1.12"]
 [White "R. Schulder"]
 [Black "S. Boden"]
 [Result "0-1"]
-[FEN "2k1rb1r/ppp3pp/2np1q2/5b2/2B2P2/2P1BQ2/PP1N1P1P/2KR3R b - - 8 13"]
+[FEN "2k1rb1r/ppp3pp/2np1q2/5b2/2B2P2/2P1BQ2/PP1N1P1P/2KR3R b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Theory"]
 [Topic "Boden's mate"]
 
 { THEORY CONCEPT: BODEN'S MATE
 
-Named after Samuel Boden, this mate is delivered by two intersecting bishops on criss-crossing diagonals, typically against a king castled queenside whose escape squares are blocked by its own pieces. [%csl Ga3,Gc3,Gc1][%cal Qf6c3,Ff8a3,Bf5c2] }
-13... d5 $1 { Deflecting the bishop from c4 and opening lines! [%cal d6d5] }
-14. Bxd5 Qxc3+ $3
+Position given as a starting diagram.
+
+Named after Samuel Boden, this mate is delivered by two cooperating bishops on intersecting, criss-crossing diagonals, typically against an enemy king castled queenside whose escape squares are obstructed by friendly pieces.
+
+Cooperation of the Bishops: After the queen sacrifice, the second bishop enters the attack with devastating force. [%csl Ga3,Gc3,Gc1][%cal Qf6c3,Bf8a3,Bf5c2] }
+1... d5 $1 { Deflecting the bishop from c4 and opening lines! [%cal d6d5] } 2.
+Bxd5 Qxc3+ $3
 { The immortal queen sacrifice! Annihilating the c3 defender. [%csl Rc3][%cal Qf6c3] }
-15. bxc3 Ba3#
-{ Boden's checkmate! The twin bishops cross each other to deliver a masterpiece. [%csl Rc1][%cal Bf8a3,Bf5d3] }
+3. bxc3 Ba3#
+{ Boden's checkmate! The twin bishops cross each other to deliver a masterpiece. Takeaway: In Boden's mate, criss-crossing bishops slice through the queenside pawn shield after a line-opening sacrifice. [%csl Rc1][%cal Bf8a3,Bf5d3] }
 0-1
 
 
 
-[Event "Chapter 01: Mating Motifs - Modern Boden's Trap"]
+[Event "Mating Motifs - Example 13"]
 [Site "Gdynia"]
 [Date "1989.??.??"]
 [Round "1.13"]
 [White "M. Chalupnik"]
 [Black "E. Solozhenkin"]
 [Result "1-0"]
-[FEN "2kr1bnr/pp1nqppp/2p1b3/8/4PB2/2N2NP1/PPP1Q2P/2KR1B1R w - - 4 11"]
+[FEN "2kr1bnr/pp1nqppp/2p1b3/8/4PB2/2N2NP1/PPP1Q2P/2KR1B1R w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Theory"]
 [Topic "Boden's mate"]
 
 { MODERN APPLICATION OF BODEN'S MATE
 
-The white bishop on f4 is menacing. White uses Boden's geometry to launch a decisive queen infiltration. [%csl Ga6,Gc6][%cal Qe2a6,Bf4c7] }
-11. Qa6 $3
+Position given as a starting diagram.
+
+The white bishop on the f4-b8 diagonal is very dangerous. White uses Boden's idea in order to bring the queen into the attack. [%csl Ga6,Gc6][%cal Qe2a6,Bf4c7] }
+1. Qa6 $3
 { Spectacular queen sacrifice based on Boden's mate, deflecting the defensive pawn! [%csl Ra6][%cal Qe2a6] }
-11... bxa6 { Defensive try capturing the queen. } ( 11... Qc5
-{ Only move to defend the a-pawn. } 12. Na4 $1
+1... bxa6 { Defensive try capturing the queen. } ( 1... Ne5
+{ Defensive try attempting to block the diagonal. } 2. Rxd8+
+{ Decisive exchange! [%cal Rd1d8] } 2... Kxd8 { King captures. } ( 2... Qxd8
+{ Queen recaptures. } 3. Nxe5
+{ White captures the knight with a winning position. } 3... bxa6 4. Bxa6+ Kc7
+5. Nxf7+ { Winning decisive material (+-). } ) 3. Qa5+
+{ Decisive check winning material (+-). [%cal Qa6a5] } ) ( 1... Qc5
+{ The only way to protect the a-pawn. } 2. Na4 $1
 { Deflecting the queen away from defending the critical entry squares! [%cal Nc3a4] }
-12... Qf2 { Infiltrating counter-attack. } ( 12... Qe3+ 13. Bxe3 bxa6 14. Bxa6+
-Kb8 15. Ne5 Kc7 16. Nxf7 $1
-{ Decisive material advantage (+-). Black resigned. } ) 13. Qxc6+ $1
-{ Sacrificing the queen to force the mate! } 13... bxc6 14. Ba6#
-{ Boden's checkmate! [%csl Rc8] } ) 12. Bxa6#
+2... Qf2 { Infiltrating counter-attack. } ( 2... Qe3+ 3. Bxe3 bxa6 4. Bxa6+ Kc7
+{ King tries the c7 square. } ( 4... Kb8 5. Ne5 Kc7 6. Nxf7 $1
+{ Decisive attack! Black resigned. Takeaway: Infiltration on the flank can exploit the geometry of criss-crossing diagonals to win decisive material or mate. }
+6... Bxf7 { Black recaptures the knight. } 7. Bf4+
+{ Check along the diagonal! } 7... Ne5 8. Bxe5+ Bd6
+{ Alternative block with the bishop. } ( 8... Rd6 { Rook interposes. } 9. Rxd6
+Bxd6 10. Bxg7 { White emerges with a completely winning endgame (+-). } ) 9.
+Rxd6 { White captures on d6. } 9... Rxd6 10. Rd1
+{ White wins decisive material (+-). } ) 5. Bf4+
+{ Decisive check winning on the spot (+-). } ) 3. Qxc6+ $1
+{ Sacrificing the queen to force the mate! } 3... bxc6 4. Ba6#
+{ Boden's checkmate! [%csl Rc8] } ) 2. Bxa6#
 { Boden's mate! The bishops cross lethal paths. [%csl Rc8][%cal Bf1a6,Bf4c7] }
 1-0
 

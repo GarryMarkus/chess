@@ -18,13 +18,13 @@ THEORY CONCEPT: PROMOTING THE PAWN & KEY SQUARES
 
 The best way for the king to fight against a pawn is by occupying a square in its path. In this case the stronger side must try to position his own king in front of his pawn.
 
-Key squares are those which, when controlled by the king, make the win possible. Here the key squares for the d4-pawn are c6, d6, and e6.
+Key squares are those which, when controlled by the king, make the win possible. Here the key squares for the advanced pawn lie two ranks ahead on the c-, d-, and e-files.
 
 The Kings are face to face in opposition. Whoever has the move will have to yield the opposition! This position is a pure mutual zugzwang:
 • White to move: Draw (1/2-1/2)
 • Black to move: White wins (1-0)
 
-If it were Black to move, White would seize the key square c6 by outflanking and win easily. [%csl Gc6,Gd6,Ge6][%cal d5c6,d5d6,d5e6] }
+If it were Black to move, White would seize the critical entry square by outflanking and win easily. [%csl Gc6,Gd6,Ge6][%cal d5c6,d5d6,d5e6] }
 1. Ke5 { White leaves the opposition. [%cal d5e5] } 1... Ke7 $1
 { Black takes the opposition! Defending the key squares. [%cal d7e7] } 2. Kd5
 { [%cal e5d5] } 2... Kd7 $1 { Maintaining the opposition! [%cal e7d7] } 3. Kc5
@@ -184,8 +184,8 @@ h7 Kf7 { Stalemate trap! (=) } 1/2-1/2
 
 { EXAMPLE 6: Y. AVERBAKH STUDY
 
-The key squares for the h-pawn to win are g7 and g8.
-White's objective is to reach g7 before Black's king can blockade in the corner. [%csl Gg7,Gg8][%cal h3g4,g6g7] }
+The key squares for the h-pawn to promote are the critical squares on the adjacent g-file.
+White's objective is to escort the pawn safely before Black's king can blockade in the corner. [%csl Gg7,Gg8][%cal h3g4,g6g7] }
 1. Kg4 { White races towards the key squares. [%cal h3g4] } 1... Kc5 2. Kg5
 { [%cal g4g5] } 2... Kd6 3. Kg6 { [%cal g5g6] } 3... Ke7 4. Kg7 $1
 { Crucial! White seizes the key square g7, denying Black the corner. [%cal g6g7] }
@@ -237,7 +237,7 @@ White wins no matter whose move it is. [%csl Ga6,Gb7,Gc7][%cal a5a6,a6b7] }
 
 { EXAMPLE 8: DEFENDING KING PRECISION
 
-White must surrender the d4-pawn, but can hold the draw by maintaining the opposition and defending the key squares c3, d3, and e3. [%csl Gc3,Gd3,Ge3][%cal b3c3,c3d2] }
+White must surrender the pawn, but can hold the draw by maintaining the opposition and defending the critical third-rank breakthrough squares. [%csl Gc3,Gd3,Ge3][%cal b3c3,c3d2] }
 1. Kb2 { Also holds the draw. } ( 1. Kc2 { Also holds the draw. } ) ( 1. Kc3
 { Also holds the draw. } ) ( 1. Kb4 { Active king step. [%cal b3b4] } 1... Ke4
 $4 { Walking into White's trap! } ( 1... Ke3 $1
@@ -276,7 +276,7 @@ Ke2 { Black promotes (-+). } ) 3... Kxd4 { Black wins (-+). } ) 2... Ke4
 { EXAMPLE 9: THE RULE OF THE SQUARE
 
 If the king is within the pawn's square, or if the king can enter it on its move, then it can catch the pawn; otherwise it cannot.
-For a pawn on b4, the square is b4-f4-f8-b8.
+For this passed pawn, the geometric bounding box extends five ranks and files toward the promotion corner.
 Black enters the square on the first move. [%csl Gf4,Gb4,Gf8,Gb8][%cal g3f4] }
 1... Kf4 $1 { Black enters the square of the b4-pawn! [%cal g3f4] } 2. b5 Ke5
 { [%cal f4e5] } 3. b6 Kd6 { [%cal e5d6] } 4. b7 Kc7
@@ -300,8 +300,8 @@ Black enters the square on the first move. [%csl Gf4,Gb4,Gf8,Gb8][%cal g3f4] }
 
 { EXAMPLE 10: R. BIANCHETTI 1925 STUDY
 
-Black's king is inside the square of the a2-pawn (a3-f8), but White has a brilliant tactic!
-By sacrificing the d-pawn, White deflects the e6-pawn to d5, creating an obstruction: the black king is physically blocked from using d5 to reach the a-pawn! [%csl Gd5,Ga4][%cal d4d5,a2a4] }
+Black's king is inside the geometric square of the passed a-pawn, but White has a brilliant tactic!
+By sacrificing the central pawn, White deflects Black's pawn to create an obstruction: the defending king is physically blocked from using the central file to reach the passed pawn! [%csl Gd5,Ga4][%cal d4d5,a2a4] }
 1. d5 $1
 { Brilliant pawn sacrifice creating an obstruction roadblock! [%cal d4d5] }
 1... exd5 2. a4 { The pawn sprints forward! [%cal a2a4] } 2... d4
@@ -354,7 +354,7 @@ Find the saving move! [%csl Gb4,Gb2][%cal b3b4] }
 
 { EXERCISE 4-2 (2 Stars / 2 Points)
 
-White must fight for the key squares d3, e3, f3.
+White must fight for the critical third-rank key squares.
 Find the correct king move! [%csl Ge1,Ge2][%cal d1e1] }
 1. Kd2 $2 { Cedes the opposition! } ( 1. Ke1 $1
 { 2 points! Waiting to take the opposition on the appropriate file. [%cal d1e1] }
@@ -381,7 +381,7 @@ Find the correct king move! [%csl Ge1,Ge2][%cal d1e1] }
 
 { EXERCISE 4-3 (2 Stars / 2 Points)
 
-The key squares for the b4-pawn are a6, b6, and c6.
+The key squares for the passed pawn lie on the sixth rank.
 How does White get the king in front of the pawn to win? [%csl Ga6,Gb6,Gc6][%cal d1c2,c2b3,b3a4] }
 1. Kc2 { Rushing the king to the queenside. [%cal d1c2] } 1... Ke7 2. Kb3
 { [%cal c2b3] } 2... Kd6 3. Kc4 $2 { Inaccurate move giving up the win. } ( 3.

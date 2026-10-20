@@ -189,7 +189,7 @@ Rxf8+ Kxf8 6. Qd8+ Kf7 7. Qd7+ { White secures perpetual check (=). } 0-1
 
 { THEORY CONCEPT: GRECO'S MATE
 
-Recorded by Gioachino Greco in 1620. A classic combination showcasing the coordinated power of the c5-bishop, g4-knight, and h4-queen. [%csl Gf2,Gg1,Gh1][%cal Qh4f2,Qg1f2,Bc5f2] }
+Recorded by Gioachino Greco in 1620. A classic combination showcasing the coordinated power of the active bishop, kingside knight, and attacking queen. [%csl Gf2,Gg1,Gh1][%cal Qh4f2,Qg1f2,Bc5f2] }
 1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. O-O Nf6 5. d3
 { Safer is to solidify the center with the d-pawn. } ( 5. Re1 O-O 6. c3 Nxe4 $1
 { A stronger central break. } ( 6... Qe7 7. h3
@@ -283,7 +283,7 @@ Bxf7+ Kh8 ( 3... Kf8 4. Ba3+ Ne7 5. Bb3 Qe8 6. Qd5
 
 { THEORY CONCEPT: LOLLI'S MATE
 
-First studied by Giambattista Lolli in 1763. It features an advanced pawn on f6 (or f3) wedged into the enemy castled shelter, serving as an anchor for the queen or rook to deliver mate on g7 or h7. [%csl Gf6,Gh6,Gg7][%cal Qf4h6,Nf3g5,Qh6g7] }
+First studied by Giambattista Lolli in 1763. It features an advanced sixth-rank wedge pawn wedged into the enemy castled shelter, serving as an anchor for the queen or rook to deliver checkmate. [%csl Gf6,Gh6,Gg7][%cal Qf4h6,Nf3g5,Qh6g7] }
 1. Qh6 $1
 { Invading the weakened dark squares around the black king! [%cal Qf4h6] } 1...
 Rg8 2. Rc3 { Premature rook lift. } ( 2. Nf3 $1

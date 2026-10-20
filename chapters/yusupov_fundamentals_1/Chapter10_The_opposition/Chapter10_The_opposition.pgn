@@ -132,8 +132,8 @@ Ke6 3. Ke4 Kd6 { Black draws (=). } ) 2. Kd3 Kc6 3. Ke4 { White invades (+-). }
 
 { DIAGRAM 10-5: THE CRITICAL BREAKTHROUGH
 
-Black has two main defences: Variation A (king to f6) and Variation B (king to d6).
-In both lines, White takes the opposition and invades via the key square e5. [%csl Ge5][%cal e4f4,e4d4] }
+Black has two main defences: Variation A (kingside retreat) and Variation B (queenside retreat).
+In both lines, White takes the opposition and invades decisively into Black's camp. [%csl Ge5][%cal e4f4,e4d4] }
 3... Kd6 { Variation B. } ( 3... Kf6 { Variation A. } 4. Kd5 $2
 { Premature invasion. } ( 4. Kf4 $1 { Opposition! [%cal e4f4] } 4... Ke6 ( 4...
 Kg6 5. Ke5 $1 { Invading the key square! [%cal f4e5] } 5... Kg7 6. Kf5
@@ -201,7 +201,9 @@ Ke1 2. Kg2 Ke2 3. Kg3 Kf1 4. Kg4 Kf2 { Black wins (-+). } ) ( 1. Kh1 $3
 
 This fundamental endgame illustrates all forms of the opposition: diagonal, distant horizontal, direct horizontal, and vertical opposition.
 
-The black king must remain inside the square of the a-pawn while defending the key squares c4, d4, and e4. The corresponding squares are d3 (f3, h3) -- d5 and e3 (g3) -- e5. [%csl Gc4,Gd4,Ge4][%cal g2f3,d6d5] }
+The black king must remain inside the square of the passed a-pawn while defending the critical breakthrough squares on the fourth rank.
+
+White and Black maneuver on mutually corresponding squares to maintain the opposition across the board. [%csl Gc4,Gd4,Ge4][%cal g2f3,d6d5] }
 1. Kh3 ( 1. Kg3 Ke5 { Diagonal opposition (=). } ) ( 1. Kf3
 { White tests Black. } 1... Kd5 $1 { Occupying corresponding square d5. } 2.
 Kg3 Ke5 $1 { Diagonal opposition! } 3. Kh3 Kd5 $1 { Corresponding square. } 4.

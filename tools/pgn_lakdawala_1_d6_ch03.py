@@ -55,12 +55,12 @@ def build_ch03_repertoire_tree():
     root_comment = (
         "CHAPTER 03: PRIBYL/RAT VERSUS THE AUSTRIAN ATTACK: 5 Bd3 AND OTHERS\n\n"
         "REPERTOIRE CONCEPT: DISMANTLING THE CLASSICAL SPACE ADVANTAGE WITH CENTRAL COUNTERS\n\n"
-        "When White avoids the sharp e-pawn thrust and develops the bishop to d3 or d2, Black immediately strikes back with the central counter e7-e5!\n\n"
-        "Against the bishop development to d3 with an early central challenge, White must choose how to handle the pawn tension:\n"
-        "1. Developing knights naturally and allowing liquidation on d4: Black adopts a dynamic dragon setup with g6, targeting White's isolated e4-pawn while preparing rapid queenside expansion.\n"
-        "2. Central exchange on e5 followed by f5 or fxe5: Black seizes the critical e5-square as an unshakeable outpost.\n"
-        "3. Alternative bishop setups on d2: Black exploits the queen pin on the fourth rank and breaks through dynamically.\n\n"
-        "Across all variations, Black leverages control of e5, mobile queenside pawn majorities, and sharp tactical deflections. [%csl Ge5,Ge4,Ga5][%cal Gc8g4,Gf6e4,Gd8a5]"
+        "When White avoids the sharp pawn advance and develops the bishop quietly, Black immediately strikes back with an explosive central counter-strike!\n\n"
+        "Against quiet bishop development with an early central challenge, White must choose how to handle the central tension:\n"
+        "1. Developing knights naturally and allowing central liquidation: Black adopts a dynamic dragon setup with a kingside fianchetto, targeting White's isolated central pawn while preparing rapid queenside expansion.\n"
+        "2. Central liquidation followed by pawn advances: Black seizes the critical central light squares as an unshakeable outpost.\n"
+        "3. Alternative bishop setups: Black exploits the queen pin on the fourth rank and breaks through dynamically.\n\n"
+        "Across all variations, Black leverages central control, mobile queenside pawn majorities, and sharp tactical deflections. [%csl Ge5,Ge4,Ga5][%cal Gc8g4,Gf6e4,Gd8a5]"
     )
 
     g = create_game(headers, comment=root_comment, csl=["Ge5", "Ge4", "Ga5"], cal=["c8g4", "f6e4", "d8a5"])
@@ -549,7 +549,7 @@ def build_ch03_model_games():
         comment=(
             "CHAPTER 03: PRIBYL/RAT VERSUS THE AUSTRIAN ATTACK: 5 Bd3 AND OTHERS\n\n"
             "MODEL GAME 26: FERNANDEZ AGUADO - RIVAS PASTOR (ALBACETE 1989)\n\n"
-            "White plays the critical knight jump to d5, seeking an early kill on f7. "
+            "White plays the critical central knight jump, seeking an early kill on the weak f-pawn. "
             "Rivas Pastor defends with computer precision, culminating in trapping White's queen in broad daylight on the back rank."
         )
     )
@@ -641,6 +641,270 @@ def build_ch03_model_games():
     for m in m28.split():
         n28, _ = add_san_move(n28, b28, m)
     games.append(g28)
+
+    # ----------------------------------------------------
+    # MODEL GAME 29: N. Arutyunov - C. Lakdawala (San Diego 2010)
+    # Result: 0-1
+    # ----------------------------------------------------
+    g29 = create_game(
+        headers={
+            "Event": "Chapter 03: Pribyl/Rat vs Austrian Attack: 5 Bd3 and Others - Model Game 29",
+            "Site": "San Diego",
+            "Date": "2010.??.??",
+            "Round": "3.14",
+            "White": "N. Arutyunov",
+            "Black": "C. Lakdawala",
+            "Result": "0-1",
+            "Annotator": "Chess Analysis",
+            "Chapter": "3",
+            "Section": "Model Games",
+            "Topic": "Move 5 Alternatives: 5.Nf3 & King Infiltration"
+        },
+        comment=(
+            "CHAPTER 03: PRIBYL/RAT VERSUS THE AUSTRIAN ATTACK: 5 Bd3 AND OTHERS\n\n"
+            "MODEL GAME 29: ARUTYUNOV - LAKDAWALA (SAN DIEGO 2010)\n\n"
+            "White avoids bishop development and opts for a classical knight setup backed by pawn fortification. "
+            "Black demonstrates how to counter White's flank pawn storm with central counter-punches and an irresistible queen invasion."
+        )
+    )
+    b29 = g29.board()
+    n29 = g29
+    
+    # 1.e4 d6 2.d4 Nf6 3.Nc3 Nbd7 4.f3 e5 5.Nge2 Be7 6.Be3 c6 7.Qd2 b5
+    n29, _ = add_san_move(n29, b29, "e4")
+    n29, _ = add_san_move(n29, b29, "d6")
+    n29, _ = add_san_move(n29, b29, "d4")
+    n29, _ = add_san_move(n29, b29, "Nf6")
+    n29, _ = add_san_move(n29, b29, "Nc3")
+    n29, _ = add_san_move(
+        n29, b29, "Nbd7",
+        "Question: Isn't Black supposed to play the c-pawn advance here?\n\n"
+        "Answer: Yes, it is hard to know where one line ends and another begins. The c-pawn push is the official move order, but knight development to the d-file transposes smoothly into our Philidor/Pribyl complex."
+    )
+    n29, _ = add_san_move(n29, b29, "f3", "Supporting e4 and preparing a kingside pawn advance with g4.")
+    n29, _ = add_san_move(n29, b29, "e5", "Challenging the center.")
+    n29, _ = add_san_move(n29, b29, "Nge2", "Developing the knight without blocking the f-pawn.")
+    n29, _ = add_san_move(n29, b29, "Be7", "Developing the bishop.")
+    n29, _ = add_san_move(n29, b29, "Be3", "Developing.")
+    n29, _ = add_san_move(n29, b29, "c6", "Controlling d5 and b5.")
+    n29, _ = add_san_move(n29, b29, "Qd2", "Preparing queenside castling.")
+    n29, _ = add_san_move(n29, b29, "b5", "Expanding on the queenside.", nags=[1])
+    
+    # 8.a3 a6 9.g4 Nb6 10.Ng3 g6 11.g5 Nfd7 12.f4 exf4 13.Bxf4 O-O 14.h4 Re8 15.O-O-O d5 16.h5 b4 17.hxg6 fxg6
+    for m in "a3 a6 g4 Nb6 Ng3 g6 g5 Nfd7 f4 exf4 Bxf4 O-O h4 Re8 O-O-O d5 h5 b4 hxg6 fxg6".split():
+        n29, _ = add_san_move(n29, b29, m)
+        
+    # 18.Qh2 Nf8 19.axb4 Bxg5 20.Bxg5 Qxg5+ 21.Kb1 Bg4 22.Be2 Bxe2 23.Ngxe2 dxe4 24.Rdg1 Qe7
+    for m in "Qh2 Nf8 axb4 Bxg5 Bxg5 Qxg5+ Kb1 Bg4 Be2 Bxe2 Ngxe2 dxe4 Rdg1 Qe7".split():
+        n29, _ = add_san_move(n29, b29, m)
+        
+    # 25.Nf4 Ra7 26.Qh6 Qg7 27.Qh4 Qxd4 28.Nh5 Nbd7 29.Rd1 Qxb4 30.Rhg1 Rb7 31.b3 Qxc3 32.Rg3 e3 33.Nf4 Nc5 34.Ne2 Rxb3+ 35.cxb3 Qxb3+ 36.Kc1 Nd3+ 37.Rxd3 Qxd3
+    for m in "Nf4 Ra7 Qh6 Qg7 Qh4 Qxd4 Nh5 Nbd7 Rd1 Qxb4 Rhg1 Rb7 b3 Qxc3 Rg3 e3 Nf4 Nc5 Ne2 Rxb3+ cxb3 Qxb3+ Kc1 Nd3+ Rxd3 Qxd3".split():
+        n29, _ = add_san_move(n29, b29, m)
+    games.append(g29)
+
+    # ----------------------------------------------------
+    # MODEL GAME 30: S. Barrientos Chavarriaga - V. Akobian (Cali 2007)
+    # Result: 0-1
+    # ----------------------------------------------------
+    g30 = create_game(
+        headers={
+            "Event": "Chapter 03: Pribyl/Rat vs Austrian Attack: 5 Bd3 and Others - Model Game 30",
+            "Site": "Cali",
+            "Date": "2007.??.??",
+            "Round": "3.15",
+            "White": "S. Barrientos Chavarriaga",
+            "Black": "V. Akobian",
+            "Result": "0-1",
+            "Annotator": "Chess Analysis",
+            "Chapter": "3",
+            "Section": "Model Games",
+            "Topic": "Meeting the 150 Attack (4.Be3) with the Audacious 4...Qb6!?"
+        },
+        comment=(
+            "CHAPTER 03: PRIBYL/RAT VERSUS THE AUSTRIAN ATTACK: 5 Bd3 AND OTHERS\n\n"
+            "MODEL GAME 30: BARRIENTOS CHAVARRIAGA - AKOBIAN (CALI 2007)\n\n"
+            "White attempts the fashionable 150 Attack setup with bishop development to the third rank. Grandmaster Varuzhan Akobian immediately unbalances the battle with an audacious queen sortie, "
+            "striking directly at the undefended queenside pawn and demonstrating the immense dynamic potential of the Pribyl/Rat."
+        )
+    )
+    b30 = g30.board()
+    n30 = g30
+    
+    # 1.e4 d6 2.d4 Nf6 3.Nc3 c6 4.Be3
+    n30, _ = add_san_move(n30, b30, "e4")
+    n30, _ = add_san_move(n30, b30, "d6")
+    n30, _ = add_san_move(n30, b30, "d4")
+    n30, _ = add_san_move(n30, b30, "Nf6")
+    n30, _ = add_san_move(n30, b30, "Nc3")
+    n30, _ = add_san_move(n30, b30, "c6")
+    n30, _ = add_san_move(n30, b30, "Be3", "The 150 Attack setup.")
+    
+    # Branching alternatives to 4...Qb6
+    # Sideline a: 4...Qa5
+    b_4qa5 = b30.copy()
+    n_4qa5, _ = add_san_move(n30, b_4qa5, "Qa5", "Threatening to win e4 with tactical pressure.", cal=["d8a5"])
+    n_4qa5, _ = add_san_move(n_4qa5, b_4qa5, "f3")
+    n_4qa5, _ = add_san_move(n_4qa5, b_4qa5, "e5")
+    n_4qa5, _ = add_san_move(n_4qa5, b_4qa5, "Nge2")
+    n_4qa5, _ = add_san_move(n_4qa5, b_4qa5, "Be7")
+    n_4qa5, _ = add_san_move(n_4qa5, b_4qa5, "Qd2")
+    n_4qa5, _ = add_san_move(n_4qa5, b_4qa5, "b5")
+    n_4qa5, _ = add_san_move(n_4qa5, b_4qa5, "g4")
+    n_4qa5, _ = add_san_move(n_4qa5, b_4qa5, "h5!", nags=[1])
+    n_4qa5, _ = add_san_move(n_4qa5, b_4qa5, "g5")
+    n_4qa5, _ = add_san_move(n_4qa5, b_4qa5, "Nfd7")
+    n_4qa5, _ = add_san_move(n_4qa5, b_4qa5, "Bh3")
+    n_4qa5, _ = add_san_move(n_4qa5, b_4qa5, "b4")
+    n_4qa5, _ = add_san_move(n_4qa5, b_4qa5, "Nd1")
+    n_4qa5, _ = add_san_move(n_4qa5, b_4qa5, "d5!", "Opening the center favorably (Virag - Mozes 2005).", nags=[1])
+
+    # Sideline c: 4...e5
+    b_4e5 = b30.copy()
+    n_4e5, _ = add_san_move(n30, b_4e5, "e5", "Striking immediately at the center.")
+    n_4e5, _ = add_san_move(n_4e5, b_4e5, "dxe5")
+    n_4e5, _ = add_san_move(n_4e5, b_4e5, "Ng4!", "Active counter-attack eyeing e3.", nags=[1])
+    n_4e5, _ = add_san_move(n_4e5, b_4e5, "exd6")
+    n_4e5, _ = add_san_move(n_4e5, b_4e5, "Nxe3")
+    n_4e5, _ = add_san_move(n_4e5, b_4e5, "fxe3")
+    n_4e5, _ = add_san_move(n_4e5, b_4e5, "Qxd6", "Black has immense positional compensation for the pawn (Raghuram - Bocharov 2010).")
+
+    # Mainline 4...Qb6!?
+    n30, _ = add_san_move(
+        n30, b30, "Qb6!?",
+        "With this audacious move, Black reminds White this is not a Pirc. The queen exerts simultaneous pressure against key undefended pawns and squares.",
+        nags=[14],
+        cal=["d8b6"],
+        csl=["Gb2", "Gd4"]
+    )
+    
+    # 5.Rb1 Ng4 6.Bg5 h6 7.Bh4 g5 8.Bg3 Bg7 9.Nf3 e5 10.dxe5 dxe5 11.h3 Nf6 12.Bxe5 Nbd7 13.Bd4 Qa5
+    moves = "Rb1 Ng4 Bg5 h6 Bh4 g5 Bg3 Bg7 Nf3 e5 dxe5 dxe5 h3 Nf6 Bxe5 Nbd7 Bd4 Qa5".split()
+    for m in moves:
+        n30, _ = add_san_move(n30, b30, m)
+        
+    # 14.Nd2 O-O 15.Be2 Re8 16.O-O Ne5 17.b4 Qc7 18.f4 gxf4 19.Rxf4 Be6 20.Qf1 Nfd7 21.Qf2 Rad8 22.Nb3 b6 23.Rf1 Nf8
+    moves2 = "Nd2 O-O Be2 Re8 O-O Ne5 b4 Qc7 f4 gxf4 Rxf4 Be6 Qf1 Nfd7 Qf2 Rad8 Nb3 b6 Rf1 Nf8".split()
+    for m in moves2:
+        n30, _ = add_san_move(n30, b30, m)
+        
+    # 24.Qg3 Nfg6 25.R4f2 Qe7 26.a3 Bxb3 27.Bxe5 Bxe5 28.Qe3 Be6 29.Bh5 Bd4 30.Qxh6 Bxf2+ 31.Rxf2 Qf8 32.Qg5 Qg7 33.Rf6 Nf8 34.Qf4 Nh7 35.Rh6 Qxc3
+    moves3 = "Qg3 Nfg6 R4f2 Qe7 a3 Bxb3 Bxe5 Bxe5 Qe3 Be6 Bh5 Bd4 Qxh6 Bxf2+ Rxf2 Qf8 Qg5 Qg7 Rf6 Nf8 Qf4 Nh7 Rh6 Qxc3".split()
+    for m in moves3:
+        n30, _ = add_san_move(n30, b30, m)
+    games.append(g30)
+
+    # ----------------------------------------------------
+    # MODEL GAME 31: X. Zhang - Zhang Zhong (Manila 2007)
+    # Result: 0-1
+    # ----------------------------------------------------
+    g31 = create_game(
+        headers={
+            "Event": "Chapter 03: Pribyl/Rat vs Austrian Attack: 5 Bd3 and Others - Model Game 31",
+            "Site": "Manila",
+            "Date": "2007.??.??",
+            "Round": "3.16",
+            "White": "X. Zhang",
+            "Black": "Zhang Zhong",
+            "Result": "0-1",
+            "Annotator": "Chess Analysis",
+            "Chapter": "3",
+            "Section": "Model Games",
+            "Topic": "Move 4 Restraint (4.a4) Met by 4...Qa5!? and Endgame Domination"
+        },
+        comment=(
+            "CHAPTER 03: PRIBYL/RAT VERSUS THE AUSTRIAN ATTACK: 5 Bd3 AND OTHERS\n\n"
+            "MODEL GAME 31: ZHANG - ZHANG ZHONG (MANILA 2007)\n\n"
+            "White attempts to restrain Black's queenside expansion with an early flank pawn thrust. Grandmaster Zhang Zhong responds with a spirited queen pin, "
+            "later outplaying White in an instructive heavy piece endgame."
+        )
+    )
+    b31 = g31.board()
+    n31 = g31
+    
+    # 1.e4 d6 2.d4 Nf6 3.Nc3 c6 4.a4 Qa5!?
+    n31, _ = add_san_move(n31, b31, "e4")
+    n31, _ = add_san_move(n31, b31, "d6")
+    n31, _ = add_san_move(n31, b31, "d4")
+    n31, _ = add_san_move(n31, b31, "Nf6")
+    n31, _ = add_san_move(n31, b31, "Nc3")
+    n31, _ = add_san_move(n31, b31, "c6")
+    n31, _ = add_san_move(n31, b31, "a4", "Restraining ...b5, but creating queenside dark-square weaknesses.")
+    n31, _ = add_san_move(
+        n31, b31, "Qa5!?",
+        "This Pribylian counterpin move throws White off theoretical tracks while retaining flexible options.",
+        nags=[14],
+        cal=["d8a5"]
+    )
+    
+    # 5.Bd2 Qc7 6.Nf3 e5 7.Bg5 Be7 8.Be2 h6 9.Bh4 Nbd7 10.Qd3 b6 11.Qc4 Bb7 12.Rd1 Rc8 13.dxe5 dxe5
+    moves = "Bd2 Qc7 Nf3 e5 Bg5 Be7 Be2 h6 Bh4 Nbd7 Qd3 b6 Qc4 Bb7 Rd1 Rc8 dxe5 dxe5".split()
+    for m in moves:
+        n31, _ = add_san_move(n31, b31, m)
+        
+    # 14.O-O a6 15.b4 b5 16.Qb3 O-O 17.Rxd7 Qxd7 18.Nxe5 Qd4 19.Ng6 Bxb4 20.Na2 bxa4 21.Bxf6 axb3 22.Bxd4 fxg6 23.Nxb4 c5 24.Bc4+ Kh7 25.Bxc5 Rxc5 26.cxb3 Bxe4 27.Nxa6 Rg5 28.g3 Bd5 29.h4 Bxc4 30.bxc4 Ra5
+    moves2 = "O-O a6 b4 b5 Qb3 O-O Rxd7 Qxd7 Nxe5 Qd4 Ng6 Bxb4 Na2 bxa4 Bxf6 axb3 Bxd4 fxg6 Nxb4 c5 Bc4+ Kh7 Bxc5 Rxc5 cxb3 Bxe4 Nxa6 Rg5 g3 Bd5 h4 Bxc4 bxc4 Ra5".split()
+    for m in moves2:
+        n31, _ = add_san_move(n31, b31, m)
+        
+    # 31.Nc7 Rc8 32.Ne6 Re5 33.Nf4 Rxc4 34.Kg2 g5 35.hxg5 hxg5 36.Rh1+ Kg8 37.Rh5 Kf7 38.Nd3 Rd5 39.Nf4 Re5 40.Nd3 Rd5 41.Nf4 Rf5 42.Nh3 Kf6 43.Rh8 Kg6 44.Ra8 Kh7 45.Ra1 Rd4 46.Rf1 g4 47.Nf4 g5 48.Ne2 Rd2 49.Nc3 Rf3 50.Ne4 Rd5 51.Re1 Kg6 52.Re2 Rfd3 53.Rc2 Kf5 54.Nc5 Rd2 55.Rc3 Re5 56.Nb3 Rd1 57.Re3 Rxe3 58.fxe3 Rd3 59.Nd4+ Ke4 60.Ne6 Rd2+ 61.Kg1 Kxe3 62.Nxg5 Rd5
+    moves3 = "Nc7 Rc8 Ne6 Re5 Nf4 Rxc4 Kg2 g5 hxg5 hxg5 Rh1+ Kg8 Rh5 Kf7 Nd3 Rd5 Nf4 Re5 Nd3 Rd5 Nf4 Rf5 Nh3 Kf6 Rh8 Kg6 Ra8 Kh7 Ra1 Rd4 Rf1 g4 Nf4 g5 Ne2 Rd2 Nc3 Rf3 Ne4 Rd5 Re1 Kg6 Re2 Rfd3 Rc2 Kf5 Nc5 Rd2 Rc3 Re5 Nb3 Rd1 Re3 Rxe3 fxe3 Rd3 Nd4+ Ke4 Ne6 Rd2+ Kg1 Kxe3 Nxg5 Rd5".split()
+    for m in moves3:
+        n31, _ = add_san_move(n31, b31, m)
+    games.append(g31)
+
+    # ----------------------------------------------------
+    # MODEL GAME 32: B. Baker - C. Lakdawala (San Diego 2010)
+    # Result: 0-1
+    # ----------------------------------------------------
+    g32 = create_game(
+        headers={
+            "Event": "Chapter 03: Pribyl/Rat vs Austrian Attack: 5 Bd3 and Others - Model Game 32",
+            "Site": "San Diego",
+            "Date": "2010.??.??",
+            "Round": "3.17",
+            "White": "B. Baker",
+            "Black": "C. Lakdawala",
+            "Result": "0-1",
+            "Annotator": "Chess Analysis",
+            "Chapter": "3",
+            "Section": "Model Games",
+            "Topic": "Defeating the Fianchetto Setup (4.g3) with Asymmetrical Queenside Play"
+        },
+        comment=(
+            "CHAPTER 03: PRIBYL/RAT VERSUS THE AUSTRIAN ATTACK: 5 Bd3 AND OTHERS\n\n"
+            "MODEL GAME 32: BAKER - LAKDAWALA (SAN DIEGO 2010)\n\n"
+            "White adopts the ultra-solid kingside fianchetto setup. Black neutralizes White's slow kingside pressure by building powerful queenside counter-threats "
+            "and executing a decisive exchange sacrifice to queen the outside passed a-pawn."
+        )
+    )
+    b32 = g32.board()
+    n32 = g32
+    
+    # 1.e4 d6 2.d4 Nf6 3.Nc3 Nbd7 4.g3 e5 5.Nge2 c6 6.Bg2 b5
+    n32, _ = add_san_move(n32, b32, "e4")
+    n32, _ = add_san_move(n32, b32, "d6")
+    n32, _ = add_san_move(n32, b32, "d4")
+    n32, _ = add_san_move(n32, b32, "Nf6")
+    n32, _ = add_san_move(n32, b32, "Nc3")
+    n32, _ = add_san_move(n32, b32, "Nbd7")
+    n32, _ = add_san_move(n32, b32, "g3", "The Fianchetto line: White aims for slow, solid maneuvering.")
+    n32, _ = add_san_move(n32, b32, "e5", "Challenging the center.")
+    n32, _ = add_san_move(n32, b32, "Nge2")
+    n32, _ = add_san_move(n32, b32, "c6")
+    n32, _ = add_san_move(n32, b32, "Bg2")
+    n32, _ = add_san_move(n32, b32, "b5", "Black grabs dynamic queenside space before White can castle.")
+    
+    # 7.O-O Bb7 8.Re1 Be7 9.h3 O-O 10.a3 Re8 11.b3 Bf8 12.Bb2 a6 13.Qd2 g6 14.dxe5 dxe5 15.Rad1 Qb6
+    moves = "O-O Bb7 Re1 Be7 h3 O-O a3 Re8 b3 Bf8 Bb2 a6 Qd2 g6 dxe5 dxe5 Rad1 Qb6".split()
+    for m in moves:
+        n32, _ = add_san_move(n32, b32, m)
+        
+    # 16.Nc1 Rad8 17.Qe2 a5 18.Nb1 b4 19.Qf3 c5 20.Nd2 Qc7 21.Qe3 Nb6 22.Bf1 Rxd2! 23.Qxd2 Nxe4 24.Qe2 c4 25.Bg2 f5 26.Bxe4 fxe4 27.axb4 Bxb4 28.c3 Bc5 29.bxc4 Rf8 30.Rf1 a4 31.Na2 Ba6 32.Nb4 Bxc4 33.Qxe4 Bxf1 34.Rxf1 Qf7 35.Nd3 Bd6 36.Bc1 Qc4 37.Qxc4+ Nxc4 38.Kg2 e4 39.Nb2 Nxb2 40.Bxb2 a3 41.Bc1 Bc5 42.h4 Rf3
+    moves2 = "Nc1 Rad8 Qe2 a5 Nb1 b4 Qf3 c5 Nd2 Qc7 Qe3 Nb6 Bf1 Rxd2! Qxd2 Nxe4 Qe2 c4 Bg2 f5 Bxe4 fxe4 axb4 Bxb4 c3 Bc5 bxc4 Rf8 Rf1 a4 Na2 Ba6 Nb4 Bxc4 Qxe4 Bxf1 Rxf1 Qf7 Nd3 Bd6 Bc1 Qc4 Qxc4+ Nxc4 Kg2 e4 Nb2 Nxb2 Bxb2 a3 Bc1 Bc5 h4 Rf3".split()
+    for m in moves2:
+        n32, _ = add_san_move(n32, b32, m)
+    games.append(g32)
 
     return games
 

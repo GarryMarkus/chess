@@ -727,7 +727,7 @@ def build_ch14_book_exercises():
     # Sideline 2...Bc8
     b1_2c = b1.copy()
     n1_2c, _ = add_san_move(n1, b1_2c, "Bc8")
-    add_san_move(n1_2c, b1_2c, "e4", "White plays e4 with ideas Rd1-d3-h3, Bc1-g5, and f4-f5 (+-).")
+    add_san_move(n1_2c, b1_2c, "e4", "White plays e4 with ideas of swinging the rook to the kingside, activating the dark-squared bishop, and initiating a pawn storm (+-).")
 
     n1, _ = add_san_move(n1, b1, "Rxd6")
     n1, _ = add_san_move(n1, b1, "exd6", "Creating a lethal passed pawn on d6 (+-).", cal=["e5d6"])
@@ -1389,7 +1389,7 @@ def build_ch14_book_exercises():
     # Sideline 1...Rxc6
     b12_alt = b12.copy()
     n12_alt, _ = add_san_move(n12, b12_alt, "Rxc6", "Exchanging the outpost.")
-    add_san_move(n12_alt, b12_alt, "bxc6", "White plans Ba6-b7 followed by a5 (+=).")
+    add_san_move(n12_alt, b12_alt, "bxc6", "White plans bishop infiltration to the seventh rank followed by queenside expansion (+=).")
 
     n12, _ = add_san_move(n12, b12, "Qd8")
     n12, _ = add_san_move(n12, b12, "Rac1", "Doubling behind the outpost!", cal=["a1c1"])

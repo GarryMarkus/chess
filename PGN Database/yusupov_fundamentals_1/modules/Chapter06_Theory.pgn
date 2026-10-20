@@ -126,10 +126,8 @@ Kxg7 { Forced recapture. [%csl Yg7] } 2. Nd4 $1
 Qc8 { Queen retreats. [%csl Yc8] } 3. Nf5+
 { Checking from f5! [%csl Gf5,Yg7][%cal f5g7] } 3... Kg8 4. Qg3+
 { Queen enters the attack with crushing force. [%csl Gg3] } 4... Ng4 5. Qxg4+
-$1
-{ Winning the piece back. Black resigned in view of the fork on e7. [%csl Gg4] }
-5... Bg5 { Interposing the bishop. } ( 5... Rg6 { Interposing the rook. } 6.
-Nxe7+
+$1 { Winning the piece back with decisive royal fork threats. [%csl Gg4] } 5...
+Bg5 { Interposing the bishop. } ( 5... Rg6 { Interposing the rook. } 6. Nxe7+
 { Forking king and queen winning decisive material (+-). [%csl Ge7,Yg8,Yc8][%cal e7g8,e7c8] }
 ) 6. Ne7+
 { Forking king and queen winning decisive material (+-). [%csl Ge7,Yg8,Yc8][%cal e7g8,e7c8] }

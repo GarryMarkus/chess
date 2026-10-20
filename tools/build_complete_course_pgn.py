@@ -20,7 +20,13 @@ chapters = [
     "Chapter15_Combinations.pgn",
     "Chapter16_Queen_against_pawn.pgn",
     "Chapter17_Stalemate_motifs.pgn",
-    "Chapter18_Forced_variations.pgn"
+    "Chapter18_Forced_variations.pgn",
+    "Chapter19_Combinations_involving_promotion.pgn",
+    "Chapter20_Weak_points.pgn",
+    "Chapter21_Pawn_combinations.pgn",
+    "Chapter22_The_wrong_bishop.pgn",
+    "Chapter23_Smothered_mate.pgn",
+    "Chapter24_Gambits.pgn"
 ]
 
 db_dir = "PGN Database/yusupov_fundamentals_1"

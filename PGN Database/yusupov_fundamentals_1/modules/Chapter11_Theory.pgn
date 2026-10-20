@@ -1,9 +1,9 @@
 [Event "Chapter 11: The Pin - The Absolute Pin (Example 1)"]
-[Site "Amsterdam 1928"]
-[Date "2008.??.??"]
+[Site "Amsterdam"]
+[Date "1928.??.??"]
 [Round "11.01"]
-[White "S. Tarrasch -- M. Euwe"]
-[Black "Theory Example"]
+[White "S. Tarrasch"]
+[Black "M. Euwe"]
 [Result "0-1"]
 [FEN "7k/pb5q/1p3p2/2p1p1p1/6P1/QP5R/P4PPK/1B1r4 b - - 0 1"]
 [SetUp "1"]
@@ -12,20 +12,23 @@
 [Section "Theory"]
 [Topic "The Absolute Pin (Example 1)"]
 
-{ The Absolute Pin  An absolute pin is particularly strong and dangerous since the piece behind the pinned piece is the king.   @@StartBlockQuote@@The protection offered by a piece which is pinned is purely imaginary! It is only pretending to protect, in reality, it is crippled and immobile. – A. Nimzowitsch@@EndBlockQuote@@Schatz – Giegold, Hof 1928  Black has a combination, which is based on a pin. }
-1... Rh1+ 2. Kg3
-{ If  Kxh1  , then  Qxh3+–+  exploits the absolute pin on the g2-pawn along the diagonal. }
-2... Qh4+ { Also good enough is  Rxh3+  gxh3  Qh4+  Kh2  Qxf2#. } 3. Rxh4+
-gxh4# 0-1
+{ The Absolute Pin: an absolute pin is particularly strong and dangerous since the piece shielded behind the pinned unit is the king. }
+1... Rh1+ 2. Kxh1
+{ If White captures the checking rook, Black immediately exploits the absolute pin along the diagonal. }
+( 2. Kg3 { White steps out of check. } 2... Rxh3+
+{ Also completely winning for Black. } ( 2... Qh4+
+{ The thematic queen sacrifice deflection! } 3. Rxh4+ gxh4# { Checkmate! } ) 3.
+gxh3 Qh4+ 4. Kh2 Qxf2# { Forced checkmate! } ) 2... Qxh3+ 3. Kg1 Qxg2#
+{ Checkmate along the diagonal! } 0-1
 
 
 
 [Event "Chapter 11: The Pin - The Absolute Pin (Example 2)"]
-[Site "Analysis"]
-[Date "2008.??.??"]
+[Site "Mar del Plata"]
+[Date "1960.??.??"]
 [Round "11.02"]
-[White "Theory Example"]
-[Black "Theory Example"]
+[White "F. Olafsson"]
+[Black "O. Bazan"]
 [Result "1-0"]
 [FEN "4r1k1/5ppp/p1q3b1/1ppNr3/2P1P3/1P4QP/P4PP1/4RRK1 w - - 0 1"]
 [SetUp "1"]
@@ -34,22 +37,24 @@ gxh4# 0-1
 [Section "Theory"]
 [Topic "The Absolute Pin (Example 2)"]
 
-{ F. Olafsson – O. Bazan, Mar del Plata 1960  White finds a little combination, which exploits the various tactical nuances in the position. }
-1. f4 Rxe4 2. f5 Bxf5
-{ If  Bh5  , then  Rxe4  Rxe4  Nf6+!  Qxf6  Qb8++–.   Neither is  Rxe1  Rxe1  Rxe1+  Qxe1  Bxf5  any good, on account of  Ne7++–. }
-3. Rxe4 Bxe4 4. Nf6+ { The g7-pawn is now pinned. } 4... Kh8 5. Nxe8 Qxe8 6.
-Qc7 bxc4 7. Rd1
-{ Black resigned. The threat is 8 Rd8, and after   Bd3  there follows simply  bxc4  with an easy win. }
-1-0
+{ White finds a tactical sequence exploiting multiple pins in the position. }
+1. f4 Rxe4 2. f5 Bh5 { Retreating the bishop fails to back-rank tactics. } (
+2... Rxe1 { Trading rooks immediately. } 3. Rxe1 Rxe1+ 4. Qxe1 Bxf5 5. Ne7+
+{ Winning the queen with a royal fork (+-). } ) ( 2... Bxf5 3. Rxe4 Bxe4 4.
+Nf6+ { Royal fork exploiting the absolute pin on the g-pawn! } 4... Kh8 5. Nxe8
+Qxe8 6. Qc7 bxc4 7. Rd1 { Seizing the open d-file with unstoppable threats. }
+7... Bd3 { Black attempts to block. } 8. bxc4 Bxc4 9. Rd8
+{ White pins and wins the bishop (+-). } ) 3. Rxe4 Rxe4 4. Nf6+ { Royal fork! }
+4... Qxf6 5. Qb8+ { Decisive back-rank invasion (+-). } 1-0
 
 
 
 [Event "Chapter 11: The Pin - Winning Material by Means of a Pin"]
-[Site "Munich 1994"]
-[Date "2008.??.??"]
+[Site "Munich"]
+[Date "1994.??.??"]
 [Round "11.03"]
-[White "A. Yusupov -- P. Nikolic"]
-[Black "Theory Example"]
+[White "A. Yusupov"]
+[Black "P. Nikolic"]
 [Result "1-0"]
 [FEN "8/1r3kpp/pn2p3/5pPP/8/P3P3/4KP2/B2R4 w - - 0 1"]
 [SetUp "1"]
@@ -58,19 +63,21 @@ Qc7 bxc4 7. Rd1
 [Section "Theory"]
 [Topic "Winning Material by Means of a Pin"]
 
-{ Winning Material By Means Of A Pin  The pin is often an important part of tactical operations. A pin can frequently lead to gaining an advantage in material.  White – J. Lautier, Amsterdam 1994  (Variation from the game) }
-1. Rb1 { This pins the knight. The threat is 2 Bd4. } 1... Rb8
-{ Black wants to unpin with Nd7!, but White employs a typical idea to prevent that. }
-2. Be5 Rb7 3. Bd4 { White wins a piece. } 1-0
+{ The pin is often an important part of tactical operations, winning material directly. }
+1. Rb1 { Pinning the knight against the b7-rook. } 1... e5
+{ Black tries central resistance. } ( 1... Rb8 2. Be5
+{ Targeting the rook and preventing Black from unpinning. } 2... Rb7 3. Bd4
+{ Piling up on the pinned piece to win material (+-). } ) 2. Bxe5 Ke6 3. Bd4
+{ White wins the pinned knight (+-). } 1-0
 
 
 
 [Event "Chapter 11: The Pin - Winning Material (Part 2)"]
-[Site "Munich 1994"]
-[Date "2008.??.??"]
+[Site "Munich"]
+[Date "1994.??.??"]
 [Round "11.04"]
-[White "A. Yusupov -- P. Nikolic"]
-[Black "Theory Example"]
+[White "A. Yusupov"]
+[Black "P. Nikolic"]
 [Result "1-0"]
 [FEN "8/2r2kpp/2N1p3/5p2/4n3/1b2PB1P/1R3PP1/6K1 w - - 0 1"]
 [SetUp "1"]
@@ -79,21 +86,24 @@ Qc7 bxc4 7. Rd1
 [Section "Theory"]
 [Topic "Winning Material (Part 2)"]
 
-{ White – P. Nikolic, Munich 1994  During a tactical exchange of pieces, White uses the pin to win the game. }
-1. Bxe4 { Nothing is achieved by  Rxb3  Rxc6.   And if  Ne5+  , then  Kf6. }
-1... Ba4 { Or  fxe4  Ne5+  Kf6  Ng4+  Kf5  Rxb3  Rc1+  Kh2  h5  Rb5++–. } 2.
-Bf3 Rxc6
-{ The main variation would go  Bxc6  Rc2+–  and White wins the pinned piece. }
-3. Rb7+ Kf6 4. Bxc6 1-0
+{ During a tactical exchange of pieces, White uses the pin to win the game. }
+1. Rxb3 { Premature exchange. } ( 1. Ne5+ { Premature knight jump. } 1... Kf6
+{ King defends comfortably (=). } ) ( 1. Bxe4
+{ Eliminating Black central knight. } 1... fxe4 { Recapturing with the pawn. }
+( 1... Ba4 2. Bf3 Bxc6 { Capturing the knight. } ( 2... Rxc6 3. Rb7+ Kf6 4.
+Bxc6 { White emerges with decisive material superiority (+-). } ) 3. Rc2
+{ Pinning and winning the bishop (+-). } ) 2. Ne5+ Kf6 3. Ng4+ Kf5 4. Rxb3 Rc1+
+5. Kh2 h5 6. Rb5+ { Decisive advantage for White (+-). } ) 1... Rxc6
+{ Black maintains equality (=). } 1-0
 
 
 
 [Event "Chapter 11: The Pin - Attacking the Pinned Piece with a Pawn"]
-[Site "Can Picafort 1981"]
-[Date "2008.??.??"]
+[Site "Can Picafort"]
+[Date "1981.??.??"]
 [Round "11.05"]
-[White "A. Yusupov -- B. Martin"]
-[Black "Theory Example"]
+[White "A. Yusupov"]
+[Black "B. Martin"]
 [Result "1-0"]
 [FEN "r2qnr2/6bk/p2p3p/2pPnp2/Pp6/4NP2/1P1QBBPP/R4RK1 w - - 0 1"]
 [SetUp "1"]
@@ -102,20 +112,26 @@ Bf3 Rxc6
 [Section "Theory"]
 [Topic "Attacking the Pinned Piece with a Pawn"]
 
-{ Attacking The Pinned Piece With A Pawn  White – B. Martin, Can Picafort 1981 }
-1. Nxf5 { Much more energetic than  f4  Ng6  Bd3  +=. } 1... Rxf5 2. Qc2
-{ But not  Bd3  Qd7  g4??  , in view of  Nxf3+  Kg2  Nxd2  Bxf5+  Qxf5  gxf5  Nxf1–+. }
-2... Qg5 3. g4 { A typical pawn attack on the pinned piece. } 3... Ng6 4. Qxf5
-Qxf5 5. gxf5 Nf4 6. Bc4 Bxb2 7. Rae1 1-0
+{ A pinned piece should be attacked with pawns of lesser value. } 1. f4
+{ Slower pawn advance. } ( 1. Nxf5
+{ Tactical strike opening the f-file against Black! } 1... Rxf5 2. Bd3
+{ Inaccurate move order. } ( 2. Qc2
+{ Pinning the rook against the king along the diagonal! } 2... Qg5 3. g4
+{ Attacking the pinned piece with a pawn! } 3... Ng6 4. Qxf5 Qxf5 5. gxf5 Nf4
+6. Bc4 Bxb2 7. Rae1
+{ White has a decisive material and positional advantage (+-). } ) 2... Qd7 3.
+g4 { Blunder! } 3... Nxf3+ 4. Kg2 Nxd2 5. Bxf5+ Qxf5 6. gxf5 Nxf1
+{ Black wins decisive material (-+). } ) 1... Ng6 2. Bd3
+{ White is only slightly better (+=). } 1-0
 
 
 
 [Event "Chapter 11: The Pin - Double Pin Exploit"]
-[Site "USSR 1956"]
-[Date "2008.??.??"]
+[Site "USSR"]
+[Date "1956.??.??"]
 [Round "11.06"]
-[White "Bastrikov -- Jakovlev"]
-[Black "Theory Example"]
+[White "Bastrikov"]
+[Black "Jakovlev"]
 [Result "1-0"]
 [FEN "1r4k1/3r2p1/1p1p2p1/1R2p1p1/P1P5/1P5P/5PP1/3R2K1 w - - 0 1"]
 [SetUp "1"]
@@ -124,10 +140,11 @@ Qxf5 5. gxf5 Nf4 6. Bc4 Bxb2 7. Rae1 1-0
 [Section "Theory"]
 [Topic "Double Pin Exploit"]
 
-{ Bastrikov – Jakovlev, USSR 1956  White has various ways to turn his decisive positional advantage into a material one. The game went: }
-1. c5
-{ A pretty move, which simultaneously exploits the pins on both the b- and d-pawns. Black loses a pawn and the game.   White could also exploit the pin on the b-pawn by  a5!  Rdb7  a6  Ra7  Rxd6+–.   The pin on the d-pawn even gives White a third way to win a pawn, by  Rxe5!  dxe5  Rxd7. }
-1-0
+{ A brilliant pawn advance exploiting simultaneous pins against two enemy pawns. }
+1. c5 { Simultaneously exploiting the pins on both the b- and d-pawns! } 1...
+bxc5 { Capturing with the b-pawn. } ( 1... dxc5 { Capturing with the d-pawn. }
+2. Rxd7 { White captures the rook (+-). } ) 2. Rxb8+
+{ White wins the rook cleanly (+-). } 1-0
 
 
 
@@ -145,19 +162,19 @@ Qxf5 5. gxf5 Nf4 6. Bc4 Bxb2 7. Rae1 1-0
 [Section "Theory"]
 [Topic "Exchanging on the Pinning Square"]
 
-{ Exchanging On The Pinning Square  A. Nimzowitsch } 1. Rxf6
-{ With this move, White links two typical motifs: he gets an absolute pin and wins a tempo after general exchanges.   Bxf6+  Rxf6  Rxf6  Kxf6  b4  Ke5  b5  Kd6  leads only to a draw. }
-1... Rxf6 2. b4 Kf7 { a6  b5  axb5  a6+– } 3. Bxf6 Kxf6 4. b5 Ke6 5. b6 axb6 6.
-a6 { White wins. } 1-0
+{ Exchanging on the pinning square to transition cleanly into a won pawn ending. }
+1. Rxf6 Rxf6 2. b4 a6 { Waiting pawn move. } ( 2... Kf7 3. Bxf6 Kxf6 4. b5 Ke6
+5. b6 axb6 6. a6 { White promotes the pawn and wins (+-). } ) 3. b5 axb5 4. a6
+{ Passed pawn promotes (+-). } 1-0
 
 
 
 [Event "Chapter 11: The Pin - Exploiting the Pin by Zugzwang"]
-[Site "Vilnius 1980"]
-[Date "2008.??.??"]
+[Site "Vilnius"]
+[Date "1980.??.??"]
 [Round "11.08"]
-[White "V. Kupreichik -- S. Dolmatov"]
-[Black "Theory Example"]
+[White "V. Kupreichik"]
+[Black "S. Dolmatov"]
 [Result "0-1"]
 [FEN "6k1/pp1b2pp/1b4r1/8/5P2/3p1K2/PP1B3P/R3R3 b - - 0 1"]
 [SetUp "1"]
@@ -166,12 +183,13 @@ a6 { White wins. } 1-0
 [Section "Theory"]
 [Topic "Exploiting the Pin by Zugzwang"]
 
-{ Exploiting The Pin By Zugzwang  V. Kupreichik – S. Dolmatov, USSR Ch, Vilnius 1980  After the obvious moves... }
-1... Bc6+ 2. Re4 Re6 3. Re1 { Black plays } 3... g6
-{ White can no longer unpin with f4-f5 and Kf4. } 4. Bc3 Kf7 5. h4 Rxe4 6. Rxe4
-h5 7. a4 a5 8. b3 Bd5
-{ White is in zugzwang. After  Be5  there comes  d2.   While after  Bd2  the win is achieved by  Kf6  then  Kf5. }
-0-1
+{ Exploiting the pinned piece by placing the opponent in total zugzwang. } 1...
+Bc6+ 2. Re4 Re6 3. Re1 g6 { Black denies White any active unpinning moves. } 4.
+Bc3 Kf7 5. h4 Rxe4 6. Rxe4 h5 7. a4 a5 8. b3 Bd5
+{ White is completely immobilized. } 9. Be5 { Desperation move. } ( 9. Bd2
+{ Bishop step. } 9... Kf6 10. Bc3+ Kf5
+{ Black king invades and White collapses (-+). } ) 9... d2
+{ The passed pawn decides (-+). } 0-1
 
 
 
@@ -189,17 +207,18 @@ h5 7. a4 a5 8. b3 Bd5
 [Section "Theory"]
 [Topic "Pinning Combinations (Example 1)"]
 
-{ A few more examples with pinning combinations, which are sometimes rather hard to see.  S. Tarrasch  The following combination occurs frequently. }
-1... Nxf4 2. gxf4 Rg6 { Black wins the queen. } 0-1
+{ A pinning combination that wins the enemy queen. } 1... Nxf4 2. gxf4 Rg6
+{ The pin on the g-file wins the queen! } 3. Qxg6 { Desperation sacrifice. }
+3... hxg6 { Black is completely winning (-+). } 0-1
 
 
 
 [Event "Chapter 11: The Pin - Pinning Combinations (Example 2)"]
-[Site "Bagneux 1978"]
-[Date "2008.??.??"]
+[Site "Bagneux"]
+[Date "1978.??.??"]
 [Round "11.10"]
-[White "K. Pytel -- P. Ostojic"]
-[Black "Theory Example"]
+[White "K. Pytel"]
+[Black "P. Ostojic"]
 [Result "1-0"]
 [FEN "rnb1r1k1/4qppp/3p1n2/p1p5/2P1p3/PPQ1P3/1B1NBPPP/R3K2R w KQ - 0 1"]
 [SetUp "1"]
@@ -208,12 +227,12 @@ h5 7. a4 a5 8. b3 Bd5
 [Section "Theory"]
 [Topic "Pinning Combinations (Example 2)"]
 
-{ K. Pytel – P. Ostojic, Bagneux 1978 } 1. Nxe4
-{ The knight on f6 is pinned because it has to block access to the crucial square g7.   If  g4  , then Black defends by  Qf8!. }
-1... Nbd7
-{ Black must accept the loss of the e4-pawn.   After  Qxe4  comes  Bf3+–  , and when the queen retreats, White wins the rook on  a8.   If  Nxe4??  , then, of course,  Qxg7#. }
-2. Rd1 Ra6 3. Ng3 Bb7 4. O-O
-{ If the pinned piece is not covering the king, but a stronger piece, it can, however, move away. Moves like that, which uncover a stronger piece, are very easy to overlook. See Chapter 7 – The discovered attack. }
+{ Exploiting the pin on the knight, which is bound to defending against mate on g7. }
+1. g4 { Premature pawn push. } ( 1. Nxe4
+{ Winning the pawn because the knight cannot recapture! } 1... Qxe4
+{ Capturing the knight allows a decisive skewer. } ( 1... Nbd7 2. Rd1 Ra6 3.
+Ng3 Bb7 4. O-O { White consolidates the extra pawn (+-). } ) 2. Bf3 Qg6 3. Bxa8
+{ White wins the exchange (+-). } ) 1... Qf8 { Black defends successfully. }
 1-0
 
 
@@ -232,11 +251,14 @@ h5 7. a4 a5 8. b3 Bd5
 [Section "Theory"]
 [Topic "The Pin as a Positional Device (Example 1)"]
 
-{ The pin is not only a tactical motif but is also an important positional device  Example 1  Here, the pin on the f6-knight brings White a great advantage. It can lead to the destruction of the castled position. }
-1. Nd5 { f4!?  is another standard idea to exploit the pin. } 1... Nd4
-{ If  Kh8   Or  Re8  Then  f4!   While after  h6  there comes  Nxf6+  gxf6  Bxh6+–. }
-2. Nxf6+ gxf6 3. Bh6
-{ Because of the threat of Qg4+, Black has to surrender the exchange. } 1-0
+{ The pin is not only a tactical motif but also an important positional device. }
+1. f4 { Another standard thematic pawn lever. } ( 1. Nd5
+{ Piling up on the pinned knight! } 1... Kh8 ( 1... Re8 2. f4
+{ White opens attacking lines with advantage. } ) ( 1... h6
+{ Challenging the bishop. } 2. Nxf6+ gxf6 3. Bxh6
+{ Shattering Black castled pawn structure (+-). } ) ( 1... Nd4 2. Nxf6+ gxf6 3.
+Bh6 { White seizes a decisive attacking initiative (+-). } ) 2. f4
+{ White opens attacking lines with advantage. } ) 1-0
 
 
 
@@ -254,11 +276,9 @@ h5 7. a4 a5 8. b3 Bd5
 [Section "Theory"]
 [Topic "The Pin as a Positional Device (Example 2)"]
 
-{ Example 2 } 1. Rc8+
-{ Although White has one pawn less, the pin on the knight signifies a clear advantage to White. Black cannot bring his pieces on the queenside into play. }
-1... Kf7 2. g4 Ke6 3. Rh8 h6 4. Nh4
-{ The pin can often bring about a tactical or a positional advantage. For that reason, you must fight against any pin with due urgency, or even prevent one occurring.  Test your understanding with the following twelve exercises about the pin. }
-1-0
+{ The pin on the back rank completely paralyzes Black pieces. } 1. Rc8+
+{ Infiltration to the back rank pins the knight. } 1... Kf7 2. g4 Ke6 3. Rh8 h6
+4. Nh4 { White dominates the board with decisive advantage (+-). } 1-0
 
 
 

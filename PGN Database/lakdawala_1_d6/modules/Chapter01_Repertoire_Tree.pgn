@@ -14,9 +14,9 @@
 
 REPERTOIRE CONCEPT: THE DREAM FRENCH WITHOUT A BAD BISHOP
 
-GM John Emms dubbed White's fourth-move knight development (Nf3) the 'Default line'. Players who have never heard of the Pribyl/Rat believe they are about to enter a standard Pirc and instinctively bang out Nf3. However, Black has no intention of entering Pirc territory!
+GM John Emms dubbed White's fourth-move knight development the 'Default line'. Players who have never heard of the Pribyl/Rat believe they are about to enter a standard Pirc and instinctively deploy their knight. However, Black has no intention of entering Pirc territory!
 
-Instead, Black plays the sneaky bishop development (Bg4!), with the devious plan: ...c6, ...e6, and ...d5! This switches the pawn structure to that of a dream French Defense, with the light-squared bishop actively posted outside the pawn chain, ready to be exchanged for White's f3-knight to induce structural imbalances.
+Instead, Black plays the sneaky bishop pin, with the devious plan of establishing a solid pawn barrier and central wedge. This switches the pawn structure to that of a dream French Defense, with the light-squared bishop actively posted outside the pawn chain, ready to be exchanged for White's knight to induce structural imbalances.
 
 Coach's Note: Every strong opening repertoire rests on three pillars: time (rapid piece mobilization), space (central control), and king safety. In the Default Variation, White's spatial superiority is often optical, as Black creates immovable central barriers and targets White's overextended center. [%csl Ge4,Gd4,Gg4][%cal Gc8g4,Ge7e6,Gd6d5] [%csl Ge4,Gd4,Gg4][%cal c8g4,e7e6,d6d5] }
 1. e4 { White establishes classical central occupation. [%cal e2e4] } 1... d6
@@ -26,7 +26,7 @@ Coach's Note: Every strong opening repertoire rests on three pillars: time (rapi
 3. Nc3
 { Natural defense of e4, but placing the knight where it blocks the c-pawn. [%cal b1c3] }
 3... c6
-{ The Pribyl/Rat hallmark. Controls d5 and b5, preparing ...Bg4, ...d5, and ...Qa5. [%csl Gd5,Gb5][%cal c7c6] }
+{ The Pribyl/Rat hallmark. Secures the queenside squares, preparing active bishop deployment and queenside expansion. [%csl Gd5,Gb5][%cal c7c6] }
 4. h3 { Preventing ...Bg4, but slowing down development. [%cal h2h3] } ( 4. f4
 { The Austrian Attack: White grabs maximum space. [%cal f2f4] } 4... Qa5
 { The sharp Pribyl counterpin, threatening ...Nxe4. [%csl Ge4][%cal d8a5] } ) (
@@ -44,10 +44,10 @@ Bd3
 { Deep Blue's move: developing but too passive to pressure Black. [%cal f1d3] }
 ( 6. g4 { White pushes forward with aggression. [%cal g2g4] } 6... Bg6
 { Retreating along the diagonal, eyeing e4. [%csl Ge4][%cal h5g6] } 7. Qe2 $1
-{ The most dangerous move in the chapter! Defending e4, vacating d1 for castling, and planning h4-h5. [%cal d1e2] }
+{ The most dangerous move in the chapter! Defending the central pawn, preparing queenside castling, and planning an aggressive kingside pawn march. [%cal d1e2] }
 7... e6 { Solidifying d5 and stopping White's central intrusion. [%cal e7e6] }
 8. h4
-{ The critical spearhead: White threatens h5 to trap Black's light-squared bishop! Black must choose between the forcing h-pawn advance to h5 or the fluid pawn push to h6. [%csl Gh5][%cal h3h4] }
+{ The critical spearhead: White threatens a pawn thrust to trap Black's light-squared bishop! Black must choose between the forcing kingside pawn thrust or the fluid defensive pawn step. [%csl Gh5][%cal h3h4] }
 8... h6
 { The fluid choice: Black preserves structural flexibility (Game 7). [%cal h7h6] }
 ( 8... h5 $1
@@ -55,7 +55,7 @@ Bd3
 9. g5
 { White locks the kingside, gaining immense space but forfeiting dynamic breaks. [%cal g4g5] }
 9... Nfd7
-{ The knight retreats, eyeing future jumps to b6 or f5, and supporting ...d5. [%cal f6d7] }
+{ The knight retreats, eyeing future outpost jumps and supporting the central breakthrough. [%cal f6d7] }
 10. Be3 { Developing. } 10... d5 $1
 { Captain Picard rule: 'The line must be drawn here! This far, no further!' Black takes his stand. [%cal d6d5] }
 ) 9. h5 { White chases the bishop. } 9... Bh7 { Tucking the bishop away. } 10.

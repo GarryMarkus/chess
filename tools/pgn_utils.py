@@ -170,18 +170,17 @@ def process_lichess_exercises(json_path, chapter_num, chapter_title, annotator="
         init_csl, init_cal = deduce_lichess_arrows(fen, uci_moves, themes)
         
         headers = {
-            "Event": f"Chapter {chapter_num:02d}: {chapter_title} - Lichess Exercise {idx:02d}",
+            "Event": f"{chapter_title} - Practice {idx:02d}",
             "Site": "https://lichess.org/training/" + puzzle_id,
             "Date": "2026.10.11",
-            "Round": f"{chapter_num}.{idx + 50}",
+            "Round": f"{chapter_num}.{idx + 50:02d}",
             "White": f"{to_move} to move",
             "Black": f"Puzzle #{puzzle_id}",
             "Result": "*",
             "FEN": fen,
             "SetUp": "1",
             "Annotator": annotator,
-            "Chapter": str(chapter_num),
-            "Section": "Lichess Exercises",
+            "Section": "Practice",
             "PuzzleId": puzzle_id,
             "PuzzleRating": str(rating),
             "Difficulty": stars,
@@ -189,11 +188,12 @@ def process_lichess_exercises(json_path, chapter_num, chapter_title, annotator="
         }
         
         root_comment = (
-            f"Lichess Tactical Exercise #{idx}\n\n"
+            f"PRACTICE EXERCISE #{idx:02d}\n"
+            f"Position given as a starting diagram.\n\n"
+            f"{to_move} to move and win.\n\n"
             f"Puzzle ID: {puzzle_id}\n"
             f"Difficulty Rating: {rating} ({stars})\n"
             f"Themes: {themes}\n"
-            f"To Move: {to_move}\n\n"
             f"Objective: Find the forced tactical sequence!"
         )
         
@@ -233,26 +233,72 @@ def process_lichess_exercises(json_path, chapter_num, chapter_title, annotator="
 
 def check_unparsed_moves_in_comments(game):
     """
-    Scans a chess.pgn.Game node tree for comments containing unparsed chess moves
-    (e.g., '1...Rd7', '2.Rg5+', 'a) 1...Rf8', '1.e4 e5').
-    Returns a list of warnings with (path, event, round, matches, snippet).
+    Scans a chess.pgn.Game node tree for comments containing unparsed chess moves,
+    bare SAN sequences, trapped resignation refutations, or encoding corruptions.
+    Returns a list of warnings with (path, event, round, matches, snippet, type).
     """
     warnings = []
-    # Pattern detects '1.e4', '1...Rd7', 'a) 1...Rf8', '2.Rg5+'
-    move_pattern = re.compile(r'(?:[a-dA-D]\)\s*)?\b\d+\s*(?:\.{1,3})\s*[a-hKQRNB][a-hx1-8\+#=]*')
     
+    # 1. Numbered moves e.g. '1.e4', '1...Rd7', 'a) 1...Rf8', '2.Rg5+'
+    pat_num_move = re.compile(r'(?:[a-dA-D]\)\s*)?\b\d+\s*(?:\.{1,3})\s*[a-hKQRNB][a-zA-Z0-9\+#=]*')
+    # 2. Standalone SAN moves
+    pat_san_token = re.compile(r'\b(?:\d+\s*\.{1,3}\s*)?(?:[KQRNB][a-h1-8]?[a-h][1-8]|[KQRNB]x[a-h][1-8]|[a-h]x[a-h][1-8]|O-O-O|O-O|[a-h][1-8](?:=[QRNB])?)[+#]?(?:[\?!]{1,2})?\b')
+    # 3. Resignation lines and refutations in comments
+    pat_resigned_view = re.compile(r'(?:resigned|account of|in view of|better is|instead of|only move is)\s+[:\w\s\.\+#\-=]+', re.IGNORECASE)
+
     def scan_node(node, path="root"):
         if node.comment:
-            clean_comm = re.sub(r'\[%(?:csl|cal)[^\]]*\]', '', node.comment)
-            matches = move_pattern.findall(clean_comm)
-            if matches:
+            clean_comm = re.sub(r'\[%(?:csl|cal)[^\]]*\]', '', node.comment).strip()
+
+            # Check encoding corruption
+            if '\ufffd' in clean_comm:
                 warnings.append({
                     "path": path,
                     "event": node.game().headers.get("Event", "Unknown"),
                     "round": node.game().headers.get("Round", ""),
-                    "matches": matches,
+                    "type": "ENCODING_ERROR",
+                    "matches": ["\\ufffd"],
                     "snippet": clean_comm[:120].strip()
                 })
+
+            # Check numbered moves (excluding 4-digit years like 1956. or points like 4.5)
+            num_matches = pat_num_move.findall(clean_comm)
+            num_real = [m for m in num_matches if not re.match(r'^\d{4}\.$', m) and not re.match(r'^\d+\.\d+$', m)]
+            if num_real:
+                warnings.append({
+                    "path": path,
+                    "event": node.game().headers.get("Event", "Unknown"),
+                    "round": node.game().headers.get("Round", ""),
+                    "type": "NUMBERED_MOVE_IN_COMMENT",
+                    "matches": num_real,
+                    "snippet": clean_comm[:120].strip()
+                })
+
+            # Check resignation / unbranched variations
+            for r_match in pat_resigned_view.findall(clean_comm):
+                sans = pat_san_token.findall(r_match)
+                if len(sans) >= 1:
+                    warnings.append({
+                        "path": path,
+                        "event": node.game().headers.get("Event", "Unknown"),
+                        "round": node.game().headers.get("Round", ""),
+                        "type": "UNBRANCHED_VARIATION_IN_COMMENT",
+                        "matches": sans,
+                        "snippet": r_match[:120].strip()
+                    })
+
+            # Check bare multi-SAN lines (indicating a stripped variation)
+            all_sans = pat_san_token.findall(clean_comm)
+            if len(all_sans) >= 3 and not num_real:
+                warnings.append({
+                    "path": path,
+                    "event": node.game().headers.get("Event", "Unknown"),
+                    "round": node.game().headers.get("Round", ""),
+                    "type": "BARE_SAN_SEQUENCE_IN_COMMENT",
+                    "matches": all_sans,
+                    "snippet": clean_comm[:120].strip()
+                })
+
         for var in node.variations:
             san = node.board().san(var.move) if hasattr(node, 'board') else str(var.move)
             scan_node(var, f"{path} -> {san}" if path != "root" else san)

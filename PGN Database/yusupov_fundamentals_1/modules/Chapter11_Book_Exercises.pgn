@@ -12,9 +12,10 @@
 [Section "Book Exercises"]
 [Topic "Exercise 11-1"]
 
-{ one. Bondarevsky – M. Botvinnik, Leningrad 1941  (Variation from the game) }
+{ Exercise 11-1 (1 point). Black to move. Find the tactic exploiting the pin on the central pawn! }
 1... Ne5
-{ 1 point   Black utilizes the pin on the d4-pawn and wins the exchange. } 0-1
+{ 1 point. Black utilizes the pin on the d-pawn to win the exchange (-+). } 2.
+Rxf6 Nf3+ 3. R1xf3 { Black remains comfortably ahead in material (-+). } 0-1
 
 
 
@@ -32,9 +33,11 @@
 [Section "Book Exercises"]
 [Topic "Exercise 11-2"]
 
+{ Exercise 11-2 (1 point). White to move. Defend against the double rook threats! }
 1. Bc3
-{ =  (1 point)   Black cannot unpin the rook on d4. After Rd8 the white bishop will simply remain on the a1-c3 diagonal. All that Black can do is surrender the rook, but then the ending of rook against bishop is objectively drawn. }
-1/2-1/2
+{ 1 point. Black cannot safely unpin the rook. If the rook moves along the d-file, the bishop stays on the long diagonal (=). }
+1... Rd8 { Attempting to escape. } 2. Bb2
+{ Bishop stays on the long diagonal to hold the draw (=). } 1/2-1/2
 
 
 
@@ -52,8 +55,10 @@
 [Section "Book Exercises"]
 [Topic "Exercise 11-3"]
 
-{ V. Mikenas – L. Aronin, USSR Ch, Moscow 1957 } 1... Rd8
-{ -+  (1 point)   Exploiting the pin on the diagonal. White resigned, in view of  Qxf5  Rxd1#. }
+{ Exercise 11-3 (1 point). Black to move. Find the winning deflection! } 1...
+Rd8
+{ 1 point. Exploiting the pin on the queen along the d-file! White resigned facing back-rank mate. }
+2. Qxf5 { Greedy queen capture. } 2... Rxd1# { Checkmate on the back rank! }
 0-1
 
 
@@ -72,8 +77,9 @@
 [Section "Book Exercises"]
 [Topic "Exercise 11-4"]
 
-{ L. Kubbel, 1921 } 1. Rd3 { =  (2 points)  White has a stalemate defence. }
-1... Qxd3 { Stalemate. } 1/2-1/2
+{ Exercise 11-4 (2 points). White to move. Find the remarkable stalemate defense! }
+1. Rd3 { 2 points. Sacrificing the rook with an absolute pin on the queen! }
+1... Qxd3 { Stalemate! The white king has no legal moves (1/2-1/2). } 1/2-1/2
 
 
 
@@ -91,8 +97,9 @@
 [Section "Book Exercises"]
 [Topic "Exercise 11-5"]
 
-{ A. Kotov – M. Botvinnik, USSR Ch, Leningrad 1939 } 1... Qxg2+ 2. Qxg2 Rxe2
-{ 2 points } 0-1
+{ Exercise 11-5 (2 points). Black to move. Find the combination that wins material! }
+1... Qxg2+ { 2 points. Queen sacrifice deflecting White into an absolute pin! }
+2. Qxg2 Rxe2 { Winning the rook while pinning the queen (-+). } 0-1
 
 
 
@@ -110,8 +117,10 @@
 [Section "Book Exercises"]
 [Topic "Exercise 11-6"]
 
-{ A. Troitzky, 1930 } 1. Be5+ f6 2. Qg5
-{ +-  (2 points)   A very pretty cross-pinning motif. } 1-0
+{ Exercise 11-6 (2 points). White to move. Set up the cross-pin! } 1. Be5+
+{ Forcing Black pawn forward. } 1... f6 2. Qg5
+{ 2 points. A picturesque cross-pin completely immobilizing the f-pawn and winning the queen (+-). }
+1-0
 
 
 
@@ -129,9 +138,10 @@
 [Section "Book Exercises"]
 [Topic "Exercise 11-7"]
 
-{ H. Mattison, 1930 } 1. Kh2
-{ 2 points   But not  Bf4?  , on account of  d2  Bxd2  stalemate.  White now wins the g6-rook, due to zugzwang. }
-1... d2 2. Bxd2 { ⨀ } 2... Kh4 3. Bxg6 1-0
+{ Exercise 11-7 (2 points). White to move. Put Black in zugzwang without allowing stalemate! }
+1. Bf4 { Blunder allowing stalemate! } ( 1. Kh2
+{ 2 points. A quiet zugzwang waiting move! } 1... d2 2. Bxd2 Kh4 3. Bxg6
+{ White wins cleanly (+-). } ) 1... d2 2. Bxd2 { Stalemate! (1/2-1/2). } 1-0
 
 
 
@@ -149,9 +159,9 @@
 [Section "Book Exercises"]
 [Topic "Exercise 11-8"]
 
-{ C. Van den Berg – E. Eliskases, Hoogovens Beverwijk 1959  (Variation from the game) }
-1. Rxf6 Qxf6 2. d6+ { +-  (2 points)   Deflection is used to exploit the pin. }
-1-0
+{ Exercise 11-8 (2 points). White to move. Exploit the pin on the f6-pawn! } 1.
+Rxf6 { Shattering the defense. } 1... Qxf6 2. d6+
+{ 2 points. Deflection fork exploiting the pin on the diagonal (+-). } 1-0
 
 
 
@@ -169,10 +179,10 @@
 [Section "Book Exercises"]
 [Topic "Exercise 11-9"]
 
-{ M. Makogonov – V. Chekhover, Tbilisi 1937 } 1... Rf8
-{ 1 point   This pins the white queen on the f-file. } 2. Rd8 { □ } 2... Qh4+
-{ -+  (1 point)   This way Black exploits the absolute pin, next comes Qxf6. }
-0-1
+{ Exercise 11-9 (2 points). Black to move. Pin and win White queen! } 1... Rf8
+{ 1 point. Pinning the queen on the f-file. } 2. Rd8 Qh4+
+{ 1 point. Decisive intermediate check before capturing the pinned queen (-+). }
+3. Kg1 Qxf6 { Black captures the queen and wins (-+). } 0-1
 
 
 
@@ -190,10 +200,11 @@
 [Section "Book Exercises"]
 [Topic "Exercise 11-10"]
 
-{ White – G. Sax, Vrbas 1980 } 1. Bd2
-{ 2 points   White pins the knight. Black cannot avoid losing material. } 1...
-Qb6 { If  Qa3  , then  Rc3  Qxa2  Bc4  Qb2   Or  Qa5  Rb3+–  Rb3+–. } 2. Rb2
-{ Black resigned in view of   a5  a3  (attacking the pinned piece with a pawn)  Bxd4  Rb1+– }
+{ Exercise 11-10 (2 points). White to move. Pin and trap the black knight! } 1.
+Bd2 { 2 points. Pinning the knight against the queen. } 1... Qa3 ( 1... Qb6 2.
+Rb2 { The knight is completely trapped. } 2... a5 3. a3 Bxd4 4. Rb1
+{ White wins decisive material (+-). } ) 2. Rc3 Qxa2 3. Bc4 Qa5 ( 3... Qb2 4.
+Rb3 { Trapping the queen (+-). } ) 4. Rb3 { Winning the pinned piece (+-). }
 1-0
 
 
@@ -212,11 +223,12 @@ Qb6 { If  Qa3  , then  Rc3  Qxa2  Bc4  Qb2   Or  Qa5  Rb3+–  Rb3+–. } 2. Rb2
 [Section "Book Exercises"]
 [Topic "Exercise 11-11"]
 
-{ J. Capablanca – A. Alekhine, World Ch, Buenos Aires  (1)  1927 } 1... Nxc2
-{ 2 points   Black wins a pawn by a combination which exploits the weakness of the back rank.  A participant in the distance learning programme – David Uhlmann – found another solution here:   a5!  (also 2 points)  a3  Or   c3  a4  Qd1  Nxa2  Ra1  Bxf4–+   If  Nd3  , then  a4–+  a4  Qc3  Na2–+  winning the exchange. }
-2. Rxc2 { Or  Qxc2  Qxc2  Rxc2  Bxf4–+. } 2... Qxf4
-{ The bishop on e3 is pinned, because of the possibility of a back rank mate! }
-3. g3 Qf5 0-1
+{ Exercise 11-11 (2 points). Black to move. Find the combination exploiting the back rank! }
+1... Nxc2
+{ 2 points. Exploiting the absolute back-rank weakness to win a pawn. } 2. Qxc2
+( 2. Rxc2 Qxf4 { The bishop is pinned due to the back-rank mate! } 3. g3 Qf5
+{ Black remains a pawn ahead with a winning position (-+). } ) 2... Qxc2 3.
+Rxc2 Bxf4 { Black wins a clean piece (-+). } 0-1
 
 
 
@@ -234,10 +246,13 @@ Qb6 { If  Qa3  , then  Rc3  Qxa2  Bc4  Qb2   Or  Qa5  Rb3+–  Rb3+–. } 2. Rb2
 [Section "Book Exercises"]
 [Topic "Exercise 11-12"]
 
-{ A. Kotov – R. Kholmov, Moscow 1971 } 1. Qb5
-{ 2 points   But not  Bxc5  Rxc5  Qd4  , due to  Rc7  and Black successfully unpins. }
-1... Rxc2 { If  Rxb5  , then  Rxc8+  Kf7  Bxa7+–. } 2. Bxa7 Rxa2 3. Bc5 h6 4.
-h4 1-0
+{ Exercise 11-12 (2 points). White to move. Exploit the pinned rook! } 1. Bxc5
+{ Premature capture. } ( 1. Qb5
+{ 2 points. Beautiful queen sacrifice deflecting the defenders! } 1... Rxb5 (
+1... Rxc2 2. Bxa7 Rxa2 3. Bc5 h6 4. h4
+{ White emerges with decisive material superiority (+-). } ) 2. Rxc8+ Kf7 3.
+Bxa7 { White wins a rook (+-). } ) 1... Rxc5 2. Qd4 Rc7
+{ Black successfully unpins. } 1-0
 
 
 

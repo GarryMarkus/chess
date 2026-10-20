@@ -12,13 +12,16 @@
 [Section "Book Exercises"]
 [Topic "Exercise 13-1"]
 
-{ J. Capablanca – V. Ragozin, Moscow 1936 } 1. Nc3
-{ 2 points    The pawns on the queenside are ready to advance. There is also the threat of Ne4+. – M.Dvoretsky  Only 1 point for   g4  or 1 h4. It is more logical to act on the queenside, since White has an extra pawn there. }
-1... f5 2. b5 Ra8
-{ If  Rxa3  , then  Ne4+  fxe4  Rxa3  Bxb5  Rg3  c5+  Kxe4  Bc6+  Kd3+–. } 3.
-Kc4
-{ The immediate  a4  is not so good, on account of  Be6!  and the white king cannot support a further advance of the pawns on the queenside. }
-3... Be6+ 4. Kb4 c5+ 5. bxc6 Bg8 6. Nb5+ Kxc6 { See Ex. 13- } 1-0
+{ Exercise 13-1 (2 points). White to move. Activate the queenside pawn majority! }
+1. Nc3
+{ 2 points. Centralizing the knight and activating the queenside pawn majority. }
+( 1. g4
+{ 1 point. Playable on the kingside, but advancing on the queenside is more logical. }
+) ( 1. h4 { 1 point. Less focused than centralizing. } ) 1... f5 2. b5 Rxa3 (
+2... Ra8 3. a4 ( 3. Kc4 Be6+ 4. Kb4 c5+ 5. bxc6 Bg8 6. Nb5+ Kxc6
+{ White retains a dominating advantage (+-). } ) 3... Be6
+{ Black coordinates defensively. } ) 3. Ne4+ fxe4 4. Rxa3 Bxb5 5. Rg3 c5+ 6.
+Kxe4 Bc6+ 7. Kd3 { White wins decisive material (+-). } 1-0
 
 
 
@@ -36,11 +39,15 @@ Kc4
 [Section "Book Exercises"]
 [Topic "Exercise 13-2"]
 
-{ M. Glienke – White, German Ch, Bremen 1998 } 1... d3+
-{ 1 point  Transition to a won pawn ending. After   Rg1  or Rb1, White can reply  Kd3. }
-2. Kxd1 dxc2+ 3. Kxc2 Ke4 4. Kd2 Kf3 5. Ke1 f4 { -+  (1 point) } 6. gxf4 Kxf4
-7. Ke2 Kg4 8. Ke3 Kxh4 9. Kf4 Kh3 10. Kg5 Kg2 11. f4 Kg3 12. Kxg6 Kxf4 13. Kxh5
-Ke3 14. Kg5 Kd3 15. Kf5 Kc3 16. Ke5 b4 17. Kd5 Kb2 0-1
+{ Exercise 13-2 (2 points). Black to move. Force a winning pawn endgame! } 1...
+d3+
+{ 1 point. Forcing a liquidation into a trivially won king-and-pawn ending (-+). }
+( 1... Rg1 2. Kd3 { White centralizes the king and resists. } ) ( 1... Rb1 2.
+Kd3 { White's king reaches the center. } ) 2. Kxd1 dxc2+ 3. Kxc2 Ke4 4. Kd2 Kf3
+5. Ke1 f4 { 1 point. Breaching White's pawn structure (-+). } 6. gxf4 Kxf4 7.
+Ke2 Kg4 8. Ke3 Kxh4 9. Kf4 Kh3 10. Kg5 Kg2 11. f4 Kg3 12. Kxg6 Kxf4 13. Kxh5
+Ke3 14. Kg5 Kd3 15. Kf5 Kc3 16. Ke5 b4 17. Kd5 Kb2
+{ Black easily collects the remaining pawns and wins (-+). } 0-1
 
 
 
@@ -58,9 +65,14 @@ Ke3 14. Kg5 Kd3 15. Kf5 Kc3 16. Ke5 b4 17. Kd5 Kb2 0-1
 [Section "Book Exercises"]
 [Topic "Exercise 13-3"]
 
-{ White – N. Short, Linares 1992 } 1. Nh4
-{ +-  (2 points)   Forcing the correct exchange. White now wins easily:   A.  Rxe5  Kxe5  g5   Kh7  Kf5  Kg8  Kg6  Kf8  Nf5+–  Nf3  Kg7  Kf5  Kf7  g4  Kg7  Nd4   Or  Nxg5+–  Kf7  Ne2  Kg7  Ng3  Kf7  Nh5+–   B.  g5+  Kg4+– }
-1-0
+{ Exercise 13-3 (2 points). White to move. Force the correct piece exchange! }
+1. Nh4
+{ 2 points. Forcing an advantageous exchange of pieces while retaining the winning pawns (+-). }
+1... g5+ ( 1... Rxe5 2. Kxe5 Kh7 ( 2... g5 3. Nf3 Kg7 4. Kf5 Kf7 5. g4 Kg7 6.
+Nxg5 { Winning the pawn directly (+-). } ( 6. Nd4 Kf7 7. Ne2 Kg7 8. Ng3 Kf7 9.
+Nh5 { White completely dominates the board (+-). } ) ) 3. Kf5 Kg8 4. Kg6 Kf8 5.
+Nf5 { White wins easily (+-). } ) 2. Kg4
+{ White's king steps forward with a decisive win (+-). } 1-0
 
 
 
@@ -78,8 +90,10 @@ Ke3 14. Kg5 Kd3 15. Kf5 Kc3 16. Ke5 b4 17. Kd5 Kb2 0-1
 [Section "Book Exercises"]
 [Topic "Exercise 13-4"]
 
-{ White – N. Short, Dubai Olympiad 1986 } 1. Qh6
-{ 1 point   Black cannot fend off White's threats. } 1-0
+{ Exercise 13-4 (1 point). White to move. Find the paralyzing queen move! } 1.
+Qh6
+{ 1 point. Complete paralysis of Black's pieces leaves them helpless against dual threats (+-). }
+1-0
 
 
 
@@ -97,11 +111,14 @@ Ke3 14. Kg5 Kd3 15. Kf5 Kc3 16. Ke5 b4 17. Kd5 Kb2 0-1
 [Section "Book Exercises"]
 [Topic "Exercise 13-5"]
 
-{ Zhuravlev } 1. Qd4+ Kg8 2. Qd5+
-{ 2 points   Returning part of the material, in order to stifle the counterplay and simplify the game, is the best practical decision. Computers are reluctant to return material, but for humans simplicity is king! }
-2... Qxd5 3. cxd5 Bxd5 4. b4 Kf8 5. b5 Ke7 6. b6 Ke6
-{ Kd6  Rd1!  Kc6  Rxd5!+– } 7. Rc7 h6 { Kd6  Rxh7  Kc6  b7+– } 8. b7 Bxb7 9.
-Rxb7 Ke5 10. Rb6 g5 11. Rxh6 gxh4 12. Rxh4 1-0
+{ Exercise 13-5 (2 points). White to move. Return material to stifle counterplay! }
+1. Qd4+ Kg8 2. Qd5+
+{ 2 points. Returning material to simplify into an easily converted endgame (+-). }
+2... Qxd5 3. cxd5 Bxd5 4. b4 Kf8 5. b5 Ke7 6. b6 Kd6 ( 6... Ke6 7. Rc7 Kd6 (
+7... h6 8. b7 Bxb7 9. Rxb7 Ke5 10. Rb6 g5 11. Rxh6 gxh4 12. Rxh4
+{ White wins with an extra rook (+-). } ) 8. Rxh7 Kc6 9. b7
+{ The passed pawn queens (+-). } ) 7. Rd1 Kc6 8. Rxd5
+{ Decisive pin tactic winning the piece (+-). } 1-0
 
 
 
@@ -119,12 +136,12 @@ Rxb7 Ke5 10. Rb6 g5 11. Rxh6 gxh4 12. Rxh4 1-0
 [Section "Book Exercises"]
 [Topic "Exercise 13-6"]
 
-{ J. Capablanca – V. Ragozin, Moscow 1936 } 1. Rd3
-{ 2 points    This should be noted: White does not push his passed pawn, but turns to attack his opponent's kingside pawns. This corresponds totally to an important principle of exploiting an advantage – the principle of two weaknesses. – M. Dvoretsky }
-1... g5 2. Rd6+ Kb7 3. fxg5
-{ Rxh6  is less precise, due to  gxf4  followed by ...Bd5.  J.Capablanca } 3...
-hxg5 4. Rg6 Rf8 5. Rxg5
-{ White has won a second pawn and went on to win the game. } 1-0
+{ Exercise 13-6 (2 points). White to move. Apply the principle of two weaknesses! }
+1. Rd3
+{ 2 points. Invoking the principle of two weaknesses by attacking the kingside pawns (+-). }
+1... g5 2. Rd6+ Kb7 3. Rxh6 ( 3. fxg5 hxg5 4. Rg6 Rf8 5. Rxg5
+{ White wins a second pawn and converts easily (+-). } ) 3... gxf4 4. Rf6
+{ Less precise than the game continuation. } 1-0
 
 
 
@@ -142,11 +159,11 @@ hxg5 4. Rg6 Rf8 5. Rxg5
 [Section "Book Exercises"]
 [Topic "Exercise 13-7"]
 
-{ White – G. Timoschenko, USSR Ch 1st League, Ashkhabad 1978 } 1. Qd7
-{ 1 point   The simplification of the position by the exchange of queens is the simplest way to victory. }
+{ Exercise 13-7 (1 point). White to move. Force the winning simplification! }
+1. Qd7 { 1 point. Forcing a queen trade into a completely won ending (+-). }
 1... Kb6 2. Qxc7+ Kxc7 3. Kf1 Ba5 4. Ke2 Kc6 5. Ne4 Bd8 6. f4 h6 7. g4 Kd5 8.
 Ng3 Bf6 9. Kf3 Ke6 10. Ke4 Bc3 11. Nf5 h5 12. gxh5 Kf6 13. Ne3 Kg7 14. Ng4 Ba5
-15. f5 1-0
+15. f5 { White's kingside pawns advance decisively (+-). } 1-0
 
 
 
@@ -164,9 +181,13 @@ Ng3 Bf6 9. Kf3 Ke6 10. Ke4 Bc3 11. Nf5 h5 12. gxh5 Kf6 13. Ne3 Kg7 14. Ng4 Ba5
 [Section "Book Exercises"]
 [Topic "Exercise 13-8"]
 
-{ B. Smith – White, US Open, Cherry Hill 2002 } 1... Nxf4+
-{ -+  (2 points)  After   Kg4  there follows  Kd2  and Black has not achieved much  (only 1 point for this move)  .   Rb3+  Rxb3  axb3  Nxf7  gives White good drawing chances, since there are very few pawns left. In fact, Black has a forced win. }
-2. gxf4 Rxf4 { White resigned, in view of  Nh3  Rf3++–. } 0-1
+{ Exercise 13-8 (2 points). Black to move. Find the decisive knight sacrifice! }
+1... Nxf4+
+{ 2 points. Decisive knight sacrifice winning the rook endgame (-+). } ( 1...
+Kg4 2. Kd2 { 1 point. Less forceful, allowing White to reorganize. } ) ( 1...
+Rb3+ 2. Rxb3 axb3 3. Nxf7
+{ White retains defensive drawing chances due to reduced material. } ) 2. gxf4
+Rxf4 3. Nh3 Rf3+ 4. Ke2 Rxh3 { Black remains a clear rook ahead (-+). } 0-1
 
 
 
@@ -184,11 +205,15 @@ Ng3 Bf6 9. Kf3 Ke6 10. Ke4 Bc3 11. Nf5 h5 12. gxh5 Kf6 13. Ne3 Kg7 14. Ng4 Ba5
 [Section "Book Exercises"]
 [Topic "Exercise 13-9"]
 
-{ D. Pirrot – White, German Ch, Saarbrücken 2002 } 1... Rh3+
-{ 2 points   The exchange of rooks gets rid of any counterplay.   Only 1 point for  Rg3  , after that the exchange of rooks is not so forcing. }
-2. Kg2 Rg3+ 3. Kh1 Rxg1+ 4. Kxg1 Kh6 5. b5 Bxe5 6. b6
-{ Or  Kg2  Ne4  Re7  Ng5  b6  Kxh5  b7  h3+  Kg1  Kg4  Re8  d4  b8QBxb8  Rxb8  e5–+. }
-6... Bd4+ 7. Kg2 Bxb6 8. Rf6+ Kxh5 9. Rxe6 Nc4 { White resigned. } 0-1
+{ Exercise 13-9 (2 points). Black to move. Eliminate counterplay through forced trades! }
+1... Rh3+
+{ 2 points. Forcing the exchange of rooks to extinguish all counterplay (-+). }
+( 1... Rg3 2. Rxg3 { 1 point. Less forcing than checking the king. } ) 2. Kg2
+Rg3+ 3. Kh1 Rxg1+ 4. Kxg1 Kh6 5. b5 Bxe5 6. Kg2 ( 6. b6 Bd4+ 7. Kg2 Bxb6 8.
+Rf6+ Kxh5 9. Rxe6 Nc4
+{ Black secures a decisive knight and passed pawns (-+). } ) 6... Ne4 7. Re7
+Ng5 8. b6 Kxh5 9. b7 h3+ 10. Kg1 Kg4 11. Re8 d4 12. b8=Q Bxb8 13. Rxb8 e5
+{ Black wins easily with connected passed pawns (-+). } 0-1
 
 
 
@@ -206,9 +231,12 @@ Ng3 Bf6 9. Kf3 Ke6 10. Ke4 Bc3 11. Nf5 h5 12. gxh5 Kf6 13. Ne3 Kg7 14. Ng4 Ba5
 [Section "Book Exercises"]
 [Topic "Exercise 13-10"]
 
-{ White – one. Nemet, Swiss Team Ch 2001 } 1. Qg6+
-{ Just as good is   Qf7+  Kh8  Qh5++–.  (1 point) } 1... Kh8 2. Qh5+
-{ 1 point } 2... Qxh5+ 3. Nxh5 Bd4 4. f6 { +- } 1-0
+{ Exercise 13-10 (2 points). White to move. Force the queen exchange! } 1. Qg6+
+{ 1 point. Forcing the trade of queens (+-). } ( 1. Qf7+
+{ 1 point. Equally decisive transposition. } 1... Kh8 2. Qh5+
+{ Transposing to the queen exchange (+-). } ) 1... Kh8 2. Qh5+ { 1 point. }
+2... Qxh5+ 3. Nxh5 Bd4 4. f6 { White's advanced pawn guarantees victory (+-). }
+1-0
 
 
 
@@ -226,11 +254,14 @@ Ng3 Bf6 9. Kf3 Ke6 10. Ke4 Bc3 11. Nf5 h5 12. gxh5 Kf6 13. Ne3 Kg7 14. Ng4 Ba5
 [Section "Book Exercises"]
 [Topic "Exercise 13-11"]
 
-{ White – E. Lobron, Stockholm 2003 } 1. b5
-{ 1 point   Re4  is bad, due to  axb4  axb4  Nxb4!. } 1... Rc3
-{ Or  Rc7  Bb1!  Nxe1  Rxc7  Bxb5  Rc3!+–. } 2. Bb1
-{ +- Take 1 point if you saw this idea here or after other black rook moves.   The move  Re2  is not so good, because of  Nd4!.   Black resigned, on account of  Nxe1  Rxc3  Bxb5  Re3+–. }
-1-0
+{ Exercise 13-11 (1 point). White to move. Dislodge the rook and trap the knight! }
+1. Re4 { Premature move allowing counterplay. } ( 1. b5
+{ 1 point. Driving the black rook away from its active outpost (+-). } 1... Rc7
+( 1... Rc3 2. Re2 ( 2. Bb1 { Trapping the knight against the back rank (+-). }
+2... Nxe1 3. Rxc3 Bxb5 4. Re3 { White wins a clean minor piece (+-). } ) 2...
+Nd4 { Black finds tactical counterplay. } ) 2. Bb1 Nxe1 3. Rxc7 Bxb5 4. Rc3
+{ White wins a piece (+-). } ) 1... axb4 2. axb4 Nxb4
+{ Black wins back material. } 1-0
 
 
 
@@ -248,11 +279,13 @@ Ng3 Bf6 9. Kf3 Ke6 10. Ke4 Bc3 11. Nf5 h5 12. gxh5 Kf6 13. Ne3 Kg7 14. Ng4 Ba5
 [Section "Book Exercises"]
 [Topic "Exercise 13-12"]
 
-{ S. Djuric – White, Sarajevo 1984 } 1... Rh8
-{ 1 point   The threat is Bf2+. Black must play for mate.   Rh7  (or h6, h5, h4)  is equally good. }
-2. Rb2 Re8
-{ 1 point   Ra8–+  would be just as strong.   White resigned, in view of  Rb1  Bf2+  Kf1  Rh8–+  and then  Rh1#.  The white pawns are just getting in the way of the defence. }
-0-1
+{ Exercise 13-12 (2 points). Black to move. Create unstoppable mating threats! }
+1... Rh8
+{ 1 point. Setting up unstoppable mating threats with the bishop and rook (-+). }
+( 1... Rh7 { Equally effective winning continuation. } ) 2. Rb2 Ra8
+{ Just as strong and decisive (-+). } ( 2... Re8
+{ 1 point. Penetrating along the open file with decisive mating threats. } 3.
+Rb1 Bf2+ 4. Kf1 Rh8 5. d5 Rh1# { Checkmate on the back rank! } ) 0-1
 
 
 

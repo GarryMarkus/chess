@@ -252,8 +252,8 @@ def build_ch10_theory():
         fen="8/8/4k3/1p5p/1P2K2P/8/8/8 b - - 0 3",
         comment=(
             "DIAGRAM 10-5: THE CRITICAL BREAKTHROUGH\n\n"
-            "Black has two main defences: Variation A (king to f6) and Variation B (king to d6).\n"
-            "In both lines, White takes the opposition and invades via the key square e5."
+            "Black has two main defences: Variation A (kingside retreat) and Variation B (queenside retreat).\n"
+            "In both lines, White takes the opposition and invades decisively into Black's camp."
         ),
         csl=["Ge5"],
         cal=["e4f4", "e4d4"]
@@ -455,8 +455,8 @@ def build_ch10_theory():
             "DIAGRAM 10-7: ALL FORMS OF THE OPPOSITION\n\n"
             "This fundamental endgame illustrates all forms of the opposition: diagonal, "
             "distant horizontal, direct horizontal, and vertical opposition.\n\n"
-            "The black king must remain inside the square of the a-pawn while defending the key squares c4, d4, and e4. "
-            "The corresponding squares are d3 (f3, h3) -- d5 and e3 (g3) -- e5."
+            "The black king must remain inside the square of the passed a-pawn while defending the critical breakthrough squares on the fourth rank.\n\n"
+            "White and Black maneuver on mutually corresponding squares to maintain the opposition across the board."
         ),
         csl=["Gc4", "Gd4", "Ge4"],
         cal=["g2f3", "d6d5"]

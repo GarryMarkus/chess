@@ -40,7 +40,7 @@ def build_ch03_theory():
             "CHAPTER 03: BASIC OPENING PRINCIPLES\n\n"
             "THEORY CONCEPT: RAPID DEVELOPMENT & FIGHTING FOR THE CENTRE\n\n"
             "The opening struggle revolves around three foundational pillars: time (rapid piece mobilization), "
-            "space (central control of e4, d4, e5, d5), and king safety (early castling).\n\n"
+            "space (domination of the central squares), and king safety (early castling).\n\n"
             "In this historic game from Mobile 1855, White commits a classic opening mistake by moving an already "
             "developed piece a second time, neglecting central development. Paul Morphy punishes White with "
             "laser-like precision."
@@ -66,7 +66,7 @@ def build_ch03_theory():
         "1. White moves a second time with an already developed piece, losing a tempo and handing Black the advantage in development.\n"
         "2. White forgets that the opening is a fight for domination in the centre, relinquishing control to his opponent.\n\n"
         "Coach's Note: Every strong opening repertoire rests on three pillars: time (rapid piece development), "
-        "space (central control of e4, d4, e5, d5), and king safety (castling and connecting rooks).",
+        "space (domination of the key central squares), and king safety (castling and connecting rooks).",
         csl=["Gg5", "Gf7"],
         cal=["Bc4f7", "Ng5f7"],
         nags=[14]
@@ -152,10 +152,10 @@ def build_ch03_theory():
         fen="r1bq2nr/pppp1k1p/6p1/2Q5/3pP3/8/PPP2PPP/RNB1K2R b KQ - 0 9",
         comment=(
             "COMPARISON ANALYSIS: THE EFFECT OF A SINGLE TEMPO\n\n"
-            "This position arises in the analysis after Black mistakenly plays the knight a second time with Ne5? and White refutes it.\n\n"
-            "Notice that Black's knight is stranded on g8, and Black has zero development to compensate for the displaced king.\n"
+            "This position arises in the analysis after Black mistakenly moves the knight a second time and White refutes it.\n\n"
+            "Notice that Black's kingside knight remains stranded on its original square, and Black has zero development to compensate for the displaced king.\n"
             "White has a clear advantage (+-).\n\n"
-            "Now compare this with Diagram 3-3 from the actual game, where Black played the knight to h6 instead!"
+            "Now compare this with Diagram 3-3 from the actual game, where Black developed the knight toward the flank instead!"
         ),
         csl=["Gg8", "Rc5"],
         cal=["c5d4"]
@@ -449,7 +449,7 @@ def build_ch03_theory():
         fen="r1b5/pp2qk1p/2p3p1/n7/3p4/4r1P1/PPPN1K1P/R1B2Q1R b - - 1 19",
         comment=(
             "BRINGING RESERVES INTO BATTLE\n\n"
-            "Almost all White's pieces are still on their starting squares (a1, c1, f1)!\n"
+            "Almost all White's army remains paralyzed on the home rank!\n"
             "Morphy wraps up the game with an energetic combination, activating his final reserve rook into the attack.\n\n"
             "Reti: 'Beginners who, in the heat of the fight only play with pieces that are already engaged in battle "
             "and often forget to call on their reserves, can learn a lesson from this move.'"
@@ -751,7 +751,7 @@ def build_ch03_book_exercises():
         comment=(
             "EXERCISE 3-2 (3 Stars / 3 Points)\n\n"
             "White has established a classic pawn duo in the centre.\n"
-            "White has several developing moves (Nc3, O-O, Bg5 = 1 point).\n"
+            "White has several developing alternatives (1 point for developing moves).\n"
             "What is the most energetic move to extend White's central dominance with tempo?"
         ),
         csl=["Gd5", "Ge5"],
@@ -759,6 +759,18 @@ def build_ch03_book_exercises():
     )
     b2 = g2.board()
     n2 = g2
+
+    # Sideline 7.Nc3 (1 point)
+    v_nc3_b = b2.copy()
+    v_nc3_n, _ = add_san_move(n2, v_nc3_b, "Nc3", "1 point. Natural piece development.")
+
+    # Sideline 7.O-O (1 point)
+    v_oo_b = b2.copy()
+    v_oo_n, _ = add_san_move(n2, v_oo_b, "O-O", "1 point. King safety.")
+
+    # Sideline 7.Bg5 (1 point)
+    v_bg5_b = b2.copy()
+    v_bg5_n, _ = add_san_move(n2, v_bg5_b, "Bg5", "1 point. Active pin development.")
 
     # Sideline 7.e5!?
     v_e5_b = b2.copy()

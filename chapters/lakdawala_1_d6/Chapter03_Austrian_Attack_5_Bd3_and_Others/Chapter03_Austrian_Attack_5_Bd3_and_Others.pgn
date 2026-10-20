@@ -14,14 +14,14 @@
 
 REPERTOIRE CONCEPT: DISMANTLING THE CLASSICAL SPACE ADVANTAGE WITH CENTRAL COUNTERS
 
-When White avoids the sharp e-pawn thrust and develops the bishop to d3 or d2, Black immediately strikes back with the central counter e7-e5!
+When White avoids the sharp pawn advance and develops the bishop quietly, Black immediately strikes back with an explosive central counter-strike!
 
-Against the bishop development to d3 with an early central challenge, White must choose how to handle the pawn tension:
-1. Developing knights naturally and allowing liquidation on d4: Black adopts a dynamic dragon setup with g6, targeting White's isolated e4-pawn while preparing rapid queenside expansion.
-2. Central exchange on e5 followed by f5 or fxe5: Black seizes the critical e5-square as an unshakeable outpost.
-3. Alternative bishop setups on d2: Black exploits the queen pin on the fourth rank and breaks through dynamically.
+Against quiet bishop development with an early central challenge, White must choose how to handle the central tension:
+1. Developing knights naturally and allowing central liquidation: Black adopts a dynamic dragon setup with a kingside fianchetto, targeting White's isolated central pawn while preparing rapid queenside expansion.
+2. Central liquidation followed by pawn advances: Black seizes the critical central light squares as an unshakeable outpost.
+3. Alternative bishop setups: Black exploits the queen pin on the fourth rank and breaks through dynamically.
 
-Across all variations, Black leverages control of e5, mobile queenside pawn majorities, and sharp tactical deflections. [%csl Ge5,Ge4,Ga5][%cal Gc8g4,Gf6e4,Gd8a5] [%csl Ge5,Ge4,Ga5][%cal c8g4,f6e4,d8a5] }
+Across all variations, Black leverages central control, mobile queenside pawn majorities, and sharp tactical deflections. [%csl Ge5,Ge4,Ga5][%cal Gc8g4,Gf6e4,Gd8a5] [%csl Ge5,Ge4,Ga5][%cal c8g4,f6e4,d8a5] }
 1. e4 { White occupies the center. [%cal e2e4] } 1... d6
 { The flexible universal opening choice. [%cal d7d6] } 2. d4
 { White claims the full pawn center. [%cal d2d4] } 2... Nf6
@@ -344,7 +344,7 @@ Kxa5 60. Ke4 Kb4 61. Kf5 Nxh4+ 62. Nxh4 a5 63. Kxf4 a4 64. Nf3 0-1
 
 MODEL GAME 26: FERNANDEZ AGUADO - RIVAS PASTOR (ALBACETE 1989)
 
-White plays the critical knight jump to d5, seeking an early kill on f7. Rivas Pastor defends with computer precision, culminating in trapping White's queen in broad daylight on the back rank. }
+White plays the critical central knight jump, seeking an early kill on the weak f-pawn. Rivas Pastor defends with computer precision, culminating in trapping White's queen in broad daylight on the back rank. }
 1. e4 d6 2. d4 Nf6 3. Nc3 c6 4. f4 Qa5 5. Bd2 e5 6. fxe5 dxe5 7. Nd5 Qd8 8.
 Nxf6+ Qxf6 9. Nf3 exd4 10. Bc4 Bg4 11. O-O Nd7 12. Qe1 Qe7 13. Nxd4 Ne5 14. Bb3
 O-O-O 15. Be3 Qc7 16. Nf5 Bxf5 17. exf5 Ng4 18. Bf4 Bd6 19. Qg3 Bxf4 20. Qxf4
@@ -402,6 +402,139 @@ b5 21. Rfd2 h5 22. Kg1 h4 23. Kf2 g5 24. Be2 Rag8 25. Rh1 Rg6 26. Nd1 Rhh6 27.
 Ne3 Rf6+ 28. Ke1 Rf4 29. Bd3 Rhf6 30. b3 a6 31. a4 bxa4 32. bxa4 c5 33. Bxa6
 Rxe4 34. Re2 Rxa4 35. Bd3 Ra1+ 36. Nd1 Nxd3+ 37. cxd3 Kd6 38. Kd2 Rf4 39. Nf2
 Rxh1 40. Nxh1 Bd5 41. Ke1 Ra4 0-1
+
+
+
+[Event "Chapter 03: Pribyl/Rat vs Austrian Attack: 5 Bd3 and Others - Model Game 29"]
+[Site "San Diego"]
+[Date "2010.??.??"]
+[Round "3.14"]
+[White "N. Arutyunov"]
+[Black "C. Lakdawala"]
+[Result "0-1"]
+[Annotator "Chess Analysis"]
+[Chapter "3"]
+[Section "Model Games"]
+[Topic "Move 5 Alternatives: 5.Nf3 & King Infiltration"]
+
+{ CHAPTER 03: PRIBYL/RAT VERSUS THE AUSTRIAN ATTACK: 5 Bd3 AND OTHERS
+
+MODEL GAME 29: ARUTYUNOV - LAKDAWALA (SAN DIEGO 2010)
+
+White avoids bishop development and opts for a classical knight setup backed by pawn fortification. Black demonstrates how to counter White's flank pawn storm with central counter-punches and an irresistible queen invasion. }
+1. e4 d6 2. d4 Nf6 3. Nc3 Nbd7
+{ Question: Isn't Black supposed to play the c-pawn advance here?
+
+Answer: Yes, it is hard to know where one line ends and another begins. The c-pawn push is the official move order, but knight development to the d-file transposes smoothly into our Philidor/Pribyl complex. }
+4. f3 { Supporting e4 and preparing a kingside pawn advance with g4. } 4... e5
+{ Challenging the center. } 5. Nge2
+{ Developing the knight without blocking the f-pawn. } 5... Be7
+{ Developing the bishop. } 6. Be3 { Developing. } 6... c6
+{ Controlling d5 and b5. } 7. Qd2 { Preparing queenside castling. } 7... b5 $1
+{ Expanding on the queenside. } 8. a3 a6 9. g4 Nb6 10. Ng3 g6 11. g5 Nfd7 12.
+f4 exf4 13. Bxf4 O-O 14. h4 Re8 15. O-O-O d5 16. h5 b4 17. hxg6 fxg6 18. Qh2
+Nf8 19. axb4 Bxg5 20. Bxg5 Qxg5+ 21. Kb1 Bg4 22. Be2 Bxe2 23. Ngxe2 dxe4 24.
+Rdg1 Qe7 25. Nf4 Ra7 26. Qh6 Qg7 27. Qh4 Qxd4 28. Nh5 Nbd7 29. Rd1 Qxb4 30.
+Rhg1 Rb7 31. b3 Qxc3 32. Rg3 e3 33. Nf4 Nc5 34. Ne2 Rxb3+ 35. cxb3 Qxb3+ 36.
+Kc1 Nd3+ 37. Rxd3 Qxd3 0-1
+
+
+
+[Event "Chapter 03: Pribyl/Rat vs Austrian Attack: 5 Bd3 and Others - Model Game 30"]
+[Site "Cali"]
+[Date "2007.??.??"]
+[Round "3.15"]
+[White "S. Barrientos Chavarriaga"]
+[Black "V. Akobian"]
+[Result "0-1"]
+[Annotator "Chess Analysis"]
+[Chapter "3"]
+[Section "Model Games"]
+[Topic "Meeting the 150 Attack (4.Be3) with the Audacious 4...Qb6!?"]
+
+{ CHAPTER 03: PRIBYL/RAT VERSUS THE AUSTRIAN ATTACK: 5 Bd3 AND OTHERS
+
+MODEL GAME 30: BARRIENTOS CHAVARRIAGA - AKOBIAN (CALI 2007)
+
+White attempts the fashionable 150 Attack setup with bishop development to the third rank. Grandmaster Varuzhan Akobian immediately unbalances the battle with an audacious queen sortie, striking directly at the undefended queenside pawn and demonstrating the immense dynamic potential of the Pribyl/Rat. }
+1. e4 d6 2. d4 Nf6 3. Nc3 c6 4. Be3 { The 150 Attack setup. } 4... Qa5
+{ Threatening to win e4 with tactical pressure. [%cal d8a5] } ( 4... e5
+{ Striking immediately at the center. } 5. dxe5 Ng4 $1
+{ Active counter-attack eyeing e3. } 6. exd6 Nxe3 7. fxe3 Qxd6
+{ Black has immense positional compensation for the pawn (Raghuram - Bocharov 2010). }
+) ( 4... Qb6 $14
+{ With this audacious move, Black reminds White this is not a Pirc. The queen exerts simultaneous pressure against key undefended pawns and squares. [%csl Gb2,Gd4][%cal d8b6] }
+5. Rb1 Ng4 6. Bg5 h6 7. Bh4 g5 8. Bg3 Bg7 9. Nf3 e5 10. dxe5 dxe5 11. h3 Nf6
+12. Bxe5 Nbd7 13. Bd4 Qa5 14. Nd2 O-O 15. Be2 Re8 16. O-O Ne5 17. b4 Qc7 18. f4
+gxf4 19. Rxf4 Be6 20. Qf1 Nfd7 21. Qf2 Rad8 22. Nb3 b6 23. Rf1 Nf8 24. Qg3 Nfg6
+25. R4f2 Qe7 26. a3 Bxb3 27. Bxe5 Bxe5 28. Qe3 Be6 29. Bh5 Bd4 30. Qxh6 Bxf2+
+31. Rxf2 Qf8 32. Qg5 Qg7 33. Rf6 Nf8 34. Qf4 Nh7 35. Rh6 Qxc3 ) 5. f3 e5 6. Ne2
+Be7 7. Qd2 b5 8. g4 h5 $1 9. g5 Nfd7 10. Bh3 b4 11. Nd1 d5 $1
+{ Opening the center favorably (Virag - Mozes 2005). } 0-1
+
+
+
+[Event "Chapter 03: Pribyl/Rat vs Austrian Attack: 5 Bd3 and Others - Model Game 31"]
+[Site "Manila"]
+[Date "2007.??.??"]
+[Round "3.16"]
+[White "X. Zhang"]
+[Black "Zhang Zhong"]
+[Result "0-1"]
+[Annotator "Chess Analysis"]
+[Chapter "3"]
+[Section "Model Games"]
+[Topic "Move 4 Restraint (4.a4) Met by 4...Qa5!? and Endgame Domination"]
+
+{ CHAPTER 03: PRIBYL/RAT VERSUS THE AUSTRIAN ATTACK: 5 Bd3 AND OTHERS
+
+MODEL GAME 31: ZHANG - ZHANG ZHONG (MANILA 2007)
+
+White attempts to restrain Black's queenside expansion with an early flank pawn thrust. Grandmaster Zhang Zhong responds with a spirited queen pin, later outplaying White in an instructive heavy piece endgame. }
+1. e4 d6 2. d4 Nf6 3. Nc3 c6 4. a4
+{ Restraining ...b5, but creating queenside dark-square weaknesses. } 4... Qa5
+$14
+{ This Pribylian counterpin move throws White off theoretical tracks while retaining flexible options. [%cal d8a5] }
+5. Bd2 Qc7 6. Nf3 e5 7. Bg5 Be7 8. Be2 h6 9. Bh4 Nbd7 10. Qd3 b6 11. Qc4 Bb7
+12. Rd1 Rc8 13. dxe5 dxe5 14. O-O a6 15. b4 b5 16. Qb3 O-O 17. Rxd7 Qxd7 18.
+Nxe5 Qd4 19. Ng6 Bxb4 20. Na2 bxa4 21. Bxf6 axb3 22. Bxd4 fxg6 23. Nxb4 c5 24.
+Bc4+ Kh7 25. Bxc5 Rxc5 26. cxb3 Bxe4 27. Nxa6 Rg5 28. g3 Bd5 29. h4 Bxc4 30.
+bxc4 Ra5 31. Nc7 Rc8 32. Ne6 Re5 33. Nf4 Rxc4 34. Kg2 g5 35. hxg5 hxg5 36. Rh1+
+Kg8 37. Rh5 Kf7 38. Nd3 Rd5 39. Nf4 Re5 40. Nd3 Rd5 41. Nf4 Rf5 42. Nh3 Kf6 43.
+Rh8 Kg6 44. Ra8 Kh7 45. Ra1 Rd4 46. Rf1 g4 47. Nf4 g5 48. Ne2 Rd2 49. Nc3 Rf3
+50. Ne4 Rd5 51. Re1 Kg6 52. Re2 Rfd3 53. Rc2 Kf5 54. Nc5 Rd2 55. Rc3 Re5 56.
+Nb3 Rd1 57. Re3 Rxe3 58. fxe3 Rd3 59. Nd4+ Ke4 60. Ne6 Rd2+ 61. Kg1 Kxe3 62.
+Nxg5 Rd5 0-1
+
+
+
+[Event "Chapter 03: Pribyl/Rat vs Austrian Attack: 5 Bd3 and Others - Model Game 32"]
+[Site "San Diego"]
+[Date "2010.??.??"]
+[Round "3.17"]
+[White "B. Baker"]
+[Black "C. Lakdawala"]
+[Result "0-1"]
+[Annotator "Chess Analysis"]
+[Chapter "3"]
+[Section "Model Games"]
+[Topic "Defeating the Fianchetto Setup (4.g3) with Asymmetrical Queenside Play"]
+
+{ CHAPTER 03: PRIBYL/RAT VERSUS THE AUSTRIAN ATTACK: 5 Bd3 AND OTHERS
+
+MODEL GAME 32: BAKER - LAKDAWALA (SAN DIEGO 2010)
+
+White adopts the ultra-solid kingside fianchetto setup. Black neutralizes White's slow kingside pressure by building powerful queenside counter-threats and executing a decisive exchange sacrifice to queen the outside passed a-pawn. }
+1. e4 d6 2. d4 Nf6 3. Nc3 Nbd7 4. g3
+{ The Fianchetto line: White aims for slow, solid maneuvering. } 4... e5
+{ Challenging the center. } 5. Nge2 c6 6. Bg2 b5
+{ Black grabs dynamic queenside space before White can castle. } 7. O-O Bb7 8.
+Re1 Be7 9. h3 O-O 10. a3 Re8 11. b3 Bf8 12. Bb2 a6 13. Qd2 g6 14. dxe5 dxe5 15.
+Rad1 Qb6 16. Nc1 Rad8 17. Qe2 a5 18. Nb1 b4 19. Qf3 c5 20. Nd2 Qc7 21. Qe3 Nb6
+22. Bf1 Rxd2 23. Qxd2 Nxe4 24. Qe2 c4 25. Bg2 f5 26. Bxe4 fxe4 27. axb4 Bxb4
+28. c3 Bc5 29. bxc4 Rf8 30. Rf1 a4 31. Na2 Ba6 32. Nb4 Bxc4 33. Qxe4 Bxf1 34.
+Rxf1 Qf7 35. Nd3 Bd6 36. Bc1 Qc4 37. Qxc4+ Nxc4 38. Kg2 e4 39. Nb2 Nxb2 40.
+Bxb2 a3 41. Bc1 Bc5 42. h4 Rf3 0-1
 
 
 

@@ -363,7 +363,7 @@ def build_ch02_theory():
         comment=(
             "THEORY CONCEPT: GRECO'S MATE\n\n"
             "Recorded by Gioachino Greco in 1620. A classic combination showcasing the coordinated power "
-            "of the c5-bishop, g4-knight, and h4-queen."
+            "of the active bishop, kingside knight, and attacking queen."
         ),
         csl=["Gf2", "Gg1", "Gh1"],
         cal=["Qh4f2", "Qg1f2", "Bc5f2"]
@@ -601,8 +601,8 @@ def build_ch02_theory():
         fen="r1b2r1k/pp3p1p/4pPp1/3q4/3N1Q2/8/P4PPP/2R3KR w - - 0 1",
         comment=(
             "THEORY CONCEPT: LOLLI'S MATE\n\n"
-            "First studied by Giambattista Lolli in 1763. It features an advanced pawn on f6 (or f3) wedged into "
-            "the enemy castled shelter, serving as an anchor for the queen or rook to deliver mate on g7 or h7."
+            "First studied by Giambattista Lolli in 1763. It features an advanced sixth-rank wedge pawn wedged into "
+            "the enemy castled shelter, serving as an anchor for the queen or rook to deliver checkmate."
         ),
         csl=["Gf6", "Gh6", "Gg7"],
         cal=["Qf4h6", "Nf3g5", "Qh6g7"]
@@ -1069,7 +1069,7 @@ def build_ch02_book_exercises():
             "points": "2 points",
             "prompt": "White to move. Prepare the unstoppable assault! (Difficulty: ★★)",
             "moves": [
-                ("Rf4!", "Preparing Rh4 and Qxh7+ followed by Qh4#!", ["Gf4", "Gh4"], ["Rf1f4"]),
+                ("Rf4!", "Preparing to lift the rook to the h-file to force checkmate!", ["Gf4", "Gh4"], ["Rf1f4"]),
                 ("Qc2", "Best defence.", [], []),
                 ("Qh6!!", "Paul Keres resigned! (2 points)", ["Rh6", "Gh7"], ["Qg5h6"])
             ],
@@ -1087,7 +1087,7 @@ def build_ch02_book_exercises():
                     "after_move_idx": 0,
                     "moves": [
                         ("Rg8", "Alternative defence.", [], []),
-                        ("Rh4!", "Threatening Qxh7+ followed by Qh4#.", [], ["Rf4h4"])
+                        ("Rh4!", "Setting up a decisive mating net on the open h-file.", [], ["Rf4h4"])
                     ]
                 },
                 {

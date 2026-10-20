@@ -72,7 +72,7 @@ def build_ch08_theory():
     v5_n, _ = add_san_move(n1, v5_b, "Bxd3", "Pawn grabbing blunders to a pin.", nags=[4])
     add_san_move(v5_n, v5_b, "Rd2", "White wins the pinned bishop.", nags=[18])
 
-    n1, _ = add_san_move(n1, b1, "Kd6", "Centralization complete! The king controls vital squares d5, c5, e5.", csl=["Gd6", "Gd4"], nags=[17])
+    n1, _ = add_san_move(n1, b1, "Kd6", "Centralization complete! The king commands the central sector with total dominance.", csl=["Gd6", "Gd4"], nags=[17])
     n1, _ = add_san_move(n1, b1, "f5", "White tries to disrupt Black's pawns.", nags=[5])
     n1, _ = add_san_move(n1, b1, "Rc8", "Black seizes the c-file.", csl=["Gc8"], cal=["d8c8"], nags=[1])
     n1, _ = add_san_move(n1, b1, "Bd1", "White retreats the bishop.")
@@ -176,7 +176,7 @@ def build_ch08_theory():
     v_bg4_n, _ = add_san_move(v_bg4_n, v_bg4_b, "g1=Q", "Black promotes.")
     add_san_move(v_bg4_n, v_bg4_b, "Qxg1", "Draw (1/2-1/2).", nags=[10])
 
-    n3, _ = add_san_move(n3, b3, "Qe5", "Sudden queen centralization! Controls e8, g7, f6, e7.", csl=["Ge5"], cal=["g3e5"], nags=[3])
+    n3, _ = add_san_move(n3, b3, "Qe5", "Sudden queen centralization! Completely dominating the critical diagonal and key surrounding squares.", csl=["Ge5"], cal=["g3e5"], nags=[3])
 
     # Sibling mainline: 1...Qf2+ (analyzed by Keres)
     v_qf2_b = b3.copy()

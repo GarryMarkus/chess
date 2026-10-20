@@ -66,6 +66,45 @@
         "Chapter 07: The Wade Variation: 1 d4 d6 2 Nf3 Bg4",
         "Chapter 08: English, King's Indian Attack and Others"
       ]
+    },
+    "yusupov_boost_1": {
+      "id": "yusupov_boost_1",
+      "title": "Boost Your Chess 1: The Fundamentals",
+      "author": "Artur Yusupov",
+      "series": "Quality Chess Training Course",
+      "type": "fundamentals",
+      "book_pdf": "resources/books/Boost your Chess 1 - The Fundamentals (Artur Yusupov).pdf",
+      "pgn_source": "resources/pgn/Artur Yusupov Books PGN/",
+      "chapters_dir": "chapters/yusupov_boost_1/",
+      "pgn_dir": "PGN Database/yusupov_boost_1/",
+      "total_chapters": 24,
+      "completed_chapters": [1],
+      "chapter_names": [
+        "Chapter 01: The windmill",
+        "Chapter 02: Pawn weaknesses",
+        "Chapter 03: Back rank combinations",
+        "Chapter 04: Exploiting weaknesses",
+        "Chapter 05: The 7th rank",
+        "Chapter 06: Fortresses",
+        "Chapter 07: The pawn wedge",
+        "Chapter 08: Opening traps",
+        "Chapter 09: The use of traps",
+        "Chapter 10: Stalemate combinations",
+        "Chapter 11: The semi-open file",
+        "Chapter 12: Mate with bishop and knight",
+        "Chapter 13: Combinations involving files",
+        "Chapter 14: Outposts",
+        "Chapter 15: Combinations involving diagonals",
+        "Chapter 16: Elementary endgames",
+        "Chapter 17: Combinations with knights",
+        "Chapter 18: The principles behind mobilization",
+        "Chapter 19: Perpetual check",
+        "Chapter 20: Mate in two moves",
+        "Chapter 21: Combinations with the major pieces",
+        "Chapter 22: Coordination of the pieces",
+        "Chapter 23: Combinations with knights 2",
+        "Chapter 24: Zugzwang"
+      ]
     }
   }
 }

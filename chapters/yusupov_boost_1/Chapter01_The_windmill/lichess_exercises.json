@@ -1,0 +1,242 @@
+[
+  {
+    "id": "0042j",
+    "fen": "3r2k1/4nppp/pq3b2/1p2p3/2r2P2/2P1NR2/PP1Q2BP/3R2K1 w - - 0 25",
+    "to_move": "White",
+    "solution": "d2d8 b6d8 d1d8",
+    "themes": "mate short middlegame backRankMate mateIn2",
+    "rating": 551,
+    "stars": "\\(\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "020iD",
+    "fen": "r2qkb1r/2p1pppp/p4nb1/1N2n3/B2P2P1/7P/PPP5/R1BQK2R w KQkq - 0 12",
+    "to_move": "White",
+    "solution": "b5c7",
+    "themes": "mateIn1 mate oneMove middlegame doubleCheck",
+    "rating": 764,
+    "stars": "\\(\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "00oNP",
+    "fen": "6k1/2r5/4p3/p2pR1pP/R5P1/1P6/PP3r2/1K6 b - - 0 29",
+    "to_move": "Black",
+    "solution": "f2f1 e5e1 f1e1",
+    "themes": "mate short endgame mateIn2 rookEndgame",
+    "rating": 816,
+    "stars": "\\(\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "00dzT",
+    "fen": "6k1/1Q4p1/p1p4p/3pP3/P3bq2/2N4P/1P4P1/5B1K b - - 2 26",
+    "to_move": "Black",
+    "solution": "f4f1 h1h2 f1g2",
+    "themes": "mate short endgame hangingPiece mateIn2",
+    "rating": 881,
+    "stars": "\\(\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "02lbA",
+    "fen": "r5k1/pp1q1ppp/2n5/3N4/8/8/PbP2PPP/R2QN1K1 w - - 0 16",
+    "to_move": "White",
+    "solution": "d5f6 g7f6 d1d7",
+    "themes": "discoveredAttack advantage short middlegame",
+    "rating": 1021,
+    "stars": "\\(\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "03wHw",
+    "fen": "1k1r1b1r/ppp2ppp/5n2/4p3/4P3/2q1BQ1P/P1P2PP1/R4RK1 w - - 0 15",
+    "to_move": "White",
+    "solution": "e3a7 b8a7 f3c3",
+    "themes": "discoveredAttack advantage short middlegame",
+    "rating": 1056,
+    "stars": "\\(\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "00OCQ",
+    "fen": "1rr3k1/5p1p/p5pQ/4p3/4q3/B1P1P3/PP1R1PPP/2KR4 b - - 0 27",
+    "to_move": "Black",
+    "solution": "c8c3 b2c3 b8b1",
+    "themes": "mate short middlegame sacrifice queensideAttack mateIn2",
+    "rating": 1090,
+    "stars": "\\(\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "01B6x",
+    "fen": "6k1/1B2ppbp/p2p2p1/3P4/1P2P3/P3B1P1/4qP1P/1Q1b2K1 b - - 0 28",
+    "to_move": "Black",
+    "solution": "e2e1 g1g2 d1f3 g2f3 e1b1",
+    "themes": "discoveredAttack endgame long crushing",
+    "rating": 1162,
+    "stars": "\\(\\star\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "00MIY",
+    "fen": "6k1/3R3p/1p5q/3P4/3QP1pN/6P1/PPr3B1/5K2 b - - 0 25",
+    "to_move": "Black",
+    "solution": "h6c1 d4d1 c1d1",
+    "themes": "mate mateIn2 short endgame",
+    "rating": 1496,
+    "stars": "\\(\\star\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "02khf",
+    "fen": "2r2rk1/3R1pp1/2p4p/p3p3/4P1QP/1P6/q5P1/5R1K w - - 0 24",
+    "to_move": "White",
+    "solution": "d7f7 f8f7 g4c8 g8h7 f1f7 a2b1 h1h2",
+    "themes": "discoveredAttack deflection crushing endgame veryLong",
+    "rating": 1510,
+    "stars": "\\(\\star\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "03MvE",
+    "fen": "r2q1rk1/ppp1bpp1/2n1b2p/3nP3/2B5/2N2N2/PPP1QPPP/R1BR2K1 b - - 6 10",
+    "to_move": "Black",
+    "solution": "d5c3 b2c3 e6c4",
+    "themes": "discoveredAttack advantage short master opening",
+    "rating": 1521,
+    "stars": "\\(\\star\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "00Ueq",
+    "fen": "r1b3k1/pp4b1/n1pqprQ1/4p3/2P2PP1/P2B4/1P6/R1B1K2R w KQ - 2 20",
+    "to_move": "White",
+    "solution": "h1h8 g8h8 g6h7",
+    "themes": "attraction mate pin short middlegame sacrifice master mateIn2 kingsideAttack",
+    "rating": 1671,
+    "stars": "\\(\\star\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "029k3",
+    "fen": "r5k1/1p2b1pp/1qpp4/p3p3/2P1P1b1/P1N2N2/QP4PP/5RK1 w - - 5 24",
+    "to_move": "White",
+    "solution": "c4c5 g8h8 c5b6",
+    "themes": "discoveredAttack short middlegame crushing discoveredCheck",
+    "rating": 1779,
+    "stars": "\\(\\star\\star\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "05YAp",
+    "fen": "r2qkb1r/1pp1pppp/p5b1/3nN3/3Pn3/1P1QP2P/PB2BPP1/RN2K2R b KQkq - 3 11",
+    "to_move": "Black",
+    "solution": "e4f2 e1f2 g6d3",
+    "themes": "discoveredAttack short crushing opening attackingF2F7",
+    "rating": 1834,
+    "stars": "\\(\\star\\star\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "015Da",
+    "fen": "8/8/7P/3N4/k1nP4/1p6/1p6/1K6 b - - 0 57",
+    "to_move": "Black",
+    "solution": "a4a3 h6h7 c4d2",
+    "themes": "mate short knightEndgame endgame master mateIn2",
+    "rating": 1904,
+    "stars": "\\(\\star\\star\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "05fU3",
+    "fen": "2r3k1/4qppp/4p3/2p1Q3/4P3/2R5/1r3PPP/2R3K1 w - - 0 27",
+    "to_move": "White",
+    "solution": "c3g3 g7g6 e5b2",
+    "themes": "discoveredAttack endgame short crushing",
+    "rating": 2071,
+    "stars": "\\(\\star\\star\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "083c4",
+    "fen": "r1b2r2/pppk1NQp/2nbq3/3p4/5P2/8/PPPP1KPP/R1B4R w - - 1 15",
+    "to_move": "White",
+    "solution": "f7d6 e6e7 g7e7",
+    "themes": "discoveredAttack advantage short middlegame discoveredCheck",
+    "rating": 2107,
+    "stars": "\\(\\star\\star\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "02dIM",
+    "fen": "1r2rknQ/pR3p2/2pq4/3p1BP1/3P4/4P3/P7/1K5R w - - 3 32",
+    "to_move": "White",
+    "solution": "h8g7 f8g7 h1h7 g7f8 h7f7",
+    "themes": "attraction mate middlegame sacrifice mateIn3 epauletteMate master long",
+    "rating": 2185,
+    "stars": "\\(\\star\\star\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "01MsO",
+    "fen": "5rk1/2p3b1/3pq3/P4rB1/1PP1p1Q1/7P/5P1K/2R2R2 b - - 0 36",
+    "to_move": "Black",
+    "solution": "e6e5 f2f4 e4f3",
+    "themes": "enPassant discoveredAttack short middlegame crushing discoveredCheck",
+    "rating": 2232,
+    "stars": "\\(\\star\\star\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "08Knx",
+    "fen": "r4Bk1/pbp2ppp/1p3n2/4N1q1/P1BP4/4n1PP/2Q2P2/R5K1 w - - 0 20",
+    "to_move": "White",
+    "solution": "c4f7 g8h8 c2c7",
+    "themes": "discoveredAttack short middlegame crushing",
+    "rating": 2305,
+    "stars": "\\(\\star\\star\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "05XN1",
+    "fen": "5qk1/2p5/3p3b/3Pp3/Q1P1NnPp/2N2P2/1r6/R4BK1 b - - 0 33",
+    "to_move": "Black",
+    "solution": "f4h3 f1h3 h6e3 e4f2 b2f2 c3d1 f2a2 d1e3 a2a4 a1a4 f8f3",
+    "themes": "discoveredAttack middlegame crushing sacrifice discoveredCheck exposedKing veryLong clearance",
+    "rating": 2583,
+    "stars": "\\(\\star\\star\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "04ktP",
+    "fen": "8/8/R1k1K3/3p4/P2P4/1rp5/8/8 b - - 1 57",
+    "to_move": "Black",
+    "solution": "b3b6 a6a5 c6c7",
+    "themes": "discoveredAttack defensiveMove short crushing discoveredCheck endgame rookEndgame",
+    "rating": 2626,
+    "stars": "\\(\\star\\star\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "01PDg",
+    "fen": "1b5k/ppq2p1b/2p1pp1p/2Q5/2N1PP2/PPN3rP/2P3BK/3R4 b - - 0 24",
+    "to_move": "Black",
+    "solution": "c7f4 c3e2 g3g5 e2f4 b8f4 h2g1 g5c5",
+    "themes": "discoveredAttack advantage middlegame sacrifice discoveredCheck veryLong",
+    "rating": 2684,
+    "stars": "\\(\\star\\star\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "07N42",
+    "fen": "3r1rk1/Q5pp/3bpq1n/8/3B4/2N5/PPP2PPP/R4RK1 b - - 4 18",
+    "to_move": "Black",
+    "solution": "d6h2 g1h2 d8d4 h2g1 d4h4",
+    "themes": "discoveredAttack defensiveMove advantage middlegame long kingsideAttack",
+    "rating": 2705,
+    "stars": "\\(\\star\\star\\star\\)",
+    "caption": ""
+  }
+]

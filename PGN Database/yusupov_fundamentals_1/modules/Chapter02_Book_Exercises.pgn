@@ -111,11 +111,12 @@ Difficulty: ★★ | Award: 2 points
 To Move: White
 
 Prompt: White to move. Prepare the unstoppable assault! (Difficulty: ★★) [%csl Gf4,Gh6,Gf6][%cal Rf1f4,Qg5h6] }
-1. Rf4 { Preparing Rh4 and Qxh7+ followed by Qh4#! [%csl Gf4,Gh4][%cal Rf1f4] }
+1. Rf4
+{ Preparing to lift the rook to the h-file to force checkmate! [%csl Gf4,Gh4][%cal Rf1f4] }
 ( 1. Qh6 { Premature attack. [%cal Qg5h6] } 1... Rg8 2. Rf4 g5
 { Black wards off White's threats. } ) 1... Qc2 { Best defence. } ( 1... Rg8
 { Alternative defence. } 2. Rh4
-{ Threatening Qxh7+ followed by Qh4#. [%cal Rf4h4] } ) 2. Qh6
+{ Setting up a decisive mating net on the open h-file. [%cal Rf4h4] } ) 2. Qh6
 { Paul Keres resigned! (2 points) [%csl Rh6,Gh7][%cal Qg5h6] } 2... Qxb1+ 3.
 Kh2 Rg8 4. Qxh7+ { Queen sacrifice! [%csl Rh7][%cal Qh6h7] } 4... Kxh7 5. Rh4#
 { Checkmate! [%csl Rh4][%cal Rf4h4] } *

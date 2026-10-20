@@ -168,7 +168,7 @@ def build_ch24_theory():
     n_qg5, _ = add_san_move(n_qg5, b_qg5, "Kxc2")
     n_qg5, _ = add_san_move(n_qg5, b_qg5, "Raxd8+-")
 
-    n_ne5, _ = add_san_move(n_ne5, b_ne5, "Rhe1!", "Threatens Rxe5 or Re3-g3 with a decisive attack.")
+    n_ne5, _ = add_san_move(n_ne5, b_ne5, "Rhe1!", "Threatens central capture or a decisive rook lift to the kingside.")
 
     n1, _ = add_san_move(n1, b1, "Nb4")
 

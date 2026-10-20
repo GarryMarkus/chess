@@ -14,7 +14,7 @@
 
 { The classic smothered mate: A single knight mates the king, whose own pieces block its escape squares. }
 1. Qe6+ Kf8 ( 1... Kh8 2. Nf7+ Kg8 3. Nh6+
-{ An important double check. The black king cannot move to f8 in view of Qf7#. }
+{ An important double check. The black king cannot step to f8 due to immediate checkmate. }
 3... Kf8 ( 3... Kh8 4. Qg8+
 { A sacrifice involving decoying forces the rook to block the g8-square. } 4...
 Rxg8 5. Nf7#
@@ -161,8 +161,8 @@ Nf7# { The bishop on d3 controls the h7-square. } ) 3. Bxe4+ Nxe4 4. Qg6+ Kg8
 [Section "Theory"]
 [Topic "Knight Controlling f1 and h1"]
 
-{ From g3, the black knight controls the escape squares f1 and h1. } 1... Ng3+
-2. Kg1 Qg2+ { A typical decoy! } 3. Rxg2 Nh3# 0-1
+{ The advanced knight severely restricts the enemy king by cutting off all first-rank escape routes. }
+1... Ng3+ 2. Kg1 Qg2+ { A typical decoy! } 3. Rxg2 Nh3# 0-1
 
 
 

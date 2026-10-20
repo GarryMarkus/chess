@@ -1,60 +1,50 @@
 {
     "1-1": {
         "fen": "6k1/8/p7/r1r2Pp1/3R2Pp/1p6/1P4P1/3R2K1 w - - 0 1",
+        "to_move": "White",
         "lines": [
             [
                 "Rd8+",
                 "Kg7",
                 "R1d7+",
-                "Kf6"
+                "Kf6",
+                "Rf8+",
+                "Ke5",
+                "Re8+",
+                "Kf4",
+                "Rd4+",
+                "Kg3",
+                "Re3#"
             ],
             [
                 "Rd8+",
+                "Kg7",
+                "R1d7+",
                 "Kh6",
                 "Rh8#"
             ],
             [
-                "Rf8+",
-                "Ke5",
-                "Re8+",
-                "Kf4"
-            ],
-            [
+                "Rd8+",
+                "Kg7",
+                "R1d7+",
+                "Kf6",
                 "Rf8+",
                 "Ke5",
                 "Re8+",
                 "Kf6",
                 "Re6#"
-            ],
-            [
-                "Rd4+",
-                "Kg3",
-                "Re3#"
             ]
-        ],
-        "to_move": "White"
+        ]
     },
     "1-2": {
         "fen": "r2r2k1/pb6/1p2pQ2/n1qP4/2P5/8/P4PPP/3RR1K1 w - - 0 1",
+        "to_move": "White",
         "lines": [
             [
                 "Re5"
             ],
             [
-                "Rd7",
-                "Rg5+",
-                "Kh7",
-                "Qg6+"
-            ],
-            [
-                "Rd7",
-                "Rg5+",
-                "Kh7",
-                "Rh5+",
-                "Kg8",
-                "Rh8#"
-            ],
-            [
+                "Re5",
                 "Rd7",
                 "Rg5+",
                 "Kh7",
@@ -65,26 +55,14 @@
                 "Rxh7#"
             ],
             [
+                "Re5",
                 "Rf8",
                 "Qg6+",
                 "Kh8",
                 "Rh5#"
             ],
             [
-                "Qc7",
-                "Rg5+",
-                "Kh7",
-                "Qg6+"
-            ],
-            [
-                "Qc7",
-                "Rg5+",
-                "Kh7",
-                "Rh5+",
-                "Kg8",
-                "Rh8#"
-            ],
-            [
+                "Re5",
                 "Qc7",
                 "Rg5+",
                 "Kh7",
@@ -94,34 +72,49 @@
                 "Qh7",
                 "Rxh7#"
             ]
-        ],
-        "to_move": "White"
+        ]
     },
     "1-3": {
-        "fen": "1Q3rbk/q5pp/8/3P4/r7/R3N3/1B4PP/5RK1 b - - 0 1",
+        "fen": "1q3rbk/Q5pp/8/3P4/1r3n2/R3N3/2B2PPP/5RK1 b - - 0 1",
+        "to_move": "Black",
         "lines": [
             [
-                "Ne2+"
-            ],
-            [
+                "Ne2+",
                 "Kh1",
                 "Qxh2+"
             ],
             [
+                "Ne2+",
+                "Kh1",
+                "Qxh2+",
                 "Kxh2",
                 "Rh4#"
             ]
-        ],
-        "to_move": "Black"
+        ]
     },
     "1-4": {
-        "fen": "6k1/p4ppp/2p1pp2/2p1r3/2PnrqN1/P6P/1P1Q1PP1/2R1R1K1 b - - 0 1",
+        "fen": "6k1/p4p1p/3p1p2/2p1r3/2PnrqN1/P6P/1P1Q1PP1/3R1RK1 b - - 0 1",
+        "to_move": "Black",
         "lines": [
             [
                 "Ne2+",
                 "Kh1",
                 "Qxg4",
-                "hxg4"
+                "hxg4",
+                "Rh5+",
+                "gxh5",
+                "Rh4#"
+            ],
+            [
+                "Ne2+",
+                "Kh1",
+                "Qxg4",
+                "f3",
+                "Ng3+",
+                "Kg1",
+                "Nxf1",
+                "Rxf1",
+                "Qf4"
             ],
             [
                 "Ne2+",
@@ -133,32 +126,12 @@
                 "Nxf1",
                 "Kxf1",
                 "Rd4"
-            ],
-            [
-                "Ne2+",
-                "Kh1",
-                "Qxg4",
-                "f3",
-                "Ng3+",
-                "Kg1",
-                "Nxf1",
-                "Qxf1",
-                "Qf4"
-            ],
-            [
-                "Ne2+",
-                "Kh1",
-                "Qxg4",
-                "hxg4",
-                "Rh5+",
-                "gxh5",
-                "Rh4#"
             ]
-        ],
-        "to_move": "Black"
+        ]
     },
     "1-5": {
         "fen": "6k1/5pp1/8/5P2/R6p/1P3N1P/3rnrPK/6R1 b - - 0 1",
+        "to_move": "Black",
         "lines": [
             [
                 "Rxf3",
@@ -171,18 +144,18 @@
                 "Rxf3",
                 "gxf3",
                 "Nd4+",
-                "Kg2",
+                "Rg2",
                 "Nxf3+",
                 "Kh1",
                 "Rd1+",
                 "Rg1",
                 "Rxg1#"
             ]
-        ],
-        "to_move": "Black"
+        ]
     },
     "1-6": {
-        "fen": "6k1/6pp/8/4B3/R5r1/1P3n2/3r1R2/6KR w - - 0 1",
+        "fen": "6k1/5pp1/8/5P2/R6p/1P3n1P/3r4/6RK w - - 0 1",
+        "to_move": "White",
         "lines": [
             [
                 "Rg2",
@@ -190,17 +163,22 @@
                 "Rg1",
                 "Rxg1#"
             ]
-        ],
-        "to_move": "White"
+        ]
     },
     "1-7": {
-        "fen": "r5rk/ppp4p/5p2/3b4/4ppqQ/2P2n2/PP2R1PP/5R1K b - - 0 1",
+        "fen": "r2q2rk/ppp4p/3p4/2b2Q2/3pPPR1/2P2n2/PP3P1P/RNB4K b - - 0 1",
+        "to_move": "Black",
         "lines": [
             [
                 "Qh4",
                 "Rg2",
                 "Qxh2+",
                 "Rxh2",
+                "Rg1#"
+            ],
+            [
+                "Qh4",
+                "Rxh4",
                 "Rg1#"
             ],
             [
@@ -212,24 +190,24 @@
                 "Ke2",
                 "d3+",
                 "Kd2",
-                "Bxf2+"
+                "Bxf2"
             ]
-        ],
-        "to_move": "Black"
+        ]
     },
     "1-8": {
         "fen": "r4rk1/1pb2ppp/p2qbnn1/3pp3/1P6/1BP2N1P/PBN2PP1/R2Q1RK1 b - - 0 1",
+        "to_move": "Black",
         "lines": [
             [
                 "e4",
                 "Nfd4",
                 "Qh2#"
             ]
-        ],
-        "to_move": "Black"
+        ]
     },
     "1-9": {
-        "fen": "r4rk1/ppp2ppp/2nb1b2/3p4/3NpB2/2PQ1N2/PP3PPP/4RRK1 b - - 0 1",
+        "fen": "rb2r1k1/1p1b1ppp/p1nq4/3p4/3Nn3/1QB1PN2/PP2BPPP/2R2RK1 b - - 0 1",
+        "to_move": "Black",
         "lines": [
             [
                 "Nxd4",
@@ -243,13 +221,15 @@
                 "Bxd4",
                 "Nd2",
                 "Qd1",
+                "Nxf3+",
+                "Bxf3",
                 "Qxh2#"
             ]
-        ],
-        "to_move": "Black"
+        ]
     },
     "1-10": {
-        "fen": "5rk1/pp1n1ppp/p7/2p5/1B2B3/PP6/PP4Q1/2K4R w - - 0 1",
+        "fen": "5rk1/pp1nqrp1/2p3p1/4p3/4P1P1/1BP2P2/PP2Q3/3RK2R w K - 0 1",
+        "to_move": "White",
         "lines": [
             [
                 "Qh2"
@@ -257,35 +237,76 @@
         ]
     },
     "1-11": {
-        "fen": "4r1k1/Qp3ppp/p5b1/Ppp5/1P2P3/3N4/P4PPP/R5K1 w - - 0 1",
+        "fen": "5rk1/qp1r2pp/1bpp1p1B/p1nPpP1Q/P1P1P3/2N4P/1P3P1K/1R4R1 w - - 0 1",
+        "to_move": "White",
         "lines": [
             [
-                "Nxd5",
-                "exd5",
-                "Rxe7"
+                "Bxg7",
+                "Rxg7",
+                "Rxg7+",
+                "Kxg7",
+                "Rg1+",
+                "Kh8",
+                "Qg4"
             ],
             [
-                "Nxd5",
-                "exd5",
-                "Rxe7",
-                "f5"
+                "Rxg7+",
+                "Rxg7",
+                "Bxg7",
+                "Kxg7",
+                "Rg1+"
             ]
-        ],
-        "to_move": "White"
+        ]
     },
     "1-12": {
-        "fen": "1q1r2rk/p1pb1p1p/6p1/3p4/3B4/2P5/PPP2PPP/2KR2R1 b - - 0 1",
+        "fen": "2k1rb1r/ppp3pp/2np1q2/5b2/2B2P2/2P1BQ2/PP1N1P1P/2KR3R b - - 0 1",
+        "to_move": "Black",
         "lines": [
             [
-                "Rxc6+",
+                "d5",
+                "Bxd5",
+                "Qxc3+",
+                "bxc3",
+                "Ba3#"
+            ]
+        ]
+    },
+    "1-13": {
+        "fen": "2kr1bnr/pp1nqppp/2p1b3/8/4PB2/2N2NP1/PPP1Q2P/2KR1B1R w - - 0 1",
+        "to_move": "White",
+        "lines": [
+            [
+                "Qa6",
+                "Qc5",
+                "Na4",
+                "Qe3+",
+                "Bxe3",
+                "bxa6",
+                "Bxa6+",
+                "Kb8",
+                "Ne5",
+                "Kc7",
+                "Nxf7"
+            ],
+            [
+                "Qa6",
+                "bxa6",
+                "Bxa6#"
+            ],
+            [
+                "Qa6",
+                "Qc5",
+                "Na4",
+                "Qf2",
+                "Qxc6+",
                 "bxc6",
                 "Ba6#"
             ]
-        ],
-        "to_move": "Black"
+        ]
     },
     "ex1-1": {
-        "fen": "3r1rk1/pp3ppp/2pn4/1qpN4/5PP1/P5PQ/1PP5/1K1R4 w - - 0 1",
+        "fen": "3r1rk1/pp3ppp/3pn3/1qpN4/5PP1/P5PQ/1PP5/1K1R4 w - - 0 1",
+        "to_move": "White",
         "lines": [
             [
                 "Ne7+",
@@ -303,39 +324,33 @@
                 "Kf6",
                 "Nd5+"
             ]
-        ],
-        "to_move": "White",
-        "game": "M. Marco \u2013 Salter, Czernowitz 1929",
-        "title": "Anastasia's mate"
+        ]
     },
     "ex1-2": {
-        "fen": "6R1/3pqr1k/1p1p1r1p/p4p2/3P1P2/3P2Q1/PP4P1/2K3R1 w - - 0 1",
+        "fen": "6R1/2p1qr1k/1p1p1r1p/p3p3/2P1P3/2P3Q1/PP3P2/2K3R1 w - - 0 1",
+        "to_move": "White",
         "lines": [
             [
                 "Rh8+",
                 "Kxh8",
                 "Qg8#"
             ]
-        ],
-        "to_move": "White",
-        "game": "E. Jackson \u2013 D. Baird, England \u2013 USA 1896",
-        "title": "The queen + rook battery"
+        ]
     },
     "ex1-3": {
-        "fen": "2kr2nr/pp1n1ppp/2p1p3/8/1B1P1B2/2N2Q1P/1PPKBP2/7q w - - 0 1",
+        "fen": "2kr2nr/pp1n1ppp/2p1p3/8/1P1P1B2/2N2Q1P/1PPKBPP1/7q w - - 0 1",
+        "to_move": "White",
         "lines": [
             [
                 "Qxc6+",
                 "bxc6",
                 "Ba6#"
             ]
-        ],
-        "to_move": "White",
-        "game": "E. Canal \u2013 N.N., Simultaneous game 1934",
-        "title": "Boden's mate"
+        ]
     },
     "ex1-4": {
-        "fen": "5r2/p3Qnkp/1p3Np1/2p3P1/3q4/5P2/PP3R1r/4R1K1 w - - 0 1",
+        "fen": "5r2/p3Qnkp/1p3Np1/2p3P1/3q4/5P2/PP3R2/4R1K1 w - - 0 1",
+        "to_move": "White",
         "lines": [
             [
                 "Qxf8+",
@@ -344,24 +359,27 @@
                 "Kg7",
                 "Rg8#"
             ]
-        ],
-        "to_move": "White",
-        "game": "K. Ojanen \u2013 M. Peretz, Siegen Olympiad 1970",
-        "title": "The Arabian mate"
+        ]
     },
     "ex1-5": {
-        "fen": "r1b2r1k/ppb2ppB/3q4/8/2PN1n1Q/PP6/2B2PPP/R4RK1 b - - 0 1",
+        "fen": "r1b2r1k/ppb2ppB/3q4/8/2PN1n1Q/PP6/1B3PPP/R4RK1 b - - 0 1",
+        "to_move": "Black",
         "lines": [
             [
-                "Nh3+"
+                "Nh3+",
+                "Qxh3",
+                "Bxh3"
+            ],
+            [
+                "Nh3+",
+                "gxh3",
+                "Qxh2#"
             ]
-        ],
-        "to_move": "Black",
-        "game": "M. Shereshevsky \u2013 V. Kupreichik, Minsk 1976",
-        "title": "The queen + bishop battery"
+        ]
     },
     "ex1-6": {
         "fen": "5r1k/6p1/p2p1rRp/2pPpq1Q/8/PPp1P3/5P1R/K7 w - - 0 1",
+        "to_move": "White",
         "lines": [
             [
                 "Qxh6+",
@@ -373,44 +391,42 @@
                 "Kg8",
                 "Rxg7#"
             ]
-        ],
-        "to_move": "White",
-        "game": "M. Gurevich \u2013 N. Short, Rotterdam 1990",
-        "title": "Mate along open lines"
+        ]
     },
     "ex1-7": {
         "fen": "r1n3k1/pp2q2p/2ppr1pQ/4p3/8/2N4R/PPP3PP/5RK1 w - - 0 1",
+        "to_move": "White",
         "lines": [
             [
                 "Rf8+",
                 "Qxf8",
                 "Qxh7#"
             ]
-        ],
-        "to_move": "White",
-        "game": "J. Blackburne \u2013 W. Steinitz, London 1883",
-        "title": "The queen + rook battery"
+        ]
     },
     "ex1-8": {
-        "fen": "4rr1k/p4pb1/5R1p/1p3q2/3p4/3P2R1/PP1Q2BP/7K w - - 0 1",
+        "fen": "4rr1k/p4pb1/5R1p/1p2q3/3p4/3P2R1/PP1Q2BP/7K w - - 0 1",
+        "to_move": "White",
         "lines": [
             [
                 "Qxh6+",
                 "Bxh6",
-                "Rh6#"
+                "Rxh6#"
             ],
             [
                 "Qxh6+",
                 "Kg8",
                 "Rxg7#"
+            ],
+            [
+                "Rxh6+",
+                "Kg8"
             ]
-        ],
-        "to_move": "White",
-        "game": "E. Lobron \u2013 S. Bouaziz, Hanover 1983",
-        "title": "Mate along open lines"
+        ]
     },
     "ex1-9": {
-        "fen": "r4r1k/ppn4p/3p1N2/4P3/3pPN2/5K2/PPP5/6R1 w - - 0 1",
+        "fen": "r4r1k/ppn4p/2p2N2/4P3/2pP1N2/5K2/PPP5/6R1 w - - 0 1",
+        "to_move": "White",
         "lines": [
             [
                 "Ng6+",
@@ -426,13 +442,11 @@
                 "Kxf8",
                 "Nxh7+"
             ]
-        ],
-        "to_move": "White",
-        "game": "J. Loewenthal \u2013 A. Anderssen, London 1851",
-        "title": "The Arabian mate"
+        ]
     },
     "ex1-10": {
         "fen": "k1r5/1p4pq/p7/5n2/3nQ3/P7/RPP2PPP/2B2RK1 b - - 0 1",
+        "to_move": "Black",
         "lines": [
             [
                 "Ng3",
@@ -452,39 +466,28 @@
                 "Qxh7",
                 "Nde2#"
             ]
-        ],
-        "to_move": "Black",
-        "game": "N.N. \u2013 P. Morphy, New Orleans 1857",
-        "title": "Anastasia's mate"
+        ]
     },
     "ex1-11": {
         "fen": "5r1k/1p1br2p/pqnbpp2/3p4/3P4/P1NQ1N2/1PB2PPP/R3R1K1 w - - 0 1",
+        "to_move": "White",
         "lines": [
             [
                 "Nxd5",
                 "exd5",
                 "Rxe7"
             ]
-        ],
-        "to_move": "White",
-        "game": "Gnauk \u2013 B\u00f6m, Prague 1977",
-        "title": "The queen + bishop battery"
+        ]
     },
     "ex1-12": {
         "fen": "2kr1r2/pp1n3p/2p1bp2/8/5B2/8/PP2BP1P/2R1K1R1 w - - 0 1",
+        "to_move": "White",
         "lines": [
             [
                 "Rxc6+",
                 "bxc6",
                 "Ba6#"
             ]
-        ],
-        "to_move": "White",
-        "game": "L. Karlsson \u2013 Rogard, Sweden 1978",
-        "title": "Boden's mate"
-    },
-    "1-13": {
-        "lines": [],
-        "fen": "2k2b1r/pppqbppp/1p6/3bPB2/P7/1BN5/PP3PPP/R3QRK1 w - - 0 1"
+        ]
     }
 }

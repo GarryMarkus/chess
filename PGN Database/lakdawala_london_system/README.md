@@ -30,8 +30,15 @@ PGN Database/lakdawala_london_system/
 
 ## 🎯 PGN Engineering Specifications
 
-- **Zero Moves in Comments**: Every alternative move, sideline, tactical threat, or refutation is encoded as an interactive playable variation (`add_variation()`). No moves are trapped as inert text in `{ ... }`.
-- **Move 1 Starting Point**: All games and opening trees start from standard initial board FEN (`chess.STARTING_FEN`).
+- **Zero Moves in Comments (Rule A)**: Every alternative move, sideline, tactical threat, or refutation is encoded as an interactive playable variation (`add_variation()`). No moves are trapped as inert text in `{ ... }`.
+- **Move 1 Starting Point (Rule B)**: All games and opening trees start from standard initial board FEN (`chess.STARTING_FEN`).
+- **Theory + Practice in One File (Rule C)**: Complete self-contained coaching material with topic intros, key move notes, and end-of-game takeaways.
 - **Resignation Lines**: Games stop at the official resignation move; winning tactical refutations branch as clickable sibling variations.
-- **Visual Annotations**: Standardized color square lights (`[%csl ...]`) and color arrows (`[%cal ...]`) compatible with ChessBase and Lichess.
-- **Anonymity & Objective Voice**: All games tagged with `[Annotator "Chess Analysis"]`; zero external book branding; instructional text phrased in third-person analytical voice. Player names are retained solely in historical tournament game records.
+- **Visual Annotations (Rule D)**: Standardized color square lights (`[%csl ...]`) and color arrows (`[%cal ...]`) compatible with ChessBase and Lichess.
+- **Anonymity & Objective Voice (Rule E)**: All games tagged with `[Annotator "Chess Analysis"]`; zero external book branding; instructional text phrased in third-person analytical voice. If the author was a player, their name is replaced with `"White"` or `"Black"` in headers.
+- **Automated Validation (Rule F & G)**: Verified with `docs/validate_pgn.py` for 100% legal moves, zero hidden comments, and clean UTF-8.
+
+---
+
+### Change Log
+- 2026-10-20: PGN standards added

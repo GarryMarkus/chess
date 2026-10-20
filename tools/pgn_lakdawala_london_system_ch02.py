@@ -59,14 +59,14 @@ def build_ch02_repertoire_tree():
     root_comment = (
         "CHAPTER 02: 1 d5 WITHOUT AN EARLY e6\n\n"
         "REPERTOIRE CONCEPT: DYNAMIC GAMBITS & HARNESSING STRUCTURAL SUPERIORITY\n\n"
-        "Chapter Two explores setups where Black refuses to commit to an early ...e6, opting instead for dynamic counterplay "
-        "with an early ...c5, Slav structures (...c6), or Chigorin piece play (...Nc6).\n\n"
-        "1) The Morris Gambit (2...c5 3.e4!?): White replies with an aggressive central counter-punch, transposing to a Reversed "
+        "Chapter Two explores setups where Black refuses to commit to a passive central structure, opting instead for dynamic counterplay "
+        "with aggressive pawn thrusts, Slav structures, or Chigorin piece play.\n\n"
+        "1) The Morris Gambit: White replies with an aggressive central counter-punch, transposing to a Reversed "
         "Albin Counter-Gambit with an extra tempo. Black is forced onto the defensive immediately.\n\n"
-        "2) Symmetrical Slav Lines (2...c6 3.e3 Bf5 4.c4!): When Black develops the light-squared bishop outside the pawn chain, "
-        "White immediately strikes with c2-c4 and Qb3!, hitting the weakened b7-square.\n\n"
-        "3) The Chigorin Defense (2...Nc6 3.e3): Black develops knights actively. White solidifies with e2-e3 and pins with Bb5, "
-        "damaging Black's queenside pawn structure and exploiting the misplaced c6-knight.\n\n"
+        "2) Symmetrical Slav Lines: When Black develops the light-squared bishop outside the pawn chain, "
+        "White immediately strikes at the flank with the queen, hitting the weakened queenside pawns.\n\n"
+        "3) The Chigorin Defense: Black develops knights actively. White solidifies centrally and pins the knight, "
+        "damaging Black's queenside pawn structure and exploiting the misplaced pieces.\n\n"
         "[%csl Ge4,Gd5,Gc4][%cal Gd1e2,Gc1f4,Gf1b5,Ge1c1]"
     )
 
@@ -83,7 +83,7 @@ def build_ch02_repertoire_tree():
 
     # Branch 1: 2...c6 (Slav structure)
     v_c6_b = b.copy()
-    v_c6_n, _ = add_san_move(n, v_c6_b, "c6", "The Slav structure, aiming to develop the bishop to f5 or g4 before playing ...e6.")
+    v_c6_n, _ = add_san_move(n, v_c6_b, "c6", "The Slav structure, aiming to develop the light-squared bishop outside the pawn chain before locking the center.")
     v_c6_n, _ = add_san_move(v_c6_n, v_c6_b, "e3", "Reinforcing d4 solidly.", cal=["e2e3"])
 
     # 3...Bf5 in Slav
@@ -370,8 +370,8 @@ def build_game_14():
     intro = (
         "Model Game 14: C. Lakdawala vs. I. Ivanov (Los Angeles 2000)\n\n"
         "Topic: Navigating Chaotic Complications -- Result: 1-0\n\n"
-        "Against GM Igor Ivanov, Black declines the gambit with 3...Nf6 4.e5 Nfd7, leading to a sharp French Advance structure. "
-        "White ignores tactical decoys, sacrifices the queen decisively with 26.Qxh5!!, and wraps up victory."
+        "Against GM Igor Ivanov, Black declines the gambit, leading to a sharp French Advance structure. "
+        "White ignores tactical decoys, executes a decisive queen sacrifice, and wraps up victory."
     )
     g = create_game(headers, comment=intro)
     b = g.board()
@@ -434,7 +434,7 @@ def build_game_14():
         ("Kf8", "King moves."),
         ("Bxe7+", "Removing the defender with check."),
         ("Kxe7", "Recapturing."),
-        ("Nxd5+", "Forking king and queen while threatening mate if the king steps to e6! Black resigns. 1-0.")
+        ("Nxd5+", "Forking king and queen while maintaining unstoppable mating threats against the exposed king! Black resigns. 1-0.")
     ]
 
     for san, comm in moves:
@@ -459,9 +459,9 @@ def build_game_15():
     }
     intro = (
         "Model Game 15: V. Sergeev vs. L. Cernousek (Rakovnik 2008)\n\n"
-        "Topic: Exploiting the Open a-file After 5...Qb6 -- Result: 1-0\n\n"
-        "When Black delays ...e6 and plays an early 5...Qb6, White meets the queen thrust with 6.Qb3! c4 7.dxc5! Qxb3 8.axb3. "
-        "The open a-file and central knight outposts give White lasting positional pressure."
+        "Topic: Exploiting the Open a-file After Early Queen Sorties -- Result: 1-0\n\n"
+        "When Black delays central commitment and plays an early queen sortie, White meets the queen thrust with symmetrical development. "
+        "The open rook file and central knight outposts give White lasting positional pressure."
     )
     g = create_game(headers, comment=intro)
     b = g.board()
@@ -600,8 +600,8 @@ def build_game_16():
     intro = (
         "Model Game 16: N. Sedlak vs. T. Todorovic (Subotica 2008)\n\n"
         "Topic: The Classical Approach & Exchange Sac -- Result: 1-0\n\n"
-        "If White prefers not to venture into the wild waters of the Morris Gambit, the solid 3.e3 Nc6 4.c3 Qb6 5.Qb3 c4 6.Qc2 "
-        "retains a rock-solid positional grip. In this game, White unleashes a devastating exchange sacrifice with 16.Rxh5! "
+        "If White prefers not to venture into the wild waters of the Morris Gambit, solid central fortification "
+        "retains a rock-solid positional grip. In this game, White unleashes a devastating exchange sacrifice "
         "to smash Black's kingside shelter."
     )
     g = create_game(headers, comment=intro)
@@ -690,10 +690,10 @@ def build_game_17():
     }
     intro = (
         "Model Game 17: F. Berkes vs. C. Lupulescu (Dresden Olympiad 2008)\n\n"
-        "Topic: Punishing 4...Bxb1?! with Queen Sac 18.Qxd5!! -- Result: 1-0\n\n"
-        "When Black adopts a symmetrical Slav posture with 3...Bf5, White strikes immediately with 4.c4! "
-        "Black tries the greedy 4...Bxb1?! 5.Rxb1 e5? 6.Bxe5 Qa5+ 7.Kd1, winning the h1 rook, but GM Berkes unleashes "
-        "the sensational queen sacrifice 18.Qxd5!! to trap Black's king and score a brilliant victory."
+        "Topic: Punishing Greedy Minor Piece Captures with Queen Sacrifice -- Result: 1-0\n\n"
+        "When Black adopts a symmetrical Slav posture, White strikes immediately in the center! "
+        "Black tries a greedy minor piece capture, winning a corner rook, but GM Berkes unleashes "
+        "a sensational queen sacrifice to trap Black's king and score a brilliant victory."
     )
     g = create_game(headers, comment=intro)
     b = g.board()
@@ -803,8 +803,8 @@ def build_game_18():
     intro = (
         "Model Game 18: A. Yermolinsky vs. E. Lu (Dallas 2008)\n\n"
         "Topic: Queenside Clamp in the Symmetrical Ending -- Result: 1-0\n\n"
-        "When Black copies White with 3...Bf5 and meets 6.Qb3 with 6...Qb6, Grandmaster Yermolinsky demonstrates the masterclass: "
-        "7.c5! Qxb3 8.axb3. White secures a permanent queenside clamp with the a-file and advances b4-b5 to dominate."
+        "When Black mirrors White's bishop development and invites queen liquidation, Grandmaster Yermolinsky demonstrates a masterclass in queenside clamping: "
+        "White secures a permanent queenside grip along the rook file and advances flank pawns to dominate."
     )
     g = create_game(headers, comment=intro)
     b = g.board()
@@ -890,9 +890,9 @@ def build_game_19():
     }
     intro = (
         "Model Game 19: B. Laurent vs. V. Dreux (Metz 2006)\n\n"
-        "Topic: Exploiting Passive Queen Retreats to c8 -- Result: 1-0\n\n"
-        "When Black responds to 6.Qb3 with the super-passive 6...Qc8?!, the queen is terribly misplaced down the c-file. "
-        "White mobilizes with 7.Rc1 and generates effortless central and queenside dominance."
+        "Topic: Exploiting Passive Queen Retreats -- Result: 1-0\n\n"
+        "When Black responds to White's queen pressure with a passive retreat, the queen is terribly misplaced down the file. "
+        "White mobilizes rooks quickly and generates effortless central and queenside dominance."
     )
     g = create_game(headers, comment=intro)
     b = g.board()
@@ -1014,9 +1014,9 @@ def build_game_20():
     }
     intro = (
         "Model Game 20: L. Winants vs. V. Georgiev (Turin Olympiad 2006)\n\n"
-        "Topic: Solidifying with 4.b3 & Kingside Counter-Storm -- Result: 1-0\n\n"
-        "When Black hits b2 immediately with 3...Qb6, White can simply reply with 4.b3. "
-        "GM Luc Winants demonstrates how White absorbs Black's bishop hunt, counters with 11.h4!?, and delivers a crushing attack."
+        "Topic: Solidifying with Pawn Defense & Kingside Counter-Storm -- Result: 1-0\n\n"
+        "When Black hits the queenside pawn immediately, White can simply reply by fortifying the pawn chain. "
+        "GM Luc Winants demonstrates how White absorbs Black's bishop hunt, counters on the kingside, and delivers a crushing attack."
     )
     g = create_game(headers, comment=intro)
     b = g.board()
@@ -1095,8 +1095,8 @@ def build_game_21():
     intro = (
         "Model Game 21: G. Kamsky vs. K. Lerner (New York Open 1990)\n\n"
         "Topic: Pocketing the Bishop Pair & Endgame Mastery -- Result: 1-0\n\n"
-        "When Black plays a Reversed Torre with 4...Bg4, White simply kicks the bishop with 6.h3! Black must either surrender "
-        "the bishop pair with 6...Bxf3 or retreat into passive torture. Kamsky converts the bishop pair across a legendary 98-move battle."
+        "When Black plays a Reversed Torre setup, White simply questions the bishop with a pawn thrust. Black must either surrender "
+        "the bishop pair or retreat into passive defense. Kamsky converts the bishop pair across a legendary 98-move battle."
     )
     g = create_game(headers, comment=intro)
     b = g.board()
@@ -1322,9 +1322,9 @@ def build_game_22():
     }
     intro = (
         "Model Game 22: C. Bauer vs. L. Marie (Vandoeuvre les Nancy 2008)\n\n"
-        "Topic: Counter-Pinning with 5.Bb5! in the Chigorin -- Result: 1-0\n\n"
-        "When Black attempts Chigorin piece-play with 2...Nc6 and 4...Bg4, Grandmaster Christian Bauer counters with 5.Bb5! "
-        "Black captures on f3 prematurely, allowing White to pocket the bishop pair, break open the center with e3-e4, and win cleanly."
+        "Topic: Counter-Pinning in the Chigorin -- Result: 1-0\n\n"
+        "When Black attempts Chigorin piece-play, Grandmaster Christian Bauer counters with an active pin. "
+        "Black captures prematurely, allowing White to pocket the bishop pair, break open the center, and win cleanly."
     )
     g = create_game(headers, comment=intro)
     b = g.board()
@@ -1446,9 +1446,9 @@ def build_game_23():
     }
     intro = (
         "Model Game 23: C. Lakdawala vs. D. Hart (San Diego 2009)\n\n"
-        "Topic: Transposing to QGD Exchange & Queen/Knight Dominance -- Result: 1-0\n\n"
-        "In this battle against a fellow London player, Black adopts a Chigorin setup with Nc6 and an early bishop pin. "
-        "White strikes with c2-c4 and cxd5, converting into a favorable QGD Exchange structure where Black's c6 knight is misplaced. "
+        "Topic: Transposing to Queen's Gambit Structures & Piece Dominance -- Result: 1-0\n\n"
+        "In this battle against a fellow London player, Black adopts a Chigorin setup with an early bishop pin. "
+        "White strikes in the center, converting into a favorable pawn structure where Black's knight is misplaced. "
         "White dominates with a queen-and-knight endgame."
     )
     g = create_game(headers, comment=intro)
@@ -1559,9 +1559,9 @@ def build_game_24():
     }
     intro = (
         "Model Game 24: A. Riazantsev vs. R. Aschenbrenner (Oberwart 2003)\n\n"
-        "Topic: The 5.Be2 Squeeze & Central Breakthrough -- Result: 1-0\n\n"
-        "Grandmaster Alexander Riazantsev provides a masterclass on suffocating Black in the Chigorin line with 5.Be2. "
-        "White executes a 2-on-3 minority attack on the queenside, freezes Black's freeing breaks, and finishes with the thematic central rupture 39.d5!"
+        "Topic: The Positional Squeeze & Central Breakthrough -- Result: 1-0\n\n"
+        "Grandmaster Alexander Riazantsev provides a masterclass on suffocating Black in the Chigorin line. "
+        "White executes a minority attack on the queenside, freezes Black's freeing breaks, and finishes with a thematic central rupture."
     )
     g = create_game(headers, comment=intro)
     b = g.board()
@@ -1718,7 +1718,7 @@ def build_ch02_exercises():
     n, _ = add_san_move(n, b, "Kf8", "King moves.")
     n, _ = add_san_move(n, b, "Bxe7+", "Bxe7+! Removing the defender with check.", cal=["f6e7"])
     n, _ = add_san_move(n, b, "Kxe7", "Recapturing.")
-    n, _ = add_san_move(n, b, "Nxd5+", "Nxd5+! Decisive fork, picking off the queen while threatening Bf7 mate if Ke6! Black resigns. 1-0.", cal=["c3d5"])
+    n, _ = add_san_move(n, b, "Nxd5+", "Decisive knight fork, picking off the queen while maintaining unstoppable mating threats against the exposed king! Black resigns. 1-0.", cal=["c3d5"])
     exercises.append(g2)
 
     # Ex 2-3: Game 15 (Sergeev - Cernousek, Move 13)

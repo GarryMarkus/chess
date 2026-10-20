@@ -55,15 +55,14 @@ def build_ch02_repertoire_tree():
     root_comment = (
         "CHAPTER 02: PRIBYL/RAT VERSUS THE AUSTRIAN ATTACK: 5 e5\n\n"
         "REPERTOIRE CONCEPT: CONQUERING THE AUSTRIAN ADVANCE WITH DYNAMIC LIGHT-SQUARE PLAY\n\n"
-        "White's early f4 and e5 thrust represents the critical Austrian Attack attempt to refute the Pribyl/Rat by direct space expansion. "
-        "However, Black's system is structurally distinct from the Pirc Defense: Black's queen on a5 pins the c3-knight and prevents "
+        "White's early central pawn thrusts represent the critical Austrian Attack attempt to refute the Pribyl/Rat by direct space expansion. "
+        "However, Black's system is structurally distinct from the Pirc Defense: Black's early queen pin restricts the enemy knight and prevents "
         "easy defense of the central pawns.\n\n"
-        "Following the knight jump Ne4!, Black establishes an iron grip on the central light squares. White is faced with two fundamental paths:\n"
-        "1. The Pin Recovery Bd3, Nxc3, and Qd2!, pinning the knight against the black queen.\n"
-        "2. The Queen Guard Qf3, fortifying e4 and preparing rapid development.\n"
-        "3. Minor alternatives like Bd2 or Nf3.\n\n"
-        "Black counters with profound tactical resources, including the devastating bishop deflection ...Bh6!! and the Marshall-style "
-        "pawn offer ...f5!, seizing immediate dynamic equality. [%csl Ge5,Ge4,Ga5][%cal Gc8g4,Gf6e4,Gd8a5]"
+        "Following the centralized knight leap, Black establishes an iron grip on the central light squares. White is faced with several fundamental paths:\n"
+        "1. The Pin Recovery: Developing the bishop and recovering the pin against the black queen.\n"
+        "2. The Queen Guard: Developing the queen to fortify the center and prepare rapid mobilization.\n"
+        "3. Minor alternatives with bishop development or knight development.\n\n"
+        "Black counters with profound tactical resources, including devastating bishop deflections and fearless central pawn counter-breaks. [%csl Ge5,Ge4,Ga5][%cal Gc8g4,Gf6e4,Gd8a5]"
     )
 
     g = create_game(headers, comment=root_comment, csl=["Ge5", "Ge4", "Ga5"], cal=["c8g4", "f6e4", "d8a5"])
@@ -233,8 +232,8 @@ def build_ch02_model_games():
         comment=(
             "CHAPTER 02: PRIBYL/RAT VERSUS THE AUSTRIAN ATTACK: 5 e5\n\n"
             "MODEL GAME 10: SUETIN - HODGSON (LONDON 1991)\n\n"
-            "GM Julian Hodgson unveils the stunning tactical trick with g6, dxe5, and the bishop sacrifice Bh6!!, "
-            "deflecting White's queen and snatching the a1-rook."
+            "GM Julian Hodgson unveils a stunning tactical resource with kingside fianchetto preparation, central liquidation, and a brilliant bishop sacrifice, "
+            "deflecting White's queen and snatching the corner rook."
         )
     )
     b10 = g10.board()
@@ -306,7 +305,7 @@ def build_ch02_model_games():
         comment=(
             "CHAPTER 02: PRIBYL/RAT VERSUS THE AUSTRIAN ATTACK: 5 e5\n\n"
             "MODEL GAME 12: KRIZSANY - TOLNAI (BALATONBERENY 1996)\n\n"
-            "Tolnai introduces the bold Marshall-style sacrifice f5! against Qf3. "
+            "Tolnai introduces a bold Marshall-style pawn sacrifice against White's queen development. "
             "Black dominates the central light squares and easily secures the draw."
         )
     )
@@ -344,7 +343,7 @@ def build_ch02_model_games():
         comment=(
             "CHAPTER 02: PRIBYL/RAT VERSUS THE AUSTRIAN ATTACK: 5 e5\n\n"
             "MODEL GAME 13: SHAW - MILES (SCARBOROUGH 2001)\n\n"
-            "Tony Miles plays with trademark audacity, snatching the b2 pawn with the queen (Qb6!?) and dodging White's "
+            "Tony Miles plays with trademark audacity, snatching the enemy queenside pawn with an audacious queen raid and dodging White's "
             "vicious counter-attack to split the point."
         )
     )
@@ -382,8 +381,8 @@ def build_ch02_model_games():
         comment=(
             "CHAPTER 02: PRIBYL/RAT VERSUS THE AUSTRIAN ATTACK: 5 e5\n\n"
             "MODEL GAME 14: STEARNS - ALTOUNIAN (SAN FRANCISCO 2001)\n\n"
-            "IM Levon Altounian executes the move order finesse with f5!, reaching an ideal French setup "
-            "before punishing White's slip with the sharp knight fork trick (Nd2!)."
+            "IM Levon Altounian executes an instructive move order finesse with a central pawn thrust, reaching an ideal French setup "
+            "before punishing White's slip with a sharp knight deflection tactic."
         )
     )
     b14 = g14.board()
@@ -594,7 +593,7 @@ def build_ch02_book_exercises():
             "Section": "Book Exercises",
             "Topic": "Exercise 2-5: The Brazen Queen Raid (10...Qb6!?)"
         },
-        comment="EXERCISE 2-5 (Black to move):\nWhite has just recaptured with the king on d2. Find Black's shocking queen sortie attacking b2 and d4 simultaneously. [%csl Gb6,Gb2,Gd4][%cal Ga5b6]"
+        comment="EXERCISE 2-5 (Black to move):\nWhite has just recaptured with the king on d2. Find Black's shocking queen sortie creating simultaneous double threats against enemy weaknesses. [%csl Gb6,Gb2,Gd4][%cal Ga5b6]"
     )
     b5 = g5.board()
     n5 = g5

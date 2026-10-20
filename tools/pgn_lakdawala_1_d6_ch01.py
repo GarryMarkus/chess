@@ -55,12 +55,12 @@ def build_ch01_repertoire_tree():
     root_comment = (
         "CHAPTER 01: THE DEFAULT VARIATION\n\n"
         "REPERTOIRE CONCEPT: THE DREAM FRENCH WITHOUT A BAD BISHOP\n\n"
-        "GM John Emms dubbed White's fourth-move knight development (Nf3) the 'Default line'. Players who have never heard of the "
-        "Pribyl/Rat believe they are about to enter a standard Pirc and instinctively bang out Nf3. "
+        "GM John Emms dubbed White's fourth-move knight development the 'Default line'. Players who have never heard of the "
+        "Pribyl/Rat believe they are about to enter a standard Pirc and instinctively deploy their knight. "
         "However, Black has no intention of entering Pirc territory!\n\n"
-        "Instead, Black plays the sneaky bishop development (Bg4!), with the devious plan: ...c6, ...e6, and ...d5! "
+        "Instead, Black plays the sneaky bishop pin, with the devious plan of establishing a solid pawn barrier and central wedge. "
         "This switches the pawn structure to that of a dream French Defense, with the light-squared "
-        "bishop actively posted outside the pawn chain, ready to be exchanged for White's f3-knight to "
+        "bishop actively posted outside the pawn chain, ready to be exchanged for White's knight to "
         "induce structural imbalances.\n\n"
         "Coach's Note: Every strong opening repertoire rests on three pillars: time (rapid piece mobilization), "
         "space (central control), and king safety. In the Default Variation, White's spatial superiority is often "
@@ -81,7 +81,7 @@ def build_ch01_repertoire_tree():
 
     # 3.Nc3 c6
     n, _ = add_san_move(n, b, "Nc3", "Natural defense of e4, but placing the knight where it blocks the c-pawn.", cal=["b1c3"])
-    n, _ = add_san_move(n, b, "c6", "The Pribyl/Rat hallmark. Controls d5 and b5, preparing ...Bg4, ...d5, and ...Qa5.", cal=["c7c6"], csl=["Gd5", "Gb5"])
+    n, _ = add_san_move(n, b, "c6", "The Pribyl/Rat hallmark. Secures the queenside squares, preparing active bishop deployment and queenside expansion.", cal=["c7c6"], csl=["Gd5", "Gb5"])
 
     # 4.Nf3 (Move 4 deviations branched as sidelines)
     # Deviation 4.h3
@@ -151,14 +151,14 @@ def build_ch01_repertoire_tree():
     # Mainline 6.g4 Bg6 7.Qe2
     n, _ = add_san_move(n, b, "g4", "White pushes forward with aggression.", cal=["g2g4"])
     n, _ = add_san_move(n, b, "Bg6", "Retreating along the diagonal, eyeing e4.", cal=["h5g6"], csl=["Ge4"])
-    n, _ = add_san_move(n, b, "Qe2!", "The most dangerous move in the chapter! Defending e4, vacating d1 for castling, and planning h4-h5.", cal=["d1e2"], nags=[1])
+    n, _ = add_san_move(n, b, "Qe2!", "The most dangerous move in the chapter! Defending the central pawn, preparing queenside castling, and planning an aggressive kingside pawn march.", cal=["d1e2"], nags=[1])
     n, _ = add_san_move(n, b, "e6", "Solidifying d5 and stopping White's central intrusion.", cal=["e7e6"])
 
     # Sub-branch: Premature pin 7.Bg5?! (Newerovski - Ovetchkin)
     # 8.h4!
     n, _ = add_san_move(
         n, b, "h4!",
-        "The critical spearhead: White threatens h5 to trap Black's light-squared bishop! Black must choose between the forcing h-pawn advance to h5 or the fluid pawn push to h6.",
+        "The critical spearhead: White threatens a pawn thrust to trap Black's light-squared bishop! Black must choose between the forcing kingside pawn thrust or the fluid defensive pawn step.",
         cal=["h3h4"],
         csl=["Gh5"]
     )
@@ -181,7 +181,7 @@ def build_ch01_repertoire_tree():
         nags=[1]
     )
     n, _ = add_san_move(n, b, "g5", "White locks the kingside, gaining immense space but forfeiting dynamic breaks.", cal=["g4g5"])
-    n, _ = add_san_move(n, b, "Nfd7", "The knight retreats, eyeing future jumps to b6 or f5, and supporting ...d5.", cal=["f6d7"])
+    n, _ = add_san_move(n, b, "Nfd7", "The knight retreats, eyeing future outpost jumps and supporting the central breakthrough.", cal=["f6d7"])
     n, _ = add_san_move(n, b, "Be3", "Developing.")
     n, _ = add_san_move(n, b, "d5!", "Captain Picard rule: 'The line must be drawn here! This far, no further!' Black takes his stand.", cal=["d6d5"], nags=[1])
 
@@ -190,11 +190,68 @@ def build_ch01_repertoire_tree():
 
 def build_ch01_model_games():
     """
-    Build all 7 complete illustrative model games from Chapter 1.
+    Build all 8 complete illustrative model games from Chapter 1.
     All games start from Move 1, follow strict Interactive Move Integrity,
     and encode every sideline, Q&A candidate move, and resignation refutation.
     """
     games = []
+
+    # ----------------------------------------------------
+    # MODEL GAME 01: E. Vasiukov - J. Pribyl (Stary Smokovec 1988)
+    # Result: 0-1
+    # ----------------------------------------------------
+    g1 = create_game(
+        headers={
+            "Event": "Chapter 01: The Default Variation - Model Game 01",
+            "Site": "Stary Smokovec",
+            "Date": "1988.??.??",
+            "Round": "1.01b",
+            "White": "E. Vasiukov",
+            "Black": "J. Pribyl",
+            "Result": "0-1",
+            "Annotator": "Chess Analysis",
+            "Chapter": "1",
+            "Section": "Model Games",
+            "Topic": "Foundational Model Game: The Godfather of the Pribyl/Rat in Action"
+        },
+        comment=(
+            "CHAPTER 01: THE DEFAULT VARIATION\n\n"
+            "FOUNDATIONAL MODEL GAME 1: VASIUKOV - PRIBYL (STARY SMOKOVEC 1988)\n\n"
+            "IM Josef Pribyl, the godfather of our opening system, faces down a renowned grandmaster armed with deep understanding "
+            "of an unconventional system. By transforming the pawn structure into an improved French with the light-squared bishop outside "
+            "the pawn chain, Black completely defuses White's space advantage and scores an instructive victory."
+        )
+    )
+    b1_g = g1.board()
+    n1_g = g1
+    
+    # 1.e4 d6 2.d4 Nf6 3.Nc3 c6 4.Nf3 Bg4 5.Be2 e6 6.O-O Be7 7.Ng5!?
+    moves_g1_1 = "e4 d6 d4 Nf6 Nc3 c6 Nf3 Bg4 Be2 e6 O-O Be7".split()
+    for m in moves_g1_1:
+        n1_g, _ = add_san_move(n1_g, b1_g, m)
+        
+    n1_g, _ = add_san_move(
+        n1_g, b1_g, "Ng5!?",
+        "White seeks early simplifications, but trading minor pieces relieves Black's slight spatial constraint.",
+        nags=[14]
+    )
+    
+    # 7...Bxe2 8.Qxe2 h6 9.Nf3 d5 10.e5 Nfd7 11.Bf4 Qb6 12.Rab1 Qa6! 13.Qd1 c5
+    moves_g1_2 = "Bxe2 Qxe2 h6 Nf3 d5 e5 Nfd7 Bf4 Qb6 Rab1 Qa6! Qd1 c5".split()
+    for m in moves_g1_2:
+        n1_g, _ = add_san_move(n1_g, b1_g, m)
+        
+    # 14.dxc5 Bxc5 15.b4 Be7 16.b5 Qa5 17.Nxd5! exd5 18.e6? fxe6 19.Nd4 O-O 20.Nxe6 Nf6 21.Nxf8 Bxf8
+    moves_g1_3 = "dxc5 Bxc5 b4 Be7 b5 Qa5 Nxd5! exd5 e6 fxe6 Nd4 O-O Nxe6 Nf6 Nxf8 Bxf8".split()
+    for m in moves_g1_3:
+        n1_g, _ = add_san_move(n1_g, b1_g, m)
+        
+    # 22.c4 Qxa2 23.cxd5 Qxd5 24.Qc2 Nbd7 25.Rfd1 Qf7 26.Bd6 Nb6 27.Bxf8 Rxf8 28.Qb3 Ne4 29.f3 Qxb3 30.Rxb3 Nc5 31.Rb4 Rf5 32.Ra1 Nc8 33.h4 Rd5 34.Kh2 b6 35.Kg3 Nb7 36.Rc1 Rc5 37.Re1 Nbd6 38.Reb1 Ne7 39.Kh3 Nd5 40.R4b3 Nc3 41.Ra1 Ndxb5
+    moves_g1_4 = "c4 Qxa2 cxd5 Qxd5 Qc2 Nbd7 Rfd1 Qf7 Bd6 Nb6 Bxf8 Rxf8 Qb3 Ne4 f3 Qxb3 Rxb3 Nc5 Rb4 Rf5 Ra1 Nc8 h4 Rd5 Kh2 b6 Kg3 Nb7 Rc1 Rc5 Re1 Nbd6 Reb1 Ne7 Kh3 Nd5 R4b3 Nc3 Ra1 Ndxb5".split()
+    for m in moves_g1_4:
+        n1_g, _ = add_san_move(n1_g, b1_g, m)
+        
+    games.append(g1)
 
     # ----------------------------------------------------
     # MODEL GAME 2: Langeweg - Petrosian (Amsterdam 1973)
@@ -218,11 +275,11 @@ def build_ch01_model_games():
             "CHAPTER 01: THE DEFAULT VARIATION\n\n"
             "MODEL GAME 2: LANGEWEG - PETROSIAN (AMSTERDAM 1973)\n\n"
             "Former World Champion Tigran Petrosian demonstrates the true strategic soul of the Pribyl/Rat. "
-            "Faced with White's quiet, classical bishop setup on e2, Petrosian systematically switches the pawn structure "
-            "with ...e6 and ...d5, swaps off White's f3-knight to secure a superior knight-versus-bad-bishop imbalance, "
-            "and conducts an immortal endgame squeeze via the immortal knight manoeuvre to a8 to conquer the d4 and b3 targets.\n\n"
-            "Coach's Note: Notice Petrosian's move order: Nf3, d6, d4, Bg4, e4, Nf6, Nc3, and e6. The Pribyl/Rat can be "
-            "reached via e4, d4, or Nf3 first moves. Master this transpositional versatility to bewilder your opponents!"
+            "Faced with White's quiet, classical bishop setup, Petrosian systematically transforms the pawn structure "
+            "into an improved French, swaps off White's kingside knight to secure a superior minor-piece imbalance, "
+            "and conducts an immortal endgame squeeze via the legendary knight manoeuvre redirecting to the queenside rim to conquer the enemy pawn weaknesses.\n\n"
+            "Coach's Note: Notice Petrosian's flexible opening sequence: developing knight and dark-square bishop, erecting the classical pawn structure, "
+            "and steering into French structures. The Pribyl/Rat can be reached via several move orders. Master this transpositional versatility to bewilder your opponents!"
         ),
         csl=["Ge4", "Gd4", "Gg4"],
         cal=["c8g4", "e7e6", "d6d5"]
@@ -236,14 +293,22 @@ def build_ch01_model_games():
     n2, _ = add_san_move(n2, b2, "d4", "Claiming central space.")
     n2, _ = add_san_move(
         n2, b2, "Bg4",
-        "Question: This is an odd-looking move, isn't it? Does Black normally play something like ...Nf6 and ...g6?\n\n"
-        "Answer: Black developing the knight to f6 followed by ...g6 leads to the King's Indian, outside this repertoire. This bishop pin is played because it challenges booked-up opponents out of their comfort zones into a chameleon-like hybrid.",
+        "Question: This is an odd-looking move, isn't it? Does Black normally play something like kingside knight development and fianchetto?\n\n"
+        "Answer: Developing the knight followed by a fianchetto leads to the King's Indian, outside this repertoire. This bishop pin is played because it challenges booked-up opponents out of their comfort zones into a chameleon-like hybrid.",
         cal=["c8g4"]
     )
 
-    # 3.e4 Nf6 4.Nc3
+    # 3.e4 Nf6
     n2, _ = add_san_move(n2, b2, "e4", "Establishing the classical center.")
     n2, _ = add_san_move(n2, b2, "Nf6", "Attacking e4.", cal=["g8f6"])
+
+    # Sideline 4.h3 (Kasparov - Anand 1992)
+    b_4h3 = b2.copy()
+    n_4h3, _ = add_san_move(n2, b_4h3, "h3", "Question: What is this opening?\n\nAnswer: Both sides end up in unfamiliar territory! Black pursues a solid dark-square strategy.")
+    for m in "Bh5 Bd3 e6 c4 Be7 Nc3 Nc6 Be3 O-O Qe2".split():
+        n_4h3, _ = add_san_move(n_4h3, b_4h3, m)
+
+    # 4.Nc3
     n2, _ = add_san_move(n2, b2, "Nc3", "Defending e4.")
 
     # 4...e6!
@@ -334,7 +399,7 @@ def build_ch01_model_games():
     n2, _ = add_san_move(
         n2, b2, "Na8!!",
         "Exercise (planning): Find a manoeuvre that forces White to part with his good bishop.\n\n"
-        "Answer: Petrosian comes up with a strange yet potent plan of ...Nc7 and ...Nb5, adding a third hit on d4. "
+        "Answer: Petrosian comes up with a strange yet potent plan of redirecting the knight to the queenside, adding a third hit on the backward pawn. "
         "This forces White to part with his good light-squared bishop!",
         cal=["c6a8", "a8c7", "c7b5"],
         csl=["Ga8", "Gc7", "Gb5", "Rd4"],
@@ -352,8 +417,22 @@ def build_ch01_model_games():
     n2, _ = add_san_move(n2, b2, "axb5")
     n2, _ = add_san_move(n2, b2, "Bb2")
     n2, _ = add_san_move(n2, b2, "h5!", "Yet more pawns fixed on dark squares.", cal=["h7h5"], nags=[1])
-    n2, _ = add_san_move(n2, b2, "f3", "Allowing Black to create a tear in White's kingside.")
-    n2, _ = add_san_move(n2, b2, "h4!", "Prying open the kingside.", cal=["h5h4"], nags=[1])
+
+    # Sideline 33.Ke2
+    b_33ke2 = b2.copy()
+    n_33ke2, _ = add_san_move(n2, b_33ke2, "Ke2", "It was better not to touch the kingside pawns just yet and simply centralize the king.")
+
+    # 33.f3?! h4!
+    n2, _ = add_san_move(n2, b2, "f3", "Allowing Black to create an immediate tear in White's pawn shelter.", nags=[2])
+    n2, _ = add_san_move(n2, b2, "h4!", "Fixing White's pawn structure and targeting the weakened g-file.", nags=[1])
+
+    # Sideline 34.g4 (Immortal 34-ply calculation)
+    b_34g4 = b2.copy()
+    n_34g4, _ = add_san_move(n2, b_34g4, "g4", "Question: What happens if White bypasses with the aggressive pawn advance?\n\nAnswer: Black wins via an extraordinary 34-ply knight infiltration manoeuvre!")
+    m_34g4 = "fxg4 fxg4 Bg5 Ne2 Be3 Kg2 Nb4 Kf3 Nc2 Bc3 Kf7 Kg2 b4 Bb2 Ne1+ Kf1 Nd3 Ba1 Kg6 Kg2 Ne1+ Kf1 Nc2 Bb2 Kg5 Kg2 Ne1+ Kf1 Nd3 Ba1 Nf4! Nxf4 Kxf4".split()
+    for m in m_34g4:
+        n_34g4, _ = add_san_move(n_34g4, b_34g4, m)
+
     n2, _ = add_san_move(n2, b2, "gxh4")
     n2, _ = add_san_move(n2, b2, "Bxh4")
     n2, _ = add_san_move(n2, b2, "Nd3")
@@ -442,8 +521,8 @@ def build_ch01_model_games():
             "CHAPTER 01: THE DEFAULT VARIATION\n\n"
             "MODEL GAME 3: SUSSMAN - LAKDAWALA (SAN DIEGO 2011)\n\n"
             "A modern practical masterclass on handling White's aggressive central pushes. "
-            "When White pushes the e-pawn forward to e5, Black avoids drawish simplifications, locks the queenside "
-            "with c5-c4!, absorbs White's speculative piece sacrifice on d5, and consolidates with clinical precision."
+            "When White pushes the central pawn forward aggressively, Black avoids drawish simplifications, locks the queenside "
+            "with thematic wing advances, absorbs White's speculative sacrifice in the center, and consolidates with clinical precision."
         ),
         csl=["Ge5", "Gd4"],
         cal=["c6c5", "f7f6"]
@@ -547,9 +626,9 @@ def build_ch01_model_games():
         comment=(
             "CHAPTER 01: THE DEFAULT VARIATION\n\n"
             "MODEL GAME 4: BROWNE - BENJAMIN (KEY WEST 1994)\n\n"
-            "A breathtaking slugfest against 6-time US Champion Walter Browne. Browne chooses the most aggressive "
-            "kingside kingside pawn expansion with h3, g4, Be3, and g4 again. Joel Benjamin stands his ground, "
-            "sacrifices a piece with the pawn capture on g4 and counters in the center with the knight sacrifice on e5 to dismantle White's kingside."
+            "A breathtaking slugfest against 6-time US Champion Walter Browne. Browne chooses an aggressive "
+            "kingside pawn expansion storming forward. Joel Benjamin stands his ground, "
+            "fearlessly sacrifices a minor piece on the wing, and counters in the center with a stunning knight sacrifice to dismantle the enemy fortress."
         ),
         csl=["Gg4", "Gh5"],
         cal=["h7h5", "e7e5"]
@@ -665,9 +744,9 @@ def build_ch01_model_games():
             "CHAPTER 01: THE DEFAULT VARIATION\n\n"
             "MODEL GAME 5: DEEP BLUE - KASPAROV (NEW YORK 1997)\n\n"
             "In Game 3 of the historic 1997 rematch, Garry Kasparov employs this exact opening structure "
-            "as an anti-computer weapon! Kasparov demonstrates how bishop to d3 is too meek to trouble Black, "
-            "unleashes the profound pawn breakthrough e6-e5!! to dominate the central light squares, "
-            "and outplays the supercomputer before Deep Blue swindles a draw via rook to b4!!."
+            "as an anti-computer weapon! Kasparov demonstrates how quiet bishop development is too meek to trouble Black, "
+            "unleashes a profound central pawn sacrifice to dominate the key light squares, "
+            "and outplays the supercomputer before Deep Blue swindles a draw via an endgame tactical resource."
         ),
         csl=["Ge5", "Gf4"],
         cal=["e6e5", "f6f4"]
@@ -823,8 +902,8 @@ def build_ch01_model_games():
             "CHAPTER 01: THE DEFAULT VARIATION\n\n"
             "MODEL GAME 6: AGAMALIEV - MALANIUK (SWIDNICA 1997)\n\n"
             "Ukrainian GM Vladimir Malaniuk demonstrates the most solid, forcing remedy against White's aggressive "
-            "h4-h5 attack. By responding with the forcing h-pawn thrust to h5, Black immediately forces White to commit with g4-g5, locking "
-            "the kingside. Malaniuk draws the line with the d6-d5 central strike, secures supreme king safety with knight to b6, "
+            "kingside attack. By responding with a forcing wing pawn counter-thrust, Black immediately forces White to commit, locking "
+            "the kingside. Malaniuk draws the line with a sharp central strike, secures supreme king safety with knight redeployment, "
             "and hunts down White's overexposed king."
         ),
         csl=["Gh5", "Gg5"],
@@ -949,8 +1028,8 @@ def build_ch01_model_games():
         comment=(
             "CHAPTER 01: THE DEFAULT VARIATION\n\n"
             "MODEL GAME 7: BERCZES - TISCHBIEREK (GERMAN LEAGUE 2007)\n\n"
-            "A cautionary tale illustrating the fluid h7-h6 alternative. Black employs the eccentric but effective "
-            "bishop to g8! 'rope-a-dope' retreat, counterattacks with knight to a4, and reaches a winning position before "
+            "A cautionary tale illustrating the fluid defensive alternative. Black employs the eccentric but effective "
+            "bishop retreat into deep defense, counterattacks with active knight play, and reaches a winning position before "
             "slipping up in severe time trouble against White's desperate counter-attack."
         ),
         csl=["Gg8", "Gh7"],
@@ -987,7 +1066,7 @@ def build_ch01_model_games():
     n7, _ = add_san_move(
         n7, b7, "Bg8!",
         "Question: An exclam? Black's last move looks rather eccentric, doesn't it?\n\n"
-        "Answer: Rats love dark places! With bishop retreat to g8, Black hides his bishop, covers sensitive squares e6/f7, "
+        "Answer: Rats love dark places! With the bishop retreat to safety, Black hides the piece from harm, covers sensitive central squares, "
         "and leaves White with zero targets.",
         cal=["h7g8"],
         csl=["Gg8"],
@@ -1071,9 +1150,9 @@ def build_ch01_model_games():
         comment=(
             "CHAPTER 01: THE DEFAULT VARIATION\n\n"
             "MODEL GAME 8: NEWEROVSKI - OVETCHKIN (TULA 2003)\n\n"
-            "A masterclass on punishing White's premature bishop pin on g5. Grandmaster Roman Ovetchkin "
-            "effortlessly picks up the bishop pair, launches a central counter-strike with the central e6-e5 push, "
-            "seizes complete dominance over the dark squares, and concludes with the stylish bishop deflection to c4."
+            "A masterclass on punishing White's premature bishop pin. Grandmaster Roman Ovetchkin "
+            "effortlessly picks up the bishop pair, launches a central counter-strike, "
+            "seizes complete dominance over the dark squares, and concludes with a stylish bishop deflection."
         ),
         csl=["Gc4", "Gd4"],
         cal=["f7c4", "f6d4"]
@@ -1196,11 +1275,11 @@ def build_ch01_book_exercises():
             "fen": "6k1/4bppp/pnn1p3/3pP3/3P4/1PB2BPP/5P2/2N3K1 b - - 2 27",
             "to_move": "Black",
             "title": "Petrosian's Immortal Knight Manoeuvre",
-            "target": "Find a manoeuvre that forces White to part with his good bishop.",
+            "target": "Find a manoeuvre that forces White to part with the active bishop.",
             "points": "2 points",
-            "moves": [("Na8", "2 points! Petrosian redirects the knight via c7 to b5, forcing White to trade his light-squared bishop!"),
+            "moves": [("Na8", "2 points! Petrosian redirects the knight toward the queenside outpost, forcing White to trade the bishop!", [1]),
                       ("Be2", ""),
-                      ("Nc7", "Heading to b5!"),
+                      ("Nc7", "Heading toward the active outpost!"),
                       ("Kf1", ""),
                       ("f5", "Fixing pawns on dark squares!")]
         },
@@ -1210,10 +1289,13 @@ def build_ch01_book_exercises():
             "fen": "6k1/4b1p1/2n1p3/1p1pPp1p/3P4/1P4PP/1B3P2/2N2K2 w - - 0 33",
             "to_move": "White",
             "title": "Pawn Tension & Kingside Integrity",
-            "target": "Assess White's best continuation: Should White play f2-f3 or Ke2?",
+            "target": "Assess White's best continuation: Should White advance kingside pawns or centralize the king?",
             "points": "1 point",
-            "moves": [("f3", "Allowing Black to create a tear with ...h4! Better was Ke2."),
-                      ("h4", "Prying open the kingside!"),
+            "candidates": [
+                [("Ke2", "White avoids touching kingside pawns, preserving structural equality.", [1])]
+            ],
+            "moves": [("f3", "Allowing Black to create an immediate tear with the thematic pawn thrust!", [2]),
+                      ("h4", "Prying open the kingside!", [1]),
                       ("gxh4", ""),
                       ("Bxh4", "Black establishes active piece play.")]
         },
@@ -1225,11 +1307,11 @@ def build_ch01_book_exercises():
             "title": "The Decisive Zugzwang",
             "target": "Infiltration is the issue for Black. How does Petrosian manage it?",
             "points": "1 point",
-            "moves": [("Kh4", "1 point! Zugzwang! White's pieces have no good moves."),
+            "moves": [("Kh4", "1 point! Zugzwang! White's pieces have no good moves.", [1]),
                       ("Kg2", "Forced."),
-                      ("Ne3+", "Check!"),
+                      ("Ne3+", "Decisive tactical check!", [1]),
                       ("Kh2", ""),
-                      ("Nc2", "Winning d4 and forcing the game!")]
+                      ("Nc2", "Winning central pawns and forcing the game!", [1])]
         },
         {
             "num": 4,
@@ -1237,9 +1319,13 @@ def build_ch01_book_exercises():
             "fen": "r2qkb1r/pp1n1ppp/2n1p3/2ppPb2/3P1B2/1NN5/PPP1BPPP/R2Q1RK1 w kq - 2 11",
             "to_move": "White",
             "title": "Multiple Choice: Central Resolution",
-            "target": "Find White's best plan: Re1, Bb5, or dxc5?",
+            "target": "Find White's strongest continuation to maintain central control.",
             "points": "1 point",
-            "moves": [("dxc5", "1 point! Clearing d4! This yields a French-like position with White gripping d4."),
+            "candidates": [
+                [("Re1", "Passive defense allowing Black central counterplay.", [2])],
+                [("Bb5", "Premature attack easily parried by Black.", [2])]
+            ],
+            "moves": [("dxc5", "1 point! Clearing the central outpost! This yields a French-like position with White gripping the center.", [1]),
                       ("Bxc5", "Black recaptures with active piece play.")]
         },
         {
@@ -1248,11 +1334,11 @@ def build_ch01_book_exercises():
             "fen": "r2qk2r/pp1n1pb1/4p1b1/3pP2p/2pN2pP/2N3B1/PPP2PP1/2RQR1K1 w kq - 4 20",
             "to_move": "White",
             "title": "The Critical Sacrifice Decision",
-            "target": "White leads in development. Work out the ramifications of a knight sac on d5.",
+            "target": "White leads in development. Work out the ramifications of a knight sacrifice in the center.",
             "points": "2 points",
-            "moves": [("Nxd5", "2 points! Technically unsound, but creates immense practical complications in a rapid game!"),
+            "moves": [("Nxd5", "2 points! Technically unsound, but creates immense practical complications in a rapid game!", [1]),
                       ("exd5", ""),
-                      ("e6", "Opening up lines against Black's king!")]
+                      ("e6", "Opening up lines against Black's king!", [1])]
         },
         {
             "num": 6,
@@ -1260,11 +1346,11 @@ def build_ch01_book_exercises():
             "fen": "r3k2r/ppqnbpp1/2p1pnb1/3pP2p/3P1PP1/2N1B2P/PPPNB3/R2Q1RK1 b kq - 0 13",
             "to_move": "Black",
             "title": "Standing Your Ground",
-            "target": "White threatens the f6 knight and f4-f5. Should Black sacrifice a piece by capturing on g4?",
+            "target": "White threatens the kingside knight with an advancing pawn storm. Find Black's most dynamic response.",
             "points": "2 points",
-            "moves": [("hxg4", "2 points! A sound and fearless piece sacrifice!"),
+            "moves": [("hxg4", "2 points! A sound and fearless piece sacrifice!", [1]),
                       ("hxg4", ""),
-                      ("Ne4", "Dominating the central outpost!")]
+                      ("Ne4", "Dominating the central outpost!", [1])]
         },
         {
             "num": 7,
@@ -1274,9 +1360,9 @@ def build_ch01_book_exercises():
             "title": "Kasparov's Central Breakthrough",
             "target": "How does Black eliminate the backward pawn and seize the initiative?",
             "points": "2 points",
-            "moves": [("e5", "2 points! Kasparov's profound pawn breakthrough!"),
+            "moves": [("e5", "2 points! Kasparov's profound pawn breakthrough!", [1]),
                       ("dxe5", ""),
-                      ("Qf4", "Absolute blockade of f4 with overwhelming initiative!")]
+                      ("Qf4", "Absolute blockade with overwhelming initiative!", [1])]
         },
         {
             "num": 8,
@@ -1286,9 +1372,9 @@ def build_ch01_book_exercises():
             "title": "The Decisive Deflection",
             "target": "Find the move which bludgeons all hope.",
             "points": "1 point",
-            "moves": [("Bc4", "1 point! Deflecting the queen away from d3!"),
+            "moves": [("Bc4", "1 point! Deflecting the queen away from defense!", [1]),
                       ("Qd2", ""),
-                      ("d3", "Pawn fork winning on the spot!")]
+                      ("d3", "Pawn fork winning on the spot!", [1])]
         }
     ]
 
@@ -1318,9 +1404,23 @@ def build_ch01_book_exercises():
         )
         game = create_game(headers, fen=ex["fen"], comment=root_comment)
         board = game.board()
+
+        # Add candidate variations if any
+        for cand in ex.get("candidates", []):
+            b_cand = board.copy()
+            n_cand = game
+            for item in cand:
+                m_str = item[0]
+                comm = item[1]
+                nag_list = item[2] if len(item) > 2 else []
+                n_cand, _ = add_san_move(n_cand, b_cand, m_str, comment=comm, nags=nag_list)
+
         node = game
-        for m_str, comm in ex["moves"]:
-            node, _ = add_san_move(node, board, m_str, comment=comm)
+        for item in ex["moves"]:
+            m_str = item[0]
+            comm = item[1]
+            nag_list = item[2] if len(item) > 2 else []
+            node, _ = add_san_move(node, board, m_str, comment=comm, nags=nag_list)
         games.append(game)
 
     return games
@@ -1328,9 +1428,9 @@ def build_ch01_book_exercises():
 
 def build_all_ch01():
     """
-    Assemble the master collection of 40 games for Chapter 1:
+    Assemble the master collection of 41 games for Chapter 1:
     - 1 Repertoire Tree
-    - 7 Complete Model Games
+    - 8 Complete Model Games
     - 8 In-Book Exercises
     - 24 Progressive Lichess Exercises
     """

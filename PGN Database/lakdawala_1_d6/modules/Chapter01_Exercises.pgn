@@ -16,11 +16,12 @@
 { EXERCISE 1: BLACK TO MOVE
 
 Title: Petrosian's Immortal Knight Manoeuvre
-Target: Find a manoeuvre that forces White to part with his good bishop.
+Target: Find a manoeuvre that forces White to part with the active bishop.
 Pass Mark: 2 points }
-27... Na8
-{ 2 points! Petrosian redirects the knight via c7 to b5, forcing White to trade his light-squared bishop! }
-28. Be2 Nc7 { Heading to b5! } 29. Kf1 f5 { Fixing pawns on dark squares! } 0-1
+27... Na8 $1
+{ 2 points! Petrosian redirects the knight toward the queenside outpost, forcing White to trade the bishop! }
+28. Be2 Nc7 { Heading toward the active outpost! } 29. Kf1 f5
+{ Fixing pawns on dark squares! } 0-1
 
 
 
@@ -42,11 +43,14 @@ Pass Mark: 2 points }
 { EXERCISE 2: WHITE TO MOVE
 
 Title: Pawn Tension & Kingside Integrity
-Target: Assess White's best continuation: Should White play f2-f3 or Ke2?
+Target: Assess White's best continuation: Should White advance kingside pawns or centralize the king?
 Pass Mark: 1 point }
-33. f3 { Allowing Black to create a tear with ...h4! Better was Ke2. } 33... h4
-{ Prying open the kingside! } 34. gxh4 Bxh4
-{ Black establishes active piece play. } 1-0
+33. Ke2 $1
+{ White avoids touching kingside pawns, preserving structural equality. } ( 33.
+f3 $2
+{ Allowing Black to create an immediate tear with the thematic pawn thrust! }
+33... h4 $1 { Prying open the kingside! } 34. gxh4 Bxh4
+{ Black establishes active piece play. } ) 1-0
 
 
 
@@ -70,9 +74,9 @@ Pass Mark: 1 point }
 Title: The Decisive Zugzwang
 Target: Infiltration is the issue for Black. How does Petrosian manage it?
 Pass Mark: 1 point }
-49... Kh4 { 1 point! Zugzwang! White's pieces have no good moves. } 50. Kg2
-{ Forced. } 50... Ne3+ { Check! } 51. Kh2 Nc2
-{ Winning d4 and forcing the game! } 0-1
+49... Kh4 $1 { 1 point! Zugzwang! White's pieces have no good moves. } 50. Kg2
+{ Forced. } 50... Ne3+ $1 { Decisive tactical check! } 51. Kh2 Nc2 $1
+{ Winning central pawns and forcing the game! } 0-1
 
 
 
@@ -94,11 +98,12 @@ Pass Mark: 1 point }
 { EXERCISE 4: WHITE TO MOVE
 
 Title: Multiple Choice: Central Resolution
-Target: Find White's best plan: Re1, Bb5, or dxc5?
+Target: Find White's strongest continuation to maintain central control.
 Pass Mark: 1 point }
-11. dxc5
-{ 1 point! Clearing d4! This yields a French-like position with White gripping d4. }
-11... Bxc5 { Black recaptures with active piece play. } 1-0
+11. Re1 $2 { Passive defense allowing Black central counterplay. } ( 11. Bb5 $2
+{ Premature attack easily parried by Black. } ) ( 11. dxc5 $1
+{ 1 point! Clearing the central outpost! This yields a French-like position with White gripping the center. }
+11... Bxc5 { Black recaptures with active piece play. } ) 1-0
 
 
 
@@ -120,11 +125,11 @@ Pass Mark: 1 point }
 { EXERCISE 5: WHITE TO MOVE
 
 Title: The Critical Sacrifice Decision
-Target: White leads in development. Work out the ramifications of a knight sac on d5.
+Target: White leads in development. Work out the ramifications of a knight sacrifice in the center.
 Pass Mark: 2 points }
-20. Nxd5
+20. Nxd5 $1
 { 2 points! Technically unsound, but creates immense practical complications in a rapid game! }
-20... exd5 21. e6 { Opening up lines against Black's king! } 1-0
+20... exd5 21. e6 $1 { Opening up lines against Black's king! } 1-0
 
 
 
@@ -146,10 +151,10 @@ Pass Mark: 2 points }
 { EXERCISE 6: BLACK TO MOVE
 
 Title: Standing Your Ground
-Target: White threatens the f6 knight and f4-f5. Should Black sacrifice a piece by capturing on g4?
+Target: White threatens the kingside knight with an advancing pawn storm. Find Black's most dynamic response.
 Pass Mark: 2 points }
-13... hxg4 { 2 points! A sound and fearless piece sacrifice! } 14. hxg4 Ne4
-{ Dominating the central outpost! } 0-1
+13... hxg4 $1 { 2 points! A sound and fearless piece sacrifice! } 14. hxg4 Ne4
+$1 { Dominating the central outpost! } 0-1
 
 
 
@@ -173,8 +178,8 @@ Pass Mark: 2 points }
 Title: Kasparov's Central Breakthrough
 Target: How does Black eliminate the backward pawn and seize the initiative?
 Pass Mark: 2 points }
-20... e5 { 2 points! Kasparov's profound pawn breakthrough! } 21. dxe5 Qf4
-{ Absolute blockade of f4 with overwhelming initiative! } 0-1
+20... e5 $1 { 2 points! Kasparov's profound pawn breakthrough! } 21. dxe5 Qf4
+$1 { Absolute blockade with overwhelming initiative! } 0-1
 
 
 
@@ -198,7 +203,7 @@ Pass Mark: 2 points }
 Title: The Decisive Deflection
 Target: Find the move which bludgeons all hope.
 Pass Mark: 1 point }
-38... Bc4 { 1 point! Deflecting the queen away from d3! } 39. Qd2 d3
+38... Bc4 $1 { 1 point! Deflecting the queen away from defense! } 39. Qd2 d3 $1
 { Pawn fork winning on the spot! } 0-1
 
 
