@@ -1,4 +1,4 @@
-[Event "Chapter 15: Combinations - Lichess Exercise 01"]
+[Event "Combinations - Practice 01"]
 [Site "https://lichess.org/training/023Pt"]
 [Date "2026.10.11"]
 [Round "15.51"]
@@ -8,20 +8,20 @@
 [FEN "4r2k/pp2r1p1/2p1qp1p/2P5/3P1P2/2Q5/2R2NPP/3R2K1 b - - 3 28"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "15"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "023Pt"]
 [PuzzleRating "553"]
 [Difficulty "★"]
 [Themes "backRankMate long mate mateIn3 middlegame sacrifice"]
 
-{ Lichess Tactical Exercise #1
+{ PRACTICE EXERCISE #01
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 023Pt
 Difficulty Rating: 553 (★)
 Themes: backRankMate long mate mateIn3 middlegame sacrifice
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Ge6,Ge1,Rg1,Rf1,Rh1][%cal Ge6e1] }
 28... Qe1+ { Forcing check! [%csl Ge1][%cal Ge6e1] } 29. Rxe1
 { [%csl Ge1][%cal Gd1e1] } 29... Rxe1+
@@ -30,7 +30,7 @@ Objective: Find the forced tactical sequence! [%csl Ge6,Ge1,Rg1,Rf1,Rh1][%cal Ge
 
 
 
-[Event "Chapter 15: Combinations - Lichess Exercise 02"]
+[Event "Combinations - Practice 02"]
 [Site "https://lichess.org/training/00awK"]
 [Date "2026.10.11"]
 [Round "15.52"]
@@ -40,20 +40,20 @@ Objective: Find the forced tactical sequence! [%csl Ge6,Ge1,Rg1,Rf1,Rh1][%cal Ge
 [FEN "r6k/2p2Qpp/p7/4b3/8/8/1PP1KR2/2q5 w - - 1 25"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "15"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00awK"]
 [PuzzleRating "569"]
 [Difficulty "★"]
 [Themes "backRankMate endgame mate mateIn2 sacrifice short"]
 
-{ Lichess Tactical Exercise #2
+{ PRACTICE EXERCISE #02
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 00awK
 Difficulty Rating: 569 (★)
 Themes: backRankMate endgame mate mateIn2 sacrifice short
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gf7,Gf8,Rh8,Re8,Rg8][%cal Gf7f8] }
 25. Qf8+ { Forcing check! [%csl Gf8][%cal Gf7f8] } 25... Rxf8
 { [%csl Gf8][%cal Ga8f8] } 26. Rxf8#
@@ -61,7 +61,7 @@ Objective: Find the forced tactical sequence! [%csl Gf7,Gf8,Rh8,Re8,Rg8][%cal Gf
 
 
 
-[Event "Chapter 15: Combinations - Lichess Exercise 03"]
+[Event "Combinations - Practice 03"]
 [Site "https://lichess.org/training/02zOY"]
 [Date "2026.10.11"]
 [Round "15.53"]
@@ -71,20 +71,20 @@ Objective: Find the forced tactical sequence! [%csl Gf7,Gf8,Rh8,Re8,Rg8][%cal Gf
 [FEN "r4r1k/ppp3pp/1q1pQ3/3P2B1/4R3/8/PP3PPP/R5K1 b - - 0 23"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "15"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "02zOY"]
 [PuzzleRating "852"]
 [Difficulty "★"]
 [Themes "backRankMate long mate mateIn3 middlegame sacrifice"]
 
-{ Lichess Tactical Exercise #3
+{ PRACTICE EXERCISE #03
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 02zOY
 Difficulty Rating: 852 (★)
 Themes: backRankMate long mate mateIn3 middlegame sacrifice
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gb6,Gf2,Rg1,Re1,Rf1,Rh1][%cal Gb6f2] }
 23... Qxf2+ { Forcing check! [%csl Gf2][%cal Gb6f2] } 24. Kh1
 { [%csl Gh1][%cal Gg1h1] } 24... Qf1+ { Forcing check! [%csl Gf1][%cal Gf2f1] }
@@ -93,7 +93,7 @@ Objective: Find the forced tactical sequence! [%csl Gb6,Gf2,Rg1,Re1,Rf1,Rh1][%ca
 
 
 
-[Event "Chapter 15: Combinations - Lichess Exercise 04"]
+[Event "Combinations - Practice 04"]
 [Site "https://lichess.org/training/01IFU"]
 [Date "2026.10.11"]
 [Round "15.54"]
@@ -103,20 +103,20 @@ Objective: Find the forced tactical sequence! [%csl Gb6,Gf2,Rg1,Re1,Rf1,Rh1][%ca
 [FEN "r1b2rk1/pp3pp1/3b3p/3Bn3/P4q2/2P4P/1P2NPP1/RN1Q1RK1 b - - 2 17"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "15"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01IFU"]
 [PuzzleRating "989"]
 [Difficulty "★"]
 [Themes "kingsideAttack mate mateIn2 opening sacrifice short"]
 
-{ Lichess Tactical Exercise #4
+{ PRACTICE EXERCISE #04
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 01IFU
 Difficulty Rating: 989 (★)
 Themes: kingsideAttack mate mateIn2 opening sacrifice short
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Ge5,Gf3,Rg1][%cal Ge5f3] }
 17... Nf3+ { Forcing check! [%csl Gf3][%cal Ge5f3] } 18. gxf3
 { [%csl Gf3][%cal Gg2f3] } 18... Qh2#
@@ -124,7 +124,7 @@ Objective: Find the forced tactical sequence! [%csl Ge5,Gf3,Rg1][%cal Ge5f3] }
 
 
 
-[Event "Chapter 15: Combinations - Lichess Exercise 05"]
+[Event "Combinations - Practice 05"]
 [Site "https://lichess.org/training/00MDG"]
 [Date "2026.10.11"]
 [Round "15.55"]
@@ -134,20 +134,20 @@ Objective: Find the forced tactical sequence! [%csl Ge5,Gf3,Rg1][%cal Ge5f3] }
 [FEN "3r2k1/4ppnp/pp4p1/2p5/4q3/3rP3/P2P1QPP/3R1RK1 w - - 0 29"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "15"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00MDG"]
 [PuzzleRating "1054"]
 [Difficulty "★"]
 [Themes "backRankMate long mate mateIn3 middlegame sacrifice"]
 
-{ Lichess Tactical Exercise #5
+{ PRACTICE EXERCISE #05
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 00MDG
 Difficulty Rating: 1054 (★)
 Themes: backRankMate long mate mateIn3 middlegame sacrifice
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gf2,Gf7,Rg8,Re8,Rf8,Rh8][%cal Gf2f7] }
 29. Qxf7+ { Forcing check! [%csl Gf7][%cal Gf2f7] } 29... Kh8
 { [%csl Gh8][%cal Gg8h8] } 30. Qf8+ { Forcing check! [%csl Gf8][%cal Gf7f8] }
@@ -156,7 +156,7 @@ Objective: Find the forced tactical sequence! [%csl Gf2,Gf7,Rg8,Re8,Rf8,Rh8][%ca
 
 
 
-[Event "Chapter 15: Combinations - Lichess Exercise 06"]
+[Event "Combinations - Practice 06"]
 [Site "https://lichess.org/training/02x4y"]
 [Date "2026.10.11"]
 [Round "15.56"]
@@ -166,20 +166,20 @@ Objective: Find the forced tactical sequence! [%csl Gf2,Gf7,Rg8,Re8,Rf8,Rh8][%ca
 [FEN "3r2k1/pp3pp1/2p1p2p/4P1q1/4B3/4PQ2/PPPr2PP/5R1K w - - 6 24"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "15"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "02x4y"]
 [PuzzleRating "1075"]
 [Difficulty "★"]
 [Themes "endgame kingsideAttack long mate mateIn3 pillsburysMate sacrifice"]
 
-{ Lichess Tactical Exercise #6
+{ PRACTICE EXERCISE #06
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 02x4y
 Difficulty Rating: 1075 (★)
 Themes: endgame kingsideAttack long mate mateIn3 pillsburysMate sacrifice
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gf3,Gf7,Rg8][%cal Gf3f7] }
 24. Qxf7+ { Forcing check! [%csl Gf7][%cal Gf3f7] } 24... Kh8
 { [%csl Gh8][%cal Gg8h8] } 25. Qf8+ { Forcing check! [%csl Gf8][%cal Gf7f8] }
@@ -188,7 +188,7 @@ Objective: Find the forced tactical sequence! [%csl Gf3,Gf7,Rg8][%cal Gf3f7] }
 
 
 
-[Event "Chapter 15: Combinations - Lichess Exercise 07"]
+[Event "Combinations - Practice 07"]
 [Site "https://lichess.org/training/01s5n"]
 [Date "2026.10.11"]
 [Round "15.57"]
@@ -198,20 +198,20 @@ Objective: Find the forced tactical sequence! [%csl Gf3,Gf7,Rg8][%cal Gf3f7] }
 [FEN "3r4/p4ppk/2q4p/2NpPb2/1PPQ4/5P2/P6P/3R3K b - - 0 41"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "15"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01s5n"]
 [PuzzleRating "1102"]
 [Difficulty "★★"]
 [Themes "advantage discoveredAttack endgame pin sacrifice short"]
 
-{ Lichess Tactical Exercise #7
+{ PRACTICE EXERCISE #07
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 01s5n
 Difficulty Rating: 1102 (★★)
 Themes: advantage discoveredAttack endgame pin sacrifice short
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gd5,Gc4][%cal Gd5c4] }
 41... dxc4 { [%csl Gc4][%cal Gd5c4] } 42. Qxd8 { [%csl Gd8][%cal Gd4d8] } 42...
 Qxf3+ { Decisive check winning overwhelming material! [%csl Gf3][%cal Gc6f3] }
@@ -219,7 +219,7 @@ Qxf3+ { Decisive check winning overwhelming material! [%csl Gf3][%cal Gc6f3] }
 
 
 
-[Event "Chapter 15: Combinations - Lichess Exercise 08"]
+[Event "Combinations - Practice 08"]
 [Site "https://lichess.org/training/01Vrb"]
 [Date "2026.10.11"]
 [Round "15.58"]
@@ -229,20 +229,20 @@ Qxf3+ { Decisive check winning overwhelming material! [%csl Gf3][%cal Gc6f3] }
 [FEN "2k5/pp4pp/4pr2/2qp1n2/8/2PN2P1/PP4PP/R2Q1R1K b - - 3 20"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "15"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01Vrb"]
 [PuzzleRating "1199"]
 [Difficulty "★★"]
 [Themes "kingsideAttack long mate mateIn3 middlegame sacrifice"]
 
-{ Lichess Tactical Exercise #8
+{ PRACTICE EXERCISE #08
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 01Vrb
 Difficulty Rating: 1199 (★★)
 Themes: kingsideAttack long mate mateIn3 middlegame sacrifice
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gf5,Gg3,Rh1][%cal Gf5g3] }
 20... Nxg3+ { Forcing check! [%csl Gg3][%cal Gf5g3] } 21. hxg3
 { [%csl Gg3][%cal Gh2g3] } 21... Rh6+ { Forcing check! [%csl Gh6][%cal Gf6h6] }
@@ -251,7 +251,7 @@ Objective: Find the forced tactical sequence! [%csl Gf5,Gg3,Rh1][%cal Gf5g3] }
 
 
 
-[Event "Chapter 15: Combinations - Lichess Exercise 09"]
+[Event "Combinations - Practice 09"]
 [Site "https://lichess.org/training/029wQ"]
 [Date "2026.10.11"]
 [Round "15.59"]
@@ -261,20 +261,20 @@ Objective: Find the forced tactical sequence! [%csl Gf5,Gg3,Rh1][%cal Gf5g3] }
 [FEN "r7/pp1q3k/3p2p1/2pNb2p/2Pn1Q2/3P3P/PP4PN/R5K1 w - - 1 23"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "15"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "029wQ"]
 [PuzzleRating "1519"]
 [Difficulty "★★"]
 [Themes "advantage fork long middlegame sacrifice"]
 
-{ Lichess Tactical Exercise #9
+{ PRACTICE EXERCISE #09
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 029wQ
 Difficulty Rating: 1519 (★★)
 Themes: advantage fork long middlegame sacrifice
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gf4,Ge5,Rh2,Rd4][%cal Gf4e5,Re5h2,Re5d4] }
 23. Qxe5 { [%csl Ge5][%cal Gf4e5] } 23... dxe5 { [%csl Ge5][%cal Gd6e5] } 24.
 Nf6+ { Forcing check! [%csl Gf6][%cal Gd5f6] } 24... Kh6
@@ -283,7 +283,7 @@ Nf6+ { Forcing check! [%csl Gf6][%cal Gd5f6] } 24... Kh6
 
 
 
-[Event "Chapter 15: Combinations - Lichess Exercise 10"]
+[Event "Combinations - Practice 10"]
 [Site "https://lichess.org/training/01Y67"]
 [Date "2026.10.11"]
 [Round "15.60"]
@@ -293,20 +293,20 @@ Nf6+ { Forcing check! [%csl Gf6][%cal Gd5f6] } 24... Kh6
 [FEN "3rr3/3q2pk/5b1p/pppB1b1Q/2P5/KP1n4/P4P2/2B3RR w - - 0 34"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "15"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01Y67"]
 [PuzzleRating "1614"]
 [Difficulty "★★"]
 [Themes "mate mateIn2 middlegame operaMate sacrifice short"]
 
-{ Lichess Tactical Exercise #10
+{ PRACTICE EXERCISE #10
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 01Y67
 Difficulty Rating: 1614 (★★)
 Themes: mate mateIn2 middlegame operaMate sacrifice short
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gh5,Gh6,Rh7][%cal Gh5h6] }
 34. Qxh6+ { Forcing check! [%csl Gh6][%cal Gh5h6] } 34... gxh6
 { [%csl Gh6][%cal Gg7h6] } 35. Rxh6#
@@ -314,7 +314,7 @@ Objective: Find the forced tactical sequence! [%csl Gh5,Gh6,Rh7][%cal Gh5h6] }
 
 
 
-[Event "Chapter 15: Combinations - Lichess Exercise 11"]
+[Event "Combinations - Practice 11"]
 [Site "https://lichess.org/training/01hEk"]
 [Date "2026.10.11"]
 [Round "15.61"]
@@ -324,20 +324,20 @@ Objective: Find the forced tactical sequence! [%csl Gh5,Gh6,Rh7][%cal Gh5h6] }
 [FEN "4r2r/p1p2kp1/2p2p2/2Qb4/8/2B3Nq/PPP2R1P/5RK1 b - - 11 30"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "15"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01hEk"]
 [PuzzleRating "1656"]
 [Difficulty "★★"]
 [Themes "clearance kingsideAttack mate mateIn2 middlegame operaMate sacrifice short"]
 
-{ Lichess Tactical Exercise #11
+{ PRACTICE EXERCISE #11
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 01hEk
 Difficulty Rating: 1656 (★★)
 Themes: clearance kingsideAttack mate mateIn2 middlegame operaMate sacrifice short
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gh3,Gg3,Rg1][%cal Gh3g3] }
 30... Qxg3+ { Forcing check! [%csl Gg3][%cal Gh3g3] } 31. hxg3
 { [%csl Gg3][%cal Gh2g3] } 31... Rh1#
@@ -345,7 +345,7 @@ Objective: Find the forced tactical sequence! [%csl Gh3,Gg3,Rg1][%cal Gh3g3] }
 
 
 
-[Event "Chapter 15: Combinations - Lichess Exercise 12"]
+[Event "Combinations - Practice 12"]
 [Site "https://lichess.org/training/001XA"]
 [Date "2026.10.11"]
 [Round "15.62"]
@@ -355,20 +355,20 @@ Objective: Find the forced tactical sequence! [%csl Gh3,Gg3,Rg1][%cal Gh3g3] }
 [FEN "2r2rk1/pbq1bppp/8/8/2p1N3/P1Bn2P1/2Q2PBP/1R3RK1 w - - 4 24"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "15"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "001XA"]
 [PuzzleRating "1687"]
 [Difficulty "★★"]
 [Themes "crushing discoveredAttack long master middlegame sacrifice"]
 
-{ Lichess Tactical Exercise #12
+{ PRACTICE EXERCISE #12
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 001XA
 Difficulty Rating: 1687 (★★)
 Themes: crushing discoveredAttack long master middlegame sacrifice
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gb1,Gb7][%cal Gb1b7] }
 24. Rxb7 { [%csl Gb7][%cal Gb1b7] } 24... Qxb7 { [%csl Gb7][%cal Gc7b7] } 25.
 Nf6+ { Forcing check! [%csl Gf6][%cal Ge4f6] } 25... Bxf6
@@ -377,7 +377,7 @@ Nf6+ { Forcing check! [%csl Gf6][%cal Ge4f6] } 25... Bxf6
 
 
 
-[Event "Chapter 15: Combinations - Lichess Exercise 13"]
+[Event "Combinations - Practice 13"]
 [Site "https://lichess.org/training/01faz"]
 [Date "2026.10.11"]
 [Round "15.63"]
@@ -387,20 +387,20 @@ Nf6+ { Forcing check! [%csl Gf6][%cal Ge4f6] } 25... Bxf6
 [FEN "3nrr1k/1ppR2p1/p6p/6NQ/2B2p1P/1P6/P1PK1PP1/7q w - - 0 23"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "15"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01faz"]
 [PuzzleRating "1810"]
 [Difficulty "★★★"]
 [Themes "kingsideAttack mate mateIn2 middlegame pillsburysMate sacrifice short"]
 
-{ Lichess Tactical Exercise #13
+{ PRACTICE EXERCISE #13
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 01faz
 Difficulty Rating: 1810 (★★★)
 Themes: kingsideAttack mate mateIn2 middlegame pillsburysMate sacrifice short
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gh5,Gh6,Rh8][%cal Gh5h6] }
 23. Qxh6+ { Forcing check! [%csl Gh6][%cal Gh5h6] } 23... gxh6
 { [%csl Gh6][%cal Gg7h6] } 24. Rh7#
@@ -408,7 +408,7 @@ Objective: Find the forced tactical sequence! [%csl Gh5,Gh6,Rh8][%cal Gh5h6] }
 
 
 
-[Event "Chapter 15: Combinations - Lichess Exercise 14"]
+[Event "Combinations - Practice 14"]
 [Site "https://lichess.org/training/02LgW"]
 [Date "2026.10.11"]
 [Round "15.64"]
@@ -418,20 +418,20 @@ Objective: Find the forced tactical sequence! [%csl Gh5,Gh6,Rh8][%cal Gh5h6] }
 [FEN "2r5/p4k1p/1p4p1/2P1pp2/8/1P2K3/P4PPP/2R5 w - - 1 28"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "15"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "02LgW"]
 [PuzzleRating "1908"]
 [Difficulty "★★★"]
 [Themes "advancedPawn crushing endgame master rookEndgame sacrifice short"]
 
-{ Lichess Tactical Exercise #14
+{ PRACTICE EXERCISE #14
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 02LgW
 Difficulty Rating: 1908 (★★★)
 Themes: advancedPawn crushing endgame master rookEndgame sacrifice short
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gc5,Gb6][%cal Gc5b6] }
 28. cxb6 { [%csl Gb6][%cal Gc5b6] } 28... Rxc1 { [%csl Gc1][%cal Gc8c1] } 29.
 b7 { Winning material and securing a winning position. [%csl Gb7][%cal Gb6b7] }
@@ -439,7 +439,7 @@ b7 { Winning material and securing a winning position. [%csl Gb7][%cal Gb6b7] }
 
 
 
-[Event "Chapter 15: Combinations - Lichess Exercise 15"]
+[Event "Combinations - Practice 15"]
 [Site "https://lichess.org/training/00H87"]
 [Date "2026.10.11"]
 [Round "15.65"]
@@ -449,20 +449,20 @@ b7 { Winning material and securing a winning position. [%csl Gb7][%cal Gb6b7] }
 [FEN "6k1/4pp2/p5pB/2p4n/3pP1Q1/P2P2qP/1r4P1/5RK1 w - - 2 31"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "15"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00H87"]
 [PuzzleRating "1912"]
 [Difficulty "★★★"]
 [Themes "attraction crushing deflection endgame sacrifice skewer veryLong"]
 
-{ Lichess Tactical Exercise #15
+{ PRACTICE EXERCISE #15
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 00H87
 Difficulty Rating: 1912 (★★★)
 Themes: attraction crushing deflection endgame sacrifice skewer veryLong
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gg4,Gc8][%cal Gg4c8] }
 31. Qc8+ { Forcing check! [%csl Gc8][%cal Gg4c8] } 31... Kh7
 { [%csl Gh7][%cal Gg8h7] } 32. Rxf7+ { Forcing check! [%csl Gf7][%cal Gf1f7] }
@@ -477,7 +477,7 @@ Objective: Find the forced tactical sequence! [%csl Gg4,Gc8][%cal Gg4c8] }
 
 
 
-[Event "Chapter 15: Combinations - Lichess Exercise 16"]
+[Event "Combinations - Practice 16"]
 [Site "https://lichess.org/training/03A1J"]
 [Date "2026.10.11"]
 [Round "15.66"]
@@ -487,20 +487,20 @@ Objective: Find the forced tactical sequence! [%csl Gg4,Gc8][%cal Gg4c8] }
 [FEN "7k/1p1r2p1/p2P3p/2P5/P1P5/4B2P/1R4PK/4r3 w - - 3 38"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "15"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "03A1J"]
 [PuzzleRating "2023"]
 [Difficulty "★★★"]
 [Themes "crushing endgame sacrifice short"]
 
-{ Lichess Tactical Exercise #16
+{ PRACTICE EXERCISE #16
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 03A1J
 Difficulty Rating: 2023 (★★★)
 Themes: crushing endgame sacrifice short
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gb2,Gb7][%cal Gb2b7] }
 38. Rxb7 { [%csl Gb7][%cal Gb2b7] } 38... Rxb7 { [%csl Gb7][%cal Gd7b7] } 39.
 c6 { Winning material and securing a winning position. [%csl Gc6][%cal Gc5c6] }
@@ -508,7 +508,7 @@ c6 { Winning material and securing a winning position. [%csl Gc6][%cal Gc5c6] }
 
 
 
-[Event "Chapter 15: Combinations - Lichess Exercise 17"]
+[Event "Combinations - Practice 17"]
 [Site "https://lichess.org/training/01OkZ"]
 [Date "2026.10.11"]
 [Round "15.67"]
@@ -518,20 +518,20 @@ c6 { Winning material and securing a winning position. [%csl Gc6][%cal Gc5c6] }
 [FEN "8/8/8/p1p3P1/3k1N1P/6K1/8/3b4 w - - 0 43"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "15"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01OkZ"]
 [PuzzleRating "2171"]
 [Difficulty "★★★"]
 [Themes "crushing defensiveMove endgame master masterVsMaster quietMove sacrifice veryLong"]
 
-{ Lichess Tactical Exercise #17
+{ PRACTICE EXERCISE #17
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 01OkZ
 Difficulty Rating: 2171 (★★★)
 Themes: crushing defensiveMove endgame master masterVsMaster quietMove sacrifice veryLong
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gh4,Gh5][%cal Gh4h5] }
 43. h5 { [%csl Gh5][%cal Gh4h5] } 43... Ke5 { [%csl Ge5][%cal Gd4e5] } 44. h6
 { [%csl Gh6][%cal Gh5h6] } 44... Bc2 { [%csl Gc2][%cal Gd1c2] } 45. Kg4
@@ -541,7 +541,7 @@ Objective: Find the forced tactical sequence! [%csl Gh4,Gh5][%cal Gh4h5] }
 
 
 
-[Event "Chapter 15: Combinations - Lichess Exercise 18"]
+[Event "Combinations - Practice 18"]
 [Site "https://lichess.org/training/019PB"]
 [Date "2026.10.11"]
 [Round "15.68"]
@@ -551,20 +551,20 @@ Objective: Find the forced tactical sequence! [%csl Gh4,Gh5][%cal Gh4h5] }
 [FEN "5rk1/5p1p/1qp2p2/p2pb2Q/P7/1r5P/4R1P1/4RN1K w - - 0 33"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "15"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "019PB"]
 [PuzzleRating "2199"]
 [Difficulty "★★★"]
 [Themes "advantage long middlegame sacrifice"]
 
-{ Lichess Tactical Exercise #18
+{ PRACTICE EXERCISE #18
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 019PB
 Difficulty Rating: 2199 (★★★)
 Themes: advantage long middlegame sacrifice
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Ge2,Ge5][%cal Ge2e5] }
 33. Rxe5 { [%csl Ge5][%cal Ge2e5] } 33... fxe5 { [%csl Ge5][%cal Gf6e5] } 34.
 Qg5+ { Forcing check! [%csl Gg5][%cal Gh5g5] } 34... Kh8
@@ -573,7 +573,7 @@ Qg5+ { Forcing check! [%csl Gg5][%cal Gh5g5] } 34... Kh8
 
 
 
-[Event "Chapter 15: Combinations - Lichess Exercise 19"]
+[Event "Combinations - Practice 19"]
 [Site "https://lichess.org/training/01P1X"]
 [Date "2026.10.11"]
 [Round "15.69"]
@@ -583,20 +583,20 @@ Qg5+ { Forcing check! [%csl Gg5][%cal Gh5g5] } 34... Kh8
 [FEN "r1b2rk1/pp2ppbp/5np1/2qP4/1n2P3/P1N2N2/1P1B1PPP/R2QKB1R b KQ - 0 11"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "15"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01P1X"]
 [PuzzleRating "2215"]
 [Difficulty "★★★"]
 [Themes "advantage fork long opening sacrifice"]
 
-{ Lichess Tactical Exercise #19
+{ PRACTICE EXERCISE #19
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 01P1X
 Difficulty Rating: 2215 (★★★)
 Themes: advantage fork long opening sacrifice
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gf6,Ge4,Rd2,Rf2][%cal Gf6e4,Re4d2,Re4f2] }
 11... Nxe4 { [%csl Ge4][%cal Gf6e4] } 12. Nxe4 { [%csl Ge4][%cal Gc3e4] } 12...
 Nc2+ { Forcing check! [%csl Gc2][%cal Gb4c2] } 13. Qxc2
@@ -605,7 +605,7 @@ Nc2+ { Forcing check! [%csl Gc2][%cal Gb4c2] } 13. Qxc2
 
 
 
-[Event "Chapter 15: Combinations - Lichess Exercise 20"]
+[Event "Combinations - Practice 20"]
 [Site "https://lichess.org/training/038Be"]
 [Date "2026.10.11"]
 [Round "15.70"]
@@ -615,20 +615,20 @@ Nc2+ { Forcing check! [%csl Gc2][%cal Gb4c2] } 13. Qxc2
 [FEN "2r2rk1/pb3ppp/1p2p3/3nNn2/3PR2q/P1N5/BP1Q1PPP/2R3K1 b - - 9 19"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "15"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "038Be"]
 [PuzzleRating "2294"]
 [Difficulty "★★★"]
 [Themes "crushing long middlegame sacrifice"]
 
-{ Lichess Tactical Exercise #20
+{ PRACTICE EXERCISE #20
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 038Be
 Difficulty Rating: 2294 (★★★)
 Themes: crushing long middlegame sacrifice
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gd5,Gc3][%cal Gd5c3] }
 19... Nxc3 { [%csl Gc3][%cal Gd5c3] } 20. Rxh4 { [%csl Gh4][%cal Ge4h4] } 20...
 Ne2+ { Forcing check! [%csl Ge2][%cal Gc3e2] } 21. Kf1
@@ -637,7 +637,7 @@ Ne2+ { Forcing check! [%csl Ge2][%cal Gc3e2] } 21. Kf1
 
 
 
-[Event "Chapter 15: Combinations - Lichess Exercise 21"]
+[Event "Combinations - Practice 21"]
 [Site "https://lichess.org/training/02I9S"]
 [Date "2026.10.11"]
 [Round "15.71"]
@@ -647,20 +647,20 @@ Ne2+ { Forcing check! [%csl Ge2][%cal Gc3e2] } 21. Kf1
 [FEN "1r3rk1/3b1pp1/p1p2b1p/P1Pq4/1P1Np3/2Q1P1R1/1B3P1P/4K1R1 w - - 6 26"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "15"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "02I9S"]
 [PuzzleRating "2511"]
 [Difficulty "★★★"]
 [Themes "crushing deflection kingsideAttack middlegame sacrifice veryLong"]
 
-{ Lichess Tactical Exercise #21
+{ PRACTICE EXERCISE #21
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 02I9S
 Difficulty Rating: 2511 (★★★)
 Themes: crushing deflection kingsideAttack middlegame sacrifice veryLong
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gg3,Gg7][%cal Gg3g7] }
 26. Rxg7+ { Forcing check! [%csl Gg7][%cal Gg3g7] } 26... Kh8
 { [%csl Gh8][%cal Gg8h8] } 27. Nf5 { [%csl Gf5][%cal Gd4f5] } 27... Bxc3+
@@ -674,7 +674,7 @@ Bxf6+ { Decisive check winning overwhelming material! [%csl Gf6][%cal Gc3f6] }
 
 
 
-[Event "Chapter 15: Combinations - Lichess Exercise 22"]
+[Event "Combinations - Practice 22"]
 [Site "https://lichess.org/training/00eYd"]
 [Date "2026.10.11"]
 [Round "15.72"]
@@ -684,20 +684,20 @@ Bxf6+ { Decisive check winning overwhelming material! [%csl Gf6][%cal Gc3f6] }
 [FEN "r4rk1/1pq2ppp/p2p2n1/3Bp3/4P1R1/P3QPR1/1P3P2/7K w - - 1 25"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "15"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00eYd"]
 [PuzzleRating "2645"]
 [Difficulty "★★★"]
 [Themes "advantage long master middlegame pin sacrifice"]
 
-{ Lichess Tactical Exercise #22
+{ PRACTICE EXERCISE #22
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 00eYd
 Difficulty Rating: 2645 (★★★)
 Themes: advantage long master middlegame pin sacrifice
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gg4,Gg6][%cal Gg4g6] }
 25. Rxg6 { [%csl Gg6][%cal Gg4g6] } 25... hxg6 { [%csl Gg6][%cal Gh7g6] } 26.
 Qg5 { [%csl Gg5][%cal Ge3g5] } 26... Qd8 { [%csl Gd8][%cal Gc7d8] } 27. Qxg6
@@ -705,7 +705,7 @@ Qg5 { [%csl Gg5][%cal Ge3g5] } 26... Qd8 { [%csl Gd8][%cal Gc7d8] } 27. Qxg6
 
 
 
-[Event "Chapter 15: Combinations - Lichess Exercise 23"]
+[Event "Combinations - Practice 23"]
 [Site "https://lichess.org/training/03NIM"]
 [Date "2026.10.11"]
 [Round "15.73"]
@@ -715,20 +715,20 @@ Qg5 { [%csl Gg5][%cal Ge3g5] } 26... Qd8 { [%csl Gd8][%cal Gc7d8] } 27. Qxg6
 [FEN "r1b1r2k/pp2q3/2pp1NQP/6P1/1bP5/7N/P2P2P1/R2K1R2 b - - 0 21"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "15"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "03NIM"]
 [PuzzleRating "2655"]
 [Difficulty "★★★"]
 [Themes "advantage fork middlegame sacrifice veryLong"]
 
-{ Lichess Tactical Exercise #23
+{ PRACTICE EXERCISE #23
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 03NIM
 Difficulty Rating: 2655 (★★★)
 Themes: advantage fork middlegame sacrifice veryLong
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Ge7,Ge2,Rd1,Rf1][%cal Ge7e2,Re2d1,Re2f1] }
 21... Qe2+ { Forcing check! [%csl Ge2][%cal Ge7e2] } 22. Kc2
 { [%csl Gc2][%cal Gd1c2] } 22... Qxc4+
@@ -739,7 +739,7 @@ Objective: Find the forced tactical sequence! [%csl Ge7,Ge2,Rd1,Rf1][%cal Ge7e2,
 
 
 
-[Event "Chapter 15: Combinations - Lichess Exercise 24"]
+[Event "Combinations - Practice 24"]
 [Site "https://lichess.org/training/02gol"]
 [Date "2026.10.11"]
 [Round "15.74"]
@@ -749,20 +749,20 @@ Objective: Find the forced tactical sequence! [%csl Ge7,Ge2,Rd1,Rf1][%cal Ge7e2,
 [FEN "4k3/1K3p2/4pPp1/1P2N2p/5P2/8/7P/1r6 w - - 11 47"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "15"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "02gol"]
 [PuzzleRating "2753"]
 [Difficulty "★★★"]
 [Themes "advancedPawn crushing defensiveMove endgame promotion quietMove sacrifice veryLong"]
 
-{ Lichess Tactical Exercise #24
+{ PRACTICE EXERCISE #24
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 02gol
 Difficulty Rating: 2753 (★★★)
 Themes: advancedPawn crushing defensiveMove endgame promotion quietMove sacrifice veryLong
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gb5,Gb6][%cal Gb5b6] }
 47. b6 { [%csl Gb6][%cal Gb5b6] } 47... Rh1 { [%csl Gh1][%cal Gb1h1] } 48. Kc6
 { [%csl Gc6][%cal Gb7c6] } 48... Rxh2 { [%csl Gh2][%cal Gh1h2] } 49. Nc4

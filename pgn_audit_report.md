@@ -1254,3 +1254,69 @@ The following 19 positions from Chapter 3 are given purely as tactical diagrams 
 - **Automated PGN Linter (`docs/validate_pgn.py`):** **0 issues across all 5 files.**
 - **Move Legality & Board Consistency:** **100% legal moves verified under `python-chess`.**
 - **Course Master Verification:** Rebuilt `Complete_Course_All_Chapters.pgn` with exactly 1,079 games verified.
+
+
+---
+
+## 🔍 Module 15 Detailed Audit & Editing Report
+
+- **Course:** `yusupov_fundamentals_1` (*Build Up Your Chess 1: The Fundamentals*)
+- **Module:** Module 15: Combinations
+- **Source Chapter:** Chapter 15: Combinations (Book pages 149–158, PDF pages 150–159)
+- **Matching Booklet PDF:** [`Chapter15_Combinations.pdf`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/chapters/yusupov_fundamentals_1/Chapter15_Combinations/Chapter15_Combinations.pdf)
+- **Edited PGN Files:**
+  1. [`chapters/yusupov_fundamentals_1/Chapter15_Combinations/Chapter15_Combinations.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/chapters/yusupov_fundamentals_1/Chapter15_Combinations/Chapter15_Combinations.pgn)
+  2. [`PGN Database/yusupov_fundamentals_1/Chapter15_Combinations.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/Chapter15_Combinations.pgn)
+  3. [`PGN Database/yusupov_fundamentals_1/modules/Chapter15_Theory.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/modules/Chapter15_Theory.pgn)
+  4. [`PGN Database/yusupov_fundamentals_1/modules/Chapter15_Book_Exercises.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/modules/Chapter15_Book_Exercises.pgn)
+  5. [`PGN Database/yusupov_fundamentals_1/modules/Chapter15_Lichess_Exercises.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/modules/Chapter15_Lichess_Exercises.pgn)
+  6. Synchronized master: [`PGN Database/yusupov_fundamentals_1/Complete_Course_All_Chapters.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/Complete_Course_All_Chapters.pgn)
+
+### 1. Games and Exercises Checked
+- **Total games audited:** **44**
+  - **Theory Examples:** 8 (Diagrams 15-1 to 15-8)
+  - **Book Exercises:** 12 (Exercises 15-1 to 15-12)
+  - **Practice Exercises:** 24 (Lichess tactical puzzles 01 to 24)
+
+### 2. Move 1 Reconstruction & Diagram-Only Positions (Rule B)
+- **Diagram-Only Compliance:** All 8 theory examples and 12 book exercises in Chapter 15 are combinations and tactical middlegame positions presented in the source text as starting diagrams without full opening game scores.
+- Every game correctly maintains `[SetUp "1"]`, `[FEN "..."]`, and the mandatory starting comment notice: `Position given as a starting diagram.`
+- All 24 practice exercises also maintain `[SetUp "1"]`, `[FEN "..."]`, and `Position given as a starting diagram.`
+
+### 3. Moves Hidden in Comments & Mainline Inversion Corrections (Rule A)
+- **Mainline Construction Guarantee:** Completely resolved severe legacy inversions where wrong moves or candidate blunders had been attached to root game nodes first, creating inverted move trees. Restored the author's textbook solution as the primary continuation across all games:
+  - Diag 15-4: Reconstructed winning combination `1...Rc2! 2.Qxc2 Qxf3+ 3.Kg1 Bh3! 4.Nf6+ Nxf6 -+` as the mainline, branching the game move `1...Bxe4?!` into a sideline.
+  - Ex 15-4: Restored `1.Qe8+! Rxe8 2.Rxe8+ Bxe8 3.c7+ Rxf3 4.c8=Q#` as the primary mainline, branching `1.c7+!` as an alternative solution.
+  - Ex 15-5: Restored `1...Rf1+! 2.Kxf1 Qh1+ 3.Kf2 Ng4#` as the mainline, branching `1...Qh1+??` into a sideline blunder refutation.
+  - Ex 15-6: Restored `1...Ng4+! 2.Qxg4 Qd6+ 3.g3 Qd2+ 4.Ne2 Rf2+ 5.Kg1 Qe1#` as the mainline, branching `1...Nd1??` into a sideline blunder.
+  - Ex 15-7: Restored `1...Bh4+!` as the mainline with full resignation branches (`2.Kxh4 Qf2+` and `2.Kf3 Qf2#`), branching `1...axb5` into a sideline.
+  - Ex 15-8: Restored `1...Qf2+!! 2.Kxf2 Rd1#` as the mainline, branching `1...Rd1+??` into a sideline.
+  - Ex 15-9: Restored `1.Qg8+!! Kxg8 2.Nh6+ Kh8 3.Nf7#` as the mainline, branching `1.Rxc5?` into a sideline.
+  - Ex 15-12: Restored `1...b6! 2.Qc3 Rc4!` as the mainline, branching `1...Qxd2+` into a sideline.
+- **Zero Hidden Moves:** Converted all move references in comments into playable variations or neutral descriptive prose:
+  - Diag 15-2: Changed naked `Qh8# or Qh7#` mention to `"Threatening checkmate on h8 or h7."`.
+  - Diag 15-7: Changed `preparing Re1+` to `"preparing rook check on e1."`.
+  - Ex 15-12: Removed naked `3.Qxc4 Qxd2#` resignation text from comments, keeping it fully branched in the move tree.
+
+### 4. Theory Added & Self-Contained Pedagogy (Rules C & D)
+- **Pedagogical Foundations:** Integrated deep tactical instruction:
+  - Definition of a combination: a sequence of forcing moves with a specific goal, grounded in tactics (usually involving a sacrifice).
+  - The three core principles of calculating combinations:
+    1. Active moves take precedence (checks, captures, direct threats).
+    2. Calculate forcing lines to the end (never break off calculations prematurely).
+    3. Exploit tactical weaknesses (king safety, undefended pieces, alignments).
+  - Stalemate combinations as a defensive resource (Enit vs. Effel).
+  - Interference and deflection sacrifices (Short vs. Lutz, Polgar vs. Berkes, Kofman vs. Kotlerman).
+- **Scoring Rubric:** Attached the 22-point scoring guide and evaluation rubric to Book Exercise 12.
+- **Visual Board Annotations:** Standardized visual arrows (`%cal`) and highlights (`%csl`).
+
+### 5. Clean Text & Tone (Rule E)
+- Purged all `Chapter 15:` prefixes in Event tags.
+- Purged all forbidden `[Chapter "15"]` headers.
+- Replaced author names: A. Yusupov replaced with "White" in Ex 15-10 and with "Black" in Ex 15-12.
+- Standardized event headers to `[Event "Combinations - Example 01"]`, `[Event "Combinations - Exercise 01"]`, and `[Event "Combinations - Practice 01"]`.
+
+### 6. Validation Sign-Off
+- **Automated PGN Linter (`docs/validate_pgn.py`):** **0 issues across all 5 files.**
+- **Move Legality & Board Consistency:** **100% legal moves verified under `python-chess`.**
+- **Course Master Verification:** Rebuilt `Complete_Course_All_Chapters.pgn` with exactly 1,079 games verified.
