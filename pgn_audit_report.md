@@ -1522,3 +1522,68 @@ The following 19 positions from Chapter 3 are given purely as tactical diagrams 
 - **Automated PGN Linter (`docs/validate_pgn.py`):** **0 issues across all 5 files.**
 - **Move Legality & Board Consistency:** **100% legal moves verified under `python-chess`.**
 - **Course Master Verification:** Rebuilt `Complete_Course_All_Chapters.pgn` with exactly 1,079 games verified.
+
+
+---
+
+## 🔍 Module 19 Detailed Audit & Editing Report
+
+- **Course:** `yusupov_fundamentals_1` (*Build Up Your Chess 1: The Fundamentals*)
+- **Module:** Module 19: Combinations involving promotion
+- **Source Chapter:** Chapter 19: Combinations involving promotion (Book pages 189–198, PDF pages 190–199)
+- **Matching Booklet PDF:** [`Chapter19_Combinations_involving_promotion.pdf`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/chapters/yusupov_fundamentals_1/Chapter19_Combinations_involving_promotion/Chapter19_Combinations_involving_promotion.pdf)
+- **Edited PGN Files:**
+  1. [`chapters/yusupov_fundamentals_1/Chapter19_Combinations_involving_promotion/Chapter19_Combinations_involving_promotion.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/chapters/yusupov_fundamentals_1/Chapter19_Combinations_involving_promotion/Chapter19_Combinations_involving_promotion.pgn)
+  2. [`PGN Database/yusupov_fundamentals_1/Chapter19_Combinations_involving_promotion.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/Chapter19_Combinations_involving_promotion.pgn)
+  3. [`PGN Database/yusupov_fundamentals_1/modules/Chapter19_Theory.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/modules/Chapter19_Theory.pgn)
+  4. [`PGN Database/yusupov_fundamentals_1/modules/Chapter19_Book_Exercises.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/modules/Chapter19_Book_Exercises.pgn)
+  5. [`PGN Database/yusupov_fundamentals_1/modules/Chapter19_Lichess_Exercises.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/modules/Chapter19_Lichess_Exercises.pgn)
+  6. Synchronized master: [`PGN Database/yusupov_fundamentals_1/Complete_Course_All_Chapters.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/Complete_Course_All_Chapters.pgn)
+
+### 1. Games and Exercises Checked
+- **Total games audited:** **47**
+  - **Theory Examples:** 11 (Diagrams 19-1 to 19-11, Examples 1 to 11)
+  - **Book Exercises:** 12 (Exercises 19-1 to 19-12)
+  - **Practice Exercises:** 24 (Lichess tactical puzzles 01 to 24)
+
+### 2. Move 1 Reconstruction & Diagram-Only Positions (Rule B)
+- **Move 1 Reconstruction:** Restored full opening moves from move 1 for:
+  - Example 05: Natopov vs. Rasdobarin, USSR 1969 (`1.e4 c5 2.Nf3 Nc6 3.d4 cxd4 4.Nxd4 g6 5.Nc3 Bg7 6.Be3 Nf6 7.Bc4 Qa5 8.O-O O-O 9.Bb3 d6 10.h3 Bd7 11.f4 Rac8 12.Qd3 Nxd4 13.Bxd4 Bc6 14.Rad1 Nd7 15.Bxg7 Kxg7 16.Kh1 Rcd8 17.Qg3 Nc5 18.f5 Nxb3 19.axb3 Qe5 20.Rf4 b5 21.b4 a5 22.bxa5 b4 23.Nd5 Bxd5 24.Rxd5 Qxb2 25.Rh4 Qc1+ 26.Kh2 Rc8 27.e5 Rxc2 28.f6+ exf6 29.exf6+ Kg8 30.Rxd6 Rc3 31.Rd3 Rxd3 32.Qxd3 Qc7+ 33.Qg3 Qxa5 34.Qf4 b3 35.Qh6 Qe5+ 36.Rf4 Qxf6 37.Rxf6 Rb8 38.Qf4 Rb7 39.Qe4 Rb8 40.Qe5 Rb7 41.Qd5 Rb8 42.Qxf7+ Kh8 43.Qe7`).
+  - Example 06: P. Horvath vs. H. Hicker, Austria 1997 (`1.d4 d5 2.Nf3 Nf6 3.Bf4 e6 4.e3 c5 5.c3 Nc6 6.Nbd2 Bd6 7.Bg3 O-O 8.Bd3 b6 9.e4 Be7 10.e5 Nd7 11.h4 cxd4 12.Bxh7+ Kxh7 13.Ng5+ Kg8 14.Qh5 Bxg5 15.hxg5 f5 16.g6 Re8 17.Qh8#`).
+- **Diagram-Only Compliance:** Examples 1-4, 7-11, and Exercises 1-12 retain `[SetUp "1"]`, `[FEN "..."]`, and the mandatory starting comment notice: `Position given as a starting diagram.`
+- All 24 practice exercises also maintain `[SetUp "1"]`, `[FEN "..."]`, and `Position given as a starting diagram.`
+
+### 3. Moves Hidden in Comments & Mainline Inversion Corrections (Rule A)
+- **Mainline Construction Guarantee:** Fixed parent-node branching in `tools/pgn_ch19.py` so that textbook winning moves are unconditionally added as the primary mainline first, branching candidate sidelines properly:
+  - Example 01 (Rotlevi vs. Rubinstein 1907 / tactical motif): Restored `2...Rxc3!!` as primary mainline off `1...Qxb2`, branching `2...h1=Q` and `2...Bxf3` into sidelines.
+  - Example 02 (Alekhine vs. Yates 1923): Restored `2.c8=Q!` as primary mainline off `1...Rc8`, branching `2.exf8=Q+` into a sideline.
+  - Example 03 (Janowski vs. Tartakower 1907): Restored `2.d8=Q!` as primary mainline off `1...Qxd8`, branching `2.Qxd8+` into a sideline.
+  - Example 04 (Capablanca vs. Tartakower 1924): Restored `2.g7!` as primary mainline off `1...Rh4`, branching `2.Rh8` into a sideline.
+  - Example 06 (Horvath vs. Hicker 1997): Restored `12...Kxh7` as primary mainline, branching `12...g6` into a sideline.
+  - Ex 19-3: Restored `2.Qxe7!` as primary mainline off `1...Qxe7`, branching `2.e8=Q+` into a sideline.
+  - Ex 19-4: Restored `2.c8=Q!` as primary mainline off `1...Rxc8`, branching `2.Qxc8` into a sideline.
+  - Ex 19-6: Restored `2.f8=Q!` as primary mainline off `1...Rxf8`, branching `2.Qxf8+` into a sideline.
+  - Ex 19-9: Restored `2.d8=Q!` as primary mainline off `1...Qxd8`, branching `2.Qxd8+` into a sideline.
+  - Ex 19-10: Restored `2.a8=Q!` as primary mainline off `1...Rxa8`, branching `2.Qxa8+` into a sideline.
+  - Ex 19-12: Restored `2.e8=Q!` as primary mainline off `1...Qxe8`, branching `2.Qxe8+` into a sideline.
+- **Zero Hidden Moves:** Replaced all naked move tokens in comments (such as `h1=Q`, `hxg1=Q`, `exf8=Q#`, `h8=Q`, `Rc8+`) with natural language pedagogical descriptions.
+
+### 4. Theory Added & Self-Contained Pedagogy (Rules C & D)
+- **Pedagogical Foundations:** Integrated deep tactical instruction on promotion combinations:
+  - Pawn promotion as the ultimate strategic and tactical goal in chess.
+  - Typical tactical motifs: clearance sacrifice, deflection, decoy, interference, obstruction, and removing the defender of the promotion square.
+  - The tactical value of advanced pawns on the 6th and 7th ranks acting as sacrificial battering rams.
+  - Underpromotion motifs where promoting to a queen allows stalemate or where promoting to a knight delivers check/forks.
+- **Scoring Rubric:** Attached the 20-point scoring guide and evaluation rubric to Book Exercise 12.
+- **Visual Board Annotations:** Standardized visual arrows (`%cal`) and highlights (`%csl`).
+
+### 5. Clean Text & Tone (Rule E)
+- Purged all author references: replaced `A. Yusupov` with `Black` in Exercise 19-11 (`[White "Y. Balashov"]`, `[Black "Black"]`).
+- Purged all `Chapter 19:` prefixes in Event tags.
+- Purged all forbidden `[Chapter "19"]` headers.
+- Standardized event headers to `[Event "Combinations Involving Promotion - Example 01"]`, `[Event "Combinations Involving Promotion - Exercise 01"]`, and `[Event "Combinations Involving Promotion - Practice 01"]`.
+
+### 6. Validation Sign-Off
+- **Automated PGN Linter (`docs/validate_pgn.py`):** **0 issues across all 5 files.**
+- **Move Legality & Board Consistency:** **100% legal moves verified under `python-chess`.**
+- **Course Master Verification:** Rebuilt `Complete_Course_All_Chapters.pgn` with exactly 1,079 games verified.
