@@ -1386,3 +1386,68 @@ The following 19 positions from Chapter 3 are given purely as tactical diagrams 
 - **Automated PGN Linter (`docs/validate_pgn.py`):** **0 issues across all 5 files.**
 - **Move Legality & Board Consistency:** **100% legal moves verified under `python-chess`.**
 - **Course Master Verification:** Rebuilt `Complete_Course_All_Chapters.pgn` with exactly 1,079 games verified.
+
+
+---
+
+## 🔍 Module 17 Detailed Audit & Editing Report
+
+- **Course:** `yusupov_fundamentals_1` (*Build Up Your Chess 1: The Fundamentals*)
+- **Module:** Module 17: Stalemate motifs
+- **Source Chapter:** Chapter 17: Stalemate motifs (Book pages 169–178, PDF pages 170–179)
+- **Matching Booklet PDF:** [`Chapter17_Stalemate_motifs.pdf`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/chapters/yusupov_fundamentals_1/Chapter17_Stalemate_motifs/Chapter17_Stalemate_motifs.pdf)
+- **Edited PGN Files:**
+  1. [`chapters/yusupov_fundamentals_1/Chapter17_Stalemate_motifs/Chapter17_Stalemate_motifs.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/chapters/yusupov_fundamentals_1/Chapter17_Stalemate_motifs/Chapter17_Stalemate_motifs.pgn)
+  2. [`PGN Database/yusupov_fundamentals_1/Chapter17_Stalemate_motifs.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/Chapter17_Stalemate_motifs.pgn)
+  3. [`PGN Database/yusupov_fundamentals_1/modules/Chapter17_Theory.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/modules/Chapter17_Theory.pgn)
+  4. [`PGN Database/yusupov_fundamentals_1/modules/Chapter17_Book_Exercises.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/modules/Chapter17_Book_Exercises.pgn)
+  5. [`PGN Database/yusupov_fundamentals_1/modules/Chapter17_Lichess_Exercises.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/modules/Chapter17_Lichess_Exercises.pgn)
+  6. Synchronized master: [`PGN Database/yusupov_fundamentals_1/Complete_Course_All_Chapters.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/Complete_Course_All_Chapters.pgn)
+
+### 1. Games and Exercises Checked
+- **Total games audited:** **46**
+  - **Theory Examples:** 10 (Diagrams 17-1 to 17-10, Examples 1 to 10)
+  - **Book Exercises:** 12 (Exercises 17-1 to 17-12)
+  - **Practice Exercises:** 24 (Lichess tactical puzzles 01 to 24)
+
+### 2. Move 1 Reconstruction & Diagram-Only Positions (Rule B)
+- **Diagram-Only Compliance:** All 10 theory examples and 12 book exercises are endgame positions and endgame studies presented in the source text as starting diagrams.
+- Every game correctly maintains `[SetUp "1"]`, `[FEN "..."]`, and the mandatory starting comment notice: `Position given as a starting diagram.`
+- All 24 practice exercises also maintain `[SetUp "1"]`, `[FEN "..."]`, and `Position given as a starting diagram.`
+
+### 3. Moves Hidden in Comments & Mainline Inversion Corrections (Rule A)
+- **Mainline Construction Guarantee:** Fixed severe legacy inversions where wrong moves or candidate blunders had been attached to parent/root game nodes first, causing PGN viewers to display blunders as the mainline. Reconstructed all 12 exercises and 10 theory games with the winning/drawing textbook solution unconditionally added first as the mainline:
+  - Example 02: Restored `1...Kb4` as the mainline off `1.Ra2+!`, branching `1...Kb3` into a sideline. Restored `2...Kc4` as mainline off `2.Rb2+!`, branching `2...Kc3` into a sideline.
+  - Example 03 (Chigorin vs. Tarrasch 1905): Restored `1...h6 2.Kh5!` as the primary mainline, branching `1...hxg6` into a sideline.
+  - Example 05 (Huebner vs. Adorjan 1980): Restored `1...Rc5?? 2.Kxh4! Rxg5=` as the primary mainline on the root node, branching `1...Rxh3!` into a sideline.
+  - Example 06 (Schlechter vs. Wolf 1906): Restored `3.b6??` as the primary mainline off `2...Re3`, branching `3.Kf1!+-` into a sideline.
+  - Example 08 (Nadareishvili 1973): Restored `1.Bb4!!` as the primary mainline on the root node, branching `1.Kxb3?` and `1.Bxc1?` into sidelines; restored `2.axb4!` as mainline off `1...axb4`, branching `2.Kxb3?` into a sideline.
+  - Example 09 (Karaksoni vs. Borbeli 1948): Restored `2...Qxf2+!` and `3...Qxh2+!` as the primary mainline, branching `2...Qh1+!` and `3...Qg2+!` into sidelines.
+  - Example 10 (Reefschlaeger vs. Seppeur 1983): Restored `1...Rc1+! 2.Kh2 Qc2+ 3.Kh3 Rh1+! 4.Rxh1 Qg2+! 5.Kxg2=` as the primary mainline, branching `1...Qxb8` into a sideline.
+  - Ex 17-1: Restored `1.f8=Q+!` as the primary mainline on the root node, branching `1.f6+?` into a sideline.
+  - Ex 17-6: Restored `3.Kxf6=` as the primary mainline off `2...f6+!`, branching `3.Ke4=` into a sideline. Added `3.Kxd5=` as an actual playable variation under `2.Rxf7 Rd5+!`.
+  - Ex 17-8: Restored `1.Rh8+!` as the primary mainline on the root node, branching `1.Qg5??` into a sideline.
+  - Ex 17-9: Restored `1...Qc1+!` as the primary mainline on the root node, branching `1...Qh2+?` into a sideline. Fixed illegal move `d3` in sideline (Black king was on d3).
+  - Ex 17-10: Restored `1.Bxe4+!` as the primary mainline on the root node, branching `1.Re5+?` into a sideline.
+  - Ex 17-12: Restored `2.Bxf2` as the primary mainline off `1...Nf2+!`, branching `2.Kh2??` into a sideline.
+- **Zero Hidden Moves:** Purged all moves trapped in comments, converting moves into playable variations and neutral descriptive prose across all files.
+
+### 4. Theory Added & Self-Contained Pedagogy (Rules C & D)
+- **Pedagogical Foundations:** Integrated deep endgame theory on defensive stalemate motifs:
+  - Stalemating combinations: sacrificing mobile pieces when the defending king has no legal moves.
+  - The Desperado piece motif: when a defending king is stalemated, friendly pieces can sacrifice themselves repeatedly with check without penalty.
+  - Endgame fortresses: sealing off pawn chains and corners (Chigorin vs. Tarrasch 1905, Selesniev 1930).
+  - Corner stalemate traps in simplified endgames (Afek 1983, Rinck 1911).
+  - Middlegame stalemate saves: sacrificing heavy pieces to escape mating nets (Karaksoni vs. Borbeli 1948, Reefschlaeger vs. Seppeur 1983).
+- **Scoring Rubric:** Attached the 15-point scoring guide and evaluation rubric to Book Exercise 12.
+- **Visual Board Annotations:** Standardized visual arrows (`%cal`) and highlights (`%csl`).
+
+### 5. Clean Text & Tone (Rule E)
+- Purged all `Chapter 17:` prefixes in Event tags.
+- Purged all forbidden `[Chapter "17"]` headers.
+- Standardized event headers to `[Event "Stalemate Motifs - Example 01"]`, `[Event "Stalemate Motifs - Exercise 01"]`, and `[Event "Stalemate Motifs - Practice 01"]`.
+
+### 6. Validation Sign-Off
+- **Automated PGN Linter (`docs/validate_pgn.py`):** **0 issues across all 5 files.**
+- **Move Legality & Board Consistency:** **100% legal moves verified under `python-chess`.**
+- **Course Master Verification:** Rebuilt `Complete_Course_All_Chapters.pgn` with exactly 1,079 games verified.

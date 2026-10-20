@@ -1,4 +1,4 @@
-[Event "Chapter 17: Stalemate Motifs - Kosyrev 1978 (Example 1)"]
+[Event "Stalemate Motifs - Example 01"]
 [Site "Analysis"]
 [Date "1978.??.??"]
 [Round "17.01"]
@@ -8,20 +8,22 @@
 [FEN "3KQ3/8/1k2b3/4q3/8/8/8/8 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "17"]
 [Section "Theory"]
-[Topic "Queen Sacrifice for Stalemate (Example 1)"]
+[Topic "Queen Sacrifice for Stalemate"]
 
-{ White saves the game with a typical stalemate combination. } 1. Qxe6+
-{ White sacrifices the queen to force stalemate. } ( 1. Ke7
-{ Fails to save White. } 1... Bd5+ 2. Kd8 ( 2. Kf8 Qf6+ ) 2... Qc7# ) ( 1. Qg6
-Qd6+ 2. Ke8 Bd7+ 3. Kf7 Be8+ ) ( 1. Qa4 Qf6+ 2. Ke8 Qf7+ 3. Kd8 Qf8+ 4. Qe8
+{ Stalemate Motifs: Queen Sacrifice for Stalemate.
+Position given as a starting diagram.
+
+When defending a seemingly hopeless position, do not surrender prematurely. A final defensive resource is frequently available: saving the game with a stalemate combination. White saves the game with an immediate queen sacrifice. [%csl Ge6,Gd8][%cal e8e6,e5e6] }
+1. Qxe6+ { White sacrifices the queen to force stalemate. [%cal e8e6] } ( 1.
+Ke7 { Fails to save White. } 1... Bd5+ 2. Kd8 ( 2. Kf8 Qf6+ ) 2... Qc7# ) ( 1.
+Qg6 Qd6+ 2. Ke8 Bd7+ 3. Kf7 Be8+ ) ( 1. Qa4 Qf6+ 2. Ke8 Qf7+ 3. Kd8 Qf8+ 4. Qe8
 Qd6+ ) ( 1. Qf8 Qc7+ 2. Ke8 Qd7# ) 1... Qxe6
-{ Stalemate. The white king has no legal moves. } 1/2-1/2
+{ Stalemate! The white king has no legal moves. [%csl Rd8,Re8] } 1/2-1/2
 
 
 
-[Event "Chapter 17: Stalemate Motifs - Desperado Rook (Example 2)"]
+[Event "Stalemate Motifs - Example 02"]
 [Site "Analysis"]
 [Date "2008.??.??"]
 [Round "17.02"]
@@ -31,22 +33,30 @@ Qd6+ ) ( 1. Qf8 Qc7+ 2. Ke8 Qd7# ) 1... Qxe6
 [FEN "8/8/8/8/8/k2q4/1R6/2K5 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "17"]
 [Section "Theory"]
-[Topic "Desperado Rook Checks (Example 2)"]
+[Topic "The Desperado Rook"]
 
-{ White uses the stalemate motif to achieve a draw. } 1. Ra2+
-{ Checking along the rank. } ( 1. Rb3+ { A blunder. } 1... Qxb3 ) 1... Kb3 (
-1... Kb4 2. Rb2+ Kc3 ( 2... Kc4 3. Rc2+ Kd4
+{ Stalemate Motifs: The Desperado Rook.
+Position given as a starting diagram.
+
+White utilizes the stalemate motif to achieve a draw against Black's queen. Because White's king is completely immobilized on c1, White's rook can sacrifice itself repeatedly with impunity. [%csl Gc1][%cal b2a2] }
+1. Ra2+ { Checking along the rank and offering the rook. [%cal b2a2] } ( 1.
+Rb3+ { A blunder. [%cal b2b3] } 1... Qxb3 ) 1... Kb4
+{ Black king steps forward to evade. } ( 1... Kb3
+{ King steps closer to the rook. } 2. Ra3+
+{ Offering the rook; capturing leads to stalemate. [%cal a2a3] } 2... Kxa3
+{ Stalemate! The white king has no legal moves. [%csl Rc1] } ) 2. Rb2+
+{ Continuing to harass the king. [%cal a2b2] } 2... Kc4
+{ Seeking shelter on the c-file. } ( 2... Kc3 3. Rb3+
+{ Desperado rook sacrifice. [%cal b2b3] } 3... Kxb3 { Stalemate! [%csl Rc1] } )
+3. Rc2+ { Checking along the c-file. [%cal b2c2] } 3... Kd4
 { There is no other way for Black to escape the checks. } 4. Rd2
-{ Pinning the queen and securing the draw. } ) 3. Rb3+
-{ Desperado rook sacrifice. } 3... Kxb3 { Stalemate. } ) 2. Ra3+
-{ Offering the rook; capturing leads to stalemate. } 2... Kxa3 { Stalemate. }
+{ Pinning the queen and securing an immediate theoretical draw. [%cal c2d2,d2d3] }
 1/2-1/2
 
 
 
-[Event "Chapter 17: Stalemate Motifs - Pawn Fortress (Example 3)"]
+[Event "Stalemate Motifs - Example 03"]
 [Site "Ostend"]
 [Date "1905.??.??"]
 [Round "17.03"]
@@ -56,18 +66,26 @@ Qd6+ ) ( 1. Qf8 Qc7+ 2. Ke8 Qd7# ) 1... Qxe6
 [FEN "8/6pp/5p2/5PP1/4k1KP/8/8/8 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "17"]
 [Section "Theory"]
-[Topic "Pawn Fortress & Stalemate (Example 3)"]
+[Topic "Pawn Ending Fortress and Stalemate"]
 
-{ The black king is very active, but White constructs an impenetrable fortress. }
-1. g6 { Fixing the pawn structure. } ( 1. h5 h6 ) 1... hxg6 ( 1... h6 2. Kh5
-{ Black cannot take the f5-pawn because of stalemate. } 2... Kxf5
-{ Stalemate. } ) 2. fxg6 f5+ 3. Kg5 f4 4. h5 f3 5. h6 1/2-1/2
+{ Stalemate Motifs: Pawn Ending Fortress and Stalemate.
+Position given as a starting diagram.
+
+The black king is exceptionally active, but White constructs an impenetrable fortress using a stalemate barrier. [%csl Gg6,Gh5][%cal g5g6,g4h5] }
+1. g6 { Fixing the pawn structure and establishing the fortress. [%cal g5g6] }
+( 1. h5 { Fails to create the stalemate barrier. } 1... h6
+{ Black fixes White's pawns and wins easily. } ) 1... h6
+{ Black keeps the kingside closed. } ( 1... hxg6 2. fxg6 f5+ 3. Kg5 f4 4. h5 f3
+5. h6 { Both pawns promote simultaneously, leading to a draw. } ) 2. Kh5
+{ Stepping into the corner. Black cannot capture the f5-pawn because of stalemate! [%cal g4h5] }
+2... Kxf5
+{ Stalemate! The white king and pawns are completely locked. [%csl Rh5] }
+1/2-1/2
 
 
 
-[Event "Chapter 17: Stalemate Motifs - Selesniev 1930 (Example 4)"]
+[Event "Stalemate Motifs - Example 04"]
 [Site "Analysis"]
 [Date "1930.??.??"]
 [Round "17.04"]
@@ -77,37 +95,51 @@ Qd6+ ) ( 1. Qf8 Qc7+ 2. Ke8 Qd7# ) 1... Qxe6
 [FEN "8/p7/8/Pp6/4k3/2K5/8/8 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "17"]
 [Section "Theory"]
-[Topic "Pawn Stalemate Trap (Example 4)"]
+[Topic "Pawn Stalemate Trap"]
 
-{ A classic stalemate defense in the pawn ending. } 1. a6 Kd5 2. Kb4 Kc6 3. Ka5
-{ Another stalemate defense. } 3... Kc5 { Stalemate. } 1/2-1/2
+{ Stalemate Motifs: Pawn Stalemate Trap in King and Pawn Ending.
+Position given as a starting diagram.
+
+A classic stalemate defense in a pawn ending. White deliberately boxes his own king into the corner to enforce a draw. [%csl Ga6,Ga5][%cal a5a6,c3b4,b4a5] }
+1. a6 { Fixing the a7-pawn and establishing the stalemate corner. [%cal a5a6] }
+1... Kd5 2. Kb4 { Attacking the b5-pawn. [%cal c3b4] } 2... Kd4 ( 2... Kc6
+{ Defending the pawn. } 3. Ka5
+{ Stepping into the corner! White deliberately corners his own king. [%cal b4a5] }
+3... Kc5 { Stalemate! White has no legal moves with king or pawn. [%csl Ra5] }
+) 3. Kxb5 Kd5 4. Kb4 Kc6 5. Ka5 { Reaches the same stalemate draw. } 1/2-1/2
 
 
 
-[Event "Chapter 17: Stalemate Motifs - Hübner vs Adorjan 1980 (Example 5)"]
+[Event "Stalemate Motifs - Example 05"]
 [Site "Bad Lauterberg"]
 [Date "1980.??.??"]
 [Round "17.05"]
-[White "R. Hübner"]
+[White "R. Huebner"]
 [Black "A. Adorjan"]
 [Result "1/2-1/2"]
 [FEN "8/p7/1p3k2/1P4RK/7p/2r4P/8/8 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "17"]
 [Section "Theory"]
-[Topic "Endgame Stalemate Blunder (Example 5)"]
+[Topic "Endgame Stalemate Blunder"]
 
-{ When little material remains, extreme care must be taken against stalemate traps. }
-1... Rxh3 { Wins easily for Black. } ( 1... Rc5
-{ A terrible blunder. Black wanted to exchange rooks to win the pawn endgame. }
-2. Kxh4 { Accepting the challenge. } 2... Rxg5 { Stalemate. } ) 1/2-1/2
+{ Stalemate Motifs: Endgame Stalemate Blunder.
+Position given as a starting diagram.
+
+When little material remains, extraordinary care is required against stalemate traps. Black has an easily winning advantage, but falls into a sudden stalemate trap by seeking to simplify. [%csl Gh5,Gc5][%cal c3c5,g5g6] }
+1... Rc5
+{ A catastrophic blunder. Intending to force an exchange of rooks into an easily won pawn ending, Black completely overlooks the stalemate resource. [%cal c3c5] }
+( 1... Rxh3
+{ Wins effortlessly for Black, capturing White's remaining pawn and maintaining complete control. [%cal c3h3] }
+) 2. Kxh4 { Accepting the trade under ideal stalemate terms. [%cal h5h4] } 2...
+Rxg5
+{ Stalemate! The white king has no legal moves and neither pawn can advance. [%csl Rh4] }
+1/2-1/2
 
 
 
-[Event "Chapter 17: Stalemate Motifs - Schlechter vs Wolf 1906 (Example 6)"]
+[Event "Stalemate Motifs - Example 06"]
 [Site "Nuremberg"]
 [Date "1906.??.??"]
 [Round "17.06"]
@@ -117,17 +149,28 @@ Qd6+ ) ( 1. Qf8 Qc7+ 2. Ke8 Qd7# ) 1... Qxe6
 [FEN "8/8/8/8/1P4p1/r3k1P1/7P/1R4K1 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "17"]
 [Section "Theory"]
-[Topic "Desperado Rook Trap (Example 6)"]
+[Topic "Desperado Rook Trap"]
 
-{ In a lost position, Black sets a crafty final trap. } 1... Kf3 2. b5 Re3 3.
-Kf1 { Winning for White. } ( 3. b6 { White does not see the trap! } 3... Re1+
-4. Rxe1 { Stalemate. } ) 1/2-1/2
+{ Stalemate Motifs: Desperado Rook Trap.
+Position given as a starting diagram.
+
+In a lost position, Black sets a crafty final trap. If White pushes carelessly, Black's rook sacrifices itself to seal a stalemate draw. [%csl Ge3,Ge1][%cal e3f3,a3e3] }
+1... Kf3 { Stepping toward the white king. [%cal e3f3] } 2. b5
+{ Pushing the passed pawn. [%cal b4b5] } 2... Re3
+{ Preparing the desperado sacrifice. [%cal a3e3] } 3. b6
+{ A fatal blunder. White pushes the pawn without watching the back rank. [%cal b5b6] }
+( 3. Kf1
+{ Winning for White. Securing the back rank and neutralizing Black's stalemate threats. [%cal g1f1] }
+3... Ra3 4. b6 Ra8 5. b7 Rb8 ) 3... Re1+
+{ The desperado rook check! White has no alternative but to capture. [%cal e3e1] }
+4. Rxe1
+{ Stalemate! Black's king has no moves and Black's pawn on g4 is blocked. [%csl Rf3] }
+1/2-1/2
 
 
 
-[Event "Chapter 17: Stalemate Motifs - Reti 1922 (Example 7)"]
+[Event "Stalemate Motifs - Example 07"]
 [Site "Analysis"]
 [Date "1922.??.??"]
 [Round "17.07"]
@@ -137,18 +180,26 @@ Kf1 { Winning for White. } ( 3. b6 { White does not see the trap! } 3... Re1+
 [FEN "8/8/8/B1p5/2K5/k1N5/1p6/8 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "17"]
 [Section "Theory"]
-[Topic "Underpromotion Stalemate Trap (Example 7)"]
+[Topic "Underpromotion Stalemate Trap"]
 
-{ Many beautiful examples of wonderful stalemate ideas can be found in endgame studies. }
-1... b1=Q 2. Nxb1+ Ka4
-{ Either White loses the bishop or stalemates his opponent! } 3. Be1
-{ Stalemate. } 1/2-1/2
+{ Stalemate Motifs: Underpromotion Stalemate Trap in Endgame Studies.
+Position given as a starting diagram.
+
+Endgame studies present rich illustrations of elegant piece sacrifices to enforce stalemate. Here Black promotes, and then lures White into a stalemate dilemma. [%csl Ga3,Ga4][%cal b2b1,a3a4] }
+1... b1=Q { Promoting to a queen to force the knight capture. [%cal b2b1] } 2.
+Nxb1+ { Forced capture with check. [%cal c3b1] } 2... Ka4
+{ A stunning move! Black attacks the bishop and completely boxes his own king. [%cal a3a4] }
+3. Be1
+{ Stalemate! The black king has no moves and the c5-pawn is blocked. [%csl Ra4] }
+( 3. Bd2
+{ Stalemate! White cannot move without sealing Black's king. [%csl Ra4] } ) (
+3. Bc7 { Stalemate! [%csl Ra4] } ) ( 3. Bb6 { Stalemate! [%csl Ra4] } ) ( 3.
+Nc3+ Kxa5 { Draw. } ) 1/2-1/2
 
 
 
-[Event "Chapter 17: Stalemate Motifs - Nadareishvili 1973 (Example 8)"]
+[Event "Stalemate Motifs - Example 08"]
 [Site "Analysis"]
 [Date "1973.??.??"]
 [Round "17.08"]
@@ -158,20 +209,27 @@ Kf1 { Winning for White. } ( 3. b6 { White does not see the trap! } 3... Re1+
 [FEN "8/8/1k6/pP6/K7/Pn6/3B4/2b5 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "17"]
 [Section "Theory"]
-[Topic "Bishop Sacrifice Stalemate (Example 8)"]
+[Topic "Bishop Sacrifice Stalemate"]
 
-{ The only way to draw is a remarkable piece sacrifice. } 1. Bb4
-{ The stunning drawing resource. } ( 1. Kxb3 Bxd2 ) ( 1. Bxc1
-{ Seems obvious, but runs into checkmate. } 1... Nc5# { Checkmate! } ( 1...
-Nxc1 { Stalemate. } ) ) 1... axb4 2. Kxb3 ( 2. axb4
-{ Either the knight is lost, or the white king is stalemated. } 2... Nd4
-{ Stalemate. } ) 2... Bxa3 1/2-1/2
+{ Stalemate Motifs: Bishop Sacrifice Stalemate.
+Position given as a starting diagram.
+
+The only way for White to draw is a remarkable bishop sacrifice that neutralizes Black's mating network. [%csl Gb4,Ga4][%cal d2b4,a5b4] }
+1. Bb4
+{ The stunning drawing resource! White sacrifices the bishop to deflect the a5-pawn. [%cal d2b4] }
+( 1. Kxb3 Bxd2 { Winning easily for Black. } ) ( 1. Bxc1
+{ Seems obvious, but runs into checkmate. } 1... Nc5#
+{ Checkmate! The knight delivers an abrupt mate. [%cal b3c5] } ( 1... Nxc1
+{ Stalemate. } ) ) 1... axb4 { Black accepts the sacrifice. } 2. axb4
+{ White recaptures with the pawn, maintaining the stalemate shield. [%cal a3b4] }
+( 2. Kxb3 Bxa3 { Winning for Black. } ) 2... Nd4
+{ Stalemate! Either the knight falls or White is stalemated. [%csl Ra4] }
+1/2-1/2
 
 
 
-[Event "Chapter 17: Stalemate Motifs - Karaksoni vs Borbeli 1948 (Example 9)"]
+[Event "Stalemate Motifs - Example 09"]
 [Site "Oradja"]
 [Date "1948.??.??"]
 [Round "17.09"]
@@ -181,36 +239,57 @@ Nxc1 { Stalemate. } ) ) 1... axb4 2. Kxb3 ( 2. axb4
 [FEN "8/1Q6/4kpn1/5N2/3PP3/6P1/5PKP/4q3 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "17"]
 [Section "Theory"]
-[Topic "Middlegame Stalemate Sacrifices (Example 9)"]
+[Topic "Middlegame Stalemate Sacrifices"]
 
-{ The black king and pawn cannot move. Black finds a way to sacrifice his superfluous pieces! }
-1... Nf4+ { Sacrificing the knight. } 2. Kf3 ( 2. gxf4 Qh1+ ( 2... Qxf2+ 3. Kh3
-Qg2+ ( 3... Qxh2+ 4. Kg4 Qh3+ 5. Kxh3 { Stalemate. } ) ) ) 2... Qe2+ 3. Kxf4
-Qf3+ 4. Kxf3 { Stalemate. } 1/2-1/2
+{ Stalemate Motifs: Middlegame Stalemate Sacrifices.
+Position given as a starting diagram.
+
+While rare in the middlegame, stalemate combinations can be extraordinarily powerful when the defending king is trapped and all remaining mobile pieces can be sacrificed. [%csl Ge6,Gf4][%cal g6f4,e1f2] }
+1... Nf4+
+{ Sacrificing the knight to begin the clearing combination. [%cal g6f4] } 2.
+gxf4 { White accepts the knight sacrifice. } ( 2. Kf3 Qe2+ 3. Kxf4 Qf3+ 4. Kxf3
+{ Stalemate! [%csl Re6] } ) 2... Qxf2+
+{ Sacrificing the queen on the f2-square! [%cal e1f2] } ( 2... Qh1+
+{ Alternative queen sacrifice. } 3. Kxh1 { Stalemate! [%csl Re6] } ) 3. Kh3
+{ The king tries to flee. } 3... Qxh2+
+{ Offering the queen again on h2! [%cal f2h2] } ( 3... Qg2+ 4. Kxg2
+{ Stalemate! [%csl Re6] } ) 4. Kg4 { The king continues running. } 4... Qh3+
+{ A final queen sacrifice that forces capture! [%cal h2h3] } 5. Kxh3
+{ Stalemate! Black's king has no legal moves. [%csl Re6] } 1/2-1/2
 
 
 
-[Event "Chapter 17: Stalemate Motifs - Reefschläger vs Seppeur 1983 (Example 10)"]
+[Event "Stalemate Motifs - Example 10"]
 [Site "Bundesliga"]
 [Date "1983.??.??"]
 [Round "17.10"]
-[White "H. Reefschläger"]
+[White "H. Reefschlaeger"]
 [Black "R. Seppeur"]
 [Result "1/2-1/2"]
 [FEN "1Qq5/7k/3p1p1p/2rPpNpP/4P1P1/5P2/8/1R4K1 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "17"]
 [Section "Theory"]
-[Topic "Double Piece Sacrifice for Stalemate (Example 10)"]
+[Topic "Double Piece Sacrifice for Stalemate"]
 
-{ Black finds a stalemate idea: without rook and queen, Black has no legal moves! }
-1... Qxb8 ( 1... Rc1+ { Desperado rook check. } 2. Rxc1 ( 2. Kh2 Qc2+ 3. Kh3
-Qg2+ ( 3... Rxb1 4. Qa7+ Kh8 5. Qg7# ) ( 3... Rh1+ 4. Rxh1 Qg2+ 5. Kxg2
-{ Stalemate. } ) 4. Kxg2 Rc2+ 5. Kf1 Rc1+ 6. Ke2 Rc2+ 7. Kd3 Rc3+ ) 2... Qxc1+
-3. Kg2 Qg1+ ) 2. Rxb8 Rc1+ 3. Kf2 Rc2+ 4. Ke3 Rc3+ 5. Kd2 Rc2+ 1/2-1/2
+{ Stalemate Motifs: Double Piece Sacrifice for Stalemate.
+Position given as a starting diagram.
+
+If Black did not have his rook and queen, he would have no legal moves. Black finds a sensational stalemate combination by sacrificing both heavy pieces. [%csl Gh7,Gc1][%cal c5c1,c8c2] }
+1... Rc1+ { Desperado rook check along the first rank. [%cal c5c1] } ( 1...
+Qxb8 2. Rxb8 Rc1+ 3. Kf2 Rc2+ 4. Ke3 Rc3+ 5. Kd2 Rc2+
+{ Perpetual check secures the draw. } ) 2. Kh2
+{ White avoids the immediate rook exchange. } ( 2. Rxc1 Qxc1+ 3. Kg2 Qg1+
+{ Perpetual check or stalemate after capture. } ) 2... Qc2+
+{ Checking along the second rank. [%cal c8c2] } 3. Kh3
+{ King steps to the h3-square. } 3... Rh1+
+{ The brilliant rook sacrifice! [%cal c1h1] } ( 3... Qg2+ 4. Kxg2 Rc2+ 5. Kf1
+Rc1+ 6. Ke2 Rc2+ 7. Kd3 Rc3+ { Draw. } ) ( 3... Rxb1 4. Qa7+ Kh8 5. Qg7#
+{ Checkmate! Careless play loses. } ) 4. Rxh1 { White must capture. } 4... Qg2+
+{ The final queen deflection! [%cal c2g2] } 5. Kxg2
+{ Stalemate! The black king and pawns are completely locked. [%csl Rh7] }
+1/2-1/2
 
 
 

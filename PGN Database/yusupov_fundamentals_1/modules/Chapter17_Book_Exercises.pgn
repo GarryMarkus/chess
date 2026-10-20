@@ -1,102 +1,136 @@
-[Event "Chapter 17: Exercise 17-1"]
+[Event "Stalemate Motifs - Exercise 01"]
 [Site "Quality Chess"]
 [Date "1927.??.??"]
 [Round "17.11"]
 [White "R. Reti"]
-[Black "Exercise 17-1"]
+[Black "Exercise 17-01"]
 [Result "1/2-1/2"]
 [FEN "6K1/3nkP2/8/5P2/8/2b5/8/8 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "17"]
-[Section "Exercises"]
-[Topic "Exercise 17-1 [**]"]
+[Section "Book Exercises"]
+[Topic "Pawn Promotion and Stalemate"]
 
-{ White to move and draw [**]. Maximum 2 points. } 1. f6+ ( 1. f8=Q+
-{ 1 point. Promoting with check is required. } 1... Nxf8 2. f6+
-{ Deflecting the bishop or king. } 2... Bxf6 { Stalemate. } ( 2... Ke8 3. f7+
-{ 1 point. Forcing stalemate. } 3... Ke7 { Stalemate. } ) ) 1... Nxf6+ 1/2-1/2
+{ Exercise 17-01 (2 Stars / 2 Points)
+Position given as a starting diagram.
+
+White to move and draw. Maximum 2 points. [%csl Gf8,Gf6][%cal f7f8,f5f6] }
+1. f8=Q+ { 1 point. Promoting with check is required. [%cal f7f8] } ( 1. f6+
+{ Fails to save White. } 1... Nxf6+ { Winning easily for Black. } ) 1... Nxf8
+{ Black must capture the newly promoted queen. } 2. f6+
+{ Deflecting the bishop or king. [%cal f5f6] } 2... Ke8
+{ King retreats to e8. } ( 2... Bxf6
+{ Stalemate! Black captures the pawn and seals the draw immediately. [%csl Rg8] }
+) 3. f7+ { 1 point. Pushing the pawn to force stalemate. [%cal f6f7] } 3... Ke7
+{ Stalemate! White has no legal moves. [%csl Rg8] } 1/2-1/2
 
 
 
-[Event "Chapter 17: Exercise 17-2"]
+[Event "Stalemate Motifs - Exercise 02"]
 [Site "Quality Chess"]
 [Date "1902.??.??"]
 [Round "17.12"]
 [White "H. Rinck"]
-[Black "Exercise 17-2"]
+[Black "Exercise 17-02"]
 [Result "1/2-1/2"]
 [FEN "8/3N3p/8/b6K/4p3/7k/8/8 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "17"]
-[Section "Exercises"]
-[Topic "Exercise 17-2 [*]"]
+[Section "Book Exercises"]
+[Topic "Knight Sacrifice Stalemate"]
 
-{ White to move and draw [*]. 1 point. } 1. Nf6 e3 2. Nd5 e2 ( 2... Bd2 3. Nxe3
-Bxe3 { 1 point. Stalemate. } ) 3. Nf4+ Kg3 4. Nxe2+ 1/2-1/2
+{ Exercise 17-02 (1 Star / 1 Point)
+Position given as a starting diagram.
+
+White to move and draw. 1 point. [%csl Gf6,Gd5,Ge3][%cal d7f6,f6d5,d5e3] }
+1. Nf6 { Maneuvering the knight toward the passed pawn. [%cal d7f6] } 1... e3
+{ Pushing the pawn forward. } 2. Nd5 { Targeting the e3-pawn. [%cal f6d5] }
+2... Bd2 { Black defends the pawn. } ( 2... e2 3. Nf4+ Kg3 4. Nxe2+
+{ Eliminating the pawn and securing the draw. } ) 3. Nxe3
+{ 1 point. Sacrificing the knight for the pawn. [%cal d5e3] } 3... Bxe3
+{ Stalemate! The white king is immobilized on h5 with pawns locked. [%csl Rh5] }
+1/2-1/2
 
 
 
-[Event "Chapter 17: Exercise 17-3"]
+[Event "Stalemate Motifs - Exercise 03"]
 [Site "Quality Chess"]
 [Date "1979.??.??"]
 [Round "17.13"]
 [White "V. Bron"]
-[Black "Exercise 17-3"]
+[Black "Exercise 17-03"]
 [Result "1/2-1/2"]
 [FEN "6bB/3P4/5K2/7k/8/8/8/7q w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "17"]
-[Section "Exercises"]
-[Topic "Exercise 17-3 [*]"]
+[Section "Book Exercises"]
+[Topic "Queen Promotion Stalemate"]
 
-{ White to move and draw [*]. 1 point. } 1. d8=Q Qh4+ 2. Kg7 Qxd8
-{ 1 point. Stalemate. } 1/2-1/2
+{ Exercise 17-03 (1 Star / 1 Point)
+Position given as a starting diagram.
+
+White to move and draw. 1 point. [%csl Gd8,Gg7][%cal d7d8,f6g7] }
+1. d8=Q { Promoting the pawn to a queen. [%cal d7d8] } 1... Qh4+
+{ Checking the king along the diagonal. } 2. Kg7
+{ Stepping to g7, offering the queen. [%cal f6g7] } 2... Qxd8
+{ 1 point. Stalemate! The white king and bishop have no legal moves. [%csl Rg7] }
+( 2... Qg5+ 3. Kf8 { White escapes the checks. } ) 1/2-1/2
 
 
 
-[Event "Chapter 17: Exercise 17-4"]
+[Event "Stalemate Motifs - Exercise 04"]
 [Site "Quality Chess"]
 [Date "1983.??.??"]
 [Round "17.14"]
 [White "Y. Afek"]
-[Black "Exercise 17-4"]
+[Black "Exercise 17-04"]
 [Result "1/2-1/2"]
 [FEN "8/r4KP1/6Pk/8/8/8/8/8 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "17"]
-[Section "Exercises"]
-[Topic "Exercise 17-4 [**]"]
+[Section "Book Exercises"]
+[Topic "Corner Stalemate Defense"]
 
-{ White to move and draw [**]. Maximum 2 points. } 1. Kg8 { 1 point. } 1...
-Kxg6 ( 1... Rxg7+ 2. Kh8 Kxg6 { Stalemate. } ( 2... Ra7 3. g7 { 1 point. } 3...
-Rxg7 { Stalemate. } ) ) 2. Kh8 Rxg7 { Stalemate. } 1/2-1/2
+{ Exercise 17-04 (2 Stars / 2 Points)
+Position given as a starting diagram.
+
+White to move and draw. Maximum 2 points. [%csl Gg8,Gh8][%cal f7g8,g8h8] }
+1. Kg8 { 1 point. Stepping to the corner. [%cal f7g8] } 1... Rxg7+
+{ Black captures the pawn with check. } ( 1... Kxg6 2. Kh8 Rxg7
+{ Stalemate! [%csl Rh8] } ) 2. Kh8
+{ Stepping into the corner square h8. [%cal g8h8] } 2... Ra7
+{ Black rook retreats along the seventh rank. } ( 2... Kxg6
+{ Stalemate! [%csl Rh8] } ) ( 2... Rxg6 { Stalemate! [%csl Rh8] } ) 3. g7
+{ 1 point. Advancing the pawn to enforce stalemate. [%cal g6g7] } 3... Rxg7
+{ Stalemate! The white king has no legal moves. [%csl Rh8] } 1/2-1/2
 
 
 
-[Event "Chapter 17: Exercise 17-5"]
+[Event "Stalemate Motifs - Exercise 05"]
 [Site "Quality Chess"]
 [Date "1911.??.??"]
 [Round "17.15"]
 [White "H. Rinck"]
-[Black "Exercise 17-5"]
+[Black "Exercise 17-05"]
 [Result "1/2-1/2"]
 [FEN "8/8/3p4/7p/6pP/6K1/4P3/7k w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "17"]
-[Section "Exercises"]
-[Topic "Exercise 17-5 [*]"]
+[Section "Book Exercises"]
+[Topic "Pawn Break Stalemate"]
 
-{ White to move and draw [*]. 1 point. } 1. e4 Kg1 2. e5 dxe5
-{ 1 point. Stalemate. } 1/2-1/2
+{ Exercise 17-05 (1 Star / 1 Point)
+Position given as a starting diagram.
+
+White to move and draw. 1 point. [%csl Ge4,Ge5][%cal e2e4,e4e5] }
+1. e4 { Opening the way for the e-pawn advance. [%cal e2e4] } 1... Kg1
+{ The black king steps out. } 2. e5
+{ Pushing the pawn to force Black's capture. [%cal e4e5] } 2... dxe5
+{ 1 point. Stalemate! White has no legal moves. [%csl Rg3] } 1/2-1/2
 
 
 
-[Event "Chapter 17: Exercise 17-6"]
+[Event "Stalemate Motifs - Exercise 06"]
 [Site "Ljubljana"]
 [Date "1945.??.??"]
 [Round "17.16"]
@@ -106,16 +140,28 @@ Rxg7 { Stalemate. } ) ) 2. Kh8 Rxg7 { Stalemate. } 1/2-1/2
 [FEN "8/R4p2/3K3k/4PPp1/6P1/8/8/4r3 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "17"]
-[Section "Exercises"]
-[Topic "Exercise 17-6 [*]"]
+[Section "Book Exercises"]
+[Topic "Rook Sacrifice Stalemate"]
 
-{ Black to move and draw [*]. 1 point. } 1... Rxe5 2. Rxf7 ( 2. Kxe5 f6+
-{ 1 point. Stalemate. } ) 2... Rd5+ 1/2-1/2
+{ Exercise 17-06 (1 Star / 1 Point)
+Position given as a starting diagram.
+
+Black to move and draw. 1 point. [%csl Ge5,Gf6][%cal e1e5,f7f6] }
+1... Rxe5 { Sacrificing the rook on e5. [%cal e1e5] } 2. Kxe5
+{ White accepts the sacrifice. } ( 2. Rxf7 { Alternative rook capture. } 2...
+Rd5+ { Desperado rook sacrifice! [%cal e5d5] } 3. Kxd5
+{ Stalemate! Capturing the rook leaves Black with no legal moves. [%csl Rh6] }
+) 2... f6+
+{ 1 point. Advancing the pawn with check. If captured, Black is stalemated. [%cal f7f6] }
+3. Kxf6
+{ Stalemate! Black's king has no legal moves and pawns are immobilized. [%csl Rh6] }
+( 3. Ke4
+{ Stalemate! Black has no legal moves regardless of where the white king moves. [%csl Rh6] }
+) 1/2-1/2
 
 
 
-[Event "Chapter 17: Exercise 17-7"]
+[Event "Stalemate Motifs - Exercise 07"]
 [Site "Ostend"]
 [Date "1905.??.??"]
 [Round "17.17"]
@@ -125,17 +171,22 @@ Rxg7 { Stalemate. } ) ) 2. Kh8 Rxg7 { Stalemate. } 1/2-1/2
 [FEN "1k6/2q2p2/1Q3p2/KP3P1p/P6P/8/8/8 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "17"]
-[Section "Exercises"]
-[Topic "Exercise 17-7 [*]"]
+[Section "Book Exercises"]
+[Topic "King Corner Stalemate Refuge"]
 
-{ Black to move and draw [*]. 1 point. } 1... Ka8
-{ 1 point. Draws immediately. } 2. Ka6 ( 2. Qxc7 { Stalemate. } ) 2... Qc8+ 3.
-Ka5 Qc7 1/2-1/2
+{ Exercise 17-07 (1 Star / 1 Point)
+Position given as a starting diagram.
+
+Black to move and draw. 1 point. [%csl Ga8][%cal b8a8] }
+1... Ka8
+{ 1 point. Draws immediately by stepping into the corner. [%cal b8a8] } 2. Qxc7
+{ Stalemate! The black king has no moves and pawns are blocked. [%csl Ra8] } (
+2. Ka6 Qc8+ 3. Ka5 Qc7 { White cannot escape the pin; draw by repetition. } )
+1/2-1/2
 
 
 
-[Event "Chapter 17: Exercise 17-8"]
+[Event "Stalemate Motifs - Exercise 08"]
 [Site "Rostov on Don"]
 [Date "1941.??.??"]
 [Round "17.18"]
@@ -145,18 +196,26 @@ Ka5 Qc7 1/2-1/2
 [FEN "1R6/4Q1pk/2p5/5p1p/4pPqP/8/3r4/1R5K w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "17"]
-[Section "Exercises"]
-[Topic "Exercise 17-8 [*]"]
+[Section "Book Exercises"]
+[Topic "Double Rook and Queen Sacrifice"]
 
-{ White to move and draw [*]. 1 point. } 1. Qg5 ( 1. Rh8+
-{ 1 point. White must sacrifice both rooks and queen. } 1... Kg6 ( 1... Kxh8 2.
-Rb8+ Kh7 3. Rh8+ Kxh8 4. Qxg7+ Kxg7 { Stalemate. } ) 2. Qe6# ) 1... Qf3+ 2. Kg1
-Qf2+ 3. Kh1 Qh2# 1/2-1/2
+{ Exercise 17-08 (1 Star / 1 Point)
+Position given as a starting diagram.
+
+White to move and draw. 1 point. [%csl Gh8,Gb8,Gg7][%cal b8h8,b1b8,e7g7] }
+1. Rh8+
+{ 1 point. White initiates a forced sequence of piece sacrifices. [%cal b8h8] }
+( 1. Qg5 { Careless play loses immediately. } 1... Qf3+ 2. Kg1 Qf2+ 3. Kh1 Qh2#
+{ Checkmate! } ) 1... Kxh8 { Black must capture the rook. } ( 1... Kg6 2. Qe6#
+{ Checkmate! } ) 2. Rb8+ { Sacrificing the second rook! [%cal b1b8] } 2... Kh7
+{ King retreats to h7. } 3. Rh8+ { Offering the rook again on h8! [%cal b8h8] }
+3... Kxh8 { Forced capture. } 4. Qxg7+
+{ Sacrificing the queen on g7! [%cal e7g7] } 4... Kxg7
+{ Stalemate! White has no legal moves. [%csl Rh1] } 1/2-1/2
 
 
 
-[Event "Chapter 17: Exercise 17-9"]
+[Event "Stalemate Motifs - Exercise 09"]
 [Site "Moscow"]
 [Date "1963.??.??"]
 [Round "17.19"]
@@ -166,18 +225,22 @@ Qf2+ 3. Kh1 Qh2# 1/2-1/2
 [FEN "2Q5/8/p3R3/P5pP/3p2P1/3k4/3q4/6K1 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "17"]
-[Section "Exercises"]
-[Topic "Exercise 17-9 [*]"]
+[Section "Book Exercises"]
+[Topic "Queen Check Stalemate Sacrifice"]
 
-{ Black to move and draw [*]. 1 point. } 1... Qh2+
-{ Does not lead to stalemate as Kd2 is available. } ( 1... Qc1+
-{ 1 point. Forcing stalemate after White recaptures. } 2. Qxc1 { Stalemate. } )
-2. Kf1 1/2-1/2
+{ Exercise 17-09 (1 Star / 1 Point)
+Position given as a starting diagram.
+
+Black to move and draw. 1 point. [%csl Gc1,Gd3][%cal d2c1] }
+1... Qc1+ { 1 point. Forcing stalemate after White recaptures. [%cal d2c1] } (
+1... Qh2+
+{ Fails to save Black because the white king escapes to the second rank. } 2.
+Kf1 Qf4+ 3. Ke1 { Winning easily for White. } ) 2. Qxc1
+{ Stalemate! The black king has no legal moves. [%csl Rd3] } 1/2-1/2
 
 
 
-[Event "Chapter 17: Exercise 17-10"]
+[Event "Stalemate Motifs - Exercise 10"]
 [Site "Leningrad"]
 [Date "1950.??.??"]
 [Round "17.20"]
@@ -187,18 +250,27 @@ Qf2+ 3. Kh1 Qh2# 1/2-1/2
 [FEN "8/4R3/8/3k1p2/3np3/4K3/r5B1/8 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "17"]
-[Section "Exercises"]
-[Topic "Exercise 17-10 [**]"]
+[Section "Book Exercises"]
+[Topic "Bishop and Rook Stalemate Defense"]
 
-{ White to move and draw [**]. Maximum 2 points. } 1. Re5+ ( 1. Bxe4+
-{ 1 point. } 1... fxe4 2. Re5+ { 1 point. } 2... Kxe5 { Stalemate. } ( 2... Kd6
-3. Rxe4 { Theoretical draw (Rook vs Rook and Knight). } ) ) 1... Kxe5 2. Bxe4
-Re2+ 3. Kd3 fxe4+ { Black does not take the bishop, winning easily. } 1/2-1/2
+{ Exercise 17-10 (2 Stars / 2 Points)
+Position given as a starting diagram.
+
+White to move and draw. Maximum 2 points. [%csl Ge4,Ge5][%cal g2e4,e7e5] }
+1. Bxe4+
+{ 1 point. Sacrificing the bishop to eliminate the dangerous e4-pawn. [%cal g2e4] }
+( 1. Re5+ Kxe5 2. Bxe4 Re2+ 3. Kd3 fxe4+
+{ Black does not take the bishop, winning easily. } ) 1... fxe4
+{ Black recaptures with the pawn. } 2. Re5+
+{ 1 point. Checking the king and offering the rook. [%cal e7e5] } 2... Kd6
+{ King retreats to d6. } ( 2... Kxe5
+{ Stalemate! White has no legal moves. [%csl Re3] } ) 3. Rxe4
+{ Recapturing the knight and reaching a theoretical draw (Rook vs Rook and Knight). [%cal e5e4] }
+1/2-1/2
 
 
 
-[Event "Chapter 17: Exercise 17-11"]
+[Event "Stalemate Motifs - Exercise 11"]
 [Site "Berlin"]
 [Date "1963.??.??"]
 [Round "17.21"]
@@ -208,16 +280,22 @@ Re2+ 3. Kd3 fxe4+ { Black does not take the bishop, winning easily. } 1/2-1/2
 [FEN "6k1/8/2q1n3/2p1BK1Q/p1Pp4/P2P4/1P6/8 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "17"]
-[Section "Exercises"]
-[Topic "Exercise 17-11 [*]"]
+[Section "Book Exercises"]
+[Topic "Queen Sacrifice Under King Threat"]
 
-{ Black to move and draw [*]. 1 point. } 1... Ng7+ 2. Bxg7 Qg6+ { 1 point. } 3.
-Kxg6 { Stalemate. } 1/2-1/2
+{ Exercise 17-11 (1 Star / 1 Point)
+Position given as a starting diagram.
+
+Black to move and draw. 1 point. [%csl Gg7,Gg6][%cal e6g7,c6g6] }
+1... Ng7+ { Checking the white king. [%cal e6g7] } 2. Bxg7
+{ White captures the knight. } 2... Qg6+
+{ 1 point. The stunning queen sacrifice on g6! [%cal c6g6] } 3. Kxg6
+{ Stalemate! Black's king has no legal moves. [%csl Rg8] } ( 3. Qxg6
+{ Stalemate! [%csl Rg8] } ) 1/2-1/2
 
 
 
-[Event "Chapter 17: Exercise 17-12"]
+[Event "Stalemate Motifs - Exercise 12"]
 [Site "Bucharest"]
 [Date "1974.??.??"]
 [Round "17.22"]
@@ -227,14 +305,29 @@ Kxg6 { Stalemate. } 1/2-1/2
 [FEN "8/8/2PQ4/4p2k/4P1qP/4Bp1n/8/5B1K b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "17"]
-[Section "Exercises"]
-[Topic "Exercise 17-12 [*]"]
+[Section "Book Exercises"]
+[Topic "Perpetual Check and Stalemate"]
 
-{ Black to move and draw [*]. 1 point. } 1... Nf2+ ( 1... Nf2+ 2. Bxf2 Qh3+
-{ 1 point. } 3. Bxh3 { Stalemate. } ( 3. Kg1 Qg4+ 4. Bg3 ( 4. Kh2 Qh3+
-{ Perpetual check or stalemate. } ) 4... Qxg3+ 5. Kh1 Qxh4+ 6. Kg1 Qg3+ ) ) 2.
-Kh2 Qxh4+ 3. Kg1 Qg3+ 1/2-1/2
+{ Exercise 17-12 (1 Star / 1 Point)
+Position given as a starting diagram.
+
+Black to move and draw. 1 point.
+
+Scoring Guide:
+Maximum score: 15 points.
+- 13-15 points: Excellent
+- 11-12 points: Good
+- 8-10 points: Pass mark
+If you scored less than 8 points, review the theory and retry the exercises. [%csl Gf2,Gh3][%cal h3f2,g4h3] }
+1... Nf2+ { Knight fork check. [%cal h3f2] } 2. Bxf2
+{ White captures the knight. } ( 2. Kh2 Qxh4+ 3. Kg1 Qg3+
+{ Winning for Black. } ) 2... Qh3+
+{ 1 point. Offering the queen directly to the bishop. [%cal g4h3] } 3. Kg1
+{ White king retreats to g1. } ( 3. Bxh3
+{ Stalemate! The black king has no moves. [%csl Rh5] } ) 3... Qg4+
+{ Checking on g4. [%cal h3g4] } 4. Kh2 { King moves to h2. } ( 4. Bg3 Qxg3+ 5.
+Kh1 Qxh4+ 6. Kg1 Qg3+ { Perpetual check. } ) 4... Qh3+
+{ Perpetual check or stalemate! [%cal g4h3] } 1/2-1/2
 
 
 
