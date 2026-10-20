@@ -26,7 +26,7 @@ def build_ch14_theory():
     # ----------------------------------------------------
     g1 = create_game(
         headers={
-            "Event": "Chapter 14: Open Files and Outposts - The Struggle for the File",
+            "Event": "Open Files and Outposts - Example 01",
             "Site": "Bad Wiessee",
             "Date": "1999.??.??",
             "Round": "14.01",
@@ -34,7 +34,6 @@ def build_ch14_theory():
             "Black": "C. Mischke",
             "Result": "1/2-1/2",
             "Annotator": "Chess Analysis",
-            "Chapter": "14",
             "Section": "Theory",
             "Topic": "The struggle for the open file"
         },
@@ -172,7 +171,7 @@ def build_ch14_theory():
 
     n1, _ = add_san_move(n1, b1, "h6", "Weakening the dark squares near the king.")
     n1, _ = add_san_move(n1, b1, "Rfe1")
-    n1, _ = add_san_move(n1, b1, "Rfe8", "Leads to Diagram 14-2.")
+    n1, _ = add_san_move(n1, b1, "Rfe8", "White doubles rooks on the semi-open file.")
     games.append(g1)
 
     # ----------------------------------------------------
@@ -180,7 +179,7 @@ def build_ch14_theory():
     # ----------------------------------------------------
     g2 = create_game(
         headers={
-            "Event": "Chapter 14: Open Files and Outposts - Doubling Rooks",
+            "Event": "Open Files and Outposts - Example 02",
             "Site": "Bad Wiessee",
             "Date": "1999.??.??",
             "Round": "14.02",
@@ -190,13 +189,13 @@ def build_ch14_theory():
             "FEN": "r3r1k1/pbpn2p1/1p1qpp1p/3p4/3P1P2/2PB1NP1/PPQ2P1P/R3R1K1 w - - 2 17",
             "SetUp": "1",
             "Annotator": "Chess Analysis",
-            "Chapter": "14",
             "Section": "Theory",
             "Topic": "Doubling rooks on the semi-open file"
         },
         fen="r3r1k1/pbpn2p1/1p1qpp1p/3p4/3P1P2/2PB1NP1/PPQ2P1P/R3R1K1 w - - 2 17",
         comment=(
-            "DOUBLING ROOKS ON THE SEMI-OPEN FILE\n\n"
+            "Doubling Rooks on the Semi-Open File.\n"
+            "Position given as a starting diagram.\n\n"
             "White prepares to double rooks on the e-file to pressurize e6."
         ),
         csl=["Ge3", "Ge1", "Ge6"],
@@ -219,7 +218,7 @@ def build_ch14_theory():
     b2_19 = b2.copy()
     n2_19, _ = add_san_move(n2, b2_19, "Bg6!", "More precise, maintaining initiative.", cal=["h7g6"], nags=[1])
     n2_19, _ = add_san_move(n2_19, b2_19, "Re7")
-    add_san_move(n2_19, b2_19, "Nh4", "Threatening Nf5 with an enduring advantage (+=).", cal=["f3h4"])
+    add_san_move(n2_19, b2_19, "Nh4", "Threatening knight entry to f5 with an enduring advantage (+=).", cal=["f3h4"])
 
     n2, _ = add_san_move(n2, b2, "Rae1?!", "A slight inaccuracy allowing Black central space.", cal=["a1e1"], nags=[6])
     n2, _ = add_san_move(n2, b2, "e4")
@@ -241,7 +240,7 @@ def build_ch14_theory():
     b2_22b = b2.copy()
     add_san_move(n2, b2_22b, "c5!?", "Active counterplay to prepare opening the c-file.", nags=[14])
 
-    n2, _ = add_san_move(n2, b2, "Bc6?!", "Black prepares ...Be8, underestimating White's coming central break.", nags=[6])
+    n2, _ = add_san_move(n2, b2, "Bc6?!", "Black prepares to reroute the bishop to e8, underestimating the coming central break.", nags=[6])
     games.append(g2)
 
     # ----------------------------------------------------
@@ -249,7 +248,7 @@ def build_ch14_theory():
     # ----------------------------------------------------
     g3 = create_game(
         headers={
-            "Event": "Chapter 14: Open Files and Outposts - Ripping Open the File",
+            "Event": "Open Files and Outposts - Example 03",
             "Site": "Bad Wiessee",
             "Date": "1999.??.??",
             "Round": "14.03",
@@ -259,13 +258,13 @@ def build_ch14_theory():
             "FEN": "r2r1n1k/p1p3p1/1pbq1pBp/3p1P2/3Pp2N/2P1R1P1/PPQ2P1P/4R1K1 w - - 1 23",
             "SetUp": "1",
             "Annotator": "Chess Analysis",
-            "Chapter": "14",
             "Section": "Theory",
             "Topic": "Opening the file with a pawn break"
         },
         fen="r2r1n1k/p1p3p1/1pbq1pBp/3p1P2/3Pp2N/2P1R1P1/PPQ2P1P/4R1K1 w - - 1 23",
         comment=(
-            "RIPPING OPEN THE FILE\n\n"
+            "Opening the File with a Pawn Break.\n"
+            "Position given as a starting diagram.\n\n"
             "White plays a central pawn break to blast open the e-file while his rooks are doubled.\n"
             "His pieces are ready to exploit this open line and invade the enemy camp."
         ),
@@ -278,7 +277,7 @@ def build_ch14_theory():
     n3, _ = add_san_move(n3, b3, "f3!", "White cracks open the e-file! White's major pieces are ready to invade.", cal=["f2f3"], nags=[1])
     n3, _ = add_san_move(n3, b3, "exf3")
     n3, _ = add_san_move(n3, b3, "Qf2!", "Preparing to recapture and invade.", cal=["c2f2"], nags=[1])
-    n3, _ = add_san_move(n3, b3, "Nh7", "Leads to Diagram 14-4.")
+    n3, _ = add_san_move(n3, b3, "Nh7", "Prepares to trade knights or challenge the bishop.")
     games.append(g3)
 
     # ----------------------------------------------------
@@ -286,7 +285,7 @@ def build_ch14_theory():
     # ----------------------------------------------------
     g4 = create_game(
         headers={
-            "Event": "Chapter 14: Open Files and Outposts - Entry Squares",
+            "Event": "Open Files and Outposts - Example 04",
             "Site": "Bad Wiessee",
             "Date": "1999.??.??",
             "Round": "14.04",
@@ -296,13 +295,13 @@ def build_ch14_theory():
             "FEN": "r2r3k/p1p3pn/1pbq1pBp/3p1P2/3P3N/2P1RpP1/PP3Q1P/4R1K1 w - - 2 25",
             "SetUp": "1",
             "Annotator": "Chess Analysis",
-            "Chapter": "14",
             "Section": "Theory",
             "Topic": "Controlling the entry square"
         },
         fen="r2r3k/p1p3pn/1pbq1pBp/3p1P2/3P3N/2P1RpP1/PP3Q1P/4R1K1 w - - 2 25",
         comment=(
-            "CONTROLLING THE ENTRY SQUARE\n\n"
+            "Controlling the Entry Square and Outposts.\n"
+            "Position given as a starting diagram.\n\n"
             "White trades bishops to conquer key outpost and invasion squares on e6/e7."
         ),
         csl=["Gh7", "Ge6"],
@@ -364,7 +363,7 @@ def build_ch14_theory():
 
     n4, _ = add_san_move(n4, b4, "Rxe3?", "Black also misses the outpost square.", nags=[2])
     n4, _ = add_san_move(n4, b4, "Rxe3", cal=["e1e3"])
-    n4, _ = add_san_move(n4, b4, "Qd7", "Leads to Diagram 14-5 / 14-6.")
+    n4, _ = add_san_move(n4, b4, "Qd7", "Black prepares to further simplify the position with rook exchanges.")
     games.append(g4)
 
     # ----------------------------------------------------
@@ -372,7 +371,7 @@ def build_ch14_theory():
     # ----------------------------------------------------
     g5 = create_game(
         headers={
-            "Event": "Chapter 14: Open Files and Outposts - Challenging the Open File",
+            "Event": "Open Files and Outposts - Example 05",
             "Site": "Bad Wiessee",
             "Date": "1999.??.??",
             "Round": "14.05",
@@ -382,13 +381,13 @@ def build_ch14_theory():
             "FEN": "r3r3/p1p3pk/1pbq1p1p/3p1P2/3P3N/2P1RQP1/PP5P/4R1K1 w - - 1 27",
             "SetUp": "1",
             "Annotator": "Chess Analysis",
-            "Chapter": "14",
             "Section": "Theory",
             "Topic": "Challenging rooks on the open file"
         },
         fen="r3r3/p1p3pk/1pbq1p1p/3p1P2/3P3N/2P1RQP1/PP5P/4R1K1 w - - 1 27",
         comment=(
-            "CHALLENGING THE OPEN FILE\n\n"
+            "Challenging the Open File.\n"
+            "Position given as a starting diagram.\n\n"
             "Black challenges White's doubled rooks by contesting the e-file.\n"
             "White must choose whether to maintain the outpost or trade rooks."
         ),
@@ -420,7 +419,7 @@ def build_ch14_theory():
     # ----------------------------------------------------
     g6 = create_game(
         headers={
-            "Event": "Chapter 14: Open Files and Outposts - Missed 7th-Rank Infiltration",
+            "Event": "Open Files and Outposts - Example 06",
             "Site": "Bad Wiessee",
             "Date": "1999.??.??",
             "Round": "14.06",
@@ -430,13 +429,13 @@ def build_ch14_theory():
             "FEN": "r7/p1pq2pk/1pb2p1p/3p1P1Q/3P3N/2P1R1P1/PP5P/6K1 w - - 1 29",
             "SetUp": "1",
             "Annotator": "Chess Analysis",
-            "Chapter": "14",
             "Section": "Theory",
             "Topic": "Tactical breakthrough to the 7th rank"
         },
         fen="r7/p1pq2pk/1pb2p1p/3p1P1Q/3P3N/2P1R1P1/PP5P/6K1 w - - 1 29",
         comment=(
-            "CRITICAL TURNING POINT: INVASION OF THE 7TH RANK\n\n"
+            "Critical Turning Point: Invasion of the 7th Rank.\n"
+            "Position given as a starting diagram.\n\n"
             "White has the opportunity to decide the game immediately with a tactical breakthrough to the 7th rank.\n"
             "Instead, merely doubling heavy pieces achieves nothing and allows Black to trade down into an equal endgame."
         ),
@@ -486,7 +485,7 @@ def build_ch14_theory():
     # ----------------------------------------------------
     g7 = create_game(
         headers={
-            "Event": "Chapter 14: Open Files and Outposts - Capablanca's Masterpiece",
+            "Event": "Open Files and Outposts - Example 07",
             "Site": "New York",
             "Date": "1927.??.??",
             "Round": "14.07",
@@ -496,13 +495,13 @@ def build_ch14_theory():
             "FEN": "2rr1bk1/p4ppp/1p2p3/3q4/1P6/P3P1P1/1B2QP1P/1R2R1K1 b - - 2 23",
             "SetUp": "1",
             "Annotator": "Chess Analysis",
-            "Chapter": "14",
             "Section": "Theory",
             "Topic": "Invasion of the 2nd rank"
         },
         fen="2rr1bk1/p4ppp/1p2p3/3q4/1P6/P3P1P1/1B2QP1P/1R2R1K1 b - - 2 23",
         comment=(
-            "INVASION OF THE 2ND RANK: CAPABLANCA'S MASTERPIECE\n\n"
+            "Invasion of the 2nd Rank: Capablanca's Masterpiece.\n"
+            "Position given as a starting diagram.\n\n"
             "Black controls both open files and systematically prepares the invasion of the 2nd rank."
         ),
         csl=["Ga2", "Gc2"],
@@ -527,7 +526,7 @@ def build_ch14_theory():
     n7, _ = add_san_move(n7, b7, "Qb3", cal=["a2b3"])
     n7, _ = add_san_move(n7, b7, "Bd4")
     n7, _ = add_san_move(n7, b7, "Rc2", "First rook invades the 2nd rank!", cal=["c8c2"], nags=[1])
-    n7, _ = add_san_move(n7, b7, "Qa6", "White tries to counterattack on the queenside, leading to Diagram 14-8.")
+    n7, _ = add_san_move(n7, b7, "Qa6", "White tries to counterattack on the queenside, but Black unleashes a powerful pawn break.")
     games.append(g7)
 
     # ----------------------------------------------------
@@ -535,7 +534,7 @@ def build_ch14_theory():
     # ----------------------------------------------------
     g8 = create_game(
         headers={
-            "Event": "Chapter 14: Open Files and Outposts - Clearing the 2nd Rank",
+            "Event": "Open Files and Outposts - Example 08",
             "Site": "New York",
             "Date": "1927.??.??",
             "Round": "14.08",
@@ -545,13 +544,13 @@ def build_ch14_theory():
             "FEN": "3r1bk1/p4ppp/Qp2p3/8/1P1B4/Pq2P1P1/2r2P1P/R3R1K1 b - - 8 26",
             "SetUp": "1",
             "Annotator": "Chess Analysis",
-            "Chapter": "14",
             "Section": "Theory",
             "Topic": "Clearing lines for doubled rooks on the 2nd rank"
         },
         fen="3r1bk1/p4ppp/Qp2p3/8/1P1B4/Pq2P1P1/2r2P1P/R3R1K1 b - - 8 26",
         comment=(
-            "CLEARING THE PATH FOR THE SECOND ROOK\n\n"
+            "Clearing the Path for the Second Rook.\n"
+            "Position given as a starting diagram.\n\n"
             "Capablanca unleashes a powerful pawn break, deflecting the d4-bishop and opening the d-file "
             "for the second rook to invade the second rank!"
         ),
@@ -582,7 +581,7 @@ def build_ch14_theory():
     n8, _ = add_san_move(n8, b8, "Rxf2", cal=["d2f2"])
     n8, _ = add_san_move(n8, b8, "g4")
     n8, _ = add_san_move(n8, b8, "Qe6!", "Bringing the queen into the mating net!", cal=["b3e6"], nags=[1])
-    n8, _ = add_san_move(n8, b8, "Bg3", "Leading to Diagram 14-9.")
+    n8, _ = add_san_move(n8, b8, "Bg3", "White retreats the bishop, but Black initiates a decisive demolition combination.")
     games.append(g8)
 
     # ----------------------------------------------------
@@ -590,7 +589,7 @@ def build_ch14_theory():
     # ----------------------------------------------------
     g9 = create_game(
         headers={
-            "Event": "Chapter 14: Open Files and Outposts - The Final Demolition",
+            "Event": "Open Files and Outposts - Example 09",
             "Site": "New York",
             "Date": "1927.??.??",
             "Round": "14.09",
@@ -600,13 +599,13 @@ def build_ch14_theory():
             "FEN": "5bk1/pQ3ppp/1p2q3/8/1P4P1/P3P1B1/2r2r1P/R3R1K1 b - - 2 30",
             "SetUp": "1",
             "Annotator": "Chess Analysis",
-            "Chapter": "14",
             "Section": "Theory",
             "Topic": "Demolishing the enemy camp with doubled rooks"
         },
         fen="5bk1/pQ3ppp/1p2q3/8/1P4P1/P3P1B1/2r2r1P/R3R1K1 b - - 2 30",
         comment=(
-            "THE FINAL DEMOLITION\n\n"
+            "The Final Demolition.\n"
+            "Position given as a starting diagram.\n\n"
             "Capablanca strikes decisively into White's weakened camp with doubled rooks on the 2nd rank!"
         ),
         csl=["Gh2", "Gg2"],
@@ -680,7 +679,7 @@ def build_ch14_book_exercises():
     # ----------------------------------------------------
     g1 = create_game(
         headers={
-            "Event": "Chapter 14: Open Files and Outposts - Book Exercise 14-1",
+            "Event": "Open Files and Outposts - Exercise 01",
             "Site": "Zurich Candidates",
             "Date": "1953.??.??",
             "Round": "14.10",
@@ -690,13 +689,13 @@ def build_ch14_book_exercises():
             "FEN": "3q1rk1/3r1p1p/1p2p1pQ/2p1P3/2P1b3/4P3/1B3PPP/R2R2K1 w - - 0 1",
             "SetUp": "1",
             "Annotator": "Chess Analysis",
-            "Chapter": "14",
             "Section": "Book Exercises",
             "Topic": "Occupying the outpost"
         },
         fen="3q1rk1/3r1p1p/1p2p1pQ/2p1P3/2P1b3/4P3/1B3PPP/R2R2K1 w - - 0 1",
         comment=(
-            "EXERCISE 14-1 (1 Star / 1 Point)\n\n"
+            "EXERCISE 14-1 (1 Star / 1 Point)\n"
+            "Position given as a starting diagram.\n\n"
             "Find the best outpost move on the open d-file!"
         ),
         csl=["Gd6", "Gd1"],
@@ -738,7 +737,7 @@ def build_ch14_book_exercises():
     # ----------------------------------------------------
     g2 = create_game(
         headers={
-            "Event": "Chapter 14: Open Files and Outposts - Book Exercise 14-2",
+            "Event": "Open Files and Outposts - Exercise 02",
             "Site": "Zurich Candidates",
             "Date": "1953.??.??",
             "Round": "14.11",
@@ -748,13 +747,13 @@ def build_ch14_book_exercises():
             "FEN": "rnbqrnk1/5p2/p2p1bp1/2pPp3/Q1P1P3/P4NPP/3B4/1R1NRBK1 w - - 0 1",
             "SetUp": "1",
             "Annotator": "Chess Analysis",
-            "Chapter": "14",
             "Section": "Book Exercises",
             "Topic": "Doubling on the b-file"
         },
         fen="rnbqrnk1/5p2/p2p1bp1/2pPp3/Q1P1P3/P4NPP/3B4/1R1NRBK1 w - - 0 1",
         comment=(
-            "EXERCISE 14-2 (2 Stars / 2 Points)\n\n"
+            "EXERCISE 14-2 (2 Stars / 2 Points)\n"
+            "Position given as a starting diagram.\n\n"
             "How does White prepare to double on the open b-file?"
         ),
         csl=["Ge3", "Gb3"],
@@ -805,7 +804,7 @@ def build_ch14_book_exercises():
     # ----------------------------------------------------
     g3 = create_game(
         headers={
-            "Event": "Chapter 14: Open Files and Outposts - Book Exercise 14-3",
+            "Event": "Open Files and Outposts - Exercise 03",
             "Site": "Zurich Candidates",
             "Date": "1953.??.??",
             "Round": "14.12",
@@ -815,13 +814,13 @@ def build_ch14_book_exercises():
             "FEN": "2r2rk1/p3bppp/bq2pn2/3p4/1p1P4/4P1P1/PP1N1P1P/R1BQRBK1 b - - 2 17",
             "SetUp": "1",
             "Annotator": "Chess Analysis",
-            "Chapter": "14",
             "Section": "Book Exercises",
             "Topic": "Doubling on the c-file"
         },
         fen="2r2rk1/p3bppp/bq2pn2/3p4/1p1P4/4P1P1/PP1N1P1P/R1BQRBK1 b - - 2 17",
         comment=(
-            "EXERCISE 14-3 (2 Stars / 2 Points)\n\n"
+            "EXERCISE 14-3 (2 Stars / 2 Points)\n"
+            "Position given as a starting diagram.\n\n"
             "Find the move that prepares to double on the open c-file!"
         ),
         csl=["Gc6", "Gc8", "Gc2"],
@@ -838,7 +837,7 @@ def build_ch14_book_exercises():
     n3_alt, _ = add_san_move(n3_alt, b3_alt, "Nf3")
     add_san_move(n3_alt, b3_alt, "Rfc8", "Black seizes full control of the c-file (-/+).")
 
-    n3, _ = add_san_move(n3, b3, "Rc6!", "2 points! Preparing ...Rfc8.", cal=["c8c6"], nags=[1])
+    n3, _ = add_san_move(n3, b3, "Rc6!", "2 points! Preparing to double rooks on the c-file.", cal=["c8c6"], nags=[1])
     n3, _ = add_san_move(n3, b3, "Bxa6")
     n3, _ = add_san_move(n3, b3, "Qxa6")
     n3, _ = add_san_move(n3, b3, "Nf3")
@@ -854,7 +853,7 @@ def build_ch14_book_exercises():
     # ----------------------------------------------------
     g4 = create_game(
         headers={
-            "Event": "Chapter 14: Open Files and Outposts - Book Exercise 14-4",
+            "Event": "Open Files and Outposts - Exercise 04",
             "Site": "USSR Ch, Moscow",
             "Date": "1931.??.??",
             "Round": "14.13",
@@ -864,13 +863,13 @@ def build_ch14_book_exercises():
             "FEN": "r1b2rk1/1p1nqpp1/p3p2p/7n/P1B5/2N1PN2/1P2QPPP/R2R2K1 w - - 0 1",
             "SetUp": "1",
             "Annotator": "Chess Analysis",
-            "Chapter": "14",
             "Section": "Book Exercises",
             "Topic": "Doubling rooks on the d-file"
         },
         fen="r1b2rk1/1p1nqpp1/p3p2p/7n/P1B5/2N1PN2/1P2QPPP/R2R2K1 w - - 0 1",
         comment=(
-            "EXERCISE 14-4 (2 Stars / 2 Points)\n\n"
+            "EXERCISE 14-4 (2 Stars / 2 Points)\n"
+            "Position given as a starting diagram.\n\n"
             "How does Botvinnik prepare to double on the d-file?\n"
             "Find the most accurate square to double without being harassed by enemy minor pieces!"
         ),
@@ -929,7 +928,7 @@ def build_ch14_book_exercises():
     # ----------------------------------------------------
     g5 = create_game(
         headers={
-            "Event": "Chapter 14: Open Files and Outposts - Book Exercise 14-5",
+            "Event": "Open Files and Outposts - Exercise 05",
             "Site": "San Antonio",
             "Date": "1972.??.??",
             "Round": "14.14",
@@ -939,13 +938,13 @@ def build_ch14_book_exercises():
             "FEN": "3k2rr/1bq2pp1/pn1b4/2pPpPP1/1pP1P1B1/4B3/P2N1K2/2R3QR w - - 0 1",
             "SetUp": "1",
             "Annotator": "Chess Analysis",
-            "Chapter": "14",
             "Section": "Book Exercises",
             "Topic": "Profound rook maneuver"
         },
         fen="3k2rr/1bq2pp1/pn1b4/2pPpPP1/1pP1P1B1/4B3/P2N1K2/2R3QR w - - 0 1",
         comment=(
-            "EXERCISE 14-5 (2 Stars / 2 Points)\n\n"
+            "EXERCISE 14-5 (2 Stars / 2 Points)\n"
+            "Position given as a starting diagram.\n\n"
             "Find Karpov's deep preparation to dominate files on both wings!"
         ),
         csl=["Gh2", "Ga2"],
@@ -1024,23 +1023,23 @@ def build_ch14_book_exercises():
     # ----------------------------------------------------
     g6 = create_game(
         headers={
-            "Event": "Chapter 14: Open Files and Outposts - Book Exercise 14-6",
+            "Event": "Open Files and Outposts - Exercise 06",
             "Site": "Bundesliga",
             "Date": "1995.??.??",
             "Round": "14.15",
-            "White": "Artur Yusupov",
+            "White": "White",
             "Black": "Eduardas Rozentalis",
             "Result": "1-0",
             "FEN": "r3n1k1/5ppp/1p2p3/p7/1Pr1P3/2P2P2/1B4PP/R2R1K2 w - - 0 1",
             "SetUp": "1",
             "Annotator": "Chess Analysis",
-            "Chapter": "14",
             "Section": "Book Exercises",
             "Topic": "Invasion of the 7th rank"
         },
         fen="r3n1k1/5ppp/1p2p3/p7/1Pr1P3/2P2P2/1B4PP/R2R1K2 w - - 0 1",
         comment=(
-            "EXERCISE 14-6 (1 Star / 1 Point)\n\n"
+            "EXERCISE 14-6 (1 Star / 1 Point)\n"
+            "Position given as a starting diagram.\n\n"
             "How does White immediately invade the 7th rank?"
         ),
         csl=["Gd7", "Ge8"],
@@ -1085,23 +1084,23 @@ def build_ch14_book_exercises():
     # ----------------------------------------------------
     g7 = create_game(
         headers={
-            "Event": "Chapter 14: Open Files and Outposts - Book Exercise 14-7",
+            "Event": "Open Files and Outposts - Exercise 07",
             "Site": "Munich",
             "Date": "1992.??.??",
             "Round": "14.16",
             "White": "Christopher Lutz",
-            "Black": "Artur Yusupov",
+            "Black": "Black",
             "Result": "0-1",
             "FEN": "2r3k1/p4pp1/3q1n1p/2pp1B2/8/1P4P1/P1P2PP1/1R2Q1K1 b - - 0 1",
             "SetUp": "1",
             "Annotator": "Chess Analysis",
-            "Chapter": "14",
             "Section": "Book Exercises",
             "Topic": "Seizing the open file"
         },
         fen="2r3k1/p4pp1/3q1n1p/2pp1B2/8/1P4P1/P1P2PP1/1R2Q1K1 b - - 0 1",
         comment=(
-            "EXERCISE 14-7 (1 Star / 1 Point)\n\n"
+            "EXERCISE 14-7 (1 Star / 1 Point)\n"
+            "Position given as a starting diagram.\n\n"
             "Occupying the open e-file with tempo."
         ),
         csl=["Ge8", "Ge5"],
@@ -1121,7 +1120,7 @@ def build_ch14_book_exercises():
     # ----------------------------------------------------
     g8 = create_game(
         headers={
-            "Event": "Chapter 14: Open Files and Outposts - Book Exercise 14-8",
+            "Event": "Open Files and Outposts - Exercise 08",
             "Site": "Zurich Candidates",
             "Date": "1953.??.??",
             "Round": "14.17",
@@ -1131,13 +1130,13 @@ def build_ch14_book_exercises():
             "FEN": "3qr3/r2n1pk1/p2p2p1/2pPp1P1/b1P1P3/P4QPB/1R3N2/1R4K1 w - - 0 1",
             "SetUp": "1",
             "Annotator": "Chess Analysis",
-            "Chapter": "14",
             "Section": "Book Exercises",
             "Topic": "Invasion of the 7th rank"
         },
         fen="3qr3/r2n1pk1/p2p2p1/2pPp1P1/b1P1P3/P4QPB/1R3N2/1R4K1 w - - 0 1",
         comment=(
-            "EXERCISE 14-8 (2 Stars / 2 Points)\n\n"
+            "EXERCISE 14-8 (2 Stars / 2 Points)\n"
+            "Position given as a starting diagram.\n\n"
             "Continuation of Exercise 14-2. How does White crash through onto the 7th rank?"
         ),
         csl=["Gb7", "Gg4"],
@@ -1171,7 +1170,7 @@ def build_ch14_book_exercises():
     n8, _ = add_san_move(n8, b8, "Kg8")
     n8, _ = add_san_move(n8, b8, "Bxd7", cal=["h3d7"])
     n8, _ = add_san_move(n8, b8, "Bxd7")
-    n8, _ = add_san_move(n8, b8, "Ng4!", "Threatening Nf6+ and crushing Black (+-).", cal=["f2g4"], nags=[1])
+    n8, _ = add_san_move(n8, b8, "Ng4!", "Threatening a crushing knight check on f6 (+-).", cal=["f2g4"], nags=[1])
 
     # Sidelines off 4.Ng4: 4...Re7 and 4...Bxg4
     b8_4a = b8.copy()
@@ -1198,7 +1197,7 @@ def build_ch14_book_exercises():
     # ----------------------------------------------------
     g9 = create_game(
         headers={
-            "Event": "Chapter 14: Open Files and Outposts - Book Exercise 14-9",
+            "Event": "Open Files and Outposts - Exercise 09",
             "Site": "Nice Olympiad",
             "Date": "1974.??.??",
             "Round": "14.18",
@@ -1208,13 +1207,13 @@ def build_ch14_book_exercises():
             "FEN": "r1rq1bk1/1n1b1p1p/3p1np1/1p1Pp3/1Pp1P3/2P1BNNP/R2Q1PP1/1B2R1K1 w - - 0 1",
             "SetUp": "1",
             "Annotator": "Chess Analysis",
-            "Chapter": "14",
             "Section": "Book Exercises",
             "Topic": "Karpov's immortal outpost maneuver"
         },
         fen="r1rq1bk1/1n1b1p1p/3p1np1/1p1Pp3/1Pp1P3/2P1BNNP/R2Q1PP1/1B2R1K1 w - - 0 1",
         comment=(
-            "EXERCISE 14-9 (3 Stars / 3 Points)\n\n"
+            "EXERCISE 14-9 (3 Stars / 3 Points)\n"
+            "Position given as a starting diagram.\n\n"
             "Karpov's famous procedure: doubling rooks behind a piece placed in front of them!\n"
             "Find the legendary move!"
         ),
@@ -1240,7 +1239,7 @@ def build_ch14_book_exercises():
     # ----------------------------------------------------
     g10 = create_game(
         headers={
-            "Event": "Chapter 14: Open Files and Outposts - Book Exercise 14-10",
+            "Event": "Open Files and Outposts - Exercise 10",
             "Site": "USSR Ch, Moscow",
             "Date": "1951.??.??",
             "Round": "14.19",
@@ -1250,13 +1249,13 @@ def build_ch14_book_exercises():
             "FEN": "2rq1rk1/pb1n1p1p/1p2pbp1/8/3PPB2/3B1N2/P3QPPP/2RR2K1 w - - 0 1",
             "SetUp": "1",
             "Annotator": "Chess Analysis",
-            "Chapter": "14",
             "Section": "Book Exercises",
             "Topic": "Controlling the entry square"
         },
         fen="2rq1rk1/pb1n1p1p/1p2pbp1/8/3PPB2/3B1N2/P3QPPP/2RR2K1 w - - 0 1",
         comment=(
-            "EXERCISE 14-10 (2 Stars / 2 Points)\n\n"
+            "EXERCISE 14-10 (2 Stars / 2 Points)\n"
+            "Position given as a starting diagram.\n\n"
             "White must control the entry square c8 to dominate the open c-file!"
         ),
         csl=["Ga6", "Gc8", "Gc7"],
@@ -1322,7 +1321,7 @@ def build_ch14_book_exercises():
     # ----------------------------------------------------
     g11 = create_game(
         headers={
-            "Event": "Chapter 14: Open Files and Outposts - Book Exercise 14-11",
+            "Event": "Open Files and Outposts - Exercise 11",
             "Site": "USSR Ch, Moscow",
             "Date": "1951.??.??",
             "Round": "14.20",
@@ -1332,13 +1331,13 @@ def build_ch14_book_exercises():
             "FEN": "3r2k1/p1Rn1pbp/Qp1Bp1p1/4P3/3q4/8/P2N1PPP/6K1 w - - 0 1",
             "SetUp": "1",
             "Annotator": "Chess Analysis",
-            "Chapter": "14",
             "Section": "Book Exercises",
             "Topic": "Tactical deflection on the 7th rank"
         },
         fen="3r2k1/p1Rn1pbp/Qp1Bp1p1/4P3/3q4/8/P2N1PPP/6K1 w - - 0 1",
         comment=(
-            "EXERCISE 14-11 (1 Star / 1 Point)\n\n"
+            "EXERCISE 14-11 (1 Star / 1 Point)\n"
+            "Position given as a starting diagram.\n\n"
             "White's rook on c7 and bishop on d6 combine decisively.\n"
             "Find the winning combination!"
         ),
@@ -1359,7 +1358,7 @@ def build_ch14_book_exercises():
     # ----------------------------------------------------
     g12 = create_game(
         headers={
-            "Event": "Chapter 14: Open Files and Outposts - Book Exercise 14-12",
+            "Event": "Open Files and Outposts - Exercise 12",
             "Site": "Amsterdam Candidates",
             "Date": "1956.??.??",
             "Round": "14.21",
@@ -1369,14 +1368,20 @@ def build_ch14_book_exercises():
             "FEN": "r1r1nb2/p4pk1/1p1p1qp1/1P1Pp2p/PQ2P3/4N1P1/4BP1P/R1R3K1 w - - 0 1",
             "SetUp": "1",
             "Annotator": "Chess Analysis",
-            "Chapter": "14",
             "Section": "Book Exercises",
             "Topic": "Petrosian's iron grip on the outpost"
         },
         fen="r1r1nb2/p4pk1/1p1p1qp1/1P1Pp2p/PQ2P3/4N1P1/4BP1P/R1R3K1 w - - 0 1",
         comment=(
-            "EXERCISE 14-12 (1 Star / 1 Point)\n\n"
-            "How does Tigran Petrosian plant an iron outpost on the c-file?"
+            "EXERCISE 14-12 (1 Star / 1 Point)\n"
+            "Position given as a starting diagram.\n\n"
+            "How does Tigran Petrosian plant an iron outpost on the c-file?\n\n"
+            "Scoring Guide:\n"
+            "Maximum score: 20 points.\n"
+            "17-20 points: Excellent.\n"
+            "14-16 points: Good.\n"
+            "10-13 points: Pass mark.\n"
+            "If you scored less than 10 points, review the theory and retry the exercises."
         ),
         csl=["Gc6", "Gc1"],
         cal=["c1c6", "a1c1"]
@@ -1420,7 +1425,19 @@ def build_ch14_book_exercises():
     n12, _ = add_san_move(n12, b12, "axb5")
     n12, _ = add_san_move(n12, b12, "axb5", cal=["a4b5"])
     n12, _ = add_san_move(n12, b12, "Nh7")
-    n12, _ = add_san_move(n12, b12, "Nc4", "Total positional domination (+-) (1-0).", cal=["e3c4"])
+    n12, _ = add_san_move(n12, b12, "Nc4", cal=["e3c4"])
+    n12, _ = add_san_move(n12, b12, "Ra2", cal=["a8a2"])
+    n12, _ = add_san_move(n12, b12, "Bg2", cal=["e2g2"])
+    n12, _ = add_san_move(n12, b12, "Qf6")
+    n12, _ = add_san_move(n12, b12, "Rf1", cal=["c1f1"])
+    n12, _ = add_san_move(n12, b12, "Ng5")
+    n12, _ = add_san_move(n12, b12, "Qb3", cal=["b4b3"])
+    n12, _ = add_san_move(n12, b12, "Rba8")
+    n12, _ = add_san_move(n12, b12, "Rxb6", cal=["b5b6"])
+    n12, _ = add_san_move(n12, b12, "Ra1")
+    n12, _ = add_san_move(n12, b12, "Rc6", cal=["b6c6"])
+    n12, _ = add_san_move(n12, b12, "R8a2")
+    n12, _ = add_san_move(n12, b12, "Qe3", "White completely dominates the board (+-) (1-0).", cal=["b3e3"])
     games.append(g12)
 
     return games

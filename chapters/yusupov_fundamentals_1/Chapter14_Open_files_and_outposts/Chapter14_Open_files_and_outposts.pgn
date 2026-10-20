@@ -1,4 +1,4 @@
-[Event "Chapter 14: Open Files and Outposts - The Struggle for the File"]
+[Event "Open Files and Outposts - Example 01"]
 [Site "Bad Wiessee"]
 [Date "1999.??.??"]
 [Round "14.01"]
@@ -6,7 +6,6 @@
 [Black "C. Mischke"]
 [Result "1/2-1/2"]
 [Annotator "Chess Analysis"]
-[Chapter "14"]
 [Section "Theory"]
 [Topic "The struggle for the open file"]
 
@@ -35,7 +34,7 @@ Nxd7 ( 10... Qxd7 11. O-O Nc6 $14 { Developing the knight. } ( 11... Bxf4 12.
 exf4 O-O 13. c3 Ba6 $1 { Exchanging light-squared bishops. } ( 13... Qd6 14. g3
 Nd7 15. Qc2 f5 $14 { Solidifying the kingside (+=). } ( 15... h6
 { Weakening the dark squares near the king. } 16. Rfe1 Rfe8
-{ Leads to Diagram 14-2. } ) ) 14. Bxa6 Nxa6 15. Re1 c6
+{ White doubles rooks on the semi-open file. } ) ) 14. Bxa6 Nxa6 15. Re1 c6
 { Black equalizes cleanly (=). } ) ) 11. Bxd6 cxd6
 { Also playable for Black (+=). } ) 9... g6 10. Qh6
 { White exerts strong kingside pressure (+=). } ) ) 8... Qxe7 9. f4
@@ -45,7 +44,7 @@ Nxd7 Qxd7 12. Be5 Rxg2 13. Bg3 { White traps the black rook (+-). } ) 1/2-1/2
 
 
 
-[Event "Chapter 14: Open Files and Outposts - Doubling Rooks"]
+[Event "Open Files and Outposts - Example 02"]
 [Site "Bad Wiessee"]
 [Date "1999.??.??"]
 [Round "14.02"]
@@ -55,11 +54,11 @@ Nxd7 Qxd7 12. Be5 Rxg2 13. Bg3 { White traps the black rook (+-). } ) 1/2-1/2
 [FEN "r3r1k1/pbpn2p1/1p1qpp1p/3p4/3P1P2/2PB1NP1/PPQ2P1P/R3R1K1 w - - 2 17"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "14"]
 [Section "Theory"]
 [Topic "Doubling rooks on the semi-open file"]
 
-{ DOUBLING ROOKS ON THE SEMI-OPEN FILE
+{ Doubling Rooks on the Semi-Open File.
+Position given as a starting diagram.
 
 White prepares to double rooks on the e-file to pressurize e6. [%csl Ge3,Ge1,Ge6][%cal e1e3,a1e1] }
 17. Re3 { White prepares to double on the e-file. [%cal e1e3] } 17... Nf8
@@ -71,13 +70,15 @@ White prepares to double rooks on the e-file to pressurize e6. [%csl Ge3,Ge1,Ge6
 Bg6 { [%cal h7g6] } 20... Red8 21. Nh4 { [%cal f3h4] } 21... Nf8 22. f3 $14
 { Challenging Black's advanced pawn center. } ( 22. f5 { [%cal f4f5] } 22... c5
 $14 { Active counterplay to prepare opening the c-file. } ( 22... Bc6 $6
-{ Black prepares ...Be8, underestimating White's coming central break. } ) )
-22... Nxg6 23. Nxg6+ Kh7 { Equal endgame prospects (=). } ) 19... Re7 20. Nh4
-{ Threatening Nf5 with an enduring advantage (+=). [%cal f3h4] } ) 1/2-1/2
+{ Black prepares to reroute the bishop to e8, underestimating the coming central break. }
+) ) 22... Nxg6 23. Nxg6+ Kh7 { Equal endgame prospects (=). } ) 19... Re7 20.
+Nh4
+{ Threatening knight entry to f5 with an enduring advantage (+=). [%cal f3h4] }
+) 1/2-1/2
 
 
 
-[Event "Chapter 14: Open Files and Outposts - Ripping Open the File"]
+[Event "Open Files and Outposts - Example 03"]
 [Site "Bad Wiessee"]
 [Date "1999.??.??"]
 [Round "14.03"]
@@ -87,22 +88,22 @@ $14 { Active counterplay to prepare opening the c-file. } ( 22... Bc6 $6
 [FEN "r2r1n1k/p1p3p1/1pbq1pBp/3p1P2/3Pp2N/2P1R1P1/PPQ2P1P/4R1K1 w - - 1 23"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "14"]
 [Section "Theory"]
 [Topic "Opening the file with a pawn break"]
 
-{ RIPPING OPEN THE FILE
+{ Opening the File with a Pawn Break.
+Position given as a starting diagram.
 
 White plays a central pawn break to blast open the e-file while his rooks are doubled.
 His pieces are ready to exploit this open line and invade the enemy camp. [%csl Gf3,Ge1,Ge3][%cal f2f3,e3e8] }
 23. f3 $1
 { White cracks open the e-file! White's major pieces are ready to invade. [%cal f2f3] }
 23... exf3 24. Qf2 $1 { Preparing to recapture and invade. [%cal c2f2] } 24...
-Nh7 { Leads to Diagram 14-4. } 1/2-1/2
+Nh7 { Prepares to trade knights or challenge the bishop. } 1/2-1/2
 
 
 
-[Event "Chapter 14: Open Files and Outposts - Entry Squares"]
+[Event "Open Files and Outposts - Example 04"]
 [Site "Bad Wiessee"]
 [Date "1999.??.??"]
 [Round "14.04"]
@@ -112,11 +113,11 @@ Nh7 { Leads to Diagram 14-4. } 1/2-1/2
 [FEN "r2r3k/p1p3pn/1pbq1pBp/3p1P2/3P3N/2P1RpP1/PP3Q1P/4R1K1 w - - 2 25"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "14"]
 [Section "Theory"]
 [Topic "Controlling the entry square"]
 
-{ CONTROLLING THE ENTRY SQUARE
+{ Controlling the Entry Square and Outposts.
+Position given as a starting diagram.
 
 White trades bishops to conquer key outpost and invasion squares on e6/e7. [%csl Gh7,Ge6][%cal g6h7,e3e6] }
 25. Re6 $2 { Premature rook infiltration. } ( 25. Bxh7 $1
@@ -128,17 +129,19 @@ Re6 $1 { Seizing the dominant outpost square! [%cal e3e6] } ( 26. Qxf3 $6
 { White attacks, but overlooks the strategic power of the outpost. } 27... Re4
 $1 { Black takes the sting out of White's initiative on the e-file. } ( 27...
 Rxe3 $2 { Black also misses the outpost square. } 28. Rxe3 { [%cal e1e3] }
-28... Qd7 { Leads to Diagram 14-5 / 14-6. } ) ) 27... Rxe6 28. fxe6
-{ White creates a dominating passed pawn (+=). } ) 26... Qd7 27. Re7
-{ [%cal e6e7] } 27... Qc8 28. Rxg7+ $1 { Decisive rook sacrifice! } ( 28. Qxf3
-Rg8 29. Qh5 Be8 30. Ng6 { White's attack crashes through (+-). } ) 28... Kxg7
-29. Re7+ Kf8 30. Ng6+ Kg8 31. Qxf3 Re8 32. Qg4 { White wins decisively (+-). }
-) 25... Ng5 $3 { Surprise counter-knight leap! } 26. Rxd6 Nh3+ 27. Kf1 Bb5+
+28... Qd7
+{ Black prepares to further simplify the position with rook exchanges. } ) )
+27... Rxe6 28. fxe6 { White creates a dominating passed pawn (+=). } ) 26...
+Qd7 27. Re7 { [%cal e6e7] } 27... Qc8 28. Rxg7+ $1 { Decisive rook sacrifice! }
+( 28. Qxf3 Rg8 29. Qh5 Be8 30. Ng6 { White's attack crashes through (+-). } )
+28... Kxg7 29. Re7+ Kf8 30. Ng6+ Kg8 31. Qxf3 Re8 32. Qg4
+{ White wins decisively (+-). } ) 25... Ng5 $3
+{ Surprise counter-knight leap! } 26. Rxd6 Nh3+ 27. Kf1 Bb5+
 { Black wins decisive material (-+). } 1/2-1/2
 
 
 
-[Event "Chapter 14: Open Files and Outposts - Challenging the Open File"]
+[Event "Open Files and Outposts - Example 05"]
 [Site "Bad Wiessee"]
 [Date "1999.??.??"]
 [Round "14.05"]
@@ -148,11 +151,11 @@ Rg8 29. Qh5 Be8 30. Ng6 { White's attack crashes through (+-). } ) 28... Kxg7
 [FEN "r3r3/p1p3pk/1pbq1p1p/3p1P2/3P3N/2P1RQP1/PP5P/4R1K1 w - - 1 27"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "14"]
 [Section "Theory"]
 [Topic "Challenging rooks on the open file"]
 
-{ CHALLENGING THE OPEN FILE
+{ Challenging the Open File.
+Position given as a starting diagram.
 
 Black challenges White's doubled rooks by contesting the e-file.
 White must choose whether to maintain the outpost or trade rooks. [%csl Ge6,Ge4][%cal e3e6,e8e4] }
@@ -166,7 +169,7 @@ White must choose whether to maintain the outpost or trade rooks. [%csl Ge6,Ge4]
 
 
 
-[Event "Chapter 14: Open Files and Outposts - Missed 7th-Rank Infiltration"]
+[Event "Open Files and Outposts - Example 06"]
 [Site "Bad Wiessee"]
 [Date "1999.??.??"]
 [Round "14.06"]
@@ -176,11 +179,11 @@ White must choose whether to maintain the outpost or trade rooks. [%csl Ge6,Ge4]
 [FEN "r7/p1pq2pk/1pb2p1p/3p1P1Q/3P3N/2P1R1P1/PP5P/6K1 w - - 1 29"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "14"]
 [Section "Theory"]
 [Topic "Tactical breakthrough to the 7th rank"]
 
-{ CRITICAL TURNING POINT: INVASION OF THE 7TH RANK
+{ Critical Turning Point: Invasion of the 7th Rank.
+Position given as a starting diagram.
 
 White has the opportunity to decide the game immediately with a tactical breakthrough to the 7th rank.
 Instead, merely doubling heavy pieces achieves nothing and allows Black to trade down into an equal endgame. [%csl Gg6,Ge7,Gf8][%cal h4g6,e3e7,g6f8] }
@@ -196,7 +199,7 @@ $1 { Winning the black queen! } 31... Kg8 32. Nxd7
 
 
 
-[Event "Chapter 14: Open Files and Outposts - Capablanca's Masterpiece"]
+[Event "Open Files and Outposts - Example 07"]
 [Site "New York"]
 [Date "1927.??.??"]
 [Round "14.07"]
@@ -206,24 +209,24 @@ $1 { Winning the black queen! } 31... Kg8 32. Nxd7
 [FEN "2rr1bk1/p4ppp/1p2p3/3q4/1P6/P3P1P1/1B2QP1P/1R2R1K1 b - - 2 23"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "14"]
 [Section "Theory"]
 [Topic "Invasion of the 2nd rank"]
 
-{ INVASION OF THE 2ND RANK: CAPABLANCA'S MASTERPIECE
+{ Invasion of the 2nd Rank: Capablanca's Masterpiece.
+Position given as a starting diagram.
 
 Black controls both open files and systematically prepares the invasion of the 2nd rank. [%csl Ga2,Gc2][%cal d5a2,c8c2] }
 23... Qd2 { Premature invasion allows White to defend. } ( 23... Qa2 $1
 { Clever infiltration targeting the a3-pawn and c2-square. [%cal d5a2] } 24.
 Qf3 { Defending queenside passively. } ( 24. Ra1 Qb3 { [%cal a2b3] } 25. Bd4
 Rc2 $1 { First rook invades the 2nd rank! [%cal c8c2] } 26. Qa6
-{ White tries to counterattack on the queenside, leading to Diagram 14-8. } )
-24... Rc2 { White has severe problems defending the a3-pawn (-/+). } ) 24. Qf3
-{ White covers the critical squares. } 0-1
+{ White tries to counterattack on the queenside, but Black unleashes a powerful pawn break. }
+) 24... Rc2 { White has severe problems defending the a3-pawn (-/+). } ) 24.
+Qf3 { White covers the critical squares. } 0-1
 
 
 
-[Event "Chapter 14: Open Files and Outposts - Clearing the 2nd Rank"]
+[Event "Open Files and Outposts - Example 08"]
 [Site "New York"]
 [Date "1927.??.??"]
 [Round "14.08"]
@@ -233,25 +236,25 @@ Rc2 $1 { First rook invades the 2nd rank! [%cal c8c2] } 26. Qa6
 [FEN "3r1bk1/p4ppp/Qp2p3/8/1P1B4/Pq2P1P1/2r2P1P/R3R1K1 b - - 8 26"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "14"]
 [Section "Theory"]
 [Topic "Clearing lines for doubled rooks on the 2nd rank"]
 
-{ CLEARING THE PATH FOR THE SECOND ROOK
+{ Clearing the Path for the Second Rook.
+Position given as a starting diagram.
 
 Capablanca unleashes a powerful pawn break, deflecting the d4-bishop and opening the d-file for the second rook to invade the second rank! [%csl Ge5,Gd2][%cal e6e5,d8d2] }
 26... e5 $1 { Powerful clearance sacrifice! [%cal e6e5] } 27. Bxe5 Rdd2 $1
 { Both rooks arrive on the 2nd rank ('pigs on the seventh')! [%cal d8d2] } 28.
 Rf1 { Passive defense. } ( 28. Qb7 Rxf2 { [%cal d2f2] } 29. g4 Qe6 $1
 { Bringing the queen into the mating net! [%cal b3e6] } 30. Bg3
-{ Leading to Diagram 14-9. } ) 28... Qxe3 $3
-{ Brilliant queen sacrifice shattering White's position! } 29. Bf4 Rxf2 $3
-{ Second sacrifice tearing open the king! } 30. Bxe3 Rg2+ 31. Kh1 Rxh2+ 32. Kg1
-Rcg2# { Pure doubled-rook checkmate! } 0-1
+{ White retreats the bishop, but Black initiates a decisive demolition combination. }
+) 28... Qxe3 $3 { Brilliant queen sacrifice shattering White's position! } 29.
+Bf4 Rxf2 $3 { Second sacrifice tearing open the king! } 30. Bxe3 Rg2+ 31. Kh1
+Rxh2+ 32. Kg1 Rcg2# { Pure doubled-rook checkmate! } 0-1
 
 
 
-[Event "Chapter 14: Open Files and Outposts - The Final Demolition"]
+[Event "Open Files and Outposts - Example 09"]
 [Site "New York"]
 [Date "1927.??.??"]
 [Round "14.09"]
@@ -261,11 +264,11 @@ Rcg2# { Pure doubled-rook checkmate! } 0-1
 [FEN "5bk1/pQ3ppp/1p2q3/8/1P4P1/P3P1B1/2r2r1P/R3R1K1 b - - 2 30"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "14"]
 [Section "Theory"]
 [Topic "Demolishing the enemy camp with doubled rooks"]
 
-{ THE FINAL DEMOLITION
+{ The Final Demolition.
+Position given as a starting diagram.
 
 Capablanca strikes decisively into White's weakened camp with doubled rooks on the 2nd rank! [%csl Gh2,Gg2][%cal f2h2,c2g2] }
 30... Qxg4 { White hoped for this move. } ( 30... Rxh2 $1
@@ -286,7 +289,7 @@ Re2 { Attempting to defend. } 42... h4
 
 
 
-[Event "Chapter 14: Open Files and Outposts - Book Exercise 14-1"]
+[Event "Open Files and Outposts - Exercise 01"]
 [Site "Zurich Candidates"]
 [Date "1953.??.??"]
 [Round "14.10"]
@@ -296,11 +299,11 @@ Re2 { Attempting to defend. } 42... h4
 [FEN "3q1rk1/3r1p1p/1p2p1pQ/2p1P3/2P1b3/4P3/1B3PPP/R2R2K1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "14"]
 [Section "Book Exercises"]
 [Topic "Occupying the outpost"]
 
 { EXERCISE 14-1 (1 Star / 1 Point)
+Position given as a starting diagram.
 
 Find the best outpost move on the open d-file! [%csl Gd6,Gd1][%cal d1d6,a1d1] }
 1. Rd6 $1 { 1 point! Seizing the outpost on d6. [%cal d1d6] } 1... Rxd6 ( 1...
@@ -314,7 +317,7 @@ Bb7 2. h4 $14 { Active flank pawn thrust. } ( 2. e4 $14
 
 
 
-[Event "Chapter 14: Open Files and Outposts - Book Exercise 14-2"]
+[Event "Open Files and Outposts - Exercise 02"]
 [Site "Zurich Candidates"]
 [Date "1953.??.??"]
 [Round "14.11"]
@@ -324,11 +327,11 @@ Bb7 2. h4 $14 { Active flank pawn thrust. } ( 2. e4 $14
 [FEN "rnbqrnk1/5p2/p2p1bp1/2pPp3/Q1P1P3/P4NPP/3B4/1R1NRBK1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "14"]
 [Section "Book Exercises"]
 [Topic "Doubling on the b-file"]
 
 { EXERCISE 14-2 (2 Stars / 2 Points)
+Position given as a starting diagram.
 
 How does White prepare to double on the open b-file? [%csl Ge3,Gb3][%cal e1e3,e3b3] }
 1. Nc3 { 1 point candidate move. } ( 1. Ne3 { 1 point candidate move. } ) ( 1.
@@ -344,7 +347,7 @@ Bh3 Qc7 9. Ng5 Nxg5 10. Bxg5 Bxg5 11. hxg5 Kg7 12. Qf3 $1
 
 
 
-[Event "Chapter 14: Open Files and Outposts - Book Exercise 14-3"]
+[Event "Open Files and Outposts - Exercise 03"]
 [Site "Zurich Candidates"]
 [Date "1953.??.??"]
 [Round "14.12"]
@@ -354,22 +357,23 @@ Bh3 Qc7 9. Ng5 Nxg5 10. Bxg5 Bxg5 11. hxg5 Kg7 12. Qf3 $1
 [FEN "2r2rk1/p3bppp/bq2pn2/3p4/1p1P4/4P1P1/PP1N1P1P/R1BQRBK1 b - - 2 17"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "14"]
 [Section "Book Exercises"]
 [Topic "Doubling on the c-file"]
 
 { EXERCISE 14-3 (2 Stars / 2 Points)
+Position given as a starting diagram.
 
 Find the move that prepares to double on the open c-file! [%csl Gc6,Gc8,Gc2][%cal c8c6,f8c8] }
 17... Rc7 $1 { 2 points! Also prepares doubling on the c-file. [%cal c8c7] } (
-17... Rc6 $1 { 2 points! Preparing ...Rfc8. [%cal c8c6] } 18. Bxa6 Qxa6 19. Nf3
-Rfc8 { Doubled rooks command the c-file! [%cal f8c8] } 20. Qb3 Ne4 21. Nd2 Rc2
-$1 { Invasion of the 2nd rank (-/+). [%cal c6c2] } ) 18. Bxa6 Qxa6 19. Nf3 Rfc8
-{ Black seizes full control of the c-file (-/+). } 0-1
+17... Rc6 $1 { 2 points! Preparing to double rooks on the c-file. [%cal c8c6] }
+18. Bxa6 Qxa6 19. Nf3 Rfc8 { Doubled rooks command the c-file! [%cal f8c8] }
+20. Qb3 Ne4 21. Nd2 Rc2 $1 { Invasion of the 2nd rank (-/+). [%cal c6c2] } )
+18. Bxa6 Qxa6 19. Nf3 Rfc8 { Black seizes full control of the c-file (-/+). }
+0-1
 
 
 
-[Event "Chapter 14: Open Files and Outposts - Book Exercise 14-4"]
+[Event "Open Files and Outposts - Exercise 04"]
 [Site "USSR Ch, Moscow"]
 [Date "1931.??.??"]
 [Round "14.13"]
@@ -379,11 +383,11 @@ $1 { Invasion of the 2nd rank (-/+). [%cal c6c2] } ) 18. Bxa6 Qxa6 19. Nf3 Rfc8
 [FEN "r1b2rk1/1p1nqpp1/p3p2p/7n/P1B5/2N1PN2/1P2QPPP/R2R2K1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "14"]
 [Section "Book Exercises"]
 [Topic "Doubling rooks on the d-file"]
 
 { EXERCISE 14-4 (2 Stars / 2 Points)
+Position given as a starting diagram.
 
 How does Botvinnik prepare to double on the d-file?
 Find the most accurate square to double without being harassed by enemy minor pieces! [%csl Gd2,Gd1][%cal d1d2,a1d1] }
@@ -402,7 +406,7 @@ e5 { Black gains central counterplay with tempo. } 1-0
 
 
 
-[Event "Chapter 14: Open Files and Outposts - Book Exercise 14-5"]
+[Event "Open Files and Outposts - Exercise 05"]
 [Site "San Antonio"]
 [Date "1972.??.??"]
 [Round "14.14"]
@@ -412,11 +416,11 @@ e5 { Black gains central counterplay with tempo. } 1-0
 [FEN "3k2rr/1bq2pp1/pn1b4/2pPpPP1/1pP1P1B1/4B3/P2N1K2/2R3QR w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "14"]
 [Section "Book Exercises"]
 [Topic "Profound rook maneuver"]
 
 { EXERCISE 14-5 (2 Stars / 2 Points)
+Position given as a starting diagram.
 
 Find Karpov's deep preparation to dominate files on both wings! [%csl Gh2,Ga2][%cal h1h2,c1a1] }
 1. g6 { 1 point. Active move, but premature. } ( 1. Kg2
@@ -438,21 +442,21 @@ Rxg4 9. Kxg4 Bc8 10. Qa5+ { Black resigned (1-0). [%cal e1a5] } 10... Rb6
 
 
 
-[Event "Chapter 14: Open Files and Outposts - Book Exercise 14-6"]
+[Event "Open Files and Outposts - Exercise 06"]
 [Site "Bundesliga"]
 [Date "1995.??.??"]
 [Round "14.15"]
-[White "Artur Yusupov"]
+[White "White"]
 [Black "Eduardas Rozentalis"]
 [Result "1-0"]
 [FEN "r3n1k1/5ppp/1p2p3/p7/1Pr1P3/2P2P2/1B4PP/R2R1K2 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "14"]
 [Section "Book Exercises"]
 [Topic "Invasion of the 7th rank"]
 
 { EXERCISE 14-6 (1 Star / 1 Point)
+Position given as a starting diagram.
 
 How does White immediately invade the 7th rank? [%csl Gd7,Ge8][%cal d1d7] }
 1. Rd7 $1
@@ -467,21 +471,21 @@ How does White immediately invade the 7th rank? [%csl Gd7,Ge8][%cal d1d7] }
 
 
 
-[Event "Chapter 14: Open Files and Outposts - Book Exercise 14-7"]
+[Event "Open Files and Outposts - Exercise 07"]
 [Site "Munich"]
 [Date "1992.??.??"]
 [Round "14.16"]
 [White "Christopher Lutz"]
-[Black "Artur Yusupov"]
+[Black "Black"]
 [Result "0-1"]
 [FEN "2r3k1/p4pp1/3q1n1p/2pp1B2/8/1P4P1/P1P2PP1/1R2Q1K1 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "14"]
 [Section "Book Exercises"]
 [Topic "Seizing the open file"]
 
 { EXERCISE 14-7 (1 Star / 1 Point)
+Position given as a starting diagram.
 
 Occupying the open e-file with tempo. [%csl Ge8,Ge5][%cal c8e8,d6e5] }
 1... Re8 $1 { 1 point! Seizing the open e-file. [%cal c8e8] } 2. Qd2 Qe5
@@ -490,7 +494,7 @@ Occupying the open e-file with tempo. [%csl Ge8,Ge5][%cal c8e8,d6e5] }
 
 
 
-[Event "Chapter 14: Open Files and Outposts - Book Exercise 14-8"]
+[Event "Open Files and Outposts - Exercise 08"]
 [Site "Zurich Candidates"]
 [Date "1953.??.??"]
 [Round "14.17"]
@@ -500,26 +504,27 @@ Occupying the open e-file with tempo. [%csl Ge8,Ge5][%cal c8e8,d6e5] }
 [FEN "3qr3/r2n1pk1/p2p2p1/2pPp1P1/b1P1P3/P4QPB/1R3N2/1R4K1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "14"]
 [Section "Book Exercises"]
 [Topic "Invasion of the 7th rank"]
 
 { EXERCISE 14-8 (2 Stars / 2 Points)
+Position given as a starting diagram.
 
 Continuation of Exercise 14-2. How does White crash through onto the 7th rank? [%csl Gb7,Gg4][%cal b2b7,f2g4] }
 1. Bxd7 { 1 point. Less potent exchange. } ( 1. Rb7 $1
 { 2 points! Powerful invasion of the 7th rank. [%cal b2b7] } 1... Rxb7 2. Rxb7
 { [%cal b1b7] } 2... Re7 { Defensive try. } ( 2... Kg8 3. Bxd7 { [%cal h3d7] }
-3... Bxd7 4. Ng4 $1 { Threatening Nf6+ and crushing Black (+-). [%cal f2g4] }
-4... Re7 ( 4... Bxg4 5. Qxf7+ Kh8 6. Qh7# { Checkmate! } ) ( 4... Qxg5 5. Rxd7
-f5 6. exf5 Rb8 { White wins (1-0). } ) 5. Nf6+ Kg7 6. Qh1
+3... Bxd7 4. Ng4 $1
+{ Threatening a crushing knight check on f6 (+-). [%cal f2g4] } 4... Re7 ( 4...
+Bxg4 5. Qxf7+ Kh8 6. Qh7# { Checkmate! } ) ( 4... Qxg5 5. Rxd7 f5 6. exf5 Rb8
+{ White wins (1-0). } ) 5. Nf6+ Kg7 6. Qh1
 { White's kingside attack is completely winning (+-). } ) 3. Bxd7 Bxd7 4. Qf6+
 { White crashes through decisively (+-). } ) 1... Rxd7 2. Rb8 Qxb8 3. Rxb8 Rxb8
 4. Qf6+ Kh7 { Black holds equal defense (=). } 1-0
 
 
 
-[Event "Chapter 14: Open Files and Outposts - Book Exercise 14-9"]
+[Event "Open Files and Outposts - Exercise 09"]
 [Site "Nice Olympiad"]
 [Date "1974.??.??"]
 [Round "14.18"]
@@ -529,11 +534,11 @@ f5 6. exf5 Rb8 { White wins (1-0). } ) 5. Nf6+ Kg7 6. Qh1
 [FEN "r1rq1bk1/1n1b1p1p/3p1np1/1p1Pp3/1Pp1P3/2P1BNNP/R2Q1PP1/1B2R1K1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "14"]
 [Section "Book Exercises"]
 [Topic "Karpov's immortal outpost maneuver"]
 
 { EXERCISE 14-9 (3 Stars / 3 Points)
+Position given as a starting diagram.
 
 Karpov's famous procedure: doubling rooks behind a piece placed in front of them!
 Find the legendary move! [%csl Ga7,Ga1][%cal b1a7,e1a1] }
@@ -546,7 +551,7 @@ Find the legendary move! [%csl Ga7,Ga1][%cal b1a7,e1a1] }
 
 
 
-[Event "Chapter 14: Open Files and Outposts - Book Exercise 14-10"]
+[Event "Open Files and Outposts - Exercise 10"]
 [Site "USSR Ch, Moscow"]
 [Date "1951.??.??"]
 [Round "14.19"]
@@ -556,11 +561,11 @@ Find the legendary move! [%csl Ga7,Ga1][%cal b1a7,e1a1] }
 [FEN "2rq1rk1/pb1n1p1p/1p2pbp1/8/3PPB2/3B1N2/P3QPPP/2RR2K1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "14"]
 [Section "Book Exercises"]
 [Topic "Controlling the entry square"]
 
 { EXERCISE 14-10 (2 Stars / 2 Points)
+Position given as a starting diagram.
 
 White must control the entry square c8 to dominate the open c-file! [%csl Ga6,Gc8,Gc7][%cal d3a6,c1c7] }
 1. Rxc8 $14 { 1 point. Good alternative opening the file. } ( 1. Ba6 $1
@@ -580,7 +585,7 @@ Qe1+ 8. Nf1 { [%cal d2f1] } 8... Nf8 9. Qxa7 { [%cal a6a7] } 9... Bh6 10. Rxf7
 
 
 
-[Event "Chapter 14: Open Files and Outposts - Book Exercise 14-11"]
+[Event "Open Files and Outposts - Exercise 11"]
 [Site "USSR Ch, Moscow"]
 [Date "1951.??.??"]
 [Round "14.20"]
@@ -590,11 +595,11 @@ Qe1+ 8. Nf1 { [%cal d2f1] } 8... Nf8 9. Qxa7 { [%cal a6a7] } 9... Bh6 10. Rxf7
 [FEN "3r2k1/p1Rn1pbp/Qp1Bp1p1/4P3/3q4/8/P2N1PPP/6K1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "14"]
 [Section "Book Exercises"]
 [Topic "Tactical deflection on the 7th rank"]
 
 { EXERCISE 14-11 (1 Star / 1 Point)
+Position given as a starting diagram.
 
 White's rook on c7 and bishop on d6 combine decisively.
 Find the winning combination! [%csl Gd7,Gc8,Gf8][%cal c7d7,a6c8] }
@@ -604,7 +609,7 @@ $1 { Deflecting Black's defense! [%cal a6c8] } 2... Bf8 3. Qxf8#
 
 
 
-[Event "Chapter 14: Open Files and Outposts - Book Exercise 14-12"]
+[Event "Open Files and Outposts - Exercise 12"]
 [Site "Amsterdam Candidates"]
 [Date "1956.??.??"]
 [Round "14.21"]
@@ -614,27 +619,37 @@ $1 { Deflecting Black's defense! [%cal a6c8] } 2... Bf8 3. Qxf8#
 [FEN "r1r1nb2/p4pk1/1p1p1qp1/1P1Pp2p/PQ2P3/4N1P1/4BP1P/R1R3K1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "14"]
 [Section "Book Exercises"]
 [Topic "Petrosian's iron grip on the outpost"]
 
 { EXERCISE 14-12 (1 Star / 1 Point)
+Position given as a starting diagram.
 
-How does Tigran Petrosian plant an iron outpost on the c-file? [%csl Gc6,Gc1][%cal c1c6,a1c1] }
+How does Tigran Petrosian plant an iron outpost on the c-file?
+
+Scoring Guide:
+Maximum score: 20 points.
+17-20 points: Excellent.
+14-16 points: Good.
+10-13 points: Pass mark.
+If you scored less than 10 points, review the theory and retry the exercises. [%csl Gc6,Gc1][%cal c1c6,a1c1] }
 1. Rc6 $1 { 1 point! Clamping down on the outpost. [%cal c1c6] } 1... Rxc6
 { Exchanging the outpost. } ( 1... Qd8 2. Rac1
 { Doubling behind the outpost! [%cal a1c1] } 2... Nf6 3. Bf1 { [%cal e2f1] }
 3... Nd7 ( 3... Rcb8 4. Bh3 { [%cal f1h3] } 4... a6 5. f3 ( 5. Re1
 { [%cal c1e1] } 5... axb5 6. axb5 { [%cal a4b5] } 6... Nh7 7. Nc4
-{ Total positional domination (+-) (1-0). [%cal e3c4] } ) 5... axb5 6. axb5 h4
-{ Black achieves counterplay - T. Petrosian. } ) 4. Bh3 Rxc6 5. dxc6 Nc5 6. Nd5
-{ Threatening c7 with huge advantage (+=). } ) 2. bxc6
+{ [%cal e3c4] } 7... Ra2 { [%cal a8a2] } 8. Bg2 { [%cal e2g2] } 8... Qf6 9. Rf1
+{ [%cal c1f1] } 9... Ng5 10. Qb3 { [%cal b4b3] } 10... Rba8 11. Rxb6
+{ [%cal b5b6] } 11... Ra1 12. Rc6 { [%cal b6c6] } 12... R8a2 13. Qe3
+{ White completely dominates the board (+-) (1-0). [%cal b3e3] } ) 5... axb5 6.
+axb5 h4 { Black achieves counterplay - T. Petrosian. } ) 4. Bh3 Rxc6 5. dxc6
+Nc5 6. Nd5 { Threatening c7 with huge advantage (+=). } ) 2. bxc6
 { White plans bishop infiltration to the seventh rank followed by queenside expansion (+=). }
 1-0
 
 
 
-[Event "Chapter 14: Open Files and Outposts - Lichess Exercise 01"]
+[Event "Open Files and Outposts - Practice 01"]
 [Site "https://lichess.org/training/03gtp"]
 [Date "2026.10.11"]
 [Round "14.51"]
@@ -644,20 +659,20 @@ How does Tigran Petrosian plant an iron outpost on the c-file? [%csl Gc6,Gc1][%c
 [FEN "5rk1/R2P2p1/1p5p/8/3R4/8/PPr3PP/6K1 b - - 0 25"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "14"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "03gtp"]
 [PuzzleRating "665"]
 [Difficulty "★"]
 [Themes "endgame mate mateIn2 rookEndgame short"]
 
-{ Lichess Tactical Exercise #1
+{ PRACTICE EXERCISE #01
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 03gtp
 Difficulty Rating: 665 (★)
 Themes: endgame mate mateIn2 rookEndgame short
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gc2,Gc1,Rg1][%cal Gc2c1] }
 25... Rc1+ { Forcing check! [%csl Gc1][%cal Gc2c1] } 26. Rd1
 { [%csl Gd1][%cal Gd4d1] } 26... Rxd1#
@@ -665,7 +680,7 @@ Objective: Find the forced tactical sequence! [%csl Gc2,Gc1,Rg1][%cal Gc2c1] }
 
 
 
-[Event "Chapter 14: Open Files and Outposts - Lichess Exercise 02"]
+[Event "Open Files and Outposts - Practice 02"]
 [Site "https://lichess.org/training/04Ljg"]
 [Date "2026.10.11"]
 [Round "14.52"]
@@ -675,20 +690,20 @@ Objective: Find the forced tactical sequence! [%csl Gc2,Gc1,Rg1][%cal Gc2c1] }
 [FEN "3r4/pp3Rpk/7p/8/3b4/1B6/PPP3PP/2K5 b - - 0 23"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "14"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "04Ljg"]
 [PuzzleRating "765"]
 [Difficulty "★"]
 [Themes "backRankMate endgame mate mateIn2 short"]
 
-{ Lichess Tactical Exercise #2
+{ PRACTICE EXERCISE #02
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 04Ljg
 Difficulty Rating: 765 (★)
 Themes: backRankMate endgame mate mateIn2 short
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gd4,Ge3,Rc1,Re1,Rf1,Rg1,Rh1][%cal Gd4e3] }
 23... Be3+ { Forcing check! [%csl Ge3][%cal Gd4e3] } 24. Kb1
 { [%csl Gb1][%cal Gc1b1] } 24... Rd1#
@@ -696,7 +711,7 @@ Objective: Find the forced tactical sequence! [%csl Gd4,Ge3,Rc1,Re1,Rf1,Rg1,Rh1]
 
 
 
-[Event "Chapter 14: Open Files and Outposts - Lichess Exercise 03"]
+[Event "Open Files and Outposts - Practice 03"]
 [Site "https://lichess.org/training/04tSk"]
 [Date "2026.10.11"]
 [Round "14.53"]
@@ -706,26 +721,26 @@ Objective: Find the forced tactical sequence! [%csl Gd4,Ge3,Rc1,Re1,Rf1,Rg1,Rh1]
 [FEN "r7/6PR/7K/5k1P/8/8/8/8 b - - 0 85"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "14"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "04tSk"]
 [PuzzleRating "765"]
 [Difficulty "★"]
 [Themes "endgame epauletteMate master mate mateIn1 oneMove rookEndgame"]
 
-{ Lichess Tactical Exercise #3
+{ PRACTICE EXERCISE #03
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 04tSk
 Difficulty Rating: 765 (★)
 Themes: endgame epauletteMate master mate mateIn1 oneMove rookEndgame
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Ga8,Ga6,Rh6][%cal Ga8a6] }
 85... Ra6# { Checkmate! The king has no escape. [%csl Ga6,Ra6][%cal Ga8a6] } *
 
 
 
-[Event "Chapter 14: Open Files and Outposts - Lichess Exercise 04"]
+[Event "Open Files and Outposts - Practice 04"]
 [Site "https://lichess.org/training/0579P"]
 [Date "2026.10.11"]
 [Round "14.54"]
@@ -735,20 +750,20 @@ Objective: Find the forced tactical sequence! [%csl Ga8,Ga6,Rh6][%cal Ga8a6] }
 [FEN "5r2/2p1b1kp/1qPpQ1p1/4p3/1p2R3/1P6/P4PPP/R5K1 b - - 3 29"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "14"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "0579P"]
 [PuzzleRating "828"]
 [Difficulty "★"]
 [Themes "backRankMate endgame long mate mateIn3 sacrifice"]
 
-{ Lichess Tactical Exercise #4
+{ PRACTICE EXERCISE #04
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 0579P
 Difficulty Rating: 828 (★)
 Themes: backRankMate endgame long mate mateIn3 sacrifice
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gb6,Gf2,Rg1,Re1,Rf1,Rh1][%cal Gb6f2] }
 29... Qxf2+ { Forcing check! [%csl Gf2][%cal Gb6f2] } 30. Kh1
 { [%csl Gh1][%cal Gg1h1] } 30... Qf1+ { Forcing check! [%csl Gf1][%cal Gf2f1] }
@@ -757,7 +772,7 @@ Objective: Find the forced tactical sequence! [%csl Gb6,Gf2,Rg1,Re1,Rf1,Rh1][%ca
 
 
 
-[Event "Chapter 14: Open Files and Outposts - Lichess Exercise 05"]
+[Event "Open Files and Outposts - Practice 05"]
 [Site "https://lichess.org/training/04aHd"]
 [Date "2026.10.11"]
 [Round "14.55"]
@@ -767,20 +782,20 @@ Objective: Find the forced tactical sequence! [%csl Gb6,Gf2,Rg1,Re1,Rf1,Rh1][%ca
 [FEN "7k/6pp/5p2/3p1Q1P/4r3/8/1p1q4/1R5K w - - 0 46"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "14"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "04aHd"]
 [PuzzleRating "988"]
 [Difficulty "★"]
 [Themes "backRankMate endgame mate mateIn2 short"]
 
-{ Lichess Tactical Exercise #5
+{ PRACTICE EXERCISE #05
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 04aHd
 Difficulty Rating: 988 (★)
 Themes: backRankMate endgame mate mateIn2 short
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gf5,Gc8,Rh8,Re8,Rf8,Rg8][%cal Gf5c8] }
 46. Qc8+ { Forcing check! [%csl Gc8][%cal Gf5c8] } 46... Re8
 { [%csl Ge8][%cal Ge4e8] } 47. Qxe8#
@@ -788,7 +803,7 @@ Objective: Find the forced tactical sequence! [%csl Gf5,Gc8,Rh8,Re8,Rf8,Rg8][%ca
 
 
 
-[Event "Chapter 14: Open Files and Outposts - Lichess Exercise 06"]
+[Event "Open Files and Outposts - Practice 06"]
 [Site "https://lichess.org/training/00oYS"]
 [Date "2026.10.11"]
 [Round "14.56"]
@@ -798,20 +813,20 @@ Objective: Find the forced tactical sequence! [%csl Gf5,Gc8,Rh8,Re8,Rf8,Rg8][%ca
 [FEN "8/3KP1k1/8/8/8/8/2p1R3/2r5 b - - 11 59"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "14"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00oYS"]
 [PuzzleRating "1010"]
 [Difficulty "★"]
 [Themes "advancedPawn clearance crushing endgame master promotion rookEndgame short"]
 
-{ Lichess Tactical Exercise #6
+{ PRACTICE EXERCISE #06
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 00oYS
 Difficulty Rating: 1010 (★)
 Themes: advancedPawn clearance crushing endgame master promotion rookEndgame short
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gc1,Gd1][%cal Gc1d1] }
 59... Rd1+ { Forcing check! [%csl Gd1][%cal Gc1d1] } 60. Ke6
 { [%csl Ge6][%cal Gd7e6] } 60... c1=Q
@@ -819,7 +834,7 @@ Objective: Find the forced tactical sequence! [%csl Gc1,Gd1][%cal Gc1d1] }
 
 
 
-[Event "Chapter 14: Open Files and Outposts - Lichess Exercise 07"]
+[Event "Open Files and Outposts - Practice 07"]
 [Site "https://lichess.org/training/02FvD"]
 [Date "2026.10.11"]
 [Round "14.57"]
@@ -829,20 +844,20 @@ Objective: Find the forced tactical sequence! [%csl Gc1,Gd1][%cal Gc1d1] }
 [FEN "3R4/5k1p/4p1p1/4q3/pr4PP/2P5/5P2/K2R4 w - - 0 32"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "14"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "02FvD"]
 [PuzzleRating "1147"]
 [Difficulty "★★"]
 [Themes "endgame epauletteMate mate mateIn2 queenRookEndgame short"]
 
-{ Lichess Tactical Exercise #7
+{ PRACTICE EXERCISE #07
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 02FvD
 Difficulty Rating: 1147 (★★)
 Themes: endgame epauletteMate mate mateIn2 queenRookEndgame short
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gd1,Gd7,Rf7][%cal Gd1d7] }
 32. R1d7+ { Forcing check! [%csl Gd7][%cal Gd1d7] } 32... Kf6
 { [%csl Gf6][%cal Gf7f6] } 33. Rf8#
@@ -850,7 +865,7 @@ Objective: Find the forced tactical sequence! [%csl Gd1,Gd7,Rf7][%cal Gd1d7] }
 
 
 
-[Event "Chapter 14: Open Files and Outposts - Lichess Exercise 08"]
+[Event "Open Files and Outposts - Practice 08"]
 [Site "https://lichess.org/training/05iRm"]
 [Date "2026.10.11"]
 [Round "14.58"]
@@ -860,20 +875,20 @@ Objective: Find the forced tactical sequence! [%csl Gd1,Gd7,Rf7][%cal Gd1d7] }
 [FEN "8/6p1/2p5/R7/8/8/kp1K4/8 b - - 1 43"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "14"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "05iRm"]
 [PuzzleRating "1443"]
 [Difficulty "★★"]
 [Themes "advancedPawn crushing defensiveMove endgame long promotion rookEndgame"]
 
-{ Lichess Tactical Exercise #8
+{ PRACTICE EXERCISE #08
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 05iRm
 Difficulty Rating: 1443 (★★)
 Themes: advancedPawn crushing defensiveMove endgame long promotion rookEndgame
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Ga2,Gb3][%cal Ga2b3] }
 43... Kb3 { [%csl Gb3][%cal Ga2b3] } 44. Ra7 { [%csl Ga7][%cal Ga5a7] } 44...
 b1=Q { [%csl Gb1][%cal Gb2b1] } 45. Rb7+
@@ -882,7 +897,7 @@ b1=Q { [%csl Gb1][%cal Gb2b1] } 45. Rb7+
 
 
 
-[Event "Chapter 14: Open Files and Outposts - Lichess Exercise 09"]
+[Event "Open Files and Outposts - Practice 09"]
 [Site "https://lichess.org/training/02gWm"]
 [Date "2026.10.11"]
 [Round "14.59"]
@@ -892,20 +907,20 @@ b1=Q { [%csl Gb1][%cal Gb2b1] } 45. Rb7+
 [FEN "r2k1r2/pppn2Q1/3p3p/8/8/1PP1R2P/Pq2B2K/8 w - - 4 26"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "14"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "02gWm"]
 [PuzzleRating "1471"]
 [Difficulty "★★"]
 [Themes "backRankMate long mate mateIn3 middlegame sacrifice"]
 
-{ Lichess Tactical Exercise #9
+{ PRACTICE EXERCISE #09
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 02gWm
 Difficulty Rating: 1471 (★★)
 Themes: backRankMate long mate mateIn3 middlegame sacrifice
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gg7,Ge7,Rd8,Re8,Rf8,Rg8,Rh8][%cal Gg7e7] }
 26. Qe7+ { Forcing check! [%csl Ge7][%cal Gg7e7] } 26... Kc8
 { [%csl Gc8][%cal Gd8c8] } 27. Qe8+ { Forcing check! [%csl Ge8][%cal Ge7e8] }
@@ -914,7 +929,7 @@ Objective: Find the forced tactical sequence! [%csl Gg7,Ge7,Rd8,Re8,Rf8,Rg8,Rh8]
 
 
 
-[Event "Chapter 14: Open Files and Outposts - Lichess Exercise 10"]
+[Event "Open Files and Outposts - Practice 10"]
 [Site "https://lichess.org/training/00XTV"]
 [Date "2026.10.11"]
 [Round "14.60"]
@@ -924,20 +939,20 @@ Objective: Find the forced tactical sequence! [%csl Gg7,Ge7,Rd8,Re8,Rf8,Rg8,Rh8]
 [FEN "8/2k4p/p2p2p1/2pP1p2/2P4P/3K4/P3RPP1/4r3 b - - 1 28"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "14"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00XTV"]
 [PuzzleRating "1543"]
 [Difficulty "★★"]
 [Themes "crushing endgame master rookEndgame veryLong"]
 
-{ Lichess Tactical Exercise #10
+{ PRACTICE EXERCISE #10
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 00XTV
 Difficulty Rating: 1543 (★★)
 Themes: crushing endgame master rookEndgame veryLong
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Ge1,Ge2][%cal Ge1e2] }
 28... Rxe2 { [%csl Ge2][%cal Ge1e2] } 29. Kxe2 { [%csl Ge2][%cal Gd3e2] } 29...
 Kb6 { [%csl Gb6][%cal Gc7b6] } 30. Kf3 { [%csl Gf3][%cal Ge2f3] } 30... Ka5
@@ -946,7 +961,7 @@ Kb6 { [%csl Gb6][%cal Gc7b6] } 30. Kf3 { [%csl Gf3][%cal Ge2f3] } 30... Ka5
 
 
 
-[Event "Chapter 14: Open Files and Outposts - Lichess Exercise 11"]
+[Event "Open Files and Outposts - Practice 11"]
 [Site "https://lichess.org/training/02A8s"]
 [Date "2026.10.11"]
 [Round "14.61"]
@@ -956,20 +971,20 @@ Kb6 { [%csl Gb6][%cal Gc7b6] } 30. Kf3 { [%csl Gf3][%cal Ge2f3] } 30... Ka5
 [FEN "5k2/7p/3P2p1/1R6/8/7r/K7/8 w - - 1 44"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "14"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "02A8s"]
 [PuzzleRating "1562"]
 [Difficulty "★★"]
 [Themes "advancedPawn crushing endgame rookEndgame short"]
 
-{ Lichess Tactical Exercise #11
+{ PRACTICE EXERCISE #11
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 02A8s
 Difficulty Rating: 1562 (★★)
 Themes: advancedPawn crushing endgame rookEndgame short
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gb5,Gb8][%cal Gb5b8] }
 44. Rb8+ { Forcing check! [%csl Gb8][%cal Gb5b8] } 44... Kf7
 { [%csl Gf7][%cal Gf8f7] } 45. d7
@@ -977,7 +992,7 @@ Objective: Find the forced tactical sequence! [%csl Gb5,Gb8][%cal Gb5b8] }
 
 
 
-[Event "Chapter 14: Open Files and Outposts - Lichess Exercise 12"]
+[Event "Open Files and Outposts - Practice 12"]
 [Site "https://lichess.org/training/02U6o"]
 [Date "2026.10.11"]
 [Round "14.62"]
@@ -987,20 +1002,20 @@ Objective: Find the forced tactical sequence! [%csl Gb5,Gb8][%cal Gb5b8] }
 [FEN "8/6R1/3rk1p1/8/2K5/6P1/8/8 w - - 0 55"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "14"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "02U6o"]
 [PuzzleRating "1576"]
 [Difficulty "★★"]
 [Themes "crushing defensiveMove endgame rookEndgame veryLong zugzwang"]
 
-{ Lichess Tactical Exercise #12
+{ PRACTICE EXERCISE #12
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 02U6o
 Difficulty Rating: 1576 (★★)
 Themes: crushing defensiveMove endgame rookEndgame veryLong zugzwang
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gg7,Gg6][%cal Gg7g6] }
 55. Rxg6+ { Forcing check! [%csl Gg6][%cal Gg7g6] } 55... Ke5
 { [%csl Ge5][%cal Ge6e5] } 56. Rxd6 { [%csl Gd6][%cal Gg6d6] } 56... Kxd6
@@ -1012,7 +1027,7 @@ Objective: Find the forced tactical sequence! [%csl Gg7,Gg6][%cal Gg7g6] }
 
 
 
-[Event "Chapter 14: Open Files and Outposts - Lichess Exercise 13"]
+[Event "Open Files and Outposts - Practice 13"]
 [Site "https://lichess.org/training/02gIr"]
 [Date "2026.10.11"]
 [Round "14.63"]
@@ -1022,20 +1037,20 @@ Objective: Find the forced tactical sequence! [%csl Gg7,Gg6][%cal Gg7g6] }
 [FEN "4R3/8/6P1/3k1p1p/5P2/p7/1r2p3/4K3 w - - 0 45"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "14"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "02gIr"]
 [PuzzleRating "1731"]
 [Difficulty "★★★"]
 [Themes "advancedPawn crushing endgame rookEndgame short"]
 
-{ Lichess Tactical Exercise #13
+{ PRACTICE EXERCISE #13
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 02gIr
 Difficulty Rating: 1731 (★★★)
 Themes: advancedPawn crushing endgame rookEndgame short
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gg6,Gg7][%cal Gg6g7] }
 45. g7 { [%csl Gg7][%cal Gg6g7] } 45... Rb1+
 { Forcing check! [%csl Gb1][%cal Gb2b1] } 46. Kxe2
@@ -1043,7 +1058,7 @@ Objective: Find the forced tactical sequence! [%csl Gg6,Gg7][%cal Gg6g7] }
 
 
 
-[Event "Chapter 14: Open Files and Outposts - Lichess Exercise 14"]
+[Event "Open Files and Outposts - Practice 14"]
 [Site "https://lichess.org/training/04XmB"]
 [Date "2026.10.11"]
 [Round "14.64"]
@@ -1053,20 +1068,20 @@ Objective: Find the forced tactical sequence! [%csl Gg6,Gg7][%cal Gg6g7] }
 [FEN "7R/p5kp/1p6/3pqp2/3Pp3/PK2P3/1P3P2/8 w - - 0 28"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "14"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "04XmB"]
 [PuzzleRating "1765"]
 [Difficulty "★★★"]
 [Themes "crushing endgame intermezzo long queenRookEndgame"]
 
-{ Lichess Tactical Exercise #14
+{ PRACTICE EXERCISE #14
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 04XmB
 Difficulty Rating: 1765 (★★★)
 Themes: crushing endgame intermezzo long queenRookEndgame
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gh8,Gh7][%cal Gh8h7] }
 28. Rxh7+ { Forcing check! [%csl Gh7][%cal Gh8h7] } 28... Kxh7
 { [%csl Gh7][%cal Gg7h7] } 29. dxe5 { [%csl Ge5][%cal Gd4e5] } 29... d4
@@ -1075,7 +1090,7 @@ Objective: Find the forced tactical sequence! [%csl Gh8,Gh7][%cal Gh8h7] }
 
 
 
-[Event "Chapter 14: Open Files and Outposts - Lichess Exercise 15"]
+[Event "Open Files and Outposts - Practice 15"]
 [Site "https://lichess.org/training/05teZ"]
 [Date "2026.10.11"]
 [Round "14.65"]
@@ -1085,20 +1100,20 @@ Objective: Find the forced tactical sequence! [%csl Gh8,Gh7][%cal Gh8h7] }
 [FEN "8/8/r7/k6P/2K5/5P2/3p4/1R6 b - - 0 57"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "14"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "05teZ"]
 [PuzzleRating "1911"]
 [Difficulty "★★★"]
 [Themes "crushing endgame long rookEndgame"]
 
-{ Lichess Tactical Exercise #15
+{ PRACTICE EXERCISE #15
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 05teZ
 Difficulty Rating: 1911 (★★★)
 Themes: crushing endgame long rookEndgame
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Ga6,Gc6][%cal Ga6c6] }
 57... Rc6+ { Forcing check! [%csl Gc6][%cal Ga6c6] } 58. Kd3
 { [%csl Gd3][%cal Gc4d3] } 58... Rc1 { [%csl Gc1][%cal Gc6c1] } 59. Kxd2
@@ -1107,7 +1122,7 @@ Objective: Find the forced tactical sequence! [%csl Ga6,Gc6][%cal Ga6c6] }
 
 
 
-[Event "Chapter 14: Open Files and Outposts - Lichess Exercise 16"]
+[Event "Open Files and Outposts - Practice 16"]
 [Site "https://lichess.org/training/02b5v"]
 [Date "2026.10.11"]
 [Round "14.66"]
@@ -1117,20 +1132,20 @@ Objective: Find the forced tactical sequence! [%csl Ga6,Gc6][%cal Ga6c6] }
 [FEN "8/5P2/4K3/1R6/8/7p/6k1/5r2 w - - 0 55"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "14"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "02b5v"]
 [PuzzleRating "1926"]
 [Difficulty "★★★"]
 [Themes "crushing endgame long rookEndgame"]
 
-{ Lichess Tactical Exercise #16
+{ PRACTICE EXERCISE #16
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 02b5v
 Difficulty Rating: 1926 (★★★)
 Themes: crushing endgame long rookEndgame
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gb5,Gg5][%cal Gb5g5] }
 55. Rg5+ { Forcing check! [%csl Gg5][%cal Gb5g5] } 55... Kh1
 { [%csl Gh1][%cal Gg2h1] } 56. Rf5 { [%csl Gf5][%cal Gg5f5] } 56... Rxf5
@@ -1139,7 +1154,7 @@ Objective: Find the forced tactical sequence! [%csl Gb5,Gg5][%cal Gb5g5] }
 
 
 
-[Event "Chapter 14: Open Files and Outposts - Lichess Exercise 17"]
+[Event "Open Files and Outposts - Practice 17"]
 [Site "https://lichess.org/training/02H9Q"]
 [Date "2026.10.11"]
 [Round "14.67"]
@@ -1149,20 +1164,20 @@ Objective: Find the forced tactical sequence! [%csl Gb5,Gg5][%cal Gb5g5] }
 [FEN "8/4Rpk1/5p2/5P2/6P1/3p4/2pKp3/8 b - - 5 51"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "14"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "02H9Q"]
 [PuzzleRating "1931"]
 [Difficulty "★★★"]
 [Themes "crushing endgame rookEndgame short"]
 
-{ Lichess Tactical Exercise #17
+{ PRACTICE EXERCISE #17
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 02H9Q
 Difficulty Rating: 1931 (★★★)
 Themes: crushing endgame rookEndgame short
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gg7,Gh6][%cal Gg7h6] }
 51... Kh6 { [%csl Gh6][%cal Gg7h6] } 52. Re4 { [%csl Ge4][%cal Ge7e4] } 52...
 Kg5
@@ -1170,7 +1185,7 @@ Kg5
 
 
 
-[Event "Chapter 14: Open Files and Outposts - Lichess Exercise 18"]
+[Event "Open Files and Outposts - Practice 18"]
 [Site "https://lichess.org/training/01sBy"]
 [Date "2026.10.11"]
 [Round "14.68"]
@@ -1180,20 +1195,20 @@ Kg5
 [FEN "8/2p2k2/1r2R2p/3P2p1/2K3P1/8/7P/8 w - - 3 36"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "14"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01sBy"]
 [PuzzleRating "1990"]
 [Difficulty "★★★"]
 [Themes "crushing endgame long master rookEndgame"]
 
-{ Lichess Tactical Exercise #18
+{ PRACTICE EXERCISE #18
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 01sBy
 Difficulty Rating: 1990 (★★★)
 Themes: crushing endgame long master rookEndgame
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Ge6,Gb6][%cal Ge6b6] }
 36. Rxb6 { [%csl Gb6][%cal Ge6b6] } 36... cxb6 { [%csl Gb6][%cal Gc7b6] } 37.
 Kb5 { [%csl Gb5][%cal Gc4b5] } 37... Ke7 { [%csl Ge7][%cal Gf7e7] } 38. Kc6
@@ -1201,7 +1216,7 @@ Kb5 { [%csl Gb5][%cal Gc4b5] } 37... Ke7 { [%csl Ge7][%cal Gf7e7] } 38. Kc6
 
 
 
-[Event "Chapter 14: Open Files and Outposts - Lichess Exercise 19"]
+[Event "Open Files and Outposts - Practice 19"]
 [Site "https://lichess.org/training/030R2"]
 [Date "2026.10.11"]
 [Round "14.69"]
@@ -1211,20 +1226,20 @@ Kb5 { [%csl Gb5][%cal Gc4b5] } 37... Ke7 { [%csl Ge7][%cal Gf7e7] } 38. Kc6
 [FEN "8/8/6k1/7p/1rR2Pp1/3K2P1/8/8 b - - 1 56"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "14"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "030R2"]
 [PuzzleRating "2104"]
 [Difficulty "★★★"]
 [Themes "crushing endgame long rookEndgame"]
 
-{ Lichess Tactical Exercise #19
+{ PRACTICE EXERCISE #19
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 030R2
 Difficulty Rating: 2104 (★★★)
 Themes: crushing endgame long rookEndgame
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gb4,Gc4][%cal Gb4c4] }
 56... Rxc4 { [%csl Gc4][%cal Gb4c4] } 57. Kxc4 { [%csl Gc4][%cal Gd3c4] } 57...
 h4 { [%csl Gh4][%cal Gh5h4] } 58. gxh4 { [%csl Gh4][%cal Gg3h4] } 58... g3
@@ -1232,7 +1247,7 @@ h4 { [%csl Gh4][%cal Gh5h4] } 58. gxh4 { [%csl Gh4][%cal Gg3h4] } 58... g3
 
 
 
-[Event "Chapter 14: Open Files and Outposts - Lichess Exercise 20"]
+[Event "Open Files and Outposts - Practice 20"]
 [Site "https://lichess.org/training/06MAj"]
 [Date "2026.10.11"]
 [Round "14.70"]
@@ -1242,20 +1257,20 @@ h4 { [%csl Gh4][%cal Gh5h4] } 58. gxh4 { [%csl Gh4][%cal Gg3h4] } 58... g3
 [FEN "8/8/1R4p1/7p/P4krP/8/7K/8 w - - 4 48"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "14"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "06MAj"]
 [PuzzleRating "2112"]
 [Difficulty "★★★"]
 [Themes "crushing defensiveMove endgame long rookEndgame"]
 
-{ Lichess Tactical Exercise #20
+{ PRACTICE EXERCISE #20
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 06MAj
 Difficulty Rating: 2112 (★★★)
 Themes: crushing defensiveMove endgame long rookEndgame
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gb6,Gb4][%cal Gb6b4] }
 48. Rb4+ { Forcing check! [%csl Gb4][%cal Gb6b4] } 48... Kf3
 { [%csl Gf3][%cal Gf4f3] } 49. Rxg4 { [%csl Gg4][%cal Gb4g4] } 49... hxg4
@@ -1264,7 +1279,7 @@ Objective: Find the forced tactical sequence! [%csl Gb6,Gb4][%cal Gb6b4] }
 
 
 
-[Event "Chapter 14: Open Files and Outposts - Lichess Exercise 21"]
+[Event "Open Files and Outposts - Practice 21"]
 [Site "https://lichess.org/training/02bbP"]
 [Date "2026.10.11"]
 [Round "14.71"]
@@ -1274,20 +1289,20 @@ Objective: Find the forced tactical sequence! [%csl Gb6,Gb4][%cal Gb6b4] }
 [FEN "2r5/pp2kp2/3p4/3P4/3pP2p/3P2rP/PP3R2/5R1K w - - 1 30"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "14"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "02bbP"]
 [PuzzleRating "2259"]
 [Difficulty "★★★"]
 [Themes "crushing endgame long rookEndgame"]
 
-{ Lichess Tactical Exercise #21
+{ PRACTICE EXERCISE #21
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 02bbP
 Difficulty Rating: 2259 (★★★)
 Themes: crushing endgame long rookEndgame
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gf2,Gf7][%cal Gf2f7] }
 30. Rxf7+ { Forcing check! [%csl Gf7][%cal Gf2f7] } 30... Kd8
 { [%csl Gd8][%cal Ge7d8] } 31. Rf8+ { Forcing check! [%csl Gf8][%cal Gf7f8] }
@@ -1296,7 +1311,7 @@ Objective: Find the forced tactical sequence! [%csl Gf2,Gf7][%cal Gf2f7] }
 
 
 
-[Event "Chapter 14: Open Files and Outposts - Lichess Exercise 22"]
+[Event "Open Files and Outposts - Practice 22"]
 [Site "https://lichess.org/training/01we5"]
 [Date "2026.10.11"]
 [Round "14.72"]
@@ -1306,20 +1321,20 @@ Objective: Find the forced tactical sequence! [%csl Gf2,Gf7][%cal Gf2f7] }
 [FEN "8/8/6k1/2P3P1/p2K1P2/6rp/8/3R4 b - - 0 46"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "14"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01we5"]
 [PuzzleRating "2410"]
 [Difficulty "★★★"]
 [Themes "advancedPawn crushing endgame long rookEndgame"]
 
-{ Lichess Tactical Exercise #22
+{ PRACTICE EXERCISE #22
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 01we5
 Difficulty Rating: 2410 (★★★)
 Themes: advancedPawn crushing endgame long rookEndgame
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Ga4,Ga3][%cal Ga4a3] }
 46... a3 { [%csl Ga3][%cal Ga4a3] } 47. c6 { [%csl Gc6][%cal Gc5c6] } 47... h2
 { [%csl Gh2][%cal Gh3h2] } 48. Ke5 { [%csl Ge5][%cal Gd4e5] } 48... Rg1
@@ -1327,7 +1342,7 @@ Objective: Find the forced tactical sequence! [%csl Ga4,Ga3][%cal Ga4a3] }
 
 
 
-[Event "Chapter 14: Open Files and Outposts - Lichess Exercise 23"]
+[Event "Open Files and Outposts - Practice 23"]
 [Site "https://lichess.org/training/027cG"]
 [Date "2026.10.11"]
 [Round "14.73"]
@@ -1337,20 +1352,20 @@ Objective: Find the forced tactical sequence! [%csl Ga4,Ga3][%cal Ga4a3] }
 [FEN "7r/5p2/3kp1p1/K2pR1P1/3P1P1r/2P5/1P3R2/8 b - - 0 50"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "14"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "027cG"]
 [PuzzleRating "2491"]
 [Difficulty "★★★"]
 [Themes "crushing endgame quietMove rookEndgame veryLong"]
 
-{ Lichess Tactical Exercise #23
+{ PRACTICE EXERCISE #23
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 027cG
 Difficulty Rating: 2491 (★★★)
 Themes: crushing endgame quietMove rookEndgame veryLong
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gh4,Gh1][%cal Gh4h1] }
 50... Rh1 { [%csl Gh1][%cal Gh4h1] } 51. Ka4 { [%csl Ga4][%cal Ga5a4] } 51...
 Rb8 { [%csl Gb8][%cal Gh8b8] } 52. b4 { [%csl Gb4][%cal Gb2b4] } 52... Rb1
@@ -1359,7 +1374,7 @@ Rb8 { [%csl Gb8][%cal Gh8b8] } 52. b4 { [%csl Gb4][%cal Gb2b4] } 52... Rb1
 
 
 
-[Event "Chapter 14: Open Files and Outposts - Lichess Exercise 24"]
+[Event "Open Files and Outposts - Practice 24"]
 [Site "https://lichess.org/training/01Lik"]
 [Date "2026.10.11"]
 [Round "14.74"]
@@ -1369,20 +1384,20 @@ Rb8 { [%csl Gb8][%cal Gh8b8] } 52. b4 { [%csl Gb4][%cal Gb2b4] } 52... Rb1
 [FEN "2K5/2P5/8/8/3r1k2/6p1/8/6R1 w - - 0 50"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "14"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01Lik"]
 [PuzzleRating "2685"]
 [Difficulty "★★★"]
 [Themes "crushing defensiveMove endgame quietMove rookEndgame short"]
 
-{ Lichess Tactical Exercise #24
+{ PRACTICE EXERCISE #24
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 01Lik
 Difficulty Rating: 2685 (★★★)
 Themes: crushing defensiveMove endgame quietMove rookEndgame short
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gg1,Gc1][%cal Gg1c1] }
 50. Rc1 { [%csl Gc1][%cal Gg1c1] } 50... g2 { [%csl Gg2][%cal Gg3g2] } 51. Kb8
 { Winning material and securing a winning position. [%csl Gb8][%cal Gc8b8] } *

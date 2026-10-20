@@ -1,4 +1,4 @@
-[Event "Chapter 14: Open Files and Outposts - Book Exercise 14-1"]
+[Event "Open Files and Outposts - Exercise 01"]
 [Site "Zurich Candidates"]
 [Date "1953.??.??"]
 [Round "14.10"]
@@ -8,11 +8,11 @@
 [FEN "3q1rk1/3r1p1p/1p2p1pQ/2p1P3/2P1b3/4P3/1B3PPP/R2R2K1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "14"]
 [Section "Book Exercises"]
 [Topic "Occupying the outpost"]
 
 { EXERCISE 14-1 (1 Star / 1 Point)
+Position given as a starting diagram.
 
 Find the best outpost move on the open d-file! [%csl Gd6,Gd1][%cal d1d6,a1d1] }
 1. Rd6 $1 { 1 point! Seizing the outpost on d6. [%cal d1d6] } 1... Rxd6 ( 1...
@@ -26,7 +26,7 @@ Bb7 2. h4 $14 { Active flank pawn thrust. } ( 2. e4 $14
 
 
 
-[Event "Chapter 14: Open Files and Outposts - Book Exercise 14-2"]
+[Event "Open Files and Outposts - Exercise 02"]
 [Site "Zurich Candidates"]
 [Date "1953.??.??"]
 [Round "14.11"]
@@ -36,11 +36,11 @@ Bb7 2. h4 $14 { Active flank pawn thrust. } ( 2. e4 $14
 [FEN "rnbqrnk1/5p2/p2p1bp1/2pPp3/Q1P1P3/P4NPP/3B4/1R1NRBK1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "14"]
 [Section "Book Exercises"]
 [Topic "Doubling on the b-file"]
 
 { EXERCISE 14-2 (2 Stars / 2 Points)
+Position given as a starting diagram.
 
 How does White prepare to double on the open b-file? [%csl Ge3,Gb3][%cal e1e3,e3b3] }
 1. Nc3 { 1 point candidate move. } ( 1. Ne3 { 1 point candidate move. } ) ( 1.
@@ -56,7 +56,7 @@ Bh3 Qc7 9. Ng5 Nxg5 10. Bxg5 Bxg5 11. hxg5 Kg7 12. Qf3 $1
 
 
 
-[Event "Chapter 14: Open Files and Outposts - Book Exercise 14-3"]
+[Event "Open Files and Outposts - Exercise 03"]
 [Site "Zurich Candidates"]
 [Date "1953.??.??"]
 [Round "14.12"]
@@ -66,22 +66,23 @@ Bh3 Qc7 9. Ng5 Nxg5 10. Bxg5 Bxg5 11. hxg5 Kg7 12. Qf3 $1
 [FEN "2r2rk1/p3bppp/bq2pn2/3p4/1p1P4/4P1P1/PP1N1P1P/R1BQRBK1 b - - 2 17"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "14"]
 [Section "Book Exercises"]
 [Topic "Doubling on the c-file"]
 
 { EXERCISE 14-3 (2 Stars / 2 Points)
+Position given as a starting diagram.
 
 Find the move that prepares to double on the open c-file! [%csl Gc6,Gc8,Gc2][%cal c8c6,f8c8] }
 17... Rc7 $1 { 2 points! Also prepares doubling on the c-file. [%cal c8c7] } (
-17... Rc6 $1 { 2 points! Preparing ...Rfc8. [%cal c8c6] } 18. Bxa6 Qxa6 19. Nf3
-Rfc8 { Doubled rooks command the c-file! [%cal f8c8] } 20. Qb3 Ne4 21. Nd2 Rc2
-$1 { Invasion of the 2nd rank (-/+). [%cal c6c2] } ) 18. Bxa6 Qxa6 19. Nf3 Rfc8
-{ Black seizes full control of the c-file (-/+). } 0-1
+17... Rc6 $1 { 2 points! Preparing to double rooks on the c-file. [%cal c8c6] }
+18. Bxa6 Qxa6 19. Nf3 Rfc8 { Doubled rooks command the c-file! [%cal f8c8] }
+20. Qb3 Ne4 21. Nd2 Rc2 $1 { Invasion of the 2nd rank (-/+). [%cal c6c2] } )
+18. Bxa6 Qxa6 19. Nf3 Rfc8 { Black seizes full control of the c-file (-/+). }
+0-1
 
 
 
-[Event "Chapter 14: Open Files and Outposts - Book Exercise 14-4"]
+[Event "Open Files and Outposts - Exercise 04"]
 [Site "USSR Ch, Moscow"]
 [Date "1931.??.??"]
 [Round "14.13"]
@@ -91,11 +92,11 @@ $1 { Invasion of the 2nd rank (-/+). [%cal c6c2] } ) 18. Bxa6 Qxa6 19. Nf3 Rfc8
 [FEN "r1b2rk1/1p1nqpp1/p3p2p/7n/P1B5/2N1PN2/1P2QPPP/R2R2K1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "14"]
 [Section "Book Exercises"]
 [Topic "Doubling rooks on the d-file"]
 
 { EXERCISE 14-4 (2 Stars / 2 Points)
+Position given as a starting diagram.
 
 How does Botvinnik prepare to double on the d-file?
 Find the most accurate square to double without being harassed by enemy minor pieces! [%csl Gd2,Gd1][%cal d1d2,a1d1] }
@@ -114,7 +115,7 @@ e5 { Black gains central counterplay with tempo. } 1-0
 
 
 
-[Event "Chapter 14: Open Files and Outposts - Book Exercise 14-5"]
+[Event "Open Files and Outposts - Exercise 05"]
 [Site "San Antonio"]
 [Date "1972.??.??"]
 [Round "14.14"]
@@ -124,11 +125,11 @@ e5 { Black gains central counterplay with tempo. } 1-0
 [FEN "3k2rr/1bq2pp1/pn1b4/2pPpPP1/1pP1P1B1/4B3/P2N1K2/2R3QR w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "14"]
 [Section "Book Exercises"]
 [Topic "Profound rook maneuver"]
 
 { EXERCISE 14-5 (2 Stars / 2 Points)
+Position given as a starting diagram.
 
 Find Karpov's deep preparation to dominate files on both wings! [%csl Gh2,Ga2][%cal h1h2,c1a1] }
 1. g6 { 1 point. Active move, but premature. } ( 1. Kg2
@@ -150,21 +151,21 @@ Rxg4 9. Kxg4 Bc8 10. Qa5+ { Black resigned (1-0). [%cal e1a5] } 10... Rb6
 
 
 
-[Event "Chapter 14: Open Files and Outposts - Book Exercise 14-6"]
+[Event "Open Files and Outposts - Exercise 06"]
 [Site "Bundesliga"]
 [Date "1995.??.??"]
 [Round "14.15"]
-[White "Artur Yusupov"]
+[White "White"]
 [Black "Eduardas Rozentalis"]
 [Result "1-0"]
 [FEN "r3n1k1/5ppp/1p2p3/p7/1Pr1P3/2P2P2/1B4PP/R2R1K2 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "14"]
 [Section "Book Exercises"]
 [Topic "Invasion of the 7th rank"]
 
 { EXERCISE 14-6 (1 Star / 1 Point)
+Position given as a starting diagram.
 
 How does White immediately invade the 7th rank? [%csl Gd7,Ge8][%cal d1d7] }
 1. Rd7 $1
@@ -179,21 +180,21 @@ How does White immediately invade the 7th rank? [%csl Gd7,Ge8][%cal d1d7] }
 
 
 
-[Event "Chapter 14: Open Files and Outposts - Book Exercise 14-7"]
+[Event "Open Files and Outposts - Exercise 07"]
 [Site "Munich"]
 [Date "1992.??.??"]
 [Round "14.16"]
 [White "Christopher Lutz"]
-[Black "Artur Yusupov"]
+[Black "Black"]
 [Result "0-1"]
 [FEN "2r3k1/p4pp1/3q1n1p/2pp1B2/8/1P4P1/P1P2PP1/1R2Q1K1 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "14"]
 [Section "Book Exercises"]
 [Topic "Seizing the open file"]
 
 { EXERCISE 14-7 (1 Star / 1 Point)
+Position given as a starting diagram.
 
 Occupying the open e-file with tempo. [%csl Ge8,Ge5][%cal c8e8,d6e5] }
 1... Re8 $1 { 1 point! Seizing the open e-file. [%cal c8e8] } 2. Qd2 Qe5
@@ -202,7 +203,7 @@ Occupying the open e-file with tempo. [%csl Ge8,Ge5][%cal c8e8,d6e5] }
 
 
 
-[Event "Chapter 14: Open Files and Outposts - Book Exercise 14-8"]
+[Event "Open Files and Outposts - Exercise 08"]
 [Site "Zurich Candidates"]
 [Date "1953.??.??"]
 [Round "14.17"]
@@ -212,26 +213,27 @@ Occupying the open e-file with tempo. [%csl Ge8,Ge5][%cal c8e8,d6e5] }
 [FEN "3qr3/r2n1pk1/p2p2p1/2pPp1P1/b1P1P3/P4QPB/1R3N2/1R4K1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "14"]
 [Section "Book Exercises"]
 [Topic "Invasion of the 7th rank"]
 
 { EXERCISE 14-8 (2 Stars / 2 Points)
+Position given as a starting diagram.
 
 Continuation of Exercise 14-2. How does White crash through onto the 7th rank? [%csl Gb7,Gg4][%cal b2b7,f2g4] }
 1. Bxd7 { 1 point. Less potent exchange. } ( 1. Rb7 $1
 { 2 points! Powerful invasion of the 7th rank. [%cal b2b7] } 1... Rxb7 2. Rxb7
 { [%cal b1b7] } 2... Re7 { Defensive try. } ( 2... Kg8 3. Bxd7 { [%cal h3d7] }
-3... Bxd7 4. Ng4 $1 { Threatening Nf6+ and crushing Black (+-). [%cal f2g4] }
-4... Re7 ( 4... Bxg4 5. Qxf7+ Kh8 6. Qh7# { Checkmate! } ) ( 4... Qxg5 5. Rxd7
-f5 6. exf5 Rb8 { White wins (1-0). } ) 5. Nf6+ Kg7 6. Qh1
+3... Bxd7 4. Ng4 $1
+{ Threatening a crushing knight check on f6 (+-). [%cal f2g4] } 4... Re7 ( 4...
+Bxg4 5. Qxf7+ Kh8 6. Qh7# { Checkmate! } ) ( 4... Qxg5 5. Rxd7 f5 6. exf5 Rb8
+{ White wins (1-0). } ) 5. Nf6+ Kg7 6. Qh1
 { White's kingside attack is completely winning (+-). } ) 3. Bxd7 Bxd7 4. Qf6+
 { White crashes through decisively (+-). } ) 1... Rxd7 2. Rb8 Qxb8 3. Rxb8 Rxb8
 4. Qf6+ Kh7 { Black holds equal defense (=). } 1-0
 
 
 
-[Event "Chapter 14: Open Files and Outposts - Book Exercise 14-9"]
+[Event "Open Files and Outposts - Exercise 09"]
 [Site "Nice Olympiad"]
 [Date "1974.??.??"]
 [Round "14.18"]
@@ -241,11 +243,11 @@ f5 6. exf5 Rb8 { White wins (1-0). } ) 5. Nf6+ Kg7 6. Qh1
 [FEN "r1rq1bk1/1n1b1p1p/3p1np1/1p1Pp3/1Pp1P3/2P1BNNP/R2Q1PP1/1B2R1K1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "14"]
 [Section "Book Exercises"]
 [Topic "Karpov's immortal outpost maneuver"]
 
 { EXERCISE 14-9 (3 Stars / 3 Points)
+Position given as a starting diagram.
 
 Karpov's famous procedure: doubling rooks behind a piece placed in front of them!
 Find the legendary move! [%csl Ga7,Ga1][%cal b1a7,e1a1] }
@@ -258,7 +260,7 @@ Find the legendary move! [%csl Ga7,Ga1][%cal b1a7,e1a1] }
 
 
 
-[Event "Chapter 14: Open Files and Outposts - Book Exercise 14-10"]
+[Event "Open Files and Outposts - Exercise 10"]
 [Site "USSR Ch, Moscow"]
 [Date "1951.??.??"]
 [Round "14.19"]
@@ -268,11 +270,11 @@ Find the legendary move! [%csl Ga7,Ga1][%cal b1a7,e1a1] }
 [FEN "2rq1rk1/pb1n1p1p/1p2pbp1/8/3PPB2/3B1N2/P3QPPP/2RR2K1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "14"]
 [Section "Book Exercises"]
 [Topic "Controlling the entry square"]
 
 { EXERCISE 14-10 (2 Stars / 2 Points)
+Position given as a starting diagram.
 
 White must control the entry square c8 to dominate the open c-file! [%csl Ga6,Gc8,Gc7][%cal d3a6,c1c7] }
 1. Rxc8 $14 { 1 point. Good alternative opening the file. } ( 1. Ba6 $1
@@ -292,7 +294,7 @@ Qe1+ 8. Nf1 { [%cal d2f1] } 8... Nf8 9. Qxa7 { [%cal a6a7] } 9... Bh6 10. Rxf7
 
 
 
-[Event "Chapter 14: Open Files and Outposts - Book Exercise 14-11"]
+[Event "Open Files and Outposts - Exercise 11"]
 [Site "USSR Ch, Moscow"]
 [Date "1951.??.??"]
 [Round "14.20"]
@@ -302,11 +304,11 @@ Qe1+ 8. Nf1 { [%cal d2f1] } 8... Nf8 9. Qxa7 { [%cal a6a7] } 9... Bh6 10. Rxf7
 [FEN "3r2k1/p1Rn1pbp/Qp1Bp1p1/4P3/3q4/8/P2N1PPP/6K1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "14"]
 [Section "Book Exercises"]
 [Topic "Tactical deflection on the 7th rank"]
 
 { EXERCISE 14-11 (1 Star / 1 Point)
+Position given as a starting diagram.
 
 White's rook on c7 and bishop on d6 combine decisively.
 Find the winning combination! [%csl Gd7,Gc8,Gf8][%cal c7d7,a6c8] }
@@ -316,7 +318,7 @@ $1 { Deflecting Black's defense! [%cal a6c8] } 2... Bf8 3. Qxf8#
 
 
 
-[Event "Chapter 14: Open Files and Outposts - Book Exercise 14-12"]
+[Event "Open Files and Outposts - Exercise 12"]
 [Site "Amsterdam Candidates"]
 [Date "1956.??.??"]
 [Round "14.21"]
@@ -326,21 +328,31 @@ $1 { Deflecting Black's defense! [%cal a6c8] } 2... Bf8 3. Qxf8#
 [FEN "r1r1nb2/p4pk1/1p1p1qp1/1P1Pp2p/PQ2P3/4N1P1/4BP1P/R1R3K1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "14"]
 [Section "Book Exercises"]
 [Topic "Petrosian's iron grip on the outpost"]
 
 { EXERCISE 14-12 (1 Star / 1 Point)
+Position given as a starting diagram.
 
-How does Tigran Petrosian plant an iron outpost on the c-file? [%csl Gc6,Gc1][%cal c1c6,a1c1] }
+How does Tigran Petrosian plant an iron outpost on the c-file?
+
+Scoring Guide:
+Maximum score: 20 points.
+17-20 points: Excellent.
+14-16 points: Good.
+10-13 points: Pass mark.
+If you scored less than 10 points, review the theory and retry the exercises. [%csl Gc6,Gc1][%cal c1c6,a1c1] }
 1. Rc6 $1 { 1 point! Clamping down on the outpost. [%cal c1c6] } 1... Rxc6
 { Exchanging the outpost. } ( 1... Qd8 2. Rac1
 { Doubling behind the outpost! [%cal a1c1] } 2... Nf6 3. Bf1 { [%cal e2f1] }
 3... Nd7 ( 3... Rcb8 4. Bh3 { [%cal f1h3] } 4... a6 5. f3 ( 5. Re1
 { [%cal c1e1] } 5... axb5 6. axb5 { [%cal a4b5] } 6... Nh7 7. Nc4
-{ Total positional domination (+-) (1-0). [%cal e3c4] } ) 5... axb5 6. axb5 h4
-{ Black achieves counterplay - T. Petrosian. } ) 4. Bh3 Rxc6 5. dxc6 Nc5 6. Nd5
-{ Threatening c7 with huge advantage (+=). } ) 2. bxc6
+{ [%cal e3c4] } 7... Ra2 { [%cal a8a2] } 8. Bg2 { [%cal e2g2] } 8... Qf6 9. Rf1
+{ [%cal c1f1] } 9... Ng5 10. Qb3 { [%cal b4b3] } 10... Rba8 11. Rxb6
+{ [%cal b5b6] } 11... Ra1 12. Rc6 { [%cal b6c6] } 12... R8a2 13. Qe3
+{ White completely dominates the board (+-) (1-0). [%cal b3e3] } ) 5... axb5 6.
+axb5 h4 { Black achieves counterplay - T. Petrosian. } ) 4. Bh3 Rxc6 5. dxc6
+Nc5 6. Nd5 { Threatening c7 with huge advantage (+=). } ) 2. bxc6
 { White plans bishop infiltration to the seventh rank followed by queenside expansion (+=). }
 1-0
 

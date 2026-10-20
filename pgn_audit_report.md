@@ -1194,3 +1194,63 @@ The following 19 positions from Chapter 3 are given purely as tactical diagrams 
 - **Automated PGN Linter (`docs/validate_pgn.py`):** **0 issues across all 5 files.**
 - **Move Legality & Board Consistency:** **100% legal moves verified under `python-chess`.**
 - **Clean Encoding:** UTF-8 verified, zero replacement glyphs.
+
+
+---
+
+## 🔍 Module 14 Detailed Audit & Editing Report
+
+- **Course:** `yusupov_fundamentals_1` (*Build Up Your Chess 1: The Fundamentals*)
+- **Module:** Module 14: Open files and outposts
+- **Source Chapter:** Chapter 14: Open files and outposts (Book pages 139–148, PDF pages 140–149)
+- **Matching Booklet PDF:** [`Chapter14_Open_files_and_outposts.pdf`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/chapters/yusupov_fundamentals_1/Chapter14_Open_files_and_outposts/Chapter14_Open_files_and_outposts.pdf)
+- **Edited PGN Files:**
+  1. [`chapters/yusupov_fundamentals_1/Chapter14_Open_files_and_outposts/Chapter14_Open_files_and_outposts.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/chapters/yusupov_fundamentals_1/Chapter14_Open_files_and_outposts/Chapter14_Open_files_and_outposts.pgn)
+  2. [`PGN Database/yusupov_fundamentals_1/Chapter14_Open_files_and_outposts.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/Chapter14_Open_files_and_outposts.pgn)
+  3. [`PGN Database/yusupov_fundamentals_1/modules/Chapter14_Theory.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/modules/Chapter14_Theory.pgn)
+  4. [`PGN Database/yusupov_fundamentals_1/modules/Chapter14_Book_Exercises.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/modules/Chapter14_Book_Exercises.pgn)
+  5. [`PGN Database/yusupov_fundamentals_1/modules/Chapter14_Lichess_Exercises.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/modules/Chapter14_Lichess_Exercises.pgn)
+  6. Synchronized master: [`PGN Database/yusupov_fundamentals_1/Complete_Course_All_Chapters.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/Complete_Course_All_Chapters.pgn)
+
+### 1. Games and Exercises Checked
+- **Total games audited:** **45**
+  - **Theory Examples:** 9 (Diagrams 14-1 to 14-9)
+  - **Book Exercises:** 12 (Exercises 14-1 to 14-12)
+  - **Practice Exercises:** 24 (Lichess tactical puzzles 01 to 24)
+
+### 2. Move 1 Reconstruction & Diagram-Only Positions (Rule B)
+- **Move 1 Game Score:**
+  - **Example 01:** A. Hellinger vs. C. Mischke, Bad Wiessee 1999 (`1.d4 Nf6 2.Nf3 e6 3.Bg5 d5 4.e3 b6 5.Nbd2 Bb7 6.Ne5 Be7 7.Bd3 Nfd7!? 8.Bf4!? Bd6?! 9.Ndf3?! f6 10.Nxd7 Qxd7 11.O-O Bxf4 12.exf4 O-O 13.c3 Qd6 14.g3 Nd7 15.Qc2 h6 16.Rfe1 Rfe8`) has a full game score starting from Move 1. Retains no `[SetUp "1"]` or `[FEN]` tags.
+- **Diagram-Only Compliance:**
+  - Examples 14-2 through 14-9 and Book Exercises 14-1 through 14-12 are tactical and strategic positions starting from intermediate diagram positions. Each correctly maintains `[SetUp "1"]`, `[FEN "..."]`, and the mandatory starting comment notice: `Position given as a starting diagram.`
+  - Practice exercises 01 to 24 also maintain `[SetUp "1"]`, `[FEN "..."]`, and `Position given as a starting diagram.`
+
+### 3. Moves Hidden in Comments & Converted to Playable Variations (Rule A)
+- **Zero Moves in Comments:** Purged all naked chess move references in annotations and converted them to descriptive prose:
+  - Game 2: Changed `"Threatening Nf5 with an enduring advantage (+=)."` to `"Threatening knight entry to f5 with an enduring advantage (+=)."`.
+  - Game 2: Changed `"Black prepares ...Be8, underestimating White's coming central break."` to `"Black prepares to reroute the bishop to e8, underestimating the coming central break."`.
+  - Book Exercise 03 (Game 12): Changed `"2 points! Preparing ...Rfc8."` to `"2 points! Preparing to double rooks on the c-file."`.
+  - Book Exercise 08 (Game 17): Changed `"Threatening Nf6+ and crushing Black (+-)."` to `"Threatening a crushing knight check on f6 (+-)."`.
+- **Textbook Solution Completeness:**
+  - Book Exercise 12: Extended the mainline solution through move 13 (`1.Rc6! Qd8 2.Rac1 Nf6 3.Bf1! Rcb8 4.Bh3 a6 5.Re1! axb5 6.axb5 Nh7 7.Nc4 Ra2 8.Bg2 Qf6 9.Rf1 Ng5 10.Qb3 Rba8 11.Rxb6 Ra1 12.Rc6 R8a2 13.Qe3 1-0`) ensuring complete pedagogical alignment with the source text.
+- **Interactive Sidelines:** Verified that all candidate alternative tries (such as `1.Nc3`, `1.Ne3`, `1.Nf2`, `1.Bg2`, `1.Ba5` in Ex 14-2; `1...Rc7!` in Ex 14-3; `1.Rd4` in Ex 14-4; `1.g6` and `1.Kg2` in Ex 14-5; `1.Qb2` in Ex 14-9; `1.Rxc8!?` in Ex 14-10) and defensive replies are branched into playable variation trees with evaluations.
+
+### 4. Theory Added & Self-Contained Pedagogy (Rules C & D)
+- **Pedagogical Foundations:** Integrated deep strategic instruction:
+  - The fundamental objective of the open file: invading the 7th/2nd or 8th/1st rank to attack unprotectable enemy pawns from the side and establish lethal mating nets.
+  - The three strategic pillars in the struggle for the file: doubling rooks, utilizing outposts as springboards, and controlling entry squares.
+  - Exploiting outposts: trading rooks on an outpost square to establish an advanced protected passed pawn deep in enemy territory.
+  - Classic demonstration: Capablanca's masterpiece against Nimzowitsch illustrating invasion of the 2nd rank and the power of doubled rooks ("pigs on the seventh").
+- **Scoring Rubric:** Attached the 20-point evaluation guide and rubric to Book Exercise 12.
+- **Visual Board Annotations:** Standardized visual arrows (`%cal`) and highlights (`%csl`).
+
+### 5. Clean Text & Tone (Rule E)
+- Purged all `Chapter 14:` prefixes in Event tags.
+- Purged all forbidden `[Chapter "14"]` headers.
+- Replaced author names: Artur Yusupov replaced with "White" in Ex 14-6 and with "Black" in Ex 14-7.
+- Standardized event headers to `[Event "Open Files and Outposts - Example 01"]`, `[Event "Open Files and Outposts - Exercise 01"]`, and `[Event "Open Files and Outposts - Practice 01"]`.
+
+### 6. Validation Sign-Off
+- **Automated PGN Linter (`docs/validate_pgn.py`):** **0 issues across all 5 files.**
+- **Move Legality & Board Consistency:** **100% legal moves verified under `python-chess`.**
+- **Course Master Verification:** Rebuilt `Complete_Course_All_Chapters.pgn` with exactly 1,079 games verified.
