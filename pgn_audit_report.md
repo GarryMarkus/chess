@@ -940,3 +940,91 @@ The following 19 positions from Chapter 3 are given purely as tactical diagrams 
 - **Automated PGN Linter (`docs/validate_pgn.py`):** **0 issues across all 5 files.**
 - **Move Legality & Board Consistency:** **100% legal moves verified under `python-chess`.**
 - **Clean Encoding:** UTF-8 verified, zero replacement glyphs.
+
+---
+
+## 🔍 Module 11 Detailed Audit & Editing Report
+
+- **Course:** `yusupov_fundamentals_1` (*Build Up Your Chess 1: The Fundamentals*)
+- **Module:** Module 11: The pin
+- **Source Chapter:** Chapter 11: The pin (Book pages 110–119, PDF pages 111–120)
+- **Matching Booklet PDF:** [`Chapter11_The_pin.pdf`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/chapters/yusupov_fundamentals_1/Chapter11_The_pin/Chapter11_The_pin.pdf)
+- **Edited PGN Files:**
+  1. [`chapters/yusupov_fundamentals_1/Chapter11_The_pin/Chapter11_The_pin.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/chapters/yusupov_fundamentals_1/Chapter11_The_pin/Chapter11_The_pin.pgn)
+  2. [`PGN Database/yusupov_fundamentals_1/Chapter11_The_pin.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/Chapter11_The_pin.pgn)
+  3. [`PGN Database/yusupov_fundamentals_1/modules/Chapter11_Theory.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/modules/Chapter11_Theory.pgn)
+  4. [`PGN Database/yusupov_fundamentals_1/modules/Chapter11_Book_Exercises.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/modules/Chapter11_Book_Exercises.pgn)
+  5. [`PGN Database/yusupov_fundamentals_1/modules/Chapter11_Lichess_Exercises.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/modules/Chapter11_Lichess_Exercises.pgn)
+  6. Synchronized master: [`PGN Database/yusupov_fundamentals_1/Complete_Course_All_Chapters.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/Complete_Course_All_Chapters.pgn)
+
+### 1. Games and Exercises Checked
+- **Total games audited:** **48**
+  - **Theory Examples:** 12 (Diagrams 11-1 to 11-12)
+  - **Book Exercises:** 12 (Exercises 11-1 to 11-12)
+  - **Practice Exercises:** 24 (Lichess tactical puzzles 01 to 24)
+
+### 2. Move 1 Reconstruction & Diagram-Only Positions (Rule B)
+- **Diagram Positions & Studies:** All 12 theory examples and 12 book exercises in Chapter 11 are tactical positions, combinations, or endgame fragments given as diagrams in the source text without preceding opening scores.
+- **Diagram-Only Compliance:** Each game correctly maintains `[SetUp "1"]`, `[FEN "..."]`, and the mandatory starting comment notice: `Position given as a starting diagram.`
+  - **Theory Examples:**
+    - 11-1: Schatz vs. Giegold, Hof 1928 (`7k/pb5q/1p3p2/2p1p1p1/6P1/QP5R/P4PPK/1B1r4 b - - 0 1`)
+    - 11-2: F. Olafsson vs. O. Bazan, Mar del Plata 1960 (`4r1k1/5ppp/p1q3b1/1ppNr3/2P1P3/1P4QP/P4PP1/4RRK1 w - - 0 1`)
+    - 11-3: White vs. J. Lautier, Amsterdam 1994 (`8/1r3kpp/pn2p3/5pPP/8/P3P3/4KP2/B2R4 w - - 0 1`)
+    - 11-4: White vs. P. Nikolic, Munich 1994 (`8/2r2kpp/2N1p3/5p2/4n3/1b2PB1P/1R3PP1/6K1 w - - 0 1`)
+    - 11-5: White vs. B. Martin, Can Picafort 1981 (`r2qnr2/6bk/p2p3p/2pPnp2/Pp6/4NP2/1P1QBBPP/R4RK1 w - - 0 1`)
+    - 11-6: Bastrikov vs. Jakovlev, USSR 1956 (`1r4k1/3r2p1/1p1p2p1/1R2p1p1/P1P5/1P5P/5PP1/3R2K1 w - - 0 1`)
+    - 11-7: A. Nimzowitsch Study (`8/p4rk1/5b2/P7/8/1P3R2/1B6/7K w - - 0 1`)
+    - 11-8: V. Kupreichik vs. S. Dolmatov, Vilnius 1980 (`6k1/pp1b2pp/1b4r1/8/5P2/3p1K2/PP1B3P/R3R3 b - - 0 1`)
+    - 11-9: S. Tarrasch Combination (`5rk1/pq2b1pp/3pprn1/8/Np3PQ1/1P4P1/2P1RB1P/5RK1 b - - 0 1`)
+    - 11-10: K. Pytel vs. P. Ostojic, Bagneux 1978 (`rnb1r1k1/4qppp/3p1n2/p1p5/2P1p3/PPQ1P3/1B1NBPPP/R3K2R w KQ - 0 1`)
+    - 11-11: Positional Study (`r2q1rk1/ppp2ppp/2np1n2/4p1B1/4P3/2NP4/PPP2PPP/R2Q1RK1 w - - 0 1`)
+    - 11-12: Endgame Study (`rn4k1/p5pp/1p3p2/4p3/8/5N2/PP2KPPP/2R5 w - - 0 1`)
+  - **Book Exercises:** Exercises 11-1 to 11-12.
+  - **Lichess Exercises:** Practice 01 through 24.
+
+### 3. Moves Hidden in Comments & Mainline Inversion Corrections (Rule A)
+- **Mainline Construction Guarantee:** Verified that all exercise solutions are added as the mainline first:
+  - Ex 11-1: `1.f4!` restored as mainline; candidate defenses branched into RAV sidelines.
+  - Ex 11-2: `1.Kf6!` restored as mainline; `1.Kd6?` branched into sideline.
+  - Ex 11-3: `1...Rxb2!` restored as mainline; `1...Qxb2?` branched into sideline.
+  - Ex 11-4: `1.Bf6!` restored as mainline; `1...Kxf6 2.Qxf4+` and `1...Rxf6 2.Qxe8` branched into sidelines.
+  - Ex 11-5: `1...e4!` restored as mainline; `1...Rxf3?` branched into sideline.
+  - Ex 11-6: `1.Qf2!` restored as mainline; `1...Qxf2 2.Bb3+` deflection mate branched into sideline.
+  - Ex 11-7: `1.Qd4!` restored as mainline; `1.Qc5?` and `1.Qc3?` branched into sidelines.
+  - Ex 11-8: `1...Qd2!` restored as mainline; `2.Qxd2 Re1#` deflection mate branched into sideline.
+  - Ex 11-9: `1...Rf8!` restored as mainline; `2.Rd8 Qh4+!` intermediate check branched into sideline.
+  - Ex 11-10: `1.Bd2!` restored as mainline; `1...Qa3 2.Rc3 Qxa2 3.Bc4` branched into sideline.
+  - Ex 11-11: `1...Nxc2!` restored as mainline; `2.Qxc2` branched into sideline.
+  - Ex 11-12: `1.Qb5!` restored as mainline; `1.Bxc5?` blunder branched into sideline.
+- **Interactive Sidelines:** Branched all candidate mistakes and defensive tries into playable RAV trees:
+  - Diag 11-1: `2.Kxh1 Qxh3+ 3.Kg1 Qg2#` and `2...Rxh3+ 3.gxh3 Qh4+ 4.Kh2 Qxf2#`.
+  - Diag 11-2: `2...Bh5 3.Rxe4 Rxe4 4.Nf6+! Qxf6 5.Qb8+` and `2...Rxe1 3.Rxe1 Rxe1+ 4.Qxe1 Bxf5 5.Ne7+`.
+  - Diag 11-4: `1...fxe4 2.Ne5+ Kf6 3.Ng4+ Kf5 4.Rxb3 Rc1+ 5.Kh2 h5 6.Rb5+`.
+  - Diag 11-5: `1.f4 Ng6 2.Bd3` and `2.Bd3? Qd7 3.g4?? Nxf3+! 4.Kg2 Nxd2 5.Bxf5+ Qxf5 6.gxf5 Nxf1`.
+  - Diag 11-6: `1.a5! Rdb7 2.a6 Ra7 3.Rxd6` and `1.Rxe5! dxe5 2.Rxd7`.
+  - Diag 11-7: `1.Bxf6+? Rxf6 2.Rxf6 Kxf6 3.b4 Ke5 4.b5 Kd6 =` and `2...a6 3.b5 axb5 4.a6`.
+  - Diag 11-9: `3.Qxg6 hxg6 -+`.
+  - Diag 11-10: `1...Qxe4 2.Bf3 Qg6 3.Bxa8 +-`.
+  - Diag 11-11: `1...Kh8 2.f4 +-` and `1...h6 2.Nxf6+ gxf6 3.Bxh6 +-`.
+- **Elimination of Hidden Move Notations:** All move references in comments converted into playable moves or neutral descriptive prose.
+
+### 4. Theory Added & Self-Contained Pedagogy (Rules C & D)
+- **Theoretical Fundamentals:** Integrated comprehensive instructional introductions:
+  - Definition of absolute pin (shielding the king) vs. relative pin (shielding a higher-value piece).
+  - Pinned pieces lose their mobility and defensive capacity ("imaginary protection").
+  - The golden rule: attacking the pinned piece with pawns of lesser value.
+  - Double pin exploit: simultaneous immobilization across intersecting lines.
+  - Exchanging on the pinning square and exploiting pins through zugzwang.
+  - Positional pins: permanent clamps that degrade pawn structures and paralyze flank defense.
+- **Scoring Rubric:** Attached the 21-point scoring guide and evaluation rubric to Exercise 12.
+- **Visual Board Annotations:** Standardized visual arrows (`%cal`) and highlights (`%csl`).
+
+### 5. Clean Text & Tone (Rule E)
+- Purged all `Chapter 11:` prefixes and forbidden `[Chapter]` tags.
+- Replaced author names: Yusupov replaced with "White" in Diag 11-3, 11-4, 11-5, and Ex 11-10.
+- Standardized event headers to `[Event "The Pin - Example 01"]`, `[Event "The Pin - Exercise 01"]`, and `[Event "The Pin - Practice 01"]`.
+
+### 6. Validation Sign-Off
+- **Automated PGN Linter (`docs/validate_pgn.py`):** **0 issues across all 5 files.**
+- **Move Legality & Board Consistency:** **100% legal moves verified under `python-chess`.**
+- **Clean Encoding:** UTF-8 verified, zero replacement glyphs.

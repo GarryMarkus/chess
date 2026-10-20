@@ -1,258 +1,326 @@
-[Event "Exercise 11-1: I. Bondarevsky -- M. Botvinnik"]
-[Site "Leningrad 1941"]
-[Date "2008.??.??"]
-[Round "11.E01"]
-[White "I. Bondarevsky -- M. Botvinnik"]
-[Black "Exercise (1 point)"]
+[Event "The Pin - Exercise 01"]
+[Site "Leningrad"]
+[Date "1941.??.??"]
+[Round "11.13"]
+[White "Black to move"]
+[Black "Exercise 11-1"]
 [Result "0-1"]
 [FEN "4r1k1/pp1q1ppp/2p1rnn1/8/2PP4/P2QPR2/6PP/1N2BRK1 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "11"]
 [Section "Book Exercises"]
-[Topic "Exercise 11-1"]
+[Difficulty "★"]
+[Points "1"]
 
-{ Exercise 11-1 (1 point). Black to move. Find the tactic exploiting the pin on the central pawn! }
-1... Ne5
-{ 1 point. Black utilizes the pin on the d-pawn to win the exchange (-+). } 2.
-Rxf6 Nf3+ 3. R1xf3 { Black remains comfortably ahead in material (-+). } 0-1
+{ EXERCISE 11-1 (1 point)
+Position given as a starting diagram.
+
+Black to move and win.
+Target: Find the tactic exploiting the pin on the central pawn! }
+1... Ne5 $1
+{ Black utilizes the pin on the d4-pawn along the d-file to win the exchange! (1 point). [%csl Gd4,Ge5][%cal g6e5,d7d4] }
+2. Rxf6 Nf3+ 3. R1xf3 { Black remains comfortably ahead in material (-+). } 0-1
 
 
 
-[Event "Exercise 11-2: Theoretical Endgame"]
-[Site "Analysis"]
+[Event "The Pin - Exercise 02"]
+[Site "Chess Study"]
 [Date "2008.??.??"]
-[Round "11.E02"]
-[White "Theoretical Endgame"]
-[Black "Exercise (1 point)"]
+[Round "11.14"]
+[White "White to move"]
+[Black "Exercise 11-2"]
 [Result "1/2-1/2"]
 [FEN "8/8/3r4/4k3/1B1r4/4K3/8/8 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "11"]
 [Section "Book Exercises"]
-[Topic "Exercise 11-2"]
+[Difficulty "★"]
+[Points "1"]
 
-{ Exercise 11-2 (1 point). White to move. Defend against the double rook threats! }
-1. Bc3
-{ 1 point. Black cannot safely unpin the rook. If the rook moves along the d-file, the bishop stays on the long diagonal (=). }
-1... Rd8 { Attempting to escape. } 2. Bb2
-{ Bishop stays on the long diagonal to hold the draw (=). } 1/2-1/2
+{ EXERCISE 11-2 (1 point)
+Position given as a starting diagram.
+
+White to move and draw.
+Target: Defend against the double rook threats using the pin! }
+1. Bc3 $1
+{ Pinning the d4-rook to the king! (1 point). Black cannot safely unpin. [%csl Gc3,Gd4,Ge5][%cal b4c3,c3e5] }
+1... Rd8 2. Bb2 { Bishop stays on the long diagonal to hold the draw (=). }
+1/2-1/2
 
 
 
-[Event "Exercise 11-3: V. Mikenas -- L. Aronin"]
-[Site "Moscow 1957"]
-[Date "2008.??.??"]
-[Round "11.E03"]
-[White "V. Mikenas -- L. Aronin"]
-[Black "Exercise (1 point)"]
+[Event "The Pin - Exercise 03"]
+[Site "Moscow"]
+[Date "1957.??.??"]
+[Round "11.15"]
+[White "Black to move"]
+[Black "Exercise 11-3"]
 [Result "0-1"]
 [FEN "2r3k1/5ppp/4p3/5q2/8/Pp1Q4/1P4PP/1K1R4 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "11"]
 [Section "Book Exercises"]
-[Topic "Exercise 11-3"]
+[Difficulty "★"]
+[Points "1"]
 
-{ Exercise 11-3 (1 point). Black to move. Find the winning deflection! } 1...
-Rd8
-{ 1 point. Exploiting the pin on the queen along the d-file! White resigned facing back-rank mate. }
-2. Qxf5 { Greedy queen capture. } 2... Rxd1# { Checkmate on the back rank! }
-0-1
+{ EXERCISE 11-3 (1 point)
+Position given as a starting diagram.
+
+Black to move and win.
+Target: Exploit the absolute pin on the enemy queen! }
+1... Rd8 $1
+{ Exploiting the absolute pin on the d3-queen along the d-file! (1 point). [%csl Gd3][%cal c8d8,d8d1] }
+2. Qxf5 { Capturing the queen allows instant mate. } 2... Rxd1#
+{ Checkmate on the back rank! } 0-1
 
 
 
-[Event "Exercise 11-4: L. Kubbel"]
-[Site "Study 1921"]
-[Date "2008.??.??"]
-[Round "11.E04"]
-[White "L. Kubbel"]
-[Black "Exercise (2 points)"]
+[Event "The Pin - Exercise 04"]
+[Site "Chess Study"]
+[Date "1921.??.??"]
+[Round "11.16"]
+[White "White to move"]
+[Black "Exercise 11-4"]
 [Result "1/2-1/2"]
 [FEN "7b/8/8/3k4/3q4/2R5/K2P4/8 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "11"]
 [Section "Book Exercises"]
-[Topic "Exercise 11-4"]
+[Difficulty "★★"]
+[Points "2"]
 
-{ Exercise 11-4 (2 points). White to move. Find the remarkable stalemate defense! }
-1. Rd3 { 2 points. Sacrificing the rook with an absolute pin on the queen! }
-1... Qxd3 { Stalemate! The white king has no legal moves (1/2-1/2). } 1/2-1/2
+{ EXERCISE 11-4 (2 points)
+Position given as a starting diagram.
+
+White to move and draw.
+Target: Find the extraordinary pin and stalemate defense! }
+1. Rd3 $3
+{ Sacrificing the rook with an absolute pin on the black queen! (2 points). [%csl Gd3,Gd4][%cal c3d3,d3d5] }
+1... Qxd3 { Stalemate! The white king has no legal moves! (1/2-1/2) } 1/2-1/2
 
 
 
-[Event "Exercise 11-5: A. Kotov -- M. Botvinnik"]
-[Site "Leningrad 1939"]
-[Date "2008.??.??"]
-[Round "11.E05"]
-[White "A. Kotov -- M. Botvinnik"]
-[Black "Exercise (2 points)"]
+[Event "The Pin - Exercise 05"]
+[Site "Leningrad"]
+[Date "1939.??.??"]
+[Round "11.17"]
+[White "Black to move"]
+[Black "Exercise 11-5"]
 [Result "0-1"]
 [FEN "4r3/1p4pk/2b2pq1/7p/3B1P2/7P/4RQP1/7K b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "11"]
 [Section "Book Exercises"]
-[Topic "Exercise 11-5"]
+[Difficulty "★★"]
+[Points "2"]
 
-{ Exercise 11-5 (2 points). Black to move. Find the combination that wins material! }
-1... Qxg2+ { 2 points. Queen sacrifice deflecting White into an absolute pin! }
-2. Qxg2 Rxe2 { Winning the rook while pinning the queen (-+). } 0-1
+{ EXERCISE 11-5 (2 points)
+Position given as a starting diagram.
+
+Black to move and win.
+Target: Find the combination that wins decisive material via an absolute pin! }
+1... Qxg2+ $1
+{ Queen sacrifice deflecting White into an absolute pin! (2 points). [%cal g6g2] }
+2. Qxg2 Rxe2 $1
+{ Winning the rook while pinning the queen along the 2nd rank! (-+) [%csl Ge2,Gg2][%cal e8e2] }
+0-1
 
 
 
-[Event "Exercise 11-6: A. Troitzky"]
-[Site "Study 1930"]
-[Date "2008.??.??"]
-[Round "11.E06"]
-[White "A. Troitzky"]
-[Black "Exercise (2 points)"]
+[Event "The Pin - Exercise 06"]
+[Site "Chess Study"]
+[Date "1930.??.??"]
+[Round "11.18"]
+[White "White to move"]
+[Black "Exercise 11-6"]
 [Result "1-0"]
 [FEN "3q3k/5p1p/3B4/8/1p6/6Q1/1K6/8 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "11"]
 [Section "Book Exercises"]
-[Topic "Exercise 11-6"]
+[Difficulty "★★"]
+[Points "2"]
 
-{ Exercise 11-6 (2 points). White to move. Set up the cross-pin! } 1. Be5+
-{ Forcing Black pawn forward. } 1... f6 2. Qg5
-{ 2 points. A picturesque cross-pin completely immobilizing the f-pawn and winning the queen (+-). }
+{ EXERCISE 11-6 (2 points)
+Position given as a starting diagram.
+
+White to move and win.
+Target: Set up a picturesque cross-pin! }
+1. Be5+ { Forcing the black pawn forward into the pin. [%cal d6e5] } 1... f6 2.
+Qg5 $3
+{ A picturesque cross-pin! The f6-pawn is doubly pinned and completely helpless! (2 points). (+-) [%csl Gf6][%cal g3g8,e5h8] }
 1-0
 
 
 
-[Event "Exercise 11-7: H. Mattison"]
-[Site "Study 1930"]
-[Date "2008.??.??"]
-[Round "11.E07"]
-[White "H. Mattison"]
-[Black "Exercise (2 points)"]
+[Event "The Pin - Exercise 07"]
+[Site "Chess Study"]
+[Date "1930.??.??"]
+[Round "11.19"]
+[White "White to move"]
+[Black "Exercise 11-7"]
 [Result "1-0"]
 [FEN "8/5B2/6r1/7k/8/3pB2K/8/8 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "11"]
 [Section "Book Exercises"]
-[Topic "Exercise 11-7"]
+[Difficulty "★★"]
+[Points "2"]
 
-{ Exercise 11-7 (2 points). White to move. Put Black in zugzwang without allowing stalemate! }
-1. Bf4 { Blunder allowing stalemate! } ( 1. Kh2
-{ 2 points. A quiet zugzwang waiting move! } 1... d2 2. Bxd2 Kh4 3. Bxg6
-{ White wins cleanly (+-). } ) 1... d2 2. Bxd2 { Stalemate! (1/2-1/2). } 1-0
+{ EXERCISE 11-7 (2 points)
+Position given as a starting diagram.
+
+White to move and win.
+Target: Put Black in zugzwang without allowing stalemate! }
+1. Kh2 $1 { A quiet zugzwang waiting move! (2 points). [%cal h3h2] } ( 1. Bf4
+$2 { Blunder allowing stalemate! } 1... d2 2. Bxd2 { Stalemate! (1/2-1/2). } )
+1... d2 2. Bxd2 Kh4 3. Bxg6 { White wins the pinned rook and the game (+-). }
+1-0
 
 
 
-[Event "Exercise 11-8: C. Van den Berg -- E. Eliskases"]
-[Site "Beverwijk 1959"]
-[Date "2008.??.??"]
-[Round "11.E08"]
-[White "C. Van den Berg -- E. Eliskases"]
-[Black "Exercise (2 points)"]
+[Event "The Pin - Exercise 08"]
+[Site "Beverwijk"]
+[Date "1959.??.??"]
+[Round "11.20"]
+[White "White to move"]
+[Black "Exercise 11-8"]
 [Result "1-0"]
 [FEN "2r5/pp1bkp2/3q1p2/3Pp3/7Q/1B6/P1P3PP/1K3R2 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "11"]
 [Section "Book Exercises"]
-[Topic "Exercise 11-8"]
+[Difficulty "★★"]
+[Points "2"]
 
-{ Exercise 11-8 (2 points). White to move. Exploit the pin on the f6-pawn! } 1.
-Rxf6 { Shattering the defense. } 1... Qxf6 2. d6+
-{ 2 points. Deflection fork exploiting the pin on the diagonal (+-). } 1-0
+{ EXERCISE 11-8 (2 points)
+Position given as a starting diagram.
+
+White to move and win.
+Target: Exploit the pin on the f6-pawn to win the queen! }
+1. Rxf6 $1 { Shattering the defensive barrier! [%cal f1f6] } 1... Qxf6 2. d6+
+$1
+{ Deflection fork exploiting the pin on the d7-bishop to win the queen! (2 points). (+-) [%csl Gd7][%cal d5d6] }
+1-0
 
 
 
-[Event "Exercise 11-9: M. Makogonov -- V. Chekhover"]
-[Site "Tbilisi 1937"]
-[Date "2008.??.??"]
-[Round "11.E09"]
-[White "M. Makogonov -- V. Chekhover"]
-[Black "Exercise (2 points)"]
+[Event "The Pin - Exercise 09"]
+[Site "Tbilisi"]
+[Date "1937.??.??"]
+[Round "11.21"]
+[White "Black to move"]
+[Black "Exercise 11-9"]
 [Result "0-1"]
 [FEN "4r1k1/8/3R1Qpp/2p5/2P1p1q1/P3P3/1P2PK2/8 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "11"]
 [Section "Book Exercises"]
-[Topic "Exercise 11-9"]
+[Difficulty "★★"]
+[Points "2"]
 
-{ Exercise 11-9 (2 points). Black to move. Pin and win White queen! } 1... Rf8
-{ 1 point. Pinning the queen on the f-file. } 2. Rd8 Qh4+
-{ 1 point. Decisive intermediate check before capturing the pinned queen (-+). }
+{ EXERCISE 11-9 (2 points)
+Position given as a starting diagram.
+
+Black to move and win.
+Target: Pin and win the white queen! }
+1... Rf8 $1
+{ Pinning the queen on the f-file! (1 point). [%csl Gf6][%cal e8f8] } 2. Rd8
+Qh4+ $1
+{ Decisive intermediate check exploiting the absolute pin along the 4th rank! (1 point). [%cal g4h4] }
 3. Kg1 Qxf6 { Black captures the queen and wins (-+). } 0-1
 
 
 
-[Event "Exercise 11-10: A. Yusupov -- G. Sax"]
-[Site "Vrbas 1980"]
-[Date "2008.??.??"]
-[Round "11.E10"]
-[White "A. Yusupov -- G. Sax"]
-[Black "Exercise (2 points)"]
+[Event "The Pin - Exercise 10"]
+[Site "Vrbas"]
+[Date "1980.??.??"]
+[Round "11.22"]
+[White "White to move"]
+[Black "Exercise 11-10"]
 [Result "1-0"]
 [FEN "r1b2rk1/pp2ppbp/6p1/q7/1n1PP3/5N2/P1R1BPPP/2BQ1RK1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "11"]
 [Section "Book Exercises"]
-[Topic "Exercise 11-10"]
+[Difficulty "★★"]
+[Points "2"]
 
-{ Exercise 11-10 (2 points). White to move. Pin and trap the black knight! } 1.
-Bd2 { 2 points. Pinning the knight against the queen. } 1... Qa3 ( 1... Qb6 2.
-Rb2 { The knight is completely trapped. } 2... a5 3. a3 Bxd4 4. Rb1
+{ EXERCISE 11-10 (2 points)
+Position given as a starting diagram.
+
+White to move and win.
+Target: Pin and trap the black knight! }
+1. Bd2 $1
+{ Pinning the knight against the queen! (2 points). [%csl Gb4,Ga5][%cal c1d2,d2a5] }
+1... Qa3 ( 1... Qb6 2. Rb2 $1
+{ The knight is completely pinned and trapped (+-). } 2... a5 3. a3 Bxd4 4. Rb1
 { White wins decisive material (+-). } ) 2. Rc3 Qxa2 3. Bc4 Qa5 ( 3... Qb2 4.
 Rb3 { Trapping the queen (+-). } ) 4. Rb3 { Winning the pinned piece (+-). }
 1-0
 
 
 
-[Event "Exercise 11-11: J. Capablanca -- A. Alekhine"]
-[Site "Buenos Aires 1927"]
-[Date "2008.??.??"]
-[Round "11.E11"]
-[White "J. Capablanca -- A. Alekhine"]
-[Black "Exercise (2 points)"]
+[Event "The Pin - Exercise 11"]
+[Site "Buenos Aires"]
+[Date "1927.??.??"]
+[Round "11.23"]
+[White "Black to move"]
+[Black "Exercise 11-11"]
 [Result "0-1"]
 [FEN "r3r1k1/ppp2ppp/3b4/3p1q2/1n1P1N2/1Q2B3/PPP2PPP/2R1R1K1 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "11"]
 [Section "Book Exercises"]
-[Topic "Exercise 11-11"]
+[Difficulty "★★"]
+[Points "2"]
 
-{ Exercise 11-11 (2 points). Black to move. Find the combination exploiting the back rank! }
-1... Nxc2
-{ 2 points. Exploiting the absolute back-rank weakness to win a pawn. } 2. Qxc2
-( 2. Rxc2 Qxf4 { The bishop is pinned due to the back-rank mate! } 3. g3 Qf5
-{ Black remains a pawn ahead with a winning position (-+). } ) 2... Qxc2 3.
-Rxc2 Bxf4 { Black wins a clean piece (-+). } 0-1
+{ EXERCISE 11-11 (2 points)
+Position given as a starting diagram.
+
+Black to move and win.
+Target: Find the combination exploiting the absolute back-rank weakness! }
+1... Nxc2 $1
+{ Exploiting the back-rank mate threat to win a pawn! (2 points). [%cal b4c2] }
+2. Qxc2 ( 2. Rxc2 Qxf4 $1
+{ The e3-bishop is pinned due to the back-rank checkmate threat! [%csl Ge3][%cal e8e1] }
+3. g3 Qf5 { Black remains a pawn ahead with a winning position (-+). } ) 2...
+Qxc2 3. Rxc2 Bxf4 { Black wins a clean piece (-+). } 0-1
 
 
 
-[Event "Exercise 11-12: A. Kotov -- R. Kholmov"]
-[Site "Moscow 1971"]
-[Date "2008.??.??"]
-[Round "11.E12"]
-[White "A. Kotov -- R. Kholmov"]
-[Black "Exercise (2 points)"]
+[Event "The Pin - Exercise 12"]
+[Site "Moscow"]
+[Date "1971.??.??"]
+[Round "11.24"]
+[White "White to move"]
+[Black "Exercise 11-12"]
 [Result "1-0"]
 [FEN "2r3k1/q5pp/4p3/2rp1p2/1p1B1P2/1P1QP3/P1R3PP/6K1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "11"]
 [Section "Book Exercises"]
-[Topic "Exercise 11-12"]
+[Difficulty "★★"]
+[Points "2"]
 
-{ Exercise 11-12 (2 points). White to move. Exploit the pinned rook! } 1. Bxc5
-{ Premature capture. } ( 1. Qb5
-{ 2 points. Beautiful queen sacrifice deflecting the defenders! } 1... Rxb5 (
-1... Rxc2 2. Bxa7 Rxa2 3. Bc5 h6 4. h4
-{ White emerges with decisive material superiority (+-). } ) 2. Rxc8+ Kf7 3.
-Bxa7 { White wins a rook (+-). } ) 1... Rxc5 2. Qd4 Rc7
-{ Black successfully unpins. } 1-0
+{ EXERCISE 11-12 (2 points)
+Position given as a starting diagram.
+
+White to move and win.
+Target: Exploit the pinned rook to win decisive material!
+
+Scoring Guide:
+Maximum score: 21 points.
+19-21 points: Excellent.
+16-18 points: Good.
+11-15 points: Pass mark.
+If you scored less than 11 points, review the theory and retry the exercises. }
+1. Qb5 $1
+{ Beautiful queen offer deflecting the defenders! (2 points). [%cal d3b5] } (
+1. Bxc5 { Premature capture allows Black to unpin. } 1... Rxc5 2. Qd4 Rc7
+{ Black successfully unpins (=). } ) 1... Rxb5 ( 1... Rxc2 2. Bxa7 Rxa2 3. Bc5
+h6 4. h4 { White emerges with decisive material superiority (+-). } ) 2. Rxc8+
+Kf7 3. Bxa7 { White wins a rook (+-). } 1-0
 
 
 
