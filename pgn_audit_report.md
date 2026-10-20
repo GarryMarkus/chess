@@ -520,3 +520,96 @@ The following 19 positions from Chapter 3 are given purely as tactical diagrams 
 - **Automated PGN Linter (`docs/validate_pgn.py`):** **0 issues across all 5 files.**
 - **Move Legality & Board Consistency:** **100% legal under `python-chess`.**
 - **Clean Encoding:** UTF-8 verified, zero replacement glyphs.
+
+
+---
+
+## 🔍 Module 06 Detailed Audit & Editing Report
+
+- **Course:** `yusupov_fundamentals_1` (*Build Up Your Chess 1: The Fundamentals*)
+- **Module:** Module 06: The value of the pieces
+- **Source Chapter:** Chapter 6: The value of the pieces (Book pages 64–73, PDF pages 68–77)
+- **Matching Booklet PDF:** [`Chapter06_The_value_of_the_pieces.pdf`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/chapters/yusupov_fundamentals_1/Chapter06_The_value_of_the_pieces/Chapter06_The_value_of_the_pieces.pdf)
+- **Edited PGN Files:**
+  1. [`chapters/yusupov_fundamentals_1/Chapter06_The_value_of_the_pieces/Chapter06_The_value_of_the_pieces.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/chapters/yusupov_fundamentals_1/Chapter06_The_value_of_the_pieces/Chapter06_The_value_of_the_pieces.pgn)
+  2. [`PGN Database/yusupov_fundamentals_1/Chapter06_The_value_of_the_pieces.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/Chapter06_The_value_of_the_pieces.pgn)
+  3. [`PGN Database/yusupov_fundamentals_1/modules/Chapter06_Theory.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/modules/Chapter06_Theory.pgn)
+  4. [`PGN Database/yusupov_fundamentals_1/modules/Chapter06_Book_Exercises.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/modules/Chapter06_Book_Exercises.pgn)
+  5. [`PGN Database/yusupov_fundamentals_1/modules/Chapter06_Lichess_Exercises.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/modules/Chapter06_Lichess_Exercises.pgn)
+  6. Synchronized master: [`PGN Database/yusupov_fundamentals_1/Complete_Course_All_Chapters.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/Complete_Course_All_Chapters.pgn)
+
+### 1. Games and Exercises Checked
+- **Total games audited:** **44**
+  - **Theory Examples:** 8 (Diagrams 6-1 to 6-8)
+  - **Book Exercises:** 12 (Exercises 6-1 to 6-12)
+  - **Practice Exercises:** 24 (Lichess tactical puzzles 01 to 24)
+
+### 2. Diagram-Only Positions (Rule B)
+- All positions in Chapter 6 are endgame studies, tactical compositions, or game fragments with no opening moves given in the source booklet or book index.
+- Each retains `[SetUp "1"]`, `[FEN "..."]`, and the mandatory starting comment notice:
+  `Position given as a starting diagram.`
+- **Theory Examples:**
+  - Diag 6-1: Bernhard Horwitz study (1880)
+  - Diag 6-2: M. Taimanov vs. G. Lisitsin, Leningrad 1949
+  - Diag 6-3: Mantefel vs. Presnjakov, Penza 1950
+  - Diag 6-4: R. Nezhmetdinov vs. Y. Estrin, Baku 1951
+  - Diag 6-5: Cousigne vs. Black, France 2002
+  - Diag 6-6: J. Nunn vs. Black, Linares 1988
+  - Diag 6-7: M. Petursson vs. J. Nunn, Reykjavik 1990
+  - Diag 6-8: V. Babula vs. M. Kaminski, Lazne Bohdanec 1996
+- **Book Exercises:**
+  - Ex 6-1: S. Kindermann vs. Black, Bundesliga 1996
+  - Ex 6-2: L. Portisch vs. O. Panno, Madrid 1973
+  - Ex 6-3: J. Hodgson vs. A. Yermolinsky, Hastings 1996
+  - Ex 6-4: H. Kmoch vs. L. Prinz, Amsterdam 1940
+  - Ex 6-5: Josef Kling study (1851)
+  - Ex 6-6: Ernest Pogosiants study (1964)
+  - Ex 6-7: Leonid Kubbel study (1935)
+  - Ex 6-8: Filipp Bondarenko study (1940)
+  - Ex 6-9: B. Gulko vs. V. Kupreichik, Kislovodsk 1982
+  - Ex 6-10: L. Ljubojevic vs. Black, Tilburg 1987
+  - Ex 6-11: P. Svidler vs. V. Anand, Dos Hermanas 1999
+  - Ex 6-12: White vs. D. Shapiro, Philadelphia 2002
+- **Lichess Exercises:** Ex L-1 to L-24
+
+### 3. Moves Hidden in Comments & Converted to Playable Variations (Rule A)
+- **Mainline Construction Guarantee:** Fixed parent-node branching so solution moves are unconditionally added as the primary continuation rather than sidelines across all 12 Book Exercises.
+- **Interactive Sidelines Branched into Playable Variations:**
+  - Example 01: `2...Bh7 3.g5#` under `2.g4`.
+  - Example 02: `4...Qxb8 5.Nd7+` and `4...Qa7 5.Rxe8+! Kxe8 6.Rc8+ Ke7 7.Nc6+` under `4.Rb8!`.
+  - Example 03: Full defense trees branched: `2...Kh6 3.Qh7+ Kg5 4.Qh4#`; `2...Kh5 3.Qh7+ Kg4 (3...Qh6 4.Qf5+ Qg5 5.Qh3#) 4.Be2+ Kg5 (4...Kxg3 5.Qh2#) 5.Qh5#`; and `2...Qh6+ 3.Kg2 c5 4.Qf5#`.
+  - Example 04: Resignation branches `5...Bg5 6.Ne7+` and `5...Rg6 6.Ne7+`.
+  - Example 05: Opening alternative `1...Rh6+ 2.Kg5 Ree6! -+` and White waiting sideline `2.Kh4 Rh6+ 3.Kg4 Reg6+ 4.Kf4 Rf6 -+`.
+  - Example 06: Resignation refutation `30.Qxg3+ Rg4 -+`.
+  - Example 07: `1...b5 2.e5! fxe5 3.Nxe5! bxc4 4.Nh5+ gxh5 5.Qf7+ +-`; `3...Rxe5 4.Rxe5 Qxe5 5.Ne6+ Kh6 6.Qf8+ Kh5 7.Be2+ Qxe2 8.Nf4+ +-`; `3...Bg5 4.Nf7! Rxf7 5.Nh5+ Kh6 6.Qxf7 Rxe1 7.Rxe1 gxh5 8.Bd3 Be3+ 9.Rxe3 dxe3 10.Qxh7+ Kg5 11.Qg7+ Kh4 12.g3+ Kh3 13.Bf1#`; `4...Qc6 5.Nxd8 +-`; and `4...Qc7 5.Nh5+ gxh5 6.Qf6+ +-`.
+  - Example 08: `1...Rxe1 2.Bxg7 Kxg7 3.Qc3+ +-` and `1...Qg6 2.Bf5 Qc6 3.Bh7#`.
+  - Book Exercise 02: `1.b4 Nc6 2.Nxh6! +-`; `2...Rff8 3.Nxe6+ +-`; and `2...fxg5 3.Bxg5+ +-`.
+  - Book Exercise 03: Resignation refutations `2.dxe5 Rd7+ 3.Ke1 Qxc3+ 4.Kf2 Rd2+ 5.Kg3 Qxe5+ 6.Qf4 Qxf4+ 7.exf4 hxg6 -+`; `2.Rag1 Nxf3+ 3.Kd1 Nxg1 -+`; `2.Rxf6 Nxf3+ 3.Kd1 Qxc3 -+`; and opening sidelines `1...Ne7` and `1...Na5`.
+  - Book Exercise 04: Resignation branches `1...Rxf7 2.Nxe6+ +-`; `1...Kg8 2.Nxe6 +-`; and `1...Kh6 2.Rxh7+ Kxg5 3.h4+` leading to `3...Kf6 4.Rf1#`, `3...Kg4 4.Be2+ Rf3 (4...Kg3 5.Ne4#) 5.Bxf3+ Kf5 6.Rf7+ Qf6 7.g4#`, and `3...Kf5 4.Rf1+ Kg4 5.Be2+ Rf3 6.Bxf3+ Kf5 7.Be2#`.
+  - Book Exercise 05: `1...Kg3 2.Qg2#`.
+  - Book Exercise 06: `1...Be8 2.c3#` and `2...Ke4 3.Nc5+ +-`.
+  - Book Exercise 07: `2.Qxh8?! Kxa7 3.Qxh5 Qxd3 4.Qa5+ Kb7 5.Qb4+ Ka6 6.Qxf4 c5 =`.
+  - Book Exercise 08: `1.Qc3+ Qc2 2.Qe3+ Kb2 =` and `1.Qxb1+ Kxb1 2.Nd2+ Kc2 3.Nxb3 Kxb3 4.Kf2 Kc4 5.Kf3 Kd5 6.Kg4 Ke6 7.Kxh4 Kf7 =`.
+  - Book Exercise 09: `1...Qh1+ 2.Qf1` and `2.Qc5 Ne5 3.Qxe5 Qh1+ -+`.
+  - Book Exercise 10: Resignation continuation `2.Kd3 c5 3.N2f3 Qd6 -+`.
+  - Book Exercise 11: `1...Nd5+ 2.Kd6 Kg7 3.Kxd5 Kxh7 4.Ke6 +-`.
+  - Book Exercise 12: `1...Ra6 2.Nb4 Ra5 3.cxd7 +-` and `4...Rxf4 5.Qc7+ +-`.
+- **Naked Moves Purged:** Removed all move notations from root comments, pass-mark rubrics, and explanatory notes.
+
+### 4. Theory Added & Self-Contained Pedagogy (Rules C & D)
+- **Theoretical Fundamentals:** Integrated comprehensive instructional introductions:
+  - Nominal piece values: Pawn = 1, Knight = Bishop = 3, Rook = 4.5, Queen = 9.
+  - Lisitsin's 5 factors influencing relative piece strength: central position, safety, activity, coordination, and mobility.
+  - Four material imbalance rules: Queen vs. Two Rooks (Tarrasch rule), Rook + minor piece + passed pawn vs. Queen, Three Pawns vs. Minor Piece, and Two Minor Pieces vs. Rook + Pawns.
+- **End-of-Game Takeaways:** Added memorable takeaways at the conclusion of every theory example.
+- **Visual Board Annotations:** Standardized visual arrows (`%cal`) and highlights (`%csl`).
+
+### 5. Clean Text & Tone (Rule E)
+- Purged all instances of author name from headers: replaced with `"White"` or `"Black"` across Diag 6-5, Diag 6-6, Ex 6-1, Ex 6-10, and Ex 6-12.
+- Removed all forbidden `[Chapter]` and `[Exercise]` headers.
+- Standardized event headers to `[Event "The Value of the Pieces - ..."]`.
+
+### 6. Validation Sign-Off
+- **Automated PGN Linter (`docs/validate_pgn.py`):** **0 issues across all 5 files.**
+- **Move Legality & Board Consistency:** **100% legal under `python-chess`.**
+- **Clean Encoding:** UTF-8 verified, zero replacement glyphs.

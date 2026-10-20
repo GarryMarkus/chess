@@ -1,61 +1,61 @@
-[Event "Chapter 06: The Value of the Pieces - Relative Strength"]
+[Event "The Value of the Pieces - Example 01"]
 [Site "Study"]
 [Date "1880.??.??"]
 [Round "6.01"]
-[White "B.Horwitz"]
+[White "Bernhard Horwitz"]
 [Black "Study"]
 [Result "1-0"]
 [FEN "6b1/5p2/2B2K2/7k/8/6P1/8/8 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "6"]
 [Section "Theory"]
-[Topic "Relative strength of the pieces"]
+[Topic "Relative strength & dominating passive pieces"]
 
-{ CHAPTER 06: THE VALUE OF THE PIECES
+{ Position given as a starting diagram.
 
-THEORY CONCEPT: RELATIVE STRENGTH & PIECE MOBILITY
+Relative strength of the pieces: Bernhard Horwitz study (1880).
 
-Usually the relative value of the pieces is expressed as a number of pawns:
-1 knight = 1 bishop = 3 pawns; 1 rook = 4.5 pawns; 1 queen = 3 minor pieces = 2 rooks = 9 pawns.
-
-However, the value of the pieces is not an absolute and constant number. White wins here because Black's pieces are very badly placed. Black's bishop on g8 is completely entombed by its own pawn and king. [%csl Gf6,Gc6,Rg8,Rf7][%cal c6f3,g3g4] }
+Usually the relative value of the pieces is expressed as a number of pawns: 1 knight = 1 bishop = 3 pawns; 1 rook = 4.5 pawns; 1 queen = 3 minor pieces = 2 rooks = 9 pawns. However, the value of the pieces is not an absolute, constant number. When an opponent's piece is deprived of mobility, its nominal value drops drastically. Here, Black's bishop on g8 is completely entombed by its own pawn and king. [%csl Gf6,Gc6,Rg8,Rf7][%cal c6f3,g3g4] }
 1. Bf3+
 { Checking the king and driving it to the edge. [%csl Rf3,Rh5][%cal f3h5] }
 1... Kh6 { Forced retreat. [%csl Yh6] } 2. g4
-{ Sealing off the escape squares. [%csl Gg4] } 2... Bh7
-{ If Black tries to free the bishop. [%csl Yh7] } ( 2... Kh7
-{ Black avoids the immediate mate. [%csl Yh7] } 3. g5
-{ Restricting the king further. [%csl Gg5] } 3... Kh8
+{ Sealing off the escape squares. [%csl Gg4] } 2... Kh7
+{ Black avoids the immediate mate. [%csl Yh7] } ( 2... Bh7
+{ If Black tries to free the bishop. [%csl Yh7] } 3. g5# $1
+{ Checkmate! The pawn delivers mate while the king is entombed. [%csl Rg5,Rh6] }
+) 3. g5 { Restricting the king further. [%csl Gg5] } 3... Kh8
 { Forced back to the corner. [%csl Yh8] } 4. Be4
 { Dominating the diagonal. [%csl Ge4] } 4... Bh7
 { Only move to avoid being won immediately. [%csl Yh7] } 5. Bxh7
 { Liquidating into a winning pawn ending. [%csl Gh7] } 5... Kxh7
 { Forced recapture. [%csl Yh7] } 6. Kxf7
 { Winning the f7-pawn with opposition. [%csl Gf7] } 6... Kh8 7. Kg6 Kg8 8. Kh6
-Kh8 9. g6 { White's pawn promotes decisively. 1-0 [%csl Gg6] } ) 3. g5# $1
-{ Checkmate! The pawn delivers mate while the king is entombed. [%csl Rg5,Rh6] }
+Kh8 9. g6
+{ White's pawn promotes decisively.
+
+Takeaway: A piece with zero legal moves has virtually zero practical value. Coordinate your active forces to entomb passive enemy pieces and convert into a won endgame. [%csl Gg6] }
 1-0
 
 
 
-[Event "USSR Ch semifinal"]
+[Event "The Value of the Pieces - Example 02"]
 [Site "Leningrad"]
 [Date "1949.??.??"]
 [Round "6.02"]
-[White "M.Taimanov"]
-[Black "G.Lisitsin"]
+[White "Mark Taimanov"]
+[Black "Georgy Lisitsin"]
 [Result "1-0"]
 [FEN "n1r1n1k1/1pr1q1pp/p3p3/P1NpNp2/3P1P2/1QR1P3/1P3P1P/2R3K1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "6"]
 [Section "Theory"]
 [Topic "Active positioning of pieces"]
 
-{ White uses the active positioning of his pieces for a startling combination.
+{ Position given as a starting diagram.
 
-Lisitsin's factors in action: central position, activity, coordination, and mobility! [%csl Gc5,Ge5,Gc3,Gc1][%cal c5b7,b3b7] }
+Active positioning of pieces: M. Taimanov vs. G. Lisitsin, Leningrad 1949.
+
+White uses the superior activity and coordination of his pieces to launch a startling combination. Lisitsin's five factors in action: central position, activity, coordination, safety, and mobility. [%csl Gc5,Ge5,Gc3,Gc1][%cal c5b7,b3b7] }
 1. Nxb7 $3
 { Brilliant pawn strike destroying Black's defensive barrier. [%csl Gb7] } 1...
 Rxb7 { Recapturing the knight. [%csl Yb7] } 2. Qxb7 $1
@@ -63,478 +63,602 @@ Rxb7 { Recapturing the knight. [%csl Yb7] } 2. Qxb7 $1
 Qxb7 { Forced. [%csl Yb7] } 3. Rxc8 { Capturing the first rook. [%csl Gc8] }
 3... Kf8 { Black's king steps up. [%csl Yf8] } 4. Rb8 $1
 { After this strong move, Black can no longer defend his knights. [%csl Gb8] }
-4... Qxb8 { If Black captures the rook with the queen: [%csl Yb8] } ( 4... Qa7
-{ If Black retreats the queen to a7: [%csl Ya7] } 5. Rxe8+
+4... Qe7 { Black tries to hold on. [%csl Ye7] } ( 4... Qxb8
+{ If Black captures the rook: } 5. Nd7+
+{ White forks king and queen, winning easily (+-). [%csl Gd7,Yf8,Yb8][%cal d7f8,d7b8] }
+) ( 4... Qa7 { If Black retreats the queen to a7: } 5. Rxe8+
 { Decisive rook sacrifice. [%csl Ge8] } 5... Kxe8 6. Rc8+ Ke7 7. Nc6+
-{ Forking king and queen. [%csl Gc6,Ye7,Ya7] } ) ( 4... Qe7
-{ Black tries to hold on. [%csl Ye7] } 5. Rxa8
+{ Forking king and queen (+-). [%csl Gc6,Ye7,Ya7] } ) 5. Rxa8
 { Winning the knight. [%csl Ga8] } 5... g6 6. Rcc8
 { Both white rooks dominate the 8th rank. [%csl Gc8,Ga8] } 6... Kg7 7. Rxe8
 { Decisive material advantage. [%csl Ge8] } 7... Qc7 8. Rec8 Qb7 9. Rab8 Qa7
 10. Rh8 Qe7 11. Rbg8+ Kh6 12. Rxg6+ Kh5 13. Rg3 Kh4 14. Nf3+ Kh5 15. Rhg8
-{ 1-0 Black resigns. } ) 5. Nd7+
-{ White forks king and queen, winning easily. [%csl Gd7,Yf8,Yb8][%cal d7f8,d7b8] }
+{ Black resigned.
+
+Takeaway: A nominal queen sacrifice is completely justified when the opponent's pieces are uncoordinated and passive, allowing your remaining forces to seize open files and penetrate decisively. [%csl Gg8] }
 1-0
 
 
 
-[Event "Penza 1950"]
+[Event "The Value of the Pieces - Example 03"]
 [Site "Penza"]
 [Date "1950.??.??"]
 [Round "6.03"]
 [White "Mantefel"]
 [Black "Presnjakov"]
 [Result "1-0"]
-[FEN "8/pp6/2p2q2/6k1/3bQ2p/3B4/PP4PP/7K w - - 0 1"]
+[FEN "8/pp6/2p2q2/6k1/3bQ2p/3B4/PPP3PP/7K w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "6"]
 [Section "Theory"]
 [Topic "Exploiting uncoordinated pieces"]
 
-{ Black resigned because he could not simultaneously ward off the mate threat and protect his bishop. [%csl Ge4,Gd3,Yg5,Yd4][%cal g2g3] }
-1. g3 $1 { Shattering the defensive barrier. [%csl Gg3] } 1... hxg3
+{ Position given as a starting diagram.
+
+Exploiting uncoordinated pieces: Mantefel vs. Presnjakov, Penza 1950.
+
+Black resigned because he could not simultaneously ward off the checkmating attack and protect his loose bishop. [%csl Ge4,Gd3,Yg5,Yd4][%cal g2g3] }
+1. g3 $1 { Shattering Black's kingside shelter. [%csl Gg3] } 1... hxg3
 { Forced capture. [%csl Yg3] } 2. hxg3 $1
-{ Recapturing with lethal threats. Black resigned. [%csl Gg3] } 2... Kh6
-{ Variation a [%csl Yh6] } ( 2... Kh5 { Variation b [%csl Yh5] } 3. Qh7+ Qh6
-{ Defense with queen. } ( 3... Kg4 4. Be2+ Kxg3 { King captures pawn. } ( 4...
-Kg5 5. Qh5# $1 { Checkmate! [%csl Gh5] } ) 5. Qh2# { Checkmate! } ) 4. Qf5+ Qg5
-5. Qh3+ { Checkmate! } ) ( 2... Qh6+ { Variation c [%csl Yh6] } 3. Kg2 c5 4.
-Qf5# $1 { Checkmate! [%csl Gf5] } ) 3. Qh7+ { [%csl Gh7] } 3... Kg5 4. Qh4# $1
-{ Checkmate! [%csl Gh4] } 1-0
+{ Recapturing with lethal threats. Black resigned.
+
+Takeaway: Even when material is nominally equal, coordinating your queen and bishop against an exposed enemy king creates multiple simultaneous threats that cannot be parried. [%csl Gg3] }
+2... Kh6 { Variation a [%csl Yh6] } ( 2... Kh5 { Variation b [%csl Yh5] } 3.
+Qh7+ Qh6 { Defense with queen. } ( 3... Kg4 4. Be2+ Kxg3
+{ King captures pawn. } ( 4... Kg5 5. Qh5# $1 { Checkmate! [%csl Gh5] } ) 5.
+Qh2# { Checkmate! } ) 4. Qf5+ Qg5 5. Qh3+ { Checkmate! } ) ( 2... Qh6+
+{ Variation c [%csl Yh6] } 3. Kg2 c5 4. Qf5# $1 { Checkmate! [%csl Gf5] } ) 3.
+Qh7+ { [%csl Gh7] } 3... Kg5 4. Qh4# $1 { Checkmate! [%csl Gh4] } 1-0
 
 
 
-[Event "USSR Ch semifinal"]
+[Event "The Value of the Pieces - Example 04"]
 [Site "Baku"]
 [Date "1951.??.??"]
 [Round "6.04"]
-[White "R.Nezhmetdinov"]
-[Black "Y.Estrin"]
+[White "Rashid Nezhmetdinov"]
+[Black "Yakov Estrin"]
 [Result "1-0"]
 [FEN "4r1k1/4bpp1/1r2qn1p/p4N2/1pp1PQ2/1P3N1P/P4PP1/R3R1K1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "6"]
 [Section "Theory"]
 [Topic "Mobility of pieces"]
 
-{ White wins by an elegant combination made possible by the mobility of the knight on f3. [%csl Gf3,Gf5,Gf4][%cal f5g7,f3d4] }
+{ Position given as a starting diagram.
+
+Mobility of pieces: R. Nezhmetdinov vs. Y. Estrin, Baku 1951.
+
+White wins by an elegant combination made possible by the superior mobility of the knight on f3. [%csl Gf3,Gf5,Gf4][%cal f5g7,f3d4] }
 1. Nxg7 $1 { Sacrificing on g7 to drag Black's king forward. [%csl Gg7] } 1...
 Kxg7 { Forced recapture. [%csl Yg7] } 2. Nd4 $1
 { Leaping to d4 with tempo on Black's queen! [%csl Gd4,Ye6][%cal d4e6] } 2...
 Qc8 { Queen retreats. [%csl Yc8] } 3. Nf5+
 { Checking from f5! [%csl Gf5,Yg7][%cal f5g7] } 3... Kg8 4. Qg3+
 { Queen enters the attack with crushing force. [%csl Gg3] } 4... Ng4 5. Qxg4+
-$1 { Winning the piece back with decisive royal fork threats. [%csl Gg4] } 5...
-Bg5 { Interposing the bishop. } ( 5... Rg6 { Interposing the rook. } 6. Nxe7+
-{ Forking king and queen winning decisive material (+-). [%csl Ge7,Yg8,Yc8][%cal e7g8,e7c8] }
+$1
+{ Winning the piece back with decisive royal fork threats. Black resigned.
+
+Takeaway: Knight mobility is notorious for causing sudden defensive collapses. A well-timed knight leap can gain multiple tempi and shatter the enemy king's shelter. [%csl Gg4] }
+5... Bg5 { Interposing the bishop. } ( 5... Rg6 { Interposing the rook. } 6.
+Nxe7+
+{ Forking king and queen, winning decisive material (+-). [%csl Ge7,Yg8,Yc8][%cal e7g8,e7c8] }
 ) 6. Ne7+
-{ Forking king and queen winning decisive material (+-). [%csl Ge7,Yg8,Yc8][%cal e7g8,e7c8] }
+{ Forking king and queen, winning decisive material (+-). [%csl Ge7,Yg8,Yc8][%cal e7g8,e7c8] }
 1-0
 
 
 
-[Event "France"]
+[Event "The Value of the Pieces - Example 05"]
 [Site "France"]
 [Date "2002.??.??"]
 [Round "6.05"]
 [White "Cousigne"]
-[Black "A.Yusupov"]
+[Black "Black"]
 [Result "0-1"]
 [FEN "8/4r1k1/6r1/5Q1K/4p3/4P3/8/8 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "6"]
 [Section "Theory"]
 [Topic "Queen against two rooks"]
 
-{ UNEVEN MATERIAL DISTRIBUTION: QUEEN AGAINST TWO ROOKS
+{ Position given as a starting diagram.
 
-Tarrasch: 'The queen is generally not as strong as two rooks... Because two rooks can attack the same square twice, they are superior to the queen.'
+Uneven material distribution: Queen against two rooks.
 
-Normally such endings should be drawn by perpetual check, but here White's pieces are unfavourably placed and White loses the queen. [%csl Ge7,Gg6,Yh5,Yf5][%cal e7e6] }
-1... Rh6+ { Alternative line winning in similar fashion. } ( 1... Ree6 $1
-{ Cutting off the king and preparing a lethal rook battery. [%csl Ge6] } 2. Kh4
-{ If White tries a waiting move: } ( 2. Qd5 { White attacks the rook. } 2...
-Rh6+ 3. Kg4 Reg6+ 4. Kf4 Rh4+ 5. Kf5 Rh5+
+The queen is generally not as strong as two rooks because two rooks can attack the same point twice. Normally such endings should be drawn by perpetual check, but here White's pieces are unfavourably placed and White loses the queen. [%csl Ge7,Gg6,Yh5,Yf5][%cal e7e6] }
+1... Ree6 $1
+{ Cutting off the king and preparing a lethal rook battery. [%csl Ge6] } ( 1...
+Rh6+ { Alternative line winning in similar fashion. } 2. Kg5 Ree6
+{ Black dominates and wins (-+). } ) 2. Qd5 { White attacks the rook. } ( 2.
+Kh4 { If White tries a waiting move: } 2... Rh6+ 3. Kg4 Reg6+ 4. Kf4 Rf6
+{ Pinning and winning the queen (-+). } ) 2... Rh6+ 3. Kg4 Reg6+ 4. Kf4 Rh4+ 5.
+Kf5 Rh5+
 { Double attack winning the queen on d5. [%csl Gh5,Yf5,Yd5][%cal h5f5,h5d5] }
-6. Kf4 Rxd5 { 0-1 Black wins. } ) 2... Rh6+ 3. Kg4 Reg6+ 4. Kf4 Rf6
-{ Pinning and winning the queen (-+). } ) 2. Kg5 Ree6
-{ Black dominates and wins (-+). } 0-1
+6. Kf4 Rxd5
+{ White resigned.
+
+Takeaway: Two rooks coordinate with devastating geometric power when they seize open files and corner the enemy king. [%csl Gd5] }
+0-1
 
 
 
-[Event "Linares"]
+[Event "The Value of the Pieces - Example 06"]
 [Site "Linares"]
 [Date "1988.??.??"]
 [Round "6.06"]
-[White "J.Nunn"]
-[Black "A.Yusupov"]
+[White "John Nunn"]
+[Black "Black"]
 [Result "0-1"]
 [FEN "8/5pp1/4n1k1/5r1p/8/3Q4/5P1K/8 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "6"]
 [Section "Theory"]
 [Topic "Rook + minor piece vs queen"]
 
-{ A rook, minor piece and passed pawn on the 6th (3rd) rank are superior to the queen. [%csl Ge6,Gf5,Yf2][%cal e6g5] }
+{ Position given as a starting diagram.
+
+Rook and minor piece vs. queen: J. Nunn vs. Black, Linares 1988.
+
+A rook, minor piece and passed pawn on the 6th (3rd) rank are superior to the queen. If play is concentrated on a single wing, a rook and minor piece can overpower a defending queen. [%csl Ge6,Gf5,Yf2][%cal e6g5] }
 1... Ng5 { Black redeploys knight to hunt down the f2-pawn. } 2. Kg3 Nf3 3. Qe4
 Ne5 4. Qc2 Ng4 5. f3 Ne5 6. f4 Ng4 7. Qd3 Nh6 8. Qd6+ Kh7 9. Qd3 g6 10. Qd7 Ng4
 11. Qa7 Kg7 12. Qd4+ Nf6 13. Qb2 Kh7 14. Qb7 Nd5 15. Qa7 Nxf4 16. Qd7 Ne6 17.
 Qb7 Rf4 18. Qb5 h4+ 19. Kh3 g5 20. Qb7 Nf8 21. Qd5 Kh6 22. Qd6+ Ng6 23. Qd2 g4+
 24. Kg2 Kh5 25. Qd5+ f5 26. Qd7 h3+ 27. Kg1 g3 28. Qh7+ Kg5 29. Qxh3 Nh4
-{ White resigned. } 30. Qxg3+ Rg4 { Pinning and winning the queen (-+). } 0-1
+{ White resigned in view of queen capture leading to pin and win. } 30. Qxg3+
+Rg4
+{ Pinning and winning the queen (-+).
+
+Takeaway: Methodical piece coordination between a rook and minor piece can gradually corner a solitary queen and create decisive passed pawns. }
+0-1
 
 
 
-[Event "Reykjavik"]
+[Event "The Value of the Pieces - Example 07"]
 [Site "Reykjavik"]
 [Date "1990.??.??"]
 [Round "6.07"]
-[White "M.Petursson"]
-[Black "J.Nunn"]
+[White "Margeir Petursson"]
+[Black "John Nunn"]
 [Result "1-0"]
 [FEN "2bbr3/6kp/1p1q1pp1/r1p5/2BpPN2/3N4/2Q3PP/4RRK1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "6"]
 [Section "Theory"]
-[Topic "Attack on the kingside"]
+[Topic "Three pawns vs minor piece"]
 
-{ The correct plan here is an attack on the kingside. [%csl Gc4,Gf4,Gf1][%cal c2f2] }
-1. Qf2 $1 { Organizing the assault on the f-file. [%csl Gf2] } 1... b5
-{ Counterattack on queenside arrives too late. } ( 1... Ra7
-{ Black prepares defense along the 7th rank. } 2. e5 $1
-{ Pawn break! [%csl Ge5] } 2... fxe5 3. Nxe5 $1
-{ Central knight jump. [%csl Ge5] } 3... Rxe5 { Exchanging rooks. } ( 3... Bg5
-{ Bishop sortie. } 4. Nf7 Rxf7 5. Nh5+ Kh6 6. Qxf7 Rxe1 7. Rxe1 gxh5 8. Bd3
-Be3+ 9. Rxe3 dxe3 10. Qxh7+ Kg5 11. Qg7+ Kh4 12. g3+ Kh3 13. Bf1#
-{ Checkmate! } ) ( 3... Rae7 4. Nf7 $1 { Forking queen and rook. [%csl Gf7] }
-4... Qc6 ( 4... Qc7 5. Nh5+ gxh5 6. Qf6+ { Decisive advantage (+-). } ) ( 4...
-Rxf7 { Black gives up the exchange. } 5. Rxe8 { 1-0 Black resigns. } ) 5. Nxd8
-{ White wins material (+-). } ) 4. Rxe5 Qxe5 5. Ne6+ Kh6 6. Qf8+ Kh5 7. Be2+
-Qxe2 8. Nf4+ { Winning the queen (+-). } ) 2. e5 fxe5 3. Nxe5 bxc4 4. Nh5+ gxh5
-5. Qf7+ { White wins (+-). } 1-0
+{ Position given as a starting diagram.
+
+Three pawns vs. minor piece: M. Petursson vs. J. Nunn, Reykjavik 1990.
+
+In the middlegame, three pawns are normally weaker than a bishop or knight because the attacking side has an extra active piece. White organizes an energetic assault on the kingside before Black's pawns can advance. [%csl Gc4,Gf4,Gf1][%cal c2f2] }
+1. Qf2 $1 { Organizing the assault on the f-file. [%csl Gf2] } 1... Ra7
+{ Black prepares defense along the 7th rank. } ( 1... b5
+{ Counterattack on queenside arrives too late. } 2. e5 fxe5 3. Nxe5 bxc4 4.
+Nh5+ gxh5 5. Qf7+ { White wins (+-). } ) 2. e5 $1 { Pawn break! [%csl Ge5] }
+2... fxe5 3. Nxe5 $1 { Central knight jump. [%csl Ge5] } 3... Rae7 ( 3... Rxe5
+{ Exchanging rooks. } 4. Rxe5 Qxe5 5. Ne6+ Kh6 6. Qf8+ Kh5 7. Be2+ Qxe2 8. Nf4+
+{ Winning the queen (+-). } ) ( 3... Bg5 { Bishop sortie. } 4. Nf7 Rxf7 5. Nh5+
+Kh6 6. Qxf7 Rxe1 7. Rxe1 gxh5 8. Bd3 Be3+ 9. Rxe3 dxe3 10. Qxh7+ Kg5 11. Qg7+
+Kh4 12. g3+ Kh3 13. Bf1# { Checkmate! } ) 4. Nf7 $1
+{ Forking queen and rook. [%csl Gf7] } 4... Rxf7
+{ Black gives up the exchange. } ( 4... Qc6 5. Nxd8
+{ White wins material (+-). } ) ( 4... Qc7 5. Nh5+ gxh5 6. Qf6+
+{ Decisive advantage (+-). } ) 5. Rxe8
+{ Black resigned.
+
+Takeaway: The race between a minor piece and three pawns hinges on tempo. Dynamic piece activity routinely triumphs over static pawn majorities. [%csl Ge8] }
+1-0
 
 
 
-[Event "Lazne Bohdanec"]
+[Event "The Value of the Pieces - Example 08"]
 [Site "Lazne Bohdanec"]
 [Date "1996.??.??"]
 [Round "6.08"]
-[White "V.Babula"]
-[Black "M.Kaminski"]
+[White "Vlastimil Babula"]
+[Black "Marek Kaminski"]
 [Result "1-0"]
 [FEN "4rrk1/ppp2pq1/7p/2P3p1/8/P4PPB/2QB2KP/4R3 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "6"]
 [Section "Theory"]
 [Topic "Two minor pieces vs rook and pawns"]
 
-{ The black castled position is too open. White organizes a rapid attack. [%csl Gc2,Gd2,Gh3][%cal d2c3] }
-1. Bc3 { Centralizing the bishop with tempo. [%csl Gc3] } 1... Rxe1
-{ Exchanging rooks. } ( 1... Qg6 2. Bf5 Qc6 3. Bh7# { Checkmate! } ) ( 1... f6
-{ Closing the diagonal. } 2. Be6+ { Infiltration check. [%csl Ge6] } 2... Kh8
-3. Qf5 { Targeting the f6 pawn. [%csl Gf5] } 3... c6 4. Rd1
+{ Position given as a starting diagram.
+
+Two minor pieces vs. rook and pawns: V. Babula vs. M. Kaminski, Lazne Bohdanec 1996.
+
+In the middlegame, two minor pieces are often stronger than a rook and two pawns because they can coordinate to attack key weaknesses and organize a rapid assault against an exposed king. [%csl Gc2,Gd2,Gh3][%cal d2c3] }
+1. Bc3 { Centralizing the bishop with tempo. [%csl Gc3] } 1... f6
+{ Closing the diagonal. } ( 1... Rxe1 { Exchanging rooks. } 2. Bxg7 Kxg7 3.
+Qc3+ { White has a clear advantage (+-). } ) ( 1... Qg6 2. Bf5 Qc6 3. Bh7#
+{ Checkmate! } ) 2. Be6+ { Infiltration check. [%csl Ge6] } 2... Kh8 3. Qf5
+{ Targeting the f6 pawn. [%csl Gf5] } 3... c6 4. Rd1
 { Bringing the rook to the open file. [%csl Gd1] } 4... Re7 5. Rd6 $1
 { Dominating the 6th rank. [%csl Gd6] } 5... h5 6. Bc4
-{ 1-0 Black cannot defend the f6-pawn. } ) 2. Bxg7 Kxg7 3. Qc3+
-{ White has a clear advantage (+-). } 1-0
+{ Black resigned. The f6-pawn cannot be defended.
+
+Takeaway: Two active minor pieces controlling key diagonals and central outposts can overpower a passive rook. [%csl Gc4] }
+1-0
 
 
 
-[Event "Bundesliga"]
+[Event "The Value of the Pieces - Book Exercise 01"]
 [Site "Germany"]
 [Date "1996.??.??"]
 [Round "6.09"]
-[White "S.Kindermann"]
-[Black "A.Yusupov"]
+[White "Stefan Kindermann"]
+[Black "Black"]
 [Result "1/2-1/2"]
 [FEN "8/4bkp1/8/2r2p2/Kp4p1/1P1Q4/8/8 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "6"]
-[Section "Exercises"]
-[Exercise "6-1"]
-[Difficulty "**"]
+[Section "Book Exercises"]
+[Topic "Stalemate defense"]
+[Difficulty "★★"]
+[Points "2 points"]
 
-{ Ex. 6-1: White to move and save the game. [%csl Gd3][%cal d3f5] } 1. Qxf5+ $3
-{ (2 points) Brilliant stalemate sacrifice! [%csl Rf5][%cal d3f5] } 1... Rxf5
-{ 1/2-1/2 Stalemate! White has no legal moves. [%csl Ra4] } 1/2-1/2
+{ Position given as a starting diagram.
+
+White to move and draw.
+
+Difficulty: ★★ | Pass Mark: 2 points
+Topic: Stalemate defense.
+
+Black has a large material advantage, but White can execute a brilliant saving resource. [%csl Gd3][%cal d3f5] }
+1. Qxf5+ $3 { 2 points! Brilliant stalemate sacrifice! [%csl Rf5][%cal d3f5] }
+1... Rxf5 { Stalemate! White has no legal moves. [%csl Ra4] } 1/2-1/2
 
 
 
-[Event "Madrid"]
+[Event "The Value of the Pieces - Book Exercise 02"]
 [Site "Madrid"]
 [Date "1973.??.??"]
 [Round "6.10"]
-[White "L.Portisch"]
-[Black "O.Panno"]
+[White "Lajos Portisch"]
+[Black "Oscar Panno"]
 [Result "1-0"]
 [FEN "2r5/p3qrk1/4pp1p/np1p2p1/2pP2NP/1PP2NP1/P4P2/R1BQ2K1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "6"]
-[Section "Exercises"]
-[Exercise "6-2"]
-[Difficulty "**"]
+[Section "Book Exercises"]
+[Topic "Tactical breakthrough against uncoordinated pieces"]
+[Difficulty "★★"]
+[Points "2 points"]
 
-{ Ex. 6-2: White to move and win material. [%csl Gg4,Gf3][%cal g4h6] } 1. b4
-{ Equally good way to play. } ( 1. Nxh6 $1 { Shattering Black's pawn shield. }
-1... Kxh6 2. Nxg5 $1 ( 2. Nxg5 $1 fxg5 3. Bxg5+ { White wins (+-). } ) ( 2.
-Nxg5 { (2 points) Winning back material with decisive advantage. } 2... Kg7 3.
-Nxf7 Qxf7 4. b4 Nb7 5. Bf4 a5 6. bxa5 Ra8 7. a4 bxa4 8. Rxa4 Rxa5 9. Rb4 Ra8
-10. Rb6 Nd8 11. Qb1 Ra7 12. Kg2 Rb7 13. Rxb7 Nxb7 14. Qb6 Qd7 15. Qc7
-{ 1-0 The exchange of queens leaves the knight marooned on b7. } ) 2... Rff8 3.
-Nxe6+ { White has a decisive advantage (+-). } ) 1... Nc6 2. Nxh6
-{ White wins (+-). } 1-0
+{ Position given as a starting diagram.
+
+White to move and win.
+
+Difficulty: ★★ | Pass Mark: 2 points
+Topic: Tactical breakthrough against uncoordinated pieces.
+
+Black's king is vulnerable and his knights lack coordination. Find the winning breakthrough! [%csl Gg4,Gf3][%cal g4h6] }
+1. Nxh6 $1 { Shattering Black's pawn shield. } ( 1. b4
+{ Equally good way to play. } 1... Nc6 2. Nxh6 { White wins (+-). } ) 1... Kxh6
+2. Nxg5 { 2 points! Winning back material with decisive advantage. } 2... Kg7 (
+2... Rff8 3. Nxe6+ { White has a decisive advantage (+-). } ) ( 2... fxg5 3.
+Bxg5+ { White wins (+-). } ) 3. Nxf7 Qxf7 4. b4 Nb7 5. Bf4 a5 6. bxa5 Ra8 7. a4
+bxa4 8. Rxa4 Rxa5 9. Rb4 Ra8 10. Rb6 Nd8 11. Qb1 Ra7 12. Kg2 Rb7 13. Rxb7 Nxb7
+14. Qb6 Qd7 15. Qc7
+{ The exchange of queens leaves the knight marooned on b7. Black resigned. }
+1-0
 
 
 
-[Event "Hastings"]
+[Event "The Value of the Pieces - Book Exercise 03"]
 [Site "Hastings"]
 [Date "1996.??.??"]
 [Round "6.11"]
-[White "J.Hodgson"]
-[Black "A.Yermolinsky"]
+[White "Julian Hodgson"]
+[Black "Alex Yermolinsky"]
 [Result "0-1"]
 [FEN "7k/p1p2r1p/bpn1ppRQ/8/3P4/q1P1PP2/P1PK3P/R7 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "6"]
-[Section "Exercises"]
-[Exercise "6-3"]
-[Difficulty "**"]
+[Section "Book Exercises"]
+[Topic "Infiltration and piece activity"]
+[Difficulty "★★"]
+[Points "2 points"]
 
-{ Ex. 6-3: Black to move. [%csl Gc6][%cal c6e5] } 1... Ne7
-{ Less convincing attempt. } ( 1... Na5
-{ Also earns 1 point, but less precise. } ) ( 1... Ne5 $1
-{ (2 points) Exploiting the loose white position. White resigned. } 2. dxe5 (
-2. Rag1 Nxf3+ 3. Kd1 Nxg1 { Black wins (-+). } ) ( 2. Rxf6 Nxf3+ 3. Kd1 Qxc3
-{ Black wins (-+). } ) 2... Rd7+ 3. Ke1 Qxc3+ 4. Kf2 Rd2+ 5. Kg3 Qxe5+ 6. Qf4
-Qxf4+ 7. exf4 hxg6 { Black wins easily (-+). } ) 2. Rg2 Nd5 3. Rag1
-{ White organizes defense. } 0-1
+{ Position given as a starting diagram.
+
+Black to move and win.
+
+Difficulty: ★★ | Pass Mark: 2 points (or 1 point for the alternative knight jump)
+Topic: Infiltration and piece activity.
+
+White's king is stranded in the centre. Find the decisive knight breakthrough! [%csl Gc6][%cal c6e5] }
+1... Ne5 $1 { 2 points! Exploiting White's loose position. White resigned. } (
+1... Ne7 { Less convincing attempt. } 2. Rg2 Nd5 3. Rag1
+{ White organizes defense. } ) ( 1... Na5
+{ Also earns 1 point, but less precise. } ) 2. dxe5 ( 2. Rag1 Nxf3+ 3. Kd1 Nxg1
+{ Black wins (-+). } ) ( 2. Rxf6 Nxf3+ 3. Kd1 Qxc3 { Black wins (-+). } ) 2...
+Rd7+ 3. Ke1 Qxc3+ 4. Kf2 Rd2+ 5. Kg3 Qxe5+ 6. Qf4 Qxf4+ 7. exf4 hxg6
+{ Black wins easily (-+). } 0-1
 
 
 
-[Event "Amsterdam"]
+[Event "The Value of the Pieces - Book Exercise 04"]
 [Site "Amsterdam"]
 [Date "1940.??.??"]
 [Round "6.12"]
-[White "H.Kmoch"]
-[Black "Prinz"]
+[White "Hans Kmoch"]
+[Black "Lodewijk Prinz"]
 [Result "1-0"]
 [FEN "r2q1r2/p4pkp/1p2p1p1/2p3N1/2BP4/2N1P3/PP4PP/3R1RK1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "6"]
-[Section "Exercises"]
-[Exercise "6-4"]
-[Difficulty "*"]
+[Section "Book Exercises"]
+[Topic "King hunt and knight forks"]
+[Difficulty "★"]
+[Points "1 point"]
 
-{ Ex. 6-4: White to move. [%csl Gf1,Yf7][%cal f1f7] } 1. Rxf7+ $1
-{ (1 point) Black resigned. [%csl Gf7,Yg7] } 1... Rxf7 ( 1... Kg8 2. Nxe6
-{ White wins (+-). } ) ( 1... Kh6 2. Rxh7+ Kxg5 3. h4+ Kf6 ( 3... Kg4 4. Be2+
-Kg3 ( 4... Rf3 5. Bxf3+ Kf5 6. Rf7+ Qf6 7. g4# { Checkmate! } ) 5. Ne4#
+{ Position given as a starting diagram.
+
+White to move and win.
+
+Difficulty: ★ | Pass Mark: 1 point
+Topic: King hunt and knight forks.
+
+Black's king shelter is shaky. Shatter the defensive barrier with a tactical strike! [%csl Gf1,Yf7][%cal f1f7] }
+1. Rxf7+ $1 { 1 point! Black resigned. [%csl Gf7,Yg7] } 1... Rxf7 ( 1... Kg8 2.
+Nxe6 { White wins (+-). } ) ( 1... Kh6 2. Rxh7+ Kxg5 3. h4+ Kf6 ( 3... Kg4 4.
+Be2+ Kg3 ( 4... Rf3 5. Bxf3+ Kf5 6. Rf7+ Qf6 7. g4# { Checkmate! } ) 5. Ne4#
 { Checkmate! } ) ( 3... Kf5 4. Rf1+ Kg4 5. Be2+ Kg3 ( 5... Rf3 6. Bxf3+ Kf5 7.
 Be2# { Checkmate! } ) 6. Ne4# { Checkmate! } ) 4. Rf1# { Checkmate! } ) 2.
 Nxe6+ { Forking king and queen (+-). } 1-0
 
 
 
-[Event "Study"]
+[Event "The Value of the Pieces - Book Exercise 05"]
 [Site "London"]
 [Date "1851.??.??"]
 [Round "6.13"]
-[White "J.Kling"]
+[White "Josef Kling"]
 [Black "Study"]
 [Result "1-0"]
 [FEN "8/8/8/1Q6/5pkp/4pr2/8/6K1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "6"]
-[Section "Exercises"]
-[Exercise "6-5"]
-[Difficulty "*"]
+[Section "Book Exercises"]
+[Topic "Queen pinning and zugzwang"]
+[Difficulty "★"]
+[Points "1 point"]
 
-{ Ex. 6-5: White to move. [%csl Gb5,Yf3][%cal b5e2] } 1. Qe2 $1
-{ (1 point) Pinning the rook against the king. [%csl Ge2] } 1... Kg3 ( 1... h3
-2. Kh2 $1 { 1-0 Black is in complete zugzwang! [%csl Gh2] } ) 2. Qg2#
-{ Checkmate! } 1-0
+{ Position given as a starting diagram.
+
+White to move and win.
+
+Difficulty: ★ | Pass Mark: 1 point
+Topic: Queen pinning and zugzwang.
+
+White's king must find a quiet, devastating zugzwang maneuver. [%csl Gb5,Yf3][%cal b5e2] }
+1. Qe2 $1 { 1 point! Pinning the rook against the king. [%csl Ge2] } 1... h3 (
+1... Kg3 2. Qg2# { Checkmate! } ) 2. Kh2 $1
+{ Black is in complete zugzwang! White wins. [%csl Gh2] } 1-0
 
 
 
-[Event "Study"]
+[Event "The Value of the Pieces - Book Exercise 06"]
 [Site "Moscow"]
 [Date "1964.??.??"]
 [Round "6.14"]
-[White "E.Pogosiants"]
+[White "Ernest Pogosiants"]
 [Black "Study"]
 [Result "1-0"]
 [FEN "8/8/5Nb1/3p4/3k4/3P4/2PK4/8 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "6"]
-[Section "Exercises"]
-[Exercise "6-6"]
-[Difficulty "**"]
+[Section "Book Exercises"]
+[Topic "Mating threat and deflection fork"]
+[Difficulty "★★"]
+[Points "2 points"]
 
-{ Ex. 6-6: White to move. [%csl Gf6][%cal f6d7] } 1. Nd7 $1
-{ (1 point) Threatening mate with c3#. [%csl Gd7] } 1... Be8 ( 1... Bxd3 2. c3+
-$1 { (1 point) Forcing the king onto c4. [%csl Gc3] } 2... Ke4 ( 2... Kc4 3.
-Ne5+
-{ Forking king and bishop, winning the piece. 1-0 [%csl Ge5,Yc4,Yd3][%cal e5c4,e5d3] }
-) 3. Nc5+ { Forking king and bishop (+-). } ) 2. c3# { Checkmate! } 1-0
+{ Position given as a starting diagram.
+
+White to move and win.
+
+Difficulty: ★★ | Pass Mark: 2 points (1 point for the initial knight jump, 1 point for the pawn check)
+Topic: Mating threat and deflection fork.
+
+White cannot take the bishop due to stalemate, but can win the piece through deflection! [%csl Gf6][%cal f6d7] }
+1. Nd7 $1 { 1 point! Threatening mate with c3#. [%csl Gd7] } 1... Bxd3 ( 1...
+Be8 2. c3# { Checkmate! } ) 2. c3+ $1
+{ 1 point! Forcing the king onto c4. [%csl Gc3] } 2... Kc4 ( 2... Ke4 3. Nc5+
+{ Forking king and bishop (+-). } ) 3. Ne5+
+{ Forking king and bishop, winning the piece. [%csl Ge5,Yc4,Yd3][%cal e5c4,e5d3] }
+1-0
 
 
 
-[Event "Study"]
+[Event "The Value of the Pieces - Book Exercise 07"]
 [Site "Leningrad"]
 [Date "1935.??.??"]
 [Round "6.15"]
-[White "L.Kubbel"]
+[White "Leonid Kubbel"]
 [Black "Study"]
 [Result "1-0"]
 [FEN "7r/P1pq4/2p5/1k5p/5p2/3P1P2/Q5PK/8 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "6"]
-[Section "Exercises"]
-[Exercise "6-7"]
-[Difficulty "**"]
+[Section "Book Exercises"]
+[Topic "Queen sacrifice and underpromotion fork"]
+[Difficulty "★★"]
+[Points "2 points"]
 
-{ Ex. 6-7: White to move. [%csl Ga2,Ga7][%cal a2b2] } 1. Qb2+ $1
-{ (1 point) Checking the king. [%csl Gb2] } 1... Ka6 2. Qxh8 $14
-{ Less convincing queen capture. } ( 2. Qb8 $1
-{ (1 point) Forcing Black's rook to capture. [%csl Gb8] } 2... Rxb8 3. axb8=N+
-$3
-{ Knight underpromotion fork winning the queen! 1-0 [%csl Gb8,Ya6,Yd7][%cal b8a6,b8d7] }
-) 2... Kxa7 3. Qxh5 Qxd3 4. Qa5+ Kb7 5. Qb4+ Ka6 6. Qxf4 c5 $10
-{ Equal endgame (=). } 1-0
+{ Position given as a starting diagram.
+
+White to move and win.
+
+Difficulty: ★★ | Pass Mark: 2 points (1 point for the initial check, 1 point for the queen sacrifice)
+Topic: Queen sacrifice and underpromotion fork.
+
+Find the forced sequence that overcomes Black's queen and rook! [%csl Ga2,Ga7][%cal a2b2] }
+1. Qb2+ $1 { 1 point! Checking the king. [%csl Gb2] } 1... Ka6 2. Qb8 $1
+{ 1 point! Forcing Black's rook to capture. [%csl Gb8] } ( 2. Qxh8 $14
+{ Less convincing queen capture. } 2... Kxa7 3. Qxh5 Qxd3 4. Qa5+ Kb7 5. Qb4+
+Ka6 6. Qxf4 c5 $10 { Equal endgame (=). } ) 2... Rxb8 3. axb8=N+ $3
+{ Knight underpromotion fork winning the queen! [%csl Gb8,Ya6,Yd7][%cal b8a6,b8d7] }
+1-0
 
 
 
-[Event "Study"]
+[Event "The Value of the Pieces - Book Exercise 08"]
 [Site "USSR"]
 [Date "1940.??.??"]
 [Round "6.16"]
-[White "F.Bondarenko"]
+[White "Filipp Bondarenko"]
 [Black "Study"]
 [Result "1-0"]
 [FEN "8/8/8/8/7p/1b3N1P/8/Qqk3K1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "6"]
-[Section "Exercises"]
-[Exercise "6-8"]
-[Difficulty "**"]
+[Section "Book Exercises"]
+[Topic "Tempo gain in pawn ending"]
+[Difficulty "★★"]
+[Points "2 points"]
 
-{ Ex. 6-8: White to move. [%csl Gf3][%cal f3d2] } 1. Qc3+ ( 1. Qxb1+ Kxb1 2.
-Nd2+ Kc2 3. Nxb3 Kxb3 4. Kf2 Kc4 5. Kf3 Kd5 6. Kg4 Ke6 7. Kxh4 Kf7 $10
-{ Draw (=). } ) ( 1. Nd2
-{ (2 points) Winning crucial tempi for the pawn ending. } 1... Qxa1 2. Nxb3+
+{ Position given as a starting diagram.
+
+White to move and win.
+
+Difficulty: ★★ | Pass Mark: 2 points
+Topic: Tempo gain in pawn ending.
+
+White must find the precise move order to gain vital tempi for the pawn race. [%csl Gf3][%cal f3d2] }
+1. Nd2 { 2 points! Winning crucial tempi for the pawn ending. } ( 1. Qc3+ Qc2
+2. Qe3+ Kb2 $10 { Draw (=). } ) ( 1. Qxb1+ Kxb1 2. Nd2+ Kc2 3. Nxb3 Kxb3 4. Kf2
+Kc4 5. Kf3 Kd5 6. Kg4 Ke6 7. Kxh4 Kf7 $10 { Draw (=). } ) 1... Qxa1 2. Nxb3+
 Kb1 3. Nxa1 Kxa1 4. Kg2 Kb2 5. Kf3 Kc3 6. Kg4 Kd4 7. Kxh4 Ke5 8. Kg5 Ke6 9. Kg6
-Ke7 10. Kg7 Ke6 11. h4 Kf5 12. h5 Kg5 13. h6 { 1-0 White promotes first. } )
-1... Qc2 2. Qe3+ Kb2 $10 { Draw (=). } 1-0
+Ke7 10. Kg7 Ke6 11. h4 Kf5 12. h5 Kg5 13. h6 { White promotes first and wins. }
+1-0
 
 
 
-[Event "Kislovodsk"]
+[Event "The Value of the Pieces - Book Exercise 09"]
 [Site "Kislovodsk"]
 [Date "1982.??.??"]
 [Round "6.17"]
-[White "B.Gulko"]
-[Black "V.Kupreichik"]
+[White "Boris Gulko"]
+[Black "Viktor Kupreichik"]
 [Result "0-1"]
 [FEN "k2r4/1p5q/p1n5/4p3/2Q5/P3P1P1/1P3PP1/2R1K3 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "6"]
-[Section "Exercises"]
-[Exercise "6-9"]
-[Difficulty "*"]
+[Section "Book Exercises"]
+[Topic "Pawn sacrifice for piece activity"]
+[Difficulty "★"]
+[Points "1 point"]
 
-{ Ex. 6-9: Black brings his knight into the attack. [%csl Ge5,Gc6][%cal e5e4] }
-1... Qh1+ { Less strong check. } ( 1... e4 $1
-{ (1 point) Freeing the e5 square for the knight. } 2. Qc5 ( 2. Ke2 Qh5+ 3. Ke1
-Ne5 4. Qc7 Nd3+ { 0-1 Black wins. } ) 2... Ne5 3. Qxe5 Qh1+
-{ Black is winning (-+). } ) 2. Qf1 { White blocks. } 0-1
+{ Position given as a starting diagram.
+
+Black to move and win.
+
+Difficulty: ★ | Pass Mark: 1 point
+Topic: Pawn sacrifice for piece activity.
+
+Black can open lines and bring the knight into the attack with devastating effect! [%csl Ge5,Gc6][%cal e5e4] }
+1... e4 $1 { 1 point! Freeing the e5 square for the knight. } ( 1... Qh1+
+{ Less strong check. } 2. Qf1 { White blocks. } ) 2. Ke2 ( 2. Qc5 Ne5 3. Qxe5
+Qh1+ { Black is winning (-+). } ) 2... Qh5+ 3. Ke1 Ne5 4. Qc7 Nd3+
+{ White resigned. } 0-1
 
 
 
-[Event "Tilburg"]
+[Event "The Value of the Pieces - Book Exercise 10"]
 [Site "Tilburg"]
 [Date "1987.??.??"]
 [Round "6.18"]
-[White "L.Ljubojevic"]
-[Black "A.Yusupov"]
+[White "Ljubomir Ljubojevic"]
+[Black "Black"]
 [Result "0-1"]
 [FEN "6k1/2p3pp/p7/1p1q4/3N4/1P2K3/PB1N2PP/8 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "6"]
-[Section "Exercises"]
-[Exercise "6-10"]
-[Difficulty "**"]
+[Section "Book Exercises"]
+[Topic "Exploiting pins and active centralization"]
+[Difficulty "★★"]
+[Points "2 points"]
 
-{ Ex. 6-10: Black to move. [%csl Gd5][%cal d5e5] } 1... Qe5+ $1
-{ (2 points) Checking the king and preparing ...c5. White resigned. } 2. Kd3 c5
+{ Position given as a starting diagram.
+
+Black to move and win.
+
+Difficulty: ★★ | Pass Mark: 2 points
+Topic: Exploiting pins and active centralization.
+
+White's king is awkwardly placed. Find the double attack and pin that wins material! [%csl Gd5][%cal d5e5] }
+1... Qe5+ $1
+{ 2 points! Checking the king and preparing ...c5. White resigned. } 2. Kd3 c5
 { Exploiting the pin on the d4-knight. } 3. N2f3 Qd6
 { White cannot save the knight (-+). } 0-1
 
 
 
-[Event "Dos Hermanas"]
+[Event "The Value of the Pieces - Book Exercise 11"]
 [Site "Dos Hermanas"]
 [Date "1999.??.??"]
 [Round "6.19"]
-[White "P.Svidler"]
-[Black "V.Anand"]
+[White "Peter Svidler"]
+[Black "Viswanathan Anand"]
 [Result "1-0"]
 [FEN "8/2K1nk2/7P/5P2/8/8/8/8 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "6"]
-[Section "Exercises"]
-[Exercise "6-11"]
-[Difficulty "*"]
+[Section "Book Exercises"]
+[Topic "Pawn breakthrough and fork"]
+[Difficulty "★"]
+[Points "1 point"]
 
-{ Ex. 6-11: White to move. [%csl Gh6,Gf5][%cal h6h7] } 1. h7
-{ Pushing the pawn to the brink of promotion. [%csl Gh7] } 1... Nd5+ ( 1... Kg7
-2. f6+ $1
-{ (1 point) Pawn fork winning the knight. 1-0 [%csl Gf6,Yg7,Ye7][%cal f6g7,f6e7] }
-) 2. Kd6 Kg7 3. Kxd5 Kxh7 4. Ke6 { White wins (+-). } 1-0
+{ Position given as a starting diagram.
 
+White to move and win.
 
+Difficulty: ★ | Pass Mark: 1 point
+Topic: Pawn breakthrough and fork.
 
-[Event "World Open"]
-[Site "Philadelphia"]
-[Date "2002.??.??"]
-[Round "6.20"]
-[White "A.Yusupov"]
-[Black "D.Shapiro"]
-[Result "1-0"]
-[FEN "8/p2p2k1/3P2pp/2PN1p2/r4P1P/2K5/6P1/8 w - - 0 1"]
-[SetUp "1"]
-[Annotator "Chess Analysis"]
-[Chapter "6"]
-[Section "Exercises"]
-[Exercise "6-12"]
-[Difficulty "*"]
-
-{ Ex. 6-12: The far advanced pawns decide the game. [%csl Gc5,Gd6][%cal c5c6] }
-1. c6 $1 { (1 point) Breakthrough with the passed pawns. } 1... Ra6 ( 1... dxc6
-2. d7 cxd5 3. d8=Q Rc4+ 4. Kd3 Re4 ( 4... Rxf4 5. Qc7+ { White wins (+-). } )
-5. h5 gxh5 6. Qxd5 Kg6 7. Qg8+ Kf6 8. g3 a5 9. Qh7
-{ 1-0 Both of Black's h-pawns fall. } ) 2. Nb4 Ra5 3. cxd7 { White wins (+-). }
+White can push the passed pawn and create an unstoppable pawn fork! [%csl Gh6,Gf5][%cal h6h7] }
+1. h7 { Pushing the pawn to the brink of promotion. [%csl Gh7] } 1... Kg7 (
+1... Nd5+ 2. Kd6 Kg7 3. Kxd5 Kxh7 4. Ke6 { White wins (+-). } ) 2. f6+ $1
+{ 1 point! Pawn fork winning the knight. [%csl Gf6,Yg7,Ye7][%cal f6g7,f6e7] }
 1-0
 
 
 
-[Event "Chapter 06: The Value of the Pieces - Lichess Exercise 01"]
+[Event "The Value of the Pieces - Book Exercise 12"]
+[Site "Philadelphia"]
+[Date "2002.??.??"]
+[Round "6.20"]
+[White "White"]
+[Black "Daniel Shapiro"]
+[Result "1-0"]
+[FEN "8/p2p2k1/3P2pp/2PN1p2/r4P1P/2K5/6P1/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Advanced passed pawns"]
+[Difficulty "★"]
+[Points "1 point"]
+
+{ Position given as a starting diagram.
+
+White to move and win.
+
+Difficulty: ★ | Pass Mark: 1 point
+Topic: Advanced passed pawns.
+
+The far-advanced central passed pawns decide the game. Break through! [%csl Gc5,Gd6][%cal c5c6] }
+1. c6 $1 { 1 point! Breakthrough with the passed pawns. } 1... dxc6 ( 1... Ra6
+2. Nb4 Ra5 3. cxd7 { White wins (+-). } ) 2. d7 cxd5 3. d8=Q Rc4+ 4. Kd3 Re4 (
+4... Rxf4 5. Qc7+ { White wins (+-). } ) 5. h5 gxh5 6. Qxd5 Kg6 7. Qg8+ Kf6 8.
+g3 a5 9. Qh7 { Both of Black's h-pawns fall. Black resigned. } 1-0
+
+
+
+[Event "The Value of the Pieces - Practice 01"]
 [Site "https://lichess.org/training/01tZS"]
 [Date "2026.10.11"]
 [Round "6.51"]
@@ -544,20 +668,20 @@ Ne5 4. Qc7 Nd3+ { 0-1 Black wins. } ) 2... Ne5 3. Qxe5 Qh1+
 [FEN "r5k1/p4pp1/2pB4/6P1/2B3np/P1N5/1PP5/5K2 b - - 0 26"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "6"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01tZS"]
 [PuzzleRating "846"]
 [Difficulty "★"]
 [Themes "advantage endgame fork short"]
 
-{ Lichess Tactical Exercise #1
+{ PRACTICE EXERCISE #01
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 01tZS
 Difficulty Rating: 846 (★)
 Themes: advantage endgame fork short
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gg4,Ge3,Rf1,Rc2][%cal Gg4e3,Re3f1,Re3c2] }
 26... Ne3+ { Forcing check! [%csl Ge3][%cal Gg4e3] } 27. Kf2
 { [%csl Gf2][%cal Gf1f2] } 27... Nxc4
@@ -565,7 +689,7 @@ Objective: Find the forced tactical sequence! [%csl Gg4,Ge3,Rf1,Rc2][%cal Gg4e3,
 
 
 
-[Event "Chapter 06: The Value of the Pieces - Lichess Exercise 02"]
+[Event "The Value of the Pieces - Practice 02"]
 [Site "https://lichess.org/training/00AOH"]
 [Date "2026.10.11"]
 [Round "6.52"]
@@ -575,20 +699,20 @@ Objective: Find the forced tactical sequence! [%csl Gg4,Ge3,Rf1,Rc2][%cal Gg4e3,
 [FEN "6k1/8/1R2p1pp/4P3/p1N2P2/6PK/7P/1r6 b - - 0 48"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "6"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00AOH"]
 [PuzzleRating "866"]
 [Difficulty "★"]
 [Themes "advancedPawn advantage endgame long"]
 
-{ Lichess Tactical Exercise #2
+{ PRACTICE EXERCISE #02
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 00AOH
 Difficulty Rating: 866 (★)
 Themes: advancedPawn advantage endgame long
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gb1,Gb6][%cal Gb1b6] }
 48... Rxb6 { [%csl Gb6][%cal Gb1b6] } 49. Nxb6 { [%csl Gb6][%cal Gc4b6] } 49...
 a3 { [%csl Ga3][%cal Ga4a3] } 50. Nd7 { [%csl Gd7][%cal Gb6d7] } 50... a2
@@ -596,7 +720,7 @@ a3 { [%csl Ga3][%cal Ga4a3] } 50. Nd7 { [%csl Gd7][%cal Gb6d7] } 50... a2
 
 
 
-[Event "Chapter 06: The Value of the Pieces - Lichess Exercise 03"]
+[Event "The Value of the Pieces - Practice 03"]
 [Site "https://lichess.org/training/00ouR"]
 [Date "2026.10.11"]
 [Round "6.53"]
@@ -606,20 +730,20 @@ a3 { [%csl Ga3][%cal Ga4a3] } 50. Nd7 { [%csl Gd7][%cal Gb6d7] } 50... a2
 [FEN "5rk1/5ppp/PR1p4/3P3n/P3P3/b4P2/B3N1PP/6K1 b - - 3 27"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "6"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00ouR"]
 [PuzzleRating "908"]
 [Difficulty "★"]
 [Themes "advantage endgame fork short"]
 
-{ Lichess Tactical Exercise #3
+{ PRACTICE EXERCISE #03
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 00ouR
 Difficulty Rating: 908 (★)
 Themes: advantage endgame fork short
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Ga3,Gc5,Rg1,Rb6][%cal Ga3c5,Rc5g1,Rc5b6] }
 27... Bc5+ { Forcing check! [%csl Gc5][%cal Ga3c5] } 28. Kf1
 { [%csl Gf1][%cal Gg1f1] } 28... Bxb6
@@ -627,7 +751,7 @@ Objective: Find the forced tactical sequence! [%csl Ga3,Gc5,Rg1,Rb6][%cal Ga3c5,
 
 
 
-[Event "Chapter 06: The Value of the Pieces - Lichess Exercise 04"]
+[Event "The Value of the Pieces - Practice 04"]
 [Site "https://lichess.org/training/029B5"]
 [Date "2026.10.11"]
 [Round "6.54"]
@@ -637,20 +761,20 @@ Objective: Find the forced tactical sequence! [%csl Ga3,Gc5,Rg1,Rb6][%cal Ga3c5,
 [FEN "4R3/6p1/6pp/Bp1kn3/2p3PP/2P3K1/3r4/8 w - - 9 42"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "6"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "029B5"]
 [PuzzleRating "957"]
 [Difficulty "★"]
 [Themes "advantage endgame short skewer"]
 
-{ Lichess Tactical Exercise #4
+{ PRACTICE EXERCISE #04
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 029B5
 Difficulty Rating: 957 (★)
 Themes: advantage endgame short skewer
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Ge8,Gd8][%cal Ge8d8] }
 42. Rd8+ { Forcing check! [%csl Gd8][%cal Ge8d8] } 42... Kc6
 { [%csl Gc6][%cal Gd5c6] } 43. Rxd2
@@ -658,7 +782,7 @@ Objective: Find the forced tactical sequence! [%csl Ge8,Gd8][%cal Ge8d8] }
 
 
 
-[Event "Chapter 06: The Value of the Pieces - Lichess Exercise 05"]
+[Event "The Value of the Pieces - Practice 05"]
 [Site "https://lichess.org/training/00xa4"]
 [Date "2026.10.11"]
 [Round "6.55"]
@@ -668,20 +792,20 @@ Objective: Find the forced tactical sequence! [%csl Ge8,Gd8][%cal Ge8d8] }
 [FEN "2r1k3/2p1rpp1/1p1p1b1B/p2P1P1P/P1P5/3K4/5PR1/6R1 b - - 0 30"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "6"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00xa4"]
 [PuzzleRating "991"]
 [Difficulty "★"]
 [Themes "advantage endgame hangingPiece long"]
 
-{ Lichess Tactical Exercise #5
+{ PRACTICE EXERCISE #05
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 00xa4
 Difficulty Rating: 991 (★)
 Themes: advantage endgame hangingPiece long
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gg7,Gh6][%cal Gg7h6] }
 30... gxh6 { [%csl Gh6][%cal Gg7h6] } 31. Rg8+
 { Forcing check! [%csl Gg8][%cal Gg2g8] } 31... Kd7 { [%csl Gd7][%cal Ge8d7] }
@@ -690,7 +814,7 @@ Objective: Find the forced tactical sequence! [%csl Gg7,Gh6][%cal Gg7h6] }
 
 
 
-[Event "Chapter 06: The Value of the Pieces - Lichess Exercise 06"]
+[Event "The Value of the Pieces - Practice 06"]
 [Site "https://lichess.org/training/00RiT"]
 [Date "2026.10.11"]
 [Round "6.56"]
@@ -700,20 +824,20 @@ Objective: Find the forced tactical sequence! [%csl Gg7,Gh6][%cal Gg7h6] }
 [FEN "8/pp1k1p2/4p3/2ppPr1r/7P/2P2pP1/P1P5/2K1RR2 w - - 0 23"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "6"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00RiT"]
 [PuzzleRating "1194"]
 [Difficulty "★"]
 [Themes "advantage endgame fork rookEndgame short"]
 
-{ Lichess Tactical Exercise #6
+{ PRACTICE EXERCISE #06
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 00RiT
 Difficulty Rating: 1194 (★)
 Themes: advantage endgame fork rookEndgame short
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gg3,Gg4,Rf5,Rh5][%cal Gg3g4,Rg4f5,Rg4h5] }
 23. g4 { [%csl Gg4][%cal Gg3g4] } 23... Rxe5 { [%csl Ge5][%cal Gf5e5] } 24.
 gxh5
@@ -721,7 +845,7 @@ gxh5
 
 
 
-[Event "Chapter 06: The Value of the Pieces - Lichess Exercise 07"]
+[Event "The Value of the Pieces - Practice 07"]
 [Site "https://lichess.org/training/00glf"]
 [Date "2026.10.11"]
 [Round "6.57"]
@@ -731,20 +855,20 @@ gxh5
 [FEN "3r2k1/R4p1p/6p1/2p5/P4B2/7P/2r2bP1/5RK1 w - - 0 26"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "6"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00glf"]
 [PuzzleRating "1205"]
 [Difficulty "★★"]
 [Themes "advantage endgame long"]
 
-{ Lichess Tactical Exercise #7
+{ PRACTICE EXERCISE #07
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 00glf
 Difficulty Rating: 1205 (★★)
 Themes: advantage endgame long
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gf1,Gf2][%cal Gf1f2] }
 26. Rxf2 { [%csl Gf2][%cal Gf1f2] } 26... Rd1+
 { Forcing check! [%csl Gd1][%cal Gd8d1] } 27. Rf1 { [%csl Gf1][%cal Gf2f1] }
@@ -753,7 +877,7 @@ Objective: Find the forced tactical sequence! [%csl Gf1,Gf2][%cal Gf1f2] }
 
 
 
-[Event "Chapter 06: The Value of the Pieces - Lichess Exercise 08"]
+[Event "The Value of the Pieces - Practice 08"]
 [Site "https://lichess.org/training/023VO"]
 [Date "2026.10.11"]
 [Round "6.58"]
@@ -763,20 +887,20 @@ Objective: Find the forced tactical sequence! [%csl Gf1,Gf2][%cal Gf1f2] }
 [FEN "8/1kp5/p6R/5p2/1Pr4p/P2KBP1P/1b4P1/8 b - - 2 40"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "6"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "023VO"]
 [PuzzleRating "1498"]
 [Difficulty "★★"]
 [Themes "advantage endgame short"]
 
-{ Lichess Tactical Exercise #8
+{ PRACTICE EXERCISE #08
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 023VO
 Difficulty Rating: 1498 (★★)
 Themes: advantage endgame short
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gc4,Gc3][%cal Gc4c3] }
 40... Rc3+ { Forcing check! [%csl Gc3][%cal Gc4c3] } 41. Kd2
 { [%csl Gd2][%cal Gd3d2] } 41... Rxe3
@@ -784,7 +908,7 @@ Objective: Find the forced tactical sequence! [%csl Gc4,Gc3][%cal Gc4c3] }
 
 
 
-[Event "Chapter 06: The Value of the Pieces - Lichess Exercise 09"]
+[Event "The Value of the Pieces - Practice 09"]
 [Site "https://lichess.org/training/00R4l"]
 [Date "2026.10.11"]
 [Round "6.59"]
@@ -794,20 +918,20 @@ Objective: Find the forced tactical sequence! [%csl Gc4,Gc3][%cal Gc4c3] }
 [FEN "r1b5/R4pkp/3p2p1/2pPr3/2P5/1P1B4/5PPP/R5K1 b - - 0 24"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "6"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00R4l"]
 [PuzzleRating "1563"]
 [Difficulty "★★"]
 [Themes "advantage defensiveMove endgame long"]
 
-{ Lichess Tactical Exercise #9
+{ PRACTICE EXERCISE #09
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 00R4l
 Difficulty Rating: 1563 (★★)
 Themes: advantage defensiveMove endgame long
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Ga8,Ga7][%cal Ga8a7] }
 24... Rxa7 { [%csl Ga7][%cal Ga8a7] } 25. Rxa7 { [%csl Ga7][%cal Ga1a7] } 25...
 Re1+ { Forcing check! [%csl Ge1][%cal Ge5e1] } 26. Bf1
@@ -816,7 +940,7 @@ Re1+ { Forcing check! [%csl Ge1][%cal Ge5e1] } 26. Bf1
 
 
 
-[Event "Chapter 06: The Value of the Pieces - Lichess Exercise 10"]
+[Event "The Value of the Pieces - Practice 10"]
 [Site "https://lichess.org/training/00Kia"]
 [Date "2026.10.11"]
 [Round "6.60"]
@@ -826,20 +950,20 @@ Re1+ { Forcing check! [%csl Ge1][%cal Ge5e1] } 26. Bf1
 [FEN "5r1k/4n2p/1p4p1/pP5Q/P2pB2K/6P1/2P4P/4q3 w - - 0 38"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "6"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00Kia"]
 [PuzzleRating "1591"]
 [Difficulty "★★"]
 [Themes "advantage discoveredAttack endgame fork long"]
 
-{ Lichess Tactical Exercise #10
+{ PRACTICE EXERCISE #10
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 00Kia
 Difficulty Rating: 1591 (★★)
 Themes: advantage discoveredAttack endgame fork long
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gh5,Ge5,Rg3,Rd4][%cal Gh5e5,Re5g3,Re5d4] }
 38. Qe5+ { Forcing check! [%csl Ge5][%cal Gh5e5] } 38... Kg8
 { [%csl Gg8][%cal Gh8g8] } 39. Bd5+ { Forcing check! [%csl Gd5][%cal Ge4d5] }
@@ -848,7 +972,7 @@ Objective: Find the forced tactical sequence! [%csl Gh5,Ge5,Rg3,Rd4][%cal Gh5e5,
 
 
 
-[Event "Chapter 06: The Value of the Pieces - Lichess Exercise 11"]
+[Event "The Value of the Pieces - Practice 11"]
 [Site "https://lichess.org/training/00Gc5"]
 [Date "2026.10.11"]
 [Round "6.61"]
@@ -858,20 +982,20 @@ Objective: Find the forced tactical sequence! [%csl Gh5,Ge5,Rg3,Rd4][%cal Gh5e5,
 [FEN "8/p1r2p2/4r3/2P1PK2/1P4R1/3R2pk/8/8 b - - 3 46"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "6"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00Gc5"]
 [PuzzleRating "1600"]
 [Difficulty "★★"]
 [Themes "advantage deflection endgame rookEndgame short"]
 
-{ Lichess Tactical Exercise #11
+{ PRACTICE EXERCISE #11
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 00Gc5
 Difficulty Rating: 1600 (★★)
 Themes: advantage deflection endgame rookEndgame short
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Ge6,Ge5][%cal Ge6e5] }
 46... Rxe5+ { Forcing check! [%csl Ge5][%cal Ge6e5] } 47. Kxe5
 { [%csl Ge5][%cal Gf5e5] } 47... Kxg4
@@ -879,7 +1003,7 @@ Objective: Find the forced tactical sequence! [%csl Ge6,Ge5][%cal Ge6e5] }
 
 
 
-[Event "Chapter 06: The Value of the Pieces - Lichess Exercise 12"]
+[Event "The Value of the Pieces - Practice 12"]
 [Site "https://lichess.org/training/01ZHr"]
 [Date "2026.10.11"]
 [Round "6.62"]
@@ -889,20 +1013,20 @@ Objective: Find the forced tactical sequence! [%csl Ge6,Ge5][%cal Ge6e5] }
 [FEN "4k2R/2p1p3/4p2Q/3p4/3P2P1/1p2P3/1Pn5/3KNq2 b - - 5 34"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "6"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01ZHr"]
 [PuzzleRating "1691"]
 [Difficulty "★★"]
 [Themes "advantage defensiveMove endgame exposedKing long"]
 
-{ Lichess Tactical Exercise #12
+{ PRACTICE EXERCISE #12
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 01ZHr
 Difficulty Rating: 1691 (★★)
 Themes: advantage defensiveMove endgame exposedKing long
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Ge8,Gd7][%cal Ge8d7] }
 34... Kd7 { [%csl Gd7][%cal Ge8d7] } 35. Qh4 { [%csl Gh4][%cal Gh6h4] } 35...
 Nxe3+ { Forcing check! [%csl Ge3][%cal Gc2e3] } 36. Kd2
@@ -911,7 +1035,7 @@ Nxe3+ { Forcing check! [%csl Ge3][%cal Gc2e3] } 36. Kd2
 
 
 
-[Event "Chapter 06: The Value of the Pieces - Lichess Exercise 13"]
+[Event "The Value of the Pieces - Practice 13"]
 [Site "https://lichess.org/training/0095W"]
 [Date "2026.10.11"]
 [Round "6.63"]
@@ -921,20 +1045,20 @@ Nxe3+ { Forcing check! [%csl Ge3][%cal Gc2e3] } 36. Kd2
 [FEN "8/pp1r2kp/q2P1ppb/4N3/4P3/1Q5P/PPR2PP1/6K1 b - - 0 32"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "6"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "0095W"]
 [PuzzleRating "1800"]
 [Difficulty "★★★"]
 [Themes "advantage endgame hangingPiece short"]
 
-{ Lichess Tactical Exercise #13
+{ PRACTICE EXERCISE #13
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 0095W
 Difficulty Rating: 1800 (★★★)
 Themes: advantage endgame hangingPiece short
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gf6,Ge5][%cal Gf6e5] }
 32... fxe5 { [%csl Ge5][%cal Gf6e5] } 33. Rc7 { [%csl Gc7][%cal Gc2c7] } 33...
 Qxd6
@@ -942,7 +1066,7 @@ Qxd6
 
 
 
-[Event "Chapter 06: The Value of the Pieces - Lichess Exercise 14"]
+[Event "The Value of the Pieces - Practice 14"]
 [Site "https://lichess.org/training/00zDb"]
 [Date "2026.10.11"]
 [Round "6.64"]
@@ -952,20 +1076,20 @@ Qxd6
 [FEN "8/1pk1q3/1n3p2/2r2Pp1/B2QP2p/P4P2/KP4P1/3R4 b - - 0 36"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "6"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00zDb"]
 [PuzzleRating "1926"]
 [Difficulty "★★★"]
 [Themes "advantage endgame interference master masterVsMaster short"]
 
-{ Lichess Tactical Exercise #14
+{ PRACTICE EXERCISE #14
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 00zDb
 Difficulty Rating: 1926 (★★★)
 Themes: advantage endgame interference master masterVsMaster short
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gc5,Gc4][%cal Gc5c4] }
 36... Rc4 { [%csl Gc4][%cal Gc5c4] } 37. Qd3 { [%csl Gd3][%cal Gd4d3] } 37...
 Rxa4
@@ -973,7 +1097,7 @@ Rxa4
 
 
 
-[Event "Chapter 06: The Value of the Pieces - Lichess Exercise 15"]
+[Event "The Value of the Pieces - Practice 15"]
 [Site "https://lichess.org/training/009hH"]
 [Date "2026.10.11"]
 [Round "6.65"]
@@ -983,20 +1107,20 @@ Rxa4
 [FEN "k3r3/p3q3/1pp5/3pnB2/1P1Q4/1KPP4/P3R3/8 b - - 1 41"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "6"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "009hH"]
 [PuzzleRating "1980"]
 [Difficulty "★★★"]
 [Themes "advantage endgame long"]
 
-{ Lichess Tactical Exercise #15
+{ PRACTICE EXERCISE #15
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 009hH
 Difficulty Rating: 1980 (★★★)
 Themes: advantage endgame long
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Ge5,Gf3][%cal Ge5f3] }
 41... Nf3 { [%csl Gf3][%cal Ge5f3] } 42. Rxe7 { [%csl Ge7][%cal Ge2e7] } 42...
 Nxd4+ { Forcing check! [%csl Gd4][%cal Gf3d4] } 43. cxd4
@@ -1005,7 +1129,7 @@ Nxd4+ { Forcing check! [%csl Gd4][%cal Gf3d4] } 43. cxd4
 
 
 
-[Event "Chapter 06: The Value of the Pieces - Lichess Exercise 16"]
+[Event "The Value of the Pieces - Practice 16"]
 [Site "https://lichess.org/training/00Ty2"]
 [Date "2026.10.11"]
 [Round "6.66"]
@@ -1015,20 +1139,20 @@ Nxd4+ { Forcing check! [%csl Gd4][%cal Gf3d4] } 43. cxd4
 [FEN "r5k1/ppp4p/2P3r1/8/4P3/B1P5/P1Q1K3/6N1 b - - 0 31"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "6"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00Ty2"]
 [PuzzleRating "2090"]
 [Difficulty "★★★"]
 [Themes "advantage endgame exposedKing fork long"]
 
-{ Lichess Tactical Exercise #16
+{ PRACTICE EXERCISE #16
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 00Ty2
 Difficulty Rating: 2090 (★★★)
 Themes: advantage endgame exposedKing fork long
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gg6,Gg2,Rg1,Re2][%cal Gg6g2,Rg2g1,Rg2e2] }
 31... Rg2+ { Forcing check! [%csl Gg2][%cal Gg6g2] } 32. Kd3
 { [%csl Gd3][%cal Ge2d3] } 32... Rd8+ { Forcing check! [%csl Gd8][%cal Ga8d8] }
@@ -1037,7 +1161,7 @@ Objective: Find the forced tactical sequence! [%csl Gg6,Gg2,Rg1,Re2][%cal Gg6g2,
 
 
 
-[Event "Chapter 06: The Value of the Pieces - Lichess Exercise 17"]
+[Event "The Value of the Pieces - Practice 17"]
 [Site "https://lichess.org/training/00xOm"]
 [Date "2026.10.11"]
 [Round "6.67"]
@@ -1047,20 +1171,20 @@ Objective: Find the forced tactical sequence! [%csl Gg6,Gg2,Rg1,Re2][%cal Gg6g2,
 [FEN "5rk1/7p/p2R2p1/1p2n1P1/2q1Q1P1/PBP5/Kr6/8 w - - 0 41"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "6"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00xOm"]
 [PuzzleRating "2114"]
 [Difficulty "★★★"]
 [Themes "advantage hangingPiece long middlegame pin"]
 
-{ Lichess Tactical Exercise #17
+{ PRACTICE EXERCISE #17
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 00xOm
 Difficulty Rating: 2114 (★★★)
 Themes: advantage hangingPiece long middlegame pin
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Ga2,Gb2][%cal Ga2b2] }
 41. Kxb2 { [%csl Gb2][%cal Ga2b2] } 41... Rf2+
 { Forcing check! [%csl Gf2][%cal Gf8f2] } 42. Qc2 { [%csl Gc2][%cal Ge4c2] }
@@ -1069,7 +1193,7 @@ Objective: Find the forced tactical sequence! [%csl Ga2,Gb2][%cal Ga2b2] }
 
 
 
-[Event "Chapter 06: The Value of the Pieces - Lichess Exercise 18"]
+[Event "The Value of the Pieces - Practice 18"]
 [Site "https://lichess.org/training/023RO"]
 [Date "2026.10.11"]
 [Round "6.68"]
@@ -1079,20 +1203,20 @@ Objective: Find the forced tactical sequence! [%csl Ga2,Gb2][%cal Ga2b2] }
 [FEN "r1bq1rk1/pp1n2pp/2Nb4/3p1p2/3PnB2/2NBP3/PP3PPP/R2Q1RK1 b - - 0 11"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "6"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "023RO"]
 [PuzzleRating "2121"]
 [Difficulty "★★★"]
 [Themes "advantage hangingPiece opening short"]
 
-{ Lichess Tactical Exercise #18
+{ PRACTICE EXERCISE #18
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 023RO
 Difficulty Rating: 2121 (★★★)
 Themes: advantage hangingPiece opening short
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gb7,Gc6][%cal Gb7c6] }
 11... bxc6 { [%csl Gc6][%cal Gb7c6] } 12. Bxe4 { [%csl Ge4][%cal Gd3e4] } 12...
 Bxf4
@@ -1100,7 +1224,7 @@ Bxf4
 
 
 
-[Event "Chapter 06: The Value of the Pieces - Lichess Exercise 19"]
+[Event "The Value of the Pieces - Practice 19"]
 [Site "https://lichess.org/training/01jbl"]
 [Date "2026.10.11"]
 [Round "6.69"]
@@ -1110,20 +1234,20 @@ Bxf4
 [FEN "3rr1k1/pn3pp1/2pq3p/7n/B7/1PQ1BP1P/P1P2P2/RN3R1K b - - 12 25"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "6"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01jbl"]
 [PuzzleRating "2266"]
 [Difficulty "★★★"]
 [Themes "advantage kingsideAttack middlegame sacrifice short"]
 
-{ Lichess Tactical Exercise #19
+{ PRACTICE EXERCISE #19
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 01jbl
 Difficulty Rating: 2266 (★★★)
 Themes: advantage kingsideAttack middlegame sacrifice short
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gh5,Gg3][%cal Gh5g3] }
 25... Ng3+ { Forcing check! [%csl Gg3][%cal Gh5g3] } 26. fxg3
 { [%csl Gg3][%cal Gf2g3] } 26... Qxg3
@@ -1131,7 +1255,7 @@ Objective: Find the forced tactical sequence! [%csl Gh5,Gg3][%cal Gh5g3] }
 
 
 
-[Event "Chapter 06: The Value of the Pieces - Lichess Exercise 20"]
+[Event "The Value of the Pieces - Practice 20"]
 [Site "https://lichess.org/training/008EC"]
 [Date "2026.10.11"]
 [Round "6.70"]
@@ -1141,20 +1265,20 @@ Objective: Find the forced tactical sequence! [%csl Gh5,Gg3][%cal Gh5g3] }
 [FEN "6k1/4rRp1/p6p/7P/q1pP4/2Pb2Q1/P4RP1/6K1 b - - 0 31"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "6"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "008EC"]
 [PuzzleRating "2268"]
 [Difficulty "★★★"]
 [Themes "advantage endgame skewer veryLong"]
 
-{ Lichess Tactical Exercise #20
+{ PRACTICE EXERCISE #20
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 008EC
 Difficulty Rating: 2268 (★★★)
 Themes: advantage endgame skewer veryLong
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Ge7,Gf7][%cal Ge7f7] }
 31... Rxf7 { [%csl Gf7][%cal Ge7f7] } 32. Qb8+
 { Forcing check! [%csl Gb8][%cal Gg3b8] } 32... Kh7 { [%csl Gh7][%cal Gg8h7] }
@@ -1166,7 +1290,7 @@ Objective: Find the forced tactical sequence! [%csl Ge7,Gf7][%cal Ge7f7] }
 
 
 
-[Event "Chapter 06: The Value of the Pieces - Lichess Exercise 21"]
+[Event "The Value of the Pieces - Practice 21"]
 [Site "https://lichess.org/training/02Nzx"]
 [Date "2026.10.11"]
 [Round "6.71"]
@@ -1176,20 +1300,20 @@ Objective: Find the forced tactical sequence! [%csl Ge7,Gf7][%cal Ge7f7] }
 [FEN "r3r3/2pbkp1p/2p2P2/1pb5/p7/1BN5/PPP2PPP/2KRR3 b - - 0 15"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "6"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "02Nzx"]
 [PuzzleRating "2289"]
 [Difficulty "★★★"]
 [Themes "advantage defensiveMove long middlegame trappedPiece"]
 
-{ Lichess Tactical Exercise #21
+{ PRACTICE EXERCISE #21
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 02Nzx
 Difficulty Rating: 2289 (★★★)
 Themes: advantage defensiveMove long middlegame trappedPiece
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Ge7,Gf8][%cal Ge7f8] }
 15... Kf8 { [%csl Gf8][%cal Ge7f8] } 16. Rxe8+
 { Forcing check! [%csl Ge8][%cal Ge1e8] } 16... Bxe8 { [%csl Ge8][%cal Gd7e8] }
@@ -1198,7 +1322,7 @@ Objective: Find the forced tactical sequence! [%csl Ge7,Gf8][%cal Ge7f8] }
 
 
 
-[Event "Chapter 06: The Value of the Pieces - Lichess Exercise 22"]
+[Event "The Value of the Pieces - Practice 22"]
 [Site "https://lichess.org/training/02Yz2"]
 [Date "2026.10.11"]
 [Round "6.72"]
@@ -1208,20 +1332,20 @@ Objective: Find the forced tactical sequence! [%csl Ge7,Gf8][%cal Ge7f8] }
 [FEN "8/p4pk1/3Q4/3Pr1p1/7p/4BqP1/P4P1P/5RK1 b - - 0 27"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "6"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "02Yz2"]
 [PuzzleRating "2319"]
 [Difficulty "★★★"]
 [Themes "advantage defensiveMove endgame long sacrifice"]
 
-{ Lichess Tactical Exercise #22
+{ PRACTICE EXERCISE #22
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 02Yz2
 Difficulty Rating: 2319 (★★★)
 Themes: advantage defensiveMove endgame long sacrifice
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gh4,Gh3][%cal Gh4h3] }
 27... h3 { [%csl Gh3][%cal Gh4h3] } 28. Qxe5+
 { Forcing check! [%csl Ge5][%cal Gd6e5] } 28... Kh7 { [%csl Gh7][%cal Gg7h7] }
@@ -1230,7 +1354,7 @@ Objective: Find the forced tactical sequence! [%csl Gh4,Gh3][%cal Gh4h3] }
 
 
 
-[Event "Chapter 06: The Value of the Pieces - Lichess Exercise 23"]
+[Event "The Value of the Pieces - Practice 23"]
 [Site "https://lichess.org/training/00k5U"]
 [Date "2026.10.11"]
 [Round "6.73"]
@@ -1240,20 +1364,20 @@ Objective: Find the forced tactical sequence! [%csl Gh4,Gh3][%cal Gh4h3] }
 [FEN "6k1/pp6/3br2p/6pq/3R2RP/1P6/P1P2KQ1/8 b - - 0 30"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "6"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00k5U"]
 [PuzzleRating "2346"]
 [Difficulty "★★★"]
 [Themes "advantage endgame long pin"]
 
-{ Lichess Tactical Exercise #23
+{ PRACTICE EXERCISE #23
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 00k5U
 Difficulty Rating: 2346 (★★★)
 Themes: advantage endgame long pin
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gh5,Gf7][%cal Gh5f7] }
 30... Qf7+ { Forcing check! [%csl Gf7][%cal Gh5f7] } 31. Qf3
 { [%csl Gf3][%cal Gg2f3] } 31... Rf6 { [%csl Gf6][%cal Ge6f6] } 32. Qxf6
@@ -1262,7 +1386,7 @@ Objective: Find the forced tactical sequence! [%csl Gh5,Gf7][%cal Gh5f7] }
 
 
 
-[Event "Chapter 06: The Value of the Pieces - Lichess Exercise 24"]
+[Event "The Value of the Pieces - Practice 24"]
 [Site "https://lichess.org/training/02KiP"]
 [Date "2026.10.11"]
 [Round "6.74"]
@@ -1272,20 +1396,20 @@ Objective: Find the forced tactical sequence! [%csl Gh5,Gf7][%cal Gh5f7] }
 [FEN "8/4pQ1p/1P3bpk/P7/6PP/4PK2/B4P1q/6r1 w - - 10 42"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "6"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "02KiP"]
 [PuzzleRating "2551"]
 [Difficulty "★★★"]
 [Themes "advantage endgame long"]
 
-{ Lichess Tactical Exercise #24
+{ PRACTICE EXERCISE #24
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 02KiP
 Difficulty Rating: 2551 (★★★)
 Themes: advantage endgame long
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gf7,Gf8][%cal Gf7f8] }
 42. Qf8+ { Forcing check! [%csl Gf8][%cal Gf7f8] } 42... Bg7
 { [%csl Gg7][%cal Gf6g7] } 43. Qf4+ { Forcing check! [%csl Gf4][%cal Gf8f4] }
