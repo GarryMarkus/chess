@@ -1,4 +1,4 @@
-[Event "Chapter 05: Double Check - Lichess Exercise 01"]
+[Event "Double Check - Practice 01"]
 [Site "https://lichess.org/training/0FyRc"]
 [Date "2026.10.11"]
 [Round "5.51"]
@@ -8,26 +8,23 @@
 [FEN "3rkb1r/ppq2ppp/2p2n2/8/4B1b1/5N2/PPP2PPP/R1BQR1K1 w k - 1 13"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "5"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "0FyRc"]
 [PuzzleRating "994"]
 [Difficulty "★"]
 [Themes "discoveredCheck doubleCheck epauletteMate mate mateIn1 oneMove opening"]
 
-{ Lichess Tactical Exercise #1
+{ PRACTICE EXERCISE #01
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 0FyRc
 Difficulty Rating: 994 (★)
 Themes: discoveredCheck doubleCheck epauletteMate mate mateIn1 oneMove opening
-To Move: White
+Objective: Find the forced tactical sequence! [%csl Ge4,Gc6,Re8][%cal Ge4c6] } 13. Bxc6# { Checkmate! The king has no escape. [%csl Gc6,Rc6][%cal Ge4c6] } *
 
-Objective: Find the forced tactical sequence! [%csl Ge4,Gc6,Re8][%cal Ge4c6] }
-13. Bxc6# { Checkmate! The king has no escape. [%csl Gc6,Rc6][%cal Ge4c6] } *
-
-
-
-[Event "Chapter 05: Double Check - Lichess Exercise 02"]
+[Event "Double Check - Practice 02"]
 [Site "https://lichess.org/training/0KN1P"]
 [Date "2026.10.11"]
 [Round "5.52"]
@@ -37,26 +34,23 @@ Objective: Find the forced tactical sequence! [%csl Ge4,Gc6,Re8][%cal Ge4c6] }
 [FEN "rn2k2r/ppp1qppp/3p4/2b1nP2/2P5/2N3PN/PP5P/R1BQKB1R b KQkq - 0 10"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "5"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "0KN1P"]
 [PuzzleRating "1059"]
 [Difficulty "★"]
 [Themes "doubleCheck epauletteMate mate mateIn1 oneMove opening"]
 
-{ Lichess Tactical Exercise #2
+{ PRACTICE EXERCISE #02
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 0KN1P
 Difficulty Rating: 1059 (★)
 Themes: doubleCheck epauletteMate mate mateIn1 oneMove opening
-To Move: Black
+Objective: Find the forced tactical sequence! [%csl Ge5,Gf3,Re1][%cal Ge5f3] } 10... Nf3# { Checkmate! The king has no escape. [%csl Gf3,Rf3][%cal Ge5f3] } *
 
-Objective: Find the forced tactical sequence! [%csl Ge5,Gf3,Re1][%cal Ge5f3] }
-10... Nf3# { Checkmate! The king has no escape. [%csl Gf3,Rf3][%cal Ge5f3] } *
-
-
-
-[Event "Chapter 05: Double Check - Lichess Exercise 03"]
+[Event "Double Check - Practice 03"]
 [Site "https://lichess.org/training/02RYC"]
 [Date "2026.10.11"]
 [Round "5.53"]
@@ -66,28 +60,23 @@ Objective: Find the forced tactical sequence! [%csl Ge5,Gf3,Re1][%cal Ge5f3] }
 [FEN "r4rk1/1p3pp1/p3bR1p/2q1p3/3nP3/P1BB2QP/1PP3PN/R5K1 b - - 0 19"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "5"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "02RYC"]
 [PuzzleRating "1070"]
 [Difficulty "★"]
 [Themes "crushing discoveredCheck doubleCheck kingsideAttack middlegame short"]
 
-{ Lichess Tactical Exercise #3
+{ PRACTICE EXERCISE #03
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 02RYC
 Difficulty Rating: 1070 (★)
 Themes: crushing discoveredCheck doubleCheck kingsideAttack middlegame short
-To Move: Black
+Objective: Find the forced tactical sequence! [%csl Gd4,Ge2][%cal Gd4e2] } 19... Ne2+ { Forcing check! [%csl Ge2][%cal Gd4e2] } 20. Kf1 { [%csl Gf1][%cal Gg1f1] } 20... Nxg3+ { Decisive check winning overwhelming material! [%csl Gg3][%cal Ge2g3] } *
 
-Objective: Find the forced tactical sequence! [%csl Gd4,Ge2][%cal Gd4e2] }
-19... Ne2+ { Forcing check! [%csl Ge2][%cal Gd4e2] } 20. Kf1
-{ [%csl Gf1][%cal Gg1f1] } 20... Nxg3+
-{ Decisive check winning overwhelming material! [%csl Gg3][%cal Ge2g3] } *
-
-
-
-[Event "Chapter 05: Double Check - Lichess Exercise 04"]
+[Event "Double Check - Practice 04"]
 [Site "https://lichess.org/training/0hNLw"]
 [Date "2026.10.11"]
 [Round "5.54"]
@@ -97,28 +86,23 @@ Objective: Find the forced tactical sequence! [%csl Gd4,Ge2][%cal Gd4e2] }
 [FEN "r1b1q3/pp1n2pk/2p1pr2/2PpN3/3P4/2PR4/P1Q2PPP/2K4R w - - 0 18"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "5"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "0hNLw"]
 [PuzzleRating "1103"]
 [Difficulty "★"]
 [Themes "crushing discoveredCheck doubleCheck middlegame short"]
 
-{ Lichess Tactical Exercise #4
+{ PRACTICE EXERCISE #04
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 0hNLw
 Difficulty Rating: 1103 (★)
 Themes: crushing discoveredCheck doubleCheck middlegame short
-To Move: White
+Objective: Find the forced tactical sequence! [%csl Gd3,Gh3][%cal Gd3h3] } 18. Rh3+ { Forcing check! [%csl Gh3][%cal Gd3h3] } 18... Kg8 { [%csl Gg8][%cal Gh7g8] } 19. Qh7+ { Decisive check winning overwhelming material! [%csl Gh7][%cal Gc2h7] } *
 
-Objective: Find the forced tactical sequence! [%csl Gd3,Gh3][%cal Gd3h3] }
-18. Rh3+ { Forcing check! [%csl Gh3][%cal Gd3h3] } 18... Kg8
-{ [%csl Gg8][%cal Gh7g8] } 19. Qh7+
-{ Decisive check winning overwhelming material! [%csl Gh7][%cal Gc2h7] } *
-
-
-
-[Event "Chapter 05: Double Check - Lichess Exercise 05"]
+[Event "Double Check - Practice 05"]
 [Site "https://lichess.org/training/0ebx2"]
 [Date "2026.10.11"]
 [Round "5.55"]
@@ -128,28 +112,23 @@ Objective: Find the forced tactical sequence! [%csl Gd3,Gh3][%cal Gd3h3] }
 [FEN "1r5k/2p4P/b2p1qQ1/2nPp3/4P2R/pPN5/P4r2/4K1R1 w - - 4 40"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "5"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "0ebx2"]
 [PuzzleRating "1147"]
 [Difficulty "★"]
 [Themes "advancedPawn doubleCheck kingsideAttack mate mateIn2 middlegame promotion short"]
 
-{ Lichess Tactical Exercise #5
+{ PRACTICE EXERCISE #05
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 0ebx2
 Difficulty Rating: 1147 (★)
 Themes: advancedPawn doubleCheck kingsideAttack mate mateIn2 middlegame promotion short
-To Move: White
+Objective: Find the forced tactical sequence! [%csl Gg6,Gg8,Rh8][%cal Gg6g8] } 40. Qg8+ { Forcing check! [%csl Gg8][%cal Gg6g8] } 40... Rxg8 { [%csl Gg8][%cal Gb8g8] } 41. hxg8=Q# { Checkmate! The king has no escape. [%csl Gg8,Rg8][%cal Gh7g8] } *
 
-Objective: Find the forced tactical sequence! [%csl Gg6,Gg8,Rh8][%cal Gg6g8] }
-40. Qg8+ { Forcing check! [%csl Gg8][%cal Gg6g8] } 40... Rxg8
-{ [%csl Gg8][%cal Gb8g8] } 41. hxg8=Q#
-{ Checkmate! The king has no escape. [%csl Gg8,Rg8][%cal Gh7g8] } *
-
-
-
-[Event "Chapter 05: Double Check - Lichess Exercise 06"]
+[Event "Double Check - Practice 06"]
 [Site "https://lichess.org/training/0mFAo"]
 [Date "2026.10.11"]
 [Round "5.56"]
@@ -159,28 +138,23 @@ Objective: Find the forced tactical sequence! [%csl Gg6,Gg8,Rh8][%cal Gg6g8] }
 [FEN "5r1b/1p1RN1kp/1B3pp1/7n/8/8/PPP1qPPP/R5K1 w - - 3 24"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "5"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "0mFAo"]
 [PuzzleRating "1183"]
 [Difficulty "★"]
 [Themes "discoveredCheck doubleCheck mate mateIn2 middlegame short"]
 
-{ Lichess Tactical Exercise #6
+{ PRACTICE EXERCISE #06
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 0mFAo
 Difficulty Rating: 1183 (★)
 Themes: discoveredCheck doubleCheck mate mateIn2 middlegame short
-To Move: White
+Objective: Find the forced tactical sequence! [%csl Ge7,Gf5,Rg7][%cal Ge7f5] } 24. Nf5+ { Forcing check! [%csl Gf5][%cal Ge7f5] } 24... Kg8 { [%csl Gg8][%cal Gg7g8] } 25. Nh6# { Checkmate! The king has no escape. [%csl Gh6,Rh6][%cal Gf5h6] } *
 
-Objective: Find the forced tactical sequence! [%csl Ge7,Gf5,Rg7][%cal Ge7f5] }
-24. Nf5+ { Forcing check! [%csl Gf5][%cal Ge7f5] } 24... Kg8
-{ [%csl Gg8][%cal Gg7g8] } 25. Nh6#
-{ Checkmate! The king has no escape. [%csl Gh6,Rh6][%cal Gf5h6] } *
-
-
-
-[Event "Chapter 05: Double Check - Lichess Exercise 07"]
+[Event "Double Check - Practice 07"]
 [Site "https://lichess.org/training/0iJ2Y"]
 [Date "2026.10.11"]
 [Round "5.57"]
@@ -190,28 +164,23 @@ Objective: Find the forced tactical sequence! [%csl Ge7,Gf5,Rg7][%cal Ge7f5] }
 [FEN "r3k2r/p1ppqp1p/b1p3p1/4b3/R1P4P/P7/1PQ2PP1/RNB1KB2 b Qkq - 0 14"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "5"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "0iJ2Y"]
 [PuzzleRating "1212"]
 [Difficulty "★★"]
 [Themes "discoveredCheck doubleCheck mate mateIn2 middlegame short"]
 
-{ Lichess Tactical Exercise #7
+{ PRACTICE EXERCISE #07
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 0iJ2Y
 Difficulty Rating: 1212 (★★)
 Themes: discoveredCheck doubleCheck mate mateIn2 middlegame short
-To Move: Black
+Objective: Find the forced tactical sequence! [%csl Ge5,Gc3,Re1][%cal Ge5c3] } 14... Bc3+ { Forcing check! [%csl Gc3][%cal Ge5c3] } 15. Kd1 { [%csl Gd1][%cal Ge1d1] } 15... Qe1# { Checkmate! The king has no escape. [%csl Ge1,Re1][%cal Ge7e1] } *
 
-Objective: Find the forced tactical sequence! [%csl Ge5,Gc3,Re1][%cal Ge5c3] }
-14... Bc3+ { Forcing check! [%csl Gc3][%cal Ge5c3] } 15. Kd1
-{ [%csl Gd1][%cal Ge1d1] } 15... Qe1#
-{ Checkmate! The king has no escape. [%csl Ge1,Re1][%cal Ge7e1] } *
-
-
-
-[Event "Chapter 05: Double Check - Lichess Exercise 08"]
+[Event "Double Check - Practice 08"]
 [Site "https://lichess.org/training/09XK7"]
 [Date "2026.10.11"]
 [Round "5.58"]
@@ -221,29 +190,23 @@ Objective: Find the forced tactical sequence! [%csl Ge5,Gc3,Re1][%cal Ge5c3] }
 [FEN "r1b2rk1/p4Nbp/2p3p1/4p3/8/1Q4P1/P1PqpP2/5RK1 w - - 2 27"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "5"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "09XK7"]
 [PuzzleRating "1316"]
 [Difficulty "★★"]
 [Themes "discoveredCheck doubleCheck kingsideAttack long mate mateIn3 middlegame sacrifice smotheredMate"]
 
-{ Lichess Tactical Exercise #8
+{ PRACTICE EXERCISE #08
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 09XK7
 Difficulty Rating: 1316 (★★)
 Themes: discoveredCheck doubleCheck kingsideAttack long mate mateIn3 middlegame sacrifice smotheredMate
-To Move: White
+Objective: Find the forced tactical sequence! [%csl Gf7,Gh6,Rg8][%cal Gf7h6] } 27. Nh6+ { Forcing check! [%csl Gh6][%cal Gf7h6] } 27... Kh8 { [%csl Gh8][%cal Gg8h8] } 28. Qg8+ { Forcing check! [%csl Gg8][%cal Gb3g8] } 28... Rxg8 { [%csl Gg8][%cal Gf8g8] } 29. Nf7# { Checkmate! The king has no escape. [%csl Gf7,Rf7][%cal Gh6f7] } *
 
-Objective: Find the forced tactical sequence! [%csl Gf7,Gh6,Rg8][%cal Gf7h6] }
-27. Nh6+ { Forcing check! [%csl Gh6][%cal Gf7h6] } 27... Kh8
-{ [%csl Gh8][%cal Gg8h8] } 28. Qg8+ { Forcing check! [%csl Gg8][%cal Gb3g8] }
-28... Rxg8 { [%csl Gg8][%cal Gf8g8] } 29. Nf7#
-{ Checkmate! The king has no escape. [%csl Gf7,Rf7][%cal Gh6f7] } *
-
-
-
-[Event "Chapter 05: Double Check - Lichess Exercise 09"]
+[Event "Double Check - Practice 09"]
 [Site "https://lichess.org/training/04BBn"]
 [Date "2026.10.11"]
 [Round "5.59"]
@@ -253,28 +216,23 @@ Objective: Find the forced tactical sequence! [%csl Gf7,Gh6,Rg8][%cal Gf7h6] }
 [FEN "r5r1/1p1k1p2/p3b3/3Bb3/8/P2Q3q/1P3PP1/R4RK1 w - - 0 25"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "5"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "04BBn"]
 [PuzzleRating "1333"]
 [Difficulty "★★"]
 [Themes "attraction crushing doubleCheck intermezzo middlegame short"]
 
-{ Lichess Tactical Exercise #9
+{ PRACTICE EXERCISE #09
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 04BBn
 Difficulty Rating: 1333 (★★)
 Themes: attraction crushing doubleCheck intermezzo middlegame short
-To Move: White
+Objective: Find the forced tactical sequence! [%csl Gd5,Ge6][%cal Gd5e6] } 25. Bxe6+ { Forcing check! [%csl Ge6][%cal Gd5e6] } 25... Kxe6 { [%csl Ge6][%cal Gd7e6] } 26. Qxh3+ { Decisive check winning overwhelming material! [%csl Gh3][%cal Gd3h3] } *
 
-Objective: Find the forced tactical sequence! [%csl Gd5,Ge6][%cal Gd5e6] }
-25. Bxe6+ { Forcing check! [%csl Ge6][%cal Gd5e6] } 25... Kxe6
-{ [%csl Ge6][%cal Gd7e6] } 26. Qxh3+
-{ Decisive check winning overwhelming material! [%csl Gh3][%cal Gd3h3] } *
-
-
-
-[Event "Chapter 05: Double Check - Lichess Exercise 10"]
+[Event "Double Check - Practice 10"]
 [Site "https://lichess.org/training/04Rkh"]
 [Date "2026.10.11"]
 [Round "5.60"]
@@ -284,28 +242,23 @@ Objective: Find the forced tactical sequence! [%csl Gd5,Ge6][%cal Gd5e6] }
 [FEN "r1b2r2/pp2q1pk/2p5/2P1n1Pn/4N2P/4P3/PPQ2P2/2R1K2R w K - 1 20"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "5"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "04Rkh"]
 [PuzzleRating "1393"]
 [Difficulty "★★"]
 [Themes "discoveredCheck doubleCheck mate mateIn2 middlegame short"]
 
-{ Lichess Tactical Exercise #10
+{ PRACTICE EXERCISE #10
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 04Rkh
 Difficulty Rating: 1393 (★★)
 Themes: discoveredCheck doubleCheck mate mateIn2 middlegame short
-To Move: White
+Objective: Find the forced tactical sequence! [%csl Ge4,Gf6,Rh7][%cal Ge4f6] } 20. Nf6+ { Forcing check! [%csl Gf6][%cal Ge4f6] } 20... Kh8 { [%csl Gh8][%cal Gh7h8] } 21. Qh7# { Checkmate! The king has no escape. [%csl Gh7,Rh7][%cal Gc2h7] } *
 
-Objective: Find the forced tactical sequence! [%csl Ge4,Gf6,Rh7][%cal Ge4f6] }
-20. Nf6+ { Forcing check! [%csl Gf6][%cal Ge4f6] } 20... Kh8
-{ [%csl Gh8][%cal Gh7h8] } 21. Qh7#
-{ Checkmate! The king has no escape. [%csl Gh7,Rh7][%cal Gc2h7] } *
-
-
-
-[Event "Chapter 05: Double Check - Lichess Exercise 11"]
+[Event "Double Check - Practice 11"]
 [Site "https://lichess.org/training/07Wce"]
 [Date "2026.10.11"]
 [Round "5.61"]
@@ -315,28 +268,23 @@ Objective: Find the forced tactical sequence! [%csl Ge4,Gf6,Rh7][%cal Ge4f6] }
 [FEN "r2qr3/1p1b1pk1/p2p2pp/3n1P2/3N4/1PQ5/1P4PP/R3R1K1 w - - 0 28"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "5"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "07Wce"]
 [PuzzleRating "1610"]
 [Difficulty "★★"]
 [Themes "discoveredCheck doubleCheck mate mateIn2 middlegame short"]
 
-{ Lichess Tactical Exercise #11
+{ PRACTICE EXERCISE #11
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 07Wce
 Difficulty Rating: 1610 (★★)
 Themes: discoveredCheck doubleCheck mate mateIn2 middlegame short
-To Move: White
+Objective: Find the forced tactical sequence! [%csl Gd4,Ge6,Rg7][%cal Gd4e6] } 28. Ne6+ { Forcing check! [%csl Ge6][%cal Gd4e6] } 28... Kg8 { [%csl Gg8][%cal Gg7g8] } 29. Qg7# { Checkmate! The king has no escape. [%csl Gg7,Rg7][%cal Gc3g7] } *
 
-Objective: Find the forced tactical sequence! [%csl Gd4,Ge6,Rg7][%cal Gd4e6] }
-28. Ne6+ { Forcing check! [%csl Ge6][%cal Gd4e6] } 28... Kg8
-{ [%csl Gg8][%cal Gg7g8] } 29. Qg7#
-{ Checkmate! The king has no escape. [%csl Gg7,Rg7][%cal Gc3g7] } *
-
-
-
-[Event "Chapter 05: Double Check - Lichess Exercise 12"]
+[Event "Double Check - Practice 12"]
 [Site "https://lichess.org/training/0WbMY"]
 [Date "2026.10.11"]
 [Round "5.62"]
@@ -346,28 +294,23 @@ Objective: Find the forced tactical sequence! [%csl Gd4,Ge6,Rg7][%cal Gd4e6] }
 [FEN "6k1/8/1P3r1p/2b2pP1/3n3N/3P2P1/1B2r2P/1R3RK1 b - - 0 34"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "5"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "0WbMY"]
 [PuzzleRating "1626"]
 [Difficulty "★★"]
 [Themes "arabianMate discoveredCheck doubleCheck mate mateIn2 middlegame short"]
 
-{ Lichess Tactical Exercise #12
+{ PRACTICE EXERCISE #12
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 0WbMY
 Difficulty Rating: 1626 (★★)
 Themes: arabianMate discoveredCheck doubleCheck mate mateIn2 middlegame short
-To Move: Black
+Objective: Find the forced tactical sequence! [%csl Gd4,Gf3,Rg1][%cal Gd4f3] } 34... Nf3+ { Forcing check! [%csl Gf3][%cal Gd4f3] } 35. Kh1 { [%csl Gh1][%cal Gg1h1] } 35... Rxh2# { Checkmate! The king has no escape. [%csl Gh2,Rh2][%cal Ge2h2] } *
 
-Objective: Find the forced tactical sequence! [%csl Gd4,Gf3,Rg1][%cal Gd4f3] }
-34... Nf3+ { Forcing check! [%csl Gf3][%cal Gd4f3] } 35. Kh1
-{ [%csl Gh1][%cal Gg1h1] } 35... Rxh2#
-{ Checkmate! The king has no escape. [%csl Gh2,Rh2][%cal Ge2h2] } *
-
-
-
-[Event "Chapter 05: Double Check - Lichess Exercise 13"]
+[Event "Double Check - Practice 13"]
 [Site "https://lichess.org/training/0fn94"]
 [Date "2026.10.11"]
 [Round "5.63"]
@@ -377,28 +320,23 @@ Objective: Find the forced tactical sequence! [%csl Gd4,Gf3,Rg1][%cal Gd4f3] }
 [FEN "r1b4r/ppp2kpn/3p2np/4PP1Q/3b3q/8/PPP3PP/RNB2R1K w - - 1 14"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "5"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "0fn94"]
 [PuzzleRating "1728"]
 [Difficulty "★★★"]
 [Themes "crushing doubleCheck fork middlegame short"]
 
-{ Lichess Tactical Exercise #13
+{ PRACTICE EXERCISE #13
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 0fn94
 Difficulty Rating: 1728 (★★★)
 Themes: crushing doubleCheck fork middlegame short
-To Move: White
+Objective: Find the forced tactical sequence! [%csl Gf5,Gg6,Rf7,Rh7][%cal Gf5g6,Rg6f7,Rg6h7] } 14. fxg6+ { Forcing check! [%csl Gg6][%cal Gf5g6] } 14... Ke8 { [%csl Ge8][%cal Gf7e8] } 15. Qxh4 { Winning material and securing a winning position. [%csl Gh4][%cal Gh5h4] } *
 
-Objective: Find the forced tactical sequence! [%csl Gf5,Gg6,Rf7,Rh7][%cal Gf5g6,Rg6f7,Rg6h7] }
-14. fxg6+ { Forcing check! [%csl Gg6][%cal Gf5g6] } 14... Ke8
-{ [%csl Ge8][%cal Gf7e8] } 15. Qxh4
-{ Winning material and securing a winning position. [%csl Gh4][%cal Gh5h4] } *
-
-
-
-[Event "Chapter 05: Double Check - Lichess Exercise 14"]
+[Event "Double Check - Practice 14"]
 [Site "https://lichess.org/training/0IrWA"]
 [Date "2026.10.11"]
 [Round "5.64"]
@@ -408,29 +346,23 @@ Objective: Find the forced tactical sequence! [%csl Gf5,Gg6,Rf7,Rh7][%cal Gf5g6,
 [FEN "r2q4/ppp2pk1/5np1/5rN1/3p1Q2/5P2/PPP4P/R1K3R1 w - - 3 27"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "5"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "0IrWA"]
 [PuzzleRating "1749"]
 [Difficulty "★★★"]
 [Themes "advantage discoveredCheck doubleCheck long middlegame sacrifice"]
 
-{ Lichess Tactical Exercise #14
+{ PRACTICE EXERCISE #14
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 0IrWA
 Difficulty Rating: 1749 (★★★)
 Themes: advantage discoveredCheck doubleCheck long middlegame sacrifice
-To Move: White
+Objective: Find the forced tactical sequence! [%csl Gf4,Gf5][%cal Gf4f5] } 27. Qxf5 { [%csl Gf5][%cal Gf4f5] } 27... gxf5 { [%csl Gf5][%cal Gg6f5] } 28. Ne6+ { Forcing check! [%csl Ge6][%cal Gg5e6] } 28... Kh6 { [%csl Gh6][%cal Gg7h6] } 29. Nxd8 { Winning material and securing a winning position. [%csl Gd8][%cal Ge6d8] } *
 
-Objective: Find the forced tactical sequence! [%csl Gf4,Gf5][%cal Gf4f5] }
-27. Qxf5 { [%csl Gf5][%cal Gf4f5] } 27... gxf5 { [%csl Gf5][%cal Gg6f5] } 28.
-Ne6+ { Forcing check! [%csl Ge6][%cal Gg5e6] } 28... Kh6
-{ [%csl Gh6][%cal Gg7h6] } 29. Nxd8
-{ Winning material and securing a winning position. [%csl Gd8][%cal Ge6d8] } *
-
-
-
-[Event "Chapter 05: Double Check - Lichess Exercise 15"]
+[Event "Double Check - Practice 15"]
 [Site "https://lichess.org/training/0JdzY"]
 [Date "2026.10.11"]
 [Round "5.65"]
@@ -440,28 +372,23 @@ Ne6+ { Forcing check! [%csl Ge6][%cal Gg5e6] } 28... Kh6
 [FEN "3r1r2/pp6/4qpk1/2pN3p/1nP2P1P/3R4/PPQ5/2K5 w - - 0 25"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "5"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "0JdzY"]
 [PuzzleRating "1767"]
 [Difficulty "★★★"]
 [Themes "discoveredCheck doubleCheck mate mateIn2 middlegame short"]
 
-{ Lichess Tactical Exercise #15
+{ PRACTICE EXERCISE #15
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 0JdzY
 Difficulty Rating: 1767 (★★★)
 Themes: discoveredCheck doubleCheck mate mateIn2 middlegame short
-To Move: White
+Objective: Find the forced tactical sequence! [%csl Gd3,Gg3,Rg6][%cal Gd3g3] } 25. Rg3+ { Forcing check! [%csl Gg3][%cal Gd3g3] } 25... Kh6 { [%csl Gh6][%cal Gg6h6] } 26. Qg6# { Checkmate! The king has no escape. [%csl Gg6,Rg6][%cal Gc2g6] } *
 
-Objective: Find the forced tactical sequence! [%csl Gd3,Gg3,Rg6][%cal Gd3g3] }
-25. Rg3+ { Forcing check! [%csl Gg3][%cal Gd3g3] } 25... Kh6
-{ [%csl Gh6][%cal Gg6h6] } 26. Qg6#
-{ Checkmate! The king has no escape. [%csl Gg6,Rg6][%cal Gc2g6] } *
-
-
-
-[Event "Chapter 05: Double Check - Lichess Exercise 16"]
+[Event "Double Check - Practice 16"]
 [Site "https://lichess.org/training/07p1C"]
 [Date "2026.10.11"]
 [Round "5.66"]
@@ -471,26 +398,23 @@ Objective: Find the forced tactical sequence! [%csl Gd3,Gg3,Rg6][%cal Gd3g3] }
 [FEN "1r2r1k1/5p1p/4b1p1/2p5/1n1b4/1P3PPN/P2BK2P/1BRQ3R b - - 0 23"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "5"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "07p1C"]
 [PuzzleRating "1812"]
 [Difficulty "★★★"]
 [Themes "discoveredCheck doubleCheck master mate mateIn1 middlegame oneMove pillsburysMate"]
 
-{ Lichess Tactical Exercise #16
+{ PRACTICE EXERCISE #16
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 07p1C
 Difficulty Rating: 1812 (★★★)
 Themes: discoveredCheck doubleCheck master mate mateIn1 middlegame oneMove pillsburysMate
-To Move: Black
+Objective: Find the forced tactical sequence! [%csl Ge6,Gc4,Re2][%cal Ge6c4] } 23... Bc4# { Checkmate! The king has no escape. [%csl Gc4,Rc4][%cal Ge6c4] } *
 
-Objective: Find the forced tactical sequence! [%csl Ge6,Gc4,Re2][%cal Ge6c4] }
-23... Bc4# { Checkmate! The king has no escape. [%csl Gc4,Rc4][%cal Ge6c4] } *
-
-
-
-[Event "Chapter 05: Double Check - Lichess Exercise 17"]
+[Event "Double Check - Practice 17"]
 [Site "https://lichess.org/training/0lmd4"]
 [Date "2026.10.11"]
 [Round "5.67"]
@@ -500,29 +424,23 @@ Objective: Find the forced tactical sequence! [%csl Ge6,Gc4,Re2][%cal Ge6c4] }
 [FEN "2k3rr/1pp5/p1b5/4P2p/3N4/8/PPP2PPP/R4RK1 b - - 0 21"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "5"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "0lmd4"]
 [PuzzleRating "1996"]
 [Difficulty "★★★"]
 [Themes "attraction discoveredCheck doubleCheck endgame long mate mateIn3 pillsburysMate sacrifice"]
 
-{ Lichess Tactical Exercise #17
+{ PRACTICE EXERCISE #17
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 0lmd4
 Difficulty Rating: 1996 (★★★)
 Themes: attraction discoveredCheck doubleCheck endgame long mate mateIn3 pillsburysMate sacrifice
-To Move: Black
+Objective: Find the forced tactical sequence! [%csl Gg8,Gg2,Rg1][%cal Gg8g2] } 21... Rxg2+ { Forcing check! [%csl Gg2][%cal Gg8g2] } 22. Kh1 { [%csl Gh1][%cal Gg1h1] } 22... Rg1+ { Forcing check! [%csl Gg1][%cal Gg2g1] } 23. Kxg1 { [%csl Gg1][%cal Gh1g1] } 23... Rg8# { Checkmate! The king has no escape. [%csl Gg8,Rg8][%cal Gh8g8] } *
 
-Objective: Find the forced tactical sequence! [%csl Gg8,Gg2,Rg1][%cal Gg8g2] }
-21... Rxg2+ { Forcing check! [%csl Gg2][%cal Gg8g2] } 22. Kh1
-{ [%csl Gh1][%cal Gg1h1] } 22... Rg1+ { Forcing check! [%csl Gg1][%cal Gg2g1] }
-23. Kxg1 { [%csl Gg1][%cal Gh1g1] } 23... Rg8#
-{ Checkmate! The king has no escape. [%csl Gg8,Rg8][%cal Gh8g8] } *
-
-
-
-[Event "Chapter 05: Double Check - Lichess Exercise 18"]
+[Event "Double Check - Practice 18"]
 [Site "https://lichess.org/training/011GG"]
 [Date "2026.10.11"]
 [Round "5.68"]
@@ -532,29 +450,23 @@ Objective: Find the forced tactical sequence! [%csl Gg8,Gg2,Rg1][%cal Gg8g2] }
 [FEN "1R1Q4/5ppk/7p/4Pb2/1P6/2b5/3r3P/2KR4 b - - 4 36"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "5"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "011GG"]
 [PuzzleRating "2114"]
 [Difficulty "★★★"]
 [Themes "discoveredAttack discoveredCheck doubleCheck endgame exposedKing long mate mateIn3 morphysMate"]
 
-{ Lichess Tactical Exercise #18
+{ PRACTICE EXERCISE #18
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 011GG
 Difficulty Rating: 2114 (★★★)
 Themes: discoveredAttack discoveredCheck doubleCheck endgame exposedKing long mate mateIn3 morphysMate
-To Move: Black
+Objective: Find the forced tactical sequence! [%csl Gd2,Gc2,Rc1][%cal Gd2c2] } 36... Rc2+ { Forcing check! [%csl Gc2][%cal Gd2c2] } 37. Kb1 { [%csl Gb1][%cal Gc1b1] } 37... Rb2+ { Forcing check! [%csl Gb2][%cal Gc2b2] } 38. Ka1 { [%csl Ga1][%cal Gb1a1] } 38... Rxh2# { Checkmate! The king has no escape. [%csl Gh2,Rh2][%cal Gb2h2] } *
 
-Objective: Find the forced tactical sequence! [%csl Gd2,Gc2,Rc1][%cal Gd2c2] }
-36... Rc2+ { Forcing check! [%csl Gc2][%cal Gd2c2] } 37. Kb1
-{ [%csl Gb1][%cal Gc1b1] } 37... Rb2+ { Forcing check! [%csl Gb2][%cal Gc2b2] }
-38. Ka1 { [%csl Ga1][%cal Gb1a1] } 38... Rxh2#
-{ Checkmate! The king has no escape. [%csl Gh2,Rh2][%cal Gb2h2] } *
-
-
-
-[Event "Chapter 05: Double Check - Lichess Exercise 19"]
+[Event "Double Check - Practice 19"]
 [Site "https://lichess.org/training/0VEpI"]
 [Date "2026.10.11"]
 [Round "5.69"]
@@ -564,29 +476,23 @@ Objective: Find the forced tactical sequence! [%csl Gd2,Gc2,Rc1][%cal Gd2c2] }
 [FEN "6k1/6bp/8/1b1R2Q1/5pPP/1Pr5/PKNR4/6q1 b - - 2 39"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "5"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "0VEpI"]
 [PuzzleRating "2200"]
 [Difficulty "★★★"]
 [Themes "attraction doubleCheck long mate mateIn3 middlegame sacrifice"]
 
-{ Lichess Tactical Exercise #19
+{ PRACTICE EXERCISE #19
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 0VEpI
 Difficulty Rating: 2200 (★★★)
 Themes: attraction doubleCheck long mate mateIn3 middlegame sacrifice
-To Move: Black
+Objective: Find the forced tactical sequence! [%csl Gc3,Gb3,Rb2][%cal Gc3b3] } 39... Rxb3+ { Forcing check! [%csl Gb3][%cal Gc3b3] } 40. Kxb3 { [%csl Gb3][%cal Gb2b3] } 40... Qb1+ { Forcing check! [%csl Gb1][%cal Gg1b1] } 41. Ka3 { [%csl Ga3][%cal Gb3a3] } 41... Qb2# { Checkmate! The king has no escape. [%csl Gb2,Rb2][%cal Gb1b2] } *
 
-Objective: Find the forced tactical sequence! [%csl Gc3,Gb3,Rb2][%cal Gc3b3] }
-39... Rxb3+ { Forcing check! [%csl Gb3][%cal Gc3b3] } 40. Kxb3
-{ [%csl Gb3][%cal Gb2b3] } 40... Qb1+ { Forcing check! [%csl Gb1][%cal Gg1b1] }
-41. Ka3 { [%csl Ga3][%cal Gb3a3] } 41... Qb2#
-{ Checkmate! The king has no escape. [%csl Gb2,Rb2][%cal Gb1b2] } *
-
-
-
-[Event "Chapter 05: Double Check - Lichess Exercise 20"]
+[Event "Double Check - Practice 20"]
 [Site "https://lichess.org/training/1232W"]
 [Date "2026.10.11"]
 [Round "5.70"]
@@ -596,28 +502,23 @@ Objective: Find the forced tactical sequence! [%csl Gc3,Gb3,Rb2][%cal Gc3b3] }
 [FEN "r1bq2k1/1ppp1pp1/2n4p/5n2/p3r3/P4NQ1/BB3PPP/3R1RK1 w - - 6 18"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "5"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "1232W"]
 [PuzzleRating "2222"]
 [Difficulty "★★★"]
 [Themes "advantage discoveredCheck doubleCheck long middlegame pin"]
 
-{ Lichess Tactical Exercise #20
+{ PRACTICE EXERCISE #20
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 1232W
 Difficulty Rating: 2222 (★★★)
 Themes: advantage discoveredCheck doubleCheck long middlegame pin
-To Move: White
+Objective: Find the forced tactical sequence! [%csl Gg3,Gg6][%cal Gg3g6] } 18. Qg6 { [%csl Gg6][%cal Gg3g6] } 18... d5 { [%csl Gd5][%cal Gd7d5] } 19. Rxd5 { [%csl Gd5][%cal Gd1d5] } 19... fxg6 { [%csl Gg6][%cal Gf7g6] } 20. Rxd8+ { Decisive check winning overwhelming material! [%csl Gd8][%cal Gd5d8] } *
 
-Objective: Find the forced tactical sequence! [%csl Gg3,Gg6][%cal Gg3g6] }
-18. Qg6 { [%csl Gg6][%cal Gg3g6] } 18... d5 { [%csl Gd5][%cal Gd7d5] } 19. Rxd5
-{ [%csl Gd5][%cal Gd1d5] } 19... fxg6 { [%csl Gg6][%cal Gf7g6] } 20. Rxd8+
-{ Decisive check winning overwhelming material! [%csl Gd8][%cal Gd5d8] } *
-
-
-
-[Event "Chapter 05: Double Check - Lichess Exercise 21"]
+[Event "Double Check - Practice 21"]
 [Site "https://lichess.org/training/12hwh"]
 [Date "2026.10.11"]
 [Round "5.71"]
@@ -627,29 +528,23 @@ Objective: Find the forced tactical sequence! [%csl Gg3,Gg6][%cal Gg3g6] }
 [FEN "6rk/p1p4q/1p1p1R1B/3Ppb2/6PQ/2P5/8/6K1 w - - 1 37"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "5"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "12hwh"]
 [PuzzleRating "2233"]
 [Difficulty "★★★"]
 [Themes "crushing discoveredCheck doubleCheck endgame exposedKing long master sacrifice"]
 
-{ Lichess Tactical Exercise #21
+{ PRACTICE EXERCISE #21
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 12hwh
 Difficulty Rating: 2233 (★★★)
 Themes: crushing discoveredCheck doubleCheck endgame exposedKing long master sacrifice
-To Move: White
+Objective: Find the forced tactical sequence! [%csl Gf6,Gf5][%cal Gf6f5] } 37. Rxf5 { [%csl Gf5][%cal Gf6f5] } 37... Qxf5 { [%csl Gf5][%cal Gh7f5] } 38. Bg7+ { Forcing check! [%csl Gg7][%cal Gh6g7] } 38... Kxg7 { [%csl Gg7][%cal Gh8g7] } 39. gxf5 { Winning material and securing a winning position. [%csl Gf5][%cal Gg4f5] } *
 
-Objective: Find the forced tactical sequence! [%csl Gf6,Gf5][%cal Gf6f5] }
-37. Rxf5 { [%csl Gf5][%cal Gf6f5] } 37... Qxf5 { [%csl Gf5][%cal Gh7f5] } 38.
-Bg7+ { Forcing check! [%csl Gg7][%cal Gh6g7] } 38... Kxg7
-{ [%csl Gg7][%cal Gh8g7] } 39. gxf5
-{ Winning material and securing a winning position. [%csl Gf5][%cal Gg4f5] } *
-
-
-
-[Event "Chapter 05: Double Check - Lichess Exercise 22"]
+[Event "Double Check - Practice 22"]
 [Site "https://lichess.org/training/0Q1Qd"]
 [Date "2026.10.11"]
 [Round "5.72"]
@@ -659,30 +554,23 @@ Bg7+ { Forcing check! [%csl Gg7][%cal Gh6g7] } 38... Kxg7
 [FEN "5r2/1p3r1k/p6P/4qpQ1/3ppR2/1P5P/P7/6RK w - - 4 35"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "5"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "0Q1Qd"]
 [PuzzleRating "2244"]
 [Difficulty "★★★"]
 [Themes "advancedPawn crushing discoveredCheck doubleCheck endgame exposedKing sacrifice veryLong"]
 
-{ Lichess Tactical Exercise #22
+{ PRACTICE EXERCISE #22
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 0Q1Qd
 Difficulty Rating: 2244 (★★★)
 Themes: advancedPawn crushing discoveredCheck doubleCheck endgame exposedKing sacrifice veryLong
-To Move: White
+Objective: Find the forced tactical sequence! [%csl Gg5,Gg6][%cal Gg5g6] } 35. Qg6+ { Forcing check! [%csl Gg6][%cal Gg5g6] } 35... Kh8 { [%csl Gh8][%cal Gh7h8] } 36. Rh4 { [%csl Gh4][%cal Gf4h4] } 36... Qe7 { [%csl Ge7][%cal Ge5e7] } 37. Qg7+ { Forcing check! [%csl Gg7][%cal Gg6g7] } 37... Rxg7 { [%csl Gg7][%cal Gf7g7] } 38. hxg7+ { Decisive check winning overwhelming material! [%csl Gg7][%cal Gh6g7] } *
 
-Objective: Find the forced tactical sequence! [%csl Gg5,Gg6][%cal Gg5g6] }
-35. Qg6+ { Forcing check! [%csl Gg6][%cal Gg5g6] } 35... Kh8
-{ [%csl Gh8][%cal Gh7h8] } 36. Rh4 { [%csl Gh4][%cal Gf4h4] } 36... Qe7
-{ [%csl Ge7][%cal Ge5e7] } 37. Qg7+ { Forcing check! [%csl Gg7][%cal Gg6g7] }
-37... Rxg7 { [%csl Gg7][%cal Gf7g7] } 38. hxg7+
-{ Decisive check winning overwhelming material! [%csl Gg7][%cal Gh6g7] } *
-
-
-
-[Event "Chapter 05: Double Check - Lichess Exercise 23"]
+[Event "Double Check - Practice 23"]
 [Site "https://lichess.org/training/1EfEm"]
 [Date "2026.10.11"]
 [Round "5.73"]
@@ -692,30 +580,23 @@ Objective: Find the forced tactical sequence! [%csl Gg5,Gg6][%cal Gg5g6] }
 [FEN "5rk1/pp1q2p1/6Qp/3pR1b1/3B2r1/2P5/P7/6RK w - - 0 28"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "5"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "1EfEm"]
 [PuzzleRating "2357"]
 [Difficulty "★★★"]
 [Themes "advantage attraction doubleCheck middlegame sacrifice veryLong"]
 
-{ Lichess Tactical Exercise #23
+{ PRACTICE EXERCISE #23
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 1EfEm
 Difficulty Rating: 2357 (★★★)
 Themes: advantage attraction doubleCheck middlegame sacrifice veryLong
-To Move: White
+Objective: Find the forced tactical sequence! [%csl Gg1,Gg4][%cal Gg1g4] } 28. Rxg4 { [%csl Gg4][%cal Gg1g4] } 28... Qxg4 { [%csl Gg4][%cal Gd7g4] } 29. Qxg7+ { Forcing check! [%csl Gg7][%cal Gg6g7] } 29... Kxg7 { [%csl Gg7][%cal Gg8g7] } 30. Rxg5+ { Forcing check! [%csl Gg5][%cal Ge5g5] } 30... Kf7 { [%csl Gf7][%cal Gg7f7] } 31. Rxg4 { Winning material and securing a winning position. [%csl Gg4][%cal Gg5g4] } *
 
-Objective: Find the forced tactical sequence! [%csl Gg1,Gg4][%cal Gg1g4] }
-28. Rxg4 { [%csl Gg4][%cal Gg1g4] } 28... Qxg4 { [%csl Gg4][%cal Gd7g4] } 29.
-Qxg7+ { Forcing check! [%csl Gg7][%cal Gg6g7] } 29... Kxg7
-{ [%csl Gg7][%cal Gg8g7] } 30. Rxg5+ { Forcing check! [%csl Gg5][%cal Ge5g5] }
-30... Kf7 { [%csl Gf7][%cal Gg7f7] } 31. Rxg4
-{ Winning material and securing a winning position. [%csl Gg4][%cal Gg5g4] } *
-
-
-
-[Event "Chapter 05: Double Check - Lichess Exercise 24"]
+[Event "Double Check - Practice 24"]
 [Site "https://lichess.org/training/0dJeh"]
 [Date "2026.10.11"]
 [Round "5.74"]
@@ -725,26 +606,19 @@ Qxg7+ { Forcing check! [%csl Gg7][%cal Gg6g7] } 29... Kxg7
 [FEN "4rr1k/pbq4p/1p3p1P/3p1P2/3BnR2/2P2N2/PP1NK3/R5Q1 b - - 0 25"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "5"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "0dJeh"]
 [PuzzleRating "2577"]
 [Difficulty "★★★"]
 [Themes "crushing deflection discoveredCheck doubleCheck exposedKing intermezzo master middlegame veryLong"]
 
-{ Lichess Tactical Exercise #24
+{ PRACTICE EXERCISE #24
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 0dJeh
 Difficulty Rating: 2577 (★★★)
 Themes: crushing deflection discoveredCheck doubleCheck exposedKing intermezzo master middlegame veryLong
-To Move: Black
-
-Objective: Find the forced tactical sequence! [%csl Ge4,Gg3][%cal Ge4g3] }
-25... Ng3+ { Forcing check! [%csl Gg3][%cal Ge4g3] } 26. Kf2
-{ [%csl Gf2][%cal Ge2f2] } 26... Qxf4 { [%csl Gf4][%cal Gc7f4] } 27. Qxg3
-{ [%csl Gg3][%cal Gg1g3] } 27... Re2+ { Forcing check! [%csl Ge2][%cal Ge8e2] }
-28. Kxe2 { [%csl Ge2][%cal Gf2e2] } 28... Qxg3
-{ Winning material and securing a winning position. [%csl Gg3][%cal Gf4g3] } *
-
-
+Objective: Find the forced tactical sequence! [%csl Ge4,Gg3][%cal Ge4g3] } 25... Ng3+ { Forcing check! [%csl Gg3][%cal Ge4g3] } 26. Kf2 { [%csl Gf2][%cal Ge2f2] } 26... Qxf4 { [%csl Gf4][%cal Gc7f4] } 27. Qxg3 { [%csl Gg3][%cal Gg1g3] } 27... Re2+ { Forcing check! [%csl Ge2][%cal Ge8e2] } 28. Kxe2 { [%csl Ge2][%cal Gf2e2] } 28... Qxg3 { Winning material and securing a winning position. [%csl Gg3][%cal Gf4g3] } *
 

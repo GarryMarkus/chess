@@ -446,3 +446,77 @@ The following 19 positions from Chapter 3 are given purely as tactical diagrams 
 - **Automated PGN Linter (`docs/validate_pgn.py`):** **0 issues across all 5 files.**
 - **Move Legality & Board Consistency:** **100% legal under `python-chess`.**
 - **Clean Encoding:** UTF-8 verified, zero replacement glyphs.
+
+
+---
+
+## 🔍 Module 05 Detailed Audit & Editing Report
+
+- **Course:** `yusupov_fundamentals_1` (*Build Up Your Chess 1: The Fundamentals*)
+- **Module:** Module 05: Double check
+- **Source Chapter:** Chapter 5: Double check (Book pages 47–56, PDF pages 51–60)
+- **Matching Booklet PDF:** [`Chapter05_Double_check.pdf`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/chapters/yusupov_fundamentals_1/Chapter05_Double_check/Chapter05_Double_check.pdf)
+- **Edited PGN Files:**
+  1. [`chapters/yusupov_fundamentals_1/Chapter05_Double_check/Chapter05_Double_check.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/chapters/yusupov_fundamentals_1/Chapter05_Double_check/Chapter05_Double_check.pgn)
+  2. [`PGN Database/yusupov_fundamentals_1/Chapter05_Double_check.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/Chapter05_Double_check.pgn)
+  3. [`PGN Database/yusupov_fundamentals_1/modules/Chapter05_Theory.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/modules/Chapter05_Theory.pgn)
+  4. [`PGN Database/yusupov_fundamentals_1/modules/Chapter05_Book_Exercises.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/modules/Chapter05_Book_Exercises.pgn)
+  5. [`PGN Database/yusupov_fundamentals_1/modules/Chapter05_Lichess_Exercises.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/modules/Chapter05_Lichess_Exercises.pgn)
+  6. Synchronized master: [`PGN Database/yusupov_fundamentals_1/Complete_Course_All_Chapters.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/Complete_Course_All_Chapters.pgn)
+
+### 1. Games and Exercises Checked
+- **Total games audited:** **46**
+  - **Theory Examples:** 10 (Diagrams 5-1 to 5-10)
+  - **Book Exercises:** 12 (Exercises 5-1 to 5-12)
+  - **Practice Exercises:** 24 (Lichess tactical puzzles 01 to 24)
+
+### 2. Move 1 Reconstruction (Rule B)
+- Reconstructed and restored complete game scores from move 1 for all historical and tactical games where opening moves were available:
+  1. **Example 01:** A. Meek vs. N.N., USA 1855 (`1.e4 e5 2.f4 exf4 3.Nf3 d5 4.Nc3 dxe4 5.Nxe4 Bg4 6.Qe2 Bxf3 7.Nf6#`).
+  2. **Example 02:** H. Lohmann vs. R. Teschner, West German Ch 1950 (`1.e4 e6 2.d4 d5 3.Nc3 dxe4 4.Nxe4 Nd7 5.Nf3 Ngf6 6.Nfg5 Be7 7.Nxf7 Kxf7 8.Ng5+ Kg8 9.Nxe6 Qe8 10.Nxc7 Bb4#`).
+  3. **Example 03:** L. Maczuski vs. I. Kolisch, Paris 1864 (`1.e4 e5 2.Nf3 Nc6 3.d4 exd4 4.Nxd4 Qh4 5.Nc3 Bb4 6.Qd3 Nf6 7.Nxc6 dxc6 8.Bd2 Bxc3 9.Bxc3 Nxe4 10.Qd4 Qe7 11.O-O-O Qg5+ 12.f4 Qxf4+ 13.Bd2 Qg4 14.Qd8+! Kxd8 15.Bg5+ Ke8 16.Rd8#`).
+  4. **Example 08:** Distl vs. F. Rozsypal, Prague 1900 (`1.e4 e5 2.Nf3 Nc6 3.d4 exd4 4.Nxd4 Nxd4 5.Qxd4 Ne7 6.Bc4 c6 7.Nc3 d6 8.Bg5 Qb6 9.Qxd6 Qxb2 10.Rd1! Qxc3+ 11.Bd2 Qxc4 12.Qd8+!! Kxd8 13.Ba5+ Ke8 14.Rd8#`).
+  5. **Book Exercise 05:** O. Linder vs. A. Kruglikov, Moscow 1965 (`1.e4 Nf6 2.Nc3 d5 3.e5 d4 4.exf6 dxc3 5.fxg7 cxd2+ 6.Bxd2 Bxg7 7.Qh5 Qd4 8.Nf3 Qxb2 9.Rd1 Qxc2 10.Qd5 c6 11.Qd8+!! Kxd8 12.Ba5+ Ke8 13.Rd8#`).
+  6. **Book Exercise 08:** R. Reti vs. S. Tartakower, Vienna 1910 (`1.e4 c6 2.d4 d5 3.Nc3 dxe4 4.Nxe4 Nf6 5.Qd3 e5?! 6.dxe5 Qa5+ 7.Bd2 Qxe5 8.O-O-O! Nxe4?? 9.Qd8+!! Kxd8 10.Bg5+! Ke8 11.Rd8#`).
+
+### 3. Diagram-Only Positions (Rule B)
+- The following positions are diagram-only fragments with no full game score in the literature; each retains `[SetUp "1"]`, `[FEN "..."]`, and the mandatory starting comment notice:
+  - **Theory Examples:** 5-4 (Frydman vs. Vukovic), 5-5 (Engels vs. Cardoso), 5-6 (Sugar vs. Vegh), 5-7 (Casual Game), 5-9 (Dreev vs. Black), 5-10 (Double Check Mating Motif).
+  - **Book Exercises:** 5-1, 5-2, 5-3, 5-4, 5-6, 5-7, 5-9, 5-10, 5-11, 5-12.
+  - **Lichess Exercises:** 5-1 through 5-24.
+
+### 4. Moves Hidden in Comments & Converted to Playable Variations (Rule A)
+- **Mainline Construction Guarantee:** Verified that all exercise solutions are added as the mainline first so that the primary move tree represents the author's solution.
+- **Sidelines Branched into Playable Variations:**
+  - Example 04: `1.Qxf5`, `1...Rxg7`, `2.Rxf7+`, `2...Rf6`, `3...h5`.
+  - Example 05: `1...Kf8 2.Qh8#`, `2...Kxh6 3.Rh3+ Kg5 4.Rg3+ Kxf6 5.Rg6#` (with `4...Kh4 5.Rg4#` and `4...Kf4 5.Rg4#`), `3...Rxg7`, `4...Kf8`, `4...Kh8`, `4...Kh6`.
+  - Example 06: `2.Bxg4 Qxc6 -+`.
+  - Example 07: `2.Bg7+ Kxg7 3.Qxg6+ Kh8 4.Qh6+ Kg8 5.Qg6+ =`.
+  - Example 08: `1...Bg4`, `2...Nd5 3.Bxc3 Bxd6 4.exd5 +-`.
+  - Example 09: `1.h3?! Ne4+`, `1.d7?? Nh3+ 2.Kh1 Qg1+ 3.Rxg1 Nf2#`, `1.Rxf2?? Rc1+`, `1...Ne4+ 2.Kh1 Nf6 3.Kg2 +-`.
+  - Book Exercise 03: `1...Qf7 2.Rg6+ hxg6 3.Qxf7#`, `1...Nxe6 2.Bxe6+ +-`.
+  - Book Exercise 04: Mainline `1.Qxe5+!! Nxe5 2.Bf6+! Kh6 3.Bg7+!! Kh5 4.Rh6#`. Alternative solution branched as `1.Rd7! Rgf8 2.Rf3 +-(1.Rd7 Rxd7 2.Qxd7+ Qf7 3.Bh6+ +-)`. Candidate sidelines: `1...Kf8 2.Rd8#`, `1...Rf6 2.Bxf6+ +-`, `2.Bh6+? Kh8! =`, `2...Kf8 3.Rd8#`.
+  - Book Exercise 07: Resignation continuation `5...Kh4 6.Qf2#`. Sidelines: `2...Kg8 3.Qg7#`, `3...Kh5 4.Nf6#`.
+  - Book Exercise 08: Resignation branches `10...Kc7 11.Bd8#` and `10...Ke8 11.Rd8#`. Opening sidelines: `5...Nxe4 6.Qxe4 Qd5 =`, `8...Qxe4 9.Re1 +-`, `8...Be7`.
+  - Book Exercise 09: `1...Kf7 2.e6+! (2...Kxe6 3.Nf4+ Kf7 4.Ne5#; 2...Bxe6 3.Ne5#; 2...Kg6 3.Nf4+ Kh6 4.Qh4#)`, `4...Kg6 5.Nf4#`, `4...Bxe6 5.Ne5#`.
+  - Book Exercise 10: Resignation continuation `2.Kxd1 Ne3+ 3.Ke1 Rxd1#`.
+- **Naked Moves Purged:** All point rubrics converted from move notation (e.g. `(1 point for 2.Bg5+)`) to pedagogical descriptive text (e.g. `(1 point for the initial double check)`).
+
+### 5. Theory Added & Self-Contained Pedagogy (Rule C & D)
+- **Pedagogical Fundamentals:** Full theory explanations on double check mechanics:
+  - Definition of double check as a discovered check delivered simultaneously by two friendly pieces.
+  - Explanation of why double checks force king moves (it cannot be blocked, and neither checking piece can be captured safely).
+  - Tactical techniques: decoy queen sacrifices on d8/g2/h7 to draw the king into double checks.
+  - Defensive awareness: calculating escape squares to avoid or refute unsound double checks.
+- **End-of-Game Takeaways:** Concrete learning takeaways attached to each theory game.
+- **Visual Board Annotations:** Standardized arrows (`%cal`) and highlights (`%csl`).
+
+### 6. Clean Text & Tone (Rule E)
+- All chapter prefixes (`Chapter 05:`) purged.
+- Removed book titles (e.g. Murray Chandler's *How to Beat Your Dad at Chess*) and replaced with neutral tournament site and topic headers.
+- Headers standardized to `[Event "Double Check - ..."]`.
+
+### 7. Validation Sign-Off
+- **Automated PGN Linter (`docs/validate_pgn.py`):** **0 issues across all 5 files.**
+- **Move Legality & Board Consistency:** **100% legal under `python-chess`.**
+- **Clean Encoding:** UTF-8 verified, zero replacement glyphs.
