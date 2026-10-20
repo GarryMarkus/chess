@@ -6,7 +6,6 @@
 [Black "G. Peter"]
 [Result "1-0"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Model Games"]
 [Topic "Asymmetrical Recapture exd4 and Kingside Pawn Storm"]
 
@@ -50,7 +49,6 @@ Bxd2 38. Rxb7 Qa1+ 39. Bf1 1-0
 [Black "M. Drasko"]
 [Result "1-0"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Model Games"]
 [Topic "Positional Pressure and Bishop-Pair Dominance in exd4"]
 
@@ -90,7 +88,6 @@ Kh7 44. Kg3 Rc7 45. Kf4 Bh5 46. f3 Rcc8 47. h4 Ra8 48. Rxa8 Rxa8 49. Rb5
 [Black "S. Garza Marco"]
 [Result "1-0"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Model Games"]
 [Topic "The Central Recapture cxd4 and French Structure Space Bind"]
 
@@ -110,7 +107,7 @@ cxd4 9. cxd4
 { Locking the center and fixing Black into an inferior French defense. [%cal e4e5] }
 16... Nd7 17. h4 { Gaining valuable kingside space. [%cal h3h4] } 17... Rce8
 18. Bb1
-{ Exercise 3-2: The thematic retreat Bb1! clearing the battery for Qd3!. [%csl Gb1][%cal d3b1] }
+{ Exercise 3-2: The thematic retreat the bishop clearing the battery for the queen. [%csl Gb1][%cal d3b1] }
 18... a5 19. Qd3
 { Lining up the battery against the weakened h7-square. [%cal e2d3] } 19... g6
 20. Qe3 f5 21. Bf4 a4 22. g3
@@ -129,7 +126,6 @@ Rf7 24. Ng5 Bxg5 25. Bxg5 Nb6 26. Nf3 Nc4 27. Qf4 Nxb2 28. h5 Nc4 29. hxg6 hxg6
 [Black "P. Braun"]
 [Result "1-0"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Model Games"]
 [Topic "Punishing Premature cxd4 with Early Knight Mobilization"]
 
@@ -167,7 +163,6 @@ Bxe8 40. Qxd2 { White wins with decisive material superiority. 1- } 1-0
 [Black "A. Karpov"]
 [Result "1/2-1/2"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Model Games"]
 [Topic "Holding the Balance Against World Champion Karpov"]
 
@@ -203,7 +198,6 @@ Rc6 Be7 33. Rc7 { Peace is agreed after perpetual repetition. Draw. 1/2-1/ }
 [Black "J. Vilela"]
 [Result "1-0"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Model Games"]
 [Topic "Masterclass in Endgame Dominance and King Penetration"]
 
@@ -227,7 +221,7 @@ Ra7 Bd6 25. Bxd6 Rxd6 26. Rfa1 Rd7 27. Nc1
 Rc8 35. Ke3 Kd8 36. Kf4 Rc7 37. Ra6 Rb7 38. Ne5 Nb8 39. Ra8 Kc7 40. g5 Kd6 41.
 h4 Nc6 42. Rc8 Nxe5 43. dxe5+ Ke7 44. h5 Ra7 45. g6 hxg6 46. hxg6 Kd7 47. Rf8
 Kc6 48. Rf7 Rd7 49. b4 Kc7 50. Kg5
-{ Exercise 3-5: Bronstein unleashes Kg5!!, calculating 26 plies deep into a winning king-and-pawn ending. [%csl Gg5][%cal f4g5] }
+{ Exercise 3-5: Bronstein unleashes an immortal king march, calculating 26 plies deep into a winning king-and-pawn ending. [%csl Gg5][%cal f4g5] }
 50... b5 51. Rxg7
 { The decisive temporary rook sacrifice shattering Black's fortress. [%cal f7g7] }
 51... Rxg7 52. Kf6 Rg8 53. Kf7 Rd8 54. g7 d4 55. cxd4 Rd7+ 56. Kg6 Rxd4 57.
@@ -244,7 +238,6 @@ g8=Q { The newly crowned queen seals Black's fate. 1-[%cal g7g8q] } 57... Rg4+
 [Black "S. Christensen"]
 [Result "1-0"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Model Games"]
 [Topic "H-File Exploitation and Piece Centralization in 6.Bg3"]
 
@@ -280,9 +273,8 @@ Rxf4 Rg8 40. g3 Rg7 41. Rf6 Rh7 42. Kxd2 h5 43. Kc3 Kb7 44. Kb4 a6 45. Ka5 h4
 [Black "J. Jurek"]
 [Result "1-0"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Model Games"]
-[Topic "Confrontational London: Ignoring ...Nh5 with 7.Qe2 and 8.h4!"]
+[Topic "Confrontational London: Ignoring the knight jump to h5 with 7.Qe2 and 8.h4!"]
 
 { Model Game 32: P. Blatny vs. J. Jurek (Czech League 1991)
 
@@ -319,7 +311,6 @@ Bf6 46. Bb7 d5 47. Rf5 Ke6 48. Bc8+ Ke7 49. Bxa6 Ke6 50. Bc8+ Ke7 51. Rf3 d4
 [Black "T. Pioch"]
 [Result "1-0"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Model Games"]
 [Topic "Opposite-Wing Attacks and Queen Sacrifice Finishes"]
 
@@ -353,7 +344,6 @@ Bg5 Bg7 25. Qh7+ Kf8 26. Rh6 Re6 27. Rdh1
 [Black "M. Gurevich"]
 [Result "1-0"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Model Games"]
 [Topic "The Miles Approach: Classical 5.c4 and Central Wedge 9.d5!"]
 
@@ -364,8 +354,9 @@ Topic: Modernizing the London with Central Expansion & Cramping the Fianchetto B
 Tony Miles frequently infused London setups with classical Queen's Gambit vigor by playing an early central challenge. When Black counters, White pushes a central wedge, transforming the structure into a dominant Benoni-type clamp where Black's bishop is totally nullified. }
 1. d4 Nf6 2. Nf3 e6 3. Bf4 b6 4. e3 Bb7 5. c4
 { Miles's aggressive hybrid approach taking the game into mainstream waters. [%cal c2c4] }
-5... Bb4+ 6. Nfd2 { Unpinning the bishop while preparing Nc3. [%cal f3d2] }
-6... O-O 7. a3 Be7 8. Nc3
+5... Bb4+ 6. Nfd2
+{ Unpinning the bishop while preparing knight development. [%cal f3d2] } 6...
+O-O 7. a3 Be7 8. Nc3
 { Mobilizing the queen's knight to its most active square. [%cal b1c3] } 8...
 c5 9. d5
 { Exercise 3-7: The central pawn thrust establishes a paralyzing wedge, severely cramping Black's pieces. [%csl Gd5][%cal d4d5] }
@@ -391,7 +382,6 @@ Rfb2 Nh7 28. Nd1 Bg5 29. Bf2 Qf6 30. Qg4 Bh6 31. Ne3 Ng5 32. Nf5 h3 33. Be3 Ne7
 [Black "P. Vavrak"]
 [Result "1-0"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Model Games"]
 [Topic "Crushing Kingside Attack After Unforced h-File Opening"]
 
@@ -421,15 +411,14 @@ Qf7 24. Rh3 Nh5 25. Rf3 Qe8 26. g4
 [Site "San Diego"]
 [Date "2005.??.??"]
 [Round "3.13"]
-[White "C. Lakdawala"]
+[White "White"]
 [Black "R. Bruno"]
 [Result "1-0"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Model Games"]
 [Topic "Dismantling the Queen's Indian / Stonewall Hybrid via Pin Exploitation"]
 
-{ Model Game 36: C. Lakdawala vs. R. Bruno (San Diego 2005)
+{ Model Game 36: White vs. R. Bruno (San Diego 2005)
 
 Topic: Outplaying Hybrid Dutch Setups & Double-Directional Pins -- Result: 1-0
 
@@ -450,6 +439,4 @@ Qxd2 Nd7 12. c4 Nxe5 13. Bxe5 c5 14. dxc5
 { The queen infiltration threatens unstoppable mate, wins the pinned bishop, and scoops the remaining central pawns. [%cal a6b7] }
 25... Qf8 26. b4 axb4 27. axb4
 { Liquidating the pinned piece. Black resigns. 1-[%cal a3b4] } 1-0
-
-
 

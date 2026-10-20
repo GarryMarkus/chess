@@ -1,4 +1,4 @@
-[Event "Chapter 03: London versus Queen's Indian - Master Repertoire Tree"]
+[Event "London versus Queen's Indian - Master Repertoire Tree"]
 [Site "London"]
 [Date "2010.??.??"]
 [Round "3.01"]
@@ -6,7 +6,6 @@
 [Black "Repertoire for White"]
 [Result "*"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Repertoire Tree"]
 [Topic "London System against the Queen's Indian Defense"]
 
@@ -99,7 +98,6 @@ c4
 [Black "G. Peter"]
 [Result "1-0"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Model Games"]
 [Topic "Asymmetrical Recapture exd4 and Kingside Pawn Storm"]
 
@@ -143,7 +141,6 @@ Bxd2 38. Rxb7 Qa1+ 39. Bf1 1-0
 [Black "M. Drasko"]
 [Result "1-0"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Model Games"]
 [Topic "Positional Pressure and Bishop-Pair Dominance in exd4"]
 
@@ -183,7 +180,6 @@ Kh7 44. Kg3 Rc7 45. Kf4 Bh5 46. f3 Rcc8 47. h4 Ra8 48. Rxa8 Rxa8 49. Rb5
 [Black "S. Garza Marco"]
 [Result "1-0"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Model Games"]
 [Topic "The Central Recapture cxd4 and French Structure Space Bind"]
 
@@ -203,7 +199,7 @@ cxd4 9. cxd4
 { Locking the center and fixing Black into an inferior French defense. [%cal e4e5] }
 16... Nd7 17. h4 { Gaining valuable kingside space. [%cal h3h4] } 17... Rce8
 18. Bb1
-{ Exercise 3-2: The thematic retreat Bb1! clearing the battery for Qd3!. [%csl Gb1][%cal d3b1] }
+{ Exercise 3-2: The thematic retreat the bishop clearing the battery for the queen. [%csl Gb1][%cal d3b1] }
 18... a5 19. Qd3
 { Lining up the battery against the weakened h7-square. [%cal e2d3] } 19... g6
 20. Qe3 f5 21. Bf4 a4 22. g3
@@ -222,7 +218,6 @@ Rf7 24. Ng5 Bxg5 25. Bxg5 Nb6 26. Nf3 Nc4 27. Qf4 Nxb2 28. h5 Nc4 29. hxg6 hxg6
 [Black "P. Braun"]
 [Result "1-0"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Model Games"]
 [Topic "Punishing Premature cxd4 with Early Knight Mobilization"]
 
@@ -260,7 +255,6 @@ Bxe8 40. Qxd2 { White wins with decisive material superiority. 1- } 1-0
 [Black "A. Karpov"]
 [Result "1/2-1/2"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Model Games"]
 [Topic "Holding the Balance Against World Champion Karpov"]
 
@@ -296,7 +290,6 @@ Rc6 Be7 33. Rc7 { Peace is agreed after perpetual repetition. Draw. 1/2-1/ }
 [Black "J. Vilela"]
 [Result "1-0"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Model Games"]
 [Topic "Masterclass in Endgame Dominance and King Penetration"]
 
@@ -320,7 +313,7 @@ Ra7 Bd6 25. Bxd6 Rxd6 26. Rfa1 Rd7 27. Nc1
 Rc8 35. Ke3 Kd8 36. Kf4 Rc7 37. Ra6 Rb7 38. Ne5 Nb8 39. Ra8 Kc7 40. g5 Kd6 41.
 h4 Nc6 42. Rc8 Nxe5 43. dxe5+ Ke7 44. h5 Ra7 45. g6 hxg6 46. hxg6 Kd7 47. Rf8
 Kc6 48. Rf7 Rd7 49. b4 Kc7 50. Kg5
-{ Exercise 3-5: Bronstein unleashes Kg5!!, calculating 26 plies deep into a winning king-and-pawn ending. [%csl Gg5][%cal f4g5] }
+{ Exercise 3-5: Bronstein unleashes an immortal king march, calculating 26 plies deep into a winning king-and-pawn ending. [%csl Gg5][%cal f4g5] }
 50... b5 51. Rxg7
 { The decisive temporary rook sacrifice shattering Black's fortress. [%cal f7g7] }
 51... Rxg7 52. Kf6 Rg8 53. Kf7 Rd8 54. g7 d4 55. cxd4 Rd7+ 56. Kg6 Rxd4 57.
@@ -337,7 +330,6 @@ g8=Q { The newly crowned queen seals Black's fate. 1-[%cal g7g8q] } 57... Rg4+
 [Black "S. Christensen"]
 [Result "1-0"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Model Games"]
 [Topic "H-File Exploitation and Piece Centralization in 6.Bg3"]
 
@@ -373,9 +365,8 @@ Rxf4 Rg8 40. g3 Rg7 41. Rf6 Rh7 42. Kxd2 h5 43. Kc3 Kb7 44. Kb4 a6 45. Ka5 h4
 [Black "J. Jurek"]
 [Result "1-0"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Model Games"]
-[Topic "Confrontational London: Ignoring ...Nh5 with 7.Qe2 and 8.h4!"]
+[Topic "Confrontational London: Ignoring the knight jump to h5 with 7.Qe2 and 8.h4!"]
 
 { Model Game 32: P. Blatny vs. J. Jurek (Czech League 1991)
 
@@ -412,7 +403,6 @@ Bf6 46. Bb7 d5 47. Rf5 Ke6 48. Bc8+ Ke7 49. Bxa6 Ke6 50. Bc8+ Ke7 51. Rf3 d4
 [Black "T. Pioch"]
 [Result "1-0"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Model Games"]
 [Topic "Opposite-Wing Attacks and Queen Sacrifice Finishes"]
 
@@ -446,7 +436,6 @@ Bg5 Bg7 25. Qh7+ Kf8 26. Rh6 Re6 27. Rdh1
 [Black "M. Gurevich"]
 [Result "1-0"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Model Games"]
 [Topic "The Miles Approach: Classical 5.c4 and Central Wedge 9.d5!"]
 
@@ -457,8 +446,9 @@ Topic: Modernizing the London with Central Expansion & Cramping the Fianchetto B
 Tony Miles frequently infused London setups with classical Queen's Gambit vigor by playing an early central challenge. When Black counters, White pushes a central wedge, transforming the structure into a dominant Benoni-type clamp where Black's bishop is totally nullified. }
 1. d4 Nf6 2. Nf3 e6 3. Bf4 b6 4. e3 Bb7 5. c4
 { Miles's aggressive hybrid approach taking the game into mainstream waters. [%cal c2c4] }
-5... Bb4+ 6. Nfd2 { Unpinning the bishop while preparing Nc3. [%cal f3d2] }
-6... O-O 7. a3 Be7 8. Nc3
+5... Bb4+ 6. Nfd2
+{ Unpinning the bishop while preparing knight development. [%cal f3d2] } 6...
+O-O 7. a3 Be7 8. Nc3
 { Mobilizing the queen's knight to its most active square. [%cal b1c3] } 8...
 c5 9. d5
 { Exercise 3-7: The central pawn thrust establishes a paralyzing wedge, severely cramping Black's pieces. [%csl Gd5][%cal d4d5] }
@@ -484,7 +474,6 @@ Rfb2 Nh7 28. Nd1 Bg5 29. Bf2 Qf6 30. Qg4 Bh6 31. Ne3 Ng5 32. Nf5 h3 33. Be3 Ne7
 [Black "P. Vavrak"]
 [Result "1-0"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Model Games"]
 [Topic "Crushing Kingside Attack After Unforced h-File Opening"]
 
@@ -514,15 +503,14 @@ Qf7 24. Rh3 Nh5 25. Rf3 Qe8 26. g4
 [Site "San Diego"]
 [Date "2005.??.??"]
 [Round "3.13"]
-[White "C. Lakdawala"]
+[White "White"]
 [Black "R. Bruno"]
 [Result "1-0"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Model Games"]
 [Topic "Dismantling the Queen's Indian / Stonewall Hybrid via Pin Exploitation"]
 
-{ Model Game 36: C. Lakdawala vs. R. Bruno (San Diego 2005)
+{ Model Game 36: White vs. R. Bruno (San Diego 2005)
 
 Topic: Outplaying Hybrid Dutch Setups & Double-Directional Pins -- Result: 1-0
 
@@ -558,10 +546,10 @@ Qxd2 Nd7 12. c4 Nxe5 13. Bxe5 c5 14. dxc5
 [SetUp "1"]
 
 31. Rxe5
-{ Rxe5!! (2 points). The crushing exchange sacrifice demolishing Black's central defensive barrier! [%csl Ge5][%cal e1e5] }
+{ The crushing exchange sacrifice (2 points) demolishing Black's central defensive barrier! [%csl Ge5][%cal e1e5] }
 31... dxe5 { Black is compelled to accept. } 32. Bxe5+
-{ Bxe5+! Check! Shattering Black's king defense. [%cal d3e5] } 32... f6
-{ Blocking. } 33. Qg4
+{ Check with the bishop! Shattering Black's king defense. [%cal d3e5] } 32...
+f6 { Blocking. } 33. Qg4
 { Decisive queen centralization, creating unstoppable mating nets against the compromised king. [%cal f3g4] }
 1-0
 
@@ -579,11 +567,11 @@ Qxd2 Nd7 12. c4 Nxe5 13. Bxe5 c5 14. dxc5
 [SetUp "1"]
 
 18. Bb1
-{ Bb1! (1 point). Thematic bishop retreat clearing the battery for Qd3!. [%csl Gb1][%cal d3b1] }
+{ Thematic bishop retreat clearing the battery for the queen! (1 point) [%csl Gb1][%cal d3b1] }
 18... a5 { Black attempts queenside counterplay. } 19. Qd3
-{ Qd3! Forcing a permanent weakening of the black kingside shelter. [%cal e2d3] }
+{ Forcing a permanent weakening of the black kingside shelter. [%cal e2d3] }
 19... g6 { Weakening dark squares. } 20. Qe3
-{ Qe3! Shifting towards the kingside dark squares with decisive advantage. [%cal d3e3] }
+{ Shifting towards the kingside dark squares with decisive advantage. [%cal d3e3] }
 1-0
 
 
@@ -600,12 +588,11 @@ Qxd2 Nd7 12. c4 Nxe5 13. Bxe5 c5 14. dxc5
 [SetUp "1"]
 
 28. Bxf6
-{ Bxf6! (2 points). The thematic piece sacrifice shattering Black's defensive barrier! [%csl Gf6][%cal e5f6] }
+{ The thematic piece sacrifice (2 points) shattering Black's defensive barrier! [%csl Gf6][%cal e5f6] }
 28... Nxf6 { Black recaptures with the knight. } 29. Bxe6+
-{ Bxe6+! Removing key central pawns with check. [%cal c4e6] } 29... Kh8
+{ Removing key central pawns with check. [%cal c4e6] } 29... Kh8
 { King moves. } 30. Bxc8
-{ Bxc8! Winning the exchange with an overwhelmingly winning attack. [%cal e6c8] }
-1-0
+{ Winning the exchange with an overwhelmingly winning attack. [%cal e6c8] } 1-0
 
 
 
@@ -621,11 +608,11 @@ Qxd2 Nd7 12. c4 Nxe5 13. Bxe5 c5 14. dxc5
 [SetUp "1"]
 
 24. Bxh7+
-{ Bxh7+! (2 points). The classic Greek Gift sacrifice dragging the king into the open! [%csl Gh7][%cal d3h7] }
+{ the bishop sacrifice on h7 (2 points). The classic Greek Gift sacrifice dragging the king into the open! [%csl Gh7][%cal d3h7] }
 24... Kxh7 { King captures. } 25. Bxd6
-{ Bxd6! The crucial in-between move removing the defender of c8 and winning a pawn. [%cal g3d6] }
+{ The crucial in-between move removing the defender of c8 and winning a pawn. [%cal g3d6] }
 25... Qxd6 { Recapturing. } 26. Qc2+
-{ Qc2+! Decisive fork picking off the c6-bishop with total control over the open c-file. [%cal e2c2] }
+{ Decisive fork picking off the c6-bishop with total control over the open c-file. [%cal e2c2] }
 1/2-1/2
 
 
@@ -642,10 +629,10 @@ Qxd2 Nd7 12. c4 Nxe5 13. Bxe5 c5 14. dxc5
 [SetUp "1"]
 
 50. Kg5
-{ Kg5!! (2 points). Bronstein calculates 26 plies deep into a forced winning king and pawn endgame! [%csl Gg5][%cal f4g5] }
+{ Bronstein calculates 26 plies deep into a forced winning king march! (2 points) into a forced winning king and pawn endgame! [%csl Gg5][%cal f4g5] }
 50... b5 { Desperation counterplay. } 51. Rxg7
-{ Rxg7! The temporary rook sacrifice forcing Black into zugzwang. [%cal f7g7] }
-51... Rxg7 { Recapturing. } 52. Kf6
+{ The temporary rook sacrifice forcing Black into zugzwang. [%cal f7g7] } 51...
+Rxg7 { Recapturing. } 52. Kf6
 { The white king marches forward decisively, escorting the passed pawn all the way to queen. [%cal g5f6] }
 1-0
 
@@ -663,11 +650,11 @@ Qxd2 Nd7 12. c4 Nxe5 13. Bxe5 c5 14. dxc5
 [SetUp "1"]
 
 33. Nxd7
-{ Nxd7! (1 point). Liquidating into a completely winning rook endgame. [%csl Gd7][%cal c5d7] }
+{ Liquidating into a completely winning rook endgame (1 point). [%csl Gd7][%cal c5d7] }
 33... exd3 { Black takes the queen. } 34. Nxf6
-{ Nxf6! Eliminating the knight while netting decisive material. [%cal d7f6] }
-34... d2+ { Check. } 35. Kd1
-{ Kd1! Neutralizing the pawn. White wins easily. [%cal c1d1] } 1-0
+{ Eliminating the knight while netting decisive material. [%cal d7f6] } 34...
+d2+ { Check. } 35. Kd1
+{ Neutralizing the pawn. White wins easily. [%cal c1d1] } 1-0
 
 
 
@@ -689,11 +676,11 @@ Qxd2 Nd7 12. c4 Nxe5 13. Bxe5 c5 14. dxc5
 
 
 
-[Event "Exercise 3-8: Lakdawala - Bruno (Move 24)"]
+[Event "Exercise 3-8: White - Bruno (Move 24)"]
 [Site "San Diego"]
 [Date "2005.??.??"]
 [Round "3.E08"]
-[White "C. Lakdawala"]
+[White "White"]
 [Black "R. Bruno"]
 [Result "1-0"]
 [Annotator "Chess Analysis"]
@@ -708,7 +695,7 @@ Qxd2 Nd7 12. c4 Nxe5 13. Bxe5 c5 14. dxc5
 
 
 
-[Event "Chapter 03: London versus Queen's Indian - Lichess Exercise 01"]
+[Event "London versus Queen's Indian - Lichess Exercise 01"]
 [Site "https://lichess.org/training/007XE"]
 [Date "2026.10.11"]
 [Round "3.51"]
@@ -718,7 +705,6 @@ Qxd2 Nd7 12. c4 Nxe5 13. Bxe5 c5 14. dxc5
 [FEN "2kr3r/p1p1Rpp1/2p2n1p/8/8/1P6/P1P2PPP/RNB3K1 b - - 0 16"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Lichess Exercises"]
 [PuzzleId "007XE"]
 [PuzzleRating "607"]
@@ -739,7 +725,7 @@ Objective: Find the forced tactical sequence! [%csl Gd8,Gd1,Rg1,Re1,Rf1,Rh1,Rc1]
 
 
 
-[Event "Chapter 03: London versus Queen's Indian - Lichess Exercise 02"]
+[Event "London versus Queen's Indian - Lichess Exercise 02"]
 [Site "https://lichess.org/training/00ad3"]
 [Date "2026.10.11"]
 [Round "3.52"]
@@ -749,7 +735,6 @@ Objective: Find the forced tactical sequence! [%csl Gd8,Gd1,Rg1,Re1,Rf1,Rh1,Rc1]
 [FEN "2kr3r/ppp2p2/2nb1n1p/4q1p1/Q1N5/2P1B3/PP2NPPP/R4RK1 b - - 3 13"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Lichess Exercises"]
 [PuzzleId "00ad3"]
 [PuzzleRating "653"]
@@ -768,7 +753,7 @@ Objective: Find the forced tactical sequence! [%csl Ge5,Gh2,Rg1][%cal Ge5h2] }
 
 
 
-[Event "Chapter 03: London versus Queen's Indian - Lichess Exercise 03"]
+[Event "London versus Queen's Indian - Lichess Exercise 03"]
 [Site "https://lichess.org/training/00HEh"]
 [Date "2026.10.11"]
 [Round "3.53"]
@@ -778,7 +763,6 @@ Objective: Find the forced tactical sequence! [%csl Ge5,Gh2,Rg1][%cal Ge5h2] }
 [FEN "3r2k1/pp3ppp/2p3b1/2n3P1/2B2q1P/5N2/PPP1QP2/4R1K1 w - - 0 24"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Lichess Exercises"]
 [PuzzleId "00HEh"]
 [PuzzleRating "812"]
@@ -799,7 +783,7 @@ Objective: Find the forced tactical sequence! [%csl Ge2,Ge8,Rg8][%cal Ge2e8] }
 
 
 
-[Event "Chapter 03: London versus Queen's Indian - Lichess Exercise 04"]
+[Event "London versus Queen's Indian - Lichess Exercise 04"]
 [Site "https://lichess.org/training/00eNe"]
 [Date "2026.10.11"]
 [Round "3.54"]
@@ -809,7 +793,6 @@ Objective: Find the forced tactical sequence! [%csl Ge2,Ge8,Rg8][%cal Ge2e8] }
 [FEN "4r1k1/p1p2ppp/2p1r3/3q4/P2B4/1P1P4/2Q2PPP/2R1R1K1 b - - 0 21"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Lichess Exercises"]
 [PuzzleId "00eNe"]
 [PuzzleRating "900"]
@@ -830,7 +813,7 @@ Objective: Find the forced tactical sequence! [%csl Ge6,Ge1,Rg1][%cal Ge6e1] }
 
 
 
-[Event "Chapter 03: London versus Queen's Indian - Lichess Exercise 05"]
+[Event "London versus Queen's Indian - Lichess Exercise 05"]
 [Site "https://lichess.org/training/01KyF"]
 [Date "2026.10.11"]
 [Round "3.55"]
@@ -840,7 +823,6 @@ Objective: Find the forced tactical sequence! [%csl Ge6,Ge1,Rg1][%cal Ge6e1] }
 [FEN "5rk1/6bp/1pQ1p1p1/1Pp5/2P4q/4N2P/5PP1/1R4K1 b - - 1 32"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Lichess Exercises"]
 [PuzzleId "01KyF"]
 [PuzzleRating "1087"]
@@ -861,7 +843,7 @@ Objective: Find the forced tactical sequence! [%csl Gh4,Gf2,Rg1,Rg2][%cal Gh4f2,
 
 
 
-[Event "Chapter 03: London versus Queen's Indian - Lichess Exercise 06"]
+[Event "London versus Queen's Indian - Lichess Exercise 06"]
 [Site "https://lichess.org/training/01KVi"]
 [Date "2026.10.11"]
 [Round "3.56"]
@@ -871,7 +853,6 @@ Objective: Find the forced tactical sequence! [%csl Gh4,Gf2,Rg1,Rg2][%cal Gh4f2,
 [FEN "2r5/1p6/p2p3R/3qpkP1/4np2/3B4/PP6/1K4R1 w - - 0 32"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Lichess Exercises"]
 [PuzzleId "01KVi"]
 [PuzzleRating "1252"]
@@ -890,7 +871,7 @@ Objective: Find the forced tactical sequence! [%csl Gh6,Gf6,Rf5][%cal Gh6f6] }
 
 
 
-[Event "Chapter 03: London versus Queen's Indian - Lichess Exercise 07"]
+[Event "London versus Queen's Indian - Lichess Exercise 07"]
 [Site "https://lichess.org/training/00ft3"]
 [Date "2026.10.11"]
 [Round "3.57"]
@@ -900,7 +881,6 @@ Objective: Find the forced tactical sequence! [%csl Gh6,Gf6,Rf5][%cal Gh6f6] }
 [FEN "8/p7/2R3p1/4Nn2/2P2k1p/7K/Pr6/8 w - - 4 51"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Lichess Exercises"]
 [PuzzleId "00ft3"]
 [PuzzleRating "1264"]
@@ -921,7 +901,7 @@ Objective: Find the forced tactical sequence! [%csl Ge5,Gd3,Rb2,Rf4][%cal Ge5d3,
 
 
 
-[Event "Chapter 03: London versus Queen's Indian - Lichess Exercise 08"]
+[Event "London versus Queen's Indian - Lichess Exercise 08"]
 [Site "https://lichess.org/training/01EMd"]
 [Date "2026.10.11"]
 [Round "3.58"]
@@ -931,7 +911,6 @@ Objective: Find the forced tactical sequence! [%csl Ge5,Gd3,Rb2,Rf4][%cal Ge5d3,
 [FEN "r6k/3nq1pp/3pBp2/2p1nP2/1p2R2Q/1P5P/r5P1/2B1R1K1 w - - 7 32"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Lichess Exercises"]
 [PuzzleId "01EMd"]
 [PuzzleRating "1328"]
@@ -952,7 +931,7 @@ Objective: Find the forced tactical sequence! [%csl Gh4,Gh7,Rh8][%cal Gh4h7] }
 
 
 
-[Event "Chapter 03: London versus Queen's Indian - Lichess Exercise 09"]
+[Event "London versus Queen's Indian - Lichess Exercise 09"]
 [Site "https://lichess.org/training/01LaG"]
 [Date "2026.10.11"]
 [Round "3.59"]
@@ -962,7 +941,6 @@ Objective: Find the forced tactical sequence! [%csl Gh4,Gh7,Rh8][%cal Gh4h7] }
 [FEN "6rk/5R2/3p1q1p/3P2pQ/1P2P3/3P1p1P/P1r3PB/1R5K b - - 1 28"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Lichess Exercises"]
 [PuzzleId "01LaG"]
 [PuzzleRating "1582"]
@@ -984,7 +962,7 @@ Objective: Find the forced tactical sequence! [%csl Gf3,Gg2,Rh1][%cal Gf3g2] }
 
 
 
-[Event "Chapter 03: London versus Queen's Indian - Lichess Exercise 10"]
+[Event "London versus Queen's Indian - Lichess Exercise 10"]
 [Site "https://lichess.org/training/01bS3"]
 [Date "2026.10.11"]
 [Round "3.60"]
@@ -994,7 +972,6 @@ Objective: Find the forced tactical sequence! [%csl Gf3,Gg2,Rh1][%cal Gf3g2] }
 [FEN "3r1rk1/2p2ppp/N1n1p1bq/1p5n/3P4/P1B2P2/1P2B1PP/2RQR2K b - - 0 20"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Lichess Exercises"]
 [PuzzleId "01bS3"]
 [PuzzleRating "1624"]
@@ -1015,7 +992,7 @@ Objective: Find the forced tactical sequence! [%csl Gh5,Gg3,Rh1][%cal Gh5g3] }
 
 
 
-[Event "Chapter 03: London versus Queen's Indian - Lichess Exercise 11"]
+[Event "London versus Queen's Indian - Lichess Exercise 11"]
 [Site "https://lichess.org/training/00Ueq"]
 [Date "2026.10.11"]
 [Round "3.61"]
@@ -1025,7 +1002,6 @@ Objective: Find the forced tactical sequence! [%csl Gh5,Gg3,Rh1][%cal Gh5g3] }
 [FEN "r1b3k1/pp4b1/n1pqprQ1/4p3/2P2PP1/P2B4/1P6/R1B1K2R w KQ - 2 20"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Lichess Exercises"]
 [PuzzleId "00Ueq"]
 [PuzzleRating "1671"]
@@ -1046,7 +1022,7 @@ Objective: Find the forced tactical sequence! [%csl Gh1,Gh8,Rg8][%cal Gh1h8] }
 
 
 
-[Event "Chapter 03: London versus Queen's Indian - Lichess Exercise 12"]
+[Event "London versus Queen's Indian - Lichess Exercise 12"]
 [Site "https://lichess.org/training/01H66"]
 [Date "2026.10.11"]
 [Round "3.62"]
@@ -1056,7 +1032,6 @@ Objective: Find the forced tactical sequence! [%csl Gh1,Gh8,Rg8][%cal Gh1h8] }
 [FEN "4r3/6K1/8/4R1P1/1PpP4/P1P3k1/8/4b3 b - - 6 52"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Lichess Exercises"]
 [PuzzleId "01H66"]
 [PuzzleRating "1692"]
@@ -1080,7 +1055,7 @@ Bxc3 { [%csl Gc3][%cal Ge1c3] } 54. Kg6 { [%csl Gg6][%cal Gg7g6] } 54... Bxe5
 
 
 
-[Event "Chapter 03: London versus Queen's Indian - Lichess Exercise 13"]
+[Event "London versus Queen's Indian - Lichess Exercise 13"]
 [Site "https://lichess.org/training/01yjb"]
 [Date "2026.10.11"]
 [Round "3.63"]
@@ -1090,7 +1065,6 @@ Bxc3 { [%csl Gc3][%cal Ge1c3] } 54. Kg6 { [%csl Gg6][%cal Gg7g6] } 54... Bxe5
 [FEN "4r1k1/pp1b3p/2p1r2B/3p3p/4pQq1/8/P5PP/R4R1K w - - 10 30"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Lichess Exercises"]
 [PuzzleId "01yjb"]
 [PuzzleRating "1787"]
@@ -1111,7 +1085,7 @@ Objective: Find the forced tactical sequence! [%csl Gf4,Gf8,Rg8][%cal Gf4f8] }
 
 
 
-[Event "Chapter 03: London versus Queen's Indian - Lichess Exercise 14"]
+[Event "London versus Queen's Indian - Lichess Exercise 14"]
 [Site "https://lichess.org/training/029pZ"]
 [Date "2026.10.11"]
 [Round "3.64"]
@@ -1121,7 +1095,6 @@ Objective: Find the forced tactical sequence! [%csl Gf4,Gf8,Rg8][%cal Gf4f8] }
 [FEN "r4rk1/ppp2pbp/3q1np1/8/8/1P2PQ2/PBPP2PP/RN3RK1 b - - 4 13"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Lichess Exercises"]
 [PuzzleId "029pZ"]
 [PuzzleRating "1799"]
@@ -1142,7 +1115,7 @@ Bxb2
 
 
 
-[Event "Chapter 03: London versus Queen's Indian - Lichess Exercise 15"]
+[Event "London versus Queen's Indian - Lichess Exercise 15"]
 [Site "https://lichess.org/training/01Wnj"]
 [Date "2026.10.11"]
 [Round "3.65"]
@@ -1152,7 +1125,6 @@ Bxb2
 [FEN "5rk1/p4ppp/1p6/1Qb1P3/8/P4N2/1Pq2PPP/4R1K1 b - - 2 28"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Lichess Exercises"]
 [PuzzleId "01Wnj"]
 [PuzzleRating "1825"]
@@ -1173,7 +1145,7 @@ Objective: Find the forced tactical sequence! [%csl Gc5,Gf2,Re1,Rg1][%cal Gc5f2,
 
 
 
-[Event "Chapter 03: London versus Queen's Indian - Lichess Exercise 16"]
+[Event "London versus Queen's Indian - Lichess Exercise 16"]
 [Site "https://lichess.org/training/00C3O"]
 [Date "2026.10.11"]
 [Round "3.66"]
@@ -1183,7 +1155,6 @@ Objective: Find the forced tactical sequence! [%csl Gc5,Gf2,Re1,Rg1][%cal Gc5f2,
 [FEN "r2qkbnr/pp4pp/2p2p2/4n2b/2B1P3/2N2N2/PPP1Q1PP/R1B2RK1 b kq - 1 10"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Lichess Exercises"]
 [PuzzleId "00C3O"]
 [PuzzleRating "2037"]
@@ -1203,7 +1174,7 @@ Qd4+ { Decisive check winning overwhelming material! [%csl Gd4][%cal Gd8d4] } *
 
 
 
-[Event "Chapter 03: London versus Queen's Indian - Lichess Exercise 17"]
+[Event "London versus Queen's Indian - Lichess Exercise 17"]
 [Site "https://lichess.org/training/01zxR"]
 [Date "2026.10.11"]
 [Round "3.67"]
@@ -1213,7 +1184,6 @@ Qd4+ { Decisive check winning overwhelming material! [%csl Gd4][%cal Gd8d4] } *
 [FEN "7k/r2q4/p5R1/NpPp1r1p/1P1P2nK/3QN1P1/P7/7R b - - 6 36"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Lichess Exercises"]
 [PuzzleId "01zxR"]
 [PuzzleRating "2083"]
@@ -1236,7 +1206,7 @@ Rh6+ { Forcing check! [%csl Gh6][%cal Gg6h6] } 39... Kg8
 
 
 
-[Event "Chapter 03: London versus Queen's Indian - Lichess Exercise 18"]
+[Event "London versus Queen's Indian - Lichess Exercise 18"]
 [Site "https://lichess.org/training/00wiq"]
 [Date "2026.10.11"]
 [Round "3.68"]
@@ -1246,7 +1216,6 @@ Rh6+ { Forcing check! [%csl Gh6][%cal Gg6h6] } 39... Kg8
 [FEN "8/2N5/8/1p4p1/1P3k1p/P4b1P/5K2/8 w - - 0 54"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Lichess Exercises"]
 [PuzzleId "00wiq"]
 [PuzzleRating "2092"]
@@ -1269,7 +1238,7 @@ Objective: Find the forced tactical sequence! [%csl Gc7,Ge6][%cal Gc7e6] }
 
 
 
-[Event "Chapter 03: London versus Queen's Indian - Lichess Exercise 19"]
+[Event "London versus Queen's Indian - Lichess Exercise 19"]
 [Site "https://lichess.org/training/01vLC"]
 [Date "2026.10.11"]
 [Round "3.69"]
@@ -1279,7 +1248,6 @@ Objective: Find the forced tactical sequence! [%csl Gc7,Ge6][%cal Gc7e6] }
 [FEN "3r2k1/5p2/1p2p2p/q3P3/5P1p/P4Q2/6PK/2R5 w - - 0 35"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Lichess Exercises"]
 [PuzzleId "01vLC"]
 [PuzzleRating "2127"]
@@ -1301,7 +1269,7 @@ Objective: Find the forced tactical sequence! [%csl Gf3,Gg4][%cal Gf3g4] }
 
 
 
-[Event "Chapter 03: London versus Queen's Indian - Lichess Exercise 20"]
+[Event "London versus Queen's Indian - Lichess Exercise 20"]
 [Site "https://lichess.org/training/00Gz6"]
 [Date "2026.10.11"]
 [Round "3.70"]
@@ -1311,7 +1279,6 @@ Objective: Find the forced tactical sequence! [%csl Gf3,Gg4][%cal Gf3g4] }
 [FEN "r7/p4kp1/1p4p1/2qNn3/Q7/4PP2/PP3K2/6R1 w - - 1 26"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Lichess Exercises"]
 [PuzzleId "00Gz6"]
 [PuzzleRating "2264"]
@@ -1333,7 +1300,7 @@ Objective: Find the forced tactical sequence! [%csl Ga4,Gf4,Re3,Rf3][%cal Ga4f4,
 
 
 
-[Event "Chapter 03: London versus Queen's Indian - Lichess Exercise 21"]
+[Event "London versus Queen's Indian - Lichess Exercise 21"]
 [Site "https://lichess.org/training/01TCa"]
 [Date "2026.10.11"]
 [Round "3.71"]
@@ -1343,7 +1310,6 @@ Objective: Find the forced tactical sequence! [%csl Ga4,Gf4,Re3,Rf3][%cal Ga4f4,
 [FEN "2n5/p1k5/7p/5Kp1/P1B2pP1/5P2/7P/8 b - - 1 46"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Lichess Exercises"]
 [PuzzleId "01TCa"]
 [PuzzleRating "2417"]
@@ -1366,7 +1332,7 @@ Objective: Find the forced tactical sequence! [%csl Gc8,Gd6,Rc4,Rf5][%cal Gc8d6,
 
 
 
-[Event "Chapter 03: London versus Queen's Indian - Lichess Exercise 22"]
+[Event "London versus Queen's Indian - Lichess Exercise 22"]
 [Site "https://lichess.org/training/01y0W"]
 [Date "2026.10.11"]
 [Round "3.72"]
@@ -1376,7 +1342,6 @@ Objective: Find the forced tactical sequence! [%csl Gc8,Gd6,Rc4,Rf5][%cal Gc8d6,
 [FEN "1k3q1r/1p3P2/p1p1Q3/3pb3/4p3/8/PP4PP/1R3R1K b - - 2 28"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Lichess Exercises"]
 [PuzzleId "01y0W"]
 [PuzzleRating "2418"]
@@ -1399,7 +1364,7 @@ Objective: Find the forced tactical sequence! [%csl Gh8,Gh2][%cal Gh8h2] }
 
 
 
-[Event "Chapter 03: London versus Queen's Indian - Lichess Exercise 23"]
+[Event "London versus Queen's Indian - Lichess Exercise 23"]
 [Site "https://lichess.org/training/01icD"]
 [Date "2026.10.11"]
 [Round "3.73"]
@@ -1409,7 +1374,6 @@ Objective: Find the forced tactical sequence! [%csl Gh8,Gh2][%cal Gh8h2] }
 [FEN "3r1rk1/2p1q1p1/p7/Q2Rp2b/7P/2N1P1B1/PP3P2/2K5 w - - 2 25"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Lichess Exercises"]
 [PuzzleId "01icD"]
 [PuzzleRating "2558"]
@@ -1423,14 +1387,14 @@ Difficulty Rating: 2558 (★★★)
 Themes: crushing master short middlegame fork masterVsMaster
 To Move: White
 
-Objective: Find the forced tactical sequence! [%csl Gd5,Ge5,Re3,Ra5][%cal Gd5e5,Re5e3,Re5a5] }
+Objective: Find the forced tactical sequence! [%csl Gd5,Ge5,Re3,the rook to a5][%cal Gd5e5,Re5e3,Re5a5] }
 25. Rxe5 { [%csl Ge5][%cal Gd5e5] } 25... Qd7 { [%csl Gd7][%cal Ge7d7] } 26.
 Rd5
 { Winning material and securing a winning position. [%csl Gd5][%cal Ge5d5] } *
 
 
 
-[Event "Chapter 03: London versus Queen's Indian - Lichess Exercise 24"]
+[Event "London versus Queen's Indian - Lichess Exercise 24"]
 [Site "https://lichess.org/training/004zh"]
 [Date "2026.10.11"]
 [Round "3.74"]
@@ -1440,7 +1404,6 @@ Rd5
 [FEN "4b1k1/4Pr2/3R2pp/1ppBP2q/8/PP4P1/2P4P/3R3K w - - 3 39"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Lichess Exercises"]
 [PuzzleId "004zh"]
 [PuzzleRating "2624"]
@@ -1462,6 +1425,4 @@ Bxf7 { [%csl Gf7][%cal Gd5f7] } 40... Bxf7 { [%csl Gf7][%cal Ge8f7] } 41. Rd8
 43. e8=Q+ { Forcing check! [%csl Ge8][%cal Ge7e8] } 43... Qxe8
 { [%csl Ge8][%cal Ge5e8] } 44. Rxe8
 { Winning material and securing a winning position. [%csl Ge8][%cal Gd8e8] } *
-
-
 

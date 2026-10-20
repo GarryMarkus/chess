@@ -1,4 +1,4 @@
-[Event "Chapter 01: The Default Variation - Model Game 01"]
+[Event "The Default Variation - Model Game 01"]
 [Site "Stary Smokovec"]
 [Date "1988.??.??"]
 [Round "1.01b"]
@@ -6,7 +6,6 @@
 [Black "J. Pribyl"]
 [Result "0-1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Model Games"]
 [Topic "Foundational Model Game: The Godfather of the Pribyl/Rat in Action"]
 
@@ -26,7 +25,7 @@ Kh3 Nd5 40. R4b3 Nc3 41. Ra1 Ndxb5 0-1
 
 
 
-[Event "Chapter 01: The Default Variation - Model Game 02"]
+[Event "The Default Variation - Model Game 02"]
 [Site "Amsterdam"]
 [Date "1973.??.??"]
 [Round "1.02"]
@@ -34,7 +33,6 @@ Kh3 Nd5 40. R4b3 Nc3 41. Ra1 Ndxb5 0-1
 [Black "Tigran Petrosian"]
 [Result "0-1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Model Games"]
 [Topic "Quiet 5.Be2 Lines & The Petrosian Knight Manoeuvre"]
 
@@ -120,21 +118,20 @@ Kg5 47. Kg2 Ne1+ 48. Kf1 Nd3 49. Ba1 Nf4 50. Nxf4 Kxf4 ) ) 4... Bh5 5. Bd3 e6
 
 
 
-[Event "Chapter 01: The Default Variation - Model Game 03"]
+[Event "The Default Variation - Model Game 03"]
 [Site "San Diego"]
 [Date "2011.??.??"]
 [Round "1.03"]
 [White "L. Sussman"]
-[Black "Cyrus Lakdawala"]
+[Black "Black"]
 [Result "0-1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Model Games"]
 [Topic "Handling 7.e5 Space Grabs & The 20.Nxd5! Sacrifice"]
 
 { CHAPTER 01: THE DEFAULT VARIATION
 
-MODEL GAME 3: SUSSMAN - LAKDAWALA (SAN DIEGO 2011)
+MODEL GAME 3: SUSSMAN - THE AUTHOR (SAN DIEGO 2011)
 
 A modern practical masterclass on handling White's aggressive central pushes. When White pushes the central pawn forward aggressively, Black avoids drawish simplifications, locks the queenside with thematic wing advances, absorbs White's speculative sacrifice in the center, and consolidates with clinical precision. [%csl Ge5,Gd4][%cal c6c5,f7f6] }
 1. d4 { Queen's pawn opening. } 1... d6 { The universal opening response. } 2.
@@ -168,7 +165,7 @@ $1
 
 
 
-[Event "Chapter 01: The Default Variation - Model Game 04"]
+[Event "The Default Variation - Model Game 04"]
 [Site "Key West"]
 [Date "1994.??.??"]
 [Round "1.04"]
@@ -176,7 +173,6 @@ $1
 [Black "Joel Benjamin"]
 [Result "0-1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Model Games"]
 [Topic "The Ultra-Sharp 6.h3 Bh5 7.g4 Bg6 8.Be3 Line"]
 
@@ -194,7 +190,7 @@ d5 { Striking back in the center! [%cal d6d5] } 11. f3 Qc7 12. e5 h5 $1
 14. hxg4 Ne4 15. Ncxe4 dxe4 16. f5 exf5 17. gxf5 Nxe5 $3
 { The hidden clause in fine print! A thunderbolt sacrifice that dismantles White's center. [%csl Ge5][%cal d7e5] }
 18. Nxe4 Nd3 $1
-{ Cute! Uncovering the mate threat on h2 and blocking Bf4. [%csl Gh2][%cal e5d3] }
+{ Cute! Uncovering the mate threat on h2 and blocking the bishop diagonal. [%csl Gh2][%cal e5d3] }
 19. Rf3 Qh2+ 20. Kf1 Nxb2 21. Qb1 Bxf5 $1
 { Exercise (combination alert): The bishop is untouchable due to devastating mating lines. [%cal g6f5] }
 22. Nf2 Bh3+ 23. Rxh3 Rxh3 24. Qxb2 Rxe3 25. Qxb7 Rd8 26. Bc4 Kf8 27. Qxc6 Qf4
@@ -204,7 +200,7 @@ d5 { Striking back in the center! [%cal d6d5] } 11. f3 Qc7 12. e5 h5 $1
 
 
 
-[Event "Chapter 01: The Default Variation - Model Game 05"]
+[Event "The Default Variation - Model Game 05"]
 [Site "New York"]
 [Date "1997.??.??"]
 [Round "1.05"]
@@ -212,7 +208,6 @@ d5 { Striking back in the center! [%cal d6d5] } 11. f3 Qc7 12. e5 h5 $1
 [Black "Garry Kasparov"]
 [Result "1/2-1/2"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Model Games"]
 [Topic "Kasparov's 20...e5!! Pawn Sac against Deep Blue"]
 
@@ -237,7 +232,7 @@ Rde8 19. Re1 Rhf8 20. Nd1 e5 $3
 32. Rh3 Ref8 33. Nd4 Rf2 34. Rb1 Rg2 35. Nce2 Rxg4 36. Nxe6+ Nxe6 37. Nd4 Nxd4
 38. exd4 Rxd4 39. Rg1 Rc4 40. Rxg6 Rxc2 41. Rxg7+ Kb6 42. Rb3+ Kc5 43. Rxa7
 Rf1+ 44. Rb1 Rff2 45. Rb4 $3
-{ Deep Blue's miraculous computer swindle! Defending against mate on a2 while threatening Ra5 mate. [%csl Ga2,Ga5][%cal b1b4] }
+{ Deep Blue's miraculous computer swindle! Defending against mate on a2 while threatening the rook to a5 mate. [%csl Ga2,Ga5][%cal b1b4] }
 45... Rc1+ 46. Rb1 Rcc2 47. Rb4 Rc1+ 48. Rb1 Rxb1+ 49. Kxb1 Re2 50. Re7 Rh2 51.
 Rh7 Kc4 52. Rc7 c5 53. e6 Rxh4 54. e7 Re4 55. a4 Kb3 56. Kc1
 { Drawn! The players agreed to a draw in a completely equal queen endgame. [%cal b1c1] }
@@ -245,7 +240,7 @@ Rh7 Kc4 52. Rc7 c5 53. e6 Rxh4 54. e7 Re4 55. a4 Kb3 56. Kc1
 
 
 
-[Event "Chapter 01: The Default Variation - Model Game 06"]
+[Event "The Default Variation - Model Game 06"]
 [Site "Swidnica"]
 [Date "1997.??.??"]
 [Round "1.06"]
@@ -253,7 +248,6 @@ Rh7 Kc4 52. Rc7 c5 53. e6 Rxh4 54. e7 Re4 55. a4 Kb3 56. Kc1
 [Black "Vladimir Malaniuk"]
 [Result "0-1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Model Games"]
 [Topic "The Forcing 8...h5! Counter against 8.h4"]
 
@@ -277,7 +271,7 @@ Kf2 Rxc5 33. Qf8 Rc8 34. Qe7 Qg4 35. Rxd5 Qxh4+ 36. Ke3 Qe1+ $1
 
 
 
-[Event "Chapter 01: The Default Variation - Model Game 07"]
+[Event "The Default Variation - Model Game 07"]
 [Site "German League"]
 [Date "2007.??.??"]
 [Round "1.07"]
@@ -285,7 +279,6 @@ Kf2 Rxc5 33. Qf8 Rc8 34. Qe7 Qg4 35. Rxd5 Qxh4+ 36. Ke3 Qe1+ $1
 [Black "R. Tischbierek"]
 [Result "1-0"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Model Games"]
 [Topic "The Fluid 8...h6 Line & The ...Bg8! Rope-a-Dope Retreat"]
 
@@ -313,7 +306,7 @@ Kxb7 30. Be4+ Kb8 31. Qc6 Rd7 32. Qxd7 Qa6 33. Qe8+ Qc8 $4
 
 
 
-[Event "Chapter 01: The Default Variation - Model Game 08"]
+[Event "The Default Variation - Model Game 08"]
 [Site "Tula"]
 [Date "2003.??.??"]
 [Round "1.08"]
@@ -321,7 +314,6 @@ Kxb7 30. Be4+ Kb8 31. Qc6 Rd7 32. Qxd7 Qa6 33. Qe8+ Qc8 $4
 [Black "Roman Ovetchkin"]
 [Result "0-1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Model Games"]
 [Topic "Refuting Premature Pins (7.Bg5?!) & Dark-Square Dominance"]
 
@@ -350,6 +342,4 @@ Qb6 35. Nf4 Re5
 { Exercise (combination alert): The killing blow! Deflecting the queen and winning on the spot. [%csl Gc4,Gd3][%cal f7c4] }
 39. Qd2 { If White moves the queen... } 39... d3
 { Pawn fork crashing through White's defenses! [%csl Gd3][%cal d4d3] } 0-1
-
-
 

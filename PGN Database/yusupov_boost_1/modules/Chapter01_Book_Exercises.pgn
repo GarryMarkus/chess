@@ -1,4 +1,4 @@
-[Event "Chapter 01: The Windmill - Book Exercise 1-01"]
+[Event "The windmill - Book Exercise 01"]
 [Site "Kreichik – Laitgeb, Vienna 1951"]
 [Date "2026.10.20"]
 [Round "1.21"]
@@ -8,13 +8,14 @@
 [FEN "3n3r/2p3k1/1pbbpRpp/6r1/3P4/2PBQ2P/q5P1/5RK1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Book Exercises"]
 [ExerciseNumber "1-1"]
 [Difficulty "★"]
 [Points "1 point"]
 
-{ Book Exercise 1-1 (The Windmill Sweep)
+{ Position given as a starting diagram.
+
+Book Exercise 1-1 (The Windmill Sweep)
 Game: Kreichik – Laitgeb, Vienna 1951
 
 Difficulty: ★ | Award: 1 point
@@ -46,7 +47,7 @@ Ra6+ $1
 
 
 
-[Event "Chapter 01: The Windmill - Book Exercise 1-02"]
+[Event "The windmill - Book Exercise 02"]
 [Site "L. Schmid – Muth, 1950"]
 [Date "2026.10.20"]
 [Round "1.22"]
@@ -56,13 +57,14 @@ Ra6+ $1
 [FEN "r4k1r/pppR2pp/2n2p2/7B/4PB2/2Q5/qP3PPP/2K5 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Book Exercises"]
 [ExerciseNumber "1-2"]
 [Difficulty "★★"]
 [Points "2 points"]
 
-{ Book Exercise 1-2 (Keep the Windmill Working)
+{ Position given as a starting diagram.
+
+Book Exercise 1-2 (Keep the Windmill Working)
 Game: L. Schmid – Muth, 1950
 
 Difficulty: ★★ | Award: 2 points
@@ -90,7 +92,7 @@ Rxe8+ $1 { Winning the queen. [%csl Kf7][%cal Ra8e8] } 11... Kf7 12. Rxh8 $18
 
 
 
-[Event "Chapter 01: The Windmill - Book Exercise 1-03"]
+[Event "The windmill - Book Exercise 03"]
 [Site "A. Beni – Schwarzbach, Austria 1969"]
 [Date "2026.10.20"]
 [Round "1.23"]
@@ -100,13 +102,14 @@ Rxe8+ $1 { Winning the queen. [%csl Kf7][%cal Ra8e8] } 11... Kf7 12. Rxh8 $18
 [FEN "r4rk1/1p1n1ppp/p1b4q/5P2/3BP3/1BP2Q2/P1P4P/1K4R1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Book Exercises"]
 [ExerciseNumber "1-3"]
 [Difficulty "★★"]
 [Points "2 points"]
 
-{ Book Exercise 1-3 (Deflection for the Battery)
+{ Position given as a starting diagram.
+
+Book Exercise 1-3 (Deflection for the Battery)
 Game: A. Beni – Schwarzbach, Austria 1969
 
 Difficulty: ★★ | Award: 2 points
@@ -130,7 +133,7 @@ Rg7+ $1 { Returning with check. [%csl Kh8][%cal Rf7g7] } 4... Kh8 5. Rg8#
 
 
 
-[Event "Chapter 01: The Windmill - Book Exercise 1-04"]
+[Event "The windmill - Book Exercise 04"]
 [Site "G. Antunac – R. Hübner, Dresden 1969"]
 [Date "2026.10.20"]
 [Round "1.24"]
@@ -140,13 +143,14 @@ Rg7+ $1 { Returning with check. [%csl Kh8][%cal Rf7g7] } 4... Kh8 5. Rg8#
 [FEN "r2nk1r1/pb3q1p/4p3/3p2pQ/8/BP6/PP3PPP/2R1R1K1 w q - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Book Exercises"]
 [ExerciseNumber "1-4"]
 [Difficulty "★★"]
 [Points "2 points"]
 
-{ Book Exercise 1-4 (Rook Penetration on the 7th)
+{ Position given as a starting diagram.
+
+Book Exercise 1-4 (Rook Penetration on the 7th)
 Game: G. Antunac – R. Hübner, Dresden 1969
 
 Difficulty: ★★ | Award: 2 points
@@ -169,7 +173,7 @@ Ke8 6. Rxh5 $18
 
 
 
-[Event "Chapter 01: The Windmill - Book Exercise 1-05"]
+[Event "The windmill - Book Exercise 05"]
 [Site "F. Dos Santos – M. Ginzburg, San Rafael 1992"]
 [Date "2026.10.20"]
 [Round "1.25"]
@@ -179,13 +183,14 @@ Ke8 6. Rxh5 $18
 [FEN "r5k1/pp3pp1/1qp3p1/3br3/5B2/3P3P/PPP2QP1/R4RK1 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Book Exercises"]
 [ExerciseNumber "1-5"]
 [Difficulty "★"]
 [Points "1 point"]
 
-{ Book Exercise 1-5 (Reverse Windmill)
+{ Position given as a starting diagram.
+
+Book Exercise 1-5 (Reverse Windmill)
 Game: F. Dos Santos – M. Ginzburg, San Rafael 1992
 
 Difficulty: ★ | Award: 1 point
@@ -205,7 +210,7 @@ Kg1 Rg2+ $1 { Resetting the battery. [%csl Kh1][%cal Rc2g2] } 5. Kh1 Rxb2+ $1
 
 
 
-[Event "Chapter 01: The Windmill - Book Exercise 1-06"]
+[Event "The windmill - Book Exercise 06"]
 [Site "B. Verlinsky – I. Rabinovich, USSR Ch., Leningrad 1925"]
 [Date "2026.10.20"]
 [Round "1.26"]
@@ -215,13 +220,14 @@ Kg1 Rg2+ $1 { Resetting the battery. [%csl Kh1][%cal Rc2g2] } 5. Kh1 Rxb2+ $1
 [FEN "2kr4/1bpr3p/4R3/1pQ5/8/6B1/3q2PP/2R4K w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Book Exercises"]
 [ExerciseNumber "1-6"]
 [Difficulty "★★"]
 [Points "2 points"]
 
-{ Book Exercise 1-6 (Decisive Queenside Battery)
+{ Position given as a starting diagram.
+
+Book Exercise 1-6 (Decisive Queenside Battery)
 Game: B. Verlinsky – I. Rabinovich, USSR Ch., Leningrad 1925
 
 Difficulty: ★★ | Award: 2 points
@@ -251,7 +257,7 @@ $18
 
 
 
-[Event "Chapter 01: The Windmill - Book Exercise 1-07"]
+[Event "The windmill - Book Exercise 07"]
 [Site "Afanasjev – Koshelev, USSR 1968"]
 [Date "2026.10.20"]
 [Round "1.27"]
@@ -261,13 +267,14 @@ $18
 [FEN "b4rrk/2Q1n2p/4p1q1/p3P2R/1b1B4/6NP/1PB2PPK/3R4 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Book Exercises"]
 [ExerciseNumber "1-7"]
 [Difficulty "★★"]
 [Points "2 points"]
 
-{ Book Exercise 1-7 (The Master Windmill Harvest)
+{ Position given as a starting diagram.
+
+Book Exercise 1-7 (The Master Windmill Harvest)
 Game: Afanasjev – Koshelev, USSR 1968
 
 Difficulty: ★★ | Award: 2 points
@@ -309,7 +316,7 @@ Bxc4+ $1 { [%csl Rd3][%cal Bb5c4] } 11. Rd3 Bxd3#
 
 
 
-[Event "Chapter 01: The Windmill - Book Exercise 1-08"]
+[Event "The windmill - Book Exercise 08"]
 [Site "M. Taimanov – N.N., Simultaneous 1964"]
 [Date "2026.10.20"]
 [Round "1.28"]
@@ -319,13 +326,14 @@ Bxc4+ $1 { [%csl Rd3][%cal Bb5c4] } 11. Rd3 Bxd3#
 [FEN "2r1r1k1/1R4bp/p5p1/2p1n3/2q5/2B5/1PQ3PP/5RK1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Book Exercises"]
 [ExerciseNumber "1-8"]
 [Difficulty "★★★"]
 [Points "2 points"]
 
-{ Book Exercise 1-8 (Decisive Pin and Deflection)
+{ Position given as a starting diagram.
+
+Book Exercise 1-8 (Decisive Pin and Deflection)
 Game: M. Taimanov – N.N., Simultaneous 1964
 
 Difficulty: ★★★ | Award: 2 points
@@ -354,7 +362,7 @@ Rxf8 4. Rxg6+ $1
 
 
 
-[Event "Chapter 01: The Windmill - Book Exercise 1-09"]
+[Event "The windmill - Book Exercise 09"]
 [Site "Based on B. Malich – Litkiewicz, East Germany 1967"]
 [Date "2026.10.20"]
 [Round "1.29"]
@@ -364,13 +372,14 @@ Rxf8 4. Rxg6+ $1
 [FEN "2r2rk1/p3bpp1/1p2B2p/4B1nq/3P4/5R1P/PP2QPP1/R5K1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Book Exercises"]
 [ExerciseNumber "1-9"]
 [Difficulty "★★"]
 [Points "2 points"]
 
-{ Book Exercise 1-9 (Unleashing the Battery on e7)
+{ Position given as a starting diagram.
+
+Book Exercise 1-9 (Unleashing the Battery on e7)
 Game: Based on B. Malich – Litkiewicz, East Germany 1967
 
 Difficulty: ★★ | Award: 2 points
@@ -403,7 +412,7 @@ Bf6 $19 { Black wins the rook. [%csl Gf6][%cal Be7f6] } ) 3... Qxe5
 
 
 
-[Event "Chapter 01: The Windmill - Book Exercise 1-10"]
+[Event "The windmill - Book Exercise 10"]
 [Site "I. Boleslavsky – A. Ufimtsev, Omsk 1944"]
 [Date "2026.10.20"]
 [Round "1.30"]
@@ -413,13 +422,14 @@ Bf6 $19 { Black wins the rook. [%csl Gf6][%cal Be7f6] } ) 3... Qxe5
 [FEN "2k3r1/pb3p1p/1q1bpp2/Q7/2P1n1r1/4B3/1P3PPP/R2BNRK1 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Book Exercises"]
 [ExerciseNumber "1-10"]
 [Difficulty "★★"]
 [Points "2 points"]
 
-{ Book Exercise 1-10 (Decisive Infiltration on g2)
+{ Position given as a starting diagram.
+
+Book Exercise 1-10 (Decisive Infiltration on g2)
 Game: I. Boleslavsky – A. Ufimtsev, Omsk 1944
 
 Difficulty: ★★ | Award: 2 points
@@ -449,7 +459,7 @@ $1 { [%csl Kh1][%cal Qb6e3] } 4. Kh1 Qh6 $19
 
 
 
-[Event "Chapter 01: The Windmill - Book Exercise 1-11"]
+[Event "The windmill - Book Exercise 11"]
 [Site "L. Topko, 1966"]
 [Date "2026.10.20"]
 [Round "1.31"]
@@ -459,13 +469,14 @@ $1 { [%csl Kh1][%cal Qb6e3] } 4. Kh1 Qh6 $19
 [FEN "7k/8/5r2/8/8/B1R5/8/K7 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Book Exercises"]
 [ExerciseNumber "1-11"]
 [Difficulty "★★"]
 [Points "2 points"]
 
-{ Book Exercise 1-11 (Constructing the Discovered Check Battery)
+{ Position given as a starting diagram.
+
+Book Exercise 1-11 (Constructing the Discovered Check Battery)
 Game: L. Topko, 1966
 
 Difficulty: ★★ | Award: 2 points
@@ -494,8 +505,8 @@ $18
 
 
 
-[Event "Chapter 01: The Windmill - Book Exercise 1-12"]
-[Site "V. Faibisovich – K. Lerner, Alma Ata 1971"]
+[Event "The windmill - Book Exercise 12"]
+[Site "V. Faibisovich - K. Lerner, Alma Ata 1971"]
 [Date "2026.10.20"]
 [Round "1.32"]
 [White "White to move"]
@@ -504,19 +515,27 @@ $18
 [FEN "5rk1/2R3pp/r3pb2/pq2B2Q/1p2R3/7P/6PK/8 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Book Exercises"]
 [ExerciseNumber "1-12"]
 [Difficulty "★★"]
 [Points "2 points"]
 
-{ Book Exercise 1-12 (Perpetual Check Windmill Save)
-Game: V. Faibisovich – K. Lerner, Alma Ata 1971
+{ Position given as a starting diagram.
+
+Book Exercise 1-12 (Perpetual Check Windmill Save)
+Game: V. Faibisovich - K. Lerner, Alma Ata 1971
 
 Difficulty: ★★ | Award: 2 points
 To Move: White
 
-Prompt: White to move. Secure the draw via a perpetual check windmill! (Difficulty: ★★) [%csl Gf6,Gc7][%cal Be5f6,Rc7g7] }
+Prompt: White to move. Secure the draw via a perpetual check windmill! (Difficulty: ★★)
+
+SCORING RUBRIC:
+Total Maximum: 23 points
+- 20 to 23 points: Excellent
+- 16 to 19 points: Good
+- 12 to 15 points: Pass mark
+Below 12 points: Repeat the chapter and exercises. [%csl Gf6,Gc7][%cal Be5f6,Rc7g7] }
 1. Bxf6 $1
 { 1 point! Sacrificing the queen to launch a perpetual check windmill. [%csl Gf6][%cal Be5f6] }
 1... Qxh5 2. Rxg7+ $1

@@ -1,4 +1,4 @@
-[Event "Chapter 01: The Default Variation - Master Repertoire Tree"]
+[Event "The Default Variation - Master Repertoire Tree"]
 [Site "San Diego"]
 [Date "2011.??.??"]
 [Round "1.01"]
@@ -6,7 +6,6 @@
 [Black "Repertoire for Black"]
 [Result "*"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Repertoire Tree"]
 [Topic "The Default Variation (1.e4 d6 2.d4 Nf6 3.Nc3 c6 4.Nf3 Bg4!)"]
 
@@ -22,15 +21,15 @@ Coach's Note: Every strong opening repertoire rests on three pillars: time (rapi
 1. e4 { White establishes classical central occupation. [%cal e2e4] } 1... d6
 { The flexible universal first move, controlling e5 and preparing development. [%cal d7d6] }
 2. d4 { White claims the full pawn center. [%cal d2d4] } 2... Nf6
-{ Attacking the undefended e4 pawn and provoking Nc3. [%csl Ge4][%cal g8f6] }
+{ Attacking the undefended e4 pawn and provoking knight development to c3. [%csl Ge4][%cal g8f6] }
 3. Nc3
 { Natural defense of e4, but placing the knight where it blocks the c-pawn. [%cal b1c3] }
 3... c6
 { The Pribyl/Rat hallmark. Secures the queenside squares, preparing active bishop deployment and queenside expansion. [%csl Gd5,Gb5][%cal c7c6] }
-4. h3 { Preventing ...Bg4, but slowing down development. [%cal h2h3] } ( 4. f4
-{ The Austrian Attack: White grabs maximum space. [%cal f2f4] } 4... Qa5
-{ The sharp Pribyl counterpin, threatening ...Nxe4. [%csl Ge4][%cal d8a5] } ) (
-4. Nf3
+4. h3 { Preventing bishop to g4, but slowing down development. [%cal h2h3] } (
+4. f4 { The Austrian Attack: White grabs maximum space. [%cal f2f4] } 4... Qa5
+{ The sharp Pribyl counterpin, threatening to win the central pawn. [%csl Ge4][%cal d8a5] }
+) ( 4. Nf3
 { The Default Line: John Emms' famous moniker. White innocently expects Black to play ...g6 into a standard Pirc. [%cal g1f3] }
 4... Bg4 $1
 { The key move of the repertoire! Black pins the f3 knight and prepares the bait-and-switch to an improved French structure. [%csl Gg4,Gf3][%cal c8g4] }
@@ -67,7 +66,7 @@ g5 { Keres Attack style. } 10... hxg5 { Clearing the file. } 11. Nxg5
 { Unpinning with full equality (Game 5). } ) 5... e6
 { Completing the French transformation. [%cal e7e6] } 6. O-O { White castles. }
 6... d5
-{ Immediate central challenge! (Game 3: Sussman - Lakdawala). [%cal d6d5] } (
+{ Immediate central challenge! (Game 3: Sussman - the author). [%cal d6d5] } (
 6... Be7
 { Petrosian's classical waiting strategy (Game 2: Langeweg - Petrosian). [%cal f8e7] }
 7. Bf4 { Developing actively. } 7... O-O { Castling safely. } 8. h3
@@ -80,6 +79,4 @@ g5 { Keres Attack style. } 10... hxg5 { Clearing the file. } 11. Nxg5
 { Keeping tension and avoiding premature liquidation. [%cal g4f5] } ) 4... e5
 { Black strikes immediately at the center with a comfortable Philidor setup. [%cal e7e5] }
 5. Nf3 { Developing. } 5... Nbd7 { Solid support for e5. } *
-
-
 

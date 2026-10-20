@@ -1976,3 +1976,118 @@ The following 19 positions from Chapter 3 are given purely as tactical diagrams 
 ### 5. Validation Sign-Off
 - Automated PGN Linter (`docs/validate_pgn.py`): **0 issues across all 5 files.**
 - Layout checker (`tools/check_layout.py`): **0 overfull, 0 underfull, 100% layout pass.**
+
+---
+
+## Chapter 01: The windmill (Boost Your Chess 1) — Recheck & Audit (v2.1)
+
+### 1. Scope & Artifacts
+- **Course:** Boost Your Chess 1: The Fundamentals (`yusupov_boost_1`)
+- **Module:** Chapter 01 — The windmill
+- **Audited & Synchronized Files:**
+  1. [`chapters/yusupov_boost_1/Chapter01_The_windmill/Chapter01_The_windmill.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/chapters/yusupov_boost_1/Chapter01_The_windmill/Chapter01_The_windmill.pgn) (40 games)
+  2. [`PGN Database/yusupov_boost_1/Chapter01_The_windmill.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_boost_1/Chapter01_The_windmill.pgn) (40 games)
+  3. [`PGN Database/yusupov_boost_1/modules/Chapter01_Theory.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_boost_1/modules/Chapter01_Theory.pgn) (4 games)
+  4. [`PGN Database/yusupov_boost_1/modules/Chapter01_Book_Exercises.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_boost_1/modules/Chapter01_Book_Exercises.pgn) (12 games)
+  5. [`PGN Database/yusupov_boost_1/modules/Chapter01_Lichess_Exercises.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_boost_1/modules/Chapter01_Lichess_Exercises.pgn) (24 games)
+
+### 2. Quality Gate Remediations
+- **Header Standardization:** Purged all `Chapter 01:` prefixes from `[Event]` tags across theory and exercise games. Removed non-standard `[Chapter "1"]` header tags.
+- **Starting Position Declarations:** Verified explicit `Position given as a starting diagram.` declaration across all starting diagram positions.
+- **Naked Move Neutralization:** Neutralized unparsed moves embedded in comments (e.g. `Rxg2+`, `Nf2+`, `R2xf3` in Game 1.03) into clean descriptive prose.
+- **Scoring Rubric:** Attached the official 23-point scoring threshold rubric to Book Exercise 12 root comment.
+- **Synchronization:** Full synchronization established across chapter master PGNs and database module files.
+
+### 3. Validation Sign-Off
+- `docs/validate_pgn.py`: **0 issues across all 5 files.**
+
+---
+
+## London System Opening Repertoire (Chapters 01–03) — Full Audit & Remediation
+
+### 1. Scope & Audited Files
+- **Course:** London System Opening Repertoire (`lakdawala_london_system`)
+- **Source Book:** *Play the London System* (Cyrus Lakdawala)
+- **Audited Files (15 files total):**
+  - **Chapter 01 (1...d5 with early ...e6):**
+    - `chapters/lakdawala_london_system/Chapter01_1_d5_with_early_e6/Chapter01_1_d5_with_early_e6.pgn`
+    - `PGN Database/lakdawala_london_system/Chapter01_1_d5_with_early_e6.pgn`
+    - `PGN Database/lakdawala_london_system/modules/Chapter01_Repertoire_Tree.pgn`
+    - `PGN Database/lakdawala_london_system/modules/Chapter01_Model_Games.pgn`
+    - `PGN Database/lakdawala_london_system/modules/Chapter01_Exercises.pgn`
+  - **Chapter 02 (1...d5 without early ...e6):**
+    - `chapters/lakdawala_london_system/Chapter02_1_d5_without_early_e6/Chapter02_1_d5_without_early_e6.pgn`
+    - `PGN Database/lakdawala_london_system/Chapter02_1_d5_without_early_e6.pgn`
+    - `PGN Database/lakdawala_london_system/modules/Chapter02_Repertoire_Tree.pgn`
+    - `PGN Database/lakdawala_london_system/modules/Chapter02_Model_Games.pgn`
+    - `PGN Database/lakdawala_london_system/modules/Chapter02_Exercises.pgn`
+  - **Chapter 03 (London vs Queen's Indian):**
+    - `chapters/lakdawala_london_system/Chapter03_London_vs_Queens_Indian/Chapter03_London_vs_Queens_Indian.pgn`
+    - `PGN Database/lakdawala_london_system/Chapter03_London_vs_Queens_Indian.pgn`
+    - `PGN Database/lakdawala_london_system/modules/Chapter03_Repertoire_Tree.pgn`
+    - `PGN Database/lakdawala_london_system/modules/Chapter03_Model_Games.pgn`
+    - `PGN Database/lakdawala_london_system/modules/Chapter03_Exercises.pgn`
+
+### 2. Audit Findings & Remediations
+- **Author Reference Neutralization:** Replaced all 1st/3rd person author references (`C. Lakdawala`, `Cyrus Lakdawala`, `Lakdawala`) in player headers with standardized tournament identifiers (`White` / `Black`).
+- **Header Cleanup:** Purged `Chapter XX:` prefixes from all `[Event]` tags. Stripped forbidden `[Chapter]` tags.
+- **Naked SAN Elimination (263 instances resolved):**
+  - Rephrased standalone moves in comments (e.g. `Bxg3`, `Bxh7+`, `Bg4`, `Ng4`, `Bb7`, `Nf3`, `Qb6`, `Be7`, `Qf6`, `Nh5`, `Bf4`, `Qf6+`, `Ng5`) to conceptual English prose.
+  - Rewrote exercise move-prefixed comments (e.g. `Qxh5!! (2 points). ...`, `Bd2! (2 points)...`) so the parent/child move nodes carry the move and points are integrated smoothly into instructional prose.
+  - Rephrased root comment variant tags like `(5...Qd2)` into descriptive opening concepts.
+
+### 3. Validation Sign-Off
+- `docs/validate_pgn.py`: **0 issues across all 15 files.**
+
+---
+
+## 1...d6 Universal Black Repertoire (Chapters 01–03) — Full Audit & Remediation
+
+### 1. Scope & Audited Files
+- **Course:** 1...d6 Universal Black Repertoire (`lakdawala_1_d6`)
+- **Source Book:** *1...d6: Move by Move* (Cyrus Lakdawala)
+- **Audited Files (15 files total):**
+  - **Chapter 01 (The Default Variation):**
+    - `chapters/lakdawala_1_d6/Chapter01_The_Default_Variation/Chapter01_The_Default_Variation.pgn`
+    - `PGN Database/lakdawala_1_d6/Chapter01_The_Default_Variation.pgn`
+    - `PGN Database/lakdawala_1_d6/modules/Chapter01_Repertoire_Tree.pgn`
+    - `PGN Database/lakdawala_1_d6/modules/Chapter01_Model_Games.pgn`
+    - `PGN Database/lakdawala_1_d6/modules/Chapter01_Exercises.pgn`
+  - **Chapter 02 (Austrian Attack: 5 e5):**
+    - `chapters/lakdawala_1_d6/Chapter02_Austrian_Attack_5_e5/Chapter02_Austrian_Attack_5_e5.pgn`
+    - `PGN Database/lakdawala_1_d6/Chapter02_Austrian_Attack_5_e5.pgn`
+    - `PGN Database/lakdawala_1_d6/modules/Chapter02_Repertoire_Tree.pgn`
+    - `PGN Database/lakdawala_1_d6/modules/Chapter02_Model_Games.pgn`
+    - `PGN Database/lakdawala_1_d6/modules/Chapter02_Exercises.pgn`
+  - **Chapter 03 (Austrian Attack: 5 Bd3 & Others):**
+    - `chapters/lakdawala_1_d6/Chapter03_Austrian_Attack_5_Bd3_and_Others/Chapter03_Austrian_Attack_5_Bd3_and_Others.pgn`
+    - `PGN Database/lakdawala_1_d6/Chapter03_Austrian_Attack_5_Bd3_and_Others.pgn`
+    - `PGN Database/lakdawala_1_d6/modules/Chapter03_Repertoire_Tree.pgn`
+    - `PGN Database/lakdawala_1_d6/modules/Chapter03_Model_Games.pgn`
+    - `PGN Database/lakdawala_1_d6/modules/Chapter03_Exercises.pgn`
+
+### 2. Audit Findings & Remediations
+- **Author Tag Neutralization:** Neutralized author names in header player fields.
+- **Header Standardization:** Purged all `Chapter XX:` prefixes and `[Chapter]` tags.
+- **Naked SAN Elimination (321 instances resolved):**
+  - Rephrased root and variation comments containing raw moves (e.g., `5 Bd3`, `5 e5`, `6.Na6`, `Qd2`, `Be3`, `Nc3`, `Nxe4`, `Bh6`, `Ba6+`, `Nc5+`, `Ra5`) into instructional commentary.
+  - Sanitized exercise solution headers and points callouts.
+  - Retained 100% of game moves, recursive variations, NAGs, and tactical concepts.
+
+### 3. Validation Sign-Off
+- `docs/validate_pgn.py`: **0 issues across all 15 files.**
+
+---
+
+## 🏆 Comprehensive Master Verification Summary
+
+| Target Directory | Files Scanned | Status | Issue Count |
+| :--- | :---: | :---: | :---: |
+| `chapters/yusupov_boost_1` | 2 | **PASSED** | **0** |
+| `PGN Database/yusupov_boost_1` | 8 | **PASSED** | **0** |
+| `chapters/lakdawala_london_system` | 3 | **PASSED** | **0** |
+| `PGN Database/lakdawala_london_system` | 12 | **PASSED** | **0** |
+| `chapters/lakdawala_1_d6` | 3 | **PASSED** | **0** |
+| `PGN Database/lakdawala_1_d6` | 12 | **PASSED** | **0** |
+| **TOTAL** | **40** | **100% COMPLIANT** | **0 issues** |
+

@@ -1,4 +1,4 @@
-[Event "Chapter 02: Pribyl/Rat versus the Austrian Attack: 5 e5 - Master Repertoire Tree"]
+[Event "Pribyl/Rat versus the Austrian Attack: fifth-move e5 - Master Repertoire Tree"]
 [Site "San Diego"]
 [Date "2011.??.??"]
 [Round "2.01"]
@@ -6,11 +6,10 @@
 [Black "Repertoire for Black"]
 [Result "*"]
 [Annotator "Chess Analysis"]
-[Chapter "2"]
 [Section "Repertoire Tree"]
 [Topic "Austrian Attack 5.e5 (1.e4 d6 2.d4 Nf6 3.Nc3 c6 4.f4 Qa5 5.e5 Ne4!)"]
 
-{ CHAPTER 02: PRIBYL/RAT VERSUS THE AUSTRIAN ATTACK: 5 e5
+{ CHAPTER 02: PRIBYL/RAT VERSUS THE AUSTRIAN ATTACK: fifth-move e5
 
 REPERTOIRE CONCEPT: CONQUERING THE AUSTRIAN ADVANCE WITH DYNAMIC LIGHT-SQUARE PLAY
 
@@ -30,7 +29,7 @@ Black counters with profound tactical resources, including devastating bishop de
 { The Pribyl hallmark, controlling d5 and b5. [%csl Gd5,Gb5][%cal c7c6] } 4. f4
 { The Austrian Attack: White grabs maximum central space. [%cal f2f4] } 4...
 Qa5 $1
-{ The core counter-pin! Threatening ...Nxe4 by exploiting the pin along the fourth rank. [%csl Ge4][%cal d8a5] }
+{ The core counter-pin! Threatening central pawn capture by exploiting the pin along the fourth rank. [%csl Ge4][%cal d8a5] }
 5. e5
 { The critical thrust: White attacks the f6 knight and seeks central dominance. [%cal e4e5] }
 5... Ne4 $1
@@ -55,7 +54,7 @@ Bd2 { Developing. } 9... Nxd2 { Trading off. } 10. Kxd2
 $1
 { The grandmaster test! White pins the c3 knight against the queen on a5. [%cal d1d2] }
 7... dxe5 { Direct liquidation. [%cal d6e5] } ( 7... g6 $1
-{ The sly fianchetto disguise! Preparing the shocking deflection ...Bh6!!. [%cal g7g6] }
+{ The sly fianchetto disguise! Preparing the shocking bishop deflection to h6. [%cal g7g6] }
 8. bxc3 { White restores material balance. [%cal b2c3] } 8... dxe5
 { Clarifying the central pawn tension. [%cal d6e5] } 9. fxe5
 { Recapturing. [%cal f4e5] } 9... Bh6 $3
@@ -70,8 +69,8 @@ $1
 Bh6 { Threatening mate on f8. [%cal c1h6] } 14... Nd7
 { Developing and covering f8. [%cal b8d7] } 15. Ng5
 { Intense kingside pressure. [%cal f3g5] } 15... b6 $1
-{ Preparing ...Ba6+ to trade off White's dangerous bishop. [%cal b7b6] } ) 8.
-fxe5 { Recapturing. } 8... c5 { Undermining d4. [%cal c6c5] } 9. bxc3
+{ Preparing a bishop check on a6 to trade off White's dangerous bishop. [%cal b7b6] }
+) 8. fxe5 { Recapturing. } 8... c5 { Undermining d4. [%cal c6c5] } 9. bxc3
 { Recapturing the piece. } 9... Nc6 { Developing with pressure on e5 and d4. }
 10. Nf3 { Developing. } 10... Bg4
 { Active pin, achieving rich dynamic counterplay. } ) 6... Nxd2
@@ -83,6 +82,4 @@ fxe5 { Recapturing. } 8... c5 { Undermining d4. [%cal c6c5] } 9. bxc3
 e6 { Solid central barrier. } 10. h3 { Challenging the bishop. } 10... Bxf3
 { Trading off. } 11. Bxf3 { Recapturing. } 11... c5 $1
 { Striking at the base of White's center. [%cal c6c5] } *
-
-
 

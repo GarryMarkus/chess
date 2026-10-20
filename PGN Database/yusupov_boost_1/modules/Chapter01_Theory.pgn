@@ -1,4 +1,4 @@
-[Event "Chapter 01: The Windmill - Discovered Check Battery"]
+[Event "The windmill - Discovered Check Battery"]
 [Site "Moscow"]
 [Date "1925.??.??"]
 [Round "1.01"]
@@ -8,7 +8,6 @@
 [FEN "r3rnk1/pb3pp1/3pp2p/1q4BQ/1P1P4/4N1R1/P4PPP/4R1K1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Theory"]
 [Topic "The windmill"]
 
@@ -44,7 +43,7 @@ Kh7 4. Rxh5 $2
 
 
 
-[Event "Chapter 01: The Windmill - Rook and Bishop Battery"]
+[Event "The windmill - Rook and Bishop Battery"]
 [Site "Zurich Candidates"]
 [Date "1953.??.??"]
 [Round "1.02"]
@@ -54,7 +53,6 @@ Kh7 4. Rxh5 $2
 [FEN "k1n1r3/p2R2bb/2p2qpp/4pp2/2P5/2B1Q1P1/PP3PBP/6K1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Theory"]
 [Topic "Coordination of the pieces"]
 
@@ -76,7 +74,7 @@ In this position, a deflecting sacrifice sets up a lethal windmill leading direc
 
 
 
-[Event "Chapter 01: The Windmill - Spectacular Queen Sacrifice"]
+[Event "The windmill - Spectacular Queen Sacrifice"]
 [Site "London"]
 [Date "1869.??.??"]
 [Round "1.03"]
@@ -86,7 +84,6 @@ In this position, a deflecting sacrifice sets up a lethal windmill leading direc
 [FEN "5r1k/p1p1q1pp/8/2bQ4/4n3/2P1PN2/PP3rPP/RN2R1K1 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Theory"]
 [Topic "Mating attack"]
 
@@ -94,7 +91,7 @@ In this position, a deflecting sacrifice sets up a lethal windmill leading direc
 
 This classic game demonstrates how an active rook and bishop can combine to paralyze the enemy king. Steinitz uncorks a breathtaking queen sacrifice that leaves White defenseless. [%csl Ge7,Gc5,Gf2][%cal Ge7h4,Gc5e3] }
 1... Qh4 $3
-{ Spectacular queen sacrifice. The threats include Rxg2+ followed by Nf2+, or simply R2xf3. [%csl Gh4][%cal Ge7h4] }
+{ Spectacular queen sacrifice, unleashing decisive mating and deflection threats along the open files. [%csl Gh4][%cal Ge7h4] }
 2. Nbd2 { Defending f3 with another minor piece. } ( 2. Nxh4 Bxe3 $1
 { The bishop joins the battery! The primary threat is checkmate on f1. [%csl Ge3,Gf2][%cal Gc5e3] }
 3. h3 { Attempting to create luft. } ( 3. g3 { Blocking the diagonal. } 3...
@@ -120,7 +117,7 @@ Kg5 { Alternative king step. } ( 9. gxf4 Rg4#
 
 
 
-[Event "Chapter 01: The Windmill - Forcing Attack and Unpinning"]
+[Event "The windmill - Forcing Attack and Unpinning"]
 [Site "Bad Pistyan"]
 [Date "1912.??.??"]
 [Round "1.04"]
@@ -130,7 +127,6 @@ Kg5 { Alternative king step. } ( 9. gxf4 Rg4#
 [FEN "4b1rk/6qp/4p3/1pBpnpPP/1P3Q2/2P2B2/6RK/8 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Theory"]
 [Topic "Tactics: The battery and the unpin"]
 

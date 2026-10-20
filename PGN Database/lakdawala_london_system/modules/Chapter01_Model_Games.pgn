@@ -2,17 +2,16 @@
 [Site "San Francisco"]
 [Date "2000.??.??"]
 [Round "1.02"]
-[White "C. Lakdawala"]
+[White "White"]
 [Black "E. Ilfeld"]
 [Result "1-0"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Model Games"]
 [Topic "Handling Early ...Bd6 & Kingside Pawn Storm (Game 2)"]
 
 { MODEL GAME 2: HANDLING EARLY BISHOP CHALLENGES & KINGSIDE PAWN STORM
 
-White: C. Lakdawala
+White: White
 Black: E. Ilfeld
 Tournament: Koltanowski Memorial, San Francisco 2000
 Result: 1-0
@@ -97,7 +96,6 @@ fxe6 { Forced recapture. } 35. Rxe6 $1
 [Black "J. MacRae"]
 [Result "1-0"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Model Games"]
 [Topic "Punishing Premature ...f5 & Exploiting the Weak e5 Outpost (Game 3)"]
 
@@ -168,7 +166,6 @@ Nf6 { Knight returns. } 12. Qe2
 [Black "G. Flear"]
 [Result "1-0"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Model Games"]
 [Topic "The Stonewall Wedge & Grandmaster Strategic Squeeze (Game 4)"]
 
@@ -182,7 +179,7 @@ Result: 1-0
 Strategic Theme: Grandmaster Eric Prié demonstrates the pinnacle of London System technique. When Black counters with early bishop development and prepares central breaks, White plants a knight on the central outpost, recaptures with the pawn, and establishes an immovable Stonewall pawn wedge on the kingside. }
 1. d4 { Opening with the queen's pawn. } 1... d5
 { Black establishes central presence. } 2. Bf4
-{ The preferred move order over Nf3 on move 2, avoiding early ...Qb6 subtleties. }
+{ The preferred move order over developing the knight on move 2, avoiding early queen sortie subtleties. }
 2... Nf6 { Knight develops. } 3. e3 { Supporting d4. } 3... c5
 { Challenging White's center. } 4. c3 { Cementing the pawn triangle. } 4... Nc6
 { Developing. } 5. Nd2 { Flexible knight placement. } 5... e6
@@ -248,11 +245,11 @@ Qg3 { Aiming queen at g6. [%cal e3g3] } 36... Nb6 { Challenging the bishop. }
 { Eliminating the pawn. [%cal b3c4] } 44... Bxc4 { Recapturing. } 45. Qg3
 { Eyes on the king. [%cal h4g3] } 45... Rd3 { Rook attacks. } 46. Re3
 { Defending. } 46... Rd4 { Rook shifts. } 47. Qh4
-{ Threatening Be7 and Qf6. [%cal g3h4] } 47... Qb8 { Queen retreats. } 48. f4
-{ Solidifying e5. [%cal f2f4] } 48... Rd7 { Rook retreats. } 49. Be7
-{ Dominating bishop infiltration. [%cal g5e7] } 49... Rxe7
-{ Sacrificing the exchange to survive. } 50. Qxe7 { Recapturing. [%cal h4e7] }
-50... Qf8 { Challenging queens. } 51. Qxf8+
+{ Threatening a bishop and queen assault. [%cal g3h4] } 47... Qb8
+{ Queen retreats. } 48. f4 { Solidifying e5. [%cal f2f4] } 48... Rd7
+{ Rook retreats. } 49. Be7 { Dominating bishop infiltration. [%cal g5e7] }
+49... Rxe7 { Sacrificing the exchange to survive. } 50. Qxe7
+{ Recapturing. [%cal h4e7] } 50... Qf8 { Challenging queens. } 51. Qxf8+
 { White enters the completely won king and pawn ending. [%cal e7f8] } 51...
 Kxf8 { Recapturing. } 52. Re1 { Preparing to stop the b-pawn. [%cal e3e1] }
 52... b3 { Pawn advances. } 53. Rc1 { Cutting off the bishop. [%cal e1c1] }
@@ -291,7 +288,6 @@ g4 { Deflecting the bishop. [%cal g2g4] } 64... Bd3 { Bishop retreats. } 65. g5
 [Black "D. Svetushkin"]
 [Result "1-0"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Model Games"]
 [Topic "Prié's Immortal Greek Gift Sacrifice (Game 5)"]
 
@@ -375,7 +371,6 @@ Qxb2+ { Grabbing b2. } 29. Ke1
 [Black "J. Garcia Padron"]
 [Result "1-0"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Model Games"]
 [Topic "Larsen's Masterclass: Queenside Clamp & Patience (Game 6)"]
 
@@ -393,7 +388,7 @@ Strategic Theme: Bent Larsen demonstrates the positional genius of the London Sy
 { Solid pawn structure. } 4. e3 { Supporting d4. } 4... c5
 { Challenging the center. } 5. c3 { Establishing the London pyramid. } 5... Nc6
 { Developing. } 6. Nbd2 { Flexible knight development. } 6... Be7
-{ Black chooses the classical solid ...Be7 setup. } 7. Bd3
+{ Black chooses the classical solid bishop setup on e7. } 7. Bd3
 { Developing actively along the b1-h7 diagonal. } 7... Qb6
 { Black attacks b2 immediately. } 8. Qb1 $1
 { Larsen's signature move! Protecting the queenside pawn while maintaining long-diagonal battery pressure. [%cal d1b1] }
@@ -488,7 +483,6 @@ Rf7 { Black offers rook trade. } 60. Ra8 { Pinning the bishop. [%cal a7a8] }
 [Black "R. Rodriguez Lopez"]
 [Result "1-0"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Model Games"]
 [Topic "The Reversed Stonewall & Bishop Battery Assault (Game 7)"]
 
@@ -509,7 +503,8 @@ Strategic Theme: Future Women's World Champion Antoaneta Stefanova demonstrates 
 { Flexible knight placement. } 6... Be7 { Classical bishop development. } 7.
 Bd3 { Active light-squared bishop along the b1-h7 diagonal. } 7... O-O
 { Black castles. } 8. O-O { White castles. } 8... b6
-{ Black prepares queenside fianchetto with ...Bb7. } 9. Qb1 $1
+{ Black prepares queenside fianchetto with the queenside bishop fianchetto. }
+9. Qb1 $1
 { Stefanova's subtle queen post! Eyeing b6 and h7 simultaneously. [%cal d1b1] }
 9... Bb7 { Fianchetto completed. } 10. Ne5
 { Seizing the central outpost. [%csl Ge5][%cal f3e5] } 10... Qc8
@@ -551,7 +546,6 @@ Bd3 { Active light-squared bishop along the b1-h7 diagonal. } 7... O-O
 [Black "A. Opacic"]
 [Result "1-0"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Model Games"]
 [Topic "The Caveman 8.h4!? Attack & Quick Annihilation (Game 8)"]
 
@@ -594,7 +588,6 @@ Rh8 { Black attempts kingside defense. } 13. Rh6+ $3
 [Black "F. Abbasov"]
 [Result "1-0"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Model Games"]
 [Topic "Central Demolition: 10.c4!? & Rolling Pawn Avalanche (Game 9)"]
 
@@ -650,9 +643,8 @@ Rxe6 { Recapturing with the rook. } 22. Qxh7+ $1
 [Black "X. Wang"]
 [Result "1-0"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Model Games"]
-[Topic "Countering 7...Nh5 & Cracking Opposite-Wing Castling (Game 10)"]
+[Topic "Countering 7the knight jump to h5 & Cracking Opposite-Wing Castling (Game 10)"]
 
 { MODEL GAME 10: COUNTERING KNIGHT SORTIES & CRACKING OPPOSITE-WING CASTLING
 
@@ -668,7 +660,7 @@ Strategic Theme: Black attempts to harass White's bishop with a flank knight for
 { Challenging the center. } 5. e3 { Supporting d4. } 5... Nc6 { Developing. }
 6. c3 { Pyramid center. } 6... Be7 { Classical bishop development. } 7. Bd3
 { Developing actively along the b1-h7 diagonal. } 7... Nh5
-{ Black hunts the London bishop with the kingside sortie ...Nh5!?. [%cal f6h5] }
+{ Black hunts the London bishop with the kingside sortie the kingside knight sortie to h5. [%cal f6h5] }
 8. Bg3 { Retreating to g3, ready to open the h-file. [%cal f4g3] } 8... Nxg3
 { Black takes the bishop pair. } 9. hxg3
 { White gains the semi-open h-file. [%csl Gh1,Gh7][%cal h2g3] } 9... h6
@@ -732,17 +724,16 @@ Rf8+ { Checking the king. [%cal f5f8] } 37... Rc8 { Blocking. } 38. Rxc8+
 [Site "San Diego"]
 [Date "2009.??.??"]
 [Round "1.11"]
-[White "C. Lakdawala"]
+[White "White"]
 [Black "P. Graves"]
 [Result "1-0"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Model Games"]
 [Topic "Queen's Gambit Declined Transposition & Central Domination (Game 11)"]
 
 { MODEL GAME 11: QGD TRANSPOSITION & CENTRAL DOMINATION
 
-White: C. Lakdawala
+White: White
 Black: P. Graves
 Tournament: Gambito (rapid), San Diego 2009
 Result: 1-0
@@ -752,7 +743,7 @@ Strategic Theme: An invaluable weapon against opponents using solid classical mo
 { Developing. } 2... d5 { Classical center. } 3. Bf4 { The London bishop. }
 3... Nf6 { Developing. } 4. e3 { Supporting d4. } 4... Be7
 { Classical bishop development. } 5. c4 $1
-{ Direct transposition to the Queen's Gambit Declined, Bf4 variation! [%cal c2c4] }
+{ Direct transposition to the Queen's Gambit Declined, the bishop-to-f4 variation! [%cal c2c4] }
 5... O-O { Black castles. } 6. Nc3
 { Developing the queen's knight actively. [%cal b1c3] } 6... c5
 { Black strikes at the center. } 7. dxc5
@@ -805,6 +796,4 @@ Nxa6 { White captures the second queenside pawn. [%cal b4a6] } 33... Rxa6
 { Black recaptures the knight. } 34. Rc3
 { White attacks the bishop, securing an easily won endgame. Black resigns. [%cal c1c3] }
 1-0
-
-
 

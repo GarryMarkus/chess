@@ -1,4 +1,4 @@
-[Event "Chapter 01: 1...d5 with an Early ...e6 - Master Repertoire Tree"]
+[Event "1...d5 with an Early ...e6 - Master Repertoire Tree"]
 [Site "San Diego"]
 [Date "2010.??.??"]
 [Round "1.01"]
@@ -6,7 +6,6 @@
 [Black "Repertoire for White"]
 [Result "*"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Repertoire Tree"]
 [Topic "London System against 1...d5 with an Early ...e6"]
 
@@ -57,7 +56,8 @@ Bxh7+ $1 { The devastating thematic sacrifice! [%cal d3h7] } 9... Kxh7
 { Winning the piece back with a crushing attack. [%cal d1g4] } 12... Rh8
 { Defending. } 13. Rh6+ $1
 { Decisive rook deflection forcing mate! [%cal h1h6] } ) ( 7... b6
-{ Black prepares queenside fianchetto with ...Bb7. [%cal b7b6] } 8. Ne5
+{ Black prepares queenside fianchetto with the queenside bishop fianchetto. [%cal b7b6] }
+8. Ne5
 { White takes the classical e5 outpost immediately. [%csl Ge5][%cal f3e5] }
 8... Nxe5 { Black exchanges knights. } 9. dxe5
 { Recapturing with the d-pawn, creating a cramping kingside outpost. [%cal d4e5] }
@@ -75,8 +75,9 @@ exd5 { Recapturing. } 13. e4
 16... Re8 { Defending. } 17. e6 $1
 { The decisive thematic pawn breakthrough! [%cal e5e6] } ) 8. Qb1
 { White's subtle defense, protecting b2 while eyeing the h7 diagonal. [%cal d1b1] }
-8... Bd7 { Black develops. } 9. h3 { Preventing ...Bg4 or ...Ng4. [%cal h2h3] }
-9... Rc8 { Occupying the semi-open file. } 10. O-O
+8... Bd7 { Black develops. } 9. h3
+{ Preventing bishop or knight incursions to g4. [%cal h2h3] } 9... Rc8
+{ Occupying the semi-open file. } 10. O-O
 { White castles into safety. [%cal e1g1] } 10... cxd4
 { Opening the e-file for White. } 11. exd4
 { White controls the center comfortably. [%cal e3d4] } 11... Na5
@@ -85,7 +86,7 @@ exd5 { Recapturing. } 13. e4
 { Preserving the attacking bishop. [%cal d3c2] } 13... O-O { Castling. } 14. a4
 { Fixing the queenside. [%cal a2a4] } 14... Be8 { Retreating. } 15. b4
 { Larsen's queenside clamp, establishing a winning bind. [%cal b2b4] } ) 7. Bg3
-{ White retreats to g3, maintaining the diagonal and inviting ...Bxg3 which opens the h-file. [%cal f4g3] }
+{ White retreats to g3, maintaining the diagonal and inviting the bishop capture on g3 which opens the h-file. [%cal f4g3] }
 7... O-O { Black castles safely. } 8. Bd3
 { White develops the light-squared bishop, aiming at h7. [%cal f1d3] } 8... Re8
 { Black prepares the central freeing break ...e5. [%cal f8e8] } ( 8... Qe7
@@ -95,8 +96,8 @@ exd5 { Recapturing. } 13. e4
 { Eliminating Black's defender. [%cal e5d7] } 10... Bxd7 { Recapturing. } 11.
 Bxd6 { White trades off Black's active bishop. [%cal g3d6] } 11... Qxd6
 { Recapturing. } 12. dxc5
-{ Liquidating the center to clear the diagonal for Bxh7+! [%cal d4c5] } 12...
-Qxc5 { Recapturing. } 13. Bxh7+ $1
+{ Liquidating the center to clear the diagonal for the bishop sacrifice on h7 [%cal d4c5] }
+12... Qxc5 { Recapturing. } 13. Bxh7+ $1
 { The legendary Greek Gift sacrifice! [%cal d3h7] } ) 9. Ne5
 { White clamps down on e5 to prevent ...e5. [%csl Ge5][%cal f3e5] } 9... Bxe5
 { Exchanging the bishop. } 10. dxe5
@@ -106,6 +107,4 @@ Qxc5 { Recapturing. } 13. Bxh7+ $1
 { Developing the knight. } 3. Bf4
 { Transposing directly to the London System. [%cal c1f4] } 3... e6
 { Black commits to the ...e6 barrier. } 4. e3 { Reinforcing d4. } *
-
-
 

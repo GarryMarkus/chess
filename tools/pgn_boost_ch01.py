@@ -22,7 +22,7 @@ def build_boost_ch01_theory():
     # ----------------------------------------------------
     g1 = create_game(
         headers={
-            "Event": "Chapter 01: The Windmill - Discovered Check Battery",
+            "Event": "The windmill - Discovered Check Battery",
             "Site": "Moscow",
             "Date": "1925.??.??",
             "Round": "1.01",
@@ -32,7 +32,6 @@ def build_boost_ch01_theory():
             "FEN": "r3rnk1/pb3pp1/3pp2p/1q4BQ/1P1P4/4N1R1/P4PPP/4R1K1 w - - 0 1",
             "SetUp": "1",
             "Annotator": "Chess Analysis",
-            "Chapter": "1",
             "Section": "Theory",
             "Topic": "The windmill"
         },
@@ -87,7 +86,7 @@ def build_boost_ch01_theory():
     # ----------------------------------------------------
     g2 = create_game(
         headers={
-            "Event": "Chapter 01: The Windmill - Rook and Bishop Battery",
+            "Event": "The windmill - Rook and Bishop Battery",
             "Site": "Zurich Candidates",
             "Date": "1953.??.??",
             "Round": "1.02",
@@ -97,7 +96,6 @@ def build_boost_ch01_theory():
             "FEN": "k1n1r3/p2R2bb/2p2qpp/4pp2/2P5/2B1Q1P1/PP3PBP/6K1 w - - 0 1",
             "SetUp": "1",
             "Annotator": "Chess Analysis",
-            "Chapter": "1",
             "Section": "Theory",
             "Topic": "Coordination of the pieces"
         },
@@ -136,7 +134,7 @@ def build_boost_ch01_theory():
     # ----------------------------------------------------
     g3 = create_game(
         headers={
-            "Event": "Chapter 01: The Windmill - Spectacular Queen Sacrifice",
+            "Event": "The windmill - Spectacular Queen Sacrifice",
             "Site": "London",
             "Date": "1869.??.??",
             "Round": "1.03",
@@ -146,7 +144,6 @@ def build_boost_ch01_theory():
             "FEN": "5r1k/p1p1q1pp/8/2bQ4/4n3/2P1PN2/PP3rPP/RN2R1K1 b - - 0 1",
             "SetUp": "1",
             "Annotator": "Chess Analysis",
-            "Chapter": "1",
             "Section": "Theory",
             "Topic": "Mating attack"
         },
@@ -161,7 +158,7 @@ def build_boost_ch01_theory():
     )
     b = g3.board()
     n = g3
-    n, _ = add_san_move(n, b, "Qh4!!", "Spectacular queen sacrifice. The threats include Rxg2+ followed by Nf2+, or simply R2xf3.", csl=["Gh4"], cal=["Ge7h4"], nags=[3])
+    n, _ = add_san_move(n, b, "Qh4!!", "Spectacular queen sacrifice, unleashing decisive mating and deflection threats along the open files.", csl=["Gh4"], cal=["Ge7h4"], nags=[3])
     
     # Sideline 2.Nbd2
     s2_b = b.copy()
@@ -228,7 +225,7 @@ def build_boost_ch01_theory():
     # ----------------------------------------------------
     g4 = create_game(
         headers={
-            "Event": "Chapter 01: The Windmill - Forcing Attack and Unpinning",
+            "Event": "The windmill - Forcing Attack and Unpinning",
             "Site": "Bad Pistyan",
             "Date": "1912.??.??",
             "Round": "1.04",
@@ -238,7 +235,6 @@ def build_boost_ch01_theory():
             "FEN": "4b1rk/6qp/4p3/1pBpnpPP/1P3Q2/2P2B2/6RK/8 w - - 0 1",
             "SetUp": "1",
             "Annotator": "Chess Analysis",
-            "Chapter": "1",
             "Section": "Theory",
             "Topic": "Tactics: The battery and the unpin"
         },
@@ -904,7 +900,7 @@ def build_boost_ch01_book_exercises():
         # Ex 1-12
         {
             "id": 12,
-            "game": "V. Faibisovich – K. Lerner, Alma Ata 1971",
+            "game": "V. Faibisovich - K. Lerner, Alma Ata 1971",
             "fen": "5rk1/2R3pp/r3pb2/pq2B2Q/1p2R3/7P/6PK/8 w - - 0 1",
             "title": "Perpetual Check Windmill Save",
             "to_move": "White",
@@ -935,7 +931,7 @@ def build_boost_ch01_book_exercises():
     games = []
     for ex in exercises_data:
         headers = {
-            "Event": f"Chapter 01: The Windmill - Book Exercise 1-{ex['id']:02d}",
+            "Event": f"The windmill - Book Exercise {ex['id']:02d}",
             "Site": ex["game"],
             "Date": "2026.10.20",
             "Round": f"1.{ex['id'] + 20:02d}",
@@ -945,7 +941,6 @@ def build_boost_ch01_book_exercises():
             "FEN": ex["fen"],
             "SetUp": "1",
             "Annotator": "Chess Analysis",
-            "Chapter": "1",
             "Section": "Book Exercises",
             "ExerciseNumber": f"1-{ex['id']}",
             "Difficulty": ex["stars"],
@@ -953,12 +948,22 @@ def build_boost_ch01_book_exercises():
         }
 
         root_comment = (
+            "Position given as a starting diagram.\n\n"
             f"Book Exercise 1-{ex['id']} ({ex['title']})\n"
             f"Game: {ex['game']}\n\n"
             f"Difficulty: {ex['stars']} | Award: {ex['points']}\n"
             f"To Move: {ex['to_move']}\n\n"
             f"Prompt: {ex['prompt']}"
         )
+        if ex["id"] == 12:
+            root_comment += (
+                "\n\nSCORING RUBRIC:\n"
+                "Total Maximum: 23 points\n"
+                "- 20 to 23 points: Excellent\n"
+                "- 16 to 19 points: Good\n"
+                "- 12 to 15 points: Pass mark\n"
+                "Below 12 points: Repeat the chapter and exercises."
+            )
 
         game = create_game(headers, fen=ex["fen"], comment=root_comment, csl=ex.get("init_csl"), cal=ex.get("init_cal"))
         board = game.board()
@@ -1006,7 +1011,7 @@ def get_all_boost_ch01_games():
     lic_ex = process_lichess_exercises(
         "chapters/yusupov_boost_1/Chapter01_The_windmill/lichess_exercises.json",
         1,
-        "The Windmill"
+        "The windmill"
     )
     return theory, book_ex, lic_ex
 

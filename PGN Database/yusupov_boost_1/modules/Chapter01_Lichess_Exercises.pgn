@@ -1,4 +1,4 @@
-[Event "Chapter 01: The Windmill - Lichess Exercise 01"]
+[Event "The windmill - Practice 01"]
 [Site "https://lichess.org/training/0042j"]
 [Date "2026.10.11"]
 [Round "1.51"]
@@ -8,20 +8,20 @@
 [FEN "3r2k1/4nppp/pq3b2/1p2p3/2r2P2/2P1NR2/PP1Q2BP/3R2K1 w - - 0 25"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "0042j"]
 [PuzzleRating "551"]
 [Difficulty "★"]
 [Themes "mate short middlegame backRankMate mateIn2"]
 
-{ Lichess Tactical Exercise #1
+{ PRACTICE EXERCISE #01
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 0042j
 Difficulty Rating: 551 (★)
 Themes: mate short middlegame backRankMate mateIn2
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gd2,Gd8,Rg8,Re8,Rf8,Rh8][%cal Gd2d8] }
 25. Qxd8+ { Forcing check! [%csl Gd8][%cal Gd2d8] } 25... Qxd8
 { [%csl Gd8][%cal Gb6d8] } 26. Rxd8#
@@ -29,7 +29,7 @@ Objective: Find the forced tactical sequence! [%csl Gd2,Gd8,Rg8,Re8,Rf8,Rh8][%ca
 
 
 
-[Event "Chapter 01: The Windmill - Lichess Exercise 02"]
+[Event "The windmill - Practice 02"]
 [Site "https://lichess.org/training/020iD"]
 [Date "2026.10.11"]
 [Round "1.52"]
@@ -39,26 +39,26 @@ Objective: Find the forced tactical sequence! [%csl Gd2,Gd8,Rg8,Re8,Rf8,Rh8][%ca
 [FEN "r2qkb1r/2p1pppp/p4nb1/1N2n3/B2P2P1/7P/PPP5/R1BQK2R w KQkq - 0 12"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "020iD"]
 [PuzzleRating "764"]
 [Difficulty "★"]
 [Themes "mateIn1 mate oneMove middlegame doubleCheck"]
 
-{ Lichess Tactical Exercise #2
+{ PRACTICE EXERCISE #02
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 020iD
 Difficulty Rating: 764 (★)
 Themes: mateIn1 mate oneMove middlegame doubleCheck
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gb5,Gc7,Re8][%cal Gb5c7] }
 12. Nxc7# { Checkmate! The king has no escape. [%csl Gc7,Rc7][%cal Gb5c7] } *
 
 
 
-[Event "Chapter 01: The Windmill - Lichess Exercise 03"]
+[Event "The windmill - Practice 03"]
 [Site "https://lichess.org/training/00oNP"]
 [Date "2026.10.11"]
 [Round "1.53"]
@@ -68,20 +68,20 @@ Objective: Find the forced tactical sequence! [%csl Gb5,Gc7,Re8][%cal Gb5c7] }
 [FEN "6k1/2r5/4p3/p2pR1pP/R5P1/1P6/PP3r2/1K6 b - - 0 29"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00oNP"]
 [PuzzleRating "816"]
 [Difficulty "★"]
 [Themes "mate short endgame mateIn2 rookEndgame"]
 
-{ Lichess Tactical Exercise #3
+{ PRACTICE EXERCISE #03
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 00oNP
 Difficulty Rating: 816 (★)
 Themes: mate short endgame mateIn2 rookEndgame
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gf2,Gf1,Rb1][%cal Gf2f1] }
 29... Rf1+ { Forcing check! [%csl Gf1][%cal Gf2f1] } 30. Re1
 { [%csl Ge1][%cal Ge5e1] } 30... Rxe1#
@@ -89,7 +89,7 @@ Objective: Find the forced tactical sequence! [%csl Gf2,Gf1,Rb1][%cal Gf2f1] }
 
 
 
-[Event "Chapter 01: The Windmill - Lichess Exercise 04"]
+[Event "The windmill - Practice 04"]
 [Site "https://lichess.org/training/00dzT"]
 [Date "2026.10.11"]
 [Round "1.54"]
@@ -99,20 +99,20 @@ Objective: Find the forced tactical sequence! [%csl Gf2,Gf1,Rb1][%cal Gf2f1] }
 [FEN "6k1/1Q4p1/p1p4p/3pP3/P3bq2/2N4P/1P4P1/5B1K b - - 2 26"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00dzT"]
 [PuzzleRating "881"]
 [Difficulty "★"]
 [Themes "mate short endgame hangingPiece mateIn2"]
 
-{ Lichess Tactical Exercise #4
+{ PRACTICE EXERCISE #04
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 00dzT
 Difficulty Rating: 881 (★)
 Themes: mate short endgame hangingPiece mateIn2
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gf4,Gf1,Rh1][%cal Gf4f1] }
 26... Qxf1+ { Forcing check! [%csl Gf1][%cal Gf4f1] } 27. Kh2
 { [%csl Gh2][%cal Gh1h2] } 27... Qxg2#
@@ -120,7 +120,7 @@ Objective: Find the forced tactical sequence! [%csl Gf4,Gf1,Rh1][%cal Gf4f1] }
 
 
 
-[Event "Chapter 01: The Windmill - Lichess Exercise 05"]
+[Event "The windmill - Practice 05"]
 [Site "https://lichess.org/training/02lbA"]
 [Date "2026.10.11"]
 [Round "1.55"]
@@ -130,20 +130,20 @@ Objective: Find the forced tactical sequence! [%csl Gf4,Gf1,Rh1][%cal Gf4f1] }
 [FEN "r5k1/pp1q1ppp/2n5/3N4/8/8/PbP2PPP/R2QN1K1 w - - 0 16"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "02lbA"]
 [PuzzleRating "1021"]
 [Difficulty "★"]
 [Themes "discoveredAttack advantage short middlegame"]
 
-{ Lichess Tactical Exercise #5
+{ PRACTICE EXERCISE #05
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 02lbA
 Difficulty Rating: 1021 (★)
 Themes: discoveredAttack advantage short middlegame
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gd5,Gf6][%cal Gd5f6] }
 16. Nf6+ { Forcing check! [%csl Gf6][%cal Gd5f6] } 16... gxf6
 { [%csl Gf6][%cal Gg7f6] } 17. Qxd7
@@ -151,7 +151,7 @@ Objective: Find the forced tactical sequence! [%csl Gd5,Gf6][%cal Gd5f6] }
 
 
 
-[Event "Chapter 01: The Windmill - Lichess Exercise 06"]
+[Event "The windmill - Practice 06"]
 [Site "https://lichess.org/training/03wHw"]
 [Date "2026.10.11"]
 [Round "1.56"]
@@ -161,20 +161,20 @@ Objective: Find the forced tactical sequence! [%csl Gd5,Gf6][%cal Gd5f6] }
 [FEN "1k1r1b1r/ppp2ppp/5n2/4p3/4P3/2q1BQ1P/P1P2PP1/R4RK1 w - - 0 15"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "03wHw"]
 [PuzzleRating "1056"]
 [Difficulty "★"]
 [Themes "discoveredAttack advantage short middlegame"]
 
-{ Lichess Tactical Exercise #6
+{ PRACTICE EXERCISE #06
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 03wHw
 Difficulty Rating: 1056 (★)
 Themes: discoveredAttack advantage short middlegame
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Ge3,Ga7][%cal Ge3a7] }
 15. Bxa7+ { Forcing check! [%csl Ga7][%cal Ge3a7] } 15... Kxa7
 { [%csl Ga7][%cal Gb8a7] } 16. Qxc3
@@ -182,7 +182,7 @@ Objective: Find the forced tactical sequence! [%csl Ge3,Ga7][%cal Ge3a7] }
 
 
 
-[Event "Chapter 01: The Windmill - Lichess Exercise 07"]
+[Event "The windmill - Practice 07"]
 [Site "https://lichess.org/training/00OCQ"]
 [Date "2026.10.11"]
 [Round "1.57"]
@@ -192,20 +192,20 @@ Objective: Find the forced tactical sequence! [%csl Ge3,Ga7][%cal Ge3a7] }
 [FEN "1rr3k1/5p1p/p5pQ/4p3/4q3/B1P1P3/PP1R1PPP/2KR4 b - - 0 27"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00OCQ"]
 [PuzzleRating "1090"]
 [Difficulty "★"]
 [Themes "mate short middlegame sacrifice queensideAttack mateIn2"]
 
-{ Lichess Tactical Exercise #7
+{ PRACTICE EXERCISE #07
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 00OCQ
 Difficulty Rating: 1090 (★)
 Themes: mate short middlegame sacrifice queensideAttack mateIn2
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gc8,Gc3,Rc1][%cal Gc8c3] }
 27... Rxc3+ { Forcing check! [%csl Gc3][%cal Gc8c3] } 28. bxc3
 { [%csl Gc3][%cal Gb2c3] } 28... Rb1#
@@ -213,7 +213,7 @@ Objective: Find the forced tactical sequence! [%csl Gc8,Gc3,Rc1][%cal Gc8c3] }
 
 
 
-[Event "Chapter 01: The Windmill - Lichess Exercise 08"]
+[Event "The windmill - Practice 08"]
 [Site "https://lichess.org/training/01B6x"]
 [Date "2026.10.11"]
 [Round "1.58"]
@@ -223,20 +223,20 @@ Objective: Find the forced tactical sequence! [%csl Gc8,Gc3,Rc1][%cal Gc8c3] }
 [FEN "6k1/1B2ppbp/p2p2p1/3P4/1P2P3/P3B1P1/4qP1P/1Q1b2K1 b - - 0 28"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01B6x"]
 [PuzzleRating "1162"]
 [Difficulty "★★"]
 [Themes "discoveredAttack endgame long crushing"]
 
-{ Lichess Tactical Exercise #8
+{ PRACTICE EXERCISE #08
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 01B6x
 Difficulty Rating: 1162 (★★)
 Themes: discoveredAttack endgame long crushing
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Ge2,Ge1][%cal Ge2e1] }
 28... Qe1+ { Forcing check! [%csl Ge1][%cal Ge2e1] } 29. Kg2
 { [%csl Gg2][%cal Gg1g2] } 29... Bf3+ { Forcing check! [%csl Gf3][%cal Gd1f3] }
@@ -245,7 +245,7 @@ Objective: Find the forced tactical sequence! [%csl Ge2,Ge1][%cal Ge2e1] }
 
 
 
-[Event "Chapter 01: The Windmill - Lichess Exercise 09"]
+[Event "The windmill - Practice 09"]
 [Site "https://lichess.org/training/00MIY"]
 [Date "2026.10.11"]
 [Round "1.59"]
@@ -255,20 +255,20 @@ Objective: Find the forced tactical sequence! [%csl Ge2,Ge1][%cal Ge2e1] }
 [FEN "6k1/3R3p/1p5q/3P4/3QP1pN/6P1/PPr3B1/5K2 b - - 0 25"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00MIY"]
 [PuzzleRating "1496"]
 [Difficulty "★★"]
 [Themes "mate mateIn2 short endgame"]
 
-{ Lichess Tactical Exercise #9
+{ PRACTICE EXERCISE #09
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 00MIY
 Difficulty Rating: 1496 (★★)
 Themes: mate mateIn2 short endgame
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gh6,Gc1,Rf1][%cal Gh6c1] }
 25... Qc1+ { Forcing check! [%csl Gc1][%cal Gh6c1] } 26. Qd1
 { [%csl Gd1][%cal Gd4d1] } 26... Qxd1#
@@ -276,7 +276,7 @@ Objective: Find the forced tactical sequence! [%csl Gh6,Gc1,Rf1][%cal Gh6c1] }
 
 
 
-[Event "Chapter 01: The Windmill - Lichess Exercise 10"]
+[Event "The windmill - Practice 10"]
 [Site "https://lichess.org/training/02khf"]
 [Date "2026.10.11"]
 [Round "1.60"]
@@ -286,20 +286,20 @@ Objective: Find the forced tactical sequence! [%csl Gh6,Gc1,Rf1][%cal Gh6c1] }
 [FEN "2r2rk1/3R1pp1/2p4p/p3p3/4P1QP/1P6/q5P1/5R1K w - - 0 24"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "02khf"]
 [PuzzleRating "1510"]
 [Difficulty "★★"]
 [Themes "discoveredAttack deflection crushing endgame veryLong"]
 
-{ Lichess Tactical Exercise #10
+{ PRACTICE EXERCISE #10
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 02khf
 Difficulty Rating: 1510 (★★)
 Themes: discoveredAttack deflection crushing endgame veryLong
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gd7,Gf7][%cal Gd7f7] }
 24. Rdxf7 { [%csl Gf7][%cal Gd7f7] } 24... Rxf7 { [%csl Gf7][%cal Gf8f7] } 25.
 Qxc8+ { Forcing check! [%csl Gc8][%cal Gg4c8] } 25... Kh7
@@ -309,7 +309,7 @@ Qxc8+ { Forcing check! [%csl Gc8][%cal Gg4c8] } 25... Kh7
 
 
 
-[Event "Chapter 01: The Windmill - Lichess Exercise 11"]
+[Event "The windmill - Practice 11"]
 [Site "https://lichess.org/training/03MvE"]
 [Date "2026.10.11"]
 [Round "1.61"]
@@ -319,20 +319,20 @@ Qxc8+ { Forcing check! [%csl Gc8][%cal Gg4c8] } 25... Kh7
 [FEN "r2q1rk1/ppp1bpp1/2n1b2p/3nP3/2B5/2N2N2/PPP1QPPP/R1BR2K1 b - - 6 10"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "03MvE"]
 [PuzzleRating "1521"]
 [Difficulty "★★"]
 [Themes "discoveredAttack advantage short master opening"]
 
-{ Lichess Tactical Exercise #11
+{ PRACTICE EXERCISE #11
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 03MvE
 Difficulty Rating: 1521 (★★)
 Themes: discoveredAttack advantage short master opening
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gd5,Gc3][%cal Gd5c3] }
 10... Nxc3 { [%csl Gc3][%cal Gd5c3] } 11. bxc3 { [%csl Gc3][%cal Gb2c3] } 11...
 Bxc4
@@ -340,7 +340,7 @@ Bxc4
 
 
 
-[Event "Chapter 01: The Windmill - Lichess Exercise 12"]
+[Event "The windmill - Practice 12"]
 [Site "https://lichess.org/training/00Ueq"]
 [Date "2026.10.11"]
 [Round "1.62"]
@@ -350,20 +350,20 @@ Bxc4
 [FEN "r1b3k1/pp4b1/n1pqprQ1/4p3/2P2PP1/P2B4/1P6/R1B1K2R w KQ - 2 20"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00Ueq"]
 [PuzzleRating "1671"]
 [Difficulty "★★"]
 [Themes "attraction mate pin short middlegame sacrifice master mateIn2 kingsideAttack"]
 
-{ Lichess Tactical Exercise #12
+{ PRACTICE EXERCISE #12
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 00Ueq
 Difficulty Rating: 1671 (★★)
 Themes: attraction mate pin short middlegame sacrifice master mateIn2 kingsideAttack
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gh1,Gh8,Rg8][%cal Gh1h8] }
 20. Rh8+ { Forcing check! [%csl Gh8][%cal Gh1h8] } 20... Kxh8
 { [%csl Gh8][%cal Gg8h8] } 21. Qh7#
@@ -371,7 +371,7 @@ Objective: Find the forced tactical sequence! [%csl Gh1,Gh8,Rg8][%cal Gh1h8] }
 
 
 
-[Event "Chapter 01: The Windmill - Lichess Exercise 13"]
+[Event "The windmill - Practice 13"]
 [Site "https://lichess.org/training/029k3"]
 [Date "2026.10.11"]
 [Round "1.63"]
@@ -381,20 +381,20 @@ Objective: Find the forced tactical sequence! [%csl Gh1,Gh8,Rg8][%cal Gh1h8] }
 [FEN "r5k1/1p2b1pp/1qpp4/p3p3/2P1P1b1/P1N2N2/QP4PP/5RK1 w - - 5 24"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "029k3"]
 [PuzzleRating "1779"]
 [Difficulty "★★★"]
 [Themes "discoveredAttack short middlegame crushing discoveredCheck"]
 
-{ Lichess Tactical Exercise #13
+{ PRACTICE EXERCISE #13
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 029k3
 Difficulty Rating: 1779 (★★★)
 Themes: discoveredAttack short middlegame crushing discoveredCheck
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gc4,Gc5][%cal Gc4c5] }
 24. c5+ { Forcing check! [%csl Gc5][%cal Gc4c5] } 24... Kh8
 { [%csl Gh8][%cal Gg8h8] } 25. cxb6
@@ -402,7 +402,7 @@ Objective: Find the forced tactical sequence! [%csl Gc4,Gc5][%cal Gc4c5] }
 
 
 
-[Event "Chapter 01: The Windmill - Lichess Exercise 14"]
+[Event "The windmill - Practice 14"]
 [Site "https://lichess.org/training/05YAp"]
 [Date "2026.10.11"]
 [Round "1.64"]
@@ -412,20 +412,20 @@ Objective: Find the forced tactical sequence! [%csl Gc4,Gc5][%cal Gc4c5] }
 [FEN "r2qkb1r/1pp1pppp/p5b1/3nN3/3Pn3/1P1QP2P/PB2BPP1/RN2K2R b KQkq - 3 11"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "05YAp"]
 [PuzzleRating "1834"]
 [Difficulty "★★★"]
 [Themes "discoveredAttack short crushing opening attackingF2F7"]
 
-{ Lichess Tactical Exercise #14
+{ PRACTICE EXERCISE #14
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 05YAp
 Difficulty Rating: 1834 (★★★)
 Themes: discoveredAttack short crushing opening attackingF2F7
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Ge4,Gf2,Re1][%cal Ge4f2] }
 11... Nxf2 { [%csl Gf2][%cal Ge4f2] } 12. Kxf2 { [%csl Gf2][%cal Ge1f2] } 12...
 Bxd3
@@ -433,7 +433,7 @@ Bxd3
 
 
 
-[Event "Chapter 01: The Windmill - Lichess Exercise 15"]
+[Event "The windmill - Practice 15"]
 [Site "https://lichess.org/training/015Da"]
 [Date "2026.10.11"]
 [Round "1.65"]
@@ -443,27 +443,27 @@ Bxd3
 [FEN "8/8/7P/3N4/k1nP4/1p6/1p6/1K6 b - - 0 57"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "015Da"]
 [PuzzleRating "1904"]
 [Difficulty "★★★"]
 [Themes "mate short knightEndgame endgame master mateIn2"]
 
-{ Lichess Tactical Exercise #15
+{ PRACTICE EXERCISE #15
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 015Da
 Difficulty Rating: 1904 (★★★)
 Themes: mate short knightEndgame endgame master mateIn2
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Ga4,Ga3,Rb1][%cal Ga4a3] }
 57... Ka3 { [%csl Ga3][%cal Ga4a3] } 58. h7 { [%csl Gh7][%cal Gh6h7] } 58...
 Nd2# { Checkmate! The king has no escape. [%csl Gd2,Rd2][%cal Gc4d2] } *
 
 
 
-[Event "Chapter 01: The Windmill - Lichess Exercise 16"]
+[Event "The windmill - Practice 16"]
 [Site "https://lichess.org/training/05fU3"]
 [Date "2026.10.11"]
 [Round "1.66"]
@@ -473,27 +473,27 @@ Nd2# { Checkmate! The king has no escape. [%csl Gd2,Rd2][%cal Gc4d2] } *
 [FEN "2r3k1/4qppp/4p3/2p1Q3/4P3/2R5/1r3PPP/2R3K1 w - - 0 27"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "05fU3"]
 [PuzzleRating "2071"]
 [Difficulty "★★★"]
 [Themes "discoveredAttack endgame short crushing"]
 
-{ Lichess Tactical Exercise #16
+{ PRACTICE EXERCISE #16
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 05fU3
 Difficulty Rating: 2071 (★★★)
 Themes: discoveredAttack endgame short crushing
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gc3,Gg3][%cal Gc3g3] }
 27. Rg3 { [%csl Gg3][%cal Gc3g3] } 27... g6 { [%csl Gg6][%cal Gg7g6] } 28. Qxb2
 { Winning material and securing a winning position. [%csl Gb2][%cal Ge5b2] } *
 
 
 
-[Event "Chapter 01: The Windmill - Lichess Exercise 17"]
+[Event "The windmill - Practice 17"]
 [Site "https://lichess.org/training/083c4"]
 [Date "2026.10.11"]
 [Round "1.67"]
@@ -503,20 +503,20 @@ Objective: Find the forced tactical sequence! [%csl Gc3,Gg3][%cal Gc3g3] }
 [FEN "r1b2r2/pppk1NQp/2nbq3/3p4/5P2/8/PPPP1KPP/R1B4R w - - 1 15"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "083c4"]
 [PuzzleRating "2107"]
 [Difficulty "★★★"]
 [Themes "discoveredAttack advantage short middlegame discoveredCheck"]
 
-{ Lichess Tactical Exercise #17
+{ PRACTICE EXERCISE #17
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 083c4
 Difficulty Rating: 2107 (★★★)
 Themes: discoveredAttack advantage short middlegame discoveredCheck
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gf7,Gd6][%cal Gf7d6] }
 15. Nxd6+ { Forcing check! [%csl Gd6][%cal Gf7d6] } 15... Qe7
 { [%csl Ge7][%cal Ge6e7] } 16. Qxe7+
@@ -524,7 +524,7 @@ Objective: Find the forced tactical sequence! [%csl Gf7,Gd6][%cal Gf7d6] }
 
 
 
-[Event "Chapter 01: The Windmill - Lichess Exercise 18"]
+[Event "The windmill - Practice 18"]
 [Site "https://lichess.org/training/02dIM"]
 [Date "2026.10.11"]
 [Round "1.68"]
@@ -534,20 +534,20 @@ Objective: Find the forced tactical sequence! [%csl Gf7,Gd6][%cal Gf7d6] }
 [FEN "1r2rknQ/pR3p2/2pq4/3p1BP1/3P4/4P3/P7/1K5R w - - 3 32"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "02dIM"]
 [PuzzleRating "2185"]
 [Difficulty "★★★"]
 [Themes "attraction mate middlegame sacrifice mateIn3 epauletteMate master long"]
 
-{ Lichess Tactical Exercise #18
+{ PRACTICE EXERCISE #18
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 02dIM
 Difficulty Rating: 2185 (★★★)
 Themes: attraction mate middlegame sacrifice mateIn3 epauletteMate master long
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gh8,Gg7,Rf8][%cal Gh8g7] }
 32. Qg7+ { Forcing check! [%csl Gg7][%cal Gh8g7] } 32... Kxg7
 { [%csl Gg7][%cal Gf8g7] } 33. Rh7+ { Forcing check! [%csl Gh7][%cal Gh1h7] }
@@ -556,7 +556,7 @@ Objective: Find the forced tactical sequence! [%csl Gh8,Gg7,Rf8][%cal Gh8g7] }
 
 
 
-[Event "Chapter 01: The Windmill - Lichess Exercise 19"]
+[Event "The windmill - Practice 19"]
 [Site "https://lichess.org/training/01MsO"]
 [Date "2026.10.11"]
 [Round "1.69"]
@@ -566,20 +566,20 @@ Objective: Find the forced tactical sequence! [%csl Gh8,Gg7,Rf8][%cal Gh8g7] }
 [FEN "5rk1/2p3b1/3pq3/P4rB1/1PP1p1Q1/7P/5P1K/2R2R2 b - - 0 36"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01MsO"]
 [PuzzleRating "2232"]
 [Difficulty "★★★"]
 [Themes "enPassant discoveredAttack short middlegame crushing discoveredCheck"]
 
-{ Lichess Tactical Exercise #19
+{ PRACTICE EXERCISE #19
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 01MsO
 Difficulty Rating: 2232 (★★★)
 Themes: enPassant discoveredAttack short middlegame crushing discoveredCheck
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Ge6,Ge5][%cal Ge6e5] }
 36... Qe5+ { Forcing check! [%csl Ge5][%cal Ge6e5] } 37. f4
 { [%csl Gf4][%cal Gf2f4] } 37... exf3+
@@ -587,7 +587,7 @@ Objective: Find the forced tactical sequence! [%csl Ge6,Ge5][%cal Ge6e5] }
 
 
 
-[Event "Chapter 01: The Windmill - Lichess Exercise 20"]
+[Event "The windmill - Practice 20"]
 [Site "https://lichess.org/training/08Knx"]
 [Date "2026.10.11"]
 [Round "1.70"]
@@ -597,20 +597,20 @@ Objective: Find the forced tactical sequence! [%csl Ge6,Ge5][%cal Ge6e5] }
 [FEN "r4Bk1/pbp2ppp/1p3n2/4N1q1/P1BP4/4n1PP/2Q2P2/R5K1 w - - 0 20"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "08Knx"]
 [PuzzleRating "2305"]
 [Difficulty "★★★"]
 [Themes "discoveredAttack short middlegame crushing"]
 
-{ Lichess Tactical Exercise #20
+{ PRACTICE EXERCISE #20
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 08Knx
 Difficulty Rating: 2305 (★★★)
 Themes: discoveredAttack short middlegame crushing
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gc4,Gf7][%cal Gc4f7] }
 20. Bxf7+ { Forcing check! [%csl Gf7][%cal Gc4f7] } 20... Kh8
 { [%csl Gh8][%cal Gg8h8] } 21. Qxc7
@@ -618,7 +618,7 @@ Objective: Find the forced tactical sequence! [%csl Gc4,Gf7][%cal Gc4f7] }
 
 
 
-[Event "Chapter 01: The Windmill - Lichess Exercise 21"]
+[Event "The windmill - Practice 21"]
 [Site "https://lichess.org/training/05XN1"]
 [Date "2026.10.11"]
 [Round "1.71"]
@@ -628,20 +628,20 @@ Objective: Find the forced tactical sequence! [%csl Gc4,Gf7][%cal Gc4f7] }
 [FEN "5qk1/2p5/3p3b/3Pp3/Q1P1NnPp/2N2P2/1r6/R4BK1 b - - 0 33"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "05XN1"]
 [PuzzleRating "2583"]
 [Difficulty "★★★"]
 [Themes "discoveredAttack middlegame crushing sacrifice discoveredCheck exposedKing veryLong clearance"]
 
-{ Lichess Tactical Exercise #21
+{ PRACTICE EXERCISE #21
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 05XN1
 Difficulty Rating: 2583 (★★★)
 Themes: discoveredAttack middlegame crushing sacrifice discoveredCheck exposedKing veryLong clearance
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gf4,Gh3][%cal Gf4h3] }
 33... Nh3+ { Forcing check! [%csl Gh3][%cal Gf4h3] } 34. Bxh3
 { [%csl Gh3][%cal Gf1h3] } 34... Be3+ { Forcing check! [%csl Ge3][%cal Gh6e3] }
@@ -654,7 +654,7 @@ Qxf3
 
 
 
-[Event "Chapter 01: The Windmill - Lichess Exercise 22"]
+[Event "The windmill - Practice 22"]
 [Site "https://lichess.org/training/04ktP"]
 [Date "2026.10.11"]
 [Round "1.72"]
@@ -664,27 +664,27 @@ Qxf3
 [FEN "8/8/R1k1K3/3p4/P2P4/1rp5/8/8 b - - 1 57"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "04ktP"]
 [PuzzleRating "2626"]
 [Difficulty "★★★"]
 [Themes "discoveredAttack defensiveMove short crushing discoveredCheck endgame rookEndgame"]
 
-{ Lichess Tactical Exercise #22
+{ PRACTICE EXERCISE #22
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 04ktP
 Difficulty Rating: 2626 (★★★)
 Themes: discoveredAttack defensiveMove short crushing discoveredCheck endgame rookEndgame
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gb3,Gb6][%cal Gb3b6] }
 57... Rb6 { [%csl Gb6][%cal Gb3b6] } 58. Ra5 { [%csl Ga5][%cal Ga6a5] } 58...
 Kc7+ { Decisive check winning overwhelming material! [%csl Gc7][%cal Gc6c7] } *
 
 
 
-[Event "Chapter 01: The Windmill - Lichess Exercise 23"]
+[Event "The windmill - Practice 23"]
 [Site "https://lichess.org/training/01PDg"]
 [Date "2026.10.11"]
 [Round "1.73"]
@@ -694,20 +694,20 @@ Kc7+ { Decisive check winning overwhelming material! [%csl Gc7][%cal Gc6c7] } *
 [FEN "1b5k/ppq2p1b/2p1pp1p/2Q5/2N1PP2/PPN3rP/2P3BK/3R4 b - - 0 24"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01PDg"]
 [PuzzleRating "2684"]
 [Difficulty "★★★"]
 [Themes "discoveredAttack advantage middlegame sacrifice discoveredCheck veryLong"]
 
-{ Lichess Tactical Exercise #23
+{ PRACTICE EXERCISE #23
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 01PDg
 Difficulty Rating: 2684 (★★★)
 Themes: discoveredAttack advantage middlegame sacrifice discoveredCheck veryLong
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gc7,Gf4][%cal Gc7f4] }
 24... Qxf4 { [%csl Gf4][%cal Gc7f4] } 25. Ne2 { [%csl Ge2][%cal Gc3e2] } 25...
 Rg5+ { Forcing check! [%csl Gg5][%cal Gg3g5] } 26. Nxf4
@@ -718,7 +718,7 @@ Rg5+ { Forcing check! [%csl Gg5][%cal Gg3g5] } 26. Nxf4
 
 
 
-[Event "Chapter 01: The Windmill - Lichess Exercise 24"]
+[Event "The windmill - Practice 24"]
 [Site "https://lichess.org/training/07N42"]
 [Date "2026.10.11"]
 [Round "1.74"]
@@ -728,20 +728,20 @@ Rg5+ { Forcing check! [%csl Gg5][%cal Gg3g5] } 26. Nxf4
 [FEN "3r1rk1/Q5pp/3bpq1n/8/3B4/2N5/PPP2PPP/R4RK1 b - - 4 18"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "07N42"]
 [PuzzleRating "2705"]
 [Difficulty "★★★"]
 [Themes "discoveredAttack defensiveMove advantage middlegame long kingsideAttack"]
 
-{ Lichess Tactical Exercise #24
+{ PRACTICE EXERCISE #24
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 07N42
 Difficulty Rating: 2705 (★★★)
 Themes: discoveredAttack defensiveMove advantage middlegame long kingsideAttack
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gd6,Gh2][%cal Gd6h2] }
 18... Bxh2+ { Forcing check! [%csl Gh2][%cal Gd6h2] } 19. Kxh2
 { [%csl Gh2][%cal Gg1h2] } 19... Rxd4 { [%csl Gd4][%cal Gd8d4] } 20. Kg1

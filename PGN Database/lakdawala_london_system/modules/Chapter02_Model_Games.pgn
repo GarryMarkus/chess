@@ -6,7 +6,6 @@
 [Black "D. Collas"]
 [Result "1-0"]
 [Annotator "Chess Analysis"]
-[Chapter "2"]
 [Section "Model Games"]
 [Topic "Morris Gambit Accepted (3.e4 dxe4 4.d5)"]
 
@@ -23,9 +22,9 @@ When Black strikes with c5, White can detonate the center with e4!?, known as th
 dxe4 { Black accepts the gambit. } 4. d5
 { The advanced pawn cramps Black's queenside and knight development. } 4... Nf6
 { Developing the knight towards the center. } 5. Nc3
-{ Developing and hitting e4. } 5... a6 { Preventing Bb5+. } 6. Qe2
-{ Targeting e4 while clearing the d-file for queenside castling. } 6... Bf5
-{ Defending the extra pawn. } 7. O-O-O
+{ Developing and hitting e4. } 5... a6 { Preventing the bishop check on b5. }
+6. Qe2 { Targeting e4 while clearing the d-file for queenside castling. } 6...
+Bf5 { Defending the extra pawn. } 7. O-O-O
 { White castles queenside, mobilizing the d1 rook with great force. } 7... Nbd7
 { Developing the knight. } 8. h3
 { Preparing a kingside pawn storm with g2-g4. } 8... Qa5
@@ -72,15 +71,14 @@ e5 { Advancing the second e-pawn. } 32. c5 { The passed pawns march! } 32... h5
 [Site "San Diego"]
 [Date "2008.??.??"]
 [Round "2.03"]
-[White "C. Lakdawala"]
+[White "White"]
 [Black "A. Zaydenburg"]
 [Result "1-0"]
 [Annotator "Chess Analysis"]
-[Chapter "2"]
 [Section "Model Games"]
 [Topic "Morris Gambit Declined with 3...e6"]
 
-{ Model Game 13: C. Lakdawala vs. A. Zaydenburg (San Diego 2008)
+{ Model Game 13: White vs. A. Zaydenburg (San Diego 2008)
 
 Topic: Punishing e6?! Decline -- Result: 1-0
 
@@ -92,12 +90,12 @@ Declining the Morris Gambit with e6?! gives White an ideal Tarrasch French struc
 4. exd5 { Opening the center and giving Black an isolated queen's pawn. } 4...
 exd5 { Recapturing. } 5. Nf3 { Rapid development. } 5... Nc6
 { Developing the knight. } 6. Nc3 { Pressure against d5. } 6... Be6
-{ Defending the pawn. } 7. Bb5 { Pinning the knight and threatening Ne5. } 7...
-Bd6 { Black attempts to exchange bishops. } 8. Bxd6
-{ White accepts the trade. } 8... Qxd6 { Recapturing. } 9. dxc5
-{ Liquidating the tension. } 9... Qxc5 { Recapturing. } 10. Qd4
-{ Forcing the queen trade into a favorable ending! } 10... Qxd4
-{ Recapturing. } 11. Nxd4
+{ Defending the pawn. } 7. Bb5
+{ Pinning the knight and threatening a central knight jump. } 7... Bd6
+{ Black attempts to exchange bishops. } 8. Bxd6 { White accepts the trade. }
+8... Qxd6 { Recapturing. } 9. dxc5 { Liquidating the tension. } 9... Qxc5
+{ Recapturing. } 10. Qd4 { Forcing the queen trade into a favorable ending! }
+10... Qxd4 { Recapturing. } 11. Nxd4
 { White enters a classic good knight vs. bad bishop endgame. } 11... Ne7
 { Developing the knight. } 12. O-O-O
 { White castles queenside with active rooks. } 12... O-O { Black castles. } 13.
@@ -129,15 +127,14 @@ c4 { Undermining d5. } 21... Red8 { Rook moves. } 22. cxd5
 [Site "Los Angeles"]
 [Date "2000.??.??"]
 [Round "2.04"]
-[White "C. Lakdawala"]
+[White "White"]
 [Black "I. Ivanov"]
 [Result "1-0"]
 [Annotator "Chess Analysis"]
-[Chapter "2"]
 [Section "Model Games"]
 [Topic "Morris Gambit Declined with 3...Nf6"]
 
-{ Model Game 14: C. Lakdawala vs. I. Ivanov (Los Angeles 2000)
+{ Model Game 14: White vs. I. Ivanov (Los Angeles 2000)
 
 Topic: Navigating Chaotic Complications -- Result: 1-0
 
@@ -188,7 +185,6 @@ cxd4 { Recapturing. } 13... Ndxe5
 [Black "L. Cernousek"]
 [Result "1-0"]
 [Annotator "Chess Analysis"]
-[Chapter "2"]
 [Section "Model Games"]
 [Topic "Handling 5...Qb6 with 6.Qb3"]
 
@@ -263,7 +259,6 @@ Bg5+ { Decisive check! Black resigns. 1- } 1-0
 [Black "T. Todorovic"]
 [Result "1-0"]
 [Annotator "Chess Analysis"]
-[Chapter "2"]
 [Section "Model Games"]
 [Topic "Conservative London with 3.e3 vs. 2...c5"]
 
@@ -313,7 +308,6 @@ Rxd5 { Recapturing. } 18. Nxc4
 [Black "C. Lupulescu"]
 [Result "1-0"]
 [Annotator "Chess Analysis"]
-[Chapter "2"]
 [Section "Model Games"]
 [Topic "Symmetrical Slav (1.d4 d5 2.Bf4 c6 3.e3 Bf5 4.c4!)"]
 
@@ -332,11 +326,11 @@ When Black adopts a symmetrical Slav posture, White strikes immediately in the c
 Bxe5 { Accepting the challenge. } 6... Qa5+ { Check on the diagonal. } 7. Kd1
 { White's king steps safely to d1. } 7... Nd7 { Developing. } 8. Bg3
 { Retreating. } 8... c5 { Challenging the center. } 9. Nf3 { Developing. } 9...
-Ngf6 { Developing. } 10. a3 { Preventing Bb4+. } 10... cxd4 { Capturing. } 11.
-exd4 { Recapturing. } 11... Be7 { Developing the bishop. } 12. c5
-{ Closing the queenside and clamping down. } 12... Ne4 { Knight invades e4. }
-13. Bd3 { Developing. } 13... f5 { Bolstering e4. } 14. b4
-{ Kicking the queen. } 14... Qd8 { Queen retreats. } 15. Qb3
+Ngf6 { Developing. } 10. a3 { Preventing the bishop check on b4. } 10... cxd4
+{ Capturing. } 11. exd4 { Recapturing. } 11... Be7 { Developing the bishop. }
+12. c5 { Closing the queenside and clamping down. } 12... Ne4
+{ Knight invades e4. } 13. Bd3 { Developing. } 13... f5 { Bolstering e4. } 14.
+b4 { Kicking the queen. } 14... Qd8 { Queen retreats. } 15. Qb3
 { Falling for Black's trap to unleash a far greater counter-combination! }
 15... f4 { Forking bishop and pawn. } 16. Bxf4 { Accepting. } 16... Nxf2+
 { Forking king and rook. } 17. Kc2 { King steps aside. } 17... Nxh1
@@ -373,7 +367,6 @@ Be6 { Cutting off the rook. } 33... Rc6 { Rook moves. } 34. Bh3
 [Black "E. Lu"]
 [Result "1-0"]
 [Annotator "Chess Analysis"]
-[Chapter "2"]
 [Section "Model Games"]
 [Topic "Symmetrical Slav Endgames (6...Qb6 7.c5! Qxb3 8.axb3)"]
 
@@ -421,7 +414,6 @@ dxe5 { Black's position collapses completely. 1- } 1-0
 [Black "V. Dreux"]
 [Result "1-0"]
 [Annotator "Chess Analysis"]
-[Chapter "2"]
 [Section "Model Games"]
 [Topic "Punishing Passive 6...Qc8 in Symmetrical Slav"]
 
@@ -437,13 +429,13 @@ c4 { Striking at the center. } 4... c6 { Slav structure. } 5. Nc3
 { Developing with pressure. } 5... e6 { Solidifying. } 6. Qb3
 { Hitting b7 and d5. } 6... Qc8
 { Passive defense, placing the queen on the hazardous c-file. } 7. Rc1
-{ White lines up a rook opposite Black's queen. } 7... a6 { Preventing Nb5. }
-8. Nf3 { Developing. } 8... Nbd7 { Developing. } 9. h3 { Preventing ...Nh5. }
-9... Be7 { Developing. } 10. Be2 { Preparing to castle. } 10... O-O
-{ Black castles. } 11. Nh4 { Black hunts the bishop. } 11... Bg6
-{ Retreating. } 12. O-O { White castles. } 12... dxc4
-{ Black surrenders the center. } 13. Nxg6 { White claims the bishop pair. }
-13... hxg6 { Recapturing. } 14. Bxc4
+{ White lines up a rook opposite Black's queen. } 7... a6
+{ Preventing the knight jump to b5. } 8. Nf3 { Developing. } 8... Nbd7
+{ Developing. } 9. h3 { Preventing the knight jump to h5. } 9... Be7
+{ Developing. } 10. Be2 { Preparing to castle. } 10... O-O { Black castles. }
+11. Nh4 { Black hunts the bishop. } 11... Bg6 { Retreating. } 12. O-O
+{ White castles. } 12... dxc4 { Black surrenders the center. } 13. Nxg6
+{ White claims the bishop pair. } 13... hxg6 { Recapturing. } 14. Bxc4
 { White enjoys the bishop pair and a monster pawn center. } 14... Kh7
 { Passive king move. } 15. e4 { White expands in the center! } 15... b5
 { Black lashes out on the queenside. } 16. Be2 { Retreating safely. } 16... c5
@@ -486,7 +478,6 @@ f4 { Pushing. } 38. a6 { Advancing. } 38... Bd2 { Bishop moves. } 39. Bb6
 [Black "V. Georgiev"]
 [Result "1-0"]
 [Annotator "Chess Analysis"]
-[Chapter "2"]
 [Section "Model Games"]
 [Topic "Handling 3...Qb6 with 4.b3"]
 
@@ -533,9 +524,8 @@ Nf8 { Knight re-routing. } 21. Ne5 { Outpost on e5! } 21... c5
 [Black "K. Lerner"]
 [Result "1-0"]
 [Annotator "Chess Analysis"]
-[Chapter "2"]
 [Section "Model Games"]
-[Topic "The London vs. Torre Setup (4...Bg4 5.Nbd2 e6 6.h3! Bxf3)"]
+[Topic "The London vs. Torre Setup (4bishop to g4 5.Nbd2 e6 6.h3! Bxf3)"]
 
 { Model Game 21: G. Kamsky vs. K. Lerner (New York Open 1990)
 
@@ -634,7 +624,6 @@ Kg4 { King moves. } 85. Rxh6 { Winning h6. } 85... Kxf4 { Capturing. } 86. b4
 [Black "L. Marie"]
 [Result "1-0"]
 [Annotator "Chess Analysis"]
-[Chapter "2"]
 [Section "Model Games"]
 [Topic "Chigorin Defense vs. London (2...Nc6 3.e3 Nf6 4.Nf3 Bg4 5.Bb5!)"]
 
@@ -692,15 +681,14 @@ a4 { Fixing the queenside. } 43... Kf7 { King moves. } 44. b4 { Expanding. }
 [Site "San Diego"]
 [Date "2009.??.??"]
 [Round "2.13"]
-[White "C. Lakdawala"]
+[White "White"]
 [Black "D. Hart"]
 [Result "1-0"]
 [Annotator "Chess Analysis"]
-[Chapter "2"]
 [Section "Model Games"]
 [Topic "Chigorin Lines with c2-c4 & Positional Bind"]
 
-{ Model Game 23: C. Lakdawala vs. D. Hart (San Diego 2009)
+{ Model Game 23: White vs. D. Hart (San Diego 2009)
 
 Topic: Transposing to Queen's Gambit Structures & Piece Dominance -- Result: 1-0
 
@@ -754,7 +742,6 @@ Qe8 { Dominating the 8th rank. Black resigns. 1- } 1-0
 [Black "R. Aschenbrenner"]
 [Result "1-0"]
 [Annotator "Chess Analysis"]
-[Chapter "2"]
 [Section "Model Games"]
 [Topic "Chigorin Lines with 5.Be2 & Minority Attack"]
 
@@ -811,6 +798,4 @@ exd5 { Capturing. } 41. Nxd5 { Knight forks! } 41... Qd8 { Queen retreats. }
 { Dominating. } 47... Qa5 { Queen check offer. } 48. Rxg6+
 { Shattering Black's king. } 48... Kh7 { King moves. } 49. Rg5
 { Black resigns. 1- } 1-0
-
-
 

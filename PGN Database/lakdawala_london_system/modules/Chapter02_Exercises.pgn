@@ -10,29 +10,29 @@
 [SetUp "1"]
 
 16. Bd2
-{ Bd2! (2 points). Driving the queen back and gaining critical tempos. [%cal f4d2] }
+{ Driving the queen back (2 points) and gaining critical tempos. [%cal f4d2] }
 16... Qb5 { Retreating. } 17. c4
 { c4! Securing permanent spatial dominance on the queenside. [%cal c2c4] } 1-0
 
 
 
-[Event "Exercise 2-2: Lakdawala - Ivanov (Move 26)"]
+[Event "Exercise 2-2: White - Ivanov (Move 26)"]
 [Site "Los Angeles"]
 [Date "2000.??.??"]
 [Round "2.E02"]
-[White "C. Lakdawala"]
+[White "White"]
 [Black "I. Ivanov"]
 [Result "1-0"]
 [Annotator "Chess Analysis"]
 [FEN "r2qk3/1p1bn3/p2b1Bp1/P2pp2r/3P2Q1/2N3P1/1P2B2P/R4RK1 w q - 0 26"]
 [SetUp "1"]
 
-26. Qxh5 { Qxh5!! (2 points). The immortal queen sacrifice! [%cal g4h5] } 26...
-gxh5 { Black is forced to accept. } 27. Bxh5+
-{ Bxh5+! Check! The king is dragged out into lethal fire. [%cal e2h5] } 27...
-Kf8 { King moves. } 28. Bxe7+
-{ Bxe7+! Removing the defender with check. [%cal f6e7] } 28... Kxe7
-{ Recapturing. } 29. Nxd5+
+26. Qxh5 { The immortal queen sacrifice! (2 points) [%cal g4h5] } 26... gxh5
+{ Black is forced to accept. } 27. Bxh5+
+{ Check with the bishop! The king is dragged out into lethal fire. [%cal e2h5] }
+27... Kf8 { King moves. } 28. Bxe7+
+{ Removing the defender with check. [%cal f6e7] } 28... Kxe7 { Recapturing. }
+29. Nxd5+
 { Decisive knight fork, picking off the queen while maintaining unstoppable mating threats against the exposed king! Black resigns. 1-[%cal c3d5] }
 1-0
 
@@ -50,10 +50,9 @@ Kf8 { King moves. } 28. Bxe7+
 [SetUp "1"]
 
 13. Nd4
-{ Nd4! (1 point). Thematic knight centralization exploiting the open a-file and pinning down Black's center. [%cal f3d4] }
+{ Thematic knight centralization (1 point) exploiting the open a-file and pinning down Black's center. [%cal f3d4] }
 13... Bg6 { Bishop retreats. } 14. Be2
-{ Be2! White prepares kingside castling with dominant control. [%cal f1e2] }
-1-0
+{ White prepares kingside castling with dominant control. [%cal f1e2] } 1-0
 
 
 
@@ -69,10 +68,9 @@ Kf8 { King moves. } 28. Bxe7+
 [SetUp "1"]
 
 16. Rxh5
-{ Rxh5! (2 points). The crushing exchange sacrifice demolishing Black's king cover! [%cal h4h5] }
+{ The crushing exchange sacrifice (2 points) demolishing Black's king cover! [%cal h4h5] }
 16... Bxh5 { Forced recapture. } 17. exd5
-{ exd5! Winning a crucial central pawn and opening the e-file. [%cal e4d5] }
-1-0
+{ Winning a crucial central pawn and opening the e-file. [%cal e4d5] } 1-0
 
 
 
@@ -88,9 +86,9 @@ Kf8 { King moves. } 28. Bxe7+
 [SetUp "1"]
 
 18. Qxd5
-{ Qxd5!! (2 points). The sensational queen sacrifice trapping Black's king! [%cal b3d5] }
+{ The sensational queen sacrifice trapping Black's king! (2 points) [%cal b3d5] }
 18... Nf6 { Desperation defense. } 19. Bb5+
-{ Bb5+! Dragging the king into the open. [%cal d3b5] } 1-0
+{ Dragging the king into the open. [%cal d3b5] } 1-0
 
 
 
@@ -108,7 +106,7 @@ Kf8 { King moves. } 28. Bxe7+
 7. c5
 { c5! (1 point). Queenside space clamp! Fixing Black's pawns. [%cal c4c5] }
 7... Qxb3 { Black trades. } 8. axb3
-{ axb3! Opening the a-file for lasting endgame dominance. [%cal a2b3] } 1-0
+{ Opening the a-file for lasting endgame dominance. [%cal a2b3] } 1-0
 
 
 
@@ -126,7 +124,7 @@ Kf8 { King moves. } 28. Bxe7+
 11. h4
 { h4!? (1 point). Dynamic kingside counterplay meeting the flank sortie with aggression! [%cal h2h4] }
 11... Be7 { Black develops. } 12. Bh2
-{ Bh2! Preserving the bishop pair. [%cal f4h2] } 1-0
+{ Preserving the bishop pair. [%cal f4h2] } 1-0
 
 
 
@@ -144,11 +142,11 @@ Kf8 { King moves. } 28. Bxe7+
 39. d5
 { d5! (1 point). The decisive central rupture milking the pin on the c-file! [%cal d4d5] }
 39... b6 { Desperation counterplay. } 40. Qc4
-{ Qc4! Maintaining the pin and decisive pressure. [%cal c5c4] } 1-0
+{ Maintaining the pin and decisive pressure. [%cal c5c4] } 1-0
 
 
 
-[Event "Chapter 02: 1...d5 without an Early ...e6 - Lichess Exercise 01"]
+[Event "1...d5 without an Early ...e6 - Lichess Exercise 01"]
 [Site "https://lichess.org/training/00ax2"]
 [Date "2026.10.11"]
 [Round "2.51"]
@@ -158,7 +156,6 @@ Kf8 { King moves. } 28. Bxe7+
 [FEN "r1b4k/1pp3p1/1b1p1q1p/1p5Q/P1P1Bp2/3P4/6PP/5R1K w - - 2 24"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "2"]
 [Section "Lichess Exercises"]
 [PuzzleId "00ax2"]
 [PuzzleRating "638"]
@@ -179,7 +176,7 @@ Objective: Find the forced tactical sequence! [%csl Gh5,Ge8,Rh8][%cal Gh5e8] }
 
 
 
-[Event "Chapter 02: 1...d5 without an Early ...e6 - Lichess Exercise 02"]
+[Event "1...d5 without an Early ...e6 - Lichess Exercise 02"]
 [Site "https://lichess.org/training/01HgC"]
 [Date "2026.10.11"]
 [Round "2.52"]
@@ -189,7 +186,6 @@ Objective: Find the forced tactical sequence! [%csl Gh5,Ge8,Rh8][%cal Gh5e8] }
 [FEN "rn1q1rkn/pbppb1pp/1p2p2B/4Pp1P/3P2Q1/3B1N2/PPP2PP1/RN2K2R w KQ f6 0 10"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "2"]
 [Section "Lichess Exercises"]
 [PuzzleId "01HgC"]
 [PuzzleRating "642"]
@@ -208,7 +204,7 @@ Objective: Find the forced tactical sequence! [%csl Gg4,Gg7,Rg8][%cal Gg4g7] }
 
 
 
-[Event "Chapter 02: 1...d5 without an Early ...e6 - Lichess Exercise 03"]
+[Event "1...d5 without an Early ...e6 - Lichess Exercise 03"]
 [Site "https://lichess.org/training/01Ivs"]
 [Date "2026.10.11"]
 [Round "2.53"]
@@ -218,7 +214,6 @@ Objective: Find the forced tactical sequence! [%csl Gg4,Gg7,Rg8][%cal Gg4g7] }
 [FEN "r1k4r/pp3Qp1/2Bb3p/4q3/4N3/8/PP3PPP/R4RK1 b - - 0 18"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "2"]
 [Section "Lichess Exercises"]
 [PuzzleId "01Ivs"]
 [PuzzleRating "853"]
@@ -237,7 +232,7 @@ Objective: Find the forced tactical sequence! [%csl Ge5,Gh2,Rg1][%cal Ge5h2] }
 
 
 
-[Event "Chapter 02: 1...d5 without an Early ...e6 - Lichess Exercise 04"]
+[Event "1...d5 without an Early ...e6 - Lichess Exercise 04"]
 [Site "https://lichess.org/training/01VY5"]
 [Date "2026.10.11"]
 [Round "2.54"]
@@ -247,7 +242,6 @@ Objective: Find the forced tactical sequence! [%csl Ge5,Gh2,Rg1][%cal Ge5h2] }
 [FEN "8/8/4nk1p/1p1K1p2/p4P2/P1PB4/1P5P/8 b - - 0 41"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "2"]
 [Section "Lichess Exercises"]
 [PuzzleId "01VY5"]
 [PuzzleRating "899"]
@@ -268,7 +262,7 @@ Objective: Find the forced tactical sequence! [%csl Ge6,Gf4,Rd3,Rd5][%cal Ge6f4,
 
 
 
-[Event "Chapter 02: 1...d5 without an Early ...e6 - Lichess Exercise 05"]
+[Event "1...d5 without an Early ...e6 - Lichess Exercise 05"]
 [Site "https://lichess.org/training/00Aae"]
 [Date "2026.10.11"]
 [Round "2.55"]
@@ -278,7 +272,6 @@ Objective: Find the forced tactical sequence! [%csl Ge6,Gf4,Rd3,Rd5][%cal Ge6f4,
 [FEN "1R6/1P6/4pkp1/5p2/3P4/3KP2p/8/1r6 w - - 0 44"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "2"]
 [Section "Lichess Exercises"]
 [PuzzleId "00Aae"]
 [PuzzleRating "1015"]
@@ -300,7 +293,7 @@ Objective: Find the forced tactical sequence! [%csl Gb8,Gf8][%cal Gb8f8] }
 
 
 
-[Event "Chapter 02: 1...d5 without an Early ...e6 - Lichess Exercise 06"]
+[Event "1...d5 without an Early ...e6 - Lichess Exercise 06"]
 [Site "https://lichess.org/training/00WG3"]
 [Date "2026.10.11"]
 [Round "2.56"]
@@ -310,7 +303,6 @@ Objective: Find the forced tactical sequence! [%csl Gb8,Gf8][%cal Gb8f8] }
 [FEN "8/pk1r1Rp1/1p2p2p/4P1bP/4N3/8/PP6/1K1r1R2 w - - 5 34"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "2"]
 [Section "Lichess Exercises"]
 [PuzzleId "00WG3"]
 [PuzzleRating "1044"]
@@ -332,7 +324,7 @@ Nd6+ { Forcing check! [%csl Gd6][%cal Ge4d6] } 35... Kc7
 
 
 
-[Event "Chapter 02: 1...d5 without an Early ...e6 - Lichess Exercise 07"]
+[Event "1...d5 without an Early ...e6 - Lichess Exercise 07"]
 [Site "https://lichess.org/training/00y9H"]
 [Date "2026.10.11"]
 [Round "2.57"]
@@ -342,7 +334,6 @@ Nd6+ { Forcing check! [%csl Gd6][%cal Ge4d6] } 35... Kc7
 [FEN "r2q1rk1/1pp2ppp/8/p2pn3/P3N3/3Bb2Q/1P3PPP/R4RK1 w - - 0 18"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "2"]
 [Section "Lichess Exercises"]
 [PuzzleId "00y9H"]
 [PuzzleRating "1380"]
@@ -363,7 +354,7 @@ Objective: Find the forced tactical sequence! [%csl Ge4,Gf6,Rg8][%cal Ge4f6] }
 
 
 
-[Event "Chapter 02: 1...d5 without an Early ...e6 - Lichess Exercise 08"]
+[Event "1...d5 without an Early ...e6 - Lichess Exercise 08"]
 [Site "https://lichess.org/training/012Fq"]
 [Date "2026.10.11"]
 [Round "2.58"]
@@ -373,7 +364,6 @@ Objective: Find the forced tactical sequence! [%csl Ge4,Gf6,Rg8][%cal Ge4f6] }
 [FEN "r5k1/1pn2p1p/p2p2p1/2pP3P/P1Pb2q1/3B2B1/1P2QP2/R4RK1 b - - 0 21"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "2"]
 [Section "Lichess Exercises"]
 [PuzzleId "012Fq"]
 [PuzzleRating "1384"]
@@ -394,7 +384,7 @@ Objective: Find the forced tactical sequence! [%csl Gg4,Gg3][%cal Gg4g3] }
 
 
 
-[Event "Chapter 02: 1...d5 without an Early ...e6 - Lichess Exercise 09"]
+[Event "1...d5 without an Early ...e6 - Lichess Exercise 09"]
 [Site "https://lichess.org/training/01Vfj"]
 [Date "2026.10.11"]
 [Round "2.59"]
@@ -404,7 +394,6 @@ Objective: Find the forced tactical sequence! [%csl Gg4,Gg3][%cal Gg4g3] }
 [FEN "r2qr3/pp3pkp/5bp1/1N1p4/8/2P5/PP3PPP/R2QR1K1 w - - 1 16"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "2"]
 [Section "Lichess Exercises"]
 [PuzzleId "01Vfj"]
 [PuzzleRating "1400"]
@@ -425,7 +414,7 @@ Nc7 { [%csl Gc7][%cal Gb5c7] } 17... Qc6 { [%csl Gc6][%cal Ge8c6] } 18. Nxa8
 
 
 
-[Event "Chapter 02: 1...d5 without an Early ...e6 - Lichess Exercise 10"]
+[Event "1...d5 without an Early ...e6 - Lichess Exercise 10"]
 [Site "https://lichess.org/training/006wz"]
 [Date "2026.10.11"]
 [Round "2.60"]
@@ -435,7 +424,6 @@ Nc7 { [%csl Gc7][%cal Gb5c7] } 17... Qc6 { [%csl Gc6][%cal Ge8c6] } 18. Nxa8
 [FEN "2r5/4ppkp/6p1/1p6/1P6/P3B3/1br2PPP/1R1R2K1 w - - 3 23"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "2"]
 [Section "Lichess Exercises"]
 [PuzzleId "006wz"]
 [PuzzleRating "1426"]
@@ -457,7 +445,7 @@ Bd4+ { Forcing check! [%csl Gd4][%cal Ge3d4] } 24... f6
 
 
 
-[Event "Chapter 02: 1...d5 without an Early ...e6 - Lichess Exercise 11"]
+[Event "1...d5 without an Early ...e6 - Lichess Exercise 11"]
 [Site "https://lichess.org/training/01lq2"]
 [Date "2026.10.11"]
 [Round "2.61"]
@@ -467,7 +455,6 @@ Bd4+ { Forcing check! [%csl Gd4][%cal Ge3d4] } 24... f6
 [FEN "r4r2/p4kpp/1bN2p2/3Rp3/2P3b1/1P6/PB4PP/5R1K w - - 1 20"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "2"]
 [Section "Lichess Exercises"]
 [PuzzleId "01lq2"]
 [PuzzleRating "1465"]
@@ -488,7 +475,7 @@ Objective: Find the forced tactical sequence! [%csl Gc6,Ge5][%cal Gc6e5] }
 
 
 
-[Event "Chapter 02: 1...d5 without an Early ...e6 - Lichess Exercise 12"]
+[Event "1...d5 without an Early ...e6 - Lichess Exercise 12"]
 [Site "https://lichess.org/training/01Y2x"]
 [Date "2026.10.11"]
 [Round "2.62"]
@@ -498,7 +485,6 @@ Objective: Find the forced tactical sequence! [%csl Gc6,Ge5][%cal Gc6e5] }
 [FEN "rn2r1k1/ppq3pp/2p1p3/2B4N/4P3/P2P4/2P2QPP/b4RK1 w - - 0 19"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "2"]
 [Section "Lichess Exercises"]
 [PuzzleId "01Y2x"]
 [PuzzleRating "1633"]
@@ -519,7 +505,7 @@ Objective: Find the forced tactical sequence! [%csl Gf2,Gf8,Rg8][%cal Gf2f8] }
 
 
 
-[Event "Chapter 02: 1...d5 without an Early ...e6 - Lichess Exercise 13"]
+[Event "1...d5 without an Early ...e6 - Lichess Exercise 13"]
 [Site "https://lichess.org/training/00Nay"]
 [Date "2026.10.11"]
 [Round "2.63"]
@@ -529,7 +515,6 @@ Objective: Find the forced tactical sequence! [%csl Gf2,Gf8,Rg8][%cal Gf2f8] }
 [FEN "r2q1r2/ppp2p2/3p1nk1/4p1p1/2B1P3/2NP2Q1/PPP5/2K4R w - - 1 20"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "2"]
 [Section "Lichess Exercises"]
 [PuzzleId "00Nay"]
 [PuzzleRating "1798"]
@@ -551,7 +536,7 @@ Qf5+ { Forcing check! [%csl Gf5][%cal Gh3f5] } 21... Kg7
 
 
 
-[Event "Chapter 02: 1...d5 without an Early ...e6 - Lichess Exercise 14"]
+[Event "1...d5 without an Early ...e6 - Lichess Exercise 14"]
 [Site "https://lichess.org/training/00f2T"]
 [Date "2026.10.11"]
 [Round "2.64"]
@@ -561,7 +546,6 @@ Qf5+ { Forcing check! [%csl Gf5][%cal Gh3f5] } 21... Kg7
 [FEN "4r2k/p7/3p4/2pPbR1p/2P1R3/2B3qP/P3Q3/7K b - - 0 33"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "2"]
 [Section "Lichess Exercises"]
 [PuzzleId "00f2T"]
 [PuzzleRating "1841"]
@@ -582,7 +566,7 @@ Objective: Find the forced tactical sequence! [%csl Gg3,Gh3,Rh1,Rc3][%cal Gg3h3,
 
 
 
-[Event "Chapter 02: 1...d5 without an Early ...e6 - Lichess Exercise 15"]
+[Event "1...d5 without an Early ...e6 - Lichess Exercise 15"]
 [Site "https://lichess.org/training/01HAa"]
 [Date "2026.10.11"]
 [Round "2.65"]
@@ -592,7 +576,6 @@ Objective: Find the forced tactical sequence! [%csl Gg3,Gh3,Rh1,Rc3][%cal Gg3h3,
 [FEN "r1bq3r/1npk2b1/pp1p3p/3Pp2B/2P1Pp1Q/2N5/PP1N2PP/R4RK1 w - - 6 20"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "2"]
 [Section "Lichess Exercises"]
 [PuzzleId "01HAa"]
 [PuzzleRating "1913"]
@@ -613,7 +596,7 @@ Objective: Find the forced tactical sequence! [%csl Gh4,Gg4,Rd7,Rg2,Rf4][%cal Gh
 
 
 
-[Event "Chapter 02: 1...d5 without an Early ...e6 - Lichess Exercise 16"]
+[Event "1...d5 without an Early ...e6 - Lichess Exercise 16"]
 [Site "https://lichess.org/training/00UJF"]
 [Date "2026.10.11"]
 [Round "2.66"]
@@ -623,7 +606,6 @@ Objective: Find the forced tactical sequence! [%csl Gh4,Gg4,Rd7,Rg2,Rf4][%cal Gh
 [FEN "2kr2r1/3q1p2/pp1B1n1p/2pP4/2Pp4/PQ1P3P/4B1PK/R4R2 b - - 0 21"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "2"]
 [Section "Lichess Exercises"]
 [PuzzleId "00UJF"]
 [PuzzleRating "2008"]
@@ -647,7 +629,7 @@ Objective: Find the forced tactical sequence! [%csl Gd7,Gd6][%cal Gd7d6] }
 
 
 
-[Event "Chapter 02: 1...d5 without an Early ...e6 - Lichess Exercise 17"]
+[Event "1...d5 without an Early ...e6 - Lichess Exercise 17"]
 [Site "https://lichess.org/training/01tgp"]
 [Date "2026.10.11"]
 [Round "2.67"]
@@ -657,7 +639,6 @@ Objective: Find the forced tactical sequence! [%csl Gd7,Gd6][%cal Gd7d6] }
 [FEN "6r1/4pk2/p1rp1n2/4pQ2/Np2P3/1P3Rp1/P1P1q3/1K3R2 w - - 2 34"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "2"]
 [Section "Lichess Exercises"]
 [PuzzleId "01tgp"]
 [PuzzleRating "2098"]
@@ -679,7 +660,7 @@ Objective: Find the forced tactical sequence! [%csl Gf5,Gh5][%cal Gf5h5] }
 
 
 
-[Event "Chapter 02: 1...d5 without an Early ...e6 - Lichess Exercise 18"]
+[Event "1...d5 without an Early ...e6 - Lichess Exercise 18"]
 [Site "https://lichess.org/training/01Npb"]
 [Date "2026.10.11"]
 [Round "2.68"]
@@ -689,7 +670,6 @@ Objective: Find the forced tactical sequence! [%csl Gf5,Gh5][%cal Gf5h5] }
 [FEN "8/8/2p3p1/2P2pKb/3Bk3/4P3/7P/8 b - - 16 41"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "2"]
 [Section "Lichess Exercises"]
 [PuzzleId "01Npb"]
 [PuzzleRating "2098"]
@@ -710,7 +690,7 @@ Kxd4 { [%csl Gd4][%cal Ge4d4] } 43. f5 { [%csl Gf5][%cal Gf4f5] } 43... gxf5
 
 
 
-[Event "Chapter 02: 1...d5 without an Early ...e6 - Lichess Exercise 19"]
+[Event "1...d5 without an Early ...e6 - Lichess Exercise 19"]
 [Site "https://lichess.org/training/013U2"]
 [Date "2026.10.11"]
 [Round "2.69"]
@@ -720,7 +700,6 @@ Kxd4 { [%csl Gd4][%cal Ge4d4] } 43. f5 { [%csl Gf5][%cal Gf4f5] } 43... gxf5
 [FEN "r1bn1k2/p2pbP2/1p4pr/1P5p/2B5/P1B3N1/2P3PP/1K2R3 w - - 1 24"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "2"]
 [Section "Lichess Exercises"]
 [PuzzleId "013U2"]
 [PuzzleRating "2199"]
@@ -742,7 +721,7 @@ Bb4+ { Forcing check! [%csl Gb4][%cal Gc3b4] } 25... d6
 
 
 
-[Event "Chapter 02: 1...d5 without an Early ...e6 - Lichess Exercise 20"]
+[Event "1...d5 without an Early ...e6 - Lichess Exercise 20"]
 [Site "https://lichess.org/training/00sKJ"]
 [Date "2026.10.11"]
 [Round "2.70"]
@@ -752,7 +731,6 @@ Bb4+ { Forcing check! [%csl Gb4][%cal Gc3b4] } 25... d6
 [FEN "8/1P2pk2/R2b4/N4pp1/8/3K2P1/1r4P1/8 w - - 3 41"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "2"]
 [Section "Lichess Exercises"]
 [PuzzleId "00sKJ"]
 [PuzzleRating "2331"]
@@ -775,7 +753,7 @@ Nc6 { [%csl Gc6][%cal Ga5c6] } 42... Rxb7 { [%csl Gb7][%cal Gb2b7] } 43. Nd8+
 
 
 
-[Event "Chapter 02: 1...d5 without an Early ...e6 - Lichess Exercise 21"]
+[Event "1...d5 without an Early ...e6 - Lichess Exercise 21"]
 [Site "https://lichess.org/training/00A8H"]
 [Date "2026.10.11"]
 [Round "2.71"]
@@ -785,7 +763,6 @@ Nc6 { [%csl Gc6][%cal Ga5c6] } 42... Rxb7 { [%csl Gb7][%cal Gb2b7] } 43. Nd8+
 [FEN "1k6/1p3p2/p1p1p3/2P1b3/PP6/1KB5/4q3/1R1R4 w - - 2 39"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "2"]
 [Section "Lichess Exercises"]
 [PuzzleId "00A8H"]
 [PuzzleRating "2376"]
@@ -807,7 +784,7 @@ Objective: Find the forced tactical sequence! [%csl Gd1,Gd8][%cal Gd1d8] }
 
 
 
-[Event "Chapter 02: 1...d5 without an Early ...e6 - Lichess Exercise 22"]
+[Event "1...d5 without an Early ...e6 - Lichess Exercise 22"]
 [Site "https://lichess.org/training/00rnW"]
 [Date "2026.10.11"]
 [Round "2.72"]
@@ -817,7 +794,6 @@ Objective: Find the forced tactical sequence! [%csl Gd1,Gd8][%cal Gd1d8] }
 [FEN "4r1k1/1rp2ppp/5q2/2R5/8/P2P4/R2Q1PPP/6K1 b - - 0 24"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "2"]
 [Section "Lichess Exercises"]
 [PuzzleId "00rnW"]
 [PuzzleRating "2553"]
@@ -839,7 +815,7 @@ Objective: Find the forced tactical sequence! [%csl Gb7,Gb1][%cal Gb7b1] }
 
 
 
-[Event "Chapter 02: 1...d5 without an Early ...e6 - Lichess Exercise 23"]
+[Event "1...d5 without an Early ...e6 - Lichess Exercise 23"]
 [Site "https://lichess.org/training/01BBu"]
 [Date "2026.10.11"]
 [Round "2.73"]
@@ -849,7 +825,6 @@ Objective: Find the forced tactical sequence! [%csl Gb7,Gb1][%cal Gb7b1] }
 [FEN "2r5/7R/2P2p2/1P3P2/7k/6pp/1K6/8 b - - 3 48"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "2"]
 [Section "Lichess Exercises"]
 [PuzzleId "01BBu"]
 [PuzzleRating "2603"]
@@ -871,7 +846,7 @@ Rxc7 { [%csl Gc7][%cal Gc8c7] } 50. Rxc7 { [%csl Gc7][%cal Gh7c7] } 50... h2
 
 
 
-[Event "Chapter 02: 1...d5 without an Early ...e6 - Lichess Exercise 24"]
+[Event "1...d5 without an Early ...e6 - Lichess Exercise 24"]
 [Site "https://lichess.org/training/00pny"]
 [Date "2026.10.11"]
 [Round "2.74"]
@@ -881,7 +856,6 @@ Rxc7 { [%csl Gc7][%cal Gc8c7] } 50. Rxc7 { [%csl Gc7][%cal Gh7c7] } 50... h2
 [FEN "3r2rk/p3b2p/2n2p2/2pnNPP1/1p1p3q/3P1Q2/PPP3B1/R1B1R1K1 w - - 0 25"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "2"]
 [Section "Lichess Exercises"]
 [PuzzleId "00pny"]
 [PuzzleRating "2617"]
@@ -899,6 +873,4 @@ Objective: Find the forced tactical sequence! [%csl Ge5,Gf7,Rg5,Rd8][%cal Ge5f7,
 25. Nf7+ { Forcing check! [%csl Gf7][%cal Ge5f7] } 25... Kg7
 { [%csl Gg7][%cal Gh8g7] } 26. Re4
 { Winning material and securing a winning position. [%csl Ge4][%cal Ge1e4] } *
-
-
 

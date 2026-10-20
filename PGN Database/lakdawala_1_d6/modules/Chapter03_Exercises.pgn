@@ -1,4 +1,4 @@
-[Event "Chapter 03: Book Exercise 01"]
+[Event "Book Exercise 01"]
 [Site "Serpukhov 2008"]
 [Date "2008.??.??"]
 [Round "3.14"]
@@ -6,7 +6,6 @@
 [Black "D. Bocharov"]
 [Result "*"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Book Exercises"]
 [Topic "Exercise 3-1: Kingside Mate in Four (31...Rxh3+!)"]
 
@@ -25,7 +24,7 @@ Qh1# $2 { Checkmate! [%cal h4h1] } *
 
 
 
-[Event "Chapter 03: Book Exercise 02"]
+[Event "Book Exercise 02"]
 [Site "Buenos Aires 2005"]
 [Date "2005.??.??"]
 [Round "3.15"]
@@ -33,7 +32,6 @@ Qh1# $2 { Checkmate! [%cal h4h1] } *
 [Black "R. Felgaer"]
 [Result "*"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Book Exercises"]
 [Topic "Exercise 3-2: Clearance Sacrifice for d5 (20.Bxb5!)"]
 
@@ -46,7 +44,7 @@ Qf2 Bxf4 16. Qh4 Be5 17. Bxe5 dxe5 18. Ng5 Kg7 19. Nxf7 Ng8 20. Bxb5 $1
 
 
 
-[Event "Chapter 03: Book Exercise 03"]
+[Event "Book Exercise 03"]
 [Site "Sakthi 1996"]
 [Date "1996.??.??"]
 [Round "3.16"]
@@ -54,7 +52,6 @@ Qf2 Bxf4 16. Qh4 Be5 17. Bxe5 dxe5 18. Ng5 Kg7 19. Nxf7 Ng8 20. Bxb5 $1
 [Black "N. Murshed"]
 [Result "*"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Book Exercises"]
 [Topic "Exercise 3-3: Central Counter-Strike & Queen Trap (21...Nxe4!)"]
 
@@ -67,7 +64,7 @@ Nxe4 $1 { Capturing the central pawn with tactical threats! [%cal f6e4] } *
 
 
 
-[Event "Chapter 03: Book Exercise 04"]
+[Event "Book Exercise 04"]
 [Site "Malaga 1997"]
 [Date "1997.??.??"]
 [Round "3.17"]
@@ -75,7 +72,6 @@ Nxe4 $1 { Capturing the central pawn with tactical threats! [%cal f6e4] } *
 [Black "A. Garcia del Castillo"]
 [Result "*"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Book Exercises"]
 [Topic "Exercise 3-4: Queen Sacrifice for Complete Dominance (19...Qxf6!)"]
 
@@ -88,7 +84,7 @@ Ne4 Nd7 16. Rae1 Rae8 17. Nbc5 Nxc5 18. Bxe5 Qxe5 19. Nf6+ Qxf6 $1
 
 
 
-[Event "Chapter 03: Book Exercise 05"]
+[Event "Book Exercise 05"]
 [Site "Barcelona 1992"]
 [Date "1992.??.??"]
 [Round "3.18"]
@@ -96,7 +92,6 @@ Ne4 Nd7 16. Rae1 Rae8 17. Nbc5 Nxc5 18. Bxe5 Qxe5 19. Nf6+ Qxf6 $1
 [Black "M. Rivas Pastor"]
 [Result "*"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Book Exercises"]
 [Topic "Exercise 3-5: Tal's Endgame Mating Net (61.Nf5!!)"]
 
@@ -116,7 +111,7 @@ Nh6+ Kf8 60. Kf6 Ke8 61. Nf5 $3
 
 
 
-[Event "Chapter 03: Book Exercise 06"]
+[Event "Book Exercise 06"]
 [Site "Albacete 1989"]
 [Date "1989.??.??"]
 [Round "3.19"]
@@ -124,7 +119,6 @@ Nh6+ Kf8 60. Kf6 Ke8 61. Nf5 $3
 [Black "M. Rivas Pastor"]
 [Result "*"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Book Exercises"]
 [Topic "Exercise 3-6: Trapping the White Queen (36...Qe7+!)"]
 
@@ -142,7 +136,7 @@ Rb1 33. Kg3 Rd1 34. Qb8+ Ka6 35. Kh4 Qe3 36. Rf4 Qe7+ $1
 
 
 
-[Event "Chapter 03: Book Exercise 07"]
+[Event "Book Exercise 07"]
 [Site "Reykjavik 2000"]
 [Date "2000.??.??"]
 [Round "3.20"]
@@ -150,7 +144,6 @@ Rb1 33. Kg3 Rd1 34. Qb8+ Ka6 35. Kh4 Qe3 36. Rf4 Qe7+ $1
 [Black "S. Conquest"]
 [Result "*"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Book Exercises"]
 [Topic "Exercise 3-7: Mate in Three Sacrifice (25...Bxb2+!)"]
 
@@ -164,7 +157,7 @@ Ng4 16. g6 fxg6 17. fxg6 Bxd3 18. cxd3 Rf8 19. O-O-O b3 20. a4 Bd4 21. Kb1 c5
 
 
 
-[Event "Chapter 03: Book Exercise 08"]
+[Event "Book Exercise 08"]
 [Site "Gausdal 1994"]
 [Date "1994.??.??"]
 [Round "3.21"]
@@ -172,7 +165,6 @@ Ng4 16. g6 fxg6 17. fxg6 Bxd3 18. cxd3 Rf8 19. O-O-O b3 20. a4 Bd4 21. Kb1 c5
 [Black "R. Ciemniak"]
 [Result "*"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Book Exercises"]
 [Topic "Exercise 3-8: The Decisive Deflection Break (32...c5!)"]
 
@@ -187,7 +179,7 @@ Ne3 Rf6+ 28. Ke1 Rf4 29. Bd3 Rhf6 30. b3 a6 31. a4 bxa4 32. bxa4 c5 $1
 
 
 
-[Event "Chapter 03: Pribyl/Rat versus Austrian Attack: 5 Bd3 and Others - Lichess Exercise 01"]
+[Event "Pribyl/Rat versus Austrian Attack: bishop to d3 and Others - Lichess Exercise 01"]
 [Site "https://lichess.org/training/007XE"]
 [Date "2026.10.11"]
 [Round "3.51"]
@@ -197,7 +189,6 @@ Ne3 Rf6+ 28. Ke1 Rf4 29. Bd3 Rhf6 30. b3 a6 31. a4 bxa4 32. bxa4 c5 $1
 [FEN "2kr3r/p1p1Rpp1/2p2n1p/8/8/1P6/P1P2PPP/RNB3K1 b - - 0 16"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Lichess Exercises"]
 [PuzzleId "007XE"]
 [PuzzleRating "607"]
@@ -218,7 +209,7 @@ Objective: Find the forced tactical sequence! [%csl Gd8,Gd1,Rg1,Re1,Rf1,Rh1,Rc1]
 
 
 
-[Event "Chapter 03: Pribyl/Rat versus Austrian Attack: 5 Bd3 and Others - Lichess Exercise 02"]
+[Event "Pribyl/Rat versus Austrian Attack: bishop to d3 and Others - Lichess Exercise 02"]
 [Site "https://lichess.org/training/00ad3"]
 [Date "2026.10.11"]
 [Round "3.52"]
@@ -228,7 +219,6 @@ Objective: Find the forced tactical sequence! [%csl Gd8,Gd1,Rg1,Re1,Rf1,Rh1,Rc1]
 [FEN "2kr3r/ppp2p2/2nb1n1p/4q1p1/Q1N5/2P1B3/PP2NPPP/R4RK1 b - - 3 13"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Lichess Exercises"]
 [PuzzleId "00ad3"]
 [PuzzleRating "653"]
@@ -247,7 +237,7 @@ Objective: Find the forced tactical sequence! [%csl Ge5,Gh2,Rg1][%cal Ge5h2] }
 
 
 
-[Event "Chapter 03: Pribyl/Rat versus Austrian Attack: 5 Bd3 and Others - Lichess Exercise 03"]
+[Event "Pribyl/Rat versus Austrian Attack: bishop to d3 and Others - Lichess Exercise 03"]
 [Site "https://lichess.org/training/00HEh"]
 [Date "2026.10.11"]
 [Round "3.53"]
@@ -257,7 +247,6 @@ Objective: Find the forced tactical sequence! [%csl Ge5,Gh2,Rg1][%cal Ge5h2] }
 [FEN "3r2k1/pp3ppp/2p3b1/2n3P1/2B2q1P/5N2/PPP1QP2/4R1K1 w - - 0 24"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Lichess Exercises"]
 [PuzzleId "00HEh"]
 [PuzzleRating "812"]
@@ -278,7 +267,7 @@ Objective: Find the forced tactical sequence! [%csl Ge2,Ge8,Rg8][%cal Ge2e8] }
 
 
 
-[Event "Chapter 03: Pribyl/Rat versus Austrian Attack: 5 Bd3 and Others - Lichess Exercise 04"]
+[Event "Pribyl/Rat versus Austrian Attack: bishop to d3 and Others - Lichess Exercise 04"]
 [Site "https://lichess.org/training/00eNe"]
 [Date "2026.10.11"]
 [Round "3.54"]
@@ -288,7 +277,6 @@ Objective: Find the forced tactical sequence! [%csl Ge2,Ge8,Rg8][%cal Ge2e8] }
 [FEN "4r1k1/p1p2ppp/2p1r3/3q4/P2B4/1P1P4/2Q2PPP/2R1R1K1 b - - 0 21"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Lichess Exercises"]
 [PuzzleId "00eNe"]
 [PuzzleRating "900"]
@@ -309,7 +297,7 @@ Objective: Find the forced tactical sequence! [%csl Ge6,Ge1,Rg1][%cal Ge6e1] }
 
 
 
-[Event "Chapter 03: Pribyl/Rat versus Austrian Attack: 5 Bd3 and Others - Lichess Exercise 05"]
+[Event "Pribyl/Rat versus Austrian Attack: bishop to d3 and Others - Lichess Exercise 05"]
 [Site "https://lichess.org/training/01KyF"]
 [Date "2026.10.11"]
 [Round "3.55"]
@@ -319,7 +307,6 @@ Objective: Find the forced tactical sequence! [%csl Ge6,Ge1,Rg1][%cal Ge6e1] }
 [FEN "5rk1/6bp/1pQ1p1p1/1Pp5/2P4q/4N2P/5PP1/1R4K1 b - - 1 32"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Lichess Exercises"]
 [PuzzleId "01KyF"]
 [PuzzleRating "1087"]
@@ -340,7 +327,7 @@ Objective: Find the forced tactical sequence! [%csl Gh4,Gf2,Rg1,Rg2][%cal Gh4f2,
 
 
 
-[Event "Chapter 03: Pribyl/Rat versus Austrian Attack: 5 Bd3 and Others - Lichess Exercise 06"]
+[Event "Pribyl/Rat versus Austrian Attack: bishop to d3 and Others - Lichess Exercise 06"]
 [Site "https://lichess.org/training/01KVi"]
 [Date "2026.10.11"]
 [Round "3.56"]
@@ -350,7 +337,6 @@ Objective: Find the forced tactical sequence! [%csl Gh4,Gf2,Rg1,Rg2][%cal Gh4f2,
 [FEN "2r5/1p6/p2p3R/3qpkP1/4np2/3B4/PP6/1K4R1 w - - 0 32"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Lichess Exercises"]
 [PuzzleId "01KVi"]
 [PuzzleRating "1252"]
@@ -369,7 +355,7 @@ Objective: Find the forced tactical sequence! [%csl Gh6,Gf6,Rf5][%cal Gh6f6] }
 
 
 
-[Event "Chapter 03: Pribyl/Rat versus Austrian Attack: 5 Bd3 and Others - Lichess Exercise 07"]
+[Event "Pribyl/Rat versus Austrian Attack: bishop to d3 and Others - Lichess Exercise 07"]
 [Site "https://lichess.org/training/00ft3"]
 [Date "2026.10.11"]
 [Round "3.57"]
@@ -379,7 +365,6 @@ Objective: Find the forced tactical sequence! [%csl Gh6,Gf6,Rf5][%cal Gh6f6] }
 [FEN "8/p7/2R3p1/4Nn2/2P2k1p/7K/Pr6/8 w - - 4 51"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Lichess Exercises"]
 [PuzzleId "00ft3"]
 [PuzzleRating "1264"]
@@ -400,7 +385,7 @@ Objective: Find the forced tactical sequence! [%csl Ge5,Gd3,Rb2,Rf4][%cal Ge5d3,
 
 
 
-[Event "Chapter 03: Pribyl/Rat versus Austrian Attack: 5 Bd3 and Others - Lichess Exercise 08"]
+[Event "Pribyl/Rat versus Austrian Attack: bishop to d3 and Others - Lichess Exercise 08"]
 [Site "https://lichess.org/training/01EMd"]
 [Date "2026.10.11"]
 [Round "3.58"]
@@ -410,7 +395,6 @@ Objective: Find the forced tactical sequence! [%csl Ge5,Gd3,Rb2,Rf4][%cal Ge5d3,
 [FEN "r6k/3nq1pp/3pBp2/2p1nP2/1p2R2Q/1P5P/r5P1/2B1R1K1 w - - 7 32"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Lichess Exercises"]
 [PuzzleId "01EMd"]
 [PuzzleRating "1328"]
@@ -431,7 +415,7 @@ Objective: Find the forced tactical sequence! [%csl Gh4,Gh7,Rh8][%cal Gh4h7] }
 
 
 
-[Event "Chapter 03: Pribyl/Rat versus Austrian Attack: 5 Bd3 and Others - Lichess Exercise 09"]
+[Event "Pribyl/Rat versus Austrian Attack: bishop to d3 and Others - Lichess Exercise 09"]
 [Site "https://lichess.org/training/01LaG"]
 [Date "2026.10.11"]
 [Round "3.59"]
@@ -441,7 +425,6 @@ Objective: Find the forced tactical sequence! [%csl Gh4,Gh7,Rh8][%cal Gh4h7] }
 [FEN "6rk/5R2/3p1q1p/3P2pQ/1P2P3/3P1p1P/P1r3PB/1R5K b - - 1 28"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Lichess Exercises"]
 [PuzzleId "01LaG"]
 [PuzzleRating "1582"]
@@ -463,7 +446,7 @@ Objective: Find the forced tactical sequence! [%csl Gf3,Gg2,Rh1][%cal Gf3g2] }
 
 
 
-[Event "Chapter 03: Pribyl/Rat versus Austrian Attack: 5 Bd3 and Others - Lichess Exercise 10"]
+[Event "Pribyl/Rat versus Austrian Attack: bishop to d3 and Others - Lichess Exercise 10"]
 [Site "https://lichess.org/training/01bS3"]
 [Date "2026.10.11"]
 [Round "3.60"]
@@ -473,7 +456,6 @@ Objective: Find the forced tactical sequence! [%csl Gf3,Gg2,Rh1][%cal Gf3g2] }
 [FEN "3r1rk1/2p2ppp/N1n1p1bq/1p5n/3P4/P1B2P2/1P2B1PP/2RQR2K b - - 0 20"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Lichess Exercises"]
 [PuzzleId "01bS3"]
 [PuzzleRating "1624"]
@@ -494,7 +476,7 @@ Objective: Find the forced tactical sequence! [%csl Gh5,Gg3,Rh1][%cal Gh5g3] }
 
 
 
-[Event "Chapter 03: Pribyl/Rat versus Austrian Attack: 5 Bd3 and Others - Lichess Exercise 11"]
+[Event "Pribyl/Rat versus Austrian Attack: bishop to d3 and Others - Lichess Exercise 11"]
 [Site "https://lichess.org/training/00Ueq"]
 [Date "2026.10.11"]
 [Round "3.61"]
@@ -504,7 +486,6 @@ Objective: Find the forced tactical sequence! [%csl Gh5,Gg3,Rh1][%cal Gh5g3] }
 [FEN "r1b3k1/pp4b1/n1pqprQ1/4p3/2P2PP1/P2B4/1P6/R1B1K2R w KQ - 2 20"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Lichess Exercises"]
 [PuzzleId "00Ueq"]
 [PuzzleRating "1671"]
@@ -525,7 +506,7 @@ Objective: Find the forced tactical sequence! [%csl Gh1,Gh8,Rg8][%cal Gh1h8] }
 
 
 
-[Event "Chapter 03: Pribyl/Rat versus Austrian Attack: 5 Bd3 and Others - Lichess Exercise 12"]
+[Event "Pribyl/Rat versus Austrian Attack: bishop to d3 and Others - Lichess Exercise 12"]
 [Site "https://lichess.org/training/01H66"]
 [Date "2026.10.11"]
 [Round "3.62"]
@@ -535,7 +516,6 @@ Objective: Find the forced tactical sequence! [%csl Gh1,Gh8,Rg8][%cal Gh1h8] }
 [FEN "4r3/6K1/8/4R1P1/1PpP4/P1P3k1/8/4b3 b - - 6 52"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Lichess Exercises"]
 [PuzzleId "01H66"]
 [PuzzleRating "1692"]
@@ -559,7 +539,7 @@ Bxc3 { [%csl Gc3][%cal Ge1c3] } 54. Kg6 { [%csl Gg6][%cal Gg7g6] } 54... Bxe5
 
 
 
-[Event "Chapter 03: Pribyl/Rat versus Austrian Attack: 5 Bd3 and Others - Lichess Exercise 13"]
+[Event "Pribyl/Rat versus Austrian Attack: bishop to d3 and Others - Lichess Exercise 13"]
 [Site "https://lichess.org/training/01yjb"]
 [Date "2026.10.11"]
 [Round "3.63"]
@@ -569,7 +549,6 @@ Bxc3 { [%csl Gc3][%cal Ge1c3] } 54. Kg6 { [%csl Gg6][%cal Gg7g6] } 54... Bxe5
 [FEN "4r1k1/pp1b3p/2p1r2B/3p3p/4pQq1/8/P5PP/R4R1K w - - 10 30"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Lichess Exercises"]
 [PuzzleId "01yjb"]
 [PuzzleRating "1787"]
@@ -590,7 +569,7 @@ Objective: Find the forced tactical sequence! [%csl Gf4,Gf8,Rg8][%cal Gf4f8] }
 
 
 
-[Event "Chapter 03: Pribyl/Rat versus Austrian Attack: 5 Bd3 and Others - Lichess Exercise 14"]
+[Event "Pribyl/Rat versus Austrian Attack: bishop to d3 and Others - Lichess Exercise 14"]
 [Site "https://lichess.org/training/029pZ"]
 [Date "2026.10.11"]
 [Round "3.64"]
@@ -600,7 +579,6 @@ Objective: Find the forced tactical sequence! [%csl Gf4,Gf8,Rg8][%cal Gf4f8] }
 [FEN "r4rk1/ppp2pbp/3q1np1/8/8/1P2PQ2/PBPP2PP/RN3RK1 b - - 4 13"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Lichess Exercises"]
 [PuzzleId "029pZ"]
 [PuzzleRating "1799"]
@@ -621,7 +599,7 @@ Bxb2
 
 
 
-[Event "Chapter 03: Pribyl/Rat versus Austrian Attack: 5 Bd3 and Others - Lichess Exercise 15"]
+[Event "Pribyl/Rat versus Austrian Attack: bishop to d3 and Others - Lichess Exercise 15"]
 [Site "https://lichess.org/training/01Wnj"]
 [Date "2026.10.11"]
 [Round "3.65"]
@@ -631,7 +609,6 @@ Bxb2
 [FEN "5rk1/p4ppp/1p6/1Qb1P3/8/P4N2/1Pq2PPP/4R1K1 b - - 2 28"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Lichess Exercises"]
 [PuzzleId "01Wnj"]
 [PuzzleRating "1825"]
@@ -652,7 +629,7 @@ Objective: Find the forced tactical sequence! [%csl Gc5,Gf2,Re1,Rg1][%cal Gc5f2,
 
 
 
-[Event "Chapter 03: Pribyl/Rat versus Austrian Attack: 5 Bd3 and Others - Lichess Exercise 16"]
+[Event "Pribyl/Rat versus Austrian Attack: bishop to d3 and Others - Lichess Exercise 16"]
 [Site "https://lichess.org/training/00C3O"]
 [Date "2026.10.11"]
 [Round "3.66"]
@@ -662,7 +639,6 @@ Objective: Find the forced tactical sequence! [%csl Gc5,Gf2,Re1,Rg1][%cal Gc5f2,
 [FEN "r2qkbnr/pp4pp/2p2p2/4n2b/2B1P3/2N2N2/PPP1Q1PP/R1B2RK1 b kq - 1 10"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Lichess Exercises"]
 [PuzzleId "00C3O"]
 [PuzzleRating "2037"]
@@ -682,7 +658,7 @@ Qd4+ { Decisive check winning overwhelming material! [%csl Gd4][%cal Gd8d4] } *
 
 
 
-[Event "Chapter 03: Pribyl/Rat versus Austrian Attack: 5 Bd3 and Others - Lichess Exercise 17"]
+[Event "Pribyl/Rat versus Austrian Attack: bishop to d3 and Others - Lichess Exercise 17"]
 [Site "https://lichess.org/training/01zxR"]
 [Date "2026.10.11"]
 [Round "3.67"]
@@ -692,7 +668,6 @@ Qd4+ { Decisive check winning overwhelming material! [%csl Gd4][%cal Gd8d4] } *
 [FEN "7k/r2q4/p5R1/NpPp1r1p/1P1P2nK/3QN1P1/P7/7R b - - 6 36"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Lichess Exercises"]
 [PuzzleId "01zxR"]
 [PuzzleRating "2083"]
@@ -715,7 +690,7 @@ Rh6+ { Forcing check! [%csl Gh6][%cal Gg6h6] } 39... Kg8
 
 
 
-[Event "Chapter 03: Pribyl/Rat versus Austrian Attack: 5 Bd3 and Others - Lichess Exercise 18"]
+[Event "Pribyl/Rat versus Austrian Attack: bishop to d3 and Others - Lichess Exercise 18"]
 [Site "https://lichess.org/training/00wiq"]
 [Date "2026.10.11"]
 [Round "3.68"]
@@ -725,7 +700,6 @@ Rh6+ { Forcing check! [%csl Gh6][%cal Gg6h6] } 39... Kg8
 [FEN "8/2N5/8/1p4p1/1P3k1p/P4b1P/5K2/8 w - - 0 54"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Lichess Exercises"]
 [PuzzleId "00wiq"]
 [PuzzleRating "2092"]
@@ -748,7 +722,7 @@ Objective: Find the forced tactical sequence! [%csl Gc7,Ge6][%cal Gc7e6] }
 
 
 
-[Event "Chapter 03: Pribyl/Rat versus Austrian Attack: 5 Bd3 and Others - Lichess Exercise 19"]
+[Event "Pribyl/Rat versus Austrian Attack: bishop to d3 and Others - Lichess Exercise 19"]
 [Site "https://lichess.org/training/01vLC"]
 [Date "2026.10.11"]
 [Round "3.69"]
@@ -758,7 +732,6 @@ Objective: Find the forced tactical sequence! [%csl Gc7,Ge6][%cal Gc7e6] }
 [FEN "3r2k1/5p2/1p2p2p/q3P3/5P1p/P4Q2/6PK/2R5 w - - 0 35"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Lichess Exercises"]
 [PuzzleId "01vLC"]
 [PuzzleRating "2127"]
@@ -780,7 +753,7 @@ Objective: Find the forced tactical sequence! [%csl Gf3,Gg4][%cal Gf3g4] }
 
 
 
-[Event "Chapter 03: Pribyl/Rat versus Austrian Attack: 5 Bd3 and Others - Lichess Exercise 20"]
+[Event "Pribyl/Rat versus Austrian Attack: bishop to d3 and Others - Lichess Exercise 20"]
 [Site "https://lichess.org/training/00Gz6"]
 [Date "2026.10.11"]
 [Round "3.70"]
@@ -790,7 +763,6 @@ Objective: Find the forced tactical sequence! [%csl Gf3,Gg4][%cal Gf3g4] }
 [FEN "r7/p4kp1/1p4p1/2qNn3/Q7/4PP2/PP3K2/6R1 w - - 1 26"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Lichess Exercises"]
 [PuzzleId "00Gz6"]
 [PuzzleRating "2264"]
@@ -812,7 +784,7 @@ Objective: Find the forced tactical sequence! [%csl Ga4,Gf4,Re3,Rf3][%cal Ga4f4,
 
 
 
-[Event "Chapter 03: Pribyl/Rat versus Austrian Attack: 5 Bd3 and Others - Lichess Exercise 21"]
+[Event "Pribyl/Rat versus Austrian Attack: bishop to d3 and Others - Lichess Exercise 21"]
 [Site "https://lichess.org/training/01TCa"]
 [Date "2026.10.11"]
 [Round "3.71"]
@@ -822,7 +794,6 @@ Objective: Find the forced tactical sequence! [%csl Ga4,Gf4,Re3,Rf3][%cal Ga4f4,
 [FEN "2n5/p1k5/7p/5Kp1/P1B2pP1/5P2/7P/8 b - - 1 46"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Lichess Exercises"]
 [PuzzleId "01TCa"]
 [PuzzleRating "2417"]
@@ -845,7 +816,7 @@ Objective: Find the forced tactical sequence! [%csl Gc8,Gd6,Rc4,Rf5][%cal Gc8d6,
 
 
 
-[Event "Chapter 03: Pribyl/Rat versus Austrian Attack: 5 Bd3 and Others - Lichess Exercise 22"]
+[Event "Pribyl/Rat versus Austrian Attack: bishop to d3 and Others - Lichess Exercise 22"]
 [Site "https://lichess.org/training/01y0W"]
 [Date "2026.10.11"]
 [Round "3.72"]
@@ -855,7 +826,6 @@ Objective: Find the forced tactical sequence! [%csl Gc8,Gd6,Rc4,Rf5][%cal Gc8d6,
 [FEN "1k3q1r/1p3P2/p1p1Q3/3pb3/4p3/8/PP4PP/1R3R1K b - - 2 28"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Lichess Exercises"]
 [PuzzleId "01y0W"]
 [PuzzleRating "2418"]
@@ -878,7 +848,7 @@ Objective: Find the forced tactical sequence! [%csl Gh8,Gh2][%cal Gh8h2] }
 
 
 
-[Event "Chapter 03: Pribyl/Rat versus Austrian Attack: 5 Bd3 and Others - Lichess Exercise 23"]
+[Event "Pribyl/Rat versus Austrian Attack: bishop to d3 and Others - Lichess Exercise 23"]
 [Site "https://lichess.org/training/01icD"]
 [Date "2026.10.11"]
 [Round "3.73"]
@@ -888,7 +858,6 @@ Objective: Find the forced tactical sequence! [%csl Gh8,Gh2][%cal Gh8h2] }
 [FEN "3r1rk1/2p1q1p1/p7/Q2Rp2b/7P/2N1P1B1/PP3P2/2K5 w - - 2 25"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Lichess Exercises"]
 [PuzzleId "01icD"]
 [PuzzleRating "2558"]
@@ -902,14 +871,14 @@ Difficulty Rating: 2558 (★★★)
 Themes: fork short crushing middlegame masterVsMaster master
 To Move: White
 
-Objective: Find the forced tactical sequence! [%csl Gd5,Ge5,Re3,Ra5][%cal Gd5e5,Re5e3,Re5a5] }
+Objective: Find the forced tactical sequence! [%csl Gd5,Ge5,Re3,the rook to a5][%cal Gd5e5,Re5e3,Re5a5] }
 25. Rxe5 { [%csl Ge5][%cal Gd5e5] } 25... Qd7 { [%csl Gd7][%cal Ge7d7] } 26.
 Rd5
 { Winning material and securing a winning position. [%csl Gd5][%cal Ge5d5] } *
 
 
 
-[Event "Chapter 03: Pribyl/Rat versus Austrian Attack: 5 Bd3 and Others - Lichess Exercise 24"]
+[Event "Pribyl/Rat versus Austrian Attack: bishop to d3 and Others - Lichess Exercise 24"]
 [Site "https://lichess.org/training/004zh"]
 [Date "2026.10.11"]
 [Round "3.74"]
@@ -919,7 +888,6 @@ Rd5
 [FEN "4b1k1/4Pr2/3R2pp/1ppBP2q/8/PP4P1/2P4P/3R3K w - - 3 39"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Lichess Exercises"]
 [PuzzleId "004zh"]
 [PuzzleRating "2624"]
@@ -941,6 +909,4 @@ Bxf7 { [%csl Gf7][%cal Gd5f7] } 40... Bxf7 { [%csl Gf7][%cal Ge8f7] } 41. Rd8
 43. e8=Q+ { Forcing check! [%csl Ge8][%cal Ge7e8] } 43... Qxe8
 { [%csl Ge8][%cal Ge5e8] } 44. Rxe8
 { Winning material and securing a winning position. [%csl Ge8][%cal Gd8e8] } *
-
-
 

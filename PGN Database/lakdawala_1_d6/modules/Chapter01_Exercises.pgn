@@ -1,4 +1,4 @@
-[Event "Chapter 01: The Default Variation - In-Book Exercise 01"]
+[Event "The Default Variation - In-Book Exercise 01"]
 [Site "Training Course"]
 [Date "2026.10.15"]
 [Round "1.09"]
@@ -8,7 +8,6 @@
 [FEN "6k1/4bppp/pnn1p3/3pP3/3P4/1PB2BPP/5P2/2N3K1 b - - 2 27"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Book Exercises"]
 [Points "2 points"]
 [PassMark "60%"]
@@ -25,7 +24,7 @@ Pass Mark: 2 points }
 
 
 
-[Event "Chapter 01: The Default Variation - In-Book Exercise 02"]
+[Event "The Default Variation - In-Book Exercise 02"]
 [Site "Training Course"]
 [Date "2026.10.15"]
 [Round "1.10"]
@@ -35,7 +34,6 @@ Pass Mark: 2 points }
 [FEN "6k1/4b1p1/2n1p3/1p1pPp1p/3P4/1P4PP/1B3P2/2N2K2 w - - 0 33"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Book Exercises"]
 [Points "1 point"]
 [PassMark "60%"]
@@ -54,7 +52,7 @@ f3 $2
 
 
 
-[Event "Chapter 01: The Default Variation - In-Book Exercise 03"]
+[Event "The Default Variation - In-Book Exercise 03"]
 [Site "Training Course"]
 [Date "2026.10.15"]
 [Round "1.11"]
@@ -64,7 +62,6 @@ f3 $2
 [FEN "8/8/1b2p3/3pPnpk/1p1P1p2/1P3P1P/1B2N2K/8 b - - 9 49"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Book Exercises"]
 [Points "1 point"]
 [PassMark "60%"]
@@ -80,7 +77,7 @@ Pass Mark: 1 point }
 
 
 
-[Event "Chapter 01: The Default Variation - In-Book Exercise 04"]
+[Event "The Default Variation - In-Book Exercise 04"]
 [Site "Training Course"]
 [Date "2026.10.15"]
 [Round "1.12"]
@@ -90,7 +87,6 @@ Pass Mark: 1 point }
 [FEN "r2qkb1r/pp1n1ppp/2n1p3/2ppPb2/3P1B2/1NN5/PPP1BPPP/R2Q1RK1 w kq - 2 11"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Book Exercises"]
 [Points "1 point"]
 [PassMark "60%"]
@@ -107,7 +103,7 @@ Pass Mark: 1 point }
 
 
 
-[Event "Chapter 01: The Default Variation - In-Book Exercise 05"]
+[Event "The Default Variation - In-Book Exercise 05"]
 [Site "Training Course"]
 [Date "2026.10.15"]
 [Round "1.13"]
@@ -117,7 +113,6 @@ Pass Mark: 1 point }
 [FEN "r2qk2r/pp1n1pb1/4p1b1/3pP2p/2pN2pP/2N3B1/PPP2PP1/2RQR1K1 w kq - 4 20"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Book Exercises"]
 [Points "2 points"]
 [PassMark "60%"]
@@ -133,7 +128,7 @@ Pass Mark: 2 points }
 
 
 
-[Event "Chapter 01: The Default Variation - In-Book Exercise 06"]
+[Event "The Default Variation - In-Book Exercise 06"]
 [Site "Training Course"]
 [Date "2026.10.15"]
 [Round "1.14"]
@@ -143,7 +138,6 @@ Pass Mark: 2 points }
 [FEN "r3k2r/ppqnbpp1/2p1pnb1/3pP2p/3P1PP1/2N1B2P/PPPNB3/R2Q1RK1 b kq - 0 13"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Book Exercises"]
 [Points "2 points"]
 [PassMark "60%"]
@@ -158,7 +152,7 @@ $1 { Dominating the central outpost! } 0-1
 
 
 
-[Event "Chapter 01: The Default Variation - In-Book Exercise 07"]
+[Event "The Default Variation - In-Book Exercise 07"]
 [Site "Training Course"]
 [Date "2026.10.15"]
 [Round "1.15"]
@@ -168,7 +162,6 @@ $1 { Dominating the central outpost! } 0-1
 [FEN "2k1rr2/ppnn2p1/2p1pqp1/3p4/3P2PP/5NR1/PPP1QP2/1K1NR3 b - - 5 20"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Book Exercises"]
 [Points "2 points"]
 [PassMark "60%"]
@@ -183,7 +176,7 @@ $1 { Absolute blockade with overwhelming initiative! } 0-1
 
 
 
-[Event "Chapter 01: The Default Variation - In-Book Exercise 08"]
+[Event "The Default Variation - In-Book Exercise 08"]
 [Site "Training Course"]
 [Date "2026.10.15"]
 [Round "1.16"]
@@ -193,7 +186,6 @@ $1 { Absolute blockade with overwhelming initiative! } 0-1
 [FEN "1k1r4/p4bp1/1q3b2/2r5/3pP2p/1P1Q1P2/P1B1N3/1K1R2R1 b - - 2 38"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Book Exercises"]
 [Points "1 point"]
 [PassMark "60%"]
@@ -208,7 +200,7 @@ Pass Mark: 1 point }
 
 
 
-[Event "Chapter 01: The Default Variation - Lichess Exercise 01"]
+[Event "The Default Variation - Lichess Exercise 01"]
 [Site "https://lichess.org/training/01Yjm"]
 [Date "2026.10.11"]
 [Round "1.51"]
@@ -218,7 +210,6 @@ Pass Mark: 1 point }
 [FEN "8/5Npk/p3b3/3p3p/8/6P1/1P4KP/8 w - - 2 39"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Lichess Exercises"]
 [PuzzleId "01Yjm"]
 [PuzzleRating "603"]
@@ -239,7 +230,7 @@ Objective: Find the forced tactical sequence! [%csl Gf7,Gg5,Re6,Rh7][%cal Gf7g5,
 
 
 
-[Event "Chapter 01: The Default Variation - Lichess Exercise 02"]
+[Event "The Default Variation - Lichess Exercise 02"]
 [Site "https://lichess.org/training/00Bn4"]
 [Date "2026.10.11"]
 [Round "1.52"]
@@ -249,7 +240,6 @@ Objective: Find the forced tactical sequence! [%csl Gf7,Gg5,Re6,Rh7][%cal Gf7g5,
 [FEN "1k6/pp6/4nNp1/P3r2p/3p4/7P/3R1PPK/8 w - - 1 41"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Lichess Exercises"]
 [PuzzleId "00Bn4"]
 [PuzzleRating "689"]
@@ -270,7 +260,7 @@ Objective: Find the forced tactical sequence! [%csl Gf6,Gd7,Re5,Rb8][%cal Gf6d7,
 
 
 
-[Event "Chapter 01: The Default Variation - Lichess Exercise 03"]
+[Event "The Default Variation - Lichess Exercise 03"]
 [Site "https://lichess.org/training/01iOm"]
 [Date "2026.10.11"]
 [Round "1.53"]
@@ -280,7 +270,6 @@ Objective: Find the forced tactical sequence! [%csl Gf6,Gd7,Re5,Rb8][%cal Gf6d7,
 [FEN "r2q1rk1/ppp2ppp/3p4/2b1n3/3PPQ2/1BP4P/PP3PP1/R3KN1R b KQ - 0 13"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Lichess Exercises"]
 [PuzzleId "01iOm"]
 [PuzzleRating "797"]
@@ -301,7 +290,7 @@ Objective: Find the forced tactical sequence! [%csl Ge5,Gd3,Re1,Rb2][%cal Ge5d3,
 
 
 
-[Event "Chapter 01: The Default Variation - Lichess Exercise 04"]
+[Event "The Default Variation - Lichess Exercise 04"]
 [Site "https://lichess.org/training/00f9k"]
 [Date "2026.10.11"]
 [Round "1.54"]
@@ -311,7 +300,6 @@ Objective: Find the forced tactical sequence! [%csl Ge5,Gd3,Re1,Rb2][%cal Ge5d3,
 [FEN "1br3k1/4pp1p/p1N3p1/1p6/8/PP2BN1P/6P1/6K1 w - - 1 28"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Lichess Exercises"]
 [PuzzleId "00f9k"]
 [PuzzleRating "853"]
@@ -332,7 +320,7 @@ Objective: Find the forced tactical sequence! [%csl Gc6,Ge7,Rg6,Rc8][%cal Gc6e7,
 
 
 
-[Event "Chapter 01: The Default Variation - Lichess Exercise 05"]
+[Event "The Default Variation - Lichess Exercise 05"]
 [Site "https://lichess.org/training/00ISm"]
 [Date "2026.10.11"]
 [Round "1.55"]
@@ -342,7 +330,6 @@ Objective: Find the forced tactical sequence! [%csl Gc6,Ge7,Rg6,Rc8][%cal Gc6e7,
 [FEN "5r2/5p1k/2ppq1p1/4p1b1/4N2P/3P4/1P1R1P2/4K1R1 w - - 0 30"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Lichess Exercises"]
 [PuzzleId "00ISm"]
 [PuzzleRating "907"]
@@ -363,7 +350,7 @@ Objective: Find the forced tactical sequence! [%csl Ge4,Gg5,Re6,Rf7][%cal Ge4g5,
 
 
 
-[Event "Chapter 01: The Default Variation - Lichess Exercise 06"]
+[Event "The Default Variation - Lichess Exercise 06"]
 [Site "https://lichess.org/training/00xRJ"]
 [Date "2026.10.11"]
 [Round "1.56"]
@@ -373,7 +360,6 @@ Objective: Find the forced tactical sequence! [%csl Ge4,Gg5,Re6,Rf7][%cal Ge4g5,
 [FEN "6k1/5pp1/2b1p2p/2p5/2B5/1PP3P1/2r4P/3R2K1 w - - 1 27"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Lichess Exercises"]
 [PuzzleId "00xRJ"]
 [PuzzleRating "1104"]
@@ -395,7 +381,7 @@ Objective: Find the forced tactical sequence! [%csl Gd1,Gd8,Rg8][%cal Gd1d8,Rd8g
 
 
 
-[Event "Chapter 01: The Default Variation - Lichess Exercise 07"]
+[Event "The Default Variation - Lichess Exercise 07"]
 [Site "https://lichess.org/training/00EbJ"]
 [Date "2026.10.11"]
 [Round "1.57"]
@@ -405,7 +391,6 @@ Objective: Find the forced tactical sequence! [%csl Gd1,Gd8,Rg8][%cal Gd1d8,Rd8g
 [FEN "r2q1rk1/ppp2ppp/2nbb3/6N1/6n1/2NPB3/PPP1BPPP/R2QK2R b KQ - 6 9"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Lichess Exercises"]
 [PuzzleId "00EbJ"]
 [PuzzleRating "1201"]
@@ -426,7 +411,7 @@ Qxg5
 
 
 
-[Event "Chapter 01: The Default Variation - Lichess Exercise 08"]
+[Event "The Default Variation - Lichess Exercise 08"]
 [Site "https://lichess.org/training/00R0l"]
 [Date "2026.10.11"]
 [Round "1.58"]
@@ -436,7 +421,6 @@ Qxg5
 [FEN "rnbqkb1r/pp3p1p/6pn/P1ppp3/8/3P1P2/1PP1P1P1/RNBQKBNR w KQkq - 0 8"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Lichess Exercises"]
 [PuzzleId "00R0l"]
 [PuzzleRating "1232"]
@@ -456,7 +440,7 @@ Objective: Find the forced tactical sequence! [%csl Gc1,Gh6][%cal Gc1h6] }
 
 
 
-[Event "Chapter 01: The Default Variation - Lichess Exercise 09"]
+[Event "The Default Variation - Lichess Exercise 09"]
 [Site "https://lichess.org/training/003mh"]
 [Date "2026.10.11"]
 [Round "1.59"]
@@ -466,7 +450,6 @@ Objective: Find the forced tactical sequence! [%csl Gc1,Gh6][%cal Gc1h6] }
 [FEN "4rk1r/1pp2p2/p2p3p/3N4/3P2q1/8/PPP5/1K2Q1NR w - - 2 24"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Lichess Exercises"]
 [PuzzleId "003mh"]
 [PuzzleRating "1304"]
@@ -488,7 +471,7 @@ Objective: Find the forced tactical sequence! [%csl Ge1,Ge8,Rf7,Rf8][%cal Ge1e8,
 
 
 
-[Event "Chapter 01: The Default Variation - Lichess Exercise 10"]
+[Event "The Default Variation - Lichess Exercise 10"]
 [Site "https://lichess.org/training/005Bm"]
 [Date "2026.10.11"]
 [Round "1.60"]
@@ -498,7 +481,6 @@ Objective: Find the forced tactical sequence! [%csl Ge1,Ge8,Rf7,Rf8][%cal Ge1e8,
 [FEN "4rk2/p4q2/1p3Q1b/8/1p5N/2P1p3/P3P3/2K5 w - - 1 44"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Lichess Exercises"]
 [PuzzleId "005Bm"]
 [PuzzleRating "1327"]
@@ -519,7 +501,7 @@ Objective: Find the forced tactical sequence! [%csl Gh4,Gg6,Rf8][%cal Gh4g6] }
 
 
 
-[Event "Chapter 01: The Default Variation - Lichess Exercise 11"]
+[Event "The Default Variation - Lichess Exercise 11"]
 [Site "https://lichess.org/training/00Bul"]
 [Date "2026.10.11"]
 [Round "1.61"]
@@ -529,7 +511,6 @@ Objective: Find the forced tactical sequence! [%csl Gh4,Gg6,Rf8][%cal Gh4g6] }
 [FEN "rnbqk2r/pp3ppp/5n2/4N3/2p5/2P5/P1PPQPPP/R1B1K2R w KQkq - 0 9"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Lichess Exercises"]
 [PuzzleId "00Bul"]
 [PuzzleRating "1401"]
@@ -550,7 +531,7 @@ Objective: Find the forced tactical sequence! [%csl Ge5,Gc6][%cal Ge5c6] }
 
 
 
-[Event "Chapter 01: The Default Variation - Lichess Exercise 12"]
+[Event "The Default Variation - Lichess Exercise 12"]
 [Site "https://lichess.org/training/00umX"]
 [Date "2026.10.11"]
 [Round "1.62"]
@@ -560,7 +541,6 @@ Objective: Find the forced tactical sequence! [%csl Ge5,Gc6][%cal Ge5c6] }
 [FEN "2k3rr/ppp2p2/3B1p2/2pP1q1p/2P5/2N2B1b/PP1Q1PP1/R3R1K1 b - - 0 19"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Lichess Exercises"]
 [PuzzleId "00umX"]
 [PuzzleRating "1673"]
@@ -581,7 +561,7 @@ Objective: Find the forced tactical sequence! [%csl Gf5,Gf3][%cal Gf5f3] }
 
 
 
-[Event "Chapter 01: The Default Variation - Lichess Exercise 13"]
+[Event "The Default Variation - Lichess Exercise 13"]
 [Site "https://lichess.org/training/00XXM"]
 [Date "2026.10.11"]
 [Round "1.63"]
@@ -591,7 +571,6 @@ Objective: Find the forced tactical sequence! [%csl Gf5,Gf3][%cal Gf5f3] }
 [FEN "3r2r1/Qpqkbp2/p1p1p2p/3nP3/8/2P1NP1N/PP6/1K1R3R w - - 4 26"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Lichess Exercises"]
 [PuzzleId "00XXM"]
 [PuzzleRating "1754"]
@@ -613,7 +592,7 @@ Objective: Find the forced tactical sequence! [%csl Gc3,Gc4][%cal Gc3c4] }
 
 
 
-[Event "Chapter 01: The Default Variation - Lichess Exercise 14"]
+[Event "The Default Variation - Lichess Exercise 14"]
 [Site "https://lichess.org/training/00ZAn"]
 [Date "2026.10.11"]
 [Round "1.64"]
@@ -623,7 +602,6 @@ Objective: Find the forced tactical sequence! [%csl Gc3,Gc4][%cal Gc3c4] }
 [FEN "rnbqk1nr/ppp1b1pp/3p4/4N3/2B1P3/8/PPPP2PP/RNBQK2R b KQkq - 0 6"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Lichess Exercises"]
 [PuzzleId "00ZAn"]
 [PuzzleRating "1794"]
@@ -645,7 +623,7 @@ Qxe5 { [%csl Ge5][%cal Gh5e5] } 8... Nf6
 
 
 
-[Event "Chapter 01: The Default Variation - Lichess Exercise 15"]
+[Event "The Default Variation - Lichess Exercise 15"]
 [Site "https://lichess.org/training/00Feu"]
 [Date "2026.10.11"]
 [Round "1.65"]
@@ -655,7 +633,6 @@ Qxe5 { [%csl Ge5][%cal Gh5e5] } 8... Nf6
 [FEN "4Rrk1/p6p/1pp2rp1/8/5B1q/4QP1P/P1P2PK1/8 w - - 3 29"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Lichess Exercises"]
 [PuzzleId "00Feu"]
 [PuzzleRating "2003"]
@@ -676,7 +653,7 @@ Objective: Find the forced tactical sequence! [%csl Gf4,Gg5,Re3,Rh4][%cal Gf4g5,
 
 
 
-[Event "Chapter 01: The Default Variation - Lichess Exercise 16"]
+[Event "The Default Variation - Lichess Exercise 16"]
 [Site "https://lichess.org/training/01DBx"]
 [Date "2026.10.11"]
 [Round "1.66"]
@@ -686,7 +663,6 @@ Objective: Find the forced tactical sequence! [%csl Gf4,Gg5,Re3,Rh4][%cal Gf4g5,
 [FEN "3r2k1/1q4p1/p2p2p1/1pp5/6Q1/2P5/PP1r2PP/1R2R2K w - - 0 26"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Lichess Exercises"]
 [PuzzleId "01DBx"]
 [PuzzleRating "2065"]
@@ -708,7 +684,7 @@ Objective: Find the forced tactical sequence! [%csl Gg4,Gg5,Rd2,Rg2][%cal Gg4g5,
 
 
 
-[Event "Chapter 01: The Default Variation - Lichess Exercise 17"]
+[Event "The Default Variation - Lichess Exercise 17"]
 [Site "https://lichess.org/training/00luO"]
 [Date "2026.10.11"]
 [Round "1.67"]
@@ -718,7 +694,6 @@ Objective: Find the forced tactical sequence! [%csl Gg4,Gg5,Rd2,Rg2][%cal Gg4g5,
 [FEN "2r2rk1/p4pp1/1p2p2p/4N1P1/q2P3P/P7/1PnQ1P2/1K1R2R1 b - - 0 26"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Lichess Exercises"]
 [PuzzleId "00luO"]
 [PuzzleRating "2196"]
@@ -740,7 +715,7 @@ Nxa3+ { Forcing check! [%csl Ga3][%cal Gc2a3] } 28. Ka1
 
 
 
-[Event "Chapter 01: The Default Variation - Lichess Exercise 18"]
+[Event "The Default Variation - Lichess Exercise 18"]
 [Site "https://lichess.org/training/02Ouk"]
 [Date "2026.10.11"]
 [Round "1.68"]
@@ -750,7 +725,6 @@ Nxa3+ { Forcing check! [%csl Ga3][%cal Gc2a3] } 28. Ka1
 [FEN "4r1k1/4Qppp/2q5/8/p7/8/2r2PPP/1R1R2K1 w - - 2 32"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Lichess Exercises"]
 [PuzzleId "02Ouk"]
 [PuzzleRating "2249"]
@@ -772,7 +746,7 @@ Rxe8+ { Forcing check! [%csl Ge8][%cal Gb8e8] } 33... Qxe8
 
 
 
-[Event "Chapter 01: The Default Variation - Lichess Exercise 19"]
+[Event "The Default Variation - Lichess Exercise 19"]
 [Site "https://lichess.org/training/0072T"]
 [Date "2026.10.11"]
 [Round "1.69"]
@@ -782,7 +756,6 @@ Rxe8+ { Forcing check! [%csl Ge8][%cal Gb8e8] } 33... Qxe8
 [FEN "3q1nk1/1bN2rpp/pp1P4/8/3Nn2b/8/PPP2PPP/R1BQ1RK1 b - - 2 16"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Lichess Exercises"]
 [PuzzleId "0072T"]
 [PuzzleRating "2320"]
@@ -803,7 +776,7 @@ Objective: Find the forced tactical sequence! [%csl Gh4,Gf2][%cal Gh4f2] }
 
 
 
-[Event "Chapter 01: The Default Variation - Lichess Exercise 20"]
+[Event "The Default Variation - Lichess Exercise 20"]
 [Site "https://lichess.org/training/02Chp"]
 [Date "2026.10.11"]
 [Round "1.70"]
@@ -813,7 +786,6 @@ Objective: Find the forced tactical sequence! [%csl Gh4,Gf2][%cal Gh4f2] }
 [FEN "r4rk1/p4pp1/4b2p/2bp4/5B1Q/6R1/PP2qPPP/5RK1 w - - 0 22"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Lichess Exercises"]
 [PuzzleId "02Chp"]
 [PuzzleRating "2474"]
@@ -837,7 +809,7 @@ Objective: Find the forced tactical sequence! [%csl Gg3,Gg7][%cal Gg3g7] }
 
 
 
-[Event "Chapter 01: The Default Variation - Lichess Exercise 21"]
+[Event "The Default Variation - Lichess Exercise 21"]
 [Site "https://lichess.org/training/03DMs"]
 [Date "2026.10.11"]
 [Round "1.71"]
@@ -847,7 +819,6 @@ Objective: Find the forced tactical sequence! [%csl Gg3,Gg7][%cal Gg3g7] }
 [FEN "1r4k1/5pp1/p1qb2n1/Bp1Nr3/8/PQ6/1PP3RP/2K2R2 w - - 1 34"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Lichess Exercises"]
 [PuzzleId "03DMs"]
 [PuzzleRating "2518"]
@@ -868,7 +839,7 @@ Objective: Find the forced tactical sequence! [%csl Gd5,Gf6][%cal Gd5f6] }
 
 
 
-[Event "Chapter 01: The Default Variation - Lichess Exercise 22"]
+[Event "The Default Variation - Lichess Exercise 22"]
 [Site "https://lichess.org/training/04KAc"]
 [Date "2026.10.11"]
 [Round "1.72"]
@@ -878,7 +849,6 @@ Objective: Find the forced tactical sequence! [%csl Gd5,Gf6][%cal Gd5f6] }
 [FEN "3qr2k/p4Q1p/3BPnp1/7n/p1BP4/7R/5KPP/3r4 w - - 1 32"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Lichess Exercises"]
 [PuzzleId "04KAc"]
 [PuzzleRating "2708"]
@@ -901,7 +871,7 @@ Rd2+ { Forcing check! [%csl Gd2][%cal Gd1d2] } 35. Kxd2
 
 
 
-[Event "Chapter 01: The Default Variation - Lichess Exercise 23"]
+[Event "The Default Variation - Lichess Exercise 23"]
 [Site "https://lichess.org/training/01lAW"]
 [Date "2026.10.11"]
 [Round "1.73"]
@@ -911,7 +881,6 @@ Rd2+ { Forcing check! [%csl Gd2][%cal Gd1d2] } 35. Kxd2
 [FEN "2r1k2r/1b1q2bp/p5p1/2p1PnB1/2QPN3/8/PP4PP/R4RK1 w k - 2 21"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Lichess Exercises"]
 [PuzzleId "01lAW"]
 [PuzzleRating "2733"]
@@ -936,7 +905,7 @@ Objective: Find the forced tactical sequence! [%csl Ge4,Gd6,Rc4,Rf5][%cal Ge4d6,
 
 
 
-[Event "Chapter 01: The Default Variation - Lichess Exercise 24"]
+[Event "The Default Variation - Lichess Exercise 24"]
 [Site "https://lichess.org/training/03PVp"]
 [Date "2026.10.11"]
 [Round "1.74"]
@@ -946,7 +915,6 @@ Objective: Find the forced tactical sequence! [%csl Ge4,Gd6,Rc4,Rf5][%cal Ge4d6,
 [FEN "6rk/1p1br3/p1p2p1p/3n1B2/3P4/P7/1PQ3PP/5RK1 b - - 2 25"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "1"]
 [Section "Lichess Exercises"]
 [PuzzleId "03PVp"]
 [PuzzleRating "2798"]
@@ -966,6 +934,4 @@ Rxg2+ { Forcing check! [%csl Gg2][%cal Gg8g2] } 27. Kh1
 { [%csl Gh1][%cal Gg1h1] } 27... Rgg7 { [%csl Gg7][%cal Gg2g7] } 28. Bxd7
 { [%csl Gd7][%cal Gf5d7] } 28... Nxf1
 { Winning material and securing a winning position. [%csl Gf1][%cal Ge3f1] } *
-
-
 

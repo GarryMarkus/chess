@@ -1,4 +1,4 @@
-[Event "Chapter 02: 1...d5 without an Early ...e6 - Master Repertoire Tree"]
+[Event "1...d5 without an Early ...e6 - Master Repertoire Tree"]
 [Site "San Diego"]
 [Date "2010.??.??"]
 [Round "2.01"]
@@ -6,7 +6,6 @@
 [Black "Repertoire for White"]
 [Result "*"]
 [Annotator "Chess Analysis"]
-[Chapter "2"]
 [Section "Repertoire Tree"]
 [Topic "London System against 1...d5 without an Early ...e6"]
 
@@ -43,8 +42,9 @@ Chapter Two explores setups where Black refuses to commit to a passive central s
 3... dxe4 { Black accepts the gambit pawn. [%cal d5e4] } 4. d5
 { White gains space and cramps Black's development. [%cal d4d5] } 4... Nf6
 { Developing and hitting d5. } 5. Nc3
-{ Developing with pressure on e4. [%cal b1c3] } 5... a6 { Preventing Bb5+. } 6.
-Qe2 { Attacking e4 and preparing queenside castling. [%cal d1e2] } 6... Bf5
+{ Developing with pressure on e4. [%cal b1c3] } 5... a6
+{ Preventing the bishop check on b5. } 6. Qe2
+{ Attacking e4 and preparing queenside castling. [%cal d1e2] } 6... Bf5
 { Defending e4. } 7. O-O-O
 { White castles queenside with overwhelming initiative! [%cal e1c1] } ) 4. exd5
 { Simplifying to an isolani structure in White's favor. [%cal e4d5] } 4... exd5
@@ -64,6 +64,4 @@ Qb3 { Neutralizing queenside pressure. [%cal d1b3] } 5... c4
 { Solidifying d5. } 5. Nc3 { Developing with pressure on d5. [%cal b1c3] } 5...
 Nf6 { Developing the knight. } 6. Qb3
 { The thematic double-attack on b7 and d5! [%cal d1b3] } *
-
-
 
