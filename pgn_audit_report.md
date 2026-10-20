@@ -1451,3 +1451,74 @@ The following 19 positions from Chapter 3 are given purely as tactical diagrams 
 - **Automated PGN Linter (`docs/validate_pgn.py`):** **0 issues across all 5 files.**
 - **Move Legality & Board Consistency:** **100% legal moves verified under `python-chess`.**
 - **Course Master Verification:** Rebuilt `Complete_Course_All_Chapters.pgn` with exactly 1,079 games verified.
+
+
+---
+
+## 🔍 Module 18 Detailed Audit & Editing Report
+
+- **Course:** `yusupov_fundamentals_1` (*Build Up Your Chess 1: The Fundamentals*)
+- **Module:** Module 18: Forced variations
+- **Source Chapter:** Chapter 18: Forced variations (Book pages 179–188, PDF pages 180–189)
+- **Matching Booklet PDF:** [`Chapter18_Forced_variations.pdf`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/chapters/yusupov_fundamentals_1/Chapter18_Forced_variations/Chapter18_Forced_variations.pdf)
+- **Edited PGN Files:**
+  1. [`chapters/yusupov_fundamentals_1/Chapter18_Forced_variations/Chapter18_Forced_variations.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/chapters/yusupov_fundamentals_1/Chapter18_Forced_variations/Chapter18_Forced_variations.pgn)
+  2. [`PGN Database/yusupov_fundamentals_1/Chapter18_Forced_variations.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/Chapter18_Forced_variations.pgn)
+  3. [`PGN Database/yusupov_fundamentals_1/modules/Chapter18_Theory.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/modules/Chapter18_Theory.pgn)
+  4. [`PGN Database/yusupov_fundamentals_1/modules/Chapter18_Book_Exercises.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/modules/Chapter18_Book_Exercises.pgn)
+  5. [`PGN Database/yusupov_fundamentals_1/modules/Chapter18_Lichess_Exercises.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/modules/Chapter18_Lichess_Exercises.pgn)
+  6. Synchronized master: [`PGN Database/yusupov_fundamentals_1/Complete_Course_All_Chapters.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/Complete_Course_All_Chapters.pgn)
+
+### 1. Games and Exercises Checked
+- **Total games audited:** **44**
+  - **Theory Examples:** 8 (Diagrams 18-1 to 18-9, Examples 1 to 8)
+  - **Book Exercises:** 12 (Exercises 18-1 to 18-12)
+  - **Practice Exercises:** 24 (Lichess tactical puzzles 01 to 24)
+
+### 2. Move 1 Reconstruction & Diagram-Only Positions (Rule B)
+- **Diagram-Only Compliance:** All 8 theory examples and 12 book exercises are game fragments and tactical studies presented in the source text as starting diagrams without full opening scores.
+- Every game correctly maintains `[SetUp "1"]`, `[FEN "..."]`, and the mandatory starting comment notice: `Position given as a starting diagram.`
+- All 24 practice exercises also maintain `[SetUp "1"]`, `[FEN "..."]`, and `Position given as a starting diagram.`
+
+### 3. Moves Hidden in Comments & Mainline Inversion Corrections (Rule A)
+- **Mainline Construction Guarantee:** Fixed severe legacy inversions where wrong moves or candidate sidelines had been attached to parent/root game nodes first, causing PGN viewers to display alternative tries or blunders as the mainline. Reconstructed all 12 exercises and 8 theory games with the winning textbook solution unconditionally added first as the mainline:
+  - Example 01 (Grigoriev 1930): Restored `5.f6!` as primary mainline off `4...d4`, branching `5.Kg2` into a sideline.
+  - Example 02 (Capablanca vs. Yates 1924): Restored `3.Ned6!` as primary mainline off `2...Rb5`, branching `3.Ra1` into a sideline. Rephrased bare move token in comment to `"Even stronger than advancing the rook to the a-file."`.
+  - Example 03 (Euwe vs. Alekhine 1934): Restored `1...dxe4` as primary mainline off `1.e4!`, branching `1...Qd8` and `1...Nh5!?` into sidelines.
+  - Example 04 (Larsen 2003): Restored `3.Red1` and `4...e1=Q+!` as primary mainline, branching `3.e3` and `4...Rxd8` into sidelines.
+  - Example 05 (Hansen 2003): Restored `2.Kc2`, `3.Qb2`, and `4.Qb4` as primary mainlines, branching `2.Ka1`, `3.Qb4`, and `4.Qxb6` into sidelines.
+  - Example 06 (Chaplinsky vs. Ustinov 1951): Restored `1.Rd7!` as primary mainline on the root node, branching `1.Rd5` into a sideline. Restored `4.Qc7+!` as primary mainline off `3...Qe6`, branching `4.Qxb8?` into a sideline.
+  - Example 07 (Bogoljubow vs. Spielmann 1927): Restored `2.Rexf2` and `3.Qxf2` as primary mainlines, branching `2.Rfxf2` and `3.Qb8+`/`3.Rxf2` into sidelines.
+  - Example 08 (Spielmann vs. Grünfeld 1929): Restored `1...Ne7` and `2.Bxg7!` as primary mainlines, branching `1...e5` and `2.Qg5` into sidelines. Purged bare move token `Qf6` from comment.
+  - Ex 18-1: Restored `2.Bf1!` as primary mainline off `1...Qxe1+`, branching `2.Kg2` into a sideline. Purged bare move token `Bf1` from comment.
+  - Ex 18-2: Restored `2.Qxh7+!` as primary mainline off `1...Qxe7`, branching `2.Rh5?` into a sideline.
+  - Ex 18-3 (Morphy): Restored `1.Ra8+!` as primary mainline on root node, branching `1.bxc7+` into a sideline. Restored `2.bxc7!` as primary mainline off `1...Kxa8`, branching `2.Qxd8+?` into a sideline.
+  - Ex 18-4 (Steinitz vs. Chigorin 1892): Restored `1.Bh6+!` as primary mainline on root node, branching `1.Qh6+` into a sideline.
+  - Ex 18-6: Restored `4.Qc3` as primary mainline off `3...Re8!`, branching `4.Ng3` and `4.Qe3` into sidelines.
+  - Ex 18-8: Restored `2.Nxf3!` as primary mainline off `1...Kf6`, branching `2.Ne4+?` into a sideline. Rephrased bare move token `Ne2` into descriptive prose.
+  - Ex 18-9: Restored `1...f4` and `2...f3` as primary mainlines, branching `1...a4` and `2...Ke6` into sidelines.
+  - Ex 18-10: Restored `1...exf5` as primary mainline off `1.Bf5+!`, branching `1...Rxf5` into a sideline.
+  - Ex 18-11: Restored `2.Qxf7+!` as primary mainline off `1...Kh7`, branching `2.Bxg6+?` into a sideline.
+- **Zero Hidden Moves:** Purged all moves trapped in comments, converting moves into playable variations and neutral descriptive prose across all files.
+
+### 4. Theory Added & Self-Contained Pedagogy (Rules C & D)
+- **Pedagogical Foundations:** Integrated deep tactical instruction on forced variations:
+  - The definition and priority of active forcing moves: checks, captures, and direct threats that restrict the opponent's options.
+  - The nature of combinations as forced variations involving a sacrifice.
+  - First-move discipline: spotting candidate moves and calculating forced lines to the end without making assumptions.
+  - Forced passed pawn breakthroughs (Grigoriev 1930).
+  - Concrete positional and material liquidation (Capablanca vs. Yates 1924, Euwe vs. Alekhine 1934, Larsen 2003).
+  - King hunts, intermediate checks, and mating nets (Hansen 2003, Chaplinsky vs. Ustinov 1951, Bogoljubow vs. Spielmann 1927, Spielmann vs. Grünfeld 1929).
+- **Scoring Rubric:** Attached the 23-point scoring guide and evaluation rubric to Book Exercise 12.
+- **Visual Board Annotations:** Standardized visual arrows (`%cal`) and highlights (`%csl`).
+
+### 5. Clean Text & Tone (Rule E)
+- Purged all author references: replaced `A. Yusupov` with `White` in Exercise 18-12 (`[White "White"]`, `[Black "A. Suetin"]`).
+- Purged all `Chapter 18:` prefixes in Event tags.
+- Purged all forbidden `[Chapter "18"]` headers.
+- Standardized event headers to `[Event "Forced Variations - Example 01"]`, `[Event "Forced Variations - Exercise 01"]`, and `[Event "Forced Variations - Practice 01"]`.
+
+### 6. Validation Sign-Off
+- **Automated PGN Linter (`docs/validate_pgn.py`):** **0 issues across all 5 files.**
+- **Move Legality & Board Consistency:** **100% legal moves verified under `python-chess`.**
+- **Course Master Verification:** Rebuilt `Complete_Course_All_Chapters.pgn` with exactly 1,079 games verified.

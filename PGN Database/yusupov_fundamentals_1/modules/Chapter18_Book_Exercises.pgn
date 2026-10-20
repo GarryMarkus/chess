@@ -1,4 +1,4 @@
-[Event "Chapter 18: Exercise 18-1"]
+[Event "Forced Variations - Exercise 01"]
 [Site "Marienbad"]
 [Date "1925.??.??"]
 [Round "18.10"]
@@ -8,17 +8,22 @@
 [FEN "5rk1/1b3p1p/pp3p2/3n1N2/1P6/P1qB1PP1/3Q3P/4R1K1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "18"]
-[Section "Exercises"]
-[Topic "Exercise 18-1 [*]"]
+[Section "Book Exercises"]
+[Topic "Exercise 18-01 [*]"]
 
-{ White to move and win [*]. 1 point. } 1. Qh6 Qxe1+ 2. Kg2 ( 2. Bf1
-{ 1 point. Safe retreat shutting down all checks. } 2... Qe3+ ( 2... Re8 3.
-Qg7# { Checkmate! } ) 3. Nxe3 ) 2... Ne3+ 3. Kh3 1-0
+{ Exercise 18-01 (1 Star / 1 Point)
+Position given as a starting diagram.
+
+White to move and win. 1 point. [%csl Gh6,Gg7][%cal d2h6] }
+1. Qh6 { Threatening mate on g7. [%cal d2h6] } 1... Qxe1+ 2. Bf1
+{ 1 point. Safe retreat shutting down all checks. [%cal d3f1] } ( 2. Kg2 Ne3+
+3. Kh3 { Also winning, but retreating the bishop is much cleaner. } ) 2... Re8
+{ Black attempts to defend. } ( 2... Qe3+ 3. Nxe3 { White wins easily. } ) 3.
+Qg7# { Checkmate! [%csl Rg7] } 1-0
 
 
 
-[Event "Chapter 18: Exercise 18-2"]
+[Event "Forced Variations - Exercise 02"]
 [Site "Vienna"]
 [Date "1929.??.??"]
 [Round "18.11"]
@@ -28,39 +33,47 @@ Qg7# { Checkmate! } ) 3. Nxe3 ) 2... Ne3+ 3. Kh3 1-0
 [FEN "2r1nrk1/p4p1p/1p2p1pQ/nPqbRN2/8/P2B4/1BP2PPP/6K1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "18"]
-[Section "Exercises"]
-[Topic "Exercise 18-2 [**]"]
+[Section "Book Exercises"]
+[Topic "Exercise 18-02 [**]"]
 
-{ White to move and win [**]. Maximum 2 points. } 1. Ne7+
-{ Forcing check to deflect. } 1... Qxe7 2. Rh5 ( 2. Qxh7+
-{ 1 point. Queen sacrifice. } 2... Kxh7 3. Rh5+ Kg8 4. Rh8#
-{ 1 point. Checkmate! } ) 2... f5 1-0
+{ Exercise 18-02 (2 Stars / 2 Points)
+Position given as a starting diagram.
+
+White to move and win. Maximum 2 points. [%csl Ge7,Gh7][%cal f5e7,h6h7] }
+1. Ne7+ { Forcing check to deflect the defender. [%cal f5e7] } 1... Qxe7 2.
+Qxh7+ { 1 point. Queen sacrifice to open the h-file. [%cal h6h7] } ( 2. Rh5 f5
+{ Refutes White's attack. } ) 2... Kxh7 3. Rh5+
+{ Checking along the opened file. [%cal e5h5] } 3... Kg8 4. Rh8#
+{ 1 point. Checkmate! [%csl Rh8] } 1-0
 
 
 
-[Event "Chapter 18: Exercise 18-3"]
-[Site "Quality Chess"]
+[Event "Forced Variations - Exercise 03"]
+[Site "Analysis"]
 [Date "2008.??.??"]
 [Round "18.12"]
 [White "Paul Morphy"]
-[Black "Exercise 18-3"]
+[Black "Exercise 18-03"]
 [Result "1-0"]
 [FEN "1k1q1Q1r/1pp1n1pp/1P6/4p3/3p4/7P/6P1/R4RK1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "18"]
-[Section "Exercises"]
-[Topic "Exercise 18-3 [***]"]
+[Section "Book Exercises"]
+[Topic "Exercise 18-03 [***]"]
 
-{ White to move and win [***]. Maximum 3 points. } 1. bxc7+ ( 1. Ra8+
-{ 2 points. Brilliant clearance sacrifice. } 1... Kxa8 2. Qxd8+ ( 2. bxc7
-{ 1 point. Decisive pawn fork. } 2... Qxf8 3. Ra1# { Checkmate! } ) 2... Rxd8
-3. bxc7 Rd6 ) 1... Kxc7 2. Qxg7 1-0
+{ Exercise 18-03 (3 Stars / 3 Points)
+Position given as a starting diagram.
+
+White to move and win. Maximum 3 points. [%csl Ga8,Gc7][%cal a1a8,b6c7] }
+1. Ra8+ { 2 points. Brilliant clearance sacrifice. [%cal a1a8] } ( 1. bxc7+
+{ Alternative move order (scores 1 point). } 1... Kxc7 2. Qxg7
+{ Winning, but less forceful. } ) 1... Kxa8 2. bxc7
+{ 1 point. Decisive pawn fork. [%cal b6c7] } ( 2. Qxd8+ Rxd8 3. bxc7 Rd6
+{ Draw. } ) 2... Qxf8 3. Ra1# { Checkmate! [%csl Ra8] } 1-0
 
 
 
-[Event "Chapter 18: Exercise 18-4"]
+[Event "Forced Variations - Exercise 04"]
 [Site "Havana"]
 [Date "1892.??.??"]
 [Round "18.13"]
@@ -70,17 +83,22 @@ Qg7# { Checkmate! } ) 3. Nxe3 ) 2... Ne3+ 3. Kh3 1-0
 [FEN "4rr2/1ppb2k1/2q3p1/p7/3n4/1BP1B3/PP3PP1/2K4Q w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "18"]
-[Section "Exercises"]
-[Topic "Exercise 18-4 [**]"]
+[Section "Book Exercises"]
+[Topic "Exercise 18-04 [**]"]
 
-{ White to move and win [**]. Maximum 2 points. } 1. Qh6+ ( 1. Bh6+
-{ 1 point. } 1... Kh7 ( 1... Kf6 2. Qh4+ Ke5 3. Qxd4+ { 1 point. } 3... Kf5 4.
-Qf4# { Checkmate! } ) 2. Bxf8+ { Checkmate! } ) 1... Kf6 2. Qh4+ 1-0
+{ Exercise 18-04 (2 Stars / 2 Points)
+Position given as a starting diagram.
+
+White to move and win. Maximum 2 points. [%csl Gh6,Gh4][%cal e3h6,h1h4] }
+1. Bh6+ { 1 point. Forcing the king forward. [%cal e3h6] } ( 1. Qh6+ Kf6 2.
+Qh4+ { Also winning. } ) 1... Kf6 ( 1... Kh7 2. Bxf8+ { Checkmate! } ) 2. Qh4+
+{ Checking the exposed king. [%cal h1h4] } 2... Ke5 3. Qxd4+
+{ 1 point. Decisive capture. [%cal h4d4] } 3... Kf5 4. Qf4#
+{ Checkmate! [%csl Rf4] } 1-0
 
 
 
-[Event "Chapter 18: Exercise 18-5"]
+[Event "Forced Variations - Exercise 05"]
 [Site "Hastings"]
 [Date "1965.??.??"]
 [Round "18.14"]
@@ -90,17 +108,21 @@ Qf4# { Checkmate! } ) 2. Bxf8+ { Checkmate! } ) 1... Kf6 2. Qh4+ 1-0
 [FEN "r3r1kb/5p1p/p1q3pB/1p1bP3/4N2Q/5N1P/PP3PP1/3R2K1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "18"]
-[Section "Exercises"]
-[Topic "Exercise 18-5 [*]"]
+[Section "Book Exercises"]
+[Topic "Exercise 18-05 [*]"]
 
-{ White to move and win [*]. 1 point. } 1. Rxd5
-{ 1 point. Eliminating the key defender; Black resigned. } 1... Qxd5 2. Nf6+
-Bxf6 3. Qxf6 Qd1+ 4. Kh2 { Mate on g7 cannot be prevented. } 1-0
+{ Exercise 18-05 (1 Star / 1 Point)
+Position given as a starting diagram.
+
+White to move and win. 1 point. [%csl Gd5,Gf6][%cal d1d5,e4f6] }
+1. Rxd5 { 1 point. Eliminating the key defender; Black resigned. [%cal d1d5] }
+1... Qxd5 2. Nf6+ { Knight fork check. [%cal e4f6] } 2... Bxf6 3. Qxf6
+{ Recapturing with mate threat on g7. [%cal h4f6] } 3... Qd1+ 4. Kh2
+{ Mate on g7 cannot be prevented. [%csl Rg7] } 1-0
 
 
 
-[Event "Chapter 18: Exercise 18-6"]
+[Event "Forced Variations - Exercise 06"]
 [Site "Warsaw"]
 [Date "1882.??.??"]
 [Round "18.15"]
@@ -110,17 +132,24 @@ Bxf6 3. Qxf6 Qd1+ 4. Kh2 { Mate on g7 cannot be prevented. } 1-0
 [FEN "r5k1/pppb1rpp/3p4/3P3q/3QN3/5P2/PB3P1P/R5RK b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "18"]
-[Section "Exercises"]
-[Topic "Exercise 18-6 [*]"]
+[Section "Book Exercises"]
+[Topic "Exercise 18-06 [*]"]
 
-{ Black to move and win [*]. 1 point. } 1... Qxf3+ 2. Rg2 Bh3 3. Rg1 Re8
-{ 1 point. } 4. Ng3 ( 4. Qe3 Bxg2+ 5. Rxg2 Qxe4 ) ( 4. Qc3 Bxg2+ 5. Rxg2 Rxe4
-{ Black wins decisive material. } ) 4... Bxg2+ 5. Rxg2 Re1+ 0-1
+{ Exercise 18-06 (1 Star / 1 Point)
+Position given as a starting diagram.
+
+Black to move and win. 1 point. [%csl Gf3,Gh3,Ge8][%cal h5f3,d7h3] }
+1... Qxf3+ { Queen sacrifice check. [%cal h5f3] } 2. Rg2 Bh3
+{ Pinning and attacking the rook. [%cal d7h3] } 3. Rg1 Re8
+{ 1 point. Bringing the last piece into the attack. [%cal a8e8] } 4. Qc3
+{ Attempting to defend. } ( 4. Ng3 Bxg2+ 5. Rxg2 Re1+
+{ Winning decisive material. } ) ( 4. Qe3 Bxg2+ 5. Rxg2 Qxe4
+{ Black wins easily. } ) 4... Bxg2+ 5. Rxg2 Rxe4
+{ Black wins decisive material. [%cal e8e4] } 0-1
 
 
 
-[Event "Chapter 18: Exercise 18-7"]
+[Event "Forced Variations - Exercise 07"]
 [Site "Berlin"]
 [Date "1951.??.??"]
 [Round "18.16"]
@@ -130,59 +159,71 @@ Bxf6 3. Qxf6 Qd1+ 4. Kh2 { Mate on g7 cannot be prevented. } 1-0
 [FEN "1q4r1/p5pk/1p2r2p/3pNp1P/P2P4/1P4Q1/2P5/K5R1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "18"]
-[Section "Exercises"]
-[Topic "Exercise 18-7 [*]"]
+[Section "Book Exercises"]
+[Topic "Exercise 18-07 [*]"]
 
-{ White to move and win [*]. 1 point. } 1. Qg6+ { Queen sacrifice. } 1... Rxg6
-2. hxg6+ Kh8 3. Nf7# { 1 point. Checkmate! } 1-0
+{ Exercise 18-07 (1 Star / 1 Point)
+Position given as a starting diagram.
+
+White to move and win. 1 point. [%csl Gg6,Gf7][%cal g3g6,e5f7] }
+1. Qg6+ { Queen sacrifice check. [%cal g3g6] } 1... Rxg6 2. hxg6+
+{ Recapturing with check. [%cal h5g6] } 2... Kh8 3. Nf7#
+{ 1 point. Checkmate! [%csl Rf7] } 1-0
 
 
 
-[Event "Chapter 18: Exercise 18-8"]
-[Site "Quality Chess"]
+[Event "Forced Variations - Exercise 08"]
+[Site "Analysis"]
 [Date "1904.??.??"]
 [Round "18.17"]
 [White "H. Rinck"]
-[Black "Exercise 18-8"]
+[Black "Exercise 18-08"]
 [Result "1/2-1/2"]
 [FEN "8/5k2/4N3/8/8/2p2p1p/7P/7K w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "18"]
-[Section "Exercises"]
-[Topic "Exercise 18-8 [***]"]
+[Section "Book Exercises"]
+[Topic "Exercise 18-08 [***]"]
 
-{ White to move and draw [***]. Maximum 3 points. } 1. Ng5+ { 1 point. } 1...
-Kf6 2. Ne4+ ( 2. Nxf3 { 1 point. } 2... c2 3. Ng1
-{ 1 point. White stops the pawn via Ne2 if Black does not promote. } 3... c1=Q
-{ Stalemate. } ) 2... Ke5 3. Nxc3 f2 1/2-1/2
+{ Exercise 18-08 (3 Stars / 3 Points)
+Position given as a starting diagram.
+
+White to move and draw. Maximum 3 points. [%csl Gg5,Gf3,Gg1][%cal e6g5,g5f3,f3g1] }
+1. Ng5+ { 1 point. Checking the king. [%cal e6g5] } 1... Kf6 2. Nxf3
+{ 1 point. Eliminating the f3-pawn. [%cal g5f3] } ( 2. Ne4+ Ke5 3. Nxc3 f2
+{ Black wins easily. } ) 2... c2 3. Ng1
+{ 1 point. White stops the pawn with the knight if Black does not promote. [%cal f3g1] }
+3... c1=Q { Stalemate! White has no legal moves. [%csl Rh1] } 1/2-1/2
 
 
 
-[Event "Chapter 18: Exercise 18-9"]
-[Site "Quality Chess"]
+[Event "Forced Variations - Exercise 09"]
+[Site "Analysis"]
 [Date "1927.??.??"]
 [Round "18.18"]
 [White "A. Selesniev"]
-[Black "Exercise 18-9"]
+[Black "Exercise 18-09"]
 [Result "1-0"]
 [FEN "8/8/8/p2Pkp2/2K5/8/8/8 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "18"]
-[Section "Exercises"]
-[Topic "Exercise 18-9 [***]"]
+[Section "Book Exercises"]
+[Topic "Exercise 18-09 [***]"]
 
-{ White to move and win [***]. Maximum 3 points. } 1. Kc5 { 1 point. } 1... a4
-( 1... f4 2. d6 Ke6 ( 2... f3 3. d7 f2 4. d8=Q f1=Q 5. Qe8+ Kf4 6. Qf8+
-{ 1 point. Skewering the king and queen. } ) 3. Kc6 f3 4. d7 f2 5. d8=Q f1=Q 6.
-Qe8+ Kf6 7. Qf8+ ) 2. d6 Ke6 3. Kc6 a3 4. d7 a2 5. d8=Q a1=Q 6. Qe8+ Kf6 7.
-Qh8+ 1-0
+{ Exercise 18-09 (3 Stars / 3 Points)
+Position given as a starting diagram.
+
+White to move and win. Maximum 3 points. [%csl Gc5,Gd6,Gf8][%cal c4c5,d5d6,e8f8] }
+1. Kc5 { 1 point. King steps into active square. [%cal c4c5] } 1... f4
+{ Pushing the f-pawn. } ( 1... a4 2. d6 Ke6 3. Kc6 a3 4. d7 a2 5. d8=Q a1=Q 6.
+Qe8+ Kf6 7. Qh8+ { Skewering the king and queen. } ) 2. d6
+{ Pushing the passed pawn. [%cal d5d6] } 2... f3 ( 2... Ke6 3. Kc6 f3 4. d7 f2
+5. d8=Q f1=Q 6. Qe8+ Kf6 7. Qf8+ { Winning the queen. } ) 3. d7 f2 4. d8=Q f1=Q
+5. Qe8+ Kf4 6. Qf8+ { 1 point. Skewering the king and queen. [%cal e8f8] } 1-0
 
 
 
-[Event "Chapter 18: Exercise 18-10"]
+[Event "Forced Variations - Exercise 10"]
 [Site "Prague"]
 [Date "1962.??.??"]
 [Round "18.19"]
@@ -192,17 +233,20 @@ Qh8+ 1-0
 [FEN "r1b1Q3/1p4pk/p3pr1p/8/P3pPB1/2b4R/1qP4P/6RK w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "18"]
-[Section "Exercises"]
+[Section "Book Exercises"]
 [Topic "Exercise 18-10 [**]"]
 
-{ White to move and win [**]. Maximum 2 points. } 1. Bf5+ Rxf5 ( 1... exf5 2.
-Rxg7+ Kxg7 3. Rg3+ Rg6 4. Rxg6+ Kh7 5. Qg8# { 1 point. Checkmate! } ) 2. Rxh6+
-Kxh6 ( 2... gxh6 3. Qg8# ) 3. Qg6# 1-0
+{ Exercise 18-10 (2 Stars / 2 Points)
+Position given as a starting diagram.
+
+White to move and win. Maximum 2 points. [%csl Gf5,Gg7][%cal g4f5,g1g7] }
+1. Bf5+ { Discovered attack check. [%cal g4f5] } 1... exf5 ( 1... Rxf5 2. Rxh6+
+Kxh6 ( 2... gxh6 3. Qg8# { Checkmate! } ) 3. Qg6# { Checkmate! } ) 2. Rxg7+
+Kxg7 3. Rg3+ Rg6 4. Rxg6+ Kh7 5. Qg8# { 1 point. Checkmate! [%csl Rg8] } 1-0
 
 
 
-[Event "Chapter 18: Exercise 18-11"]
+[Event "Forced Variations - Exercise 11"]
 [Site "Budapest"]
 [Date "1957.??.??"]
 [Round "18.20"]
@@ -212,33 +256,49 @@ Kxh6 ( 2... gxh6 3. Qg8# ) 3. Qg6# 1-0
 [FEN "7k/1p3p2/1p4pp/r3P3/PQ4P1/3B1b1K/1P5P/6q1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "18"]
-[Section "Exercises"]
+[Section "Book Exercises"]
 [Topic "Exercise 18-11 [**]"]
 
-{ White to move and win [**]. Maximum 2 points. } 1. Qf8+ Kh7 2. Bxg6+ ( 2.
-Qxf7+ { 1 point. } 2... Kh8 3. Qf8+ Kh7 4. Bxg6+ Kxg6 5. Qg8#
-{ 1 point. Checkmate! } ) 2... fxg6 1-0
+{ Exercise 18-11 (2 Stars / 2 Points)
+Position given as a starting diagram.
+
+White to move and win. Maximum 2 points. [%csl Gf8,Gf7][%cal b4f8,f8f7] }
+1. Qf8+ { Forcing check. [%cal b4f8] } 1... Kh7 2. Qxf7+
+{ 1 point. Eliminating the f7-pawn with check. [%cal f8f7] } ( 2. Bxg6+ fxg6
+{ Draw. } ) 2... Kh8 3. Qf8+ Kh7 4. Bxg6+ Kxg6 5. Qg8#
+{ 1 point. Checkmate! [%csl Rg8] } 1-0
 
 
 
-[Event "Chapter 18: Exercise 18-12"]
+[Event "Forced Variations - Exercise 12"]
 [Site "Moscow"]
 [Date "1980.??.??"]
 [Round "18.21"]
-[White "A. Yusupov"]
+[White "White"]
 [Black "A. Suetin"]
 [Result "1-0"]
 [FEN "1n1r1r1k/4qp1p/p3p1pb/2p1Pn2/2P3NN/2B3P1/P1Q2PBP/4R1K1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "18"]
-[Section "Exercises"]
+[Section "Book Exercises"]
 [Topic "Exercise 18-12 [**]"]
 
-{ White to move and win [**]. Maximum 2 points. } 1. Nxf5 gxf5 2. Nxh6
-{ 1 point. } 2... Kg7 ( 2... Qg5 3. Nxf5 { 1 point. Black resigned. } 3... Qxf5
-4. Qxf5 exf5 5. e6+ Kg8 6. e7 ) 3. Bd2 1-0
+{ Exercise 18-12 (2 Stars / 2 Points)
+Position given as a starting diagram.
+
+White to move and win. Maximum 2 points.
+
+Scoring Guide:
+Maximum score: 23 points.
+- 20-23 points: Excellent
+- 16-19 points: Good
+- 12-15 points: Pass mark
+If you scored less than 12 points, review the theory and retry the exercises. [%csl Gf5,Gh6][%cal g4f5,h4h6] }
+1. Nxf5 { Demolishing Black's central knight. [%cal g4f5] } 1... gxf5 2. Nxh6
+{ 1 point. Removing the dark-squared bishop. [%cal h4h6] } 2... Qg5
+{ Attacking the knight. } ( 2... Kg7 3. Bd2 { Winning decisive material. } ) 3.
+Nxf5 { 1 point. Black resigned. [%cal h6f5] } 3... Qxf5 4. Qxf5 exf5 5. e6+ Kg8
+6. e7 { Winning easily. } 1-0
 
 
 

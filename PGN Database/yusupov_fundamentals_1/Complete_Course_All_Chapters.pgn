@@ -24337,7 +24337,7 @@ g5 { Winning material and securing a winning position. [%csl Gg5][%cal Gg7g5] }
 
 
 
-[Event "Chapter 18: Forced Variations - Passed Pawn Race (Example 1)"]
+[Event "Forced Variations - Example 01"]
 [Site "Analysis"]
 [Date "1930.??.??"]
 [Round "18.01"]
@@ -24347,26 +24347,36 @@ g5 { Winning material and securing a winning position. [%csl Gg5][%cal Gg7g5] }
 [FEN "8/p2p4/8/8/8/k7/5P1P/7K w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "18"]
 [Section "Theory"]
-[Topic "Forced Passed Pawn Race (Example 1)"]
+[Topic "Forced Passed Pawn Race"]
 
-{ White has more dangerous passed pawns and forces a decisive win. } 1. f4
-{ Advancing the passed pawn. } 1... d5 ( 1... Kb4
-{ Black enters the square of the f-pawn. } 2. h4
-{ Launching the second passed pawn. } 2... a5 ( 2... d5 3. h5 ( 3. f5 Kc5 4. h5
-d4 5. Kg2 ( 5. f6 { The more elegant and direct breakthrough. } 5... Kd6 6. h6
-d3 7. f7 Ke7 8. h7 d2 9. f8=Q+
-{ Enticing the king to the 8th rank so the h-pawn promotes with check! } 9...
-Kxf8 10. h8=Q+ { White promotes with decisive check. } ) 5... Kc4 6. Kf2 Kb3 7.
-f6 d3 8. f7 d2 9. f8=Q d1=Q 10. Qf3+ Qxf3+ 11. Kxf3 a5 12. h6 a4 13. h7 a3 14.
-h8=Q a2 15. Qa1 ) 3... d4 ) 3. h5 a4 4. h6 a3 5. h7 a2 6. h8=Q
-{ The queen controls the queening square a1. } ) 2. f5 d4 3. f6 d3 4. f7 d2 5.
-f8=Q+ { White promotes with check and wins easily. } 1-0
+{ Forced Variations: Passed Pawn Race and Breakthrough.
+Position given as a starting diagram.
+
+In tactical calculation, active moves—checks, captures, and direct threats—drastically restrict the opponent's defensive options. When an opponent is compelled to respond to concrete threats, the play assumes a strictly forced character. Here, White has more dangerous passed pawns and forces a decisive win. [%csl Gf4,Gh4][%cal f2f4,h2h4] }
+1. f4 { Advancing the f-pawn and establishing a passed pawn. [%cal f2f4] } 1...
+Kb4 { Black enters the square of the f-pawn. } ( 1... d5 2. f5 d4 3. f6 d3 4.
+f7 d2 5. f8=Q+ { White promotes with check and wins easily. } ) 2. h4
+{ Launching the second passed pawn on the opposite flank. [%cal h2h4] } 2... d5
+{ Black pushes the central passed pawn. } ( 2... a5 3. h5 a4 4. h6 a3 5. h7 a2
+6. h8=Q { The newly promoted queen controls the queening square a1. } ) 3. f5
+{ Pushing the f-pawn forward. [%cal f4f5] } ( 3. h5 { Inaccurate timing. } 3...
+d4 { Black draws. } ) 3... Kc5 { Black king tries to block the f-pawn. } 4. h5
+{ Now the h-pawn advances! [%cal h4h5] } 4... d4
+{ Reaching the critical breakthrough position. } 5. f6
+{ The decisive breakthrough! Direct and elegant. [%cal f5f6] } ( 5. Kg2 Kc4 6.
+Kf2 Kb3 7. f6 d3 8. f7 d2 9. f8=Q d1=Q 10. Qf3+ Qxf3+ 11. Kxf3 a5 12. h6 a4 13.
+h7 a3 14. h8=Q a2 15. Qa1 { Also winning for White, though more protracted. } )
+5... Kd6 6. h6 { Pushing the h-pawn. [%cal h5h6] } 6... d3 7. f7
+{ Pushing the f-pawn to the 7th rank. [%cal f6f7] } 7... Ke7 8. h7
+{ Pushing the h-pawn to the 7th rank. [%cal h6h7] } 8... d2 9. f8=Q+
+{ Enticing the king to f8 so that the h-pawn promotes with check! [%cal f7f8] }
+9... Kxf8 10. h8=Q+
+{ White promotes with check, skewering and winning the game! [%cal h7h8] } 1-0
 
 
 
-[Event "Chapter 18: Forced Variations - Capablanca vs Yates 1924 (Example 2)"]
+[Event "Forced Variations - Example 02"]
 [Site "New York"]
 [Date "1924.??.??"]
 [Round "18.02"]
@@ -24376,20 +24386,26 @@ f8=Q+ { White promotes with check and wins easily. } 1-0
 [FEN "8/3b2kp/4p1p1/pr1n4/N1N4P/1P4P1/1K3P2/3R4 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "18"]
 [Section "Theory"]
-[Topic "Forced Attack on a5-Pawn (Example 2)"]
+[Topic "Forced Attack on a5-Pawn"]
 
-{ Capablanca finds a way to win the a5-pawn by force. } 1. Nc3
-{ Attacking the rook. } 1... Rc5 2. Ne4 { Threatening the rook and fork. } 2...
-Rb5 3. Ra1 ( 3. Ned6 { Even stronger than Ra1. } 3... Rc5 4. Nb7
-{ A decisive double attack on rook and a5. } 4... Rc7 5. Nbxa5
-{ White wins the key pawn. } ) 3... Nb6 4. Nxb6 Rxb6 5. Rxa5 Bc6 1-0
+{ Forced Variations: Attack on the a5-Pawn.
+Position given as a starting diagram.
+
+Active forcing moves constrain the opponent's options. Capablanca finds a forced sequence of knight maneuvers to win the key pawn. [%csl Ga5,Gc3][%cal a4c3] }
+1. Nc3 { Attacking the black rook. [%cal a4c3] } 1... Rc5 2. Ne4
+{ Threatening the rook and forks. [%cal c4e4] } 2... Rb5 3. Ned6
+{ Even stronger than advancing the rook to the a-file. [%cal e4d6] } ( 3. Ra1
+Nb6 4. Nxb6 Rxb6 5. Rxa5 Bc6
+{ White is a pawn up, but the game is still complex. } ) 3... Rc5 4. Nb7
+{ A decisive double attack on rook and a5-pawn. [%cal c3b7] } 4... Rc7 5. Nbxa5
+{ White wins the key pawn with overwhelming positional control. [%cal b7a5] }
+1-0
 
 
 
-[Event "Chapter 18: Forced Variations - Euwe vs Alekhine 1934 (Example 3)"]
-[Site "Zürich"]
+[Event "Forced Variations - Example 03"]
+[Site "Zuerich"]
 [Date "1934.??.??"]
 [Round "18.03"]
 [White "M. Euwe"]
@@ -24398,18 +24414,25 @@ Rb5 3. Ra1 ( 3. Ned6 { Even stronger than Ra1. } 3... Rc5 4. Nb7
 [FEN "r1b2rk1/2p1nppp/pp1q1n2/3p4/3P4/P1NBP3/1PQ1NPPP/R3K2R w KQ - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "18"]
 [Section "Theory"]
-[Topic "Forcing Central Pawn Break (Example 3)"]
+[Topic "Forcing Central Pawn Break"]
 
-{ White could have won a pawn with an energetic central breakthrough. } 1. e4
-{ Threatening the double attack e4-e5. } 1... Qd8 ( 1... Nh5 ) ( 1... dxe4 2.
-Nxe4 Nxe4 3. Bxe4 { Forking the rook on a8 and pawn on h7. } 3... Nd5 4. Bxh7+
-{ White wins a clean pawn. } ) 2. e5 1-0
+{ Forced Variations: Forcing Central Pawn Break.
+Position given as a starting diagram.
+
+White can win a pawn with an energetic central breakthrough, threatening a fork. [%csl Ge4,Gh7][%cal e3e4,d3h7] }
+1. e4 { Threatening the central fork e4-e5. [%cal e3e4] } 1... dxe4
+{ Black captures the pawn. } ( 1... Qd8 2. e5
+{ White pushes forward and wins quickly on h7. } ) ( 1... Nh5
+{ Best practical defense, but White remains better after central liquidation. }
+) 2. Nxe4 { Recapturing with active piece centralization. [%cal c3e4] } 2...
+Nxe4 3. Bxe4 { Forking the a8-rook and the h7-pawn. [%cal d3e4] } 3... Nd5 4.
+Bxh7+
+{ White wins a clean pawn with check and decisive advantage. [%cal e4h7] } 1-0
 
 
 
-[Event "Chapter 18: Forced Variations - Larsen vs Model Game 2003 (Example 4)"]
+[Event "Forced Variations - Example 04"]
 [Site "Copenhagen"]
 [Date "2003.??.??"]
 [Round "18.04"]
@@ -24419,22 +24442,29 @@ Nxe4 Nxe4 3. Bxe4 { Forking the rook on a8 and pawn on h7. } 3... Nd5 4. Bxh7+
 [FEN "3rr1k1/5p1p/1p4p1/8/1Pbp4/5BP1/4PP2/3RR1K1 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "18"]
 [Section "Theory"]
-[Topic "Forced Liquidation to Won Endgame (Example 4)"]
+[Topic "Forced Liquidation to Won Endgame"]
 
-{ Black calculates a precise forcing variation to achieve a won endgame. } 1...
-Kg7 { Prepares the king for subsequent exchanges. } 2. Rd2 d3
-{ Depriving White of counterplay against the d-pawn. } 3. e3
-{ Positionally good for Black. } ( 3. Red1 dxe2 4. Rxd8 Rxd8 ( 4... e1=Q+ 5.
-Rxe1 Rxe1+ 6. Kh2 Rb1 { Black wins a second pawn. } 7. Rd4 b5 8. Bd5 Rxb4 9.
-Bxc4 Rxc4 10. Rd6 h5 11. Rb6 b4 12. Kg2 g5 13. Kh2 h4 14. Kh3 hxg3 15. fxg3 Kf8
-16. Rb5 f6 17. Rb7 Ke8 18. Ra7 b3 19. Rb7 Rc3 20. Kg4 Kd8 21. Kf5 Kc8 22. Rb4
-Rxg3 23. Kxf6 Kd7 24. Ke5 Kc6 25. Rb8 Kc5 { White resigned. } ) 5. Bxe2 ) 0-1
+{ Forced Variations: Forced Liquidation to Won Endgame.
+Position given as a starting diagram.
+
+Black calculates a precise forcing variation to simplify into an easily won endgame. [%csl Gd3,Ge1][%cal d4d3] }
+1... Kg7 { Prepares the king for subsequent exchanges. [%cal g8g7] } 2. Rd2 d3
+{ Depriving White of counterplay against the d-pawn. [%cal d4d3] } 3. Red1
+{ Attacking the d3-pawn. [%cal e1d1] } ( 3. e3
+{ Positionally comfortable for Black. } ) 3... dxe2 { Advancing with capture. }
+4. Rxd8 e1=Q+
+{ Promoting with check forces the complete exchange of heavy pieces! [%cal e2e1] }
+( 4... Rxd8 5. Bxe2 { Less clear for Black. } ) 5. Rxe1 Rxe1+ 6. Kh2 Rb1
+{ Black wins a second pawn and converts effortlessly. [%cal e1b1] } 7. Rd4 b5
+8. Bd5 Rxb4 9. Bxc4 Rxc4 10. Rd6 h5 11. Rb6 b4 12. Kg2 g5 13. Kh2 h4 14. Kh3
+hxg3 15. fxg3 Kf8 16. Rb5 f6 17. Rb7 Ke8 18. Ra7 b3 19. Rb7 Rc3 20. Kg4 Kd8 21.
+Kf5 Kc8 22. Rb4 Rxg3 23. Kxf6 Kd7 24. Ke5 Kc6 25. Rb8 Kc5 { White resigned. }
+0-1
 
 
 
-[Event "Chapter 18: Forced Variations - Hansen vs Model Game 2003 (Example 5)"]
+[Event "Forced Variations - Example 05"]
 [Site "Copenhagen"]
 [Date "2003.??.??"]
 [Round "18.05"]
@@ -24444,19 +24474,25 @@ Rxg3 23. Kxf6 Kd7 24. Ke5 Kc6 25. Rb8 Kc5 { White resigned. } ) 5. Bxe2 ) 0-1
 [FEN "6k1/6p1/1p2q2p/4P3/P2Qp3/1P2r2P/6P1/1KR5 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "18"]
 [Section "Theory"]
-[Topic "Forcing King Hunt & Mating Net (Example 5)"]
+[Topic "Forcing King Hunt and Mating Net"]
 
-{ Black wins by force with energetic attacking moves. } 1... Rxb3+
-{ Shattering White's king position. } 2. Ka1 ( 2. Kc2 Rd3
-{ Attacking the queen and threatening mate on b3. } 3. Qb4 ( 3. Qb2 Qd5
-{ Renewing the threat of ...Rd2+. } 4. Qxb6 ( 4. Qb4 Qa2+ { White resigned. } )
-4... Qa2+ ) 3... Qa2+ 4. Qb2 Rd2+ ) 2... Ra3+ 3. Kb1 Qb3+ 0-1
+{ Forced Variations: Forcing King Hunt and Mating Net.
+Position given as a starting diagram.
+
+In king attacks, every check and intermediate move must be calculated with absolute precision. [%csl Gb3,Gc2][%cal e3b3,e6d5] }
+1... Rxb3+ { Shattering White's king position. [%cal e3b3] } 2. Kc2
+{ King flees to c2. } ( 2. Ka1 Ra3+ 3. Kb1 Qb3+ { Checkmate! } ) 2... Rd3
+{ Attacking the queen and preparing queen infiltration. [%cal b3d3] } 3. Qb2
+{ Retreating the queen. } ( 3. Qb4 Qa2+ 4. Qb2 Rd2+
+{ Winning the white queen. } ) 3... Qd5
+{ Renewing the decisive threats on a2 and d2. [%cal e6d5] } 4. Qb4
+{ White queen attempts to defend. } ( 4. Qxb6 Qa2+ { Decisive mating net. } )
+4... Qa2+ { White resigned in view of the forced mate. [%cal d5a2] } 0-1
 
 
 
-[Event "Chapter 18: Forced Variations - Chaplinsky vs Ustinov 1951 (Example 6)"]
+[Event "Forced Variations - Example 06"]
 [Site "Leningrad"]
 [Date "1951.??.??"]
 [Round "18.06"]
@@ -24466,18 +24502,24 @@ Rxg3 23. Kxf6 Kd7 24. Ke5 Kc6 25. Rb8 Kc5 { White resigned. } ) 5. Bxe2 ) 0-1
 [FEN "1r3k2/2q2b1p/5Qp1/1p2n3/p3P3/8/PPP3PP/1K1R1R2 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "18"]
 [Section "Theory"]
-[Topic "Intermediate Check & Deflection (Example 6)"]
+[Topic "Intermediate Check and Deflection"]
 
-{ White forces the game with an intermediate check and deflection. } 1. Rd5 (
-1. Rd7 { Decisive sacrifice. } 1... Qxd7 2. Qh8+ Ke7 3. Qxe5+ Qe6 4. Qxb8 ( 4.
-Qc7+ { An essential intermediate check. } 4... Qd7 ( 4... Kf8 5. Qxb8+
-{ Black resigned. } ) 5. Rxf7+ ) 4... Qxa2+ 5. Kc1 Qa1+ 6. Kd2 Qxf1 ) 1-0
+{ Forced Variations: Intermediate Check and Deflection.
+Position given as a starting diagram.
+
+White forces the win using an intermediate check that prevents Black from consolidating. [%csl Gd7,Gh8,Gc7][%cal d1d7,f6h8,f6c7] }
+1. Rd7 { Decisive deflection sacrifice! [%cal d1d7] } ( 1. Rd5
+{ Also winning, but less forceful. } ) 1... Qxd7 2. Qh8+
+{ Driving the king into the open. [%cal f6h8] } 2... Ke7 3. Qxe5+
+{ Capturing the knight with check. [%cal h8e5] } 3... Qe6 4. Qc7+
+{ An essential intermediate check! [%cal e5c7] } ( 4. Qxb8 Qxa2+ 5. Kc1 Qa1+ 6.
+Kd2 Qxf1 { Black escapes and wins. } ) 4... Kf8 ( 4... Qd7 5. Rxf7+
+{ Winning easily. } ) 5. Qxb8+ { Black resigned. [%cal c7b8] } 1-0
 
 
 
-[Event "Chapter 18: Forced Variations - Bogoljubow vs Spielmann 1927 (Example 7)"]
+[Event "Forced Variations - Example 07"]
 [Site "Magdeburg"]
 [Date "1927.??.??"]
 [Round "18.07"]
@@ -24487,40 +24529,51 @@ Qc7+ { An essential intermediate check. } 4... Qd7 ( 4... Kf8 5. Qxb8+
 [FEN "5r1k/pp4pp/5r2/2b5/3qp3/1B4Q1/P3RPPP/5RK1 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "18"]
 [Section "Theory"]
-[Topic "Decisive Forcing Rook Sacrifice (Example 7)"]
+[Topic "Decisive Forcing Rook Sacrifice"]
 
-{ Black finds a forced win on the f2-square. } 1... Rxf2
-{ Striking at the pinned point. } 2. Rfxf2 ( 2. Rexf2 Rxf2 3. Qb8+ ( 3. Rxf2
-Qa1+ ) ( 3. Qxf2 Qe5 { Pinning and winning the queen. } ) 3... Rf8+ ) 2... Qa1+
-0-1
+{ Forced Variations: Decisive Forcing Rook Sacrifice.
+Position given as a starting diagram.
+
+Black finds a forced win on the f2-square by sequentially stripping White's defensive rooks. [%csl Gf2,Ge5][%cal f6f2,d4e5] }
+1... Rxf2 { Striking at the pinned point f2. [%cal f6f2] } 2. Rexf2
+{ Recapturing with the e2-rook. } ( 2. Rfxf2 Qa1+ { Winning White's queen. } )
+2... Rxf2 { Sacrificing the second rook! [%cal f8f2] } 3. Qxf2
+{ White captures with the queen. } ( 3. Qb8+ Rf8+ { Black is winning. } ) ( 3.
+Rxf2 Qa1+ { Winning the queen. } ) 3... Qe5
+{ Pinning and winning the white queen. [%cal d4e5,e5f2] } 0-1
 
 
 
-[Event "Chapter 18: Forced Variations - Spielmann vs Grünfeld 1929 (Example 8)"]
+[Event "Forced Variations - Example 08"]
 [Site "Karlsbad"]
 [Date "1929.??.??"]
 [Round "18.08"]
 [White "R. Spielmann"]
-[Black "E. Grünfeld"]
+[Black "E. Gruenfeld"]
 [Result "1-0"]
 [FEN "r4rk1/1q3ppp/p1b1p1n1/1p6/3BP2P/1BP1Q1P1/P4P2/R2R2K1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "18"]
 [Section "Theory"]
-[Topic "Pawn Storm & Decisive Bishop Sacrifice (Example 8)"]
+[Topic "Pawn Storm and Decisive Bishop Sacrifice"]
 
-{ White attacks forcefully and wins the game. } 1. h5 { Driving the defender. }
-1... e5 ( 1... Ne7 2. Qg5 ( 2. Bxg7 { Demolishing Black's king shelter. } 2...
-Kxg7 3. Qg5+ Ng6 4. h6+
-{ Black has no defense against Qf6 followed by mate on g7. } ) 2... f6 3. Bxe6+
-Kh8 4. h6 ) 2. hxg6 exd4 3. gxf7+ Kh8 4. Rxd4 1-0
+{ Forced Variations: Pawn Storm and Decisive Bishop Sacrifice.
+Position given as a starting diagram.
+
+White attacks forcefully with a pawn thrust followed by a piece sacrifice that demolishes Black's king. [%csl Gh5,Gg7][%cal h4h5,d4g7] }
+1. h5 { Driving the defensive knight. [%cal h4h5] } 1... Ne7
+{ Knight retreats. } ( 1... e5 2. hxg6 exd4 3. gxf7+ Kh8 4. Rxd4
+{ White wins two pawns with crushing attack. } ) 2. Bxg7
+{ Demolishing Black's king shelter. [%cal d4g7] } ( 2. Qg5 f6 3. Bxe6+ Kh8 4.
+h6 { Also completely winning. } ) 2... Kxg7 3. Qg5+
+{ Checking along the g-file. [%cal e3g5] } 3... Ng6 4. h6+
+{ Black has no defense against the queen infiltration followed by mate on g7. [%cal h5h6] }
+1-0
 
 
 
-[Event "Chapter 18: Exercise 18-1"]
+[Event "Forced Variations - Exercise 01"]
 [Site "Marienbad"]
 [Date "1925.??.??"]
 [Round "18.10"]
@@ -24530,17 +24583,22 @@ Kh8 4. h6 ) 2. hxg6 exd4 3. gxf7+ Kh8 4. Rxd4 1-0
 [FEN "5rk1/1b3p1p/pp3p2/3n1N2/1P6/P1qB1PP1/3Q3P/4R1K1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "18"]
-[Section "Exercises"]
-[Topic "Exercise 18-1 [*]"]
+[Section "Book Exercises"]
+[Topic "Exercise 18-01 [*]"]
 
-{ White to move and win [*]. 1 point. } 1. Qh6 Qxe1+ 2. Kg2 ( 2. Bf1
-{ 1 point. Safe retreat shutting down all checks. } 2... Qe3+ ( 2... Re8 3.
-Qg7# { Checkmate! } ) 3. Nxe3 ) 2... Ne3+ 3. Kh3 1-0
+{ Exercise 18-01 (1 Star / 1 Point)
+Position given as a starting diagram.
+
+White to move and win. 1 point. [%csl Gh6,Gg7][%cal d2h6] }
+1. Qh6 { Threatening mate on g7. [%cal d2h6] } 1... Qxe1+ 2. Bf1
+{ 1 point. Safe retreat shutting down all checks. [%cal d3f1] } ( 2. Kg2 Ne3+
+3. Kh3 { Also winning, but retreating the bishop is much cleaner. } ) 2... Re8
+{ Black attempts to defend. } ( 2... Qe3+ 3. Nxe3 { White wins easily. } ) 3.
+Qg7# { Checkmate! [%csl Rg7] } 1-0
 
 
 
-[Event "Chapter 18: Exercise 18-2"]
+[Event "Forced Variations - Exercise 02"]
 [Site "Vienna"]
 [Date "1929.??.??"]
 [Round "18.11"]
@@ -24550,39 +24608,47 @@ Qg7# { Checkmate! } ) 3. Nxe3 ) 2... Ne3+ 3. Kh3 1-0
 [FEN "2r1nrk1/p4p1p/1p2p1pQ/nPqbRN2/8/P2B4/1BP2PPP/6K1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "18"]
-[Section "Exercises"]
-[Topic "Exercise 18-2 [**]"]
+[Section "Book Exercises"]
+[Topic "Exercise 18-02 [**]"]
 
-{ White to move and win [**]. Maximum 2 points. } 1. Ne7+
-{ Forcing check to deflect. } 1... Qxe7 2. Rh5 ( 2. Qxh7+
-{ 1 point. Queen sacrifice. } 2... Kxh7 3. Rh5+ Kg8 4. Rh8#
-{ 1 point. Checkmate! } ) 2... f5 1-0
+{ Exercise 18-02 (2 Stars / 2 Points)
+Position given as a starting diagram.
+
+White to move and win. Maximum 2 points. [%csl Ge7,Gh7][%cal f5e7,h6h7] }
+1. Ne7+ { Forcing check to deflect the defender. [%cal f5e7] } 1... Qxe7 2.
+Qxh7+ { 1 point. Queen sacrifice to open the h-file. [%cal h6h7] } ( 2. Rh5 f5
+{ Refutes White's attack. } ) 2... Kxh7 3. Rh5+
+{ Checking along the opened file. [%cal e5h5] } 3... Kg8 4. Rh8#
+{ 1 point. Checkmate! [%csl Rh8] } 1-0
 
 
 
-[Event "Chapter 18: Exercise 18-3"]
-[Site "Quality Chess"]
+[Event "Forced Variations - Exercise 03"]
+[Site "Analysis"]
 [Date "2008.??.??"]
 [Round "18.12"]
 [White "Paul Morphy"]
-[Black "Exercise 18-3"]
+[Black "Exercise 18-03"]
 [Result "1-0"]
 [FEN "1k1q1Q1r/1pp1n1pp/1P6/4p3/3p4/7P/6P1/R4RK1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "18"]
-[Section "Exercises"]
-[Topic "Exercise 18-3 [***]"]
+[Section "Book Exercises"]
+[Topic "Exercise 18-03 [***]"]
 
-{ White to move and win [***]. Maximum 3 points. } 1. bxc7+ ( 1. Ra8+
-{ 2 points. Brilliant clearance sacrifice. } 1... Kxa8 2. Qxd8+ ( 2. bxc7
-{ 1 point. Decisive pawn fork. } 2... Qxf8 3. Ra1# { Checkmate! } ) 2... Rxd8
-3. bxc7 Rd6 ) 1... Kxc7 2. Qxg7 1-0
+{ Exercise 18-03 (3 Stars / 3 Points)
+Position given as a starting diagram.
+
+White to move and win. Maximum 3 points. [%csl Ga8,Gc7][%cal a1a8,b6c7] }
+1. Ra8+ { 2 points. Brilliant clearance sacrifice. [%cal a1a8] } ( 1. bxc7+
+{ Alternative move order (scores 1 point). } 1... Kxc7 2. Qxg7
+{ Winning, but less forceful. } ) 1... Kxa8 2. bxc7
+{ 1 point. Decisive pawn fork. [%cal b6c7] } ( 2. Qxd8+ Rxd8 3. bxc7 Rd6
+{ Draw. } ) 2... Qxf8 3. Ra1# { Checkmate! [%csl Ra8] } 1-0
 
 
 
-[Event "Chapter 18: Exercise 18-4"]
+[Event "Forced Variations - Exercise 04"]
 [Site "Havana"]
 [Date "1892.??.??"]
 [Round "18.13"]
@@ -24592,17 +24658,22 @@ Qg7# { Checkmate! } ) 3. Nxe3 ) 2... Ne3+ 3. Kh3 1-0
 [FEN "4rr2/1ppb2k1/2q3p1/p7/3n4/1BP1B3/PP3PP1/2K4Q w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "18"]
-[Section "Exercises"]
-[Topic "Exercise 18-4 [**]"]
+[Section "Book Exercises"]
+[Topic "Exercise 18-04 [**]"]
 
-{ White to move and win [**]. Maximum 2 points. } 1. Qh6+ ( 1. Bh6+
-{ 1 point. } 1... Kh7 ( 1... Kf6 2. Qh4+ Ke5 3. Qxd4+ { 1 point. } 3... Kf5 4.
-Qf4# { Checkmate! } ) 2. Bxf8+ { Checkmate! } ) 1... Kf6 2. Qh4+ 1-0
+{ Exercise 18-04 (2 Stars / 2 Points)
+Position given as a starting diagram.
+
+White to move and win. Maximum 2 points. [%csl Gh6,Gh4][%cal e3h6,h1h4] }
+1. Bh6+ { 1 point. Forcing the king forward. [%cal e3h6] } ( 1. Qh6+ Kf6 2.
+Qh4+ { Also winning. } ) 1... Kf6 ( 1... Kh7 2. Bxf8+ { Checkmate! } ) 2. Qh4+
+{ Checking the exposed king. [%cal h1h4] } 2... Ke5 3. Qxd4+
+{ 1 point. Decisive capture. [%cal h4d4] } 3... Kf5 4. Qf4#
+{ Checkmate! [%csl Rf4] } 1-0
 
 
 
-[Event "Chapter 18: Exercise 18-5"]
+[Event "Forced Variations - Exercise 05"]
 [Site "Hastings"]
 [Date "1965.??.??"]
 [Round "18.14"]
@@ -24612,17 +24683,21 @@ Qf4# { Checkmate! } ) 2. Bxf8+ { Checkmate! } ) 1... Kf6 2. Qh4+ 1-0
 [FEN "r3r1kb/5p1p/p1q3pB/1p1bP3/4N2Q/5N1P/PP3PP1/3R2K1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "18"]
-[Section "Exercises"]
-[Topic "Exercise 18-5 [*]"]
+[Section "Book Exercises"]
+[Topic "Exercise 18-05 [*]"]
 
-{ White to move and win [*]. 1 point. } 1. Rxd5
-{ 1 point. Eliminating the key defender; Black resigned. } 1... Qxd5 2. Nf6+
-Bxf6 3. Qxf6 Qd1+ 4. Kh2 { Mate on g7 cannot be prevented. } 1-0
+{ Exercise 18-05 (1 Star / 1 Point)
+Position given as a starting diagram.
+
+White to move and win. 1 point. [%csl Gd5,Gf6][%cal d1d5,e4f6] }
+1. Rxd5 { 1 point. Eliminating the key defender; Black resigned. [%cal d1d5] }
+1... Qxd5 2. Nf6+ { Knight fork check. [%cal e4f6] } 2... Bxf6 3. Qxf6
+{ Recapturing with mate threat on g7. [%cal h4f6] } 3... Qd1+ 4. Kh2
+{ Mate on g7 cannot be prevented. [%csl Rg7] } 1-0
 
 
 
-[Event "Chapter 18: Exercise 18-6"]
+[Event "Forced Variations - Exercise 06"]
 [Site "Warsaw"]
 [Date "1882.??.??"]
 [Round "18.15"]
@@ -24632,17 +24707,24 @@ Bxf6 3. Qxf6 Qd1+ 4. Kh2 { Mate on g7 cannot be prevented. } 1-0
 [FEN "r5k1/pppb1rpp/3p4/3P3q/3QN3/5P2/PB3P1P/R5RK b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "18"]
-[Section "Exercises"]
-[Topic "Exercise 18-6 [*]"]
+[Section "Book Exercises"]
+[Topic "Exercise 18-06 [*]"]
 
-{ Black to move and win [*]. 1 point. } 1... Qxf3+ 2. Rg2 Bh3 3. Rg1 Re8
-{ 1 point. } 4. Ng3 ( 4. Qe3 Bxg2+ 5. Rxg2 Qxe4 ) ( 4. Qc3 Bxg2+ 5. Rxg2 Rxe4
-{ Black wins decisive material. } ) 4... Bxg2+ 5. Rxg2 Re1+ 0-1
+{ Exercise 18-06 (1 Star / 1 Point)
+Position given as a starting diagram.
+
+Black to move and win. 1 point. [%csl Gf3,Gh3,Ge8][%cal h5f3,d7h3] }
+1... Qxf3+ { Queen sacrifice check. [%cal h5f3] } 2. Rg2 Bh3
+{ Pinning and attacking the rook. [%cal d7h3] } 3. Rg1 Re8
+{ 1 point. Bringing the last piece into the attack. [%cal a8e8] } 4. Qc3
+{ Attempting to defend. } ( 4. Ng3 Bxg2+ 5. Rxg2 Re1+
+{ Winning decisive material. } ) ( 4. Qe3 Bxg2+ 5. Rxg2 Qxe4
+{ Black wins easily. } ) 4... Bxg2+ 5. Rxg2 Rxe4
+{ Black wins decisive material. [%cal e8e4] } 0-1
 
 
 
-[Event "Chapter 18: Exercise 18-7"]
+[Event "Forced Variations - Exercise 07"]
 [Site "Berlin"]
 [Date "1951.??.??"]
 [Round "18.16"]
@@ -24652,59 +24734,71 @@ Bxf6 3. Qxf6 Qd1+ 4. Kh2 { Mate on g7 cannot be prevented. } 1-0
 [FEN "1q4r1/p5pk/1p2r2p/3pNp1P/P2P4/1P4Q1/2P5/K5R1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "18"]
-[Section "Exercises"]
-[Topic "Exercise 18-7 [*]"]
+[Section "Book Exercises"]
+[Topic "Exercise 18-07 [*]"]
 
-{ White to move and win [*]. 1 point. } 1. Qg6+ { Queen sacrifice. } 1... Rxg6
-2. hxg6+ Kh8 3. Nf7# { 1 point. Checkmate! } 1-0
+{ Exercise 18-07 (1 Star / 1 Point)
+Position given as a starting diagram.
+
+White to move and win. 1 point. [%csl Gg6,Gf7][%cal g3g6,e5f7] }
+1. Qg6+ { Queen sacrifice check. [%cal g3g6] } 1... Rxg6 2. hxg6+
+{ Recapturing with check. [%cal h5g6] } 2... Kh8 3. Nf7#
+{ 1 point. Checkmate! [%csl Rf7] } 1-0
 
 
 
-[Event "Chapter 18: Exercise 18-8"]
-[Site "Quality Chess"]
+[Event "Forced Variations - Exercise 08"]
+[Site "Analysis"]
 [Date "1904.??.??"]
 [Round "18.17"]
 [White "H. Rinck"]
-[Black "Exercise 18-8"]
+[Black "Exercise 18-08"]
 [Result "1/2-1/2"]
 [FEN "8/5k2/4N3/8/8/2p2p1p/7P/7K w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "18"]
-[Section "Exercises"]
-[Topic "Exercise 18-8 [***]"]
+[Section "Book Exercises"]
+[Topic "Exercise 18-08 [***]"]
 
-{ White to move and draw [***]. Maximum 3 points. } 1. Ng5+ { 1 point. } 1...
-Kf6 2. Ne4+ ( 2. Nxf3 { 1 point. } 2... c2 3. Ng1
-{ 1 point. White stops the pawn via Ne2 if Black does not promote. } 3... c1=Q
-{ Stalemate. } ) 2... Ke5 3. Nxc3 f2 1/2-1/2
+{ Exercise 18-08 (3 Stars / 3 Points)
+Position given as a starting diagram.
+
+White to move and draw. Maximum 3 points. [%csl Gg5,Gf3,Gg1][%cal e6g5,g5f3,f3g1] }
+1. Ng5+ { 1 point. Checking the king. [%cal e6g5] } 1... Kf6 2. Nxf3
+{ 1 point. Eliminating the f3-pawn. [%cal g5f3] } ( 2. Ne4+ Ke5 3. Nxc3 f2
+{ Black wins easily. } ) 2... c2 3. Ng1
+{ 1 point. White stops the pawn with the knight if Black does not promote. [%cal f3g1] }
+3... c1=Q { Stalemate! White has no legal moves. [%csl Rh1] } 1/2-1/2
 
 
 
-[Event "Chapter 18: Exercise 18-9"]
-[Site "Quality Chess"]
+[Event "Forced Variations - Exercise 09"]
+[Site "Analysis"]
 [Date "1927.??.??"]
 [Round "18.18"]
 [White "A. Selesniev"]
-[Black "Exercise 18-9"]
+[Black "Exercise 18-09"]
 [Result "1-0"]
 [FEN "8/8/8/p2Pkp2/2K5/8/8/8 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "18"]
-[Section "Exercises"]
-[Topic "Exercise 18-9 [***]"]
+[Section "Book Exercises"]
+[Topic "Exercise 18-09 [***]"]
 
-{ White to move and win [***]. Maximum 3 points. } 1. Kc5 { 1 point. } 1... a4
-( 1... f4 2. d6 Ke6 ( 2... f3 3. d7 f2 4. d8=Q f1=Q 5. Qe8+ Kf4 6. Qf8+
-{ 1 point. Skewering the king and queen. } ) 3. Kc6 f3 4. d7 f2 5. d8=Q f1=Q 6.
-Qe8+ Kf6 7. Qf8+ ) 2. d6 Ke6 3. Kc6 a3 4. d7 a2 5. d8=Q a1=Q 6. Qe8+ Kf6 7.
-Qh8+ 1-0
+{ Exercise 18-09 (3 Stars / 3 Points)
+Position given as a starting diagram.
+
+White to move and win. Maximum 3 points. [%csl Gc5,Gd6,Gf8][%cal c4c5,d5d6,e8f8] }
+1. Kc5 { 1 point. King steps into active square. [%cal c4c5] } 1... f4
+{ Pushing the f-pawn. } ( 1... a4 2. d6 Ke6 3. Kc6 a3 4. d7 a2 5. d8=Q a1=Q 6.
+Qe8+ Kf6 7. Qh8+ { Skewering the king and queen. } ) 2. d6
+{ Pushing the passed pawn. [%cal d5d6] } 2... f3 ( 2... Ke6 3. Kc6 f3 4. d7 f2
+5. d8=Q f1=Q 6. Qe8+ Kf6 7. Qf8+ { Winning the queen. } ) 3. d7 f2 4. d8=Q f1=Q
+5. Qe8+ Kf4 6. Qf8+ { 1 point. Skewering the king and queen. [%cal e8f8] } 1-0
 
 
 
-[Event "Chapter 18: Exercise 18-10"]
+[Event "Forced Variations - Exercise 10"]
 [Site "Prague"]
 [Date "1962.??.??"]
 [Round "18.19"]
@@ -24714,17 +24808,20 @@ Qh8+ 1-0
 [FEN "r1b1Q3/1p4pk/p3pr1p/8/P3pPB1/2b4R/1qP4P/6RK w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "18"]
-[Section "Exercises"]
+[Section "Book Exercises"]
 [Topic "Exercise 18-10 [**]"]
 
-{ White to move and win [**]. Maximum 2 points. } 1. Bf5+ Rxf5 ( 1... exf5 2.
-Rxg7+ Kxg7 3. Rg3+ Rg6 4. Rxg6+ Kh7 5. Qg8# { 1 point. Checkmate! } ) 2. Rxh6+
-Kxh6 ( 2... gxh6 3. Qg8# ) 3. Qg6# 1-0
+{ Exercise 18-10 (2 Stars / 2 Points)
+Position given as a starting diagram.
+
+White to move and win. Maximum 2 points. [%csl Gf5,Gg7][%cal g4f5,g1g7] }
+1. Bf5+ { Discovered attack check. [%cal g4f5] } 1... exf5 ( 1... Rxf5 2. Rxh6+
+Kxh6 ( 2... gxh6 3. Qg8# { Checkmate! } ) 3. Qg6# { Checkmate! } ) 2. Rxg7+
+Kxg7 3. Rg3+ Rg6 4. Rxg6+ Kh7 5. Qg8# { 1 point. Checkmate! [%csl Rg8] } 1-0
 
 
 
-[Event "Chapter 18: Exercise 18-11"]
+[Event "Forced Variations - Exercise 11"]
 [Site "Budapest"]
 [Date "1957.??.??"]
 [Round "18.20"]
@@ -24734,37 +24831,53 @@ Kxh6 ( 2... gxh6 3. Qg8# ) 3. Qg6# 1-0
 [FEN "7k/1p3p2/1p4pp/r3P3/PQ4P1/3B1b1K/1P5P/6q1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "18"]
-[Section "Exercises"]
+[Section "Book Exercises"]
 [Topic "Exercise 18-11 [**]"]
 
-{ White to move and win [**]. Maximum 2 points. } 1. Qf8+ Kh7 2. Bxg6+ ( 2.
-Qxf7+ { 1 point. } 2... Kh8 3. Qf8+ Kh7 4. Bxg6+ Kxg6 5. Qg8#
-{ 1 point. Checkmate! } ) 2... fxg6 1-0
+{ Exercise 18-11 (2 Stars / 2 Points)
+Position given as a starting diagram.
+
+White to move and win. Maximum 2 points. [%csl Gf8,Gf7][%cal b4f8,f8f7] }
+1. Qf8+ { Forcing check. [%cal b4f8] } 1... Kh7 2. Qxf7+
+{ 1 point. Eliminating the f7-pawn with check. [%cal f8f7] } ( 2. Bxg6+ fxg6
+{ Draw. } ) 2... Kh8 3. Qf8+ Kh7 4. Bxg6+ Kxg6 5. Qg8#
+{ 1 point. Checkmate! [%csl Rg8] } 1-0
 
 
 
-[Event "Chapter 18: Exercise 18-12"]
+[Event "Forced Variations - Exercise 12"]
 [Site "Moscow"]
 [Date "1980.??.??"]
 [Round "18.21"]
-[White "A. Yusupov"]
+[White "White"]
 [Black "A. Suetin"]
 [Result "1-0"]
 [FEN "1n1r1r1k/4qp1p/p3p1pb/2p1Pn2/2P3NN/2B3P1/P1Q2PBP/4R1K1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "18"]
-[Section "Exercises"]
+[Section "Book Exercises"]
 [Topic "Exercise 18-12 [**]"]
 
-{ White to move and win [**]. Maximum 2 points. } 1. Nxf5 gxf5 2. Nxh6
-{ 1 point. } 2... Kg7 ( 2... Qg5 3. Nxf5 { 1 point. Black resigned. } 3... Qxf5
-4. Qxf5 exf5 5. e6+ Kg8 6. e7 ) 3. Bd2 1-0
+{ Exercise 18-12 (2 Stars / 2 Points)
+Position given as a starting diagram.
+
+White to move and win. Maximum 2 points.
+
+Scoring Guide:
+Maximum score: 23 points.
+- 20-23 points: Excellent
+- 16-19 points: Good
+- 12-15 points: Pass mark
+If you scored less than 12 points, review the theory and retry the exercises. [%csl Gf5,Gh6][%cal g4f5,h4h6] }
+1. Nxf5 { Demolishing Black's central knight. [%cal g4f5] } 1... gxf5 2. Nxh6
+{ 1 point. Removing the dark-squared bishop. [%cal h4h6] } 2... Qg5
+{ Attacking the knight. } ( 2... Kg7 3. Bd2 { Winning decisive material. } ) 3.
+Nxf5 { 1 point. Black resigned. [%cal h6f5] } 3... Qxf5 4. Qxf5 exf5 5. e6+ Kg8
+6. e7 { Winning easily. } 1-0
 
 
 
-[Event "Chapter 18: Forced Variations - Lichess Exercise 01"]
+[Event "Forced Variations - Practice 01"]
 [Site "https://lichess.org/training/01Ie5"]
 [Date "2026.10.11"]
 [Round "18.51"]
@@ -24774,20 +24887,20 @@ Qxf7+ { 1 point. } 2... Kh8 3. Qf8+ Kh7 4. Bxg6+ Kxg6 5. Qg8#
 [FEN "8/3R3p/6pk/5p2/5PP1/7P/rr1B1K2/8 w - - 1 47"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "18"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01Ie5"]
 [PuzzleRating "877"]
 [Difficulty "★"]
 [Themes "deflection endgame mate mateIn2 short"]
 
-{ Lichess Tactical Exercise #1
+{ PRACTICE EXERCISE #01
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 01Ie5
 Difficulty Rating: 877 (★)
 Themes: deflection endgame mate mateIn2 short
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gg4,Gg5,Rh6][%cal Gg4g5] }
 47. g5+ { Forcing check! [%csl Gg5][%cal Gg4g5] } 47... Kh5
 { [%csl Gh5][%cal Gh6h5] } 48. Rxh7#
@@ -24795,7 +24908,7 @@ Objective: Find the forced tactical sequence! [%csl Gg4,Gg5,Rh6][%cal Gg4g5] }
 
 
 
-[Event "Chapter 18: Forced Variations - Lichess Exercise 02"]
+[Event "Forced Variations - Practice 02"]
 [Site "https://lichess.org/training/01LlS"]
 [Date "2026.10.11"]
 [Round "18.52"]
@@ -24805,20 +24918,20 @@ Objective: Find the forced tactical sequence! [%csl Gg4,Gg5,Rh6][%cal Gg4g5] }
 [FEN "4rrk1/ppp1qpp1/7p/6N1/4N1P1/b2Q3P/P4P2/1R4K1 w - - 0 25"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "18"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01LlS"]
 [PuzzleRating "920"]
 [Difficulty "★"]
 [Themes "clearance kingsideAttack mate mateIn2 middlegame sacrifice short"]
 
-{ Lichess Tactical Exercise #2
+{ PRACTICE EXERCISE #02
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 01LlS
 Difficulty Rating: 920 (★)
 Themes: clearance kingsideAttack mate mateIn2 middlegame sacrifice short
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Ge4,Gf6,Rg8][%cal Ge4f6] }
 25. Nf6+ { Forcing check! [%csl Gf6][%cal Ge4f6] } 25... gxf6
 { [%csl Gf6][%cal Gg7f6] } 26. Qh7#
@@ -24826,7 +24939,7 @@ Objective: Find the forced tactical sequence! [%csl Ge4,Gf6,Rg8][%cal Ge4f6] }
 
 
 
-[Event "Chapter 18: Forced Variations - Lichess Exercise 03"]
+[Event "Forced Variations - Practice 03"]
 [Site "https://lichess.org/training/002Mm"]
 [Date "2026.10.11"]
 [Round "18.53"]
@@ -24836,20 +24949,20 @@ Objective: Find the forced tactical sequence! [%csl Ge4,Gf6,Rg8][%cal Ge4f6] }
 [FEN "rn1qrk2/ppp3pQ/3p1pP1/3Pp3/2P1P3/8/PP3PP1/R1B1K3 w Q - 3 17"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "18"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "002Mm"]
 [PuzzleRating "921"]
 [Difficulty "★"]
 [Themes "deflection mate mateIn2 middlegame short"]
 
-{ Lichess Tactical Exercise #3
+{ PRACTICE EXERCISE #03
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 002Mm
 Difficulty Rating: 921 (★)
 Themes: deflection mate mateIn2 middlegame short
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gh7,Gh8,Rf8][%cal Gh7h8] }
 17. Qh8+ { Forcing check! [%csl Gh8][%cal Gh7h8] } 17... Ke7
 { [%csl Ge7][%cal Gf8e7] } 18. Qxg7#
@@ -24857,7 +24970,7 @@ Objective: Find the forced tactical sequence! [%csl Gh7,Gh8,Rf8][%cal Gh7h8] }
 
 
 
-[Event "Chapter 18: Forced Variations - Lichess Exercise 04"]
+[Event "Forced Variations - Practice 04"]
 [Site "https://lichess.org/training/00Htd"]
 [Date "2026.10.11"]
 [Round "18.54"]
@@ -24867,20 +24980,20 @@ Objective: Find the forced tactical sequence! [%csl Gh7,Gh8,Rf8][%cal Gh7h8] }
 [FEN "rnbqk2r/1p3ppp/p4b2/2PQ4/8/2N2N2/PP2PPPP/R3KB1R b KQkq - 0 9"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "18"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00Htd"]
 [PuzzleRating "968"]
 [Difficulty "★"]
 [Themes "crushing intermezzo opening short"]
 
-{ Lichess Tactical Exercise #4
+{ PRACTICE EXERCISE #04
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 00Htd
 Difficulty Rating: 968 (★)
 Themes: crushing intermezzo opening short
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gf6,Gc3][%cal Gf6c3] }
 9... Bxc3+ { Forcing check! [%csl Gc3][%cal Gf6c3] } 10. bxc3
 { [%csl Gc3][%cal Gb2c3] } 10... Qxd5
@@ -24888,7 +25001,7 @@ Objective: Find the forced tactical sequence! [%csl Gf6,Gc3][%cal Gf6c3] }
 
 
 
-[Event "Chapter 18: Forced Variations - Lichess Exercise 05"]
+[Event "Forced Variations - Practice 05"]
 [Site "https://lichess.org/training/02rcU"]
 [Date "2026.10.11"]
 [Round "18.55"]
@@ -24898,20 +25011,20 @@ Objective: Find the forced tactical sequence! [%csl Gf6,Gc3][%cal Gf6c3] }
 [FEN "rn1B1rk1/3b1pbp/p2p2p1/1pp5/3Pn3/5N1P/PPBQNPP1/R3K2R b KQ - 0 15"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "18"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "02rcU"]
 [PuzzleRating "1033"]
 [Difficulty "★"]
 [Themes "advantage intermezzo middlegame short"]
 
-{ Lichess Tactical Exercise #5
+{ PRACTICE EXERCISE #05
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 02rcU
 Difficulty Rating: 1033 (★)
 Themes: advantage intermezzo middlegame short
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Ge4,Gd2][%cal Ge4d2] }
 15... Nxd2 { [%csl Gd2][%cal Ge4d2] } 16. Nxd2 { [%csl Gd2][%cal Gf3d2] } 16...
 Rxd8
@@ -24919,7 +25032,7 @@ Rxd8
 
 
 
-[Event "Chapter 18: Forced Variations - Lichess Exercise 06"]
+[Event "Forced Variations - Practice 06"]
 [Site "https://lichess.org/training/01l01"]
 [Date "2026.10.11"]
 [Round "18.56"]
@@ -24929,20 +25042,20 @@ Rxd8
 [FEN "2k5/1pp2pp1/4pnp1/2q4r/1p6/2r2PQP/B5P1/R2R3K w - - 4 29"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "18"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01l01"]
 [PuzzleRating "1044"]
 [Difficulty "★"]
 [Themes "clearance mate mateIn2 middlegame queensideAttack sacrifice short"]
 
-{ Lichess Tactical Exercise #6
+{ PRACTICE EXERCISE #06
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 01l01
 Difficulty Rating: 1044 (★)
 Themes: clearance mate mateIn2 middlegame queensideAttack sacrifice short
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Ga2,Ge6,Rc8][%cal Ga2e6] }
 29. Bxe6+ { Forcing check! [%csl Ge6][%cal Ga2e6] } 29... fxe6
 { [%csl Ge6][%cal Gf7e6] } 30. Ra8#
@@ -24950,7 +25063,7 @@ Objective: Find the forced tactical sequence! [%csl Ga2,Ge6,Rc8][%cal Ga2e6] }
 
 
 
-[Event "Chapter 18: Forced Variations - Lichess Exercise 07"]
+[Event "Forced Variations - Practice 07"]
 [Site "https://lichess.org/training/02TAY"]
 [Date "2026.10.11"]
 [Round "18.57"]
@@ -24960,20 +25073,20 @@ Objective: Find the forced tactical sequence! [%csl Ga2,Ge6,Rc8][%cal Ga2e6] }
 [FEN "4r1k1/5pp1/pp5p/2nRB3/8/2P2P2/PP3KPP/8 b - - 1 30"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "18"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "02TAY"]
 [PuzzleRating "1197"]
 [Difficulty "★★"]
 [Themes "advantage attraction endgame fork long sacrifice"]
 
-{ Lichess Tactical Exercise #7
+{ PRACTICE EXERCISE #07
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 02TAY
 Difficulty Rating: 1197 (★★)
 Themes: advantage attraction endgame fork long sacrifice
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Ge8,Ge5,Rd5][%cal Ge8e5,Re5d5] }
 30... Rxe5 { [%csl Ge5][%cal Ge8e5] } 31. Rxe5 { [%csl Ge5][%cal Gd5e5] } 31...
 Nd3+ { Forcing check! [%csl Gd3][%cal Gc5d3] } 32. Ke3
@@ -24982,7 +25095,7 @@ Nd3+ { Forcing check! [%csl Gd3][%cal Gc5d3] } 32. Ke3
 
 
 
-[Event "Chapter 18: Forced Variations - Lichess Exercise 08"]
+[Event "Forced Variations - Practice 08"]
 [Site "https://lichess.org/training/01IX7"]
 [Date "2026.10.11"]
 [Round "18.58"]
@@ -24992,20 +25105,20 @@ Nd3+ { Forcing check! [%csl Gd3][%cal Gc5d3] } 32. Ke3
 [FEN "1k2r3/1p3ppp/3p4/2n5/1rPN4/1P3P2/P5PP/2KRR3 b - - 2 23"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "18"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01IX7"]
 [PuzzleRating "1341"]
 [Difficulty "★★"]
 [Themes "advantage attraction endgame exposedKing fork long"]
 
-{ Lichess Tactical Exercise #8
+{ PRACTICE EXERCISE #08
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 01IX7
 Difficulty Rating: 1341 (★★)
 Themes: advantage attraction endgame exposedKing fork long
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Ge8,Ge1,Rd1][%cal Ge8e1,Re1d1] }
 23... Rxe1 { [%csl Ge1][%cal Ge8e1] } 24. Rxe1 { [%csl Ge1][%cal Gd1e1] } 24...
 Nd3+ { Forcing check! [%csl Gd3][%cal Gc5d3] } 25. Kd2
@@ -25014,7 +25127,7 @@ Nd3+ { Forcing check! [%csl Gd3][%cal Gc5d3] } 25. Kd2
 
 
 
-[Event "Chapter 18: Forced Variations - Lichess Exercise 09"]
+[Event "Forced Variations - Practice 09"]
 [Site "https://lichess.org/training/00u0R"]
 [Date "2026.10.11"]
 [Round "18.59"]
@@ -25024,20 +25137,20 @@ Nd3+ { Forcing check! [%csl Gd3][%cal Gc5d3] } 25. Kd2
 [FEN "3r2k1/1p2R3/7p/P4rpB/8/2n3P1/1q4PP/3R2K1 w - - 2 33"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "18"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00u0R"]
 [PuzzleRating "1399"]
 [Difficulty "★★"]
 [Themes "advantage deflection exposedKing hangingPiece long middlegame"]
 
-{ Lichess Tactical Exercise #9
+{ PRACTICE EXERCISE #09
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 00u0R
 Difficulty Rating: 1399 (★★)
 Themes: advantage deflection exposedKing hangingPiece long middlegame
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gd1,Gd8][%cal Gd1d8] }
 33. Rxd8+ { Forcing check! [%csl Gd8][%cal Gd1d8] } 33... Rf8
 { [%csl Gf8][%cal Gf5f8] } 34. Bf7+ { Forcing check! [%csl Gf7][%cal Gh5f7] }
@@ -25046,7 +25159,7 @@ Objective: Find the forced tactical sequence! [%csl Gd1,Gd8][%cal Gd1d8] }
 
 
 
-[Event "Chapter 18: Forced Variations - Lichess Exercise 10"]
+[Event "Forced Variations - Practice 10"]
 [Site "https://lichess.org/training/00Kq4"]
 [Date "2026.10.11"]
 [Round "18.60"]
@@ -25056,20 +25169,20 @@ Objective: Find the forced tactical sequence! [%csl Gd1,Gd8][%cal Gd1d8] }
 [FEN "r2qk3/5p1r/p1p1p3/1p1pP1N1/P1nP2Pn/2P3B1/2P2P2/R1QR2K1 b q - 0 21"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "18"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00Kq4"]
 [PuzzleRating "1417"]
 [Difficulty "★★"]
 [Themes "advantage attraction fork long middlegame sacrifice"]
 
-{ Lichess Tactical Exercise #10
+{ PRACTICE EXERCISE #10
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 00Kq4
 Difficulty Rating: 1417 (★★)
 Themes: advantage attraction fork long middlegame sacrifice
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gd8,Gg5,Rc1,Rg4][%cal Gd8g5,Rg5c1,Rg5g4] }
 21... Qxg5 { [%csl Gg5][%cal Gd8g5] } 22. Qxg5 { [%csl Gg5][%cal Gc1g5] } 22...
 Nf3+ { Forcing check! [%csl Gf3][%cal Gh4f3] } 23. Kg2
@@ -25078,7 +25191,7 @@ Nf3+ { Forcing check! [%csl Gf3][%cal Gh4f3] } 23. Kg2
 
 
 
-[Event "Chapter 18: Forced Variations - Lichess Exercise 11"]
+[Event "Forced Variations - Practice 11"]
 [Site "https://lichess.org/training/01gA2"]
 [Date "2026.10.11"]
 [Round "18.61"]
@@ -25088,20 +25201,20 @@ Nf3+ { Forcing check! [%csl Gf3][%cal Gh4f3] } 23. Kg2
 [FEN "2kr1nQ1/ppp2p2/2n1pq2/3p4/2PP4/4P3/PP1N1PPP/R4RK1 b - - 0 15"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "18"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01gA2"]
 [PuzzleRating "1513"]
 [Difficulty "★★"]
 [Themes "advantage clearance middlegame quietMove short"]
 
-{ Lichess Tactical Exercise #11
+{ PRACTICE EXERCISE #11
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 01gA2
 Difficulty Rating: 1513 (★★)
 Themes: advantage clearance middlegame quietMove short
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gf8,Gg6][%cal Gf8g6] }
 15... Ng6 { [%csl Gg6][%cal Gf8g6] } 16. Qh7 { [%csl Gh7][%cal Gg8h7] } 16...
 Rh8
@@ -25109,7 +25222,7 @@ Rh8
 
 
 
-[Event "Chapter 18: Forced Variations - Lichess Exercise 12"]
+[Event "Forced Variations - Practice 12"]
 [Site "https://lichess.org/training/02Pu3"]
 [Date "2026.10.11"]
 [Round "18.62"]
@@ -25119,20 +25232,20 @@ Rh8
 [FEN "8/3R1r2/6k1/1p6/p1pB3P/3n2K1/5P2/8 w - - 4 44"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "18"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "02Pu3"]
 [PuzzleRating "1640"]
 [Difficulty "★★"]
 [Themes "crushing deflection endgame short"]
 
-{ Lichess Tactical Exercise #12
+{ PRACTICE EXERCISE #12
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 02Pu3
 Difficulty Rating: 1640 (★★)
 Themes: crushing deflection endgame short
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gh4,Gh5][%cal Gh4h5] }
 44. h5+ { Forcing check! [%csl Gh5][%cal Gh4h5] } 44... Kxh5
 { [%csl Gh5][%cal Gg6h5] } 45. Rxf7
@@ -25140,7 +25253,7 @@ Objective: Find the forced tactical sequence! [%csl Gh4,Gh5][%cal Gh4h5] }
 
 
 
-[Event "Chapter 18: Forced Variations - Lichess Exercise 13"]
+[Event "Forced Variations - Practice 13"]
 [Site "https://lichess.org/training/0128O"]
 [Date "2026.10.11"]
 [Round "18.63"]
@@ -25150,20 +25263,20 @@ Objective: Find the forced tactical sequence! [%csl Gh4,Gh5][%cal Gh4h5] }
 [FEN "r4rk1/1q1p2pp/p3p3/2p1Q3/8/1B6/PPP2PbP/3RR1K1 w - - 0 22"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "18"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "0128O"]
 [PuzzleRating "1748"]
 [Difficulty "★★★"]
 [Themes "advantage attraction fork long middlegame sacrifice"]
 
-{ Lichess Tactical Exercise #13
+{ PRACTICE EXERCISE #13
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 0128O
 Difficulty Rating: 1748 (★★★)
 Themes: advantage attraction fork long middlegame sacrifice
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gd1,Gd7,Rb7,Rg7][%cal Gd1d7,Rd7b7,Rd7g7] }
 22. Rxd7 { [%csl Gd7][%cal Gd1d7] } 22... Qxd7 { [%csl Gd7][%cal Gb7d7] } 23.
 Bxe6+ { Forcing check! [%csl Ge6][%cal Gb3e6] } 23... Kh8
@@ -25172,7 +25285,7 @@ Bxe6+ { Forcing check! [%csl Ge6][%cal Gb3e6] } 23... Kh8
 
 
 
-[Event "Chapter 18: Forced Variations - Lichess Exercise 14"]
+[Event "Forced Variations - Practice 14"]
 [Site "https://lichess.org/training/00CBU"]
 [Date "2026.10.11"]
 [Round "18.64"]
@@ -25182,20 +25295,20 @@ Bxe6+ { Forcing check! [%csl Ge6][%cal Gb3e6] } 23... Kh8
 [FEN "8/2pR3p/pb4pk/8/5p1P/B6K/P1r5/6r1 w - - 4 40"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "18"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00CBU"]
 [PuzzleRating "1814"]
 [Difficulty "★★★"]
 [Themes "deflection endgame mate mateIn2 short"]
 
-{ Lichess Tactical Exercise #14
+{ PRACTICE EXERCISE #14
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 00CBU
 Difficulty Rating: 1814 (★★★)
 Themes: deflection endgame mate mateIn2 short
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Ga3,Gf8,Rh6][%cal Ga3f8] }
 40. Bf8+ { Forcing check! [%csl Gf8][%cal Ga3f8] } 40... Kh5
 { [%csl Gh5][%cal Gh6h5] } 41. Rxh7#
@@ -25203,7 +25316,7 @@ Objective: Find the forced tactical sequence! [%csl Ga3,Gf8,Rh6][%cal Ga3f8] }
 
 
 
-[Event "Chapter 18: Forced Variations - Lichess Exercise 15"]
+[Event "Forced Variations - Practice 15"]
 [Site "https://lichess.org/training/02JQH"]
 [Date "2026.10.11"]
 [Round "18.65"]
@@ -25213,20 +25326,20 @@ Objective: Find the forced tactical sequence! [%csl Ga3,Gf8,Rh6][%cal Ga3f8] }
 [FEN "rn1b1rk1/6p1/3p4/2pPpp1Q/Np5q/1P1B4/P4P2/1K1R2R1 w - - 0 24"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "18"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "02JQH"]
 [PuzzleRating "1829"]
 [Difficulty "★★★"]
 [Themes "attraction crushing kingsideAttack long middlegame sacrifice"]
 
-{ Lichess Tactical Exercise #15
+{ PRACTICE EXERCISE #15
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 02JQH
 Difficulty Rating: 1829 (★★★)
 Themes: attraction crushing kingsideAttack long middlegame sacrifice
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gg1,Gg7][%cal Gg1g7] }
 24. Rxg7+ { Forcing check! [%csl Gg7][%cal Gg1g7] } 24... Kxg7
 { [%csl Gg7][%cal Gg8g7] } 25. Rg1+ { Forcing check! [%csl Gg1][%cal Gd1g1] }
@@ -25235,7 +25348,7 @@ Objective: Find the forced tactical sequence! [%csl Gg1,Gg7][%cal Gg1g7] }
 
 
 
-[Event "Chapter 18: Forced Variations - Lichess Exercise 16"]
+[Event "Forced Variations - Practice 16"]
 [Site "https://lichess.org/training/01jBT"]
 [Date "2026.10.11"]
 [Round "18.66"]
@@ -25245,20 +25358,20 @@ Objective: Find the forced tactical sequence! [%csl Gg1,Gg7][%cal Gg1g7] }
 [FEN "2r3k1/pp3ppp/5n2/3p4/3P4/1P3QP1/PB3RBK/4q3 b - - 4 23"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "18"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01jBT"]
 [PuzzleRating "1905"]
 [Difficulty "★★★"]
 [Themes "advantage attraction fork long middlegame sacrifice"]
 
-{ Lichess Tactical Exercise #16
+{ PRACTICE EXERCISE #16
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 01jBT
 Difficulty Rating: 1905 (★★★)
 Themes: advantage attraction fork long middlegame sacrifice
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Ge1,Gf2,Rb2,Rg2][%cal Ge1f2,Rf2b2,Rf2g2] }
 23... Qxf2 { [%csl Gf2][%cal Ge1f2] } 24. Qxf2 { [%csl Gf2][%cal Gf3f2] } 24...
 Ng4+ { Forcing check! [%csl Gg4][%cal Gf6g4] } 25. Kg1
@@ -25267,7 +25380,7 @@ Ng4+ { Forcing check! [%csl Gg4][%cal Gf6g4] } 25. Kg1
 
 
 
-[Event "Chapter 18: Forced Variations - Lichess Exercise 17"]
+[Event "Forced Variations - Practice 17"]
 [Site "https://lichess.org/training/016vg"]
 [Date "2026.10.11"]
 [Round "18.67"]
@@ -25277,20 +25390,20 @@ Ng4+ { Forcing check! [%csl Gg4][%cal Gf6g4] } 25. Kg1
 [FEN "4r1k1/2R3p1/p3r2p/1p2P3/1q6/1P4P1/P3Q2P/4R1K1 b - - 0 31"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "18"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "016vg"]
 [PuzzleRating "1967"]
 [Difficulty "★★★"]
 [Themes "attraction crushing endgame fork veryLong"]
 
-{ Lichess Tactical Exercise #17
+{ PRACTICE EXERCISE #17
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 016vg
 Difficulty Rating: 1967 (★★★)
 Themes: attraction crushing endgame fork veryLong
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Ge6,Ge5,Re2,Rb5][%cal Ge6e5,Re5e2,Re5b5] }
 31... Rxe5 { [%csl Ge5][%cal Ge6e5] } 32. Qxe5 { [%csl Ge5][%cal Ge2e5] } 32...
 Rxe5 { [%csl Ge5][%cal Ge8e5] } 33. Rxe5 { [%csl Ge5][%cal Ge1e5] } 33... Qd4+
@@ -25300,7 +25413,7 @@ Rxe5 { [%csl Ge5][%cal Ge8e5] } 33. Rxe5 { [%csl Ge5][%cal Ge1e5] } 33... Qd4+
 
 
 
-[Event "Chapter 18: Forced Variations - Lichess Exercise 18"]
+[Event "Forced Variations - Practice 18"]
 [Site "https://lichess.org/training/011LP"]
 [Date "2026.10.11"]
 [Round "18.68"]
@@ -25310,20 +25423,20 @@ Rxe5 { [%csl Ge5][%cal Ge8e5] } 33. Rxe5 { [%csl Ge5][%cal Ge1e5] } 33... Qd4+
 [FEN "8/2k4p/p3P3/1p3p2/1P1Kp3/P7/6PP/8 w - - 0 37"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "18"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "011LP"]
 [PuzzleRating "2080"]
 [Difficulty "★★★"]
 [Themes "crushing deflection endgame master pawnEndgame short"]
 
-{ Lichess Tactical Exercise #18
+{ PRACTICE EXERCISE #18
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 011LP
 Difficulty Rating: 2080 (★★★)
 Themes: crushing deflection endgame master pawnEndgame short
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gg2,Gg4][%cal Gg2g4] }
 37. g4 { [%csl Gg4][%cal Gg2g4] } 37... fxg4 { [%csl Gg4][%cal Gf5g4] } 38.
 Kxe4
@@ -25331,7 +25444,7 @@ Kxe4
 
 
 
-[Event "Chapter 18: Forced Variations - Lichess Exercise 19"]
+[Event "Forced Variations - Practice 19"]
 [Site "https://lichess.org/training/00DZe"]
 [Date "2026.10.11"]
 [Round "18.69"]
@@ -25341,20 +25454,20 @@ Kxe4
 [FEN "8/5k2/7p/p1P1bPpP/Pp2P3/1P1p1K2/5B2/8 b - - 2 47"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "18"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00DZe"]
 [PuzzleRating "2374"]
 [Difficulty "★★★"]
 [Themes "bishopEndgame crushing deflection endgame long master skewer"]
 
-{ Lichess Tactical Exercise #19
+{ PRACTICE EXERCISE #19
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 00DZe
 Difficulty Rating: 2374 (★★★)
 Themes: bishopEndgame crushing deflection endgame long master skewer
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gg5,Gg4][%cal Gg5g4] }
 47... g4+ { Forcing check! [%csl Gg4][%cal Gg5g4] } 48. Ke3
 { [%csl Ge3][%cal Gf3e3] } 48... Bd4+ { Forcing check! [%csl Gd4][%cal Ge5d4] }
@@ -25363,7 +25476,7 @@ Objective: Find the forced tactical sequence! [%csl Gg5,Gg4][%cal Gg5g4] }
 
 
 
-[Event "Chapter 18: Forced Variations - Lichess Exercise 20"]
+[Event "Forced Variations - Practice 20"]
 [Site "https://lichess.org/training/00A8H"]
 [Date "2026.10.11"]
 [Round "18.70"]
@@ -25373,20 +25486,20 @@ Objective: Find the forced tactical sequence! [%csl Gg5,Gg4][%cal Gg5g4] }
 [FEN "1k6/1p3p2/p1p1p3/2P1b3/PP6/1KB5/4q3/1R1R4 w - - 2 39"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "18"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00A8H"]
 [PuzzleRating "2376"]
 [Difficulty "★★★"]
 [Themes "clearance crushing endgame long"]
 
-{ Lichess Tactical Exercise #20
+{ PRACTICE EXERCISE #20
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 00A8H
 Difficulty Rating: 2376 (★★★)
 Themes: clearance crushing endgame long
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gd1,Gd8][%cal Gd1d8] }
 39. Rd8+ { Forcing check! [%csl Gd8][%cal Gd1d8] } 39... Ka7
 { [%csl Ga7][%cal Gb8a7] } 40. Re1 { [%csl Ge1][%cal Gb1e1] } 40... Qxe1
@@ -25395,7 +25508,7 @@ Objective: Find the forced tactical sequence! [%csl Gd1,Gd8][%cal Gd1d8] }
 
 
 
-[Event "Chapter 18: Forced Variations - Lichess Exercise 21"]
+[Event "Forced Variations - Practice 21"]
 [Site "https://lichess.org/training/02xjI"]
 [Date "2026.10.11"]
 [Round "18.71"]
@@ -25405,20 +25518,20 @@ Objective: Find the forced tactical sequence! [%csl Gd1,Gd8][%cal Gd1d8] }
 [FEN "4Q3/5p1k/p2p2pp/1prq1P2/8/1P6/P5PP/5RK1 w - - 2 37"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "18"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "02xjI"]
 [PuzzleRating "2410"]
 [Difficulty "★★★"]
 [Themes "attraction crushing defensiveMove endgame quietMove veryLong"]
 
-{ Lichess Tactical Exercise #21
+{ PRACTICE EXERCISE #21
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 02xjI
 Difficulty Rating: 2410 (★★★)
 Themes: attraction crushing defensiveMove endgame quietMove veryLong
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gf5,Gg6][%cal Gf5g6] }
 37. fxg6+ { Forcing check! [%csl Gg6][%cal Gf5g6] } 37... Kxg6
 { [%csl Gg6][%cal Gh7g6] } 38. Qg8+ { Forcing check! [%csl Gg8][%cal Ge8g8] }
@@ -25428,7 +25541,7 @@ Qd4+ { Forcing check! [%csl Gd4][%cal Gd5d4] } 40. Kh1
 
 
 
-[Event "Chapter 18: Forced Variations - Lichess Exercise 22"]
+[Event "Forced Variations - Practice 22"]
 [Site "https://lichess.org/training/02I9S"]
 [Date "2026.10.11"]
 [Round "18.72"]
@@ -25438,20 +25551,20 @@ Qd4+ { Forcing check! [%csl Gd4][%cal Gd5d4] } 40. Kh1
 [FEN "1r3rk1/3b1pp1/p1p2b1p/P1Pq4/1P1Np3/2Q1P1R1/1B3P1P/4K1R1 w - - 6 26"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "18"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "02I9S"]
 [PuzzleRating "2511"]
 [Difficulty "★★★"]
 [Themes "crushing deflection kingsideAttack middlegame sacrifice veryLong"]
 
-{ Lichess Tactical Exercise #22
+{ PRACTICE EXERCISE #22
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 02I9S
 Difficulty Rating: 2511 (★★★)
 Themes: crushing deflection kingsideAttack middlegame sacrifice veryLong
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gg3,Gg7][%cal Gg3g7] }
 26. Rxg7+ { Forcing check! [%csl Gg7][%cal Gg3g7] } 26... Kh8
 { [%csl Gh8][%cal Gg8h8] } 27. Nf5 { [%csl Gf5][%cal Gd4f5] } 27... Bxc3+
@@ -25465,7 +25578,7 @@ Bxf6+ { Decisive check winning overwhelming material! [%csl Gf6][%cal Gc3f6] }
 
 
 
-[Event "Chapter 18: Forced Variations - Lichess Exercise 23"]
+[Event "Forced Variations - Practice 23"]
 [Site "https://lichess.org/training/00L53"]
 [Date "2026.10.11"]
 [Round "18.73"]
@@ -25475,20 +25588,20 @@ Bxf6+ { Decisive check winning overwhelming material! [%csl Gf6][%cal Gc3f6] }
 [FEN "3q2k1/1Q4pp/3r4/P7/8/1P6/3p1PPP/3R2K1 b - - 0 35"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "18"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00L53"]
 [PuzzleRating "2536"]
 [Difficulty "★★★"]
 [Themes "clearance crushing defensiveMove endgame quietMove veryLong"]
 
-{ Lichess Tactical Exercise #23
+{ PRACTICE EXERCISE #23
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 00L53
 Difficulty Rating: 2536 (★★★)
 Themes: clearance crushing defensiveMove endgame quietMove veryLong
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gd6,Ge6][%cal Gd6e6] }
 35... Re6 { [%csl Ge6][%cal Gd6e6] } 36. Qb4 { [%csl Gb4][%cal Gb7b4] } 36...
 Qd4 { [%csl Gd4][%cal Gd8d4] } 37. Qb8+
@@ -25499,7 +25612,7 @@ Qd4 { [%csl Gd4][%cal Gd8d4] } 37. Qb8+
 
 
 
-[Event "Chapter 18: Forced Variations - Lichess Exercise 24"]
+[Event "Forced Variations - Practice 24"]
 [Site "https://lichess.org/training/02Qwi"]
 [Date "2026.10.11"]
 [Round "18.74"]
@@ -25509,20 +25622,20 @@ Qd4 { [%csl Gd4][%cal Gd8d4] } 37. Qb8+
 [FEN "r4rk1/2qn1ppp/b7/2p1p1N1/1p6/1B6/1PP1QPPP/3R1RK1 w - - 1 19"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "18"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "02Qwi"]
 [PuzzleRating "2620"]
 [Difficulty "★★★"]
 [Themes "advantage deflection kingsideAttack middlegame sacrifice veryLong"]
 
-{ Lichess Tactical Exercise #24
+{ PRACTICE EXERCISE #24
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 02Qwi
 Difficulty Rating: 2620 (★★★)
 Themes: advantage deflection kingsideAttack middlegame sacrifice veryLong
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gd1,Gd7][%cal Gd1d7] }
 19. Rxd7 { [%csl Gd7][%cal Gd1d7] } 19... Qxd7 { [%csl Gd7][%cal Gc7d7] } 20.
 Qe4 { [%csl Ge4][%cal Ge2e4] } 20... g6 { [%csl Gg6][%cal Gg7g6] } 21. Bxf7+
