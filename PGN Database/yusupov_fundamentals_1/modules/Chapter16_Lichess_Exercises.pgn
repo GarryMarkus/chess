@@ -1,4 +1,4 @@
-[Event "Chapter 16: Queen Against Pawn - Lichess Exercise 01"]
+[Event "Queen Against Pawn - Practice 01"]
 [Site "https://lichess.org/training/02yHD"]
 [Date "2026.10.11"]
 [Round "16.51"]
@@ -8,26 +8,26 @@
 [FEN "3Q4/P6p/8/6pk/8/5pPK/5P1P/8 b - - 0 60"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "16"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "02yHD"]
 [PuzzleRating "550"]
 [Difficulty "★"]
 [Themes "endgame mate mateIn1 oneMove queenEndgame"]
 
-{ Lichess Tactical Exercise #1
+{ PRACTICE EXERCISE #01
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 02yHD
 Difficulty Rating: 550 (★)
 Themes: endgame mate mateIn1 oneMove queenEndgame
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gg5,Gg4,Rh3][%cal Gg5g4] }
 60... g4# { Checkmate! The king has no escape. [%csl Gg4,Rg4][%cal Gg5g4] } *
 
 
 
-[Event "Chapter 16: Queen Against Pawn - Lichess Exercise 02"]
+[Event "Queen Against Pawn - Practice 02"]
 [Site "https://lichess.org/training/054YX"]
 [Date "2026.10.11"]
 [Round "16.52"]
@@ -37,26 +37,26 @@ Objective: Find the forced tactical sequence! [%csl Gg5,Gg4,Rh3][%cal Gg5g4] }
 [FEN "8/2p5/kp6/1q6/4Q3/8/5K2/8 w - - 4 58"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "16"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "054YX"]
 [PuzzleRating "751"]
 [Difficulty "★"]
 [Themes "endgame mate mateIn1 oneMove queenEndgame"]
 
-{ Lichess Tactical Exercise #2
+{ PRACTICE EXERCISE #02
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 054YX
 Difficulty Rating: 751 (★)
 Themes: endgame mate mateIn1 oneMove queenEndgame
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Ge4,Ga8,Ra6][%cal Ge4a8] }
 58. Qa8# { Checkmate! The king has no escape. [%csl Ga8,Ra8][%cal Ge4a8] } *
 
 
 
-[Event "Chapter 16: Queen Against Pawn - Lichess Exercise 03"]
+[Event "Queen Against Pawn - Practice 03"]
 [Site "https://lichess.org/training/03cDB"]
 [Date "2026.10.11"]
 [Round "16.53"]
@@ -66,26 +66,26 @@ Objective: Find the forced tactical sequence! [%csl Ge4,Ga8,Ra6][%cal Ge4a8] }
 [FEN "8/8/5p1p/5Q2/6p1/6Pk/2pq1P1P/6K1 w - - 0 53"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "16"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "03cDB"]
 [PuzzleRating "872"]
 [Difficulty "★"]
 [Themes "endgame mate mateIn1 oneMove queenEndgame"]
 
-{ Lichess Tactical Exercise #3
+{ PRACTICE EXERCISE #03
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 03cDB
 Difficulty Rating: 872 (★)
 Themes: endgame mate mateIn1 oneMove queenEndgame
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gf5,Gh5,Rh3][%cal Gf5h5] }
 53. Qh5# { Checkmate! The king has no escape. [%csl Gh5,Rh5][%cal Gf5h5] } *
 
 
 
-[Event "Chapter 16: Queen Against Pawn - Lichess Exercise 04"]
+[Event "Queen Against Pawn - Practice 04"]
 [Site "https://lichess.org/training/01ImN"]
 [Date "2026.10.11"]
 [Round "16.54"]
@@ -95,20 +95,20 @@ Objective: Find the forced tactical sequence! [%csl Gf5,Gh5,Rh3][%cal Gf5h5] }
 [FEN "8/8/p2K3p/5p1P/P3k3/2P5/8/8 b - - 1 43"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "16"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01ImN"]
 [PuzzleRating "941"]
 [Difficulty "★"]
 [Themes "advancedPawn crushing endgame pawnEndgame promotion quietMove veryLong"]
 
-{ Lichess Tactical Exercise #4
+{ PRACTICE EXERCISE #04
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 01ImN
 Difficulty Rating: 941 (★)
 Themes: advancedPawn crushing endgame pawnEndgame promotion quietMove veryLong
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gf5,Gf4][%cal Gf5f4] }
 43... f4 { [%csl Gf4][%cal Gf5f4] } 44. c4 { [%csl Gc4][%cal Gc3c4] } 44... f3
 { [%csl Gf3][%cal Gf4f3] } 45. c5 { [%csl Gc5][%cal Gc4c5] } 45... f2
@@ -117,7 +117,7 @@ Objective: Find the forced tactical sequence! [%csl Gf5,Gf4][%cal Gf5f4] }
 
 
 
-[Event "Chapter 16: Queen Against Pawn - Lichess Exercise 05"]
+[Event "Queen Against Pawn - Practice 05"]
 [Site "https://lichess.org/training/01RPQ"]
 [Date "2026.10.11"]
 [Round "16.55"]
@@ -127,26 +127,26 @@ Objective: Find the forced tactical sequence! [%csl Gf5,Gf4][%cal Gf5f4] }
 [FEN "1Q6/2Pk4/p1q1pp1p/6p1/1p6/1P2P1P1/5P1P/6K1 w - - 3 43"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "16"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01RPQ"]
 [PuzzleRating "1021"]
 [Difficulty "★"]
 [Themes "endgame mate mateIn1 oneMove queenEndgame"]
 
-{ Lichess Tactical Exercise #5
+{ PRACTICE EXERCISE #05
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 01RPQ
 Difficulty Rating: 1021 (★)
 Themes: endgame mate mateIn1 oneMove queenEndgame
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gb8,Gd8,Rd7][%cal Gb8d8] }
 43. Qd8# { Checkmate! The king has no escape. [%csl Gd8,Rd8][%cal Gb8d8] } *
 
 
 
-[Event "Chapter 16: Queen Against Pawn - Lichess Exercise 06"]
+[Event "Queen Against Pawn - Practice 06"]
 [Site "https://lichess.org/training/04o8O"]
 [Date "2026.10.11"]
 [Round "16.56"]
@@ -156,26 +156,26 @@ Objective: Find the forced tactical sequence! [%csl Gb8,Gd8,Rd7][%cal Gb8d8] }
 [FEN "1Q6/5N1p/6p1/2P5/8/4k3/3p1r2/6K1 b - - 0 62"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "16"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "04o8O"]
 [PuzzleRating "1047"]
 [Difficulty "★"]
 [Themes "advancedPawn endgame mate mateIn1 oneMove promotion"]
 
-{ Lichess Tactical Exercise #6
+{ PRACTICE EXERCISE #06
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 04o8O
 Difficulty Rating: 1047 (★)
 Themes: advancedPawn endgame mate mateIn1 oneMove promotion
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gd2,Gd1,Rg1][%cal Gd2d1] }
 62... d1=Q# { Checkmate! The king has no escape. [%csl Gd1,Rd1][%cal Gd2d1] } *
 
 
 
-[Event "Chapter 16: Queen Against Pawn - Lichess Exercise 07"]
+[Event "Queen Against Pawn - Practice 07"]
 [Site "https://lichess.org/training/06T7w"]
 [Date "2026.10.11"]
 [Round "16.57"]
@@ -185,20 +185,20 @@ Objective: Find the forced tactical sequence! [%csl Gd2,Gd1,Rg1][%cal Gd2d1] }
 [FEN "6rq/pp1Pk3/2p3R1/2P1Pp2/4p3/8/PP4PP/3R2K1 w - - 1 35"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "16"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "06T7w"]
 [PuzzleRating "1361"]
 [Difficulty "★★"]
 [Themes "advancedPawn crushing endgame exposedKing long promotion queenRookEndgame"]
 
-{ Lichess Tactical Exercise #7
+{ PRACTICE EXERCISE #07
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 06T7w
 Difficulty Rating: 1361 (★★)
 Themes: advancedPawn crushing endgame exposedKing long promotion queenRookEndgame
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gg6,Gg8][%cal Gg6g8] }
 35. Rxg8 { [%csl Gg8][%cal Gg6g8] } 35... Qxg8 { [%csl Gg8][%cal Gh8g8] } 36.
 d8=Q+ { Forcing check! [%csl Gd8][%cal Gd7d8] } 36... Qxd8
@@ -207,7 +207,7 @@ d8=Q+ { Forcing check! [%csl Gd8][%cal Gd7d8] } 36... Qxd8
 
 
 
-[Event "Chapter 16: Queen Against Pawn - Lichess Exercise 08"]
+[Event "Queen Against Pawn - Practice 08"]
 [Site "https://lichess.org/training/03I4O"]
 [Date "2026.10.11"]
 [Round "16.58"]
@@ -217,20 +217,20 @@ d8=Q+ { Forcing check! [%csl Gd8][%cal Gd7d8] } 36... Qxd8
 [FEN "8/2QP1rk1/1p4p1/1Bp4p/2Pqp2P/6PK/5P2/8 w - - 5 53"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "16"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "03I4O"]
 [PuzzleRating "1396"]
 [Difficulty "★★"]
 [Themes "advancedPawn crushing endgame master masterVsMaster pin promotion short"]
 
-{ Lichess Tactical Exercise #8
+{ PRACTICE EXERCISE #08
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 03I4O
 Difficulty Rating: 1396 (★★)
 Themes: advancedPawn crushing endgame master masterVsMaster pin promotion short
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gd7,Gd8][%cal Gd7d8] }
 53. d8=Q { [%csl Gd8][%cal Gd7d8] } 53... Rxc7 { [%csl Gc7][%cal Gf7c7] } 54.
 Qxc7+ { Decisive check winning overwhelming material! [%csl Gc7][%cal Gd8c7] }
@@ -238,7 +238,7 @@ Qxc7+ { Decisive check winning overwhelming material! [%csl Gc7][%cal Gd8c7] }
 
 
 
-[Event "Chapter 16: Queen Against Pawn - Lichess Exercise 09"]
+[Event "Queen Against Pawn - Practice 09"]
 [Site "https://lichess.org/training/01N7F"]
 [Date "2026.10.11"]
 [Round "16.59"]
@@ -248,26 +248,26 @@ Qxc7+ { Decisive check winning overwhelming material! [%csl Gc7][%cal Gd8c7] }
 [FEN "6k1/8/6p1/2Q4p/P6P/1P3qPK/2P5/8 b - - 0 46"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "16"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01N7F"]
 [PuzzleRating "1420"]
 [Difficulty "★★"]
 [Themes "endgame mate mateIn1 oneMove queenEndgame"]
 
-{ Lichess Tactical Exercise #9
+{ PRACTICE EXERCISE #09
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 01N7F
 Difficulty Rating: 1420 (★★)
 Themes: endgame mate mateIn1 oneMove queenEndgame
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gf3,Gh1,Rh3][%cal Gf3h1] }
 46... Qh1# { Checkmate! The king has no escape. [%csl Gh1,Rh1][%cal Gf3h1] } *
 
 
 
-[Event "Chapter 16: Queen Against Pawn - Lichess Exercise 10"]
+[Event "Queen Against Pawn - Practice 10"]
 [Site "https://lichess.org/training/06IxM"]
 [Date "2026.10.11"]
 [Round "16.60"]
@@ -277,20 +277,20 @@ Objective: Find the forced tactical sequence! [%csl Gf3,Gh1,Rh3][%cal Gf3h1] }
 [FEN "4r3/1R4Pk/8/3p4/2nq3P/p7/PP6/K3R3 w - - 1 38"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "16"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "06IxM"]
 [PuzzleRating "1505"]
 [Difficulty "★★"]
 [Themes "advancedPawn attraction discoveredCheck doubleCheck endgame mate mateIn2 promotion short"]
 
-{ Lichess Tactical Exercise #10
+{ PRACTICE EXERCISE #10
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 06IxM
 Difficulty Rating: 1505 (★★)
 Themes: advancedPawn attraction discoveredCheck doubleCheck endgame mate mateIn2 promotion short
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gg7,Gg8,Rh7][%cal Gg7g8] }
 38. g8=Q+ { Forcing check! [%csl Gg8][%cal Gg7g8] } 38... Kxg8
 { [%csl Gg8][%cal Gh7g8] } 39. Rxe8#
@@ -298,7 +298,7 @@ Objective: Find the forced tactical sequence! [%csl Gg7,Gg8,Rh7][%cal Gg7g8] }
 
 
 
-[Event "Chapter 16: Queen Against Pawn - Lichess Exercise 11"]
+[Event "Queen Against Pawn - Practice 11"]
 [Site "https://lichess.org/training/037GX"]
 [Date "2026.10.11"]
 [Round "16.61"]
@@ -308,20 +308,20 @@ Objective: Find the forced tactical sequence! [%csl Gg7,Gg8,Rh7][%cal Gg7g8] }
 [FEN "5Q2/7p/6p1/8/6Pk/P3q2P/1P5K/3q4 w - - 1 49"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "16"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "037GX"]
 [PuzzleRating "1638"]
 [Difficulty "★★"]
 [Themes "endgame mate mateIn2 queenEndgame short"]
 
-{ Lichess Tactical Exercise #11
+{ PRACTICE EXERCISE #11
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 037GX
 Difficulty Rating: 1638 (★★)
 Themes: endgame mate mateIn2 queenEndgame short
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gf8,Gf6,Rh4][%cal Gf8f6] }
 49. Qf6+ { Forcing check! [%csl Gf6][%cal Gf8f6] } 49... Qg5
 { [%csl Gg5][%cal Ge3g5] } 50. Qf2#
@@ -329,7 +329,7 @@ Objective: Find the forced tactical sequence! [%csl Gf8,Gf6,Rh4][%cal Gf8f6] }
 
 
 
-[Event "Chapter 16: Queen Against Pawn - Lichess Exercise 12"]
+[Event "Queen Against Pawn - Practice 12"]
 [Site "https://lichess.org/training/04U7q"]
 [Date "2026.10.11"]
 [Round "16.62"]
@@ -339,20 +339,20 @@ Objective: Find the forced tactical sequence! [%csl Gf8,Gf6,Rh4][%cal Gf8f6] }
 [FEN "7k/r5p1/3P3p/8/1p6/4KB2/1P4PP/8 w - - 1 35"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "16"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "04U7q"]
 [PuzzleRating "1639"]
 [Difficulty "★★"]
 [Themes "advancedPawn crushing endgame long promotion quietMove"]
 
-{ Lichess Tactical Exercise #12
+{ PRACTICE EXERCISE #12
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 04U7q
 Difficulty Rating: 1639 (★★)
 Themes: advancedPawn crushing endgame long promotion quietMove
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gf3,Gc6][%cal Gf3c6] }
 35. Bc6 { [%csl Gc6][%cal Gf3c6] } 35... Ra6 { [%csl Ga6][%cal Ga7a6] } 36. d7
 { [%csl Gd7][%cal Gd6d7] } 36... Rxc6 { [%csl Gc6][%cal Ga6c6] } 37. d8=Q+
@@ -360,7 +360,7 @@ Objective: Find the forced tactical sequence! [%csl Gf3,Gc6][%cal Gf3c6] }
 
 
 
-[Event "Chapter 16: Queen Against Pawn - Lichess Exercise 13"]
+[Event "Queen Against Pawn - Practice 13"]
 [Site "https://lichess.org/training/03PDd"]
 [Date "2026.10.11"]
 [Round "16.63"]
@@ -370,20 +370,20 @@ Objective: Find the forced tactical sequence! [%csl Gf3,Gc6][%cal Gf3c6] }
 [FEN "1k6/1pp5/p7/5q2/2P2Q2/3P2P1/6K1/8 b - - 1 40"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "16"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "03PDd"]
 [PuzzleRating "1720"]
 [Difficulty "★★★"]
 [Themes "crushing defensiveMove endgame long queenEndgame quietMove"]
 
-{ Lichess Tactical Exercise #13
+{ PRACTICE EXERCISE #13
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 03PDd
 Difficulty Rating: 1720 (★★★)
 Themes: crushing defensiveMove endgame long queenEndgame quietMove
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gf5,Gf4][%cal Gf5f4] }
 40... Qxf4 { [%csl Gf4][%cal Gf5f4] } 41. gxf4 { [%csl Gf4][%cal Gg3f4] } 41...
 a5 { [%csl Ga5][%cal Ga6a5] } 42. Kf3 { [%csl Gf3][%cal Gg2f3] } 42... a4
@@ -391,7 +391,7 @@ a5 { [%csl Ga5][%cal Ga6a5] } 42. Kf3 { [%csl Gf3][%cal Gg2f3] } 42... a4
 
 
 
-[Event "Chapter 16: Queen Against Pawn - Lichess Exercise 14"]
+[Event "Queen Against Pawn - Practice 14"]
 [Site "https://lichess.org/training/035Fa"]
 [Date "2026.10.11"]
 [Round "16.64"]
@@ -401,20 +401,20 @@ a5 { [%csl Ga5][%cal Ga6a5] } 42. Kf3 { [%csl Gf3][%cal Gg2f3] } 42... a4
 [FEN "8/2P5/5k2/p7/P3K3/8/2r2Rp1/8 b - - 0 38"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "16"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "035Fa"]
 [PuzzleRating "1735"]
 [Difficulty "★★★"]
 [Themes "advancedPawn crushing defensiveMove endgame hangingPiece long promotion rookEndgame"]
 
-{ Lichess Tactical Exercise #14
+{ PRACTICE EXERCISE #14
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 035Fa
 Difficulty Rating: 1735 (★★★)
 Themes: advancedPawn crushing defensiveMove endgame hangingPiece long promotion rookEndgame
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gc2,Gf2][%cal Gc2f2] }
 38... Rxf2 { [%csl Gf2][%cal Gc2f2] } 39. c8=Q { [%csl Gc8][%cal Gc7c8] } 39...
 g1=Q { [%csl Gg1][%cal Gg2g1] } 40. Qf8+
@@ -423,7 +423,7 @@ g1=Q { [%csl Gg1][%cal Gg2g1] } 40. Qf8+
 
 
 
-[Event "Chapter 16: Queen Against Pawn - Lichess Exercise 15"]
+[Event "Queen Against Pawn - Practice 15"]
 [Site "https://lichess.org/training/05XHe"]
 [Date "2026.10.11"]
 [Round "16.65"]
@@ -433,20 +433,20 @@ g1=Q { [%csl Gg1][%cal Gg2g1] } 40. Qf8+
 [FEN "7k/6p1/3Q3p/6P1/2pKP2P/8/P1qp4/8 w - - 0 52"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "16"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "05XHe"]
 [PuzzleRating "1802"]
 [Difficulty "★★★"]
 [Themes "attraction endgame long mate mateIn3 queenEndgame"]
 
-{ Lichess Tactical Exercise #15
+{ PRACTICE EXERCISE #15
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 05XHe
 Difficulty Rating: 1802 (★★★)
 Themes: attraction endgame long mate mateIn3 queenEndgame
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gd6,Gf8,Rh8][%cal Gd6f8] }
 52. Qf8+ { Forcing check! [%csl Gf8][%cal Gd6f8] } 52... Kh7
 { [%csl Gh7][%cal Gh8h7] } 53. g6+ { Forcing check! [%csl Gg6][%cal Gg5g6] }
@@ -455,7 +455,7 @@ Objective: Find the forced tactical sequence! [%csl Gd6,Gf8,Rh8][%cal Gd6f8] }
 
 
 
-[Event "Chapter 16: Queen Against Pawn - Lichess Exercise 16"]
+[Event "Queen Against Pawn - Practice 16"]
 [Site "https://lichess.org/training/0501P"]
 [Date "2026.10.11"]
 [Round "16.66"]
@@ -465,20 +465,20 @@ Objective: Find the forced tactical sequence! [%csl Gd6,Gf8,Rh8][%cal Gd6f8] }
 [FEN "3k4/1p4pp/3P4/pBP1rp2/8/r4P2/1R4PP/5K2 w - - 1 40"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "16"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "0501P"]
 [PuzzleRating "1965"]
 [Difficulty "★★★"]
 [Themes "advancedPawn advantage deflection endgame exposedKing promotion veryLong"]
 
-{ Lichess Tactical Exercise #16
+{ PRACTICE EXERCISE #16
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 0501P
 Difficulty Rating: 1965 (★★★)
 Themes: advancedPawn advantage deflection endgame exposedKing promotion veryLong
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gc5,Gc6][%cal Gc5c6] }
 40. c6 { [%csl Gc6][%cal Gc5c6] } 40... bxc6 { [%csl Gc6][%cal Gb7c6] } 41.
 Bxc6 { [%csl Gc6][%cal Gb5c6] } 41... Kc8 { [%csl Gc8][%cal Gd8c8] } 42. d7+
@@ -490,7 +490,7 @@ Bxc6 { [%csl Gc6][%cal Gb5c6] } 41... Kc8 { [%csl Gc8][%cal Gd8c8] } 42. d7+
 
 
 
-[Event "Chapter 16: Queen Against Pawn - Lichess Exercise 17"]
+[Event "Queen Against Pawn - Practice 17"]
 [Site "https://lichess.org/training/02YSF"]
 [Date "2026.10.11"]
 [Round "16.67"]
@@ -500,20 +500,20 @@ Bxc6 { [%csl Gc6][%cal Gb5c6] } 41... Kc8 { [%csl Gc8][%cal Gd8c8] } 42. d7+
 [FEN "8/p5k1/2p1R1P1/3p4/3P4/r7/2r5/5RK1 w - - 6 33"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "16"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "02YSF"]
 [PuzzleRating "1970"]
 [Difficulty "★★★"]
 [Themes "advancedPawn crushing deflection discoveredAttack discoveredCheck endgame exposedKing promotion rookEndgame veryLong"]
 
-{ Lichess Tactical Exercise #17
+{ PRACTICE EXERCISE #17
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 02YSF
 Difficulty Rating: 1970 (★★★)
 Themes: advancedPawn crushing deflection discoveredAttack discoveredCheck endgame exposedKing promotion rookEndgame veryLong
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gf1,Gf7][%cal Gf1f7] }
 33. Rf7+ { Forcing check! [%csl Gf7][%cal Gf1f7] } 33... Kh6
 { [%csl Gh6][%cal Gg7h6] } 34. g7+ { Forcing check! [%csl Gg7][%cal Gg6g7] }
@@ -524,7 +524,7 @@ Objective: Find the forced tactical sequence! [%csl Gf1,Gf7][%cal Gf1f7] }
 
 
 
-[Event "Chapter 16: Queen Against Pawn - Lichess Exercise 18"]
+[Event "Queen Against Pawn - Practice 18"]
 [Site "https://lichess.org/training/0682Z"]
 [Date "2026.10.11"]
 [Round "16.68"]
@@ -534,20 +534,20 @@ Objective: Find the forced tactical sequence! [%csl Gf1,Gf7][%cal Gf1f7] }
 [FEN "8/2Qqk1p1/1p3p1p/4p2P/P3PP2/5KP1/8/8 w - - 5 44"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "16"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "0682Z"]
 [PuzzleRating "2063"]
 [Difficulty "★★★"]
 [Themes "crushing endgame queenEndgame short"]
 
-{ Lichess Tactical Exercise #18
+{ PRACTICE EXERCISE #18
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 0682Z
 Difficulty Rating: 2063 (★★★)
 Themes: crushing endgame queenEndgame short
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gc7,Gd7][%cal Gc7d7] }
 44. Qxd7+ { Forcing check! [%csl Gd7][%cal Gc7d7] } 44... Kxd7
 { [%csl Gd7][%cal Ge7d7] } 45. fxe5
@@ -555,7 +555,7 @@ Objective: Find the forced tactical sequence! [%csl Gc7,Gd7][%cal Gc7d7] }
 
 
 
-[Event "Chapter 16: Queen Against Pawn - Lichess Exercise 19"]
+[Event "Queen Against Pawn - Practice 19"]
 [Site "https://lichess.org/training/06MK9"]
 [Date "2026.10.11"]
 [Round "16.69"]
@@ -565,20 +565,20 @@ Objective: Find the forced tactical sequence! [%csl Gc7,Gd7][%cal Gc7d7] }
 [FEN "8/3nkpQ1/p3bp1P/1p6/8/P5P1/1q2PPB1/6K1 w - - 0 33"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "16"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "06MK9"]
 [PuzzleRating "2247"]
 [Difficulty "★★★"]
 [Themes "advancedPawn advantage endgame promotion veryLong"]
 
-{ Lichess Tactical Exercise #19
+{ PRACTICE EXERCISE #19
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 06MK9
 Difficulty Rating: 2247 (★★★)
 Themes: advancedPawn advantage endgame promotion veryLong
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gh6,Gh7][%cal Gh6h7] }
 33. h7 { [%csl Gh7][%cal Gh6h7] } 33... Qc1+
 { Forcing check! [%csl Gc1][%cal Gb2c1] } 34. Kh2 { [%csl Gh2][%cal Gg1h2] }
@@ -588,7 +588,7 @@ Ng4+ { Forcing check! [%csl Gg4][%cal Ge5g4] } 36. Kh3
 
 
 
-[Event "Chapter 16: Queen Against Pawn - Lichess Exercise 20"]
+[Event "Queen Against Pawn - Practice 20"]
 [Site "https://lichess.org/training/06H5H"]
 [Date "2026.10.11"]
 [Round "16.70"]
@@ -598,20 +598,20 @@ Ng4+ { Forcing check! [%csl Gg4][%cal Ge5g4] } 36. Kh3
 [FEN "5k2/6p1/3q3p/p1p5/1p3Q1P/1P2KP2/P5P1/8 b - - 14 41"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "16"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "06H5H"]
 [PuzzleRating "2312"]
 [Difficulty "★★★"]
 [Themes "crushing endgame long queenEndgame"]
 
-{ Lichess Tactical Exercise #20
+{ PRACTICE EXERCISE #20
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 06H5H
 Difficulty Rating: 2312 (★★★)
 Themes: crushing endgame long queenEndgame
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gd6,Gf4][%cal Gd6f4] }
 41... Qxf4+ { Forcing check! [%csl Gf4][%cal Gd6f4] } 42. Kxf4
 { [%csl Gf4][%cal Ge3f4] } 42... c4 { [%csl Gc4][%cal Gc5c4] } 43. Ke4
@@ -620,7 +620,7 @@ Objective: Find the forced tactical sequence! [%csl Gd6,Gf4][%cal Gd6f4] }
 
 
 
-[Event "Chapter 16: Queen Against Pawn - Lichess Exercise 21"]
+[Event "Queen Against Pawn - Practice 21"]
 [Site "https://lichess.org/training/04v5S"]
 [Date "2026.10.11"]
 [Round "16.71"]
@@ -630,20 +630,20 @@ Objective: Find the forced tactical sequence! [%csl Gd6,Gf4][%cal Gd6f4] }
 [FEN "8/2k2p2/p3p1p1/1p1qP1Pp/5P1P/P4Q2/KP6/8 w - - 0 41"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "16"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "04v5S"]
 [PuzzleRating "2456"]
 [Difficulty "★★★"]
 [Themes "crushing endgame queenEndgame veryLong"]
 
-{ Lichess Tactical Exercise #21
+{ PRACTICE EXERCISE #21
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 04v5S
 Difficulty Rating: 2456 (★★★)
 Themes: crushing endgame queenEndgame veryLong
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gf3,Gd5][%cal Gf3d5] }
 41. Qxd5 { [%csl Gd5][%cal Gf3d5] } 41... exd5 { [%csl Gd5][%cal Ge6d5] } 42.
 Kb3 { [%csl Gb3][%cal Ga2b3] } 42... Kd7 { [%csl Gd7][%cal Gc7d7] } 43. Kc3
@@ -653,7 +653,7 @@ Kb3 { [%csl Gb3][%cal Ga2b3] } 42... Kd7 { [%csl Gd7][%cal Gc7d7] } 43. Kc3
 
 
 
-[Event "Chapter 16: Queen Against Pawn - Lichess Exercise 22"]
+[Event "Queen Against Pawn - Practice 22"]
 [Site "https://lichess.org/training/02Q6Q"]
 [Date "2026.10.11"]
 [Round "16.72"]
@@ -663,20 +663,20 @@ Kb3 { [%csl Gb3][%cal Ga2b3] } 42... Kd7 { [%csl Gd7][%cal Gc7d7] } 43. Kc3
 [FEN "7R/bP4k1/3q2p1/1Q1p1p2/4p3/7P/6P1/r4N1K w - - 3 40"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "16"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "02Q6Q"]
 [PuzzleRating "2730"]
 [Difficulty "★★★"]
 [Themes "advancedPawn advantage deflection endgame fork long promotion"]
 
-{ Lichess Tactical Exercise #22
+{ PRACTICE EXERCISE #22
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 02Q6Q
 Difficulty Rating: 2730 (★★★)
 Themes: advancedPawn advantage deflection endgame fork long promotion
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gb5,Gb2,Ra1,Rg2][%cal Gb5b2,Rb2a1,Rb2g2] }
 40. Qb2+ { Forcing check! [%csl Gb2][%cal Gb5b2] } 40... Qf6
 { [%csl Gf6][%cal Gd6f6] } 41. b8=Q { [%csl Gb8][%cal Gb7b8] } 41... Bxb8
@@ -685,7 +685,7 @@ Objective: Find the forced tactical sequence! [%csl Gb5,Gb2,Ra1,Rg2][%cal Gb5b2,
 
 
 
-[Event "Chapter 16: Queen Against Pawn - Lichess Exercise 23"]
+[Event "Queen Against Pawn - Practice 23"]
 [Site "https://lichess.org/training/02xoa"]
 [Date "2026.10.11"]
 [Round "16.73"]
@@ -695,20 +695,20 @@ Objective: Find the forced tactical sequence! [%csl Gb5,Gb2,Ra1,Rg2][%cal Gb5b2,
 [FEN "8/1p3Q2/p1p5/P2r1k1P/1P6/4qpP1/2K5/3R4 b - - 5 62"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "16"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "02xoa"]
 [PuzzleRating "2755"]
 [Difficulty "★★★"]
 [Themes "advancedPawn crushing defensiveMove endgame exposedKing master masterVsMaster promotion quietMove veryLong"]
 
-{ Lichess Tactical Exercise #23
+{ PRACTICE EXERCISE #23
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 02xoa
 Difficulty Rating: 2755 (★★★)
 Themes: advancedPawn crushing defensiveMove endgame exposedKing master masterVsMaster promotion quietMove veryLong
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gf5,Gg4][%cal Gf5g4] }
 62... Kg4 { [%csl Gg4][%cal Gf5g4] } 63. Rxd5 { [%csl Gd5][%cal Gd1d5] } 63...
 cxd5 { [%csl Gd5][%cal Gc6d5] } 64. Qd7+
@@ -725,7 +725,7 @@ d1=Q { [%csl Gd1][%cal Gd2d1] } 70. Qh2+
 
 
 
-[Event "Chapter 16: Queen Against Pawn - Lichess Exercise 24"]
+[Event "Queen Against Pawn - Practice 24"]
 [Site "https://lichess.org/training/03RCx"]
 [Date "2026.10.11"]
 [Round "16.74"]
@@ -735,20 +735,20 @@ d1=Q { [%csl Gd1][%cal Gd2d1] } 70. Qh2+
 [FEN "4r3/p2RP3/2kP4/7p/8/5pr1/5R2/1K6 w - - 1 53"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "16"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "03RCx"]
 [PuzzleRating "2793"]
 [Difficulty "★★★"]
 [Themes "advancedPawn clearance crushing defensiveMove endgame exposedKing promotion rookEndgame veryLong"]
 
-{ Lichess Tactical Exercise #24
+{ PRACTICE EXERCISE #24
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 03RCx
 Difficulty Rating: 2793 (★★★)
 Themes: advancedPawn clearance crushing defensiveMove endgame exposedKing promotion rookEndgame veryLong
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gd7,Gd8][%cal Gd7d8] }
 53. Rd8 { [%csl Gd8][%cal Gd7d8] } 53... Rg1+
 { Forcing check! [%csl Gg1][%cal Gg3g1] } 54. Ka2 { [%csl Ga2][%cal Gb1a2] }

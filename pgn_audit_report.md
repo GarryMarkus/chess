@@ -1320,3 +1320,69 @@ The following 19 positions from Chapter 3 are given purely as tactical diagrams 
 - **Automated PGN Linter (`docs/validate_pgn.py`):** **0 issues across all 5 files.**
 - **Move Legality & Board Consistency:** **100% legal moves verified under `python-chess`.**
 - **Course Master Verification:** Rebuilt `Complete_Course_All_Chapters.pgn` with exactly 1,079 games verified.
+
+
+---
+
+## 🔍 Module 16 Detailed Audit & Editing Report
+
+- **Course:** `yusupov_fundamentals_1` (*Build Up Your Chess 1: The Fundamentals*)
+- **Module:** Module 16: Queen against pawn
+- **Source Chapter:** Chapter 16: Queen against pawn (Book pages 159–168, PDF pages 160–169)
+- **Matching Booklet PDF:** [`Chapter16_Queen_against_pawn.pdf`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/chapters/yusupov_fundamentals_1/Chapter16_Queen_against_pawn/Chapter16_Queen_against_pawn.pdf)
+- **Edited PGN Files:**
+  1. [`chapters/yusupov_fundamentals_1/Chapter16_Queen_against_pawn/Chapter16_Queen_against_pawn.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/chapters/yusupov_fundamentals_1/Chapter16_Queen_against_pawn/Chapter16_Queen_against_pawn.pgn)
+  2. [`PGN Database/yusupov_fundamentals_1/Chapter16_Queen_against_pawn.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/Chapter16_Queen_against_pawn.pgn)
+  3. [`PGN Database/yusupov_fundamentals_1/modules/Chapter16_Theory.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/modules/Chapter16_Theory.pgn)
+  4. [`PGN Database/yusupov_fundamentals_1/modules/Chapter16_Book_Exercises.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/modules/Chapter16_Book_Exercises.pgn)
+  5. [`PGN Database/yusupov_fundamentals_1/modules/Chapter16_Lichess_Exercises.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/modules/Chapter16_Lichess_Exercises.pgn)
+  6. Synchronized master: [`PGN Database/yusupov_fundamentals_1/Complete_Course_All_Chapters.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/Complete_Course_All_Chapters.pgn)
+
+### 1. Games and Exercises Checked
+- **Total games audited:** **43**
+  - **Theory Examples:** 7 (Diagrams 16-1 to 16-8, Examples 1 to 7)
+  - **Book Exercises:** 12 (Exercises 16-1 to 16-12)
+  - **Practice Exercises:** 24 (Lichess tactical puzzles 01 to 24)
+
+### 2. Move 1 Reconstruction & Diagram-Only Positions (Rule B)
+- **Diagram-Only Compliance:** All 7 theory examples and 12 book exercises in Chapter 16 are endgame positions presented in the source text as starting diagrams without opening scores.
+- Every game correctly maintains `[SetUp "1"]`, `[FEN "..."]`, and the mandatory starting comment notice: `Position given as a starting diagram.`
+- All 24 practice exercises also maintain `[SetUp "1"]`, `[FEN "..."]`, and `Position given as a starting diagram.`
+
+### 3. Moves Hidden in Comments & Mainline Inversion Corrections (Rule A)
+- **Mainline Construction Guarantee:** Fixed severe legacy inversions where wrong moves or candidate blunders had been attached to parent/root game nodes first, causing PGN viewers to display blunders as the mainline. Reconstructed all 12 exercises and 7 theory games with the winning textbook solution unconditionally added first as the mainline:
+  - Example 03 (Lolli 1763): Restored `1.Kb6! Kb2 2.Ka5+! Kc1 3.Qh1+ Kb2 4.Qg2+ Kb1 5.Ka4! a1=Q+ 6.Kb3! 1-0` as the primary mainline, branching `1.Qe4?` into a drawing sideline.
+  - Example 04: Restored `2.Qc3` as the mainline off `1.Qb4+ Ka2`, branching `2.Qd2` into a sideline.
+  - Example 06: Restored `1...Kc1` and `2.Qa1+!` as the mainline, branching `1...Ke2` and `2.Kf2?` into sidelines.
+  - Ex 16-4: Restored `2.Qc2!` as the mainline off `1...Ka1`, branching `2.Qxh3??` into a sideline blunder.
+  - Ex 16-5: Restored `1.Ke4!` as the mainline on the root node, branching `1.Qd5+?` into a drawing sideline.
+  - Ex 16-7: Restored `1...Ka1!` as the mainline on the root node, branching `1...Kb1?` into a losing blunder.
+  - Ex 16-8: Restored `1.Qg2!! Kd3 2.Qg5!` as the mainline on the root node, branching `1.Qd4+?` into a drawing sideline.
+  - Ex 16-9: Restored `1...Kc3!` as the mainline on the root node, branching `1...Kd1?` into a losing blunder.
+  - Ex 16-10: Restored `1.Qc2 Ka1 2.Ke6!` as the mainline on the root node, branching `1.Qxa5?` into a drawing sideline.
+  - Ex 16-11: Restored `4.Kb4!` as the primary move, branching `4.Ka4!` as an equal alternative.
+  - Ex 16-12: Restored `1.Kc8!` as the mainline on the root node, branching `1.Kc7?` and `1.Ke7?` into losing blunders.
+- **Zero Hidden Moves:** Converted all move references in comments into playable variations or neutral descriptive prose:
+  - Example 03: Replaced dashed coordinate notation `a5-d5-e4-e1` with neutral descriptive prose.
+  - Ex 16-8: Changed naked `Qc1` piece move in comment to `"Next, the queen blockades the pawn on c1 to secure the win."`.
+  - Ex 16-12: Purged book reference `"See Exercise 16-3"`, replacing it with `"Drawing by the bishop pawn corner stalemate refuge."`.
+
+### 4. Theory Added & Self-Contained Pedagogy (Rules C & D)
+- **Pedagogical Foundations:** Integrated deep endgame theory:
+  - Universal winning rule: When the queen is in front of the pawn, the position is always won.
+  - The standard winning method for central and knight pawns: checking/attacking the pawn to force the defending king onto the blocking square, allowing the attacking king to march forward.
+  - Rook pawn and bishop pawn drawing defenses: the corner stalemate trap and Lolli's discovered-check technique (1763).
+  - Defending king on the wrong side: expanded theoretical winning zones and triangulation maneuvers.
+  - Pawns on the 6th rank: blockade techniques and diagonal pins (I. Horowitz 1965).
+- **Scoring Rubric:** Attached the 29-point scoring guide and evaluation rubric to Book Exercise 12.
+- **Visual Board Annotations:** Standardized visual arrows (`%cal`) and highlights (`%csl`).
+
+### 5. Clean Text & Tone (Rule E)
+- Purged all `Chapter 16:` prefixes in Event tags.
+- Purged all forbidden `[Chapter "16"]` headers.
+- Standardized event headers to `[Event "Queen Against Pawn - Example 01"]`, `[Event "Queen Against Pawn - Exercise 01"]`, and `[Event "Queen Against Pawn - Practice 01"]`.
+
+### 6. Validation Sign-Off
+- **Automated PGN Linter (`docs/validate_pgn.py`):** **0 issues across all 5 files.**
+- **Move Legality & Board Consistency:** **100% legal moves verified under `python-chess`.**
+- **Course Master Verification:** Rebuilt `Complete_Course_All_Chapters.pgn` with exactly 1,079 games verified.
