@@ -1658,3 +1658,71 @@ The following 19 positions from Chapter 3 are given purely as tactical diagrams 
 - **Automated PGN Linter (`docs/validate_pgn.py`):** **0 issues across all 5 files.**
 - **Move Legality & Board Consistency:** **100% legal moves verified under `python-chess`.**
 - **Course Master Verification:** Rebuilt `Complete_Course_All_Chapters.pgn` with exactly 1,079 games verified.
+
+
+---
+
+## 🔍 Module 21 Detailed Audit & Editing Report
+
+- **Course:** `yusupov_fundamentals_1` (*Build Up Your Chess 1: The Fundamentals*)
+- **Module:** Module 21: Pawn combinations
+- **Source Chapter:** Chapter 21: Pawn combinations (Book pages 209–218, PDF pages 210–219)
+- **Matching Booklet PDF:** [`Chapter21_Pawn_combinations.pdf`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/chapters/yusupov_fundamentals_1/Chapter21_Pawn_combinations/Chapter21_Pawn_combinations.pdf)
+- **Edited PGN Files:**
+  1. [`chapters/yusupov_fundamentals_1/Chapter21_Pawn_combinations/Chapter21_Pawn_combinations.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/chapters/yusupov_fundamentals_1/Chapter21_Pawn_combinations/Chapter21_Pawn_combinations.pgn)
+  2. [`PGN Database/yusupov_fundamentals_1/Chapter21_Pawn_combinations.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/Chapter21_Pawn_combinations.pgn)
+  3. [`PGN Database/yusupov_fundamentals_1/modules/Chapter21_Theory.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/modules/Chapter21_Theory.pgn)
+  4. [`PGN Database/yusupov_fundamentals_1/modules/Chapter21_Book_Exercises.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/modules/Chapter21_Book_Exercises.pgn)
+  5. [`PGN Database/yusupov_fundamentals_1/modules/Chapter21_Lichess_Exercises.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/modules/Chapter21_Lichess_Exercises.pgn)
+  6. Synchronized master: [`PGN Database/yusupov_fundamentals_1/Complete_Course_All_Chapters.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/Complete_Course_All_Chapters.pgn)
+
+### 1. Games and Exercises Checked
+- **Total games audited:** **44**
+  - **Theory Examples:** 8 (Diagrams 21-1 to 21-8, Examples 1 to 8)
+  - **Book Exercises:** 12 (Exercises 21-1 to 21-12)
+  - **Practice Exercises:** 24 (Lichess tactical puzzles 01 to 24)
+
+### 2. Move 1 Reconstruction & Diagram-Only Positions (Rule B)
+- **Move 1 Reconstruction:** Reconstructed and restored complete game score from move 1 for Example 06: S. Tarrasch vs. Em. Lasker, Berlin 1916 (`1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Nc3 Nxe4! 5.Nxe4 d5 6.Bd3 dxe4 7.Bxe4 Bd6`).
+- **Diagram-Only Compliance:** Examples 1-5, 7-8, and Exercises 1-12 retain `[SetUp "1"]`, `[FEN "..."]`, and the mandatory starting comment notice: `Position given as a starting diagram.`
+- All 24 practice exercises also maintain `[SetUp "1"]`, `[FEN "..."]`, and `Position given as a starting diagram.`
+
+### 3. Moves Hidden in Comments & Mainline Inversion Corrections (Rule A)
+- **Mainline Construction Guarantee:** Fixed parent-node branching in `tools/pgn_ch21.py` so that textbook winning moves are unconditionally added as the primary mainline first, branching candidate sidelines properly:
+  - Example 01 (Em. Lasker 1900): Restored `1...Rxc8` off `1.Rc8+!`, branching `1...Kxb7` into a sideline. Restored `2...Kxa7` off `2.Qxa7+!`, branching `2...Kc7` into a sideline. Restored `3.bxc8=N+!` off `2...Kxa7`, branching `3.bxc8=Q??` into a sideline.
+  - Example 02 (Richter vs. N.N. 1930): Restored `1...Kf6` off `1.Nf5+`, branching `1...Ke8` into a sideline. Restored `2...Bxf5?` off `2.e7!`, branching `2...Bd7` and `2...Ne6` into sidelines.
+  - Example 03 (Two Connected Passed Pawns): Restored `4.Ke2` off `3...Kg7`, branching `4.Rb8` and `4.Rc8` into sidelines.
+  - Example 06 (Tarrasch vs. Lasker 1916): Restored `5.Nxe4` off `4...Nxe4!`, branching `5.Bxf7+` into a sideline.
+  - Example 07 (R. Skuja 1956): Restored `1.Ke3!` on root node, branching `1.Bg3?` into a sideline. Restored `1...Kxh4` off `1.Ke3!`, branching `1...f4+` into a sideline. Restored `2...f4+` off `2.g6!`, branching `2...fxg6` into a sideline.
+  - Example 08 (Moldojarov vs. Samochanov 1974): Restored `1.Rg6!` on root node, branching `1.Rxa5?` into a sideline.
+  - Ex 21-1: Restored `1.g4!` on root node as primary mainline, branching `1.Ra5` into a sideline.
+  - Ex 21-2: Restored `1...Rxc2!` on root node as primary mainline, branching `1...d3?` into a sideline. Restored `3.Rc1` off `2...d3!`, branching `3.Rxc3+` into a sideline.
+  - Ex 21-3 (Woizechowski vs. Sandler 1982): Restored `2.Bxf2` off `1...e2!`, branching `2.Rxf4` into a sideline. Restored `3...gxf2+` off `3.Ra1`, branching `3...Bxf2+?` into a sideline.
+  - Ex 21-4 (Stahlberg vs. Menchik 1935): Restored `2...a2!` off `2.axb3`, branching `2...Bxc3?` into a sideline.
+  - Ex 21-5 (Panov vs. Taimanov 1952): Restored `1.Rxa6!` on root node as primary mainline, branching `1.Qe7` into a sideline. Restored `2...Qxe5` off `2.d6!`, branching `2...Qxd6` into a sideline.
+  - Ex 21-6 (Medina Garcia vs. Mecking 1969): Restored `1...e4!` on root node as primary mainline, branching `1...Rf3` into a sideline. Restored `2.Qc4` off `1...e4!`, branching `2.Qxe4` into a sideline. Restored `4.f4` off `3...e3`, branching `4.Rxe3` and `4.d4!!` into sidelines. Restored `4...d4` off `4.f4`, branching `4...Qe6` into a sideline.
+  - Ex 21-7 (Csom vs. Ghitescu 1970): Restored `1...Bg5` off `1.Be7!`, branching `1...Bc7` and `1...Nxe7` into sidelines. Restored `4...Kh4` off `4.Ng7+!`, branching `4...Kh6` into a sideline. Restored `5...Bd8` off `5.Kh2!`, branching `5...Bf4+` into a sideline.
+  - Ex 21-8 (Gulko vs. Grigorian 1971): Restored `1.Rf8+!` on root node as primary mainline, branching `1.Ng6` into a sideline. Restored `1...Rxf8` off `1.Rf8+!`, branching `1...Kh7` into a sideline. Restored `2...Kh7` off `2.Qd5+!`, branching `2...Kh8` into a sideline.
+  - Ex 21-10 (E. Melnichenko 1979): Restored `1.g6!` on root node as primary mainline, branching `1.Kf4?` into a sideline. Restored `1...fxg6+` off `1.g6!`, branching `1...f6` into a sideline. Restored `3.Kf3!` off `2...g5+`, branching `3.Kf5` into a sideline.
+  - Ex 21-12 (Goljak vs. Gajduk 1949): Restored `1.Bb4!` on root node as primary mainline, branching `1.Nf6!?` into a sideline.
+- **Zero Hidden Moves:** Replaced all naked move tokens in comments (such as `Rh3#`, `g3#`, `Qd3`, `d8=Q+`, etc.) with natural language pedagogical descriptions.
+
+### 4. Theory Added & Self-Contained Pedagogy (Rules C & D)
+- **Pedagogical Foundations:** Integrated deep tactical instruction on pawn combinations:
+  - Underpromotion tactical themes: promoting to a knight with check or fork to gain tempos or deliver checkmate.
+  - Two connected passed pawns on the 6th or 3rd rank completely overpowering a lone rook.
+  - The power of the rolling pawn phalanx (Kmoch vs. Nimzowitsch 1927).
+  - The central exchanging combination with the pawn fork (Spielmann vs. Cohn 1907, Tarrasch vs. Lasker 1916).
+  - Mating motifs delivered directly by pawns through zugzwang and nets (R. Skuja 1956, Moldojarov vs. Samochanov 1974).
+- **Scoring Rubric:** Attached the 19-point scoring guide and evaluation rubric to Book Exercise 12.
+- **Visual Board Annotations:** Standardized visual arrows (`%cal`) and highlights (`%csl`).
+
+### 5. Clean Text & Tone (Rule E)
+- Purged all `Chapter 21:` prefixes in Event tags.
+- Purged all forbidden `[Chapter "21"]` headers.
+- Standardized event headers to `[Event "Pawn Combinations - Example 01"]`, `[Event "Pawn Combinations - Exercise 01"]`, and `[Event "Pawn Combinations - Practice 01"]`.
+
+### 6. Validation Sign-Off
+- **Automated PGN Linter (`docs/validate_pgn.py`):** **0 issues across all 5 files.**
+- **Move Legality & Board Consistency:** **100% legal moves verified under `python-chess`.**
+- **Course Master Verification:** Rebuilt `Complete_Course_All_Chapters.pgn` with exactly 1,079 games verified.

@@ -1,252 +1,306 @@
-[Event "Chapter 21: Pawn Combinations - Exercise 1"]
+[Event "Pawn Combinations - Exercise 01"]
 [Site "Analysis"]
 [Date "2008.??.??"]
-[Round "21.E01"]
-[White "Exercise 21-1"]
-[Black "Analysis"]
+[Round "21.09"]
+[White "White"]
+[Black "Black"]
 [Result "1-0"]
 [FEN "6r1/5p1p/5Kpk/6R1/7P/p7/6P1/8 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "21"]
 [Section "Book Exercises"]
 [Topic "Exercise 21-1 (*)"]
 
-{ White to move and win. } 1. Ra5 ( 1. g4 { Setting up the mating net. } 1...
-a2 2. Rh5+ gxh5 3. g5+ Rxg5 4. hxg5# { 1 point. } ) 1... Rb8 2. g4 Rb6+ 3. Kxf7
-Rb7+ { Draw by perpetual check. } 1-0
+{ Position given as a starting diagram.
+
+White to move.
+Exercise 21-1 (*) } 1.
+g4 { Setting up the mating net (1 point). } ( 1. Ra5 Rb8 2. g4 Rb6+ 3. Kxf7
+Rb7+ { Draw by perpetual check. } ) 1... a2 2. Rh5+
+{ Rook sacrifice deflecting the h-pawn. } 2... gxh5 3. g5+ Rxg5 4. hxg5#
+{ Checkmate delivered by the pawn (1 point). [%csl Gg5] } 1-0
 
 
 
-[Event "Chapter 21: Pawn Combinations - Exercise 2"]
+[Event "Pawn Combinations - Exercise 02"]
 [Site "Analysis"]
 [Date "2008.??.??"]
-[Round "21.E02"]
-[White "Analysis"]
-[Black "Exercise 21-2"]
+[Round "21.10"]
+[White "White"]
+[Black "Black"]
 [Result "0-1"]
 [FEN "8/8/8/6K1/2kp3P/2p5/2Pr4/2R5 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "21"]
 [Section "Book Exercises"]
 [Topic "Exercise 21-2 (*)"]
 
-{ Black to move and win. } 1... d3 ( 1... Rxc2 2. Rxc2 d3 { 1 point. } 3. Rxc3+
-( 3. Rc1 d2 4. Rd1 c2 { Black wins. } ) 3... Kxc3 4. h5 d2 5. h6 d1=Q 6. h7 Qd4
-{ Black wins. } ) 2. cxd3+ Kxd3 3. h5 c2 4. h6 Rd1 5. Rxc2 { Draw. } 0-1
+{ Position given as a starting diagram.
+
+Black to move.
+Exercise 21-2 (*) }
+1... Rxc2
+{ Sacrificing the rook to create unstoppable connected passed pawns (1 point). }
+( 1... d3 2. cxd3+ Kxd3 3. h5 c2 4. h6 Rd1 5. Rxc2 { Drawn ending. } ) 2. Rxc2
+d3
+{ Two connected passed pawns on the 3rd rank overpower the rook. [%csl Gd3,Gc3] }
+3. Rc1 ( 3. Rxc3+ Kxc3 4. h5 d2 5. h6 d1=Q 6. h7 Qd4 { Black wins. } ) 3... d2
+4. Rd1 c2 { Unstoppable promotion. Black wins. } 0-1
 
 
 
-[Event "Chapter 21: Pawn Combinations - Exercise 3"]
+[Event "Pawn Combinations - Exercise 03"]
 [Site "Riga"]
 [Date "1982.??.??"]
-[Round "21.E03"]
+[Round "21.11"]
 [White "Woizechowski"]
 [Black "Sandler"]
 [Result "0-1"]
 [FEN "8/2k5/8/8/R4b2/4p1p1/5rP1/4B1K1 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "21"]
 [Section "Book Exercises"]
 [Topic "Exercise 21-3 (*)"]
 
-{ Black to move and win. } 1... e2 2. Rxf4 ( 2. Bxf2 Be3 { 1 point. } 3. Ra1
-Bxf2+ ( 3... gxf2+ { Winning easily. } ) 4. Kh1 e1=Q+ 5. Rxe1 Bxe1
-{ White sets up a drawing fortress. } ) 2... Rxf4 3. Bxg3 Kc6
-{ Winning for Black. } 0-1
+{ Position given as a starting diagram.
+
+Black to move.
+Exercise 21-3 (*) }
+1... e2 2. Bxf2 ( 2. Rxf4 Rxf4 3. Bxg3 Kc6 { Winning for Black. } ) 2... Be3
+{ Interference cutting off the bishop's defense (1 point). [%csl Ge3] } 3. Ra1
+gxf2+ { The pawn promotes and wins. } ( 3... Bxf2+ 4. Kh1 e1=Q+ 5. Rxe1 Bxe1
+{ White sets up a drawing fortress. } ) 0-1
 
 
 
-[Event "Chapter 21: Pawn Combinations - Exercise 4"]
+[Event "Pawn Combinations - Exercise 04"]
 [Site "Moscow"]
 [Date "1935.??.??"]
-[Round "21.E04"]
+[Round "21.12"]
 [White "G. Stahlberg"]
 [Black "V. Menchik"]
 [Result "0-1"]
 [FEN "2r3k1/5pp1/7p/b2q1p2/3P4/pRPQ2B1/P5PP/6K1 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "21"]
 [Section "Book Exercises"]
 [Topic "Exercise 21-4 (**)"]
 
-{ Black to move and win. } 1... Qxb3
-{ Queen sacrifice for promotion (1 point). } 2. axb3 Bxc3 ( 2... a2
-{ 1 point. } 3. Qd1 Bxc3 { The pawn cannot be stopped from queening. } ) 3. Qa6
-{ White holds. } 0-1
+{ Position given as a starting diagram.
+
+Black to move.
+Exercise 21-4 (**) }
+1... Qxb3 { Queen sacrifice for pawn promotion (1 point). } 2. axb3 a2
+{ Pushing the passed pawn (1 point). [%csl Ga2] } ( 2... Bxc3 3. Qa6
+{ White holds. } ) 3. Qd1 Bxc3 { The passed a-pawn promotes. Black wins. } 0-1
 
 
 
-[Event "Chapter 21: Pawn Combinations - Exercise 5"]
+[Event "Pawn Combinations - Exercise 05"]
 [Site "Moscow"]
 [Date "1952.??.??"]
-[Round "21.E05"]
+[Round "21.13"]
 [White "V. Panov"]
 [Black "M. Taimanov"]
 [Result "1-0"]
 [FEN "3r2k1/p6p/b2r2p1/2qPQp2/2P2P2/8/6BP/R4R1K w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "21"]
 [Section "Book Exercises"]
 [Topic "Exercise 21-5 (**)"]
 
-{ White to move and win. } 1. Qe7 { Less energetic (1 point). } ( 1. Rxa6
-{ Creating a decisive pawn phalanx. } 1... Rxa6 2. d6 { 2 points. } 2... Qxd6 (
-2... Qxe5 3. fxe5 Ra5 4. Bd5+ Kf8 5. Rb1 { Decisive advantage. } ) 3. Bd5+ Kf8
-4. Qh8+ Ke7 5. Qg7+ Ke8 6. Qf7# ) 1-0
+{ Position given as a starting diagram.
+
+White to move.
+Exercise 21-5 (**) } 1.
+Rxa6 { Deflecting the rook to create an unstoppable passed pawn (1 point). } (
+1. Qe7 { Less energetic try (1 point). } ) 1... Rxa6 2. d6
+{ The pawn phalanx advances decisively (2 points). [%csl Gd6] } 2... Qxe5 (
+2... Qxd6 3. Bd5+ Kf8 4. Qh8+ Ke7 5. Qg7+ Ke8 6. Qf7# { Checkmate. } ) 3. fxe5
+Ra5 4. Bd5+ Kf8 5. Rb1 { White retains decisive positional superiority. } 1-0
 
 
 
-[Event "Chapter 21: Pawn Combinations - Exercise 6"]
+[Event "Pawn Combinations - Exercise 06"]
 [Site "Palma de Mallorca"]
 [Date "1969.??.??"]
-[Round "21.E06"]
+[Round "21.14"]
 [White "A. Medina Garcia"]
 [Black "H. Mecking"]
 [Result "0-1"]
 [FEN "5r1k/p6p/1p1p1qp1/2pQpr2/8/2PP2P1/PP2RPKP/5R2 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "21"]
 [Section "Book Exercises"]
 [Topic "Exercise 21-6 (***)"]
 
-{ Black to move and win. } 1... Rf3 { 1 point. } ( 1... e4
-{ Activating pawns in the centre (2 points). } 2. Qxe4 ( 2. Qc4 d5 3. Qb5 e3 4.
-Rxe3 ( 4. d4 Rxf2+ 5. Rexf2 exf2 6. Qd3 { White can scrape home with a draw. }
-) ( 4. f4 Qe6 { Also very strong. } ( 4... d4 5. Rc1 g5 6. cxd4 gxf4 7. Kh1
-fxg3 8. Qd7 cxd4 9. Rg1 Rf2 { Decisive attack. } ) ) 4... Rxf2+ 5. Rxf2 Qxf2+
-{ Winning for Black. } ) 2... Re5 3. Qg4 h5 { Winning for Black (1 point). } )
-0-1
+{ Position given as a starting diagram.
+
+Black to move.
+Exercise 21-6 (***) }
+1... e4 { Activating pawns in the centre (2 points). [%csl Ge4] } ( 1... Rf3
+{ Passive try earns 1 point. } ) 2. Qc4 ( 2. Qxe4 Re5 3. Qg4 h5
+{ Winning for Black (1 point). } ) 2... d5 3. Qb5 e3 4. f4 ( 4. Rxe3 Rxf2+ 5.
+Rxf2 Qxf2+ { Winning for Black. } ) ( 4. d4 Rxf2+ 5. Rexf2 exf2 6. Qd3
+{ White can scrape home with a draw. } ) 4... d4 ( 4... Qe6
+{ Also very strong. } ) 5. Rc1 g5 6. cxd4 gxf4 7. Kh1 fxg3 8. Qd7 cxd4 9. Rg1
+Rf2 { Decisive attack. Black wins. } 0-1
 
 
 
-[Event "Chapter 21: Pawn Combinations - Exercise 7"]
+[Event "Pawn Combinations - Exercise 07"]
 [Site "Siegen"]
 [Date "1970.??.??"]
-[Round "21.E07"]
+[Round "21.15"]
 [White "I. Csom"]
 [Black "T. Ghitescu"]
 [Result "1-0"]
 [FEN "8/3P1pkp/2n2Np1/8/5b2/B6P/5PP1/6K1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "21"]
 [Section "Book Exercises"]
 [Topic "Exercise 21-7 (**)"]
 
-{ White to move and win. } 1. Be7 { 1 point. } 1... Bc7 ( 1... Nxe7 2. Ne8+ Kf8
-3. d8=Q { Winning easily. } ) ( 1... Bg5 2. Ne8+ Kh6 3. Bf8+ Kh5 4. Ng7+
-{ 1 point. } 4... Kh6 ( 4... Kh4 5. Kh2 { Threatening g3#. } 5... Bf4+ ( 5...
-Bd8 6. f4 { Renewing the unstoppable g3# threat. } ) 6. g3+ { Winning. } ) 5.
-Nf5+ Kh5 6. g4# ) 2. Ne8+ { Winning the bishop. } 1-0
+{ Position given as a starting diagram.
+
+White to move.
+Exercise 21-7 (**) } 1.
+Be7 { Dominating bishop move (1 point). [%csl Ge7] } 1... Bg5 ( 1... Bc7 2.
+Ne8+ { Winning the bishop. } ) ( 1... Nxe7 2. Ne8+ Kf8 3. d8=Q
+{ Winning easily. } ) 2. Ne8+ Kh6 3. Bf8+ Kh5 4. Ng7+
+{ Driving the king (1 point). } 4... Kh4 ( 4... Kh6 5. Nf5+ Kh5 6. g4#
+{ Checkmate. } ) 5. Kh2 { Creating unstoppable mating threats. } 5... Bd8 (
+5... Bf4+ 6. g3+ { Winning. } ) 6. f4
+{ Renewing the unstoppable checkmate threat with the g-pawn. Black resigned. }
+1-0
 
 
 
-[Event "Chapter 21: Pawn Combinations - Exercise 8"]
+[Event "Pawn Combinations - Exercise 08"]
 [Site "USSR"]
 [Date "1971.??.??"]
-[Round "21.E08"]
+[Round "21.16"]
 [White "B. Gulko"]
 [Black "K. Grigorian"]
 [Result "1-0"]
 [FEN "4r1k1/4P1p1/7p/1pp1N3/7P/4q2n/P5Q1/5R1K w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "21"]
 [Section "Book Exercises"]
 [Topic "Exercise 21-8 (**)"]
 
-{ White to move and win. } 1. Ng6 { 1 point. } ( 1. Rf8+ Kh7 ( 1... Rxf8 2.
-Qd5+ { 1 point. } 2... Kh8 ( 2... Kh7 3. exf8=N+ { 1 point underpromotion. }
-3... Kh8 4. Neg6# { Double knight checkmate. } ) 3. exf8=Q+ { White wins. } )
-2. Qg6# ) 1-0
+{ Position given as a starting diagram.
+
+White to move.
+Exercise 21-8 (**) } 1.
+Rf8+ { Forcing rook sacrifice (1 point). } ( 1. Ng6 { Also strong (1 point). }
+) 1... Rxf8 ( 1... Kh7 2. Qg6# { Checkmate. } ) 2. Qd5+
+{ Decisive central queen check (1 point). } 2... Kh7 ( 2... Kh8 3. exf8=Q+
+{ White promotes with check and wins. } ) 3. exf8=N+
+{ Underpromotion check! (1 point) [%csl Nf8] } 3... Kh8 4. Neg6#
+{ Double knight checkmate! [%csl Ng6] } 1-0
 
 
 
-[Event "Chapter 21: Pawn Combinations - Exercise 9"]
+[Event "Pawn Combinations - Exercise 09"]
 [Site "Lemberg"]
 [Date "1926.??.??"]
-[Round "21.E09"]
+[Round "21.17"]
 [White "Piotrowski"]
 [Black "Tannenberg"]
 [Result "1-0"]
 [FEN "3Q4/p3b1k1/2p2rPp/2q5/4B3/P2P4/7P/6RK w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "21"]
 [Section "Book Exercises"]
 [Topic "Exercise 21-9 (*)"]
 
-{ White to move and win. } 1. Qh8+ { Decoying the king. } 1... Kxh8 2. g7+ Kg8
-3. Bh7+ Kxh7 4. g8=Q# { 1 point. } 1-0
+{ Position given as a starting diagram.
+
+White to move.
+Exercise 21-9 (*) } 1.
+Qh8+ { Decoying the black king. } 1... Kxh8 2. g7+ Kg8 3. Bh7+
+{ Clearing the queening square. } 3... Kxh7 4. g8=Q#
+{ Pawn promotion checkmate! (1 point) [%csl Qg8] } 1-0
 
 
 
-[Event "Chapter 21: Pawn Combinations - Exercise 10"]
+[Event "Pawn Combinations - Exercise 10"]
 [Site "Analysis"]
 [Date "1979.??.??"]
-[Round "21.E10"]
+[Round "21.18"]
 [White "E. Melnichenko"]
 [Black "Study"]
 [Result "1-0"]
 [FEN "8/5p2/8/5KPp/7k/7p/7P/8 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "21"]
 [Section "Book Exercises"]
 [Topic "Exercise 21-10 (**)"]
 
-{ White to move and win. } 1. Kf4 { Wrong move. } ( 1. g6 f6 ( 1... fxg6+ 2.
-Kf4 { Zugzwang. } 2... g5+ 3. Kf5 ( 3. Kf3 g4+ 4. Kf4 g3 5. hxg3# { 2 points. }
-) 3... g4 4. Kf4 g3 5. hxg3# ) 2. Kxf6 { Winning. } ) 1... f5
-{ Drawing for Black. } 1-0
+{ Position given as a starting diagram.
+
+White to move.
+Exercise 21-10 (**) }
+1. g6 { Sacrificing to induce zugzwang (2 points). [%csl Gg6] } ( 1. Kf4 f5
+{ Drawing for Black. } ) 1... fxg6+ ( 1... f6 2. Kxf6 { Winning. } ) 2. Kf4
+{ Zugzwang. } 2... g5+ 3. Kf3 ( 3. Kf5 g4 4. Kf4 g3 5. hxg3# { Mating. } ) 3...
+g4+ 4. Kf4 g3 5. hxg3# { Checkmate delivered by the pawn! [%csl Gg3] } 1-0
 
 
 
-[Event "Chapter 21: Pawn Combinations - Exercise 11"]
+[Event "Pawn Combinations - Exercise 11"]
 [Site "Ostend"]
 [Date "1907.??.??"]
-[Round "21.E11"]
+[Round "21.19"]
 [White "R. Spielmann"]
 [Black "L. Forgacs"]
 [Result "0-1"]
 [FEN "r1bq1rk1/ppp2pp1/1bnp1n1p/8/2BPP3/2N1BN1P/PP3PP1/R2Q1RK1 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "21"]
 [Section "Book Exercises"]
 [Topic "Exercise 21-11 (*)"]
 
-{ Black to move and win material. } 1... Nxe4
-{ Pawn fork combination (1 point). } 2. Nxe4 d5 3. Bxd5 Qxd5 4. Nc3 Qd6
-{ Black has won the bishop pair and stands well. } 0-1
+{ Position given as a starting diagram.
+
+Black to move.
+Exercise 21-11 (*) }
+1... Nxe4 { The opening move of the pawn fork combination (1 point). } 2. Nxe4
+d5 { The pawn fork recovers the piece. [%csl Gd5] } 3. Bxd5 Qxd5 4. Nc3 Qd6
+{ Black has obtained the bishop pair and stands well. } 0-1
 
 
 
-[Event "Chapter 21: Pawn Combinations - Exercise 12"]
+[Event "Pawn Combinations - Exercise 12"]
 [Site "Moscow"]
 [Date "1949.??.??"]
-[Round "21.E12"]
+[Round "21.20"]
 [White "Goljak"]
 [Black "Gajduk"]
 [Result "1-0"]
 [FEN "1nk1r1r1/pp2n1pp/4p3/q2pPp1N/b1pP1P2/B1P2R2/2P1B1PP/R2Q2K1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "21"]
 [Section "Book Exercises"]
 [Topic "Exercise 21-12 (*)"]
 
-{ White to move and win. } 1. Nf6 ( 1. Bb4 { More precise move order. } 1...
-Qb5 2. Nf6 gxf6 3. exf6 Ng6 4. f7 { 1 point. } ) 1... gxf6 2. exf6 { 1 point. }
-2... Nec6 ( 2... Ng6 3. f7 Qc7 4. fxe8=Q+ Rxe8
-{ White is only slightly better. } ) ( 2... Rgf8 3. Bxe7 Rf7 4. Re3 Nd7 5. Bh5
-Rexe7 6. fxe7 Rxe7 7. Qe1 { White wins. } ) 3. f7 { Winning. } 1-0
+{ Position given as a starting diagram.
+
+White to move.
+Exercise 21-12 (*)
+
+Score:
+16-19 points: Excellent - Masterful tactical execution
+13-15 points: Good - Solid grasp of pawn combinations
+9-12 points: Pass mark - Adequate pawn calculation
+Below 9 points: Repeat the exercises }
+1. Bb4 { The precise move order deflecting the black queen. } ( 1. Nf6 gxf6 2.
+exf6 { Awarded 1 point, but allows defensive resources. } ) 1... Qb5 2. Nf6
+{ Sacrificing the knight to create an advanced passed pawn. } 2... gxf6 3. exf6
+Ng6 4. f7
+{ The pawn fork on the 7th rank wins decisive material (1 point). [%csl Gf7] }
+1-0
 
 
 
