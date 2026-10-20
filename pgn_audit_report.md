@@ -697,3 +697,81 @@ The following 19 positions from Chapter 3 are given purely as tactical diagrams 
 - **Automated PGN Linter (`docs/validate_pgn.py`):** **0 issues across all 5 files.**
 - **Move Legality & Board Consistency:** **100% legal under `python-chess`.**
 - **Clean Encoding:** UTF-8 verified, zero replacement glyphs.
+
+
+---
+
+## 🔍 Module 08 Detailed Audit & Editing Report
+
+- **Course:** `yusupov_fundamentals_1` (*Build Up Your Chess 1: The Fundamentals*)
+- **Module:** Module 08: Centralizing the pieces
+- **Source Chapter:** Chapter 8: Centralizing the pieces (Book pages 84–93, PDF pages 88–97)
+- **Matching Booklet PDF:** [`Chapter08_Centralizing_the_pieces.pdf`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/chapters/yusupov_fundamentals_1/Chapter08_Centralizing_the_pieces/Chapter08_Centralizing_the_pieces.pdf)
+- **Edited PGN Files:**
+  1. [`chapters/yusupov_fundamentals_1/Chapter08_Centralizing_the_pieces/Chapter08_Centralizing_the_pieces.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/chapters/yusupov_fundamentals_1/Chapter08_Centralizing_the_pieces/Chapter08_Centralizing_the_pieces.pgn)
+  2. [`PGN Database/yusupov_fundamentals_1/Chapter08_Centralizing_the_pieces.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/Chapter08_Centralizing_the_pieces.pgn)
+  3. [`PGN Database/yusupov_fundamentals_1/modules/Chapter08_Theory.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/modules/Chapter08_Theory.pgn)
+  4. [`PGN Database/yusupov_fundamentals_1/modules/Chapter08_Book_Exercises.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/modules/Chapter08_Book_Exercises.pgn)
+  5. [`PGN Database/yusupov_fundamentals_1/modules/Chapter08_Lichess_Exercises.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/modules/Chapter08_Lichess_Exercises.pgn)
+  6. Synchronized master: [`PGN Database/yusupov_fundamentals_1/Complete_Course_All_Chapters.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/Complete_Course_All_Chapters.pgn)
+
+### 1. Games and Exercises Checked
+- **Total games audited:** **44**
+  - **Theory Examples:** 8 (Diagrams 8-1 to 8-8)
+  - **Book Exercises:** 12 (Exercises 8-1 to 8-12)
+  - **Practice Exercises:** 24 (Lichess tactical puzzles 01 to 24)
+
+### 2. Move 1 Reconstruction (Rule B)
+- Reconstructed and restored complete game scores starting from Move 1 for H. Pillsbury vs. G. Marco, Paris 1900 across all 3 of its instructional stages:
+  - **Example 06 (Posting up a knight on e5):** Full game from move 1 to 26 (`1.d4 d5 2.c4 e6 3.Nc3 Nf6 4.Bg5 Be7 5.e3 O-O 6.Nf3 b6 7.Bd3 Bb7 8.cxd5 exd5 9.Ne5 Nbd7 10.f4 c5 11.O-O c4? 12.Bc2 a6 13.Qf3 b5 14.Qh3 g6 15.f5 b4 16.fxg6 hxg6 17.Qh4!? bxc3 18.Nxd7! Qxd7 19.Rxf6! a5 20.Raf1 Ra6 21.Bxg6! fxg6 22.Rxf8+ Bxf8 23.Rxf8+! Kxf8 24.Qh8+ Kf7 25.Qh7+ Ke8 26.Qxd7+! 1-0`).
+  - **Example 07 (Opening lines):** Full score from move 1 to 26 with featured pedagogical focus on move 15 (`15.f5!`).
+  - **Example 08 (Decisive breakthrough):** Full score from move 1 to 26 with featured pedagogical focus on move 21 (`21.Bxg6!`).
+
+### 3. Diagram-Only Positions (Rule B)
+- Retained `[SetUp "1"]`, `[FEN "..."]`, and the mandatory starting comment notice `Position given as a starting diagram.` for positions where opening moves are not given in the source literature:
+  - **Theory Examples:** 8-1 and 8-2 (S. Tarrasch vs. A. Rubinstein, San Sebastian 1912 - endgame tabiya), 8-3 (P. Keres vs. R. Fischer, Curacao 1962 - queen save), 8-4 and 8-5 (A. Nimzowitsch vs. V. Vukovic, Kecskemet 1927 - queen centralization).
+  - **Book Exercises:** 8-1 through 8-12.
+  - **Lichess Exercises:** 8-1 through 8-24.
+
+### 4. Moves Hidden in Comments & Mainline Inversion Corrections (Rule A)
+- **Mainline Construction Guarantee:** Rectified widespread baseline defects where wrong tries were mistakenly stored as mainlines. Restored the textbook solution as the primary continuation across all exercises:
+  - Diag 8-3: `1.Qe5!!` restored as mainline; `1.Bf5+?` and `1.Bg4!` branched as sidelines.
+  - Diag 8-4: `1.Qh5!` restored as mainline; `1.h3` branched as sideline.
+  - Ex 8-1: `1.Re5!` restored as mainline; `1.Rxf8+?` and `1.Ne5?` branched as sidelines.
+  - Ex 8-2: `1.Nd4!` restored as mainline; `1.Qd3?` and `1.Bb2` branched as sidelines.
+  - Ex 8-4: `1.f4!` restored as mainline; `1.Qh5` and `1.Nxg6` branched as sidelines.
+  - Ex 8-5: `1...Re6!` restored as mainline; `1...Nd6` (corrected from book typo `1...Rd6`) branched as sideline.
+  - Ex 8-6: `1.Be4!` restored as mainline; `1.Rb7` and `1.Rb1` branched as sidelines. Corrected move 12 node branching.
+  - Ex 8-7: `1.b5!` restored as mainline; `1.Nd5` and `1.Rd5` branched as sidelines.
+  - Ex 8-8: `1.Ne3!` restored as mainline; `1.Qd3` and `1.Qd4` branched as sidelines.
+  - Ex 8-9: `1.Bxb6!` restored as mainline; `3.Nxe7+?` and `5.Nf6+?!` branched as sidelines.
+  - Ex 8-10: `1.Ne5!` restored as mainline; `1.Ba5` and `1.Nxe4` branched as sidelines.
+  - Ex 8-12: `1...Be4!` restored as mainline; `1...h6`, `1...e4?!`, and `1...Qe4` branched as sidelines.
+- **Interactive Sidelines & Resignation Variations:**
+  - Ex 8-1: `3...Qg3 4.Rxe7 +-`.
+  - Ex 8-2: `5.Rfc1!` alternative.
+  - Ex 8-5: `2...Rc8? 3.Qxc8! +-` under `1...Nd6 2.Rd7`.
+  - Ex 8-8: `2...Qxf5 3.Rxd8! Rxd8 4.Qg7#`.
+  - Ex 8-10: `2...Qxg3 3.Rxf2 Qe3 4.Re2 Qf4 5.Nxf7 +-`.
+  - Ex 8-12: `5.Rxg7 Bxg2+! 6.Kxg2 Rb2+ 7.Kh1 Qd5+ -+` and `5.Rf1 Rb2 6.Bg4+ Kd5 7.Bf3 Bxf3 8.gxf3 Rxa2 -+`.
+- **Naked Moves Purged:** Cleaned all comment annotations of bare algebraic notation.
+
+### 5. Theory Added & Self-Contained Pedagogy (Rules C & D)
+- **Theoretical Fundamentals:** Integrated comprehensive instructional introductions:
+  - Dominating the centre is an essential strategic goal across opening, middlegame, and endgame.
+  - Relative piece values increase in the centre: a central knight commands up to 8 squares compared to 2 or 4 on the rim.
+  - King centralization in the endgame: the king shifts from safety seeker to active attacker on d4 or e5.
+  - Queen centralization for dynamic equilibrium, perpetual check saves, and board-wide restraint.
+  - Pillsbury's setup: posting up a knight on e5 anchored by d4 and f4 pawn chains.
+- **End-of-Game Takeaways:** Added memorable takeaways at the conclusion of every theory example.
+- **Visual Board Annotations:** Standardized visual arrows (`%cal`) and highlights (`%csl`).
+
+### 6. Clean Text & Tone (Rule E)
+- Purged all instances of author names: replaced `A.Yusupov` with `Black` in Ex 8-5 (`[White "A. Anastasian"]`, `[Black "Black"]`).
+- Purged all `Chapter 08:` prefixes and forbidden `[Chapter]` tags.
+- Standardized event headers to `[Event "Centralizing the Pieces - ..."]`.
+
+### 7. Validation Sign-Off
+- **Automated PGN Linter (`docs/validate_pgn.py`):** **0 issues across all 5 files.**
+- **Move Legality & Board Consistency:** **100% legal under `python-chess`.**
+- **Clean Encoding:** UTF-8 verified, zero replacement glyphs.

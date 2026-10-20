@@ -1,4 +1,4 @@
-[Event "Chapter 08: Centralizing the Pieces - Lichess Exercise 01"]
+[Event "Centralizing the Pieces - Practice 01"]
 [Site "https://lichess.org/training/00d6g"]
 [Date "2026.10.11"]
 [Round "8.51"]
@@ -8,20 +8,20 @@
 [FEN "r7/1p4pk/2p1n3/p2p1nPp/7P/3P1P1B/PP6/2K4R w - - 0 24"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "8"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00d6g"]
 [PuzzleRating "949"]
 [Difficulty "★"]
 [Themes "advantage endgame fork hangingPiece short"]
 
-{ Lichess Tactical Exercise #1
+{ PRACTICE EXERCISE #01
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 00d6g
 Difficulty Rating: 949 (★)
 Themes: advantage endgame fork hangingPiece short
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gh3,Gf5,Rd3,Re6][%cal Gh3f5,Rf5d3,Rf5e6] }
 24. Bxf5+ { Forcing check! [%csl Gf5][%cal Gh3f5] } 24... g6
 { [%csl Gg6][%cal Gg7g6] } 25. Bxe6
@@ -29,7 +29,7 @@ Objective: Find the forced tactical sequence! [%csl Gh3,Gf5,Rd3,Re6][%cal Gh3f5,
 
 
 
-[Event "Chapter 08: Centralizing the Pieces - Lichess Exercise 02"]
+[Event "Centralizing the Pieces - Practice 02"]
 [Site "https://lichess.org/training/010hY"]
 [Date "2026.10.11"]
 [Round "8.52"]
@@ -39,20 +39,20 @@ Objective: Find the forced tactical sequence! [%csl Gh3,Gf5,Rd3,Re6][%cal Gh3f5,
 [FEN "4r1k1/4rp2/2p4p/p2PNQp1/8/2P5/Pq3PPP/R3R1K1 b - - 0 26"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "8"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "010hY"]
 [PuzzleRating "972"]
 [Difficulty "★"]
 [Themes "crushing middlegame short"]
 
-{ Lichess Tactical Exercise #2
+{ PRACTICE EXERCISE #02
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 010hY
 Difficulty Rating: 972 (★)
 Themes: crushing middlegame short
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Ge7,Ge5][%cal Ge7e5] }
 26... Rxe5 { [%csl Ge5][%cal Ge7e5] } 27. Qxe5 { [%csl Ge5][%cal Gf5e5] } 27...
 Rxe5
@@ -60,7 +60,7 @@ Rxe5
 
 
 
-[Event "Chapter 08: Centralizing the Pieces - Lichess Exercise 03"]
+[Event "Centralizing the Pieces - Practice 03"]
 [Site "https://lichess.org/training/01A3W"]
 [Date "2026.10.11"]
 [Round "8.53"]
@@ -70,20 +70,20 @@ Rxe5
 [FEN "4r3/pp5p/4k3/2p1r3/3p4/PP1P4/3KR2P/5R2 w - - 2 32"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "8"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01A3W"]
 [PuzzleRating "1010"]
 [Difficulty "★"]
 [Themes "attraction crushing endgame exposedKing long rookEndgame skewer"]
 
-{ Lichess Tactical Exercise #3
+{ PRACTICE EXERCISE #03
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 01A3W
 Difficulty Rating: 1010 (★)
 Themes: attraction crushing endgame exposedKing long rookEndgame skewer
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Ge2,Ge5][%cal Ge2e5] }
 32. Rxe5+ { Forcing check! [%csl Ge5][%cal Ge2e5] } 32... Kxe5
 { [%csl Ge5][%cal Ge6e5] } 33. Re1+ { Forcing check! [%csl Ge1][%cal Gf1e1] }
@@ -92,7 +92,7 @@ Objective: Find the forced tactical sequence! [%csl Ge2,Ge5][%cal Ge2e5] }
 
 
 
-[Event "Chapter 08: Centralizing the Pieces - Lichess Exercise 04"]
+[Event "Centralizing the Pieces - Practice 04"]
 [Site "https://lichess.org/training/01kSp"]
 [Date "2026.10.11"]
 [Round "8.54"]
@@ -102,20 +102,20 @@ Objective: Find the forced tactical sequence! [%csl Ge2,Ge5][%cal Ge2e5] }
 [FEN "8/6k1/2bb2pp/4pP2/6P1/3BBPKP/8/8 b - - 0 38"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "8"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01kSp"]
 [PuzzleRating "1050"]
 [Difficulty "★"]
 [Themes "bishopEndgame crushing discoveredAttack discoveredCheck endgame short"]
 
-{ Lichess Tactical Exercise #4
+{ PRACTICE EXERCISE #04
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 01kSp
 Difficulty Rating: 1050 (★)
 Themes: bishopEndgame crushing discoveredAttack discoveredCheck endgame short
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Ge5,Ge4][%cal Ge5e4] }
 38... e4+ { Forcing check! [%csl Ge4][%cal Ge5e4] } 39. f4
 { [%csl Gf4][%cal Gf3f4] } 39... exd3
@@ -123,7 +123,7 @@ Objective: Find the forced tactical sequence! [%csl Ge5,Ge4][%cal Ge5e4] }
 
 
 
-[Event "Chapter 08: Centralizing the Pieces - Lichess Exercise 05"]
+[Event "Centralizing the Pieces - Practice 05"]
 [Site "https://lichess.org/training/01n9x"]
 [Date "2026.10.11"]
 [Round "8.55"]
@@ -133,20 +133,20 @@ Objective: Find the forced tactical sequence! [%csl Ge5,Ge4][%cal Ge5e4] }
 [FEN "2b5/4n2p/pB1kp1p1/P4pP1/2KP1P1P/3B4/8/8 w - - 9 49"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "8"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01n9x"]
 [PuzzleRating "1053"]
 [Difficulty "★"]
 [Themes "crushing endgame short"]
 
-{ Lichess Tactical Exercise #5
+{ PRACTICE EXERCISE #05
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 01n9x
 Difficulty Rating: 1053 (★)
 Themes: crushing endgame short
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gb6,Gc5][%cal Gb6c5] }
 49. Bc5+ { Forcing check! [%csl Gc5][%cal Gb6c5] } 49... Kd7
 { [%csl Gd7][%cal Gd6d7] } 50. Bxe7
@@ -154,7 +154,7 @@ Objective: Find the forced tactical sequence! [%csl Gb6,Gc5][%cal Gb6c5] }
 
 
 
-[Event "Chapter 08: Centralizing the Pieces - Lichess Exercise 06"]
+[Event "Centralizing the Pieces - Practice 06"]
 [Site "https://lichess.org/training/00DEc"]
 [Date "2026.10.11"]
 [Round "8.56"]
@@ -164,20 +164,20 @@ Objective: Find the forced tactical sequence! [%csl Gb6,Gc5][%cal Gb6c5] }
 [FEN "8/p5pk/1p3b1p/3r3P/6P1/3nBN2/P4PK1/3R4 b - - 4 30"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "8"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00DEc"]
 [PuzzleRating "1091"]
 [Difficulty "★"]
 [Themes "crushing discoveredAttack endgame short"]
 
-{ Lichess Tactical Exercise #6
+{ PRACTICE EXERCISE #06
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 00DEc
 Difficulty Rating: 1091 (★)
 Themes: crushing discoveredAttack endgame short
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gd3,Gf4][%cal Gd3f4] }
 30... Nf4+ { Forcing check! [%csl Gf4][%cal Gd3f4] } 31. Bxf4
 { [%csl Gf4][%cal Ge3f4] } 31... Rxd1
@@ -185,7 +185,7 @@ Objective: Find the forced tactical sequence! [%csl Gd3,Gf4][%cal Gd3f4] }
 
 
 
-[Event "Chapter 08: Centralizing the Pieces - Lichess Exercise 07"]
+[Event "Centralizing the Pieces - Practice 07"]
 [Site "https://lichess.org/training/00OxK"]
 [Date "2026.10.11"]
 [Round "8.57"]
@@ -195,20 +195,20 @@ Objective: Find the forced tactical sequence! [%csl Gd3,Gf4][%cal Gd3f4] }
 [FEN "3r2k1/1p3p2/p1n2P2/2P3P1/1PR1p3/P2pP3/3B4/6K1 b - - 1 33"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "8"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00OxK"]
 [PuzzleRating "1149"]
 [Difficulty "★★"]
 [Themes "advantage endgame exposedKing fork long"]
 
-{ Lichess Tactical Exercise #7
+{ PRACTICE EXERCISE #07
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 00OxK
 Difficulty Rating: 1149 (★★)
 Themes: advantage endgame exposedKing fork long
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gc6,Ge5,Rd3,Rc4][%cal Gc6e5,Re5d3,Re5c4] }
 33... Ne5 { [%csl Ge5][%cal Gc6e5] } 34. Rxe4 { [%csl Ge4][%cal Gc4e4] } 34...
 Nf3+ { Forcing check! [%csl Gf3][%cal Ge5f3] } 35. Kf2
@@ -217,7 +217,7 @@ Nf3+ { Forcing check! [%csl Gf3][%cal Ge5f3] } 35. Kf2
 
 
 
-[Event "Chapter 08: Centralizing the Pieces - Lichess Exercise 08"]
+[Event "Centralizing the Pieces - Practice 08"]
 [Site "https://lichess.org/training/01Kjm"]
 [Date "2026.10.11"]
 [Round "8.58"]
@@ -227,20 +227,20 @@ Nf3+ { Forcing check! [%csl Gf3][%cal Ge5f3] } 35. Kf2
 [FEN "8/KP2r1pk/5p2/7p/4Q2P/8/8/8 b - - 0 72"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "8"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01Kjm"]
 [PuzzleRating "1189"]
 [Difficulty "★★"]
 [Themes "crushing endgame master skewer veryLong"]
 
-{ Lichess Tactical Exercise #8
+{ PRACTICE EXERCISE #08
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 01Kjm
 Difficulty Rating: 1189 (★★)
 Themes: crushing endgame master skewer veryLong
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Ge7,Ge4][%cal Ge7e4] }
 72... Rxe4 { [%csl Ge4][%cal Ge7e4] } 73. b8=Q { [%csl Gb8][%cal Gb7b8] } 73...
 Ra4+ { Forcing check! [%csl Ga4][%cal Ge4a4] } 74. Kb7
@@ -250,7 +250,7 @@ Ra4+ { Forcing check! [%csl Ga4][%cal Ge4a4] } 74. Kb7
 
 
 
-[Event "Chapter 08: Centralizing the Pieces - Lichess Exercise 09"]
+[Event "Centralizing the Pieces - Practice 09"]
 [Site "https://lichess.org/training/00aOF"]
 [Date "2026.10.11"]
 [Round "8.59"]
@@ -260,20 +260,20 @@ Ra4+ { Forcing check! [%csl Ga4][%cal Ge4a4] } 74. Kb7
 [FEN "3r2k1/pp2R2p/5pbQ/q2p4/6PP/1Br2P2/P1P5/5RK1 b - - 1 24"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "8"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00aOF"]
 [PuzzleRating "1245"]
 [Difficulty "★★"]
 [Themes "advantage fork middlegame short"]
 
-{ Lichess Tactical Exercise #9
+{ PRACTICE EXERCISE #09
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 00aOF
 Difficulty Rating: 1245 (★★)
 Themes: advantage fork middlegame short
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Ga5,Gc5,Rg1,Rc3][%cal Ga5c5,Rc5g1,Rc5c3] }
 24... Qc5+ { Forcing check! [%csl Gc5][%cal Ga5c5] } 25. Rf2
 { [%csl Gf2][%cal Gf1f2] } 25... Qxe7
@@ -281,7 +281,7 @@ Objective: Find the forced tactical sequence! [%csl Ga5,Gc5,Rg1,Rc3][%cal Ga5c5,
 
 
 
-[Event "Chapter 08: Centralizing the Pieces - Lichess Exercise 10"]
+[Event "Centralizing the Pieces - Practice 10"]
 [Site "https://lichess.org/training/01wap"]
 [Date "2026.10.11"]
 [Round "8.60"]
@@ -291,20 +291,20 @@ Objective: Find the forced tactical sequence! [%csl Ga5,Gc5,Rg1,Rc3][%cal Ga5c5,
 [FEN "8/5p2/4k3/6p1/4P1P1/3K4/8/8 b - - 6 56"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "8"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01wap"]
 [PuzzleRating "1464"]
 [Difficulty "★★"]
 [Themes "crushing endgame long master pawnEndgame quietMove zugzwang"]
 
-{ Lichess Tactical Exercise #10
+{ PRACTICE EXERCISE #10
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 01wap
 Difficulty Rating: 1464 (★★)
 Themes: crushing endgame long master pawnEndgame quietMove zugzwang
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Ge6,Ge5][%cal Ge6e5] }
 56... Ke5 { [%csl Ge5][%cal Ge6e5] } 57. Ke3 { [%csl Ge3][%cal Gd3e3] } 57...
 f6 { [%csl Gf6][%cal Gf7f6] } 58. Kf3 { [%csl Gf3][%cal Ge3f3] } 58... Kd4
@@ -312,7 +312,7 @@ f6 { [%csl Gf6][%cal Gf7f6] } 58. Kf3 { [%csl Gf3][%cal Ge3f3] } 58... Kd4
 
 
 
-[Event "Chapter 08: Centralizing the Pieces - Lichess Exercise 11"]
+[Event "Centralizing the Pieces - Practice 11"]
 [Site "https://lichess.org/training/00KSB"]
 [Date "2026.10.11"]
 [Round "8.61"]
@@ -322,20 +322,20 @@ f6 { [%csl Gf6][%cal Gf7f6] } 58. Kf3 { [%csl Gf3][%cal Ge3f3] } 58... Kd4
 [FEN "7r/4kpRp/2p2p1P/p1P1n3/Pp6/1B6/5PP1/6K1 w - - 3 36"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "8"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00KSB"]
 [PuzzleRating "1478"]
 [Difficulty "★★"]
 [Themes "crushing endgame short"]
 
-{ Lichess Tactical Exercise #11
+{ PRACTICE EXERCISE #11
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 00KSB
 Difficulty Rating: 1478 (★★)
 Themes: crushing endgame short
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gf2,Gf4][%cal Gf2f4] }
 36. f4 { [%csl Gf4][%cal Gf2f4] } 36... Nd7 { [%csl Gd7][%cal Ge5d7] } 37.
 Rxf7+ { Decisive check winning overwhelming material! [%csl Gf7][%cal Gg7f7] }
@@ -343,7 +343,7 @@ Rxf7+ { Decisive check winning overwhelming material! [%csl Gf7][%cal Gg7f7] }
 
 
 
-[Event "Chapter 08: Centralizing the Pieces - Lichess Exercise 12"]
+[Event "Centralizing the Pieces - Practice 12"]
 [Site "https://lichess.org/training/00j1r"]
 [Date "2026.10.11"]
 [Round "8.62"]
@@ -353,26 +353,26 @@ Rxf7+ { Decisive check winning overwhelming material! [%csl Gf7][%cal Gg7f7] }
 [FEN "8/2r1b3/1pk5/6P1/5q2/3R4/Q1P1K3/8 w - - 5 38"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "8"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00j1r"]
 [PuzzleRating "1591"]
 [Difficulty "★★"]
 [Themes "dovetailMate endgame mate mateIn1 oneMove"]
 
-{ Lichess Tactical Exercise #12
+{ PRACTICE EXERCISE #12
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 00j1r
 Difficulty Rating: 1591 (★★)
 Themes: dovetailMate endgame mate mateIn1 oneMove
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Ga2,Gd5,Rc6][%cal Ga2d5] }
 38. Qd5# { Checkmate! The king has no escape. [%csl Gd5,Rd5][%cal Ga2d5] } *
 
 
 
-[Event "Chapter 08: Centralizing the Pieces - Lichess Exercise 13"]
+[Event "Centralizing the Pieces - Practice 13"]
 [Site "https://lichess.org/training/002Ua"]
 [Date "2026.10.11"]
 [Round "8.63"]
@@ -382,20 +382,20 @@ Objective: Find the forced tactical sequence! [%csl Ga2,Gd5,Rc6][%cal Ga2d5] }
 [FEN "r4rk1/pp3ppp/3p1q2/P1P1p3/2B5/2B2n2/2P2P1P/R2Q1R1K b - - 1 16"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "8"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "002Ua"]
 [PuzzleRating "1646"]
 [Difficulty "★★★"]
 [Themes "crushing kingsideAttack middlegame short"]
 
-{ Lichess Tactical Exercise #13
+{ PRACTICE EXERCISE #13
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 002Ua
 Difficulty Rating: 1646 (★★★)
 Themes: crushing kingsideAttack middlegame short
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gf6,Gf4][%cal Gf6f4] }
 16... Qf4 { [%csl Gf4][%cal Gf6f4] } 17. Qxf3 { [%csl Gf3][%cal Gd1f3] } 17...
 Qxf3+ { Decisive check winning overwhelming material! [%csl Gf3][%cal Gf4f3] }
@@ -403,7 +403,7 @@ Qxf3+ { Decisive check winning overwhelming material! [%csl Gf3][%cal Gf4f3] }
 
 
 
-[Event "Chapter 08: Centralizing the Pieces - Lichess Exercise 14"]
+[Event "Centralizing the Pieces - Practice 14"]
 [Site "https://lichess.org/training/00rw0"]
 [Date "2026.10.11"]
 [Round "8.64"]
@@ -413,20 +413,20 @@ Qxf3+ { Decisive check winning overwhelming material! [%csl Gf3][%cal Gf4f3] }
 [FEN "r2q3k/5P2/2n3Bp/3p2pP/pp1b2Q1/6B1/1PP5/6K1 w - - 0 40"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "8"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00rw0"]
 [PuzzleRating "1674"]
 [Difficulty "★★★"]
 [Themes "exposedKing fork long mate mateIn3 middlegame sacrifice"]
 
-{ Lichess Tactical Exercise #14
+{ PRACTICE EXERCISE #14
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 00rw0
 Difficulty Rating: 1674 (★★★)
 Themes: exposedKing fork long mate mateIn3 middlegame sacrifice
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gg4,Gd4,Rh8,Rg1,Rb2][%cal Gg4d4,Rd4g1,Rd4b2] }
 40. Qxd4+ { Forcing check! [%csl Gd4][%cal Gg4d4] } 40... Nxd4
 { [%csl Gd4][%cal Gc6d4] } 41. Be5+ { Forcing check! [%csl Ge5][%cal Gg3e5] }
@@ -435,7 +435,7 @@ Objective: Find the forced tactical sequence! [%csl Gg4,Gd4,Rh8,Rg1,Rb2][%cal Gg
 
 
 
-[Event "Chapter 08: Centralizing the Pieces - Lichess Exercise 15"]
+[Event "Centralizing the Pieces - Practice 15"]
 [Site "https://lichess.org/training/01H66"]
 [Date "2026.10.11"]
 [Round "8.65"]
@@ -445,20 +445,20 @@ Objective: Find the forced tactical sequence! [%csl Gg4,Gd4,Rh8,Rg1,Rb2][%cal Gg
 [FEN "4r3/6K1/8/4R1P1/1PpP4/P1P3k1/8/4b3 b - - 6 52"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "8"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01H66"]
 [PuzzleRating "1692"]
 [Difficulty "★★★"]
 [Themes "advancedPawn crushing endgame pin promotion veryLong"]
 
-{ Lichess Tactical Exercise #15
+{ PRACTICE EXERCISE #15
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 01H66
 Difficulty Rating: 1692 (★★★)
 Themes: advancedPawn crushing endgame pin promotion veryLong
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Ge8,Ge5][%cal Ge8e5] }
 52... Rxe5 { [%csl Ge5][%cal Ge8e5] } 53. dxe5 { [%csl Ge5][%cal Gd4e5] } 53...
 Bxc3 { [%csl Gc3][%cal Ge1c3] } 54. Kg6 { [%csl Gg6][%cal Gg7g6] } 54... Bxe5
@@ -469,7 +469,7 @@ Bxc3 { [%csl Gc3][%cal Ge1c3] } 54. Kg6 { [%csl Gg6][%cal Gg7g6] } 54... Bxe5
 
 
 
-[Event "Chapter 08: Centralizing the Pieces - Lichess Exercise 16"]
+[Event "Centralizing the Pieces - Practice 16"]
 [Site "https://lichess.org/training/00zdb"]
 [Date "2026.10.11"]
 [Round "8.66"]
@@ -479,20 +479,20 @@ Bxc3 { [%csl Gc3][%cal Ge1c3] } 54. Kg6 { [%csl Gg6][%cal Gg7g6] } 54... Bxe5
 [FEN "3qr1k1/pb3p2/1p4pp/n1rp4/P1pRnN2/2P2N1P/BPQ2PP1/3R2K1 w - - 3 21"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "8"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00zdb"]
 [PuzzleRating "1828"]
 [Difficulty "★★★"]
 [Themes "advantage discoveredAttack master middlegame short"]
 
-{ Lichess Tactical Exercise #16
+{ PRACTICE EXERCISE #16
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 00zdb
 Difficulty Rating: 1828 (★★★)
 Themes: advantage discoveredAttack master middlegame short
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gd4,Ge4][%cal Gd4e4] }
 21. Rxe4 { [%csl Ge4][%cal Gd4e4] } 21... dxe4 { [%csl Ge4][%cal Gd5e4] } 22.
 Rxd8
@@ -500,7 +500,7 @@ Rxd8
 
 
 
-[Event "Chapter 08: Centralizing the Pieces - Lichess Exercise 17"]
+[Event "Centralizing the Pieces - Practice 17"]
 [Site "https://lichess.org/training/00iLe"]
 [Date "2026.10.11"]
 [Round "8.67"]
@@ -510,20 +510,20 @@ Rxd8
 [FEN "r1b1r1k1/pp1n1pb1/3p1q1p/2pP2p1/2P1B2P/4PNB1/PPQ2PP1/2KR3R b - - 0 15"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "8"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00iLe"]
 [PuzzleRating "1836"]
 [Difficulty "★★★"]
 [Themes "crushing middlegame short"]
 
-{ Lichess Tactical Exercise #17
+{ PRACTICE EXERCISE #17
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 00iLe
 Difficulty Rating: 1836 (★★★)
 Themes: crushing middlegame short
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Ge8,Ge4][%cal Ge8e4] }
 15... Rxe4 { [%csl Ge4][%cal Ge8e4] } 16. hxg5 { [%csl Gg5][%cal Gh4g5] } 16...
 hxg5
@@ -531,7 +531,7 @@ hxg5
 
 
 
-[Event "Chapter 08: Centralizing the Pieces - Lichess Exercise 18"]
+[Event "Centralizing the Pieces - Practice 18"]
 [Site "https://lichess.org/training/00kHM"]
 [Date "2026.10.11"]
 [Round "8.68"]
@@ -541,20 +541,20 @@ hxg5
 [FEN "3r1rk1/pp2npp1/1q2b2p/3p4/4N3/PBP2N1P/1P3PP1/R2Q1RK1 b - - 0 16"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "8"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00kHM"]
 [PuzzleRating "2048"]
 [Difficulty "★★★"]
 [Themes "crushing middlegame short"]
 
-{ Lichess Tactical Exercise #18
+{ PRACTICE EXERCISE #18
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 00kHM
 Difficulty Rating: 2048 (★★★)
 Themes: crushing middlegame short
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gd5,Ge4][%cal Gd5e4] }
 16... dxe4 { [%csl Ge4][%cal Gd5e4] } 17. Nd4 { [%csl Gd4][%cal Gf3d4] } 17...
 Rxd4
@@ -562,7 +562,7 @@ Rxd4
 
 
 
-[Event "Chapter 08: Centralizing the Pieces - Lichess Exercise 19"]
+[Event "Centralizing the Pieces - Practice 19"]
 [Site "https://lichess.org/training/02zji"]
 [Date "2026.10.11"]
 [Round "8.69"]
@@ -572,20 +572,20 @@ Rxd4
 [FEN "8/1p6/2p2k2/8/p4P2/P3K3/1P6/8 b - - 2 50"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "8"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "02zji"]
 [PuzzleRating "2164"]
 [Difficulty "★★★"]
 [Themes "crushing endgame pawnEndgame short"]
 
-{ Lichess Tactical Exercise #19
+{ PRACTICE EXERCISE #19
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 02zji
 Difficulty Rating: 2164 (★★★)
 Themes: crushing endgame pawnEndgame short
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gf6,Gf5][%cal Gf6f5] }
 50... Kf5 { [%csl Gf5][%cal Gf6f5] } 51. Kd4 { [%csl Gd4][%cal Ge3d4] } 51...
 Kxf4
@@ -593,7 +593,7 @@ Kxf4
 
 
 
-[Event "Chapter 08: Centralizing the Pieces - Lichess Exercise 20"]
+[Event "Centralizing the Pieces - Practice 20"]
 [Site "https://lichess.org/training/00ZvN"]
 [Date "2026.10.11"]
 [Round "8.70"]
@@ -603,20 +603,20 @@ Kxf4
 [FEN "8/8/8/4k1pp/5p2/4KPPP/8/8 w - - 0 36"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "8"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00ZvN"]
 [PuzzleRating "2210"]
 [Difficulty "★★★"]
 [Themes "crushing defensiveMove endgame long pawnEndgame"]
 
-{ Lichess Tactical Exercise #20
+{ PRACTICE EXERCISE #20
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 00ZvN
 Difficulty Rating: 2210 (★★★)
 Themes: crushing defensiveMove endgame long pawnEndgame
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gg3,Gf4][%cal Gg3f4] }
 36. gxf4+ { Forcing check! [%csl Gf4][%cal Gg3f4] } 36... gxf4+
 { Forcing check! [%csl Gf4][%cal Gg5f4] } 37. Kd3 { [%csl Gd3][%cal Ge3d3] }
@@ -625,7 +625,7 @@ Objective: Find the forced tactical sequence! [%csl Gg3,Gf4][%cal Gg3f4] }
 
 
 
-[Event "Chapter 08: Centralizing the Pieces - Lichess Exercise 21"]
+[Event "Centralizing the Pieces - Practice 21"]
 [Site "https://lichess.org/training/01Wye"]
 [Date "2026.10.11"]
 [Round "8.71"]
@@ -635,20 +635,20 @@ Objective: Find the forced tactical sequence! [%csl Gg3,Gf4][%cal Gg3f4] }
 [FEN "8/7P/8/2k1b3/2P1PpK1/1p6/8/3N4 b - - 2 59"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "8"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01Wye"]
 [PuzzleRating "2431"]
 [Difficulty "★★★"]
 [Themes "crushing endgame long"]
 
-{ Lichess Tactical Exercise #21
+{ PRACTICE EXERCISE #21
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 01Wye
 Difficulty Rating: 2431 (★★★)
 Themes: crushing endgame long
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gc5,Gc4][%cal Gc5c4] }
 59... Kxc4 { [%csl Gc4][%cal Gc5c4] } 60. Kf5 { [%csl Gf5][%cal Gg4f5] } 60...
 Kd4 { [%csl Gd4][%cal Gc4d4] } 61. h8=Q { [%csl Gh8][%cal Gh7h8] } 61... Bxh8
@@ -656,7 +656,7 @@ Kd4 { [%csl Gd4][%cal Gc4d4] } 61. h8=Q { [%csl Gh8][%cal Gh7h8] } 61... Bxh8
 
 
 
-[Event "Chapter 08: Centralizing the Pieces - Lichess Exercise 22"]
+[Event "Centralizing the Pieces - Practice 22"]
 [Site "https://lichess.org/training/01uH8"]
 [Date "2026.10.11"]
 [Round "8.72"]
@@ -666,20 +666,20 @@ Kd4 { [%csl Gd4][%cal Gc4d4] } 61. h8=Q { [%csl Gh8][%cal Gh7h8] } 61... Bxh8
 [FEN "3r4/R1R5/7k/p2r2pp/3p1P2/7P/6P1/7K w - - 0 51"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "8"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01uH8"]
 [PuzzleRating "2438"]
 [Difficulty "★★★"]
 [Themes "crushing endgame long quietMove rookEndgame"]
 
-{ Lichess Tactical Exercise #22
+{ PRACTICE EXERCISE #22
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 01uH8
 Difficulty Rating: 2438 (★★★)
 Themes: crushing endgame long quietMove rookEndgame
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gf4,Gf5][%cal Gf4f5] }
 51. f5 { [%csl Gf5][%cal Gf4f5] } 51... R5d7 { [%csl Gd7][%cal Gd5d7] } 52.
 Rxd7 { [%csl Gd7][%cal Gc7d7] } 52... Rxd7 { [%csl Gd7][%cal Gd8d7] } 53. Rxd7
@@ -687,7 +687,7 @@ Rxd7 { [%csl Gd7][%cal Gc7d7] } 52... Rxd7 { [%csl Gd7][%cal Gd8d7] } 53. Rxd7
 
 
 
-[Event "Chapter 08: Centralizing the Pieces - Lichess Exercise 23"]
+[Event "Centralizing the Pieces - Practice 23"]
 [Site "https://lichess.org/training/01M07"]
 [Date "2026.10.11"]
 [Round "8.73"]
@@ -697,20 +697,20 @@ Rxd7 { [%csl Gd7][%cal Gc7d7] } 52... Rxd7 { [%csl Gd7][%cal Gd8d7] } 53. Rxd7
 [FEN "1r6/2p4p/2r5/1N1p2p1/k4p2/2PRnP2/3R2PP/6K1 w - - 0 37"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "8"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01M07"]
 [PuzzleRating "2449"]
 [Difficulty "★★★"]
 [Themes "advantage endgame veryLong"]
 
-{ Lichess Tactical Exercise #23
+{ PRACTICE EXERCISE #23
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 01M07
 Difficulty Rating: 2449 (★★★)
 Themes: advantage endgame veryLong
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gb5,Gd4][%cal Gb5d4] }
 37. Nd4 { [%csl Gd4][%cal Gb5d4] } 37... Rb1+
 { Forcing check! [%csl Gb1][%cal Gb8b1] } 38. Kf2 { [%csl Gf2][%cal Gg1f2] }
@@ -720,7 +720,7 @@ Nd1+ { Forcing check! [%csl Gd1][%cal Ge3d1] } 40. Rxd1
 
 
 
-[Event "Chapter 08: Centralizing the Pieces - Lichess Exercise 24"]
+[Event "Centralizing the Pieces - Practice 24"]
 [Site "https://lichess.org/training/02sYm"]
 [Date "2026.10.11"]
 [Round "8.74"]
@@ -730,20 +730,20 @@ Nd1+ { Forcing check! [%csl Gd1][%cal Ge3d1] } 40. Rxd1
 [FEN "8/8/4pk1p/pp1r1pp1/3R4/P1P2PP1/1P2K2P/8 w - - 1 36"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "8"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "02sYm"]
 [PuzzleRating "2555"]
 [Difficulty "★★★"]
 [Themes "crushing endgame long rookEndgame"]
 
-{ Lichess Tactical Exercise #24
+{ PRACTICE EXERCISE #24
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 02sYm
 Difficulty Rating: 2555 (★★★)
 Themes: crushing endgame long rookEndgame
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gd4,Gd5][%cal Gd4d5] }
 36. Rxd5 { [%csl Gd5][%cal Gd4d5] } 36... exd5 { [%csl Gd5][%cal Ge6d5] } 37.
 Ke3 { [%csl Ge3][%cal Ge2e3] } 37... Ke5 { [%csl Ge5][%cal Gf6e5] } 38. f4+
