@@ -54,7 +54,7 @@ Position given as a starting diagram.
 
 This theme remains just as lethal in grandmaster practice. White's pieces are ideally mobilized to exploit the open e-file and transfer heavy artillery toward the black king. [%csl Ge5,Gg5][%cal Ge1e5,Qf6e5] }
 1. Re5 $1
-{ Threatening Rg5+ and mate in a few moves. Black resigned on account of inescapable mating lines. Takeaway: Invading open files with heavy pieces creates unstoppable threats when the defender's pieces are disconnected. [%csl Ge5,Gg5][%cal Ge1e5,Re5g5] }
+{ Threatening rook check on the g-file and mate in a few moves. Black resigned on account of inescapable mating lines. Takeaway: Invading open files with heavy pieces creates unstoppable threats when the defender's pieces are disconnected. [%csl Ge5,Gg5][%cal Ge1e5,Re5g5] }
 1... Rd7 { Defensive try bringing the rook to the 7th rank. } ( 1... Rf8
 { Defending along the f-file. } 2. Qg6+ $1
 { Queen infiltration taking away retreat squares. [%cal Qf6g6] } 2... Kh8 3.
@@ -162,7 +162,7 @@ In this encounter, an exchange sacrifice prepares the decisive discovered check.
 $3 { This exchange sacrifice prepares the discovered check! [%cal Rf2f3] } 2.
 gxf3 Nd4+ { Discovered check uncovering the rook on d2. [%cal Ne2d4,Rd2h2] } 3.
 Kh1 { The only legal king square (g2 is controlled by the d2-rook). } 3... Nxf3
-{ Reaching the classic Arabian mate setup. White has no defence against Rh2#. Takeaway: The knight on the 6th/3rd rank controls flight squares, allowing the rook to deliver checkmate on the edge. [%csl Gf3,Rh1][%cal Rd2h2] }
+{ Reaching the classic Arabian mate setup. White has no defence against the rook checkmate on h2. Takeaway: The knight on the 6th/3rd rank controls flight squares, allowing the rook to deliver checkmate on the edge. [%csl Gf3,Rh1][%cal Rd2h2] }
 ) 2. Nxd2 { White recaptures the rook, maintaining the material edge. } 0-1
 
 
@@ -212,7 +212,7 @@ Position given as a starting diagram.
 Wilhelm Steinitz uncorks one of the most famous tactical combinations in chess history.
 With the knight already posted controlling flight squares, Black unleashes a double sacrifice. [%csl Gf3,Gh1,Rg4][%cal Qd8h4,Rg8g1] }
 1... Qh4 $3
-{ Spectacular queen sacrifice! Threatening Qxh2# and deflecting the white rook. [%cal Qd8h4,Qh4h2] }
+{ Spectacular queen sacrifice! Threatening queen checkmate on h2 and deflecting the white rook. [%cal Qd8h4,Qh4h2] }
 2. Rxh4 { Defensive try capturing the queen. } ( 2. Kg2
 { King steps away trying to escape. } 2... Rxg4+ { [%cal Rg8g4] } 3. Kxf3 Qh3+
 { [%cal Qh4h3] } 4. Ke2 d3+ { [%cal d4d3] } 5. Kd2 Bxf2
@@ -305,7 +305,7 @@ Position given as a starting diagram.
 
 The queen and rook battery along an open file is no less dangerous than the queen and bishop battery. Operating along the h-file or g-file, it often forces decisive concessions or unstoppable checkmate. [%csl Gh2,Gh8][%cal Qe2h2,Rh1h8] }
 1. Qh2 $1
-{ Forming the battery! Black has no defence against Qh8#. Black resigned. Takeaway: Battery infiltration on the h-file leaves the defending king with no escape. [%csl Gh8][%cal Qe2h2,Qh2h8] }
+{ Forming the battery! Black has no defence against the queen checkmate on h8. Black resigned. Takeaway: Battery infiltration on the h-file leaves the defending king with no escape. [%csl Gh8][%cal Qe2h2,Qh2h8] }
 1-0
 
 

@@ -112,7 +112,7 @@ def build_ch01_theory():
 
     # The actual game move: Black resigned right after 1.Re5!
     n2, _ = add_san_move(n2, b2, "Re5", 
-        "Threatening Rg5+ and mate in a few moves. Black resigned on account of inescapable mating lines. Takeaway: Invading open files with heavy pieces creates unstoppable threats when the defender's pieces are disconnected.",
+        "Threatening rook check on the g-file and mate in a few moves. Black resigned on account of inescapable mating lines. Takeaway: Invading open files with heavy pieces creates unstoppable threats when the defender's pieces are disconnected.",
         cal=["Ge1e5", "Re5g5"], csl=["Ge5", "Gg5"], nags=[1])
 
     # Variation A: 1...Rd7 2.Rg5+ Kh7 3.Qg6+ (or 3.Rh5+ Kg8 4.Rh8#) 3...Kh8 4.Rh5+ Rh7 5.Rxh7#
@@ -302,7 +302,7 @@ def build_ch01_theory():
     n5, _ = add_san_move(n5, b5, "gxf3")
     n5, _ = add_san_move(n5, b5, "Nd4+", "Discovered check uncovering the rook on d2.", cal=["Ne2d4", "Rd2h2"])
     n5, _ = add_san_move(n5, b5, "Kh1", "The only legal king square (g2 is controlled by the d2-rook).")
-    n5, _ = add_san_move(n5, b5, "Nxf3", "Reaching the classic Arabian mate setup. White has no defence against Rh2#. Takeaway: The knight on the 6th/3rd rank controls flight squares, allowing the rook to deliver checkmate on the edge.", csl=["Gf3", "Rh1"], cal=["Rd2h2"])
+    n5, _ = add_san_move(n5, b5, "Nxf3", "Reaching the classic Arabian mate setup. White has no defence against the rook checkmate on h2. Takeaway: The knight on the 6th/3rd rank controls flight squares, allowing the rook to deliver checkmate on the edge.", csl=["Gf3", "Rh1"], cal=["Rd2h2"])
     games.append(g5)
 
     # ----------------------------------------------------
@@ -371,7 +371,7 @@ def build_ch01_theory():
     )
     b7 = g7.board()
     n7 = g7
-    n7, _ = add_san_move(n7, b7, "Qh4!!", "Spectacular queen sacrifice! Threatening Qxh2# and deflecting the white rook.", cal=["Qd8h4", "Qh4h2"], nags=[3])
+    n7, _ = add_san_move(n7, b7, "Qh4!!", "Spectacular queen sacrifice! Threatening queen checkmate on h2 and deflecting the white rook.", cal=["Qd8h4", "Qh4h2"], nags=[3])
 
     # Sideline 2.Rxh4
     v7a_b = b7.copy()
@@ -516,7 +516,7 @@ def build_ch01_theory():
     )
     b10 = g10.board()
     n10 = g10
-    n10, _ = add_san_move(n10, b10, "Qh2", "Forming the battery! Black has no defence against Qh8#. Black resigned. Takeaway: Battery infiltration on the h-file leaves the defending king with no escape.", cal=["Qe2h2", "Qh2h8"], csl=["Gh8"], nags=[1])
+    n10, _ = add_san_move(n10, b10, "Qh2", "Forming the battery! Black has no defence against the queen checkmate on h8. Black resigned. Takeaway: Battery infiltration on the h-file leaves the defending king with no escape.", cal=["Qe2h2", "Qh2h8"], csl=["Gh8"], nags=[1])
     games.append(g10)
 
     # ----------------------------------------------------
@@ -1000,7 +1000,7 @@ def build_ch01_book_exercises():
             "moves": [
                 ("Nxd5!", "Eliminating the key defensive pawn with tactical clarity!", ["Gd5"], ["Nc3d5"]),
                 ("exd5", "", [], []),
-                ("Rxe7", "Winning decisive material! Black has no defence against Qh7#. (2 points)", ["Ge7", "Gh7"], ["Re1e7"])
+                ("Rxe7", "Winning decisive material! Black has no defence against queen checkmate on h7. (2 points)", ["Ge7", "Gh7"], ["Re1e7"])
             ],
             "sidelines": [
                 {

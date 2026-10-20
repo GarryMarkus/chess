@@ -1864,3 +1864,76 @@ The following 19 positions from Chapter 3 are given purely as tactical diagrams 
 - **Automated PGN Linter (`docs/validate_pgn.py`):** **0 issues across all 5 files.**
 - **Move Legality & Board Consistency:** **100% legal moves verified under `python-chess`.**
 - **Course Master Verification:** Rebuilt `Complete_Course_All_Chapters.pgn` with exactly 1,079 games verified.
+
+
+---
+
+## 🔍 Module 24 Detailed Audit & Editing Report
+
+- **Course:** `yusupov_fundamentals_1` (*Build Up Your Chess 1: The Fundamentals*)
+- **Module:** Module 24: Gambits
+- **Source Chapter:** Chapter 24: Gambits (Book pages 258–267, PDF pages 262–271)
+- **Matching Booklet PDF:** [`Chapter24_Gambits.pdf`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/chapters/yusupov_fundamentals_1/Chapter24_Gambits/Chapter24_Gambits.pdf)
+- **Edited PGN Files:**
+  1. [`chapters/yusupov_fundamentals_1/Chapter24_Gambits/Chapter24_Gambits.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/chapters/yusupov_fundamentals_1/Chapter24_Gambits/Chapter24_Gambits.pgn)
+  2. [`PGN Database/yusupov_fundamentals_1/Chapter24_Gambits.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/Chapter24_Gambits.pgn)
+  3. [`PGN Database/yusupov_fundamentals_1/modules/Chapter24_Theory.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/modules/Chapter24_Theory.pgn)
+  4. [`PGN Database/yusupov_fundamentals_1/modules/Chapter24_Book_Exercises.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/modules/Chapter24_Book_Exercises.pgn)
+  5. [`PGN Database/yusupov_fundamentals_1/modules/Chapter24_Lichess_Exercises.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/modules/Chapter24_Lichess_Exercises.pgn)
+  6. Synchronized master: [`PGN Database/yusupov_fundamentals_1/Complete_Course_All_Chapters.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/Complete_Course_All_Chapters.pgn)
+
+### 1. Games and Exercises Checked
+- **Total games audited:** **38**
+  - **Theory Examples:** 2 (Diagrams 24-1 to 24-9, Neishtadt vs. N.N. 1950, Spielmann vs. Alekhine 1912)
+  - **Book Exercises:** 12 (Exercises 24-1 to 24-12)
+  - **Practice Exercises:** 24 (Lichess tactical puzzles 01 to 24)
+
+### 2. Move 1 Reconstruction & Diagram-Only Positions (Rule B)
+- **Move 1 Full Game Reconstruction:** Both Theory games and 7 of the 12 Book Exercises feature complete game scores starting from Move 1:
+  - Example 01: Y. Neishtadt vs. N.N., Simultaneous 1950 (`1.e4 e5 2.Bc4 Nf6 3.d4! exd4 4.Nf3! Nxe4 5.Qxd4 Nf6 6.Bg5 Be7 7.Nc3! O-O 8.O-O-O Nc6 9.Qh4 d6 10.Bd3! h6 11.Bxh6! gxh6 12.Qxh6 Nb4 13.Ng5! Nxd3+ 14.Rxd3 Bf5 15.Rg3 Bg6 16.Ne6! Ne8 17.Nxd8`).
+  - Example 02: R. Spielmann vs. A. Alekhine, Stockholm 1912 (`1.e4 e5 2.Bc4 Nf6 3.d4 exd4 4.Nf3 Bc5! 5.O-O d6 6.c3! d3! ... 27...Bb4`).
+  - Ex 24-1: Finn vs. Newgent, New York 1980 (`1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.d4 exd4 5.O-O Bc5 6.e5! d5 7.exf6 dxc4 8.Re1+ Be6 9.Ng5 Qd5 10.Nc3 Qf5 11.Nce4 Bf8 12.Nxf7! Kxf7 13.Ng5+ Kg8 14.g4! Qxf6 15.Rxe6 Qd8 16.Qf3 Qd7`).
+  - Ex 24-4: B. Avrukh vs. A. Skripchenko, Linares 2001 (`1.e4 e5 2.Bc4 Nf6 3.d4 exd4 4.Nf3 Nxe4 5.Qxd4 Nf6 6.Nc3 c6 7.Bg5 d5 8.O-O-O Be7 9.Qh4 Nbd7 10.Rhe1 dxc4 11.Bxf6 gxf6 12.Ne4 O-O 13.Ng3 Kh8 14.Nf5 Bc5 15.Qh5 c3 16.Re4 Qb6 17.b3 Rg8 18.Qxf7 Qa5 19.Rxd7 Ba3+ 20.Kb1 Qxf5 21.Re8!`).
+  - Ex 24-5: M. Euwe vs. R. Reti, Amsterdam 1920 (`1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.d4 exd4 5.O-O Nxe4 6.Re1 d5 7.Bxd5 Qxd5 8.Nc3! Qa5 9.Nxd4 Nxd4 10.Qxd4 f5 11.Bg5 Qc5 12.Qd8+ Kf7 13.Nxe4 fxe4 14.Rad1 Bd6 15.Qxh8 Qxg5 16.f4 Qh4 17.Rxe4 Bh3 18.Qxa8`).
+  - Ex 24-7: J. Martinez Galan vs. N. Garcia Vicente, Canete 1994 (`1.e4 e5 2.Nf3 Nc6 3.d4 exd4 4.Bc4 Nf6 5.O-O Nxe4 6.Re1 d5 7.Bxd5 Qxd5 8.Nc3 Qa5 9.Nxe4 Be6 10.Neg5 O-O-O 11.Nxe6 fxe6 12.Rxe6 Bd6 13.Qe2 Qh5 14.Bd2 d3!`).
+  - Ex 24-8: V. Antoshin vs. A. Khasin, Moscow 1955 (`1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.d4 exd4 5.O-O Nxe4 6.Re1 d5 7.Bxd5 Qxd5 8.Nc3 Qa5 9.Nxe4 Be6 10.Neg5 O-O-O 11.Nxe6 fxe6 12.Rxe6 Bd6 13.Bg5 Rde8 14.Qe2 Kd7!`).
+  - Ex 24-9: R. Greger vs. P. Nielsen, Valby 1991 (`1.e4 e5 2.Bc4 Nf6 3.d4 exd4 4.Nf3 Nc6 5.O-O Nxe4 6.Re1 d5 7.Bxd5 Qxd5 8.Nc3 Qa5 9.Nxe4 Be6 10.Bd2 Bb4 11.Nxd4 Nxd4 12.c3 Be7 13.cxd4 Qd5 14.Bf4 c6 15.Nc3 Qd7 16.Qa4 O-O 17.d5!`).
+  - Ex 24-10: P. Romanovsky vs. A. Rabinovich, Moscow 1920 (`1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.d4 exd4 5.O-O Nxe4 6.Re1 d5 7.Bxd5 Qxd5 8.Nc3 Qc4 9.Nxe4 Be6 10.Bg5 Bb4 11.b3 Qa6 12.Nxd4 Bxe1 13.Nc5!`).
+- **Diagram-Only Compliance:** Exercises 24-2, 24-3, 24-6, 24-11, and 24-12 retain `[SetUp "1"]`, `[FEN "..."]`, and the mandatory starting comment notice: `Position given as a starting diagram.`
+- All 24 practice exercises also maintain `[SetUp "1"]`, `[FEN "..."]`, and `Position given as a starting diagram.`
+
+### 3. Moves Hidden in Comments & Mainline Inversion Corrections (Rule A)
+- **Mainline Construction Guarantee:** Fixed parent-node branching in `tools/pgn_ch24.py` so that textbook solutions and primary game variations are unconditionally added first (`variations[0]`), branching candidate mistakes and defensive tries into secondary sidelines:
+  - Example 01 (Neishtadt 1950): Restored `3...exd4` off `3.d4!`, branching `3...Nxe4` into a sideline. Restored `4.Nf3!` off `3...exd4`, branching `4.Qxd4?!` into a sideline. Restored `4...Nxe4` off `4.Nf3!`, branching `4...Nc6` into a sideline. Restored `5...Nf6` off `5.Qxd4`, branching `5...Nd6?` into a sideline. Restored `7...O-O` off `7.Nc3!`, branching `7...c6` and `7...Nc6` into sidelines. Restored `8...Nc6` off `8.O-O-O`, branching `8...c6` into a sideline. Restored `10...h6` off `10.Bd3!`, branching `10...g6` into a sideline. Restored `11...gxh6` off `11.Bxh6!`, branching `11...Ng4` into a sideline.
+  - Example 02 (Spielmann vs. Alekhine 1912): Restored `5.O-O` off `4...Bc5!`, branching `5.e5` into a sideline. Restored `5...d6` off `5.O-O`, branching `5...Nxe4?!` into a sideline. Restored `6...d3!` off `6.c3!`, branching `6...dxc3` into a sideline. Restored `8.b4` off `7...Nc6`, branching `8.Bg5` into a sideline. Restored `17...Bd6` off `17.Bg5`, branching `17...Be6!` into a sideline. Restored `18.f4` off `17...Bd6`, branching `18.Rae1!` into a sideline. Restored `20...e3!` off `20.Rfe1`, branching `20...Bxe5` into a sideline. Restored `23.f5` off `22...Nd5`, branching `23.Bxh7` and `23.Be4!` into sidelines. Restored `25...Nf4!` off `24...Bxc3 25.Bxh7`, branching `25...Rf3?` and `25...Ne7` into sidelines. Restored `27...Bb4` off `27.Rd7`, branching `27...Ne2+` into a sideline.
+  - Ex 24-1 (Finn vs. Newgent 1980): Restored `5...Bc5` off `5.O-O`, branching `5...Nxe4` into a sideline. Restored `8.Re1+` off `7...dxc4`, branching `8.fxg7` into a sideline. Restored `9...Qd5` off `9.Ng5`, branching `9...Qxf6` into a sideline. Restored `11...Bf8` off `11.Nce4`, branching `11...Bb6` and `11...O-O-O!?` into sidelines. Restored `13...Kg8` off `13.Ng5+`, branching `13...Kg6` into a sideline.
+  - Ex 24-3 (Finn vs. Newgent 1980): Restored `1...Qxe7` off `1.Re7!`, branching `1...Bxe7` and `1...Nxe7` into sidelines.
+  - Ex 24-4 (Avrukh vs. Skripchenko 2001): Restored `21.Re8!` off `20...Qxf5`, branching `21.Qxg8+??` into a sideline. Restored `21...Qg6` off `21.Re8!`, branching `21...Bxd7` and `21...Bf8` into sidelines.
+  - Ex 24-5 (Euwe vs. Reti 1920): Restored `8...Qa5` off `8.Nc3!`, branching `8...Qd8!?` into a sideline.
+  - Ex 24-6 (Euwe vs. Reti 1920): Restored `2.Kh1` off `1...Bc5+!`, branching `2.Kf1` into a sideline.
+  - Ex 24-7 (Martinez Galan vs. Garcia Vicente 1994): Restored `15.Qe4` off `14...d3!`, branching `15.cxd3` and `15.Qxd3?` into sidelines.
+  - Ex 24-8 (Antoshin vs. Khasin 1955): Restored `14...Kd7!` off `14.Qe2`, branching `14...Rxe6` and `14...Ref8` into sidelines. Restored `15.Re4` off `14...Kd7!`, branching `15.Re1` into a sideline.
+  - Ex 24-9 (Greger vs. Nielsen 1991): Restored `17...Bf5` off `17.d5!`, branching `17...cxd5?` and `17...Bxd5?` into sidelines. Restored `18.dxc6` off `17...Bf5`, branching `18.d6` into a sideline.
+  - Ex 24-10 (Romanovsky vs. Rabinovich 1920): Restored `13.Nc5!` off `12...Bxe1`, branching `13.Nxe6` into a sideline. Restored `17...Qxc5` off `17.Kg3`, branching `17...Ne5` into a sideline.
+  - Ex 24-11 (Romanovsky vs. Rabinovich 1920): Restored `1.Bc1!` on root node as primary mainline first, branching `1.Be3!` and `1.Qd7` into sidelines. Restored `1...Re8` off `1.Bc1!`, branching `1...a5` into a sideline.
+  - Ex 24-12 (Romanovsky vs. Rabinovich 1920): Restored `1.Qf5+!` on root node as primary mainline first, branching `1.Qc8+` into a sideline. Restored `1...Kg8` off `1.Qf5+!`, branching `1...Ke8` and `1...Rf7` into sidelines.
+- **Zero Hidden Moves:** Purged all unparsed moves, SAN notation tokens, and bare evaluation symbols from comments across all games and exercises.
+
+### 4. Theory Added & Self-Contained Pedagogy (Rules C & D)
+- **Pedagogical Foundations:** Integrated foundational principles of gambit play and defense:
+  - Definition and strategic goals of gambit play: rapid development, opening diagonals and files, king hunt.
+  - White's attacking methods: central breaks (`3.d4!`, `17.d5!`), king-side sacrifices on h6 and f7, and relentless tempo-gaining development.
+  - Guidelines for defending against gambits (Capablanca's 2-tempo rule, returning material to neutralize initiative, central counter-attacks).
+  - Practical defense in action: Alekhine's counter-thrust `6...d3!` and `20...e3!`.
+- **Scoring Rubric:** Attached the 21-point scoring guide and evaluation rubric to Book Exercise 12.
+- **Visual Board Annotations:** Standardized visual arrows (`%cal`) and highlights (`%csl`).
+
+### 5. Clean Text & Tone (Rule E)
+- Purged all `Chapter 24:` prefixes in Event tags.
+- Purged all forbidden `[Chapter "24"]` headers.
+- Standardized event headers to `[Event "Gambits - Neishtadt 1950"]`, `[Event "Gambits - Exercise 01"]`, and `[Event "Gambits - Practice 01"]`.
+
+### 6. Validation Sign-Off
+- **Automated PGN Linter (`docs/validate_pgn.py`):** **0 issues across all 5 files.**
+- **Move Legality & Board Consistency:** **100% legal moves verified under `python-chess`.**
+- **Course Master Verification:** Rebuilt `Complete_Course_All_Chapters.pgn` with exactly 1,079 games verified.

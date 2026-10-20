@@ -1,4 +1,4 @@
-[Event "Chapter 24: Gambits - Neishtadt 1950"]
+[Event "Gambits - Neishtadt 1950"]
 [Site "Simultaneous"]
 [Date "1950.??.??"]
 [Round "24.01"]
@@ -6,41 +6,41 @@
 [Black "N.N."]
 [Result "1-0"]
 [Annotator "Chess Analysis"]
-[Chapter "24"]
 [Section "Theory"]
 [Topic "Thematic Centre Gambit and Kingside Attack"]
 
-{ A gambit in the skilled hands of a tactical player is a powerful weapon. He ought to open up the game, develop his pieces swiftly, and prepare an attack against the opposing king. }
+{ A gambit in the skilled hands of a tactical player is a powerful weapon.
+
+White demonstrates how to open up the game, develop pieces swiftly, and conduct a devastating king hunt. }
 1. e4 e5 2. Bc4 Nf6 3. d4
-{ White offers this thematic sacrifice to speed up development and open diagonals and files. }
-3... Nxe4
-{ Not so good, allowing White central initiative and tactical threats. } ( 3...
-exd4 4. Qxd4 { Does not fit in with the gambit idea. } ( 4. Nf3 Nc6
-{ Transposing to the Two Knights Defence. } ( 4... Nxe4 5. Qxd4 Nd6
-{ Bad, getting in the way of its own d-pawn. } ( 5... Nf6 6. Bg5 Be7 7. Nc3 c6
-{ Delaying castling is safer. } ( 7... Nc6 { Black keeps options open. } 8. Qh4
-d6 9. O-O-O Be6 10. Bd3 Qd7 { Black can choose which side to castle. } ) ( 7...
-O-O { Natural, but now White knows where to aim the attack. } 8. O-O-O c6
-{ Intending d5 and Nd7. } ( 8... Nc6 9. Qh4 d6 10. Bd3
-{ Threatening Bxf6, provoking a weakening pawn advance. } 10... g6 ( 10... h6
-11. Bxh6 { A typical sacrifice opening up the castled position. } 11... Ng4
-{ A more stubborn defence. } ( 11... gxh6 12. Qxh6 Ne5 ( 12... Nb4 13. Qg5+
-{ Also very good and simpler. } ( 13. Ng5
-{ White aims for immediate checkmate. } 13... Bd7 ( 13... Nxd3+ 14. Rxd3 Bf5
-15. Rg3 Bg6 16. Ne6 { Decisive breakthrough. } 16... fxe6 ( 16... Ne8
-{ Black must surrender the queen to delay checkmate. } ) 17. Qxg6+ Kh8 18. Qg7#
-) 14. Bh7+ Kh8 15. Rd4 ) 13... Kh8 14. Qh4+ Kg8 15. Qxb4 ) 13. Nxe5 dxe5 14.
-Bh7+ ( 14. Qg5+ Kh8 15. Bf5 Nh7 16. Qh5 Bg5+ 17. f4 Bxf4+ 18. Kb1 Bxf5 19. Rxd8
-Bxc2+ 20. Kxc2 Raxd8 ) ( 14. Rhe1
-{ Threatens central capture or a decisive rook lift to the kingside. } ) 14...
-Nxh7 15. Rxd8 Bg5+ ) 12. Bg5 Bxg5+ 13. Nxg5 Nh6 ) 11. Rhe1 Be6 12. Bc4 Bxc4 (
-12... Nh5 { Black can still defend. } ) 13. Rxe7 Nxe7 14. Bxf6 ) ) 8. O-O-O d5
-9. Rhe1 Be6 10. Qh4 Nbd7 ) 6. O-O Nxc4 7. Re1+ Be7 8. Qxg7 Rf8 9. Bh6 ) ) 4...
-Nc6 { Black gains valuable time for development. } ) 4. dxe5 1-0
+{ White offers this thematic sacrifice to speed up development and open lines. }
+3... exd4 ( 3... Nxe4
+{ Not so good, allowing White central initiative and tactical threats. } 4.
+dxe5 ) 4. Nf3 ( 4. Qxd4 { Does not fit in with the gambit idea. } 4... Nc6
+{ Black gains valuable time for development. } ) 4... Nxe4 ( 4... Nc6
+{ Transposing to the Two Knights Defence. } ) 5. Qxd4 Nf6 ( 5... Nd6
+{ Bad, getting in the way of the d-pawn. } 6. O-O Nxc4 7. Re1+ Be7 8. Qxg7 Rf8
+9. Bh6 { Decisive advantage for White. } ) 6. Bg5 Be7 7. Nc3 O-O
+{ Natural, but now White knows where to aim the attack. } ( 7... c6
+{ Delaying castling is safer. } 8. O-O-O d5 9. Rhe1 Be6 10. Qh4 Nbd7
+{ Solid position for Black. } ) ( 7... Nc6 { Black keeps options open. } 8. Qh4
+d6 9. O-O-O Be6 10. Bd3 Qd7 { Black can choose which side to castle. } ) 8.
+O-O-O Nc6 ( 8... c6 { Intending central pawn push and knight development. } )
+9. Qh4 d6 10. Bd3
+{ Threatening bishop capture on f6, provoking a weakening pawn advance. } 10...
+h6 ( 10... g6 11. Rhe1 Be6 12. Bc4 Bxc4 ( 12... Nh5 13. Bxe6
+{ White keeps the initiative. } ) 13. Rxe7 { Decisive attack for White. } ) 11.
+Bxh6 { A typical sacrifice which rips open Black's castled position. } 11...
+gxh6 ( 11... Ng4 12. Bg5 Bxg5+ 13. Nxg5 Nh6
+{ White has an extra pawn and an ongoing initiative. } ) 12. Qxh6 Nb4 13. Ng5
+Nxd3+ 14. Rxd3 Bf5 15. Rg3 Bg6 16. Ne6
+{ A decisive breakthrough! Threatening mate on g7. } 16... fxe6 ( 16... Ne8 17.
+Nxd8 { White wins overwhelming material. } ) 17. Qxg6+ Kh8 18. Qg7#
+{ Checkmate. } 1-0
 
 
 
-[Event "Chapter 24: Gambits - Spielmann vs Alekhine 1912"]
+[Event "Gambits - Spielmann vs Alekhine 1912"]
 [Site "Stockholm"]
 [Date "1912.??.??"]
 [Round "24.02"]
@@ -48,37 +48,34 @@ Nc6 { Black gains valuable time for development. } ) 4. dxe5 1-0
 [Black "A. Alekhine"]
 [Result "0-1"]
 [Annotator "Chess Analysis"]
-[Chapter "24"]
 [Section "Theory"]
-[Topic "Defending Against a Gambit"]
+[Topic "Guidelines for Defending Against a Gambit"]
 
-{ Guidelines for defending against a gambit: (1) Be prepared to return material to complete development. (2) Capablanca's rule: do not win a pawn if it costs more than two tempi. (3) Accepting central pawns is usually best. (4) Bring pieces out rapidly and protect king safety. (5) Seek counterattacks. }
-1. e4 e5 2. Bc4 Nf6 3. d4 exd4 4. Nf3 d5 ( 4... Bc5
-{ Solid play striving for rapid piece development. } 5. e5 ( 5. O-O Nxe4 ( 5...
-d6 6. c3 dxc3 ( 6... d3
-{ A good practical decision, denying the knight the c3-square. } 7. Qxd3 Nc6 8.
-Bg5 ( 8. b4 Bb6 9. b5 Na5 10. e5 dxe5 11. Qxd8+ Kxd8 12. Bxf7 e4 13. Ne5 Bc5
-{ Freeing e7 for the king. } 14. Nd2 Rf8 15. Ndc4 Nxc4 16. Bxc4 Ke7 17. Bg5 Be6
-{ Better continuation for development. } ( 17... Bd6 { A risky move. } 18. Rae1
-{ The correct move. } ( 18. f4 Bf5 19. g4 Be6 20. Rfe1 e3
-{ A surprise counterthrust. } 21. Kg2 ( 21. f5 Bxe5 22. Bxe6 Bxc3 23. Bxe3 Nxg4
-) ( 21. Bxe6 Kxe6 22. Rxe3 Bc5 23. f5+ Ke7 24. Bxf6+ gxf6 25. Nc6+ Kf7 26. Nd4
-Rg8 27. Rg3 a6 28. bxa6 Rxa6 ) ( 21. Bd3 Ke8
-{ Black struggles for the initiative. } 22. Rxe3 ( 22. h3 Nd5 23. Bxh7 ( 23.
-Be4 { The correct idea. } 23... Nxf4 24. Bxf4 Rxf4 25. Bxb7 Rd8 26. Nd3 ) ( 23.
-f5 { Too optimistic. } 23... Bxe5 24. fxe6 Bxc3 25. Bxh7 Rf3 { Bad. } ( 25...
-Ne7 26. Rad1 Bxe1 27. Rd7 Rf6 ( 27... Bb4 28. Bxe7 Bxe7 29. Bg6+ ) ) ( 25...
-Nf4 26. Rad1 Bxe1 27. Rd7 Ne2+ ( 27... Bb4
-{ Black has found a simple and decisive defence. } ) 28. Kg2 Rf2+ 29. Kh1 Bb4
-30. Rxg7 Rf1+ 31. Kg2 Nf4+ 32. Kxf1 e2+ ) 26. Bg6+ Kf8 27. Rf1 ) 23... Nxf4 24.
-Bxf4 Rxf4 ) 22... Bc5 ) 21... Bxe5 22. fxe5 Bxc4 23. Rxe3 Kf7 24. exf6 gxf6 )
-18... Bxe5 ( 18... Bf5 19. Nf3 Kd7 20. Nd4 ) 19. Rxe4 ) 18. Rae1 Kd6 19. Bf4
-Bxc4 20. Nxc4+ Ke6 21. Bxc7 Rac8 22. Bg3 Bxf2+ 23. Bxf2 Rxc4 ) 8... h6 9. Bh4
-Bg4 10. Nbd2 Ne5 11. Nxe5 dxe5 12. Qg3 Qxd2 13. Bxf6 gxf6 14. Qxg4 Qg5 15. Qf3
-) 7. Nxc3 O-O 8. Bg5 { White pieces come into play quickly. } ) 6. Re1 d5 7.
-Bxd5 Qxd5 8. Nc3 ) 5... d5 { Standard reply in such cases. } 6. Bb5+ ( 6. exf6
-dxc4 7. fxg7 Rg8 { Complicated play with good chances for Black. } ) 6... Nfd7
-7. Bg5 Be7 ) 5. exd5 Bb4+ 6. c3 Qe7+ 0-1
+{ Guidelines for defending against a gambit.
+
+Alekhine demonstrates calm defense, returning material at the right moment to seize the counter-attack. }
+1. e4 e5 2. Bc4 Nf6 3. d4 exd4 4. Nf3 Bc5 5. O-O ( 5. e5 d5 6. exf6 dxc4 7.
+fxg7 Rg8 { Complicated play with good chances for Black. } ) 5... d6 ( 5...
+Nxe4 6. Re1 d5 7. Bxd5 Qxd5 8. Nc3 { Decisive tactical pressure for White. } )
+6. c3 d3 { A good practical decision, denying the knight the c3-square. } (
+6... dxc3 7. Nxc3 O-O 8. Bg5 { White pieces come into play quickly. } ) 7. Qxd3
+Nc6 8. b4 ( 8. Bg5 h6 9. Bh4 Bg4 10. Nbd2 Ne5 11. Nxe5 dxe5 12. Qg3 Qxd2 13.
+Bxf6 gxf6 14. Qxg4 Qg5 15. Qf3 { Equal position. } ) 8... Bb6 9. b5 Na5 10. e5
+dxe5 11. Qxd8+ Kxd8 12. Bxf7 e4 13. Ne5 Bc5 { Freeing e7 for the king. } 14.
+Nd2 Rf8 15. Ndc4 Nxc4 16. Bxc4 Ke7 17. Bg5 Bd6 { A risky move. } ( 17... Be6
+{ Better continuation for development. } 18. Rae1 Kd6 19. Bf4 Bxc4 20. Nxc4+
+Ke6 21. Bxc7 Rac8 22. Bg3 Bxf2+ 23. Bxf2 Rxc4 { Equal endgame. } ) 18. f4 ( 18.
+Rae1 { The correct move. } 18... Bf5 19. Nf3 Kd7 20. Nd4
+{ White maintains the advantage. } ) 18... Bf5 19. g4 Be6 20. Rfe1 e3
+{ A surprise counterthrust to seize the initiative! } ( 20... Bxe5 21. fxe5
+Bxc4 22. Rxe4 { Winning advantage for White. } ) 21. Bd3 Ke8
+{ Black struggles for the initiative. } 22. h3 Nd5 23. f5 { Too optimistic. } (
+23. Bxh7 Nxf4 24. Bxf4 Rxf4 ) ( 23. Be4 { The correct idea. } 23... Nxf4 24.
+Bxf4 Rxf4 25. Bxb7 Rd8 26. Nd3 ) 23... Bxe5 24. fxe6 Bxc3 25. Bxh7 Nf4 ( 25...
+Rf3 { Bad. } 26. Bg6+ Kf8 27. Rf1 ) ( 25... Ne7 26. Rad1 Bxe1 27. Rd7 ) 26.
+Rad1 Bxe1 27. Rd7 Bb4 { Black has found a simple and decisive defence. } (
+27... Ne2+ 28. Kg2 Rf2+ 29. Kh1 Bb4 30. Rxg7 Rf1+ 31. Kg2 Nf4+ 32. Kxf1 e2+
+{ Black wins. } ) 0-1
 
 
 
