@@ -853,3 +853,90 @@ The following 19 positions from Chapter 3 are given purely as tactical diagrams 
 - **Automated PGN Linter (`docs/validate_pgn.py`):** **0 issues across all 5 files.**
 - **Move Legality & Board Consistency:** **100% legal checkmates verified under `python-chess`.**
 - **Clean Encoding:** UTF-8 verified, zero replacement glyphs.
+
+
+---
+
+## 🔍 Module 10 Detailed Audit & Editing Report
+
+- **Course:** `yusupov_fundamentals_1` (*Build Up Your Chess 1: The Fundamentals*)
+- **Module:** Module 10: The opposition
+- **Source Chapter:** Chapter 10: The opposition (Book pages 104–113, PDF pages 108–117)
+- **Matching Booklet PDF:** [`Chapter10_The_opposition.pdf`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/chapters/yusupov_fundamentals_1/Chapter10_The_opposition/Chapter10_The_opposition.pdf)
+- **Edited PGN Files:**
+  1. [`chapters/yusupov_fundamentals_1/Chapter10_The_opposition/Chapter10_The_opposition.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/chapters/yusupov_fundamentals_1/Chapter10_The_opposition/Chapter10_The_opposition.pgn)
+  2. [`PGN Database/yusupov_fundamentals_1/Chapter10_The_opposition.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/Chapter10_The_opposition.pgn)
+  3. [`PGN Database/yusupov_fundamentals_1/modules/Chapter10_Theory.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/modules/Chapter10_Theory.pgn)
+  4. [`PGN Database/yusupov_fundamentals_1/modules/Chapter10_Book_Exercises.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/modules/Chapter10_Book_Exercises.pgn)
+  5. [`PGN Database/yusupov_fundamentals_1/modules/Chapter10_Lichess_Exercises.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/modules/Chapter10_Lichess_Exercises.pgn)
+  6. Synchronized master: [`PGN Database/yusupov_fundamentals_1/Complete_Course_All_Chapters.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/Complete_Course_All_Chapters.pgn)
+
+### 1. Games and Exercises Checked
+- **Total games audited:** **43**
+  - **Theory Examples:** 7 (Diagrams 10-1 to 10-7)
+  - **Book Exercises:** 12 (Exercises 10-1 to 10-12)
+  - **Practice Exercises:** 24 (Lichess tactical puzzles 01 to 24)
+
+### 2. Move 1 Reconstruction & Diagram-Only Positions (Rule B)
+- **Theoretical Pawn Endings & Studies:** All 7 theory examples and 12 book exercises in Chapter 10 are pure endgame studies, theoretical king-and-pawn positions, or diagram-only game fragments (such as Yates vs. Tartakower 1927).
+- **Diagram-Only Compliance:** Each game correctly maintains `[SetUp "1"]`, `[FEN "..."]`, and the mandatory starting comment notice: `Position given as a starting diagram.`
+  - **Theory Examples:**
+    - 10-1: Example 1 (Reserve Tempi & Flanking) - `8/1k6/1p6/1K6/2P5/8/P7/8 w - - 0 1`
+    - 10-2: Example 1 continued (Horizontal Opposition) - `8/K1k5/1p6/8/P1P5/8/8/8 w - - 0 4`
+    - 10-3: Example 1 continued (Flanking after Horizontal Opposition) - `8/8/Kpk5/8/P1P5/8/8/8 b - - 0 3`
+    - 10-4: J.R. Capablanca (1921) (Distant Opposition) - `4k3/8/8/1p5p/1P5P/8/8/4K3 w - - 0 1`
+    - 10-5: J.R. Capablanca (1921) continued (Seizing Key Square) - `8/8/4k3/1p5p/1P2K2P/8/8/8 b - - 0 3`
+    - 10-6: H. Neustadtl (1890) (Distant Horizontal Opposition) - `8/8/8/4p1p1/8/5P2/6K1/3k4 w - - 0 1`
+    - 10-7: Theoretical Study (All Forms of Opposition) - `8/8/3k4/8/Pp6/1P6/6K1/8 w - - 0 1`
+  - **Book Exercises:** Exercises 10-1 to 10-12 (J. Moravec, H. Mattison, I. Dritina, Theoretical endings, F. Yates vs. S. Tartakower, J. Ban, H. Cohn, and C. Salvioli).
+  - **Lichess Exercises:** Practice 01 through 24.
+
+### 3. Moves Hidden in Comments & Mainline Inversion Corrections (Rule A)
+- **Mainline Construction Guarantee:** Rectified severe baseline defects across all Book Exercises where wrong tries were mistakenly stored as the mainline. Restored the textbook solution as the primary continuation across all exercises:
+  - Diag 10-1: `1.a3!` restored as mainline; `1.a4?` branched as sideline.
+  - Ex 10-1: `1.Kc2!` restored as mainline; `1.f6?` branched as sideline.
+  - Ex 10-2: `1.g6!` restored as mainline; `1.Kg2?` branched as sideline.
+  - Ex 10-3: `1.Kf3!` restored as mainline; `1.Kf4?` branched as sideline.
+  - Ex 10-4: `1...Kh6!` restored as mainline; `1...Kf7?`, `1...Kg6?`, and `1...Kh7?` branched as sidelines.
+  - Ex 10-5: `1.Kd5!` restored as mainline; `1.Ke5?` branched as sideline.
+  - Ex 10-6: `1.Kc6!` restored as mainline; `1.Kd6?` branched as sideline.
+  - Ex 10-7: `1.d5!` restored as mainline; `1.Kf6?` branched as sideline.
+  - Ex 10-8: `1...Kh7!` restored as mainline; `1...Kh5?` branched as sideline.
+  - Ex 10-9: `1.Ka3!` restored as mainline; `1.Kb1?` branched as sideline.
+  - Ex 10-10: `1.Kf5!` restored as mainline; `1.Kf4?` branched as sideline.
+  - Ex 10-11: `1.Rg3!!` restored as mainline; `1...Qxg3` and `1...Kf4` branched as sidelines.
+  - Ex 10-12: `1...Ka8!` restored as mainline; `1...a5?` and `2...Kb8?` branched as sidelines.
+- **Interactive Sidelines:** Branched all candidate mistakes and defensive tries into playable RAV trees:
+  - Diag 10-1: `1...Ka7? 2.a5!`, `3.Ka7? b5! =`, `4...Kc6? 5.Kb8`, `5...Kc5 6.Kb7 +-`.
+  - Diag 10-2: `4...Kc6? 5.Kb8 Kc5 6.Kb7 +-`.
+  - Diag 10-4: `1...Kd7 2.Kd3 Kc6 3.Ke4 +-`, `1...Kd8 2.Kf3! Ke7 3.Ke3! Ke6 4.Ke4 +-`.
+  - Diag 10-5: Variation A (`3...Kf6 4.Kf4!`) vs. Variation B (`3...Kd6 4.Kd4! Kc6 5.Ke5!`).
+  - Diag 10-6: `1.Kf1? Kd2 2.Kf2 Kd3 3.Kg1 Ke3 4.Kg2 Ke2 -+`, `1.Kg3? Ke1! -+`, `1...g4 2.Kg2! =`.
+  - Ex 10-1: `2.Kd3? Ke5 -+`, `3.Kd3? Kd5 -+`.
+  - Ex 10-2: `2.Kg1? Kg4 -+`, `2.Kg2? -+`.
+  - Ex 10-3: `2...Kf8 3.Kf4! Ke7 4.Kg5! +-`, `2...Kf7 3.Kf5 +-`, `3...Kg6 4.Ke4 +-`.
+  - Ex 10-11: `2.Rxg4+? Kxg4 3.Kg2 d3 -+`, `3.Rxg4+? -+`.
+  - Ex 10-12: `3.bxa5 Kb8 =`, `3.b5 Kb8! 4.Kxa5 Kb7 =`.
+- **Elimination of Hidden Move Notations & Diagram Mentions:**
+  - Removed all `DIAGRAM 10-X` book references from root comments and move annotations.
+  - Converted move sequences mentioned in commentary into neutral descriptive prose.
+
+### 4. Theory Added & Self-Contained Pedagogy (Rules C & D)
+- **Theoretical Fundamentals:** Integrated comprehensive instructional introductions:
+  - Definition of opposition and corresponding squares (squares of mutual zugzwang).
+  - Direct opposition (1 square between kings) vs. distant opposition (3 or 5 squares).
+  - Vertical, horizontal, and diagonal opposition mechanics.
+  - Reserve tempi: passing the move to force the defender to yield ground without compromising king placement.
+  - Outflanking manoeuvres to shorten the distance between kings and seize breakthrough squares.
+  - The limitations of opposition: recognizing when advancing to the 5th rank or king infiltration supersedes opposition.
+- **Scoring Rubric:** Attached the 26-point scoring guide and pass-mark standards to Exercise 12.
+- **Visual Board Annotations:** Standardized visual arrows (`%cal`) and highlights (`%csl`).
+
+### 5. Clean Text & Tone (Rule E)
+- Purged all `Chapter 10:` prefixes and forbidden `[Chapter]` tags.
+- Standardized event headers to `[Event "The Opposition - Example 01"]`, `[Event "The Opposition - Exercise 01"]`, and `[Event "The Opposition - Practice 01"]`.
+
+### 6. Validation Sign-Off
+- **Automated PGN Linter (`docs/validate_pgn.py`):** **0 issues across all 5 files.**
+- **Move Legality & Board Consistency:** **100% legal moves verified under `python-chess`.**
+- **Clean Encoding:** UTF-8 verified, zero replacement glyphs.

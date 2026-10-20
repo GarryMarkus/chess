@@ -13446,96 +13446,106 @@ Objective: Find the forced tactical sequence! [%csl Gf4,Gb8,Rf8][%cal Gf4b8] }
 
 
 
-[Event "Chapter 10: The Opposition - Reserve Tempi & Flanking"]
-[Site "Theory"]
+[Event "The Opposition - Example 01"]
+[Site "Chess Theory"]
 [Date "2008.??.??"]
 [Round "10.01"]
-[White "Example 1 (Theory)"]
+[White "Theory"]
 [Black "Reserve Tempi"]
 [Result "1-0"]
 [FEN "8/1k6/1p6/1K6/2P5/8/P7/8 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "10"]
 [Section "Theory"]
-[Topic "Reserve tempi & flanking manoeuvre"]
+[Topic "Reserve Tempi & Flanking Manoeuvre"]
 
-{ CHAPTER 10: THE OPPOSITION
+{ The Opposition: Reserve Tempi & Flanking Manoeuvre.
+Position given as a starting diagram.
 
-THEORY CONCEPT: RESERVE TEMPI & FLANKING MANOEUVRE
+The opposition is a special case of corresponding squares, which are squares on which both sides find themselves in mutual zugzwang.
+We speak of the opposition when the kings stand opposite each other with only one square between them. When three or five squares separate them, we speak of distant opposition. The opposition can be vertical, horizontal, or diagonal.
 
-To break down his opponent's defence, White must pass the right to move to his opponent. White wins here, because he has exactly two reserve tempi.
-
-Wasting a reserve tempo immediately forfeits the win! [%csl Ga3,Ga4,Gc4][%cal b5a6,b5c6] }
-1. a4 $2 { Wasting a reserve tempo! } ( 1. a3 $1
-{ Correct! White retains the second reserve tempo a4. [%cal a2a3] } 1... Kc7
-{ The black king must give way to one side. } 2. Ka6
+To break down the opponent's defensive blockade in a king-and-pawn ending, you often need to pass the obligation to move to the opponent. This is where reserve tempi become decisive: moving a pawn without compromising the king's placement forces the defender to yield ground. White wins here because he has exactly two reserve tempi with the a-pawn. [%csl Ga3,Ga4,Gc4][%cal b5a6,b5c6] }
+1. a3 $1 { Correct! White retains the second reserve tempo a4. [%cal a2a3] } (
+1. a4 $2 { Wasting a reserve tempo immediately forfeits the win! } 1... Ka7 $2
+{ Mistake allowing White to break through. } ( 1... Kc7 $1
+{ Black takes the opposition. } 2. Ka6 Kc6 3. Ka7 Kc7 4. Ka8 Kc8 $1
+{ Black seizes the horizontal opposition and holds the draw! (1/2-1/2) } ( 4...
+Kc6 $2 { Blunder allowing White to infiltrate. } 5. Kb8 Kc5 6. Kb7
+{ White wins (+-). } ) ) 2. a5 bxa5 3. Kxa5
+{ White gains the opposition again (+-). } ) 1... Kc7
+{ The black king must give way to one side. } ( 1... Ka7 2. Kc6 Ka6 3. a4
+{ White uses the second reserve tempo to gain horizontal opposition. } 3... Ka7
+4. Kc7 Ka6 5. Kb8
+{ Flanking manoeuvre after gaining opposition on the 7th rank. } 5... Ka5 6.
+Kb7 { White wins (+-). } ) 2. Ka6
 { White begins the flanking manoeuvre. [%cal b5a6] } 2... Kc6
 { Black stays as close as possible. } 3. a4 $1
-{ White spends his second reserve tempo! Black is in zugzwang. [%cal a3a4] }
+{ White spends his second reserve tempo! Black is in zugzwang. [%cal a3a4] } (
+3. Ka7 $2 { Premature flanking. } 3... b5 { Black breaks out and draws (=). } )
 3... Kc7 4. Ka7 { White takes the horizontal opposition! [%cal a6a7] } 4... Kc6
-5. Kb8 $1 { Flanking manoeuvre around the blockade! [%cal a7b8] } 5... Kd6 6.
-Kb7 { [%cal b8b7] } 6... Kc5 { [%cal d6c5] } 7. Kc7 { [%cal b7c7] } 7... Kxc4
-{ [%cal c5c4] } 8. Kxb6
+5. Kb8 $1 { Flanking manoeuvre around the blockade! [%cal a7b8] } 5... Kc5 (
+5... Kd6 6. Kb7 { [%cal b8b7] } 6... Kc5 { [%cal d6c5] } 7. Kc7 { [%cal b7c7] }
+7... Kxc4 { [%cal c5c4] } 8. Kxb6
 { White captures the b-pawn and easily queens the outside passed a-pawn! (1-0) [%cal c7b6] }
-) 1... Kc7 $1 { Black takes the opposition. } 2. Ka6 Kc6 3. Ka7 Kc7 4. Ka8 Kc6
-$2 { Blunder allowing White to break through. } ( 4... Kc8 $1
-{ Black seizes the horizontal opposition and holds the draw! (1/2-1/2) } ) 5.
-Kb8 Kc5 6. Kb7 { White wins (+-). } 1-0
+) 6. Kb7 { White wins (+-). } 1-0
 
 
 
-[Event "Chapter 10: The Opposition - Horizontal Opposition Defense"]
-[Site "Theory"]
+[Event "The Opposition - Example 02"]
+[Site "Chess Theory"]
 [Date "2008.??.??"]
 [Round "10.02"]
-[White "Example 1 (Defense)"]
+[White "Theory"]
 [Black "Horizontal Opposition"]
 [Result "1/2-1/2"]
 [FEN "8/K1k5/1p6/8/P1P5/8/8/8 w - - 0 4"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "10"]
 [Section "Theory"]
-[Topic "Horizontal opposition"]
+[Topic "Horizontal Opposition Defense"]
 
-{ DIAGRAM 10-2: HORIZONTAL OPPOSITION
+{ The Opposition: Horizontal Opposition Defense.
+Position given as a starting diagram.
 
-This position arose after White erroneously wasted a reserve tempo.
-Now White tries to flank, but Black holds the horizontal opposition! [%csl Ga7,Gc7][%cal a7a8,c7c8] }
-4. Ka8 { [%cal a7a8] } 4... Kc6 $2 { Blunder allowing White to outflank. } (
-4... Kc8 $1
-{ Black seizes the horizontal opposition and holds the draw! (1/2-1/2) [%cal c7c8] }
-) 5. Kb8 Kc5 6. Kb7 { White wins (+-). } 1/2-1/2
+This position illustrates the defensive power of horizontal opposition. White erroneously advanced the a-pawn two squares in the earlier phase, and after the kings maneuvered along the file, White's king tries to penetrate.
+Black must take the horizontal opposition along the eighth rank to hold the draw. [%csl Ga8,Gc8][%cal a7a8,c7c8] }
+4. Ka8 { White steps to the corner. } 4... Kc8 $1
+{ Black takes the horizontal opposition and holds the draw! (1/2-1/2) [%csl Ga8,Gc8] }
+( 4... Kc6 $2 { Blunder stepping away from the 8th rank. } 5. Kb8 Kc5 6. Kb7
+{ White wins (+-). } ) 1/2-1/2
 
 
 
-[Event "Chapter 10: The Opposition - Flanking & Winning"]
-[Site "Theory"]
+[Event "The Opposition - Example 03"]
+[Site "Chess Theory"]
 [Date "2008.??.??"]
 [Round "10.03"]
-[White "Example 1 (Concluded)"]
+[White "Theory"]
 [Black "Outflanking"]
 [Result "1-0"]
 [FEN "8/8/Kpk5/8/P1P5/8/8/8 b - - 0 3"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "10"]
 [Section "Theory"]
-[Topic "Flanking & Breakthrough"]
+[Topic "Flanking after Horizontal Opposition"]
 
-{ DIAGRAM 10-3: OUTFLANKING AFTER RESERVE TEMPO
+{ The Opposition: Flanking after Horizontal Opposition.
+Position given as a starting diagram.
 
-White has just spent the second reserve tempo, putting Black in mutual zugzwang. [%csl Ga6,Gc6][%cal a6a7,c6c7] }
-3... Kc7 4. Ka7 { Horizontal opposition. [%cal a6a7] } 4... Kc6 5. Kb8 $1
-{ Flanking around the defense! [%cal a7b8] } 5... Kd6 6. Kb7 { [%cal b8b7] }
-6... Kc5 { [%cal d6c5] } 7. Kc7 { [%cal b7c7] } 7... Kxc4 { [%cal c5c4] } 8.
-Kxb6 { White wins. (1-0) [%cal c7b6] } 1-0
+After correctly utilizing both reserve tempi, White has placed Black into mutual zugzwang.
+Notice that rushing forward with the king would blunder the win by allowing Black's pawn break. [%csl Ga6,Gc6][%cal a6a7,c6c7] }
+3... Kc7 4. Ka7 { White takes the horizontal opposition! [%cal a6a7] } 4... Kc6
+5. Kb8 $1 { Flanking manoeuvre! [%cal a7b8] } 5... Kc5 ( 5... Kd6 6. Kb7
+{ [%cal b8b7] } 6... Kc5 { [%cal d6c5] } 7. Kc7 { [%cal b7c7] } 7... Kxc4
+{ [%cal c5c4] } 8. Kxb6
+{ White captures the b-pawn and wins easily! (1-0) [%cal c7b6] } ) 6. Kb7
+{ White wins (+-). } 1-0
 
 
 
-[Event "Chapter 10: The Opposition - Distant Opposition"]
-[Site "New York"]
+[Event "The Opposition - Example 04"]
+[Site "Chess Theory"]
 [Date "1921.??.??"]
 [Round "10.04"]
 [White "J.R. Capablanca"]
@@ -13544,28 +13554,29 @@ Kxb6 { White wins. (1-0) [%cal c7b6] } 1-0
 [FEN "4k3/8/8/1p5p/1P5P/8/8/4K3 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "10"]
 [Section "Theory"]
-[Topic "Distant opposition & key square e5"]
+[Topic "Distant Opposition & Flanking"]
 
-{ DIAGRAM 10-4: J.R. CAPABLANCA 1921
+{ Distant Opposition & Flanking. Composed by J.R. Capablanca (1921).
+Position given as a starting diagram.
 
-THEORY CONCEPT: DISTANT OPPOSITION
-
-White will win the struggle for the key e5-square, after first gaining the distant opposition. [%csl Ge5][%cal e1e2,e8e7] }
-1. Ke2 $1 { Taking the distant opposition! [%cal e1e2] } 1... Kd7 ( 1... Kd8
-$14 { Flanking attempt. } 2. Kf3 $1 { Shortening the distance! } 2... Ke7 3.
-Ke4 { Direct opposition (+-). } ) ( 1... Ke7 { Black maintains symmetry. } 2.
-Ke3 $2 { Inaccurate. } ( 2. Ke3
-{ Maintaining the distant opposition (3 squares apart). [%cal e2e3] } 2... Ke6
-3. Ke4 { Direct opposition! Black must now yield ground. [%cal e3e4] } ) 2...
-Ke6 3. Ke4 Kd6 { Black draws (=). } ) 2. Kd3 Kc6 3. Ke4 { White invades (+-). }
+When kings are separated by three or five squares along a file or rank, they are in distant opposition. The attacker must shorten the distance by using flank approaches while maintaining control over the critical breakthrough squares.
+White will win the struggle for the key e5-square, after first gaining the distant opposition. [%csl Ge2,Ge8,Ge5][%cal e1e2,e2e3,e3e4] }
+1. Ke2 $1
+{ White gains the distant opposition on the e-file! [%csl Ge2,Ge8][%cal e1e2] }
+1... Ke7 ( 1... Kd7 2. Kd3 Kc6 3. Ke4
+{ White occupies the key central square (+-). } ) ( 1... Kd8 2. Kf3 $1
+{ Flanking manoeuvre to shorten the distant opposition! Stepping immediately to e3 or d3 would allow Black to seize the distant opposition and draw. [%cal e2f3] }
+2... Ke7 3. Ke3 $1
+{ White regains the distant opposition! Stepping to f4 would give Black the direct opposition and draw. }
+3... Ke6 4. Ke4 { Direct opposition reached (+-). } ) 2. Ke3 Ke6 3. Ke4 $1
+{ Direct opposition! White controls the key e5-square (+-). [%csl Ge4,Ge6] }
 1-0
 
 
 
-[Event "Chapter 10: The Opposition - Seizing the Key Square"]
-[Site "New York"]
+[Event "The Opposition - Example 05"]
+[Site "Chess Theory"]
 [Date "1921.??.??"]
 [Round "10.05"]
 [White "J.R. Capablanca"]
@@ -13574,32 +13585,31 @@ Ke6 3. Ke4 Kd6 { Black draws (=). } ) 2. Kd3 Kc6 3. Ke4 { White invades (+-). }
 [FEN "8/8/4k3/1p5p/1P2K2P/8/8/8 b - - 0 3"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "10"]
 [Section "Theory"]
-[Topic "Infiltration via key square e5"]
+[Topic "Seizing the Key Square"]
 
-{ DIAGRAM 10-5: THE CRITICAL BREAKTHROUGH
+{ Distant Opposition: Seizing the Key Square. J.R. Capablanca (1921).
+Position given as a starting diagram.
 
-Black has two main defences: Variation A (kingside retreat) and Variation B (queenside retreat).
-In both lines, White takes the opposition and invades decisively into Black's camp. [%csl Ge5][%cal e4f4,e4d4] }
-3... Kd6 { Variation B. } ( 3... Kf6 { Variation A. } 4. Kd5 $2
-{ Premature invasion. } ( 4. Kf4 $1 { Opposition! [%cal e4f4] } 4... Ke6 ( 4...
-Kg6 5. Ke5 $1 { Invading the key square! [%cal f4e5] } 5... Kg7 6. Kf5
-{ [%cal e5f5] } 6... Kh6 7. Kf6 { [%cal f5f6] } 7... Kh7 8. Kg5
-{ White captures the h5-pawn and wins easily. (1-0) [%cal f6g5] } ) 5. Kg5 Kd5
-6. Kxh5 Kc4 7. Kg5 Kxb4 8. h5 Kc4 9. h6 b4 10. h7 b3 11. h8=Q
-{ White queens with check and wins (+-). } ) 4... Kf5 5. Kc5 Kg4 6. Kxb5 Kxh4
-7. Kc5 Kg4 8. b5 h4 9. b6 h3 10. b7 h2 11. b8=Q h1=Q
-{ Both sides queen simultaneously (=). } ) 4. Kd4 $1 { Direct opposition! }
-4... Ke6 ( 4... Kc6 5. Ke5 { Seizing the key square! } 5... Kb6 6. Kd5 Kb7 7.
-Kc5 Ka6 8. Kc6 Ka7 9. Kxb5 Kb7 10. Kc5 Kc7 11. Kd5 Kb6 12. Ke5 Kb5 13. Kf5 Kxb4
-14. Kg5 Kc5 15. Kxh5 Kd6 16. Kg6 Ke7 17. Kg7
-{ White queens the h-pawn and wins (+-). } ) 5. Kc5 { White invades (+-). } 1-0
+Black is in vertical opposition zugzwang and must surrender one of the flanks: Variation A (kingside retreat) or Variation B (queenside retreat).
+In both variations, White penetrates via the key e5-square to harvest Black's pawns. [%csl Ge4,Ge6,Ge5][%cal e4f4,e4d4] }
+3... Kf6 { Variation A: Kingside retreat. } ( 3... Kd6
+{ Variation B: Queenside retreat. } 4. Kd4 $1
+{ Direct opposition on the d-file. } 4... Kc6 5. Ke5 $1
+{ White seizes the key breakthrough square e5! [%csl Ge5] } 5... Kb6 6. Kd5 Kb7
+7. Kc5 Ka6 8. Kc6 Ka7 9. Kxb5 Kb7 10. Kc5 Kc7 11. Kd5 Kb6 12. Ke5 Kb5 13. Kf5
+Kxb4 14. Kg5 Kc5 15. Kxh5 Kd6 16. Kg6 Ke7 17. Kg7 $1
+{ White controls the promotion path and wins (+-). } ) 4. Kf4 $1
+{ White maintains the opposition along the rank. } ( 4. Kd5 $2
+{ Premature invasion. } 4... Kf5 5. Kc5 Kg4 6. Kxb5 Kxh4 7. Kc5 Kg4 8. b5 h4 9.
+b6 h3 10. b7 h2 11. b8=Q h1=Q { Drawn queen ending (=). } ) 4... Kg6 5. Ke5 $1
+{ The key square is secured! [%csl Ge5] } 5... Kg7 6. Kf5 Kh6 7. Kf6 Kh7 8. Kg5
+{ White wins the h-pawn and the game (+-). } 1-0
 
 
 
-[Event "Chapter 10: The Opposition - Distant Horizontal Opposition"]
-[Site "Prague"]
+[Event "The Opposition - Example 06"]
+[Site "Chess Theory"]
 [Date "1890.??.??"]
 [Round "10.06"]
 [White "H. Neustadtl"]
@@ -13608,68 +13618,59 @@ Kc5 Ka6 8. Kc6 Ka7 9. Kxb5 Kb7 10. Kc5 Kc7 11. Kd5 Kb6 12. Ke5 Kb5 13. Kf5 Kxb4
 [FEN "8/8/8/4p1p1/8/5P2/6K1/3k4 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "10"]
 [Section "Theory"]
-[Topic "Distant horizontal opposition"]
+[Topic "Distant Horizontal Opposition"]
 
-{ DIAGRAM 10-6: H. NEUSTADTL 1890
+{ Distant Horizontal Opposition. Composed by H. Neustadtl (1890).
+Position given as a starting diagram.
 
-Only the distant horizontal opposition can save White!
+Only the distant horizontal opposition along the first rank can save White!
 White must choose the unique saving square on the 1st rank. [%csl Gh1,Gd1][%cal g2h1] }
-1. Kf1 $2 { Losing move. } ( 1. Kg3 $2 { Fails to distant opposition. } 1...
-Ke1 2. Kg2 Ke2 3. Kg3 Kf1 4. Kg4 Kf2 { Black wins (-+). } ) ( 1. Kh1 $3
-{ Distant horizontal opposition along the 1st rank! [%cal g2h1] } 1... g4
-{ Black pushes the g-pawn. } ( 1... Ke1 2. Kg1 $1
-{ Direct horizontal opposition! [%cal h1g1] } 2... Ke2 3. Kg2 $1
-{ Horizontal opposition on the 2nd rank! [%cal g1g2] } 3... Ke3 4. Kg3 $1
-{ Horizontal opposition on the 3rd rank! [%cal g2g3] } 4... Kd2 5. Kh2 $1
-{ Distant horizontal opposition again! [%cal g3h2] } 5... Kd3 6. Kh3 $1
-{ White holds the draw with mathematical perfection! (1/2-1/2) [%cal h2h3] } )
-2. Kg2 Kd2 3. fxg4 e4 4. g5 e3 5. g6 e2 6. g7 e1=Q 7. g8=Q
-{ Both sides promote to queen with a drawn endgame (=). } ) 1... Kd2 2. Kf2 Kd3
-3. Kg1 Ke3 4. Kg2 Ke2 { Black wins (-+). } 1/2-1/2
+1. Kh1 $3
+{ The only move! White seizes the distant horizontal opposition with three squares between the kings. [%csl Gh1,Gd1][%cal g2h1] }
+( 1. Kf1 $2 { Wrong choice of square. } 1... Kd2 2. Kf2 Kd3 3. Kg1 Ke3 4. Kg2
+Ke2 { Black gains the opposition and wins (-+). } ) ( 1. Kg3 $2
+{ Fails to Black's infiltration. } 1... Ke1 2. Kg2 Ke2 3. Kg3 Kf1 4. Kg4 Kf2
+{ Black wins (-+). } ) 1... Ke1 ( 1... g4 2. Kg2 Kd2 3. fxg4 e4 4. g5 e3 5. g6
+e2 6. g7 e1=Q 7. g8=Q { Drawn queen ending (=). } ) ( 1... Kd2 2. Kh2
+{ Draw (=). } ) 2. Kg1 $1 { Horizontal opposition. } 2... Ke2 3. Kg2 Ke3 4. Kg3
+Kd2 5. Kh2 Kd3 6. Kh3 { White holds the draw! (1/2-1/2) } 1/2-1/2
 
 
 
-[Event "Chapter 10: The Opposition - All Forms of Opposition"]
-[Site "Theory"]
+[Event "The Opposition - Example 07"]
+[Site "Chess Theory"]
 [Date "2008.??.??"]
 [Round "10.07"]
-[White "Example 4 (Theoretical study)"]
+[White "Theoretical Study"]
 [Black "Corresponding Squares"]
 [Result "1/2-1/2"]
 [FEN "8/8/3k4/8/Pp6/1P6/6K1/8 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "10"]
 [Section "Theory"]
-[Topic "All forms of opposition & corresponding squares"]
+[Topic "All Forms of Opposition"]
 
-{ DIAGRAM 10-7: ALL FORMS OF THE OPPOSITION
+{ All Forms of Opposition.
+Position given as a starting diagram.
 
-This fundamental endgame illustrates all forms of the opposition: diagonal, distant horizontal, direct horizontal, and vertical opposition.
-
-The black king must remain inside the square of the passed a-pawn while defending the critical breakthrough squares on the fourth rank.
-
-White and Black maneuver on mutually corresponding squares to maintain the opposition across the board. [%csl Gc4,Gd4,Ge4][%cal g2f3,d6d5] }
-1. Kh3 ( 1. Kg3 Ke5 { Diagonal opposition (=). } ) ( 1. Kf3
-{ White tests Black. } 1... Kd5 $1 { Occupying corresponding square d5. } 2.
-Kg3 Ke5 $1 { Diagonal opposition! } 3. Kh3 Kd5 $1 { Corresponding square. } 4.
-Kh4 Kd4 $1 { Distant horizontal opposition on the 4th rank! } 5. Kh5 Kd5 $1 6.
-Kh6 Kd6 $1 7. Kh7 Kd7 $1 8. Kh8 Kd8 $1 9. Kg7 Ke7 $1
-{ Direct horizontal opposition on the 7th rank! } 10. Kg6 Ke6 $1 11. Kg5 Ke5 $1
-12. Kg4 Ke4 $1 13. Kg3 Ke5 $1 14. Kf3 Kd5 $1 15. Ke3 Ke5 $1
+This fundamental theoretical study illustrates all forms of opposition in action: diagonal, distant horizontal, direct horizontal, and direct vertical.
+The black king must remain inside the square of White's outside passed a-pawn, while simultaneously defending the key breakthrough squares c4, d4, and e4.
+Corresponding squares: d3 (f3, h3) -- d5; e3 (g3) -- e5. }
+1. Kf3 Kd5 $1 2. Kg3 Ke5 $1 { Diagonal opposition. } 3. Kh3 Kd5 $1 4. Kh4 Kd4
+$1 { Distant horizontal opposition. } 5. Kh5 Kd5 $1 6. Kh6 Kd6 $1 7. Kh7 Kd7 $1
+8. Kh8 Kd8 $1 9. Kg7 Ke7 $1 { Direct horizontal opposition. } 10. Kg6 Ke6 $1
+11. Kg5 Ke5 $1 12. Kg4 Ke4 $1 13. Kg3 Ke5 $1 14. Kf3 Kd5 $1 15. Ke3 Ke5 $1
 { Direct vertical opposition! } 16. Kd3 Kd5 $1 { Maintaining the opposition. }
 17. Ke3 Ke5 $1 18. a5 { White gives up waiting and pushes the pawn. } 18... Kd5
 19. a6 Kc6 20. Kd4 Kb6 21. Kc4 Kxa6 22. Kxb4 Kb6 $1
-{ Seizing the final opposition! A textbook draw. (1/2-1/2) } ) 1... Kd5
-{ Corresponding square (=). } 1/2-1/2
+{ Seizing the final opposition! A textbook draw. (1/2-1/2) } 1/2-1/2
 
 
 
-[Event "Chapter 10: The Opposition - Exercise 01"]
-[Site "Training Course"]
-[Date "2026.10.11"]
+[Event "The Opposition - Exercise 01"]
+[Site "Chess Study"]
+[Date "1952.??.??"]
 [Round "10.08"]
 [White "White to move"]
 [Black "Exercise 10-1"]
@@ -13677,32 +13678,33 @@ Kh6 Kd6 $1 7. Kh7 Kd7 $1 8. Kh8 Kd8 $1 9. Kg7 Ke7 $1
 [FEN "8/3k2p1/8/5P2/8/8/8/1K6 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "10"]
 [Section "Book Exercises"]
-[Source "J. Moravec, 1952"]
-[Points "3 points"]
-[PassMark "60%"]
-[Difficulty "★★★☆☆"]
+[Difficulty "★★★"]
+[Points "3"]
 
-{ EXERCISE 10-1: WHITE TO MOVE
+{ EXERCISE 10-1 (3 points)
+Position given as a starting diagram.
 
-Target: White to move and draw (3 points).
-J. Moravec 1952. }
-1. f6 $2 { Premature push. } ( 1. Kc2 $1 { 1 point! Approaching calmly. } 1...
-Ke7 ( 1... Kd6 2. Kd3 $2 { Loses opposition. } ( 2. f6 $1
-{ 1 point! Sacrifice to spoil Black's pawn structure! } 2... gxf6 3. Kd3 $2
-{ Yields opposition. } ( 3. Kd2 $1 { 1 point! Seizing the distant opposition! }
-3... Ke6 4. Ke2 { Maintaining the distant opposition. } 4... Kf5 5. Kf3
-{ Direct opposition! Draw. (1/2-1/2) } ) 3... Kd5 4. Ke3 Ke5 5. Kf3 Kf5 6. Ke3
-Kg4 { Black wins (-+). } ) 2... Ke5 3. Ke3 Kxf5 4. Kf3 Kg5 5. Kg3 g6
-{ Black wins (-+). } ) 2. Kd3 Kf6 3. Ke4 { Simple draw (=). } ) 1... gxf6 2.
-Kc2 Ke6 3. Kd3 Kf5 { Black occupies g4 and wins (-+). } 1/2-1/2
+White to move and draw.
+Target: Find the quiet king approach and the pawn sacrifice that secures distant opposition. }
+1. Kc2 $1 { Approaching calmly! (1 point). [%csl Gc2][%cal b1c2] } ( 1. f6 $2
+{ Premature push forfeits the draw. } 1... gxf6 2. Kc2 Ke6 3. Kd3 Kf5
+{ Black occupies g4, the key square for the f6-pawn, and wins (-+). } ) 1...
+Kd6 ( 1... Ke7 2. Kd3 Kf6 3. Ke4 { Simple draw (=). } ) 2. f6 $1
+{ Sacrifice to spoil Black's pawn structure! (1 point). [%cal f5f6] } ( 2. Kd3
+$2 { Loses opposition. } 2... Ke5 3. Ke3 Kxf5 4. Kf3 Kg5 5. Kg3 g6
+{ Black wins (-+). } ) 2... gxf6 3. Kd2 $1
+{ The distant opposition! (1 point). [%csl Gd2,Gd6] } ( 3. Kd3 $2
+{ Yields opposition. } 3... Kd5 4. Ke3 Ke5 5. Kf3 Kf5 6. Ke3 Kg4
+{ Black penetrates and wins (-+). } ) 3... Ke6 4. Ke2 $1
+{ Maintaining the opposition. } 4... Kf5 5. Kf3 $1
+{ Direct opposition! White holds the draw! (1/2-1/2) [%csl Gf3,Gf5] } 1/2-1/2
 
 
 
-[Event "Chapter 10: The Opposition - Exercise 02"]
-[Site "Training Course"]
-[Date "2026.10.11"]
+[Event "The Opposition - Exercise 02"]
+[Site "Chess Study"]
+[Date "1918.??.??"]
 [Round "10.09"]
 [White "White to move"]
 [Black "Exercise 10-2"]
@@ -13710,32 +13712,33 @@ Kc2 Ke6 3. Kd3 Kf5 { Black occupies g4 and wins (-+). } 1/2-1/2
 [FEN "8/5p2/8/6Pk/5P2/8/8/7K w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "10"]
 [Section "Book Exercises"]
-[Source "H. Mattison, 1918"]
-[Points "3 points"]
-[PassMark "60%"]
-[Difficulty "★★★☆☆"]
+[Difficulty "★★★"]
+[Points "3"]
 
-{ EXERCISE 10-2: WHITE TO MOVE
+{ EXERCISE 10-2 (3 points)
+Position given as a starting diagram.
 
-Target: White to move and draw (3 points).
-H. Mattison 1918. }
-1. Kg2 $2 { Inaccurate. } ( 1. g6 $1
-{ 1 point! Breaking Black's pawn structure. } 1... fxg6 2. Kg1 $2 ( 2. Kg2 $2
-Kg4 3. Kf1 Kxf4 4. Kf2 g5 { Black wins (-+). } ) ( 2. f5 $1
-{ 1 point! Clearing the f-pawn to secure the opposition. } 2... gxf5 3. Kg1 $1
-{ 1 point! Distant opposition along the g-file! } 3... Kg5 4. Kg2 $2 ( 4. Kf1
-{ Maintaining distant opposition. } 4... Kf4 5. Kf2
-{ Direct vertical opposition! Draw. (1/2-1/2) } ) 4... Kg4 { Black wins (-+). }
-) 2... Kg4 3. f5 Kxf5 4. Kf2 Kf4 { Black wins (-+). } ) 1... Kg4 2. Kf2 Kxf4 3.
-Kg2 Kxg5 4. Kg3 Kf5 5. Kf3 f6 { Black wins (-+). } 1/2-1/2
+White to move and draw.
+Target: Find the double pawn sacrifice that deprives Black of reserve tempi. }
+1. g6 $1
+{ First pawn sacrifice to destroy Black's pawn chain! (1 point). [%cal g5g6] }
+( 1. Kg2 $2 { Passive play loses. } 1... Kg4 2. Kf2 Kxf4 3. Kg2 Kxg5 4. Kg3 f6
+{ Black wins because of the reserve tempo f6-f5 (-+). } 5. Kf3 f5
+{ Black wins (-+). } ) 1... fxg6 2. f5 $1
+{ Second pawn sacrifice! Black has no reserve tempi left. (1 point). [%cal f4f5] }
+( 2. Kg1 $2 Kg4 3. f5 Kxf5 4. Kf2 Kf4 { Black wins (-+). } ) 2... gxf5 3. Kg1
+$1 { Distant vertical opposition! (1 point). [%csl Gg1,Gg5] } 3... Kg5 4. Kf1
+$1
+{ Shortening the distance correctly! Advancing immediately to the second rank would surrender the opposition and lose. [%csl Gf1,Gf4] }
+4... Kf4 5. Kf2 $1 { Direct opposition! Draw agreed! (1/2-1/2) [%csl Gf2,Gf4] }
+1/2-1/2
 
 
 
-[Event "Chapter 10: The Opposition - Exercise 03"]
-[Site "Training Course"]
-[Date "2026.10.11"]
+[Event "The Opposition - Exercise 03"]
+[Site "Chess Study"]
+[Date "1907.??.??"]
 [Round "10.10"]
 [White "White to move"]
 [Black "Exercise 10-3"]
@@ -13743,34 +13746,33 @@ Kg2 Kxg5 4. Kg3 Kf5 5. Kf3 f6 { Black wins (-+). } 1/2-1/2
 [FEN "8/5k2/3p4/3P4/2P5/6K1/8/8 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "10"]
 [Section "Book Exercises"]
-[Source "I. Dritina, 1907"]
-[Points "3 points"]
-[PassMark "60%"]
-[Difficulty "★★★☆☆"]
+[Difficulty "★★★"]
+[Points "3"]
 
-{ EXERCISE 10-3: WHITE TO MOVE
+{ EXERCISE 10-3 (3 points)
+Position given as a starting diagram.
 
-Target: White to move and win (3 points).
-I. Dritina 1907. }
-1. Kf4 $2 { Premature approach. } ( 1. Kf3 $1
-{ 1 point! Gaining distant opposition on the f-file. } 1... Ke8 ( 1... Ke7 2.
-Kg4 $1 { 1 point! Flanking manoeuvre! } 2... Kf8 ( 2... Kf6 3. Kf4 $1
-{ 1 point! Direct opposition. } 3... Kg6 ( 3... Ke7 4. Kg5 $1
-{ Flanking again. } 4... Kf7 5. Kf5 $1 { Direct opposition. } 5... Ke7 6. Kg6
-$1 { Flanking around. } 6... Ke8 7. Kf6 Kd7 8. Kf7 Kd8 9. Ke6 Kc7 10. Ke7
-{ White wins Black's d6-pawn and the game! (1-0) } ) 4. Ke4 Kf6 5. Kd4 Ke7 6.
-Kc3 Kd7 7. Kb4 Kc7 8. Ka5 Kb7 9. Kb5 { White wins (+-). } ) 3. Kf4 Ke7 4. Kg5
-{ White wins (+-). } ) 2. Ke4 Ke7 3. Kf5 { White wins (+-). } ) 1... Kf6 2. Ke4
-Ke7 3. Kd4 Kd7 4. Kc3 Kc7 5. Kb4 Kb6
-{ Black holds the opposition and draws (=). } 1-0
+White to move and win.
+Target: Gain distant opposition and execute flanking manoeuvres to shorten the distance. }
+1. Kf3 $1
+{ White must first gain distant opposition on the f-file! (1 point). [%csl Gf3,Gf7] }
+( 1. Kf4 $2 { Premature advance yields opposition. } 1... Kf6 2. Ke4 Ke7 3. Kd4
+Kd7 4. Kc3 Kc7 5. Kb4 Kb6 { Drawn (=). } ) 1... Ke7 2. Kg4 $1
+{ Flanking manoeuvre shortening the distance! (1 point). [%cal f3g4] } 2... Kf8
+( 2... Kf7 3. Kf5 { White takes the opposition and wins (+-). } ) ( 2... Kf6 3.
+Kf4 $1 { Direct opposition. } 3... Kg6 ( 3... Ke7 4. Kg5 $1 { Flanking. } 4...
+Kf7 5. Kf5 $1 { Opposition. } 5... Ke7 6. Kg6 $1 { Flanking. } 6... Ke8 7. Kf6
+Kd7 8. Kf7 Kd8 9. Ke6 Kc7 10. Ke7
+{ White captures the d6-pawn and wins! (1-0) } ) 4. Ke4 Kf6 5. Kd4 Ke7 6. Kc3
+Kd7 7. Kb4 Kc7 8. Ka5 Kb7 9. Kb5 { White wins (+-). } ) 3. Kf4 Ke7 4. Kg5
+{ White wins (+-). } 1-0
 
 
 
-[Event "Chapter 10: The Opposition - Exercise 04"]
-[Site "Training Course"]
-[Date "2026.10.11"]
+[Event "The Opposition - Exercise 04"]
+[Site "Chess Study"]
+[Date "2008.??.??"]
 [Round "10.11"]
 [White "White to move"]
 [Black "Exercise 10-4"]
@@ -13778,30 +13780,27 @@ Ke7 3. Kd4 Kd7 4. Kc3 Kc7 5. Kb4 Kb6
 [FEN "8/6k1/3K1p2/4p1p1/4P1P1/5P2/8/8 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "10"]
 [Section "Book Exercises"]
-[Source "Theoretical pawn ending"]
-[Points "1 point"]
-[PassMark "60%"]
-[Difficulty "★☆☆☆☆"]
+[Difficulty "★"]
+[Points "1"]
 
-{ EXERCISE 10-4: BLACK TO MOVE
+{ EXERCISE 10-4 (1 point)
+Position given as a starting diagram.
 
-Target: Black to move and draw (1 point).
-Distant horizontal opposition. }
-1... Kf7 $2 ( 1... Kg6 $2 2. Ke6 Kg7 3. Ke7 { White wins (+-). } ) ( 1... Kh7
-$2 2. Kd7 Kh6 3. Ke8 Kg7 4. Ke7 Kg6 5. Kf8 { White wins (+-). } ) ( 1... Kh6 $1
-{ 1 point! Distant horizontal opposition on the 6th rank! } 2. Ke7 Kg7 $1
-{ Horizontal opposition on the 7th rank. } 3. Ke8 Kg8 $1
-{ Horizontal opposition on the 8th rank. } 4. Kd7 Kh7 $1
-{ Distant horizontal opposition holds the draw! (1/2-1/2) } ) 2. Kd7 Kg6 3. Ke6
-Kg7 4. Ke7 Kg6 5. Kf8 Kh6 6. Kf7 { White wins (+-). } 1/2-1/2
+Black to move and draw.
+Target: Find the distant horizontal opposition. }
+1... Kh6 $1 { The horizontal, distant opposition! (1 point). [%csl Gh6,Gd6] } (
+1... Kf7 $2 2. Kd7 Kg6 3. Ke6 Kg7 4. Ke7 Kg6 5. Kf8 Kh6 6. Kf7
+{ White wins (+-). } ) ( 1... Kg6 $2 2. Ke6 Kg7 3. Ke7 { White wins (+-). } ) (
+1... Kh7 $2 2. Kd7 Kh6 3. Ke8 Kg7 4. Ke7 Kg6 5. Kf8 { White wins (+-). } ) 2.
+Ke7 Kg7 $1 { Horizontal opposition. } 3. Ke8 Kg8 $1
+{ Maintaining the opposition. } 4. Kd7 Kh7 { Draw! (1/2-1/2) } 1/2-1/2
 
 
 
-[Event "Chapter 10: The Opposition - Exercise 05"]
-[Site "Training Course"]
-[Date "2026.10.11"]
+[Event "The Opposition - Exercise 05"]
+[Site "Chess Study"]
+[Date "2008.??.??"]
 [Round "10.12"]
 [White "White to move"]
 [Black "Exercise 10-5"]
@@ -13809,27 +13808,28 @@ Kg7 4. Ke7 Kg6 5. Kf8 Kh6 6. Kf7 { White wins (+-). } 1/2-1/2
 [FEN "8/3k4/6p1/5pPp/3K1P1P/8/8/8 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "10"]
 [Section "Book Exercises"]
-[Source "Theoretical pawn ending"]
-[Points "1 point"]
-[PassMark "60%"]
-[Difficulty "★☆☆☆☆"]
+[Difficulty "★"]
+[Points "1"]
 
-{ EXERCISE 10-5: WHITE TO MOVE
+{ EXERCISE 10-5 (1 point)
+Position given as a starting diagram.
 
-Target: White to move and win (1 point). } 1.
-Ke5 $2 ( 1. Kd5 $1 { 1 point! Seizing the opposition. } 1... Ke7 2. Kc6 $2 ( 2.
-Ke5 $1 { Direct opposition. } 2... Kf7 3. Kd6 $1 { Flanking. } 3... Kf8 4. Ke6
-Kg7 5. Ke7 Kg8 6. Kf6 Kh7 7. Kf7 { White wins. (1-0) } ) 2... Ke6
-{ Horizontal opposition draws (=). } ) 1... Ke7
-{ Black takes the opposition (=). } 1-0
+White to move and win.
+Target: Seize the direct vertical opposition. }
+1. Kd5 $1 { White takes the opposition! (1 point). [%csl Gd5,Gd7][%cal d4d5] }
+( 1. Ke5 $2 { Surrenders the opposition. } 1... Ke7
+{ Black takes the opposition and holds the draw (=). } ) 1... Ke7 2. Ke5 $1
+{ Maintaining the opposition! Stepping to c6 would allow Black to seize horizontal opposition and draw. }
+( 2. Kc6 $2 Ke6 { Black secures horizontal opposition and draws (=). } ) 2...
+Kf7 3. Kd6 $1 { Flanking. } 3... Kf8 4. Ke6 Kg7 5. Ke7 Kg8 6. Kf6 Kh7 7. Kf7
+{ White captures the g6-pawn and wins! (1-0) } 1-0
 
 
 
-[Event "Chapter 10: The Opposition - Exercise 06"]
-[Site "Training Course"]
-[Date "2026.10.11"]
+[Event "The Opposition - Exercise 06"]
+[Site "Chess Study"]
+[Date "2008.??.??"]
 [Round "10.13"]
 [White "White to move"]
 [Black "Exercise 10-6"]
@@ -13837,28 +13837,30 @@ Kg7 5. Ke7 Kg8 6. Kf6 Kh7 7. Kf7 { White wins. (1-0) } ) 2... Ke6
 [FEN "8/2K3k1/6p1/5p1p/5P1P/6P1/8/8 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "10"]
 [Section "Book Exercises"]
-[Source "Theoretical pawn ending"]
-[Points "2 points"]
-[PassMark "60%"]
-[Difficulty "★★☆☆☆"]
+[Difficulty "★★"]
+[Points "2"]
 
-{ EXERCISE 10-6: WHITE TO MOVE
+{ EXERCISE 10-6 (2 points)
+Position given as a starting diagram.
 
-Target: White to move and win (2 points). } 1.
-Kd6 $2 ( 1. Kc6 $1 { 1 point! Black has no corresponding square. } 1... Kf7 (
-1... Kf6 2. Kd6 $1 { Direct vertical opposition. } 2... Kf7 3. Kd7 $1
-{ Opposition. } 3... Kf6 4. Ke8 $1 { Flanking on the 8th rank. } 4... Kg7 5.
-Ke7 Kg8 6. Kf6 Kh7 7. Kf7 Kh6 8. Kg8 $1 { 1 point! Decisive zugzwang! } 8... g5
-9. fxg5+ Kg6 10. Kf8 { White wins. (1-0) } ) 2. Kd7 { White wins (+-). } ) 1...
-Kf6 2. Kd7 Kf7 { Horizontal opposition draws (=). } 1-0
+White to move and win.
+Target: Infiltrate using corresponding squares and outflanking. }
+1. Kc6 $1
+{ The black king has no corresponding square because the g6-pawn obstructs! (1 point). [%cal c7c6] }
+( 1. Kd6 $2 { Premature advance. } 1... Kf6 2. Kd7 Kf7
+{ Horizontal opposition draws (=). } ) 1... Kf6 ( 1... Kf7 2. Kd7
+{ White wins (+-). } ) 2. Kd6 Kf7 3. Kd7 Kf6 ( 3... Kf8 4. Ke6
+{ White wins (+-). } ) 4. Ke8 $1
+{ Flanking after gaining opposition on the 7th rank. } 4... Kg7 5. Ke7 Kg8 6.
+Kf6 Kh7 7. Kf7 Kh6 8. Kg8 $1 { 1 point! Decisive zugzwang. } 8... g5 9. fxg5+
+Kg6 10. Kf8 { White queens the g-pawn and wins! (1-0) } 1-0
 
 
 
-[Event "Chapter 10: The Opposition - Exercise 07"]
-[Site "Training Course"]
-[Date "2026.10.11"]
+[Event "The Opposition - Exercise 07"]
+[Site "Chess Study"]
+[Date "2008.??.??"]
 [Round "10.14"]
 [White "White to move"]
 [Black "Exercise 10-7"]
@@ -13866,27 +13868,25 @@ Kf6 2. Kd7 Kf7 { Horizontal opposition draws (=). } 1-0
 [FEN "8/3k4/4p3/4K3/3P1P2/8/8/8 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "10"]
 [Section "Book Exercises"]
-[Source "Theoretical pawn ending"]
-[Points "1 point"]
-[PassMark "60%"]
-[Difficulty "★☆☆☆☆"]
+[Difficulty "★"]
+[Points "1"]
 
-{ EXERCISE 10-7: WHITE TO MOVE
+{ EXERCISE 10-7 (1 point)
+Position given as a starting diagram.
 
-Target: White to move and win (1 point). } 1.
-Kf6 $2 ( 1. d5 $1 { 1 point! Breakthrough to seize the opposition. } 1... exd5
-2. Kxd5 $1 { Direct opposition. } 2... Ke7 3. Ke5 $1
-{ Maintaining the opposition. } 3... Kf7 4. Kf5 $1
-{ Outflanking! White wins. (1-0) } ) 1... Kd6 2. Kf7 Kd7 { Black draws (=). }
-1-0
-
+White to move and win.
+Target: Find the pawn breakthrough lever. }
+1. d5 $1 { Breakthrough pawn lever! (1 point). [%cal d4d5] } ( 1. Kf6 $2
+{ Premature invasion. } 1... Kd6 2. Kf7 Kd7 { Black holds the draw (=). } )
+1... exd5 2. Kxd5 $1 { Opposition. } 2... Ke7 3. Ke5 Kf7 4. Kf5 $1
+{ Direct opposition! White wins the f-pawn ending. (1-0) } 1-0
 
 
-[Event "Chapter 10: The Opposition - Exercise 08"]
-[Site "Training Course"]
-[Date "2026.10.11"]
+
+[Event "The Opposition - Exercise 08"]
+[Site "Chess Study"]
+[Date "2008.??.??"]
 [Round "10.15"]
 [White "White to move"]
 [Black "Exercise 10-8"]
@@ -13894,57 +13894,56 @@ Kf6 $2 ( 1. d5 $1 { 1 point! Breakthrough to seize the opposition. } 1... exd5
 [FEN "8/8/5Kpk/5p2/5P2/6P1/8/8 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "10"]
 [Section "Book Exercises"]
-[Source "Theoretical pawn ending"]
-[Points "2 points"]
-[PassMark "60%"]
-[Difficulty "★★☆☆☆"]
+[Difficulty "★★"]
+[Points "2"]
 
-{ EXERCISE 10-8: BLACK TO MOVE
+{ EXERCISE 10-8 (2 points)
+Position given as a starting diagram.
 
-Target: Black to move and draw (2 points). }
-1... Kh5 $2 ( 1... Kh7 $1 { 1 point! Distant opposition. } 2. Kf7 Kh6 3. Kg8 g5
-{ Essential liquidating move! } 4. Kf7 gxf4 5. gxf4 Kh7 { Opposition. } 6. Kf6
-Kg8 { Crucial straight retreat. } 7. Kxf5 Kf7 $1
-{ 1 point! Seizing the opposition to secure the draw! (1/2-1/2) } ) 2. Kg7 g5
-3. Kf6 gxf4 4. gxf4 Kg4 5. Ke5 { Zugzwang! White wins (+-). } 1/2-1/2
+Black to move and draw.
+Target: Find the precise retreating defense and counter-thrust. }
+1... Kh7 $1 { Precision king retreat! (1 point). [%cal h6h7] } ( 1... Kh5 $2
+{ Stepping into White's path. } 2. Kg7 g5 3. Kf6 gxf4 4. gxf4 Kg4 5. Ke5
+{ White wins (+-). } ) 2. Kf7 Kh6 3. Kg8 g5 $1 { The counter-breakout! } 4. Kf7
+gxf4 5. gxf4 Kh7 6. Kf6 Kg8 7. Kxf5 Kf7 $1
+{ 1 point! Black secures the opposition and draws! (1/2-1/2) [%csl Gf7,Gf5] }
+1/2-1/2
 
 
 
-[Event "Chapter 10: The Opposition - Exercise 09"]
-[Site "Training Course"]
-[Date "2026.10.11"]
+[Event "The Opposition - Exercise 09"]
+[Site "Homburg"]
+[Date "1927.??.??"]
 [Round "10.16"]
-[White "White to move"]
-[Black "Exercise 10-9"]
+[White "F. Yates"]
+[Black "S. Tartakower"]
 [Result "1/2-1/2"]
 [FEN "8/8/8/1p6/1Pk5/1p6/1K6/8 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "10"]
 [Section "Book Exercises"]
-[Source "F. Yates - S. Tartakower, Homburg 1927"]
-[Points "2 points"]
-[PassMark "60%"]
-[Difficulty "★★☆☆☆"]
+[Difficulty "★★"]
+[Points "2"]
 
-{ EXERCISE 10-9: WHITE TO MOVE
+{ EXERCISE 10-9 (2 points)
+Position given as a starting diagram.
 
-Target: White to move and draw (2 points).
-F. Yates – S. Tartakower, Homburg 1927. }
-1. Kb1 $2 ( 1. Ka3 $1 { 1 point! The only drawing move. } 1... Kc3
-{ Stalemate! (=) } ( 1... b2 2. Kxb2 $2 ( 2. Ka2 $1
-{ 1 point! Maintaining stalemate threats. } 2... b1=Q+ 3. Kxb1 Kxb4 4. Kb2 $1
-{ Direct opposition! Draw agreed! (1/2-1/2) } ) 2... Kxb4 3. Kb1
-{ Black has the opposition and wins (-+). } ) ) 1... Kxb4 2. Kb2 Ka4 3. Kb1 Ka3
-4. Ka1 b2+ 5. Kb1 b4 { Black wins (-+). } 1/2-1/2
+White to move and draw.
+Target: Find the precise tempo waiting manoeuvre that secures opposition. }
+1. Ka3 $1 { Flanking king move! (1 point). [%cal b2a3] } ( 1. Kb1 $2
+{ Passive retreat loses. } 1... Kxb4 2. Kb2 Ka4 3. Kb1 Ka3 4. Ka1 b2+ 5. Kb1 b4
+{ Black wins (-+). } ) 1... b2 ( 1... Kc3 { Stalemate! (=) } ) 2. Ka2 $1
+{ Waiting move! (1 point). Capturing the pawn immediately would allow Black to take the opposition and win. [%cal a3a2] }
+( 2. Kxb2 $2 Kxb4 { Black gains the opposition and wins (-+). } ) 2... b1=Q+ 3.
+Kxb1 Kxb4 4. Kb2 $1 { Opposition draws! Draw agreed! (1/2-1/2) [%csl Gb2,Gb4] }
+1/2-1/2
 
 
 
-[Event "Chapter 10: The Opposition - Exercise 10"]
-[Site "Training Course"]
-[Date "2026.10.11"]
+[Event "The Opposition - Exercise 10"]
+[Site "Chess Study"]
+[Date "1949.??.??"]
 [Round "10.17"]
 [White "White to move"]
 [Black "Exercise 10-10"]
@@ -13952,28 +13951,27 @@ F. Yates – S. Tartakower, Homburg 1927. }
 [FEN "5k2/8/3P4/8/6K1/8/8/8 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "10"]
 [Section "Book Exercises"]
-[Source "J. Ban, 1949"]
-[Points "2 points"]
-[PassMark "60%"]
-[Difficulty "★★☆☆☆"]
+[Difficulty "★★"]
+[Points "2"]
 
-{ EXERCISE 10-10: WHITE TO MOVE
+{ EXERCISE 10-10 (2 points)
+Position given as a starting diagram.
 
-Target: White to move and win (2 points).
-J. Ban 1949. }
-1. Kf4 $2 ( 1. Kf5 $1 { 1 point! Heading for the key squares! } 1... Kf7 2. Ke5
-$1 { Direct opposition. } 2... Ke8 ( 2... Kf8 3. Kf6 $1 { Direct opposition. }
-3... Ke8 4. Ke6 { Opposition. } 4... Kd8 5. d7 $1
-{ 1 point! White queens and wins! (1-0) } ) 3. Ke6 Kd8 4. d7
-{ White wins (+-). } ) 1... Ke8 2. Ke5 Kd7 { Black draws (=). } 1-0
+White to move and win.
+Target: Recognize that opposition is not universal, but a case of corresponding squares. }
+1. Kf5 $1 { White must advance to the 5th rank! (1 point). [%cal g4f5] } ( 1.
+Kf4 $2 { Taking distant opposition makes no sense here. } 1... Ke8 2. Ke5 Kd7
+{ Black gets in front of the pawn and draws (=). } ) 1... Kf7 2. Ke5 Ke8 ( 2...
+Kf8 3. Kf6 Ke8 4. Ke6 Kd8 5. d7 $1
+{ 1 point! Black is in zugzwang and must step aside. (1-0) } ) 3. Ke6 Kd8 4. d7
+{ White wins (+-). } 1-0
 
 
 
-[Event "Chapter 10: The Opposition - Exercise 11"]
-[Site "Training Course"]
-[Date "2026.10.11"]
+[Event "The Opposition - Exercise 11"]
+[Site "Chess Study"]
+[Date "1927.??.??"]
 [Round "10.18"]
 [White "White to move"]
 [Black "Exercise 10-11"]
@@ -13981,33 +13979,33 @@ $1 { Direct opposition. } 2... Ke8 ( 2... Kf8 3. Kf6 $1 { Direct opposition. }
 [FEN "8/8/8/3p2k1/6q1/3R4/8/7K w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "10"]
 [Section "Book Exercises"]
-[Source "H. Cohn, 1927"]
-[Points "4 points"]
-[PassMark "60%"]
-[Difficulty "★★★★☆"]
+[Difficulty "★★★★"]
+[Points "4"]
 
-{ EXERCISE 10-11: WHITE TO MOVE
+{ EXERCISE 10-11 (4 points)
+Position given as a starting diagram.
 
-Target: White to move and draw (4 points).
-H. Cohn 1927. }
-1. Rg3 $3 ( 1. Rg3 $3 Kf4 2. Rxg4+ Kxg4 3. Kg2 Kf4 4. Kf2 Ke4 5. Ke2 Kd4 6. Kd2
-{ White keeps the opposition and draws (=). } ) ( 1. Rg3 $3
-{ 2 points! The only saving move! } 1... d4 2. Rxg4+ $2 ( 2. Kg2 $1
-{ 1 point! Maintaining the pin and preparing king defense. } 2... d3 3. Rxg4+
-$2 ( 3. Kf1 $3 { 1 point! Brilliant retreat! } 3... d2 ( 3... Kf4 4. Rxg4+ Kxg4
-5. Ke1 { Draw (=). } ) ( 3... Qxg3 { Stalemate! (1/2-1/2) } ) 4. Rxg4+ Kxg4 5.
-Ke2 { Draw (=). } ) 3... Kxg4 4. Kf2 Kf4 5. Kf1 Kf3 6. Ke1 Ke3 7. Kd1 d2 8. Kc2
-Ke2 { Black wins (-+). } ) 2... Kxg4 3. Kg2 d3 4. Kf2 Kf4 5. Kf1 Kf3 6. Ke1 Ke3
-7. Kd1 d2 8. Kc2 Ke2 { Black wins (-+). } ) 1... Qxg3 { Stalemate! (=) }
-1/2-1/2
+White to move and draw.
+Target: The ending of rook against queen is lost, but White can fight for stalemate and opposition. }
+1. Rg3 $3
+{ The only chance to save the game! Stunning rook pin and stalemate offer! (2 points). [%cal d3g3] }
+1... Qxg3 { Stalemate! (=) } ( 1... Kf4 2. Rxg4+ Kxg4 3. Kg2
+{ White keeps the opposition. } 3... Kf4 4. Kf2 Ke4 5. Ke2 Kd4 6. Kd2
+{ Opposition draws (=). } ) ( 1... d4 2. Kg2 $1
+{ Quiet king move maintaining stalemate defense! (1 point). [%cal h1g2] } ( 2.
+Rxg4+ $2 Kxg4 3. Kg2 d3 4. Kf2 Kf4 5. Kf1 Kf3 6. Ke1 Ke3 7. Kd1 d2
+{ Black wins (-+). } ) 2... d3 3. Kf1 $3
+{ The second quiet retreat! White retains the stalemate net! (1 point). [%cal g2f1] }
+3... d2 ( 3... Kf4 4. Rxg4+ Kxg4 5. Ke1 { Draw (=). } ) ( 3... Qxg3
+{ Stalemate! Draw agreed! (1/2-1/2) } ) 4. Rxg4+ Kxg4 5. Ke2
+{ White catches the pawn and draws (=). } ) 1/2-1/2
 
 
 
-[Event "Chapter 10: The Opposition - Exercise 12"]
-[Site "Training Course"]
-[Date "2026.10.11"]
+[Event "The Opposition - Exercise 12"]
+[Site "Chess Study"]
+[Date "1887.??.??"]
 [Round "10.19"]
 [White "White to move"]
 [Black "Exercise 10-12"]
@@ -14015,27 +14013,35 @@ Ke2 { Black wins (-+). } ) 2... Kxg4 3. Kg2 d3 4. Kf2 Kf4 5. Kf1 Kf3 6. Ke1 Ke3
 [FEN "8/k1K5/p7/8/1P6/8/8/8 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "10"]
 [Section "Book Exercises"]
-[Source "C. Salvioli, 1887"]
-[Points "2 points"]
-[PassMark "60%"]
-[Difficulty "★★☆☆☆"]
+[Difficulty "★★"]
+[Points "2"]
 
-{ EXERCISE 10-12: BLACK TO MOVE
+{ EXERCISE 10-12 (2 points)
+Position given as a starting diagram.
 
-Target: Black to move and draw (2 points).
-C. Salvioli 1887. }
-1... a5 $2 ( 1... Ka8 $1 { 1 point! Corner retreat! } 2. Kb6 Kb8 $2 ( 2... a5
-$1 { Undermining the b-pawn! } 3. bxa5 ( 3. b5 Kb8 4. Kxa5 Kb7 { Draw (=). } )
-( 3. Kxa5 Ka7 { Seizing the opposition! } 4. Kb5 Kb7 $1
-{ 1 point! Maintaining the opposition. Draw agreed! (1/2-1/2) } ) 3... Kb8
-{ Draw (=). } ) 3. Kxa6 { White wins (+-). } ) 2. b5 a4 3. b6+ Ka6 4. b7 a3 5.
-b8=Q a2 6. Qb6# { Checkmate! } 1/2-1/2
+Black to move and draw.
+Target: Find the only king retreat that maintains drawing opposition.
+
+Scoring Guide:
+Maximum score: 26 points.
+22-26 points: Excellent.
+18-21 points: Good.
+12-17 points: Pass mark.
+If you scored less than 12 points, review the theory and retry the exercises. }
+1... Ka8 $1 { Only retreat holds! (1 point). [%cal a7a8] } ( 1... a5 $4
+{ Blunder allowing White to queen with checkmate. } 2. b5 a4 3. b6+ Ka6 4. b7
+a3 5. b8=Q a2 6. Qb6# { Checkmate. } ) 2. Kb6 Kb8 $2 ( 2... a5
+{ Sacrifice to reach the drawing opposition fortress. } 3. bxa5 ( 3. b5 Kb8 4.
+Kxa5 Kb7 { Draw (=). } ) ( 3. Kxa5 Ka7 { Seizing the opposition! } 4. Kb5 Kb7
+$1
+{ Maintaining the opposition! Draw agreed! (1 point). (1/2-1/2) [%csl Gb7,Gb5] }
+) 3... Kb8 { Draw (=). } ) 3. Kxa6
+{ White occupies the key square for the b-pawn and wins (+-). } 1/2-1/2
 
 
 
-[Event "Chapter 10: The Opposition - Lichess Exercise 01"]
+[Event "The Opposition - Practice 01"]
 [Site "https://lichess.org/training/05qIk"]
 [Date "2026.10.11"]
 [Round "10.51"]
@@ -14045,20 +14051,20 @@ b8=Q a2 6. Qb6# { Checkmate! } 1/2-1/2
 [FEN "8/8/8/5P2/4K1kp/8/8/8 b - - 0 55"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "10"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "05qIk"]
 [PuzzleRating "507"]
 [Difficulty "★"]
 [Themes "advancedPawn crushing endgame long pawnEndgame promotion"]
 
-{ Lichess Tactical Exercise #1
+{ PRACTICE EXERCISE #01
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 05qIk
 Difficulty Rating: 507 (★)
 Themes: advancedPawn crushing endgame long pawnEndgame promotion
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gh4,Gh3][%cal Gh4h3] }
 55... h3 { [%csl Gh3][%cal Gh4h3] } 56. Ke5 { [%csl Ge5][%cal Ge4e5] } 56... h2
 { [%csl Gh2][%cal Gh3h2] } 57. f6 { [%csl Gf6][%cal Gf5f6] } 57... h1=Q
@@ -14066,7 +14072,7 @@ Objective: Find the forced tactical sequence! [%csl Gh4,Gh3][%cal Gh4h3] }
 
 
 
-[Event "Chapter 10: The Opposition - Lichess Exercise 02"]
+[Event "The Opposition - Practice 02"]
 [Site "https://lichess.org/training/01tUB"]
 [Date "2026.10.11"]
 [Round "10.52"]
@@ -14076,20 +14082,20 @@ Objective: Find the forced tactical sequence! [%csl Gh4,Gh3][%cal Gh4h3] }
 [FEN "8/8/p4k2/P2p3p/3P3P/5K2/8/8 b - - 5 48"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "10"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01tUB"]
 [PuzzleRating "800"]
 [Difficulty "★"]
 [Themes "crushing endgame pawnEndgame short zugzwang"]
 
-{ Lichess Tactical Exercise #2
+{ PRACTICE EXERCISE #02
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 01tUB
 Difficulty Rating: 800 (★)
 Themes: crushing endgame pawnEndgame short zugzwang
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gf6,Gf5][%cal Gf6f5] }
 48... Kf5 { [%csl Gf5][%cal Gf6f5] } 49. Ke3 { [%csl Ge3][%cal Gf3e3] } 49...
 Kg4
@@ -14097,7 +14103,7 @@ Kg4
 
 
 
-[Event "Chapter 10: The Opposition - Lichess Exercise 03"]
+[Event "The Opposition - Practice 03"]
 [Site "https://lichess.org/training/04wvA"]
 [Date "2026.10.11"]
 [Round "10.53"]
@@ -14107,20 +14113,20 @@ Kg4
 [FEN "8/5p2/7p/KP3kp1/8/5p2/6P1/8 w - - 0 53"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "10"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "04wvA"]
 [PuzzleRating "912"]
 [Difficulty "★"]
 [Themes "advancedPawn crushing endgame long pawnEndgame"]
 
-{ Lichess Tactical Exercise #3
+{ PRACTICE EXERCISE #03
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 04wvA
 Difficulty Rating: 912 (★)
 Themes: advancedPawn crushing endgame long pawnEndgame
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gg2,Gf3][%cal Gg2f3] }
 53. gxf3 { [%csl Gf3][%cal Gg2f3] } 53... h5 { [%csl Gh5][%cal Gh6h5] } 54. b6
 { [%csl Gb6][%cal Gb5b6] } 54... h4 { [%csl Gh4][%cal Gh5h4] } 55. b7
@@ -14128,7 +14134,7 @@ Objective: Find the forced tactical sequence! [%csl Gg2,Gf3][%cal Gg2f3] }
 
 
 
-[Event "Chapter 10: The Opposition - Lichess Exercise 04"]
+[Event "The Opposition - Practice 04"]
 [Site "https://lichess.org/training/00YhS"]
 [Date "2026.10.11"]
 [Round "10.54"]
@@ -14138,20 +14144,20 @@ Objective: Find the forced tactical sequence! [%csl Gg2,Gf3][%cal Gg2f3] }
 [FEN "7K/8/8/5p2/4kP2/6P1/8/8 b - - 0 62"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "10"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00YhS"]
 [PuzzleRating "979"]
 [Difficulty "★"]
 [Themes "crushing endgame long pawnEndgame"]
 
-{ Lichess Tactical Exercise #4
+{ PRACTICE EXERCISE #04
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 00YhS
 Difficulty Rating: 979 (★)
 Themes: crushing endgame long pawnEndgame
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Ge4,Gf3][%cal Ge4f3] }
 62... Kf3 { [%csl Gf3][%cal Ge4f3] } 63. Kg7 { [%csl Gg7][%cal Gh8g7] } 63...
 Kxg3 { [%csl Gg3][%cal Gf3g3] } 64. Kf6 { [%csl Gf6][%cal Gg7f6] } 64... Kxf4
@@ -14159,7 +14165,7 @@ Kxg3 { [%csl Gg3][%cal Gf3g3] } 64. Kf6 { [%csl Gf6][%cal Gg7f6] } 64... Kxf4
 
 
 
-[Event "Chapter 10: The Opposition - Lichess Exercise 05"]
+[Event "The Opposition - Practice 05"]
 [Site "https://lichess.org/training/01BTT"]
 [Date "2026.10.11"]
 [Round "10.55"]
@@ -14169,20 +14175,20 @@ Kxg3 { [%csl Gg3][%cal Gf3g3] } 64. Kf6 { [%csl Gf6][%cal Gg7f6] } 64... Kxf4
 [FEN "8/7p/6pP/p2k1p2/1p1P1P2/PP2K3/8/8 w - - 0 50"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "10"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01BTT"]
 [PuzzleRating "1066"]
 [Difficulty "★"]
 [Themes "crushing endgame long pawnEndgame zugzwang"]
 
-{ Lichess Tactical Exercise #5
+{ PRACTICE EXERCISE #05
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 01BTT
 Difficulty Rating: 1066 (★)
 Themes: crushing endgame long pawnEndgame zugzwang
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Ga3,Gb4][%cal Ga3b4] }
 50. axb4 { [%csl Gb4][%cal Ga3b4] } 50... axb4 { [%csl Gb4][%cal Ga5b4] } 51.
 Kd3 { [%csl Gd3][%cal Ge3d3] } 51... Ke6 { [%csl Ge6][%cal Gd5e6] } 52. Kc4
@@ -14190,7 +14196,7 @@ Kd3 { [%csl Gd3][%cal Ge3d3] } 51... Ke6 { [%csl Ge6][%cal Gd5e6] } 52. Kc4
 
 
 
-[Event "Chapter 10: The Opposition - Lichess Exercise 06"]
+[Event "The Opposition - Practice 06"]
 [Site "https://lichess.org/training/02K78"]
 [Date "2026.10.11"]
 [Round "10.56"]
@@ -14200,20 +14206,20 @@ Kd3 { [%csl Gd3][%cal Ge3d3] } 51... Ke6 { [%csl Ge6][%cal Gd5e6] } 52. Kc4
 [FEN "8/8/5p2/7k/4KP2/8/8/8 w - - 1 66"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "10"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "02K78"]
 [PuzzleRating "1076"]
 [Difficulty "★"]
 [Themes "crushing endgame master pawnEndgame short"]
 
-{ Lichess Tactical Exercise #6
+{ PRACTICE EXERCISE #06
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 02K78
 Difficulty Rating: 1076 (★)
 Themes: crushing endgame master pawnEndgame short
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Ge4,Gf5][%cal Ge4f5] }
 66. Kf5 { [%csl Gf5][%cal Ge4f5] } 66... Kh6 { [%csl Gh6][%cal Gh5h6] } 67.
 Kxf6
@@ -14221,7 +14227,7 @@ Kxf6
 
 
 
-[Event "Chapter 10: The Opposition - Lichess Exercise 07"]
+[Event "The Opposition - Practice 07"]
 [Site "https://lichess.org/training/06POa"]
 [Date "2026.10.11"]
 [Round "10.57"]
@@ -14231,20 +14237,20 @@ Kxf6
 [FEN "8/8/3k2pp/2p2p2/2K2PP1/1P5P/8/8 b - - 0 47"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "10"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "06POa"]
 [PuzzleRating "1243"]
 [Difficulty "★★"]
 [Themes "crushing endgame pawnEndgame short"]
 
-{ Lichess Tactical Exercise #7
+{ PRACTICE EXERCISE #07
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 06POa
 Difficulty Rating: 1243 (★★)
 Themes: crushing endgame pawnEndgame short
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gf5,Gg4][%cal Gf5g4] }
 47... fxg4 { [%csl Gg4][%cal Gf5g4] } 48. hxg4 { [%csl Gg4][%cal Gh3g4] } 48...
 h5 { Winning material and securing a winning position. [%csl Gh5][%cal Gh6h5] }
@@ -14252,7 +14258,7 @@ h5 { Winning material and securing a winning position. [%csl Gh5][%cal Gh6h5] }
 
 
 
-[Event "Chapter 10: The Opposition - Lichess Exercise 08"]
+[Event "The Opposition - Practice 08"]
 [Site "https://lichess.org/training/01Uvy"]
 [Date "2026.10.11"]
 [Round "10.58"]
@@ -14262,27 +14268,27 @@ h5 { Winning material and securing a winning position. [%csl Gh5][%cal Gh6h5] }
 [FEN "8/7p/6p1/3k4/5KPP/8/8/8 w - - 1 51"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "10"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01Uvy"]
 [PuzzleRating "1309"]
 [Difficulty "★★"]
 [Themes "crushing endgame pawnEndgame short"]
 
-{ Lichess Tactical Exercise #8
+{ PRACTICE EXERCISE #08
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 01Uvy
 Difficulty Rating: 1309 (★★)
 Themes: crushing endgame pawnEndgame short
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gf4,Gg5][%cal Gf4g5] }
 51. Kg5 { [%csl Gg5][%cal Gf4g5] } 51... Ke4 { [%csl Ge4][%cal Gd5e4] } 52. Kh6
 { Winning material and securing a winning position. [%csl Gh6][%cal Gg5h6] } *
 
 
 
-[Event "Chapter 10: The Opposition - Lichess Exercise 09"]
+[Event "The Opposition - Practice 09"]
 [Site "https://lichess.org/training/01Me6"]
 [Date "2026.10.11"]
 [Round "10.59"]
@@ -14292,20 +14298,20 @@ Objective: Find the forced tactical sequence! [%csl Gf4,Gg5][%cal Gf4g5] }
 [FEN "8/8/8/pK2k3/P7/8/8/8 w - - 2 60"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "10"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01Me6"]
 [PuzzleRating "1349"]
 [Difficulty "★★"]
 [Themes "crushing defensiveMove endgame long pawnEndgame"]
 
-{ Lichess Tactical Exercise #9
+{ PRACTICE EXERCISE #09
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 01Me6
 Difficulty Rating: 1349 (★★)
 Themes: crushing defensiveMove endgame long pawnEndgame
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gb5,Ga5][%cal Gb5a5] }
 60. Kxa5 { [%csl Ga5][%cal Gb5a5] } 60... Kd6 { [%csl Gd6][%cal Ge5d6] } 61.
 Kb6 { [%csl Gb6][%cal Ga5b6] } 61... Kd7 { [%csl Gd7][%cal Gd6d7] } 62. Kb7
@@ -14313,7 +14319,7 @@ Kb6 { [%csl Gb6][%cal Ga5b6] } 61... Kd7 { [%csl Gd7][%cal Gd6d7] } 62. Kb7
 
 
 
-[Event "Chapter 10: The Opposition - Lichess Exercise 10"]
+[Event "The Opposition - Practice 10"]
 [Site "https://lichess.org/training/07VUw"]
 [Date "2026.10.11"]
 [Round "10.60"]
@@ -14323,27 +14329,27 @@ Kb6 { [%csl Gb6][%cal Ga5b6] } 61... Kd7 { [%csl Gd7][%cal Gd6d7] } 62. Kb7
 [FEN "8/6pp/2p5/p4kPK/1P5P/1P6/8/8 b - - 0 36"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "10"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "07VUw"]
 [PuzzleRating "1380"]
 [Difficulty "★★"]
 [Themes "endgame mate mateIn2 pawnEndgame short"]
 
-{ Lichess Tactical Exercise #10
+{ PRACTICE EXERCISE #10
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 07VUw
 Difficulty Rating: 1380 (★★)
 Themes: endgame mate mateIn2 pawnEndgame short
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Ga5,Gb4,Rh5][%cal Ga5b4] }
 36... axb4 { [%csl Gb4][%cal Ga5b4] } 37. g6 { [%csl Gg6][%cal Gg5g6] } 37...
 hxg6# { Checkmate! The king has no escape. [%csl Gg6,Rg6][%cal Gh7g6] } *
 
 
 
-[Event "Chapter 10: The Opposition - Lichess Exercise 11"]
+[Event "The Opposition - Practice 11"]
 [Site "https://lichess.org/training/021cc"]
 [Date "2026.10.11"]
 [Round "10.61"]
@@ -14353,20 +14359,20 @@ hxg6# { Checkmate! The king has no escape. [%csl Gg6,Rg6][%cal Gh7g6] } *
 [FEN "8/8/2p1k1p1/p1KpP3/P4PP1/8/8/8 b - - 1 39"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "10"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "021cc"]
 [PuzzleRating "1395"]
 [Difficulty "★★"]
 [Themes "crushing deflection endgame pawnEndgame short"]
 
-{ Lichess Tactical Exercise #11
+{ PRACTICE EXERCISE #11
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 021cc
 Difficulty Rating: 1395 (★★)
 Themes: crushing deflection endgame pawnEndgame short
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gg6,Gg5][%cal Gg6g5] }
 39... g5 { [%csl Gg5][%cal Gg6g5] } 40. fxg5 { [%csl Gg5][%cal Gf4g5] } 40...
 Kxe5
@@ -14374,7 +14380,7 @@ Kxe5
 
 
 
-[Event "Chapter 10: The Opposition - Lichess Exercise 12"]
+[Event "The Opposition - Practice 12"]
 [Site "https://lichess.org/training/05tWI"]
 [Date "2026.10.11"]
 [Round "10.62"]
@@ -14384,20 +14390,20 @@ Kxe5
 [FEN "8/2k2p2/2p4p/2p1p1p1/P1P1P1P1/4KPP1/8/8 b - - 2 38"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "10"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "05tWI"]
 [PuzzleRating "1590"]
 [Difficulty "★★"]
 [Themes "crushing endgame long pawnEndgame"]
 
-{ Lichess Tactical Exercise #12
+{ PRACTICE EXERCISE #12
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 05tWI
 Difficulty Rating: 1590 (★★)
 Themes: crushing endgame long pawnEndgame
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gc7,Gb6][%cal Gc7b6] }
 38... Kb6 { [%csl Gb6][%cal Gc7b6] } 39. Kd2 { [%csl Gd2][%cal Ge3d2] } 39...
 Ka5 { [%csl Ga5][%cal Gb6a5] } 40. Kc2 { [%csl Gc2][%cal Gd2c2] } 40... Kxa4
@@ -14405,7 +14411,7 @@ Ka5 { [%csl Ga5][%cal Gb6a5] } 40. Kc2 { [%csl Gc2][%cal Gd2c2] } 40... Kxa4
 
 
 
-[Event "Chapter 10: The Opposition - Lichess Exercise 13"]
+[Event "The Opposition - Practice 13"]
 [Site "https://lichess.org/training/01AIF"]
 [Date "2026.10.11"]
 [Round "10.63"]
@@ -14415,20 +14421,20 @@ Ka5 { [%csl Ga5][%cal Gb6a5] } 40. Kc2 { [%csl Gc2][%cal Gd2c2] } 40... Kxa4
 [FEN "8/8/2p4K/1p3kp1/1P6/2P4P/8/8 b - - 0 52"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "10"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01AIF"]
 [PuzzleRating "1736"]
 [Difficulty "★★★"]
 [Themes "crushing endgame pawnEndgame short"]
 
-{ Lichess Tactical Exercise #13
+{ PRACTICE EXERCISE #13
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 01AIF
 Difficulty Rating: 1736 (★★★)
 Themes: crushing endgame pawnEndgame short
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gg5,Gg4][%cal Gg5g4] }
 52... g4 { [%csl Gg4][%cal Gg5g4] } 53. hxg4+
 { Forcing check! [%csl Gg4][%cal Gh3g4] } 53... Kxg4
@@ -14436,7 +14442,7 @@ Objective: Find the forced tactical sequence! [%csl Gg5,Gg4][%cal Gg5g4] }
 
 
 
-[Event "Chapter 10: The Opposition - Lichess Exercise 14"]
+[Event "The Opposition - Practice 14"]
 [Site "https://lichess.org/training/05uVC"]
 [Date "2026.10.11"]
 [Round "10.64"]
@@ -14446,20 +14452,20 @@ Objective: Find the forced tactical sequence! [%csl Gg5,Gg4][%cal Gg5g4] }
 [FEN "8/4kp2/2p4p/p1P2Kp1/6P1/P6P/1P6/8 b - - 0 34"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "10"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "05uVC"]
 [PuzzleRating "1739"]
 [Difficulty "★★★"]
 [Themes "crushing defensiveMove endgame long pawnEndgame quietMove zugzwang"]
 
-{ Lichess Tactical Exercise #14
+{ PRACTICE EXERCISE #14
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 05uVC
 Difficulty Rating: 1739 (★★★)
 Themes: crushing defensiveMove endgame long pawnEndgame quietMove zugzwang
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Ga5,Ga4][%cal Ga5a4] }
 34... a4 { [%csl Ga4][%cal Ga5a4] } 35. Ke5 { [%csl Ge5][%cal Gf5e5] } 35...
 f6+ { Forcing check! [%csl Gf6][%cal Gf7f6] } 36. Kf5
@@ -14468,7 +14474,7 @@ f6+ { Forcing check! [%csl Gf6][%cal Gf7f6] } 36. Kf5
 
 
 
-[Event "Chapter 10: The Opposition - Lichess Exercise 15"]
+[Event "The Opposition - Practice 15"]
 [Site "https://lichess.org/training/015JV"]
 [Date "2026.10.11"]
 [Round "10.65"]
@@ -14478,27 +14484,27 @@ f6+ { Forcing check! [%csl Gf6][%cal Gf7f6] } 36. Kf5
 [FEN "8/p5p1/1p3pk1/4p1p1/3p2P1/1P1P1K1P/P1P2P2/8 w - - 1 38"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "10"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "015JV"]
 [PuzzleRating "1751"]
 [Difficulty "★★★"]
 [Themes "advantage endgame pawnEndgame short"]
 
-{ Lichess Tactical Exercise #15
+{ PRACTICE EXERCISE #15
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 015JV
 Difficulty Rating: 1751 (★★★)
 Themes: advantage endgame pawnEndgame short
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gf3,Ge4][%cal Gf3e4] }
 38. Ke4 { [%csl Ge4][%cal Gf3e4] } 38... Kf7 { [%csl Gf7][%cal Gg6f7] } 39. Kd5
 { Winning material and securing a winning position. [%csl Gd5][%cal Ge4d5] } *
 
 
 
-[Event "Chapter 10: The Opposition - Lichess Exercise 16"]
+[Event "The Opposition - Practice 16"]
 [Site "https://lichess.org/training/037Ap"]
 [Date "2026.10.11"]
 [Round "10.66"]
@@ -14508,20 +14514,20 @@ Objective: Find the forced tactical sequence! [%csl Gf3,Ge4][%cal Gf3e4] }
 [FEN "8/8/2p2k2/p5p1/Pp1P1pPP/1P3K2/8/8 b - - 0 37"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "10"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "037Ap"]
 [PuzzleRating "2009"]
 [Difficulty "★★★"]
 [Themes "crushing defensiveMove endgame pawnEndgame short zugzwang"]
 
-{ Lichess Tactical Exercise #16
+{ PRACTICE EXERCISE #16
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 037Ap
 Difficulty Rating: 2009 (★★★)
 Themes: crushing defensiveMove endgame pawnEndgame short zugzwang
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gg5,Gh4][%cal Gg5h4] }
 37... gxh4 { [%csl Gh4][%cal Gg5h4] } 38. Kxf4 { [%csl Gf4][%cal Gf3f4] } 38...
 Kg6
@@ -14529,7 +14535,7 @@ Kg6
 
 
 
-[Event "Chapter 10: The Opposition - Lichess Exercise 17"]
+[Event "The Opposition - Practice 17"]
 [Site "https://lichess.org/training/00ZvN"]
 [Date "2026.10.11"]
 [Round "10.67"]
@@ -14539,20 +14545,20 @@ Kg6
 [FEN "8/8/8/4k1pp/5p2/4KPPP/8/8 w - - 0 36"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "10"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00ZvN"]
 [PuzzleRating "2210"]
 [Difficulty "★★★"]
 [Themes "crushing defensiveMove endgame long pawnEndgame"]
 
-{ Lichess Tactical Exercise #17
+{ PRACTICE EXERCISE #17
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 00ZvN
 Difficulty Rating: 2210 (★★★)
 Themes: crushing defensiveMove endgame long pawnEndgame
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gg3,Gf4][%cal Gg3f4] }
 36. gxf4+ { Forcing check! [%csl Gf4][%cal Gg3f4] } 36... gxf4+
 { Forcing check! [%csl Gf4][%cal Gg5f4] } 37. Kd3 { [%csl Gd3][%cal Ge3d3] }
@@ -14561,7 +14567,7 @@ Objective: Find the forced tactical sequence! [%csl Gg3,Gf4][%cal Gg3f4] }
 
 
 
-[Event "Chapter 10: The Opposition - Lichess Exercise 18"]
+[Event "The Opposition - Practice 18"]
 [Site "https://lichess.org/training/00aNB"]
 [Date "2026.10.11"]
 [Round "10.68"]
@@ -14571,20 +14577,20 @@ Objective: Find the forced tactical sequence! [%csl Gg3,Gf4][%cal Gg3f4] }
 [FEN "8/7K/pp3k2/2p4P/P7/2P5/8/8 b - - 1 44"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "10"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00aNB"]
 [PuzzleRating "2229"]
 [Difficulty "★★★"]
 [Themes "crushing endgame pawnEndgame quietMove veryLong"]
 
-{ Lichess Tactical Exercise #18
+{ PRACTICE EXERCISE #18
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 00aNB
 Difficulty Rating: 2229 (★★★)
 Themes: crushing endgame pawnEndgame quietMove veryLong
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gc5,Gc4][%cal Gc5c4] }
 44... c4 { [%csl Gc4][%cal Gc5c4] } 45. Kg8 { [%csl Gg8][%cal Gh7g8] } 45...
 Kg5 { [%csl Gg5][%cal Gf6g5] } 46. Kf7 { [%csl Gf7][%cal Gg8f7] } 46... b5
@@ -14594,7 +14600,7 @@ Kg5 { [%csl Gg5][%cal Gf6g5] } 46. Kf7 { [%csl Gf7][%cal Gg8f7] } 46... b5
 
 
 
-[Event "Chapter 10: The Opposition - Lichess Exercise 19"]
+[Event "The Opposition - Practice 19"]
 [Site "https://lichess.org/training/05r2A"]
 [Date "2026.10.11"]
 [Round "10.69"]
@@ -14604,20 +14610,20 @@ Kg5 { [%csl Gg5][%cal Gf6g5] } 46. Kf7 { [%csl Gf7][%cal Gg8f7] } 46... b5
 [FEN "8/1p6/4k1p1/1pP2p1p/pP2K3/P4P1P/6P1/8 w - - 0 37"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "10"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "05r2A"]
 [PuzzleRating "2304"]
 [Difficulty "★★★"]
 [Themes "crushing defensiveMove endgame long pawnEndgame quietMove zugzwang"]
 
-{ Lichess Tactical Exercise #19
+{ PRACTICE EXERCISE #19
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 05r2A
 Difficulty Rating: 2304 (★★★)
 Themes: crushing defensiveMove endgame long pawnEndgame quietMove zugzwang
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Ge4,Gd4][%cal Ge4d4] }
 37. Kd4 { [%csl Gd4][%cal Ge4d4] } 37... h4 { [%csl Gh4][%cal Gh5h4] } 38. f4
 { [%csl Gf4][%cal Gf3f4] } 38... Kd7 { [%csl Gd7][%cal Ge6d7] } 39. Kd5
@@ -14625,7 +14631,7 @@ Objective: Find the forced tactical sequence! [%csl Ge4,Gd4][%cal Ge4d4] }
 
 
 
-[Event "Chapter 10: The Opposition - Lichess Exercise 20"]
+[Event "The Opposition - Practice 20"]
 [Site "https://lichess.org/training/00LXD"]
 [Date "2026.10.11"]
 [Round "10.70"]
@@ -14635,20 +14641,20 @@ Objective: Find the forced tactical sequence! [%csl Ge4,Gd4][%cal Ge4d4] }
 [FEN "8/p7/1p2k1pp/5p2/P2P1P2/4K3/1P5P/8 b - - 0 37"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "10"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00LXD"]
 [PuzzleRating "2318"]
 [Difficulty "★★★"]
 [Themes "advantage endgame master pawnEndgame short"]
 
-{ Lichess Tactical Exercise #20
+{ PRACTICE EXERCISE #20
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 00LXD
 Difficulty Rating: 2318 (★★★)
 Themes: advantage endgame master pawnEndgame short
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gg6,Gg5][%cal Gg6g5] }
 37... g5 { [%csl Gg5][%cal Gg6g5] } 38. fxg5 { [%csl Gg5][%cal Gf4g5] } 38...
 hxg5
@@ -14656,7 +14662,7 @@ hxg5
 
 
 
-[Event "Chapter 10: The Opposition - Lichess Exercise 21"]
+[Event "The Opposition - Practice 21"]
 [Site "https://lichess.org/training/01zXC"]
 [Date "2026.10.11"]
 [Round "10.71"]
@@ -14666,20 +14672,20 @@ hxg5
 [FEN "8/8/4kpp1/8/5PP1/6K1/8/8 b - - 2 52"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "10"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01zXC"]
 [PuzzleRating "2343"]
 [Difficulty "★★★"]
 [Themes "crushing defensiveMove endgame long pawnEndgame quietMove"]
 
-{ Lichess Tactical Exercise #21
+{ PRACTICE EXERCISE #21
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 01zXC
 Difficulty Rating: 2343 (★★★)
 Themes: crushing defensiveMove endgame long pawnEndgame quietMove
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Ge6,Gd5][%cal Ge6d5] }
 52... Kd5 { [%csl Gd5][%cal Ge6d5] } 53. f5 { [%csl Gf5][%cal Gf4f5] } 53... g5
 { [%csl Gg5][%cal Gg6g5] } 54. Kf3 { [%csl Gf3][%cal Gg3f3] } 54... Kd4
@@ -14687,7 +14693,7 @@ Objective: Find the forced tactical sequence! [%csl Ge6,Gd5][%cal Ge6d5] }
 
 
 
-[Event "Chapter 10: The Opposition - Lichess Exercise 22"]
+[Event "The Opposition - Practice 22"]
 [Site "https://lichess.org/training/02Ef9"]
 [Date "2026.10.11"]
 [Round "10.72"]
@@ -14697,20 +14703,20 @@ Objective: Find the forced tactical sequence! [%csl Ge6,Gd5][%cal Ge6d5] }
 [FEN "8/8/1p2k2p/p3p3/PP2K2P/6P1/8/8 w - - 0 47"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "10"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "02Ef9"]
 [PuzzleRating "2369"]
 [Difficulty "★★★"]
 [Themes "crushing endgame long pawnEndgame quietMove zugzwang"]
 
-{ Lichess Tactical Exercise #22
+{ PRACTICE EXERCISE #22
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 02Ef9
 Difficulty Rating: 2369 (★★★)
 Themes: crushing endgame long pawnEndgame quietMove zugzwang
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gb4,Ga5][%cal Gb4a5] }
 47. bxa5 { [%csl Ga5][%cal Gb4a5] } 47... bxa5 { [%csl Ga5][%cal Gb6a5] } 48.
 g4 { [%csl Gg4][%cal Gg3g4] } 48... Kf6 { [%csl Gf6][%cal Ge6f6] } 49. Kd5
@@ -14718,7 +14724,7 @@ g4 { [%csl Gg4][%cal Gg3g4] } 48... Kf6 { [%csl Gf6][%cal Ge6f6] } 49. Kd5
 
 
 
-[Event "Chapter 10: The Opposition - Lichess Exercise 23"]
+[Event "The Opposition - Practice 23"]
 [Site "https://lichess.org/training/04rvf"]
 [Date "2026.10.11"]
 [Round "10.73"]
@@ -14728,20 +14734,20 @@ g4 { [%csl Gg4][%cal Gg3g4] } 48... Kf6 { [%csl Gf6][%cal Ge6f6] } 49. Kd5
 [FEN "8/2p5/1p1p4/8/p1PPk3/P1P5/4K3/8 b - - 0 47"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "10"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "04rvf"]
 [PuzzleRating "2487"]
 [Difficulty "★★★"]
 [Themes "crushing endgame pawnEndgame quietMove veryLong zugzwang"]
 
-{ Lichess Tactical Exercise #23
+{ PRACTICE EXERCISE #23
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 04rvf
 Difficulty Rating: 2487 (★★★)
 Themes: crushing endgame pawnEndgame quietMove veryLong zugzwang
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gd6,Gd5][%cal Gd6d5] }
 47... d5 { [%csl Gd5][%cal Gd6d5] } 48. cxd5 { [%csl Gd5][%cal Gc4d5] } 48...
 Kxd5 { [%csl Gd5][%cal Ge4d5] } 49. Kd3 { [%csl Gd3][%cal Ge2d3] } 49... b5
@@ -14750,7 +14756,7 @@ Kxd5 { [%csl Gd5][%cal Ge4d5] } 49. Kd3 { [%csl Gd3][%cal Ge2d3] } 49... b5
 
 
 
-[Event "Chapter 10: The Opposition - Lichess Exercise 24"]
+[Event "The Opposition - Practice 24"]
 [Site "https://lichess.org/training/05ZV5"]
 [Date "2026.10.11"]
 [Round "10.74"]
@@ -14760,20 +14766,20 @@ Kxd5 { [%csl Gd5][%cal Ge4d5] } 49. Kd3 { [%csl Gd3][%cal Ge2d3] } 49... b5
 [FEN "8/8/3k4/1P2ppp1/2K4p/5PP1/7P/8 w - - 0 37"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "10"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "05ZV5"]
 [PuzzleRating "2562"]
 [Difficulty "★★★"]
 [Themes "crushing defensiveMove endgame long pawnEndgame"]
 
-{ Lichess Tactical Exercise #24
+{ PRACTICE EXERCISE #24
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 05ZV5
 Difficulty Rating: 2562 (★★★)
 Themes: crushing defensiveMove endgame long pawnEndgame
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gg3,Gg4][%cal Gg3g4] }
 37. g4 { [%csl Gg4][%cal Gg3g4] } 37... e4 { [%csl Ge4][%cal Ge5e4] } 38. gxf5
 { [%csl Gf5][%cal Gg4f5] } 38... exf3 { [%csl Gf3][%cal Ge4f3] } 39. Kd3
