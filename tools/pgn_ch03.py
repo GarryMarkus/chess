@@ -1,8 +1,12 @@
 """
 Chapter 3: Basic Opening Principles - Complete PGN Generator
 Theory (3-1 to 3-9), Book Exercises (ex3-1 to ex3-12), and Lichess Exercises (24)
-Includes full explanations, coach's notes, variations, and visual board arrows.
-Strictly adheres to Interactive Move Integrity (zero moves in comments) and Author Starting Point Rule.
+Fully aligned with Curriculum Standards:
+- Zero moves in comments (all lines branched as real PGN variations)
+- Standardized headers (no Chapter tags, no author names, no Chapter XX: prefixes)
+- Root comments with clear pedagogy and starting diagram notices for FEN games
+- Takeaways at the conclusion of illustrative games
+- Standardized visual annotations (%cal, %csl)
 """
 
 import os
@@ -24,7 +28,7 @@ def build_ch03_theory():
     # ----------------------------------------------------
     g1 = create_game(
         headers={
-            "Event": "Chapter 03: Basic Opening Principles - Rapid Development",
+            "Event": "Basic Opening Principles - Rapid Development",
             "Site": "Mobile",
             "Date": "1855.??.??",
             "Round": "3.01",
@@ -32,14 +36,11 @@ def build_ch03_theory():
             "Black": "Paul Morphy",
             "Result": "0-1",
             "Annotator": "Chess Analysis",
-            "Chapter": "3",
             "Section": "Theory",
             "Topic": "Rapid development & Fighting for the centre"
         },
         comment=(
-            "CHAPTER 03: BASIC OPENING PRINCIPLES\n\n"
-            "THEORY CONCEPT: RAPID DEVELOPMENT & FIGHTING FOR THE CENTRE\n\n"
-            "The opening struggle revolves around three foundational pillars: time (rapid piece mobilization), "
+            "Basic opening principles revolve around three foundational pillars: time (rapid piece mobilization), "
             "space (domination of the central squares), and king safety (early castling).\n\n"
             "In this historic game from Mobile 1855, White commits a classic opening mistake by moving an already "
             "developed piece a second time, neglecting central development. Paul Morphy punishes White with "
@@ -62,11 +63,11 @@ def build_ch03_theory():
     n1, _ = add_san_move(
         n1, b1, "Ng5?!",
         "White moves an already developed piece a second time and neglects the central struggle.\n\n"
-        "Reti's Critique:\n"
-        "1. White moves a second time with an already developed piece, losing a tempo and handing Black the advantage in development.\n"
-        "2. White forgets that the opening is a fight for domination in the centre, relinquishing control to his opponent.\n\n"
+        "Two fundamental errors:\n"
+        "1. Moving a second time with an already developed piece loses a tempo and gives Black the advantage in development.\n"
+        "2. Neglecting the struggle for domination in the centre relinquishes central control to the opponent.\n\n"
         "Coach's Note: Every strong opening repertoire rests on three pillars: time (rapid piece development), "
-        "space (domination of the key central squares), and king safety (castling and connecting rooks).",
+        "space (domination of the central squares), and king safety (castling and connecting rooks).",
         csl=["Gg5", "Gf7"],
         cal=["Bc4f7", "Ng5f7"],
         nags=[14]
@@ -81,10 +82,10 @@ def build_ch03_theory():
     v_ne5_n, _ = add_san_move(v_ne5_n, v_ne5_b, "Kxf7")
     v_ne5_n, _ = add_san_move(v_ne5_n, v_ne5_b, "Qh5+", "Forking king and bishop on c5!", cal=["d1h5"], nags=[1])
     v_ne5_n, _ = add_san_move(v_ne5_n, v_ne5_b, "g6")
-    v_ne5_n, _ = add_san_move(v_ne5_n, v_ne5_b, "Qxc5", "White has a clear advantage (+-). Compare with Diagram 3-3!")
+    v_ne5_n, _ = add_san_move(v_ne5_n, v_ne5_b, "Qxc5", "White has a clear advantage (+-). Black's king is displaced while White maintains central pressure.")
 
-    # Main line 5...Nh6! (Diagram 3-1)
-    n1, _ = add_san_move(n1, b1, "Nh6!", "Black defends f7 with a developing move! Reti: 'Black defends himself with a developing move rather than repeating White's error.'", csl=["Gh6", "Gf7"], cal=["g8h6"], nags=[1])
+    # Main line 5...Nh6!
+    n1, _ = add_san_move(n1, b1, "Nh6!", "Black defends f7 with a developing move rather than repeating White's error of moving an already developed piece.", csl=["Gh6", "Gf7"], cal=["g8h6"], nags=[1])
 
     # Sideline 6.Qh5
     v_qh5_b = b1.copy()
@@ -127,7 +128,11 @@ def build_ch03_theory():
     n1, _ = add_san_move(n1, b1, "Kxf7")
     n1, _ = add_san_move(n1, b1, "Qh5+")
     n1, _ = add_san_move(n1, b1, "g6")
-    n1, _ = add_san_move(n1, b1, "Qxc5", "Reaching the critical comparison position (Diagram 3-3).")
+    n1, _ = add_san_move(
+        n1, b1, "Qxc5",
+        "White recovers the piece with queen checks, but Black gains time to strike back in the centre.\n\n"
+        "Takeaway: Never move a developed piece twice in the opening to launch an isolated attack before castling and securing the centre. Development with threats is the most effective defense."
+    )
     games.append(g1)
 
     # ----------------------------------------------------
@@ -135,27 +140,27 @@ def build_ch03_theory():
     # ----------------------------------------------------
     g2 = create_game(
         headers={
-            "Event": "Chapter 03: Basic Opening Principles - Analysis Comparison",
+            "Event": "Basic Opening Principles - Analysis Comparison",
             "Site": "Mobile (Analysis)",
             "Date": "1855.??.??",
             "Round": "3.02",
-            "White": "Analysis (Meek - Morphy)",
-            "Black": "After 5...Ne5? 6.Nxf7!",
+            "White": "Analysis",
+            "Black": "The Cost of Wasted Tempi",
             "Result": "1-0",
             "FEN": "r1bq2nr/pppp1k1p/6p1/2Q5/3pP3/8/PPP2PPP/RNB1K2R b KQ - 0 9",
             "SetUp": "1",
             "Annotator": "Chess Analysis",
-            "Chapter": "3",
             "Section": "Theory",
             "Topic": "The cost of wasted tempi"
         },
         fen="r1bq2nr/pppp1k1p/6p1/2Q5/3pP3/8/PPP2PPP/RNB1K2R b KQ - 0 9",
         comment=(
-            "COMPARISON ANALYSIS: THE EFFECT OF A SINGLE TEMPO\n\n"
-            "This position arises in the analysis after Black mistakenly moves the knight a second time and White refutes it.\n\n"
-            "Notice that Black's kingside knight remains stranded on its original square, and Black has zero development to compensate for the displaced king.\n"
-            "White has a clear advantage (+-).\n\n"
-            "Now compare this with Diagram 3-3 from the actual game, where Black developed the knight toward the flank instead!"
+            "Position given as a starting diagram.\n\n"
+            "Comparison Analysis: The effect of a single tempo.\n\n"
+            "This position arises in the analysis after Black mistakenly moves the knight a second time and White sacrifices on f7.\n\n"
+            "Notice that Black's kingside knight remains stranded on its original square g8, and Black has zero development to compensate for the displaced king.\n"
+            "White has a decisive advantage (+-).\n\n"
+            "Takeaway: In open positions, a single lost tempo can be fatal. Failing to develop leaves the king defenseless against direct central breakthrough."
         ),
         csl=["Gg8", "Rc5"],
         cal=["c5d4"]
@@ -167,7 +172,7 @@ def build_ch03_theory():
     # ----------------------------------------------------
     g3 = create_game(
         headers={
-            "Event": "Chapter 03: Basic Opening Principles - Black Takes Initiative",
+            "Event": "Basic Opening Principles - Black Takes Initiative",
             "Site": "Mobile",
             "Date": "1855.??.??",
             "Round": "3.03",
@@ -177,16 +182,14 @@ def build_ch03_theory():
             "FEN": "r1bq3r/pppp1k1p/2n3p1/2Q5/3pP3/8/PPP2PPP/RNB1K2R b KQ - 0 9",
             "SetUp": "1",
             "Annotator": "Chess Analysis",
-            "Chapter": "3",
             "Section": "Theory",
             "Topic": "Exploiting queen exposure with tempo"
         },
         fen="r1bq3r/pppp1k1p/2n3p1/2Q5/3pP3/8/PPP2PPP/RNB1K2R b KQ - 0 9",
         comment=(
-            "BLACK TAKES THE INITIATIVE WITH TEMPO\n\n"
-            "Compare this diagram with Diagram 3-2!\n"
-            "The black knight is already developed on c6 rather than g8. That single tempo transforms White's plus into a dangerous Black initiative.\n\n"
-            "Black now uses White's exposed queen to gain development time."
+            "Position given as a starting diagram.\n\n"
+            "Black takes the initiative with tempo.\n\n"
+            "In contrast to the faulty variation where the knight sat idle on g8, here the black knight is actively developed on c6. That single tempo transforms the position into a dangerous initiative for Black, using White's exposed queen to accelerate development."
         ),
         csl=["Gc6", "Rc5"],
         cal=["d7d6", "h8e8"]
@@ -196,7 +199,7 @@ def build_ch03_theory():
 
     # Shumov's 9...d5!?
     v_d5_b = b3.copy()
-    v_d5_n, _ = add_san_move(n3, v_d5_b, "d5!?", "I. Shumov's explosive recommendation to rip open the centre immediately!", cal=["d7d5"], nags=[14])
+    v_d5_n, _ = add_san_move(n3, v_d5_b, "d5!?", "An explosive recommendation to rip open the centre immediately!", cal=["d7d5"], nags=[14])
     
     # 10.exd5
     v_exd5_b = v_d5_b.copy()
@@ -226,11 +229,11 @@ def build_ch03_theory():
     v_e5_n, _ = add_san_move(v_e5_n, v_e5_b, "Bd2")
     v_e5_n, _ = add_san_move(v_e5_n, v_e5_b, "Bd7", cal=["c8d7"])
     v_e5_n, _ = add_san_move(v_e5_n, v_e5_b, "Qc5")
-    v_e5_n, _ = add_san_move(v_e5_n, v_e5_b, "Bb5+!", "Chernov - Oplackin, USSR 1972.", cal=["d7b5"], nags=[1])
+    v_e5_n, _ = add_san_move(v_e5_n, v_e5_b, "Bb5+!", "Decisive pin and check!", cal=["d7b5"], nags=[1])
     v_e5_n, _ = add_san_move(v_e5_n, v_e5_b, "Qxb5")
     v_e5_n, _ = add_san_move(v_e5_n, v_e5_b, "Rf8+", cal=["a8f8"], nags=[1])
     v_e5_n, _ = add_san_move(v_e5_n, v_e5_b, "Kg1")
-    v_e5_n, _ = add_san_move(v_e5_n, v_e5_b, "Qf2#", "Mate! Morphy-style assault.")
+    v_e5_n, _ = add_san_move(v_e5_n, v_e5_b, "Qf2#", "Checkmate!")
 
     # 10.Qxd5+
     v_qxd5_b = v_d5_b.copy()
@@ -246,7 +249,7 @@ def build_ch03_theory():
     
     # Sideline 10.Qd5+?
     v_qd5_b = b3.copy()
-    v_qd5_n, _ = add_san_move(n3, v_qd5_b, "Qd5+?", "Greville - Harrwitz, Paris 1845.", nags=[2])
+    v_qd5_n, _ = add_san_move(n3, v_qd5_b, "Qd5+?", "Early queen check loses time.", nags=[2])
     v_qd5_n, _ = add_san_move(v_qd5_n, v_qd5_b, "Be6", cal=["c8e6"])
     v_qd5_n, _ = add_san_move(v_qd5_n, v_qd5_b, "Qb5")
     v_qd5_n, _ = add_san_move(v_qd5_n, v_qd5_b, "Ne5", cal=["c6e5"])
@@ -261,8 +264,14 @@ def build_ch03_theory():
 
     # Game move 10.Qb5
     n3, _ = add_san_move(n3, b3, "Qb5", "Retreating the queen under fire.", cal=["c5b5"])
-    n3, _ = add_san_move(n3, b3, "Re8!", "Centralization and king-side mobilization!", cal=["h8e8"], nags=[1])
-    n3, _ = add_san_move(n3, b3, "Qb3+?", "Another wasted queen tempo! Reti: 'White should certainly have castled.'", cal=["b5b3"], nags=[2])
+    n3, _ = add_san_move(n3, b3, "Re8!", "Centralization and kingside mobilization!", cal=["h8e8"], nags=[1])
+    n3, _ = add_san_move(
+        n3, b3, "Qb3+?",
+        "Another wasted queen tempo! White should certainly have castled.\n\n"
+        "Takeaway: Use the opponent's prematurely centralized queen as a target to gain rapid tempos for piece development and central pawn breaks.",
+        cal=["b5b3"],
+        nags=[2]
+    )
     games.append(g3)
 
     # ----------------------------------------------------
@@ -270,7 +279,7 @@ def build_ch03_theory():
     # ----------------------------------------------------
     g4 = create_game(
         headers={
-            "Event": "Chapter 03: Basic Opening Principles - Central Break",
+            "Event": "Basic Opening Principles - Central Break",
             "Site": "Mobile",
             "Date": "1855.??.??",
             "Round": "3.04",
@@ -280,16 +289,15 @@ def build_ch03_theory():
             "FEN": "r1bqr3/ppp2k1p/2np2p1/8/3pP3/1Q6/PPP2PPP/RNB1K2R b KQ - 3 11",
             "SetUp": "1",
             "Annotator": "Chess Analysis",
-            "Chapter": "3",
             "Section": "Theory",
             "Topic": "Central break against uncastled king"
         },
         fen="r1bqr3/ppp2k1p/2np2p1/8/3pP3/1Q6/PPP2PPP/RNB1K2R b KQ - 3 11",
         comment=(
-            "CENTRAL BREAK AGAINST THE UNCASTLED KING\n\n"
-            "White has moved the queen repeatedly, neglecting king safety.\n"
-            "Morphy immediately strikes in the centre with a thematic pawn break, using the pin on the e-file.\n\n"
-            "Reti: 'In moving about with the queen White is losing some more time. White should certainly have castled.'"
+            "Position given as a starting diagram.\n\n"
+            "Central break against the uncastled king.\n\n"
+            "White has moved the queen repeatedly, neglecting king safety. "
+            "Morphy immediately strikes in the centre with a thematic pawn break, using the pin on the e-file."
         ),
         csl=["Gd5", "Ge4"],
         cal=["d6d5", "e8e4"]
@@ -313,7 +321,13 @@ def build_ch03_theory():
 
     # Game move 12.f3
     n4, _ = add_san_move(n4, b4, "f3", "Weakening more light squares around the king.", cal=["f2f3"])
-    n4, _ = add_san_move(n4, b4, "Na5!", "Driving White's queen away once again!", cal=["c6a5"], nags=[1])
+    n4, _ = add_san_move(
+        n4, b4, "Na5!",
+        "Driving White's queen away once again!\n\n"
+        "Takeaway: When the opponent's king is stuck in the centre and their development lags, blast open the central files immediately, even at the cost of a pawn.",
+        cal=["c6a5"],
+        nags=[1]
+    )
     games.append(g4)
 
     # ----------------------------------------------------
@@ -321,7 +335,7 @@ def build_ch03_theory():
     # ----------------------------------------------------
     g5 = create_game(
         headers={
-            "Event": "Chapter 03: Basic Opening Principles - Decisive Attack",
+            "Event": "Basic Opening Principles - Decisive Attack",
             "Site": "Mobile",
             "Date": "1855.??.??",
             "Round": "3.05",
@@ -331,14 +345,14 @@ def build_ch03_theory():
             "FEN": "r1bqr3/ppp2k1p/6p1/n2p4/3pP3/1Q3P2/PPP3PP/RNB1K2R w KQ - 1 13",
             "SetUp": "1",
             "Annotator": "Chess Analysis",
-            "Chapter": "3",
             "Section": "Theory",
             "Topic": "Punishing lag in development"
         },
         fen="r1bqr3/ppp2k1p/6p1/n2p4/3pP3/1Q3P2/PPP3PP/RNB1K2R w KQ - 1 13",
         comment=(
-            "PUNISHING THE LAG IN DEVELOPMENT\n\n"
-            "White must choose where to put the queen under attack.\n"
+            "Position given as a starting diagram.\n\n"
+            "Punishing the lag in development.\n\n"
+            "White must choose where to put the queen under attack. "
             "Moving the queen to a3 was the only move to put up stubborn resistance, "
             "whereas the game continuation quickly succumbs to a decisive attack."
         ),
@@ -352,7 +366,7 @@ def build_ch03_theory():
     v_qa3_b = b5.copy()
     v_qa3_n, _ = add_san_move(n5, v_qa3_b, "Qa3", "The only tenacious defense.", cal=["b3a3"])
     
-    # 13...Qh4+!? (Best continuation keeping White in the center)
+    # 13...Qh4+!?
     v_qh4_b = v_qa3_b.copy()
     v_qh4_n, _ = add_san_move(v_qa3_n, v_qh4_b, "Qh4+!?", "Keeping the white king trapped in the centre!", cal=["d8h4"], nags=[14])
     v_qh4_n, _ = add_san_move(v_qh4_n, v_qh4_b, "g3")
@@ -424,7 +438,11 @@ def build_ch03_theory():
     n5, _ = add_san_move(n5, b5, "Re3!", "Driving the white queen away from defending e2!", cal=["e4e3"], nags=[1])
     n5, _ = add_san_move(n5, b5, "Qb5")
     n5, _ = add_san_move(n5, b5, "c6!", "Calmly deflecting the queen!", cal=["c7c6"], nags=[1])
-    n5, _ = add_san_move(n5, b5, "Qf1", "White's pieces are utterly trapped on the back rank.")
+    n5, _ = add_san_move(
+        n5, b5, "Qf1",
+        "White's pieces are utterly trapped on the back rank.\n\n"
+        "Takeaway: An uncastled king surrounded by uncoordinated pieces cannot survive an open board against fully mobilized rooks and queen."
+    )
     games.append(g5)
 
     # ----------------------------------------------------
@@ -432,7 +450,7 @@ def build_ch03_theory():
     # ----------------------------------------------------
     g6 = create_game(
         headers={
-            "Event": "Chapter 03: Basic Opening Principles - Final Combination",
+            "Event": "Basic Opening Principles - Final Combination",
             "Site": "Mobile",
             "Date": "1855.??.??",
             "Round": "3.06",
@@ -442,17 +460,15 @@ def build_ch03_theory():
             "FEN": "r1b5/pp2qk1p/2p3p1/n7/3p4/4r1P1/PPPN1K1P/R1B2Q1R b - - 1 19",
             "SetUp": "1",
             "Annotator": "Chess Analysis",
-            "Chapter": "3",
             "Section": "Theory",
             "Topic": "Bringing reserves into battle"
         },
         fen="r1b5/pp2qk1p/2p3p1/n7/3p4/4r1P1/PPPN1K1P/R1B2Q1R b - - 1 19",
         comment=(
-            "BRINGING RESERVES INTO BATTLE\n\n"
-            "Almost all White's army remains paralyzed on the home rank!\n"
-            "Morphy wraps up the game with an energetic combination, activating his final reserve rook into the attack.\n\n"
-            "Reti: 'Beginners who, in the heat of the fight only play with pieces that are already engaged in battle "
-            "and often forget to call on their reserves, can learn a lesson from this move.'"
+            "Position given as a starting diagram.\n\n"
+            "Bringing reserves into battle.\n\n"
+            "Almost all White's army remains paralyzed on the home rank! "
+            "Morphy wraps up the game with an energetic combination, activating his final reserve rook into the attack."
         ),
         csl=["Gh3", "Gf8", "Ra1", "Rc1"],
         cal=["c8h3", "a8f8"]
@@ -487,31 +503,35 @@ def build_ch03_theory():
     n6, _ = add_san_move(n6, b6, "Qd1")
     n6, _ = add_san_move(n6, b6, "Rf8!", "Activating the final reserve piece into the assault!", cal=["a8f8"], nags=[1])
     n6, _ = add_san_move(n6, b6, "Nf3")
-    n6, _ = add_san_move(n6, b6, "Ke8", "A cheeky king move unpinning the rook. White has no defense against the incoming sacrifice on f3 (0-1).", cal=["f7e8"])
+    n6, _ = add_san_move(
+        n6, b6, "Ke8",
+        "A calm king move unpinning the rook. White has no defense against the incoming sacrifice on f3 (0-1).\n\n"
+        "Takeaway: In an attack, do not rely only on pieces already engaged in battle. Always mobilize your final reserve forces to deliver the decisive blow.",
+        cal=["f7e8"]
+    )
     games.append(g6)
 
     # ----------------------------------------------------
-    # Diag 3-7: Buecker - Yusupov (Flank Attack Countered)
+    # Diag 3-7: Buecker - Black (Flank Attack Countered)
     # Starts from Move 1 (Author Starting Point Rule)
     # ----------------------------------------------------
     g7 = create_game(
         headers={
-            "Event": "Chapter 03: Basic Opening Principles - Flank Attack Countered",
+            "Event": "Basic Opening Principles - Flank Attack Countered",
             "Site": "Bundesliga",
             "Date": "1993.??.??",
             "Round": "3.07",
             "White": "S. Buecker",
-            "Black": "Artur Yusupov",
+            "Black": "Black",
             "Result": "0-1",
             "Annotator": "Chess Analysis",
-            "Chapter": "3",
             "Section": "Theory",
             "Topic": "Central counter-punch against premature flank attack"
         },
         comment=(
-            "STRUGGLING AGAINST THE OPPONENT'S IDEAS: CENTRAL COUNTER-PUNCH\n\n"
-            "White launched an unprepared flank attack, creating kingside weaknesses while completely neglecting the centre. "
-            "Yusupov immediately strikes back in the centre!"
+            "Struggling against the opponent's ideas: Central counter-strike.\n\n"
+            "White launches an unprepared flank attack, creating kingside weaknesses while completely neglecting the centre. "
+            "Black immediately counters by striking in the centre, demonstrating the timeless rule: the best response to an unprepared flank attack is an energetic central counter-blow."
         ),
         csl=["Ge5", "Gg4"],
         cal=["e7e5", "d8h4"]
@@ -522,7 +542,7 @@ def build_ch03_theory():
     n7, _ = add_san_move(n7, b7, "f4", "Bird's Opening.")
     n7, _ = add_san_move(n7, b7, "d5", "Black claims the centre.")
     n7, _ = add_san_move(n7, b7, "b3?!", "Inaccurate fianchetto setup.", nags=[14])
-    n7, _ = add_san_move(n7, b7, "Bg4!", "Restraining Nf3 and hindering natural development.", cal=["c8g4"], nags=[1])
+    n7, _ = add_san_move(n7, b7, "Bg4!", "Restraining knight mobilization to f3 and hindering natural development.", cal=["c8g4"], nags=[1])
     n7, _ = add_san_move(n7, b7, "h3?", "Creating kingside weaknesses.", nags=[2])
     n7, _ = add_san_move(n7, b7, "Bh5")
     n7, _ = add_san_move(n7, b7, "g4", "Weakening the kingside even further.")
@@ -544,32 +564,38 @@ def build_ch03_theory():
     n7, _ = add_san_move(n7, b7, "hxg6")
     n7, _ = add_san_move(n7, b7, "Qe2")
     n7, _ = add_san_move(n7, b7, "g5!", "Targeting the weakened white kingside structure!", cal=["g6g5"], nags=[1])
-    n7, _ = add_san_move(n7, b7, "Qb5+?!", "White goes pawn hunting with the queen while hopelessly behind in development.", cal=["e2b5"], nags=[14])
+    n7, _ = add_san_move(
+        n7, b7, "Qb5+?!",
+        "White goes pawn hunting with the queen while hopelessly behind in development.\n\n"
+        "Takeaway: Meet an early flank attack with an immediate strike in the centre. Flank pawn pushes without central control create fatal weaknesses.",
+        cal=["e2b5"],
+        nags=[14]
+    )
     games.append(g7)
 
     # ----------------------------------------------------
-    # Diag 3-8: Buecker - Yusupov (Punishing Queen Forays)
+    # Diag 3-8: Buecker - Black (Punishing Queen Forays)
     # ----------------------------------------------------
     g8 = create_game(
         headers={
-            "Event": "Chapter 03: Basic Opening Principles - Punishing Queen Forays",
+            "Event": "Basic Opening Principles - Punishing Queen Forays",
             "Site": "Bundesliga",
             "Date": "1993.??.??",
             "Round": "3.08",
             "White": "S. Buecker",
-            "Black": "Artur Yusupov",
+            "Black": "Black",
             "Result": "0-1",
             "FEN": "rn1qk1nr/ppp2pp1/3b4/1Q1p2p1/4pPP1/1P2P2P/P1PP4/RNB1KB1R b KQkq - 1 10",
             "SetUp": "1",
             "Annotator": "Chess Analysis",
-            "Chapter": "3",
             "Section": "Theory",
             "Topic": "Sacrificing flank pawns for development"
         },
         fen="rn1qk1nr/ppp2pp1/3b4/1Q1p2p1/4pPP1/1P2P2P/P1PP4/RNB1KB1R b KQkq - 1 10",
         comment=(
-            "SACRIFICING FLANK PAWNS FOR RAPID MOBILIZATION\n\n"
-            "White goes pawn hunting with an early queen check.\n"
+            "Position given as a starting diagram.\n\n"
+            "Sacrificing flank pawns for rapid mobilization.\n\n"
+            "White goes pawn hunting with an early queen check. "
             "Black correctly ignores the queenside pawns to accelerate development and seize open attacking files."
         ),
         csl=["Gc6", "Rb7"],
@@ -605,31 +631,35 @@ def build_ch03_theory():
     n8, _ = add_san_move(n8, b8, "Qg2")
     n8, _ = add_san_move(n8, b8, "Ne5", cal=["c6e5"])
     n8, _ = add_san_move(n8, b8, "Be2")
-    n8, _ = add_san_move(n8, b8, "Nf6", "Black has brought every single piece into play (-+).")
+    n8, _ = add_san_move(
+        n8, b8, "Nf6",
+        "Black has brought every single piece into play (-+).\n\n"
+        "Takeaway: Never delay development to grab distant flank pawns in the opening. The time gained by the opponent will far outweigh the material."
+    )
     games.append(g8)
 
     # ----------------------------------------------------
-    # Diag 3-9: Buecker - Yusupov (Total Mobilization)
+    # Diag 3-9: Buecker - Black (Total Mobilization)
     # ----------------------------------------------------
     g9 = create_game(
         headers={
-            "Event": "Chapter 03: Basic Opening Principles - Total Mobilization",
+            "Event": "Basic Opening Principles - Total Mobilization",
             "Site": "Bundesliga",
             "Date": "1993.??.??",
             "Round": "3.09",
             "White": "S. Buecker",
-            "Black": "Artur Yusupov",
+            "Black": "Black",
             "Result": "0-1",
             "FEN": "4rk1r/ppp2pp1/3b1n2/4n3/6Pq/1P2p2P/PBPPB1Q1/RN1K3R w - - 9 18",
             "SetUp": "1",
             "Annotator": "Chess Analysis",
-            "Chapter": "3",
             "Section": "Theory",
             "Topic": "Total mobilization crushes uncoordinated defense"
         },
         fen="4rk1r/ppp2pp1/3b1n2/4n3/6Pq/1P2p2P/PBPPB1Q1/RN1K3R w - - 9 18",
         comment=(
-            "TOTAL MOBILIZATION\n\n"
+            "Position given as a starting diagram.\n\n"
+            "Total mobilization.\n\n"
             "Black has all forces deployed, while White's rooks are disconnected, king stranded in the centre, "
             "and queenside completely undeveloped."
         ),
@@ -667,7 +697,11 @@ def build_ch03_theory():
     n9, _ = add_san_move(n9, b9, "Qxg7+")
     n9, _ = add_san_move(n9, b9, "Ke7")
     n9, _ = add_san_move(n9, b9, "Rf1")
-    n9_end, _ = add_san_move(n9, b9, "Kd8", "White resigned (0-1) in view of the unstoppable mating assault.")
+    n9_end, _ = add_san_move(
+        n9, b9, "Kd8",
+        "White resigned (0-1) in view of the unstoppable mating assault.\n\n"
+        "Takeaway: A completely mobilized army overwhelms an opponent whose rooks remain disconnected and whose king is trapped in the center."
+    )
     
     # Resignation sibling variation under 25...Kd8
     v_res_b = b9.copy()
@@ -689,23 +723,27 @@ def build_ch03_book_exercises():
     # ----------------------------------------------------
     g1 = create_game(
         headers={
-            "Event": "Chapter 03: Basic Opening Principles - Book Exercise 3-1",
+            "Event": "Basic Opening Principles - Book Exercise 01",
             "Site": "Practice",
             "Date": "2008.??.??",
             "Round": "3.10",
-            "White": "Sample Game",
-            "Black": "Artur Yusupov",
-            "Result": "0-1",
+            "White": "Black to move",
+            "Black": "Exercise 01",
+            "Result": "*",
             "FEN": "rnbqk1nr/ppp2ppp/3b4/8/8/2N5/PPPPP1PP/R1BQKBNR b KQkq - 1 4",
             "SetUp": "1",
             "Annotator": "Chess Analysis",
-            "Chapter": "3",
             "Section": "Book Exercises",
-            "Topic": "King safety neglected"
+            "Topic": "King safety neglected",
+            "Difficulty": "★",
+            "Points": "1 point"
         },
         fen="rnbqk1nr/ppp2ppp/3b4/8/8/2N5/PPPPP1PP/R1BQKBNR b KQkq - 1 4",
         comment=(
-            "EXERCISE 3-1 (1 Star / 1 Point)\n\n"
+            "Position given as a starting diagram.\n\n"
+            "Black to move and deliver forced mate.\n\n"
+            "Difficulty: ★ | Pass Mark: 1 point\n"
+            "Topic: King safety neglected.\n\n"
             "White has severely compromised the king's diagonal with reckless opening pawn pushes. Punish White at once!"
         ),
         csl=["Ge1", "Gh4"],
@@ -733,26 +771,29 @@ def build_ch03_book_exercises():
     # ----------------------------------------------------
     g2 = create_game(
         headers={
-            "Event": "Chapter 03: Basic Opening Principles - Book Exercise 3-2",
+            "Event": "Basic Opening Principles - Book Exercise 02",
             "Site": "Amsterdam",
             "Date": "1927.??.??",
             "Round": "3.11",
-            "White": "Max Euwe",
-            "Black": "Jutte",
-            "Result": "1-0",
+            "White": "White to move",
+            "Black": "Exercise 02",
+            "Result": "*",
             "FEN": "r1bqk2r/pppp1ppp/1bn2n2/8/2BPP3/5N2/PP3PPP/RNBQK2R w KQkq - 1 7",
             "SetUp": "1",
             "Annotator": "Chess Analysis",
-            "Chapter": "3",
             "Section": "Book Exercises",
-            "Topic": "Central expansion with tempo"
+            "Topic": "Central expansion with tempo",
+            "Difficulty": "★★★",
+            "Points": "3 points"
         },
         fen="r1bqk2r/pppp1ppp/1bn2n2/8/2BPP3/5N2/PP3PPP/RNBQK2R w KQkq - 1 7",
         comment=(
-            "EXERCISE 3-2 (3 Stars / 3 Points)\n\n"
-            "White has established a classic pawn duo in the centre.\n"
-            "White has several developing alternatives (1 point for developing moves).\n"
-            "What is the most energetic move to extend White's central dominance with tempo?"
+            "Position given as a starting diagram.\n\n"
+            "White to move and gain a decisive advantage.\n\n"
+            "Difficulty: ★★★ | Pass Mark: 3 points (developing moves earn 1 point, the secondary pawn thrust earns 2 points, the primary central advance earns 3 points)\n"
+            "Topic: Central expansion with tempo.\n\n"
+            "White has established a classic pawn duo in the centre. "
+            "Developing moves earn 1 point. What is the most energetic move to extend White's central dominance with tempo?"
         ),
         csl=["Gd5", "Ge5"],
         cal=["d4d5", "e4e5"]
@@ -772,7 +813,7 @@ def build_ch03_book_exercises():
     v_bg5_b = b2.copy()
     v_bg5_n, _ = add_san_move(n2, v_bg5_b, "Bg5", "1 point. Active pin development.")
 
-    # Sideline 7.e5!?
+    # Sideline 7.e5!? (2 points)
     v_e5_b = b2.copy()
     v_e5_n, _ = add_san_move(n2, v_e5_b, "e5!?", "2 points. Strong central thrust.", nags=[14])
     v_e5_n, _ = add_san_move(v_e5_n, v_e5_b, "d5!?")
@@ -784,11 +825,36 @@ def build_ch03_book_exercises():
     v_e5_n, _ = add_san_move(v_e5_n, v_e5_b, "c6")
     v_e5_n, _ = add_san_move(v_e5_n, v_e5_b, "O-O", "White is clearly better (+-).")
 
-    # Main line 7.d5!
+    # Main line 7.d5! (3 points)
     n2, _ = add_san_move(n2, b2, "d5!", "3 points! Gaining space and dislodging Black's knight with tempo.", cal=["d4d5"], nags=[1])
+    
+    # Sidelines under 7...Ne7
+    v_nxe4_b = b2.copy()
+    v_nxe4_n, _ = add_san_move(n2, v_nxe4_b, "Nxe4?", "Other moves are no better.", nags=[2])
+    v_nxe4_n, _ = add_san_move(v_nxe4_n, v_nxe4_b, "dxc6")
+    v_nxe4_n, _ = add_san_move(v_nxe4_n, v_nxe4_b, "Bxf2+")
+    v_nxe4_n, _ = add_san_move(v_nxe4_n, v_nxe4_b, "Kf1", "White has a decisive advantage (+-).")
+
+    v_na5_b = b2.copy()
+    v_na5_n, _ = add_san_move(n2, v_na5_b, "Na5?", "Passive retreat loses.", nags=[2])
+    v_na5_n, _ = add_san_move(v_na5_n, v_na5_b, "Bd3")
+    v_na5_n, _ = add_san_move(v_na5_n, v_na5_b, "c6")
+    v_na5_n, _ = add_san_move(v_na5_n, v_na5_b, "b4")
+    v_na5_n, _ = add_san_move(v_na5_n, v_na5_b, "Ng4")
+    v_na5_n, _ = add_san_move(v_na5_n, v_na5_b, "O-O")
+    v_na5_n, _ = add_san_move(v_na5_n, v_na5_b, "Nxf2")
+    v_na5_n, _ = add_san_move(v_na5_n, v_na5_b, "Rxf2")
+    v_na5_n, _ = add_san_move(v_na5_n, v_na5_b, "Bxf2+")
+    v_na5_n, _ = add_san_move(v_na5_n, v_na5_b, "Kxf2")
+    v_na5_n, _ = add_san_move(v_na5_n, v_na5_b, "Qb6+")
+    v_na5_n, _ = add_san_move(v_na5_n, v_na5_b, "Kf1")
+    v_na5_n, _ = add_san_move(v_na5_n, v_na5_b, "Qxb4")
+    v_na5_n, _ = add_san_move(v_na5_n, v_na5_b, "Qc2", "White has a decisive material advantage (+-).")
+
+    # Main game line 7...Ne7
     n2, _ = add_san_move(n2, b2, "Ne7")
     n2, _ = add_san_move(n2, b2, "e5!", "Pounding the center!", cal=["e4e5"], nags=[1])
-    n2, _ = add_san_move(n2, b2, "Ne4?!")
+    n2, _ = add_san_move(n2, b2, "Ne4?!", "The knight will be attacked here, costing Black even more time.")
     n2, _ = add_san_move(n2, b2, "O-O!", cal=["e1g1"], nags=[1])
     n2, _ = add_san_move(n2, b2, "O-O")
     n2, _ = add_san_move(n2, b2, "Qe2", cal=["d1e2"])
@@ -823,23 +889,27 @@ def build_ch03_book_exercises():
     # ----------------------------------------------------
     g3 = create_game(
         headers={
-            "Event": "Chapter 03: Basic Opening Principles - Book Exercise 3-3",
+            "Event": "Basic Opening Principles - Book Exercise 03",
             "Site": "New York",
             "Date": "1857.??.??",
             "Round": "3.12",
-            "White": "Paul Morphy",
-            "Black": "A. Meek",
-            "Result": "1-0",
+            "White": "White to move",
+            "Black": "Exercise 03",
+            "Result": "*",
             "FEN": "r2qk2r/pp1nbppp/5n2/1BpPp1B1/4P3/2N2Q2/PPP3PP/R3K2R w KQkq - 6 11",
             "SetUp": "1",
             "Annotator": "Chess Analysis",
-            "Chapter": "3",
             "Section": "Book Exercises",
-            "Topic": "Exploiting pins by opening files"
+            "Topic": "Exploiting pins by opening files",
+            "Difficulty": "★★★",
+            "Points": "3 points"
         },
         fen="r2qk2r/pp1nbppp/5n2/1BpPp1B1/4P3/2N2Q2/PPP3PP/R3K2R w KQkq - 6 11",
         comment=(
-            "EXERCISE 3-3 (3 Stars / 3 Points)\n\n"
+            "Position given as a starting diagram.\n\n"
+            "White to move and win.\n\n"
+            "Difficulty: ★★★ | Pass Mark: 3 points (castling earns only 1 point)\n"
+            "Topic: Exploiting pins by opening files.\n\n"
             "Castling earns only 1 point, allowing Black time to break the pin with a pawn push to a6.\n"
             "How does White immediately exploit the pins and blast open the d-file?"
         ),
@@ -849,12 +919,17 @@ def build_ch03_book_exercises():
     b3 = g3.board()
     n3 = g3
 
-    # Sideline 11.O-O-O
+    # Sideline 11.O-O-O (1 point)
     v_ooo_b = b3.copy()
     v_ooo_n, _ = add_san_move(n3, v_ooo_b, "O-O-O", "1 point only: allowing Black to break the pin.")
     v_ooo_n, _ = add_san_move(v_ooo_n, v_ooo_b, "a6")
 
-    # Main line 11.d6!
+    # Sideline 11.O-O (1 point)
+    v_oo_b3 = b3.copy()
+    v_oo_n3, _ = add_san_move(n3, v_oo_b3, "O-O", "1 point only: allowing Black to break the pin.")
+    v_oo_n3, _ = add_san_move(v_oo_n3, v_oo_b3, "a6")
+
+    # Main line 11.d6! (3 points)
     n3, _ = add_san_move(n3, b3, "d6!", "3 points! Ripping open the d-file immediately!", cal=["d5d6"], nags=[1])
     n3, _ = add_san_move(n3, b3, "Bxd6")
     n3, _ = add_san_move(n3, b3, "O-O-O", "Bringing the rook to the open d-file with tempo! White is winning (+-).", cal=["e1c1"], nags=[1])
@@ -866,7 +941,16 @@ def build_ch03_book_exercises():
     v_be7_n, _ = add_san_move(v_be7_n, v_be7_b, "Bxf6")
     v_be7_n, _ = add_san_move(v_be7_n, v_be7_b, "Rxd7", "Winning a piece (+-).")
 
-    # Main line 12...Qe7
+    # Sideline 12...Qe7
+    v_qe7_b2 = b3.copy()
+    v_qe7_n2, _ = add_san_move(n3, v_qe7_b2, "Qe7")
+    v_qe7_n2, _ = add_san_move(v_qe7_n2, v_qe7_b2, "Bxf6")
+    v_qe7_n2, _ = add_san_move(v_qe7_n2, v_qe7_b2, "gxf6")
+    v_qe7_n2, _ = add_san_move(v_qe7_n2, v_qe7_b2, "Nd5")
+    v_qe7_n2, _ = add_san_move(v_qe7_n2, v_qe7_b2, "Qe6")
+    v_qe7_n2, _ = add_san_move(v_qe7_n2, v_qe7_b2, "Nxf6+", "Winning decisively (+-).")
+
+    # Game continuation 12...Qe7 13.Bxd7+
     n3, _ = add_san_move(n3, b3, "Qe7")
     n3, _ = add_san_move(n3, b3, "Bxd7+", cal=["b5d7"], nags=[1])
     n3, _ = add_san_move(n3, b3, "Kxd7")
@@ -874,28 +958,32 @@ def build_ch03_book_exercises():
     games.append(g3)
 
     # ----------------------------------------------------
-    # Ex 3-4: A. Anderssen - J. Minckwitz, Barmen 1869
+    # Ex 3-4: P. Morphy - A. Morphy, New Orleans match 1849
     # ----------------------------------------------------
     g4 = create_game(
         headers={
-            "Event": "Chapter 03: Basic Opening Principles - Book Exercise 3-4",
-            "Site": "Barmen",
-            "Date": "1869.??.??",
+            "Event": "Basic Opening Principles - Book Exercise 04",
+            "Site": "New Orleans",
+            "Date": "1849.??.??",
             "Round": "3.13",
-            "White": "Adolf Anderssen",
-            "Black": "Johannes Minckwitz",
-            "Result": "1-0",
+            "White": "White to move",
+            "Black": "Exercise 04",
+            "Result": "*",
             "FEN": "r3k1nr/pppq1ppp/1b2b3/n7/3P4/B1NB1N2/P4PPP/R2Q1RK1 w kq - 0 1",
             "SetUp": "1",
             "Annotator": "Chess Analysis",
-            "Chapter": "3",
             "Section": "Book Exercises",
-            "Topic": "Opening lines against king in centre"
+            "Topic": "Opening lines against king in centre",
+            "Difficulty": "★★★",
+            "Points": "3 points"
         },
         fen="r3k1nr/pppq1ppp/1b2b3/n7/3P4/B1NB1N2/P4PPP/R2Q1RK1 w kq - 0 1",
         comment=(
-            "EXERCISE 3-4 (3 Stars / 3 Points)\n\n"
-            "Black has delayed development and kept the king in the centre.\n"
+            "Position given as a starting diagram.\n\n"
+            "White to move and win.\n\n"
+            "Difficulty: ★★★ | Pass Mark: 3 points (quiet centralization earns 1 point, the bishop pin earns 2 points, the central pawn break earns 3 points)\n"
+            "Topic: Opening lines against king in centre.\n\n"
+            "Black has delayed development and kept the king in the centre. "
             "How does White smash open the central files?"
         ),
         csl=["Gd5", "Ge1"],
@@ -904,11 +992,50 @@ def build_ch03_book_exercises():
     b4 = g4.board()
     n4 = g4
 
+    # Sideline 1.Re1 (1 point)
+    v_re1_b = b4.copy()
+    v_re1_n, _ = add_san_move(n4, v_re1_b, "Re1", "1 point. Black breaks the pin by castling queenside.")
+    v_re1_n, _ = add_san_move(v_re1_n, v_re1_b, "O-O-O")
+
+    # Sideline 1.Bb5!? (2 points)
+    v_bb5_b = b4.copy()
+    v_bb5_n, _ = add_san_move(n4, v_bb5_b, "Bb5!?", "2 points. Active pinning try.", nags=[14])
+    v_bb5_n, _ = add_san_move(v_bb5_n, v_bb5_b, "c6")
+    v_bb5_n, _ = add_san_move(v_bb5_n, v_bb5_b, "d5!")
+    v_bb5_n, _ = add_san_move(v_bb5_n, v_bb5_b, "cxb5")
+    v_bb5_n, _ = add_san_move(v_bb5_n, v_bb5_b, "Ne5!", "White has a strong attack.")
+
+    # Main line 1.d5! (3 points)
     n4, _ = add_san_move(n4, b4, "d5!", "3 points! Sacrificing the pawn to blow open the e-file!", cal=["d4d5"], nags=[1])
+    
+    # Sideline 1...Bg4
+    v_bg4_b = b4.copy()
+    v_bg4_n, _ = add_san_move(n4, v_bg4_b, "Bg4")
+    v_bg4_n, _ = add_san_move(v_bg4_n, v_bg4_b, "Qe1+")
+    v_bg4_n, _ = add_san_move(v_bg4_n, v_bg4_b, "Ne7")
+    v_bg4_n, _ = add_san_move(v_bg4_n, v_bg4_b, "Ne5", "White has a winning attack (+-).")
+
+    # Sideline 1...O-O-O
+    v_ooo_b2 = b4.copy()
+    v_ooo_n2, _ = add_san_move(n4, v_ooo_b2, "O-O-O")
+    v_ooo_n2, _ = add_san_move(v_ooo_n2, v_ooo_b2, "Ne5")
+    v_ooo_n2, _ = add_san_move(v_ooo_n2, v_ooo_b2, "Qe8")
+    v_ooo_n2, _ = add_san_move(v_ooo_n2, v_ooo_b2, "dxe6")
+    v_ooo_n2, _ = add_san_move(v_ooo_n2, v_ooo_b2, "Qxe6")
+    v_ooo_n2, _ = add_san_move(v_ooo_n2, v_ooo_b2, "Re1", "White wins decisively (+-).")
+
+    # Main line 1...Bxd5
     n4, _ = add_san_move(n4, b4, "Bxd5")
     n4, _ = add_san_move(n4, b4, "Nxd5", cal=["c3d5"])
     n4, _ = add_san_move(n4, b4, "Qxd5")
     n4, _ = add_san_move(n4, b4, "Re1+", "Check on the open e-file! Black is lost.", cal=["f1e1"], nags=[1])
+    
+    # Sub-branch 3...Kd7
+    v_kd7_b = b4.copy()
+    v_kd7_n, _ = add_san_move(n4, v_kd7_b, "Kd7")
+    v_kd7_n, _ = add_san_move(v_kd7_n, v_kd7_b, "Bb5+", "Winning the queen (+-).")
+
+    # Main line 3...Kd8
     n4, _ = add_san_move(n4, b4, "Kd8")
     n4, _ = add_san_move(n4, b4, "Be4", cal=["d3e4"])
     n4, _ = add_san_move(n4, b4, "Qxd1")
@@ -924,24 +1051,28 @@ def build_ch03_book_exercises():
     # ----------------------------------------------------
     g5 = create_game(
         headers={
-            "Event": "Chapter 03: Basic Opening Principles - Book Exercise 3-5",
+            "Event": "Basic Opening Principles - Book Exercise 05",
             "Site": "Birmingham",
             "Date": "1858.??.??",
             "Round": "3.14",
-            "White": "Paul Morphy",
-            "Black": "George Lyttelton",
-            "Result": "1-0",
+            "White": "White to move",
+            "Black": "Exercise 05",
+            "Result": "*",
             "FEN": "rnb1k2r/ppp2p1p/3p4/8/3PqB2/8/PPP2KP1/R2Q1B1R w kq - 0 13",
             "SetUp": "1",
             "Annotator": "Chess Analysis",
-            "Chapter": "3",
             "Section": "Book Exercises",
-            "Topic": "Exploiting the unsafe central king"
+            "Topic": "Exploiting the unsafe central king",
+            "Difficulty": "★★",
+            "Points": "2 points"
         },
         fen="rnb1k2r/ppp2p1p/3p4/8/3PqB2/8/PPP2KP1/R2Q1B1R w kq - 0 13",
         comment=(
-            "EXERCISE 3-5 (2 Stars / 2 Points)\n\n"
-            "Black has hunted pawns with the queen and left the king stranded on e8.\n"
+            "Position given as a starting diagram.\n\n"
+            "White to move and win.\n\n"
+            "Difficulty: ★★ | Pass Mark: 2 points\n"
+            "Topic: Exploiting the unsafe central king.\n\n"
+            "Black has hunted pawns with the queen and left the king stranded on e8. "
             "How does White launch a decisive direct assault?"
         ),
         csl=["Gb5", "Ge8"],
@@ -951,6 +1082,17 @@ def build_ch03_book_exercises():
     n5 = g5
 
     n5, _ = add_san_move(n5, b5, "Bb5+!", "2 points! Check with development, preventing Black from defending calmly.", cal=["f1b5"], nags=[1])
+    
+    # Sidelines under 13...Kf8
+    v_c6_b = b5.copy()
+    v_c6_n, _ = add_san_move(n5, v_c6_b, "c6")
+    v_c6_n, _ = add_san_move(v_c6_n, v_c6_b, "Re1", "Pinning and winning the queen (+-).")
+
+    v_kd8_b = b5.copy()
+    v_kd8_n, _ = add_san_move(n5, v_kd8_b, "Kd8")
+    v_kd8_n, _ = add_san_move(v_kd8_n, v_kd8_b, "Bg5+", "Decisive assault (+-).")
+
+    # Main line 13...Kf8
     n5, _ = add_san_move(n5, b5, "Kf8")
     n5, _ = add_san_move(n5, b5, "Bh6+", cal=["f4h6"], nags=[1])
     n5, _ = add_san_move(n5, b5, "Kg8")
@@ -962,27 +1104,31 @@ def build_ch03_book_exercises():
     games.append(g5)
 
     # ----------------------------------------------------
-    # Ex 3-6: Armando - A. Yusupov, Innsbruck 1977
+    # Ex 3-6: Armando - Black, Innsbruck 1977
     # ----------------------------------------------------
     g6 = create_game(
         headers={
-            "Event": "Chapter 03: Basic Opening Principles - Book Exercise 3-6",
+            "Event": "Basic Opening Principles - Book Exercise 06",
             "Site": "World Junior Ch, Innsbruck",
             "Date": "1977.??.??",
             "Round": "3.15",
-            "White": "Armando",
-            "Black": "Artur Yusupov",
-            "Result": "0-1",
+            "White": "Black to move",
+            "Black": "Exercise 06",
+            "Result": "*",
             "FEN": "r2qkb1r/5p1p/p1np4/1p1Npb2/8/N4Q2/PPP2PPP/R3KB1R b KQkq - 0 1",
             "SetUp": "1",
             "Annotator": "Chess Analysis",
-            "Chapter": "3",
             "Section": "Book Exercises",
-            "Topic": "Dynamic tactical counter-strike"
+            "Topic": "Dynamic tactical counter-strike",
+            "Difficulty": "★★★",
+            "Points": "3 points"
         },
         fen="r2qkb1r/5p1p/p1np4/1p1Npb2/8/N4Q2/PPP2PPP/R3KB1R b KQkq - 0 1",
         comment=(
-            "EXERCISE 3-6 (3 Stars / 3 Points)\n\n"
+            "Position given as a starting diagram.\n\n"
+            "Black to move and seize the initiative.\n\n"
+            "Difficulty: ★★★ | Pass Mark: 3 points (2 points for move, 1 bonus point for evaluating the counter-check)\n"
+            "Topic: Dynamic tactical counter-strike.\n\n"
             "White's queen on f3 creates tactical complications. Find the dynamic blow for Black!"
         ),
         csl=["Gd4", "Rc7"],
@@ -992,10 +1138,28 @@ def build_ch03_book_exercises():
     n6 = g6
 
     n6, _ = add_san_move(n6, b6, "Nd4!", "2 points! Central counter-punch threatening both the queen and c2 fork.", cal=["c6d4"], nags=[1])
+    
+    # Sideline 2.Nf6+
+    v_nf6_b = b6.copy()
+    v_nf6_n, _ = add_san_move(n6, v_nf6_b, "Nf6+")
+    v_nf6_n, _ = add_san_move(v_nf6_n, v_nf6_b, "Ke7")
+    v_nf6_n, _ = add_san_move(v_nf6_n, v_nf6_b, "Nd5+")
+    v_nf6_n, _ = add_san_move(v_nf6_n, v_nf6_b, "Ke6!", "Black retains a decisive plus (-/+).")
+
+    # Main line 2.Nc7+
     n6, _ = add_san_move(n6, b6, "Nc7+", "Take 1 bonus point if you evaluated this counter-check!")
     n6, _ = add_san_move(n6, b6, "Qxc7")
     n6, _ = add_san_move(n6, b6, "Qxa8+")
     n6, _ = add_san_move(n6, b6, "Ke7")
+    
+    # Sideline 4.c3
+    v_c3_b = b6.copy()
+    v_c3_n, _ = add_san_move(n6, v_c3_b, "c3")
+    v_c3_n, _ = add_san_move(v_c3_n, v_c3_b, "b4!")
+    v_c3_n, _ = add_san_move(v_c3_n, v_c3_b, "cxb4")
+    v_c3_n, _ = add_san_move(v_c3_n, v_c3_b, "Qb6", "Black has a crushing attack (-+).")
+
+    # Main line 4.Rd1?!
     n6, _ = add_san_move(n6, b6, "Rd1?!")
     n6, _ = add_san_move(n6, b6, "Nxc2+!", cal=["d4c2"], nags=[1])
     n6, _ = add_san_move(n6, b6, "Nxc2")
@@ -1035,27 +1199,31 @@ def build_ch03_book_exercises():
     games.append(g6)
 
     # ----------------------------------------------------
-    # Ex 3-7: J. Van der Wiel - A. Yusupov, Telechess 1978
+    # Ex 3-7: J. Van der Wiel - Black, Telechess 1978
     # ----------------------------------------------------
     g7 = create_game(
         headers={
-            "Event": "Chapter 03: Basic Opening Principles - Book Exercise 3-7",
+            "Event": "Basic Opening Principles - Book Exercise 07",
             "Site": "Telechess Olympiad",
             "Date": "1978.??.??",
             "Round": "3.16",
-            "White": "J. Van der Wiel",
-            "Black": "Artur Yusupov",
-            "Result": "0-1",
+            "White": "Black to move",
+            "Black": "Exercise 07",
+            "Result": "*",
             "FEN": "r5k1/1b2qpbp/3p4/1B2p3/1N6/2P2P2/1P4PP/3QK2R b K - 0 1",
             "SetUp": "1",
             "Annotator": "Chess Analysis",
-            "Chapter": "3",
             "Section": "Book Exercises",
-            "Topic": "Preventing the opponent from castling"
+            "Topic": "Preventing the opponent from castling",
+            "Difficulty": "★★★",
+            "Points": "3 points"
         },
         fen="r5k1/1b2qpbp/3p4/1B2p3/1N6/2P2P2/1P4PP/3QK2R b K - 0 1",
         comment=(
-            "EXERCISE 3-7 (3 Stars / 3 Points)\n\n"
+            "Position given as a starting diagram.\n\n"
+            "Black to move and seize the initiative.\n\n"
+            "Difficulty: ★★★ | Pass Mark: 3 points (the pawn thrust earns 1 point, the central counter-strike earns 3 points)\n"
+            "Topic: Preventing the opponent from castling.\n\n"
             "White has not yet castled. How can Black prevent White from castling and seize the initiative?"
         ),
         csl=["Gd5", "Ge1"],
@@ -1064,7 +1232,24 @@ def build_ch03_book_exercises():
     b7 = g7.board()
     n7 = g7
 
-    n7, _ = add_san_move(n7, b7, "d5!", "3 points! Controlling the central squares and preventing O-O.", cal=["d6d5"], nags=[1])
+    # Sideline 1...e4 (1 point)
+    v_e4_b = b7.copy()
+    v_e4_n, _ = add_san_move(n7, v_e4_b, "e4", "1 point. White castles and regains control of the long diagonal.")
+    v_e4_n, _ = add_san_move(v_e4_n, v_e4_b, "O-O")
+    v_e4_n, _ = add_san_move(v_e4_n, v_e4_b, "exf3")
+    v_e4_n, _ = add_san_move(v_e4_n, v_e4_b, "Bc6")
+
+    # Sideline 1...Bxf3?
+    v_bxf3_b = b7.copy()
+    v_bxf3_n, _ = add_san_move(n7, v_bxf3_b, "Bxf3?", "Mistake: White retains the advantage.", nags=[2])
+    v_bxf3_n, _ = add_san_move(v_bxf3_n, v_bxf3_b, "gxf3")
+    v_bxf3_n, _ = add_san_move(v_bxf3_n, v_bxf3_b, "Qh4+")
+    v_bxf3_n, _ = add_san_move(v_bxf3_n, v_bxf3_b, "Ke2")
+    v_bxf3_n, _ = add_san_move(v_bxf3_n, v_bxf3_b, "e4")
+    v_bxf3_n, _ = add_san_move(v_bxf3_n, v_bxf3_b, "Bc6", "White is clearly better (+-).")
+
+    # Main line 1...d5! (3 points)
+    n7, _ = add_san_move(n7, b7, "d5!", "3 points! Controlling the central squares and preventing kingside castling.", cal=["d6d5"], nags=[1])
     n7, _ = add_san_move(n7, b7, "Be2")
     n7, _ = add_san_move(n7, b7, "Qc5", "Pinning White's king to the centre!", cal=["e7c5"])
     n7, _ = add_san_move(n7, b7, "Qd2")
@@ -1088,25 +1273,29 @@ def build_ch03_book_exercises():
     # ----------------------------------------------------
     g8 = create_game(
         headers={
-            "Event": "Chapter 03: Basic Opening Principles - Book Exercise 3-8",
+            "Event": "Basic Opening Principles - Book Exercise 08",
             "Site": "Leipzig Olympiad",
             "Date": "1960.??.??",
             "Round": "3.17",
-            "White": "Mikhail Botvinnik",
-            "Black": "Lothar Schmid",
-            "Result": "1-0",
+            "White": "White to move",
+            "Black": "Exercise 08",
+            "Result": "*",
             "FEN": "r2qk2r/2nbpp1p/p2p1bp1/2pP4/P1p5/2N5/1PP1BPPP/R1BQ1RK1 w kq - 0 1",
             "SetUp": "1",
             "Annotator": "Chess Analysis",
-            "Chapter": "3",
             "Section": "Book Exercises",
-            "Topic": "Preventing opponent's castling"
+            "Topic": "Preventing opponent's castling",
+            "Difficulty": "★★",
+            "Points": "2 points"
         },
         fen="r2qk2r/2nbpp1p/p2p1bp1/2pP4/P1p5/2N5/1PP1BPPP/R1BQ1RK1 w kq - 0 1",
         comment=(
-            "EXERCISE 3-8 (2 Stars / 2 Points)\n\n"
-            "White has the chance to permanently prevent Black from castling.\n"
-            "Capturing the c4-pawn earns only 1 point because Black can castle kingside to safety.\n"
+            "Position given as a starting diagram.\n\n"
+            "White to move and gain a clear advantage.\n\n"
+            "Difficulty: ★★ | Pass Mark: 2 points (pawn recapture earns 1 point, the bishop blockade earns 2 points)\n"
+            "Topic: Preventing opponent's castling.\n\n"
+            "White has the chance to permanently prevent Black from castling. "
+            "Capturing the c4-pawn earns only 1 point because Black can castle kingside to safety. "
             "Find the correct strategic move!"
         ),
         csl=["Gh6", "Gf8"],
@@ -1115,12 +1304,12 @@ def build_ch03_book_exercises():
     b8 = g8.board()
     n8 = g8
 
-    # Sideline 1.Bxc4
+    # Sideline 1.Bxc4 (1 point)
     v_bxc4_b = b8.copy()
-    v_bxc4_n, _ = add_san_move(n8, v_bxc4_b, "Bxc4", "1 point only: Black brings his king to safety.")
+    v_bxc4_n, _ = add_san_move(n8, v_bxc4_b, "Bxc4", "1 point only: Black brings the king to safety.")
     v_bxc4_n, _ = add_san_move(v_bxc4_n, v_bxc4_b, "O-O", "Black is fine.")
 
-    # Main line 1.Bh6!
+    # Main line 1.Bh6! (2 points)
     n8, _ = add_san_move(n8, b8, "Bh6!", "2 points! Dominating the f8 square and locking Black's king in the middle (+-).", cal=["c1h6"], nags=[1])
     games.append(g8)
 
@@ -1129,23 +1318,27 @@ def build_ch03_book_exercises():
     # ----------------------------------------------------
     g9 = create_game(
         headers={
-            "Event": "Chapter 03: Basic Opening Principles - Book Exercise 3-9",
+            "Event": "Basic Opening Principles - Book Exercise 09",
             "Site": "Paris Opera",
             "Date": "1858.??.??",
             "Round": "3.18",
-            "White": "Paul Morphy",
-            "Black": "Duke of Brunswick & Count Isouard",
-            "Result": "1-0",
+            "White": "White to move",
+            "Black": "Exercise 09",
+            "Result": "*",
             "FEN": "rn2kb1r/p3qppp/2p2n2/1p2p1B1/2B1P3/1QN5/PPP2PPP/R3K2R w KQkq - 0 10",
             "SetUp": "1",
             "Annotator": "Chess Analysis",
-            "Chapter": "3",
             "Section": "Book Exercises",
-            "Topic": "The immortal Opera Game sacrifice"
+            "Topic": "The immortal Opera Game sacrifice",
+            "Difficulty": "★★★",
+            "Points": "3 points"
         },
         fen="rn2kb1r/p3qppp/2p2n2/1p2p1B1/2B1P3/1QN5/PPP2PPP/R3K2R w KQkq - 0 10",
         comment=(
-            "EXERCISE 3-9 (3 Stars / 3 Points)\n\n"
+            "Position given as a starting diagram.\n\n"
+            "White to move and win.\n\n"
+            "Difficulty: ★★★ | Pass Mark: 3 points (quiet bishop retreat earns 1 point, the knight sacrifice earns 3 points)\n"
+            "Topic: Sacrificial assault against the uncastled king.\n\n"
             "The world-famous Opera Game position! White has dynamic superiority.\n"
             "Find the piece sacrifice that shatters Black's barrier!"
         ),
@@ -1155,6 +1348,12 @@ def build_ch03_book_exercises():
     b9 = g9.board()
     n9 = g9
 
+    # Sideline 10.Be2 (1 point)
+    v_be2_b3 = b9.copy()
+    v_be2_n3, _ = add_san_move(n9, v_be2_b3, "Be2", "1 point only: modest retreat gives equal chances (=).")
+    v_be2_n3, _ = add_san_move(v_be2_n3, v_be2_b3, "Qb4", "Black challenges queens.")
+
+    # Main line 10.Nxb5! (3 points)
     n9, _ = add_san_move(n9, b9, "Nxb5!", "3 points! The immortal Opera knight sacrifice!", cal=["c3b5"], nags=[1])
     n9, _ = add_san_move(n9, b9, "cxb5")
     n9, _ = add_san_move(n9, b9, "Bxb5+", cal=["c4b5"], nags=[1])
@@ -1173,28 +1372,32 @@ def build_ch03_book_exercises():
     games.append(g9)
 
     # ----------------------------------------------------
-    # Ex 3-10: A. Yusupov - Khatib, Tunis 1979
+    # Ex 3-10: White - Khatib, Tunis 1979
     # ----------------------------------------------------
     g10 = create_game(
         headers={
-            "Event": "Chapter 03: Basic Opening Principles - Book Exercise 3-10",
+            "Event": "Basic Opening Principles - Book Exercise 10",
             "Site": "Tunis Interzonal",
             "Date": "1979.??.??",
             "Round": "3.19",
-            "White": "Artur Yusupov",
-            "Black": "Khatib",
-            "Result": "1-0",
+            "White": "White to move",
+            "Black": "Exercise 10",
+            "Result": "*",
             "FEN": "r1b1qrk1/p2n2pp/1ppbpn2/3p1p2/2PP4/3N1NP1/PPQ1PPBP/R1B2RK1 w - - 0 12",
             "SetUp": "1",
             "Annotator": "Chess Analysis",
-            "Chapter": "3",
             "Section": "Book Exercises",
-            "Topic": "Direct central breakthrough"
+            "Topic": "Direct central breakthrough",
+            "Difficulty": "★★★",
+            "Points": "3 points"
         },
         fen="r1b1qrk1/p2n2pp/1ppbpn2/3p1p2/2PP4/3N1NP1/PPQ1PPBP/R1B2RK1 w - - 0 12",
         comment=(
-            "EXERCISE 3-10 (3 Stars / 3 Points)\n\n"
-            "Black has just weakened the central chain with a premature b-pawn push. Always calculate forcing moves first!\n"
+            "Position given as a starting diagram.\n\n"
+            "White to move and win material.\n\n"
+            "Difficulty: ★★★ | Pass Mark: 3 points (developing the bishop earns 1 point, the central pawn capture earns 3 points)\n"
+            "Topic: Direct central breakthrough.\n\n"
+            "Black has just weakened the pawn chain with a premature move. Always calculate forcing captures and checks first.\n"
             "How does White immediately win material?"
         ),
         csl=["Gd5", "Gc6"],
@@ -1203,6 +1406,11 @@ def build_ch03_book_exercises():
     b10 = g10.board()
     n10 = g10
 
+    # Sideline 12.Bf4 (1 point)
+    v_bf4_b = b10.copy()
+    v_bf4_n, _ = add_san_move(n10, v_bf4_b, "Bf4", "1 point only: positional move, but White can win a pawn immediately!")
+
+    # Main line 12.cxd5! (3 points)
     n10, _ = add_san_move(n10, b10, "cxd5!", "3 points! Striking the central chain.", cal=["c4d5"], nags=[1])
     
     # Sideline 12...cxd5
@@ -1230,27 +1438,31 @@ def build_ch03_book_exercises():
     games.append(g10)
 
     # ----------------------------------------------------
-    # Ex 3-11: Khatib - A. Yusupov, Tunis 1979
+    # Ex 3-11: Khatib - Black, Tunis 1979
     # ----------------------------------------------------
     g11 = create_game(
         headers={
-            "Event": "Chapter 03: Basic Opening Principles - Book Exercise 3-11",
+            "Event": "Basic Opening Principles - Book Exercise 11",
             "Site": "Tunis Interzonal",
             "Date": "1979.??.??",
             "Round": "3.20",
-            "White": "Khatib",
-            "Black": "Artur Yusupov",
-            "Result": "0-1",
+            "White": "Black to move",
+            "Black": "Exercise 11",
+            "Result": "*",
             "FEN": "r1b1k2r/pp2qppp/2np1n2/2pPp3/2P5/P1PBPN2/2Q2PPP/R1B1K2R b KQkq - 0 10",
             "SetUp": "1",
             "Annotator": "Chess Analysis",
-            "Chapter": "3",
             "Section": "Book Exercises",
-            "Topic": "Fighting for the initiative"
+            "Topic": "Fighting for the initiative",
+            "Difficulty": "★★",
+            "Points": "2 points"
         },
         fen="r1b1k2r/pp2qppp/2np1n2/2pPp3/2P5/P1PBPN2/2Q2PPP/R1B1K2R b KQkq - 0 10",
         comment=(
-            "EXERCISE 3-11 (2 Stars / 2 Points)\n\n"
+            "Position given as a starting diagram.\n\n"
+            "Black to move and seize the initiative.\n\n"
+            "Difficulty: ★★ | Pass Mark: 2 points\n"
+            "Topic: Fighting for the initiative.\n\n"
             "White pushed the d-pawn attacking Black's knight. Retreating passively gives White the upper hand.\n"
             "Find the energetic counter-attack!"
         ),
@@ -1260,6 +1472,7 @@ def build_ch03_book_exercises():
     b11 = g11.board()
     n11 = g11
 
+    # Main line 10...e4! (2 points)
     n11, _ = add_san_move(n11, b11, "e4!", "2 points! Counter-attacking White's d3-bishop and seizing the initiative!", cal=["e5e4"], nags=[1])
     
     # Sideline 11.dxc6
@@ -1326,26 +1539,29 @@ def build_ch03_book_exercises():
     # ----------------------------------------------------
     g12 = create_game(
         headers={
-            "Event": "Chapter 03: Basic Opening Principles - Book Exercise 3-12",
+            "Event": "Basic Opening Principles - Book Exercise 12",
             "Site": "Wroclaw",
             "Date": "1972.??.??",
             "Round": "3.21",
-            "White": "J. Bednarski",
-            "Black": "A. Sydor",
-            "Result": "1-0",
+            "White": "White to move",
+            "Black": "Exercise 12",
+            "Result": "*",
             "FEN": "rnb2k1r/pppp1ppp/5n2/8/5N1q/2P2B2/PPP1QP1P/R1B1K2R w KQ - 6 11",
             "SetUp": "1",
             "Annotator": "Chess Analysis",
-            "Chapter": "3",
             "Section": "Book Exercises",
-            "Topic": "Energetic assault against uncastled king"
+            "Topic": "Energetic assault against uncastled king",
+            "Difficulty": "★★★",
+            "Points": "3 points"
         },
         fen="rnb2k1r/pppp1ppp/5n2/8/5N1q/2P2B2/PPP1QP1P/R1B1K2R w KQ - 6 11",
         comment=(
-            "EXERCISE 3-12 (3 Stars / 3 Points)\n\n"
-            "White has a huge lead in development and must strike before Black mobilizes.\n"
-            "Developing the bishop to e3 earns 2 points.\n"
-            "What is the most energetic move threatening devastating tactical blows?"
+            "Position given as a starting diagram.\n\n"
+            "White to move and win.\n\n"
+            "Difficulty: ★★★ | Pass Mark: 3 points (developing the bishop earns 2 points, the queen attack earns 3 points)\n"
+            "Topic: Energetic assault against uncastled king.\n\n"
+            "White has a huge lead in development and must strike before Black mobilizes. "
+            "Developing the bishop earns 2 points. What is the most energetic move threatening devastating tactical blows?"
         ),
         csl=["Gc4", "Ge6"],
         cal=["e2c4", "f4e6"]
@@ -1353,12 +1569,25 @@ def build_ch03_book_exercises():
     b12 = g12.board()
     n12 = g12
 
-    # Sideline 11.Be3
+    # Sideline 11.Be3 (2 points)
     v_be3_b = b12.copy()
-    v_be3_n, _ = add_san_move(n12, v_be3_b, "Be3", "2 points. Simple rapid mobilization.")
+    v_be3_n, _ = add_san_move(n12, v_be3_b, "Be3", "2 points. Simple rapid mobilization, preparing queenside castling.")
 
-    # Main line 11.Qc4!
-    n12, _ = add_san_move(n12, b12, "Qc4!", "3 points! Threatening Ne6+ winning the black queen!", cal=["e2c4"], nags=[1])
+    # Main line 11.Qc4! (3 points)
+    n12, _ = add_san_move(n12, b12, "Qc4!", "3 points! Threatening a discovered attack on e6 to win the black queen.", cal=["e2c4"], nags=[1])
+    
+    # Sideline 11...Ng4
+    v_ng4_b = b12.copy()
+    v_ng4_n, _ = add_san_move(n12, v_ng4_b, "Ng4")
+    v_ng4_n, _ = add_san_move(v_ng4_n, v_ng4_b, "Bxg4")
+    v_ng4_n, _ = add_san_move(v_ng4_n, v_ng4_b, "Qxg4")
+    v_ng4_n, _ = add_san_move(v_ng4_n, v_ng4_b, "Qxc7")
+    v_ng4_n, _ = add_san_move(v_ng4_n, v_ng4_b, "Nc6")
+    v_ng4_n, _ = add_san_move(v_ng4_n, v_ng4_b, "Qd6+")
+    v_ng4_n, _ = add_san_move(v_ng4_n, v_ng4_b, "Kg8")
+    v_ng4_n, _ = add_san_move(v_ng4_n, v_ng4_b, "Be3", "White is clearly winning (+-).")
+
+    # Main game line 11...g5
     n12, _ = add_san_move(n12, b12, "g5")
     n12, _ = add_san_move(n12, b12, "Qxc7", cal=["c4c7"])
     n12, _ = add_san_move(n12, b12, "Na6")
@@ -1366,43 +1595,74 @@ def build_ch03_book_exercises():
     n12, _ = add_san_move(n12, b12, "Kg7")
     n12, _ = add_san_move(n12, b12, "Be3", cal=["c1e3"])
     n12, _ = add_san_move(n12, b12, "Re8")
-    n12, _ = add_san_move(n12, b12, "O-O-O", "White's king is safe, and Black's position collapses.", cal=["e1c1"], nags=[1])
-    n12, _ = add_san_move(n12, b12, "gxf4")
-    n12, _ = add_san_move(n12, b12, "Rhg1+", cal=["h1g1"], nags=[1])
-    n12, _ = add_san_move(n12, b12, "Kh8")
-    n12, _ = add_san_move(n12, b12, "Bd4", "Decisive pin!", cal=["e3d4"], nags=[1])
-    n12, _ = add_san_move(n12, b12, "Re6")
-    n12, _ = add_san_move(n12, b12, "Qf8#", "Checkmate!", csl=["Rf8"])
+    n12_end, _ = add_san_move(n12, b12, "O-O-O", "White's king is safe, and Black's position collapses.", cal=["e1c1"], nags=[1])
+    
+    # Resignation sibling variation under 15.O-O-O
+    v_gxf4_b = b12.copy()
+    v_gxf4_n, _ = add_san_move(n12_end, v_gxf4_b, "gxf4", "Black resigned, because capturing the knight leads to mate.")
+    v_gxf4_n, _ = add_san_move(v_gxf4_n, v_gxf4_b, "Rhg1+", cal=["h1g1"], nags=[1])
+    v_gxf4_n, _ = add_san_move(v_gxf4_n, v_gxf4_b, "Kh8")
+    v_gxf4_n, _ = add_san_move(v_gxf4_n, v_gxf4_b, "Bd4", "Decisive pin!", cal=["e3d4"], nags=[1])
+    v_gxf4_n, _ = add_san_move(v_gxf4_n, v_gxf4_b, "Re6")
+    v_gxf4_n, _ = add_san_move(v_gxf4_n, v_gxf4_b, "Qf8#", "Checkmate!", csl=["Rf8"])
+
     games.append(g12)
 
     return games
 
 
 def get_all_ch03_games():
+    """Return all games for Chapter 3: Theory + Book Exercises + Lichess Exercises."""
     theory = build_ch03_theory()
-    book = build_ch03_book_exercises()
-    lichess = process_lichess_exercises(
+    book_ex = build_ch03_book_exercises()
+    lic_ex = process_lichess_exercises(
         "chapters/yusupov_fundamentals_1/Chapter03_Basic_opening_principles/lichess_exercises.json",
         3,
         "Basic Opening Principles"
     )
-    return theory, book, lichess
+    return theory, book_ex, lic_ex
 
 
 if __name__ == "__main__":
-    t, b, l = get_all_ch03_games()
-    all_g = t + b + l
-    print(f"Chapter 3: {len(t)} Theory + {len(b)} Book + {len(l)} Lichess = {len(all_g)} Total")
-    assert len(t) == 9, f"Expected 9 theory, got {len(t)}"
-    assert len(b) == 12, f"Expected 12 book, got {len(b)}"
-    assert len(l) == 24, f"Expected 24 lichess, got {len(l)}"
-    assert len(all_g) == 45, f"Expected 45 total, got {len(all_g)}"
+    theory, book_ex, lic_ex = get_all_ch03_games()
+    all_games = theory + book_ex + lic_ex
+    print(f"Chapter 3: {len(theory)} Theory + {len(book_ex)} Book + {len(lic_ex)} Lichess = {len(all_games)} Total")
+    assert len(theory) == 9, f"Expected 9 theory, got {len(theory)}"
+    assert len(book_ex) == 12, f"Expected 12 book, got {len(book_ex)}"
+    assert len(lic_ex) == 24, f"Expected 24 lichess, got {len(lic_ex)}"
+    assert len(all_games) == 45, f"Expected 45 total, got {len(all_games)}"
 
-    import io
-    for idx, g in enumerate(all_g):
-        out = io.StringIO()
-        print(g, file=out, end="\n\n")
-        pgn_text = out.getvalue()
-        read_g = chess.pgn.read_game(io.StringIO(pgn_text))
-        assert read_g is not None, f"Game {idx+1} failed to parse"
-    print("ALL 45 CHAPTER 3 GAMES 100% ROUND-TRIP VERIFIED!")
+    # 1. Write Chapter Master in chapters/
+    ch_path = "chapters/yusupov_fundamentals_1/Chapter03_Basic_opening_principles/Chapter03_Basic_opening_principles.pgn"
+    with open(ch_path, "w", encoding="utf-8") as f:
+        for g in all_games:
+            f.write(str(g) + "\n\n")
+    print(f"Wrote {len(all_games)} games to {ch_path}")
+
+    # 2. Write Chapter Master in PGN Database/
+    db_path = "PGN Database/yusupov_fundamentals_1/Chapter03_Basic_opening_principles.pgn"
+    with open(db_path, "w", encoding="utf-8") as f:
+        for g in all_games:
+            f.write(str(g) + "\n\n")
+    print(f"Wrote {len(all_games)} games to {db_path}")
+
+    # 3. Write modular sub-PGNs
+    t_path = "PGN Database/yusupov_fundamentals_1/modules/Chapter03_Theory.pgn"
+    with open(t_path, "w", encoding="utf-8") as f:
+        for g in theory:
+            f.write(str(g) + "\n\n")
+    print(f"Wrote {len(theory)} games to {t_path}")
+
+    b_path = "PGN Database/yusupov_fundamentals_1/modules/Chapter03_Book_Exercises.pgn"
+    with open(b_path, "w", encoding="utf-8") as f:
+        for g in book_ex:
+            f.write(str(g) + "\n\n")
+    print(f"Wrote {len(book_ex)} games to {b_path}")
+
+    l_path = "PGN Database/yusupov_fundamentals_1/modules/Chapter03_Lichess_Exercises.pgn"
+    with open(l_path, "w", encoding="utf-8") as f:
+        for g in lic_ex:
+            f.write(str(g) + "\n\n")
+    print(f"Wrote {len(lic_ex)} games to {l_path}")
+
+    print("ALL CHAPTER 3 PGN FILES SYNCHRONIZED SUCCESSFULLY!")

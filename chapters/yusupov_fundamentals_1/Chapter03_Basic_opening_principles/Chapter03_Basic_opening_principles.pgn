@@ -1,4 +1,4 @@
-[Event "Chapter 03: Basic Opening Principles - Rapid Development"]
+[Event "Basic Opening Principles - Rapid Development"]
 [Site "Mobile"]
 [Date "1855.??.??"]
 [Round "3.01"]
@@ -6,83 +6,46 @@
 [Black "Paul Morphy"]
 [Result "0-1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Theory"]
 [Topic "Rapid development & Fighting for the centre"]
 
-{ CHAPTER 03: BASIC OPENING PRINCIPLES
+{ Basic opening principles revolve around three foundational pillars: time (rapid piece mobilization), space (domination of the central squares), and king safety (early castling).
 
-THEORY CONCEPT: RAPID DEVELOPMENT & FIGHTING FOR THE CENTRE
+In this historic game from Mobile 1855, White commits a classic opening mistake by moving an already developed piece a second time, neglecting central development. Paul Morphy punishes White with laser-like precision. [%csl Ge4,Gd4,Ge5,Gd5][%cal e2e4,e7e5] } 1. e4 { White claims central space. [%cal e2e4] } 1... e5 { Black establishes equal presence in the centre. [%cal e7e5] } 2. Nf3 { Developing with attack. [%cal g1f3] } 2... Nc6 { Developing and defending. [%cal b8c6] } 3. d4 { The Scotch Game: White challenges Black's centre immediately. [%cal d2d4] } 3... exd4 4. Bc4 { Scotch Gambit: White aims at the vulnerable f7 square. [%cal f1c4] } 4... Bc5 { Black develops actively, controlling key central squares. [%cal f8c5] } 5. Ng5 $14 { White moves an already developed piece a second time and neglects the central struggle.
 
-The opening struggle revolves around three foundational pillars: time (rapid piece mobilization), space (domination of the central squares), and king safety (early castling).
+Two fundamental errors:
+1. Moving a second time with an already developed piece loses a tempo and gives Black the advantage in development.
+2. Neglecting the struggle for domination in the centre relinquishes central control to the opponent.
 
-In this historic game from Mobile 1855, White commits a classic opening mistake by moving an already developed piece a second time, neglecting central development. Paul Morphy punishes White with laser-like precision. [%csl Ge4,Gd4,Ge5,Gd5][%cal e2e4,e7e5] }
-1. e4 { White claims central space. [%cal e2e4] } 1... e5
-{ Black establishes equal presence in the centre. [%cal e7e5] } 2. Nf3
-{ Developing with attack. [%cal g1f3] } 2... Nc6
-{ Developing and defending. [%cal b8c6] } 3. d4
-{ The Scotch Game: White challenges Black's centre immediately. [%cal d2d4] }
-3... exd4 4. Bc4
-{ Scotch Gambit: White aims at the vulnerable f7 square. [%cal f1c4] } 4... Bc5
-{ Black develops actively, controlling key central squares. [%cal f8c5] } 5.
-Ng5 $14
-{ White moves an already developed piece a second time and neglects the central struggle.
+Coach's Note: Every strong opening repertoire rests on three pillars: time (rapid piece development), space (domination of the central squares), and king safety (castling and connecting rooks). [%csl Gg5,Gf7][%cal Bc4f7,Ng5f7] } 5... Ne5 $2 { Mistake! Black repeats White's error of moving an already developed piece. } ( 5... Nh6 $1 { Black defends f7 with a developing move rather than repeating White's error of moving an already developed piece. [%csl Gh6,Gf7][%cal g8h6] } 6. Qh5 { Alternative trying to pressure f7. [%cal d1h5] } ( 6. Nxf7 $2 { Faulty sacrifice that leads to nothing because Black's pieces become hyperactive. } 6... Nxf7 7. Bxf7+ Kxf7 8. Qh5+ g6 9. Qxc5 { White recovers the piece with queen checks, but Black gains time to strike back in the centre.
 
-Reti's Critique:
-1. White moves a second time with an already developed piece, losing a tempo and handing Black the advantage in development.
-2. White forgets that the opening is a fight for domination in the centre, relinquishing control to his opponent.
+Takeaway: Never move a developed piece twice in the opening to launch an isolated attack before castling and securing the centre. Development with threats is the most effective defense. } ) 6... Qe7 $14 { Also good, preparing an intermediate check with the bishop if White captures on f7. } ( 6... Qf6 $14 { Active defense, preparing an intermediate check with the bishop if White captures on f7. } 7. Nxf7 Bb4+ { Zwischenzug! [%cal c5b4] } ) ( 6... O-O { Leads to complicated play. } 7. Bxf7+ Rxf7 8. Nxf7 Bb4+ { [%cal c5b4] } 9. c3 { Unclear position. } ) ( 6... Ne5 $2 { Mistake! } 7. Ne6 $3 { Crushing breakthrough! [%cal g5e6] } 7... dxe6 8. Qxe5 { [%cal h5e5] } 8... Bf8 9. Bxh6 { White wins decisively (+-). } ) 7. O-O { If White castles... } 7... d6 { Black has a solid plus (-/+). } ) 6. Nxf7 $1 { White seizes the initiative. } 6... Nxf7 7. Bxf7+ $1 { Check! } 7... Kxf7 8. Qh5+ $1 { Forking king and bishop on c5! [%cal d1h5] } 8... g6 9. Qxc5 { White has a clear advantage (+-). Black's king is displaced while White maintains central pressure. } 0-1
 
-Coach's Note: Every strong opening repertoire rests on three pillars: time (rapid piece development), space (domination of the key central squares), and king safety (castling and connecting rooks). [%csl Gg5,Gf7][%cal Bc4f7,Ng5f7] }
-5... Ne5 $2
-{ Mistake! Black repeats White's error of moving an already developed piece. }
-( 5... Nh6 $1
-{ Black defends f7 with a developing move! Reti: 'Black defends himself with a developing move rather than repeating White's error.' [%csl Gh6,Gf7][%cal g8h6] }
-6. Qh5 { Alternative trying to pressure f7. [%cal d1h5] } ( 6. Nxf7 $2
-{ Faulty sacrifice that leads to nothing because Black's pieces become hyperactive. }
-6... Nxf7 7. Bxf7+ Kxf7 8. Qh5+ g6 9. Qxc5
-{ Reaching the critical comparison position (Diagram 3-3). } ) 6... Qe7 $14
-{ Also good, preparing an intermediate check with the bishop if White captures on f7. }
-( 6... Qf6 $14
-{ Active defense, preparing an intermediate check with the bishop if White captures on f7. }
-7. Nxf7 Bb4+ { Zwischenzug! [%cal c5b4] } ) ( 6... O-O
-{ Leads to complicated play. } 7. Bxf7+ Rxf7 8. Nxf7 Bb4+ { [%cal c5b4] } 9. c3
-{ Unclear position. } ) ( 6... Ne5 $2 { Mistake! } 7. Ne6 $3
-{ Crushing breakthrough! [%cal g5e6] } 7... dxe6 8. Qxe5 { [%cal h5e5] } 8...
-Bf8 9. Bxh6 { White wins decisively (+-). } ) 7. O-O { If White castles... }
-7... d6 { Black has a solid plus (-/+). } ) 6. Nxf7 $1
-{ White seizes the initiative. } 6... Nxf7 7. Bxf7+ $1 { Check! } 7... Kxf7 8.
-Qh5+ $1 { Forking king and bishop on c5! [%cal d1h5] } 8... g6 9. Qxc5
-{ White has a clear advantage (+-). Compare with Diagram 3-3! } 0-1
-
-
-
-[Event "Chapter 03: Basic Opening Principles - Analysis Comparison"]
+[Event "Basic Opening Principles - Analysis Comparison"]
 [Site "Mobile (Analysis)"]
 [Date "1855.??.??"]
 [Round "3.02"]
-[White "Analysis (Meek - Morphy)"]
-[Black "After 5...Ne5? 6.Nxf7!"]
+[White "Analysis"]
+[Black "The Cost of Wasted Tempi"]
 [Result "1-0"]
 [FEN "r1bq2nr/pppp1k1p/6p1/2Q5/3pP3/8/PPP2PPP/RNB1K2R b KQ - 0 9"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Theory"]
 [Topic "The cost of wasted tempi"]
 
-{ COMPARISON ANALYSIS: THE EFFECT OF A SINGLE TEMPO
+{ Position given as a starting diagram.
 
-This position arises in the analysis after Black mistakenly moves the knight a second time and White refutes it.
+Comparison Analysis: The effect of a single tempo.
 
-Notice that Black's kingside knight remains stranded on its original square, and Black has zero development to compensate for the displaced king.
-White has a clear advantage (+-).
+This position arises in the analysis after Black mistakenly moves the knight a second time and White sacrifices on f7.
 
-Now compare this with Diagram 3-3 from the actual game, where Black developed the knight toward the flank instead! [%csl Gg8,Rc5][%cal c5d4] }
-1-0
+Notice that Black's kingside knight remains stranded on its original square g8, and Black has zero development to compensate for the displaced king.
+White has a decisive advantage (+-).
 
+Takeaway: In open positions, a single lost tempo can be fatal. Failing to develop leaves the king defenseless against direct central breakthrough. [%csl Gg8,Rc5][%cal c5d4] } 1-0
 
-
-[Event "Chapter 03: Basic Opening Principles - Black Takes Initiative"]
+[Event "Basic Opening Principles - Black Takes Initiative"]
 [Site "Mobile"]
 [Date "1855.??.??"]
 [Round "3.03"]
@@ -92,44 +55,18 @@ Now compare this with Diagram 3-3 from the actual game, where Black developed th
 [FEN "r1bq3r/pppp1k1p/2n3p1/2Q5/3pP3/8/PPP2PPP/RNB1K2R b KQ - 0 9"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Theory"]
 [Topic "Exploiting queen exposure with tempo"]
 
-{ BLACK TAKES THE INITIATIVE WITH TEMPO
+{ Position given as a starting diagram.
 
-Compare this diagram with Diagram 3-2!
-The black knight is already developed on c6 rather than g8. That single tempo transforms White's plus into a dangerous Black initiative.
+Black takes the initiative with tempo.
 
-Black now uses White's exposed queen to gain development time. [%csl Gc6,Rc5][%cal d7d6,h8e8] }
-9... d5 $14
-{ I. Shumov's explosive recommendation to rip open the centre immediately! [%cal d7d5] }
-( 9... d6
-{ Morphy's choice: attacking the queen and freeing the c8-bishop with tempo. [%cal d7d6] }
-10. Qd5+ $2 { Greville - Harrwitz, Paris 1845. } ( 10. Qb5
-{ Retreating the queen under fire. [%cal c5b5] } 10... Re8 $1
-{ Centralization and king-side mobilization! [%cal h8e8] } 11. Qb3+ $2
-{ Another wasted queen tempo! Reti: 'White should certainly have castled.' [%cal b5b3] }
-) 10... Be6 { [%cal c8e6] } 11. Qb5 Ne5 { [%cal c6e5] } 12. f4 Bc4 $1
-{ Seizing the diagonal! [%cal e6c4] } 13. Qb4 Qh4+ $1 { [%cal d8h4] } 14. g3
-Qg4 { [%cal h4g4] } 15. Qd2 Nf3+ $1 { Winning the queen (0-1). [%cal e5f3] } )
-10. exd5 $2 { Opening the e-file against White's own king! } ( 10. e5 $2
-{ Trying to keep lines closed fails tactically. } 10... Re8 $1 { [%cal h8e8] }
-11. f4 Nxe5 $1 { Sacrifice to shatter the center! [%cal c6e5] } 12. fxe5 Qh4+
-$1 { [%cal d8h4] } 13. Kf1 Rxe5 { [%cal e8e5] } 14. Qxc7+ Ke6
-{ The king is safe and coordinates the attack! } 15. Bd2 Bd7 { [%cal c8d7] }
-16. Qc5 Bb5+ $1 { Chernov - Oplackin, USSR 1972. [%cal d7b5] } 17. Qxb5 Rf8+ $1
-{ [%cal a8f8] } 18. Kg1 Qf2# { Mate! Morphy-style assault. } ) ( 10. Qxd5+
-{ White's relatively best defense is the endgame. [%cal c5d5] } 10... Qxd5 11.
-exd5 Nb4 { [%cal c6b4] } 12. Na3 Nxd5 { Black has a slight advantage (-/+). } )
-10... Re8+ $1 { Check on the open file! [%cal h8e8] } 11. Kf1 b6 $1
-{ Deflecting the queen! [%cal b7b6] } 12. Qxc6 Ba6+ $1 { [%cal c8a6] } 13. c4
-dxc3+ $1 { Discovered check! } 14. Kg1 Re1#
-{ Checkmate! A glorious demonstration of open files. [%csl Re1] } 0-1
+In contrast to the faulty variation where the knight sat idle on g8, here the black knight is actively developed on c6. That single tempo transforms the position into a dangerous initiative for Black, using White's exposed queen to accelerate development. [%csl Gc6,Rc5][%cal d7d6,h8e8] } 9... d5 $14 { An explosive recommendation to rip open the centre immediately! [%cal d7d5] } ( 9... d6 { Morphy's choice: attacking the queen and freeing the c8-bishop with tempo. [%cal d7d6] } 10. Qd5+ $2 { Early queen check loses time. } ( 10. Qb5 { Retreating the queen under fire. [%cal c5b5] } 10... Re8 $1 { Centralization and kingside mobilization! [%cal h8e8] } 11. Qb3+ $2 { Another wasted queen tempo! White should certainly have castled.
 
+Takeaway: Use the opponent's prematurely centralized queen as a target to gain rapid tempos for piece development and central pawn breaks. [%cal b5b3] } ) 10... Be6 { [%cal c8e6] } 11. Qb5 Ne5 { [%cal c6e5] } 12. f4 Bc4 $1 { Seizing the diagonal! [%cal e6c4] } 13. Qb4 Qh4+ $1 { [%cal d8h4] } 14. g3 Qg4 { [%cal h4g4] } 15. Qd2 Nf3+ $1 { Winning the queen (0-1). [%cal e5f3] } ) 10. exd5 $2 { Opening the e-file against White's own king! } ( 10. e5 $2 { Trying to keep lines closed fails tactically. } 10... Re8 $1 { [%cal h8e8] } 11. f4 Nxe5 $1 { Sacrifice to shatter the center! [%cal c6e5] } 12. fxe5 Qh4+ $1 { [%cal d8h4] } 13. Kf1 Rxe5 { [%cal e8e5] } 14. Qxc7+ Ke6 { The king is safe and coordinates the attack! } 15. Bd2 Bd7 { [%cal c8d7] } 16. Qc5 Bb5+ $1 { Decisive pin and check! [%cal d7b5] } 17. Qxb5 Rf8+ $1 { [%cal a8f8] } 18. Kg1 Qf2# { Checkmate! } ) ( 10. Qxd5+ { White's relatively best defense is the endgame. [%cal c5d5] } 10... Qxd5 11. exd5 Nb4 { [%cal c6b4] } 12. Na3 Nxd5 { Black has a slight advantage (-/+). } ) 10... Re8+ $1 { Check on the open file! [%cal h8e8] } 11. Kf1 b6 $1 { Deflecting the queen! [%cal b7b6] } 12. Qxc6 Ba6+ $1 { [%cal c8a6] } 13. c4 dxc3+ $1 { Discovered check! } 14. Kg1 Re1# { Checkmate! A glorious demonstration of open files. [%csl Re1] } 0-1
 
-
-[Event "Chapter 03: Basic Opening Principles - Central Break"]
+[Event "Basic Opening Principles - Central Break"]
 [Site "Mobile"]
 [Date "1855.??.??"]
 [Round "3.04"]
@@ -139,27 +76,18 @@ dxc3+ $1 { Discovered check! } 14. Kg1 Re1#
 [FEN "r1bqr3/ppp2k1p/2np2p1/8/3pP3/1Q6/PPP2PPP/RNB1K2R b KQ - 3 11"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Theory"]
 [Topic "Central break against uncastled king"]
 
-{ CENTRAL BREAK AGAINST THE UNCASTLED KING
+{ Position given as a starting diagram.
 
-White has moved the queen repeatedly, neglecting king safety.
-Morphy immediately strikes in the centre with a thematic pawn break, using the pin on the e-file.
+Central break against the uncastled king.
 
-Reti: 'In moving about with the queen White is losing some more time. White should certainly have castled.' [%csl Gd5,Ge4][%cal d6d5,e8e4] }
-11... Be6 $14 { Active development with the initiative. [%cal c8e6] } ( 11...
-d5 { Morphy rips open the centre! [%cal d6d5] } 12. O-O $1
-{ Better was seeking king safety immediately. } ( 12. f3
-{ Weakening more light squares around the king. [%cal f2f3] } 12... Na5 $1
-{ Driving White's queen away once again! [%cal c6a5] } ) 12... Rxe4
-{ Black retains the initiative with an extra pawn (-/+). [%cal e8e4] } ) 12.
-Qxb7 Qd7 { Black holds a dangerous lead in development. } 0-1
+White has moved the queen repeatedly, neglecting king safety. Morphy immediately strikes in the centre with a thematic pawn break, using the pin on the e-file. [%csl Gd5,Ge4][%cal d6d5,e8e4] } 11... Be6 $14 { Active development with the initiative. [%cal c8e6] } ( 11... d5 { Morphy rips open the centre! [%cal d6d5] } 12. O-O $1 { Better was seeking king safety immediately. } ( 12. f3 { Weakening more light squares around the king. [%cal f2f3] } 12... Na5 $1 { Driving White's queen away once again!
 
+Takeaway: When the opponent's king is stuck in the centre and their development lags, blast open the central files immediately, even at the cost of a pawn. [%cal c6a5] } ) 12... Rxe4 { Black retains the initiative with an extra pawn (-/+). [%cal e8e4] } ) 12. Qxb7 Qd7 { Black holds a dangerous lead in development. } 0-1
 
-
-[Event "Chapter 03: Basic Opening Principles - Decisive Attack"]
+[Event "Basic Opening Principles - Decisive Attack"]
 [Site "Mobile"]
 [Date "1855.??.??"]
 [Round "3.05"]
@@ -169,38 +97,18 @@ Qxb7 Qd7 { Black holds a dangerous lead in development. } 0-1
 [FEN "r1bqr3/ppp2k1p/6p1/n2p4/3pP3/1Q3P2/PPP3PP/RNB1K2R w KQ - 1 13"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Theory"]
 [Topic "Punishing lag in development"]
 
-{ PUNISHING THE LAG IN DEVELOPMENT
+{ Position given as a starting diagram.
 
-White must choose where to put the queen under attack.
-Moving the queen to a3 was the only move to put up stubborn resistance, whereas the game continuation quickly succumbs to a decisive attack. [%csl Qa3,Qd3][%cal b3a3,b3d3] }
-13. Qa3 { The only tenacious defense. [%cal b3a3] } ( 13. Qd3 $2
-{ Fails to resist Morphy's onslaught. [%cal b3d3] } 13... dxe4 14. fxe4 Qh4+ $1
-{ Preventing White from ever castling! [%cal d8h4] } 15. g3 Rxe4+ $1
-{ Morphy sacrifices the exchange to keep the attack burning! [%cal e8e4] } 16.
-Be3 $3 { White's only theoretical chance to prolong the battle. } ( 16. Kf2
-{ Leaving the king fatally exposed. [%cal e1f2] } 16... Qe7 17. Nd2 $14
-{ [%cal b1d2] } 17... Re3 $1
-{ Driving the white queen away from defending e2! [%cal e4e3] } 18. Qb5 c6 $1
-{ Calmly deflecting the queen! [%cal c7c6] } 19. Qf1
-{ White's pieces are utterly trapped on the back rank. } ) 16... Qg4 17. O-O+
-Bf5 18. Bd2 Nc6 19. Qb3+ Re6 20. Qxb7 Rae8
-{ Black retains powerful attacking pressure (-/+). } ) 13... Qh4+ $14
-{ Keeping the white king trapped in the centre! [%cal d8h4] } ( 13... dxe4 14.
-O-O $1 { [%cal e1g1] } 14... Nc6 15. fxe4+ Kg7 { Equal chances (=). } ) 14. g3
-Qh3 15. Qxa5 dxe4 16. Qxc7+ ( 16. fxe4 Rxe4+ 17. Kf2 Bf5 $1
-{ Mobilizing the last piece! [%cal c8f5] } 18. Nd2 Re2+ $1 { [%cal e4e2] } 19.
-Kxe2 Qg2+ 20. Ke1 Re8+
-{ Mate! A spectacular victory for full piece mobilization. } ) 16... Kg8 17.
-Qc4+ Be6 18. Qf1 exf3 19. Kd1 f2 20. Qxf2 Bg4+ 21. Kd2 Re2+
-{ Black wins decisively (-+). } 0-1
+Punishing the lag in development.
 
+White must choose where to put the queen under attack. Moving the queen to a3 was the only move to put up stubborn resistance, whereas the game continuation quickly succumbs to a decisive attack. [%csl Qa3,Qd3][%cal b3a3,b3d3] } 13. Qa3 { The only tenacious defense. [%cal b3a3] } ( 13. Qd3 $2 { Fails to resist Morphy's onslaught. [%cal b3d3] } 13... dxe4 14. fxe4 Qh4+ $1 { Preventing White from ever castling! [%cal d8h4] } 15. g3 Rxe4+ $1 { Morphy sacrifices the exchange to keep the attack burning! [%cal e8e4] } 16. Be3 $3 { White's only theoretical chance to prolong the battle. } ( 16. Kf2 { Leaving the king fatally exposed. [%cal e1f2] } 16... Qe7 17. Nd2 $14 { [%cal b1d2] } 17... Re3 $1 { Driving the white queen away from defending e2! [%cal e4e3] } 18. Qb5 c6 $1 { Calmly deflecting the queen! [%cal c7c6] } 19. Qf1 { White's pieces are utterly trapped on the back rank.
 
+Takeaway: An uncastled king surrounded by uncoordinated pieces cannot survive an open board against fully mobilized rooks and queen. } ) 16... Qg4 17. O-O+ Bf5 18. Bd2 Nc6 19. Qb3+ Re6 20. Qxb7 Rae8 { Black retains powerful attacking pressure (-/+). } ) 13... Qh4+ $14 { Keeping the white king trapped in the centre! [%cal d8h4] } ( 13... dxe4 14. O-O $1 { [%cal e1g1] } 14... Nc6 15. fxe4+ Kg7 { Equal chances (=). } ) 14. g3 Qh3 15. Qxa5 dxe4 16. Qxc7+ ( 16. fxe4 Rxe4+ 17. Kf2 Bf5 $1 { Mobilizing the last piece! [%cal c8f5] } 18. Nd2 Re2+ $1 { [%cal e4e2] } 19. Kxe2 Qg2+ 20. Ke1 Re8+ { Mate! A spectacular victory for full piece mobilization. } ) 16... Kg8 17. Qc4+ Be6 18. Qf1 exf3 19. Kd1 f2 20. Qxf2 Bg4+ 21. Kd2 Re2+ { Black wins decisively (-+). } 0-1
 
-[Event "Chapter 03: Basic Opening Principles - Final Combination"]
+[Event "Basic Opening Principles - Final Combination"]
 [Site "Mobile"]
 [Date "1855.??.??"]
 [Round "3.06"]
@@ -210,451 +118,369 @@ Qc4+ Be6 18. Qf1 exf3 19. Kd1 f2 20. Qxf2 Bg4+ 21. Kd2 Re2+
 [FEN "r1b5/pp2qk1p/2p3p1/n7/3p4/4r1P1/PPPN1K1P/R1B2Q1R b - - 1 19"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Theory"]
 [Topic "Bringing reserves into battle"]
 
-{ BRINGING RESERVES INTO BATTLE
+{ Position given as a starting diagram.
 
-Almost all White's army remains paralyzed on the home rank!
-Morphy wraps up the game with an energetic combination, activating his final reserve rook into the attack.
+Bringing reserves into battle.
 
-Reti: 'Beginners who, in the heat of the fight only play with pieces that are already engaged in battle and often forget to call on their reserves, can learn a lesson from this move.' [%csl Gh3,Gf8,Ra1,Rc1][%cal c8h3,a8f8] }
-19... Bh3 $1 { Decisive clearance and deflection sacrifice! [%cal c8h3] } 20.
-Qxh3 ( 20. Qd1 Rf8 $1
-{ Activating the final reserve piece into the assault! [%cal a8f8] } 21. Nf3
-Ke8
-{ A cheeky king move unpinning the rook. White has no defense against the incoming sacrifice on f3 (0-1). [%cal f7e8] }
-) 20... Re2+ 21. Kf3 ( 21. Kf1 Re1+ 22. Kg2 Qe2# { Checkmate! } ) 21... Qe3+
-22. Kg4 h5+ 23. Kh4 Qe7# { Checkmate! } 0-1
+Almost all White's army remains paralyzed on the home rank! Morphy wraps up the game with an energetic combination, activating his final reserve rook into the attack. [%csl Gh3,Gf8,Ra1,Rc1][%cal c8h3,a8f8] } 19... Bh3 $1 { Decisive clearance and deflection sacrifice! [%cal c8h3] } 20. Qxh3 ( 20. Qd1 Rf8 $1 { Activating the final reserve piece into the assault! [%cal a8f8] } 21. Nf3 Ke8 { A calm king move unpinning the rook. White has no defense against the incoming sacrifice on f3 (0-1).
 
+Takeaway: In an attack, do not rely only on pieces already engaged in battle. Always mobilize your final reserve forces to deliver the decisive blow. [%cal f7e8] } ) 20... Re2+ 21. Kf3 ( 21. Kf1 Re1+ 22. Kg2 Qe2# { Checkmate! } ) 21... Qe3+ 22. Kg4 h5+ 23. Kh4 Qe7# { Checkmate! } 0-1
 
-
-[Event "Chapter 03: Basic Opening Principles - Flank Attack Countered"]
+[Event "Basic Opening Principles - Flank Attack Countered"]
 [Site "Bundesliga"]
 [Date "1993.??.??"]
 [Round "3.07"]
 [White "S. Buecker"]
-[Black "Artur Yusupov"]
+[Black "Black"]
 [Result "0-1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Theory"]
 [Topic "Central counter-punch against premature flank attack"]
 
-{ STRUGGLING AGAINST THE OPPONENT'S IDEAS: CENTRAL COUNTER-PUNCH
+{ Struggling against the opponent's ideas: Central counter-strike.
 
-White launched an unprepared flank attack, creating kingside weaknesses while completely neglecting the centre. Yusupov immediately strikes back in the centre! [%csl Ge5,Gg4][%cal e7e5,d8h4] }
-1. f4 { Bird's Opening. } 1... d5 { Black claims the centre. } 2. b3 $14
-{ Inaccurate fianchetto setup. } 2... Bg4 $1
-{ Restraining Nf3 and hindering natural development. [%cal c8g4] } 3. h3 $2
-{ Creating kingside weaknesses. } 3... Bh5 4. g4
-{ Weakening the kingside even further. } 4... e5 $1
-{ A textbook central counter-blow! Striking in the centre while White's flank pushes falter. [%cal e7e5] }
-5. gxh5 $4 { Fatal blunder! } ( 5. Nf3 e4 $1
-{ Pushing the pawn further and forcing White to move an already developed piece a second time! [%cal e5e4] }
-6. e3 Bg6 7. Ne5 Bd6
-{ Developing another piece with threats against e5. [%cal f8d6] } 8. Nxg6 hxg6
-9. Qe2 g5 $1 { Targeting the weakened white kingside structure! [%cal g6g5] }
-10. Qb5+ $14
-{ White goes pawn hunting with the queen while hopelessly behind in development. [%cal e2b5] }
-) 5... Qh4# { Checkmate along the exposed diagonal! [%csl Rh4] } 0-1
+White launches an unprepared flank attack, creating kingside weaknesses while completely neglecting the centre. Black immediately counters by striking in the centre, demonstrating the timeless rule: the best response to an unprepared flank attack is an energetic central counter-blow. [%csl Ge5,Gg4][%cal e7e5,d8h4] } 1. f4 { Bird's Opening. } 1... d5 { Black claims the centre. } 2. b3 $14 { Inaccurate fianchetto setup. } 2... Bg4 $1 { Restraining knight mobilization to f3 and hindering natural development. [%cal c8g4] } 3. h3 $2 { Creating kingside weaknesses. } 3... Bh5 4. g4 { Weakening the kingside even further. } 4... e5 $1 { A textbook central counter-blow! Striking in the centre while White's flank pushes falter. [%cal e7e5] } 5. gxh5 $4 { Fatal blunder! } ( 5. Nf3 e4 $1 { Pushing the pawn further and forcing White to move an already developed piece a second time! [%cal e5e4] } 6. e3 Bg6 7. Ne5 Bd6 { Developing another piece with threats against e5. [%cal f8d6] } 8. Nxg6 hxg6 9. Qe2 g5 $1 { Targeting the weakened white kingside structure! [%cal g6g5] } 10. Qb5+ $14 { White goes pawn hunting with the queen while hopelessly behind in development.
 
+Takeaway: Meet an early flank attack with an immediate strike in the centre. Flank pawn pushes without central control create fatal weaknesses. [%cal e2b5] } ) 5... Qh4# { Checkmate along the exposed diagonal! [%csl Rh4] } 0-1
 
-
-[Event "Chapter 03: Basic Opening Principles - Punishing Queen Forays"]
+[Event "Basic Opening Principles - Punishing Queen Forays"]
 [Site "Bundesliga"]
 [Date "1993.??.??"]
 [Round "3.08"]
 [White "S. Buecker"]
-[Black "Artur Yusupov"]
+[Black "Black"]
 [Result "0-1"]
 [FEN "rn1qk1nr/ppp2pp1/3b4/1Q1p2p1/4pPP1/1P2P2P/P1PP4/RNB1KB1R b KQkq - 1 10"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Theory"]
 [Topic "Sacrificing flank pawns for development"]
 
-{ SACRIFICING FLANK PAWNS FOR RAPID MOBILIZATION
+{ Position given as a starting diagram.
 
-White goes pawn hunting with an early queen check.
-Black correctly ignores the queenside pawns to accelerate development and seize open attacking files. [%csl Gc6,Rb7][%cal b8c6,b5b7] }
-10... Nc6 $1 { Black develops and ignores the b7 pawn! [%cal b8c6] } 11. Qxb7
-{ Grabbing the poisoned pawn. } ( 11. Qxd5 gxf4 12. Bb2 fxe3 13. Qxe4+ Kf8
-{ The black king is perfectly safe here. } 14. Bd3 Qh4+ $1
-{ Developing with check! [%cal d8h4] } 15. Kd1 Re8 { [%cal h8e8] } 16. Qg2 Ne5
-{ [%cal c6e5] } 17. Be2 Nf6
-{ Black has brought every single piece into play (-+). } ) 11... Nge7
-{ [%cal g8e7] } 12. Bb5 O-O 13. Bxc6 Rb8 { [%cal a8b8] } 14. Qa6 Rb6
-{ Trapping and harassing White's queen (-+). } 0-1
+Sacrificing flank pawns for rapid mobilization.
 
+White goes pawn hunting with an early queen check. Black correctly ignores the queenside pawns to accelerate development and seize open attacking files. [%csl Gc6,Rb7][%cal b8c6,b5b7] } 10... Nc6 $1 { Black develops and ignores the b7 pawn! [%cal b8c6] } 11. Qxb7 { Grabbing the poisoned pawn. } ( 11. Qxd5 gxf4 12. Bb2 fxe3 13. Qxe4+ Kf8 { The black king is perfectly safe here. } 14. Bd3 Qh4+ $1 { Developing with check! [%cal d8h4] } 15. Kd1 Re8 { [%cal h8e8] } 16. Qg2 Ne5 { [%cal c6e5] } 17. Be2 Nf6 { Black has brought every single piece into play (-+).
 
+Takeaway: Never delay development to grab distant flank pawns in the opening. The time gained by the opponent will far outweigh the material. } ) 11... Nge7 { [%cal g8e7] } 12. Bb5 O-O 13. Bxc6 Rb8 { [%cal a8b8] } 14. Qa6 Rb6 { Trapping and harassing White's queen (-+). } 0-1
 
-[Event "Chapter 03: Basic Opening Principles - Total Mobilization"]
+[Event "Basic Opening Principles - Total Mobilization"]
 [Site "Bundesliga"]
 [Date "1993.??.??"]
 [Round "3.09"]
 [White "S. Buecker"]
-[Black "Artur Yusupov"]
+[Black "Black"]
 [Result "0-1"]
 [FEN "4rk1r/ppp2pp1/3b1n2/4n3/6Pq/1P2p2P/PBPPB1Q1/RN1K3R w - - 9 18"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Theory"]
 [Topic "Total mobilization crushes uncoordinated defense"]
 
-{ TOTAL MOBILIZATION
+{ Position given as a starting diagram.
 
-Black has all forces deployed, while White's rooks are disconnected, king stranded in the centre, and queenside completely undeveloped. [%csl Ge5,Gf6,Rd1][%cal e5g4,f6g4] }
-18. Nc3 Nexg4 { [%cal e5g4] } 19. Rg1 Nf2+ $1
-{ Driving the king into the corner! [%cal g4f2] } 20. Kc1 ( 20. Kc1 exd2+ 21.
-Kb1 Rh7 $1 { A cool prophylactic rook move repelling counterplay! [%cal h8h7] }
-22. Nd5 Nxd5 $1 { [%cal f6d5] } 23. Bxg7+ Rxg7 24. Qxg7+ Ke7 25. Rf1 Kd8
-{ White resigned (0-1) in view of the unstoppable mating assault. } 26. Qxf7
-{ Attempting counterplay. } 26... Nc3+ $1 { Discovered check! [%cal e5c3] } 27.
-Kb2 Qd4 { Decisive assault concluding in mate (-+). [%cal h4d4] } ) 20... exd2+
-21. Kxd2 { If the king takes the pawn... } 21... Bf4+ { [%cal d6f4] } 22. Ke1
-N2g4+ 23. Kd1 Ne3+ { Forking king and queen (-+). } 0-1
+Total mobilization.
 
+Black has all forces deployed, while White's rooks are disconnected, king stranded in the centre, and queenside completely undeveloped. [%csl Ge5,Gf6,Rd1][%cal e5g4,f6g4] } 18. Nc3 Nexg4 { [%cal e5g4] } 19. Rg1 Nf2+ $1 { Driving the king into the corner! [%cal g4f2] } 20. Kc1 ( 20. Kc1 exd2+ 21. Kb1 Rh7 $1 { A cool prophylactic rook move repelling counterplay! [%cal h8h7] } 22. Nd5 Nxd5 $1 { [%cal f6d5] } 23. Bxg7+ Rxg7 24. Qxg7+ Ke7 25. Rf1 Kd8 { White resigned (0-1) in view of the unstoppable mating assault.
 
+Takeaway: A completely mobilized army overwhelms an opponent whose rooks remain disconnected and whose king is trapped in the center. } 26. Qxf7 { Attempting counterplay. } 26... Nc3+ $1 { Discovered check! [%cal e5c3] } 27. Kb2 Qd4 { Decisive assault concluding in mate (-+). [%cal h4d4] } ) 20... exd2+ 21. Kxd2 { If the king takes the pawn... } 21... Bf4+ { [%cal d6f4] } 22. Ke1 N2g4+ 23. Kd1 Ne3+ { Forking king and queen (-+). } 0-1
 
-[Event "Chapter 03: Basic Opening Principles - Book Exercise 3-1"]
+[Event "Basic Opening Principles - Book Exercise 01"]
 [Site "Practice"]
 [Date "2008.??.??"]
 [Round "3.10"]
-[White "Sample Game"]
-[Black "Artur Yusupov"]
-[Result "0-1"]
+[White "Black to move"]
+[Black "Exercise 01"]
+[Result "*"]
 [FEN "rnbqk1nr/ppp2ppp/3b4/8/8/2N5/PPPPP1PP/R1BQKBNR b KQkq - 1 4"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Book Exercises"]
 [Topic "King safety neglected"]
+[Difficulty "★"]
+[Points "1 point"]
 
-{ EXERCISE 3-1 (1 Star / 1 Point)
+{ Position given as a starting diagram.
 
-White has severely compromised the king's diagonal with reckless opening pawn pushes. Punish White at once! [%csl Ge1,Gh4][%cal d8h4,d6g3] }
-4... Qh4+ $1
-{ 1 point. Exploiting the fatally weakened e1-h4 diagonal! [%cal d8h4] } 5. g3
-Bxg3+ $1 { Also mates forcedly! [%cal d6g3] } ( 5... Qxg3+ $1
-{ Queen sacrifice for direct mate! [%cal h4g3] } 6. hxg3 Bxg3#
-{ Checkmate! [%csl Rg3][%cal d6g3] } ) 6. hxg3 Qxg3# { Checkmate! [%csl Rg3] }
-0-1
+Black to move and deliver forced mate.
 
+Difficulty: ★ | Pass Mark: 1 point
+Topic: King safety neglected.
 
+White has severely compromised the king's diagonal with reckless opening pawn pushes. Punish White at once! [%csl Ge1,Gh4][%cal d8h4,d6g3] } 4... Qh4+ $1 { 1 point. Exploiting the fatally weakened e1-h4 diagonal! [%cal d8h4] } 5. g3 Bxg3+ $1 { Also mates forcedly! [%cal d6g3] } ( 5... Qxg3+ $1 { Queen sacrifice for direct mate! [%cal h4g3] } 6. hxg3 Bxg3# { Checkmate! [%csl Rg3][%cal d6g3] } ) 6. hxg3 Qxg3# { Checkmate! [%csl Rg3] } *
 
-[Event "Chapter 03: Basic Opening Principles - Book Exercise 3-2"]
+[Event "Basic Opening Principles - Book Exercise 02"]
 [Site "Amsterdam"]
 [Date "1927.??.??"]
 [Round "3.11"]
-[White "Max Euwe"]
-[Black "Jutte"]
-[Result "1-0"]
+[White "White to move"]
+[Black "Exercise 02"]
+[Result "*"]
 [FEN "r1bqk2r/pppp1ppp/1bn2n2/8/2BPP3/5N2/PP3PPP/RNBQK2R w KQkq - 1 7"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Book Exercises"]
 [Topic "Central expansion with tempo"]
+[Difficulty "★★★"]
+[Points "3 points"]
 
-{ EXERCISE 3-2 (3 Stars / 3 Points)
+{ Position given as a starting diagram.
 
-White has established a classic pawn duo in the centre.
-White has several developing alternatives (1 point for developing moves).
-What is the most energetic move to extend White's central dominance with tempo? [%csl Gd5,Ge5][%cal d4d5,e4e5] }
-7. Nc3 { 1 point. Natural piece development. } ( 7. O-O
-{ 1 point. King safety. } ) ( 7. Bg5 { 1 point. Active pin development. } ) (
-7. e5 $14 { 2 points. Strong central thrust. } 7... d5 8. exf6 dxc4 9. d5 Nb4
-10. Qa4+ c6 11. O-O { White is clearly better (+-). } ) ( 7. d5 $1
-{ 3 points! Gaining space and dislodging Black's knight with tempo. [%cal d4d5] }
-7... Ne7 8. e5 $1 { Pounding the center! [%cal e4e5] } 8... Ne4 9. O-O $1
-{ [%cal e1g1] } 9... O-O 10. Qe2 { [%cal d1e2] } 10... Nc5 11. b4
-{ [%cal b2b4] } 11... Na6 12. d6 $1
-{ Pawn wedge completely choking Black's camp! [%cal d5d6] } 12... cxd6 13. exd6
-Ng6 14. Bg5 { [%cal c1g5] } 14... Qe8 15. Be7 { [%cal g5e7] } 15... Kh8 16. Nc3
-Nxb4 17. Rae1 Nc6 18. Bxf8 Qxe2 19. Rxe2 Nxf8 20. Re8 Kg8 21. Nd5 g6 22. Ne7+
-{ White wins a full piece and the game (1-0). } ) 1-0
+White to move and gain a decisive advantage.
 
+Difficulty: ★★★ | Pass Mark: 3 points (developing moves earn 1 point, the secondary pawn thrust earns 2 points, the primary central advance earns 3 points)
+Topic: Central expansion with tempo.
 
+White has established a classic pawn duo in the centre. Developing moves earn 1 point. What is the most energetic move to extend White's central dominance with tempo? [%csl Gd5,Ge5][%cal d4d5,e4e5] } 7. Nc3 { 1 point. Natural piece development. } ( 7. O-O { 1 point. King safety. } ) ( 7. Bg5 { 1 point. Active pin development. } ) ( 7. e5 $14 { 2 points. Strong central thrust. } 7... d5 8. exf6 dxc4 9. d5 Nb4 10. Qa4+ c6 11. O-O { White is clearly better (+-). } ) ( 7. d5 $1 { 3 points! Gaining space and dislodging Black's knight with tempo. [%cal d4d5] } 7... Nxe4 $2 { Other moves are no better. } ( 7... Na5 $2 { Passive retreat loses. } 8. Bd3 c6 9. b4 Ng4 10. O-O Nxf2 11. Rxf2 Bxf2+ 12. Kxf2 Qb6+ 13. Kf1 Qxb4 14. Qc2 { White has a decisive material advantage (+-). } ) ( 7... Ne7 8. e5 $1 { Pounding the center! [%cal e4e5] } 8... Ne4 { The knight will be attacked here, costing Black even more time. } 9. O-O $1 { [%cal e1g1] } 9... O-O 10. Qe2 { [%cal d1e2] } 10... Nc5 11. b4 { [%cal b2b4] } 11... Na6 12. d6 $1 { Pawn wedge completely choking Black's camp! [%cal d5d6] } 12... cxd6 13. exd6 Ng6 14. Bg5 { [%cal c1g5] } 14... Qe8 15. Be7 { [%cal g5e7] } 15... Kh8 16. Nc3 Nxb4 17. Rae1 Nc6 18. Bxf8 Qxe2 19. Rxe2 Nxf8 20. Re8 Kg8 21. Nd5 g6 22. Ne7+ { White wins a full piece and the game (1-0). } ) 8. dxc6 Bxf2+ 9. Kf1 { White has a decisive advantage (+-). } ) *
 
-[Event "Chapter 03: Basic Opening Principles - Book Exercise 3-3"]
+[Event "Basic Opening Principles - Book Exercise 03"]
 [Site "New York"]
 [Date "1857.??.??"]
 [Round "3.12"]
-[White "Paul Morphy"]
-[Black "A. Meek"]
-[Result "1-0"]
+[White "White to move"]
+[Black "Exercise 03"]
+[Result "*"]
 [FEN "r2qk2r/pp1nbppp/5n2/1BpPp1B1/4P3/2N2Q2/PPP3PP/R3K2R w KQkq - 6 11"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Book Exercises"]
 [Topic "Exploiting pins by opening files"]
+[Difficulty "★★★"]
+[Points "3 points"]
 
-{ EXERCISE 3-3 (3 Stars / 3 Points)
+{ Position given as a starting diagram.
+
+White to move and win.
+
+Difficulty: ★★★ | Pass Mark: 3 points (castling earns only 1 point)
+Topic: Exploiting pins by opening files.
 
 Castling earns only 1 point, allowing Black time to break the pin with a pawn push to a6.
-How does White immediately exploit the pins and blast open the d-file? [%csl Gd6,Rd7][%cal d5d6,b5d7,g5f6] }
-11. O-O-O { 1 point only: allowing Black to break the pin. } ( 11. d6 $1
-{ 3 points! Ripping open the d-file immediately! [%cal d5d6] } 11... Bxd6 12.
-O-O-O $1
-{ Bringing the rook to the open d-file with tempo! White is winning (+-). [%cal e1c1] }
-12... Be7 ( 12... Qe7 13. Bxd7+ $1 { [%cal b5d7] } 13... Kxd7 14. Nb5 $1
-{ Dominating the pinned position! White wins decisive material (1-0). [%cal c3b5] }
-) 13. Bxf6 Bxf6 14. Rxd7 { Winning a piece (+-). } ) 11... a6 1-0
+How does White immediately exploit the pins and blast open the d-file? [%csl Gd6,Rd7][%cal d5d6,b5d7,g5f6] } 11. O-O-O { 1 point only: allowing Black to break the pin. } ( 11. O-O { 1 point only: allowing Black to break the pin. } 11... a6 ) ( 11. d6 $1 { 3 points! Ripping open the d-file immediately! [%cal d5d6] } 11... Bxd6 12. O-O-O $1 { Bringing the rook to the open d-file with tempo! White is winning (+-). [%cal e1c1] } 12... Be7 ( 12... Qe7 13. Bxf6 gxf6 14. Nd5 Qe6 15. Nxf6+ { Winning decisively (+-). } ) ( 12... Qe7 13. Bxd7+ $1 { [%cal b5d7] } 13... Kxd7 14. Nb5 $1 { Dominating the pinned position! White wins decisive material (1-0). [%cal c3b5] } ) 13. Bxf6 Bxf6 14. Rxd7 { Winning a piece (+-). } ) 11... a6 *
 
-
-
-[Event "Chapter 03: Basic Opening Principles - Book Exercise 3-4"]
-[Site "Barmen"]
-[Date "1869.??.??"]
+[Event "Basic Opening Principles - Book Exercise 04"]
+[Site "New Orleans"]
+[Date "1849.??.??"]
 [Round "3.13"]
-[White "Adolf Anderssen"]
-[Black "Johannes Minckwitz"]
-[Result "1-0"]
+[White "White to move"]
+[Black "Exercise 04"]
+[Result "*"]
 [FEN "r3k1nr/pppq1ppp/1b2b3/n7/3P4/B1NB1N2/P4PPP/R2Q1RK1 w kq - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Book Exercises"]
 [Topic "Opening lines against king in centre"]
+[Difficulty "★★★"]
+[Points "3 points"]
 
-{ EXERCISE 3-4 (3 Stars / 3 Points)
+{ Position given as a starting diagram.
 
-Black has delayed development and kept the king in the centre.
-How does White smash open the central files? [%csl Gd5,Ge1][%cal d4d5,f1e1] }
-1. d5 $1
-{ 3 points! Sacrificing the pawn to blow open the e-file! [%cal d4d5] } 1...
-Bxd5 2. Nxd5 { [%cal c3d5] } 2... Qxd5 3. Re1+ $1
-{ Check on the open e-file! Black is lost. [%cal f1e1] } 3... Kd8 4. Be4
-{ [%cal d3e4] } 4... Qxd1 5. Raxd1+ $1 { [%cal a1d1] } 5... Kc8 6. Bf5+ $1
-{ [%cal e4f5] } 6... Kb8 7. Rd8# { Checkmate! [%csl Rd8] } 1-0
+White to move and win.
 
+Difficulty: ★★★ | Pass Mark: 3 points (quiet centralization earns 1 point, the bishop pin earns 2 points, the central pawn break earns 3 points)
+Topic: Opening lines against king in centre.
 
+Black has delayed development and kept the king in the centre. How does White smash open the central files? [%csl Gd5,Ge1][%cal d4d5,f1e1] } 1. Re1 { 1 point. Black breaks the pin by castling queenside. } ( 1. Bb5 $14 { 2 points. Active pinning try. } 1... c6 2. d5 cxb5 3. Ne5 { White has a strong attack. } ) ( 1. d5 $1 { 3 points! Sacrificing the pawn to blow open the e-file! [%cal d4d5] } 1... Bg4 ( 1... O-O-O 2. Ne5 Qe8 3. dxe6 Qxe6 4. Re1 { White wins decisively (+-). } ) ( 1... Bxd5 2. Nxd5 { [%cal c3d5] } 2... Qxd5 3. Re1+ $1 { Check on the open e-file! Black is lost. [%cal f1e1] } 3... Kd7 ( 3... Kd8 4. Be4 { [%cal d3e4] } 4... Qxd1 5. Raxd1+ $1 { [%cal a1d1] } 5... Kc8 6. Bf5+ $1 { [%cal e4f5] } 6... Kb8 7. Rd8# { Checkmate! [%csl Rd8] } ) 4. Bb5+ { Winning the queen (+-). } ) 2. Qe1+ Ne7 3. Ne5 { White has a winning attack (+-). } ) 1... O-O-O *
 
-[Event "Chapter 03: Basic Opening Principles - Book Exercise 3-5"]
+[Event "Basic Opening Principles - Book Exercise 05"]
 [Site "Birmingham"]
 [Date "1858.??.??"]
 [Round "3.14"]
-[White "Paul Morphy"]
-[Black "George Lyttelton"]
-[Result "1-0"]
+[White "White to move"]
+[Black "Exercise 05"]
+[Result "*"]
 [FEN "rnb1k2r/ppp2p1p/3p4/8/3PqB2/8/PPP2KP1/R2Q1B1R w kq - 0 13"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Book Exercises"]
 [Topic "Exploiting the unsafe central king"]
+[Difficulty "★★"]
+[Points "2 points"]
 
-{ EXERCISE 3-5 (2 Stars / 2 Points)
+{ Position given as a starting diagram.
 
-Black has hunted pawns with the queen and left the king stranded on e8.
-How does White launch a decisive direct assault? [%csl Gb5,Ge8][%cal f1b5,h1e1] }
-13. Bb5+ $1
-{ 2 points! Check with development, preventing Black from defending calmly. [%cal f1b5] }
-13... Kf8 14. Bh6+ $1 { [%cal f4h6] } 14... Kg8 15. Rh5 $1
-{ Rook lift ready to deliver mate on g5/g7! [%cal h1h5] } 15... Bf5 16. Qd2
-{ [%cal d1d2] } 16... Bg6 17. Re1 $1
-{ Pinning and winning the black queen (1-0). [%cal a1e1] } 1-0
+White to move and win.
 
+Difficulty: ★★ | Pass Mark: 2 points
+Topic: Exploiting the unsafe central king.
 
+Black has hunted pawns with the queen and left the king stranded on e8. How does White launch a decisive direct assault? [%csl Gb5,Ge8][%cal f1b5,h1e1] } 13. Bb5+ $1 { 2 points! Check with development, preventing Black from defending calmly. [%cal f1b5] } 13... c6 ( 13... Kd8 14. Bg5+ { Decisive assault (+-). } ) ( 13... Kf8 14. Bh6+ $1 { [%cal f4h6] } 14... Kg8 15. Rh5 $1 { Rook lift ready to deliver mate on g5/g7! [%cal h1h5] } 15... Bf5 16. Qd2 { [%cal d1d2] } 16... Bg6 17. Re1 $1 { Pinning and winning the black queen (1-0). [%cal a1e1] } ) 14. Re1 { Pinning and winning the queen (+-). } *
 
-[Event "Chapter 03: Basic Opening Principles - Book Exercise 3-6"]
+[Event "Basic Opening Principles - Book Exercise 06"]
 [Site "World Junior Ch, Innsbruck"]
 [Date "1977.??.??"]
 [Round "3.15"]
-[White "Armando"]
-[Black "Artur Yusupov"]
-[Result "0-1"]
+[White "Black to move"]
+[Black "Exercise 06"]
+[Result "*"]
 [FEN "r2qkb1r/5p1p/p1np4/1p1Npb2/8/N4Q2/PPP2PPP/R3KB1R b KQkq - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Book Exercises"]
 [Topic "Dynamic tactical counter-strike"]
+[Difficulty "★★★"]
+[Points "3 points"]
 
-{ EXERCISE 3-6 (3 Stars / 3 Points)
+{ Position given as a starting diagram.
 
-White's queen on f3 creates tactical complications. Find the dynamic blow for Black! [%csl Gd4,Rc7][%cal c6d4,d5c7] }
-1... Nd4 $1
-{ 2 points! Central counter-punch threatening both the queen and c2 fork. [%cal c6d4] }
-2. Nc7+ { Take 1 bonus point if you evaluated this counter-check! } 2... Qxc7
-3. Qxa8+ Ke7 4. Rd1 Nxc2+ $1 { [%cal d4c2] } 5. Nxc2 Bxc2 6. Qd5 Bxd1 7. Qxd1
-Bh6 8. Qb1 Rc8 9. Be2 Qa5+ 10. b4 Rc1+ 11. Bd1 Rxb1 12. bxa5 Ra1 13. a4 bxa4
-14. O-O d5 15. Bc2 Rxf1+ 16. Kxf1 a3 17. Bb3 d4 18. Ke2 e4 19. f3 d3+ 20. Kf2
-e3+ 21. Ke1 Bg7 { Black's passed pawns win easily (0-1). } 0-1
+Black to move and seize the initiative.
 
+Difficulty: ★★★ | Pass Mark: 3 points (2 points for move, 1 bonus point for evaluating the counter-check)
+Topic: Dynamic tactical counter-strike.
 
+White's queen on f3 creates tactical complications. Find the dynamic blow for Black! [%csl Gd4,Rc7][%cal c6d4,d5c7] } 1... Nd4 $1 { 2 points! Central counter-punch threatening both the queen and c2 fork. [%cal c6d4] } 2. Nf6+ ( 2. Nc7+ { Take 1 bonus point if you evaluated this counter-check! } 2... Qxc7 3. Qxa8+ Ke7 4. c3 ( 4. Rd1 Nxc2+ $1 { [%cal d4c2] } 5. Nxc2 Bxc2 6. Qd5 Bxd1 7. Qxd1 Bh6 8. Qb1 Rc8 9. Be2 Qa5+ 10. b4 Rc1+ 11. Bd1 Rxb1 12. bxa5 Ra1 13. a4 bxa4 14. O-O d5 15. Bc2 Rxf1+ 16. Kxf1 a3 17. Bb3 d4 18. Ke2 e4 19. f3 d3+ 20. Kf2 e3+ 21. Ke1 Bg7 { Black's passed pawns win easily (0-1). } ) 4... b4 5. cxb4 Qb6 { Black has a crushing attack (-+). } ) 2... Ke7 3. Nd5+ Ke6 { Black retains a decisive plus (-/+). } *
 
-[Event "Chapter 03: Basic Opening Principles - Book Exercise 3-7"]
+[Event "Basic Opening Principles - Book Exercise 07"]
 [Site "Telechess Olympiad"]
 [Date "1978.??.??"]
 [Round "3.16"]
-[White "J. Van der Wiel"]
-[Black "Artur Yusupov"]
-[Result "0-1"]
+[White "Black to move"]
+[Black "Exercise 07"]
+[Result "*"]
 [FEN "r5k1/1b2qpbp/3p4/1B2p3/1N6/2P2P2/1P4PP/3QK2R b K - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Book Exercises"]
 [Topic "Preventing the opponent from castling"]
+[Difficulty "★★★"]
+[Points "3 points"]
 
-{ EXERCISE 3-7 (3 Stars / 3 Points)
+{ Position given as a starting diagram.
 
-White has not yet castled. How can Black prevent White from castling and seize the initiative? [%csl Gd5,Ge1][%cal d6d5,e7c5] }
-1... d5 $1
-{ 3 points! Controlling the central squares and preventing O-O. [%cal d6d5] }
-2. Be2 Qc5 { Pinning White's king to the centre! [%cal e7c5] } 3. Qd2 e4 $1
-{ Opening more lines! [%cal e5e4] } 4. fxe4 dxe4 5. Bd1 e3 { [%cal e4e3] } 6.
-Qd3 Qg5 { [%cal c5g5] } 7. Nc2 Bxg2 { [%cal b7g2] } 8. Rg1 Qh4+ $1
-{ [%cal g5h4] } 9. Ke2 Qf2# { Checkmate! [%csl Rf2] } 0-1
+Black to move and seize the initiative.
 
+Difficulty: ★★★ | Pass Mark: 3 points (the pawn thrust earns 1 point, the central counter-strike earns 3 points)
+Topic: Preventing the opponent from castling.
 
+White has not yet castled. How can Black prevent White from castling and seize the initiative? [%csl Gd5,Ge1][%cal d6d5,e7c5] } 1... e4 { 1 point. White castles and regains control of the long diagonal. } ( 1... Bxf3 $2 { Mistake: White retains the advantage. } 2. gxf3 Qh4+ 3. Ke2 e4 4. Bc6 { White is clearly better (+-). } ) ( 1... d5 $1 { 3 points! Controlling the central squares and preventing kingside castling. [%cal d6d5] } 2. Be2 Qc5 { Pinning White's king to the centre! [%cal e7c5] } 3. Qd2 e4 $1 { Opening more lines! [%cal e5e4] } 4. fxe4 dxe4 5. Bd1 e3 { [%cal e4e3] } 6. Qd3 Qg5 { [%cal c5g5] } 7. Nc2 Bxg2 { [%cal b7g2] } 8. Rg1 Qh4+ $1 { [%cal g5h4] } 9. Ke2 Qf2# { Checkmate! [%csl Rf2] } ) 2. O-O exf3 3. Bc6 *
 
-[Event "Chapter 03: Basic Opening Principles - Book Exercise 3-8"]
+[Event "Basic Opening Principles - Book Exercise 08"]
 [Site "Leipzig Olympiad"]
 [Date "1960.??.??"]
 [Round "3.17"]
-[White "Mikhail Botvinnik"]
-[Black "Lothar Schmid"]
-[Result "1-0"]
+[White "White to move"]
+[Black "Exercise 08"]
+[Result "*"]
 [FEN "r2qk2r/2nbpp1p/p2p1bp1/2pP4/P1p5/2N5/1PP1BPPP/R1BQ1RK1 w kq - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Book Exercises"]
 [Topic "Preventing opponent's castling"]
+[Difficulty "★★"]
+[Points "2 points"]
 
-{ EXERCISE 3-8 (2 Stars / 2 Points)
+{ Position given as a starting diagram.
 
-White has the chance to permanently prevent Black from castling.
-Capturing the c4-pawn earns only 1 point because Black can castle kingside to safety.
-Find the correct strategic move! [%csl Gh6,Gf8][%cal c1h6] }
-1. Bxc4 { 1 point only: Black brings his king to safety. } ( 1. Bh6 $1
-{ 2 points! Dominating the f8 square and locking Black's king in the middle (+-). [%cal c1h6] }
-) 1... O-O { Black is fine. } 1-0
+White to move and gain a clear advantage.
 
+Difficulty: ★★ | Pass Mark: 2 points (pawn recapture earns 1 point, the bishop blockade earns 2 points)
+Topic: Preventing opponent's castling.
 
+White has the chance to permanently prevent Black from castling. Capturing the c4-pawn earns only 1 point because Black can castle kingside to safety. Find the correct strategic move! [%csl Gh6,Gf8][%cal c1h6] } 1. Bxc4 { 1 point only: Black brings the king to safety. } ( 1. Bh6 $1 { 2 points! Dominating the f8 square and locking Black's king in the middle (+-). [%cal c1h6] } ) 1... O-O { Black is fine. } *
 
-[Event "Chapter 03: Basic Opening Principles - Book Exercise 3-9"]
+[Event "Basic Opening Principles - Book Exercise 09"]
 [Site "Paris Opera"]
 [Date "1858.??.??"]
 [Round "3.18"]
-[White "Paul Morphy"]
-[Black "Duke of Brunswick & Count Isouard"]
-[Result "1-0"]
+[White "White to move"]
+[Black "Exercise 09"]
+[Result "*"]
 [FEN "rn2kb1r/p3qppp/2p2n2/1p2p1B1/2B1P3/1QN5/PPP2PPP/R3K2R w KQkq - 0 10"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Book Exercises"]
 [Topic "The immortal Opera Game sacrifice"]
+[Difficulty "★★★"]
+[Points "3 points"]
 
-{ EXERCISE 3-9 (3 Stars / 3 Points)
+{ Position given as a starting diagram.
+
+White to move and win.
+
+Difficulty: ★★★ | Pass Mark: 3 points (quiet bishop retreat earns 1 point, the knight sacrifice earns 3 points)
+Topic: Sacrificial assault against the uncastled king.
 
 The world-famous Opera Game position! White has dynamic superiority.
-Find the piece sacrifice that shatters Black's barrier! [%csl Gb5,Ge8][%cal c3b5,c4b5] }
-10. Nxb5 $1 { 3 points! The immortal Opera knight sacrifice! [%cal c3b5] }
-10... cxb5 11. Bxb5+ $1 { [%cal c4b5] } 11... Nbd7 12. O-O-O $1
-{ Bringing the rook into the pin with checkmate threats! [%cal e1c1] } 12...
-Rd8 13. Rxd7 $1 { Exchange sacrifice removing the defender! [%cal d1d7] } 13...
-Rxd7 14. Rd1 $1 { Bringing the final reserve into the attack! [%cal h1d1] }
-14... Qe6 15. Bxd7+ $1 { [%cal b5d7] } 15... Nxd7 16. Qb8+ $3
-{ Spectacular queen sacrifice deflecting the knight! [%cal b3b8] } 16... Nxb8
-17. Rd8# { Checkmate! An immortal masterpiece. [%csl Rd8] } 1-0
+Find the piece sacrifice that shatters Black's barrier! [%csl Gb5,Ge8][%cal c3b5,c4b5] } 10. Be2 { 1 point only: modest retreat gives equal chances (=). } ( 10. Nxb5 $1 { 3 points! The immortal Opera knight sacrifice! [%cal c3b5] } 10... cxb5 11. Bxb5+ $1 { [%cal c4b5] } 11... Nbd7 12. O-O-O $1 { Bringing the rook into the pin with checkmate threats! [%cal e1c1] } 12... Rd8 13. Rxd7 $1 { Exchange sacrifice removing the defender! [%cal d1d7] } 13... Rxd7 14. Rd1 $1 { Bringing the final reserve into the attack! [%cal h1d1] } 14... Qe6 15. Bxd7+ $1 { [%cal b5d7] } 15... Nxd7 16. Qb8+ $3 { Spectacular queen sacrifice deflecting the knight! [%cal b3b8] } 16... Nxb8 17. Rd8# { Checkmate! An immortal masterpiece. [%csl Rd8] } ) 10... Qb4 { Black challenges queens. } *
 
-
-
-[Event "Chapter 03: Basic Opening Principles - Book Exercise 3-10"]
+[Event "Basic Opening Principles - Book Exercise 10"]
 [Site "Tunis Interzonal"]
 [Date "1979.??.??"]
 [Round "3.19"]
-[White "Artur Yusupov"]
-[Black "Khatib"]
-[Result "1-0"]
+[White "White to move"]
+[Black "Exercise 10"]
+[Result "*"]
 [FEN "r1b1qrk1/p2n2pp/1ppbpn2/3p1p2/2PP4/3N1NP1/PPQ1PPBP/R1B2RK1 w - - 0 12"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Book Exercises"]
 [Topic "Direct central breakthrough"]
+[Difficulty "★★★"]
+[Points "3 points"]
 
-{ EXERCISE 3-10 (3 Stars / 3 Points)
+{ Position given as a starting diagram.
 
-Black has just weakened the central chain with a premature b-pawn push. Always calculate forcing moves first!
-How does White immediately win material? [%csl Gd5,Gc6][%cal c4d5,c2c6] }
-12. cxd5 $1 { 3 points! Striking the central chain. [%cal c4d5] } 12... cxd5 (
-12... Bb7 13. dxc6 { [%cal d5c6] } 13... Qc8 14. Ng5 { [%cal f3g5] } 14... Re8
-15. Qa4 { [%cal c2a4] } 15... Bxc6 16. Bxc6 Rb8 17. Bf4 Qc7 18. Rac1 Bxf4 19.
-Nxf4 Qd6 20. Qb3 { White wins cleanly with extra material (1-0). } ) 13. Qc6 $1
-{ Forking the d6-bishop and a8-rook (+-)! [%cal c2c6] } 1-0
+White to move and win material.
 
+Difficulty: ★★★ | Pass Mark: 3 points (developing the bishop earns 1 point, the central pawn capture earns 3 points)
+Topic: Direct central breakthrough.
 
+Black has just weakened the pawn chain with a premature move. Always calculate forcing captures and checks first.
+How does White immediately win material? [%csl Gd5,Gc6][%cal c4d5,c2c6] } 12. Bf4 { 1 point only: positional move, but White can win a pawn immediately! } ( 12. cxd5 $1 { 3 points! Striking the central chain. [%cal c4d5] } 12... cxd5 ( 12... Bb7 13. dxc6 { [%cal d5c6] } 13... Qc8 14. Ng5 { [%cal f3g5] } 14... Re8 15. Qa4 { [%cal c2a4] } 15... Bxc6 16. Bxc6 Rb8 17. Bf4 Qc7 18. Rac1 Bxf4 19. Nxf4 Qd6 20. Qb3 { White wins cleanly with extra material (1-0). } ) 13. Qc6 $1 { Forking the d6-bishop and a8-rook (+-)! [%cal c2c6] } ) *
 
-[Event "Chapter 03: Basic Opening Principles - Book Exercise 3-11"]
+[Event "Basic Opening Principles - Book Exercise 11"]
 [Site "Tunis Interzonal"]
 [Date "1979.??.??"]
 [Round "3.20"]
-[White "Khatib"]
-[Black "Artur Yusupov"]
-[Result "0-1"]
+[White "Black to move"]
+[Black "Exercise 11"]
+[Result "*"]
 [FEN "r1b1k2r/pp2qppp/2np1n2/2pPp3/2P5/P1PBPN2/2Q2PPP/R1B1K2R b KQkq - 0 10"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Book Exercises"]
 [Topic "Fighting for the initiative"]
+[Difficulty "★★"]
+[Points "2 points"]
 
-{ EXERCISE 3-11 (2 Stars / 2 Points)
+{ Position given as a starting diagram.
+
+Black to move and seize the initiative.
+
+Difficulty: ★★ | Pass Mark: 2 points
+Topic: Fighting for the initiative.
 
 White pushed the d-pawn attacking Black's knight. Retreating passively gives White the upper hand.
-Find the energetic counter-attack! [%csl Ge4,Gf3][%cal e5e4,e4d3] }
-10... e4 $1
-{ 2 points! Counter-attacking White's d3-bishop and seizing the initiative! [%cal e5e4] }
-11. dxc6 ( 11. Bxe4 Qxe4 12. Qxe4+ Nxe4 13. dxc6 bxc6 14. Ng1 Ba6
-{ [%cal c8a6] } 15. f3 Nxc3 16. Kf2 Na4 17. e4 Bxc4 18. Bf4 Ke7 19. Nh3 Rab8
-20. Rhd1 Rhd8 21. Rd2 Nb2 22. Kg1 f6 23. Bg3 Rb3 24. Rb1 Na4 25. Rc1 d5 26.
-exd5 cxd5 27. Nf4 g5 28. Nh5 Bd3 29. Re1+ Kf7 30. Bf2 d4 31. Ng3 Rxa3 32. Ne4
-c4 33. Bg3 Bxe4 34. Rxe4 Ra1+ { Black is winning easily (0-1). } ) 11... exd3
-12. cxb7 Bxb7 13. Qxd3 { Black has superior piece activity (-/+). } 0-1
+Find the energetic counter-attack! [%csl Ge4,Gf3][%cal e5e4,e4d3] } 10... e4 $1 { 2 points! Counter-attacking White's d3-bishop and seizing the initiative! [%cal e5e4] } 11. dxc6 ( 11. Bxe4 Qxe4 12. Qxe4+ Nxe4 13. dxc6 bxc6 14. Ng1 Ba6 { [%cal c8a6] } 15. f3 Nxc3 16. Kf2 Na4 17. e4 Bxc4 18. Bf4 Ke7 19. Nh3 Rab8 20. Rhd1 Rhd8 21. Rd2 Nb2 22. Kg1 f6 23. Bg3 Rb3 24. Rb1 Na4 25. Rc1 d5 26. exd5 cxd5 27. Nf4 g5 28. Nh5 Bd3 29. Re1+ Kf7 30. Bf2 d4 31. Ng3 Rxa3 32. Ne4 c4 33. Bg3 Bxe4 34. Rxe4 Ra1+ { Black is winning easily (0-1). } ) 11... exd3 12. cxb7 Bxb7 13. Qxd3 { Black has superior piece activity (-/+). } *
 
-
-
-[Event "Chapter 03: Basic Opening Principles - Book Exercise 3-12"]
+[Event "Basic Opening Principles - Book Exercise 12"]
 [Site "Wroclaw"]
 [Date "1972.??.??"]
 [Round "3.21"]
-[White "J. Bednarski"]
-[Black "A. Sydor"]
-[Result "1-0"]
+[White "White to move"]
+[Black "Exercise 12"]
+[Result "*"]
 [FEN "rnb2k1r/pppp1ppp/5n2/8/5N1q/2P2B2/PPP1QP1P/R1B1K2R w KQ - 6 11"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
 [Section "Book Exercises"]
 [Topic "Energetic assault against uncastled king"]
+[Difficulty "★★★"]
+[Points "3 points"]
 
-{ EXERCISE 3-12 (3 Stars / 3 Points)
+{ Position given as a starting diagram.
 
-White has a huge lead in development and must strike before Black mobilizes.
-Developing the bishop to e3 earns 2 points.
-What is the most energetic move threatening devastating tactical blows? [%csl Gc4,Ge6][%cal e2c4,f4e6] }
-11. Be3 { 2 points. Simple rapid mobilization. } ( 11. Qc4 $1
-{ 3 points! Threatening Ne6+ winning the black queen! [%cal e2c4] } 11... g5
-12. Qxc7 { [%cal c4c7] } 12... Na6 13. Qd6+ $1 { [%cal c7d6] } 13... Kg7 14.
-Be3 { [%cal c1e3] } 14... Re8 15. O-O-O $1
-{ White's king is safe, and Black's position collapses. [%cal e1c1] } 15...
-gxf4 16. Rhg1+ $1 { [%cal h1g1] } 16... Kh8 17. Bd4 $1
-{ Decisive pin! [%cal e3d4] } 17... Re6 18. Qf8# { Checkmate! [%csl Rf8] } )
-1-0
+White to move and win.
 
+Difficulty: ★★★ | Pass Mark: 3 points (developing the bishop earns 2 points, the queen attack earns 3 points)
+Topic: Energetic assault against uncastled king.
 
+White has a huge lead in development and must strike before Black mobilizes. Developing the bishop earns 2 points. What is the most energetic move threatening devastating tactical blows? [%csl Gc4,Ge6][%cal e2c4,f4e6] } 11. Be3 { 2 points. Simple rapid mobilization, preparing queenside castling. } ( 11. Qc4 $1 { 3 points! Threatening a discovered attack on e6 to win the black queen. [%cal e2c4] } 11... Ng4 ( 11... g5 12. Qxc7 { [%cal c4c7] } 12... Na6 13. Qd6+ $1 { [%cal c7d6] } 13... Kg7 14. Be3 { [%cal c1e3] } 14... Re8 15. O-O-O $1 { White's king is safe, and Black's position collapses. [%cal e1c1] } 15... gxf4 { Black resigned, because capturing the knight leads to mate. } 16. Rhg1+ $1 { [%cal h1g1] } 16... Kh8 17. Bd4 $1 { Decisive pin! [%cal e3d4] } 17... Re6 18. Qf8# { Checkmate! [%csl Rf8] } ) 12. Bxg4 Qxg4 13. Qxc7 Nc6 14. Qd6+ Kg8 15. Be3 { White is clearly winning (+-). } ) *
 
-[Event "Chapter 03: Basic Opening Principles - Lichess Exercise 01"]
+[Event "Basic Opening Principles - Practice 01"]
 [Site "https://lichess.org/training/1MEEn"]
 [Date "2026.10.11"]
 [Round "3.51"]
@@ -664,26 +490,23 @@ gxf4 16. Rhg1+ $1 { [%cal h1g1] } 16... Kh8 17. Bd4 $1
 [FEN "r1b1k2r/ppp2ppp/2p5/2b5/3q4/2N5/PPPPBPPP/R1BQK2R b KQkq - 2 8"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "1MEEn"]
 [PuzzleRating "675"]
 [Difficulty "★"]
 [Themes "attackingF2F7 mate mateIn1 oneMove opening"]
 
-{ Lichess Tactical Exercise #1
+{ PRACTICE EXERCISE #01
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 1MEEn
 Difficulty Rating: 675 (★)
 Themes: attackingF2F7 mate mateIn1 oneMove opening
-To Move: Black
+Objective: Find the forced tactical sequence! [%csl Gd4,Gf2,Re1][%cal Gd4f2] } 8... Qxf2# { Checkmate! The king has no escape. [%csl Gf2,Rf2][%cal Gd4f2] } *
 
-Objective: Find the forced tactical sequence! [%csl Gd4,Gf2,Re1][%cal Gd4f2] }
-8... Qxf2# { Checkmate! The king has no escape. [%csl Gf2,Rf2][%cal Gd4f2] } *
-
-
-
-[Event "Chapter 03: Basic Opening Principles - Lichess Exercise 02"]
+[Event "Basic Opening Principles - Practice 02"]
 [Site "https://lichess.org/training/0C8Gx"]
 [Date "2026.10.11"]
 [Round "3.52"]
@@ -693,26 +516,23 @@ Objective: Find the forced tactical sequence! [%csl Gd4,Gf2,Re1][%cal Gd4f2] }
 [FEN "r2qk2r/1p3pbp/2n1P1p1/p1p4n/2p1P3/2PPN2P/PP3QP1/R1B2RK1 w kq - 0 16"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "0C8Gx"]
 [PuzzleRating "743"]
 [Difficulty "★"]
 [Themes "attackingF2F7 mate mateIn1 oneMove opening"]
 
-{ Lichess Tactical Exercise #2
+{ PRACTICE EXERCISE #02
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 0C8Gx
 Difficulty Rating: 743 (★)
 Themes: attackingF2F7 mate mateIn1 oneMove opening
-To Move: White
+Objective: Find the forced tactical sequence! [%csl Gf2,Gf7,Re8][%cal Gf2f7] } 16. Qxf7# { Checkmate! The king has no escape. [%csl Gf7,Rf7][%cal Gf2f7] } *
 
-Objective: Find the forced tactical sequence! [%csl Gf2,Gf7,Re8][%cal Gf2f7] }
-16. Qxf7# { Checkmate! The king has no escape. [%csl Gf7,Rf7][%cal Gf2f7] } *
-
-
-
-[Event "Chapter 03: Basic Opening Principles - Lichess Exercise 03"]
+[Event "Basic Opening Principles - Practice 03"]
 [Site "https://lichess.org/training/04pCb"]
 [Date "2026.10.11"]
 [Round "3.53"]
@@ -722,26 +542,23 @@ Objective: Find the forced tactical sequence! [%csl Gf2,Gf7,Re8][%cal Gf2f7] }
 [FEN "r2qkb1r/pppnpppp/8/1B6/3n4/2N2Q1P/PPP3P1/R1B2RK1 w kq - 0 10"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "04pCb"]
 [PuzzleRating "779"]
 [Difficulty "★"]
 [Themes "attackingF2F7 mate mateIn1 oneMove opening"]
 
-{ Lichess Tactical Exercise #3
+{ PRACTICE EXERCISE #03
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 04pCb
 Difficulty Rating: 779 (★)
 Themes: attackingF2F7 mate mateIn1 oneMove opening
-To Move: White
+Objective: Find the forced tactical sequence! [%csl Gf3,Gf7,Re8][%cal Gf3f7] } 10. Qxf7# { Checkmate! The king has no escape. [%csl Gf7,Rf7][%cal Gf3f7] } *
 
-Objective: Find the forced tactical sequence! [%csl Gf3,Gf7,Re8][%cal Gf3f7] }
-10. Qxf7# { Checkmate! The king has no escape. [%csl Gf7,Rf7][%cal Gf3f7] } *
-
-
-
-[Event "Chapter 03: Basic Opening Principles - Lichess Exercise 04"]
+[Event "Basic Opening Principles - Practice 04"]
 [Site "https://lichess.org/training/1AuJz"]
 [Date "2026.10.11"]
 [Round "3.54"]
@@ -751,26 +568,23 @@ Objective: Find the forced tactical sequence! [%csl Gf3,Gf7,Re8][%cal Gf3f7] }
 [FEN "r1b1k1nr/1pp2Np1/p1p4p/2b5/3qP3/P2P4/1PP2PPP/RNBQK2R b KQkq - 0 8"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "1AuJz"]
 [PuzzleRating "823"]
 [Difficulty "★"]
 [Themes "attackingF2F7 mate mateIn1 oneMove opening"]
 
-{ Lichess Tactical Exercise #4
+{ PRACTICE EXERCISE #04
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 1AuJz
 Difficulty Rating: 823 (★)
 Themes: attackingF2F7 mate mateIn1 oneMove opening
-To Move: Black
+Objective: Find the forced tactical sequence! [%csl Gd4,Gf2,Re1][%cal Gd4f2] } 8... Qxf2# { Checkmate! The king has no escape. [%csl Gf2,Rf2][%cal Gd4f2] } *
 
-Objective: Find the forced tactical sequence! [%csl Gd4,Gf2,Re1][%cal Gd4f2] }
-8... Qxf2# { Checkmate! The king has no escape. [%csl Gf2,Rf2][%cal Gd4f2] } *
-
-
-
-[Event "Chapter 03: Basic Opening Principles - Lichess Exercise 05"]
+[Event "Basic Opening Principles - Practice 05"]
 [Site "https://lichess.org/training/09KA8"]
 [Date "2026.10.11"]
 [Round "3.55"]
@@ -780,26 +594,23 @@ Objective: Find the forced tactical sequence! [%csl Gd4,Gf2,Re1][%cal Gd4f2] }
 [FEN "rn1qkb1r/ppp1pppp/5n2/4N3/2B1P3/8/PP1P1PPP/RNBbK2R w KQkq - 0 7"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "09KA8"]
 [PuzzleRating "1064"]
 [Difficulty "★"]
 [Themes "attackingF2F7 mate mateIn1 oneMove opening"]
 
-{ Lichess Tactical Exercise #5
+{ PRACTICE EXERCISE #05
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 09KA8
 Difficulty Rating: 1064 (★)
 Themes: attackingF2F7 mate mateIn1 oneMove opening
-To Move: White
+Objective: Find the forced tactical sequence! [%csl Gc4,Gf7,Re8][%cal Gc4f7] } 7. Bxf7# { Checkmate! The king has no escape. [%csl Gf7,Rf7][%cal Gc4f7] } *
 
-Objective: Find the forced tactical sequence! [%csl Gc4,Gf7,Re8][%cal Gc4f7] }
-7. Bxf7# { Checkmate! The king has no escape. [%csl Gf7,Rf7][%cal Gc4f7] } *
-
-
-
-[Event "Chapter 03: Basic Opening Principles - Lichess Exercise 06"]
+[Event "Basic Opening Principles - Practice 06"]
 [Site "https://lichess.org/training/060cY"]
 [Date "2026.10.11"]
 [Round "3.56"]
@@ -809,28 +620,23 @@ Objective: Find the forced tactical sequence! [%csl Gc4,Gf7,Re8][%cal Gc4f7] }
 [FEN "r3k1nr/ppn4p/5p2/8/6b1/2P1PN2/PP1B1KPP/RN1q1B1R w kq - 1 12"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "060cY"]
 [PuzzleRating "1084"]
 [Difficulty "★"]
 [Themes "advantage discoveredAttack opening short"]
 
-{ Lichess Tactical Exercise #6
+{ PRACTICE EXERCISE #06
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 060cY
 Difficulty Rating: 1084 (★)
 Themes: advantage discoveredAttack opening short
-To Move: White
+Objective: Find the forced tactical sequence! [%csl Gf1,Gb5][%cal Gf1b5] } 12. Bb5+ { Forcing check! [%csl Gb5][%cal Gf1b5] } 12... Nxb5 { [%csl Gb5][%cal Gc7b5] } 13. Rxd1 { Winning material and securing a winning position. [%csl Gd1][%cal Gh1d1] } *
 
-Objective: Find the forced tactical sequence! [%csl Gf1,Gb5][%cal Gf1b5] }
-12. Bb5+ { Forcing check! [%csl Gb5][%cal Gf1b5] } 12... Nxb5
-{ [%csl Gb5][%cal Gc7b5] } 13. Rxd1
-{ Winning material and securing a winning position. [%csl Gd1][%cal Gh1d1] } *
-
-
-
-[Event "Chapter 03: Basic Opening Principles - Lichess Exercise 07"]
+[Event "Basic Opening Principles - Practice 07"]
 [Site "https://lichess.org/training/09wG4"]
 [Date "2026.10.11"]
 [Round "3.57"]
@@ -840,26 +646,23 @@ Objective: Find the forced tactical sequence! [%csl Gf1,Gb5][%cal Gf1b5] }
 [FEN "2kq1b1r/1p1r1ppp/p1n1pn2/1N1p1b2/1P1P1B2/P3P3/3N1PPP/2RQKB1R w K - 1 13"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "09wG4"]
 [PuzzleRating "1186"]
 [Difficulty "★★"]
 [Themes "mate mateIn1 oneMove opening pin"]
 
-{ Lichess Tactical Exercise #7
+{ PRACTICE EXERCISE #07
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 09wG4
 Difficulty Rating: 1186 (★★)
 Themes: mate mateIn1 oneMove opening pin
-To Move: White
+Objective: Find the forced tactical sequence! [%csl Gb5,Ga7,Rc8][%cal Gb5a7] } 13. Na7# { Checkmate! The king has no escape. [%csl Ga7,Ra7][%cal Gb5a7] } *
 
-Objective: Find the forced tactical sequence! [%csl Gb5,Ga7,Rc8][%cal Gb5a7] }
-13. Na7# { Checkmate! The king has no escape. [%csl Ga7,Ra7][%cal Gb5a7] } *
-
-
-
-[Event "Chapter 03: Basic Opening Principles - Lichess Exercise 08"]
+[Event "Basic Opening Principles - Practice 08"]
 [Site "https://lichess.org/training/0BPaT"]
 [Date "2026.10.11"]
 [Round "3.58"]
@@ -869,28 +672,23 @@ Objective: Find the forced tactical sequence! [%csl Gb5,Ga7,Rc8][%cal Gb5a7] }
 [FEN "rnb1kbnr/pp2p1pp/2pp4/q4pB1/3PP3/2NB4/PPP2PPP/R2QK1NR b KQkq - 3 5"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "0BPaT"]
 [PuzzleRating "1208"]
 [Difficulty "★★"]
 [Themes "advantage discoveredAttack master opening pin short"]
 
-{ Lichess Tactical Exercise #8
+{ PRACTICE EXERCISE #08
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 0BPaT
 Difficulty Rating: 1208 (★★)
 Themes: advantage discoveredAttack master opening pin short
-To Move: Black
+Objective: Find the forced tactical sequence! [%csl Gf5,Ge4][%cal Gf5e4] } 5... fxe4 { [%csl Ge4][%cal Gf5e4] } 6. Bxe4 { [%csl Ge4][%cal Gd3e4] } 6... Qxg5 { Winning material and securing a winning position. [%csl Gg5][%cal Ga5g5] } *
 
-Objective: Find the forced tactical sequence! [%csl Gf5,Ge4][%cal Gf5e4] }
-5... fxe4 { [%csl Ge4][%cal Gf5e4] } 6. Bxe4 { [%csl Ge4][%cal Gd3e4] } 6...
-Qxg5
-{ Winning material and securing a winning position. [%csl Gg5][%cal Ga5g5] } *
-
-
-
-[Event "Chapter 03: Basic Opening Principles - Lichess Exercise 09"]
+[Event "Basic Opening Principles - Practice 09"]
 [Site "https://lichess.org/training/06cLN"]
 [Date "2026.10.11"]
 [Round "3.59"]
@@ -900,29 +698,23 @@ Qxg5
 [FEN "r1b2q1k/ppp1nB2/3pP2p/2b1n2Q/3p4/8/PPP2PPP/RN2R1K1 w - - 2 14"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "06cLN"]
 [PuzzleRating "1343"]
 [Difficulty "★★"]
 [Themes "crushing exposedKing fork long opening"]
 
-{ Lichess Tactical Exercise #9
+{ PRACTICE EXERCISE #09
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 06cLN
 Difficulty Rating: 1343 (★★)
 Themes: crushing exposedKing fork long opening
-To Move: White
+Objective: Find the forced tactical sequence! [%csl Ge1,Ge5,Rc5,Rh5][%cal Ge1e5,Re5c5,Re5h5] } 14. Rxe5 { [%csl Ge5][%cal Ge1e5] } 14... dxe5 { [%csl Ge5][%cal Gd6e5] } 15. Qxe5+ { Forcing check! [%csl Ge5][%cal Gh5e5] } 15... Qg7 { [%csl Gg7][%cal Gf8g7] } 16. Qxc5 { Winning material and securing a winning position. [%csl Gc5][%cal Ge5c5] } *
 
-Objective: Find the forced tactical sequence! [%csl Ge1,Ge5,Rc5,Rh5][%cal Ge1e5,Re5c5,Re5h5] }
-14. Rxe5 { [%csl Ge5][%cal Ge1e5] } 14... dxe5 { [%csl Ge5][%cal Gd6e5] } 15.
-Qxe5+ { Forcing check! [%csl Ge5][%cal Gh5e5] } 15... Qg7
-{ [%csl Gg7][%cal Gf8g7] } 16. Qxc5
-{ Winning material and securing a winning position. [%csl Gc5][%cal Ge5c5] } *
-
-
-
-[Event "Chapter 03: Basic Opening Principles - Lichess Exercise 10"]
+[Event "Basic Opening Principles - Practice 10"]
 [Site "https://lichess.org/training/0VJPE"]
 [Date "2026.10.11"]
 [Round "3.60"]
@@ -932,27 +724,23 @@ Qxe5+ { Forcing check! [%csl Ge5][%cal Gh5e5] } 15... Qg7
 [FEN "rnb1kb1r/1p2pppp/p4n2/3p4/3P1B2/P1N2N2/1qP2PPP/R2QKB1R w KQkq - 0 8"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "0VJPE"]
 [PuzzleRating "1450"]
 [Difficulty "★★"]
 [Themes "crushing opening short trappedPiece"]
 
-{ Lichess Tactical Exercise #10
+{ PRACTICE EXERCISE #10
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 0VJPE
 Difficulty Rating: 1450 (★★)
 Themes: crushing opening short trappedPiece
-To Move: White
+Objective: Find the forced tactical sequence! [%csl Gc3,Ga4][%cal Gc3a4] } 8. Na4 { [%csl Ga4][%cal Gc3a4] } 8... Qxa1 { [%csl Ga1][%cal Gb2a1] } 9. Qxa1 { Winning material and securing a winning position. [%csl Ga1][%cal Gd1a1] } *
 
-Objective: Find the forced tactical sequence! [%csl Gc3,Ga4][%cal Gc3a4] }
-8. Na4 { [%csl Ga4][%cal Gc3a4] } 8... Qxa1 { [%csl Ga1][%cal Gb2a1] } 9. Qxa1
-{ Winning material and securing a winning position. [%csl Ga1][%cal Gd1a1] } *
-
-
-
-[Event "Chapter 03: Basic Opening Principles - Lichess Exercise 11"]
+[Event "Basic Opening Principles - Practice 11"]
 [Site "https://lichess.org/training/0XN8l"]
 [Date "2026.10.11"]
 [Round "3.61"]
@@ -962,28 +750,23 @@ Objective: Find the forced tactical sequence! [%csl Gc3,Ga4][%cal Gc3a4] }
 [FEN "r1bq1rk1/ppp2ppp/1n2p3/4P3/1b1n4/2NB1N2/PP1B1PPP/R2Q1RK1 w - - 2 11"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "0XN8l"]
 [PuzzleRating "1674"]
 [Difficulty "★★"]
 [Themes "attraction crushing kingsideAttack opening sacrifice short"]
 
-{ Lichess Tactical Exercise #11
+{ PRACTICE EXERCISE #11
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 0XN8l
 Difficulty Rating: 1674 (★★)
 Themes: attraction crushing kingsideAttack opening sacrifice short
-To Move: White
+Objective: Find the forced tactical sequence! [%csl Gd3,Gh7][%cal Gd3h7] } 11. Bxh7+ { Forcing check! [%csl Gh7][%cal Gd3h7] } 11... Kxh7 { [%csl Gh7][%cal Gg8h7] } 12. Ng5+ { Decisive check winning overwhelming material! [%csl Gg5][%cal Gf3g5] } *
 
-Objective: Find the forced tactical sequence! [%csl Gd3,Gh7][%cal Gd3h7] }
-11. Bxh7+ { Forcing check! [%csl Gh7][%cal Gd3h7] } 11... Kxh7
-{ [%csl Gh7][%cal Gg8h7] } 12. Ng5+
-{ Decisive check winning overwhelming material! [%csl Gg5][%cal Gf3g5] } *
-
-
-
-[Event "Chapter 03: Basic Opening Principles - Lichess Exercise 12"]
+[Event "Basic Opening Principles - Practice 12"]
 [Site "https://lichess.org/training/0Xfif"]
 [Date "2026.10.11"]
 [Round "3.62"]
@@ -993,29 +776,23 @@ Objective: Find the forced tactical sequence! [%csl Gd3,Gh7][%cal Gd3h7] }
 [FEN "rnbqkbnr/1p3p1p/p1p1p1p1/3pP3/3P1P2/BP6/P1P3PP/RN1QKBNR b KQkq - 1 6"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "0Xfif"]
 [PuzzleRating "1692"]
 [Difficulty "★★"]
 [Themes "advantage exposedKing fork long opening"]
 
-{ Lichess Tactical Exercise #12
+{ PRACTICE EXERCISE #12
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 0Xfif
 Difficulty Rating: 1692 (★★)
 Themes: advantage exposedKing fork long opening
-To Move: Black
+Objective: Find the forced tactical sequence! [%csl Gf8,Ga3][%cal Gf8a3] } 6... Bxa3 { [%csl Ga3][%cal Gf8a3] } 7. Nxa3 { [%csl Ga3][%cal Gb1a3] } 7... Qa5+ { Forcing check! [%csl Ga5][%cal Gd8a5] } 8. Qd2 { [%csl Gd2][%cal Gd1d2] } 8... Qxa3 { Winning material and securing a winning position. [%csl Ga3][%cal Ga5a3] } *
 
-Objective: Find the forced tactical sequence! [%csl Gf8,Ga3][%cal Gf8a3] }
-6... Bxa3 { [%csl Ga3][%cal Gf8a3] } 7. Nxa3 { [%csl Ga3][%cal Gb1a3] } 7...
-Qa5+ { Forcing check! [%csl Ga5][%cal Gd8a5] } 8. Qd2
-{ [%csl Gd2][%cal Gd1d2] } 8... Qxa3
-{ Winning material and securing a winning position. [%csl Ga3][%cal Ga5a3] } *
-
-
-
-[Event "Chapter 03: Basic Opening Principles - Lichess Exercise 13"]
+[Event "Basic Opening Principles - Practice 13"]
 [Site "https://lichess.org/training/0YH7Q"]
 [Date "2026.10.11"]
 [Round "3.63"]
@@ -1025,29 +802,23 @@ Qa5+ { Forcing check! [%csl Ga5][%cal Gd8a5] } 8. Qd2
 [FEN "r1b2rk1/pp1p2pp/2p2n2/4b3/1q6/2NBP3/PPPQ1PPP/R1B2RK1 b - - 1 12"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "0YH7Q"]
 [PuzzleRating "1761"]
 [Difficulty "★★★"]
 [Themes "attraction crushing kingsideAttack long opening sacrifice"]
 
-{ Lichess Tactical Exercise #13
+{ PRACTICE EXERCISE #13
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 0YH7Q
 Difficulty Rating: 1761 (★★★)
 Themes: attraction crushing kingsideAttack long opening sacrifice
-To Move: Black
+Objective: Find the forced tactical sequence! [%csl Ge5,Gh2][%cal Ge5h2] } 12... Bxh2+ { Forcing check! [%csl Gh2][%cal Ge5h2] } 13. Kxh2 { [%csl Gh2][%cal Gg1h2] } 13... Qh4+ { Forcing check! [%csl Gh4][%cal Gb4h4] } 14. Kg1 { [%csl Gg1][%cal Gh2g1] } 14... Ng4 { Winning material and securing a winning position. [%csl Gg4][%cal Gf6g4] } *
 
-Objective: Find the forced tactical sequence! [%csl Ge5,Gh2][%cal Ge5h2] }
-12... Bxh2+ { Forcing check! [%csl Gh2][%cal Ge5h2] } 13. Kxh2
-{ [%csl Gh2][%cal Gg1h2] } 13... Qh4+ { Forcing check! [%csl Gh4][%cal Gb4h4] }
-14. Kg1 { [%csl Gg1][%cal Gh2g1] } 14... Ng4
-{ Winning material and securing a winning position. [%csl Gg4][%cal Gf6g4] } *
-
-
-
-[Event "Chapter 03: Basic Opening Principles - Lichess Exercise 14"]
+[Event "Basic Opening Principles - Practice 14"]
 [Site "https://lichess.org/training/05USr"]
 [Date "2026.10.11"]
 [Round "3.64"]
@@ -1057,28 +828,23 @@ Objective: Find the forced tactical sequence! [%csl Ge5,Gh2][%cal Ge5h2] }
 [FEN "r2q1rk1/p1p3pp/2pbbn2/8/3N4/8/PPPPNPPP/R1BQ1RK1 b - - 0 11"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "05USr"]
 [PuzzleRating "1805"]
 [Difficulty "★★★"]
 [Themes "advantage attraction kingsideAttack opening sacrifice short"]
 
-{ Lichess Tactical Exercise #14
+{ PRACTICE EXERCISE #14
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 05USr
 Difficulty Rating: 1805 (★★★)
 Themes: advantage attraction kingsideAttack opening sacrifice short
-To Move: Black
+Objective: Find the forced tactical sequence! [%csl Gd6,Gh2][%cal Gd6h2] } 11... Bxh2+ { Forcing check! [%csl Gh2][%cal Gd6h2] } 12. Kxh2 { [%csl Gh2][%cal Gg1h2] } 12... Ng4+ { Decisive check winning overwhelming material! [%csl Gg4][%cal Gf6g4] } *
 
-Objective: Find the forced tactical sequence! [%csl Gd6,Gh2][%cal Gd6h2] }
-11... Bxh2+ { Forcing check! [%csl Gh2][%cal Gd6h2] } 12. Kxh2
-{ [%csl Gh2][%cal Gg1h2] } 12... Ng4+
-{ Decisive check winning overwhelming material! [%csl Gg4][%cal Gf6g4] } *
-
-
-
-[Event "Chapter 03: Basic Opening Principles - Lichess Exercise 15"]
+[Event "Basic Opening Principles - Practice 15"]
 [Site "https://lichess.org/training/0aeR1"]
 [Date "2026.10.11"]
 [Round "3.65"]
@@ -1088,31 +854,23 @@ Objective: Find the forced tactical sequence! [%csl Gd6,Gh2][%cal Gd6h2] }
 [FEN "r1bqk1nr/pppp2pp/8/2b1p3/2BnPP2/8/PPP3PP/RNBQK2R w KQkq - 0 7"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "0aeR1"]
 [PuzzleRating "1942"]
 [Difficulty "★★★"]
 [Themes "advantage fork opening pin veryLong"]
 
-{ Lichess Tactical Exercise #15
+{ PRACTICE EXERCISE #15
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 0aeR1
 Difficulty Rating: 1942 (★★★)
 Themes: advantage fork opening pin veryLong
-To Move: White
+Objective: Find the forced tactical sequence! [%csl Gd1,Gh5,Rh2,Re5][%cal Gd1h5,Rh5h2,Rh5e5] } 7. Qh5+ { Forcing check! [%csl Gh5][%cal Gd1h5] } 7... g6 { [%csl Gg6][%cal Gg7g6] } 8. Qxe5+ { Forcing check! [%csl Ge5][%cal Gh5e5] } 8... Qe7 { [%csl Ge7][%cal Gd8e7] } 9. Qxh8 { [%csl Gh8][%cal Ge5h8] } 9... Qxe4+ { Forcing check! [%csl Ge4][%cal Ge7e4] } 10. Kf1 { [%csl Gf1][%cal Ge1f1] } 10... Nxc2 { [%csl Gc2][%cal Gd4c2] } 11. Qxg8+ { Decisive check winning overwhelming material! [%csl Gg8][%cal Gh8g8] } *
 
-Objective: Find the forced tactical sequence! [%csl Gd1,Gh5,Rh2,Re5][%cal Gd1h5,Rh5h2,Rh5e5] }
-7. Qh5+ { Forcing check! [%csl Gh5][%cal Gd1h5] } 7... g6
-{ [%csl Gg6][%cal Gg7g6] } 8. Qxe5+ { Forcing check! [%csl Ge5][%cal Gh5e5] }
-8... Qe7 { [%csl Ge7][%cal Gd8e7] } 9. Qxh8 { [%csl Gh8][%cal Ge5h8] } 9...
-Qxe4+ { Forcing check! [%csl Ge4][%cal Ge7e4] } 10. Kf1
-{ [%csl Gf1][%cal Ge1f1] } 10... Nxc2 { [%csl Gc2][%cal Gd4c2] } 11. Qxg8+
-{ Decisive check winning overwhelming material! [%csl Gg8][%cal Gh8g8] } *
-
-
-
-[Event "Chapter 03: Basic Opening Principles - Lichess Exercise 16"]
+[Event "Basic Opening Principles - Practice 16"]
 [Site "https://lichess.org/training/0PG0S"]
 [Date "2026.10.11"]
 [Round "3.66"]
@@ -1122,29 +880,23 @@ Qxe4+ { Forcing check! [%csl Ge4][%cal Ge7e4] } 10. Kf1
 [FEN "rnbq3r/1p1pkpQp/p3p3/8/3N4/P1n5/1PP2PPP/R3KB1R w KQ - 1 11"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "0PG0S"]
 [PuzzleRating "2013"]
 [Difficulty "★★★"]
 [Themes "crushing fork interference long opening sacrifice"]
 
-{ Lichess Tactical Exercise #16
+{ PRACTICE EXERCISE #16
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 0PG0S
 Difficulty Rating: 2013 (★★★)
 Themes: crushing fork interference long opening sacrifice
-To Move: White
+Objective: Find the forced tactical sequence! [%csl Gd4,Gf5,Re7,Rg7][%cal Gd4f5,Rf5e7,Rf5g7] } 11. Nf5+ { Forcing check! [%csl Gf5][%cal Gd4f5] } 11... exf5 { [%csl Gf5][%cal Ge6f5] } 12. Qe5+ { Forcing check! [%csl Ge5][%cal Gg7e5] } 12... Kf8 { [%csl Gf8][%cal Ge7f8] } 13. Qxh8+ { Decisive check winning overwhelming material! [%csl Gh8][%cal Ge5h8] } *
 
-Objective: Find the forced tactical sequence! [%csl Gd4,Gf5,Re7,Rg7][%cal Gd4f5,Rf5e7,Rf5g7] }
-11. Nf5+ { Forcing check! [%csl Gf5][%cal Gd4f5] } 11... exf5
-{ [%csl Gf5][%cal Ge6f5] } 12. Qe5+ { Forcing check! [%csl Ge5][%cal Gg7e5] }
-12... Kf8 { [%csl Gf8][%cal Ge7f8] } 13. Qxh8+
-{ Decisive check winning overwhelming material! [%csl Gh8][%cal Ge5h8] } *
-
-
-
-[Event "Chapter 03: Basic Opening Principles - Lichess Exercise 17"]
+[Event "Basic Opening Principles - Practice 17"]
 [Site "https://lichess.org/training/08rJ8"]
 [Date "2026.10.11"]
 [Round "3.67"]
@@ -1154,29 +906,23 @@ Objective: Find the forced tactical sequence! [%csl Gd4,Gf5,Re7,Rg7][%cal Gd4f5,
 [FEN "r1bqk2r/pn2bpQ1/1p1p2np/8/4P3/5N2/PPP1BPPP/RNB2RK1 b kq - 0 12"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "08rJ8"]
 [PuzzleRating "2147"]
 [Difficulty "★★★"]
 [Themes "advantage defensiveMove long opening trappedPiece"]
 
-{ Lichess Tactical Exercise #17
+{ PRACTICE EXERCISE #17
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 08rJ8
 Difficulty Rating: 2147 (★★★)
 Themes: advantage defensiveMove long opening trappedPiece
-To Move: Black
+Objective: Find the forced tactical sequence! [%csl Ge7,Gf6][%cal Ge7f6] } 12... Bf6 { [%csl Gf6][%cal Ge7f6] } 13. Bb5+ { Forcing check! [%csl Gb5][%cal Ge2b5] } 13... Ke7 { [%csl Ge7][%cal Ge8e7] } 14. Qxf6+ { Forcing check! [%csl Gf6][%cal Gg7f6] } 14... Kxf6 { Winning material and securing a winning position. [%csl Gf6][%cal Ge7f6] } *
 
-Objective: Find the forced tactical sequence! [%csl Ge7,Gf6][%cal Ge7f6] }
-12... Bf6 { [%csl Gf6][%cal Ge7f6] } 13. Bb5+
-{ Forcing check! [%csl Gb5][%cal Ge2b5] } 13... Ke7 { [%csl Ge7][%cal Ge8e7] }
-14. Qxf6+ { Forcing check! [%csl Gf6][%cal Gg7f6] } 14... Kxf6
-{ Winning material and securing a winning position. [%csl Gf6][%cal Ge7f6] } *
-
-
-
-[Event "Chapter 03: Basic Opening Principles - Lichess Exercise 18"]
+[Event "Basic Opening Principles - Practice 18"]
 [Site "https://lichess.org/training/01P1X"]
 [Date "2026.10.11"]
 [Round "3.68"]
@@ -1186,29 +932,23 @@ Objective: Find the forced tactical sequence! [%csl Ge7,Gf6][%cal Ge7f6] }
 [FEN "r1b2rk1/pp2ppbp/5np1/2qP4/1n2P3/P1N2N2/1P1B1PPP/R2QKB1R b KQ - 0 11"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01P1X"]
 [PuzzleRating "2215"]
 [Difficulty "★★★"]
 [Themes "advantage fork long opening sacrifice"]
 
-{ Lichess Tactical Exercise #18
+{ PRACTICE EXERCISE #18
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 01P1X
 Difficulty Rating: 2215 (★★★)
 Themes: advantage fork long opening sacrifice
-To Move: Black
+Objective: Find the forced tactical sequence! [%csl Gf6,Ge4,Rd2,Rf2][%cal Gf6e4,Re4d2,Re4f2] } 11... Nxe4 { [%csl Ge4][%cal Gf6e4] } 12. Nxe4 { [%csl Ge4][%cal Gc3e4] } 12... Nc2+ { Forcing check! [%csl Gc2][%cal Gb4c2] } 13. Qxc2 { [%csl Gc2][%cal Gd1c2] } 13... Qxc2 { Winning material and securing a winning position. [%csl Gc2][%cal Gc5c2] } *
 
-Objective: Find the forced tactical sequence! [%csl Gf6,Ge4,Rd2,Rf2][%cal Gf6e4,Re4d2,Re4f2] }
-11... Nxe4 { [%csl Ge4][%cal Gf6e4] } 12. Nxe4 { [%csl Ge4][%cal Gc3e4] } 12...
-Nc2+ { Forcing check! [%csl Gc2][%cal Gb4c2] } 13. Qxc2
-{ [%csl Gc2][%cal Gd1c2] } 13... Qxc2
-{ Winning material and securing a winning position. [%csl Gc2][%cal Gc5c2] } *
-
-
-
-[Event "Chapter 03: Basic Opening Principles - Lichess Exercise 19"]
+[Event "Basic Opening Principles - Practice 19"]
 [Site "https://lichess.org/training/0NZEa"]
 [Date "2026.10.11"]
 [Round "3.69"]
@@ -1218,29 +958,23 @@ Nc2+ { Forcing check! [%csl Gc2][%cal Gb4c2] } 13. Qxc2
 [FEN "rn3rk1/pp4pp/2pb4/3p4/3Nn1q1/2P1P3/PP1N1PB1/R1BQR1K1 b - - 5 15"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "0NZEa"]
 [PuzzleRating "2271"]
 [Difficulty "★★★"]
 [Themes "attraction crushing kingsideAttack long opening sacrifice"]
 
-{ Lichess Tactical Exercise #19
+{ PRACTICE EXERCISE #19
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 0NZEa
 Difficulty Rating: 2271 (★★★)
 Themes: attraction crushing kingsideAttack long opening sacrifice
-To Move: Black
+Objective: Find the forced tactical sequence! [%csl Gd6,Gh2][%cal Gd6h2] } 15... Bh2+ { Forcing check! [%csl Gh2][%cal Gd6h2] } 16. Kxh2 { [%csl Gh2][%cal Gg1h2] } 16... Qh4+ { Forcing check! [%csl Gh4][%cal Gg4h4] } 17. Kg1 { [%csl Gg1][%cal Gh2g1] } 17... Qxf2+ { Decisive check winning overwhelming material! [%csl Gf2][%cal Gh4f2] } *
 
-Objective: Find the forced tactical sequence! [%csl Gd6,Gh2][%cal Gd6h2] }
-15... Bh2+ { Forcing check! [%csl Gh2][%cal Gd6h2] } 16. Kxh2
-{ [%csl Gh2][%cal Gg1h2] } 16... Qh4+ { Forcing check! [%csl Gh4][%cal Gg4h4] }
-17. Kg1 { [%csl Gg1][%cal Gh2g1] } 17... Qxf2+
-{ Decisive check winning overwhelming material! [%csl Gf2][%cal Gh4f2] } *
-
-
-
-[Event "Chapter 03: Basic Opening Principles - Lichess Exercise 20"]
+[Event "Basic Opening Principles - Practice 20"]
 [Site "https://lichess.org/training/01lBC"]
 [Date "2026.10.11"]
 [Round "3.70"]
@@ -1250,30 +984,23 @@ Objective: Find the forced tactical sequence! [%csl Gd6,Gh2][%cal Gd6h2] }
 [FEN "r1b1kb1r/ppNp1ppp/2n4n/4P3/8/6B1/PqP1PPPP/R2QKBNR b KQkq - 0 7"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01lBC"]
 [PuzzleRating "2400"]
 [Difficulty "★★★"]
 [Themes "advantage deflection fork opening sacrifice veryLong"]
 
-{ Lichess Tactical Exercise #20
+{ PRACTICE EXERCISE #20
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 01lBC
 Difficulty Rating: 2400 (★★★)
 Themes: advantage deflection fork opening sacrifice veryLong
-To Move: Black
+Objective: Find the forced tactical sequence! [%csl Ge8,Gd8,Rc7,Rd7][%cal Ge8d8,Rd8c7,Rd8d7] } 7... Kd8 { [%csl Gd8][%cal Ge8d8] } 8. Nd5 { [%csl Gd5][%cal Gc7d5] } 8... Bb4+ { Forcing check! [%csl Gb4][%cal Gf8b4] } 9. Nxb4 { [%csl Gb4][%cal Gd5b4] } 9... Qc3+ { Forcing check! [%csl Gc3][%cal Gb2c3] } 10. Qd2 { [%csl Gd2][%cal Gd1d2] } 10... Qxa1+ { Decisive check winning overwhelming material! [%csl Ga1][%cal Gc3a1] } *
 
-Objective: Find the forced tactical sequence! [%csl Ge8,Gd8,Rc7,Rd7][%cal Ge8d8,Rd8c7,Rd8d7] }
-7... Kd8 { [%csl Gd8][%cal Ge8d8] } 8. Nd5 { [%csl Gd5][%cal Gc7d5] } 8... Bb4+
-{ Forcing check! [%csl Gb4][%cal Gf8b4] } 9. Nxb4 { [%csl Gb4][%cal Gd5b4] }
-9... Qc3+ { Forcing check! [%csl Gc3][%cal Gb2c3] } 10. Qd2
-{ [%csl Gd2][%cal Gd1d2] } 10... Qxa1+
-{ Decisive check winning overwhelming material! [%csl Ga1][%cal Gc3a1] } *
-
-
-
-[Event "Chapter 03: Basic Opening Principles - Lichess Exercise 21"]
+[Event "Basic Opening Principles - Practice 21"]
 [Site "https://lichess.org/training/1ESFL"]
 [Date "2026.10.11"]
 [Round "3.71"]
@@ -1283,27 +1010,23 @@ Objective: Find the forced tactical sequence! [%csl Ge8,Gd8,Rc7,Rd7][%cal Ge8d8,
 [FEN "rn1q1bnr/pp2pkp1/2p1b2p/8/2B2P2/8/PPPP2PP/R1BQK1NR w KQ - 2 8"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "1ESFL"]
 [PuzzleRating "2554"]
 [Difficulty "★★★"]
 [Themes "advantage opening pin sacrifice short"]
 
-{ Lichess Tactical Exercise #21
+{ PRACTICE EXERCISE #21
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 1ESFL
 Difficulty Rating: 2554 (★★★)
 Themes: advantage opening pin sacrifice short
-To Move: White
+Objective: Find the forced tactical sequence! [%csl Gf4,Gf5][%cal Gf4f5] } 8. f5 { [%csl Gf5][%cal Gf4f5] } 8... Bxc4 { [%csl Gc4][%cal Ge6c4] } 9. Qh5+ { Decisive check winning overwhelming material! [%csl Gh5][%cal Gd1h5] } *
 
-Objective: Find the forced tactical sequence! [%csl Gf4,Gf5][%cal Gf4f5] }
-8. f5 { [%csl Gf5][%cal Gf4f5] } 8... Bxc4 { [%csl Gc4][%cal Ge6c4] } 9. Qh5+
-{ Decisive check winning overwhelming material! [%csl Gh5][%cal Gd1h5] } *
-
-
-
-[Event "Chapter 03: Basic Opening Principles - Lichess Exercise 22"]
+[Event "Basic Opening Principles - Practice 22"]
 [Site "https://lichess.org/training/04TFa"]
 [Date "2026.10.11"]
 [Round "3.72"]
@@ -1313,30 +1036,23 @@ Objective: Find the forced tactical sequence! [%csl Gf4,Gf5][%cal Gf4f5] }
 [FEN "rn2kb1r/pp3ppp/2p2n2/4p3/8/1B1P1Q1b/PPP2PqP/RNB1K1NR w KQkq - 2 8"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "04TFa"]
 [PuzzleRating "2672"]
 [Difficulty "★★★"]
 [Themes "advantage opening sacrifice veryLong"]
 
-{ Lichess Tactical Exercise #22
+{ PRACTICE EXERCISE #22
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 04TFa
 Difficulty Rating: 2672 (★★★)
 Themes: advantage opening sacrifice veryLong
-To Move: White
+Objective: Find the forced tactical sequence! [%csl Gf3,Gh3][%cal Gf3h3] } 8. Qxh3 { [%csl Gh3][%cal Gf3h3] } 8... Qxh1 { [%csl Gh1][%cal Gg2h1] } 9. Qc8+ { Forcing check! [%csl Gc8][%cal Gh3c8] } 9... Ke7 { [%csl Ge7][%cal Ge8e7] } 10. Kf1 { [%csl Gf1][%cal Ge1f1] } 10... Nbd7 { [%csl Gd7][%cal Gb8d7] } 11. Qxa8 { Winning material and securing a winning position. [%csl Ga8][%cal Gc8a8] } *
 
-Objective: Find the forced tactical sequence! [%csl Gf3,Gh3][%cal Gf3h3] }
-8. Qxh3 { [%csl Gh3][%cal Gf3h3] } 8... Qxh1 { [%csl Gh1][%cal Gg2h1] } 9. Qc8+
-{ Forcing check! [%csl Gc8][%cal Gh3c8] } 9... Ke7 { [%csl Ge7][%cal Ge8e7] }
-10. Kf1 { [%csl Gf1][%cal Ge1f1] } 10... Nbd7 { [%csl Gd7][%cal Gb8d7] } 11.
-Qxa8
-{ Winning material and securing a winning position. [%csl Ga8][%cal Gc8a8] } *
-
-
-
-[Event "Chapter 03: Basic Opening Principles - Lichess Exercise 23"]
+[Event "Basic Opening Principles - Practice 23"]
 [Site "https://lichess.org/training/0axmS"]
 [Date "2026.10.11"]
 [Round "3.73"]
@@ -1346,30 +1062,23 @@ Qxa8
 [FEN "2kr1bnr/1pp1pppp/p7/8/1q1nNP1P/4B3/PPP1BP2/R2QK2R w KQ - 2 12"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "0axmS"]
 [PuzzleRating "2673"]
 [Difficulty "★★★"]
 [Themes "advantage defensiveMove fork opening sacrifice veryLong"]
 
-{ Lichess Tactical Exercise #23
+{ PRACTICE EXERCISE #23
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 0axmS
 Difficulty Rating: 2673 (★★★)
 Themes: advantage defensiveMove fork opening sacrifice veryLong
-To Move: White
+Objective: Find the forced tactical sequence! [%csl Gc2,Gc3,Rb4,Rd4][%cal Gc2c3,Rc3b4,Rc3d4] } 12. c3 { [%csl Gc3][%cal Gc2c3] } 12... Nf3+ { Forcing check! [%csl Gf3][%cal Gd4f3] } 13. Bxf3 { [%csl Gf3][%cal Ge2f3] } 13... Rxd1+ { Forcing check! [%csl Gd1][%cal Gd8d1] } 14. Rxd1 { [%csl Gd1][%cal Ga1d1] } 14... Qxb2 { [%csl Gb2][%cal Gb4b2] } 15. Nc5 { Winning material and securing a winning position. [%csl Gc5][%cal Ge4c5] } *
 
-Objective: Find the forced tactical sequence! [%csl Gc2,Gc3,Rb4,Rd4][%cal Gc2c3,Rc3b4,Rc3d4] }
-12. c3 { [%csl Gc3][%cal Gc2c3] } 12... Nf3+
-{ Forcing check! [%csl Gf3][%cal Gd4f3] } 13. Bxf3 { [%csl Gf3][%cal Ge2f3] }
-13... Rxd1+ { Forcing check! [%csl Gd1][%cal Gd8d1] } 14. Rxd1
-{ [%csl Gd1][%cal Ga1d1] } 14... Qxb2 { [%csl Gb2][%cal Gb4b2] } 15. Nc5
-{ Winning material and securing a winning position. [%csl Gc5][%cal Ge4c5] } *
-
-
-
-[Event "Chapter 03: Basic Opening Principles - Lichess Exercise 24"]
+[Event "Basic Opening Principles - Practice 24"]
 [Site "https://lichess.org/training/1PMwO"]
 [Date "2026.10.11"]
 [Round "3.74"]
@@ -1379,24 +1088,19 @@ Objective: Find the forced tactical sequence! [%csl Gc2,Gc3,Rb4,Rd4][%cal Gc2c3,
 [FEN "rnbq1rk1/pppnbppp/8/4N3/2B5/2P5/P4PPP/RNBQR1K1 w - - 1 11"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "3"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "1PMwO"]
 [PuzzleRating "2709"]
 [Difficulty "★★★"]
 [Themes "advantage opening pin sacrifice short"]
 
-{ Lichess Tactical Exercise #24
+{ PRACTICE EXERCISE #24
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 1PMwO
 Difficulty Rating: 2709 (★★★)
 Themes: advantage opening pin sacrifice short
-To Move: White
-
-Objective: Find the forced tactical sequence! [%csl Ge5,Gf7][%cal Ge5f7] }
-11. Nxf7 { [%csl Gf7][%cal Ge5f7] } 11... Rxf7 { [%csl Gf7][%cal Gf8f7] } 12.
-Qb3
-{ Winning material and securing a winning position. [%csl Gb3][%cal Gd1b3] } *
-
-
+Objective: Find the forced tactical sequence! [%csl Ge5,Gf7][%cal Ge5f7] } 11. Nxf7 { [%csl Gf7][%cal Ge5f7] } 11... Rxf7 { [%csl Gf7][%cal Gf8f7] } 12. Qb3 { Winning material and securing a winning position. [%csl Gb3][%cal Gd1b3] } *
 
