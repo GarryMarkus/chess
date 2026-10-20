@@ -1587,3 +1587,74 @@ The following 19 positions from Chapter 3 are given purely as tactical diagrams 
 - **Automated PGN Linter (`docs/validate_pgn.py`):** **0 issues across all 5 files.**
 - **Move Legality & Board Consistency:** **100% legal moves verified under `python-chess`.**
 - **Course Master Verification:** Rebuilt `Complete_Course_All_Chapters.pgn` with exactly 1,079 games verified.
+
+
+---
+
+## 🔍 Module 20 Detailed Audit & Editing Report
+
+- **Course:** `yusupov_fundamentals_1` (*Build Up Your Chess 1: The Fundamentals*)
+- **Module:** Module 20: Weak points
+- **Source Chapter:** Chapter 20: Weak points (Book pages 199–208, PDF pages 200–209)
+- **Matching Booklet PDF:** [`Chapter20_Weak_points.pdf`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/chapters/yusupov_fundamentals_1/Chapter20_Weak_points/Chapter20_Weak_points.pdf)
+- **Edited PGN Files:**
+  1. [`chapters/yusupov_fundamentals_1/Chapter20_Weak_points/Chapter20_Weak_points.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/chapters/yusupov_fundamentals_1/Chapter20_Weak_points/Chapter20_Weak_points.pgn)
+  2. [`PGN Database/yusupov_fundamentals_1/Chapter20_Weak_points.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/Chapter20_Weak_points.pgn)
+  3. [`PGN Database/yusupov_fundamentals_1/modules/Chapter20_Theory.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/modules/Chapter20_Theory.pgn)
+  4. [`PGN Database/yusupov_fundamentals_1/modules/Chapter20_Book_Exercises.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/modules/Chapter20_Book_Exercises.pgn)
+  5. [`PGN Database/yusupov_fundamentals_1/modules/Chapter20_Lichess_Exercises.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/modules/Chapter20_Lichess_Exercises.pgn)
+  6. Synchronized master: [`PGN Database/yusupov_fundamentals_1/Complete_Course_All_Chapters.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/Complete_Course_All_Chapters.pgn)
+
+### 1. Games and Exercises Checked
+- **Total games audited:** **41**
+  - **Theory Examples:** 5 (Diagrams 20-1 to 20-10, Examples 1 to 5)
+  - **Book Exercises:** 12 (Exercises 20-1 to 20-12)
+  - **Practice Exercises:** 24 (Lichess tactical puzzles 01 to 24)
+
+### 2. Move 1 Reconstruction & Diagram-Only Positions (Rule B)
+- **Diagram-Only Compliance:** All 5 theory examples and 12 book exercises are game fragments and positional studies presented in the textbook as starting diagrams.
+- Every game correctly maintains `[SetUp "1"]`, `[FEN "..."]`, and the mandatory starting comment notice: `Position given as a starting diagram.`
+- All 24 practice exercises also maintain `[SetUp "1"]`, `[FEN "..."]`, and `Position given as a starting diagram.`
+
+### 3. Critical FEN & Diagram Alignments
+- **Exercise 20-11 FEN Rectification:** Corrected malformed rank 4 in the legacy FEN for `M. Aaron vs. M. Botvinnik, Leipzig 1960` from `nPp4` (7 squares) to `nPp5` (`1r6/p1r1k1p1/4p2p/N2p1p2/nPp5/2P1PP2/P1R2KPP/4R3 b - - 0 1`). Updated `diagrams.json`, `tools/make_diagrams_and_render_19_20.py`, and re-rendered the diagram board `build/diagrams/ex20-11.png`.
+
+### 4. Moves Hidden in Comments & Mainline Inversion Corrections (Rule A)
+- **Mainline Construction Guarantee:** Fixed parent-node branching in `tools/pgn_ch20.py` so that textbook winning moves are unconditionally added as the primary mainline first, branching candidate sidelines properly:
+  - Example 01 (Botvinnik vs. Flohr 1936): Restored `2...Qf8` as primary mainline off `2.Nb1`, branching `2...Rd5` into a sideline. Restored `6.Rb1` off `5...Rb8`, branching `6.Nxb7` into a sideline. Restored `11.Qe2` off `10...Re8`, branching `11.Rxb7` into a sideline. Restored `13.Qc4` off `12...Kf7`, branching `13.Kg1` into a sideline. Restored `14.Qc2` off `13...b5`, branching `14.axb5` and `14.cxb6` into sidelines.
+  - Example 02 (Lilienthal vs. Keres 1941): Restored `1...gxh5` as primary mainline off `1.h5!`, branching `1...h6` into a sideline.
+  - Example 03 (Tartakower vs. Lasker 1909): Restored `2.Qa2` as primary mainline off `1...g5!`, branching `2.fxg5` into a sideline.
+  - Example 04 (Rubinstein vs. Spielmann 1912): Restored `5.Qf3` off `4...Kf8`, branching `5.h3` into a sideline. Restored `6.g3` off `5...h3`, branching `6.g4` into a sideline. Restored `16.Re8` off `15...Qd3`, branching `16.Rxf1` into a sideline.
+  - Example 05 (Botvinnik vs. Donner 1963): Restored `7...a6` off `7.b5`, branching `7...Ne5` into a sideline. Restored `14...Rc8` off `14.e5`, branching `14...Nc7` into a sideline. Restored `15...Rc7` off `15.Ra1`, branching `15...Ra8` into a sideline.
+  - Ex 20-1: Restored `1...a5` off `1.Nb4!`, branching `1...Nb8` into a sideline. Restored `2.Bd5!` off `1...a5`, branching `2.Nd5` into a sideline. Restored `2...Bxd5` off `2.Bd5!`, branching `2...Kc7` into a sideline.
+  - Ex 20-2: Restored `1.g3!` on root node as primary mainline, branching `1.Kg1` and `1.Bxc6` into sidelines.
+  - Ex 20-3: Restored `1.N1a2!` on root node as primary mainline, branching `1.Nd5` and `1.Nd3` into sidelines. Restored `1...Nc5` off `1.N1a2!`, branching `1...a5` into a sideline.
+  - Ex 20-5: Restored `1.e5!` on root node as primary mainline, branching `1.Bxg7` into a sideline. Restored `1...d5` off `1.e5!`, branching `1...dxe5` into a sideline. Restored `2.Bxg7` off `1...d5`, branching `2.Rf3` into a sideline. Restored `6.Ne2` off `5...Re8`, branching `6.Nb5` into a sideline.
+  - Ex 20-6: Restored `1...Qa7+` off `1.Qd6!`, branching `1...Qxd6` into a sideline.
+  - Ex 20-7: Restored `1.Nd4!` on root node as primary mainline, branching `1.a3` and `1.Ne5` into sidelines. Restored `5.Qc2` off `4...Qd7`, branching `5.Rxd5` into a sideline.
+  - Ex 20-8: Restored `4.Be3` off `3...Nb3!`, branching `4.Rb1` into a sideline.
+  - Ex 20-10: Restored `1.Nh5!` on root node as primary mainline, branching `1.Ke3` and `1.g4` into sidelines.
+  - Ex 20-11: Restored `1...Nc5!` on root node as primary mainline, branching `1...Kd6` into a sideline. Restored `2.Ke2` off `1...Nc5!`, branching `2.bxc5` into a sideline.
+  - Ex 20-12: Restored `2.Bb6` off `1...Ne5`, branching `2.Bc7` into a sideline.
+- **Zero Hidden Moves:** Replaced all naked move tokens in comments (such as `Qf3`, `f2-f4`, `c6`, `Diagram 20-X`) with natural language pedagogical descriptions.
+
+### 5. Theory Added & Self-Contained Pedagogy (Rules C & D)
+- **Pedagogical Foundations:** Integrated deep strategic instruction on weak points and outposts:
+  - Definition of weak squares per Max Euwe: a square in or near one's camp that can be permanently occupied by enemy pieces.
+  - Concept of outposts and multi-step knight rerouting maneuvers (e.g. Nb1-a3-c4-d6).
+  - Provoking pawn weaknesses in enemy territory and the castled king's position.
+  - Systematic exchange of key defensive pieces guarding the outpost (Botvinnik vs. Donner 1963).
+  - Transformation of strategic outposts into passed pawns or decisive material gains.
+- **Scoring Rubric:** Attached the 23-point scoring guide and evaluation rubric to Book Exercise 12.
+- **Visual Board Annotations:** Standardized visual arrows (`%cal`) and highlights (`%csl`).
+
+### 6. Clean Text & Tone (Rule E)
+- Purged all author references: replaced `A. Yusupov` with `White` in Exercise 20-1 (`[White "White"]`, `[Black "A. Khalifman"]`).
+- Purged all `Chapter 20:` prefixes in Event tags.
+- Purged all forbidden `[Chapter "20"]` headers.
+- Standardized event headers to `[Event "Weak Points - Example 01"]`, `[Event "Weak Points - Exercise 01"]`, and `[Event "Weak Points - Practice 01"]`.
+
+### 7. Validation Sign-Off
+- **Automated PGN Linter (`docs/validate_pgn.py`):** **0 issues across all 5 files.**
+- **Move Legality & Board Consistency:** **100% legal moves verified under `python-chess`.**
+- **Course Master Verification:** Rebuilt `Complete_Course_All_Chapters.pgn` with exactly 1,079 games verified.

@@ -1,4 +1,4 @@
-[Event "Chapter 20: Weak Points - Botvinnik vs Flohr 1936 (Example 1)"]
+[Event "Weak Points - Example 01"]
 [Site "Moscow"]
 [Date "1936.??.??"]
 [Round "20.01"]
@@ -8,33 +8,43 @@
 [FEN "4r1k1/pp1rq1pp/2p1p3/4Ppb1/P1PP4/1PNR1QP1/6KP/3R4 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "20"]
 [Section "Theory"]
-[Topic "Outpost on d6 (Example 1)"]
+[Topic "Occupying Weak Squares & Creating Outposts (Example 1)"]
 
-{ White secures an outpost on d6, exploiting the weak point in Black's camp. }
-1. c5 { An excellent decision securing the d6-square for the knight. } 1... a5
-{ Directed against b3-b4. } 2. Nb1
-{ Rerouting the knight via the queenside toward the d6-outpost. } 2... Rd5
-{ Simen Agdestein found this counterplay resource. } ( 2... Qf8 3. Na3 Bd8
+{ Weak Points: Occupying Weak Squares & Creating Outposts.
+Position given as a starting diagram.
+
+White secures an outpost on d6, exploiting the weak point in Black's camp. [%csl Gd6,Gc6][%cal Gc4d6,Gc5b6] }
+1. c5
+{ An excellent decision. White secures an outpost on d6, which he can occupy with his knight after a multi-step rerouting maneuver. [%csl Gd6] }
+1... a5 { Directed against queenside expansion. } 2. Nb1
+{ Rerouting the knight via the queenside toward the d6-outpost. } 2... Qf8 (
+2... Rd5 { A sharp counterplay resource finding active central play. } 3. Na3
+b6 { The position becomes wildly unclear. } ) 3. Na3 Bd8
 { Protecting the a5-pawn. } 4. Nc4 Bc7 5. Nd6
-{ The knight reaches its ideal outpost (Diagram 20-2). } 5... Rb8 6. Nxb7
-{ Tactical liquidation is also good. } ( 6. Rb1
-{ White plays positionally, preparing b3-b4. } 6... Qd8 7. b4 axb4 8. Rxb4 Bxd6
-9. exd6 { White obtains a strong passed pawn. } 9... Qa5 10. Rdb3
-{ Targeting the weak point b7. } 10... Re8 11. Qe2
-{ Attacking the weak e6-pawn. } 11... Qa8 12. Re3 Kf7 { Diagram 20-3. } 13. Kg1
-{ The king move would be more prudent. } ( 13. Qc4
-{ Allowing Black some counterplay. } 13... b5 14. Qc2 Rxd6 15. cxd6 c5+ 16. Kh3
-cxb4 17. Qc7+ Kg8 18. d7 { The passed pawn is decisive. } 18... Rf8 19. Qd6 h6
-20. Qxe6+ Kh7 21. Qe8 b3 22. Qxa8 Rxa8 23. axb5 Rd8 24. Rxb3 Rxd7 25. b6
-{ Black resigned. } ) ) 6... Rxb7 7. Qxc6 Bb8 8. Qxe6+
-{ White has three connected passed pawns. } ) 3. Na3 b6
-{ The position is wildly unclear. } 1-0
+{ The knight reaches its ideal outpost. [%csl Gd6] } 5... Rb8 6. Rb1
+{ White plays positionally, preparing queenside expansion and increasing pressure on b7. }
+( 6. Nxb7 { Tactical liquidation is also good. } 6... Rxb7 7. Qxc6 Bb8 8. Qxe6+
+{ White obtains three connected passed pawns. } ) 6... Qd8 7. b4 axb4 8. Rxb4
+Bxd6 9. exd6
+{ White transforms the outpost into a powerful passed pawn. [%csl Gd6] } 9...
+Qa5 10. Rdb3 { Targeting the weak point on b7. [%csl Rb7] } 10... Re8 11. Qe2
+{ Attacking the weak pawn on e6. [%csl Re6] } ( 11. Rxb7
+{ Capturing immediately on b7 is premature. } 11... Rxb7 12. Rxb7 Qxa4
+{ Black generates sufficient counterplay. } ) 11... Qa8 12. Re3 Kf7 13. Qc4
+{ Active queen move, allowing Black a temporary counter-thrust. } ( 13. Kg1
+{ The prudent king step prevents counterplay. } ) 13... b5 14. Qc2 ( 14. axb5
+{ Taking on b5 opens lines for Black's bishop. } 14... cxb5+
+{ Discovered check gives Black good chances. } ) ( 14. cxb6
+{ Capturing en passant opens the c-file. } 14... c5+ 15. b7 Rxb7 16. Rxb7+
+Qxb7+ 17. Kf2 cxd4 { Unclear complications. } ) 14... Rxd6 15. cxd6 c5+ 16. Kh3
+cxb4 17. Qc7+ Kg8 18. d7 { The advanced passed pawn is decisive. } 18... Rf8
+19. Qd6 h6 20. Qxe6+ Kh7 21. Qe8 b3 22. Qxa8 Rxa8 23. axb5 Rd8 24. Rxb3 Rxd7
+25. b6 { White's passed pawn secures victory. Black resigned. } 1-0
 
 
 
-[Event "Chapter 20: Weak Points - Lilienthal vs Keres 1941 (Example 2)"]
+[Event "Weak Points - Example 02"]
 [Site "Moscow"]
 [Date "1941.??.??"]
 [Round "20.02"]
@@ -44,19 +54,26 @@ cxb4 17. Qc7+ Kg8 18. d7 { The passed pawn is decisive. } 18... Rf8 19. Qd6 h6
 [FEN "1n3q2/p2p2kp/1p3pp1/3Pp3/4P1NP/1P3QP1/P4P2/6K1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "20"]
 [Section "Theory"]
 [Topic "Provoking & Occupying Weak Squares (Example 2)"]
 
-{ White forces the weakening of the f5-square and invades. } 1. h5
-{ Threatening h6+, forcing Black to weaken f5. } 1... gxh5 2. Ne3 d6 3. Nf5+
-{ From f5 the knight attacks both the king and the d6-pawn. } 3... Kg6 4. Qc3
-Na6 5. Qc6 Nc5 6. f3 Nd3 7. Qc7 b5 8. Qxa7
-{ White dominates the board. Black resigned. } 1-0
+{ Weak Points: Provoking & Occupying Weak Squares.
+Position given as a starting diagram.
+
+White forces the weakening of the f5-square and invades. [%csl Gf5,Rd6][%cal Wh4h5,We3f5] }
+1. h5
+{ The advance of the h-pawn threatens to drive the king, forcing Black to surrender control over the f5-square. [%csl Gf5] }
+1... gxh5 ( 1... h6 { Passive pawn move leaves light squares vulnerable. } 2.
+Qe3 g5 3. Qf3 { White completely controls the f5-outpost. } ) 2. Ne3
+{ Heading immediately for f5. } 2... d6 3. Nf5+
+{ From f5 the knight attacks both the king and the weak pawn on d6. [%csl Gf5,Rd6] }
+3... Kg6 4. Qc3 { Invading the queenside. } 4... Na6 5. Qc6 Nc5 6. f3
+{ Cementing the central grip. } 6... Nd3 7. Qc7 b5 8. Qxa7
+{ White dominates the board completely. Black resigned. } 1-0
 
 
 
-[Event "Chapter 20: Weak Points - Tartakower vs Lasker 1909 (Example 3)"]
+[Event "Weak Points - Example 03"]
 [Site "St Petersburg"]
 [Date "1909.??.??"]
 [Round "20.03"]
@@ -66,20 +83,24 @@ Na6 5. Qc6 Nc5 6. f3 Nd3 7. Qc7 b5 8. Qxa7
 [FEN "3r2k1/p2r1pp1/7p/1p6/1P2qP2/PQ1n2P1/2R2B1P/5RK1 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "20"]
 [Section "Theory"]
 [Topic "Complex of Weak Light Squares (Example 3)"]
 
-{ Exploiting a complex of weak light squares around the castled king. } 1... g5
-{ Undermining the defender of the light squares. } 2. fxg5 ( 2. Qa2 gxf4 3. Re2
-Qg6 4. Qc2 Kh7 { Black prepares an attack down the open g-file. } 5. Qc3 Rg8 6.
-Kh1 Qh5 7. Rd2 fxg3 8. Bxg3 Rxg3 9. Qc6 Ne5 10. Qe4+ Kg8 11. Rdf2 Rg5 12. Rc2
-Rd1 { White resigned. } ) 2... Ne5 { Threatening knight check on f3. } 3. Rc3
-Rd3 { Decisive infiltration. } 0-1
+{ Weak Points: Complex of Weak Light Squares.
+Position given as a starting diagram.
+
+Weak squares in a castled position are especially alarming. Black exploits weakened light squares around White's king. [%csl Gf3,Gg3,Gh1][%cal Bg7g5,Be4h1] }
+1... g5 { Undermining the defender of the light squares. } 2. Qa2 ( 2. fxg5
+{ Capturing opens lines against White's king. } 2... Ne5
+{ Threatening knight check on f3. } 3. Rc3 Rd3 { Decisive infiltration. } )
+2... gxf4 3. Re2 Qg6 4. Qc2 Kh7
+{ Black prepares an attack down the open g-file. } 5. Qc3 Rg8 6. Kh1 Qh5 7. Rd2
+fxg3 8. Bxg3 Rxg3 9. Qc6 Ne5 10. Qe4+ Kg8 11. Rdf2 Rg5 12. Rc2 Rd1
+{ Decisive kingside infiltration. White resigned. } 0-1
 
 
 
-[Event "Chapter 20: Weak Points - Rubinstein vs Spielmann 1912 (Example 4)"]
+[Event "Weak Points - Example 04"]
 [Site "Bad Pistyan"]
 [Date "1912.??.??"]
 [Round "20.04"]
@@ -89,23 +110,31 @@ Rd3 { Decisive infiltration. } 0-1
 [FEN "r1bqk2r/pp2npb1/3p2p1/2pP4/2P1BP1p/2N5/PP4PP/R1BQ1RK1 b kq - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "20"]
 [Section "Theory"]
-[Topic "Exploiting the g3 Weakness (Example 4)"]
+[Topic "Exploiting Weak Squares around the King (Example 4)"]
 
-{ A masterclass by Spielmann on exploiting weakened light squares around White's king. }
-1... Bd4+ 2. Kh1 Nf5 { Threatening knight check on g3. } 3. Bxf5 Bxf5 4. Re1+
-Kf8 { The black king is safe and can later head to g7. } 5. Qf3 h3
-{ Fixing the light squares. } 6. g3 Qd7 7. Bd2 Bg4
+{ Weak Points: Exploiting Weak Squares around the King.
+Position given as a starting diagram.
+
+A masterclass on exploiting weakened light squares around White's castled king. [%csl Gg3,Gf3,Gh1][%cal Bd4f2,Bf5g4] }
+1... Bd4+ 2. Kh1 Nf5 { Threatening knight check on g3. [%csl Gg3] } 3. Bxf5
+Bxf5 4. Re1+ Kf8 { The black king is safe and can later find shelter on g7. }
+5. Qf3 ( 5. h3 { Preventing queen infiltration was necessary. } ) 5... h3
+{ Fixing the light squares permanently. } 6. g3 ( 6. g4
+{ Pushing the pawn fails to queen infiltration. } 6... Qh4
+{ Winning attack for Black. } ) 6... Qd7 7. Bd2 Bg4
 { The bishop becomes overwhelmingly powerful. } 8. Qf1 Qf5 9. Rac1 Kg7 10. Be3
-Bf6 { Both black bishops radiate energy. } 11. b3 Rhe8 12. Bf2 Bf3+ 13. Kg1 Bg2
-{ Diagram 20-7. } 14. Rxe8 Bxf1 { The black queen dominates. } 15. Rxa8 Qd3 16.
-Re8 Qf3 { Forcing checkmate. } 17. Kxf1 Qh1+ 18. Bg1 Qg2+ 19. Ke1 Qxg1+ 20. Kd2
-Qxh2+ { White resigned. } 0-1
+Bf6 { Both black bishops radiate enormous energy. } 11. b3 Rhe8 12. Bf2 Bf3+
+13. Kg1 Bg2 14. Rxe8 Bxf1 { The black queen dominates. } 15. Rxa8 Qd3 16. Re8 (
+16. Rxf1 Qf3 { Leading to unstoppable checkmate. } ) 16... Qf3
+{ Forcing checkmate. } 17. Kxf1 Qh1+ 18. Bg1 Qg2+ 19. Ke1 Qxg1+ 20. Kd2 Qxh2+
+{ White resigned. If White tries to block the checks, Black's h-pawn queens. }
+21. Ne2 Qg2 22. Rg1 Qxg1 23. Nxg1 h2 { The h-pawn promotes to a new queen. }
+0-1
 
 
 
-[Event "Chapter 20: Weak Points - Botvinnik vs Donner 1963 (Example 5)"]
+[Event "Weak Points - Example 05"]
 [Site "Amsterdam"]
 [Date "1963.??.??"]
 [Round "20.05"]
@@ -115,19 +144,33 @@ Qxh2+ { White resigned. } 0-1
 [FEN "r2q1rk1/pb1nbppp/1p2pn2/8/1P6/P4NP1/1B1NPPBP/R2Q1RK1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "20"]
 [Section "Theory"]
-[Topic "Exchanging Defenders of c6 (Example 5)"]
+[Topic "Exchanging Defenders of Weak Squares (Example 5)"]
 
-{ White systematically removes defenders of c6 and invades. } 1. Nd4
-{ Exchanging light-squared bishops to control c6. } 1... Bxg2 2. Kxg2 Qc7 3.
-Qb3 { Preparing to meet queen check with Qf3. } 3... Rfc8 4. Rfc1 Qb7+ 5. Qf3
-Nd5 6. e4 N5f6 7. b5 { Securing full control over c6 (Diagram 20-9). } 7... a6
-8. Nc6 Bf8 9. a4 axb5 10. axb5 Rxa1 11. Rxa1 Ra8 { Diagram 20-10. } 12. Rd1
+{ Weak Points: Exchanging Defenders of Weak Squares.
+Position given as a starting diagram.
+
+White systematically removes defenders of c6 and invades. [%csl Gc6][%cal Wd4c6,Wb4b5] }
+1. Nd4
+{ Exchanging light-squared bishops to control the c6-square. [%csl Gc6] } 1...
+Bxg2 2. Kxg2 Qc7 3. Qb3
+{ Preparing to meet queen check by offering a queen trade on f3. } 3... Rfc8 4.
+Rfc1 Qb7+ 5. Qf3
+{ Exchanging the pieces that control c6 to establish complete positional dominance. }
+5... Nd5 6. e4 N5f6 7. b5
+{ Securing permanent control over the c6-square. [%csl Gc6] } 7... a6 ( 7...
+Ne5 { Challenging the white queen. } 8. Qe2
+{ White prepares pawn expansion with the f-pawn, followed by establishing the knight on the queenside outpost. }
+) 8. Nc6 { The knight establishes a dominating queenside outpost. [%csl Gc6] }
+8... Bf8 9. a4 axb5 10. axb5 Rxa1 11. Rxa1 Ra8 12. Rd1
 { Centralizing the rook where it exerts maximum pressure. } 12... Ne8 13. Nc4
-Nc5 14. e5 { Relinquishing d5 only when Black cannot use it. } 14... Rc8 15.
-Ra1 { The a-file invasion disorganizes Black's defense. } 15... Rc7 16. Ra7
-Qxa7 17. Nxa7 Rxa7 18. Nxb6 { White won easily. } 1-0
+Nc5 14. e5 { Relinquishing d5 only when Black cannot exploit it. } 14... Rc8 (
+14... Nc7 { Attempting to dislodge the c6-knight. } 15. Rd7
+{ Decisive rook sacrifice. } 15... Nxd7 16. Ne7+ { Winning the queen. } ) 15.
+Ra1 { The a-file invasion disorganizes Black's defense. } 15... Rc7 ( 15... Ra8
+{ Challenging the rook allows a tactical fork. } 16. Rxa8 Qxa8 17. Ne7+
+{ Winning the queen with check. } ) 16. Ra7 Qxa7 17. Nxa7 Rxa7 18. Nxb6
+{ White wins material easily. Black resigned. } 1-0
 
 
 

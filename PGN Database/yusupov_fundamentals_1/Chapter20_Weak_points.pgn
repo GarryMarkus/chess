@@ -1,4 +1,4 @@
-[Event "Chapter 20: Weak Points - Botvinnik vs Flohr 1936 (Example 1)"]
+[Event "Weak Points - Example 01"]
 [Site "Moscow"]
 [Date "1936.??.??"]
 [Round "20.01"]
@@ -8,33 +8,43 @@
 [FEN "4r1k1/pp1rq1pp/2p1p3/4Ppb1/P1PP4/1PNR1QP1/6KP/3R4 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "20"]
 [Section "Theory"]
-[Topic "Outpost on d6 (Example 1)"]
+[Topic "Occupying Weak Squares & Creating Outposts (Example 1)"]
 
-{ White secures an outpost on d6, exploiting the weak point in Black's camp. }
-1. c5 { An excellent decision securing the d6-square for the knight. } 1... a5
-{ Directed against b3-b4. } 2. Nb1
-{ Rerouting the knight via the queenside toward the d6-outpost. } 2... Rd5
-{ Simen Agdestein found this counterplay resource. } ( 2... Qf8 3. Na3 Bd8
+{ Weak Points: Occupying Weak Squares & Creating Outposts.
+Position given as a starting diagram.
+
+White secures an outpost on d6, exploiting the weak point in Black's camp. [%csl Gd6,Gc6][%cal Gc4d6,Gc5b6] }
+1. c5
+{ An excellent decision. White secures an outpost on d6, which he can occupy with his knight after a multi-step rerouting maneuver. [%csl Gd6] }
+1... a5 { Directed against queenside expansion. } 2. Nb1
+{ Rerouting the knight via the queenside toward the d6-outpost. } 2... Qf8 (
+2... Rd5 { A sharp counterplay resource finding active central play. } 3. Na3
+b6 { The position becomes wildly unclear. } ) 3. Na3 Bd8
 { Protecting the a5-pawn. } 4. Nc4 Bc7 5. Nd6
-{ The knight reaches its ideal outpost (Diagram 20-2). } 5... Rb8 6. Nxb7
-{ Tactical liquidation is also good. } ( 6. Rb1
-{ White plays positionally, preparing b3-b4. } 6... Qd8 7. b4 axb4 8. Rxb4 Bxd6
-9. exd6 { White obtains a strong passed pawn. } 9... Qa5 10. Rdb3
-{ Targeting the weak point b7. } 10... Re8 11. Qe2
-{ Attacking the weak e6-pawn. } 11... Qa8 12. Re3 Kf7 { Diagram 20-3. } 13. Kg1
-{ The king move would be more prudent. } ( 13. Qc4
-{ Allowing Black some counterplay. } 13... b5 14. Qc2 Rxd6 15. cxd6 c5+ 16. Kh3
-cxb4 17. Qc7+ Kg8 18. d7 { The passed pawn is decisive. } 18... Rf8 19. Qd6 h6
-20. Qxe6+ Kh7 21. Qe8 b3 22. Qxa8 Rxa8 23. axb5 Rd8 24. Rxb3 Rxd7 25. b6
-{ Black resigned. } ) ) 6... Rxb7 7. Qxc6 Bb8 8. Qxe6+
-{ White has three connected passed pawns. } ) 3. Na3 b6
-{ The position is wildly unclear. } 1-0
+{ The knight reaches its ideal outpost. [%csl Gd6] } 5... Rb8 6. Rb1
+{ White plays positionally, preparing queenside expansion and increasing pressure on b7. }
+( 6. Nxb7 { Tactical liquidation is also good. } 6... Rxb7 7. Qxc6 Bb8 8. Qxe6+
+{ White obtains three connected passed pawns. } ) 6... Qd8 7. b4 axb4 8. Rxb4
+Bxd6 9. exd6
+{ White transforms the outpost into a powerful passed pawn. [%csl Gd6] } 9...
+Qa5 10. Rdb3 { Targeting the weak point on b7. [%csl Rb7] } 10... Re8 11. Qe2
+{ Attacking the weak pawn on e6. [%csl Re6] } ( 11. Rxb7
+{ Capturing immediately on b7 is premature. } 11... Rxb7 12. Rxb7 Qxa4
+{ Black generates sufficient counterplay. } ) 11... Qa8 12. Re3 Kf7 13. Qc4
+{ Active queen move, allowing Black a temporary counter-thrust. } ( 13. Kg1
+{ The prudent king step prevents counterplay. } ) 13... b5 14. Qc2 ( 14. axb5
+{ Taking on b5 opens lines for Black's bishop. } 14... cxb5+
+{ Discovered check gives Black good chances. } ) ( 14. cxb6
+{ Capturing en passant opens the c-file. } 14... c5+ 15. b7 Rxb7 16. Rxb7+
+Qxb7+ 17. Kf2 cxd4 { Unclear complications. } ) 14... Rxd6 15. cxd6 c5+ 16. Kh3
+cxb4 17. Qc7+ Kg8 18. d7 { The advanced passed pawn is decisive. } 18... Rf8
+19. Qd6 h6 20. Qxe6+ Kh7 21. Qe8 b3 22. Qxa8 Rxa8 23. axb5 Rd8 24. Rxb3 Rxd7
+25. b6 { White's passed pawn secures victory. Black resigned. } 1-0
 
 
 
-[Event "Chapter 20: Weak Points - Lilienthal vs Keres 1941 (Example 2)"]
+[Event "Weak Points - Example 02"]
 [Site "Moscow"]
 [Date "1941.??.??"]
 [Round "20.02"]
@@ -44,19 +54,26 @@ cxb4 17. Qc7+ Kg8 18. d7 { The passed pawn is decisive. } 18... Rf8 19. Qd6 h6
 [FEN "1n3q2/p2p2kp/1p3pp1/3Pp3/4P1NP/1P3QP1/P4P2/6K1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "20"]
 [Section "Theory"]
 [Topic "Provoking & Occupying Weak Squares (Example 2)"]
 
-{ White forces the weakening of the f5-square and invades. } 1. h5
-{ Threatening h6+, forcing Black to weaken f5. } 1... gxh5 2. Ne3 d6 3. Nf5+
-{ From f5 the knight attacks both the king and the d6-pawn. } 3... Kg6 4. Qc3
-Na6 5. Qc6 Nc5 6. f3 Nd3 7. Qc7 b5 8. Qxa7
-{ White dominates the board. Black resigned. } 1-0
+{ Weak Points: Provoking & Occupying Weak Squares.
+Position given as a starting diagram.
+
+White forces the weakening of the f5-square and invades. [%csl Gf5,Rd6][%cal Wh4h5,We3f5] }
+1. h5
+{ The advance of the h-pawn threatens to drive the king, forcing Black to surrender control over the f5-square. [%csl Gf5] }
+1... gxh5 ( 1... h6 { Passive pawn move leaves light squares vulnerable. } 2.
+Qe3 g5 3. Qf3 { White completely controls the f5-outpost. } ) 2. Ne3
+{ Heading immediately for f5. } 2... d6 3. Nf5+
+{ From f5 the knight attacks both the king and the weak pawn on d6. [%csl Gf5,Rd6] }
+3... Kg6 4. Qc3 { Invading the queenside. } 4... Na6 5. Qc6 Nc5 6. f3
+{ Cementing the central grip. } 6... Nd3 7. Qc7 b5 8. Qxa7
+{ White dominates the board completely. Black resigned. } 1-0
 
 
 
-[Event "Chapter 20: Weak Points - Tartakower vs Lasker 1909 (Example 3)"]
+[Event "Weak Points - Example 03"]
 [Site "St Petersburg"]
 [Date "1909.??.??"]
 [Round "20.03"]
@@ -66,20 +83,24 @@ Na6 5. Qc6 Nc5 6. f3 Nd3 7. Qc7 b5 8. Qxa7
 [FEN "3r2k1/p2r1pp1/7p/1p6/1P2qP2/PQ1n2P1/2R2B1P/5RK1 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "20"]
 [Section "Theory"]
 [Topic "Complex of Weak Light Squares (Example 3)"]
 
-{ Exploiting a complex of weak light squares around the castled king. } 1... g5
-{ Undermining the defender of the light squares. } 2. fxg5 ( 2. Qa2 gxf4 3. Re2
-Qg6 4. Qc2 Kh7 { Black prepares an attack down the open g-file. } 5. Qc3 Rg8 6.
-Kh1 Qh5 7. Rd2 fxg3 8. Bxg3 Rxg3 9. Qc6 Ne5 10. Qe4+ Kg8 11. Rdf2 Rg5 12. Rc2
-Rd1 { White resigned. } ) 2... Ne5 { Threatening knight check on f3. } 3. Rc3
-Rd3 { Decisive infiltration. } 0-1
+{ Weak Points: Complex of Weak Light Squares.
+Position given as a starting diagram.
+
+Weak squares in a castled position are especially alarming. Black exploits weakened light squares around White's king. [%csl Gf3,Gg3,Gh1][%cal Bg7g5,Be4h1] }
+1... g5 { Undermining the defender of the light squares. } 2. Qa2 ( 2. fxg5
+{ Capturing opens lines against White's king. } 2... Ne5
+{ Threatening knight check on f3. } 3. Rc3 Rd3 { Decisive infiltration. } )
+2... gxf4 3. Re2 Qg6 4. Qc2 Kh7
+{ Black prepares an attack down the open g-file. } 5. Qc3 Rg8 6. Kh1 Qh5 7. Rd2
+fxg3 8. Bxg3 Rxg3 9. Qc6 Ne5 10. Qe4+ Kg8 11. Rdf2 Rg5 12. Rc2 Rd1
+{ Decisive kingside infiltration. White resigned. } 0-1
 
 
 
-[Event "Chapter 20: Weak Points - Rubinstein vs Spielmann 1912 (Example 4)"]
+[Event "Weak Points - Example 04"]
 [Site "Bad Pistyan"]
 [Date "1912.??.??"]
 [Round "20.04"]
@@ -89,23 +110,31 @@ Rd3 { Decisive infiltration. } 0-1
 [FEN "r1bqk2r/pp2npb1/3p2p1/2pP4/2P1BP1p/2N5/PP4PP/R1BQ1RK1 b kq - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "20"]
 [Section "Theory"]
-[Topic "Exploiting the g3 Weakness (Example 4)"]
+[Topic "Exploiting Weak Squares around the King (Example 4)"]
 
-{ A masterclass by Spielmann on exploiting weakened light squares around White's king. }
-1... Bd4+ 2. Kh1 Nf5 { Threatening knight check on g3. } 3. Bxf5 Bxf5 4. Re1+
-Kf8 { The black king is safe and can later head to g7. } 5. Qf3 h3
-{ Fixing the light squares. } 6. g3 Qd7 7. Bd2 Bg4
+{ Weak Points: Exploiting Weak Squares around the King.
+Position given as a starting diagram.
+
+A masterclass on exploiting weakened light squares around White's castled king. [%csl Gg3,Gf3,Gh1][%cal Bd4f2,Bf5g4] }
+1... Bd4+ 2. Kh1 Nf5 { Threatening knight check on g3. [%csl Gg3] } 3. Bxf5
+Bxf5 4. Re1+ Kf8 { The black king is safe and can later find shelter on g7. }
+5. Qf3 ( 5. h3 { Preventing queen infiltration was necessary. } ) 5... h3
+{ Fixing the light squares permanently. } 6. g3 ( 6. g4
+{ Pushing the pawn fails to queen infiltration. } 6... Qh4
+{ Winning attack for Black. } ) 6... Qd7 7. Bd2 Bg4
 { The bishop becomes overwhelmingly powerful. } 8. Qf1 Qf5 9. Rac1 Kg7 10. Be3
-Bf6 { Both black bishops radiate energy. } 11. b3 Rhe8 12. Bf2 Bf3+ 13. Kg1 Bg2
-{ Diagram 20-7. } 14. Rxe8 Bxf1 { The black queen dominates. } 15. Rxa8 Qd3 16.
-Re8 Qf3 { Forcing checkmate. } 17. Kxf1 Qh1+ 18. Bg1 Qg2+ 19. Ke1 Qxg1+ 20. Kd2
-Qxh2+ { White resigned. } 0-1
+Bf6 { Both black bishops radiate enormous energy. } 11. b3 Rhe8 12. Bf2 Bf3+
+13. Kg1 Bg2 14. Rxe8 Bxf1 { The black queen dominates. } 15. Rxa8 Qd3 16. Re8 (
+16. Rxf1 Qf3 { Leading to unstoppable checkmate. } ) 16... Qf3
+{ Forcing checkmate. } 17. Kxf1 Qh1+ 18. Bg1 Qg2+ 19. Ke1 Qxg1+ 20. Kd2 Qxh2+
+{ White resigned. If White tries to block the checks, Black's h-pawn queens. }
+21. Ne2 Qg2 22. Rg1 Qxg1 23. Nxg1 h2 { The h-pawn promotes to a new queen. }
+0-1
 
 
 
-[Event "Chapter 20: Weak Points - Botvinnik vs Donner 1963 (Example 5)"]
+[Event "Weak Points - Example 05"]
 [Site "Amsterdam"]
 [Date "1963.??.??"]
 [Round "20.05"]
@@ -115,261 +144,371 @@ Qxh2+ { White resigned. } 0-1
 [FEN "r2q1rk1/pb1nbppp/1p2pn2/8/1P6/P4NP1/1B1NPPBP/R2Q1RK1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "20"]
 [Section "Theory"]
-[Topic "Exchanging Defenders of c6 (Example 5)"]
+[Topic "Exchanging Defenders of Weak Squares (Example 5)"]
 
-{ White systematically removes defenders of c6 and invades. } 1. Nd4
-{ Exchanging light-squared bishops to control c6. } 1... Bxg2 2. Kxg2 Qc7 3.
-Qb3 { Preparing to meet queen check with Qf3. } 3... Rfc8 4. Rfc1 Qb7+ 5. Qf3
-Nd5 6. e4 N5f6 7. b5 { Securing full control over c6 (Diagram 20-9). } 7... a6
-8. Nc6 Bf8 9. a4 axb5 10. axb5 Rxa1 11. Rxa1 Ra8 { Diagram 20-10. } 12. Rd1
+{ Weak Points: Exchanging Defenders of Weak Squares.
+Position given as a starting diagram.
+
+White systematically removes defenders of c6 and invades. [%csl Gc6][%cal Wd4c6,Wb4b5] }
+1. Nd4
+{ Exchanging light-squared bishops to control the c6-square. [%csl Gc6] } 1...
+Bxg2 2. Kxg2 Qc7 3. Qb3
+{ Preparing to meet queen check by offering a queen trade on f3. } 3... Rfc8 4.
+Rfc1 Qb7+ 5. Qf3
+{ Exchanging the pieces that control c6 to establish complete positional dominance. }
+5... Nd5 6. e4 N5f6 7. b5
+{ Securing permanent control over the c6-square. [%csl Gc6] } 7... a6 ( 7...
+Ne5 { Challenging the white queen. } 8. Qe2
+{ White prepares pawn expansion with the f-pawn, followed by establishing the knight on the queenside outpost. }
+) 8. Nc6 { The knight establishes a dominating queenside outpost. [%csl Gc6] }
+8... Bf8 9. a4 axb5 10. axb5 Rxa1 11. Rxa1 Ra8 12. Rd1
 { Centralizing the rook where it exerts maximum pressure. } 12... Ne8 13. Nc4
-Nc5 14. e5 { Relinquishing d5 only when Black cannot use it. } 14... Rc8 15.
-Ra1 { The a-file invasion disorganizes Black's defense. } 15... Rc7 16. Ra7
-Qxa7 17. Nxa7 Rxa7 18. Nxb6 { White won easily. } 1-0
+Nc5 14. e5 { Relinquishing d5 only when Black cannot exploit it. } 14... Rc8 (
+14... Nc7 { Attempting to dislodge the c6-knight. } 15. Rd7
+{ Decisive rook sacrifice. } 15... Nxd7 16. Ne7+ { Winning the queen. } ) 15.
+Ra1 { The a-file invasion disorganizes Black's defense. } 15... Rc7 ( 15... Ra8
+{ Challenging the rook allows a tactical fork. } 16. Rxa8 Qxa8 17. Ne7+
+{ Winning the queen with check. } ) 16. Ra7 Qxa7 17. Nxa7 Rxa7 18. Nxb6
+{ White wins material easily. Black resigned. } 1-0
 
 
 
-[Event "Chapter 20: Weak Points - Exercise 1"]
+[Event "Weak Points - Exercise 01"]
 [Site "Ubeda"]
 [Date "1997.??.??"]
-[Round "20.E01"]
-[White "A. Yusupov"]
+[Round "20.06"]
+[White "White"]
 [Black "A. Khalifman"]
 [Result "1-0"]
 [FEN "3k4/1b1nppbp/pp4p1/3N4/P1BPP1P1/3KB3/5P1P/8 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "20"]
 [Section "Book Exercises"]
 [Topic "Exercise 20-1 (*)"]
 
-{ White to move. } 1. Nb4 { Double attack on a6 and f7 (1 point). } 1... a5 2.
-Bd5 { Exchanging light-squared bishops. } 2... Bxd5 3. Nxd5
-{ Black has a permanently weak pawn on b6. } 1-0
+{ Position given as a starting diagram.
+
+White to move.
+Exercise 20-1 (*) } 1.
+Nb4 { Double attack on a6 and f7 (1 point). } 1... a5 ( 1... Nb8
+{ Defending passive piece drops material. } 2. Bxf7 { White wins a pawn. } ) 2.
+Bd5 { Exchanging the light-squared bishops. } ( 2. Nd5
+{ Playable, but exchanging bishops is more convincing. } ) 2... Bxd5 ( 2... Kc7
+{ Defending the bishop. } 3. Bxb7 Kxb7 4. Nc2
+{ White has a superior pawn structure; queenside pawns are blocked and central pawns remain mobile. }
+) 3. Nxd5
+{ Black has a permanently weak pawn on b6. White stands clearly better. } 1-0
 
 
 
-[Event "Chapter 20: Weak Points - Exercise 2"]
+[Event "Weak Points - Exercise 02"]
 [Site "Riga"]
 [Date "1954.??.??"]
-[Round "20.E02"]
+[Round "20.07"]
 [White "T. Petrosian"]
 [Black "A. Chistiakov"]
 [Result "1-0"]
 [FEN "r5k1/pppb3p/2nqp1p1/1B1p4/3P1r2/2P2N1P/PP2QPPK/R4R2 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "20"]
 [Section "Book Exercises"]
 [Topic "Exercise 20-2 (**)"]
 
-{ White to move. } 1. Kg1 { The king move also earns 1 point. } ( 1. g3
-{ 1 point. } 1... Rf5 2. Bxc6 Bxc6 3. Ne5
-{ Occupying the weak point e5 (1 point). } ) 1... Nb8 1-0
+{ Position given as a starting diagram.
+
+White to move.
+Exercise 20-2 (**) } 1.
+g3 { Dislodging the active rook (1 point). } ( 1. Kg1
+{ The king move also earns 1 point. } 1... Nb8
+{ Black attempts reorganization. } ) ( 1. Bxc6
+{ Premature bishop exchange loses. } 1... Re4+
+{ Discovered check winning the queen. } ) 1... Rf5 2. Bxc6 Bxc6 3. Ne5
+{ White occupies the weak point e5 with clear advantage (another 1 point). [%csl Ge5] }
+1-0
 
 
 
-[Event "Chapter 20: Weak Points - Exercise 3"]
+[Event "Weak Points - Exercise 03"]
 [Site "Stockholm"]
 [Date "1962.??.??"]
-[Round "20.E03"]
+[Round "20.08"]
 [White "E. Geller"]
 [Black "J. Bolbochan"]
 [Result "1-0"]
 [FEN "r2r2k1/1q1nbppp/pp1pbn2/4p3/P3P3/2N1BP2/1PPQB1PP/R1NR2K1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "20"]
 [Section "Book Exercises"]
 [Topic "Exercise 20-3 (**)"]
 
-{ White to move. } 1. N1a2 { 2 points. The knight heads via b4 to d5. } 1...
-Nc5 2. Nb4 a5 3. Nbd5 Nxd5 4. Nxd5 Bxd5 5. Qxd5 Qxd5 6. Rxd5
+{ Position given as a starting diagram.
+
+White to move.
+Exercise 20-3 (**) } 1.
+N1a2 { The knight heads via b4 to the d5-outpost (2 points). } ( 1. Nd5
+{ Awarded 1 point, but after exchanges White recaptures with a pawn, plugging the weakness. }
+1... Nxd5 2. exd5 { The outpost is closed. } ) ( 1. Nd3
+{ Passive knight step. } 1... d5 { Black breaks in the center. } ) 1... Nc5 (
+1... a5 { Advancing the a-pawn weakens b5. } ) 2. Nb4 a5 3. Nbd5 Nxd5 4. Nxd5
+Bxd5 5. Qxd5 Qxd5 6. Rxd5 g6 7. c3 Ra7 8. Bb5
 { White enjoys clear positional superiority. } 1-0
 
 
 
-[Event "Chapter 20: Weak Points - Exercise 4"]
+[Event "Weak Points - Exercise 04"]
 [Site "Moscow"]
 [Date "1952.??.??"]
-[Round "20.E04"]
+[Round "20.09"]
 [White "E. Geller"]
 [Black "I. Boleslavsky"]
 [Result "1-0"]
 [FEN "r1b1r1k1/1pqn1pbp/p1p2np1/4p3/2P1P3/1NN1BP2/PP1Q2PP/1K1R1B1R w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "20"]
 [Section "Book Exercises"]
 [Topic "Exercise 20-4 (*)"]
 
-{ White to move. } 1. c5 { Taking firm control over d6 (1 point). } 1... Nf8 2.
-Qd6 Ne6 3. Bc4 Bf8 4. Qxc7 Nxc7 5. Na5
-{ White dominates the weak queenside pawns. } 1-0
+{ Position given as a starting diagram.
+
+White to move.
+Exercise 20-4 (*) } 1.
+c5 { Taking firm control of the weakness on d6 (1 point). [%csl Gd6] } 1... Nf8
+2. Qd6 Ne6 3. Bc4 Bf8 4. Qxc7 Nxc7 5. Na5 Rb8 6. Na4 Be6 7. Bxe6 Nxe6 8. Nc4
+Nc7 9. Nab6 Ne6 10. b4 Nf4 11. Rd2 Rbd8 12. Rhd1 Rxd2 13. Rxd2 Bg7 14. Na5 Rb8
+15. Bxf4 exf4 16. Nd7 Rd8 17. Nxf6+ Bxf6 18. Rxd8+ Bxd8 19. Nxb7
+{ White wins a pawn and completely dominates. } 1-0
 
 
 
-[Event "Chapter 20: Weak Points - Exercise 5"]
+[Event "Weak Points - Exercise 05"]
 [Site "Moscow"]
 [Date "1973.??.??"]
-[Round "20.E05"]
+[Round "20.10"]
 [White "A. Karpov"]
 [Black "G. Kuzmin"]
 [Result "1-0"]
 [FEN "5rk1/1p1q1pbp/3prBp1/p7/Pn1PP2Q/2N4P/1P4P1/3R1R1K w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "20"]
 [Section "Book Exercises"]
 [Topic "Exercise 20-5 (**)"]
 
-{ White to move. } 1. e5 { 2 points. Establishing complete control over f6. }
-1... d5 2. Bxg7 Kxg7 3. Rf6
-{ The f6-square becomes White's central staging ground. } 1-0
+{ Position given as a starting diagram.
+
+White to move.
+Exercise 20-5 (**) } 1.
+e5
+{ Karpov establishes complete control over the f6-square (2 points). [%csl Gf6] }
+( 1. Bxg7 { Exchanging immediately earns 1 point but is less effective. } )
+1... d5
+{ Controlling e4 and preventing the white knight from joining the attack. } (
+1... dxe5 2. Bxg7 Kxg7 3. Ne4
+{ White generates overwhelming threats against the king. } ) 2. Bxg7 ( 2. Rf3
+{ Preparing a kingside rook lift is also strong. } ) 2... Kxg7 3. Rf6
+{ The f6-square becomes White's central staging ground. } 3... h6 4. Rdf1 Rxf6
+5. Rxf6 Re8 6. Ne2 ( 6. Nb5
+{ Directing the knight toward d6 is another promising path. } ) 6... Nc6 7. Rd6
+Qf5 8. Ng3 Qd3 9. Rxd5 Re6 10. Qf4 Re7 11. Kh2 Kg8 12. Qxh6 Qc4 13. Ne4
+{ Decisive breakthrough with checkmate threats. } 1-0
 
 
 
-[Event "Chapter 20: Weak Points - Exercise 6"]
+[Event "Weak Points - Exercise 06"]
 [Site "Leningrad"]
 [Date "1963.??.??"]
-[Round "20.E06"]
+[Round "20.11"]
 [White "A. Suetin"]
 [Black "S. Furman"]
 [Result "1-0"]
 [FEN "6k1/2q2pp1/2p2n1p/p3p3/1pN1P3/1P1Q1P2/P1P3PP/6K1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "20"]
 [Section "Book Exercises"]
 [Topic "Exercise 20-6 (*)"]
 
-{ White to move. } 1. Qd6 { 1 point. Infiltrating the weak dark squares. } 1...
-Qxd6 ( 1... Qa7+ 2. Kf1 Nd7 3. Qxc6 { White captures the weak pawn. } ) 2. Nxd6
-Nd7 3. Nc4 { Winning the a5-pawn. } 1-0
+{ Position given as a starting diagram.
+
+White to move.
+Exercise 20-6 (*) } 1.
+Qd6 { Infiltrating the weak dark squares (1 point). [%csl Gd6] } 1... Qa7+ (
+1... Qxd6 { Exchanging queens leaves Black unable to defend the a5-pawn. } 2.
+Nxd6 Nd7 3. Nc4 { Winning the a5-pawn. } ) 2. Kf1 Nd7 3. Qxc6
+{ White captures the weak pawn and dominates. } 1-0
 
 
 
-[Event "Chapter 20: Weak Points - Exercise 7"]
+[Event "Weak Points - Exercise 07"]
 [Site "Istanbul"]
 [Date "2000.??.??"]
-[Round "20.E07"]
+[Round "20.12"]
 [White "R. Dautov"]
 [Black "J. Polgar"]
 [Result "1-0"]
 [FEN "r2r2k1/p2nqppp/1p2p3/3b4/1P6/2Q2NP1/P3PPBP/2RR2K1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "20"]
 [Section "Book Exercises"]
 [Topic "Exercise 20-7 (**)"]
 
-{ White to move. } 1. Nd4 { 2 points. Target c6! } 1... Nf6 2. b5 Bxg2 3. Kxg2
-Rd5 4. Nc6 { Dominating the c6-outpost. } 1-0
+{ Position given as a starting diagram.
+
+White to move.
+Exercise 20-7 (**) } 1.
+Nd4 { Targeting the weak square c6 (2 points). [%csl Gc6] } ( 1. a3
+{ Slow pawn move earns only 1 point. } ) ( 1. Ne5
+{ Fails to tactical loss of the b4-pawn. } ) 1... Nf6 2. b5 Bxg2 3. Kxg2 Rd5 4.
+Nc6 { Dominating the c6-outpost. [%csl Gc6] } 4... Qd7 5. Qc2 ( 5. Rxd5
+{ Exchanging rooks relieves Black's pressure. } 5... Qxd5+ 6. Qf3 Qxf3+ 7. Kxf3
+a6 { Equal position. } ) 5... Qb7 6. a4 h6 7. e4 Rc5 8. Qd3 Rxc1 9. Rxc1 a6 10.
+Rc4 axb5 11. axb5 Qc7 12. Rd4
+{ White maintains overwhelming positional domination. } 1-0
 
 
 
-[Event "Chapter 20: Weak Points - Exercise 8"]
+[Event "Weak Points - Exercise 08"]
 [Site "Kilkenny"]
 [Date "1997.??.??"]
-[Round "20.E08"]
+[Round "20.13"]
 [White "J. Nunn"]
 [Black "D. King"]
 [Result "0-1"]
 [FEN "2kr3r/pp1qn1pp/4p3/n2pPpP1/b1pP4/P1P3P1/1P1NBPK1/R1B1Q2R b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "20"]
 [Section "Book Exercises"]
 [Topic "Exercise 20-8 (**)"]
 
-{ Black to move. } 1... f4
-{ Temporary pawn sacrifice opening the kingside (2 points). } 2. gxf4 Rdf8 3.
-Nf1 Nb3 { Using the b3-outpost to support the kingside initiative. } 4. Be3
-Nxa1 5. Qxa1 Bc2 { Winning the exchange. } 0-1
+{ Position given as a starting diagram.
+
+Black to move.
+Exercise 20-8 (**) }
+1... f4
+{ A temporary pawn sacrifice opening lines on the kingside and creating f5 for the knight (2 points). }
+2. gxf4 Rdf8 3. Nf1 Nb3
+{ Using the weak b3-square to support the kingside initiative. } 4. Be3 ( 4.
+Rb1 Nxc1 5. Qxc1 Ng6 { Winning back the f4-pawn with complete domination. } )
+4... Nxa1 5. Qxa1 Bc2 6. Ng3 Nf5 7. Qc1 Qa4 8. Rh3 h6 9. Bg4 hxg5 10. fxg5 Rxh3
+11. Bxh3 Rh8 12. Qd2 Nh4+ 13. Kf1 Bd3+ 14. Ne2 Nf3
+{ Black penetrates decisively. White resigned. } 0-1
 
 
 
-[Event "Chapter 20: Weak Points - Exercise 9"]
+[Event "Weak Points - Exercise 09"]
 [Site "Moscow"]
 [Date "1975.??.??"]
-[Round "20.E09"]
+[Round "20.14"]
 [White "T. Petrosian"]
 [Black "R. Byrne"]
 [Result "1-0"]
 [FEN "1n3rk1/r4p1p/p2Npnp1/1p1b2N1/8/1P1BP3/P4PPP/2RR2K1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "20"]
 [Section "Book Exercises"]
 [Topic "Exercise 20-9 (**)"]
 
-{ White to move. } 1. e4 { 2 points. Supporting the strong knight on d6. } 1...
-Bc6 2. e5 { 1 point. } 2... Nd5 3. h4 { Solidifying White's spatial bind. } 1-0
+{ Position given as a starting diagram.
+
+White to move.
+Exercise 20-9 (**) } 1.
+e4 { Supporting the strong knight on d6 (2 points). [%csl Gd6] } 1... Bc6 2. e5
+{ Gaining space and cementing control (1 point). } 2... Nd5 3. h4 h6 4. Nge4
+Ba8 5. g3 Nc6 6. f4 Nd4 7. Rc5 Nf5 8. Rdc1 Nxd6 9. Nxd6 Rd7 10. a4
+{ White's spatial and central bind is completely winning. } 1-0
 
 
 
-[Event "Chapter 20: Weak Points - Exercise 10"]
+[Event "Weak Points - Exercise 10"]
 [Site "Moscow"]
 [Date "1948.??.??"]
-[Round "20.E10"]
+[Round "20.15"]
 [White "M. Botvinnik"]
 [Black "P. Keres"]
 [Result "1-0"]
 [FEN "3n4/6pp/1p1k1p2/1p6/p2PPN1P/P2K4/1P4P1/8 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "20"]
 [Section "Book Exercises"]
 [Topic "Exercise 20-10 (**)"]
 
-{ White to move. } 1. Nh5 { Attacking the weak pawns on g7 and f6 (2 points). }
-1... Ne6 2. Ke3 Ke7 3. d5 Nc5 4. Nxg7 { Winning a key pawn. } 1-0
+{ Position given as a starting diagram.
+
+White to move.
+Exercise 20-10 (**) }
+1. Nh5 { Attacking the weak pawns on g7 and f6 (2 points). [%csl Rg7,Rf6] } (
+1. Ke3 { Awarded 1 point, but allows Black defensive breathing room. } 1... g6
+{ Black shores up the weaknesses. } ) ( 1. g4
+{ Awarded 1 point, but allows Black defensive breathing room. } 1... g6
+{ Black shores up the weaknesses. } ) 1... Ne6 2. Ke3 Ke7 3. d5 Nc5 4. Nxg7
+{ Winning a key pawn. } 4... Kd6 5. Ne6 Nd7 6. Kd4 Ne5 7. Ng7 Nc4 8. Nf5+ Kc7
+9. Kc3 Kd7 10. g4 Ne5 11. g5 fxg5 12. hxg5 Nf3 13. Kb4 Nxg5 14. e5 h5 15. e6+
+Kd8 16. Kxb5 { White wins easily. } 1-0
 
 
 
-[Event "Chapter 20: Weak Points - Exercise 11"]
+[Event "Weak Points - Exercise 11"]
 [Site "Leipzig"]
 [Date "1960.??.??"]
-[Round "20.E11"]
+[Round "20.16"]
 [White "M. Aaron"]
 [Black "M. Botvinnik"]
 [Result "0-1"]
 [FEN "1r6/p1r1k1p1/4p2p/N2p1p2/nPp5/2P1PP2/P1R2KPP/4R3 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "20"]
 [Section "Book Exercises"]
 [Topic "Exercise 20-11 (***)"]
 
-{ Black to move. } 1... Nc5
-{ 3 points. Routing the knight to the weak square d3. } 2. bxc5 ( 2. Ke2 Nd3
-{ Black's knight dominates. } ) 2... Rxc5 3. Nxc4 Rxc4
-{ The c3-pawn is fatally weak. } 0-1
+{ Position given as a starting diagram.
+
+Black to move.
+Exercise 20-11 (***) }
+1... Nc5
+{ A tactical trick routing the knight to the weak square d3 (3 points). [%csl Gd3] }
+( 1... Kd6
+{ Improving king position earns 1 point, but misses the immediate exploitation of d3. }
+) 2. Ke2 ( 2. bxc5 Rxc5 3. Nxc4 Rxc4 { The c3-pawn is fatally weak and falls. }
+) 2... Nd3 { Black's knight dominates the board from d3. [%csl Gd3] } 3. Rb1
+Kd6 4. a4 g5 5. Rd2 Rbc8 6. b5 Rb8 7. Nb3 e5 8. Nc1 e4 9. Kd1 f4 10. Re2 g4 11.
+fxe4 f3 12. Ra2 dxe4
+{ Black's central and kingside pawn roller is unstoppable. } 0-1
 
 
 
-[Event "Chapter 20: Weak Points - Exercise 12"]
+[Event "Weak Points - Exercise 12"]
 [Site "Moscow"]
 [Date "1961.??.??"]
-[Round "20.E12"]
+[Round "20.17"]
 [White "V. Smyslov"]
 [Black "G. Borisenko"]
 [Result "1-0"]
 [FEN "3B2k1/1p1b1p2/r5p1/1NpP1n1p/P1P3n1/R7/6PP/5BK1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "20"]
 [Section "Book Exercises"]
 [Topic "Exercise 20-12 (**)"]
 
-{ White to move. } 1. a5 { 2 points. Isolating the c5-pawn. } 1... Ne5 2. Bb6
-{ Targeting c5. } 2... Ra8 3. Rc3 { White wins the weak c5-pawn. } 1-0
+{ Position given as a starting diagram.
+
+White to move.
+Exercise 20-12 (**)
+
+Score:
+20-23 points: Excellent - Masterful positional understanding
+17-19 points: Good - Solid grasp of weak points and outposts
+12-16 points: Pass mark - Adequate positional awareness
+Below 12 points: Repeat the exercises }
+1. a5
+{ White isolates the c5-pawn, creating a permanent weakness (2 points). [%csl Rc5] }
+1... Ne5 2. Bb6 ( 2. Bc7
+{ Attacking the weak pawn via c7 is also very strong. } 2... f6 3. Nc3 Nd6 4.
+Bxd6 Rxd6 5. Ne4 { Winning the c5-pawn. } ) 2... Ra8 3. Rc3 Rc8 4. Na7 Re8 5.
+Bxc5 { Capturing the weak c5-pawn. } 5... Ng4 6. h3
+{ White wins the weak pawn and converts his positional dominance. } 1-0
 
 
 
-[Event "Chapter 20: Weak Points - Lichess Exercise 01"]
+[Event "Weak Points - Practice 01"]
 [Site "https://lichess.org/training/01i3C"]
 [Date "2026.10.11"]
 [Round "20.51"]
@@ -379,26 +518,26 @@ Bc6 2. e5 { 1 point. } 2... Nd5 3. h4 { Solidifying White's spatial bind. } 1-0
 [FEN "6k1/2p2pp1/4p1np/1R6/3Pb3/2P3B1/5PPP/r3N1K1 b - - 2 24"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "20"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01i3C"]
 [PuzzleRating "677"]
 [Difficulty "★"]
 [Themes "['endgame', 'hangingPiece', 'mate', 'mateIn1', 'oneMove']"]
 
-{ Lichess Tactical Exercise #1
+{ PRACTICE EXERCISE #01
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 01i3C
 Difficulty Rating: 677 (★)
 Themes: ['endgame', 'hangingPiece', 'mate', 'mateIn1', 'oneMove']
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Ga1,Ge1,Rg1][%cal Ga1e1] }
 24... Rxe1# { Checkmate! The king has no escape. [%csl Ge1,Re1][%cal Ga1e1] } *
 
 
 
-[Event "Chapter 20: Weak Points - Lichess Exercise 02"]
+[Event "Weak Points - Practice 02"]
 [Site "https://lichess.org/training/005N7"]
 [Date "2026.10.11"]
 [Round "20.52"]
@@ -408,20 +547,20 @@ Objective: Find the forced tactical sequence! [%csl Ga1,Ge1,Rg1][%cal Ga1e1] }
 [FEN "r6k/2q3pp/8/2p5/R1np4/7P/2PB1PP1/6K1 w - - 0 33"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "20"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "005N7"]
 [PuzzleRating "684"]
 [Difficulty "★"]
 [Themes "['backRankMate', 'endgame', 'hangingPiece', 'mate', 'mateIn2', 'short']"]
 
-{ Lichess Tactical Exercise #2
+{ PRACTICE EXERCISE #02
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 005N7
 Difficulty Rating: 684 (★)
 Themes: ['backRankMate', 'endgame', 'hangingPiece', 'mate', 'mateIn2', 'short']
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Ga4,Ga8,Rh8,Re8,Rf8,Rg8][%cal Ga4a8] }
 33. Rxa8+ { Forcing check! [%csl Ga8][%cal Ga4a8] } 33... Qb8
 { [%csl Gb8][%cal Gc7b8] } 34. Rxb8#
@@ -429,7 +568,7 @@ Objective: Find the forced tactical sequence! [%csl Ga4,Ga8,Rh8,Re8,Rf8,Rg8][%ca
 
 
 
-[Event "Chapter 20: Weak Points - Lichess Exercise 03"]
+[Event "Weak Points - Practice 03"]
 [Site "https://lichess.org/training/009YT"]
 [Date "2026.10.11"]
 [Round "20.53"]
@@ -439,26 +578,26 @@ Objective: Find the forced tactical sequence! [%csl Ga4,Ga8,Rh8,Re8,Rf8,Rg8][%ca
 [FEN "rqnr2k1/5ppp/p7/4p3/8/1P5P/PBP2PP1/R2R2K1 w - - 0 24"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "20"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "009YT"]
 [PuzzleRating "687"]
 [Difficulty "★"]
 [Themes "['backRankMate', 'hangingPiece', 'mate', 'mateIn1', 'middlegame', 'oneMove']"]
 
-{ Lichess Tactical Exercise #3
+{ PRACTICE EXERCISE #03
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 009YT
 Difficulty Rating: 687 (★)
 Themes: ['backRankMate', 'hangingPiece', 'mate', 'mateIn1', 'middlegame', 'oneMove']
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gd1,Gd8,Rg8,Re8,Rf8,Rh8][%cal Gd1d8] }
 24. Rxd8# { Checkmate! The king has no escape. [%csl Gd8,Rd8][%cal Gd1d8] } *
 
 
 
-[Event "Chapter 20: Weak Points - Lichess Exercise 04"]
+[Event "Weak Points - Practice 04"]
 [Site "https://lichess.org/training/00CYP"]
 [Date "2026.10.11"]
 [Round "20.54"]
@@ -468,26 +607,26 @@ Objective: Find the forced tactical sequence! [%csl Gd1,Gd8,Rg8,Re8,Rf8,Rh8][%ca
 [FEN "3r1k1r/p1p2pp1/1p6/2pQ1b2/2Pn1P2/8/PP1P1KBq/R1B1R3 w - - 4 26"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "20"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00CYP"]
 [PuzzleRating "721"]
 [Difficulty "★"]
 [Themes "['hangingPiece', 'mate', 'mateIn1', 'middlegame', 'oneMove']"]
 
-{ Lichess Tactical Exercise #4
+{ PRACTICE EXERCISE #04
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 00CYP
 Difficulty Rating: 721 (★)
 Themes: ['hangingPiece', 'mate', 'mateIn1', 'middlegame', 'oneMove']
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gd5,Gd8,Rf8][%cal Gd5d8] }
 26. Qxd8# { Checkmate! The king has no escape. [%csl Gd8,Rd8][%cal Gd5d8] } *
 
 
 
-[Event "Chapter 20: Weak Points - Lichess Exercise 05"]
+[Event "Weak Points - Practice 05"]
 [Site "https://lichess.org/training/01YXn"]
 [Date "2026.10.11"]
 [Round "20.55"]
@@ -497,20 +636,20 @@ Objective: Find the forced tactical sequence! [%csl Gd5,Gd8,Rf8][%cal Gd5d8] }
 [FEN "r1bq1rk1/p4pbp/5np1/4p1B1/3pN3/8/PPPQBPPP/2R2RK1 b - - 1 14"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "20"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01YXn"]
 [PuzzleRating "951"]
 [Difficulty "★"]
 [Themes "['crushing', 'hangingPiece', 'middlegame', 'short']"]
 
-{ Lichess Tactical Exercise #5
+{ PRACTICE EXERCISE #05
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 01YXn
 Difficulty Rating: 951 (★)
 Themes: ['crushing', 'hangingPiece', 'middlegame', 'short']
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gf6,Ge4][%cal Gf6e4] }
 14... Nxe4 { [%csl Ge4][%cal Gf6e4] } 15. Bxd8 { [%csl Gd8][%cal Gg5d8] } 15...
 Nxd2
@@ -518,7 +657,7 @@ Nxd2
 
 
 
-[Event "Chapter 20: Weak Points - Lichess Exercise 06"]
+[Event "Weak Points - Practice 06"]
 [Site "https://lichess.org/training/00rTX"]
 [Date "2026.10.11"]
 [Round "20.56"]
@@ -528,26 +667,26 @@ Nxd2
 [FEN "3r2k1/pp3ppp/4p3/2N5/7q/1Q3P2/PP1R2PP/4R2K b - - 0 24"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "20"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00rTX"]
 [PuzzleRating "971"]
 [Difficulty "★"]
 [Themes "['backRankMate', 'endgame', 'hangingPiece', 'mate', 'mateIn1', 'oneMove']"]
 
-{ Lichess Tactical Exercise #6
+{ PRACTICE EXERCISE #06
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 00rTX
 Difficulty Rating: 971 (★)
 Themes: ['backRankMate', 'endgame', 'hangingPiece', 'mate', 'mateIn1', 'oneMove']
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gh4,Ge1,Rh1,Rf1,Rg1][%cal Gh4e1] }
 24... Qxe1# { Checkmate! The king has no escape. [%csl Ge1,Re1][%cal Gh4e1] } *
 
 
 
-[Event "Chapter 20: Weak Points - Lichess Exercise 07"]
+[Event "Weak Points - Practice 07"]
 [Site "https://lichess.org/training/01PQE"]
 [Date "2026.10.11"]
 [Round "20.57"]
@@ -557,20 +696,20 @@ Objective: Find the forced tactical sequence! [%csl Gh4,Ge1,Rh1,Rf1,Rg1][%cal Gh
 [FEN "8/kb5R/2pp1p2/4qP2/3pPN2/1QbP4/B1P5/2K5 b - - 2 38"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "20"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01PQE"]
 [PuzzleRating "1104"]
 [Difficulty "★★"]
 [Themes "['hangingPiece', 'master', 'mate', 'mateIn2', 'middlegame', 'short']"]
 
-{ Lichess Tactical Exercise #7
+{ PRACTICE EXERCISE #07
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 01PQE
 Difficulty Rating: 1104 (★★)
 Themes: ['hangingPiece', 'master', 'mate', 'mateIn2', 'middlegame', 'short']
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Ge5,Gf4,Rc1][%cal Ge5f4] }
 38... Qxf4+ { Forcing check! [%csl Gf4][%cal Ge5f4] } 39. Kb1
 { [%csl Gb1][%cal Gc1b1] } 39... Qf1#
@@ -578,7 +717,7 @@ Objective: Find the forced tactical sequence! [%csl Ge5,Gf4,Rc1][%cal Ge5f4] }
 
 
 
-[Event "Chapter 20: Weak Points - Lichess Exercise 08"]
+[Event "Weak Points - Practice 08"]
 [Site "https://lichess.org/training/005Bm"]
 [Date "2026.10.11"]
 [Round "20.58"]
@@ -588,20 +727,20 @@ Objective: Find the forced tactical sequence! [%csl Ge5,Gf4,Rc1][%cal Ge5f4] }
 [FEN "4rk2/p4q2/1p3Q1b/8/1p5N/2P1p3/P3P3/2K5 w - - 1 44"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "20"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "005Bm"]
 [PuzzleRating "1327"]
 [Difficulty "★★"]
 [Themes "['endgame', 'mate', 'mateIn2', 'pin', 'short']"]
 
-{ Lichess Tactical Exercise #8
+{ PRACTICE EXERCISE #08
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 005Bm
 Difficulty Rating: 1327 (★★)
 Themes: ['endgame', 'mate', 'mateIn2', 'pin', 'short']
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gh4,Gg6,Rf8][%cal Gh4g6] }
 44. Ng6+ { Forcing check! [%csl Gg6][%cal Gh4g6] } 44... Kg8
 { [%csl Gg8][%cal Gf8g8] } 45. Qh8#
@@ -609,7 +748,7 @@ Objective: Find the forced tactical sequence! [%csl Gh4,Gg6,Rf8][%cal Gh4g6] }
 
 
 
-[Event "Chapter 20: Weak Points - Lichess Exercise 09"]
+[Event "Weak Points - Practice 09"]
 [Site "https://lichess.org/training/01Wci"]
 [Date "2026.10.11"]
 [Round "20.59"]
@@ -619,20 +758,20 @@ Objective: Find the forced tactical sequence! [%csl Gh4,Gg6,Rf8][%cal Gh4g6] }
 [FEN "r5k1/5pp1/p3qb1p/1pp5/8/P1N1PQ2/1P1r1PPP/3R2K1 w - - 0 25"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "20"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01Wci"]
 [PuzzleRating "1423"]
 [Difficulty "★★"]
 [Themes "['crushing', 'hangingPiece', 'middlegame', 'short']"]
 
-{ Lichess Tactical Exercise #9
+{ PRACTICE EXERCISE #09
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 01Wci
 Difficulty Rating: 1423 (★★)
 Themes: ['crushing', 'hangingPiece', 'middlegame', 'short']
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gf3,Ga8][%cal Gf3a8] }
 25. Qxa8+ { Forcing check! [%csl Ga8][%cal Gf3a8] } 25... Rd8
 { [%csl Gd8][%cal Gd2d8] } 26. Rxd8+
@@ -640,7 +779,7 @@ Objective: Find the forced tactical sequence! [%csl Gf3,Ga8][%cal Gf3a8] }
 
 
 
-[Event "Chapter 20: Weak Points - Lichess Exercise 10"]
+[Event "Weak Points - Practice 10"]
 [Site "https://lichess.org/training/01ryb"]
 [Date "2026.10.11"]
 [Round "20.60"]
@@ -650,20 +789,20 @@ Objective: Find the forced tactical sequence! [%csl Gf3,Ga8][%cal Gf3a8] }
 [FEN "8/p5k1/1r1b2bp/6p1/4r3/2PB2P1/PP4PK/R1BR4 b - - 10 28"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "20"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01ryb"]
 [PuzzleRating "1462"]
 [Difficulty "★★"]
 [Themes "['crushing', 'middlegame', 'pin', 'short']"]
 
-{ Lichess Tactical Exercise #10
+{ PRACTICE EXERCISE #10
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 01ryb
 Difficulty Rating: 1462 (★★)
 Themes: ['crushing', 'middlegame', 'pin', 'short']
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Ge4,Gh4][%cal Ge4h4] }
 28... Rh4+ { Forcing check! [%csl Gh4][%cal Ge4h4] } 29. Kg1
 { [%csl Gg1][%cal Gh2g1] } 29... Bc5+
@@ -671,7 +810,7 @@ Objective: Find the forced tactical sequence! [%csl Ge4,Gh4][%cal Ge4h4] }
 
 
 
-[Event "Chapter 20: Weak Points - Lichess Exercise 11"]
+[Event "Weak Points - Practice 11"]
 [Site "https://lichess.org/training/01lq2"]
 [Date "2026.10.11"]
 [Round "20.61"]
@@ -681,20 +820,20 @@ Objective: Find the forced tactical sequence! [%csl Ge4,Gh4][%cal Ge4h4] }
 [FEN "r4r2/p4kpp/1bN2p2/3Rp3/2P3b1/1P6/PB4PP/5R1K w - - 1 20"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "20"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01lq2"]
 [PuzzleRating "1465"]
 [Difficulty "★★"]
 [Themes "['crushing', 'master', 'middlegame', 'pin', 'short']"]
 
-{ Lichess Tactical Exercise #11
+{ PRACTICE EXERCISE #11
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 01lq2
 Difficulty Rating: 1465 (★★)
 Themes: ['crushing', 'master', 'middlegame', 'pin', 'short']
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gc6,Ge5][%cal Gc6e5] }
 20. Nxe5+ { Forcing check! [%csl Ge5][%cal Gc6e5] } 20... Kg8
 { [%csl Gg8][%cal Gf7g8] } 21. Nxg4
@@ -702,7 +841,7 @@ Objective: Find the forced tactical sequence! [%csl Gc6,Ge5][%cal Gc6e5] }
 
 
 
-[Event "Chapter 20: Weak Points - Lichess Exercise 12"]
+[Event "Weak Points - Practice 12"]
 [Site "https://lichess.org/training/01VXI"]
 [Date "2026.10.11"]
 [Round "20.62"]
@@ -712,20 +851,20 @@ Objective: Find the forced tactical sequence! [%csl Gc6,Ge5][%cal Gc6e5] }
 [FEN "r3rk2/ppp1n1pQ/6P1/4p1P1/4Ppq1/1PP5/P4P2/RNB1K3 w Q - 1 21"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "20"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01VXI"]
 [PuzzleRating "1569"]
 [Difficulty "★★"]
 [Themes "['attraction', 'crushing', 'middlegame', 'pin', 'veryLong']"]
 
-{ Lichess Tactical Exercise #12
+{ PRACTICE EXERCISE #12
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 01VXI
 Difficulty Rating: 1569 (★★)
 Themes: ['attraction', 'crushing', 'middlegame', 'pin', 'veryLong']
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gh7,Gh8][%cal Gh7h8] }
 21. Qh8+ { Forcing check! [%csl Gh8][%cal Gh7h8] } 21... Ng8
 { [%csl Gg8][%cal Ge7g8] } 22. Ba3+ { Forcing check! [%csl Ga3][%cal Gc1a3] }
@@ -736,7 +875,7 @@ Objective: Find the forced tactical sequence! [%csl Gh7,Gh8][%cal Gh7h8] }
 
 
 
-[Event "Chapter 20: Weak Points - Lichess Exercise 13"]
+[Event "Weak Points - Practice 13"]
 [Site "https://lichess.org/training/01nLm"]
 [Date "2026.10.11"]
 [Round "20.63"]
@@ -746,20 +885,20 @@ Objective: Find the forced tactical sequence! [%csl Gh7,Gh8][%cal Gh7h8] }
 [FEN "8/4p1k1/5pp1/4pb1p/2B1N2P/p4Q2/2qNK3/8 b - - 1 40"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "20"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01nLm"]
 [PuzzleRating "1766"]
 [Difficulty "★★★"]
 [Themes "['crushing', 'endgame', 'master', 'pin', 'short']"]
 
-{ Lichess Tactical Exercise #13
+{ PRACTICE EXERCISE #13
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 01nLm
 Difficulty Rating: 1766 (★★★)
 Themes: ['crushing', 'endgame', 'master', 'pin', 'short']
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gf5,Gg4][%cal Gf5g4] }
 40... Bg4 { [%csl Gg4][%cal Gf5g4] } 41. Qxg4 { [%csl Gg4][%cal Gf3g4] } 41...
 hxg4
@@ -767,7 +906,7 @@ hxg4
 
 
 
-[Event "Chapter 20: Weak Points - Lichess Exercise 14"]
+[Event "Weak Points - Practice 14"]
 [Site "https://lichess.org/training/0095W"]
 [Date "2026.10.11"]
 [Round "20.64"]
@@ -777,20 +916,20 @@ hxg4
 [FEN "8/pp1r2kp/q2P1ppb/4N3/4P3/1Q5P/PPR2PP1/6K1 b - - 0 32"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "20"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "0095W"]
 [PuzzleRating "1800"]
 [Difficulty "★★★"]
 [Themes "['advantage', 'endgame', 'hangingPiece', 'short']"]
 
-{ Lichess Tactical Exercise #14
+{ PRACTICE EXERCISE #14
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 0095W
 Difficulty Rating: 1800 (★★★)
 Themes: ['advantage', 'endgame', 'hangingPiece', 'short']
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gf6,Ge5][%cal Gf6e5] }
 32... fxe5 { [%csl Ge5][%cal Gf6e5] } 33. Rc7 { [%csl Gc7][%cal Gc2c7] } 33...
 Qxd6
@@ -798,7 +937,7 @@ Qxd6
 
 
 
-[Event "Chapter 20: Weak Points - Lichess Exercise 15"]
+[Event "Weak Points - Practice 15"]
 [Site "https://lichess.org/training/01lcr"]
 [Date "2026.10.11"]
 [Round "20.65"]
@@ -808,20 +947,20 @@ Qxd6
 [FEN "2r3k1/5p1p/4pQpP/Bb1p4/p2P4/q2BPP2/1rPK2P1/3R3R b - - 0 25"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "20"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01lcr"]
 [PuzzleRating "1848"]
 [Difficulty "★★★"]
 [Themes "['deflection', 'mate', 'mateIn2', 'middlegame', 'pin', 'short']"]
 
-{ Lichess Tactical Exercise #15
+{ PRACTICE EXERCISE #15
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 01lcr
 Difficulty Rating: 1848 (★★★)
 Themes: ['deflection', 'mate', 'mateIn2', 'middlegame', 'pin', 'short']
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Ga3,Gd3,Rd2][%cal Ga3d3] }
 25... Qxd3+ { Forcing check! [%csl Gd3][%cal Ga3d3] } 26. Ke1
 { [%csl Ge1][%cal Gd2e1] } 26... Qxe3#
@@ -829,7 +968,7 @@ Objective: Find the forced tactical sequence! [%csl Ga3,Gd3,Rd2][%cal Ga3d3] }
 
 
 
-[Event "Chapter 20: Weak Points - Lichess Exercise 16"]
+[Event "Weak Points - Practice 16"]
 [Site "https://lichess.org/training/00Yqw"]
 [Date "2026.10.11"]
 [Round "20.66"]
@@ -839,20 +978,20 @@ Objective: Find the forced tactical sequence! [%csl Ga3,Gd3,Rd2][%cal Ga3d3] }
 [FEN "1Qbk1b1r/3r1pp1/p1BP3p/8/3q4/6P1/1PP3PP/1K5R w - - 1 34"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "20"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00Yqw"]
 [PuzzleRating "1880"]
 [Difficulty "★★★"]
 [Themes "['crushing', 'middlegame', 'pin', 'short']"]
 
-{ Lichess Tactical Exercise #16
+{ PRACTICE EXERCISE #16
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 00Yqw
 Difficulty Rating: 1880 (★★★)
 Themes: ['crushing', 'middlegame', 'pin', 'short']
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gc6,Gd7][%cal Gc6d7] }
 34. Bxd7 { [%csl Gd7][%cal Gc6d7] } 34... Qc5 { [%csl Gc5][%cal Gd4c5] } 35.
 Bxc8
@@ -860,7 +999,7 @@ Bxc8
 
 
 
-[Event "Chapter 20: Weak Points - Lichess Exercise 17"]
+[Event "Weak Points - Practice 17"]
 [Site "https://lichess.org/training/01M1X"]
 [Date "2026.10.11"]
 [Round "20.67"]
@@ -870,20 +1009,20 @@ Bxc8
 [FEN "4r3/4bpkp/3P2pN/6P1/1p2qn1P/5N2/1P1Q1P2/3R2K1 b - - 0 30"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "20"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01M1X"]
 [PuzzleRating "1936"]
 [Difficulty "★★★"]
 [Themes "['crushing', 'hangingPiece', 'middlegame', 'short']"]
 
-{ Lichess Tactical Exercise #17
+{ PRACTICE EXERCISE #17
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 01M1X
 Difficulty Rating: 1936 (★★★)
 Themes: ['crushing', 'hangingPiece', 'middlegame', 'short']
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Ge4,Gf3][%cal Ge4f3] }
 30... Qxf3 { [%csl Gf3][%cal Ge4f3] } 31. Qd4+
 { Forcing check! [%csl Gd4][%cal Gd2d4] } 31... f6
@@ -891,7 +1030,7 @@ Objective: Find the forced tactical sequence! [%csl Ge4,Gf3][%cal Ge4f3] }
 
 
 
-[Event "Chapter 20: Weak Points - Lichess Exercise 18"]
+[Event "Weak Points - Practice 18"]
 [Site "https://lichess.org/training/00lJm"]
 [Date "2026.10.11"]
 [Round "20.68"]
@@ -901,20 +1040,20 @@ Objective: Find the forced tactical sequence! [%csl Ge4,Gf3][%cal Ge4f3] }
 [FEN "7k/ppp1nrp1/3pN3/7p/3P3P/2P2RK1/PP3QP1/1q5r w - - 0 27"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "20"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00lJm"]
 [PuzzleRating "1981"]
 [Difficulty "★★★"]
 [Themes "['advantage', 'hangingPiece', 'middlegame', 'short']"]
 
-{ Lichess Tactical Exercise #18
+{ PRACTICE EXERCISE #18
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 00lJm
 Difficulty Rating: 1981 (★★★)
 Themes: ['advantage', 'hangingPiece', 'middlegame', 'short']
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gf3,Gf7][%cal Gf3f7] }
 27. Rxf7 { [%csl Gf7][%cal Gf3f7] } 27... Qd3+
 { Forcing check! [%csl Gd3][%cal Gb1d3] } 28. Qf3
@@ -922,7 +1061,7 @@ Objective: Find the forced tactical sequence! [%csl Gf3,Gf7][%cal Gf3f7] }
 
 
 
-[Event "Chapter 20: Weak Points - Lichess Exercise 19"]
+[Event "Weak Points - Practice 19"]
 [Site "https://lichess.org/training/00kZO"]
 [Date "2026.10.11"]
 [Round "20.69"]
@@ -932,20 +1071,20 @@ Objective: Find the forced tactical sequence! [%csl Gf3,Gf7][%cal Gf3f7] }
 [FEN "3Q4/3qrRbk/p2p2p1/1p2r2p/2p1P1bP/6N1/PP4P1/1B3R1K w - - 12 38"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "20"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00kZO"]
 [PuzzleRating "2147"]
 [Difficulty "★★★"]
 [Themes "['advantage', 'long', 'middlegame', 'pin']"]
 
-{ Lichess Tactical Exercise #19
+{ PRACTICE EXERCISE #19
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 00kZO
 Difficulty Rating: 2147 (★★★)
 Themes: ['advantage', 'long', 'middlegame', 'pin']
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gd8,Gf8][%cal Gd8f8] }
 38. Qf8 { [%csl Gf8][%cal Gd8f8] } 38... Rxf7 { [%csl Gf7][%cal Ge7f7] } 39.
 Rxf7 { [%csl Gf7][%cal Gf1f7] } 39... Qxf7 { [%csl Gf7][%cal Gd7f7] } 40. Qxf7
@@ -953,7 +1092,7 @@ Rxf7 { [%csl Gf7][%cal Gf1f7] } 39... Qxf7 { [%csl Gf7][%cal Gd7f7] } 40. Qxf7
 
 
 
-[Event "Chapter 20: Weak Points - Lichess Exercise 20"]
+[Event "Weak Points - Practice 20"]
 [Site "https://lichess.org/training/01Dor"]
 [Date "2026.10.11"]
 [Round "20.70"]
@@ -963,20 +1102,20 @@ Rxf7 { [%csl Gf7][%cal Gf1f7] } 39... Qxf7 { [%csl Gf7][%cal Gd7f7] } 40. Qxf7
 [FEN "8/3k2P1/3PQ3/p1q2p2/1p6/1P4r1/P1P5/1K1R4 b - - 0 39"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "20"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01Dor"]
 [PuzzleRating "2185"]
 [Difficulty "★★★"]
 [Themes "['crushing', 'endgame', 'hangingPiece', 'long', 'master']"]
 
-{ Lichess Tactical Exercise #20
+{ PRACTICE EXERCISE #20
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 01Dor
 Difficulty Rating: 2185 (★★★)
 Themes: ['crushing', 'endgame', 'hangingPiece', 'long', 'master']
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gd7,Ge6][%cal Gd7e6] }
 39... Kxe6 { [%csl Ge6][%cal Gd7e6] } 40. d7 { [%csl Gd7][%cal Gd6d7] } 40...
 Rg2 { [%csl Gg2][%cal Gg3g2] } 41. g8=B+
@@ -985,7 +1124,7 @@ Rg2 { [%csl Gg2][%cal Gg3g2] } 41. g8=B+
 
 
 
-[Event "Chapter 20: Weak Points - Lichess Exercise 21"]
+[Event "Weak Points - Practice 21"]
 [Site "https://lichess.org/training/003Ec"]
 [Date "2026.10.11"]
 [Round "20.71"]
@@ -995,20 +1134,20 @@ Rg2 { [%csl Gg2][%cal Gg3g2] } 41. g8=B+
 [FEN "3r4/p4R2/1pb2Pp1/n1p1Qqkp/8/P7/1P4PP/6RK w - - 3 33"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "20"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "003Ec"]
 [PuzzleRating "2245"]
 [Difficulty "★★★"]
 [Themes "['crushing', 'long', 'middlegame', 'pin']"]
 
-{ Lichess Tactical Exercise #21
+{ PRACTICE EXERCISE #21
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 003Ec
 Difficulty Rating: 2245 (★★★)
 Themes: ['crushing', 'long', 'middlegame', 'pin']
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Ge5,Ge3][%cal Ge5e3] }
 33. Qe3+ { Forcing check! [%csl Ge3][%cal Ge5e3] } 33... Qf4
 { [%csl Gf4][%cal Gf5f4] } 34. h4+ { Forcing check! [%csl Gh4][%cal Gh2h4] }
@@ -1017,7 +1156,7 @@ Objective: Find the forced tactical sequence! [%csl Ge5,Ge3][%cal Ge5e3] }
 
 
 
-[Event "Chapter 20: Weak Points - Lichess Exercise 22"]
+[Event "Weak Points - Practice 22"]
 [Site "https://lichess.org/training/004Op"]
 [Date "2026.10.11"]
 [Round "20.72"]
@@ -1027,20 +1166,20 @@ Objective: Find the forced tactical sequence! [%csl Ge5,Ge3][%cal Ge5e3] }
 [FEN "2kr2r1/1bp4n/1pq1p2p/p1P5/1P3B2/P6P/5RP1/RB3QK1 b - - 4 26"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "20"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "004Op"]
 [PuzzleRating "2261"]
 [Difficulty "★★★"]
 [Themes "['crushing', 'deflection', 'kingsideAttack', 'middlegame', 'pin', 'sacrifice', 'skewer', 'veryLong']"]
 
-{ Lichess Tactical Exercise #22
+{ PRACTICE EXERCISE #22
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 004Op
 Difficulty Rating: 2261 (★★★)
 Themes: ['crushing', 'deflection', 'kingsideAttack', 'middlegame', 'pin', 'sacrifice', 'skewer', 'veryLong']
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gd8,Gd1][%cal Gd8d1] }
 26... Rd1 { [%csl Gd1][%cal Gd8d1] } 27. Qxd1 { [%csl Gd1][%cal Gf1d1] } 27...
 Rxg2+ { Forcing check! [%csl Gg2][%cal Gg8g2] } 28. Kf1
@@ -1050,7 +1189,7 @@ Rxg2+ { Forcing check! [%csl Gg2][%cal Gg8g2] } 28. Kf1
 
 
 
-[Event "Chapter 20: Weak Points - Lichess Exercise 23"]
+[Event "Weak Points - Practice 23"]
 [Site "https://lichess.org/training/006XF"]
 [Date "2026.10.11"]
 [Round "20.73"]
@@ -1060,20 +1199,20 @@ Rxg2+ { Forcing check! [%csl Gg2][%cal Gg8g2] } 28. Kf1
 [FEN "r5kr/pp1qb1p1/2p4p/3pP2Q/3Pb3/2P1B3/PP4PP/R4RK1 w - - 2 18"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "20"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "006XF"]
 [PuzzleRating "2372"]
 [Difficulty "★★★"]
 [Themes "['advantage', 'long', 'middlegame', 'pin']"]
 
-{ Lichess Tactical Exercise #23
+{ PRACTICE EXERCISE #23
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 006XF
 Difficulty Rating: 2372 (★★★)
 Themes: ['advantage', 'long', 'middlegame', 'pin']
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gh5,Gf7][%cal Gh5f7] }
 18. Qf7+ { Forcing check! [%csl Gf7][%cal Gh5f7] } 18... Kh7
 { [%csl Gh7][%cal Gg8h7] } 19. Rf6 { [%csl Gf6][%cal Gf1f6] } 19... Bxf6
@@ -1082,7 +1221,7 @@ Objective: Find the forced tactical sequence! [%csl Gh5,Gf7][%cal Gh5f7] }
 
 
 
-[Event "Chapter 20: Weak Points - Lichess Exercise 24"]
+[Event "Weak Points - Practice 24"]
 [Site "https://lichess.org/training/00bmj"]
 [Date "2026.10.11"]
 [Round "20.74"]
@@ -1092,20 +1231,20 @@ Objective: Find the forced tactical sequence! [%csl Gh5,Gf7][%cal Gh5f7] }
 [FEN "r2q1k1r/p1p2ppp/1p6/8/1Q1n2b1/5NP1/PP1N1PP1/3RKB1R b K - 3 15"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "20"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00bmj"]
 [PuzzleRating "2476"]
 [Difficulty "★★★"]
 [Themes "['advantage', 'defensiveMove', 'opening', 'pin', 'veryLong']"]
 
-{ Lichess Tactical Exercise #24
+{ PRACTICE EXERCISE #24
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 00bmj
 Difficulty Rating: 2476 (★★★)
 Themes: ['advantage', 'defensiveMove', 'opening', 'pin', 'veryLong']
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gc7,Gc5][%cal Gc7c5] }
 15... c5 { [%csl Gc5][%cal Gc7c5] } 16. Qc4 { [%csl Gc4][%cal Gb4c4] } 16...
 Qe7+ { Forcing check! [%csl Ge7][%cal Gd8e7] } 17. Be2
