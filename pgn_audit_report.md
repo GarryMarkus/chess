@@ -1937,3 +1937,42 @@ The following 19 positions from Chapter 3 are given purely as tactical diagrams 
 - **Automated PGN Linter (`docs/validate_pgn.py`):** **0 issues across all 5 files.**
 - **Move Legality & Board Consistency:** **100% legal moves verified under `python-chess`.**
 - **Course Master Verification:** Rebuilt `Complete_Course_All_Chapters.pgn` with exactly 1,079 games verified.
+
+
+---
+
+## Chapter 02: Pawn weaknesses (Boost Your Chess 1)
+
+### 1. Scope & Artifacts
+- **Course:** Boost Your Chess 1: The Fundamentals (`yusupov_boost_1`)
+- **Module:** Chapter 02 — Pawn weaknesses
+- **Generated Files:**
+  1. `chapters/yusupov_boost_1/Chapter02_Pawn_weaknesses/Chapter02_Pawn_weaknesses.pgn` (39 games)
+  2. `PGN Database/yusupov_boost_1/Chapter02_Pawn_weaknesses.pgn` (39 games)
+  3. `PGN Database/yusupov_boost_1/modules/Chapter02_Theory.pgn` (3 games)
+  4. `PGN Database/yusupov_boost_1/modules/Chapter02_Book_Exercises.pgn` (12 games)
+  5. `PGN Database/yusupov_boost_1/modules/Chapter02_Lichess_Exercises.pgn` (24 games)
+  6. Booklet TeX & PDF: `Chapter02_Pawn_weaknesses.tex`, `Chapter02_Pawn_weaknesses.pdf` (15 pages, 100% layout pass)
+  7. Board Diagrams: 43 high-resolution rendered diagrams in `build/diagrams/`
+
+### 2. Header Compliance (Rule A)
+- Zero `Chapter XX:` prefixes in `[Event]` tags.
+- Zero forbidden `[Chapter]` tags.
+- Author name Yusupov systematically replaced with neutral `[White "White"]` / `[Black "Black"]` player tags.
+- Starting diagram positions explicitly marked with `Position given as a starting diagram.` in root comments.
+
+### 3. Tree Reconstruction & Mainline-First (Rule B)
+- Enforced strict mainline-first tree architecture: parent nodes unconditionally receive the textbook solution first as `variations[0]` before candidate mistakes/sidelines.
+- Zero hidden or bare SAN tokens in comments across all games and exercises.
+
+### 4. Theory & Pedagogy (Rules C & D)
+- Three full instructional examples:
+  - 2.01: Y. Averbakh – M. Taimanov, Moscow 1948 (Pawn Islands in the Endgame)
+  - 2.02: B. Spassky – Y. Averbakh, Kharkov 1963 (Fixing and Attacking the Backward Pawn)
+  - 2.03: E. Eger – M. Taimanov, Luxembourg 1963 (Shattering the Opponent's Pawn Structure)
+- Scoring rubric with 17-point threshold table attached to Exercise 12 root comment.
+- Standardized visual markup (`%cal` and `%csl`) across all games.
+
+### 5. Validation Sign-Off
+- Automated PGN Linter (`docs/validate_pgn.py`): **0 issues across all 5 files.**
+- Layout checker (`tools/check_layout.py`): **0 overfull, 0 underfull, 100% layout pass.**
