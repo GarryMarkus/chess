@@ -1,481 +1,614 @@
-[Event "Chapter 13: Realizing a Material Advantage - Simplification (Example 1)"]
-[Site "Analysis"]
-[Date "2008.??.??"]
+[Event "Realizing a Material Advantage - Example 01"]
+[Site "Minsk"]
+[Date "1979.??.??"]
 [Round "13.01"]
-[White "Theory Example"]
-[Black "Theory Example"]
+[White "White"]
+[Black "T. Georgadze"]
 [Result "1-0"]
 [FEN "1r2r1k1/p4pp1/2p4p/2R1P3/4N2q/7P/P5P1/1B3QK1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "13"]
 [Section "Theory"]
-[Topic "Simplification (Example 1)"]
+[Topic "Attacking Play"]
 
-{ With a material advantage, the simplest route to victory is systematic simplification. }
-1. Nd6 { White creates a fork against f7 and e8 while threatening the queen. }
-1... Qd4+ 2. Qf2 { Offering queen trade. } 2... Qxf2+ 3. Kxf2 Rxb1 4. Nxe8
-{ White captures the rook and secures a trivial technical win. } 1-0
+{ Realizing a Material Advantage: Attacking Play.
+Position given as a starting diagram.
+
+The side which has an advantage in material can employ one of two fundamentally different strategies: direct attacking play or simplification into a winning endgame.
+
+Whenever we possess more active minor pieces than our opponent, the best strategy is usually to play for an attack. Because we have superior forces, the opponent cannot muster enough defenders to protect all critical squares.
+
+White has a minor piece for a rook and pawn. In the middlegame, White's bishop and knight form a lethal attacking tandem. [%csl Gc2,Gd3,Gh7][%cal b1c2,c2d3,d3h7] }
+1. Bc2 $1
+{ Reorganizing the bishop along the lethal b1-h7 diagonal to prepare a direct king assault. [%cal b1c2] }
+1... Re6 2. Qd3
+{ Setting up battery threats against the black king. [%csl Gh7][%cal d3h7] }
+2... Rd8 { Erroneous defense allowing an immediate knight jump. } ( 2... g6 3.
+Bb3
+{ The black rook is harassed and forced onto an awkward square. [%cal c2b3] }
+3... Re7 4. Qd6 $1
+{ Dominating central penetration! Threatening knight jumps and pawn captures. [%csl Gd6,Gb8][%cal d6b8,d6e7] }
+4... Qe1+ ( 4... Rbb7 5. Qxg6+ { Shattering Black's king defense (+-). } ) (
+4... Rb4 5. Nf6+ $1
+{ Black resigned. After the king moves to g7, White takes the e7-rook with a decisive advantage (+-). [%csl Ge7,Gg7][%cal f6e7,d6e7] }
+) 5. Kh2 Qxe4 6. Qxe7 Qf4+ 7. Kg1 Qe3+ 8. Kh1
+{ White's king safely escapes all checks (+-). } ) 3. Nf6+
+{ Decisive fork winning queen or delivering checkmate (+-). } 1-0
 
 
 
-[Event "Chapter 13: Realizing a Material Advantage - Trading Queens (Part 1)"]
-[Site "Moscow 1936"]
-[Date "2008.??.??"]
+[Event "Realizing a Material Advantage - Example 02"]
+[Site "Moscow"]
+[Date "1936.??.??"]
 [Round "13.02"]
-[White "J. Capablanca -- V. Ragozin"]
-[Black "Theory Example"]
+[White "J. Capablanca"]
+[Black "V. Ragozin"]
 [Result "1-0"]
 [FEN "r3r1k1/Bbp2ppn/3b3p/7q/Q3P3/P1N2N1P/1P3PP1/R3R1K1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "13"]
 [Section "Theory"]
-[Topic "Trading Queens (Part 1)"]
+[Topic "Playing to Simplify the Position"]
 
-{ Capablanca demonstrates the principle: with two extra pawns, White aims for total simplification. }
-1. Qb5 { Offering a queen exchange that eliminates Black's active chances. }
-1... Qxb5 2. Nxb5 Bf4 3. Be3 { Neutralizing the bishop pair. } 3... Bxe3 4.
-Rxe3 { White's central pawns are completely secure. } 1-0
+{ Playing to Simplify the Position: J. Capablanca vs. V. Ragozin, Moscow 1936.
+Position given as a starting diagram.
+
+The second method consists of aiming for a simplification of the position. You try to swap off pieces and aim for the endgame. In the endgame, you can convert your advantage in material without having to worry too much about enemy counterplay.
+
+With fewer pieces on the board, the effectiveness of an extra pawn or piece is all the greater! [%csl Gb5,Gq4][%cal a4b5] }
+1. Qb5 $1
+{ With two extra pawns, White forces queen simplification. Although White returns one pawn, White consolidates completely. [%cal a4b5] }
+( 1. Qd4 { Unpinning attempt runs into dynamic counterplay. } 1... Qa5
+{ Black equalizes with counter-pressure (=+). } ) ( 1. Nb5 { Inaccurate move. }
+1... Bc6 2. Nfd4 Rxa7 { Black regains the piece (=). } ) 1... Qxb5 2. Nxb5 Rxe4
+3. Rxe4 Bxe4 4. Nd2 Bd3 5. Nxd6 cxd6
+{ Recapturing allows White connected passed pawns. } ( 5... Rxa7 6. N6e4 Nf8 7.
+Nc5 Bf5 8. Nf3 Ne6 9. Rc1 Kf8 10. Nxe6+ Bxe6
+{ White transitions into a completely winning technical endgame (+-). } ) 6.
+Bb8 { White easily converts the outside passers (+-). } 1-0
 
 
 
-[Event "Chapter 13: Realizing a Material Advantage - Restricting Counterplay (Part 2)"]
-[Site "Moscow 1936"]
-[Date "2008.??.??"]
+[Event "Realizing a Material Advantage - Example 03"]
+[Site "Moscow"]
+[Date "1936.??.??"]
 [Round "13.03"]
-[White "J. Capablanca -- V. Ragozin"]
-[Black "Theory Example"]
+[White "J. Capablanca"]
+[Black "V. Ragozin"]
 [Result "1-0"]
 [FEN "5k2/r1p2pp1/4b2p/8/8/P4N1P/1P3PP1/2R3K1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "13"]
 [Section "Theory"]
-[Topic "Restricting Counterplay (Part 2)"]
+[Topic "Controlling the Board"]
 
-{ White's plan consists of preventing the activation of Black's pieces. } 1.
-Nd4 { Centralizing the knight and taking away active squares. } 1... Bd7 2. Rc3
-Ke7 3. b4 { Expanding on the queenside to fix Black's backward c-pawn. } 3...
-Kd6 4. f4 { Solidifying central control. } 1-0
+{ Controlling the Board: J. Capablanca vs. V. Ragozin, Moscow 1936.
+Position given as a starting diagram.
+
+Capablanca's plan: prevent the advance of the c-pawn (which would otherwise allow Black counterplay) and control the entire board as far as the 5th rank.
+
+Important Rule: The side with the advantage in material should try to exchange pieces, but avoid exchanging pawns! Many endgames with an extra piece but no pawns cannot be won. [%csl Gd4,Gc7][%cal f3d4,c1c7] }
+1. Nd4 $1
+{ Dominating central post, cementing the clamp on the c-pawn. [%cal f3d4] }
+1... Rb7 2. b4 Bd7 3. f4 Ke7 4. Kf2 Ra7 5. Rc3 Kd6 6. Rd3 Ke7 7. Ke3
+{ White controls the board completely and will advance the queenside pawns (+-). }
+1-0
 
 
 
-[Event "Chapter 13: Realizing a Material Advantage - Retaining Pawns in Endgames"]
-[Site "Analysis"]
-[Date "2008.??.??"]
+[Event "Realizing a Material Advantage - Example 04"]
+[Site "Bundesliga"]
+[Date "2001.??.??"]
 [Round "13.04"]
-[White "Theoretical Endgame"]
-[Black "Theory Example"]
+[White "White"]
+[Black "U. Boensch"]
 [Result "1-0"]
 [FEN "8/2R2pk1/6p1/8/2B1K1P1/8/5r2/8 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "13"]
 [Section "Theory"]
-[Topic "Retaining Pawns in Endgames"]
+[Topic "The Transition to a Won Pawn Ending"]
 
-{ Exchange pieces, but avoid exchanging pawns! Retaining pawns guarantees winning chances. }
-1. g5 { Fixing Black's pawns on dark squares. } 1... Rf5 2. Rxf7+
-{ Trading into a known winning pawn ending. } 2... Rxf7 3. Bxf7 Kxf7 4. Kd5
-{ White seizes the opposition and wins trivially. } 1-0
+{ The Transition to a Won Pawn Ending: Bundesliga 2001.
+Position given as a starting diagram.
+
+One extremely reliable method of converting an extra piece is liquidating into a winning pawn ending. White prepares an exchanging combination that removes all remaining pieces. [%csl Gg5,Gf7][%cal g4g5,c7f7,c4f7] }
+1. g5 $1
+{ Fixing Black's pawns on dark squares before liquidating. [%cal g4g5] } 1...
+Rf5 2. Rxf7+ $1 { Beginning the forcing liquidating combination! [%cal c7f7] }
+2... Rxf7 3. Bxf7 Kxf7 4. Kd5
+{ White seizes the opposition and easily marches to win the remaining black pawns (+-). 1-0 }
+1-0
 
 
 
-[Event "Chapter 13: Realizing a Material Advantage - Returning Material to Defuse Threats"]
-[Site "Moscow 1992"]
-[Date "2008.??.??"]
+[Event "Realizing a Material Advantage - Example 05"]
+[Site "Moscow"]
+[Date "1992.??.??"]
 [Round "13.05"]
-[White "A. Yusupov -- A. Shirov"]
-[Black "Theory Example"]
+[White "White"]
+[Black "A. Shirov"]
 [Result "1-0"]
 [FEN "4Q3/5p1k/p2p2pb/5r1N/2P1B3/7P/P3RPK1/1r2n3 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "13"]
 [Section "Theory"]
-[Topic "Returning Material to Defuse Threats"]
+[Topic "Returning Part of the Material"]
 
-{ Returning a portion of extra material can extinguish all enemy counterplay. }
-1. Rxe1 { Eliminating Black's dangerous passed knight. } 1... Rxe1 2. Bxf5
-{ Winning the exchange. } 2... Rxe8 3. Nf6+ Kg7 4. Nxe8+ Kf8 5. Bd7
-{ Black resigned due to decisive material deficit. } 1-0
+{ Returning Part of the Material Advantage: Moscow 1992.
+Position given as a starting diagram.
+
+Sometimes, in order to simplify our task and eliminate any counterplay, we can return part of our material advantage to enter a trivially won ending. [%csl Ge1,Gf5][%cal e2e1,e4f5] }
+1. Rxe1 $1
+{ Returning the exchange to eliminate Black's advanced knight and counter-threats. [%cal e2e1] }
+( 1. Kg3 { Also completely winning, but requiring sharper calculations. } )
+1... Rxe1 2. Bxf5 Rxe8 3. Nf6+ $1
+{ A devastating royal fork recovering the queen with a winning minor piece advantage! [%csl Gg7,Ge8][%cal f6g7,f6e8] }
+3... Kh8 ( 3... Kg7 4. Nxe8+ Kf8 5. Bd7
+{ Black resigned. White retains an extra piece and dominates the position (+-). }
+) 4. Nxe8 gxf5 5. Nxd6 Bf8 6. c5 { White's passed c-pawn decides easily (+-). }
+1-0
 
 
 
-[Event "Chapter 13: Realizing a Material Advantage - Smyslov's Technique (Part 1)"]
-[Site "Zurich 1953"]
-[Date "2008.??.??"]
+[Event "Realizing a Material Advantage - Example 06"]
+[Site "Zurich"]
+[Date "1953.??.??"]
 [Round "13.06"]
-[White "S. Gligoric -- V. Smyslov"]
-[Black "Theory Example"]
+[White "S. Gligoric"]
+[Black "V. Smyslov"]
 [Result "0-1"]
 [FEN "2r2rk1/p4ppp/1p2pn2/4p3/2P1P3/1PN3P1/P2R1PK1/R7 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "13"]
 [Section "Theory"]
 [Topic "Smyslov's Technique (Part 1)"]
 
-{ Smyslov demonstrates how methodical trading limits counter-chances. } 1...
-Rfd8 { Contesting the open d-file. } 2. Rad1 Rxd2
-{ White has fewer chances with one pair of rooks exchanged. } 3. Rxd2 Kf8
-{ Centralizing the king in the endgame. } 4. f3 Ke7 0-1
+{ Allow No Counterplay: S. Gligoric vs. V. Smyslov, Zurich 1953.
+Position given as a starting diagram.
+
+As soon as they have acquired an advantage in material, some players make a great mistake: they think they have already won the game, their concentration lapses, and they simply wait for the opponent to resign.
+
+Such behaviour is often punished! In such situations we must play with even greater care and allow no counterplay. [%csl Gd8,Gd2][%cal f8d8,d8d2] }
+1... Rfd8 $1
+{ The exchange of rooks will limit the opponent's counter-chances. [%cal f8d8] }
+2. Rad1 Rxd2 { White has fewer chances with one rook than with two. } 3. Rxd2
+Kf8 { The king heads for the centre to protect the squares on the d-file. } 4.
+f3 Ke7 { Black has neutralized White's counterplay on the d-file (-+). } 0-1
 
 
 
-[Event "Chapter 13: Realizing a Material Advantage - Smyslov's Technique (Part 2)"]
-[Site "Zurich 1953"]
-[Date "2008.??.??"]
+[Event "Realizing a Material Advantage - Example 07"]
+[Site "Zurich"]
+[Date "1953.??.??"]
 [Round "13.07"]
-[White "S. Gligoric -- V. Smyslov"]
-[Black "Theory Example"]
+[White "S. Gligoric"]
+[Black "V. Smyslov"]
 [Result "0-1"]
 [FEN "2r5/p3kppp/1p2pn2/4p3/2P1P3/1PN2PP1/P2R1K2/8 b - - 2 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "13"]
 [Section "Theory"]
 [Topic "Smyslov's Technique (Part 2)"]
 
-{ Black advances on the kingside while keeping White contained on the queenside. }
-1... h5 2. Ke3 g5 3. Rh2 Rd8
-{ Black methodically improves his position without haste. } 4. Rh1 g4
-{ Fixing White's kingside pawn structure. } 0-1
+{ Flank Expansion: S. Gligoric vs. V. Smyslov, Zurich 1953.
+Position given as a starting diagram.
+
+White is strong on the queenside, Black on the kingside. So Black attacks on the kingside, where he has superior forces, methodically improving without haste. [%csl Gh5,Gg5][%cal h7h5,g7g5] }
+1... h5 $1
+{ Beginning kingside expansion where Black has more forces. [%cal h7h5] } 2.
+Ke3 g5 3. Rh2 Rd8 $1
+{ Black methodically improves his position, without haste. [%cal c8d8] } 4. Rh1
+g4 $1 { Fixing White's kingside weaknesses. [%cal g5g4] } 5. fxg4 Nxg4+ 6. Ke2
+Nf6 7. Ke3 Rd4 { Targeting the weak e4-pawn. } 8. Rf1 Ng4+ 9. Ke2
+{ Black maintains full control and prepares the next stage (-+). } 0-1
 
 
 
-[Event "Chapter 13: Realizing a Material Advantage - Smyslov's Technique (Part 3)"]
-[Site "Zurich 1953"]
-[Date "2008.??.??"]
+[Event "Realizing a Material Advantage - Example 08"]
+[Site "Zurich"]
+[Date "1953.??.??"]
 [Round "13.08"]
-[White "S. Gligoric -- V. Smyslov"]
-[Black "Theory Example"]
+[White "S. Gligoric"]
+[Black "V. Smyslov"]
 [Result "0-1"]
 [FEN "8/p3kp2/1p2p3/4p2p/2PrP1n1/1PN3P1/P3K3/5R2 b - - 7 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "13"]
 [Section "Theory"]
 [Topic "Smyslov's Technique (Part 3)"]
 
-{ Black transfers the king to safety to unburden his pieces. } 1... Kf8
-{ Heading toward g7 and f6. } 2. Rd1 Ke7 3. Rxd4 exd4 4. Nb5 a6 0-1
+{ King Transfer: S. Gligoric vs. V. Smyslov, Zurich 1953.
+Position given as a starting diagram.
+
+Black has found a logical plan: transferring the king to the kingside to support the passed pawns.
+
+In the endgame, you should attempt to coordinate the pieces, create a passed pawn, support it, and escort it to the queening square. [%csl Gf8,Gg7][%cal e7f8,f8g7] }
+1... Kf8 $1
+{ Transferring the king to the kingside to escort the pawns. [%cal e7f8] } 2.
+Rf3 Kg7 3. Rd3
+{ White challenges the d4-rook, leading to the decisive liquidation (-+). } 0-1
 
 
 
-[Event "Chapter 13: Realizing a Material Advantage - Smyslov's Technique (Part 4)"]
-[Site "Zurich 1953"]
-[Date "2008.??.??"]
+[Event "Realizing a Material Advantage - Example 09"]
+[Site "Zurich"]
+[Date "1953.??.??"]
 [Round "13.09"]
-[White "S. Gligoric -- V. Smyslov"]
-[Black "Theory Example"]
+[White "S. Gligoric"]
+[Black "V. Smyslov"]
 [Result "0-1"]
 [FEN "8/p4pk1/1p2p3/4p2p/2PrP1n1/1PNR2P1/P3K3/8 b - - 11 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "13"]
 [Section "Theory"]
 [Topic "Smyslov's Technique (Part 4)"]
 
-{ The final technical stage: trading off White's active rook. } 1... Kf6
-{ Protecting the pawn and driving away White's pieces. } 2. Nb5 Rxd3 3. Kxd3 a5
-{ Fixing the queenside pawns and winning with outside pawn advances. } 0-1
+{ The Winning Liquidation: S. Gligoric vs. V. Smyslov, Zurich 1953.
+Position given as a starting diagram.
+
+White tries to get counterplay on the queenside, so Black changes the route of the king: advancing to f6 to seize the central e5-square after rooks are traded. [%csl Gf6,Ge5][%cal g7f6,f6e5] }
+1... Kf6 $1
+{ Seizing the central e5-square after rooks are exchanged. [%cal g7f6] } ( 1...
+Kg6 { Less precise king retreat. } 2. Rxd4 exd4 3. Nb5 e5 4. Nxa7
+{ White obtains queenside counterplay (+=). } ) 2. Rxd4 exd4 3. Nb5 Ke5
+{ The black king dominates the center and escorts the d-pawn. } 4. Nxa7 Kxe4 5.
+Nc8 ( 5. Nb5 { If White tries to check. } 5... d3+ 6. Kd2 Ne5
+{ Black easily wins with king infiltration (-+). } ) 5... e5
+{ A blunder allowing an unexpected checkmate! } ( 5... d3+ $1
+{ Driving the white king backwards. [%cal d4d3] } 6. Kd2 Kd4 7. c5 ( 7. Nxb6
+Nf6 8. Na4 Ne4+ 9. Kd1 Nxg3 { Black dominates completely (-+). } ) 7... bxc5 8.
+Nd6 Ne5
+{ White resigned. Black's passed pawns and dominant king are unstoppable (-+). 0-1 }
+) 6. Nd6# { A stunning smothered mate checkmate! } 0-1
 
 
 
-[Event "Exercise 13-1: J. Capablanca -- V. Ragozin"]
-[Site "Moscow 1936"]
-[Date "2008.??.??"]
-[Round "13.E01"]
-[White "J. Capablanca -- V. Ragozin"]
-[Black "Exercise (2 points)"]
+[Event "Realizing a Material Advantage - Exercise 01"]
+[Site "Moscow"]
+[Date "1936.??.??"]
+[Round "13.10"]
+[White "White to move"]
+[Black "Exercise 13-01"]
 [Result "1-0"]
 [FEN "8/2pb1p2/r2k2pp/8/1P1K1P2/P3R2P/4N1P1/8 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "13"]
 [Section "Book Exercises"]
-[Topic "Exercise 13-1"]
+[Difficulty "★★"]
+[Points "2"]
 
-{ Exercise 13-1 (2 points). White to move. Activate the queenside pawn majority! }
-1. Nc3
-{ 2 points. Centralizing the knight and activating the queenside pawn majority. }
-( 1. g4
-{ 1 point. Playable on the kingside, but advancing on the queenside is more logical. }
-) ( 1. h4 { 1 point. Less focused than centralizing. } ) 1... f5 2. b5 Rxa3 (
-2... Ra8 3. a4 ( 3. Kc4 Be6+ 4. Kb4 c5+ 5. bxc6 Bg8 6. Nb5+ Kxc6
-{ White retains a dominating advantage (+-). } ) 3... Be6
-{ Black coordinates defensively. } ) 3. Ne4+ fxe4 4. Rxa3 Bxb5 5. Rg3 c5+ 6.
-Kxe4 Bc6+ 7. Kd3 { White wins decisive material (+-). } 1-0
+{ EXERCISE 13-1 (2 points)
+Position given as a starting diagram.
+
+White to move and win.
+Target: Fix the queenside pawns and dominate the board! }
+1. Nc3 $1
+{ Fixing the queenside pawns and activating the knight! (2 points). [%cal e2c3] }
+1... f5 2. b5 $1
+{ Restricting the black rook and fixing the queenside. [%cal b4b5] } 2... Rxa3
+( 2... Ra8 3. a4 { Inaccurate move. } ( 3. Kc4 $1
+{ King march forward to support the passed pawns! [%cal d4c4] } 3... Be6+ 4.
+Kb4 c5+ 5. bxc6 Bg8 6. Nb5+ Kxc6
+{ White retains a dominating position and extra pawn (+-). } ) 3... Be6
+{ Black activates the bishop with defensive counterplay (=). } ) 3. Ne4+ fxe4
+4. Rxa3 { White wins the exchange with a decisive endgame (+-). } 1-0
 
 
 
-[Event "Exercise 13-2: M. Glienke -- A. Yusupov"]
-[Site "Bremen 1998"]
-[Date "2008.??.??"]
-[Round "13.E02"]
-[White "M. Glienke -- A. Yusupov"]
-[Black "Exercise (2 points)"]
+[Event "Realizing a Material Advantage - Exercise 02"]
+[Site "Bremen"]
+[Date "1998.??.??"]
+[Round "13.11"]
+[White "Black to move"]
+[Black "Exercise 13-02"]
 [Result "0-1"]
 [FEN "8/8/6p1/pp1k1p1p/3p3P/1P4P1/P1R1KP2/3r4 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "13"]
 [Section "Book Exercises"]
-[Topic "Exercise 13-2"]
+[Difficulty "★★"]
+[Points "2"]
 
-{ Exercise 13-2 (2 points). Black to move. Force a winning pawn endgame! } 1...
-d3+
-{ 1 point. Forcing a liquidation into a trivially won king-and-pawn ending (-+). }
-( 1... Rg1 2. Kd3 { White centralizes the king and resists. } ) ( 1... Rb1 2.
-Kd3 { White's king reaches the center. } ) 2. Kxd1 dxc2+ 3. Kxc2 Ke4 4. Kd2 Kf3
-5. Ke1 f4 { 1 point. Breaching White's pawn structure (-+). } 6. gxf4 Kxf4 7.
-Ke2 Kg4 8. Ke3 Kxh4 9. Kf4 Kh3 10. Kg5 Kg2 11. f4 Kg3 12. Kxg6 Kxf4 13. Kxh5
-Ke3 14. Kg5 Kd3 15. Kf5 Kc3 16. Ke5 b4 17. Kd5 Kb2
-{ Black easily collects the remaining pawns and wins (-+). } 0-1
+{ EXERCISE 13-2 (2 points)
+Position given as a starting diagram.
+
+Black to move and win.
+Target: Transition to a won pawn ending! }
+1... d3+ $1
+{ Deflecting the white king and liquidating all pieces! (1 point). [%cal d4d3] }
+( 1... Rg1 { Inaccurate rook move. } 2. Rc3
+{ White consolidates the defense (=). } ) 2. Kxd1 dxc2+ 3. Kxc2 Ke4
+{ Centralizing the king toward White's kingside pawns. } 4. Kd2 Kf3 5. Ke1 f4
+$1 { Breaching White's pawn chain! (1 point). [%cal f5f4] } 6. gxf4 Kxf4 7. Ke2
+Kg4 8. Ke3 Kxh4 { Black scoops up the h4-pawn and wins easily (-+). } 0-1
 
 
 
-[Event "Exercise 13-3: A. Yusupov -- N. Short"]
-[Site "Linares 1992"]
-[Date "2008.??.??"]
-[Round "13.E03"]
-[White "A. Yusupov -- N. Short"]
-[Black "Exercise (2 points)"]
+[Event "Realizing a Material Advantage - Exercise 03"]
+[Site "Linares"]
+[Date "1992.??.??"]
+[Round "13.12"]
+[White "White to move"]
+[Black "Exercise 13-03"]
 [Result "1-0"]
 [FEN "7k/6p1/7p/4RN1r/5K2/6P1/8/8 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "13"]
 [Section "Book Exercises"]
-[Topic "Exercise 13-3"]
+[Difficulty "★★"]
+[Points "2"]
 
-{ Exercise 13-3 (2 points). White to move. Force the correct piece exchange! }
-1. Nh4
-{ 2 points. Forcing an advantageous exchange of pieces while retaining the winning pawns (+-). }
-1... g5+ ( 1... Rxe5 2. Kxe5 Kh7 ( 2... g5 3. Nf3 Kg7 4. Kf5 Kf7 5. g4 Kg7 6.
-Nxg5 { Winning the pawn directly (+-). } ( 6. Nd4 Kf7 7. Ne2 Kg7 8. Ng3 Kf7 9.
-Nh5 { White completely dominates the board (+-). } ) ) 3. Kf5 Kg8 4. Kg6 Kf8 5.
-Nf5 { White wins easily (+-). } ) 2. Kg4
-{ White's king steps forward with a decisive win (+-). } 1-0
+{ EXERCISE 13-3 (2 points)
+Position given as a starting diagram.
+
+White to move and win.
+Target: Force the correct piece exchange! }
+1. Nh4 $1
+{ Forcing the correct exchange! Black's rook has nowhere to run. (2 points). [%csl Gh4,Gh5][%cal f5h4,h4h5] }
+1... Rxe5 ( 1... g5+ 2. Kg4 { White wins the pinned rook (+-). } ) ( 1... Rxh4+
+2. gxh4 Kh7 { White's king infiltrates and wins the endgame (+-). } ) 2. Kxe5
+g5 3. Nf3 Kg7 4. Kf5 Kf7 5. g4 Kg7 6. Nd4
+{ White wins easily in the pawn ending (+-). } 1-0
 
 
 
-[Event "Exercise 13-4: A. Yusupov -- N. Short"]
-[Site "Dubai 1986"]
-[Date "2008.??.??"]
-[Round "13.E04"]
-[White "A. Yusupov -- N. Short"]
-[Black "Exercise (1 point)"]
+[Event "Realizing a Material Advantage - Exercise 04"]
+[Site "Dubai Olympiad"]
+[Date "1986.??.??"]
+[Round "13.13"]
+[White "White to move"]
+[Black "Exercise 13-04"]
 [Result "1-0"]
 [FEN "3r3k/7p/1pr2b2/p2p4/8/P6Q/1P5P/5R1K w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "13"]
 [Section "Book Exercises"]
-[Topic "Exercise 13-4"]
+[Difficulty "★"]
+[Points "1"]
 
-{ Exercise 13-4 (1 point). White to move. Find the paralyzing queen move! } 1.
-Qh6
-{ 1 point. Complete paralysis of Black's pieces leaves them helpless against dual threats (+-). }
-1-0
+{ EXERCISE 13-4 (1 point)
+Position given as a starting diagram.
+
+White to move and win.
+Target: Penetrate along the f-file and back rank! }
+1. Qh6 $1
+{ Pinning the bishop and threatening back-rank mate with rook penetration! (1 point). [%csl Gf6,Gf8][%cal h3h6,f1f8] }
+1... Be7 ( 1... Bg7 2. Qxc6 { White wins the undefended rook (+-). } ) 2. Rf8+
+Bxf8 3. Qxf8+ { Checkmate on the back rank! } 1-0
 
 
 
-[Event "Exercise 13-5: Zhuravlev"]
-[Site "Analysis"]
+[Event "Realizing a Material Advantage - Exercise 05"]
+[Site "Study"]
 [Date "2008.??.??"]
-[Round "13.E05"]
-[White "Zhuravlev"]
-[Black "Exercise (2 points)"]
+[Round "13.14"]
+[White "White to move"]
+[Black "Exercise 13-05"]
 [Result "1-0"]
 [FEN "7k/1b5p/2q3p1/5p2/2P4P/8/1P3Q2/2R3K1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "13"]
 [Section "Book Exercises"]
-[Topic "Exercise 13-5"]
+[Difficulty "★★"]
+[Points "2"]
 
-{ Exercise 13-5 (2 points). White to move. Return material to stifle counterplay! }
-1. Qd4+ Kg8 2. Qd5+
-{ 2 points. Returning material to simplify into an easily converted endgame (+-). }
-2... Qxd5 3. cxd5 Bxd5 4. b4 Kf8 5. b5 Ke7 6. b6 Kd6 ( 6... Ke6 7. Rc7 Kd6 (
-7... h6 8. b7 Bxb7 9. Rxb7 Ke5 10. Rb6 g5 11. Rxh6 gxh4 12. Rxh4
-{ White wins with an extra rook (+-). } ) 8. Rxh7 Kc6 9. b7
-{ The passed pawn queens (+-). } ) 7. Rd1 Kc6 8. Rxd5
-{ Decisive pin tactic winning the piece (+-). } 1-0
+{ EXERCISE 13-5 (2 points)
+Position given as a starting diagram.
+
+White to move and win.
+Target: Return part of the material to stifle counterplay! }
+1. Qd4+ { Centralizing queen check. [%cal f2d4] } 1... Kg8 2. Qd5+ $1
+{ Returning the queen to force liquidation into a won rook ending! (2 points). [%cal d4d5] }
+2... Qxd5 3. cxd5 Bxd5 4. b4 $1 { Launching the outside passed b-pawn. } 4...
+Kf8 5. b5 Ke7 6. b6 Kd6 ( 6... Ke6 7. Rc7 $1
+{ Cutting off the black king and securing the b-pawn's promotion (+-). [%cal c1c7] }
+) 7. Rd1 Kc6 8. Rxd5
+{ Decisive rook sacrifice clearing the queening path (+-). } 1-0
 
 
 
-[Event "Exercise 13-6: J. Capablanca -- V. Ragozin"]
-[Site "Moscow 1936"]
-[Date "2008.??.??"]
-[Round "13.E06"]
-[White "J. Capablanca -- V. Ragozin"]
-[Black "Exercise (2 points)"]
+[Event "Realizing a Material Advantage - Exercise 06"]
+[Site "Moscow"]
+[Date "1936.??.??"]
+[Round "13.15"]
+[White "White to move"]
+[Black "Exercise 13-06"]
 [Result "1-0"]
 [FEN "r5b1/8/2k3pp/1N3p2/1K3P2/P3R2P/6P1/8 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "13"]
 [Section "Book Exercises"]
-[Topic "Exercise 13-6"]
+[Difficulty "★★"]
+[Points "2"]
 
-{ Exercise 13-6 (2 points). White to move. Apply the principle of two weaknesses! }
-1. Rd3
-{ 2 points. Invoking the principle of two weaknesses by attacking the kingside pawns (+-). }
-1... g5 2. Rd6+ Kb7 3. Rxh6 ( 3. fxg5 hxg5 4. Rg6 Rf8 5. Rxg5
-{ White wins a second pawn and converts easily (+-). } ) 3... gxf4 4. Rf6
-{ Less precise than the game continuation. } 1-0
+{ EXERCISE 13-6 (2 points)
+Position given as a starting diagram.
+
+White to move and win.
+Target: Advance methodically without rushing! }
+1. Rd3 $1
+{ Seizing the open d-file with tempo! White does not rush. (2 points). [%cal e3d3] }
+1... g5 2. Rd6+ Kb7 3. fxg5 $1
+{ Precise pawn trade opening paths for the rook. } ( 3. Rxh6 gxf4 4. Nd4
+{ Less precise than the main line. } ) 3... hxg5 4. Rg6 Rf8 5. Rxg5
+{ White has won a second pawn and easily converts the ending (+-). } 1-0
 
 
 
-[Event "Exercise 13-7: A. Yusupov -- G. Timoschenko"]
-[Site "Ashkhabad 1978"]
-[Date "2008.??.??"]
-[Round "13.E07"]
-[White "A. Yusupov -- G. Timoschenko"]
-[Black "Exercise (1 point)"]
+[Event "Realizing a Material Advantage - Exercise 07"]
+[Site "Ashkhabad"]
+[Date "1978.??.??"]
+[Round "13.16"]
+[White "White to move"]
+[Black "Exercise 13-07"]
 [Result "1-0"]
 [FEN "8/k1q2p1p/8/1QN5/8/8/P4PPP/4b1K1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "13"]
 [Section "Book Exercises"]
-[Topic "Exercise 13-7"]
+[Difficulty "★"]
+[Points "1"]
 
-{ Exercise 13-7 (1 point). White to move. Force the winning simplification! }
-1. Qd7 { 1 point. Forcing a queen trade into a completely won ending (+-). }
+{ EXERCISE 13-7 (1 point)
+Position given as a starting diagram.
+
+White to move and win.
+Target: Force queen simplification! }
+1. Qd7 $1
+{ Simplifying the position by forcing a queen exchange! (1 point). [%cal b5d7] }
 1... Kb6 2. Qxc7+ Kxc7 3. Kf1 Ba5 4. Ke2 Kc6 5. Ne4 Bd8 6. f4 h6 7. g4 Kd5 8.
-Ng3 Bf6 9. Kf3 Ke6 10. Ke4 Bc3 11. Nf5 h5 12. gxh5 Kf6 13. Ne3 Kg7 14. Ng4 Ba5
-15. f5 { White's kingside pawns advance decisively (+-). } 1-0
+Ng3 { White's extra piece easily decides the ending (+-). } 1-0
 
 
 
-[Event "Exercise 13-8: B. Smith -- A. Yusupov"]
-[Site "Cherry Hill 2002"]
-[Date "2008.??.??"]
-[Round "13.E08"]
-[White "B. Smith -- A. Yusupov"]
-[Black "Exercise (2 points)"]
+[Event "Realizing a Material Advantage - Exercise 08"]
+[Site "Cherry Hill"]
+[Date "2002.??.??"]
+[Round "13.17"]
+[White "Black to move"]
+[Black "Exercise 13-08"]
 [Result "0-1"]
 [FEN "8/5p2/4p1p1/3nP1Nk/pr3P2/R2K2P1/8/8 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "13"]
 [Section "Book Exercises"]
-[Topic "Exercise 13-8"]
+[Difficulty "★★"]
+[Points "2"]
 
-{ Exercise 13-8 (2 points). Black to move. Find the decisive knight sacrifice! }
-1... Nxf4+
-{ 2 points. Decisive knight sacrifice winning the rook endgame (-+). } ( 1...
-Kg4 2. Kd2 { 1 point. Less forceful, allowing White to reorganize. } ) ( 1...
-Rb3+ 2. Rxb3 axb3 3. Nxf7
-{ White retains defensive drawing chances due to reduced material. } ) 2. gxf4
-Rxf4 3. Nh3 Rf3+ 4. Ke2 Rxh3 { Black remains a clear rook ahead (-+). } 0-1
+{ EXERCISE 13-8 (2 points)
+Position given as a starting diagram.
+
+Black to move and win.
+Target: Find the decisive tactical liquidation! }
+1... Nxf4+ $1
+{ Decisive tactical liquidation destroying White's kingside pawns! (2 points). [%cal d5f4] }
+( 1... Kg4 2. Kd2 { White defends stubbornly. } ) 2. gxf4 Rxf4
+{ White resigned due to the simultaneous threats against the white knight and king (-+). }
+0-1
 
 
 
-[Event "Exercise 13-9: D. Pirrot -- A. Yusupov"]
-[Site "Saarbrücken 2002"]
-[Date "2008.??.??"]
-[Round "13.E09"]
-[White "D. Pirrot -- A. Yusupov"]
-[Black "Exercise (2 points)"]
+[Event "Realizing a Material Advantage - Exercise 09"]
+[Site "Saarbruecken"]
+[Date "2002.??.??"]
+[Round "13.18"]
+[White "Black to move"]
+[Black "Exercise 13-09"]
 [Result "0-1"]
 [FEN "8/5Rbk/4p3/3pP2P/1P5p/3r4/3n4/6RK b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "13"]
 [Section "Book Exercises"]
-[Topic "Exercise 13-9"]
+[Difficulty "★★"]
+[Points "2"]
 
-{ Exercise 13-9 (2 points). Black to move. Eliminate counterplay through forced trades! }
-1... Rh3+
-{ 2 points. Forcing the exchange of rooks to extinguish all counterplay (-+). }
-( 1... Rg3 2. Rxg3 { 1 point. Less forcing than checking the king. } ) 2. Kg2
-Rg3+ 3. Kh1 Rxg1+ 4. Kxg1 Kh6 5. b5 Bxe5 6. Kg2 ( 6. b6 Bd4+ 7. Kg2 Bxb6 8.
-Rf6+ Kxh5 9. Rxe6 Nc4
-{ Black secures a decisive knight and passed pawns (-+). } ) 6... Ne4 7. Re7
-Ng5 8. b6 Kxh5 9. b7 h3+ 10. Kg1 Kg4 11. Re8 d4 12. b8=Q Bxb8 13. Rxb8 e5
-{ Black wins easily with connected passed pawns (-+). } 0-1
+{ EXERCISE 13-9 (2 points)
+Position given as a starting diagram.
+
+Black to move and win.
+Target: Trade rooks to eliminate all counterplay! }
+1... Rh3+ $1 { Beginning the forcing rook liquidation! (1 point). [%cal d3h3] }
+2. Kg2 Rg3+ $1 { Forcing the trade of major pieces. [%cal h3g3] } 3. Kh1 Rxg1+
+4. Kxg1 Kh6 $1
+{ Quiet king centralization collecting White's pawns! (1 point). [%cal h7h6] }
+5. b5 Bxe5 6. b6 Bd4+ 7. Kg2 Bxb6 8. Rf6+ Kxh5
+{ Black easily wins with extra minor pieces (-+). } 0-1
 
 
 
-[Event "Exercise 13-10: A. Yusupov -- I. Nemet"]
-[Site "Swiss Team Ch 2001"]
-[Date "2008.??.??"]
-[Round "13.E10"]
-[White "A. Yusupov -- I. Nemet"]
-[Black "Exercise (2 points)"]
+[Event "Realizing a Material Advantage - Exercise 10"]
+[Site "Swiss Team Ch"]
+[Date "2001.??.??"]
+[Round "13.19"]
+[White "White to move"]
+[Black "Exercise 13-10"]
 [Result "1-0"]
 [FEN "4Q3/4p1k1/4Pb2/5Pp1/8/5qNK/5P2/8 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "13"]
 [Section "Book Exercises"]
-[Topic "Exercise 13-10"]
+[Difficulty "★★"]
+[Points "2"]
 
-{ Exercise 13-10 (2 points). White to move. Force the queen exchange! } 1. Qg6+
-{ 1 point. Forcing the trade of queens (+-). } ( 1. Qf7+
-{ 1 point. Equally decisive transposition. } 1... Kh8 2. Qh5+
-{ Transposing to the queen exchange (+-). } ) 1... Kh8 2. Qh5+ { 1 point. }
-2... Qxh5+ 3. Nxh5 Bd4 4. f6 { White's advanced pawn guarantees victory (+-). }
-1-0
+{ EXERCISE 13-10 (2 points)
+Position given as a starting diagram.
+
+White to move and win.
+Target: Force queen trade to snuff out counterplay! }
+1. Qg6+ $1 { Checking the king into the corner! (1 point). [%cal e8g6] } ( 1.
+Qf7+ { Equally good first move giving full credit. } 1... Kh8 2. Qh5+
+{ Transposing to the queen liquidation. } ) 1... Kh8 2. Qh5+ $1
+{ Offering the decisive queen exchange! (1 point). [%cal g6h5] } 2... Qxh5+ 3.
+Nxh5 Bd4 4. f6 $1
+{ Decisive passed pawn push securing victory (+-). [%cal f5f6] } 1-0
 
 
 
-[Event "Exercise 13-11: A. Yusupov -- E. Lobron"]
-[Site "Stockholm 2003"]
-[Date "2008.??.??"]
-[Round "13.E11"]
-[White "A. Yusupov -- E. Lobron"]
-[Black "Exercise (1 point)"]
+[Event "Realizing a Material Advantage - Exercise 11"]
+[Site "Stockholm"]
+[Date "2003.??.??"]
+[Round "13.20"]
+[White "White to move"]
+[Black "Exercise 13-11"]
 [Result "1-0"]
 [FEN "4b1k1/1p3p1p/2r1pp2/p7/1P6/P7/B1n2PPP/2R1R1K1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "13"]
 [Section "Book Exercises"]
-[Topic "Exercise 13-11"]
+[Difficulty "★"]
+[Points "1"]
 
-{ Exercise 13-11 (1 point). White to move. Dislodge the rook and trap the knight! }
-1. Re4 { Premature move allowing counterplay. } ( 1. b5
-{ 1 point. Driving the black rook away from its active outpost (+-). } 1... Rc7
-( 1... Rc3 2. Re2 ( 2. Bb1 { Trapping the knight against the back rank (+-). }
-2... Nxe1 3. Rxc3 Bxb5 4. Re3 { White wins a clean minor piece (+-). } ) 2...
-Nd4 { Black finds tactical counterplay. } ) 2. Bb1 Nxe1 3. Rxc7 Bxb5 4. Rc3
-{ White wins a piece (+-). } ) 1... axb4 2. axb4 Nxb4
-{ Black wins back material. } 1-0
+{ EXERCISE 13-11 (1 point)
+Position given as a starting diagram.
+
+White to move and win.
+Target: Trap the advanced knight! }
+1. b5 $1
+{ Deflecting the rook and paving the way to trap the knight! (1 point). [%cal b4b5] }
+( 1. Re4 { Blunder allowing counterplay. } 1... axb4 2. axb4 Nxb4
+{ Black equalizes with tactics (-+). } ) 1... Rc3 ( 1... Rc7 2. Bb1 Nxe1 3.
+Rxc7 Bxb5 4. Rc3 { White wins a clean piece (+-). } ) 2. Bb1 $1
+{ Pinning and winning the c2-knight along the file (+-)! [%csl Gc2][%cal b1c2,c1c2] }
+1-0
 
 
 
-[Event "Exercise 13-12: S. Djuric -- A. Yusupov"]
-[Site "Sarajevo 1984"]
-[Date "2008.??.??"]
-[Round "13.E12"]
-[White "S. Djuric -- A. Yusupov"]
-[Black "Exercise (2 points)"]
+[Event "Realizing a Material Advantage - Exercise 12"]
+[Site "Sarajevo"]
+[Date "1984.??.??"]
+[Round "13.21"]
+[White "Black to move"]
+[Black "Exercise 13-12"]
 [Result "0-1"]
 [FEN "8/8/8/8/1R1P4/2P2kb1/7r/6K1 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "13"]
 [Section "Book Exercises"]
-[Topic "Exercise 13-12"]
+[Difficulty "★★"]
+[Points "2"]
 
-{ Exercise 13-12 (2 points). Black to move. Create unstoppable mating threats! }
-1... Rh8
-{ 1 point. Setting up unstoppable mating threats with the bishop and rook (-+). }
-( 1... Rh7 { Equally effective winning continuation. } ) 2. Rb2 Ra8
-{ Just as strong and decisive (-+). } ( 2... Re8
-{ 1 point. Penetrating along the open file with decisive mating threats. } 3.
-Rb1 Bf2+ 4. Kf1 Rh8 5. d5 Rh1# { Checkmate on the back rank! } ) 0-1
+{ EXERCISE 13-12 (2 points)
+Position given as a starting diagram.
+
+Black to move and win.
+Target: Construct an inescapable mating net!
+
+Scoring Guide:
+Maximum score: 21 points.
+18-21 points: Excellent.
+15-17 points: Good.
+11-14 points: Pass mark.
+If you scored less than 11 points, review the theory and retry the exercises. }
+1... Rh8 $1
+{ Setting up back-rank mating threats! (1 point). [%csl Gh1][%cal h2h8] } 2.
+Rb2 Re8 $1
+{ White resigned due to the unstoppable back-rank checkmate threats! (1 point). [%csl Ge1][%cal e8e1] }
+0-1
 
 
 
-[Event "Chapter 13: Realizing a Material Advantage - Lichess Exercise 01"]
+[Event "Realizing a Material Advantage - Practice 01"]
 [Site "https://lichess.org/training/00aU5"]
 [Date "2026.10.11"]
 [Round "13.51"]
@@ -485,20 +618,20 @@ Rb1 Bf2+ 4. Kf1 Rh8 5. d5 Rh1# { Checkmate on the back rank! } ) 0-1
 [FEN "8/8/8/p6p/P1K2k1P/8/8/8 w - - 6 48"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "13"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00aU5"]
 [PuzzleRating "763"]
 [Difficulty "★"]
 [Themes "crushing endgame master pawnEndgame short"]
 
-{ Lichess Tactical Exercise #1
+{ PRACTICE EXERCISE #01
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 00aU5
 Difficulty Rating: 763 (★)
 Themes: crushing endgame master pawnEndgame short
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gc4,Gb5][%cal Gc4b5] }
 48. Kb5 { [%csl Gb5][%cal Gc4b5] } 48... Ke5 { [%csl Ge5][%cal Gf4e5] } 49.
 Kxa5
@@ -506,7 +639,7 @@ Kxa5
 
 
 
-[Event "Chapter 13: Realizing a Material Advantage - Lichess Exercise 02"]
+[Event "Realizing a Material Advantage - Practice 02"]
 [Site "https://lichess.org/training/00K0G"]
 [Date "2026.10.11"]
 [Round "13.52"]
@@ -516,20 +649,20 @@ Kxa5
 [FEN "8/8/8/2Pk4/pK4p1/3N4/4bP2/8 w - - 8 60"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "13"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00K0G"]
 [PuzzleRating "777"]
 [Difficulty "★"]
 [Themes "crushing endgame fork master short"]
 
-{ Lichess Tactical Exercise #2
+{ PRACTICE EXERCISE #02
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 00K0G
 Difficulty Rating: 777 (★)
 Themes: crushing endgame fork master short
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gd3,Gf4,Re2,Rd5][%cal Gd3f4,Rf4e2,Rf4d5] }
 60. Nf4+ { Forcing check! [%csl Gf4][%cal Gd3f4] } 60... Kc6
 { [%csl Gc6][%cal Gd5c6] } 61. Nxe2
@@ -537,7 +670,7 @@ Objective: Find the forced tactical sequence! [%csl Gd3,Gf4,Re2,Rd5][%cal Gd3f4,
 
 
 
-[Event "Chapter 13: Realizing a Material Advantage - Lichess Exercise 03"]
+[Event "Realizing a Material Advantage - Practice 03"]
 [Site "https://lichess.org/training/00HIV"]
 [Date "2026.10.11"]
 [Round "13.53"]
@@ -547,20 +680,20 @@ Objective: Find the forced tactical sequence! [%csl Gd3,Gf4,Re2,Rd5][%cal Gd3f4,
 [FEN "8/8/1p1k1n2/4p2p/1PP2pp1/3K4/3N1PPP/8 w - - 0 38"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "13"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00HIV"]
 [PuzzleRating "799"]
 [Difficulty "★"]
 [Themes "crushing endgame knightEndgame master short"]
 
-{ Lichess Tactical Exercise #3
+{ PRACTICE EXERCISE #03
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 00HIV
 Difficulty Rating: 799 (★)
 Themes: crushing endgame knightEndgame master short
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gd2,Ge4][%cal Gd2e4] }
 38. Ne4+ { Forcing check! [%csl Ge4][%cal Gd2e4] } 38... Nxe4
 { [%csl Ge4][%cal Gf6e4] } 39. Kxe4
@@ -568,7 +701,7 @@ Objective: Find the forced tactical sequence! [%csl Gd2,Ge4][%cal Gd2e4] }
 
 
 
-[Event "Chapter 13: Realizing a Material Advantage - Lichess Exercise 04"]
+[Event "Realizing a Material Advantage - Practice 04"]
 [Site "https://lichess.org/training/00f9k"]
 [Date "2026.10.11"]
 [Round "13.54"]
@@ -578,20 +711,20 @@ Objective: Find the forced tactical sequence! [%csl Gd2,Ge4][%cal Gd2e4] }
 [FEN "1br3k1/4pp1p/p1N3p1/1p6/8/PP2BN1P/6P1/6K1 w - - 1 28"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "13"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00f9k"]
 [PuzzleRating "853"]
 [Difficulty "★"]
 [Themes "crushing endgame fork short"]
 
-{ Lichess Tactical Exercise #4
+{ PRACTICE EXERCISE #04
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 00f9k
 Difficulty Rating: 853 (★)
 Themes: crushing endgame fork short
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gc6,Ge7,Rg6,Rc8][%cal Gc6e7,Re7g6,Re7c8] }
 28. Nxe7+ { Forcing check! [%csl Ge7][%cal Gc6e7] } 28... Kf8
 { [%csl Gf8][%cal Gg8f8] } 29. Nxc8
@@ -599,7 +732,7 @@ Objective: Find the forced tactical sequence! [%csl Gc6,Ge7,Rg6,Rc8][%cal Gc6e7,
 
 
 
-[Event "Chapter 13: Realizing a Material Advantage - Lichess Exercise 05"]
+[Event "Realizing a Material Advantage - Practice 05"]
 [Site "https://lichess.org/training/00Nej"]
 [Date "2026.10.11"]
 [Round "13.55"]
@@ -609,20 +742,20 @@ Objective: Find the forced tactical sequence! [%csl Gc6,Ge7,Rg6,Rc8][%cal Gc6e7,
 [FEN "6k1/1p3pp1/pB2q2p/2P1b3/1P6/6QP/4r1P1/3R3K w - - 5 34"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "13"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00Nej"]
 [PuzzleRating "1008"]
 [Difficulty "★"]
 [Themes "crushing endgame fork long"]
 
-{ Lichess Tactical Exercise #5
+{ PRACTICE EXERCISE #05
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 00Nej
 Difficulty Rating: 1008 (★)
 Themes: crushing endgame fork long
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gd1,Gd8,Rg8][%cal Gd1d8,Rd8g8] }
 34. Rd8+ { Forcing check! [%csl Gd8][%cal Gd1d8] } 34... Kh7
 { [%csl Gh7][%cal Gg8h7] } 35. Qd3+ { Forcing check! [%csl Gd3][%cal Gg3d3] }
@@ -631,7 +764,7 @@ Objective: Find the forced tactical sequence! [%csl Gd1,Gd8,Rg8][%cal Gd1d8,Rd8g
 
 
 
-[Event "Chapter 13: Realizing a Material Advantage - Lichess Exercise 06"]
+[Event "Realizing a Material Advantage - Practice 06"]
 [Site "https://lichess.org/training/00eLW"]
 [Date "2026.10.11"]
 [Round "13.56"]
@@ -641,20 +774,20 @@ Objective: Find the forced tactical sequence! [%csl Gd1,Gd8,Rg8][%cal Gd1d8,Rd8g
 [FEN "8/8/3q3k/8/4pQ2/4P2P/5pK1/8 b - - 1 42"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "13"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00eLW"]
 [PuzzleRating "1073"]
 [Difficulty "★"]
 [Themes "crushing endgame queenEndgame short"]
 
-{ Lichess Tactical Exercise #6
+{ PRACTICE EXERCISE #06
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 00eLW
 Difficulty Rating: 1073 (★)
 Themes: crushing endgame queenEndgame short
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gd6,Gf4][%cal Gd6f4] }
 42... Qxf4 { [%csl Gf4][%cal Gd6f4] } 43. exf4 { [%csl Gf4][%cal Ge3f4] } 43...
 e3 { Winning material and securing a winning position. [%csl Ge3][%cal Ge4e3] }
@@ -662,7 +795,7 @@ e3 { Winning material and securing a winning position. [%csl Ge3][%cal Ge4e3] }
 
 
 
-[Event "Chapter 13: Realizing a Material Advantage - Lichess Exercise 07"]
+[Event "Realizing a Material Advantage - Practice 07"]
 [Site "https://lichess.org/training/000rO"]
 [Date "2026.10.11"]
 [Round "13.57"]
@@ -672,20 +805,20 @@ e3 { Winning material and securing a winning position. [%csl Ge3][%cal Ge4e3] }
 [FEN "3R4/8/8/KB2b3/1p6/1P2k3/3p4/8 b - - 0 58"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "13"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "000rO"]
 [PuzzleRating "1110"]
 [Difficulty "★★"]
 [Themes "crushing endgame fork master short"]
 
-{ Lichess Tactical Exercise #7
+{ PRACTICE EXERCISE #07
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 000rO
 Difficulty Rating: 1110 (★★)
 Themes: crushing endgame fork master short
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Ge5,Gc7,Ra5,Rd8][%cal Ge5c7,Rc7a5,Rc7d8] }
 58... Bc7+ { Forcing check! [%csl Gc7][%cal Ge5c7] } 59. Kxb4
 { [%csl Gb4][%cal Ga5b4] } 59... Bxd8
@@ -693,7 +826,7 @@ Objective: Find the forced tactical sequence! [%csl Ge5,Gc7,Ra5,Rd8][%cal Ge5c7,
 
 
 
-[Event "Chapter 13: Realizing a Material Advantage - Lichess Exercise 08"]
+[Event "Realizing a Material Advantage - Practice 08"]
 [Site "https://lichess.org/training/00ir2"]
 [Date "2026.10.11"]
 [Round "13.58"]
@@ -703,20 +836,20 @@ Objective: Find the forced tactical sequence! [%csl Ge5,Gc7,Ra5,Rd8][%cal Ge5c7,
 [FEN "8/6kp/p2P2b1/2p5/2P5/P5P1/2rR1K2/8 w - - 0 41"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "13"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00ir2"]
 [PuzzleRating "1347"]
 [Difficulty "★★"]
 [Themes "advancedPawn crushing endgame short"]
 
-{ Lichess Tactical Exercise #8
+{ PRACTICE EXERCISE #08
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 00ir2
 Difficulty Rating: 1347 (★★)
 Themes: advancedPawn crushing endgame short
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gd2,Gc2][%cal Gd2c2] }
 41. Rxc2 { [%csl Gc2][%cal Gd2c2] } 41... Bxc2 { [%csl Gc2][%cal Gg6c2] } 42.
 d7 { Winning material and securing a winning position. [%csl Gd7][%cal Gd6d7] }
@@ -724,7 +857,7 @@ d7 { Winning material and securing a winning position. [%csl Gd7][%cal Gd6d7] }
 
 
 
-[Event "Chapter 13: Realizing a Material Advantage - Lichess Exercise 09"]
+[Event "Realizing a Material Advantage - Practice 09"]
 [Site "https://lichess.org/training/00Dxh"]
 [Date "2026.10.11"]
 [Round "13.59"]
@@ -734,27 +867,27 @@ d7 { Winning material and securing a winning position. [%csl Gd7][%cal Gd6d7] }
 [FEN "8/8/8/6R1/2pk2P1/1r5P/6K1/8 b - - 1 48"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "13"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00Dxh"]
 [PuzzleRating "1349"]
 [Difficulty "★★"]
 [Themes "advancedPawn crushing endgame master masterVsMaster rookEndgame short"]
 
-{ Lichess Tactical Exercise #9
+{ PRACTICE EXERCISE #09
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 00Dxh
 Difficulty Rating: 1349 (★★)
 Themes: advancedPawn crushing endgame master masterVsMaster rookEndgame short
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gc4,Gc3][%cal Gc4c3] }
 48... c3 { [%csl Gc3][%cal Gc4c3] } 49. Rg7 { [%csl Gg7][%cal Gg5g7] } 49... c2
 { Winning material and securing a winning position. [%csl Gc2][%cal Gc3c2] } *
 
 
 
-[Event "Chapter 13: Realizing a Material Advantage - Lichess Exercise 10"]
+[Event "Realizing a Material Advantage - Practice 10"]
 [Site "https://lichess.org/training/00fVJ"]
 [Date "2026.10.11"]
 [Round "13.60"]
@@ -764,20 +897,20 @@ Objective: Find the forced tactical sequence! [%csl Gc4,Gc3][%cal Gc4c3] }
 [FEN "8/5pkp/P5p1/1Q2p3/RP1pP3/8/2rq1PPP/5BK1 b - - 1 36"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "13"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00fVJ"]
 [PuzzleRating "1364"]
 [Difficulty "★★"]
 [Themes "crushing endgame short"]
 
-{ Lichess Tactical Exercise #10
+{ PRACTICE EXERCISE #10
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 00fVJ
 Difficulty Rating: 1364 (★★)
 Themes: crushing endgame short
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gd2,Gf2][%cal Gd2f2] }
 36... Qxf2+ { Forcing check! [%csl Gf2][%cal Gd2f2] } 37. Kh1
 { [%csl Gh1][%cal Gg1h1] } 37... Rc1
@@ -785,7 +918,7 @@ Objective: Find the forced tactical sequence! [%csl Gd2,Gf2][%cal Gd2f2] }
 
 
 
-[Event "Chapter 13: Realizing a Material Advantage - Lichess Exercise 11"]
+[Event "Realizing a Material Advantage - Practice 11"]
 [Site "https://lichess.org/training/00761"]
 [Date "2026.10.11"]
 [Round "13.61"]
@@ -795,20 +928,20 @@ Objective: Find the forced tactical sequence! [%csl Gd2,Gf2][%cal Gd2f2] }
 [FEN "3r2k1/1b4bR/p2P2p1/3p2N1/2p5/2P2N2/PP6/2K5 w - - 0 29"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "13"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00761"]
 [PuzzleRating "1401"]
 [Difficulty "★★"]
 [Themes "attraction crushing endgame exposedKing fork long sacrifice"]
 
-{ Lichess Tactical Exercise #11
+{ PRACTICE EXERCISE #11
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 00761
 Difficulty Rating: 1401 (★★)
 Themes: attraction crushing endgame exposedKing fork long sacrifice
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gh7,Gg7,Rg6,Rb7][%cal Gh7g7,Rg7g6,Rg7b7] }
 29. Rxg7+ { Forcing check! [%csl Gg7][%cal Gh7g7] } 29... Kxg7
 { [%csl Gg7][%cal Gg8g7] } 30. Ne6+ { Forcing check! [%csl Ge6][%cal Gg5e6] }
@@ -817,7 +950,7 @@ Objective: Find the forced tactical sequence! [%csl Gh7,Gg7,Rg6,Rb7][%cal Gh7g7,
 
 
 
-[Event "Chapter 13: Realizing a Material Advantage - Lichess Exercise 12"]
+[Event "Realizing a Material Advantage - Practice 12"]
 [Site "https://lichess.org/training/00l0K"]
 [Date "2026.10.11"]
 [Round "13.62"]
@@ -827,20 +960,20 @@ Objective: Find the forced tactical sequence! [%csl Gh7,Gg7,Rg6,Rb7][%cal Gh7g7,
 [FEN "2b5/2Q2p2/k7/1q2P3/1p6/1N3P2/1PP5/2K5 b - - 0 38"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "13"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00l0K"]
 [PuzzleRating "1654"]
 [Difficulty "★★"]
 [Themes "crushing deflection endgame skewer veryLong"]
 
-{ Lichess Tactical Exercise #12
+{ PRACTICE EXERCISE #12
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 00l0K
 Difficulty Rating: 1654 (★★)
 Themes: crushing deflection endgame skewer veryLong
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gb5,Gf1][%cal Gb5f1] }
 38... Qf1+ { Forcing check! [%csl Gf1][%cal Gb5f1] } 39. Kd2
 { [%csl Gd2][%cal Gc1d2] } 39... Qf2+ { Forcing check! [%csl Gf2][%cal Gf1f2] }
@@ -852,7 +985,7 @@ Objective: Find the forced tactical sequence! [%csl Gb5,Gf1][%cal Gb5f1] }
 
 
 
-[Event "Chapter 13: Realizing a Material Advantage - Lichess Exercise 13"]
+[Event "Realizing a Material Advantage - Practice 13"]
 [Site "https://lichess.org/training/00awL"]
 [Date "2026.10.11"]
 [Round "13.63"]
@@ -862,20 +995,20 @@ Objective: Find the forced tactical sequence! [%csl Gb5,Gf1][%cal Gb5f1] }
 [FEN "4q1r1/k2r1Rp1/ppQ4p/3p4/3P4/2P1P3/PP4P1/2K2R2 b - - 0 35"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "13"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00awL"]
 [PuzzleRating "1739"]
 [Difficulty "★★★"]
 [Themes "crushing endgame short"]
 
-{ Lichess Tactical Exercise #13
+{ PRACTICE EXERCISE #13
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 00awL
 Difficulty Rating: 1739 (★★★)
 Themes: crushing endgame short
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gd7,Gf7][%cal Gd7f7] }
 35... Rxf7 { [%csl Gf7][%cal Gd7f7] } 36. Rxf7+
 { Forcing check! [%csl Gf7][%cal Gf1f7] } 36... Qxf7
@@ -883,7 +1016,7 @@ Objective: Find the forced tactical sequence! [%csl Gd7,Gf7][%cal Gd7f7] }
 
 
 
-[Event "Chapter 13: Realizing a Material Advantage - Lichess Exercise 14"]
+[Event "Realizing a Material Advantage - Practice 14"]
 [Site "https://lichess.org/training/00hA5"]
 [Date "2026.10.11"]
 [Round "13.64"]
@@ -893,27 +1026,27 @@ Objective: Find the forced tactical sequence! [%csl Gd7,Gf7][%cal Gd7f7] }
 [FEN "8/2p3k1/1p1p2Pn/p2P1K1P/P1P5/1P6/8/8 w - - 3 54"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "13"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00hA5"]
 [PuzzleRating "1739"]
 [Difficulty "★★★"]
 [Themes "crushing defensiveMove endgame knightEndgame master short"]
 
-{ Lichess Tactical Exercise #14
+{ PRACTICE EXERCISE #14
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 00hA5
 Difficulty Rating: 1739 (★★★)
 Themes: crushing defensiveMove endgame knightEndgame master short
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gf5,Ge6][%cal Gf5e6] }
 54. Ke6 { [%csl Ge6][%cal Gf5e6] } 54... Ng8 { [%csl Gg8][%cal Gh6g8] } 55. Kd7
 { Winning material and securing a winning position. [%csl Gd7][%cal Ge6d7] } *
 
 
 
-[Event "Chapter 13: Realizing a Material Advantage - Lichess Exercise 15"]
+[Event "Realizing a Material Advantage - Practice 15"]
 [Site "https://lichess.org/training/003aS"]
 [Date "2026.10.11"]
 [Round "13.65"]
@@ -923,20 +1056,20 @@ Objective: Find the forced tactical sequence! [%csl Gf5,Ge6][%cal Gf5e6] }
 [FEN "8/8/5k1p/6pP/1R4P1/1p2KP2/8/1r6 b - - 0 43"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "13"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "003aS"]
 [PuzzleRating "1890"]
 [Difficulty "★★★"]
 [Themes "advancedPawn crushing defensiveMove endgame long rookEndgame"]
 
-{ Lichess Tactical Exercise #15
+{ PRACTICE EXERCISE #15
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 003aS
 Difficulty Rating: 1890 (★★★)
 Themes: advancedPawn crushing defensiveMove endgame long rookEndgame
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gb3,Gb2][%cal Gb3b2] }
 43... b2 { [%csl Gb2][%cal Gb3b2] } 44. Rb6+
 { Forcing check! [%csl Gb6][%cal Gb4b6] } 44... Ke5 { [%csl Ge5][%cal Gf6e5] }
@@ -945,7 +1078,7 @@ Objective: Find the forced tactical sequence! [%csl Gb3,Gb2][%cal Gb3b2] }
 
 
 
-[Event "Chapter 13: Realizing a Material Advantage - Lichess Exercise 16"]
+[Event "Realizing a Material Advantage - Practice 16"]
 [Site "https://lichess.org/training/00aa9"]
 [Date "2026.10.11"]
 [Round "13.66"]
@@ -955,20 +1088,20 @@ Objective: Find the forced tactical sequence! [%csl Gb3,Gb2][%cal Gb3b2] }
 [FEN "6k1/7p/6p1/5p2/5PP1/7P/1K6/8 b - - 0 42"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "13"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00aa9"]
 [PuzzleRating "1912"]
 [Difficulty "★★★"]
 [Themes "crushing endgame long pawnEndgame"]
 
-{ Lichess Tactical Exercise #16
+{ PRACTICE EXERCISE #16
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 00aa9
 Difficulty Rating: 1912 (★★★)
 Themes: crushing endgame long pawnEndgame
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gf5,Gg4][%cal Gf5g4] }
 42... fxg4 { [%csl Gg4][%cal Gf5g4] } 43. hxg4 { [%csl Gg4][%cal Gh3g4] } 43...
 h5 { [%csl Gh5][%cal Gh7h5] } 44. gxh5 { [%csl Gh5][%cal Gg4h5] } 44... gxh5
@@ -976,7 +1109,7 @@ h5 { [%csl Gh5][%cal Gh7h5] } 44. gxh5 { [%csl Gh5][%cal Gg4h5] } 44... gxh5
 
 
 
-[Event "Chapter 13: Realizing a Material Advantage - Lichess Exercise 17"]
+[Event "Realizing a Material Advantage - Practice 17"]
 [Site "https://lichess.org/training/0068D"]
 [Date "2026.10.11"]
 [Round "13.67"]
@@ -986,20 +1119,20 @@ h5 { [%csl Gh5][%cal Gh7h5] } 44. gxh5 { [%csl Gh5][%cal Gg4h5] } 44... gxh5
 [FEN "7r/pppk4/2pN1r2/8/3P2p1/2P5/PP2RPP1/4R1K1 b - - 0 26"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "13"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "0068D"]
 [PuzzleRating "1949"]
 [Difficulty "★★★"]
 [Themes "crushing endgame veryLong"]
 
-{ Lichess Tactical Exercise #17
+{ PRACTICE EXERCISE #17
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 0068D
 Difficulty Rating: 1949 (★★★)
 Themes: crushing endgame veryLong
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gf6,Gh6][%cal Gf6h6] }
 26... Rfh6 { [%csl Gh6][%cal Gf6h6] } 27. f4 { [%csl Gf4][%cal Gf2f4] } 27...
 g3 { [%csl Gg3][%cal Gg4g3] } 28. Re7+
@@ -1009,7 +1142,7 @@ g3 { [%csl Gg3][%cal Gg4g3] } 28. Re7+
 
 
 
-[Event "Chapter 13: Realizing a Material Advantage - Lichess Exercise 18"]
+[Event "Realizing a Material Advantage - Practice 18"]
 [Site "https://lichess.org/training/00NBR"]
 [Date "2026.10.11"]
 [Round "13.68"]
@@ -1019,20 +1152,20 @@ g3 { [%csl Gg3][%cal Gg4g3] } 28. Re7+
 [FEN "8/1p3p2/1Pp1k3/p1Pn2p1/P2K3p/7P/4BPP1/8 w - - 2 34"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "13"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00NBR"]
 [PuzzleRating "2001"]
 [Difficulty "★★★"]
 [Themes "crushing endgame master short"]
 
-{ Lichess Tactical Exercise #18
+{ PRACTICE EXERCISE #18
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 00NBR
 Difficulty Rating: 2001 (★★★)
 Themes: crushing endgame master short
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Ge2,Gc4][%cal Ge2c4] }
 34. Bc4 { [%csl Gc4][%cal Ge2c4] } 34... Kd7 { [%csl Gd7][%cal Ge6d7] } 35.
 Bxd5
@@ -1040,7 +1173,7 @@ Bxd5
 
 
 
-[Event "Chapter 13: Realizing a Material Advantage - Lichess Exercise 19"]
+[Event "Realizing a Material Advantage - Practice 19"]
 [Site "https://lichess.org/training/00aNB"]
 [Date "2026.10.11"]
 [Round "13.69"]
@@ -1050,20 +1183,20 @@ Bxd5
 [FEN "8/7K/pp3k2/2p4P/P7/2P5/8/8 b - - 1 44"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "13"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00aNB"]
 [PuzzleRating "2229"]
 [Difficulty "★★★"]
 [Themes "crushing endgame pawnEndgame quietMove veryLong"]
 
-{ Lichess Tactical Exercise #19
+{ PRACTICE EXERCISE #19
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 00aNB
 Difficulty Rating: 2229 (★★★)
 Themes: crushing endgame pawnEndgame quietMove veryLong
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gc5,Gc4][%cal Gc5c4] }
 44... c4 { [%csl Gc4][%cal Gc5c4] } 45. Kg8 { [%csl Gg8][%cal Gh7g8] } 45...
 Kg5 { [%csl Gg5][%cal Gf6g5] } 46. Kf7 { [%csl Gf7][%cal Gg8f7] } 46... b5
@@ -1073,7 +1206,7 @@ Kg5 { [%csl Gg5][%cal Gf6g5] } 46. Kf7 { [%csl Gf7][%cal Gg8f7] } 46... b5
 
 
 
-[Event "Chapter 13: Realizing a Material Advantage - Lichess Exercise 20"]
+[Event "Realizing a Material Advantage - Practice 20"]
 [Site "https://lichess.org/training/00FHO"]
 [Date "2026.10.11"]
 [Round "13.70"]
@@ -1083,20 +1216,20 @@ Kg5 { [%csl Gg5][%cal Gf6g5] } 46. Kf7 { [%csl Gf7][%cal Gg8f7] } 46... b5
 [FEN "8/1pp5/p2p3p/3P1Pk1/P5P1/1P3K1R/8/2r5 b - - 2 39"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "13"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00FHO"]
 [PuzzleRating "2248"]
 [Difficulty "★★★"]
 [Themes "crushing endgame rookEndgame veryLong"]
 
-{ Lichess Tactical Exercise #20
+{ PRACTICE EXERCISE #20
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 00FHO
 Difficulty Rating: 2248 (★★★)
 Themes: crushing endgame rookEndgame veryLong
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gc1,Gc3][%cal Gc1c3] }
 39... Rc3+ { Forcing check! [%csl Gc3][%cal Gc1c3] } 40. Kg2
 { [%csl Gg2][%cal Gf3g2] } 40... Rxh3 { [%csl Gh3][%cal Gc3h3] } 41. Kxh3
@@ -1106,7 +1239,7 @@ Objective: Find the forced tactical sequence! [%csl Gc1,Gc3][%cal Gc1c3] }
 
 
 
-[Event "Chapter 13: Realizing a Material Advantage - Lichess Exercise 21"]
+[Event "Realizing a Material Advantage - Practice 21"]
 [Site "https://lichess.org/training/00U2C"]
 [Date "2026.10.11"]
 [Round "13.71"]
@@ -1116,20 +1249,20 @@ Objective: Find the forced tactical sequence! [%csl Gc1,Gc3][%cal Gc1c3] }
 [FEN "8/8/1R5P/2p5/p1k1pP2/4P3/np1K4/8 b - - 1 48"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "13"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00U2C"]
 [PuzzleRating "2256"]
 [Difficulty "★★★"]
 [Themes "crushing defensiveMove endgame master quietMove veryLong"]
 
-{ Lichess Tactical Exercise #21
+{ PRACTICE EXERCISE #21
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 00U2C
 Difficulty Rating: 2256 (★★★)
 Themes: crushing defensiveMove endgame master quietMove veryLong
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Ga2,Gb4][%cal Ga2b4] }
 48... Nb4 { [%csl Gb4][%cal Ga2b4] } 49. Rxb4+
 { Forcing check! [%csl Gb4][%cal Gb6b4] } 49... Kxb4 { [%csl Gb4][%cal Gc4b4] }
@@ -1139,7 +1272,7 @@ Objective: Find the forced tactical sequence! [%csl Ga2,Gb4][%cal Ga2b4] }
 
 
 
-[Event "Chapter 13: Realizing a Material Advantage - Lichess Exercise 22"]
+[Event "Realizing a Material Advantage - Practice 22"]
 [Site "https://lichess.org/training/00KYC"]
 [Date "2026.10.11"]
 [Round "13.72"]
@@ -1149,20 +1282,20 @@ Objective: Find the forced tactical sequence! [%csl Ga2,Gb4][%cal Ga2b4] }
 [FEN "5rk1/pR5p/2r1pBp1/4P3/2b5/3p4/P4PPP/4R1K1 b - - 1 27"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "13"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00KYC"]
 [PuzzleRating "2272"]
 [Difficulty "★★★"]
 [Themes "advancedPawn clearance crushing endgame long master sacrifice"]
 
-{ Lichess Tactical Exercise #22
+{ PRACTICE EXERCISE #22
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 00KYC
 Difficulty Rating: 2272 (★★★)
 Themes: advancedPawn clearance crushing endgame long master sacrifice
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gf8,Gf6][%cal Gf8f6] }
 27... Rxf6 { [%csl Gf6][%cal Gf8f6] } 28. exf6 { [%csl Gf6][%cal Ge5f6] } 28...
 d2 { [%csl Gd2][%cal Gd3d2] } 29. Rd1 { [%csl Gd1][%cal Ge1d1] } 29... Be2
@@ -1170,7 +1303,7 @@ d2 { [%csl Gd2][%cal Gd3d2] } 29. Rd1 { [%csl Gd1][%cal Ge1d1] } 29... Be2
 
 
 
-[Event "Chapter 13: Realizing a Material Advantage - Lichess Exercise 23"]
+[Event "Realizing a Material Advantage - Practice 23"]
 [Site "https://lichess.org/training/00RvC"]
 [Date "2026.10.11"]
 [Round "13.73"]
@@ -1180,20 +1313,20 @@ d2 { [%csl Gd2][%cal Gd3d2] } 29. Rd1 { [%csl Gd1][%cal Ge1d1] } 29... Be2
 [FEN "3r2k1/pp3Rq1/6P1/7Q/8/bP5P/P5P1/7K b - - 2 30"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "13"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00RvC"]
 [PuzzleRating "2364"]
 [Difficulty "★★★"]
 [Themes "crushing endgame veryLong"]
 
-{ Lichess Tactical Exercise #23
+{ PRACTICE EXERCISE #23
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 00RvC
 Difficulty Rating: 2364 (★★★)
 Themes: crushing endgame veryLong
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gg7,Ga1][%cal Gg7a1] }
 30... Qa1+ { Forcing check! [%csl Ga1][%cal Gg7a1] } 31. Kh2
 { [%csl Gh2][%cal Gh1h2] } 31... Bd6+ { Forcing check! [%csl Gd6][%cal Ga3d6] }
@@ -1204,7 +1337,7 @@ Objective: Find the forced tactical sequence! [%csl Gg7,Ga1][%cal Gg7a1] }
 
 
 
-[Event "Chapter 13: Realizing a Material Advantage - Lichess Exercise 24"]
+[Event "Realizing a Material Advantage - Practice 24"]
 [Site "https://lichess.org/training/00jmD"]
 [Date "2026.10.11"]
 [Round "13.74"]
@@ -1214,20 +1347,20 @@ Objective: Find the forced tactical sequence! [%csl Gg7,Ga1][%cal Gg7a1] }
 [FEN "8/1pp5/8/PP4p1/3k1pP1/3b4/1b1BB3/5K2 w - - 3 42"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "13"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00jmD"]
 [PuzzleRating "2757"]
 [Difficulty "★★★"]
 [Themes "bishopEndgame crushing endgame quietMove veryLong"]
 
-{ Lichess Tactical Exercise #24
+{ PRACTICE EXERCISE #24
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 00jmD
 Difficulty Rating: 2757 (★★★)
 Themes: bishopEndgame crushing endgame quietMove veryLong
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Ge2,Gd3][%cal Ge2d3] }
 42. Bxd3 { [%csl Gd3][%cal Ge2d3] } 42... Kxd3 { [%csl Gd3][%cal Gd4d3] } 43.
 Be1 { [%csl Ge1][%cal Gd2e1] } 43... Kc4 { [%csl Gc4][%cal Gd3c4] } 44. a6
