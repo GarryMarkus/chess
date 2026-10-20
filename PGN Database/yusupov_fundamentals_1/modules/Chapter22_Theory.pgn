@@ -1,65 +1,73 @@
-[Event "Chapter 22: The Wrong Bishop - Fortress 1"]
+[Event "The Wrong Bishop - Fortress 1"]
 [Site "Analysis"]
 [Date "1980.??.??"]
 [Round "22.01"]
-[White "Theory"]
-[Black "Fortress 1"]
+[White "White"]
+[Black "Black"]
 [Result "1/2-1/2"]
 [FEN "7k/8/8/6KP/4B3/8/8/8 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "22"]
 [Section "Theory"]
 [Topic "Fortress 1 - Rook Pawn & Wrong Bishop"]
 
-{ Although White is ahead by a bishop and a pawn, he cannot drive the black king out of the corner. }
+{ Fortress 1: Rook pawn and wrong bishop.
+Position given as a starting diagram.
+
+Although White is ahead by a bishop and a pawn, he cannot drive the black king out of the corner. [%csl Gh8,Gh7,Gh6][%cal Wh5h6,Wh6h7] }
 1. Kf6 Kg8 2. h6 Kh8 3. h7
 { Stalemate. Even with extra pawns on the h-file, the position remains a draw. }
 1/2-1/2
 
 
 
-[Event "Chapter 22: The Wrong Bishop - Example 1"]
+[Event "The Wrong Bishop - Example 01"]
 [Site "Analysis"]
 [Date "1980.??.??"]
 [Round "22.02"]
-[White "Theory"]
-[Black "Example 1"]
+[White "White"]
+[Black "Black"]
 [Result "1-0"]
 [FEN "5k2/8/7P/8/8/8/8/1B2K3 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "22"]
 [Section "Theory"]
 [Topic "Cutting off from the Saving Corner"]
 
-{ It is only when the stronger side cuts the opposing king off from the corner that one can hope for a win. }
-1. Bh7 { Inaccurate bishop move. } ( 1. Ba2
-{ Cutting off the king from the corner; White wins by zugzwang. } ) 1... Kf7 2.
-Kf2 Kf6 3. Be4 Kf7 4. Bh7 Kf6 { Draw by repetition. } 1-0
+{ Cutting off from the saving corner.
+Position given as a starting diagram.
+
+It is only when the stronger side cuts the opposing king off from the corner that one can hope for a win. [%csl Gg8,Gh8,Ga2][%cal Wb1a2] }
+1. Ba2 { Cutting off the king from the corner; White wins by zugzwang. } ( 1.
+Bh7 { Inaccurate bishop move allowing the king to approach. } 1... Kf7 2. Kf2
+Kf6 3. Be4 Kf7 4. Bh7 Kf6 { Draw by repetition. } ) 1-0
 
 
 
-[Event "Chapter 22: The Wrong Bishop - Example 2"]
+[Event "The Wrong Bishop - Example 02"]
 [Site "Analysis"]
 [Date "1980.??.??"]
 [Round "22.03"]
-[White "Theory"]
-[Black "Example 2"]
+[White "White"]
+[Black "Black"]
 [Result "1-0"]
 [FEN "8/8/5k1P/8/8/8/8/3BK3 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "22"]
 [Section "Theory"]
 [Topic "Cutting off Along the Diagonal"]
 
-{ White cuts the black king off along the e8-h5 diagonal. } 1. Bc2 ( 1. Bh5
-{ Winning by cutting off the black king. } ) 1... Kf7 { Draw. } 1-0
+{ Cutting off along the diagonal.
+Position given as a starting diagram.
+
+White cuts the black king off along the e8-h5 diagonal. [%csl Gh5,Ge8][%cal Wd1h5] }
+1. Bh5 { Winning by cutting off the black king along the e8-h5 diagonal. } ( 1.
+Bc2 { Allows the black king into the corner. } 1... Kf7
+{ Draw, as the king reaches the sanctuary. } ) 1-0
 
 
 
-[Event "Chapter 22: The Wrong Bishop - C. De Feijter 1940"]
+[Event "The Wrong Bishop - C. De Feijter 1940"]
 [Site "Analysis"]
 [Date "1940.??.??"]
 [Round "22.04"]
@@ -69,18 +77,21 @@ Kf2 Kf6 3. Be4 Kf7 4. Bh7 Kf6 { Draw by repetition. } 1-0
 [FEN "8/8/8/8/p7/k7/b2K4/8 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "22"]
 [Section "Theory"]
 [Topic "Mutual Zugzwang with Rook Pawn"]
 
-{ Instructive mutual zugzwang: with Black to move the position is drawn, with White to move Black wins. }
-1. Kc3 ( 1. Kc1 Kb3 { Winning for Black. } ) ( 1. Kc2
-{ The only move that saves the game and secures the draw. } ) 1... Bb3
-{ Winning for Black. } 1/2-1/2
+{ Mutual zugzwang with rook pawn.
+Position given as a starting diagram.
+
+Instructive mutual zugzwang: with Black to move the position is drawn, with White to move Black wins. [%csl Gc2,Gc3,Gc1][%cal Wd2c2] }
+1. Kc2 { The only move that saves the game and secures the draw. } ( 1. Kc3
+{ Loses to zugzwang. } 1... Bb3 { Winning for Black. } ) ( 1. Kc1
+{ Loses by allowing the king forward. } 1... Kb3 { Winning for Black. } )
+1/2-1/2
 
 
 
-[Event "Chapter 22: The Wrong Bishop - Smith vs Campos 1972"]
+[Event "The Wrong Bishop - Smith vs Campos 1972"]
 [Site "San Antonio"]
 [Date "1972.??.??"]
 [Round "22.05"]
@@ -90,24 +101,31 @@ Kf2 Kf6 3. Be4 Kf7 4. Bh7 Kf6 { Draw by repetition. } 1-0
 [FEN "8/8/1r3kp1/4b3/8/6P1/2R3KP/8 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "22"]
 [Section "Theory"]
 [Topic "Transition to Wrong Bishop Endgame"]
 
-{ Transition to an endgame with the wrong bishop and a rook pawn. } 1... g5 (
-1... Rb2 2. Rxb2 Bxb2 3. h4 { Premature push allows Black to win. } ( 3. Kf3 g5
-( 3... Kf5 4. g4+ ( 4. h4 { Realizing the defensive plan. } 4... Bc3 5. g4+ Kf6
-6. g5+ Kf5 7. h5 gxh5 8. Kg2 Kxg5 { White has reached Fortress 1. } ) 4... Kg5
-{ Winning for Black. } ) 4. h4 { Drawing. } ) 3... Kg7 4. Kf3 ( 4. g4 Kh6 5.
-Kf3 Bc3 6. Ke4 Be1 7. h5 g5 8. Kf5 Bc3 9. Ke6 Kg7 10. Kf5 Bd2 11. Ke6 Bc1 12.
-Ke7 Bb2 13. Ke6 Bf6 14. Kf5 Kf7 { Winning for Black. } ) 4... Kh6 5. Kg4 Be5 6.
-Kh3 Kh5 7. g4+ Kh6 8. Kg2 Bc7 9. Kf3 Bd8 10. Kg3 Be7 11. Kh3 Bb4 12. Kg3 Be1+
-13. Kh3 Bf2 { White is in zugzwang. } ) 2. Kf3 Kf5 3. Kg2
-{ Black cannot make progress. } 1/2-1/2
+{ Transition to an endgame with the wrong bishop and a rook pawn.
+Position given as a starting diagram.
+
+To achieve a draw, White must swap off the g-pawn or entice it onto the h-file. [%csl Gb2,Gf3][%cal Wb6b2] }
+1... Rb2 ( 1... g5 { Passive push leaves Black with no progress. } 2. Kf3 Kf5
+3. Kg2 { Black cannot make progress. } ) 2. Rxb2 Bxb2 3. Kf3 ( 3. h4
+{ Premature push allows Black to win. } 3... Kg7 4. Kf3 ( 4. g4 Kh6 5. Kf3 Bc3
+6. Ke4 Be1 7. h5 g5 8. Kf5 Bc3 9. Ke6 Kg7 10. Kf5 Bd2 11. Ke6 Bc1 12. Ke7 Bb2
+13. Ke6 Bf6 14. Kf5 Kf7 { Winning for Black. } ) 4... Kh6 5. Kg4 Be5 6. Kh3 Kh5
+7. g4+ Kh6 8. Kg2 Bc7 9. Kf3 Bd8 10. Kg3 Be7 11. Kh3 Bb4 12. Kg3 Be1+ 13. Kh3
+Bf2 { White is in zugzwang. } ) 3... Kf5 ( 3... g5
+{ Allows White to reach the drawing fortress immediately. } 4. h4 { Drawing. }
+) 4. h4 { Realizing the defensive plan. } ( 4. g4+
+{ Inaccurate push allows Black's king in. } 4... Kg5 { Winning for Black. } )
+4... Bc3 5. g4+ Kf6 6. g5+ ( 6. h5
+{ Premature push allows Black to establish a passed pawn. } 6... g5
+{ Winning for Black. } ) 6... Kf5 7. h5 gxh5 8. Kg2 Kxg5
+{ White has reached Fortress 1. } 1/2-1/2
 
 
 
-[Event "Chapter 22: The Wrong Bishop - W. von Holzhausen 1910"]
+[Event "The Wrong Bishop - W. von Holzhausen 1910"]
 [Site "Analysis"]
 [Date "1910.??.??"]
 [Round "22.06"]
@@ -117,37 +135,41 @@ Kh3 Kh5 7. g4+ Kh6 8. Kg2 Bc7 9. Kf3 Bd8 10. Kg3 Be7 11. Kh3 Bb4 12. Kg3 Be1+
 [FEN "8/8/8/2k5/p1b5/8/1P1K4/8 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "22"]
 [Section "Theory"]
 [Topic "Defending Pawn Influences the Fortress"]
 
-{ The presence of other pawns on the defender's side can also influence the fortress. }
-1. Kc1 ( 1. Kc2 Kb4 ( 1... Ba2 2. b4+ Kxb4 ( 2... axb3+ 3. Kb2 { Fortress 2. }
-) 3. Kb2 { Draw. } ) 2. Kb1 Kb3 3. Ka1 Kc2 4. b4 { Draw. } ) 1... Bd3 2. b4+
-axb3 { Winning for Black. } 1/2-1/2
+{ Defending pawn influences the fortress.
+Position given as a starting diagram.
+
+The presence of other pawns on the defender's side can also influence the fortress. [%csl Gc2,Ga2,Gb4][%cal Wd2c2,Wb2b4] }
+1. Kc2 ( 1. Kc1 Bd3 2. b4+ axb3 { Winning for Black. } ) 1... Ba2 ( 1... Kb4 2.
+Kb1 Kb3 3. Ka1 Kc2 4. b4 { Draw. } ) 2. b4+ axb3+ ( 2... Kxb4 3. Kb2 { Draw. }
+) 3. Kb2 { Fortress 2. } 1/2-1/2
 
 
 
-[Event "Chapter 22: The Wrong Bishop - Fortress 2"]
+[Event "The Wrong Bishop - Fortress 2"]
 [Site "Analysis"]
 [Date "1980.??.??"]
 [Round "22.07"]
-[White "Theory"]
-[Black "Fortress 2"]
+[White "White"]
+[Black "Black"]
 [Result "1/2-1/2"]
 [FEN "8/8/8/2k5/8/1p6/bK6/8 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "22"]
 [Section "Theory"]
 [Topic "Fortress 2 - Trapped Bishop"]
 
-{ Black cannot win because of the bad position of the bishop. } 1... Kb4 2. Ka1
-Kc3 { Stalemate. } 1/2-1/2
+{ Fortress 2: Trapped bishop.
+Position given as a starting diagram.
+
+Black cannot win because of the bad position of the bishop. [%csl Ga2,Gb2,Ga1][%cal Wc5b4,Wb2a1] }
+1... Kb4 2. Ka1 Kc3 { Stalemate. } 1/2-1/2
 
 
 
-[Event "Chapter 22: The Wrong Bishop - Short vs Kasparov 1989"]
+[Event "The Wrong Bishop - Short vs Kasparov 1989"]
 [Site "Belgrade"]
 [Date "1989.??.??"]
 [Round "22.08"]
@@ -157,14 +179,16 @@ Kc3 { Stalemate. } 1/2-1/2
 [FEN "8/8/p7/1b6/1P6/8/1P2k3/2K5 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "22"]
 [Section "Theory"]
 [Topic "Avoiding Stalemate in Wrong Bishop Structure"]
 
-{ Kasparov demonstrates how to impose his will despite the drawish tendencies. }
-1... Bd3 { Forcing White to push the b2-pawn. } 2. b3 Ke1 3. Kb2 Kd2 4. Ka1 Kc2
-5. Ka2 Kc1 6. Ka1 Bb1
-{ Zugzwang. White must advance the b4-pawn, avoiding stalemate. } 0-1
+{ Avoiding stalemate in the wrong bishop structure.
+Position given as a starting diagram.
+
+Kasparov demonstrates how to impose his will despite the drawish tendencies. [%csl Gd3,Gb1][%cal Wb5d3] }
+1... Bd3 { Forcing White to push the pawn. } 2. b3 Ke1 3. Kb2 Kd2 4. Ka1 Kc2 5.
+Ka2 Kc1 6. Ka1 Bb1
+{ Zugzwang. White must advance the b-pawn, avoiding stalemate. } 0-1
 
 
 

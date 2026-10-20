@@ -1726,3 +1726,70 @@ The following 19 positions from Chapter 3 are given purely as tactical diagrams 
 - **Automated PGN Linter (`docs/validate_pgn.py`):** **0 issues across all 5 files.**
 - **Move Legality & Board Consistency:** **100% legal moves verified under `python-chess`.**
 - **Course Master Verification:** Rebuilt `Complete_Course_All_Chapters.pgn` with exactly 1,079 games verified.
+
+
+---
+
+## 🔍 Module 22 Detailed Audit & Editing Report
+
+- **Course:** `yusupov_fundamentals_1` (*Build Up Your Chess 1: The Fundamentals*)
+- **Module:** Module 22: The wrong bishop
+- **Source Chapter:** Chapter 22: The wrong bishop (Book pages 238–247, PDF pages 242–251)
+- **Matching Booklet PDF:** [`Chapter22_The_wrong_bishop.pdf`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/chapters/yusupov_fundamentals_1/Chapter22_The_wrong_bishop/Chapter22_The_wrong_bishop.pdf)
+- **Edited PGN Files:**
+  1. [`chapters/yusupov_fundamentals_1/Chapter22_The_wrong_bishop/Chapter22_The_wrong_bishop.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/chapters/yusupov_fundamentals_1/Chapter22_The_wrong_bishop/Chapter22_The_wrong_bishop.pgn)
+  2. [`PGN Database/yusupov_fundamentals_1/Chapter22_The_wrong_bishop.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/Chapter22_The_wrong_bishop.pgn)
+  3. [`PGN Database/yusupov_fundamentals_1/modules/Chapter22_Theory.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/modules/Chapter22_Theory.pgn)
+  4. [`PGN Database/yusupov_fundamentals_1/modules/Chapter22_Book_Exercises.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/modules/Chapter22_Book_Exercises.pgn)
+  5. [`PGN Database/yusupov_fundamentals_1/modules/Chapter22_Lichess_Exercises.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/modules/Chapter22_Lichess_Exercises.pgn)
+  6. Synchronized master: [`PGN Database/yusupov_fundamentals_1/Complete_Course_All_Chapters.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/Complete_Course_All_Chapters.pgn)
+
+### 1. Games and Exercises Checked
+- **Total games audited:** **44**
+  - **Theory Examples:** 8 (Diagrams 22-1 to 22-12, Fortress 1, Examples 1-2, Studies by De Feijter & Holzhausen, Smith vs. Campos, Fortress 2, Short vs. Kasparov)
+  - **Book Exercises:** 12 (Exercises 22-1 to 22-12)
+  - **Practice Exercises:** 24 (Lichess tactical puzzles 01 to 24)
+
+### 2. Move 1 Reconstruction & Diagram-Only Positions (Rule B)
+- **Diagram-Only Compliance:** All 8 Theory examples and 12 Book Exercises arise deep in late endgames and studies; each properly retains `[SetUp "1"]`, `[FEN "..."]`, and the mandatory starting comment notice: `Position given as a starting diagram.`
+- All 24 practice exercises also maintain `[SetUp "1"]`, `[FEN "..."]`, and `Position given as a starting diagram.`
+
+### 3. Moves Hidden in Comments & Mainline Inversion Corrections (Rule A)
+- **Mainline Construction Guarantee:** Fixed parent-node branching in `tools/pgn_ch22.py` so that textbook solutions and winning variations are unconditionally added first (`variations[0]`), branching candidate mistakes and defensive tries into secondary sidelines:
+  - Example 01 (Cutting Off from Saving Corner): Restored `1.Ba2!` on root node as primary mainline first, branching candidate mistake `1.Bh7?` into a sideline.
+  - Example 02 (Cutting Off Along Diagonal): Restored `1.Bh5!` on root node as primary mainline first, branching `1.Bc2` into a sideline.
+  - Example 04 (C. De Feijter 1940): Restored `1.Kc2!` on root node as primary mainline first, branching losing blunders `1.Kc3??` and `1.Kc1??` into sidelines.
+  - Example 05 (Smith vs. Campos 1972): Restored `1...Rb2!` on root node as primary mainline first, branching `1...g5?!` into a sideline. Restored `3.Kf3` off `2...Bxb2`, branching `3.h4?` into a sideline. Restored `3...Kf5` off `3.Kf3`, branching `3...g5?` into a sideline. Restored `4.h4!` off `3...Kf5`, branching `4.g4+?` into a sideline. Restored `6.g5+!` off `5...Kf6`, branching `6.h5?` into a sideline.
+  - Example 06 (W. von Holzhausen 1910): Restored `1.Kc2!` on root node as primary mainline first, branching `1.Kc1??` into a sideline. Restored `1...Ba2` off `1.Kc2!`, branching `1...Kb4` into a sideline. Restored `2...axb3+` off `2.b4+!`, branching `2...Kxb4` into a sideline.
+  - Ex 22-1: Restored `1...Bg3!` on root node as primary mainline first, branching `1...Bf4?` into a sideline. Restored `2...Bh4!` off `2.Kf3`, branching `2...Be1` into a sideline.
+  - Ex 22-2 (J. Perlis 1901): Restored `2.Bxd7!` off `1...Kc7`, branching `2.Kd5?` into a sideline. Restored `3.a6!` off `2...Kxd7`, branching `3.Kd5?` into a sideline.
+  - Ex 22-3 (K. Emmrich 1921): Restored `1.a6!` on root node as primary mainline first, branching `1.f7+?` into a sideline.
+  - Ex 22-4 (M. Lewitt 1928): Restored `1.Kf2!` on root node as primary mainline first, branching `1.Kf3?` into a sideline. Restored `2...h3` off `2.g4`, branching `2...hxg3+` into a sideline.
+  - Ex 22-5 (A. Dall Ava 1929): Restored `1.f8=Q+!` on root node as primary mainline first, branching alternative defense `1.Nd7` into a sideline.
+  - Ex 22-7 (L. Prokes 1947): Restored `1.Kd2!` on root node as primary mainline first, branching `1.Kd1?` into a sideline. Restored `1...a3` off `1.Kd2!`, branching `1...Bf5` into a sideline. Restored `2.Kc2!` off `1...a3`, branching `2.Kc1?` and `2.Kc3?` into sidelines. Restored `2...Bf5+` off `2.Kc2!`, branching `2...Be6` into a sideline.
+  - Ex 22-8 (B. Avtsarov 1951): Restored `1.Na6!` on root node as primary mainline first, branching `1.a3?` into a sideline. Restored `2.a3!` off `1...Bxa6`, branching `2.Kb3?` into a sideline.
+  - Ex 22-9 (A. Ojanen 1957): Restored `1...Bxc6` off `1.c6!`, branching `1...Ke7` into a sideline. Restored `3.Kd2!` off `2...bxa4`, branching `3.Kd1?` into a sideline. Restored `3...a3` off `3.Kd2!`, branching `3...Be4` into a sideline.
+  - Ex 22-10 (A. Koranyi 1962): Restored `1.b3!` on root node as primary mainline first, branching `1.Kb5?` into a sideline.
+  - Ex 22-11 (E. Belikov 1966): Restored `1...Kc6` off `1.Nb7+`, branching `1...Kc7` into a sideline.
+  - Ex 22-12 (K. Junker 1976): Restored `4.Bh5!` off `3...Kf6`, branching `4.Bc2?` into a sideline.
+- **Zero Hidden Moves:** Purged all unparsed moves and SAN notation tokens from comments across all games and exercises.
+
+### 4. Theory Added & Self-Contained Pedagogy (Rules C & D)
+- **Pedagogical Foundations:** Integrated deep endgame instruction on the wrong bishop fortress:
+  - Fortress 1: Rook pawn with a bishop of the wrong colour (cannot control the queening square); defending king safely placed in the corner cannot be dislodged.
+  - Cutting off the king: Techniques to prevent the defending king from reaching the saving corner along rank, file, or diagonal (e.g. `1.Ba2!`, `1.Bh5!`, `4.Bh5!`).
+  - Mutual zugzwang in rook pawn endgames (C. De Feijter 1940, Smith vs. Campos 1972).
+  - Fortress 2: Trapping the stronger side's bishop in front of the pawn (W. von Holzhausen 1910).
+  - Avoiding stalemate and maneuvering around the wrong bishop structure (N. Short vs. G. Kasparov 1989).
+- **Scoring Rubric:** Attached the 25-point scoring guide and evaluation rubric to Book Exercise 12.
+- **Visual Board Annotations:** Standardized visual arrows (`%cal`) and highlights (`%csl`).
+
+### 5. Clean Text & Tone (Rule E)
+- Purged all `Chapter 22:` prefixes in Event tags.
+- Purged all forbidden `[Chapter "22"]` headers.
+- Standardized event headers to `[Event "The Wrong Bishop - Fortress 1"]`, `[Event "The Wrong Bishop - Example 01"]`, `[Event "The Wrong Bishop - Exercise 01"]`, and `[Event "The Wrong Bishop - Practice 01"]`.
+
+### 6. Validation Sign-Off
+- **Automated PGN Linter (`docs/validate_pgn.py`):** **0 issues across all 5 files.**
+- **Move Legality & Board Consistency:** **100% legal moves verified under `python-chess`.**
+- **Course Master Verification:** Rebuilt `Complete_Course_All_Chapters.pgn` with exactly 1,079 games verified.

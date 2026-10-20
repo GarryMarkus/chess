@@ -29483,68 +29483,76 @@ Kxc4
 
 
 
-[Event "Chapter 22: The Wrong Bishop - Fortress 1"]
+[Event "The Wrong Bishop - Fortress 1"]
 [Site "Analysis"]
 [Date "1980.??.??"]
 [Round "22.01"]
-[White "Theory"]
-[Black "Fortress 1"]
+[White "White"]
+[Black "Black"]
 [Result "1/2-1/2"]
 [FEN "7k/8/8/6KP/4B3/8/8/8 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "22"]
 [Section "Theory"]
 [Topic "Fortress 1 - Rook Pawn & Wrong Bishop"]
 
-{ Although White is ahead by a bishop and a pawn, he cannot drive the black king out of the corner. }
+{ Fortress 1: Rook pawn and wrong bishop.
+Position given as a starting diagram.
+
+Although White is ahead by a bishop and a pawn, he cannot drive the black king out of the corner. [%csl Gh8,Gh7,Gh6][%cal Wh5h6,Wh6h7] }
 1. Kf6 Kg8 2. h6 Kh8 3. h7
 { Stalemate. Even with extra pawns on the h-file, the position remains a draw. }
 1/2-1/2
 
 
 
-[Event "Chapter 22: The Wrong Bishop - Example 1"]
+[Event "The Wrong Bishop - Example 01"]
 [Site "Analysis"]
 [Date "1980.??.??"]
 [Round "22.02"]
-[White "Theory"]
-[Black "Example 1"]
+[White "White"]
+[Black "Black"]
 [Result "1-0"]
 [FEN "5k2/8/7P/8/8/8/8/1B2K3 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "22"]
 [Section "Theory"]
 [Topic "Cutting off from the Saving Corner"]
 
-{ It is only when the stronger side cuts the opposing king off from the corner that one can hope for a win. }
-1. Bh7 { Inaccurate bishop move. } ( 1. Ba2
-{ Cutting off the king from the corner; White wins by zugzwang. } ) 1... Kf7 2.
-Kf2 Kf6 3. Be4 Kf7 4. Bh7 Kf6 { Draw by repetition. } 1-0
+{ Cutting off from the saving corner.
+Position given as a starting diagram.
+
+It is only when the stronger side cuts the opposing king off from the corner that one can hope for a win. [%csl Gg8,Gh8,Ga2][%cal Wb1a2] }
+1. Ba2 { Cutting off the king from the corner; White wins by zugzwang. } ( 1.
+Bh7 { Inaccurate bishop move allowing the king to approach. } 1... Kf7 2. Kf2
+Kf6 3. Be4 Kf7 4. Bh7 Kf6 { Draw by repetition. } ) 1-0
 
 
 
-[Event "Chapter 22: The Wrong Bishop - Example 2"]
+[Event "The Wrong Bishop - Example 02"]
 [Site "Analysis"]
 [Date "1980.??.??"]
 [Round "22.03"]
-[White "Theory"]
-[Black "Example 2"]
+[White "White"]
+[Black "Black"]
 [Result "1-0"]
 [FEN "8/8/5k1P/8/8/8/8/3BK3 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "22"]
 [Section "Theory"]
 [Topic "Cutting off Along the Diagonal"]
 
-{ White cuts the black king off along the e8-h5 diagonal. } 1. Bc2 ( 1. Bh5
-{ Winning by cutting off the black king. } ) 1... Kf7 { Draw. } 1-0
+{ Cutting off along the diagonal.
+Position given as a starting diagram.
+
+White cuts the black king off along the e8-h5 diagonal. [%csl Gh5,Ge8][%cal Wd1h5] }
+1. Bh5 { Winning by cutting off the black king along the e8-h5 diagonal. } ( 1.
+Bc2 { Allows the black king into the corner. } 1... Kf7
+{ Draw, as the king reaches the sanctuary. } ) 1-0
 
 
 
-[Event "Chapter 22: The Wrong Bishop - C. De Feijter 1940"]
+[Event "The Wrong Bishop - C. De Feijter 1940"]
 [Site "Analysis"]
 [Date "1940.??.??"]
 [Round "22.04"]
@@ -29554,18 +29562,21 @@ Kf2 Kf6 3. Be4 Kf7 4. Bh7 Kf6 { Draw by repetition. } 1-0
 [FEN "8/8/8/8/p7/k7/b2K4/8 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "22"]
 [Section "Theory"]
 [Topic "Mutual Zugzwang with Rook Pawn"]
 
-{ Instructive mutual zugzwang: with Black to move the position is drawn, with White to move Black wins. }
-1. Kc3 ( 1. Kc1 Kb3 { Winning for Black. } ) ( 1. Kc2
-{ The only move that saves the game and secures the draw. } ) 1... Bb3
-{ Winning for Black. } 1/2-1/2
+{ Mutual zugzwang with rook pawn.
+Position given as a starting diagram.
+
+Instructive mutual zugzwang: with Black to move the position is drawn, with White to move Black wins. [%csl Gc2,Gc3,Gc1][%cal Wd2c2] }
+1. Kc2 { The only move that saves the game and secures the draw. } ( 1. Kc3
+{ Loses to zugzwang. } 1... Bb3 { Winning for Black. } ) ( 1. Kc1
+{ Loses by allowing the king forward. } 1... Kb3 { Winning for Black. } )
+1/2-1/2
 
 
 
-[Event "Chapter 22: The Wrong Bishop - Smith vs Campos 1972"]
+[Event "The Wrong Bishop - Smith vs Campos 1972"]
 [Site "San Antonio"]
 [Date "1972.??.??"]
 [Round "22.05"]
@@ -29575,24 +29586,31 @@ Kf2 Kf6 3. Be4 Kf7 4. Bh7 Kf6 { Draw by repetition. } 1-0
 [FEN "8/8/1r3kp1/4b3/8/6P1/2R3KP/8 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "22"]
 [Section "Theory"]
 [Topic "Transition to Wrong Bishop Endgame"]
 
-{ Transition to an endgame with the wrong bishop and a rook pawn. } 1... g5 (
-1... Rb2 2. Rxb2 Bxb2 3. h4 { Premature push allows Black to win. } ( 3. Kf3 g5
-( 3... Kf5 4. g4+ ( 4. h4 { Realizing the defensive plan. } 4... Bc3 5. g4+ Kf6
-6. g5+ Kf5 7. h5 gxh5 8. Kg2 Kxg5 { White has reached Fortress 1. } ) 4... Kg5
-{ Winning for Black. } ) 4. h4 { Drawing. } ) 3... Kg7 4. Kf3 ( 4. g4 Kh6 5.
-Kf3 Bc3 6. Ke4 Be1 7. h5 g5 8. Kf5 Bc3 9. Ke6 Kg7 10. Kf5 Bd2 11. Ke6 Bc1 12.
-Ke7 Bb2 13. Ke6 Bf6 14. Kf5 Kf7 { Winning for Black. } ) 4... Kh6 5. Kg4 Be5 6.
-Kh3 Kh5 7. g4+ Kh6 8. Kg2 Bc7 9. Kf3 Bd8 10. Kg3 Be7 11. Kh3 Bb4 12. Kg3 Be1+
-13. Kh3 Bf2 { White is in zugzwang. } ) 2. Kf3 Kf5 3. Kg2
-{ Black cannot make progress. } 1/2-1/2
+{ Transition to an endgame with the wrong bishop and a rook pawn.
+Position given as a starting diagram.
+
+To achieve a draw, White must swap off the g-pawn or entice it onto the h-file. [%csl Gb2,Gf3][%cal Wb6b2] }
+1... Rb2 ( 1... g5 { Passive push leaves Black with no progress. } 2. Kf3 Kf5
+3. Kg2 { Black cannot make progress. } ) 2. Rxb2 Bxb2 3. Kf3 ( 3. h4
+{ Premature push allows Black to win. } 3... Kg7 4. Kf3 ( 4. g4 Kh6 5. Kf3 Bc3
+6. Ke4 Be1 7. h5 g5 8. Kf5 Bc3 9. Ke6 Kg7 10. Kf5 Bd2 11. Ke6 Bc1 12. Ke7 Bb2
+13. Ke6 Bf6 14. Kf5 Kf7 { Winning for Black. } ) 4... Kh6 5. Kg4 Be5 6. Kh3 Kh5
+7. g4+ Kh6 8. Kg2 Bc7 9. Kf3 Bd8 10. Kg3 Be7 11. Kh3 Bb4 12. Kg3 Be1+ 13. Kh3
+Bf2 { White is in zugzwang. } ) 3... Kf5 ( 3... g5
+{ Allows White to reach the drawing fortress immediately. } 4. h4 { Drawing. }
+) 4. h4 { Realizing the defensive plan. } ( 4. g4+
+{ Inaccurate push allows Black's king in. } 4... Kg5 { Winning for Black. } )
+4... Bc3 5. g4+ Kf6 6. g5+ ( 6. h5
+{ Premature push allows Black to establish a passed pawn. } 6... g5
+{ Winning for Black. } ) 6... Kf5 7. h5 gxh5 8. Kg2 Kxg5
+{ White has reached Fortress 1. } 1/2-1/2
 
 
 
-[Event "Chapter 22: The Wrong Bishop - W. von Holzhausen 1910"]
+[Event "The Wrong Bishop - W. von Holzhausen 1910"]
 [Site "Analysis"]
 [Date "1910.??.??"]
 [Round "22.06"]
@@ -29602,37 +29620,41 @@ Kh3 Kh5 7. g4+ Kh6 8. Kg2 Bc7 9. Kf3 Bd8 10. Kg3 Be7 11. Kh3 Bb4 12. Kg3 Be1+
 [FEN "8/8/8/2k5/p1b5/8/1P1K4/8 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "22"]
 [Section "Theory"]
 [Topic "Defending Pawn Influences the Fortress"]
 
-{ The presence of other pawns on the defender's side can also influence the fortress. }
-1. Kc1 ( 1. Kc2 Kb4 ( 1... Ba2 2. b4+ Kxb4 ( 2... axb3+ 3. Kb2 { Fortress 2. }
-) 3. Kb2 { Draw. } ) 2. Kb1 Kb3 3. Ka1 Kc2 4. b4 { Draw. } ) 1... Bd3 2. b4+
-axb3 { Winning for Black. } 1/2-1/2
+{ Defending pawn influences the fortress.
+Position given as a starting diagram.
+
+The presence of other pawns on the defender's side can also influence the fortress. [%csl Gc2,Ga2,Gb4][%cal Wd2c2,Wb2b4] }
+1. Kc2 ( 1. Kc1 Bd3 2. b4+ axb3 { Winning for Black. } ) 1... Ba2 ( 1... Kb4 2.
+Kb1 Kb3 3. Ka1 Kc2 4. b4 { Draw. } ) 2. b4+ axb3+ ( 2... Kxb4 3. Kb2 { Draw. }
+) 3. Kb2 { Fortress 2. } 1/2-1/2
 
 
 
-[Event "Chapter 22: The Wrong Bishop - Fortress 2"]
+[Event "The Wrong Bishop - Fortress 2"]
 [Site "Analysis"]
 [Date "1980.??.??"]
 [Round "22.07"]
-[White "Theory"]
-[Black "Fortress 2"]
+[White "White"]
+[Black "Black"]
 [Result "1/2-1/2"]
 [FEN "8/8/8/2k5/8/1p6/bK6/8 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "22"]
 [Section "Theory"]
 [Topic "Fortress 2 - Trapped Bishop"]
 
-{ Black cannot win because of the bad position of the bishop. } 1... Kb4 2. Ka1
-Kc3 { Stalemate. } 1/2-1/2
+{ Fortress 2: Trapped bishop.
+Position given as a starting diagram.
+
+Black cannot win because of the bad position of the bishop. [%csl Ga2,Gb2,Ga1][%cal Wc5b4,Wb2a1] }
+1... Kb4 2. Ka1 Kc3 { Stalemate. } 1/2-1/2
 
 
 
-[Event "Chapter 22: The Wrong Bishop - Short vs Kasparov 1989"]
+[Event "The Wrong Bishop - Short vs Kasparov 1989"]
 [Site "Belgrade"]
 [Date "1989.??.??"]
 [Round "22.08"]
@@ -29642,262 +29664,317 @@ Kc3 { Stalemate. } 1/2-1/2
 [FEN "8/8/p7/1b6/1P6/8/1P2k3/2K5 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "22"]
 [Section "Theory"]
 [Topic "Avoiding Stalemate in Wrong Bishop Structure"]
 
-{ Kasparov demonstrates how to impose his will despite the drawish tendencies. }
-1... Bd3 { Forcing White to push the b2-pawn. } 2. b3 Ke1 3. Kb2 Kd2 4. Ka1 Kc2
-5. Ka2 Kc1 6. Ka1 Bb1
-{ Zugzwang. White must advance the b4-pawn, avoiding stalemate. } 0-1
+{ Avoiding stalemate in the wrong bishop structure.
+Position given as a starting diagram.
+
+Kasparov demonstrates how to impose his will despite the drawish tendencies. [%csl Gd3,Gb1][%cal Wb5d3] }
+1... Bd3 { Forcing White to push the pawn. } 2. b3 Ke1 3. Kb2 Kd2 4. Ka1 Kc2 5.
+Ka2 Kc1 6. Ka1 Bb1
+{ Zugzwang. White must advance the b-pawn, avoiding stalemate. } 0-1
 
 
 
-[Event "Chapter 22: The Wrong Bishop - Exercise 1"]
+[Event "The Wrong Bishop - Exercise 01"]
 [Site "Analysis"]
 [Date "2008.??.??"]
-[Round "22.E01"]
-[White "Analysis"]
-[Black "Exercise 22-1"]
+[Round "22.09"]
+[White "White"]
+[Black "Black"]
 [Result "0-1"]
 [FEN "8/8/k7/8/4K3/7p/7b/8 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "22"]
 [Section "Book Exercises"]
 [Topic "Exercise 22-1 (*)"]
 
-{ Black to move and win. } 1... Bf4 ( 1... Bg3 { 1 point. } 2. Kf3 Be1
-{ Cutting off the king. } ( 2... Bh4 { Black wins. } ) ) 2. Kf3 0-1
+{ Position given as a starting diagram.
+
+Black to move and win.
+Exercise 22-1 (*) [%csl Gg3,Gh4][%cal Wh2g3] }
+1... Bg3 { Cutting off the king from the pawn (1 point). } ( 1... Bf4
+{ Inaccurate move allows the white king to reach the pawn. } 2. Kf3
+{ Draw as the king stops the pawn. } ) 2. Kf3 Bh4
+{ Winning. The king is cut off from the saving corner. } ( 2... Be1
+{ Also winning by cutting off the king along the diagonal. } ) 0-1
 
 
 
-[Event "Chapter 22: The Wrong Bishop - Exercise 2"]
+[Event "The Wrong Bishop - Exercise 02"]
 [Site "Analysis"]
 [Date "1901.??.??"]
-[Round "22.E02"]
+[Round "22.10"]
 [White "J. Perlis"]
 [Black "Study"]
 [Result "1/2-1/2"]
 [FEN "8/1p1p3b/2k5/P1p1K3/8/8/8/3B4 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "22"]
 [Section "Book Exercises"]
 [Topic "Exercise 22-2 (***)"]
 
-{ White to move and draw. } 1. Ba4+ { 1 point. } 1... Kc7 2. Kd5 ( 2. Bxd7
-{ 1 point. } 2... Kxd7 3. Kd5 ( 3. a6 { 1 point. } 3... bxa6 4. Kd5
-{ White runs into the saving corner (Fortress 1). } ) 3... Bd3
-{ Black maintains the b-pawn and wins. } ) 2... d6 { Black wins. } 1/2-1/2
+{ Position given as a starting diagram.
+
+White to move and draw.
+Exercise 22-2 (***) [%csl Ga4,Gd7,Ga6][%cal Wd1a4] }
+1. Ba4+ { Checking to drive the king away (1 point). } 1... Kc7 2. Bxd7
+{ Eliminating the defending piece (1 point). } ( 2. Kd5
+{ Inaccurate king move. } 2... d6 { Winning for Black. } ) 2... Kxd7 3. a6
+{ Sacrificing the pawn to reach the corner (1 point). } ( 3. Kd5
+{ Inaccurate king move. } 3... Bd3 { Black maintains the extra pawn and wins. }
+) 3... bxa6 4. Kd5 { White runs into the saving corner (Fortress 1). } 1/2-1/2
 
 
 
-[Event "Chapter 22: The Wrong Bishop - Exercise 3"]
+[Event "The Wrong Bishop - Exercise 03"]
 [Site "Analysis"]
 [Date "1921.??.??"]
-[Round "22.E03"]
+[Round "22.11"]
 [White "K. Emmrich"]
 [Black "Study"]
 [Result "1/2-1/2"]
 [FEN "4k3/1p4K1/5P2/P7/2b5/8/8/8 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "22"]
 [Section "Book Exercises"]
 [Topic "Exercise 22-3 (**)"]
 
-{ White to move and draw. } 1. f7+ ( 1. a6 { Move order is essential. } 1...
-bxa6 2. f7+ Bxf7 3. Kf6 { 2 points. Fortress 1. } ) 1... Bxf7 2. a6 b5 3. a7
-Bd5 { Black wins. } 1/2-1/2
+{ Position given as a starting diagram.
+
+White to move and draw.
+Exercise 22-3 (**) [%csl Ga6,Gf7][%cal Wa5a6] }
+1. a6 { Move order is essential. Liquidating the queenside pawn. } ( 1. f7+
+{ Premature pawn push. } 1... Bxf7 2. a6 b5 3. a7 Bd5 { Black wins. } ) 1...
+bxa6 2. f7+ Bxf7 3. Kf6 { White reaches Fortress 1 (2 points). } 1/2-1/2
 
 
 
-[Event "Chapter 22: The Wrong Bishop - Exercise 4"]
+[Event "The Wrong Bishop - Exercise 04"]
 [Site "Analysis"]
 [Date "1928.??.??"]
-[Round "22.E04"]
+[Round "22.12"]
 [White "M. Lewitt"]
 [Black "Study"]
 [Result "1/2-1/2"]
 [FEN "8/2bk4/8/8/7p/8/4K1P1/8 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "22"]
 [Section "Book Exercises"]
 [Topic "Exercise 22-4 (***)"]
 
-{ White to move and draw. } 1. Kf3 ( 1. Kf2 { 2 points. } 1... Bh2 2. g4 hxg3+
-( 2... h3 3. Kf3 Ke6 4. g5 Kf5 5. g6 Kxg6 6. Kg4 { 1 point. Draw. } ) 3. Kg2
-{ Fortress 2. } ) 1... Bg3 2. Ke2 Ke6 3. Kf1 Bh2 4. g4 h3
-{ Winning for Black. } 1/2-1/2
+{ Position given as a starting diagram.
+
+White to move and draw.
+Exercise 22-4 (***) [%csl Gf2,Gg4][%cal We2f2] }
+1. Kf2 { Precise king retreat (2 points). } ( 1. Kf3
+{ Premature king advance. } 1... Bg3 2. Ke2 Ke6 3. Kf1 Bh2 4. g4 h3
+{ Winning for Black. } ) 1... Bh2 2. g4 h3 ( 2... hxg3+ 3. Kg2 { Fortress 2. }
+) 3. Kf3 Ke6 4. g5 Kf5 5. g6 Kxg6 6. Kg4
+{ The pawn is captured and the position is a draw (1 point). } 1/2-1/2
 
 
 
-[Event "Chapter 22: The Wrong Bishop - Exercise 5"]
+[Event "The Wrong Bishop - Exercise 05"]
 [Site "Analysis"]
 [Date "1929.??.??"]
-[Round "22.E05"]
+[Round "22.13"]
 [White "A. Dall Ava"]
 [Black "Study"]
 [Result "1/2-1/2"]
 [FEN "7k/5Ppp/3b4/4N3/8/8/8/1K6 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "22"]
 [Section "Book Exercises"]
 [Topic "Exercise 22-5 (**)"]
 
-{ White to move and draw. } 1. Nd7 ( 1. f8=Q+ { 1 point. } 1... Bxf8 2. Nf7+
-Kg8 3. Nh6+ gxh6 4. Kc2 { 1 point. Fortress 1. } ) 1... g5 2. f8=Q+ Bxf8 3.
-Nxf8 Kg7 4. Ne6+ Kf6 5. Nc5 { 1 point for this line. } 1/2-1/2
+{ Position given as a starting diagram.
+
+White to move and draw.
+Exercise 22-5 (**) [%csl Gf8,Gf7,Gh6][%cal Wf7f8] }
+1. f8=Q+ { Deflection sacrifice (1 point). } ( 1. Nd7 g5 2. f8=Q+ Bxf8 3. Nxf8
+Kg7 4. Ne6+ Kf6 5. Nc5 { 1 point for this line. } ) 1... Bxf8 2. Nf7+ Kg8 3.
+Nh6+ { Forcing Black to capture with the g-pawn. } 3... gxh6 4. Kc2
+{ Fortress 1 (1 point). } 1/2-1/2
 
 
 
-[Event "Chapter 22: The Wrong Bishop - Exercise 6"]
+[Event "The Wrong Bishop - Exercise 06"]
 [Site "Analysis"]
 [Date "1936.??.??"]
-[Round "22.E06"]
+[Round "22.14"]
 [White "J. Uchoa"]
 [Black "Study"]
 [Result "1/2-1/2"]
 [FEN "8/8/8/8/1p2k3/8/b1PK4/8 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "22"]
 [Section "Book Exercises"]
 [Topic "Exercise 22-6 (**)"]
 
-{ White to move and draw. } 1. c3 { 1 point. } 1... b3 2. Kc1 Kd3 3. Kb2 Kc4 4.
-Ka1 { 1 point. } 4... Kb5 5. Kb2 Ka4 6. c4 Kb4 7. c5 Kxc5 { Fortress 2. }
-1/2-1/2
+{ Position given as a starting diagram.
+
+White to move and draw.
+Exercise 22-6 (**) [%csl Gc3,Ga1][%cal Wc2c3] }
+1. c3 { Establishing the fortress barrier (1 point). } 1... b3 2. Kc1 Kd3 3.
+Kb2 Kc4 4. Ka1 { Retreating safely into the corner (1 point). } 4... Kb5 5. Kb2
+Ka4 6. c4 Kb4 7. c5 Kxc5 { Fortress 2. } 1/2-1/2
 
 
 
-[Event "Chapter 22: The Wrong Bishop - Exercise 7"]
+[Event "The Wrong Bishop - Exercise 07"]
 [Site "Analysis"]
 [Date "1947.??.??"]
-[Round "22.E07"]
+[Round "22.15"]
 [White "L. Prokes"]
 [Black "Study"]
 [Result "1/2-1/2"]
 [FEN "8/8/3k4/8/p7/7b/8/4K3 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "22"]
 [Section "Book Exercises"]
 [Topic "Exercise 22-7 (***)"]
 
-{ White to move and draw. } 1. Kd1 ( 1. Kd2 { 1 point. } 1... Bf5 ( 1... a3 2.
-Kc1 ( 2. Kc3 Be6 3. Kc2 Ba2 4. Kc3 Kc5 { Winning for Black. } ) ( 2. Kc2
-{ 1 point. } 2... Be6 ( 2... Bf5+ 3. Kb3 { Draw. } ) 3. Kb1 { Draw. } ) 2...
-Bf5 { Winning for Black. } ) 2. Kc3 Kc5 3. Kb2 { 1 point. } ) 1... Bf5 2. Kd2
-a3 3. Kc3 Be6 4. Kc2 Ba2 5. Kc3 Kc5 { Winning for Black. } 1/2-1/2
+{ Position given as a starting diagram.
+
+White to move and draw.
+Exercise 22-7 (***) [%csl Gd2,Gc2,Gb3][%cal We1d2] }
+1. Kd2 { Accurate king route (1 point). } ( 1. Kd1
+{ Inaccurate king move loses. } 1... Bf5 2. Kd2 a3 3. Kc3 Be6 4. Kc2 Ba2 5. Kc3
+Kc5 { Winning for Black. } ) 1... a3 ( 1... Bf5 2. Kc3 Kc5 3. Kb2
+{ Draw (1 point). } ) 2. Kc2 { 1 point. } ( 2. Kc1 Bf5 { Winning for Black. } )
+( 2. Kc3 Be6 3. Kc2 Ba2 4. Kc3 Kc5 { Winning for Black. } ) 2... Bf5+ ( 2...
+Be6 3. Kb1 { Draw. } ) 3. Kb3 { Draw. } 1/2-1/2
 
 
 
-[Event "Chapter 22: The Wrong Bishop - Exercise 8"]
+[Event "The Wrong Bishop - Exercise 08"]
 [Site "Analysis"]
 [Date "1951.??.??"]
-[Round "22.E08"]
+[Round "22.16"]
 [White "B. Avtsarov"]
 [Black "Study"]
 [Result "1/2-1/2"]
 [FEN "1N6/p7/3k4/8/1pb5/8/PK6/8 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "22"]
 [Section "Book Exercises"]
 [Topic "Exercise 22-8 (**)"]
 
-{ White to move and draw. } 1. a3 ( 1. Na6 { 1 point. } 1... Bxa6 2. Kb3 ( 2.
-a3 { 1 point. Swapping off the b-pawn to reach Fortress 1. } 2... bxa3+ 3. Kxa3
-{ Draw. } ) 2... Kc5 3. a3 Bc4+ { Winning for Black. } ) 1... a5 2. axb4 axb4
-3. Kc2 Bb5 4. Kb2 Kd5 5. Kb3 Kc5 { Winning for Black. } 1/2-1/2
+{ Position given as a starting diagram.
+
+White to move and draw.
+Exercise 22-8 (**) [%csl Ga6,Ga3][%cal Wb8a6] }
+1. Na6 { Swapping off the knight to open the way (1 point). } ( 1. a3 a5 2.
+axb4 axb4 3. Kc2 Bb5 4. Kb2 Kd5 5. Kb3 Kc5 { Winning for Black. } ) 1... Bxa6
+2. a3 { Swapping off the b-pawn to reach Fortress 1 (1 point). } ( 2. Kb3 Kc5
+3. a3 Bc4+ { Winning for Black. } ) 2... bxa3+ 3. Kxa3 { Draw. } 1/2-1/2
 
 
 
-[Event "Chapter 22: The Wrong Bishop - Exercise 9"]
+[Event "The Wrong Bishop - Exercise 09"]
 [Site "Analysis"]
 [Date "1957.??.??"]
-[Round "22.E09"]
+[Round "22.17"]
 [White "A. Ojanen"]
 [Black "Study"]
 [Result "1/2-1/2"]
 [FEN "8/8/5k2/ppP5/8/8/8/3BK2b w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "22"]
 [Section "Book Exercises"]
 [Topic "Exercise 22-9 (**)"]
 
-{ White to move and draw. } 1. c6 { 1 point. } 1... Ke7 ( 1... Bxc6 2. Ba4 bxa4
-3. Kd1 ( 3. Kd2 { 1 point. } 3... Be4 ( 3... a3 4. Kc2
-{ Draw as in Exercise 22-7. } ) 4. Kc3 ) 3... Be4 4. Kc1 a3
-{ Winning for Black. } ) 2. c7 Kd7 3. Ba4 1/2-1/2
+{ Position given as a starting diagram.
+
+White to move and draw.
+Exercise 22-9 (**) [%csl Gc6,Ga4,Gd2][%cal Wc5c6] }
+1. c6 { Pawn advance disrupting Black's coordination (1 point). } 1... Bxc6 (
+1... Ke7 2. c7 Kd7 3. Ba4 { Pinning and winning back the pawn. } ) 2. Ba4
+{ Sacrificing the bishop to deflect the pawn. } 2... bxa4 3. Kd2 { 1 point. } (
+3. Kd1 Be4 4. Kc1 a3 { Winning for Black. } ) 3... a3 ( 3... Be4 4. Kc3
+{ Securing the blockade. } ) 4. Kc2
+{ Draw, securing the fortress as seen previously. } 1/2-1/2
 
 
 
-[Event "Chapter 22: The Wrong Bishop - Exercise 10"]
+[Event "The Wrong Bishop - Exercise 10"]
 [Site "Analysis"]
 [Date "1962.??.??"]
-[Round "22.E10"]
+[Round "22.18"]
 [White "A. Koranyi"]
 [Black "Study"]
 [Result "1/2-1/2"]
 [FEN "8/8/2K5/p3k3/8/8/1P6/3b4 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "22"]
 [Section "Book Exercises"]
 [Topic "Exercise 22-10 (**)"]
 
-{ White to move and draw. } 1. Kb5 ( 1. b3 { 1 point. } 1... Bxb3 2. Kb5 a4 3.
-Kb4 Kd4 4. Ka3 Kc3 { 1 point. Stalemate. } ) 1... a4 2. Kc4 Ke4 3. Kc3 Ke3 4.
-Kb4 Kd3 5. Ka3 Bb3 6. Kb4 Kc2 { Winning for Black. } 1/2-1/2
+{ Position given as a starting diagram.
+
+White to move and draw.
+Exercise 22-10 (**) [%csl Gb3,Ga3][%cal Wb2b3] }
+1. b3 { Pawn sacrifice to clear the stalemate path (1 point). } ( 1. Kb5 a4 2.
+Kc4 Ke4 3. Kc3 Ke3 4. Kb4 Kd3 5. Ka3 Bb3 6. Kb4 Kc2 { Winning for Black. } )
+1... Bxb3 2. Kb5 a4 3. Kb4 Kd4 4. Ka3 Kc3 { Stalemate! (1 point). } 1/2-1/2
 
 
 
-[Event "Chapter 22: The Wrong Bishop - Exercise 11"]
+[Event "The Wrong Bishop - Exercise 11"]
 [Site "Analysis"]
 [Date "1966.??.??"]
-[Round "22.E11"]
+[Round "22.19"]
 [White "E. Belikov"]
 [Black "Study"]
 [Result "1/2-1/2"]
 [FEN "3N4/8/1p1k4/8/8/1b6/8/4K3 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "22"]
 [Section "Book Exercises"]
 [Topic "Exercise 22-11 (*)"]
 
-{ White to move and draw. } 1. Nb7+ Kc7 ( 1... Kc6 2. Na5+ { 1 point. } 2...
-bxa5 3. Kd2 Kc5 4. Kc3 a4 5. Kb2 { Fortress 1. } ) 2. Na5 Bd5 3. Kd2 Kd6 4. Kc2
-Kc5 5. Kc3 { Draw. } 1/2-1/2
+{ Position given as a starting diagram.
+
+White to move and draw.
+Exercise 22-11 (*) [%csl Gb7,Ga5][%cal Wd8b7] }
+1. Nb7+ Kc6 ( 1... Kc7 2. Na5 Bd5 3. Kd2 Kd6 4. Kc2 Kc5 5. Kc3 { Draw. } ) 2.
+Na5+ { Decisive knight fork swap (1 point). } 2... bxa5 3. Kd2 Kc5 4. Kc3 a4 5.
+Kb2 { Fortress 1. } 1/2-1/2
 
 
 
-[Event "Chapter 22: The Wrong Bishop - Exercise 12"]
+[Event "The Wrong Bishop - Exercise 12"]
 [Site "Analysis"]
 [Date "1976.??.??"]
-[Round "22.E12"]
+[Round "22.20"]
 [White "K. Junker"]
 [Black "Study"]
 [Result "1-0"]
 [FEN "8/8/8/8/8/2k5/7P/K2B4 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "22"]
 [Section "Book Exercises"]
 [Topic "Exercise 22-12 (**)"]
 
-{ White to move and win. } 1. h4 Kd4 2. h5 Ke5 3. h6 Kf6 4. Bc2 ( 4. Bh5
-{ 2 points. Cutting off the king. } ) 4... Kf7 { Draw. } 1-0
+{ Position given as a starting diagram.
+
+White to move and win.
+Exercise 22-12 (**)
+
+SCORING RUBRIC:
+Total Maximum: 25 points
+- 22 to 25 points: Excellent (Masterful endgame precision)
+- 18 to 21 points: Good (Solid understanding of wrong bishop fortresses)
+- 13 to 17 points: Pass mark (Adequate endgame knowledge)
+Below 13 points: Repeat the chapter and exercises. [%csl Gh4,Gh5][%cal Wh2h4] }
+1. h4 Kd4 2. h5 Ke5 3. h6 Kf6 4. Bh5 { Cutting off the king (2 points). } ( 4.
+Bc2 { Allows the king to enter the sanctuary. } 4... Kf7 { Draw. } ) 1-0
 
 
 
-[Event "Chapter 22: The Wrong Bishop - Lichess Exercise 01"]
+[Event "The Wrong Bishop - Practice 01"]
 [Site "https://lichess.org/training/03iwX"]
 [Date "2026.10.11"]
 [Round "22.51"]
@@ -29907,27 +29984,27 @@ Kc5 5. Kc3 { Draw. } 1/2-1/2
 [FEN "8/8/8/KP6/5p1P/5k2/4bP2/8 w - - 1 50"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "22"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "03iwX"]
 [PuzzleRating "854"]
 [Difficulty "★"]
 [Themes "['advancedPawn', 'bishopEndgame', 'crushing', 'endgame', 'master', 'short']"]
 
-{ Lichess Tactical Exercise #1
+{ PRACTICE EXERCISE #01
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 03iwX
 Difficulty Rating: 854 (★)
 Themes: ['advancedPawn', 'bishopEndgame', 'crushing', 'endgame', 'master', 'short']
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gb5,Gb6][%cal Gb5b6] }
 50. b6 { [%csl Gb6][%cal Gb5b6] } 50... Bd3 { [%csl Gd3][%cal Ge2d3] } 51. b7
 { Winning material and securing a winning position. [%csl Gb7][%cal Gb6b7] } *
 
 
 
-[Event "Chapter 22: The Wrong Bishop - Lichess Exercise 02"]
+[Event "The Wrong Bishop - Practice 02"]
 [Site "https://lichess.org/training/06H7K"]
 [Date "2026.10.11"]
 [Round "22.52"]
@@ -29937,20 +30014,20 @@ Objective: Find the forced tactical sequence! [%csl Gb5,Gb6][%cal Gb5b6] }
 [FEN "8/1p4b1/p5P1/2P4K/PP6/2k5/8/8 w - - 0 46"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "22"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "06H7K"]
 [PuzzleRating "861"]
 [Difficulty "★"]
 [Themes "['bishopEndgame', 'crushing', 'endgame', 'short']"]
 
-{ Lichess Tactical Exercise #2
+{ PRACTICE EXERCISE #02
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 06H7K
 Difficulty Rating: 861 (★)
 Themes: ['bishopEndgame', 'crushing', 'endgame', 'short']
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gb4,Gb5][%cal Gb4b5] }
 46. b5 { [%csl Gb5][%cal Gb4b5] } 46... axb5 { [%csl Gb5][%cal Ga6b5] } 47.
 axb5
@@ -29958,7 +30035,7 @@ axb5
 
 
 
-[Event "Chapter 22: The Wrong Bishop - Lichess Exercise 03"]
+[Event "The Wrong Bishop - Practice 03"]
 [Site "https://lichess.org/training/01mGq"]
 [Date "2026.10.11"]
 [Round "22.53"]
@@ -29968,20 +30045,20 @@ axb5
 [FEN "8/8/p1k3p1/P1P2P2/2K4p/7P/8/8 b - - 0 51"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "22"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01mGq"]
 [PuzzleRating "894"]
 [Difficulty "★"]
 [Themes "['crushing', 'defensiveMove', 'endgame', 'pawnEndgame', 'short']"]
 
-{ Lichess Tactical Exercise #3
+{ PRACTICE EXERCISE #03
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 01mGq
 Difficulty Rating: 894 (★)
 Themes: ['crushing', 'defensiveMove', 'endgame', 'pawnEndgame', 'short']
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gg6,Gf5][%cal Gg6f5] }
 51... gxf5 { [%csl Gf5][%cal Gg6f5] } 52. Kd4 { [%csl Gd4][%cal Gc4d4] } 52...
 f4 { Winning material and securing a winning position. [%csl Gf4][%cal Gf5f4] }
@@ -29989,7 +30066,7 @@ f4 { Winning material and securing a winning position. [%csl Gf4][%cal Gf5f4] }
 
 
 
-[Event "Chapter 22: The Wrong Bishop - Lichess Exercise 04"]
+[Event "The Wrong Bishop - Practice 04"]
 [Site "https://lichess.org/training/01kSp"]
 [Date "2026.10.11"]
 [Round "22.54"]
@@ -29999,20 +30076,20 @@ f4 { Winning material and securing a winning position. [%csl Gf4][%cal Gf5f4] }
 [FEN "8/6k1/2bb2pp/4pP2/6P1/3BBPKP/8/8 b - - 0 38"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "22"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01kSp"]
 [PuzzleRating "1050"]
 [Difficulty "★"]
 [Themes "['bishopEndgame', 'crushing', 'discoveredAttack', 'discoveredCheck', 'endgame', 'short']"]
 
-{ Lichess Tactical Exercise #4
+{ PRACTICE EXERCISE #04
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 01kSp
 Difficulty Rating: 1050 (★)
 Themes: ['bishopEndgame', 'crushing', 'discoveredAttack', 'discoveredCheck', 'endgame', 'short']
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Ge5,Ge4][%cal Ge5e4] }
 38... e4+ { Forcing check! [%csl Ge4][%cal Ge5e4] } 39. f4
 { [%csl Gf4][%cal Gf3f4] } 39... exd3
@@ -30020,7 +30097,7 @@ Objective: Find the forced tactical sequence! [%csl Ge5,Ge4][%cal Ge5e4] }
 
 
 
-[Event "Chapter 22: The Wrong Bishop - Lichess Exercise 05"]
+[Event "The Wrong Bishop - Practice 05"]
 [Site "https://lichess.org/training/06cRU"]
 [Date "2026.10.11"]
 [Round "22.55"]
@@ -30030,27 +30107,27 @@ Objective: Find the forced tactical sequence! [%csl Ge5,Ge4][%cal Ge5e4] }
 [FEN "6k1/6p1/2p1Rp1p/2Pp1Q2/3P4/2r3PP/5P2/q5K1 w - - 2 34"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "22"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "06cRU"]
 [PuzzleRating "1058"]
 [Difficulty "★"]
 [Themes "['advantage', 'defensiveMove', 'endgame', 'short']"]
 
-{ Lichess Tactical Exercise #5
+{ PRACTICE EXERCISE #05
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 06cRU
 Difficulty Rating: 1058 (★)
 Themes: ['advantage', 'defensiveMove', 'endgame', 'short']
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gg1,Gg2][%cal Gg1g2] }
 34. Kg2 { [%csl Gg2][%cal Gg1g2] } 34... Rc1 { [%csl Gc1][%cal Gc3c1] } 35.
 Re8+ { Decisive check winning overwhelming material! [%csl Ge8][%cal Ge6e8] } *
 
 
 
-[Event "Chapter 22: The Wrong Bishop - Lichess Exercise 06"]
+[Event "The Wrong Bishop - Practice 06"]
 [Site "https://lichess.org/training/01ghr"]
 [Date "2026.10.11"]
 [Round "22.56"]
@@ -30060,20 +30137,20 @@ Re8+ { Decisive check winning overwhelming material! [%csl Ge8][%cal Ge6e8] } *
 [FEN "8/8/5k2/6p1/3rK1P1/5P2/8/8 w - - 0 69"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "22"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01ghr"]
 [PuzzleRating "1079"]
 [Difficulty "★"]
 [Themes "['crushing', 'defensiveMove', 'endgame', 'short', 'zugzwang']"]
 
-{ Lichess Tactical Exercise #6
+{ PRACTICE EXERCISE #06
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 01ghr
 Difficulty Rating: 1079 (★)
 Themes: ['crushing', 'defensiveMove', 'endgame', 'short', 'zugzwang']
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Ge4,Gd4][%cal Ge4d4] }
 69. Kxd4 { [%csl Gd4][%cal Ge4d4] } 69... Ke6 { [%csl Ge6][%cal Gf6e6] } 70.
 Ke4
@@ -30081,7 +30158,7 @@ Ke4
 
 
 
-[Event "Chapter 22: The Wrong Bishop - Lichess Exercise 07"]
+[Event "The Wrong Bishop - Practice 07"]
 [Site "https://lichess.org/training/00Gvr"]
 [Date "2026.10.11"]
 [Round "22.57"]
@@ -30091,20 +30168,20 @@ Ke4
 [FEN "8/1b4p1/1k3pPp/4K2P/4PP2/8/8/8 w - - 0 47"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "22"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "00Gvr"]
 [PuzzleRating "1149"]
 [Difficulty "★★"]
 [Themes "['advantage', 'bishopEndgame', 'defensiveMove', 'endgame', 'master', 'short']"]
 
-{ Lichess Tactical Exercise #7
+{ PRACTICE EXERCISE #07
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 00Gvr
 Difficulty Rating: 1149 (★★)
 Themes: ['advantage', 'bishopEndgame', 'defensiveMove', 'endgame', 'master', 'short']
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Ge5,Ge6][%cal Ge5e6] }
 47. Ke6 { [%csl Ge6][%cal Ge5e6] } 47... Bxe4 { [%csl Ge4][%cal Gb7e4] } 48.
 Kf7
@@ -30112,7 +30189,7 @@ Kf7
 
 
 
-[Event "Chapter 22: The Wrong Bishop - Lichess Exercise 08"]
+[Event "The Wrong Bishop - Practice 08"]
 [Site "https://lichess.org/training/04Zsc"]
 [Date "2026.10.11"]
 [Round "22.58"]
@@ -30122,20 +30199,20 @@ Kf7
 [FEN "8/6p1/3p1k1p/3P4/4P1P1/2b4P/2K5/8 w - - 1 50"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "22"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "04Zsc"]
 [PuzzleRating "1276"]
 [Difficulty "★★"]
 [Themes "['crushing', 'defensiveMove', 'endgame', 'hangingPiece', 'short']"]
 
-{ Lichess Tactical Exercise #8
+{ PRACTICE EXERCISE #08
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 04Zsc
 Difficulty Rating: 1276 (★★)
 Themes: ['crushing', 'defensiveMove', 'endgame', 'hangingPiece', 'short']
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gc2,Gc3][%cal Gc2c3] }
 50. Kxc3 { [%csl Gc3][%cal Gc2c3] } 50... Ke5 { [%csl Ge5][%cal Gf6e5] } 51.
 Kd3
@@ -30143,7 +30220,7 @@ Kd3
 
 
 
-[Event "Chapter 22: The Wrong Bishop - Lichess Exercise 09"]
+[Event "The Wrong Bishop - Practice 09"]
 [Site "https://lichess.org/training/01tnZ"]
 [Date "2026.10.11"]
 [Round "22.59"]
@@ -30153,20 +30230,20 @@ Kd3
 [FEN "4R3/1p6/1Pp4K/5k2/P4r2/8/8/8 w - - 0 51"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "22"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01tnZ"]
 [PuzzleRating "1315"]
 [Difficulty "★★"]
 [Themes "['crushing', 'defensiveMove', 'endgame', 'long', 'rookEndgame']"]
 
-{ Lichess Tactical Exercise #9
+{ PRACTICE EXERCISE #09
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 01tnZ
 Difficulty Rating: 1315 (★★)
 Themes: ['crushing', 'defensiveMove', 'endgame', 'long', 'rookEndgame']
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Ge8,Gf8][%cal Ge8f8] }
 51. Rf8+ { Forcing check! [%csl Gf8][%cal Ge8f8] } 51... Ke4
 { [%csl Ge4][%cal Gf5e4] } 52. Rxf4+ { Forcing check! [%csl Gf4][%cal Gf8f4] }
@@ -30175,7 +30252,7 @@ Objective: Find the forced tactical sequence! [%csl Ge8,Gf8][%cal Ge8f8] }
 
 
 
-[Event "Chapter 22: The Wrong Bishop - Lichess Exercise 10"]
+[Event "The Wrong Bishop - Practice 10"]
 [Site "https://lichess.org/training/05K1G"]
 [Date "2026.10.11"]
 [Round "22.60"]
@@ -30185,20 +30262,20 @@ Objective: Find the forced tactical sequence! [%csl Ge8,Gf8][%cal Ge8f8] }
 [FEN "2kr4/p1p1N2p/8/5b2/2Pb4/8/PP3PPP/R2K4 b - - 2 21"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "22"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "05K1G"]
 [PuzzleRating "1371"]
 [Difficulty "★★"]
 [Themes "['crushing', 'defensiveMove', 'discoveredAttack', 'discoveredCheck', 'endgame', 'sacrifice', 'short']"]
 
-{ Lichess Tactical Exercise #10
+{ PRACTICE EXERCISE #10
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 05K1G
 Difficulty Rating: 1371 (★★)
 Themes: ['crushing', 'defensiveMove', 'discoveredAttack', 'discoveredCheck', 'endgame', 'sacrifice', 'short']
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gc8,Gb7][%cal Gc8b7] }
 21... Kb7 { [%csl Gb7][%cal Gc8b7] } 22. Nxf5 { [%csl Gf5][%cal Ge7f5] } 22...
 Bxb2+ { Decisive check winning overwhelming material! [%csl Gb2][%cal Gd4b2] }
@@ -30206,7 +30283,7 @@ Bxb2+ { Decisive check winning overwhelming material! [%csl Gb2][%cal Gd4b2] }
 
 
 
-[Event "Chapter 22: The Wrong Bishop - Lichess Exercise 11"]
+[Event "The Wrong Bishop - Practice 11"]
 [Site "https://lichess.org/training/05VzD"]
 [Date "2026.10.11"]
 [Round "22.61"]
@@ -30216,20 +30293,20 @@ Bxb2+ { Decisive check winning overwhelming material! [%csl Gb2][%cal Gd4b2] }
 [FEN "8/5k2/4p1p1/pp1pP2N/2pP3P/P1P5/1P6/5K2 b - - 0 36"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "22"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "05VzD"]
 [PuzzleRating "1453"]
 [Difficulty "★★"]
 [Themes "['crushing', 'endgame', 'quietMove', 'veryLong', 'zugzwang']"]
 
-{ Lichess Tactical Exercise #11
+{ PRACTICE EXERCISE #11
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 05VzD
 Difficulty Rating: 1453 (★★)
 Themes: ['crushing', 'endgame', 'quietMove', 'veryLong', 'zugzwang']
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gg6,Gh5][%cal Gg6h5] }
 36... gxh5 { [%csl Gh5][%cal Gg6h5] } 37. Ke2 { [%csl Ge2][%cal Gf1e2] } 37...
 Kg6 { [%csl Gg6][%cal Gf7g6] } 38. Ke3 { [%csl Ge3][%cal Ge2e3] } 38... Kf5
@@ -30241,7 +30318,7 @@ Kg6 { [%csl Gg6][%cal Gf7g6] } 38. Ke3 { [%csl Ge3][%cal Ge2e3] } 38... Kf5
 
 
 
-[Event "Chapter 22: The Wrong Bishop - Lichess Exercise 12"]
+[Event "The Wrong Bishop - Practice 12"]
 [Site "https://lichess.org/training/037qV"]
 [Date "2026.10.11"]
 [Round "22.62"]
@@ -30251,20 +30328,20 @@ Kg6 { [%csl Gg6][%cal Gf7g6] } 38. Ke3 { [%csl Ge3][%cal Ge2e3] } 38... Kf5
 [FEN "7k/6p1/2p3qp/1pQpP3/3Pp3/7P/r3BPPK/8 w - - 6 43"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "22"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "037qV"]
 [PuzzleRating "1638"]
 [Difficulty "★★"]
 [Themes "['advantage', 'defensiveMove', 'endgame', 'short']"]
 
-{ Lichess Tactical Exercise #12
+{ PRACTICE EXERCISE #12
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 037qV
 Difficulty Rating: 1638 (★★)
 Themes: ['advantage', 'defensiveMove', 'endgame', 'short']
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gc5,Gf8][%cal Gc5f8] }
 43. Qf8+ { Forcing check! [%csl Gf8][%cal Gc5f8] } 43... Kh7
 { [%csl Gh7][%cal Gh8h7] } 44. Bg4
@@ -30272,7 +30349,7 @@ Objective: Find the forced tactical sequence! [%csl Gc5,Gf8][%cal Gc5f8] }
 
 
 
-[Event "Chapter 22: The Wrong Bishop - Lichess Exercise 13"]
+[Event "The Wrong Bishop - Practice 13"]
 [Site "https://lichess.org/training/03ns6"]
 [Date "2026.10.11"]
 [Round "22.63"]
@@ -30282,27 +30359,27 @@ Objective: Find the forced tactical sequence! [%csl Gc5,Gf8][%cal Gc5f8] }
 [FEN "3k4/2b5/1KP5/p4p2/7p/1P5P/P5P1/8 w - - 5 55"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "22"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "03ns6"]
 [PuzzleRating "1716"]
 [Difficulty "★★★"]
 [Themes "['bishopEndgame', 'crushing', 'defensiveMove', 'endgame', 'short']"]
 
-{ Lichess Tactical Exercise #13
+{ PRACTICE EXERCISE #13
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 03ns6
 Difficulty Rating: 1716 (★★★)
 Themes: ['bishopEndgame', 'crushing', 'defensiveMove', 'endgame', 'short']
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gb6,Gb7][%cal Gb6b7] }
 55. Kb7 { [%csl Gb7][%cal Gb6b7] } 55... Be5 { [%csl Ge5][%cal Gc7e5] } 56. a3
 { Winning material and securing a winning position. [%csl Ga3][%cal Ga2a3] } *
 
 
 
-[Event "Chapter 22: The Wrong Bishop - Lichess Exercise 14"]
+[Event "The Wrong Bishop - Practice 14"]
 [Site "https://lichess.org/training/01m0q"]
 [Date "2026.10.11"]
 [Round "22.64"]
@@ -30312,20 +30389,20 @@ Objective: Find the forced tactical sequence! [%csl Gb6,Gb7][%cal Gb6b7] }
 [FEN "1Q1R1bk1/p4p1p/2B1b1p1/8/8/q5P1/4PP1P/6K1 b - - 3 27"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "22"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01m0q"]
 [PuzzleRating "1890"]
 [Difficulty "★★★"]
 [Themes "['advantage', 'defensiveMove', 'endgame', 'fork', 'long']"]
 
-{ Lichess Tactical Exercise #14
+{ PRACTICE EXERCISE #14
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 01m0q
 Difficulty Rating: 1890 (★★★)
 Themes: ['advantage', 'defensiveMove', 'endgame', 'fork', 'long']
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Ga3,Gc1,Rg1,Rc6][%cal Ga3c1,Rc1g1,Rc1c6] }
 27... Qc1+ { Forcing check! [%csl Gc1][%cal Ga3c1] } 28. Kg2
 { [%csl Gg2][%cal Gg1g2] } 28... Qxc6+
@@ -30335,7 +30412,7 @@ Objective: Find the forced tactical sequence! [%csl Ga3,Gc1,Rg1,Rc6][%cal Ga3c1,
 
 
 
-[Event "Chapter 22: The Wrong Bishop - Lichess Exercise 15"]
+[Event "The Wrong Bishop - Practice 15"]
 [Site "https://lichess.org/training/04Lu6"]
 [Date "2026.10.11"]
 [Round "22.65"]
@@ -30345,20 +30422,20 @@ Objective: Find the forced tactical sequence! [%csl Ga3,Gc1,Rg1,Rc6][%cal Ga3c1,
 [FEN "8/8/5p1p/p1k3p1/P1P4P/3K4/6P1/8 w - - 0 38"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "22"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "04Lu6"]
 [PuzzleRating "1892"]
 [Difficulty "★★★"]
 [Themes "['crushing', 'defensiveMove', 'endgame', 'long', 'pawnEndgame', 'quietMove']"]
 
-{ Lichess Tactical Exercise #15
+{ PRACTICE EXERCISE #15
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 04Lu6
 Difficulty Rating: 1892 (★★★)
 Themes: ['crushing', 'defensiveMove', 'endgame', 'long', 'pawnEndgame', 'quietMove']
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gh4,Gg5][%cal Gh4g5] }
 38. hxg5 { [%csl Gg5][%cal Gh4g5] } 38... fxg5 { [%csl Gg5][%cal Gf6g5] } 39.
 g4 { [%csl Gg4][%cal Gg2g4] } 39... Kb4 { [%csl Gb4][%cal Gc5b4] } 40. Kd4
@@ -30366,7 +30443,7 @@ g4 { [%csl Gg4][%cal Gg2g4] } 39... Kb4 { [%csl Gb4][%cal Gc5b4] } 40. Kd4
 
 
 
-[Event "Chapter 22: The Wrong Bishop - Lichess Exercise 16"]
+[Event "The Wrong Bishop - Practice 16"]
 [Site "https://lichess.org/training/013Kj"]
 [Date "2026.10.11"]
 [Round "22.66"]
@@ -30376,20 +30453,20 @@ g4 { [%csl Gg4][%cal Gg2g4] } 39... Kb4 { [%csl Gb4][%cal Gc5b4] } 40. Kd4
 [FEN "2r2rk1/pp3p2/4p3/3p2q1/3P4/P1N4Q/1PP5/1R4K1 w - - 0 31"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "22"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "013Kj"]
 [PuzzleRating "1912"]
 [Difficulty "★★★"]
 [Themes "['advantage', 'clearance', 'defensiveMove', 'endgame', 'long', 'master', 'pin']"]
 
-{ Lichess Tactical Exercise #16
+{ PRACTICE EXERCISE #16
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 013Kj
 Difficulty Rating: 1912 (★★★)
 Themes: ['advantage', 'clearance', 'defensiveMove', 'endgame', 'long', 'master', 'pin']
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gg1,Gh1][%cal Gg1h1] }
 31. Kh1 { [%csl Gh1][%cal Gg1h1] } 31... Qg6 { [%csl Gg6][%cal Gg5g6] } 32. Rg1
 { [%csl Gg1][%cal Gb1g1] } 32... Kg7 { [%csl Gg7][%cal Gg8g7] } 33. Rxg6+
@@ -30397,7 +30474,7 @@ Objective: Find the forced tactical sequence! [%csl Gg1,Gh1][%cal Gg1h1] }
 
 
 
-[Event "Chapter 22: The Wrong Bishop - Lichess Exercise 17"]
+[Event "The Wrong Bishop - Practice 17"]
 [Site "https://lichess.org/training/03nu3"]
 [Date "2026.10.11"]
 [Round "22.67"]
@@ -30407,20 +30484,20 @@ Objective: Find the forced tactical sequence! [%csl Gg1,Gh1][%cal Gg1h1] }
 [FEN "5R2/1P5P/2K5/6k1/5p2/1r6/4p3/8 b - - 0 65"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "22"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "03nu3"]
 [PuzzleRating "1923"]
 [Difficulty "★★★"]
 [Themes "['advancedPawn', 'crushing', 'defensiveMove', 'endgame', 'promotion', 'short']"]
 
-{ Lichess Tactical Exercise #17
+{ PRACTICE EXERCISE #17
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 03nu3
 Difficulty Rating: 1923 (★★★)
 Themes: ['advancedPawn', 'crushing', 'defensiveMove', 'endgame', 'promotion', 'short']
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Ge2,Ge1][%cal Ge2e1] }
 65... e1=Q { [%csl Ge1][%cal Ge2e1] } 66. Rg8+
 { Forcing check! [%csl Gg8][%cal Gf8g8] } 66... Kf5
@@ -30428,7 +30505,7 @@ Objective: Find the forced tactical sequence! [%csl Ge2,Ge1][%cal Ge2e1] }
 
 
 
-[Event "Chapter 22: The Wrong Bishop - Lichess Exercise 18"]
+[Event "The Wrong Bishop - Practice 18"]
 [Site "https://lichess.org/training/03FOB"]
 [Date "2026.10.11"]
 [Round "22.68"]
@@ -30438,20 +30515,20 @@ Objective: Find the forced tactical sequence! [%csl Ge2,Ge1][%cal Ge2e1] }
 [FEN "8/8/2p1p1b1/p1P1Pp1k/Pp1PP1pP/1B4K1/8/8 b - - 2 45"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "22"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "03FOB"]
 [PuzzleRating "1938"]
 [Difficulty "★★★"]
 [Themes "['bishopEndgame', 'crushing', 'deflection', 'endgame', 'master', 'masterVsMaster', 'short']"]
 
-{ Lichess Tactical Exercise #18
+{ PRACTICE EXERCISE #18
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 03FOB
 Difficulty Rating: 1938 (★★★)
 Themes: ['bishopEndgame', 'crushing', 'deflection', 'endgame', 'master', 'masterVsMaster', 'short']
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gf5,Gf4][%cal Gf5f4] }
 45... f4+ { Forcing check! [%csl Gf4][%cal Gf5f4] } 46. Kxf4
 { [%csl Gf4][%cal Gg3f4] } 46... Kxh4
@@ -30459,7 +30536,7 @@ Objective: Find the forced tactical sequence! [%csl Gf5,Gf4][%cal Gf5f4] }
 
 
 
-[Event "Chapter 22: The Wrong Bishop - Lichess Exercise 19"]
+[Event "The Wrong Bishop - Practice 19"]
 [Site "https://lichess.org/training/01VB3"]
 [Date "2026.10.11"]
 [Round "22.69"]
@@ -30469,20 +30546,20 @@ Objective: Find the forced tactical sequence! [%csl Gf5,Gf4][%cal Gf5f4] }
 [FEN "8/4B3/2k5/2P1Kp2/3P1Pp1/4n3/8/8 b - - 0 45"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "22"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01VB3"]
 [PuzzleRating "2211"]
 [Difficulty "★★★"]
 [Themes "['crushing', 'defensiveMove', 'endgame', 'short']"]
 
-{ Lichess Tactical Exercise #19
+{ PRACTICE EXERCISE #19
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 01VB3
 Difficulty Rating: 2211 (★★★)
 Themes: ['crushing', 'defensiveMove', 'endgame', 'short']
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gg4,Gg3][%cal Gg4g3] }
 45... g3 { [%csl Gg3][%cal Gg4g3] } 46. d5+
 { Forcing check! [%csl Gd5][%cal Gd4d5] } 46... Kd7
@@ -30490,7 +30567,7 @@ Objective: Find the forced tactical sequence! [%csl Gg4,Gg3][%cal Gg4g3] }
 
 
 
-[Event "Chapter 22: The Wrong Bishop - Lichess Exercise 20"]
+[Event "The Wrong Bishop - Practice 20"]
 [Site "https://lichess.org/training/01NGp"]
 [Date "2026.10.11"]
 [Round "22.70"]
@@ -30500,20 +30577,20 @@ Objective: Find the forced tactical sequence! [%csl Gg4,Gg3][%cal Gg4g3] }
 [FEN "8/4k3/4p3/4b1p1/6P1/6p1/p1NN2K1/8 b - - 3 47"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "22"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01NGp"]
 [PuzzleRating "2296"]
 [Difficulty "★★★"]
 [Themes "['advantage', 'defensiveMove', 'endgame', 'master', 'masterVsMaster', 'short']"]
 
-{ Lichess Tactical Exercise #20
+{ PRACTICE EXERCISE #20
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 01NGp
 Difficulty Rating: 2296 (★★★)
 Themes: ['advantage', 'defensiveMove', 'endgame', 'master', 'masterVsMaster', 'short']
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Ge7,Gd6][%cal Ge7d6] }
 47... Kd6 { [%csl Gd6][%cal Ge7d6] } 48. Nb3 { [%csl Gb3][%cal Gd2b3] } 48...
 Kd5
@@ -30521,7 +30598,7 @@ Kd5
 
 
 
-[Event "Chapter 22: The Wrong Bishop - Lichess Exercise 21"]
+[Event "The Wrong Bishop - Practice 21"]
 [Site "https://lichess.org/training/01tei"]
 [Date "2026.10.11"]
 [Round "22.71"]
@@ -30531,20 +30608,20 @@ Kd5
 [FEN "8/8/5P2/1kr4R/8/6K1/8/8 b - - 0 52"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "22"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "01tei"]
 [PuzzleRating "2322"]
 [Difficulty "★★★"]
 [Themes "['crushing', 'defensiveMove', 'endgame', 'hangingPiece', 'long', 'quietMove', 'rookEndgame']"]
 
-{ Lichess Tactical Exercise #21
+{ PRACTICE EXERCISE #21
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 01tei
 Difficulty Rating: 2322 (★★★)
 Themes: ['crushing', 'defensiveMove', 'endgame', 'hangingPiece', 'long', 'quietMove', 'rookEndgame']
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gc5,Gh5][%cal Gc5h5] }
 52... Rxh5 { [%csl Gh5][%cal Gc5h5] } 53. Kg4 { [%csl Gg4][%cal Gg3g4] } 53...
 Rh8 { [%csl Gh8][%cal Gh5h8] } 54. Kf5 { [%csl Gf5][%cal Gg4f5] } 54... Kc6
@@ -30552,7 +30629,7 @@ Rh8 { [%csl Gh8][%cal Gh5h8] } 54. Kf5 { [%csl Gf5][%cal Gg4f5] } 54... Kc6
 
 
 
-[Event "Chapter 22: The Wrong Bishop - Lichess Exercise 22"]
+[Event "The Wrong Bishop - Practice 22"]
 [Site "https://lichess.org/training/024N7"]
 [Date "2026.10.11"]
 [Round "22.72"]
@@ -30562,20 +30639,20 @@ Rh8 { [%csl Gh8][%cal Gh5h8] } 54. Kf5 { [%csl Gf5][%cal Gg4f5] } 54... Kc6
 [FEN "8/p3k3/1p2pp1p/1Pb1P1P1/P1K1B2P/8/8/8 w - - 0 42"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "22"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "024N7"]
 [PuzzleRating "2357"]
 [Difficulty "★★★"]
 [Themes "['advancedPawn', 'bishopEndgame', 'crushing', 'endgame', 'long']"]
 
-{ Lichess Tactical Exercise #22
+{ PRACTICE EXERCISE #22
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 024N7
 Difficulty Rating: 2357 (★★★)
 Themes: ['advancedPawn', 'bishopEndgame', 'crushing', 'endgame', 'long']
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gg5,Gh6][%cal Gg5h6] }
 42. gxh6 { [%csl Gh6][%cal Gg5h6] } 42... Kf7 { [%csl Gf7][%cal Ge7f7] } 43. h7
 { [%csl Gh7][%cal Gh6h7] } 43... Kg7 { [%csl Gg7][%cal Gf7g7] } 44. exf6+
@@ -30583,7 +30660,7 @@ Objective: Find the forced tactical sequence! [%csl Gg5,Gh6][%cal Gg5h6] }
 
 
 
-[Event "Chapter 22: The Wrong Bishop - Lichess Exercise 23"]
+[Event "The Wrong Bishop - Practice 23"]
 [Site "https://lichess.org/training/02kZu"]
 [Date "2026.10.11"]
 [Round "22.73"]
@@ -30593,20 +30670,20 @@ Objective: Find the forced tactical sequence! [%csl Gg5,Gh6][%cal Gg5h6] }
 [FEN "8/3k4/8/pp1PPK2/6Pb/8/P7/8 w - - 2 44"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "22"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "02kZu"]
 [PuzzleRating "2561"]
 [Difficulty "★★★"]
 [Themes "['bishopEndgame', 'crushing', 'endgame', 'exposedKing', 'long', 'quietMove']"]
 
-{ Lichess Tactical Exercise #23
+{ PRACTICE EXERCISE #23
+Position given as a starting diagram.
+
+White to move and win.
 
 Puzzle ID: 02kZu
 Difficulty Rating: 2561 (★★★)
 Themes: ['bishopEndgame', 'crushing', 'endgame', 'exposedKing', 'long', 'quietMove']
-To Move: White
-
 Objective: Find the forced tactical sequence! [%csl Gg4,Gg5][%cal Gg4g5] }
 44. g5 { [%csl Gg5][%cal Gg4g5] } 44... a4 { [%csl Ga4][%cal Ga5a4] } 45. e6+
 { Forcing check! [%csl Ge6][%cal Ge5e6] } 45... Ke8 { [%csl Ge8][%cal Gd7e8] }
@@ -30615,7 +30692,7 @@ Objective: Find the forced tactical sequence! [%csl Gg4,Gg5][%cal Gg4g5] }
 
 
 
-[Event "Chapter 22: The Wrong Bishop - Lichess Exercise 24"]
+[Event "The Wrong Bishop - Practice 24"]
 [Site "https://lichess.org/training/02PHm"]
 [Date "2026.10.11"]
 [Round "22.74"]
@@ -30625,20 +30702,20 @@ Objective: Find the forced tactical sequence! [%csl Gg4,Gg5][%cal Gg4g5] }
 [FEN "5k2/5pp1/p7/1p1p2p1/2bP2P1/4RPK1/P5RP/6r1 b - - 5 34"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Chapter "22"]
-[Section "Lichess Exercises"]
+[Section "Practice"]
 [PuzzleId "02PHm"]
 [PuzzleRating "2613"]
 [Difficulty "★★★"]
 [Themes "['crushing', 'defensiveMove', 'endgame', 'quietMove', 'veryLong']"]
 
-{ Lichess Tactical Exercise #24
+{ PRACTICE EXERCISE #24
+Position given as a starting diagram.
+
+Black to move and win.
 
 Puzzle ID: 02PHm
 Difficulty Rating: 2613 (★★★)
 Themes: ['crushing', 'defensiveMove', 'endgame', 'quietMove', 'veryLong']
-To Move: Black
-
 Objective: Find the forced tactical sequence! [%csl Gg1,Gg2][%cal Gg1g2] }
 34... Rxg2+ { Forcing check! [%csl Gg2][%cal Gg1g2] } 35. Kxg2
 { [%csl Gg2][%cal Gg3g2] } 35... b4 { [%csl Gb4][%cal Gb5b4] } 36. a4
