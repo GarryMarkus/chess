@@ -801,21 +801,24 @@ def build_ch03_book_exercises():
     b2 = g2.board()
     n2 = g2
 
+    # Main line 7.d5! (3 points)
+    n2, _ = add_san_move(n2, b2, "d5!", "3 points! Gaining space and dislodging Black's knight with tempo.", cal=["d4d5"], nags=[1])
+
     # Sideline 7.Nc3 (1 point)
-    v_nc3_b = b2.copy()
-    v_nc3_n, _ = add_san_move(n2, v_nc3_b, "Nc3", "1 point. Natural piece development.")
+    v_nc3_b = g2.board()
+    v_nc3_n, _ = add_san_move(g2, v_nc3_b, "Nc3", "1 point. Natural piece development.")
 
     # Sideline 7.O-O (1 point)
-    v_oo_b = b2.copy()
-    v_oo_n, _ = add_san_move(n2, v_oo_b, "O-O", "1 point. King safety.")
+    v_oo_b = g2.board()
+    v_oo_n, _ = add_san_move(g2, v_oo_b, "O-O", "1 point. King safety.")
 
     # Sideline 7.Bg5 (1 point)
-    v_bg5_b = b2.copy()
-    v_bg5_n, _ = add_san_move(n2, v_bg5_b, "Bg5", "1 point. Active pin development.")
+    v_bg5_b = g2.board()
+    v_bg5_n, _ = add_san_move(g2, v_bg5_b, "Bg5", "1 point. Active pin development.")
 
     # Sideline 7.e5!? (2 points)
-    v_e5_b = b2.copy()
-    v_e5_n, _ = add_san_move(n2, v_e5_b, "e5!?", "2 points. Strong central thrust.", nags=[14])
+    v_e5_b = g2.board()
+    v_e5_n, _ = add_san_move(g2, v_e5_b, "e5!?", "2 points. Strong central thrust.", nags=[14])
     v_e5_n, _ = add_san_move(v_e5_n, v_e5_b, "d5!?")
     v_e5_n, _ = add_san_move(v_e5_n, v_e5_b, "exf6")
     v_e5_n, _ = add_san_move(v_e5_n, v_e5_b, "dxc4")
@@ -824,9 +827,6 @@ def build_ch03_book_exercises():
     v_e5_n, _ = add_san_move(v_e5_n, v_e5_b, "Qa4+")
     v_e5_n, _ = add_san_move(v_e5_n, v_e5_b, "c6")
     v_e5_n, _ = add_san_move(v_e5_n, v_e5_b, "O-O", "White is clearly better (+-).")
-
-    # Main line 7.d5! (3 points)
-    n2, _ = add_san_move(n2, b2, "d5!", "3 points! Gaining space and dislodging Black's knight with tempo.", cal=["d4d5"], nags=[1])
     
     # Sidelines under 7...Ne7
     v_nxe4_b = b2.copy()
@@ -919,18 +919,18 @@ def build_ch03_book_exercises():
     b3 = g3.board()
     n3 = g3
 
+    # Main line 11.d6! (3 points)
+    n3, _ = add_san_move(n3, b3, "d6!", "3 points! Ripping open the d-file immediately!", cal=["d5d6"], nags=[1])
+
     # Sideline 11.O-O-O (1 point)
-    v_ooo_b = b3.copy()
-    v_ooo_n, _ = add_san_move(n3, v_ooo_b, "O-O-O", "1 point only: allowing Black to break the pin.")
+    v_ooo_b = g3.board()
+    v_ooo_n, _ = add_san_move(g3, v_ooo_b, "O-O-O", "1 point only: allowing Black to break the pin.")
     v_ooo_n, _ = add_san_move(v_ooo_n, v_ooo_b, "a6")
 
     # Sideline 11.O-O (1 point)
-    v_oo_b3 = b3.copy()
-    v_oo_n3, _ = add_san_move(n3, v_oo_b3, "O-O", "1 point only: allowing Black to break the pin.")
+    v_oo_b3 = g3.board()
+    v_oo_n3, _ = add_san_move(g3, v_oo_b3, "O-O", "1 point only: allowing Black to break the pin.")
     v_oo_n3, _ = add_san_move(v_oo_n3, v_oo_b3, "a6")
-
-    # Main line 11.d6! (3 points)
-    n3, _ = add_san_move(n3, b3, "d6!", "3 points! Ripping open the d-file immediately!", cal=["d5d6"], nags=[1])
     n3, _ = add_san_move(n3, b3, "Bxd6")
     n3, _ = add_san_move(n3, b3, "O-O-O", "Bringing the rook to the open d-file with tempo! White is winning (+-).", cal=["e1c1"], nags=[1])
 
@@ -992,21 +992,21 @@ def build_ch03_book_exercises():
     b4 = g4.board()
     n4 = g4
 
+    # Main line 1.d5! (3 points)
+    n4, _ = add_san_move(n4, b4, "d5!", "3 points! Sacrificing the pawn to blow open the e-file!", cal=["d4d5"], nags=[1])
+
     # Sideline 1.Re1 (1 point)
-    v_re1_b = b4.copy()
-    v_re1_n, _ = add_san_move(n4, v_re1_b, "Re1", "1 point. Black breaks the pin by castling queenside.")
+    v_re1_b = g4.board()
+    v_re1_n, _ = add_san_move(g4, v_re1_b, "Re1", "1 point. Black breaks the pin by castling queenside.")
     v_re1_n, _ = add_san_move(v_re1_n, v_re1_b, "O-O-O")
 
     # Sideline 1.Bb5!? (2 points)
-    v_bb5_b = b4.copy()
-    v_bb5_n, _ = add_san_move(n4, v_bb5_b, "Bb5!?", "2 points. Active pinning try.", nags=[14])
+    v_bb5_b = g4.board()
+    v_bb5_n, _ = add_san_move(g4, v_bb5_b, "Bb5!?", "2 points. Active pinning try.", nags=[14])
     v_bb5_n, _ = add_san_move(v_bb5_n, v_bb5_b, "c6")
     v_bb5_n, _ = add_san_move(v_bb5_n, v_bb5_b, "d5!")
     v_bb5_n, _ = add_san_move(v_bb5_n, v_bb5_b, "cxb5")
     v_bb5_n, _ = add_san_move(v_bb5_n, v_bb5_b, "Ne5!", "White has a strong attack.")
-
-    # Main line 1.d5! (3 points)
-    n4, _ = add_san_move(n4, b4, "d5!", "3 points! Sacrificing the pawn to blow open the e-file!", cal=["d4d5"], nags=[1])
     
     # Sideline 1...Bg4
     v_bg4_b = b4.copy()
@@ -1232,24 +1232,24 @@ def build_ch03_book_exercises():
     b7 = g7.board()
     n7 = g7
 
+    # Main line 1...d5! (3 points)
+    n7, _ = add_san_move(n7, b7, "d5!", "3 points! Controlling the central squares and preventing kingside castling.", cal=["d6d5"], nags=[1])
+
     # Sideline 1...e4 (1 point)
-    v_e4_b = b7.copy()
-    v_e4_n, _ = add_san_move(n7, v_e4_b, "e4", "1 point. White castles and regains control of the long diagonal.")
+    v_e4_b = g7.board()
+    v_e4_n, _ = add_san_move(g7, v_e4_b, "e4", "1 point. White castles and regains control of the long diagonal.")
     v_e4_n, _ = add_san_move(v_e4_n, v_e4_b, "O-O")
     v_e4_n, _ = add_san_move(v_e4_n, v_e4_b, "exf3")
     v_e4_n, _ = add_san_move(v_e4_n, v_e4_b, "Bc6")
 
     # Sideline 1...Bxf3?
-    v_bxf3_b = b7.copy()
-    v_bxf3_n, _ = add_san_move(n7, v_bxf3_b, "Bxf3?", "Mistake: White retains the advantage.", nags=[2])
+    v_bxf3_b = g7.board()
+    v_bxf3_n, _ = add_san_move(g7, v_bxf3_b, "Bxf3?", "Mistake: White retains the advantage.", nags=[2])
     v_bxf3_n, _ = add_san_move(v_bxf3_n, v_bxf3_b, "gxf3")
     v_bxf3_n, _ = add_san_move(v_bxf3_n, v_bxf3_b, "Qh4+")
     v_bxf3_n, _ = add_san_move(v_bxf3_n, v_bxf3_b, "Ke2")
     v_bxf3_n, _ = add_san_move(v_bxf3_n, v_bxf3_b, "e4")
     v_bxf3_n, _ = add_san_move(v_bxf3_n, v_bxf3_b, "Bc6", "White is clearly better (+-).")
-
-    # Main line 1...d5! (3 points)
-    n7, _ = add_san_move(n7, b7, "d5!", "3 points! Controlling the central squares and preventing kingside castling.", cal=["d6d5"], nags=[1])
     n7, _ = add_san_move(n7, b7, "Be2")
     n7, _ = add_san_move(n7, b7, "Qc5", "Pinning White's king to the centre!", cal=["e7c5"])
     n7, _ = add_san_move(n7, b7, "Qd2")
@@ -1304,13 +1304,13 @@ def build_ch03_book_exercises():
     b8 = g8.board()
     n8 = g8
 
-    # Sideline 1.Bxc4 (1 point)
-    v_bxc4_b = b8.copy()
-    v_bxc4_n, _ = add_san_move(n8, v_bxc4_b, "Bxc4", "1 point only: Black brings the king to safety.")
-    v_bxc4_n, _ = add_san_move(v_bxc4_n, v_bxc4_b, "O-O", "Black is fine.")
-
     # Main line 1.Bh6! (2 points)
     n8, _ = add_san_move(n8, b8, "Bh6!", "2 points! Dominating the f8 square and locking Black's king in the middle (+-).", cal=["c1h6"], nags=[1])
+
+    # Sideline 1.Bxc4 (1 point)
+    v_bxc4_b = g8.board()
+    v_bxc4_n, _ = add_san_move(g8, v_bxc4_b, "Bxc4", "1 point only: Black brings the king to safety.")
+    v_bxc4_n, _ = add_san_move(v_bxc4_n, v_bxc4_b, "O-O", "Black is fine.")
     games.append(g8)
 
     # ----------------------------------------------------
@@ -1348,13 +1348,13 @@ def build_ch03_book_exercises():
     b9 = g9.board()
     n9 = g9
 
-    # Sideline 10.Be2 (1 point)
-    v_be2_b3 = b9.copy()
-    v_be2_n3, _ = add_san_move(n9, v_be2_b3, "Be2", "1 point only: modest retreat gives equal chances (=).")
-    v_be2_n3, _ = add_san_move(v_be2_n3, v_be2_b3, "Qb4", "Black challenges queens.")
-
     # Main line 10.Nxb5! (3 points)
     n9, _ = add_san_move(n9, b9, "Nxb5!", "3 points! The immortal Opera knight sacrifice!", cal=["c3b5"], nags=[1])
+
+    # Sideline 10.Be2 (1 point)
+    v_be2_b3 = g9.board()
+    v_be2_n3, _ = add_san_move(g9, v_be2_b3, "Be2", "1 point only: modest retreat gives equal chances (=).")
+    v_be2_n3, _ = add_san_move(v_be2_n3, v_be2_b3, "Qb4", "Black challenges queens.")
     n9, _ = add_san_move(n9, b9, "cxb5")
     n9, _ = add_san_move(n9, b9, "Bxb5+", cal=["c4b5"], nags=[1])
     n9, _ = add_san_move(n9, b9, "Nbd7")
@@ -1406,12 +1406,12 @@ def build_ch03_book_exercises():
     b10 = g10.board()
     n10 = g10
 
-    # Sideline 12.Bf4 (1 point)
-    v_bf4_b = b10.copy()
-    v_bf4_n, _ = add_san_move(n10, v_bf4_b, "Bf4", "1 point only: positional move, but White can win a pawn immediately!")
-
     # Main line 12.cxd5! (3 points)
     n10, _ = add_san_move(n10, b10, "cxd5!", "3 points! Striking the central chain.", cal=["c4d5"], nags=[1])
+
+    # Sideline 12.Bf4 (1 point)
+    v_bf4_b = g10.board()
+    v_bf4_n, _ = add_san_move(g10, v_bf4_b, "Bf4", "1 point only: positional move, but White can win a pawn immediately!")
     
     # Sideline 12...cxd5
     v_cxd5_b = b10.copy()
@@ -1569,12 +1569,12 @@ def build_ch03_book_exercises():
     b12 = g12.board()
     n12 = g12
 
-    # Sideline 11.Be3 (2 points)
-    v_be3_b = b12.copy()
-    v_be3_n, _ = add_san_move(n12, v_be3_b, "Be3", "2 points. Simple rapid mobilization, preparing queenside castling.")
-
     # Main line 11.Qc4! (3 points)
     n12, _ = add_san_move(n12, b12, "Qc4!", "3 points! Threatening a discovered attack on e6 to win the black queen.", cal=["e2c4"], nags=[1])
+
+    # Sideline 11.Be3 (2 points)
+    v_be3_b = g12.board()
+    v_be3_n, _ = add_san_move(g12, v_be3_b, "Be3", "2 points. Simple rapid mobilization, preparing queenside castling.")
     
     # Sideline 11...Ng4
     v_ng4_b = b12.copy()
