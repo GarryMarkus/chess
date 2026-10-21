@@ -55,6 +55,7 @@ The following table maps every existing module in the repository to its source l
 
 | Module # | Topic / Chapter Name | Module PDF | Existing Chapter PGN | Modular Sub-PGNs |
 | :---: | :--- | :--- | :--- | :--- |
+| **00** | **Introduction & Blackburne Attack** | [`Chapter00_Introduction_and_Blackburne_Attack.pdf`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/chapters/lakdawala_london_system/Chapter00_Introduction_and_Blackburne_Attack/Chapter00_Introduction_and_Blackburne_Attack.pdf) | [`Chapter00_Introduction_and_Blackburne_Attack.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/lakdawala_london_system/Chapter00_Introduction_and_Blackburne_Attack.pgn) | `Repertoire_Tree`, `Model_Games`, `Exercises` |
 | **01** | **1...d5 with an Early ...e6** | [`Chapter01_1_d5_with_early_e6.pdf`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/chapters/lakdawala_london_system/Chapter01_1_d5_with_early_e6/Chapter01_1_d5_with_early_e6.pdf) | [`Chapter01_1_d5_with_early_e6.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/lakdawala_london_system/Chapter01_1_d5_with_early_e6.pgn) | `Repertoire_Tree`, `Model_Games` |
 | **02** | **1...d5 without an Early ...e6** | [`Chapter02_1_d5_without_early_e6.pdf`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/chapters/lakdawala_london_system/Chapter02_1_d5_without_early_e6/Chapter02_1_d5_without_early_e6.pdf) | [`Chapter02_1_d5_without_early_e6.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/lakdawala_london_system/Chapter02_1_d5_without_early_e6.pgn) | `Repertoire_Tree`, `Model_Games`, `Exercises` |
 | **03** | **London vs Queen's Indian** | [`Chapter03_London_vs_Queens_Indian.pdf`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/chapters/lakdawala_london_system/Chapter03_London_vs_Queens_Indian/Chapter03_London_vs_Queens_Indian.pdf) | [`Chapter03_London_vs_Queens_Indian.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/lakdawala_london_system/Chapter03_London_vs_Queens_Indian.pgn) | `Repertoire_Tree`, `Model_Games`, `Exercises` |
@@ -66,6 +67,7 @@ The following table maps every existing module in the repository to its source l
 
 | Module # | Topic / Chapter Name | Module PDF | Existing Chapter PGN | Modular Sub-PGNs |
 | :---: | :--- | :--- | :--- | :--- |
+| **00** | **Introduction & Format** | [`Chapter00_Introduction_and_Format.pdf`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/chapters/lakdawala_1_d6/Chapter00_Introduction_and_Format/Chapter00_Introduction_and_Format.pdf) | [`Chapter00_Introduction_and_Format.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/lakdawala_1_d6/Chapter00_Introduction_and_Format.pgn) | `Repertoire_Tree`, `Model_Games`, `Exercises` |
 | **01** | **The Default Variation** | [`Chapter01_The_Default_Variation.pdf`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/chapters/lakdawala_1_d6/Chapter01_The_Default_Variation/Chapter01_The_Default_Variation.pdf) | [`Chapter01_The_Default_Variation.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/lakdawala_1_d6/Chapter01_The_Default_Variation.pgn) | `Repertoire_Tree`, `Model_Games`, `Exercises` |
 | **02** | **Austrian Attack: 5 e5** | [`Chapter02_Austrian_Attack_5_e5.pdf`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/chapters/lakdawala_1_d6/Chapter02_Austrian_Attack_5_e5/Chapter02_Austrian_Attack_5_e5.pdf) | [`Chapter02_Austrian_Attack_5_e5.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/lakdawala_1_d6/Chapter02_Austrian_Attack_5_e5.pgn) | `Repertoire_Tree`, `Model_Games`, `Exercises` |
 | **03** | **Austrian Attack: 5 Bd3 & Others** | [`Chapter03_Austrian_Attack_5_Bd3_and_Others.pdf`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/chapters/lakdawala_1_d6/Chapter03_Austrian_Attack_5_Bd3_and_Others/Chapter03_Austrian_Attack_5_Bd3_and_Others.pdf) | [`Chapter03_Austrian_Attack_5_Bd3_and_Others.pgn`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/lakdawala_1_d6/Chapter03_Austrian_Attack_5_Bd3_and_Others.pgn) | `Repertoire_Tree`, `Model_Games` |
@@ -2003,12 +2005,18 @@ The following 19 positions from Chapter 3 are given purely as tactical diagrams 
 
 ---
 
-## London System Opening Repertoire (Chapters 01–03) — Full Audit & Remediation
+## London System Opening Repertoire (Chapters 00–03) — Full Audit & Remediation
 
 ### 1. Scope & Audited Files
 - **Course:** London System Opening Repertoire (`lakdawala_london_system`)
 - **Source Book:** *Play the London System* (Cyrus Lakdawala)
-- **Audited Files (15 files total):**
+- **Audited Files (20 files total):**
+  - **Chapter 00 (Introduction & Blackburne Attack):**
+    - `chapters/lakdawala_london_system/Chapter00_Introduction_and_Blackburne_Attack/Chapter00_Introduction_and_Blackburne_Attack.pgn`
+    - `PGN Database/lakdawala_london_system/Chapter00_Introduction_and_Blackburne_Attack.pgn`
+    - `PGN Database/lakdawala_london_system/modules/Chapter00_Repertoire_Tree.pgn`
+    - `PGN Database/lakdawala_london_system/modules/Chapter00_Model_Games.pgn`
+    - `PGN Database/lakdawala_london_system/modules/Chapter00_Exercises.pgn`
   - **Chapter 01 (1...d5 with early ...e6):**
     - `chapters/lakdawala_london_system/Chapter01_1_d5_with_early_e6/Chapter01_1_d5_with_early_e6.pgn`
     - `PGN Database/lakdawala_london_system/Chapter01_1_d5_with_early_e6.pgn`
@@ -2037,16 +2045,22 @@ The following 19 positions from Chapter 3 are given purely as tactical diagrams 
   - Rephrased root comment variant tags like `(5...Qd2)` into descriptive opening concepts.
 
 ### 3. Validation Sign-Off
-- `docs/validate_pgn.py`: **0 issues across all 15 files.**
+- `docs/validate_pgn.py`: **0 issues across all 20 files.**
 
 ---
 
-## 1...d6 Universal Black Repertoire (Chapters 01–03) — Full Audit & Remediation
+## 1...d6 Universal Black Repertoire (Chapters 00–03) — Full Audit & Remediation
 
 ### 1. Scope & Audited Files
 - **Course:** 1...d6 Universal Black Repertoire (`lakdawala_1_d6`)
 - **Source Book:** *1...d6: Move by Move* (Cyrus Lakdawala)
-- **Audited Files (15 files total):**
+- **Audited Files (20 files total):**
+  - **Chapter 00 (Introduction & Format):**
+    - `chapters/lakdawala_1_d6/Chapter00_Introduction_and_Format/Chapter00_Introduction_and_Format.pgn`
+    - `PGN Database/lakdawala_1_d6/Chapter00_Introduction_and_Format.pgn`
+    - `PGN Database/lakdawala_1_d6/modules/Chapter00_Repertoire_Tree.pgn`
+    - `PGN Database/lakdawala_1_d6/modules/Chapter00_Model_Games.pgn`
+    - `PGN Database/lakdawala_1_d6/modules/Chapter00_Exercises.pgn`
   - **Chapter 01 (The Default Variation):**
     - `chapters/lakdawala_1_d6/Chapter01_The_Default_Variation/Chapter01_The_Default_Variation.pgn`
     - `PGN Database/lakdawala_1_d6/Chapter01_The_Default_Variation.pgn`
@@ -2075,7 +2089,7 @@ The following 19 positions from Chapter 3 are given purely as tactical diagrams 
   - Retained 100% of game moves, recursive variations, NAGs, and tactical concepts.
 
 ### 3. Validation Sign-Off
-- `docs/validate_pgn.py`: **0 issues across all 15 files.**
+- `docs/validate_pgn.py`: **0 issues across all 20 files.**
 
 ---
 
@@ -2085,9 +2099,9 @@ The following 19 positions from Chapter 3 are given purely as tactical diagrams 
 | :--- | :---: | :---: | :---: |
 | `chapters/yusupov_boost_1` | 2 | **PASSED** | **0** |
 | `PGN Database/yusupov_boost_1` | 8 | **PASSED** | **0** |
-| `chapters/lakdawala_london_system` | 3 | **PASSED** | **0** |
-| `PGN Database/lakdawala_london_system` | 12 | **PASSED** | **0** |
-| `chapters/lakdawala_1_d6` | 3 | **PASSED** | **0** |
-| `PGN Database/lakdawala_1_d6` | 12 | **PASSED** | **0** |
-| **TOTAL** | **40** | **100% COMPLIANT** | **0 issues** |
+| `chapters/lakdawala_london_system` | 4 | **PASSED** | **0** |
+| `PGN Database/lakdawala_london_system` | 16 | **PASSED** | **0** |
+| `chapters/lakdawala_1_d6` | 4 | **PASSED** | **0** |
+| `PGN Database/lakdawala_1_d6` | 16 | **PASSED** | **0** |
+| **TOTAL** | **50** | **100% COMPLIANT** | **0 issues** |
 

@@ -1,0 +1,1052 @@
+[Event "Introduction & Format - Master Repertoire Tree"]
+[Site "San Diego"]
+[Date "2026.10.22"]
+[Round "0.01"]
+[White "Repertoire for Black"]
+[Black "Repertoire for Black"]
+[Result "*"]
+[Annotator "Chess Analysis"]
+[Section "Repertoire Tree"]
+[Topic "The Universal Opening System & Move by Move Pedagogical Philosophy"]
+
+{ THE UNIVERSAL OPENING SYSTEM & MOVE BY MOVE PEDAGOGY
+
+REPERTOIRE CONCEPT: A CHAMELEON-LIKE WEAPON AGAINST ALL OPENINGS
+
+This repertoire is a universal system designed to contest virtually any opening setup from White. Historically pioneered by Josef Pribyl and Robert Wade, it provides Black with an immediate theoretical and practical advantage. Opponents expecting a passive Pirc Defence are caught off balance when Black constructs an unorthodox setup, uncoiling the light-squared bishop outside the pawn chain before transitioning into a favorable French or Caro-Kann pawn formation.
+
+The instructional format emphasizes active engagement, rigorous candidate calculation, and deep strategic planning. }
+1. e4
+{ White claims central space with the king's pawn. [%csl Ge4][%cal Ge2e4] } (
+1. d4 { Queen's pawn opening. [%csl Gd4] } 1... d6
+{ Black maintains our universal repertoire. [%csl Gd6] } 2. c4
+{ White establishes space on the queenside. [%csl Gc4] } 2... e5
+{ Dynamic central counter-strike challenging the center. [%csl Ge5] } ) 1... d6
+{ The foundation of our universal repertoire. Black controls e5 and c5 while maintaining maximum strategic flexibility. [%csl Gd6][%cal Gd7d6] }
+2. d4
+{ White establishes the classical dual pawn center. [%csl Gd4][%cal Gd2d4] }
+2... Nf6
+{ Developing with a direct attack against the unprotected e4-pawn, compelling White to react. [%csl Gf6][%cal Gg8f6,Rf6e4] }
+3. Nc3 { White naturally defends e4 with the knight. [%csl Gc3][%cal Gb1c3] }
+3... c6 $1
+{ The hallmark of the Pribyl/Rat system. Black blunts White's knight jumps while preparing queen sorties and pawn breaks. [%csl Gc6][%cal Gc7c6] }
+4. Nf3
+{ The Default line. White develops routinely, expecting a transition to the Pirc Defence. [%csl Gf3][%cal Gg1f3] }
+( 4. f4
+{ The aggressive Austrian Attack, attempting to overwhelm Black with a three-pawn front. [%csl Gf4] }
+4... Qb6
+{ Dynamic queen sortie putting immediate pressure on b2 and d4. [%csl Gb6] } )
+4... Bg4 $1
+{ The key idea! Black pins the f3-knight, preparing to develop the light-squared bishop outside the pawn chain before locking the center. [%csl Gg4][%cal Gc8g4] }
+5. Be2 { Quiet development breaking the pin. [%csl Ge2] } 5... e6
+{ Constructing the Dream French structure. The formerly problematic light-squared bishop is happily developed on the outside. [%csl Ge6][%cal Ge7e6] }
+6. O-O { White castles kingside. [%csl Gg1] } 6... Be7
+{ Completing kingside development. [%csl Ge7] } 7. h3
+{ White puts the question to the bishop. [%csl Gh3] } 7... Bxf3
+{ Black parts with the bishop to create a favorable knight-versus-bad-bishop imbalance. [%csl Gf3] }
+8. Bxf3 { White recaptures with the bishop. [%csl Gf3] } 8... d5 $1
+{ The decisive central advance! Black establishes an unyielding granite barrier on light squares. [%csl Gd5][%cal Gd6d5] }
+*
+
+
+
+[Event "Introduction & Format - Model Game 1"]
+[Site "Stary Smokovec CSR"]
+[Date "1988.??.??"]
+[Round "0.02"]
+[White "E. Vasiukov"]
+[Black "J. Pribyl"]
+[Result "0-1"]
+[Annotator "Chess Analysis"]
+[Section "Model Games"]
+[Topic "The Dream French and Dynamic Knight Coordination"]
+
+{ MODEL GAME 1: E. VASIUKOV vs J. PRIBYL (Stary Smokovec 1988)
+
+THE FOUNDATIONAL MASTERPIECE OF THE SYSTEM
+
+Josef Pribyl, one of the primary architects of this opening complex, faces a seasoned Grandmaster. Black demonstrates the immense practical strength of this unorthodox opening. By uncoiling the light-squared bishop early and establishing a French pawn structure without the customary bad bishop handicap, Black neutralizes White's attacking ambition, wins material following an unsound piece sacrifice, and executes an instructive endgame knight coordination masterclass. }
+1. e4 { White opens with the king's pawn. [%cal e4] } 1... d6
+{ The universal first move for Black. } 2. d4
+{ Establishing the dual pawn center. [%cal d4] } 2... Nf6
+{ Developing and attacking e4. } 3. Nc3
+{ Defending the central pawn. [%cal Nc3] } 3... c6
+{ The flexible Pribyl move, preparing queen sorties and pawn breaks. } 4. Nf3
+{ The Default development. [%cal Nf3] } 4... Bg4 $1
+{ The crucial pin, resolving the problem of the light-squared bishop before locking the center. [%cal Bg4] }
+5. Be2 { Unpinning the knight quietly. [%cal Be2] } 5... e6
+{ Forming the Dream French structure. } 6. O-O
+{ White castles kingside. [%cal O-O] } 6... Be7
+{ Developing the dark-squared bishop. } 7. Ng5
+{ White attempts an exchange of pieces to alleviate tension. [%cal Ng5] } 7...
+Bxe2 { Black willingly trades bishops. } 8. Qxe2
+{ Recapturing with the queen. [%cal Qxe2] } 8... h6
+{ Asking the knight to declare its intentions. } 9. Nf3
+{ Knight retreats. [%cal Nf3] } 9... d5 $1
+{ Thematic central advance, fixing the structure. [%cal d5] } 10. e5
+{ White closes the center, gaining space but blunting the remaining bishop. [%cal e5] }
+10... Nfd7 { The knight retreats to its ideal French defensive square. } 11.
+Bf4 { White develops the dark-squared bishop. [%cal Bf4] } 11... Qb6
+{ Active queen sortie targeting b2 and the d4-point. [%cal Qb6] } 12. Rab1
+{ Defending b2 passively. [%cal Rab1] } 12... Qa6 $1
+{ Thematic queen maneuver offering an exchange that would strip White of attacking chances. [%cal Qa6] }
+13. Qd1 { White refuses the queen trade, losing valuable time. [%cal Qd1] }
+13... c5 $1 { The crucial wing pawn break against White's center. [%cal c5] }
+14. dxc5 { White opens the position. [%cal dxc5] } 14... Bxc5
+{ Active bishop development eyeing f2. [%cal Bxc5] } 15. b4
+{ White seeks tactical counterplay on the queenside. [%cal b4] } 15... Be7
+{ The bishop drops back safely. [%cal Be7] } 16. b5
+{ Continuing to harass Black's queen. [%cal b5] } 16... Qa5
+{ The queen steps aside while keeping White's pieces tied down. [%cal Qa5] }
+17. Nxd5 $5
+{ White lashes out with a piece sacrifice, burning bridges to avoid strategic paralysis. [%csl Gd5][%cal Gc3d5] }
+17... exd5 { Accepting the piece. [%csl Gd5] } 18. e6 $2
+{ Premature aggression that squanders compensation. [%csl Re6] } ( 18. Qxd5 $1
+{ The correct tactical follow-up, keeping White's development initiative alive. [%csl Gd5] }
+18... Qc7 { Defending the bishop. [%csl Gc7] } 19. Rfe1
+{ Centralizing the rook with persistent pressure. [%csl Ge1] } ) 18... fxe6
+{ Black eliminates the advanced pawn. } 19. Nd4
+{ Centralizing the knight. [%cal Nd4] } 19... O-O
+{ Black secures the king before White can organize threats. [%cal O-O] } 20.
+Nxe6 { White recovers an exchange. [%cal Nxe6] } 20... Nf6
+{ Offering White the choice of rooks while activating pieces. [%cal Nf6] } 21.
+Nxf8 { White captures the rook. [%cal Nxf8] } 21... Bxf8
+{ Recapturing. Black's two minor pieces vastly outweigh White's rook. [%cal Bxf8] }
+22. c4 { White tries to break open lines for the remaining pieces. [%cal c4] }
+22... Qxa2 { Snatching a vital passed pawn on the queenside. [%cal Qxa2] } 23.
+cxd5 { Pawn trade. [%cal Gd5] } 23... Qxd5
+{ Recapturing with centralization. [%cal Qxd5] } 24. Qc2
+{ Queen steps out of the pin. [%cal Qc2] } 24... Nbd7
+{ Developing the queen's knight into play. [%cal Nd7] } 25. Rfd1
+{ Centralizing rooks. [%cal Rfd1] } 25... Qf7
+{ Queen retreats safely. [%cal Qf7] } 26. Bd6
+{ Bishop probes forward. [%cal Bd6] } 26... Nb6
+{ Consolidating the knight. [%cal Nb6] } 27. Bxf8
+{ Trading bishops. [%cal Bxf8] } 27... Rxf8
+{ Black recaptures with the rook. [%cal Bxf8] } 28. Qb3
+{ White offers a queen trade to relieve defensive tension. [%cal Qb3] } 28...
+Ne4 { Centralizing the knight. [%cal Ne4] } 29. f3
+{ Attacking the knight. [%cal f3] } 29... Qxb3
+{ Black happily accepts the queen exchange into a winning endgame. [%cal Qxb3] }
+30. Rxb3 { Recapturing with the rook. [%cal Rxb3] } 30... Nc5
+{ Knight repositions with tempo. [%cal Nc5] } 31. Rb4
+{ Rook retreats. [%cal Rb4] } 31... Rf5
+{ Guarding the rank and pressuring White. [%cal Rf5] } 32. Ra1
+{ Attacking a7. [%cal Ra1] } 32... Nc8
+{ Defending the wing pawn with impeccable technique. [%cal Nc8] } 33. h4
+{ Flank advance. [%cal Gh4] } 33... Rd5 { Central rook placement. [%cal Gd5] }
+34. Kh2 { King steps forward. [%cal Gh2] } 34... b6
+{ Solidifying the queenside structure. [%cal Gb6] } 35. Kg3
+{ White king marches forward. [%cal Gg3] } 35... Nb7 $1
+{ A sublime knight maneuver! Black routes the knight toward d6 to win the overextended b5-pawn. [%csl Gb7][%cal Gc8b7,Gb7d6] }
+36. Rc1 { White challenges the open file. [%cal Rc1] } 36... Rc5
+{ Black doubles control along the fifth rank. [%cal Rc5] } 37. Re1
+{ Rook centralizes. [%cal Re1] } 37... Nbd6 $1
+{ Forcing White's rooks into passive defense of b5. [%cal Nbd6] } 38. Reb1
+{ Guarding b5. [%cal Reb1] } 38... Ne7
+{ The second knight joins the hunt. [%cal Ne7] } 39. Kh3
+{ King retreats. [%cal Kh3] } 39... Nd5 { Centralizing with tempo. [%cal Nd5] }
+40. R4b3 { Defending the third rank. [%cal R4b3] } 40... Nc3 $3
+{ The decisive tactical strike! Black forks White's rooks and wins the b5-pawn cleanly. [%csl Gc3][%cal Gd5c3,Rc3b1,Rc3e1] }
+41. Re1 { Rook steps aside. [%cal Re1] } 41... Kf7
+{ Centralizing the king in the endgame. [%cal Kf7] } 42. g4
+{ Desperation advance. [%cal Gg4] } 42... Ndxb5
+{ Black takes the first passed pawn. [%cal Ndxb5] } 43. Rb4
+{ Rook repositioning. [%cal Rb4] } 43... Nd5 { Knight returns. [%cal Nd5] } 44.
+Rbe4 { Doubling on the e-file. [%cal Rbe4] } 44... Nd6
+{ Blocking the file. [%cal Nd6] } 45. Rd4 { Probing. [%cal Rd4] } 45... Nc8
+{ Recycling the knight. [%cal Nc8] } 46. h5 { Pawn advance. [%cal Gh5] } 46...
+Nce7 { Knight harmony. [%cal Nce7] } 47. Kg3
+{ King centralization. [%cal Gg3] } 47... b5
+{ Rolling the queenside passed pawns. [%cal Gb5] } 48. Re5
+{ Attacking. [%cal Re5] } 48... a5
+{ The pawns march forward unstoppably. [%cal Ga5] } 49. Rf4+
+{ Check. [%cal Gf4] } 49... Ke8 { King steps aside safely. [%cal Ke8] } 50. g5
+{ Desperation pawn break. [%cal Gg5] } 50... Rc1
+{ Rook invasion along the first rank. [%cal Rc1] } 51. gxh6
+{ Pawn exchange. [%cal Gh6] } 51... gxh6 { Recapturing cleanly. [%cal Gh6] }
+52. Rd4 { Rook moves. [%cal Rd4] } 52... Rc5
+{ Controlling the c-file. [%cal Rc5] } 53. Rde4 { Doubling rooks. [%cal Rde4] }
+53... Kd7 { King moves forward. [%cal Kd7] } 54. Rg4
+{ Attacking g7. [%cal Rg4] } 54... b4 { The pawns are unstoppable. [%cal Gb4] }
+55. Rg6 { Rook check threat. [%cal Rg6] } 55... b3
+{ Pawn reaches the third rank. [%cal Gb3] } 56. Rb6
+{ Attacking the knight. [%cal Rb6] } 56... Nxb6
+{ Exchanging rook for knight. [%cal Nxb6] } 57. Rxc5
+{ Recapturing. [%cal Rxc5] } 57... a4 $1
+{ Connected passed pawns guarantee decisive promotion. White resigned. [%cal Ga4] }
+58. Rc8 { White captures the remaining knight. [%csl Gc8] } 58... b2
+{ The b-pawn advances to the brink of promotion. [%csl Gb2] } 59. Rb8
+{ White tries desperately to halt the pawn. [%csl Gb8] } 59... a3
+{ The twin passed pawn marches forward. [%csl Ga3] } 60. Kf2
+{ King moves in vain. [%csl Gf2] } 60... a2
+{ Decisive promotion cannot be stopped. [%csl Ga2] } 0-1
+
+
+
+[Event "Introduction & Format - Exercise 01"]
+[Site "Stary Smokovec CSR"]
+[Date "1988.??.??"]
+[Round "0.03"]
+[White "Black to move"]
+[Black "Exercise 01"]
+[Result "*"]
+[FEN "rn2k2r/pp1nbpp1/1qp1p2p/3pP3/3P1B2/2N2N2/PPP1QPPP/1R3RK1 b kq - 4 12"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Exercises"]
+[Topic "The Strategic Queen Offer"]
+
+{ CHECKPOINT EXERCISE 0-1
+Position given as a starting diagram.
+
+Black to move and neutralize White's spatial initiative.
+
+Task: Find Black's thematic queen maneuver that challenges White's attacking setup. [%csl Ga6][%cal Gb6a6] }
+12... Qa6 $1
+{ The queen offer neutralizes White's attacking potential. Declining the exchange costs White valuable time. [%csl Ga6][%cal Gb6a6] }
+*
+
+
+
+[Event "Introduction & Format - Exercise 02"]
+[Site "Stary Smokovec CSR"]
+[Date "1988.??.??"]
+[Round "0.04"]
+[White "White to move"]
+[Black "Exercise 02"]
+[Result "*"]
+[FEN "rn2k2r/pp1nbpp1/4p2p/qP1pP3/5B2/2N2N2/P1P2PPP/1R1Q1RK1 w kq - 1 17"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Exercises"]
+[Topic "Critical Sacrifice Calculation"]
+
+{ CHECKPOINT EXERCISE 0-2
+Position given as a starting diagram.
+
+White to move and choose between passive defense and dynamic sacrifice.
+
+Task: Calculate the energetic central knight sacrifice. [%csl Gd5][%cal Gc3d5] }
+17. Nxd5 $5
+{ White chooses the aggressive path, sacrificing a knight to prevent Black from consolidating strategic supremacy. [%csl Gd5][%cal Gc3d5] }
+*
+
+
+
+[Event "Introduction & Format - Exercise 03"]
+[Site "Stary Smokovec CSR"]
+[Date "1988.??.??"]
+[Round "0.05"]
+[White "Black to move"]
+[Black "Exercise 03"]
+[Result "*"]
+[FEN "2n3k1/p5p1/1p5p/1Pnr4/1R5P/5PK1/6P1/R7 b - - 1 35"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Exercises"]
+[Topic "Endgame Knight Regrouping Plan"]
+
+{ CHECKPOINT EXERCISE 0-3
+Position given as a starting diagram.
+
+Black to move and initiate the decisive endgame plan.
+
+Task: Find the instructive knight route to target White's isolated queenside pawn. [%csl Gb7,Rb5][%cal Gc8b7,Gb7d6] }
+35... Nb7 $1
+{ The knight sets off on a journey toward the central outpost to surround and capture White's weakness. [%csl Gb7][%cal Gc8b7,Gb7d6] }
+*
+
+
+
+[Event "Introduction & Format - Exercise 04"]
+[Site "Stary Smokovec CSR"]
+[Date "1988.??.??"]
+[Round "0.06"]
+[White "Black to move"]
+[Black "Exercise 04"]
+[Result "*"]
+[FEN "6k1/p5p1/1p1n3p/1Prn4/7P/1R3P1K/6P1/1R6 b - - 11 40"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Exercises"]
+[Topic "Decisive Tactical Strike"]
+
+{ CHECKPOINT EXERCISE 0-4
+Position given as a starting diagram.
+
+Black to move and break through.
+
+Task: Deliver the tactical strike that cleanly wins the queenside pawn. [%csl Gc3,Rb5][%cal Gd5c3] }
+40... Nc3 $3
+{ The knight fork settles the battle, picking off the defender and securing connected passed pawns for Black. [%csl Gc3][%cal Gd5c3] }
+*
+
+
+
+[Event "Introduction & Format - Practice 01"]
+[Site "https://lichess.org/training/002GQ"]
+[Date "2026.10.11"]
+[Round "0.51"]
+[White "Black to move"]
+[Black "Puzzle #002GQ"]
+[Result "*"]
+[FEN "5rk1/5ppp/4p3/4N3/8/1Pn5/5PPP/2R3K1 b - - 1 28"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Practice"]
+[PuzzleId "002GQ"]
+[PuzzleRating "654"]
+[Difficulty "★"]
+[Themes "short crushing fork endgame"]
+
+{ PRACTICE EXERCISE #01
+Position given as a starting diagram.
+
+Black to move and win.
+
+Puzzle ID: 002GQ
+Difficulty Rating: 654 (★)
+Themes: short crushing fork endgame
+Objective: Find the forced tactical sequence! [%csl Gc3,Ge2,Rc1,Rg1][%cal Gc3e2,Re2c1,Re2g1] }
+28... Ne2+ { Forcing check! [%csl Ge2][%cal Gc3e2] } 29. Kf1
+{ [%csl Gf1][%cal Gg1f1] } 29... Nxc1
+{ Winning material and securing a winning position. [%csl Gc1][%cal Ge2c1] } *
+
+
+
+[Event "Introduction & Format - Practice 02"]
+[Site "https://lichess.org/training/016Im"]
+[Date "2026.10.11"]
+[Round "0.52"]
+[White "White to move"]
+[Black "Puzzle #016Im"]
+[Result "*"]
+[FEN "6k1/ppp5/1b6/3r1Npp/6p1/1P1p2P1/PB1Pn1KP/4R3 w - - 4 30"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Practice"]
+[PuzzleId "016Im"]
+[PuzzleRating "755"]
+[Difficulty "★"]
+[Themes "short advantage fork endgame"]
+
+{ PRACTICE EXERCISE #02
+Position given as a starting diagram.
+
+White to move and win.
+
+Puzzle ID: 016Im
+Difficulty Rating: 755 (★)
+Themes: short advantage fork endgame
+Objective: Find the forced tactical sequence! [%csl Gf5,Ge7,Rd5,Rg8][%cal Gf5e7,Re7d5,Re7g8] }
+30. Ne7+ { Forcing check! [%csl Ge7][%cal Gf5e7] } 30... Kf7
+{ [%csl Gf7][%cal Gg8f7] } 31. Nxd5
+{ Winning material and securing a winning position. [%csl Gd5][%cal Ge7d5] } *
+
+
+
+[Event "Introduction & Format - Practice 03"]
+[Site "https://lichess.org/training/00mvr"]
+[Date "2026.10.11"]
+[Round "0.53"]
+[White "White to move"]
+[Black "Puzzle #00mvr"]
+[Result "*"]
+[FEN "7r/ppp1k2p/2n5/8/8/2P2pP1/P6P/R1Br1BK1 w - - 0 21"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Practice"]
+[PuzzleId "00mvr"]
+[PuzzleRating "812"]
+[Difficulty "★"]
+[Themes "endgame discoveredAttack short crushing master"]
+
+{ PRACTICE EXERCISE #03
+Position given as a starting diagram.
+
+White to move and win.
+
+Puzzle ID: 00mvr
+Difficulty Rating: 812 (★)
+Themes: endgame discoveredAttack short crushing master
+Objective: Find the forced tactical sequence! [%csl Gc1,Gg5][%cal Gc1g5] }
+21. Bg5+ { Forcing check! [%csl Gg5][%cal Gc1g5] } 21... Ke6
+{ [%csl Ge6][%cal Ge7e6] } 22. Rxd1
+{ Winning material and securing a winning position. [%csl Gd1][%cal Ga1d1] } *
+
+
+
+[Event "Introduction & Format - Practice 04"]
+[Site "https://lichess.org/training/00jhH"]
+[Date "2026.10.11"]
+[Round "0.54"]
+[White "Black to move"]
+[Black "Puzzle #00jhH"]
+[Result "*"]
+[FEN "r7/2p1kp2/3p1np1/1p2p1N1/4P3/2PP2P1/1P3QPK/8 b - - 5 29"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Practice"]
+[PuzzleId "00jhH"]
+[PuzzleRating "917"]
+[Difficulty "★"]
+[Themes "short crushing fork endgame"]
+
+{ PRACTICE EXERCISE #04
+Position given as a starting diagram.
+
+Black to move and win.
+
+Puzzle ID: 00jhH
+Difficulty Rating: 917 (★)
+Themes: short crushing fork endgame
+Objective: Find the forced tactical sequence! [%csl Gf6,Gg4,Rf2,Rh2][%cal Gf6g4,Rg4f2,Rg4h2] }
+29... Ng4+ { Forcing check! [%csl Gg4][%cal Gf6g4] } 30. Kg1
+{ [%csl Gg1][%cal Gh2g1] } 30... Nxf2
+{ Winning material and securing a winning position. [%csl Gf2][%cal Gg4f2] } *
+
+
+
+[Event "Introduction & Format - Practice 05"]
+[Site "https://lichess.org/training/00WG3"]
+[Date "2026.10.11"]
+[Round "0.55"]
+[White "White to move"]
+[Black "Puzzle #00WG3"]
+[Result "*"]
+[FEN "8/pk1r1Rp1/1p2p2p/4P1bP/4N3/8/PP6/1K1r1R2 w - - 5 34"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Practice"]
+[PuzzleId "00WG3"]
+[PuzzleRating "1044"]
+[Difficulty "★"]
+[Themes "endgame fork crushing pin long"]
+
+{ PRACTICE EXERCISE #05
+Position given as a starting diagram.
+
+White to move and win.
+
+Puzzle ID: 00WG3
+Difficulty Rating: 1044 (★)
+Themes: endgame fork crushing pin long
+Objective: Find the forced tactical sequence! [%csl Gf1,Gd1,Rb1,Rd7][%cal Gf1d1,Rd1b1,Rd1d7] }
+34. Rxd1 { [%csl Gd1][%cal Gf1d1] } 34... Rxf7 { [%csl Gf7][%cal Gd7f7] } 35.
+Nd6+ { Forcing check! [%csl Gd6][%cal Ge4d6] } 35... Kc7
+{ [%csl Gc7][%cal Gb7c7] } 36. Nxf7
+{ Winning material and securing a winning position. [%csl Gf7][%cal Gd6f7] } *
+
+
+
+[Event "Introduction & Format - Practice 06"]
+[Site "https://lichess.org/training/018KA"]
+[Date "2026.10.11"]
+[Round "0.56"]
+[White "Black to move"]
+[Black "Puzzle #018KA"]
+[Result "*"]
+[FEN "4r1k1/1b1r1pPp/4p3/p5B1/5Q2/1P6/PbR3RP/7K b - - 0 36"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Practice"]
+[PuzzleId "018KA"]
+[PuzzleRating "1159"]
+[Difficulty "★★"]
+[Themes "mate middlegame mateIn2 pin short"]
+
+{ PRACTICE EXERCISE #06
+Position given as a starting diagram.
+
+Black to move and win.
+
+Puzzle ID: 018KA
+Difficulty Rating: 1159 (★★)
+Themes: mate middlegame mateIn2 pin short
+Objective: Find the forced tactical sequence! [%csl Gd7,Gd1,Rh1][%cal Gd7d1] }
+36... Rd1+ { Forcing check! [%csl Gd1][%cal Gd7d1] } 37. Qf1
+{ [%csl Gf1][%cal Gf4f1] } 37... Rxf1#
+{ Checkmate! The king has no escape. [%csl Gf1,Rf1][%cal Gd1f1] } *
+
+
+
+[Event "Introduction & Format - Practice 07"]
+[Site "https://lichess.org/training/01F1N"]
+[Date "2026.10.11"]
+[Round "0.57"]
+[White "White to move"]
+[Black "Puzzle #01F1N"]
+[Result "*"]
+[FEN "r4rk1/pp1q2pp/3p1p2/2p2P2/5Q2/2Pn3P/PP1N1PP1/4RRK1 w - - 4 18"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Practice"]
+[PuzzleId "01F1N"]
+[PuzzleRating "1185"]
+[Difficulty "★★"]
+[Themes "short crushing fork middlegame"]
+
+{ PRACTICE EXERCISE #07
+Position given as a starting diagram.
+
+White to move and win.
+
+Puzzle ID: 01F1N
+Difficulty Rating: 1185 (★★)
+Themes: short crushing fork middlegame
+Objective: Find the forced tactical sequence! [%csl Gf4,Gc4,Ra2,Rc3][%cal Gf4c4,Rc4a2,Rc4c3] }
+18. Qc4+ { Forcing check! [%csl Gc4][%cal Gf4c4] } 18... d5
+{ [%csl Gd5][%cal Gd6d5] } 19. Qxd3
+{ Winning material and securing a winning position. [%csl Gd3][%cal Gc4d3] } *
+
+
+
+[Event "Introduction & Format - Practice 08"]
+[Site "https://lichess.org/training/00lPy"]
+[Date "2026.10.11"]
+[Round "0.58"]
+[White "White to move"]
+[Black "Puzzle #00lPy"]
+[Result "*"]
+[FEN "r4k2/3R1p1p/2p1p1p1/3bB3/1r6/2R4P/5PP1/6K1 w - - 2 25"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Practice"]
+[PuzzleId "00lPy"]
+[PuzzleRating "1261"]
+[Difficulty "★★"]
+[Themes "advantage fork long endgame"]
+
+{ PRACTICE EXERCISE #08
+Position given as a starting diagram.
+
+White to move and win.
+
+Puzzle ID: 00lPy
+Difficulty Rating: 1261 (★★)
+Themes: advantage fork long endgame
+Objective: Find the forced tactical sequence! [%csl Ge5,Gd6,Rb4,Rf8][%cal Ge5d6,Rd6b4,Rd6f8] }
+25. Bd6+ { Forcing check! [%csl Gd6][%cal Ge5d6] } 25... Kg7
+{ [%csl Gg7][%cal Gf8g7] } 26. Bxb4 { [%csl Gb4][%cal Gd6b4] } 26... Ra1+
+{ Forcing check! [%csl Ga1][%cal Ga8a1] } 27. Kh2
+{ Winning material and securing a winning position. [%csl Gh2][%cal Gg1h2] } *
+
+
+
+[Event "Introduction & Format - Practice 09"]
+[Site "https://lichess.org/training/00Dke"]
+[Date "2026.10.11"]
+[Round "0.59"]
+[White "White to move"]
+[Black "Puzzle #00Dke"]
+[Result "*"]
+[FEN "5bk1/2Q2p1p/5qp1/p7/P1Bp4/1P5P/2r2PP1/3R2K1 w - - 6 28"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Practice"]
+[PuzzleId "00Dke"]
+[PuzzleRating "1498"]
+[Difficulty "★★"]
+[Themes "endgame discoveredAttack short crushing master"]
+
+{ PRACTICE EXERCISE #09
+Position given as a starting diagram.
+
+White to move and win.
+
+Puzzle ID: 00Dke
+Difficulty Rating: 1498 (★★)
+Themes: endgame discoveredAttack short crushing master
+Objective: Find the forced tactical sequence! [%csl Gc4,Gf7][%cal Gc4f7] }
+28. Bxf7+ { Forcing check! [%csl Gf7][%cal Gc4f7] } 28... Kg7
+{ [%csl Gg7][%cal Gg8g7] } 29. Qxc2
+{ Winning material and securing a winning position. [%csl Gc2][%cal Gc7c2] } *
+
+
+
+[Event "Introduction & Format - Practice 10"]
+[Site "https://lichess.org/training/00XQ8"]
+[Date "2026.10.11"]
+[Round "0.60"]
+[White "Black to move"]
+[Black "Puzzle #00XQ8"]
+[Result "*"]
+[FEN "k4r2/pp6/2p3Q1/3p2P1/4r2P/8/PPP2q2/2KR1R2 b - - 2 30"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Practice"]
+[PuzzleId "00XQ8"]
+[PuzzleRating "1518"]
+[Difficulty "★★"]
+[Themes "advantage long endgame discoveredAttack"]
+
+{ PRACTICE EXERCISE #10
+Position given as a starting diagram.
+
+Black to move and win.
+
+Puzzle ID: 00XQ8
+Difficulty Rating: 1518 (★★)
+Themes: advantage long endgame discoveredAttack
+Objective: Find the forced tactical sequence! [%csl Gf2,Ge3][%cal Gf2e3] }
+30... Qe3+ { Forcing check! [%csl Ge3][%cal Gf2e3] } 31. Kb1
+{ [%csl Gb1][%cal Gc1b1] } 31... Rxf1 { [%csl Gf1][%cal Gf8f1] } 32. Qg8+
+{ Forcing check! [%csl Gg8][%cal Gg6g8] } 32... Re8
+{ Winning material and securing a winning position. [%csl Ge8][%cal Ge4e8] } *
+
+
+
+[Event "Introduction & Format - Practice 11"]
+[Site "https://lichess.org/training/00lA1"]
+[Date "2026.10.11"]
+[Round "0.61"]
+[White "White to move"]
+[Black "Puzzle #00lA1"]
+[Result "*"]
+[FEN "r2k3r/ppp3Np/3p2pB/2b1p3/2B1P3/2NP3q/PPP2P2/R2R2K1 w - - 4 18"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Practice"]
+[PuzzleId "00lA1"]
+[PuzzleRating "1681"]
+[Difficulty "★★"]
+[Themes "advantage fork long middlegame"]
+
+{ PRACTICE EXERCISE #11
+Position given as a starting diagram.
+
+White to move and win.
+
+Puzzle ID: 00lA1
+Difficulty Rating: 1681 (★★)
+Themes: advantage fork long middlegame
+Objective: Find the forced tactical sequence! [%csl Gh6,Gg5,Rd8][%cal Gh6g5,Rg5d8] }
+18. Bg5+ { Forcing check! [%csl Gg5][%cal Gh6g5] } 18... Kd7
+{ [%csl Gd7][%cal Gd8d7] } 19. Be6+ { Forcing check! [%csl Ge6][%cal Gc4e6] }
+19... Qxe6 { [%csl Ge6][%cal Gh3e6] } 20. Nxe6
+{ Winning material and securing a winning position. [%csl Ge6][%cal Gg7e6] } *
+
+
+
+[Event "Introduction & Format - Practice 12"]
+[Site "https://lichess.org/training/00lIV"]
+[Date "2026.10.11"]
+[Round "0.62"]
+[White "Black to move"]
+[Black "Puzzle #00lIV"]
+[Result "*"]
+[FEN "r2qr1k1/pb2bppp/2p2n2/3pN1B1/2P5/4P3/PPQ1BPPP/3RK2R b K - 4 13"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Practice"]
+[PuzzleId "00lIV"]
+[PuzzleRating "1747"]
+[Difficulty "★★★"]
+[Themes "short crushing middlegame discoveredAttack"]
+
+{ PRACTICE EXERCISE #12
+Position given as a starting diagram.
+
+Black to move and win.
+
+Puzzle ID: 00lIV
+Difficulty Rating: 1747 (★★★)
+Themes: short crushing middlegame discoveredAttack
+Objective: Find the forced tactical sequence! [%csl Ge7,Gb4][%cal Ge7b4] }
+13... Bb4+ { Forcing check! [%csl Gb4][%cal Ge7b4] } 14. Kf1
+{ [%csl Gf1][%cal Ge1f1] } 14... Rxe5
+{ Winning material and securing a winning position. [%csl Ge5][%cal Ge8e5] } *
+
+
+
+[Event "Introduction & Format - Practice 13"]
+[Site "https://lichess.org/training/00IYg"]
+[Date "2026.10.11"]
+[Round "0.63"]
+[White "White to move"]
+[Black "Puzzle #00IYg"]
+[Result "*"]
+[FEN "r1b2r2/pp2n1p1/1qn1ppk1/3pP1N1/3P3P/P7/1P1Q1PP1/RN2K2R w KQ - 0 14"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Practice"]
+[PuzzleId "00IYg"]
+[PuzzleRating "1885"]
+[Difficulty "★★★"]
+[Themes "middlegame advantage discoveredAttack discoveredCheck long"]
+
+{ PRACTICE EXERCISE #13
+Position given as a starting diagram.
+
+White to move and win.
+
+Puzzle ID: 00IYg
+Difficulty Rating: 1885 (★★★)
+Themes: middlegame advantage discoveredAttack discoveredCheck long
+Objective: Find the forced tactical sequence! [%csl Gh4,Gh5][%cal Gh4h5] }
+14. h5+ { Forcing check! [%csl Gh5][%cal Gh4h5] } 14... Kh6
+{ [%csl Gh6][%cal Gg6h6] } 15. Nxe6+ { Forcing check! [%csl Ge6][%cal Gg5e6] }
+15... Kh7 { [%csl Gh7][%cal Gh6h7] } 16. Nxf8+
+{ Decisive check winning overwhelming material! [%csl Gf8][%cal Ge6f8] } *
+
+
+
+[Event "Introduction & Format - Practice 14"]
+[Site "https://lichess.org/training/013Kj"]
+[Date "2026.10.11"]
+[Round "0.64"]
+[White "White to move"]
+[Black "Puzzle #013Kj"]
+[Result "*"]
+[FEN "2r2rk1/pp3p2/4p3/3p2q1/3P4/P1N4Q/1PP5/1R4K1 w - - 0 31"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Practice"]
+[PuzzleId "013Kj"]
+[PuzzleRating "1912"]
+[Difficulty "★★★"]
+[Themes "endgame advantage pin master defensiveMove clearance long"]
+
+{ PRACTICE EXERCISE #14
+Position given as a starting diagram.
+
+White to move and win.
+
+Puzzle ID: 013Kj
+Difficulty Rating: 1912 (★★★)
+Themes: endgame advantage pin master defensiveMove clearance long
+Objective: Find the forced tactical sequence! [%csl Gg1,Gh1][%cal Gg1h1] }
+31. Kh1 { [%csl Gh1][%cal Gg1h1] } 31... Qg6 { [%csl Gg6][%cal Gg5g6] } 32. Rg1
+{ [%csl Gg1][%cal Gb1g1] } 32... Kg7 { [%csl Gg7][%cal Gg8g7] } 33. Rxg6+
+{ Decisive check winning overwhelming material! [%csl Gg6][%cal Gg1g6] } *
+
+
+
+[Event "Introduction & Format - Practice 15"]
+[Site "https://lichess.org/training/00Lyc"]
+[Date "2026.10.11"]
+[Round "0.65"]
+[White "Black to move"]
+[Black "Puzzle #00Lyc"]
+[Result "*"]
+[FEN "4R3/1p4k1/1q3bpp/3B4/4Np1P/p4P2/3RK1P1/8 b - - 5 42"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Practice"]
+[PuzzleId "00Lyc"]
+[PuzzleRating "1975"]
+[Difficulty "★★★"]
+[Themes "endgame fork short crushing master"]
+
+{ PRACTICE EXERCISE #15
+Position given as a starting diagram.
+
+Black to move and win.
+
+Puzzle ID: 00Lyc
+Difficulty Rating: 1975 (★★★)
+Themes: endgame fork short crushing master
+Objective: Find the forced tactical sequence! [%csl Gb6,Gb5,Re2,Rd5][%cal Gb6b5,Rb5e2,Rb5d5] }
+42... Qb5+ { Forcing check! [%csl Gb5][%cal Gb6b5] } 43. Rd3
+{ [%csl Gd3][%cal Gd2d3] } 43... Qxe8
+{ Winning material and securing a winning position. [%csl Ge8][%cal Gb5e8] } *
+
+
+
+[Event "Introduction & Format - Practice 16"]
+[Site "https://lichess.org/training/00lo9"]
+[Date "2026.10.11"]
+[Round "0.66"]
+[White "Black to move"]
+[Black "Puzzle #00lo9"]
+[Result "*"]
+[FEN "6r1/4p3/3p1kp1/2pP1P2/1p2pR2/1P6/4RP1P/6K1 b - - 0 40"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Practice"]
+[PuzzleId "00lo9"]
+[PuzzleRating "1990"]
+[Difficulty "★★★"]
+[Themes "endgame rookEndgame advantage discoveredAttack discoveredCheck long"]
+
+{ PRACTICE EXERCISE #16
+Position given as a starting diagram.
+
+Black to move and win.
+
+Puzzle ID: 00lo9
+Difficulty Rating: 1990 (★★★)
+Themes: endgame rookEndgame advantage discoveredAttack discoveredCheck long
+Objective: Find the forced tactical sequence! [%csl Gg6,Gf5][%cal Gg6f5] }
+40... gxf5+ { Forcing check! [%csl Gf5][%cal Gg6f5] } 41. Kf1
+{ [%csl Gf1][%cal Gg1f1] } 41... Kg5 { [%csl Gg5][%cal Gf6g5] } 42. Rexe4
+{ [%csl Ge4][%cal Ge2e4] } 42... fxe4
+{ Winning material and securing a winning position. [%csl Ge4][%cal Gf5e4] } *
+
+
+
+[Event "Introduction & Format - Practice 17"]
+[Site "https://lichess.org/training/00gpa"]
+[Date "2026.10.11"]
+[Round "0.67"]
+[White "White to move"]
+[Black "Puzzle #00gpa"]
+[Result "*"]
+[FEN "r1br2k1/qp3pp1/p3p2p/8/8/P5P1/1PBB2P1/2RQ3K w - - 1 22"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Practice"]
+[PuzzleId "00gpa"]
+[PuzzleRating "2147"]
+[Difficulty "★★★"]
+[Themes "fork middlegame advantage veryLong sacrifice"]
+
+{ PRACTICE EXERCISE #17
+Position given as a starting diagram.
+
+White to move and win.
+
+Puzzle ID: 00gpa
+Difficulty Rating: 2147 (★★★)
+Themes: fork middlegame advantage veryLong sacrifice
+Objective: Find the forced tactical sequence! [%csl Gd2,Ge3,Rc1,Rh6][%cal Gd2e3,Re3c1,Re3h6] }
+22. Be3 { [%csl Ge3][%cal Gd2e3] } 22... Rxd1+
+{ Forcing check! [%csl Gd1][%cal Gd8d1] } 23. Rxd1 { [%csl Gd1][%cal Gc1d1] }
+23... Kf8 { [%csl Gf8][%cal Gg8f8] } 24. Bxa7 { [%csl Ga7][%cal Ge3a7] } 24...
+Rxa7 { [%csl Ga7][%cal Ga8a7] } 25. Rd8+
+{ Forcing check! [%csl Gd8][%cal Gd1d8] } 25... Ke7 { [%csl Ge7][%cal Gf8e7] }
+26. Rxc8
+{ Winning material and securing a winning position. [%csl Gc8][%cal Gd8c8] } *
+
+
+
+[Event "Introduction & Format - Practice 18"]
+[Site "https://lichess.org/training/00tMQ"]
+[Date "2026.10.11"]
+[Round "0.68"]
+[White "White to move"]
+[Black "Puzzle #00tMQ"]
+[Result "*"]
+[FEN "r5rk/p2nq2p/2ppp2b/1p2p1Pn/7P/1PN5/PBPRQ3/2K3R1 w - - 0 21"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Practice"]
+[PuzzleId "00tMQ"]
+[PuzzleRating "2158"]
+[Difficulty "★★★"]
+[Themes "advantage middlegame pin veryLong"]
+
+{ PRACTICE EXERCISE #18
+Position given as a starting diagram.
+
+White to move and win.
+
+Puzzle ID: 00tMQ
+Difficulty Rating: 2158 (★★★)
+Themes: advantage middlegame pin veryLong
+Objective: Find the forced tactical sequence! [%csl Ge2,Gh5][%cal Ge2h5] }
+21. Qxh5 { [%csl Gh5][%cal Ge2h5] } 21... Bg7 { [%csl Gg7][%cal Gh6g7] } 22.
+Ne4 { [%csl Ge4][%cal Gc3e4] } 22... d5 { [%csl Gd5][%cal Gd6d5] } 23. g6
+{ [%csl Gg6][%cal Gg5g6] } 23... h6 { [%csl Gh6][%cal Gh7h6] } 24. Ng5
+{ Winning material and securing a winning position. [%csl Gg5][%cal Ge4g5] } *
+
+
+
+[Event "Introduction & Format - Practice 19"]
+[Site "https://lichess.org/training/00vZ1"]
+[Date "2026.10.11"]
+[Round "0.69"]
+[White "Black to move"]
+[Black "Puzzle #00vZ1"]
+[Result "*"]
+[FEN "2r3k1/6p1/R3p1r1/8/P2PPp2/2P2P1p/2R3P1/6K1 b - - 0 36"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Practice"]
+[PuzzleId "00vZ1"]
+[PuzzleRating "2244"]
+[Difficulty "★★★"]
+[Themes "endgame rookEndgame advantage advancedPawn pin short quietMove"]
+
+{ PRACTICE EXERCISE #19
+Position given as a starting diagram.
+
+Black to move and win.
+
+Puzzle ID: 00vZ1
+Difficulty Rating: 2244 (★★★)
+Themes: endgame rookEndgame advantage advancedPawn pin short quietMove
+Objective: Find the forced tactical sequence! [%csl Gc8,Gb8][%cal Gc8b8] }
+36... Rb8 { [%csl Gb8][%cal Gc8b8] } 37. Kh2 { [%csl Gh2][%cal Gg1h2] } 37...
+hxg2
+{ Winning material and securing a winning position. [%csl Gg2][%cal Gh3g2] } *
+
+
+
+[Event "Introduction & Format - Practice 20"]
+[Site "https://lichess.org/training/00OKo"]
+[Date "2026.10.11"]
+[Round "0.70"]
+[White "White to move"]
+[Black "Puzzle #00OKo"]
+[Result "*"]
+[FEN "r3rk2/pbq5/1p2pp1p/2p1N3/2PP2Q1/1P1B4/P5PP/R5K1 w - - 2 25"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Practice"]
+[PuzzleId "00OKo"]
+[PuzzleRating "2331"]
+[Difficulty "★★★"]
+[Themes "middlegame advantage exposedKing pin sacrifice long"]
+
+{ PRACTICE EXERCISE #20
+Position given as a starting diagram.
+
+White to move and win.
+
+Puzzle ID: 00OKo
+Difficulty Rating: 2331 (★★★)
+Themes: middlegame advantage exposedKing pin sacrifice long
+Objective: Find the forced tactical sequence! [%csl Ga1,Gf1][%cal Ga1f1] }
+25. Rf1 { [%csl Gf1][%cal Ga1f1] } 25... Qg7 { [%csl Gg7][%cal Gc7g7] } 26.
+Rxf6+ { Forcing check! [%csl Gf6][%cal Gf1f6] } 26... Qxf6
+{ [%csl Gf6][%cal Gg7f6] } 27. Nd7+
+{ Decisive check winning overwhelming material! [%csl Gd7][%cal Ge5d7] } *
+
+
+
+[Event "Introduction & Format - Practice 21"]
+[Site "https://lichess.org/training/00H5n"]
+[Date "2026.10.11"]
+[Round "0.71"]
+[White "White to move"]
+[Black "Puzzle #00H5n"]
+[Result "*"]
+[FEN "8/5Rpk/3p3p/p1qPp3/P7/5N1P/1Q3nPK/2r5 w - - 0 36"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Practice"]
+[PuzzleId "00H5n"]
+[PuzzleRating "2498"]
+[Difficulty "★★★"]
+[Themes "endgame advantage pin veryLong quietMove"]
+
+{ PRACTICE EXERCISE #21
+Position given as a starting diagram.
+
+White to move and win.
+
+Puzzle ID: 00H5n
+Difficulty Rating: 2498 (★★★)
+Themes: endgame advantage pin veryLong quietMove
+Objective: Find the forced tactical sequence! [%csl Gb2,Gb7][%cal Gb2b7] }
+36. Qb7 { [%csl Gb7][%cal Gb2b7] } 36... Rh1+
+{ Forcing check! [%csl Gh1][%cal Gc1h1] } 37. Kg3 { [%csl Gg3][%cal Gh2g3] }
+37... Ne4+ { Forcing check! [%csl Ge4][%cal Gf2e4] } 38. Kg4
+{ [%csl Gg4][%cal Gg3g4] } 38... Nf6+ { Forcing check! [%csl Gf6][%cal Ge4f6] }
+39. Rxf6 { [%csl Gf6][%cal Gf7f6] } 39... Qb4+
+{ Forcing check! [%csl Gb4][%cal Gc5b4] } 40. Qxb4
+{ Winning material and securing a winning position. [%csl Gb4][%cal Gb7b4] } *
+
+
+
+[Event "Introduction & Format - Practice 22"]
+[Site "https://lichess.org/training/01Aoh"]
+[Date "2026.10.11"]
+[Round "0.72"]
+[White "White to move"]
+[Black "Puzzle #01Aoh"]
+[Result "*"]
+[FEN "r1b2rk1/3n1ppp/p2pp3/q5b1/2PQ3P/2NB4/PP4PR/3K2N1 w - - 0 17"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Practice"]
+[PuzzleId "01Aoh"]
+[PuzzleRating "2592"]
+[Difficulty "★★★"]
+[Themes "middlegame advantage intermezzo discoveredAttack kingsideAttack defensiveMove discoveredCheck clearance long"]
+
+{ PRACTICE EXERCISE #22
+Position given as a starting diagram.
+
+White to move and win.
+
+Puzzle ID: 01Aoh
+Difficulty Rating: 2592 (★★★)
+Themes: middlegame advantage intermezzo discoveredAttack kingsideAttack defensiveMove discoveredCheck clearance long
+Objective: Find the forced tactical sequence! [%csl Gd3,Gh7][%cal Gd3h7] }
+17. Bxh7+ { Forcing check! [%csl Gh7][%cal Gd3h7] } 17... Kxh7
+{ [%csl Gh7][%cal Gg8h7] } 18. hxg5+ { Forcing check! [%csl Gg5][%cal Gh4g5] }
+18... Kg6 { [%csl Gg6][%cal Gh7g6] } 19. Qh4
+{ Winning material and securing a winning position. [%csl Gh4][%cal Gd4h4] } *
+
+
+
+[Event "Introduction & Format - Practice 23"]
+[Site "https://lichess.org/training/004zh"]
+[Date "2026.10.11"]
+[Round "0.73"]
+[White "White to move"]
+[Black "Puzzle #004zh"]
+[Result "*"]
+[FEN "4b1k1/4Pr2/3R2pp/1ppBP2q/8/PP4P1/2P4P/3R3K w - - 3 39"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Practice"]
+[PuzzleId "004zh"]
+[PuzzleRating "2624"]
+[Difficulty "★★★"]
+[Themes "endgame attraction intermezzo exposedKing advancedPawn promotion crushing pin veryLong quietMove"]
+
+{ PRACTICE EXERCISE #23
+Position given as a starting diagram.
+
+White to move and win.
+
+Puzzle ID: 004zh
+Difficulty Rating: 2624 (★★★)
+Themes: endgame attraction intermezzo exposedKing advancedPawn promotion crushing pin veryLong quietMove
+Objective: Find the forced tactical sequence! [%csl Gd1,Gf1][%cal Gd1f1] }
+39. Rf1 { [%csl Gf1][%cal Gd1f1] } 39... Kg7 { [%csl Gg7][%cal Gg8g7] } 40.
+Bxf7 { [%csl Gf7][%cal Gd5f7] } 40... Bxf7 { [%csl Gf7][%cal Ge8f7] } 41. Rd8
+{ [%csl Gd8][%cal Gd6d8] } 41... Qxe5 { [%csl Ge5][%cal Gh5e5] } 42. Rxf7+
+{ Forcing check! [%csl Gf7][%cal Gf1f7] } 42... Kxf7 { [%csl Gf7][%cal Gg7f7] }
+43. e8=Q+ { Forcing check! [%csl Ge8][%cal Ge7e8] } 43... Qxe8
+{ [%csl Ge8][%cal Ge5e8] } 44. Rxe8
+{ Winning material and securing a winning position. [%csl Ge8][%cal Gd8e8] } *
+
+
+
+[Event "Introduction & Format - Practice 24"]
+[Site "https://lichess.org/training/013vX"]
+[Date "2026.10.11"]
+[Round "0.74"]
+[White "White to move"]
+[Black "Puzzle #013vX"]
+[Result "*"]
+[FEN "2k5/2p2p2/P1N3p1/1PK2n2/8/7p/2P2P2/8 w - - 0 42"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Practice"]
+[PuzzleId "013vX"]
+[PuzzleRating "2634"]
+[Difficulty "★★★"]
+[Themes "knightEndgame endgame advancedPawn crushing long"]
+
+{ PRACTICE EXERCISE #24
+Position given as a starting diagram.
+
+White to move and win.
+
+Puzzle ID: 013vX
+Difficulty Rating: 2634 (★★★)
+Themes: knightEndgame endgame advancedPawn crushing long
+Objective: Find the forced tactical sequence! [%csl Gb5,Gb6][%cal Gb5b6] }
+42. b6 { [%csl Gb6][%cal Gb5b6] } 42... Nd6 { [%csl Gd6][%cal Gf5d6] } 43. Ne7+
+{ Forcing check! [%csl Ge7][%cal Gc6e7] } 43... Kd7 { [%csl Gd7][%cal Gc8d7] }
+44. a7
+{ Winning material and securing a winning position. [%csl Ga7][%cal Ga6a7] } *
+
+
+

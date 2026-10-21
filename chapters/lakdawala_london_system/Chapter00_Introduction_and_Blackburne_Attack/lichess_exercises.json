@@ -1,0 +1,242 @@
+[
+  {
+    "id": "00EdH",
+    "fen": "r4rk1/pb3ppp/1p2p3/3q4/3N4/2P4P/PPQ2PP1/R4RK1 b - - 2 18",
+    "to_move": "Black",
+    "solution": "d5g2",
+    "themes": "mate middlegame kingsideAttack oneMove mateIn1",
+    "rating": 633,
+    "stars": "\\(\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "005Ep",
+    "fen": "5kr1/ppR3p1/3R3p/1n6/1r6/8/1P3PPP/2K5 w - - 5 32",
+    "to_move": "White",
+    "solution": "d6d8",
+    "themes": "mate endgame mateIn1 oneMove",
+    "rating": 752,
+    "stars": "\\(\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "00B2k",
+    "fen": "r4rk1/pbp3pp/1p1pp3/6B1/2PPp2q/3BP2P/PP3P2/R2QK1R1 b Q - 0 16",
+    "to_move": "Black",
+    "solution": "h4f2",
+    "themes": "mate middlegame oneMove attackingF2F7 mateIn1",
+    "rating": 828,
+    "stars": "\\(\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "002p5",
+    "fen": "r1bqr1k1/pp1nbpp1/2p5/3n2P1/2BP4/P7/1PQNNPP1/R3K2R w KQ - 1 14",
+    "to_move": "White",
+    "solution": "c2h7 g8f8 h7h8",
+    "themes": "mate middlegame kingsideAttack mateIn2 short",
+    "rating": 908,
+    "stars": "\\(\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "001om",
+    "fen": "5r1k/pp4pp/5p2/1BbQp1r1/7K/7P/1PP3P1/3R3R b - - 3 26",
+    "to_move": "Black",
+    "solution": "c5f2 g2g3 f2g3",
+    "themes": "mate middlegame morphysMate mateIn2 short",
+    "rating": 1018,
+    "stars": "\\(\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "00euQ",
+    "fen": "r1b1k1nr/pppp1ppp/5q2/2b1N3/4P3/2N5/PPPP2PP/R1BQKB1R b KQkq - 0 6",
+    "to_move": "Black",
+    "solution": "f6f2",
+    "themes": "mate opening mateIn1 oneMove",
+    "rating": 1087,
+    "stars": "\\(\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "00Hxb",
+    "fen": "1rb2k2/p4ppp/2B5/2pr1NP1/2P5/P7/7P/4R1K1 w - - 0 28",
+    "to_move": "White",
+    "solution": "e1e8",
+    "themes": "mate endgame operaMate oneMove mateIn1",
+    "rating": 1125,
+    "stars": "\\(\\star\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "00QZ3",
+    "fen": "r1bq1k1r/ppppn1pp/2n5/b5N1/4P3/B1P5/P4PPP/RN1QK2R w KQ - 2 10",
+    "to_move": "White",
+    "solution": "d1f3 f8e8 f3f7",
+    "themes": "mate short mateIn2 opening",
+    "rating": 1232,
+    "stars": "\\(\\star\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "00wPZ",
+    "fen": "r1b2rk1/ppp2ppp/8/1B1p4/3bn3/5N2/PPP2qPP/RNBQR2K b - - 1 12",
+    "to_move": "Black",
+    "solution": "f2g1 f3g1 e4f2",
+    "themes": "mate kingsideAttack mateIn2 short opening sacrifice smotheredMate",
+    "rating": 1412,
+    "stars": "\\(\\star\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "01YV3",
+    "fen": "1r4k1/p3R2p/3p2pQ/3q4/3b4/3p4/PP3rPP/1RB4K w - - 0 23",
+    "to_move": "White",
+    "solution": "h6h7 g8f8 c1h6 d4g7 h7g7",
+    "themes": "mate middlegame mateIn3 long triangleMate",
+    "rating": 1529,
+    "stars": "\\(\\star\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "01XlK",
+    "fen": "r3qr2/2pn3k/p2p1P1b/1p4pp/3PN3/P2Q4/1PP2P2/2K4R w - - 1 23",
+    "to_move": "White",
+    "solution": "e4g5 h7h8 d3h7",
+    "themes": "mate middlegame doubleCheck mateIn2 short discoveredCheck",
+    "rating": 1663,
+    "stars": "\\(\\star\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "003IX",
+    "fen": "8/3pk3/R7/1R2PK1p/2PPn1r1/8/8/8 b - - 0 43",
+    "to_move": "Black",
+    "solution": "e4g3",
+    "themes": "mate endgame mateIn1 oneMove",
+    "rating": 1693,
+    "stars": "\\(\\star\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "01Sr1",
+    "fen": "1r4k1/Q5pp/4p3/1BR2p2/3q4/B3nP1P/P5P1/6K1 b - - 1 35",
+    "to_move": "Black",
+    "solution": "e3g4 g1h1 d4d1 b5f1 d1f1",
+    "themes": "mate middlegame discoveredAttack mateIn3 discoveredCheck long",
+    "rating": 1762,
+    "stars": "\\(\\star\\star\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "00eae",
+    "fen": "2r3kr/1pq3p1/p1n1p1P1/3p1pb1/3P3p/P3Q3/1PP1N3/1K4RR w - - 0 27",
+    "to_move": "White",
+    "solution": "e3e6 g8f8 g1g5",
+    "themes": "middlegame intermezzo kingsideAttack crushing master short",
+    "rating": 1837,
+    "stars": "\\(\\star\\star\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "01s0p",
+    "fen": "r4rk1/pp6/2p1p1pQ/3pP2n/3P1q2/2PB1p2/PP5R/7K w - - 0 24",
+    "to_move": "White",
+    "solution": "h6g6 h5g7 h2h8 g8h8 g6h7",
+    "themes": "mate fork middlegame attraction exposedKing mateIn3 sacrifice long",
+    "rating": 1951,
+    "stars": "\\(\\star\\star\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "016vg",
+    "fen": "4r1k1/2R3p1/p3r2p/1p2P3/1q6/1P4P1/P3Q2P/4R1K1 b - - 0 31",
+    "to_move": "Black",
+    "solution": "e6e5 e2e5 e8e5 e1e5 b4d4 g1f1 d4e5",
+    "themes": "endgame fork attraction crushing veryLong",
+    "rating": 1967,
+    "stars": "\\(\\star\\star\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "02yr2",
+    "fen": "7r/5pk1/p5p1/1p6/5NQ1/3R1P2/2q5/5K2 w - - 9 40",
+    "to_move": "White",
+    "solution": "f4e6 f7e6 d3d7 g7f6 g4d4",
+    "themes": "sacrifice crushing long endgame",
+    "rating": 2115,
+    "stars": "\\(\\star\\star\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "02SdK",
+    "fen": "8/8/BPk3p1/6Pp/p3p1pK/Pb2P3/5P2/8 w - - 3 60",
+    "to_move": "White",
+    "solution": "a6b5 c6b5 b6b7",
+    "themes": "endgame advancedPawn crushing master short sacrifice bishopEndgame",
+    "rating": 2207,
+    "stars": "\\(\\star\\star\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "00dt1",
+    "fen": "Q7/8/3B4/2p5/1rkn4/K7/8/8 b - - 2 54",
+    "to_move": "Black",
+    "solution": "d4b5 a3a2 b5c3 a2a1 b4b1",
+    "themes": "mate endgame fork exposedKing arabianMate mateIn3 master long",
+    "rating": 2226,
+    "stars": "\\(\\star\\star\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "02cM5",
+    "fen": "r1bq2k1/3p1N2/p1p1pbn1/2p2p2/4PP1Q/2NP4/PPP4P/R1B2RK1 b - - 0 15",
+    "to_move": "Black",
+    "solution": "f6d4 h4f2 d4f2 f1f2 g8f7",
+    "themes": "crushing middlegame long kingsideAttack",
+    "rating": 2318,
+    "stars": "\\(\\star\\star\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "01y0W",
+    "fen": "1k3q1r/1p3P2/p1p1Q3/3pb3/4p3/8/PP4PP/1R3R1K b - - 2 28",
+    "to_move": "Black",
+    "solution": "h8h2 h1g1 h2g2 g1g2 f8g7",
+    "themes": "endgame attraction crushing sacrifice long",
+    "rating": 2418,
+    "stars": "\\(\\star\\star\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "03BKg",
+    "fen": "1rbq1k1r/p1p1n1pp/3bPpn1/3N4/3P4/2P2Q2/PP3PPP/R1B1R1K1 w - - 3 19",
+    "to_move": "White",
+    "solution": "f3f6 g7f6 c1h6 f8g8 d5f6",
+    "themes": "mate intermezzo mateIn3 opening sacrifice long",
+    "rating": 2476,
+    "stars": "\\(\\star\\star\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "02I9S",
+    "fen": "1r3rk1/3b1pp1/p1p2b1p/P1Pq4/1P1Np3/2Q1P1R1/1B3P1P/4K1R1 w - - 6 26",
+    "to_move": "White",
+    "solution": "g3g7 g8h8 d4f5 f6c3 b2c3 f7f6 g7g6 d5f5 g6h6 f5h7 h6f6 f8f6 c3f6",
+    "themes": "middlegame deflection kingsideAttack crushing veryLong sacrifice",
+    "rating": 2511,
+    "stars": "\\(\\star\\star\\star\\)",
+    "caption": ""
+  },
+  {
+    "id": "01BBu",
+    "fen": "2r5/7R/2P2p2/1P3P2/7k/6pp/1K6/8 b - - 3 48",
+    "to_move": "Black",
+    "solution": "h4g4 c6c7 c8c7 h7c7 h3h2 b5b6 h2h1q",
+    "themes": "endgame rookEndgame advancedPawn promotion crushing veryLong sacrifice",
+    "rating": 2603,
+    "stars": "\\(\\star\\star\\star\\)",
+    "caption": ""
+  }
+]

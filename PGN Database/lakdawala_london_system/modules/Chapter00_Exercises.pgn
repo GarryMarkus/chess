@@ -1,0 +1,851 @@
+[Event "Introduction & Blackburne Attack - Exercise 01"]
+[Site "Breslau GER"]
+[Date "1889.??.??"]
+[Round "0.03"]
+[White "White to move"]
+[Black "Exercise 01"]
+[Result "*"]
+[FEN "r2q1rk1/pb1nbppp/1p2pn2/2ppN3/3P1B2/2PBPQ2/PP1N1PPP/R3K2R w KQ - 1 10"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Exercises"]
+[Topic "The Blackburne Queen Battery"]
+
+{ CHECKPOINT EXERCISE 0-1
+Position given as a starting diagram.
+
+White to move and launch the kingside attack.
+
+Task: Find White's key queen maneuver that fixes Black's defense on h7. [%csl Gh3,Rh7][%cal Gf3h3] }
+10. Qh3 $1
+{ The queen transfer establishes the famous Blackburne battery, tying Black's pieces down to the defense of the vulnerable h-pawn. [%csl Gh3][%cal Gh3h7] }
+*
+
+
+
+[Event "Introduction & Blackburne Attack - Exercise 02"]
+[Site "Breslau GER"]
+[Date "1889.??.??"]
+[Round "0.04"]
+[White "White to move"]
+[Black "Exercise 02"]
+[Result "*"]
+[FEN "r2qr1k1/pb1nbppp/1p2pn2/2ppN3/3P1B2/2PBP2Q/PP1N1PPP/R3K2R w KQ - 3 11"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Exercises"]
+[Topic "Knight Mobilization for the Assault"]
+
+{ CHECKPOINT EXERCISE 0-2
+Position given as a starting diagram.
+
+White to move and intensify the pressure.
+
+Task: Mobilize White's remaining knight to prepare destructive leaps into f7 and g5. [%csl Gf3][%cal Gd2f3] }
+11. Ndf3 $1
+{ White activates the remaining knight, threatening destructive leaps toward the enemy king. [%csl Gf3][%cal Gf3g5,Gf3e5] }
+*
+
+
+
+[Event "Introduction & Blackburne Attack - Exercise 03"]
+[Site "Breslau GER"]
+[Date "1889.??.??"]
+[Round "0.05"]
+[White "White to move"]
+[Black "Exercise 03"]
+[Result "*"]
+[FEN "r2qr3/pb1nbpkp/1p2p1pN/1Bpp4/3P1B2/2P1PP1Q/PP4PP/R3K2R w KQ - 4 18"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Exercises"]
+[Topic "Tactical Destruction on f7"]
+
+{ CHECKPOINT EXERCISE 0-3
+Position given as a starting diagram.
+
+White to move and shatter Black's kingside shelter.
+
+Task: Calculate the crushing tactical breakthrough on f7. [%csl Rf7][%cal Gh6f7] }
+18. Nxf7 $3
+{ The knight sacrifice shatters Black's king barrier, winning decisively as accepting leads to a forced mating net. [%csl Gf7][%cal Gh6f7] }
+*
+
+
+
+[Event "Introduction & Blackburne Attack - Exercise 04"]
+[Site "Breslau GER"]
+[Date "1889.??.??"]
+[Round "0.06"]
+[White "White to move"]
+[Black "Exercise 04"]
+[Result "*"]
+[FEN "4rn2/2r4k/p3qBpp/1p2P3/5PP1/3R3Q/1P5P/3R2K1 w - - 0 42"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Exercises"]
+[Topic "The Decisive Queen Deflection Sacrifice"]
+
+{ CHECKPOINT EXERCISE 0-4
+Position given as a starting diagram.
+
+White to move and finish the game.
+
+Task: Deliver the decisive queen sacrifice forcing immediate checkmate. [%csl Rh6][%cal Gh3h6] }
+42. Qxh6+ $3
+{ The queen sacrifice forces immediate resignation, since capturing the queen allows checkmate next move by the rook. [%csl Gh6][%cal Gh3h6] }
+*
+
+
+
+[Event "Introduction & Blackburne Attack - Practice 01"]
+[Site "https://lichess.org/training/00EdH"]
+[Date "2026.10.11"]
+[Round "0.51"]
+[White "Black to move"]
+[Black "Puzzle #00EdH"]
+[Result "*"]
+[FEN "r4rk1/pb3ppp/1p2p3/3q4/3N4/2P4P/PPQ2PP1/R4RK1 b - - 2 18"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Practice"]
+[PuzzleId "00EdH"]
+[PuzzleRating "633"]
+[Difficulty "★"]
+[Themes "mate middlegame kingsideAttack oneMove mateIn1"]
+
+{ PRACTICE EXERCISE #01
+Position given as a starting diagram.
+
+Black to move and win.
+
+Puzzle ID: 00EdH
+Difficulty Rating: 633 (★)
+Themes: mate middlegame kingsideAttack oneMove mateIn1
+Objective: Find the forced tactical sequence! [%csl Gd5,Gg2,Rg1][%cal Gd5g2] }
+18... Qxg2# { Checkmate! The king has no escape. [%csl Gg2,Rg2][%cal Gd5g2] } *
+
+
+
+[Event "Introduction & Blackburne Attack - Practice 02"]
+[Site "https://lichess.org/training/005Ep"]
+[Date "2026.10.11"]
+[Round "0.52"]
+[White "White to move"]
+[Black "Puzzle #005Ep"]
+[Result "*"]
+[FEN "5kr1/ppR3p1/3R3p/1n6/1r6/8/1P3PPP/2K5 w - - 5 32"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Practice"]
+[PuzzleId "005Ep"]
+[PuzzleRating "752"]
+[Difficulty "★"]
+[Themes "mate endgame mateIn1 oneMove"]
+
+{ PRACTICE EXERCISE #02
+Position given as a starting diagram.
+
+White to move and win.
+
+Puzzle ID: 005Ep
+Difficulty Rating: 752 (★)
+Themes: mate endgame mateIn1 oneMove
+Objective: Find the forced tactical sequence! [%csl Gd6,Gd8,Rf8][%cal Gd6d8] }
+32. Rd8# { Checkmate! The king has no escape. [%csl Gd8,Rd8][%cal Gd6d8] } *
+
+
+
+[Event "Introduction & Blackburne Attack - Practice 03"]
+[Site "https://lichess.org/training/00B2k"]
+[Date "2026.10.11"]
+[Round "0.53"]
+[White "Black to move"]
+[Black "Puzzle #00B2k"]
+[Result "*"]
+[FEN "r4rk1/pbp3pp/1p1pp3/6B1/2PPp2q/3BP2P/PP3P2/R2QK1R1 b Q - 0 16"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Practice"]
+[PuzzleId "00B2k"]
+[PuzzleRating "828"]
+[Difficulty "★"]
+[Themes "mate middlegame oneMove attackingF2F7 mateIn1"]
+
+{ PRACTICE EXERCISE #03
+Position given as a starting diagram.
+
+Black to move and win.
+
+Puzzle ID: 00B2k
+Difficulty Rating: 828 (★)
+Themes: mate middlegame oneMove attackingF2F7 mateIn1
+Objective: Find the forced tactical sequence! [%csl Gh4,Gf2,Re1][%cal Gh4f2] }
+16... Qxf2# { Checkmate! The king has no escape. [%csl Gf2,Rf2][%cal Gh4f2] } *
+
+
+
+[Event "Introduction & Blackburne Attack - Practice 04"]
+[Site "https://lichess.org/training/002p5"]
+[Date "2026.10.11"]
+[Round "0.54"]
+[White "White to move"]
+[Black "Puzzle #002p5"]
+[Result "*"]
+[FEN "r1bqr1k1/pp1nbpp1/2p5/3n2P1/2BP4/P7/1PQNNPP1/R3K2R w KQ - 1 14"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Practice"]
+[PuzzleId "002p5"]
+[PuzzleRating "908"]
+[Difficulty "★"]
+[Themes "mate middlegame kingsideAttack mateIn2 short"]
+
+{ PRACTICE EXERCISE #04
+Position given as a starting diagram.
+
+White to move and win.
+
+Puzzle ID: 002p5
+Difficulty Rating: 908 (★)
+Themes: mate middlegame kingsideAttack mateIn2 short
+Objective: Find the forced tactical sequence! [%csl Gc2,Gh7,Rg8][%cal Gc2h7] }
+14. Qh7+ { Forcing check! [%csl Gh7][%cal Gc2h7] } 14... Kf8
+{ [%csl Gf8][%cal Gg8f8] } 15. Qh8#
+{ Checkmate! The king has no escape. [%csl Gh8,Rh8][%cal Gh7h8] } *
+
+
+
+[Event "Introduction & Blackburne Attack - Practice 05"]
+[Site "https://lichess.org/training/001om"]
+[Date "2026.10.11"]
+[Round "0.55"]
+[White "Black to move"]
+[Black "Puzzle #001om"]
+[Result "*"]
+[FEN "5r1k/pp4pp/5p2/1BbQp1r1/7K/7P/1PP3P1/3R3R b - - 3 26"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Practice"]
+[PuzzleId "001om"]
+[PuzzleRating "1018"]
+[Difficulty "★"]
+[Themes "mate middlegame morphysMate mateIn2 short"]
+
+{ PRACTICE EXERCISE #05
+Position given as a starting diagram.
+
+Black to move and win.
+
+Puzzle ID: 001om
+Difficulty Rating: 1018 (★)
+Themes: mate middlegame morphysMate mateIn2 short
+Objective: Find the forced tactical sequence! [%csl Gc5,Gf2,Rh4][%cal Gc5f2] }
+26... Bf2+ { Forcing check! [%csl Gf2][%cal Gc5f2] } 27. g3
+{ [%csl Gg3][%cal Gg2g3] } 27... Bxg3#
+{ Checkmate! The king has no escape. [%csl Gg3,Rg3][%cal Gf2g3] } *
+
+
+
+[Event "Introduction & Blackburne Attack - Practice 06"]
+[Site "https://lichess.org/training/00euQ"]
+[Date "2026.10.11"]
+[Round "0.56"]
+[White "Black to move"]
+[Black "Puzzle #00euQ"]
+[Result "*"]
+[FEN "r1b1k1nr/pppp1ppp/5q2/2b1N3/4P3/2N5/PPPP2PP/R1BQKB1R b KQkq - 0 6"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Practice"]
+[PuzzleId "00euQ"]
+[PuzzleRating "1087"]
+[Difficulty "★"]
+[Themes "mate opening mateIn1 oneMove"]
+
+{ PRACTICE EXERCISE #06
+Position given as a starting diagram.
+
+Black to move and win.
+
+Puzzle ID: 00euQ
+Difficulty Rating: 1087 (★)
+Themes: mate opening mateIn1 oneMove
+Objective: Find the forced tactical sequence! [%csl Gf6,Gf2,Re1][%cal Gf6f2] }
+6... Qf2# { Checkmate! The king has no escape. [%csl Gf2,Rf2][%cal Gf6f2] } *
+
+
+
+[Event "Introduction & Blackburne Attack - Practice 07"]
+[Site "https://lichess.org/training/00Hxb"]
+[Date "2026.10.11"]
+[Round "0.57"]
+[White "White to move"]
+[Black "Puzzle #00Hxb"]
+[Result "*"]
+[FEN "1rb2k2/p4ppp/2B5/2pr1NP1/2P5/P7/7P/4R1K1 w - - 0 28"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Practice"]
+[PuzzleId "00Hxb"]
+[PuzzleRating "1125"]
+[Difficulty "★★"]
+[Themes "mate endgame operaMate oneMove mateIn1"]
+
+{ PRACTICE EXERCISE #07
+Position given as a starting diagram.
+
+White to move and win.
+
+Puzzle ID: 00Hxb
+Difficulty Rating: 1125 (★★)
+Themes: mate endgame operaMate oneMove mateIn1
+Objective: Find the forced tactical sequence! [%csl Ge1,Ge8,Rf8][%cal Ge1e8] }
+28. Re8# { Checkmate! The king has no escape. [%csl Ge8,Re8][%cal Ge1e8] } *
+
+
+
+[Event "Introduction & Blackburne Attack - Practice 08"]
+[Site "https://lichess.org/training/00QZ3"]
+[Date "2026.10.11"]
+[Round "0.58"]
+[White "White to move"]
+[Black "Puzzle #00QZ3"]
+[Result "*"]
+[FEN "r1bq1k1r/ppppn1pp/2n5/b5N1/4P3/B1P5/P4PPP/RN1QK2R w KQ - 2 10"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Practice"]
+[PuzzleId "00QZ3"]
+[PuzzleRating "1232"]
+[Difficulty "★★"]
+[Themes "mate short mateIn2 opening"]
+
+{ PRACTICE EXERCISE #08
+Position given as a starting diagram.
+
+White to move and win.
+
+Puzzle ID: 00QZ3
+Difficulty Rating: 1232 (★★)
+Themes: mate short mateIn2 opening
+Objective: Find the forced tactical sequence! [%csl Gd1,Gf3,Rf8][%cal Gd1f3] }
+10. Qf3+ { Forcing check! [%csl Gf3][%cal Gd1f3] } 10... Ke8
+{ [%csl Ge8][%cal Gf8e8] } 11. Qf7#
+{ Checkmate! The king has no escape. [%csl Gf7,Rf7][%cal Gf3f7] } *
+
+
+
+[Event "Introduction & Blackburne Attack - Practice 09"]
+[Site "https://lichess.org/training/00wPZ"]
+[Date "2026.10.11"]
+[Round "0.59"]
+[White "Black to move"]
+[Black "Puzzle #00wPZ"]
+[Result "*"]
+[FEN "r1b2rk1/ppp2ppp/8/1B1p4/3bn3/5N2/PPP2qPP/RNBQR2K b - - 1 12"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Practice"]
+[PuzzleId "00wPZ"]
+[PuzzleRating "1412"]
+[Difficulty "★★"]
+[Themes "mate kingsideAttack mateIn2 short opening sacrifice smotheredMate"]
+
+{ PRACTICE EXERCISE #09
+Position given as a starting diagram.
+
+Black to move and win.
+
+Puzzle ID: 00wPZ
+Difficulty Rating: 1412 (★★)
+Themes: mate kingsideAttack mateIn2 short opening sacrifice smotheredMate
+Objective: Find the forced tactical sequence! [%csl Gf2,Gg1,Rh1][%cal Gf2g1] }
+12... Qg1+ { Forcing check! [%csl Gg1][%cal Gf2g1] } 13. Nxg1
+{ [%csl Gg1][%cal Gf3g1] } 13... Nf2#
+{ Checkmate! The king has no escape. [%csl Gf2,Rf2][%cal Ge4f2] } *
+
+
+
+[Event "Introduction & Blackburne Attack - Practice 10"]
+[Site "https://lichess.org/training/01YV3"]
+[Date "2026.10.11"]
+[Round "0.60"]
+[White "White to move"]
+[Black "Puzzle #01YV3"]
+[Result "*"]
+[FEN "1r4k1/p3R2p/3p2pQ/3q4/3b4/3p4/PP3rPP/1RB4K w - - 0 23"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Practice"]
+[PuzzleId "01YV3"]
+[PuzzleRating "1529"]
+[Difficulty "★★"]
+[Themes "mate middlegame mateIn3 long triangleMate"]
+
+{ PRACTICE EXERCISE #10
+Position given as a starting diagram.
+
+White to move and win.
+
+Puzzle ID: 01YV3
+Difficulty Rating: 1529 (★★)
+Themes: mate middlegame mateIn3 long triangleMate
+Objective: Find the forced tactical sequence! [%csl Gh6,Gh7,Rg8][%cal Gh6h7] }
+23. Qxh7+ { Forcing check! [%csl Gh7][%cal Gh6h7] } 23... Kf8
+{ [%csl Gf8][%cal Gg8f8] } 24. Bh6+ { Forcing check! [%csl Gh6][%cal Gc1h6] }
+24... Bg7 { [%csl Gg7][%cal Gd4g7] } 25. Qxg7#
+{ Checkmate! The king has no escape. [%csl Gg7,Rg7][%cal Gh7g7] } *
+
+
+
+[Event "Introduction & Blackburne Attack - Practice 11"]
+[Site "https://lichess.org/training/01XlK"]
+[Date "2026.10.11"]
+[Round "0.61"]
+[White "White to move"]
+[Black "Puzzle #01XlK"]
+[Result "*"]
+[FEN "r3qr2/2pn3k/p2p1P1b/1p4pp/3PN3/P2Q4/1PP2P2/2K4R w - - 1 23"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Practice"]
+[PuzzleId "01XlK"]
+[PuzzleRating "1663"]
+[Difficulty "★★"]
+[Themes "mate middlegame doubleCheck mateIn2 short discoveredCheck"]
+
+{ PRACTICE EXERCISE #11
+Position given as a starting diagram.
+
+White to move and win.
+
+Puzzle ID: 01XlK
+Difficulty Rating: 1663 (★★)
+Themes: mate middlegame doubleCheck mateIn2 short discoveredCheck
+Objective: Find the forced tactical sequence! [%csl Ge4,Gg5,Rh7][%cal Ge4g5] }
+23. Nxg5+ { Forcing check! [%csl Gg5][%cal Ge4g5] } 23... Kh8
+{ [%csl Gh8][%cal Gh7h8] } 24. Qh7#
+{ Checkmate! The king has no escape. [%csl Gh7,Rh7][%cal Gd3h7] } *
+
+
+
+[Event "Introduction & Blackburne Attack - Practice 12"]
+[Site "https://lichess.org/training/003IX"]
+[Date "2026.10.11"]
+[Round "0.62"]
+[White "Black to move"]
+[Black "Puzzle #003IX"]
+[Result "*"]
+[FEN "8/3pk3/R7/1R2PK1p/2PPn1r1/8/8/8 b - - 0 43"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Practice"]
+[PuzzleId "003IX"]
+[PuzzleRating "1693"]
+[Difficulty "★★"]
+[Themes "mate endgame mateIn1 oneMove"]
+
+{ PRACTICE EXERCISE #12
+Position given as a starting diagram.
+
+Black to move and win.
+
+Puzzle ID: 003IX
+Difficulty Rating: 1693 (★★)
+Themes: mate endgame mateIn1 oneMove
+Objective: Find the forced tactical sequence! [%csl Ge4,Gg3,Rf5][%cal Ge4g3] }
+43... Ng3# { Checkmate! The king has no escape. [%csl Gg3,Rg3][%cal Ge4g3] } *
+
+
+
+[Event "Introduction & Blackburne Attack - Practice 13"]
+[Site "https://lichess.org/training/01Sr1"]
+[Date "2026.10.11"]
+[Round "0.63"]
+[White "Black to move"]
+[Black "Puzzle #01Sr1"]
+[Result "*"]
+[FEN "1r4k1/Q5pp/4p3/1BR2p2/3q4/B3nP1P/P5P1/6K1 b - - 1 35"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Practice"]
+[PuzzleId "01Sr1"]
+[PuzzleRating "1762"]
+[Difficulty "★★★"]
+[Themes "mate middlegame discoveredAttack mateIn3 discoveredCheck long"]
+
+{ PRACTICE EXERCISE #13
+Position given as a starting diagram.
+
+Black to move and win.
+
+Puzzle ID: 01Sr1
+Difficulty Rating: 1762 (★★★)
+Themes: mate middlegame discoveredAttack mateIn3 discoveredCheck long
+Objective: Find the forced tactical sequence! [%csl Ge3,Gg4,Rg1][%cal Ge3g4] }
+35... Ng4+ { Forcing check! [%csl Gg4][%cal Ge3g4] } 36. Kh1
+{ [%csl Gh1][%cal Gg1h1] } 36... Qd1+ { Forcing check! [%csl Gd1][%cal Gd4d1] }
+37. Bf1 { [%csl Gf1][%cal Gb5f1] } 37... Qxf1#
+{ Checkmate! The king has no escape. [%csl Gf1,Rf1][%cal Gd1f1] } *
+
+
+
+[Event "Introduction & Blackburne Attack - Practice 14"]
+[Site "https://lichess.org/training/00eae"]
+[Date "2026.10.11"]
+[Round "0.64"]
+[White "White to move"]
+[Black "Puzzle #00eae"]
+[Result "*"]
+[FEN "2r3kr/1pq3p1/p1n1p1P1/3p1pb1/3P3p/P3Q3/1PP1N3/1K4RR w - - 0 27"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Practice"]
+[PuzzleId "00eae"]
+[PuzzleRating "1837"]
+[Difficulty "★★★"]
+[Themes "middlegame intermezzo kingsideAttack crushing master short"]
+
+{ PRACTICE EXERCISE #14
+Position given as a starting diagram.
+
+White to move and win.
+
+Puzzle ID: 00eae
+Difficulty Rating: 1837 (★★★)
+Themes: middlegame intermezzo kingsideAttack crushing master short
+Objective: Find the forced tactical sequence! [%csl Ge3,Ge6][%cal Ge3e6] }
+27. Qxe6+ { Forcing check! [%csl Ge6][%cal Ge3e6] } 27... Kf8
+{ [%csl Gf8][%cal Gg8f8] } 28. Rxg5
+{ Winning material and securing a winning position. [%csl Gg5][%cal Gg1g5] } *
+
+
+
+[Event "Introduction & Blackburne Attack - Practice 15"]
+[Site "https://lichess.org/training/01s0p"]
+[Date "2026.10.11"]
+[Round "0.65"]
+[White "White to move"]
+[Black "Puzzle #01s0p"]
+[Result "*"]
+[FEN "r4rk1/pp6/2p1p1pQ/3pP2n/3P1q2/2PB1p2/PP5R/7K w - - 0 24"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Practice"]
+[PuzzleId "01s0p"]
+[PuzzleRating "1951"]
+[Difficulty "★★★"]
+[Themes "mate fork middlegame attraction exposedKing mateIn3 sacrifice long"]
+
+{ PRACTICE EXERCISE #15
+Position given as a starting diagram.
+
+White to move and win.
+
+Puzzle ID: 01s0p
+Difficulty Rating: 1951 (★★★)
+Themes: mate fork middlegame attraction exposedKing mateIn3 sacrifice long
+Objective: Find the forced tactical sequence! [%csl Gh6,Gg6,Rg8,Rd3,Rh5][%cal Gh6g6,Rg6d3,Rg6h5] }
+24. Qxg6+ { Forcing check! [%csl Gg6][%cal Gh6g6] } 24... Ng7
+{ [%csl Gg7][%cal Gh5g7] } 25. Rh8+ { Forcing check! [%csl Gh8][%cal Gh2h8] }
+25... Kxh8 { [%csl Gh8][%cal Gg8h8] } 26. Qh7#
+{ Checkmate! The king has no escape. [%csl Gh7,Rh7][%cal Gg6h7] } *
+
+
+
+[Event "Introduction & Blackburne Attack - Practice 16"]
+[Site "https://lichess.org/training/016vg"]
+[Date "2026.10.11"]
+[Round "0.66"]
+[White "Black to move"]
+[Black "Puzzle #016vg"]
+[Result "*"]
+[FEN "4r1k1/2R3p1/p3r2p/1p2P3/1q6/1P4P1/P3Q2P/4R1K1 b - - 0 31"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Practice"]
+[PuzzleId "016vg"]
+[PuzzleRating "1967"]
+[Difficulty "★★★"]
+[Themes "endgame fork attraction crushing veryLong"]
+
+{ PRACTICE EXERCISE #16
+Position given as a starting diagram.
+
+Black to move and win.
+
+Puzzle ID: 016vg
+Difficulty Rating: 1967 (★★★)
+Themes: endgame fork attraction crushing veryLong
+Objective: Find the forced tactical sequence! [%csl Ge6,Ge5,Re2,Rb5][%cal Ge6e5,Re5e2,Re5b5] }
+31... Rxe5 { [%csl Ge5][%cal Ge6e5] } 32. Qxe5 { [%csl Ge5][%cal Ge2e5] } 32...
+Rxe5 { [%csl Ge5][%cal Ge8e5] } 33. Rxe5 { [%csl Ge5][%cal Ge1e5] } 33... Qd4+
+{ Forcing check! [%csl Gd4][%cal Gb4d4] } 34. Kf1 { [%csl Gf1][%cal Gg1f1] }
+34... Qxe5
+{ Winning material and securing a winning position. [%csl Ge5][%cal Gd4e5] } *
+
+
+
+[Event "Introduction & Blackburne Attack - Practice 17"]
+[Site "https://lichess.org/training/02yr2"]
+[Date "2026.10.11"]
+[Round "0.67"]
+[White "White to move"]
+[Black "Puzzle #02yr2"]
+[Result "*"]
+[FEN "7r/5pk1/p5p1/1p6/5NQ1/3R1P2/2q5/5K2 w - - 9 40"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Practice"]
+[PuzzleId "02yr2"]
+[PuzzleRating "2115"]
+[Difficulty "★★★"]
+[Themes "sacrifice crushing long endgame"]
+
+{ PRACTICE EXERCISE #17
+Position given as a starting diagram.
+
+White to move and win.
+
+Puzzle ID: 02yr2
+Difficulty Rating: 2115 (★★★)
+Themes: sacrifice crushing long endgame
+Objective: Find the forced tactical sequence! [%csl Gf4,Ge6][%cal Gf4e6] }
+40. Ne6+ { Forcing check! [%csl Ge6][%cal Gf4e6] } 40... fxe6
+{ [%csl Ge6][%cal Gf7e6] } 41. Rd7+ { Forcing check! [%csl Gd7][%cal Gd3d7] }
+41... Kf6 { [%csl Gf6][%cal Gg7f6] } 42. Qd4+
+{ Decisive check winning overwhelming material! [%csl Gd4][%cal Gg4d4] } *
+
+
+
+[Event "Introduction & Blackburne Attack - Practice 18"]
+[Site "https://lichess.org/training/02SdK"]
+[Date "2026.10.11"]
+[Round "0.68"]
+[White "White to move"]
+[Black "Puzzle #02SdK"]
+[Result "*"]
+[FEN "8/8/BPk3p1/6Pp/p3p1pK/Pb2P3/5P2/8 w - - 3 60"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Practice"]
+[PuzzleId "02SdK"]
+[PuzzleRating "2207"]
+[Difficulty "★★★"]
+[Themes "endgame advancedPawn crushing master short sacrifice bishopEndgame"]
+
+{ PRACTICE EXERCISE #18
+Position given as a starting diagram.
+
+White to move and win.
+
+Puzzle ID: 02SdK
+Difficulty Rating: 2207 (★★★)
+Themes: endgame advancedPawn crushing master short sacrifice bishopEndgame
+Objective: Find the forced tactical sequence! [%csl Ga6,Gb5][%cal Ga6b5] }
+60. Bb5+ { Forcing check! [%csl Gb5][%cal Ga6b5] } 60... Kxb5
+{ [%csl Gb5][%cal Gc6b5] } 61. b7
+{ Winning material and securing a winning position. [%csl Gb7][%cal Gb6b7] } *
+
+
+
+[Event "Introduction & Blackburne Attack - Practice 19"]
+[Site "https://lichess.org/training/00dt1"]
+[Date "2026.10.11"]
+[Round "0.69"]
+[White "Black to move"]
+[Black "Puzzle #00dt1"]
+[Result "*"]
+[FEN "Q7/8/3B4/2p5/1rkn4/K7/8/8 b - - 2 54"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Practice"]
+[PuzzleId "00dt1"]
+[PuzzleRating "2226"]
+[Difficulty "★★★"]
+[Themes "mate endgame fork exposedKing arabianMate mateIn3 master long"]
+
+{ PRACTICE EXERCISE #19
+Position given as a starting diagram.
+
+Black to move and win.
+
+Puzzle ID: 00dt1
+Difficulty Rating: 2226 (★★★)
+Themes: mate endgame fork exposedKing arabianMate mateIn3 master long
+Objective: Find the forced tactical sequence! [%csl Gd4,Gb5,Ra3,Rd6][%cal Gd4b5,Rb5d6] }
+54... Nb5+ { Forcing check! [%csl Gb5][%cal Gd4b5] } 55. Ka2
+{ [%csl Ga2][%cal Ga3a2] } 55... Nc3+ { Forcing check! [%csl Gc3][%cal Gb5c3] }
+56. Ka1 { [%csl Ga1][%cal Ga2a1] } 56... Rb1#
+{ Checkmate! The king has no escape. [%csl Gb1,Rb1][%cal Gb4b1] } *
+
+
+
+[Event "Introduction & Blackburne Attack - Practice 20"]
+[Site "https://lichess.org/training/02cM5"]
+[Date "2026.10.11"]
+[Round "0.70"]
+[White "Black to move"]
+[Black "Puzzle #02cM5"]
+[Result "*"]
+[FEN "r1bq2k1/3p1N2/p1p1pbn1/2p2p2/4PP1Q/2NP4/PPP4P/R1B2RK1 b - - 0 15"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Practice"]
+[PuzzleId "02cM5"]
+[PuzzleRating "2318"]
+[Difficulty "★★★"]
+[Themes "crushing middlegame long kingsideAttack"]
+
+{ PRACTICE EXERCISE #20
+Position given as a starting diagram.
+
+Black to move and win.
+
+Puzzle ID: 02cM5
+Difficulty Rating: 2318 (★★★)
+Themes: crushing middlegame long kingsideAttack
+Objective: Find the forced tactical sequence! [%csl Gf6,Gd4][%cal Gf6d4] }
+15... Bd4+ { Forcing check! [%csl Gd4][%cal Gf6d4] } 16. Qf2
+{ [%csl Gf2][%cal Gh4f2] } 16... Bxf2+
+{ Forcing check! [%csl Gf2][%cal Gd4f2] } 17. Rxf2 { [%csl Gf2][%cal Gf1f2] }
+17... Kxf7
+{ Winning material and securing a winning position. [%csl Gf7][%cal Gg8f7] } *
+
+
+
+[Event "Introduction & Blackburne Attack - Practice 21"]
+[Site "https://lichess.org/training/01y0W"]
+[Date "2026.10.11"]
+[Round "0.71"]
+[White "Black to move"]
+[Black "Puzzle #01y0W"]
+[Result "*"]
+[FEN "1k3q1r/1p3P2/p1p1Q3/3pb3/4p3/8/PP4PP/1R3R1K b - - 2 28"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Practice"]
+[PuzzleId "01y0W"]
+[PuzzleRating "2418"]
+[Difficulty "★★★"]
+[Themes "endgame attraction crushing sacrifice long"]
+
+{ PRACTICE EXERCISE #21
+Position given as a starting diagram.
+
+Black to move and win.
+
+Puzzle ID: 01y0W
+Difficulty Rating: 2418 (★★★)
+Themes: endgame attraction crushing sacrifice long
+Objective: Find the forced tactical sequence! [%csl Gh8,Gh2][%cal Gh8h2] }
+28... Rxh2+ { Forcing check! [%csl Gh2][%cal Gh8h2] } 29. Kg1
+{ [%csl Gg1][%cal Gh1g1] } 29... Rxg2+
+{ Forcing check! [%csl Gg2][%cal Gh2g2] } 30. Kxg2 { [%csl Gg2][%cal Gg1g2] }
+30... Qg7+
+{ Decisive check winning overwhelming material! [%csl Gg7][%cal Gf8g7] } *
+
+
+
+[Event "Introduction & Blackburne Attack - Practice 22"]
+[Site "https://lichess.org/training/03BKg"]
+[Date "2026.10.11"]
+[Round "0.72"]
+[White "White to move"]
+[Black "Puzzle #03BKg"]
+[Result "*"]
+[FEN "1rbq1k1r/p1p1n1pp/3bPpn1/3N4/3P4/2P2Q2/PP3PPP/R1B1R1K1 w - - 3 19"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Practice"]
+[PuzzleId "03BKg"]
+[PuzzleRating "2476"]
+[Difficulty "★★★"]
+[Themes "mate intermezzo mateIn3 opening sacrifice long"]
+
+{ PRACTICE EXERCISE #22
+Position given as a starting diagram.
+
+White to move and win.
+
+Puzzle ID: 03BKg
+Difficulty Rating: 2476 (★★★)
+Themes: mate intermezzo mateIn3 opening sacrifice long
+Objective: Find the forced tactical sequence! [%csl Gf3,Gf6,Rf8][%cal Gf3f6] }
+19. Qxf6+ { Forcing check! [%csl Gf6][%cal Gf3f6] } 19... gxf6
+{ [%csl Gf6][%cal Gg7f6] } 20. Bh6+ { Forcing check! [%csl Gh6][%cal Gc1h6] }
+20... Kg8 { [%csl Gg8][%cal Gf8g8] } 21. Nxf6#
+{ Checkmate! The king has no escape. [%csl Gf6,Rf6][%cal Gd5f6] } *
+
+
+
+[Event "Introduction & Blackburne Attack - Practice 23"]
+[Site "https://lichess.org/training/02I9S"]
+[Date "2026.10.11"]
+[Round "0.73"]
+[White "White to move"]
+[Black "Puzzle #02I9S"]
+[Result "*"]
+[FEN "1r3rk1/3b1pp1/p1p2b1p/P1Pq4/1P1Np3/2Q1P1R1/1B3P1P/4K1R1 w - - 6 26"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Practice"]
+[PuzzleId "02I9S"]
+[PuzzleRating "2511"]
+[Difficulty "★★★"]
+[Themes "middlegame deflection kingsideAttack crushing veryLong sacrifice"]
+
+{ PRACTICE EXERCISE #23
+Position given as a starting diagram.
+
+White to move and win.
+
+Puzzle ID: 02I9S
+Difficulty Rating: 2511 (★★★)
+Themes: middlegame deflection kingsideAttack crushing veryLong sacrifice
+Objective: Find the forced tactical sequence! [%csl Gg3,Gg7][%cal Gg3g7] }
+26. Rxg7+ { Forcing check! [%csl Gg7][%cal Gg3g7] } 26... Kh8
+{ [%csl Gh8][%cal Gg8h8] } 27. Nf5 { [%csl Gf5][%cal Gd4f5] } 27... Bxc3+
+{ Forcing check! [%csl Gc3][%cal Gf6c3] } 28. Bxc3 { [%csl Gc3][%cal Gb2c3] }
+28... f6 { [%csl Gf6][%cal Gf7f6] } 29. R7g6 { [%csl Gg6][%cal Gg7g6] } 29...
+Qxf5 { [%csl Gf5][%cal Gd5f5] } 30. Rxh6+
+{ Forcing check! [%csl Gh6][%cal Gg6h6] } 30... Qh7 { [%csl Gh7][%cal Gf5h7] }
+31. Rxf6 { [%csl Gf6][%cal Gh6f6] } 31... Rxf6 { [%csl Gf6][%cal Gf8f6] } 32.
+Bxf6+ { Decisive check winning overwhelming material! [%csl Gf6][%cal Gc3f6] }
+*
+
+
+
+[Event "Introduction & Blackburne Attack - Practice 24"]
+[Site "https://lichess.org/training/01BBu"]
+[Date "2026.10.11"]
+[Round "0.74"]
+[White "Black to move"]
+[Black "Puzzle #01BBu"]
+[Result "*"]
+[FEN "2r5/7R/2P2p2/1P3P2/7k/6pp/1K6/8 b - - 3 48"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Practice"]
+[PuzzleId "01BBu"]
+[PuzzleRating "2603"]
+[Difficulty "★★★"]
+[Themes "endgame rookEndgame advancedPawn promotion crushing veryLong sacrifice"]
+
+{ PRACTICE EXERCISE #24
+Position given as a starting diagram.
+
+Black to move and win.
+
+Puzzle ID: 01BBu
+Difficulty Rating: 2603 (★★★)
+Themes: endgame rookEndgame advancedPawn promotion crushing veryLong sacrifice
+Objective: Find the forced tactical sequence! [%csl Gh4,Gg4][%cal Gh4g4] }
+48... Kg4 { [%csl Gg4][%cal Gh4g4] } 49. c7 { [%csl Gc7][%cal Gc6c7] } 49...
+Rxc7 { [%csl Gc7][%cal Gc8c7] } 50. Rxc7 { [%csl Gc7][%cal Gh7c7] } 50... h2
+{ [%csl Gh2][%cal Gh3h2] } 51. b6 { [%csl Gb6][%cal Gb5b6] } 51... h1=Q
+{ Winning material and securing a winning position. [%csl Gh1][%cal Gh2h1] } *
+
+
+
