@@ -477,206 +477,219 @@ def build_ch02_model_games():
 
 def build_ch02_book_exercises():
     """
-    Build all 8 in-book critical checkpoints for Chapter 2.
-    Starting from Move 1, fully playable, strictly verified.
+    Build all 8 in-book critical checkpoints for Chapter 2 from diagram FENs.
     """
     exercises = []
 
     # Exercise 2-1: Suetin - Hodgson (Move 9, Black to play: 9...Bh6!!)
+    fen1 = "rnb1kb1r/pp2pp1p/2p3p1/q3P3/3P4/2PB4/P1PQ2PP/R1B1K1NR b KQkq - 0 9"
     g1 = create_game(
         headers={
-            "Event": "Chapter 02: Book Exercise 01",
-            "Site": "London 1991",
+            "Event": "Austrian Attack: 5 e5 - Book Exercise 01",
+            "Site": "London",
             "Date": "1991.??.??",
             "Round": "2.10",
-            "White": "A. Suetin",
-            "Black": "J. Hodgson",
+            "White": "Black to move",
+            "Black": "A. Suetin - J. Hodgson",
             "Result": "*",
+            "FEN": fen1,
+            "SetUp": "1",
             "Annotator": "Chess Analysis",
-            "Chapter": "2",
             "Section": "Book Exercises",
-            "Topic": "Exercise 2-1: The Immortal Deflection 9...Bh6!!"
+            "Topic": "Exercise 2-1: The Immortal Deflection 9...Bh6!!",
+            "Points": "2 points"
         },
-        comment="EXERCISE 2-1 (Black to move):\nWhite has just recaptured on e5. Find Black's brilliant tactical deflection that wins the exchange. [%csl Gh6,Gc3][%cal Gf8h6]"
+        comment="""EXERCISE 2-1 (Black to move):
+Position given as a starting diagram.
+
+White has just recaptured on e5. Find Black's brilliant tactical deflection that wins the exchange. [%csl Gh6,Gc3][%cal Gf8h6]"""
     )
-    b1 = g1.board()
-    n1 = g1
-    for m in "e4 d6 d4 Nf6 Nc3 c6 f4 Qa5 e5 Ne4 Bd3 Nxc3 Qd2 g6 bxc3 dxe5 fxe5".split():
-        n1, _ = add_san_move(n1, b1, m)
-    n1, _ = add_san_move(n1, b1, "Bh6!!", "Deflecting the queen and winning the a1 rook!", nags=[3], csl=["Gh6", "Gc3"], cal=["f8h6"])
+    add_san_move(g1, g1.board(), "Bh6", "2 points! The immortal Greek Gift reversal! Black deflects the queen and wins the a1 rook.", nags=[3], csl=["Gh6", "Gc3"], cal=["f8h6"])
     exercises.append(g1)
 
     # Exercise 2-2: Finkel - Oratovsky (Move 20, Black to play: 20...Rg8!)
+    fen2 = "r4r2/p2kppQp/1pp3pB/6N1/2qP4/8/2P2KPP/4R3 b - - 3 20"
     g2 = create_game(
         headers={
-            "Event": "Chapter 02: Book Exercise 02",
-            "Site": "Israel 1994",
+            "Event": "Austrian Attack: 5 e5 - Book Exercise 02",
+            "Site": "Israel",
             "Date": "1994.??.??",
             "Round": "2.11",
-            "White": "A. Finkel",
-            "Black": "M. Oratovsky",
+            "White": "Black to move",
+            "Black": "A. Finkel - M. Oratovsky",
             "Result": "*",
+            "FEN": fen2,
+            "SetUp": "1",
             "Annotator": "Chess Analysis",
-            "Chapter": "2",
             "Section": "Book Exercises",
-            "Topic": "Exercise 2-2: Active King Defense (20...Rg8!)"
+            "Topic": "Exercise 2-2: Active King Defense (20...Rg8!)",
+            "Points": "2 points"
         },
-        comment="EXERCISE 2-2 (Black to move):\nWhite plays the rook to e1. What is Black's most efficient defensive coordination setup? [%csl Gg8,Ge8][%cal Gh8g8]"
+        comment="""EXERCISE 2-2 (Black to move):
+Position given as a starting diagram.
+
+White plays the rook to e1. What is Black's most efficient defensive coordination setup? [%csl Gg8,Ge8][%cal Gh8g8]"""
     )
-    b2 = g2.board()
-    n2 = g2
-    for m in "e4 d6 d4 Nf6 Nc3 c6 f4 Qa5 e5 Ne4 Bd3 Nxc3 Qd2 g6 bxc3 dxe5 fxe5 Bh6 Qxh6 Qxc3+ Ke2 Qxa1 Nf3 Qxa2 Qg7 Rf8 Bh6 Nd7 Ng5 b6 e6 Ba6 exd7+ Kxd7 Bxa6 Qxa6+ Kf2 Qc4 Re1".split():
-        n2, _ = add_san_move(n2, b2, m)
-    n2, _ = add_san_move(n2, b2, "Rg8!", "Using both rooks to coordinate against White's threats.", nags=[1], cal=["h8g8"])
+    add_san_move(g2, g2.board(), "Rg8", "2 points! Using both rooks to coordinate against White's threats and taking away the queen's attacking squares.", nags=[1], cal=["h8g8"])
     exercises.append(g2)
 
     # Exercise 2-3: Finkel - Oratovsky (Move 30, White to play: 30.c4!)
+    fen3 = "r3r3/3kpQ1p/1pp1NppB/p2q4/3P3P/2P1R3/6PK/8 w - - 5 30"
     g3 = create_game(
         headers={
-            "Event": "Chapter 02: Book Exercise 03",
-            "Site": "Israel 1994",
+            "Event": "Austrian Attack: 5 e5 - Book Exercise 03",
+            "Site": "Israel",
             "Date": "1994.??.??",
             "Round": "2.12",
-            "White": "A. Finkel",
-            "Black": "M. Oratovsky",
+            "White": "White to move",
+            "Black": "A. Finkel - M. Oratovsky",
             "Result": "*",
+            "FEN": fen3,
+            "SetUp": "1",
             "Annotator": "Chess Analysis",
-            "Chapter": "2",
             "Section": "Book Exercises",
-            "Topic": "Exercise 2-3: Breaking the Pin (30.c4!)"
+            "Topic": "Exercise 2-3: Breaking the Pin (30.c4!)",
+            "Points": "1 point"
         },
-        comment="EXERCISE 2-3 (White to move):\nBlack has pinned White's e6 knight with the centralization Qd5. Find the thematic pawn lever that breaks the pin. [%csl Gc4,Ge6][%cal Gc3c4]"
+        comment="""EXERCISE 2-3 (White to move):
+Position given as a starting diagram.
+
+Black has pinned White's e6 knight with the centralization Qd5. Find the thematic pawn lever that breaks the pin. [%csl Gc4,Ge6][%cal Gc3c4]"""
     )
-    b3 = g3.board()
-    n3 = g3
-    for m in "e4 d6 d4 Nf6 Nc3 c6 f4 Qa5 e5 Ne4 Bd3 Nxc3 Qd2 g6 bxc3 dxe5 fxe5 Bh6 Qxh6 Qxc3+ Ke2 Qxa1 Nf3 Qxa2 Qg7 Rf8 Bh6 Nd7 Ng5 b6 e6 Ba6 exd7+ Kxd7 Bxa6 Qxa6+ Kf2 Qc4 Re1 Rfe8 Kg1 f6 Ne6 Qb4 Re2 Qb5 Re1 Qa5 Re3 Qb4 h4 a5 c3 Qb1+ Kh2 Qf5 Qf7 Qd5".split():
-        n3, _ = add_san_move(n3, b3, m)
-    n3, _ = add_san_move(n3, b3, "c4!", "The pawn is immune due to Nc5+!", nags=[1], cal=["c3c4"])
+    add_san_move(g3, g3.board(), "c4", "1 point! The pawn is immune due to the tactical knight fork check!", nags=[1], cal=["c3c4"])
     exercises.append(g3)
 
     # Exercise 2-4: Finkel - Oratovsky (Move 33, White to play: 33.Nc5+!)
+    fen4 = "r3r3/3kpQ1p/1pp1Np2/p5p1/2PP1B1q/4R3/6P1/6K1 w - - 0 33"
     g4 = create_game(
         headers={
-            "Event": "Chapter 02: Book Exercise 04",
-            "Site": "Israel 1994",
+            "Event": "Austrian Attack: 5 e5 - Book Exercise 04",
+            "Site": "Israel",
             "Date": "1994.??.??",
             "Round": "2.13",
-            "White": "A. Finkel",
-            "Black": "M. Oratovsky",
+            "White": "White to move",
+            "Black": "A. Finkel - M. Oratovsky",
             "Result": "*",
+            "FEN": fen4,
+            "SetUp": "1",
             "Annotator": "Chess Analysis",
-            "Chapter": "2",
             "Section": "Book Exercises",
-            "Topic": "Exercise 2-4: The Combustible Knight Sacrifice (33.Nc5+!)"
+            "Topic": "Exercise 2-4: The Combustible Knight Sacrifice (33.Nc5+!)",
+            "Points": "2 points"
         },
-        comment="EXERCISE 2-4 (White to move):\nWhite to play and deliver a forced checkmate in 5 moves! [%csl Gc5,Ge6][%cal Ge6c5]"
+        comment="""EXERCISE 2-4 (White to move):
+Position given as a starting diagram.
+
+White to play and deliver a forced checkmate in 5 moves! [%csl Gc5,Ge6][%cal Ge6c5]"""
     )
-    b4 = g4.board()
-    n4 = g4
-    for m in "e4 d6 d4 Nf6 Nc3 c6 f4 Qa5 e5 Ne4 Bd3 Nxc3 Qd2 g6 bxc3 dxe5 fxe5 Bh6 Qxh6 Qxc3+ Ke2 Qxa1 Nf3 Qxa2 Qg7 Rf8 Bh6 Nd7 Ng5 b6 e6 Ba6 exd7+ Kxd7 Bxa6 Qxa6+ Kf2 Qc4 Re1 Rfe8 Kg1 f6 Ne6 Qb4 Re2 Qb5 Re1 Qa5 Re3 Qb4 h4 a5 c3 Qb1+ Kh2 Qf5 Qf7 Qd5 c4 Qh5 Bf4 Qxh4+ Kg1 g5".split():
-        n4, _ = add_san_move(n4, b4, m)
-    n4, _ = add_san_move(n4, b4, "Nc5+!", "Clearance sacrifice for the queen!", nags=[1], cal=["e6c5"])
+    add_san_move(g4, g4.board(), "Nc5+", "2 points! A devastating clearance sacrifice for the queen! White forces mate in all lines.", nags=[1], cal=["e6c5"])
     exercises.append(g4)
 
     # Exercise 2-5: Shaw - Miles (Move 10, Black to play: 10...Qb6!?)
+    fen5 = "rnb1kb1r/pp4pp/2p2p2/q2p4/3P1P2/2NB1Q2/PPPK2PP/R5NR b kq - 0 10"
     g5 = create_game(
         headers={
-            "Event": "Chapter 02: Book Exercise 05",
-            "Site": "Scarborough 2001",
+            "Event": "Austrian Attack: 5 e5 - Book Exercise 05",
+            "Site": "Scarborough",
             "Date": "2001.??.??",
             "Round": "2.14",
-            "White": "J. Shaw",
-            "Black": "Tony Miles",
+            "White": "Black to move",
+            "Black": "J. Shaw - Tony Miles",
             "Result": "*",
+            "FEN": fen5,
+            "SetUp": "1",
             "Annotator": "Chess Analysis",
-            "Chapter": "2",
             "Section": "Book Exercises",
-            "Topic": "Exercise 2-5: The Brazen Queen Raid (10...Qb6!?)"
+            "Topic": "Exercise 2-5: The Brazen Queen Raid (10...Qb6!?)",
+            "Points": "1 point"
         },
-        comment="EXERCISE 2-5 (Black to move):\nWhite has just recaptured with the king on d2. Find Black's shocking queen sortie creating simultaneous double threats against enemy weaknesses. [%csl Gb6,Gb2,Gd4][%cal Ga5b6]"
+        comment="""EXERCISE 2-5 (Black to move):
+Position given as a starting diagram.
+
+White has just recaptured with the king on d2. Find Black's shocking queen sortie creating simultaneous double threats against enemy weaknesses. [%csl Gb6,Gb2,Gd4][%cal Ga5b6]"""
     )
-    b5 = g5.board()
-    n5 = g5
-    for m in "e4 d6 d4 Nf6 Nc3 c6 f4 Qa5 e5 Ne4 Qf3 d5 Bd3 f5 exf6 exf6 Bd2 Nxd2 Kxd2".split():
-        n5, _ = add_san_move(n5, b5, m)
-    n5, _ = add_san_move(n5, b5, "Qb6!?", "Miles' infamous pawn raid!", nags=[2], cal=["a5b6"])
+    add_san_move(g5, g5.board(), "Qb6", "1 point! Miles' brazen queen sortie! Black exploits the exposed king and targets weaknesses on b2 and d4.", nags=[2], cal=["a5b6"])
     exercises.append(g5)
 
     # Exercise 2-6: Stearns - Altounian (Move 11, Black to play: 11...Nd2!)
+    fen6 = "rnb1k2r/pp4pp/4p3/q1bpPp2/4nP2/2NBBQ2/PPP1N1PP/R4RK1 b kq - 1 11"
     g6 = create_game(
         headers={
-            "Event": "Chapter 02: Book Exercise 06",
-            "Site": "San Francisco 2001",
+            "Event": "Austrian Attack: 5 e5 - Book Exercise 06",
+            "Site": "San Francisco",
             "Date": "2001.??.??",
             "Round": "2.15",
-            "White": "A. Stearns",
-            "Black": "L. Altounian",
+            "White": "Black to move",
+            "Black": "A. Stearns - L. Altounian",
             "Result": "*",
+            "FEN": fen6,
+            "SetUp": "1",
             "Annotator": "Chess Analysis",
-            "Chapter": "2",
             "Section": "Book Exercises",
-            "Topic": "Exercise 2-6: The Deadly Fork Trick (11...Nd2!)"
+            "Topic": "Exercise 2-6: The Deadly Fork Trick (11...Nd2!)",
+            "Points": "1 point"
         },
-        comment="EXERCISE 2-6 (Black to move):\nWhite has played the natural developing move Be3?. Spot the hidden tactic that wins decisive material. [%csl Gd2,Gf3,Gf1][%cal Ge4d2]"
+        comment="""EXERCISE 2-6 (Black to move):
+Position given as a starting diagram.
+
+White has developed the dark-squared bishop naturally. Spot the hidden tactic that wins decisive material. [%csl Gd2,Gf3,Gf1][%cal Ge4d2]"""
     )
-    b6 = g6.board()
-    n6 = g6
-    for m in "e4 d6 d4 Nf6 Nc3 c6 f4 Qa5 e5 Ne4 Qf3 f5 Bd3 d5 Nge2 e6 O-O c5 dxc5 Bxc5+ Be3".split():
-        n6, _ = add_san_move(n6, b6, m)
-    n6, _ = add_san_move(n6, b6, "Nd2!", "Forking queen and rook through the discovery!", nags=[1], cal=["e4d2"])
+    add_san_move(g6, g6.board(), "Nd2", "1 point! The decisive fork! Black uncovers an attack on White's bishop while hitting queen and rook.", nags=[1], cal=["e4d2"])
     exercises.append(g6)
 
     # Exercise 2-7: Stearns - Altounian (Move 15, Black to play: 15...Nxe5!)
+    fen7 = "r3k2r/pp1b2pp/2n1p3/qBBpPp2/5P2/P1N2R2/1PP1N1PP/R5K1 b kq - 0 15"
     g7 = create_game(
         headers={
-            "Event": "Chapter 02: Book Exercise 07",
-            "Site": "San Francisco 2001",
+            "Event": "Austrian Attack: 5 e5 - Book Exercise 07",
+            "Site": "San Francisco",
             "Date": "2001.??.??",
             "Round": "2.16",
-            "White": "A. Stearns",
-            "Black": "L. Altounian",
+            "White": "Black to move",
+            "Black": "A. Stearns - L. Altounian",
             "Result": "*",
+            "FEN": fen7,
+            "SetUp": "1",
             "Annotator": "Chess Analysis",
-            "Chapter": "2",
             "Section": "Book Exercises",
-            "Topic": "Exercise 2-7: Central Demolition (15...Nxe5!)"
+            "Topic": "Exercise 2-7: Central Demolition (15...Nxe5!)",
+            "Points": "1 point"
         },
-        comment="EXERCISE 2-7 (Black to move):\nWhite plays a3 to question the bishop. How does Black shatter White's position immediately? [%csl Ge5,Gb5][%cal Gc6e5]"
+        comment="""EXERCISE 2-7 (Black to move):
+Position given as a starting diagram.
+
+White plays a3 to question the bishop. How does Black shatter White's position immediately? [%csl Ge5,Gb5][%cal Gc6e5]"""
     )
-    b7 = g7.board()
-    n7 = g7
-    for m in "e4 d6 d4 Nf6 Nc3 c6 f4 Qa5 e5 Ne4 Qf3 f5 Bd3 d5 Nge2 e6 O-O c5 dxc5 Bxc5+ Be3 Nd2 Bb5+ Nc6 Bxc5 Nxf3+ Rxf3 Bd7 a3".split():
-        n7, _ = add_san_move(n7, b7, m)
-    n7, _ = add_san_move(n7, b7, "Nxe5!", "Blowing apart White's center and winning decisive material.", nags=[1], cal=["c6e5"])
+    add_san_move(g7, g7.board(), "Nxe5", "1 point! Central demolition! Black blasts open White's center and wins decisive material.", nags=[1], cal=["c6e5"])
     exercises.append(g7)
 
     # Exercise 2-8: Grazian - Lakdawala (Move 14 note, Black to play: 14...Bxa3!)
+    fen8 = "r3k2r/pp3ppp/2n1p3/q1bpP3/5P2/P1N2B1P/1PPQ2P1/2KR3R b kq - 0 14"
     g8 = create_game(
         headers={
-            "Event": "Chapter 02: Book Exercise 08",
-            "Site": "San Diego 2010",
+            "Event": "Austrian Attack: 5 e5 - Book Exercise 08",
+            "Site": "San Diego",
             "Date": "2010.??.??",
             "Round": "2.17",
-            "White": "D. Grazian",
-            "Black": "Black Repertoire",
+            "White": "Black to move",
+            "Black": "D. Grazian - Black Repertoire",
             "Result": "*",
+            "FEN": fen8,
+            "SetUp": "1",
             "Annotator": "Chess Analysis",
-            "Chapter": "2",
             "Section": "Book Exercises",
-            "Topic": "Exercise 2-8: The Kingside Demolition Sac (14...Bxa3!)"
+            "Topic": "Exercise 2-8: The Kingside Demolition Sac (14...Bxa3!)",
+            "Points": "2 points"
         },
-        comment="EXERCISE 2-8 (Black to move):\nIf White tries a3 to kick the bishop, calculate the crushing piece sacrifice for Black. [%csl Ga3,Ga2][%cal Gc5a3]"
+        comment="""EXERCISE 2-8 (Black to move):
+Position given as a starting diagram.
+
+If White tries a3 to kick the bishop, calculate the crushing piece sacrifice for Black. [%csl Ga3,Ga2][%cal Gc5a3]"""
     )
-    b8 = g8.board()
-    n8 = g8
-    for m in "e4 d6 d4 Nf6 Nc3 c6 f4 Qa5 e5 Ne4 Bd2 Nxd2 Qxd2 d5 Nf3 Bg4 Be2 e6 h3 Bxf3 Bxf3 c5 O-O-O Nc6 dxc5 Bxc5 a3".split():
-        n8, _ = add_san_move(n8, b8, m)
-    n8, _ = add_san_move(n8, b8, "Bxa3!", "Shattering White's queenside shelter with a lethal attack.", nags=[1], cal=["c5a3"])
+    add_san_move(g8, g8.board(), "Bxa3", "2 points! The piece sacrifice shatters White's queenside shelter with a lethal attack.", nags=[1], cal=["c5a3"])
     exercises.append(g8)
 
     return exercises
-
-
 def build_all_ch02():
     rep_tree = [build_ch02_repertoire_tree()]
     model_games = build_ch02_model_games()
