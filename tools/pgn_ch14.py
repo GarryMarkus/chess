@@ -762,12 +762,12 @@ def build_ch14_book_exercises():
     b2 = g2.board()
     n2 = g2
 
+    n2, _ = add_san_move(n2, b2, "Re3!?", "2 points! Thematic rook lift to double on b3.", cal=["e1e3"], nags=[14])
+
     # 1-point sidelines: 1.Nc3, 1.Ne3, 1.Nf2, 1.Bg2, 1.Ba5
     for alt_m in ["Nc3", "Ne3", "Nf2", "Bg2", "Ba5"]:
-        b2_alt = b2.copy()
-        add_san_move(n2, b2_alt, alt_m, "1 point candidate move.")
-
-    n2, _ = add_san_move(n2, b2, "Re3!?", "2 points! Thematic rook lift to double on b3.", cal=["e1e3"], nags=[14])
+        b2_alt = g2.board()
+        add_san_move(g2, b2_alt, alt_m, "1 point candidate move.")
     n2, _ = add_san_move(n2, b2, "Nh7")
     n2, _ = add_san_move(n2, b2, "Reb3", cal=["e3b3"])
     n2, _ = add_san_move(n2, b2, "Bd7")
@@ -829,15 +829,15 @@ def build_ch14_book_exercises():
     b3 = g3.board()
     n3 = g3
 
+    n3, _ = add_san_move(n3, b3, "Rc6!", "2 points! Preparing to double rooks on the c-file.", cal=["c8c6"], nags=[1])
+
     # Equal 2-point sideline 1...Rc7!
-    b3_alt = b3.copy()
-    n3_alt, _ = add_san_move(n3, b3_alt, "Rc7!", "2 points! Also prepares doubling on the c-file.", cal=["c8c7"], nags=[1])
+    b3_alt = g3.board()
+    n3_alt, _ = add_san_move(g3, b3_alt, "Rc7!", "2 points! Also prepares doubling on the c-file.", cal=["c8c7"], nags=[1])
     n3_alt, _ = add_san_move(n3_alt, b3_alt, "Bxa6")
     n3_alt, _ = add_san_move(n3_alt, b3_alt, "Qxa6")
     n3_alt, _ = add_san_move(n3_alt, b3_alt, "Nf3")
     add_san_move(n3_alt, b3_alt, "Rfc8", "Black seizes full control of the c-file (-/+).")
-
-    n3, _ = add_san_move(n3, b3, "Rc6!", "2 points! Preparing to double rooks on the c-file.", cal=["c8c6"], nags=[1])
     n3, _ = add_san_move(n3, b3, "Bxa6")
     n3, _ = add_san_move(n3, b3, "Qxa6")
     n3, _ = add_san_move(n3, b3, "Nf3")
@@ -879,14 +879,14 @@ def build_ch14_book_exercises():
     b4 = g4.board()
     n4 = g4
 
+    n4, _ = add_san_move(n4, b4, "Rd2!", "2 points! Safe square to double without being attacked by enemy minors.", cal=["d1d2"], nags=[1])
+
     # 1-point sideline 1.Rd4
-    b4_alt = b4.copy()
-    n4_alt, _ = add_san_move(n4, b4_alt, "Rd4", "1 point. Imprecise because the rook on d4 is vulnerable to harassment.", cal=["d1d4"])
+    b4_alt = g4.board()
+    n4_alt, _ = add_san_move(g4, b4_alt, "Rd4", "1 point. Imprecise because the rook on d4 is vulnerable to harassment.", cal=["d1d4"])
     n4_alt, _ = add_san_move(n4_alt, b4_alt, "Nb6")
     n4_alt, _ = add_san_move(n4_alt, b4_alt, "Rad1")
     add_san_move(n4_alt, b4_alt, "e5", "Black gains central counterplay with tempo.")
-
-    n4, _ = add_san_move(n4, b4, "Rd2!", "2 points! Safe square to double without being attacked by enemy minors.", cal=["d1d2"], nags=[1])
     n4, _ = add_san_move(n4, b4, "Nb6")
     n4, _ = add_san_move(n4, b4, "Rad1", "Doubling on the open d-file!", cal=["a1d1"])
 
@@ -953,13 +953,13 @@ def build_ch14_book_exercises():
     b5 = g5.board()
     n5 = g5
 
-    # 1-point sidelines 1.g6 and 1.Kg2 (or 1.Qg2)
-    b5_1a = b5.copy()
-    add_san_move(n5, b5_1a, "g6", "1 point. Active move, but premature.")
-    b5_1b = b5.copy()
-    add_san_move(n5, b5_1b, "Kg2", "1 point. Consolidating move.")
-
     n5, _ = add_san_move(n5, b5, "Rh2!", "2 points! Deep rook lift preparing to swing across.", cal=["h1h2"], nags=[1])
+
+    # 1-point sidelines 1.g6 and 1.Kg2 (or 1.Qg2)
+    b5_1a = g5.board()
+    add_san_move(g5, b5_1a, "g6", "1 point. Active move, but premature.")
+    b5_1b = g5.board()
+    add_san_move(g5, b5_1b, "Kg2", "1 point. Consolidating move.")
 
     # Sideline 1...a5
     b5_alt = b5.copy()
@@ -1145,9 +1145,11 @@ def build_ch14_book_exercises():
     b8 = g8.board()
     n8 = g8
 
+    n8, _ = add_san_move(n8, b8, "Rb7!", "2 points! Powerful invasion of the 7th rank.", cal=["b2b7"], nags=[1])
+
     # 1-point sideline 1.Bxd7
-    b8_alt = b8.copy()
-    n8_alt, _ = add_san_move(n8, b8_alt, "Bxd7", "1 point. Less potent exchange.")
+    b8_alt = g8.board()
+    n8_alt, _ = add_san_move(g8, b8_alt, "Bxd7", "1 point. Less potent exchange.")
     n8_alt, _ = add_san_move(n8_alt, b8_alt, "Rxd7")
     n8_alt, _ = add_san_move(n8_alt, b8_alt, "Rb8")
     n8_alt, _ = add_san_move(n8_alt, b8_alt, "Qxb8")
@@ -1155,8 +1157,6 @@ def build_ch14_book_exercises():
     n8_alt, _ = add_san_move(n8_alt, b8_alt, "Rxb8")
     n8_alt, _ = add_san_move(n8_alt, b8_alt, "Qf6+")
     add_san_move(n8_alt, b8_alt, "Kh7", "Black holds equal defense (=).")
-
-    n8, _ = add_san_move(n8, b8, "Rb7!", "2 points! Powerful invasion of the 7th rank.", cal=["b2b7"], nags=[1])
     n8, _ = add_san_move(n8, b8, "Rxb7")
     n8, _ = add_san_move(n8, b8, "Rxb7", cal=["b1b7"])
 
@@ -1223,11 +1223,11 @@ def build_ch14_book_exercises():
     b9 = g9.board()
     n9 = g9
 
-    # 1-point sideline 1.Qb2
-    b9_alt = b9.copy()
-    add_san_move(n9, b9_alt, "Qb2", "1 point. White cannot win the struggle for the open a-file and has to exchange rooks.")
-
     n9, _ = add_san_move(n9, b9, "Ba7!", "3 points! Karpov's immortal wedge sealing the a-file for White's rooks!", cal=["b1a7"], nags=[1])
+
+    # 1-point sideline 1.Qb2
+    b9_alt = g9.board()
+    add_san_move(g9, b9_alt, "Qb2", "1 point. White cannot win the struggle for the open a-file and has to exchange rooks.")
     n9, _ = add_san_move(n9, b9, "Ne8")
     n9, _ = add_san_move(n9, b9, "Bc2", cal=["a7c2"])
     n9, _ = add_san_move(n9, b9, "Nc7")
@@ -1264,13 +1264,13 @@ def build_ch14_book_exercises():
     b10 = g10.board()
     n10 = g10
 
+    n10, _ = add_san_move(n10, b10, "Ba6!", "2 points! Controlling c8 and invading.", cal=["d3a6"], nags=[1])
+
     # 1-point sideline 1.Rxc8!?
-    b10_alt = b10.copy()
-    n10_alt, _ = add_san_move(n10, b10_alt, "Rxc8!?", "1 point. Good alternative opening the file.", nags=[14])
+    b10_alt = g10.board()
+    n10_alt, _ = add_san_move(g10, b10_alt, "Rxc8!?", "1 point. Good alternative opening the file.", nags=[14])
     n10_alt, _ = add_san_move(n10_alt, b10_alt, "Qxc8")
     add_san_move(n10_alt, b10_alt, "Rc1", "White maintains a slight initiative (+=).")
-
-    n10, _ = add_san_move(n10, b10, "Ba6!", "2 points! Controlling c8 and invading.", cal=["d3a6"], nags=[1])
     n10, _ = add_san_move(n10, b10, "Bxa6")
     n10, _ = add_san_move(n10, b10, "Qxa6", cal=["e2a6"])
     n10, _ = add_san_move(n10, b10, "Rxc1")
