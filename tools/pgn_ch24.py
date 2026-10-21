@@ -459,7 +459,6 @@ def build_ch24_book_exercises():
 
     # ----------------------------------------------------
     # Ex 24-1: Finn - Newgent, New York 1980
-    # Reconstructed from Move 1!
     # ----------------------------------------------------
     h1 = {
         "Event": "Gambits - Exercise 01",
@@ -469,46 +468,22 @@ def build_ch24_book_exercises():
         "White": "Finn",
         "Black": "Newgent",
         "Result": "1-0",
+        "FEN": "r1bqk2r/pppp1ppp/2n2n2/2b5/2BpP3/5N2/PPP2PPP/RNBQ1RK1 w kq - 2 6",
+        "SetUp": "1",
         "Annotator": "Chess Analysis",
         "Section": "Book Exercises",
         "Topic": "Exercise 24-1 (*)"
     }
     c1 = (
-        "Max Lange Attack.\n\n"
+        "Position given as a starting diagram.\n\n"
         "White to move and launch the thematic central offensive.\n"
         "Exercise 24-1 (*)"
     )
-    g1 = create_game(h1, comment=c1)
+    g1 = create_game(h1, fen=h1["FEN"], comment=c1)
     b1 = g1.board()
 
-    n1_1, _ = add_san_move(g1, b1, "e4")
-    n1_2, _ = add_san_move(n1_1, b1, "e5")
-    n1_3, _ = add_san_move(n1_2, b1, "Nf3")
-    n1_4, _ = add_san_move(n1_3, b1, "Nc6")
-    n1_5, _ = add_san_move(n1_4, b1, "Bc4")
-    n1_6, _ = add_san_move(n1_5, b1, "Nf6")
-    n1_7, _ = add_san_move(n1_6, b1, "d4")
-    n1_8, _ = add_san_move(n1_7, b1, "exd4")
-    n1_9, _ = add_san_move(n1_8, b1, "O-O")
-
-    # Move 5 Black Mainline FIRST: 5...Bc5
-    b_pre5b = b1.copy()
-    n1_10, _ = add_san_move(n1_9, b1, "Bc5")
-
-    # Move 5 Black Sideline: 5...Nxe4
-    b_nxe4 = b_pre5b.copy()
-    n_nxe4, _ = add_san_move(n1_9, b_nxe4, "Nxe4")
-    n_nxe4, _ = add_san_move(n_nxe4, b_nxe4, "Re1")
-    n_nxe4, _ = add_san_move(n_nxe4, b_nxe4, "d5")
-    n_nxe4, _ = add_san_move(n_nxe4, b_nxe4, "Bxd5")
-    n_nxe4, _ = add_san_move(n_nxe4, b_nxe4, "Qxd5")
-    n_nxe4, _ = add_san_move(n_nxe4, b_nxe4, "Nc3")
-    n_nxe4, _ = add_san_move(n_nxe4, b_nxe4, "Qa5")
-    n_nxe4, _ = add_san_move(n_nxe4, b_nxe4, "Nxe4")
-    add_san_move(n_nxe4, b_nxe4, "Be6", "Equal position.")
-
     # Move 6 White: 6.e5! (1 point)
-    n1_11, _ = add_san_move(n1_10, b1, "e5", "The standard thrust in the Max Lange Attack (1 point).")
+    n1_11, _ = add_san_move(g1, b1, "e5", "The standard thrust in the Max Lange Attack (1 point).")
     n1_12, _ = add_san_move(n1_11, b1, "d5")
     n1_13, _ = add_san_move(n1_12, b1, "exf6")
     n1_14, _ = add_san_move(n1_13, b1, "dxc4")
@@ -673,7 +648,6 @@ def build_ch24_book_exercises():
 
     # ----------------------------------------------------
     # Ex 24-4: B. Avrukh - A. Skripchenko, Linares 2001
-    # Reconstructed from Move 1!
     # ----------------------------------------------------
     h4 = {
         "Event": "Gambits - Exercise 04",
@@ -683,35 +657,27 @@ def build_ch24_book_exercises():
         "White": "B. Avrukh",
         "Black": "A. Skripchenko",
         "Result": "1-0",
+        "FEN": "r1b3rk/pp1R1Q1p/2p2p2/5q2/4R3/bPp2N2/P1P2PPP/1K6 w - - 0 21",
+        "SetUp": "1",
         "Annotator": "Chess Analysis",
         "Section": "Book Exercises",
         "Topic": "Exercise 24-4 (**)"
     }
     c4 = (
-        "Tactical climax from Avrukh vs. Skripchenko.\n\n"
+        "Position given as a starting diagram.\n\n"
         "White to move and finish the attack.\n"
         "Exercise 24-4 (**)"
     )
-    g4 = create_game(h4, comment=c4)
+    g4 = create_game(h4, fen=h4["FEN"], comment=c4)
     b4 = g4.board()
-
-    moves_24_4 = [
-        "e4", "e5", "Bc4", "Nf6", "d4", "exd4", "Nf3", "Nxe4", "Qxd4", "Nf6",
-        "Nc3", "c6", "Bg5", "d5", "O-O-O", "Be7", "Qh4", "Nbd7", "Rhe1", "dxc4",
-        "Bxf6", "gxf6", "Ne4", "O-O", "Ng3", "Kh8", "Nf5", "Bc5", "Qh5", "c3",
-        "Re4", "Qb6", "b3", "Rg8", "Qxf7", "Qa5", "Rxd7", "Ba3+", "Kb1", "Qxf5"
-    ]
-    curr_node = g4
-    for san in moves_24_4:
-        curr_node, _ = add_san_move(curr_node, b4, san)
 
     # Move 21 White Mainline FIRST: 21.Re8! (2 points)
     b_pre21 = b4.copy()
-    n4_21, _ = add_san_move(curr_node, b4, "Re8", "2 points. Decisive invasion.")
+    n4_21, _ = add_san_move(g4, b4, "Re8", "2 points. Decisive invasion.")
 
     # Move 21 White Sideline: 21.Qxg8+??
     b_qxg8 = b_pre21.copy()
-    n_qxg8, _ = add_san_move(curr_node, b_qxg8, "Qxg8+", "A blunder throwing away the game.")
+    n_qxg8, _ = add_san_move(g4, b_qxg8, "Qxg8+", "A blunder throwing away the game.")
     n_qxg8, _ = add_san_move(n_qxg8, b_qxg8, "Kxg8")
     n_qxg8, _ = add_san_move(n_qxg8, b_qxg8, "Re8+")
     add_san_move(n_qxg8, b_qxg8, "Bf8", "Winning for Black.")
@@ -739,7 +705,6 @@ def build_ch24_book_exercises():
 
     # ----------------------------------------------------
     # Ex 24-5: M. Euwe - R. Reti, Amsterdam 1920
-    # Reconstructed from Move 1!
     # ----------------------------------------------------
     h5 = {
         "Event": "Gambits - Exercise 05",
@@ -749,28 +714,22 @@ def build_ch24_book_exercises():
         "White": "M. Euwe",
         "Black": "R. Reti",
         "Result": "1-0",
+        "FEN": "r1b1kb1r/ppp2ppp/2n5/3q4/3pn3/5N2/PPP2PPP/RNBQR1K1 w kq - 0 8",
+        "SetUp": "1",
         "Annotator": "Chess Analysis",
         "Section": "Book Exercises",
         "Topic": "Exercise 24-5 (*)"
     }
     c5 = (
-        "Max Lange Attack.\n\n"
+        "Position given as a starting diagram.\n\n"
         "White to move and find the key central developing move.\n"
         "Exercise 24-5 (*)"
     )
-    g5 = create_game(h5, comment=c5)
+    g5 = create_game(h5, fen=h5["FEN"], comment=c5)
     b5 = g5.board()
 
-    moves_24_5 = [
-        "e4", "e5", "Nf3", "Nc6", "Bc4", "Nf6", "d4", "exd4", "O-O", "Nxe4",
-        "Re1", "d5", "Bxd5", "Qxd5"
-    ]
-    curr_node = g5
-    for san in moves_24_5:
-        curr_node, _ = add_san_move(curr_node, b5, san)
-
     # Move 8 White: 8.Nc3! (1 point)
-    n5_8, _ = add_san_move(curr_node, b5, "Nc3", "Developing with pins and tempo (1 point).")
+    n5_8, _ = add_san_move(g5, b5, "Nc3", "Developing with pins and tempo (1 point).")
 
     # Move 8 Black Mainline FIRST: 8...Qa5
     b_pre8b = b5.copy()
@@ -863,7 +822,6 @@ def build_ch24_book_exercises():
 
     # ----------------------------------------------------
     # Ex 24-7: J. Martinez Galan - N. Garcia Vicente, Canete 1994
-    # Reconstructed from Move 1!
     # ----------------------------------------------------
     h7 = {
         "Event": "Gambits - Exercise 07",
@@ -873,29 +831,22 @@ def build_ch24_book_exercises():
         "White": "J. Martinez Galan",
         "Black": "N. Garcia Vicente",
         "Result": "0-1",
+        "FEN": "2kr3r/ppp3pp/2nbR3/7q/3p4/5N2/PPPBQPPP/R5K1 b - - 4 14",
+        "SetUp": "1",
         "Annotator": "Chess Analysis",
         "Section": "Book Exercises",
         "Topic": "Exercise 24-7 (**)"
     }
     c7 = (
-        "Scotch Gambit.\n\n"
+        "Position given as a starting diagram.\n\n"
         "Black to move and counter-attack in the centre.\n"
         "Exercise 24-7 (**)"
     )
-    g7 = create_game(h7, comment=c7)
+    g7 = create_game(h7, fen=h7["FEN"], comment=c7)
     b7 = g7.board()
 
-    moves_24_7 = [
-        "e4", "e5", "Nf3", "Nc6", "d4", "exd4", "Bc4", "Nf6", "O-O", "Nxe4",
-        "Re1", "d5", "Bxd5", "Qxd5", "Nc3", "Qa5", "Nxe4", "Be6", "Neg5", "O-O-O",
-        "Nxe6", "fxe6", "Rxe6", "Bd6", "Qe2", "Qh5", "Bd2"
-    ]
-    curr_node = g7
-    for san in moves_24_7:
-        curr_node, _ = add_san_move(curr_node, b7, san)
-
     # Move 14 Black: 14...d3! (2 points)
-    n7_14, _ = add_san_move(curr_node, b7, "d3", "Counterattacking in the centre (2 points).")
+    n7_14, _ = add_san_move(g7, b7, "d3", "Counterattacking in the centre (2 points).")
 
     # Move 15 White Mainline FIRST: 15.Qe4
     b_pre15 = b7.copy()
@@ -928,7 +879,6 @@ def build_ch24_book_exercises():
 
     # ----------------------------------------------------
     # Ex 24-8: V. Antoshin - A. Khasin, Moscow 1955
-    # Reconstructed from Move 1!
     # ----------------------------------------------------
     h8 = {
         "Event": "Gambits - Exercise 08",
@@ -938,38 +888,31 @@ def build_ch24_book_exercises():
         "White": "V. Antoshin",
         "Black": "A. Khasin",
         "Result": "1/2-1/2",
+        "FEN": "2k1r2r/ppp3pp/2nbR3/q5B1/3p4/5N2/PPP1QPPP/R5K1 b - - 4 14",
+        "SetUp": "1",
         "Annotator": "Chess Analysis",
         "Section": "Book Exercises",
         "Topic": "Exercise 24-8 (**)"
     }
     c8 = (
-        "Scotch Gambit.\n\n"
+        "Position given as a starting diagram.\n\n"
         "Black to move and find the most active defense.\n"
         "Exercise 24-8 (**)"
     )
-    g8 = create_game(h8, comment=c8)
+    g8 = create_game(h8, fen=h8["FEN"], comment=c8)
     b8 = g8.board()
-
-    moves_24_8 = [
-        "e4", "e5", "Nf3", "Nc6", "Bc4", "Nf6", "d4", "exd4", "O-O", "Nxe4",
-        "Re1", "d5", "Bxd5", "Qxd5", "Nc3", "Qa5", "Nxe4", "Be6", "Neg5", "O-O-O",
-        "Nxe6", "fxe6", "Rxe6", "Bd6", "Bg5", "Rde8", "Qe2"
-    ]
-    curr_node = g8
-    for san in moves_24_8:
-        curr_node, _ = add_san_move(curr_node, b8, san)
 
     # Move 14 Black Mainline FIRST: 14...Kd7! (2 points)
     b_pre14b = b8.copy()
-    n8_14, _ = add_san_move(curr_node, b8, "Kd7", "Black fights for the open file with an active king (2 points).")
+    n8_14, _ = add_san_move(g8, b8, "Kd7", "Black fights for the open file with an active king (2 points).")
 
     # Move 14 Black Sideline 1: 14...Rxe6
     b_rxe6 = b_pre14b.copy()
-    add_san_move(curr_node, b_rxe6, "Rxe6", "1 point.")
+    add_san_move(g8, b_rxe6, "Rxe6", "1 point.")
 
     # Move 14 Black Sideline 2: 14...Ref8
     b_ref8 = b_pre14b.copy()
-    add_san_move(curr_node, b_ref8, "Ref8", "1 point.")
+    add_san_move(g8, b_ref8, "Ref8", "1 point.")
 
     # Move 15 White Mainline FIRST: 15.Re4
     b_pre15 = b8.copy()
@@ -995,7 +938,6 @@ def build_ch24_book_exercises():
 
     # ----------------------------------------------------
     # Ex 24-9: R. Greger - P. Nielsen, Valby 1991
-    # Reconstructed from Move 1!
     # ----------------------------------------------------
     h9 = {
         "Event": "Gambits - Exercise 09",
@@ -1005,30 +947,22 @@ def build_ch24_book_exercises():
         "White": "R. Greger",
         "Black": "P. Nielsen",
         "Result": "1-0",
+        "FEN": "r4rk1/pp1qbppp/2p1b3/8/Q2P1B2/2N5/PP3PPP/R3R1K1 w - - 4 17",
+        "SetUp": "1",
         "Annotator": "Chess Analysis",
         "Section": "Book Exercises",
         "Topic": "Exercise 24-9 (*)"
     }
     c9 = (
-        "Scotch Gambit.\n\n"
+        "Position given as a starting diagram.\n\n"
         "White to move and break in the centre.\n"
         "Exercise 24-9 (*)"
     )
-    g9 = create_game(h9, comment=c9)
+    g9 = create_game(h9, fen=h9["FEN"], comment=c9)
     b9 = g9.board()
 
-    moves_24_9 = [
-        "e4", "e5", "Bc4", "Nf6", "d4", "exd4", "Nf3", "Nc6", "O-O", "Nxe4",
-        "Re1", "d5", "Bxd5", "Qxd5", "Nc3", "Qa5", "Nxe4", "Be6", "Bd2", "Bb4",
-        "Nxd4", "Nxd4", "c3", "Be7", "cxd4", "Qd5", "Bf4", "c6", "Nc3", "Qd7",
-        "Qa4", "O-O"
-    ]
-    curr_node = g9
-    for san in moves_24_9:
-        curr_node, _ = add_san_move(curr_node, b9, san)
-
     # Move 17 White: 17.d5! (1 point)
-    n9_17, _ = add_san_move(curr_node, b9, "d5", "1 point. The only way for White to get an advantage.")
+    n9_17, _ = add_san_move(g9, b9, "d5", "1 point. The only way for White to get an advantage.")
 
     # Move 17 Black Mainline FIRST: 17...Bf5
     b_pre17b = b9.copy()
@@ -1062,7 +996,6 @@ def build_ch24_book_exercises():
 
     # ----------------------------------------------------
     # Ex 24-10: P. Romanovsky - A. Rabinovich, Moscow 1920
-    # Reconstructed from Move 1!
     # ----------------------------------------------------
     h10 = {
         "Event": "Gambits - Exercise 10",
@@ -1072,34 +1005,27 @@ def build_ch24_book_exercises():
         "White": "P. Romanovsky",
         "Black": "A. Rabinovich",
         "Result": "1-0",
+        "FEN": "r3k2r/ppp2ppp/q1n1b3/6B1/3NN3/1P6/P1P2PPP/R2Qb1K1 w kq - 0 13",
+        "SetUp": "1",
         "Annotator": "Chess Analysis",
         "Section": "Book Exercises",
         "Topic": "Exercise 24-10 (**)"
     }
     c10 = (
-        "Max Lange Attack.\n\n"
+        "Position given as a starting diagram.\n\n"
         "White to move and find the crushing knight leap.\n"
         "Exercise 24-10 (**)"
     )
-    g10 = create_game(h10, comment=c10)
+    g10 = create_game(h10, fen=h10["FEN"], comment=c10)
     b10 = g10.board()
-
-    moves_24_10 = [
-        "e4", "e5", "Nf3", "Nc6", "Bc4", "Nf6", "d4", "exd4", "O-O", "Nxe4",
-        "Re1", "d5", "Bxd5", "Qxd5", "Nc3", "Qc4", "Nxe4", "Be6", "Bg5", "Bb4",
-        "b3", "Qa6", "Nxd4", "Bxe1"
-    ]
-    curr_node = g10
-    for san in moves_24_10:
-        curr_node, _ = add_san_move(curr_node, b10, san)
 
     # Move 13 White Mainline FIRST: 13.Nc5! (2 points)
     b_pre13 = b10.copy()
-    n10_13, _ = add_san_move(curr_node, b10, "Nc5", "2 points.")
+    n10_13, _ = add_san_move(g10, b10, "Nc5", "2 points.")
 
     # Move 13 White Sideline: 13.Nxe6
     b_nxe6 = b_pre13.copy()
-    n_nxe6, _ = add_san_move(curr_node, b_nxe6, "Nxe6", "Consolation variation (1 point).")
+    n_nxe6, _ = add_san_move(g10, b_nxe6, "Nxe6", "Consolation variation (1 point).")
     n_nxe6, _ = add_san_move(n_nxe6, b_nxe6, "Bxf2+")
     n_nxe6, _ = add_san_move(n_nxe6, b_nxe6, "Kxf2")
     n_nxe6, _ = add_san_move(n_nxe6, b_nxe6, "fxe6")
