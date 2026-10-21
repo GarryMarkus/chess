@@ -1292,12 +1292,12 @@ def build_ch01_book_exercises():
             "target": "Assess White's best continuation: Should White advance kingside pawns or centralize the king?",
             "points": "1 point",
             "candidates": [
-                [("Ke2", "White avoids touching kingside pawns, preserving structural equality.", [1])]
+                [("f3", "In the game White erroneously pushed the f-pawn, allowing Black to create a decisive tear in White's kingside.", [2]),
+                 ("h4", "Prying open the kingside!", [1]),
+                 ("gxh4", ""),
+                 ("Bxh4", "Black establishes active piece play.")]
             ],
-            "moves": [("f3", "Allowing Black to create an immediate tear with the thematic pawn thrust!", [2]),
-                      ("h4", "Prying open the kingside!", [1]),
-                      ("gxh4", ""),
-                      ("Bxh4", "Black establishes active piece play.")]
+            "moves": [("Ke2", "1 point! The only correct path. White avoids touching kingside pawns, preserving structural equality.", [1])]
         },
         {
             "num": 3,
@@ -1405,22 +1405,23 @@ def build_ch01_book_exercises():
         game = create_game(headers, fen=ex["fen"], comment=root_comment)
         board = game.board()
 
-        # Add candidate variations if any
-        for cand in ex.get("candidates", []):
-            b_cand = board.copy()
-            n_cand = game
-            for item in cand:
-                m_str = item[0]
-                comm = item[1]
-                nag_list = item[2] if len(item) > 2 else []
-                n_cand, _ = add_san_move(n_cand, b_cand, m_str, comment=comm, nags=nag_list)
-
+        # Add mainline moves first
         node = game
         for item in ex["moves"]:
             m_str = item[0]
             comm = item[1]
             nag_list = item[2] if len(item) > 2 else []
             node, _ = add_san_move(node, board, m_str, comment=comm, nags=nag_list)
+
+        # Add candidate variations if any as sidelines from the root game
+        for cand in ex.get("candidates", []):
+            b_cand = game.board()
+            n_cand = game
+            for item in cand:
+                m_str = item[0]
+                comm = item[1]
+                nag_list = item[2] if len(item) > 2 else []
+                n_cand, _ = add_san_move(n_cand, b_cand, m_str, comment=comm, nags=nag_list)
         games.append(game)
 
     return games
