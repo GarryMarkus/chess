@@ -903,8 +903,9 @@ def build_ch05_book_exercises():
     games.append(g4)
 
     # ----------------------------------------------------
-    # Ex 5-5: O. Linder – A. Kruglikov, Moscow 1965 (Starts from Move 1)
+    # Ex 5-5: O. Linder – A. Kruglikov, Moscow 1965
     # ----------------------------------------------------
+    fen5 = "rnb1k2r/pp2ppbp/2p5/3Q4/8/5N2/P1qB1PPP/3RKB1R w Kkq - 0 11"
     g5 = create_game(
         headers={
             "Event": "Double Check - Book Exercise 05",
@@ -914,13 +915,17 @@ def build_ch05_book_exercises():
             "White": "O. Linder",
             "Black": "A. Kruglikov",
             "Result": "1-0",
+            "FEN": fen5,
+            "SetUp": "1",
             "Annotator": "Chess Analysis",
             "Section": "Book Exercises",
             "Topic": "Decoy sacrifice into double check",
             "Difficulty": "★",
             "Points": "1 point"
         },
+        fen=fen5,
         comment=(
+            "Position given as a starting diagram.\n\n"
             "White to move and win.\n\n"
             "Difficulty: ★ | Pass Mark: 1 point\n"
             "Topic: Decoy sacrifice into double check.\n\n"
@@ -932,26 +937,6 @@ def build_ch05_book_exercises():
     b5 = g5.board()
     n5 = g5
 
-    n5, _ = add_san_move(n5, b5, "e4")
-    n5, _ = add_san_move(n5, b5, "Nf6")
-    n5, _ = add_san_move(n5, b5, "Nc3")
-    n5, _ = add_san_move(n5, b5, "d5")
-    n5, _ = add_san_move(n5, b5, "e5")
-    n5, _ = add_san_move(n5, b5, "d4")
-    n5, _ = add_san_move(n5, b5, "exf6")
-    n5, _ = add_san_move(n5, b5, "dxc3")
-    n5, _ = add_san_move(n5, b5, "fxg7")
-    n5, _ = add_san_move(n5, b5, "cxd2+")
-    n5, _ = add_san_move(n5, b5, "Bxd2")
-    n5, _ = add_san_move(n5, b5, "Bxg7")
-    n5, _ = add_san_move(n5, b5, "Qh5")
-    n5, _ = add_san_move(n5, b5, "Qd4")
-    n5, _ = add_san_move(n5, b5, "Nf3")
-    n5, _ = add_san_move(n5, b5, "Qxb2")
-    n5, _ = add_san_move(n5, b5, "Rd1")
-    n5, _ = add_san_move(n5, b5, "Qxc2")
-    n5, _ = add_san_move(n5, b5, "Qd5")
-    n5, _ = add_san_move(n5, b5, "c6", "Featured exercise position.")
     n5, _ = add_san_move(n5, b5, "Qd8+!!", "1 point! A brilliant decoy sacrifice! Black resigned in view of the forced mate.", csl=["Rd8"], cal=["d5d8"], nags=[3])
     n5, _ = add_san_move(n5, b5, "Kxd8", "Forced capture.", cal=["e8d8"])
     n5, _ = add_san_move(n5, b5, "Ba5+", "Double check! Bishop on a5 and rook on d1.", csl=["Ra5", "Rd1"], cal=["a5d8", "d1d8"])
@@ -1063,8 +1048,9 @@ def build_ch05_book_exercises():
     games.append(g7)
 
     # ----------------------------------------------------
-    # Ex 5-8: R. Reti – S. Tartakower, Vienna 1910 (Starts from Move 1)
+    # Ex 5-8: R. Reti – S. Tartakower, Vienna 1910
     # ----------------------------------------------------
+    fen8 = "rnb1kb1r/pp3ppp/2p5/4q3/4n3/3Q4/PPPB1PPP/2KR1BNR w kq - 0 9"
     g8 = create_game(
         headers={
             "Event": "Double Check - Book Exercise 08",
@@ -1074,13 +1060,17 @@ def build_ch05_book_exercises():
             "White": "Richard Reti",
             "Black": "Savielly Tartakower",
             "Result": "1-0",
+            "FEN": fen8,
+            "SetUp": "1",
             "Annotator": "Chess Analysis",
             "Section": "Book Exercises",
             "Topic": "Immortal double-check combination",
             "Difficulty": "★",
             "Points": "1 point"
         },
+        fen=fen8,
         comment=(
+            "Position given as a starting diagram.\n\n"
             "White to move and win.\n\n"
             "Difficulty: ★ | Pass Mark: 1 point\n"
             "Topic: Immortal double-check combination.\n\n"
@@ -1092,22 +1082,6 @@ def build_ch05_book_exercises():
     b8 = g8.board()
     n8 = g8
 
-    n8, _ = add_san_move(n8, b8, "e4")
-    n8, _ = add_san_move(n8, b8, "c6")
-    n8, _ = add_san_move(n8, b8, "d4")
-    n8, _ = add_san_move(n8, b8, "d5")
-    n8, _ = add_san_move(n8, b8, "Nc3")
-    n8, _ = add_san_move(n8, b8, "dxe4")
-    n8, _ = add_san_move(n8, b8, "Nxe4")
-    n8, _ = add_san_move(n8, b8, "Nf6")
-    n8_qd3, _ = add_san_move(n8, b8, "Qd3")
-    n8_e5, _ = add_san_move(n8_qd3, b8, "e5?!", "Black strikes in the center prematurely.", nags=[6])
-    n8, _ = add_san_move(n8_e5, b8, "dxe5")
-    n8, _ = add_san_move(n8, b8, "Qa5+")
-    n8, _ = add_san_move(n8, b8, "Bd2")
-    n8, _ = add_san_move(n8, b8, "Qxe5")
-    n8_o_o_o, _ = add_san_move(n8, b8, "O-O-O!", "Rapid mobilization with castling!", cal=["e1c1"], nags=[1])
-    n8, _ = add_san_move(n8_o_o_o, b8, "Nxe4??", "Featured exercise position. Black takes the knight and walks into immortal mate.", nags=[4])
     n8_qd8, _ = add_san_move(n8, b8, "Qd8+!!", "The immortal queen sacrifice!", csl=["Rd8"], cal=["d3d8"], nags=[3])
     n8_kxd8, _ = add_san_move(n8_qd8, b8, "Kxd8", "Forced capture.", cal=["e8d8"])
     n8_bg5, _ = add_san_move(n8_kxd8, b8, "Bg5+", "1 point! Double check! Black resigned.", csl=["Rg5", "Rd1"], cal=["g5d8", "d1d8"], nags=[1])
@@ -1121,21 +1095,6 @@ def build_ch05_book_exercises():
     v_ke8_b = n8_bg5.board()
     v_ke8_n, _ = add_san_move(n8_bg5, v_ke8_b, "Ke8")
     v_ke8_n, _ = add_san_move(v_ke8_n, v_ke8_b, "Rd8#", "Checkmate!")
-
-    # Sideline 5...Nxe4 under 5.Qd3
-    v_nxe4_b = n8_qd3.board()
-    v_nxe4_n, _ = add_san_move(n8_qd3, v_nxe4_b, "Nxe4")
-    v_nxe4_n, _ = add_san_move(v_nxe4_n, v_nxe4_b, "Qxe4")
-    v_nxe4_n, _ = add_san_move(v_nxe4_n, v_nxe4_b, "Qd5", "Equal position (=).")
-
-    # Sideline 8...Qxe4 under 8.O-O-O!
-    v_qxe4_b = n8_o_o_o.board()
-    v_qxe4_n, _ = add_san_move(n8_o_o_o, v_qxe4_b, "Qxe4")
-    v_qxe4_n, _ = add_san_move(v_qxe4_n, v_qxe4_b, "Re1", "White pins the queen and wins (+-).")
-
-    # Sideline 8...Be7 under 8.O-O-O!
-    v_be7_b = n8_o_o_o.board()
-    v_be7_n, _ = add_san_move(n8_o_o_o, v_be7_b, "Be7", "Black develops safely.")
 
     games.append(g8)
 

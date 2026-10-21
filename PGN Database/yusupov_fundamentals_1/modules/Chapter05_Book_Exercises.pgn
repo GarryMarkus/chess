@@ -101,18 +101,22 @@ White can execute a brilliant double-check mating attack! [%csl Ge5,Gf6,Gg7][%ca
 [White "O. Linder"]
 [Black "A. Kruglikov"]
 [Result "1-0"]
+[FEN "rnb1k2r/pp2ppbp/2p5/3Q4/8/5N2/P1qB1PPP/3RKB1R w Kkq - 0 11"]
+[SetUp "1"]
 [Annotator "Chess Analysis"]
 [Section "Book Exercises"]
 [Topic "Decoy sacrifice into double check"]
 [Difficulty "★"]
 [Points "1 point"]
 
-{ White to move and win.
+{ Position given as a starting diagram.
+
+White to move and win.
 
 Difficulty: ★ | Pass Mark: 1 point
 Topic: Decoy sacrifice into double check.
 
-White has lured Black into grabbing pawns on the queenside. Find the tactical knockout! [%csl Gd8,Ga5][%cal d5d8,d1d8] } 1. e4 Nf6 2. Nc3 d5 3. e5 d4 4. exf6 dxc3 5. fxg7 cxd2+ 6. Bxd2 Bxg7 7. Qh5 Qd4 8. Nf3 Qxb2 9. Rd1 Qxc2 10. Qd5 c6 { Featured exercise position. } 11. Qd8+ $3 { 1 point! A brilliant decoy sacrifice! Black resigned in view of the forced mate. [%csl Rd8][%cal d5d8] } 11... Kxd8 { Forced capture. [%cal e8d8] } 12. Ba5+ { Double check! Bishop on a5 and rook on d1. [%csl Ra5,Rd1][%cal a5d8,d1d8] } 12... Ke8 { The only move. [%cal d8e8] } 13. Rd8# { Checkmate! [%csl Rd8][%cal d1d8] } 1-0
+White has lured Black into grabbing pawns on the queenside. Find the tactical knockout! [%csl Gd8,Ga5][%cal d5d8,d1d8] } 11. Qd8+ $3 { 1 point! A brilliant decoy sacrifice! Black resigned in view of the forced mate. [%csl Rd8][%cal d5d8] } 11... Kxd8 { Forced capture. [%cal e8d8] } 12. Ba5+ { Double check! Bishop on a5 and rook on d1. [%csl Ra5,Rd1][%cal a5d8,d1d8] } 12... Ke8 { The only move. [%cal d8e8] } 13. Rd8# { Checkmate! [%csl Rd8][%cal d1d8] } 1-0
 
 [Event "Double Check - Book Exercise 06"]
 [Site "USSR"]
@@ -169,18 +173,22 @@ Find the forced mating attack! [%csl Gg7,Ge8][%cal h6g7] } 1. Bg7+ $3 { 1 point!
 [White "Richard Reti"]
 [Black "Savielly Tartakower"]
 [Result "1-0"]
+[FEN "rnb1kb1r/pp3ppp/2p5/4q3/4n3/3Q4/PPPB1PPP/2KR1BNR w kq - 0 9"]
+[SetUp "1"]
 [Annotator "Chess Analysis"]
 [Section "Book Exercises"]
 [Topic "Immortal double-check combination"]
 [Difficulty "★"]
 [Points "1 point"]
 
-{ White to move and win.
+{ Position given as a starting diagram.
+
+White to move and win.
 
 Difficulty: ★ | Pass Mark: 1 point
 Topic: Immortal double-check combination.
 
-A famous position, but shocking all the same! Find the decisive double-check combination. [%csl Gd8,Gg5][%cal d3d8] } 1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nf6 5. Qd3 e5 $6 { Black strikes in the center prematurely. } ( 5... Nxe4 6. Qxe4 Qd5 { Equal position (=). } ) 6. dxe5 Qa5+ 7. Bd2 Qxe5 8. O-O-O $1 { Rapid mobilization with castling! [%cal e1c1] } 8... Nxe4 $4 { Featured exercise position. Black takes the knight and walks into immortal mate. } ( 8... Qxe4 9. Re1 { White pins the queen and wins (+-). } ) ( 8... Be7 { Black develops safely. } ) 9. Qd8+ $3 { The immortal queen sacrifice! [%csl Rd8][%cal d3d8] } 9... Kxd8 { Forced capture. [%cal e8d8] } 10. Bg5+ $1 { 1 point! Double check! Black resigned. [%csl Rg5,Rd1][%cal g5d8,d1d8] } 10... Kc7 ( 10... Ke8 11. Rd8# { Checkmate! } ) 11. Bd8# { Checkmate! } 1-0
+A famous position, but shocking all the same! Find the decisive double-check combination. [%csl Gd8,Gg5][%cal d3d8] } 9. Qd8+ $3 { The immortal queen sacrifice! [%csl Rd8][%cal d3d8] } 9... Kxd8 { Forced capture. [%cal e8d8] } 10. Bg5+ $1 { 1 point! Double check! Black resigned. [%csl Rg5,Rd1][%cal g5d8,d1d8] } 10... Kc7 ( 10... Ke8 11. Rd8# { Checkmate! } ) 11. Bd8# { Checkmate! } 1-0
 
 [Event "Double Check - Book Exercise 09"]
 [Site "Zagreb"]
