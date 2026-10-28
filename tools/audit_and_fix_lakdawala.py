@@ -179,14 +179,15 @@ def process_file(path):
     return len(issues)
 
 def main():
+    pgn_base = "My Courses PGN Database" if os.path.exists("My Courses PGN Database") else "PGN Database"
     target_dirs = [
-        "PGN Database/lakdawala_london_system",
-        "PGN Database/lakdawala_london_system/modules",
+        f"{pgn_base}/lakdawala_london_system",
+        f"{pgn_base}/lakdawala_london_system/modules",
         "chapters/lakdawala_london_system/Chapter01_1_d5_with_early_e6",
         "chapters/lakdawala_london_system/Chapter02_1_d5_without_early_e6",
         "chapters/lakdawala_london_system/Chapter03_London_vs_Queens_Indian",
-        "PGN Database/lakdawala_1_d6",
-        "PGN Database/lakdawala_1_d6/modules",
+        f"{pgn_base}/lakdawala_1_d6",
+        f"{pgn_base}/lakdawala_1_d6/modules",
         "chapters/lakdawala_1_d6/Chapter01_The_Default_Variation",
         "chapters/lakdawala_1_d6/Chapter02_Austrian_Attack_5_e5",
         "chapters/lakdawala_1_d6/Chapter03_Austrian_Attack_5_Bd3_and_Others",

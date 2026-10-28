@@ -280,7 +280,8 @@ Use the PGN sidelines to check alternative moves and see exact point values awar
 
 def main():
     base_dir = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-    pgn_db_dir = os.path.join(base_dir, "PGN Database", "yusupov_fundamentals_1")
+    pgn_db_base = os.path.join(base_dir, "My Courses PGN Database") if os.path.exists(os.path.join(base_dir, "My Courses PGN Database")) else os.path.join(base_dir, "PGN Database")
+    pgn_db_dir = os.path.join(pgn_db_base, "yusupov_fundamentals_1")
     modules_dir = os.path.join(pgn_db_dir, "modules")
     os.makedirs(modules_dir, exist_ok=True)
 

@@ -26,11 +26,11 @@ A tournament-grade, master-verified digital PGN database containing all theory c
 ## 📁 Directory Structure
 
 ```
-PGN Database/
+My Courses PGN Database/yusupov_fundamentals_1/
 │
-├── Complete_Course_All_Chapters.pgn      # Master Database: All games in curriculum order
+├── Complete_Course_All_Chapters.pgn      # Master Database: All 1,079 games across all 24 chapters
 │
-├── Chapter01_Mating_motifs.pgn           # Chapter 1 (49 games)
+├── Chapter01_Mating_motifs.pgn ... Chapter24_Gambits.pgn
 ├── Chapter02_Mating_motifs_2.pgn         # Chapter 2 (51 games)
 ├── Chapter03_Basic_opening_principles.pgn # Chapter 3 (45 games)
 ├── Chapter04_Simple_pawn_endings.pgn     # Chapter 4 (46 games)

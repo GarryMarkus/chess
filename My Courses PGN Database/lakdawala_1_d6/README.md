@@ -9,21 +9,27 @@
 
 | Chapter | Title | Repertoire Tree | Model Games | Checkpoints & Drills | Total Games | Status |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
+| **00** | Introduction & Format | 1 | 1 | 28 (4 Book + 24 Lichess) | **30** | **Complete** |
 | **01** | The Default Variation (`4.Nf3 Bg4!`) | 1 | 7 | 32 (8 Book + 24 Lichess) | **40** | **Complete** |
+| **02** | Austrian Attack: 5 e5 | 1 | 8 | 32 (8 Book + 24 Lichess) | **41** | **Complete** |
+| **03** | Austrian Attack: 5 Bd3 and Others | 1 | 12 | 34 (10 Book + 24 Lichess) | **47** | **Complete** |
 
 ---
 
 ## 📁 Database Organization
 
 ```
-PGN Database/lakdawala_1_d6/
+My Courses PGN Database/lakdawala_1_d6/
 │
-├── Chapter01_The_Default_Variation.pgn      # Master Chapter Database (40 Games)
+├── Chapter00_Introduction_and_Format.pgn              # Master Chapter Database (30 Games)
+├── Chapter01_The_Default_Variation.pgn                # Master Chapter Database (40 Games)
+├── Chapter02_Austrian_Attack_5_e5.pgn                 # Master Chapter Database (41 Games)
+├── Chapter03_Austrian_Attack_5_Bd3_and_Others.pgn     # Master Chapter Database (47 Games)
 │
 └── modules/
-    ├── Chapter01_Repertoire_Tree.pgn        # Repertoire move tree starting Move 1
-    ├── Chapter01_Model_Games.pgn            # 7 Complete illustrative grandmaster games
-    └── Chapter01_Exercises.pgn              # 32 Interactive training exercises (8 book + 24 lichess)
+    ├── Chapter00_Repertoire_Tree.pgn ... Chapter03_Repertoire_Tree.pgn
+    ├── Chapter00_Model_Games.pgn ... Chapter03_Model_Games.pgn
+    └── Chapter00_Exercises.pgn ... Chapter03_Exercises.pgn
 ```
 
 ---

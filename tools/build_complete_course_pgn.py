@@ -29,7 +29,7 @@ chapters = [
     "Chapter24_Gambits.pgn"
 ]
 
-db_dir = "PGN Database/yusupov_fundamentals_1"
+db_dir = "My Courses PGN Database/yusupov_fundamentals_1" if os.path.exists("My Courses PGN Database/yusupov_fundamentals_1") else "PGN Database/yusupov_fundamentals_1"
 out_path = os.path.join(db_dir, "Complete_Course_All_Chapters.pgn")
 
 all_games = []

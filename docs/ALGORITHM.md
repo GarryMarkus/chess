@@ -295,7 +295,7 @@ Anything that truly cannot be automated goes here:
 - **Multi-Course Directory Organization**:
   - Each course or reference book is registered in `courses.json`.
   - Chapter files are organized in `chapters/<course_id>/ChapterXX_<Title>/`.
-  - Generated PGNs are organized in `PGN Database/<course_id>/` and `PGN Database/<course_id>/modules/`.
+  - Generated PGNs are organized in `My Courses PGN Database/<course_id>/` (symlinked as `PGN Database/<course_id>/`) and `modules/`.
   - Source PGNs reside in `resources/pgn/<course_id>/`.
 - **Opening Repertoire Books (e.g. London System, 1...d6 Move by Move)**:
   - **Move 1 Starting Standard**: All opening illustrative games and repertoire variations start at Move 1.
@@ -309,7 +309,7 @@ Anything that truly cannot be automated goes here:
 - **Booklet vs Puzzle Set vs PGN Database**:
   - Booklets require LaTeX theory and dense text parsing.
   - Puzzle Sets bypass theory and inject directly into `\exblock` grids.
-  - PGN Databases generate full `.pgn` files in `PGN Database/<course_id>/` with interactive move trees, annotations, and arrows.
+  - PGN Databases generate full `.pgn` files in `My Courses PGN Database/<course_id>/` (or `PGN Database/<course_id>/`) with interactive move trees, annotations, and arrows.
 
 ---
 

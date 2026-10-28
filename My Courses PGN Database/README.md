@@ -15,28 +15,27 @@ Every database in this repository is engineered to the highest competitive stand
 ## 📚 Course Directory & Collections
 
 ```
-PGN Database/
+My Courses PGN Database/
 │
-├── yusupov_fundamentals_1/          # Chess Fundamentals: The Training Course
+├── yusupov_fundamentals_1/          # Chess Fundamentals: The Training Course (24 Chapters Complete)
 │   ├── Complete_Course_All_Chapters.pgn
-│   ├── Chapter01_Mating_motifs.pgn ... Chapter14_Open_files_and_outposts.pgn
-│   ├── modules/                     # 33 Modular PGNs (Theory, Book Exercises, Lichess)
+│   ├── Chapter01_Mating_motifs.pgn ... Chapter24_Gambits.pgn
+│   ├── modules/                     # Modular PGNs (Theory, Book Exercises, Lichess)
 │   └── README.md                    # Detailed Course Curriculum Guide
 │
-├── yusupov_boost_1/                 # Boost Your Chess 1: The Fundamentals
-│   ├── Chapter01_The_windmill.pgn   # Chapter 1 Master PGN (40 games)
+├── yusupov_boost_1/                 # Boost Your Chess 1: The Fundamentals (Ch 01-02 Complete)
+│   ├── Chapter01_The_windmill.pgn, Chapter02_Pawn_weaknesses.pgn
 │   ├── modules/                     # Modular PGNs (Theory, Book Exercises, Lichess)
 │   └── README.md                    # Course Curriculum Guide
 │
-├── lakdawala_1_d6/                  # 1 d6 Universal Opening Repertoire for Black
-│   ├── Chapter01_The_Default_Variation.pgn
-│   ├── modules/
-│   │   ├── Chapter01_Repertoire_Tree.pgn
-│   │   ├── Chapter01_Model_Games.pgn
-│   │   └── Chapter01_Exercises.pgn
+├── lakdawala_1_d6/                  # 1 d6 Universal Opening Repertoire for Black (Ch 00-03 Complete)
+│   ├── Chapter00_Introduction_and_Format.pgn ... Chapter03_Austrian_Attack_5_Bd3_and_Others.pgn
+│   ├── modules/                     # Modular PGNs (Repertoire Tree, Model Games, Exercises)
 │   └── README.md                    # 1 d6 Opening Repertoire Guide
 │
-└── lakdawala_london_system/         # London System Opening Repertoire for White
+└── lakdawala_london_system/         # London System Opening Repertoire for White (Ch 00-03 Complete)
+    ├── Chapter00_Introduction_and_Blackburne_Attack.pgn ... Chapter03_London_vs_Queens_Indian.pgn
+    ├── modules/                     # Modular PGNs (Repertoire Tree, Model Games, Exercises)
     └── README.md                    # London System Repertoire Guide
 ```
 
@@ -46,10 +45,10 @@ PGN Database/
 
 | Course Identifier | Title | Type | Chapters | Total Games | Status |
 | :--- | :--- | :---: | :---: | :---: | :---: |
-| [`yusupov_fundamentals_1`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_fundamentals_1/) | Chess Fundamentals: The Training Course | Tactics / Strategy | 11 | **503** | **Active & Complete** |
-| [`yusupov_boost_1`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/yusupov_boost_1/) | Boost Your Chess 1: The Fundamentals | Tactics / Strategy | 1 | **40** | **In Progress (Ch 1 Done)** |
-| [`lakdawala_1_d6`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/lakdawala_1_d6/) | 1 d6 Universal Opening Repertoire for Black | Black Opening Repertoire | 1 | **40** | **In Progress (Ch 1 Done)** |
-| [`lakdawala_london_system`](file:///c:/Users/prems/OneDrive/Desktop/projects/my%20courses/PGN%20Database/lakdawala_london_system/) | London System Opening Repertoire for White | White Opening Repertoire | 0 | **0** | **Pending** |
+| [`yusupov_fundamentals_1`](yusupov_fundamentals_1/) | Chess Fundamentals: The Training Course | Tactics / Strategy | 24 | **1,079** | **Active & Complete** |
+| [`yusupov_boost_1`](yusupov_boost_1/) | Boost Your Chess 1: The Fundamentals | Tactics / Strategy | 2 | **82** | **In Progress (Ch 1-2 Done)** |
+| [`lakdawala_1_d6`](lakdawala_1_d6/) | 1 d6 Universal Opening Repertoire for Black | Black Opening Repertoire | 4 | **158** | **In Progress (Ch 0-3 Done)** |
+| [`lakdawala_london_system`](lakdawala_london_system/) | London System Opening Repertoire for White | White Opening Repertoire | 4 | **147** | **In Progress (Ch 0-3 Done)** |
 
 ---
 
@@ -57,7 +56,7 @@ PGN Database/
 
 ### ChessBase / Fritz
 1. Open ChessBase (`File -> Open -> Database`).
-2. Navigate to `PGN Database/<course_slug>/` (e.g. `PGN Database/yusupov_fundamentals_1/` or `PGN Database/lakdawala_1_d6/`).
+2. Navigate to `My Courses PGN Database/<course_slug>/` (or `PGN Database/<course_slug>/`).
 3. Select any `.pgn` file. ChessBase will automatically index all games and display notation with interactive sidelines and color arrows.
 
 ### Lichess Study Import

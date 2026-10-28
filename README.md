@@ -7,7 +7,7 @@ Welcome to the automated chess curriculum and digital training database generato
 - [`docs/ALGORITHM.md`](docs/ALGORITHM.md): Complete technical pipeline (Steps A–F), quality gates, PGN standards, and layout budget.
 - [`docs/TEMPLATE.md`](docs/TEMPLATE.md): Base LaTeX templates and interactive PGN templates with placeholder examples.
 - [`docs/validate_pgn.py`](docs/validate_pgn.py): Standalone automated PGN validation and quality linter.
-- [`PGN Database/`](PGN%20Database/): Master directory of tournament-grade, interactive PGN files.
+- [`My Courses PGN Database/`](My%20Courses%20PGN%20Database/): Master directory of tournament-grade, interactive PGN files.
 
 ---
 

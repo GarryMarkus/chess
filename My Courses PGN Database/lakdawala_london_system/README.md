@@ -9,21 +9,27 @@
 
 | Chapter | Title | Repertoire Tree | Model Games | Checkpoints & Drills | Total Games | Status |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
+| **00** | Introduction & Blackburne Attack | 1 | 1 | 28 (4 Book + 24 Lichess) | **30** | **Complete** |
 | **01** | 1...d5 with an Early ...e6 | 1 | 10 | 32 (8 Book + 24 Lichess) | **43** | **Complete** |
+| **02** | 1...d5 without an Early ...e6 | 1 | 10 | 32 (8 Book + 24 Lichess) | **43** | **Complete** |
+| **03** | London versus Queen's Indian | 1 | 6 | 24 (Lichess) | **31** | **Complete** |
 
 ---
 
 ## 📁 Database Organization
 
 ```
-PGN Database/lakdawala_london_system/
+My Courses PGN Database/lakdawala_london_system/
 │
-├── Chapter01_1_d5_with_early_e6.pgn          # Master Chapter Database (43 Games)
+├── Chapter00_Introduction_and_Blackburne_Attack.pgn  # Master Chapter Database (30 Games)
+├── Chapter01_1_d5_with_early_e6.pgn                  # Master Chapter Database (43 Games)
+├── Chapter02_1_d5_without_early_e6.pgn               # Master Chapter Database (43 Games)
+├── Chapter03_London_vs_Queens_Indian.pgn             # Master Chapter Database (31 Games)
 │
 └── modules/
-    ├── Chapter01_Repertoire_Tree.pgn        # Full repertoire move tree starting Move 1
-    ├── Chapter01_Model_Games.pgn            # 10 Illustrative grandmaster games
-    └── Chapter01_Exercises.pgn              # 32 Interactive training exercises (8 book + 24 lichess)
+    ├── Chapter00_Repertoire_Tree.pgn ... Chapter03_Repertoire_Tree.pgn
+    ├── Chapter00_Model_Games.pgn ... Chapter03_Model_Games.pgn
+    └── Chapter00_Exercises.pgn ... Chapter03_Exercises.pgn
 ```
 
 ---

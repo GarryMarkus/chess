@@ -16,7 +16,7 @@ Extra requirements: [e.g., include Move-by-Move Q&A, coach notes, verify against
 ```
 
 ## Checklist Before Generating / Recreating Chapters:
-1. **Course & Folder Target**: Confirm target course slug (`yusupov_fundamentals_1`, `yusupov_boost_1`, `lakdawala_london_system`, `lakdawala_1_d6`) defined in `courses.json`. Chapters reside under `chapters/<course_id>/` and PGNs under `PGN Database/<course_id>/`.
+1. **Course & Folder Target**: Confirm target course slug (`yusupov_fundamentals_1`, `yusupov_boost_1`, `lakdawala_london_system`, `lakdawala_1_d6`) defined in `courses.json`. Chapters reside under `chapters/<course_id>/` and PGNs under `My Courses PGN Database/<course_id>/` (symlinked as `PGN Database/`).
 2. **Step A Source Inventory**: Build `coverage_checklist.md` listing every game, exercise, and theory box before writing any code.
 3. **Move 1 Starting Point (Rule B)**: Every demonstrated game starts from Move 1 if the opening moves exist anywhere in the source literature, footnotes, or back-of-the-book game index. FEN is used strictly for diagram-only positions and exercises, with `{ Position given as a starting diagram. }` in the root comment.
 4. **Move-Level Fidelity (Rule A)**: Verify that every move, candidate line, or refutation discussed in commentary is an interactive PGN move (`add_variation()`), not static text inside `{ ... }`. Plain prose references to squares or pieces are permitted, but naked move tokens are strictly forbidden. Never use regex to strip move numbers to evade linters.

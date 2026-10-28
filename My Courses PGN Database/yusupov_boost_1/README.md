@@ -9,22 +9,23 @@ A tournament-grade, master-verified digital PGN database containing all theory c
 | Chapter | Title | Theory | Book Exercises | Lichess Exercises | Total Games | Status |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
 | **01** | The Windmill | 4 | 12 | 24 | **40** | **Complete** |
-| **TOTAL** | **Active Chapters** | **4** | **12** | **24** | **40** | **In Progress** |
+| **02** | Pawn Weaknesses | 6 | 12 | 24 | **42** | **Complete** |
+| **TOTAL** | **Active Chapters** | **10** | **24** | **48** | **82** | **In Progress** |
 
 ---
 
 ## 📁 Directory Structure
 
 ```
-PGN Database/yusupov_boost_1/
+My Courses PGN Database/yusupov_boost_1/
 │
 ├── Chapter01_The_windmill.pgn            # Chapter 1 Master Database (40 games)
-├── Chapter01_The_windmill.ini            # ChessBase configuration & indexing
+├── Chapter02_Pawn_weaknesses.pgn         # Chapter 2 Master Database (42 games)
 │
 ├── modules/                              # Focused modular sub-databases
-│   ├── Chapter01_Theory.pgn              # Theory & Model Examples (4 games)
-│   ├── Chapter01_Book_Exercises.pgn      # In-Book Test Exercises (12 games)
-│   └── Chapter01_Lichess_Exercises.pgn   # Curated Tactical Drills (24 games)
+│   ├── Chapter01_Theory.pgn, Chapter02_Theory.pgn
+│   ├── Chapter01_Book_Exercises.pgn, Chapter02_Book_Exercises.pgn
+│   └── Chapter01_Lichess_Exercises.pgn, Chapter02_Lichess_Exercises.pgn
 │
 └── README.md                             # Curriculum documentation guide
 ```

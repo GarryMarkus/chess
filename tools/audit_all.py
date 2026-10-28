@@ -70,11 +70,17 @@ from pgn_utils import check_unparsed_moves_in_comments
 
 print("\n--- 2. Checking PGN Files for Linter Warnings ---")
 pgn_files = []
-for scan_dir in ['chapters', 'PGN Database']:
-    for root, dirs, files in os.walk(scan_dir):
-        for f in files:
-            if f.endswith('.pgn'):
-                pgn_files.append(os.path.join(root, f))
+seen_realpaths = set()
+for scan_dir in ['chapters', 'My Courses PGN Database', 'PGN Database']:
+    if os.path.exists(scan_dir):
+        for root, dirs, files in os.walk(scan_dir):
+            for f in files:
+                if f.endswith('.pgn'):
+                    p = os.path.join(root, f)
+                    rp = os.path.realpath(p)
+                    if rp not in seen_realpaths:
+                        seen_realpaths.add(rp)
+                        pgn_files.append(p)
 
 print(f"Total .pgn files in chapters/ and PGN Database/: {len(pgn_files)}")
 
