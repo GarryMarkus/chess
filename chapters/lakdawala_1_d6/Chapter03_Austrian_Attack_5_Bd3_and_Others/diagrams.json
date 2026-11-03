@@ -1,317 +1,317 @@
 {
   "3-1": {
-    "title": "The Austrian Attack 5.Bd3 Tabiya (after 5...e5!)",
     "fen": "rnb1kb1r/pp3ppp/2pp1n2/q3p3/3PPP2/2NB4/PPP3PP/R1BQK1NR w KQkq - 0 6",
     "to_move": "White",
-    "source": "Theory Overview",
-    "caption": "Black's hallmark counter-thrust! Challenging White's center immediately without fear of early kingside attacks."
+    "title": "The Austrian Attack 5.Bd3 Tabiya (after 5...e5!)",
+    "caption": "Black's hallmark counter-thrust! Challenging White's center immediately without fear of early kingside attacks.",
+    "source": "Theory Overview"
   },
   "3-2": {
-    "title": "Sion Castro - Azmaiparashvili (after 11...Nc5!?)",
     "fen": "r1b2rk1/pp3pbp/2pp1np1/q1n2P2/4P3/2NB1N2/PPP3PP/R1B1QRK1 w - - 1 12",
     "to_move": "White",
-    "source": "Model Game 17: Sion Castro - Azmaiparashvili",
-    "caption": "Black activates the knight towards d3 and e4, challenging White's aggressive f-pawn push."
+    "title": "Sion Castro - Azmaiparashvili (after 11...Nc5!?)",
+    "caption": "Black activates the knight towards d3 and e4, challenging White's aggressive f-pawn push.",
+    "source": "Model Game 17: Sion Castro - Azmaiparashvili"
   },
   "3-3": {
-    "title": "Hungaski - Felgaer (after 20.Bxb5!)",
     "fen": "r1b1r1n1/p1qn1Nkp/2p3p1/1B2p3/4P2Q/P1N5/1PP3PP/R4R1K b - - 0 20",
     "to_move": "Black",
-    "source": "Model Game 18: Hungaski - Felgaer",
-    "caption": "White executes an aggressive clearance sacrifice for d5, but Black defends accurately."
+    "title": "Hungaski - Felgaer (after 20.Bxb5!)",
+    "caption": "White executes an aggressive clearance sacrifice for d5, but Black defends accurately.",
+    "source": "Model Game 18: Hungaski - Felgaer"
   },
   "3-4": {
-    "title": "Lovlu - Murshed (after 18...b4!)",
     "fen": "r3rbk1/1bqn1p1p/p1pp1np1/8/Pp2PPP1/1NN1BB2/1PP3QP/3R1R1K w - - 0 19",
     "to_move": "White",
-    "source": "Model Game 19: Lovlu - Murshed",
-    "caption": "Black's queenside minority expansion kicks the defending knight, shattering White's center."
+    "title": "Lovlu - Murshed (after 18...b4!)",
+    "caption": "Black's queenside minority expansion kicks the defending knight, shattering White's center.",
+    "source": "Model Game 19: Lovlu - Murshed"
   },
   "3-5": {
-    "title": "Sjugirov - Bocharov (after 20...d5!)",
     "fen": "r3rbk1/pbq2p1p/5Pp1/2ppn1Pn/1p2P3/1N2B2P/PPP1B1Q1/1N1R1RK1 w - - 0 21",
     "to_move": "White",
-    "source": "Model Game 20: Sjugirov - Bocharov",
-    "caption": "The classical principle: meet a wing attack with a central counter-break!"
+    "title": "Sjugirov - Bocharov (after 20...d5!)",
+    "caption": "The classical principle: meet a wing attack with a central counter-break!",
+    "source": "Model Game 20: Sjugirov - Bocharov"
   },
   "3-6": {
-    "title": "Vaseptsov - Kabanov (after 14...Bg4!)",
     "fen": "rn2r1k1/p1q2pbp/2pp1np1/8/1p2PPb1/1N1BBQ2/PPP3PP/3NRRK1 w - - 2 15",
     "to_move": "White",
-    "source": "Model Game 21: Vaseptsov - Kabanov",
-    "caption": "Black exploits White's loose queen placement to win a critical central pawn."
+    "title": "Vaseptsov - Kabanov (after 14...Bg4!)",
+    "caption": "Black exploits White's loose queen placement to win a critical central pawn.",
+    "source": "Model Game 21: Vaseptsov - Kabanov"
   },
   "3-7": {
-    "title": "Garcia Albarracin - Garcia del Castillo (after 19...Qxf6!)",
     "fen": "4rrk1/pp3p1p/2p1bqp1/2n5/6n1/3B2P1/PPP1Q2P/4RRK1 w - - 0 20",
     "to_move": "White",
-    "source": "Model Game 22: Garcia Albarracin - Garcia del Castillo",
-    "caption": "The stunning queen sacrifice that shatters White's combination and leaves Black with overwhelming material."
+    "title": "Garcia Albarracin - Garcia del Castillo (after 19...Qxf6!)",
+    "caption": "The stunning queen sacrifice that shatters White's combination and leaves Black with overwhelming material.",
+    "source": "Model Game 22: Garcia Albarracin - Garcia del Castillo"
   },
   "3-8": {
-    "title": "Motsar - Ianov (after 41...Bxg4!)",
     "fen": "8/5k2/3p1n2/1p1P2p1/2p3b1/P1P1QBK1/2r5/8 w - - 0 42",
     "to_move": "White",
-    "source": "Model Game 23: Motsar - Ianov",
-    "caption": "Lightning out of a clear blue sky! Exploiting tactical geometry to win White's remaining pawns."
+    "title": "Motsar - Ianov (after 41...Bxg4!)",
+    "caption": "Lightning out of a clear blue sky! Exploiting tactical geometry to win White's remaining pawns.",
+    "source": "Model Game 23: Motsar - Ianov"
   },
   "3-9": {
-    "title": "Tal - Rivas Pastor (after 30.a3!!)",
     "fen": "6k1/5pbp/2p3p1/2p5/1qB1rP1P/P7/1r2N1P1/2QR1K1R b - - 0 30",
     "to_move": "Black",
-    "source": "Model Game 24: Tal - Rivas Pastor",
-    "caption": "Mikhail Tal conjures up a brilliant interference resource to defuse Black's kingside pressure."
+    "title": "Tal - Rivas Pastor (after 30.a3!!)",
+    "caption": "Mikhail Tal conjures up a brilliant interference resource to defuse Black's kingside pressure.",
+    "source": "Model Game 24: Tal - Rivas Pastor"
   },
   "3-10": {
-    "title": "Andrades Campo - Felgaer (after 11...Bb4+!)",
     "fen": "rnbqk2r/pp3ppp/2p5/3NP1B1/1b2P1n1/8/PPP3PP/R2QKBNR w KQkq - 9 12",
     "to_move": "White",
-    "source": "Model Game 25: Andrades Campo - Felgaer",
-    "caption": "Black declines White's perpetual repetition and plays for a win with an active bishop interposition."
+    "title": "Andrades Campo - Felgaer (after 11...Bb4+!)",
+    "caption": "Black declines White's perpetual repetition and plays for a win with an active bishop interposition.",
+    "source": "Model Game 25: Andrades Campo - Felgaer"
   },
   "3-11": {
-    "title": "Fernandez Aguado - Rivas Pastor (after 37...Rd8!)",
     "fen": "1Q1r4/1p2q2p/k1p5/p7/P4R2/6KP/6P1/8 w - - 11 38",
     "to_move": "White",
-    "source": "Model Game 26: Fernandez Aguado - Rivas Pastor",
-    "caption": "The incredible queen trap! White's centralized queen is completely surrounded on the open board."
+    "title": "Fernandez Aguado - Rivas Pastor (after 37...Rd8!)",
+    "caption": "The incredible queen trap! White's centralized queen is completely surrounded on the open board.",
+    "source": "Model Game 26: Fernandez Aguado - Rivas Pastor"
   },
   "3-12": {
-    "title": "Schulz - Conquest (after 25...Bxb2+!)",
     "fen": "r3kr2/6p1/1n4P1/p1p1p1Bp/q3P1n1/1p1P3N/1b1NQ2P/2KR1R2 w q - 0 26",
     "to_move": "White",
-    "source": "Model Game 27: Schulz - Conquest",
-    "caption": "The thematic sacrifice shatters White's king defenses, forcing mate in three moves."
+    "title": "Schulz - Conquest (after 25...Bxb2+!)",
+    "caption": "The thematic sacrifice shatters White's king defenses, forcing mate in three moves.",
+    "source": "Model Game 27: Schulz - Conquest"
   },
   "3-13": {
-    "title": "Berg - Ciemniak (after 32...c5!)",
     "fen": "8/4kp2/p3br2/2p1n1p1/P3Pr1p/3BN2P/2PR2P1/4K2R w - - 0 33",
     "to_move": "White",
-    "source": "Model Game 28: Berg - Ciemniak",
-    "caption": "Black's decisive breakthrough threat of ...c4 wins the e4 pawn and seals the endgame victory."
+    "title": "Berg - Ciemniak (after 32...c5!)",
+    "caption": "Black's decisive breakthrough threat of ...c4 wins the e4 pawn and seals the endgame victory.",
+    "source": "Model Game 28: Berg - Ciemniak"
   },
   "ex3-1": {
-    "title": "Exercise 3-1: Sjugirov - Bocharov (Move 31)",
     "fen": "1B3bk1/pbQ2p1p/5P2/6Pp/1ppq4/3nr2P/PP1R3K/1N3R2 b - - 3 31",
     "to_move": "Black",
-    "source": "Model Game 20: Sjugirov - Bocharov",
-    "caption": "Black to move and deliver a forced checkmate in four moves!"
+    "title": "Exercise 3-1: Sjugirov - Bocharov (Move 31)",
+    "caption": "Black to move and deliver a forced checkmate in four moves!",
+    "source": "Model Game 20: Sjugirov - Bocharov"
   },
   "ex3-2": {
-    "title": "Exercise 3-2: Hungaski - Felgaer (Move 20)",
     "fen": "r1b1r1n1/p1qn1Nkp/2p3p1/1p2p3/4P2Q/P1NB4/1PP3PP/R4R1K w - - 1 20",
     "to_move": "White",
-    "source": "Model Game 18: Hungaski - Felgaer",
-    "caption": "Find White's dynamic clearance sacrifice to bring fresh pieces into the attack."
+    "title": "Exercise 3-2: Hungaski - Felgaer (Move 20)",
+    "caption": "Find White's dynamic clearance sacrifice to bring fresh pieces into the attack.",
+    "source": "Model Game 18: Hungaski - Felgaer"
   },
   "ex3-3": {
-    "title": "Exercise 3-3: Lovlu - Murshed (Move 21)",
     "fen": "r3rbk1/1bq2p1p/p1pp1np1/8/P3PP2/1NP1BB2/2P3QP/3R1R1K b - - 0 21",
     "to_move": "Black",
-    "source": "Model Game 19: Lovlu - Murshed",
-    "caption": "Find the tactical strike that exploits White's loose queen."
+    "title": "Exercise 3-3: Lovlu - Murshed (Move 21)",
+    "caption": "Find the tactical strike that exploits White's loose queen.",
+    "source": "Model Game 19: Lovlu - Murshed"
   },
   "ex3-4": {
-    "title": "Exercise 3-4: Garcia Albarracin - Garcia del Castillo (Move 19)",
     "fen": "4rrk1/pp3p1p/2p1bNp1/2n1q3/6n1/3B2P1/PPP1Q2P/4RRK1 b - - 1 19",
     "to_move": "Black",
-    "source": "Model Game 22: Garcia Albarracin - Garcia del Castillo",
-    "caption": "White plays 19.Nf6+. Should Black retreat the king or accept the queen sacrifice?"
+    "title": "Exercise 3-4: Garcia Albarracin - Garcia del Castillo (Move 19)",
+    "caption": "White plays 19.Nf6+. Should Black retreat the king or accept the queen sacrifice?",
+    "source": "Model Game 22: Garcia Albarracin - Garcia del Castillo"
   },
   "ex3-5": {
-    "title": "Exercise 3-5: Tal - Rivas Pastor (Move 61)",
     "fen": "4k3/2R5/5K1N/8/5Pp1/P7/6rp/8 w - - 10 61",
     "to_move": "White",
-    "source": "Model Game 24: Tal - Rivas Pastor",
-    "caption": "Find Mikhail Tal's killer knight move that either mates or wipes out Black's pawns."
+    "title": "Exercise 3-5: Tal - Rivas Pastor (Move 61)",
+    "caption": "Find Mikhail Tal's killer knight move that either mates or wipes out Black's pawns.",
+    "source": "Model Game 24: Tal - Rivas Pastor"
   },
   "ex3-6": {
-    "title": "Exercise 3-6: Fernandez Aguado - Rivas Pastor (Move 36)",
     "fen": "1Q6/1p5p/k1p5/p7/P4R1K/4q2P/6P1/3r4 b - - 8 36",
     "to_move": "Black",
-    "source": "Model Game 26: Fernandez Aguado - Rivas Pastor",
-    "caption": "Black to play and trap White's queen in broad daylight!"
+    "title": "Exercise 3-6: Fernandez Aguado - Rivas Pastor (Move 36)",
+    "caption": "Black to play and trap White's queen in broad daylight!",
+    "source": "Model Game 26: Fernandez Aguado - Rivas Pastor"
   },
   "ex3-7": {
-    "title": "Exercise 3-7: Schulz - Conquest (Move 25)",
     "fen": "r3kr2/6p1/1n4P1/p1p1p1Bp/q2bP1n1/1p1P3N/1P1NQ2P/2KR1R2 b q - 1 25",
     "to_move": "Black",
-    "source": "Model Game 27: Schulz - Conquest",
-    "caption": "Black to play and force checkmate in three moves!"
+    "title": "Exercise 3-7: Schulz - Conquest (Move 25)",
+    "caption": "Black to play and force checkmate in three moves!",
+    "source": "Model Game 27: Schulz - Conquest"
   },
   "ex3-8": {
-    "title": "Exercise 3-8: Berg - Ciemniak (Move 32)",
     "fen": "8/4kp2/p1p1br2/4n1p1/P3Pr1p/3BN2P/2PR2P1/4K2R b - - 0 32",
     "to_move": "Black",
-    "source": "Model Game 28: Berg - Ciemniak",
-    "caption": "How does Black make decisive progress on the queenside?"
+    "title": "Exercise 3-8: Berg - Ciemniak (Move 32)",
+    "caption": "How does Black make decisive progress on the queenside?",
+    "source": "Model Game 28: Berg - Ciemniak"
   },
   "lic-1": {
-    "title": "Lichess Exercise 1 (Rating 607)",
     "fen": "2kr3r/p1p1Rpp1/2p2n1p/8/8/1P6/P1P2PPP/RNB3K1 b - - 0 16",
     "to_move": "Black",
-    "source": "Lichess Puzzle #007XE",
-    "caption": "Rating: 607 | Black to play."
+    "title": "Lichess Exercise 1 (Rating 607)",
+    "caption": "Rating: 607 | Black to play.",
+    "source": "Lichess Puzzle #007XE"
   },
   "lic-2": {
-    "title": "Lichess Exercise 2 (Rating 653)",
     "fen": "2kr3r/ppp2p2/2nb1n1p/4q1p1/Q1N5/2P1B3/PP2NPPP/R4RK1 b - - 3 13",
     "to_move": "Black",
-    "source": "Lichess Puzzle #00ad3",
-    "caption": "Rating: 653 | Black to play."
+    "title": "Lichess Exercise 2 (Rating 653)",
+    "caption": "Rating: 653 | Black to play.",
+    "source": "Lichess Puzzle #00ad3"
   },
   "lic-3": {
-    "title": "Lichess Exercise 3 (Rating 812)",
     "fen": "3r2k1/pp3ppp/2p3b1/2n3P1/2B2q1P/5N2/PPP1QP2/4R1K1 w - - 0 24",
     "to_move": "White",
-    "source": "Lichess Puzzle #00HEh",
-    "caption": "Rating: 812 | White to play."
+    "title": "Lichess Exercise 3 (Rating 812)",
+    "caption": "Rating: 812 | White to play.",
+    "source": "Lichess Puzzle #00HEh"
   },
   "lic-4": {
-    "title": "Lichess Exercise 4 (Rating 900)",
     "fen": "4r1k1/p1p2ppp/2p1r3/3q4/P2B4/1P1P4/2Q2PPP/2R1R1K1 b - - 0 21",
     "to_move": "Black",
-    "source": "Lichess Puzzle #00eNe",
-    "caption": "Rating: 900 | Black to play."
+    "title": "Lichess Exercise 4 (Rating 900)",
+    "caption": "Rating: 900 | Black to play.",
+    "source": "Lichess Puzzle #00eNe"
   },
   "lic-5": {
-    "title": "Lichess Exercise 5 (Rating 1087)",
     "fen": "5rk1/6bp/1pQ1p1p1/1Pp5/2P4q/4N2P/5PP1/1R4K1 b - - 1 32",
     "to_move": "Black",
-    "source": "Lichess Puzzle #01KyF",
-    "caption": "Rating: 1087 | Black to play."
+    "title": "Lichess Exercise 5 (Rating 1087)",
+    "caption": "Rating: 1087 | Black to play.",
+    "source": "Lichess Puzzle #01KyF"
   },
   "lic-6": {
-    "title": "Lichess Exercise 6 (Rating 1252)",
     "fen": "2r5/1p6/p2p3R/3qpkP1/4np2/3B4/PP6/1K4R1 w - - 0 32",
     "to_move": "White",
-    "source": "Lichess Puzzle #01KVi",
-    "caption": "Rating: 1252 | White to play."
+    "title": "Lichess Exercise 6 (Rating 1252)",
+    "caption": "Rating: 1252 | White to play.",
+    "source": "Lichess Puzzle #01KVi"
   },
   "lic-7": {
-    "title": "Lichess Exercise 7 (Rating 1264)",
     "fen": "8/p7/2R3p1/4Nn2/2P2k1p/7K/Pr6/8 w - - 4 51",
     "to_move": "White",
-    "source": "Lichess Puzzle #00ft3",
-    "caption": "Rating: 1264 | White to play."
+    "title": "Lichess Exercise 7 (Rating 1264)",
+    "caption": "Rating: 1264 | White to play.",
+    "source": "Lichess Puzzle #00ft3"
   },
   "lic-8": {
-    "title": "Lichess Exercise 8 (Rating 1328)",
     "fen": "r6k/3nq1pp/3pBp2/2p1nP2/1p2R2Q/1P5P/r5P1/2B1R1K1 w - - 7 32",
     "to_move": "White",
-    "source": "Lichess Puzzle #01EMd",
-    "caption": "Rating: 1328 | White to play."
+    "title": "Lichess Exercise 8 (Rating 1328)",
+    "caption": "Rating: 1328 | White to play.",
+    "source": "Lichess Puzzle #01EMd"
   },
   "lic-9": {
-    "title": "Lichess Exercise 9 (Rating 1582)",
     "fen": "6rk/5R2/3p1q1p/3P2pQ/1P2P3/3P1p1P/P1r3PB/1R5K b - - 1 28",
     "to_move": "Black",
-    "source": "Lichess Puzzle #01LaG",
-    "caption": "Rating: 1582 | Black to play."
+    "title": "Lichess Exercise 9 (Rating 1582)",
+    "caption": "Rating: 1582 | Black to play.",
+    "source": "Lichess Puzzle #01LaG"
   },
   "lic-10": {
-    "title": "Lichess Exercise 10 (Rating 1624)",
     "fen": "3r1rk1/2p2ppp/N1n1p1bq/1p5n/3P4/P1B2P2/1P2B1PP/2RQR2K b - - 0 20",
     "to_move": "Black",
-    "source": "Lichess Puzzle #01bS3",
-    "caption": "Rating: 1624 | Black to play."
+    "title": "Lichess Exercise 10 (Rating 1624)",
+    "caption": "Rating: 1624 | Black to play.",
+    "source": "Lichess Puzzle #01bS3"
   },
   "lic-11": {
-    "title": "Lichess Exercise 11 (Rating 1671)",
     "fen": "r1b3k1/pp4b1/n1pqprQ1/4p3/2P2PP1/P2B4/1P6/R1B1K2R w KQ - 2 20",
     "to_move": "White",
-    "source": "Lichess Puzzle #00Ueq",
-    "caption": "Rating: 1671 | White to play."
+    "title": "Lichess Exercise 11 (Rating 1671)",
+    "caption": "Rating: 1671 | White to play.",
+    "source": "Lichess Puzzle #00Ueq"
   },
   "lic-12": {
-    "title": "Lichess Exercise 12 (Rating 1692)",
     "fen": "4r3/6K1/8/4R1P1/1PpP4/P1P3k1/8/4b3 b - - 6 52",
     "to_move": "Black",
-    "source": "Lichess Puzzle #01H66",
-    "caption": "Rating: 1692 | Black to play."
+    "title": "Lichess Exercise 12 (Rating 1692)",
+    "caption": "Rating: 1692 | Black to play.",
+    "source": "Lichess Puzzle #01H66"
   },
   "lic-13": {
-    "title": "Lichess Exercise 13 (Rating 1787)",
     "fen": "4r1k1/pp1b3p/2p1r2B/3p3p/4pQq1/8/P5PP/R4R1K w - - 10 30",
     "to_move": "White",
-    "source": "Lichess Puzzle #01yjb",
-    "caption": "Rating: 1787 | White to play."
+    "title": "Lichess Exercise 13 (Rating 1787)",
+    "caption": "Rating: 1787 | White to play.",
+    "source": "Lichess Puzzle #01yjb"
   },
   "lic-14": {
-    "title": "Lichess Exercise 14 (Rating 1799)",
     "fen": "r4rk1/ppp2pbp/3q1np1/8/8/1P2PQ2/PBPP2PP/RN3RK1 b - - 4 13",
     "to_move": "Black",
-    "source": "Lichess Puzzle #029pZ",
-    "caption": "Rating: 1799 | Black to play."
+    "title": "Lichess Exercise 14 (Rating 1799)",
+    "caption": "Rating: 1799 | Black to play.",
+    "source": "Lichess Puzzle #029pZ"
   },
   "lic-15": {
-    "title": "Lichess Exercise 15 (Rating 1825)",
     "fen": "5rk1/p4ppp/1p6/1Qb1P3/8/P4N2/1Pq2PPP/4R1K1 b - - 2 28",
     "to_move": "Black",
-    "source": "Lichess Puzzle #01Wnj",
-    "caption": "Rating: 1825 | Black to play."
+    "title": "Lichess Exercise 15 (Rating 1825)",
+    "caption": "Rating: 1825 | Black to play.",
+    "source": "Lichess Puzzle #01Wnj"
   },
   "lic-16": {
-    "title": "Lichess Exercise 16 (Rating 2037)",
     "fen": "r2qkbnr/pp4pp/2p2p2/4n2b/2B1P3/2N2N2/PPP1Q1PP/R1B2RK1 b kq - 1 10",
     "to_move": "Black",
-    "source": "Lichess Puzzle #00C3O",
-    "caption": "Rating: 2037 | Black to play."
+    "title": "Lichess Exercise 16 (Rating 2037)",
+    "caption": "Rating: 2037 | Black to play.",
+    "source": "Lichess Puzzle #00C3O"
   },
   "lic-17": {
-    "title": "Lichess Exercise 17 (Rating 2083)",
     "fen": "7k/r2q4/p5R1/NpPp1r1p/1P1P2nK/3QN1P1/P7/7R b - - 6 36",
     "to_move": "Black",
-    "source": "Lichess Puzzle #01zxR",
-    "caption": "Rating: 2083 | Black to play."
+    "title": "Lichess Exercise 17 (Rating 2083)",
+    "caption": "Rating: 2083 | Black to play.",
+    "source": "Lichess Puzzle #01zxR"
   },
   "lic-18": {
-    "title": "Lichess Exercise 18 (Rating 2092)",
     "fen": "8/2N5/8/1p4p1/1P3k1p/P4b1P/5K2/8 w - - 0 54",
     "to_move": "White",
-    "source": "Lichess Puzzle #00wiq",
-    "caption": "Rating: 2092 | White to play."
+    "title": "Lichess Exercise 18 (Rating 2092)",
+    "caption": "Rating: 2092 | White to play.",
+    "source": "Lichess Puzzle #00wiq"
   },
   "lic-19": {
-    "title": "Lichess Exercise 19 (Rating 2127)",
     "fen": "3r2k1/5p2/1p2p2p/q3P3/5P1p/P4Q2/6PK/2R5 w - - 0 35",
     "to_move": "White",
-    "source": "Lichess Puzzle #01vLC",
-    "caption": "Rating: 2127 | White to play."
+    "title": "Lichess Exercise 19 (Rating 2127)",
+    "caption": "Rating: 2127 | White to play.",
+    "source": "Lichess Puzzle #01vLC"
   },
   "lic-20": {
-    "title": "Lichess Exercise 20 (Rating 2264)",
     "fen": "r7/p4kp1/1p4p1/2qNn3/Q7/4PP2/PP3K2/6R1 w - - 1 26",
     "to_move": "White",
-    "source": "Lichess Puzzle #00Gz6",
-    "caption": "Rating: 2264 | White to play."
+    "title": "Lichess Exercise 20 (Rating 2264)",
+    "caption": "Rating: 2264 | White to play.",
+    "source": "Lichess Puzzle #00Gz6"
   },
   "lic-21": {
-    "title": "Lichess Exercise 21 (Rating 2417)",
     "fen": "2n5/p1k5/7p/5Kp1/P1B2pP1/5P2/7P/8 b - - 1 46",
     "to_move": "Black",
-    "source": "Lichess Puzzle #01TCa",
-    "caption": "Rating: 2417 | Black to play."
+    "title": "Lichess Exercise 21 (Rating 2417)",
+    "caption": "Rating: 2417 | Black to play.",
+    "source": "Lichess Puzzle #01TCa"
   },
   "lic-22": {
-    "title": "Lichess Exercise 22 (Rating 2418)",
     "fen": "1k3q1r/1p3P2/p1p1Q3/3pb3/4p3/8/PP4PP/1R3R1K b - - 2 28",
     "to_move": "Black",
-    "source": "Lichess Puzzle #01y0W",
-    "caption": "Rating: 2418 | Black to play."
+    "title": "Lichess Exercise 22 (Rating 2418)",
+    "caption": "Rating: 2418 | Black to play.",
+    "source": "Lichess Puzzle #01y0W"
   },
   "lic-23": {
-    "title": "Lichess Exercise 23 (Rating 2558)",
     "fen": "3r1rk1/2p1q1p1/p7/Q2Rp2b/7P/2N1P1B1/PP3P2/2K5 w - - 2 25",
     "to_move": "White",
-    "source": "Lichess Puzzle #01icD",
-    "caption": "Rating: 2558 | White to play."
+    "title": "Lichess Exercise 23 (Rating 2558)",
+    "caption": "Rating: 2558 | White to play.",
+    "source": "Lichess Puzzle #01icD"
   },
   "lic-24": {
-    "title": "Lichess Exercise 24 (Rating 2624)",
     "fen": "4b1k1/4Pr2/3R2pp/1ppBP2q/8/PP4P1/2P4P/3R3K w - - 3 39",
     "to_move": "White",
-    "source": "Lichess Puzzle #004zh",
-    "caption": "Rating: 2624 | White to play."
+    "title": "Lichess Exercise 24 (Rating 2624)",
+    "caption": "Rating: 2624 | White to play.",
+    "source": "Lichess Puzzle #004zh"
   }
 }

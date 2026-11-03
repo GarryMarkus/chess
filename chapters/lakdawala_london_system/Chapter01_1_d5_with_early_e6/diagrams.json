@@ -1,310 +1,310 @@
 {
   "1-1": {
-    "title": "The London System Tabiya (after 6.Ngf3)",
     "fen": "r1bqkb1r/pp3ppp/2n1pn2/2pp4/3P1B2/2P1PN2/PP1N1PPP/R2QKB1R b KQkq - 1 6",
     "to_move": "Black",
-    "source": "Theory Overview",
-    "caption": "The core tabiya against 1...d5 and early ...e6. White solidly supports d4 and mobilizes piece play."
+    "title": "The London System Tabiya (after 6.Ngf3)",
+    "caption": "The core tabiya against 1...d5 and early ...e6. White solidly supports d4 and mobilizes piece play.",
+    "source": "Theory Overview"
   },
   "1-2": {
-    "title": "Lakdawala - Ilfeld (after 18...Nxe5)",
     "fen": "2r2rk1/1q3ppp/np2p3/p1ppn3/3P1P2/P1RP1NP1/1P2QP1P/2R3K1 w - - 0 19",
     "to_move": "White",
-    "source": "Model Game 2: Lakdawala - Ilfeld",
-    "caption": "White recaptures 19.Qxe5, launching an unstoppable pawn storm on the kingside."
+    "title": "Lakdawala - Ilfeld (after 18...Nxe5)",
+    "caption": "White recaptures 19.Qxe5, launching an unstoppable pawn storm on the kingside.",
+    "source": "Model Game 2: Lakdawala - Ilfeld"
   },
   "1-3": {
-    "title": "Lakdawala's Kingside Assault (29.f5!)",
     "fen": "5r2/1q3p1k/1p2p3/3p1PQp/nP1N2p1/2RP4/5P2/6K1 b - - 0 29",
     "to_move": "Black",
-    "source": "Model Game 2: Lakdawala - Ilfeld",
-    "caption": "29.f5! breaks open Black's king barrier, threatening lethal checks."
+    "title": "Lakdawala's Kingside Assault (29.f5!)",
+    "caption": "29.f5! breaks open Black's king barrier, threatening lethal checks.",
+    "source": "Model Game 2: Lakdawala - Ilfeld"
   },
   "1-4": {
-    "title": "McKenna - MacRae (after 10...f5?)",
     "fen": "r1bqk2r/pppnb1pp/4p3/5p2/3PN3/3B1NP1/PPP2PP1/R2QK2R w KQkq - 0 11",
     "to_move": "White",
-    "source": "Model Game 3: McKenna - MacRae",
-    "caption": "10...f5? compromises Black's e5 outpost and king shelter, inviting an immediate attack."
+    "title": "McKenna - MacRae (after 10...f5?)",
+    "caption": "10...f5? compromises Black's e5 outpost and king shelter, inviting an immediate attack.",
+    "source": "Model Game 3: McKenna - MacRae"
   },
   "1-5": {
-    "title": "Pri\u00e9 - Flear (after 11...a6)",
     "fen": "r1bqr1k1/1p1n1ppp/p1n1p3/2ppP3/8/2PBPNB1/PP3PPP/R2QK2R w KQ - 0 12",
     "to_move": "White",
-    "source": "Model Game 4: Pri\u00e9 - Flear",
-    "caption": "White holds a lasting clamp with the advanced e5 pawn and active bishop pair."
+    "title": "Prié - Flear (after 11...a6)",
+    "caption": "White holds a lasting clamp with the advanced e5 pawn and active bishop pair.",
+    "source": "Model Game 4: Prié - Flear"
   },
   "1-6": {
-    "title": "Pri\u00e9's Immortal Greek Gift (13.Bxh7+!!)",
     "fen": "r4rk1/pp1b1ppB/2n1p3/2qp4/8/2P1P3/PP1N1PPP/R2QK2R b KQ - 0 13",
     "to_move": "Black",
-    "source": "Model Game 5: Pri\u00e9 - Svetushkin",
-    "caption": "13.Bxh7+!! shatters Black's king defense, leading to a decisive knight fork and mating attack."
+    "title": "Prié's Immortal Greek Gift (13.Bxh7+!!)",
+    "caption": "13.Bxh7+!! shatters Black's king defense, leading to a decisive knight fork and mating attack.",
+    "source": "Model Game 5: Prié - Svetushkin"
   },
   "1-7": {
-    "title": "Larsen's Queenside Clamp (15.b4!)",
     "fen": "2r1brk1/pp2bppp/1q2pn2/n2p4/PP1P1B2/2P2N1P/2BN1PP1/RQ2R1K1 b - - 0 15",
     "to_move": "Black",
-    "source": "Model Game 6: Larsen - Garcia Padron",
-    "caption": "15.b4! secures the c4 outpost and completely freezes Black's queenside counterplay."
+    "title": "Larsen's Queenside Clamp (15.b4!)",
+    "caption": "15.b4! secures the c4 outpost and completely freezes Black's queenside counterplay.",
+    "source": "Model Game 6: Larsen - Garcia Padron"
   },
   "1-8": {
-    "title": "Stefanova's Annihilation (21.Bxg6!)",
     "fen": "r1q1r1k1/p3b2p/bp2pnBB/3p4/3P2P1/2P2N2/PP5P/RQ3RK1 b - - 0 21",
     "to_move": "Black",
-    "source": "Model Game 7: Stefanova - Rodriguez Lopez",
-    "caption": "21.Bxg6! decisively destroys the pawn shelter around Black's king."
+    "title": "Stefanova's Annihilation (21.Bxg6!)",
+    "caption": "21.Bxg6! decisively destroys the pawn shelter around Black's king.",
+    "source": "Model Game 7: Stefanova - Rodriguez Lopez"
   },
   "1-9": {
-    "title": "Bruno's Rook Deflection (13.Rh6+!)",
     "fen": "r1bq3r/pp3pp1/2n1p1kR/2pp2P1/3P1BQ1/2P1P3/PP1N1PP1/R3K3 b Q - 2 13",
     "to_move": "Black",
-    "source": "Model Game 8: Bruno - Opacic",
-    "caption": "13.Rh6+! forces mate after 13...gxh6 14.gxh6+ Kh7 15.Qg7#."
+    "title": "Bruno's Rook Deflection (13.Rh6+!)",
+    "caption": "13.Rh6+! forces mate after 13...gxh6 14.gxh6+ Kh7 15.Qg7#.",
+    "source": "Model Game 8: Bruno - Opacic"
   },
   "1-10": {
-    "title": "Agamaliev's Central Breakthrough (17.e6!)",
     "fen": "r1b1r1k1/p1q1bppp/1p2P1n1/2p4Q/3pPP2/3B2B1/PP1N2PP/R4RK1 b - - 0 17",
     "to_move": "Black",
-    "source": "Model Game 9: Agamaliev - Abbasov",
-    "caption": "17.e6! tears Black's pawn defense apart and initiates a lethal rolling pawn advance."
+    "title": "Agamaliev's Central Breakthrough (17.e6!)",
+    "caption": "17.e6! tears Black's pawn defense apart and initiates a lethal rolling pawn advance.",
+    "source": "Model Game 9: Agamaliev - Abbasov"
   },
   "1-11": {
-    "title": "Bitoon's Breakthrough (20.b6!)",
     "fen": "1k1r3r/ppqbb1p1/1P2pp1p/n7/2N1B1P1/2P2N2/P3QPP1/1R3RK1 b - - 0 20",
     "to_move": "Black",
-    "source": "Model Game 10: Bitoon - Wang",
-    "caption": "20.b6! explodes the queenside defense and tears open lines against Black's king."
+    "title": "Bitoon's Breakthrough (20.b6!)",
+    "caption": "20.b6! explodes the queenside defense and tears open lines against Black's king.",
+    "source": "Model Game 10: Bitoon - Wang"
   },
   "1-12": {
-    "title": "Lakdawala's Central Pin (13.Ne4!)",
     "fen": "r1b2rk1/1p2qpp1/p1n1pn1p/2b5/2B1N2B/4PN2/PPQ2PPP/3RK2R b K - 1 13",
     "to_move": "Black",
-    "source": "Model Game 11: Lakdawala - Graves",
-    "caption": "13.Ne4! exploits the pin on the f6 knight and increases central pressure."
+    "title": "Lakdawala's Central Pin (13.Ne4!)",
+    "caption": "13.Ne4! exploits the pin on the f6 knight and increases central pressure.",
+    "source": "Model Game 11: Lakdawala - Graves"
   },
   "ex1-1": {
-    "title": "Exercise 1-1: Lakdawala - Ilfeld (Move 34)",
     "fen": "6r1/1q3pk1/1pR1p3/3p1P2/1P1N2pQ/3P4/1n3P2/6K1 w - - 7 34",
     "to_move": "White",
-    "source": "Game 2: Lakdawala - Ilfeld",
-    "caption": "Find the decisive clearance sacrifice that delivers immediate checkmate."
+    "title": "Exercise 1-1: Lakdawala - Ilfeld (Move 34)",
+    "caption": "Find the decisive clearance sacrifice that delivers immediate checkmate.",
+    "source": "Game 2: Lakdawala - Ilfeld"
   },
   "ex1-2": {
-    "title": "Exercise 1-2: McKenna - MacRae (Move 19)",
     "fen": "r1bq3r/1p2k1pp/p3pb2/1B1pNp2/3P1PP1/8/PPP1Q1P1/2KR3R w - - 0 19",
     "to_move": "White",
-    "source": "Game 3: McKenna - MacRae",
-    "caption": "Where should White's bishop retreat to maintain maximum attacking tension?"
+    "title": "Exercise 1-2: McKenna - MacRae (Move 19)",
+    "caption": "Where should White's bishop retreat to maintain maximum attacking tension?",
+    "source": "Game 3: McKenna - MacRae"
   },
   "ex1-3": {
-    "title": "Exercise 1-3: Pri\u00e9 - Flear (Move 47)",
     "fen": "5qk1/5p1p/4p1pP/4P1B1/1pbrP3/4R1Q1/5PPK/8 w - - 4 47",
     "to_move": "White",
-    "source": "Game 4: Pri\u00e9 - Flear",
-    "caption": "Find White's queen manoeuvre that paralyzes Black and targets the back rank."
+    "title": "Exercise 1-3: Prié - Flear (Move 47)",
+    "caption": "Find White's queen manoeuvre that paralyzes Black and targets the back rank.",
+    "source": "Game 4: Prié - Flear"
   },
   "ex1-4": {
-    "title": "Exercise 1-4: Pri\u00e9 - Svetushkin (Move 13)",
     "fen": "r4rk1/pp1b1ppp/2n1p3/2qp4/8/2PBP3/PP1N1PPP/R2QK2R w KQ - 0 13",
     "to_move": "White",
-    "source": "Game 5: Pri\u00e9 - Svetushkin",
-    "caption": "Execute the devastating bishop sacrifice that shatters Black's king shelter."
+    "title": "Exercise 1-4: Prié - Svetushkin (Move 13)",
+    "caption": "Execute the devastating bishop sacrifice that shatters Black's king shelter.",
+    "source": "Game 5: Prié - Svetushkin"
   },
   "ex1-5": {
-    "title": "Exercise 1-5: Larsen - Garcia Padron (Move 15)",
     "fen": "2r1brk1/pp2bppp/1q2pn2/n2p4/P2P1B2/2P2N1P/1PBN1PP1/RQ2R1K1 w - - 1 15",
     "to_move": "White",
-    "source": "Game 6: Larsen - Garcia Padron",
-    "caption": "Find Larsen's space-gaining thrust on the queenside that establishes full positional dominance."
+    "title": "Exercise 1-5: Larsen - Garcia Padron (Move 15)",
+    "caption": "Find Larsen's space-gaining thrust on the queenside that establishes full positional dominance.",
+    "source": "Game 6: Larsen - Garcia Padron"
   },
   "ex1-6": {
-    "title": "Exercise 1-6: Stefanova - Rodriguez Lopez (Move 21)",
     "fen": "r1q1r1k1/p3b2p/bp2pnpB/3p4/3P2P1/2PB1N2/PP5P/RQ3RK1 w - - 2 21",
     "to_move": "White",
-    "source": "Game 7: Stefanova - Rodriguez Lopez",
-    "caption": "Calculate the tactical destruction of Black's g6 pawn that finishes the game immediately."
+    "title": "Exercise 1-6: Stefanova - Rodriguez Lopez (Move 21)",
+    "caption": "Calculate the tactical destruction of Black's g6 pawn that finishes the game immediately.",
+    "source": "Game 7: Stefanova - Rodriguez Lopez"
   },
   "ex1-7": {
-    "title": "Exercise 1-7: Bruno - Opacic (Move 9)",
     "fen": "r1bq1rk1/pp2bppp/2n1p3/2pp4/3P1BnP/2PBPN2/PP1N1PP1/R2QK2R w KQ - 1 9",
     "to_move": "White",
-    "source": "Game 8: Bruno - Opacic",
-    "caption": "Black has played carelessly on the flank. Deliver the decisive tactical punishment."
+    "title": "Exercise 1-7: Bruno - Opacic (Move 9)",
+    "caption": "Black has played carelessly on the flank. Deliver the decisive tactical punishment.",
+    "source": "Game 8: Bruno - Opacic"
   },
   "ex1-8": {
-    "title": "Exercise 1-8: Agamaliev - Abbasov (Move 17)",
     "fen": "r1b1r1k1/p1q1bppp/1p4n1/2p1P2Q/3pPP2/3B2B1/PP1N2PP/R4RK1 w - - 3 17",
     "to_move": "White",
-    "source": "Game 9: Agamaliev - Abbasov",
-    "caption": "Find the devastating central pawn break that blows apart Black's entire defense."
+    "title": "Exercise 1-8: Agamaliev - Abbasov (Move 17)",
+    "caption": "Find the devastating central pawn break that blows apart Black's entire defense.",
+    "source": "Game 9: Agamaliev - Abbasov"
   },
   "lic-1": {
-    "title": "Lichess Exercise 1 (Rating 653)",
     "fen": "2kr3r/ppp2p2/2nb1n1p/4q1p1/Q1N5/2P1B3/PP2NPPP/R4RK1 b - - 3 13",
     "to_move": "Black",
-    "source": "Lichess Puzzle #00ad3",
-    "caption": "Rating: 653 | Black to play."
+    "title": "Lichess Exercise 1 (Rating 653)",
+    "caption": "Rating: 653 | Black to play.",
+    "source": "Lichess Puzzle #00ad3"
   },
   "lic-2": {
-    "title": "Lichess Exercise 2 (Rating 729)",
     "fen": "rnbq1rk1/1pp2ppn/p2pp3/6bQ/2PPP3/2N5/PP1N1PP1/R3KB1R w KQ - 0 11",
     "to_move": "White",
-    "source": "Lichess Puzzle #01k4A",
-    "caption": "Rating: 729 | White to play."
+    "title": "Lichess Exercise 2 (Rating 729)",
+    "caption": "Rating: 729 | White to play.",
+    "source": "Lichess Puzzle #01k4A"
   },
   "lic-3": {
-    "title": "Lichess Exercise 3 (Rating 987)",
     "fen": "8/pp1k4/3P2P1/2PK1n2/P5N1/7p/8/8 b - - 4 44",
     "to_move": "Black",
-    "source": "Lichess Puzzle #01tbt",
-    "caption": "Rating: 987 | Black to play."
+    "title": "Lichess Exercise 3 (Rating 987)",
+    "caption": "Rating: 987 | Black to play.",
+    "source": "Lichess Puzzle #01tbt"
   },
   "lic-4": {
-    "title": "Lichess Exercise 4 (Rating 989)",
     "fen": "2r3k1/1Q3ppp/2pB4/2Pp1b1n/3p3K/P4P2/6qP/R3R3 w - - 0 25",
     "to_move": "White",
-    "source": "Lichess Puzzle #0192c",
-    "caption": "Rating: 989 | White to play."
+    "title": "Lichess Exercise 4 (Rating 989)",
+    "caption": "Rating: 989 | White to play.",
+    "source": "Lichess Puzzle #0192c"
   },
   "lic-5": {
-    "title": "Lichess Exercise 5 (Rating 1119)",
     "fen": "3rk2r/2qn2p1/p1Q1p3/3n3p/8/8/PP4PP/5R1K w k - 0 24",
     "to_move": "White",
-    "source": "Lichess Puzzle #005nD",
-    "caption": "Rating: 1119 | White to play."
+    "title": "Lichess Exercise 5 (Rating 1119)",
+    "caption": "Rating: 1119 | White to play.",
+    "source": "Lichess Puzzle #005nD"
   },
   "lic-6": {
-    "title": "Lichess Exercise 6 (Rating 1146)",
     "fen": "8/6p1/5bk1/N6p/8/1P6/6PP/3rRK2 b - - 2 45",
     "to_move": "Black",
-    "source": "Lichess Puzzle #01DJq",
-    "caption": "Rating: 1146 | Black to play."
+    "title": "Lichess Exercise 6 (Rating 1146)",
+    "caption": "Rating: 1146 | Black to play.",
+    "source": "Lichess Puzzle #01DJq"
   },
   "lic-7": {
-    "title": "Lichess Exercise 7 (Rating 1156)",
     "fen": "8/6k1/4p1pq/1p1pPp2/p2P1n2/2P1QNP1/PP3P1P/5K2 b - - 0 39",
     "to_move": "Black",
-    "source": "Lichess Puzzle #00Yqb",
-    "caption": "Rating: 1156 | Black to play."
+    "title": "Lichess Exercise 7 (Rating 1156)",
+    "caption": "Rating: 1156 | Black to play.",
+    "source": "Lichess Puzzle #00Yqb"
   },
   "lic-8": {
-    "title": "Lichess Exercise 8 (Rating 1254)",
     "fen": "n1r3k1/7p/2bQ2p1/8/q2PP3/5P2/6PP/2R3K1 w - - 0 41",
     "to_move": "White",
-    "source": "Lichess Puzzle #018ZF",
-    "caption": "Rating: 1254 | White to play."
+    "title": "Lichess Exercise 8 (Rating 1254)",
+    "caption": "Rating: 1254 | White to play.",
+    "source": "Lichess Puzzle #018ZF"
   },
   "lic-9": {
-    "title": "Lichess Exercise 9 (Rating 1561)",
     "fen": "8/pk5p/1pp1Q3/8/3R2P1/P1P1K2n/2q2r2/8 w - - 0 36",
     "to_move": "White",
-    "source": "Lichess Puzzle #00iWt",
-    "caption": "Rating: 1561 | White to play."
+    "title": "Lichess Exercise 9 (Rating 1561)",
+    "caption": "Rating: 1561 | White to play.",
+    "source": "Lichess Puzzle #00iWt"
   },
   "lic-10": {
-    "title": "Lichess Exercise 10 (Rating 1577)",
     "fen": "5rk1/pR1Q1ppp/4N3/3p1n2/8/7P/q4rP1/4R1K1 w - - 0 29",
     "to_move": "White",
-    "source": "Lichess Puzzle #00wUm",
-    "caption": "Rating: 1577 | White to play."
+    "title": "Lichess Exercise 10 (Rating 1577)",
+    "caption": "Rating: 1577 | White to play.",
+    "source": "Lichess Puzzle #00wUm"
   },
   "lic-11": {
-    "title": "Lichess Exercise 11 (Rating 1672)",
     "fen": "r3r1k1/pp5p/2pq2p1/3nNQ1b/3P4/4pP1P/PP2P1B1/1K1R3R w - - 0 20",
     "to_move": "White",
-    "source": "Lichess Puzzle #01d2J",
-    "caption": "Rating: 1672 | White to play."
+    "title": "Lichess Exercise 11 (Rating 1672)",
+    "caption": "Rating: 1672 | White to play.",
+    "source": "Lichess Puzzle #01d2J"
   },
   "lic-12": {
-    "title": "Lichess Exercise 12 (Rating 1739)",
     "fen": "8/8/3Q4/8/pn6/k6r/8/2K5 b - - 3 83",
     "to_move": "Black",
-    "source": "Lichess Puzzle #00jgd",
-    "caption": "Rating: 1739 | Black to play."
+    "title": "Lichess Exercise 12 (Rating 1739)",
+    "caption": "Rating: 1739 | Black to play.",
+    "source": "Lichess Puzzle #00jgd"
   },
   "lic-13": {
-    "title": "Lichess Exercise 13 (Rating 1795)",
     "fen": "1r2r1k1/3p1pb1/p2q3p/1p3Pp1/3p4/P6Q/BPP3PP/4RRK1 w - - 0 24",
     "to_move": "White",
-    "source": "Lichess Puzzle #00h5T",
-    "caption": "Rating: 1795 | White to play."
+    "title": "Lichess Exercise 13 (Rating 1795)",
+    "caption": "Rating: 1795 | White to play.",
+    "source": "Lichess Puzzle #00h5T"
   },
   "lic-14": {
-    "title": "Lichess Exercise 14 (Rating 1795)",
     "fen": "rn3rk1/4pp1p/3p2pB/2q4P/3QP1b1/Pp6/1P2B3/1K1R2NR b - - 0 20",
     "to_move": "Black",
-    "source": "Lichess Puzzle #007en",
-    "caption": "Rating: 1795 | Black to play."
+    "title": "Lichess Exercise 14 (Rating 1795)",
+    "caption": "Rating: 1795 | Black to play.",
+    "source": "Lichess Puzzle #007en"
   },
   "lic-15": {
-    "title": "Lichess Exercise 15 (Rating 1842)",
     "fen": "1r1q1rk1/1b2bppp/p7/1p2pP2/3pp1Q1/P2P2P1/BPP4P/R1B2RK1 w - - 0 17",
     "to_move": "White",
-    "source": "Lichess Puzzle #013zx",
-    "caption": "Rating: 1842 | White to play."
+    "title": "Lichess Exercise 15 (Rating 1842)",
+    "caption": "Rating: 1842 | White to play.",
+    "source": "Lichess Puzzle #013zx"
   },
   "lic-16": {
-    "title": "Lichess Exercise 16 (Rating 1896)",
     "fen": "2r5/8/8/pNp1r2p/4NppP/1P1k4/2R2K2/8 w - - 0 43",
     "to_move": "White",
-    "source": "Lichess Puzzle #00Wyh",
-    "caption": "Rating: 1896 | White to play."
+    "title": "Lichess Exercise 16 (Rating 1896)",
+    "caption": "Rating: 1896 | White to play.",
+    "source": "Lichess Puzzle #00Wyh"
   },
   "lic-17": {
-    "title": "Lichess Exercise 17 (Rating 2114)",
     "fen": "1r2q1k1/2R4p/3pNp2/3P4/1p3pbb/1BP5/1P3PPK/Q4R2 b - - 0 28",
     "to_move": "Black",
-    "source": "Lichess Puzzle #00UJP",
-    "caption": "Rating: 2114 | Black to play."
+    "title": "Lichess Exercise 17 (Rating 2114)",
+    "caption": "Rating: 2114 | Black to play.",
+    "source": "Lichess Puzzle #00UJP"
   },
   "lic-18": {
-    "title": "Lichess Exercise 18 (Rating 2242)",
     "fen": "7Q/p3nkpp/3p2q1/3P4/4P3/B1r2B1b/P4PPP/R4RK1 b - - 0 20",
     "to_move": "Black",
-    "source": "Lichess Puzzle #00mca",
-    "caption": "Rating: 2242 | Black to play."
+    "title": "Lichess Exercise 18 (Rating 2242)",
+    "caption": "Rating: 2242 | Black to play.",
+    "source": "Lichess Puzzle #00mca"
   },
   "lic-19": {
-    "title": "Lichess Exercise 19 (Rating 2273)",
     "fen": "4r1k1/1Q4p1/B4p2/P1Pb2p1/1P2pbP1/7P/5PK1/q7 w - - 0 36",
     "to_move": "White",
-    "source": "Lichess Puzzle #01W9Q",
-    "caption": "Rating: 2273 | White to play."
+    "title": "Lichess Exercise 19 (Rating 2273)",
+    "caption": "Rating: 2273 | White to play.",
+    "source": "Lichess Puzzle #01W9Q"
   },
   "lic-20": {
-    "title": "Lichess Exercise 20 (Rating 2331)",
     "fen": "8/1P2pk2/R2b4/N4pp1/8/3K2P1/1r4P1/8 w - - 3 41",
     "to_move": "White",
-    "source": "Lichess Puzzle #00sKJ",
-    "caption": "Rating: 2331 | White to play."
+    "title": "Lichess Exercise 20 (Rating 2331)",
+    "caption": "Rating: 2331 | White to play.",
+    "source": "Lichess Puzzle #00sKJ"
   },
   "lic-21": {
-    "title": "Lichess Exercise 21 (Rating 2363)",
     "fen": "6r1/pp1qbpk1/8/2pPp1r1/2P1Pp2/P1N2QpR/3B2K1/R7 b - - 1 31",
     "to_move": "Black",
-    "source": "Lichess Puzzle #00UQj",
-    "caption": "Rating: 2363 | Black to play."
+    "title": "Lichess Exercise 21 (Rating 2363)",
+    "caption": "Rating: 2363 | Black to play.",
+    "source": "Lichess Puzzle #00UQj"
   },
   "lic-22": {
-    "title": "Lichess Exercise 22 (Rating 2499)",
     "fen": "3r2k1/2r2p2/4p2p/4N1pQ/1p3P2/4P3/np3P1P/2q2BRK w - - 2 33",
     "to_move": "White",
-    "source": "Lichess Puzzle #00KNB",
-    "caption": "Rating: 2499 | White to play."
+    "title": "Lichess Exercise 22 (Rating 2499)",
+    "caption": "Rating: 2499 | White to play.",
+    "source": "Lichess Puzzle #00KNB"
   },
   "lic-23": {
-    "title": "Lichess Exercise 23 (Rating 2568)",
     "fen": "2kr3r/bpp2pp1/2pqbn2/P6p/1N2P3/2PP3P/4BPP1/R1BQK2R b KQ - 0 14",
     "to_move": "Black",
-    "source": "Lichess Puzzle #01uWs",
-    "caption": "Rating: 2568 | Black to play."
+    "title": "Lichess Exercise 23 (Rating 2568)",
+    "caption": "Rating: 2568 | Black to play.",
+    "source": "Lichess Puzzle #01uWs"
   },
   "lic-24": {
-    "title": "Lichess Exercise 24 (Rating 2572)",
     "fen": "r4rk1/p4p1p/2p1b2R/2q5/2P2Qp1/8/PP4PP/5R1K w - - 1 24",
     "to_move": "White",
-    "source": "Lichess Puzzle #01QK3",
-    "caption": "Rating: 2572 | White to play."
+    "title": "Lichess Exercise 24 (Rating 2572)",
+    "caption": "Rating: 2572 | White to play.",
+    "source": "Lichess Puzzle #01QK3"
   }
 }

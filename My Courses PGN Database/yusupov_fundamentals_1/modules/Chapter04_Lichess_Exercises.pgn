@@ -22,7 +22,12 @@ Black to move and win.
 Puzzle ID: 01qBB
 Difficulty Rating: 828 (★)
 Themes: advancedPawn crushing endgame long pawnEndgame promotion
-Objective: Find the forced tactical sequence! [%csl Gg4,Gg3][%cal Gg4g3] } 63... g3 { [%csl Gg3][%cal Gg4g3] } 64. h5 { [%csl Gh5][%cal Gh4h5] } 64... g2 { [%csl Gg2][%cal Gg3g2] } 65. h6 { [%csl Gh6][%cal Gh5h6] } 65... g1=Q { Winning material and securing a winning position. [%csl Gg1][%cal Gg2g1] } *
+Objective: Find the forced tactical sequence! [%csl Gg4,Gg3][%cal Gg4g3] }
+63... g3 { [%csl Gg3][%cal Gg4g3] } 64. h5 { [%csl Gh5][%cal Gh4h5] } 64... g2
+{ [%csl Gg2][%cal Gg3g2] } 65. h6 { [%csl Gh6][%cal Gh5h6] } 65... g1=Q
+{ Winning material and securing a winning position. [%csl Gg1][%cal Gg2g1] } *
+
+
 
 [Event "Simple Pawn Endings - Practice 02"]
 [Site "https://lichess.org/training/03X4a"]
@@ -48,7 +53,12 @@ White to move and win.
 Puzzle ID: 03X4a
 Difficulty Rating: 982 (★)
 Themes: crushing endgame master pawnEndgame short
-Objective: Find the forced tactical sequence! [%csl Gg3,Gg4][%cal Gg3g4] } 40. Kg4 { [%csl Gg4][%cal Gg3g4] } 40... Ke5 { [%csl Ge5][%cal Ge4e5] } 41. Kxg5 { Winning material and securing a winning position. [%csl Gg5][%cal Gg4g5] } *
+Objective: Find the forced tactical sequence! [%csl Gg3,Gg4][%cal Gg3g4] }
+40. Kg4 { [%csl Gg4][%cal Gg3g4] } 40... Ke5 { [%csl Ge5][%cal Ge4e5] } 41.
+Kxg5
+{ Winning material and securing a winning position. [%csl Gg5][%cal Gg4g5] } *
+
+
 
 [Event "Simple Pawn Endings - Practice 03"]
 [Site "https://lichess.org/training/0BDdJ"]
@@ -74,7 +84,12 @@ Black to move and win.
 Puzzle ID: 0BDdJ
 Difficulty Rating: 997 (★)
 Themes: advancedPawn crushing endgame long pawnEndgame quietMove
-Objective: Find the forced tactical sequence! [%csl Ga5,Ga4][%cal Ga5a4] } 48... a4 { [%csl Ga4][%cal Ga5a4] } 49. Kb5 { [%csl Gb5][%cal Ga6b5] } 49... a3 { [%csl Ga3][%cal Ga4a3] } 50. Ka4 { [%csl Ga4][%cal Gb5a4] } 50... a2 { Winning material and securing a winning position. [%csl Ga2][%cal Ga3a2] } *
+Objective: Find the forced tactical sequence! [%csl Ga5,Ga4][%cal Ga5a4] }
+48... a4 { [%csl Ga4][%cal Ga5a4] } 49. Kb5 { [%csl Gb5][%cal Ga6b5] } 49... a3
+{ [%csl Ga3][%cal Ga4a3] } 50. Ka4 { [%csl Ga4][%cal Gb5a4] } 50... a2
+{ Winning material and securing a winning position. [%csl Ga2][%cal Ga3a2] } *
+
+
 
 [Event "Simple Pawn Endings - Practice 04"]
 [Site "https://lichess.org/training/09iON"]
@@ -100,7 +115,12 @@ Black to move and win.
 Puzzle ID: 09iON
 Difficulty Rating: 1025 (★)
 Themes: crushing endgame long pawnEndgame
-Objective: Find the forced tactical sequence! [%csl Gg5,Gf4][%cal Gg5f4] } 46... gxf4 { [%csl Gf4][%cal Gg5f4] } 47. gxf4 { [%csl Gf4][%cal Gg3f4] } 47... Ke4 { [%csl Ge4][%cal Gd4e4] } 48. f5 { [%csl Gf5][%cal Gf4f5] } 48... Kxf5 { Winning material and securing a winning position. [%csl Gf5][%cal Ge4f5] } *
+Objective: Find the forced tactical sequence! [%csl Gg5,Gf4][%cal Gg5f4] }
+46... gxf4 { [%csl Gf4][%cal Gg5f4] } 47. gxf4 { [%csl Gf4][%cal Gg3f4] } 47...
+Ke4 { [%csl Ge4][%cal Gd4e4] } 48. f5 { [%csl Gf5][%cal Gf4f5] } 48... Kxf5
+{ Winning material and securing a winning position. [%csl Gf5][%cal Ge4f5] } *
+
+
 
 [Event "Simple Pawn Endings - Practice 05"]
 [Site "https://lichess.org/training/00mnZ"]
@@ -126,7 +146,12 @@ White to move and win.
 Puzzle ID: 00mnZ
 Difficulty Rating: 1040 (★)
 Themes: advantage endgame long pawnEndgame
-Objective: Find the forced tactical sequence! [%csl Gf4,Ge5][%cal Gf4e5] } 36. fxe5 { [%csl Ge5][%cal Gf4e5] } 36... Kf7 { [%csl Gf7][%cal Gg7f7] } 37. Kf3 { [%csl Gf3][%cal Gg2f3] } 37... Ke6 { [%csl Ge6][%cal Gf7e6] } 38. Kf4 { Winning material and securing a winning position. [%csl Gf4][%cal Gf3f4] } *
+Objective: Find the forced tactical sequence! [%csl Gf4,Ge5][%cal Gf4e5] }
+36. fxe5 { [%csl Ge5][%cal Gf4e5] } 36... Kf7 { [%csl Gf7][%cal Gg7f7] } 37.
+Kf3 { [%csl Gf3][%cal Gg2f3] } 37... Ke6 { [%csl Ge6][%cal Gf7e6] } 38. Kf4
+{ Winning material and securing a winning position. [%csl Gf4][%cal Gf3f4] } *
+
+
 
 [Event "Simple Pawn Endings - Practice 06"]
 [Site "https://lichess.org/training/046wz"]
@@ -152,7 +177,12 @@ Black to move and win.
 Puzzle ID: 046wz
 Difficulty Rating: 1054 (★)
 Themes: crushing endgame long pawnEndgame quietMove zugzwang
-Objective: Find the forced tactical sequence! [%csl Gd5,Gc4][%cal Gd5c4] } 41... Kc4 { [%csl Gc4][%cal Gd5c4] } 42. Kc2 { [%csl Gc2][%cal Gb2c2] } 42... b5 { [%csl Gb5][%cal Gb6b5] } 43. Kd2 { [%csl Gd2][%cal Gc2d2] } 43... Kb3 { Winning material and securing a winning position. [%csl Gb3][%cal Gc4b3] } *
+Objective: Find the forced tactical sequence! [%csl Gd5,Gc4][%cal Gd5c4] }
+41... Kc4 { [%csl Gc4][%cal Gd5c4] } 42. Kc2 { [%csl Gc2][%cal Gb2c2] } 42...
+b5 { [%csl Gb5][%cal Gb6b5] } 43. Kd2 { [%csl Gd2][%cal Gc2d2] } 43... Kb3
+{ Winning material and securing a winning position. [%csl Gb3][%cal Gc4b3] } *
+
+
 
 [Event "Simple Pawn Endings - Practice 07"]
 [Site "https://lichess.org/training/02TLp"]
@@ -178,7 +208,15 @@ Black to move and win.
 Puzzle ID: 02TLp
 Difficulty Rating: 1207 (★★)
 Themes: advancedPawn crushing endgame pawnEndgame promotion quietMove veryLong
-Objective: Find the forced tactical sequence! [%csl Gc4,Gb3][%cal Gc4b3] } 36... Kb3 { [%csl Gb3][%cal Gc4b3] } 37. Kf5 { [%csl Gf5][%cal Ge4f5] } 37... Kxa3 { [%csl Ga3][%cal Gb3a3] } 38. Kxf6 { [%csl Gf6][%cal Gf5f6] } 38... b4 { [%csl Gb4][%cal Gb5b4] } 39. Ke7 { [%csl Ge7][%cal Gf6e7] } 39... b3 { [%csl Gb3][%cal Gb4b3] } 40. f5 { [%csl Gf5][%cal Gf4f5] } 40... b2 { [%csl Gb2][%cal Gb3b2] } 41. f6 { [%csl Gf6][%cal Gf5f6] } 41... b1=Q { Winning material and securing a winning position. [%csl Gb1][%cal Gb2b1] } *
+Objective: Find the forced tactical sequence! [%csl Gc4,Gb3][%cal Gc4b3] }
+36... Kb3 { [%csl Gb3][%cal Gc4b3] } 37. Kf5 { [%csl Gf5][%cal Ge4f5] } 37...
+Kxa3 { [%csl Ga3][%cal Gb3a3] } 38. Kxf6 { [%csl Gf6][%cal Gf5f6] } 38... b4
+{ [%csl Gb4][%cal Gb5b4] } 39. Ke7 { [%csl Ge7][%cal Gf6e7] } 39... b3
+{ [%csl Gb3][%cal Gb4b3] } 40. f5 { [%csl Gf5][%cal Gf4f5] } 40... b2
+{ [%csl Gb2][%cal Gb3b2] } 41. f6 { [%csl Gf6][%cal Gf5f6] } 41... b1=Q
+{ Winning material and securing a winning position. [%csl Gb1][%cal Gb2b1] } *
+
+
 
 [Event "Simple Pawn Endings - Practice 08"]
 [Site "https://lichess.org/training/01vlx"]
@@ -204,7 +242,10 @@ White to move and win.
 Puzzle ID: 01vlx
 Difficulty Rating: 1249 (★★)
 Themes: endgame mate mateIn1 oneMove pawnEndgame
-Objective: Find the forced tactical sequence! [%csl Gg2,Gg3,Rh4][%cal Gg2g3] } 55. g3# { Checkmate! The king has no escape. [%csl Gg3,Rg3][%cal Gg2g3] } *
+Objective: Find the forced tactical sequence! [%csl Gg2,Gg3,Rh4][%cal Gg2g3] }
+55. g3# { Checkmate! The king has no escape. [%csl Gg3,Rg3][%cal Gg2g3] } *
+
+
 
 [Event "Simple Pawn Endings - Practice 09"]
 [Site "https://lichess.org/training/0AayC"]
@@ -230,7 +271,12 @@ White to move and win.
 Puzzle ID: 0AayC
 Difficulty Rating: 1331 (★★)
 Themes: crushing endgame long pawnEndgame
-Objective: Find the forced tactical sequence! [%csl Gc5,Gb6][%cal Gc5b6] } 35. cxb6 { [%csl Gb6][%cal Gc5b6] } 35... axb6 { [%csl Gb6][%cal Ga7b6] } 36. a5 { [%csl Ga5][%cal Ga4a5] } 36... bxa5 { [%csl Ga5][%cal Gb6a5] } 37. bxa5 { Winning material and securing a winning position. [%csl Ga5][%cal Gb4a5] } *
+Objective: Find the forced tactical sequence! [%csl Gc5,Gb6][%cal Gc5b6] }
+35. cxb6 { [%csl Gb6][%cal Gc5b6] } 35... axb6 { [%csl Gb6][%cal Ga7b6] } 36.
+a5 { [%csl Ga5][%cal Ga4a5] } 36... bxa5 { [%csl Ga5][%cal Gb6a5] } 37. bxa5
+{ Winning material and securing a winning position. [%csl Ga5][%cal Gb4a5] } *
+
+
 
 [Event "Simple Pawn Endings - Practice 10"]
 [Site "https://lichess.org/training/0BbsY"]
@@ -256,7 +302,12 @@ White to move and win.
 Puzzle ID: 0BbsY
 Difficulty Rating: 1463 (★★)
 Themes: crushing defensiveMove endgame long pawnEndgame
-Objective: Find the forced tactical sequence! [%csl Gb4,Gb5][%cal Gb4b5] } 55. Kxb5 { [%csl Gb5][%cal Gb4b5] } 55... Kd6 { [%csl Gd6][%cal Ge5d6] } 56. Kxb6 { [%csl Gb6][%cal Gb5b6] } 56... Kd7 { [%csl Gd7][%cal Gd6d7] } 57. Kb7 { Winning material and securing a winning position. [%csl Gb7][%cal Gb6b7] } *
+Objective: Find the forced tactical sequence! [%csl Gb4,Gb5][%cal Gb4b5] }
+55. Kxb5 { [%csl Gb5][%cal Gb4b5] } 55... Kd6 { [%csl Gd6][%cal Ge5d6] } 56.
+Kxb6 { [%csl Gb6][%cal Gb5b6] } 56... Kd7 { [%csl Gd7][%cal Gd6d7] } 57. Kb7
+{ Winning material and securing a winning position. [%csl Gb7][%cal Gb6b7] } *
+
+
 
 [Event "Simple Pawn Endings - Practice 11"]
 [Site "https://lichess.org/training/04E2O"]
@@ -282,7 +333,12 @@ White to move and win.
 Puzzle ID: 04E2O
 Difficulty Rating: 1526 (★★)
 Themes: advancedPawn crushing endgame long pawnEndgame
-Objective: Find the forced tactical sequence! [%csl Gb6,Ga7][%cal Gb6a7] } 56. Ka7 { [%csl Ga7][%cal Gb6a7] } 56... g4 { [%csl Gg4][%cal Gg5g4] } 57. b6 { [%csl Gb6][%cal Gb5b6] } 57... g3 { [%csl Gg3][%cal Gg4g3] } 58. b7+ { Decisive check winning overwhelming material! [%csl Gb7][%cal Gb6b7] } *
+Objective: Find the forced tactical sequence! [%csl Gb6,Ga7][%cal Gb6a7] }
+56. Ka7 { [%csl Ga7][%cal Gb6a7] } 56... g4 { [%csl Gg4][%cal Gg5g4] } 57. b6
+{ [%csl Gb6][%cal Gb5b6] } 57... g3 { [%csl Gg3][%cal Gg4g3] } 58. b7+
+{ Decisive check winning overwhelming material! [%csl Gb7][%cal Gb6b7] } *
+
+
 
 [Event "Simple Pawn Endings - Practice 12"]
 [Site "https://lichess.org/training/0Bfet"]
@@ -308,7 +364,14 @@ Black to move and win.
 Puzzle ID: 0Bfet
 Difficulty Rating: 1548 (★★)
 Themes: advancedPawn crushing endgame master pawnEndgame promotion quietMove veryLong
-Objective: Find the forced tactical sequence! [%csl Gb6,Gb5][%cal Gb6b5] } 51... b5 { [%csl Gb5][%cal Gb6b5] } 52. e4 { [%csl Ge4][%cal Ge3e4] } 52... b4 { [%csl Gb4][%cal Gb5b4] } 53. e5 { [%csl Ge5][%cal Ge4e5] } 53... b3 { [%csl Gb3][%cal Gb4b3] } 54. e6 { [%csl Ge6][%cal Ge5e6] } 54... b2 { [%csl Gb2][%cal Gb3b2] } 55. e7 { [%csl Ge7][%cal Ge6e7] } 55... b1=Q+ { Decisive check winning overwhelming material! [%csl Gb1][%cal Gb2b1] } *
+Objective: Find the forced tactical sequence! [%csl Gb6,Gb5][%cal Gb6b5] }
+51... b5 { [%csl Gb5][%cal Gb6b5] } 52. e4 { [%csl Ge4][%cal Ge3e4] } 52... b4
+{ [%csl Gb4][%cal Gb5b4] } 53. e5 { [%csl Ge5][%cal Ge4e5] } 53... b3
+{ [%csl Gb3][%cal Gb4b3] } 54. e6 { [%csl Ge6][%cal Ge5e6] } 54... b2
+{ [%csl Gb2][%cal Gb3b2] } 55. e7 { [%csl Ge7][%cal Ge6e7] } 55... b1=Q+
+{ Decisive check winning overwhelming material! [%csl Gb1][%cal Gb2b1] } *
+
+
 
 [Event "Simple Pawn Endings - Practice 13"]
 [Site "https://lichess.org/training/05uVC"]
@@ -334,7 +397,13 @@ Black to move and win.
 Puzzle ID: 05uVC
 Difficulty Rating: 1739 (★★★)
 Themes: crushing defensiveMove endgame long pawnEndgame quietMove zugzwang
-Objective: Find the forced tactical sequence! [%csl Ga5,Ga4][%cal Ga5a4] } 34... a4 { [%csl Ga4][%cal Ga5a4] } 35. Ke5 { [%csl Ge5][%cal Gf5e5] } 35... f6+ { Forcing check! [%csl Gf6][%cal Gf7f6] } 36. Kf5 { [%csl Gf5][%cal Ge5f5] } 36... Kf7 { Winning material and securing a winning position. [%csl Gf7][%cal Ge7f7] } *
+Objective: Find the forced tactical sequence! [%csl Ga5,Ga4][%cal Ga5a4] }
+34... a4 { [%csl Ga4][%cal Ga5a4] } 35. Ke5 { [%csl Ge5][%cal Gf5e5] } 35...
+f6+ { Forcing check! [%csl Gf6][%cal Gf7f6] } 36. Kf5
+{ [%csl Gf5][%cal Ge5f5] } 36... Kf7
+{ Winning material and securing a winning position. [%csl Gf7][%cal Ge7f7] } *
+
+
 
 [Event "Simple Pawn Endings - Practice 14"]
 [Site "https://lichess.org/training/015JV"]
@@ -360,7 +429,11 @@ White to move and win.
 Puzzle ID: 015JV
 Difficulty Rating: 1751 (★★★)
 Themes: advantage endgame pawnEndgame short
-Objective: Find the forced tactical sequence! [%csl Gf3,Ge4][%cal Gf3e4] } 38. Ke4 { [%csl Ge4][%cal Gf3e4] } 38... Kf7 { [%csl Gf7][%cal Gg6f7] } 39. Kd5 { Winning material and securing a winning position. [%csl Gd5][%cal Ge4d5] } *
+Objective: Find the forced tactical sequence! [%csl Gf3,Ge4][%cal Gf3e4] }
+38. Ke4 { [%csl Ge4][%cal Gf3e4] } 38... Kf7 { [%csl Gf7][%cal Gg6f7] } 39. Kd5
+{ Winning material and securing a winning position. [%csl Gd5][%cal Ge4d5] } *
+
+
 
 [Event "Simple Pawn Endings - Practice 15"]
 [Site "https://lichess.org/training/07kRf"]
@@ -386,7 +459,17 @@ White to move and win.
 Puzzle ID: 07kRf
 Difficulty Rating: 1782 (★★★)
 Themes: advancedPawn crushing endgame pawnEndgame promotion quietMove veryLong
-Objective: Find the forced tactical sequence! [%csl Gc4,Gc5][%cal Gc4c5] } 51. c5 { [%csl Gc5][%cal Gc4c5] } 51... bxc5 { [%csl Gc5][%cal Gb6c5] } 52. bxc5 { [%csl Gc5][%cal Gb4c5] } 52... a5 { [%csl Ga5][%cal Ga7a5] } 53. c6 { [%csl Gc6][%cal Gc5c6] } 53... a4 { [%csl Ga4][%cal Ga5a4] } 54. c7 { [%csl Gc7][%cal Gc6c7] } 54... a3 { [%csl Ga3][%cal Ga4a3] } 55. c8=Q { [%csl Gc8][%cal Gc7c8] } 55... a2 { [%csl Ga2][%cal Ga3a2] } 56. Qc1 { [%csl Gc1][%cal Gc8c1] } 56... a1=Q+ { Forcing check! [%csl Ga1][%cal Ga2a1] } 57. Qxa1 { Winning material and securing a winning position. [%csl Ga1][%cal Gc1a1] } *
+Objective: Find the forced tactical sequence! [%csl Gc4,Gc5][%cal Gc4c5] }
+51. c5 { [%csl Gc5][%cal Gc4c5] } 51... bxc5 { [%csl Gc5][%cal Gb6c5] } 52.
+bxc5 { [%csl Gc5][%cal Gb4c5] } 52... a5 { [%csl Ga5][%cal Ga7a5] } 53. c6
+{ [%csl Gc6][%cal Gc5c6] } 53... a4 { [%csl Ga4][%cal Ga5a4] } 54. c7
+{ [%csl Gc7][%cal Gc6c7] } 54... a3 { [%csl Ga3][%cal Ga4a3] } 55. c8=Q
+{ [%csl Gc8][%cal Gc7c8] } 55... a2 { [%csl Ga2][%cal Ga3a2] } 56. Qc1
+{ [%csl Gc1][%cal Gc8c1] } 56... a1=Q+
+{ Forcing check! [%csl Ga1][%cal Ga2a1] } 57. Qxa1
+{ Winning material and securing a winning position. [%csl Ga1][%cal Gc1a1] } *
+
+
 
 [Event "Simple Pawn Endings - Practice 16"]
 [Site "https://lichess.org/training/08Wsu"]
@@ -412,7 +495,13 @@ Black to move and win.
 Puzzle ID: 08Wsu
 Difficulty Rating: 2051 (★★★)
 Themes: crushing endgame pawnEndgame veryLong
-Objective: Find the forced tactical sequence! [%csl Gf3,Gg3][%cal Gf3g3] } 54... Kxg3 { [%csl Gg3][%cal Gf3g3] } 55. c4 { [%csl Gc4][%cal Gc3c4] } 55... dxc4 { [%csl Gc4][%cal Gd5c4] } 56. Kxc4 { [%csl Gc4][%cal Gc5c4] } 56... Kf4 { [%csl Gf4][%cal Gg3f4] } 57. d5 { [%csl Gd5][%cal Gd4d5] } 57... Ke5 { Winning material and securing a winning position. [%csl Ge5][%cal Gf4e5] } *
+Objective: Find the forced tactical sequence! [%csl Gf3,Gg3][%cal Gf3g3] }
+54... Kxg3 { [%csl Gg3][%cal Gf3g3] } 55. c4 { [%csl Gc4][%cal Gc3c4] } 55...
+dxc4 { [%csl Gc4][%cal Gd5c4] } 56. Kxc4 { [%csl Gc4][%cal Gc5c4] } 56... Kf4
+{ [%csl Gf4][%cal Gg3f4] } 57. d5 { [%csl Gd5][%cal Gd4d5] } 57... Ke5
+{ Winning material and securing a winning position. [%csl Ge5][%cal Gf4e5] } *
+
+
 
 [Event "Simple Pawn Endings - Practice 17"]
 [Site "https://lichess.org/training/00ZvN"]
@@ -438,7 +527,13 @@ White to move and win.
 Puzzle ID: 00ZvN
 Difficulty Rating: 2210 (★★★)
 Themes: crushing defensiveMove endgame long pawnEndgame
-Objective: Find the forced tactical sequence! [%csl Gg3,Gf4][%cal Gg3f4] } 36. gxf4+ { Forcing check! [%csl Gf4][%cal Gg3f4] } 36... gxf4+ { Forcing check! [%csl Gf4][%cal Gg5f4] } 37. Kd3 { [%csl Gd3][%cal Ge3d3] } 37... Kf6 { [%csl Gf6][%cal Ge5f6] } 38. h4 { Winning material and securing a winning position. [%csl Gh4][%cal Gh3h4] } *
+Objective: Find the forced tactical sequence! [%csl Gg3,Gf4][%cal Gg3f4] }
+36. gxf4+ { Forcing check! [%csl Gf4][%cal Gg3f4] } 36... gxf4+
+{ Forcing check! [%csl Gf4][%cal Gg5f4] } 37. Kd3 { [%csl Gd3][%cal Ge3d3] }
+37... Kf6 { [%csl Gf6][%cal Ge5f6] } 38. h4
+{ Winning material and securing a winning position. [%csl Gh4][%cal Gh3h4] } *
+
+
 
 [Event "Simple Pawn Endings - Practice 18"]
 [Site "https://lichess.org/training/00aNB"]
@@ -464,7 +559,14 @@ Black to move and win.
 Puzzle ID: 00aNB
 Difficulty Rating: 2229 (★★★)
 Themes: crushing endgame pawnEndgame quietMove veryLong
-Objective: Find the forced tactical sequence! [%csl Gc5,Gc4][%cal Gc5c4] } 44... c4 { [%csl Gc4][%cal Gc5c4] } 45. Kg8 { [%csl Gg8][%cal Gh7g8] } 45... Kg5 { [%csl Gg5][%cal Gf6g5] } 46. Kf7 { [%csl Gf7][%cal Gg8f7] } 46... b5 { [%csl Gb5][%cal Gb6b5] } 47. axb5 { [%csl Gb5][%cal Ga4b5] } 47... axb5 { [%csl Gb5][%cal Ga6b5] } 48. Ke6 { [%csl Ge6][%cal Gf7e6] } 48... b4 { Winning material and securing a winning position. [%csl Gb4][%cal Gb5b4] } *
+Objective: Find the forced tactical sequence! [%csl Gc5,Gc4][%cal Gc5c4] }
+44... c4 { [%csl Gc4][%cal Gc5c4] } 45. Kg8 { [%csl Gg8][%cal Gh7g8] } 45...
+Kg5 { [%csl Gg5][%cal Gf6g5] } 46. Kf7 { [%csl Gf7][%cal Gg8f7] } 46... b5
+{ [%csl Gb5][%cal Gb6b5] } 47. axb5 { [%csl Gb5][%cal Ga4b5] } 47... axb5
+{ [%csl Gb5][%cal Ga6b5] } 48. Ke6 { [%csl Ge6][%cal Gf7e6] } 48... b4
+{ Winning material and securing a winning position. [%csl Gb4][%cal Gb5b4] } *
+
+
 
 [Event "Simple Pawn Endings - Practice 19"]
 [Site "https://lichess.org/training/04KSC"]
@@ -490,7 +592,12 @@ White to move and win.
 Puzzle ID: 04KSC
 Difficulty Rating: 2278 (★★★)
 Themes: crushing endgame long master pawnEndgame
-Objective: Find the forced tactical sequence! [%csl Ge2,Gf3][%cal Ge2f3] } 46. Kf3 { [%csl Gf3][%cal Ge2f3] } 46... Kg6 { [%csl Gg6][%cal Gh7g6] } 47. Kg4 { [%csl Gg4][%cal Gf3g4] } 47... e4 { [%csl Ge4][%cal Ge5e4] } 48. Kxh4 { Winning material and securing a winning position. [%csl Gh4][%cal Gg4h4] } *
+Objective: Find the forced tactical sequence! [%csl Ge2,Gf3][%cal Ge2f3] }
+46. Kf3 { [%csl Gf3][%cal Ge2f3] } 46... Kg6 { [%csl Gg6][%cal Gh7g6] } 47. Kg4
+{ [%csl Gg4][%cal Gf3g4] } 47... e4 { [%csl Ge4][%cal Ge5e4] } 48. Kxh4
+{ Winning material and securing a winning position. [%csl Gh4][%cal Gg4h4] } *
+
+
 
 [Event "Simple Pawn Endings - Practice 20"]
 [Site "https://lichess.org/training/00XBD"]
@@ -516,7 +623,13 @@ Black to move and win.
 Puzzle ID: 00XBD
 Difficulty Rating: 2284 (★★★)
 Themes: crushing endgame long pawnEndgame
-Objective: Find the forced tactical sequence! [%csl Gb5,Gc4][%cal Gb5c4] } 39... bxc4 { [%csl Gc4][%cal Gb5c4] } 40. dxc4 { [%csl Gc4][%cal Gd3c4] } 40... a4 { [%csl Ga4][%cal Ga5a4] } 41. b4+ { Forcing check! [%csl Gb4][%cal Gb3b4] } 41... Kxc4 { Winning material and securing a winning position. [%csl Gc4][%cal Gc5c4] } *
+Objective: Find the forced tactical sequence! [%csl Gb5,Gc4][%cal Gb5c4] }
+39... bxc4 { [%csl Gc4][%cal Gb5c4] } 40. dxc4 { [%csl Gc4][%cal Gd3c4] } 40...
+a4 { [%csl Ga4][%cal Ga5a4] } 41. b4+ { Forcing check! [%csl Gb4][%cal Gb3b4] }
+41... Kxc4
+{ Winning material and securing a winning position. [%csl Gc4][%cal Gc5c4] } *
+
+
 
 [Event "Simple Pawn Endings - Practice 21"]
 [Site "https://lichess.org/training/0AjG3"]
@@ -542,7 +655,13 @@ Black to move and win.
 Puzzle ID: 0AjG3
 Difficulty Rating: 2403 (★★★)
 Themes: crushing defensiveMove endgame pawnEndgame veryLong
-Objective: Find the forced tactical sequence! [%csl Gd5,Ge4][%cal Gd5e4] } 43... dxe4 { [%csl Ge4][%cal Gd5e4] } 44. fxe4 { [%csl Ge4][%cal Gf3e4] } 44... Kc4 { [%csl Gc4][%cal Gc5c4] } 45. Kd2 { [%csl Gd2][%cal Ge2d2] } 45... f3 { [%csl Gf3][%cal Gf4f3] } 46. Kc2 { [%csl Gc2][%cal Gd2c2] } 46... h5 { Winning material and securing a winning position. [%csl Gh5][%cal Gh6h5] } *
+Objective: Find the forced tactical sequence! [%csl Gd5,Ge4][%cal Gd5e4] }
+43... dxe4 { [%csl Ge4][%cal Gd5e4] } 44. fxe4 { [%csl Ge4][%cal Gf3e4] } 44...
+Kc4 { [%csl Gc4][%cal Gc5c4] } 45. Kd2 { [%csl Gd2][%cal Ge2d2] } 45... f3
+{ [%csl Gf3][%cal Gf4f3] } 46. Kc2 { [%csl Gc2][%cal Gd2c2] } 46... h5
+{ Winning material and securing a winning position. [%csl Gh5][%cal Gh6h5] } *
+
+
 
 [Event "Simple Pawn Endings - Practice 22"]
 [Site "https://lichess.org/training/01rio"]
@@ -568,7 +687,11 @@ White to move and win.
 Puzzle ID: 01rio
 Difficulty Rating: 2612 (★★★)
 Themes: crushing endgame pawnEndgame quietMove short zugzwang
-Objective: Find the forced tactical sequence! [%csl Ga2,Ga3][%cal Ga2a3] } 36. a3 { [%csl Ga3][%cal Ga2a3] } 36... Kf5 { [%csl Gf5][%cal Ge4f5] } 37. Ka4 { Winning material and securing a winning position. [%csl Ga4][%cal Gb3a4] } *
+Objective: Find the forced tactical sequence! [%csl Ga2,Ga3][%cal Ga2a3] }
+36. a3 { [%csl Ga3][%cal Ga2a3] } 36... Kf5 { [%csl Gf5][%cal Ge4f5] } 37. Ka4
+{ Winning material and securing a winning position. [%csl Ga4][%cal Gb3a4] } *
+
+
 
 [Event "Simple Pawn Endings - Practice 23"]
 [Site "https://lichess.org/training/0AELa"]
@@ -594,7 +717,12 @@ Black to move and win.
 Puzzle ID: 0AELa
 Difficulty Rating: 2620 (★★★)
 Themes: crushing endgame long pawnEndgame zugzwang
-Objective: Find the forced tactical sequence! [%csl Gc5,Gd5][%cal Gc5d5] } 44... Kd5 { [%csl Gd5][%cal Gc5d5] } 45. Ke3 { [%csl Ge3][%cal Gf4e3] } 45... Ke5 { [%csl Ge5][%cal Gd5e5] } 46. h6 { [%csl Gh6][%cal Gh5h6] } 46... gxh6 { Winning material and securing a winning position. [%csl Gh6][%cal Gg7h6] } *
+Objective: Find the forced tactical sequence! [%csl Gc5,Gd5][%cal Gc5d5] }
+44... Kd5 { [%csl Gd5][%cal Gc5d5] } 45. Ke3 { [%csl Ge3][%cal Gf4e3] } 45...
+Ke5 { [%csl Ge5][%cal Gd5e5] } 46. h6 { [%csl Gh6][%cal Gh5h6] } 46... gxh6
+{ Winning material and securing a winning position. [%csl Gh6][%cal Gg7h6] } *
+
+
 
 [Event "Simple Pawn Endings - Practice 24"]
 [Site "https://lichess.org/training/04ixu"]
@@ -620,5 +748,11 @@ White to move and win.
 Puzzle ID: 04ixu
 Difficulty Rating: 2848 (★★★)
 Themes: crushing endgame long pawnEndgame zugzwang
-Objective: Find the forced tactical sequence! [%csl Gh4,Gg5][%cal Gh4g5] } 39. hxg5+ { Forcing check! [%csl Gg5][%cal Gh4g5] } 39... Kxg5 { [%csl Gg5][%cal Gf6g5] } 40. Ke5 { [%csl Ge5][%cal Gd5e5] } 40... Kg4 { [%csl Gg4][%cal Gg5g4] } 41. Ke6 { Winning material and securing a winning position. [%csl Ge6][%cal Ge5e6] } *
+Objective: Find the forced tactical sequence! [%csl Gh4,Gg5][%cal Gh4g5] }
+39. hxg5+ { Forcing check! [%csl Gg5][%cal Gh4g5] } 39... Kxg5
+{ [%csl Gg5][%cal Gf6g5] } 40. Ke5 { [%csl Ge5][%cal Gd5e5] } 40... Kg4
+{ [%csl Gg4][%cal Gg5g4] } 41. Ke6
+{ Winning material and securing a winning position. [%csl Ge6][%cal Ge5e6] } *
+
+
 

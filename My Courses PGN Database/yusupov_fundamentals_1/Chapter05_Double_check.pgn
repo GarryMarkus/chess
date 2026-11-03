@@ -13,9 +13,16 @@
 
 Double check is a simultaneous attack in which two pieces check the opposing king. This form of double attack can only be achieved via a discovered check: one piece moves, delivering check itself, while simultaneously unmasking the line of a second friendly piece (a queen, rook, or bishop) that also checks the king.
 
-A double check is particularly dangerous for your opponent: the only move he can make is a king move! It is impossible to block the check or capture the checking piece, because no single defensive move can deal with two attackers on different lines at once. [%csl Ge2,Ge4,Ge8][%cal e2e8,e4f6] } 1. e4 e5 2. f4 exf4 3. Nf3 d5 4. Nc3 dxe4 5. Nxe4 Bg4 6. Qe2 { White sets a deadly trap along the e-file. [%csl Ge2][%cal e2e8] } 6... Bxf3 $4 { Black misses the danger and captures the knight. } 7. Nf6# { Double check and mate! The knight delivers check from f6 while unmasking the queen on the e-file. Black's king is struck from two angles and has no escape squares.
+A double check is particularly dangerous for your opponent: the only move he can make is a king move! It is impossible to block the check or capture the checking piece, because no single defensive move can deal with two attackers on different lines at once. [%csl Ge2,Ge4,Ge8][%cal e2e8,e4f6] }
+1. e4 e5 2. f4 exf4 3. Nf3 d5 4. Nc3 dxe4 5. Nxe4 Bg4 6. Qe2
+{ White sets a deadly trap along the e-file. [%csl Ge2][%cal e2e8] } 6... Bxf3
+$4 { Black misses the danger and captures the knight. } 7. Nf6#
+{ Double check and mate! The knight delivers check from f6 while unmasking the queen on the e-file. Black's king is struck from two angles and has no escape squares.
 
-Takeaway: A double check cannot be blocked and the checking piece cannot be captured. If all king flight squares are covered, it is checkmate immediately. [%csl Rf6,Re2][%cal f6e8,e2e8] } 1-0
+Takeaway: A double check cannot be blocked and the checking piece cannot be captured. If all king flight squares are covered, it is checkmate immediately. [%csl Rf6,Re2][%cal f6e8,e2e8] }
+1-0
+
+
 
 [Event "Double Check - Example 02"]
 [Site "West German Ch"]
@@ -30,9 +37,17 @@ Takeaway: A double check cannot be blocked and the checking piece cannot be capt
 
 { Opening trap with double check.
 
-A typical mistake: White was obviously only expecting a queen move, neglecting the lethal discovered line along the e-file. [%csl Ge8,Ge7,Ge1][%cal e7b4,e8e1] } 1. e4 e6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nd7 5. Nf3 Ngf6 6. Nfg5 Be7 7. Nxf7 Kxf7 8. Ng5+ Kg8 9. Nxe6 Qe8 10. Nxc7 $4 { Greedily attacking the queen and rook, but walking into a mating pin. } 10... Bb4# { Double check and checkmate! The bishop checks from b4 while unmasking the black queen on the e-file.
+A typical mistake: White was obviously only expecting a queen move, neglecting the lethal discovered line along the e-file. [%csl Ge8,Ge7,Ge1][%cal e7b4,e8e1] }
+1. e4 e6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nd7 5. Nf3 Ngf6 6. Nfg5 Be7 7. Nxf7 Kxf7
+8. Ng5+ Kg8 9. Nxe6 Qe8 10. Nxc7 $4
+{ Greedily attacking the queen and rook, but walking into a mating pin. } 10...
+Bb4#
+{ Double check and checkmate! The bishop checks from b4 while unmasking the black queen on the e-file.
 
-Takeaway: Never lose sight of open lines toward your king when calculating captures. A double check overrides all normal defensive calculations. [%csl Rb4,Re8][%cal b4e1,e8e1] } 0-1
+Takeaway: Never lose sight of open lines toward your king when calculating captures. A double check overrides all normal defensive calculations. [%csl Rb4,Re8][%cal b4e1,e8e1] }
+0-1
+
+
 
 [Event "Double Check - Example 03"]
 [Site "Paris"]
@@ -47,9 +62,20 @@ Takeaway: Never lose sight of open lines toward your king when calculating captu
 
 { Mating combinations & decoy sacrifices.
 
-The double check is often an important part of a mating combination. Since the opponent must move his king, this speeds up the attack decisively. You can even put one of the pieces giving check en prise! A frequent tactical technique is to sacrifice the queen to decoy the enemy king onto a lethal square. [%csl Gd8,Gd1][%cal d4d8,d1d8] } 1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Qh4 5. Nc3 Bb4 6. Qd3 Nf6 7. Nxc6 dxc6 8. Bd2 Bxc3 9. Bxc3 Nxe4 10. Qd4 Qe7 11. O-O-O Qg5+ 12. f4 Qxf4+ 13. Bd2 Qg4 { Featured starting position. } 14. Qd8+ $3 { A typical decoy sacrifice, enticing the black king onto the fatal d-file. [%csl Rd8][%cal d4d8] } 14... Kxd8 { Forced capture. [%cal e8d8] } 15. Bg5+ { Double check! Bishop checks from g5 while unmasking the rook on d1. [%csl Rg5,Rd1][%cal g5d8,d1d8] } 15... Ke8 { The only retreat square. [%cal d8e8] } 16. Rd8# { Checkmate!
+The double check is often an important part of a mating combination. Since the opponent must move his king, this speeds up the attack decisively. You can even put one of the pieces giving check en prise! A frequent tactical technique is to sacrifice the queen to decoy the enemy king onto a lethal square. [%csl Gd8,Gd1][%cal d4d8,d1d8] }
+1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Qh4 5. Nc3 Bb4 6. Qd3 Nf6 7. Nxc6 dxc6
+8. Bd2 Bxc3 9. Bxc3 Nxe4 10. Qd4 Qe7 11. O-O-O Qg5+ 12. f4 Qxf4+ 13. Bd2 Qg4
+{ Featured starting position. } 14. Qd8+ $3
+{ A typical decoy sacrifice, enticing the black king onto the fatal d-file. [%csl Rd8][%cal d4d8] }
+14... Kxd8 { Forced capture. [%cal e8d8] } 15. Bg5+
+{ Double check! Bishop checks from g5 while unmasking the rook on d1. [%csl Rg5,Rd1][%cal g5d8,d1d8] }
+15... Ke8 { The only retreat square. [%cal d8e8] } 16. Rd8#
+{ Checkmate!
 
-Takeaway: The queen sacrifice on d8 is a classic tactical pattern that forces the king onto the d-file, perfectly setting up a double check and mate. [%csl Rd8][%cal d1d8] } 1-0
+Takeaway: The queen sacrifice on d8 is a classic tactical pattern that forces the king onto the d-file, perfectly setting up a double check and mate. [%csl Rd8][%cal d1d8] }
+1-0
+
+
 
 [Event "Double Check - Example 04"]
 [Site "Podjebrad"]
@@ -68,9 +94,30 @@ Takeaway: The queen sacrifice on d8 is a classic tactical pattern that forces th
 
 Consecutive double checks: P. Frydman vs. V. Vukovic, Podjebrad 1936.
 
-White launches a decisive mating assault by breaking open the long diagonal e5-h8, leading to two consecutive double checks. [%csl Gg7,Ge5][%cal g1g7,e5h8] } 1. Rxg7 $3 { Breaking open the e5-h8 diagonal! [%csl Rg7][%cal g1g7] } ( 1. Qxf5 { Alternative queen capture, which is less forcing. } 1... Rxf5 2. Bxf5 Qf8 { Black stays solid. } ) 1... Bxc2 { Black captures the queen. [%cal f5c2] } ( 1... Rxg7 { If Black recaptures the rook. } 2. Qxf5 { White has a decisive advantage (+-). } ) 2. Rg6+ $1 { Discovered check! [%cal g7g6] } ( 2. Rxf7+ { Less accurate discovered check. } 2... Kg8 3. Rg7+ Kf8 4. Bxc2 ) 2... Kh7 { The king must step forward. [%cal h8h7] } ( 2... Rf6 { Desperation block. } 3. Bxf6+ Kh7 4. Bxc2 { White wins (+-). } ) 3. Bxc2 $1 { Eliminating the bishop. Black has no defence against the upcoming double checks. [%cal b1c2] } 3... Nc4 { White now unleashes two consecutive double checks! [%cal b6c4] } ( 3... h5 { Pawn advance try. } 4. Reg1 { White wins decisively (+-). } ) 4. Rg7+ { First double check! Rook checks from g7 and bishop from c2. [%csl Rg7,Rc2][%cal g7h7,c2h7] } 4... Kh8 { Forced. [%cal h7h8] } 5. Rh7+ { Second double check! Rook checks from h7 and bishop from c2. [%csl Rh7,Rc2][%cal h7h8,c2h7] } 5... Kg8 { Forced. [%cal h8g8] } 6. Rh8# { Checkmate!
+White launches a decisive mating assault by breaking open the long diagonal e5-h8, leading to two consecutive double checks. [%csl Gg7,Ge5][%cal g1g7,e5h8] }
+1. Rxg7 $3 { Breaking open the e5-h8 diagonal! [%csl Rg7][%cal g1g7] } ( 1.
+Qxf5 { Alternative queen capture, which is less forcing. } 1... Rxf5 2. Bxf5
+Qf8 { Black stays solid. } ) 1... Bxc2
+{ Black captures the queen. [%cal f5c2] } ( 1... Rxg7
+{ If Black recaptures the rook. } 2. Qxf5
+{ White has a decisive advantage (+-). } ) 2. Rg6+ $1
+{ Discovered check! [%cal g7g6] } ( 2. Rxf7+
+{ Less accurate discovered check. } 2... Kg8 3. Rg7+ Kf8 4. Bxc2 ) 2... Kh7
+{ The king must step forward. [%cal h8h7] } ( 2... Rf6 { Desperation block. }
+3. Bxf6+ Kh7 4. Bxc2 { White wins (+-). } ) 3. Bxc2 $1
+{ Eliminating the bishop. Black has no defence against the upcoming double checks. [%cal b1c2] }
+3... Nc4 { White now unleashes two consecutive double checks! [%cal b6c4] } (
+3... h5 { Pawn advance try. } 4. Reg1 { White wins decisively (+-). } ) 4. Rg7+
+{ First double check! Rook checks from g7 and bishop from c2. [%csl Rg7,Rc2][%cal g7h7,c2h7] }
+4... Kh8 { Forced. [%cal h7h8] } 5. Rh7+
+{ Second double check! Rook checks from h7 and bishop from c2. [%csl Rh7,Rc2][%cal h7h8,c2h7] }
+5... Kg8 { Forced. [%cal h8g8] } 6. Rh8#
+{ Checkmate!
 
-Takeaway: Consecutive double checks can hunt the king into the corner with absolute force, leaving the defender with zero defensive alternatives. [%csl Rh8][%cal h7h8] } 1-0
+Takeaway: Consecutive double checks can hunt the king into the corner with absolute force, leaving the defender with zero defensive alternatives. [%csl Rh8][%cal h7h8] }
+1-0
+
+
 
 [Event "Double Check - Example 05"]
 [Site "Ribeirao Preto"]
@@ -89,9 +136,27 @@ Takeaway: Consecutive double checks can hunt the king into the corner with absol
 
 Forced mate in six: L. Engels vs. R. Cardoso, Ribeirao Preto 1949.
 
-White has found a forced mate in six moves starting with a queen sacrifice on h7. } 1. Qh7+ $3 { Enticing the king onto the fatal d3-h7 diagonal. [%csl Rh7][%cal g6h7] } 1... Kxh7 { Forced. [%cal g8h7] } ( 1... Kf8 { Declining the queen. } 2. Qh8# { Checkmate! } ) 2. Nf6+ $1 { Double check! Knight on f6 and bishop on d3. [%csl Rf6,Rd3][%cal f6h7,d3h7] } 2... Kh8 { Retreating. [%cal h7h8] } ( 2... Kxh6 { Capturing the bishop. } 3. Rh3+ Kg5 4. Rg3+ Kxf6 ( 4... Kh4 5. Rg4# { Checkmate! } ) ( 4... Kf4 5. Rg4# { Checkmate! } ) 5. Rg6# { Checkmate! } ) 3. Bxg7+ $1 { Decisive clearance sacrifice. [%cal h6g7] } 3... Kxg7 { Recapture with king. [%cal h8g7] } ( 3... Rxg7 { Capturing with the rook. } 4. Rh3+ Bh5 5. Rxh5+ Rh7 6. Rxh7# { Checkmate! } ) 4. Rg3+ $1 { Bringing the rook into the mating net. [%cal e3g3] } 4... Kxf6 { King has no choice. [%cal g7f6] } ( 4... Kf8 5. Rg8# { Checkmate! } ) ( 4... Kh8 5. Rg8# { Checkmate! } ) ( 4... Kh6 5. Rg6# { Checkmate! } ) 5. Rg6# { Checkmate!
+White has found a forced mate in six moves starting with a queen sacrifice on h7. }
+1. Qh7+ $3
+{ Enticing the king onto the fatal d3-h7 diagonal. [%csl Rh7][%cal g6h7] } 1...
+Kxh7 { Forced. [%cal g8h7] } ( 1... Kf8 { Declining the queen. } 2. Qh8#
+{ Checkmate! } ) 2. Nf6+ $1
+{ Double check! Knight on f6 and bishop on d3. [%csl Rf6,Rd3][%cal f6h7,d3h7] }
+2... Kh8 { Retreating. [%cal h7h8] } ( 2... Kxh6 { Capturing the bishop. } 3.
+Rh3+ Kg5 4. Rg3+ Kxf6 ( 4... Kh4 5. Rg4# { Checkmate! } ) ( 4... Kf4 5. Rg4#
+{ Checkmate! } ) 5. Rg6# { Checkmate! } ) 3. Bxg7+ $1
+{ Decisive clearance sacrifice. [%cal h6g7] } 3... Kxg7
+{ Recapture with king. [%cal h8g7] } ( 3... Rxg7 { Capturing with the rook. }
+4. Rh3+ Bh5 5. Rxh5+ Rh7 6. Rxh7# { Checkmate! } ) 4. Rg3+ $1
+{ Bringing the rook into the mating net. [%cal e3g3] } 4... Kxf6
+{ King has no choice. [%cal g7f6] } ( 4... Kf8 5. Rg8# { Checkmate! } ) ( 4...
+Kh8 5. Rg8# { Checkmate! } ) ( 4... Kh6 5. Rg6# { Checkmate! } ) 5. Rg6#
+{ Checkmate!
 
-Takeaway: Sacrificing your queen on the corner square (h7/h2) can tear open the defending king's position and guarantee checkmate via double check. [%csl Rg6][%cal g3g6] } 1-0
+Takeaway: Sacrificing your queen on the corner square (h7/h2) can tear open the defending king's position and guarantee checkmate via double check. [%csl Rg6][%cal g3g6] }
+1-0
+
+
 
 [Event "Double Check - Example 06"]
 [Site "Hungary"]
@@ -110,9 +175,23 @@ Takeaway: Sacrificing your queen on the corner square (h7/h2) can tear open the 
 
 King hunt combination: Sugar vs. Vegh, Hungary 1979.
 
-Black launches an imaginative, forcing mating attack that draws the white king out. } 1... Ng4+ $1 { Beginning the combination. [%cal f6g4] } 2. Kg3 { King steps up. [%cal f2g3] } ( 2. Bxg4 { If White captures the knight. } 2... Qxc6 { Black wins decisive material (-+). } ) 2... Qxe3 { Attacking the rook. [%cal c5e3] } 3. Re2 { Guarding the rook. [%cal d2e2] } 3... Qxf4+ $3 { What has Black been preparing? A spectacular queen sacrifice! [%csl Rf4][%cal e3f4] } 4. Kxf4 { Forced capture. [%cal g3f4] } 4... g5+ { Driving the white king further. [%cal g6g5] } 5. Kg3 { Retreat. [%cal f4g3] } 5... f4+ { Closing the net. [%cal f5f4] } 6. Kh3 { Forced. [%cal g3h3] } 6... Nf2# { Double check and mate! The knight checks from f2 and the bishop checks from e6.
+Black launches an imaginative, forcing mating attack that draws the white king out. }
+1... Ng4+ $1 { Beginning the combination. [%cal f6g4] } 2. Kg3
+{ King steps up. [%cal f2g3] } ( 2. Bxg4 { If White captures the knight. } 2...
+Qxc6 { Black wins decisive material (-+). } ) 2... Qxe3
+{ Attacking the rook. [%cal c5e3] } 3. Re2 { Guarding the rook. [%cal d2e2] }
+3... Qxf4+ $3
+{ What has Black been preparing? A spectacular queen sacrifice! [%csl Rf4][%cal e3f4] }
+4. Kxf4 { Forced capture. [%cal g3f4] } 4... g5+
+{ Driving the white king further. [%cal g6g5] } 5. Kg3 { Retreat. [%cal f4g3] }
+5... f4+ { Closing the net. [%cal f5f4] } 6. Kh3 { Forced. [%cal g3h3] } 6...
+Nf2#
+{ Double check and mate! The knight checks from f2 and the bishop checks from e6.
 
-Takeaway: A double check can strike from unexpected angles. Here the knight checks from f2 while unmasking the bishop along the c8-h3 diagonal. [%csl Rf2,Re6][%cal f2h3,e6h3] } 0-1
+Takeaway: A double check can strike from unexpected angles. Here the knight checks from f2 while unmasking the bishop along the c8-h3 diagonal. [%csl Rf2,Re6][%cal f2h3,e6h3] }
+0-1
+
+
 
 [Event "Double Check - Example 07"]
 [Site "Casual"]
@@ -131,9 +210,25 @@ Takeaway: A double check can strike from unexpected angles. Here the knight chec
 
 Counter-attack with double check: Casual game.
 
-White initiates a breakthrough with a knight sacrifice, preparing a double-check mating combination while under heavy attack. } 1. Ng6+ $3 { The threat is now a discovered check followed by checkmate. [%csl Rg6][%cal h4g6] } 1... hxg6 { Forced capture. [%cal h7g6] } 2. fxg6 { Threatening discovered check and mate. [%cal f5g6] } ( 2. Bg7+ { Premature discovered check. } 2... Kxg7 3. Qxg6+ Kh8 4. Qh6+ Kg8 5. Qg6+ $10 { Draw by perpetual check (=). } ) 2... Qf1+ { Black tries to counterattack. [%cal a1f1] } 3. Kh4 { King escapes. [%cal h3h4] } 3... Qf3 { Black attacks the queen, but White replies with a double check! [%cal f1f3] } 4. Bg7+ $3 { Double check! Bishop checks from g7 and queen from h5. [%csl Rg7,Rh5][%cal g7h8,h5h8] } 4... Kxg7 { King must take. [%cal h8g7] } 5. Qh7# { Checkmate!
+White initiates a breakthrough with a knight sacrifice, preparing a double-check mating combination while under heavy attack. }
+1. Ng6+ $3
+{ The threat is now a discovered check followed by checkmate. [%csl Rg6][%cal h4g6] }
+1... hxg6 { Forced capture. [%cal h7g6] } 2. fxg6
+{ Threatening discovered check and mate. [%cal f5g6] } ( 2. Bg7+
+{ Premature discovered check. } 2... Kxg7 3. Qxg6+ Kh8 4. Qh6+ Kg8 5. Qg6+ $10
+{ Draw by perpetual check (=). } ) 2... Qf1+
+{ Black tries to counterattack. [%cal a1f1] } 3. Kh4
+{ King escapes. [%cal h3h4] } 3... Qf3
+{ Black attacks the queen, but White replies with a double check! [%cal f1f3] }
+4. Bg7+ $3
+{ Double check! Bishop checks from g7 and queen from h5. [%csl Rg7,Rh5][%cal g7h8,h5h8] }
+4... Kxg7 { King must take. [%cal h8g7] } 5. Qh7#
+{ Checkmate!
 
-Takeaway: Even when your opponent threatens your queen, a double check can seize the initiative instantly because the opponent must move their king. [%csl Rh7][%cal h5h7] } 1-0
+Takeaway: Even when your opponent threatens your queen, a double check can seize the initiative instantly because the opponent must move their king. [%csl Rh7][%cal h5h7] }
+1-0
+
+
 
 [Event "Double Check - Example 08"]
 [Site "Prague"]
@@ -148,9 +243,27 @@ Takeaway: Even when your opponent threatens your queen, a double check can seize
 
 { Beware of the double check: Distl vs. F. Rozsypal, Prague 1900.
 
-Black greedily grabs queenside pawns while neglecting the open central file, walking straight into a decisive queen decoy sacrifice. } 1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nxd4 $2 { Inaccurate move bringing White's queen to the center. } 5. Qxd4 Ne7 6. Bc4 c6 7. Nc3 d6 8. Bg5 Qb6 9. Qxd6 Qxb2 10. Rd1 $1 { Featured starting position. Threatening immediate checkmate with the queen. [%cal a1d1] } 10... Qxc3+ { Greedily grabbing the knight. [%cal b2c3] } ( 10... Bg4 { Better resistance developing a piece. } ) 11. Bd2 $1 { Blocking the check and setting up the trap. [%cal c1d2] } 11... Qxc4 $4 { Black does not spot the trap with which we are already familiar! [%cal c3c4] } ( 11... Nd5 { Black avoids the trap. } 12. Bxc3 Bxd6 13. exd5 { White has a clear advantage (+-). } ) 12. Qd8+ $3 { The classic queen sacrifice! [%csl Rd8][%cal d6d8] } 12... Kxd8 { Forced capture. [%cal e8d8] } 13. Ba5+ { Double check! Bishop on a5 and rook on d1. [%csl Ra5,Rd1][%cal a5d8,d1d8] } 13... Ke8 { The only move. [%cal d8e8] } 14. Rd8# { Checkmate!
+Black greedily grabs queenside pawns while neglecting the open central file, walking straight into a decisive queen decoy sacrifice. }
+1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nxd4 $2
+{ Inaccurate move bringing White's queen to the center. } 5. Qxd4 Ne7 6. Bc4 c6
+7. Nc3 d6 8. Bg5 Qb6 9. Qxd6 Qxb2 10. Rd1 $1
+{ Featured starting position. Threatening immediate checkmate with the queen. [%cal a1d1] }
+10... Qxc3+ { Greedily grabbing the knight. [%cal b2c3] } ( 10... Bg4
+{ Better resistance developing a piece. } ) 11. Bd2 $1
+{ Blocking the check and setting up the trap. [%cal c1d2] } 11... Qxc4 $4
+{ Black does not spot the trap with which we are already familiar! [%cal c3c4] }
+( 11... Nd5 { Black avoids the trap. } 12. Bxc3 Bxd6 13. exd5
+{ White has a clear advantage (+-). } ) 12. Qd8+ $3
+{ The classic queen sacrifice! [%csl Rd8][%cal d6d8] } 12... Kxd8
+{ Forced capture. [%cal e8d8] } 13. Ba5+
+{ Double check! Bishop on a5 and rook on d1. [%csl Ra5,Rd1][%cal a5d8,d1d8] }
+13... Ke8 { The only move. [%cal d8e8] } 14. Rd8#
+{ Checkmate!
 
-Takeaway: This double check pattern is an instant checkmate. Always consider opponent discovered checks before grabbing loose material. [%csl Rd8][%cal d1d8] } 1-0
+Takeaway: This double check pattern is an instant checkmate. Always consider opponent discovered checks before grabbing loose material. [%csl Rd8][%cal d1d8] }
+1-0
+
+
 
 [Event "Double Check - Example 09"]
 [Site "Moscow"]
@@ -169,9 +282,21 @@ Takeaway: This double check pattern is an instant checkmate. Always consider opp
 
 Surviving double check: A. Dreev vs. Black, Aeroflot Open, Moscow 2003 (Variation from the game).
 
-Although a double check is a dangerous weapon, it does not always win! White demonstrates that precise king defense can survive and win against an unsound double check. } 1. g3 $1 { Accurate defense parrying the threats! [%cal g2g3] } ( 1. h3 $14 { Less good pawn push. } 1... Ne4+ 2. Kh2 Qxd6+ 3. Qxd6 Nxd6 { White's advantage is reduced. } ) ( 1. d7 $4 { A fatal blunder walking into smothered mate! } 1... Nh3+ 2. Kh1 Qg1+ 3. Rxg1 Nf2# { Smothered checkmate! } ) ( 1. Rxf2 $4 { Blunder losing back rank. } 1... Rc1+ { Black wins (-+). } ) 1... Nh3+ { Delivering double check. [%cal f2h3] } ( 1... Ne4+ { Alternative discovered check. } 2. Kh1 Nf6 3. Kg2 { White is winning (+-). } ) 2. Kg2 { White king steps safely aside and White wins (+-).
+Although a double check is a dangerous weapon, it does not always win! White demonstrates that precise king defense can survive and win against an unsound double check. }
+1. g3 $1 { Accurate defense parrying the threats! [%cal g2g3] } ( 1. h3 $14
+{ Less good pawn push. } 1... Ne4+ 2. Kh2 Qxd6+ 3. Qxd6 Nxd6
+{ White's advantage is reduced. } ) ( 1. d7 $4
+{ A fatal blunder walking into smothered mate! } 1... Nh3+ 2. Kh1 Qg1+ 3. Rxg1
+Nf2# { Smothered checkmate! } ) ( 1. Rxf2 $4 { Blunder losing back rank. } 1...
+Rc1+ { Black wins (-+). } ) 1... Nh3+ { Delivering double check. [%cal f2h3] }
+( 1... Ne4+ { Alternative discovered check. } 2. Kh1 Nf6 3. Kg2
+{ White is winning (+-). } ) 2. Kg2
+{ White king steps safely aside and White wins (+-).
 
-Takeaway: A double check does not automatically win. Always verify whether the defending king can safely step to an unattacked square. [%cal g1g2] } 1-0
+Takeaway: A double check does not automatically win. Always verify whether the defending king can safely step to an unattacked square. [%cal g1g2] }
+1-0
+
+
 
 [Event "Double Check - Example 10"]
 [Site "London"]
@@ -190,9 +315,18 @@ Takeaway: A double check does not automatically win. Always verify whether the d
 
 Double-check mating motif.
 
-A queen sacrifice onto g2 decoys the white king into a lethal double check from both knight and bishop. [%csl Gg2,Gb7,Ge5][%cal f3g2,b7g2,e5f3] } 1... Qg2+ $3 { Brilliant decoy sacrifice onto the firing line of the b7 bishop! [%csl Rg2][%cal f3g2] } 2. Kxg2 { Forced capture. [%cal g1g2] } 2... Nf4+ { Double check! Knight on f4 and bishop on b7. [%csl Rf4,Rb7][%cal f4g2,b7g2] } 3. Kg1 { The king must retreat. [%cal g2g1] } 3... Nh3# { Checkmate!
+A queen sacrifice onto g2 decoys the white king into a lethal double check from both knight and bishop. [%csl Gg2,Gb7,Ge5][%cal f3g2,b7g2,e5f3] }
+1... Qg2+ $3
+{ Brilliant decoy sacrifice onto the firing line of the b7 bishop! [%csl Rg2][%cal f3g2] }
+2. Kxg2 { Forced capture. [%cal g1g2] } 2... Nf4+
+{ Double check! Knight on f4 and bishop on b7. [%csl Rf4,Rb7][%cal f4g2,b7g2] }
+3. Kg1 { The king must retreat. [%cal g2g1] } 3... Nh3#
+{ Checkmate!
 
-Takeaway: Decoying the enemy king with a queen sacrifice onto g2 sets up an unstoppable double check and mate on h3. [%csl Rh3][%cal f4h3] } 0-1
+Takeaway: Decoying the enemy king with a queen sacrifice onto g2 sets up an unstoppable double check and mate on h3. [%csl Rh3][%cal f4h3] }
+0-1
+
+
 
 [Event "Double Check - Book Exercise 01"]
 [Site "USSR"]
@@ -216,7 +350,14 @@ White to move and win.
 Difficulty: ★ | Pass Mark: 1 point
 Topic: Decoy sacrifice into double check.
 
-Find the queen sacrifice that forces a lethal double check! [%csl Gg8,Ge6][%cal d5g8] } 1. Qg8+ $3 { 1 point! Drawing the king onto the g-file. [%csl Rg8][%cal d5g8] } 1... Kxg8 { Forced capture. [%cal h8g8] } 2. Be6+ { Double check! Bishop on e6 and rook on g3. [%csl Re6,Rg3][%cal e6g8,g3g8] } 2... Kh8 { Forced. [%cal g8h8] } 3. Rg8# { Checkmate! [%csl Rg8][%cal g3g8] } 1-0
+Find the queen sacrifice that forces a lethal double check! [%csl Gg8,Ge6][%cal d5g8] }
+1. Qg8+ $3 { 1 point! Drawing the king onto the g-file. [%csl Rg8][%cal d5g8] }
+1... Kxg8 { Forced capture. [%cal h8g8] } 2. Be6+
+{ Double check! Bishop on e6 and rook on g3. [%csl Re6,Rg3][%cal e6g8,g3g8] }
+2... Kh8 { Forced. [%cal g8h8] } 3. Rg8# { Checkmate! [%csl Rg8][%cal g3g8] }
+1-0
+
+
 
 [Event "Double Check - Book Exercise 02"]
 [Site "USSR"]
@@ -240,7 +381,16 @@ Black to move and win.
 Difficulty: ★ | Pass Mark: 1 point
 Topic: Decoy queen sacrifice into double check.
 
-How does Black dismantle White's back-rank defense? [%csl Gf1,Gd3][%cal c4f1] } 1... Qxf1+ $3 { 1 point! Enticing the king onto the f-file. [%csl Rf1][%cal c4f1] } 2. Kxf1 { Forced capture. [%cal g1f1] } 2... Bd3+ { Double check! Bishop on d3 and rook on f8. [%csl Rd3,Rf8][%cal d3f1,f8f1] } 3. Ke1 { King tries to escape. [%cal f1e1] } ( 3. Kg1 { Alternative king retreat. } 3... Rf1# { Checkmate! } ) 3... Rf1# { Checkmate! [%csl Rf1][%cal f8f1] } 0-1
+How does Black dismantle White's back-rank defense? [%csl Gf1,Gd3][%cal c4f1] }
+1... Qxf1+ $3
+{ 1 point! Enticing the king onto the f-file. [%csl Rf1][%cal c4f1] } 2. Kxf1
+{ Forced capture. [%cal g1f1] } 2... Bd3+
+{ Double check! Bishop on d3 and rook on f8. [%csl Rd3,Rf8][%cal d3f1,f8f1] }
+3. Ke1 { King tries to escape. [%cal f1e1] } ( 3. Kg1
+{ Alternative king retreat. } 3... Rf1# { Checkmate! } ) 3... Rf1#
+{ Checkmate! [%csl Rf1][%cal f8f1] } 0-1
+
+
 
 [Event "Double Check - Book Exercise 03"]
 [Site "Wolfsberg"]
@@ -264,7 +414,15 @@ White to move and win.
 Difficulty: ★ | Pass Mark: 1 point
 Topic: Line-clearance sacrifice for double check.
 
-White's bishop and queen eye the enemy king. Find the clearance blow! [%csl Ge6,Gg6][%cal e1e6] } 1. Rxe6 $3 { 1 point! Opening up the c4-g8 diagonal! [%csl Re6][%cal e1e6] } 1... Qxf5 { Black takes the queen. [%cal g6f5] } ( 1... Qf7 { Defensive queen retreat. } 2. Rg6+ hxg6 3. Qxf7# { Checkmate! } ) ( 1... Nxe6 { Knight capture. } 2. Bxe6+ { White has a decisive advantage (+-). } ) 2. Rg6# { Mate by double check! Rook checks from g6 and bishop from c4. [%csl Rg6,Rc4][%cal g6g8,c4g8] } 1-0
+White's bishop and queen eye the enemy king. Find the clearance blow! [%csl Ge6,Gg6][%cal e1e6] }
+1. Rxe6 $3 { 1 point! Opening up the c4-g8 diagonal! [%csl Re6][%cal e1e6] }
+1... Qxf5 { Black takes the queen. [%cal g6f5] } ( 1... Qf7
+{ Defensive queen retreat. } 2. Rg6+ hxg6 3. Qxf7# { Checkmate! } ) ( 1... Nxe6
+{ Knight capture. } 2. Bxe6+ { White has a decisive advantage (+-). } ) 2. Rg6#
+{ Mate by double check! Rook checks from g6 and bishop from c4. [%csl Rg6,Rc4][%cal g6g8,c4g8] }
+1-0
+
+
 
 [Event "Double Check - Book Exercise 04"]
 [Site "Poland"]
@@ -288,7 +446,23 @@ White to move and win.
 Difficulty: ★★ | Pass Mark: 2 points (1 point for the initial sacrifice, 1 point for the checkmate)
 Topic: Consecutive double checks.
 
-White can execute a brilliant double-check mating attack! [%csl Ge5,Gf6,Gg7][%cal e6e5] } 1. Qxe5+ $3 { 1 point! Sacrificing the queen to force lines open! [%csl Re5][%cal e6e5] } ( 1. Rd7 $1 { Also very good, earning 1 point. } 1... Rf8 ( 1... Rxd7 2. Qxd7+ Qf7 3. Bh6+ { Decisive advantage (+-). } ) 2. Rf3 { White wins (+-). } ) 1... Nxe5 { Knight takes queen. [%cal g6e5] } ( 1... Kf8 { Declining the queen. } 2. Rd8# { Checkmate! } ) ( 1... Rf6 { Rook block. } 2. Bxf6+ { White wins decisive material (+-). } ) 2. Bf6+ $1 { First double check! [%csl Rf6,Rd6][%cal f6g7,d6g6] } ( 2. Bh6+ { Inaccurate discovered check. } 2... Kh8 { Black defends successfully. } ) 2... Kh6 { King runs to h6. [%cal g7h6] } ( 2... Kf8 { King steps to f8. } 3. Rd8# { Checkmate! } ) 3. Bg7+ $3 { Second double check! Bishop on g7 and rook on g3. [%csl Rg7,Rg3][%cal g7h6,g3g6] } 3... Kh5 { The only retreat. [%cal h6h5] } 4. Rh6# { 1 point! Checkmate! [%csl Rh6][%cal d6h6] } 1-0
+White can execute a brilliant double-check mating attack! [%csl Ge5,Gf6,Gg7][%cal e6e5] }
+1. Qxe5+ $3
+{ 1 point! Sacrificing the queen to force lines open! [%csl Re5][%cal e6e5] } (
+1. Rd7 $1 { Also very good, earning 1 point. } 1... Rf8 ( 1... Rxd7 2. Qxd7+
+Qf7 3. Bh6+ { Decisive advantage (+-). } ) 2. Rf3 { White wins (+-). } ) 1...
+Nxe5 { Knight takes queen. [%cal g6e5] } ( 1... Kf8 { Declining the queen. } 2.
+Rd8# { Checkmate! } ) ( 1... Rf6 { Rook block. } 2. Bxf6+
+{ White wins decisive material (+-). } ) 2. Bf6+ $1
+{ First double check! [%csl Rf6,Rd6][%cal f6g7,d6g6] } ( 2. Bh6+
+{ Inaccurate discovered check. } 2... Kh8 { Black defends successfully. } )
+2... Kh6 { King runs to h6. [%cal g7h6] } ( 2... Kf8 { King steps to f8. } 3.
+Rd8# { Checkmate! } ) 3. Bg7+ $3
+{ Second double check! Bishop on g7 and rook on g3. [%csl Rg7,Rg3][%cal g7h6,g3g6] }
+3... Kh5 { The only retreat. [%cal h6h5] } 4. Rh6#
+{ 1 point! Checkmate! [%csl Rh6][%cal d6h6] } 1-0
+
+
 
 [Event "Double Check - Book Exercise 05"]
 [Site "Moscow"]
@@ -312,7 +486,15 @@ White to move and win.
 Difficulty: ★ | Pass Mark: 1 point
 Topic: Decoy sacrifice into double check.
 
-White has lured Black into grabbing pawns on the queenside. Find the tactical knockout! [%csl Gd8,Ga5][%cal d5d8,d1d8] } 11. Qd8+ $3 { 1 point! A brilliant decoy sacrifice! Black resigned in view of the forced mate. [%csl Rd8][%cal d5d8] } 11... Kxd8 { Forced capture. [%cal e8d8] } 12. Ba5+ { Double check! Bishop on a5 and rook on d1. [%csl Ra5,Rd1][%cal a5d8,d1d8] } 12... Ke8 { The only move. [%cal d8e8] } 13. Rd8# { Checkmate! [%csl Rd8][%cal d1d8] } 1-0
+White has lured Black into grabbing pawns on the queenside. Find the tactical knockout! [%csl Gd8,Ga5][%cal d5d8,d1d8] }
+11. Qd8+ $3
+{ 1 point! A brilliant decoy sacrifice! Black resigned in view of the forced mate. [%csl Rd8][%cal d5d8] }
+11... Kxd8 { Forced capture. [%cal e8d8] } 12. Ba5+
+{ Double check! Bishop on a5 and rook on d1. [%csl Ra5,Rd1][%cal a5d8,d1d8] }
+12... Ke8 { The only move. [%cal d8e8] } 13. Rd8#
+{ Checkmate! [%csl Rd8][%cal d1d8] } 1-0
+
+
 
 [Event "Double Check - Book Exercise 06"]
 [Site "USSR"]
@@ -336,7 +518,15 @@ Black to move and win.
 Difficulty: ★ | Pass Mark: 1 point
 Topic: Decoy and line-opening sacrifice.
 
-How does Black blast open White's kingside shelter? [%csl Gh3,Ge2][%cal f4h3] } 1... Nh3+ $3 { 1 point! Decoy and line-opening sacrifice! [%csl Rh3][%cal f4h3] } 2. gxh3 { Forced capture. [%cal g2h3] } 2... Ne2+ { Double check! Knight on e2 checks and unmasks queen on g5 along the open g-file. [%csl Re2,Rg5][%cal e2g1,g5g1] } 3. Kh1 { Forced retreat. [%cal g1h1] } 3... Qg1# { Checkmate! [%csl Rg1][%cal g5g1] } 0-1
+How does Black blast open White's kingside shelter? [%csl Gh3,Ge2][%cal f4h3] }
+1... Nh3+ $3
+{ 1 point! Decoy and line-opening sacrifice! [%csl Rh3][%cal f4h3] } 2. gxh3
+{ Forced capture. [%cal g2h3] } 2... Ne2+
+{ Double check! Knight on e2 checks and unmasks queen on g5 along the open g-file. [%csl Re2,Rg5][%cal e2g1,g5g1] }
+3. Kh1 { Forced retreat. [%cal g1h1] } 3... Qg1#
+{ Checkmate! [%csl Rg1][%cal g5g1] } 0-1
+
+
 
 [Event "Double Check - Book Exercise 07"]
 [Site "London"]
@@ -360,7 +550,19 @@ White to move and win.
 Difficulty: ★★ | Pass Mark: 2 points (1 point for the initial bishop sacrifice, 1 point for the decisive check)
 Topic: King hunt with double check.
 
-Find the forced mating attack! [%csl Gg7,Ge8][%cal h6g7] } 1. Bg7+ $3 { 1 point! Decoy sacrifice! [%csl Rg7][%cal h6g7] } 1... Kxg7 { Forced. [%cal h8g7] } 2. Ne8+ { Double check! Knight on e8 and queen on e5. [%csl Re8,Re5][%cal e8g7,e5g7] } 2... Kh6 { King steps to h6. [%cal g7h6] } ( 2... Kg8 3. Qg7# { Checkmate! } ) 3. Qf4+ { Continuing the king hunt. [%cal e5f4] } 3... g5 { Desperation block. [%cal g6g5] } ( 3... Kh5 4. Nf6# { Checkmate! } ) 4. Qf6+ { Driving the king into the open. [%cal f4f6] } 4... Kh5 { Forced. [%cal h6h5] } 5. Ng7+ $1 { 1 point! Decisive check. Black resigned. [%cal e8g7] } 5... Kh4 { Black's only legal reply. } 6. Qf2# { Checkmate! } 1-0
+Find the forced mating attack! [%csl Gg7,Ge8][%cal h6g7] }
+1. Bg7+ $3 { 1 point! Decoy sacrifice! [%csl Rg7][%cal h6g7] } 1... Kxg7
+{ Forced. [%cal h8g7] } 2. Ne8+
+{ Double check! Knight on e8 and queen on e5. [%csl Re8,Re5][%cal e8g7,e5g7] }
+2... Kh6 { King steps to h6. [%cal g7h6] } ( 2... Kg8 3. Qg7# { Checkmate! } )
+3. Qf4+ { Continuing the king hunt. [%cal e5f4] } 3... g5
+{ Desperation block. [%cal g6g5] } ( 3... Kh5 4. Nf6# { Checkmate! } ) 4. Qf6+
+{ Driving the king into the open. [%cal f4f6] } 4... Kh5
+{ Forced. [%cal h6h5] } 5. Ng7+ $1
+{ 1 point! Decisive check. Black resigned. [%cal e8g7] } 5... Kh4
+{ Black's only legal reply. } 6. Qf2# { Checkmate! } 1-0
+
+
 
 [Event "Double Check - Book Exercise 08"]
 [Site "Vienna"]
@@ -384,7 +586,13 @@ White to move and win.
 Difficulty: ★ | Pass Mark: 1 point
 Topic: Immortal double-check combination.
 
-A famous position, but shocking all the same! Find the decisive double-check combination. [%csl Gd8,Gg5][%cal d3d8] } 9. Qd8+ $3 { The immortal queen sacrifice! [%csl Rd8][%cal d3d8] } 9... Kxd8 { Forced capture. [%cal e8d8] } 10. Bg5+ $1 { 1 point! Double check! Black resigned. [%csl Rg5,Rd1][%cal g5d8,d1d8] } 10... Kc7 ( 10... Ke8 11. Rd8# { Checkmate! } ) 11. Bd8# { Checkmate! } 1-0
+A famous position, but shocking all the same! Find the decisive double-check combination. [%csl Gd8,Gg5][%cal d3d8] }
+9. Qd8+ $3 { The immortal queen sacrifice! [%csl Rd8][%cal d3d8] } 9... Kxd8
+{ Forced capture. [%cal e8d8] } 10. Bg5+ $1
+{ 1 point! Double check! Black resigned. [%csl Rg5,Rd1][%cal g5d8,d1d8] } 10...
+Kc7 ( 10... Ke8 11. Rd8# { Checkmate! } ) 11. Bd8# { Checkmate! } 1-0
+
+
 
 [Event "Double Check - Book Exercise 09"]
 [Site "Zagreb"]
@@ -408,7 +616,22 @@ White to move and win.
 Difficulty: ★★ | Pass Mark: 2 points (1 point for the initial double check, 1 point for the line-opening pawn sacrifice)
 Topic: Decoy queen sacrifice into double check.
 
-You should know this pattern by now! Find the complete mating net. [%csl Gd8,Gg5,Ge6][%cal d4d8] } 1. Qd8+ $3 { Decoy sacrifice! [%csl Rd8][%cal d4d8] } 1... Kxd8 { Forced. [%cal e8d8] } ( 1... Kf7 { King runs. } 2. e6+ Kxe6 ( 2... Bxe6 3. Ne5# { Checkmate! } ) ( 2... Kg6 3. Nf4+ Kh6 4. Qh4# { Checkmate! } ) 3. Nf4+ Kf7 4. Ne5# { Checkmate! } ) 2. Bg5+ { 1 point! Double check! [%csl Rg5,Rd1][%cal g5d8,d1d8] } 2... Ke8 { Retreat. [%cal d8e8] } 3. Rd8+ { Driving the king into the open. [%cal d1d8] } 3... Kf7 { Only move. [%cal e8f7] } 4. e6+ $1 { 1 point! Sacrificing the pawn to open lines! [%cal e5e6] } 4... Kxe6 { King captures. [%cal f7e6] } ( 4... Kg6 5. Nf4# { Checkmate! } ) ( 4... Bxe6 5. Ne5# { Checkmate! } ) 5. Nf4+ { Checking the exposed king. [%cal e2f4] } 5... Kf7 { Forced. [%cal e6f7] } 6. Ne5# { Checkmate! [%csl Re5][%cal f3e5] } 1-0
+You should know this pattern by now! Find the complete mating net. [%csl Gd8,Gg5,Ge6][%cal d4d8] }
+1. Qd8+ $3 { Decoy sacrifice! [%csl Rd8][%cal d4d8] } 1... Kxd8
+{ Forced. [%cal e8d8] } ( 1... Kf7 { King runs. } 2. e6+ Kxe6 ( 2... Bxe6 3.
+Ne5# { Checkmate! } ) ( 2... Kg6 3. Nf4+ Kh6 4. Qh4# { Checkmate! } ) 3. Nf4+
+Kf7 4. Ne5# { Checkmate! } ) 2. Bg5+
+{ 1 point! Double check! [%csl Rg5,Rd1][%cal g5d8,d1d8] } 2... Ke8
+{ Retreat. [%cal d8e8] } 3. Rd8+
+{ Driving the king into the open. [%cal d1d8] } 3... Kf7
+{ Only move. [%cal e8f7] } 4. e6+ $1
+{ 1 point! Sacrificing the pawn to open lines! [%cal e5e6] } 4... Kxe6
+{ King captures. [%cal f7e6] } ( 4... Kg6 5. Nf4# { Checkmate! } ) ( 4... Bxe6
+5. Ne5# { Checkmate! } ) 5. Nf4+ { Checking the exposed king. [%cal e2f4] }
+5... Kf7 { Forced. [%cal e6f7] } 6. Ne5# { Checkmate! [%csl Re5][%cal f3e5] }
+1-0
+
+
 
 [Event "Double Check - Book Exercise 10"]
 [Site "Moscow - Zagreb"]
@@ -432,7 +655,14 @@ Black to move and win.
 Difficulty: ★ | Pass Mark: 1 point
 Topic: Decoy queen sacrifice into double check.
 
-White's king is stranded on e1. Deliver the decisive blow! [%csl Gd1,Ge3][%cal d3d1] } 1... Qd1+ $3 { 1 point! White resigned in view of the forced mate. [%csl Rd1][%cal d3d1] } 2. Kxd1 { Forced capture. } 2... Ne3+ { Double check! Knight on e3 and rook on d8. [%csl Re3,Rd8][%cal e3d1,d8d1] } 3. Ke1 { Only retreat. } 3... Rd1# { Checkmate! [%csl Rd1][%cal d8d1] } 0-1
+White's king is stranded on e1. Deliver the decisive blow! [%csl Gd1,Ge3][%cal d3d1] }
+1... Qd1+ $3
+{ 1 point! White resigned in view of the forced mate. [%csl Rd1][%cal d3d1] }
+2. Kxd1 { Forced capture. } 2... Ne3+
+{ Double check! Knight on e3 and rook on d8. [%csl Re3,Rd8][%cal e3d1,d8d1] }
+3. Ke1 { Only retreat. } 3... Rd1# { Checkmate! [%csl Rd1][%cal d8d1] } 0-1
+
+
 
 [Event "Double Check - Book Exercise 11"]
 [Site "Leeuwarden"]
@@ -456,7 +686,15 @@ White to move and win.
 Difficulty: ★ | Pass Mark: 1 point
 Topic: Decoy sacrifice into double check.
 
-White's bishop battery points directly at Black's castled king. Execute the mating net! [%csl Gg7,Gf5][%cal h6g7] } 1. Qxg7+ $3 { 1 point! The queen is surrendered in a brilliant decoy sacrifice! [%csl Rg7][%cal h6g7] } 1... Kxg7 { Forced. [%cal g8g7] } 2. Nf5+ { Double check! Knight on f5 and bishop on b2. [%csl Rf5,Rb2][%cal f5g7,b2g7] } 2... Kg8 { Only legal move. [%cal g7g8] } 3. Nh6# { Checkmate! [%csl Rh6][%cal f5h6] } 1-0
+White's bishop battery points directly at Black's castled king. Execute the mating net! [%csl Gg7,Gf5][%cal h6g7] }
+1. Qxg7+ $3
+{ 1 point! The queen is surrendered in a brilliant decoy sacrifice! [%csl Rg7][%cal h6g7] }
+1... Kxg7 { Forced. [%cal g8g7] } 2. Nf5+
+{ Double check! Knight on f5 and bishop on b2. [%csl Rf5,Rb2][%cal f5g7,b2g7] }
+2... Kg8 { Only legal move. [%cal g7g8] } 3. Nh6#
+{ Checkmate! [%csl Rh6][%cal f5h6] } 1-0
+
+
 
 [Event "Double Check - Book Exercise 12"]
 [Site "Bad Pistyan"]
@@ -480,7 +718,19 @@ Black to move and win.
 Difficulty: ★★ | Pass Mark: 2 points (1 point for the initial sacrifice, 1 point for the triple check sequence)
 Topic: Triple double-check mating sequence.
 
-Black has overwhelming piece pressure. Unleash the triple double check! [%csl Gg2,Gg3][%cal g5g2] } 1... Qxg2+ $3 { 1 point! Drawing the king to the centre of attention! [%csl Rg2][%cal g5g2] } 2. Kxg2 { Forced. [%cal g1g2] } 2... Rg3+ { First double check! Rook on g3 and bishop on d5. [%csl Rg3,Rd5][%cal g3g2,d5g2] } 3. Kh2 { Forced. [%cal g2h2] } 3... Rg2+ { Second double check! Rook on g2 and bishop on d6. [%csl Rg2,Rd6][%cal g2h2,d6h2] } 4. Kh1 { Forced. [%cal h2h1] } 4... Rh2+ { Third double check! Rook on h2 and bishop on d5. [%csl Rh2,Rd5][%cal h2h1,d5h1] } 5. Kg1 { Forced. [%cal h1g1] } 5... Rh1# { 1 point! Checkmate! [%csl Rh1][%cal h2h1] } 0-1
+Black has overwhelming piece pressure. Unleash the triple double check! [%csl Gg2,Gg3][%cal g5g2] }
+1... Qxg2+ $3
+{ 1 point! Drawing the king to the centre of attention! [%csl Rg2][%cal g5g2] }
+2. Kxg2 { Forced. [%cal g1g2] } 2... Rg3+
+{ First double check! Rook on g3 and bishop on d5. [%csl Rg3,Rd5][%cal g3g2,d5g2] }
+3. Kh2 { Forced. [%cal g2h2] } 3... Rg2+
+{ Second double check! Rook on g2 and bishop on d6. [%csl Rg2,Rd6][%cal g2h2,d6h2] }
+4. Kh1 { Forced. [%cal h2h1] } 4... Rh2+
+{ Third double check! Rook on h2 and bishop on d5. [%csl Rh2,Rd5][%cal h2h1,d5h1] }
+5. Kg1 { Forced. [%cal h1g1] } 5... Rh1#
+{ 1 point! Checkmate! [%csl Rh1][%cal h2h1] } 0-1
+
+
 
 [Event "Double Check - Practice 01"]
 [Site "https://lichess.org/training/0FyRc"]
@@ -506,7 +756,10 @@ White to move and win.
 Puzzle ID: 0FyRc
 Difficulty Rating: 994 (★)
 Themes: discoveredCheck doubleCheck epauletteMate mate mateIn1 oneMove opening
-Objective: Find the forced tactical sequence! [%csl Ge4,Gc6,Re8][%cal Ge4c6] } 13. Bxc6# { Checkmate! The king has no escape. [%csl Gc6,Rc6][%cal Ge4c6] } *
+Objective: Find the forced tactical sequence! [%csl Ge4,Gc6,Re8][%cal Ge4c6] }
+13. Bxc6# { Checkmate! The king has no escape. [%csl Gc6,Rc6][%cal Ge4c6] } *
+
+
 
 [Event "Double Check - Practice 02"]
 [Site "https://lichess.org/training/0KN1P"]
@@ -532,7 +785,10 @@ Black to move and win.
 Puzzle ID: 0KN1P
 Difficulty Rating: 1059 (★)
 Themes: doubleCheck epauletteMate mate mateIn1 oneMove opening
-Objective: Find the forced tactical sequence! [%csl Ge5,Gf3,Re1][%cal Ge5f3] } 10... Nf3# { Checkmate! The king has no escape. [%csl Gf3,Rf3][%cal Ge5f3] } *
+Objective: Find the forced tactical sequence! [%csl Ge5,Gf3,Re1][%cal Ge5f3] }
+10... Nf3# { Checkmate! The king has no escape. [%csl Gf3,Rf3][%cal Ge5f3] } *
+
+
 
 [Event "Double Check - Practice 03"]
 [Site "https://lichess.org/training/02RYC"]
@@ -558,7 +814,12 @@ Black to move and win.
 Puzzle ID: 02RYC
 Difficulty Rating: 1070 (★)
 Themes: crushing discoveredCheck doubleCheck kingsideAttack middlegame short
-Objective: Find the forced tactical sequence! [%csl Gd4,Ge2][%cal Gd4e2] } 19... Ne2+ { Forcing check! [%csl Ge2][%cal Gd4e2] } 20. Kf1 { [%csl Gf1][%cal Gg1f1] } 20... Nxg3+ { Decisive check winning overwhelming material! [%csl Gg3][%cal Ge2g3] } *
+Objective: Find the forced tactical sequence! [%csl Gd4,Ge2][%cal Gd4e2] }
+19... Ne2+ { Forcing check! [%csl Ge2][%cal Gd4e2] } 20. Kf1
+{ [%csl Gf1][%cal Gg1f1] } 20... Nxg3+
+{ Decisive check winning overwhelming material! [%csl Gg3][%cal Ge2g3] } *
+
+
 
 [Event "Double Check - Practice 04"]
 [Site "https://lichess.org/training/0hNLw"]
@@ -584,7 +845,12 @@ White to move and win.
 Puzzle ID: 0hNLw
 Difficulty Rating: 1103 (★)
 Themes: crushing discoveredCheck doubleCheck middlegame short
-Objective: Find the forced tactical sequence! [%csl Gd3,Gh3][%cal Gd3h3] } 18. Rh3+ { Forcing check! [%csl Gh3][%cal Gd3h3] } 18... Kg8 { [%csl Gg8][%cal Gh7g8] } 19. Qh7+ { Decisive check winning overwhelming material! [%csl Gh7][%cal Gc2h7] } *
+Objective: Find the forced tactical sequence! [%csl Gd3,Gh3][%cal Gd3h3] }
+18. Rh3+ { Forcing check! [%csl Gh3][%cal Gd3h3] } 18... Kg8
+{ [%csl Gg8][%cal Gh7g8] } 19. Qh7+
+{ Decisive check winning overwhelming material! [%csl Gh7][%cal Gc2h7] } *
+
+
 
 [Event "Double Check - Practice 05"]
 [Site "https://lichess.org/training/0ebx2"]
@@ -610,7 +876,12 @@ White to move and win.
 Puzzle ID: 0ebx2
 Difficulty Rating: 1147 (★)
 Themes: advancedPawn doubleCheck kingsideAttack mate mateIn2 middlegame promotion short
-Objective: Find the forced tactical sequence! [%csl Gg6,Gg8,Rh8][%cal Gg6g8] } 40. Qg8+ { Forcing check! [%csl Gg8][%cal Gg6g8] } 40... Rxg8 { [%csl Gg8][%cal Gb8g8] } 41. hxg8=Q# { Checkmate! The king has no escape. [%csl Gg8,Rg8][%cal Gh7g8] } *
+Objective: Find the forced tactical sequence! [%csl Gg6,Gg8,Rh8][%cal Gg6g8] }
+40. Qg8+ { Forcing check! [%csl Gg8][%cal Gg6g8] } 40... Rxg8
+{ [%csl Gg8][%cal Gb8g8] } 41. hxg8=Q#
+{ Checkmate! The king has no escape. [%csl Gg8,Rg8][%cal Gh7g8] } *
+
+
 
 [Event "Double Check - Practice 06"]
 [Site "https://lichess.org/training/0mFAo"]
@@ -636,7 +907,12 @@ White to move and win.
 Puzzle ID: 0mFAo
 Difficulty Rating: 1183 (★)
 Themes: discoveredCheck doubleCheck mate mateIn2 middlegame short
-Objective: Find the forced tactical sequence! [%csl Ge7,Gf5,Rg7][%cal Ge7f5] } 24. Nf5+ { Forcing check! [%csl Gf5][%cal Ge7f5] } 24... Kg8 { [%csl Gg8][%cal Gg7g8] } 25. Nh6# { Checkmate! The king has no escape. [%csl Gh6,Rh6][%cal Gf5h6] } *
+Objective: Find the forced tactical sequence! [%csl Ge7,Gf5,Rg7][%cal Ge7f5] }
+24. Nf5+ { Forcing check! [%csl Gf5][%cal Ge7f5] } 24... Kg8
+{ [%csl Gg8][%cal Gg7g8] } 25. Nh6#
+{ Checkmate! The king has no escape. [%csl Gh6,Rh6][%cal Gf5h6] } *
+
+
 
 [Event "Double Check - Practice 07"]
 [Site "https://lichess.org/training/0iJ2Y"]
@@ -662,7 +938,12 @@ Black to move and win.
 Puzzle ID: 0iJ2Y
 Difficulty Rating: 1212 (★★)
 Themes: discoveredCheck doubleCheck mate mateIn2 middlegame short
-Objective: Find the forced tactical sequence! [%csl Ge5,Gc3,Re1][%cal Ge5c3] } 14... Bc3+ { Forcing check! [%csl Gc3][%cal Ge5c3] } 15. Kd1 { [%csl Gd1][%cal Ge1d1] } 15... Qe1# { Checkmate! The king has no escape. [%csl Ge1,Re1][%cal Ge7e1] } *
+Objective: Find the forced tactical sequence! [%csl Ge5,Gc3,Re1][%cal Ge5c3] }
+14... Bc3+ { Forcing check! [%csl Gc3][%cal Ge5c3] } 15. Kd1
+{ [%csl Gd1][%cal Ge1d1] } 15... Qe1#
+{ Checkmate! The king has no escape. [%csl Ge1,Re1][%cal Ge7e1] } *
+
+
 
 [Event "Double Check - Practice 08"]
 [Site "https://lichess.org/training/09XK7"]
@@ -688,7 +969,13 @@ White to move and win.
 Puzzle ID: 09XK7
 Difficulty Rating: 1316 (★★)
 Themes: discoveredCheck doubleCheck kingsideAttack long mate mateIn3 middlegame sacrifice smotheredMate
-Objective: Find the forced tactical sequence! [%csl Gf7,Gh6,Rg8][%cal Gf7h6] } 27. Nh6+ { Forcing check! [%csl Gh6][%cal Gf7h6] } 27... Kh8 { [%csl Gh8][%cal Gg8h8] } 28. Qg8+ { Forcing check! [%csl Gg8][%cal Gb3g8] } 28... Rxg8 { [%csl Gg8][%cal Gf8g8] } 29. Nf7# { Checkmate! The king has no escape. [%csl Gf7,Rf7][%cal Gh6f7] } *
+Objective: Find the forced tactical sequence! [%csl Gf7,Gh6,Rg8][%cal Gf7h6] }
+27. Nh6+ { Forcing check! [%csl Gh6][%cal Gf7h6] } 27... Kh8
+{ [%csl Gh8][%cal Gg8h8] } 28. Qg8+ { Forcing check! [%csl Gg8][%cal Gb3g8] }
+28... Rxg8 { [%csl Gg8][%cal Gf8g8] } 29. Nf7#
+{ Checkmate! The king has no escape. [%csl Gf7,Rf7][%cal Gh6f7] } *
+
+
 
 [Event "Double Check - Practice 09"]
 [Site "https://lichess.org/training/04BBn"]
@@ -714,7 +1001,12 @@ White to move and win.
 Puzzle ID: 04BBn
 Difficulty Rating: 1333 (★★)
 Themes: attraction crushing doubleCheck intermezzo middlegame short
-Objective: Find the forced tactical sequence! [%csl Gd5,Ge6][%cal Gd5e6] } 25. Bxe6+ { Forcing check! [%csl Ge6][%cal Gd5e6] } 25... Kxe6 { [%csl Ge6][%cal Gd7e6] } 26. Qxh3+ { Decisive check winning overwhelming material! [%csl Gh3][%cal Gd3h3] } *
+Objective: Find the forced tactical sequence! [%csl Gd5,Ge6][%cal Gd5e6] }
+25. Bxe6+ { Forcing check! [%csl Ge6][%cal Gd5e6] } 25... Kxe6
+{ [%csl Ge6][%cal Gd7e6] } 26. Qxh3+
+{ Decisive check winning overwhelming material! [%csl Gh3][%cal Gd3h3] } *
+
+
 
 [Event "Double Check - Practice 10"]
 [Site "https://lichess.org/training/04Rkh"]
@@ -740,7 +1032,12 @@ White to move and win.
 Puzzle ID: 04Rkh
 Difficulty Rating: 1393 (★★)
 Themes: discoveredCheck doubleCheck mate mateIn2 middlegame short
-Objective: Find the forced tactical sequence! [%csl Ge4,Gf6,Rh7][%cal Ge4f6] } 20. Nf6+ { Forcing check! [%csl Gf6][%cal Ge4f6] } 20... Kh8 { [%csl Gh8][%cal Gh7h8] } 21. Qh7# { Checkmate! The king has no escape. [%csl Gh7,Rh7][%cal Gc2h7] } *
+Objective: Find the forced tactical sequence! [%csl Ge4,Gf6,Rh7][%cal Ge4f6] }
+20. Nf6+ { Forcing check! [%csl Gf6][%cal Ge4f6] } 20... Kh8
+{ [%csl Gh8][%cal Gh7h8] } 21. Qh7#
+{ Checkmate! The king has no escape. [%csl Gh7,Rh7][%cal Gc2h7] } *
+
+
 
 [Event "Double Check - Practice 11"]
 [Site "https://lichess.org/training/07Wce"]
@@ -766,7 +1063,12 @@ White to move and win.
 Puzzle ID: 07Wce
 Difficulty Rating: 1610 (★★)
 Themes: discoveredCheck doubleCheck mate mateIn2 middlegame short
-Objective: Find the forced tactical sequence! [%csl Gd4,Ge6,Rg7][%cal Gd4e6] } 28. Ne6+ { Forcing check! [%csl Ge6][%cal Gd4e6] } 28... Kg8 { [%csl Gg8][%cal Gg7g8] } 29. Qg7# { Checkmate! The king has no escape. [%csl Gg7,Rg7][%cal Gc3g7] } *
+Objective: Find the forced tactical sequence! [%csl Gd4,Ge6,Rg7][%cal Gd4e6] }
+28. Ne6+ { Forcing check! [%csl Ge6][%cal Gd4e6] } 28... Kg8
+{ [%csl Gg8][%cal Gg7g8] } 29. Qg7#
+{ Checkmate! The king has no escape. [%csl Gg7,Rg7][%cal Gc3g7] } *
+
+
 
 [Event "Double Check - Practice 12"]
 [Site "https://lichess.org/training/0WbMY"]
@@ -792,7 +1094,12 @@ Black to move and win.
 Puzzle ID: 0WbMY
 Difficulty Rating: 1626 (★★)
 Themes: arabianMate discoveredCheck doubleCheck mate mateIn2 middlegame short
-Objective: Find the forced tactical sequence! [%csl Gd4,Gf3,Rg1][%cal Gd4f3] } 34... Nf3+ { Forcing check! [%csl Gf3][%cal Gd4f3] } 35. Kh1 { [%csl Gh1][%cal Gg1h1] } 35... Rxh2# { Checkmate! The king has no escape. [%csl Gh2,Rh2][%cal Ge2h2] } *
+Objective: Find the forced tactical sequence! [%csl Gd4,Gf3,Rg1][%cal Gd4f3] }
+34... Nf3+ { Forcing check! [%csl Gf3][%cal Gd4f3] } 35. Kh1
+{ [%csl Gh1][%cal Gg1h1] } 35... Rxh2#
+{ Checkmate! The king has no escape. [%csl Gh2,Rh2][%cal Ge2h2] } *
+
+
 
 [Event "Double Check - Practice 13"]
 [Site "https://lichess.org/training/0fn94"]
@@ -818,7 +1125,12 @@ White to move and win.
 Puzzle ID: 0fn94
 Difficulty Rating: 1728 (★★★)
 Themes: crushing doubleCheck fork middlegame short
-Objective: Find the forced tactical sequence! [%csl Gf5,Gg6,Rf7,Rh7][%cal Gf5g6,Rg6f7,Rg6h7] } 14. fxg6+ { Forcing check! [%csl Gg6][%cal Gf5g6] } 14... Ke8 { [%csl Ge8][%cal Gf7e8] } 15. Qxh4 { Winning material and securing a winning position. [%csl Gh4][%cal Gh5h4] } *
+Objective: Find the forced tactical sequence! [%csl Gf5,Gg6,Rf7,Rh7][%cal Gf5g6,Rg6f7,Rg6h7] }
+14. fxg6+ { Forcing check! [%csl Gg6][%cal Gf5g6] } 14... Ke8
+{ [%csl Ge8][%cal Gf7e8] } 15. Qxh4
+{ Winning material and securing a winning position. [%csl Gh4][%cal Gh5h4] } *
+
+
 
 [Event "Double Check - Practice 14"]
 [Site "https://lichess.org/training/0IrWA"]
@@ -844,7 +1156,13 @@ White to move and win.
 Puzzle ID: 0IrWA
 Difficulty Rating: 1749 (★★★)
 Themes: advantage discoveredCheck doubleCheck long middlegame sacrifice
-Objective: Find the forced tactical sequence! [%csl Gf4,Gf5][%cal Gf4f5] } 27. Qxf5 { [%csl Gf5][%cal Gf4f5] } 27... gxf5 { [%csl Gf5][%cal Gg6f5] } 28. Ne6+ { Forcing check! [%csl Ge6][%cal Gg5e6] } 28... Kh6 { [%csl Gh6][%cal Gg7h6] } 29. Nxd8 { Winning material and securing a winning position. [%csl Gd8][%cal Ge6d8] } *
+Objective: Find the forced tactical sequence! [%csl Gf4,Gf5][%cal Gf4f5] }
+27. Qxf5 { [%csl Gf5][%cal Gf4f5] } 27... gxf5 { [%csl Gf5][%cal Gg6f5] } 28.
+Ne6+ { Forcing check! [%csl Ge6][%cal Gg5e6] } 28... Kh6
+{ [%csl Gh6][%cal Gg7h6] } 29. Nxd8
+{ Winning material and securing a winning position. [%csl Gd8][%cal Ge6d8] } *
+
+
 
 [Event "Double Check - Practice 15"]
 [Site "https://lichess.org/training/0JdzY"]
@@ -870,7 +1188,12 @@ White to move and win.
 Puzzle ID: 0JdzY
 Difficulty Rating: 1767 (★★★)
 Themes: discoveredCheck doubleCheck mate mateIn2 middlegame short
-Objective: Find the forced tactical sequence! [%csl Gd3,Gg3,Rg6][%cal Gd3g3] } 25. Rg3+ { Forcing check! [%csl Gg3][%cal Gd3g3] } 25... Kh6 { [%csl Gh6][%cal Gg6h6] } 26. Qg6# { Checkmate! The king has no escape. [%csl Gg6,Rg6][%cal Gc2g6] } *
+Objective: Find the forced tactical sequence! [%csl Gd3,Gg3,Rg6][%cal Gd3g3] }
+25. Rg3+ { Forcing check! [%csl Gg3][%cal Gd3g3] } 25... Kh6
+{ [%csl Gh6][%cal Gg6h6] } 26. Qg6#
+{ Checkmate! The king has no escape. [%csl Gg6,Rg6][%cal Gc2g6] } *
+
+
 
 [Event "Double Check - Practice 16"]
 [Site "https://lichess.org/training/07p1C"]
@@ -896,7 +1219,10 @@ Black to move and win.
 Puzzle ID: 07p1C
 Difficulty Rating: 1812 (★★★)
 Themes: discoveredCheck doubleCheck master mate mateIn1 middlegame oneMove pillsburysMate
-Objective: Find the forced tactical sequence! [%csl Ge6,Gc4,Re2][%cal Ge6c4] } 23... Bc4# { Checkmate! The king has no escape. [%csl Gc4,Rc4][%cal Ge6c4] } *
+Objective: Find the forced tactical sequence! [%csl Ge6,Gc4,Re2][%cal Ge6c4] }
+23... Bc4# { Checkmate! The king has no escape. [%csl Gc4,Rc4][%cal Ge6c4] } *
+
+
 
 [Event "Double Check - Practice 17"]
 [Site "https://lichess.org/training/0lmd4"]
@@ -922,7 +1248,13 @@ Black to move and win.
 Puzzle ID: 0lmd4
 Difficulty Rating: 1996 (★★★)
 Themes: attraction discoveredCheck doubleCheck endgame long mate mateIn3 pillsburysMate sacrifice
-Objective: Find the forced tactical sequence! [%csl Gg8,Gg2,Rg1][%cal Gg8g2] } 21... Rxg2+ { Forcing check! [%csl Gg2][%cal Gg8g2] } 22. Kh1 { [%csl Gh1][%cal Gg1h1] } 22... Rg1+ { Forcing check! [%csl Gg1][%cal Gg2g1] } 23. Kxg1 { [%csl Gg1][%cal Gh1g1] } 23... Rg8# { Checkmate! The king has no escape. [%csl Gg8,Rg8][%cal Gh8g8] } *
+Objective: Find the forced tactical sequence! [%csl Gg8,Gg2,Rg1][%cal Gg8g2] }
+21... Rxg2+ { Forcing check! [%csl Gg2][%cal Gg8g2] } 22. Kh1
+{ [%csl Gh1][%cal Gg1h1] } 22... Rg1+ { Forcing check! [%csl Gg1][%cal Gg2g1] }
+23. Kxg1 { [%csl Gg1][%cal Gh1g1] } 23... Rg8#
+{ Checkmate! The king has no escape. [%csl Gg8,Rg8][%cal Gh8g8] } *
+
+
 
 [Event "Double Check - Practice 18"]
 [Site "https://lichess.org/training/011GG"]
@@ -948,7 +1280,13 @@ Black to move and win.
 Puzzle ID: 011GG
 Difficulty Rating: 2114 (★★★)
 Themes: discoveredAttack discoveredCheck doubleCheck endgame exposedKing long mate mateIn3 morphysMate
-Objective: Find the forced tactical sequence! [%csl Gd2,Gc2,Rc1][%cal Gd2c2] } 36... Rc2+ { Forcing check! [%csl Gc2][%cal Gd2c2] } 37. Kb1 { [%csl Gb1][%cal Gc1b1] } 37... Rb2+ { Forcing check! [%csl Gb2][%cal Gc2b2] } 38. Ka1 { [%csl Ga1][%cal Gb1a1] } 38... Rxh2# { Checkmate! The king has no escape. [%csl Gh2,Rh2][%cal Gb2h2] } *
+Objective: Find the forced tactical sequence! [%csl Gd2,Gc2,Rc1][%cal Gd2c2] }
+36... Rc2+ { Forcing check! [%csl Gc2][%cal Gd2c2] } 37. Kb1
+{ [%csl Gb1][%cal Gc1b1] } 37... Rb2+ { Forcing check! [%csl Gb2][%cal Gc2b2] }
+38. Ka1 { [%csl Ga1][%cal Gb1a1] } 38... Rxh2#
+{ Checkmate! The king has no escape. [%csl Gh2,Rh2][%cal Gb2h2] } *
+
+
 
 [Event "Double Check - Practice 19"]
 [Site "https://lichess.org/training/0VEpI"]
@@ -974,7 +1312,13 @@ Black to move and win.
 Puzzle ID: 0VEpI
 Difficulty Rating: 2200 (★★★)
 Themes: attraction doubleCheck long mate mateIn3 middlegame sacrifice
-Objective: Find the forced tactical sequence! [%csl Gc3,Gb3,Rb2][%cal Gc3b3] } 39... Rxb3+ { Forcing check! [%csl Gb3][%cal Gc3b3] } 40. Kxb3 { [%csl Gb3][%cal Gb2b3] } 40... Qb1+ { Forcing check! [%csl Gb1][%cal Gg1b1] } 41. Ka3 { [%csl Ga3][%cal Gb3a3] } 41... Qb2# { Checkmate! The king has no escape. [%csl Gb2,Rb2][%cal Gb1b2] } *
+Objective: Find the forced tactical sequence! [%csl Gc3,Gb3,Rb2][%cal Gc3b3] }
+39... Rxb3+ { Forcing check! [%csl Gb3][%cal Gc3b3] } 40. Kxb3
+{ [%csl Gb3][%cal Gb2b3] } 40... Qb1+ { Forcing check! [%csl Gb1][%cal Gg1b1] }
+41. Ka3 { [%csl Ga3][%cal Gb3a3] } 41... Qb2#
+{ Checkmate! The king has no escape. [%csl Gb2,Rb2][%cal Gb1b2] } *
+
+
 
 [Event "Double Check - Practice 20"]
 [Site "https://lichess.org/training/1232W"]
@@ -1000,7 +1344,12 @@ White to move and win.
 Puzzle ID: 1232W
 Difficulty Rating: 2222 (★★★)
 Themes: advantage discoveredCheck doubleCheck long middlegame pin
-Objective: Find the forced tactical sequence! [%csl Gg3,Gg6][%cal Gg3g6] } 18. Qg6 { [%csl Gg6][%cal Gg3g6] } 18... d5 { [%csl Gd5][%cal Gd7d5] } 19. Rxd5 { [%csl Gd5][%cal Gd1d5] } 19... fxg6 { [%csl Gg6][%cal Gf7g6] } 20. Rxd8+ { Decisive check winning overwhelming material! [%csl Gd8][%cal Gd5d8] } *
+Objective: Find the forced tactical sequence! [%csl Gg3,Gg6][%cal Gg3g6] }
+18. Qg6 { [%csl Gg6][%cal Gg3g6] } 18... d5 { [%csl Gd5][%cal Gd7d5] } 19. Rxd5
+{ [%csl Gd5][%cal Gd1d5] } 19... fxg6 { [%csl Gg6][%cal Gf7g6] } 20. Rxd8+
+{ Decisive check winning overwhelming material! [%csl Gd8][%cal Gd5d8] } *
+
+
 
 [Event "Double Check - Practice 21"]
 [Site "https://lichess.org/training/12hwh"]
@@ -1026,7 +1375,13 @@ White to move and win.
 Puzzle ID: 12hwh
 Difficulty Rating: 2233 (★★★)
 Themes: crushing discoveredCheck doubleCheck endgame exposedKing long master sacrifice
-Objective: Find the forced tactical sequence! [%csl Gf6,Gf5][%cal Gf6f5] } 37. Rxf5 { [%csl Gf5][%cal Gf6f5] } 37... Qxf5 { [%csl Gf5][%cal Gh7f5] } 38. Bg7+ { Forcing check! [%csl Gg7][%cal Gh6g7] } 38... Kxg7 { [%csl Gg7][%cal Gh8g7] } 39. gxf5 { Winning material and securing a winning position. [%csl Gf5][%cal Gg4f5] } *
+Objective: Find the forced tactical sequence! [%csl Gf6,Gf5][%cal Gf6f5] }
+37. Rxf5 { [%csl Gf5][%cal Gf6f5] } 37... Qxf5 { [%csl Gf5][%cal Gh7f5] } 38.
+Bg7+ { Forcing check! [%csl Gg7][%cal Gh6g7] } 38... Kxg7
+{ [%csl Gg7][%cal Gh8g7] } 39. gxf5
+{ Winning material and securing a winning position. [%csl Gf5][%cal Gg4f5] } *
+
+
 
 [Event "Double Check - Practice 22"]
 [Site "https://lichess.org/training/0Q1Qd"]
@@ -1052,7 +1407,14 @@ White to move and win.
 Puzzle ID: 0Q1Qd
 Difficulty Rating: 2244 (★★★)
 Themes: advancedPawn crushing discoveredCheck doubleCheck endgame exposedKing sacrifice veryLong
-Objective: Find the forced tactical sequence! [%csl Gg5,Gg6][%cal Gg5g6] } 35. Qg6+ { Forcing check! [%csl Gg6][%cal Gg5g6] } 35... Kh8 { [%csl Gh8][%cal Gh7h8] } 36. Rh4 { [%csl Gh4][%cal Gf4h4] } 36... Qe7 { [%csl Ge7][%cal Ge5e7] } 37. Qg7+ { Forcing check! [%csl Gg7][%cal Gg6g7] } 37... Rxg7 { [%csl Gg7][%cal Gf7g7] } 38. hxg7+ { Decisive check winning overwhelming material! [%csl Gg7][%cal Gh6g7] } *
+Objective: Find the forced tactical sequence! [%csl Gg5,Gg6][%cal Gg5g6] }
+35. Qg6+ { Forcing check! [%csl Gg6][%cal Gg5g6] } 35... Kh8
+{ [%csl Gh8][%cal Gh7h8] } 36. Rh4 { [%csl Gh4][%cal Gf4h4] } 36... Qe7
+{ [%csl Ge7][%cal Ge5e7] } 37. Qg7+ { Forcing check! [%csl Gg7][%cal Gg6g7] }
+37... Rxg7 { [%csl Gg7][%cal Gf7g7] } 38. hxg7+
+{ Decisive check winning overwhelming material! [%csl Gg7][%cal Gh6g7] } *
+
+
 
 [Event "Double Check - Practice 23"]
 [Site "https://lichess.org/training/1EfEm"]
@@ -1078,7 +1440,14 @@ White to move and win.
 Puzzle ID: 1EfEm
 Difficulty Rating: 2357 (★★★)
 Themes: advantage attraction doubleCheck middlegame sacrifice veryLong
-Objective: Find the forced tactical sequence! [%csl Gg1,Gg4][%cal Gg1g4] } 28. Rxg4 { [%csl Gg4][%cal Gg1g4] } 28... Qxg4 { [%csl Gg4][%cal Gd7g4] } 29. Qxg7+ { Forcing check! [%csl Gg7][%cal Gg6g7] } 29... Kxg7 { [%csl Gg7][%cal Gg8g7] } 30. Rxg5+ { Forcing check! [%csl Gg5][%cal Ge5g5] } 30... Kf7 { [%csl Gf7][%cal Gg7f7] } 31. Rxg4 { Winning material and securing a winning position. [%csl Gg4][%cal Gg5g4] } *
+Objective: Find the forced tactical sequence! [%csl Gg1,Gg4][%cal Gg1g4] }
+28. Rxg4 { [%csl Gg4][%cal Gg1g4] } 28... Qxg4 { [%csl Gg4][%cal Gd7g4] } 29.
+Qxg7+ { Forcing check! [%csl Gg7][%cal Gg6g7] } 29... Kxg7
+{ [%csl Gg7][%cal Gg8g7] } 30. Rxg5+ { Forcing check! [%csl Gg5][%cal Ge5g5] }
+30... Kf7 { [%csl Gf7][%cal Gg7f7] } 31. Rxg4
+{ Winning material and securing a winning position. [%csl Gg4][%cal Gg5g4] } *
+
+
 
 [Event "Double Check - Practice 24"]
 [Site "https://lichess.org/training/0dJeh"]
@@ -1104,5 +1473,12 @@ Black to move and win.
 Puzzle ID: 0dJeh
 Difficulty Rating: 2577 (★★★)
 Themes: crushing deflection discoveredCheck doubleCheck exposedKing intermezzo master middlegame veryLong
-Objective: Find the forced tactical sequence! [%csl Ge4,Gg3][%cal Ge4g3] } 25... Ng3+ { Forcing check! [%csl Gg3][%cal Ge4g3] } 26. Kf2 { [%csl Gf2][%cal Ge2f2] } 26... Qxf4 { [%csl Gf4][%cal Gc7f4] } 27. Qxg3 { [%csl Gg3][%cal Gg1g3] } 27... Re2+ { Forcing check! [%csl Ge2][%cal Ge8e2] } 28. Kxe2 { [%csl Ge2][%cal Gf2e2] } 28... Qxg3 { Winning material and securing a winning position. [%csl Gg3][%cal Gf4g3] } *
+Objective: Find the forced tactical sequence! [%csl Ge4,Gg3][%cal Ge4g3] }
+25... Ng3+ { Forcing check! [%csl Gg3][%cal Ge4g3] } 26. Kf2
+{ [%csl Gf2][%cal Ge2f2] } 26... Qxf4 { [%csl Gf4][%cal Gc7f4] } 27. Qxg3
+{ [%csl Gg3][%cal Gg1g3] } 27... Re2+ { Forcing check! [%csl Ge2][%cal Ge8e2] }
+28. Kxe2 { [%csl Ge2][%cal Gf2e2] } 28... Qxg3
+{ Winning material and securing a winning position. [%csl Gg3][%cal Gf4g3] } *
+
+
 

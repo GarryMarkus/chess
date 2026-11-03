@@ -1,0 +1,356 @@
+{
+  "3-1": {
+    "fen": "3r2k1/p4ppp/n3q3/8/2Q5/5BP1/P2rPP1P/2R2RK1 b - - 0 1",
+    "to_move": "Black",
+    "title": "Back rank combinations - Tukmakov vs Kochiev 1978",
+    "caption": "Deflection and the Double Attack",
+    "source": "V. Tukmakov – A. Kochiev, Ashkhabad 1978"
+  },
+  "3-2": {
+    "fen": "6k1/1p3ppp/1PbNp3/3rP1q1/2Q5/8/5PPP/1R4K1 w - - 0 1",
+    "to_move": "White",
+    "title": "Back rank combinations - Sliwa vs Stoltz 1953",
+    "caption": "Combination Involving Promotion",
+    "source": "B. Sliwa – G. Stoltz, Bucharest 1953"
+  },
+  "3-3": {
+    "fen": "5bk1/1B3p1p/Q4qp1/8/2P5/8/1r3PPP/5RK1 b - - 0 1",
+    "to_move": "Black",
+    "title": "Back rank combinations - Typical Mating Combination",
+    "caption": "Sacrifice on f2 and Mating Net",
+    "source": "Typical mating combination"
+  },
+  "3-4": {
+    "fen": "3r3k/3P1ppp/p3q3/1pR1P3/2p5/Q5PP/P4P1K/8 w - - 0 1",
+    "to_move": "White",
+    "title": "Back rank combinations - Alekhine vs Popp 1939",
+    "caption": "A Far-Advanced Passed Pawn",
+    "source": "A. Alekhine – J.G. Popp, Trinidad 1939"
+  },
+  "3-5": {
+    "fen": "r2r2k1/2q2ppp/8/pp1RP3/8/1pP1Q3/1P3PPP/3R2K1 w - - 0 1",
+    "to_move": "White",
+    "title": "Back rank combinations - Minic vs Honfi 1966",
+    "caption": "Queen Sacrifice to Deflect Back-Rank Defender",
+    "source": "D. Minic – K. Honfi, Vrnjacka Banja 1966"
+  },
+  "3-6": {
+    "fen": "r3r1k1/1p1b1pp1/1p5p/3Pq3/1R6/P2Q1B2/1P4PP/R6K b - - 0 1",
+    "to_move": "Black",
+    "title": "Back rank combinations - Mikenas vs Bronstein 1965",
+    "caption": "Deflection Like a Bolt from the Blue",
+    "source": "V. Mikenas – D. Bronstein, Tallinn 1965"
+  },
+  "ex3-1": {
+    "fen": "r2r2k1/5ppp/p5q1/4Q1b1/R1B5/8/1P3PPP/4R1K1 w - - 0 1",
+    "to_move": "White",
+    "title": "Back rank combinations - Exercise 3-1 (*)",
+    "caption": "Exercise 3-1 (*)",
+    "source": "V. Jansa – Jongsma, Budva 1963",
+    "points": 1
+  },
+  "ex3-2": {
+    "fen": "5rk1/5ppp/8/8/8/4PQ2/r1q2PPP/RR4K1 b - - 0 1",
+    "to_move": "Black",
+    "title": "Back rank combinations - Exercise 3-2 (*)",
+    "caption": "Exercise 3-2 (*)",
+    "source": "N.N. – N.N.",
+    "points": 1
+  },
+  "ex3-3": {
+    "fen": "2q3k1/p4p1p/4p1p1/4N3/1Q1PR3/8/2r2PPP/6K1 b - - 0 1",
+    "to_move": "Black",
+    "title": "Back rank combinations - Exercise 3-3 (*)",
+    "caption": "Exercise 3-3 (*)",
+    "source": "Novichkov – Luzganov 1963",
+    "points": 1
+  },
+  "ex3-4": {
+    "fen": "2r2r2/pp3qk1/6p1/3PP1Bp/4R3/4Q3/PP4PP/7K b - - 0 1",
+    "to_move": "Black",
+    "title": "Back rank combinations - Exercise 3-4 (*)",
+    "caption": "Exercise 3-4 (*)",
+    "source": "Engelgard – Schulze 1958",
+    "points": 1
+  },
+  "ex3-5": {
+    "fen": "3rRr1k/pp4pp/2p1Q3/8/P7/2P5/1P3qPP/4R2K b - - 0 1",
+    "to_move": "Black",
+    "title": "Back rank combinations - Exercise 3-5 (**)",
+    "caption": "Exercise 3-5 (**)",
+    "source": "N.N. – K. Richter 1957",
+    "points": 2
+  },
+  "ex3-6": {
+    "fen": "5r1k/4R1pp/2rQ4/5pq1/8/4PP2/6PP/3R2K1 w - - 0 1",
+    "to_move": "White",
+    "title": "Back rank combinations - Exercise 3-6 (*)",
+    "caption": "Exercise 3-6 (*)",
+    "source": "P. Frydman – T. Regedzinski, Lodz 1938",
+    "points": 1
+  },
+  "ex3-7": {
+    "fen": "k2rr3/ppq3p1/5p2/4p2Q/2n4P/2PR2P1/PPBR1P2/2K5 w - - 0 1",
+    "to_move": "White",
+    "title": "Back rank combinations - Exercise 3-7 (**)",
+    "caption": "Exercise 3-7 (**)",
+    "source": "P. Keres – P. Troeger, Hamburg 1960",
+    "points": 2
+  },
+  "ex3-8": {
+    "fen": "1k6/ppp3qp/3p2p1/4p1B1/2P1p3/1P4Q1/n3r1PP/5R1K w - - 0 1",
+    "to_move": "White",
+    "title": "Back rank combinations - Exercise 3-8 (**)",
+    "caption": "Exercise 3-8 (**)",
+    "source": "Streck – Barash 1912",
+    "points": 2
+  },
+  "ex3-9": {
+    "fen": "3Rn1k1/1b3ppp/p1p5/4q3/2B1n3/P6P/2Q2PP1/6K1 w - - 0 1",
+    "to_move": "White",
+    "title": "Back rank combinations - Exercise 3-9 (**)",
+    "caption": "Exercise 3-9 (**)",
+    "source": "B. Malich – J. Kort, Amsterdam 1971",
+    "points": 2
+  },
+  "ex3-10": {
+    "fen": "1r4k1/p4ppp/5q2/2R5/8/r3P3/3Q1PPP/3R2K1 w - - 0 1",
+    "to_move": "White",
+    "title": "Back rank combinations - Exercise 3-10 (**)",
+    "caption": "Exercise 3-10 (**)",
+    "source": "Game 1963",
+    "points": 2
+  },
+  "ex3-11": {
+    "fen": "3q2k1/1br2ppp/8/1Pp1R3/8/2Q3PB/5P1P/6K1 w - - 0 1",
+    "to_move": "White",
+    "title": "Back rank combinations - Exercise 3-11 (**)",
+    "caption": "Exercise 3-11 (**)",
+    "source": "B. Ivkov – E. Eliskases, Munich 1958",
+    "points": 2
+  },
+  "ex3-12": {
+    "fen": "7k/p2r1ppp/1pQ2bq1/2pB4/2P1P3/2BR2Pb/5P1P/6K1 w - - 0 1",
+    "to_move": "White",
+    "title": "Back rank combinations - Exercise 3-12 (**)",
+    "caption": "Exercise 3-12 (**)",
+    "source": "P. Keres – G. Levenfish, Leningrad 1947",
+    "points": 2
+  },
+  "lic-1": {
+    "fen": "6k1/2Rn2bp/3p2p1/1p1r4/1P2N3/4BN2/P4PPP/6K1 b - - 0 26",
+    "to_move": "Black",
+    "title": "Lichess Exercise 1 - Rating 533",
+    "caption": "Lichess #01J6z (533)",
+    "source": "Lichess Puzzle #01J6z",
+    "stars": "\\(\\star\\)",
+    "rating": 533
+  },
+  "lic-2": {
+    "fen": "r5k1/p4ppp/q1p3b1/3p1Pn1/8/2P1R3/P1P4P/4R1K1 w - - 0 24",
+    "to_move": "White",
+    "title": "Lichess Exercise 2 - Rating 585",
+    "caption": "Lichess #01Q8c (585)",
+    "source": "Lichess Puzzle #01Q8c",
+    "stars": "\\(\\star\\)",
+    "rating": 585
+  },
+  "lic-3": {
+    "fen": "2kr3r/1b3Rpp/pp2p3/2N5/2p1P3/8/PP4PP/R1B4K b - - 0 22",
+    "to_move": "Black",
+    "title": "Lichess Exercise 3 - Rating 623",
+    "caption": "Lichess #04tHV (623)",
+    "source": "Lichess Puzzle #04tHV",
+    "stars": "\\(\\star\\)",
+    "rating": 623
+  },
+  "lic-4": {
+    "fen": "4r1k1/3q1ppp/p1p5/1p6/8/2P1Q2P/5PP1/4R1K1 w - - 1 41",
+    "to_move": "White",
+    "title": "Lichess Exercise 4 - Rating 684",
+    "caption": "Lichess #054kt (684)",
+    "source": "Lichess Puzzle #054kt",
+    "stars": "\\(\\star\\)",
+    "rating": 684
+  },
+  "lic-5": {
+    "fen": "r6k/1bb3pp/p7/4qQP1/1ppN3P/2P5/PP6/5RK1 w - - 0 28",
+    "to_move": "White",
+    "title": "Lichess Exercise 5 - Rating 1037",
+    "caption": "Lichess #07gp5 (1037)",
+    "source": "Lichess Puzzle #07gp5",
+    "stars": "\\(\\star\\)",
+    "rating": 1037
+  },
+  "lic-6": {
+    "fen": "rn1r2k1/pp3ppp/2pq4/5Q2/8/2P1P1P1/PP2NPBP/R3K2R b KQ - 0 15",
+    "to_move": "Black",
+    "title": "Lichess Exercise 6 - Rating 1070",
+    "caption": "Lichess #077bf (1070)",
+    "source": "Lichess Puzzle #077bf",
+    "stars": "\\(\\star\\)",
+    "rating": 1070
+  },
+  "lic-7": {
+    "fen": "3r2k1/4bpp1/4p2p/p7/1p2N3/1P6/P1P1RPPP/6K1 b - - 1 29",
+    "to_move": "Black",
+    "title": "Lichess Exercise 7 - Rating 1075",
+    "caption": "Lichess #07yLo (1075)",
+    "source": "Lichess Puzzle #07yLo",
+    "stars": "\\(\\star\\)",
+    "rating": 1075
+  },
+  "lic-8": {
+    "fen": "2r3k1/pb3ppp/4pn2/7q/4n3/B4NP1/P1Q1PPBP/3R2K1 w - - 1 19",
+    "to_move": "White",
+    "title": "Lichess Exercise 8 - Rating 1169",
+    "caption": "Lichess #042sd (1169)",
+    "source": "Lichess Puzzle #042sd",
+    "stars": "\\(\\star\\star\\)",
+    "rating": 1169
+  },
+  "lic-9": {
+    "fen": "2q1rk2/1Q2Rp2/4p1p1/1P2P2p/3p4/P2PP3/5PPP/6K1 b - - 0 29",
+    "to_move": "Black",
+    "title": "Lichess Exercise 9 - Rating 1341",
+    "caption": "Lichess #07Av5 (1341)",
+    "source": "Lichess Puzzle #07Av5",
+    "stars": "\\(\\star\\star\\)",
+    "rating": 1341
+  },
+  "lic-10": {
+    "fen": "1Q6/4nk1p/6p1/p1ppRr2/5q2/2P5/PP3PPP/4R1K1 b - - 0 28",
+    "to_move": "Black",
+    "title": "Lichess Exercise 10 - Rating 1388",
+    "caption": "Lichess #0gUS4 (1388)",
+    "source": "Lichess Puzzle #0gUS4",
+    "stars": "\\(\\star\\star\\)",
+    "rating": 1388
+  },
+  "lic-11": {
+    "fen": "6k1/p1p1R1pp/bqp2r2/3p4/6Q1/1B6/PPPB1PPP/R5K1 b - - 0 19",
+    "to_move": "Black",
+    "title": "Lichess Exercise 11 - Rating 1487",
+    "caption": "Lichess #03Ud3 (1487)",
+    "source": "Lichess Puzzle #03Ud3",
+    "stars": "\\(\\star\\star\\)",
+    "rating": 1487
+  },
+  "lic-12": {
+    "fen": "5rk1/1b4pp/pp6/2pPP3/P1P1B3/1P4Q1/3q1rPP/R3R2K b - - 10 29",
+    "to_move": "Black",
+    "title": "Lichess Exercise 12 - Rating 1532",
+    "caption": "Lichess #0Qfbu (1532)",
+    "source": "Lichess Puzzle #0Qfbu",
+    "stars": "\\(\\star\\star\\)",
+    "rating": 1532
+  },
+  "lic-13": {
+    "fen": "1R6/4kp1p/4p1p1/3B4/P7/1Pn2N2/1r3PPP/6K1 b - - 0 34",
+    "to_move": "Black",
+    "title": "Lichess Exercise 13 - Rating 1710",
+    "caption": "Lichess #0QCkM (1710)",
+    "source": "Lichess Puzzle #0QCkM",
+    "stars": "\\(\\star\\star\\star\\)",
+    "rating": 1710
+  },
+  "lic-14": {
+    "fen": "5rk1/p1NQ2pp/4N3/2b5/7q/4P3/PP4PP/3R2K1 b - - 0 23",
+    "to_move": "Black",
+    "title": "Lichess Exercise 14 - Rating 1715",
+    "caption": "Lichess #0uj1t (1715)",
+    "source": "Lichess Puzzle #0uj1t",
+    "stars": "\\(\\star\\star\\star\\)",
+    "rating": 1715
+  },
+  "lic-15": {
+    "fen": "5rk1/b4ppp/p2Q1n2/Pp3q2/1pr5/2P4P/4R1PB/4R2K w - - 0 33",
+    "to_move": "White",
+    "title": "Lichess Exercise 15 - Rating 1798",
+    "caption": "Lichess #1eXpK (1798)",
+    "source": "Lichess Puzzle #1eXpK",
+    "stars": "\\(\\star\\star\\star\\)",
+    "rating": 1798
+  },
+  "lic-16": {
+    "fen": "5r1k/p5pp/8/8/8/P2P1BQ1/1PPq2PP/R1n4K b - - 4 27",
+    "to_move": "Black",
+    "title": "Lichess Exercise 16 - Rating 1960",
+    "caption": "Lichess #1oByG (1960)",
+    "source": "Lichess Puzzle #1oByG",
+    "stars": "\\(\\star\\star\\star\\)",
+    "rating": 1960
+  },
+  "lic-17": {
+    "fen": "3rr1k1/5ppp/p1Q3b1/1p6/3q4/1P2NBB1/P4PPP/3R2K1 b - - 2 26",
+    "to_move": "Black",
+    "title": "Lichess Exercise 17 - Rating 2111",
+    "caption": "Lichess #9B6jM (2111)",
+    "source": "Lichess Puzzle #9B6jM",
+    "stars": "\\(\\star\\star\\star\\)",
+    "rating": 2111
+  },
+  "lic-18": {
+    "fen": "2kr1b1N/pp4p1/2p4p/8/2Pnn3/NP6/P1P2PPP/R1B2RK1 b - - 0 17",
+    "to_move": "Black",
+    "title": "Lichess Exercise 18 - Rating 2151",
+    "caption": "Lichess #YUcoA (2151)",
+    "source": "Lichess Puzzle #YUcoA",
+    "stars": "\\(\\star\\star\\star\\)",
+    "rating": 2151
+  },
+  "lic-19": {
+    "fen": "r5k1/pQ3ppp/8/8/8/5bPK/q3rP1P/1R5R w - - 1 23",
+    "to_move": "White",
+    "title": "Lichess Exercise 19 - Rating 2193",
+    "caption": "Lichess #Mvca8 (2193)",
+    "source": "Lichess Puzzle #Mvca8",
+    "stars": "\\(\\star\\star\\star\\)",
+    "rating": 2193
+  },
+  "lic-20": {
+    "fen": "r4rk1/pp4pp/2b5/3Np2q/1Q1pn3/P6P/1P1B2P1/R4RK1 w - - 0 23",
+    "to_move": "White",
+    "title": "Lichess Exercise 20 - Rating 2442",
+    "caption": "Lichess #WS38i (2442)",
+    "source": "Lichess Puzzle #WS38i",
+    "stars": "\\(\\star\\star\\star\\)",
+    "rating": 2442
+  },
+  "lic-21": {
+    "fen": "5r1k/P1qb2p1/3b2QB/8/2B1p3/3p4/1PP3PP/R5K1 b - - 2 31",
+    "to_move": "Black",
+    "title": "Lichess Exercise 21 - Rating 2532",
+    "caption": "Lichess #FvIp5 (2532)",
+    "source": "Lichess Puzzle #FvIp5",
+    "stars": "\\(\\star\\star\\star\\)",
+    "rating": 2532
+  },
+  "lic-22": {
+    "fen": "6k1/pp4p1/2brp1Qp/2q2p2/2P5/1P2P3/P1B2PPP/3R2K1 b - - 1 26",
+    "to_move": "Black",
+    "title": "Lichess Exercise 22 - Rating 2600",
+    "caption": "Lichess #ms3u2 (2600)",
+    "source": "Lichess Puzzle #ms3u2",
+    "stars": "\\(\\star\\star\\star\\)",
+    "rating": 2600
+  },
+  "lic-23": {
+    "fen": "2k5/p3qp1Q/1pp2p2/2br4/5P2/6B1/PPP3PP/2K1R3 b - - 1 20",
+    "to_move": "Black",
+    "title": "Lichess Exercise 23 - Rating 2622",
+    "caption": "Lichess #2NXyS (2622)",
+    "source": "Lichess Puzzle #2NXyS",
+    "stars": "\\(\\star\\star\\star\\)",
+    "rating": 2622
+  },
+  "lic-24": {
+    "fen": "rr4k1/2R3pp/8/1q3p2/4p3/p3P2P/2Q2PP1/2R3K1 w - - 0 27",
+    "to_move": "White",
+    "title": "Lichess Exercise 24 - Rating 2644",
+    "caption": "Lichess #x7uyO (2644)",
+    "source": "Lichess Puzzle #x7uyO",
+    "stars": "\\(\\star\\star\\star\\)",
+    "rating": 2644
+  }
+}

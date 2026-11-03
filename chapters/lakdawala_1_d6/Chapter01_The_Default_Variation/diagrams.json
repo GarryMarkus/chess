@@ -1,134 +1,134 @@
 {
   "1-1": {
-    "title": "The Default Variation Tabiya (after 4...Bg4!)",
     "fen": "r2qkb1r/pp2pppp/2pp1n2/8/3PP1b1/2N2N2/PPP2PPP/R1BQKB1R w KQkq - 1 5",
     "to_move": "White",
-    "source": "Theory Overview",
-    "caption": "The Default Variation tabiya: Black pins f3 and prepares the French transformation with ...e6 and ...d5."
+    "title": "The Default Variation Tabiya (after 4...Bg4!)",
+    "caption": "The Default Variation tabiya: Black pins f3 and prepares the French transformation with ...e6 and ...d5.",
+    "source": "Theory Overview"
   },
   "1-2": {
-    "title": "Langeweg - Petrosian (after 10...a6)",
     "fen": "r1bq1rk1/1p1nbpp1/p1p1p3/3pP3/3P1B2/2PQ1B1P/P1P1NPP1/R4RK1 b - - 0 11",
     "to_move": "Black",
-    "source": "Game 2: Langeweg - Petrosian",
-    "caption": "Petrosian prepares queenside expansion with ...b5, fixing White's center."
+    "title": "Langeweg - Petrosian (after 10...a6)",
+    "caption": "Petrosian prepares queenside expansion with ...b5, fixing White's center.",
+    "source": "Game 2: Langeweg - Petrosian"
   },
   "1-3": {
-    "title": "Petrosian's Immortal Knight Manoeuvre (27...Na8!!)",
     "fen": "6k1/4bppp/pnn1p3/3pP3/3P4/1PB2BPP/5P2/2N3K1 b - - 2 27",
     "to_move": "Black",
-    "source": "Game 2: Langeweg - Petrosian",
-    "caption": "Petrosian reroutes the b6-knight via c7 to b5 to eliminate White's good bishop."
+    "title": "Petrosian's Immortal Knight Manoeuvre (27...Na8!!)",
+    "caption": "Petrosian reroutes the b6-knight via c7 to b5 to eliminate White's good bishop.",
+    "source": "Game 2: Langeweg - Petrosian"
   },
   "1-4": {
-    "title": "Sussman - Lakdawala (after 11...c4!)",
     "fen": "r2qkb1r/pp1n1ppp/2n1p3/3pP3/2pP1B2/1NN5/PPP1BPPP/R2QR1K1 w kq - 0 12",
     "to_move": "White",
-    "source": "Game 3: Sussman - Lakdawala",
-    "caption": "11...c4! locks the queenside and captures the initiative on d4."
+    "title": "Sussman - Lakdawala (after 11...c4!)",
+    "caption": "11...c4! locks the queenside and captures the initiative on d4.",
+    "source": "Game 3: Sussman - Lakdawala"
   },
   "1-5": {
-    "title": "Sussman's Speculative Sacrifice (20.Nxd5!)",
     "fen": "r2qk2r/pp1n1pb1/4p1b1/3pP2p/2pN2pP/2N3B1/PPP2PP1/2RQR1K1 w kq - 4 20",
     "to_move": "White",
-    "source": "Game 3: Sussman - Lakdawala",
-    "caption": "White sacrifices a piece on d5 to generate practical rapid-game complications."
+    "title": "Sussman's Speculative Sacrifice (20.Nxd5!)",
+    "caption": "White sacrifices a piece on d5 to generate practical rapid-game complications.",
+    "source": "Game 3: Sussman - Lakdawala"
   },
   "1-6": {
-    "title": "Browne - Benjamin (13...hxg4! piece sacrifice)",
     "fen": "r3k2r/ppqnbpp1/2p1pnb1/3pP2p/3P1PP1/2N1B2P/PPPNB3/R2Q1RK1 b kq - 0 13",
     "to_move": "Black",
-    "source": "Game 4: Browne - Benjamin",
-    "caption": "Benjamin stands his ground and boldly sacrifices a piece on the kingside."
+    "title": "Browne - Benjamin (13...hxg4! piece sacrifice)",
+    "caption": "Benjamin stands his ground and boldly sacrifices a piece on the kingside.",
+    "source": "Game 4: Browne - Benjamin"
   },
   "1-7": {
-    "title": "Benjamin's Central Counter-Strike (17...Nxe5!)",
     "fen": "r3k2r/ppq2pp1/2p1p1b1/3pPP2/3Pp1P1/2N1B2P/PPPNB3/R2Q1RK1 b kq - 0 17",
     "to_move": "Black",
-    "source": "Game 4: Browne - Benjamin",
-    "caption": "17...Nxe5! completely dismantles White's overextended pawn center."
+    "title": "Benjamin's Central Counter-Strike (17...Nxe5!)",
+    "caption": "17...Nxe5! completely dismantles White's overextended pawn center.",
+    "source": "Game 4: Browne - Benjamin"
   },
   "1-8": {
-    "title": "Kasparov's Central Breakthrough (20...e5!!)",
     "fen": "2k1rr2/ppnn2p1/2p1pqp1/3p4/3P2PP/5NR1/PPP1QP2/1K1NR3 b - - 5 20",
     "to_move": "Black",
-    "source": "Game 5: Deep Blue - Kasparov",
-    "caption": "20...e5!! eliminates Black's backward pawn and establishes a total blockade on f4."
+    "title": "Kasparov's Central Breakthrough (20...e5!!)",
+    "caption": "20...e5!! eliminates Black's backward pawn and establishes a total blockade on f4.",
+    "source": "Game 5: Deep Blue - Kasparov"
   },
   "1-9": {
-    "title": "Deep Blue's Miraculous Swindle (45.Rb4!!)",
     "fen": "8/R5R1/1p6/2k5/8/1r6/2r2r2/1K6 w - - 8 45",
     "to_move": "White",
-    "source": "Game 5: Deep Blue - Kasparov",
-    "caption": "Deep Blue defends against mate on a2 while threatening Ra5 mate to swindle a draw."
+    "title": "Deep Blue's Miraculous Swindle (45.Rb4!!)",
+    "caption": "Deep Blue defends against mate on a2 while threatening Ra5 mate to swindle a draw.",
+    "source": "Game 5: Deep Blue - Kasparov"
   },
   "1-10": {
-    "title": "Agamaliev - Malaniuk (8...h5! forcing counter)",
     "fen": "r2qkb1r/pp1n1pp1/2p1pnb1/7p/3PP1PP/2N2N2/PPP1Q3/R1B1KB1R w KQkq - 0 9",
     "to_move": "White",
-    "source": "Game 6: Agamaliev - Malaniuk",
-    "caption": "8...h5! halts White's pawns and forces a favorable clarification of the structure."
+    "title": "Agamaliev - Malaniuk (8...h5! forcing counter)",
+    "caption": "8...h5! halts White's pawns and forces a favorable clarification of the structure.",
+    "source": "Game 6: Agamaliev - Malaniuk"
   },
   "1-11": {
-    "title": "Berczes - Tischbierek (11...Bg8! rope-a-dope)",
     "fen": "r2qkb1r/pp1n1ppb/2p1p3/6PN/3PP3/2N1B3/PPP1Q3/R3KB1R b KQkq - 0 11",
     "to_move": "Black",
-    "source": "Game 7: Berczes - Tischbierek",
-    "caption": "11...Bg8! tucks the bishop away in safety, denying White any targets on e6 and f7."
+    "title": "Berczes - Tischbierek (11...Bg8! rope-a-dope)",
+    "caption": "11...Bg8! tucks the bishop away in safety, denying White any targets on e6 and f7.",
+    "source": "Game 7: Berczes - Tischbierek"
   },
   "1-12": {
-    "title": "Newerovski - Ovetchkin (38...Bc4! winning deflection)",
     "fen": "1k1r4/p4bp1/1q3b2/2r5/3pP2p/1P1Q1P2/P1B1N3/1K1R2R1 b - - 2 38",
     "to_move": "Black",
-    "source": "Game 8: Newerovski - Ovetchkin",
-    "caption": "38...Bc4! deflects White's queen and wins the game on the spot."
+    "title": "Newerovski - Ovetchkin (38...Bc4! winning deflection)",
+    "caption": "38...Bc4! deflects White's queen and wins the game on the spot.",
+    "source": "Game 8: Newerovski - Ovetchkin"
   },
   "ex1-1": {
-    "title": "Petrosian's Immortal Knight Manoeuvre (Langeweg - Petrosian)",
     "fen": "6k1/4bppp/pnn1p3/3pP3/3P4/1PB2BPP/5P2/2N3K1 b - - 2 27",
     "to_move": "Black",
+    "title": "Petrosian's Immortal Knight Manoeuvre (Langeweg - Petrosian)",
     "points": 2
   },
   "ex1-2": {
-    "title": "Pawn Tension & Kingside Integrity (Langeweg - Petrosian)",
     "fen": "6k1/4b1p1/2n1p3/1p1pPp1p/3P4/1P4PP/1B3P2/2N2K2 w - - 0 33",
     "to_move": "White",
+    "title": "Pawn Tension & Kingside Integrity (Langeweg - Petrosian)",
     "points": 1
   },
   "ex1-3": {
-    "title": "The Decisive Zugzwang (Langeweg - Petrosian)",
     "fen": "8/8/1b2p3/3pPnpk/1p1P1p2/1P3P1P/1B2N2K/8 b - - 9 49",
     "to_move": "Black",
+    "title": "The Decisive Zugzwang (Langeweg - Petrosian)",
     "points": 1
   },
   "ex1-4": {
-    "title": "Central Resolution (Sussman - Lakdawala)",
     "fen": "r2qkb1r/pp1n1ppp/2n1p3/2ppPb2/3P1B2/1NN5/PPP1BPPP/R2Q1RK1 w kq - 2 11",
     "to_move": "White",
+    "title": "Central Resolution (Sussman - Lakdawala)",
     "points": 1
   },
   "ex1-5": {
-    "title": "The Critical Sacrifice Decision (Sussman - Lakdawala)",
     "fen": "r2qk2r/pp1n1pb1/4p1b1/3pP2p/2pN2pP/2N3B1/PPP2PP1/2RQR1K1 w kq - 4 20",
     "to_move": "White",
+    "title": "The Critical Sacrifice Decision (Sussman - Lakdawala)",
     "points": 2
   },
   "ex1-6": {
-    "title": "Standing Your Ground (Browne - Benjamin)",
     "fen": "r3k2r/ppqnbpp1/2p1pnb1/3pP2p/3P1PP1/2N1B2P/PPPNB3/R2Q1RK1 b kq - 0 13",
     "to_move": "Black",
+    "title": "Standing Your Ground (Browne - Benjamin)",
     "points": 2
   },
   "ex1-7": {
-    "title": "Kasparov's Central Breakthrough (Deep Blue - Kasparov)",
     "fen": "2k1rr2/ppnn2p1/2p1pqp1/3p4/3P2PP/5NR1/PPP1QP2/1K1NR3 b - - 5 20",
     "to_move": "Black",
+    "title": "Kasparov's Central Breakthrough (Deep Blue - Kasparov)",
     "points": 2
   },
   "ex1-8": {
-    "title": "The Decisive Deflection (Newerovski - Ovetchkin)",
     "fen": "1k1r4/p4bp1/1q3b2/2r5/3pP2p/1P1Q1P2/P1B1N3/1K1R2R1 b - - 2 38",
     "to_move": "Black",
+    "title": "The Decisive Deflection (Newerovski - Ovetchkin)",
     "points": 1
   }
 }

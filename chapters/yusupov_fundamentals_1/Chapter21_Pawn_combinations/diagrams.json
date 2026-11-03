@@ -1,310 +1,310 @@
 {
   "21-1": {
-    "title": "Chapter 21: Pawn Combinations - Em. Lasker 1900",
     "fen": "1k1r4/pP2q3/8/Q7/8/6bP/6P1/2R4K w - - 0 1",
     "to_move": "White",
-    "source": "Em. Lasker, 1900",
-    "caption": "Underpromotion to Knight Fork"
+    "title": "Chapter 21: Pawn Combinations - Em. Lasker 1900",
+    "caption": "Underpromotion to Knight Fork",
+    "source": "Em. Lasker, 1900"
   },
   "21-2": {
-    "title": "Chapter 21: Pawn Combinations - Richter vs N.N. 1930",
     "fen": "r1bn4/pp2k3/4P3/7K/3N4/PB6/1PP3r1/4R3 w - - 0 1",
     "to_move": "White",
-    "source": "K. Richter \u2013 N.N., Berlin 1930",
-    "caption": "Underpromotion Mate"
+    "title": "Chapter 21: Pawn Combinations - Richter vs N.N. 1930",
+    "caption": "Underpromotion Mate",
+    "source": "K. Richter – N.N., Berlin 1930"
   },
   "21-3": {
-    "title": "Chapter 21: Pawn Combinations - Two Connected Passed Pawns",
     "fen": "7k/8/8/8/1p6/r1p5/P1R5/5K2 b - - 0 1",
     "to_move": "Black",
-    "source": "Theoretical Endgame",
-    "caption": "Two Connected Passed Pawns on 6th/3rd Rank"
+    "title": "Chapter 21: Pawn Combinations - Two Connected Passed Pawns",
+    "caption": "Two Connected Passed Pawns on 6th/3rd Rank",
+    "source": "Theoretical Endgame"
   },
   "21-4": {
-    "title": "Chapter 21: Pawn Combinations - Kmoch vs Nimzowitsch 1927",
     "fen": "2b5/1r6/2kBp1p1/p2pP1P1/2pP4/1pP3K1/1R3P2/8 b - - 0 1",
     "to_move": "Black",
-    "source": "H. Kmoch \u2013 A. Nimzowitsch, Bad Niendorf 1927",
-    "caption": "The Pawn Phalanx Breakthrough"
+    "title": "Chapter 21: Pawn Combinations - Kmoch vs Nimzowitsch 1927",
+    "caption": "The Pawn Phalanx Breakthrough",
+    "source": "H. Kmoch – A. Nimzowitsch, Bad Niendorf 1927"
   },
   "21-5": {
-    "title": "Chapter 21: Pawn Combinations - Spielmann vs Cohn 1907",
     "fen": "r2q1rk1/ppp1bppp/2bp1n2/8/2BQPP2/2N1B2P/PPP3P1/R4RK1 b - - 0 1",
     "to_move": "Black",
-    "source": "R. Spielmann \u2013 E. Cohn, Ostend 1907",
-    "caption": "Central Exchanging Combination with Pawn Fork"
+    "title": "Chapter 21: Pawn Combinations - Spielmann vs Cohn 1907",
+    "caption": "Central Exchanging Combination with Pawn Fork",
+    "source": "R. Spielmann – E. Cohn, Ostend 1907"
   },
   "21-6": {
-    "title": "Chapter 21: Pawn Combinations - Tarrasch vs Lasker 1916",
     "fen": "r1bqkb1r/pppp1ppp/2n2n2/4p3/2B1P3/2N2N2/PPPP1PPP/R1BQK2R b KQkq - 4 4",
     "to_move": "Black",
-    "source": "S. Tarrasch \u2013 Em. Lasker, Berlin 1916",
-    "caption": "Pawn Fork in the Opening"
+    "title": "Chapter 21: Pawn Combinations - Tarrasch vs Lasker 1916",
+    "caption": "Pawn Fork in the Opening",
+    "source": "S. Tarrasch – Em. Lasker, Berlin 1916"
   },
   "21-7": {
-    "title": "Chapter 21: Pawn Combinations - R. Skuja 1956",
     "fen": "8/5p2/8/5pPp/6kB/7p/5K1P/8 w - - 0 1",
     "to_move": "White",
-    "source": "R. Skuja, 1956",
-    "caption": "Pawn Checkmate / Zugzwang"
+    "title": "Chapter 21: Pawn Combinations - R. Skuja 1956",
+    "caption": "Pawn Checkmate / Zugzwang",
+    "source": "R. Skuja, 1956"
   },
   "21-8": {
-    "title": "Chapter 21: Pawn Combinations - Moldojarov vs Samochanov 1974",
     "fen": "8/8/R7/pp5p/2bK3k/2P5/6P1/8 w - - 0 1",
     "to_move": "White",
-    "source": "Moldojarov \u2013 Samochanov, Correspondence 1974",
-    "caption": "Mating Net Completed by Pawn"
+    "title": "Chapter 21: Pawn Combinations - Moldojarov vs Samochanov 1974",
+    "caption": "Mating Net Completed by Pawn",
+    "source": "Moldojarov – Samochanov, Correspondence 1974"
   },
   "ex21-1": {
-    "title": "Exercise 21-1",
     "fen": "6r1/5p1p/5Kpk/6R1/7P/p7/6P1/8 w - - 0 1",
     "to_move": "White",
-    "stars": "\\(\\star\\)",
-    "caption": "Exercise 21-1"
+    "title": "Exercise 21-1",
+    "caption": "Exercise 21-1",
+    "stars": "\\(\\star\\)"
   },
   "ex21-2": {
-    "title": "Exercise 21-2",
     "fen": "8/8/8/6K1/2kp3P/2p5/2Pr4/2R5 b - - 0 1",
     "to_move": "Black",
-    "stars": "\\(\\star\\)",
-    "caption": "Exercise 21-2"
+    "title": "Exercise 21-2",
+    "caption": "Exercise 21-2",
+    "stars": "\\(\\star\\)"
   },
   "ex21-3": {
-    "title": "Exercise 21-3 - Woizechowski vs Sandler 1982",
     "fen": "8/2k5/8/8/R4b2/4p1p1/5rP1/4B1K1 b - - 0 1",
     "to_move": "Black",
-    "stars": "\\(\\star\\)",
-    "caption": "Exercise 21-3"
+    "title": "Exercise 21-3 - Woizechowski vs Sandler 1982",
+    "caption": "Exercise 21-3",
+    "stars": "\\(\\star\\)"
   },
   "ex21-4": {
-    "title": "Exercise 21-4 - Stahlberg vs Menchik 1935",
     "fen": "2r3k1/5pp1/7p/b2q1p2/3P4/pRPQ2B1/P5PP/6K1 b - - 0 1",
     "to_move": "Black",
-    "stars": "\\(\\star\\star\\)",
-    "caption": "Exercise 21-4"
+    "title": "Exercise 21-4 - Stahlberg vs Menchik 1935",
+    "caption": "Exercise 21-4",
+    "stars": "\\(\\star\\star\\)"
   },
   "ex21-5": {
-    "title": "Exercise 21-5 - Panov vs Taimanov 1952",
     "fen": "3r2k1/p6p/b2r2p1/2qPQp2/2P2P2/8/6BP/R4R1K w - - 0 1",
     "to_move": "White",
-    "stars": "\\(\\star\\star\\)",
-    "caption": "Exercise 21-5"
+    "title": "Exercise 21-5 - Panov vs Taimanov 1952",
+    "caption": "Exercise 21-5",
+    "stars": "\\(\\star\\star\\)"
   },
   "ex21-6": {
-    "title": "Exercise 21-6 - Medina Garcia vs Mecking 1969",
     "fen": "5r1k/p6p/1p1p1qp1/2pQpr2/8/2PP2P1/PP2RPKP/5R2 b - - 0 1",
     "to_move": "Black",
-    "stars": "\\(\\star\\star\\star\\)",
-    "caption": "Exercise 21-6"
+    "title": "Exercise 21-6 - Medina Garcia vs Mecking 1969",
+    "caption": "Exercise 21-6",
+    "stars": "\\(\\star\\star\\star\\)"
   },
   "ex21-7": {
-    "title": "Exercise 21-7 - Csom vs Ghitescu 1970",
     "fen": "8/3P1pkp/2n2Np1/8/5b2/B6P/5PP1/6K1 w - - 0 1",
     "to_move": "White",
-    "stars": "\\(\\star\\star\\)",
-    "caption": "Exercise 21-7"
+    "title": "Exercise 21-7 - Csom vs Ghitescu 1970",
+    "caption": "Exercise 21-7",
+    "stars": "\\(\\star\\star\\)"
   },
   "ex21-8": {
-    "title": "Exercise 21-8 - Gulko vs Grigorian 1971",
     "fen": "4r1k1/4P1p1/7p/1pp1N3/7P/4q2n/P5Q1/5R1K w - - 0 1",
     "to_move": "White",
-    "stars": "\\(\\star\\star\\)",
-    "caption": "Exercise 21-8"
+    "title": "Exercise 21-8 - Gulko vs Grigorian 1971",
+    "caption": "Exercise 21-8",
+    "stars": "\\(\\star\\star\\)"
   },
   "ex21-9": {
-    "title": "Exercise 21-9 - Piotrowski vs Tannenberg 1926",
     "fen": "3Q4/p3b1k1/2p2rPp/2q5/4B3/P2P4/7P/6RK w - - 0 1",
     "to_move": "White",
-    "stars": "\\(\\star\\)",
-    "caption": "Exercise 21-9"
+    "title": "Exercise 21-9 - Piotrowski vs Tannenberg 1926",
+    "caption": "Exercise 21-9",
+    "stars": "\\(\\star\\)"
   },
   "ex21-10": {
-    "title": "Exercise 21-10 - E. Melnichenko 1979",
     "fen": "8/5p2/8/5KPp/7k/7p/7P/8 w - - 0 1",
     "to_move": "White",
-    "stars": "\\(\\star\\star\\)",
-    "caption": "Exercise 21-10"
+    "title": "Exercise 21-10 - E. Melnichenko 1979",
+    "caption": "Exercise 21-10",
+    "stars": "\\(\\star\\star\\)"
   },
   "ex21-11": {
-    "title": "Exercise 21-11 - Spielmann vs Forgacs 1907",
     "fen": "r1bq1rk1/ppp2pp1/1bnp1n1p/8/2BPP3/2N1BN1P/PP3PP1/R2Q1RK1 b - - 0 1",
     "to_move": "Black",
-    "stars": "\\(\\star\\)",
-    "caption": "Exercise 21-11"
+    "title": "Exercise 21-11 - Spielmann vs Forgacs 1907",
+    "caption": "Exercise 21-11",
+    "stars": "\\(\\star\\)"
   },
   "ex21-12": {
-    "title": "Exercise 21-12 - Goljak vs Gajduk 1949",
     "fen": "1nk1r1r1/pp2n1pp/4p3/q2pPp1N/b1pP1P2/B1P2R2/2P1B1PP/R2Q2K1 w - - 0 1",
     "to_move": "White",
-    "stars": "\\(\\star\\)",
-    "caption": "Exercise 21-12"
+    "title": "Exercise 21-12 - Goljak vs Gajduk 1949",
+    "caption": "Exercise 21-12",
+    "stars": "\\(\\star\\)"
   },
   "lic-1": {
-    "title": "Lichess Exercise 1",
     "fen": "8/6K1/8/5k1p/7P/8/8/8 b - - 0 54",
     "to_move": "Black",
-    "stars": "\\(\\star\\)",
-    "caption": "Lichess Exercise 1"
+    "title": "Lichess Exercise 1",
+    "caption": "Lichess Exercise 1",
+    "stars": "\\(\\star\\)"
   },
   "lic-2": {
-    "title": "Lichess Exercise 2",
     "fen": "8/8/8/p6p/P1K2k1P/8/8/8 w - - 6 48",
     "to_move": "White",
-    "stars": "\\(\\star\\)",
-    "caption": "Lichess Exercise 2"
+    "title": "Lichess Exercise 2",
+    "caption": "Lichess Exercise 2",
+    "stars": "\\(\\star\\)"
   },
   "lic-3": {
-    "title": "Lichess Exercise 3",
     "fen": "6k1/8/1R2p1pp/4P3/p1N2P2/6PK/7P/1r6 b - - 0 48",
     "to_move": "Black",
-    "stars": "\\(\\star\\)",
-    "caption": "Lichess Exercise 3"
+    "title": "Lichess Exercise 3",
+    "caption": "Lichess Exercise 3",
+    "stars": "\\(\\star\\)"
   },
   "lic-4": {
-    "title": "Lichess Exercise 4",
     "fen": "6k1/ppKPR3/8/1P5p/P4P2/2p5/7P/3r4 b - - 2 50",
     "to_move": "Black",
-    "stars": "\\(\\star\\)",
-    "caption": "Lichess Exercise 4"
+    "title": "Lichess Exercise 4",
+    "caption": "Lichess Exercise 4",
+    "stars": "\\(\\star\\)"
   },
   "lic-5": {
-    "title": "Lichess Exercise 5",
     "fen": "8/8/RP6/pkb5/r7/8/5PP1/5K2 w - - 1 41",
     "to_move": "White",
-    "stars": "\\(\\star\\)",
-    "caption": "Lichess Exercise 5"
+    "title": "Lichess Exercise 5",
+    "caption": "Lichess Exercise 5",
+    "stars": "\\(\\star\\)"
   },
   "lic-6": {
-    "title": "Lichess Exercise 6",
     "fen": "8/R2P4/5p2/p2rk1p1/8/8/6P1/5K2 w - - 0 43",
     "to_move": "White",
-    "stars": "\\(\\star\\)",
-    "caption": "Lichess Exercise 6"
+    "title": "Lichess Exercise 6",
+    "caption": "Lichess Exercise 6",
+    "stars": "\\(\\star\\)"
   },
   "lic-7": {
-    "title": "Lichess Exercise 7",
     "fen": "6k1/8/2P3rp/1p1pp3/1P1N4/2P2Pn1/1P4P1/1K3n2 w - - 0 36",
     "to_move": "White",
-    "stars": "\\(\\star\\star\\)",
-    "caption": "Lichess Exercise 7"
+    "title": "Lichess Exercise 7",
+    "caption": "Lichess Exercise 7",
+    "stars": "\\(\\star\\star\\)"
   },
   "lic-8": {
-    "title": "Lichess Exercise 8",
     "fen": "8/1k6/1P1Kp1p1/3pP3/7P/8/8/8 b - - 2 48",
     "to_move": "Black",
-    "stars": "\\(\\star\\star\\)",
-    "caption": "Lichess Exercise 8"
+    "title": "Lichess Exercise 8",
+    "caption": "Lichess Exercise 8",
+    "stars": "\\(\\star\\star\\)"
   },
   "lic-9": {
-    "title": "Lichess Exercise 9",
     "fen": "rn1qk2r/pb3ppp/5n2/2b5/8/2N1p1P1/PP1PPPNP/R1BQKB1R b KQkq - 1 9",
     "to_move": "Black",
-    "stars": "\\(\\star\\star\\)",
-    "caption": "Lichess Exercise 9"
+    "title": "Lichess Exercise 9",
+    "caption": "Lichess Exercise 9",
+    "stars": "\\(\\star\\star\\)"
   },
   "lic-10": {
-    "title": "Lichess Exercise 10",
     "fen": "8/8/2p5/P7/1k6/3K1p2/8/8 w - - 0 51",
     "to_move": "White",
-    "stars": "\\(\\star\\star\\)",
-    "caption": "Lichess Exercise 10"
+    "title": "Lichess Exercise 10",
+    "caption": "Lichess Exercise 10",
+    "stars": "\\(\\star\\star\\)"
   },
   "lic-11": {
-    "title": "Lichess Exercise 11",
     "fen": "8/5p2/4k3/6p1/4P1P1/3K4/8/8 b - - 6 56",
     "to_move": "Black",
-    "stars": "\\(\\star\\star\\)",
-    "caption": "Lichess Exercise 11"
+    "title": "Lichess Exercise 11",
+    "caption": "Lichess Exercise 11",
+    "stars": "\\(\\star\\star\\)"
   },
   "lic-12": {
-    "title": "Lichess Exercise 12",
     "fen": "8/3r4/P1k2p1p/1pq1pNp1/2b1P1P1/2P2P1P/3r2BK/R5Q1 w - - 5 41",
     "to_move": "White",
-    "stars": "\\(\\star\\star\\)",
-    "caption": "Lichess Exercise 12"
+    "title": "Lichess Exercise 12",
+    "caption": "Lichess Exercise 12",
+    "stars": "\\(\\star\\star\\)"
   },
   "lic-13": {
-    "title": "Lichess Exercise 13",
     "fen": "8/8/3RP3/2Pn4/ppN1k2p/8/rP1K4/8 w - - 0 41",
     "to_move": "White",
-    "stars": "\\(\\star\\star\\star\\)",
-    "caption": "Lichess Exercise 13"
+    "title": "Lichess Exercise 13",
+    "caption": "Lichess Exercise 13",
+    "stars": "\\(\\star\\star\\star\\)"
   },
   "lic-14": {
-    "title": "Lichess Exercise 14",
     "fen": "8/8/1p2k1p1/4P2p/P2K1p1P/5P2/8/8 b - - 0 66",
     "to_move": "Black",
-    "stars": "\\(\\star\\star\\star\\)",
-    "caption": "Lichess Exercise 14"
+    "title": "Lichess Exercise 14",
+    "caption": "Lichess Exercise 14",
+    "stars": "\\(\\star\\star\\star\\)"
   },
   "lic-15": {
-    "title": "Lichess Exercise 15",
     "fen": "8/7p/2k3p1/p5P1/P2K4/8/8/8 w - - 5 48",
     "to_move": "White",
-    "stars": "\\(\\star\\star\\star\\)",
-    "caption": "Lichess Exercise 15"
+    "title": "Lichess Exercise 15",
+    "caption": "Lichess Exercise 15",
+    "stars": "\\(\\star\\star\\star\\)"
   },
   "lic-16": {
-    "title": "Lichess Exercise 16",
     "fen": "2k2N2/pp2N3/3P4/2p5/P3Pqp1/2P2r1r/1P2Q1Kp/5R1R b - - 2 35",
     "to_move": "Black",
-    "stars": "\\(\\star\\star\\star\\)",
-    "caption": "Lichess Exercise 16"
+    "title": "Lichess Exercise 16",
+    "caption": "Lichess Exercise 16",
+    "stars": "\\(\\star\\star\\star\\)"
   },
   "lic-17": {
-    "title": "Lichess Exercise 17",
     "fen": "8/5k2/8/2N1p1p1/1P2Pn1p/2P2P1P/5RPK/1r6 b - - 5 37",
     "to_move": "Black",
-    "stars": "\\(\\star\\star\\star\\)",
-    "caption": "Lichess Exercise 17"
+    "title": "Lichess Exercise 17",
+    "caption": "Lichess Exercise 17",
+    "stars": "\\(\\star\\star\\star\\)"
   },
   "lic-18": {
-    "title": "Lichess Exercise 18",
     "fen": "4k3/7r/p1PPK3/4P2p/8/1p6/7P/8 w - - 0 52",
     "to_move": "White",
-    "stars": "\\(\\star\\star\\star\\)",
-    "caption": "Lichess Exercise 18"
+    "title": "Lichess Exercise 18",
+    "caption": "Lichess Exercise 18",
+    "stars": "\\(\\star\\star\\star\\)"
   },
   "lic-19": {
-    "title": "Lichess Exercise 19",
     "fen": "8/8/8/2pkpP1p/p1p4P/P1P1K3/1P6/8 w - - 0 35",
     "to_move": "White",
-    "stars": "\\(\\star\\star\\star\\)",
-    "caption": "Lichess Exercise 19"
+    "title": "Lichess Exercise 19",
+    "caption": "Lichess Exercise 19",
+    "stars": "\\(\\star\\star\\star\\)"
   },
   "lic-20": {
-    "title": "Lichess Exercise 20",
     "fen": "8/p3k3/1p2pp1p/1Pb1P1P1/P1K1B2P/8/8/8 w - - 0 42",
     "to_move": "White",
-    "stars": "\\(\\star\\star\\star\\)",
-    "caption": "Lichess Exercise 20"
+    "title": "Lichess Exercise 20",
+    "caption": "Lichess Exercise 20",
+    "stars": "\\(\\star\\star\\star\\)"
   },
   "lic-21": {
-    "title": "Lichess Exercise 21",
     "fen": "4r3/p6k/1p5P/1P2P1K1/8/5N2/8/8 w - - 1 43",
     "to_move": "White",
-    "stars": "\\(\\star\\star\\star\\)",
-    "caption": "Lichess Exercise 21"
+    "title": "Lichess Exercise 21",
+    "caption": "Lichess Exercise 21",
+    "stars": "\\(\\star\\star\\star\\)"
   },
   "lic-22": {
-    "title": "Lichess Exercise 22",
     "fen": "8/5pk1/1PK5/R5pp/8/8/8/2r5 w - - 2 41",
     "to_move": "White",
-    "stars": "\\(\\star\\star\\star\\)",
-    "caption": "Lichess Exercise 22"
+    "title": "Lichess Exercise 22",
+    "caption": "Lichess Exercise 22",
+    "stars": "\\(\\star\\star\\star\\)"
   },
   "lic-23": {
-    "title": "Lichess Exercise 23",
     "fen": "4k3/5p2/3r4/p1R3Pp/2P1p3/6P1/1KP4P/8 b - - 0 31",
     "to_move": "Black",
-    "stars": "\\(\\star\\star\\star\\)",
-    "caption": "Lichess Exercise 23"
+    "title": "Lichess Exercise 23",
+    "caption": "Lichess Exercise 23",
+    "stars": "\\(\\star\\star\\star\\)"
   },
   "lic-24": {
-    "title": "Lichess Exercise 24",
     "fen": "8/8/1p1k2pp/p2p4/3K1PPP/1PP5/8/8 w - - 1 38",
     "to_move": "White",
-    "stars": "\\(\\star\\star\\star\\)",
-    "caption": "Lichess Exercise 24"
+    "title": "Lichess Exercise 24",
+    "caption": "Lichess Exercise 24",
+    "stars": "\\(\\star\\star\\star\\)"
   }
 }

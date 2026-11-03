@@ -880,6 +880,7 @@ exd5 { Capturing. } 41. Nxd5 { Knight forks! } 41... Qd8 { Queen retreats. }
 [Annotator "Chess Analysis"]
 [FEN "2kr1b1r/1p3ppp/p3pnb1/2pP4/1q2PBP1/R6P/PPP1Q1B1/2K3NR w - - 2 16"]
 [SetUp "1"]
+[Section "Book Exercises"]
 
 16. Bd2
 { Driving the queen back (2 points) and gaining critical tempos. [%cal f4d2] }
@@ -898,6 +899,7 @@ exd5 { Capturing. } 41. Nxd5 { Knight forks! } 41... Qd8 { Queen retreats. }
 [Annotator "Chess Analysis"]
 [FEN "r2qk3/1p1bn3/p2b1Bp1/P2pp2r/3P2Q1/2N3P1/1P2B2P/R4RK1 w q - 0 26"]
 [SetUp "1"]
+[Section "Book Exercises"]
 
 26. Qxh5 { The immortal queen sacrifice! (2 points) [%cal g4h5] } 26... gxh5
 { Black is forced to accept. } 27. Bxh5+
@@ -920,6 +922,7 @@ exd5 { Capturing. } 41. Nxd5 { Knight forks! } 41... Qd8 { Queen retreats. }
 [Annotator "Chess Analysis"]
 [FEN "r3k2r/pp1nnppp/3b4/1P1ppb2/8/2P1PNB1/1P1N1PPP/R3KB1R w KQkq - 3 13"]
 [SetUp "1"]
+[Section "Book Exercises"]
 
 13. Nd4
 { Thematic knight centralization (1 point) exploiting the open a-file and pinning down Black's center. [%cal f3d4] }
@@ -938,6 +941,7 @@ exd5 { Capturing. } 41. Nxd5 { Knight forks! } 41... Qd8 { Queen retreats. }
 [Annotator "Chess Analysis"]
 [FEN "2kr1b1r/pp2pp2/1qn3bp/3p3n/2pPP2R/2P2NB1/PPQNBPP1/R3K3 w Q - 3 16"]
 [SetUp "1"]
+[Section "Book Exercises"]
 
 16. Rxh5
 { The crushing exchange sacrifice (2 points) demolishing Black's king cover! [%cal h4h5] }
@@ -956,6 +960,7 @@ exd5 { Capturing. } 41. Nxd5 { Knight forks! } 41... Qd8 { Queen retreats. }
 [Annotator "Chess Analysis"]
 [FEN "r2qk2r/pp1nb1pp/8/2Pp4/1P1P1B2/PQ1B1N2/2K3PP/R6n w kq - 0 18"]
 [SetUp "1"]
+[Section "Book Exercises"]
 
 18. Qxd5
 { The sensational queen sacrifice trapping Black's king! (2 points) [%cal b3d5] }
@@ -974,6 +979,7 @@ exd5 { Capturing. } 41. Nxd5 { Knight forks! } 41... Qd8 { Queen retreats. }
 [Annotator "Chess Analysis"]
 [FEN "rn2kb1r/pp3ppp/1qp1pn2/3p1b2/2PP1B2/1QN1P3/PP3PPP/R3KBNR w KQkq - 2 7"]
 [SetUp "1"]
+[Section "Book Exercises"]
 
 7. c5
 { c5! (1 point). Queenside space clamp! Fixing Black's pawns. [%cal c4c5] }
@@ -992,6 +998,7 @@ exd5 { Capturing. } 41. Nxd5 { Knight forks! } 41... Qd8 { Queen retreats. }
 [Annotator "Chess Analysis"]
 [FEN "r3kb1r/pp1n1ppp/q1p1p3/3p3n/2PP1B2/1P1QPN2/P2N1PPP/R4RK1 w kq - 3 11"]
 [SetUp "1"]
+[Section "Book Exercises"]
 
 11. h4
 { h4!? (1 point). Dynamic kingside counterplay meeting the flank sortie with aggression! [%cal h2h4] }
@@ -1010,6 +1017,7 @@ exd5 { Capturing. } 41. Nxd5 { Knight forks! } 41... Qd8 { Queen retreats. }
 [Annotator "Chess Analysis"]
 [FEN "1nr3k1/1pq2p2/2p1p1pp/1PQ5/1N1P4/4P1P1/5PP1/2R3K1 w - - 0 39"]
 [SetUp "1"]
+[Section "Book Exercises"]
 
 39. d5
 { d5! (1 point). The decisive central rupture milking the pin on the c-file! [%cal d4d5] }
@@ -1745,4 +1753,6 @@ Objective: Find the forced tactical sequence! [%csl Ge5,Gf7,Rg5,Rd8][%cal Ge5f7,
 25. Nf7+ { Forcing check! [%csl Gf7][%cal Ge5f7] } 25... Kg7
 { [%csl Gg7][%cal Gh8g7] } 26. Re4
 { Winning material and securing a winning position. [%csl Ge4][%cal Ge1e4] } *
+
+
 

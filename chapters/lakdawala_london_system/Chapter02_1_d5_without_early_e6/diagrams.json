@@ -1,348 +1,348 @@
 {
   "2-1": {
-    "title": "The Morris Gambit Tabiya (after 5...a6)",
     "fen": "rnbqkb1r/1p2pppp/p4n2/2pP4/4pB2/2N5/PPP2PPP/R2QKBNR w KQkq - 0 6",
     "to_move": "White",
-    "source": "Theory Overview",
-    "caption": "White sacrifices the e4-pawn for massive central dominance with the d5-wedge and open lines."
+    "title": "The Morris Gambit Tabiya (after 5...a6)",
+    "caption": "White sacrifices the e4-pawn for massive central dominance with the d5-wedge and open lines.",
+    "source": "Theory Overview"
   },
   "2-2": {
-    "title": "Winants -- Collas (after 15...Qb4)",
     "fen": "2kr1b1r/1p3ppp/p3pnb1/2pP4/1q2PBP1/R6P/PPP1Q1B1/2K3NR w - - 2 16",
     "to_move": "White",
-    "source": "Model Game 12: Winants -- Collas",
-    "caption": "White strikes with 16.Bd2! and 17.c4, sealing Black's queen out of the game."
+    "title": "Winants -- Collas (after 15...Qb4)",
+    "caption": "White strikes with 16.Bd2! and 17.c4, sealing Black's queen out of the game.",
+    "source": "Model Game 12: Winants -- Collas"
   },
   "2-3": {
-    "title": "Lakdawala -- Zaydenburg (after 20...Nc6)",
     "fen": "4rk2/1p3pp1/p2rb2p/3pR3/3R1N1P/8/PPPK1PP1/8 w - - 1 21",
     "to_move": "White",
-    "source": "Model Game 13: Lakdawala -- Zaydenburg",
-    "caption": "White's central passed pawn and dynamic rooks overwhelm Black's defensive barrier."
+    "title": "Lakdawala -- Zaydenburg (after 20...Nc6)",
+    "caption": "White's central passed pawn and dynamic rooks overwhelm Black's defensive barrier.",
+    "source": "Model Game 13: Lakdawala -- Zaydenburg"
   },
   "2-4": {
-    "title": "Lakdawala -- Ivanov (after 25...Rh5)",
     "fen": "r2qk3/1p1bn3/p2b1Bp1/P2pp2r/3P2Q1/2N3P1/1P2B2P/R4RK1 w q - 0 26",
     "to_move": "White",
-    "source": "Model Game 14: Lakdawala -- Ivanov",
-    "caption": "White unleashes the sensational queen sacrifice 26.Qxh5!!, dragging Black's king into the open."
+    "title": "Lakdawala -- Ivanov (after 25...Rh5)",
+    "caption": "White unleashes the sensational queen sacrifice 26.Qxh5!!, dragging Black's king into the open.",
+    "source": "Model Game 14: Lakdawala -- Ivanov"
   },
   "2-5": {
-    "title": "Sergeev -- Cernousek (after 12...Bf5)",
     "fen": "r3k2r/pp1nnppp/3b4/1P1ppb2/8/2P1PNB1/1P1N1PPP/R3KB1R w KQkq - 3 13",
     "to_move": "White",
-    "source": "Model Game 15: Sergeev -- Cernousek",
-    "caption": "13.Nd4! establishes a dominant knight outpost, capitalizing on the open a-file."
+    "title": "Sergeev -- Cernousek (after 12...Bf5)",
+    "caption": "13.Nd4! establishes a dominant knight outpost, capitalizing on the open a-file.",
+    "source": "Model Game 15: Sergeev -- Cernousek"
   },
   "2-6": {
-    "title": "Sedlak -- Todorovic (after 15...Nh5)",
     "fen": "2kr1b1r/pp2pp2/1qn3bp/3p3n/2pPP2R/2P2NB1/PPQNBPP1/R3K3 w Q - 3 16",
     "to_move": "White",
-    "source": "Model Game 16: Sedlak -- Todorovic",
-    "caption": "White destroys Black's kingside shelter with the crushing exchange sacrifice 16.Rxh5!."
+    "title": "Sedlak -- Todorovic (after 15...Nh5)",
+    "caption": "White destroys Black's kingside shelter with the crushing exchange sacrifice 16.Rxh5!.",
+    "source": "Model Game 16: Sedlak -- Todorovic"
   },
   "2-7": {
-    "title": "Berkes -- Lupulescu (after 17...Nxh1)",
     "fen": "r2qk2r/pp1nb1pp/8/2Pp4/1P1P1B2/PQ1B1N2/2K3PP/R6n w kq - 0 18",
     "to_move": "White",
-    "source": "Model Game 17: Berkes -- Lupulescu",
-    "caption": "White plays the brilliant queen sacrifice 18.Qxd5!!, shattering Black's uncastled position."
+    "title": "Berkes -- Lupulescu (after 17...Nxh1)",
+    "caption": "White plays the brilliant queen sacrifice 18.Qxd5!!, shattering Black's uncastled position.",
+    "source": "Model Game 17: Berkes -- Lupulescu"
   },
   "2-8": {
-    "title": "Yermolinsky -- Lu (after 6...Qb6)",
     "fen": "rn2kb1r/pp3ppp/1qp1pn2/3p1b2/2PP1B2/1QN1P3/PP3PPP/R3KBNR w KQkq - 2 7",
     "to_move": "White",
-    "source": "Model Game 18: Yermolinsky -- Lu",
-    "caption": "7.c5! fixes Black's queenside and opens the a-file for lasting endgame dominance."
+    "title": "Yermolinsky -- Lu (after 6...Qb6)",
+    "caption": "7.c5! fixes Black's queenside and opens the a-file for lasting endgame dominance.",
+    "source": "Model Game 18: Yermolinsky -- Lu"
   },
   "2-9": {
-    "title": "Laurent -- Dreux (after 6...Qc8?!)",
     "fen": "rnq1kb1r/pp3ppp/2p1pn2/3p1b2/2PP1B2/1QN1P3/PP3PPP/R3KBNR w KQkq - 2 7",
     "to_move": "White",
-    "source": "Model Game 19: Laurent -- Dreux",
-    "caption": "Black's passive retreat allows White effortless central and queenside expansion with 7.Rc1."
+    "title": "Laurent -- Dreux (after 6...Qc8?!)",
+    "caption": "Black's passive retreat allows White effortless central and queenside expansion with 7.Rc1.",
+    "source": "Model Game 19: Laurent -- Dreux"
   },
   "2-10": {
-    "title": "Winants -- Georgiev (after 10...Nh5?!)",
     "fen": "r3kb1r/pp1n1ppp/q1p1p3/3p3n/2PP1B2/1P1QPN2/P2N1PPP/R4RK1 w kq - 3 11",
     "to_move": "White",
-    "source": "Model Game 20: Winants -- Georgiev",
-    "caption": "White launches the aggressive flank thrust 11.h4!?, preparing a decisive kingside storm."
+    "title": "Winants -- Georgiev (after 10...Nh5?!)",
+    "caption": "White launches the aggressive flank thrust 11.h4!?, preparing a decisive kingside storm.",
+    "source": "Model Game 20: Winants -- Georgiev"
   },
   "2-11": {
-    "title": "Kamsky -- Lerner (after 7.Nxf3)",
     "fen": "rn1qkb1r/pp3ppp/2p1pn2/3p4/3P1B2/4PN1P/PPP2PP1/R2QKB1R b KQkq - 0 7",
     "to_move": "Black",
-    "source": "Model Game 21: Kamsky -- Lerner",
-    "caption": "White secures the bishop pair and begins a technical masterclass in slow grinding positional play."
+    "title": "Kamsky -- Lerner (after 7.Nxf3)",
+    "caption": "White secures the bishop pair and begins a technical masterclass in slow grinding positional play.",
+    "source": "Model Game 21: Kamsky -- Lerner"
   },
   "2-12": {
-    "title": "Bauer -- Marie (after 5.Bb5!)",
     "fen": "r2qkb1r/ppp1pppp/2n2n2/1B1p4/3P1Bb1/4PN2/PPP2PPP/RN1QK2R b KQkq - 4 5",
     "to_move": "Black",
-    "source": "Model Game 22: Bauer -- Marie",
-    "caption": "5.Bb5! counter-pins in the Chigorin, instantly punishing Black's premature bishop sortie."
+    "title": "Bauer -- Marie (after 5.Bb5!)",
+    "caption": "5.Bb5! counter-pins in the Chigorin, instantly punishing Black's premature bishop sortie.",
+    "source": "Model Game 22: Bauer -- Marie"
   },
   "2-13": {
-    "title": "Lakdawala -- Hart (after 14.Bd3!)",
     "fen": "r2q1rk1/pp3ppp/2p2b2/3p1n2/3P2b1/2NBPN2/PPQ2PPP/R4RK1 b - - 3 14",
     "to_move": "Black",
-    "source": "Model Game 23: Lakdawala -- Hart",
-    "caption": "White dominates the light squares and converts into a superior queen-and-knight endgame."
+    "title": "Lakdawala -- Hart (after 14.Bd3!)",
+    "caption": "White dominates the light squares and converts into a superior queen-and-knight endgame.",
+    "source": "Model Game 23: Lakdawala -- Hart"
   },
   "2-14": {
-    "title": "Riazantsev -- Aschenbrenner (after 38...g6)",
     "fen": "1nr3k1/1pq2p2/2p1p1pp/1PQ5/1N1P4/4P1P1/5PP1/2R3K1 w - - 0 39",
     "to_move": "White",
-    "source": "Model Game 24: Riazantsev -- Aschenbrenner",
-    "caption": "39.d5! breaks through the center by milking the pin on the c-file, forcing immediate victory."
+    "title": "Riazantsev -- Aschenbrenner (after 38...g6)",
+    "caption": "39.d5! breaks through the center by milking the pin on the c-file, forcing immediate victory.",
+    "source": "Model Game 24: Riazantsev -- Aschenbrenner"
   },
   "ex2-1": {
-    "title": "Exercise 2-1: Winants -- Collas (Move 16)",
     "fen": "2kr1b1r/1p3ppp/p3pnb1/2pP4/1q2PBP1/R6P/PPP1Q1B1/2K3NR w - - 2 16",
     "to_move": "White",
-    "source": "Model Game 12: Winants -- Collas",
-    "caption": "White to play. Find the forcing sequence that traps Black's queen into passive retreat."
+    "title": "Exercise 2-1: Winants -- Collas (Move 16)",
+    "caption": "White to play. Find the forcing sequence that traps Black's queen into passive retreat.",
+    "source": "Model Game 12: Winants -- Collas"
   },
   "ex2-2": {
-    "title": "Exercise 2-2: Lakdawala -- Ivanov (Move 26)",
     "fen": "r2qk3/1p1bn3/p2b1Bp1/P2pp2r/3P2Q1/2N3P1/1P2B2P/R4RK1 w q - 0 26",
     "to_move": "White",
-    "source": "Model Game 14: Lakdawala -- Ivanov",
-    "caption": "White to play. Spot the thunderbolt queen sacrifice that completely demolishes Black's king."
+    "title": "Exercise 2-2: Lakdawala -- Ivanov (Move 26)",
+    "caption": "White to play. Spot the thunderbolt queen sacrifice that completely demolishes Black's king.",
+    "source": "Model Game 14: Lakdawala -- Ivanov"
   },
   "ex2-3": {
-    "title": "Exercise 2-3: Sergeev -- Cernousek (Move 13)",
     "fen": "r3k2r/pp1nnppp/3b4/1P1ppb2/8/2P1PNB1/1P1N1PPP/R3KB1R w KQkq - 3 13",
     "to_move": "White",
-    "source": "Model Game 15: Sergeev -- Cernousek",
-    "caption": "White to play. Choose the positional knight jump that exploits the open a-file."
+    "title": "Exercise 2-3: Sergeev -- Cernousek (Move 13)",
+    "caption": "White to play. Choose the positional knight jump that exploits the open a-file.",
+    "source": "Model Game 15: Sergeev -- Cernousek"
   },
   "ex2-4": {
-    "title": "Exercise 2-4: Sedlak -- Todorovic (Move 16)",
     "fen": "2kr1b1r/pp2pp2/1qn3bp/3p3n/2pPP2R/2P2NB1/PPQNBPP1/R3K3 w Q - 3 16",
     "to_move": "White",
-    "source": "Model Game 16: Sedlak -- Todorovic",
-    "caption": "White to play. Deliver the crushing tactical exchange sacrifice on the kingside."
+    "title": "Exercise 2-4: Sedlak -- Todorovic (Move 16)",
+    "caption": "White to play. Deliver the crushing tactical exchange sacrifice on the kingside.",
+    "source": "Model Game 16: Sedlak -- Todorovic"
   },
   "ex2-5": {
-    "title": "Exercise 2-5: Berkes -- Lupulescu (Move 18)",
     "fen": "r2qk2r/pp1nb1pp/8/2Pp4/1P1P1B2/PQ1B1N2/2K3PP/R6n w kq - 0 18",
     "to_move": "White",
-    "source": "Model Game 17: Berkes -- Lupulescu",
-    "caption": "White to play. Calculate the sensational queen sacrifice that exploits Black's lagging development."
+    "title": "Exercise 2-5: Berkes -- Lupulescu (Move 18)",
+    "caption": "White to play. Calculate the sensational queen sacrifice that exploits Black's lagging development.",
+    "source": "Model Game 17: Berkes -- Lupulescu"
   },
   "ex2-6": {
-    "title": "Exercise 2-6: Yermolinsky -- Lu (Move 7)",
     "fen": "rn2kb1r/pp3ppp/1qp1pn2/3p1b2/2PP1B2/1QN1P3/PP3PPP/R3KBNR w KQkq - 2 7",
     "to_move": "White",
-    "source": "Model Game 18: Yermolinsky -- Lu",
-    "caption": "White to play. Execute the thematic space-gaining clamp in the symmetrical Slav ending."
+    "title": "Exercise 2-6: Yermolinsky -- Lu (Move 7)",
+    "caption": "White to play. Execute the thematic space-gaining clamp in the symmetrical Slav ending.",
+    "source": "Model Game 18: Yermolinsky -- Lu"
   },
   "ex2-7": {
-    "title": "Exercise 2-7: Winants -- Georgiev (Move 11)",
     "fen": "r3kb1r/pp1n1ppp/q1p1p3/3p3n/2PP1B2/1P1QPN2/P2N1PPP/R4RK1 w kq - 3 11",
     "to_move": "White",
-    "source": "Model Game 20: Winants -- Georgiev",
-    "caption": "White to play. Launch the energetic flank thrust that punishes Black's misplaced queen."
+    "title": "Exercise 2-7: Winants -- Georgiev (Move 11)",
+    "caption": "White to play. Launch the energetic flank thrust that punishes Black's misplaced queen.",
+    "source": "Model Game 20: Winants -- Georgiev"
   },
   "ex2-8": {
-    "title": "Exercise 2-8: Riazantsev -- Aschenbrenner (Move 39)",
     "fen": "1nr3k1/1pq2p2/2p1p1pp/1PQ5/1N1P4/4P1P1/5PP1/2R3K1 w - - 0 39",
     "to_move": "White",
-    "source": "Model Game 24: Riazantsev -- Aschenbrenner",
-    "caption": "White to play. Milk the pin along the c-file with a decisive central pawn breakthrough."
+    "title": "Exercise 2-8: Riazantsev -- Aschenbrenner (Move 39)",
+    "caption": "White to play. Milk the pin along the c-file with a decisive central pawn breakthrough.",
+    "source": "Model Game 24: Riazantsev -- Aschenbrenner"
   },
   "lic-1": {
-    "title": "Lichess Drill #1 (White to play)",
     "fen": "r1b4k/1pp3p1/1b1p1q1p/1p5Q/P1P1Bp2/3P4/6PP/5R1K w - - 2 24",
     "to_move": "White",
-    "rating": 638,
+    "title": "Lichess Drill #1 (White to play)",
+    "caption": "Rating: 638 | White to play.",
     "source": "Lichess Tactical Drill #00ax2",
-    "caption": "Rating: 638 | White to play."
+    "rating": 638
   },
   "lic-2": {
-    "title": "Lichess Drill #2 (White to play)",
     "fen": "rn1q1rkn/pbppb1pp/1p2p2B/4Pp1P/3P2Q1/3B1N2/PPP2PP1/RN2K2R w KQ f6 0 10",
     "to_move": "White",
-    "rating": 642,
+    "title": "Lichess Drill #2 (White to play)",
+    "caption": "Rating: 642 | White to play.",
     "source": "Lichess Tactical Drill #01HgC",
-    "caption": "Rating: 642 | White to play."
+    "rating": 642
   },
   "lic-3": {
-    "title": "Lichess Drill #3 (Black to play)",
     "fen": "r1k4r/pp3Qp1/2Bb3p/4q3/4N3/8/PP3PPP/R4RK1 b - - 0 18",
     "to_move": "Black",
-    "rating": 853,
+    "title": "Lichess Drill #3 (Black to play)",
+    "caption": "Rating: 853 | Black to play.",
     "source": "Lichess Tactical Drill #01Ivs",
-    "caption": "Rating: 853 | Black to play."
+    "rating": 853
   },
   "lic-4": {
-    "title": "Lichess Drill #4 (Black to play)",
     "fen": "8/8/4nk1p/1p1K1p2/p4P2/P1PB4/1P5P/8 b - - 0 41",
     "to_move": "Black",
-    "rating": 899,
+    "title": "Lichess Drill #4 (Black to play)",
+    "caption": "Rating: 899 | Black to play.",
     "source": "Lichess Tactical Drill #01VY5",
-    "caption": "Rating: 899 | Black to play."
+    "rating": 899
   },
   "lic-5": {
-    "title": "Lichess Drill #5 (White to play)",
     "fen": "1R6/1P6/4pkp1/5p2/3P4/3KP2p/8/1r6 w - - 0 44",
     "to_move": "White",
-    "rating": 1015,
+    "title": "Lichess Drill #5 (White to play)",
+    "caption": "Rating: 1015 | White to play.",
     "source": "Lichess Tactical Drill #00Aae",
-    "caption": "Rating: 1015 | White to play."
+    "rating": 1015
   },
   "lic-6": {
-    "title": "Lichess Drill #6 (White to play)",
     "fen": "8/pk1r1Rp1/1p2p2p/4P1bP/4N3/8/PP6/1K1r1R2 w - - 5 34",
     "to_move": "White",
-    "rating": 1044,
+    "title": "Lichess Drill #6 (White to play)",
+    "caption": "Rating: 1044 | White to play.",
     "source": "Lichess Tactical Drill #00WG3",
-    "caption": "Rating: 1044 | White to play."
+    "rating": 1044
   },
   "lic-7": {
-    "title": "Lichess Drill #7 (White to play)",
     "fen": "r2q1rk1/1pp2ppp/8/p2pn3/P3N3/3Bb2Q/1P3PPP/R4RK1 w - - 0 18",
     "to_move": "White",
-    "rating": 1380,
+    "title": "Lichess Drill #7 (White to play)",
+    "caption": "Rating: 1380 | White to play.",
     "source": "Lichess Tactical Drill #00y9H",
-    "caption": "Rating: 1380 | White to play."
+    "rating": 1380
   },
   "lic-8": {
-    "title": "Lichess Drill #8 (Black to play)",
     "fen": "r5k1/1pn2p1p/p2p2p1/2pP3P/P1Pb2q1/3B2B1/1P2QP2/R4RK1 b - - 0 21",
     "to_move": "Black",
-    "rating": 1384,
+    "title": "Lichess Drill #8 (Black to play)",
+    "caption": "Rating: 1384 | Black to play.",
     "source": "Lichess Tactical Drill #012Fq",
-    "caption": "Rating: 1384 | Black to play."
+    "rating": 1384
   },
   "lic-9": {
-    "title": "Lichess Drill #9 (White to play)",
     "fen": "r2qr3/pp3pkp/5bp1/1N1p4/8/2P5/PP3PPP/R2QR1K1 w - - 1 16",
     "to_move": "White",
-    "rating": 1400,
+    "title": "Lichess Drill #9 (White to play)",
+    "caption": "Rating: 1400 | White to play.",
     "source": "Lichess Tactical Drill #01Vfj",
-    "caption": "Rating: 1400 | White to play."
+    "rating": 1400
   },
   "lic-10": {
-    "title": "Lichess Drill #10 (White to play)",
     "fen": "2r5/4ppkp/6p1/1p6/1P6/P3B3/1br2PPP/1R1R2K1 w - - 3 23",
     "to_move": "White",
-    "rating": 1426,
+    "title": "Lichess Drill #10 (White to play)",
+    "caption": "Rating: 1426 | White to play.",
     "source": "Lichess Tactical Drill #006wz",
-    "caption": "Rating: 1426 | White to play."
+    "rating": 1426
   },
   "lic-11": {
-    "title": "Lichess Drill #11 (White to play)",
     "fen": "r4r2/p4kpp/1bN2p2/3Rp3/2P3b1/1P6/PB4PP/5R1K w - - 1 20",
     "to_move": "White",
-    "rating": 1465,
+    "title": "Lichess Drill #11 (White to play)",
+    "caption": "Rating: 1465 | White to play.",
     "source": "Lichess Tactical Drill #01lq2",
-    "caption": "Rating: 1465 | White to play."
+    "rating": 1465
   },
   "lic-12": {
-    "title": "Lichess Drill #12 (White to play)",
     "fen": "rn2r1k1/ppq3pp/2p1p3/2B4N/4P3/P2P4/2P2QPP/b4RK1 w - - 0 19",
     "to_move": "White",
-    "rating": 1633,
+    "title": "Lichess Drill #12 (White to play)",
+    "caption": "Rating: 1633 | White to play.",
     "source": "Lichess Tactical Drill #01Y2x",
-    "caption": "Rating: 1633 | White to play."
+    "rating": 1633
   },
   "lic-13": {
-    "title": "Lichess Drill #13 (White to play)",
     "fen": "r2q1r2/ppp2p2/3p1nk1/4p1p1/2B1P3/2NP2Q1/PPP5/2K4R w - - 1 20",
     "to_move": "White",
-    "rating": 1798,
+    "title": "Lichess Drill #13 (White to play)",
+    "caption": "Rating: 1798 | White to play.",
     "source": "Lichess Tactical Drill #00Nay",
-    "caption": "Rating: 1798 | White to play."
+    "rating": 1798
   },
   "lic-14": {
-    "title": "Lichess Drill #14 (Black to play)",
     "fen": "4r2k/p7/3p4/2pPbR1p/2P1R3/2B3qP/P3Q3/7K b - - 0 33",
     "to_move": "Black",
-    "rating": 1841,
+    "title": "Lichess Drill #14 (Black to play)",
+    "caption": "Rating: 1841 | Black to play.",
     "source": "Lichess Tactical Drill #00f2T",
-    "caption": "Rating: 1841 | Black to play."
+    "rating": 1841
   },
   "lic-15": {
-    "title": "Lichess Drill #15 (White to play)",
     "fen": "r1bq3r/1npk2b1/pp1p3p/3Pp2B/2P1Pp1Q/2N5/PP1N2PP/R4RK1 w - - 6 20",
     "to_move": "White",
-    "rating": 1913,
+    "title": "Lichess Drill #15 (White to play)",
+    "caption": "Rating: 1913 | White to play.",
     "source": "Lichess Tactical Drill #01HAa",
-    "caption": "Rating: 1913 | White to play."
+    "rating": 1913
   },
   "lic-16": {
-    "title": "Lichess Drill #16 (Black to play)",
     "fen": "2kr2r1/3q1p2/pp1B1n1p/2pP4/2Pp4/PQ1P3P/4B1PK/R4R2 b - - 0 21",
     "to_move": "Black",
-    "rating": 2008,
+    "title": "Lichess Drill #16 (Black to play)",
+    "caption": "Rating: 2008 | Black to play.",
     "source": "Lichess Tactical Drill #00UJF",
-    "caption": "Rating: 2008 | Black to play."
+    "rating": 2008
   },
   "lic-17": {
-    "title": "Lichess Drill #17 (White to play)",
     "fen": "6r1/4pk2/p1rp1n2/4pQ2/Np2P3/1P3Rp1/P1P1q3/1K3R2 w - - 2 34",
     "to_move": "White",
-    "rating": 2098,
+    "title": "Lichess Drill #17 (White to play)",
+    "caption": "Rating: 2098 | White to play.",
     "source": "Lichess Tactical Drill #01tgp",
-    "caption": "Rating: 2098 | White to play."
+    "rating": 2098
   },
   "lic-18": {
-    "title": "Lichess Drill #18 (Black to play)",
     "fen": "8/8/2p3p1/2P2pKb/3Bk3/4P3/7P/8 b - - 16 41",
     "to_move": "Black",
-    "rating": 2098,
+    "title": "Lichess Drill #18 (Black to play)",
+    "caption": "Rating: 2098 | Black to play.",
     "source": "Lichess Tactical Drill #01Npb",
-    "caption": "Rating: 2098 | Black to play."
+    "rating": 2098
   },
   "lic-19": {
-    "title": "Lichess Drill #19 (White to play)",
     "fen": "r1bn1k2/p2pbP2/1p4pr/1P5p/2B5/P1B3N1/2P3PP/1K2R3 w - - 1 24",
     "to_move": "White",
-    "rating": 2199,
+    "title": "Lichess Drill #19 (White to play)",
+    "caption": "Rating: 2199 | White to play.",
     "source": "Lichess Tactical Drill #013U2",
-    "caption": "Rating: 2199 | White to play."
+    "rating": 2199
   },
   "lic-20": {
-    "title": "Lichess Drill #20 (White to play)",
     "fen": "8/1P2pk2/R2b4/N4pp1/8/3K2P1/1r4P1/8 w - - 3 41",
     "to_move": "White",
-    "rating": 2331,
+    "title": "Lichess Drill #20 (White to play)",
+    "caption": "Rating: 2331 | White to play.",
     "source": "Lichess Tactical Drill #00sKJ",
-    "caption": "Rating: 2331 | White to play."
+    "rating": 2331
   },
   "lic-21": {
-    "title": "Lichess Drill #21 (White to play)",
     "fen": "1k6/1p3p2/p1p1p3/2P1b3/PP6/1KB5/4q3/1R1R4 w - - 2 39",
     "to_move": "White",
-    "rating": 2376,
+    "title": "Lichess Drill #21 (White to play)",
+    "caption": "Rating: 2376 | White to play.",
     "source": "Lichess Tactical Drill #00A8H",
-    "caption": "Rating: 2376 | White to play."
+    "rating": 2376
   },
   "lic-22": {
-    "title": "Lichess Drill #22 (Black to play)",
     "fen": "4r1k1/1rp2ppp/5q2/2R5/8/P2P4/R2Q1PPP/6K1 b - - 0 24",
     "to_move": "Black",
-    "rating": 2553,
+    "title": "Lichess Drill #22 (Black to play)",
+    "caption": "Rating: 2553 | Black to play.",
     "source": "Lichess Tactical Drill #00rnW",
-    "caption": "Rating: 2553 | Black to play."
+    "rating": 2553
   },
   "lic-23": {
-    "title": "Lichess Drill #23 (Black to play)",
     "fen": "2r5/7R/2P2p2/1P3P2/7k/6pp/1K6/8 b - - 3 48",
     "to_move": "Black",
-    "rating": 2603,
+    "title": "Lichess Drill #23 (Black to play)",
+    "caption": "Rating: 2603 | Black to play.",
     "source": "Lichess Tactical Drill #01BBu",
-    "caption": "Rating: 2603 | Black to play."
+    "rating": 2603
   },
   "lic-24": {
-    "title": "Lichess Drill #24 (White to play)",
     "fen": "3r2rk/p3b2p/2n2p2/2pnNPP1/1p1p3q/3P1Q2/PPP3B1/R1B1R1K1 w - - 0 25",
     "to_move": "White",
-    "rating": 2617,
+    "title": "Lichess Drill #24 (White to play)",
+    "caption": "Rating: 2617 | White to play.",
     "source": "Lichess Tactical Drill #00pny",
-    "caption": "Rating: 2617 | White to play."
+    "rating": 2617
   }
 }

@@ -13,9 +13,16 @@
 
 Double check is a simultaneous attack in which two pieces check the opposing king. This form of double attack can only be achieved via a discovered check: one piece moves, delivering check itself, while simultaneously unmasking the line of a second friendly piece (a queen, rook, or bishop) that also checks the king.
 
-A double check is particularly dangerous for your opponent: the only move he can make is a king move! It is impossible to block the check or capture the checking piece, because no single defensive move can deal with two attackers on different lines at once. [%csl Ge2,Ge4,Ge8][%cal e2e8,e4f6] } 1. e4 e5 2. f4 exf4 3. Nf3 d5 4. Nc3 dxe4 5. Nxe4 Bg4 6. Qe2 { White sets a deadly trap along the e-file. [%csl Ge2][%cal e2e8] } 6... Bxf3 $4 { Black misses the danger and captures the knight. } 7. Nf6# { Double check and mate! The knight delivers check from f6 while unmasking the queen on the e-file. Black's king is struck from two angles and has no escape squares.
+A double check is particularly dangerous for your opponent: the only move he can make is a king move! It is impossible to block the check or capture the checking piece, because no single defensive move can deal with two attackers on different lines at once. [%csl Ge2,Ge4,Ge8][%cal e2e8,e4f6] }
+1. e4 e5 2. f4 exf4 3. Nf3 d5 4. Nc3 dxe4 5. Nxe4 Bg4 6. Qe2
+{ White sets a deadly trap along the e-file. [%csl Ge2][%cal e2e8] } 6... Bxf3
+$4 { Black misses the danger and captures the knight. } 7. Nf6#
+{ Double check and mate! The knight delivers check from f6 while unmasking the queen on the e-file. Black's king is struck from two angles and has no escape squares.
 
-Takeaway: A double check cannot be blocked and the checking piece cannot be captured. If all king flight squares are covered, it is checkmate immediately. [%csl Rf6,Re2][%cal f6e8,e2e8] } 1-0
+Takeaway: A double check cannot be blocked and the checking piece cannot be captured. If all king flight squares are covered, it is checkmate immediately. [%csl Rf6,Re2][%cal f6e8,e2e8] }
+1-0
+
+
 
 [Event "Double Check - Example 02"]
 [Site "West German Ch"]
@@ -30,9 +37,17 @@ Takeaway: A double check cannot be blocked and the checking piece cannot be capt
 
 { Opening trap with double check.
 
-A typical mistake: White was obviously only expecting a queen move, neglecting the lethal discovered line along the e-file. [%csl Ge8,Ge7,Ge1][%cal e7b4,e8e1] } 1. e4 e6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nd7 5. Nf3 Ngf6 6. Nfg5 Be7 7. Nxf7 Kxf7 8. Ng5+ Kg8 9. Nxe6 Qe8 10. Nxc7 $4 { Greedily attacking the queen and rook, but walking into a mating pin. } 10... Bb4# { Double check and checkmate! The bishop checks from b4 while unmasking the black queen on the e-file.
+A typical mistake: White was obviously only expecting a queen move, neglecting the lethal discovered line along the e-file. [%csl Ge8,Ge7,Ge1][%cal e7b4,e8e1] }
+1. e4 e6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nd7 5. Nf3 Ngf6 6. Nfg5 Be7 7. Nxf7 Kxf7
+8. Ng5+ Kg8 9. Nxe6 Qe8 10. Nxc7 $4
+{ Greedily attacking the queen and rook, but walking into a mating pin. } 10...
+Bb4#
+{ Double check and checkmate! The bishop checks from b4 while unmasking the black queen on the e-file.
 
-Takeaway: Never lose sight of open lines toward your king when calculating captures. A double check overrides all normal defensive calculations. [%csl Rb4,Re8][%cal b4e1,e8e1] } 0-1
+Takeaway: Never lose sight of open lines toward your king when calculating captures. A double check overrides all normal defensive calculations. [%csl Rb4,Re8][%cal b4e1,e8e1] }
+0-1
+
+
 
 [Event "Double Check - Example 03"]
 [Site "Paris"]
@@ -47,9 +62,20 @@ Takeaway: Never lose sight of open lines toward your king when calculating captu
 
 { Mating combinations & decoy sacrifices.
 
-The double check is often an important part of a mating combination. Since the opponent must move his king, this speeds up the attack decisively. You can even put one of the pieces giving check en prise! A frequent tactical technique is to sacrifice the queen to decoy the enemy king onto a lethal square. [%csl Gd8,Gd1][%cal d4d8,d1d8] } 1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Qh4 5. Nc3 Bb4 6. Qd3 Nf6 7. Nxc6 dxc6 8. Bd2 Bxc3 9. Bxc3 Nxe4 10. Qd4 Qe7 11. O-O-O Qg5+ 12. f4 Qxf4+ 13. Bd2 Qg4 { Featured starting position. } 14. Qd8+ $3 { A typical decoy sacrifice, enticing the black king onto the fatal d-file. [%csl Rd8][%cal d4d8] } 14... Kxd8 { Forced capture. [%cal e8d8] } 15. Bg5+ { Double check! Bishop checks from g5 while unmasking the rook on d1. [%csl Rg5,Rd1][%cal g5d8,d1d8] } 15... Ke8 { The only retreat square. [%cal d8e8] } 16. Rd8# { Checkmate!
+The double check is often an important part of a mating combination. Since the opponent must move his king, this speeds up the attack decisively. You can even put one of the pieces giving check en prise! A frequent tactical technique is to sacrifice the queen to decoy the enemy king onto a lethal square. [%csl Gd8,Gd1][%cal d4d8,d1d8] }
+1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Qh4 5. Nc3 Bb4 6. Qd3 Nf6 7. Nxc6 dxc6
+8. Bd2 Bxc3 9. Bxc3 Nxe4 10. Qd4 Qe7 11. O-O-O Qg5+ 12. f4 Qxf4+ 13. Bd2 Qg4
+{ Featured starting position. } 14. Qd8+ $3
+{ A typical decoy sacrifice, enticing the black king onto the fatal d-file. [%csl Rd8][%cal d4d8] }
+14... Kxd8 { Forced capture. [%cal e8d8] } 15. Bg5+
+{ Double check! Bishop checks from g5 while unmasking the rook on d1. [%csl Rg5,Rd1][%cal g5d8,d1d8] }
+15... Ke8 { The only retreat square. [%cal d8e8] } 16. Rd8#
+{ Checkmate!
 
-Takeaway: The queen sacrifice on d8 is a classic tactical pattern that forces the king onto the d-file, perfectly setting up a double check and mate. [%csl Rd8][%cal d1d8] } 1-0
+Takeaway: The queen sacrifice on d8 is a classic tactical pattern that forces the king onto the d-file, perfectly setting up a double check and mate. [%csl Rd8][%cal d1d8] }
+1-0
+
+
 
 [Event "Double Check - Example 04"]
 [Site "Podjebrad"]
@@ -68,9 +94,30 @@ Takeaway: The queen sacrifice on d8 is a classic tactical pattern that forces th
 
 Consecutive double checks: P. Frydman vs. V. Vukovic, Podjebrad 1936.
 
-White launches a decisive mating assault by breaking open the long diagonal e5-h8, leading to two consecutive double checks. [%csl Gg7,Ge5][%cal g1g7,e5h8] } 1. Rxg7 $3 { Breaking open the e5-h8 diagonal! [%csl Rg7][%cal g1g7] } ( 1. Qxf5 { Alternative queen capture, which is less forcing. } 1... Rxf5 2. Bxf5 Qf8 { Black stays solid. } ) 1... Bxc2 { Black captures the queen. [%cal f5c2] } ( 1... Rxg7 { If Black recaptures the rook. } 2. Qxf5 { White has a decisive advantage (+-). } ) 2. Rg6+ $1 { Discovered check! [%cal g7g6] } ( 2. Rxf7+ { Less accurate discovered check. } 2... Kg8 3. Rg7+ Kf8 4. Bxc2 ) 2... Kh7 { The king must step forward. [%cal h8h7] } ( 2... Rf6 { Desperation block. } 3. Bxf6+ Kh7 4. Bxc2 { White wins (+-). } ) 3. Bxc2 $1 { Eliminating the bishop. Black has no defence against the upcoming double checks. [%cal b1c2] } 3... Nc4 { White now unleashes two consecutive double checks! [%cal b6c4] } ( 3... h5 { Pawn advance try. } 4. Reg1 { White wins decisively (+-). } ) 4. Rg7+ { First double check! Rook checks from g7 and bishop from c2. [%csl Rg7,Rc2][%cal g7h7,c2h7] } 4... Kh8 { Forced. [%cal h7h8] } 5. Rh7+ { Second double check! Rook checks from h7 and bishop from c2. [%csl Rh7,Rc2][%cal h7h8,c2h7] } 5... Kg8 { Forced. [%cal h8g8] } 6. Rh8# { Checkmate!
+White launches a decisive mating assault by breaking open the long diagonal e5-h8, leading to two consecutive double checks. [%csl Gg7,Ge5][%cal g1g7,e5h8] }
+1. Rxg7 $3 { Breaking open the e5-h8 diagonal! [%csl Rg7][%cal g1g7] } ( 1.
+Qxf5 { Alternative queen capture, which is less forcing. } 1... Rxf5 2. Bxf5
+Qf8 { Black stays solid. } ) 1... Bxc2
+{ Black captures the queen. [%cal f5c2] } ( 1... Rxg7
+{ If Black recaptures the rook. } 2. Qxf5
+{ White has a decisive advantage (+-). } ) 2. Rg6+ $1
+{ Discovered check! [%cal g7g6] } ( 2. Rxf7+
+{ Less accurate discovered check. } 2... Kg8 3. Rg7+ Kf8 4. Bxc2 ) 2... Kh7
+{ The king must step forward. [%cal h8h7] } ( 2... Rf6 { Desperation block. }
+3. Bxf6+ Kh7 4. Bxc2 { White wins (+-). } ) 3. Bxc2 $1
+{ Eliminating the bishop. Black has no defence against the upcoming double checks. [%cal b1c2] }
+3... Nc4 { White now unleashes two consecutive double checks! [%cal b6c4] } (
+3... h5 { Pawn advance try. } 4. Reg1 { White wins decisively (+-). } ) 4. Rg7+
+{ First double check! Rook checks from g7 and bishop from c2. [%csl Rg7,Rc2][%cal g7h7,c2h7] }
+4... Kh8 { Forced. [%cal h7h8] } 5. Rh7+
+{ Second double check! Rook checks from h7 and bishop from c2. [%csl Rh7,Rc2][%cal h7h8,c2h7] }
+5... Kg8 { Forced. [%cal h8g8] } 6. Rh8#
+{ Checkmate!
 
-Takeaway: Consecutive double checks can hunt the king into the corner with absolute force, leaving the defender with zero defensive alternatives. [%csl Rh8][%cal h7h8] } 1-0
+Takeaway: Consecutive double checks can hunt the king into the corner with absolute force, leaving the defender with zero defensive alternatives. [%csl Rh8][%cal h7h8] }
+1-0
+
+
 
 [Event "Double Check - Example 05"]
 [Site "Ribeirao Preto"]
@@ -89,9 +136,27 @@ Takeaway: Consecutive double checks can hunt the king into the corner with absol
 
 Forced mate in six: L. Engels vs. R. Cardoso, Ribeirao Preto 1949.
 
-White has found a forced mate in six moves starting with a queen sacrifice on h7. } 1. Qh7+ $3 { Enticing the king onto the fatal d3-h7 diagonal. [%csl Rh7][%cal g6h7] } 1... Kxh7 { Forced. [%cal g8h7] } ( 1... Kf8 { Declining the queen. } 2. Qh8# { Checkmate! } ) 2. Nf6+ $1 { Double check! Knight on f6 and bishop on d3. [%csl Rf6,Rd3][%cal f6h7,d3h7] } 2... Kh8 { Retreating. [%cal h7h8] } ( 2... Kxh6 { Capturing the bishop. } 3. Rh3+ Kg5 4. Rg3+ Kxf6 ( 4... Kh4 5. Rg4# { Checkmate! } ) ( 4... Kf4 5. Rg4# { Checkmate! } ) 5. Rg6# { Checkmate! } ) 3. Bxg7+ $1 { Decisive clearance sacrifice. [%cal h6g7] } 3... Kxg7 { Recapture with king. [%cal h8g7] } ( 3... Rxg7 { Capturing with the rook. } 4. Rh3+ Bh5 5. Rxh5+ Rh7 6. Rxh7# { Checkmate! } ) 4. Rg3+ $1 { Bringing the rook into the mating net. [%cal e3g3] } 4... Kxf6 { King has no choice. [%cal g7f6] } ( 4... Kf8 5. Rg8# { Checkmate! } ) ( 4... Kh8 5. Rg8# { Checkmate! } ) ( 4... Kh6 5. Rg6# { Checkmate! } ) 5. Rg6# { Checkmate!
+White has found a forced mate in six moves starting with a queen sacrifice on h7. }
+1. Qh7+ $3
+{ Enticing the king onto the fatal d3-h7 diagonal. [%csl Rh7][%cal g6h7] } 1...
+Kxh7 { Forced. [%cal g8h7] } ( 1... Kf8 { Declining the queen. } 2. Qh8#
+{ Checkmate! } ) 2. Nf6+ $1
+{ Double check! Knight on f6 and bishop on d3. [%csl Rf6,Rd3][%cal f6h7,d3h7] }
+2... Kh8 { Retreating. [%cal h7h8] } ( 2... Kxh6 { Capturing the bishop. } 3.
+Rh3+ Kg5 4. Rg3+ Kxf6 ( 4... Kh4 5. Rg4# { Checkmate! } ) ( 4... Kf4 5. Rg4#
+{ Checkmate! } ) 5. Rg6# { Checkmate! } ) 3. Bxg7+ $1
+{ Decisive clearance sacrifice. [%cal h6g7] } 3... Kxg7
+{ Recapture with king. [%cal h8g7] } ( 3... Rxg7 { Capturing with the rook. }
+4. Rh3+ Bh5 5. Rxh5+ Rh7 6. Rxh7# { Checkmate! } ) 4. Rg3+ $1
+{ Bringing the rook into the mating net. [%cal e3g3] } 4... Kxf6
+{ King has no choice. [%cal g7f6] } ( 4... Kf8 5. Rg8# { Checkmate! } ) ( 4...
+Kh8 5. Rg8# { Checkmate! } ) ( 4... Kh6 5. Rg6# { Checkmate! } ) 5. Rg6#
+{ Checkmate!
 
-Takeaway: Sacrificing your queen on the corner square (h7/h2) can tear open the defending king's position and guarantee checkmate via double check. [%csl Rg6][%cal g3g6] } 1-0
+Takeaway: Sacrificing your queen on the corner square (h7/h2) can tear open the defending king's position and guarantee checkmate via double check. [%csl Rg6][%cal g3g6] }
+1-0
+
+
 
 [Event "Double Check - Example 06"]
 [Site "Hungary"]
@@ -110,9 +175,23 @@ Takeaway: Sacrificing your queen on the corner square (h7/h2) can tear open the 
 
 King hunt combination: Sugar vs. Vegh, Hungary 1979.
 
-Black launches an imaginative, forcing mating attack that draws the white king out. } 1... Ng4+ $1 { Beginning the combination. [%cal f6g4] } 2. Kg3 { King steps up. [%cal f2g3] } ( 2. Bxg4 { If White captures the knight. } 2... Qxc6 { Black wins decisive material (-+). } ) 2... Qxe3 { Attacking the rook. [%cal c5e3] } 3. Re2 { Guarding the rook. [%cal d2e2] } 3... Qxf4+ $3 { What has Black been preparing? A spectacular queen sacrifice! [%csl Rf4][%cal e3f4] } 4. Kxf4 { Forced capture. [%cal g3f4] } 4... g5+ { Driving the white king further. [%cal g6g5] } 5. Kg3 { Retreat. [%cal f4g3] } 5... f4+ { Closing the net. [%cal f5f4] } 6. Kh3 { Forced. [%cal g3h3] } 6... Nf2# { Double check and mate! The knight checks from f2 and the bishop checks from e6.
+Black launches an imaginative, forcing mating attack that draws the white king out. }
+1... Ng4+ $1 { Beginning the combination. [%cal f6g4] } 2. Kg3
+{ King steps up. [%cal f2g3] } ( 2. Bxg4 { If White captures the knight. } 2...
+Qxc6 { Black wins decisive material (-+). } ) 2... Qxe3
+{ Attacking the rook. [%cal c5e3] } 3. Re2 { Guarding the rook. [%cal d2e2] }
+3... Qxf4+ $3
+{ What has Black been preparing? A spectacular queen sacrifice! [%csl Rf4][%cal e3f4] }
+4. Kxf4 { Forced capture. [%cal g3f4] } 4... g5+
+{ Driving the white king further. [%cal g6g5] } 5. Kg3 { Retreat. [%cal f4g3] }
+5... f4+ { Closing the net. [%cal f5f4] } 6. Kh3 { Forced. [%cal g3h3] } 6...
+Nf2#
+{ Double check and mate! The knight checks from f2 and the bishop checks from e6.
 
-Takeaway: A double check can strike from unexpected angles. Here the knight checks from f2 while unmasking the bishop along the c8-h3 diagonal. [%csl Rf2,Re6][%cal f2h3,e6h3] } 0-1
+Takeaway: A double check can strike from unexpected angles. Here the knight checks from f2 while unmasking the bishop along the c8-h3 diagonal. [%csl Rf2,Re6][%cal f2h3,e6h3] }
+0-1
+
+
 
 [Event "Double Check - Example 07"]
 [Site "Casual"]
@@ -131,9 +210,25 @@ Takeaway: A double check can strike from unexpected angles. Here the knight chec
 
 Counter-attack with double check: Casual game.
 
-White initiates a breakthrough with a knight sacrifice, preparing a double-check mating combination while under heavy attack. } 1. Ng6+ $3 { The threat is now a discovered check followed by checkmate. [%csl Rg6][%cal h4g6] } 1... hxg6 { Forced capture. [%cal h7g6] } 2. fxg6 { Threatening discovered check and mate. [%cal f5g6] } ( 2. Bg7+ { Premature discovered check. } 2... Kxg7 3. Qxg6+ Kh8 4. Qh6+ Kg8 5. Qg6+ $10 { Draw by perpetual check (=). } ) 2... Qf1+ { Black tries to counterattack. [%cal a1f1] } 3. Kh4 { King escapes. [%cal h3h4] } 3... Qf3 { Black attacks the queen, but White replies with a double check! [%cal f1f3] } 4. Bg7+ $3 { Double check! Bishop checks from g7 and queen from h5. [%csl Rg7,Rh5][%cal g7h8,h5h8] } 4... Kxg7 { King must take. [%cal h8g7] } 5. Qh7# { Checkmate!
+White initiates a breakthrough with a knight sacrifice, preparing a double-check mating combination while under heavy attack. }
+1. Ng6+ $3
+{ The threat is now a discovered check followed by checkmate. [%csl Rg6][%cal h4g6] }
+1... hxg6 { Forced capture. [%cal h7g6] } 2. fxg6
+{ Threatening discovered check and mate. [%cal f5g6] } ( 2. Bg7+
+{ Premature discovered check. } 2... Kxg7 3. Qxg6+ Kh8 4. Qh6+ Kg8 5. Qg6+ $10
+{ Draw by perpetual check (=). } ) 2... Qf1+
+{ Black tries to counterattack. [%cal a1f1] } 3. Kh4
+{ King escapes. [%cal h3h4] } 3... Qf3
+{ Black attacks the queen, but White replies with a double check! [%cal f1f3] }
+4. Bg7+ $3
+{ Double check! Bishop checks from g7 and queen from h5. [%csl Rg7,Rh5][%cal g7h8,h5h8] }
+4... Kxg7 { King must take. [%cal h8g7] } 5. Qh7#
+{ Checkmate!
 
-Takeaway: Even when your opponent threatens your queen, a double check can seize the initiative instantly because the opponent must move their king. [%csl Rh7][%cal h5h7] } 1-0
+Takeaway: Even when your opponent threatens your queen, a double check can seize the initiative instantly because the opponent must move their king. [%csl Rh7][%cal h5h7] }
+1-0
+
+
 
 [Event "Double Check - Example 08"]
 [Site "Prague"]
@@ -148,9 +243,27 @@ Takeaway: Even when your opponent threatens your queen, a double check can seize
 
 { Beware of the double check: Distl vs. F. Rozsypal, Prague 1900.
 
-Black greedily grabs queenside pawns while neglecting the open central file, walking straight into a decisive queen decoy sacrifice. } 1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nxd4 $2 { Inaccurate move bringing White's queen to the center. } 5. Qxd4 Ne7 6. Bc4 c6 7. Nc3 d6 8. Bg5 Qb6 9. Qxd6 Qxb2 10. Rd1 $1 { Featured starting position. Threatening immediate checkmate with the queen. [%cal a1d1] } 10... Qxc3+ { Greedily grabbing the knight. [%cal b2c3] } ( 10... Bg4 { Better resistance developing a piece. } ) 11. Bd2 $1 { Blocking the check and setting up the trap. [%cal c1d2] } 11... Qxc4 $4 { Black does not spot the trap with which we are already familiar! [%cal c3c4] } ( 11... Nd5 { Black avoids the trap. } 12. Bxc3 Bxd6 13. exd5 { White has a clear advantage (+-). } ) 12. Qd8+ $3 { The classic queen sacrifice! [%csl Rd8][%cal d6d8] } 12... Kxd8 { Forced capture. [%cal e8d8] } 13. Ba5+ { Double check! Bishop on a5 and rook on d1. [%csl Ra5,Rd1][%cal a5d8,d1d8] } 13... Ke8 { The only move. [%cal d8e8] } 14. Rd8# { Checkmate!
+Black greedily grabs queenside pawns while neglecting the open central file, walking straight into a decisive queen decoy sacrifice. }
+1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nxd4 $2
+{ Inaccurate move bringing White's queen to the center. } 5. Qxd4 Ne7 6. Bc4 c6
+7. Nc3 d6 8. Bg5 Qb6 9. Qxd6 Qxb2 10. Rd1 $1
+{ Featured starting position. Threatening immediate checkmate with the queen. [%cal a1d1] }
+10... Qxc3+ { Greedily grabbing the knight. [%cal b2c3] } ( 10... Bg4
+{ Better resistance developing a piece. } ) 11. Bd2 $1
+{ Blocking the check and setting up the trap. [%cal c1d2] } 11... Qxc4 $4
+{ Black does not spot the trap with which we are already familiar! [%cal c3c4] }
+( 11... Nd5 { Black avoids the trap. } 12. Bxc3 Bxd6 13. exd5
+{ White has a clear advantage (+-). } ) 12. Qd8+ $3
+{ The classic queen sacrifice! [%csl Rd8][%cal d6d8] } 12... Kxd8
+{ Forced capture. [%cal e8d8] } 13. Ba5+
+{ Double check! Bishop on a5 and rook on d1. [%csl Ra5,Rd1][%cal a5d8,d1d8] }
+13... Ke8 { The only move. [%cal d8e8] } 14. Rd8#
+{ Checkmate!
 
-Takeaway: This double check pattern is an instant checkmate. Always consider opponent discovered checks before grabbing loose material. [%csl Rd8][%cal d1d8] } 1-0
+Takeaway: This double check pattern is an instant checkmate. Always consider opponent discovered checks before grabbing loose material. [%csl Rd8][%cal d1d8] }
+1-0
+
+
 
 [Event "Double Check - Example 09"]
 [Site "Moscow"]
@@ -169,9 +282,21 @@ Takeaway: This double check pattern is an instant checkmate. Always consider opp
 
 Surviving double check: A. Dreev vs. Black, Aeroflot Open, Moscow 2003 (Variation from the game).
 
-Although a double check is a dangerous weapon, it does not always win! White demonstrates that precise king defense can survive and win against an unsound double check. } 1. g3 $1 { Accurate defense parrying the threats! [%cal g2g3] } ( 1. h3 $14 { Less good pawn push. } 1... Ne4+ 2. Kh2 Qxd6+ 3. Qxd6 Nxd6 { White's advantage is reduced. } ) ( 1. d7 $4 { A fatal blunder walking into smothered mate! } 1... Nh3+ 2. Kh1 Qg1+ 3. Rxg1 Nf2# { Smothered checkmate! } ) ( 1. Rxf2 $4 { Blunder losing back rank. } 1... Rc1+ { Black wins (-+). } ) 1... Nh3+ { Delivering double check. [%cal f2h3] } ( 1... Ne4+ { Alternative discovered check. } 2. Kh1 Nf6 3. Kg2 { White is winning (+-). } ) 2. Kg2 { White king steps safely aside and White wins (+-).
+Although a double check is a dangerous weapon, it does not always win! White demonstrates that precise king defense can survive and win against an unsound double check. }
+1. g3 $1 { Accurate defense parrying the threats! [%cal g2g3] } ( 1. h3 $14
+{ Less good pawn push. } 1... Ne4+ 2. Kh2 Qxd6+ 3. Qxd6 Nxd6
+{ White's advantage is reduced. } ) ( 1. d7 $4
+{ A fatal blunder walking into smothered mate! } 1... Nh3+ 2. Kh1 Qg1+ 3. Rxg1
+Nf2# { Smothered checkmate! } ) ( 1. Rxf2 $4 { Blunder losing back rank. } 1...
+Rc1+ { Black wins (-+). } ) 1... Nh3+ { Delivering double check. [%cal f2h3] }
+( 1... Ne4+ { Alternative discovered check. } 2. Kh1 Nf6 3. Kg2
+{ White is winning (+-). } ) 2. Kg2
+{ White king steps safely aside and White wins (+-).
 
-Takeaway: A double check does not automatically win. Always verify whether the defending king can safely step to an unattacked square. [%cal g1g2] } 1-0
+Takeaway: A double check does not automatically win. Always verify whether the defending king can safely step to an unattacked square. [%cal g1g2] }
+1-0
+
+
 
 [Event "Double Check - Example 10"]
 [Site "London"]
@@ -190,7 +315,16 @@ Takeaway: A double check does not automatically win. Always verify whether the d
 
 Double-check mating motif.
 
-A queen sacrifice onto g2 decoys the white king into a lethal double check from both knight and bishop. [%csl Gg2,Gb7,Ge5][%cal f3g2,b7g2,e5f3] } 1... Qg2+ $3 { Brilliant decoy sacrifice onto the firing line of the b7 bishop! [%csl Rg2][%cal f3g2] } 2. Kxg2 { Forced capture. [%cal g1g2] } 2... Nf4+ { Double check! Knight on f4 and bishop on b7. [%csl Rf4,Rb7][%cal f4g2,b7g2] } 3. Kg1 { The king must retreat. [%cal g2g1] } 3... Nh3# { Checkmate!
+A queen sacrifice onto g2 decoys the white king into a lethal double check from both knight and bishop. [%csl Gg2,Gb7,Ge5][%cal f3g2,b7g2,e5f3] }
+1... Qg2+ $3
+{ Brilliant decoy sacrifice onto the firing line of the b7 bishop! [%csl Rg2][%cal f3g2] }
+2. Kxg2 { Forced capture. [%cal g1g2] } 2... Nf4+
+{ Double check! Knight on f4 and bishop on b7. [%csl Rf4,Rb7][%cal f4g2,b7g2] }
+3. Kg1 { The king must retreat. [%cal g2g1] } 3... Nh3#
+{ Checkmate!
 
-Takeaway: Decoying the enemy king with a queen sacrifice onto g2 sets up an unstoppable double check and mate on h3. [%csl Rh3][%cal f4h3] } 0-1
+Takeaway: Decoying the enemy king with a queen sacrifice onto g2 sets up an unstoppable double check and mate on h3. [%csl Rh3][%cal f4h3] }
+0-1
+
+
 

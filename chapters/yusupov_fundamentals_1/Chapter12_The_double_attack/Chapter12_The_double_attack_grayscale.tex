@@ -1,0 +1,473 @@
+\documentclass[12pt,twoside]{article}
+\usepackage[a4paper, margin=2.0cm]{geometry}
+\usepackage{fontspec}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+\usepackage{tocloft}
+\usepackage{chess_macros}
+
+\raggedright
+\pagestyle{plain}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\flushbottom
+
+\begin{document}
+
+\begin{titlepage}
+    \centering
+    \vspace*{8cm}
+    {\Huge \textbf{Chapter 12: The Double Attack}\par}
+    \vspace{1.5cm}
+    {\Large Garry Markus\par}
+    \vfill
+\end{titlepage}
+
+\clearpage
+\pagenumbering{roman}
+\tableofcontents
+\clearpage
+
+\pagenumbering{arabic}
+\setcounter{page}{1}
+
+\section*{Chapter 12: The Double Attack}
+\addcontentsline{toc}{section}{The Double Attack}
+
+A \textbf{double attack} occurs when a single move creates simultaneous threats against two or more enemy targets. Because a player can normally parry only one threat per turn, a double attack is one of the most lethal and decisive weapons in chess tactics.
+
+The term encompasses forks by knights or pawns, simultaneous threats against unprotected pieces by queens, rooks, or bishops, skewers along ranks, files, or diagonals, and moves that simultaneously deliver check while targeting an undefended unit.
+
+\subsection*{Three Consecutive Double Attacks}
+\addcontentsline{toc}{subsection}{Three Consecutive Double Attacks}
+
+Combinations often string together several double attacks in succession, compelling the defense along an inescapable path to ruin.
+
+\noindent
+\begin{minipage}[t]{0.45\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{0.76\linewidth}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{2pt}
+    \includegraphics[width=\linewidth]{build/diagrams_grayscale/12-1.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{Diagram 12-1}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.5\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{Example 1: Petrosian -- Simagin, 1956}\\
+  \textit{White to move wins: \evalww}\\[0.15cm]
+  White begins a stunning combination featuring three consecutive double attacks:\\
+  \textbf{1.~Qa8+!}\\
+  A double attack: checking the black king and simultaneously targeting the unprotected rook on f7 along the 8th rank. (If 1...Ke7 2.~Qxa7+\evalww).\\
+  \textbf{1...Kg7 2.~Bxe5+!}\\
+  The second double attack! A bishop fork attacking the king on g7 and the queen on d6.\\
+  \textbf{2...Qxe5 3.~Qh8+!} (Diagram 12-2)
+\end{minipage}
+
+\vspace{0.3cm}
+\noindent
+\begin{minipage}[t]{0.45\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{0.76\linewidth}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{2pt}
+    \includegraphics[width=\linewidth]{build/diagrams_grayscale/12-2.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{Diagram 12-2}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.5\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{Example 1 (concluded)}\\
+  \textit{The Decisive Fork: \evalww}\\[0.15cm]
+  \textbf{3.~Qh8+!}\\
+  A deadly queen skewer! The queen attacks the king while piercing through to the square behind it, compelling Black's king to step into a royal fork.\\
+  \textbf{3...Kxh8 4.~Nxf7+!}\\
+  The third and final double attack! The knight delivers a royal fork against the king on h8 and queen on e5.\\
+  \textbf{4...Kg7 5.~Nxe5\evalww}\\
+  White emerges a full knight ahead in a completely winning endgame.
+\end{minipage}
+
+\clearpage
+\subsection*{Geometric Attacks Against the Queen}
+\addcontentsline{toc}{subsection}{Geometric Attacks Against the Queen}
+
+Because of the queen's vast power, it is also vulnerable to geometric double attacks and skewers by lesser pieces whenever it lacks comfortable retreat squares.
+
+\noindent
+\begin{minipage}[t]{0.45\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{0.76\linewidth}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{2pt}
+    \includegraphics[width=\linewidth]{build/diagrams_grayscale/12-3.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{Diagram 12-3}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.5\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{Example 2: H. Rinck Study 1903}\\
+  \textit{White to move wins: \evalww}\\[0.15cm]
+  White hunts down the opposing queen with an array of geometric double attacks:\\
+  \textbf{1.~Ra8! Qa2}\\
+  If 1...Qxa8 2.~Bf3+ skewers king and queen; if 1...Qe6 2.~Ra6+\evalww; if 1...Qc4 2.~Rc8+\evalww.\\
+  \textbf{2.~Rxa4! Qg8}\\
+  If 2...Qxa4 3.~Be8+ again skewers king and queen!\\
+  \textbf{3.~Ra8 Qh7 4.~Bg6!!}\\
+  A stunning decoy double attack!\\
+  \textbf{4...Qxg6 5.~Ra6+!\evalww} and White wins the queen.
+\end{minipage}
+
+\vspace{0.3cm}
+\noindent
+\begin{minipage}[t]{0.45\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{0.76\linewidth}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{2pt}
+    \includegraphics[width=\linewidth]{build/diagrams_grayscale/12-4.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{Diagram 12-4}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.5\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{Example 3: King Double Attack}\\
+  \textit{White to move secures a draw: \evaleq}\\[0.15cm]
+  Even the king can execute a saving double attack in the endgame:\\
+  \textbf{1.~Kh3!}\\
+  White aims for stalemate defenses.\\
+  \textbf{1...g1=N+!}\\
+  If 1...g1=Q or 1...g1=R, White is immediately stalemated! 1...g1=B is also drawn.\\
+  \textbf{2.~Kg2 Ne2 3.~Kf1!\evaleq}\\
+  A double attack by the king against both minor pieces simultaneously! Black cannot protect both units, and a draw is reached.
+\end{minipage}
+
+\begin{quote}
+\textit{\textbf{Coach's Note:} Notice how in Example 2 every retreat of the queen fell victim to a fork or skewer. When coordinating pieces, pay special attention to lines of sight that align the enemy queen with another high-value target!}
+\end{quote}
+
+\clearpage
+\subsection*{Attack on the Castled King}
+\addcontentsline{toc}{subsection}{Attack on the Castled King}
+
+A double attack often arises naturally from attacking combinations against the castled king, particularly when pawn levers split the defender's coordination.
+
+\noindent
+\begin{minipage}[t]{0.45\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{0.76\linewidth}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{2pt}
+    \includegraphics[width=\linewidth]{build/diagrams_grayscale/12-5.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{Diagram 12-5}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.5\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{Example 4: Altenkirchen 1999}\\
+  \textit{White to move: \evalww}\\[0.15cm]
+  White initiates a combination to shatter the opponent's defensive barrier:\\
+  \textbf{1.~Bxh6! gxh6 2.~Qxh6 Ng6 3.~f4!} (Diagram 12-6)\\[0.15cm]
+  White prepares the lethal pawn fork f4-f5. Black cannot defend with 3...Rac8 due to 4.~f5! Bxg3 5.~fxe6 Qxe6 6.~Bxg6\evalww; while 3...Rae8 4.~f5! Bxg3 5.~fxg6 fxg6 6.~Qxg6+ Qg7 7.~Rxf6!\evalww{} also wins easily.
+\end{minipage}
+
+\vspace{0.3cm}
+\noindent
+\begin{minipage}[t]{0.45\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{0.76\linewidth}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{2pt}
+    \includegraphics[width=\linewidth]{build/diagrams_grayscale/12-6.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{Diagram 12-6}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.5\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{Example 4 (continued)}\\
+  \textit{Preparing the Pawn Fork}\\[0.15cm]
+  \textbf{3...Qc7 4.~Nge2!}\\
+  A precise defensive nuance: White prevents Black's counter-resource 4...Bf4 before executing the fork!\\
+  \textbf{4...Rfe8 5.~f5!} (Diagram 12-7)\\[0.15cm]
+  The pawn fork arrives on the board, attacking the bishop on e6 and the knight on g6 simultaneously.
+\end{minipage}
+
+\begin{quote}
+\textit{\textbf{Coach's Note:} Pawns are the most efficient forkers in chess! Because pawns cost only one point, a pawn fork against two enemy minor or major pieces is almost invariably decisive.}
+\end{quote}
+
+\clearpage
+\subsection*{Pawn Forks \& Knight Traps}
+\addcontentsline{toc}{subsection}{Pawn Forks \& Knight Traps}
+
+When an attacking piece cannot be parried without creating another target, the defending structure rapidly collapses.
+
+\noindent
+\begin{minipage}[t]{0.45\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{0.76\linewidth}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{2pt}
+    \includegraphics[width=\linewidth]{build/diagrams_grayscale/12-7.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{Diagram 12-7}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.5\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{Example 4 (concluded)}\\
+  \textit{Converting the Material Advantage: \evalww}\\[0.15cm]
+  \textbf{5...Bf8 6.~Qg5 Nh7 7.~Qd2 Nh4 8.~fxe6!\evalww}\\
+  White wins a full minor piece and maintains a devastating attack against Black's open king, quickly securing victory.
+\end{minipage}
+
+\vspace{0.3cm}
+\noindent
+\begin{minipage}[t]{0.45\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{0.76\linewidth}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{2pt}
+    \includegraphics[width=\linewidth]{build/diagrams_grayscale/12-8.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{Diagram 12-8}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.5\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{Example 5: L. Kubbel 1909}\\
+  \textit{White to move wins: \evalww}\\[0.15cm]
+  A double attack is particularly lethal when one of the targets is the king:\\
+  \textbf{1.~Kc1!}\\
+  The bishop cannot find a safe haven on the diagonal. (Not 1.~d7? Kc7 2.~Kc1 Ba2! 3.~Kb2 Bxb3\evaleq).\\
+  \textbf{1...Bd3}\\
+  If 1...Be4 2.~d7 Kc7 3.~Ne6+ Kxd7 4.~Nc5+\evalww; if 1...Bh7 2.~d7 Kc7 3.~Ne6+ Kxd7 4.~Nf8+\evalww.\\
+  \textbf{2.~d7 Kc7 3.~Ne6+ Kxd7 4.~Nc5+!\evalww}\\
+  The knight delivers a royal fork winning the bishop!
+\end{minipage}
+
+\begin{quote}
+\textit{\textbf{Coach's Note:} Notice the geometric beauty of Kubbel's study! No matter which square the bishop retreated to, White pushed 2.d7 and followed with a knight fork picking up the bishop.}
+\end{quote}
+
+\clearpage
+\subsection*{Tactical Counter-Tricks Against Double Attacks}
+\addcontentsline{toc}{subsection}{Tactical Counter-Tricks Against Double Attacks}
+
+Double attacks are formidable, but they do not always win by default! Before committing to a double attack, you must ensure that your opponent does not possess an even stronger counter-attack or tactical defense.
+
+\noindent
+\begin{minipage}[t]{0.45\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{0.76\linewidth}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{2pt}
+    \includegraphics[width=\linewidth]{build/diagrams_grayscale/12-9.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{Diagram 12-9}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.5\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{Example 6: Bagirov -- Yusupov, 1975}\\
+  \textit{Tactical Counter-Strike: \evalbb}\\[0.15cm]
+  White plays the seemingly crushing double attack:\\
+  \textbf{1.~Qc2?}\\
+  Attacking the c7-bishop and threatening mate on h7. White should have played 1.~Bd3\evaleq.\\
+  \textbf{1...g6!}\\
+  Parrying the mate threat. White cannot safely take the piece:\\
+  \textbf{2.~Qxc7? Rc8! 3.~Qxa7 Rc1+!\evalbb}\\
+  Black exploits the weak back rank and wins decisive material!
+\end{minipage}
+
+\begin{quote}
+\textit{\textbf{Coach's Note:} To protect yourself against double attacks, avoid leaving pieces undefended! Undefended pieces are the primary lightning rods for tactical strikes. Always look for potential targets in your opponent's camp, and defend your own loose units!}
+\end{quote}
+
+\clearpage
+\section*{Book Exercises}
+\addcontentsline{toc}{section}{Book Exercises}
+
+\noindent
+\exblock{build/diagrams_grayscale/ex12-1.png}{Ex. 12-1}{\(\star\)}{\(\blacksquare\)}
+\hfill
+\exblock{build/diagrams_grayscale/ex12-2.png}{Ex. 12-2}{\(\star\)}{\(\blacksquare\)}
+\par\vspace{0.5cm}\noindent
+\exblock{build/diagrams_grayscale/ex12-3.png}{Ex. 12-3}{\(\star\)}{\(\blacksquare\)}
+\hfill
+\exblock{build/diagrams_grayscale/ex12-4.png}{Ex. 12-4}{\(\star\)}{\(\square\)}
+\par\vspace{0.5cm}\noindent
+\exblock{build/diagrams_grayscale/ex12-5.png}{Ex. 12-5}{\(\star\)}{\(\blacksquare\)}
+\hfill
+\exblock{build/diagrams_grayscale/ex12-6.png}{Ex. 12-6}{\(\star\star\)}{\(\square\)}
+\vspace*{\fill}
+\clearpage
+\noindent
+\exblock{build/diagrams_grayscale/ex12-7.png}{Ex. 12-7}{\(\star\)}{\(\square\)}
+\hfill
+\exblock{build/diagrams_grayscale/ex12-8.png}{Ex. 12-8}{\(\star\star\)}{\(\square\)}
+\par\vspace{0.5cm}\noindent
+\exblock{build/diagrams_grayscale/ex12-9.png}{Ex. 12-9}{\(\star\star\)}{\(\square\)}
+\hfill
+\exblock{build/diagrams_grayscale/ex12-10.png}{Ex. 12-10}{\(\star\star\)}{\(\square\)}
+\par\vspace{0.5cm}\noindent
+\exblock{build/diagrams_grayscale/ex12-11.png}{Ex. 12-11}{\(\star\star\)}{\(\square\)}
+\hfill
+\exblock{build/diagrams_grayscale/ex12-12.png}{Ex. 12-12}{\(\star\)}{\(\square\)}
+
+\clearpage
+\section*{Lichess Exercises}
+\addcontentsline{toc}{section}{Lichess Exercises}
+
+\noindent
+\exblockB{build/diagrams_grayscale/lic-1.png}{Ex. L-1}{\(\star\)}{\(\square\)}
+\hfill
+\exblockB{build/diagrams_grayscale/lic-2.png}{Ex. L-2}{\(\star\)}{\(\blacksquare\)}
+\par\vspace{0.5cm}\noindent
+\exblockB{build/diagrams_grayscale/lic-3.png}{Ex. L-3}{\(\star\)}{\(\square\)}
+\hfill
+\exblockB{build/diagrams_grayscale/lic-4.png}{Ex. L-4}{\(\star\)}{\(\square\)}
+\par\vspace{0.5cm}\noindent
+\exblockB{build/diagrams_grayscale/lic-5.png}{Ex. L-5}{\(\star\)}{\(\square\)}
+\hfill
+\exblockB{build/diagrams_grayscale/lic-6.png}{Ex. L-6}{\(\star\)}{\(\square\)}
+\vspace*{\fill}
+\clearpage
+\noindent
+\exblockB{build/diagrams_grayscale/lic-7.png}{Ex. L-7}{\(\star\star\)}{\(\blacksquare\)}
+\hfill
+\exblockB{build/diagrams_grayscale/lic-8.png}{Ex. L-8}{\(\star\star\)}{\(\square\)}
+\par\vspace{0.5cm}\noindent
+\exblockB{build/diagrams_grayscale/lic-9.png}{Ex. L-9}{\(\star\star\)}{\(\square\)}
+\hfill
+\exblockB{build/diagrams_grayscale/lic-10.png}{Ex. L-10}{\(\star\star\)}{\(\blacksquare\)}
+\par\vspace{0.5cm}\noindent
+\exblockB{build/diagrams_grayscale/lic-11.png}{Ex. L-11}{\(\star\star\)}{\(\square\)}
+\hfill
+\exblockB{build/diagrams_grayscale/lic-12.png}{Ex. L-12}{\(\star\star\)}{\(\square\)}
+\vspace*{\fill}
+\clearpage
+\noindent
+\exblockB{build/diagrams_grayscale/lic-13.png}{Ex. L-13}{\(\star\star\star\)}{\(\square\)}
+\hfill
+\exblockB{build/diagrams_grayscale/lic-14.png}{Ex. L-14}{\(\star\star\star\)}{\(\blacksquare\)}
+\par\vspace{0.5cm}\noindent
+\exblockB{build/diagrams_grayscale/lic-15.png}{Ex. L-15}{\(\star\star\star\)}{\(\blacksquare\)}
+\hfill
+\exblockB{build/diagrams_grayscale/lic-16.png}{Ex. L-16}{\(\star\star\star\)}{\(\blacksquare\)}
+\par\vspace{0.5cm}\noindent
+\exblockB{build/diagrams_grayscale/lic-17.png}{Ex. L-17}{\(\star\star\star\)}{\(\square\)}
+\hfill
+\exblockB{build/diagrams_grayscale/lic-18.png}{Ex. L-18}{\(\star\star\star\)}{\(\square\)}
+\vspace*{\fill}
+\clearpage
+\noindent
+\exblockB{build/diagrams_grayscale/lic-19.png}{Ex. L-19}{\(\star\star\star\)}{\(\square\)}
+\hfill
+\exblockB{build/diagrams_grayscale/lic-20.png}{Ex. L-20}{\(\star\star\star\)}{\(\blacksquare\)}
+\par\vspace{0.5cm}\noindent
+\exblockB{build/diagrams_grayscale/lic-21.png}{Ex. L-21}{\(\star\star\star\)}{\(\blacksquare\)}
+\hfill
+\exblockB{build/diagrams_grayscale/lic-22.png}{Ex. L-22}{\(\star\star\star\)}{\(\blacksquare\)}
+\par\vspace{0.5cm}\noindent
+\exblockB{build/diagrams_grayscale/lic-23.png}{Ex. L-23}{\(\star\star\star\)}{\(\blacksquare\)}
+\hfill
+\exblockB{build/diagrams_grayscale/lic-24.png}{Ex. L-24}{\(\star\star\star\)}{\(\blacksquare\)}
+
+\clearpage
+\section*{Solutions}
+\addcontentsline{toc}{section}{Solutions}
+
+\subsection*{Book Exercises}
+\begin{description}[leftmargin=1.5em, labelindent=0pt, itemindent=-1.5em]
+  \item[Ex. 12-1:] \textit{A.Chernin -- I.Stohl, Hungarian Team Ch 1997:} \textbf{1...Qb8!\evalbb} (1 point). A double attack on the bishop on e8 and the queen on d4. (1 point total).
+
+  \item[Ex. 12-2:] \textit{E.Hansen -- A.Nimzowitsch, Copenhagen 1928:} \textbf{1...f5+! 2.~exf6+ Nxf6+!\evalbb} (1 point). Royal fork! The knight forks king and rook, winning decisive material. (1 point total).
+
+  \item[Ex. 12-3:] \textit{M.Gurevich -- A.Yusupov, Moscow 1988:} \textbf{1...Qxh3+! 2.~Kf3} (if 2.~Kxh3 Nxf2+\evalbb{} forks king and queen) \textbf{2...Qf5+ 3.~Ke3 Nxc3 4.~bxc3 Qe6+\evalbb} (1 point). Winning a crucial pawn and keeping dynamic threats. (1 point total).
+
+  \item[Ex. 12-4:] \textit{M.Wahls -- E.Rozentalis, Bundesliga 1992:} \textbf{1.~Qc1!\evalww} (1 point). Double attack targeting both the rook on a3 and the rook on f4! Black loses a full rook. (1 point total).
+
+  \item[Ex. 12-5:] \textit{J.Pinter -- H.Hurme, Helsinki 1983:} \textbf{1...d3! 2.~Bxd3 e4!\evalbb} (1 point). The pawn fork wins a minor piece! If 3.~Bxf6 exd3\evalbb. (1 point total).
+
+  \item[Ex. 12-6:] \textit{B.Jansson -- K.Pytel, Stockholm 1975:} \textbf{1.~Qd4!\evalww} (2 points). A devastating triple attack on g7, g4, and c5! Black resigned in view of 1...Qxd4 2.~Ne7+ Kh8 3.~Rxf8\#, and 1...Rxf5 2.~Qxc5 Rxf1+ 3.~Kg2 Rf2+ 4.~Kg1\evalww. 1.~Qxd5+?? would blunder away the queen to 1...Qxd5+. (2 points total).
+
+  \item[Ex. 12-7:] \textit{G.Szamoskozi -- K.Nagyroczei, Budapest 2001:} \textbf{1.~Nf6+! Nxf6} (1...Bxf6 drops the queen to 2.~Bxc7) \textbf{2.~Bxe5!\evalww} (1 point). White forks the queen on c7 and rook on b8. After 2...d6 3.~Bxf6 White wins a piece. (1 point total).
+
+  \item[Ex. 12-8:] \textit{M.Chigorin -- D.Janowski, Paris 1900:} \textbf{1.~Qc5!\evalww} (2 points). A lethal double attack, threatening both the f5-bishop and mate on f8 via 2.~Qf8\#! (For 1.~Qb4 or 1.~Qa3 you get 1 point). (2 points total).
+
+  \item[Ex. 12-9:] \textit{T.Paehtz -- Fernandez, Albena 1989:} \textbf{1.~Qa2!!\evalww} (2 points). Defends against 1...Rcc1 and pins the black pieces against the g8-king along the diagonal! Black loses a rook after 1...Rxa2 2.~Bxc4+\evalww. (For 1.~Qd2 you get 1 point). (2 points total).
+
+  \item[Ex. 12-10:] \textit{Y.Seirawan -- B.Kogan, Philadelphia 1986:} \textbf{1.~Bxe6+! Bxe6 2.~Qf8+! Kxf8 3.~Nxe6+ Ke7 4.~Nxc7 Kd6 5.~Ne8+ Ke7 6.~Nxg7\evalww} (2 points). The classic queen sacrifice leading into a winning royal fork! (2 points total).
+
+  \item[Ex. 12-11:] \textit{Theoretical combination:} \textbf{1.~Bxf6! Bxf6 2.~Qe4!\evalww} (2 points). Double attack threatening mate on h7 and simultaneously attacking the unprotected rook on a8! (For 2.~Bxh7+ you get 1 point). (2 points total).
+
+  \item[Ex. 12-12:] \textit{T.Petrosian -- B.Spassky, Moscow 1966:} \textbf{1.~Qh8+!\evalww} (1 point). Black resigned in view of 1...Kxh8 2.~Nxf7+ Kg7 3.~Nxg5\evalww, emerging a full piece ahead! (1 point total).
+\end{description}
+
+\textit{\textbf{Scoring:} Maximum number of points is \textbf{17}: 15 points and above $\rightarrow$ \textbf{Excellent}; 13 points and above $\rightarrow$ \textbf{Good}; 10 points $\rightarrow$ \textbf{Pass mark}.}
+
+\vspace{0.4cm}
+\subsection*{Lichess Exercises}
+\begin{description}[leftmargin=1.5em, labelindent=0pt, itemindent=-1.5em]
+  \item[Ex. L-1:] \textbf{27.~Nd5+} \textbf{Kb8} \textbf{28.~Nxf6}
+  \item[Ex. L-2:] \textbf{34...Nd3+} \textbf{35.~Ka1} \textbf{Nxf4}
+  \item[Ex. L-3:] \textbf{24.~Bxf5+} \textbf{g6} \textbf{25.~Bxe6}
+  \item[Ex. L-4:] \textbf{35.~Nxf7+} \textbf{Kg7} \textbf{36.~Nxd8}
+  \item[Ex. L-5:] \textbf{35.~Rf7+} \textbf{Bg7} \textbf{36.~Rxe7}
+  \item[Ex. L-6:] \textbf{30.~Be2} \textbf{Ng3+} \textbf{31.~fxg3}
+  \item[Ex. L-7:] \textbf{41...Nf1+} \textbf{42.~Kg2} \textbf{Nxd2}
+  \item[Ex. L-8:] \textbf{24.~Qxe6+} \textbf{Ne7} \textbf{25.~Qf7\#}
+  \item[Ex. L-9:] \textbf{19.~Nxe6+} \textbf{Kg8} \textbf{20.~Nxc7}
+  \item[Ex. L-10:] \textbf{33...Ne5} \textbf{34.~Rxe4} \textbf{Nf3+} \textbf{35.~Kf2} \textbf{Nxd2}
+  \item[Ex. L-11:] \textbf{43.~Rc7+} \textbf{Kxc7} \textbf{44.~Nxe6+} \textbf{Kb6} \textbf{45.~Nxf8}
+  \item[Ex. L-12:] \textbf{39.~Qe6+} \textbf{Kh8} \textbf{40.~Qxe7}
+  \item[Ex. L-13:] \textbf{22.~Rxd7} \textbf{Qxd7} \textbf{23.~Bxe6+} \textbf{Kh8} \textbf{24.~Bxd7}
+  \item[Ex. L-14:] \textbf{18...Rxe1+} \textbf{19.~Rxe1} \textbf{Qa5} \textbf{20.~Re2} \textbf{Qxa7}
+  \item[Ex. L-15:] \textbf{23...Qxf2} \textbf{24.~Qxf2} \textbf{Ng4+} \textbf{25.~Kg1} \textbf{Nxf2}
+  \item[Ex. L-16:] \textbf{35...Kb8} \textbf{36.~Rxf3} \textbf{gxf3+} \textbf{37.~Kxh3} \textbf{fxe2}
+  \item[Ex. L-17:] \textbf{24.~Qxg6+} \textbf{Ng7} \textbf{25.~Rh8+} \textbf{Kxh8} \textbf{26.~Qh7\#}
+  \item[Ex. L-18:] \textbf{26.~Qg5} \textbf{Qxg2+} \textbf{27.~Qxg2} \textbf{Rxg2} \textbf{28.~Kxg2}
+  \item[Ex. L-19:] \textbf{37.~Re7+} \textbf{Kg6} \textbf{38.~Qg8+} \textbf{Kh5} \textbf{39.~Qf7+} \textbf{Kg4} \textbf{40.~h3+} \textbf{Kxg3} \textbf{41.~Re3+} \textbf{Kh4} \textbf{42.~Qxa2}
+  \item[Ex. L-20:] \textbf{7...Kd8} \textbf{8.~Nd5} \textbf{Bb4+} \textbf{9.~Nxb4} \textbf{Qc3+} \textbf{10.~Qd2} \textbf{Qxa1+}
+  \item[Ex. L-21:] \textbf{46...Nd6+} \textbf{47.~Kg6} \textbf{Nxc4} \textbf{48.~Kxh6} \textbf{Kd6} \textbf{49.~Kxg5} \textbf{Ke5}
+  \item[Ex. L-22:] \textbf{11...f4+} \textbf{12.~Kxe4} \textbf{Bf5+} \textbf{13.~Kf3} \textbf{Qh4}
+  \item[Ex. L-23:] \textbf{37...Qd2+} \textbf{38.~Kf3} \textbf{Bc6+} \textbf{39.~Kf4} \textbf{Qd4+}
+  \item[Ex. L-24:] \textbf{25...Ne3} \textbf{26.~Qc5} \textbf{Rxg2+} \textbf{27.~Kh1} \textbf{Rgg7} \textbf{28.~Bxd7} \textbf{Nxf1}
+\end{description}
+
+\end{document}

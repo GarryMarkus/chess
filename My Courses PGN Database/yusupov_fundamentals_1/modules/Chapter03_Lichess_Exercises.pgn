@@ -22,7 +22,10 @@ Black to move and win.
 Puzzle ID: 1MEEn
 Difficulty Rating: 675 (★)
 Themes: attackingF2F7 mate mateIn1 oneMove opening
-Objective: Find the forced tactical sequence! [%csl Gd4,Gf2,Re1][%cal Gd4f2] } 8... Qxf2# { Checkmate! The king has no escape. [%csl Gf2,Rf2][%cal Gd4f2] } *
+Objective: Find the forced tactical sequence! [%csl Gd4,Gf2,Re1][%cal Gd4f2] }
+8... Qxf2# { Checkmate! The king has no escape. [%csl Gf2,Rf2][%cal Gd4f2] } *
+
+
 
 [Event "Basic Opening Principles - Practice 02"]
 [Site "https://lichess.org/training/0C8Gx"]
@@ -48,7 +51,10 @@ White to move and win.
 Puzzle ID: 0C8Gx
 Difficulty Rating: 743 (★)
 Themes: attackingF2F7 mate mateIn1 oneMove opening
-Objective: Find the forced tactical sequence! [%csl Gf2,Gf7,Re8][%cal Gf2f7] } 16. Qxf7# { Checkmate! The king has no escape. [%csl Gf7,Rf7][%cal Gf2f7] } *
+Objective: Find the forced tactical sequence! [%csl Gf2,Gf7,Re8][%cal Gf2f7] }
+16. Qxf7# { Checkmate! The king has no escape. [%csl Gf7,Rf7][%cal Gf2f7] } *
+
+
 
 [Event "Basic Opening Principles - Practice 03"]
 [Site "https://lichess.org/training/04pCb"]
@@ -74,7 +80,10 @@ White to move and win.
 Puzzle ID: 04pCb
 Difficulty Rating: 779 (★)
 Themes: attackingF2F7 mate mateIn1 oneMove opening
-Objective: Find the forced tactical sequence! [%csl Gf3,Gf7,Re8][%cal Gf3f7] } 10. Qxf7# { Checkmate! The king has no escape. [%csl Gf7,Rf7][%cal Gf3f7] } *
+Objective: Find the forced tactical sequence! [%csl Gf3,Gf7,Re8][%cal Gf3f7] }
+10. Qxf7# { Checkmate! The king has no escape. [%csl Gf7,Rf7][%cal Gf3f7] } *
+
+
 
 [Event "Basic Opening Principles - Practice 04"]
 [Site "https://lichess.org/training/1AuJz"]
@@ -100,7 +109,10 @@ Black to move and win.
 Puzzle ID: 1AuJz
 Difficulty Rating: 823 (★)
 Themes: attackingF2F7 mate mateIn1 oneMove opening
-Objective: Find the forced tactical sequence! [%csl Gd4,Gf2,Re1][%cal Gd4f2] } 8... Qxf2# { Checkmate! The king has no escape. [%csl Gf2,Rf2][%cal Gd4f2] } *
+Objective: Find the forced tactical sequence! [%csl Gd4,Gf2,Re1][%cal Gd4f2] }
+8... Qxf2# { Checkmate! The king has no escape. [%csl Gf2,Rf2][%cal Gd4f2] } *
+
+
 
 [Event "Basic Opening Principles - Practice 05"]
 [Site "https://lichess.org/training/09KA8"]
@@ -126,7 +138,10 @@ White to move and win.
 Puzzle ID: 09KA8
 Difficulty Rating: 1064 (★)
 Themes: attackingF2F7 mate mateIn1 oneMove opening
-Objective: Find the forced tactical sequence! [%csl Gc4,Gf7,Re8][%cal Gc4f7] } 7. Bxf7# { Checkmate! The king has no escape. [%csl Gf7,Rf7][%cal Gc4f7] } *
+Objective: Find the forced tactical sequence! [%csl Gc4,Gf7,Re8][%cal Gc4f7] }
+7. Bxf7# { Checkmate! The king has no escape. [%csl Gf7,Rf7][%cal Gc4f7] } *
+
+
 
 [Event "Basic Opening Principles - Practice 06"]
 [Site "https://lichess.org/training/060cY"]
@@ -152,7 +167,12 @@ White to move and win.
 Puzzle ID: 060cY
 Difficulty Rating: 1084 (★)
 Themes: advantage discoveredAttack opening short
-Objective: Find the forced tactical sequence! [%csl Gf1,Gb5][%cal Gf1b5] } 12. Bb5+ { Forcing check! [%csl Gb5][%cal Gf1b5] } 12... Nxb5 { [%csl Gb5][%cal Gc7b5] } 13. Rxd1 { Winning material and securing a winning position. [%csl Gd1][%cal Gh1d1] } *
+Objective: Find the forced tactical sequence! [%csl Gf1,Gb5][%cal Gf1b5] }
+12. Bb5+ { Forcing check! [%csl Gb5][%cal Gf1b5] } 12... Nxb5
+{ [%csl Gb5][%cal Gc7b5] } 13. Rxd1
+{ Winning material and securing a winning position. [%csl Gd1][%cal Gh1d1] } *
+
+
 
 [Event "Basic Opening Principles - Practice 07"]
 [Site "https://lichess.org/training/09wG4"]
@@ -178,7 +198,10 @@ White to move and win.
 Puzzle ID: 09wG4
 Difficulty Rating: 1186 (★★)
 Themes: mate mateIn1 oneMove opening pin
-Objective: Find the forced tactical sequence! [%csl Gb5,Ga7,Rc8][%cal Gb5a7] } 13. Na7# { Checkmate! The king has no escape. [%csl Ga7,Ra7][%cal Gb5a7] } *
+Objective: Find the forced tactical sequence! [%csl Gb5,Ga7,Rc8][%cal Gb5a7] }
+13. Na7# { Checkmate! The king has no escape. [%csl Ga7,Ra7][%cal Gb5a7] } *
+
+
 
 [Event "Basic Opening Principles - Practice 08"]
 [Site "https://lichess.org/training/0BPaT"]
@@ -204,7 +227,12 @@ Black to move and win.
 Puzzle ID: 0BPaT
 Difficulty Rating: 1208 (★★)
 Themes: advantage discoveredAttack master opening pin short
-Objective: Find the forced tactical sequence! [%csl Gf5,Ge4][%cal Gf5e4] } 5... fxe4 { [%csl Ge4][%cal Gf5e4] } 6. Bxe4 { [%csl Ge4][%cal Gd3e4] } 6... Qxg5 { Winning material and securing a winning position. [%csl Gg5][%cal Ga5g5] } *
+Objective: Find the forced tactical sequence! [%csl Gf5,Ge4][%cal Gf5e4] }
+5... fxe4 { [%csl Ge4][%cal Gf5e4] } 6. Bxe4 { [%csl Ge4][%cal Gd3e4] } 6...
+Qxg5
+{ Winning material and securing a winning position. [%csl Gg5][%cal Ga5g5] } *
+
+
 
 [Event "Basic Opening Principles - Practice 09"]
 [Site "https://lichess.org/training/06cLN"]
@@ -230,7 +258,13 @@ White to move and win.
 Puzzle ID: 06cLN
 Difficulty Rating: 1343 (★★)
 Themes: crushing exposedKing fork long opening
-Objective: Find the forced tactical sequence! [%csl Ge1,Ge5,Rc5,Rh5][%cal Ge1e5,Re5c5,Re5h5] } 14. Rxe5 { [%csl Ge5][%cal Ge1e5] } 14... dxe5 { [%csl Ge5][%cal Gd6e5] } 15. Qxe5+ { Forcing check! [%csl Ge5][%cal Gh5e5] } 15... Qg7 { [%csl Gg7][%cal Gf8g7] } 16. Qxc5 { Winning material and securing a winning position. [%csl Gc5][%cal Ge5c5] } *
+Objective: Find the forced tactical sequence! [%csl Ge1,Ge5,Rc5,Rh5][%cal Ge1e5,Re5c5,Re5h5] }
+14. Rxe5 { [%csl Ge5][%cal Ge1e5] } 14... dxe5 { [%csl Ge5][%cal Gd6e5] } 15.
+Qxe5+ { Forcing check! [%csl Ge5][%cal Gh5e5] } 15... Qg7
+{ [%csl Gg7][%cal Gf8g7] } 16. Qxc5
+{ Winning material and securing a winning position. [%csl Gc5][%cal Ge5c5] } *
+
+
 
 [Event "Basic Opening Principles - Practice 10"]
 [Site "https://lichess.org/training/0VJPE"]
@@ -256,7 +290,11 @@ White to move and win.
 Puzzle ID: 0VJPE
 Difficulty Rating: 1450 (★★)
 Themes: crushing opening short trappedPiece
-Objective: Find the forced tactical sequence! [%csl Gc3,Ga4][%cal Gc3a4] } 8. Na4 { [%csl Ga4][%cal Gc3a4] } 8... Qxa1 { [%csl Ga1][%cal Gb2a1] } 9. Qxa1 { Winning material and securing a winning position. [%csl Ga1][%cal Gd1a1] } *
+Objective: Find the forced tactical sequence! [%csl Gc3,Ga4][%cal Gc3a4] }
+8. Na4 { [%csl Ga4][%cal Gc3a4] } 8... Qxa1 { [%csl Ga1][%cal Gb2a1] } 9. Qxa1
+{ Winning material and securing a winning position. [%csl Ga1][%cal Gd1a1] } *
+
+
 
 [Event "Basic Opening Principles - Practice 11"]
 [Site "https://lichess.org/training/0XN8l"]
@@ -282,7 +320,12 @@ White to move and win.
 Puzzle ID: 0XN8l
 Difficulty Rating: 1674 (★★)
 Themes: attraction crushing kingsideAttack opening sacrifice short
-Objective: Find the forced tactical sequence! [%csl Gd3,Gh7][%cal Gd3h7] } 11. Bxh7+ { Forcing check! [%csl Gh7][%cal Gd3h7] } 11... Kxh7 { [%csl Gh7][%cal Gg8h7] } 12. Ng5+ { Decisive check winning overwhelming material! [%csl Gg5][%cal Gf3g5] } *
+Objective: Find the forced tactical sequence! [%csl Gd3,Gh7][%cal Gd3h7] }
+11. Bxh7+ { Forcing check! [%csl Gh7][%cal Gd3h7] } 11... Kxh7
+{ [%csl Gh7][%cal Gg8h7] } 12. Ng5+
+{ Decisive check winning overwhelming material! [%csl Gg5][%cal Gf3g5] } *
+
+
 
 [Event "Basic Opening Principles - Practice 12"]
 [Site "https://lichess.org/training/0Xfif"]
@@ -308,7 +351,13 @@ Black to move and win.
 Puzzle ID: 0Xfif
 Difficulty Rating: 1692 (★★)
 Themes: advantage exposedKing fork long opening
-Objective: Find the forced tactical sequence! [%csl Gf8,Ga3][%cal Gf8a3] } 6... Bxa3 { [%csl Ga3][%cal Gf8a3] } 7. Nxa3 { [%csl Ga3][%cal Gb1a3] } 7... Qa5+ { Forcing check! [%csl Ga5][%cal Gd8a5] } 8. Qd2 { [%csl Gd2][%cal Gd1d2] } 8... Qxa3 { Winning material and securing a winning position. [%csl Ga3][%cal Ga5a3] } *
+Objective: Find the forced tactical sequence! [%csl Gf8,Ga3][%cal Gf8a3] }
+6... Bxa3 { [%csl Ga3][%cal Gf8a3] } 7. Nxa3 { [%csl Ga3][%cal Gb1a3] } 7...
+Qa5+ { Forcing check! [%csl Ga5][%cal Gd8a5] } 8. Qd2
+{ [%csl Gd2][%cal Gd1d2] } 8... Qxa3
+{ Winning material and securing a winning position. [%csl Ga3][%cal Ga5a3] } *
+
+
 
 [Event "Basic Opening Principles - Practice 13"]
 [Site "https://lichess.org/training/0YH7Q"]
@@ -334,7 +383,13 @@ Black to move and win.
 Puzzle ID: 0YH7Q
 Difficulty Rating: 1761 (★★★)
 Themes: attraction crushing kingsideAttack long opening sacrifice
-Objective: Find the forced tactical sequence! [%csl Ge5,Gh2][%cal Ge5h2] } 12... Bxh2+ { Forcing check! [%csl Gh2][%cal Ge5h2] } 13. Kxh2 { [%csl Gh2][%cal Gg1h2] } 13... Qh4+ { Forcing check! [%csl Gh4][%cal Gb4h4] } 14. Kg1 { [%csl Gg1][%cal Gh2g1] } 14... Ng4 { Winning material and securing a winning position. [%csl Gg4][%cal Gf6g4] } *
+Objective: Find the forced tactical sequence! [%csl Ge5,Gh2][%cal Ge5h2] }
+12... Bxh2+ { Forcing check! [%csl Gh2][%cal Ge5h2] } 13. Kxh2
+{ [%csl Gh2][%cal Gg1h2] } 13... Qh4+ { Forcing check! [%csl Gh4][%cal Gb4h4] }
+14. Kg1 { [%csl Gg1][%cal Gh2g1] } 14... Ng4
+{ Winning material and securing a winning position. [%csl Gg4][%cal Gf6g4] } *
+
+
 
 [Event "Basic Opening Principles - Practice 14"]
 [Site "https://lichess.org/training/05USr"]
@@ -360,7 +415,12 @@ Black to move and win.
 Puzzle ID: 05USr
 Difficulty Rating: 1805 (★★★)
 Themes: advantage attraction kingsideAttack opening sacrifice short
-Objective: Find the forced tactical sequence! [%csl Gd6,Gh2][%cal Gd6h2] } 11... Bxh2+ { Forcing check! [%csl Gh2][%cal Gd6h2] } 12. Kxh2 { [%csl Gh2][%cal Gg1h2] } 12... Ng4+ { Decisive check winning overwhelming material! [%csl Gg4][%cal Gf6g4] } *
+Objective: Find the forced tactical sequence! [%csl Gd6,Gh2][%cal Gd6h2] }
+11... Bxh2+ { Forcing check! [%csl Gh2][%cal Gd6h2] } 12. Kxh2
+{ [%csl Gh2][%cal Gg1h2] } 12... Ng4+
+{ Decisive check winning overwhelming material! [%csl Gg4][%cal Gf6g4] } *
+
+
 
 [Event "Basic Opening Principles - Practice 15"]
 [Site "https://lichess.org/training/0aeR1"]
@@ -386,7 +446,15 @@ White to move and win.
 Puzzle ID: 0aeR1
 Difficulty Rating: 1942 (★★★)
 Themes: advantage fork opening pin veryLong
-Objective: Find the forced tactical sequence! [%csl Gd1,Gh5,Rh2,Re5][%cal Gd1h5,Rh5h2,Rh5e5] } 7. Qh5+ { Forcing check! [%csl Gh5][%cal Gd1h5] } 7... g6 { [%csl Gg6][%cal Gg7g6] } 8. Qxe5+ { Forcing check! [%csl Ge5][%cal Gh5e5] } 8... Qe7 { [%csl Ge7][%cal Gd8e7] } 9. Qxh8 { [%csl Gh8][%cal Ge5h8] } 9... Qxe4+ { Forcing check! [%csl Ge4][%cal Ge7e4] } 10. Kf1 { [%csl Gf1][%cal Ge1f1] } 10... Nxc2 { [%csl Gc2][%cal Gd4c2] } 11. Qxg8+ { Decisive check winning overwhelming material! [%csl Gg8][%cal Gh8g8] } *
+Objective: Find the forced tactical sequence! [%csl Gd1,Gh5,Rh2,Re5][%cal Gd1h5,Rh5h2,Rh5e5] }
+7. Qh5+ { Forcing check! [%csl Gh5][%cal Gd1h5] } 7... g6
+{ [%csl Gg6][%cal Gg7g6] } 8. Qxe5+ { Forcing check! [%csl Ge5][%cal Gh5e5] }
+8... Qe7 { [%csl Ge7][%cal Gd8e7] } 9. Qxh8 { [%csl Gh8][%cal Ge5h8] } 9...
+Qxe4+ { Forcing check! [%csl Ge4][%cal Ge7e4] } 10. Kf1
+{ [%csl Gf1][%cal Ge1f1] } 10... Nxc2 { [%csl Gc2][%cal Gd4c2] } 11. Qxg8+
+{ Decisive check winning overwhelming material! [%csl Gg8][%cal Gh8g8] } *
+
+
 
 [Event "Basic Opening Principles - Practice 16"]
 [Site "https://lichess.org/training/0PG0S"]
@@ -412,7 +480,13 @@ White to move and win.
 Puzzle ID: 0PG0S
 Difficulty Rating: 2013 (★★★)
 Themes: crushing fork interference long opening sacrifice
-Objective: Find the forced tactical sequence! [%csl Gd4,Gf5,Re7,Rg7][%cal Gd4f5,Rf5e7,Rf5g7] } 11. Nf5+ { Forcing check! [%csl Gf5][%cal Gd4f5] } 11... exf5 { [%csl Gf5][%cal Ge6f5] } 12. Qe5+ { Forcing check! [%csl Ge5][%cal Gg7e5] } 12... Kf8 { [%csl Gf8][%cal Ge7f8] } 13. Qxh8+ { Decisive check winning overwhelming material! [%csl Gh8][%cal Ge5h8] } *
+Objective: Find the forced tactical sequence! [%csl Gd4,Gf5,Re7,Rg7][%cal Gd4f5,Rf5e7,Rf5g7] }
+11. Nf5+ { Forcing check! [%csl Gf5][%cal Gd4f5] } 11... exf5
+{ [%csl Gf5][%cal Ge6f5] } 12. Qe5+ { Forcing check! [%csl Ge5][%cal Gg7e5] }
+12... Kf8 { [%csl Gf8][%cal Ge7f8] } 13. Qxh8+
+{ Decisive check winning overwhelming material! [%csl Gh8][%cal Ge5h8] } *
+
+
 
 [Event "Basic Opening Principles - Practice 17"]
 [Site "https://lichess.org/training/08rJ8"]
@@ -438,7 +512,13 @@ Black to move and win.
 Puzzle ID: 08rJ8
 Difficulty Rating: 2147 (★★★)
 Themes: advantage defensiveMove long opening trappedPiece
-Objective: Find the forced tactical sequence! [%csl Ge7,Gf6][%cal Ge7f6] } 12... Bf6 { [%csl Gf6][%cal Ge7f6] } 13. Bb5+ { Forcing check! [%csl Gb5][%cal Ge2b5] } 13... Ke7 { [%csl Ge7][%cal Ge8e7] } 14. Qxf6+ { Forcing check! [%csl Gf6][%cal Gg7f6] } 14... Kxf6 { Winning material and securing a winning position. [%csl Gf6][%cal Ge7f6] } *
+Objective: Find the forced tactical sequence! [%csl Ge7,Gf6][%cal Ge7f6] }
+12... Bf6 { [%csl Gf6][%cal Ge7f6] } 13. Bb5+
+{ Forcing check! [%csl Gb5][%cal Ge2b5] } 13... Ke7 { [%csl Ge7][%cal Ge8e7] }
+14. Qxf6+ { Forcing check! [%csl Gf6][%cal Gg7f6] } 14... Kxf6
+{ Winning material and securing a winning position. [%csl Gf6][%cal Ge7f6] } *
+
+
 
 [Event "Basic Opening Principles - Practice 18"]
 [Site "https://lichess.org/training/01P1X"]
@@ -464,7 +544,13 @@ Black to move and win.
 Puzzle ID: 01P1X
 Difficulty Rating: 2215 (★★★)
 Themes: advantage fork long opening sacrifice
-Objective: Find the forced tactical sequence! [%csl Gf6,Ge4,Rd2,Rf2][%cal Gf6e4,Re4d2,Re4f2] } 11... Nxe4 { [%csl Ge4][%cal Gf6e4] } 12. Nxe4 { [%csl Ge4][%cal Gc3e4] } 12... Nc2+ { Forcing check! [%csl Gc2][%cal Gb4c2] } 13. Qxc2 { [%csl Gc2][%cal Gd1c2] } 13... Qxc2 { Winning material and securing a winning position. [%csl Gc2][%cal Gc5c2] } *
+Objective: Find the forced tactical sequence! [%csl Gf6,Ge4,Rd2,Rf2][%cal Gf6e4,Re4d2,Re4f2] }
+11... Nxe4 { [%csl Ge4][%cal Gf6e4] } 12. Nxe4 { [%csl Ge4][%cal Gc3e4] } 12...
+Nc2+ { Forcing check! [%csl Gc2][%cal Gb4c2] } 13. Qxc2
+{ [%csl Gc2][%cal Gd1c2] } 13... Qxc2
+{ Winning material and securing a winning position. [%csl Gc2][%cal Gc5c2] } *
+
+
 
 [Event "Basic Opening Principles - Practice 19"]
 [Site "https://lichess.org/training/0NZEa"]
@@ -490,7 +576,13 @@ Black to move and win.
 Puzzle ID: 0NZEa
 Difficulty Rating: 2271 (★★★)
 Themes: attraction crushing kingsideAttack long opening sacrifice
-Objective: Find the forced tactical sequence! [%csl Gd6,Gh2][%cal Gd6h2] } 15... Bh2+ { Forcing check! [%csl Gh2][%cal Gd6h2] } 16. Kxh2 { [%csl Gh2][%cal Gg1h2] } 16... Qh4+ { Forcing check! [%csl Gh4][%cal Gg4h4] } 17. Kg1 { [%csl Gg1][%cal Gh2g1] } 17... Qxf2+ { Decisive check winning overwhelming material! [%csl Gf2][%cal Gh4f2] } *
+Objective: Find the forced tactical sequence! [%csl Gd6,Gh2][%cal Gd6h2] }
+15... Bh2+ { Forcing check! [%csl Gh2][%cal Gd6h2] } 16. Kxh2
+{ [%csl Gh2][%cal Gg1h2] } 16... Qh4+ { Forcing check! [%csl Gh4][%cal Gg4h4] }
+17. Kg1 { [%csl Gg1][%cal Gh2g1] } 17... Qxf2+
+{ Decisive check winning overwhelming material! [%csl Gf2][%cal Gh4f2] } *
+
+
 
 [Event "Basic Opening Principles - Practice 20"]
 [Site "https://lichess.org/training/01lBC"]
@@ -516,7 +608,14 @@ Black to move and win.
 Puzzle ID: 01lBC
 Difficulty Rating: 2400 (★★★)
 Themes: advantage deflection fork opening sacrifice veryLong
-Objective: Find the forced tactical sequence! [%csl Ge8,Gd8,Rc7,Rd7][%cal Ge8d8,Rd8c7,Rd8d7] } 7... Kd8 { [%csl Gd8][%cal Ge8d8] } 8. Nd5 { [%csl Gd5][%cal Gc7d5] } 8... Bb4+ { Forcing check! [%csl Gb4][%cal Gf8b4] } 9. Nxb4 { [%csl Gb4][%cal Gd5b4] } 9... Qc3+ { Forcing check! [%csl Gc3][%cal Gb2c3] } 10. Qd2 { [%csl Gd2][%cal Gd1d2] } 10... Qxa1+ { Decisive check winning overwhelming material! [%csl Ga1][%cal Gc3a1] } *
+Objective: Find the forced tactical sequence! [%csl Ge8,Gd8,Rc7,Rd7][%cal Ge8d8,Rd8c7,Rd8d7] }
+7... Kd8 { [%csl Gd8][%cal Ge8d8] } 8. Nd5 { [%csl Gd5][%cal Gc7d5] } 8... Bb4+
+{ Forcing check! [%csl Gb4][%cal Gf8b4] } 9. Nxb4 { [%csl Gb4][%cal Gd5b4] }
+9... Qc3+ { Forcing check! [%csl Gc3][%cal Gb2c3] } 10. Qd2
+{ [%csl Gd2][%cal Gd1d2] } 10... Qxa1+
+{ Decisive check winning overwhelming material! [%csl Ga1][%cal Gc3a1] } *
+
+
 
 [Event "Basic Opening Principles - Practice 21"]
 [Site "https://lichess.org/training/1ESFL"]
@@ -542,7 +641,11 @@ White to move and win.
 Puzzle ID: 1ESFL
 Difficulty Rating: 2554 (★★★)
 Themes: advantage opening pin sacrifice short
-Objective: Find the forced tactical sequence! [%csl Gf4,Gf5][%cal Gf4f5] } 8. f5 { [%csl Gf5][%cal Gf4f5] } 8... Bxc4 { [%csl Gc4][%cal Ge6c4] } 9. Qh5+ { Decisive check winning overwhelming material! [%csl Gh5][%cal Gd1h5] } *
+Objective: Find the forced tactical sequence! [%csl Gf4,Gf5][%cal Gf4f5] }
+8. f5 { [%csl Gf5][%cal Gf4f5] } 8... Bxc4 { [%csl Gc4][%cal Ge6c4] } 9. Qh5+
+{ Decisive check winning overwhelming material! [%csl Gh5][%cal Gd1h5] } *
+
+
 
 [Event "Basic Opening Principles - Practice 22"]
 [Site "https://lichess.org/training/04TFa"]
@@ -568,7 +671,14 @@ White to move and win.
 Puzzle ID: 04TFa
 Difficulty Rating: 2672 (★★★)
 Themes: advantage opening sacrifice veryLong
-Objective: Find the forced tactical sequence! [%csl Gf3,Gh3][%cal Gf3h3] } 8. Qxh3 { [%csl Gh3][%cal Gf3h3] } 8... Qxh1 { [%csl Gh1][%cal Gg2h1] } 9. Qc8+ { Forcing check! [%csl Gc8][%cal Gh3c8] } 9... Ke7 { [%csl Ge7][%cal Ge8e7] } 10. Kf1 { [%csl Gf1][%cal Ge1f1] } 10... Nbd7 { [%csl Gd7][%cal Gb8d7] } 11. Qxa8 { Winning material and securing a winning position. [%csl Ga8][%cal Gc8a8] } *
+Objective: Find the forced tactical sequence! [%csl Gf3,Gh3][%cal Gf3h3] }
+8. Qxh3 { [%csl Gh3][%cal Gf3h3] } 8... Qxh1 { [%csl Gh1][%cal Gg2h1] } 9. Qc8+
+{ Forcing check! [%csl Gc8][%cal Gh3c8] } 9... Ke7 { [%csl Ge7][%cal Ge8e7] }
+10. Kf1 { [%csl Gf1][%cal Ge1f1] } 10... Nbd7 { [%csl Gd7][%cal Gb8d7] } 11.
+Qxa8
+{ Winning material and securing a winning position. [%csl Ga8][%cal Gc8a8] } *
+
+
 
 [Event "Basic Opening Principles - Practice 23"]
 [Site "https://lichess.org/training/0axmS"]
@@ -594,7 +704,14 @@ White to move and win.
 Puzzle ID: 0axmS
 Difficulty Rating: 2673 (★★★)
 Themes: advantage defensiveMove fork opening sacrifice veryLong
-Objective: Find the forced tactical sequence! [%csl Gc2,Gc3,Rb4,Rd4][%cal Gc2c3,Rc3b4,Rc3d4] } 12. c3 { [%csl Gc3][%cal Gc2c3] } 12... Nf3+ { Forcing check! [%csl Gf3][%cal Gd4f3] } 13. Bxf3 { [%csl Gf3][%cal Ge2f3] } 13... Rxd1+ { Forcing check! [%csl Gd1][%cal Gd8d1] } 14. Rxd1 { [%csl Gd1][%cal Ga1d1] } 14... Qxb2 { [%csl Gb2][%cal Gb4b2] } 15. Nc5 { Winning material and securing a winning position. [%csl Gc5][%cal Ge4c5] } *
+Objective: Find the forced tactical sequence! [%csl Gc2,Gc3,Rb4,Rd4][%cal Gc2c3,Rc3b4,Rc3d4] }
+12. c3 { [%csl Gc3][%cal Gc2c3] } 12... Nf3+
+{ Forcing check! [%csl Gf3][%cal Gd4f3] } 13. Bxf3 { [%csl Gf3][%cal Ge2f3] }
+13... Rxd1+ { Forcing check! [%csl Gd1][%cal Gd8d1] } 14. Rxd1
+{ [%csl Gd1][%cal Ga1d1] } 14... Qxb2 { [%csl Gb2][%cal Gb4b2] } 15. Nc5
+{ Winning material and securing a winning position. [%csl Gc5][%cal Ge4c5] } *
+
+
 
 [Event "Basic Opening Principles - Practice 24"]
 [Site "https://lichess.org/training/1PMwO"]
@@ -620,5 +737,10 @@ White to move and win.
 Puzzle ID: 1PMwO
 Difficulty Rating: 2709 (★★★)
 Themes: advantage opening pin sacrifice short
-Objective: Find the forced tactical sequence! [%csl Ge5,Gf7][%cal Ge5f7] } 11. Nxf7 { [%csl Gf7][%cal Ge5f7] } 11... Rxf7 { [%csl Gf7][%cal Gf8f7] } 12. Qb3 { Winning material and securing a winning position. [%csl Gb3][%cal Gd1b3] } *
+Objective: Find the forced tactical sequence! [%csl Ge5,Gf7][%cal Ge5f7] }
+11. Nxf7 { [%csl Gf7][%cal Ge5f7] } 11... Rxf7 { [%csl Gf7][%cal Gf8f7] } 12.
+Qb3
+{ Winning material and securing a winning position. [%csl Gb3][%cal Gd1b3] } *
+
+
 

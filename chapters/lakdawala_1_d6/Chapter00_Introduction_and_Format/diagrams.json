@@ -1,250 +1,250 @@
 {
   "0-1": {
-    "title": "The Universal 1...d6 Starting Tabiya (after 3...c6)",
     "fen": "rnbqkb1r/pp2pppp/2pp1n2/8/3PP3/2N5/PPP2PPP/R1BQKBNR w KQkq - 0 4",
     "to_move": "White",
-    "source": "Theory Overview",
-    "caption": "The fluid starting position of the 1...d6 complex. Black prepares either 4...Bg4! or central counter-strikes."
+    "title": "The Universal 1...d6 Starting Tabiya (after 3...c6)",
+    "caption": "The fluid starting position of the 1...d6 complex. Black prepares either 4...Bg4! or central counter-strikes.",
+    "source": "Theory Overview"
   },
   "0-2": {
-    "title": "Vasiukov - Pribyl (after 12.Rab1)",
     "fen": "rn2k2r/pp1nbpp1/1qp1p2p/3pP3/3P1B2/2N2N2/PPP1QPPP/1R3RK1 b kq - 4 12",
     "to_move": "Black",
-    "source": "Model Game 1: Vasiukov - Pribyl",
-    "caption": "Black uncoils the thematic queen maneuver 12...Qa6!, offering a favorable queen exchange."
+    "title": "Vasiukov - Pribyl (after 12.Rab1)",
+    "caption": "Black uncoils the thematic queen maneuver 12...Qa6!, offering a favorable queen exchange.",
+    "source": "Model Game 1: Vasiukov - Pribyl"
   },
   "0-3": {
-    "title": "Vasiukov - Pribyl (after 16...Qa5)",
     "fen": "rn2k2r/pp1nbpp1/4p2p/qP1pP3/5B2/2N2N2/P1P2PPP/1R1Q1RK1 w kq - 1 17",
     "to_move": "White",
-    "source": "Model Game 1: Vasiukov - Pribyl",
-    "caption": "Critical moment: White must choose between calm consolidation and the wild sacrifice 17.Nxd5!."
+    "title": "Vasiukov - Pribyl (after 16...Qa5)",
+    "caption": "Critical moment: White must choose between calm consolidation and the wild sacrifice 17.Nxd5!.",
+    "source": "Model Game 1: Vasiukov - Pribyl"
   },
   "0-4": {
-    "title": "Vasiukov - Pribyl (after 35.Kg3)",
     "fen": "2n3k1/p5p1/1p5p/1Pnr4/1R5P/5PK1/6P1/R7 b - - 1 35",
     "to_move": "Black",
-    "source": "Model Game 1: Vasiukov - Pribyl",
-    "caption": "Black initiates the decisive knight regrouping 35...Nb7! targeting White's isolated b5 pawn."
+    "title": "Vasiukov - Pribyl (after 35.Kg3)",
+    "caption": "Black initiates the decisive knight regrouping 35...Nb7! targeting White's isolated b5 pawn.",
+    "source": "Model Game 1: Vasiukov - Pribyl"
   },
   "ex0-1": {
-    "title": "Exercise 0-1: Vasiukov - Pribyl (Move 12)",
     "fen": "rn2k2r/pp1nbpp1/1qp1p2p/3pP3/3P1B2/2N2N2/PPP1QPPP/1R3RK1 b kq - 4 12",
     "to_move": "Black",
-    "source": "Model Game 1: Vasiukov - Pribyl",
-    "caption": "Black to play. Find the strategic queen maneuver that neutralizes White's attacking potential."
+    "title": "Exercise 0-1: Vasiukov - Pribyl (Move 12)",
+    "caption": "Black to play. Find the strategic queen maneuver that neutralizes White's attacking potential.",
+    "source": "Model Game 1: Vasiukov - Pribyl"
   },
   "ex0-2": {
-    "title": "Exercise 0-2: Vasiukov - Pribyl (Move 17)",
     "fen": "2n3k1/p5p1/1p5p/1Pnr4/1R5P/5PK1/6P1/R7 b - - 1 35",
     "to_move": "White",
-    "source": "Model Game 1: Vasiukov - Pribyl",
-    "caption": "White to play. Evaluate the critical central piece sacrifice on d5."
+    "title": "Exercise 0-2: Vasiukov - Pribyl (Move 17)",
+    "caption": "White to play. Evaluate the critical central piece sacrifice on d5.",
+    "source": "Model Game 1: Vasiukov - Pribyl"
   },
   "ex0-3": {
-    "title": "Exercise 0-3: Vasiukov - Pribyl (Move 35)",
     "fen": "2n3k1/p5p1/1p5p/1Pnr4/1R5P/5PK1/6P1/R7 b - - 1 35",
     "to_move": "Black",
-    "source": "Model Game 1: Vasiukov - Pribyl",
-    "caption": "Black to play. Plan the winning knight route to target White's overextended pawn on b5."
+    "title": "Exercise 0-3: Vasiukov - Pribyl (Move 35)",
+    "caption": "Black to play. Plan the winning knight route to target White's overextended pawn on b5.",
+    "source": "Model Game 1: Vasiukov - Pribyl"
   },
   "ex0-4": {
-    "title": "Exercise 0-4: Vasiukov - Pribyl (Move 40)",
     "fen": "6k1/p5p1/1p1n3p/1Prn4/7P/1R3P1K/6P1/1R6 b - - 11 40",
     "to_move": "Black",
-    "source": "Model Game 1: Vasiukov - Pribyl",
-    "caption": "Black to play. Deliver the decisive tactical strike that wins the b5-pawn cleanly."
+    "title": "Exercise 0-4: Vasiukov - Pribyl (Move 40)",
+    "caption": "Black to play. Deliver the decisive tactical strike that wins the b5-pawn cleanly.",
+    "source": "Model Game 1: Vasiukov - Pribyl"
   },
   "lic-1": {
-    "title": "Lichess Drill #1 (Black to play)",
     "fen": "5rk1/5ppp/4p3/4N3/8/1Pn5/5PPP/2R3K1 b - - 1 28",
     "to_move": "Black",
-    "rating": 654,
+    "title": "Lichess Drill #1 (Black to play)",
+    "caption": "Rating: 654 | Black to play.",
     "source": "Lichess Tactical Drill #002GQ",
-    "caption": "Rating: 654 | Black to play."
+    "rating": 654
   },
   "lic-2": {
-    "title": "Lichess Drill #2 (White to play)",
     "fen": "6k1/ppp5/1b6/3r1Npp/6p1/1P1p2P1/PB1Pn1KP/4R3 w - - 4 30",
     "to_move": "White",
-    "rating": 755,
+    "title": "Lichess Drill #2 (White to play)",
+    "caption": "Rating: 755 | White to play.",
     "source": "Lichess Tactical Drill #016Im",
-    "caption": "Rating: 755 | White to play."
+    "rating": 755
   },
   "lic-3": {
-    "title": "Lichess Drill #3 (White to play)",
     "fen": "7r/ppp1k2p/2n5/8/8/2P2pP1/P6P/R1Br1BK1 w - - 0 21",
     "to_move": "White",
-    "rating": 812,
+    "title": "Lichess Drill #3 (White to play)",
+    "caption": "Rating: 812 | White to play.",
     "source": "Lichess Tactical Drill #00mvr",
-    "caption": "Rating: 812 | White to play."
+    "rating": 812
   },
   "lic-4": {
-    "title": "Lichess Drill #4 (Black to play)",
     "fen": "r7/2p1kp2/3p1np1/1p2p1N1/4P3/2PP2P1/1P3QPK/8 b - - 5 29",
     "to_move": "Black",
-    "rating": 917,
+    "title": "Lichess Drill #4 (Black to play)",
+    "caption": "Rating: 917 | Black to play.",
     "source": "Lichess Tactical Drill #00jhH",
-    "caption": "Rating: 917 | Black to play."
+    "rating": 917
   },
   "lic-5": {
-    "title": "Lichess Drill #5 (White to play)",
     "fen": "8/pk1r1Rp1/1p2p2p/4P1bP/4N3/8/PP6/1K1r1R2 w - - 5 34",
     "to_move": "White",
-    "rating": 1044,
+    "title": "Lichess Drill #5 (White to play)",
+    "caption": "Rating: 1044 | White to play.",
     "source": "Lichess Tactical Drill #00WG3",
-    "caption": "Rating: 1044 | White to play."
+    "rating": 1044
   },
   "lic-6": {
-    "title": "Lichess Drill #6 (Black to play)",
     "fen": "4r1k1/1b1r1pPp/4p3/p5B1/5Q2/1P6/PbR3RP/7K b - - 0 36",
     "to_move": "Black",
-    "rating": 1159,
+    "title": "Lichess Drill #6 (Black to play)",
+    "caption": "Rating: 1159 | Black to play.",
     "source": "Lichess Tactical Drill #018KA",
-    "caption": "Rating: 1159 | Black to play."
+    "rating": 1159
   },
   "lic-7": {
-    "title": "Lichess Drill #7 (White to play)",
     "fen": "r4rk1/pp1q2pp/3p1p2/2p2P2/5Q2/2Pn3P/PP1N1PP1/4RRK1 w - - 4 18",
     "to_move": "White",
-    "rating": 1185,
+    "title": "Lichess Drill #7 (White to play)",
+    "caption": "Rating: 1185 | White to play.",
     "source": "Lichess Tactical Drill #01F1N",
-    "caption": "Rating: 1185 | White to play."
+    "rating": 1185
   },
   "lic-8": {
-    "title": "Lichess Drill #8 (White to play)",
     "fen": "r4k2/3R1p1p/2p1p1p1/3bB3/1r6/2R4P/5PP1/6K1 w - - 2 25",
     "to_move": "White",
-    "rating": 1261,
+    "title": "Lichess Drill #8 (White to play)",
+    "caption": "Rating: 1261 | White to play.",
     "source": "Lichess Tactical Drill #00lPy",
-    "caption": "Rating: 1261 | White to play."
+    "rating": 1261
   },
   "lic-9": {
-    "title": "Lichess Drill #9 (White to play)",
     "fen": "5bk1/2Q2p1p/5qp1/p7/P1Bp4/1P5P/2r2PP1/3R2K1 w - - 6 28",
     "to_move": "White",
-    "rating": 1498,
+    "title": "Lichess Drill #9 (White to play)",
+    "caption": "Rating: 1498 | White to play.",
     "source": "Lichess Tactical Drill #00Dke",
-    "caption": "Rating: 1498 | White to play."
+    "rating": 1498
   },
   "lic-10": {
-    "title": "Lichess Drill #10 (Black to play)",
     "fen": "k4r2/pp6/2p3Q1/3p2P1/4r2P/8/PPP2q2/2KR1R2 b - - 2 30",
     "to_move": "Black",
-    "rating": 1518,
+    "title": "Lichess Drill #10 (Black to play)",
+    "caption": "Rating: 1518 | Black to play.",
     "source": "Lichess Tactical Drill #00XQ8",
-    "caption": "Rating: 1518 | Black to play."
+    "rating": 1518
   },
   "lic-11": {
-    "title": "Lichess Drill #11 (White to play)",
     "fen": "r2k3r/ppp3Np/3p2pB/2b1p3/2B1P3/2NP3q/PPP2P2/R2R2K1 w - - 4 18",
     "to_move": "White",
-    "rating": 1681,
+    "title": "Lichess Drill #11 (White to play)",
+    "caption": "Rating: 1681 | White to play.",
     "source": "Lichess Tactical Drill #00lA1",
-    "caption": "Rating: 1681 | White to play."
+    "rating": 1681
   },
   "lic-12": {
-    "title": "Lichess Drill #12 (Black to play)",
     "fen": "r2qr1k1/pb2bppp/2p2n2/3pN1B1/2P5/4P3/PPQ1BPPP/3RK2R b K - 4 13",
     "to_move": "Black",
-    "rating": 1747,
+    "title": "Lichess Drill #12 (Black to play)",
+    "caption": "Rating: 1747 | Black to play.",
     "source": "Lichess Tactical Drill #00lIV",
-    "caption": "Rating: 1747 | Black to play."
+    "rating": 1747
   },
   "lic-13": {
-    "title": "Lichess Drill #13 (White to play)",
     "fen": "r1b2r2/pp2n1p1/1qn1ppk1/3pP1N1/3P3P/P7/1P1Q1PP1/RN2K2R w KQ - 0 14",
     "to_move": "White",
-    "rating": 1885,
+    "title": "Lichess Drill #13 (White to play)",
+    "caption": "Rating: 1885 | White to play.",
     "source": "Lichess Tactical Drill #00IYg",
-    "caption": "Rating: 1885 | White to play."
+    "rating": 1885
   },
   "lic-14": {
-    "title": "Lichess Drill #14 (White to play)",
     "fen": "2r2rk1/pp3p2/4p3/3p2q1/3P4/P1N4Q/1PP5/1R4K1 w - - 0 31",
     "to_move": "White",
-    "rating": 1912,
+    "title": "Lichess Drill #14 (White to play)",
+    "caption": "Rating: 1912 | White to play.",
     "source": "Lichess Tactical Drill #013Kj",
-    "caption": "Rating: 1912 | White to play."
+    "rating": 1912
   },
   "lic-15": {
-    "title": "Lichess Drill #15 (Black to play)",
     "fen": "4R3/1p4k1/1q3bpp/3B4/4Np1P/p4P2/3RK1P1/8 b - - 5 42",
     "to_move": "Black",
-    "rating": 1975,
+    "title": "Lichess Drill #15 (Black to play)",
+    "caption": "Rating: 1975 | Black to play.",
     "source": "Lichess Tactical Drill #00Lyc",
-    "caption": "Rating: 1975 | Black to play."
+    "rating": 1975
   },
   "lic-16": {
-    "title": "Lichess Drill #16 (Black to play)",
     "fen": "6r1/4p3/3p1kp1/2pP1P2/1p2pR2/1P6/4RP1P/6K1 b - - 0 40",
     "to_move": "Black",
-    "rating": 1990,
+    "title": "Lichess Drill #16 (Black to play)",
+    "caption": "Rating: 1990 | Black to play.",
     "source": "Lichess Tactical Drill #00lo9",
-    "caption": "Rating: 1990 | Black to play."
+    "rating": 1990
   },
   "lic-17": {
-    "title": "Lichess Drill #17 (White to play)",
     "fen": "r1br2k1/qp3pp1/p3p2p/8/8/P5P1/1PBB2P1/2RQ3K w - - 1 22",
     "to_move": "White",
-    "rating": 2147,
+    "title": "Lichess Drill #17 (White to play)",
+    "caption": "Rating: 2147 | White to play.",
     "source": "Lichess Tactical Drill #00gpa",
-    "caption": "Rating: 2147 | White to play."
+    "rating": 2147
   },
   "lic-18": {
-    "title": "Lichess Drill #18 (White to play)",
     "fen": "r5rk/p2nq2p/2ppp2b/1p2p1Pn/7P/1PN5/PBPRQ3/2K3R1 w - - 0 21",
     "to_move": "White",
-    "rating": 2158,
+    "title": "Lichess Drill #18 (White to play)",
+    "caption": "Rating: 2158 | White to play.",
     "source": "Lichess Tactical Drill #00tMQ",
-    "caption": "Rating: 2158 | White to play."
+    "rating": 2158
   },
   "lic-19": {
-    "title": "Lichess Drill #19 (Black to play)",
     "fen": "2r3k1/6p1/R3p1r1/8/P2PPp2/2P2P1p/2R3P1/6K1 b - - 0 36",
     "to_move": "Black",
-    "rating": 2244,
+    "title": "Lichess Drill #19 (Black to play)",
+    "caption": "Rating: 2244 | Black to play.",
     "source": "Lichess Tactical Drill #00vZ1",
-    "caption": "Rating: 2244 | Black to play."
+    "rating": 2244
   },
   "lic-20": {
-    "title": "Lichess Drill #20 (White to play)",
     "fen": "r3rk2/pbq5/1p2pp1p/2p1N3/2PP2Q1/1P1B4/P5PP/R5K1 w - - 2 25",
     "to_move": "White",
-    "rating": 2331,
+    "title": "Lichess Drill #20 (White to play)",
+    "caption": "Rating: 2331 | White to play.",
     "source": "Lichess Tactical Drill #00OKo",
-    "caption": "Rating: 2331 | White to play."
+    "rating": 2331
   },
   "lic-21": {
-    "title": "Lichess Drill #21 (White to play)",
     "fen": "8/5Rpk/3p3p/p1qPp3/P7/5N1P/1Q3nPK/2r5 w - - 0 36",
     "to_move": "White",
-    "rating": 2498,
+    "title": "Lichess Drill #21 (White to play)",
+    "caption": "Rating: 2498 | White to play.",
     "source": "Lichess Tactical Drill #00H5n",
-    "caption": "Rating: 2498 | White to play."
+    "rating": 2498
   },
   "lic-22": {
-    "title": "Lichess Drill #22 (White to play)",
     "fen": "r1b2rk1/3n1ppp/p2pp3/q5b1/2PQ3P/2NB4/PP4PR/3K2N1 w - - 0 17",
     "to_move": "White",
-    "rating": 2592,
+    "title": "Lichess Drill #22 (White to play)",
+    "caption": "Rating: 2592 | White to play.",
     "source": "Lichess Tactical Drill #01Aoh",
-    "caption": "Rating: 2592 | White to play."
+    "rating": 2592
   },
   "lic-23": {
-    "title": "Lichess Drill #23 (White to play)",
     "fen": "4b1k1/4Pr2/3R2pp/1ppBP2q/8/PP4P1/2P4P/3R3K w - - 3 39",
     "to_move": "White",
-    "rating": 2624,
+    "title": "Lichess Drill #23 (White to play)",
+    "caption": "Rating: 2624 | White to play.",
     "source": "Lichess Tactical Drill #004zh",
-    "caption": "Rating: 2624 | White to play."
+    "rating": 2624
   },
   "lic-24": {
-    "title": "Lichess Drill #24 (White to play)",
     "fen": "2k5/2p2p2/P1N3p1/1PK2n2/8/7p/2P2P2/8 w - - 0 42",
     "to_move": "White",
-    "rating": 2634,
+    "title": "Lichess Drill #24 (White to play)",
+    "caption": "Rating: 2634 | White to play.",
     "source": "Lichess Tactical Drill #013vX",
-    "caption": "Rating: 2634 | White to play."
+    "rating": 2634
   }
 }

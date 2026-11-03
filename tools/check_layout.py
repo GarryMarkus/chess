@@ -77,13 +77,13 @@ def check_layout(pdf_path, log_path):
                 
     if passed:
         print("\nRESULT: PASS")
-        sys.exit(0)
     else:
         print("\nRESULT: FAIL")
-        sys.exit(1)
+    return passed
 
 if __name__ == "__main__":
     if len(sys.argv) < 3:
         print("Usage: python check_layout.py <pdf_path> <log_path>")
         sys.exit(1)
-    check_layout(sys.argv[1], sys.argv[2])
+    ok = check_layout(sys.argv[1], sys.argv[2])
+    sys.exit(0 if ok else 1)

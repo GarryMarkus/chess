@@ -1,0 +1,423 @@
+\documentclass[a4paper,11pt,twoside]{article}
+\usepackage{fontspec}
+\usepackage[a4paper, margin=2.0cm]{geometry}
+\usepackage{microtype}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{graphicx}
+\usepackage{needspace}
+\usepackage{fancyhdr}
+\usepackage{enumitem}
+\usepackage{multicol}
+\usepackage{xcolor}
+\usepackage{setspace}
+\usepackage{tocloft}
+
+\raggedright
+
+\pagestyle{plain}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Macros for evaluation symbols
+\newcommand{\evalpm}{\(\pm\)}
+\newcommand{\evalmp}{\(\mp\)}
+\newcommand{\evalww}{\(+\mbox{--}\)}
+\newcommand{\evalbb}{\(\mbox{--}+\)}
+\newcommand{\evaleq}{\(=\)}
+\newcommand{\evalinf}{\(\infty\)}
+\newcommand{\evalslw}{\(\pm\)}
+\newcommand{\evalslb}{\(\mp\)}
+
+\raggedbottom
+
+\begin{document}
+
+\begin{titlepage}
+    \centering
+    \vspace*{8cm}
+    {\Huge \textbf{Chapter 01: The windmill}\par}
+    \vspace{1.5cm}
+    {\Large Garry Markus\par}
+    \vspace{0.5cm}
+\end{titlepage}
+
+\clearpage
+\pagenumbering{roman}
+\tableofcontents
+\clearpage
+
+\pagenumbering{arabic}
+\setcounter{page}{1}
+
+\section*{Chapter 01: The windmill}
+\addcontentsline{toc}{section}{The windmill}
+
+The windmill is one of the most beautiful and devastating tactical combinations in chess. Kotov provided the classic definition of a windmill as ``a forcing series of attacks with discovered check.'' In this maneuver, a rook and a bishop cooperate along open lines and intersecting diagonals, repeatedly subjecting the enemy king to discovered check while systematically harvesting defending pieces across the board.
+
+\vspace{0.25cm}
+\subsection*{The classic windmill battery}
+\addcontentsline{toc}{subsection}{The classic windmill battery}
+The following famous encounter established this tactical motif in the permanent lore of chess. White faces an awkward pin along the diagonal, but uncorks a stunning queen sacrifice to launch the windmill.
+
+\vspace{0.25cm}
+\noindent
+\begin{minipage}[t]{0.45\textwidth}
+\vspace{0pt}
+\centering
+\begin{minipage}{0.78\linewidth}
+  \makebox[\linewidth][r]{\(\square\)}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/1-1.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 1-1}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.5\textwidth}
+\vspace{0pt}
+\raggedright
+\textbf{C. Torre -- Em. Lasker}\\
+\textit{Moscow 1925}\\[0.2cm]
+The white bishop is pinned and attacked. However, White's surprising reply turns the tables.\\
+\textbf{1.~Bf6!!}\\
+White sacrifices the queen in order to set up a windmill.\\
+\textbf{1...Qxh5 2.~Rxg7+ Kh8 3.~Rxf7+}\\
+White sets the windmill in motion. The rook eliminates the defending pieces on the 7th rank while Black's king is helpless.\\
+(It would be bad to play 3.~Rg5+? Kh7 4.~Rxh5? Kg6 5.~Rb5 Bc6 and Black wins a piece.)\\
+\textbf{3...Kg8 4.~Rg7+ Kh8 5.~Rxb7+ Kg8 6.~Rg7+ Kh8 7.~Rg5+ Kh7 8.~Rxh5 Kg6 9.~Rh3 Kxf6 10.~Rxh6+\evalww}\\
+White wins back the queen with three extra pawns and decisive advantage. \textbf{1-0}
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{quote}
+\textit{\textbf{Coach's Note:} Notice the crucial requirement for a windmill: the unmasking piece (here the bishop on f6) must not be subject to capture while the discovered checks occur. If the pivot piece can be taken with check or counter-threatened, the windmill collapses.}
+\end{quote}
+
+\clearpage
+\subsection*{Coordination of the pieces}
+\addcontentsline{toc}{subsection}{Coordination of the pieces}
+The attacking side exploits the immense power of a rook-bishop battery. These pieces complement each other exceptionally well: the bishop commands key diagonals to restrict the king, while the rook operates along ranks and files. When coordinated properly, the windmill often leads not merely to material gain, but directly to checkmate.
+
+\vspace{0.25cm}
+\noindent
+\begin{minipage}[t]{0.45\textwidth}
+\vspace{0pt}
+\centering
+\begin{minipage}{0.78\linewidth}
+  \makebox[\linewidth][r]{\(\square\)}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/1-2.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 1-2}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.5\textwidth}
+\vspace{0pt}
+\raggedright
+\textbf{V. Smyslov -- M. Euwe}\\
+\textit{Zurich Candidates 1953}\\[0.2cm]
+\textbf{1.~Bxe5!\evalww}\\
+A deflecting sacrifice opening the long diagonal. Another good move was 1.~Qc5\evalww.\\
+\textbf{1...Rxe5 2.~Qxe5! Qxe5 3.~Bxc6+ Kb8 4.~Rb7+ Ka8 5.~Rb5\#}\\
+A typical windmill battery, which delivers pure checkmate in this position!
+\end{minipage}
+
+\vspace{0.35cm}
+The next example further underscores the devastating force of a coordinated rook-bishop battery against a weakened castled position.
+
+\vspace{0.25cm}
+\noindent
+\begin{minipage}[t]{0.45\textwidth}
+\vspace{0pt}
+\centering
+\begin{minipage}{0.78\linewidth}
+  \makebox[\linewidth][r]{\(\blacksquare\)}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/1-3.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 1-3}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.5\textwidth}
+\vspace{0pt}
+\raggedright
+\textbf{N.N. -- W. Steinitz}\\
+\textit{London 1869}\\[0.2cm]
+\textbf{1...Qh4!!}\\
+A spectacular queen offer. The threat is 2...Rxg2+ followed by ...Nf2+, as well as 2...R2xf3.\\
+\textbf{2.~Nxh4 Bxe3!}\\
+The threat is 3...Rf1\#, leaving White without an adequate defense.\\
+\textbf{3.~Ng6+ hxg6 4.~g3 Re2+ 5.~Kh1 Rxe1+ 6.~Kg2 Rg1+ 7.~Kh3 Nf2+ 8.~Kh4 Rf4+! 9.~gxf4 Rg4\# 0-1}\\
+(If 9.~Kg5, then 9...Rg4\# mates immediately.)
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{quote}
+\textit{\textbf{Coach's Note:} When constructing battery attacks, look for geometric intersection points where the opponent's defensive pieces can be deflected or overloaded. Sacrificing high-value pieces to open the line of fire is a frequent hallmark of grandmaster play.}
+\end{quote}
+
+\clearpage
+\subsection*{Tactical battery and unpinning}
+\addcontentsline{toc}{subsection}{Tactical battery and unpinning}
+Setting up a discovered check battery often demands preparatory pawn breaks and dynamic tactical maneuvers to unpin key attacking pieces.
+
+\vspace{0.25cm}
+\noindent
+\begin{minipage}[t]{0.45\textwidth}
+\vspace{0pt}
+\centering
+\begin{minipage}{0.78\linewidth}
+  \makebox[\linewidth][r]{\(\square\)}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/1-4.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 1-4}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.5\textwidth}
+\vspace{0pt}
+\raggedright
+\textbf{O. Duras -- R. Spielmann}\\
+\textit{Bad Pistyan 1912}\\[0.2cm]
+\textbf{1.~Bd4!}\\
+White initiates a forcing tactical sequence.\\
+\textbf{1...Nxf3+ 2.~Qxf3 e5 3.~h6! Qe7}\\
+(If 3...Qc7, then 4.~Qf4!\evalww.)\\
+\textbf{4.~Re2}\\
+(4.~Qxd5! was also simple: 4...exd4 5.~Qxd4\evalww.)\\
+\textbf{4...Rxg5 5.~Rxe5 Qd6}\\
+White has assembled the discovered check battery along the long diagonal, but Black pins the rook!
+\end{minipage}
+
+\vspace{0.35cm}
+\noindent
+\begin{minipage}[t]{0.45\textwidth}
+\vspace{0pt}
+\centering
+\begin{minipage}{0.78\linewidth}
+  \makebox[\linewidth][r]{\(\square\)}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/1-5.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 1-5}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.5\textwidth}
+\vspace{0pt}
+\raggedright
+\textbf{O. Duras -- R. Spielmann}\\
+\textit{Position after 5...Qd6}\\[0.2cm]
+\textbf{6.~Qg3!!}\\
+An elegant method to unpin. (Not the immediate 6.~Kh1?? on account of 6...Qxh6+\evalbb.)\\
+\textbf{6...Qxh6+}\\
+(If 6...Rxg3, White delivers 7.~Rxe8\# back-rank mate.)\\
+\textbf{7.~Qh3! Qd6 8.~Kh1!\evalww}\\
+Black cannot avoid losing a piece. \textbf{1-0}
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{quote}
+\textit{\textbf{Coach's Note:} In the test that follows, strive to set up a windmill! Calculate only the necessary variations, always ending your calculations with a clear evaluation. Pay particular attention to all active defensive replies from the opponent.}
+\end{quote}
+
+\clearpage
+\section*{Book Exercises}
+\addcontentsline{toc}{section}{Book Exercises}
+
+\newcommand{\exblock}[4]{%
+  \begin{minipage}[t]{0.48\textwidth}
+    \centering
+  \begin{minipage}{0.80\linewidth}
+    \makebox[\linewidth][r]{#4}\par
+    \vspace{2pt}
+    \includegraphics[width=\linewidth]{build/diagrams_grayscale/ex1-#1.png}
+  \end{minipage}\\
+    \vspace{1mm}
+    \textbf{Ex. 1-#1 (#3)}
+  \end{minipage}%
+}
+
+\noindent
+\exblock{1}{White to move}{\(\star\)}{\(\square\)}
+\hfill
+\exblock{2}{White to move}{\(\star\star\)}{\(\square\)}
+\vfill
+\noindent
+\exblock{3}{White to move}{\(\star\star\)}{\(\square\)}
+\hfill
+\exblock{4}{White to move}{\(\star\star\)}{\(\square\)}
+\vfill
+\noindent
+\exblock{5}{Black to move}{\(\star\)}{\(\blacksquare\)}
+\hfill
+\exblock{6}{White to move}{\(\star\star\)}{\(\square\)}
+\vfill
+\clearpage
+\noindent
+\exblock{7}{Black to move}{\(\star\star\)}{\(\blacksquare\)}
+\hfill
+\exblock{8}{White to move}{\(\star\star\star\)}{\(\square\)}
+\vfill
+\noindent
+\exblock{9}{White to move}{\(\star\star\)}{\(\square\)}
+\hfill
+\exblock{10}{Black to move}{\(\star\star\)}{\(\blacksquare\)}
+\vfill
+\noindent
+\exblock{11}{White to move}{\(\star\star\)}{\(\square\)}
+\hfill
+\exblock{12}{White to move}{\(\star\star\)}{\(\square\)}
+\vfill
+
+\clearpage
+\section*{Lichess Exercises}
+\addcontentsline{toc}{section}{Lichess Exercises}
+
+\newcommand{\exblockB}[4]{%
+  \begin{minipage}[t]{0.48\textwidth}
+    \centering
+  \begin{minipage}{0.80\linewidth}
+    \makebox[\linewidth][r]{#4}\par
+    \vspace{2pt}
+    \includegraphics[width=\linewidth]{build/diagrams_grayscale/ex2-#1.png}
+  \end{minipage}\\
+    \vspace{1mm}
+    \textbf{Ex. L-#1 (#3)}
+  \end{minipage}%
+}
+
+\noindent
+\exblockB{1}{}{ \(\star\) }{\(\blacksquare\)}
+\hfill
+\exblockB{2}{}{ \(\star\) }{\(\square\)}
+\vfill
+\noindent
+\exblockB{3}{}{ \(\star\) }{\(\square\)}
+\hfill
+\exblockB{4}{}{ \(\star\) }{\(\blacksquare\)}
+\vfill
+\noindent
+\exblockB{5}{}{ \(\star\) }{\(\square\)}
+\hfill
+\exblockB{6}{}{ \(\star\) }{\(\blacksquare\)}
+\vfill
+\clearpage
+\noindent
+\exblockB{7}{}{ \(\star\star\) }{\(\blacksquare\)}
+\hfill
+\exblockB{8}{}{ \(\star\star\) }{\(\square\)}
+\vfill
+\noindent
+\exblockB{9}{}{ \(\star\star\) }{\(\blacksquare\)}
+\hfill
+\exblockB{10}{}{ \(\star\star\) }{\(\square\)}
+\vfill
+\noindent
+\exblockB{11}{}{ \(\star\star\) }{\(\blacksquare\)}
+\hfill
+\exblockB{12}{}{ \(\star\star\) }{\(\square\)}
+\vfill
+\clearpage
+\noindent
+\exblockB{13}{}{ \(\star\star\star\) }{\(\blacksquare\)}
+\hfill
+\exblockB{14}{}{ \(\star\star\star\) }{\(\square\)}
+\vfill
+\noindent
+\exblockB{15}{}{ \(\star\star\star\) }{\(\square\)}
+\hfill
+\exblockB{16}{}{ \(\star\star\star\) }{\(\blacksquare\)}
+\vfill
+\noindent
+\exblockB{17}{}{ \(\star\star\star\) }{\(\blacksquare\)}
+\hfill
+\exblockB{18}{}{ \(\star\star\star\) }{\(\square\)}
+\vfill
+\clearpage
+\noindent
+\exblockB{19}{}{ \(\star\star\star\) }{\(\square\)}
+\hfill
+\exblockB{20}{}{ \(\star\star\star\) }{\(\blacksquare\)}
+\vfill
+\noindent
+\exblockB{21}{}{ \(\star\star\star\) }{\(\blacksquare\)}
+\hfill
+\exblockB{22}{}{ \(\star\star\star\) }{\(\blacksquare\)}
+\vfill
+\noindent
+\exblockB{23}{}{ \(\star\star\star\) }{\(\blacksquare\)}
+\hfill
+\exblockB{24}{}{ \(\star\star\star\) }{\(\square\)}
+\vfill
+
+\clearpage
+\section*{Solutions}
+\addcontentsline{toc}{section}{Solutions}
+
+\begin{multicols}{2}
+\subsection*{Book Exercises}
+\begin{description}[leftmargin=1.2em, labelindent=0pt, itemindent=-1.2em, itemsep=2pt, parsep=0pt]
+    \item[Ex. 1-1:] Kreichik -- Laitgeb, Vienna 1951. \textbf{1.~Qxg5!!\evalww} (1 point) 1...hxg5 (If 1...Qxg2+, then 2.~Qxg2 Bxg2 3.~Rxg6+ Kh7 4.~Rxg2\#.) \textbf{2.~Rxg6+ Kh7 3.~Rxe6+ Kg8 4.~Rg6+ Kh7 5.~Rxd6+ Kg8 6.~Rg6+ Kh7 7.~Rxc6+ Kg8 8.~Rg6+ Kh7 9.~Rxb6+ Kg8 10.~Rg6+ Kh7 11.~Ra6+ Kg8 12.~Rxa2 1-0}
+    \item[Ex. 1-2:] L. Schmid -- Muth, 1950. \textbf{1.~Qxf6+!!} (1 point; 1.~Bh6! also wins easily) \textbf{1...gxf6 2.~Bh6+ Kg8 3.~Rg7+ Kf8 4.~Rxc7+ Kg8 5.~Rg7+ Kf8 6.~Rxb7+ Kg8 7.~Rg7+ Kf8 8.~Rxa7+ Kg8 9.~Bf7+!!} (another 1 point) \textbf{9...Qxf7 10.~Rxa8+ Qe8 11.~Rxe8+ Kf7 12.~Rxh8 1-0}
+    \item[Ex. 1-3:] A. Beni -- Schwarzbach, Austria 1969. \textbf{1.~Qh3!!} (1 point; 1.~Qh5!\evalww wins equally well. But not 1.~Qf4? Qxf4 2.~Rxg7+ Kh8 3.~Rxf7+ Ne5\evalbb) \textbf{1...Qxh3 2.~Rxg7+ Kh8 3.~Rxf7+ Kg8 4.~Rg7+ Kh8 5.~Rg8\#} (another 1 point)
+    \item[Ex. 1-4:] G. Antunac -- R. Hübner, Dresden 1969. \textbf{1.~Rc7!!} (1 point) \textbf{1...Qxh5 2.~Re7+ Kf8 3.~Rxb7+ Ke8 4.~Re7+ Kf8 5.~Rxh7+ Ke8 6.~Rxh5\evalww} (another 1 point)
+    \item[Ex. 1-5:] F. Dos Santos -- M. Ginzburg, San Rafael 1992. \textbf{1...Re2!} (1 point) \textbf{2.~Qxb6 Rxg2+ 3.~Kh1 Rxc2+ 4.~Kg1 Rg2+ 5.~Kh1 Rxb2+ 6.~Kg1 Rg2+ 7.~Kh1 Rxa2+ 8.~Kg1 axb6 0-1}
+    \item[Ex. 1-6:] B. Verlinsky -- I. Rabinovich, Leningrad 1925. \textbf{1.~Qxc7+!} (1 point) \textbf{1...Rxc7 2.~Rxc7+ Kb8 3.~Rc1+} (or 3.~Rc3+\evalww) \textbf{3...Ka7} (3...Rd6 4.~Bxd6+ Ka7 5.~Ra1+ Ba6 6.~Rxa6+! Kb7 7.~Rb6+! Ka7 8.~Bc5\evalww) \textbf{4.~Ra1+ Ba6 5.~Raxa6+ Kb7 6.~Reb6+ Kc8 7.~Ra8+ Kd7 8.~Rxd8+ Kxd8 9.~Rd6+ 1-0} (another 1 point)
+    \item[Ex. 1-7:] Afanasjev -- Koshelev, USSR 1968. \textbf{1...Qxh5!!} (1 point; 1...Nf5? 2.~Bxf5\evalww) \textbf{2.~Nxh5 Rxg2+ 3.~Kh1 Rgxf2+} (another 1 point) \textbf{4.~Kg1 Rg2+ 5.~Kh1 Rxc2+ 6.~Kg1 Rg2+ 7.~Kh1 Rxb2+ 8.~Kg1 Rg2+ 9.~Kh1 Rd2+ 10.~Kg1 Rxd1+ 11.~Kh2 Rd2+ 12.~Kg1 Rg2+ 13.~Kh1 Rc2+ 14.~Kg1 Rxc7 0-1}
+    \item[Ex. 1-8:] M. Taimanov -- N.N., Simultaneous 1964. \textbf{1.~Rxg7+!} (1 point; 1.~Bxe5 gives 1 consolation point) \textbf{1...Kh8} (1...Kxg7 2.~Bxe5+\evalww) \textbf{2.~Bxe5!} (another 1 point) \textbf{2...Qxc2 3.~Rf8+! Rxf8 4.~Rxg6+ 1-0}
+    \item[Ex. 1-9:] B. Malich -- Litkiewicz, East Germany 1967. \textbf{1.~Rxf7!} (1 point; 1.~Bg4 gives 1 consolation point) \textbf{1...Qxe2 2.~Rxg7+ Kh8 3.~Rxe7+!} (1 point) \textbf{3...Qxe5 4.~dxe5 Re2 5.~Bb3 Rcxf2 6.~Re1 Rxb2 7.~Re6\evalww}
+    \item[Ex. 1-10:] I. Boleslavsky -- A. Ufimtsev, Omsk 1944. \textbf{1...Rxg2+!} (1 point) \textbf{2.~Nxg2 Nd2!} (another 1 point) \textbf{3.~Qd5 Bxd5 4.~cxd5 Qxb2\evalbb}
+    \item[Ex. 1-11:] L. Topko, 1966. \textbf{1.~Bb2!} (1 point) \textbf{1...Rf8 2.~Rc7+ Kg8 3.~Rg7+ Kh8 4.~Ka2\evalww} (1 point; Black is in zugzwang and loses after any move)
+    \item[Ex. 1-12:] V. Faibisovich -- K. Lerner, Alma Ata 1971. \textbf{1.~Bxf6!} (1 point) \textbf{1...Qxh5 2.~Rxg7+ Kh8 3.~Rf7+!} (1 point) \textbf{1/2-1/2} (White delivers perpetual check)
+\end{description}
+
+\subsection*{Lichess Exercises}
+\begin{description}[leftmargin=1.2em, labelindent=0pt, itemindent=-1.2em, itemsep=1.5pt, parsep=0pt]
+  \item[Ex. L-1:] \textbf{1...Qxh2+} \textbf{2.~Kxh2} \textbf{Rh4\#}
+  \item[Ex. L-2:] \textbf{1.~Nf6+} \textbf{gxf6} \textbf{2.~Qxh7\#}
+  \item[Ex. L-3:] \textbf{1.~Nf6+} \textbf{Kh8} \textbf{2.~Qh7\#}
+  \item[Ex. L-4:] \textbf{1...Nf3+} \textbf{gxf3} \textbf{2.~Qxh2\#}
+  \item[Ex. L-5:] \textbf{1.~Nf6+} \textbf{gxf6} \textbf{2.~Bxf7\#}
+  \item[Ex. L-6:] \textbf{1...Nf3+} \textbf{Kh8} \textbf{2.~Qxh2\#}
+  \item[Ex. L-7:] \textbf{1...Nf3+} \textbf{gxf3} \textbf{2.~Qxh2\#}
+  \item[Ex. L-8:] \textbf{1.~Bxh7+} \textbf{Kxh7} \textbf{2.~Qh5+} \textbf{Kg8} \textbf{3.~Qxf7\#}
+  \item[Ex. L-9:] \textbf{1...Bxf2+} \textbf{Kxf2} \textbf{2...Ng4+} \textbf{3.~Kf1} \textbf{Ne3+}
+  \item[Ex. L-10:] \textbf{1.~Nf6+} \textbf{gxf6} \textbf{2.~Qh7\#}
+  \item[Ex. L-11:] \textbf{1...Ng3+} \textbf{hxg3} \textbf{2...Rh8\#}
+  \item[Ex. L-12:] \textbf{1.~Nd5} \textbf{Qd6} \textbf{2.~Nxf6+} \textbf{Qxf6} \textbf{3.~Bxf6}
+  \item[Ex. L-13:] \textbf{1...Nxd4} \textbf{2.~exd4} \textbf{Bxd4+} \textbf{3.~Kh1} \textbf{Bxc3}
+  \item[Ex. L-14:] \textbf{1.~Ne6} \textbf{Qc6} \textbf{2.~Nxg7+} \textbf{Kf7} \textbf{3.~Nf5}
+  \item[Ex. L-15:] \textbf{1.~Bxh7+} \textbf{Nxh7} \textbf{2.~Qh5} \textbf{Bxg5} \textbf{3.~hxg5} \textbf{Qxg5} \textbf{4.~Qxh7\#}
+  \item[Ex. L-16:] \textbf{1...Bxh2+} \textbf{2.~Kxh2} \textbf{Qh4+} \textbf{3.~Kg1} \textbf{Ng4} \textbf{4.~Re1} \textbf{Qxf2+} \textbf{5.~Kh1} \textbf{Qh4+} \textbf{6.~Kg1} \textbf{Qh2+} \textbf{7.~Kf1} \textbf{Qh1+} \textbf{8.~Ke2} \textbf{Qxg2\#}
+  \item[Ex. L-17:] \textbf{1...Bxf2+} \textbf{2.~Kxf2} \textbf{Nxe4+} \textbf{3.~Ke1} \textbf{Nxd2}
+  \item[Ex. L-18:] \textbf{1.~Bxh7+} \textbf{Kxh7} \textbf{2.~Qh5+} \textbf{Kg8} \textbf{3.~Ng5} \textbf{Bxg5} \textbf{4.~hxg5} \textbf{f5} \textbf{5.~g6} \textbf{Rf6} \textbf{6.~Qh7+} \textbf{Kf8} \textbf{7.~Qh8+} \textbf{Ke7} \textbf{8.~Qxg7+} \textbf{Kd6} \textbf{9.~Qxf6}
+  \item[Ex. L-19:] \textbf{1.~Bxh7+} \textbf{Kxh7} \textbf{2.~Qh5+} \textbf{Kg8} \textbf{3.~Ng5} \textbf{Bxg5} \textbf{4.~hxg5} \textbf{f5} \textbf{5.~g6} \textbf{Rf6} \textbf{6.~Qh7+} \textbf{Kf8} \textbf{7.~Qh8+} \textbf{Ke7} \textbf{8.~Qxg7+} \textbf{Kd6} \textbf{9.~Qxf6}
+  \item[Ex. L-20:] \textbf{1...Rxg3+} \textbf{2.~Kh2} \textbf{Rh3+} \textbf{3.~Kg1} \textbf{Rhh2} \textbf{4.~Qd3} \textbf{Reg2\#}
+  \item[Ex. L-21:] \textbf{1...Rxg2+} \textbf{2.~Kh1} \textbf{Rxh2+} \textbf{3.~Kg1} \textbf{Reg2\#}
+  \item[Ex. L-22:] \textbf{1...Rxf2} \textbf{2.~Rxf2} \textbf{Qxe1+} \textbf{3.~Rf1} \textbf{Qe3+} \textbf{4.~Kh1} \textbf{Ng3+} \textbf{5.~hxg3} \textbf{Qh6\#}
+  \item[Ex. L-23:] \textbf{1...Rxg2+} \textbf{2.~Kh1} \textbf{Rxh2+} \textbf{3.~Kg1} \textbf{Reg2\#}
+  \item[Ex. L-24:] \textbf{1.~Bxg7} \textbf{Kxg7} \textbf{2.~Qe5+} \textbf{Kg8} \textbf{3.~Re3} \textbf{Rfc8} \textbf{4.~Rg3+} \textbf{Kf8} \textbf{5.~Qh8+} \textbf{Ke7} \textbf{6.~Re1+} \textbf{Kd6} \textbf{7.~Qe5+} \textbf{Kc6} \textbf{8.~Qf6+} \textbf{Kb5} \textbf{9.~Rb3+} \textbf{Ka4} \textbf{10.~Re4+} \textbf{Rc4} \textbf{11.~Qc6+} \textbf{Ka5} \textbf{12.~Qb5\#}
+\end{description}
+\end{multicols}
+
+\vspace{0.5cm}
+\begin{center}
+\begin{tabular}{|rcl|}
+\hline
+\multicolumn{3}{|c|}{\textbf{Scoring Table}} \\
+\hline
+Maximum number of points & : & \textbf{23} \\
+20 points and above & : & \textbf{Excellent} \\
+16 points and above & : & \textbf{Good} \\
+12 points & : & \textbf{Pass mark} \\
+\hline
+\end{tabular}
+\end{center}
+
+\end{document}

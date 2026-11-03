@@ -544,6 +544,7 @@ Qxd2 Nd7 12. c4 Nxe5 13. Bxe5 c5 14. dxc5
 [Annotator "Chess Analysis"]
 [FEN "r4r2/1b2bpk1/p2p2p1/q2Pp3/2P5/3B1Q2/5PPB/1R2R1K1 w - - 2 31"]
 [SetUp "1"]
+[Section "Book Exercises"]
 
 31. Rxe5
 { The crushing exchange sacrifice (2 points) demolishing Black's central defensive barrier! [%csl Ge5][%cal e1e5] }
@@ -565,6 +566,7 @@ f6 { Blocking. } 33. Qg4
 [Annotator "Chess Analysis"]
 [FEN "q3rrk1/pb1nbppp/1pn1p3/3pP3/3P3P/P2B1N2/1P1NQPPB/2R2RK1 w - - 1 18"]
 [SetUp "1"]
+[Section "Book Exercises"]
 
 18. Bb1
 { Thematic bishop retreat clearing the battery for the queen! (1 point) [%csl Gb1][%cal d3b1] }
@@ -586,6 +588,7 @@ f6 { Blocking. } 33. Qg4
 [Annotator "Chess Analysis"]
 [FEN "2rr2k1/1b4p1/1q1Ppp1p/p2nB3/1pB5/P2Q3P/1P3PP1/2R1R1K1 w - - 0 28"]
 [SetUp "1"]
+[Section "Book Exercises"]
 
 28. Bxf6
 { The thematic piece sacrifice (2 points) shattering Black's defensive barrier! [%csl Gf6][%cal e5f6] }
@@ -606,6 +609,7 @@ f6 { Blocking. } 33. Qg4
 [Annotator "Chess Analysis"]
 [FEN "5rk1/3qbppp/p1bnp3/1p1p4/3P4/PP1BP1BP/4QPP1/1NR3K1 w - - 0 24"]
 [SetUp "1"]
+[Section "Book Exercises"]
 
 24. Bxh7+
 { the bishop sacrifice on h7 (2 points). The classic Greek Gift sacrifice dragging the king into the open! [%csl Gh7][%cal d3h7] }
@@ -627,6 +631,7 @@ f6 { Blocking. } 33. Qg4
 [Annotator "Chess Analysis"]
 [FEN "8/2kr1Rp1/1p2p1P1/3pP3/1P3K2/2P5/8/8 w - - 1 50"]
 [SetUp "1"]
+[Section "Book Exercises"]
 
 50. Kg5
 { Bronstein calculates 26 plies deep into a forced winning king march! (2 points) into a forced winning king and pawn endgame! [%csl Gg5][%cal f4g5] }
@@ -648,6 +653,7 @@ Rxg7 { Recapturing. } 52. Kf6
 [Annotator "Chess Analysis"]
 [FEN "k2r4/p2q1pp1/5n1p/1pN1p3/4p3/2RQ2P1/PPP2PP1/2K5 w - - 0 33"]
 [SetUp "1"]
+[Section "Book Exercises"]
 
 33. Nxd7
 { Liquidating into a completely winning rook endgame (1 point). [%csl Gd7][%cal c5d7] }
@@ -668,6 +674,7 @@ d2+ { Check. } 35. Kd1
 [Annotator "Chess Analysis"]
 [FEN "rn1q1rk1/pb1pbppp/1p2pn2/2p5/2PP1B2/P1N1P3/1P1N1PPP/R2QKB1R w KQ - 0 9"]
 [SetUp "1"]
+[Section "Book Exercises"]
 
 9. d5
 { d5! (1 point). The decisive central wedge seizing immense space and shutting the b7-bishop down completely! [%csl Gd5][%cal d4d5] }
@@ -686,6 +693,7 @@ d2+ { Check. } 35. Kd1
 [Annotator "Chess Analysis"]
 [FEN "2r3k1/6pp/1p2q3/p1bp1p2/3B4/P3P2P/1P2QPP1/2R3K1 w - - 2 24"]
 [SetUp "1"]
+[Section "Book Exercises"]
 
 24. Qa6
 { Double pin along the sixth rank and open file, creating unstoppable threats against enemy pieces! [%csl Ga6][%cal e2a6] }
@@ -1425,4 +1433,6 @@ Bxf7 { [%csl Gf7][%cal Gd5f7] } 40... Bxf7 { [%csl Gf7][%cal Ge8f7] } 41. Rd8
 43. e8=Q+ { Forcing check! [%csl Ge8][%cal Ge7e8] } 43... Qxe8
 { [%csl Ge8][%cal Ge5e8] } 44. Rxe8
 { Winning material and securing a winning position. [%csl Ge8][%cal Gd8e8] } *
+
+
 

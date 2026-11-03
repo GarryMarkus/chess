@@ -53,6 +53,11 @@ tools/ex*_squares/
 test_notation.png
 yusupov_text.txt
 
+# Large uncompressed color diagrams and color PDFs (>100MB; use diagrams_grayscale and *_grayscale.pdf)
+chapters/**/build/diagrams/
+chapters/**/*.pdf
+!chapters/**/*_grayscale.pdf
+
 # Temporary, scratch, and test build directories
 scratch/
 test_build/

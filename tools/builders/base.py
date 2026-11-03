@@ -1,0 +1,306 @@
+"""
+Base builder for chess curriculum modules.
+Defines shared workspace paths, PGN synchronization, AST linting, and LaTeX compilation.
+"""
+
+import os
+import sys
+import glob
+import json
+import io
+import subprocess
+from typing import List, Dict, Optional, Any, Tuple
+import chess.pgn
+
+# Add repo root and docs to path for imports
+REPO_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
+sys.path.insert(0, REPO_ROOT)
+sys.path.insert(0, os.path.join(REPO_ROOT, "tools"))
+sys.path.insert(0, os.path.join(REPO_ROOT, "docs"))
+
+from validate_pgn import validate_single_pgn
+from check_layout import check_layout
+from builders.schema import load_and_standardize_diagrams, DiagramEntry
+
+
+class BaseBuilder:
+    """
+    Abstract base builder for course chapters.
+    Subclasses implement archetype-specific game partitioning and data extraction.
+    """
+
+    def __init__(self, course_id: str, chapter_num: int, repo_root: Optional[str] = None, grayscale: bool = False):
+        self.repo_root = repo_root or REPO_ROOT
+        self.course_id = course_id
+        self.chapter_num = int(chapter_num)
+        self.grayscale = grayscale
+
+        # Load courses catalog
+        courses_file = os.path.join(self.repo_root, "courses.json")
+        if not os.path.exists(courses_file):
+            raise FileNotFoundError(f"Missing courses.json at {courses_file}")
+
+        with open(courses_file, "r", encoding="utf-8") as f:
+            catalog = json.load(f).get("courses", {})
+
+        if self.course_id not in catalog:
+            raise KeyError(f"Course '{self.course_id}' not found in courses.json. Available: {list(catalog.keys())}")
+
+        self.course_config = catalog[self.course_id]
+        self.course_type = self.course_config.get("type", "fundamentals")
+
+        # Resolve chapter directory
+        chapters_base = os.path.join(self.repo_root, self.course_config.get("chapters_dir", f"chapters/{self.course_id}"))
+        prefix = f"Chapter{self.chapter_num:02d}_"
+        matches = [d for d in os.listdir(chapters_base) if d.startswith(prefix) and os.path.isdir(os.path.join(chapters_base, d))]
+        if not matches:
+            raise FileNotFoundError(f"No chapter folder matching '{prefix}*' in {chapters_base}")
+
+        self.chapter_dir_name = matches[0]
+        self.chapter_dir = os.path.join(chapters_base, self.chapter_dir_name)
+        self.chapter_id = self.chapter_dir_name
+
+        # Standard file paths
+        self.base_tex_file = os.path.join(self.chapter_dir, f"{self.chapter_dir_name}.tex")
+        if self.grayscale:
+            self.tex_file = os.path.join(self.chapter_dir, f"{self.chapter_dir_name}_grayscale.tex")
+            self.pdf_file = os.path.join(self.chapter_dir, f"{self.chapter_dir_name}_grayscale.pdf")
+            self.log_file = os.path.join(self.chapter_dir, f"{self.chapter_dir_name}_grayscale.log")
+            self.diagrams_dir = os.path.join(self.chapter_dir, "build", "diagrams_grayscale")
+        else:
+            self.tex_file = self.base_tex_file
+            self.pdf_file = os.path.join(self.chapter_dir, f"{self.chapter_dir_name}.pdf")
+            self.log_file = os.path.join(self.chapter_dir, f"{self.chapter_dir_name}.log")
+            self.diagrams_dir = os.path.join(self.chapter_dir, "build", "diagrams")
+
+        self.chapter_pgn = os.path.join(self.chapter_dir, f"{self.chapter_dir_name}.pgn")
+        self.diagrams_json = os.path.join(self.chapter_dir, "diagrams.json")
+        self.lichess_json = os.path.join(self.chapter_dir, "lichess_exercises.json")
+
+        # Master database sync paths
+        db_base = os.path.join(self.repo_root, "My Courses PGN Database", self.course_id)
+        self.db_course_dir = db_base
+        self.db_chapter_pgn = os.path.join(self.db_course_dir, f"{self.chapter_dir_name}.pgn")
+        self.db_modules_dir = os.path.join(self.db_course_dir, "modules")
+
+    def standardize_diagrams(self, write_back: bool = True) -> Dict[str, DiagramEntry]:
+        """Standardize diagrams.json schema and optionally overwrite in place."""
+        if os.path.exists(self.diagrams_json):
+            return load_and_standardize_diagrams(self.diagrams_json, write_back=write_back)
+        return {}
+
+    def load_games_from_pgn(self, pgn_path: Optional[str] = None) -> List[chess.pgn.Game]:
+        """Load all chess.pgn.Game objects from a PGN file."""
+        target = pgn_path or self.chapter_pgn
+        if not os.path.exists(target):
+            # Fallback to database mirror if chapter PGN is missing
+            if os.path.exists(self.db_chapter_pgn):
+                target = self.db_chapter_pgn
+            else:
+                raise FileNotFoundError(f"Cannot find source PGN at {target}")
+
+        games: List[chess.pgn.Game] = []
+        with open(target, "r", encoding="utf-8", errors="replace") as f:
+            while True:
+                g = chess.pgn.read_game(f)
+                if g is None:
+                    break
+                games.append(g)
+        return games
+
+    def export_games(self, games: List[chess.pgn.Game], output_path: str) -> None:
+        """Write games list to a clean UTF-8 encoded PGN file."""
+        os.makedirs(os.path.dirname(os.path.abspath(output_path)), exist_ok=True)
+        with open(output_path, "w", encoding="utf-8") as f:
+            exporter = chess.pgn.FileExporter(f)
+            for g in games:
+                g.accept(exporter)
+                f.write("\n\n")
+
+    def partition_games(self, games: List[chess.pgn.Game]) -> Dict[str, List[chess.pgn.Game]]:
+        """
+        Archetype-specific partitioning of chapter games into modular sub-PGN collections.
+        Must be implemented by subclasses.
+        """
+        raise NotImplementedError("Subclasses must implement partition_games")
+
+    def sync_pgn_artifacts(self, games: List[chess.pgn.Game], partitioned: Dict[str, List[chess.pgn.Game]]) -> List[str]:
+        """
+        Centralized output synchronization:
+        1. Writes master PGN to chapters/<course_id>/<chapter_dir>/
+        2. Syncs master PGN to My Courses PGN Database/<course_id>/
+        3. Writes modular sub-PGNs to My Courses PGN Database/<course_id>/modules/
+        Returns list of all written file paths.
+        """
+        written_files = []
+
+        # 1. Chapter canonical PGN
+        self.export_games(games, self.chapter_pgn)
+        written_files.append(self.chapter_pgn)
+
+        # 2. Database master PGN
+        self.export_games(games, self.db_chapter_pgn)
+        written_files.append(self.db_chapter_pgn)
+
+        # 3. Modular PGNs
+        os.makedirs(self.db_modules_dir, exist_ok=True)
+        for module_name, mod_games in partitioned.items():
+            if not mod_games:
+                continue
+            filename = f"Chapter{self.chapter_num:02d}_{module_name}.pgn"
+            mod_path = os.path.join(self.db_modules_dir, filename)
+            self.export_games(mod_games, mod_path)
+            written_files.append(mod_path)
+
+        return written_files
+
+    def validate_pgn_artifacts(self, file_paths: List[str]) -> bool:
+        """
+        Run automated AST validation on all written PGN files using docs/validate_pgn.py.
+        Returns True if all files pass with 0 errors.
+        """
+        all_passed = True
+        print(f"\n--- Running Automated PGN AST Validation ({len(file_paths)} files) ---")
+        for fp in file_paths:
+            issues = validate_single_pgn(fp)
+            if issues:
+                all_passed = False
+                print(f"[FAIL] {os.path.basename(fp)}: {len(issues)} issue(s) detected:")
+                for iss in issues:
+                    print(f"       * {iss}")
+            else:
+                print(f"[PASS] {os.path.basename(fp)}: 0 errors.")
+
+        return all_passed
+
+    def ensure_diagrams(self) -> None:
+        """
+        Ensure diagrams are rendered in self.diagrams_dir.
+        Renders automatically if diagrams are missing or if grayscale mode is requested.
+        """
+        from render_all_diagrams import render_chapter_diagrams
+        config_path = os.path.join(self.repo_root, "templates", "config.json")
+        with open(config_path, "r", encoding="utf-8") as f:
+            config = json.load(f)
+
+        needs_render = False
+        if not os.path.exists(self.diagrams_dir) or not os.listdir(self.diagrams_dir):
+            needs_render = True
+        elif self.grayscale:
+            needs_render = True
+
+        if needs_render:
+            mode_str = "grayscale" if self.grayscale else "color"
+            print(f"--- Rendering {mode_str} diagrams for {self.chapter_dir_name} ---")
+            n = render_chapter_diagrams(self.chapter_dir, config, out_dir=self.diagrams_dir, grayscale=self.grayscale)
+            print(f"Rendered {n} {mode_str} diagrams in {os.path.basename(self.diagrams_dir)}")
+
+    def compile_tex(self) -> bool:
+        """
+        Compile LaTeX booklet into PDF using XeLaTeX twice with templates/ on TEXINPUTS.
+        In grayscale mode, generates <chapter_name>_grayscale.tex pointing to build/diagrams_grayscale/.
+        """
+        self.ensure_diagrams()
+
+        if self.grayscale:
+            if not os.path.exists(self.base_tex_file):
+                print(f"[ERROR] Base LaTeX file not found: {self.base_tex_file}")
+                return False
+            with open(self.base_tex_file, "r", encoding="utf-8") as f:
+                content = f.read()
+            # Replace diagram paths with grayscale directory
+            grayscale_content = content.replace("build/diagrams/", "build/diagrams_grayscale/")
+            with open(self.tex_file, "w", encoding="utf-8") as f:
+                f.write(grayscale_content)
+
+        if not os.path.exists(self.tex_file):
+            print(f"[ERROR] LaTeX file not found: {self.tex_file}")
+            return False
+
+        print(f"\n--- Compiling LaTeX Booklet with XeLaTeX: {os.path.basename(self.tex_file)} ---")
+        env = os.environ.copy()
+        templates_dir = os.path.join(self.repo_root, "templates")
+        texinputs = env.get("TEXINPUTS", "")
+        env["TEXINPUTS"] = f".;{templates_dir};{texinputs}"
+
+        tex_filename = os.path.basename(self.tex_file)
+
+        for run in range(1, 3):
+            print(f"  XeLaTeX Pass {run}/2...")
+            res = subprocess.run(
+                ["xelatex", "-interaction=nonstopmode", tex_filename],
+                cwd=self.chapter_dir,
+                env=env,
+                capture_output=True,
+                text=True,
+            )
+            if res.returncode != 0:
+                print(f"[WARNING] XeLaTeX exited with code {res.returncode}. Checking resulting PDF/LOG.")
+
+        if not os.path.exists(self.pdf_file):
+            print(f"[ERROR] PDF generation failed: {self.pdf_file} does not exist.")
+            return False
+
+        print(f"[OK] Generated {self.pdf_file}")
+        return True
+
+    def validate_layout(self) -> bool:
+        """
+        Run layout verification via check_layout.py (fill ratio >= 0.58, overfull/underfull boxes).
+        """
+        if not os.path.exists(self.pdf_file) or not os.path.exists(self.log_file):
+            print("[ERROR] PDF or LOG file missing for layout check.")
+            return False
+
+        print(f"\n--- Running Layout Verification Gate: {os.path.basename(self.pdf_file)} ---")
+        passed = check_layout(self.pdf_file, self.log_file)
+        if passed:
+            print("[PASS] Layout verification passed.")
+        else:
+            print("[FAIL] Layout verification reported warnings/errors.")
+        return passed
+
+    def build_pgn(self) -> bool:
+        """
+        Build and synchronize PGN artifacts, followed by regression AST validation.
+        """
+        print(f"\n=======================================================")
+        print(f"BUILDING PGN: {self.course_id} - Chapter {self.chapter_num:02d}")
+        print(f"=======================================================")
+
+        # Normalize schema first
+        self.standardize_diagrams(write_back=True)
+
+        games = self.load_games_from_pgn()
+        print(f"Loaded {len(games)} games from source PGN.")
+
+        partitioned = self.partition_games(games)
+        for section_name, sec_games in partitioned.items():
+            print(f"  * {section_name}: {len(sec_games)} games")
+
+        written_paths = self.sync_pgn_artifacts(games, partitioned)
+        print(f"Synchronized {len(written_paths)} PGN files.")
+
+        valid = self.validate_pgn_artifacts(written_paths)
+        return valid
+
+    def build_tex(self) -> bool:
+        """
+        Compile LaTeX booklet and run layout quality gates.
+        """
+        print(f"\n=======================================================")
+        print(f"BUILDING TEX: {self.course_id} - Chapter {self.chapter_num:02d}")
+        print(f"=======================================================")
+
+        compiled = self.compile_tex()
+        if not compiled:
+            return False
+
+        layout_valid = self.validate_layout()
+        return layout_valid
+
+    def build_all(self) -> bool:
+        """Run complete build: PGN synthesis + validation, then LaTeX + layout check."""
+        pgn_ok = self.build_pgn()
+        tex_ok = self.build_tex()
+        return pgn_ok and tex_ok
