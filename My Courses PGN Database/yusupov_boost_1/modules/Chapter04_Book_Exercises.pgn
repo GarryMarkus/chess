@@ -1,0 +1,322 @@
+[Event "Exploiting weaknesses - Exercise 4-1"]
+[Site "Leningrad"]
+[Date "1948.??.??"]
+[Round "4.E01"]
+[White "White to move"]
+[Black "N. Aratovsky vs A. Tolush"]
+[Result "1-0"]
+[FEN "6k1/ppp1rn1p/3rN1p1/q2Pp3/2P5/8/PP2Q1PP/1K1RR3 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+
+{ EXERCISE 4-1 (*)
+Position given as a starting diagram.
+
+White to move and win (1 point).
+
+Target: Exploit Black's weaknesses on the kingside. [%csl Gf6,Ge6][%cal We2f3,Wf3f6] }
+1. Qf3 $1 { Threatening the decisive queen invasion to f6 (1 point). } 1... Rb6
+2. b3 ( 2. Qf6 $2 { Impatient try. } 2... Rxb2+ 3. Kxb2 Qb4+
+{ Black secures perpetual check. } ) 2... Qa3 3. Rd3 Qb4 4. Rc1 e4 5. Qf6 $1
+{ Decisive penetration. } 5... Rbxe6 6. dxe6 exd3 7. Rf1
+{ White forces mate or massive material gain. Black resigns. } 1-0
+
+
+
+[Event "Exploiting weaknesses - Exercise 4-2"]
+[Site "Prague"]
+[Date "1928.??.??"]
+[Round "4.E02"]
+[White "Black to move"]
+[Black "K. Opocensky vs S. Flohr"]
+[Result "0-1"]
+[FEN "5b2/p7/2p3p1/3k2Pp/P2r1B1P/1PR2PK1/8/8 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+
+{ EXERCISE 4-2 (**)
+Position given as a starting diagram.
+
+Black to move and win (2 points).
+
+Target: Exploit White's uncoordinated pieces and dark squares. [%csl Gc3,Gb4][%cal Wf8b4] }
+1... Bb4 $1
+{ Exploiting the dark squares and attacking the pinned c3-rook (1 point). } 2.
+Rc4 ( 2. Rc2 $2 { If White retreats to c2. } 2... Be1+
+{ White loses the bishop. } ) ( 2. Re3 { Defensive attempt. } 2... Rxf4 3. Kxf4
+Bd6+ { Skewering the king and winning decisive material (another 1 point). } )
+2... Be1+ 3. Kg2 Rxc4 4. bxc4+ Kxc4 5. Bb8 Bxh4 6. f4 a6 7. Be5 Kd5 8. f5 Kxe5
+{ Black converts the extra piece easily. White resigns. } 0-1
+
+
+
+[Event "Exploiting weaknesses - Exercise 4-3"]
+[Site "Hastings"]
+[Date "1932.??.??"]
+[Round "4.E03"]
+[White "White to move"]
+[Black "S. Flohr vs Sultan Khan"]
+[Result "1-0"]
+[FEN "2kr3r/p1pp1p2/1pn3p1/8/2PPN2p/8/PP3PPP/2KR3R w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+
+{ EXERCISE 4-3 (*)
+Position given as a starting diagram.
+
+White to move and gain a clear positional advantage (1 point).
+
+Target: Establish an outpost on f6. [%csl Gf6][%cal We4f6] }
+1. Nf6 $1 { Occupying the key outpost on f6 (1 point). } 1... g5 2. Rhe1
+{ Seizing the open e-file with the plan of d5 followed by invading the seventh rank. }
+2... d6 3. h3 Rdf8 4. f4 gxf4 5. Rf1 Rh6 6. Rxf4 Rg6 7. Rd2
+{ White dominates the board with complete control. Black resigns. } 1-0
+
+
+
+[Event "Exploiting weaknesses - Exercise 4-4"]
+[Site "Match"]
+[Date "1920.??.??"]
+[Round "4.E04"]
+[White "White to move"]
+[Black "A. Rubinstein vs A. Selezniev"]
+[Result "1-0"]
+[FEN "7r/2k4p/5R2/1ppp2P1/p6P/P1P3K1/2P5/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+
+{ EXERCISE 4-4 (*)
+Position given as a starting diagram.
+
+White to move and win (1 point).
+
+Target: Attack the isolated weakness on h7. [%csl Gh7][%cal Wf6h6] }
+1. Rh6 $1 { Targeting the backward pawn on h7; the threat is g6 (1 point). }
+1... b4 2. cxb4 cxb4 3. axb4 Ra8 4. Rxh7+ Kb6 5. Rf7 a3 6. Rf1 a2 7. Ra1 Kb5 8.
+g6 Kxb4 9. h5
+{ The connected passed pawns march forward decisively. Black resigns. } 1-0
+
+
+
+[Event "Exploiting weaknesses - Exercise 4-5"]
+[Site "Berlin"]
+[Date "1928.??.??"]
+[Round "4.E05"]
+[White "Black to move"]
+[Black "W. Schlage vs A. Nimzowitsch"]
+[Result "0-1"]
+[FEN "8/8/4k3/1p1b2pn/1P2p3/2P4P/3N3K/4N3 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+
+{ EXERCISE 4-5 (*)
+Position given as a starting diagram.
+
+Black to move and win (1 point).
+
+Target: Attack the c3-weakness and maneuver to e2. [%csl Gc3,Gf4][%cal Wh5f4,Wf4e2] }
+1... Nf4 $1
+{ Targeting the backward pawn on c3 and bringing the knight to e2 (1 point). }
+2. Nc2 Ne2 3. Nb1 Bc4 4. Kg2 Bd3 5. Nca3 Nf4+ 6. Kf2 Nd5 7. Kg3 e3 8. Kf3 Ke5
+9. c4 bxc4 10. b5 Kd6 11. b6 Kc6 12. b7 Kxb7 13. Nb5 Bxb1 14. Nd6+ Kc7 15. Nxc4
+Bf5 { Black secures a completely winning endgame. White resigns. } 0-1
+
+
+
+[Event "Exploiting weaknesses - Exercise 4-6"]
+[Site "Hanover"]
+[Date "1926.??.??"]
+[Round "4.E06"]
+[White "Black to move"]
+[Black "W. von Holzhausen vs A. Nimzowitsch"]
+[Result "0-1"]
+[FEN "4r3/pp4pp/2knr3/2p5/2P1p3/4N3/PPK3PP/4RR2 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+
+{ EXERCISE 4-6 (***)
+Position given as a starting diagram.
+
+Black to move and win (3 points).
+
+Target: Provoke a second weakness on the kingside. [%csl Gh2,Gh3][%cal We6h6] }
+1... Rh6 $1
+{ Attacking the h2-pawn and forcing White to compromise his kingside structure. }
+2. h3 Rg6 $1
+{ A profound maneuver provokes a second weakness on the kingside (3 points). }
+3. Re2 a6 4. Rf4 b5 5. b3 Rg5 6. g4 { Now h3 is a permanent target. } 6... Ree5
+7. Kc3 a5 8. Ref2 a4 9. bxa4 bxc4 10. Rf8 Re7 11. Re8 Rxe8 12. Nxc4 Nxc4 13.
+Kxc4 Ra8 14. Rf7 Rxa4+ 15. Kb3 Rb4+ 16. Kc3 Rb7 17. Rf5 Ra7 18. Kc4 Ra4+ 19.
+Kb3 Rd4 20. Re5 Kd6 21. Re8 Rd3+ 22. Kc4 Rxh3
+{ White's remaining pawns are captured one by one. Black converts the win. }
+0-1
+
+
+
+[Event "Exploiting weaknesses - Exercise 4-7"]
+[Site "Tunis"]
+[Date "1979.??.??"]
+[Round "4.E07"]
+[White "White to move"]
+[Black "Oushtati"]
+[Result "1-0"]
+[FEN "r3nrk1/pqn2pp1/1p2p2p/4P3/1P2N3/P4N2/2Q2PPP/2R1R1K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+
+{ EXERCISE 4-7 (**)
+Position given as a starting diagram.
+
+White to move and win (2 points).
+
+Target: Quietly strengthen the position and exploit the weak c6-square. [%csl Gc6][%cal Wf3d4] }
+1. Nd4 $1
+{ Intending to occupy c6 with the knight to paralyze Black's position (2 points). }
+1... Nd5 2. g3 g6 3. Re2 Ng7 4. Nd6 Qe7 5. Nc6 $1
+{ The knight dominates the outpost on c6. } 5... Qg5 6. Rd1 Nf5 7. Ne4 Qg4 8.
+Rxd5 Qxe2 9. Qxe2 exd5 10. Nf6+ Kg7 11. Nxd5
+{ White wins decisive material. Black resigns. } 1-0
+
+
+
+[Event "Exploiting weaknesses - Exercise 4-8"]
+[Site "Tunis"]
+[Date "1979.??.??"]
+[Round "4.E08"]
+[White "White to move"]
+[Black "G. Vallifuoco"]
+[Result "1-0"]
+[FEN "4b3/7p/3k2p1/p2pN1P1/P2P4/1Bb1PP2/5K2/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+
+{ EXERCISE 4-8 (*)
+Position given as a starting diagram.
+
+White to move and win (1 point).
+
+Target: Reroute the knight to win the h7-pawn. [%csl Gg4,Gf6,Rh7][%cal We5g4,Wg4f6] }
+1. Ng4 $1
+{ White reroutes the knight to f6 to pick off the h7-pawn (1 point). } 1... Bf7
+2. Nf6
+{ The h7-pawn falls and White's king easily infiltrates. Black resigns. } 1-0
+
+
+
+[Event "Exploiting weaknesses - Exercise 4-9"]
+[Site "Gelsenkirchen"]
+[Date "1999.??.??"]
+[Round "4.E09"]
+[White "White to move"]
+[Black "H. Schneider"]
+[Result "1-0"]
+[FEN "2rq1rk1/pp1n2pp/1np5/5p2/3P4/1PN1QBPP/P4P2/2RR2K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+
+{ EXERCISE 4-9 (*)
+Position given as a starting diagram.
+
+White to move and win a pawn by force (1 point).
+
+Target: Central breakthrough exploiting the weak c6-square. [%csl Gd5][%cal Wd4d5] }
+1. d5 $1 { Winning a pawn almost by force (1 point). } 1... cxd5 2. Nxd5 Rxc1
+3. Rxc1 Kh8 4. Nxb6 Nxb6 5. Bxb7
+{ White nets an extra pawn and dominates the open lines. } 1-0
+
+
+
+[Event "Exploiting weaknesses - Exercise 4-10"]
+[Site "Tunis"]
+[Date "1979.??.??"]
+[Round "4.E10"]
+[White "Black to move"]
+[Black "G. Vallifuoco"]
+[Result "0-1"]
+[FEN "2r3k1/p2nqppb/4p3/3pP1Pp/P6P/3PR3/2r1NPB1/R2Q2K1 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+
+{ EXERCISE 4-10 (**)
+Position given as a starting diagram.
+
+Black to move and win (2 points).
+
+Target: Activate the queen and attack the h4-pawn. [%csl Gb4,Gc4][%cal We7b4,Wd7b6] }
+1... Qb4 $1
+{ Activating the queen and attacking the weakness on h4 (2 points). } 2. d4 Nb6
+{ Targeting the weak c4-square. } 3. a5 Nc4 4. Rg3 Bg6 5. Nf4 Nb2
+{ The d4-pawn falls and Black secures complete control. } 6. Qe1 Qxd4 7. Nxg6
+fxg6 8. Bh3 R8c6 9. Qe3 Qxe3 10. Rxe3 d4 11. Rb3 d3 12. Raa3 d2 13. Rb8+ Kh7
+{ The passed d-pawn queens. White resigns. } 0-1
+
+
+
+[Event "Exploiting weaknesses - Exercise 4-11"]
+[Site "Moscow"]
+[Date "1980.??.??"]
+[Round "4.E11"]
+[White "White to move"]
+[Black "Kuzovkin"]
+[Result "1-0"]
+[FEN "1rb2bk1/1q3p2/pp4rp/2pPp2Q/P1B1P1p1/2N4P/1P3PP1/3R1RK1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+
+{ EXERCISE 4-11 (**)
+Position given as a starting diagram.
+
+White to move and win (2 points).
+
+Target: Unleash tactical pressure on the pin and passed pawn. [%csl Gd6][%cal Wd5d6,Wh5g6] }
+1. d6 $1 { Threatening to break through on g6 with check (1 point). } 1... Rg5
+2. Qxf7+ $1 Qxf7 3. Bxf7+ Kxf7 4. d7 Bxd7 5. Rxd7+ Ke6 6. Ra7 $1
+{ White emerges with a decisive rook invasion and passed pawns (another 1 point). }
+6... gxh3 7. g3 c4 8. Kh2 Bc5 9. Kxh3 Rbg8 10. Rxa6 h5 11. Nd5 h4 12. Kxh4 R5g7
+13. Kh3 Rh8+ 14. Kg2 Rhh7 15. Nxb6 Rh2+ 16. Kf3 Rf7+ 17. Ke2 Bxf2 18. Nd5+ Kd7
+19. Nf6+ Rxf6 20. Rxf6 Bxg3+ 21. Kf3 Bf4 22. Rb6
+{ White is totally winning. Black resigns. } 1-0
+
+
+
+[Event "Exploiting weaknesses - Exercise 4-12"]
+[Site "Nottingham"]
+[Date "1936.??.??"]
+[Round "4.E12"]
+[White "White to move"]
+[Black "S. Flohr vs J.R. Capablanca"]
+[Result "1-0"]
+[FEN "2q3k1/2r2pp1/bp3r1p/2np4/p2N4/P3P1Q1/1P3PPP/1BRR2K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+
+{ EXERCISE 4-12 (**)
+Position given as a starting diagram.
+
+White to move and gain a clear advantage (2 points).
+
+Target: Exploit Black's isolated d5-pawn and vulnerable king position. [%csl Gf5][%cal Wd4f5] }
+1. Nf5 $1
+{ A decisive outpost jump exploiting the vulnerable g7 and h6 squares (2 points). }
+1... Rg6 ( 1... Rxf5 { If Black sacrifices the exchange. } 2. Bxf5 Qxf5 3. Qxc7
+{ White wins easily. } ) 2. Nd6 $1 { Deflecting the queen and rook. } 2... Rxg3
+3. Nxc8 Rxg2+ 4. Kxg2 Rxc8 5. Ba2 Rc6 6. Bxd5 Rg6+ 7. Kh1 Nd3 8. Rc2 Rd6 9. Bf3
+Rf6 10. Be4 Rd6 11. Bxd3 Bxd3 12. f3 Bxc2 13. Rxd6 b5 14. Kg2 Bb3 15. Rb6 Bc4
+16. Kg3 Kf8 17. Kf4 Ke7 18. Ke5 Be2 19. f4 Bc4 20. Rb7+ Kf8 21. f5 f6+ 22. Kf4
+h5 23. e4 Be2 24. e5 fxe5+ 25. Kxe5 Bc4 26. Kf4 h4 27. Kg5
+{ White collects all kingside pawns. Black resigns. } 1-0
+
+
+

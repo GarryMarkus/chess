@@ -1,0 +1,163 @@
+[Event "Exploiting weaknesses - Euwe vs Flohr"]
+[Site "Amsterdam"]
+[Date "1939.??.??"]
+[Round "4.01"]
+[White "M. Euwe"]
+[Black "S. Flohr"]
+[Result "1-0"]
+[FEN "r3rbk1/pp1b1p1p/2p1pBp1/q7/3PP3/5Q2/PP2BPPP/2RR2K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Weakness of the Dark Squares"]
+
+{ Position given as a starting diagram.
+
+White exploits the weakness of the dark squares around the black king. [%csl Gf6,Gc5][%cal Wc1c5,Wf3h5] }
+1. Rc5 $1
+{ A surprising regrouping. The white rook arrives via the fifth rank to join the attack. White's position is so commanding that quieter play was also very strong. }
+( 1. a3 { Intending to double major pieces on the c-file and transfer to h3. }
+1... Rad8 2. Rc3 Re7 3. Qf4 Rde8 4. Rh3
+{ White builds an irresistible attack on the h-file. } ) 1... Qxa2 ( 1... Bxc5
+$2 { If Black captures the rook. } 2. dxc5 Qc7 3. Qe3
+{ Threatening the decisive queen invasion to h6. } 3... e5 4. Qh6
+{ White wins easily because Black has no minor pieces to cover the dark squares. }
+) 2. Rh5 $1 { Direct assault on the h7-square. } 2... e5 ( 2... gxh5 $2
+{ If Black captures the rook. } 3. Qg3+ Bg7 4. Bxg7
+{ Forced checkmate follows quickly. } ) ( 2... Bg7 3. Bxg7 Kxg7 4. Rxh7+ $1
+Kxh7 5. Qxf7+ Kh8 6. Rd3 { Decisive attack with mating nets. } ) ( 2... Qxb2 3.
+Bf1 Qc2 4. Be5 f5 5. Rxh7 Kxh7 6. Qh3+ Bh6 7. Bf4
+{ White wins decisive material. } ) 3. dxe5 Be6 4. Qf4
+{ White prepares to hammer the weakened h7-point. The bishop on f6 severely restricts all black defensive tries. }
+4... Qxb2 5. Bf1 Be7 6. Qh4 Bc5 7. Rh6 ( 7. Rxh7 $4 { Blunder attempt. } 7...
+Qxf2+ 8. Qxf2 Bxf2+ 9. Kxf2 Kxh7 { Black wins material. } ) 7... a5 8. Rd3 $1
+{ Reserves mobilized to defend f2 and prepare mating pressure. } 8... Bxf2+ 9.
+Qxf2 Qxf2+ 10. Kxf2 a4 11. Be2 $1
+{ Even with queens off the board, the dark-square assault continues unabated. }
+11... Ra5 ( 11... a3 12. g4 a2 13. Rxh7 Kxh7 14. Rh3+ Kg8 15. Rh8#
+{ Checkmate! } ) 12. g4 Rxe5 13. Bxe5 Bc4 14. Rdh3 Bxe2 15. Bf6 Re6 16. e5 Bxg4
+17. Rxh7 Rxf6+ ( 17... Bxh3 18. Rh8# { Checkmate! } ) 18. exf6
+{ The passed pawn and active rook easily decide the endgame. Black resigns. }
+1-0
+
+
+
+[Event "Exploiting weaknesses - Master Game 02"]
+[Site "Bugojno"]
+[Date "1986.??.??"]
+[Round "4.02"]
+[White "White"]
+[Black "A. Miles"]
+[Result "1-0"]
+[FEN "r1bqkb1r/5p1p/p2p2p1/2pPp3/Pp2P3/3B4/1PPN1PPP/R2Q1RK1 w kq - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Creating an Outpost and the Principle of Two Weaknesses"]
+
+{ Position given as a starting diagram.
+
+White has a natural outpost on c4. By advancing the a-pawn, White creates a second outpost on b6 and prepares to open the b-file against Black's queenside weaknesses. [%csl Gc4,Gb6][%cal Wa4a5,Wd2c4] }
+1. a5 $1
+{ Establishing a firm outpost on b6 and fixing the black backward pawn on a6. }
+1... Bh6 2. Nc4 O-O 3. c3 bxc3 ( 3... f5 { Alternative central thrust. } 4.
+cxb4 cxb4 5. Nb6 { The b4-pawn becomes an enduring weakness. } ) 4. bxc3 f5 5.
+Rb1 fxe4 6. Bxe4 Rf4 7. Qe2 Bf8 8. Nb6 Ra7 9. Nxc8 $1
+{ The knight was strong on b6, but it blocked the b-file. Cashing it in opens the file for the rooks to attack a6 directly. }
+9... Qxc8 10. Rb6 Be7 11. g3 Rf8 12. Kg2 Qd7 13. Ra1 $1
+{ Prophylaxis: defending against queenside counterplay before launching kingside expansion. }
+13... Rfa8 14. h4 $1
+{ The principle of two weaknesses: tying Black down to a6 on the queenside, then attacking on the kingside. }
+14... Bd8 15. Rbb1 Rb7 16. Rxb7 Qxb7 17. h5 $1
+{ Creating a second decisive weakness. Opposite-colored bishops favor the attacker who holds the initiative. }
+17... g5 18. Qg4 Qe7 19. h6 $1
+{ The wedge pawn on h6 paralyzes Black's kingside. } 19... Rb8 20. Bd3 Qf7 21.
+Bxa6 Qxd5+ 22. Kg1 e4 23. Bc8 Qe5 24. Qe6+ Kf8 25. Qxe5 dxe5 26. Bf5 Rb7 27. a6
+Ra7 28. Bxe4 g4 29. Bb7 $1
+{ Completely entombing Black's rook on a7. Black effectively plays a rook down. }
+29... Bg5 30. Ra5 Be7 31. Ra4 Kf7 32. Rxg4 Bf8 33. Kg2 Bxh6 34. Kf3 Bf8 35. Rh4
+h6 36. Ke4 Ke6 37. c4 { White controls the whole board. Black resigns. } 1-0
+
+
+
+[Event "Exploiting weaknesses - Botvinnik vs Chekhover"]
+[Site "Leningrad"]
+[Date "1938.??.??"]
+[Round "4.03"]
+[White "M. Botvinnik"]
+[Black "V. Chekhover"]
+[Result "1-0"]
+[FEN "3rr1k1/pp3pp1/2n2q1p/2p1p3/2P1Q3/2P1PB2/P4PPP/3R1RK1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Controlling the Central Outpost d5"]
+
+{ Position given as a starting diagram.
+
+Although White has doubled c-pawns, his firm control over the central d5-outpost and superior bishop activity guarantee a lasting positional advantage. [%csl Gd5][%cal Wd1d5,Wf3g4] }
+1. Rd5 { Occupying the central outpost. } 1... b6 ( 1... Rxd5 2. cxd5 Ne7 3. d6
+Qxd6 4. Qxb7 { White wins a pawn. } ) 2. Rfd1 Na5 3. h3 Rxd5 4. Rxd5 Qe7 5. Bg4
+{ Threatening to invade on d7. } 5... Qb7 6. Bf5 $1
+{ Renewing the threats against d7 and the e5-pawn. } 6... Qb8 ( 6... g6 7. Bxg6
+fxg6 8. Qxg6+ Kf8 9. Rd6 { Decisive invasion. } ) 7. Rd7 Rd8 8. Qxe5 $1 Nxc4 (
+8... Qxe5 9. Rxd8+ { Winning a rook on the spot. } ) 9. Qxb8 Rxb8 10. Be4 $1
+{ Coordinating against the backward f7-weakness while keeping Black's knight stranded. }
+10... Na3 11. Bd5 Rf8 12. e4 a5 13. c4 b5 14. cxb5 Nxb5 15. e5 a4 16. f4 Nd4
+17. Kf2 g5 18. g3 gxf4 19. gxf4 Ne6 20. Ke3 c4 21. f5 Nc5 22. Rc7 Nd3 23. e6
+fxe6 24. fxe6 Re8 25. e7+ Kg7 26. Bc6
+{ A masterpiece of positional restriction and exploiting outposts. Black resigns. }
+1-0
+
+
+
+[Event "Exploiting weaknesses - Feigin vs Flohr"]
+[Site "Kemeri"]
+[Date "1937.??.??"]
+[Round "4.04"]
+[White "M. Feigin"]
+[Black "S. Flohr"]
+[Result "0-1"]
+[FEN "4rr1k/1p1q3p/p1pb4/3p4/3P3N/3R1PPn/PP4Q1/2R1B2K b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Breaking Up the Kingside Pawn Structure"]
+
+{ Position given as a starting diagram.
+
+The compact white pawn shelter around the king is shattered by an exchange on h4, provoking irreversible dark-square weaknesses. [%csl Gh4,Gf5][%cal Wd6e7,Wd7f5] }
+1... Be7 $1 { Attacking the knight defending the weak points. } ( 1... Rg8
+{ Also an active attacking try. } ) 2. Bd2 Bxh4 3. gxh4 Qf5
+{ Forking the rook on d3 and infiltrating through the weakened light squares. }
+4. Rb3 Rg8 5. Qh2 Re6 { Threatening to double rooks on the g-file. } 6. Rf1
+Nf2+ $1 { Decisive deflection sacrifice forcing checkmate. } 7. Qxf2 ( 7. Rxf2
+Qb1+ 8. Rf1 Qxf1+ { Checkmate! } ) 7... Qh3+ 8. Qh2 Qxf1+ { White resigns. }
+0-1
+
+
+
+[Event "Exploiting weaknesses - Renet vs Master Game"]
+[Site "Dubai"]
+[Date "1986.??.??"]
+[Round "4.05"]
+[White "O. Renet"]
+[Black "Black"]
+[Result "0-1"]
+[FEN "2rr2k1/4q1pp/1pbRp1n1/p1p1Pp2/P1P1p3/1PQ1P1P1/1B3PBP/3R2K1 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Repositioning Knights to Defend Weak Points"]
+
+{ Position given as a starting diagram.
+
+White possesses an apparently dangerous outpost on d6, but can only support it with major pieces. Black masterfully redeploys the knight to fortify the critical defensive squares. [%csl Gd6,Gf7][%cal Wg6h8,Wh8f7] }
+1... Nh8 $1
+{ Rerouting the knight via h8 to f7 to eliminate White's pressure on d6. } 2.
+Kf1 Nf7 3. Rxd8+ Rxd8 4. Rxd8+ Qxd8
+{ Black stands better as both white bishops are completely passive. White resigns. }
+0-1
+
+
+
