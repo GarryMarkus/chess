@@ -58,12 +58,14 @@
   \end{figure}
 }
 
+\providecommand{\diagramscale}{0.88\linewidth}
+
 % Exercise block macro for books
 \newcommand{\exblock}[4]{%
   \begin{minipage}[t]{0.48\textwidth}
   \vspace{0pt}
   \centering
-  \begin{minipage}{0.80\linewidth}
+  \begin{minipage}{\diagramscale}
     \makebox[\linewidth][r]{#4}\par
     \vspace{2pt}
     \includegraphics[width=\linewidth]{#1}
@@ -78,7 +80,7 @@
   \begin{minipage}[t]{0.48\textwidth}
   \vspace{0pt}
   \centering
-  \begin{minipage}{0.80\linewidth}
+  \begin{minipage}{\diagramscale}
     \makebox[\linewidth][r]{#4}\par
     \vspace{2pt}
     \includegraphics[width=\linewidth]{#1}
