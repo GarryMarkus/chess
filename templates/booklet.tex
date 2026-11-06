@@ -15,6 +15,10 @@
 % pages to fill naturally without huge gaps at the bottom.
 \flushbottom
 
+\newcommand{\theorydiagramscale}{0.86\linewidth}
+\newcommand{\theorythreedscale}{0.70\linewidth}
+\renewcommand{\diagramscale}{0.82\linewidth}
+
 \begin{document}
 
 \begin{titlepage}
@@ -46,8 +50,28 @@
 \section*{Solutions}
 \addcontentsline{toc}{section}{Solutions}
 
-\begin{description}[leftmargin=1.5em, labelindent=0pt, itemindent=-1.5em]
+\vspace{-0.15cm}
+\begin{multicols}{2}
+\raggedright
+{\small
+\begin{description}[leftmargin=0em, itemsep=1.2pt, parsep=0pt, topsep=0pt]
 {{SOLUTIONS}}
 \end{description}
+}
+\end{multicols}
+
+\vspace{0.1cm}
+\noindent
+\textbf{\large Scoring}
+
+\vspace{0.05cm}
+{\centering
+{{SCORING_TABLE}}\par
+}
+
+\vspace{0.1cm}
+{\centering
+\small\textit{{{SCORING_ADVICE}}}\par
+}
 
 \end{document}

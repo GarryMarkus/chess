@@ -24,10 +24,12 @@ Extra requirements: [e.g., include Move-by-Move Q&A, coach notes, verify against
 6. **Visual Annotations (Rule D)**: Standardized arrows (`[%cal ...]`) and highlights (`[%csl ...]`) follow the Green (played/plan), Red (threat/weakness), Yellow (supporting/alternative), Blue (extra) color convention (1–4 per position).
 7. **Authorship & Persona Elimination (Rule E)**: Ensure "Garry Markus" is prominently displayed on the cover page; zero external book titles, zero external author names in headers, tags, or comments; if the author was a player in an illustrative game, replace their name with `"White"` or `"Black"`; objective third-person analytical voice throughout.
 8. **Technical PGN Quality (Rule F & G)**: All moves legal SAN, properly nested variations, no `}` inside comments, clean UTF-8. One PGN per module, edited in place with matching module name.
-9. **Layout & Compilation (For Booklets)**: Run `tools/build.py` to ensure clean XeLaTeX compilation and zero underfull/overfull box warnings via `tools/check_layout.py` (`fill_ratio >= 0.58` on theory pages).
+9. **Layout & Compilation (For Booklets)**: Run `tools/build.py` or chapter assemble scripts to ensure clean XeLaTeX compilation and zero underfull/overfull box warnings via `tools/check_layout.py` (`fill_ratio >= 0.58` on theory pages). Exactly zero half-empty pages. Follow the mathematically budgeted page structure: 2 diagrams per theory page (scaled with `\theorydiagramscale`), 3 diagrams per theory page when needed (scaled with `\theorythreedscale`), 6 exercises per page across 2 full pages (scaled with `\diagramscale`), and a dense 2-column solutions + scoring rubric section flush on the final page.
 10. **Automated Validation**: Run `python docs/validate_pgn.py <path_to_pgn>` to verify zero linter errors before completion.
+11. **Source Fidelity & Zero Padding**: Maintain 100% exact fidelity to the source book structure, instructions, point values, and test rubrics. Purge all external padding, third-party Lichess puzzles, and AI-generated filler.
 
 ---
 
 ### Change Log
+- 2026-11-07: Added zero-waste layout standards, diagram scaling macros, and exact source fidelity rules
 - 2026-10-20: PGN standards added

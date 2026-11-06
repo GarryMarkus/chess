@@ -1,373 +1,290 @@
 [Event "Mating Motifs - Exercise 01"]
-[Site "M. Marco – Salter, Czernowitz 1929"]
-[Date "2026.10.11"]
+[Site "Czernowitz"]
+[Date "1929.??.??"]
 [Round "1.21"]
-[White "White to move"]
-[Black "Anastasia's mate"]
-[Result "*"]
+[White "M. Marco"]
+[Black "Salter"]
+[Result "1-0"]
 [FEN "3r1rk1/pp3ppp/3pn3/1qpN4/5PP1/P5PQ/1PP5/1K1R4 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
 [Section "Book Exercises"]
-[ExerciseNumber "1-1"]
-[Difficulty "★"]
-[Points "1 point"]
+[Topic "Anastasia's mate"]
 
-{ BOOK EXERCISE 1-01: ANASTASIA'S MATE
-Position given as a starting diagram.
+{ Position given as a starting diagram.
 
-White to move and win. Position given as a starting diagram. Calculate the forced mating breakthrough!
-
-Game: M. Marco – Salter, Czernowitz 1929
-Difficulty: ★ | Award: 1 point [%csl Ge7,Gh7,Gg8][%cal Nd5e7,Qh3h7,Rd1h1] }
+Test Exercise 1-1 (*): White to move. Find the forced mating sequence. [%csl Ge7,Gh7][%cal Wd5e7,Wh3h7] }
 1. Ne7+
-{ Cuts off escape squares and prepares the mating combination. [%csl Gg8][%cal Nd5e7] }
-( 1. Qxh7+ { Premature sacrifice. [%cal Qh3h7] } 1... Kxh7 2. Rh1+
-{ [%cal Rd1h1] } 2... Kg6 { King escapes! [%csl Gg6] } 3. Ne7+ { [%cal Nd5e7] }
-3... Kf6 4. Nd5+ { Perpetual check only (=). [%cal Ne7d5] } ) 1... Kh8 2. Qxh7+
-{ The classic queen sacrifice forces open the h-file! [%csl Rh7][%cal Qh3h7] }
-2... Kxh7 3. Rh1#
-{ Anastasia's checkmate! (1 point) [%csl Rh7,Ge7][%cal Rd1h1] } *
+{ Anastasia's motif begins with the knight seal. [%csl Ge7][%cal Wd5e7] } ( 1.
+Qxh7+ Kxh7 2. Rh1+ Kg6 3. Ne7+ Kf6 4. Nd5+
+{ Only leads to a perpetual repetition. } ) 1... Kh8 2. Qxh7+
+{ The classic queen sacrifice opens the h-file. [%csl Gh7][%cal Wh3h7] } 2...
+Kxh7 3. Rh1#
+{ Anastasia's mate. Award 1 point. [%csl Gh7,Gg6,Gg8][%cal Wh1h7,We7g8,We7g6] }
+1-0
 
 
 
 [Event "Mating Motifs - Exercise 02"]
-[Site "E. Jackson – D. Baird, England – USA 1896"]
-[Date "2026.10.11"]
+[Site "England - USA"]
+[Date "1896.??.??"]
 [Round "1.22"]
-[White "White to move"]
-[Black "The queen + rook battery"]
-[Result "*"]
+[White "E. Jackson"]
+[Black "D. Baird"]
+[Result "1-0"]
 [FEN "6R1/2p1qr1k/1p1p1r1p/p3p3/2P1P3/2P3Q1/PP3P2/2K3R1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
 [Section "Book Exercises"]
-[ExerciseNumber "1-2"]
-[Difficulty "★"]
-[Points "1 point"]
+[Topic "The queen + rook battery"]
 
-{ BOOK EXERCISE 1-02: THE QUEEN + ROOK BATTERY
-Position given as a starting diagram.
+{ Position given as a starting diagram.
 
-White to move and win. Position given as a starting diagram. Find the stunning heavy piece sacrifice!
-
-Game: E. Jackson – D. Baird, England – USA 1896
-Difficulty: ★ | Award: 1 point [%csl Gh8,Gg8][%cal Rg8h8,Qg3g8] }
+Test Exercise 1-2 (*): White to move. Find the decisive continuation. [%csl Gh8,Gg8][%cal Wg8h8,Wg3g8] }
 1. Rh8+
-{ Brilliant deflection sacrifice, forcing the king into the mating square! [%csl Rh8][%cal Rg8h8] }
+{ Deflecting the black king onto the mating square. [%csl Gh8][%cal Wg8h8] }
 1... Kxh8 2. Qg8#
-{ Checkmate! Supported by the rook on g1. (1 point) [%csl Rh8][%cal Qg3g8] } *
+{ Checkmate by the queen-rook battery. Award 1 point. [%csl Gg8][%cal Wg3g8] }
+1-0
 
 
 
 [Event "Mating Motifs - Exercise 03"]
-[Site "E. Canal – N.N., Simultaneous game 1934"]
-[Date "2026.10.11"]
+[Site "Simultaneous game"]
+[Date "1934.??.??"]
 [Round "1.23"]
-[White "White to move"]
-[Black "Boden's mate"]
-[Result "*"]
+[White "E. Canal"]
+[Black "N.N."]
+[Result "1-0"]
 [FEN "2kr2nr/pp1n1ppp/2p1p3/8/1P1P1B2/2N2Q1P/1PPKBPP1/7q w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
 [Section "Book Exercises"]
-[ExerciseNumber "1-3"]
-[Difficulty "★"]
-[Points "1 point"]
+[Topic "Boden's mate"]
 
-{ BOOK EXERCISE 1-03: BODEN'S MATE
-Position given as a starting diagram.
+{ Position given as a starting diagram.
 
-White to move and win. Position given as a starting diagram. Uncork the legendary Peruvian Immortal combination!
-
-Game: E. Canal – N.N., Simultaneous game 1934
-Difficulty: ★ | Award: 1 point [%csl Gc6,Ga6][%cal Qf3c6,Be2a6] }
+Test Exercise 1-3 (*): White to move. Find the tactical breakthrough. [%csl Gc6,Ga6][%cal Wf3c6,We2a6] }
 1. Qxc6+
-{ The immortal queen sacrifice! Demolishing the c6 pawn to open the diagonal for the bishop. [%csl Rc6][%cal Qf3c6] }
+{ The thematic queen sacrifice rips open the diagonal. [%csl Gc6][%cal Wf3c6] }
 1... bxc6 2. Ba6#
-{ Boden's checkmate! The bishops cross lethal paths. (1 point) [%csl Rc8,Gf4][%cal Be2a6] }
-*
+{ Boden's mate. Award 1 point. [%csl Ga6,Gf4][%cal Wa6c8,Wf4d6] } 1-0
 
 
 
 [Event "Mating Motifs - Exercise 04"]
-[Site "K. Ojanen – M. Peretz, Siegen Olympiad 1970"]
-[Date "2026.10.11"]
+[Site "Siegen Olympiad"]
+[Date "1970.??.??"]
 [Round "1.24"]
-[White "White to move"]
-[Black "The Arabian mate"]
-[Result "*"]
+[White "K. Ojanen"]
+[Black "M. Peretz"]
+[Result "1-0"]
 [FEN "5r2/p3Qnkp/1p3Np1/2p3P1/3q4/5P2/PP3R2/4R1K1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
 [Section "Book Exercises"]
-[ExerciseNumber "1-4"]
-[Difficulty "★"]
-[Points "1 point"]
+[Topic "The Arabian mate"]
 
-{ BOOK EXERCISE 1-04: THE ARABIAN MATE
-Position given as a starting diagram.
+{ Position given as a starting diagram.
 
-White to move and win. Position given as a starting diagram. Shatter Black's defenses with an Arabian mate combination!
-
-Game: K. Ojanen – M. Peretz, Siegen Olympiad 1970
-Difficulty: ★ | Award: 1 point [%csl Gf8,Gg8][%cal Qe7f8,Nf6g8] }
+Test Exercise 1-4 (*): White to move. Find the forced finish. [%csl Gf8,Gg8][%cal We7f8,We1e8] }
 1. Qxf8+
-{ White sacrifices the queen to force the king onto the back rank! [%csl Rf8][%cal Qe7f8] }
-1... Kxf8 2. Re8+ { Cutting off the king's retreat. [%cal Re1e8] } 2... Kg7 3.
-Rg8#
-{ Arabian mate! Supported by the knight on f6. (1 point) [%csl Rg7,Gf6][%cal Re8g8] }
-*
+{ Deflecting the defender and driving the king into an inescapable net. Black resigned. Award 1 point. [%csl Gf8][%cal We7f8] }
+1... Kxf8 2. Re8+ Kg7 3. Rg8#
+{ The Arabian mate. [%csl Gg8,Gf6][%cal Wg8g7,Wf6g8,Wf6h7] } 1-0
 
 
 
 [Event "Mating Motifs - Exercise 05"]
-[Site "M. Shereshevsky – V. Kupreichik, Minsk 1976"]
-[Date "2026.10.11"]
+[Site "Minsk"]
+[Date "1976.??.??"]
 [Round "1.25"]
-[White "Black to move"]
-[Black "The queen + bishop battery"]
-[Result "*"]
+[White "M. Shereshevsky"]
+[Black "V. Kupreichik"]
+[Result "0-1"]
 [FEN "r1b2r1k/ppb2ppB/3q4/8/2PN1n1Q/PP6/1B3PPP/R4RK1 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
 [Section "Book Exercises"]
-[ExerciseNumber "1-5"]
-[Difficulty "★"]
-[Points "1 point"]
+[Topic "The queen + bishop battery"]
 
-{ BOOK EXERCISE 1-05: THE QUEEN + BISHOP BATTERY
-Position given as a starting diagram.
+{ Position given as a starting diagram.
 
-Black to move and win. Position given as a starting diagram. Find the quickest decisive blow!
-
-Game: M. Shereshevsky – V. Kupreichik, Minsk 1976
-Difficulty: ★ | Award: 1 point [%csl Gh2,Gh3][%cal Nf4h3,Qd6h2] }
-1... Nh3+
-{ Discovered attack along the b8-h2 diagonal! White resigned. [%csl Gh1][%cal Nf4h3] }
-2. gxh3 { Defensive try capturing with the pawn. } ( 2. Qxh3
-{ Defensive try giving up the queen. } 2... Bxh3
-{ Decisive material advantage (-+). (1 point) [%cal Bc8h3] } ) 2... Qxh2#
-{ Checkmate along the battery diagonal! (1 point) [%csl Rh2][%cal Qd6h2] } *
+Test Exercise 1-5 (*): Black to move. Exploit the queen-bishop battery. [%csl Gh3,Gh2][%cal Wf4h3,Wd6h2] }
+1... Nh3+ { Discovered check uncovering the battery. [%csl Gh3][%cal Wf4h3] }
+2. Qxh3 ( 2. gxh3 Qxh2# { Checkmate along the battery diagonal. } ) 2... Bxh3
+{ White resigned. Award 1 point. } 0-1
 
 
 
 [Event "Mating Motifs - Exercise 06"]
-[Site "M. Gurevich – N. Short, Rotterdam 1990"]
-[Date "2026.10.11"]
+[Site "Rotterdam"]
+[Date "1990.??.??"]
 [Round "1.26"]
-[White "White to move"]
-[Black "Mate along open lines"]
-[Result "*"]
+[White "M. Gurevich"]
+[Black "N. Short"]
+[Result "1-0"]
 [FEN "5r1k/6p1/p2p1rRp/2pPpq1Q/8/PPp1P3/5P1R/K7 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
 [Section "Book Exercises"]
-[ExerciseNumber "1-6"]
-[Difficulty "★"]
-[Points "1 point"]
+[Topic "Mate along open lines"]
 
-{ BOOK EXERCISE 1-06: MATE ALONG OPEN LINES
-Position given as a starting diagram.
+{ Position given as a starting diagram.
 
-White to move and win. Position given as a starting diagram. Rip open the h-file for the double rooks!
-
-Game: M. Gurevich – N. Short, Rotterdam 1990
-Difficulty: ★ | Award: 1 point [%csl Gh6,Gg7][%cal Qh5h6,Rh2h6] }
-1. Qxh6+
-{ Ripping open the king's defensive shield! Black cannot survive. [%csl Rh6][%cal Qh5h6] }
-1... gxh6 ( 1... Kg8 { King tries to flee to the g-file. } 2. Rxg7#
-{ Checkmate on g7! (1 point) [%csl Rg7][%cal Rg6g7] } ) 2. Rhxh6#
-{ Checkmate along the h-file! (1 point) [%csl Rh8][%cal Rh2h6] } *
+Test Exercise 1-6 (*): White to move. Crack open the opposing king position. [%csl Gh6,Gh8][%cal Wh5h6,Wh2h6] }
+1. Qxh6+ { Breaching the fortress along open lines. [%csl Gh6][%cal Wh5h6] }
+1... gxh6 ( 1... Kg8 2. Qxg7# { Direct mate. } ) 2. Rhxh6#
+{ Checkmate along the open h-file. Award 1 point. [%csl Gh6][%cal Wh6h8] } 1-0
 
 
 
 [Event "Mating Motifs - Exercise 07"]
-[Site "J. Blackburne – W. Steinitz, London 1883"]
-[Date "2026.10.11"]
+[Site "London"]
+[Date "1883.??.??"]
 [Round "1.27"]
-[White "White to move"]
-[Black "The queen + rook battery"]
-[Result "*"]
+[White "J. Blackburne"]
+[Black "W. Steinitz"]
+[Result "1-0"]
 [FEN "r1n3k1/pp2q2p/2ppr1pQ/4p3/8/2N4R/PPP3PP/5RK1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
 [Section "Book Exercises"]
-[ExerciseNumber "1-7"]
-[Difficulty "★"]
-[Points "1 point"]
+[Topic "The queen + rook battery"]
 
-{ BOOK EXERCISE 1-07: THE QUEEN + ROOK BATTERY
-Position given as a starting diagram.
+{ Position given as a starting diagram.
 
-White to move and win. Position given as a starting diagram. Deflect the defender and deliver mate!
-
-Game: J. Blackburne – W. Steinitz, London 1883
-Difficulty: ★ | Award: 1 point [%csl Gf8,Gh7][%cal Rf1f8,Qh6h7] }
+Test Exercise 1-7 (*): White to move. Calculate the decisive deflection. [%csl Gf8,Gh7][%cal Wf1f8,Wh6h7] }
 1. Rf8+
-{ Deflecting the black queen away from defending h7! [%csl Rf8][%cal Rf1f8] }
+{ The deflective decoy removes the black queen from guarding the critical square. [%csl Gf8][%cal Wf1f8] }
 1... Qxf8 2. Qxh7#
-{ Checkmate on h7! Protected by the rook on h3. (1 point) [%csl Rh7][%cal Qh6h7] }
-*
+{ The queen + rook battery delivers checkmate. Award 1 point. [%csl Gh7][%cal Wh6h7] }
+1-0
 
 
 
 [Event "Mating Motifs - Exercise 08"]
-[Site "E. Lobron – S. Bouaziz, Hanover 1983"]
-[Date "2026.10.11"]
+[Site "Hanover"]
+[Date "1983.??.??"]
 [Round "1.28"]
-[White "White to move"]
-[Black "Mate along open lines"]
-[Result "*"]
+[White "E. Lobron"]
+[Black "S. Bouaziz"]
+[Result "1-0"]
 [FEN "4rr1k/p4pb1/5R1p/1p2q3/3p4/3P2R1/PP1Q2BP/7K w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
 [Section "Book Exercises"]
-[ExerciseNumber "1-8"]
-[Difficulty "★"]
-[Points "1 point"]
+[Topic "Mate along open lines"]
 
-{ BOOK EXERCISE 1-08: MATE ALONG OPEN LINES
-Position given as a starting diagram.
+{ Position given as a starting diagram.
 
-White to move and win. Position given as a starting diagram. Force mate with the rook battery!
-
-Game: E. Lobron – S. Bouaziz, Hanover 1983
-Difficulty: ★ | Award: 1 point [%csl Gh6,Gg7][%cal Qd2h6,Rf6h6] }
+Test Exercise 1-8 (*): White to move. Find the accurate sacrifice. [%csl Gh6][%cal Wd2h6,Wg3h3] }
 1. Qxh6+
-{ Sacrificing the queen to tear apart the defensive barricade! [%csl Rh6][%cal Qd2h6] }
-( 1. Rxh6+ { Inaccurate capture allowing the king to slip away. } 1... Kg8
-{ The king escapes the mating net. [%csl Gg8] } ) 1... Bxh6 ( 1... Kg8
-{ King attempts to flee. } 2. Rxg7#
-{ Checkmate! (1 point) [%csl Rg7][%cal Rg3g7] } ) 2. Rxh6#
-{ Checkmate! (1 point) [%csl Rh6][%cal Rf6h6] } *
+{ Sacrificing the queen to break open the h-file. [%csl Gh6][%cal Wd2h6] } ( 1.
+Rxh6+ { This alternative is not so good, due to the king fleeing. } 1... Kg8 )
+1... Bxh6 ( 1... Kg8 2. Rxg7# { Immediate mate. } ) 2. Rxh6#
+{ Mate along open lines. Award 1 point. [%csl Gh6][%cal Wh6h8] } 1-0
 
 
 
 [Event "Mating Motifs - Exercise 09"]
-[Site "J. Loewenthal – A. Anderssen, London 1851"]
-[Date "2026.10.11"]
+[Site "London"]
+[Date "1851.??.??"]
 [Round "1.29"]
-[White "White to move"]
-[Black "The Arabian mate"]
-[Result "*"]
+[White "J. Loewenthal"]
+[Black "A. Anderssen"]
+[Result "1-0"]
 [FEN "r4r1k/ppn4p/2p2N2/4P3/2pP1N2/5K2/PPP5/6R1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
 [Section "Book Exercises"]
-[ExerciseNumber "1-9"]
-[Difficulty "★★"]
-[Points "1 point"]
+[Topic "The Arabian mate"]
 
-{ BOOK EXERCISE 1-09: THE ARABIAN MATE
-Position given as a starting diagram.
+{ Position given as a starting diagram.
 
-White to move and win. Position given as a starting diagram. Uncork the Arabian mating maneuver!
-
-Game: J. Loewenthal – A. Anderssen, London 1851
-Difficulty: ★★ | Award: 1 point [%csl Gg6,Gh1,Gh7][%cal Nf4g6,Rg1h1] }
+Test Exercise 1-9 (**): White to move. Set up the Arabian mate. [%csl Gg6,Gh7][%cal Wf4g6,Wg1h1] }
 1. Ng6+
-{ The knight jumps to g6 with check, opening the h-file! [%csl Rg6][%cal Nf4g6] }
-1... hxg6 ( 1... Kg7 { King attempts to flee to the g-file. } 2. Nxf8+
-{ Winning decisive material! [%cal Nf4f8] } 2... Kxf8 3. Nxh7+
-{ White is completely winning. [%cal Nf6h7] } ) 2. Rh1+
-{ Checking along the open h-file! [%cal Rg1h1] } 2... Kg7 3. Rh7#
-{ Checkmate! The rook and knight dominate the corner. (1 point) [%csl Rh7,Gf6][%cal Rh1h7] }
-*
+{ Decisive knight sacrifice forcing the opening of the h-file. [%csl Gg6][%cal Wf4g6] }
+1... hxg6 ( 1... Kg7 { Defending actively, but White still wins comfortably. }
+2. Nxf8+ Kxf8 3. Nxh7+ { Decisive material advantage. } ) 2. Rh1+
+{ Bringing the rook into the attack. Black resigned, in view of the mating finish. Award 1 point. [%csl Gh1][%cal Wg1h1] }
+2... Kg7 3. Rh7# { Arabian mate. [%csl Gh7,Gf6][%cal Wh1h7,Wf6h7,Wf6g8] } 1-0
 
 
 
 [Event "Mating Motifs - Exercise 10"]
-[Site "N.N. – P. Morphy, New Orleans 1857"]
-[Date "2026.10.11"]
+[Site "New Orleans"]
+[Date "1857.??.??"]
 [Round "1.30"]
-[White "Black to move"]
-[Black "Anastasia's mate"]
-[Result "*"]
+[White "N.N."]
+[Black "P. Morphy"]
+[Result "0-1"]
 [FEN "k1r5/1p4pq/p7/5n2/3nQ3/P7/RPP2PPP/2B2RK1 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
 [Section "Book Exercises"]
-[ExerciseNumber "1-10"]
-[Difficulty "★★★"]
-[Points "2 points"]
+[Topic "Anastasia's mate"]
 
-{ BOOK EXERCISE 1-10: ANASTASIA'S MATE
-Position given as a starting diagram.
+{ Position given as a starting diagram.
 
-Black to move and win. Position given as a starting diagram. Masterpiece combination by Paul Morphy!
-
-Game: N.N. – P. Morphy, New Orleans 1857
-Difficulty: ★★★ | Award: 2 points [%csl Gg3,Ge2][%cal Nf5g3,Qh7h2] }
+Test Exercise 1-10 (***): Black to move. A difficult puzzle combining multiple mating motifs. [%csl Gg3,Ge2,Gh2][%cal Wf5g3,Wd4e2,Wh7h2] }
 1... Ng3
-{ Brilliant knight sacrifice deflecting White's queen away from the defense! [%csl Gg3][%cal Nf5g3] }
-2. Qxd4 ( 2. Qxh7 { Defensive try capturing the black queen. } 2... Nde2#
-{ Checkmate with the second knight! (1 point) [%csl Rh1][%cal Nd4e2] } ) 2...
-Ne2+ { Forcing the king into the corner! [%csl Rh1][%cal Nd4e2] } 3. Kh1 Qxh2+
-{ The immortal queen sacrifice! [%csl Rh2][%cal Qh7h2] } ( 3... Nxd4
-{ Taking the queen is good, but misses the forced checkmate! (1 point) } ) 4.
-Kxh2 Rh8+ { Checking along the open file! [%cal Rc8h8] } 5. Bh6 Rxh6+
-{ [%cal Rh8h6] } 6. Qh4 Rxh4#
-{ Anastasia's checkmate! (2 points) [%csl Rh2,Ge2][%cal Rh6h4] } *
+{ A brilliant quiet interference move. Award 1 point. [%csl Gg3][%cal Wf5g3] }
+2. Qxd4 ( 2. Qxh7 Nde2# { Arabian and Anastasia hybrid mate. } ) 2... Ne2+ 3.
+Kh1 Qxh2+
+{ The classic Anastasia queen sacrifice. Stronger than taking the queen! Award 2 points. [%csl Gh2][%cal Wh7h2] }
+( 3... Nxd4
+{ If you chose this recapture, you only get 1 point. Black is winning, but misses the faster mate. }
+) 4. Kxh2 Rh8+ 5. Bh6 Rxh6+ 6. Qh4 Rxh4#
+{ Anastasia's mate completed. [%csl Gh4,Gg1,Gg3][%cal Wh4h2,We2g1,We2g3] } 0-1
 
 
 
 [Event "Mating Motifs - Exercise 11"]
-[Site "Gnauk – Böm, Prague 1977"]
-[Date "2026.10.11"]
+[Site "Prague"]
+[Date "1977.??.??"]
 [Round "1.31"]
-[White "White to move"]
-[Black "The queen + bishop battery"]
-[Result "*"]
+[White "Gnauk"]
+[Black "Böm"]
+[Result "1-0"]
 [FEN "5r1k/1p1br2p/pqnbpp2/3p4/3P4/P1NQ1N2/1PB2PPP/R3R1K1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
 [Section "Book Exercises"]
-[ExerciseNumber "1-11"]
-[Difficulty "★★"]
-[Points "2 points"]
+[Topic "The queen + bishop battery"]
 
-{ BOOK EXERCISE 1-11: THE QUEEN + BISHOP BATTERY
-Position given as a starting diagram.
+{ Position given as a starting diagram.
 
-White to move and win. Position given as a starting diagram. Win material using battery pressure!
-
-Game: Gnauk – Böm, Prague 1977
-Difficulty: ★★ | Award: 2 points [%csl Gd5,Ge7][%cal Nc3d5,Re1e7] }
+Test Exercise 1-11 (**): White to move. Undermine the defense against the queen-bishop battery. [%csl Gd5,Ge7,Gh7][%cal Wc3d5,We1e7,Wd3h7] }
 1. Nxd5
-{ Eliminating the key defensive pawn with tactical clarity! [%csl Gd5][%cal Nc3d5] }
+{ Eliminating the key defensive central pawn. Award 2 points. [%csl Gd5][%cal Wc3d5] }
 1... exd5 2. Rxe7
-{ Winning decisive material! Black has no defence against queen checkmate on h7. (2 points) [%csl Ge7,Gh7][%cal Re1e7] }
-2... f5 { Attempting to shut the diagonal. } 3. Rxd7
-{ White simply takes the bishop on d7 with a completely winning position. } *
+{ White eliminates the critical defender of the kingside. Black has no good defence against the threat of checkmate on h7. If Black pushes the f-pawn to block the bishop, White simply takes the undefended bishop on d7 with an easily winning position. [%csl Gh7][%cal Wd3h7] }
+1-0
 
 
 
 [Event "Mating Motifs - Exercise 12"]
-[Site "L. Karlsson – Rogard, Sweden 1978"]
-[Date "2026.10.11"]
+[Site "Sweden"]
+[Date "1978.??.??"]
 [Round "1.32"]
-[White "White to move"]
-[Black "Boden's mate"]
-[Result "*"]
+[White "L. Karlsson"]
+[Black "Rogard"]
+[Result "1-0"]
 [FEN "2kr1r2/pp1n3p/2p1bp2/8/5B2/8/PP2BP1P/2R1K1R1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
 [Section "Book Exercises"]
-[ExerciseNumber "1-12"]
-[Difficulty "★"]
-[Points "1 point"]
+[Topic "Boden's mate"]
 
-{ BOOK EXERCISE 1-12: BODEN'S MATE
-Position given as a starting diagram.
+{ Position given as a starting diagram.
 
-White to move and win. Position given as a starting diagram. Deliver Boden's mate with the rooks and bishops!
-
-Game: L. Karlsson – Rogard, Sweden 1978
-Difficulty: ★ | Award: 1 point [%csl Gc6,Ga6][%cal Rc1c6,Be2a6] }
+Test Exercise 1-12 (*): White to move. Spot the Boden's mate motif. [%csl Gc6,Ga6][%cal Wc1c6,We2a6] }
 1. Rxc6+
-{ Rook sacrifice shattering the c-pawn barrier! [%csl Rc6][%cal Rc1c6] } 1...
-bxc6 2. Ba6# { Boden's checkmate! (1 point) [%csl Rc8,Gf4][%cal Be2a6] } *
+{ The classic rook sacrifice destroys the king's pawn shield. [%csl Gc6][%cal Wc1c6] }
+1... bxc6 2. Ba6#
+{ Boden's mate delivered across the open diagonals. Award 1 point. [%csl Ga6,Gf4][%cal Wa6c8,Wf4d6] }
+1-0
 
 
 

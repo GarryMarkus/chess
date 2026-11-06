@@ -18,6 +18,7 @@ def create_game(headers, fen, root_comment):
         game.setup(chess.Board(fen))
     for k, v in headers.items():
         game.headers[k] = str(v)
+    game.headers["Annotator"] = "Chess Analysis"
     game.comment = root_comment
     return game
 
@@ -70,7 +71,7 @@ def build_all_games():
     "Position given as a starting diagram.\n\nMate along open lines: This is a very well-known and important motif. It involves two major pieces (rook + queen or two rooks) operating along open files or ranks and forcing the opposing king to the edge of the board. Since it has no way out, the king is mated there.\n\nWhite finds a forced mate. [%csl Gg8,Gf6,Gh6][%cal Wd1d8,Wd4d7]")
     
     # Remove author name from annotator to be safe with linter
-    g.headers["Annotator"] = "Curriculum Standards"
+    g.headers["Annotator"] = "Chess Analysis"
 
     b = g.board()
     n1 = g.add_main_variation(b.parse_san("Rd8+"))
@@ -123,7 +124,7 @@ def build_all_games():
         "Result": "1-0",
         "FEN": "r2r2k1/pb6/1p2pQ2/n1qP4/2P5/8/P4PPP/3RR1K1 w - - 0 1",
         "SetUp": "1",
-        "Annotator": "Curriculum Standards",
+        "Annotator": "Chess Analysis",
         "Section": "Theory",
         "Topic": "Mate along open lines"
     }, "r2r2k1/pb6/1p2pQ2/n1qP4/2P5/8/P4PPP/3RR1K1 w - - 0 1",
@@ -210,7 +211,7 @@ def build_all_games():
         "Result": "0-1",
         "FEN": "1q3rbk/Q5pp/8/3P4/1r3n2/R3N3/2B2PPP/5RK1 b - - 0 1",
         "SetUp": "1",
-        "Annotator": "Curriculum Standards",
+        "Annotator": "Chess Analysis",
         "Section": "Theory",
         "Topic": "Anastasia's mate"
     }, "1q3rbk/Q5pp/8/3P4/1r3n2/R3N3/2B2PPP/5RK1 b - - 0 1",
@@ -244,7 +245,7 @@ def build_all_games():
         "Result": "0-1",
         "FEN": "6k1/p4p1p/3p1p2/2p1r3/2PnrqN1/P6P/1P1Q1PP1/3R1RK1 b - - 0 1",
         "SetUp": "1",
-        "Annotator": "Curriculum Standards",
+        "Annotator": "Chess Analysis",
         "Section": "Theory",
         "Topic": "Anastasia's mate"
     }, "6k1/p4p1p/3p1p2/2p1r3/2PnrqN1/P6P/1P1Q1PP1/3R1RK1 b - - 0 1",
@@ -300,7 +301,7 @@ def build_all_games():
         "Result": "0-1",
         "FEN": "6k1/5pp1/8/5P2/R6p/1P3N1P/3rnrPK/6R1 b - - 0 1",
         "SetUp": "1",
-        "Annotator": "Curriculum Standards",
+        "Annotator": "Chess Analysis",
         "Section": "Theory",
         "Topic": "The Arabian mate"
     }, "6k1/5pp1/8/5P2/R6p/1P3N1P/3rnrPK/6R1 b - - 0 1",
@@ -353,7 +354,7 @@ def build_all_games():
         "Result": "0-1",
         "FEN": "6k1/5pp1/8/5P2/R6p/1P3n1P/3r4/6RK w - - 0 1",
         "SetUp": "1",
-        "Annotator": "Curriculum Standards",
+        "Annotator": "Chess Analysis",
         "Section": "Theory",
         "Topic": "The Arabian mate"
     }, "6k1/5pp1/8/5P2/R6p/1P3n1P/3r4/6RK w - - 0 1",
@@ -382,7 +383,7 @@ def build_all_games():
         "Result": "0-1",
         "FEN": "r2q2rk/ppp4p/3p4/2b2Q2/3pPPR1/2P2n2/PP3P1P/RNB4K b - - 0 1",
         "SetUp": "1",
-        "Annotator": "Curriculum Standards",
+        "Annotator": "Chess Analysis",
         "Section": "Theory",
         "Topic": "The Arabian mate"
     }, "r2q2rk/ppp4p/3p4/2b2Q2/3pPPR1/2P2n2/PP3P1P/RNB4K b - - 0 1",
@@ -438,7 +439,7 @@ def build_all_games():
         "Result": "0-1",
         "FEN": "r4rk1/1pb2ppp/p2qbnn1/3pp3/1P6/1BP2N1P/PBN2PP1/R2Q1RK1 b - - 0 1",
         "SetUp": "1",
-        "Annotator": "Curriculum Standards",
+        "Annotator": "Chess Analysis",
         "Section": "Theory",
         "Topic": "The queen-bishop battery"
     }, "r4rk1/1pb2ppp/p2qbnn1/3pp3/1P6/1BP2N1P/PBN2PP1/R2Q1RK1 b - - 0 1",
@@ -465,7 +466,7 @@ def build_all_games():
         "Result": "0-1",
         "FEN": "rb2r1k1/1p1b1ppp/p1nq4/3p4/3Nn3/1QB1PN2/PP2BPPP/2R2RK1 b - - 0 1",
         "SetUp": "1",
-        "Annotator": "Curriculum Standards",
+        "Annotator": "Chess Analysis",
         "Section": "Theory",
         "Topic": "The queen-bishop battery"
     }, "rb2r1k1/1p1b1ppp/p1nq4/3p4/3Nn3/1QB1PN2/PP2BPPP/2R2RK1 b - - 0 1",
@@ -517,7 +518,7 @@ def build_all_games():
         "Result": "1-0",
         "FEN": "5rk1/pp1nqrp1/2p3p1/4p3/4P1P1/1BP2P2/PP2Q3/3RK2R w K - 0 1",
         "SetUp": "1",
-        "Annotator": "Curriculum Standards",
+        "Annotator": "Chess Analysis",
         "Section": "Theory",
         "Topic": "The queen + rook battery"
     }, "5rk1/pp1nqrp1/2p3p1/4p3/4P1P1/1BP2P2/PP2Q3/3RK2R w K - 0 1",
@@ -540,7 +541,7 @@ def build_all_games():
         "Result": "1-0",
         "FEN": "5rk1/qp1r2pp/1bpp1p1B/p1nPpP1Q/P1P1P3/2N4P/1P3P1K/1R4R1 w - - 0 1",
         "SetUp": "1",
-        "Annotator": "Curriculum Standards",
+        "Annotator": "Chess Analysis",
         "Section": "Theory",
         "Topic": "The queen + rook battery"
     }, "5rk1/qp1r2pp/1bpp1p1B/p1nPpP1Q/P1P1P3/2N4P/1P3P1K/1R4R1 w - - 0 1",
@@ -592,7 +593,7 @@ def build_all_games():
         "Result": "0-1",
         "FEN": "2k1rb1r/ppp3pp/2np1q2/5b2/2B2P2/2P1BQ2/PP1N1P1P/2KR3R b - - 0 1",
         "SetUp": "1",
-        "Annotator": "Curriculum Standards",
+        "Annotator": "Chess Analysis",
         "Section": "Theory",
         "Topic": "Boden's mate"
     }, "2k1rb1r/ppp3pp/2np1q2/5b2/2B2P2/2P1BQ2/PP1N1P1P/2KR3R b - - 0 1",
@@ -623,7 +624,7 @@ def build_all_games():
         "Result": "1-0",
         "FEN": "2kr1bnr/pp1nqppp/2p1b3/8/4PB2/2N2NP1/PPP1Q2P/2KR1B1R w - - 0 1",
         "SetUp": "1",
-        "Annotator": "Curriculum Standards",
+        "Annotator": "Chess Analysis",
         "Section": "Theory",
         "Topic": "Boden's mate"
     }, "2kr1bnr/pp1nqppp/2p1b3/8/4PB2/2N2NP1/PPP1Q2P/2KR1B1R w - - 0 1",
@@ -718,7 +719,7 @@ def build_all_games():
         "Result": "1-0",
         "FEN": "3r1rk1/pp3ppp/3pn3/1qpN4/5PP1/P5PQ/1PP5/1K1R4 w - - 0 1",
         "SetUp": "1",
-        "Annotator": "Curriculum Standards",
+        "Annotator": "Chess Analysis",
         "Section": "Exercises",
         "Topic": "Anastasia's mate"
     }, "3r1rk1/pp3ppp/3pn3/1qpN4/5PP1/P5PQ/1PP5/1K1R4 w - - 0 1",
@@ -766,7 +767,7 @@ def build_all_games():
         "Result": "1-0",
         "FEN": "6R1/2p1qr1k/1p1p1r1p/p3p3/2P1P3/2P3Q1/PP3P2/2K3R1 w - - 0 1",
         "SetUp": "1",
-        "Annotator": "Curriculum Standards",
+        "Annotator": "Chess Analysis",
         "Section": "Exercises",
         "Topic": "The queen + rook battery"
     }, "6R1/2p1qr1k/1p1p1r1p/p3p3/2P1P3/2P3Q1/PP3P2/2K3R1 w - - 0 1",
@@ -793,7 +794,7 @@ def build_all_games():
         "Result": "1-0",
         "FEN": "2kr2nr/pp1n1ppp/2p1p3/8/1P1P1B2/2N2Q1P/1PPKBPP1/7q w - - 0 1",
         "SetUp": "1",
-        "Annotator": "Curriculum Standards",
+        "Annotator": "Chess Analysis",
         "Section": "Exercises",
         "Topic": "Boden's mate"
     }, "2kr2nr/pp1n1ppp/2p1p3/8/1P1P1B2/2N2Q1P/1PPKBPP1/7q w - - 0 1",
@@ -820,7 +821,7 @@ def build_all_games():
         "Result": "1-0",
         "FEN": "5r2/p3Qnkp/1p3Np1/2p3P1/3q4/5P2/PP3R2/4R1K1 w - - 0 1",
         "SetUp": "1",
-        "Annotator": "Curriculum Standards",
+        "Annotator": "Chess Analysis",
         "Section": "Exercises",
         "Topic": "The Arabian mate"
     }, "5r2/p3Qnkp/1p3Np1/2p3P1/3q4/5P2/PP3R2/4R1K1 w - - 0 1",
@@ -853,7 +854,7 @@ def build_all_games():
         "Result": "0-1",
         "FEN": "r1b2r1k/ppb2ppB/3q4/8/2PN1n1Q/PP6/1B3PPP/R4RK1 b - - 0 1",
         "SetUp": "1",
-        "Annotator": "Curriculum Standards",
+        "Annotator": "Chess Analysis",
         "Section": "Exercises",
         "Topic": "The queen + bishop battery"
     }, "r1b2r1k/ppb2ppB/3q4/8/2PN1n1Q/PP6/1B3PPP/R4RK1 b - - 0 1",
@@ -886,7 +887,7 @@ def build_all_games():
         "Result": "1-0",
         "FEN": "5r1k/6p1/p2p1rRp/2pPpq1Q/8/PPp1P3/5P1R/K7 w - - 0 1",
         "SetUp": "1",
-        "Annotator": "Curriculum Standards",
+        "Annotator": "Chess Analysis",
         "Section": "Exercises",
         "Topic": "Mate along open lines"
     }, "5r1k/6p1/p2p1rRp/2pPpq1Q/8/PPp1P3/5P1R/K7 w - - 0 1",
@@ -919,7 +920,7 @@ def build_all_games():
         "Result": "1-0",
         "FEN": "r1n3k1/pp2q2p/2ppr1pQ/4p3/8/2N4R/PPP3PP/5RK1 w - - 0 1",
         "SetUp": "1",
-        "Annotator": "Curriculum Standards",
+        "Annotator": "Chess Analysis",
         "Section": "Exercises",
         "Topic": "The queen + rook battery"
     }, "r1n3k1/pp2q2p/2ppr1pQ/4p3/8/2N4R/PPP3PP/5RK1 w - - 0 1",
@@ -946,7 +947,7 @@ def build_all_games():
         "Result": "1-0",
         "FEN": "4rr1k/p4pb1/5R1p/1p2q3/3p4/3P2R1/PP1Q2BP/7K w - - 0 1",
         "SetUp": "1",
-        "Annotator": "Curriculum Standards",
+        "Annotator": "Chess Analysis",
         "Section": "Exercises",
         "Topic": "Mate along open lines"
     }, "4rr1k/p4pb1/5R1p/1p2q3/3p4/3P2R1/PP1Q2BP/7K w - - 0 1",
@@ -986,7 +987,7 @@ def build_all_games():
         "Result": "1-0",
         "FEN": "r4r1k/ppn4p/2p2N2/4P3/2pP1N2/5K2/PPP5/6R1 w - - 0 1",
         "SetUp": "1",
-        "Annotator": "Curriculum Standards",
+        "Annotator": "Chess Analysis",
         "Section": "Exercises",
         "Topic": "The Arabian mate"
     }, "r4r1k/ppn4p/2p2N2/4P3/2pP1N2/5K2/PPP5/6R1 w - - 0 1",
@@ -1029,7 +1030,7 @@ def build_all_games():
         "Result": "0-1",
         "FEN": "k1r5/1p4pq/p7/5n2/3nQ3/P7/RPP2PPP/2B2RK1 b - - 0 1",
         "SetUp": "1",
-        "Annotator": "Curriculum Standards",
+        "Annotator": "Chess Analysis",
         "Section": "Exercises",
         "Topic": "Anastasia's mate"
     }, "k1r5/1p4pq/p7/5n2/3nQ3/P7/RPP2PPP/2B2RK1 b - - 0 1",
@@ -1083,7 +1084,7 @@ def build_all_games():
         "Result": "1-0",
         "FEN": "5r1k/1p1br2p/pqnbpp2/3p4/3P4/P1NQ1N2/1PB2PPP/R3R1K1 w - - 0 1",
         "SetUp": "1",
-        "Annotator": "Curriculum Standards",
+        "Annotator": "Chess Analysis",
         "Section": "Exercises",
         "Topic": "The queen + bishop battery"
     }, "5r1k/1p1br2p/pqnbpp2/3p4/3P4/P1NQ1N2/1PB2PPP/R3R1K1 w - - 0 1",
@@ -1110,7 +1111,7 @@ def build_all_games():
         "Result": "1-0",
         "FEN": "2kr1r2/pp1n3p/2p1bp2/8/5B2/8/PP2BP1P/2R1K1R1 w - - 0 1",
         "SetUp": "1",
-        "Annotator": "Curriculum Standards",
+        "Annotator": "Chess Analysis",
         "Section": "Exercises",
         "Topic": "Boden's mate"
     }, "2kr1r2/pp1n3p/2p1bp2/8/5B2/8/PP2BP1P/2R1K1R1 w - - 0 1",
