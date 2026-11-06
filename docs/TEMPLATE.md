@@ -23,7 +23,7 @@ The document uses `\flushbottom` for consistent two-sided typography. To achieve
 2. **Page Budgeting & Flow**:
    - **Theory Pages**: Size diagrams and verbatim instruction blocks flush to the page footer. No artificial AI padding or synthetic filler notes; layout is balanced mathematically using the scaling macros.
    - **Exercises**: Exactly 6 exercises per page across 2 full pages (12 total for Yusupov chapters), arranged cleanly in 3 rows of 2 diagrams (`0.48\textwidth` minipages) with `\vspace{0.35cm}` separation and `\clearpage` between pages.
-   - **Solutions & Scoring**: 2-column format using `\begin{multicols}{2}` with tight item separation (`itemsep=1.2pt`), followed by a centered scoring table (`p{0.48\linewidth}` max column width) and pass/fail advice, filling the final page flush without creating orphan pages.
+   - **Solutions & Scoring**: 2-column format using `\begin{multicols}{2}` with the `\exsol` macro (`\needspace{3.5\baselineskip}` to prevent column breaks across single exercises) and `itemsep=4pt`. Metadata is cleanly combined as `{\footnotesize\textit{City Year \textbullet\ Motif}}`, and point values use `\hspace*{\fill}\mbox{\textbf{(X point[s])}}`. The Scoring rubric follows with `\vspace{0.4cm}` breathing room, featuring `\noindent{\Large\bfseries Scoring}\hfill{\normalsize\itshape (Maximum score: X points)}`, a professional `booktabs` + `tabularx` table with vertical centering (`m{...}` columns, `\renewcommand{\arraystretch}{1.35}`, `\midrule[0.3pt]` dividers, zero vertical lines), and centered italic evaluation advice. Fills the final page flush without creating orphan pages.
 3. **No Underfull Pages**: Every content page must satisfy `fill_ratio >= 0.58` and compile with zero `\hbox`/`\vbox` warnings via `tools/check_layout.py`.
 
 ### Chapter Heading & Table of Contents Architecture
@@ -215,5 +215,6 @@ project/
 ---
 
 ### Change Log
+- 2026-11-07: Standardized Solutions page with `\exsol` macro and publication-grade `booktabs` scoring table
 - 2026-11-07: Added zero-waste layout standards, diagram scaling macros, and exact source fidelity rules
 - 2026-10-20: PGN standards added

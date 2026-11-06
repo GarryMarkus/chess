@@ -28,10 +28,12 @@ Extra requirements: [e.g., include Move-by-Move Q&A, coach notes, verify against
 10. **Automated Validation**: Run `python docs/validate_pgn.py <path_to_pgn>` to verify zero linter errors before completion.
 11. **Source Fidelity & Zero Padding**: Maintain 100% exact fidelity to the source book structure, instructions, point values, and test rubrics. Purge all external padding, third-party Lichess puzzles, and AI-generated filler.
 12. **Granular Table of Contents & Clean Headings**: Do NOT include a redundant inline `Contents:` line beneath chapter headings. The Table of Contents page serves as the comprehensive architectural overview, detailing sections, subsections, and every illustrative game/diagram (Diagram X-X: Player matchup, year) with exact page numbers.
+13. **Solutions & Scoring Standards**: Format exercise solutions in 2 columns using `\exsol` (`\needspace{3.5\baselineskip}`), bullet-separated metadata (`City Year \textbullet\ Motif`), and unbreakable point badges (`\hspace*{\fill}\mbox{\textbf{(X point[s])}}`). Present the Scoring rubric with `booktabs` + `tabularx`, vertical centering (`m{...}`), row dividers (`\midrule[0.3pt]`), `arraystretch=1.35`, zero vertical lines, and a maximum points indicator in the header.
 
 ---
 
 ### Change Log
+- 2026-11-07: Standardized Solutions page with `\exsol` macro and publication-grade `booktabs` scoring table
 - 2026-11-07: Eliminated redundant inline Contents overview; enriched Table of Contents with game matchups and page numbers
 - 2026-11-07: Added zero-waste layout standards, diagram scaling macros, and exact source fidelity rules
 - 2026-10-20: PGN standards added

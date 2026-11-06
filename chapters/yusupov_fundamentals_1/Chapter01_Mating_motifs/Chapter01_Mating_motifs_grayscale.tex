@@ -4,6 +4,9 @@
 \usepackage{microtype}
 \usepackage{fancyhdr}
 \usepackage{tocloft}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
 \usepackage{chess_macros}
 
 \raggedright
@@ -542,100 +545,89 @@ Another example, from modern times.
 \addcontentsline{toc}{section}{Solutions}
 \addcontentsline{toc}{subsection}{Exercise Solutions \& Scoring Rubric}
 
-\vspace{-0.15cm}
 \begin{multicols}{2}
 \raggedright
 {\small
-\begin{description}[leftmargin=0em, itemsep=1.2pt, parsep=0pt, topsep=0pt]
-  \item[\textbf{Ex. 1-1}] \textbf{M.~Marco -- Salter}\\
-  {\scriptsize Czernowitz 1929}\\[0.01cm]
-  \textit{Anastasia's mate}\\
-  \textbf{1.~Ne7+!} (1.~Qxh7+? Kxh7 2.~Rh1+ Kg6! 3.~Ne7+ Kf6 4.~Nd5+\evaleq) \textbf{1...Kh8 2.~Qxh7+!! Kxh7 3.~Rh1\#}\hfill(1 point)
+\begin{description}[leftmargin=0em, itemsep=4pt, parsep=0pt, topsep=0pt]
+  \exsol{Ex. 1-1}{M.~Marco -- Salter}{Czernowitz 1929 \textbullet\ Anastasia's mate}{%
+  \textbf{1.~Ne7+!} (1.~Qxh7+? Kxh7 2.~Rh1+ Kg6! 3.~Ne7+ Kf6 4.~Nd5+\evaleq) \textbf{1...Kh8 2.~Qxh7+!! Kxh7 3.~Rh1\#}\hspace*{\fill}\mbox{\textbf{(1 point)}}%
+  }
 
-  \item[\textbf{Ex. 1-2}] \textbf{E.~Jackson -- D.~Baird}\\
-  {\scriptsize England -- USA 1896}\\[0.01cm]
-  \textit{The queen + rook battery}\\
-  \textbf{1.~Rh8+!! Kxh8 2.~Qg8\#}\hfill(1 point)
+  \exsol{Ex. 1-2}{E.~Jackson -- D.~Baird}{England -- USA 1896 \textbullet\ The queen + rook battery}{%
+  \textbf{1.~Rh8+!! Kxh8 2.~Qg8\#}\hspace*{\fill}\mbox{\textbf{(1 point)}}%
+  }
 
-  \item[\textbf{Ex. 1-3}] \textbf{E.~Canal -- N.N.}\\
-  {\scriptsize Simultaneous game 1934}\\[0.01cm]
-  \textit{Boden's mate}\\
-  \textbf{1.~Qxc6+!! bxc6 2.~Ba6\#}\hfill(1 point)
+  \exsol{Ex. 1-3}{E.~Canal -- N.N.}{Simultaneous 1934 \textbullet\ Boden's mate}{%
+  \textbf{1.~Qxc6+!! bxc6 2.~Ba6\#}\hspace*{\fill}\mbox{\textbf{(1 point)}}%
+  }
 
-  \item[\textbf{Ex. 1-4}] \textbf{K.~Ojanen -- M.~Peretz}\\
-  {\scriptsize Siegen Olympiad 1970}\\[0.01cm]
-  \textit{The Arabian mate}\\
-  \textbf{1.~Qxf8+!!} Black resigned, in view of 1...Kxf8 2.~Re8+ Kg7 3.~Rg8\#.\hfill(1 point)
+  \exsol{Ex. 1-4}{K.~Ojanen -- M.~Peretz}{Siegen Olympiad 1970 \textbullet\ The Arabian mate}{%
+  \textbf{1.~Qxf8+!!} Black resigned, in view of 1...Kxf8 2.~Re8+ Kg7 3.~Rg8\#.\hspace*{\fill}\mbox{\textbf{(1 point)}}%
+  }
 
-  \item[\textbf{Ex. 1-5}] \textbf{M.~Shereshevsky -- V.~Kupreichik}\\
-  {\scriptsize Minsk 1976}\\[0.01cm]
-  \textit{The queen + bishop battery}\\
-  \textbf{1...Nh3+!} And White resigned, on account of: 2.~Qxh3 (Or 2.~gxh3 Qxh2\#) 2...Bxh3\evalbb\hfill(1 point)
+  \exsol{Ex. 1-5}{M.~Shereshevsky -- V.~Kupreichik}{Minsk 1976 \textbullet\ The queen + bishop battery}{%
+  \textbf{1...Nh3+!} And White resigned, on account of: 2.~Qxh3 (Or 2.~gxh3 Qxh2\#) 2...Bxh3\evalbb\hspace*{\fill}\mbox{\textbf{(1 point)}}%
+  }
 
-  \item[\textbf{Ex. 1-6}] \textbf{M.~Gurevich -- N.~Short}\\
-  {\scriptsize Rotterdam 1990}\\[0.01cm]
-  \textit{Mate along open lines}\\
-  \textbf{1.~Qxh6+! gxh6} (1...Kg8 2.~Qxg7\#) \textbf{2.~Rhxh6\#}\hfill(1 point)
+  \exsol{Ex. 1-6}{M.~Gurevich -- N.~Short}{Rotterdam 1990 \textbullet\ Mate along open lines}{%
+  \textbf{1.~Qxh6+! gxh6} (1...Kg8 2.~Qxg7\#) \textbf{2.~Rhxh6\#}\hspace*{\fill}\mbox{\textbf{(1 point)}}%
+  }
 
-  \item[\textbf{Ex. 1-7}] \textbf{J.~Blackburne -- W.~Steinitz}\\
-  {\scriptsize London 1883}\\[0.01cm]
-  \textit{The queen + rook battery}\\
-  \textbf{1.~Rf8+! Qxf8 2.~Qxh7\#}\hfill(1 point)
+  \exsol{Ex. 1-7}{J.~Blackburne -- W.~Steinitz}{London 1883 \textbullet\ The queen + rook battery}{%
+  \textbf{1.~Rf8+! Qxf8 2.~Qxh7\#}\hspace*{\fill}\mbox{\textbf{(1 point)}}%
+  }
 
-  \item[\textbf{Ex. 1-8}] \textbf{E.~Lobron -- S.~Bouaziz}\\
-  {\scriptsize Hanover 1983}\\[0.01cm]
-  \textit{Mate along open lines}\\
-  \textbf{1.~Qxh6+!} (1.~Rxh6+?! is not so good, due to 1...Kg8) \textbf{1...Bxh6} (Or 1...Kg8 2.~Rxg7\#) \textbf{2.~Rxh6\#}\hfill(1 point)
+  \exsol{Ex. 1-8}{E.~Lobron -- S.~Bouaziz}{Hanover 1983 \textbullet\ Mate along open lines}{%
+  \textbf{1.~Qxh6+!} (1.~Rxh6+?! is not so good, due to 1...Kg8) \textbf{1...Bxh6} (Or 1...Kg8 2.~Rxg7\#) \textbf{2.~Rxh6\#}\hspace*{\fill}\mbox{\textbf{(1 point)}}%
+  }
 
-  \item[\textbf{Ex. 1-9}] \textbf{J.~Loewenthal -- A.~Anderssen}\\
-  {\scriptsize London 1851}\\[0.01cm]
-  \textit{The Arabian mate}\\
-  \textbf{1.~Ng6+! hxg6?} (1...Kg7 is better, but after 2.~Nxf8+ Kxf8 3.~Nxh7+ White is also winning) \textbf{2.~Rh1+} And Black resigned, in view of 2...Kg7 3.~Rh7\#.\hfill(1 point)
+  \exsol{Ex. 1-9}{J.~Loewenthal -- A.~Anderssen}{London 1851 \textbullet\ The Arabian mate}{%
+  \textbf{1.~Ng6+! hxg6?} (1...Kg7 is better, but after 2.~Nxf8+ Kxf8 3.~Nxh7+ White is also winning) \textbf{2.~Rh1+} And Black resigned, in view of 2...Kg7 3.~Rh7\#.\hspace*{\fill}\mbox{\textbf{(1 point)}}%
+  }
 
-  \item[\textbf{Ex. 1-10}] \textbf{N.N. -- P.~Morphy}\\
-  {\scriptsize New Orleans 1857}\\[0.01cm]
-  \textit{Anastasia's mate}\\
+  \exsol{Ex. 1-10}{N.N. -- P.~Morphy}{New Orleans 1857 \textbullet\ Anastasia's mate}{%
   A difficult one which contains various mating motifs.\\
-  \textbf{1...Ng3!!} (1 point) \textbf{2.~Qxd4} (If 2.~Qxh7, then 2...Nde2\#)\\
+  \textbf{1...Ng3!!} \mbox{\textbf{(1 point)}} \textbf{2.~Qxd4} (If 2.~Qxh7, then 2...Nde2\#)\\
   \textbf{2...Ne2+ 3.~Kh1 Qxh2+!!} This is stronger than taking the queen. If you chose 3...Nxd4, you only get 1 point.\\
-  \textbf{4.~Kxh2 Rh8+ 5.~Bh6 Rxh6+ 6.~Qh4 Rxh4\#}\hfill(2 points)
+  \textbf{4.~Kxh2 Rh8+ 5.~Bh6 Rxh6+ 6.~Qh4 Rxh4\#}\hspace*{\fill}\mbox{\textbf{(2 points)}}%
+  }
 
-  \item[\textbf{Ex. 1-11}] \textbf{Gnauk -- Böm}\\
-  {\scriptsize Prague 1977}\\[0.01cm]
-  \textit{The queen + bishop battery}\\
-  \textbf{1.~Nxd5! exd5 2.~Rxe7\evalww}\hfill(2 points)\\
+  \exsol{Ex. 1-11}{Gnauk -- Böm}{Prague 1977 \textbullet\ The queen + bishop battery}{%
+  \textbf{1.~Nxd5! exd5 2.~Rxe7\evalww}\hspace*{\fill}\mbox{\textbf{(2 points)}}\\
   White has eliminated the most important defensive piece and Black has no good defence against the threat of Qh7\#.\\
   After 2...f5 White can simply take the bishop on d7 with a winning position.\\
-  \textbf{1-0}
+  \textbf{1-0}%
+  }
 
-  \item[\textbf{Ex. 1-12}] \textbf{L.~Karlsson -- Rogard}\\
-  {\scriptsize Sweden 1978}\\[0.01cm]
-  \textit{Boden's mate}\\
-  \textbf{1.~Rxc6+!! bxc6 2.~Ba6\#}\hfill(1 point)
+  \exsol{Ex. 1-12}{L.~Karlsson -- Rogard}{Sweden 1978 \textbullet\ Boden's mate}{%
+  \textbf{1.~Rxc6+!! bxc6 2.~Ba6\#}\hspace*{\fill}\mbox{\textbf{(1 point)}}%
+  }
 \end{description}
 }
 \end{multicols}
 
-\vspace{0.1cm}
-\noindent
-\textbf{\large Scoring}
+\vspace{0.4cm}
+\noindent{\Large\bfseries Scoring}\hfill{\normalsize\itshape (Maximum score: 16 points)}
 
-\vspace{0.05cm}
+\vspace{0.25cm}
 {\centering
-\begin{tabular}{|l|c|p{0.48\linewidth}|}
-\hline
+\renewcommand{\arraystretch}{1.35}
+\begin{tabularx}{0.96\linewidth}{>{\raggedright\arraybackslash}m{4.0cm} >{\centering\arraybackslash}m{3.0cm} >{\raggedright\arraybackslash}X}
+\toprule
 \textbf{Score} & \textbf{Classification} & \textbf{Guidance} \\
-\hline
-14 points and above & Excellent & Mastered all fundamental mating motifs. \\
-12 points and above & Good & Solid pattern recognition; review multi-step variations. \\
-9 points & Pass mark & Meets standard requirements. \\
-\hline
-\end{tabular}\par
+\midrule
+14 points and above & \textbf{Excellent} & Mastered all fundamental mating motifs. \\
+\midrule[0.3pt]
+12 points and above & \textbf{Good} & Solid pattern recognition; review multi-step variations. \\
+\midrule[0.3pt]
+9 points & \textbf{Pass mark} & Meets standard requirements. \\
+\bottomrule
+\end{tabularx}\par
 }
 
-\vspace{0.1cm}
+\vspace{0.35cm}
 {\centering
-\small\textit{Maximum number of points is 16. If you scored less than 9 points, we recommend that you read the chapter again and repeat the exercises which you got wrong.}\par
+\small\itshape If you scored less than 9 points, we recommend that you read the chapter again and repeat the exercises which you got wrong.\par
 }
 
 \end{document}

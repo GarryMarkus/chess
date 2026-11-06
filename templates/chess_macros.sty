@@ -9,6 +9,9 @@
 \usepackage{xcolor}
 \usepackage{enumitem}
 \usepackage{multicol}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
 
 % Tight list spacing to prevent vertical stretching in flushbottom mode
 \setlist[enumerate]{noitemsep,topsep=4pt plus 2pt minus 1pt,partopsep=0pt,parsep=0pt}
@@ -89,6 +92,18 @@
   \vspace{1mm}
   \textbf{#2 (#3)}
   \end{minipage}%
+}
+
+% Exercise solution entry macro for 2-column Solutions section
+% #1: Exercise label (e.g., Ex. 1-1)
+% #2: Matchup (e.g., M.~Marco -- Salter)
+% #3: Context metadata (e.g., Czernowitz 1929 \textbullet\ Anastasia's mate)
+% #4: Solution moves, notes, and point badge
+\newcommand{\exsol}[4]{%
+  \needspace{3.5\baselineskip}%
+  \item[\textbf{#1}] \textbf{#2}\\
+  {\footnotesize\textit{#3}}\\
+  #4\par
 }
 
 \endinput

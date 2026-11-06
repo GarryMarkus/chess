@@ -4,6 +4,9 @@
 \usepackage{microtype}
 \usepackage{fancyhdr}
 \usepackage{tocloft}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
 \usepackage{chess_macros}
 
 \raggedright
@@ -65,29 +68,29 @@
 \clearpage
 \section*{Solutions}
 \addcontentsline{toc}{section}{Solutions}
+\addcontentsline{toc}{subsection}{Exercise Solutions \& Scoring Rubric}
 
-\vspace{-0.15cm}
 \begin{multicols}{2}
 \raggedright
 {\small
-\begin{description}[leftmargin=0em, itemsep=1.2pt, parsep=0pt, topsep=0pt]
+\begin{description}[leftmargin=0em, itemsep=4pt, parsep=0pt, topsep=0pt]
 {{SOLUTIONS}}
 \end{description}
 }
 \end{multicols}
 
-\vspace{0.1cm}
-\noindent
-\textbf{\large Scoring}
+\vspace{0.4cm}
+\noindent{\Large\bfseries Scoring}\hfill{\normalsize\itshape (Maximum score: {{MAX_POINTS}} points)}
 
-\vspace{0.05cm}
+\vspace{0.25cm}
 {\centering
+\renewcommand{\arraystretch}{1.35}
 {{SCORING_TABLE}}\par
 }
 
-\vspace{0.1cm}
+\vspace{0.35cm}
 {\centering
-\small\textit{{{SCORING_ADVICE}}}\par
+\small\itshape {{SCORING_ADVICE}}\par
 }
 
 \end{document}
