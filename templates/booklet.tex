@@ -19,6 +19,22 @@
 \newcommand{\theorythreedscale}{0.70\linewidth}
 \renewcommand{\diagramscale}{0.82\linewidth}
 
+% Enhanced Table of Contents geometry & dotted leaders
+\setcounter{tocdepth}{3}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftsubsecleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftsubsubsecleader}{\cftdotfill{\cftdotsep}}
+\setlength{\cftbeforesecskip}{8pt plus 2pt minus 1pt}
+\setlength{\cftbeforesubsecskip}{4pt plus 1pt minus 1pt}
+\setlength{\cftbeforesubsubsecskip}{1.5pt}
+\renewcommand{\cftsecfont}{\bfseries}
+\renewcommand{\cftsubsecfont}{\normalfont}
+\renewcommand{\cftsubsubsecfont}{\small\normalfont}
+\renewcommand{\cftsubsubsecpagefont}{\small\normalfont}
+\setlength{\cftsecindent}{0pt}
+\setlength{\cftsubsecindent}{1.2em}
+\setlength{\cftsubsubsecindent}{2.8em}
+
 \begin{document}
 
 \begin{titlepage}

@@ -26,15 +26,13 @@ The document uses `\flushbottom` for consistent two-sided typography. To achieve
    - **Solutions & Scoring**: 2-column format using `\begin{multicols}{2}` with tight item separation (`itemsep=1.2pt`), followed by a centered scoring table (`p{0.48\linewidth}` max column width) and pass/fail advice, filling the final page flush without creating orphan pages.
 3. **No Underfull Pages**: Every content page must satisfy `fill_ratio >= 0.58` and compile with zero `\hbox`/`\vbox` warnings via `tools/check_layout.py`.
 
-### Chapter Heading & Contents Overview Standards
-Directly beneath the chapter title (`\section*{Chapter XX: ...}`), summarize the topics covered using a clean, formal `Contents:` overview line:
-- **Formal Typographic Bullet Pointers**: Do NOT use checkmarks or tick marks (`\checkmark`). Always use standard LaTeX typographic bullet pointers (`\textbullet{} `). Checkmarks introduce an informal 'checklist' appearance; bullet points ensure an authoritative, formal, clean, and simple publishing tone.
-- **Clean Inline Spacing**: Separate items uniformly with `\quad \textbullet{} `:
-  ```latex
-  \noindent
-  \textbf{Contents:} \quad \textbullet{} Topic 1 \quad \textbullet{} Topic 2 \quad \textbullet{} Topic 3\par
-  \vspace{0.2cm}
-  ```
+### Chapter Heading & Table of Contents Architecture
+- **No Redundant Inline Overview**: Do NOT place an inline `Contents:` overview line below the chapter title. Summarizing topics immediately below the title duplicates information and wastes vertical budget. The chapter title leads directly into the instructional introduction text.
+- **Rich, Detailed Table of Contents (Page 2)**: The Table of Contents is the single, authoritative overview for the booklet (`\setcounter{tocdepth}{3}`). It must provide comprehensive granular navigational headings:
+  * **Sections**: Chapter topic (`\addcontentsline{toc}{section}{...}`), Exercises, and Solutions.
+  * **Subsections**: Thematic instructional subtopics (e.g. `\addcontentsline{toc}{subsection}{Anastasia's mate}`), Exercise groups (`Exercises 1-1 to 1-6 (Test 1)`), and Solutions rubric.
+  * **Subsubsections**: Every illustrative game/diagram with exact player matchup, tournament/city, year, and page number (`\addcontentsline{toc}{subsubsection}{Diagram 1-1: Em.~Lasker -- Meyer (Prague 1900)}`).
+  * **Dotted Leaders & Spacing**: Formatted uniformly using `tocloft` with complete dotted leaders (`\cftdotfill{\cftdotsep}`) across all levels.
 
 ---
 

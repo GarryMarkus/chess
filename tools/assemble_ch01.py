@@ -54,19 +54,16 @@ def build_ch01_tex(is_grayscale: bool = False) -> str:
 \section*{{Chapter 01: Mating motifs}}
 \addcontentsline{{toc}}{{section}}{{Mating motifs}}
 
-\noindent
-\textbf{{Contents:}} \quad \textbullet{{}} Mate along open lines \quad \textbullet{{}} Anastasia's mate \quad \textbullet{{}} The Arabian mate \quad \textbullet{{}} The queen-bishop battery \quad \textbullet{{}} The queen-rook battery \quad \textbullet{{}} Boden's mate
-
-\vspace{{0.2cm}}
 In this lesson we shall study various typical mating motifs. This should enable you to exploit any such opportunity in practical play.
 
-\vspace{{0.15cm}}
+\vspace{{0.25cm}}
 \subsection*{{Mate along open lines}}
 \addcontentsline{{toc}}{{subsection}}{{Mate along open lines}}
 
 This is a very well-known and important motif. It involves two major pieces (rook + queen or two rooks) operating along open files or ranks and forcing the opposing king to the edge of the board. Since it has no way out, the king is mated there.
 
-\vspace{{0.2cm}}
+\vspace{{0.25cm}}
+\addcontentsline{{toc}}{{subsubsection}}{{Diagram 1-1: Em.~Lasker -- Meyer (Prague 1900)}}
 \noindent
 \begin{{minipage}}[t]{{0.46\textwidth}}
   \vspace{{0pt}}
@@ -98,7 +95,8 @@ This is a very well-known and important motif. It involves two major pieces (roo
 \vspace{{0.35cm}}
 This theme is still relevant in modern chess, as can be seen in one of my own games.
 
-\vspace{{0.2cm}}
+\vspace{{0.25cm}}
+\addcontentsline{{toc}}{{subsubsection}}{{Diagram 1-2: White -- P.~Schlosser (Bundesliga 1997)}}
 \noindent
 \begin{{minipage}}[t]{{0.46\textwidth}}
   \vspace{{0pt}}
@@ -137,6 +135,7 @@ This theme is still relevant in modern chess, as can be seen in one of my own ga
 This is a spectacular combination, in which the attacking side uses the combined power of queen, rook and knight.
 
 \vspace{{0.3cm}}
+\addcontentsline{{toc}}{{subsubsection}}{{Diagram 1-3: Gast -- Bhend (Winterthur 1968)}}
 \noindent
 \begin{{minipage}}[t]{{0.46\textwidth}}
   \vspace{{0pt}}
@@ -167,6 +166,7 @@ This is a spectacular combination, in which the attacking side uses the combined
 Next we have a somewhat more complicated example, a variation on the Anastasia theme.
 
 \vspace{{0.3cm}}
+\addcontentsline{{toc}}{{subsubsection}}{{Diagram 1-4: Kamyshev -- Sokolsky (Leningrad 1936)}}
 \noindent
 \begin{{minipage}}[t]{{0.46\textwidth}}
   \vspace{{0pt}}
@@ -203,6 +203,7 @@ Next we have a somewhat more complicated example, a variation on the Anastasia t
 This is a very old motif in which rook and knight deliver the mate.
 
 \vspace{{0.15cm}}
+\addcontentsline{{toc}}{{subsubsection}}{{Diagram 1-5: T.~Casper -- A.~Yusupov (Bundesliga 1999)}}
 \noindent
 \begin{{minipage}}[t]{{0.46\textwidth}}
   \vspace{{0pt}}
@@ -231,6 +232,7 @@ This is a very old motif in which rook and knight deliver the mate.
 \end{{minipage}}
 
 \vspace{{0.2cm}}
+\addcontentsline{{toc}}{{subsubsection}}{{Diagram 1-6: Casper -- Yusupov (Continuation)}}
 \noindent
 \begin{{minipage}}[t]{{0.46\textwidth}}
   \vspace{{0pt}}
@@ -260,6 +262,7 @@ This is a very old motif in which rook and knight deliver the mate.
 The same mate occured in a game by the first world champion.
 
 \vspace{{0.15cm}}
+\addcontentsline{{toc}}{{subsubsection}}{{Diagram 1-7: Reiner -- W.~Steinitz (Vienna 1860)}}
 \noindent
 \begin{{minipage}}[t]{{0.46\textwidth}}
   \vspace{{0pt}}
@@ -300,6 +303,7 @@ The same mate occured in a game by the first world champion.
 If the queen is placed in front of a bishop on a diagonal (e.g. b1-h7), the defender needs to be doubly careful! The following simple example illustrates the strength of this battery.
 
 \vspace{{0.3cm}}
+\addcontentsline{{toc}}{{subsubsection}}{{Diagram 1-8: J.~Ros -- T.~Torbjernsson (Stockholm 1897)}}
 \noindent
 \begin{{minipage}}[t]{{0.46\textwidth}}
   \vspace{{0pt}}
@@ -329,6 +333,7 @@ If the queen is placed in front of a bishop on a diagonal (e.g. b1-h7), the defe
 The piece which is defending against the queen-bishop battery can also be eliminated or deflected.
 
 \vspace{{0.3cm}}
+\addcontentsline{{toc}}{{subsubsection}}{{Diagram 1-9: Gerusel -- Sosonko (Bad Ems 1970)}}
 \noindent
 \begin{{minipage}}[t]{{0.46\textwidth}}
   \vspace{{0pt}}
@@ -368,6 +373,7 @@ The piece which is defending against the queen-bishop battery can also be elimin
 The queen + rook battery is of course no less dangerous than the one with queen + bishop.
 
 \vspace{{0.3cm}}
+\addcontentsline{{toc}}{{subsubsection}}{{Diagram 1-10: J.~Cazenove -- Hull (London 1818)}}
 \noindent
 \begin{{minipage}}[t]{{0.46\textwidth}}
   \vspace{{0pt}}
@@ -397,6 +403,7 @@ The queen + rook battery is of course no less dangerous than the one with queen 
 In the following position White carries out a standard attack.
 
 \vspace{{0.3cm}}
+\addcontentsline{{toc}}{{subsubsection}}{{Diagram 1-11: White -- Rubinetti (Mar del Plata 1971)}}
 \noindent
 \begin{{minipage}}[t]{{0.46\textwidth}}
   \vspace{{0pt}}
@@ -434,6 +441,7 @@ In the following position White carries out a standard attack.
 The queen and the bishop pair are responsible for this spectacular attack, typically against a queenside castled position.
 
 \vspace{{0.2cm}}
+\addcontentsline{{toc}}{{subsubsection}}{{Diagram 1-12: Schulder -- S.~Boden (London 1860)}}
 \noindent
 \begin{{minipage}}[t]{{0.46\textwidth}}
   \vspace{{0pt}}
@@ -465,6 +473,7 @@ The queen and the bishop pair are responsible for this spectacular attack, typic
 Another example, from modern times.
 
 \vspace{{0.2cm}}
+\addcontentsline{{toc}}{{subsubsection}}{{Diagram 1-13: Chalupnik -- Solozhenkin (Kallithea 2008)}}
 \noindent
 \begin{{minipage}}[t]{{0.46\textwidth}}
   \vspace{{0pt}}
@@ -501,6 +510,7 @@ Another example, from modern times.
 % =========================================================================
 \section*{{Exercises}}
 \addcontentsline{{toc}}{{section}}{{Exercises}}
+\addcontentsline{{toc}}{{subsection}}{{Exercises 1-1 to 1-6 (Test 1)}}
 
 \vspace{{-0.1cm}}
 \noindent
@@ -518,6 +528,7 @@ Another example, from modern times.
 \vspace*{{\fill}}
 
 \clearpage
+\addcontentsline{{toc}}{{subsection}}{{Exercises 1-7 to 1-12 (Test 2)}}
 
 % =========================================================================
 % Exercises Page 2 (Exercises 1-7 to 1-12)
@@ -543,6 +554,7 @@ Another example, from modern times.
 % =========================================================================
 \section*{{Solutions}}
 \addcontentsline{{toc}}{{section}}{{Solutions}}
+\addcontentsline{{toc}}{{subsection}}{{Exercise Solutions \& Scoring Rubric}}
 
 \vspace{{-0.15cm}}
 \begin{{multicols}}{{2}}

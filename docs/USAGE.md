@@ -27,11 +27,11 @@ Extra requirements: [e.g., include Move-by-Move Q&A, coach notes, verify against
 9. **Layout & Compilation (For Booklets)**: Run `tools/build.py` or chapter assemble scripts to ensure clean XeLaTeX compilation and zero underfull/overfull box warnings via `tools/check_layout.py` (`fill_ratio >= 0.58` on theory pages). Exactly zero half-empty pages. Follow the mathematically budgeted page structure: 2 diagrams per theory page (scaled with `\theorydiagramscale`), 3 diagrams per theory page when needed (scaled with `\theorythreedscale`), 6 exercises per page across 2 full pages (scaled with `\diagramscale`), and a dense 2-column solutions + scoring rubric section flush on the final page.
 10. **Automated Validation**: Run `python docs/validate_pgn.py <path_to_pgn>` to verify zero linter errors before completion.
 11. **Source Fidelity & Zero Padding**: Maintain 100% exact fidelity to the source book structure, instructions, point values, and test rubrics. Purge all external padding, third-party Lichess puzzles, and AI-generated filler.
-12. **Formal Typography & Clean Chapter Headings**: In the chapter `Contents:` overview line, strictly use typographic bullet pointers (`\textbullet{} `) instead of tick marks (`\checkmark`) to ensure an authoritative, clean, and formal publishing tone.
+12. **Granular Table of Contents & Clean Headings**: Do NOT include a redundant inline `Contents:` line beneath chapter headings. The Table of Contents page serves as the comprehensive architectural overview, detailing sections, subsections, and every illustrative game/diagram (Diagram X-X: Player matchup, year) with exact page numbers.
 
 ---
 
 ### Change Log
-- 2026-11-07: Standardized chapter Contents heading to formal bullet pointers (prohibiting checkmarks/ticks)
+- 2026-11-07: Eliminated redundant inline Contents overview; enriched Table of Contents with game matchups and page numbers
 - 2026-11-07: Added zero-waste layout standards, diagram scaling macros, and exact source fidelity rules
 - 2026-10-20: PGN standards added
