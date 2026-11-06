@@ -4,7 +4,7 @@ This directory stores visual and typographic assets used for board diagram rende
 
 ## Structure
 - `boards/`: Chessboard background images (1600x1600 px PNG).
-  - `bases.png` (also accessible as `board_bases.png`): Primary high-contrast board background.
+  - `bases.png`: Primary high-contrast board background.
   - `yellow.png`: Custom yellow themed board background.
 - `pieces/`: Chess piece sets (150x150 px PNG with alpha transparency).
   - `bases/`: Primary crisp vector-rendered pieces (`bb.png`, `bk.png`, ..., `wr.png`).
