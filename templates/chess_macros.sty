@@ -33,6 +33,12 @@
 \titlespacing*{\section}{0pt}{0.6cm plus 0.2cm minus 0.1cm}{0.4cm plus 0.1cm minus 0.1cm}
 \titlespacing*{\subsection}{0pt}{0.5cm plus 0.2cm minus 0.1cm}{0.3cm plus 0.1cm minus 0.1cm}
 
+% Chapter contents overview line (formal bullet pointers, no tick marks)
+\newcommand{\chaptercontents}[1]{%
+  \noindent\textbf{Contents:} \quad #1\par
+  \vspace{0.2cm}
+}
+
 % Theory diagram + text block macro
 % Uses figure[!htbp] to allow flowing text around it if it can't fit,
 % avoiding half-empty pages.

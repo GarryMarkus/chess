@@ -55,7 +55,7 @@ def build_ch01_tex(is_grayscale: bool = False) -> str:
 \addcontentsline{{toc}}{{section}}{{Mating motifs}}
 
 \noindent
-\textbf{{Contents:}} \quad \(\checkmark\) Mate along open lines \quad \(\checkmark\) Anastasia's mate \quad \(\checkmark\) The Arabian mate \quad \(\checkmark\) The queen-bishop battery \quad \(\checkmark\) The queen-rook battery \quad \(\checkmark\) Boden's mate
+\textbf{{Contents:}} \quad \textbullet{{}} Mate along open lines \quad \textbullet{{}} Anastasia's mate \quad \textbullet{{}} The Arabian mate \quad \textbullet{{}} The queen-bishop battery \quad \textbullet{{}} The queen-rook battery \quad \textbullet{{}} Boden's mate
 
 \vspace{{0.2cm}}
 In this lesson we shall study various typical mating motifs. This should enable you to exploit any such opportunity in practical play.

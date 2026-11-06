@@ -52,7 +52,7 @@ def build_ch04_tex(is_grayscale: bool = False) -> str:
 \addcontentsline{{toc}}{{section}}{{Exploiting weaknesses}}
 
 \noindent
-\textbf{{Contents:}} \quad \(\checkmark\) Weaknesses \quad \(\checkmark\) The emergence of weaknesses \quad \(\checkmark\) Occupying weak squares \quad \(\checkmark\) Basic rules \quad \(\checkmark\) Advantages of a direct attack on weaknesses
+\textbf{{Contents:}} \quad \textbullet{{}} Weaknesses \quad \textbullet{{}} The emergence of weaknesses \quad \textbullet{{}} Occupying weak squares \quad \textbullet{{}} Basic rules \quad \textbullet{{}} Advantages of a direct attack on weaknesses
 
 \vspace{{0.15cm}}
 By a \textbf{{weakness}} (or a weak point) we mean a square or a pawn that cannot be defended by a pawn. Such weaknesses often arise when a pawn is pushed forward imprudently, leaving permanent holes in its wake. Weak squares constitute ideal outposts for pieces---especially knights, though bishops, rooks, and queens can also make devastating use of them to launch decisive assaults into the opponent's camp.
