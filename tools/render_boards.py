@@ -217,6 +217,8 @@ if __name__ == '__main__':
         fens = json.load(f)
 
     for name, fen_data in fens.items():
+        if isinstance(fen_data, dict) and 'fen' not in fen_data:
+            continue
         fen_str = fen_data['fen'] if isinstance(fen_data, dict) else fen_data
         create_board(fen_str, os.path.normpath(os.path.join(args.outdir, f'{name}.png')), config)
-    print(f'Rendered {len(fens)} boards into {args.outdir}')
+    print(f'Rendered boards into {args.outdir}')
