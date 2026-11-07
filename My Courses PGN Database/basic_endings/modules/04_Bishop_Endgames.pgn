@@ -1,0 +1,775 @@
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "37"]
+[White "White"]
+[Black "Black"]
+[Result "*"]
+[SetUp "1"]
+[FEN "8/8/8/8/p2k2B1/5K2/8/8 w - - 0 1"]
+[Section "Bishop Endgames"]
+[Topic "Position 37"]
+
+{ Position given as a starting diagram.
+
+Position 37: Position 37
+
+Bishop vs. pawns Position [Connected pawns] [%csl Gd4,Yf3] }
+*
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "38"]
+[White "White"]
+[Black "Black"]
+[Result "1/2-1/2"]
+[SetUp "1"]
+[FEN "5K2/1B6/5k2/8/1pp5/8/8/8 w - - 0 1"]
+[Section "Bishop Endgames"]
+[Topic "Connected pawns"]
+
+{ Position given as a starting diagram.
+
+Position 38: Bishop vs. pawns [Connected pawns] [%csl Gf6,Yf8] }
+1. Bd5 $1 { This move should reduce the black pawns' mobility. } 1... c3 2. Bb3
+Ke5
+{ Black moves his king to d3 in order to play Pc3-c2 which wins the bishop. }
+3. Ke7
+{ The white king is heading for c5 in order to attack the black backward pawn. }
+3... Kd4 4. Kd6 Kd3 5. Kc5 { White reaches c5 in time to keep an equal game. }
+5... c2 6. Bxc2+ Kxc2 7. Kxb4 1/2-1/2
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "39"]
+[White "White"]
+[Black "Black"]
+[Result "*"]
+[SetUp "1"]
+[FEN "8/8/4B3/4K3/1p5p/4k3/8/8 w - - 0 1"]
+[Section "Bishop Endgames"]
+[Topic "Position 39"]
+
+{ Position given as a starting diagram.
+
+Position 39: Position 39
+
+Bishop and pawn vs. king [Impotent pair] [%csl Ge3,Ye5] }
+*
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "40"]
+[White "White"]
+[Black "Black"]
+[Result "1/2-1/2"]
+[SetUp "1"]
+[FEN "8/3k4/8/K2N4/3B4/8/8/8 w - - 0 1"]
+[Section "Bishop Endgames"]
+[Topic "Impotent pair"]
+
+{ Position given as a starting diagram.
+
+Position 40: Bishop and pawn vs. king [Impotent pair]
+
+White's bishop has no CONTROL of the PROMOTION SQUARE of the passed pawn. The black king's only task is to move to the corner. However, if White is to move he can play [%csl Gd7,Ya5] }
+1. Be5 Kc8 ( 1... Kc6
+{ which stops this and wins the game. king to c7 a6 king to b8 } ) ( 1... Kc6
+{ king to a8 White cannot win. } ) 1/2-1/2
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "41"]
+[White "White"]
+[Black "Black"]
+[Result "*"]
+[SetUp "1"]
+[FEN "8/Bpk5/8/P2K4/8/8/8/8 w - - 0 1"]
+[Section "Bishop Endgames"]
+[Topic "Position 41"]
+
+{ Position given as a starting diagram.
+
+Position 41: Position 41
+
+Bishop and pawn vs. pawns Position [Three black pawns] [%csl Gc7,Yd5] }
+*
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "42"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "8/8/8/p5k1/1p6/4p1K1/6P1/3B4 b - - 0 1"]
+[Section "Bishop Endgames"]
+[Topic "Three black pawns"]
+
+{ Position given as a starting diagram.
+
+Position 42: Bishop and pawn vs. pawns [Three black pawns] [%csl Gg5,Yg3] }
+1... e2 $1
+{ The sacrifice is Black's only chance to draw. Thereafter Black gets an opportunity to advance his connected queenside pawns. }
+( 1... Kf5 2. Kf3 { A } ) ( 1... e2
+{ king takes on e2! king to e4 king to d2 king to e4 king to c2 king to f4 king to b3 king to g3 bishop to c6 king to f4 king to a4 king to g4 bishop to d5 king to g3= White can not make any progress. }
+2. Ba4 $1 { king to d4 g3! king to e4 } ( 2. Bc2 { king to d4 g4 king to c3 } )
+( 2. Ba4 b3 3. Bxb3 { king takes on b3 g5 } 3... a4
+{ g6 a3 g7 a2 g8Q+ White wins due to the favourable position of his king. king to b2 king to d2! with a winning advantage }
+) ) ( 1... b3 { g6 king to c3 } 2. Bxb3 { king takes on b3 g7 } 2... a4
+{ g8Q+ } ) 1-0
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "43"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "8/8/3k4/3P4/pp1K4/8/6B1/8 w - - 0 1"]
+[Section "Bishop Endgames"]
+[Topic "Two connected pawns"]
+
+{ Position given as a starting diagram.
+
+Position 43: Bishop and pawn vs. pawns [Two connected pawns] [%csl Gd6,Yd4] }
+1. Bf1 $1 ( 1. Kc4 $2 a3 2. Kb3 Kc5 $10
+{ The white king cannot support his pawns. } ) 1... b3 ( 1... a3 2. Bc4 $18 )
+2. Bc4 $1 { In order to prevent } 2... a3 ( 2... b2 3. Ba2
+{ Now the black pawns are safely blocked. } 3... a3 4. Bb1
+{ After this move Black has to give up blocking the pawn. } 4... Kd7 5. Kc5 Kc7
+6. d6+ Kd7 7. Kd5 Kd8 8. Kc6 Kc8 9. d7+ Kd8 10. Ba2 ) 1-0
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "44"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "8/4k3/8/n3P3/5K2/8/B7/8 w - - 0 1"]
+[Section "Bishop Endgames"]
+[Topic "Knight at the rim."]
+
+{ Position given as a starting diagram.
+
+Position 44: Bishop and pawn vs. knight [Knight at the rim.] [%csl Ge7,Yf4] }
+1. Bd5 $1
+{ Thus the bishop gains control of all knight's squares and Black is completely helpless. Trapping the knight like this only works if the piece is placed at the rim. }
+1... Kd7 2. Kf5 Ke7 3. e6 ( 3. Kg6 $2 Nc6 $1 4. Bxc6 Ke6 $10 ) 3... Ke8 ( 3...
+Kd6 4. Kf6 Kxd5 5. e7 $18 ) 4. Kf6 Kf8 5. e7+ Ke8 6. Bf7+ Kd7 7. e8=Q+ 1-0
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "45"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "3n1k2/3P4/5K2/8/8/3B4/8/8 w - - 0 1"]
+[Section "Bishop Endgames"]
+[Topic "Queen pawn on 7th rank"]
+
+{ Position given as a starting diagram.
+
+Position 45: Bishop and pawn vs. knight [Queen pawn on 7th rank] [%csl Gf8,Yf6] }
+1. Be4 { Takes away important squares from the knight. } 1... Nf7 2. Bf3 Nd8 3.
+Bd5 { The bishop totally dominates the knight. } 3... Nf7 $1 4. Ke6
+{ Of course the knight can not be capture because of stalemate. } 4... Nd8+ 5.
+Kd6 { Now the knight has no alternative but to move. } 5... Kg7 6. Ke7 1-0
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "46"]
+[White "White"]
+[Black "Black"]
+[Result "1/2-1/2"]
+[SetUp "1"]
+[FEN "5n2/4K3/3P4/3k4/8/8/2B5/8 b - - 0 1"]
+[Section "Bishop Endgames"]
+[Topic "Queen pawn on 6th rank"]
+
+{ Position given as a starting diagram.
+
+Position 46: Bishop and pawn vs. knight [Queen pawn on 6th rank] [%csl Gd5,Ye7] }
+1... Kc6 $1 { Black has set himself the task to prevent zugzwang. } ( 1... Kc5
+$2 2. Be4 $1 $18 { Black is in zugzwang. } ) 2. Ba4+ Kc5 3. Be8 Kd5 4. Bf7+ Kc6
+$1 5. Bh5 Kc5 $1
+{ In this position White has no opportunity to make progress. } ( 5... Kd5 $2
+6. Bf3+ Kc5 7. Be4 $1 $18 { Black is in zugzwang. } ) 1/2-1/2
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "47"]
+[White "White"]
+[Black "Black"]
+[Result "*"]
+[SetUp "1"]
+[FEN "4n3/3K4/2P5/2k5/8/8/1B6/8 w - - 0 1"]
+[Section "Bishop Endgames"]
+[Topic "Position 47"]
+
+{ Position given as a starting diagram.
+
+Position 47: Position 47
+
+Bishop and pawn vs. knight Position [Outside passed pawn] [%csl Gc5,Yd7] }
+*
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "48"]
+[White "White"]
+[Black "Black"]
+[Result "1/2-1/2"]
+[SetUp "1"]
+[FEN "8/1K4B1/P1nk4/8/8/8/8/8 w - - 0 1"]
+[Section "Bishop Endgames"]
+[Topic "Outside passed pawn"]
+
+{ Position given as a starting diagram.
+
+Position 48: Bishop and pawn vs. knight [Outside passed pawn] [%csl Gd6,Yb7] }
+1. Be5+ $1 ( 1. Kb6
+{ king to c5 bishop to a3 king to b5 king to b7 king to a5 bishop to a3 knight to b5 }
+1... Ne7 $1 { bishop to g3 knight to c6 bishop to f4! } ( 1... Ne7
+{ bishop to c1 knight to c8 king to c7 knight to d6 } ) ) ( 1. Bf8+ $1
+{ king to b5 bishop to b4! knight to b6 } ) ( 1. a7 $18 ) ( 1. Kb6
+{ king to c4 } ) ( 1. Bf8+ $18 ) ( 1. Kb6 $1 { The only way to win. } 1... Ne7
+2. Bb2 $1 { king to c5 bishop to a3 } ( 2. Kb5 ) ( 2. Kb7 ) ( 2. Ka5 ) ( 2. Bf8
+$1 ) ( 2. Kb5 { bishop to b4! knight to b6 } ) ( 2. a7 $18 ) 2... Nc8+
+{ king to c7 knight to d6 bishop to a3 knight to b5 knight to a7 king takes on a7 bishop to h4 }
+( 2... Nc6 3. Ba3+ $18 { Black is in zugzwang. } ) 3. Kb7
+{ king to c4 bishop to f8 with a winning advantage bishop to c7 knight to b5? knight to c8 bishop to g3 king to d8 }
+3... Na7 $1
+{ bishop to f4 Of course the capture of the knight is an immediate draw. knight to c6! }
+( 3... Kd7 { bishop to e7! with a winning advantage } ) 4. Kb6
+{ knight to e7 bishop to g3 } ( 4. Bc1 Nc8 { king to b7 knight to d6 } 5. Kb8
+{ knight to b5= White has no chance to make progess. } ) 4... Nc6
+{ bishop to e1 king to c8! bishop to g3 } ( 4... Kd7
+{ White cannot improve his position any more. } ) ) ( 1. Kb6 $18 ) ( 1. Kc8 ) (
+1. Kb6 $18 ) 1... Kd7 ( 1... Kc5 2. Bc7 Kd5 ( 2... Kb5 3. Bb6 $18
+{ Black is in zugzwang. } ) ) ( 1... Kd5 { A } ) 2. Bc7
+{ king to c5 bishop to b6 king to b5= White cannot improve his position. } ( 2.
+Bf4 { king to b5 bishop to d2 } 2... Nd8+ 3. Ka7 Nc6+ $14 ) 1/2-1/2
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "49"]
+[White "White"]
+[Black "Black"]
+[Result "1/2-1/2"]
+[SetUp "1"]
+[FEN "3K4/nkP5/8/8/8/2B5/8/8 w - - 0 1"]
+[Section "Bishop Endgames"]
+[Topic "Stalemate position with a bishop pawn"]
+
+{ Position given as a starting diagram.
+
+Position 49: Bishop and pawn vs. Knight [Stalemate position with a bishop pawn]
+
+manoeuvre. [%csl Gb7,Yd8] }
+1/2-1/2
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "50"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "8/8/3k4/1n6/8/3PP3/1B2K3/8 w - - 0 1"]
+[Section "Bishop Endgames"]
+[Topic "Connected pawns"]
+
+{ Position given as a starting diagram.
+
+Position 50: Bishop and pawns vs. knight [Connected pawns] [%csl Gd6,Ye2] }
+1. e4 $1 ( 1. d4 { would be a blunder. king to c5 king to e3 king to d6 } ) (
+1. Bg7 { king to b3 } ) ( 1. d4
+{ king to c4 d5 knight to d6 king to f4 king to d3 } ) ( 1. d4 Nc7 2. Kd3 Kc6
+3. Kc4 Kd6 4. d5 Ne8 { e5+ } ( 4... Ke7 5. Ba3+ Kf7 6. Kc5
+{ knight to g7 king to d6 } 6... Ne8 { king to d7 knight to g7 e6+ } ( 6... Kg6
+7. Bb2 { knight to f5 e7 } ) ) ) 1-0
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "51"]
+[White "White"]
+[Black "Black"]
+[Result "*"]
+[SetUp "1"]
+[FEN "5n2/8/1p1k1p1p/p1p2P2/P4KPP/2P5/1P2B3/8 w - - 0 1"]
+[Section "Bishop Endgames"]
+[Topic "Position 51"]
+
+{ Position given as a starting diagram.
+
+Position 51: Position 51
+
+Bishop and pawns vs. knight,and pawns Position [Winning with extra material] [%csl Gd6,Yf4] }
+*
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "52"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "8/pp6/3p1k2/2pPn3/2P5/P2B2KP/2P5/8 w - - 0 1"]
+[Section "Bishop Endgames"]
+[Topic "Winning with extra material"]
+
+{ Position given as a starting diagram.
+
+Position 52: Bishop and pawns vs. knight,and pawns [Winning with extra material] [%csl Gf6,Yg3] }
+1. Kf4 a6 2. Be2 b6 3. h4 Nf7 4. h5 Nh6 5. Bg4 $1
+{ Denies the knight access to the f5-square and also threatens to cut off the knight by playing bishop to e6. }
+5... Nf7 6. a4 Ne5 7. Be2 Nf7 8. Bd3 a5 9. Be2 Ne5 ( 9... Nh6 10. Bf1 Nf7 11.
+Bd3 Nh6 12. Bg6 Ng8 13. Bf5
+{ bishop to e6 with a winning advantage Black has no reasonable moves. } 13...
+Nh6 ( 13... Ne7 14. h6 $1 $18 ) ) 10. h6 $1
+{ White sacrifices a pawn in order to get his king to e6. } 10... Ng6+
+{ Black rejects the sacrifice for the same reason. } 11. Kg4 Ne5+ 12. Kh5 Nf7
+13. h7 Kg7 14. Bd3 Kf6 15. Kg4 Ne5+ 16. Kf4 Nf7 17. Be2 Kg6 18. Bf3 $1 Nh8 (
+18... Kxh7 { Enables the white king to enter Black's position. } 19. Kf5 Kg7
+20. Be2 Kf8 21. Ke6 $18 ) 19. Bg4 Nf7 20. Be6 Nh8 21. Bd7 $1 Kxh7 { If } (
+21... Nf7 { or } ) ( 21... Kf6 { then } 22. Be8 { king to f5 } 22... Kg7
+{ bishop to e8! This move is White's key to a won pawn endgame. king to f8 }
+23. Bh5 { king to e7 } ( 23. Kg5 Nf7+
+{ Black can no longer prevent the exchange of minor pieces. } 24. Bxf7 Kxf7 25.
+Kf5 { Sooner or later the black king has to give way. } ) ) 1-0
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "53"]
+[White "White"]
+[Black "Black"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "8/5p2/6p1/6k1/7p/4nB1P/6P1/6K1 w - - 0 1"]
+[Section "Bishop Endgames"]
+[Topic "All pawns on one side"]
+
+{ Position given as a starting diagram.
+
+Position 53: Bishop and pawns vs. knight,and pawns [All pawns on one side]
+
+knight to e2 [%csl Gg5,Yg1] }
+1. Bg4 { knight to f4 king to f1= The black king will not get to } ( 1. g3 ) (
+1. Bc6 { knight to c5 } ) ( 1. Kf2
+{ knight to d3 king to e2 knight to e5! This win of a tempo brings about the black king's advance to }
+) ( 1. g3 ) ( 1. Bb7 { king to g3 king to f1 } 1... f5 2. Bc8 f4 3. Be6 f3 4.
+gxf3 { knight takes on f3 } ( 4. Bd7 { knight to d4 } ) ( 4. Bg4
+{ king to e2 king to g2 with a decisive advantage The black knight will find a route to f4. }
+4... Nc2 { king to g1 knight to e3 } 5. Be6 { knight to g2 } ( 5. Bd7
+{ knight to f4 } ) ) ( 4. Bd7 { knight to e3 king to g1 } 4... Nxg2 5. Bc8 Nf4
+$19 ) ) 0-1
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "54"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "8/1Bn5/p4k1p/1pP3p1/1P3pP1/P2K3P/8/8 w - - 0 1"]
+[Section "Bishop Endgames"]
+[Topic "Each side has a passed pawn"]
+
+{ Position given as a starting diagram.
+
+Position 54: Bishop and pawns vs. knight,and pawns [Each side has a passed pawn] [%csl Gf6,Yd3] }
+1. Ke4 Ke6 2. Kd4 Kf6 3. Bc8 $1 Ne6+ 4. Kd3 $1
+{ White has to keep an eye on the f-pawn. } ( 4. Kd5 $4 f3
+{ The f-pawn becomes unstoppable. } 5. Bxa6 Nc7+ 6. Ke4 f2 $19 ) 4... Nc7 5.
+Ke4 Ke7 6. Ke5 Kd8 ( 6... f3 7. Bb7 f2 8. Bg2 $18
+{ The white king will pick up the f2-pawn. } ) 7. Bb7 Ke7 8. Bc6 $1
+{ White has to win a tempo in order to force the black king back. } 8... Ne6 9.
+Bd5 Nc7 10. Bb7 $1 Kd7 11. Kf5 Ne6 12. Bxa6 Kc6 13. Kxe6 f3 14. Ke5 f2 15. a4
+$1 bxa4 16. Kd4 { Both pawns will be collected. } 1-0
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "55"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "1n2K3/5p2/4kp2/8/N3P2P/8/8/8 w - - 0 1"]
+[Section "Bishop Endgames"]
+[Topic "Winning with extra material"]
+
+{ Position given as a starting diagram.
+
+Position 55: Bishop and pawns vs. knight,and pawns [Winning with extra material] [%csl Ge6,Ye8] }
+1-0
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "56"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "2KB4/1P6/2k5/8/8/8/7b/8 w - - 0 1"]
+[Section "Bishop Endgames"]
+[Topic "Too few squares for the bishop"]
+
+{ Position given as a starting diagram.
+
+Position 56: Bishop and pawn vs. bishop [Too few squares for the bishop] [%csl Gc6,Yc8] }
+1. Bh4 Kb5 $1 2. Bf2 Ka6 $1
+{ Black aims to prevent the enemy bishop's access to a7. } 3. Bc5 $1
+{ This move takes control of the important d6-square. } ( 3. Be3 Bd6 $1 4. Bg5
+Kb5 5. Bd8 Kc6 { The black king has reached c6 just in time. } 6. Be7 Bh2
+{ White has achieved nothing. } ) 3... Bf4 4. Be7 Kb5 5. Bd8 Kc6 6. Bg5 $1
+{ Decisive win of tempo. } 6... Bh2 7. Be3 Bg3 8. Ba7 Bh2 9. Bb8 Bg1 10. Bg3
+Ba7 11. Bf2 { Now there is no square left for the black bishop. } 1-0
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "57"]
+[White "White"]
+[Black "Black"]
+[Result "1/2-1/2"]
+[SetUp "1"]
+[FEN "3b4/8/8/3K1k2/1P6/2B5/8/8 w - - 0 1"]
+[Section "Bishop Endgames"]
+[Topic "Implementation of a counter plan"]
+
+{ Position given as a starting diagram.
+
+Position 57: Bishop and pawn vs. bishop [Implementation of a counter plan]
+
+back again. If the bishop got access to a5, White would win the game. ½-½ [%csl Gf5,Yd5] }
+1/2-1/2
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "58"]
+[White "White"]
+[Black "Black"]
+[Result "1/2-1/2"]
+[SetUp "1"]
+[FEN "8/2k1b3/2P5/3KPB2/8/8/8/8 w - - 0 1"]
+[Section "Bishop Endgames"]
+[Topic "Two disconnected extra pawns"]
+
+{ Position given as a starting diagram.
+
+Position 58: Bishop and pawns vs. bishop [Two disconnected extra pawns] [%csl Gc7,Yd5] }
+1. Ke6 Bb4 2. Be4 Kd8 3. Kf7 Ba3 4. e6 Bb4
+{ White cannot improve his position. } 1/2-1/2
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "59"]
+[White "White"]
+[Black "Black"]
+[Result "*"]
+[SetUp "1"]
+[FEN "4k3/8/4PP2/4K3/1b6/8/4B3/8 w - - 0 1"]
+[Section "Bishop Endgames"]
+[Topic "Position 59"]
+
+{ Position given as a starting diagram.
+
+Position 59: Position 59
+
+Bishop and pawns vs. bishop Position [Two connected extra pawns] [%csl Ge8,Ye5] }
+*
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "60"]
+[White "White"]
+[Black "Black"]
+[Result "1/2-1/2"]
+[SetUp "1"]
+[FEN "8/4k3/8/3P4/b3P3/4K3/3B4/8 b - - 0 1"]
+[Section "Bishop Endgames"]
+[Topic "Two connected extra pawns"]
+
+{ Position given as a starting diagram.
+
+Position 60: Bishop and pawns vs. bishop [Two connected extra pawns] [%csl Ge7,Ye3] }
+1... Be8 $1 { The bishop should be placed in an active position. } 2. Bb4+ Kd7
+$1 { bishop to h5 } 3. e5 { king to e8 king to f6 bishop to g8! king to g7 } (
+3. Kd4 Bf7 4. Ke5 { A } ) ( 3. e5 { bishop to f3 } ) ( 3. d6
+{ bishop to g4 e6 with a winning advantage d7+ will be decisive. } ) 3... Bf7
+4. Ba3 Bh5 $1 { e5 bishop to f3 } 5. d6 Bg4
+{ king to f6 king to d7= White has no chance to advance the e5-pawn. } 1/2-1/2
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "61"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "6k1/2b2pp1/p6p/8/8/7P/PP3PP1/4B1K1 w - - 0 1"]
+[Section "Bishop Endgames"]
+[Topic "Winning with extra material"]
+
+{ Position given as a starting diagram.
+
+Position 61: Bishop and pawns vs. bishop,and pawns [Winning with extra material]
+
+bishop to e5 [%csl Gg8,Yg1] }
+1. f4 Bb8 { b7+ king to d8 } ( 1... Bb6+
+{ king to e7 bishop to c7 The b7-pawn will promote to a queen. } ) 1-0
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "62"]
+[White "White"]
+[Black "Black"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "8/p5pk/1p3pbp/2p5/2P5/1P2PBPP/P6K/8 b - - 0 1"]
+[Section "Bishop Endgames"]
+[Topic "Pawns on the squares of  B"]
+
+{ Position given as a starting diagram.
+
+Position 62: Bishop and pawns vs. bishp,and pawns [Pawns on the squares of  B] [%csl Gh7,Yh2] }
+1... Bb1 2. a3 a5 $1 { This move undermines the white queenside pawns. } 3. Bd1
+Kg6 4. Kg2 Kf5 5. Kf3 Ke5
+{ The white bishop can not move because of the threat } 6. Bc2
+{ Sooner or later White will get into zugzwang. } 6... a4 ( 6... g5 7. Ke2 ( 7.
+Bf5 $1 g4+ { bishop to b1 king to f3 f5 g-pawn takes on f5 } ( 7... Be4+ 8. Kf2
+{ f4 e-pawn takes on f4 king takes on f4 with a decisive advantage White cannot prevent infiltration of the black king. }
+) ( 7... Kxf5 8. Kf2 Be4 { king to g3 } ( 8... Kg6
+{ Thus the last reserve, the h-pawn, will be mobilised. king to f2 } ) ( 8...
+h5 { king to g3 } 9. h4 { king to f2 bishop to f5 } ( 9. Kg2
+{ king to f6 king to h2 } 9... Ke6 { king to g2 } ( 9... Ke5
+{ White can not prevent inflitration by the enemy king. } 10. Kh2
+{ bishop to b1 king to g2 } 10... Ke4
+{ king to f2 king to d3 The white queenside pawns will be captured. } ) ) ) ) )
+( 7. h4 $2 { bishop to g4 with a winning advantage+ } ) ( 7. Ke2 ) ) 0-1
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "63"]
+[White "White"]
+[Black "Black"]
+[Result "1/2-1/2"]
+[SetUp "1"]
+[FEN "2b3k1/5pp1/p6p/8/8/8/PP3PPP/4B1K1 w - - 0 1"]
+[Section "Bishop Endgames"]
+[Topic "Outside passed pawn"]
+
+{ Position given as a starting diagram.
+
+Position 63: Bishop and pawns vs. bishop,and pawns [Outside passed pawn] [%csl Gg8,Yg1] }
+1. h4 { king to c6 } ( 1. f3 { bishop to d5! king to f4 king to b5 } ) ( 1. g4
+$1
+{ h-pawn takes on g4 f-pawn takes on g4 with a winning advantage White wins as he will obtain a dangerous passed pawn. }
+) ( 1. g4
+{ king to c6 g-pawn takes on h5 g-pawn takes on h5 king to g3 king to b5 White cannot win. }
+) 1/2-1/2
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "64"]
+[White "White"]
+[Black "Black"]
+[Result "1/2-1/2"]
+[SetUp "1"]
+[FEN "4k3/2K5/3P2p1/1p3bBp/p6P/P5P1/1P6/8 w - - 0 1"]
+[Section "Bishop Endgames"]
+[Topic "(Extra) Passed pawn in a draw position"]
+
+{ Position given as a starting diagram.
+
+Position 64: Bishop and pawns vs. bishop,and pawns [(Extra) Passed pawn in a draw position] [%csl Ge8,Yc7] }
+1. Kb6 { Do not play } 1... Bd7 { White cannot improve his position. } ( 1...
+Bd3 $2 { after bishop to f5 . } 2. Kc6 $1 $18
+{ as Black is helpless against the two threats of } ( 2. d7+
+{ or king takes on b5 } ) ) 1/2-1/2
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "65"]
+[White "White"]
+[Black "Black"]
+[Result "*"]
+[SetUp "1"]
+[FEN "b7/P7/6p1/5k1p/1P1K1B2/6P1/7P/8 w - - 0 1"]
+[Section "Bishop Endgames"]
+[Topic "Position 65"]
+
+{ Position given as a starting diagram.
+
+Position 65: Position 65
+
+Bishop and pawns vs. bishop,and pawns Position [Two passed pawns distant from each other] [%csl Gf5,Yd4] }
+*
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "66"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "b7/P7/P3k1p1/2B2p1p/5K1P/5PP1/8/8 w - - 0 1"]
+[Section "Bishop Endgames"]
+[Topic "Two passed pawns distant from each other"]
+
+{ Position given as a starting diagram.
+
+Position 66: Bishop and pawns vs. bishop,and pawns [Two passed pawns distant from each other] [%csl Ge6,Yf4] }
+1. Kg5 ( 1. Kg5 Be4 { bishop to g3 king to g7 bishop to e5 } ) 1... Kf7 ( 1...
+Bxf3 2. Kxg6 Ke5 3. Be3 Ke6 4. Bf4 $18 { Black will lose another pawn. } ) 2.
+f4 $1 { A surprising move. } ( 2. g4 hxg4 $1 3. fxg4 fxg4 4. Kxg4 Ke6 5. Kg5
+Be4 $1 6. a8=Q Bxa8 7. Kxg6 Kd7 8. h5 Kc7 $10
+{ Black obtains the draw by sacrificing his bishop for the h-pawn. } ) 2... Be4
+$1 3. Bf2 $1 ( 3. Bd4 { leads only to a draw.. } 3... Bf3 4. g4 hxg4 $1 5. h5
+gxh5 6. Kxf5 h4 $10 ) 3... Kg7 ( 3... Bf3 4. g4 $1
+{ h5! g-pawn takes on h5 king takes on f5 with a winning advantage } 4... hxg4
+( 4... fxg4 5. Bg3 $1 Kg7 6. f5 gxf5 7. Kxh5 f4
+{ Black's position is also hopeless after other moves. } 8. Bxf4 g3+ 9. Kg5 g2
+10. Be3 $18 { White wins easily as his king moves to queenside. } ) ) 4. g4 $3
+hxg4 ( 4... fxg4 5. f5 gxf5 6. Kxh5 Kf6 7. Bg3 Bf3 8. Kh6 Be4 9. h5 Bf3 10.
+Bh4+ Kf7 ( 10... Ke5 11. Kg5 f4 12. h6 $18 ) ) ( 4... Kf7
+{ h6 with a winning advantage } ) 5. h5 $1 gxh5 6. a8=Q $1 Bxa8 7. Kxf5 Kf7 8.
+Kg5 Bf3 ( 8... Ke7 9. f5 Kd7 10. f6 Bd5 11. a7 $18 ) 9. a7 Ba8 10. Bh4 Bf3 $1
+11. f5 ( 11. Kxh5 $2 { leads to a draw. } 11... g3+ 12. Kg5 g2 $10
+{ White can no longer win. } ) 11... Kg7 12. Bg3 Kf7 13. Be5 $1 Be4 $1
+{ This move confronts White with problems. } ( 13... Kf8 14. Kf6 h4 15. Bd6+
+$18 { The f-pawn will bring about the decision. } ) 14. Kxh5 $1 g3 15. Bxg3 Kf6
+16. Kg4 $1 Bxf5+ 17. Kf4 { The a-pawn will promote to a queen. } 1-0
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "67"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "8/5k2/5n2/5K2/8/5B2/8/4B3 b - - 0 1"]
+[Section "Bishop Endgames"]
+[Topic "Loss of the knight"]
+
+{ Position given as a starting diagram.
+
+Position 67: Two bishops vs. knight [Loss of the knight]
+
+Thereafter the black king is forced to the corner. king to h8 [%csl Gf7,Yf5] }
+1... Nd7 ( 1... Kg8 2. Bd5+ Kf8 3. Kg6 $18 ) ( 1... Kg8
+{ bishop to e8 king to h7 } 2. Kxf6 { king to h6 } ) ( 1... Kg8 ) 2. Bd5+ Kg7
+3. Bc4 Nf8 4. Bc3+ Kh6 5. Bf7
+{ This restricts ths black king's freedom of movement. } 5... Nh7 6. Be8 Nf8 7.
+Bb2 Nh7 8. Bd4 Nf8 9. Kf6 Nh7+ 10. Kf7 Ng5+ 11. Kg8
+{ Denies the black king access to the h7- square. } 11... Nf3 12. Be3+ Ng5
+{ knight to f8 king to h7 Thereafter White winning the knight. king to f7 knight to g6 bishop to f5 with a winning advantage knight to f8 }
+13. Kf8 $18
+{ After the loss of the knight Black will be mated within a few moves. bishop to c3 king to e8 }
+( 13. Bh5 ) ( 13. Bd2 { king to h7 bishop to b4 } ) ( 13. Bf7 $18 ) ( 13. Bh5 )
+( 13. Kf8
+{ king to g6 king to g8 bishop to g4 knight to f8 king to f6 knight to h7 king to e7 knight to g5 bishop to f6! knight to e4 bishop to e6 bishop takes on e4?? Stalemate. knight to c5 knight to d2 king to f6 }
+13... Kh7
+{ bishop to f5 king to g8 bishop to h4 knight to c3 king to e6 knight to b5 }
+14. Bf2
+{ knight to c7 king to d7 knight to b5 bishop to d3 Black cannot prevent the loss of the knight. }
+) ( 13. Bh5
+{ knight to g6 king to f6 Be aware of bishop takes on f6 as Black will be stalemate. knight to h8 bishop to e2 king to h7 bishop to c4 king to h6 bishop to d3 }
+13... Kxh5 14. Kg7 $18 ) ( 13. Bf2
+{ knight to a6 king to d6 with a winning advantage White succeeds to win the knight. }
+) ( 13. Kf8 { bishop to d3 knight to b3 } ) ( 13. Bf2 $18 ) 1-0
+
+
+

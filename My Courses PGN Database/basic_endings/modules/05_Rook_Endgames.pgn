@@ -1,0 +1,1516 @@
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "68"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "7K/8/2k5/1p5R/8/8/8/8 b - - 0 1"]
+[Section "Rook Endgames"]
+[Topic "Won position due to K support"]
+
+{ Position given as a starting diagram.
+
+Position 68: Rook vs. pawn [Won position due to K support] [%csl Gc6,Yh8] }
+1... Kb6 ( 1... b4 2. Kg7 { The black king is cut off. } 2... b3 3. Rh3
+{ The black pawn will be picked up. } 3... b2 4. Rb3 $18 ) 2. Kg7
+{ With the support of his pawn the black king aims to break the rook blockade on the 5th rank. }
+2... Ka5 3. Kf6 Ka4 4. Ke5 b4 5. Kd4 b3 6. Kc3
+{ The pawn will be picked up easily. } 1-0
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "69"]
+[White "White"]
+[Black "Black"]
+[Result "1/2-1/2"]
+[SetUp "1"]
+[FEN "8/2K5/8/8/4pk2/8/8/R7 b - - 0 1"]
+[Section "Rook Endgames"]
+[Topic "Draw position due to distant king"]
+
+{ Position given as a starting diagram.
+
+Position 69: Rook vs. pawn [Draw position due to distant king] [%csl Gf4,Yc7] }
+1... e3 2. Kd6 e2 3. Kd5
+{ If the king were already on d4, White would easily win. } 3... Ke3 4. Kc4 Kf2
+{ White has to sacrifice his rook for the pawn. } 1/2-1/2
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "70"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "8/3RK3/8/5kp1/8/8/8/8 w - - 0 1"]
+[Section "Rook Endgames"]
+[Topic "Check at the right moment"]
+
+{ Position given as a starting diagram.
+
+Position 70: Rook vs. pawn [Check at the right moment] [%csl Gf5,Ye7] }
+1. Kd6 g4 ( 1... Ke4 2. Rg7 $1 Kf4
+{ The black king does not manage to prevent this advance of the enemy king. }
+3. Kd5 g4 4. Kd4 Kf3 5. Kd3 g3 6. Rf7+ $1 Kg2 7. Ke2 $18 ) 2. Kd5 Kf4 3. Kd4
+Kf3 4. Kd3 g3 ( 4... Kf2 5. Rf7+ $1 Ke1 6. Rg7 $18 ) 5. Rf7+ $1
+{ Because of this check the black king has to leave the f-file and let through the white king to the KEY SQUARE e2. }
+5... Kg2 6. Ke2 { White effortlessly wins the pawn. } 1-0
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "71"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "8/8/8/8/1k6/1pp5/8/1KR5 w - - 0 1"]
+[Section "Rook Endgames"]
+[Topic "Two connected pawns on 3rd rank, K in front"]
+
+{ Position given as a starting diagram.
+
+Position 71: Rook vs. pawns [Two connected pawns on 3rd rank, K in front] [%csl Gb4,Yb1] }
+1. Rg1 { king to a2 king to c3 c1Q+! rook takes on c1 } 1... b2
+{ rook to c2 king to a1!= This funny stalemate saves the game. } 1-0
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "72"]
+[White "White"]
+[Black "Black"]
+[Result "1/2-1/2"]
+[SetUp "1"]
+[FEN "2R5/8/8/6K1/8/2pp1k2/8/8 b - - 0 1"]
+[Section "Rook Endgames"]
+[Topic "Two connected pawns on 3rd rank, K behind"]
+
+{ Position given as a starting diagram.
+
+Position 72: Rook vs. pawns [Two connected pawns on 3rd rank, K behind] [%csl Gf3,Yg5] }
+1... c2 $1 ( 1... d2 2. Rxc3+ Ke2 3. Rc2 $10 ) 2. Kf5 $1 Kg3
+{ Black intends to win with } 3. Kg5 { after } 3... Kf2 4. Rc3 $1
+{ king to f2 king to e4 } ( 4. Kh4 $2 ) ( 4. Kf4 d2 5. Rxc2 { d1Q rook to h2 }
+) 4... Ke2 { king to d4 No side can win this position. } 1/2-1/2
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "73"]
+[White "White"]
+[Black "Black"]
+[Result "1/2-1/2"]
+[SetUp "1"]
+[FEN "6R1/8/8/2K5/4kp2/6p1/8/8 w - - 0 1"]
+[Section "Rook Endgames"]
+[Topic "The tasks of K and R"]
+
+{ Position given as a starting diagram.
+
+Position 73: Rook vs. pawns [The tasks of K and R] [%csl Ge4,Yc5] }
+1. Rxg3 $14 { king to e4 } 1... f3 { rook to f8 g2 } 2. Rxf3 1/2-1/2
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "74"]
+[White "White"]
+[Black "Black"]
+[Result "1/2-1/2"]
+[SetUp "1"]
+[FEN "7K/8/8/8/8/4k3/1p4p1/6R1 w - - 0 1"]
+[Section "Rook Endgames"]
+[Topic "Disconnected pawns (four files distance)"]
+
+{ Position given as a starting diagram.
+
+Position 74: Rook vs. pawns [Disconnected pawns (four files distance)] [%csl Ge3,Yh8] }
+1. Rb1 $1 { White has to parry the threat } 1... Kf2 ( 1... Kd3 2. Rg1 $1
+{ The rook switches to the other side. Black cannot win. } ) 1/2-1/2
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "75"]
+[White "White"]
+[Black "Black"]
+[Result "*"]
+[SetUp "1"]
+[FEN "7K/8/7k/8/8/8/2p3p1/6R1 w - - 0 1"]
+[Section "Rook Endgames"]
+[Topic "Position 75"]
+
+{ Position given as a starting diagram.
+
+Position 75: Position 75
+
+Rook vs. pawns Position [Three connected pawns on 3rd rank; K in front] [%csl Gh6,Yh8] }
+*
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "76"]
+[White "White"]
+[Black "Black"]
+[Result "1/2-1/2"]
+[SetUp "1"]
+[FEN "8/6R1/8/8/7k/5ppp/8/5K2 w - - 0 1"]
+[Section "Rook Endgames"]
+[Topic "Three connected pawns on 3rd rank; K in front"]
+
+{ Position given as a starting diagram.
+
+Position 76: Rook vs. pawns [Three connected pawns on 3rd rank; K in front] [%csl Gh4,Yf1] }
+1. Kg1 f2+ ( 1... h2+ 2. Kh1 Kh3 3. Rxg3+ $1 $10 ) 2. Kf1 h2 3. Rh7+ Kg4 4. Kg2
+{ The king covers all promotion squares. } 4... Kf4 5. Rf7+
+{ White delivers perpetual check. } 1/2-1/2
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "77"]
+[White "White"]
+[Black "Black"]
+[Result "*"]
+[SetUp "1"]
+[FEN "k7/8/8/8/5ppp/8/K7/1R6 w - - 0 1"]
+[Section "Rook Endgames"]
+[Topic "Position 77"]
+
+{ Position given as a starting diagram.
+
+Position 77: Position 77
+
+Rook vs. knight Position [King and knight are close to each other] [%csl Ga8,Ya2] }
+*
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "78"]
+[White "White"]
+[Black "Black"]
+[Result "1/2-1/2"]
+[SetUp "1"]
+[FEN "5nk1/4K3/8/5N2/8/8/8/8 w - - 0 1"]
+[Section "Rook Endgames"]
+[Topic "King and knight are close to each other"]
+
+{ Position given as a starting diagram.
+
+Position 78: Rook vs. knight [King and knight are close to each other] [%csl Gg8,Ye7] }
+1. Kf6 ( 1. Kf6 Kh8 2. Kf7 $18
+{ White will be mated in two moves at the latest. } ) 1... Nh7+ ( 1... Kh8 $2
+{ rook to e8 king to g8 rook to d8 with a winning advantage Black will be mate in 3 moves. }
+) 2. Kg6 Nf8+ 3. Kh6 Kh8 { rook to f7 king to g8 rook to g7 } ( 3... Ne6 $2
+{ rook to f6 with a winning advantage White will take the knight or give mate. }
+) ( 3... Kh8 { rook to g1 } ) ( 3... Nd7 $1 { The only way to achieve a draw. }
+4. Kg6 { king to g8 rook to g2 } 4... Kf8 ) ( 3... Nh7 $2 4. Kg6
+{ king to g8 rook to g2 } 4... Nf8+ { After } ) ( 3... Kh8
+{ follows rook to h2. } ) ( 3... Ne6 4. Kg6 Nf8+ ) ( 3... Kf7 ) ( 3... Nh7
+{ rook to g8 } ) 1/2-1/2
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "79"]
+[White "White"]
+[Black "Black"]
+[Result "*"]
+[SetUp "1"]
+[FEN "5k2/8/4K3/8/7R/4n3/8/8 w - - 0 1"]
+[Section "Rook Endgames"]
+[Topic "Position 79"]
+
+{ Position given as a starting diagram.
+
+Position 79: Position 79
+
+Rook vs. knight and pawns Position [The correct defence] [%csl Gf8,Ye6] }
+*
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "80"]
+[White "White"]
+[Black "Black"]
+[Result "1/2-1/2"]
+[SetUp "1"]
+[FEN "3R4/8/8/3n4/3k4/3pp3/8/3K4 w - - 0 1"]
+[Section "Rook Endgames"]
+[Topic "The correct defence"]
+
+{ Position given as a starting diagram.
+
+Position 80: Rook vs. knight and pawns [The correct defence] [%csl Gd4,Yd1] }
+1. Ke1 d2+ 2. Ke2 Kc4 { In order to unpin the knight. } 3. Rc8+ Kb3 4. Rd8 Nc3+
+5. Kxe3 1/2-1/2
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "81"]
+[White "White"]
+[Black "Black"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "8/8/8/3n4/3k4/3pp3/R7/3K4 w - - 0 1"]
+[Section "Rook Endgames"]
+[Topic "The rook has to be placed actively"]
+
+{ Position given as a starting diagram.
+
+Position 81: Rook vs. knight and pawns [The rook has to be placed actively] [%csl Gd4,Yd1] }
+1. Ra4+ ( 1. Kc1 Nc3 2. Rb2 Kc4 3. Rh2 Ne4 4. Rh4 d2+ 5. Kc2 Kd5 6. Rh5+ Ke6 7.
+Rh6+ Kf5 8. Rh1 e2 $19 { e1Q can no longer be prevented. } ) 1... Kc5 2. Ra5+
+Kc4 3. Ra4+ Kb3 4. Rd4 Nc3+ 5. Ke1 Kc2 { The d-pawn will promote to a queen. }
+0-1
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "82"]
+[White "White"]
+[Black "Black"]
+[Result "1/2-1/2"]
+[SetUp "1"]
+[FEN "3R4/8/8/3n4/3k4/2p1p3/8/3K4 w - - 0 1"]
+[Section "Rook Endgames"]
+[Topic "Disconnected pawns"]
+
+{ Position given as a starting diagram.
+
+Position 82: Rook vs. knight and pawns [Disconnected pawns] [%csl Gd4,Yd1] }
+1. Rd7 ( 1. Ke1 $2 c2 2. Rc8 Nc3 $19
+{ White cannot stop promotion of the c-pawn. } ) 1... Kc4 2. Rd8 Nb4 3. Rc8+
+Kb3 4. Ke2 Nd5 5. Kd3 { Black cannot improve his position. } 1/2-1/2
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "83"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "1k6/2R5/1K6/8/8/8/b7/8 w - - 0 1"]
+[Section "Rook Endgames"]
+[Topic "Winning the B with the help of a mate threat"]
+
+{ Position given as a starting diagram.
+
+Position 83: Rook vs. bishop [Winning the B with the help of a mate threat] [%csl Gb8,Yb6] }
+1. Rc2 Bb3 { The bishop hides behind the enemy king. } 2. Rb2 $1 Be6 3. Re2
+{ White wins the game as he simultaneously attacks the bishop and threatens mate. }
+3... Bd7 ( 3... Bf7 4. Rf2 Be8 5. Rf8 $18 ) 4. Rf2 Bc8 ( 4... Be6 5. Rf8+ Bc8
+6. Rh8 $18 ) 5. Rf8 Ka8 6. Rxc8# 1-0
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "84"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "7k/8/4R3/8/8/6b1/4K3/8 w - - 0 1"]
+[Section "Rook Endgames"]
+[Topic "Double attack"]
+
+{ Position given as a starting diagram.
+
+Position 84: Rook vs. bishop [Double attack] [%csl Gh8,Ye2] }
+1. Kf3
+{ Although the bishop seems to have sufficient freedom to move he cannot move to a good square. }
+1... Bc7 ( 1... Bh4 2. Rh6+ ) 1-0
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "85"]
+[White "White"]
+[Black "Black"]
+[Result "1/2-1/2"]
+[SetUp "1"]
+[FEN "4R3/8/3b4/3k4/3pp3/8/4K3/8 w - - 0 1"]
+[Section "Rook Endgames"]
+[Topic "Not far advanced P, well-placed white K"]
+
+{ Position given as a starting diagram.
+
+Position 85: Rook vs. bishop and pawns [Not far advanced P, well-placed white K] [%csl Gd5,Ye2] }
+1. Rd8 $1 Kc6 2. Kd2 Bb4+ 3. Ke2 Bc5 ( 3... d3+ 4. Rxd3 exd3+ 5. Kxd3 $10 ) (
+3... Kc5 4. Re8 Kd5 5. Rd8+ Kc4 6. Re8 d3+ 7. Ke3 Bc5+ 8. Kxe4 $10
+{ White will sacrifice his rook for the remaining pawn. } ) 4. Kd2 Kb5 5. Re8
+$1 Bb4+ 6. Ke2 d3+ 7. Ke3 d2 8. Rd8 Kc6 9. Rxd2 { Black cannot win. } 1/2-1/2
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "86"]
+[White "White"]
+[Black "Black"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "3R4/8/8/8/2b1k3/3pp3/8/4K3 w - - 0 1"]
+[Section "Rook Endgames"]
+[Topic "Connected pawns on 3rd rank"]
+
+{ Position given as a starting diagram.
+
+Position 86: Rook vs. bishop and pawns [Connected pawns on 3rd rank]
+
+to stop [%csl Ge4,Ye1] }
+0-1
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "87"]
+[White "White"]
+[Black "Black"]
+[Result "1/2-1/2"]
+[SetUp "1"]
+[FEN "8/5R2/8/8/3b4/2k5/1p3p2/1K6 b - - 0 1"]
+[Section "Rook Endgames"]
+[Topic "Disconnected pawns"]
+
+{ Position given as a starting diagram.
+
+Position 87: Rook vs. bishop and pawns [Disconnected pawns] [%csl Gc3,Yb1] }
+1... Kd3 2. Rxf2 { The black pawn will disappear. } 1/2-1/2
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "88"]
+[White "White"]
+[Black "Black"]
+[Result "*"]
+[SetUp "1"]
+[FEN "8/1p6/7p/5p1P/5P2/1p6/6RK/k7 w - - 0 1"]
+[Section "Rook Endgames"]
+[Topic "Position 88"]
+
+{ Position given as a starting diagram.
+
+Position 88: Position 88
+
+Rook and pawn(s) vs. pawns Position [Transposition to a Pendgame] [%csl Ga1,Yh2] }
+*
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "89"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "5K2/R7/8/4p3/8/p5p1/1k4P1/8 w - - 0 1"]
+[Section "Rook Endgames"]
+[Topic "Transposition to a Pendgame"]
+
+{ Position given as a starting diagram.
+
+Position 89: Rook and pawn(s) vs. pawns [Transposition to a Pendgame] [%csl Gb2,Yf8] }
+1. Ke7 $1
+{ The white king leaves himself the option to move either to the kingside or the queenside. }
+1... a2 2. Kd6 $1 e4 3. Kc5 $1
+{ It has yet to be decided which side the king will move to. } 3... e3 4. Kb4
+$1 { The e-pawn will be captured by the rook. } 4... e2 ( 4... a1=Q 5. Rxa1
+Kxa1 6. Kc3 $18 ) 5. Re7 { The rook switches his position by gaining a tempo. }
+5... a1=Q 6. Rxe2+ Kb1 7. Re1+ Kb2 8. Rxa1 Kxa1 9. Kc3 1-0
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "90"]
+[White "White"]
+[Black "Black"]
+[Result "*"]
+[SetUp "1"]
+[FEN "8/n7/Pk6/8/2K5/R7/8/8 w - - 0 1"]
+[Section "Rook Endgames"]
+[Topic "Position 90"]
+
+{ Position given as a starting diagram.
+
+Position 90: Position 90
+
+Rook and pawn vs. knight Position [Black has space] [%csl Gb6,Yc4] }
+*
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "91"]
+[White "White"]
+[Black "Black"]
+[Result "1/2-1/2"]
+[SetUp "1"]
+[FEN "8/1n6/1Pk5/8/3K4/1R6/8/8 w - - 0 1"]
+[Section "Rook Endgames"]
+[Topic "Black has space"]
+
+{ Position given as a starting diagram.
+
+Position 91: Rook and pawn vs. knight [Black has space] [%csl Gc6,Yd4] }
+1. Rb4 ( 1. Rb1 Na5 { king to d8 king to b7 } ( 1... Kd7 { knight to c4 } 2.
+Rb4 $1
+{ knight takes on b6 Otherwise White will move his king to c5. knight to a8 }
+2... Kd6 $1 { king to a7 White also wins after king to a6 } ( 2... Kc6 ) ( 2...
+Kc6 { knight to c8 king to c7 with a winning advantage } 3. Ke4
+{ knight to b7 } ( 3. Ke5 Kc5
+{ b7 knight to c6 with an edge knight to c4 with an edge } 4. Rb1 ) ( 3. Ke5
+Nc5 $1 { Denies the white king access to e6! } 4. Kf5 Nd7 $1 5. b7 Kc7
+{ After the forced advance of the pawn Black has built an impregnable fortress. The white king has no opportunity to support the pawn. }
+6. Rb5 Nb8 7. Ke4 Kc6 8. Rb1 Kc7 9. Kd5 Nd7 10. Rb3 Nb8 11. Kc4 Nd7 12. Rb5 Kb8
+13. Kb4 Ka7 14. Ka5 Nb8 { White cannot improve his position. } ) ) ) ) ( 1. Rb1
+$18 ) 1... Na5 $1 { The only move to counter-balance the game. king to b7 } (
+1... Nd6 2. Ke5 Nb7 3. Ke6 Nc5+ 4. Ke7 { A } ) ( 1... Kd6
+{ knight to a6 king to a8 rook to c8 king to b7 rook to c7 king to a8 rook to a7 }
+2. Rb1
+{ knight to b8 king to c5 knight to d7 king to b5 knight to b8 rook to c1 knight to a6 rook to a1 knight to b8 rook to a7 king to c8 rook to h7 with a winning advantage Black losses his knight. }
+) 1/2-1/2
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "92"]
+[White "White"]
+[Black "Black"]
+[Result "*"]
+[SetUp "1"]
+[FEN "1R6/5kpp/8/1p6/3n4/8/5PPP/6K1 w - - 0 1"]
+[Section "Rook Endgames"]
+[Topic "Position 92"]
+
+{ Position given as a starting diagram.
+
+Position 92: Position 92
+
+Rook and pawns vs. knight,and pawns Position [Building a fortress] [%csl Gf7,Yg1] }
+*
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "93"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "8/1R3pk1/6p1/4KnP1/5P2/8/8/8 w - - 0 1"]
+[Section "Rook Endgames"]
+[Topic "Building a fortress"]
+
+{ Position given as a starting diagram.
+
+Position 93: Rook and pawns vs. knight,and pawns [Building a fortress] [%csl Gg7,Ye5] }
+1. Rb8 { knight to h5 } ( 1. Rb4 $1 Kf8 { king to d7 } ( 1... Kg8
+{ king to e7 king to g7 king to e8 } ) ( 1... Kg8 2. Rb7 { knight takes on f4 }
+) ) ( 1. Rxf7+ { knight to h5 king to e7 } 1... Kh8
+{ king to f8 with a winning advantage } ) 1... Ng3
+{ The king does not have to get access to } ( 1... f6+
+{ Therefore the knight has to move. king to d6 knight to f5 Black cannot stop infiltration by the enemy king. king to d7 }
+) ( 1... Kh7 { king to e8 king to g8 } 2. Rd8 $1
+{ The rook wants to go to d7. In addition, he prevents a knight check on d6. }
+2... Kg7 3. Rd7 Kg8 4. Rc7 Ng7 { king to e7 knight to f5 } 5. Kf6
+{ knight to d6 } ( 5. Rc6
+{ knight to e4 king to e7 king to g7 rook to f6! After knight takes on f6 the pawn endgame is lost for Black as White will also pick up the f7-pawn. }
+) ) 1-0
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "94"]
+[White "White"]
+[Black "Black"]
+[Result "*"]
+[SetUp "1"]
+[FEN "8/4k3/R3p3/2K2n2/3P4/8/8/8 w - - 0 1"]
+[Section "Rook Endgames"]
+[Topic "Position 94"]
+
+{ Position given as a starting diagram.
+
+Position 94: Position 94
+
+Rook and pawns vs. knight,and pawns Position [The Nplayer has an extra P] [%csl Ge7,Yc5] }
+*
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "95"]
+[White "White"]
+[Black "Black"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "7k/p6p/8/1p6/1Pp5/P2n4/6KP/5R2 b - - 0 1"]
+[Section "Rook Endgames"]
+[Topic "The Nplayer has an extra P"]
+
+{ Position given as a starting diagram.
+
+Position 95: Rook and pawns vs. knight,and pawns [The Nplayer has an extra P] [%csl Gh8,Yg2] }
+1... c3 $1 2. Kf3 ( 2. Rf8+ Kg7 3. Rc8 c2 $1
+{ This move is possible because of the knight fork on e1. } 4. Rxc2 Ne1+ $19 )
+2... c2 3. Ke2 c1=Q 4. Rxc1 Nxc1+ 5. Kd2 Na2 6. Kc2 Kg7 7. Kb2 Nxb4 8. axb4 Kf6
+{ The pawn endgame is clearly won for Black. } 0-1
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "96"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "8/2b5/4k3/8/3KN3/8/8/3R4 w - - 0 1"]
+[Section "Rook Endgames"]
+[Topic "Centre pawn"]
+
+{ Position given as a starting diagram.
+
+Position 96: Rook and pawn vs. bishop [Centre pawn] [%csl Ge6,Yd4] }
+1. Kc5 ( 1. Kc4 { bishop to c7 rook to g6 king to d7 } ) ( 1. Kc5 $18 ) ( 1.
+Kc5
+{ and bishop to c1 because of bishop to h6 bishop to b4 rook to b2! bishop to f8 rook to b7 king to d6 king to e4! bishop to e7 rook to b6 king to c7 rook to a6 with a winning advantage bishop to c7 rook to f7 king to d6 rook to f6 }
+1... Ke5 { rook to f2! } ( 1... Ke5
+{ bishop to f8 rook to g6 with a winning advantage Black is in zugzwang. } ) (
+1... Bb8 { The most stubborn way } ) ( 1... Ke7 { rook to g6 } ) ( 1... Bd6+
+{ rook to g7 } ) ) 1... Bg3 { rook to g2 } ( 1... Bd6+ 2. Kd4 Bf8
+{ rook to g3! } ( 2... Bb4
+{ rook to b3 bishop to e1 king to e5 with a winning advantage } ) ) ( 1... Be5
+{ rook to g6 } ) ( 1... Bf4 { d6 with a winning advantage } ) 1-0
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "97"]
+[White "White"]
+[Black "Black"]
+[Result "1/2-1/2"]
+[SetUp "1"]
+[FEN "5k2/R7/5P2/6K1/2b5/8/8/8 w - - 0 1"]
+[Section "Rook Endgames"]
+[Topic "Bishop pawn"]
+
+{ Position given as a starting diagram.
+
+Position 97: Rook and pawn vs. bishop [Bishop pawn] [%csl Gf8,Yg5] }
+1. Rc7 ( 1. Rc7
+{ Black is in zugzwang. bishop to g6 f8Q+! king takes on f8 king to f6 with a winning advantage }
+) 1... Ba2 ( 1... Bb5 $2 2. f7 Kg7 3. Kf5 Ba4 4. Rb7 ( 4. Ke6 { bishop to h5 }
+) 4... Bd1 ( 4... Bc6 5. Ke6 $1 $18 ) ) 2. Rb7 Bc4
+{ White cannot improve his position. } 1/2-1/2
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "98"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "8/7k/6Rb/7K/6N1/8/8/8 w - - 0 1"]
+[Section "Rook Endgames"]
+[Topic "Outside passed pawn (B has colour of corner)"]
+
+{ Position given as a starting diagram.
+
+Position 98: Rook and pawn vs. bishop [Outside passed pawn (B has colour of corner)] [%csl Gh7,Yh5] }
+1. Rg7+ $1
+{ king takes on h6 Now Black has to take the pawn. rook to g6 king to h7 king to f6 bishop to d4 king to f7 }
+1-0
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "99"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "7k/6R1/7K/7P/8/8/8/1b6 w - - 0 1"]
+[Section "Rook Endgames"]
+[Topic "Outside passed pawn B has not colour of corn"]
+
+{ Position given as a starting diagram.
+
+Position 99: Rook and pawn vs. bishop [Outside passed pawn B has not colour of corn] [%csl Gh8,Yh6] }
+1. Rb7 $1
+{ This is a very important move as the black king is not allowed to get out of the corner. }
+( 1. Rb7 ) 1... Ba2 2. Rb8+ Bg8 3. Kg5 Kg7 4. Rb7+ Kh8 5. Kg6 Bd5 6. Rh7+ Kg8
+7. Re7 $1 Kh8 ( 7... Kf8 8. Kf6 Bc4 9. h6 Kg8 10. h7+ Kh8 11. Kg6 Bd3+
+{ Black still has an opportunity to set a trap. } 12. Kh6 Bg6 $5 ( 12... Bb5
+13. Rf7 $18 ) ) 8. h6 Ba2 9. h7 Bb1+ 10. Kh6 Bg6 $5 11. Rb7 ( 11. Kxg6 $2
+{ Stalemate } ) 11... Be8 12. Rb6 { Black can no longer prevent mate. } ( 12.
+Rb8 $2 { Stalemate } ) 1-0
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "100"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "8/pppk2pp/3p4/8/2P5/1Pb3P1/P4P1P/3R1K2 w - - 0 1"]
+[Section "Rook Endgames"]
+[Topic "Rook has more opportunities"]
+
+{ Position given as a starting diagram.
+
+Position 100: Rook and pawns vs. bishop,and pawns [Rook has more opportunities] [%csl Gd7,Yf1] }
+1. Ke2 Bb4 2. f4 Ke6 3. Kf3 a5 4. Ke4 c6 5. a4 Bc3 6. g4 h6 $1 ( 6... Ke7 7.
+Rd3 Bb4 8. g5 $18 { The black h-pawn cannot be defended. } ) 7. h4 Bf6 8. g5
+hxg5 9. hxg5 Be7 10. f5+ Kf7 ( 10... Kd7 11. f6 gxf6 12. g6 Bf8 13. Kf5 Bg7 14.
+Rh1 Ke7 15. Rh7 Kf8 16. Ke6 $18
+{ The white king infiltrates on the queenside. } ) 11. Kf4 Bf8 12. Re1 Be7 13.
+g6+ Kf8 14. Re6 Bd8 15. Ke4 Bc7 16. f6 gxf6 17. Rxf6+ Kg8 18. Rf7
+{ Black will lose material. } 1-0
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "101"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "1k6/6R1/p1K5/1p6/8/1P2b3/P7/8 w - - 0 1"]
+[Section "Rook Endgames"]
+[Topic "Pawn attack"]
+
+{ Position given as a starting diagram.
+
+Position 101: Rook and pawns vs. bishop,and pawns [Pawn attack] [%csl Gb8,Yc6] }
+1. b4 Bd4 2. Rg3 $1 Bf2 3. Rf3 Bd4 4. a4 $1 { The right moment for attack. }
+4... bxa4 5. Ra3 Ka7 6. Rxa4 { There is no satisfactory defence against } ( 6.
+b5 ) 1-0
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "102"]
+[White "White"]
+[Black "Black"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "8/1p3p2/p1p5/2Pp1kp1/5b2/2P5/PP2R3/7K w - - 0 1"]
+[Section "Rook Endgames"]
+[Topic "Connected passed pawns"]
+
+{ Position given as a starting diagram.
+
+Position 102: Rook and pawns vs. bishop,and pawns [Connected passed pawns]
+
+f3+ [%csl Gf5,Yh1] }
+0-1
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "103"]
+[White "White"]
+[Black "Black"]
+[Result "1/2-1/2"]
+[SetUp "1"]
+[FEN "8/4k3/7r/4K3/4N3/8/8/R7 w - - 0 1"]
+[Section "Rook Endgames"]
+[Topic "King in a zone in front of the pawn"]
+
+{ Position given as a starting diagram.
+
+Position 103: Rook and pawn vs. rook [King in a zone in front of the pawn]
+
+If the defending king is in the zone marked yellow he easily will achieve a draw. This is particularly the case if the pawn is not far advanced. [%csl Ge7,Ye5] }
+1. Kd5 Rg6 2. Ra7+ Ke8
+{ e6 rook to g1 White cannot make progress as his king will permanently attacked by checks. }
+1/2-1/2
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "104"]
+[White "White"]
+[Black "Black"]
+[Result "*"]
+[SetUp "1"]
+[FEN "1r3k2/R7/5P2/6K1/8/8/8/8 w - - 0 1"]
+[Section "Rook Endgames"]
+[Topic "Position 104"]
+
+{ Position given as a starting diagram.
+
+Position 104: Position 104
+
+Rook and pawn vs. rook Position [Philidor position no.1] [%csl Gf8,Yg5] }
+*
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "105"]
+[White "White"]
+[Black "Black"]
+[Result "1/2-1/2"]
+[SetUp "1"]
+[FEN "1r3k2/R7/8/5PK1/8/8/8/8 b - - 0 1"]
+[Section "Rook Endgames"]
+[Topic "Philidor position no.1"]
+
+{ Position given as a starting diagram.
+
+Position 105: Rook and pawn vs. rook [Philidor position no.1]
+
+White threatens to play [%csl Gf8,Yg5] }
+1... Rb6 $1
+{ Black prevents the advance of the enemy king. A draw can be achieved by } (
+1... Rb1 { . However, this demands very accurate play. } 2. f6 { rook to b1! }
+( 2. Rc7 ) ( 2. Ra6
+{ The answer to White's waiting move is a waiting move by Black. } ) ( 2. f6
+Ra1 $1 3. Kg6 Rg1+
+{ The black rook will deliver perpetual check. The white king can only hide on c8 where he is unable to support his pawn. }
+) ( 2. Kg6 Rg1+
+{ The white king can no longer hide against the checks by the rook. } ) )
+1/2-1/2
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "106"]
+[White "White"]
+[Black "Black"]
+[Result "1/2-1/2"]
+[SetUp "1"]
+[FEN "5k2/R7/8/5PK1/8/8/8/1r6 w - - 0 1"]
+[Section "Rook Endgames"]
+[Topic "Philidor position no.2"]
+
+{ Position given as a starting diagram.
+
+Position 106: Rook and pawn vs. rook [Philidor position no.2]
+
+king to h7 [%csl Gf8,Yg5] }
+1. Ra1 $1
+{ White finds no shelter against attack from the left side. rook to e8 In order to prevent checks. After king to e6 }
+1... Ke7 { or king to g5 White cannot win either. } ( 1... Rf1 $1
+{ rook to e7 } ) ( 1... Kg7 $10 ) ( 1... Kg8 $10 ) 1/2-1/2
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "107"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "4K3/4P1k1/8/8/8/8/3r4/5R2 w - - 0 1"]
+[Section "Rook Endgames"]
+[Topic "Build a bridge / Lucena position"]
+
+{ Position given as a starting diagram.
+
+Position 107: Rook and pawn vs. rook [Build a bridge / Lucena position]
+
+This position is known as the Lucena position [%csl Gg7,Ye8] }
+1. Rg1+
+{ the escape via the f-file would lead to checks however, this does not work if one move the position three files to the left }
+1... Kh7
+{ How can you get out of your own blockade of the e7-pawn ? Answer 1: BUILD A BRIDGE Answer 2: rook to a1-a8-d8 . }
+2. Rg4 $1 { Prepares the escape of the king. } ( 2. Kf7 Rf2+ 3. Ke6 Re2+ 4. Kd6
+Rd2+ 5. Kc7 Re2 6. Kd8 Rd2+ 7. Ke8 { and White has achieved nothing. } ) ( 2.
+Ra1 $1 Kg7 3. Ra8 Rd1 4. Rd8 Re1 5. Kd7 Rd1+ 6. Kc6 $18
+{ and the king advances to met the black rook. Nothing can stop e7-e8Q. } )
+2... Rd1 3. Kf7 Rf1+ 4. Ke6 Re1+ 5. Kf6 Rf1+ 6. Ke5 Re1+
+{ according to Lucena 1497 } 7. Re4 { The BRIDGE . } 1-0
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "108"]
+[White "White"]
+[Black "Black"]
+[Result "1/2-1/2"]
+[SetUp "1"]
+[FEN "4K3/4P1k1/8/8/8/8/r7/5R2 w - - 0 1"]
+[Section "Rook Endgames"]
+[Topic "Check from the side"]
+
+{ Position given as a starting diagram.
+
+Position 108: Rook and pawn vs. rook [Check from the side] [%csl Gg7,Ye8] }
+1/2-1/2
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "109"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "8/8/k6r/3R4/PP6/1K6/8/8 w - - 0 1"]
+[Section "Rook Endgames"]
+[Topic "Support by K and R"]
+
+{ Position given as a starting diagram.
+
+Position 109: Rook and pawns vs. rook [Support by K and R] [%csl Ga6,Yb3] }
+1. a5
+{ White advances the outside passed pawn as the b-pawn will shelter his king against checks from the side. }
+1... Rg6 ( 1... Rh1 2. Rd6+ ( 2. Kc4 $18
+{ The course of the game is similar to the main line with } ) 2... Ka7 ( 2...
+Kb5 $2 3. Rb6# ) ) ( 1... Rg6 ) 2. Ka4 Rg7 ( 2... Rg4 3. Rd6+ Kb7 4. a6+ Ka7 5.
+Ka5 Rg5+ 6. b5 $18 ) 3. b5+ Ka7 4. a6 Kb6 5. Rd6+ Ka7 6. Ka5 Rg8 7. b6+ Ka8 8.
+a7 $1 Kb7 ( 8... Rh8 9. Ka6 $18 ) ( 8... Rg5+ 9. Ka6 Ra5+ 10. Kxa5 $18 ) 9.
+Rd7+ Ka8 ( 9... Kc6 10. b7 $18 ) 10. Ka6 1-0
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "110"]
+[White "White"]
+[Black "Black"]
+[Result "1/2-1/2"]
+[SetUp "1"]
+[FEN "8/8/4K1kP/4R1P1/8/8/8/5r2 w - - 0 1"]
+[Section "Rook Endgames"]
+[Topic "Favourable Kposition for Black"]
+
+{ Position given as a starting diagram.
+
+Position 110: Rook and pawns vs. rook [Favourable Kposition for Black]
+
+Other moves would also not lead to a win for White. [%csl Gg6,Ye6] }
+1. h7 { king to f5 Black will sacrifice his rook and pick up both pawns. }
+1/2-1/2
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "111"]
+[White "White"]
+[Black "Black"]
+[Result "1/2-1/2"]
+[SetUp "1"]
+[FEN "6k1/7R/6PP/8/5K2/8/8/7r w - - 0 1"]
+[Section "Rook Endgames"]
+[Topic "Passive white rook"]
+
+{ Position given as a starting diagram.
+
+Position 111: Rook and pawns vs. rook [Passive white rook] [%csl Gg8,Yf4] }
+1. Kg5 Rg1+ 2. Kf6 Rf1+ 3. Ke7 Re1+ 4. Kd7 Rd1+ ( 4... Rg1 $2 5. Rg7+ Kh8 6.
+Ke8 Re1+ 7. Re7 Rg1 8. g7+ Kg8 9. h7+ $1 { There is no other way to win. } 9...
+Kxh7 10. Kf8 $18 ) 5. Ke8 Rd6 $1 6. Rg7+ Kh8
+{ The black king is stalemated and therefore the black rook follows the enemy king wherever he likes. If White moves with the rook, then rook takes on g6 follows. }
+1/2-1/2
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "112"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "1k3r2/1P6/6K1/8/N7/8/8/1R6 w - - 0 1"]
+[Section "Rook Endgames"]
+[Topic "Disconnected pawns"]
+
+{ Position given as a starting diagram.
+
+Position 112: Rook and pawns vs. rook [Disconnected pawns]
+
+win. ) [%csl Gb8,Yg6] }
+1. Rb6 $18
+{ The white king moves unimpeded to the direction of the g-pawn. rook to g5! The g-pawn must be covered. rook to f8 king to b5! At this stage White can sacrifice the b7-pawn. king takes on b7 king to c5 }
+1... Kc7 { king to d5 king to d7 king to e5 king to e7 } ( 1... Rf5 $1
+{ Only this move allows White to win. rook to a8 Exchange of rook would transpose to a won pawn endgame for White. }
+) ( 1... Rf7 { king to e8 king to f6 } 2. Ra6 { king to g7 } ) 1-0
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "113"]
+[White "White"]
+[Black "Black"]
+[Result "1/2-1/2"]
+[SetUp "1"]
+[FEN "8/7k/R6P/8/P6r/5K2/8/8 b - - 0 1"]
+[Section "Rook Endgames"]
+[Topic "Two disconnected outside passed pawns"]
+
+{ Position given as a starting diagram.
+
+Position 113: Rook and pawns vs. rook [Two disconnected outside passed pawns] [%csl Gh7,Yf3] }
+1... Rb4 2. Ke3 Rc4 3. Kd3 Rb4 4. Kc3 Rf4 $1
+{ The rook's best place for attack from the side. } 5. Kb3 Rf3+ $1 6. Kc4 Rf4+
+7. Kd5 Rb4 $1 ( 7... Rf5+ 8. Ke6 Rf4 9. a5 $18 ) 8. Kc6 Rf4 9. Kd7 Rd4+ 10. Kc7
+Rf4 11. a5 Rf5
+{ The black rook always has to attack the pawn from the side because then the white rook is always occupied with defending of his pawn. }
+12. Kd7 Rd5+ 13. Ke7 Re5+ 14. Kf6 Rc5 15. Ra8 Rd5 16. a6 Rd6+ $1 17. Ke7 Rxh6
+18. Kf7 Rb6 19. Ra7 Kh6 20. Kf8 Rb8+ 21. Ke7 Rb6 22. Ke8 Kg6 23. Kd8 Rf6 24.
+Kc8 { White can no longer improve his position. } 1/2-1/2
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "114"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "8/5pk1/r5pp/P7/3R3P/6P1/5PK1/8 w - - 0 1"]
+[Section "Rook Endgames"]
+[Topic "Winning with material advantage"]
+
+{ Position given as a starting diagram.
+
+Position 114: Rook and pawns vs. rook,and pawns [Winning with material advantage]
+
+faciliates infiltration of the white king in Black's kingside. [%csl Gg7,Yg2] }
+1. Rd6 { From black's point of view } 1... Rxa5
+{ transposes to a lost pawn endgame. king to e5 } 2. Re6
+{ king to f4 king to a6 king to g5! The consequence of the move } 2... h5 3.
+Re5 Kh6 4. Rf5 Kg7 $1 5. Rf3
+{ rook to d2! king takes on a5 The threat was rook to d6 and } ( 5. Rf6 Rd5
+{ king to b4 rook to d4 king to c5 } 6. Rf4
+{ If the rook moves away Black loses material. However, the exchange of rooks transposes into a pawn endgame that is lost for Black. }
+) 1-0
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "115"]
+[White "White"]
+[Black "Black"]
+[Result "1/2-1/2"]
+[SetUp "1"]
+[FEN "R7/5pk1/6pp/P7/7P/6P1/r4PK1/8 w - - 0 1"]
+[Section "Rook Endgames"]
+[Topic "Black rook behind passed P"]
+
+{ Position given as a starting diagram.
+
+Position 115: Rook and pawns vs. rook,and pawns [Black rook behind passed P] [%csl Gg7,Yg2] }
+1. a6 Kf6 2. Kf3 h5 3. Ke3 ( 3. Ke4 { Risky. } 3... Rxf2 4. Kd5 Ra2 $1 5. Kc6
+Kf5 6. Kb7 Kg4 7. Rf8 Kxg3 8. Rxf7 Kxh4 9. a7 g5
+{ Black cannot lose the game by any means. } ) 3... Kf5 4. f3 Ra3+ 5. Kd4 Rxf3
+6. Rf8 ( 6. Kc5 Ra3 7. Kb6 Kg4 { Now it is White who has to fight for a draw. }
+) 6... Ra3 ( 6... Kg4 7. a7 Ra3 8. a8=Q Rxa8 9. Rxa8 Kxg3 10. Ke3
+{ / with a winning advantage } ) 7. Rxf7+ Kg4 8. Rf6 Kxg3 9. Rxg6+ Kxh4 10.
+Kc5 { The black king is badly placed. } 10... Kh3 11. Kb6 h4 12. Rg5 Rxa6+
+{ The simple way. } 13. Kxa6 Kh2 14. Kb5 h3 15. Kc4 Kh1 16. Kd3 h2
+{ White cannot win. } 1/2-1/2
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "116"]
+[White "White"]
+[Black "Black"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "8/r5p1/8/6KP/p2k4/R7/8/8 b - - 0 1"]
+[Section "Rook Endgames"]
+[Topic "Rook behind the pawn"]
+
+{ Position given as a starting diagram.
+
+Position 116: Rook and pawns vs. rook,and pawns [Rook behind the pawn] [%csl Gd4,Yg5] }
+1... Kc4 $1 ( 1... Ra6 2. Kf5 Kc4 3. Rg3 $1 { A } 3... Rf6+ ( 3... a3 4. Rxg7
+a2 5. Rg1 $10 { Both rooks have to be sacrificed for pawns. } ) ) ( 1... Ke5
+{ A1 rook to h6 rook to g4 king to b3 } 2. Rg3
+{ king to c2 rook to g2 king to d3 } ( 2. Rg3
+{ king to c4 rook to g4 king to b5 A1a rook takes on g7? rook to g1 rook takes on h5 rook to g7 a2 rook to g1 rook to h6! }
+2... a3 $1 { rook to a7 } ( 2... Kd4
+{ king to b4 rook to b1 king to a4 king to c3 a2 } 3. Rg1
+{ king to a3 with a decisive advantage White cannot stop promotion of the pawn. }
+) ( 2... Ra6 ) ( 2... Rb7 { king to a4 rook to g7 } ) ( 2... Ra5
+{ king to f6 a2 king to b5? } 3. Rg4 { king to b3! rook to g3 king to c4! } (
+3. Rg1 $10 ) ( 3. Rg4 { king to d3 rook to g3 king to e4 } ) ( 3. Rg4
+{ king to e3 } ) ( 3. Rg1 { rook takes on h5 rook to g3 } 3... Kd4+
+{ rook to a3 rook to h2 king to f5 rook to f2 } 4. Kg4 Kc4 5. Kg3
+{ rook to c2 with a decisive advantage The pawn promotes to a queen. } ) ) ) (
+2. Ra1 { rook takes on h5 } 2... Kd4
+{ rook to h2 king to c3 king to a4 with a decisive advantage } ) ) ( 1... Rf7
+$1 { rook to g4 king to b5 } 2. Rg3 Ra7 3. Kf5 a3 4. Kg6 a2 5. Rg1 Kc4 $1 (
+5... a1=Q $2 6. Rxa1 Rxa1 7. Kxg7 $10 ) 6. Rg4+ ( 6. Rf1 Rb7 7. Ra1
+{ The threat is } 7... Rb1 ( 7... Kb3 8. Rg1 Rc7 $19
+{ There is safisfactory defence against cutting off the rook. } ) ) ( 6. Ra1
+Kb3 7. Rg1 Rc7 $1 $19 { White has no mean to prevent cutting off the rook. } )
+6... Kd5 $1 7. Rg1 a1=Q 8. Rxa1 Rxa1 9. Kxg7 Rg1+ $1
+{ By this Black gains an important tempo. } 10. Kf6 Rh1 11. Kg6 Ke6 $19
+{ Black succeeds in eliminating the pawn. } ) ( 1... Ra6 2. Kf5 Ra7 3. Kg6 $10
+{ Black cannot win. } ( 3. Kg6 { king to b4 } ) ( 3. Rg3 a3 4. Rg2
+{ king to f5 rook to c5 } ( 4. Kg6
+{ king to b3 Compare king to h7 - main variation } ) ( 4. Rg4+
+{ king to b3 rook to g3 king to b2 Compare king to h7 - main variation } ) 4...
+Rc7 $1 { king to h7 rook to c5! } ( 4... a2 5. Rxa2 Rxa2 { king takes on g7= }
+) 5. Kg6 { king to b3 } ( 5. Rg3 { king to b2 rook to g2 } 5... Rc2 6. Rg1 Rh2
+$1 7. Rg5 a2 { rook to b5 king to c1 rook to a5 } 8. Rg2
+{ king to h7 king to b1 rook to b5 rook to b2 rook to a5 rook to b7 Black gets a decisive material advantage by playing }
+8... a1=Q ) ) ) 0-1
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "117"]
+[White "White"]
+[Black "Black"]
+[Result "*"]
+[SetUp "1"]
+[FEN "R7/6pk/P4p2/4p2p/4P2P/5P2/6PK/r7 w - - 0 1"]
+[Section "Rook Endgames"]
+[Topic "Position 117"]
+
+{ Position given as a starting diagram.
+
+Position 117: Position 117
+
+Rook and pawns vs. rook,and pawns Position [What to do if a P on 7th rank has no purpose?] [%csl Gh7,Yh2] }
+*
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "118"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "1R6/6p1/1P4k1/5p1p/5P1P/1r4P1/8/5K2 w - - 0 1"]
+[Section "Rook Endgames"]
+[Topic "What to do if a P on 7th rank has no purpose?"]
+
+{ Position given as a starting diagram.
+
+Position 118: Rook and pawns vs. rook,and pawns [What to do if a P on 7th rank has no purpose?] [%csl Gg6,Yf1] }
+1. Ke2 ( 1. Rf8 { After rook to f1 White will lose because of } ) ( 1. g4
+{ king to e7 } ) ( 1. Rh8 ) ( 1. g4
+{ rook takes on h2 king to e6 king to c7 king to e5= } ) ( 1. Kf2
+{ rook to g5 The only move to restore the balance. f6 h2= } ) ( 1. b7 Rb4
+{ b8Q+ rook takes on b8 king takes on b8 g5 rook to a5 } 2. g4
+{ rook takes on f5 h4 } 2... Rxf4+ $18 ) ( 1. b7
+{ Is sufficient to win. king to b8 After } 1... Rxb7
+{ the pawn endgame is clearly won for White. king to d6 rook to h1 If Black reacts passively, the white king simply moves to g5. king to e6 rook takes on h4 king takes on f5 rook to h1 king to e6 A }
+) ( 1. Rb7 ) ( 1. Rb7 { king takes on b7 king to g5 with a winning advantage }
+) 1... Rxg3 2. Kd2 $1 ( 2. Rc8 Rb3 3. Rc6+ Kf7 4. Kd2 Ke7 $1
+{ The king gets involved in the fight against the b6-pawn. } 5. Kc2 Rb5 6. Kc3
+Kd7 { king to c8! } 7. Rg6 ( 7. Rc7+ Kd8 8. Rb7 { White cannot win by playing }
+( 8. Rxg7 Kc8 9. Kc4 Rb1 10. Rc7+ Kb8 11. Kc5 Rf1 $1 $10
+{ Black manages to keep an even game. } ) ) ( 7. Kc4 Ra5
+{ rook takes on g7 rook to a4 king to c5 rook takes on f4= king to b7 rook takes on g7 king takes on b6= White admittedly wins the h5- pawn but even so he cannot win the game. }
+8. Kd4 ) ) 2... Kf7 ( 2... Rf3 3. Rc8 Rb3 4. Rc6+ Kf7 5. Kc2 Rb5 6. Kc3 Ke7 7.
+Kc4 Rb1 8. Kc5 Kd7 9. Rc7+ Kd8 { compare } ) ( 2... Kf7 { - main variation } )
+( 2... Rb3 3. Kc2 Rb5 4. Kc3 Kf7 5. Kc4 Rb1 6. Kc5 Rc1+
+{ Otherwise White improves the position of his rook. } 7. Kd6 Rb1 8. Kc6 Rc1+
+9. Kb7 Rc4
+{ Black cannot prevent promotion of the b-pawn: Black therefore looks for an endgame pawns vs. rook. }
+10. Rh8 Rxf4 11. Kc6 Rc4+ 12. Kb5 Rxh4 13. b7 Rh1 14. b8=Q Rb1+ 15. Kc4 Rxb8
+16. Rxb8 { White wins as the black pawns are not far advanced yet. } ) 3. Kc2
+Rg2+ 4. Kc3 Rg1 5. Kc4 Rb1 6. Kc5 Ke7 7. Rb7+ Kd8
+{ king to b7 rook takes on f4 king to a8 rook takes on h4 rook to c1 Otherwiese the b-pawn would become too strong. A }
+8. Rxg7 { Probably the best move. } ( 8. Rc7 g6 9. Kc6 Rf1 ( 9... Rb4 10. b7 $1
+Rc4+ 11. Kd5 Kxc7 12. Kxc4 Kxb7 13. Kd5 $18
+{ The pawn endgame is an easy win for White. } ) ) ( 8. Rxg7 ) ( 8. Ra7 Rb4 9.
+b7 g5 10. b8=Q+ Rxb8 { king takes on b8 h4 } 11. Ra5
+{ h3 The best try. rook takes on f5 h2 } ) ( 8. Kd6 Rd1+ 9. Ke6 Kc8
+{ rook takes on g6 } ( 9... Rh1 10. Kxf5
+{ rook to h1? king to g5 king to b7 f5 with a winning advantage } 10... Rxh4
+{ rook to h6 king to b7 } 11. Ke4 ( 11. Kg5
+{ would achieve nothing because of } 11... Rg4+ ( 11... Rh1 12. f5 h4 13. Kf4
+h3 14. Kg3 { A1 } 14... Rf1
+{ rook to f6! rook to h1 Anything else causes no trouble for White. rook to e6 king to a6 Black has to wait and see. }
+15. f6 { king to b7 rook to e2! rook to f1 king takes on b6 f7 } 15... Rg1+ (
+15... Rf2 $18 ) ( 15... Rg1+ 16. Kf3 $18 ) 16. Kxh3 Rf1
+{ rook to e6 with a winning advantage } ) ) ( 11. Ke5 Rh1 12. f5 h4 13. f6 h3
+14. f7 Rf1 15. Ke6 Rf3
+{ king to e7 rook to e3 rook to e6 Other moves also don't bring any success. rook takes on e6 king takes on e6 }
+( 15... h2 $10 { Black manages to win the b-pawn. } ) ) ) ) 1-0
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "119"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "8/5k2/4p1p1/P5Rp/5P1P/r7/4K1P1/8 w - - 0 1"]
+[Section "Rook Endgames"]
+[Topic "Defence from the side"]
+
+{ Position given as a starting diagram.
+
+Position 119: Rook and pawns vs. rook,and pawns [Defence from the side] [%csl Gf7,Ye2] }
+1. Kd2 Ke7 2. Kc2 $1 { This move is stronger than } ( 2. Rxg6 Kd6
+{ king to b2 } ( 2... Ra4 3. g3 { king to c6 king to b3 } 3... Ra1
+{ king to b4 rook to b1 king to c4 } ( 3... Ra1
+{ king to b3 Black either loses a second pawn or the white king moves next to the a- pawn which will advance. }
+) ) ) 1-0
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "120"]
+[White "White"]
+[Black "Black"]
+[Result "*"]
+[SetUp "1"]
+[FEN "8/r5k1/2p3p1/P1P2pP1/1K6/5R2/8/8 w - - 0 1"]
+[Section "Rook Endgames"]
+[Topic "Position 120"]
+
+{ Position given as a starting diagram.
+
+Position 120: Position 120
+
+Rook and pawns vs. rook,and pawns Position [Weak pawns] [%csl Gg7,Yb4] }
+*
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "121"]
+[White "White"]
+[Black "Black"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "8/5kpp/p4p2/1p6/2rP1P2/P3K1P1/1R5P/8 b - - 0 1"]
+[Section "Rook Endgames"]
+[Topic "Weak pawns"]
+
+{ Position given as a starting diagram.
+
+Position 121: Rook and pawns vs. rook,and pawns [Weak pawns] [%csl Gf7,Ye3] }
+1... Ke6
+{ Centralisation of the king is stronger than the immediate pawn gain via } (
+1... Rc3+
+{ because then the d4-pawn would transpose from a source of weakness into a dangerous passed pawn. rook to b3 king to d5 rook to d3 }
+) ( 1... f5 2. h3 h5 3. Ke2 { There is no means to keep the d4-pawn. } 3...
+Rxd4 ( 3... Rc3 { rook to e4 } 4. Kd2 h4 ( 4... Rc7
+{ This desperate counter-attack does not save the game. h-pawn takes on g3 rook takes on g7 rook takes on f4 }
+) ( 4... Rxg3 { king to e5 } 5. Ke2 { rook to c4 } 5... Rg6
+{ rook to a4 rook to g3 f4 king to e4? } 6. Rb3 { rook to c4 } ( 6. Rb4 ) ( 6.
+Rb4 { a-pawn takes on b4= The pawn endgame obviously is a draw. } ) ( 6. Kd1
+{ king to e4 } 6... h4 { f3 } 7. Ke1 { king to f4 h5 rook to c1 king to f2 } (
+7. Rc2 ) ( 7. Ke1
+{ king to g3 king to g3-g2 followed Pf3-f2-f1Q guarantees the win. } ) ) ) ) )
+0-1
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "122"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "3R4/r3k2p/2p2pp1/2Pp4/6PP/4PK2/5P2/8 b - - 0 1"]
+[Section "Rook Endgames"]
+[Topic "Active rook"]
+
+{ Position given as a starting diagram.
+
+Position 122: Rook and pawns vs. rook,and pawns [Active rook]
+
+keep an even game.) [%csl Ge7,Yf3] }
+1... Rc7
+{ king to e8 rook takes on h7 rook to f5 king to d6 rook takes on g5 c6 rook to g1 }
+( 1... Rc7 ) ( 1... Kxd8
+{ rook takes on h7 rook takes on c5 rook to f7 In the course of play White cannot stop the loss of the g6-pawn. rook to c6 king to d5 The immediate rook to f6 would also win. }
+) ( 1... Ke6 $5 { king to d4! } ) ( 1... Ra6
+{ After15... king to e8 White would easily win with king takes on c6. rook to f6 rook takes on f6 After }
+) ( 1... Ra4
+{ the reply is king to e5. g-pawn takes on f6 king to d7 king to e5 } ) ( 1...
+Kxd8 { king to d6 More accurate than } ) ( 1... Ke6 { king to e8 } ) ( 1... Ke6
+{ king to f8 f7 } ) 2. Rh8 Kf7
+{ c7 rook to d1 king to e5 with a winning advantage } 1-0
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "123"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "8/p3r2k/1pR4p/1P3p2/P4K2/6P1/7P/8 b - - 0 1"]
+[Section "Rook Endgames"]
+[Topic "Active king"]
+
+{ Position given as a starting diagram.
+
+Position 123: Rook and pawns vs. rook,and pawns [Active king] [%csl Gh7,Yf4] }
+1... Rf7 { Black has to wait. } ( 1... Re4+ 2. Kxf5 Rxa4 3. Rc7+ Kg8 4. Kg6 $18
+{ The black h6-pawn will be picked up. } ) ( 1... Re2 2. Rc7+ Kg6 3. Rxa7 Rxh2
+4. Rb7 $18 { The b6-pawn will be collected with a check. } ) 2. h4 $1
+{ White intends to play his pawn to } 2... h5 { and advance with the king. } (
+2... Rg7 3. h5 Rg4+ { The best practical chance. } ( 3... Rf7 4. Ke5 Kg7 5.
+Rg6+ Kh7 6. Ke6 $18 { The f5-pawn can no longer be defended. } ) 4. Kxf5 Rxa4 (
+4... Rxg3 5. Rc7+ { rook takes on a7 } 5... Kg8 ( 5... Rg7 6. Rxg7+ Kxg7 7. Ke6
+$18 { The black h-pawn cannot be defended. } ) ) ( 4... Rg5+ 5. Kf6 Rxh5 6. a5
+$1 Rxb5 ) ( 4... Rg7 { king to f8 } ) ( 4... a6 $18
+{ The a-pawn brings about decision. } ) 5. Rc7+ Kg8 6. Kg6 Rg4+ 7. Kxh6 Rxg3 8.
+Rxa7 Rb3 9. Rb7 $1 Rxb5 10. Kg6 Kf8 11. h6 Re5 12. Rb8+
+{ The h-pawn moves ahead in inexorable style. } ) 1-0
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "124"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "4rk2/8/R5K1/5N2/8/8/8/8 w - - 0 1"]
+[Section "Rook Endgames"]
+[Topic "Winning method in the corner"]
+
+{ Position given as a starting diagram.
+
+Position 124: Rook and knight vs. rook [Winning method in the corner] [%csl Gf8,Yg6] }
+1. Rf6+ $1 { The black king will be forced into the corner. } 1... Kg8 2. Nh6+
+Kh8 3. Kf7 Ra8 ( 3... Re1 4. Ng4 $1 Rh1 5. Kg6 Kg8 6. Nh6+ $18 ) 4. Nf5 Ra7+
+{ In view of rook to h6 the only possibility. } 5. Kg6 Ra8 6. Kh6 $1 Re8 ( 6...
+Kg8 7. Ne7+ Kh8 8. Rf7 Ra6+ 9. Ng6+ $18 ) 7. Ne7 $1 Rb8 8. Rf7 Rb6+ 9. Ng6+ 1-0
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "125"]
+[White "White"]
+[Black "Black"]
+[Result "1/2-1/2"]
+[SetUp "1"]
+[FEN "1k6/8/1K6/1N6/1r6/8/8/2R5 w - - 0 1"]
+[Section "Rook Endgames"]
+[Topic "Active rook can "achieve everything""]
+
+{ Position given as a starting diagram.
+
+Position 125: Rook and knight vs. rook [Active rook can "achieve everything"] [%csl Gb8,Yb6] }
+1. Kc6 ( 1. Rd1 Kc8 2. Kc6 Rc4+ 3. Kb6 Rb4 4. Kc5 Rb2
+{ White can make no progress. } ) 1... Rb2 ( 1... Kc8 $2 2. Nd6+ Kb8 3. Re1
+{ rook to e8 rook to b8 } ( 3. Nc8 $1 $18 { There is no defence against mate. }
+) 3... Ka8 ( 3... Ka7 4. Nb5+ $18 ) ) 2. Nd6 Rb3 3. Rc2 Rb1 $1
+{ Again the only move. } 4. Nc4 ( 4. Re2 Rc1+ 5. Kb6 Rb1+ 6. Nb5 Kc8 7. Kc6 Kd8
+8. Nd6 Rc1+ $14 ) 4... Rh1 5. Rg2 Rh6+ 6. Nd6 Ka7
+{ White cannot win as his knight is pinned. } 1/2-1/2
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "126"]
+[White "White"]
+[Black "Black"]
+[Result "1/2-1/2"]
+[SetUp "1"]
+[FEN "8/5k2/1r3b2/8/8/8/2R1K3/8 w - - 0 1"]
+[Section "Rook Endgames"]
+[Topic "Defence on second rank"]
+
+{ Position given as a starting diagram.
+
+Position 126: Rook and bishop vs. rook [Defence on second rank] [%csl Gf7,Ye2] }
+1. Kf2 Ke6 2. Ke2 Ke5 3. Kf2 Ke4 4. Ke2 Bd4 5. Ra2 Rh6 6. Rc2 $1
+{ This is the KEY POSITION of defence on 2nd rank: if Black gives a check on h2 the king move to d1 and the rook has to retreat. }
+6... Rh5 ( 6... Rh2+ 7. Kd1 { again the rook has to retreat. } 7... Rh3 8. Ke2
+) 7. Kd2 Be3+ 8. Ke2 Kd4
+{ This is the second KEY POSITION: White cannot move on 2nd rank but there is a tricky manoeuvre. }
+9. Kd1 $1 Kd3 10. Rd2+ $1 Bxd2 { Stalemate. } ( 10... Kc3 11. Rc2+ Kd4 12. Ke2
+$10 ) 1/2-1/2
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "127"]
+[White "White"]
+[Black "Black"]
+[Result "1/2-1/2"]
+[SetUp "1"]
+[FEN "8/4k3/7R/4K3/4B3/8/8/4r3 w - - 0 1"]
+[Section "Rook Endgames"]
+[Topic "Cochrane's method"]
+
+{ Position given as a starting diagram.
+
+Position 127: Rook and bishop vs. rook [Cochrane's method] [%csl Ge7,Ye5] }
+1. Rh7+ Ke8 2. Kd5 Kf8
+{ The black K move to the other side than the white one: Cochrane's method. }
+3. Ra7 Re2 4. Bf5 Re7 5. Ra1 Re2 6. Be6 Ke7 7. Ra7+ Kf6 8. Rf7+ Kg5 9. Kd6 Re1
+10. Rf3 Ra1 11. Bc4 Re1 12. Kd5 Rd1+ 13. Ke4 Re1+ 14. Kd4 Rd1+ 15. Bd3 Ra1 16.
+Be4 Ra4+ 17. Ke5 Ra5+ 18. Bd5 Kg4 19. Rf2 Kg5 20. Rb2 Kg4 21. Rg2+ Kh5 22. Rg1
+Rb5 { A waiting move. } 23. Ke4 Kh6 ( 23... Ra5 24. Be6 Ra4+ 25. Ke5 Ra5+ 26.
+Kf6 Ra4 $10 { Szen's position } 27. Rg3 Rb4 28. Rc3 Ra4 29. Kf5 Kh4 30. Kg6 Ra3
+$1 ) 24. Be6 Rg5 25. Bg4 Kg7 26. Kf4 Ra5 27. Bf5+ Kf8 28. Kg5 Ke7 29. Rd1 Ra7
+30. Rd5 Rb7 31. Bh3 Ra7 { Ljubojevic-Portisch/Turin } 1/2-1/2
+
+
+
+[Event "Basic Endings For Beginners"]
+[Site "ChessBase"]
+[Date "2026.01.10"]
+[Round "128"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "3k4/4r3/3K4/3B4/8/8/8/5R2 w - - 0 1"]
+[Section "Rook Endgames"]
+[Topic "Opposition"]
+
+{ Position given as a starting diagram.
+
+Position 128: Rook and bishop vs. rook [Opposition] [%csl Gd8,Yd6] }
+1. Rf8+ ( 1. Bc6 $2 Rd7+ $1 2. Bxd7 { Stalemate. } ) ( 1. Rf8+
+{ king to a7 rook to a8 king to b6 rook to b8 with a winning advantage } ) ( 1.
+Rf4 Re1 { bishop to a4 } ) ( 1. Bc6 ) 1... Re8 2. Rf7 Re2 $1 ( 2... Rh8 $2 3.
+Ra7 Rh6+ 4. Be6 $18 ) ( 2... Kc8 3. Ra7 Rd8+ 4. Kc6 Kb8 5. Ra5 Rd7
+{ This final trick does not work. } 6. Rb5+ Kc8 7. Be6 $18 ) 3. Rg7 $1
+{ White 'expels' the enemy rook from second rank. } 3... Re1 4. Rb7 Rc1 ( 4...
+Kc8 5. Ra7 Rb1 6. Rf7 { Now White manages to win the enemy rook. } 6... Kb8 (
+6... Rb6+ { brings no relief after } 7. Bc6 ) ) 5. Bb3 $1
+{ The rook should leave the first rank. } 5... Rc3 { Most stubborn. } ( 5...
+Kc8 6. Rb4 $1 {  } ( 6. Be6+ Kd8 ) ) ( 5... Kc8 ) ( 5... Rd1+ 6. Bd5
+{ king to b8 rook to a4 with a winning advantage } ) 6. Be6 Rd3+ 7. Bd5 Rc3 8.
+Rd7+ $1 Kc8 ( 8... Ke8 9. Rg7 $18 ) 9. Rf7 Kb8 10. Rb7+ Kc8 11. Rb4 $1 {  } (
+11. Be6+ { rook to d3 rook to a4 with a winning advantage } 11... Kd8 12. Bc4
+$1
+{ White cuts off the rook's rank and threatens to deliver a mate on b8. In addition, the check on d3 is prevented. }
+12... Kc8 13. Be6+ Kd8 14. Rb8+ Rc8 15. Rxc8# ) 1-0
+
+
+
