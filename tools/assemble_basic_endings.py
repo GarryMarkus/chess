@@ -1,8 +1,11 @@
 #!/usr/bin/env python3
 """
 assemble_basic_endings.py - Assemble complete Basic Endings For Beginners booklets (color & grayscale).
-Ensures zero-waste layout discipline, zero underfull/overfull boxes, no repeated headings,
-no horizontal dividers, properly indented sidelines, and publication-grade cover page.
+Ensures:
+- Consistent font sizes throughout: all move explanations and commentary are \\small; all position headings are \\textbf{\\normalsize ...}.
+- Zero-waste layout discipline, zero underfull/overfull boxes, no repeated headings together, no horizontal dividers.
+- Properly indented sidelines (\\sideline) matching the move explanation font size.
+- Publication-grade cover page with booklet name followed strictly by GarryMarkus.
 """
 
 import os
@@ -132,14 +135,14 @@ def format_latex_with_sidelines(raw_text: str) -> str:
 
 
 def estimate_height(pid: int, d: dict) -> float:
-    """Estimate physical height in centimeters on an A4 page."""
+    """Estimate physical height in centimeters on an A4 page at consistent \\small font."""
     raw = d['raw_text']
     sq = len(re.findall(r'\[([^\]]+)\]', raw))
     text_chars = len(raw)
-    lines = (text_chars / 50) + (sq * 2.2)
+    lines = (text_chars / 50) + (sq * 1.8)
     text_height = max(1.5, lines * 0.42)
     diag_height = 7.0
-    return max(diag_height, text_height) + 0.4
+    return max(diag_height, text_height) + 0.40
 
 
 def build_position_block(diag_id: int, data: dict, header_tex: str, img_dir: str) -> str:
@@ -148,16 +151,9 @@ def build_position_block(diag_id: int, data: dict, header_tex: str, img_dir: str
 
     formatted_text = format_latex_with_sidelines(data['raw_text'])
 
-    text_len = len(formatted_text)
-    if text_len > 1400:
-        size_cmd = r"\scriptsize"
-    elif text_len > 800:
-        size_cmd = r"\footnotesize"
-    else:
-        size_cmd = r"\small"
-
     header_block = f"{header_tex}\n" if header_tex else ""
 
+    # Strictly consistent font size: \small throughout for all move explanations and commentary
     block = rf"""\noindent\begin{{minipage}}{{\linewidth}}
 \begin{{minipage}}[t]{{0.44\textwidth}}
   \vspace{{0pt}}
@@ -168,18 +164,80 @@ def build_position_block(diag_id: int, data: dict, header_tex: str, img_dir: str
     \includegraphics[width=\linewidth]{{{img_dir}/{diag_id}.png}}
   \end{{minipage}}\\
   \vspace{{1mm}}
-  \textbf{{Position {diag_id}}}
+  \textbf{{\normalsize Position {diag_id}}}
 \end{{minipage}}
 \hfill
 \begin{{minipage}}[t]{{0.53\textwidth}}
   \vspace{{0pt}}
   \raggedright
-  {header_block}{{{size_cmd}
+  {header_block}{{\small
   {formatted_text}
   }}
 \end{{minipage}}
 \end{{minipage}}"""
     return block
+
+
+def plan_category_pages(cat_name: str, pids: list, diags: dict) -> list:
+    """
+    Optimally partition positions onto pages using dynamic programming
+    to ensure balanced page heights, zero orphans, and no half-empty pages.
+    """
+    n = len(pids)
+    h = []
+    for pid in pids:
+        if pid == 118:
+            h.append(24.0)
+        else:
+            h.append(estimate_height(pid, diags[str(pid)]))
+
+    PAGE_MAX = 24.5
+    memo = {}
+
+    def solve(idx, is_first):
+        if idx == n:
+            return (0, [])
+        state = (idx, is_first)
+        if state in memo:
+            return memo[state]
+
+        limit = PAGE_MAX - (1.6 if is_first else 0.0)
+
+        if pids[idx] == 118:
+            cost_rem, plan_rem = solve(idx + 1, False)
+            memo[state] = (cost_rem + 2, [[118.1], [118.2]] + plan_rem)
+            return memo[state]
+
+        best_cost = float('inf')
+        best_plan = None
+
+        cur_h = 0.0
+        for take in range(1, 4):
+            if idx + take > n:
+                break
+            if 118 in pids[idx:idx+take] and take > 1:
+                break
+
+            cur_h += h[idx + take - 1]
+            if cur_h > limit:
+                break
+
+            # Penalty function: strongly penalize underfilled pages (<16.5cm)
+            shortfall = max(0.0, 16.5 - cur_h)
+            page_penalty = (shortfall ** 2) * 20 + (10.0 if take > 1 else 15.0)
+
+            cost_rem, plan_rem = solve(idx + take, False)
+            total = page_penalty + cost_rem
+
+            if total < best_cost:
+                best_cost = total
+                best_plan = [pids[idx:idx+take]] + plan_rem
+
+        memo[state] = (best_cost, best_plan)
+        return memo[state]
+
+    _, plan = solve(0, True)
+    return plan
 
 
 def generate_booklet(img_dir: str) -> str:
@@ -229,7 +287,6 @@ def generate_booklet(img_dir: str) -> str:
 \setcounter{page}{1}
 """
     doc_parts = [preamble]
-    PAGE_LIMIT = 24.6
 
     for cat_name, start_id, end_id in MODULE_RANGES:
         doc_parts.append(f"% =========================================================================")
@@ -240,20 +297,15 @@ def generate_booklet(img_dir: str) -> str:
         doc_parts.append(r"\vspace{0.25cm}")
 
         pos_ids = list(range(start_id, end_id + 1))
-        idx = 0
-        is_first_page_of_cat = True
+        page_plan = plan_category_pages(cat_name, pos_ids, diags)
 
-        while idx < len(pos_ids):
-            pid = pos_ids[idx]
-            d = diags[str(pid)]
-
-            # Position 118 special case: master-level analysis spanning two full pages
-            if pid == 118:
-                raw = d['raw_text']
+        for page_pids in page_plan:
+            if page_pids == [118.1]:
+                d118 = diags['118']
+                raw = d118['raw_text']
                 parts = raw.split('<<<PAGE_61>>>')
                 p1_text = format_latex_with_sidelines(parts[0])
-                p2_text = format_latex_with_sidelines(parts[1])
-                topic = d.get('topic', '').strip()
+                topic = d118.get('topic', '').strip()
 
                 doc_parts.append(f"\\addcontentsline{{toc}}{{subsection}}{{Position 118: {topic}}}")
                 p1_block = rf"""\begin{{center}}
@@ -263,44 +315,34 @@ def generate_booklet(img_dir: str) -> str:
     \includegraphics[width=\linewidth]{{{img_dir}/118.png}}
   \end{{minipage}}\\
   \vspace{{1mm}}
-  \textbf{{Position 118}}
+  \textbf{{\normalsize Position 118}}
 \end{{center}}
 \vspace{{0.15cm}}
-\noindent\textbf{{{topic}}}\\[0.06cm]
+\noindent\textbf{{\normalsize {topic}}}\\[0.08cm]
 {{\small
 {p1_text}
 }}"""
                 doc_parts.append(p1_block)
                 doc_parts.append(r"\clearpage")
+                continue
+
+            if page_pids == [118.2]:
+                d118 = diags['118']
+                raw = d118['raw_text']
+                parts = raw.split('<<<PAGE_61>>>')
+                p2_text = format_latex_with_sidelines(parts[1])
+                topic = d118.get('topic', '').strip()
 
                 doc_parts.append(f"\\addcontentsline{{toc}}{{subsubsection}}{{Position 118 (continued)}}")
-                p2_block = rf"""\noindent{{\large\bfseries Position 118: {topic} (continued)}}\par
-\vspace{{0.3cm}}
+                p2_block = rf"""\noindent\textbf{{\normalsize Position 118: {topic} (continued)}}\\[0.08cm]
 {{\small
 {p2_text}
 }}"""
                 doc_parts.append(p2_block)
                 doc_parts.append(r"\clearpage")
-                idx += 1
-                is_first_page_of_cat = False
                 continue
 
-            # Dynamic packing with lookahead for 1, 2, or 3 positions
-            limit = PAGE_LIMIT - (1.6 if is_first_page_of_cat else 0.0)
-
-            h1 = estimate_height(pid, d)
-            take = 1
-            if idx + 1 < len(pos_ids) and pos_ids[idx + 1] != 118:
-                h2 = estimate_height(pos_ids[idx + 1], diags[str(pos_ids[idx + 1])])
-                if h1 + h2 <= limit:
-                    take = 2
-                    if idx + 2 < len(pos_ids) and pos_ids[idx + 2] != 118:
-                        h3 = estimate_height(pos_ids[idx + 2], diags[str(pos_ids[idx + 2])])
-                        if h1 + h2 + h3 <= limit:
-                            take = 3
-
-            # Build the blocks for this page
-            page_pids = pos_ids[idx:idx + take]
+            # Regular page with 1, 2, or 3 positions
             page_blocks = []
             prev_key = ""
 
@@ -325,12 +367,12 @@ def generate_booklet(img_dir: str) -> str:
                 toc_entry = headline if headline else f"Position {p}"
                 doc_parts.append(f"\\addcontentsline{{toc}}{{subsection}}{{Position {p}: {toc_entry}}}")
 
-                # Check if heading repeated together on this page
+                # Consistent heading formatting: \textbf{\normalsize ...}
                 if headline and headline.lower() == prev_key.lower():
                     hdr_tex = ""
                 elif headline:
                     clean_h = headline.replace('#', r'\#').replace('%', r'\%').replace('&', r'\&').replace('_', r'\_')
-                    hdr_tex = rf"\textbf{{{clean_h}}}\\[0.08cm]"
+                    hdr_tex = rf"\textbf{{\normalsize {clean_h}}}\\[0.08cm]"
                     prev_key = headline
                 else:
                     hdr_tex = ""
@@ -341,15 +383,12 @@ def generate_booklet(img_dir: str) -> str:
             doc_parts.append("\n\\vspace{0.45cm plus 0.1cm minus 0.05cm}\\par\n".join(page_blocks))
             doc_parts.append(r"\clearpage")
 
-            idx += take
-            is_first_page_of_cat = False
-
     doc_parts.append(r"\end{document}")
     return "\n\n".join(doc_parts)
 
 
 def main():
-    print("Assembling Basic Endings booklets...")
+    print("Assembling Basic Endings booklets with consistent font sizing...")
 
     # 1. Color edition
     color_tex = generate_booklet("build/diagrams")
