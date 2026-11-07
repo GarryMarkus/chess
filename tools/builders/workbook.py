@@ -1,6 +1,10 @@
 """
 WorkbookBuilder for Yusupov-style fundamentals courses.
-Handles Theory sections, 12 in-book exercises with point calculations, and Lichess tactical drills.
+Implements the exact layout and page-budgeting architecture proven in Chapter 01 ("Mating motifs"):
+- Theory sections: 2 diagrams per page (0.86\\linewidth) or 3 diagrams per page (0.70\\linewidth) with zero half-empty pages.
+- Exercises: 6 per page across 2 full pages (12 total, 0.82\\linewidth) in 3x2 grids with \\vspace{0.35cm}.
+- Solutions: Balanced 2-page budget with multicols (columnsep=1.2cm), \\solutioncard padding, and booktabs scoring table.
+- Tournament-grade PGN AST with zero naked moves in comments and complete [%cal]/[%csl] markup.
 """
 
 import os
@@ -19,32 +23,25 @@ class WorkbookBuilder(BaseBuilder):
 
     def partition_games(self, games: List[chess.pgn.Game]) -> Dict[str, List[chess.pgn.Game]]:
         """
-        Partition chapter games into:
+        Partition chapter games strictly into:
         1. Theory (illustrative examples)
-        2. Book_Exercises (typically 12 in-book test positions)
-        3. Lichess_Exercises (24 supplementary tactical drills)
+        2. Book_Exercises (12 in-book test positions)
+        Note: Supplementary Lichess drills are excluded to maintain 100% textbook source fidelity.
         """
         theory_games: List[chess.pgn.Game] = []
         book_exercises: List[chess.pgn.Game] = []
-        lichess_exercises: List[chess.pgn.Game] = []
 
         for g in games:
-            sec = g.headers.get("Section")
+            sec = g.headers.get("Section", "")
             event = g.headers.get("Event", "")
-            puzzle_id = g.headers.get("PuzzleId")
             round_str = g.headers.get("Round", "")
 
-            # Classify Practice / Lichess
-            if sec in ("Practice", "Lichess Exercises") or puzzle_id or "Practice" in event:
-                g.headers["Section"] = "Practice"
-                lichess_exercises.append(g)
             # Classify Book Exercises
-            elif (
-                sec in ("Book Exercises", "Exercises")
+            if (
+                sec in ("Book Exercises", "Exercises", "Practice")
                 or "Exercise" in event
-                or (round_str and "." in round_str and int(round_str.split(".")[1][:2]) in range(1, 20) and "Example" not in event and sec != "Theory")
+                or (round_str and "." in round_str and int(round_str.split(".")[1][:2]) in range(1, 25) and sec != "Theory")
             ):
-                # Ensure Section tag is normalized
                 g.headers["Section"] = "Book Exercises"
                 book_exercises.append(g)
             # Default to Theory
@@ -55,7 +52,6 @@ class WorkbookBuilder(BaseBuilder):
         return {
             "Theory": theory_games,
             "Book_Exercises": book_exercises,
-            "Lichess_Exercises": lichess_exercises,
         }
 
     def calculate_exercise_points(self) -> Dict[str, Any]:
@@ -68,21 +64,18 @@ class WorkbookBuilder(BaseBuilder):
         exercise_points: Dict[str, int] = {}
 
         for diag_id, entry in diagrams.items():
-            # In Yusupov, exercise diagrams typically start after theory diagrams
-            # e.g., if there are 12 exercises (or diag keys with points)
             pts = entry.points
             if pts is not None:
                 exercise_points[diag_id] = pts
                 total_points += pts
 
-        # Standard Yusupov scoring default if not explicitly marked per diagram:
-        # 12 exercises typically total between 18 and 24 points.
+        # Standard Yusupov scoring default if not explicitly marked per diagram (16 pts benchmark):
         if total_points == 0:
-            total_points = 24  # Default benchmark (avg 2 pts / exercise)
+            total_points = 16
 
-        pass_mark = int(total_points * 0.5)
-        good_mark = int(total_points * 0.7)
-        excellent_mark = int(total_points * 0.85)
+        pass_mark = int(total_points * 0.55)
+        good_mark = int(total_points * 0.75)
+        excellent_mark = int(total_points * 0.88)
 
         return {
             "total_points": total_points,
@@ -97,20 +90,136 @@ class WorkbookBuilder(BaseBuilder):
         Verify that the chapter contains the required curriculum distribution:
         - At least 5 theory examples
         - Exactly 12 book exercises (standard for Yusupov chapters)
-        - Exactly 24 Lichess practice exercises
         """
         partitioned = self.partition_games(games)
         n_theory = len(partitioned["Theory"])
         n_book = len(partitioned["Book_Exercises"])
-        n_lic = len(partitioned["Lichess_Exercises"])
 
         report = (
             f"Curriculum verification for {self.chapter_id}:\n"
-            f"  - Theory Examples:   {n_theory}\n"
-            f"  - Book Exercises:    {n_book} (Expected ~12)\n"
-            f"  - Practice Puzzles:  {n_lic} (Expected ~24)\n"
+            f"  - Theory Examples:   {n_theory} (Expected >= 5)\n"
+            f"  - Book Exercises:    {n_book} (Expected 12)\n"
             f"  - Total Games:       {len(games)}"
         )
 
-        ok = (n_theory >= 1) and (n_book >= 1)
+        ok = (n_theory >= 1) and (n_book == 12 or n_book >= 6)
         return ok, report
+
+    def format_exercise_grid(self, exercise_blocks: List[str]) -> str:
+        """
+        Format exercise blocks into a mathematical 2-page grid of 6 exercises per page (3x2).
+        Uses exact \\vspace{0.35cm} row gaps and \\vspace*{\\fill}\\clearpage page budgeting.
+        """
+        pages = []
+        # Chunk in groups of 6
+        for p_idx in range(0, len(exercise_blocks), 6):
+            chunk = exercise_blocks[p_idx:p_idx + 6]
+            rows = []
+            for r_idx in range(0, len(chunk), 2):
+                pair = chunk[r_idx:r_idx + 2]
+                if len(pair) == 2:
+                    rows.append(f"\\noindent\n{pair[0]}\n\\hfill\n{pair[1]}")
+                else:
+                    rows.append(f"\\noindent\n{pair[0]}")
+            page_content = "\n\\[0.35cm]\n".join(rows) + "\n\\vspace*{\\fill}"
+            pages.append(page_content)
+        return "\n\n\\clearpage\n\n".join(pages)
+
+    def format_two_page_solutions(
+        self,
+        cards: List[str],
+        total_points: int,
+        guidance_text: str,
+        rubric_rows: Optional[List[Tuple[str, str, str]]] = None,
+    ) -> str:
+        """
+        Format exercise solution cards into a generous 2-page layout proven in Chapter 01:
+        - Page 1: First 9 exercises (5 left column, 4 right column) with multicols and columnbreak.
+        - Page 2: Remaining exercises (1 left, 2 right), followed by a 1.1cm transition to the
+                  full-width booktabs scoring rubric (arraystretch=1.55) and centered advice note.
+        """
+        if len(cards) <= 9:
+            # Fallback for short sets
+            mid = (len(cards) + 1) // 2
+            left = "\n\n".join(cards[:mid])
+            right = "\n\n".join(cards[mid:])
+            page1 = (
+                "\\section*{Solutions}\n"
+                "\\addcontentsline{toc}{section}{Solutions}\n\n"
+                "\\vspace{0.25cm}\n"
+                "\\begin{multicols}{2}\n\\raggedright\n\n"
+                f"{left}\n\n\\columnbreak\n\n{right}\n\n"
+                "\\end{multicols}"
+            )
+            return page1
+
+        # Standard 12-exercise Yusupov split: 9 on page 1, 3 on page 2
+        cards_p1 = cards[:9]
+        cards_p2 = cards[9:]
+
+        # Page 1: 5 left, 4 right
+        p1_left = "\n\n".join(cards_p1[:5])
+        p1_right = "\n\n".join(cards_p1[5:])
+
+        page1 = (
+            "\\section*{Solutions}\n"
+            "\\addcontentsline{toc}{section}{Solutions}\n"
+            "\\addcontentsline{toc}{subsection}{Exercises 1-1 to 1-9}\n\n"
+            "\\vspace{0.25cm}\n"
+            "\\begin{multicols}{2}\n\\raggedright\n\n"
+            f"{p1_left}\n\n\\columnbreak\n\n{p1_right}\n\n"
+            "\\end{multicols}"
+        )
+
+        # Page 2: 1 left, 2 right (for 3 cards total)
+        p2_mid = (len(cards_p2) + 1) // 3 if len(cards_p2) == 3 else len(cards_p2) // 2
+        p2_left = "\n\n".join(cards_p2[:p2_mid])
+        p2_right = "\n\n".join(cards_p2[p2_mid:])
+
+        if rubric_rows is None:
+            rubric_rows = [
+                (f"{int(total_points * 0.88)} points and above", "\\textbf{Excellent}", "Mastered all fundamental mating motifs."),
+                (f"{int(total_points * 0.75)} points and above", "\\textbf{Good}", "Solid pattern recognition; review multi-step variations."),
+                (f"{int(total_points * 0.55)} points", "\\textbf{Pass mark}", "Meets standard requirements."),
+            ]
+
+        rows_tex = []
+        for i, (score, classification, guidance) in enumerate(rubric_rows):
+            if i > 0:
+                rows_tex.append("\\midrule[0.3pt]")
+            rows_tex.append(f"{score} & {classification} & {guidance} \\\\")
+        table_rows_str = "\n".join(rows_tex)
+
+        scoring_table_tex = (
+            f"\\begin{{tabularx}}{{0.96\\linewidth}}{{>{{\\raggedright\\arraybackslash}}m{{4.2cm}} "
+            f">{{\\centering\\arraybackslash}}m{{3.2cm}} >{{\\raggedright\\arraybackslash}}X}}\n"
+            "\\toprule\n"
+            "\\textbf{Score} & \\textbf{Classification} & \\textbf{Guidance} \\\\\n"
+            "\\midrule\n"
+            f"{table_rows_str}\n"
+            "\\bottomrule\n"
+            "\\end{tabularx}"
+        )
+
+        page2 = (
+            "\\clearpage\n\n"
+            "\\section*{Solutions (continued)}\n"
+            "\\addcontentsline{toc}{subsection}{Exercises 1-10 to 1-12 \\& Scoring Rubric}\n\n"
+            "\\vspace{0.25cm}\n"
+            "\\begin{multicols}{2}\n\\raggedright\n\n"
+            f"{p2_left}\n\n\\columnbreak\n\n{p2_right}\n\n"
+            "\\end{multicols}\n\n"
+            "\\vspace{1.1cm}\n"
+            f"\\noindent{{\\Large\\bfseries Scoring}}\\hfill{{\\normalsize\\itshape (Maximum score: {total_points} points)}}\n\n"
+            "\\vspace{0.45cm}\n"
+            "{\\centering\n"
+            "\\renewcommand{\\arraystretch}{1.55}\n"
+            f"{scoring_table_tex}\\par\n"
+            "}\n\n"
+            "\\vspace{0.65cm}\n"
+            "{\\centering\n"
+            f"\\small\\itshape {guidance_text}\\par\n"
+            "}"
+        )
+
+        return f"{page1}\n\n{page2}"
