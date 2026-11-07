@@ -1,9 +1,13 @@
 {
   "board_image": "resources/boards/board_dark_bordered.png",
+  "board_grayscale_image": "resources/boards/board_grayscale_bordered.png",
   "base_board_image": "resources/assets/boards/bases.png",
   "border_offset_px": 70,
+  "canvas_size_px": 1600,
+  "square_size_px": 182.5,
   "pieces_dir": "resources/assets/pieces/bases",
   "font_path": "resources/assets/fonts/lmroman10-bold.otf",
+  "coordinate_font_size": 38,
   "piece_mapping": {
     "P": "wp.png",
     "N": "wn.png",
@@ -20,14 +24,21 @@
   },
   "layout": {
     "font_size": "12pt",
+    "paper": "a4paper",
     "margin": "2.0cm",
+    "column_sep": "1.2cm",
     "theory_width": "0.86\\linewidth",
     "theory_3d_width": "0.70\\linewidth",
     "exercise_width": "0.82\\linewidth",
     "exercises_per_page": 6,
     "parskip": "0.3cm plus 0.2cm minus 0.1cm",
+    "parindent": "0pt",
     "section_spacing": "0.6cm plus 0.2cm minus 0.1cm",
     "subsection_spacing": "0.5cm plus 0.2cm minus 0.1cm",
-    "flushbottom": true
+    "flushbottom": true,
+    "min_fill_ratio": 0.58,
+    "max_vertical_gap_pt": 45.0,
+    "max_badness": 10000,
+    "solutions_budget_pages": 2
   }
 }
