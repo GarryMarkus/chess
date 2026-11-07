@@ -73,11 +73,11 @@ class BaseBuilder:
             self.log_file = os.path.join(self.chapter_dir, f"{self.chapter_dir_name}.log")
             self.diagrams_dir = os.path.join(self.chapter_dir, "build", "diagrams")
 
-        self.chapter_pgn = os.path.join(self.chapter_dir, f"{self.chapter_dir_name}.pgn")
+        self.chapter_pgn = None
         self.diagrams_json = os.path.join(self.chapter_dir, "diagrams.json")
         self.lichess_json = os.path.join(self.chapter_dir, "lichess_exercises.json")
 
-        # Master database sync paths
+        # Master database sync paths (all PGN files reside strictly in My Courses PGN Database)
         db_base = os.path.join(self.repo_root, "My Courses PGN Database", self.course_id)
         self.db_course_dir = db_base
         self.db_chapter_pgn = os.path.join(self.db_course_dir, f"{self.chapter_dir_name}.pgn")
@@ -91,13 +91,9 @@ class BaseBuilder:
 
     def load_games_from_pgn(self, pgn_path: Optional[str] = None) -> List[chess.pgn.Game]:
         """Load all chess.pgn.Game objects from a PGN file."""
-        target = pgn_path or self.chapter_pgn
+        target = pgn_path or self.db_chapter_pgn
         if not os.path.exists(target):
-            # Fallback to database mirror if chapter PGN is missing
-            if os.path.exists(self.db_chapter_pgn):
-                target = self.db_chapter_pgn
-            else:
-                raise FileNotFoundError(f"Cannot find source PGN at {target}")
+            raise FileNotFoundError(f"Cannot find source PGN at {target}")
 
         games: List[chess.pgn.Game] = []
         with open(target, "r", encoding="utf-8", errors="replace") as f:
@@ -127,22 +123,18 @@ class BaseBuilder:
     def sync_pgn_artifacts(self, games: List[chess.pgn.Game], partitioned: Dict[str, List[chess.pgn.Game]]) -> List[str]:
         """
         Centralized output synchronization:
-        1. Writes master PGN to chapters/<course_id>/<chapter_dir>/
-        2. Syncs master PGN to My Courses PGN Database/<course_id>/
-        3. Writes modular sub-PGNs to My Courses PGN Database/<course_id>/modules/
+        1. Syncs master PGN to My Courses PGN Database/<course_id>/
+        2. Writes modular sub-PGNs to My Courses PGN Database/<course_id>/modules/
+        Note: chapters/ never contains PGN files.
         Returns list of all written file paths.
         """
         written_files = []
 
-        # 1. Chapter canonical PGN
-        self.export_games(games, self.chapter_pgn)
-        written_files.append(self.chapter_pgn)
-
-        # 2. Database master PGN
+        # 1. Database master PGN
         self.export_games(games, self.db_chapter_pgn)
         written_files.append(self.db_chapter_pgn)
 
-        # 3. Modular PGNs
+        # 2. Modular PGNs
         os.makedirs(self.db_modules_dir, exist_ok=True)
         for module_name, mod_games in partitioned.items():
             if not mod_games:

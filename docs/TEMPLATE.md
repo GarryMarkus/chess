@@ -160,35 +160,39 @@ To maintain modules as an extensible, proprietary training curriculum:
 
 ---
 
-## 4. Multi-Course Folder Architecture
+## 4. Multi-Course Folder Architecture & Strict Separation of Concerns
+
+The repository enforces a strict architectural boundary between typesetting source workspaces and digital tournament-grade PGN databases:
+- **`chapters/`**: Exclusively for LaTeX sources (`.tex`), compiled publication PDFs (`.pdf`), diagram geometry descriptors (`diagrams.json`), and generated high-resolution chessboard assets (`build/diagrams/`). **Zero `.pgn` files are stored in `chapters/`.**
+- **`My Courses PGN Database/`**: Exclusively for tournament-grade interactive PGN databases (`ChapterXX_<Name>.pgn`) and modular sub-collections (`modules/ChapterXX_<Module>.pgn`). **Zero `.pdf` or non-PGN files are stored in `My Courses PGN Database/`.**
+
 ```
 project/
 ├── courses.json                          # Central registry of all books & courses
-├── chapters/
+├── chapters/                             # Typesetting workspaces (TeX, PDF, diagrams)
 │   ├── yusupov_fundamentals_1/           # Artur Yusupov: Build Up Your Chess 1
 │   │   ├── Chapter01_Mating_motifs/
 │   │   │   ├── Chapter01_Mating_motifs.tex
 │   │   │   ├── Chapter01_Mating_motifs.pdf
-│   │   │   ├── Chapter01_Mating_motifs.pgn
+│   │   │   ├── Chapter01_Mating_motifs_grayscale.pdf
 │   │   │   ├── diagrams.json
-│   │   │   └── lichess_exercises.json
+│   │   │   └── build/
+│   │   │       ├── diagrams/
+│   │   │       └── diagrams_grayscale/
 │   │   └── ...
 │   ├── lakdawala_london_system/          # Cyrus Lakdawala: Play the London System
-│   │   ├── Chapter00_Introduction/
-│   │   ├── Chapter01_1_d5_with_early_e6/
-│   │   └── ...
 │   └── lakdawala_1_d6/                   # Cyrus Lakdawala: 1 d6 Move by Move
-│       ├── Chapter01_The_Default_Variation/
-│       └── ...
 ├── docs/
 │   ├── ALGORITHM.md                      # Generation pipeline & quality gates
 │   ├── TEMPLATE.md                       # Structural templates & PGN standards
 │   └── USAGE.md                          # Interactive prompt templates & checklists
-├── PGN Database/
+├── My Courses PGN Database/              # Master interactive PGN databases (PGNs ONLY)
 │   ├── yusupov_fundamentals_1/           # Yusupov Master & Modular PGNs
-│   │   ├── Complete_Course_All_Chapters.pgn
-│   │   ├── Chapter01_Mating_motifs.pgn
-│   │   └── modules/
+│   │   ├── Chapter01_Mating_motifs.pgn   # Master chapter PGN (Theory + Exercises)
+│   │   ├── modules/
+│   │   │   ├── Chapter01_Theory.pgn
+│   │   │   └── Chapter01_Book_Exercises.pgn
+│   │   └── README.md                     # Course PGN database overview
 │   ├── lakdawala_london_system/          # London System Master & Modular PGNs
 │   └── lakdawala_1_d6/                   # 1 d6 Master & Modular PGNs
 ├── resources/
@@ -215,6 +219,7 @@ project/
 ---
 
 ### Change Log
+- 2026-11-07: Enforced strict architectural separation: chapters/ contains zero PGNs; My Courses PGN Database/ contains exclusively PGNs
 - 2026-11-07: Standardized Solutions page with `\exsol` macro and publication-grade `booktabs` scoring table
 - 2026-11-07: Added zero-waste layout standards, diagram scaling macros, and exact source fidelity rules
 - 2026-10-20: PGN standards added

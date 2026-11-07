@@ -10,7 +10,7 @@ import chess
 import chess.pgn
 
 REPO_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
-OUTPUT_PGN = os.path.join(REPO_ROOT, "chapters", "yusupov_fundamentals_1", "Chapter01_Mating_motifs", "Chapter01_Mating_motifs.pgn")
+OUTPUT_PGN = os.path.join(REPO_ROOT, "My Courses PGN Database", "yusupov_fundamentals_1", "Chapter01_Mating_motifs.pgn")
 
 def create_game(headers, fen, root_comment):
     game = chess.pgn.Game()

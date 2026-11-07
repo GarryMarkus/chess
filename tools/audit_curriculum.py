@@ -255,6 +255,7 @@ def run_full_curriculum_audit() -> Dict[str, Any]:
     for course_id, c_data in catalog.items():
         course_title = c_data.get("title", course_id)
         chapters_base = os.path.join(REPO_ROOT, c_data.get("chapters_dir", f"chapters/{course_id}"))
+        pgn_base = os.path.join(REPO_ROOT, c_data.get("pgn_dir", f"My Courses PGN Database/{course_id}"))
 
         course_results = {
             "title": course_title,
@@ -273,8 +274,21 @@ def run_full_curriculum_audit() -> Dict[str, Any]:
 
         for ch_dir_name in chapter_dirs:
             ch_dir = os.path.join(chapters_base, ch_dir_name)
-            pgn_file = os.path.join(ch_dir, f"{ch_dir_name}.pgn")
+            pgn_file = os.path.join(pgn_base, f"{ch_dir_name}.pgn")
             tex_file = os.path.join(ch_dir, f"{ch_dir_name}.tex")
+
+            ch_violations = []
+            # Check architectural boundary: chapters/ must not contain PGN files
+            improper_pgn = os.path.join(ch_dir, f"{ch_dir_name}.pgn")
+            if os.path.exists(improper_pgn):
+                ch_violations.append({
+                    "game_idx": 0,
+                    "event": "Architectural Boundary Violation",
+                    "round": "0.00",
+                    "type": "IMPROPER_PGN_LOCATION",
+                    "message": f"PGN file found in chapters directory ({improper_pgn}). PGNs must reside strictly in My Courses PGN Database.",
+                    "severity": "CRITICAL"
+                })
 
             if not os.path.exists(pgn_file):
                 continue
@@ -293,7 +307,6 @@ def run_full_curriculum_audit() -> Dict[str, Any]:
 
             ch_total_games = len(games)
             ch_flagged_games = 0
-            ch_violations = []
 
             for g_idx, g in enumerate(games, 1):
                 g_issues = audit_game(g, g_idx)

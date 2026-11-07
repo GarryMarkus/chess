@@ -130,7 +130,7 @@ flowchart TB
             CLI_GenBorderedBoard["ChessBase Border Synthesizer CLI<br/>tools/generate_bordered_board.py<br/>• CLI generating bordered chessboard assets<br/>• Supports warm walnut and grayscale modes"]
             CLI_AssembleCh01["Chapter 01 Direct Assembler<br/>tools/assemble_ch01.py<br/>• Direct TeX compilation for Chapter 01<br/>• Dual compilation: color and grayscale"]
             CLI_GenCh01PGN["Chapter 01 PGN Generator<br/>tools/generate_ch01_pgn.py<br/>• Generates full AST interactive variations<br/>• Encodes moves, sidelines, and comments"]
-            CLI_SyncCh01["Chapter 01 Master DB Synchronizer<br/>tools/sync_ch01.py<br/>• Copies master PGN & modular sub-PGNs<br/>• Syncs compiled PDF booklets to DB"]
+            CLI_SyncCh01["Chapter 01 Master DB Synchronizer<br/>tools/sync_ch01.py<br/>• Partitions master PGN into modular sub-PGNs<br/>• Enforces strict PGN-only database"]
             CLI_CheckLayout["Layout Verification Gate CLI<br/>tools/check_layout.py<br/>• PyMuPDF text block fill ratio analyzer<br/>• Scans log for overfull/underfull vboxes"]
             CLI_CheckAllLayouts["All Booklets Layout Verification Runner<br/>tools/check_all_layouts.py<br/>• Scans all chapter PDFs and verifies layout"]
             CLI_VerifyAllTex["LaTeX Booklet Consistency Verifier<br/>tools/verify_all_tex.py<br/>• Scans TeX sources for titles, graphics, and unescaped '#'"]
@@ -404,7 +404,7 @@ The command-line interface tier provides granular control over individual chapte
 | **Border Synthesizer CLI** | `tools/generate_bordered_board.py` | Programmatically generates authentic ChessBase-style bordered board assets (`board_dark_bordered.png`, `board_grayscale_bordered.png`) with coordinates centered via `anchor='mm'`. |
 | **Chapter 01 Direct Assembler** | `tools/assemble_ch01.py` | Direct standalone assembler for Chapter 01. Formats theory, exercise grids, two-column solutions, and scoring rubrics in both color and grayscale. |
 | **Chapter 01 PGN Generator** | `tools/generate_ch01_pgn.py` | Programmatic generator for Chapter 01 master PGN. Encodes 13 theory examples and 12 exercise games with full interactive RAV trees and neutral instructional voice. |
-| **Chapter 01 Master DB Synchronizer** | `tools/sync_ch01.py` | Copies canonical chapter PGN and compiled PDFs into `My Courses PGN Database/` and splits chapter games into modular sub-collections in `modules/`. |
+| **Chapter 01 Master DB Synchronizer** | `tools/sync_ch01.py` | Partitions canonical Chapter 01 master PGN from `My Courses PGN Database/` into modular sub-collections in `modules/` and enforces strict exclusion of non-PGN files. |
 | **Layout Verification Gate** | `tools/check_layout.py` | Visual quality gate. Analyzes PDF geometry with PyMuPDF to calculate page fill ratios (`fill_ratio >= 0.58`), detects abnormal vertical stretching (> 45pt), and parses LaTeX logs for `Overfull` / `Underfull` boxes. |
 | **All Booklets Layout Runner** | `tools/check_all_layouts.py` | Traverses `chapters/` for all compiled PDF booklets and executes `check_layout.py` on each, reporting aggregate pass/fail health. |
 | **LaTeX Consistency Verifier** | `tools/verify_all_tex.py` | Lints `.tex` files across all chapters for titlepage author attribution ("Garry Markus"), unescaped `#` characters, missing diagram graphics, and author name leaks. |

@@ -1,3 +1,12 @@
+#!/usr/bin/env python3
+"""
+sync_ch01.py - Synchronize Chapter 01 master and modular PGN databases.
+
+Architectural Boundaries:
+- `chapters/`: Exclusively for TeX, PDF, diagrams.json, and board images (ZERO PGN files).
+- `My Courses PGN Database/`: Exclusively for PGN files (ZERO PDF or non-PGN files).
+"""
+
 import os
 import shutil
 import chess.pgn
@@ -6,18 +15,30 @@ REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ch01_dir = os.path.join(REPO_ROOT, "chapters", "yusupov_fundamentals_1", "Chapter01_Mating_motifs")
 pgn_db_dir = os.path.join(REPO_ROOT, "My Courses PGN Database", "yusupov_fundamentals_1")
 modules_dir = os.path.join(pgn_db_dir, "modules")
+os.makedirs(modules_dir, exist_ok=True)
 
-# 1. Master PGN
-src_pgn = os.path.join(ch01_dir, "Chapter01_Mating_motifs.pgn")
-dst_pgn = os.path.join(pgn_db_dir, "Chapter01_Mating_motifs.pgn")
-shutil.copy2(src_pgn, dst_pgn)
-print(f"Copied master PGN to {dst_pgn}")
+# 1. Master PGN location
+master_pgn = os.path.join(pgn_db_dir, "Chapter01_Mating_motifs.pgn")
+if not os.path.exists(master_pgn):
+    # Check if generator can build it
+    gen_script = os.path.join(REPO_ROOT, "tools", "generate_ch01_pgn.py")
+    if os.path.exists(gen_script):
+        print("Master PGN missing; executing generate_ch01_pgn.py...")
+        os.system(f'python "{gen_script}"')
+    else:
+        raise FileNotFoundError(f"Master PGN not found at {master_pgn}")
 
-# 2. Modular PGNs
+# Ensure NO PGN file exists in chapters/
+chapter_pgn = os.path.join(ch01_dir, "Chapter01_Mating_motifs.pgn")
+if os.path.exists(chapter_pgn):
+    os.remove(chapter_pgn)
+    print(f"Purged improper PGN file from chapters: {chapter_pgn}")
+
+# 2. Partition and generate modular PGNs
 theory_games = []
 exercise_games = []
 
-with open(src_pgn, "r", encoding="utf-8") as f:
+with open(master_pgn, "r", encoding="utf-8") as f:
     while True:
         game = chess.pgn.read_game(f)
         if not game:
@@ -45,18 +66,18 @@ with open(ex_out, "w", encoding="utf-8") as f:
         f.write("\n\n")
 print(f"Wrote {len(exercise_games)} games to {ex_out}")
 
-# Remove obsolete Chapter01_Lichess_Exercises.pgn
+# Remove obsolete Chapter01_Lichess_Exercises.pgn if present
 lichess_ex = os.path.join(modules_dir, "Chapter01_Lichess_Exercises.pgn")
 if os.path.exists(lichess_ex):
     os.remove(lichess_ex)
     print(f"Removed obsolete {lichess_ex}")
 
-# 3. Copy PDFs
-for pdf_name in ["Chapter01_Mating_motifs.pdf", "Chapter01_Mating_motifs_grayscale.pdf"]:
-    src_pdf = os.path.join(ch01_dir, pdf_name)
-    dst_pdf = os.path.join(pgn_db_dir, pdf_name)
-    if os.path.exists(src_pdf):
-        shutil.copy2(src_pdf, dst_pdf)
-        print(f"Copied {pdf_name} to {dst_pdf}")
+# 3. Clean any PDFs or non-PGN files from PGN Database (must contain strictly PGNs + README)
+for item in os.listdir(pgn_db_dir):
+    full_item = os.path.join(pgn_db_dir, item)
+    if os.path.isfile(full_item):
+        if not item.endswith(".pgn") and not item.endswith(".md"):
+            os.remove(full_item)
+            print(f"Purged non-PGN file from PGN Database: {item}")
 
 print("Sync completed successfully.")
