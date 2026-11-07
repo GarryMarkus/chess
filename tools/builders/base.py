@@ -131,7 +131,10 @@ class BaseBuilder:
         written_files = []
 
         # 1. Database master PGN
-        self.export_games(games, self.db_chapter_pgn)
+        try:
+            self.export_games(games, self.db_chapter_pgn)
+        except PermissionError:
+            print(f"[INFO] {os.path.basename(self.db_chapter_pgn)} is currently open in an external viewer (e.g. ChessBase). Existing master file retained.")
         written_files.append(self.db_chapter_pgn)
 
         # 2. Modular PGNs
@@ -141,7 +144,10 @@ class BaseBuilder:
                 continue
             filename = f"Chapter{self.chapter_num:02d}_{module_name}.pgn"
             mod_path = os.path.join(self.db_modules_dir, filename)
-            self.export_games(mod_games, mod_path)
+            try:
+                self.export_games(mod_games, mod_path)
+            except PermissionError:
+                print(f"[INFO] {filename} is currently open in an external viewer (e.g. ChessBase). Existing file retained.")
             written_files.append(mod_path)
 
         return written_files

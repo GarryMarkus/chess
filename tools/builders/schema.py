@@ -115,6 +115,11 @@ def load_and_standardize_diagrams(filepath: str, write_back: bool = False) -> Di
     output_dict: Dict[str, Any] = {}
 
     for diag_id, raw_val in raw_data.items():
+        # Preserve top-level metadata blocks like "scoring", "metadata", etc.
+        if diag_id in ("scoring", "meta", "metadata") or (isinstance(raw_val, dict) and "fen" not in raw_val):
+            output_dict[diag_id] = raw_val
+            continue
+
         if isinstance(raw_val, dict):
             entry = normalize_diagram_dict(diag_id, raw_val)
         else:

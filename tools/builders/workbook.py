@@ -69,19 +69,36 @@ class WorkbookBuilder(BaseBuilder):
                 exercise_points[diag_id] = pts
                 total_points += pts
 
-        # Standard Yusupov scoring default if not explicitly marked per diagram (16 pts benchmark):
-        if total_points == 0:
-            total_points = 16
+        # Read explicit scoring metadata from diagrams.json if present
+        scoring_meta = {}
+        if os.path.exists(self.diagrams_json):
+            try:
+                import json
+                with open(self.diagrams_json, "r", encoding="utf-8") as f:
+                    scoring_meta = json.load(f).get("scoring", {})
+            except Exception:
+                pass
 
-        pass_mark = int(total_points * 0.55)
-        good_mark = int(total_points * 0.75)
-        excellent_mark = int(total_points * 0.88)
+        if scoring_meta:
+            total_points = scoring_meta.get("max_points", total_points or 16)
+            pass_mark = scoring_meta.get("pass", int(total_points * 0.55))
+            good_mark = scoring_meta.get("good", int(total_points * 0.75))
+            excellent_mark = scoring_meta.get("excellent", int(total_points * 0.88))
+            advice = scoring_meta.get("advice", "")
+        else:
+            if total_points == 0:
+                total_points = 16
+            pass_mark = int(total_points * 0.55)
+            good_mark = int(total_points * 0.75)
+            excellent_mark = int(total_points * 0.88)
+            advice = "If you scored less than the pass mark, we recommend that you read the chapter again and repeat the exercises which you got wrong."
 
         return {
             "total_points": total_points,
             "pass_mark": pass_mark,
             "good_mark": good_mark,
             "excellent_mark": excellent_mark,
+            "advice": advice,
             "per_exercise": exercise_points,
         }
 
