@@ -126,6 +126,7 @@ Every module PGN file must strictly satisfy the following 7 core standards. A co
 - **Restraint**: 1–4 arrows per position where they genuinely clarify (paths, pins, skewers, mating nets). Do not clutter the board.
 
 ### Standard E: Clean Text & Neutral Instructional Voice
+- **Strict Objective Third-Person Voice**: Zero first-person pronouns ('I', 'me', 'my', 'my own', 'mine', 'we', 'our', 'us') are permitted anywhere in instructional prose or PGN commentary. All moves and concepts must be described purely through objective chess dynamics ('White plays...', 'The winning plan is...', 'Analysis shows...').
 - **Eliminate External Branding**: Remove every mention of the book title, series name, author name, publisher, and specific page/diagram/chapter/exercise references (e.g., *"see diagram 12"*, *"as shown on page 45"*, *"in Chapter 3"*, *"exercise 7"*) from comments and header tags.
 - **Eliminate Author Voice**: Remove first-person pronouns and autobiographical anecdotes (*"in this game of mine"*, *"I played"*, *"my opponent"*, *"I was young then"*, *"as I explained"*). Rewrite neutrally and simply from the board perspective: `"White plays..."`, `"Black defends..."`, `"The key positional idea is..."`.
 - **Author as Player**: If the source author was one of the players in an illustrative game, replace their name in the PGN headers with `"White"` or `"Black"` as appropriate (keep the opponent's name only if it is a famous master game and the opponent is not the author). Do not leave the author's name anywhere in the file.
@@ -332,6 +333,7 @@ The session ends by stating:
 ---
 
 ### Change Log
+- 2026-11-07: Hardened zero-tolerance standard against first-person voice ('I', 'my', 'we', 'our') across all prose, templates, and PGN AST commentary
 - 2026-11-07: Synchronized global templates, builder archetypes, and configuration parameters with approved Chapter 01 benchmark
 - 2026-10-20: PGN standards added
 

@@ -17,6 +17,39 @@ from builders.base import BaseBuilder
 
 
 class WorkbookBuilder(BaseBuilder):
+
+    @staticmethod
+    def sanitize_neutral_voice(text: str) -> str:
+        """
+        Sanitize text to guarantee strict third-person objective voice.
+        Rewrites common first-person phrasing and warns on remaining pronouns.
+        """
+        replacements = [
+            (r"\bIn this lesson we shall study\b", "This lesson examines"),
+            (r"\bin one of my own games\b", "in the following illustrative game"),
+            (r"\bmy own games\b", "illustrative games"),
+            (r"\bmy own\b", "the player's"),
+            (r"\bNext we have a somewhat more complicated example\b", "The next position provides a more complex example"),
+            (r"\bHere we can see the typical situation\b", "This illustrates the classical setup"),
+            (r"\bHere we can see\b", "This illustrates"),
+            (r"\bOur theme occurs in\b", "The mating motif occurs in"),
+            (r"\bwe recommend that you read\b", "it is recommended to read"),
+            (r"\bwe recommend\b", "it is recommended"),
+            (r"\bas I played\b", "as played"),
+            (r"\bI played\b", "White played"),
+            (r"\bmy opponent\b", "the opponent"),
+            (r"\bin my analysis\b", "in objective analysis"),
+        ]
+        sanitized = text
+        for pat, rep in replacements:
+            sanitized = re.sub(pat, rep, sanitized, flags=re.IGNORECASE)
+
+        flagged = re.findall(r"\b(I|my|me|mine|we|our)\b", sanitized, flags=re.IGNORECASE)
+        if flagged:
+            print(f"[WARNING] Potential first-person references detected in text: {flagged}")
+
+        return sanitized
+
     """
     Builder archetype for Yusupov-style workbook courses (yusupov_fundamentals_1, yusupov_boost_1).
     """

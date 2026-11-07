@@ -33,7 +33,8 @@ FORBIDDEN_GLOBAL_PATTERNS = [
 
 # Forbidden prose in comments (author voice & book references)
 FORBIDDEN_COMMENT_PATTERNS = [
-    (r'\b(my game|I played|my opponent|in this game of mine|as I explained|I was young)\b', "Author first-person voice"),
+    (r'\b(my own|my game|my opponent|my analysis|in this game of mine|as I explained|I was young|I played|I found|our theme|we recommend|we shall|we have|we can|we see)\b', "Author first-person voice phrase"),
+    (r'\b(my|I|we|our)\b', "Author first-person pronoun"),
     (r'\b(see diagram|in diagram|diagram \d+|on page \d+|page \d+|in chapter \d+|see exercise \d+)\b', "Book reference (diagram/page/chapter)"),
 ]
 
