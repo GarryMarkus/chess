@@ -124,7 +124,7 @@ class WorkbookBuilder(BaseBuilder):
             pass_mark = int(total_points * 0.55)
             good_mark = int(total_points * 0.75)
             excellent_mark = int(total_points * 0.88)
-            advice = "If you scored less than the pass mark, we recommend that you read the chapter again and repeat the exercises which you got wrong."
+            advice = "If you scored less than the pass mark, it is recommended to read the chapter again and repeat the exercises solved incorrectly."
 
         return {
             "total_points": total_points,
