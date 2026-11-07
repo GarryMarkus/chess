@@ -1,6 +1,95 @@
 # Comprehensive System Architecture & Engineering Specification
 
-## 1. Executive Summary & Architecture Blueprint
+## 1. High-Level System Overview
+
+The diagram below provides a clean, executive-level structural overview of the system architecture. It models the core conceptual tiers, primary user entry points, service boundaries, persistence stores, and external integrations in a presentation-ready format designed to convey the core architecture in under two minutes.
+
+```mermaid
+flowchart TB
+
+    subgraph Tier_Presentation ["1. Presentation and Client Tier"]
+        User_Coach["Content Author and Coach Persona<br/>Domain Expert / Content Curator"]
+        CLI_Console["Unified CLI Console Suite [Python / Click and Argparse]<br/>Primary operational entry points for chapter builds and audits"]
+        Web_Classifier["Template Classification Web UI [HTML5 / TailwindCSS / Web App]<br/>Human-in-the-loop square classifier for CV piece clusters"]
+    end
+
+    subgraph Tier_Gateway ["2. Gateway and Routing Tier"]
+        Gateway_Router["Builder Factory and Course Router [Python / Factory Pattern]<br/>Resolves courses from catalog and dispatches to archetypes"]
+        Quality_Gateways["Automated Quality and Validation Gates [Python / AST Linters and Layout Gates]<br/>Pre-commit and post-build gates enforcing PGN and TeX standards"]
+    end
+
+    subgraph Tier_Application ["3. Core Application Services"]
+        App_BuilderService["Course Compilation Orchestrator [Python / BaseBuilder Engine]<br/>Drives synthesis lifecycle, game partitioning, and artifact sync"]
+        App_PGNEngine["PGN AST and Interactivity Processor [python-chess / Core Engine]<br/>Parses games, branches variations, and manages visual markup"]
+        App_RenderingEngine["Chessboard and Asset Synthesis Engine [Pillow / 2D Canvas]<br/>Generates 1600x1600 px boards, walnut/gray borders, and arrows"]
+        App_CVEngine["Computer Vision Extraction Pipeline [OpenCV and PyMuPDF / Pipeline]<br/>Rasterizes PDFs, clusters squares via MSE, and reconstructs FENs"]
+        App_TypesettingService["Document Typesetting and Layout Engine [XeLaTeX / LaTeX Packages]<br/>Double-pass typesetting, floating theory diagrams, and solution cards"]
+    end
+
+    subgraph Tier_Persistence ["4. Persistence and Caching Tier"]
+        Store_Catalog[("Course Catalog Registry [JSON / courses.json]<br/>Central course registry, chapter names, and course archetypes")]
+        Store_PGNDatabase[("Master Interactive PGN Database [File System / PGN Archives]<br/>Tournament-grade master PGNs and modular sub-collections")]
+        Store_Workspaces[("Chapter Workspaces and Artifacts [File Storage / Git Workspace]<br/>Canonical TeX sources, diagrams.json, and compiled PDFs")]
+        Store_AssetCache[("Asset and Typography Repository [PNG and OTF / Cache Store]<br/>Base wooden boards, piece sets, and Latin Modern Roman fonts")]
+        Store_TemplateClusters[("CV Template and Cluster Store [JSON and PNG / Data Store]<br/>Visual square clusters, human labels, and contact sheets")]
+    end
+
+    subgraph Tier_External ["5. External Services and Third-Party Runtimes"]
+        Ext_TeXLive["TeX Live Distribution [XeLaTeX Compiler Binary]<br/>System typesetting binary compiling vector PDFs with native fontspec"]
+        Ext_LichessAPI["Lichess Tactical Training Database [HTTPS / REST API]<br/>External tactical puzzle archive providing ratings, themes, and solutions"]
+        Ext_GitEngine["Git Version Control Engine [Local Git CLI / Subprocess]<br/>Automated staging and atomic per-chapter rollout commits"]
+        Ext_NativeCV["Native CV and Geometry Runtimes [C++ Extensions / OS Binaries]<br/>Low-level libraries for 300 DPI PDF rasterization and contour math"]
+    end
+
+    %% Connections between Tiers
+    User_Coach -->|"CLI Commands / Flags"| CLI_Console
+    User_Coach -->|"HTTPS / Web GUI"| Web_Classifier
+
+    CLI_Console -->|"CLI Arguments [Course/Chapter]"| Gateway_Router
+    CLI_Console -->|"Trigger Validation"| Quality_Gateways
+    Web_Classifier -->|"HTTP Fetch / REST JSON"| Store_TemplateClusters
+
+    Gateway_Router -->|"Read Metadata [JSON]"| Store_Catalog
+    Gateway_Router -->|"Instantiate Builder"| App_BuilderService
+
+    App_BuilderService -->|"AST Operations"| App_PGNEngine
+    App_BuilderService -->|"Trigger Board Synthesis"| App_RenderingEngine
+    App_BuilderService -->|"Typeset Document"| App_TypesettingService
+
+    Quality_Gateways -->|"AST Legality Check"| App_PGNEngine
+    Quality_Gateways -->|"Page Fill / Box Check"| App_TypesettingService
+
+    App_CVEngine -->|"Rasterize / Reconstruct FEN"| Store_Workspaces
+    App_CVEngine -->|"Cache Clusters [JSON]"| Store_TemplateClusters
+
+    App_PGNEngine -->|"File I/O [PGN]"| Store_PGNDatabase
+    App_PGNEngine -->|"File I/O [PGN]"| Store_Workspaces
+
+    App_RenderingEngine -->|"Save Rendered PNGs"| Store_Workspaces
+    Store_AssetCache -->|"Stream PNG / OTF Assets"| App_RenderingEngine
+
+    App_TypesettingService -->|"Subprocess IPC"| Ext_TeXLive
+    Ext_TeXLive -->|"Emit PDF / Log Artifacts"| Store_Workspaces
+
+    App_BuilderService -->|"API Calls [HTTPS / JSON]"| Ext_LichessAPI
+    CLI_Console -->|"Subprocess IPC [Git CLI]"| Ext_GitEngine
+    App_CVEngine -->|"Native C++ IPC"| Ext_NativeCV
+```
+
+### Executive Architectural Summary
+
+**Architectural Pattern and Philosophy**  
+The Chess Booklets and PGN Curriculum Generator is structured as a **Declarative Pipeline and Modular Compiler System** designed for deterministic, repeatable digital publishing and chess curriculum compilation. Rather than relying on a monolithic runtime or heavyweight server framework, the system decouples compilation into five discrete functional tiers: a Presentation and Client Tier handling interactive author workflows; a Gateway and Routing Tier driven by factory dispatching and automated regression gates; Core Application Services executing chess AST transformations, 2D graphics rendering, and document typesetting; a Persistence and Caching Tier managing structured JSON metadata and versioned binary file stores; and an External Services Tier leveraging native system compilers and remote training APIs. This layered separation guarantees that content extraction, pedagogical enrichment, graphical asset synthesis, and layout validation operate as independent, modular processing stages.
+
+**Primary Request and Build Lifecycle**  
+Execution begins when an author or CI/CD runner invokes the declarative CLI builder (`tools/build_chapter.py`) or batch orchestrators (`tools/batch_rollout.py`, `tools/batch_rebuild.py`). The Gateway Tier parses CLI arguments, consults the global course catalog (`courses.json`), and routes execution to the appropriate builder archetype (`WorkbookBuilder` for fundamentals workbooks or `RepertoireBuilder` for opening repertoires). The compilation engine orchestrates a strict four-phase pipeline: (1) schema normalization of position metadata into typed `DiagramEntry` structures, (2) board asset synthesis and 2D Pillow diagram rendering with visual annotations (`[%csl]`, `[%cal]`), (3) PGN AST ingestion, variation branching, and validation against the 7 core curriculum standards, and (4) dual-pass XeLaTeX compilation coupled with automated PyMuPDF geometric layout verification (`fill_ratio >= 0.58`, zero overfull boxes). Once all quality gates exit with code 0, generated artifacts are synchronized to the master database and committed atomically to Git.
+
+**Technology Stack Choices**  
+The technology stack choices combine algebraic chess precision with publication-grade typographic rigor. Core business logic and AST operations rely on **Python 3** and **python-chess**, guaranteeing strict FIDE rule enforcement, legal move parsing, and clean SAN serialization. Document typesetting is powered by **XeLaTeX (TeX Live)**, enabling native OpenType font loading (`fontspec`), custom micro-typographic packages (`templates/chess_macros.sty`), and mathematical page budgeting under `\flushbottom`. Image synthesis utilizes **Pillow (PIL)** for 1600x1600 px alpha compositing and authentic ChessBase-style bordered boards, while computer vision extraction leverages **PyMuPDF (Fitz)** and **OpenCV (`cv2`)** for 300 DPI rasterization, contour detection, and MSE clustering. Configuration and metadata persistence rely on lightweight, portable **JSON databases** and standard **UTF-8 PGN archives**, eliminating external database dependencies while maximizing reproducibility across developer environments.
+
+---
+
+## 2. Detailed Executive Summary & Architecture Blueprint
 
 The **Chess Booklets & PGN Curriculum Generator** is an automated, dual-track publishing and digital training pipeline. It transforms raw chess literature (monographs, opening repertoires, tactical exercise workbooks, and digital PGN archives) into two synchronized, publication-grade curriculum deliverables:
 
@@ -19,7 +108,7 @@ The **Chess Booklets & PGN Curriculum Generator** is an automated, dual-track pu
 
 ---
 
-## 2. Unified Architecture Canvas
+## 3. Unified Architecture Canvas
 
 The diagram below encapsulates the entire system within a single, unified Mermaid `flowchart TB` block. It maps the **System and Infrastructure Architecture**, the **Object-Oriented System Design (OOSD) and Core Components**, and the **Data Flow and State Management** across all 5 execution phases.
 
@@ -296,11 +385,11 @@ flowchart TB
 
 ---
 
-## 3. System and Infrastructure Architecture Breakdown
+## 4. System and Infrastructure Architecture Breakdown
 
 The system is architected as an automated document-synthesis and database-compilation engine that operates strictly from declarative configuration files (`courses.json`, `templates/config.json`) and source artifacts.
 
-### 3.1 Client Applications, CLIs, and Orchestration Layer
+### 4.1 Client Applications, CLIs, and Orchestration Layer
 
 The command-line interface tier provides granular control over individual chapters, batch rebuilds across entire courses, and CI/CD quality gate enforcement:
 
@@ -323,17 +412,17 @@ The command-line interface tier provides granular control over individual chapte
 | **Full Course PGN Aggregator** | `tools/build_complete_course_pgn.py` | Concatenates all 24 individual chapter PGNs for Yusupov Fundamentals into a single unified `Complete_Course_All_Chapters.pgn`. |
 | **Standalone TeX Builder** | `tools/build.py` | Legacy helper that configures `TEXINPUTS=.;templates/` and executes `xelatex` twice before invoking `check_layout.py`. |
 
-### 3.2 Web UI Layer & Human-in-the-Loop Classification
+### 4.2 Web UI Layer & Human-in-the-Loop Classification
 
 * **Local HTML/Tailwind Labeling Interface** (`tools/piece_templates/label_ui.html`):
   A lightweight, browser-based labeling tool powered by TailwindCSS. It fetches `clusters.json` via asynchronous JavaScript `fetch()`, displays representative square templates clustered by Mean Squared Error (MSE), and provides input fields for manual classification (e.g. `P`, `N`, `B`, `R`, `Q`, `K`, `p`, `n`, `b`, `r`, `q`, `k`, `_`). It dumps the confirmed labels into `clusters_labeled.json`, guaranteeing 100% ground-truth accuracy without speculative optical character recognition.
 
-### 3.3 Routing, Dispatch and Builder Factory Layer
+### 4.3 Routing, Dispatch and Builder Factory Layer
 
 * **Factory Dispatcher** (`tools/builders/__init__.py: get_builder()`):
   Reads `courses.json`, verifies the requested `course_id`, inspects the `type` property (`"fundamentals"` vs `"opening_repertoire"`), resolves the chapter subdirectory, and instantiates the appropriate specialized subclass (`WorkbookBuilder` or `RepertoireBuilder`).
 
-### 3.4 Processing Engines, Compilers and Task Runners
+### 4.4 Processing Engines, Compilers and Task Runners
 
 1. **XeLaTeX Typesetting Engine** (`xelatex` subprocess):
    Executes dual-pass compilation under `TEXINPUTS=.;templates/` to resolve cross-references, calculate dotted leaders in the Table of Contents via `tocloft`, and render high-resolution vector text using system OpenType fonts (`fontspec`).
@@ -348,7 +437,7 @@ The command-line interface tier provides granular control over individual chapte
 6. **Computer Vision FEN Extraction Suite** (`tools/extract_boards.py`, `tools/cluster_mse.py`, `tools/gen_fens.py`):
    Rasterizes book pages with PyMuPDF at 300 DPI, detects square board contours via OpenCV, extracts 64 individual square crops, clusters them using Mean Squared Error (< 300 pixel variance), and reconstructs deterministic FEN strings.
 
-### 3.5 Databases, File Repositories and State Caches
+### 4.5 Databases, File Repositories and State Caches
 
 * **Course Catalog Database** (`courses.json`): Master JSON repository defining metadata, paths, chapter rosters, and completion states for all 4 courses.
 * **Chapter Workspace Stores** (`chapters/<course_id>/ChapterXX_<Title>/`): Local state containing canonical TeX files, chapter PGNs, `diagrams.json`, and generated board PNGs (`build/diagrams/`, `build/diagrams_grayscale/`).
@@ -359,7 +448,7 @@ The command-line interface tier provides granular control over individual chapte
 
 ---
 
-## 4. Object-Oriented System Design (OOSD) & Component Hierarchy
+## 5. Object-Oriented System Design (OOSD) & Component Hierarchy
 
 The object model leverages the **Template Method Pattern**, **Factory Pattern**, and **Data Transfer Objects (DTOs)** to achieve declarative modularity and zero code duplication across course archetypes.
 
@@ -396,7 +485,7 @@ The object model leverages the **Template Method Pattern**, **Factory Pattern**,
                      +---------------------+
 ```
 
-### 4.1 Core Domain Entities & Schemas
+### 5.1 Core Domain Entities & Schemas
 
 #### `DiagramEntry` (`tools/builders/schema.py`)
 Standardized dataclass representing a single diagram position across all courses:
@@ -426,7 +515,7 @@ Represents the in-memory Abstract Syntax Tree (AST) of a chess game, variation h
 
 ---
 
-### 4.2 Builder Hierarchy (Template Method Pattern)
+### 5.2 Builder Hierarchy (Template Method Pattern)
 
 #### `BaseBuilder` (`tools/builders/base.py`)
 Abstract base class defining the standard compile lifecycle and workspace resolution:
@@ -470,7 +559,7 @@ Subclass tailored for Lakdawala-style opening repertoire manuals:
 
 ---
 
-### 4.3 Domain Services & Quality Linters
+### 5.3 Domain Services & Quality Linters
 
 * **`PGNUtilityService`** (`tools/pgn_utils.py`):
   Core PGN manipulation engine. Provides `create_game()`, `add_san_move()`, `add_uci_move()`, `add_branched_variation()`, `deduce_lichess_arrows()`, `format_arrows_comment()`, `check_unparsed_moves_in_comments()`, and `save_pgn_file()`.
@@ -487,7 +576,7 @@ Subclass tailored for Lakdawala-style opening repertoire manuals:
 
 ---
 
-## 5. Data Flow and State Management Lifecycles
+## 6. Data Flow and State Management Lifecycles
 
 The pipeline progresses through five discrete, deterministic phases:
 
@@ -546,7 +635,7 @@ The pipeline progresses through five discrete, deterministic phases:
 
 ---
 
-## 6. Curriculum Quality Gates & Mathematical Invariants
+## 7. Curriculum Quality Gates & Mathematical Invariants
 
 Every compiled chapter must strictly satisfy seven mandatory Quality Gates before release:
 
@@ -600,11 +689,11 @@ Every PGN file must pass `docs/validate_pgn.py` with exit code 0 before marking 
 
 ---
 
-## 7. Exhaustive Repository Directory & Module Inventory
+## 8. Exhaustive Repository Directory & Module Inventory
 
 A comprehensive catalog of every file, tool, template, and database in the repository:
 
-### 7.1 Core Builders & Orchestration (`tools/builders/`, `tools/`)
+### 8.1 Core Builders & Orchestration (`tools/builders/`, `tools/`)
 * [`tools/builders/__init__.py`](file:///d:/Projects/my-courses/tools/builders/__init__.py): Builder package exports and `get_builder()` dynamic factory.
 * [`tools/builders/base.py`](file:///d:/Projects/my-courses/tools/builders/base.py): `BaseBuilder` abstract class defining the standardized compilation lifecycle.
 * [`tools/builders/workbook.py`](file:///d:/Projects/my-courses/tools/builders/workbook.py): `WorkbookBuilder` archetype for Yusupov fundamentals courses.
@@ -614,7 +703,7 @@ A comprehensive catalog of every file, tool, template, and database in the repos
 * [`tools/batch_rebuild.py`](file:///d:/Projects/my-courses/tools/batch_rebuild.py): Batch course and curriculum rebuild orchestrator.
 * [`tools/batch_rollout.py`](file:///d:/Projects/my-courses/tools/batch_rollout.py): Asset propagation and Git commit automation runner.
 
-### 7.2 PGN Processing & Quality Linters (`tools/`, `docs/`)
+### 8.2 PGN Processing & Quality Linters (`tools/`, `docs/`)
 * [`tools/pgn_utils.py`](file:///d:/Projects/my-courses/tools/pgn_utils.py): Universal PGN utility library for AST manipulation, annotations, and linter warnings.
 * [`docs/validate_pgn.py`](file:///d:/Projects/my-courses/docs/validate_pgn.py): Standalone PGN curriculum quality linter.
 * [`tools/audit_curriculum.py`](file:///d:/Projects/my-courses/tools/audit_curriculum.py): Repository-wide quality and regression auditor.
@@ -624,7 +713,7 @@ A comprehensive catalog of every file, tool, template, and database in the repos
 * [`tools/generate_ch01_pgn.py`](file:///d:/Projects/my-courses/tools/generate_ch01_pgn.py): Programmatic AST builder for Chapter 01 master PGN.
 * [`tools/sync_ch01.py`](file:///d:/Projects/my-courses/tools/sync_ch01.py): Synchronizes Chapter 01 master and modular PGNs with database.
 
-### 7.3 Board Rendering & Graphic Generation (`tools/`, `resources/`)
+### 8.3 Board Rendering & Graphic Generation (`tools/`, `resources/`)
 * [`tools/render_boards.py`](file:///d:/Projects/my-courses/tools/render_boards.py): High-resolution board rendering engine using Pillow.
 * [`tools/generate_bordered_board.py`](file:///d:/Projects/my-courses/tools/generate_bordered_board.py): Programmatic ChessBase-style bordered board generator.
 * [`tools/render_all_diagrams.py`](file:///d:/Projects/my-courses/tools/render_all_diagrams.py): Batch diagram renderer across all curriculum chapters.
@@ -636,7 +725,7 @@ A comprehensive catalog of every file, tool, template, and database in the repos
 * [`resources/assets/pieces/custom_yellow/`](file:///d:/Projects/my-courses/resources/assets/pieces/custom_yellow/): Custom yellow piece assets.
 * [`resources/assets/fonts/lmroman10-bold.otf`](file:///d:/Projects/my-courses/resources/assets/fonts/lmroman10-bold.otf): Latin Modern Roman Bold font asset.
 
-### 7.4 Computer Vision & FEN Extraction Suite (`tools/`)
+### 8.4 Computer Vision & FEN Extraction Suite (`tools/`)
 * [`tools/extract_boards.py`](file:///d:/Projects/my-courses/tools/extract_boards.py): 300 DPI page rasterization and OpenCV contour detection.
 * [`tools/extract_diagrams.py`](file:///d:/Projects/my-courses/tools/extract_diagrams.py): PDF board detection and square extraction.
 * [`tools/extract_memory.py`](file:///d:/Projects/my-courses/tools/extract_memory.py): In-memory board and square segmentation.
@@ -650,7 +739,7 @@ A comprehensive catalog of every file, tool, template, and database in the repos
 * [`tools/print_stats.py`](file:///d:/Projects/my-courses/tools/print_stats.py): Cluster dark and edge ratio statistics printer.
 * [`tools/piece_templates/label_ui.html`](file:///d:/Projects/my-courses/tools/piece_templates/label_ui.html): Human-in-the-loop web labeling interface.
 
-### 7.5 LaTeX Document Architecture & Templates (`templates/`, `chapters/`)
+### 8.5 LaTeX Document Architecture & Templates (`templates/`, `chapters/`)
 * [`templates/chess_macros.sty`](file:///d:/Projects/my-courses/templates/chess_macros.sty): Package providing `\theoryblock`, `\exblock`, `\exblockB`, `\solutioncard`, `\ptbadge`, and tight list geometry.
 * [`templates/booklet.tex`](file:///d:/Projects/my-courses/templates/booklet.tex): Master booklet template with linked Table of Contents and flushbottom flow.
 * [`templates/puzzle_set.tex`](file:///d:/Projects/my-courses/templates/puzzle_set.tex): Master puzzle set template for exercise-only collections.
@@ -666,7 +755,7 @@ A comprehensive catalog of every file, tool, template, and database in the repos
 * [`analyze_pdfs.py`](file:///d:/Projects/my-courses/analyze_pdfs.py): PyMuPDF font and layout inspector.
 * [`test_2page_runner.py`](file:///d:/Projects/my-courses/test_2page_runner.py): Prototype test harness for two-column multicols solution pages.
 
-### 7.6 Specifications, Guidelines & Catalogs (`docs/`, root)
+### 8.6 Specifications, Guidelines & Catalogs (`docs/`, root)
 * [`courses.json`](file:///d:/Projects/my-courses/courses.json): Master curriculum course catalog.
 * [`docs/ALGORITHM.md`](file:///d:/Projects/my-courses/docs/ALGORITHM.md): Six-phase generation pipeline (Steps A–F), PGN standards, and quality gates.
 * [`docs/TEMPLATE.md`](file:///d:/Projects/my-courses/docs/TEMPLATE.md): LaTeX templates, zero-waste scaling standards, and PGN specifications.
