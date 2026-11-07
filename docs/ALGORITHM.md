@@ -62,6 +62,7 @@ Creating or updating a module follows this strict six-phase workflow (Steps A th
    - **Sideline Indentation**: All side lines, variations, and alternative lines must be set off with hanging indentation using \sideline{...} (\leftskip=1.2em\hangindent=1.0em\hangafter=1\small [\,...\,]) to guarantee immediate visual clarity and prevent run-in clutter with the main line.
    - **Content Heading Deduplication**: Consecutive diagrams or exercises sharing the identical instructional topic/theme under the same section must omit repeated duplicate headings. Generic category titles matching the section name must never be displayed as redundant diagram headers.
    - **Dynamic Page-Budgeting (Zero Half-Empty Pages)**: Pack 2 to 3 diagrams per page based on content height to maintain high page fill ratios (typically 75%--98%) and eliminate orphaned half-empty pages (<58%).
+   - **Font Size Consistency Throughout**: Typography must remain strictly uniform across the entire document. All position/diagram headings must use \textbf{\normalsize ...}; all move explanations, analytical prose, and game commentaries must consistently use \small throughout with zero dynamic font size fluctuations (no switching to \scriptsize or \footnotesize); all sidelines formatted via \sideline{...} must match the \small body font size.
 
 ### Step D: Build or Update the Module PGN
 - Generate or edit the module's PGN files in place using the exact inventory from Step A so that nothing from the module PDF is missing from the PGN.
