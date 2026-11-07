@@ -87,7 +87,7 @@ Anastasia's mate: This is a spectacular combination, in which the attacking side
 
 { Position given as a starting diagram.
 
-Next we have a somewhat more complicated example, a variation on the Anastasia theme. [%csl Ge2,Gg4][%cal Wd4e2,Wf4g4] }
+The next position provides a more complex example, showcasing an instructive variation on the Anastasia theme. [%csl Ge2,Gg4][%cal Wd4e2,Wf4g4] }
 1... Ne2+ 2. Kh1 Qxg4
 { Deflecting and opening the h-file. [%csl Gh1][%cal We2g1,We4h4] } 3. hxg4 (
 3. f3 Ng3+ 4. Kg1 Nxf1 5. Rxf1 ( 5. Kxf1 Qf4 { Decisive advantage for Black. }
@@ -136,7 +136,7 @@ Rd1+ 5. Rg1 Rxg1# { Arabian mate. [%csl Gh1,Gf3,Gg1][%cal Wd1g1,Wf3g1,Wf3h2] }
 
 { Position given as a starting diagram.
 
-Here we can see the typical situation for the Arabian mate. White has no satisfactory defence to the threat of a rook mate on h2. [%csl Gh2,Gf3][%cal Wd2h2,Wf3g1,Wf3h2] }
+This illustrates the classical setup for the Arabian mate. White has no satisfactory defence against the threat of a rook mate on h2. [%csl Gh2,Gf3][%cal Wd2h2,Wf3g1,Wf3h2] }
 1. Rg2 { Trying to block the rook, but Black breaks through immediately. } 1...
 Rd1+ 2. Rg1 Rxg1# { Arabian mate. [%csl Gh1][%cal Wg1h1,Wf3g1,Wf3h2] } 0-1
 
@@ -209,8 +209,8 @@ The piece which is defending against the queen-bishop battery can also be elimin
 1... Nxd4
 { Thanks to the queen-bishop battery, this simple move wins a piece! [%csl Gd4,Gf3][%cal Wc6d4] }
 2. exd4 ( 2. Bxd4 Nd2 3. Qd1 ( 3. Nxd2 Qxh2# ) 3... Nxf3+ 4. Bxf3 Qxh2#
-{ Our theme occurs in this key tactical variation. } ) 2... Nxc3 3. Rxc3 Rxe2
-{ Black wins a piece. White resigned. } 0-1
+{ The mating motif occurs in this key tactical variation. } ) 2... Nxc3 3. Rxc3
+Rxe2 { Black wins a piece. White resigned. } 0-1
 
 
 

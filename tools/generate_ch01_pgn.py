@@ -249,7 +249,7 @@ def build_all_games():
         "Section": "Theory",
         "Topic": "Anastasia's mate"
     }, "6k1/p4p1p/3p1p2/2p1r3/2PnrqN1/P6P/1P1Q1PP1/3R1RK1 b - - 0 1",
-    "Position given as a starting diagram.\n\nNext we have a somewhat more complicated example, a variation on the Anastasia theme. [%csl Ge2,Gg4][%cal Wd4e2,Wf4g4]")
+    "Position given as a starting diagram.\n\nThe next position provides a more complex example, showcasing an instructive variation on the Anastasia theme. [%csl Ge2,Gg4][%cal Wd4e2,Wf4g4]")
     
     b = g.board()
     n1 = g.add_main_variation(b.parse_san("Ne2+"))
@@ -358,7 +358,7 @@ def build_all_games():
         "Section": "Theory",
         "Topic": "The Arabian mate"
     }, "6k1/5pp1/8/5P2/R6p/1P3n1P/3r4/6RK w - - 0 1",
-    "Position given as a starting diagram.\n\nHere we can see the typical situation for the Arabian mate. White has no satisfactory defence to the threat of a rook mate on h2. [%csl Gh2,Gf3][%cal Wd2h2,Wf3g1,Wf3h2]")
+    "Position given as a starting diagram.\n\nThis illustrates the classical setup for the Arabian mate. White has no satisfactory defence against the threat of a rook mate on h2. [%csl Gh2,Gf3][%cal Wd2h2,Wf3g1,Wf3h2]")
     
     b = g.board()
     n1 = g.add_main_variation(b.parse_san("Rg2"), comment="Trying to block the rook, but Black breaks through immediately.")
@@ -494,7 +494,7 @@ def build_all_games():
     b_bxd4.push(vb4.move)
     vb5 = vb4.add_main_variation(b_bxd4.parse_san("Bxf3"))
     b_bxd4.push(vb5.move)
-    vb6 = vb5.add_main_variation(b_bxd4.parse_san("Qxh2#"), comment="Our theme occurs in this key tactical variation.")
+    vb6 = vb5.add_main_variation(b_bxd4.parse_san("Qxh2#"), comment="The mating motif occurs in this key tactical variation.")
 
     n2 = n1.add_main_variation(b.parse_san("exd4"))
     b.push(n2.move)
