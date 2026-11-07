@@ -2,12 +2,13 @@
 """
 render_basic_endings_diagrams.py - Render all 176 boards for Basic Endings (color and grayscale).
 Uses brown ChessBase-style bordered board with border_offset_px: 70.
+Optimizes color board resolution to 900x900 (300 DPI print standard) to fit within XeLaTeX memory pool.
 """
 
 import os
 import sys
 import json
-import shutil
+from PIL import Image
 
 REPO_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 if REPO_ROOT not in sys.path:
@@ -53,11 +54,14 @@ def main():
         data = diags[s_id]
         fen = data["fen"]
 
-        # Render color board
+        # Render color board and resize to 900x900 for print optimization
         color_out = os.path.join(color_dir, f"{diag_id}.png")
         create_board(fen, color_out, color_config)
+        with Image.open(color_out) as im:
+            im_resized = im.resize((900, 900), Image.Resampling.LANCZOS)
+            im_resized.save(color_out, optimize=True)
 
-        # Render grayscale board
+        # Render grayscale board (already compact)
         gray_out = os.path.join(gray_dir, f"{diag_id}.png")
         create_board(fen, gray_out, gray_config)
 
