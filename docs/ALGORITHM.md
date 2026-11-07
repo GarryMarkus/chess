@@ -49,8 +49,14 @@ Creating or updating a module follows this strict six-phase workflow (Steps A th
    - Convert all engine/UCI solutions to proper SAN format.
    - Escape LaTeX reserved characters (e.g., convert mate `#` to `\#`).
 4. **Layout & Compilation Stage**:
-   - Run `tools/build.py` to compile the PDF and run `tools/check_layout.py`.
+   - Execute the unified declarative CLI builder:
+     ```bash
+     python tools/build_chapter.py --course <course_id> --chapter <num> --all
+     ```
+     (Options: `--tex-only`, `--pgn-only`, and optional `--grayscale` flag for high-contrast B&W editions).
    - Ensure `fill_ratio >= 0.58` on all theory pages, zero overfull boxes, zero orphaned pages, and no vertical gaps exceeding 45pt under `\flushbottom`.
+   - Adhere strictly to the Chapter 01 benchmark: 2 diagrams per page (`\theorydiagramscale = 0.86\linewidth`) or 3 diagrams per page (`\theorythreedscale = 0.70\linewidth`); exactly 6 exercises per page across 2 full pages (`\diagramscale = 0.82\linewidth`) in 3x2 grids with `\vspace{0.35cm}`; and a balanced 2-page solutions budget with `multicols{2}` (`\columnsep = 1.2cm`), `\solutioncard`, and publication-grade `booktabs` scoring table (`\arraystretch=1.55`).
+   - Maintain 100% textbook source fidelity: purge all synthetic filler, external padding, and third-party Lichess puzzles.
 
 ### Step D: Build or Update the Module PGN
 - Generate or edit the module's PGN files in place using the exact inventory from Step A so that nothing from the module PDF is missing from the PGN.
@@ -326,5 +332,6 @@ The session ends by stating:
 ---
 
 ### Change Log
+- 2026-11-07: Synchronized global templates, builder archetypes, and configuration parameters with approved Chapter 01 benchmark
 - 2026-10-20: PGN standards added
 
