@@ -134,6 +134,22 @@
         "Chapter 23: Combinations with knights 2",
         "Chapter 24: Zugzwang"
       ]
+    },
+    "basic_endings": {
+      "id": "basic_endings",
+      "title": "Basic Endings For Beginners",
+      "author": "ChessBase",
+      "type": "endgames",
+      "book_pdf": "resources/books/Basic Endings.pdf",
+      "chapters_dir": "chapters/basic_endings/",
+      "pgn_dir": "My Courses PGN Database/basic_endings/",
+      "total_chapters": 1,
+      "completed_chapters": [
+        1
+      ],
+      "chapter_names": [
+        "Basic Endings For Beginners"
+      ]
     }
   }
 }
