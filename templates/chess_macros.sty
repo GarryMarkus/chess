@@ -94,16 +94,27 @@
   \end{minipage}%
 }
 
-% Exercise solution entry macro for 2-column Solutions section
+% Point badge macro: sits on same line if room, else right-aligned on next line
+\newcommand{\ptbadge}[1]{\unskip\penalty50\hspace*{\fill}\mbox{\textbf{(#1)}}}
+
+% Spacious exercise solution card macro
 % #1: Exercise label (e.g., Ex. 1-1)
 % #2: Matchup (e.g., M.~Marco -- Salter)
 % #3: Context metadata (e.g., Czernowitz 1929 \textbullet\ Anastasia's mate)
-% #4: Solution moves, notes, and point badge
-\newcommand{\exsol}[4]{%
-  \needspace{3.5\baselineskip}%
-  \item[\textbf{#1}] \textbf{#2}\\
-  {\footnotesize\textit{#3}}\\
+% #4: Solution moves, notes, variations, and point badge
+\newcommand{\solutioncard}[4]{%
+  \begin{minipage}{\linewidth}
+  \raggedright
+  \noindent{\large\bfseries #1}\quad\textbf{#2}\par
+  \vspace{2pt}
+  \noindent{\small\textit{#3}}\par
+  \vspace{4pt}
   #4\par
+  \end{minipage}
+  \vspace{0.55cm}\par
 }
+
+% Legacy alias for compatibility
+\newcommand{\exsol}[4]{\solutioncard{#1}{#2}{#3}{#4}}
 
 \endinput
