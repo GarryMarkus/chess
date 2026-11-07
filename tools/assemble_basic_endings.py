@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """
 assemble_basic_endings.py - Assemble complete Basic Endings For Beginners booklets (color & grayscale).
-Ensures zero-waste layout discipline, zero underfull/overfull boxes, and perfect page fill across 176 ending positions.
+Ensures zero-waste layout discipline, zero underfull/overfull boxes, no repeated headings,
+no horizontal dividers, properly indented sidelines, and publication-grade cover page.
 """
 
 import os
@@ -70,26 +71,19 @@ def clean_commentary_voice(text: str) -> str:
     return res
 
 
-def format_latex_prose(raw_text: str) -> str:
-    raw = re.sub(r'<<<PAGE_\d+>>>|Basic Ending|\b\d+\b(?=\s*\n)', '', raw_text)
+def format_moves_and_evals(raw: str) -> str:
     raw = clean_commentary_voice(raw)
-
-    # Clean PUA symbols
     for pua_char, rep in PUA_MAP.items():
         raw = raw.replace(pua_char, f" {rep} ")
     raw = re.sub(r'[\ue000-\uf8ff]', '', raw)
-
-    # Escape TeX characters
     raw = raw.replace('#', r'\#')
     raw = raw.replace('%', r'\%')
     raw = raw.replace('&', r'\&')
     raw = raw.replace('_', r'\_')
 
-    # Convert evaluation symbols cleanly
     for ev, macro in EVAL_MAP.items():
         raw = raw.replace(ev, f" {macro} ")
 
-    # Bold moves cleanly using lookahead
     move_re = re.compile(r'\b(?:\d+\s*\.{1,3}\s*)?[KQRBN]?[a-h]?[1-8]?x?[a-h][1-8](?:=[QRBN])?[\+!\?\\#]*(?=\s|[,\.;:\]\)]|$)')
 
     def repl_bold(m):
@@ -98,35 +92,73 @@ def format_latex_prose(raw_text: str) -> str:
         return r'\textbf{' + m_str + r'}'
 
     formatted = move_re.sub(repl_bold, raw)
-
+    formatted = re.sub(r'"([^"]*)"', r"``\1''", formatted)
     lines = [l.strip() for l in formatted.split('\n') if l.strip()]
-    text = ' '.join(lines)
-    text = re.sub(r'"([^"]*)"', r"``\1''", text)
-    return text
+    return ' '.join(lines)
 
 
-def build_position_block(diag_id: int, data: dict, img_dir: str) -> str:
-    title = data['title']
-    topic = data.get('topic', '').strip()
+def format_latex_with_sidelines(raw_text: str) -> str:
+    """Format prose text and set off side lines with hanging indentation."""
+    raw = re.sub(r'<<<PAGE_\d+>>>|Basic Ending|\b\d+\b(?=\s*\n)', '', raw_text)
+
+    placeholders = []
+
+    def save_bracket(m):
+        idx = len(placeholders)
+        content = m.group(1).strip()
+        placeholders.append(('bracket', content))
+        return f" XZYSIDELINEXZY{idx}XZYENDXZY "
+
+    raw_sub = re.sub(r'\[([^\]]+)\]', save_bracket, raw)
+
+    def check_paren(m):
+        content = m.group(1).strip()
+        if re.match(r'^\s*\d+\.{1,3}\s*[KQRBN]?[a-h]', content):
+            idx = len(placeholders)
+            placeholders.append(('paren', content))
+            return f" XZYSIDELINEXZY{idx}XZYENDXZY "
+        return m.group(0)
+
+    raw_sub = re.sub(r'\(([^\)]+)\)', check_paren, raw_sub)
+
+    main_formatted = format_moves_and_evals(raw_sub)
+
+    for idx, (kind, content) in enumerate(placeholders):
+        formatted_content = format_moves_and_evals(content)
+        sideline_tex = f"\n\\sideline{{{formatted_content}}}\n\\noindent "
+        main_formatted = main_formatted.replace(f"XZYSIDELINEXZY{idx}XZYENDXZY", sideline_tex)
+
+    return main_formatted
+
+
+def estimate_height(pid: int, d: dict) -> float:
+    """Estimate physical height in centimeters on an A4 page."""
+    raw = d['raw_text']
+    sq = len(re.findall(r'\[([^\]]+)\]', raw))
+    text_chars = len(raw)
+    lines = (text_chars / 50) + (sq * 2.2)
+    text_height = max(1.5, lines * 0.42)
+    diag_height = 7.0
+    return max(diag_height, text_height) + 0.4
+
+
+def build_position_block(diag_id: int, data: dict, header_tex: str, img_dir: str) -> str:
     to_move = data.get('to_move', 'White')
     to_move_symbol = r"\(\square\)" if to_move == "White" else r"\(\blacksquare\)"
 
-    formatted_text = format_latex_prose(data['raw_text'])
+    formatted_text = format_latex_with_sidelines(data['raw_text'])
 
     text_len = len(formatted_text)
-    if text_len > 1200:
+    if text_len > 1400:
         size_cmd = r"\scriptsize"
-    elif text_len > 700:
+    elif text_len > 800:
         size_cmd = r"\footnotesize"
     else:
         size_cmd = r"\small"
 
-    if topic:
-        header_text = rf"\textbf{{{title}}}\\[0.02cm]" + "\n" + rf"  {{\scriptsize {topic}}}\\[0.08cm]"
-    else:
-        header_text = rf"\textbf{{{title}}}\\[0.08cm]"
+    header_block = f"{header_tex}\n" if header_tex else ""
 
-    block = rf"""\noindent
+    block = rf"""\noindent\begin{{minipage}}{{\linewidth}}
 \begin{{minipage}}[t]{{0.44\textwidth}}
   \vspace{{0pt}}
   \centering
@@ -142,10 +174,10 @@ def build_position_block(diag_id: int, data: dict, img_dir: str) -> str:
 \begin{{minipage}}[t]{{0.53\textwidth}}
   \vspace{{0pt}}
   \raggedright
-  {header_text}
-  {{{size_cmd}
+  {header_block}{{{size_cmd}
   {formatted_text}
   }}
+\end{{minipage}}
 \end{{minipage}}"""
     return block
 
@@ -154,7 +186,7 @@ def generate_booklet(img_dir: str) -> str:
     with open(DIAG_FILE, "r", encoding="utf-8") as f:
         diags = json.load(f)
 
-    doc_parts = [r"""\documentclass[12pt,twoside]{article}
+    preamble = r"""\documentclass[12pt,twoside]{article}
 \usepackage[a4paper, margin=2.0cm]{geometry}
 \usepackage{fontspec}
 \usepackage{microtype}
@@ -164,9 +196,11 @@ def generate_booklet(img_dir: str) -> str:
 \usepackage{tabularx}
 \usepackage{array}
 \usepackage{graphicx}
+\usepackage{needspace}
 \usepackage{chess_macros}
 
 \raggedright
+\raggedbottom
 \pagestyle{plain}
 \renewcommand{\headrulewidth}{0pt}
 \renewcommand{\footrulewidth}{0pt}
@@ -179,12 +213,10 @@ def generate_booklet(img_dir: str) -> str:
 
 \begin{titlepage}
     \centering
-    \vspace*{7cm}
+    \vspace*{7.5cm}
     {\Huge \textbf{Basic Endings For Beginners}\par}
     \vspace{1.5cm}
-    {\Large A Comprehensive Guide to Essential Chess Endgames\par}
-    \vspace{1.0cm}
-    {\large ChessBase Curriculum Series\par}
+    {\Large GarryMarkus\par}
     \vfill
 \end{titlepage}
 
@@ -195,7 +227,9 @@ def generate_booklet(img_dir: str) -> str:
 
 \pagenumbering{arabic}
 \setcounter{page}{1}
-"""]
+"""
+    doc_parts = [preamble]
+    PAGE_LIMIT = 24.6
 
     for cat_name, start_id, end_id in MODULE_RANGES:
         doc_parts.append(f"% =========================================================================")
@@ -207,22 +241,21 @@ def generate_booklet(img_dir: str) -> str:
 
         pos_ids = list(range(start_id, end_id + 1))
         idx = 0
+        is_first_page_of_cat = True
+
         while idx < len(pos_ids):
-            pid1 = pos_ids[idx]
-            d1 = diags[str(pid1)]
+            pid = pos_ids[idx]
+            d = diags[str(pid)]
 
-            # Special case for Position 118: master-level analysis spanning two full pages
-            if pid1 == 118:
-                raw = d1['raw_text']
+            # Position 118 special case: master-level analysis spanning two full pages
+            if pid == 118:
+                raw = d['raw_text']
                 parts = raw.split('<<<PAGE_61>>>')
-                p1_text = format_latex_prose(parts[0])
-                p2_text = format_latex_prose(parts[1])
+                p1_text = format_latex_with_sidelines(parts[0])
+                p2_text = format_latex_with_sidelines(parts[1])
+                topic = d.get('topic', '').strip()
 
-                title = d1['title']
-                topic = d1.get('topic', '').strip()
-
-                # Page 1: Diagram at top, Part 1 full-width below
-                doc_parts.append(f"\\addcontentsline{{toc}}{{subsection}}{{Position 118: {title}}}")
+                doc_parts.append(f"\\addcontentsline{{toc}}{{subsection}}{{Position 118: {topic}}}")
                 p1_block = rf"""\begin{{center}}
   \begin{{minipage}}{{0.55\linewidth}}
     \makebox[\linewidth][r]{{\(\square\)}}\par
@@ -233,58 +266,83 @@ def generate_booklet(img_dir: str) -> str:
   \textbf{{Position 118}}
 \end{{center}}
 \vspace{{0.15cm}}
-\noindent\textbf{{{title}}}\\[0.02cm]
-{{\scriptsize {topic}}}\\[0.06cm]
+\noindent\textbf{{{topic}}}\\[0.06cm]
 {{\small
 {p1_text}
 }}"""
                 doc_parts.append(p1_block)
-                doc_parts.append(r"\vfill")
                 doc_parts.append(r"\clearpage")
 
-                # Page 2: Continuation section
                 doc_parts.append(f"\\addcontentsline{{toc}}{{subsubsection}}{{Position 118 (continued)}}")
-                p2_block = rf"""\noindent{{\large\bfseries Position 118: {title} (continued)}}\par
+                p2_block = rf"""\noindent{{\large\bfseries Position 118: {topic} (continued)}}\par
 \vspace{{0.3cm}}
 {{\small
 {p2_text}
 }}"""
                 doc_parts.append(p2_block)
-                doc_parts.append(r"\vfill")
                 doc_parts.append(r"\clearpage")
                 idx += 1
+                is_first_page_of_cat = False
                 continue
 
-            len1 = len(d1['raw_text'])
-            if len1 > 850 or idx + 1 >= len(pos_ids):
-                # Single position on page
-                doc_parts.append(f"\\addcontentsline{{toc}}{{subsection}}{{Position {pid1}: {d1['title']}}}")
-                doc_parts.append(build_position_block(pid1, d1, img_dir))
-                doc_parts.append(r"\vfill")
-                doc_parts.append(r"\clearpage")
-                idx += 1
-            else:
-                pid2 = pos_ids[idx + 1]
-                d2 = diags[str(pid2)]
-                len2 = len(d2['raw_text'])
+            # Dynamic packing with lookahead for 1, 2, or 3 positions
+            limit = PAGE_LIMIT - (1.6 if is_first_page_of_cat else 0.0)
 
-                if len1 + len2 > 1400:
-                    doc_parts.append(f"\\addcontentsline{{toc}}{{subsection}}{{Position {pid1}: {d1['title']}}}")
-                    doc_parts.append(build_position_block(pid1, d1, img_dir))
-                    doc_parts.append(r"\vfill")
-                    doc_parts.append(r"\clearpage")
-                    idx += 1
+            h1 = estimate_height(pid, d)
+            take = 1
+            if idx + 1 < len(pos_ids) and pos_ids[idx + 1] != 118:
+                h2 = estimate_height(pos_ids[idx + 1], diags[str(pos_ids[idx + 1])])
+                if h1 + h2 <= limit:
+                    take = 2
+                    if idx + 2 < len(pos_ids) and pos_ids[idx + 2] != 118:
+                        h3 = estimate_height(pos_ids[idx + 2], diags[str(pos_ids[idx + 2])])
+                        if h1 + h2 + h3 <= limit:
+                            take = 3
+
+            # Build the blocks for this page
+            page_pids = pos_ids[idx:idx + take]
+            page_blocks = []
+            prev_key = ""
+
+            for p in page_pids:
+                p_data = diags[str(p)]
+                title = p_data.get('title', '').strip()
+                topic = p_data.get('topic', '').strip()
+
+                is_generic_title = (
+                    title.lower() == cat_name.lower() or
+                    title.lower().startswith('position') or
+                    title.lower() in ['pawn endgames', 'knight endgames', 'bishop endgames', 'rook endgames', 'queen endgames']
+                )
+
+                if is_generic_title:
+                    headline = topic
+                elif topic:
+                    headline = topic
                 else:
-                    doc_parts.append(f"\\addcontentsline{{toc}}{{subsection}}{{Position {pid1}: {d1['title']}}}")
-                    doc_parts.append(build_position_block(pid1, d1, img_dir))
-                    doc_parts.append(r"\vfill")
-                    doc_parts.append(r"\noindent\rule{\linewidth}{0.3pt}")
-                    doc_parts.append(r"\vfill")
-                    doc_parts.append(f"\\addcontentsline{{toc}}{{subsection}}{{Position {pid2}: {d2['title']}}}")
-                    doc_parts.append(build_position_block(pid2, d2, img_dir))
-                    doc_parts.append(r"\vfill")
-                    doc_parts.append(r"\clearpage")
-                    idx += 2
+                    headline = title
+
+                toc_entry = headline if headline else f"Position {p}"
+                doc_parts.append(f"\\addcontentsline{{toc}}{{subsection}}{{Position {p}: {toc_entry}}}")
+
+                # Check if heading repeated together on this page
+                if headline and headline.lower() == prev_key.lower():
+                    hdr_tex = ""
+                elif headline:
+                    clean_h = headline.replace('#', r'\#').replace('%', r'\%').replace('&', r'\&').replace('_', r'\_')
+                    hdr_tex = rf"\textbf{{{clean_h}}}\\[0.08cm]"
+                    prev_key = headline
+                else:
+                    hdr_tex = ""
+
+                blk = build_position_block(p, p_data, hdr_tex, img_dir)
+                page_blocks.append(blk)
+
+            doc_parts.append("\n\\vspace{0.45cm plus 0.1cm minus 0.05cm}\\par\n".join(page_blocks))
+            doc_parts.append(r"\clearpage")
+
+            idx += take
+            is_first_page_of_cat = False
 
     doc_parts.append(r"\end{document}")
     return "\n\n".join(doc_parts)
