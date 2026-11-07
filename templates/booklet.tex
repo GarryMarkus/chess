@@ -18,9 +18,9 @@
 % pages to fill naturally without huge gaps at the bottom.
 \flushbottom
 
-\newcommand{\theorydiagramscale}{0.86\linewidth}
-\newcommand{\theorythreedscale}{0.70\linewidth}
-\renewcommand{\diagramscale}{0.82\linewidth}
+\providecommand{\theorydiagramscale}{0.86\linewidth}
+\providecommand{\theorythreedscale}{0.70\linewidth}
+\providecommand{\diagramscale}{0.82\linewidth}
 
 % Generous column separation for 2-column solution sections
 \setlength{\columnsep}{1.2cm}
@@ -46,7 +46,7 @@
 \begin{titlepage}
     \centering
     \vspace*{8cm}
-    {\Huge \textbf{{{TOPIC}}}\par}
+    {\Huge \textbf{{{CHAPTER_TITLE}}}\par}
     \vspace{1.5cm}
     {\Large Garry Markus\par}
     \vfill
@@ -60,7 +60,7 @@
 \pagenumbering{arabic}
 \setcounter{page}{1}
 
-{{CONTENT}}
+{{THEORY_CONTENT}}
 
 \clearpage
 \section*{Exercises}
@@ -69,21 +69,19 @@
 {{EXERCISES}}
 
 \clearpage
-\section*{Solutions}
-\addcontentsline{toc}{section}{Solutions}
 
 {{SOLUTIONS}}
 
-\vspace{0.4cm}
+\vspace{1.1cm}
 \noindent{\Large\bfseries Scoring}\hfill{\normalsize\itshape (Maximum score: {{MAX_POINTS}} points)}
 
-\vspace{0.25cm}
+\vspace{0.45cm}
 {\centering
-\renewcommand{\arraystretch}{1.4}
+\renewcommand{\arraystretch}{1.55}
 {{SCORING_TABLE}}\par
 }
 
-\vspace{0.4cm}
+\vspace{0.65cm}
 {\centering
 \small\itshape {{SCORING_ADVICE}}\par
 }
