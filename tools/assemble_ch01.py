@@ -31,6 +31,7 @@ def build_ch01_tex(is_grayscale: bool = False) -> str:
 \newcommand{{\theorydiagramscale}}{{0.86\linewidth}}
 \newcommand{{\theorythreedscale}}{{0.70\linewidth}}
 \renewcommand{{\diagramscale}}{{0.82\linewidth}}
+\setlength{{\columnsep}}{{1.2cm}}
 
 \begin{{document}}
 
@@ -557,18 +558,18 @@ Another example, from modern times.
 % =========================================================================
 \section*{{Solutions}}
 \addcontentsline{{toc}}{{section}}{{Solutions}}
-\addcontentsline{{toc}}{{subsection}}{{Exercises 1-1 to 1-8}}
+\addcontentsline{{toc}}{{subsection}}{{Exercises 1-1 to 1-9}}
 
-\vspace{{0.15cm}}
+\vspace{{0.25cm}}
 \begin{{multicols}}{{2}}
 \raggedright
 
 \solutioncard{{Ex. 1-1}}{{M.~Marco -- Salter}}{{Czernowitz 1929 \textbullet\ Anastasia's mate}}{{%
   \textbf{{1.~Ne7+!}}\par
-  \vspace{{2pt}}
+  \vspace{{3.5pt}}
   \hangindent=1.2em\hangafter=1
   {{\small\textit{{Try:}} 1.~Qxh7+? Kxh7 2.~Rh1+ Kg6! 3.~Ne7+ Kf6 4.~Nd5+\evaleq}}\par
-  \vspace{{2pt}}
+  \vspace{{3.5pt}}
   \textbf{{1...Kh8 2.~Qxh7+!! Kxh7 3.~Rh1\#}}\ptbadge{{1 point}}%
 }}
 
@@ -582,26 +583,26 @@ Another example, from modern times.
 
 \solutioncard{{Ex. 1-4}}{{K.~Ojanen -- M.~Peretz}}{{Siegen Olympiad 1970 \textbullet\ The Arabian mate}}{{%
   \textbf{{1.~Qxf8+!!}}\par
-  \vspace{{2pt}}
+  \vspace{{3.5pt}}
   \hangindent=1.2em\hangafter=1
   {{\small Black resigned, in view of 1...Kxf8 2.~Re8+ Kg7 3.~Rg8\#.}}\ptbadge{{1 point}}%
 }}
 
-\columnbreak
-
 \solutioncard{{Ex. 1-5}}{{M.~Shereshevsky -- V.~Kupreichik}}{{Minsk 1976 \textbullet\ The queen + bishop battery}}{{%
   \textbf{{1...Nh3+!}}\par
-  \vspace{{2pt}}
+  \vspace{{3.5pt}}
   \hangindent=1.2em\hangafter=1
   {{\small And White resigned, on account of: 2.~Qxh3 (or 2.~gxh3 Qxh2\#) 2...Bxh3\evalbb}}\ptbadge{{1 point}}%
 }}
 
+\columnbreak
+
 \solutioncard{{Ex. 1-6}}{{M.~Gurevich -- N.~Short}}{{Rotterdam 1990 \textbullet\ Mate along open lines}}{{%
   \textbf{{1.~Qxh6+! gxh6}}\par
-  \vspace{{2pt}}
+  \vspace{{3.5pt}}
   \hangindent=1.2em\hangafter=1
   {{\small(1...Kg8 2.~Qxg7\#)}}\par
-  \vspace{{2pt}}
+  \vspace{{3.5pt}}
   \textbf{{2.~Rhxh6\#}}\ptbadge{{1 point}}%
 }}
 
@@ -611,16 +612,28 @@ Another example, from modern times.
 
 \solutioncard{{Ex. 1-8}}{{E.~Lobron -- S.~Bouaziz}}{{Hanover 1983 \textbullet\ Mate along open lines}}{{%
   \textbf{{1.~Qxh6+!}}\par
-  \vspace{{2pt}}
+  \vspace{{3.5pt}}
   \hangindent=1.2em\hangafter=1
   {{\small(1.~Rxh6+?! is not so good, due to 1...Kg8)}}\par
-  \vspace{{2pt}}
+  \vspace{{3.5pt}}
   \textbf{{1...Bxh6}}\par
-  \vspace{{2pt}}
+  \vspace{{3.5pt}}
   \hangindent=1.2em\hangafter=1
   {{\small(or 1...Kg8 2.~Rxg7\#)}}\par
-  \vspace{{2pt}}
+  \vspace{{3.5pt}}
   \textbf{{2.~Rxh6\#}}\ptbadge{{1 point}}%
+}}
+
+\solutioncard{{Ex. 1-9}}{{J.~Loewenthal -- A.~Anderssen}}{{London 1851 \textbullet\ The Arabian mate}}{{%
+  \textbf{{1.~Ng6+! hxg6?}}\par
+  \vspace{{3.5pt}}
+  \hangindent=1.2em\hangafter=1
+  {{\small(1...Kg7 is better, but after 2.~Nxf8+ Kxf8 3.~Nxh7+ White is also winning)}}\par
+  \vspace{{3.5pt}}
+  \textbf{{2.~Rh1+}}\par
+  \vspace{{3.5pt}}
+  \hangindent=1.2em\hangafter=1
+  {{\small And Black resigned, in view of 2...Kg7 3.~Rh7\#.}}\ptbadge{{1 point}}%
 }}
 
 \end{{multicols}}
@@ -628,42 +641,30 @@ Another example, from modern times.
 \clearpage
 
 % =========================================================================
-% Solutions Page 2: Exercises 1-9 to 1-12 & Scoring Rubric
+% Solutions Page 2: Exercises 1-10 to 1-12 & Scoring Rubric
 % =========================================================================
 \section*{{Solutions (continued)}}
-\addcontentsline{{toc}}{{subsection}}{{Exercises 1-9 to 1-12 \& Scoring Rubric}}
+\addcontentsline{{toc}}{{subsection}}{{Exercises 1-10 to 1-12 \& Scoring Rubric}}
 
-\vspace{{0.15cm}}
+\vspace{{0.25cm}}
 \begin{{multicols}}{{2}}
 \raggedright
 
-\solutioncard{{Ex. 1-9}}{{J.~Loewenthal -- A.~Anderssen}}{{London 1851 \textbullet\ The Arabian mate}}{{%
-  \textbf{{1.~Ng6+! hxg6?}}\par
-  \vspace{{2pt}}
-  \hangindent=1.2em\hangafter=1
-  {{\small(1...Kg7 is better, but after 2.~Nxf8+ Kxf8 3.~Nxh7+ White is also winning)}}\par
-  \vspace{{2pt}}
-  \textbf{{2.~Rh1+}}\par
-  \vspace{{2pt}}
-  \hangindent=1.2em\hangafter=1
-  {{\small And Black resigned, in view of 2...Kg7 3.~Rh7\#.}}\ptbadge{{1 point}}%
-}}
-
 \solutioncard{{Ex. 1-10}}{{N.N. -- P.~Morphy}}{{New Orleans 1857 \textbullet\ Anastasia's mate}}{{%
   {{\small A difficult one which contains various mating motifs.}}\par
-  \vspace{{3pt}}
+  \vspace{{4pt}}
   \textbf{{1...Ng3!!}} \ptbadge{{1 point}}\par
-  \vspace{{2pt}}
+  \vspace{{3.5pt}}
   \textbf{{2.~Qxd4}}\par
-  \vspace{{1pt}}
+  \vspace{{2.5pt}}
   \hangindent=1.2em\hangafter=1
   {{\small(if 2.~Qxh7, then 2...Nde2\#)}}\par
-  \vspace{{3pt}}
+  \vspace{{4.5pt}}
   \textbf{{2...Ne2+ 3.~Kh1 Qxh2+!!}}\par
-  \vspace{{1pt}}
+  \vspace{{2.5pt}}
   \hangindent=1.2em\hangafter=1
   {{\small This is stronger than taking the queen. If you chose 3...Nxd4, you only get 1 point.}}\par
-  \vspace{{3pt}}
+  \vspace{{4.5pt}}
   \textbf{{4.~Kxh2 Rh8+ 5.~Bh6 Rxh6+ 6.~Qh4 Rxh4\#}}\ptbadge{{2 points}}%
 }}
 
@@ -671,13 +672,13 @@ Another example, from modern times.
 
 \solutioncard{{Ex. 1-11}}{{Gnauk -- Böm}}{{Prague 1977 \textbullet\ The queen + bishop battery}}{{%
   \textbf{{1.~Nxd5! exd5 2.~Rxe7\evalww}}\ptbadge{{2 points}}\par
-  \vspace{{3pt}}
+  \vspace{{4pt}}
   \hangindent=1.2em\hangafter=1
   {{\small White has eliminated the most important defensive piece and Black has no good defence against the threat of Qh7\#.}}\par
-  \vspace{{2pt}}
+  \vspace{{3.5pt}}
   \hangindent=1.2em\hangafter=1
   {{\small After 2...f5 White can simply take the bishop on d7 with a winning position.}}\par
-  \vspace{{3pt}}
+  \vspace{{4.5pt}}
   \textbf{{1-0}}%
 }}
 
@@ -687,12 +688,12 @@ Another example, from modern times.
 
 \end{{multicols}}
 
-\vspace{{0.4cm}}
+\vspace{{1.1cm}}
 \noindent{{\Large\bfseries Scoring}}\hfill{{\normalsize\itshape (Maximum score: 16 points)}}
 
-\vspace{{0.25cm}}
+\vspace{{0.45cm}}
 {{\centering
-\renewcommand{{\arraystretch}}{{1.4}}
+\renewcommand{{\arraystretch}}{{1.55}}
 \begin{{tabularx}}{{0.96\linewidth}}{{>{{\raggedright\arraybackslash}}m{{4.2cm}} >{{\centering\arraybackslash}}m{{3.2cm}} >{{\raggedright\arraybackslash}}X}}
 \toprule
 \textbf{{Score}} & \textbf{{Classification}} & \textbf{{Guidance}} \\
@@ -706,7 +707,7 @@ Another example, from modern times.
 \end{{tabularx}}\par
 }}
 
-\vspace{{0.4cm}}
+\vspace{{0.65cm}}
 {{\centering
 \small\itshape If you scored less than 9 points, we recommend that you read the chapter again and repeat the exercises which you got wrong.\par
 }}
