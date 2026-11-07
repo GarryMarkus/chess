@@ -55,6 +55,7 @@ yusupov_text.txt
 
 # Large uncompressed color diagrams and color PDFs (>100MB; use diagrams_grayscale and *_grayscale.pdf)
 chapters/**/build/diagrams/
+chapters/**/build/source_images/
 **/*.pdf
 !**/*_grayscale.pdf
 
