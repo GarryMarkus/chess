@@ -3,6 +3,10 @@
 \usepackage{fontspec}
 \usepackage{microtype}
 \usepackage{fancyhdr}
+\usepackage{tocloft}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
 \usepackage{chess_macros}
 
 \raggedright
@@ -12,12 +16,15 @@
 
 \flushbottom
 
+\providecommand{\diagramscale}{0.82\linewidth}
+\setlength{\columnsep}{1.2cm}
+
 \begin{document}
 
 \begin{titlepage}
     \centering
     \vspace*{8cm}
-    {\Huge \textbf{{{TOPIC}}}\par}
+    {\Huge \textbf{{{CHAPTER_TITLE}}}\par}
     \vspace{1.5cm}
     {\Large Garry Markus\par}
     \vfill
@@ -34,8 +41,6 @@
 \clearpage
 \section*{Solutions}
 
-\begin{description}[leftmargin=1.5em, labelindent=0pt, itemindent=-1.5em]
 {{SOLUTIONS}}
-\end{description}
 
 \end{document}
