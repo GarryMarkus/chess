@@ -29,6 +29,16 @@
 \newcommand{\evalslw}{\(\pm\)}
 \newcommand{\evalslb}{\(\mp\)}
 
+% Sideline formatting for indented alternate chess variations
+\newcommand{\sideline}[1]{%
+  \par\vspace{2.5pt}%
+  \begingroup
+  \leftskip=1.2em\hangindent=1.0em\hangafter=1\small
+  [\,#1\,]\par
+  \endgroup
+  \vspace{2.5pt}%
+}
+
 % Formatting parameters (stretch and shrink for flushbottom)
 \setlength{\parskip}{0.3cm plus 0.2cm minus 0.1cm}
 \setlength{\parindent}{0pt}

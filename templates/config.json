@@ -39,6 +39,10 @@
     "min_fill_ratio": 0.58,
     "max_vertical_gap_pt": 45.0,
     "max_badness": 10000,
-    "solutions_budget_pages": 2
+    "solutions_budget_pages": 2,
+    "sideline_indent": "1.2em",
+    "sideline_hanging_indent": "1.0em",
+    "horizontal_dividers": false,
+    "cover_author": "GarryMarkus"
   }
 }

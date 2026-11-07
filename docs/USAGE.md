@@ -24,7 +24,7 @@ Extra requirements: [e.g., include Move-by-Move Q&A, coach notes, verify against
 4. **Move-Level Fidelity (Rule A)**: Verify that every move, candidate line, or refutation discussed in commentary is an interactive PGN move (`add_variation()`), not static text inside `{ ... }`. Plain prose references to squares or pieces are permitted, but naked move tokens are strictly forbidden. Never use regex to strip move numbers to evade linters.
 5. **Self-Contained Pedagogy (Rule C)**: The PGN contains all necessary theory and practice: intro before move 1, pedagogical explanations on key moves, takeaway at the end, and exercises with the task statement placed in the root comment before solution moves.
 6. **Visual Annotations (Rule D)**: Standardized arrows (`[%cal ...]`) and highlights (`[%csl ...]`) follow the Green (played/plan), Red (threat/weakness), Yellow (supporting/alternative), Blue (extra) color convention (1–4 per position).
-7. **Authorship & Persona Elimination (Rule E)**: Ensure "Garry Markus" is prominently displayed on the cover page; zero external book titles, zero external author names in headers, tags, or comments; if the author was a player in an illustrative game, replace their name with `"White"` or `"Black"`; objective third-person analytical voice throughout.
+7. **Authorship & Persona Elimination (Rule E)**: Ensure "GarryMarkus" is prominently displayed on the cover page immediately beneath the booklet title, with no extraneous subtitles, series names, or metadata; zero external book titles, zero external author names in headers, tags, or comments; if the author was a player in an illustrative game, replace their name with `"White"` or `"Black"`; objective third-person analytical voice throughout.
 8. **Technical PGN Quality (Rule F & G)**: All moves legal SAN, properly nested variations, no `}` inside comments, clean UTF-8. One PGN per module, edited in place with matching module name.
 9. **Layout & Compilation (For Booklets)**: Run `python tools/build_chapter.py --course <course_id> --chapter <num> --all` to execute PGN AST validation, dual-pass XeLaTeX compilation, and layout verification via `tools/check_layout.py` (`fill_ratio >= 0.58` on theory pages). Exactly zero half-empty pages. Follow the mathematically budgeted page structure: 2 diagrams per theory page (scaled with `\theorydiagramscale`), 3 diagrams per theory page when needed (scaled with `\theorythreedscale`), 6 exercises per page across 2 full pages (scaled with `\diagramscale`), and a balanced 2-page solutions + scoring rubric section flush on the final two pages.
 10. **Automated Validation**: Run `python docs/validate_pgn.py <path_to_pgn>` to verify zero linter errors before completion.
@@ -32,9 +32,17 @@ Extra requirements: [e.g., include Move-by-Move Q&A, coach notes, verify against
 12. **Granular Table of Contents & Clean Headings**: Do NOT include a redundant inline `Contents:` line beneath chapter headings. The Table of Contents page serves as the comprehensive architectural overview, detailing sections, subsections, and every illustrative game/diagram (Diagram X-X: Player matchup, year) with exact page numbers.
 13. **Solutions & Scoring Standards**: Format exercise solutions across a balanced 2-page budget with generous column separation (`\setlength{\columnsep}{1.2cm}`). Page 1 holds Exercises 1-1 to 1-9 (5 left, 4 right) with `\solutioncard` padding (`\vspace{0.95cm}`) to fully budget the page (~84% vertical fill) and eliminate half-empty bottom gaps. Page 2 holds Exercises 1-10 to 1-12, followed by a `\vspace{1.1cm}` transition to the `booktabs` + `tabularx` Scoring rubric (`\arraystretch=1.55`) and centered advice note. Uses hanging indented sub-variations (`\hangindent=1.2em`), bullet-separated metadata (`City Year \textbullet\ Motif`), and flush-right unbreakable point badges (`\ptbadge{...}`).
 
+14. **Heading Deduplication, Divider Prohibition & Sideline Indentation**:
+    - **No Horizontal Dividers**: Never use horizontal divider rules (`\rule`, `\hrule`) between content blocks or exercises; manage visual flow strictly via vertical elastic whitespace.
+    - **Indented Sidelines**: Set off all side lines, alternate branches, and sub-variations with hanging indentation using `\sideline{...}` (`\leftskip=1.2em\hangindent=1.0em\hangafter=1\small [\,...\,]`) so they never blend into the mainline prose.
+    - **Heading Deduplication**: Never repeat identical topic/theme headings on consecutive diagrams that appear together under the same section.
+
 ---
 
 ### Change Log
+- 2026-11-07: Standardized cover page GarryMarkus format, banned horizontal dividers, enforced indented sidelines (\sideline), and eliminated repeated consecutive headings
+
+
 - 2026-11-07: Synchronized global templates, builder archetypes, and configuration parameters with approved Chapter 01 benchmark
 - 2026-11-07: Enforced strict architectural separation: chapters/ contains zero PGNs; My Courses PGN Database/ contains exclusively PGNs
 - 2026-11-07: Standardized Solutions page with `\exsol` macro and publication-grade `booktabs` scoring table

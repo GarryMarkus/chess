@@ -57,6 +57,11 @@ Creating or updating a module follows this strict six-phase workflow (Steps A th
    - Ensure `fill_ratio >= 0.58` on all theory pages, zero overfull boxes, zero orphaned pages, and no vertical gaps exceeding 45pt under `\flushbottom`.
    - Adhere strictly to the Chapter 01 benchmark: 2 diagrams per page (`\theorydiagramscale = 0.86\linewidth`) or 3 diagrams per page (`\theorythreedscale = 0.70\linewidth`); exactly 6 exercises per page across 2 full pages (`\diagramscale = 0.82\linewidth`) in 3x2 grids with `\vspace{0.35cm}`; and a balanced 2-page solutions budget with `multicols{2}` (`\columnsep = 1.2cm`), `\solutioncard`, and publication-grade `booktabs` scoring table (`\arraystretch=1.55`).
    - Maintain 100% textbook source fidelity: purge all synthetic filler, external padding, and third-party Lichess puzzles.
+   - **Cover Page Standard**: The cover page contains exclusively the booklet/course title followed directly by GarryMarkus ({\Huge \textbf{Title}\par}\vspace{1.5cm}{\Large GarryMarkus\par}). Extraneous series lines, subtitles, or metadata must be omitted.
+   - **Prohibition of Horizontal Dividers**: Horizontal rules (\rule, \hrule) between content blocks or exercises are strictly prohibited. Visual separation must be achieved entirely through elastic whitespace (\vspace{0.45cm plus 0.1cm minus 0.05cm}\par).
+   - **Sideline Indentation**: All side lines, variations, and alternative lines must be set off with hanging indentation using \sideline{...} (\leftskip=1.2em\hangindent=1.0em\hangafter=1\small [\,...\,]) to guarantee immediate visual clarity and prevent run-in clutter with the main line.
+   - **Content Heading Deduplication**: Consecutive diagrams or exercises sharing the identical instructional topic/theme under the same section must omit repeated duplicate headings. Generic category titles matching the section name must never be displayed as redundant diagram headers.
+   - **Dynamic Page-Budgeting (Zero Half-Empty Pages)**: Pack 2 to 3 diagrams per page based on content height to maintain high page fill ratios (typically 75%--98%) and eliminate orphaned half-empty pages (<58%).
 
 ### Step D: Build or Update the Module PGN
 - Generate or edit the module's PGN files in place using the exact inventory from Step A so that nothing from the module PDF is missing from the PGN.
