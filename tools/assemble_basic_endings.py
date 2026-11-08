@@ -1,11 +1,15 @@
 #!/usr/bin/env python3
-"""
-assemble_basic_endings.py - Assemble complete Basic Endings For Beginners booklets (color & grayscale).
-Ensures:
-- Consistent font sizes throughout: all move explanations and commentary are \\small; all position headings are \\textbf{\\normalsize ...}.
-- Zero-waste layout discipline, zero underfull/overfull boxes, no repeated headings together, no horizontal dividers.
-- Properly indented sidelines (\\sideline) matching the move explanation font size.
-- Publication-grade cover page with booklet name followed strictly by GarryMarkus.
+r"""
+assemble_basic_endings.py - Assemble publication-grade Basic Endings For Beginners booklets (color & grayscale).
+
+Guarantees:
+- Table of Contents restricted strictly to major categories (\setcounter{tocdepth}{1}), fitting cleanly on Page i.
+- Clean two-tier heading hierarchy: Level 1 (\section*{N. Category}) and Level 2 (\textbf{\normalsize Position X: Descriptive Title}).
+- Zero bracketed tags, zero orphan margin letters/numbers, zero repeated headings, zero horizontal dividers.
+- Strict third-person instructional voice throughout.
+- Disciplined page budgeting: 2 positions per page (or 3 compact positions, or dedicated pages for tall endgames),
+  balanced with \vspace{\fill} to eliminate all half-empty page voids.
+- Identical output across color and grayscale editions.
 """
 
 import os
@@ -102,15 +106,28 @@ def format_moves_and_evals(raw: str) -> str:
 
 def format_latex_with_sidelines(raw_text: str) -> str:
     """Format prose text and set off side lines with hanging indentation."""
-    raw = re.sub(r'<<<PAGE_\d+>>>|Basic Ending|\b\d+\b(?=\s*\n)', '', raw_text)
+    # Strip page markers, title tags, and orphan coordinates
+    raw = re.sub(r'<<<PAGE_\d+>>>', '', raw_text)
+    raw = re.sub(r'\bBasic Ending\b', '', raw)
+    # Strip stray single coordinate letters/numbers on their own lines
+    raw = re.sub(r'(?m)^\s*[a-h1-8]\s*$', '', raw)
+    # Strip coordinate ladders
+    raw = re.sub(r'a\s*\n\s*b\s*\n\s*c\s*\n\s*d\s*\n\s*e\s*\n\s*f\s*\n\s*g\s*\n\s*h\s*\n\s*8\s*\n\s*7\s*\n\s*6\s*\n\s*5\s*\n\s*4\s*\n\s*3\s*\n\s*2\s*\n\s*1', '', raw)
 
     placeholders = []
 
+    def is_chess_variation(content: str) -> bool:
+        return bool(re.search(r'\b(?:\d+\s*\.{1,3}\s*)?[KQRBN]?[a-h]?[1-8]?x?[a-h][1-8]', content))
+
     def save_bracket(m):
-        idx = len(placeholders)
         content = m.group(1).strip()
-        placeholders.append(('bracket', content))
-        return f" XZYSIDELINEXZY{idx}XZYENDXZY "
+        if is_chess_variation(content):
+            idx = len(placeholders)
+            placeholders.append(('bracket', content))
+            return f" XZYSIDELINEXZY{idx}XZYENDXZY "
+        else:
+            # Non-move bracket (e.g. tag): remove brackets and keep as natural text
+            return f" {content} "
 
     raw_sub = re.sub(r'\[([^\]]+)\]', save_bracket, raw)
 
@@ -134,64 +151,26 @@ def format_latex_with_sidelines(raw_text: str) -> str:
     return main_formatted
 
 
-def estimate_height(pid: int, d: dict) -> float:
-    """Estimate physical height in centimeters on an A4 page at consistent \\small font."""
+def estimate_pos_height(pid: int, d: dict, is_three_page: bool = False) -> float:
+    """Estimate physical height in cm on an A4 page."""
+    if pid in [118.1, 118.2]:
+        return 20.0
     raw = d['raw_text']
     sq = len(re.findall(r'\[([^\]]+)\]', raw))
-    text_chars = len(raw)
-    lines = (text_chars / 50) + (sq * 1.8)
-    text_height = max(1.5, lines * 0.42)
-    diag_height = 7.0
-    return max(diag_height, text_height) + 0.40
-
-
-def build_position_block(diag_id: int, data: dict, header_tex: str, img_dir: str) -> str:
-    to_move = data.get('to_move', 'White')
-    to_move_symbol = r"\(\square\)" if to_move == "White" else r"\(\blacksquare\)"
-
-    formatted_text = format_latex_with_sidelines(data['raw_text'])
-
-    header_block = f"{header_tex}\n" if header_tex else ""
-
-    # Strictly consistent font size: \small throughout for all move explanations and commentary
-    block = rf"""\noindent\begin{{minipage}}{{\linewidth}}
-\begin{{minipage}}[t]{{0.44\textwidth}}
-  \vspace{{0pt}}
-  \centering
-  \begin{{minipage}}{{\theorydiagramscale}}
-    \makebox[\linewidth][r]{{{to_move_symbol}}}\par
-    \vspace{{1pt}}
-    \includegraphics[width=\linewidth]{{{img_dir}/{diag_id}.png}}
-  \end{{minipage}}\\
-  \vspace{{1mm}}
-  \textbf{{\normalsize Position {diag_id}}}
-\end{{minipage}}
-\hfill
-\begin{{minipage}}[t]{{0.53\textwidth}}
-  \vspace{{0pt}}
-  \raggedright
-  {header_block}{{\small
-  {formatted_text}
-  }}
-\end{{minipage}}
-\end{{minipage}}"""
-    return block
+    chars = len(raw)
+    lines = (chars / 52.0) + (sq * 1.5)
+    text_h = max(2.0, lines * 0.40)
+    diag_h = 5.2 if is_three_page else 6.6
+    return max(diag_h, text_h) + 1.0
 
 
 def plan_category_pages(cat_name: str, pids: list, diags: dict) -> list:
     """
-    Optimally partition positions onto pages using dynamic programming
-    to ensure balanced page heights, zero orphans, and no half-empty pages.
+    Partition positions onto pages using dynamic programming
+    to ensure balanced page heights, zero orphans, and zero half-empty pages.
     """
     n = len(pids)
-    h = []
-    for pid in pids:
-        if pid == 118:
-            h.append(24.0)
-        else:
-            h.append(estimate_height(pid, diags[str(pid)]))
-
-    PAGE_MAX = 24.5
+    PAGE_MAX = 24.6
     memo = {}
 
     def solve(idx, is_first):
@@ -205,39 +184,82 @@ def plan_category_pages(cat_name: str, pids: list, diags: dict) -> list:
 
         if pids[idx] == 118:
             cost_rem, plan_rem = solve(idx + 1, False)
-            memo[state] = (cost_rem + 2, [[118.1], [118.2]] + plan_rem)
+            memo[state] = (cost_rem, [[118.1], [118.2]] + plan_rem)
             return memo[state]
 
         best_cost = float('inf')
         best_plan = None
 
-        cur_h = 0.0
         for take in range(1, 4):
             if idx + take > n:
                 break
             if 118 in pids[idx:idx+take] and take > 1:
                 break
 
-            cur_h += h[idx + take - 1]
+            sub_pids = pids[idx:idx+take]
+            is_three = (take == 3)
+            cur_h = sum(estimate_pos_height(p, diags[str(p)], is_three) for p in sub_pids)
+
             if cur_h > limit:
                 break
 
-            # Penalty function: strongly penalize underfilled pages (<16.5cm)
-            shortfall = max(0.0, 16.5 - cur_h)
-            page_penalty = (shortfall ** 2) * 20 + (10.0 if take > 1 else 15.0)
+            if take == 1:
+                if cur_h >= 14.5:
+                    page_cost = 0.5
+                else:
+                    page_cost = 100000.0  # strictly forbid orphan short positions
+            elif take == 2:
+                page_cost = 0.0
+                if cur_h < 15.0:
+                    page_cost += (15.0 - cur_h) * 1.5
+            elif take == 3:
+                page_cost = 0.4
 
             cost_rem, plan_rem = solve(idx + take, False)
-            total = page_penalty + cost_rem
+            total = page_cost + cost_rem
 
             if total < best_cost:
                 best_cost = total
-                best_plan = [pids[idx:idx+take]] + plan_rem
+                best_plan = [sub_pids] + plan_rem
 
         memo[state] = (best_cost, best_plan)
         return memo[state]
 
     _, plan = solve(0, True)
     return plan
+
+
+def build_position_block(diag_id: int, data: dict, img_dir: str, is_three_page: bool = False) -> str:
+    to_move = data.get('to_move', 'White')
+    to_move_symbol = r"\(\square\)" if to_move == "White" else r"\(\blacksquare\)"
+    title = data.get('title', f"Position {diag_id}").strip()
+    clean_title = title.replace('#', r'\#').replace('%', r'\%').replace('&', r'\&').replace('_', r'\_')
+
+    formatted_text = format_latex_with_sidelines(data['raw_text'])
+    scale_macro = r"\theorythreedscale" if is_three_page else r"\theorydiagramscale"
+
+    # Strictly uniform Level 2 header: \textbf{\normalsize Position X: Descriptive Title}
+    block = rf"""\noindent\begin{{minipage}}{{\linewidth}}
+  \textbf{{\normalsize Position {diag_id}: {clean_title}}}\par
+  \vspace{{0.12cm}}
+  \begin{{minipage}}[t]{{0.42\textwidth}}
+    \vspace{{0pt}}
+    \centering
+    \begin{{minipage}}{{{scale_macro}}}
+      \makebox[\linewidth][r]{{{to_move_symbol}}}\par
+      \vspace{{1pt}}
+      \includegraphics[width=\linewidth]{{{img_dir}/{diag_id}.png}}
+    \end{{minipage}}
+  \end{{minipage}}\hfill
+  \begin{{minipage}}[t]{{0.55\textwidth}}
+    \vspace{{0pt}}
+    \raggedright
+    {{\small
+    {formatted_text}
+    }}
+  \end{{minipage}}
+\end{{minipage}}"""
+    return block
 
 
 def generate_booklet(img_dir: str) -> str:
@@ -263,7 +285,12 @@ def generate_booklet(img_dir: str) -> str:
 \renewcommand{\headrulewidth}{0pt}
 \renewcommand{\footrulewidth}{0pt}
 
+% TOC formatting: strictly major categories only
+\setcounter{tocdepth}{1}
+\setlength{\cftbeforesecskip}{0.45cm}
+
 \renewcommand{\theorydiagramscale}{0.86\linewidth}
+\providecommand{\theorythreedscale}{0.72\linewidth}
 \renewcommand{\diagramscale}{0.82\linewidth}
 \setlength{\columnsep}{1.2cm}
 
@@ -288,12 +315,13 @@ def generate_booklet(img_dir: str) -> str:
 """
     doc_parts = [preamble]
 
-    for cat_name, start_id, end_id in MODULE_RANGES:
+    for cat_idx, (cat_name, start_id, end_id) in enumerate(MODULE_RANGES, 1):
+        numbered_cat = f"{cat_idx}. {cat_name}"
         doc_parts.append(f"% =========================================================================")
-        doc_parts.append(f"% Category: {cat_name}")
+        doc_parts.append(f"% Category: {numbered_cat}")
         doc_parts.append(f"% =========================================================================")
-        doc_parts.append(f"\\section*{{{cat_name}}}")
-        doc_parts.append(f"\\addcontentsline{{toc}}{{section}}{{{cat_name}}}")
+        doc_parts.append(f"\\section*{{{numbered_cat}}}")
+        doc_parts.append(f"\\addcontentsline{{toc}}{{section}}{{{numbered_cat}}}")
         doc_parts.append(r"\vspace{0.25cm}")
 
         pos_ids = list(range(start_id, end_id + 1))
@@ -305,23 +333,30 @@ def generate_booklet(img_dir: str) -> str:
                 raw = d118['raw_text']
                 parts = raw.split('<<<PAGE_61>>>')
                 p1_text = format_latex_with_sidelines(parts[0])
-                topic = d118.get('topic', '').strip()
+                topic = d118.get('title', 'What to Do If a Pawn on 7th Rank Has No Purpose?').strip()
+                clean_topic = topic.replace('#', r'\#').replace('%', r'\%').replace('&', r'\&').replace('_', r'\_')
 
-                doc_parts.append(f"\\addcontentsline{{toc}}{{subsection}}{{Position 118: {topic}}}")
-                p1_block = rf"""\begin{{center}}
-  \begin{{minipage}}{{0.55\linewidth}}
-    \makebox[\linewidth][r]{{\(\square\)}}\par
-    \vspace{{1pt}}
-    \includegraphics[width=\linewidth]{{{img_dir}/118.png}}
-  \end{{minipage}}\\
-  \vspace{{1mm}}
-  \textbf{{\normalsize Position 118}}
-\end{{center}}
-\vspace{{0.15cm}}
-\noindent\textbf{{\normalsize {topic}}}\\[0.08cm]
-{{\small
-{p1_text}
-}}"""
+                p1_block = rf"""\noindent\begin{{minipage}}{{\linewidth}}
+  \textbf{{\normalsize Position 118: {clean_topic} (Part 1)}}\par
+  \vspace{{0.12cm}}
+  \begin{{minipage}}[t]{{0.42\textwidth}}
+    \vspace{{0pt}}
+    \centering
+    \begin{{minipage}}{{\theorydiagramscale}}
+      \makebox[\linewidth][r]{{\(\square\)}}\par
+      \vspace{{1pt}}
+      \includegraphics[width=\linewidth]{{{img_dir}/118.png}}
+    \end{{minipage}}
+  \end{{minipage}}\hfill
+  \begin{{minipage}}[t]{{0.55\textwidth}}
+    \vspace{{0pt}}
+    \raggedright
+    {{\small
+    {p1_text}
+    }}
+  \end{{minipage}}
+\end{{minipage}}
+\vfill"""
                 doc_parts.append(p1_block)
                 doc_parts.append(r"\clearpage")
                 continue
@@ -330,57 +365,38 @@ def generate_booklet(img_dir: str) -> str:
                 d118 = diags['118']
                 raw = d118['raw_text']
                 parts = raw.split('<<<PAGE_61>>>')
-                p2_text = format_latex_with_sidelines(parts[1])
-                topic = d118.get('topic', '').strip()
+                p2_text = format_latex_with_sidelines(parts[1] if len(parts) > 1 else "")
+                topic = d118.get('title', 'What to Do If a Pawn on 7th Rank Has No Purpose?').strip()
+                clean_topic = topic.replace('#', r'\#').replace('%', r'\%').replace('&', r'\&').replace('_', r'\_')
 
-                doc_parts.append(f"\\addcontentsline{{toc}}{{subsubsection}}{{Position 118 (continued)}}")
-                p2_block = rf"""\noindent\textbf{{\normalsize Position 118: {topic} (continued)}}\\[0.08cm]
-{{\small
-{p2_text}
-}}"""
+                p2_block = rf"""\noindent\begin{{minipage}}{{\linewidth}}
+  \textbf{{\normalsize Position 118: {clean_topic} (Part 2)}}\par
+  \vspace{{0.12cm}}
+  {{\small
+  {p2_text}
+  }}
+\end{{minipage}}
+\vfill"""
                 doc_parts.append(p2_block)
                 doc_parts.append(r"\clearpage")
                 continue
 
             # Regular page with 1, 2, or 3 positions
+            is_three = (len(page_pids) == 3)
             page_blocks = []
-            prev_key = ""
 
             for p in page_pids:
                 p_data = diags[str(p)]
-                title = p_data.get('title', '').strip()
-                topic = p_data.get('topic', '').strip()
-
-                is_generic_title = (
-                    title.lower() == cat_name.lower() or
-                    title.lower().startswith('position') or
-                    title.lower() in ['pawn endgames', 'knight endgames', 'bishop endgames', 'rook endgames', 'queen endgames']
-                )
-
-                if is_generic_title:
-                    headline = topic
-                elif topic:
-                    headline = topic
-                else:
-                    headline = title
-
-                toc_entry = headline if headline else f"Position {p}"
-                doc_parts.append(f"\\addcontentsline{{toc}}{{subsection}}{{Position {p}: {toc_entry}}}")
-
-                # Consistent heading formatting: \textbf{\normalsize ...}
-                if headline and headline.lower() == prev_key.lower():
-                    hdr_tex = ""
-                elif headline:
-                    clean_h = headline.replace('#', r'\#').replace('%', r'\%').replace('&', r'\&').replace('_', r'\_')
-                    hdr_tex = rf"\textbf{{\normalsize {clean_h}}}\\[0.08cm]"
-                    prev_key = headline
-                else:
-                    hdr_tex = ""
-
-                blk = build_position_block(p, p_data, hdr_tex, img_dir)
+                blk = build_position_block(p, p_data, img_dir, is_three_page=is_three)
                 page_blocks.append(blk)
 
-            doc_parts.append("\n\\vspace{0.45cm plus 0.1cm minus 0.05cm}\\par\n".join(page_blocks))
+            if len(page_blocks) == 1:
+                # Dedicated single page for tall endgame
+                doc_parts.append(page_blocks[0] + "\n\\vfill")
+            else:
+                # Balanced vertical spacing filling the entire page
+                doc_parts.append("\n\\vspace{\\fill}\n".join(page_blocks) + "\n\\vspace{\\fill}")
+
             doc_parts.append(r"\clearpage")
 
     doc_parts.append(r"\end{document}")
@@ -388,7 +404,7 @@ def generate_booklet(img_dir: str) -> str:
 
 
 def main():
-    print("Assembling Basic Endings booklets with consistent font sizing...")
+    print("Assembling publication-grade Basic Endings booklets...")
 
     # 1. Color edition
     color_tex = generate_booklet("build/diagrams")
