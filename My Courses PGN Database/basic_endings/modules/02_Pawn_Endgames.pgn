@@ -12,7 +12,7 @@
 
 { Position given as a starting diagram.
 
-Position 5: Pawn endgames [Opposition] [%csl Gc5,Yc3] }
+Position 5: Opposition [Opposition] [%csl Gc5,Yc3] }
 1. Kb3 Kb5 $1 { The black king prevents the advance of the white king. } ( 1...
 Kd5 $4 2. Kb4 $18 ) 2. c4+ ( 2. c3 Kc5 $10 { does not change anything. } ) 2...
 Kc5 3. Kc3 Kc6 4. Kd4 Kd6 5. c5+ Kd7 6. Kd5 Kc7 7. c6 Kc8 8. Kd6 Kd8 9. c7+ Kc8
@@ -37,7 +37,7 @@ Kc5 3. Kc3 Kc6 4. Kd4 Kd6 5. c5+ Kd7 6. Kd5 Kc7 7. c6 Kc8 8. Kd6 Kd8 9. c7+ Kc8
 
 { Position given as a starting diagram.
 
-Position 6: Pawn endgames [Opposition] [%csl Gh7,Yf6] }
+Position 6: Opposition [Opposition] [%csl Gh7,Yf6] }
 1. Kf7 { White intends to keep his king in front of the pawn. } ( 1. g6+ $2
 { would be a blunder } 1... Kh8 2. g7+ Kg8 3. Kg6 { Stalemate. } ) 1... Kh8 2.
 Kg6 $1 ( 2. g6 $2 { Stalemate. } ) 2... Kg8 3. Kh6 ( 3. Kf6 $6
@@ -56,21 +56,27 @@ g7 Kf7 6. Kh7
 [Round "7"]
 [White "White"]
 [Black "Black"]
-[Result "1/2-1/2"]
+[Result "1-0"]
 [SetUp "1"]
 [FEN "5k2/8/8/8/8/2P5/8/3K4 w - - 0 1"]
 [Section "Pawn Endgames"]
-[Topic "Critical squares"]
+[Topic "Critical Squares"]
 
 { Position given as a starting diagram.
 
-Position 7: Pawn endgames [Critical squares] [%csl Gf8,Yd1] }
+Position 7: Critical Squares [Critical Squares] [%csl Gf8,Yd1] }
 1. Kc2 $1 { The only method to achieve a win. } ( 1. c4 $2 Ke8 2. Kc2 Kd7 3.
 Kc3 Kc6 4. Kb4 Kb6 5. c5+ Kc6 $10 ) ( 1. Kd2 $2 Ke7 2. Kd3 Kd7 $1
 { Black has the so-called 'distant opposition'. } 3. Kc4 Kc6 $1 4. Kd4 Kd6 5.
 c4 Kc6 6. c5 $10 ) 1... Ke7 2. Kb3 $1 ( 2. Kd3 $2 { would be a blunder } 2...
-Kd7 { The black king takes the distant opposition. } 3. Kd4 ( 3. Kc4 Kc6 ) )
-1/2-1/2
+Kd7 { The black king takes the distant opposition. } ( 2... Kd6 3. c4 Kc6 4. c5
+Kd7 ( 4... Kd5 ) ( 4... Kc7 5. c6 Kc8 ( 5... Kd6 ) ( 5... Kd8 ) ) ) 3. Kd4 ( 3.
+Kc4 Kc6 ) ) 2... Kd6 ( 2... Kd7
+{ king to c7 king to c5 with a winning advantage does not change anything. } 3.
+Kb4 ( 3. c4 $4 Kc6 4. Kb4 Kb6 5. c5+ Kc6 6. Kc4 $10 ) ) 3. Kb4 Kc6 4. Kc4
+{ Now Black is in zugzwang. } 4... Kb6 5. Kd5 Kc7 6. Kc5 Kb7 7. Kd6 Kb6 ( 7...
+Kc8 8. c4 Kd8 9. c5 Kc8 10. Kc6 Kd8 11. Kb7 $18 ) 8. c4 Kb7 9. c5 Kc8 10. Kc6
+Kb8 11. Kd7 Kb7 12. c6+ Kb8 13. c7+ 1-0
 
 
 
@@ -84,11 +90,11 @@ Kd7 { The black king takes the distant opposition. } 3. Kd4 ( 3. Kc4 Kc6 ) )
 [SetUp "1"]
 [FEN "3k4/8/3p4/3P4/8/4K3/8/8 w - - 0 1"]
 [Section "Pawn Endgames"]
-[Topic "Critical squares"]
+[Topic "Critical Squares"]
 
 { Position given as a starting diagram.
 
-Position 8: Pawn endgames [Critical squares] [%csl Gd8,Ye3] }
+Position 8: Critical Squares [Critical Squares] [%csl Gd8,Ye3] }
 1. Kf4 $1 ( 1. Ke4 $2 { is a blunder. } 1... Ke7 2. Kf5 Kf7 $10 ) 1... Ke7 2.
 Kg5 $1 ( 2. Kf5 $2 Kf7 $10 { Black is in opposition. } ) 2... Kf7 3. Kf5
 { Now Black has to move and loses control of critical squares. } 3... Ke7 4.
@@ -108,11 +114,11 @@ Kd8 12. d7 1-0
 [SetUp "1"]
 [FEN "5k2/p4ppp/8/8/8/8/PP3PPP/6K1 w - - 0 1"]
 [Section "Pawn Endgames"]
-[Topic "Extra pawn"]
+[Topic "Extra Pawn"]
 
 { Position given as a starting diagram.
 
-Position 9: Pawn endgames [Extra pawn]
+Position 9: Extra Pawn [Extra Pawn]
 
 White has an extra pawn on the queenside. This is called a pawn majority on the queenside. In order to achieve a win he has to create a passed pawn. [%csl Gf8,Yg1] }
 1. Kf1 Ke7 2. Ke2 Kd6 3. b4
@@ -139,7 +145,7 @@ White has an extra pawn on the queenside. This is called a pawn majority on the 
 
 { Position given as a starting diagram.
 
-Position 10: Pawn endgames [Triangulation]
+Position 10: Triangulation [Triangulation]
 
 White benefits from his advantage if his king accomplishes a triangulation manoeuvre. The black king cannot correspond to this as has no squares. The key to triangulation is to achieve the same position with the opponent to move. [%csl Gc8,Yc6] }
 1. Kd6 ( 1. Kc5 $18 ) ( 1. Kc5 $18 ) ( 1. Kd6 { king to c8 c7 } 1... Kb7 2. Kd7
@@ -157,11 +163,11 @@ White benefits from his advantage if his king accomplishes a triangulation manoe
 [SetUp "1"]
 [FEN "8/8/8/2pk2p1/P5P1/3K4/8/8 b - - 0 1"]
 [Section "Pawn Endgames"]
-[Topic "Outside passed pawn"]
+[Topic "Outside Passed Pawn"]
 
 { Position given as a starting diagram.
 
-Position 11: Pawn endgames [Outside passed pawn]
+Position 11: Outside Passed Pawn [Outside Passed Pawn]
 
 Both sides have a passed pawn. However, due to the pawn pair on the g-file the outside passed pawn is the decisive factor. [%csl Gd5,Yd3] }
 1... c4+ { Other moves would not help either. } ( 1... Kd6 2. Kc4 Kc6 3. a5 Kd6
@@ -182,11 +188,11 @@ Both sides have a passed pawn. However, due to the pawn pair on the g-file the o
 [SetUp "1"]
 [FEN "4k3/8/8/1p5p/1P5P/8/8/5K2 w - - 0 1"]
 [Section "Pawn Endgames"]
-[Topic "Distant opposition"]
+[Topic "Distant Opposition"]
 
 { Position given as a starting diagram.
 
-Position 12: Pawn endgames [Distant opposition] [%csl Ge8,Yf1] }
+Position 12: Distant Opposition [Distant Opposition] [%csl Ge8,Yf1] }
 1. Ke2 $1 ( 1. Ke1 $4 { Black wins. } 1... Ke7 2. Kd2 Kd6 3. Ke3 Ke5 4. Kd3 Kd5
 { king to c4 with a decisive advantage } 5. Ke3 ( 5. Kc3 Ke4 $19 ) ) 1... Kf8
 2. Kd3 $1 { 'Bypass' } 2... Ke7 3. Ke3 $1 { Distant opposition } 3... Ke6 4.
@@ -209,11 +215,11 @@ Ka6 11. Kc6 $1 { After } ( 11. Kd5 { or } ) ( 11. b5+
 [SetUp "1"]
 [FEN "3k4/1p6/p1p4p/8/P7/8/1P4PP/6K1 w - - 0 1"]
 [Section "Pawn Endgames"]
-[Topic "(Im)mobile majority"]
+[Topic "(Im)mobile Majority"]
 
 { Position given as a starting diagram.
 
-Position 13: Pawn endgames [(Im)mobile majority]
+Position 13: (Im)mobile Majority [(Im)mobile Majority]
 
 Both players have a pawn majority on opposite sides. However, White can stop the advance of the black pawns. [%csl Gd8,Yg1] }
 1. a5 $1 { For the time being this fixes the black pawns on the queenside. Or }
@@ -237,11 +243,11 @@ Ke3 c5 5. b3 Kd5 6. h4 Ke5 7. Kd3 Kf4 8. g5 $1
 [SetUp "1"]
 [FEN "8/8/p1k5/1pPp1pp1/1P6/3K4/P5P1/8 w - - 0 1"]
 [Section "Pawn Endgames"]
-[Topic "Protected passed pawn"]
+[Topic "Protected Passed Pawn"]
 
 { Position given as a starting diagram.
 
-Position 14: Pawn endgames [Protected passed pawn] [%csl Gc6,Yd3] }
+Position 14: Protected Passed Pawn [Protected Passed Pawn] [%csl Gc6,Yd3] }
 1. Kd4 f4 2. Ke5 a5 $1 3. a3 ( 3. bxa5 $2 Kxc5 $10 ) 3... a4 4. Kf5 d4
 { This pawn cannot be supported by his own king. } 5. Ke4 d3
 { With the help of the pawn sacrifice Black's king becomes an active piece. }
@@ -264,28 +270,35 @@ Kf6 13. c6 { At this stage deflecting the black king leads to win. } 13... Ke6
 [Round "15"]
 [White "White"]
 [Black "Black"]
-[Result "1/2-1/2"]
+[Result "1-0"]
 [SetUp "1"]
 [FEN "4k3/8/6p1/5p1p/5P2/6P1/6KP/8 w - - 0 1"]
 [Section "Pawn Endgames"]
-[Topic "Reserve tempo"]
+[Topic "Reserve Tempo"]
 
 { Position given as a starting diagram.
 
-Position 15: Pawn endgames [Reserve tempo]
+Position 15: Reserve Tempo [Reserve Tempo]
 
 Two features of the position enable White's win: [%csl Ge8,Yg2] }
 1. Kf3 ( 1. h4 { g-pawn takes on h4 } ) ( 1. g4
 { king to d5 king to g7 king to e5 king to g6 king to e6 with a winning advantage All black pawns will disappear. }
-) ( 1. h4 Kf7 ) 1... Ke7 2. Ke3
+) ( 1. h4 Kf7 ) ( 1. Kf3
+{ king takes on g6 king takes on g3 king to g5! with a winning advantage } )
+1... Ke7 2. Ke3
 { In the king's struggle for space it is crucial to have a reserve tempo via the moves h2- }
-( 2. h3 { or } ) ( 2. h4 { king to d5 } 2... Ke6 { king to d4 } ( 2... Kf6
-{ king to d4 } ) ( 2... g5 ) ( 2... Ke6 { king to c5 king to e7 king to d5 } )
-( 2... Kf6 ) ( 2... Kd6 $18
+( 2. h3 { or } ) ( 2. h4
+{ king to d5 king to d5? king to d5 This counter-attack is not worth the effort. king to e7 king to e4 }
+2... Ke6 { king to d4 } ( 2... Kf6 { king to d4 } ) ( 2... g5 ) ( 2... Ke6
+{ king to c5 king to e7 king to d5 } ) ( 2... Kf6 ) ( 2... Kd6 $18
 { Black can not stop infiltration of the white king. } ) ( 2... Kd6 { h3! } ) (
 2... Ke6
 { king to c5 king to e7 king to c6! The only way to force the black king back. }
-) ( 2... Kd7 { king to e5 king to e7 } ) ( 2... Kd6 ) ( 2... Kf6 ) ) 1/2-1/2
+) ( 2... Kd7 { king to e5 king to e7 } ) ( 2... Kd6 ) ( 2... Kf6 ) ( 2... Ke6
+{ h4! This is where the reserve tempo enables White to win. king to e7 king to c7! }
+) ( 2... Kd7 $10 ) ( 2... Ke6 ) ( 2... Kd8 $1 ) ( 2... Kf7 ) ( 2... Kf6 ) (
+2... Kd7 ) ( 2... Kf6 ) ( 2... Ke8
+{ Black can no longer prevent penetration by the white king. } ) ) 1-0
 
 
 

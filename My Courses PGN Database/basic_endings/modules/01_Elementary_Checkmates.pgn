@@ -8,11 +8,11 @@
 [SetUp "1"]
 [FEN "8/8/8/3k4/6Q1/8/8/4K3 w - - 0 1"]
 [Section "Elementary Checkmates"]
-[Topic "Mate with the queen"]
+[Topic "Mate with the Queen"]
 
 { Position given as a starting diagram.
 
-Position 1: Mate with the queen
+Position 1: Mate with the Queen [Mate with the Queen]
 
 Mate can only be achieved if the king helps. You therefore have to move your king closer to the enemy king. In a second step the lone king needs to be forced to the rim of the board to be checkmated. [%csl Gd5,Ye1] }
 1. Kd2 Ke5 2. Kd3 Kd5 3. Qe4+
@@ -34,11 +34,11 @@ Mate can only be achieved if the king helps. You therefore have to move your kin
 [SetUp "1"]
 [FEN "8/8/8/4k3/8/8/3K4/7R w - - 0 1"]
 [Section "Elementary Checkmates"]
-[Topic "Mate with the rook"]
+[Topic "Mate with the Rook"]
 
 { Position given as a starting diagram.
 
-Position 2: Mate with the rook [%csl Ge5,Yd2] }
+Position 2: Mate with the Rook [Mate with the Rook] [%csl Ge5,Yd2] }
 1. Rh4
 { This move reduces the black king's space as he is not allowed to move across the "demarcation line". }
 1... Kf5 2. Ke3 { Now the white king supports the mating process. } 2... Ke5 (
@@ -59,11 +59,11 @@ Kd4 Kc6 8. Kc4 Kb6 9. Rc5 Ka6 10. Rb5 Ka7 11. Kc5 Ka6 12. Kc6 Ka7 13. Ra5+ Kb8
 [SetUp "1"]
 [FEN "8/8/8/4k3/8/8/8/2B1KB2 w - - 0 1"]
 [Section "Elementary Checkmates"]
-[Topic "Mate with two bishops"]
+[Topic "Mate with Two Bishops"]
 
 { Position given as a starting diagram.
 
-Position 3: Mate with two bishops [%csl Ge5,Ye1] }
+Position 3: Mate with Two Bishops [Mate with Two Bishops] [%csl Ge5,Ye1] }
 1. Be3 Ke4 2. Ke2 Ke5 { marked by the red arrows } 3. Bg2
 { The black king's freedom to move has to be limited. To achieve this both bishops are placed on neighbouring diagonals in order to create an insurmountable boundary. }
 3... Kf5 4. Kf3 Ke5 5. Kg4
@@ -85,11 +85,11 @@ Kb8 15. Bc5 Ka8 16. Kb6 Kb8 17. Bd6+ Ka8 18. Be4# 1-0
 [SetUp "1"]
 [FEN "8/8/8/4k3/8/8/2B1K3/4N3 w - - 0 1"]
 [Section "Elementary Checkmates"]
-[Topic "Mate with bishop and knight"]
+[Topic "Mate with Bishop and Knight"]
 
 { Position given as a starting diagram.
 
-Position 4: Mate with bishop and knight
+Position 4: Mate with Bishop and Knight [Mate with Bishop and Knight]
 
 The mating procedure with knight and bishop consists of two phases: firstly, the king must be driven to the rim, thereafter he is forced to the 'right' corner which in this case is the one with a light square as White possesses a light-square bishop. [%csl Ge5,Ye2] }
 1. Ke3 Kd5 2. Be4+ Kc5 3. Nd3+ Kd6 4. Kd4 Ke6 5. Nf4+ Kf6 6. Kd5

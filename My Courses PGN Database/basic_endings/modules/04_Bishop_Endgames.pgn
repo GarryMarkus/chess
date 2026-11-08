@@ -4,18 +4,18 @@
 [Round "37"]
 [White "White"]
 [Black "Black"]
-[Result "*"]
+[Result "0-1"]
 [SetUp "1"]
-[FEN "8/8/8/8/p2k2B1/5K2/8/8 w - - 0 1"]
+[FEN "8/8/8/8/p2k2B1/5K2/8/8 b - - 0 1"]
 [Section "Bishop Endgames"]
-[Topic "Position 37"]
+[Topic "Exception from the Rule"]
 
 { Position given as a starting diagram.
 
-Position 37: Position 37
-
-Bishop vs. pawns Position [Connected pawns] [%csl Gd4,Yf3] }
-*
+Position 37: Exception from the Rule [Exception from the Rule] [%csl Gd4,Yf3] }
+1... Ke5
+{ White has only to bring the bishop to the diagonal a2-g8 in order to stop the pawn. However, the black king prevents this. }
+2. Bh5 Kf6 0-1
 
 
 
@@ -29,11 +29,11 @@ Bishop vs. pawns Position [Connected pawns] [%csl Gd4,Yf3] }
 [SetUp "1"]
 [FEN "5K2/1B6/5k2/8/1pp5/8/8/8 w - - 0 1"]
 [Section "Bishop Endgames"]
-[Topic "Connected pawns"]
+[Topic "Connected Pawns"]
 
 { Position given as a starting diagram.
 
-Position 38: Bishop vs. pawns [Connected pawns] [%csl Gf6,Yf8] }
+Position 38: Connected Pawns [Connected Pawns] [%csl Gf6,Yf8] }
 1. Bd5 $1 { This move should reduce the black pawns' mobility. } 1... c3 2. Bb3
 Ke5
 { Black moves his king to d3 in order to play Pc3-c2 which wins the bishop. }
@@ -50,18 +50,20 @@ Ke5
 [Round "39"]
 [White "White"]
 [Black "Black"]
-[Result "*"]
+[Result "1/2-1/2"]
 [SetUp "1"]
 [FEN "8/8/4B3/4K3/1p5p/4k3/8/8 w - - 0 1"]
 [Section "Bishop Endgames"]
-[Topic "Position 39"]
+[Topic "Far Distant P"]
 
 { Position given as a starting diagram.
 
-Position 39: Position 39
-
-Bishop and pawn vs. king [Impotent pair] [%csl Ge3,Ye5] }
-*
+Position 39: Far Distant P [Far Distant P] [%csl Ge3,Ye5] }
+1. Kd6 $1 ( 1. Kf6 Kf4 2. Kg6 Kg3 3. Kf5 h3 { h2 with a decisive advantage } 4.
+Ke4 { Here the white king stands in the way of his bishop. } ( 4. Ke5 h2 5. Bd5
+b3 $19 { The white king no longer reaches the b3-pawn square. } ) ) 1... Kd4 2.
+Kc6 Kc3 3. Kd5 b3 4. Ke4 b2 5. Ba2
+{ The white king is within the h4-pawn square. } 1/2-1/2
 
 
 
@@ -75,11 +77,11 @@ Bishop and pawn vs. king [Impotent pair] [%csl Ge3,Ye5] }
 [SetUp "1"]
 [FEN "8/3k4/8/K2N4/3B4/8/8/8 w - - 0 1"]
 [Section "Bishop Endgames"]
-[Topic "Impotent pair"]
+[Topic "Impotent Pair"]
 
 { Position given as a starting diagram.
 
-Position 40: Bishop and pawn vs. king [Impotent pair]
+Position 40: Impotent Pair [Impotent Pair]
 
 White's bishop has no CONTROL of the PROMOTION SQUARE of the passed pawn. The black king's only task is to move to the corner. However, if White is to move he can play [%csl Gd7,Ya5] }
 1. Be5 Kc8 ( 1... Kc6
@@ -94,18 +96,28 @@ White's bishop has no CONTROL of the PROMOTION SQUARE of the passed pawn. The bl
 [Round "41"]
 [White "White"]
 [Black "Black"]
-[Result "*"]
+[Result "1-0"]
 [SetUp "1"]
 [FEN "8/Bpk5/8/P2K4/8/8/8/8 w - - 0 1"]
 [Section "Bishop Endgames"]
-[Topic "Position 41"]
+[Topic "Win of the Pawn"]
 
 { Position given as a starting diagram.
 
-Position 41: Position 41
-
-Bishop and pawn vs. pawns Position [Three black pawns] [%csl Gc7,Yd5] }
-*
+Position 41: Win of the Pawn [Win of the Pawn] [%csl Gc7,Yd5] }
+1. Kd4 $3 { White has to exercise the following tasks: to move his king to } (
+1. Kc4 b5+ $1 $10 { The black king will get to a8. } ) ( 1. Kc5 b6+ $1 2. axb6+
+Kb7 $10 ) 1... b6
+{ to win the pawn on b7 and to keep the enemy king away from a8. } ( 1... Kc6
+2. Bb6 $1 ( 2. Kc3 b6 3. a6 { Other moves also do not lead to a white win. }
+3... Kb5 $10 { The white pawn is lost. } 4. Kb2 ) 2... Kd6 ( 2... Kb5 3. Kd5
+Ka6 4. Kd6 Kb5 5. Kc7 Ka6 6. Kb8 $18 ) 3. Kc4 Kc6 4. Kb4 Kd6 5. Kb5 Kd7 6. Kc5
+Kc8 7. Ba7 Kc7 8. Kb5 Kd7 9. Bb8 Kc8 10. Bf4 Kd7 11. Kb6 Kc8 12. Bg3
+{ Black loses his pawn. } ) ( 1... b5 2. a6
+{ This move still keeps the black king away. } 2... Kc6 3. Kc3 Kd6 4. Kb4 Kc6
+5. Ka5 $18 { The loss of the pawn is unavoidable. } ) ( 1... b6 2. a6 Kc6 3.
+Kc4 Kd6 4. Kb4 Kc6 5. Bb8 b5 6. Ba7 $1 { Now Black loses his pawn. } 6... Kc7
+7. Kxb5 $18 ) 1-0
 
 
 
@@ -115,15 +127,15 @@ Bishop and pawn vs. pawns Position [Three black pawns] [%csl Gc7,Yd5] }
 [Round "42"]
 [White "White"]
 [Black "Black"]
-[Result "1-0"]
+[Result "1/2-1/2"]
 [SetUp "1"]
 [FEN "8/8/8/p5k1/1p6/4p1K1/6P1/3B4 b - - 0 1"]
 [Section "Bishop Endgames"]
-[Topic "Three black pawns"]
+[Topic "Three Black Pawns"]
 
 { Position given as a starting diagram.
 
-Position 42: Bishop and pawn vs. pawns [Three black pawns] [%csl Gg5,Yg3] }
+Position 42: Three Black Pawns [Three Black Pawns] [%csl Gg5,Yg3] }
 1... e2 $1
 { The sacrifice is Black's only chance to draw. Thereafter Black gets an opportunity to advance his connected queenside pawns. }
 ( 1... Kf5 2. Kf3 { A } ) ( 1... e2
@@ -131,8 +143,33 @@ Position 42: Bishop and pawn vs. pawns [Three black pawns] [%csl Gg5,Yg3] }
 2. Ba4 $1 { king to d4 g3! king to e4 } ( 2. Bc2 { king to d4 g4 king to c3 } )
 ( 2. Ba4 b3 3. Bxb3 { king takes on b3 g5 } 3... a4
 { g6 a3 g7 a2 g8Q+ White wins due to the favourable position of his king. king to b2 king to d2! with a winning advantage }
-) ) ( 1... b3 { g6 king to c3 } 2. Bxb3 { king takes on b3 g7 } 2... a4
-{ g8Q+ } ) 1-0
+) ) ( 1... b3
+{ g6 king to c3 b2 bishop to d3 king to d3 king to c5 g4! The most simple way. king takes on b5 g5 king to b4 g6 king to a3 g7 b2 king to c2 king to a2 g8Q+ }
+2. Bxb3 { king takes on b3 g7 b2 bishop to d3 } ( 2. Kf3
+{ king to e5 king to e3 king to d5 } ) 2... a4 { g8Q+ bishop takes on e2 } (
+2... a4 $1 { Only this move guarantees the draw. bishop to b5 a3 } 3. Bc4
+{ king to e3 } ( 3. Bc4 Kf5 4. Kf3 Ke5 5. Kxe3 Kf5 6. g3 Kg5 7. Kf2 Kf5 8. Kf3
+Ke5
+{ Black's king tries to support his own pawns or to attack the enemy pawn. A }
+) 3... Kf5 { A1 } 4. Bg8 { king to g4 king to f2 king to f5 } ( 4. Kf3 Ke5 5.
+g4 Kd4 6. g5 Kc3 7. g6 { b3 } ( 7. Bb3 Kxb3 { g7 a2 g8Q+ } ( 7... Kb2 $10 ) ) )
+) ( 2... Kf5 ) ( 2... a4 { bishop to b1 a3 } 3. Kf3 $18
+{ The black king has to retreat and the g-pawn will advance. } ) ) ( 1... b3
+{ bishop to b5! Stops the advance of the a-pawn. } ) ( 1... a4
+{ bishop to b1 a3 g3! king to d5 bishop to a2 king to e5 g4 } ) ( 1... Kf6 2.
+Kf4 $18 ) ( 1... Kf5
+{ king to d3 king to f4 king to c3 king to g3 bishop to c6 } ) ( 1... a4
+{ king to b2 with a winning advantage Black is in zugzwang. } ) ( 1... Kf5 2.
+Kf3 Kf6 $1 $10 { Co-ordination of white pieces is disrupted. } ( 2... Ke5 $2
+{ After this move Black comes off worst. } 3. g4 $1 Kd4 4. g5 Kc3 5. g6 b3 6.
+g7 { a2 g8Q a1Q queen to g7 } ) ) ( 1... Kf5 2. Kf3 Ke5 3. g4 Kd4 4. g5 Kc3 5.
+g6 b3 6. Bxb3 ( 6. g7 { b-pawn takes on a2 g8Q } 6... Kb2 $10 ) 6... Kxb3 7. g7
+{ a2 g8Q+ } 7... Kb2 $10 ) ( 1... b3 { a3 The direct way to lose the game. } 2.
+Bxb3 { king takes on b3 g6 a2 g7 a1Q g8Q+ b3! } ( 2. Kf3 Kf5 3. g4+ Ke5 4. Kxe3
+$18 ) ( 2. Kf3 Kf5 3. g4+ ( 3. g3 Ke5 4. Kxe3 Kf5 { bishop to f7 } ( 4... Kf6
+$1 $10 ) ) 3... Ke5 4. Kxe3 b2 { bishop to a2 a3 } 5. Kf3 Kd4 6. g5 Kc3 7. g6
+{ king to c2 g7 } 7... b1=Q { bishop takes on b1 king takes on b1 g8Q a2 } ) )
+1/2-1/2
 
 
 
@@ -146,11 +183,11 @@ Position 42: Bishop and pawn vs. pawns [Three black pawns] [%csl Gg5,Yg3] }
 [SetUp "1"]
 [FEN "8/8/3k4/3P4/pp1K4/8/6B1/8 w - - 0 1"]
 [Section "Bishop Endgames"]
-[Topic "Two connected pawns"]
+[Topic "Two Connected Pawns"]
 
 { Position given as a starting diagram.
 
-Position 43: Bishop and pawn vs. pawns [Two connected pawns] [%csl Gd6,Yd4] }
+Position 43: Two Connected Pawns [Two Connected Pawns] [%csl Gd6,Yd4] }
 1. Bf1 $1 ( 1. Kc4 $2 a3 2. Kb3 Kc5 $10
 { The white king cannot support his pawns. } ) 1... b3 ( 1... a3 2. Bc4 $18 )
 2. Bc4 $1 { In order to prevent } 2... a3 ( 2... b2 3. Ba2
@@ -170,11 +207,11 @@ Position 43: Bishop and pawn vs. pawns [Two connected pawns] [%csl Gd6,Yd4] }
 [SetUp "1"]
 [FEN "8/4k3/8/n3P3/5K2/8/B7/8 w - - 0 1"]
 [Section "Bishop Endgames"]
-[Topic "Knight at the rim."]
+[Topic "Knight at the Rim."]
 
 { Position given as a starting diagram.
 
-Position 44: Bishop and pawn vs. knight [Knight at the rim.] [%csl Ge7,Yf4] }
+Position 44: Knight at the Rim. [Knight at the Rim.] [%csl Ge7,Yf4] }
 1. Bd5 $1
 { Thus the bishop gains control of all knight's squares and Black is completely helpless. Trapping the knight like this only works if the piece is placed at the rim. }
 1... Kd7 2. Kf5 Ke7 3. e6 ( 3. Kg6 $2 Nc6 $1 4. Bxc6 Ke6 $10 ) 3... Ke8 ( 3...
@@ -192,11 +229,11 @@ Kd6 4. Kf6 Kxd5 5. e7 $18 ) 4. Kf6 Kf8 5. e7+ Ke8 6. Bf7+ Kd7 7. e8=Q+ 1-0
 [SetUp "1"]
 [FEN "3n1k2/3P4/5K2/8/8/3B4/8/8 w - - 0 1"]
 [Section "Bishop Endgames"]
-[Topic "Queen pawn on 7th rank"]
+[Topic "Queen Pawn on 7th Rank"]
 
 { Position given as a starting diagram.
 
-Position 45: Bishop and pawn vs. knight [Queen pawn on 7th rank] [%csl Gf8,Yf6] }
+Position 45: Queen Pawn on 7th Rank [Queen Pawn on 7th Rank] [%csl Gf8,Yf6] }
 1. Be4 { Takes away important squares from the knight. } 1... Nf7 2. Bf3 Nd8 3.
 Bd5 { The bishop totally dominates the knight. } 3... Nf7 $1 4. Ke6
 { Of course the knight can not be capture because of stalemate. } 4... Nd8+ 5.
@@ -214,11 +251,11 @@ Kd6 { Now the knight has no alternative but to move. } 5... Kg7 6. Ke7 1-0
 [SetUp "1"]
 [FEN "5n2/4K3/3P4/3k4/8/8/2B5/8 b - - 0 1"]
 [Section "Bishop Endgames"]
-[Topic "Queen pawn on 6th rank"]
+[Topic "Queen Pawn on 6th Rank"]
 
 { Position given as a starting diagram.
 
-Position 46: Bishop and pawn vs. knight [Queen pawn on 6th rank] [%csl Gd5,Ye7] }
+Position 46: Queen Pawn on 6th Rank [Queen Pawn on 6th Rank] [%csl Gd5,Ye7] }
 1... Kc6 $1 { Black has set himself the task to prevent zugzwang. } ( 1... Kc5
 $2 2. Be4 $1 $18 { Black is in zugzwang. } ) 2. Ba4+ Kc5 3. Be8 Kd5 4. Bf7+ Kc6
 $1 5. Bh5 Kc5 $1
@@ -233,18 +270,20 @@ $1 5. Bh5 Kc5 $1
 [Round "47"]
 [White "White"]
 [Black "Black"]
-[Result "*"]
+[Result "1-0"]
 [SetUp "1"]
-[FEN "4n3/3K4/2P5/2k5/8/8/1B6/8 w - - 0 1"]
+[FEN "4n3/3K4/2P5/2k5/8/8/1B6/8 b - - 0 1"]
 [Section "Bishop Endgames"]
-[Topic "Position 47"]
+[Topic "Bishop Pawn"]
 
 { Position given as a starting diagram.
 
-Position 47: Position 47
-
-Bishop and pawn vs. knight Position [Outside passed pawn] [%csl Gc5,Yd7] }
-*
+Position 47: Bishop Pawn [Bishop Pawn] [%csl Gc5,Yd7] }
+1... Kb6 2. Be5 Kc5 ( 2... Kb5 3. Bd4 { Black is in zugzwang. } ) 3. Bc3 Kb6 4.
+Ba5+ $1 Kb5 { The bishop cannot be captured. } 5. Bd8 Kc5 6. Bh4 Kb5 7. Bg5 $1
+{ This waiting move decides the game. } 7... Kc5 8. Be3+ Kd5 9. Bd4 $1
+{ Now there is no appropriate square for the king. } 9... Nd6 10. c7
+{ Again Black is in zugzwang. } 1-0
 
 
 
@@ -258,11 +297,11 @@ Bishop and pawn vs. knight Position [Outside passed pawn] [%csl Gc5,Yd7] }
 [SetUp "1"]
 [FEN "8/1K4B1/P1nk4/8/8/8/8/8 w - - 0 1"]
 [Section "Bishop Endgames"]
-[Topic "Outside passed pawn"]
+[Topic "Outside Passed Pawn"]
 
 { Position given as a starting diagram.
 
-Position 48: Bishop and pawn vs. knight [Outside passed pawn] [%csl Gd6,Yb7] }
+Position 48: Outside Passed Pawn [Outside Passed Pawn] [%csl Gd6,Yb7] }
 1. Be5+ $1 ( 1. Kb6
 { king to c5 bishop to a3 king to b5 king to b7 king to a5 bishop to a3 knight to b5 }
 1... Ne7 $1 { bishop to g3 knight to c6 bishop to f4! } ( 1... Ne7
@@ -298,14 +337,14 @@ Bf4 { king to b5 bishop to d2 } 2... Nd8+ 3. Ka7 Nc6+ $14 ) 1/2-1/2
 [SetUp "1"]
 [FEN "3K4/nkP5/8/8/8/2B5/8/8 w - - 0 1"]
 [Section "Bishop Endgames"]
-[Topic "Stalemate position with a bishop pawn"]
+[Topic "Stalemate Position with a Bishop Pawn"]
 
 { Position given as a starting diagram.
 
-Position 49: Bishop and pawn vs. Knight [Stalemate position with a bishop pawn]
-
-manoeuvre. [%csl Gb7,Yd8] }
-1/2-1/2
+Position 49: Stalemate Position with a Bishop Pawn [Stalemate Position with a Bishop Pawn] [%csl Gb7,Yd8] }
+1. Kd7 Nc8 2. Bd4 Ne7 3. Be3 Nc8 4. Bc5 Ka8 $1
+{ Black saves the game with a tricky stalemate manoeuvre. } 5. Kc6 Nb6 $3
+{ The knight is under a taboo. } 1/2-1/2
 
 
 
@@ -319,11 +358,11 @@ manoeuvre. [%csl Gb7,Yd8] }
 [SetUp "1"]
 [FEN "8/8/3k4/1n6/8/3PP3/1B2K3/8 w - - 0 1"]
 [Section "Bishop Endgames"]
-[Topic "Connected pawns"]
+[Topic "Connected Pawns"]
 
 { Position given as a starting diagram.
 
-Position 50: Bishop and pawns vs. knight [Connected pawns] [%csl Gd6,Ye2] }
+Position 50: Connected Pawns [Connected Pawns] [%csl Gd6,Ye2] }
 1. e4 $1 ( 1. d4 { would be a blunder. king to c5 king to e3 king to d6 } ) (
 1. Bg7 { king to b3 } ) ( 1. d4
 { king to c4 d5 knight to d6 king to f4 king to d3 } ) ( 1. d4 Nc7 2. Kd3 Kc6
@@ -339,18 +378,25 @@ Position 50: Bishop and pawns vs. knight [Connected pawns] [%csl Gd6,Ye2] }
 [Round "51"]
 [White "White"]
 [Black "Black"]
-[Result "*"]
+[Result "1-0"]
 [SetUp "1"]
 [FEN "5n2/8/1p1k1p1p/p1p2P2/P4KPP/2P5/1P2B3/8 w - - 0 1"]
 [Section "Bishop Endgames"]
-[Topic "Position 51"]
+[Topic "Winning with Extra Material"]
 
 { Position given as a starting diagram.
 
-Position 51: Position 51
-
-Bishop and pawns vs. knight,and pawns Position [Winning with extra material] [%csl Gd6,Yf4] }
-*
+Position 51: Winning with Extra Material [Winning with Extra Material] [%csl Gd6,Yf4] }
+1. g5 hxg5+ 2. hxg5 fxg5+ 3. Kxg5 Ke5 4. Bd3 Nd7 5. Kg6 Nf6 6. Kf7 $1
+{ The f5-pawn cannot advance. The white king will therefore start to attack the b6-pawn. }
+6... Nd5 7. Bc4 Ne3 8. Be6 Ng4 ( 8... Nxf5
+{ transposes to a lost pawn endgame for Black. king to e7 knight to f6 } 9. Bc8
+{ knight to e4 king to d7 king takes on f5 king to c6 king to e5 king takes on b6 }
+9... Nd6+ { bishop to a6 } ( 9... Kd5
+{ bishop to b5 knight to c8 king takes on a5 } ) ( 9... Kd6 10. Ba6 Ne7
+{ king to b6 knight to d5 king to b7 } ( 10... Ne3 11. Be2 c4
+{ a5 Promotion of the a-pawn can only be stopped by sacrificing the knight. } )
+) ) 1-0
 
 
 
@@ -364,11 +410,11 @@ Bishop and pawns vs. knight,and pawns Position [Winning with extra material] [%c
 [SetUp "1"]
 [FEN "8/pp6/3p1k2/2pPn3/2P5/P2B2KP/2P5/8 w - - 0 1"]
 [Section "Bishop Endgames"]
-[Topic "Winning with extra material"]
+[Topic "Winning with Extra Material"]
 
 { Position given as a starting diagram.
 
-Position 52: Bishop and pawns vs. knight,and pawns [Winning with extra material] [%csl Gf6,Yg3] }
+Position 52: Winning with Extra Material [Winning with Extra Material] [%csl Gf6,Yg3] }
 1. Kf4 a6 2. Be2 b6 3. h4 Nf7 4. h5 Nh6 5. Bg4 $1
 { Denies the knight access to the f5-square and also threatens to cut off the knight by playing bishop to e6. }
 5... Nf7 6. a4 Ne5 7. Be2 Nf7 8. Bd3 a5 9. Be2 Ne5 ( 9... Nh6 10. Bf1 Nf7 11.
@@ -396,24 +442,24 @@ Kf5 { Sooner or later the black king has to give way. } ) ) 1-0
 [Black "Black"]
 [Result "0-1"]
 [SetUp "1"]
-[FEN "8/5p2/6p1/6k1/7p/4nB1P/6P1/6K1 w - - 0 1"]
+[FEN "8/5p2/6p1/6k1/7p/4nB1P/6P1/6K1 b - - 0 1"]
 [Section "Bishop Endgames"]
-[Topic "All pawns on one side"]
+[Topic "All Pawns on One Side"]
 
 { Position given as a starting diagram.
 
-Position 53: Bishop and pawns vs. knight,and pawns [All pawns on one side]
-
-knight to e2 [%csl Gg5,Yg1] }
-1. Bg4 { knight to f4 king to f1= The black king will not get to } ( 1. g3 ) (
-1. Bc6 { knight to c5 } ) ( 1. Kf2
-{ knight to d3 king to e2 knight to e5! This win of a tempo brings about the black king's advance to }
-) ( 1. g3 ) ( 1. Bb7 { king to g3 king to f1 } 1... f5 2. Bc8 f4 3. Be6 f3 4.
-gxf3 { knight takes on f3 } ( 4. Bd7 { knight to d4 } ) ( 4. Bg4
-{ king to e2 king to g2 with a decisive advantage The black knight will find a route to f4. }
-4... Nc2 { king to g1 knight to e3 } 5. Be6 { knight to g2 } ( 5. Bd7
-{ knight to f4 } ) ) ( 4. Bd7 { knight to e3 king to g1 } 4... Nxg2 5. Bc8 Nf4
-$19 ) ) 0-1
+Position 53: All Pawns on One Side [All Pawns on One Side] [%csl Gg5,Yg1] }
+1... Kf4 2. Kf2 Nf5 3. Bb7 Nd6 $1 4. Bd5 Ne4+ 5. Kg1 f6 6. Bc6 Ke3 7. Be8 g5 8.
+Kf1 ( 8. Bd7 { would be more stubborn. } 8... Kf4 ( 8... Nd2 { king to e1 } ) (
+8... f5 { bishop to d7 f4 } 9. Bc8 { f3 g-pawn takes on f3 knight takes on f3 }
+( 9. Kf1 { knight to d4 king to g2 knight to e2 bishop to g4 knight to f4 } ) (
+9. Kf1 $10 { The black king will not get to } ) ( 9. g3 ) ) 9. Bc6 Nc5 10. Kf2
+Nd3+ 11. Ke2 Ne5 $1
+{ This win of a tempo brings about the black king's advance to } 12. g3+ ( 12.
+Bb7 Kg3 13. Kf1 f5 14. Bc8 f4 15. Be6 f3 16. gxf3 Nxf3 17. Bd7 Nd4 18. Bg4 Nc2
+19. Kg1 ( 19. Ke2 Kg2 $19 { The black knight will find a route to f4. } ) ( 19.
+Bd7 Ne3+ 20. Kg1 Ng2 21. Bc8 Nf4 $19 ) 19... Ne3 20. Be6 Ng2 21. Bd7 Nf4 ) )
+0-1
 
 
 
@@ -427,11 +473,11 @@ $19 ) ) 0-1
 [SetUp "1"]
 [FEN "8/1Bn5/p4k1p/1pP3p1/1P3pP1/P2K3P/8/8 w - - 0 1"]
 [Section "Bishop Endgames"]
-[Topic "Each side has a passed pawn"]
+[Topic "Each Side has a Passed Pawn"]
 
 { Position given as a starting diagram.
 
-Position 54: Bishop and pawns vs. knight,and pawns [Each side has a passed pawn] [%csl Gf6,Yd3] }
+Position 54: Each Side has a Passed Pawn [Each Side has a Passed Pawn] [%csl Gf6,Yd3] }
 1. Ke4 Ke6 2. Kd4 Kf6 3. Bc8 $1 Ne6+ 4. Kd3 $1
 { White has to keep an eye on the f-pawn. } ( 4. Kd5 $4 f3
 { The f-pawn becomes unstoppable. } 5. Bxa6 Nc7+ 6. Ke4 f2 $19 ) 4... Nc7 5.
@@ -453,12 +499,18 @@ $1 bxa4 16. Kd4 { Both pawns will be collected. } 1-0
 [SetUp "1"]
 [FEN "1n2K3/5p2/4kp2/8/N3P2P/8/8/8 w - - 0 1"]
 [Section "Bishop Endgames"]
-[Topic "Winning with extra material"]
+[Topic "Winning with Extra Material"]
 
 { Position given as a starting diagram.
 
-Position 55: Bishop and pawns vs. knight,and pawns [Winning with extra material] [%csl Ge6,Ye8] }
-1-0
+Position 55: Winning with Extra Material [Winning with Extra Material] [%csl Ge6,Ye8] }
+1. h5 { king to e7 h6 } ( 1. Kf8
+{ king to b5 White will win the knight at the rim. king to g8 king to b6 king to h7 king to b7 king takes on h6 king takes on b8 king to g6 bishop to d7 with a winning advantage }
+) 1... f5 2. h6 Kf6 3. exf5 $1 ( 3. e5+ Kg6 4. e6 Kxh6 5. e7 Na6 $10 ) 3... Na6
+{ king to b5!! knight to c7 king to c5! knight takes on e8 king to c6 Although Black has a material advantage he is in zugzwang and cannot prevent the promotion of the pawn to a queen. }
+( 3... Na6 { king to c4 knight to c7 bishop to c6 } ) ( 3... Na6
+{ king to b5 knight to c7 king to b6 knight to e6 f-pawn takes on e6 f-pawn takes on e6 bishop to e8! with a winning advantage This cuts off the black king's access to the h-pawn. }
+) 1-0
 
 
 
@@ -472,11 +524,11 @@ Position 55: Bishop and pawns vs. knight,and pawns [Winning with extra material]
 [SetUp "1"]
 [FEN "2KB4/1P6/2k5/8/8/8/7b/8 w - - 0 1"]
 [Section "Bishop Endgames"]
-[Topic "Too few squares for the bishop"]
+[Topic "Too Few Squares for the Bishop"]
 
 { Position given as a starting diagram.
 
-Position 56: Bishop and pawn vs. bishop [Too few squares for the bishop] [%csl Gc6,Yc8] }
+Position 56: Too Few Squares for the Bishop [Too Few Squares for the Bishop] [%csl Gc6,Yc8] }
 1. Bh4 Kb5 $1 2. Bf2 Ka6 $1
 { Black aims to prevent the enemy bishop's access to a7. } 3. Bc5 $1
 { This move takes control of the important d6-square. } ( 3. Be3 Bd6 $1 4. Bg5
@@ -495,15 +547,19 @@ Ba7 11. Bf2 { Now there is no square left for the black bishop. } 1-0
 [Black "Black"]
 [Result "1/2-1/2"]
 [SetUp "1"]
-[FEN "3b4/8/8/3K1k2/1P6/2B5/8/8 w - - 0 1"]
+[FEN "3b4/8/8/3K1k2/1P6/2B5/8/8 b - - 0 1"]
 [Section "Bishop Endgames"]
-[Topic "Implementation of a counter plan"]
+[Topic "Implementation of a Counter Plan"]
 
 { Position given as a starting diagram.
 
-Position 57: Bishop and pawn vs. bishop [Implementation of a counter plan]
-
-back again. If the bishop got access to a5, White would win the game. ½-½ [%csl Gf5,Yd5] }
+Position 57: Implementation of a Counter Plan [Implementation of a Counter Plan] [%csl Gf5,Yd5] }
+1... Kf4 $1 2. Bd4 ( 2. Be5+ Ke3 3. b5 Kd3 4. Kc6 Kc4 $10
+{ The black king is on the spot in time. } ) 2... Kf3 $1 3. b5 ( 3. Bc5 Ke2 $1
+4. Kc6 Kd3 5. Kd7 Bg5 6. b5 Kc4 $10
+{ Again the black king reaches the pawn in time. } ) 3... Ke2 $1 4. Kc6 Kd3 5.
+Bb6 Bg5 6. Kb7 Kc4 7. Ka6 Kb3 $1 8. Bf2 Bd8 9. Be1 Ka4 $1
+{ The black king is back again. If the bishop got access to a5, White would win the game. }
 1/2-1/2
 
 
@@ -518,11 +574,11 @@ back again. If the bishop got access to a5, White would win the game. ½-½ [%cs
 [SetUp "1"]
 [FEN "8/2k1b3/2P5/3KPB2/8/8/8/8 w - - 0 1"]
 [Section "Bishop Endgames"]
-[Topic "Two disconnected extra pawns"]
+[Topic "Two Disconnected Extra Pawns"]
 
 { Position given as a starting diagram.
 
-Position 58: Bishop and pawns vs. bishop [Two disconnected extra pawns] [%csl Gc7,Yd5] }
+Position 58: Two Disconnected Extra Pawns [Two Disconnected Extra Pawns] [%csl Gc7,Yd5] }
 1. Ke6 Bb4 2. Be4 Kd8 3. Kf7 Ba3 4. e6 Bb4
 { White cannot improve his position. } 1/2-1/2
 
@@ -534,18 +590,18 @@ Position 58: Bishop and pawns vs. bishop [Two disconnected extra pawns] [%csl Gc
 [Round "59"]
 [White "White"]
 [Black "Black"]
-[Result "*"]
+[Result "1-0"]
 [SetUp "1"]
 [FEN "4k3/8/4PP2/4K3/1b6/8/4B3/8 w - - 0 1"]
 [Section "Bishop Endgames"]
-[Topic "Position 59"]
+[Topic "Two Connected Extra Pawns"]
 
 { Position given as a starting diagram.
 
-Position 59: Position 59
-
-Bishop and pawns vs. bishop Position [Two connected extra pawns] [%csl Ge8,Ye5] }
-*
+Position 59: Two Connected Extra Pawns [Two Connected Extra Pawns] [%csl Ge8,Ye5] }
+1. Bb5+ Kf8 ( 1... Kd8 2. Kf5 Bc5 3. Kg6 $18
+{ The pawn will promote to a queen. } ) 2. Kd5 Ba3 3. Kc6 Bb4 4. Kd7
+{ Black cannot stop promotion of one of the white pawns. } 1-0
 
 
 
@@ -559,11 +615,11 @@ Bishop and pawns vs. bishop Position [Two connected extra pawns] [%csl Ge8,Ye5] 
 [SetUp "1"]
 [FEN "8/4k3/8/3P4/b3P3/4K3/3B4/8 b - - 0 1"]
 [Section "Bishop Endgames"]
-[Topic "Two connected extra pawns"]
+[Topic "Two Connected Extra Pawns"]
 
 { Position given as a starting diagram.
 
-Position 60: Bishop and pawns vs. bishop [Two connected extra pawns] [%csl Ge7,Ye3] }
+Position 60: Two Connected Extra Pawns [Two Connected Extra Pawns] [%csl Ge7,Ye3] }
 1... Be8 $1 { The bishop should be placed in an active position. } 2. Bb4+ Kd7
 $1 { bishop to h5 } 3. e5 { king to e8 king to f6 bishop to g8! king to g7 } (
 3. Kd4 Bf7 4. Ke5 { A } ) ( 3. e5 { bishop to f3 } ) ( 3. d6
@@ -583,15 +639,22 @@ $1 { bishop to h5 } 3. e5 { king to e8 king to f6 bishop to g8! king to g7 } (
 [SetUp "1"]
 [FEN "6k1/2b2pp1/p6p/8/8/7P/PP3PP1/4B1K1 w - - 0 1"]
 [Section "Bishop Endgames"]
-[Topic "Winning with extra material"]
+[Topic "Winning with Extra Material"]
 
 { Position given as a starting diagram.
 
-Position 61: Bishop and pawns vs. bishop,and pawns [Winning with extra material]
-
-bishop to e5 [%csl Gg8,Yg1] }
-1. f4 Bb8 { b7+ king to d8 } ( 1... Bb6+
-{ king to e7 bishop to c7 The b7-pawn will promote to a queen. } ) 1-0
+Position 61: Winning with Extra Material [Winning with Extra Material] [%csl Gg8,Yg1] }
+1. Kf1 Kf8 2. Ke2 Ke8 3. Kd3
+{ The king is heading for c4 in order to support creating a passed pawn. } 3...
+Kd7 4. Kc4 Kc6 5. Bc3 g6 6. b4 Bb6 7. f3 Bc7 8. a4 Bb6 9. Bd4
+{ The bishop has also achieved a strong central position. } 9... Bc7
+{ The exchange of bishops would transpose to a lost pawn endgame. } 10. b5+
+axb5+ 11. axb5+ Kb7 ( 11... Kd6 12. Bc5+ Kd7 13. b6 Bg3 14. Kd5 Bf4 15. Bd4 $18
+) 12. Kd5 Bb8 ( 12... Bf4 13. Be5 Be3 14. Kd6 $18
+{ Iinfiltration by the white king of the opponent's position proves to be decisive. }
+) 13. Bf2 $1 Bc7 14. g3 h5 15. h4 Bb8 16. b6 $1 { Black gets into zugzwang. }
+16... Kc8 17. Kc6 Be5 18. f4 Bb8 19. b7+ Kd8 20. Bb6+ Ke7 21. Bc7
+{ The b7-pawn will promote to a queen. } 1-0
 
 
 
@@ -605,11 +668,11 @@ bishop to e5 [%csl Gg8,Yg1] }
 [SetUp "1"]
 [FEN "8/p5pk/1p3pbp/2p5/2P5/1P2PBPP/P6K/8 b - - 0 1"]
 [Section "Bishop Endgames"]
-[Topic "Pawns on the squares of  B"]
+[Topic "Pawns on the Squares of B"]
 
 { Position given as a starting diagram.
 
-Position 62: Bishop and pawns vs. bishp,and pawns [Pawns on the squares of  B] [%csl Gh7,Yh2] }
+Position 62: Pawns on the Squares of B [Pawns on the Squares of B] [%csl Gh7,Yh2] }
 1... Bb1 2. a3 a5 $1 { This move undermines the white queenside pawns. } 3. Bd1
 Kg6 4. Kg2 Kf5 5. Kf3 Ke5
 { The white bishop can not move because of the threat } 6. Bc2
@@ -637,17 +700,21 @@ h5 { king to g3 } 9. h4 { king to f2 bishop to f5 } ( 9. Kg2
 [SetUp "1"]
 [FEN "2b3k1/5pp1/p6p/8/8/8/PP3PPP/4B1K1 w - - 0 1"]
 [Section "Bishop Endgames"]
-[Topic "Outside passed pawn"]
+[Topic "Outside Passed Pawn"]
 
 { Position given as a starting diagram.
 
-Position 63: Bishop and pawns vs. bishop,and pawns [Outside passed pawn] [%csl Gg8,Yg1] }
-1. h4 { king to c6 } ( 1. f3 { bishop to d5! king to f4 king to b5 } ) ( 1. g4
-$1
-{ h-pawn takes on g4 f-pawn takes on g4 with a winning advantage White wins as he will obtain a dangerous passed pawn. }
-) ( 1. g4
-{ king to c6 g-pawn takes on h5 g-pawn takes on h5 king to g3 king to b5 White cannot win. }
-) 1/2-1/2
+Position 63: Outside Passed Pawn [Outside Passed Pawn] [%csl Gg8,Yg1] }
+1. Kf1 Kf8 2. Ke2 Ke8 3. Kd3 Be6
+{ Prevents the white king's access to the c4-square. } 4. b3 ( 4. a4 Bb3 5. a5
+Ba4 $10 ) 4... Kd7 5. Bb4 g6 6. Kc3 Kc6 7. a4 Kb6 8. Bf8 h5 9. b4 Bd5 10. g3
+Be6 { White does not succeed in creating a passed pawn. } 11. Kd4 Bb3 $1
+{ It is useful to undermine the opponent's pawns. } 12. a5+ Kb5 13. Ke5 Be6 14.
+Kf6 Kc6
+{ Although the black king has been diverted the bishop is nevertheless able to defend the kingside pawns on his own. }
+15. Kg5 Kb5 16. h4 Kc6 17. f3 Bd5 $1 ( 17... Kb5 18. g4 $1 hxg4 19. fxg4 $18
+{ White wins as he will obtain a dangerous passed pawn. } ) 18. Kf4 Kb5 19. g4
+Kc6 20. gxh5 gxh5 21. Kg3 Kb5 { White cannot win. } 1/2-1/2
 
 
 
@@ -661,11 +728,11 @@ $1
 [SetUp "1"]
 [FEN "4k3/2K5/3P2p1/1p3bBp/p6P/P5P1/1P6/8 w - - 0 1"]
 [Section "Bishop Endgames"]
-[Topic "(Extra) Passed pawn in a draw position"]
+[Topic "(Extra) Passed Pawn in a Draw Position"]
 
 { Position given as a starting diagram.
 
-Position 64: Bishop and pawns vs. bishop,and pawns [(Extra) Passed pawn in a draw position] [%csl Ge8,Yc7] }
+Position 64: (Extra) Passed Pawn in a Draw Position [(Extra) Passed Pawn in a Draw Position] [%csl Ge8,Yc7] }
 1. Kb6 { Do not play } 1... Bd7 { White cannot improve his position. } ( 1...
 Bd3 $2 { after bishop to f5 . } 2. Kc6 $1 $18
 { as Black is helpless against the two threats of } ( 2. d7+
@@ -679,18 +746,21 @@ Bd3 $2 { after bishop to f5 . } 2. Kc6 $1 $18
 [Round "65"]
 [White "White"]
 [Black "Black"]
-[Result "*"]
+[Result "1/2-1/2"]
 [SetUp "1"]
 [FEN "b7/P7/6p1/5k1p/1P1K1B2/6P1/7P/8 w - - 0 1"]
 [Section "Bishop Endgames"]
-[Topic "Position 65"]
+[Topic "Two (Extra) Passed Pawns Without Support"]
 
 { Position given as a starting diagram.
 
-Position 65: Position 65
-
-Bishop and pawns vs. bishop,and pawns Position [Two passed pawns distant from each other] [%csl Gf5,Yd4] }
-*
+Position 65: Two (Extra) Passed Pawns Without Support [Two (Extra) Passed Pawns Without Support] [%csl Gf5,Yd4] }
+1. Kc5 Ke6 $1 { Black cuts off the enemy king. } 2. Kb6 Kd7 $1 3. b5
+{ Do not play } 3... Kc8 $1
+{ White cannot support his passed pawn in an effective manner. } ( 3... Bf3 $2
+4. a8=Q $1 Bxa8 5. Ka7 Bg2 6. Kb8 $18
+{ as White can re- trade the pawn in order to support his passed pawn which will guarantees the win. }
+) 1/2-1/2
 
 
 
@@ -704,11 +774,11 @@ Bishop and pawns vs. bishop,and pawns Position [Two passed pawns distant from ea
 [SetUp "1"]
 [FEN "b7/P7/P3k1p1/2B2p1p/5K1P/5PP1/8/8 w - - 0 1"]
 [Section "Bishop Endgames"]
-[Topic "Two passed pawns distant from each other"]
+[Topic "Two Passed Pawns Distant from Each Other"]
 
 { Position given as a starting diagram.
 
-Position 66: Bishop and pawns vs. bishop,and pawns [Two passed pawns distant from each other] [%csl Ge6,Yf4] }
+Position 66: Two Passed Pawns Distant from Each Other [Two Passed Pawns Distant from Each Other] [%csl Ge6,Yf4] }
 1. Kg5 ( 1. Kg5 Be4 { bishop to g3 king to g7 bishop to e5 } ) 1... Kf7 ( 1...
 Bxf3 2. Kxg6 Ke5 3. Be3 Ke6 4. Bf4 $18 { Black will lose another pawn. } ) 2.
 f4 $1 { A surprising move. } ( 2. g4 hxg4 $1 3. fxg4 fxg4 4. Kxg4 Ke6 5. Kg5
@@ -740,36 +810,32 @@ $18 { The f-pawn will bring about the decision. } ) 14. Kxh5 $1 g3 15. Bxg3 Kf6
 [Black "Black"]
 [Result "1-0"]
 [SetUp "1"]
-[FEN "8/5k2/5n2/5K2/8/5B2/8/4B3 b - - 0 1"]
+[FEN "8/5k2/5n2/5K2/8/5B2/8/4B3 w - - 0 1"]
 [Section "Bishop Endgames"]
-[Topic "Loss of the knight"]
+[Topic "Loss of the Knight"]
 
 { Position given as a starting diagram.
 
-Position 67: Two bishops vs. knight [Loss of the knight]
-
-Thereafter the black king is forced to the corner. king to h8 [%csl Gf7,Yf5] }
-1... Nd7 ( 1... Kg8 2. Bd5+ Kf8 3. Kg6 $18 ) ( 1... Kg8
-{ bishop to e8 king to h7 } 2. Kxf6 { king to h6 } ) ( 1... Kg8 ) 2. Bd5+ Kg7
-3. Bc4 Nf8 4. Bc3+ Kh6 5. Bf7
-{ This restricts ths black king's freedom of movement. } 5... Nh7 6. Be8 Nf8 7.
-Bb2 Nh7 8. Bd4 Nf8 9. Kf6 Nh7+ 10. Kf7 Ng5+ 11. Kg8
-{ Denies the black king access to the h7- square. } 11... Nf3 12. Be3+ Ng5
-{ knight to f8 king to h7 Thereafter White winning the knight. king to f7 knight to g6 bishop to f5 with a winning advantage knight to f8 }
-13. Kf8 $18
-{ After the loss of the knight Black will be mated within a few moves. bishop to c3 king to e8 }
-( 13. Bh5 ) ( 13. Bd2 { king to h7 bishop to b4 } ) ( 13. Bf7 $18 ) ( 13. Bh5 )
-( 13. Kf8
-{ king to g6 king to g8 bishop to g4 knight to f8 king to f6 knight to h7 king to e7 knight to g5 bishop to f6! knight to e4 bishop to e6 bishop takes on e4?? Stalemate. knight to c5 knight to d2 king to f6 }
-13... Kh7
-{ bishop to f5 king to g8 bishop to h4 knight to c3 king to e6 knight to b5 }
-14. Bf2
-{ knight to c7 king to d7 knight to b5 bishop to d3 Black cannot prevent the loss of the knight. }
-) ( 13. Bh5
-{ knight to g6 king to f6 Be aware of bishop takes on f6 as Black will be stalemate. knight to h8 bishop to e2 king to h7 bishop to c4 king to h6 bishop to d3 }
-13... Kxh5 14. Kg7 $18 ) ( 13. Bf2
-{ knight to a6 king to d6 with a winning advantage White succeeds to win the knight. }
-) ( 13. Kf8 { bishop to d3 knight to b3 } ) ( 13. Bf2 $18 ) 1-0
+Position 67: Loss of the Knight [Loss of the Knight] [%csl Gf7,Yf5] }
+1. Bb4 $1 { This limits the black pieces' action radius. } 1... Nh7 ( 1... Ng8
+2. Bd5+ Kg7 3. Kg5 Kh7 4. Bf8 $1
+{ Thereafter the black king is forced to the corner. } 4... Kh8 5. Be4 $18
+{ Black loses his knight. } ) ( 1... Nd7 2. Bd5+ Kg7 3. Bc4 Nf8 4. Bc3+ Kh6 5.
+Bf7 { This restricts ths black king's freedom of movement. } 5... Nh7 6. Be8
+Nf8 7. Bb2 Nh7 8. Bd4 Nf8 9. Kf6 Nh7+ 10. Kf7 Ng5+ 11. Kg8
+{ Denies the black king access to the h7- square. } 11... Nf3 12. Be3+ Ng5 13.
+Kf8 $18
+{ After the loss of the knight Black will be mated within a few moves. } ) 2.
+Bc3 Ke8 ( 2... Kg8 3. Bd5+ Kf8 4. Kg6 $18 ) ( 2... Nf8 3. Bh5+ Kg8 4. Be8 Kh7
+5. Kf6 Kh6 6. Bd2+ Kh7 7. Bb4 Kg8 8. Bf7+ $18 ) 3. Bh5+ Kf8 4. Kg6 Kg8 5. Bg4
+Nf8+ 6. Kf6 Nh7+ ( 6... Kh7 { Thereafter White winning the knight. } 7. Kf7 Ng6
+8. Bf5 $18 ) 7. Ke7 Ng5 ( 7... Nf8 8. Bh5 Ng6+ 9. Kf6
+{ Be aware of bishop takes on f6 as Black will be stalemate. } 9... Nh8 10. Be2
+Kh7 11. Bc4 Kh6 12. Bd3 Kh5 13. Kg7 $18 ) 8. Bf6 $1 Ne4 9. Be6+ Kh7 10. Bf5+
+Kg8 11. Bh4 ( 11. Bxe4 $4 { Stalemate. } ) 11... Nc3 ( 11... Nc5 12. Bf2 Na6
+13. Kd6 $18 { White succeeds to win the knight. } ) ( 11... Nd2 12. Kf6 Kf8 13.
+Bd3 Nb3 14. Bf2 $18 ) 12. Ke6 Nb5 13. Bf2 Nc7+ 14. Kd7 Nb5 15. Bd3
+{ Black cannot prevent the loss of the knight. } 1-0
 
 
 
