@@ -1,0 +1,785 @@
+\documentclass[12pt,twoside]{article}
+\usepackage[a4paper, margin=2.0cm]{geometry}
+\usepackage{fontspec}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+\usepackage{tocloft}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{tcolorbox}
+\usepackage{chess_macros}
+
+\raggedright
+\pagestyle{plain}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\renewcommand{\diagramscale}{0.82\linewidth}
+\setlength{\columnsep}{1.2cm}
+
+% Compact solutioncard spacing for balanced 5-page solutions layout
+\renewcommand{\solutioncard}[4]{%
+  \begin{minipage}{\linewidth}
+  \raggedright
+  \noindent{\large\bfseries #1}\quad\textbf{#2}\par
+  \vspace{2pt}
+  \noindent{\small\textit{#3}}\par
+  \vspace{3pt}
+  #4\par
+  \end{minipage}
+  \vspace{0.32cm}\par
+}
+
+% Dotted leaders and depth for Table of Contents
+\setcounter{tocdepth}{2}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftsubsecleader}{\cftdotfill{\cftdotsep}}
+\setlength{\cftbeforesecskip}{8pt plus 2pt minus 1pt}
+\setlength{\cftbeforesubsecskip}{4pt plus 1pt minus 1pt}
+
+\begin{document}
+
+\begin{titlepage}
+    \centering
+    \vspace*{8.0cm}
+    {\Huge \textbf{Assorted Checkmates in One}\par}
+    \vspace{1.5cm}
+    {\Large GarryMarkus\par}
+    \vfill
+\end{titlepage}
+
+\clearpage
+\pagenumbering{roman}
+\tableofcontents
+\clearpage
+
+\pagenumbering{arabic}
+\setcounter{page}{1}
+% =========================================================================
+% Theory Page 1: Basic & Helper Checkmates
+% =========================================================================
+\section*{Chapter 04: Assorted Checkmates in One}
+\addcontentsline{toc}{section}{Assorted Checkmates in One}
+
+Checkmate ends the game immediately. Calculating and delivering the final blow requires scanning the enemy king, identifying all flight squares, and finding a checking move that leaves the opponent with no legal response.
+
+\vspace{0.10cm}
+Checkmates in one divide into four primary categories:
+\begin{itemize}[leftmargin=1.4em, noitemsep, topsep=1pt, parsep=0pt]
+  \item \textbf{Basic checkmates:} checking from a distance with flight squares cut off.
+  \item \textbf{Helper checkmates:} contact check adjacent to the king, guarded by a friendly unit.
+  \item \textbf{Battery checkmates:} two aligned pieces attack together along a rank, file, or diagonal.
+  \item \textbf{Back rank checkmates:} major piece attacks the back rank behind an unmoved pawn shield.
+\end{itemize}
+
+\vspace{0.12cm}
+\subsection*{1. Basic Checkmates}
+\addcontentsline{toc}{subsection}{1. Basic Checkmates}
+
+In a basic checkmate, the king is checked from a safe distance while an auxiliary unit boxes in the king.
+
+\vspace{0.08cm}
+\noindent
+\begin{minipage}[t]{0.48\textwidth}
+  \centering
+  \begin{minipage}{0.47\linewidth}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams_grayscale/4-1.png}
+  \end{minipage}\\
+  \vspace{1.0mm}
+  \textbf{Diagram 4-1: Initial Position}
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.48\textwidth}
+  \centering
+  \begin{minipage}{0.47\linewidth}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams_grayscale/4-2.png}
+  \end{minipage}\\
+  \vspace{1.0mm}
+  \textbf{Diagram 4-2: After 1.Rb8\#}
+\end{minipage}
+
+\vspace{0.10cm}
+In Diagram 4-1, White's king on f6 boxes in Black's king on the eighth rank. White checks with \textbf{1.Rb8\#} (Diagram 4-2). Black cannot escape to the seventh rank due to White's king, completing checkmate.
+
+\vspace{0.14cm}
+\subsection*{2. Helper (Supporting) Checkmates}
+\addcontentsline{toc}{subsection}{2. Helper (Supporting) Checkmates}
+
+A helper checkmate occurs at close contact: the checking piece attacks directly adjacent to the king, protected by a helper unit so that the king cannot capture it.
+
+\vspace{0.08cm}
+\noindent
+\begin{minipage}[t]{0.48\textwidth}
+  \centering
+  \begin{minipage}{0.47\linewidth}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams_grayscale/4-3.png}
+  \end{minipage}\\
+  \vspace{1.0mm}
+  \textbf{Diagram 4-3: Initial Position}
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.48\textwidth}
+  \centering
+  \begin{minipage}{0.47\linewidth}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams_grayscale/4-4.png}
+  \end{minipage}\\
+  \vspace{1.0mm}
+  \textbf{Diagram 4-4: After 1.Qb7\#}
+\end{minipage}
+
+\vspace{0.10cm}
+In Diagram 4-3, White's king on b6 guards a7, b7, and c7. White plays \textbf{1.Qb7\#} (Diagram 4-4). The queen attacks point-blank and Black cannot capture because the queen is guarded by the king.
+
+\clearpage
+% =========================================================================
+% Theory Page 2: Battery & Back Rank Checkmates
+% =========================================================================
+\subsection*{3. Battery Checkmates}
+\addcontentsline{toc}{subsection}{3. Battery Checkmates}
+
+A battery is formed when two friendly pieces that move along the same line (rank, file, or diagonal) align to attack together. In a battery, the rear piece protects the leading piece while magnifying the attacking pressure.
+
+\vspace{0.10cm}
+\noindent
+\begin{minipage}[t]{0.48\textwidth}
+  \centering
+  \begin{minipage}{0.47\linewidth}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams_grayscale/4-5.png}
+  \end{minipage}\\
+  \vspace{1.0mm}
+  \textbf{Diagram 4-5: Initial Position}
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.48\textwidth}
+  \centering
+  \begin{minipage}{0.47\linewidth}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams_grayscale/4-6.png}
+  \end{minipage}\\
+  \vspace{1.0mm}
+  \textbf{Diagram 4-6: After 1.Qxg7\#}
+\end{minipage}
+
+\vspace{0.12cm}
+In Diagram 4-5, White's rook on b7 and queen on d7 form a horizontal battery along the seventh rank. White crashes through with \textbf{1.Qxg7\#} (Diagram 4-6). The rook on b7 protects the queen on g7, leaving Black's king with no legal response.
+
+\vspace{0.18cm}
+\subsection*{4. Back Rank Checkmates}
+\addcontentsline{toc}{subsection}{4. Back Rank Checkmates}
+
+A back rank checkmate occurs when a rook or queen attacks along the opponent's back rank, and the king cannot step forward because friendly unmoved pawns block all escape squares.
+
+\vspace{0.10cm}
+\noindent
+\begin{minipage}[t]{0.48\textwidth}
+  \centering
+  \begin{minipage}{0.47\linewidth}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams_grayscale/4-7.png}
+  \end{minipage}\\
+  \vspace{1.0mm}
+  \textbf{Diagram 4-7: Initial Position}
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.48\textwidth}
+  \centering
+  \begin{minipage}{0.47\linewidth}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams_grayscale/4-8.png}
+  \end{minipage}\\
+  \vspace{1.0mm}
+  \textbf{Diagram 4-8: After 1.Rc8\#}
+\end{minipage}
+
+\vspace{0.12cm}
+In Diagram 4-7, Black's king is hemmed in by its pawns on f7, g7, and h7. White delivers checkmate with \textbf{1.Rc8\#} (Diagram 4-8). The rook sweeps the eighth rank, and the king has no flight squares.
+
+\vspace{0.20cm}
+The following 62 test exercises train rapid visual recognition across all four checkmate motifs. Scan candidate checks carefully to ensure the defense has zero legal replies.
+
+\clearpage
+% =========================================================================
+% Exercises Page (Exercises 4-1 to 4-6 - 3x2 Grid)
+% =========================================================================
+\section*{Exercises}
+\addcontentsline{toc}{section}{Exercises}
+\addcontentsline{toc}{subsection}{Exercises 4-1 to 4-6 (Basic Checkmates)}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams_grayscale/ex4-1.png}{Ex. 4-1}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex4-2.png}{Ex. 4-2}{1 pt}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams_grayscale/ex4-3.png}{Ex. 4-3}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex4-4.png}{Ex. 4-4}{1 pt}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams_grayscale/ex4-5.png}{Ex. 4-5}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex4-6.png}{Ex. 4-6}{1 pt}{\(\blacksquare\)}%
+
+\vspace*{\fill}
+\clearpage
+% =========================================================================
+% Exercises Page (Exercises 4-7 to 4-12 - 3x2 Grid)
+% =========================================================================
+\addcontentsline{toc}{subsection}{Exercises 4-7 to 4-12 (Basic Checkmates)}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams_grayscale/ex4-7.png}{Ex. 4-7}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex4-8.png}{Ex. 4-8}{1 pt}{\(\blacksquare\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams_grayscale/ex4-9.png}{Ex. 4-9}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex4-10.png}{Ex. 4-10}{1 pt}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams_grayscale/ex4-11.png}{Ex. 4-11}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex4-12.png}{Ex. 4-12}{1 pt}{\(\square\)}%
+
+\vspace*{\fill}
+\clearpage
+% =========================================================================
+% Exercises Page (Exercises 4-13 to 4-18 - 3x2 Grid)
+% =========================================================================
+\addcontentsline{toc}{subsection}{Exercises 4-13 to 4-18 (Basic Checkmates)}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams_grayscale/ex4-13.png}{Ex. 4-13}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex4-14.png}{Ex. 4-14}{1 pt}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams_grayscale/ex4-15.png}{Ex. 4-15}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex4-16.png}{Ex. 4-16}{1 pt}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams_grayscale/ex4-17.png}{Ex. 4-17}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex4-18.png}{Ex. 4-18}{1 pt}{\(\blacksquare\)}%
+
+\vspace*{\fill}
+\clearpage
+% =========================================================================
+% Exercises Page (Exercises 4-19 to 4-24 - 3x2 Grid)
+% =========================================================================
+\addcontentsline{toc}{subsection}{Exercises 4-19 to 4-24 (Basic Checkmates)}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams_grayscale/ex4-19.png}{Ex. 4-19}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex4-20.png}{Ex. 4-20}{1 pt}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams_grayscale/ex4-21.png}{Ex. 4-21}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex4-22.png}{Ex. 4-22}{1 pt}{\(\blacksquare\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams_grayscale/ex4-23.png}{Ex. 4-23}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex4-24.png}{Ex. 4-24}{1 pt}{\(\square\)}%
+
+\vspace*{\fill}
+\clearpage
+% =========================================================================
+% Exercises Page (Exercises 4-25 to 4-30 - 3x2 Grid)
+% =========================================================================
+\addcontentsline{toc}{subsection}{Exercises 4-25 to 4-30 (Basic Checkmates)}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams_grayscale/ex4-25.png}{Ex. 4-25}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex4-26.png}{Ex. 4-26}{1 pt}{\(\blacksquare\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams_grayscale/ex4-27.png}{Ex. 4-27}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex4-28.png}{Ex. 4-28}{1 pt}{\(\blacksquare\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams_grayscale/ex4-29.png}{Ex. 4-29}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex4-30.png}{Ex. 4-30}{1 pt}{\(\square\)}%
+
+\vspace*{\fill}
+\clearpage
+% =========================================================================
+% Exercises Page (Exercises 4-31 to 4-36 - 3x2 Grid)
+% =========================================================================
+\addcontentsline{toc}{subsection}{Exercises 4-31 to 4-36 (Helper Checkmates)}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams_grayscale/ex4-31.png}{Ex. 4-31}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex4-32.png}{Ex. 4-32}{1 pt}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams_grayscale/ex4-33.png}{Ex. 4-33}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex4-34.png}{Ex. 4-34}{1 pt}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams_grayscale/ex4-35.png}{Ex. 4-35}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex4-36.png}{Ex. 4-36}{1 pt}{\(\blacksquare\)}%
+
+\vspace*{\fill}
+\clearpage
+% =========================================================================
+% Exercises Page (Exercises 4-37 to 4-42 - 3x2 Grid)
+% =========================================================================
+\addcontentsline{toc}{subsection}{Exercises 4-37 to 4-42 (Helper Checkmates)}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams_grayscale/ex4-37.png}{Ex. 4-37}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex4-38.png}{Ex. 4-38}{1 pt}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams_grayscale/ex4-39.png}{Ex. 4-39}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex4-40.png}{Ex. 4-40}{1 pt}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams_grayscale/ex4-41.png}{Ex. 4-41}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex4-42.png}{Ex. 4-42}{1 pt}{\(\square\)}%
+
+\vspace*{\fill}
+\clearpage
+% =========================================================================
+% Exercises Page (Exercises 4-43 to 4-48 - 3x2 Grid)
+% =========================================================================
+\addcontentsline{toc}{subsection}{Exercises 4-43 to 4-48 (Helper Checkmates)}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams_grayscale/ex4-43.png}{Ex. 4-43}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex4-44.png}{Ex. 4-44}{1 pt}{\(\blacksquare\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams_grayscale/ex4-45.png}{Ex. 4-45}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex4-46.png}{Ex. 4-46}{1 pt}{\(\blacksquare\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams_grayscale/ex4-47.png}{Ex. 4-47}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex4-48.png}{Ex. 4-48}{1 pt}{\(\square\)}%
+
+\vspace*{\fill}
+\clearpage
+% =========================================================================
+% Exercises Page (Exercises 4-49 to 4-54 - 3x2 Grid)
+% =========================================================================
+\addcontentsline{toc}{subsection}{Exercises 4-49 to 4-54 (Battery Checkmates)}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams_grayscale/ex4-49.png}{Ex. 4-49}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex4-50.png}{Ex. 4-50}{1 pt}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams_grayscale/ex4-51.png}{Ex. 4-51}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex4-52.png}{Ex. 4-52}{1 pt}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams_grayscale/ex4-53.png}{Ex. 4-53}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex4-54.png}{Ex. 4-54}{1 pt}{\(\blacksquare\)}%
+
+\vspace*{\fill}
+\clearpage
+% =========================================================================
+% Exercises Page (Exercises 4-55 to 4-60 - 3x2 Grid)
+% =========================================================================
+\addcontentsline{toc}{subsection}{Exercises 4-55 to 4-60 (Battery Checkmates)}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams_grayscale/ex4-55.png}{Ex. 4-55}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex4-56.png}{Ex. 4-56}{1 pt}{\(\blacksquare\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams_grayscale/ex4-57.png}{Ex. 4-57}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex4-58.png}{Ex. 4-58}{1 pt}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams_grayscale/ex4-59.png}{Ex. 4-59}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex4-60.png}{Ex. 4-60}{1 pt}{\(\blacksquare\)}%
+
+\vspace*{\fill}
+\clearpage
+% =========================================================================
+% Exercises Page 11 (Exercises 4-61 to 4-62 & Checkmate Motifs Summary)
+% =========================================================================
+\addcontentsline{toc}{subsection}{Exercises 4-61 to 4-62 (Back Rank Checkmates)}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams_grayscale/ex4-61.png}{Ex. 4-61}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex4-62.png}{Ex. 4-62}{1 pt}{\(\square\)}%
+
+\vspace{0.8cm}
+\begin{tcolorbox}[colback=gray!6!white,colframe=black!60!white,title={\bfseries Checkmate Motifs Quick Reference},fonttitle=\bfseries]
+\small
+\begin{description}[leftmargin=1.8em,style=nextline]
+  \item[Basic Checkmate:] King checked from a distance (ranks, files, or diagonals) with escape paths cut off by friendly pieces or board boundaries.
+  \item[Helper Checkmate:] Direct contact check adjacent to the king. The checking piece is guarded by another friendly unit so the king cannot capture it.
+  \item[Battery Checkmate:] Two pieces sharing the same movement ray align to create overwhelming, unstoppable force along a file, rank, or diagonal.
+  \item[Back Rank Checkmate:] A major piece (rook or queen) attacks along the eighth or first rank while enemy pawns block forward escape.
+\end{description}
+\vspace{2pt}
+\textit{Solving Rule:} Always verify that every candidate check covers all flight squares, cannot be blocked by interposition, and cannot be captured.
+\end{tcolorbox}
+
+\vspace*{\fill}
+\clearpage
+% =========================================================================
+% Solutions Page 1 (Exercises 4-1 to 4-14)
+% =========================================================================
+\section*{Solutions}
+\addcontentsline{toc}{section}{Solutions}
+\addcontentsline{toc}{subsection}{Exercises 4-1 to 4-14}
+
+\vspace{0.20cm}
+\begin{multicols}{2}
+\raggedright
+\solutioncard{Ex. 4-1}{Book Ex. 53}{Assorted Checkmates \textbullet\ Basic Checkmate}{%
+\textbf{1.Rh8\#} \ptbadge{1 point}
+Checkmate ends the game immediately.
+}
+\solutioncard{Ex. 4-2}{Book Ex. 54}{Assorted Checkmates \textbullet\ Basic Checkmate}{%
+\textbf{1.Qb8\#} \ptbadge{1 point}
+Checkmate ends the game immediately.
+}
+\solutioncard{Ex. 4-3}{Book Ex. 55}{Assorted Checkmates \textbullet\ Basic Checkmate}{%
+\textbf{1.Nf7\#} \ptbadge{1 point}
+Checkmate ends the game immediately.
+}
+\solutioncard{Ex. 4-4}{Book Ex. 56}{Assorted Checkmates \textbullet\ Basic Checkmate}{%
+\textbf{1.Bf6\#} \ptbadge{1 point}
+Checkmate ends the game immediately.
+}
+\solutioncard{Ex. 4-5}{Book Ex. 57}{Assorted Checkmates \textbullet\ Basic Checkmate}{%
+\textbf{1.Qg6\#} \ptbadge{1 point}
+Checkmate ends the game immediately.
+}
+\solutioncard{Ex. 4-6}{Book Ex. 58}{Assorted Checkmates \textbullet\ Basic Checkmate}{%
+\textbf{1...Ne2\#} \ptbadge{1 point}
+Checkmate ends the game immediately.
+}
+\solutioncard{Ex. 4-7}{Book Ex. 59}{Assorted Checkmates \textbullet\ Basic Checkmate}{%
+\textbf{1.Qxh7\#} \ptbadge{1 point}
+Checkmate ends the game immediately.
+}
+\columnbreak
+\solutioncard{Ex. 4-8}{Book Ex. 60}{Assorted Checkmates \textbullet\ Basic Checkmate}{%
+\textbf{1...Nf2\#} \ptbadge{1 point}
+Checkmate ends the game immediately.
+}
+\solutioncard{Ex. 4-9}{Book Ex. 61}{Assorted Checkmates \textbullet\ Basic Checkmate}{%
+\textbf{1...Nxc2\#} \ptbadge{1 point}
+The rook cuts off the b-file while the knight attacks the king on a1.
+}
+\solutioncard{Ex. 4-10}{Book Ex. 62}{Assorted Checkmates \textbullet\ Basic Checkmate}{%
+\textbf{1.Qxd8\#} \ptbadge{1 point}
+The rook on a6 cuts off the a-file while the queen attacks the king and takes away the c7-square.
+}
+\solutioncard{Ex. 4-11}{Book Ex. 63}{Assorted Checkmates \textbullet\ Basic Checkmate}{%
+\textbf{1...Rh5\#} \ptbadge{1 point}
+The bishop on f3 prevents the king from moving off of the h-file.
+}
+\solutioncard{Ex. 4-12}{Book Ex. 64}{Assorted Checkmates \textbullet\ Basic Checkmate}{%
+\textbf{1.Ba6\#} \ptbadge{1 point}
+The two bishops finish off the king.
+}
+\solutioncard{Ex. 4-13}{Book Ex. 65}{Assorted Checkmates \textbullet\ Basic Checkmate}{%
+\textbf{1.Rh8\#} \ptbadge{1 point}
+The pawn on f6 stops the king from moving forward while the rook on h8 attacks the 8th rank.
+}
+\solutioncard{Ex. 4-14}{Book Ex. 66}{Assorted Checkmates \textbullet\ Basic Checkmate}{%
+\textbf{1.Nf6\#} \ptbadge{1 point}
+Notice that Black’s own pieces prevent the king from moving. This type of checkmate is called ‘smothered checkmate’ and will be discussed in detail later in the book.
+}
+\end{multicols}
+\clearpage
+% =========================================================================
+% Solutions Page 2 (Exercises 4-15 to 4-28)
+% =========================================================================
+\section*{Solutions (continued)}
+\addcontentsline{toc}{subsection}{Exercises 4-15 to 4-28}
+
+\vspace{0.20cm}
+\begin{multicols}{2}
+\raggedright
+\solutioncard{Ex. 4-15}{Book Ex. 67}{Assorted Checkmates \textbullet\ Basic Checkmate}{%
+\textbf{1.Rd4\#} \ptbadge{1 point}
+Black’s king is trapped and surrounded by all of White’s kingside pieces.
+}
+\solutioncard{Ex. 4-16}{Book Ex. 68}{Assorted Checkmates \textbullet\ Basic Checkmate}{%
+\textbf{1.Qh8\#} \ptbadge{1 point}
+Notice that Black’s queen is preventing the king from escaping.
+}
+\solutioncard{Ex. 4-17}{Book Ex. 69}{Assorted Checkmates \textbullet\ Basic Checkmate}{%
+\textbf{1...Qxh3\#} \ptbadge{1 point}
+The queen and pawn corner the king.
+}
+\solutioncard{Ex. 4-18}{Book Ex. 70}{Assorted Checkmates \textbullet\ Basic Checkmate}{%
+\textbf{1...Nb4\#} \ptbadge{1 point}
+The pawn on e5 prevents the king from moving to d4, while the queen cuts off the 2nd rank.
+}
+\solutioncard{Ex. 4-19}{Book Ex. 71}{Assorted Checkmates \textbullet\ Basic Checkmate}{%
+\textbf{1.Nh6\#} \ptbadge{1 point}
+Very nice move! The knight attacks the king and the f7- square, while the queen attacks the a1-h8 diagonal.
+}
+\solutioncard{Ex. 4-20}{Book Ex. 72}{Assorted Checkmates \textbullet\ Basic Checkmate}{%
+\textbf{1.Qa8\#} \ptbadge{1 point}
+The queen attacks the king while the rook on d1 prevents the king from running.
+}
+\solutioncard{Ex. 4-21}{Book Ex. 73}{Assorted Checkmates \textbullet\ Basic Checkmate}{%
+\textbf{1.Bd6\#} \ptbadge{1 point}
+The bishop attacks the king while the pawn covers e8 and the rook covers g-file.
+}
+\columnbreak
+\solutioncard{Ex. 4-22}{Book Ex. 74}{Assorted Checkmates \textbullet\ Basic Checkmate}{%
+\textbf{1...Qf1\#} \ptbadge{1 point}
+The king is trapped in the corner.
+}
+\solutioncard{Ex. 4-23}{Book Ex. 75}{Assorted Checkmates \textbullet\ Basic Checkmate}{%
+\textbf{1.Rh8\#} \ptbadge{1 point}
+The rook and king checkmate. The white rook attacks the king on the 8th rank, while White’s king prevents escape.
+}
+\solutioncard{Ex. 4-24}{Book Ex. 76}{Assorted Checkmates \textbullet\ Basic Checkmate}{%
+\textbf{1.Nd6\#} \ptbadge{1 point}
+Another ‘smothered checkmate’. The king cannot escape due to its own pieces.
+}
+\solutioncard{Ex. 4-25}{Book Ex. 77}{Assorted Checkmates \textbullet\ Basic Checkmate}{%
+\textbf{1...Rh1\#} \ptbadge{1 point}
+The rook attacks and protects the h-file, while the pawns prevent the king from moving to the g-file.
+}
+\solutioncard{Ex. 4-26}{Book Ex. 78}{Assorted Checkmates \textbullet\ Basic Checkmate}{%
+\textbf{1...Ra1\#} \ptbadge{1 point}
+The rook attacks the 1st rank while the knights prevents the king’s escape to the 2nd.
+}
+\solutioncard{Ex. 4-27}{Book Ex. 79}{Assorted Checkmates \textbullet\ Basic Checkmate}{%
+\textbf{1.Qe8\#} \ptbadge{1 point}
+The king is trapped by its own pieces.
+}
+\solutioncard{Ex. 4-28}{Book Ex. 80}{Assorted Checkmates \textbullet\ Basic Checkmate}{%
+\textbf{1...Rc7\#} \ptbadge{1 point}
+The rook attacks the king on the c-file, while Black’s rook and pawns take away the flight squares.
+}
+\end{multicols}
+\clearpage
+% =========================================================================
+% Solutions Page 3 (Exercises 4-29 to 4-42)
+% =========================================================================
+\section*{Solutions (continued)}
+\addcontentsline{toc}{subsection}{Exercises 4-29 to 4-42}
+
+\vspace{0.20cm}
+\begin{multicols}{2}
+\raggedright
+\solutioncard{Ex. 4-29}{Book Ex. 81}{Assorted Checkmates \textbullet\ Basic Checkmate}{%
+\textbf{1.Nh6\#} \ptbadge{1 point}
+The knight attacks the king while the queen attacks the diagonal.
+}
+\solutioncard{Ex. 4-30}{Book Ex. 82}{Assorted Checkmates \textbullet\ Helper Checkmate}{%
+\textbf{1.Rd5\#} \ptbadge{1 point}
+Checkmate ends the game immediately.
+}
+\solutioncard{Ex. 4-31}{Book Ex. 83}{Assorted Checkmates \textbullet\ Helper Checkmate}{%
+\textbf{1.Ra7\#} \ptbadge{1 point}
+This pattern is known as the ‘Arabian Checkmate’ and will be discussed in further detail later in the book.
+}
+\solutioncard{Ex. 4-32}{Book Ex. 84}{Assorted Checkmates \textbullet\ Helper Checkmate}{%
+\textbf{1.Rh8\#} \ptbadge{1 point}
+Checkmate ends the game immediately.
+}
+\solutioncard{Ex. 4-33}{Book Ex. 85}{Assorted Checkmates \textbullet\ Helper Checkmate}{%
+\textbf{1.Qf5\#} \ptbadge{1 point}
+The king protects the queen while Black’s own pawns prevent its escape.
+}
+\solutioncard{Ex. 4-34}{Book Ex. 86}{Assorted Checkmates \textbullet\ Helper Checkmate}{%
+\textbf{1.Qc7\#} \ptbadge{1 point}
+Checkmate ends the game immediately.
+}
+\solutioncard{Ex. 4-35}{Book Ex. 87}{Assorted Checkmates \textbullet\ Helper Checkmate}{%
+\textbf{1...Qxf2\#} \ptbadge{1 point}
+The bishop helps the queen and the king has no escape.
+}
+\columnbreak
+\solutioncard{Ex. 4-36}{Book Ex. 88}{Assorted Checkmates \textbullet\ Helper Checkmate}{%
+\textbf{1...Qg2\#} \ptbadge{1 point}
+The pawn helps the queen.
+}
+\solutioncard{Ex. 4-37}{Book Ex. 89}{Assorted Checkmates \textbullet\ Helper Checkmate}{%
+\textbf{1.Qxg7\#} \ptbadge{1 point}
+The bishop helps the queen.
+}
+\solutioncard{Ex. 4-38}{Book Ex. 90}{Assorted Checkmates \textbullet\ Helper Checkmate}{%
+\textbf{1.Qxf7\#} \ptbadge{1 point}
+The knight helps the queen.
+}
+\solutioncard{Ex. 4-39}{Book Ex. 91}{Assorted Checkmates \textbullet\ Helper Checkmate}{%
+\textbf{1...Rg1\#} \ptbadge{1 point}
+The bishop helps the rook.
+}
+\solutioncard{Ex. 4-40}{Book Ex. 92}{Assorted Checkmates \textbullet\ Helper Checkmate}{%
+\textbf{1.Qg7\#} \ptbadge{1 point}
+The pawn helps the queen.
+}
+\solutioncard{Ex. 4-41}{Book Ex. 93}{Assorted Checkmates \textbullet\ Helper Checkmate}{%
+\textbf{1.Qxf7\#} \ptbadge{1 point}
+The knight helps the queen.
+}
+\solutioncard{Ex. 4-42}{Book Ex. 94}{Assorted Checkmates \textbullet\ Helper Checkmate}{%
+\textbf{1.Qxh7\#} \ptbadge{1 point}
+The knight helps the queen.
+}
+\end{multicols}
+\clearpage
+% =========================================================================
+% Solutions Page 4 (Exercises 4-43 to 4-54)
+% =========================================================================
+\section*{Solutions (continued)}
+\addcontentsline{toc}{subsection}{Exercises 4-43 to 4-54}
+
+\vspace{0.20cm}
+\begin{multicols}{2}
+\raggedright
+\solutioncard{Ex. 4-43}{Book Ex. 95}{Assorted Checkmates \textbullet\ Helper Checkmate}{%
+\textbf{1.Qg7\#} \ptbadge{1 point}
+The knight helps the queen.
+}
+\solutioncard{Ex. 4-44}{Book Ex. 96}{Assorted Checkmates \textbullet\ Helper Checkmate}{%
+\textbf{1...Qxf2\#} \ptbadge{1 point}
+The knight helps the queen.
+}
+\solutioncard{Ex. 4-45}{Book Ex. 97}{Assorted Checkmates \textbullet\ Helper Checkmate}{%
+\textbf{1.Qf7\#} \ptbadge{1 point}
+The knight helps the queen.
+}
+\solutioncard{Ex. 4-46}{Book Ex. 98}{Assorted Checkmates \textbullet\ Helper Checkmate}{%
+\textbf{1...Qb2\#} \ptbadge{1 point}
+The rook helps the queen.
+}
+\solutioncard{Ex. 4-47}{Book Ex. 99}{Assorted Checkmates \textbullet\ Battery Checkmate}{%
+\textbf{1.Qf7\#} \ptbadge{1 point}
+The bishop helps the queen.
+}
+\solutioncard{Ex. 4-48}{Book Ex. 100}{Assorted Checkmates \textbullet\ Battery Checkmate}{%
+\textbf{1.Qxd7\#} \ptbadge{1 point}
+The rook helps the queen.
+}
+\columnbreak
+\solutioncard{Ex. 4-49}{Book Ex. 101}{Assorted Checkmates \textbullet\ Battery Checkmate}{%
+\textbf{1...Qh1\#} \ptbadge{1 point}
+Battery Checkmat The bishop helps the queen. 3-?, Checkmate in 1: Assorted: Battery Check 2021.The
+}
+\solutioncard{Ex. 4-50}{Book Ex. 102}{Assorted Checkmates \textbullet\ Battery Checkmate}{%
+\textbf{1.Qh7\#} \ptbadge{1 point}
+The bishop helps the queen.
+}
+\solutioncard{Ex. 4-51}{Book Ex. 103}{Assorted Checkmates \textbullet\ Battery Checkmate}{%
+\textbf{1.Qxf7\#} \ptbadge{1 point}
+The rook helps the queen.
+}
+\solutioncard{Ex. 4-52}{Book Ex. 104}{Assorted Checkmates \textbullet\ Battery Checkmate}{%
+\textbf{1.Qxd7\#} \ptbadge{1 point}
+The rook helps the queen.
+}
+\solutioncard{Ex. 4-53}{Book Ex. 105}{Assorted Checkmates \textbullet\ Battery Checkmate}{%
+\textbf{1...Qxf2\#} \ptbadge{1 point}
+The bishop helps the queen.
+}
+\solutioncard{Ex. 4-54}{Book Ex. 106}{Assorted Checkmates \textbullet\ Battery Checkmate}{%
+\textbf{1...Qxg2\#} \ptbadge{1 point}
+The rook helps the queen.
+}
+\end{multicols}
+\clearpage
+% =========================================================================
+% Solutions Page 5 (Exercises 4-55 to 4-62 \& Scoring Rubric)
+% =========================================================================
+\section*{Solutions (continued)}
+\addcontentsline{toc}{subsection}{Exercises 4-55 to 4-62 \& Scoring Rubric}
+
+\vspace{0.20cm}
+\begin{multicols}{2}
+\raggedright
+\solutioncard{Ex. 4-55}{Book Ex. 107}{Assorted Checkmates \textbullet\ Battery Checkmate}{%
+\textbf{1...Qxg2\#} \ptbadge{1 point}
+The bishop helps the queen.
+}
+\solutioncard{Ex. 4-56}{Book Ex. 108}{Assorted Checkmates \textbullet\ Battery Checkmate}{%
+\textbf{1...Rf1\#} \ptbadge{1 point}
+The queen helps the rook.
+}
+\solutioncard{Ex. 4-57}{Book Ex. 109}{Assorted Checkmates \textbullet\ Battery Checkmate}{%
+\textbf{1...Qxh2\#} \ptbadge{1 point}
+The bishop helps the queen.
+}
+\solutioncard{Ex. 4-58}{Book Ex. 110}{Assorted Checkmates \textbullet\ Back Rank Checkmate}{%
+\textbf{1.Rc8\#} \ptbadge{1 point}
+Checkmate ends the game immediately.
+}
+\columnbreak
+\solutioncard{Ex. 4-59}{Book Ex. 111}{Assorted Checkmates \textbullet\ Back Rank Checkmate}{%
+\textbf{1...Qd1\#} \ptbadge{1 point}
+Checkmate ends the game immediately.
+}
+\solutioncard{Ex. 4-60}{Book Ex. 112}{Assorted Checkmates \textbullet\ Back Rank Checkmate}{%
+\textbf{1...Qxd1\#} \ptbadge{1 point}
+Black found an unprotected piece and also a back rank checkmate!
+}
+\solutioncard{Ex. 4-61}{Book Ex. 113}{Assorted Checkmates \textbullet\ Back Rank Checkmate}{%
+\textbf{1...Rc1\#} \ptbadge{1 point}
+Black attacks the 1st rank and White’s pawn prevents the escape.
+}
+\solutioncard{Ex. 4-62}{Book Ex. 114}{Assorted Checkmates \textbullet\ Back Rank Checkmate}{%
+\textbf{1.Ra8\#} \ptbadge{1 point}
+White attacks the 8th rank and Black’s own pawns prevent escape.
+}
+\end{multicols}
+\vspace{0.6cm}
+\noindent{\Large\bfseries Scoring}\hfill{\normalsize\itshape (Maximum score: 62 points)}
+
+\vspace{0.30cm}
+{\centering
+\renewcommand{\arraystretch}{1.50}
+\begin{tabularx}{0.96\linewidth}{>{\raggedright\arraybackslash}m{4.2cm} >{\centering\arraybackslash}m{3.2cm} >{\raggedright\arraybackslash}X}
+\toprule
+\textbf{Score} & \textbf{Classification} & \textbf{Guidance} \\
+\midrule
+56 points and above & \textbf{Excellent} & Mastered checkmate in one with exceptional board vision. \\
+\midrule[0.3pt]
+48 points and above & \textbf{Good} & Strong tactical execution; continue sharpening peripheral vision. \\
+\midrule[0.3pt]
+36 points & \textbf{Pass mark} & Standard requirements achieved. \\
+\bottomrule
+\end{tabularx}\par
+}
+
+\vspace{0.45cm}
+{\centering
+\small\itshape If you scored less than 36 points, it is recommended to review the chapter theory and repeat the exercises solved incorrectly.\par
+}
+\clearpage
+\end{document}
