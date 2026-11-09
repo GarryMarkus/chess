@@ -128,7 +128,7 @@ Bxh1 { Black captures on h1. } 2. Kxh1 { White recaptures safely. } 1-0
 [Section "Theory"]
 [Topic "Guided Practice"]
 
-{ Guided Practice: Black to move. The knight on h8 is attacked by the rook on h1. Find a safe escape square. }
+{ Guided Practice: Black to move. Find the defensive move to avoid losing material. }
 1... Nf7
 { Running away saves the knight and maintains equality. Award 1 point. [%csl Gf7][%cal Wh8f7] }
 0-1
@@ -148,7 +148,7 @@ Bxh1 { Black captures on h1. } 2. Kxh1 { White recaptures safely. } 1-0
 [Section "Theory"]
 [Topic "Guided Practice"]
 
-{ Guided Practice: White to move. The rook in the corner is trapped. Use a minor piece to block the bishop's line of attack. }
+{ Guided Practice: White to move. Find the defensive move to avoid losing material. }
 1. Nc3
 { Blocking the diagonal attack protects the corner rook. Award 1 point. [%csl Gc3][%cal Wb1c3] }
 1-0
@@ -168,7 +168,7 @@ Bxh1 { Black captures on h1. } 2. Kxh1 { White recaptures safely. } 1-0
 [Section "Theory"]
 [Topic "Guided Practice"]
 
-{ Guided Practice: White to move. The knight on h1 is trapped in the corner and cannot move or be shielded. Protect it with the king. }
+{ Guided Practice: White to move. Find the defensive move to avoid losing material. }
 1. Kg1
 { Guarding the knight with the king avoids material loss. Award 1 point. [%csl Gg1][%cal Wf1g1] }
 1-0

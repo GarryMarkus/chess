@@ -35,7 +35,7 @@ Qxd3 { The pawn is defended. } 2. Qxd3 { White recaptures. } ) 0-1
 [Topic "Material Advantage"]
 
 { Position following the capture on e2. Black has won a knight and enjoys a decisive material plus. [%csl Ge2][%cal We8e2] }
-2. Qd1 { White reorganizes after the loss of material. } 0-1
+0-1
 
 
 
@@ -71,11 +71,9 @@ Qxd3 { The pawn is defended. } 2. Qxd3 { White recaptures. } ) 0-1
 [Section "Book Exercises"]
 [Topic "Capturing Free Pieces"]
 
-{ Test Exercise 1-1 (*): White to move. White has several captures. Examine candidate captures and locate the undefended piece. }
+{ Test Exercise 1-1 (*): White to move. Locate and capture the undefended piece. }
 1. Bxa7
-{ White wins the rook  for free. Award 5 points. [%csl Ga7][%cal We3a7] } ( 1.
-Rxc2 { Alternative capture attempt, but the piece is defended. } 1... Bxc2
-{ The piece is recaptured. } ) 1-0
+{ White wins the rook for free. Award 5 points. [%csl Ga7][%cal We3a7] } 1-0
 
 
 
@@ -92,10 +90,10 @@ Rxc2 { Alternative capture attempt, but the piece is defended. } 1... Bxc2
 [Section "Book Exercises"]
 [Topic "Capturing Free Pieces"]
 
-{ Test Exercise 1-2 (*): White to move. White could capture Black’s queen but it is defended by the pawn. Find the unprotected piece. }
+{ Test Exercise 1-2 (*): White to move. Locate and capture the undefended piece. }
 1. Qxb4
-{ White wins the bishop  for free. Award 3 points. [%csl Gb4][%cal Wb5b4] } (
-1. Qxc6 { Alternative capture attempt, but the piece is defended. } 1... bxc6
+{ White wins the bishop for free. Award 3 points. [%csl Gb4][%cal Wb5b4] } ( 1.
+Qxc6 { Alternative capture attempt, but the piece is defended. } 1... bxc6
 { The piece is recaptured. } ) 1-0
 
 
@@ -113,9 +111,9 @@ Rxc2 { Alternative capture attempt, but the piece is defended. } 1... Bxc2
 [Section "Book Exercises"]
 [Topic "Capturing Free Pieces"]
 
-{ Test Exercise 1-3 (*): Black to move. Black has multiple captures. Calculate each branch to locate the free piece. }
+{ Test Exercise 1-3 (*): Black to move. Locate and capture the undefended piece. }
 1... Bxd2
-{ Black wins the knight  for free. Award 3 points. [%csl Gd2][%cal Wh6d2] } 0-1
+{ Black wins the knight for free. Award 3 points. [%csl Gd2][%cal Wh6d2] } 0-1
 
 
 
@@ -132,11 +130,9 @@ Rxc2 { Alternative capture attempt, but the piece is defended. } 1... Bxc2
 [Section "Book Exercises"]
 [Topic "Capturing Free Pieces"]
 
-{ Test Exercise 1-4 (*): Black to move. Black can target two minor pieces. Determine which piece is undefended. }
+{ Test Exercise 1-4 (*): Black to move. Locate and capture the undefended piece. }
 1... Bxc5
-{ Black wins the knight  for free. Award 3 points. [%csl Gc5][%cal Wf8c5] } (
-1... Nxc3 { Alternative capture attempt, but the piece is defended. } 2. bxc3
-{ The piece is recaptured. } ) 0-1
+{ Black wins the knight for free. Award 3 points. [%csl Gc5][%cal Wf8c5] } 0-1
 
 
 
@@ -153,9 +149,9 @@ Rxc2 { Alternative capture attempt, but the piece is defended. } 1... Bxc2
 [Section "Book Exercises"]
 [Topic "Capturing Free Pieces"]
 
-{ Test Exercise 1-5 (*): White to move. Scan across the board to spot the unprotected piece. }
+{ Test Exercise 1-5 (*): White to move. Locate and capture the undefended piece. }
 1. Qxh5
-{ White wins the rook  for free. Award 5 points. [%csl Gh5][%cal We2h5] } 1-0
+{ White wins the rook for free. Award 5 points. [%csl Gh5][%cal We2h5] } 1-0
 
 
 
@@ -172,9 +168,9 @@ Rxc2 { Alternative capture attempt, but the piece is defended. } 1... Bxc2
 [Section "Book Exercises"]
 [Topic "Capturing Free Pieces"]
 
-{ Test Exercise 1-6 (*): Black to move. Scan across the board to spot the unprotected piece. }
+{ Test Exercise 1-6 (*): Black to move. Locate and capture the undefended piece. }
 1... Bxc3
-{ Black wins the knight  for free. Award 3 points. [%csl Gc3][%cal Wd4c3] } 0-1
+{ Black wins the knight for free. Award 3 points. [%csl Gc3][%cal Wd4c3] } 0-1
 
 
 
@@ -191,9 +187,9 @@ Rxc2 { Alternative capture attempt, but the piece is defended. } 1... Bxc2
 [Section "Book Exercises"]
 [Topic "Capturing Free Pieces"]
 
-{ Test Exercise 1-7 (*): White to move. Scan across the board to spot the unprotected piece. }
+{ Test Exercise 1-7 (*): White to move. Locate and capture the undefended piece. }
 1. Bxa8
-{ White wins the rook  for free. Award 5 points. [%csl Ga8][%cal Wg2a8] } 1-0
+{ White wins the rook for free. Award 5 points. [%csl Ga8][%cal Wg2a8] } 1-0
 
 
 
@@ -210,9 +206,9 @@ Rxc2 { Alternative capture attempt, but the piece is defended. } 1... Bxc2
 [Section "Book Exercises"]
 [Topic "Capturing Free Pieces"]
 
-{ Test Exercise 1-8 (*): White to move. Scan across the board to spot the unprotected piece. }
+{ Test Exercise 1-8 (*): White to move. Locate and capture the undefended piece. }
 1. Qxb3
-{ White wins the knight  for free. Award 3 points. [%csl Gb3][%cal Wb5b3] } 1-0
+{ White wins the knight for free. Award 3 points. [%csl Gb3][%cal Wb5b3] } 1-0
 
 
 
@@ -229,9 +225,9 @@ Rxc2 { Alternative capture attempt, but the piece is defended. } 1... Bxc2
 [Section "Book Exercises"]
 [Topic "Capturing Free Pieces"]
 
-{ Test Exercise 1-9 (*): Black to move. Scan across the board to spot the unprotected piece. }
+{ Test Exercise 1-9 (*): Black to move. Locate and capture the undefended piece. }
 1... Bxd2
-{ Black wins the bishop  for free. Award 3 points. [%csl Gd2][%cal Wh6d2] } 0-1
+{ Black wins the bishop for free. Award 3 points. [%csl Gd2][%cal Wh6d2] } 0-1
 
 
 
@@ -248,9 +244,9 @@ Rxc2 { Alternative capture attempt, but the piece is defended. } 1... Bxc2
 [Section "Book Exercises"]
 [Topic "Capturing Free Pieces"]
 
-{ Test Exercise 1-10 (*): Black to move. Scan across the board to spot the unprotected piece. }
+{ Test Exercise 1-10 (*): Black to move. Locate and capture the undefended piece. }
 1... Qxg5
-{ Black wins the knight  for free. Award 3 points. [%csl Gg5][%cal Wd8g5] } 0-1
+{ Black wins the knight for free. Award 3 points. [%csl Gg5][%cal Wd8g5] } 0-1
 
 
 
@@ -267,9 +263,9 @@ Rxc2 { Alternative capture attempt, but the piece is defended. } 1... Bxc2
 [Section "Book Exercises"]
 [Topic "Capturing Free Pieces"]
 
-{ Test Exercise 1-11 (*): Black to move. Scan across the board to spot the unprotected piece. }
+{ Test Exercise 1-11 (*): Black to move. Locate and capture the undefended piece. }
 1... Qxd5
-{ Black wins the knight  for free. Award 3 points. [%csl Gd5][%cal Wd8d5] } 0-1
+{ Black wins the knight for free. Award 3 points. [%csl Gd5][%cal Wd8d5] } 0-1
 
 
 
@@ -286,9 +282,9 @@ Rxc2 { Alternative capture attempt, but the piece is defended. } 1... Bxc2
 [Section "Book Exercises"]
 [Topic "Capturing Free Pieces"]
 
-{ Test Exercise 1-12 (*): Black to move. Scan across the board to spot the unprotected piece. }
+{ Test Exercise 1-12 (*): Black to move. Locate and capture the undefended piece. }
 1... Nxg6
-{ Black wins the rook  for free. Award 5 points. [%csl Gg6][%cal We5g6] } 0-1
+{ Black wins the rook for free. Award 5 points. [%csl Gg6][%cal We5g6] } 0-1
 
 
 
@@ -305,9 +301,9 @@ Rxc2 { Alternative capture attempt, but the piece is defended. } 1... Bxc2
 [Section "Book Exercises"]
 [Topic "Capturing Free Pieces"]
 
-{ Test Exercise 1-13 (*): White to move. Scan across the board to spot the unprotected piece. }
+{ Test Exercise 1-13 (*): White to move. Locate and capture the undefended piece. }
 1. Qxh5
-{ White wins the bishop  for free. Award 3 points. [%csl Gh5][%cal Wd5h5] } 1-0
+{ White wins the bishop for free. Award 3 points. [%csl Gh5][%cal Wd5h5] } 1-0
 
 
 
@@ -324,9 +320,9 @@ Rxc2 { Alternative capture attempt, but the piece is defended. } 1... Bxc2
 [Section "Book Exercises"]
 [Topic "Capturing Free Pieces"]
 
-{ Test Exercise 1-14 (*): White to move. Scan across the board to spot the unprotected piece. }
+{ Test Exercise 1-14 (*): White to move. Locate and capture the undefended piece. }
 1. Qxc8
-{ White wins the rook  for free. Award 5 points. [%csl Gc8][%cal Wg4c8] } 1-0
+{ White wins the rook for free. Award 5 points. [%csl Gc8][%cal Wg4c8] } 1-0
 
 
 
@@ -343,9 +339,9 @@ Rxc2 { Alternative capture attempt, but the piece is defended. } 1... Bxc2
 [Section "Book Exercises"]
 [Topic "Capturing Free Pieces"]
 
-{ Test Exercise 1-15 (*): Black to move. Scan across the board to spot the unprotected piece. }
+{ Test Exercise 1-15 (*): Black to move. Locate and capture the undefended piece. }
 1... Qxg5
-{ Black wins the knight  for free. Award 3 points. [%csl Gg5][%cal Wd8g5] } 0-1
+{ Black wins the knight for free. Award 3 points. [%csl Gg5][%cal Wd8g5] } 0-1
 
 
 
@@ -362,9 +358,9 @@ Rxc2 { Alternative capture attempt, but the piece is defended. } 1... Bxc2
 [Section "Book Exercises"]
 [Topic "Capturing Free Pieces"]
 
-{ Test Exercise 1-16 (*): Black to move. Scan across the board to spot the unprotected piece. }
+{ Test Exercise 1-16 (*): Black to move. Locate and capture the undefended piece. }
 1... Qxg5
-{ Black wins the bishop  for free. Award 3 points. [%csl Gg5][%cal Wa5g5] } 0-1
+{ Black wins the bishop for free. Award 3 points. [%csl Gg5][%cal Wa5g5] } 0-1
 
 
 
@@ -381,9 +377,9 @@ Rxc2 { Alternative capture attempt, but the piece is defended. } 1... Bxc2
 [Section "Book Exercises"]
 [Topic "Capturing Free Pieces"]
 
-{ Test Exercise 1-17 (*): Black to move. Scan across the board to spot the unprotected piece. }
+{ Test Exercise 1-17 (*): Black to move. Locate and capture the undefended piece. }
 1... Qxb2
-{ Black wins the bishop  for free. Award 3 points. [%csl Gb2][%cal We2b2] } 0-1
+{ Black wins the bishop for free. Award 3 points. [%csl Gb2][%cal We2b2] } 0-1
 
 
 
@@ -400,9 +396,9 @@ Rxc2 { Alternative capture attempt, but the piece is defended. } 1... Bxc2
 [Section "Book Exercises"]
 [Topic "Capturing Free Pieces"]
 
-{ Test Exercise 1-18 (*): Black to move. Scan across the board to spot the unprotected piece. }
+{ Test Exercise 1-18 (*): Black to move. Locate and capture the undefended piece. }
 1... Qxa2
-{ Black wins the rook  for free. Award 5 points. [%csl Ga2][%cal Wd5a2] } 0-1
+{ Black wins the rook for free. Award 5 points. [%csl Ga2][%cal Wd5a2] } 0-1
 
 
 
@@ -419,9 +415,9 @@ Rxc2 { Alternative capture attempt, but the piece is defended. } 1... Bxc2
 [Section "Book Exercises"]
 [Topic "Capturing Free Pieces"]
 
-{ Test Exercise 1-19 (*): Black to move. Scan across the board to spot the unprotected piece. }
+{ Test Exercise 1-19 (*): Black to move. Locate and capture the undefended piece. }
 1... Bxg4
-{ Black wins the queen  for free. Award 9 points. [%csl Gg4][%cal Wc8g4] } 0-1
+{ Black wins the queen for free. Award 9 points. [%csl Gg4][%cal Wc8g4] } 0-1
 
 
 
@@ -438,9 +434,9 @@ Rxc2 { Alternative capture attempt, but the piece is defended. } 1... Bxc2
 [Section "Book Exercises"]
 [Topic "Capturing Free Pieces"]
 
-{ Test Exercise 1-20 (*): White to move. Scan across the board to spot the unprotected piece. }
+{ Test Exercise 1-20 (*): White to move. Locate and capture the undefended piece. }
 1. Nxc5
-{ White wins the bishop  for free. Award 3 points. [%csl Gc5][%cal We4c5] } 1-0
+{ White wins the bishop for free. Award 3 points. [%csl Gc5][%cal We4c5] } 1-0
 
 
 

@@ -11,7 +11,7 @@
 [Section "Book Exercises"]
 [Topic "Intro to Defense"]
 
-{ Test Exercise 3-1 (*): White to move. Black's king is attacking the bishop. Find the only safe retreat square. }
+{ Test Exercise 3-1 (*): White to move. Find the defensive move to avoid losing material. }
 1. Ba6
 { Running away to the a6-square is the only move that saves the bishop. Award 1 point. [%csl Ga6][%cal Wb7a6] }
 1-0
@@ -31,11 +31,10 @@
 [Section "Book Exercises"]
 [Topic "Intro to Defense"]
 
-{ Test Exercise 3-2 (*): Black to move. The rook on g8 is trapped by White's bishops. Interpose a piece to block the diagonal. }
+{ Test Exercise 3-2 (*): Black to move. Find the defensive move to avoid losing material. }
 1... Ne6
 { Blocking the diagonal attack shields the rook from the bishop. Award 1 point. [%csl Ge6][%cal Wf8e6] }
-( 1... d5 { Alternative defensive attempt, but it is less effective. } 2. Bxd5
-{ The opponent refutes the attempt. } ) 0-1
+0-1
 
 
 
@@ -52,7 +51,7 @@
 [Section "Book Exercises"]
 [Topic "Intro to Defense"]
 
-{ Test Exercise 3-3 (*): Black to move. White's rook attacks the corner knight, which has no safe moves. Defend the piece with the king. }
+{ Test Exercise 3-3 (*): Black to move. Find the defensive move to avoid losing material. }
 1... Kb8
 { Defending the trapped knight with the king prevents material loss. Award 1 point. [%csl Gb8][%cal Wc8b8] }
 0-1
@@ -72,7 +71,7 @@
 [Section "Book Exercises"]
 [Topic "Intro to Defense"]
 
-{ Test Exercise 3-4 (*): White to move. White's knight is threatened by the bishop while the rook controls the b-file. Locate the only safe square. }
+{ Test Exercise 3-4 (*): White to move. Find the defensive move to avoid losing material. }
 1. Na3
 { The knight escapes to its only safe square. Award 1 point. [%csl Ga3][%cal Wb1a3] }
 1-0
@@ -92,7 +91,7 @@
 [Section "Book Exercises"]
 [Topic "Intro to Defense"]
 
-{ Test Exercise 3-5 (*): White to move. The bishop on b1 is pinned to the back rank. Use the rook to protect it. }
+{ Test Exercise 3-5 (*): White to move. Find the defensive move to avoid losing material. }
 1. Rg1
 { Guarding the bishop with the rook prevents material loss. Award 1 point. [%csl Gg1][%cal Wg6g1] }
 1-0
@@ -112,7 +111,7 @@
 [Section "Book Exercises"]
 [Topic "Intro to Defense"]
 
-{ Test Exercise 3-6 (*): Black to move. The knight on g2 is attacked by both white bishops. Safeguard the knight with your own bishop. }
+{ Test Exercise 3-6 (*): Black to move. Find the defensive move to avoid losing material. }
 1... Bd5
 { Defending the knight with the bishop prevents material loss. Award 1 point. [%csl Gd5][%cal Wf7d5] }
 0-1
@@ -132,7 +131,7 @@
 [Section "Book Exercises"]
 [Topic "Intro to Defense"]
 
-{ Test Exercise 3-7 (*): White to move. Black's knight attacks the e4-pawn. Use the knight to guard the central pawn. }
+{ Test Exercise 3-7 (*): White to move. Find the defensive move to avoid losing material. }
 1. Nd6
 { Guarding the central pawn maintains material equality. Award 1 point. [%csl Gd6][%cal Wc8d6] }
 1-0
@@ -152,7 +151,7 @@
 [Section "Book Exercises"]
 [Topic "Intro to Defense"]
 
-{ Test Exercise 3-8 (*): Black to move. White's queen attacks the trapped rook on h8. Guard the rook with the knight. }
+{ Test Exercise 3-8 (*): Black to move. Find the defensive move to avoid losing material. }
 1... Ng6
 { Guarding the trapped rook with the knight saves the exchange. Award 1 point. [%csl Gg6][%cal Wh4g6] }
 0-1
@@ -172,11 +171,10 @@
 [Section "Book Exercises"]
 [Topic "Intro to Defense"]
 
-{ Test Exercise 3-9 (*): White to move. Black's rook attacks the queen on h6. Find the only safe flight square for the queen. }
+{ Test Exercise 3-9 (*): White to move. Find the defensive move to avoid losing material. }
 1. Qc6
 { Retreating the queen avoids the rook attack safely. Award 1 point. [%csl Gc6][%cal Wh6c6] }
-( 1. Rg6+ { Alternative defensive attempt, but it is less effective. } 1...
-fxg6 { The opponent refutes the attempt. } 2. Qxg6+ ) 1-0
+1-0
 
 
 
@@ -193,7 +191,7 @@ fxg6 { The opponent refutes the attempt. } 2. Qxg6+ ) 1-0
 [Section "Book Exercises"]
 [Topic "Intro to Defense"]
 
-{ Test Exercise 3-10 (*): Black to move. White's queen threatens the rook on h8 along the long diagonal. Block the diagonal. }
+{ Test Exercise 3-10 (*): Black to move. Find the defensive move to avoid losing material. }
 1... Nf6
 { Interposing the knight shields the corner rook from the queen attack. Award 1 point. [%csl Gf6][%cal Wg8f6] }
 0-1
@@ -213,7 +211,7 @@ fxg6 { The opponent refutes the attempt. } 2. Qxg6+ ) 1-0
 [Section "Book Exercises"]
 [Topic "Intro to Defense"]
 
-{ Test Exercise 3-11 (*): Black to move. White's rook attacks the knight on d4. Find the only square where the knight can escape unharmed. }
+{ Test Exercise 3-11 (*): Black to move. Find the defensive move to avoid losing material. }
 1... Nc2
 { Escaping to c2 is the only square that avoids losing the knight. Award 1 point. [%csl Gc2][%cal Wd4c2] }
 0-1
@@ -233,7 +231,7 @@ fxg6 { The opponent refutes the attempt. } 2. Qxg6+ ) 1-0
 [Section "Book Exercises"]
 [Topic "Intro to Defense"]
 
-{ Test Exercise 3-12 (*): Black to move. White's bishop attacks the rook on a8. Interpose a piece to challenge the bishop. }
+{ Test Exercise 3-12 (*): Black to move. Find the defensive move to avoid losing material. }
 1... Bb7
 { Challenging the bishop blocks the diagonal and avoids the loss of the exchange. Award 1 point. [%csl Gb7][%cal Wc8b7] }
 0-1

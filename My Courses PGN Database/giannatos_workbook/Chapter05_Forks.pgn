@@ -653,7 +653,7 @@
 
 { Test Exercise 5-15 (Book Ex. 129): White to move. Find the fork to win material. }
 1. Rd5+ { The forking move attacks multiple targets. [%csl Gd5][%cal Wd4d5] }
-1... Qxd5 ( 1... Kg6
+1... Qxd5 ( 1... Kg6 2. Rxb5 axb5
 { Alternative defense, but material is still decisively lost. } ) 2. Rxd5+
 { White forks the king and queen using the mutual protection of the rook battery, winning the queen. Award 1 point. }
 1-0
@@ -821,9 +821,9 @@
 
 { Test Exercise 5-23 (Book Ex. 137): White to move. Find the fork to win material. }
 1. Qd3+ { The forking move attacks multiple targets. [%csl Gd3][%cal Wb3d3] }
-1... Kf7 { White forks the king and knight, winning a piece. Award 1 point. } (
-1... Nf5 2. Qxf5+ Qxf5+ 3. gxf5+
-{ Alternative defense, but material is still decisively lost. } ) 1-0
+1... Kf7 ( 1... Nf5 2. Qxf5+ Qxf5+ 3. gxf5+
+{ Alternative defense, but material is still decisively lost. } ) 2. Qxd4
+{ White forks the king and knight, winning a piece. Award 1 point. } 1-0
 
 
 
@@ -883,7 +883,7 @@
 
 { Test Exercise 5-26 (Book Ex. 140): Black to move. Find the fork to win material. }
 1... Qb4+ { The forking move attacks multiple targets. [%csl Gb4][%cal Wd6b4] }
-2. Kf1 ( 2. Nc3 Qb5
+2. Kf1 ( 2. Nc3 dxc3
 { Alternative defense, but material is still decisively lost. } ) 2... Qxb5+
 { Black forks the king and knight, winning decisive material. Award 1 point. }
 0-1

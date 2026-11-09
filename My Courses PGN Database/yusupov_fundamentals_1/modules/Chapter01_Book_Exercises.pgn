@@ -134,7 +134,7 @@ Test Exercise 1-5 (*): Black to move. Exploit the queen-bishop battery. [%csl Gh
 
 Test Exercise 1-6 (*): White to move. Crack open the opposing king position. [%csl Gh6,Gh8][%cal Wh5h6,Wh2h6] }
 1. Qxh6+ { Breaching the fortress along open lines. [%csl Gh6][%cal Wh5h6] }
-1... gxh6 ( 1... Kg8 2. Qxg7# { Direct mate. } ) 2. Rhxh6#
+1... gxh6 ( 1... Kg8 2. Rxg7# { Direct mate. } ) 2. Rhxh6#
 { Checkmate along the open h-file. Award 1 point. [%csl Gh6][%cal Wh6h8] } 1-0
 
 

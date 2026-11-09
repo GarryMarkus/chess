@@ -323,7 +323,7 @@ Ba6# { Boden's mate. } ) 3. Bxe3 bxa6 4. Bxa6+ Kb8 ( 4... Kc7 5. Bf4+
 [FEN "3r1rk1/pp3ppp/3pn3/1qpN4/5PP1/P5PQ/1PP5/1K1R4 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Section "Exercises"]
+[Section "Book Exercises"]
 [Topic "Anastasia's mate"]
 
 { Position given as a starting diagram.
@@ -350,7 +350,7 @@ Kxh7 3. Rh1#
 [FEN "6R1/2p1qr1k/1p1p1r1p/p3p3/2P1P3/2P3Q1/PP3P2/2K3R1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Section "Exercises"]
+[Section "Book Exercises"]
 [Topic "The queen + rook battery"]
 
 { Position given as a starting diagram.
@@ -374,7 +374,7 @@ Test Exercise 1-2 (*): White to move. Find the decisive continuation. [%csl Gh8,
 [FEN "2kr2nr/pp1n1ppp/2p1p3/8/1P1P1B2/2N2Q1P/1PPKBPP1/7q w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Section "Exercises"]
+[Section "Book Exercises"]
 [Topic "Boden's mate"]
 
 { Position given as a starting diagram.
@@ -397,7 +397,7 @@ Test Exercise 1-3 (*): White to move. Find the tactical breakthrough. [%csl Gc6,
 [FEN "5r2/p3Qnkp/1p3Np1/2p3P1/3q4/5P2/PP3R2/4R1K1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Section "Exercises"]
+[Section "Book Exercises"]
 [Topic "The Arabian mate"]
 
 { Position given as a starting diagram.
@@ -420,7 +420,7 @@ Test Exercise 1-4 (*): White to move. Find the forced finish. [%csl Gf8,Gg8][%ca
 [FEN "r1b2r1k/ppb2ppB/3q4/8/2PN1n1Q/PP6/1B3PPP/R4RK1 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Section "Exercises"]
+[Section "Book Exercises"]
 [Topic "The queen + bishop battery"]
 
 { Position given as a starting diagram.
@@ -442,14 +442,14 @@ Test Exercise 1-5 (*): Black to move. Exploit the queen-bishop battery. [%csl Gh
 [FEN "5r1k/6p1/p2p1rRp/2pPpq1Q/8/PPp1P3/5P1R/K7 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Section "Exercises"]
+[Section "Book Exercises"]
 [Topic "Mate along open lines"]
 
 { Position given as a starting diagram.
 
 Test Exercise 1-6 (*): White to move. Crack open the opposing king position. [%csl Gh6,Gh8][%cal Wh5h6,Wh2h6] }
 1. Qxh6+ { Breaching the fortress along open lines. [%csl Gh6][%cal Wh5h6] }
-1... gxh6 ( 1... Kg8 2. Qxg7# { Direct mate. } ) 2. Rhxh6#
+1... gxh6 ( 1... Kg8 2. Rxg7# { Direct mate. } ) 2. Rhxh6#
 { Checkmate along the open h-file. Award 1 point. [%csl Gh6][%cal Wh6h8] } 1-0
 
 
@@ -464,7 +464,7 @@ Test Exercise 1-6 (*): White to move. Crack open the opposing king position. [%c
 [FEN "r1n3k1/pp2q2p/2ppr1pQ/4p3/8/2N4R/PPP3PP/5RK1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Section "Exercises"]
+[Section "Book Exercises"]
 [Topic "The queen + rook battery"]
 
 { Position given as a starting diagram.
@@ -488,7 +488,7 @@ Test Exercise 1-7 (*): White to move. Calculate the decisive deflection. [%csl G
 [FEN "4rr1k/p4pb1/5R1p/1p2q3/3p4/3P2R1/PP1Q2BP/7K w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Section "Exercises"]
+[Section "Book Exercises"]
 [Topic "Mate along open lines"]
 
 { Position given as a starting diagram.
@@ -512,7 +512,7 @@ Rxh6+ { This alternative is not so good, due to the king fleeing. } 1... Kg8 )
 [FEN "r4r1k/ppn4p/2p2N2/4P3/2pP1N2/5K2/PPP5/6R1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Section "Exercises"]
+[Section "Book Exercises"]
 [Topic "The Arabian mate"]
 
 { Position given as a starting diagram.
@@ -537,7 +537,7 @@ Test Exercise 1-9 (**): White to move. Set up the Arabian mate. [%csl Gg6,Gh7][%
 [FEN "k1r5/1p4pq/p7/5n2/3nQ3/P7/RPP2PPP/2B2RK1 b - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Section "Exercises"]
+[Section "Book Exercises"]
 [Topic "Anastasia's mate"]
 
 { Position given as a starting diagram.
@@ -565,7 +565,7 @@ Kh1 Qxh2+
 [FEN "5r1k/1p1br2p/pqnbpp2/3p4/3P4/P1NQ1N2/1PB2PPP/R3R1K1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Section "Exercises"]
+[Section "Book Exercises"]
 [Topic "The queen + bishop battery"]
 
 { Position given as a starting diagram.
@@ -589,7 +589,7 @@ Test Exercise 1-11 (**): White to move. Undermine the defense against the queen-
 [FEN "2kr1r2/pp1n3p/2p1bp2/8/5B2/8/PP2BP1P/2R1K1R1 w - - 0 1"]
 [SetUp "1"]
 [Annotator "Chess Analysis"]
-[Section "Exercises"]
+[Section "Book Exercises"]
 [Topic "Boden's mate"]
 
 { Position given as a starting diagram.
