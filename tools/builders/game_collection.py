@@ -18,11 +18,16 @@ class GameCollectionBuilder(BaseBuilder):
 
     def partition_games(self, games: List[chess.pgn.Game]) -> Dict[str, List[chess.pgn.Game]]:
         """
-        Partition games into balanced modules of up to 4 games each.
-        e.g., Part1_Games_01_to_04, Part2_Games_05_to_08, etc.
+        Partition games into balanced modules.
+        If a chapter contains a single game, creates Game_01 module.
+        If multiple games, partitions into chunks of up to 4 games.
         """
         n = len(games)
         parts: Dict[str, List[chess.pgn.Game]] = {}
+        if n == 1:
+            parts[f"Game_{self.chapter_num:02d}"] = games
+            return parts
+
         chunk_size = 4
         part_idx = 1
         for i in range(0, n, chunk_size):
