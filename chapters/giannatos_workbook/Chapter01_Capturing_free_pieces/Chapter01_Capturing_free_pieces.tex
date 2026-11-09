@@ -1,0 +1,359 @@
+\documentclass[12pt,twoside]{article}
+\usepackage[a4paper, margin=2.0cm]{geometry}
+\usepackage{fontspec}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+\usepackage{tocloft}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{chess_macros}
+
+\raggedright
+\pagestyle{plain}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\renewcommand{\diagramscale}{0.82\linewidth}
+\setlength{\columnsep}{1.2cm}
+
+% Dotted leaders and depth for Table of Contents
+\setcounter{tocdepth}{2}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftsubsecleader}{\cftdotfill{\cftdotsep}}
+\setlength{\cftbeforesecskip}{8pt plus 2pt minus 1pt}
+\setlength{\cftbeforesubsecskip}{4pt plus 1pt minus 1pt}
+
+\begin{document}
+
+\begin{titlepage}
+    \centering
+    \vspace*{8.0cm}
+    {\Huge \textbf{Capturing Free Pieces}\par}
+    \vspace{1.5cm}
+    {\Large GarryMarkus\par}
+    \vfill
+\end{titlepage}
+
+\clearpage
+\pagenumbering{roman}
+\tableofcontents
+\clearpage
+
+\pagenumbering{arabic}
+\setcounter{page}{1}
+
+% =========================================================================
+% Theory Page 1: Capturing Free Pieces
+% =========================================================================
+\section*{Chapter 01: Capturing Free Pieces}
+\addcontentsline{toc}{section}{Capturing Free Pieces}
+
+In this chapter, the instructional focus is on one of the most fundamental areas of chess vision: capturing unprotected pieces. Visualizing the entire board requires scanning all pieces across every file, rank, and diagonal to identify their targets. A piece that is unprotected and can be captured without compensation is referred to as \textit{en prise} (French: in take).
+
+\vspace{0.25cm}
+In the illustrative position below:
+\begin{enumerate}[leftmargin=1.8em]
+  \item The black bishop on b4 attacks the white bishop on d2.
+  \item The black queen on b5 attacks the white pawn on d3.
+  \item The black rook on e8 attacks the white knight on e2.
+\end{enumerate}
+
+\vspace{0.15cm}
+The only piece that is \textit{en prise} (completely undefended) is the knight on e2. The other white pieces under attack are protected by fellow defenders and do not count as free material. The correct continuation for Black is \textbf{1...Rxe2} (Diagram 1-2), capturing the unprotected knight and securing a decisive material advantage.
+
+\vspace{0.35cm}
+\noindent
+\begin{minipage}[t]{0.48\textwidth}
+  \centering
+  \begin{minipage}{\diagramscale}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{2pt}
+    \includegraphics[width=\linewidth]{build/diagrams/1-1.png}
+  \end{minipage}\\
+  \vspace{1.5mm}
+  \textbf{Diagram 1-1: Initial Position}
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.48\textwidth}
+  \centering
+  \begin{minipage}{\diagramscale}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{2pt}
+    \includegraphics[width=\linewidth]{build/diagrams/1-2.png}
+  \end{minipage}\\
+  \vspace{1.5mm}
+  \textbf{Diagram 1-2: After 1...Rxe2}
+\end{minipage}
+
+\vspace{0.45cm}
+\subsection*{Guided Practice}
+\addcontentsline{toc}{subsection}{Guided Practice}
+
+In the guided practice example, Black identifies the undefended target immediately: \textbf{1...Rxe2!}, winning 3 points of material. Attempting to capture defended pieces fails: \textbf{1...Bxd2 2.Qxd2} and \textbf{1...Qxd3 2.cxd3} merely trade or lose material because White's pieces are safeguarded.
+
+The following 20 test exercises train rapid visual identification of unprotected pieces across diverse tactical positions. Calculate candidate captures carefully before making your move.
+
+\clearpage
+
+% =========================================================================
+% Exercises Page 1 (Exercises 1 to 4)
+% =========================================================================
+\section*{Exercises}
+\addcontentsline{toc}{section}{Exercises}
+\addcontentsline{toc}{subsection}{Exercises 1-1 to 1-4}
+
+\vspace{0.35cm}
+\noindent
+\exblock{build/diagrams/ex1-1.png}{Ex. 1-1}{5 pts}{\(\square\)}%
+\hfill
+\exblock{build/diagrams/ex1-2.png}{Ex. 1-2}{3 pts}{\(\square\)}%
+
+\par\vspace{0.95cm}
+\noindent
+\exblock{build/diagrams/ex1-3.png}{Ex. 1-3}{3 pts}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams/ex1-4.png}{Ex. 1-4}{3 pts}{\(\blacksquare\)}%
+
+\vspace*{\fill}
+\clearpage
+
+% =========================================================================
+% Exercises Page 2 (Exercises 5 to 8)
+% =========================================================================
+\addcontentsline{toc}{subsection}{Exercises 1-5 to 1-8}
+
+\vspace*{0.35cm}
+\noindent
+\exblock{build/diagrams/ex1-5.png}{Ex. 1-5}{5 pts}{\(\square\)}%
+\hfill
+\exblock{build/diagrams/ex1-6.png}{Ex. 1-6}{3 pts}{\(\blacksquare\)}%
+
+\par\vspace{0.95cm}
+\noindent
+\exblock{build/diagrams/ex1-7.png}{Ex. 1-7}{5 pts}{\(\square\)}%
+\hfill
+\exblock{build/diagrams/ex1-8.png}{Ex. 1-8}{3 pts}{\(\square\)}%
+
+\vspace*{\fill}
+\clearpage
+
+% =========================================================================
+% Exercises Page 3 (Exercises 9 to 12)
+% =========================================================================
+\addcontentsline{toc}{subsection}{Exercises 1-9 to 1-12}
+
+\vspace*{0.35cm}
+\noindent
+\exblock{build/diagrams/ex1-9.png}{Ex. 1-9}{3 pts}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams/ex1-10.png}{Ex. 1-10}{3 pts}{\(\blacksquare\)}%
+
+\par\vspace{0.95cm}
+\noindent
+\exblock{build/diagrams/ex1-11.png}{Ex. 1-11}{3 pts}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams/ex1-12.png}{Ex. 1-12}{5 pts}{\(\blacksquare\)}%
+
+\vspace*{\fill}
+\clearpage
+
+% =========================================================================
+% Exercises Page 4 (Exercises 13 to 16)
+% =========================================================================
+\addcontentsline{toc}{subsection}{Exercises 1-13 to 1-16}
+
+\vspace*{0.35cm}
+\noindent
+\exblock{build/diagrams/ex1-13.png}{Ex. 1-13}{3 pts}{\(\square\)}%
+\hfill
+\exblock{build/diagrams/ex1-14.png}{Ex. 1-14}{5 pts}{\(\square\)}%
+
+\par\vspace{0.95cm}
+\noindent
+\exblock{build/diagrams/ex1-15.png}{Ex. 1-15}{3 pts}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams/ex1-16.png}{Ex. 1-16}{3 pts}{\(\blacksquare\)}%
+
+\vspace*{\fill}
+\clearpage
+
+% =========================================================================
+% Exercises Page 5 (Exercises 17 to 20)
+% =========================================================================
+\addcontentsline{toc}{subsection}{Exercises 1-17 to 20}
+
+\vspace*{0.35cm}
+\noindent
+\exblock{build/diagrams/ex1-17.png}{Ex. 1-17}{3 pts}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams/ex1-18.png}{Ex. 1-18}{5 pts}{\(\blacksquare\)}%
+
+\par\vspace{0.95cm}
+\noindent
+\exblock{build/diagrams/ex1-19.png}{Ex. 1-19}{9 pts}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams/ex1-20.png}{Ex. 1-20}{3 pts}{\(\square\)}%
+
+\vspace*{\fill}
+\clearpage
+
+% =========================================================================
+% Solutions Page 1 (Exercises 1 to 12)
+% =========================================================================
+\section*{Solutions}
+\addcontentsline{toc}{section}{Solutions}
+\addcontentsline{toc}{subsection}{Exercises 1-1 to 1-12}
+
+\vspace{0.25cm}
+\begin{multicols}{2}
+\raggedright
+
+\solutioncard{Ex. 1-1}{Exercise 1}{Capturing Free Pieces \textbullet\ Free 1}{%
+\textbf{1.Bxa7} \ptbadge{5 points}
+White wins the rook for free.
+\sideline{1.Rxc2? is a blunder: Black recaptures 1...Bxc2, losing White material.}
+}
+
+\solutioncard{Ex. 1-2}{Exercise 2}{Capturing Free Pieces \textbullet\ Free 2}{%
+\textbf{1.Qxb4} \ptbadge{3 points}
+White wins the bishop for free.
+\sideline{1.Qxc6? is ineffective: Black simply recaptures 1...bxc6, as the queen was defended by the pawn.}
+}
+
+\solutioncard{Ex. 1-3}{Exercise 3}{Capturing Free Pieces \textbullet\ Free 3}{%
+\textbf{1...Bxd2} \ptbadge{3 points}
+Black captures the undefended knight on d2 for free.
+}
+
+\solutioncard{Ex. 1-4}{Exercise 4}{Capturing Free Pieces \textbullet\ Free 4}{%
+\textbf{1...Bxc5} \ptbadge{3 points}
+Black captures the unprotected knight on c5.
+\sideline{1...Nxc3? fails to win material after 2.bxc3.}
+}
+
+\solutioncard{Ex. 1-5}{Exercise 5}{Capturing Free Pieces \textbullet\ Free 5}{%
+\textbf{1.Qxh5} \ptbadge{5 points}
+White wins the rook for free along the diagonal.
+}
+
+\solutioncard{Ex. 1-6}{Exercise 6}{Capturing Free Pieces \textbullet\ Free 6}{%
+\textbf{1...Bxc3} \ptbadge{3 points}
+Black captures the unprotected knight on c3 for free.
+}
+
+\columnbreak
+
+\solutioncard{Ex. 1-7}{Exercise 7}{Capturing Free Pieces \textbullet\ Free 7}{%
+\textbf{1.Bxa8} \ptbadge{5 points}
+White wins the rook for free along the long diagonal.
+}
+
+\solutioncard{Ex. 1-8}{Exercise 8}{Capturing Free Pieces \textbullet\ Free 8}{%
+\textbf{1.Qxb3} \ptbadge{3 points}
+White captures the undefended knight on b3 for free.
+}
+
+\solutioncard{Ex. 1-9}{Exercise 9}{Capturing Free Pieces \textbullet\ Free 9}{%
+\textbf{1...Bxd2} \ptbadge{3 points}
+Black wins the unprotected bishop on d2 for free.
+}
+
+\solutioncard{Ex. 1-10}{Exercise 10}{Capturing Free Pieces \textbullet\ Free 10}{%
+\textbf{1...Qxg5} \ptbadge{3 points}
+Black captures the undefended knight on g5 for free.
+}
+
+\solutioncard{Ex. 1-11}{Exercise 11}{Capturing Free Pieces \textbullet\ Free 11}{%
+\textbf{1...Qxd5} \ptbadge{3 points}
+Black captures the unprotected knight on d5 for free.
+}
+
+\solutioncard{Ex. 1-12}{Exercise 12}{Capturing Free Pieces \textbullet\ Free 12}{%
+\textbf{1...Nxg6} \ptbadge{5 points}
+Black captures the unprotected rook on g6 for free.
+}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Solutions Page 2 (Exercises 13 to 20 & Scoring Rubric)
+% =========================================================================
+\section*{Solutions (continued)}
+\addcontentsline{toc}{subsection}{Exercises 1-13 to 1-20 \& Scoring Rubric}
+
+\vspace{0.25cm}
+\begin{multicols}{2}
+\raggedright
+
+\solutioncard{Ex. 1-13}{Exercise 13}{Capturing Free Pieces \textbullet\ Free 13}{%
+\textbf{1.Qxh5} \ptbadge{3 points}
+White captures the unprotected bishop on h5 for free.
+}
+
+\solutioncard{Ex. 1-14}{Exercise 14}{Capturing Free Pieces \textbullet\ Free 14}{%
+\textbf{1.Qxc8} \ptbadge{5 points}
+White wins the rook on c8 for free along the diagonal.
+}
+
+\solutioncard{Ex. 1-15}{Exercise 15}{Capturing Free Pieces \textbullet\ Free 15}{%
+\textbf{1...Qxg5} \ptbadge{3 points}
+Black captures the unprotected knight on g5 for free.
+}
+
+\solutioncard{Ex. 1-16}{Exercise 16}{Capturing Free Pieces \textbullet\ Free 16}{%
+\textbf{1...Qxg5} \ptbadge{3 points}
+Black captures the undefended bishop on g5 for free.
+}
+
+\columnbreak
+
+\solutioncard{Ex. 1-17}{Exercise 17}{Capturing Free Pieces \textbullet\ Free 17}{%
+\textbf{1...Qxb2} \ptbadge{3 points}
+Black captures the unprotected bishop on b2 for free.
+}
+
+\solutioncard{Ex. 1-18}{Exercise 18}{Capturing Free Pieces \textbullet\ Free 18}{%
+\textbf{1...Qxa2} \ptbadge{5 points}
+Black captures the undefended rook on a2 for free.
+}
+
+\solutioncard{Ex. 1-19}{Exercise 19}{Capturing Free Pieces \textbullet\ Free 19}{%
+\textbf{1...Bxg4} \ptbadge{9 points}
+Black captures the undefended queen on g4 for free.
+}
+
+\solutioncard{Ex. 1-20}{Exercise 20}{Capturing Free Pieces \textbullet\ Free 20}{%
+\textbf{1.Nxc5} \ptbadge{3 points}
+White captures the unprotected bishop on c5 for free.
+}
+
+\end{multicols}
+
+\vspace{0.8cm}
+\noindent{\Large\bfseries Scoring}\hfill{\normalsize\itshape (Maximum score: 78 points)}
+
+\vspace{0.35cm}
+{\centering
+\renewcommand{\arraystretch}{1.55}
+\begin{tabularx}{0.96\linewidth}{>{\raggedright\arraybackslash}m{4.2cm} >{\centering\arraybackslash}m{3.2cm} >{\raggedright\arraybackslash}X}
+\toprule
+\textbf{Score} & \textbf{Classification} & \textbf{Guidance} \\
+\midrule
+68 points and above & \textbf{Excellent} & Mastered capturing free pieces with flawless board vision. \\
+\midrule[0.3pt]
+58 points and above & \textbf{Good} & Solid tactical awareness; verify candidate captures carefully. \\
+\midrule[0.3pt]
+43 points & \textbf{Pass mark} & Standard requirements achieved. \\
+\bottomrule
+\end{tabularx}\par
+}
+
+\vspace{0.55cm}
+{\centering
+\small\itshape If you scored less than 43 points, it is recommended to review the chapter theory and repeat the exercises solved incorrectly.\par
+}
+
+\end{document}
