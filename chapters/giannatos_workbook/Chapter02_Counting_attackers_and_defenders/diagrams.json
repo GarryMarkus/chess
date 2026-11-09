@@ -66,7 +66,7 @@
     ],
     "points": 5,
     "stars": 1,
-    "hint": "Capture with the weakest piece first: White has two attackers against one defender.",
+    "hint": "Capture with the oneakest piece first: White has two attackers against one defender.",
     "solution": "1.Bxd7 (3 points) 1...Bxd7 2.Rxd7 White wins a rook (5 points) and should go on to win the game."
   },
   "ex2-1": {
@@ -82,7 +82,7 @@
     ],
     "points": 3,
     "stars": 1,
-    "hint": "Find Black's piece that is attacked more than it is defended. Remember, capture with the weakest piece first.",
+    "hint": "Find Black's piece that is attacked more than it is defended. Remember, capture with the oneakest piece first.",
     "solution": "1.Nxd7 Nxd7 2.Rxd7 White has won a knight (3 points) and should go on to win the game."
   },
   "ex2-2": {
@@ -114,7 +114,7 @@
     ],
     "points": 5,
     "stars": 1,
-    "hint": "White's queen seems to be hiding, do not miss what it is attacking. Do not forget to capture with the weakest piece first!",
+    "hint": "White's queen seems to be hiding, do not miss what it is attacking. Do not forget to capture with the oneakest piece first!",
     "solution": "1.Rxd5 Rxd5 2.Qxd5+ White has won a rook (5 points) and should go on to win the game."
   },
   "ex2-4": {
@@ -142,7 +142,7 @@
     ],
     "points": 5,
     "stars": 1,
-    "hint": "Bishops are long-range pieces. Look at the whole board and find a piece that is being attacked more than it is defended. Remember: capture with the weakest piece first.",
+    "hint": "Bishops are long-range pieces. Look at the whole board and find a piece that is being attacked more than it is defended. Remember: capture with the oneakest piece first.",
     "solution": "1.Bxb8 White wins a rook (5 points). It was important for White to take with the weakest piece first."
   },
   "ex2-6": {
@@ -162,7 +162,7 @@
     ],
     "points": 3,
     "stars": 1,
-    "hint": "Normally we want to capture with the weakest piece first, but we also have to pay attention to what the opponent is threatening. In this case, which piece should Black capture with first?",
+    "hint": "Normally one should capture with the oneakest piece first, but one must also pay attention to what the opponent is threatening. In this case, which piece should Black capture with first?",
     "solution": "1...Qxd3 The queen was being threatened by the pawn on a4. 1...Rxd3 does not work since Black's queen is en prise: 2.axb5. 2.Qxd3 Rxd3 Black wins a knight (3 points) and should go on to win the game."
   },
   "ex2-7": {
@@ -233,7 +233,7 @@
     "points": 3,
     "stars": 1,
     "hint": "Calculate the exchange on e4: count attackers and defenders.",
-    "solution": "1.Nxe4 Nxe4 Black does not have to trade knights, but in either case he is down material. 2.Qxe4 White wins a knight (3 points) and should go on to win the game."
+    "solution": "1.Nxe4 Nxe4 Black does not have to trade knights, but in either case Black is down material. 2.Qxe4 White wins a knight (3 points) and should go on to win the game."
   },
   "ex2-11": {
     "fen": "8/p4p2/1p4k1/2b3B1/P1P1N1P1/5n2/2K5/8 b - - 0 1",
@@ -264,7 +264,7 @@
     ],
     "points": 3,
     "stars": 1,
-    "hint": "Capture with the weakest piece first to win the knight on e5.",
+    "hint": "Capture with the oneakest piece first to win the knight on e5.",
     "solution": "1...Nxe5 Capturing with the weakest piece first. 2.Bxe5 Qxe5 Black won a minor piece (3 points) and should go on to win the game."
   },
   "ex2-13": {
@@ -280,7 +280,7 @@
     ],
     "points": 3,
     "stars": 1,
-    "hint": "Count attackers and defenders of the c6 knight; capture with the weakest piece first.",
+    "hint": "Count attackers and defenders of the c6 knight; capture with the oneakest piece first.",
     "solution": "1.Nxc6 Once again, capturing with the weakest piece first. 1...Bxc6 2.Qxc6 White won a minor piece and should go on to win the game."
   },
   "ex2-14": {
@@ -312,7 +312,7 @@
     ],
     "points": 3,
     "stars": 1,
-    "hint": "Capture with the weakest piece first against Black's centralized knight on e3.",
+    "hint": "Capture with the oneakest piece first against Black's centralized knight on e3.",
     "solution": "1.Bxe3 Capturing with the weakest piece first. 1...Bxe3 2.Qxe3 White wins a minor piece (3 points) and should go on to win the game."
   },
   "ex2-16": {
@@ -328,7 +328,7 @@
     ],
     "points": 5,
     "stars": 1,
-    "hint": "Count the pieces attacking e5. Capture with the weakest piece first.",
+    "hint": "Count the pieces attacking e5. Capture with the oneakest piece first.",
     "solution": "1.Bxe5 Capturing with the weakest piece first. 1...Bxe5 2.Rxe5 White is up a rook (5 points) and should go on to win the game."
   },
   "ex2-17": {
@@ -372,7 +372,7 @@
     ],
     "points": 3,
     "stars": 1,
-    "hint": "Look for the weak square on the 2nd rank attacked by Black's battery.",
+    "hint": "Look for the oneak square on the 2nd rank attacked by Black's battery.",
     "solution": "1...Qxf2+ Black wins a bishop (3 points) thanks to the queen and rook battery."
   },
   "ex2-20": {
