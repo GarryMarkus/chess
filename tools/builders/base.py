@@ -229,8 +229,8 @@ class BaseBuilder:
                 ["xelatex", "-interaction=nonstopmode", tex_filename],
                 cwd=self.chapter_dir,
                 env=env,
-                capture_output=True,
-                text=True,
+                stdout=subprocess.DEVNULL,
+                stderr=subprocess.DEVNULL,
             )
             if res.returncode != 0:
                 print(f"[WARNING] XeLaTeX exited with code {res.returncode}. Checking resulting PDF/LOG.")

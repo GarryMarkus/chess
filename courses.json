@@ -191,6 +191,25 @@
         "Chapter 20: Combinations/Setting up Tactics",
         "Chapter 21: Finish like the World Champions"
       ]
+    },
+    "chernev_logical_chess": {
+      "id": "chernev_logical_chess",
+      "title": "Logical Chess: Move By Move",
+      "author": "Irving Chernev",
+      "series": "Batsford Chess",
+      "type": "game_collection",
+      "book_pdf": "resources/books/Logical Chess Move By Move Every Move Explained New Algebraic Edition (Irving Chernev) (Chernev, Irving).pdf",
+      "chapters_dir": "chapters/chernev_logical_chess/",
+      "pgn_dir": "My Courses PGN Database/chernev_logical_chess/",
+      "total_chapters": 3,
+      "completed_chapters": [
+        1
+      ],
+      "chapter_names": [
+        "Chapter 01: The Kingside Attack",
+        "Chapter 02: The Queen’s Pawn Opening",
+        "Chapter 03: The Chess Master Explains his Ideas"
+      ]
     }
   }
 }

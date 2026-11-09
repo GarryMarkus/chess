@@ -9,12 +9,14 @@ from typing import Optional
 from builders.base import BaseBuilder
 from builders.workbook import WorkbookBuilder
 from builders.repertoire import RepertoireBuilder
+from builders.game_collection import GameCollectionBuilder
 from builders.schema import DiagramEntry, load_and_standardize_diagrams
 
 __all__ = [
     "BaseBuilder",
     "WorkbookBuilder",
     "RepertoireBuilder",
+    "GameCollectionBuilder",
     "DiagramEntry",
     "load_and_standardize_diagrams",
     "get_builder",
@@ -40,6 +42,8 @@ def get_builder(course_id: str, chapter_num: int, repo_root: Optional[str] = Non
         return WorkbookBuilder(course_id=course_id, chapter_num=chapter_num, repo_root=root, grayscale=grayscale)
     elif course_type == "opening_repertoire":
         return RepertoireBuilder(course_id=course_id, chapter_num=chapter_num, repo_root=root, grayscale=grayscale)
+    elif course_type == "game_collection":
+        return GameCollectionBuilder(course_id=course_id, chapter_num=chapter_num, repo_root=root, grayscale=grayscale)
     else:
         # Default fallback
         return WorkbookBuilder(course_id=course_id, chapter_num=chapter_num, repo_root=root, grayscale=grayscale)
