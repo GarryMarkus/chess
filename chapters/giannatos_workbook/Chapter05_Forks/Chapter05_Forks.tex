@@ -1,0 +1,664 @@
+\documentclass[12pt,twoside]{article}
+\usepackage[a4paper, margin=2.0cm]{geometry}
+\usepackage{fontspec}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+\usepackage{tocloft}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{tcolorbox}
+\usepackage{chess_macros}
+
+\raggedright
+\pagestyle{plain}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\renewcommand{\diagramscale}{0.82\linewidth}
+\setlength{\columnsep}{1.2cm}
+
+% Compact solutioncard spacing for balanced solutions layout
+\renewcommand{\solutioncard}[4]{%
+  \begin{minipage}{\linewidth}
+  \raggedright
+  \noindent{\large\bfseries #1}\quad\textbf{#2}\par
+  \vspace{2pt}
+  \noindent{\small\textit{#3}}\par
+  \vspace{3pt}
+  #4\par
+  \end{minipage}
+  \vspace{0.32cm}\par
+}
+
+% Dotted leaders and depth for Table of Contents
+\setcounter{tocdepth}{2}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftsubsecleader}{\cftdotfill{\cftdotsep}}
+\setlength{\cftbeforesecskip}{8pt plus 2pt minus 1pt}
+\setlength{\cftbeforesubsecskip}{4pt plus 1pt minus 1pt}
+
+\begin{document}
+
+\begin{titlepage}
+    \centering
+    \vspace*{8.0cm}
+    {\Huge \textbf{Forks}\par}
+    \vspace{1.5cm}
+    {\Large GarryMarkus\par}
+    \vfill
+\end{titlepage}
+
+\clearpage
+\pagenumbering{roman}
+\tableofcontents
+\clearpage
+
+\pagenumbering{arabic}
+\setcounter{page}{1}
+% =========================================================================
+% Theory Page 1: Knight Forks & Rook Forks
+% =========================================================================
+\section*{Chapter 05: Forks}
+\addcontentsline{toc}{section}{Forks}
+
+A fork occurs when a single piece attacks two or more enemy pieces simultaneously. Every piece on the board, including the king and pawns, can execute a fork. Recognizing forks requires monitoring unprotected pieces, aligning coordinates, and calculating forcing checks.
+
+\vspace{0.08cm}
+\subsection*{1. Knight Forks}
+\addcontentsline{toc}{subsection}{1. Knight Forks}
+
+Knights are uniquely suited for forks because of their leaping ability and non-linear movement, allowing them to attack higher-valued pieces without reciprocal counter-attacks.
+
+\vspace{0.08cm}
+\noindent
+\begin{minipage}[t]{0.48\textwidth}
+  \centering
+  \begin{minipage}{0.47\linewidth}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/5-1.png}
+  \end{minipage}\\
+  \vspace{1.0mm}
+  \textbf{Diagram 5-1: Initial Position}
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.48\textwidth}
+  \centering
+  \begin{minipage}{0.47\linewidth}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/5-2.png}
+  \end{minipage}\\
+  \vspace{1.0mm}
+  \textbf{Diagram 5-2: After 1.Nd6+}
+\end{minipage}
+
+\vspace{0.10cm}
+In Diagram 5-1, White plays \textbf{1.Nd6+} (Diagram 5-2), forking Black's king on c8 and queen on e8. Black must move the king, allowing White to capture the queen with a decisive material gain.
+
+\vspace{0.14cm}
+\subsection*{2. Rook Forks}
+\addcontentsline{toc}{subsection}{2. Rook Forks}
+
+Rooks fork enemy pieces along open ranks and files. A typical rook fork pairs a check to the enemy king with an attack against an undefended unit on the same line.
+
+\vspace{0.08cm}
+\noindent
+\begin{minipage}[t]{0.48\textwidth}
+  \centering
+  \begin{minipage}{0.47\linewidth}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/5-3.png}
+  \end{minipage}\\
+  \vspace{1.0mm}
+  \textbf{Diagram 5-3: Initial Position}
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.48\textwidth}
+  \centering
+  \begin{minipage}{0.47\linewidth}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/5-4.png}
+  \end{minipage}\\
+  \vspace{1.0mm}
+  \textbf{Diagram 5-4: After 1.Rg8+}
+\end{minipage}
+
+\vspace{0.10cm}
+In Diagram 5-3, Black's king and knight share the eighth rank. White plays \textbf{1.Rg8+} (Diagram 5-4). After Black's king steps out of check, White captures the knight on h8.
+
+\clearpage
+% =========================================================================
+% Theory Page 2: Queen Forks & Bishop Forks
+% =========================================================================
+\subsection*{3. Queen Forks}
+\addcontentsline{toc}{subsection}{3. Queen Forks}
+
+Combining rank, file, and diagonal range, the queen is the most versatile forking piece. Unprotected pieces, especially rooks on open files, are particularly vulnerable to diagonal queen checks.
+
+\vspace{0.08cm}
+\noindent
+\begin{minipage}[t]{0.48\textwidth}
+  \centering
+  \begin{minipage}{0.47\linewidth}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/5-5.png}
+  \end{minipage}\\
+  \vspace{1.0mm}
+  \textbf{Diagram 5-5: Initial Position}
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.48\textwidth}
+  \centering
+  \begin{minipage}{0.47\linewidth}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/5-6.png}
+  \end{minipage}\\
+  \vspace{1.0mm}
+  \textbf{Diagram 5-6: After 1.Qd4+}
+\end{minipage}
+
+\vspace{0.10cm}
+In Diagram 5-5, Black's rook on a7 is undefended. White plays \textbf{1.Qd4+} (Diagram 5-6), checking the king and skewering the rook diagonally, winning a full rook.
+
+\vspace{0.14cm}
+\subsection*{4. Bishop Forks}
+\addcontentsline{toc}{subsection}{4. Bishop Forks}
+
+Bishops execute forks along intersecting diagonals. Linear major pieces (rooks and queens) are frequently caught on diagonals where they lack lateral counterplay.
+
+\vspace{0.08cm}
+\noindent
+\begin{minipage}[t]{0.48\textwidth}
+  \centering
+  \begin{minipage}{0.47\linewidth}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/5-7.png}
+  \end{minipage}\\
+  \vspace{1.0mm}
+  \textbf{Diagram 5-7: Initial Position}
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.48\textwidth}
+  \centering
+  \begin{minipage}{0.47\linewidth}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/5-8.png}
+  \end{minipage}\\
+  \vspace{1.0mm}
+  \textbf{Diagram 5-8: After 1.Be5+}
+\end{minipage}
+
+\vspace{0.10cm}
+In Diagram 5-7, White plays \textbf{1.Be5+} (Diagram 5-8). The bishop checks the king on b8 and attacks the defenseless rook on h2 along the long diagonal, winning decisive material.
+
+\clearpage
+% =========================================================================
+% Theory Page 3: King Forks & Pawn Forks
+% =========================================================================
+\subsection*{5. King Forks}
+\addcontentsline{toc}{subsection}{5. King Forks}
+
+Kings can fork enemy pieces positioned on adjacent squares. In endgames, an active king often attacks two enemy pieces simultaneously to win material or secure a drawing liquidation.
+
+\vspace{0.08cm}
+\noindent
+\begin{minipage}[t]{0.48\textwidth}
+  \centering
+  \begin{minipage}{0.47\linewidth}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/5-9.png}
+  \end{minipage}\\
+  \vspace{1.0mm}
+  \textbf{Diagram 5-9: Initial Position}
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.48\textwidth}
+  \centering
+  \begin{minipage}{0.47\linewidth}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/5-10.png}
+  \end{minipage}\\
+  \vspace{1.0mm}
+  \textbf{Diagram 5-10: After 1.Kg3}
+\end{minipage}
+
+\vspace{0.10cm}
+In Diagram 5-9, White plays \textbf{1.Kg3} (Diagram 5-10), attacking Black's bishop on f3 and knight on f2 at close range. Black cannot save both minor pieces.
+
+\vspace{0.14cm}
+\subsection*{6. Pawn Forks}
+\addcontentsline{toc}{subsection}{6. Pawn Forks}
+
+Pawns fork enemy pieces located diagonally two squares apart. Because of their low nominal value, a pawn fork nearly always guarantees a highly profitable material trade.
+
+\vspace{0.08cm}
+\noindent
+\begin{minipage}[t]{0.48\textwidth}
+  \centering
+  \begin{minipage}{0.47\linewidth}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/5-11.png}
+  \end{minipage}\\
+  \vspace{1.0mm}
+  \textbf{Diagram 5-11: Initial Position}
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.48\textwidth}
+  \centering
+  \begin{minipage}{0.47\linewidth}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/5-12.png}
+  \end{minipage}\\
+  \vspace{1.0mm}
+  \textbf{Diagram 5-12: After 1.g4}
+\end{minipage}
+
+\vspace{0.10cm}
+In Diagram 5-11, Black's knights stand on f5 and h5. White thrusts \textbf{1.g4} (Diagram 5-12), forking both knights. White wins a minor piece for a pawn.
+
+\vspace{0.16cm}
+The following 42 test exercises train rapid visual recognition across all six fork categories. Look for all checks, undefended pieces, and geometric alignments before choosing candidate moves.
+
+\clearpage
+% =========================================================================
+% Exercises Page (Exercises 5-1 to 5-6 - 3x2 Grid)
+% =========================================================================
+\section*{Exercises}
+\addcontentsline{toc}{section}{Exercises}
+\addcontentsline{toc}{subsection}{Exercises 5-1 to 5-6 (Knight Forks)}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams/ex5-1.png}{Ex. 5-1}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams/ex5-2.png}{Ex. 5-2}{1 pt}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams/ex5-3.png}{Ex. 5-3}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams/ex5-4.png}{Ex. 5-4}{1 pt}{\(\blacksquare\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams/ex5-5.png}{Ex. 5-5}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams/ex5-6.png}{Ex. 5-6}{1 pt}{\(\square\)}%
+
+\vspace*{\fill}
+\clearpage
+% =========================================================================
+% Exercises Page (Exercises 5-7 to 5-12 - 3x2 Grid)
+% =========================================================================
+\addcontentsline{toc}{subsection}{Exercises 5-7 to 5-12 (Knight \& Rook Forks)}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams/ex5-7.png}{Ex. 5-7}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams/ex5-8.png}{Ex. 5-8}{1 pt}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams/ex5-9.png}{Ex. 5-9}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams/ex5-10.png}{Ex. 5-10}{1 pt}{\(\blacksquare\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams/ex5-11.png}{Ex. 5-11}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams/ex5-12.png}{Ex. 5-12}{1 pt}{\(\blacksquare\)}%
+
+\vspace*{\fill}
+\clearpage
+% =========================================================================
+% Exercises Page (Exercises 5-13 to 5-18 - 3x2 Grid)
+% =========================================================================
+\addcontentsline{toc}{subsection}{Exercises 5-13 to 5-18 (Rook \& Queen Forks)}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams/ex5-13.png}{Ex. 5-13}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams/ex5-14.png}{Ex. 5-14}{1 pt}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams/ex5-15.png}{Ex. 5-15}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams/ex5-16.png}{Ex. 5-16}{1 pt}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams/ex5-17.png}{Ex. 5-17}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams/ex5-18.png}{Ex. 5-18}{1 pt}{\(\blacksquare\)}%
+
+\vspace*{\fill}
+\clearpage
+% =========================================================================
+% Exercises Page (Exercises 5-19 to 5-24 - 3x2 Grid)
+% =========================================================================
+\addcontentsline{toc}{subsection}{Exercises 5-19 to 5-24 (Queen Forks)}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams/ex5-19.png}{Ex. 5-19}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams/ex5-20.png}{Ex. 5-20}{1 pt}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams/ex5-21.png}{Ex. 5-21}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams/ex5-22.png}{Ex. 5-22}{1 pt}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams/ex5-23.png}{Ex. 5-23}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams/ex5-24.png}{Ex. 5-24}{1 pt}{\(\square\)}%
+
+\vspace*{\fill}
+\clearpage
+% =========================================================================
+% Exercises Page (Exercises 5-25 to 5-30 - 3x2 Grid)
+% =========================================================================
+\addcontentsline{toc}{subsection}{Exercises 5-25 to 5-30 (Queen \& Bishop Forks)}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams/ex5-25.png}{Ex. 5-25}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams/ex5-26.png}{Ex. 5-26}{1 pt}{\(\blacksquare\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams/ex5-27.png}{Ex. 5-27}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams/ex5-28.png}{Ex. 5-28}{1 pt}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams/ex5-29.png}{Ex. 5-29}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams/ex5-30.png}{Ex. 5-30}{1 pt}{\(\square\)}%
+
+\vspace*{\fill}
+\clearpage
+% =========================================================================
+% Exercises Page (Exercises 5-31 to 5-36 - 3x2 Grid)
+% =========================================================================
+\addcontentsline{toc}{subsection}{Exercises 5-31 to 5-36 (Bishop \& King Forks)}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams/ex5-31.png}{Ex. 5-31}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams/ex5-32.png}{Ex. 5-32}{1 pt}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams/ex5-33.png}{Ex. 5-33}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams/ex5-34.png}{Ex. 5-34}{1 pt}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams/ex5-35.png}{Ex. 5-35}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams/ex5-36.png}{Ex. 5-36}{1 pt}{\(\square\)}%
+
+\vspace*{\fill}
+\clearpage
+% =========================================================================
+% Exercises Page (Exercises 5-37 to 5-42 - 3x2 Grid)
+% =========================================================================
+\addcontentsline{toc}{subsection}{Exercises 5-37 to 5-42 (King \& Pawn Forks)}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams/ex5-37.png}{Ex. 5-37}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams/ex5-38.png}{Ex. 5-38}{1 pt}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams/ex5-39.png}{Ex. 5-39}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams/ex5-40.png}{Ex. 5-40}{1 pt}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams/ex5-41.png}{Ex. 5-41}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams/ex5-42.png}{Ex. 5-42}{1 pt}{\(\square\)}%
+
+\vspace*{\fill}
+\clearpage
+% =========================================================================
+% Solutions Page 1 (Exercises 5-1 to 5-12)
+% =========================================================================
+\section*{Solutions}
+\addcontentsline{toc}{section}{Solutions}
+\addcontentsline{toc}{subsection}{Exercises 5-1 to 5-12}
+
+\vspace{0.20cm}
+\begin{multicols}{2}
+\raggedright
+\solutioncard{Ex. 5-1}{Book Ex. 115}{Forks \textbullet\ Knight Fork}{%
+\textbf{1.Nf5+} \ptbadge{1 point}
+White wins a knight and a pawn with the knight fork, achieving a winning advantage.
+}
+\solutioncard{Ex. 5-2}{Book Ex. 116}{Forks \textbullet\ Knight Fork}{%
+\textbf{1.Nh7+} \ptbadge{1 point}
+White wins a queen for a knight, achieving a decisive material advantage.
+}
+\solutioncard{Ex. 5-3}{Book Ex. 117}{Forks \textbullet\ Knight Fork}{%
+\textbf{1...Ne2+} \ptbadge{1 point}
+Black uses the knight fork to win a bishop and obtain a winning endgame.
+}
+\solutioncard{Ex. 5-4}{Book Ex. 118}{Forks \textbullet\ Knight Fork}{%
+\textbf{1...Nd3+} \ptbadge{1 point}
+Black uses the knight fork to win a queen for a knight.
+}
+\solutioncard{Ex. 5-5}{Book Ex. 119}{Forks \textbullet\ Knight Fork}{%
+\textbf{1...Nd2+} \ptbadge{1 point}
+Black forks the king and rook, winning a knight and securing the endgame.
+}
+\solutioncard{Ex. 5-6}{Book Ex. 120}{Forks \textbullet\ Knight Fork}{%
+\textbf{1.Nd5+} \ptbadge{1 point}
+White wins the unprotected bishop on c3 with a knight fork.
+}
+\columnbreak
+\solutioncard{Ex. 5-7}{Book Ex. 121}{Forks \textbullet\ Knight Fork}{%
+\textbf{1...Nf2+} \ptbadge{1 point}
+Black forks the king and queen, winning the queen for a rook.
+}
+\solutioncard{Ex. 5-8}{Book Ex. 122}{Forks \textbullet\ Knight Fork}{%
+\textbf{1.Nc7+} \ptbadge{1 point}
+White forks the king and rook, winning the exchange and securing a decisive advantage.
+}
+\solutioncard{Ex. 5-9}{Book Ex. 123}{Forks \textbullet\ Knight Fork}{%
+\textbf{1.Nb6+} \ptbadge{1 point}
+White forks the king and queen, winning a massive material advantage.
+}
+\solutioncard{Ex. 5-10}{Book Ex. 124}{Forks \textbullet\ Knight Fork}{%
+\textbf{1...Ne3+} \ptbadge{1 point}
+Black forks the king and rook, winning a full piece in the endgame.
+}
+\solutioncard{Ex. 5-11}{Book Ex. 125}{Forks \textbullet\ Knight Fork}{%
+\textbf{1.Nc7+} \ptbadge{1 point}
+White forks the king and rook, winning decisive material.
+}
+\solutioncard{Ex. 5-12}{Book Ex. 126}{Forks \textbullet\ Rook Fork}{%
+\textbf{1...Re4+} \ptbadge{1 point}
+Black forks and wins the rook, reaching a winning king and rook endgame.
+}
+\end{multicols}
+\clearpage
+% =========================================================================
+% Solutions Page 2 (Exercises 5-13 to 5-24)
+% =========================================================================
+\section*{Solutions (continued)}
+\addcontentsline{toc}{subsection}{Exercises 5-13 to 5-24}
+
+\vspace{0.20cm}
+\begin{multicols}{2}
+\raggedright
+\solutioncard{Ex. 5-13}{Book Ex. 127}{Forks \textbullet\ Rook Fork}{%
+\textbf{1.Rg7} \ptbadge{1 point}
+White forks the bishop and knight, winning the exchange and a pawn.
+}
+\solutioncard{Ex. 5-14}{Book Ex. 128}{Forks \textbullet\ Rook Fork}{%
+\textbf{1.Rf7+} \ptbadge{1 point}
+White forks the king and bishop, winning a piece and the game.
+}
+\solutioncard{Ex. 5-15}{Book Ex. 129}{Forks \textbullet\ Rook Fork}{%
+\textbf{1.Rd5+} \ptbadge{1 point}
+White forks the king and queen using the mutual protection of the rook battery, winning the queen.
+}
+\solutioncard{Ex. 5-16}{Book Ex. 130}{Forks \textbullet\ Rook Fork}{%
+\textbf{1.Re7+} \ptbadge{1 point}
+White forks the king and bishop with support from the helper piece, winning a minor piece.
+}
+\solutioncard{Ex. 5-17}{Book Ex. 131}{Forks \textbullet\ Queen Fork}{%
+\textbf{1...Qe1+} \ptbadge{1 point}
+Black forks the king and knight, winning a piece in the endgame.
+}
+\solutioncard{Ex. 5-18}{Book Ex. 132}{Forks \textbullet\ Queen Fork}{%
+\textbf{1...Qg5+} \ptbadge{1 point}
+Black forks the king and the unprotected rook on h4, winning a full rook.
+}
+\columnbreak
+\solutioncard{Ex. 5-19}{Book Ex. 133}{Forks \textbullet\ Queen Fork}{%
+\textbf{1.Qd8+} \ptbadge{1 point}
+White forks the king and unprotected rook on e7, winning a rook.
+}
+\solutioncard{Ex. 5-20}{Book Ex. 134}{Forks \textbullet\ Queen Fork}{%
+\textbf{1.Qxd5+} \ptbadge{1 point}
+White forks the king and unprotected knight on a5, winning a minor piece.
+}
+\solutioncard{Ex. 5-21}{Book Ex. 135}{Forks \textbullet\ Queen Fork}{%
+\textbf{1.Qa4+} \ptbadge{1 point}
+White forks the king and bishop, winning a piece.
+}
+\solutioncard{Ex. 5-22}{Book Ex. 136}{Forks \textbullet\ Queen Fork}{%
+\textbf{1.Qd8+} \ptbadge{1 point}
+White forks the king and rook, winning a queen for a rook.
+}
+\solutioncard{Ex. 5-23}{Book Ex. 137}{Forks \textbullet\ Queen Fork}{%
+\textbf{1.Qd3+} \ptbadge{1 point}
+White forks the king and knight, winning a piece.
+}
+\solutioncard{Ex. 5-24}{Book Ex. 138}{Forks \textbullet\ Queen Fork}{%
+\textbf{1.Qa4+} \ptbadge{1 point}
+White forks the king and knight, winning a minor piece.
+}
+\end{multicols}
+\clearpage
+% =========================================================================
+% Solutions Page 3 (Exercises 5-25 to 5-36)
+% =========================================================================
+\section*{Solutions (continued)}
+\addcontentsline{toc}{subsection}{Exercises 5-25 to 5-36}
+
+\vspace{0.20cm}
+\begin{multicols}{2}
+\raggedright
+\solutioncard{Ex. 5-25}{Book Ex. 139}{Forks \textbullet\ Queen Fork}{%
+\textbf{1...Qf6+} \ptbadge{1 point}
+Black forks the king and knight, winning a piece.
+}
+\solutioncard{Ex. 5-26}{Book Ex. 140}{Forks \textbullet\ Queen Fork}{%
+\textbf{1...Qb4+} \ptbadge{1 point}
+Black forks the king and knight, winning decisive material.
+}
+\solutioncard{Ex. 5-27}{Book Ex. 141}{Forks \textbullet\ Queen Fork}{%
+\textbf{1...Qe1+} \ptbadge{1 point}
+Black forks the king and rook, winning three pawns in the endgame.
+}
+\solutioncard{Ex. 5-28}{Book Ex. 142}{Forks \textbullet\ Bishop Fork}{%
+\textbf{1.Bc4+} \ptbadge{1 point}
+White forks the king and rook, winning a full rook.
+}
+\solutioncard{Ex. 5-29}{Book Ex. 143}{Forks \textbullet\ Bishop Fork}{%
+\textbf{1...Bd2} \ptbadge{1 point}
+Black uses the queen and bishop battery to fork the queen and rook, winning the exchange.
+}
+\solutioncard{Ex. 5-30}{Book Ex. 144}{Forks \textbullet\ Bishop Fork}{%
+\textbf{1.Bf5+} \ptbadge{1 point}
+White forks the king and rook, winning a rook in the endgame.
+}
+\columnbreak
+\solutioncard{Ex. 5-31}{Book Ex. 145}{Forks \textbullet\ Bishop Fork}{%
+\textbf{1...Bxb2} \ptbadge{1 point}
+Black forks the rook and knight, winning a piece.
+}
+\solutioncard{Ex. 5-32}{Book Ex. 146}{Forks \textbullet\ Bishop Fork}{%
+\textbf{1.Be5+} \ptbadge{1 point}
+White forks the king and rook, winning a full rook.
+}
+\solutioncard{Ex. 5-33}{Book Ex. 147}{Forks \textbullet\ King Fork}{%
+\textbf{1.Ka2} \ptbadge{1 point}
+White forks the knight and bishop, capturing a minor piece and securing a theoretical draw.
+}
+\solutioncard{Ex. 5-34}{Book Ex. 148}{Forks \textbullet\ King Fork}{%
+\textbf{1.Kb6} \ptbadge{1 point}
+White forks the knight and pawn, eliminating the dangerous passed pawn and securing a draw.
+}
+\solutioncard{Ex. 5-35}{Book Ex. 149}{Forks \textbullet\ King Fork}{%
+\textbf{1.Ke5} \ptbadge{1 point}
+White forks the pawn and bishop, capturing the pawn and holding a draw.
+}
+\solutioncard{Ex. 5-36}{Book Ex. 150}{Forks \textbullet\ King Fork}{%
+\textbf{1.Kg3} \ptbadge{1 point}
+White forks the rook and knight, winning a rook for a pawn.
+}
+\end{multicols}
+\clearpage
+% =========================================================================
+% Solutions Page 4 (Exercises 5-37 to 5-42 \& Scoring Rubric)
+% =========================================================================
+\section*{Solutions (continued)}
+\addcontentsline{toc}{subsection}{Exercises 5-37 to 5-42 \& Scoring Rubric}
+
+\vspace{0.20cm}
+\begin{multicols}{2}
+\raggedright
+\solutioncard{Ex. 5-37}{Book Ex. 151}{Forks \textbullet\ King Fork}{%
+\textbf{1.Kg2} \ptbadge{1 point}
+White forks the knight and bishop, winning the exchange.
+}
+\solutioncard{Ex. 5-38}{Book Ex. 152}{Forks \textbullet\ Pawn Fork}{%
+\textbf{1.e3} \ptbadge{1 point}
+White advances the pawn to fork both rooks, winning the exchange.
+}
+\solutioncard{Ex. 5-39}{Book Ex. 153}{Forks \textbullet\ Pawn Fork}{%
+\textbf{1...f4} \ptbadge{1 point}
+Black advances the pawn to fork the queen and knight, winning a minor piece.
+}
+\columnbreak
+\solutioncard{Ex. 5-40}{Book Ex. 154}{Forks \textbullet\ Pawn Fork}{%
+\textbf{1.e5} \ptbadge{1 point}
+White advances the central pawn to fork the queen and knight, winning a piece.
+}
+\solutioncard{Ex. 5-41}{Book Ex. 155}{Forks \textbullet\ Pawn Fork}{%
+\textbf{1.e5} \ptbadge{1 point}
+White advances the pawn to fork the bishop and knight, winning a minor piece.
+}
+\solutioncard{Ex. 5-42}{Book Ex. 156}{Forks \textbullet\ Pawn Fork}{%
+\textbf{1.f4} \ptbadge{1 point}
+White advances the pawn to fork both knights, winning a piece.
+}
+\end{multicols}
+\vspace{0.6cm}
+\noindent{\Large\bfseries Scoring}\hfill{\normalsize\itshape (Maximum score: 42 points)}
+
+\vspace{0.30cm}
+{\centering
+\renewcommand{\arraystretch}{1.50}
+\begin{tabularx}{0.96\linewidth}{>{\raggedright\arraybackslash}m{4.2cm} >{\centering\arraybackslash}m{3.2cm} >{\raggedright\arraybackslash}X}
+\toprule
+\textbf{Score} & \textbf{Classification} & \textbf{Guidance} \\
+\midrule
+38 points and above & \textbf{Excellent} & Exceptional fork vision; candidate checks and forks spotted instantly. \\
+\midrule[0.3pt]
+33 points and above & \textbf{Good} & Strong tactical execution; continue sharpening coordinate scanning. \\
+\midrule[0.3pt]
+25 points & \textbf{Pass mark} & Standard requirements achieved. \\
+\bottomrule
+\end{tabularx}\par
+}
+
+\vspace{0.45cm}
+{\centering
+\small\itshape If you scored less than 25 points, it is recommended to review the chapter theory and repeat the exercises solved incorrectly.\par
+}
+\clearpage
+\end{document}
