@@ -1,0 +1,336 @@
+\documentclass[11pt,twoside]{article}
+\usepackage[a4paper, margin=1.8cm]{geometry}
+\usepackage{fontspec}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+\usepackage{tocloft}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{tcolorbox}
+\usepackage{chess_macros}
+
+\raggedright
+\pagestyle{plain}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\renewcommand{\diagramscale}{0.82\linewidth}
+\setlength{\columnsep}{0.9cm}
+
+% Dotted leaders and depth for Table of Contents
+\setcounter{tocdepth}{2}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftsubsecleader}{\cftdotfill{\cftdotsep}}
+\setlength{\cftbeforesecskip}{8pt plus 2pt minus 1pt}
+\setlength{\cftbeforesubsecskip}{4pt plus 1pt minus 1pt}
+
+\begin{document}
+
+% Clean cover page standard (hierarchical sortable labeling):
+% CHAPTER_TITLE = "Part XX --- Chapter YY: Game ZZ" (or "Chapter YY: Topic" for flat books)
+% GAME_MATCHUP  = "White vs. Black"
+% GAME_METADATA = "Section Theme \textbullet\ Opening (ECO) --- City Year"
+% Author credit strictly "Garry Markus" with zero external book title or source author.
+\begin{titlepage}
+    \centering
+    \vspace*{7.2cm}
+    {\huge \textbf{Part 01 --- Chapter 02: Game 02}\par}
+    \vspace{0.7cm}
+    {\LARGE \textbf{Liubarski vs. Soultanb\'eieff}\par}
+    \vspace{0.4cm}
+    {\large The Kingside Attack \textbullet\ Giuoco Piano (C53) --- Li\`ege 1928\par}
+    \vspace{1.5cm}
+    {\Large Garry Markus\par}
+    \vfill
+\end{titlepage}
+
+\clearpage
+\pagenumbering{roman}
+\tableofcontents
+
+\vspace{0.8cm}
+\section*{Chapter Overview \& Pedagogical Themes}
+\addcontentsline{toc}{section}{Chapter Overview \& Pedagogical Themes}
+
+This chapter investigates classical opening discipline, constructive piece coordination, and the stark strategic contrast between a fearful defensive pawn move and a purposeful flank attack through the 1928 Li\`ege encounter between Liubarski and Soultanb\'eieff. Following the Giuoco Piano opening, the game illustrates how unprovoked kingside pawn concessions invite a rapid file-opening storm.
+
+\begin{itemize}[leftmargin=1.5em]
+    \item \textbf{Purposeful Development Over Pawn Pushing:} Every opening tempo must mobilize minor pieces toward the center, guard threats economically, and avoid blocking one's own bishops.
+    \item \textbf{Proactive Retreat (\dots Bb6!):} Classical precepts are never mechanical; withdrawing a vulnerable bishop proactively denies the opponent central gain of time.
+    \item \textbf{Defensive Fear vs.\ Attacking Base (\mbox{9.~h3} vs.\ \mbox{9\dots h6!}):} Advancing h2--h3 behind a castled king solely to prevent a pin creates a permanent hook, whereas pushing \dots h6 before castling builds a sturdy launchpad for \dots g5--g4.
+    \item \textbf{Sacrificing for Open Files:} Offering a pawn (\mbox{11\dots g4!}) rips open the g-file and mobilizes major artillery before White's queenside reserves ever leave the back rank.
+    \item \textbf{Exploiting the Pinned Shelter:} Refusing defensive relief and grabbing a loose pawn (\mbox{13.~Bxh6}) accelerates collapse along the a7--g1 diagonal and open wing files.
+\end{itemize}
+
+\clearpage
+\pagenumbering{arabic}
+\setcounter{page}{1}
+
+% =========================================================================
+% Section 1: Classical Opening & Proactive Retreat (Moves 1-5)
+% =========================================================================
+\section*{1. Classical Opening \& Proactive Retreat}
+\addcontentsline{toc}{section}{1. Classical Opening \& Proactive Retreat}
+
+Rapid opening mobilization demands activating pieces off the back rank, contesting central squares, and stepping clear of foreseeable tactical threats before pursuing secondary plans.
+
+\vspace{0.2cm}
+\begin{multicols}{2}
+
+\noindent\textbf{1. e4} \\
+One of the finest opening moves on the board: a central pawn occupies the center and liberates two pieces for action. As Philidor noted, advancing the king's pawn two squares remains unmatched alongside 1.~d4, the only other first move freeing two pieces at once.
+
+\vspace{0.15cm}
+\noindent\textbf{1\dots e5} \\
+Equalizes central influence immediately and frees both the queen and the dark-squared bishop.
+
+\vspace{0.15cm}
+\noindent\textbf{2. Nf3} \\
+Stronger than 2.~Nc3 or 2.~Bc4 because the knight develops with direct attack against Black's e-pawn, forcing an active response rather than idle waiting. Black must either defend with 2\dots Nc6 or 2\dots d6, or counterattack with 2\dots Nf6.
+
+\vspace{0.15cm}
+\noindent\textbf{2\dots Nc6 3. Bc4} \\
+The logical reply guards e5 without losing time while placing the queenside knight on its optimal post. White responds by claiming a commanding diagonal aimed directly at f7, Black's most sensitive opening point.
+
+\vspace{0.15cm}
+\noindent\textbf{3\dots Bc5} \\
+Active piece development conforming to the classical opening maxims alongside the alternative 3\dots Nf6: develop pieces fast, move each piece only once, contest the center, and move only pawns that assist development.
+
+\vspace{0.15cm}
+\noindent\textbf{4. c3 Bb6!} \\
+White prepares to support 5.~d4, intending to strike pawn and bishop to force 5\dots exd4 6.~cxd4. Chess must never be played mechanically: although moving a piece twice usually forfeits tempo, Black retreats proactively to pre-empt White's central threat. Otherwise the c3-pawn merely steals the b1-knight's best square.
+
+\vspace{0.15cm}
+\noindent\textbf{5. d4 Qe7} \\
+White advances in hopes of an exchange, yet Black's bishop stands safe on b6. Leaving the back rank with 5\dots Qe7 counts as constructive development: it bolsters e5 and subtly prepares 6\dots exd4 7.~cxd4 Qxe4+ winning a pawn.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{Black to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch02_d001.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 1: Position after 4. c3}
+
+\vspace{0.4cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{Black to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch02_d002.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 2: Position after 5. d4}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 2: Indirect Tactics & The Flawed Center Push (Moves 6-8)
+% =========================================================================
+\section*{2. Indirect Tactics \& The Flawed Center Push}
+\addcontentsline{toc}{section}{2. Indirect Tactics \& The Flawed Center Push}
+
+Pushing central pawns without clear positional gain often turns a mobile formation into an obstacle blocking one's own bishops while opening diagonals for enemy counterplay.
+
+\vspace{0.2cm}
+\begin{multicols}{2}
+
+\noindent\textbf{6. O-O Nf6!} \\
+Castling safeguards the king, brings the rook into play, and provides hidden protection for e4: should Black greedily play 6\dots exd4 7.~cxd4 Qxe4, then 8.~Re1 pins and wins the queen outright. Unfazed, Black develops the kingside knight with a real threat against the e-pawn.
+
+\vspace{0.15cm}
+\noindent\textbf{7. d5} \\
+Tempting because it dislodges Black's c6-knight, yet strategically flawed on three counts:
+\begin{itemize}[leftmargin=1.0em]
+  \item White's d-pawn blocks the path of the c4-bishop, sharply curtailing its scope.
+  \item The advance widens the attacking diagonal of Black's b6-bishop straight toward White's king.
+  \item White pushes another pawn while the entire queenside awaits development.
+\end{itemize}
+
+\vspace{0.15cm}
+\noindent\textbf{7\dots Nb8} \\
+Retreating toward home is far safer than venturing to the side of the board. Stepping to 7\dots Na5 permits 8.~Bd3 followed by a queenside threat of 9.~b4 winning the awkwardly marooned knight.
+
+\vspace{0.15cm}
+\noindent\textbf{8. Bd3} \\
+Defends the threatened e-pawn by moving the same bishop twice instead of deploying fresh reserves. Either 8.~Nbd2 or 8.~Qe2 guarded e4 constructively while activating another piece off the back rank. Infractions of opening principle invite swift positional retribution.
+
+\vspace{0.15cm}
+\noindent\textbf{8\dots d6} \\
+A faultless central advance: it anchors the e5-strongpoint solidly, opens the diagonal for Black's c8-bishop, and frees the queen from passive defense of the e-pawn.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch02_d003.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 3: Position after 6\dots Nf6!}
+
+\vspace{0.4cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch02_d004.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 4: Position after 7\dots Nb8}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 3: The Unprovoked h3 Hook & The Bayonet Storm (Moves 9-12)
+% =========================================================================
+\section*{3. The Unprovoked h3 Hook \& The Bayonet Storm}
+\addcontentsline{toc}{section}{3. The Unprovoked h3 Hook \& The Bayonet Storm}
+
+Disturbing the castled pawn shield in dread of a temporary pin offers an attacker a physical lever to fracture the king's defensive wall.
+
+\vspace{0.2cm}
+\begin{multicols}{2}
+
+\noindent\textbf{9. h3} \\
+Intended to prevent 9\dots Bg4, yet---as Publius Syrus observed---some remedies prove worse than the disease. Disturbing the three pawns guarding a castled king creates an organic structural weakness and turns the advanced h-pawn into a convenient target hook. Classical authorities from Staunton to Fine emphasize that the king stands safest when all three flank pawns rest untouched on their home squares.
+
+\vspace{0.15cm}
+\noindent\textbf{9\dots h6!} \\
+Advancing the very pawn just criticized---yet under wholly transformed strategic conditions! Black's king has not castled kingside, so the push weakens nothing defensively. Instead, \dots h6 serves as a sturdy base supporting an aggressive g-pawn march to g5 and g4, striking at White's knight and h3-hook to pry open the g-file.
+
+\vspace{0.15cm}
+\noindent\textbf{10. Qe2 g5!} \\
+White connects pieces modestly, perhaps too late. Black launches a sharp bayonet thrust, preparing to smash White's kingside shelter cleanly with \dots g4.
+
+\vspace{0.15cm}
+\noindent\textbf{11. Nh2 g4!} \\
+White drops the knight back to prevent Black's breakthrough, expecting an advance to meet two defenders. Undeterred, Black gladly invests a pawn if necessary to tear away the protective barrier shielding White's king.
+
+\vspace{0.15cm}
+\noindent\textbf{12. hxg4} \\
+Practically forced to avert both 12\dots gxh3 and the suffocating 12\dots g3, closing the g-file only momentarily.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{Black to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch02_d005.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 5: Position after 9. h3}
+
+\vspace{0.4cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{Black to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch02_d006.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 6: Position after 12. hxg4}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 4: Ripping Open Lines & The Final Assault (Moves 12...-16...)
+% =========================================================================
+\section*{4. Ripping Open Lines \& The Final Assault}
+\addcontentsline{toc}{section}{4. Ripping Open Lines \& The Final Assault}
+
+\vspace{0.2cm}
+\begin{multicols}{2}
+
+\noindent\textbf{12\dots Rg8} \\
+Black immediately piles a third attacker onto g4 while only two white defenders protect it. White cannot reinforce with 13.~f3, as that move is illegal against the b6-bishop's pin along the a7--g1 diagonal.
+
+\vspace{0.15cm}
+\noindent\textbf{13. Bxh6 Nxg4} \\
+Desperately grabbing a loose pawn while ignoring retarded queenside development defies sound principle; whatever slender defensive chance remained lay in opposing Black's strong diagonal bishop via 13.~Be3. Black captures g4 with tempo against White's intruding bishop. Note that 14.~Nxg4 falls straight into 14\dots Bxg4 (hitting the queen) 15.~Qc2 Bf3 (threatening 16\dots Rxg2+ 17.~Kh1 Qh4\#) 16.~g3 Qh4! with unstoppable mate at h1.
+
+\vspace{0.15cm}
+\noindent\textbf{14. Be3 Nxh2 15. Kxh2} \\
+After White's bishop retreats, 14\dots Nxh2 removes the kingside defender and threatens the f1-rook. Trying 15.~Bxb6 fails by force to 15\dots axb6 16.~Kxh2 Qh4+ 17.~Kg1 Rxg2+! 18.~Kxg2 Bh3+!, after which 19.~Kg1 Qg5+ 20.~Kh2 Qg2\# is checkmate and 19.~Kh2 Bxf1+ 20.~Kg1 Bxe2 wins decisively.
+
+\vspace{0.15cm}
+\noindent\textbf{15\dots Qh4+ 16. Kg1 Qh3 (0--1)} \\
+With queen and rook dominating both open wing files, the attack executes itself cleanly. Forced onto g1, White resigns facing mate next move:
+\begin{itemize}[leftmargin=1.0em]
+  \item 17.~g3 Rh8 18.~f3 Bxe3+ 19.~Qxe3 (or 19.~Rf2 Qh1\#) 19\dots Qxg3\#.
+  \item 17.~f3 Bxe3+ 18.~Rf2 Qxg2\#---fittingly, fear of an early pin ends in defeat via the pin.
+\end{itemize}
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{Black to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch02_d007.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 7: Position after 16. Kg1}
+
+\vspace{0.4cm}
+\begin{tcolorbox}[colback=black!3!white, colframe=black!60!white, title=Master Class Takeaways]
+\small\raggedright
+\textbf{1. Context Decides Flank Pushes:} Advancing 9.~h3 behind a castled king builds an attack target, while 9\dots h6! ahead of an uncastled king launches a winning pawn storm.
+
+\vspace{2pt}
+\textbf{2. Avoid Blocking Your Bishops:} Premature pawn pushes such as 7.~d5 shut in one's own c4-bishop while unlocking the enemy b6-bishop's diagonal onto g1.
+
+\vspace{2pt}
+\textbf{3. Develop Before Pawn-Hunting:} Snatching an unguarded pawn like 13.~Bxh6 while neglecting queenside reserves hands the attacker open files straight to the king.
+\end{tcolorbox}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 5: Analytical Synopsis & Review Questions
+% =========================================================================
+\section*{5. Analytical Synopsis \& Review Questions}
+\addcontentsline{toc}{section}{5. Analytical Synopsis \& Review Questions}
+
+\begin{tcolorbox}[colback=black!2!white, colframe=black!50!white, title=Model Game Scorecard]
+\begin{tabularx}{\linewidth}{l X l X}
+\textbf{White:} & Liubarski & \textbf{Black:} & Soultanb\'eieff \\
+\textbf{Event:} & Li\`ege, 1928 & \textbf{Opening:} & Giuoco Piano (C53) \\
+\textbf{Result:} & 0--1 (Black wins) & \textbf{Moves:} & 16 moves (32 ply) \\
+\end{tabularx}
+\end{tcolorbox}
+
+\vspace{0.4cm}
+\subsection*{Key Conceptual Questions}
+
+\begin{enumerate}[leftmargin=1.8em]
+    \item \textbf{Why did Black retreat 4\dots Bb6! rather than adhering rigidly to ``move each piece only once''?} \\
+    Opening maxims are not mechanical formulas. Retreating proactively pre-empted White's 5.~d4 fork threat against bishop and e-pawn, leaving White's c3-pawn obstructing the b1-knight with nothing achieved.
+
+    \item \textbf{What three positional errors were embedded in White's 7.~d5?} \\
+    Closing the center imprisoned White's c4-bishop behind its own pawns, unleashed the scope of Black's b6-bishop directly along the a7--g1 diagonal toward the king, and wasted another tempo with queenside pieces undeveloped.
+
+    \item \textbf{Why was 9\dots h6! strong for Black whereas 9.~h3 was fatal for White?} \\
+    White weakened an already castled shelter solely out of fear of a bishop pin, presenting an immobile target hook; Black's king had not castled kingside, allowing \dots h6 to support \dots g5--g4 and rip open the g-file safely.
+
+    \item \textbf{How did the b6-bishop's diagonal pin decide the concluding tactical phase?} \\
+    From move 12 onward, White's f2-pawn stood pinned to g1: White could not reinforce g4 with f3, could not defend after 14.~Nxg4 against \dots Bf3, and collapsed cleanly to 17.~f3 Bxe3+ 18.~Rf2 Qxg2\# after 16\dots Qh3.
+\end{enumerate}
+
+\vfill
+\begin{center}
+\small\textit{End of Part 01 --- Chapter 02: Game 02 --- Liubarski vs. Soultanb\'eieff (Li\`ege 1928)}
+\end{center}
+
+\end{document}
