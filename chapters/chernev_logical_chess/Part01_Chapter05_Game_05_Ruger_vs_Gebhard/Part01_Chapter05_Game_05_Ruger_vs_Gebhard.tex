@@ -1,0 +1,286 @@
+\documentclass[11pt,twoside]{article}
+\usepackage[a4paper, margin=1.8cm]{geometry}
+\usepackage{fontspec}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+\usepackage{tocloft}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{tcolorbox}
+\usepackage{chess_macros}
+
+\raggedright
+\pagestyle{plain}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\renewcommand{\diagramscale}{0.82\linewidth}
+\setlength{\columnsep}{0.9cm}
+
+% Dotted leaders and depth for Table of Contents
+\setcounter{tocdepth}{2}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftsubsecleader}{\cftdotfill{\cftdotsep}}
+\setlength{\cftbeforesecskip}{8pt plus 2pt minus 1pt}
+\setlength{\cftbeforesubsecskip}{4pt plus 1pt minus 1pt}
+
+\begin{document}
+
+% Clean cover page standard (hierarchical sortable labeling):
+% CHAPTER_TITLE = "Part XX --- Chapter YY: Game ZZ" (or "Chapter YY: Topic" for flat books)
+% GAME_MATCHUP  = "White vs. Black"
+% GAME_METADATA = "Section Theme \textbullet\ Opening (ECO) --- City Year"
+% Author credit strictly "Garry Markus" with zero external book title or source author.
+\begin{titlepage}
+    \centering
+    \vspace*{7.2cm}
+    {\huge \textbf{Part 01 --- Chapter 05: Game 05}\par}
+    \vspace{0.7cm}
+    {\LARGE \textbf{Ruger vs. Gebhard}\par}
+    \vspace{0.4cm}
+    {\large The Kingside Attack \textbullet\ Giuoco Piano (C54) --- Dresden 1915\par}
+    \vspace{1.5cm}
+    {\Large Garry Markus\par}
+    \vfill
+\end{titlepage}
+
+\clearpage
+\pagenumbering{roman}
+\tableofcontents
+
+\vspace{0.8cm}
+\section*{Chapter Overview \& Pedagogical Themes}
+\addcontentsline{toc}{section}{Chapter Overview \& Pedagogical Themes}
+
+This chapter investigates active opening development, refusing passive reflex castling, and the ruthless exploitation of a cramped defensive setup through the 1915 Dresden encounter between Ruger and Gebhard. Following a Classical Giuoco Piano opening, the struggle reveals how surrendered central space invites a relentless pawn wedge, driving the defender's knights backward before opening the h-file for checkmate.
+
+\begin{itemize}[leftmargin=1.5em]
+    \item \textbf{Develop with Threats:} Making moves that constrain the opponent's replies (\mbox{2.~Nf3}, \mbox{3.~Bc4}) denies the defender comfortable free development.
+    \item \textbf{Reject Routine Reflex Castling:} Castling should serve safety or active strategy (\mbox{7\dots O-O} vs.\ \mbox{7\dots Nxe4}), not mere habit while the opponent's central pawns roll forward.
+    \item \textbf{Maintain Forward Outposts:} Passive retreats (\mbox{6\dots Bb6}) let White drive both knights all the way home and lock down the board with central pawns.
+    \item \textbf{Incessant Tactical Pressure (\mbox{12.~Ng5!}):} When enjoying superior piece mobility, non-stop threats prevent reorganization and force fatal pawn concessions (\dots f5, \dots g6, or \dots h6).
+    \item \textbf{Cutting the Defense (\mbox{14.~d6!}):} Wedging a pawn onto d6 severs the dark-squared bishop from the kingside while opening White's c4-bishop along the pin diagonal.
+\end{itemize}
+
+\clearpage
+\pagenumbering{arabic}
+\setcounter{page}{1}
+
+% =========================================================================
+% Section 1: Classical Development & Wing Counterplay (Moves 1-5)
+% =========================================================================
+\section*{1. Classical Development \& Wing Counterplay}
+\addcontentsline{toc}{section}{1. Classical Development \& Wing Counterplay}
+
+Rapid piece development combined with concrete threats restricts an opponent's choices from the very first moves while contesting central space cleanly.
+
+\vspace{0.2cm}
+\begin{multicols}{2}
+
+\noindent\textbf{1. e4 e5} \\
+White anchors a central pawn to open lines for the queen and bishop. Black mirrors central pressure symmetrically, freeing two pieces rather than seizing the initiative prematurely.
+
+\vspace{0.15cm}
+\noindent\textbf{2. Nf3 Nc6} \\
+Developing with tempo attacks Black's e5-pawn immediately. Passive tries leave Black wide freedom: 2.~Nc3 permits 2\dots Nf6, 2\dots Nc6, or 2\dots Bc5, while 2.~Bc4 meets 2\dots Nf6, 2\dots Bc5, or 2\dots Nc6 planning an early \dots d5. Black's logical 2\dots Nc6 defends e5 while eyeing d4.
+
+\vspace{0.15cm}
+\noindent\textbf{3. Bc4 Bc5} \\
+White deploys the bishop onto a prime diagonal aimed directly at f7, guarded solely by the king---the source of countless tactical sacrifices. Black mirrors aggressively along the central diagonal (defensively, 3\dots Be7 radiates steady control across key squares).
+
+\vspace{0.15cm}
+\noindent\textbf{4. c3 Nf6 5. d4 exd4} \\
+White prepares d2--d4 while postponing castling safely. Black counters with an immediate attack on e4, and White strikes the c5-bishop directly. Capturing on d4 is practically forced: 5\dots d6 blocks the d-pawn clumsily, while 5\dots Bb6 allows 6.~dxe5 Nxe4 7.~Bxf7+ Kxf7 8.~Qd5+ (or 7.~Qd5 outright) recovering the piece a clear pawn ahead.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{Black to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch05_d001.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 1: Position after 3. Bc4}
+
+\vspace{0.4cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch05_d002.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 2: Position after 3\dots Bc5}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 2: Seizing the Center & The 6...Bb6 Sideline (Moves 6-8)
+% =========================================================================
+\section*{2. Seizing the Center \& The 6\dots Bb6 Sideline}
+\addcontentsline{toc}{section}{2. Seizing the Center \& The 6\dots Bb6 Sideline}
+
+When an attacker builds an imposing central pawn duo, timely active counterplay is mandatory before the advancing center engulfs every defending piece.
+
+\vspace{0.2cm}
+\begin{multicols}{2}
+
+\noindent\textbf{6. cxd4 Bb4+} \\
+White constructs a grand central pawn barrier, obliging Black to challenge it immediately. Far superior to the timid 6\dots Bb6, which invites a crushing stampede: 7.~d5 Nb8 8.~e5 Ng8 9.~O-O Ne7 10.~d6 Ng6 11.~Ng5 O-O 12.~Qh5 h6 13.~Qxg6 hxg5 14.~Bxg5 Qe8 15.~Bf6 (Diagram 3), leaving Black paralyzed by two pins facing mate in two.
+
+\vspace{0.15cm}
+\noindent\textbf{7. Nc3 O-O} \\
+White offers the e4-pawn to preserve attacking speed rather than settling passively for 7.~Bd2 Bxd2+ 8.~Nbxd2. As Steinitz reminded Bachmann, chess is not for timid souls: Black had to snatch the central pawn via 7\dots Nxe4! instead of reflex castling. As Pillsbury emphasized, castling must follow necessity or design---not mere availability.
+
+\vspace{0.15cm}
+\noindent\textbf{8. d5} \\
+Though central squares usually belong to pieces, here advancing to d5 evicts the c6-knight and denies Black any freeing \dots d5 advance permanently.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{Black to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch05_d003.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 3: Sideline after 15. Bf6 (6\dots Bb6)}
+
+\vspace{0.4cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{Black to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch05_d004.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 4: Position after 8. d5}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 3: Constricting Knights & Relentless Threats (Moves 8...-12...)
+% =========================================================================
+\section*{3. Constricting Knights \& Relentless Threats}
+\addcontentsline{toc}{section}{3. Constricting Knights \& Relentless Threats}
+
+\vspace{0.2cm}
+\begin{multicols}{2}
+
+\noindent\textbf{8\dots Ne7 9. e5 Ne4} \\
+Forced backward, Black avoids the flank trap 8\dots Na5 9.~Bd3 stranding the knight on the rim. White immediately strikes the second knight with 9.~e5; since retreating via 9\dots Ne8 looks grim, Black tries exchanging knights centrally.
+
+\vspace{0.15cm}
+\noindent\textbf{10. Qc2 Nxc3 11. bxc3 Bc5} \\
+White guards the pinned knight and attacks Black's intruder. Capturing on c3 is virtually forced because 10\dots f5? falls to 11.~d6+ winning the e7-knight. Recapturing with the pawn gains tempo against the bishop while handing White an open b-file and the a3--f8 diagonal; Black chooses the best flight square (superior to 11\dots Ba5), yet stands cramped and outmobilized.
+
+\vspace{0.15cm}
+\noindent\textbf{12. Ng5! Ng6} \\
+White keeps the defender reeling with non-stop threats! Though apparently aiming at mate on h7, the deeper object is forcing a castled pawn push:
+\begin{itemize}[leftmargin=1.0em]
+  \item 12\dots f5 allows 13.~d6+ winning a piece outright.
+  \item 12\dots g6 meets 13.~Ne4! Bb6 14.~Bh6 Re8 15.~Nf6+ winning the exchange cleanly.
+\end{itemize}
+Playing 12\dots Ng6 keeps the pawns intact, yet White dictates every enemy square and must strike immediately without wasting a move on castling.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch05_d005.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 5: Position after 11\dots Bc5}
+
+\vspace{0.4cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch05_d006.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 6: Position after 12\dots Ng6}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 4: The Concluding Assault & Master Takeaways (Moves 13-17)
+% =========================================================================
+\section*{4. The Concluding Assault \& Master Takeaways}
+\addcontentsline{toc}{section}{4. The Concluding Assault \& Master Takeaways}
+
+\begin{multicols}{2}
+
+\noindent\textbf{13. h4! h6 14. d6! hxg5} \\
+White drives the h-pawn toward h5 decisively. Pushing 13\dots f6 fails to 14.~d6+ Kh8 15.~Nf7+ winning the exchange. On 13\dots h6, White strikes with 14.~d6!, severing the c5-bishop from defense, clearing the c4--g8 pin diagonal, and threatening 15.~Qxg6. Capturing on g5 speeds White's attack.
+
+\vspace{0.1cm}
+\noindent\textbf{15. hxg5! Re8 16. Qxg6 Rxe5+} \\
+Opening the h-file activates the h1-rook from home while still threatening 16.~Qxg6; Black's knight dare not flee because 16.~Qh7\# threatens mate. After 15\dots Re8 vacates f8, 16.~Qxg6 recovers the piece with mate looming in one or two moves, and Black gives a spite check.
+
+\vspace{0.1cm}
+\noindent\textbf{17. Kf1 (1--0)} \\
+Cleanest execution, whereas 17.~Kd2?? allows 17\dots Qxg5+ 18.~Qxg5 Rxg5 throwing everything away. After 17.~Kf1, even 17\dots Qe8 (threatening counter-mate) succumbs to 18.~Qh7+ Kf8 19.~Qh8\#. Black resigned.
+
+\columnbreak
+
+\begin{tcolorbox}[colback=black!3!white, colframe=black!60!white, title=Master Class Takeaways, top=3pt, bottom=3pt]
+\small\raggedright
+\textbf{1. Challenge Strong Centers:} Reflex castling (7\dots O-O) let White drive both knights back; 7\dots Nxe4! was mandatory counterplay.
+
+\vspace{2pt}
+\textbf{2. Attack Without Delay:} On move 13, launching 13.~h4! pressed home White's mobility edge rather than giving Black breathing room.
+
+\vspace{2pt}
+\textbf{3. Sever Defensive Lines:} Wedging 14.~d6! blocked Black's bishop while pinning f7 along the open c4--g8 diagonal.
+\end{tcolorbox}
+
+\end{multicols}
+
+\vspace{0.15cm}
+% =========================================================================
+% Section 5: Analytical Synopsis & Review Questions
+% =========================================================================
+\section*{5. Analytical Synopsis \& Review Questions}
+\addcontentsline{toc}{section}{5. Analytical Synopsis \& Review Questions}
+
+\begin{tcolorbox}[colback=black!2!white, colframe=black!50!white, title=Model Game Scorecard, top=3pt, bottom=3pt]
+\begin{tabularx}{\linewidth}{l X l X}
+\textbf{White:} & Ruger & \textbf{Black:} & Gebhard \\
+\textbf{Event:} & Dresden, 1915 & \textbf{Opening:} & Giuoco Piano (C54) \\
+\textbf{Result:} & 1--0 (White wins) & \textbf{Moves:} & 17 moves (33 ply) \\
+\end{tabularx}
+\end{tcolorbox}
+
+\vspace{0.12cm}
+\subsection*{Key Conceptual Questions}
+
+\begin{enumerate}[leftmargin=1.8em, itemsep=1.5pt, parsep=0pt, topsep=2pt]
+    \item \textbf{Why was Black's 7\dots O-O penalized more severely than usual opening castling?} \\
+    Castling routinely brings safety, yet here it ceded White's imposing center unchallenged. After 7\dots O-O, 8.~d5 and 9.~e5 evicted both knights, whereas 7\dots Nxe4 accepted White's gambit to fracture the center.
+
+    \item \textbf{How did White's c1-bishop and h1-rook join the attack without early moves?} \\
+    Advancing 11.~bxc3 opened the a3--f8 diagonal for the bishop, while 13.~h4--h5 and 15.~hxg5! transformed the h1-rook straight from home into a lethal open-file weapon.
+
+    \item \textbf{What dual tactical purpose did the breakthrough advance 14.~d6! serve?} \\
+    Pushing to d6 intercepted the c5-bishop's diagonal toward g1/f2 and freed White's own c4-bishop to pin f7 against the king, rendering 15.~Qxg6 unstoppable.
+
+    \item \textbf{Why did 17.~Kf1 preserve White's winning attack whereas 17.~Kd2 would fail?} \\
+    Stepping to d2 walks into the diagonal check-skewer 17\dots Qxg5+ 18.~Qxg5 Rxg5, losing the queen and initiative; 17.~Kf1 stays clear of checks while maintaining 18.~Qh7+ Kf8 19.~Qh8\#.
+\end{enumerate}
+
+\vfill
+\begin{center}
+\small\textit{End of Part 01 --- Chapter 05: Game 05 --- Ruger vs. Gebhard (Dresden 1915)}
+\end{center}
+
+\end{document}
