@@ -1,0 +1,94 @@
+{
+  "ch05_d001": {
+    "fen": "r1bqkbnr/pppp1ppp/2n5/4p3/2B1P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 3 3",
+    "to_move": "Black",
+    "title": "Game 5: Ruger – Gebhard (after 3.Bc4)",
+    "source": "Part 01 (The Kingside Attack), Game 05 (Dresden 1915)",
+    "lines": [
+      [
+        "Bc5"
+      ],
+      [
+        "Be7"
+      ]
+    ]
+  },
+  "ch05_d002": {
+    "fen": "r1bqk1nr/pppp1ppp/2n5/2b1p3/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 4 4",
+    "to_move": "White",
+    "title": "Game 5: Ruger – Gebhard (after 3...Bc5)",
+    "source": "Part 01 (The Kingside Attack), Game 05 (Dresden 1915)",
+    "lines": [
+      [
+        "c3"
+      ]
+    ]
+  },
+  "ch05_d003": {
+    "fen": "rnb1qrk1/pppp1pp1/1b1P1BQ1/4P3/2B5/8/PP3PPP/RN3RK1 b - - 2 15",
+    "to_move": "Black",
+    "title": "Game 5 Sideline: Position after 15.Bf6 (following 6...Bb6)",
+    "source": "Part 01 (The Kingside Attack), Game 05 (Dresden 1915)",
+    "lines": []
+  },
+  "ch05_d004": {
+    "fen": "r1bq1rk1/pppp1ppp/2n2n2/3P4/1bB1P3/2N2N2/PP3PPP/R1BQK2R b KQ - 0 8",
+    "to_move": "Black",
+    "title": "Game 5: Ruger – Gebhard (after 8.d5)",
+    "source": "Part 01 (The Kingside Attack), Game 05 (Dresden 1915)",
+    "lines": [
+      [
+        "Ne7"
+      ],
+      [
+        "Na5",
+        "Bd3"
+      ]
+    ]
+  },
+  "ch05_d005": {
+    "fen": "r1bq1rk1/ppppnppp/8/2bPP3/2B5/2P2N2/P1Q2PPP/R1B1K2R w KQ - 1 12",
+    "to_move": "White",
+    "title": "Game 5: Ruger – Gebhard (after 11...Bc5)",
+    "source": "Part 01 (The Kingside Attack), Game 05 (Dresden 1915)",
+    "lines": [
+      [
+        "Ng5",
+        "Ng6"
+      ],
+      [
+        "Ng5",
+        "f5",
+        "d6+"
+      ],
+      [
+        "Ng5",
+        "g6",
+        "Ne4",
+        "Bb6",
+        "Bh6",
+        "Re8",
+        "Nf6+"
+      ]
+    ]
+  },
+  "ch05_d006": {
+    "fen": "r1bq1rk1/pppp1ppp/6n1/2bPP1N1/2B5/2P5/P1Q2PPP/R1B1K2R w KQ - 3 13",
+    "to_move": "White",
+    "title": "Game 5: Ruger – Gebhard (after 12...Ng6)",
+    "source": "Part 01 (The Kingside Attack), Game 05 (Dresden 1915)",
+    "lines": [
+      [
+        "h4",
+        "h6",
+        "d6",
+        "hxg5",
+        "hxg5",
+        "Re8",
+        "Qxg6",
+        "Rxe5+",
+        "Kf1"
+      ]
+    ]
+  }
+}
