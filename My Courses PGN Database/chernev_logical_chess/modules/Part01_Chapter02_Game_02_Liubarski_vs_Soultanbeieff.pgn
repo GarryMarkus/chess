@@ -1,0 +1,143 @@
+[Event "Liège"]
+[Site "Liège BEL"]
+[Date "1928.??.??"]
+[Round "2"]
+[White "Liubarski"]
+[Black "Soultanbéieff"]
+[Result "0-1"]
+[ECO "C53"]
+[Annotator "Chess Analysis"]
+
+{ Game 2: Liubarski - Soultanbéieff, Liège 1928 (Giuoco Piano). Advancing a kingside pawn purely to avert a pin creates a fatal organic weakness and a ready target hook, whereas an aggressive flank thrust supported by central control rips open files directly against the castled king. }
+1. e4
+{ One of the finest opening moves on the board: a central pawn occupies the middle and frees two pieces for action. [%cal Ge2e4,Gd1h5,Gf1a6][%csl Gd5,Gf5] }
+( 1. d4
+{ Equal to the king's pawn advance in releasing two pieces simultaneously on the opening move. [%cal Gd2d4,Gc1h6] }
+) 1... e5
+{ Black equalizes central pressure immediately and opens diagonals for the queen and the dark-squared bishop. [%cal Ge7e5] }
+2. Nf3
+{ Develops the kingside knight with attack against the central e5-pawn, cutting down Black's choice of replies. [%cal Gg1f3,Gf3e5][%csl Re5] }
+( 2. Nc3
+{ Developing the queenside knight is sound but less energetic since it poses no direct threat. }
+) ( 2. Bc4
+{ Developing the bishop immediately is less forcing than striking Black's central pawn. }
+) 2... Nc6
+{ The logical reply: Black guards the central pawn without losing time while developing the queenside knight to its best opening post. [%cal Gb8c6,Gc6e5,Gc6d4] }
+( 2... d6 { Defends the e5-pawn solidly yet shuts in the dark-squared bishop. }
+) ( 2... Nf6
+{ Counterattacking White's central pawn offers an active alternative defense. }
+) 3. Bc4
+{ Commands an influential diagonal and targets f7, the most vulnerable square in Black's camp. [%cal Gf1c4,Gc4f7][%csl Rf7] }
+3... Bc5
+{ Develops rapidly toward an important central diagonal facing White's kingside. [%cal Gf8c5,Gc5f2] }
+( 3... Nf6
+{ A strong alternative fully aligned with master principles of fast piece mobilization and central pressure. }
+) 4. c3
+{ Prepares a central advance with the d-pawn to attack Black's center pawn and bishop and build a strong central duo, though placing a pawn on c3 steals the b1-knight's natural square if the plan falters. [%cal Gc2c3,Gd2d4] }
+4... Bb6
+{ An active prophylactic retreat proving chess is not mechanical: stepping back preempts White's threatened central thrust with gain of safety before continuing development. [%cal Gc5b6] }
+5. d4
+{ Strikes in the center hoping to induce an exchange of pawns, though Black's dark-squared bishop stands safely out of harm's way on b6. [%cal Gd2d4][%csl Re5] }
+5... Qe7
+{ Guards the central pawn while bringing the queen off the back rank and exerting latent pressure along the e-file against White's e4-pawn. [%cal Gd8e7,Ge7e4] }
+6. O-O
+{ Safeguards the king, brings a corner rook toward the center, and provides indirect tactical defense for the e-pawn against capture. [%cal Ge1g1,Gf1e1] }
+6... Nf6
+{ Develops the kingside knight energetically with a direct threat against White's central e4-pawn. [%cal Gg8f6,Gf6e4][%csl Re4] }
+( 6... exd4
+{ Opening the center prematurely in hopes of snagging the e4-pawn falls into an e-file trap. }
+7. cxd4 Qxe4
+{ Pawn-snatching allows White to deploy a corner rook onto the open central file. }
+8. Re1
+{ Pins Black's queen straight to the uncastled king and wins the queen outright. [%csl Re4,Re8][%cal Ge1e8] }
+) 7. d5
+{ Tempting because it evicts the c6-knight, yet flawed on three counts: it shuts in White's light-squared bishop, opens the diagonal of Black's b6-bishop toward White's castled king, and spends another pawn move while queenside pieces sit idle. [%cal Gd4d5,Gb6g1][%csl Rc4] }
+7... Nb8
+{ Retreating calmly homeward keeps the queenside flexible and avoids exposing the knight on the edge of the board. [%cal Gc6b8] }
+( 7... Na5
+{ Placing the knight on the rim misplaces an important minor piece. } 8. Bd3
+{ White steps back safely and threatens a queenside b-pawn advance next move to trap the awkwardly stationed knight. [%csl Ra5][%cal Gc4d3,Gb2b4] }
+) 8. Bd3
+{ Defends the central e-pawn by moving the same bishop twice instead of mobilizing fresh queenside reserves. [%cal Gc4d3,Gd3e4] }
+( 8. Nbd2
+{ Developing the queenside knight guards the e4-pawn while bringing a new piece into active play. }
+) ( 8. Qe2
+{ Moving the queen protects e4 constructively and helps unite the rooks. } )
+8... d6
+{ A model pawn advance: reinforces the central e5-strongpoint, frees the c8-bishop's diagonal, and relieves the queen from guarding duty. [%cal Gd7d6,Gc8g4] }
+9. h3
+{ Played solely to forestall a bishop pin on g4, this move disturbs the castled king's pawn shelter, creates an irreversible structural flaw, and turns the advanced h-pawn into a ready target hook. [%csl Rh3,Rg3][%cal Gh2h3] }
+9... h6
+{ Unlike White's timid defensive push, advancing this wing pawn weakens nothing because Black has not castled kingside; instead it anchors a g-pawn advance designed to force open the g-file against White's king. [%cal Gh7h6,Gg7g5] }
+10. Qe2
+{ A modest developing step, yet White's lack of queenside coordination leaves the kingside dangerously vulnerable. [%cal Gd1e2] }
+10... g5
+{ A sharp bayonet thrust! Black sets the stage for advancing further to break open White's protective barrier. [%cal Gg7g5,Gg5g4][%csl Rg4,Rh3] }
+11. Nh2
+{ Attempts to halt Black's pawn storm by adding a defender to g4, hoping an advance there would leave the pawn insufficiently supported. [%cal Gf3h2,Gh2g4] }
+11... g4
+{ Resolute sacrificial aggression! Black gladly sacrifices a pawn if needed to tear open lines directly toward the white monarch. [%cal Gg5g4][%csl Rh3,Rg4] }
+12. hxg4
+{ Practically forced to avoid either the shattering capture on h3 or a suffocating pawn advance to g3, keeping the g-file briefly obstructed. [%cal Gh3g4] }
+12... Rg8
+{ Rapidly aligns the heavy artillery so Black attacks the g-pawn three times while only two white defenders guard it; advancing the f-pawn to defend is illegal because the pinned pawn would expose the king along the diagonal. [%csl Rf2,Rg4][%cal Gh8g8,Gg8g4,Gb6g1] }
+13. Bxh6
+{ Desperately snatches a loose edge pawn while trailing badly in development, ignoring the mounting danger against the castled king. [%cal Gc1h6] }
+( 13. Be3
+{ Any slender defensive hope lay in developing the bishop to challenge Black's powerful diagonal piece and neutralize the pin on f2. [%cal Gc1e3,Gb6e3] }
+) 13... Nxg4
+{ Eliminates White's advanced blocking pawn with gain of time against the exposed bishop on h6. [%cal Gf6g4,Gg4h6][%csl Rh6,Rf2] }
+14. Be3
+{ The bishop retreats in a belated attempt to drive away one of the converging assailants. [%cal Gh6e3] }
+( 14. Nxg4 { Trading knights fails to ease White's predicament. } 14... Bxg4
+{ Black recaptures cleanly with gain of tempo against White's queen on e2. [%csl Re2][%cal Gc8g4,Gg4e2] }
+15. Qc2
+{ Steps the queen away while trying to defend the kingside along the second rank. }
+15... Bf3
+{ Exploits the pinned f2-pawn and threatens an immediate rook capture on g2 followed by a queen mate on h4 and h1. [%csl Rf2,Rg2][%cal Gg8g2,Ge7h4] }
+16. g3
+{ Blocks the open file along the third rank but opens fatal dark squares. }
+16... Qh4
+{ Threatens unstoppable checkmate on h1 because White's kingside pawns are paralyzed by the diagonal pin. [%cal Gh4h1][%csl Rh1,Rf2] }
+) 14... Nxh2
+{ Removes White's remaining kingside defender cleanly while launching an immediate attack on the corner rook on f1. [%cal Gg4h2,Gh2f1][%csl Rf1] }
+15. Kxh2
+{ Forced to rescue the rook, drawing White's king directly out onto the exposed open edge file. [%cal Gg1h2] }
+( 15. Bxb6
+{ Eliminating Black's strong bishop before recapturing offers no relief. }
+15... axb6 16. Kxh2 Qh4+
+{ Checks the exposed king immediately down the h-file. } 17. Kg1 Rxg2+
+{ The fastest crashing breakthrough, annihilating the final pawn shield cleanly. }
+18. Kxg2 Bh3+ { Shattering check along the c8-h3 diagonal. } 19. Kg1
+{ Stepping back fails to avoid a swift checkmate. } ( 19. Kh2
+{ Entering a discovered check drops decisive material immediately. } 19...
+Bxf1+ 20. Kg1 Bxe2
+{ Wins the white queen cleanly on top of a ruined position. } ) 19... Qg5+ 20.
+Kh2 Qg2# { Checkmate along the second rank. [%csl Rg2,Rh2] } ) 15... Qh4+
+{ Black's two major pieces command both open kingside files at close quarters; the decisive assault executes itself. [%cal Ge7h4,Gh4h2,Gg8g2] }
+16. Kg1 { White's only legal move in response to the check. [%cal Gh2g1] }
+16... Qh3
+{ Threatening immediate checkmate on g2! White resigned, as no defense postpones mate for long. Takeaway: Pushing an unprovoked h-pawn in front of the castled king to avoid a pin supplies the exact target hook needed to rip open kingside lines. [%csl Rg2][%cal Gh4h3,Gh3g2] }
+17. g3
+{ Attempting to block the g-file along the third rank only postpones mate briefly. }
+( 17. f3
+{ Opening the second rank so White's queen guards g2 fails immediately to the pinned bishop capture. }
+17... Bxe3+
+{ Delivers check while exploiting White's fractured kingside light and dark squares. }
+18. Rf2
+{ Blocking the diagonal check shuts off White's own queen from defending g2. }
+18... Qxg2#
+{ Checkmate! White's fear of a pin in the opening ironically ends in defeat through the pin. [%csl Rf2][%cal Gh3g2,Ge3g1] }
+) 17... Rh8
+{ Seizes the wide-open h-file behind the queen for an unstoppable battery. }
+18. f3 { Clears the second rank desperately to add queen defense. } 18... Bxe3+
+{ Strips away White's sole dark-squared guard with check. } 19. Qxe3 ( 19. Rf2
+{ Interposing with the rook surrenders the corner square along the open file. }
+19... Qh1#
+{ Checkmate along the open h-file supported cleanly by the h8-rook. [%cal Gh3h1,Gh8h1] }
+) 19... Qxg3#
+{ Checkmate, exploiting the absolute control along the h-file and third rank. [%csl Rf2,Rg1][%cal Gh8h1,Gg3g1] }
+0-1
+
+
+
