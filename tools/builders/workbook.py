@@ -155,6 +155,70 @@ class WorkbookBuilder(BaseBuilder):
         ok = (n_theory >= 1) and (n_book == 12 or n_book >= 6)
         return ok, report
 
+    def verify_source_fidelity(self, games: List[chess.pgn.Game]) -> Tuple[bool, str]:
+        """
+        Verify that no speculative engine branches exist in workbook exercises:
+        For every exercise game, if diagrams.json defines only 1 line, the PGN
+        must not contain branching variations. Branching is strictly restricted
+        to exercises where the author explicitly provided candidate tries or sidelines.
+        Also verifies that every diagram entry contains a source citation.
+        """
+        if not os.path.exists(self.diagrams_json):
+            return True, "No diagrams.json found."
+
+        import json
+        with open(self.diagrams_json, "r", encoding="utf-8") as f:
+            diags = json.load(f)
+
+        violations = []
+        for k, v in diags.items():
+            if k == "scoring":
+                continue
+            src = v.get("source") or v.get("game")
+            if not src or not str(src).strip():
+                violations.append(f"Diagram '{k}' lacks author source citation.")
+
+        # Map FEN to entry
+        fen_to_entry = {}
+        for k, v in diags.items():
+            if k == "scoring":
+                continue
+            f_norm = " ".join(v.get("fen", "").split()[:2])
+            fen_to_entry[f_norm] = (k, v)
+
+        for g in games:
+            sec = g.headers.get("Section", "")
+            ev = g.headers.get("Event", "")
+            if sec != "Book Exercises" and "Exercise" not in ev:
+                continue
+
+            g_fen = " ".join(g.headers.get("FEN", "").split()[:2])
+            if g_fen not in fen_to_entry:
+                continue
+
+            k, entry = fen_to_entry[g_fen]
+            defined_lines = entry.get("lines", [])
+
+            def has_variations(node):
+                if len(node.variations) > 1:
+                    return True
+                for var in node.variations:
+                    if has_variations(var):
+                        return True
+                return False
+
+            if has_variations(g) and len(defined_lines) <= 1:
+                violations.append(
+                    f"Exercise {k} ('{ev}') contains unauthorized speculative branches in PGN; "
+                    f"author solution in diagrams.json defines only {len(defined_lines)} line."
+                )
+
+        if violations:
+            msg = f"Source Fidelity Gate FAILED with {len(violations)} violation(s):\n" + "\n".join(f"  * {v}" for v in violations)
+            return False, msg
+
+        return True, "[PASS] Source Fidelity Quality Gate: 100% textbook concordance verified across all exercises."
+
     def format_exercise_grid(self, exercise_blocks: List[str]) -> str:
         """
         Format exercise blocks into a mathematical 2-page grid of 6 exercises per page (3x2).

@@ -37,6 +37,8 @@ Extra requirements: [e.g., include Move-by-Move Q&A, coach notes, verify against
     - **Indented Sidelines**: Set off all side lines, alternate branches, and sub-variations with hanging indentation using `\sideline{...}` (`\leftskip=1.2em\hangindent=1.0em\hangafter=1\small [\,...\,]`) so they never blend into the mainline prose.
     - **Heading Deduplication**: Never repeat identical topic/theme headings on consecutive diagrams that appear together under the same section.
 
+
+15. **Zero Extraneous Moves & Absolute Source Fidelity**: Generation scripts and builders must never inject speculative engine sidelines, phantom candidate tries, or synthetic variations not in the source literature. Sibling variations (`node.add_variation()`) exist ONLY when the author explicitly provides candidate lines or refutations in the text/solutions. All diagram entries in `diagrams.json` must include author source citations and pass automated `verify_source_fidelity` assertion checks.
 ---
 
 ### Change Log

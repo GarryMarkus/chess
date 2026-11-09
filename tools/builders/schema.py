@@ -24,7 +24,7 @@ class DiagramEntry:
     rating: Optional[int] = None
 
     def validate(self) -> None:
-        """Validate FEN legality and side to move."""
+        """Validate FEN legality, side to move, source citation, and move lines."""
         try:
             board = chess.Board(self.fen)
         except ValueError as e:
@@ -36,6 +36,21 @@ class DiagramEntry:
         if self.to_move != expected_to_move:
             # Note: in some puzzle sets to_move might indicate player side, but let's warn or align
             pass
+
+        # Zero-hallucination invariant: every diagram must cite its source
+        if not self.source or not str(self.source).strip():
+            raise ValueError(f"Diagram '{self.id}' is missing required 'source' book citation.")
+
+        # Validate that all defined move variations are 100% legal chess moves
+        if self.lines:
+            for line_idx, line in enumerate(self.lines):
+                b = board.copy()
+                for san in line:
+                    try:
+                        mv = b.parse_san(san)
+                        b.push(mv)
+                    except Exception as e:
+                        raise ValueError(f"Diagram '{self.id}' line {line_idx+1} contains illegal move '{san}': {e}")
 
     def to_dict(self) -> Dict[str, Any]:
         """Convert entry to clean dictionary preserving schema order."""

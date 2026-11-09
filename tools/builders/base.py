@@ -272,6 +272,13 @@ class BaseBuilder:
         games = self.load_games_from_pgn()
         print(f"Loaded {len(games)} games from source PGN.")
 
+        # Source Fidelity Quality Gate: Zero extraneous moves or speculative branches
+        if hasattr(self, "verify_source_fidelity"):
+            ok, report = self.verify_source_fidelity(games)
+            print(report)
+            if not ok:
+                return False
+
         partitioned = self.partition_games(games)
         for section_name, sec_games in partitioned.items():
             print(f"  * {section_name}: {len(sec_games)} games")

@@ -27,6 +27,15 @@ Creating or updating a module follows this strict six-phase workflow (Steps A th
 - Read the matching source chapter in the reference literature and module outline.
 - Catalog every element into `coverage_checklist.md`: every theory concept, game, diagram, exercise/puzzle, and theory box before writing any code or formatting.
 
+### Step A.1: Zero Extraneous Moves & Absolute Source Fidelity Invariant
+- **Sole Source of Truth**: The original published book in `resources/books/` is the sole and indisputable authority.
+- **Prohibition of Synthetic & Engine Sidelines**: Generating scripts, builders, and data extractors are strictly prohibited from synthesizing engine sidelines, computer candidate attempts, or speculative branching variations not explicitly printed by the author in the source text, solutions key, or footnotes.
+- **Interactive PGN AST Variation Rule**:
+  * Sibling variations (`node.add_variation()`) are permitted **only** if the author explicitly mentions that alternative, candidate try, or refutation in the printed text.
+  * If the author provides only a single move sequence in the solution key (e.g. `1.Bxa7 White wins the rook`), the PGN must contain strictly that single mainline with zero variations.
+- **Source Citation Obligation**: Every single diagram entry in `diagrams.json` must possess a non-empty `source` citation documenting the exact game, book, or problem origin.
+- **Automated Verification Gate**: The declarative builder pipeline (`WorkbookBuilder.verify_source_fidelity`) asserts that any branching variations in PGN are matched by multi-line definitions in `diagrams.json`, failing the build immediately if unauthorized branches or missing source citations are detected.
+
 ### Step B: Full Score Collection (Move 1 Rule)
 - Collect full game scores from Move 1 for every demonstrated game before writing commentary.
 - Check the source PDF thoroughly: inspect the game header, footnotes, appendices, and the back-of-the-book Index of Games.
