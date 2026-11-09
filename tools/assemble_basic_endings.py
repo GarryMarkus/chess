@@ -158,10 +158,10 @@ def estimate_pos_height(pid: int, d: dict, is_three_page: bool = False) -> float
     raw = d['raw_text']
     sq = len(re.findall(r'\[([^\]]+)\]', raw))
     chars = len(raw)
-    lines = (chars / 52.0) + (sq * 1.5)
-    text_h = max(2.0, lines * 0.40)
+    lines = (chars / 50.0) + (sq * 2.2)
+    text_h = max(2.0, lines * 0.42)
     diag_h = 5.2 if is_three_page else 6.6
-    return max(diag_h, text_h) + 1.0
+    return max(diag_h, text_h) + 1.2
 
 
 def plan_category_pages(cat_name: str, pids: list, diags: dict) -> list:
@@ -235,14 +235,28 @@ def build_position_block(diag_id: int, data: dict, img_dir: str, is_three_page: 
     title = data.get('title', f"Position {diag_id}").strip()
     clean_title = title.replace('#', r'\#').replace('%', r'\%').replace('&', r'\&').replace('_', r'\_')
 
-    formatted_text = format_latex_with_sidelines(data['raw_text'])
-    scale_macro = r"\theorythreedscale" if is_three_page else r"\theorydiagramscale"
+    raw_text = data['raw_text']
+    formatted_text = format_latex_with_sidelines(raw_text)
+
+    # Adaptive column widths for extremely long positions (> 1800 chars)
+    if len(raw_text) > 1800:
+        left_w = "0.34\\textwidth"
+        right_w = "0.63\\textwidth"
+        scale_macro = r"0.80\linewidth"
+    elif is_three_page:
+        left_w = "0.42\\textwidth"
+        right_w = "0.55\\textwidth"
+        scale_macro = r"\theorythreedscale"
+    else:
+        left_w = "0.42\\textwidth"
+        right_w = "0.55\\textwidth"
+        scale_macro = r"\theorydiagramscale"
 
     # Strictly uniform Level 2 header: \textbf{\normalsize Position X: Descriptive Title}
     block = rf"""\noindent\begin{{minipage}}{{\linewidth}}
   \textbf{{\normalsize Position {diag_id}: {clean_title}}}\par
   \vspace{{0.12cm}}
-  \begin{{minipage}}[t]{{0.42\textwidth}}
+  \begin{{minipage}}[t]{{{left_w}}}
     \vspace{{0pt}}
     \centering
     \begin{{minipage}}{{{scale_macro}}}
@@ -251,7 +265,7 @@ def build_position_block(diag_id: int, data: dict, img_dir: str, is_three_page: 
       \includegraphics[width=\linewidth]{{{img_dir}/{diag_id}.png}}
     \end{{minipage}}
   \end{{minipage}}\hfill
-  \begin{{minipage}}[t]{{0.55\textwidth}}
+  \begin{{minipage}}[t]{{{right_w}}}
     \vspace{{0pt}}
     \raggedright
     {{\small
@@ -331,7 +345,14 @@ def generate_booklet(img_dir: str) -> str:
             if page_pids == [118.1]:
                 d118 = diags['118']
                 raw = d118['raw_text']
-                parts = raw.split('<<<PAGE_61>>>')
+                if '<<<PAGE_61>>>' in raw:
+                    parts = raw.split('<<<PAGE_61>>>')
+                else:
+                    split_idx = raw.find('16...Rh1')
+                    if split_idx != -1:
+                        parts = [raw[:split_idx], raw[split_idx:]]
+                    else:
+                        parts = [raw[:len(raw)//2], raw[len(raw)//2:]]
                 p1_text = format_latex_with_sidelines(parts[0])
                 topic = d118.get('title', 'What to Do If a Pawn on 7th Rank Has No Purpose?').strip()
                 clean_topic = topic.replace('#', r'\#').replace('%', r'\%').replace('&', r'\&').replace('_', r'\_')
@@ -364,7 +385,14 @@ def generate_booklet(img_dir: str) -> str:
             if page_pids == [118.2]:
                 d118 = diags['118']
                 raw = d118['raw_text']
-                parts = raw.split('<<<PAGE_61>>>')
+                if '<<<PAGE_61>>>' in raw:
+                    parts = raw.split('<<<PAGE_61>>>')
+                else:
+                    split_idx = raw.find('16...Rh1')
+                    if split_idx != -1:
+                        parts = [raw[:split_idx], raw[split_idx:]]
+                    else:
+                        parts = [raw[:len(raw)//2], raw[len(raw)//2:]]
                 p2_text = format_latex_with_sidelines(parts[1] if len(parts) > 1 else "")
                 topic = d118.get('title', 'What to Do If a Pawn on 7th Rank Has No Purpose?').strip()
                 clean_topic = topic.replace('#', r'\#').replace('%', r'\%').replace('&', r'\&').replace('_', r'\_')
