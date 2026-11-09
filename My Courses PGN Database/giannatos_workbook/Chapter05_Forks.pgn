@@ -1,0 +1,1228 @@
+[Event "Forks - Knight Fork Concept"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "5.01"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "2k1q3/8/8/5N2/8/5K2/6Q1/8 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Knight Forks"]
+
+{ A fork occurs when one piece attacks two or more enemy pieces simultaneously. White knight can fork king and queen. [%csl Gc8,Ge8,Gd6][%cal Wf5d6] }
+1. Nd6+
+{ The knight forks the king on c8 and the queen on e8. [%csl Gd6,Gc8,Ge8][%cal Wd6c8,Wd6e8] }
+1-0
+
+
+
+[Event "Forks - Knight Fork Result"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "5.02"]
+[White "Black"]
+[Black "White"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "2k1q3/8/3N4/8/8/5K2/6Q1/8 b - - 1 1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Knight Forks"]
+
+{ Position after the knight fork. Black must move the king, allowing White to capture the queen. [%csl Gd6,Gc8,Ge8] }
+1... Kd7 { King steps out of check, conceding the queen on e8. } 0-1
+
+
+
+[Event "Forks - Rook Fork Concept"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "5.03"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "3k3n/8/8/8/8/6R1/8/4K3 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Rook Forks"]
+
+{ The enemy king and knight are on the same rank. White uses the rook to deliver a fork. [%csl Gd8,Gh8,Gg8][%cal Wg3g8] }
+1. Rg8+
+{ The rook checks the king on d8 while attacking the knight on h8. [%csl Gg8,Gd8,Gh8][%cal Wg8d8,Wg8h8] }
+1-0
+
+
+
+[Event "Forks - Rook Fork Result"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "5.04"]
+[White "Black"]
+[Black "White"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "3k2Rn/8/8/8/8/8/8/4K3 b - - 1 1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Rook Forks"]
+
+{ Position following the rook fork. Black must step out of check, leaving the knight to be captured. [%csl Gg8,Gd8,Gh8] }
+1... Ke7 { King moves away, allowing the rook to capture the knight on h8. }
+0-1
+
+
+
+[Event "Forks - Queen Fork Concept"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "5.05"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "8/r5k1/8/8/8/8/8/3Q2K1 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Queen Forks"]
+
+{ The black rook on a7 is unprotected. Queens are exceptionally effective at forking along diagonals. [%csl Ga7,Gg7,Gd4][%cal Wd1d4] }
+1. Qd4+
+{ The queen checks the king on g7 and attacks the undefended rook on a7. [%csl Gd4,Gg7,Ga7][%cal Wd4g7,Wd4a7] }
+1-0
+
+
+
+[Event "Forks - Queen Fork Result"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "5.06"]
+[White "Black"]
+[Black "White"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "8/r5k1/8/8/3Q4/8/8/6K1 b - - 1 1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Queen Forks"]
+
+{ Position following the queen fork. Black must address the check on g7. [%csl Gd4,Ga7,Gg7] }
+1... Kh7
+{ King steps to safety, leaving the unprotected rook on a7 to be captured. }
+0-1
+
+
+
+[Event "Forks - Bishop Fork Concept"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "5.07"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "1k2N3/8/8/8/8/8/1B5r/2K5 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Bishop Forks"]
+
+{ Rooks are vulnerable to diagonal attacks. White bishop forks the king and rook. [%csl Gb8,Gh2,Ge5][%cal Wb2e5] }
+1. Be5+
+{ The bishop checks the king on b8 and attacks the rook on h2 along the long diagonal. [%csl Ge5,Gb8,Gh2][%cal We5b8,We5h2] }
+1-0
+
+
+
+[Event "Forks - Bishop Fork Result"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "5.08"]
+[White "Black"]
+[Black "White"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "1k2N3/8/8/4B3/8/8/7r/2K5 b - - 1 1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Bishop Forks"]
+
+{ Position following the bishop fork. Black king must escape check, leaving the rook on h2. [%csl Ge5,Gb8,Gh2] }
+1... Kc8 { King escapes check, allowing the bishop to capture the rook. } 0-1
+
+
+
+[Event "Forks - King Forks Concept"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "5.09"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "1k6/8/8/8/7K/5b2/5n2/RB6 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "King Forks"]
+
+{ Kings can also fork adjacent enemy pieces. White king forks the bishop and knight. [%csl Gf3,Gf2,Gg3][%cal Wh4g3] }
+1. Kg3
+{ The king attacks both minor pieces simultaneously. One of them must fall. [%csl Gg3,Gf3,Gf2][%cal Wg3f3,Wg3f2] }
+1-0
+
+
+
+[Event "Forks - King Forks Result"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "5.10"]
+[White "Black"]
+[Black "White"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "1k6/8/8/8/8/5bK1/5n2/RB6 b - - 1 1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "King Forks"]
+
+{ Position following the king fork. Black cannot save both minor pieces. [%csl Gg3,Gf3,Gf2] }
+1... Bc6 { Black retreats one piece, leaving the second piece to be captured. }
+0-1
+
+
+
+[Event "Forks - Pawn Fork Concept"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "5.11"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "8/1k6/1p6/5n1n/8/7P/6P1/R5K1 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Pawn Forks"]
+
+{ Pawns fork pieces that are diagonally separated. White advances the g-pawn. [%csl Gf5,Gh5,Gg4][%cal Wg2g4] }
+1. g4
+{ The pawn thrust forks both knights simultaneously, winning a piece. [%csl Gg4,Gf5,Gh5][%cal Wg4f5,Wg4h5] }
+1-0
+
+
+
+[Event "Forks - Pawn Fork Result"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "5.12"]
+[White "Black"]
+[Black "White"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "8/1k6/1p6/5n1n/6P1/7P/8/R5K1 b - - 1 1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Pawn Forks"]
+
+{ Position following the pawn fork. Black cannot preserve both knights. [%csl Gg4,Gf5,Gh5] }
+1... Nfg7 { One knight retreats, allowing White to capture the second knight. }
+0-1
+
+
+
+[Event "Forks - Guided 1 (Knight)"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "5.13"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "2k1q3/8/8/5N2/8/5K2/6Q1/8 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Knight Forks"]
+
+{ Guided Practice: White to move. Locate the square where the knight forks the king and queen. }
+1. Nd6+ Kd7 2. Nxe8
+{ White wins decisive material with the fork. Award 1 point. } 1-0
+
+
+
+[Event "Forks - Guided 2 (Rook)"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "5.14"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "3k3n/8/8/8/8/6R1/8/4K3 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Rook Forks"]
+
+{ Guided Practice: White to move. Use the rook to deliver check and fork the corner knight. }
+1. Rg8+ Ke7 2. Rxh8
+{ White wins decisive material with the fork. Award 1 point. } 1-0
+
+
+
+[Event "Forks - Guided 3 (Queen)"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "5.15"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "8/r5k1/8/8/8/8/8/3Q2K1 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Queen Forks"]
+
+{ Guided Practice: White to move. Exploit the undefended rook on a7 with a diagonal queen fork. }
+1. Qd4+ Kh7 2. Qxa7+
+{ White wins decisive material with the fork. Award 1 point. } 1-0
+
+
+
+[Event "Forks - Guided 4 (Bishop)"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "5.16"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "1k2N3/8/8/8/8/8/1B5r/2K5 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Bishop Forks"]
+
+{ Guided Practice: White to move. Attack the king and undefended rook with a bishop fork. }
+1. Be5+ Kc8 2. Bxh2
+{ White wins decisive material with the fork. Award 1 point. } 1-0
+
+
+
+[Event "Forks - Guided 5 (King)"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "5.17"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "1k6/8/8/8/7K/5b2/5n2/RB6 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "King Forks"]
+
+{ Guided Practice: White to move. Advance the king to attack both adjacent black pieces. }
+1. Kg3 Bc6 2. Kxf2
+{ White wins decisive material with the fork. Award 1 point. } 1-0
+
+
+
+[Event "Forks - Guided 6 (Pawn)"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "5.18"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "8/1k6/1p6/5n1n/8/7P/6P1/R5K1 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Pawn Forks"]
+
+{ Guided Practice: White to move. Advance the pawn to fork the diagonally aligned knights. }
+1. g4 Nfg7 2. gxh5
+{ White wins decisive material with the fork. Award 1 point. } 1-0
+
+
+
+[Event "Forks - Exercise 01"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "5.21"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "8/1p2r3/2pN3k/2P4p/p4K1P/P1P3P1/8/8 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Knight Forks"]
+
+{ Test Exercise 5-1 (Book Ex. 115): White to move. Find the fork to win material. }
+1. Nf5+ { The forking move attacks multiple targets. [%csl Gf5][%cal Wd6f5] }
+1... Kg6 2. Nxe7+
+{ White wins a knight and a pawn with the knight fork, achieving a winning advantage. Award 1 point. }
+1-0
+
+
+
+[Event "Forks - Exercise 02"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "5.22"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "5k2/p7/1p3qp1/2p3Np/2PnPP1P/8/P2Q1K2/8 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Knight Forks"]
+
+{ Test Exercise 5-2 (Book Ex. 116): White to move. Find the fork to win material. }
+1. Nh7+ { The forking move attacks multiple targets. [%csl Gh7][%cal Wg5h7] }
+1... Kg7 2. Nxf6
+{ White wins a queen for a knight, achieving a decisive material advantage. Award 1 point. }
+1-0
+
+
+
+[Event "Forks - Exercise 03"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "5.23"]
+[White "Black"]
+[Black "White"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "8/6pk/5b1p/p2p4/1p1n2N1/1P6/P4PPP/2B3K1 b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Knight Forks"]
+
+{ Test Exercise 5-3 (Book Ex. 117): Black to move. Find the fork to win material. }
+1... Ne2+ { The forking move attacks multiple targets. [%csl Ge2][%cal Wd4e2] }
+2. Kf1 Nxc1
+{ Black uses the knight fork to win a bishop and obtain a winning endgame. Award 1 point. }
+0-1
+
+
+
+[Event "Forks - Exercise 04"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "5.24"]
+[White "Black"]
+[Black "White"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "2kr1bnr/p1p2ppp/1p6/2n1p3/2P5/8/P2P1PPP/R1Q1K1NR b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Knight Forks"]
+
+{ Test Exercise 5-4 (Book Ex. 118): Black to move. Find the fork to win material. }
+1... Nd3+ { The forking move attacks multiple targets. [%csl Gd3][%cal Wc5d3] }
+2. Ke2 Nxc1+
+{ Black uses the knight fork to win a queen for a knight. Award 1 point. } 0-1
+
+
+
+[Event "Forks - Exercise 05"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "5.25"]
+[White "Black"]
+[Black "White"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "8/pp2k2p/4P1p1/2p2P2/4n3/8/PPP3PP/1K3R2 b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Knight Forks"]
+
+{ Test Exercise 5-5 (Book Ex. 119): Black to move. Find the fork to win material. }
+1... Nd2+ { The forking move attacks multiple targets. [%csl Gd2][%cal We4d2] }
+2. Kc1 Nxf1
+{ Black forks the king and rook, winning a knight and securing the endgame. Award 1 point. }
+0-1
+
+
+
+[Event "Forks - Exercise 06"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "5.26"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "2b2r2/2k5/3p4/p1p3pp/4P3/1Bb1N3/P4PPP/3R2K1 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Knight Forks"]
+
+{ Test Exercise 5-6 (Book Ex. 120): White to move. Find the fork to win material. }
+1. Nd5+ { The forking move attacks multiple targets. [%csl Gd5][%cal We3d5] }
+1... Kb8 2. Nxc3
+{ White wins the unprotected bishop on c3 with a knight fork. Award 1 point. }
+1-0
+
+
+
+[Event "Forks - Exercise 07"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "5.27"]
+[White "Black"]
+[Black "White"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "8/3k2p1/p2N3p/Pp1p3q/1P3PnP/1R1Q2P1/8/7K b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Knight Forks"]
+
+{ Test Exercise 5-7 (Book Ex. 121): Black to move. Find the fork to win material. }
+1... Nf2+ { The forking move attacks multiple targets. [%csl Gf2][%cal Wg4f2] }
+2. Kg1 Nxd3
+{ Black forks the king and queen, winning the queen for a rook. Award 1 point. }
+0-1
+
+
+
+[Event "Forks - Exercise 08"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "5.28"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "r3k2r/p2nbppp/1p2p3/1Np1Pn2/8/1P2BN1P/P1P2PP1/R3K2R w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Knight Forks"]
+
+{ Test Exercise 5-8 (Book Ex. 122): White to move. Find the fork to win material. }
+1. Nc7+ { The forking move attacks multiple targets. [%csl Gc7][%cal Wb5c7] }
+1... Kd8 2. Nxa8
+{ White forks the king and rook, winning the exchange and securing a decisive advantage. Award 1 point. }
+1-0
+
+
+
+[Event "Forks - Exercise 09"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "5.29"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "2kr3r/1p1qppb1/p1np2p1/3N2np/3P4/4B1Pb/PP2BP1P/R2QR1K1 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Knight Forks"]
+
+{ Test Exercise 5-9 (Book Ex. 123): White to move. Find the fork to win material. }
+1. Nb6+ { The forking move attacks multiple targets. [%csl Gb6][%cal Wd5b6] }
+1... Kc7 2. Nxd7
+{ White forks the king and queen, winning a massive material advantage. Award 1 point. }
+1-0
+
+
+
+[Event "Forks - Exercise 10"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "5.30"]
+[White "Black"]
+[Black "White"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "8/pp4b1/3k2B1/3p1n2/4p2P/2P5/PPK5/5R2 b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Knight Forks"]
+
+{ Test Exercise 5-10 (Book Ex. 124): Black to move. Find the fork to win material. }
+1... Ne3+ { The forking move attacks multiple targets. [%csl Ge3][%cal Wf5e3] }
+2. Kd2 Nxf1+
+{ Black forks the king and rook, winning a full piece in the endgame. Award 1 point. }
+0-1
+
+
+
+[Event "Forks - Exercise 11"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "5.31"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "rn2kb1r/pp3ppp/2p1pn2/1N3b2/8/3P1N2/PPP2PPP/R1B1KB1R w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Knight Forks"]
+
+{ Test Exercise 5-11 (Book Ex. 125): White to move. Find the fork to win material. }
+1. Nc7+ { The forking move attacks multiple targets. [%csl Gc7][%cal Wb5c7] }
+1... Kd8 2. Nxa8
+{ White forks the king and rook, winning decisive material. Award 1 point. }
+1-0
+
+
+
+[Event "Forks - Exercise 12"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "5.32"]
+[White "Black"]
+[Black "White"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "6k1/8/8/4N3/1r6/8/8/4K3 b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Rook Forks"]
+
+{ Test Exercise 5-12 (Book Ex. 126): Black to move. Find the fork to win material. }
+1... Re4+ { The forking move attacks multiple targets. [%csl Ge4][%cal Wb4e4] }
+2. Kf2 Rxe5
+{ Black forks and wins the rook, reaching a winning king and rook endgame. Award 1 point. }
+0-1
+
+
+
+[Event "Forks - Exercise 13"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "5.33"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "2k5/b6n/8/8/8/8/6RP/1K6 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Rook Forks"]
+
+{ Test Exercise 5-13 (Book Ex. 127): White to move. Find the fork to win material. }
+1. Rg7 { The forking move attacks multiple targets. [%csl Gg7][%cal Wg2g7] }
+1... Bc5 2. Rxh7
+{ White forks the bishop and knight, winning the exchange and a pawn. Award 1 point. }
+1-0
+
+
+
+[Event "Forks - Exercise 14"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "5.34"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "r6r/1p1k2b1/5R2/P1p1p3/1pP1P2p/3P4/4N2P/R5K1 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Rook Forks"]
+
+{ Test Exercise 5-14 (Book Ex. 128): White to move. Find the fork to win material. }
+1. Rf7+ { The forking move attacks multiple targets. [%csl Gf7][%cal Wf6f7] }
+1... Ke6 2. Rxg7
+{ White forks the king and bishop, winning a piece and the game. Award 1 point. }
+1-0
+
+
+
+[Event "Forks - Exercise 15"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "5.35"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "8/6p1/p4p1p/1q5k/1P1R4/6PP/3R3K/8 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Rook Forks"]
+
+{ Test Exercise 5-15 (Book Ex. 129): White to move. Find the fork to win material. }
+1. Rd5+ { The forking move attacks multiple targets. [%csl Gd5][%cal Wd4d5] }
+1... Qxd5 ( 1... Kg6
+{ Alternative defense, but material is still decisively lost. } ) 2. Rxd5+
+{ White forks the king and queen using the mutual protection of the rook battery, winning the queen. Award 1 point. }
+1-0
+
+
+
+[Event "Forks - Exercise 16"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "5.36"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "r5r1/pppb1k1p/6pb/8/2P3PB/3P1P2/7P/3KRB1R w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Rook Forks"]
+
+{ Test Exercise 5-16 (Book Ex. 130): White to move. Find the fork to win material. }
+1. Re7+ { The forking move attacks multiple targets. [%csl Ge7][%cal We1e7] }
+1... Kf8 2. Rxd7
+{ White forks the king and bishop with support from the helper piece, winning a minor piece. Award 1 point. }
+1-0
+
+
+
+[Event "Forks - Exercise 17"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "5.37"]
+[White "Black"]
+[Black "White"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "2k5/ppp4p/5np1/1Q6/8/4qP1P/PPP3P1/3N3K b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Queen Forks"]
+
+{ Test Exercise 5-17 (Book Ex. 131): Black to move. Find the fork to win material. }
+1... Qe1+ { The forking move attacks multiple targets. [%csl Ge1][%cal We3e1] }
+2. Kh2 Qxd1
+{ Black forks the king and knight, winning a piece in the endgame. Award 1 point. }
+0-1
+
+
+
+[Event "Forks - Exercise 18"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "5.38"]
+[White "Black"]
+[Black "White"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "r7/2p1k1n1/1p1p1pq1/pP1Pp3/P3P1PR/5P2/1P2B3/2KQ4 b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Queen Forks"]
+
+{ Test Exercise 5-18 (Book Ex. 132): Black to move. Find the fork to win material. }
+1... Qg5+ { The forking move attacks multiple targets. [%csl Gg5][%cal Wg6g5] }
+2. Kb1 Qxh4
+{ Black forks the king and the unprotected rook on h4, winning a full rook. Award 1 point. }
+0-1
+
+
+
+[Event "Forks - Exercise 19"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "5.39"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "6k1/1p2rpp1/pQp3qp/2Pp4/3P4/7P/P4PP1/3R3K w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Queen Forks"]
+
+{ Test Exercise 5-19 (Book Ex. 133): White to move. Find the fork to win material. }
+1. Qd8+ { The forking move attacks multiple targets. [%csl Gd8][%cal Wb6d8] }
+1... Kh7 2. Qxe7
+{ White forks the king and unprotected rook on e7, winning a rook. Award 1 point. }
+1-0
+
+
+
+[Event "Forks - Exercise 20"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "5.40"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "r1b2rk1/ppp1q1pp/5p2/n2pPn2/3P1B2/PQP2N2/5PPP/R3KB1R w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Queen Forks"]
+
+{ Test Exercise 5-20 (Book Ex. 134): White to move. Find the fork to win material. }
+1. Qxd5+ { The forking move attacks multiple targets. [%csl Gd5][%cal Wb3d5] }
+1... Kh8 2. Qxa5
+{ White forks the king and unprotected knight on a5, winning a minor piece. Award 1 point. }
+1-0
+
+
+
+[Event "Forks - Exercise 21"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "5.41"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "r2qk1nr/1pp3pp/p4p2/8/1b2P1b1/3p1N2/P2N1PPP/R1BQR1K1 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Queen Forks"]
+
+{ Test Exercise 5-21 (Book Ex. 135): White to move. Find the fork to win material. }
+1. Qa4+ { The forking move attacks multiple targets. [%csl Ga4][%cal Wd1a4] }
+1... Qd7 2. Qxb4
+{ White forks the king and bishop, winning a piece. Award 1 point. } 1-0
+
+
+
+[Event "Forks - Exercise 22"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "5.42"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "6k1/2r4p/5Qp1/1p1p1p2/2pPr3/2P4P/1P6/5K2 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Queen Forks"]
+
+{ Test Exercise 5-22 (Book Ex. 136): White to move. Find the fork to win material. }
+1. Qd8+ { The forking move attacks multiple targets. [%csl Gd8][%cal Wf6d8] }
+1... Kg7 2. Qxc7+
+{ White forks the king and rook, winning a queen for a rook. Award 1 point. }
+1-0
+
+
+
+[Event "Forks - Exercise 23"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "5.43"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "8/1p1q2p1/5pk1/2PN2p1/3n2P1/1Q5P/5KP1/8 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Queen Forks"]
+
+{ Test Exercise 5-23 (Book Ex. 137): White to move. Find the fork to win material. }
+1. Qd3+ { The forking move attacks multiple targets. [%csl Gd3][%cal Wb3d3] }
+1... Kf7 { White forks the king and knight, winning a piece. Award 1 point. } (
+1... Nf5 2. Qxf5+ Qxf5+ 3. gxf5+
+{ Alternative defense, but material is still decisively lost. } ) 1-0
+
+
+
+[Event "Forks - Exercise 24"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "5.44"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "r1b1kbnr/ppp2ppp/3q4/n2Pp3/2B5/2N1P3/PP3PPP/R1BQK1NR w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Queen Forks"]
+
+{ Test Exercise 5-24 (Book Ex. 138): White to move. Find the fork to win material. }
+1. Qa4+ { The forking move attacks multiple targets. [%csl Ga4][%cal Wd1a4] }
+1... Bd7 2. Qxa5
+{ White forks the king and knight, winning a minor piece. Award 1 point. } 1-0
+
+
+
+[Event "Forks - Exercise 25"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "5.45"]
+[White "Black"]
+[Black "White"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "3q1rk1/2p3p1/2Pp2Np/5p2/4n2P/1P2B3/1KP2PP1/3R3R b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Queen Forks"]
+
+{ Test Exercise 5-25 (Book Ex. 139): Black to move. Find the fork to win material. }
+1... Qf6+ { The forking move attacks multiple targets. [%csl Gf6][%cal Wd8f6] }
+2. Bd4 ( 2. Ne5 Qxe5+
+{ Alternative defense, but material is still decisively lost. } ) 2... Qxg6
+{ Black forks the king and knight, winning a piece. Award 1 point. } 0-1
+
+
+
+[Event "Forks - Exercise 26"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "5.46"]
+[White "Black"]
+[Black "White"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "rnb1k2r/pp3ppp/3q1n2/1N1p4/3p1P2/6P1/PP3PBP/R2QK1NR b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Queen Forks"]
+
+{ Test Exercise 5-26 (Book Ex. 140): Black to move. Find the fork to win material. }
+1... Qb4+ { The forking move attacks multiple targets. [%csl Gb4][%cal Wd6b4] }
+2. Kf1 ( 2. Nc3 Qb5
+{ Alternative defense, but material is still decisively lost. } ) 2... Qxb5+
+{ Black forks the king and knight, winning decisive material. Award 1 point. }
+0-1
+
+
+
+[Event "Forks - Exercise 27"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "5.47"]
+[White "Black"]
+[Black "White"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "8/5ppk/7p/R2pp3/8/5PqP/6Q1/6K1 b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Queen Forks"]
+
+{ Test Exercise 5-27 (Book Ex. 141): Black to move. Find the fork to win material. }
+1... Qe1+ { The forking move attacks multiple targets. [%csl Ge1][%cal Wg3e1] }
+2. Kh2 Qxa5
+{ Black forks the king and rook, winning three pawns in the endgame. Award 1 point. }
+0-1
+
+
+
+[Event "Forks - Exercise 28"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "5.48"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "8/7R/4kp2/2b1p1p1/P3P1P1/5P2/r3B1P1/4K3 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Bishop Forks"]
+
+{ Test Exercise 5-28 (Book Ex. 142): White to move. Find the fork to win material. }
+1. Bc4+ { The forking move attacks multiple targets. [%csl Gc4][%cal We2c4] }
+1... Kd6 2. Bxa2
+{ White forks the king and rook, winning a full rook. Award 1 point. } 1-0
+
+
+
+[Event "Forks - Exercise 29"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "5.49"]
+[White "Black"]
+[Black "White"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "8/p4pkp/4p1p1/qb2P3/3P4/2b1Q3/P5PP/1BR3K1 b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Bishop Forks"]
+
+{ Test Exercise 5-29 (Book Ex. 143): Black to move. Find the fork to win material. }
+1... Bd2 { The forking move attacks multiple targets. [%csl Gd2][%cal Wc3d2] }
+2. Qf2 Bxc1
+{ Black uses the queen and bishop battery to fork the queen and rook, winning the exchange. Award 1 point. }
+0-1
+
+
+
+[Event "Forks - Exercise 30"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "5.50"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "8/4b2k/1p1pB2p/7P/1P2r3/2PRp3/8/1K6 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Bishop Forks"]
+
+{ Test Exercise 5-30 (Book Ex. 144): White to move. Find the fork to win material. }
+1. Bf5+ { The forking move attacks multiple targets. [%csl Gf5][%cal We6f5] }
+1... Kg7 2. Bxe4
+{ White forks the king and rook, winning a rook in the endgame. Award 1 point. }
+1-0
+
+
+
+[Event "Forks - Exercise 31"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "5.51"]
+[White "Black"]
+[Black "White"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "r4rk1/ppp2ppp/2p5/8/4P3/2NP4/PPP2PPP/R1b2K1R b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Bishop Forks"]
+
+{ Test Exercise 5-31 (Book Ex. 145): Black to move. Find the fork to win material. }
+1... Bxb2 { The forking move attacks multiple targets. [%csl Gb2][%cal Wc1b2] }
+2. Rb1 Bxc3
+{ Black forks the rook and knight, winning a piece. Award 1 point. } 0-1
+
+
+
+[Event "Forks - Exercise 32"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "5.52"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "2R2b2/4ppkp/6p1/8/p4B2/7P/1r3PP1/6K1 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Bishop Forks"]
+
+{ Test Exercise 5-32 (Book Ex. 146): White to move. Find the fork to win material. }
+1. Be5+ { The forking move attacks multiple targets. [%csl Ge5][%cal Wf4e5] }
+1... f6 2. Bxb2
+{ White forks the king and rook, winning a full rook. Award 1 point. } 1-0
+
+
+
+[Event "Forks - Exercise 33"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "5.53"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "4k3/8/8/8/8/bn6/8/K7 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "King Forks"]
+
+{ Test Exercise 5-33 (Book Ex. 147): White to move. Find the fork to win material. }
+1. Ka2 { The forking move attacks multiple targets. [%csl Ga2][%cal Wa1a2] }
+1... Bd6 ( 1... Nd4 2. Kxa3
+{ Alternative defense, but material is still decisively lost. } ) 2. Kxb3
+{ White forks the knight and bishop, capturing a minor piece and securing a theoretical draw. Award 1 point. }
+1-0
+
+
+
+[Event "Forks - Exercise 34"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "5.54"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "4k3/8/p7/n1K5/8/8/8/8 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "King Forks"]
+
+{ Test Exercise 5-34 (Book Ex. 148): White to move. Find the fork to win material. }
+1. Kb6 { The forking move attacks multiple targets. [%csl Gb6][%cal Wc5b6] }
+1... Nc4+ 2. Kxa6
+{ White forks the knight and pawn, eliminating the dangerous passed pawn and securing a draw. Award 1 point. }
+1-0
+
+
+
+[Event "Forks - Exercise 35"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "5.55"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "3k4/8/3K4/8/4bp2/8/5P2/8 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "King Forks"]
+
+{ Test Exercise 5-35 (Book Ex. 149): White to move. Find the fork to win material. }
+1. Ke5 { The forking move attacks multiple targets. [%csl Ge5][%cal Wd6e5] }
+1... Bd3 2. Kxf4
+{ White forks the pawn and bishop, capturing the pawn and holding a draw. Award 1 point. }
+1-0
+
+
+
+[Event "Forks - Exercise 36"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "5.56"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "5k2/5p2/8/R7/5r2/8/5K1n/1R6 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "King Forks"]
+
+{ Test Exercise 5-36 (Book Ex. 150): White to move. Find the fork to win material. }
+1. Kg3 { The forking move attacks multiple targets. [%csl Gg3][%cal Wf2g3] }
+1... Rf6 2. Kxh2
+{ White forks the rook and knight, winning a rook for a pawn. Award 1 point. }
+1-0
+
+
+
+[Event "Forks - Exercise 37"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "5.57"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "6k1/1R6/8/8/8/5K2/1P6/6bn w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "King Forks"]
+
+{ Test Exercise 5-37 (Book Ex. 151): White to move. Find the fork to win material. }
+1. Kg2 { The forking move attacks multiple targets. [%csl Gg2][%cal Wf3g2] }
+1... Bc5 2. Kxh1
+{ White forks the knight and bishop, winning the exchange. Award 1 point. } 1-0
+
+
+
+[Event "Forks - Exercise 38"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "5.58"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "4k3/8/8/8/3r1r2/2N5/2BPP3/4K3 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Pawn Forks"]
+
+{ Test Exercise 5-38 (Book Ex. 152): White to move. Find the fork to win material. }
+1. e3 { The forking move attacks multiple targets. [%csl Ge3][%cal We2e3] }
+1... Rb4 2. exf4
+{ White advances the pawn to fork both rooks, winning the exchange. Award 1 point. }
+1-0
+
+
+
+[Event "Forks - Exercise 39"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "5.59"]
+[White "Black"]
+[Black "White"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "3q1r1k/6pp/6n1/5p2/8/4Q1NP/5PP1/5RK1 b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Pawn Forks"]
+
+{ Test Exercise 5-39 (Book Ex. 153): Black to move. Find the fork to win material. }
+1... f4 { The forking move attacks multiple targets. [%csl Gf4][%cal Wf5f4] }
+2. Qe2 fxg3
+{ Black advances the pawn to fork the queen and knight, winning a minor piece. Award 1 point. }
+0-1
+
+
+
+[Event "Forks - Exercise 40"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "5.60"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "r3k2r/pbp2ppp/1pnqpn2/3p4/3PPP2/3B1N2/PPPN2PP/R2Q1RK1 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Pawn Forks"]
+
+{ Test Exercise 5-40 (Book Ex. 154): White to move. Find the fork to win material. }
+1. e5 { The forking move attacks multiple targets. [%csl Ge5][%cal We4e5] }
+1... Qe7 ( 1... Nxe5 2. fxe5
+{ Alternative defense, but material is still decisively lost. } ) 2. exf6
+{ White advances the central pawn to fork the queen and knight, winning a piece. Award 1 point. }
+1-0
+
+
+
+[Event "Forks - Exercise 41"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "5.61"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "r4rk1/ppp2ppp/3bpn2/3p4/3PP3/2N2N2/PPP2PPP/2KRR3 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Pawn Forks"]
+
+{ Test Exercise 5-41 (Book Ex. 155): White to move. Find the fork to win material. }
+1. e5 { The forking move attacks multiple targets. [%csl Ge5][%cal We4e5] }
+1... Nd7 ( 1... Be7 2. exf6 Bxf6
+{ Alternative defense, but material is still decisively lost. } ) 2. exd6
+{ White advances the pawn to fork the bishop and knight, winning a minor piece. Award 1 point. }
+1-0
+
+
+
+[Event "Forks - Exercise 42"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "5.62"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "4k3/8/8/4n1n1/8/3P4/2K1PP2/8 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Pawn Forks"]
+
+{ Test Exercise 5-42 (Book Ex. 156): White to move. Find the fork to win material. }
+1. f4 { The forking move attacks multiple targets. [%csl Gf4][%cal Wf2f4] }
+1... Nef7 ( 1... Ngf7 2. fxe5 Nxe5
+{ Alternative defense, but material is still decisively lost. } ) 2. fxg5
+{ White advances the pawn to fork both knights, winning a piece. Award 1 point. }
+1-0
+
+
+
