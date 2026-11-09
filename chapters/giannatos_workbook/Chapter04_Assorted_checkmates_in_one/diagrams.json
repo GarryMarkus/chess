@@ -1,0 +1,1029 @@
+{
+  "4-1": {
+    "fen": "6k1/7p/5Kp1/3p1n2/3Pp2r/6r1/1R4P1/8 w - - 0 1",
+    "to_move": "White",
+    "source": "Peter Giannatos, Theory Diagram 1",
+    "lines": [
+      [
+        "Rb8#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1
+  },
+  "4-2": {
+    "fen": "1R4k1/7p/5Kp1/3p1n2/3Pp2r/6r1/6P1/8 b - - 1 1",
+    "to_move": "Black",
+    "source": "Peter Giannatos, Theory Diagram 2",
+    "lines": [
+      [
+        "--"
+      ]
+    ],
+    "points": 0,
+    "stars": 1
+  },
+  "4-3": {
+    "fen": "1k6/8/QK6/8/8/8/8/8 w - - 0 1",
+    "to_move": "White",
+    "source": "Peter Giannatos, Theory Diagram 3",
+    "lines": [
+      [
+        "Qb7#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1
+  },
+  "4-4": {
+    "fen": "1k6/1Q6/1K6/8/8/8/8/8 b - - 1 1",
+    "to_move": "Black",
+    "source": "Peter Giannatos, Theory Diagram 4",
+    "lines": [
+      [
+        "--"
+      ]
+    ],
+    "points": 0,
+    "stars": 1
+  },
+  "4-5": {
+    "fen": "6k1/1R1Q2p1/8/8/8/8/8/4K3 w - - 0 1",
+    "to_move": "White",
+    "source": "Peter Giannatos, Theory Diagram 5",
+    "lines": [
+      [
+        "Qxg7#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1
+  },
+  "4-6": {
+    "fen": "6k1/1R4Q1/8/8/8/8/8/4K3 b - - 0 1",
+    "to_move": "Black",
+    "source": "Peter Giannatos, Theory Diagram 6",
+    "lines": [
+      [
+        "--"
+      ]
+    ],
+    "points": 0,
+    "stars": 1
+  },
+  "4-7": {
+    "fen": "6k1/2R2ppp/8/8/8/8/6K1/8 w - - 0 1",
+    "to_move": "White",
+    "source": "Peter Giannatos, Theory Diagram 7",
+    "lines": [
+      [
+        "Rc8#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1
+  },
+  "4-8": {
+    "fen": "2R3k1/5ppp/8/8/8/8/6K1/8 b - - 1 1",
+    "to_move": "Black",
+    "source": "Peter Giannatos, Theory Diagram 8",
+    "lines": [
+      [
+        "--"
+      ]
+    ],
+    "points": 0,
+    "stars": 1
+  },
+  "example-1": {
+    "fen": "6k1/7p/5Kp1/3p1n2/3Pp2r/6r1/1R4P1/8 w - - 0 1",
+    "to_move": "White",
+    "source": "Peter Giannatos, Guided Practice (Basic Checkmate)",
+    "lines": [
+      [
+        "Rb8#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1,
+    "hint": "White king boxes in the black king on the back rank. Deliver checkmate with the rook from a safe distance.",
+    "solution": "1.Rb8# The rook checks the king from a distance while the king prevents escape to the seventh rank."
+  },
+  "example-2": {
+    "fen": "1k6/8/QK6/8/8/8/8/8 w - - 0 1",
+    "to_move": "White",
+    "source": "Peter Giannatos, Guided Practice (Helper Checkmate)",
+    "lines": [
+      [
+        "Qb7#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1,
+    "hint": "The white king protects the landing squares near the black king. Deliver a supported close-range checkmate.",
+    "solution": "1.Qb7# The king protects the queen on b7, delivering checkmate since Black cannot capture the guarded queen."
+  },
+  "example-3": {
+    "fen": "6k1/1R1Q2p1/8/8/8/8/8/4K3 w - - 0 1",
+    "to_move": "White",
+    "source": "Peter Giannatos, Guided Practice (Battery Checkmate)",
+    "lines": [
+      [
+        "Qxg7#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1,
+    "hint": "The queen and rook are doubled along the seventh rank. Use the battery to break through on g7.",
+    "solution": "1.Qxg7# The queen captures with checkmate, guarded along the rank by the rook on b7."
+  },
+  "example-4": {
+    "fen": "6k1/2R2ppp/8/8/8/8/6K1/8 w - - 0 1",
+    "to_move": "White",
+    "source": "Peter Giannatos, Guided Practice (Back Rank Checkmate)",
+    "lines": [
+      [
+        "Rc8#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1,
+    "hint": "Black pawn shield traps the king on the eighth rank. Deliver checkmate with the rook.",
+    "solution": "1.Rc8# The rook attacks along the eighth rank, and Black cannot escape due to the unmoved pawn shield."
+  },
+  "ex4-1": {
+    "fen": "3k4/6R1/7R/8/8/8/2K5/8 w - - 0 1",
+    "to_move": "White",
+    "source": "Peter Giannatos 2021 (Book Ex. 53)",
+    "lines": [
+      [
+        "Rh8#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1,
+    "hint": "This is the end of a checkmate called the \u2018ladder checkmate\u2019. White\u2019s rook on g7 stops the king from coming forward. What should White do?",
+    "solution": "1.Rh8#"
+  },
+  "ex4-2": {
+    "fen": "3k4/R7/8/8/8/8/2K5/1Q6 w - - 0 1",
+    "to_move": "White",
+    "source": "Peter Giannatos 2021 (Book Ex. 54)",
+    "lines": [
+      [
+        "Qb8#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1,
+    "hint": "Similar to the last example, White\u2019s rook is stopping the king from moving off of the back rank. Use all of friendly pieces!",
+    "solution": "1.Qb8#"
+  },
+  "ex4-3": {
+    "fen": "6rk/6pp/8/6N1/8/8/2K5/6R1 w - - 0 1",
+    "to_move": "White",
+    "source": "Peter Giannatos 2021 (Book Ex. 55)",
+    "lines": [
+      [
+        "Nf7#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1,
+    "hint": "The black king is surrounded by its own pieces and cannot move. What can White do?",
+    "solution": "1.Nf7#"
+  },
+  "ex4-4": {
+    "fen": "5r1k/5p1p/8/8/7B/8/2K5/6R1 w - - 0 1",
+    "to_move": "White",
+    "source": "Peter Giannatos 2021 (Book Ex. 56)",
+    "lines": [
+      [
+        "Bf6#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1,
+    "hint": "White\u2019s rook is cutting off the king. How can White finish the game?",
+    "solution": "1.Bf6#"
+  },
+  "ex4-5": {
+    "fen": "3rkb2/3pp3/5p2/8/4Q3/8/2K5/8 w - - 0 1",
+    "to_move": "White",
+    "source": "Peter Giannatos 2021 (Book Ex. 57)",
+    "lines": [
+      [
+        "Qg6#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1,
+    "hint": "Black has moved their f-pawn and left the king open on a particular diagonal.",
+    "solution": "1.Qg6#"
+  },
+  "ex4-6": {
+    "fen": "r4b1r/pppk1p2/4p3/3pP1p1/3n2N1/2P3B1/PP3PP1/RN3RK1 b - - 0 1",
+    "to_move": "Black",
+    "source": "Peter Giannatos 2021 (Book Ex. 58)",
+    "lines": [
+      [
+        "Ne2#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1,
+    "hint": "Black\u2019s rook is attacking the entire h-file. White\u2019s king otherwise cannot move. What should Black play?",
+    "solution": "1...Ne2#"
+  },
+  "ex4-7": {
+    "fen": "5B2/p6p/8/3q2pk/5p2/P4p1P/3r2P1/1QR4K w - - 0 1",
+    "to_move": "White",
+    "source": "Peter Giannatos 2021 (Book Ex. 59)",
+    "lines": [
+      [
+        "Qxh7#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1,
+    "hint": "Queens are long range pieces. Look at the whole board and find checkmate!",
+    "solution": "1.Qxh7#"
+  },
+  "ex4-8": {
+    "fen": "r3k2r/p1p2ppp/2p5/3pP1B1/4P1nN/2P3bb/PP6/RN1Q2RK b - - 0 1",
+    "to_move": "Black",
+    "source": "Peter Giannatos 2021 (Book Ex. 60)",
+    "lines": [
+      [
+        "Nf2#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1,
+    "hint": "Find the single move that delivers checkmate to the enemy king.",
+    "solution": "1...Nf2#"
+  },
+  "ex4-9": {
+    "fen": "4r1k1/pp3ppp/2p1p2P/1r4P1/2PPN3/3RnP2/P1P5/K6R b - - 0 1",
+    "to_move": "Black",
+    "source": "Peter Giannatos 2021 (Book Ex. 61)",
+    "lines": [
+      [
+        "Nxc2#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1,
+    "hint": "Find the single move that delivers checkmate to the enemy king.",
+    "solution": "1...Nxc2# The rook cuts off the b-file while the knight attacks the king on a1."
+  },
+  "ex4-10": {
+    "fen": "1k1r4/1p6/RQpb1p2/7p/2Pp1p2/3P1q1P/1PKR1r2/8 w - - 0 1",
+    "to_move": "White",
+    "source": "Peter Giannatos 2021 (Book Ex. 62)",
+    "lines": [
+      [
+        "Qxd8#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1,
+    "hint": "Find the single move that delivers checkmate to the enemy king.",
+    "solution": "1.Qxd8# The rook on a6 cuts off the a-file while the queen attacks the king and takes away the c7-square."
+  },
+  "ex4-11": {
+    "fen": "r5k1/pQp2ppp/8/4r3/4p3/2N2bPK/PP1B1P1P/2R5 b - - 0 1",
+    "to_move": "Black",
+    "source": "Peter Giannatos 2021 (Book Ex. 63)",
+    "lines": [
+      [
+        "Rh5#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1,
+    "hint": "Find the single move that delivers checkmate to the enemy king.",
+    "solution": "1...Rh5# The bishop on f3 prevents the king from moving off of the h-file."
+  },
+  "ex4-12": {
+    "fen": "2kr4/B1pb1r2/1p1p3p/3P2p1/4P3/2R3P1/P6P/5BK1 w - - 0 1",
+    "to_move": "White",
+    "source": "Peter Giannatos 2021 (Book Ex. 64)",
+    "lines": [
+      [
+        "Ba6#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1,
+    "hint": "Find the single move that delivers checkmate to the enemy king.",
+    "solution": "1.Ba6# The two bishops finish off the king."
+  },
+  "ex4-13": {
+    "fen": "5k2/5p2/3p1P2/r2P1rp1/1p4P1/8/4K3/7R w - - 0 1",
+    "to_move": "White",
+    "source": "Peter Giannatos 2021 (Book Ex. 65)",
+    "lines": [
+      [
+        "Rh8#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1,
+    "hint": "Find the single move that delivers checkmate to the enemy king.",
+    "solution": "1.Rh8# The pawn on f6 stops the king from moving forward while the rook on h8 attacks the 8th rank."
+  },
+  "ex4-14": {
+    "fen": "r1bqkb1r/1pppnp1p/p1n3p1/1B1Np3/4P3/5N2/PPPP1PPP/R1BQK2R w - - 0 1",
+    "to_move": "White",
+    "source": "Peter Giannatos 2021 (Book Ex. 66)",
+    "lines": [
+      [
+        "Nf6#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1,
+    "hint": "Find the single move that delivers checkmate to the enemy king.",
+    "solution": "1.Nf6# Notice that Black\u2019s own pieces prevent the king from moving. This type of checkmate is called \u2018smothered checkmate\u2019 and will be discussed in detail later in the book."
+  },
+  "ex4-15": {
+    "fen": "rn2N1nr/pp5p/4p3/b2p2p1/5kP1/5N2/P3KP1P/3R4 w - - 0 1",
+    "to_move": "White",
+    "source": "Peter Giannatos 2021 (Book Ex. 67)",
+    "lines": [
+      [
+        "Rd4#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1,
+    "hint": "Find the single move that delivers checkmate to the enemy king.",
+    "solution": "1.Rd4# Black\u2019s king is trapped and surrounded by all of White\u2019s kingside pieces."
+  },
+  "ex4-16": {
+    "fen": "5k2/2n1qp1Q/pp1p2pb/1P1P4/2P5/3B4/5PPP/6K1 w - - 0 1",
+    "to_move": "White",
+    "source": "Peter Giannatos 2021 (Book Ex. 68)",
+    "lines": [
+      [
+        "Qh8#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1,
+    "hint": "Find the single move that delivers checkmate to the enemy king.",
+    "solution": "1.Qh8# Notice that Black\u2019s queen is preventing the king from escaping."
+  },
+  "ex4-17": {
+    "fen": "5r1k/p6p/8/8/PPQ3P1/2P2pqP/8/6RK b - - 0 1",
+    "to_move": "Black",
+    "source": "Peter Giannatos 2021 (Book Ex. 69)",
+    "lines": [
+      [
+        "Qxh3#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1,
+    "hint": "Find the single move that delivers checkmate to the enemy king.",
+    "solution": "1...Qxh3# The queen and pawn corner the king."
+  },
+  "ex4-18": {
+    "fen": "r3k1nr/ppp2pR1/2np3p/4p3/2P1P3/2NKP1N1/PPP4q/R4Q2 b - - 0 1",
+    "to_move": "Black",
+    "source": "Peter Giannatos 2021 (Book Ex. 70)",
+    "lines": [
+      [
+        "Nb4#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1,
+    "hint": "Find the single move that delivers checkmate to the enemy king.",
+    "solution": "1...Nb4# The pawn on e5 prevents the king from moving to d4, while the queen cuts off the 2nd rank."
+  },
+  "ex4-19": {
+    "fen": "1n3rk1/4qN1p/b3p1n1/3P4/4P3/1PQ5/5RPP/7K w - - 0 1",
+    "to_move": "White",
+    "source": "Peter Giannatos 2021 (Book Ex. 71)",
+    "lines": [
+      [
+        "Nh6#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1,
+    "hint": "Find the single move that delivers checkmate to the enemy king.",
+    "solution": "1.Nh6# Very nice move! The knight attacks the king and the f7- square, while the queen attacks the a1-h8 diagonal."
+  },
+  "ex4-20": {
+    "fen": "2kr3r/1np1q1p1/Q4npp/8/P3P3/7P/1P3PP1/3RR1K1 w - - 0 1",
+    "to_move": "White",
+    "source": "Peter Giannatos 2021 (Book Ex. 72)",
+    "lines": [
+      [
+        "Qa8#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1,
+    "hint": "Find the single move that delivers checkmate to the enemy king.",
+    "solution": "1.Qa8# The queen attacks the king while the rook on d1 prevents the king from running."
+  },
+  "ex4-21": {
+    "fen": "3r1k2/2BP1b1p/p4p2/Pp3q2/1P2p3/7P/2Q3R1/6K1 w - - 0 1",
+    "to_move": "White",
+    "source": "Peter Giannatos 2021 (Book Ex. 73)",
+    "lines": [
+      [
+        "Bd6#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1,
+    "hint": "Find the single move that delivers checkmate to the enemy king.",
+    "solution": "1.Bd6# The bishop attacks the king while the pawn covers e8 and the rook covers g-file."
+  },
+  "ex4-22": {
+    "fen": "8/7p/P7/5qpk/Q7/8/7P/7K b - - 0 1",
+    "to_move": "Black",
+    "source": "Peter Giannatos 2021 (Book Ex. 74)",
+    "lines": [
+      [
+        "Qf1#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1,
+    "hint": "Find the single move that delivers checkmate to the enemy king.",
+    "solution": "1...Qf1# The king is trapped in the corner."
+  },
+  "ex4-23": {
+    "fen": "1k6/p6R/2K5/7p/8/8/Pr6/8 w - - 0 1",
+    "to_move": "White",
+    "source": "Peter Giannatos 2021 (Book Ex. 75)",
+    "lines": [
+      [
+        "Rh8#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1,
+    "hint": "Find the single move that delivers checkmate to the enemy king.",
+    "solution": "1.Rh8# The rook and king checkmate. The white rook attacks the king on the 8th rank, while White\u2019s king prevents escape."
+  },
+  "ex4-24": {
+    "fen": "3qkb1r/1p1bnppp/1p2pn2/rN1p4/3P4/5N2/P1P2PPP/1RBQKB1R w - - 0 1",
+    "to_move": "White",
+    "source": "Peter Giannatos 2021 (Book Ex. 76)",
+    "lines": [
+      [
+        "Nd6#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1,
+    "hint": "Find the single move that delivers checkmate to the enemy king.",
+    "solution": "1.Nd6# Another \u2018smothered checkmate\u2019. The king cannot escape due to its own pieces."
+  },
+  "ex4-25": {
+    "fen": "B7/4k3/3p4/1P1Pp3/4P1Pp/5p1K/5P2/5r2 b - - 0 1",
+    "to_move": "Black",
+    "source": "Peter Giannatos 2021 (Book Ex. 77)",
+    "lines": [
+      [
+        "Rh1#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1,
+    "hint": "Find the single move that delivers checkmate to the enemy king.",
+    "solution": "1...Rh1# The rook attacks and protects the h-file, while the pawns prevent the king from moving to the g-file."
+  },
+  "ex4-26": {
+    "fen": "8/4kppp/2p5/p3P3/r1n2P2/3N2P1/2P4P/2K1R3 b - - 0 1",
+    "to_move": "Black",
+    "source": "Peter Giannatos 2021 (Book Ex. 78)",
+    "lines": [
+      [
+        "Ra1#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1,
+    "hint": "Find the single move that delivers checkmate to the enemy king.",
+    "solution": "1...Ra1# The rook attacks the 1st rank while the knights prevents the king\u2019s escape to the 2nd."
+  },
+  "ex4-27": {
+    "fen": "2k5/pbp2Q2/4p3/3p4/P7/1q4P1/4P3/6KB w - - 0 1",
+    "to_move": "White",
+    "source": "Peter Giannatos 2021 (Book Ex. 79)",
+    "lines": [
+      [
+        "Qe8#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1,
+    "hint": "Find the single move that delivers checkmate to the enemy king.",
+    "solution": "1.Qe8# The king is trapped by its own pieces."
+  },
+  "ex4-28": {
+    "fen": "3k4/6r1/p2p1R2/3Pp3/PPK1P2R/4r3/8/8 b - - 0 1",
+    "to_move": "Black",
+    "source": "Peter Giannatos 2021 (Book Ex. 80)",
+    "lines": [
+      [
+        "Rc7#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1,
+    "hint": "Find the single move that delivers checkmate to the enemy king.",
+    "solution": "1...Rc7# The rook attacks the king on the c-file, while Black\u2019s rook and pawns take away the flight squares."
+  },
+  "ex4-29": {
+    "fen": "r2q1rk1/pb1n1p1p/1p2p1p1/3p4/6N1/1P2P2P/PQP1NPP1/R3K2R w - - 0 1",
+    "to_move": "White",
+    "source": "Peter Giannatos 2021 (Book Ex. 81)",
+    "lines": [
+      [
+        "Nh6#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1,
+    "hint": "Find the single move that delivers checkmate to the enemy king.",
+    "solution": "1.Nh6# The knight attacks the king while the queen attacks the diagonal."
+  },
+  "ex4-30": {
+    "fen": "7r/3R4/1R6/4kp2/2P2p2/5P2/7p/7K w - - 0 1",
+    "to_move": "White",
+    "source": "Peter Giannatos 2021 (Book Ex. 82)",
+    "lines": [
+      [
+        "Rd5#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1,
+    "hint": "The pawn on c4 is an important helper!",
+    "solution": "1.Rd5#"
+  },
+  "ex4-31": {
+    "fen": "k7/3R4/2N5/8/8/8/2K5/8 w - - 0 1",
+    "to_move": "White",
+    "source": "Peter Giannatos 2021 (Book Ex. 83)",
+    "lines": [
+      [
+        "Ra7#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1,
+    "hint": "The king cannot move, but is not in check. The knight is a great helper here \u2013 finish the game!",
+    "solution": "1.Ra7# This pattern is known as the \u2018Arabian Checkmate\u2019 and will be discussed in further detail later in the book."
+  },
+  "ex4-32": {
+    "fen": "6k1/5p2/5B1R/8/8/8/2K5/8 w - - 0 1",
+    "to_move": "White",
+    "source": "Peter Giannatos 2021 (Book Ex. 84)",
+    "lines": [
+      [
+        "Rh8#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1,
+    "hint": "The bishop and rook are surrounding the king. The bishop is the helper. Find the checkmate!",
+    "solution": "1.Rh8#"
+  },
+  "ex4-33": {
+    "fen": "2Q5/4p1p1/5k2/8/5K2/8/8/8 w - - 0 1",
+    "to_move": "White",
+    "source": "Peter Giannatos 2021 (Book Ex. 85)",
+    "lines": [
+      [
+        "Qf5#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1,
+    "hint": "Black\u2019s own pawns are blocking the escapes backward diagonally. Use the king as a helper!",
+    "solution": "1.Qf5# The king protects the queen while Black\u2019s own pawns prevent its escape."
+  },
+  "ex4-34": {
+    "fen": "2k1r3/3p4/1Q1P4/8/5K2/8/8/8 w - - 0 1",
+    "to_move": "White",
+    "source": "Peter Giannatos 2021 (Book Ex. 86)",
+    "lines": [
+      [
+        "Qc7#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1,
+    "hint": "Find the single move that delivers checkmate to the enemy king.",
+    "solution": "1.Qc7#"
+  },
+  "ex4-35": {
+    "fen": "r3k1nr/pp3p2/2pp1q2/2b1n2B/2P1P3/2NP2PP/PP3P2/R1BQK2R b - - 0 1",
+    "to_move": "Black",
+    "source": "Peter Giannatos 2021 (Book Ex. 87)",
+    "lines": [
+      [
+        "Qxf2#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1,
+    "hint": "Find the single move that delivers checkmate to the enemy king.",
+    "solution": "1...Qxf2# The bishop helps the queen and the king has no escape."
+  },
+  "ex4-36": {
+    "fen": "r3k2r/pp1b1p1p/2pQ4/4p3/B2NP3/5pPq/PPP4P/R4R1K b - - 0 1",
+    "to_move": "Black",
+    "source": "Peter Giannatos 2021 (Book Ex. 88)",
+    "lines": [
+      [
+        "Qg2#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1,
+    "hint": "Find the single move that delivers checkmate to the enemy king.",
+    "solution": "1...Qg2# The pawn helps the queen."
+  },
+  "ex4-37": {
+    "fen": "r4rk1/pp3ppp/2p1pn1B/4q3/6Q1/8/5PPP/4RK1R w - - 0 1",
+    "to_move": "White",
+    "source": "Peter Giannatos 2021 (Book Ex. 89)",
+    "lines": [
+      [
+        "Qxg7#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1,
+    "hint": "Find the single move that delivers checkmate to the enemy king.",
+    "solution": "1.Qxg7# The bishop helps the queen."
+  },
+  "ex4-38": {
+    "fen": "r4knr/2p2ppp/p2b4/1q4N1/2Q1P3/3p4/PP1BbPPP/RN2R1K1 w - - 0 1",
+    "to_move": "White",
+    "source": "Peter Giannatos 2021 (Book Ex. 90)",
+    "lines": [
+      [
+        "Qxf7#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1,
+    "hint": "Find the single move that delivers checkmate to the enemy king.",
+    "solution": "1.Qxf7# The knight helps the queen."
+  },
+  "ex4-39": {
+    "fen": "8/6pk/1p3rrp/4p3/3bR3/1P1Q4/P6P/7K b - - 0 1",
+    "to_move": "Black",
+    "source": "Peter Giannatos 2021 (Book Ex. 91)",
+    "lines": [
+      [
+        "Rg1#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1,
+    "hint": "Find the single move that delivers checkmate to the enemy king.",
+    "solution": "1...Rg1# The bishop helps the rook."
+  },
+  "ex4-40": {
+    "fen": "r1b2rk1/2p4p/4p1pP/1q1p1p2/1p1Q4/2P1P3/P4PP1/R3K2R w - - 0 1",
+    "to_move": "White",
+    "source": "Peter Giannatos 2021 (Book Ex. 92)",
+    "lines": [
+      [
+        "Qg7#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1,
+    "hint": "Find the single move that delivers checkmate to the enemy king.",
+    "solution": "1.Qg7# The pawn helps the queen."
+  },
+  "ex4-41": {
+    "fen": "rnbqk2r/ppp2ppp/3b1n2/3QN3/8/6P1/PPP1PPBP/RNB1K2R w - - 0 1",
+    "to_move": "White",
+    "source": "Peter Giannatos 2021 (Book Ex. 93)",
+    "lines": [
+      [
+        "Qxf7#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1,
+    "hint": "Find the single move that delivers checkmate to the enemy king.",
+    "solution": "1.Qxf7# The knight helps the queen."
+  },
+  "ex4-42": {
+    "fen": "r1bq1rk1/pp2b1pp/4p3/2pp1pN1/6n1/1B1P3Q/PPP2PPP/RN2K2R w - - 0 1",
+    "to_move": "White",
+    "source": "Peter Giannatos 2021 (Book Ex. 94)",
+    "lines": [
+      [
+        "Qxh7#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1,
+    "hint": "Find the single move that delivers checkmate to the enemy king.",
+    "solution": "1.Qxh7# The knight helps the queen."
+  },
+  "ex4-43": {
+    "fen": "2b2r2/2q1bp1k/2rp1n1p/p3pN2/Pp2P3/1P4Q1/NP3PPP/R3R1K1 w - - 0 1",
+    "to_move": "White",
+    "source": "Peter Giannatos 2021 (Book Ex. 95)",
+    "lines": [
+      [
+        "Qg7#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1,
+    "hint": "Find the single move that delivers checkmate to the enemy king.",
+    "solution": "1.Qg7# The knight helps the queen."
+  },
+  "ex4-44": {
+    "fen": "r3k2r/p4ppp/1p2p3/2P5/6n1/8/PPPN1P1q/RNBQRK2 b - - 0 1",
+    "to_move": "Black",
+    "source": "Peter Giannatos 2021 (Book Ex. 96)",
+    "lines": [
+      [
+        "Qxf2#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1,
+    "hint": "Find the single move that delivers checkmate to the enemy king.",
+    "solution": "1...Qxf2# The knight helps the queen."
+  },
+  "ex4-45": {
+    "fen": "r1bq1k1r/ppp3pp/2n5/4p1N1/8/1QP5/PP3PPP/RN2K2R w - - 0 1",
+    "to_move": "White",
+    "source": "Peter Giannatos 2021 (Book Ex. 97)",
+    "lines": [
+      [
+        "Qf7#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1,
+    "hint": "Find the single move that delivers checkmate to the enemy king.",
+    "solution": "1.Qf7# The knight helps the queen."
+  },
+  "ex4-46": {
+    "fen": "1r4k1/4n1pp/5p2/2Ppq2P/4P1Q1/P4P2/3B2P1/2KR4 b - - 0 1",
+    "to_move": "Black",
+    "source": "Peter Giannatos 2021 (Book Ex. 98)",
+    "lines": [
+      [
+        "Qb2#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1,
+    "hint": "Find the single move that delivers checkmate to the enemy king.",
+    "solution": "1...Qb2# The rook helps the queen."
+  },
+  "ex4-47": {
+    "fen": "5k2/8/8/3Q4/2B5/8/8/4K3 w - - 0 1",
+    "to_move": "White",
+    "source": "Peter Giannatos 2021 (Book Ex. 99)",
+    "lines": [
+      [
+        "Qf7#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1,
+    "hint": "The queen and bishop are lined up in a battery. Find the checkmate.",
+    "solution": "1.Qf7# The bishop helps the queen."
+  },
+  "ex4-48": {
+    "fen": "2rkn3/3p4/8/3Q4/8/8/3R4/4K3 w - - 0 1",
+    "to_move": "White",
+    "source": "Peter Giannatos 2021 (Book Ex. 100)",
+    "lines": [
+      [
+        "Qxd7#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1,
+    "hint": "Find the single move that delivers checkmate to the enemy king.",
+    "solution": "1.Qxd7# The rook helps the queen."
+  },
+  "ex4-49": {
+    "fen": "5k2/1bp3bp/2qp4/1p3p2/1P1P4/2P3PB/5P1P/5QK1 b - - 0 1",
+    "to_move": "Black",
+    "source": "Peter Giannatos 2021 (Book Ex. 101)",
+    "lines": [
+      [
+        "Qh1#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1,
+    "hint": "Find the single move that delivers checkmate to the enemy king.",
+    "solution": "1...Qh1# Battery Checkmat The bishop helps the queen. 3-?, Checkmate in 1: Assorted: Battery Check 2021.The"
+  },
+  "ex4-50": {
+    "fen": "r1b3rk/ppp3b1/7p/3PP3/2P2p1p/3Q4/Pq2n1RP/1B1K4 w - - 0 1",
+    "to_move": "White",
+    "source": "Peter Giannatos 2021 (Book Ex. 102)",
+    "lines": [
+      [
+        "Qh7#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1,
+    "hint": "Find the single move that delivers checkmate to the enemy king.",
+    "solution": "1.Qh7# The bishop helps the queen."
+  },
+  "ex4-51": {
+    "fen": "r2qk2r/pp1nbppp/2p1p3/8/3Pn3/3BBQ1P/PPP3P1/R4RK1 w - - 0 1",
+    "to_move": "White",
+    "source": "Peter Giannatos 2021 (Book Ex. 103)",
+    "lines": [
+      [
+        "Qxf7#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1,
+    "hint": "Find the single move that delivers checkmate to the enemy king.",
+    "solution": "1.Qxf7# The rook helps the queen."
+  },
+  "ex4-52": {
+    "fen": "r3kb1r/1ppq1pp1/2n4p/p2Qp3/2B5/2N2PnP/PPP2P2/2KRR3 w - - 0 1",
+    "to_move": "White",
+    "source": "Peter Giannatos 2021 (Book Ex. 104)",
+    "lines": [
+      [
+        "Qxd7#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1,
+    "hint": "Find the single move that delivers checkmate to the enemy king.",
+    "solution": "1.Qxd7# The rook helps the queen."
+  },
+  "ex4-53": {
+    "fen": "r3k1nr/bp4pp/pqn1N3/3pp3/8/1P1B3P/PBPP1P2/R2QK2R b - - 0 1",
+    "to_move": "Black",
+    "source": "Peter Giannatos 2021 (Book Ex. 105)",
+    "lines": [
+      [
+        "Qxf2#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1,
+    "hint": "Find the single move that delivers checkmate to the enemy king.",
+    "solution": "1...Qxf2# The bishop helps the queen."
+  },
+  "ex4-54": {
+    "fen": "2kr2r1/ppp2p2/3pb3/2P3qp/1P6/P2BB2P/3P1PP1/R2QR1K1 b - - 0 1",
+    "to_move": "Black",
+    "source": "Peter Giannatos 2021 (Book Ex. 106)",
+    "lines": [
+      [
+        "Qxg2#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1,
+    "hint": "Find the single move that delivers checkmate to the enemy king.",
+    "solution": "1...Qxg2# The rook helps the queen."
+  },
+  "ex4-55": {
+    "fen": "2kr3r/1pp2pp1/p1b1p2p/n1PqP3/1RpP4/2P1B3/P2NQPPP/1R4K1 b - - 0 1",
+    "to_move": "Black",
+    "source": "Peter Giannatos 2021 (Book Ex. 107)",
+    "lines": [
+      [
+        "Qxg2#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1,
+    "hint": "Find the single move that delivers checkmate to the enemy king.",
+    "solution": "1...Qxg2# The bishop helps the queen."
+  },
+  "ex4-56": {
+    "fen": "2kr1q2/3R3p/p2p4/1p1p1r2/1P1P2Q1/P1P5/4R1PP/1N4K1 b - - 0 1",
+    "to_move": "Black",
+    "source": "Peter Giannatos 2021 (Book Ex. 108)",
+    "lines": [
+      [
+        "Rf1#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1,
+    "hint": "Find the single move that delivers checkmate to the enemy king.",
+    "solution": "1...Rf1# The queen helps the rook."
+  },
+  "ex4-57": {
+    "fen": "2b1k2r/1pb2pBp/3q4/1p6/4p3/2N1Q3/PP3PPP/R4RK1 b - - 0 1",
+    "to_move": "Black",
+    "source": "Peter Giannatos 2021 (Book Ex. 109)",
+    "lines": [
+      [
+        "Qxh2#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1,
+    "hint": "Find the single move that delivers checkmate to the enemy king.",
+    "solution": "1...Qxh2# The bishop helps the queen."
+  },
+  "ex4-58": {
+    "fen": "6k1/2R2pp1/pr5p/8/4B3/8/5PPP/4b1K1 w - - 0 1",
+    "to_move": "White",
+    "source": "Peter Giannatos 2021 (Book Ex. 110)",
+    "lines": [
+      [
+        "Rc8#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1,
+    "hint": "Notice that the bishop on e4 is controlling the h7 escape square.",
+    "solution": "1.Rc8#"
+  },
+  "ex4-59": {
+    "fen": "7k/2RqbQpp/p7/np6/5B2/8/PP3PPP/6K1 b - - 0 1",
+    "to_move": "Black",
+    "source": "Peter Giannatos 2021 (Book Ex. 111)",
+    "lines": [
+      [
+        "Qd1#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1,
+    "hint": "Find the single move that delivers checkmate to the enemy king.",
+    "solution": "1...Qd1#"
+  },
+  "ex4-60": {
+    "fen": "1r4k1/5ppp/3Q4/5b2/4p3/Bq6/3P1PPP/3R2K1 b - - 0 1",
+    "to_move": "Black",
+    "source": "Peter Giannatos 2021 (Book Ex. 112)",
+    "lines": [
+      [
+        "Qxd1#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1,
+    "hint": "Find the single move that delivers checkmate to the enemy king.",
+    "solution": "1...Qxd1# Black found an unprotected piece and also a back rank checkmate!"
+  },
+  "ex4-61": {
+    "fen": "k1r5/p6R/1b2p3/1P3pp1/5P2/8/P5PP/7K b - - 0 1",
+    "to_move": "Black",
+    "source": "Peter Giannatos 2021 (Book Ex. 113)",
+    "lines": [
+      [
+        "Rc1#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1,
+    "hint": "Find the single move that delivers checkmate to the enemy king.",
+    "solution": "1...Rc1# Black attacks the 1st rank and White\u2019s pawn prevents the escape."
+  },
+  "ex4-62": {
+    "fen": "6k1/5ppp/1p6/2p5/3p4/1P3P1P/1Prr1P2/R4RK1 w - - 0 1",
+    "to_move": "White",
+    "source": "Peter Giannatos 2021 (Book Ex. 114)",
+    "lines": [
+      [
+        "Ra8#"
+      ]
+    ],
+    "points": 1,
+    "stars": 1,
+    "hint": "Find the single move that delivers checkmate to the enemy king.",
+    "solution": "1.Ra8# White attacks the 8th rank and Black\u2019s own pawns prevent escape."
+  },
+  "scoring": {
+    "max_points": 62,
+    "excellent": 56,
+    "good": 48,
+    "pass": 36,
+    "advice": "If you scored less than 36 points, it is recommended to review the chapter theory and repeat the exercises solved incorrectly."
+  }
+}
