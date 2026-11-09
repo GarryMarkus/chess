@@ -1,0 +1,390 @@
+\documentclass[12pt,twoside]{article}
+\usepackage[a4paper, margin=2.0cm]{geometry}
+\usepackage{fontspec}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+\usepackage{tocloft}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{chess_macros}
+
+\raggedright
+\pagestyle{plain}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\renewcommand{\diagramscale}{0.82\linewidth}
+\setlength{\columnsep}{1.2cm}
+
+% Tailored solutioncard spacing for 20-exercise workbooks (6 cards per column)
+\renewcommand{\solutioncard}[4]{%
+  \begin{minipage}{\linewidth}
+  \raggedright
+  \noindent{\large\bfseries #1}\quad\textbf{#2}\par
+  \vspace{2pt}
+  \noindent{\small\textit{#3}}\par
+  \vspace{4pt}
+  #4\par
+  \end{minipage}
+  \vspace{0.40cm}\par
+}
+
+% Dotted leaders and depth for Table of Contents
+\setcounter{tocdepth}{2}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftsubsecleader}{\cftdotfill{\cftdotsep}}
+\setlength{\cftbeforesecskip}{8pt plus 2pt minus 1pt}
+\setlength{\cftbeforesubsecskip}{4pt plus 1pt minus 1pt}
+
+\begin{document}
+
+\begin{titlepage}
+    \centering
+    \vspace*{8.0cm}
+    {\Huge \textbf{Counting Attackers and Defenders}\par}
+    \vspace{1.5cm}
+    {\Large GarryMarkus\par}
+    \vfill
+\end{titlepage}
+
+\clearpage
+\pagenumbering{roman}
+\tableofcontents
+\clearpage
+
+\pagenumbering{arabic}
+\setcounter{page}{1}
+
+% =========================================================================
+% Theory Page 1: Counting Attackers and Defenders
+% =========================================================================
+\section*{Chapter 02: Counting Attackers and Defenders}
+\addcontentsline{toc}{section}{Counting Attackers and Defenders}
+
+Once the identification of undefended pieces is mastered, the next essential skill is calculating exchanges by counting attackers and defenders. In general tactical play, gaining an advantage requires that a piece be targeted by more attackers than the opponent has defenders safeguarding it.
+
+\vspace{0.25cm}
+A fundamental rule of thumb governs these tactical exchanges: \textbf{capture with the weakest piece first}. Initiating the series of trades with the piece of lowest material value minimizes potential loss if recaptures occur, preserving higher-value units through to the conclusion of the sequence.
+
+\vspace{0.35cm}
+\noindent
+\begin{minipage}[t]{0.48\textwidth}
+  \centering
+  \begin{minipage}{\diagramscale}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{2pt}
+    \includegraphics[width=\linewidth]{build/diagrams/2-1.png}
+  \end{minipage}\\
+  \vspace{1.5mm}
+  \textbf{Diagram 2-1: Initial Position}
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.48\textwidth}
+  \centering
+  \begin{minipage}{\diagramscale}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{2pt}
+    \includegraphics[width=\linewidth]{build/diagrams/2-2.png}
+  \end{minipage}\\
+  \vspace{1.5mm}
+  \textbf{Diagram 2-2: After 1.Bxd7}
+\end{minipage}
+
+\vspace{0.45cm}
+In Diagram 2-1, White attacks the black rook on d7 twice: with the bishop on b5 and the rook on d3. Black protects the rook only once (with the bishop on e8). White possesses two attackers against one defender.
+
+\vspace{0.25cm}
+White must decide whether to capture with the rook (5 points) or the bishop (3 points) first. Capturing with the bishop via \textbf{1.Bxd7} (Diagram 2-2) is correct because the bishop is of lower material value than the rook. After \textbf{1...Bxd7 2.Rxd7}, White has captured a rook (5 points) and a bishop (3 points) while relinquishing only a single bishop (3 points). White emerges up a whole rook (5 points) with a completely won position.
+
+\clearpage
+
+% =========================================================================
+% Theory Page 2: The Battery Exception & Guided Practice
+% =========================================================================
+\section*{The Battery Exception}
+\addcontentsline{toc}{section}{The Battery Exception}
+
+Having more attackers than defenders does not automatically guarantee that capturing is profitable. Critical exceptions arise when the relative values of the attacking pieces invert the exchange arithmetic.
+
+\vspace{0.25cm}
+A common example occurs when a high-value piece leads a battery. In Diagram 2-3, White's queen and rook form a battery along the d-file, creating two attackers against the black knight on d7. The black knight is defended solely by the bishop on c8 (one defender).
+
+\vspace{0.35cm}
+\noindent
+\begin{minipage}[t]{0.48\textwidth}
+  \centering
+  \begin{minipage}{\diagramscale}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{2pt}
+    \includegraphics[width=\linewidth]{build/diagrams/2-3.png}
+  \end{minipage}\\
+  \vspace{1.5mm}
+  \textbf{Diagram 2-3: Battery Exception}
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.48\textwidth}
+  \centering
+  \begin{minipage}{\diagramscale}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{2pt}
+    \includegraphics[width=\linewidth]{build/diagrams/2-4.png}
+  \end{minipage}\\
+  \vspace{1.5mm}
+  \textbf{Diagram 2-4: After 1.Qxd7?}
+\end{minipage}
+
+\vspace{0.45cm}
+Although White has two attackers against one defender, capturing the knight with the queen via \textbf{1.Qxd7?} (Diagram 2-4) is a serious blunder. Black responds with \textbf{1...Bxd7 2.Rxd7}. In this exchange, White captures two minor pieces (knight and bishop, totaling 6 points) but surrenders the queen (9 points). White suffers a net 3-point deficit, handing Black the advantage.
+
+\vspace{0.35cm}
+\subsection*{Guided Practice}
+\addcontentsline{toc}{subsection}{Guided Practice}
+
+In the guided practice exercise, calculate the attackers and defenders carefully. Capture with the weakest piece first: \textbf{1.Bxd7!} (3 points) \textbf{1...Bxd7 2.Rxd7} nets a full rook advantage.
+
+\vspace{0.25cm}
+The following 20 test exercises train accurate counting of attackers and defenders across diverse practical scenarios. Always verify candidate lines to ensure captures remain advantageous.
+
+\clearpage
+
+% =========================================================================
+% Exercises Page 1 (Exercises 2-1 to 2-6 - 3x2 Grid)
+% =========================================================================
+\section*{Exercises}
+\addcontentsline{toc}{section}{Exercises}
+\addcontentsline{toc}{subsection}{Exercises 2-1 to 2-6}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams/ex2-1.png}{Ex. 2-1}{3 pts}{\(\square\)}%
+\hfill
+\exblock{build/diagrams/ex2-2.png}{Ex. 2-2}{3 pts}{\(\blacksquare\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams/ex2-3.png}{Ex. 2-3}{5 pts}{\(\square\)}%
+\hfill
+\exblock{build/diagrams/ex2-4.png}{Ex. 2-4}{5 pts}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams/ex2-5.png}{Ex. 2-5}{5 pts}{\(\square\)}%
+\hfill
+\exblock{build/diagrams/ex2-6.png}{Ex. 2-6}{3 pts}{\(\blacksquare\)}%
+
+\vspace*{\fill}
+\clearpage
+
+% =========================================================================
+% Exercises Page 2 (Exercises 2-7 to 2-12 - 3x2 Grid)
+% =========================================================================
+\addcontentsline{toc}{subsection}{Exercises 2-7 to 2-12}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams/ex2-7.png}{Ex. 2-7}{3 pts}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams/ex2-8.png}{Ex. 2-8}{3 pts}{\(\blacksquare\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams/ex2-9.png}{Ex. 2-9}{5 pts}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams/ex2-10.png}{Ex. 2-10}{3 pts}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams/ex2-11.png}{Ex. 2-11}{3 pts}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams/ex2-12.png}{Ex. 2-12}{3 pts}{\(\blacksquare\)}%
+
+\vspace*{\fill}
+\clearpage
+
+% =========================================================================
+% Exercises Page 3 (Exercises 2-13 to 2-18 - 3x2 Grid)
+% =========================================================================
+\addcontentsline{toc}{subsection}{Exercises 2-13 to 2-18}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams/ex2-13.png}{Ex. 2-13}{3 pts}{\(\square\)}%
+\hfill
+\exblock{build/diagrams/ex2-14.png}{Ex. 2-14}{5 pts}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams/ex2-15.png}{Ex. 2-15}{3 pts}{\(\square\)}%
+\hfill
+\exblock{build/diagrams/ex2-16.png}{Ex. 2-16}{5 pts}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams/ex2-17.png}{Ex. 2-17}{3 pts}{\(\square\)}%
+\hfill
+\exblock{build/diagrams/ex2-18.png}{Ex. 2-18}{3 pts}{\(\blacksquare\)}%
+
+\vspace*{\fill}
+\clearpage
+
+% =========================================================================
+% Exercises Page 4 (Exercises 2-19 to 2-20)
+% =========================================================================
+\addcontentsline{toc}{subsection}{Exercises 2-19 to 2-20}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams/ex2-19.png}{Ex. 2-19}{3 pts}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams/ex2-20.png}{Ex. 2-20}{3 pts}{\(\square\)}%
+
+\vspace*{\fill}
+\clearpage
+
+% =========================================================================
+% Solutions Page 1 (Exercises 2-1 to 2-12)
+% =========================================================================
+\section*{Solutions}
+\addcontentsline{toc}{section}{Solutions}
+\addcontentsline{toc}{subsection}{Exercises 2-1 to 2-12}
+
+\vspace{0.25cm}
+\begin{multicols}{2}
+\raggedright
+
+\solutioncard{Ex. 2-1}{Exercise 1}{Counting Attackers \textbullet\ Guided 1}{%
+\textbf{1.Nxd7} \ptbadge{3 points}
+Capturing with the weakest piece first: \textbf{1...Nxd7 2.Rxd7} wins a knight.
+}
+
+\solutioncard{Ex. 2-2}{Exercise 2}{Counting Attackers \textbullet\ Guided 2}{%
+\textbf{1...Bxa3} \ptbadge{3 points}
+Black utilizes the battery: \textbf{2.Nxa3 Qxa3} wins a knight.
+}
+
+\solutioncard{Ex. 2-3}{Exercise 3}{Counting Attackers \textbullet\ Guided 3}{%
+\textbf{1.Rxd5} \ptbadge{5 points}
+Taking with the weakest piece first: \textbf{1...Rxd5 2.Qxd5+} wins a rook.
+}
+
+\solutioncard{Ex. 2-4}{Exercise 4}{Counting Attackers \textbullet\ Guided 4}{%
+\textbf{1.Rxf8} \ptbadge{5 points}
+Black's rook is defended only by the king, winning a rook for free.
+}
+
+\solutioncard{Ex. 2-5}{Exercise 5}{Counting Attackers \textbullet\ Guided 5}{%
+\textbf{1.Bxb8} \ptbadge{5 points}
+White wins a rook, capturing with the weakest piece first.
+}
+
+\solutioncard{Ex. 2-6}{Exercise 6}{Counting Attackers \textbullet\ Guided 6}{%
+\textbf{1...Qxd3} \ptbadge{3 points}
+Addresses the threat on the queen: \textbf{2.Qxd3 Rxd3} wins a knight.
+\sideline{1...Rxd3? loses the queen to 2.axb5.}
+}
+
+\columnbreak
+
+\solutioncard{Ex. 2-7}{Exercise 7}{Counting Attackers \textbullet\ Guided 7}{%
+\textbf{1...Nxg5} \ptbadge{3 points}
+Neutralizes the threat on the queen: \textbf{2.Nxg5 Qxg5} wins a bishop.
+\sideline{1...Nxc3? allows 2.Rxc3 leaving the queen attacked; 1...Bxc3?? blunders 2.Bxd8.}
+}
+
+\solutioncard{Ex. 2-8}{Exercise 8}{Counting Attackers \textbullet\ Guided 8}{%
+\textbf{1...Qxd3} \ptbadge{3 points}
+Eliminates White's attacking bishop: \textbf{2.Qxd3 Bxd3} wins a bishop.
+}
+
+\solutioncard{Ex. 2-9}{Exercise 9}{Counting Attackers \textbullet\ Test 1}{%
+\textbf{1...Qxf1+} \ptbadge{5 points}
+Black wins the rook for free via the queen and rook battery.
+}
+
+\solutioncard{Ex. 2-10}{Exercise 10}{Counting Attackers \textbullet\ Test 2}{%
+\textbf{1.Nxe4} \ptbadge{3 points}
+Initiating trades with the weakest piece: \textbf{1...Nxe4 2.Qxe4} wins a knight.
+}
+
+\solutioncard{Ex. 2-11}{Exercise 11}{Counting Attackers \textbullet\ Test 3}{%
+\textbf{1...Nxg5} \ptbadge{3 points}
+Two attackers overwhelm the bishop: \textbf{2.Nxg5 Kxg5} wins a minor piece.
+}
+
+\solutioncard{Ex. 2-12}{Exercise 12}{Counting Attackers \textbullet\ Test 4}{%
+\textbf{1...Nxe5} \ptbadge{3 points}
+Capturing with the weakest piece first: \textbf{2.Bxe5 Qxe5} wins a minor piece.
+}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Solutions Page 2 (Exercises 2-13 to 2-20 & Scoring Rubric)
+% =========================================================================
+\section*{Solutions (continued)}
+\addcontentsline{toc}{subsection}{Exercises 2-13 to 2-20 \& Scoring Rubric}
+
+\vspace{0.25cm}
+\begin{multicols}{2}
+\raggedright
+
+\solutioncard{Ex. 2-13}{Exercise 13}{Counting Attackers \textbullet\ Test 5}{%
+\textbf{1.Nxc6} \ptbadge{3 points}
+Three attackers against two defenders: \textbf{1...Bxc6 2.Qxc6} wins a minor piece.
+}
+
+\solutioncard{Ex. 2-14}{Exercise 14}{Counting Attackers \textbullet\ Test 6}{%
+\textbf{1.Qxd2} \ptbadge{5 points}
+Horizontal battery on the 2nd rank: \textbf{1...Qxd2 2.Rxd2} wins a rook.
+}
+
+\solutioncard{Ex. 2-15}{Exercise 15}{Counting Attackers \textbullet\ Test 7}{%
+\textbf{1.Bxe3} \ptbadge{3 points}
+Capturing with the weakest piece first: \textbf{1...Bxe3 2.Qxe3} wins a minor piece.
+}
+
+\solutioncard{Ex. 2-16}{Exercise 16}{Counting Attackers \textbullet\ Test 8}{%
+\textbf{1.Bxe5} \ptbadge{5 points}
+Trading with the weakest piece first: \textbf{1...Bxe5 2.Rxe5} leaves White up a rook.
+}
+
+\columnbreak
+
+\solutioncard{Ex. 2-17}{Exercise 17}{Counting Attackers \textbullet\ Test 9}{%
+\textbf{1.Nxb7} \ptbadge{3 points}
+White attacks b7 twice against one defender: \textbf{1...Rxb7 2.Qxb7} wins a bishop.
+}
+
+\solutioncard{Ex. 2-18}{Exercise 18}{Counting Attackers \textbullet\ Test 10}{%
+\textbf{1...Bxc3} \ptbadge{3 points}
+Diagonal battery against c3: \textbf{2.Bxc3 Qxc3} wins a minor piece.
+}
+
+\solutioncard{Ex. 2-19}{Exercise 19}{Counting Attackers \textbullet\ Test 11}{%
+\textbf{1...Qxf2+} \ptbadge{3 points}
+Queen and rook battery on the 2nd rank wins a bishop.
+}
+
+\solutioncard{Ex. 2-20}{Exercise 20}{Counting Attackers \textbullet\ Test 12}{%
+\textbf{1.Bxg4} \ptbadge{3 points}
+Diagonal battery along d1--h5: \textbf{1...Nxg4 2.Qxg4} wins a minor piece.
+}
+
+\end{multicols}
+
+\vspace{0.8cm}
+\noindent{\Large\bfseries Scoring}\hfill{\normalsize\itshape (Maximum score: 72 points)}
+
+\vspace{0.35cm}
+{\centering
+\renewcommand{\arraystretch}{1.55}
+\begin{tabularx}{0.96\linewidth}{>{\raggedright\arraybackslash}m{4.2cm} >{\centering\arraybackslash}m{3.2cm} >{\raggedright\arraybackslash}X}
+\toprule
+\textbf{Score} & \textbf{Classification} & \textbf{Guidance} \\
+\midrule
+63 points and above & \textbf{Excellent} & Flawless calculation of attackers, defenders, and exchange order. \\
+\midrule[0.3pt]
+54 points and above & \textbf{Good} & Solid tactical vision; verify piece values before initiating trades. \\
+\midrule[0.3pt]
+40 points & \textbf{Pass mark} & Standard requirements achieved. \\
+\bottomrule
+\end{tabularx}\par
+}
+
+\vspace{0.55cm}
+{\centering
+\small\itshape If you scored less than 40 points, it is recommended to review the chapter theory and repeat the exercises solved incorrectly.\par
+}
+
+\end{document}
