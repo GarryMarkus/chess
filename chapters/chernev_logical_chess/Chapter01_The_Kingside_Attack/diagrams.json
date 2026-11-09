@@ -1,0 +1,1728 @@
+{
+  "ch01_d001": {
+    "fen": "rnbqkbnr/pppp1ppp/8/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R b KQkq - 1 2",
+    "to_move": "Black",
+    "title": "Game 1: von Scheve – Teichmann (after 2.Nf3)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 1 (von Scheve - Teichmann)",
+    "lines": [
+      [
+        "Nc6",
+        "Bc4",
+        "Bc5"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d002": {
+    "fen": "r1bqkbnr/pppp1ppp/2n5/4p3/2B1P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 3 3",
+    "to_move": "Black",
+    "title": "Game 1: von Scheve – Teichmann (after 3.Bc4)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 1 (von Scheve - Teichmann)",
+    "lines": [
+      [
+        "Bc5",
+        "c3",
+        "Qe7"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d003": {
+    "fen": "r1bqk1nr/pppp1ppp/2n5/2b1p3/2B1P3/2P2N2/PP1P1PPP/RNBQK2R b KQkq - 0 4",
+    "to_move": "Black",
+    "title": "Game 1: von Scheve – Teichmann (after 4.c3)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 1 (von Scheve - Teichmann)",
+    "lines": [
+      [
+        "Qe7",
+        "O-O",
+        "d6"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d004": {
+    "fen": "r1b1k1nr/ppp1qppp/1bnp4/4p3/P1BPP3/2P2N2/1P3PPP/RNBQ1RK1 b kq - 0 7",
+    "to_move": "Black",
+    "title": "Game 1: von Scheve – Teichmann (after 7.a4)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 1 (von Scheve - Teichmann)",
+    "lines": [
+      [
+        "a6",
+        "a5",
+        "Ba7"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d005": {
+    "fen": "r1b1k1nr/bpp1qppp/p1np4/P3p3/2BPP3/2P2N1P/1P3PP1/RNBQ1RK1 b kq - 0 9",
+    "to_move": "Black",
+    "title": "Game 1: von Scheve – Teichmann (after 9.h3)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 1 (von Scheve - Teichmann)",
+    "lines": [
+      [
+        "Nf6",
+        "dxe5",
+        "Nxe5"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d006": {
+    "fen": "r1b1k2r/bpp1qppp/p2p1n2/P3n3/2B1P3/2P2N1P/1P3PP1/RNBQ1RK1 w kq - 0 11",
+    "to_move": "White",
+    "title": "Game 1: von Scheve – Teichmann (after 10...Nxe5)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 1 (von Scheve - Teichmann)",
+    "lines": [
+      [
+        "Nxe5",
+        "Qxe5",
+        "Nd2"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d007": {
+    "fen": "r1b1k2r/bpp2ppp/p2p1n2/P3q3/2B1P3/2P4P/1P3PP1/RNBQ1RK1 w kq - 0 12",
+    "to_move": "White",
+    "title": "Game 1: von Scheve – Teichmann (after 11...Qxe5)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 1 (von Scheve - Teichmann)",
+    "lines": [
+      [
+        "Nd2",
+        "Bxh3",
+        "gxh3"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d008": {
+    "fen": "r3k2r/bpp2ppp/p2p4/P7/2B1P1n1/2P4q/1P1N1P2/R1BQ1RK1 w kq - 2 16",
+    "to_move": "White",
+    "title": "Game 1: von Scheve – Teichmann (after 15...Ng4)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 1 (von Scheve - Teichmann)",
+    "lines": [
+      [
+        "Nf3",
+        "Qg3+",
+        "Kh1"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d009": {
+    "fen": "r3k2r/bpp2ppp/p2p4/P7/2B1P1n1/2P2Nq1/1P3P2/R1BQ1R1K b kq - 5 17",
+    "to_move": "Black",
+    "title": "Game 1: von Scheve – Teichmann (after 17.Kh1)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 1 (von Scheve - Teichmann)",
+    "lines": [
+      [
+        "Bxf2"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d010": {
+    "fen": "r1bqk1nr/pppp1ppp/2n5/2b1p3/2B1P3/2P2N2/PP1P1PPP/RNBQK2R b KQkq - 0 4",
+    "to_move": "Black",
+    "title": "Game 2: Liubarski – Soultanbéieff (after 4.c3)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 2 (Liubarski - Soultanbéieff)",
+    "lines": [
+      [
+        "Bb6",
+        "d4",
+        "Qe7"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d011": {
+    "fen": "r1bqk1nr/pppp1ppp/1bn5/4p3/2BPP3/2P2N2/PP3PPP/RNBQK2R b KQkq - 0 5",
+    "to_move": "Black",
+    "title": "Game 2: Liubarski – Soultanbéieff (after 5.d4)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 2 (Liubarski - Soultanbéieff)",
+    "lines": [
+      [
+        "Qe7",
+        "O-O",
+        "Nf6"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d012": {
+    "fen": "r1b1k2r/ppppqppp/1bn2n2/4p3/2BPP3/2P2N2/PP3PPP/RNBQ1RK1 w kq - 3 7",
+    "to_move": "White",
+    "title": "Game 2: Liubarski – Soultanbéieff (after 6...Nf6)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 2 (Liubarski - Soultanbéieff)",
+    "lines": [
+      [
+        "d5",
+        "Nb8",
+        "Bd3"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d013": {
+    "fen": "rnb1k2r/ppppqppp/1b3n2/3Pp3/2B1P3/2P2N2/PP3PPP/RNBQ1RK1 w kq - 1 8",
+    "to_move": "White",
+    "title": "Game 2: Liubarski – Soultanbéieff (after 7...Nb8)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 2 (Liubarski - Soultanbéieff)",
+    "lines": [
+      [
+        "Bd3",
+        "d6",
+        "h3"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d014": {
+    "fen": "rnb1k2r/ppp1qppp/1b1p1n2/3Pp3/4P3/2PB1N1P/PP3PP1/RNBQ1RK1 b kq - 0 9",
+    "to_move": "Black",
+    "title": "Game 2: Liubarski – Soultanbéieff (after 9.h3)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 2 (Liubarski - Soultanbéieff)",
+    "lines": [
+      [
+        "h6",
+        "Qe2",
+        "g5"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d015": {
+    "fen": "rnb1k2r/ppp1qp2/1b1p1n1p/3Pp3/4P1P1/2PB4/PP2QPPN/RNB2RK1 b kq - 0 12",
+    "to_move": "Black",
+    "title": "Game 2: Liubarski – Soultanbéieff (after 12.hxg4)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 2 (Liubarski - Soultanbéieff)",
+    "lines": [
+      [
+        "Rg8",
+        "Bxh6",
+        "Nxg4"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d016": {
+    "fen": "rnb1k1r1/ppp2p2/1b1p4/3Pp3/4P2q/2PBB3/PP2QPP1/RN3RK1 b q - 2 16",
+    "to_move": "Black",
+    "title": "Game 2: Liubarski – Soultanbéieff (after 16.Kg1)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 2 (Liubarski - Soultanbéieff)",
+    "lines": [
+      [
+        "Qh3"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d017": {
+    "fen": "rnbqkb1r/ppp2ppp/4pn2/3p4/3P4/4PN2/PPP2PPP/RNBQKB1R w KQkq - 0 4",
+    "to_move": "White",
+    "title": "Game 3: Colle – Delvaux (after 3...e6)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 3 (Colle - Delvaux)",
+    "lines": [
+      [
+        "Bd3",
+        "c5",
+        "c3"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d018": {
+    "fen": "r1bqkb1r/pp3ppp/2n1pn2/2pp4/3P4/2PBPN2/PP1N1PPP/R1BQK2R b KQkq - 2 6",
+    "to_move": "Black",
+    "title": "Game 3: Colle – Delvaux (after 6.Nbd2)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 3 (Colle - Delvaux)",
+    "lines": [
+      [
+        "Be7",
+        "O-O",
+        "c4"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d019": {
+    "fen": "r1bqk2r/p3bppp/2n1pn2/1p1p4/2pP4/2P1PN2/PPBN1PPP/R1BQ1RK1 w kq - 0 9",
+    "to_move": "White",
+    "title": "Game 3: Colle – Delvaux (after 8...b5)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 3 (Colle - Delvaux)",
+    "lines": [
+      [
+        "e4",
+        "dxe4",
+        "Nxe4"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d020": {
+    "fen": "r1bqk2r/p3bppp/2n1pn2/1p6/2pPN3/2P2N2/PPB2PPP/R1BQ1RK1 b kq - 0 10",
+    "to_move": "Black",
+    "title": "Game 3: Colle – Delvaux (after 10.Nxe4)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 3 (Colle - Delvaux)",
+    "lines": [
+      [
+        "O-O",
+        "Qe2",
+        "Bb7"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d021": {
+    "fen": "r2q1rk1/pb3p2/2n1pbpp/1p4N1/2pPQ3/2P5/PPB2PPP/R1B2RK1 w - - 0 15",
+    "to_move": "White",
+    "title": "Game 3: Colle – Delvaux (after 14...g6)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 3 (Colle - Delvaux)",
+    "lines": [
+      [
+        "Nxe6",
+        "fxe6",
+        "Qxg6+"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d022": {
+    "fen": "r2q1rk1/pb6/2n1pbQp/1p6/2pP4/2P5/PPB2PPP/R1B2RK1 b - - 0 16",
+    "to_move": "Black",
+    "title": "Game 3: Colle – Delvaux (after 16.Qxg6+)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 3 (Colle - Delvaux)",
+    "lines": [
+      [
+        "Bg7",
+        "Qh7+",
+        "Kf7"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d023": {
+    "fen": "r2q1r2/pb4bQ/2n1pk1p/1p5B/2pP4/2P5/PP3PPP/R1B2RK1 b - - 6 19",
+    "to_move": "Black",
+    "title": "Game 3: Colle – Delvaux (after 19.Bh5)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 3 (Colle - Delvaux)",
+    "lines": [
+      [
+        "Ne7",
+        "Bxh6",
+        "Rg8"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d024": {
+    "fen": "rnbqk1nr/pppp1ppp/8/2b1p3/4PP2/8/PPPP2PP/RNBQKBNR w KQkq - 1 3",
+    "to_move": "White",
+    "title": "Game 4: Blackburne – Blanchard (after 2...Bc5)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 4 (Blackburne - Blanchard)",
+    "lines": [
+      [
+        "Nc3",
+        "Nc6",
+        "Nf3"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d025": {
+    "fen": "r1bqk1nr/pppp1ppp/2n5/2b5/4Pp2/2N2N2/PPPP2PP/R1BQKB1R w KQkq - 0 5",
+    "to_move": "White",
+    "title": "Game 4: Blackburne – Blanchard (after 4...exf4)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 4 (Blackburne - Blanchard)",
+    "lines": [
+      [
+        "d4",
+        "Bb4",
+        "Bxf4"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d026": {
+    "fen": "r2qk1nr/ppp2ppp/2n1b3/3pP3/3P1B2/2P2N2/P1P3PP/R2QKB1R w KQkq - 1 9",
+    "to_move": "White",
+    "title": "Game 4: Blackburne – Blanchard (after 8...Be6)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 4 (Blackburne - Blanchard)",
+    "lines": [
+      [
+        "Bd3",
+        "h6",
+        "O-O"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d027": {
+    "fen": "r2qk2r/ppp1npp1/2n1b2p/3pP3/3P1B2/2PB1N2/P1P3PP/R2Q1RK1 w kq - 2 11",
+    "to_move": "White",
+    "title": "Game 4: Blackburne – Blanchard (after 10...Nge7)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 4 (Blackburne - Blanchard)",
+    "lines": [
+      [
+        "Rb1",
+        "b6",
+        "Qd2"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d028": {
+    "fen": "r2q1rk1/p1p1npp1/1pn1b2p/3pP3/3P1B2/2PB1N2/P1PQ2PP/1R3RK1 w - - 2 13",
+    "to_move": "White",
+    "title": "Game 4: Blackburne – Blanchard (after 12...O-O)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 4 (Blackburne - Blanchard)",
+    "lines": [
+      [
+        "Bxh6",
+        "gxh6",
+        "Qxh6"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d029": {
+    "fen": "r2q1rk1/p1p2p2/1pn1b1nQ/3pP3/3P4/2PB1N2/P1P3PP/1R3RK1 w - - 1 15",
+    "to_move": "White",
+    "title": "Game 4: Blackburne – Blanchard (after 14...Ng6)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 4 (Blackburne - Blanchard)",
+    "lines": [
+      [
+        "Ng5",
+        "Re8",
+        "Rxf7"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d030": {
+    "fen": "r2qr1k1/p1p2p2/1pn1b1nQ/3pP1N1/3P4/2PB4/P1P3PP/1R3RK1 w - - 3 16",
+    "to_move": "White",
+    "title": "Game 4: Blackburne – Blanchard (after 15...Re8)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 4 (Blackburne - Blanchard)",
+    "lines": [
+      [
+        "Rxf7",
+        "Bxf7",
+        "Qh7+"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d031": {
+    "fen": "r1bqkbnr/pppp1ppp/2n5/4p3/2B1P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 3 3",
+    "to_move": "Black",
+    "title": "Game 5: Ruger – Gebhard (after 3.Bc4)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 5 (Ruger - Gebhard)",
+    "lines": [
+      [
+        "Bc5",
+        "c3",
+        "Nf6"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d032": {
+    "fen": "r1bqk1nr/pppp1ppp/2n5/2b1p3/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 4 4",
+    "to_move": "White",
+    "title": "Game 5: Ruger – Gebhard (after 3...Bc5)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 5 (Ruger - Gebhard)",
+    "lines": [
+      [
+        "c3",
+        "Nf6",
+        "d4"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d033": {
+    "fen": "rnb1qrk1/pppp1pp1/1b1P1BQ1/4P3/2B5/8/PP3PPP/RN3RK1 b - - 2 15",
+    "to_move": "Black",
+    "title": "Game 5: Ruger – Gebhard (Analysis after 15.Bf6)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 5 (Analytical Line)",
+    "lines": [
+      [
+        "Kh8",
+        "Qxg7#"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d034": {
+    "fen": "r1bq1rk1/pppp1ppp/2n2n2/3P4/1bB1P3/2N2N2/PP3PPP/R1BQK2R b KQ - 0 8",
+    "to_move": "Black",
+    "title": "Game 5: Ruger – Gebhard (after 8.d5)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 5 (Ruger - Gebhard)",
+    "lines": [
+      [
+        "Ne7",
+        "e5",
+        "Ne4"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d035": {
+    "fen": "r1bq1rk1/ppppnppp/8/2bPP3/2B5/2P2N2/P1Q2PPP/R1B1K2R w KQ - 1 12",
+    "to_move": "White",
+    "title": "Game 5: Ruger – Gebhard (after 11...Bc5)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 5 (Ruger - Gebhard)",
+    "lines": [
+      [
+        "Ng5",
+        "Ng6",
+        "h4"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d036": {
+    "fen": "r1bq1rk1/pppp1ppp/6n1/2bPP1N1/2B5/2P5/P1Q2PPP/R1B1K2R w KQ - 3 13",
+    "to_move": "White",
+    "title": "Game 5: Ruger – Gebhard (after 12...Ng6)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 5 (Ruger - Gebhard)",
+    "lines": [
+      [
+        "h4",
+        "h6",
+        "d6"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d037": {
+    "fen": "r1bqkbnr/pppp1ppp/2n5/1B2p3/4P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 3 3",
+    "to_move": "Black",
+    "title": "Game 6: Zeissl – Walthoffen (after 3.Bb5)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 6 (Zeissl - Walthoffen)",
+    "lines": [
+      [
+        "f5",
+        "d4",
+        "fxe4"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d038": {
+    "fen": "r1bqkbnr/pppp2pp/2n5/1B2p3/3Pp3/5N2/PPP2PPP/RNBQK2R w KQkq - 0 5",
+    "to_move": "White",
+    "title": "Game 6: Zeissl – Walthoffen (after 4...fxe4)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 6 (Zeissl - Walthoffen)",
+    "lines": [
+      [
+        "Nxe5",
+        "Nxe5",
+        "dxe5"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d039": {
+    "fen": "r1bqkbnr/pp1p2pp/2p5/1B2P3/4p3/8/PPP2PPP/RNBQK2R w KQkq - 0 7",
+    "to_move": "White",
+    "title": "Game 6: Zeissl – Walthoffen (after 6...c6)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 6 (Zeissl - Walthoffen)",
+    "lines": [
+      [
+        "Bc4",
+        "Qa5+",
+        "Nc3"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d040": {
+    "fen": "r1b1kbnr/pp1p2pp/2p5/4q3/2B1p3/2N5/PPP2PPP/R1BQK2R w KQkq - 0 9",
+    "to_move": "White",
+    "title": "Game 6: Zeissl – Walthoffen (after 8...Qxe5)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 6 (Zeissl - Walthoffen)",
+    "lines": [
+      [
+        "O-O",
+        "d5",
+        "Bb3"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d041": {
+    "fen": "r1b1kb1r/pp4pp/2p2n2/3pq3/4p3/1BN1B3/PPP2PPP/R2Q1RK1 b kq - 3 11",
+    "to_move": "Black",
+    "title": "Game 6: Zeissl – Walthoffen (after 11.Be3)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 6 (Zeissl - Walthoffen)",
+    "lines": [
+      [
+        "Bd6",
+        "g3",
+        "Bg4"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d042": {
+    "fen": "r3k2r/pp4pp/2pb1n2/3pq3/4p1b1/1BN1B1P1/PPP2P1P/R2Q1RK1 w kq - 1 13",
+    "to_move": "White",
+    "title": "Game 6: Zeissl – Walthoffen (after 12...Bg4)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 6 (Zeissl - Walthoffen)",
+    "lines": [
+      [
+        "Qd2",
+        "Bf3",
+        "Bf4"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d043": {
+    "fen": "r3k2r/pp4pp/2pb1n2/3pq3/4pB2/1BN2bP1/PPPQ1P1P/R4RK1 b kq - 4 14",
+    "to_move": "Black",
+    "title": "Game 6: Zeissl – Walthoffen (after 14.Bf4)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 6 (Zeissl - Walthoffen)",
+    "lines": [
+      [
+        "Qf5",
+        "Nd1",
+        "Qh3"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d044": {
+    "fen": "rnbqkb1r/ppp2ppp/4pn2/3p4/3PP3/2N5/PPP2PPP/R1BQKBNR w KQkq - 2 4",
+    "to_move": "White",
+    "title": "Game 7: Spielmann – Wahle (after 3...Nf6)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 7 (Spielmann - Wahle)",
+    "lines": [
+      [
+        "exd5",
+        "exd5",
+        "Bg5"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d045": {
+    "fen": "r1bqk2r/ppp1bppp/2n2n2/3p2B1/3P4/2NB4/PPP2PPP/R2QK1NR w KQkq - 4 7",
+    "to_move": "White",
+    "title": "Game 7: Spielmann – Wahle (after 6...Nc6)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 7 (Spielmann - Wahle)",
+    "lines": [
+      [
+        "Nge2",
+        "Nb4",
+        "Ng3"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d046": {
+    "fen": "r1bqk2r/ppp1bp1p/5np1/3p2B1/3P4/2NQ2N1/PPP2PPP/R3K2R w KQkq - 0 10",
+    "to_move": "White",
+    "title": "Game 7: Spielmann – Wahle (after 9...g6)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 7 (Spielmann - Wahle)",
+    "lines": [
+      [
+        "O-O",
+        "c6",
+        "Rae1"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d047": {
+    "fen": "r1bq1rk1/pp2bp1p/2p2np1/3p2B1/3P4/2NQ2N1/PPP2PPP/4RRK1 w - - 2 12",
+    "to_move": "White",
+    "title": "Game 7: Spielmann – Wahle (after 11...O-O)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 7 (Spielmann - Wahle)",
+    "lines": [
+      [
+        "Rxe7",
+        "Qxe7",
+        "Qf3"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d048": {
+    "fen": "r1b2rk1/pp2qp1p/2p2np1/3p2B1/3P4/2NQ2N1/PPP2PPP/5RK1 w - - 0 13",
+    "to_move": "White",
+    "title": "Game 7: Spielmann – Wahle (after 12...Qxe7)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 7 (Spielmann - Wahle)",
+    "lines": [
+      [
+        "Qf3",
+        "Kg7",
+        "Nce4"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d049": {
+    "fen": "r1b2r2/pp2qpkp/2p2np1/3p2B1/3P4/2N2QN1/PPP2PPP/5RK1 w - - 2 14",
+    "to_move": "White",
+    "title": "Game 7: Spielmann – Wahle (after 13...Kg7)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 7 (Spielmann - Wahle)",
+    "lines": [
+      [
+        "Nce4",
+        "dxe4",
+        "Nxe4"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d050": {
+    "fen": "rnbqkb1r/ppp2ppp/4pn2/3p4/3P4/3BPN2/PPP2PPP/RNBQK2R b KQkq - 1 4",
+    "to_move": "Black",
+    "title": "Game 8: Przepiorka – Prokeš (after 4.Bd3)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 8 (Przepiorka - Prokeš)",
+    "lines": [
+      [
+        "c5",
+        "c3",
+        "Nbd7"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d051": {
+    "fen": "r1bqkb1r/pp1n1ppp/4pn2/2pp4/3P4/2PBPN2/PP3PPP/RNBQK2R w KQkq - 1 6",
+    "to_move": "White",
+    "title": "Game 8: Przepiorka – Prokeš (after 5...Nbd7)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 8 (Przepiorka - Prokeš)",
+    "lines": [
+      [
+        "Nbd2",
+        "Bd6",
+        "O-O"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d052": {
+    "fen": "r1bq1rk1/pp1n1ppp/3bpn2/2pp4/3P4/2PBPN2/PP1N1PPP/R1BQ1RK1 w - - 5 8",
+    "to_move": "White",
+    "title": "Game 8: Przepiorka – Prokeš (after 7...O-O)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 8 (Przepiorka - Prokeš)",
+    "lines": [
+      [
+        "Re1",
+        "Qc7",
+        "e4"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d053": {
+    "fen": "r1b2rk1/ppqn1ppp/3bpn2/2pp4/3P4/2PBPN2/PP1N1PPP/R1BQR1K1 w - - 7 9",
+    "to_move": "White",
+    "title": "Game 8: Przepiorka – Prokeš (after 8...Qc7)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 8 (Przepiorka - Prokeš)",
+    "lines": [
+      [
+        "e4",
+        "cxd4",
+        "cxd4"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d054": {
+    "fen": "r4rk1/pbqn1ppp/1p1bp3/6B1/3PR3/3B1N2/PP3PPP/R2Q2K1 w - - 1 14",
+    "to_move": "White",
+    "title": "Game 8: Przepiorka – Prokeš (after 13...Bb7)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 8 (Przepiorka - Prokeš)",
+    "lines": [
+      [
+        "Rc1",
+        "Qb8",
+        "Rh4"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d055": {
+    "fen": "rq3rk1/pb1n1p1p/1p1bp1p1/6B1/3P3R/3B1N2/PP3PPP/2RQ2K1 w - - 0 16",
+    "to_move": "White",
+    "title": "Game 8: Przepiorka – Prokeš (after 15...g6)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 8 (Przepiorka - Prokeš)",
+    "lines": [
+      [
+        "Bb5",
+        "Qe8",
+        "Ne5"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d056": {
+    "fen": "r4rk1/p1qB1p2/1p1bp1p1/6Bp/3P2NR/8/PP3PPP/3Q2K1 w - - 0 21",
+    "to_move": "White",
+    "title": "Game 8: Przepiorka – Prokeš (after 20...h5)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 8 (Przepiorka - Prokeš)",
+    "lines": [
+      [
+        "Nf6+",
+        "Kg7",
+        "Nxh5+"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d057": {
+    "fen": "r1bqkbnr/pppp1ppp/2n5/1B2p3/4P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 3 3",
+    "to_move": "Black",
+    "title": "Game 9: Znosko-Borovsky – Mackenzie (after 3.Bb5)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 9 (Znosko-Borovsky - Mackenzie)",
+    "lines": [
+      [
+        "a6",
+        "Ba4",
+        "Nf6"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d058": {
+    "fen": "r1bqkb1r/1ppp1ppp/p1n2n2/4p3/B3P3/5N2/PPPP1PPP/RNBQ1RK1 b kq - 3 5",
+    "to_move": "Black",
+    "title": "Game 9: Znosko-Borovsky – Mackenzie (after 5.O-O)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 9 (Znosko-Borovsky - Mackenzie)",
+    "lines": [
+      [
+        "Be7",
+        "Re1",
+        "b5"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d059": {
+    "fen": "r1bqk2r/2p1bppp/p1np1n2/1p2p3/4P3/1B3N2/PPPP1PPP/RNBQR1K1 w kq - 0 8",
+    "to_move": "White",
+    "title": "Game 9: Znosko-Borovsky – Mackenzie (after 7...d6)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 9 (Znosko-Borovsky - Mackenzie)",
+    "lines": [
+      [
+        "c3",
+        "Na5",
+        "Bc2"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d060": {
+    "fen": "r1bqk2r/4bppp/p2p1n2/npp1p3/4P3/2P2N2/PPBP1PPP/RNBQR1K1 w kq - 0 10",
+    "to_move": "White",
+    "title": "Game 9: Znosko-Borovsky – Mackenzie (after 9...c5)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 9 (Znosko-Borovsky - Mackenzie)",
+    "lines": [
+      [
+        "d4",
+        "Qc7",
+        "h3"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d061": {
+    "fen": "r1b1k2r/2q1bppp/p2p1n2/npp1p3/3PP3/2P2N1P/PPB2PP1/RNBQR1K1 b kq - 0 11",
+    "to_move": "Black",
+    "title": "Game 9: Znosko-Borovsky – Mackenzie (after 11.h3)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 9 (Znosko-Borovsky - Mackenzie)",
+    "lines": [
+      [
+        "Nc6",
+        "Be3",
+        "O-O"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d062": {
+    "fen": "r1b2rk1/2q1bppp/p1np1n2/1pp1p3/3PP3/2P1BN1P/PPB2PP1/RN1QR1K1 w - - 3 13",
+    "to_move": "White",
+    "title": "Game 9: Znosko-Borovsky – Mackenzie (after 12...O-O)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 9 (Znosko-Borovsky - Mackenzie)",
+    "lines": [
+      [
+        "Nbd2",
+        "Bd7",
+        "Rc1"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d063": {
+    "fen": "r3nrk1/2qbbppp/p1np4/1pp1p3/3PP3/2P1BN1P/PPBN1PP1/2RQR1K1 w - - 7 15",
+    "to_move": "White",
+    "title": "Game 9: Znosko-Borovsky – Mackenzie (after 14...Ne8)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 9 (Znosko-Borovsky - Mackenzie)",
+    "lines": [
+      [
+        "Nf1",
+        "g6",
+        "Bh6"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d064": {
+    "fen": "r4rk1/2qbbpnp/p1np2pB/1pp1p3/3PP3/2P1NN1P/PPB2PP1/2RQR1K1 b - - 3 17",
+    "to_move": "Black",
+    "title": "Game 9: Znosko-Borovsky – Mackenzie (after 17.Ne3)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 9 (Znosko-Borovsky - Mackenzie)",
+    "lines": [
+      [
+        "Rae8",
+        "Nd5",
+        "Qb7"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d065": {
+    "fen": "5rk1/1q1brpnp/p1n2QpB/1p2p3/2p1P3/2P2N1P/PPB2PP1/2R1R1K1 b - - 1 22",
+    "to_move": "Black",
+    "title": "Game 9: Znosko-Borovsky – Mackenzie (after 22.Qf6)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 9 (Znosko-Borovsky - Mackenzie)",
+    "lines": [
+      [
+        "Nh5",
+        "Qh4",
+        "Ng7"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d066": {
+    "fen": "5rk1/1q1brpnp/p1n3p1/1p2p3/2p1P2Q/2P1BN1P/PPB2PP1/2R1R1K1 b - - 5 24",
+    "to_move": "Black",
+    "title": "Game 9: Znosko-Borovsky – Mackenzie (after 24.Be3)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 9 (Znosko-Borovsky - Mackenzie)",
+    "lines": [
+      [
+        "Ne6",
+        "Qf6",
+        "Qc7"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d067": {
+    "fen": "2r3k1/2qbrp1p/p1n1nQpB/1p2p3/2p1P3/2P2N1P/PPB2PP1/3RR1K1 b - - 11 27",
+    "to_move": "Black",
+    "title": "Game 9: Znosko-Borovsky – Mackenzie (after 27.Rcd1)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 9 (Znosko-Borovsky - Mackenzie)",
+    "lines": [
+      [
+        "Ree8",
+        "Nh2",
+        "Qd8"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d068": {
+    "fen": "rnbqkb1r/ppp2ppp/4pn2/3p4/3PP3/8/PPPN1PPP/R1BQKBNR w KQkq - 2 4",
+    "to_move": "White",
+    "title": "Game 10: Tarrasch – Eckart (after 3...Nf6)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 10 (Tarrasch - Eckart)",
+    "lines": [
+      [
+        "e5",
+        "Nfd7",
+        "Bd3"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d069": {
+    "fen": "rnbqkb1r/pppn1ppp/4p3/3pP3/3P4/3B4/PPPN1PPP/R1BQK1NR b KQkq - 2 5",
+    "to_move": "Black",
+    "title": "Game 10: Tarrasch – Eckart (after 5.Bd3)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 10 (Tarrasch - Eckart)",
+    "lines": [
+      [
+        "c5",
+        "c3",
+        "Nc6"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d070": {
+    "fen": "r1bqkb1r/pp1n1ppp/2n1p3/2ppP3/3P4/2PB4/PP1N1PPP/R1BQK1NR w KQkq - 1 7",
+    "to_move": "White",
+    "title": "Game 10: Tarrasch – Eckart (after 6...Nc6)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 10 (Tarrasch - Eckart)",
+    "lines": [
+      [
+        "Ne2",
+        "Qb6",
+        "Nf3"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d071": {
+    "fen": "r1b2rk1/pp1nbppp/1qn1p3/2ppP3/3P4/2PB1N2/PP2NPPP/R1BQ1RK1 w - - 7 10",
+    "to_move": "White",
+    "title": "Game 10: Tarrasch – Eckart (after 9...O-O)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 10 (Tarrasch - Eckart)",
+    "lines": [
+      [
+        "Nf4",
+        "Nd8",
+        "Qc2"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d072": {
+    "fen": "r1bn1rk1/pp2b2p/1q2pnp1/2pp2N1/3P1N2/2PB4/PPQ2PPP/R1B2RK1 w - - 0 14",
+    "to_move": "White",
+    "title": "Game 10: Tarrasch – Eckart (after 13...g6)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 10 (Tarrasch - Eckart)",
+    "lines": [
+      [
+        "Bxg6",
+        "hxg6",
+        "Qxg6+"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d073": {
+    "fen": "rnbqkb1r/p2p1ppp/1p2pn2/2p5/3P4/4PN2/PPPN1PPP/R1BQKB1R w KQkq - 0 5",
+    "to_move": "White",
+    "title": "Game 11: Flohr – Pitschak (after 4...b6)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 11 (Flohr - Pitschak)",
+    "lines": [
+      [
+        "Bd3",
+        "Bb7",
+        "O-O"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d074": {
+    "fen": "rn1qk2r/pb1pbppp/1p2pn2/2p5/2PP4/3BPN2/PP1N1PPP/R1BQ1RK1 b kq - 0 7",
+    "to_move": "Black",
+    "title": "Game 11: Flohr – Pitschak (after 7.c4)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 11 (Flohr - Pitschak)",
+    "lines": [
+      [
+        "O-O",
+        "b3",
+        "d5"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d075": {
+    "fen": "rn1q1rk1/pb2bppp/1p2pn2/2pp4/2PP4/1P1BPN2/P1QN1PPP/R1B2RK1 b - - 1 9",
+    "to_move": "Black",
+    "title": "Game 11: Flohr – Pitschak (after 9.Qc2)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 11 (Flohr - Pitschak)",
+    "lines": [
+      [
+        "Nc6",
+        "a3",
+        "cxd4"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d076": {
+    "fen": "r2q1rk1/pb2bppp/1pn1pn2/3p4/2Pp4/PP1BPN2/2QN1PPP/R1B2RK1 w - - 0 11",
+    "to_move": "White",
+    "title": "Game 11: Flohr – Pitschak (after 10...cxd4)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 11 (Flohr - Pitschak)",
+    "lines": [
+      [
+        "cxd5",
+        "Qxd5",
+        "exd4"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d077": {
+    "fen": "r2r2k1/pb2bppp/1p2pn2/3q4/3n4/PP1B4/3N1PPP/RQB1NRK1 b - - 3 14",
+    "to_move": "Black",
+    "title": "Game 11: Flohr – Pitschak (after 14.Ne1)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 11 (Flohr - Pitschak)",
+    "lines": [
+      [
+        "Qh5",
+        "Bb2",
+        "Bd6"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d078": {
+    "fen": "r2r2k1/pb3ppp/1p1bp3/7q/3n2nP/PP1B2P1/1B1N1P2/RQ2NRK1 b - - 0 17",
+    "to_move": "Black",
+    "title": "Game 11: Flohr – Pitschak (after 17.h4)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 11 (Flohr - Pitschak)",
+    "lines": [
+      [
+        "Qxh4"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d079": {
+    "fen": "rnbqkb1r/ppp2ppp/8/3np3/8/2N3P1/PP1PPPBP/R1BQK1NR b KQkq - 1 5",
+    "to_move": "Black",
+    "title": "Game 12: Pitschak – Flohr (after 5.Bg2)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 12 (Pitschak - Flohr)",
+    "lines": [
+      [
+        "Nb6",
+        "Nf3",
+        "Nc6"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d080": {
+    "fen": "r1bqkb1r/ppp2ppp/1nn5/4p3/8/2N2NP1/PP1PPPBP/R1BQ1RK1 b kq - 5 7",
+    "to_move": "Black",
+    "title": "Game 12: Pitschak – Flohr (after 7.O-O)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 12 (Pitschak - Flohr)",
+    "lines": [
+      [
+        "Be7",
+        "d3",
+        "O-O"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d081": {
+    "fen": "r2q1rk1/ppp1bppp/1nn5/4p3/6b1/2NPBNP1/PP2PPBP/R2Q1RK1 w - - 3 10",
+    "to_move": "White",
+    "title": "Game 12: Pitschak – Flohr (after 9...Bg4)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 12 (Pitschak - Flohr)",
+    "lines": [
+      [
+        "h3",
+        "Bh5",
+        "Rc1"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d082": {
+    "fen": "r4rk1/pppqbppp/1nn5/4p2b/8/2NPBNPP/PP2PPB1/2RQ1RK1 w - - 3 12",
+    "to_move": "White",
+    "title": "Game 12: Pitschak – Flohr (after 11...Qd7)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 12 (Pitschak - Flohr)",
+    "lines": [
+      [
+        "Na4",
+        "Bxf3",
+        "Bxf3"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d083": {
+    "fen": "r4rk1/p1p1bppp/1nR5/4p3/N7/3PB1Pq/PP2PP2/3Q1RK1 b - - 0 15",
+    "to_move": "Black",
+    "title": "Game 12: Pitschak – Flohr (after 15.Rxc6)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 12 (Pitschak - Flohr)",
+    "lines": [
+      [
+        "Nd5",
+        "Qe1",
+        "f5"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d084": {
+    "fen": "r4rk1/p1p1b1pp/2R5/3npp2/N7/3PB1Pq/PP2PP2/4QRK1 w - - 0 17",
+    "to_move": "White",
+    "title": "Game 12: Pitschak – Flohr (after 16...f5)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 12 (Pitschak - Flohr)",
+    "lines": [
+      [
+        "Bc5",
+        "f4",
+        "Bxe7"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d085": {
+    "fen": "r4rk1/p1p1B1pp/2R5/3np3/N7/3P2Pq/PP2P3/4QRK1 b - - 0 19",
+    "to_move": "Black",
+    "title": "Game 12: Pitschak – Flohr (after 19.fxg3)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 12 (Pitschak - Flohr)",
+    "lines": [
+      [
+        "Ne3"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d086": {
+    "fen": "r1bqkbnr/pppn1ppp/4p3/8/3PN3/8/PPP2PPP/R1BQKBNR w KQkq - 1 5",
+    "to_move": "White",
+    "title": "Game 13: Dobias – Podgorny (after 4...Nd7)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 13 (Dobias - Podgorny)",
+    "lines": [
+      [
+        "Nf3",
+        "Be7",
+        "Bd3"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d087": {
+    "fen": "r1bq1rk1/pppnbppp/4p3/8/3Pn3/3B1N2/PPP1QPPP/R1B2RK1 w - - 0 9",
+    "to_move": "White",
+    "title": "Game 13: Dobias – Podgorny (after 8...Nxe4)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 13 (Dobias - Podgorny)",
+    "lines": [
+      [
+        "Qxe4",
+        "Nf6",
+        "Qh4"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d088": {
+    "fen": "r1bq1rk1/p1p1bppp/1p2pn2/8/3P3Q/3B1N2/PPP2PPP/R1B2RK1 w - - 0 11",
+    "to_move": "White",
+    "title": "Game 13: Dobias – Podgorny (after 10...b6)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 13 (Dobias - Podgorny)",
+    "lines": [
+      [
+        "Bg5",
+        "g6",
+        "c4"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d089": {
+    "fen": "r2q1rk1/pbp1bp1p/1p3np1/3p2B1/2P4Q/3B1N2/PP3PPP/R4RK1 w - - 0 14",
+    "to_move": "White",
+    "title": "Game 13: Dobias – Podgorny (after 13...exd5)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 13 (Dobias - Podgorny)",
+    "lines": [
+      [
+        "Rfe1",
+        "h6",
+        "Qxh6"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d090": {
+    "fen": "r2q1rk1/pbp2p2/1p4p1/3p2N1/2P3nQ/3B4/PP3PPP/R3R1K1 b - - 0 17",
+    "to_move": "Black",
+    "title": "Game 13: Dobias – Podgorny (after 17.Nxg5)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 13 (Dobias - Podgorny)",
+    "lines": [
+      [
+        "Nf6",
+        "Qh6",
+        "d4"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d091": {
+    "fen": "r2qr1k1/pbp2p2/1p2RnpQ/6N1/2Pp4/3B4/PP3PPP/R5K1 w - - 2 20",
+    "to_move": "White",
+    "title": "Game 13: Dobias – Podgorny (after 19...Re8)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 13 (Dobias - Podgorny)",
+    "lines": [
+      [
+        "Bxg6"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d092": {
+    "fen": "r1bqkbnr/pppn1ppp/4p3/8/3PN3/5N2/PPP2PPP/R1BQKB1R b KQkq - 2 5",
+    "to_move": "Black",
+    "title": "Game 14: Tarrasch – Mieses (after 5.Nf3)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 14 (Tarrasch - Mieses)",
+    "lines": [
+      [
+        "Ngf6",
+        "Bd3",
+        "Be7"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d093": {
+    "fen": "r1bqk2r/pppnbppp/4pn2/8/3PN3/3B1N2/PPP2PPP/R1BQ1RK1 b kq - 6 7",
+    "to_move": "Black",
+    "title": "Game 14: Tarrasch – Mieses (after 7.O-O)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 14 (Tarrasch - Mieses)",
+    "lines": [
+      [
+        "Nxe4",
+        "Bxe4",
+        "Nf6"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d094": {
+    "fen": "r1bq1rk1/p1p1bppp/1p2pn2/4N3/3P4/3B4/PPP2PPP/R1BQ1RK1 w - - 2 11",
+    "to_move": "White",
+    "title": "Game 14: Tarrasch – Mieses (after 10...O-O)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 14 (Tarrasch - Mieses)",
+    "lines": [
+      [
+        "Nc6",
+        "Qd6",
+        "Qf3"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d095": {
+    "fen": "r1b2rk1/p1p1bppp/1pNqpn2/8/3P4/3B4/PPP2PPP/R1BQ1RK1 w - - 4 12",
+    "to_move": "White",
+    "title": "Game 14: Tarrasch – Mieses (after 11...Qd6)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 14 (Tarrasch - Mieses)",
+    "lines": [
+      [
+        "Qf3",
+        "Bd7",
+        "Nxe7+"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d096": {
+    "fen": "r4rk1/p1pbqppp/1p2pn2/8/3P4/3B1Q2/PPP2PPP/R1B2RK1 w - - 0 14",
+    "to_move": "White",
+    "title": "Game 14: Tarrasch – Mieses (after 13...Qxe7)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 14 (Tarrasch - Mieses)",
+    "lines": [
+      [
+        "Bg5",
+        "Rac8",
+        "Rfe1"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d097": {
+    "fen": "2r1r1k1/p1pbqppp/1p2pn2/6B1/3P4/3B3Q/PPP2PPP/R3R1K1 b - - 5 16",
+    "to_move": "Black",
+    "title": "Game 14: Tarrasch – Mieses (after 16.Qh3)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 14 (Tarrasch - Mieses)",
+    "lines": [
+      [
+        "Qd6",
+        "Bxf6",
+        "gxf6"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d098": {
+    "fen": "2r1r1k1/p1pb1p1p/1p1qpp1Q/8/3P4/3B4/PPP2PPP/R3R1K1 b - - 1 18",
+    "to_move": "Black",
+    "title": "Game 14: Tarrasch – Mieses (after 18.Qh6)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 14 (Tarrasch - Mieses)",
+    "lines": [
+      [
+        "f5",
+        "Re3",
+        "Qxd4"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d099": {
+    "fen": "2r1r1k1/p1pb1p1p/1p1qp2Q/5p2/3P4/3BR3/PPP2PPP/R5K1 b - - 1 19",
+    "to_move": "Black",
+    "title": "Game 14: Tarrasch – Mieses (after 19.Re3)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 14 (Tarrasch - Mieses)",
+    "lines": [
+      [
+        "Qxd4",
+        "c3"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d100": {
+    "fen": "2r1r1k1/p1pb1p1p/1p2p2Q/5p2/3q4/3BR3/PPP2PPP/R5K1 w - - 0 20",
+    "to_move": "White",
+    "title": "Game 14: Tarrasch – Mieses (after 19...Qxd4)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 14 (Tarrasch - Mieses)",
+    "lines": [
+      [
+        "c3"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d101": {
+    "fen": "r1bqkb1r/pppp1ppp/2n2n2/1B2p3/4P3/5N2/PPPP1PPP/RNBQ1RK1 b kq - 5 4",
+    "to_move": "Black",
+    "title": "Game 15: Alekhine – Poindle (after 4.O-O)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 15 (Alekhine - Poindle)",
+    "lines": [
+      [
+        "Nxe4",
+        "d4",
+        "Nd6"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d102": {
+    "fen": "r1bqkb1r/pppp1ppp/2n5/1n2P3/P7/5N2/1PP2PPP/RNBQ1RK1 b kq - 0 7",
+    "to_move": "Black",
+    "title": "Game 15: Alekhine – Poindle (after 7.a4)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 15 (Alekhine - Poindle)",
+    "lines": [
+      [
+        "Nd6",
+        "exd6",
+        "Bxd6"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d103": {
+    "fen": "r1bqk2r/pppp1ppp/2nb4/8/P7/5N2/1PP2PPP/RNBQ1RK1 w kq - 0 9",
+    "to_move": "White",
+    "title": "Game 15: Alekhine – Poindle (after 8...Bxd6)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 15 (Alekhine - Poindle)",
+    "lines": [
+      [
+        "Ng5",
+        "Be7",
+        "Qh5"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d104": {
+    "fen": "r1bqkb1r/ppppnp1p/6pQ/6N1/P7/8/1PP2PPP/RNB1R1K1 w kq - 4 13",
+    "to_move": "White",
+    "title": "Game 15: Alekhine – Poindle (after 12...Ne7)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 15 (Alekhine - Poindle)",
+    "lines": [
+      [
+        "Ne4",
+        "f5",
+        "Nf6+"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d105": {
+    "fen": "r1bq1k1r/ppppn1b1/5Npp/5pB1/P1Q5/8/1PP2PPP/RN2R1K1 w - - 2 18",
+    "to_move": "White",
+    "title": "Game 15: Alekhine – Poindle (after 17...Kf8)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 15 (Alekhine - Poindle)",
+    "lines": [
+      [
+        "Rxe7",
+        "Qxe7",
+        "Nh7+"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d106": {
+    "fen": "r1b5/ppppk1br/6pp/5p2/P1Q5/8/1PP2PPP/RN4K1 w - - 0 21",
+    "to_move": "White",
+    "title": "Game 15: Alekhine – Poindle (after 20...Kxe7)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 15 (Alekhine - Poindle)",
+    "lines": [
+      [
+        "Qxc7",
+        "Bxb2",
+        "Ra2"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d107": {
+    "fen": "r1b4r/ppQp1k2/5bpp/5p2/P1P5/8/4RPPP/1N4K1 w - - 3 25",
+    "to_move": "White",
+    "title": "Game 15: Alekhine – Poindle (after 24...Rh8)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 15 (Alekhine - Poindle)",
+    "lines": [
+      [
+        "Qd6",
+        "a5",
+        "Nc3"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d108": {
+    "fen": "2b4r/1p1p1k2/r4bpp/p2Q1p2/P1P5/2N5/4RPPP/6K1 b - - 3 27",
+    "to_move": "Black",
+    "title": "Game 15: Alekhine – Poindle (after 27.Qd5+)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 15 (Alekhine - Poindle)",
+    "lines": [
+      [
+        "Kg7",
+        "Nb5",
+        "Re6"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d109": {
+    "fen": "2b4r/1p1p2k1/r4bpp/pN1Q1p2/P1P5/8/4RPPP/6K1 b - - 5 28",
+    "to_move": "Black",
+    "title": "Game 15: Alekhine – Poindle (after 28.Nb5)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 15 (Alekhine - Poindle)",
+    "lines": [
+      [
+        "Re6",
+        "Nd6",
+        "Rd8"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d110": {
+    "fen": "rnbqkbnr/ppp1pppp/8/8/2pP4/8/PP2PPPP/RNBQKBNR w KQkq - 0 3",
+    "to_move": "White",
+    "title": "Game 16: Tarrasch – Kurschner (after 2...dxc4)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 16 (Tarrasch - Kurschner)",
+    "lines": [
+      [
+        "e3",
+        "Bf5",
+        "Bxc4"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d111": {
+    "fen": "rn1qkbnr/ppp1pppp/8/5b2/2BP4/4P3/PP3PPP/RNBQK1NR b KQkq - 0 4",
+    "to_move": "Black",
+    "title": "Game 16: Tarrasch – Kurschner (after 4.Bxc4)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 16 (Tarrasch - Kurschner)",
+    "lines": [
+      [
+        "e6",
+        "Qb3",
+        "Be4"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d112": {
+    "fen": "rn1qkbnr/ppp2ppp/2b1p3/8/2BP4/1Q2PP2/PP4PP/RNB1K1NR w KQkq - 1 7",
+    "to_move": "White",
+    "title": "Game 16: Tarrasch – Kurschner (after 6...Bc6)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 16 (Tarrasch - Kurschner)",
+    "lines": [
+      [
+        "Ne2",
+        "Nf6",
+        "e4"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d113": {
+    "fen": "rnq1k2r/ppp1bppp/2b1pn2/3P4/2B1P3/1QN2P2/PP2N1PP/R1B1K2R b KQkq - 0 10",
+    "to_move": "Black",
+    "title": "Game 16: Tarrasch – Kurschner (after 10.d5)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 16 (Tarrasch - Kurschner)",
+    "lines": [
+      [
+        "exd5",
+        "exd5",
+        "Bd7"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d114": {
+    "fen": "rnqk3r/pppb1Bpp/3b1n2/8/8/1QN2P2/PP2N1PP/R1B1K2R w KQ - 1 14",
+    "to_move": "White",
+    "title": "Game 16: Tarrasch – Kurschner (after 13...Kd8)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 16 (Tarrasch - Kurschner)",
+    "lines": [
+      [
+        "Bg5",
+        "Nc6",
+        "Ne4"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d115": {
+    "fen": "r1qk3r/pppbbB1p/2n2p2/8/4N3/1Q3P2/PP2N1PP/R3K2R w KQ - 0 17",
+    "to_move": "White",
+    "title": "Game 16: Tarrasch – Kurschner (after 16...gxf6)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 16 (Tarrasch - Kurschner)",
+    "lines": [
+      [
+        "O-O-O",
+        "Ne5",
+        "Nf4"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  },
+  "ch01_d116": {
+    "fen": "rq1k1r2/pppbbB1p/4Qp2/4n3/4NN2/5P2/PP4PP/2KR3R w - - 6 20",
+    "to_move": "White",
+    "title": "Game 16: Tarrasch – Kurschner (after 19...Rf8)",
+    "source": "Irving Chernev, Logical Chess: Move By Move, Game 16 (Tarrasch - Kurschner)",
+    "lines": [
+      [
+        "Nxf6",
+        "Bd6",
+        "Nxd7"
+      ]
+    ],
+    "points": 1,
+    "stars": "★"
+  }
+}
