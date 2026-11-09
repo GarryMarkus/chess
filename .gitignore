@@ -59,11 +59,14 @@ chapters/**/build/source_images/
 **/*.pdf
 !**/*_grayscale.pdf
 
-# Temporary, scratch, and test build directories
+# Temporary, scratch, backup, and test build directories
 scratch/
 test_build/
 _archive/
 sources/
+*.tmp
+*.bak
+*.swo
 
 # Python cache & environments
 __pycache__/
