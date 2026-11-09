@@ -15,11 +15,7 @@
     "fen": "r5k1/ppp2pp1/5n2/1q6/1b6/3P4/PPQBrPPP/R4RK1 w - - 0 2",
     "to_move": "White",
     "source": "Peter Giannatos, Theory Diagram 2",
-    "lines": [
-      [
-        "Qd1"
-      ]
-    ],
+    "lines": [],
     "points": 0,
     "stars": 1
   },
@@ -42,10 +38,6 @@
     "lines": [
       [
         "Bxa7"
-      ],
-      [
-        "Rxc2",
-        "Bxc2"
       ]
     ],
     "points": 5,
@@ -86,10 +78,6 @@
     "lines": [
       [
         "Bxc5"
-      ],
-      [
-        "Nxc3",
-        "bxc3"
       ]
     ],
     "points": 3,

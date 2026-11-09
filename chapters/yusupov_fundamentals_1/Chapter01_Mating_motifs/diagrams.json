@@ -167,7 +167,6 @@
         "Rxg1#"
       ],
       [
-        "Rxf3",
         "Nxg1",
         "Nxd2"
       ]
@@ -460,7 +459,7 @@
       [
         "Qxh6+",
         "Kg8",
-        "Qxg7#"
+        "Rxg7#"
       ]
     ],
     "points": 1,
@@ -532,7 +531,7 @@
     "source": "N.N. – P. Morphy, New Orleans 1857",
     "lines": [
       [
-        "Qg3",
+        "Ng3",
         "Qxd4",
         "Ne2+",
         "Kh1",
@@ -545,13 +544,15 @@
         "Rxh4#"
       ],
       [
-        "Qg3",
+        "Ng3",
         "Qxh7",
-        "Ne2#"
+        "Nde2#"
       ],
       [
-        "Qg3",
+        "Ng3",
         "Qxd4",
+        "Ne2+",
+        "Kh1",
         "Nxd4"
       ]
     ],
