@@ -30,7 +30,7 @@ def resolve_chapter_fens(ch_dir: str) -> Dict[str, str]:
                 diag = json.load(f)
             fens = {}
             for k, v in diag.items():
-                if k == "scoring":
+                if k in ("scoring", "meta", "metadata") or (isinstance(v, dict) and "fen" not in v):
                     continue
                 fens[k] = v["fen"] if isinstance(v, dict) and "fen" in v else v
             return fens

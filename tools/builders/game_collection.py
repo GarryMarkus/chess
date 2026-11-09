@@ -47,7 +47,7 @@ class GameCollectionBuilder(BaseBuilder):
             "\\begin{titlepage}\n"
             "    \\centering\n"
             "    \\vspace*{7.2cm}\n"
-            f"    {{\\Huge \\textbf{{{chapter_title}}}\\par}}\n"
+            f"    {{\\huge \\textbf{{{chapter_title}}}\\par}}\n"
             "    \\vspace{0.7cm}\n"
             f"    {{\\LARGE \\textbf{{{matchup}}}\\par}}\n"
             "    \\vspace{0.4cm}\n"
