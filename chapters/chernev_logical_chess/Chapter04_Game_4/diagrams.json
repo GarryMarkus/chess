@@ -1,0 +1,94 @@
+{
+  "ch04_d001": {
+    "fen": "rnbqk1nr/pppp1ppp/8/2b1p3/4PP2/8/PPPP2PP/RNBQKBNR w KQkq - 1 3",
+    "to_move": "White",
+    "title": "Game 4: Blackburne – Blanchard (after 2...Bc5)",
+    "source": "Book Page 49, Game 4 (London 1891)",
+    "lines": [
+      [
+        "Nc3",
+        "Nc6"
+      ]
+    ]
+  },
+  "ch04_d002": {
+    "fen": "r1bqk1nr/pppp1ppp/2n5/2b5/4Pp2/2N2N2/PPPP2PP/R1BQKB1R w KQkq - 0 5",
+    "to_move": "White",
+    "title": "Game 4: Blackburne – Blanchard (after 4...exf4)",
+    "source": "Book Page 50, Game 4 (London 1891)",
+    "lines": [
+      [
+        "d4",
+        "Bb4"
+      ]
+    ]
+  },
+  "ch04_d003": {
+    "fen": "r2qk1nr/ppp2ppp/2n1b3/3pP3/3P1B2/2P2N2/P1P3PP/R2QKB1R w KQkq - 1 9",
+    "to_move": "White",
+    "title": "Game 4: Blackburne – Blanchard (after 8...Be6)",
+    "source": "Book Page 52, Game 4 (London 1891)",
+    "lines": [
+      [
+        "Bd3",
+        "h6"
+      ]
+    ]
+  },
+  "ch04_d004": {
+    "fen": "r2qk2r/ppp1npp1/2n1b2p/3pP3/3P1B2/2PB1N2/P1P3PP/R2Q1RK1 w kq - 2 11",
+    "to_move": "White",
+    "title": "Game 4: Blackburne – Blanchard (after 10...Nge7)",
+    "source": "Book Page 53, Game 4 (London 1891)",
+    "lines": [
+      [
+        "Rb1",
+        "b6"
+      ]
+    ]
+  },
+  "ch04_d005": {
+    "fen": "r2q1rk1/p1p1npp1/1pn1b2p/3pP3/3P1B2/2PB1N2/P1PQ2PP/1R3RK1 w - - 2 13",
+    "to_move": "White",
+    "title": "Game 4: Blackburne – Blanchard (after 12...O-O)",
+    "source": "Book Page 55, Game 4 (London 1891)",
+    "lines": [
+      [
+        "Bxh6",
+        "gxh6"
+      ]
+    ]
+  },
+  "ch04_d006": {
+    "fen": "r2q1rk1/p1p2p2/1pn1b1nQ/3pP3/3P4/2PB1N2/P1P3PP/1R3RK1 w - - 1 15",
+    "to_move": "White",
+    "title": "Game 4: Blackburne – Blanchard (after 14...Ng6)",
+    "source": "Book Page 56, Game 4 (London 1891)",
+    "lines": [
+      [
+        "Ng5",
+        "Re8"
+      ]
+    ]
+  },
+  "ch04_d007": {
+    "fen": "r2qr1k1/p1p2p2/1pn1b1nQ/3pP1N1/3P4/2PB4/P1P3PP/1R3RK1 w - - 3 16",
+    "to_move": "White",
+    "title": "Game 4: Blackburne – Blanchard (after 15...Re8)",
+    "source": "Book Page 57, Game 4 (London 1891)",
+    "lines": [
+      [
+        "Rxf7",
+        "Bxf7"
+      ],
+      [
+        "Bxg6",
+        "fxg6",
+        "Qh7#"
+      ],
+      [
+        "Nh7"
+      ]
+    ]
+  }
+}
