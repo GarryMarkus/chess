@@ -6,7 +6,7 @@
 [Black "Teichmann, Richard"]
 [Result "0-1"]
 [ECO "C53"]
-[Annotator "Chernev, Irving / GarryMarkus"]
+[Annotator "Chess Analysis"]
 
 { Game 1: von Scheve - Teichmann, Berlin 1907 (Giuoco Piano). The chief object of opening strategy is rapid mobilization of the forces toward the center. Every move should contribute purposefully to development, center control, or king safety. }
 1. e4
@@ -69,10 +69,11 @@ d4 { White strikes in the center, challenging Black's pawn chain. } 6... Bb6
 { The queen occupies the dominant central post on e5, attacking e4 while aiming ominous threats toward White's fractured kingside. }
 12. Nd2
 { White sets a subtle tactical snare. If Black carelessly grabs the e4-pawn, White wins the queen. }
-12... Nxe4
-{ An inferior greed line. Black walks straight into a devastating pin along the open e-file. }
-( 12... Bxh3
+12... Bxh3
 { A decisive tactical demolition. Black shatters the weakened pawn shelter protecting the white king, exploiting the loose h3-hook. }
+( 12... Nxe4
+{ An inferior greed line. Black walks straight into a devastating pin along the open e-file. }
+13. Nxe4 Qxe4 14. Re1 { The absolute pin along the e-file wins the queen. } )
 13. gxh3
 { Forced, otherwise White remains a pawn down with a ruined position. } 13...
 Qg3+
@@ -87,11 +88,10 @@ Qg3+
 { Exploiting once more the absolute pin on the f2-pawn, Black attacks the pawn a third time while driving the king back into the corner. }
 17. Kh1 { The white king is compelled to desert the defense of the f2-pawn. }
 17... Bxf2
-{ Seals the g1 escape square and forces immediate capitulation. White has no defense against the incoming mating nets. }
+{ Seals the g1 escape square, and White resigned. There is no defense against the incoming mating nets. }
 18. Rxf2 { If White captures the bishop... } ( 18. Qe2
 { If White attempts flight... } 18... Qh3+ 19. Nh2 Qxh2#
-{ Checkmate on the h-file. } ) 18... Nxf2# { Smothered checkmate. } ) 13. Nxe4
-Qxe4 14. Re1 { The absolute pin along the e-file wins the queen. } 0-1
+{ Checkmate on the h-file. } ) 18... Nxf2# { Smothered checkmate. } 0-1
 
 
 
