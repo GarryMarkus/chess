@@ -1,0 +1,242 @@
+[Event "Intro to Defense - Exercise 01"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "3.21"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "1k6/1B1p4/8/3P4/8/8/8/4K3 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Intro to Defense"]
+
+{ Test Exercise 3-1 (*): White to move. Black's king is attacking the bishop. Find the only safe retreat square. }
+1. Ba6
+{ Running away to the a6-square is the only move that saves the bishop. Award 1 point. [%csl Ga6][%cal Wb7a6] }
+1-0
+
+
+
+[Event "Intro to Defense - Exercise 02"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "3.22"]
+[White "Black"]
+[Black "White"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "1k3nr1/3p3p/6p1/8/8/1BB4P/1K4P1/8 b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Intro to Defense"]
+
+{ Test Exercise 3-2 (*): Black to move. The rook on g8 is trapped by White's bishops. Interpose a piece to block the diagonal. }
+1... Ne6
+{ Blocking the diagonal attack shields the rook from the bishop. Award 1 point. [%csl Ge6][%cal Wf8e6] }
+( 1... d5 { Alternative defensive attempt, but it is less effective. } 2. Bxd5
+{ The opponent refutes the attempt. } ) 0-1
+
+
+
+[Event "Intro to Defense - Exercise 03"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "3.23"]
+[White "Black"]
+[Black "White"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "n1k5/1p1r4/2pP4/2Pp4/8/6P1/5P2/R5K1 b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Intro to Defense"]
+
+{ Test Exercise 3-3 (*): Black to move. White's rook attacks the corner knight, which has no safe moves. Defend the piece with the king. }
+1... Kb8
+{ Defending the trapped knight with the king prevents material loss. Award 1 point. [%csl Gb8][%cal Wc8b8] }
+0-1
+
+
+
+[Event "Intro to Defense - Exercise 04"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "3.24"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "1r6/5pk1/4p3/8/8/6PR/5PK1/1N2b3 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Intro to Defense"]
+
+{ Test Exercise 3-4 (*): White to move. White's knight is threatened by the bishop while the rook controls the b-file. Locate the only safe square. }
+1. Na3
+{ The knight escapes to its only safe square. Award 1 point. [%csl Ga3][%cal Wb1a3] }
+1-0
+
+
+
+[Event "Intro to Defense - Exercise 05"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "3.25"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "8/2kpb3/6R1/8/8/8/1rP5/1B5K w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Intro to Defense"]
+
+{ Test Exercise 3-5 (*): White to move. The bishop on b1 is pinned to the back rank. Use the rook to protect it. }
+1. Rg1
+{ Guarding the bishop with the rook prevents material loss. Award 1 point. [%csl Gg1][%cal Wg6g1] }
+1-0
+
+
+
+[Event "Intro to Defense - Exercise 06"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "3.26"]
+[White "Black"]
+[Black "White"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "6k1/1p3b2/2p5/8/8/4P3/3P1Bn1/2K4B b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Intro to Defense"]
+
+{ Test Exercise 3-6 (*): Black to move. The knight on g2 is attacked by both white bishops. Safeguard the knight with your own bishop. }
+1... Bd5
+{ Defending the knight with the bishop prevents material loss. Award 1 point. [%csl Gd5][%cal Wf7d5] }
+0-1
+
+
+
+[Event "Intro to Defense - Exercise 07"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "3.27"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "2N5/5pk1/5np1/4p3/4P3/7P/2P3P1/6K1 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Intro to Defense"]
+
+{ Test Exercise 3-7 (*): White to move. Black's knight attacks the e4-pawn. Use the knight to guard the central pawn. }
+1. Nd6
+{ Guarding the central pawn maintains material equality. Award 1 point. [%csl Gd6][%cal Wc8d6] }
+1-0
+
+
+
+[Event "Intro to Defense - Exercise 08"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "3.28"]
+[White "Black"]
+[Black "White"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "6br/1kp3Qp/1p6/5p2/7n/1P6/2P5/2K5 b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Intro to Defense"]
+
+{ Test Exercise 3-8 (*): Black to move. White's queen attacks the trapped rook on h8. Guard the rook with the knight. }
+1... Ng6
+{ Guarding the trapped rook with the knight saves the exchange. Award 1 point. [%csl Gg6][%cal Wh4g6] }
+0-1
+
+
+
+[Event "Intro to Defense - Exercise 09"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "3.29"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "3r2kr/4bp2/1R5Q/6p1/5p2/8/6P1/4BK2 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Intro to Defense"]
+
+{ Test Exercise 3-9 (*): White to move. Black's rook attacks the queen on h6. Find the only safe flight square for the queen. }
+1. Qc6
+{ Retreating the queen avoids the rook attack safely. Award 1 point. [%csl Gc6][%cal Wh6c6] }
+( 1. Rg6+ { Alternative defensive attempt, but it is less effective. } 1...
+fxg6 { The opponent refutes the attempt. } 2. Qxg6+ ) 1-0
+
+
+
+[Event "Intro to Defense - Exercise 10"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "3.30"]
+[White "Black"]
+[Black "White"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "5knr/3pp2p/2p5/8/2PQ4/2KP4/8/8 b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Intro to Defense"]
+
+{ Test Exercise 3-10 (*): Black to move. White's queen threatens the rook on h8 along the long diagonal. Block the diagonal. }
+1... Nf6
+{ Interposing the knight shields the corner rook from the queen attack. Award 1 point. [%csl Gf6][%cal Wg8f6] }
+0-1
+
+
+
+[Event "Intro to Defense - Exercise 11"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "3.31"]
+[White "Black"]
+[Black "White"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "8/1p3pk1/2p1p2b/2P1Pp2/P2n4/3R1P2/5KP1/8 b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Intro to Defense"]
+
+{ Test Exercise 3-11 (*): Black to move. White's rook attacks the knight on d4. Find the only square where the knight can escape unharmed. }
+1... Nc2
+{ Escaping to c2 is the only square that avoids losing the knight. Award 1 point. [%csl Gc2][%cal Wd4c2] }
+0-1
+
+
+
+[Event "Intro to Defense - Exercise 12"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "3.32"]
+[White "Black"]
+[Black "White"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "rkb3n1/p4p1p/1p4p1/8/8/P5P1/1PP2PBP/R5K1 b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Intro to Defense"]
+
+{ Test Exercise 3-12 (*): Black to move. White's bishop attacks the rook on a8. Interpose a piece to challenge the bishop. }
+1... Bb7
+{ Challenging the bishop blocks the diagonal and avoids the loss of the exchange. Award 1 point. [%csl Gb7][%cal Wc8b7] }
+0-1
+
+
+
