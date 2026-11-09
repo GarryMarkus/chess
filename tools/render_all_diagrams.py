@@ -27,6 +27,16 @@ def resolve_chapter_fens(ch_dir: str) -> Dict[str, str]:
 
     png_files = sorted([f for f in os.listdir(b_dir) if f.endswith(".png")])
     if not png_files:
+        diag_file = os.path.join(ch_dir, "diagrams.json")
+        if os.path.exists(diag_file):
+            with open(diag_file, "r", encoding="utf-8") as f:
+                diag = json.load(f)
+            fens = {}
+            for k, v in diag.items():
+                if k == "scoring":
+                    continue
+                fens[k] = v["fen"] if isinstance(v, dict) and "fen" in v else v
+            return fens
         return {}
 
     # 1. diagrams.json
