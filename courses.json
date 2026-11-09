@@ -61,8 +61,8 @@
         "Chapter 01: 1...d5 with an Early ...e6",
         "Chapter 02: 1...d5 without an Early ...e6",
         "Chapter 03: London versus Queen's Indian",
-        "Chapter 04: London versus Gr\u00fcnfeld",
-        "Chapter 05: London versus Reversed R\u00e9ti",
+        "Chapter 04: London versus Grünfeld",
+        "Chapter 05: London versus Reversed Réti",
         "Chapter 06: London versus King's Indian",
         "Chapter 07: London versus Dutch",
         "Chapter 08: London versus Benoni",
@@ -72,13 +72,13 @@
     },
     "lakdawala_1_d6": {
       "id": "lakdawala_1_d6",
-      "title": "1 d6 \u2013 Move By Move",
+      "title": "1 d6 – Move By Move",
       "author": "Cyrus Lakdawala",
       "series": "Everyman Chess (Move by Move)",
       "type": "opening_repertoire",
       "color": "Black",
       "repertoire": "Universal 1...d6 (Pribyl / Rat / Czech / Wade Systems)",
-      "book_pdf": "resources/books/1 d6 \u2013 Move By Move, Cyrus Lakdawala, Everyman Chess 2011-TLS (Cyrus Lakdawala).pdf",
+      "book_pdf": "resources/books/1 d6 – Move By Move, Cyrus Lakdawala, Everyman Chess 2011-TLS (Cyrus Lakdawala).pdf",
       "pgn_source": "resources/pgn/lakdawala_1_d6/",
       "chapters_dir": "chapters/lakdawala_1_d6/",
       "pgn_dir": "My Courses PGN Database/lakdawala_1_d6/",
@@ -149,6 +149,41 @@
       ],
       "chapter_names": [
         "Basic Endings For Beginners"
+      ]
+    },
+    "giannatos_workbook": {
+      "id": "giannatos_workbook",
+      "title": "Everyone's First Chess Workbook",
+      "author": "Peter Giannatos",
+      "series": "New In Chess",
+      "type": "fundamentals",
+      "book_pdf": "resources/books/Everyone’s First Chess Workbook (Peter Giannatos).pdf",
+      "chapters_dir": "chapters/giannatos_workbook/",
+      "pgn_dir": "My Courses PGN Database/giannatos_workbook/",
+      "total_chapters": 21,
+      "completed_chapters": [],
+      "chapter_names": [
+        "Chapter 01: Capturing Free Pieces",
+        "Chapter 02: Counting Attackers and Defenders",
+        "Chapter 03: Intro to Defense",
+        "Chapter 04: Assorted Checkmates in One",
+        "Chapter 05: Forks",
+        "Chapter 06: Pins",
+        "Chapter 07: Skewer",
+        "Chapter 08: Discovered Attack",
+        "Chapter 09: Discovered Check and Double Check",
+        "Chapter 10: Removing the Guard",
+        "Chapter 11: In-Between Move",
+        "Chapter 12: Decoy",
+        "Chapter 13: Overloaded",
+        "Chapter 14: X-Ray",
+        "Chapter 15: Interference",
+        "Chapter 16: Trapping Pieces",
+        "Chapter 17: Defense/Recognizing Threats",
+        "Chapter 18: Assorted Checkmates in Two",
+        "Chapter 19: Themed Checkmate Patterns",
+        "Chapter 20: Combinations/Setting up Tactics",
+        "Chapter 21: Finish like the World Champions"
       ]
     }
   }
