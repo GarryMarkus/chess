@@ -1,0 +1,104 @@
+{
+  "ch02_d001": {
+    "fen": "r1bqk1nr/pppp1ppp/2n5/2b1p3/2B1P3/2P2N2/PP1P1PPP/RNBQK2R b KQkq - 0 4",
+    "to_move": "Black",
+    "title": "Game 2: Liubarski – Soultanbéieff (after 4.c3)",
+    "source": "Part 01 (The Kingside Attack), Game 02 (Liège 1928)",
+    "lines": [
+      [
+        "Bb6"
+      ]
+    ]
+  },
+  "ch02_d002": {
+    "fen": "r1bqk1nr/pppp1ppp/1bn5/4p3/2BPP3/2P2N2/PP3PPP/RNBQK2R b KQkq - 0 5",
+    "to_move": "Black",
+    "title": "Game 2: Liubarski – Soultanbéieff (after 5.d4)",
+    "source": "Part 01 (The Kingside Attack), Game 02 (Liège 1928)",
+    "lines": [
+      [
+        "Qe7"
+      ]
+    ]
+  },
+  "ch02_d003": {
+    "fen": "r1b1k2r/ppppqppp/1bn2n2/4p3/2BPP3/2P2N2/PP3PPP/RNBQ1RK1 w kq - 3 7",
+    "to_move": "White",
+    "title": "Game 2: Liubarski – Soultanbéieff (after 6...Nf6)",
+    "source": "Part 01 (The Kingside Attack), Game 02 (Liège 1928)",
+    "lines": [
+      [
+        "d5",
+        "Nb8"
+      ],
+      [
+        "d5",
+        "Na5",
+        "Bd3"
+      ]
+    ]
+  },
+  "ch02_d004": {
+    "fen": "rnb1k2r/ppppqppp/1b3n2/3Pp3/2B1P3/2P2N2/PP3PPP/RNBQ1RK1 w kq - 1 8",
+    "to_move": "White",
+    "title": "Game 2: Liubarski – Soultanbéieff (after 7...Nb8)",
+    "source": "Part 01 (The Kingside Attack), Game 02 (Liège 1928)",
+    "lines": [
+      [
+        "Bd3"
+      ],
+      [
+        "Nbd2"
+      ],
+      [
+        "Qe2"
+      ]
+    ]
+  },
+  "ch02_d005": {
+    "fen": "rnb1k2r/ppp1qppp/1b1p1n2/3Pp3/4P3/2PB1N1P/PP3PP1/RNBQ1RK1 b kq - 0 9",
+    "to_move": "Black",
+    "title": "Game 2: Liubarski – Soultanbéieff (after 9.h3)",
+    "source": "Part 01 (The Kingside Attack), Game 02 (Liège 1928)",
+    "lines": [
+      [
+        "h6"
+      ]
+    ]
+  },
+  "ch02_d006": {
+    "fen": "rnb1k2r/ppp1qp2/1b1p1n1p/3Pp3/4P1P1/2PB4/PP2QPPN/RNB2RK1 b kq - 0 12",
+    "to_move": "Black",
+    "title": "Game 2: Liubarski – Soultanbéieff (after 12.hxg4)",
+    "source": "Part 01 (The Kingside Attack), Game 02 (Liège 1928)",
+    "lines": [
+      [
+        "Rg8"
+      ]
+    ]
+  },
+  "ch02_d007": {
+    "fen": "rnb1k1r1/ppp2p2/1b1p4/3Pp3/4P2q/2PBB3/PP2QPP1/RN3RK1 b q - 2 16",
+    "to_move": "Black",
+    "title": "Game 2: Liubarski – Soultanbéieff (after 16.Kg1)",
+    "source": "Part 01 (The Kingside Attack), Game 02 (Liège 1928)",
+    "lines": [
+      [
+        "Qh3",
+        "g3",
+        "Rh8",
+        "f3",
+        "Bxe3+",
+        "Qxe3",
+        "Qxg3#"
+      ],
+      [
+        "Qh3",
+        "f3",
+        "Bxe3+",
+        "Rf2",
+        "Qxg2#"
+      ]
+    ]
+  }
+}
