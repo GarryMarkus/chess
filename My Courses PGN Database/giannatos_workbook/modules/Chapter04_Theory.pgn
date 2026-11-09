@@ -1,0 +1,232 @@
+[Event "Assorted Checkmates in One - Basic Checkmate Concept"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.01"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "6k1/7p/5Kp1/3p1n2/3Pp2r/6r1/1R4P1/8 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Basic Checkmates"]
+
+{ White king boxes in the black king on the back rank. White delivers checkmate with the rook from a distance. [%csl Gf6,Gg8][%cal Wf6g7,Wf6e7] }
+1. Rb8#
+{ The rook checks on the back rank from a safe distance, completing checkmate. [%csl Gb8,Gg8][%cal Wb2b8] }
+1-0
+
+
+
+[Event "Assorted Checkmates in One - Basic Checkmate Result"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.02"]
+[White "Black"]
+[Black "White"]
+[Result "*"]
+[SetUp "1"]
+[FEN "1R4k1/7p/5Kp1/3p1n2/3Pp2r/6r1/6P1/8 b - - 1 1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Basic Checkmates"]
+
+{ Position following the checkmate on b8. The black king has no flight squares. [%csl Gb8,Gg8] }
+*
+
+
+
+[Event "Assorted Checkmates in One - Helper Checkmate Concept"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.03"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "1k6/8/QK6/8/8/8/8/8 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Helper Checkmates"]
+
+{ The white king guards the landing squares near the enemy king. White delivers a supported close-range checkmate. [%csl Ga7,Gb7,Gc7,Gb6][%cal Wb6a7,Wb6b7,Wb6c7] }
+1. Qb7#
+{ The queen delivers checkmate supported by the king on b6. [%csl Gb7,Gb8][%cal Wa6b7,Wb6b7] }
+1-0
+
+
+
+[Event "Assorted Checkmates in One - Helper Checkmate Result"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.04"]
+[White "Black"]
+[Black "White"]
+[Result "*"]
+[SetUp "1"]
+[FEN "1k6/1Q6/1K6/8/8/8/8/8 b - - 1 1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Helper Checkmates"]
+
+{ Position following the close-range checkmate on b7. The king guards the queen. [%csl Gb7,Gb6] }
+*
+
+
+
+[Event "Assorted Checkmates in One - Battery Checkmate Concept"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.05"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "6k1/1R1Q2p1/8/8/8/8/8/4K3 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Battery Checkmates"]
+
+{ The queen and rook are doubled horizontally on the seventh rank, forming an attacking battery against g7. [%csl Gb7,Gd7,Gg7][%cal Wb7d7,Wd7g7] }
+1. Qxg7#
+{ The queen captures with checkmate, defended along the rank by the rook on b7. [%csl Gg7,Gb7][%cal Wd7g7,Wb7g7] }
+1-0
+
+
+
+[Event "Assorted Checkmates in One - Battery Checkmate Result"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.06"]
+[White "Black"]
+[Black "White"]
+[Result "*"]
+[SetUp "1"]
+[FEN "6k1/1R4Q1/8/8/8/8/8/4K3 b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Battery Checkmates"]
+
+{ Position following the battery checkmate on g7. The rook defends the queen. [%csl Gg7,Gb7] }
+*
+
+
+
+[Event "Assorted Checkmates in One - Back Rank Checkmate Concept"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.07"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "6k1/2R2ppp/8/8/8/8/6K1/8 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Back Rank Checkmates"]
+
+{ Black king is trapped on the back rank behind an unmoved pawn shield. White delivers back rank checkmate. [%csl Gf7,Gg7,Gh7,Gg8][%cal Wc7c8] }
+1. Rc8#
+{ The rook invades along the eighth rank, completing the back rank checkmate. [%csl Gc8,Gg8][%cal Wc7c8] }
+1-0
+
+
+
+[Event "Assorted Checkmates in One - Back Rank Checkmate Result"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.08"]
+[White "Black"]
+[Black "White"]
+[Result "*"]
+[SetUp "1"]
+[FEN "2R3k1/5ppp/8/8/8/8/6K1/8 b - - 1 1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Back Rank Checkmates"]
+
+{ Position following the back rank checkmate. Black cannot escape due to the friendly pawns. [%csl Gc8,Gg8] }
+*
+
+
+
+[Event "Assorted Checkmates in One - Guided 1 (Basic)"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.09"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "6k1/7p/5Kp1/3p1n2/3Pp2r/6r1/1R4P1/8 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Basic Checkmates"]
+
+{ Guided Practice: White to move. White king boxes in the black king on the back rank. Deliver checkmate with the rook from a safe distance. }
+1. Rb8#
+{ The rook checks the king from a distance while the king prevents escape to the seventh rank. Award 1 point. [%csl Gb8][%cal Wb2b8] }
+1-0
+
+
+
+[Event "Assorted Checkmates in One - Guided 2 (Helper)"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.10"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "1k6/8/QK6/8/8/8/8/8 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Helper Checkmates"]
+
+{ Guided Practice: White to move. The white king protects the landing squares near the black king. Deliver a supported close-range checkmate. }
+1. Qb7#
+{ The king protects the queen on b7, delivering checkmate since Black cannot capture the guarded queen. Award 1 point. [%csl Gb7][%cal Wa6b7] }
+1-0
+
+
+
+[Event "Assorted Checkmates in One - Guided 3 (Battery)"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.11"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "6k1/1R1Q2p1/8/8/8/8/8/4K3 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Battery Checkmates"]
+
+{ Guided Practice: White to move. The queen and rook are doubled along the seventh rank. Use the battery to break through on g7. }
+1. Qxg7#
+{ The queen captures with checkmate, guarded along the rank by the rook on b7. Award 1 point. [%csl Gg7][%cal Wd7g7] }
+1-0
+
+
+
+[Event "Assorted Checkmates in One - Guided 4 (Back Rank)"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.12"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "6k1/2R2ppp/8/8/8/8/6K1/8 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Back Rank Checkmates"]
+
+{ Guided Practice: White to move. Black pawn shield traps the king on the eighth rank. Deliver checkmate with the rook. }
+1. Rc8#
+{ The rook attacks along the eighth rank, and Black cannot escape due to the unmoved pawn shield. Award 1 point. [%csl Gc8][%cal Wc7c8] }
+1-0
+
+
+

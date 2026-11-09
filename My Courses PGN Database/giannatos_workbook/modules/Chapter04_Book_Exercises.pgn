@@ -1,0 +1,1218 @@
+[Event "Assorted Checkmates in One - Exercise 01"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.21"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "3k4/6R1/7R/8/8/8/2K5/8 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Checkmate in One"]
+
+{ Test Exercise 4-1 (Book Ex. 53): White to move. This is the end of a checkmate called the ‘ladder checkmate’. White’s rook on g7 stops the king from coming forward. What should White do? }
+1. Rh8#
+{ The rook delivers a ladder checkmate along the back rank while the second rook cuts off escape on the seventh rank. Award 1 point. [%csl Gh8][%cal Wh6h8] }
+1-0
+
+
+
+[Event "Assorted Checkmates in One - Exercise 02"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.22"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "3k4/R7/8/8/8/8/2K5/1Q6 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Checkmate in One"]
+
+{ Test Exercise 4-2 (Book Ex. 54): White to move. Similar to the last example, White’s rook is stopping the king from moving off of the back rank. Use all of friendly pieces! }
+1. Qb8#
+{ The queen delivers checkmate along the back rank while the rook covers escape squares. Award 1 point. [%csl Gb8][%cal Wb1b8] }
+1-0
+
+
+
+[Event "Assorted Checkmates in One - Exercise 03"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.23"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "6rk/6pp/8/6N1/8/8/2K5/6R1 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Checkmate in One"]
+
+{ Test Exercise 4-3 (Book Ex. 55): White to move. The black king is surrounded by its own pieces and cannot move. What can White do? }
+1. Nf7#
+{ The knight delivers smothered checkmate while the enemy king is hemmed in by its own army. Award 1 point. [%csl Gf7][%cal Wg5f7] }
+1-0
+
+
+
+[Event "Assorted Checkmates in One - Exercise 04"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.24"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "5r1k/5p1p/8/8/7B/8/2K5/6R1 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Checkmate in One"]
+
+{ Test Exercise 4-4 (Book Ex. 56): White to move. White’s rook is cutting off the king. How can White finish the game? }
+1. Bf6#
+{ The bishop delivers checkmate along the diagonal while the rook cuts off the king's retreat. Award 1 point. [%csl Gf6][%cal Wh4f6] }
+1-0
+
+
+
+[Event "Assorted Checkmates in One - Exercise 05"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.25"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "3rkb2/3pp3/5p2/8/4Q3/8/2K5/8 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Checkmate in One"]
+
+{ Test Exercise 4-5 (Book Ex. 57): White to move. Black has moved their f-pawn and left the king open on a particular diagonal. }
+1. Qg6#
+{ The queen delivers checkmate along the open diagonal while the enemy king is trapped. Award 1 point. [%csl Gg6][%cal We4g6] }
+1-0
+
+
+
+[Event "Assorted Checkmates in One - Exercise 06"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.26"]
+[White "Black"]
+[Black "White"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "r4b1r/pppk1p2/4p3/3pP1p1/3n2N1/2P3B1/PP3PP1/RN3RK1 b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Checkmate in One"]
+
+{ Test Exercise 4-6 (Book Ex. 58): Black to move. Black’s rook is attacking the entire h-file. White’s king otherwise cannot move. What should Black play? }
+1... Ne2#
+{ The knight delivers checkmate in the corner, exploiting the trapped king. Award 1 point. [%csl Ge2][%cal Wd4e2] }
+0-1
+
+
+
+[Event "Assorted Checkmates in One - Exercise 07"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.27"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "5B2/p6p/8/3q2pk/5p2/P4p1P/3r2P1/1QR4K w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Checkmate in One"]
+
+{ Test Exercise 4-7 (Book Ex. 59): White to move. Queens are long range pieces. Look at the whole board and find checkmate! }
+1. Qxh7#
+{ The queen delivers checkmate on the edge of the board with support from the pieces. Award 1 point. [%csl Gh7][%cal Wb1h7] }
+1-0
+
+
+
+[Event "Assorted Checkmates in One - Exercise 08"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.28"]
+[White "Black"]
+[Black "White"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "r3k2r/p1p2ppp/2p5/3pP1B1/4P1nN/2P3bb/PP6/RN1Q2RK b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Checkmate in One"]
+
+{ Test Exercise 4-8 (Book Ex. 60): Black to move. Find the single move that delivers checkmate to the enemy king. }
+1... Nf2#
+{ The knight delivers smothered checkmate in the corner. Award 1 point. [%csl Gf2][%cal Wg4f2] }
+0-1
+
+
+
+[Event "Assorted Checkmates in One - Exercise 09"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.29"]
+[White "Black"]
+[Black "White"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "4r1k1/pp3ppp/2p1p2P/1r4P1/2PPN3/3RnP2/P1P5/K6R b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Checkmate in One"]
+
+{ Test Exercise 4-9 (Book Ex. 61): Black to move. Find the single move that delivers checkmate to the enemy king. }
+1... Nxc2#
+{ The rook cuts off the b-file while the knight attacks the king on a1. Award 1 point. [%csl Gc2][%cal We3c2] }
+0-1
+
+
+
+[Event "Assorted Checkmates in One - Exercise 10"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.30"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "1k1r4/1p6/RQpb1p2/7p/2Pp1p2/3P1q1P/1PKR1r2/8 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Checkmate in One"]
+
+{ Test Exercise 4-10 (Book Ex. 62): White to move. Find the single move that delivers checkmate to the enemy king. }
+1. Qxd8#
+{ The rook on a6 cuts off the a-file while the queen attacks the king and takes away the c7-square. Award 1 point. [%csl Gd8][%cal Wb6d8] }
+1-0
+
+
+
+[Event "Assorted Checkmates in One - Exercise 11"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.31"]
+[White "Black"]
+[Black "White"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "r5k1/pQp2ppp/8/4r3/4p3/2N2bPK/PP1B1P1P/2R5 b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Checkmate in One"]
+
+{ Test Exercise 4-11 (Book Ex. 63): Black to move. Find the single move that delivers checkmate to the enemy king. }
+1... Rh5#
+{ The bishop on f3 prevents the king from moving off of the h-file. Award 1 point. [%csl Gh5][%cal We5h5] }
+0-1
+
+
+
+[Event "Assorted Checkmates in One - Exercise 12"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.32"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "2kr4/B1pb1r2/1p1p3p/3P2p1/4P3/2R3P1/P6P/5BK1 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Checkmate in One"]
+
+{ Test Exercise 4-12 (Book Ex. 64): White to move. Find the single move that delivers checkmate to the enemy king. }
+1. Ba6#
+{ The two bishops finish off the king. Award 1 point. [%csl Ga6][%cal Wf1a6] }
+1-0
+
+
+
+[Event "Assorted Checkmates in One - Exercise 13"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.33"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "5k2/5p2/3p1P2/r2P1rp1/1p4P1/8/4K3/7R w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Checkmate in One"]
+
+{ Test Exercise 4-13 (Book Ex. 65): White to move. Find the single move that delivers checkmate to the enemy king. }
+1. Rh8#
+{ The pawn on f6 stops the king from moving forward while the rook on h8 attacks the 8th rank. Award 1 point. [%csl Gh8][%cal Wh1h8] }
+1-0
+
+
+
+[Event "Assorted Checkmates in One - Exercise 14"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.34"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "r1bqkb1r/1pppnp1p/p1n3p1/1B1Np3/4P3/5N2/PPPP1PPP/R1BQK2R w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Checkmate in One"]
+
+{ Test Exercise 4-14 (Book Ex. 66): White to move. Find the single move that delivers checkmate to the enemy king. }
+1. Nf6#
+{ Notice that Black’s own pieces prevent the king from moving. This type of checkmate is called ‘smothered checkmate’ and will be discussed in detail later in the book. Award 1 point. [%csl Gf6][%cal Wd5f6] }
+1-0
+
+
+
+[Event "Assorted Checkmates in One - Exercise 15"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.35"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "rn2N1nr/pp5p/4p3/b2p2p1/5kP1/5N2/P3KP1P/3R4 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Checkmate in One"]
+
+{ Test Exercise 4-15 (Book Ex. 67): White to move. Find the single move that delivers checkmate to the enemy king. }
+1. Rd4#
+{ Black’s king is trapped and surrounded by all of White’s kingside pieces. Award 1 point. [%csl Gd4][%cal Wd1d4] }
+1-0
+
+
+
+[Event "Assorted Checkmates in One - Exercise 16"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.36"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "5k2/2n1qp1Q/pp1p2pb/1P1P4/2P5/3B4/5PPP/6K1 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Checkmate in One"]
+
+{ Test Exercise 4-16 (Book Ex. 68): White to move. Find the single move that delivers checkmate to the enemy king. }
+1. Qh8#
+{ Notice that Black’s queen is preventing the king from escaping. Award 1 point. [%csl Gh8][%cal Wh7h8] }
+1-0
+
+
+
+[Event "Assorted Checkmates in One - Exercise 17"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.37"]
+[White "Black"]
+[Black "White"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "5r1k/p6p/8/8/PPQ3P1/2P2pqP/8/6RK b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Checkmate in One"]
+
+{ Test Exercise 4-17 (Book Ex. 69): Black to move. Find the single move that delivers checkmate to the enemy king. }
+1... Qxh3#
+{ The queen and pawn corner the king. Award 1 point. [%csl Gh3][%cal Wg3h3] }
+0-1
+
+
+
+[Event "Assorted Checkmates in One - Exercise 18"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.38"]
+[White "Black"]
+[Black "White"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "r3k1nr/ppp2pR1/2np3p/4p3/2P1P3/2NKP1N1/PPP4q/R4Q2 b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Checkmate in One"]
+
+{ Test Exercise 4-18 (Book Ex. 70): Black to move. Find the single move that delivers checkmate to the enemy king. }
+1... Nb4#
+{ The pawn on e5 prevents the king from moving to d4, while the queen cuts off the 2nd rank. Award 1 point. [%csl Gb4][%cal Wc6b4] }
+0-1
+
+
+
+[Event "Assorted Checkmates in One - Exercise 19"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.39"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "1n3rk1/4qN1p/b3p1n1/3P4/4P3/1PQ5/5RPP/7K w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Checkmate in One"]
+
+{ Test Exercise 4-19 (Book Ex. 71): White to move. Find the single move that delivers checkmate to the enemy king. }
+1. Nh6#
+{ Very nice move! The knight attacks the king and the f7- square, while the queen attacks the a1-h8 diagonal. Award 1 point. [%csl Gh6][%cal Wf7h6] }
+1-0
+
+
+
+[Event "Assorted Checkmates in One - Exercise 20"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.40"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "2kr3r/1np1q1p1/Q4npp/8/P3P3/7P/1P3PP1/3RR1K1 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Checkmate in One"]
+
+{ Test Exercise 4-20 (Book Ex. 72): White to move. Find the single move that delivers checkmate to the enemy king. }
+1. Qa8#
+{ The queen attacks the king while the rook on d1 prevents the king from running. Award 1 point. [%csl Ga8][%cal Wa6a8] }
+1-0
+
+
+
+[Event "Assorted Checkmates in One - Exercise 21"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.41"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "3r1k2/2BP1b1p/p4p2/Pp3q2/1P2p3/7P/2Q3R1/6K1 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Checkmate in One"]
+
+{ Test Exercise 4-21 (Book Ex. 73): White to move. Find the single move that delivers checkmate to the enemy king. }
+1. Bd6#
+{ The bishop attacks the king while the pawn covers e8 and the rook covers g-file. Award 1 point. [%csl Gd6][%cal Wc7d6] }
+1-0
+
+
+
+[Event "Assorted Checkmates in One - Exercise 22"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.42"]
+[White "Black"]
+[Black "White"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "8/7p/P7/5qpk/Q7/8/7P/7K b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Checkmate in One"]
+
+{ Test Exercise 4-22 (Book Ex. 74): Black to move. Find the single move that delivers checkmate to the enemy king. }
+1... Qf1#
+{ The king is trapped in the corner. Award 1 point. [%csl Gf1][%cal Wf5f1] }
+0-1
+
+
+
+[Event "Assorted Checkmates in One - Exercise 23"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.43"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "1k6/p6R/2K5/7p/8/8/Pr6/8 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Checkmate in One"]
+
+{ Test Exercise 4-23 (Book Ex. 75): White to move. Find the single move that delivers checkmate to the enemy king. }
+1. Rh8#
+{ The rook and king checkmate. The white rook attacks the king on the 8th rank, while White’s king prevents escape. Award 1 point. [%csl Gh8][%cal Wh7h8] }
+1-0
+
+
+
+[Event "Assorted Checkmates in One - Exercise 24"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.44"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "3qkb1r/1p1bnppp/1p2pn2/rN1p4/3P4/5N2/P1P2PPP/1RBQKB1R w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Checkmate in One"]
+
+{ Test Exercise 4-24 (Book Ex. 76): White to move. Find the single move that delivers checkmate to the enemy king. }
+1. Nd6#
+{ Another ‘smothered checkmate’. The king cannot escape due to its own pieces. Award 1 point. [%csl Gd6][%cal Wb5d6] }
+1-0
+
+
+
+[Event "Assorted Checkmates in One - Exercise 25"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.45"]
+[White "Black"]
+[Black "White"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "B7/4k3/3p4/1P1Pp3/4P1Pp/5p1K/5P2/5r2 b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Checkmate in One"]
+
+{ Test Exercise 4-25 (Book Ex. 77): Black to move. Find the single move that delivers checkmate to the enemy king. }
+1... Rh1#
+{ The rook attacks and protects the h-file, while the pawns prevent the king from moving to the g-file. Award 1 point. [%csl Gh1][%cal Wf1h1] }
+0-1
+
+
+
+[Event "Assorted Checkmates in One - Exercise 26"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.46"]
+[White "Black"]
+[Black "White"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "8/4kppp/2p5/p3P3/r1n2P2/3N2P1/2P4P/2K1R3 b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Checkmate in One"]
+
+{ Test Exercise 4-26 (Book Ex. 78): Black to move. Find the single move that delivers checkmate to the enemy king. }
+1... Ra1#
+{ The rook attacks the 1st rank while the knights prevents the king’s escape to the 2nd. Award 1 point. [%csl Ga1][%cal Wa4a1] }
+0-1
+
+
+
+[Event "Assorted Checkmates in One - Exercise 27"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.47"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "2k5/pbp2Q2/4p3/3p4/P7/1q4P1/4P3/6KB w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Checkmate in One"]
+
+{ Test Exercise 4-27 (Book Ex. 79): White to move. Find the single move that delivers checkmate to the enemy king. }
+1. Qe8#
+{ The king is trapped by its own pieces. Award 1 point. [%csl Ge8][%cal Wf7e8] }
+1-0
+
+
+
+[Event "Assorted Checkmates in One - Exercise 28"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.48"]
+[White "Black"]
+[Black "White"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "3k4/6r1/p2p1R2/3Pp3/PPK1P2R/4r3/8/8 b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Checkmate in One"]
+
+{ Test Exercise 4-28 (Book Ex. 80): Black to move. Find the single move that delivers checkmate to the enemy king. }
+1... Rc7#
+{ The rook attacks the king on the c-file, while Black’s rook and pawns take away the flight squares. Award 1 point. [%csl Gc7][%cal Wg7c7] }
+0-1
+
+
+
+[Event "Assorted Checkmates in One - Exercise 29"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.49"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "r2q1rk1/pb1n1p1p/1p2p1p1/3p4/6N1/1P2P2P/PQP1NPP1/R3K2R w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Checkmate in One"]
+
+{ Test Exercise 4-29 (Book Ex. 81): White to move. Find the single move that delivers checkmate to the enemy king. }
+1. Nh6#
+{ The knight attacks the king while the queen attacks the diagonal. Award 1 point. [%csl Gh6][%cal Wg4h6] }
+1-0
+
+
+
+[Event "Assorted Checkmates in One - Exercise 30"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.50"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "7r/3R4/1R6/4kp2/2P2p2/5P2/7p/7K w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Checkmate in One"]
+
+{ Test Exercise 4-30 (Book Ex. 82): White to move. The pawn on c4 is an important helper! }
+1. Rd5#
+{ The rook delivers checkmate along the rank supported by the pawn on c4. Award 1 point. [%csl Gd5][%cal Wd7d5] }
+1-0
+
+
+
+[Event "Assorted Checkmates in One - Exercise 31"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.51"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "k7/3R4/2N5/8/8/8/2K5/8 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Checkmate in One"]
+
+{ Test Exercise 4-31 (Book Ex. 83): White to move. The king cannot move, but is not in check. The knight is a great helper here – finish the game! }
+1. Ra7#
+{ This pattern is known as the ‘Arabian Checkmate’ and will be discussed in further detail later in the book. Award 1 point. [%csl Ga7][%cal Wd7a7] }
+1-0
+
+
+
+[Event "Assorted Checkmates in One - Exercise 32"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.52"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "6k1/5p2/5B1R/8/8/8/2K5/8 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Checkmate in One"]
+
+{ Test Exercise 4-32 (Book Ex. 84): White to move. The bishop and rook are surrounding the king. The bishop is the helper. Find the checkmate! }
+1. Rh8#
+{ The rook delivers checkmate along the back rank supported by the bishop. Award 1 point. [%csl Gh8][%cal Wh6h8] }
+1-0
+
+
+
+[Event "Assorted Checkmates in One - Exercise 33"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.53"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "2Q5/4p1p1/5k2/8/5K2/8/8/8 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Checkmate in One"]
+
+{ Test Exercise 4-33 (Book Ex. 85): White to move. Black’s own pawns are blocking the escapes backward diagonally. Use the king as a helper! }
+1. Qf5#
+{ The king protects the queen while Black’s own pawns prevent its escape. Award 1 point. [%csl Gf5][%cal Wc8f5] }
+1-0
+
+
+
+[Event "Assorted Checkmates in One - Exercise 34"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.54"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "2k1r3/3p4/1Q1P4/8/5K2/8/8/8 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Checkmate in One"]
+
+{ Test Exercise 4-34 (Book Ex. 86): White to move. Find the single move that delivers checkmate to the enemy king. }
+1. Qc7#
+{ The queen delivers checkmate supported by the bishop. Award 1 point. [%csl Gc7][%cal Wb6c7] }
+1-0
+
+
+
+[Event "Assorted Checkmates in One - Exercise 35"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.55"]
+[White "Black"]
+[Black "White"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "r3k1nr/pp3p2/2pp1q2/2b1n2B/2P1P3/2NP2PP/PP3P2/R1BQK2R b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Checkmate in One"]
+
+{ Test Exercise 4-35 (Book Ex. 87): Black to move. Find the single move that delivers checkmate to the enemy king. }
+1... Qxf2#
+{ The bishop helps the queen and the king has no escape. Award 1 point. [%csl Gf2][%cal Wf6f2] }
+0-1
+
+
+
+[Event "Assorted Checkmates in One - Exercise 36"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.56"]
+[White "Black"]
+[Black "White"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "r3k2r/pp1b1p1p/2pQ4/4p3/B2NP3/5pPq/PPP4P/R4R1K b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Checkmate in One"]
+
+{ Test Exercise 4-36 (Book Ex. 88): Black to move. Find the single move that delivers checkmate to the enemy king. }
+1... Qg2# { The pawn helps the queen. Award 1 point. [%csl Gg2][%cal Wh3g2] }
+0-1
+
+
+
+[Event "Assorted Checkmates in One - Exercise 37"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.57"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "r4rk1/pp3ppp/2p1pn1B/4q3/6Q1/8/5PPP/4RK1R w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Checkmate in One"]
+
+{ Test Exercise 4-37 (Book Ex. 89): White to move. Find the single move that delivers checkmate to the enemy king. }
+1. Qxg7# { The bishop helps the queen. Award 1 point. [%csl Gg7][%cal Wg4g7] }
+1-0
+
+
+
+[Event "Assorted Checkmates in One - Exercise 38"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.58"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "r4knr/2p2ppp/p2b4/1q4N1/2Q1P3/3p4/PP1BbPPP/RN2R1K1 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Checkmate in One"]
+
+{ Test Exercise 4-38 (Book Ex. 90): White to move. Find the single move that delivers checkmate to the enemy king. }
+1. Qxf7# { The knight helps the queen. Award 1 point. [%csl Gf7][%cal Wc4f7] }
+1-0
+
+
+
+[Event "Assorted Checkmates in One - Exercise 39"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.59"]
+[White "Black"]
+[Black "White"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "8/6pk/1p3rrp/4p3/3bR3/1P1Q4/P6P/7K b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Checkmate in One"]
+
+{ Test Exercise 4-39 (Book Ex. 91): Black to move. Find the single move that delivers checkmate to the enemy king. }
+1... Rg1# { The bishop helps the rook. Award 1 point. [%csl Gg1][%cal Wg6g1] }
+0-1
+
+
+
+[Event "Assorted Checkmates in One - Exercise 40"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.60"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "r1b2rk1/2p4p/4p1pP/1q1p1p2/1p1Q4/2P1P3/P4PP1/R3K2R w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Checkmate in One"]
+
+{ Test Exercise 4-40 (Book Ex. 92): White to move. Find the single move that delivers checkmate to the enemy king. }
+1. Qg7# { The pawn helps the queen. Award 1 point. [%csl Gg7][%cal Wd4g7] } 1-0
+
+
+
+[Event "Assorted Checkmates in One - Exercise 41"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.61"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "rnbqk2r/ppp2ppp/3b1n2/3QN3/8/6P1/PPP1PPBP/RNB1K2R w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Checkmate in One"]
+
+{ Test Exercise 4-41 (Book Ex. 93): White to move. Find the single move that delivers checkmate to the enemy king. }
+1. Qxf7# { The knight helps the queen. Award 1 point. [%csl Gf7][%cal Wd5f7] }
+1-0
+
+
+
+[Event "Assorted Checkmates in One - Exercise 42"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.62"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "r1bq1rk1/pp2b1pp/4p3/2pp1pN1/6n1/1B1P3Q/PPP2PPP/RN2K2R w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Checkmate in One"]
+
+{ Test Exercise 4-42 (Book Ex. 94): White to move. Find the single move that delivers checkmate to the enemy king. }
+1. Qxh7# { The knight helps the queen. Award 1 point. [%csl Gh7][%cal Wh3h7] }
+1-0
+
+
+
+[Event "Assorted Checkmates in One - Exercise 43"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.63"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "2b2r2/2q1bp1k/2rp1n1p/p3pN2/Pp2P3/1P4Q1/NP3PPP/R3R1K1 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Checkmate in One"]
+
+{ Test Exercise 4-43 (Book Ex. 95): White to move. Find the single move that delivers checkmate to the enemy king. }
+1. Qg7# { The knight helps the queen. Award 1 point. [%csl Gg7][%cal Wg3g7] }
+1-0
+
+
+
+[Event "Assorted Checkmates in One - Exercise 44"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.64"]
+[White "Black"]
+[Black "White"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "r3k2r/p4ppp/1p2p3/2P5/6n1/8/PPPN1P1q/RNBQRK2 b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Checkmate in One"]
+
+{ Test Exercise 4-44 (Book Ex. 96): Black to move. Find the single move that delivers checkmate to the enemy king. }
+1... Qxf2#
+{ The knight helps the queen. Award 1 point. [%csl Gf2][%cal Wh2f2] } 0-1
+
+
+
+[Event "Assorted Checkmates in One - Exercise 45"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.65"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "r1bq1k1r/ppp3pp/2n5/4p1N1/8/1QP5/PP3PPP/RN2K2R w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Checkmate in One"]
+
+{ Test Exercise 4-45 (Book Ex. 97): White to move. Find the single move that delivers checkmate to the enemy king. }
+1. Qf7# { The knight helps the queen. Award 1 point. [%csl Gf7][%cal Wb3f7] }
+1-0
+
+
+
+[Event "Assorted Checkmates in One - Exercise 46"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.66"]
+[White "Black"]
+[Black "White"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "1r4k1/4n1pp/5p2/2Ppq2P/4P1Q1/P4P2/3B2P1/2KR4 b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Checkmate in One"]
+
+{ Test Exercise 4-46 (Book Ex. 98): Black to move. Find the single move that delivers checkmate to the enemy king. }
+1... Qb2# { The rook helps the queen. Award 1 point. [%csl Gb2][%cal We5b2] }
+0-1
+
+
+
+[Event "Assorted Checkmates in One - Exercise 47"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.67"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "5k2/8/8/3Q4/2B5/8/8/4K3 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Checkmate in One"]
+
+{ Test Exercise 4-47 (Book Ex. 99): White to move. The queen and bishop are lined up in a battery. Find the checkmate. }
+1. Qf7# { The bishop helps the queen. Award 1 point. [%csl Gf7][%cal Wd5f7] }
+1-0
+
+
+
+[Event "Assorted Checkmates in One - Exercise 48"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.68"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "2rkn3/3p4/8/3Q4/8/8/3R4/4K3 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Checkmate in One"]
+
+{ Test Exercise 4-48 (Book Ex. 100): White to move. Find the single move that delivers checkmate to the enemy king. }
+1. Qxd7# { The rook helps the queen. Award 1 point. [%csl Gd7][%cal Wd5d7] }
+1-0
+
+
+
+[Event "Assorted Checkmates in One - Exercise 49"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.69"]
+[White "Black"]
+[Black "White"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "5k2/1bp3bp/2qp4/1p3p2/1P1P4/2P3PB/5P1P/5QK1 b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Checkmate in One"]
+
+{ Test Exercise 4-49 (Book Ex. 101): Black to move. Find the single move that delivers checkmate to the enemy king. }
+1... Qh1#
+{ Battery Checkmat The bishop helps the queen. 3-?, Checkmate in 1: Assorted: Battery Check 2021.The Award 1 point. [%csl Gh1][%cal Wc6h1] }
+0-1
+
+
+
+[Event "Assorted Checkmates in One - Exercise 50"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.70"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "r1b3rk/ppp3b1/7p/3PP3/2P2p1p/3Q4/Pq2n1RP/1B1K4 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Checkmate in One"]
+
+{ Test Exercise 4-50 (Book Ex. 102): White to move. Find the single move that delivers checkmate to the enemy king. }
+1. Qh7# { The bishop helps the queen. Award 1 point. [%csl Gh7][%cal Wd3h7] }
+1-0
+
+
+
+[Event "Assorted Checkmates in One - Exercise 51"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.71"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "r2qk2r/pp1nbppp/2p1p3/8/3Pn3/3BBQ1P/PPP3P1/R4RK1 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Checkmate in One"]
+
+{ Test Exercise 4-51 (Book Ex. 103): White to move. Find the single move that delivers checkmate to the enemy king. }
+1. Qxf7# { The rook helps the queen. Award 1 point. [%csl Gf7][%cal Wf3f7] }
+1-0
+
+
+
+[Event "Assorted Checkmates in One - Exercise 52"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.72"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "r3kb1r/1ppq1pp1/2n4p/p2Qp3/2B5/2N2PnP/PPP2P2/2KRR3 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Checkmate in One"]
+
+{ Test Exercise 4-52 (Book Ex. 104): White to move. Find the single move that delivers checkmate to the enemy king. }
+1. Qxd7# { The rook helps the queen. Award 1 point. [%csl Gd7][%cal Wd5d7] }
+1-0
+
+
+
+[Event "Assorted Checkmates in One - Exercise 53"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.73"]
+[White "Black"]
+[Black "White"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "r3k1nr/bp4pp/pqn1N3/3pp3/8/1P1B3P/PBPP1P2/R2QK2R b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Checkmate in One"]
+
+{ Test Exercise 4-53 (Book Ex. 105): Black to move. Find the single move that delivers checkmate to the enemy king. }
+1... Qxf2#
+{ The bishop helps the queen. Award 1 point. [%csl Gf2][%cal Wb6f2] } 0-1
+
+
+
+[Event "Assorted Checkmates in One - Exercise 54"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.74"]
+[White "Black"]
+[Black "White"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "2kr2r1/ppp2p2/3pb3/2P3qp/1P6/P2BB2P/3P1PP1/R2QR1K1 b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Checkmate in One"]
+
+{ Test Exercise 4-54 (Book Ex. 106): Black to move. Find the single move that delivers checkmate to the enemy king. }
+1... Qxg2# { The rook helps the queen. Award 1 point. [%csl Gg2][%cal Wg5g2] }
+0-1
+
+
+
+[Event "Assorted Checkmates in One - Exercise 55"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.75"]
+[White "Black"]
+[Black "White"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "2kr3r/1pp2pp1/p1b1p2p/n1PqP3/1RpP4/2P1B3/P2NQPPP/1R4K1 b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Checkmate in One"]
+
+{ Test Exercise 4-55 (Book Ex. 107): Black to move. Find the single move that delivers checkmate to the enemy king. }
+1... Qxg2#
+{ The bishop helps the queen. Award 1 point. [%csl Gg2][%cal Wd5g2] } 0-1
+
+
+
+[Event "Assorted Checkmates in One - Exercise 56"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.76"]
+[White "Black"]
+[Black "White"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "2kr1q2/3R3p/p2p4/1p1p1r2/1P1P2Q1/P1P5/4R1PP/1N4K1 b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Checkmate in One"]
+
+{ Test Exercise 4-56 (Book Ex. 108): Black to move. Find the single move that delivers checkmate to the enemy king. }
+1... Rf1# { The queen helps the rook. Award 1 point. [%csl Gf1][%cal Wf5f1] }
+0-1
+
+
+
+[Event "Assorted Checkmates in One - Exercise 57"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.77"]
+[White "Black"]
+[Black "White"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "2b1k2r/1pb2pBp/3q4/1p6/4p3/2N1Q3/PP3PPP/R4RK1 b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Checkmate in One"]
+
+{ Test Exercise 4-57 (Book Ex. 109): Black to move. Find the single move that delivers checkmate to the enemy king. }
+1... Qxh2#
+{ The bishop helps the queen. Award 1 point. [%csl Gh2][%cal Wd6h2] } 0-1
+
+
+
+[Event "Assorted Checkmates in One - Exercise 58"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.78"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "6k1/2R2pp1/pr5p/8/4B3/8/5PPP/4b1K1 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Checkmate in One"]
+
+{ Test Exercise 4-58 (Book Ex. 110): White to move. Notice that the bishop on e4 is controlling the h7 escape square. }
+1. Rc8#
+{ The rook delivers back rank checkmate while the bishop on e4 seals the h7 flight square. Award 1 point. [%csl Gc8][%cal Wc7c8] }
+1-0
+
+
+
+[Event "Assorted Checkmates in One - Exercise 59"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.79"]
+[White "Black"]
+[Black "White"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "7k/2RqbQpp/p7/np6/5B2/8/PP3PPP/6K1 b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Checkmate in One"]
+
+{ Test Exercise 4-59 (Book Ex. 111): Black to move. Find the single move that delivers checkmate to the enemy king. }
+1... Qd1#
+{ The queen invades along the back rank to deliver checkmate. Award 1 point. [%csl Gd1][%cal Wd7d1] }
+0-1
+
+
+
+[Event "Assorted Checkmates in One - Exercise 60"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.80"]
+[White "Black"]
+[Black "White"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "1r4k1/5ppp/3Q4/5b2/4p3/Bq6/3P1PPP/3R2K1 b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Checkmate in One"]
+
+{ Test Exercise 4-60 (Book Ex. 112): Black to move. Find the single move that delivers checkmate to the enemy king. }
+1... Qxd1#
+{ Black found an unprotected piece and also a back rank checkmate! Award 1 point. [%csl Gd1][%cal Wb3d1] }
+0-1
+
+
+
+[Event "Assorted Checkmates in One - Exercise 61"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.81"]
+[White "Black"]
+[Black "White"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "k1r5/p6R/1b2p3/1P3pp1/5P2/8/P5PP/7K b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Checkmate in One"]
+
+{ Test Exercise 4-61 (Book Ex. 113): Black to move. Find the single move that delivers checkmate to the enemy king. }
+1... Rc1#
+{ Black attacks the 1st rank and White’s pawn prevents the escape. Award 1 point. [%csl Gc1][%cal Wc8c1] }
+0-1
+
+
+
+[Event "Assorted Checkmates in One - Exercise 62"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "4.82"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "6k1/5ppp/1p6/2p5/3p4/1P3P1P/1Prr1P2/R4RK1 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Checkmate in One"]
+
+{ Test Exercise 4-62 (Book Ex. 114): White to move. Find the single move that delivers checkmate to the enemy king. }
+1. Ra8#
+{ White attacks the 8th rank and Black’s own pawns prevent escape. Award 1 point. [%csl Ga8][%cal Wa1a8] }
+1-0
+
+
+
