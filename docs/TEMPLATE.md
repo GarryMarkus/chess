@@ -8,7 +8,7 @@ This document provides the standard templates and structural specifications for 
 
 All LaTeX documents follow this base structure:
 1. **Preamble**: Uses `a4paper`, `12pt`, `fontspec`, and `geometry` (margin=2.0cm). Strips footers using `\pagestyle{plain}`. Includes `\usepackage{chess_macros}`.
-2. **Cover Page**: Minimalist, containing `{{TOPIC}}` and "Garry Markus" as the author (zero external book branding or external author credits).
+2. **Cover Page**: Minimalist, containing `{{TOPIC}}` (and for `game_collection` courses via `templates/game_booklet.tex`, the game matchup and opening/event metadata) and `"Garry Markus"` as the author — with zero external book branding, zero source author credits, and zero `"Curriculum Edition by ..."` labels.
 3. **Table of Contents**: Linked.
 4. **Content Sections (Booklet Only)**: Alternating text and floating diagram blocks.
 5. **Exercises Section**: Grid layout of puzzles utilizing the `\exblock` macro.

@@ -66,7 +66,9 @@ Creating or updating a module follows this strict six-phase workflow (Steps A th
    - Ensure `fill_ratio >= 0.58` on all theory pages, zero overfull boxes, zero orphaned pages, and no vertical gaps exceeding 45pt under `\flushbottom`.
    - Adhere strictly to the Chapter 01 benchmark: 2 diagrams per page (`\theorydiagramscale = 0.86\linewidth`) or 3 diagrams per page (`\theorythreedscale = 0.70\linewidth`); exactly 6 exercises per page across 2 full pages (`\diagramscale = 0.82\linewidth`) in 3x2 grids with `\vspace{0.35cm}`; and a balanced 2-page solutions budget with `multicols{2}` (`\columnsep = 1.2cm`), `\solutioncard`, and publication-grade `booktabs` scoring table (`\arraystretch=1.55`).
    - Maintain 100% textbook source fidelity: purge all synthetic filler, external padding, and third-party Lichess puzzles.
-   - **Cover Page Standard**: The cover page contains exclusively the booklet/course title followed directly by GarryMarkus ({\Huge \textbf{Title}\par}\vspace{1.5cm}{\Large GarryMarkus\par}). Extraneous series lines, subtitles, or metadata must be omitted.
+   - **Cover Page Standard**: Keep the cover page clean, containing exclusively the module title (and game details where applicable) followed directly by `"Garry Markus"`, with zero book titles, original source author names, series subtitles, or edition labels:
+     * For Fundamentals / Workbook courses (`booklet.tex`, `puzzle_set.tex`): `{\Huge \textbf{Chapter XX: Title}\par}\vspace{1.5cm}{\Large Garry Markus\par}`.
+     * For Game Collection courses (`chernev_logical_chess` via `templates/game_booklet.tex`): include strictly the Chapter/Game number (`Chapter XX: Game Y`), player matchup (`White vs. Black`), opening/event metadata (`Opening (ECO) --- City Year`), and `{\Large Garry Markus\par}`. Zero mentions of the source book title (*Logical Chess: Move By Move*) or source author (*Irving Chernev*) anywhere on the cover page, overview, footers, or PGN tags across all games (Games 1–33).
    - **Prohibition of Horizontal Dividers**: Horizontal rules (\rule, \hrule) between content blocks or exercises are strictly prohibited. Visual separation must be achieved entirely through elastic whitespace (\vspace{0.45cm plus 0.1cm minus 0.05cm}\par).
    - **Sideline Indentation**: All side lines, variations, and alternative lines must be set off with hanging indentation using \sideline{...} (\leftskip=1.2em\hangindent=1.0em\hangafter=1\small [\,...\,]) to guarantee immediate visual clarity and prevent run-in clutter with the main line.
    - **Content Heading Deduplication**: Consecutive diagrams or exercises sharing the identical instructional topic/theme under the same section must omit repeated duplicate headings. Generic category titles matching the section name must never be displayed as redundant diagram headers.
@@ -196,7 +198,7 @@ Every module PGN file must strictly satisfy the following 7 core standards. A co
   - Must compile with exit code 0. Must pass `tools/check_layout.py`. If `Overfull \hbox` occurs, reduce `\linewidth` dynamically.
   - Theory pages must satisfy `fill_ratio >= 0.58` with no vertical gap stretching under `\flushbottom`.
 - **Gate 6 (Authorship, Neutrality & Clean Text Gate)**:
-  - "Garry Markus" must be the author on the cover page; zero external book titles or external author names (e.g., Cyrus Lakdawala, Artur Yusupov) in titles, headers, or footers.
+  - "Garry Markus" must be the author on the cover page; zero external book titles or external author names (e.g., Irving Chernev, Cyrus Lakdawala, Artur Yusupov, Peter Giannatos) in cover pages, titles, headers, footers, or prose.
   - Zero first-person author pronouns (`"I"`, `"my"`, `"we"`, `"our"`) in instructional commentary or Q&A dialogues.
   - All PGN `[Annotator]` tags are strictly set to `"Chess Analysis"`.
   - If the author was a player in an illustrative game, their name is replaced with `"White"` or `"Black"` in PGN headers.

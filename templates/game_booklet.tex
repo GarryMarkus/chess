@@ -1,0 +1,64 @@
+\documentclass[11pt,twoside]{article}
+\usepackage[a4paper, margin=1.8cm]{geometry}
+\usepackage{fontspec}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+\usepackage{tocloft}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{tcolorbox}
+\usepackage{chess_macros}
+
+\raggedright
+\pagestyle{plain}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\renewcommand{\diagramscale}{0.82\linewidth}
+\setlength{\columnsep}{0.9cm}
+
+% Dotted leaders and depth for Table of Contents
+\setcounter{tocdepth}{2}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftsubsecleader}{\cftdotfill{\cftdotsep}}
+\setlength{\cftbeforesecskip}{8pt plus 2pt minus 1pt}
+\setlength{\cftbeforesubsecskip}{4pt plus 1pt minus 1pt}
+
+\begin{document}
+
+\begin{titlepage}
+    \centering
+    \vspace*{7.2cm}
+    {\Huge \textbf{{{CHAPTER_TITLE}}}\par}
+    \vspace{0.7cm}
+    {\LARGE \textbf{{{GAME_MATCHUP}}}\par}
+    \vspace{0.4cm}
+    {\large {{GAME_METADATA}}\par}
+    \vspace{1.5cm}
+    {\Large Garry Markus\par}
+    \vfill
+\end{titlepage}
+
+\clearpage
+\pagenumbering{roman}
+\tableofcontents
+
+\vspace{0.8cm}
+\section*{Chapter Overview \& Pedagogical Themes}
+\addcontentsline{toc}{section}{Chapter Overview \& Pedagogical Themes}
+
+{{CHAPTER_OVERVIEW}}
+
+\clearpage
+\pagenumbering{arabic}
+\setcounter{page}{1}
+
+{{GAME_SECTIONS}}
+
+\vfill
+\begin{center}
+\small\textit{End of {{CHAPTER_TITLE}} --- {{GAME_SHORT_DETAILS}}}
+\end{center}
+
+\end{document}
