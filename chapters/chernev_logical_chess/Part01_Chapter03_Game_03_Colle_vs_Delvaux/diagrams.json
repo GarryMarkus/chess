@@ -1,0 +1,116 @@
+{
+  "ch03_d001": {
+    "fen": "rnbqkb1r/ppp2ppp/4pn2/3p4/3P4/4PN2/PPP2PPP/RNBQKB1R w KQkq - 0 4",
+    "to_move": "White",
+    "title": "Game 3: Colle – Delvaux (after 3...e6)",
+    "source": "Part 01 (The Kingside Attack), Game 03 (Gand-Terneuzen 1929)",
+    "lines": [
+      [
+        "Bd3",
+        "c5"
+      ]
+    ]
+  },
+  "ch03_d002": {
+    "fen": "r1bqkb1r/pp3ppp/2n1pn2/2pp4/3P4/2PBPN2/PP1N1PPP/R1BQK2R b KQkq - 2 6",
+    "to_move": "Black",
+    "title": "Game 3: Colle – Delvaux (after 6.Nbd2)",
+    "source": "Part 01 (The Kingside Attack), Game 03 (Gand-Terneuzen 1929)",
+    "lines": [
+      [
+        "Be7"
+      ]
+    ]
+  },
+  "ch03_d003": {
+    "fen": "r1bqk2r/p3bppp/2n1pn2/1p1p4/2pP4/2P1PN2/PPBN1PPP/R1BQ1RK1 w kq - 0 9",
+    "to_move": "White",
+    "title": "Game 3: Colle – Delvaux (after 8...b5)",
+    "source": "Part 01 (The Kingside Attack), Game 03 (Gand-Terneuzen 1929)",
+    "lines": [
+      [
+        "e4",
+        "dxe4",
+        "Nxe4"
+      ]
+    ]
+  },
+  "ch03_d004": {
+    "fen": "r1bqk2r/p3bppp/2n1pn2/1p6/2pPN3/2P2N2/PPB2PPP/R1BQ1RK1 b kq - 0 10",
+    "to_move": "Black",
+    "title": "Game 3: Colle – Delvaux (after 10.Nxe4)",
+    "source": "Part 01 (The Kingside Attack), Game 03 (Gand-Terneuzen 1929)",
+    "lines": [
+      [
+        "O-O"
+      ],
+      [
+        "Qc7"
+      ]
+    ]
+  },
+  "ch03_d005": {
+    "fen": "r2q1rk1/pb3p2/2n1pbpp/1p4N1/2pPQ3/2P5/PPB2PPP/R1B2RK1 w - - 0 15",
+    "to_move": "White",
+    "title": "Game 3: Colle – Delvaux (after 14...g6)",
+    "source": "Part 01 (The Kingside Attack), Game 03 (Gand-Terneuzen 1929)",
+    "lines": [
+      [
+        "Nxe6",
+        "fxe6",
+        "Qxg6+"
+      ],
+      [
+        "Nxf7",
+        "Rxf7",
+        "Qxg6+",
+        "Rg7",
+        "Qxh6",
+        "Nxd4"
+      ],
+      [
+        "Nxf7",
+        "Kxf7",
+        "Qxg6+"
+      ]
+    ]
+  },
+  "ch03_d006": {
+    "fen": "r2q1rk1/pb6/2n1pbQp/1p6/2pP4/2P5/PPB2PPP/R1B2RK1 b - - 0 16",
+    "to_move": "Black",
+    "title": "Game 3: Colle – Delvaux (after 16.Qxg6+)",
+    "source": "Part 01 (The Kingside Attack), Game 03 (Gand-Terneuzen 1929)",
+    "lines": [
+      [
+        "Bg7"
+      ],
+      [
+        "Kh8"
+      ]
+    ]
+  },
+  "ch03_d007": {
+    "fen": "r2q1r2/pb4bQ/2n1pk1p/1p5B/2pP4/2P5/PP3PPP/R1B2RK1 b - - 6 19",
+    "to_move": "Black",
+    "title": "Game 3: Colle – Delvaux (after 19.Bh5)",
+    "source": "Part 01 (The Kingside Attack), Game 03 (Gand-Terneuzen 1929)",
+    "lines": [
+      [
+        "Ne7",
+        "Bxh6",
+        "Rg8",
+        "h4",
+        "Bxh6",
+        "Qf7#"
+      ],
+      [
+        "Ne7",
+        "Bxh6",
+        "Bxh6",
+        "Qxh6+",
+        "Kf5",
+        "Rae1"
+      ]
+    ]
+  }
+}
