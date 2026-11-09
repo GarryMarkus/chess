@@ -5,11 +5,12 @@ Defines shared workspace paths, PGN synchronization, AST linting, and LaTeX comp
 
 import os
 import sys
+import re
 import glob
 import json
 import io
 import subprocess
-from typing import List, Dict, Optional, Any, Tuple
+from typing import List, Dict, Optional, Any, Tuple, Union
 import chess.pgn
 
 # Add repo root and docs to path for imports
@@ -29,11 +30,18 @@ class BaseBuilder:
     Subclasses implement archetype-specific game partitioning and data extraction.
     """
 
-    def __init__(self, course_id: str, chapter_num: int, repo_root: Optional[str] = None, grayscale: bool = False):
+    def __init__(
+        self,
+        course_id: str,
+        chapter_num: Union[int, str],
+        repo_root: Optional[str] = None,
+        grayscale: bool = False,
+        part_num: Optional[int] = None,
+    ):
         self.repo_root = repo_root or REPO_ROOT
         self.course_id = course_id
-        self.chapter_num = int(chapter_num)
         self.grayscale = grayscale
+        self.part_num, self.chapter_num, self._explicit_dir_prefix = self._parse_chapter_spec(chapter_num, part_num)
 
         # Load courses catalog
         courses_file = os.path.join(self.repo_root, "courses.json")
@@ -49,14 +57,40 @@ class BaseBuilder:
         self.course_config = catalog[self.course_id]
         self.course_type = self.course_config.get("type", "fundamentals")
 
-        # Resolve chapter directory
+        # Resolve chapter directory (supports both legacy ChapterXX_* and hierarchical PartXX_ChapterYY_*)
         chapters_base = os.path.join(self.repo_root, self.course_config.get("chapters_dir", f"chapters/{self.course_id}"))
-        prefix = f"Chapter{self.chapter_num:02d}_"
-        matches = [d for d in os.listdir(chapters_base) if d.startswith(prefix) and os.path.isdir(os.path.join(chapters_base, d))]
+        all_dirs = [d for d in sorted(os.listdir(chapters_base)) if os.path.isdir(os.path.join(chapters_base, d))] if os.path.exists(chapters_base) else []
+
+        matches: List[str] = []
+        if self._explicit_dir_prefix:
+            matches = [d for d in all_dirs if d == self._explicit_dir_prefix or d.startswith(self._explicit_dir_prefix + "_")]
+        if not matches and self.part_num is not None:
+            part_prefix = f"Part{self.part_num:02d}_Chapter{self.chapter_num:02d}_"
+            matches = [d for d in all_dirs if d.startswith(part_prefix)]
+        elif not matches:
+            legacy_prefix = f"Chapter{self.chapter_num:02d}_"
+            matches = [d for d in all_dirs if d.startswith(legacy_prefix)]
+            if not matches:
+                hier_pat = re.compile(rf"^Part(\d+)_Chapter{self.chapter_num:02d}_")
+                matches = [d for d in all_dirs if hier_pat.match(d)]
+
+        if len(matches) > 1 and self.part_num is None:
+            raise ValueError(
+                f"Ambiguous chapter {self.chapter_num:02d} in {chapters_base}: matched {matches}. Specify --part <N>."
+            )
         if not matches:
-            raise FileNotFoundError(f"No chapter folder matching '{prefix}*' in {chapters_base}")
+            target_desc = (
+                f"Part{self.part_num:02d}_Chapter{self.chapter_num:02d}_*"
+                if self.part_num is not None
+                else f"Chapter{self.chapter_num:02d}_* or Part*_Chapter{self.chapter_num:02d}_*"
+            )
+            raise FileNotFoundError(f"No chapter folder matching '{target_desc}' in {chapters_base}")
 
         self.chapter_dir_name = matches[0]
+        part_match = re.match(r"^Part(\d+)_Chapter(\d+)_", self.chapter_dir_name)
+        if part_match:
+            self.part_num = int(part_match.group(1))
+            self.chapter_num = int(part_match.group(2))
         self.chapter_dir = os.path.join(chapters_base, self.chapter_dir_name)
         self.chapter_id = self.chapter_dir_name
 
@@ -82,6 +116,51 @@ class BaseBuilder:
         self.db_course_dir = db_base
         self.db_chapter_pgn = os.path.join(self.db_course_dir, f"{self.chapter_dir_name}.pgn")
         self.db_modules_dir = os.path.join(self.db_course_dir, "modules")
+
+    @staticmethod
+    def _parse_chapter_spec(chapter_spec: Union[int, str], part_num: Optional[int]) -> Tuple[Optional[int], int, Optional[str]]:
+        """Parse integer chapter or hierarchical spec ('Part01_Chapter00', '1.00', etc.)."""
+        if isinstance(chapter_spec, int):
+            return (int(part_num) if part_num is not None else None), chapter_spec, None
+        s = str(chapter_spec).strip()
+        m_full = re.match(r"^Part(\d+)_Chapter(\d+)(?:_.*)?$", s)
+        if m_full:
+            p = int(part_num) if part_num is not None else int(m_full.group(1))
+            return p, int(m_full.group(2)), s
+        m_dot = re.match(r"^(\d+)\.(\d+)$", s)
+        if m_dot:
+            p = int(part_num) if part_num is not None else int(m_dot.group(1))
+            return p, int(m_dot.group(2)), None
+        m_ch = re.match(r"^Chapter(\d+)(?:_.*)?$", s)
+        if m_ch:
+            return (int(part_num) if part_num is not None else None), int(m_ch.group(1)), s
+        return (int(part_num) if part_num is not None else None), int(s), None
+
+    @property
+    def module_prefix(self) -> str:
+        """Sortable canonical prefix (e.g. 'Part01_Chapter00' or 'Chapter01')."""
+        if self.part_num is not None:
+            return f"Part{self.part_num:02d}_Chapter{self.chapter_num:02d}"
+        return f"Chapter{self.chapter_num:02d}"
+
+    @property
+    def chapter_label(self) -> str:
+        """Human-readable label (e.g. 'Part 01 - Chapter 00' or 'Chapter 01')."""
+        if self.part_num is not None:
+            return f"Part {self.part_num:02d} - Chapter {self.chapter_num:02d}"
+        return f"Chapter {self.chapter_num:02d}"
+
+    def is_section_intro(self) -> bool:
+        """Return True if diagrams.json declares a conceptual section overview without games."""
+        if not os.path.exists(self.diagrams_json):
+            return False
+        try:
+            with open(self.diagrams_json, "r", encoding="utf-8") as f:
+                data = json.load(f)
+            meta = data.get("meta", {})
+            return isinstance(meta, dict) and meta.get("module_type") == "section_intro"
+        except Exception:
+            return False
 
     def standardize_diagrams(self, write_back: bool = True) -> Dict[str, DiagramEntry]:
         """Standardize diagrams.json schema and optionally overwrite in place."""
@@ -142,7 +221,7 @@ class BaseBuilder:
         for module_name, mod_games in partitioned.items():
             if not mod_games:
                 continue
-            filename = f"Chapter{self.chapter_num:02d}_{module_name}.pgn"
+            filename = f"{self.module_prefix}_{module_name}.pgn"
             mod_path = os.path.join(self.db_modules_dir, filename)
             try:
                 self.export_games(mod_games, mod_path)
@@ -263,11 +342,21 @@ class BaseBuilder:
         Build and synchronize PGN artifacts, followed by regression AST validation.
         """
         print(f"\n=======================================================")
-        print(f"BUILDING PGN: {self.course_id} - Chapter {self.chapter_num:02d}")
+        print(f"BUILDING PGN: {self.course_id} - {self.chapter_label}")
         print(f"=======================================================")
 
         # Normalize schema first
         self.standardize_diagrams(write_back=True)
+
+        # Handle conceptual section_intro modules (prose + illustrative diagram, 0 full games)
+        if self.is_section_intro() and not os.path.exists(self.db_chapter_pgn):
+            print("Module type: conceptual section overview (0 playable games).")
+            if hasattr(self, "verify_source_fidelity"):
+                ok, report = self.verify_source_fidelity([])
+                print(report)
+                if not ok:
+                    return False
+            return True
 
         games = self.load_games_from_pgn()
         print(f"Loaded {len(games)} games from source PGN.")
@@ -294,7 +383,7 @@ class BaseBuilder:
         Compile LaTeX booklet and run layout quality gates.
         """
         print(f"\n=======================================================")
-        print(f"BUILDING TEX: {self.course_id} - Chapter {self.chapter_num:02d}")
+        print(f"BUILDING TEX: {self.course_id} - {self.chapter_label}")
         print(f"=======================================================")
 
         compiled = self.compile_tex()

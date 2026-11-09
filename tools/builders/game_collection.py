@@ -2,9 +2,11 @@
 GameCollectionBuilder for annotated master game collection courses (chernev_logical_chess).
 Handles complete annotated games, modular game partitions, and standardized clean cover pages.
 
-Formatting & Anonymity Standard (Games 1-33):
-- Cover page must stay clean using templates/game_booklet.tex:
-  Chapter/Game title, player matchup, opening/event details, and "Garry Markus" only.
+Formatting & Anonymity Standard (Part01_Chapter00..Part03_Chapter33):
+- Cover page must stay clean using templates/game_booklet.tex or templates/section_intro_booklet.tex:
+  Part/Chapter/Game (or Topic) title, player matchup (or topic subtitle), metadata, and "Garry Markus" only.
+- Module folders & filenames use zero-padded sortable hierarchy:
+  PartXX_Chapter00_<Topic> (section essays) and PartXX_ChapterYY_Game_YY_<Matchup> (games).
 - Zero mentions of the source book title ("Logical Chess: Move By Move") or source author
   ("Irving Chernev" / "Chernev") in cover pages, prose, footers, or PGN headers/comments.
 - PGN [Annotator] header tag is strictly "Chess Analysis".
@@ -150,13 +152,15 @@ class GameCollectionBuilder(BaseBuilder):
     def partition_games(self, games: List[chess.pgn.Game]) -> Dict[str, List[chess.pgn.Game]]:
         """
         Partition games into balanced modules.
-        If a chapter contains a single game, creates Game_XX module.
+        If a chapter contains a single game, preserves descriptive Game_XX_<Matchup> suffix.
         If multiple games, partitions into chunks of up to 4 games.
         """
         n = len(games)
         parts: Dict[str, List[chess.pgn.Game]] = {}
         if n == 1:
-            parts[f"Game_{self.chapter_num:02d}"] = games
+            m = re.match(r"^(?:Part\d+_)?Chapter\d+_(.+)$", self.chapter_dir_name)
+            mod_key = m.group(1) if m else f"Game_{self.chapter_num:02d}"
+            parts[mod_key] = games
             return parts
 
         chunk_size = 4

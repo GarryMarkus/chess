@@ -149,8 +149,11 @@ def main():
 
         if target_course and target_course != course_name:
             continue
-        if target_chapter and not ch_name.startswith(f"Chapter{int(target_chapter):02d}_"):
-            continue
+        if target_chapter:
+            import re as _re
+            ch_token = f"Chapter{int(target_chapter):02d}_" if str(target_chapter).isdigit() else str(target_chapter)
+            if not (ch_name.startswith(ch_token) or _re.search(rf"_(?:{ch_token})", ch_name)):
+                continue
 
         n = render_chapter_diagrams(ch_dir, config, grayscale=args.grayscale)
         if n > 0:

@@ -4,9 +4,9 @@ To commission a new chess module or recreate an existing chapter, copy and paste
 
 ```text
 Follow ALGORITHM.md and TEMPLATE.md.
-Course / Book: [e.g., yusupov_fundamentals_1 | yusupov_boost_1 | lakdawala_london_system | lakdawala_1_d6 | <custom>]
-Output type: [booklet | puzzle_set | pgn_database | full_chapter]
-Chapter/topic: [e.g., Chapter 1: 1...d5 with an Early ...e6, or Chapter 3: Basic Opening Principles]
+Course / Book: [e.g., yusupov_fundamentals_1 | yusupov_boost_1 | lakdawala_london_system | lakdawala_1_d6 | giannatos_workbook | chernev_logical_chess | <custom>]
+Output type: [booklet | section_intro | puzzle_set | pgn_database | full_chapter]
+Chapter/topic: [e.g., Part 01 - Chapter 00: The Kingside Attack, or Part 01 - Chapter 01: Game 01, or Chapter 03: Basic Opening Principles]
 Content source: [e.g., resources/books/Play the London System (Cyrus Lakdawala).pdf]
 Puzzle source: [e.g., in-book exercises, or resources/database/lichess_db_puzzle.csv]
 Start position rule: [Move 1 for all games with full score in book/index | Diagram FEN for diagram-only positions and exercises]
@@ -16,17 +16,17 @@ Extra requirements: [e.g., include Move-by-Move Q&A, coach notes, verify against
 ```
 
 ## Checklist Before Generating / Recreating Chapters:
-1. **Course & Folder Target**: Confirm target course slug (`yusupov_fundamentals_1`, `yusupov_boost_1`, `lakdawala_london_system`, `lakdawala_1_d6`) defined in `courses.json`. Strictly maintain folder boundaries:
-   - `chapters/<course_id>/<chapter_dir>/`: Exclusively for LaTeX sources (`.tex`), compiled PDFs (`.pdf`), diagram descriptors (`diagrams.json`), and rendered boards (`build/diagrams/`). Under NO circumstances are `.pgn` files stored in `chapters/`.
-   - `My Courses PGN Database/<course_id>/`: Exclusively for tournament-grade PGN databases (`<Chapter>.pgn` and `modules/<Chapter>_<Module>.pgn`). Under NO circumstances are `.pdf` or non-PGN files stored in the PGN database.
+1. **Course & Folder Target**: Confirm target course slug (`yusupov_fundamentals_1`, `yusupov_boost_1`, `lakdawala_london_system`, `lakdawala_1_d6`, `giannatos_workbook`, `chernev_logical_chess`) defined in `courses.json`. Strictly maintain folder boundaries:
+   - `chapters/<course_id>/<chapter_dir>/`: Exclusively for LaTeX sources (`.tex`), compiled PDFs (`.pdf`), diagram descriptors (`diagrams.json`), and rendered boards (`build/diagrams/`). Under NO circumstances are `.pgn` files stored in `chapters/`. Multi-section books (`chernev_logical_chess`) MUST use sortable hierarchical folder names `PartXX_Chapter00_<Section_Topic>` for section essays and `PartXX_ChapterYY_Game_YY_<Matchup>` for individual games.
+   - `My Courses PGN Database/<course_id>/`: Exclusively for tournament-grade PGN databases (`<Module>.pgn` and `modules/<ModulePrefix>_<Submodule>.pgn`). Under NO circumstances are `.pdf` or non-PGN files stored in the PGN database.
 2. **Step A Source Inventory**: Build `coverage_checklist.md` listing every game, exercise, and theory box before writing any code.
 3. **Move 1 Starting Point (Rule B)**: Every demonstrated game starts from Move 1 if the opening moves exist anywhere in the source literature, footnotes, or back-of-the-book game index. FEN is used strictly for diagram-only positions and exercises, with `{ Position given as a starting diagram. }` in the root comment.
 4. **Move-Level Fidelity (Rule A)**: Verify that every move, candidate line, or refutation discussed in commentary is an interactive PGN move (`add_variation()`), not static text inside `{ ... }`. Plain prose references to squares or pieces are permitted, but naked move tokens are strictly forbidden. Never use regex to strip move numbers to evade linters.
 5. **Self-Contained Pedagogy (Rule C)**: The PGN contains all necessary theory and practice: intro before move 1, pedagogical explanations on key moves, takeaway at the end, and exercises with the task statement placed in the root comment before solution moves.
 6. **Visual Annotations (Rule D)**: Standardized arrows (`[%cal ...]`) and highlights (`[%csl ...]`) follow the Green (played/plan), Red (threat/weakness), Yellow (supporting/alternative), Blue (extra) color convention (1–4 per position).
-7. **Authorship & Persona Elimination (Rule E)**: Ensure "GarryMarkus" is prominently displayed on the cover page immediately beneath the booklet title, with no extraneous subtitles, series names, or metadata; zero external book titles, zero external author names in headers, tags, or comments; if the author was a player in an illustrative game, replace their name with `"White"` or `"Black"`; objective third-person analytical voice throughout.
+7. **Authorship & Persona Elimination (Rule E)**: Ensure `"Garry Markus"` is prominently displayed on the cover page beneath the module title (and game/section details where applicable), with no source book titles, source author names, or `"Curriculum Edition by ..."` subtitles in headers, tags, or comments; if the author was a player in an illustrative game, replace their name with `"White"` or `"Black"`; objective third-person analytical voice throughout.
 8. **Technical PGN Quality (Rule F & G)**: All moves legal SAN, properly nested variations, no `}` inside comments, clean UTF-8. One PGN per module, edited in place with matching module name.
-9. **Layout & Compilation (For Booklets)**: Run `python tools/build_chapter.py --course <course_id> --chapter <num> --all` to execute PGN AST validation, dual-pass XeLaTeX compilation, and layout verification via `tools/check_layout.py` (`fill_ratio >= 0.58` on theory pages). Exactly zero half-empty pages. Follow the mathematically budgeted page structure: 2 diagrams per theory page (scaled with `\theorydiagramscale`), 3 diagrams per theory page when needed (scaled with `\theorythreedscale`), 6 exercises per page across 2 full pages (scaled with `\diagramscale`), and a balanced 2-page solutions + scoring rubric section flush on the final two pages.
+9. **Layout & Compilation (For Booklets)**: Run `python tools/build_chapter.py --course <course_id> [--part <part_num>] --chapter <chapter_spec> --all` to execute PGN AST validation, dual-pass XeLaTeX compilation, and layout verification via `tools/check_layout.py` (`fill_ratio >= 0.58` on theory pages). Exactly zero half-empty pages. Follow the mathematically budgeted page structure: 2 diagrams per theory page (scaled with `\theorydiagramscale`), 3 diagrams per theory page when needed (scaled with `\theorythreedscale`), 6 exercises per page across 2 full pages (scaled with `\diagramscale`), and a balanced 2-page solutions + scoring rubric section flush on the final two pages.
 10. **Automated Validation**: Run `python docs/validate_pgn.py <path_to_pgn>` to verify zero linter errors before completion.
 11. **Source Fidelity & Zero Padding**: Maintain 100% exact fidelity to the source book structure, instructions, point values, and test rubrics. Purge all external padding, third-party Lichess puzzles, and AI-generated filler.
 12. **Granular Table of Contents & Clean Headings**: Do NOT include a redundant inline `Contents:` line beneath chapter headings. The Table of Contents page serves as the comprehensive architectural overview, detailing sections, subsections, and every illustrative game/diagram (Diagram X-X: Player matchup, year) with exact page numbers.
@@ -42,6 +42,7 @@ Extra requirements: [e.g., include Move-by-Move Q&A, coach notes, verify against
 ---
 
 ### Change Log
+- 2026-11-10: Updated multi-section sortable naming (PartXX_Chapter00 / PartXX_ChapterYY), --part CLI flag, and Garry Markus cover rule
 - 2026-11-07: Standardized cover page GarryMarkus format, banned horizontal dividers, enforced indented sidelines (\sideline), and eliminated repeated consecutive headings
 
 

@@ -27,11 +27,11 @@ RE_PGN_DIRECTIVE = re.compile(r'\[%(?:cal|csl)\s+[^\]]+\]')
 RE_FEN = re.compile(r'[rnbqkpRNBQKP1-8/]{15,}')
 
 # Forbidden Patterns
-FORBIDDEN_AUTHORS = re.compile(r'\b(Yusupov|Artur|Lakdawala|Cyrus)\b', re.IGNORECASE)
-FORBIDDEN_PUBLISHERS = re.compile(r'\b(Quality Chess|Everyman Chess)\b', re.IGNORECASE)
+FORBIDDEN_AUTHORS = re.compile(r'\b(Yusupov|Artur|Lakdawala|Cyrus|Chernev|Irving)\b', re.IGNORECASE)
+FORBIDDEN_PUBLISHERS = re.compile(r'\b(Quality Chess|Everyman Chess|Batsford Chess)\b', re.IGNORECASE)
 FORBIDDEN_PRONOUNS_STRICT = re.compile(r'\b(I|my|mine|myself)\b')
 FORBIDDEN_PRONOUNS_PLURAL = re.compile(r'\b(we|our|ours)\b', re.IGNORECASE)
-FORBIDDEN_BOOK_TITLES = re.compile(r'\b(Build up your Chess|Boost your Chess|Play the London System|1\s*d6\s*[-–—]\s*Move by Move)\b', re.IGNORECASE)
+FORBIDDEN_BOOK_TITLES = re.compile(r'\b(Build up your Chess|Boost your Chess|Play the London System|1\s*d6\s*[-–—]\s*Move by Move|Logical\s+Chess)\b', re.IGNORECASE)
 FORBIDDEN_BOOK_REFS = re.compile(r'\b(see diagram|in diagram|diagram \d+|on page \d+|page \d+|in chapter \d+|see exercise \d+)\b', re.IGNORECASE)
 
 # Real chess move patterns (excluding English words like 'Neglecting', 'Black')
@@ -191,10 +191,9 @@ def audit_tex_file(tex_path: str, chapter_dir: str) -> List[Dict[str, Any]]:
         tp_text = titlepage_match.group(1)
         if "Garry Markus" not in tp_text:
             issues.append({"type": "TEX_TITLEPAGE_AUTHOR_MISSING", "snippet": "Missing 'Garry Markus' on titlepage", "severity": "HIGH"})
-        if "Yusupov" in tp_text:
-            issues.append({"type": "TEX_TITLEPAGE_FORBIDDEN_AUTHOR", "snippet": "Yusupov on titlepage", "severity": "HIGH"})
-        if "Lakdawala" in tp_text:
-            issues.append({"type": "TEX_TITLEPAGE_FORBIDDEN_AUTHOR", "snippet": "Lakdawala on titlepage", "severity": "HIGH"})
+        for forbidden_tp in ("Yusupov", "Lakdawala", "Chernev", "Irving", "Giannatos", "Logical Chess"):
+            if forbidden_tp.lower() in tp_text.lower():
+                issues.append({"type": "TEX_TITLEPAGE_FORBIDDEN_AUTHOR", "snippet": f"{forbidden_tp} on titlepage", "severity": "HIGH"})
     else:
         issues.append({"type": "TEX_MISSING_TITLEPAGE", "snippet": "No titlepage environment found", "severity": "MEDIUM"})
 

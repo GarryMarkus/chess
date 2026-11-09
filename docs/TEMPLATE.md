@@ -8,7 +8,7 @@ This document provides the standard templates and structural specifications for 
 
 All LaTeX documents follow this base structure:
 1. **Preamble**: Uses `a4paper`, `12pt`, `fontspec`, and `geometry` (margin=2.0cm). Strips footers using `\pagestyle{plain}`. Includes `\usepackage{chess_macros}`.
-2. **Cover Page**: Minimalist, containing `{{TOPIC}}` (and for `game_collection` courses via `templates/game_booklet.tex`, the game matchup and opening/event metadata) and `"Garry Markus"` as the author — with zero external book branding, zero source author credits, and zero `"Curriculum Edition by ..."` labels.
+2. **Cover Page**: Minimalist, containing `{{TOPIC}}` (for `game_collection` courses via `templates/game_booklet.tex`: `Part XX --- Chapter YY: Game YY`, player matchup, section theme + opening/event metadata; for conceptual section overviews via `templates/section_intro_booklet.tex`: `Part XX --- Chapter 00`, section topic title, scope subtitle) and `"Garry Markus"` as the author — with zero external book branding, zero source author credits, and zero `"Curriculum Edition by ..."` labels.
 3. **Table of Contents**: Linked.
 4. **Content Sections (Booklet Only)**: Alternating text and floating diagram blocks.
 5. **Exercises Section**: Grid layout of puzzles utilizing the `\exblock` macro.
@@ -164,7 +164,8 @@ To maintain modules as an extensible, proprietary training curriculum:
 
 The repository enforces a strict architectural boundary between typesetting source workspaces and digital tournament-grade PGN databases:
 - **`chapters/`**: Exclusively for LaTeX sources (`.tex`), compiled publication PDFs (`.pdf`), diagram geometry descriptors (`diagrams.json`), and generated high-resolution chessboard assets (`build/diagrams/`). **Zero `.pgn` files are stored in `chapters/`.**
-- **`My Courses PGN Database/`**: Exclusively for tournament-grade interactive PGN databases (`ChapterXX_<Name>.pgn`) and modular sub-collections (`modules/ChapterXX_<Module>.pgn`). **Zero `.pdf` or non-PGN files are stored in `My Courses PGN Database/`.**
+- **`My Courses PGN Database/`**: Exclusively for tournament-grade interactive PGN databases (`ChapterXX_<Name>.pgn` or hierarchical `PartXX_ChapterYY_<Name>.pgn`) and modular sub-collections (`modules/<ModulePrefix>_<Module>.pgn`). **Zero `.pdf` or non-PGN files are stored in `My Courses PGN Database/`.**
+- **Hierarchical Sortable Naming (Multi-Section Books, e.g., `chernev_logical_chess`)**: Use zero-padded `PartXX_Chapter00_<Section_Topic>` for section introductory essays (so they never collide with or overwrite `Chapter 01` / Game 01) and `PartXX_ChapterYY_Game_YY_<Matchup>` for individual games. Titles in `courses.json` follow `Part XX - Chapter YY: ...` so lexicographical sorting by either title or filename preserves exact book reading order while explicitly stating each module's content.
 
 ```
 project/
@@ -180,8 +181,13 @@ project/
 │   │   │       ├── diagrams/
 │   │   │       └── diagrams_grayscale/
 │   │   └── ...
-│   ├── lakdawala_london_system/          # Cyrus Lakdawala: Play the London System
-│   └── lakdawala_1_d6/                   # Cyrus Lakdawala: 1 d6 Move by Move
+│   ├── lakdawala_london_system/          # London System Opening Repertoire
+│   ├── lakdawala_1_d6/                   # 1...d6 Opening Repertoire
+│   └── chernev_logical_chess/            # Logical Chess (Hierarchical Sortable Structure)
+│       ├── Part01_Chapter00_The_Kingside_Attack/
+│       ├── Part01_Chapter01_Game_01_von_Scheve_vs_Teichmann/
+│       ├── Part01_Chapter04_Game_04_Blackburne_vs_Blanchard/
+│       └── Part02_Chapter00_The_Queens_Pawn_Opening/ (etc.)
 ├── docs/
 │   ├── ALGORITHM.md                      # Generation pipeline & quality gates
 │   ├── TEMPLATE.md                       # Structural templates & PGN standards
@@ -205,6 +211,8 @@ project/
 │       └── lakdawala_1_d6/
 ├── templates/
 │   ├── booklet.tex
+│   ├── game_booklet.tex
+│   ├── section_intro_booklet.tex
 │   ├── puzzle_set.tex
 │   ├── chess_macros.sty
 │   └── config.json
@@ -219,6 +227,7 @@ project/
 ---
 
 ### Change Log
+- 2026-11-10: Added `templates/section_intro_booklet.tex` and codified hierarchical sortable `PartXX_ChapterYY` naming standard for multi-part books (`chernev_logical_chess`)
 - 2026-11-07: Enforced strict architectural separation: chapters/ contains zero PGNs; My Courses PGN Database/ contains exclusively PGNs
 - 2026-11-07: Standardized Solutions page with `\exsol` macro and publication-grade `booktabs` scoring table
 - 2026-11-07: Added zero-waste layout standards, diagram scaling macros, and exact source fidelity rules

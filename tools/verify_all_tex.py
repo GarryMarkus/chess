@@ -26,8 +26,8 @@ for tf in tex_files:
         tp = titlepage_match.group(1)
         if "Garry Markus" not in tp:
             issues_found.append(f"{rel_path}: Titlepage does not contain 'Garry Markus'!")
-        if "Yusupov" in tp or "Lakdawala" in tp:
-            issues_found.append(f"{rel_path}: Titlepage contains original author name!")
+        if any(a in tp for a in ("Yusupov", "Lakdawala", "Chernev", "Irving", "Giannatos", "Logical Chess")):
+            issues_found.append(f"{rel_path}: Titlepage contains original author or book name!")
 
     # 2. Forbidden filler in Book Exercises
     if "Test your understanding of the strategic concepts and critical calculation points" in content:

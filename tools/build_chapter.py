@@ -3,12 +3,14 @@
 tools/build_chapter.py - Unified Declarative CLI Builder for Chess Course Chapters.
 
 Usage:
-    python tools/build_chapter.py --course <course_id> --chapter <chapter_num> [--pgn-only | --tex-only | --all]
+    python tools/build_chapter.py --course <course_id> [--part <part_num>] --chapter <chapter_spec> [--pgn-only | --tex-only | --all]
 
 Examples:
     python tools/build_chapter.py --course yusupov_fundamentals_1 --chapter 1 --all
+    python tools/build_chapter.py --course chernev_logical_chess --part 1 --chapter 0 --all
+    python tools/build_chapter.py --course chernev_logical_chess --part 1 --chapter 4 --all
+    python tools/build_chapter.py --course chernev_logical_chess --chapter Part01_Chapter00 --all
     python tools/build_chapter.py --course lakdawala_london_system --chapter 1 --pgn-only
-    python tools/build_chapter.py --course lakdawala_1_d6 --chapter 2 --tex-only
 """
 
 import argparse
@@ -34,10 +36,15 @@ def parse_args():
         help="Course ID as defined in courses.json (e.g. yusupov_fundamentals_1, lakdawala_london_system)",
     )
     parser.add_argument(
-        "--chapter",
+        "--part",
         type=int,
+        default=None,
+        help="Optional Part/Section number for multi-part books (e.g. 1 for Part01_Chapter00)",
+    )
+    parser.add_argument(
+        "--chapter",
         required=True,
-        help="Chapter number (e.g. 1, 2, 0)",
+        help="Chapter number (e.g. 1, 2, 0) or hierarchical module spec (e.g. Part01_Chapter00)",
     )
 
     action_group = parser.add_mutually_exclusive_group()
@@ -73,12 +80,15 @@ def main():
     print("=" * 70)
     print("CHESS CURRICULUM DECLARATIVE BUILDER")
     print(f"Course:    {args.course}")
-    print(f"Chapter:   {args.chapter:02d}")
+    if args.part is not None:
+        print(f"Part:      {args.part:02d}")
+    print(f"Chapter:   {args.chapter}")
     print(f"Grayscale: {args.grayscale}")
     print("=" * 70)
 
     try:
-        builder = get_builder(args.course, args.chapter, grayscale=args.grayscale)
+        ch_spec = int(args.chapter) if str(args.chapter).isdigit() else args.chapter
+        builder = get_builder(args.course, ch_spec, grayscale=args.grayscale, part_num=args.part)
     except Exception as e:
         print(f"[ERROR] Failed to initialize builder: {e}")
         sys.exit(1)

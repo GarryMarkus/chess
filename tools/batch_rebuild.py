@@ -24,7 +24,7 @@ def build_course(course_id: str, chapters: list = None) -> bool:
         print(f"[ERROR] Course {course_id} not found in courses.json")
         return False
 
-    completed = catalog[course_id].get("completed_chapters", [])
+    completed = catalog[course_id].get("completed_modules") or catalog[course_id].get("completed_chapters", [])
     if chapters is None:
         target_chapters = completed
     else:
@@ -38,20 +38,21 @@ def build_course(course_id: str, chapters: list = None) -> bool:
     overall_success = True
     start_total = time.time()
 
-    for ch_num in target_chapters:
+    for ch_spec in target_chapters:
         ch_start = time.time()
-        print(f"\n>>> Starting Chapter {ch_num:02d} for {course_id}...")
+        label = f"Chapter {ch_spec:02d}" if isinstance(ch_spec, int) else str(ch_spec)
+        print(f"\n>>> Starting {label} for {course_id}...")
         try:
-            builder = get_builder(course_id, ch_num, repo_root=REPO_ROOT)
+            builder = get_builder(course_id, ch_spec, repo_root=REPO_ROOT)
             ok = builder.build_all()
             ch_elapsed = time.time() - ch_start
             if ok:
-                print(f"[OK] Chapter {ch_num:02d} completed in {ch_elapsed:.2f}s")
+                print(f"[OK] {label} completed in {ch_elapsed:.2f}s")
             else:
-                print(f"[FAIL] Chapter {ch_num:02d} reported errors in {ch_elapsed:.2f}s")
+                print(f"[FAIL] {label} reported errors in {ch_elapsed:.2f}s")
                 overall_success = False
         except Exception as e:
-            print(f"[EXCEPTION] Chapter {ch_num:02d}: {e}")
+            print(f"[EXCEPTION] {label}: {e}")
             overall_success = False
 
     total_elapsed = time.time() - start_total

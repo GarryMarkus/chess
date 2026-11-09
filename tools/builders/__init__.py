@@ -4,7 +4,7 @@ Builders package for declarative course compilation and regression testing.
 
 import json
 import os
-from typing import Optional
+from typing import Optional, Union
 
 from builders.base import BaseBuilder
 from builders.workbook import WorkbookBuilder
@@ -23,7 +23,13 @@ __all__ = [
 ]
 
 
-def get_builder(course_id: str, chapter_num: int, repo_root: Optional[str] = None, grayscale: bool = False) -> BaseBuilder:
+def get_builder(
+    course_id: str,
+    chapter_num: Union[int, str],
+    repo_root: Optional[str] = None,
+    grayscale: bool = False,
+    part_num: Optional[int] = None,
+) -> BaseBuilder:
     """
     Factory function returning the appropriate Builder archetype based on course type in courses.json.
     """
@@ -39,11 +45,11 @@ def get_builder(course_id: str, chapter_num: int, repo_root: Optional[str] = Non
     course_type = catalog[course_id].get("type", "fundamentals")
 
     if course_type == "fundamentals":
-        return WorkbookBuilder(course_id=course_id, chapter_num=chapter_num, repo_root=root, grayscale=grayscale)
+        return WorkbookBuilder(course_id=course_id, chapter_num=chapter_num, repo_root=root, grayscale=grayscale, part_num=part_num)
     elif course_type == "opening_repertoire":
-        return RepertoireBuilder(course_id=course_id, chapter_num=chapter_num, repo_root=root, grayscale=grayscale)
+        return RepertoireBuilder(course_id=course_id, chapter_num=chapter_num, repo_root=root, grayscale=grayscale, part_num=part_num)
     elif course_type == "game_collection":
-        return GameCollectionBuilder(course_id=course_id, chapter_num=chapter_num, repo_root=root, grayscale=grayscale)
+        return GameCollectionBuilder(course_id=course_id, chapter_num=chapter_num, repo_root=root, grayscale=grayscale, part_num=part_num)
     else:
         # Default fallback
-        return WorkbookBuilder(course_id=course_id, chapter_num=chapter_num, repo_root=root, grayscale=grayscale)
+        return WorkbookBuilder(course_id=course_id, chapter_num=chapter_num, repo_root=root, grayscale=grayscale, part_num=part_num)

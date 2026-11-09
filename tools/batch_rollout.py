@@ -19,14 +19,15 @@ from render_all_diagrams import render_chapter_diagrams
 from builders import get_builder
 
 
-def process_chapter(course_id: str, chapter_num: int, config: dict, grayscale: bool = False) -> Dict[str, Any]:
+def process_chapter(course_id: str, chapter_spec, config: dict, grayscale: bool = False) -> Dict[str, Any]:
     t0 = time.time()
     mode_str = "Grayscale" if grayscale else "Standard"
+    label = f"Chapter {chapter_spec:02d}" if isinstance(chapter_spec, int) else str(chapter_spec)
     print("\n" + "=" * 70)
-    print(f"PROCESSING CHAPTER ({mode_str}): {course_id} - Chapter {chapter_num:02d}")
+    print(f"PROCESSING CHAPTER ({mode_str}): {course_id} - {label}")
     print("=" * 70)
 
-    builder = get_builder(course_id, chapter_num, grayscale=grayscale)
+    builder = get_builder(course_id, chapter_spec, grayscale=grayscale)
     ch_dir = builder.chapter_dir
 
     # 1. Re-render diagrams
@@ -37,7 +38,7 @@ def process_chapter(course_id: str, chapter_num: int, config: dict, grayscale: b
     # 2. Recompile booklet and verify layout
     tex_ok = builder.build_tex()
     if not tex_ok:
-        raise RuntimeError(f"Layout or compilation check failed for {course_id} Chapter {chapter_num:02d}!")
+        raise RuntimeError(f"Layout or compilation check failed for {course_id} {label}!")
 
     # 3. Git commit
     rel_ch_dir = os.path.relpath(ch_dir, REPO_ROOT)
@@ -53,7 +54,7 @@ def process_chapter(course_id: str, chapter_num: int, config: dict, grayscale: b
 
     committed = False
     action_word = "generate grayscale diagrams and pdf" if grayscale else "update diagrams and recompile pdf"
-    commit_msg = f"{action_word} for {course_id} chapter {chapter_num:02d}"
+    commit_msg = f"{action_word} for {course_id} {os.path.basename(ch_dir)}"
     if status_res.stdout.strip():
         subprocess.run(["git", "commit", "-m", commit_msg], cwd=REPO_ROOT, check=True)
         committed = True
@@ -64,7 +65,7 @@ def process_chapter(course_id: str, chapter_num: int, config: dict, grayscale: b
     elapsed = time.time() - t0
     return {
         "course": course_id,
-        "chapter": chapter_num,
+        "chapter": label,
         "chapter_dir": os.path.basename(ch_dir),
         "diagrams": diag_count,
         "layout_ok": tex_ok,
@@ -92,7 +93,7 @@ def main():
         print(f"Error: course '{args.course}' not found in courses.json")
         sys.exit(1)
 
-    completed = catalog[args.course].get("completed_chapters", [])
+    completed = catalog[args.course].get("completed_modules") or catalog[args.course].get("completed_chapters", [])
     chapters = args.chapters if args.chapters is not None else completed
 
     print("=" * 70)
