@@ -1,0 +1,135 @@
+\ProvidesPackage{chess_macros}[2026/10/07 Chess Macros]
+
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{graphicx}
+\usepackage{needspace}
+\usepackage{titlesec}
+\usepackage{float}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{multicol}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+
+% Tight list spacing to prevent vertical stretching in flushbottom mode
+\setlist[enumerate]{noitemsep,topsep=4pt plus 2pt minus 1pt,partopsep=0pt,parsep=0pt}
+\setlist[itemize]{noitemsep,topsep=4pt plus 2pt minus 1pt,partopsep=0pt,parsep=0pt}
+
+% Evaluation symbols
+\newcommand{\evalpm}{\(\pm\)}
+\newcommand{\evalmp}{\(\mp\)}
+\newcommand{\evalww}{\(+\mbox{--}\)}
+\newcommand{\evalbb}{\(\mbox{--}+\)}
+\newcommand{\evalw}{\(\pm\)}
+\newcommand{\evalb}{\(\mp\)}
+\newcommand{\evaleq}{\(=\)}
+\newcommand{\evalinf}{\(\infty\)}
+\newcommand{\evalslw}{\(\pm\)}
+\newcommand{\evalslb}{\(\mp\)}
+
+% Sideline formatting for indented alternate chess variations
+\newcommand{\sideline}[1]{%
+  \par\vspace{1.5pt plus 0.5pt minus 0.5pt}%
+  \begingroup
+  \leftskip=1.2em\hangindent=1.0em\hangafter=1\small
+  [\,#1\,]\par
+  \endgroup
+  \vspace{1.5pt plus 0.5pt minus 0.5pt}%
+}
+
+% Formatting parameters (stretch and shrink for flushbottom)
+\setlength{\parskip}{0.3cm plus 0.2cm minus 0.1cm}
+\setlength{\parindent}{0pt}
+
+% Headings styling and keep-with-next
+% Using titlesec to enforce spacing and prevent orphaned headings
+\titlespacing*{\section}{0pt}{0.6cm plus 0.2cm minus 0.1cm}{0.4cm plus 0.1cm minus 0.1cm}
+\titlespacing*{\subsection}{0pt}{0.5cm plus 0.2cm minus 0.1cm}{0.3cm plus 0.1cm minus 0.1cm}
+
+
+% Theory diagram + text block macro
+% Uses figure[!htbp] to allow flowing text around it if it can't fit,
+% avoiding half-empty pages.
+\newcommand{\theoryblock}[5]{%
+  \begin{figure}[!htbp]
+  \begin{minipage}[t]{0.45\textwidth}
+    \vspace{0pt}
+    \centering
+    \begin{minipage}{#5}
+      \makebox[\linewidth][r]{#4}\par
+      \vspace{2pt}
+      \includegraphics[width=\linewidth]{#1}
+    \end{minipage}\\
+    \vspace{1mm}
+    \textbf{#2}
+  \end{minipage}
+  \hfill
+  \begin{minipage}[t]{0.5\textwidth}
+    \vspace{0pt}
+    \raggedright
+    #3
+  \end{minipage}
+  \end{figure}
+}
+
+\providecommand{\theorydiagramscale}{0.86\linewidth}
+\providecommand{\theorythreedscale}{0.70\linewidth}
+\providecommand{\diagramscale}{0.82\linewidth}
+\setlength{\columnsep}{1.2cm}
+
+% Exercise block macro for books
+\newcommand{\exblock}[4]{%
+  \begin{minipage}[t]{0.48\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\diagramscale}
+    \makebox[\linewidth][r]{#4}\par
+    \vspace{2pt}
+    \includegraphics[width=\linewidth]{#1}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{#2 (#3)}
+  \end{minipage}%
+}
+
+% Lichess Exercise block macro
+\newcommand{\exblockB}[4]{%
+  \begin{minipage}[t]{0.48\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\diagramscale}
+    \makebox[\linewidth][r]{#4}\par
+    \vspace{2pt}
+    \includegraphics[width=\linewidth]{#1}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{#2 (#3)}
+  \end{minipage}%
+}
+
+% Point badge macro: sits on same line if room, else right-aligned on next line
+\newcommand{\ptbadge}[1]{\unskip\penalty50\hspace*{\fill}\mbox{\textbf{(#1)}}}
+
+% Spacious exercise solution card macro
+% #1: Exercise label (e.g., Ex. 1-1)
+% #2: Matchup (e.g., M.~Marco -- Salter)
+% #3: Context metadata (e.g., Czernowitz 1929 \textbullet\ Anastasia's mate)
+% #4: Solution moves, notes, variations, and point badge
+\newcommand{\solutioncard}[4]{%
+  \begin{minipage}{\linewidth}
+  \raggedright
+  \noindent{\large\bfseries #1}\quad\textbf{#2}\par
+  \vspace{3pt}
+  \noindent{\small\textit{#3}}\par
+  \vspace{6pt}
+  #4\par
+  \end{minipage}
+  \vspace{0.95cm}\par
+}
+
+% Legacy alias for compatibility
+\newcommand{\exsol}[4]{\solutioncard{#1}{#2}{#3}{#4}}
+
+\endinput

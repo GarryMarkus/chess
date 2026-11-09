@@ -1,0 +1,396 @@
+\documentclass[11pt,twoside]{article}
+\usepackage[a4paper, margin=1.8cm]{geometry}
+\usepackage{fontspec}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+\usepackage{tocloft}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{tcolorbox}
+\usepackage{chess_macros}
+
+\raggedright
+\pagestyle{plain}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\renewcommand{\diagramscale}{0.82\linewidth}
+\setlength{\columnsep}{0.9cm}
+
+% Dotted leaders and depth for Table of Contents
+\setcounter{tocdepth}{2}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftsubsecleader}{\cftdotfill{\cftdotsep}}
+\setlength{\cftbeforesecskip}{8pt plus 2pt minus 1pt}
+\setlength{\cftbeforesubsecskip}{4pt plus 1pt minus 1pt}
+
+\begin{document}
+
+\begin{titlepage}
+    \centering
+    \vspace*{7.0cm}
+    {\Huge \textbf{Logical Chess: Move By Move}\par}
+    \vspace{0.8cm}
+    {\LARGE \textbf{Chapter 01: Game 1}\par}
+    \vspace{0.4cm}
+    {\Large \textbf{Theodor von Scheve vs. Richard Teichmann}\par}
+    \vspace{0.3cm}
+    {\large Giuoco Piano (C53) — Berlin 1907\par}
+    \vspace{1.5cm}
+    {\large Irving Chernev\par}
+    \vspace{0.2cm}
+    {\normalsize Curriculum Edition by GarryMarkus\par}
+    \vfill
+\end{titlepage}
+
+\clearpage
+\pagenumbering{roman}
+\tableofcontents
+
+\vspace{0.8cm}
+\section*{Chapter Overview \& Pedagogical Themes}
+\addcontentsline{toc}{section}{Chapter Overview \& Pedagogical Themes}
+
+This chapter introduces the fundamental concepts of chess strategy through the first model game of Irving Chernev's \textit{Logical Chess: Move By Move}. Played in Berlin in 1907 between Theodor von Scheve and the master Richard Teichmann, this encounter stands as one of the finest classical demonstrations of purposeful piece mobilization and the tactical punishment of unprovoked weaknesses.
+
+\begin{itemize}[leftmargin=1.5em]
+    \item \textbf{Rapid Mobilization:} Every opening move must develop a piece, control central squares, or ensure king safety.
+    \item \textbf{Knights Before Bishops:} Developing knights prior to bishops ensures that flexible minor pieces occupy their optimal posts without committing long-range pieces prematurely.
+    \item \textbf{Prophylaxis in the Giuoco Piano:} Preparing escape squares (such as \dots a6 and \dots Ba7) secures the dark-squared bishop along the critical a7--g1 diagonal.
+    \item \textbf{The Danger of Pawn Weaknesses:} The unprovoked advance of pawns shielding the castled king (specifically h2--h3) creates an organic hook and surrenders critical invasion squares.
+    \item \textbf{Removing the Key Defender:} The f3-knight is the primary bulwark of White's kingside. Trading it off leaves the king fatally exposed to sacrificial demolition.
+\end{itemize}
+
+\clearpage
+\pagenumbering{arabic}
+\setcounter{page}{1}
+
+% =========================================================================
+% Section 1: Opening Mobilization (Moves 1-3)
+% =========================================================================
+\section*{1. Opening Mobilization \& Center Control}
+\addcontentsline{toc}{section}{1. Opening Mobilization \& Center Control}
+
+The chief objective of opening strategy is rapid piece development—moving forces off the back rank and into active combat. An attack cannot succeed with merely one or two pieces; harmony among the entire army is required.
+
+\vspace{0.2cm}
+\begin{multicols}{2}
+
+\noindent\textbf{1. e4} \\
+An exemplary opening move. White anchors a pawn directly in the center and liberates avenues for both the queen and the light-squared bishop. White prepares an immediate follow-up with 2.~d4 to monopolize the four central squares.
+
+\vspace{0.15cm}
+\noindent\textbf{1\dots e5} \\
+Black disputes the center immediately. Flank moves such as 1\dots h6 or 1\dots a6 are meaningless wastes of tempo that neglect development and concede undisputed central hegemony.
+
+\vspace{0.15cm}
+\noindent\textbf{2. Nf3!} \\
+The most purposeful move on the board. The knight develops toward the center, exerts pressure on e5 and d4, and gains time by threatening Black's e-pawn. Furthermore, it complies with the classical axiom: \textit{develop knights before bishops}.
+
+\vspace{0.15cm}
+\noindent\textit{Evaluating Candidate Defenses:}
+\begin{itemize}[leftmargin=1.0em]
+  \item 2\dots f6? blocks the knight's square and weakens the king.
+  \item 2\dots Qf6? exposes the queen prematurely.
+  \item 2\dots Qe7? obstructs the f8-bishop.
+  \item 2\dots Bd6? blocks the d7-pawn and traps the c8-bishop.
+  \item 2\dots d6 (Philidor's Defence) is passive and restricts the bishop.
+\end{itemize}
+
+\vspace{0.15cm}
+\noindent\textbf{2\dots Nc6!} \\
+The superior reply: developing a minor piece toward the center while solidly protecting the e5-pawn.
+
+\vspace{0.15cm}
+\noindent\textbf{3. Bc4} \\
+White brings the bishop into active play, training its scope directly on Black's vulnerable f7-square—the only square protected solely by the king.
+
+\vspace{0.15cm}
+\noindent\textbf{3\dots Bc5} \\
+The Giuoco Piano (\textit{Quiet Game}). Black develops the bishop aggressively to command the center before mobilizing the kingside knight.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{Black to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch01_d001.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 1: Position after 2.Nf3}
+
+\vspace{0.4cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{Black to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch01_d002.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 2: Position after 3.Bc4}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 2: Prophylaxis & Pawn Structures (Moves 4-8)
+% =========================================================================
+\section*{2. The Broad Center \& Prophylactic Maneuvers}
+\addcontentsline{toc}{section}{2. The Broad Center \& Prophylactic Maneuvers}
+
+\vspace{0.2cm}
+\begin{multicols}{2}
+
+\noindent\textbf{4. c3} \\
+White prepares the classical broad pawn center with d2--d4. By supporting the central advance with a pawn, White intends to capture back with the c-pawn and establish an imposing duo at d4 and e4.
+
+\vspace{0.15cm}
+\noindent\textbf{4\dots Qe7} \\
+Teichmann's solid system. Rather than counter-attacking immediately in the center with 4\dots Nf6, Black bolsters the e5-pawn, maintaining tension and preventing White from overrunning the position with an unchecked pawn advance.
+
+\vspace{0.15cm}
+\noindent\textbf{5. O-O} \\
+White castles kingside, securing the monarch and transferring the rook toward central operations.
+
+\vspace{0.15cm}
+\noindent\textbf{5\dots d6} \\
+Anchors the e5-pawn and opens a diagonal for the c8-bishop.
+
+\vspace{0.15cm}
+\noindent\textbf{6. d4 Bb6} \\
+Black prudently retreats the bishop to b6. Standing on c5, the bishop was vulnerable to central pawn pushes that could fork Black's minor pieces. On b6, the bishop retains active pressure along the diagonal leading toward White's castled king.
+
+\vspace{0.15cm}
+\noindent\textbf{7. a4 a6!} \\
+White threatened to trap the bishop with 8.~a5. Black creates an essential escape avenue on a7, ensuring the bishop preserves its vital diagonal scope.
+
+\vspace{0.15cm}
+\noindent\textbf{8. a5 Ba7} \\
+The bishop retreats safely to a7. Despite its apparent isolation, it exerts permanent tactical pressure on the f2-square throughout the remainder of the battle.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{Black to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch01_d003.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 3: Position after 4.c3}
+
+\vspace{0.4cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{Black to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch01_d004.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 4: Position after 7.a4}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 3: The Fatal Weakness & Central Crisis (Moves 9-11)
+% =========================================================================
+\section*{3. The Fatal Weakness \& The Best Defender Traded}
+\addcontentsline{toc}{section}{3. The Fatal Weakness \& The Best Defender Traded}
+
+\vspace{0.2cm}
+\begin{multicols}{2}
+
+\noindent\textbf{9. h3?} \\
+A decisive positional error. Advancing pawns in front of the castled king without clear tactical justification creates irreversible weaknesses. The pawn on h3 becomes an immediate target (a \textit{hook}), and White permanently relinquishes control over the critical g3-square.
+
+\vspace{0.15cm}
+\noindent\textbf{9\dots Nf6} \\
+Black completes development, placing direct pressure on White's undefended e4-pawn.
+
+\vspace{0.15cm}
+\noindent\textbf{10. dxe5?} \\
+Opening lines prematurely. Opening the position invariably benefits the player whose pieces are more harmoniously coordinated.
+
+\vspace{0.15cm}
+\noindent\textbf{10\dots Nxe5!} \\
+Far superior to recapturing with the d-pawn. The centralized knight attacks the c4-bishop and completely unblocks the a7-bishop's line of fire against f2.
+
+\vspace{0.15cm}
+\noindent\textbf{11. Nxe5?} \\
+The fatal concession. Both Wilhelm Steinitz and Siegbert Tarrasch established that the f3-knight is the indispensable anchor of the kingside defense. Trading it off strips the white king of its primary protector.
+
+\vspace{0.15cm}
+\noindent\textbf{11\dots Qxe5!} \\
+The black queen arrives on e5 with commanding centralization, bearing down on e4 and preparing to participate directly in the kingside assault.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{Black to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch01_d005.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 5: Position after 9.h3}
+
+\vspace{0.4cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch01_d006.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 6: Position after 10\dots Nxe5}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 4: Sacrificial Breakthrough & King Hunt (Moves 12-15)
+% =========================================================================
+\section*{4. Sacrificial Breakthrough \& King Hunt}
+\addcontentsline{toc}{section}{4. Sacrificial Breakthrough \& King Hunt}
+
+\vspace{0.2cm}
+\begin{multicols}{2}
+
+\noindent\textbf{12. Nd2} \\
+White desperately sets a trap. If Black greedily plays 12\dots Nxe4?, White responds with 13.~Nxe4 Qxe4 14.~Re1!, pinning and winning the black queen along the open e-file.
+
+\vspace{0.15cm}
+\noindent\textbf{12\dots Bxh3!} \\
+A thunderbolt! Black ignores pawn-grabbing in favor of total destruction. The bishop sacrifice demolishes the weakened kingside pawn barrier, exploiting the hook on h3.
+
+\vspace{0.15cm}
+\noindent\textbf{13. gxh3 Qg3+!} \\
+The point of the combination. The white f2-pawn is pinned against the king by the dark-squared bishop on a7, allowing Black's queen to invade the weakened g3-square with check.
+
+\vspace{0.15cm}
+\noindent\textbf{14. Kh1 Qxh3+} \\
+Black eliminates another defending pawn with tempo.
+
+\vspace{0.15cm}
+\noindent\textbf{15. Kg1 Ng4!} \\
+Bringing up the decisive reserve piece. Black threatens immediate checkmate on h2. White has no defense against the incoming assault.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch01_d007.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 7: Position after 11\dots Qxe5}
+
+\vspace{0.4cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch01_d008.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 8: Position after 15\dots Ng4}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 5: The Denouement & Mating Net (Moves 16-17)
+% =========================================================================
+\section*{5. The Denouement \& Master Takeaways}
+\addcontentsline{toc}{section}{5. The Denouement \& Master Takeaways}
+
+\vspace{0.2cm}
+\begin{multicols}{2}
+
+\noindent\textbf{16. Nf3} \\
+White's only move to guard h2 and stave off immediate disaster. If White attempts to create an escape flight square with 16.~Re1, Black delivers instant mate with 16\dots Bxf2\#.
+
+\vspace{0.15cm}
+\noindent\textbf{16\dots Qg3+!} \\
+Exploiting the absolute pin on f2 once more, Black drives the white king back into the corner while preparing the final blow.
+
+\vspace{0.15cm}
+\noindent\textbf{17. Kh1 Bxf2!} \\
+The coup de grâce. Black cuts off the king's only flight square on g1. White has no defense against the incoming mating nets:
+\begin{itemize}[leftmargin=1.0em]
+  \item If White tries 18.~Qe2, Black mates with 18\dots Qh3+ 19.~Nh2 Qxh2\#.
+  \item If White captures 18.~Rxf2, Black executes a smothered mate with 18\dots Nxf2\#.
+\end{itemize}
+
+\vspace{0.15cm}
+\noindent\textbf{0--1} \\
+Recognizing the inevitable mate, White resigned. A masterpiece of logical chess by Richard Teichmann.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{Black to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch01_d009.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 9: Position after 17.Kh1}
+
+\vspace{0.4cm}
+\begin{tcolorbox}[colback=black!3!white, colframe=black!60!white, title=Master Class Takeaways]
+\small
+\textbf{1. Avoid Unnecessary Pawn Pushes:} The move 9.~h3 fatally weakened White's castled fortress. Pawns cannot retreat; once advanced, they leave permanent weaknesses.
+
+\vspace{2pt}
+\textbf{2. Preserve Key Defensive Pieces:} Trading the f3-knight deprived White of the vital defender of the kingside.
+
+\vspace{2pt}
+\textbf{3. Pin Exploitation:} The bishop at a7 pinned the f2-pawn for seven consecutive moves, enabling Black's devastating breakthrough.
+\end{tcolorbox}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 6: Analytical Synopsis & Review Questions
+% =========================================================================
+\section*{6. Analytical Synopsis \& Review Questions}
+\addcontentsline{toc}{section}{6. Analytical Synopsis \& Review Questions}
+
+\begin{tcolorbox}[colback=black!2!white, colframe=black!50!white, title=Model Game Scorecard]
+\begin{tabularx}{\linewidth}{l X l X}
+\textbf{White:} & Theodor von Scheve & \textbf{Black:} & Richard Teichmann \\
+\textbf{Event:} & Berlin, 1907 & \textbf{Opening:} & Giuoco Piano (C53) \\
+\textbf{Result:} & 0--1 (Black wins) & \textbf{Moves:} & 17 moves (34 ply) \\
+\end{tabularx}
+\end{tcolorbox}
+
+\vspace{0.4cm}
+\subsection*{Key Conceptual Questions}
+
+\begin{enumerate}[leftmargin=1.8em]
+    \item \textbf{Why does classical theory recommend developing knights before bishops?} \\
+    Knights take shorter steps and their optimal opening squares (c3, f3, c6, f6) are predictable from the outset. Bishops possess longer diagonal scope and can be developed flexibly once the pawn structure clarifies.
+
+    \item \textbf{What tactical and positional defects were created by 9.~h3?} \\
+    The pawn on h3 served as an immediate tactical target (a hook) that invited the sacrifice 12\dots Bxh3!. Concurrently, it fatally conceded control over the g3-square, which Black utilized for 13\dots Qg3+! and 16\dots Qg3+!.
+
+    \item \textbf{How did the bishop on a7 participate in the kingside assault without moving?} \\
+    From move 8 onwards, the bishop pinned White's f2-pawn against the king. Because of this absolute pin, White was powerless to capture the queen on g3, allowing Black to maneuver with devastating impunity.
+
+    \item \textbf{Why was 11.Nxe5 a strategic catastrophe for White?} \\
+    The f3-knight stood as White's sole guardian of the kingside castled redoubt. Trading it off cleared all resistance, allowed Black's queen to command e5, and left White without defensive resources.
+\end{enumerate}
+
+\vfill
+\begin{center}
+\small\textit{End of Chapter 01: Game 1 --- Logical Chess: Move By Move}
+\end{center}
+
+\end{document}
