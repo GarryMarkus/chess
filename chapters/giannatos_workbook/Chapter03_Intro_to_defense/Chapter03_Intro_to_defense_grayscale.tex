@@ -1,0 +1,347 @@
+\documentclass[12pt,twoside]{article}
+\usepackage[a4paper, margin=2.0cm]{geometry}
+\usepackage{fontspec}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+\usepackage{tocloft}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{chess_macros}
+
+\raggedright
+\pagestyle{plain}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\renewcommand{\diagramscale}{0.82\linewidth}
+\setlength{\columnsep}{1.2cm}
+
+% Tailored solutioncard spacing for balanced 2-page solutions layout
+\renewcommand{\solutioncard}[4]{%
+  \begin{minipage}{\linewidth}
+  \raggedright
+  \noindent{\large\bfseries #1}\quad\textbf{#2}\par
+  \vspace{2pt}
+  \noindent{\small\textit{#3}}\par
+  \vspace{4pt}
+  #4\par
+  \end{minipage}
+  \vspace{0.60cm}\par
+}
+
+% Dotted leaders and depth for Table of Contents
+\setcounter{tocdepth}{2}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftsubsecleader}{\cftdotfill{\cftdotsep}}
+\setlength{\cftbeforesecskip}{8pt plus 2pt minus 1pt}
+\setlength{\cftbeforesubsecskip}{4pt plus 1pt minus 1pt}
+
+\begin{document}
+
+\begin{titlepage}
+    \centering
+    \vspace*{8.0cm}
+    {\Huge \textbf{Intro to Defense}\par}
+    \vspace{1.5cm}
+    {\Large GarryMarkus\par}
+    \vfill
+\end{titlepage}
+
+\clearpage
+\pagenumbering{roman}
+\tableofcontents
+\clearpage
+
+\pagenumbering{arabic}
+\setcounter{page}{1}
+
+% =========================================================================
+% Theory Page 1: Principles of Defense & Running Away
+% =========================================================================
+\section*{Chapter 03: Intro to Defense}
+\addcontentsline{toc}{section}{Intro to Defense}
+
+Tactical mastery requires both identifying offensive targets and recognizing enemy threats against friendly pieces. When an opponent attacks a piece, immediate and accurate defensive action is essential to maintain material balance.
+
+\vspace{0.25cm}
+There are three fundamental methods to get out of an attack and protect pieces from danger:
+\begin{enumerate}[leftmargin=1.8em]
+  \item \textbf{Run away:} move the threatened piece to a safe flight square where it cannot be captured.
+  \item \textbf{Block (interpose):} place a piece or pawn in the path of the attacking line to shield the target.
+  \item \textbf{Defend (guard):} add a protector to the attacked unit so that any capture results in an equal trade.
+\end{enumerate}
+
+\vspace{0.35cm}
+\subsection*{Method 1: Running Away from Danger}
+\addcontentsline{toc}{subsection}{Method 1: Running Away from Danger}
+
+When a piece is attacked and neither blocking the attack ray nor guarding the unit is possible or advantageous, the attacked piece must retreat to a secure square.
+
+\vspace{0.35cm}
+\noindent
+\begin{minipage}[t]{0.48\textwidth}
+  \centering
+  \begin{minipage}{\diagramscale}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{2pt}
+    \includegraphics[width=\linewidth]{build/diagrams_grayscale/3-1.png}
+  \end{minipage}\\
+  \vspace{1.5mm}
+  \textbf{Diagram 3-1: Initial Position}
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.48\textwidth}
+  \centering
+  \begin{minipage}{\diagramscale}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{2pt}
+    \includegraphics[width=\linewidth]{build/diagrams_grayscale/3-2.png}
+  \end{minipage}\\
+  \vspace{1.5mm}
+  \textbf{Diagram 3-2: After 1...Nf7}
+\end{minipage}
+
+\vspace{0.45cm}
+In Diagram 3-1, Black's knight on h8 is attacked by the white rook on h1. The knight cannot be blocked, and no black piece is in position to safely guard it. Black must run away from danger.
+
+\vspace{0.25cm}
+The only correct move is \textbf{1...Nf7} (Diagram 3-2). By escaping to the f7-square, Black saves the knight and preserves material equality. Any passive move, such as \textbf{1...Kb8}, allows White to capture the undefended knight via \textbf{2.Rxh8}, leaving Black down a full minor piece. Keeping pieces safe and active is a cornerstone of sound chess practice.
+
+\clearpage
+
+% =========================================================================
+% Theory Page 2: Blocking and Defending
+% =========================================================================
+\subsection*{Method 2: Blocking (Interposing)}
+\addcontentsline{toc}{subsection}{Method 2: Blocking (Interposing)}
+
+When a piece cannot move or when retreating concedes vital space, interposing a unit between the attacker and the target often neutralizes the threat. Blocking is especially effective against long-range linear pieces (queens, rooks, and bishops).
+
+\vspace{0.15cm}
+\noindent
+\begin{minipage}[t]{0.48\textwidth}
+  \centering
+  \begin{minipage}{0.58\linewidth}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{2pt}
+    \includegraphics[width=\linewidth]{build/diagrams_grayscale/3-3.png}
+  \end{minipage}\\
+  \vspace{1.0mm}
+  \textbf{Diagram 3-3: Blocking Concept}
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.48\textwidth}
+  \centering
+  \begin{minipage}{0.58\linewidth}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{2pt}
+    \includegraphics[width=\linewidth]{build/diagrams_grayscale/3-4.png}
+  \end{minipage}\\
+  \vspace{1.0mm}
+  \textbf{Diagram 3-4: After 1.Nc3}
+\end{minipage}
+
+\vspace{0.25cm}
+In Diagram 3-3, Black's bishop on d4 attacks the rook in the corner on a1. The rook has no safe flight squares. However, White can shield the rook by interposing the knight with \textbf{1.Nc3} (Diagram 3-4). If Black captures via \textbf{1...Bxc3}, White recaptures with \textbf{2.Kxc3}, resulting in an even trade of minor pieces (3 points for 3 points). White successfully preserves the rook and maintains equality.
+
+\vspace{0.30cm}
+\subsection*{Method 3: Defending (Adding a Defender)}
+\addcontentsline{toc}{subsection}{Method 3: Defending (Adding a Defender)}
+
+When an attacked unit cannot escape and the attack line cannot be blocked, guarding the piece with another unit ensures that any capture is met with an immediate recapture.
+
+\vspace{0.15cm}
+\noindent
+\begin{minipage}[t]{0.48\textwidth}
+  \centering
+  \begin{minipage}{0.58\linewidth}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{2pt}
+    \includegraphics[width=\linewidth]{build/diagrams_grayscale/3-5.png}
+  \end{minipage}\\
+  \vspace{1.0mm}
+  \textbf{Diagram 3-5: Defending Concept}
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.48\textwidth}
+  \centering
+  \begin{minipage}{0.58\linewidth}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{2pt}
+    \includegraphics[width=\linewidth]{build/diagrams_grayscale/3-6.png}
+  \end{minipage}\\
+  \vspace{1.0mm}
+  \textbf{Diagram 3-6: After 1.Kg1}
+\end{minipage}
+
+\vspace{0.25cm}
+In Diagram 3-5, White's knight on h1 is attacked by Black's bishop on a8. The knight is trapped in the corner and cannot move, and blocking the long diagonal is impossible. White must defend the piece directly by playing \textbf{1.Kg1} (Diagram 3-6). The king guards the knight. If Black plays \textbf{1...Bxh1}, White replies with \textbf{2.Kxh1}, completing an even minor piece exchange.
+
+\vspace{0.20cm}
+The following 12 test exercises combine all three defensive methods: running away, blocking, and defending. Always examine all candidate defenses to find the move that avoids material loss.
+
+\clearpage
+
+% =========================================================================
+% Exercises Page 1 (Exercises 3-1 to 3-6 - 3x2 Grid)
+% =========================================================================
+\section*{Exercises}
+\addcontentsline{toc}{section}{Exercises}
+\addcontentsline{toc}{subsection}{Exercises 3-1 to 3-6}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams_grayscale/ex3-1.png}{Ex. 3-1}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex3-2.png}{Ex. 3-2}{1 pt}{\(\blacksquare\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams_grayscale/ex3-3.png}{Ex. 3-3}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex3-4.png}{Ex. 3-4}{1 pt}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams_grayscale/ex3-5.png}{Ex. 3-5}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex3-6.png}{Ex. 3-6}{1 pt}{\(\blacksquare\)}%
+
+\vspace*{\fill}
+\clearpage
+
+% =========================================================================
+% Exercises Page 2 (Exercises 3-7 to 3-12 - 3x2 Grid)
+% =========================================================================
+\addcontentsline{toc}{subsection}{Exercises 3-7 to 3-12}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams_grayscale/ex3-7.png}{Ex. 3-7}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex3-8.png}{Ex. 3-8}{1 pt}{\(\blacksquare\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams_grayscale/ex3-9.png}{Ex. 3-9}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex3-10.png}{Ex. 3-10}{1 pt}{\(\blacksquare\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams_grayscale/ex3-11.png}{Ex. 3-11}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex3-12.png}{Ex. 3-12}{1 pt}{\(\blacksquare\)}%
+
+\vspace*{\fill}
+\clearpage
+
+% =========================================================================
+% Solutions Page 1 (Exercises 3-1 to 3-6)
+% =========================================================================
+\section*{Solutions}
+\addcontentsline{toc}{section}{Solutions}
+\addcontentsline{toc}{subsection}{Exercises 3-1 to 3-6}
+
+\vspace{0.25cm}
+\begin{multicols}{2}
+\raggedright
+
+\solutioncard{Ex. 3-1}{Exercise 1 (Guided 1)}{Intro to Defense \textbullet\ Running Away}{%
+\textbf{1.Ba6} \ptbadge{1 point}
+Running away to the a6-square is the only move that saves the bishop from capture by Black's king.
+}
+
+\solutioncard{Ex. 3-2}{Exercise 2 (Guided 2)}{Intro to Defense \textbullet\ Blocking}{%
+\textbf{1...Ne6} \ptbadge{1 point}
+Blocking the bishop's diagonal attack shields the rook on g8 and avoids losing the exchange. If White continues with \textbf{2.Bxe6}, Black recaptures with \textbf{2...dxe6} with an even trade.
+}
+
+\solutioncard{Ex. 3-3}{Exercise 3 (Guided 3)}{Intro to Defense \textbullet\ Defending}{%
+\textbf{1...Kb8} \ptbadge{1 point}
+Defending the trapped knight with the king prevents material loss. The knight has no safe flight squares due to White's c5 and d6 pawns controlling b6 and c7.
+}
+
+\columnbreak
+
+\solutioncard{Ex. 3-4}{Exercise 4}{Intro to Defense \textbullet\ Running Away}{%
+\textbf{1.Na3} \ptbadge{1 point}
+Escaping to a3 is the only safe retreat for the knight. Black's rook attacks the knight along the b-file, while Black's dark-squared bishop covers c3 and d2.
+}
+
+\solutioncard{Ex. 3-5}{Exercise 5}{Intro to Defense \textbullet\ Defending}{%
+\textbf{1.Rg1} \ptbadge{1 point}
+Defending the bishop on b1 with the rook is the only move that prevents material loss. The bishop is pinned to the first rank and attacked by Black's rook on b2.
+}
+
+\solutioncard{Ex. 3-6}{Exercise 6}{Intro to Defense \textbullet\ Defending}{%
+\textbf{1...Bd5} \ptbadge{1 point}
+Guarding the knight on g2 with the bishop prevents material loss. The knight is attacked by both white bishops, and \textbf{1...Bd5} ensures Black does not drop a minor piece.
+}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Solutions Page 2 (Exercises 3-7 to 3-12 & Scoring Rubric)
+% =========================================================================
+\section*{Solutions (continued)}
+\addcontentsline{toc}{subsection}{Exercises 3-7 to 3-12 \& Scoring Rubric}
+
+\vspace{0.25cm}
+\begin{multicols}{2}
+\raggedright
+
+\solutioncard{Ex. 3-7}{Exercise 7}{Intro to Defense \textbullet\ Defending}{%
+\textbf{1.Nd6} \ptbadge{1 point}
+Defending the central e4-pawn with the knight maintains material equality. Black's knight on f6 threatened the pawn, and \textbf{1.Nd6} actively guards it while improving the knight.
+}
+
+\solutioncard{Ex. 3-8}{Exercise 8}{Intro to Defense \textbullet\ Defending}{%
+\textbf{1...Ng6} \ptbadge{1 point}
+Guarding the trapped rook on h8 with the knight prevents the loss of a full rook to White's queen. After \textbf{1...Ng6}, White cannot capture on h8 without losing the queen.
+}
+
+\solutioncard{Ex. 3-9}{Exercise 9}{Intro to Defense \textbullet\ Running Away}{%
+\textbf{1.Qc6} \ptbadge{1 point}
+Retreating the queen to c6 avoids the rook attack safely. The alternative try \textbf{1.Rg6+ fxg6 2.Qxg6+} sheds a full rook for insufficient compensation.
+}
+
+\columnbreak
+
+\solutioncard{Ex. 3-10}{Exercise 10}{Intro to Defense \textbullet\ Blocking}{%
+\textbf{1...Nf6} \ptbadge{1 point}
+Interposing the knight shields the trapped rook on h8 from White's queen along the long diagonal, completely neutralizing the attack.
+}
+
+\solutioncard{Ex. 3-11}{Exercise 11}{Intro to Defense \textbullet\ Running Away}{%
+\textbf{1...Nc2} \ptbadge{1 point}
+Escaping to c2 is the only retreat square that avoids losing the knight to White's rook on d3. All other knight moves allow immediate capture.
+}
+
+\solutioncard{Ex. 3-12}{Exercise 12}{Intro to Defense \textbullet\ Blocking}{%
+\textbf{1...Bb7} \ptbadge{1 point}
+Challenging the bishop blocks the diagonal and avoids the loss of the exchange on a8. After \textbf{2.Bxb7+ Kxb7}, material remains equal.
+}
+
+\end{multicols}
+
+\vspace{0.8cm}
+\noindent{\Large\bfseries Scoring}\hfill{\normalsize\itshape (Maximum score: 12 points)}
+
+\vspace{0.35cm}
+{\centering
+\renewcommand{\arraystretch}{1.55}
+\begin{tabularx}{0.96\linewidth}{>{\raggedright\arraybackslash}m{4.2cm} >{\centering\arraybackslash}m{3.2cm} >{\raggedright\arraybackslash}X}
+\toprule
+\textbf{Score} & \textbf{Classification} & \textbf{Guidance} \\
+\midrule
+11 points and above & \textbf{Excellent} & Mastered basic defensive methods with precise board calculation. \\
+\midrule[0.3pt]
+9 points and above & \textbf{Good} & Sound defensive technique; verify escape squares and trade values carefully. \\
+\midrule[0.3pt]
+7 points & \textbf{Pass mark} & Standard defensive requirements achieved. \\
+\bottomrule
+\end{tabularx}\par
+}
+
+\vspace{0.55cm}
+{\centering
+\small\itshape If you scored less than 7 points, it is recommended to review the chapter theory and repeat the exercises solved incorrectly.\par
+}
+
+\end{document}
