@@ -22,10 +22,7 @@ def resolve_chapter_fens(ch_dir: str) -> Dict[str, str]:
     Sources: diagrams.json, lichess_exercises.json, build/temp_fens1.json, build/temp_fens2.json.
     """
     b_dir = os.path.join(ch_dir, "build", "diagrams")
-    if not os.path.exists(b_dir):
-        return {}
-
-    png_files = sorted([f for f in os.listdir(b_dir) if f.endswith(".png")])
+    png_files = sorted([f for f in os.listdir(b_dir) if f.endswith(".png")]) if os.path.exists(b_dir) else []
     if not png_files:
         diag_file = os.path.join(ch_dir, "diagrams.json")
         if os.path.exists(diag_file):
