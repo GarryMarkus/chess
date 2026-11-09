@@ -1,0 +1,386 @@
+[Event "Capturing Free Pieces - Exercise 01"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "1.21"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "8/r7/4kp2/7P/4p3/3bB3/2p5/2R1K3 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Capturing Free Pieces"]
+
+{ Test Exercise 1-1 (*): White to move. White has several captures. Examine candidate captures and locate the undefended piece. }
+1. Bxa7
+{ White wins the rook  for free. Award 5 points. [%csl Ga7][%cal We3a7] } ( 1.
+Rxc2 { Alternative capture attempt, but the piece is defended. } 1... Bxc2
+{ The piece is recaptured. } ) 1-0
+
+
+
+[Event "Capturing Free Pieces - Exercise 02"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "1.22"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "r1b2rk1/pp3ppp/2q5/1Q6/1b2pB2/5pP1/PPP2P1P/2KR1B1R w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Capturing Free Pieces"]
+
+{ Test Exercise 1-2 (*): White to move. White could capture Black’s queen but it is defended by the pawn. Find the unprotected piece. }
+1. Qxb4
+{ White wins the bishop  for free. Award 3 points. [%csl Gb4][%cal Wb5b4] } (
+1. Qxc6 { Alternative capture attempt, but the piece is defended. } 1... bxc6
+{ The piece is recaptured. } ) 1-0
+
+
+
+[Event "Capturing Free Pieces - Exercise 03"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "1.23"]
+[White "Black"]
+[Black "White"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "r2q1rk1/pb1n1p1p/1p2p1pb/3pP3/6Q1/PP1B4/1BPN1PPP/R3R1K1 b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Capturing Free Pieces"]
+
+{ Test Exercise 1-3 (*): Black to move. Black has multiple captures. Calculate each branch to locate the free piece. }
+1... Bxd2
+{ Black wins the knight  for free. Award 3 points. [%csl Gd2][%cal Wh6d2] } 0-1
+
+
+
+[Event "Capturing Free Pieces - Exercise 04"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "1.24"]
+[White "Black"]
+[Black "White"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "2kr1b1r/ppp3pp/4b3/2Nnpp2/8/2NP4/PPP2PPP/R1B2RK1 b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Capturing Free Pieces"]
+
+{ Test Exercise 1-4 (*): Black to move. Black can target two minor pieces. Determine which piece is undefended. }
+1... Bxc5
+{ Black wins the knight  for free. Award 3 points. [%csl Gc5][%cal Wf8c5] } (
+1... Nxc3 { Alternative capture attempt, but the piece is defended. } 2. bxc3
+{ The piece is recaptured. } ) 0-1
+
+
+
+[Event "Capturing Free Pieces - Exercise 05"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "1.25"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "2k3r1/pppq4/3p2n1/2bP2Br/3N1p2/6pP/PPP1Q1P1/2KR3R w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Capturing Free Pieces"]
+
+{ Test Exercise 1-5 (*): White to move. Scan across the board to spot the unprotected piece. }
+1. Qxh5
+{ White wins the rook  for free. Award 5 points. [%csl Gh5][%cal We2h5] } 1-0
+
+
+
+[Event "Capturing Free Pieces - Exercise 06"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "1.26"]
+[White "Black"]
+[Black "White"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "r2k3r/p2pp2p/1pb3p1/q1p5/Pn1bP3/1BNP1P2/2P3PP/R1BQ1R1K b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Capturing Free Pieces"]
+
+{ Test Exercise 1-6 (*): Black to move. Scan across the board to spot the unprotected piece. }
+1... Bxc3
+{ Black wins the knight  for free. Award 3 points. [%csl Gc3][%cal Wd4c3] } 0-1
+
+
+
+[Event "Capturing Free Pieces - Exercise 07"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "1.27"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "rnbq1rk1/p1p1ppbp/1p1p1np1/8/2PP1B2/6P1/PP1QPPBP/RN2K1NR w KQ - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Capturing Free Pieces"]
+
+{ Test Exercise 1-7 (*): White to move. Scan across the board to spot the unprotected piece. }
+1. Bxa8
+{ White wins the rook  for free. Award 5 points. [%csl Ga8][%cal Wg2a8] } 1-0
+
+
+
+[Event "Capturing Free Pieces - Exercise 08"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "1.28"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "2kr3r/1ppq2pp/p2bpp2/1Q1p4/P2P1P2/1nP1BN2/RP4PP/5RK1 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Capturing Free Pieces"]
+
+{ Test Exercise 1-8 (*): White to move. Scan across the board to spot the unprotected piece. }
+1. Qxb3
+{ White wins the knight  for free. Award 3 points. [%csl Gb3][%cal Wb5b3] } 1-0
+
+
+
+[Event "Capturing Free Pieces - Exercise 09"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "1.29"]
+[White "Black"]
+[Black "White"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "r3k2r/2p5/p1pqb1pb/4pp1p/7P/2NP1QP1/PPPB1P2/R4RK1 b kq - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Capturing Free Pieces"]
+
+{ Test Exercise 1-9 (*): Black to move. Scan across the board to spot the unprotected piece. }
+1... Bxd2
+{ Black wins the bishop  for free. Award 3 points. [%csl Gd2][%cal Wh6d2] } 0-1
+
+
+
+[Event "Capturing Free Pieces - Exercise 10"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "1.30"]
+[White "Black"]
+[Black "White"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "r2q1rk1/p4p1p/1pn3p1/2p2bN1/2B5/3PP3/PP4PP/1R1Q1RK1 b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Capturing Free Pieces"]
+
+{ Test Exercise 1-10 (*): Black to move. Scan across the board to spot the unprotected piece. }
+1... Qxg5
+{ Black wins the knight  for free. Award 3 points. [%csl Gg5][%cal Wd8g5] } 0-1
+
+
+
+[Event "Capturing Free Pieces - Exercise 11"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "1.31"]
+[White "Black"]
+[Black "White"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "r2q1rk1/pp2ppbp/2n3p1/1BPN4/3Pn1b1/4BN2/PP3PPP/2RQR1K1 b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Capturing Free Pieces"]
+
+{ Test Exercise 1-11 (*): Black to move. Scan across the board to spot the unprotected piece. }
+1... Qxd5
+{ Black wins the knight  for free. Award 3 points. [%csl Gd5][%cal Wd8d5] } 0-1
+
+
+
+[Event "Capturing Free Pieces - Exercise 12"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "1.32"]
+[White "Black"]
+[Black "White"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "4r1k1/6p1/6Rp/2Ppn3/p2B1P1P/P1P5/1r4P1/R5K1 b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Capturing Free Pieces"]
+
+{ Test Exercise 1-12 (*): Black to move. Scan across the board to spot the unprotected piece. }
+1... Nxg6
+{ Black wins the rook  for free. Award 5 points. [%csl Gg6][%cal We5g6] } 0-1
+
+
+
+[Event "Capturing Free Pieces - Exercise 13"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "1.33"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "r2q1rk1/ppp2ppp/2np1b2/3Q3b/2B1P3/2N2N1P/PP3PP1/R4RK1 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Capturing Free Pieces"]
+
+{ Test Exercise 1-13 (*): White to move. Scan across the board to spot the unprotected piece. }
+1. Qxh5
+{ White wins the bishop  for free. Award 3 points. [%csl Gh5][%cal Wd5h5] } 1-0
+
+
+
+[Event "Capturing Free Pieces - Exercise 14"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "1.34"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "2rNq1k1/7p/5pp1/pn6/6Q1/4P2P/5PP1/3R2K1 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Capturing Free Pieces"]
+
+{ Test Exercise 1-14 (*): White to move. Scan across the board to spot the unprotected piece. }
+1. Qxc8
+{ White wins the rook  for free. Award 5 points. [%csl Gc8][%cal Wg4c8] } 1-0
+
+
+
+[Event "Capturing Free Pieces - Exercise 15"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "1.35"]
+[White "Black"]
+[Black "White"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "r1bqkbnr/pp1n1ppp/4p3/2pp2N1/8/6P1/PPPPPPBP/RNBQ1RK1 b kq - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Capturing Free Pieces"]
+
+{ Test Exercise 1-15 (*): Black to move. Scan across the board to spot the unprotected piece. }
+1... Qxg5
+{ Black wins the knight  for free. Award 3 points. [%csl Gg5][%cal Wd8g5] } 0-1
+
+
+
+[Event "Capturing Free Pieces - Exercise 16"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "1.36"]
+[White "Black"]
+[Black "White"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "rnb2rk1/pp2ppbp/3p1np1/q5B1/2PN4/2NBP2P/PP3PP1/R2QK2R b KQ - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Capturing Free Pieces"]
+
+{ Test Exercise 1-16 (*): Black to move. Scan across the board to spot the unprotected piece. }
+1... Qxg5
+{ Black wins the bishop  for free. Award 3 points. [%csl Gg5][%cal Wa5g5] } 0-1
+
+
+
+[Event "Capturing Free Pieces - Exercise 17"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "1.37"]
+[White "Black"]
+[Black "White"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "2rr2k1/1p2b1pp/p2ppn2/8/1P2PP2/P5PP/1B2q1BK/2RQR3 b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Capturing Free Pieces"]
+
+{ Test Exercise 1-17 (*): Black to move. Scan across the board to spot the unprotected piece. }
+1... Qxb2
+{ Black wins the bishop  for free. Award 3 points. [%csl Gb2][%cal We2b2] } 0-1
+
+
+
+[Event "Capturing Free Pieces - Exercise 18"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "1.38"]
+[White "Black"]
+[Black "White"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "r5k1/3p1pbp/2p3p1/r1Pq4/PQ2p3/4P2P/R2B1PP1/2R3K1 b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Capturing Free Pieces"]
+
+{ Test Exercise 1-18 (*): Black to move. Scan across the board to spot the unprotected piece. }
+1... Qxa2
+{ Black wins the rook  for free. Award 5 points. [%csl Ga2][%cal Wd5a2] } 0-1
+
+
+
+[Event "Capturing Free Pieces - Exercise 19"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "1.39"]
+[White "Black"]
+[Black "White"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "rnbq1rk1/1pp2ppp/p7/3pp3/B5Q1/P1BP4/2P2PPP/R3K1NR b KQ - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Capturing Free Pieces"]
+
+{ Test Exercise 1-19 (*): Black to move. Scan across the board to spot the unprotected piece. }
+1... Bxg4
+{ Black wins the queen  for free. Award 9 points. [%csl Gg4][%cal Wc8g4] } 0-1
+
+
+
+[Event "Capturing Free Pieces - Exercise 20"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "1.40"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "r2qk2r/ppp3pp/4bp2/2bnp3/2BnN3/3P1N2/PPPB1PPP/R2QK2R w KQkq - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Capturing Free Pieces"]
+
+{ Test Exercise 1-20 (*): White to move. Scan across the board to spot the unprotected piece. }
+1. Nxc5
+{ White wins the bishop  for free. Award 3 points. [%csl Gc5][%cal We4c5] } 1-0
+
+
+

@@ -1,6 +1,6 @@
 {
   "1-1": {
-    "fen": "r3r1k1/ppp2pp1/5n2/1q6/1b6/3P4/PPPQBNPP/R4RK1 b - - 0 1",
+    "fen": "r3r1k1/ppp2pp1/5n2/1q6/1b6/3P4/PPQBNPPP/R4RK1 b - - 0 1",
     "to_move": "Black",
     "source": "Peter Giannatos, Theory Diagram 1",
     "lines": [
@@ -14,7 +14,7 @@
     "solution": "1...Rxe2 Black wins the undefended knight on e2 for free."
   },
   "1-2": {
-    "fen": "r5k1/ppp2pp1/5n2/1q6/1b6/3P4/PPPQrPPP/R4RK1 w - - 0 2",
+    "fen": "r5k1/ppp2pp1/5n2/1q6/1b6/3P4/PPQBrPPP/R4RK1 w - - 0 2",
     "to_move": "White",
     "source": "Peter Giannatos, Theory Diagram 2",
     "lines": [
@@ -28,7 +28,7 @@
     "solution": "Position following 1...Rxe2. Black has won the knight."
   },
   "example": {
-    "fen": "r3r1k1/ppp2pp1/5n2/1q6/1b6/3P4/PPPQBNPP/R4RK1 b - - 0 1",
+    "fen": "r3r1k1/ppp2pp1/5n2/1q6/1b6/3P4/PPQBNPPP/R4RK1 b - - 0 1",
     "to_move": "Black",
     "source": "Peter Giannatos, Guided Practice 2021",
     "lines": [
