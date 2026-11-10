@@ -1,0 +1,152 @@
+{
+  "ch06_d001": {
+    "fen": "r1bqkbnr/pppp1ppp/2n5/1B2p3/4P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 3 3",
+    "to_move": "Black",
+    "title": "Game 6: Zeissl – Walthoffen (after 3.Bb5)",
+    "source": "Part 01 (The Kingside Attack), Game 06 (Vienna 1899)",
+    "lines": [
+      [
+        "f5"
+      ]
+    ]
+  },
+  "ch06_d002": {
+    "fen": "r1bqkbnr/pppp2pp/2n5/1B2p3/3Pp3/5N2/PPP2PPP/RNBQK2R w KQkq - 0 5",
+    "to_move": "White",
+    "title": "Game 6: Zeissl – Walthoffen (after 4...fxe4)",
+    "source": "Part 01 (The Kingside Attack), Game 06 (Vienna 1899)",
+    "lines": [
+      [
+        "Nxe5",
+        "Nxe5",
+        "dxe5",
+        "c6"
+      ],
+      [
+        "Nxe5",
+        "d6",
+        "Nxc6",
+        "bxc6",
+        "Bxc6+"
+      ],
+      [
+        "Nxe5",
+        "d5",
+        "Nxc6",
+        "bxc6",
+        "Bxc6+"
+      ],
+      [
+        "Bxc6",
+        "dxc6",
+        "Nxe5"
+      ]
+    ]
+  },
+  "ch06_d003": {
+    "fen": "r1bqkbnr/pp1p2pp/2p5/1B2P3/4p3/8/PPP2PPP/RNBQK2R w KQkq - 0 7",
+    "to_move": "White",
+    "title": "Game 6: Zeissl – Walthoffen (after 6...c6!)",
+    "source": "Part 01 (The Kingside Attack), Game 06 (Vienna 1899)",
+    "lines": [
+      [
+        "Bc4",
+        "Qa5+",
+        "Nc3",
+        "Qxe5"
+      ],
+      [
+        "Be2"
+      ]
+    ]
+  },
+  "ch06_d004": {
+    "fen": "r1b1kbnr/pp1p2pp/2p5/4q3/2B1p3/2N5/PPP2PPP/R1BQK2R w KQkq - 0 9",
+    "to_move": "White",
+    "title": "Game 6: Zeissl – Walthoffen (after 8...Qxe5)",
+    "source": "Part 01 (The Kingside Attack), Game 06 (Vienna 1899)",
+    "lines": [
+      [
+        "O-O",
+        "d5",
+        "Bb3",
+        "Nf6",
+        "Be3"
+      ],
+      [
+        "O-O",
+        "d5",
+        "Be2"
+      ]
+    ]
+  },
+  "ch06_d005": {
+    "fen": "r1b1kb1r/pp4pp/2p2n2/3pq3/4p3/1BN1B3/PPP2PPP/R2Q1RK1 b kq - 3 11",
+    "to_move": "Black",
+    "title": "Game 6: Zeissl – Walthoffen (after 11.Be3)",
+    "source": "Part 01 (The Kingside Attack), Game 06 (Vienna 1899)",
+    "lines": [
+      [
+        "Bd6",
+        "g3",
+        "Bg4"
+      ],
+      [
+        "Bd6",
+        "f4",
+        "exf3",
+        "Qxf3",
+        "Qxh2+",
+        "Kf2",
+        "Bg4"
+      ],
+      [
+        "Bd6",
+        "g3",
+        "h5"
+      ]
+    ]
+  },
+  "ch06_d006": {
+    "fen": "r3k2r/pp4pp/2pb1n2/3pq3/4p1b1/1BN1B1P1/PPP2P1P/R2Q1RK1 w kq - 1 13",
+    "to_move": "White",
+    "title": "Game 6: Zeissl – Walthoffen (after 12...Bg4)",
+    "source": "Part 01 (The Kingside Attack), Game 06 (Vienna 1899)",
+    "lines": [
+      [
+        "Qd2",
+        "Bf3",
+        "Bf4"
+      ],
+      [
+        "Ne2",
+        "Qh5",
+        "Re1",
+        "Qh3"
+      ]
+    ]
+  },
+  "ch06_d007": {
+    "fen": "r3k2r/pp4pp/2pb1n2/3pq3/4pB2/1BN2bP1/PPPQ1P1P/R4RK1 b kq - 4 14",
+    "to_move": "Black",
+    "title": "Game 6: Zeissl – Walthoffen (after 14.Bf4)",
+    "source": "Part 01 (The Kingside Attack), Game 06 (Vienna 1899)",
+    "lines": [
+      [
+        "Qf5",
+        "Nd1",
+        "Qh3",
+        "Ne3",
+        "Ng4",
+        "Rfc1",
+        "Qxh2+"
+      ],
+      [
+        "Qe7",
+        "Bxd6",
+        "Qxd6",
+        "Qf4"
+      ]
+    ]
+  }
+}
