@@ -1,0 +1,319 @@
+\documentclass[11pt,twoside]{article}
+\usepackage[a4paper, margin=1.8cm]{geometry}
+\usepackage{fontspec}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+\usepackage{tocloft}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{tcolorbox}
+\usepackage{chess_macros}
+
+\raggedright
+\pagestyle{plain}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\renewcommand{\diagramscale}{0.82\linewidth}
+\setlength{\columnsep}{0.9cm}
+
+% Dotted leaders and depth for Table of Contents
+\setcounter{tocdepth}{2}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftsubsecleader}{\cftdotfill{\cftdotsep}}
+\setlength{\cftbeforesecskip}{8pt plus 2pt minus 1pt}
+\setlength{\cftbeforesubsecskip}{4pt plus 1pt minus 1pt}
+
+\begin{document}
+
+% Clean cover page standard (hierarchical sortable labeling):
+% MODULE_TITLE = "Part XX --- Game YY"
+% GAME_MATCHUP  = "White vs. Black"
+% GAME_METADATA = "Section Theme \textbullet\ Opening (ECO) --- City Year"
+% Author credit strictly "Garry Markus" with zero external book title or source author.
+\begin{titlepage}
+    \centering
+    \vspace*{7.2cm}
+    {\huge \textbf{Part 01 --- Game 06}\par}
+    \vspace{0.7cm}
+    {\LARGE \textbf{Zeissl vs. Walthoffen}\par}
+    \vspace{0.4cm}
+    {\large The Kingside Attack \textbullet\ Ruy Lopez (C63) --- Vienna 1899\par}
+    \vspace{1.5cm}
+    {\Large Garry Markus\par}
+    \vfill
+\end{titlepage}
+
+\clearpage
+\pagenumbering{roman}
+\tableofcontents
+
+\vspace{0.8cm}
+\section*{Game Overview \& Pedagogical Themes}
+\addcontentsline{toc}{section}{Game Overview \& Pedagogical Themes}
+
+This game study investigates premature central overextension, the lasting danger of castling into an open kingside attack, and ruthless piece penetration into weakened color complexes through the 1899 Vienna encounter between Zeissl and Walthoffen. Opening with a Ruy Lopez, the struggle illustrates how stripping away the defender's kingside knight allows Black to provoke an incurable pawn advance (\mbox{12.~g3}) and infiltrate both newly created light-square holes with bishop and queen for checkmate.
+
+\begin{itemize}[leftmargin=1.5em]
+    \item \textbf{Purposeful Development (\mbox{2.~Nf3}):} Placing the knight on f3 claims central squares, clears kingside castling, shields the future king, and attacks Black's central pawn with tempo.
+    \item \textbf{Principled Pawn Exceptions (\mbox{6\dots c6!}):} Pawn moves in the opening are justified when they strike an enemy piece with tempo, recover a lost beat, open key queen diagonals, and prepare material gain.
+    \item \textbf{Concealing King Intentions (\mbox{9.~O-O}):} Routine kingside castling invites a ready-made storm once the f3-defender has been eliminated; delaying commitment kept queenside castling available.
+    \item \textbf{Steinitz's Concept of Holes (\mbox{12.~g3}):} Advancing a shield pawn leaves permanent light-square holes (\mbox{f3} and \mbox{h3}) that enemy pieces can occupy without fear of pawn eviction.
+    \item \textbf{Refusing Exchanges to Force Penetration (\mbox{14\dots Qf5!}):} Declining defensive simplifications lets the attacker occupy both weak holes (\mbox{13\dots Bf3}, \mbox{15\dots Qh3}) and conclude with mate.
+\end{itemize}
+
+\clearpage
+\pagenumbering{arabic}
+\setcounter{page}{1}
+
+% =========================================================================
+% Section 1: Opening Tension & Central Overextension (Moves 1-4)
+% =========================================================================
+\section*{1. Opening Tension \& Central Overextension}
+\addcontentsline{toc}{section}{1. Opening Tension \& Central Overextension}
+
+Classical development aims at active central sway, rapid mobilization, and safe shelter before initiating sharp central collisions.
+
+\vspace{0.2cm}
+\begin{multicols}{2}
+
+\noindent\textbf{1. e4 e5} \\
+Even classic strategic treatises wrapped in dense geometric jargon arrive at one clear verdict: 1.~e4 is White's finest initial stroke. Black replies symmetrically to claim a fair share of vital central squares while freeing the queen and dark-squared bishop immediately.
+
+\vspace{0.15cm}
+\noindent\textbf{2. Nf3 Nc6} \\
+Played with confidence, no stronger opening move exists for White: the knight reaches its ideal square in one stroke, pressures two central squares, gains maximum central mobility, clears the kingside for castling, defends the castled king ideally, and arrives attacking e5. Black develops soundly while guarding the pawn.
+
+\vspace{0.15cm}
+\noindent\textbf{3. Bb5 f5} \\
+Restraining the defender of e5 (Diagram 1). Taking on c6 wins no pawn immediately because 4.~Bxc6 dxc6 5.~Nxe5 Qd4 recovers it, yet pin pressure intensifies once Black moves the d-pawn. With 3\dots f5, Black attempts boldly to seize the initiative by luring White into surrendering the center via exf5.
+
+\vspace{0.15cm}
+\noindent\textbf{4. d4 fxe4} \\
+Aggressive players favor countering immediately in the center; dynamic 4.~Nc3 seeks active piece-play, whereas conservative 4.~d3 guards e4 so White keeps a central pawn after exchanges. Capturing on e4 seeks primarily to evict White's strong f3-knight (Diagram 2).
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{Black to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch06_d001.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 1: Position after 3. Bb5}
+
+\vspace{0.4cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch06_d002.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 2: Position after 4\dots fxe4}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 2: Exploiting Premature Expansion (Moves 5-8)
+% =========================================================================
+\section*{2. Exploiting Premature Expansion}
+\addcontentsline{toc}{section}{2. Exploiting Premature Expansion}
+
+When an over-energetic central push fails to earn tangible gains, concrete counter-threats on exposed squares swiftly transfer the initiative to the defender.
+
+\vspace{0.2cm}
+\begin{multicols}{2}
+
+\noindent\textbf{5. Nxe5 Nxe5} \\
+Recovering the pawn while preventing both 5\dots d6 and 5\dots d5 (either allows 6.~Nxc6 bxc6 7.~Bxc6+ winning the exchange). White also holds a tempting threat of 6.~Bxc6 dxc6 7.~Qh5+ Ke7 8.~Qf7+ Kd6 9.~Nc4\#, though premature mating raids normally rebound with loss of time or material. Safer was 5.~Bxc6 dxc6 6.~Nxe5. Black's capture strips White's finest kingside defender and ends combinative dreams.
+
+\vspace{0.15cm}
+\noindent\textbf{6. dxe5 c6!} \\
+Having earned nothing from 4.~d4 (4.~Nc3 was superior), White faces a purposeful pawn thrust (Diagram 3). Four clear reasons justify 6\dots c6!:
+\begin{itemize}[leftmargin=1.0em, itemsep=1pt, parsep=0pt]
+  \item Driving off the bishop stops a check when the d-pawn advances.
+  \item White's bishop must retreat, compensating Black's pawn tempo.
+  \item The d8--a5 diagonal opens cleanly for the black queen.
+  \item Attacking the bishop wins a pawn---and as Steinitz remarked, a pawn is worth a little trouble.
+\end{itemize}
+
+\vspace{0.15cm}
+\noindent\textbf{7. Bc4 Qa5+ 8. Nc3 Qxe5} \\
+Developing to e2 suited kingside defense better without the f3-knight. Black's double attack hits king and e5-pawn; after White blocks naturally, Black claims the pawn and steers toward White's stripped kingside (Diagram 4).
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch06_d003.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 3: Position after 6\dots c6!}
+
+\vspace{0.4cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch06_d004.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 4: Position after 8\dots Qxe5}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 3: Carving Light-Square Holes (Moves 9-12)
+% =========================================================================
+\section*{3. Carving Light-Square Holes}
+\addcontentsline{toc}{section}{3. Carving Light-Square Holes}
+
+Castling into an unguarded flank gives the attacker a fixed target; forcing a shield pawn forward creates incurable weak squares no pawn can ever protect again.
+
+\vspace{0.2cm}
+\begin{multicols}{2}
+
+\noindent\textbf{9. O-O d5!} \\
+Plausible---and bad! Discretion favored concealing king plans, mobilizing queenside pieces, and castling later, perhaps queenside. Black seizes central ground, evicts White's bishop, and frees the c8-bishop in a single move.
+
+\vspace{0.15cm}
+\noindent\textbf{10. Bb3 Nf6} \\
+Here too 10.~Be2, overlooking both diagonals defensively, remained preferable. Black organizes the kingside assault in classic style simply by developing another piece.
+
+\vspace{0.15cm}
+\noindent\textbf{11. Be3 Bd6!} \\
+Partly stopping 11\dots Bc5 and eyeing 12.~Bd4 or 12.~Qd4 to drive off Black's centralized queen (Diagram 5). Black's reply carries far greater depth than mating pressure on h2: its ulterior aim is forcing one defending kingside pawn to step forward and leave an incurable weakness.
+
+\vspace{0.15cm}
+\noindent\textbf{12. g3 Bg4!} \\
+Virtually forced, since 12.~f4 falls to 12\dots exf3 13.~Qxf3 Qxh2+ 14.~Kf2 Bg4 winning outright. Choosing piece pressure over 12\dots h5 followed by \dots h4, Black exploits Steinitz's concept of ``holes'': advancing 12.~g3 left f3 and h3 forever unguardable by white pawns. Attacking the queen prepares immediate penetration onto f3 (Diagram 6).
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{Black to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch06_d005.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 5: Position after 11. Be3}
+
+\vspace{0.4cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch06_d006.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 6: Position after 12\dots Bg4}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 4: Piece Penetration & Checkmate (Moves 13-17)
+% =========================================================================
+\section*{4. Piece Penetration \& Checkmate}
+\addcontentsline{toc}{section}{4. Piece Penetration \& Checkmate}
+
+\vspace{0.2cm}
+\begin{multicols}{2}
+
+\noindent\textbf{13. Qd2 Bf3} \\
+As good a reply as White possesses. Blocking with 13.~Ne2 meets 13\dots Qh5 attacking the knight again and forcing 14.~Re1, whereupon 14\dots Qh3 plants the queen in one hole before 15\dots Bf3 occupies the other for mate on g2. After 13.~Qd2, Black settles directly into f3 as the second phase of penetration.
+
+\vspace{0.15cm}
+\noindent\textbf{14. Bf4 Qf5!} \\
+Hoping for simplifying relief via 14\dots Qe7 15.~Bxd6 Qxd6 16.~Qf4 (Diagram 7). Instead, White now faces a forced mate in a few moves: ignoring the bishop completely, Black reroutes the queen toward h3 for a death grip on the light squares.
+
+\vspace{0.15cm}
+\noindent\textbf{15. Nd1 Qh3} \\
+White's sole defensive try aims to bring the knight to e3 to guard g2. Occupying the second light-square hole threatens immediate mate on g2.
+
+\vspace{0.15cm}
+\noindent\textbf{16. Ne3 Ng4} \\
+Defending g2 introduces an even sharper mate threat on h2 as every black piece infiltrates the weakened light squares seamlessly.
+
+\vspace{0.15cm}
+\noindent\textbf{17. Rfc1 Qxh2+ (0--1)} \\
+Clearing an emergency square on f1 offers no escape: sweeping away h2 with check forces checkmate on the very next move.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{Black to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch06_d007.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 7: Position after 14. Bf4}
+
+\vspace{0.4cm}
+\begin{tcolorbox}[colback=black!3!white, colframe=black!60!white, title=Master Class Takeaways]
+\small\raggedright
+\textbf{1. Safeguard King Shelter:} Missing the f3-knight and castling early (\mbox{9.~O-O}) exposed White to decisive kingside pressure.
+
+\vspace{2pt}
+\textbf{2. Avoid Creating Holes:} Once \mbox{12.~g3} stepped forward, f3 and h3 became permanent unguarded light-square outposts.
+
+\vspace{2pt}
+\textbf{3. Infiltrate Weak Complexes:} Declining trades (\mbox{14\dots Qf5!}) let Black sink bishop and queen onto f3 and h3 for unstoppable mate.
+\end{tcolorbox}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 5: Analytical Synopsis & Review Questions
+% =========================================================================
+\section*{5. Analytical Synopsis \& Review Questions}
+\addcontentsline{toc}{section}{5. Analytical Synopsis \& Review Questions}
+
+\begin{tcolorbox}[colback=black!2!white, colframe=black!50!white, title=Model Game Scorecard]
+\begin{tabularx}{\linewidth}{l X l X}
+\textbf{White:} & Zeissl & \textbf{Black:} & Walthoffen \\
+\textbf{Event:} & Vienna, 1899 & \textbf{Opening:} & Ruy Lopez (C63) \\
+\textbf{Result:} & 0--1 (Black wins) & \textbf{Moves:} & 17 moves (34 ply) \\
+\end{tabularx}
+\end{tcolorbox}
+
+\vspace{0.25cm}
+\begin{tcolorbox}[colback=black!2!white, colframe=black!45!white, title=Complete Game Score]
+\small\raggedright
+\mbox{1.~e4 e5} \quad \mbox{2.~Nf3 Nc6} \quad \mbox{3.~Bb5 f5} \quad \mbox{4.~d4 fxe4} \quad \mbox{5.~Nxe5 Nxe5} \quad \mbox{6.~dxe5 c6!} \quad \mbox{7.~Bc4 Qa5+} \quad \mbox{8.~Nc3 Qxe5} \quad \mbox{9.~O-O d5!} \quad \mbox{10.~Bb3 Nf6} \quad \mbox{11.~Be3 Bd6!} \quad \mbox{12.~g3 Bg4!} \quad \mbox{13.~Qd2 Bf3} \quad \mbox{14.~Bf4 Qf5!} \quad \mbox{15.~Nd1 Qh3} \quad \mbox{16.~Ne3 Ng4} \quad \mbox{17.~Rfc1 Qxh2+} \textbf{0--1}
+\end{tcolorbox}
+
+\vspace{0.3cm}
+\subsection*{Key Conceptual Questions}
+
+\begin{enumerate}[leftmargin=1.8em, itemsep=4pt]
+    \item \textbf{Why did 6\dots c6! justify violating the opening principle against extra pawn moves?} \\
+    Chasing the b5-bishop prevented a check when Black pushed d5, compensated for the pawn tempo via the bishop's retreat, opened the d8--a5 diagonal for 7\dots Qa5+, and won the stranded e5-pawn.
+
+    \item \textbf{What made 9.~O-O a strategic mistake compared with delaying castling?} \\
+    Having already traded off the f3-defender, castling kingside placed White's king directly in the path of Black's bishop-and-queen battery while discarding the flexible option of castling queenside.
+
+    \item \textbf{How did 11\dots Bd6! exploit Steinitz's theory of holes against White's kingside?} \\
+    Forcing 12.~g3 (since 12.~f4 loses to 12\dots exf3) permanently stripped f3 and h3 of pawn defense, creating incurable light-square holes that no white pawn could ever contest.
+
+    \item \textbf{Why did 14\dots Qf5! triumph cleanly over White's defensive idea after 14.~Bf4?} \\
+    Declining to capture on f4 or retreat passively to e7 kept the black queen active, allowing Black to pair 13\dots Bf3 with 15\dots Qh3 and 16\dots Ng4 for unstoppable mate on g2 or h2.
+\end{enumerate}
+
+\vfill
+\begin{center}
+\small\textit{End of Part 01 --- Game 06 --- Zeissl vs. Walthoffen (Vienna 1899)}
+\end{center}
+
+\end{document}

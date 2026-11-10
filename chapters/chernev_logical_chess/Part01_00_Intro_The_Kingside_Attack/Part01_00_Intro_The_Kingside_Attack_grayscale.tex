@@ -1,0 +1,194 @@
+\documentclass[11pt,twoside]{article}
+\usepackage[a4paper, margin=1.8cm]{geometry}
+\usepackage{fontspec}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+\usepackage{tocloft}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{tcolorbox}
+\usepackage{chess_macros}
+
+\raggedright
+\pagestyle{plain}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\renewcommand{\diagramscale}{0.82\linewidth}
+\setlength{\columnsep}{0.9cm}
+
+% Dotted leaders and depth for Table of Contents
+\setcounter{tocdepth}{2}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftsubsecleader}{\cftdotfill{\cftdotsep}}
+\setlength{\cftbeforesecskip}{8pt plus 2pt minus 1pt}
+\setlength{\cftbeforesubsecskip}{4pt plus 1pt minus 1pt}
+
+\begin{document}
+
+% Clean cover page: section hierarchy, conceptual topic title,
+% scope subtitle, and "Garry Markus" only (no external book title or source author).
+\begin{titlepage}
+    \centering
+    \vspace*{7.2cm}
+    {\huge \textbf{Part 01 --- Intro}\par}
+    \vspace{0.7cm}
+    {\LARGE \textbf{The Kingside Attack}\par}
+    \vspace{0.4cm}
+    {\large Foundational Principles \& Thematic Survey of Games 01--16\par}
+    \vspace{1.5cm}
+    {\Large Garry Markus\par}
+    \vfill
+\end{titlepage}
+
+\clearpage
+\pagenumbering{roman}
+\tableofcontents
+
+\vspace{0.8cm}
+\section*{Section Overview \& Pedagogical Themes}
+\addcontentsline{toc}{section}{Section Overview \& Pedagogical Themes}
+
+This introductory module presents the foundational mechanics behind classical kingside attacking play before examining Games 01 through 16 in detail. Rather than treating brilliant sacrifices and mating combinations as inexplicable strokes of inspiration, it reveals the exact structural preconditions that make such attacks possible.
+
+\begin{itemize}[leftmargin=1.5em]
+    \item \textbf{The Resilient Castled Shelter:} While the castled king remains guarded by a minor piece on f3 (or f6) and an undisturbed phalanx of three wing pawns, direct sacrificial breakthroughs rarely succeed.
+    \item \textbf{Creating \& Inducing Targets:} Advancing the h-pawn or g-pawn---whether played voluntarily to avoid pins and chase enemy pieces, or induced by calculated threats---loosens the fortress and yields exploitable hooks.
+    \item \textbf{Square-Complex \& Defender Erosion:} Pushing wing pawns strips defense from neighboring light or dark squares, while exchanging or deflecting the knight guardian leaves the monarch defenseless.
+    \item \textbf{Roadmap Across Sixteen Master Studies:} Games 01--05 examine h-pawn weaknesses, Games 06--10 investigate g-pawn and color-complex holes, Games 11--14 trace multi-pawn chipping and knight removal, and Games 15--16 illustrate fatal penalties for leaving the king uncastled in the center.
+\end{itemize}
+
+\clearpage
+\pagenumbering{arabic}
+\setcounter{page}{1}
+
+% =========================================================================
+% Section 1: Anatomy of a Kingside Attack
+% =========================================================================
+\section*{1. How \& When a Kingside Attack Begins}
+\addcontentsline{toc}{section}{1. How \& When a Kingside Attack Begins}
+
+\begin{multicols}{2}
+
+The popular kingside attack exerts an enduring fascination because it showcases combinative chess at its sharpest: crisp sacrifices, unexpected tactical strokes, and relentless play aimed directly at checkmate. Yet a practical student naturally asks when and how such an assault begins, and whether the attacker must merely wait for a flash of inspiration.
+
+\vspace{0.2cm}
+The true answer lies in understanding defensive pawn geometry. In the adjacent diagram, the king sits safely castled behind the rook on f1, a guarding knight on f3, and an unbroken wall of three pawns along the second rank. So long as these four defenders stand unmoved on their original posts, the fortress offers maximum resistance to tactical storms.
+
+\vspace{0.2cm}
+The instant that protective screen alters its shape, however, the structure loosens and forfeits its cohesion. That change arises in one of two characteristic ways:
+
+\begin{itemize}[leftmargin=1.1em]
+  \item \textbf{Voluntary Concessions:} A defender instinctively advances h2--h3 to chase away or prevent a bishop pin, or pushes g2--g3 to dislodge an active enemy piece.
+  \item \textbf{Induced Weaknesses:} Where the defender refuses to loosen the pawns freely, master strategy relies on calculated threats against castled squares to \textit{compel} the h-pawn or g-pawn forward.
+\end{itemize}
+
+\vspace{0.2cm}
+Once either wing pawn steps forward, it cannot retreat. The displaced pawn becomes a physical contact point---a tactical \textit{hook}---while the squares it once guarded fall under lasting attack. It is from this structural flaw that brilliant sacrificial combinations emerge cleanly over the board.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{Undisturbed Fortress}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/p01_ch00_d001.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 1: Ideal Castled Defensive Setup}
+
+\vspace{0.45cm}
+\begin{tcolorbox}[colback=black!3!white, colframe=black!60!white, title=The Core Secret of the Kingside Attack]
+\small\raggedright
+\textbf{1. The Anchor Defenders:} An unmoved f3-knight and intact f2--g2--h2 pawn barrier shield the castled monarch from direct assault.
+
+\vspace{2pt}
+\textbf{2. Hooks Create Targets:} Any advance of the h-pawn or g-pawn creates an immediate lever for bishop or knight sacrifices.
+
+\vspace{2pt}
+\textbf{3. Weakened Square Complexes:} When the g-pawn steps forward, neighboring light or dark squares lose pawn surveillance and invite queen and minor-piece invasion.
+\end{tcolorbox}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 2: Survey of Part 01 Games (01-10)
+% =========================================================================
+\section*{2. Structural Pawn-Hook Themes (Games 01--10)}
+\addcontentsline{toc}{section}{2. Structural Pawn-Hook Themes (Games 01--10)}
+
+The opening ten encounters of this section demonstrate how premature, voluntary, or provoked wing-pawn pushes create the decisive targets of master attacking play.
+
+\subsection*{2.1 Exploiting Voluntary \& Induced h-Pawn Advances (Games 01--05)}
+\addcontentsline{toc}{subsection}{2.1 Exploiting Voluntary \& Induced h-Pawn Advances (Games 01--05)}
+
+\begin{itemize}[leftmargin=1.4em]
+    \item \textbf{Game 01 --- von Scheve vs. Teichmann (Berlin 1907):} White pushes the h-pawn instinctively to prevent a pin. Teichmann fixes immediately upon the pawn that stepped out of line, transforms it into an attacking target, and ultimately sacrifices a bishop on h3 to tear open avenues for the remaining forces.
+    \item \textbf{Game 02 --- Liubarski vs. Soultanb\'eieff (Li\`ege 1928):} After White again advances the h-pawn out of fear of a pin, Black punishes the concession with an active kingside pawn thrust anchored by \dots h6!---illustrating why a dynamic attacking wing push succeeds where a passive preventive move fails.
+    \item \textbf{Game 03 --- Colle vs. Delvaux (Gand-Terneuzen 1929):} Colle first compels \dots h6 and then skillfully provokes \dots g6, fracturing Black's pawn configuration so a crushing knight sacrifice demolishes the weakened shelter.
+    \item \textbf{Game 04 --- Blackburne vs. Blanchard (London 1891):} Black plays \dots h6 of free choice to forestall an imaginary threat. Blackburne sacrifices a bishop to eliminate the indiscreet h-pawn and storms straight into the enemy king's camp.
+    \item \textbf{Game 05 --- Ruger vs. Gebhard (Dresden 1915):} Reveals the penalty for castling prematurely while neglecting central control. When Black compounds those errors by attacking an intruding piece with \dots h6, a swift sacrifice rips open a file against the monarch.
+\end{itemize}
+
+\vspace{0.35cm}
+\subsection*{2.2 Weakening Light \& Dark Squares with the g-Pawn (Games 06--10)}
+\addcontentsline{toc}{subsection}{2.2 Weakening Light \& Dark Squares with the g-Pawn (Games 06--10)}
+
+\begin{itemize}[leftmargin=1.4em]
+    \item \textbf{Game 06 --- Zeissl vs. Walthoffen (Vienna 1899):} Untimely castling combined with disregard for the center forces White into playing g3, fatally weakening the kingside light squares left unguarded by the pawn so Black's pieces infiltrate directly toward the king.
+    \item \textbf{Game 07 --- Spielmann vs. Wahle (Vienna 1926):} Black advances the g-pawn to deny a knight outpost near the king. This deprives Black's own f6-knight of stout pawn backing and creates surrounding square weaknesses that Spielmann's forces occupy before delivering checkmate.
+    \item \textbf{Game 08 --- Przepiorka vs. Proke\v{s} (Budapest 1929):} Forced \dots g6 leaves severe dark-square holes near the monarch; Przepiorka takes the methodical precaution of eliminating the enemy dark-squared bishop first to accentuate the color weakness prior to launching the decisive blow.
+    \item \textbf{Game 09 --- Znosko-Borovsky vs. Mackenzie (Weston-super-Mare 1924):} Black chooses \dots g6 to bar a knight from penetrating enemy territory---achieving that local goal only at the expense of chronic dark-square fragility around the king, where White's pieces rotate with lethal ease.
+    \item \textbf{Game 10 --- Tarrasch vs. Eckart (Nuremberg 1889):} An incisive warning against mechanical play. Compelled to weaken the perimeter with \dots f5 and then \dots g6, Black succumbs to a bishop sacrifice that sweeps away every remaining pawn guard in front of the king.
+\end{itemize}
+
+\clearpage
+
+% =========================================================================
+% Section 3: Chipping Defenses & Uncastled Kings (Games 11-16)
+% =========================================================================
+\section*{3. Escalating Attacks \& Uncastled Monarchs (Games 11--16)}
+\addcontentsline{toc}{section}{3. Escalating Attacks \& Uncastled Monarchs (Games 11--16)}
+
+The closing six games extend these motifs from multi-stage pawn erosion and removal of key defenders to direct punishment when a side fails to shelter its king altogether.
+
+\subsection*{3.1 Chipping Away Castled Defenders (Games 11--14)}
+\addcontentsline{toc}{subsection}{3.1 Chipping Away Castled Defenders (Games 11--14)}
+
+\begin{itemize}[leftmargin=1.4em]
+    \item \textbf{Game 11 --- Flohr vs. Pitschak (Bilin 1930):} A crisp attacking miniature demonstrating how to chip away at the king's guards step by step: Pitschak forces the g-pawn forward, then the h-pawn, and crashes through the breached barrier with a queen sacrifice.
+    \item \textbf{Game 12 --- Pitschak vs. Flohr (Liebwerda 1934):} White plays h3 to evict a bishop, forfeiting the loose pawn and granting Flohr's queen immediate entry close to the white king; concentrated tactical pressure soon reduces White to a single solitary pawn defender.
+    \item \textbf{Game 13 --- Dobias vs. Podgorny (Prague 1952):} Dobias forces first the g-pawn and then the h-pawn to abandon their posts, before subtly undermining the fractured defensive formation until it collapses under combined piece pressure.
+    \item \textbf{Game 14 --- Tarrasch vs. Mieses (Berlin 1916):} Demonstrates direct elimination of the castled king's premier guardian: Tarrasch destroys the f6-knight while disrupting the g-pawn structure in the process, preparing a lucid finish crowned by a quiet pawn move.
+\end{itemize}
+
+\vspace{0.35cm}
+\subsection*{3.2 Penalty for Neglecting King Safety (Games 15--16)}
+\addcontentsline{toc}{subsection}{3.2 Penalty for Neglecting King Safety (Games 15--16)}
+
+Strictly speaking, the closing two examples do not fall inside the category of attacks directed against a castled position. They are paired here to reveal the devastating consequences of failing to safeguard the king at all:
+
+\begin{itemize}[leftmargin=1.4em]
+    \item \textbf{Game 15 --- Alekhine vs. Poindle (Vienna 1936):} Sharp, unconventional strokes swiftly punish time-wasting opening play; Black is prevented from castling, leaving the monarch stranded in the center exposed to an annihilating attack.
+    \item \textbf{Game 16 --- Tarrasch vs. Kurschner (Nuremberg 1889):} A classic demonstration against plausible yet superficial chess: Tarrasch drives the defending forces backward until they obstruct one another, deprives the king of castling rights, and overwhelms the exposed center with every available piece.
+\end{itemize}
+
+\vspace{0.4cm}
+\begin{tcolorbox}[colback=black!2!white, colframe=black!50!white, title=Study Framework Across Part 01 (Games 01--16)]
+\small\raggedright
+\textbf{Before Evaluating Sacrifices:} Check whether all three kingside pawns remain on their home squares and whether the defensive knight still shields the flank. \\
+\vspace{2pt}
+\textbf{When Attacking an Unchanged Shell:} Look for indirect piece threats that force either the h-pawn or g-pawn to stir before committing heavy pieces to a mating assault. \\
+\vspace{2pt}
+\textbf{When Confronted by Mechanical Play:} Deny castling or trade away the key defensive minor piece prior to opening lines against the vulnerable monarch.
+\end{tcolorbox}
+
+\vfill
+\begin{center}
+\small\textit{End of Part 01 --- Intro: The Kingside Attack --- Foundational Principles (Games 01--16)}
+\end{center}
+
+\end{document}

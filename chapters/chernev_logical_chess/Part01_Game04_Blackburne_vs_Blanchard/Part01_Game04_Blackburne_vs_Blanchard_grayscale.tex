@@ -1,0 +1,323 @@
+\documentclass[11pt,twoside]{article}
+\usepackage[a4paper, margin=1.8cm]{geometry}
+\usepackage{fontspec}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+\usepackage{tocloft}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{tcolorbox}
+\usepackage{chess_macros}
+
+\raggedright
+\pagestyle{plain}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\renewcommand{\diagramscale}{0.82\linewidth}
+\setlength{\columnsep}{0.9cm}
+
+% Dotted leaders and depth for Table of Contents
+\setcounter{tocdepth}{2}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftsubsecleader}{\cftdotfill{\cftdotsep}}
+\setlength{\cftbeforesecskip}{8pt plus 2pt minus 1pt}
+\setlength{\cftbeforesubsecskip}{4pt plus 1pt minus 1pt}
+
+\begin{document}
+
+\begin{titlepage}
+    \centering
+    \vspace*{7.2cm}
+    {\huge \textbf{Part 01 --- Game 04}\par}
+    \vspace{0.7cm}
+    {\LARGE \textbf{Blackburne vs. Blanchard}\par}
+    \vspace{0.4cm}
+    {\large The Kingside Attack \textbullet\ King's Gambit Declined (C30) --- London 1891\par}
+    \vspace{1.5cm}
+    {\Large Garry Markus\par}
+    \vfill
+\end{titlepage}
+
+\clearpage
+\pagenumbering{roman}
+\tableofcontents
+
+\vspace{0.8cm}
+\section*{Game Overview \& Pedagogical Themes}
+\addcontentsline{toc}{section}{Game Overview \& Pedagogical Themes}
+
+This game study examines purposeful piece mobilization, open-file domination, and the decisive punishment of an unprovoked edge-pawn advance through the 1891 London encounter between Blackburne and Blanchard. Played as one of eight simultaneous blindfold games, the battle demonstrates how disciplined positional buildup creates the foundation for a crushing kingside sacrifice.
+
+\begin{itemize}[leftmargin=1.5em]
+    \item \textbf{Rejecting Greedy Pawn-Hunting:} Capturing exposed gambit pawns while trailing in development cedes central space and hands the attacker free tempi.
+    \item \textbf{Dangers of Defensive Flank Pushes:} Advancing pawns around the kingside (\dots h6) without genuine tactical justification loosens the fortress and creates an ideal sacrificial target.
+    \item \textbf{Seizing Open Files First:} Before launching direct tactical strikes, master strategy dictates claiming open files (\mbox{11.~Rb1!}) to expand mobility and force defensive concessions.
+    \item \textbf{Removal of Pawn Support:} Reflexive pawn defenses (\dots b6) weaken critical complex squares and strip protection from minor pieces on the opposite wing.
+    \item \textbf{Methodical Sacrificial Demolition:} Tearing open the kingside shelter (\mbox{13.~Bxh6!}) and concentrating heavy artillery along open diagonals leads to an unstoppable checkmate.
+\end{itemize}
+
+\clearpage
+\pagenumbering{arabic}
+\setcounter{page}{1}
+
+% =========================================================================
+% Section 1: Declining the Gambit & Early Snares (Moves 1-4)
+% =========================================================================
+\section*{1. Declining the Gambit \& Early Snares}
+\addcontentsline{toc}{section}{1. Declining the Gambit \& Early Snares}
+
+Opening play demands fighting directly for central squares while mobilizing minor pieces off the back rank. Venturesome pawn-grabbing that surrenders central influence invites swift positional and tactical punishment.
+
+\vspace{0.2cm}
+\begin{multicols}{2}
+
+\noindent\textbf{1. e4 e5} \\
+Classical central beginnings. Both sides anchor central pawns and liberate diagonals for the queen and bishop.
+
+\vspace{0.15cm}
+\noindent\textbf{2. f4 Bc5} \\
+White offers the King's Gambit pawn to induce Black to surrender the center. Accepting with 2\dots exf4 allows 3.~Nf3 and 4.~d4 with strong central control and pressure down the f-file toward f7. Black declines prudently: the bishop commands a prime diagonal, reinforces d4, and overlooks g1 to impede immediate castling.
+
+\vspace{0.15cm}
+\noindent\textbf{3. Nc3} \\
+White avoids 3.~fxe5?, which walks straight into 3\dots Qh4+ 4.~g3 (even worse is 4.~Ke2 Qxe4\#) 4\dots Qxe4+ winning the h1-rook. Though less energetic than 3.~Nf3, this knight move lays a trap against 3\dots Bxg1 4.~Rxg1 Qh4+ 5.~g3 Qxh2 6.~Rg2, where White gains an excellent attacking game.
+
+\vspace{0.15cm}
+\noindent\textbf{3\dots Nc6 4. Nf3} \\
+Black sidesteps the trap cleanly and bolsters central squares. Note that 4.~fxe5 is well met by 4\dots d6 for free development, whereas 4\dots Nxe5? runs into 5.~d4. Developing the kingside knight stops any queen check on h4 and renews the threat against e5.
+
+\vspace{0.15cm}
+\noindent\textbf{4\dots exf4} \\
+A poor move on four counts: Black moves a pawn instead of a piece, abandons the center, wastes a tempo capturing an indefensible pawn, and allows White to win central space next turn. Playing 4\dots d6 instead holds the center firmly and opens the c8-bishop's diagonal.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch04_d001.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 1: Position after 2\dots Bc5}
+
+\vspace{0.4cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch04_d002.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 2: Position after 4\dots exf4}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 2: Seizing the Center & Unprovoked Weaknesses (Moves 5-10)
+% =========================================================================
+\section*{2. Central Dominance \& The Flank-Pawn Error}
+\addcontentsline{toc}{section}{2. Central Dominance \& The Flank-Pawn Error}
+
+\vspace{0.2cm}
+\begin{multicols}{2}
+
+\noindent\textbf{5. d4! Bb4} \\
+White plants a powerful pawn in the center, drives the dark-squared bishop back, and uncovers an attack on the f4-pawn. Retreating to 5\dots Be7 would have been sounder strategy, keeping the bishop available for kingside defense.
+
+\vspace{0.15cm}
+\noindent\textbf{6. Bxf4 d5} \\
+White recovers the gambit pawn with tempo while developing a bishop cleanly. Black disputes the center and opens queenside lines.
+
+\vspace{0.15cm}
+\noindent\textbf{7. e5 Bxc3+} \\
+Pushing to e5 vacates that square for White's pieces, yet gains lasting cramping control by shutting Black's knight away from f6. Voluntarily exchanging on c3 releases the pin unnecessarily; mobilizing reserves via 7\dots Bf5 was far preferable.
+
+\vspace{0.15cm}
+\noindent\textbf{8. bxc3 Be6} \\
+White accepts doubled c-pawns (easily dissolved later with c4) in exchange for the bishop pair and an open b-file. Developing the bishop passively to e6 misses the superior post on f5, which would directly contest White's d3-diagonal.
+
+\vspace{0.15cm}
+\noindent\textbf{9. Bd3 h6} \\
+White stations the bishop on a dynamic two-way diagonal. In reply, Black plays 9\dots h6 to discourage minor pieces from reaching g5, yet White has no intention of going there. Advancing this wing pawn purely defensively creates an inviting target hook and wastes vital development time.
+
+\vspace{0.15cm}
+\noindent\textbf{10. O-O Nge7} \\
+White safeguards the king and activates the f1-rook. Since f6 is blocked, Black accepts an awkward square to bring the knight off the back rank.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch04_d003.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 3: Position after 8\dots Be6}
+
+\vspace{0.4cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch04_d004.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 4: Position after 10\dots Nge7}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 3: Open-File Control & Sacrificial Demolition (Moves 11-14)
+% =========================================================================
+\section*{3. Open-File Control \& Sacrificial Demolition}
+\addcontentsline{toc}{section}{3. Open-File Control \& Sacrificial Demolition}
+
+\vspace{0.2cm}
+\begin{multicols}{2}
+
+\noindent\textbf{11. Rb1! b6} \\
+A masterly positional stroke: White immediately commands the sole open file, prioritizing maximum piece mobility before launching tactical blows. Rather than defending passively without disturbing pawns via 11\dots Rb8 or 11\dots Qc8, Black pushes 11\dots b6. This weakens queenside light squares and fatally removes pawn protection from the c6-knight.
+
+\vspace{0.15cm}
+\noindent\textbf{12. Qd2 O-O} \\
+The queen clears the back rank to unite the rooks while subtly aiming at h6. Black castles directly into the coming storm. A stronger plan was seeking counterplay against the doubled pawns via 12\dots Na5 to anchor a blockade on c4 and control d5.
+
+\vspace{0.15cm}
+\noindent\textbf{13. Bxh6! gxh6} \\
+The decisive sacrifice! White wins two pawns immediately and shatters the king's pawn screen. Capture is forced to avoid staying down material in ruins.
+
+\vspace{0.15cm}
+\noindent\textbf{14. Qxh6 Ng6} \\
+With two pawns and a devastating attack for the bishop, White threatens immediate mate on h7 while preparing 15.~Ng5 and 16.~Rf3--Rg3. Other blocks collapse even faster:
+\begin{itemize}[leftmargin=1.0em]
+  \item 14\dots Nf5 15.~Bxf5 Bxf5 16.~Qxc6 wins the undefended knight.
+  \item 14\dots Bf5 15.~Bxf5 Nxf5 16.~Qxc6 likewise collects the loose knight.
+  \item 14\dots f5? leaves the e6-bishop en prise for instant capture.
+\end{itemize}
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch04_d005.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 5: Position after 12\dots O-O}
+
+\vspace{0.4cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch04_d006.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 6: Position after 14\dots Ng6}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 4: The Concluding King Hunt & Master Takeaways (Moves 15-18)
+% =========================================================================
+\section*{4. The Final Breakthrough \& Master Takeaways}
+\addcontentsline{toc}{section}{4. The Final Breakthrough \& Master Takeaways}
+
+\vspace{0.2cm}
+\begin{multicols}{2}
+
+\noindent\textbf{15. Ng5!} \\
+Selecting the swiftest mating path over the material-winning alternative 15.~Bxg6 fxg6 16.~Qxg6+ followed by 17.~Qxe6. White threatens checkmate on h7 at once and directs full pressure against f7.
+
+\vspace{0.15cm}
+\noindent\textbf{15\dots Re8} \\
+The rook vacates f8 so the king obtains an emergency flight square.
+
+\vspace{0.15cm}
+\noindent\textbf{16. Rxf7!} \\
+Crashing straight into the heart of the fortress! While 16.~Bxg6 fxg6 17.~Qh7\# and 16.~Nh7 followed by 17.~Nf6+ also force rapid mate, removing the rook's blockade pins the king and renews the threat of mate on the move.
+
+\vspace{0.15cm}
+\noindent\textbf{16\dots Bxf7} \\
+Forced capture if Black wishes to avoid instant checkmate.
+
+\vspace{0.15cm}
+\noindent\textbf{17. Qh7+ Kf8} \\
+White herds the monarch onto its sole remaining square on f8.
+
+\vspace{0.15cm}
+\noindent\textbf{18. Qxf7\# (1--0)} \\
+Checkmate! Played alongside seven other blindfold games simultaneously, White's victory illustrates how methodical development and positional discipline overwhelm uncoordinated, short-term moves.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch04_d007.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 7: Position after 15\dots Re8}
+
+\vspace{0.4cm}
+\begin{tcolorbox}[colback=black!3!white, colframe=black!60!white, title=Master Class Takeaways]
+\small\raggedright
+\textbf{1. Reject Empty Pawn Grabs:} Moving a pawn twice (4\dots exf4) instead of developing costs tempo and yields central superiority.
+
+\vspace{2pt}
+\textbf{2. Avoid Defensive Wing Hooks:} The unprovoked 9\dots h6 created a permanent sacrificial lever on Black's castled kingside.
+
+\vspace{2pt}
+\textbf{3. Seize Open Files Methodically:} 11.~Rb1! claimed the b-file first, provoking 11\dots b6 which left the c6-knight defenseless during later tactics.
+\end{tcolorbox}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 5: Analytical Synopsis & Review Questions
+% =========================================================================
+\section*{5. Analytical Synopsis \& Review Questions}
+\addcontentsline{toc}{section}{5. Analytical Synopsis \& Review Questions}
+
+\begin{tcolorbox}[colback=black!2!white, colframe=black!50!white, title=Model Game Scorecard]
+\begin{tabularx}{\linewidth}{l X l X}
+\textbf{White:} & Blackburne & \textbf{Black:} & Blanchard \\
+\textbf{Event:} & London, 1891 & \textbf{Opening:} & King's Gambit Declined (C30) \\
+\textbf{Result:} & 1--0 (White wins) & \textbf{Moves:} & 18 moves (35 ply) \\
+\end{tabularx}
+\end{tcolorbox}
+
+\vspace{0.4cm}
+\subsection*{Key Conceptual Questions}
+
+\begin{enumerate}[leftmargin=1.8em]
+    \item \textbf{Why was Black's capture 4\dots exf4 considered strategically faulty?} \\
+    Instead of developing a minor piece or securing the center with 4\dots d6, Black moved a central pawn twice to take an indefensible pawn, letting White seize d4 and win tempo against the c5-bishop.
+
+    \item \textbf{How did 11.~Rb1! prepare the kingside attack from across the board?} \\
+    Commanding the open b-file pressured b7 and induced Black to play the mechanical defense 11\dots b6. That pawn advance deprived c6 of support, which refuted alternative blocks like 14\dots Nf5 and 14\dots Bf5 when White captured 16.~Qxc6.
+
+    \item \textbf{Why was 9\dots h6 detrimental even before Black castled kingside?} \\
+    Moving a wing pawn purely defensively wasted a development tempo, created an irreversible structural hook, and handed White the exact target demolished by 13.~Bxh6!.
+
+    \item \textbf{How did White avoid premature tactical traps while exploiting open lines?} \\
+    White resisted hasty captures like 3.~fxe5? (refuted by 3\dots Qh4+) and prioritized complete mobilization (Qd2, O-O, Rb1, Bd3) before unleashing 13.~Bxh6! and 16.~Rxf7!.
+\end{enumerate}
+
+\vfill
+\begin{center}
+\small\textit{End of Part 01 --- Game 04 --- Blackburne vs. Blanchard (London 1891)}
+\end{center}
+
+\end{document}

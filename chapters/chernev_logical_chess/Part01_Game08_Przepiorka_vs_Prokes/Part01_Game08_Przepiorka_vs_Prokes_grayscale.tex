@@ -1,0 +1,317 @@
+\documentclass[11pt,twoside]{article}
+\usepackage[a4paper, margin=1.8cm]{geometry}
+\usepackage{fontspec}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+\usepackage{tocloft}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{tcolorbox}
+\usepackage{chess_macros}
+
+\raggedright
+\pagestyle{plain}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\renewcommand{\diagramscale}{0.82\linewidth}
+\setlength{\columnsep}{0.9cm}
+
+% Dotted leaders and depth for Table of Contents
+\setcounter{tocdepth}{2}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftsubsecleader}{\cftdotfill{\cftdotsep}}
+\setlength{\cftbeforesecskip}{8pt plus 2pt minus 1pt}
+\setlength{\cftbeforesubsecskip}{4pt plus 1pt minus 1pt}
+
+\begin{document}
+
+% Clean cover page standard (hierarchical sortable labeling):
+% MODULE_TITLE = "Part XX --- Game YY"
+% GAME_MATCHUP  = "White vs. Black"
+% GAME_METADATA = "Section Theme \textbullet\ Opening (ECO) --- City Year"
+% Author credit strictly "Garry Markus" with zero external book title or source author.
+\begin{titlepage}
+    \centering
+    \vspace*{7.2cm}
+    {\huge \textbf{Part 01 --- Game 08}\par}
+    \vspace{0.7cm}
+    {\LARGE \textbf{Przepiorka vs. Proke\v{s}}\par}
+    \vspace{0.4cm}
+    {\large The Kingside Attack \textbullet\ Colle System (D05) --- Budapest 1929\par}
+    \vspace{1.5cm}
+    {\Large Garry Markus\par}
+    \vfill
+\end{titlepage}
+
+\clearpage
+\pagenumbering{roman}
+\tableofcontents
+
+\vspace{0.8cm}
+\section*{Game Overview \& Pedagogical Themes}
+\addcontentsline{toc}{section}{Game Overview \& Pedagogical Themes}
+
+This game study explores disciplined Colle System mobilization, releasing coiled central energy via \mbox{9.~e4!}, and methodical kingside dark-square exploitation through the 1929 Budapest encounter between Przepiorka and Proke\v{s}. When a provoked pawn advance (\mbox{15\dots g6}) leaves dark-square holes at f6 and h6, White systematically removes the defending d7-knight before executing a knight sacrifice and open-file checkmate.
+
+\begin{itemize}[leftmargin=1.5em]
+    \item \textbf{Harmony in the Colle Architecture:} Despite shutting in the c1-bishop behind \mbox{3.~e3}, White coordinates \mbox{4.~Bd3}, \mbox{5.~c3}, \mbox{6.~Nbd2}, \mbox{7.~O-O}, and \mbox{8.~Re1} to detonate \mbox{9.~e4!} at full power.
+    \item \textbf{Knights on Unobstructed Posts (\mbox{5\dots Nbd7}):} Posting Black's knight on d7 links both knights, keeps the c-file clear for the queen and rooks, and supports active recaptures on c5.
+    \item \textbf{Preserving the Vital Attacking Bishop (\mbox{11.~Nxe4}):} Declining exchanges that trade off the d3-bishop keeps the decisive battery aimed along the b1--h7 diagonal.
+    \item \textbf{Provoking Permanent Weaknesses (\mbox{15.~Rh4! g6}):} Threatening \mbox{16.~Bxh7+} compels a defending shield pawn to move, loosening king shelter and creating incurable dark-square holes at f6 and h6.
+    \item \textbf{Removing the Defender (\mbox{18.~Rxc8!}):} When pressure against an overloaded guard (\dots Nd7 defending f6) cannot easily grow, eliminating one of its protectors clears the invasion squares.
+\end{itemize}
+
+\clearpage
+\pagenumbering{arabic}
+\setcounter{page}{1}
+
+% =========================================================================
+% Section 1: The Colle Architecture & Central Tension (Moves 1-6)
+% =========================================================================
+\section*{1. The Colle Architecture \& Central Tension}
+\addcontentsline{toc}{section}{1. The Colle Architecture \& Central Tension}
+
+Queen-pawn systems set subtle strategic problems from move one while assembling harmonious piece support behind solid pawns.
+
+\vspace{0.15cm}
+\begin{multicols}{2}
+
+\noindent\textbf{1. d4 Nf6 2. Nf3 e6} \\
+Presenting Black no instant path to equalize, queen-pawn openings long attracted masters like Alekhine, Keres, Pillsbury, Spielmann, and Colle. Black blocks 2.~e4 effortlessly; White posts the knight centrally, prized for attacking enemy pieces without standing under threat itself. Solid 2\dots e6 frees the dark-squared bishop without early commitment, avoiding 2\dots d5 3.~e3 Bf5 4.~Bd3 Bxd3 trading off White's prized attacker.
+
+\vspace{0.12cm}
+\noindent\textbf{3. e3 d5 4. Bd3 c5!} \\
+Preparing the classic bishop-d3 and knight-d2 grip on e4. Black plants d5 firmly (though shutting in the c8-bishop) as White builds kingside castling (Diagram 1). Pushing 4\dots c5! is vital---never play 4\dots Nc6 first obstructing the c-pawn---striking straight at White's center.
+
+\vspace{0.12cm}
+\noindent\textbf{5. c3 Nbd7} \\
+White strengthens d4 so 5\dots cxd4 meets exd4, opening the c1-bishop's diagonal; in this system the b1-knight belongs on d2. Black's 5\dots Nbd7 (Diagram 2) links both knights, keeps the c-file open for queen and rooks, and answers 6.~dxc5 strongly by knight recapture.
+
+\vspace{0.12cm}
+\noindent\textbf{6. Nbd2 Bd6} \\
+Increasing force over e4; though pieces look crowded, they spring forward smoothly. Black selects 6\dots Bd6 actively rather than passive 6\dots Be7.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{Black to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch08_d001.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 1: Position after 4. Bd3}
+
+\vspace{0.35cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch08_d002.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 2: Position after 5\dots Nbd7}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 2: Unleashing Stored Energy (Moves 7-13)
+% =========================================================================
+\section*{2. Unleashing Stored Energy}
+\addcontentsline{toc}{section}{2. Unleashing Stored Energy}
+
+Once king safety is secured, the stored kinetic potential of every minor piece and rook explodes forward through the central e-pawn break.
+
+\vspace{0.15cm}
+\begin{multicols}{2}
+
+\noindent\textbf{7. O-O O-O 8. Re1 Qc7} \\
+White safeguards the king and recruits the rook aggressively before opening the center. Black's routine 7\dots O-O (Diagram 3) reveals the king's permanent address across from White's storm; delaying castling via 7\dots Qc7 preparing \dots e5 and a queenside fianchetto kept intentions hidden. White intensifies e4 pressure before the file clears; Black answers dynamically along the c-file and central e5 (Diagram 4).
+
+\vspace{0.12cm}
+\noindent\textbf{9. e4! cxd4 10. cxd4 dxe4} \\
+The thematic blow unlocking every piece, threatening 10.~e5 forking two pieces. Black gains brief c-file control, while 10.~cxd4 improves over 10.~Nxd4 (which cedes e5 and c5 outposts) and renews 11.~e5. Parrying by 10\dots dxe4 leaves White an isolated, vulnerable d-pawn.
+
+\vspace{0.12cm}
+\noindent\textbf{11. Nxe4 b6 12. Bg5 Nxe4} \\
+Superior to 11.~Bxe4 Nxe4, preserving White's vital attacking d3-bishop (as Tarrasch observed, without the king's bishop an attack turns lifeless). Stronger for Black was 11\dots Bf4 restraining the c1-bishop. Developing 12.~Bg5 vacates c1 for the rook; Black fears 12\dots Bb7 13.~Nxf6+ Nxf6 14.~Bxf6 gxf6 shattering the kingside.
+
+\vspace{0.12cm}
+\noindent\textbf{13. Rxe4!} \\
+Better than 13.~Bxe4 Bb7 14.~Bd3 Bxf3 15.~Qxf3 Bxh2+, keeping the bishop and lifting the rook decisively kingside.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch08_d003.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 3: Position after 7\dots O-O}
+
+\vspace{0.35cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch08_d004.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 4: Position after 8\dots Qc7}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 3: Intermediate Restraint & Creating Weaknesses (Moves 13...-18...)
+% =========================================================================
+\section*{3. Intermediate Restraint \& Creating Weaknesses}
+\addcontentsline{toc}{section}{3. Intermediate Restraint \& Creating Weaknesses}
+
+Forcing a castled pawn push creates permanent dark-square weaknesses; destroying the knight defending them unlocks the winning invasion.
+
+\vspace{0.15cm}
+\begin{multicols}{2}
+
+\noindent\textbf{13\dots Bb7 14. Rc1! Qb8} \\
+Seizing the long diagonal (Diagram 5), since 13\dots Nf6 14.~Rh4 threatens 15.~Bxf6 gxf6 16.~Bxh7+ even against 14\dots h6 (15.~Bxf6 gxf6 16.~Rxh6). White's crisp \textit{in-between} move 14.~Rc1! rules the open file and banishes the queen, imprisoning the a8-rook indefinitely (14\dots Bxe4 15.~Rxc7 Bxf3 16.~Qxf3 Bxc7 17.~Qc6 wins a piece).
+
+\vspace{0.12cm}
+\noindent\textbf{15. Rh4! g6} \\
+Threatening 16.~Bxh7+ forces a pawn advance that loosens the shelter and leaves undefended squares: 15\dots Nf6 16.~Bxf6 gxf6 17.~Bxh7+ loses a pawn, while 15\dots h6 16.~Bxh6 gxh6 17.~Rxh6 collapses. Pushing 15\dots g6 (Diagram 6) ruins f6 and h6; because Black's d7-knight guards f6, that knight must be destroyed.
+
+\vspace{0.12cm}
+\noindent\textbf{16. Bb5! Qe8 17. Ne5! Bc8} \\
+Targeting the trapped knight! Passive 16\dots Bc8 meets 17.~Bc6 winning the exchange, while 16\dots Bxf3 17.~Qxf3 Qe8 18.~Qb7 wins a piece. Against 17.~Ne5!, 17\dots Bxe5 18.~dxe5 Bc8 (or 18\dots Bd5) 19.~Rc7 traps the pinned piece.
+
+\vspace{0.12cm}
+\noindent\textbf{18. Rxc8! Qxc8} \\
+Removing the guard underneath the knight! Recapturing with 18\dots Rxc8 loses two pieces for a rook after 19.~Bxd7 and traps Black's queen.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch08_d005.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 5: Position after 13\dots Bb7}
+
+\vspace{0.35cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch08_d006.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 6: Position after 15\dots g6}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 4: Dark-Square Infiltration & Checkmate (Moves 19-24)
+% =========================================================================
+\section*{4. Dark-Square Infiltration \& Checkmate}
+\addcontentsline{toc}{section}{4. Dark-Square Infiltration \& Checkmate}
+
+\vspace{0.15cm}
+\begin{multicols}{2}
+
+\noindent\textbf{19. Bxd7 Qc7} \\
+White collects two pieces for a rook plus a crushing attack. Black avoids 19\dots Qb7 or 19\dots Qb8 (20.~Bc6 wins the exchange); 19\dots Qa6 offered faint c-file hopes.
+
+\vspace{0.12cm}
+\noindent\textbf{20. Ng4! h5} \\
+Seizing the dark-square route and threatening 21.~Nf6+ Kh8 (or 21\dots Kg7) 22.~Rxh7\#. Pushing 20\dots f5 fails to 21.~Bxe6+ Kh8 (21\dots Kg7 22.~Bh6+ wins the exchange) 22.~Nf6 cleanly. Black creates breathing room (Diagram 7).
+
+\vspace{0.12cm}
+\noindent\textbf{21. Nf6+ Kg7} \\
+Stepping into the critical f6-hole to strike first; retreating 21\dots Kh8 meets 22.~Rxh5+ forcing quick mate.
+
+\vspace{0.12cm}
+\noindent\textbf{22. Nxh5+ gxh5} \\
+Sacrificing to rip away the remaining shields; refusing by 22\dots Kg8 or 22\dots Kh7 fails to 23.~Nf6+ Kg7 24.~Rh7\#.
+
+\vspace{0.12cm}
+\noindent\textbf{23. Qxh5 Rh8 24. Bh6+ (1--0)} \\
+Entering at last, White's queen threatens twin mates down the h-file. After Black's only temporary defense, 24.~Bh6+ lands on the second critical dark square to force mate in two.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch08_d007.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 7: Position after 20\dots h5}
+
+\vspace{0.35cm}
+\begin{tcolorbox}[colback=black!3!white, colframe=black!60!white, title=Master Class Takeaways]
+\small\raggedright
+\textbf{1. Save the Key Bishop:} Keeping the d3-bishop via \mbox{11.~Nxe4} and \mbox{13.~Rxe4!} sustained all mating batteries against Black's castled king.
+
+\vspace{2pt}
+\textbf{2. Target the Hole Guardian:} When \mbox{15\dots g6} weakened f6 and h6, removing its d7-knight guard (\mbox{18.~Rxc8!}) decided the game.
+
+\vspace{2pt}
+\textbf{3. Finish Across Dark Holes:} Victory arrived cleanly on f6 (\mbox{21.~Nf6+}) and h6 (\mbox{24.~Bh6+})---the exact squares ceded on move 15.
+\end{tcolorbox}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 5: Analytical Synopsis & Review Questions
+% =========================================================================
+\section*{5. Analytical Synopsis \& Review Questions}
+\addcontentsline{toc}{section}{5. Analytical Synopsis \& Review Questions}
+
+\begin{tcolorbox}[colback=black!2!white, colframe=black!50!white, title=Model Game Scorecard]
+\begin{tabularx}{\linewidth}{l X l X}
+\textbf{White:} & Przepiorka & \textbf{Black:} & Proke\v{s} \\
+\textbf{Event:} & Budapest, 1929 & \textbf{Opening:} & Colle System (D05) \\
+\textbf{Result:} & 1--0 (White wins) & \textbf{Moves:} & 24 moves (47 ply) \\
+\end{tabularx}
+\end{tcolorbox}
+
+\vspace{0.22cm}
+\begin{tcolorbox}[colback=black!2!white, colframe=black!45!white, title=Complete Game Score]
+\small\raggedright
+\mbox{1.~d4 Nf6} \quad \mbox{2.~Nf3 e6} \quad \mbox{3.~e3 d5} \quad \mbox{4.~Bd3 c5!} \quad \mbox{5.~c3 Nbd7} \quad \mbox{6.~Nbd2 Bd6} \quad \mbox{7.~O-O O-O} \quad \mbox{8.~Re1 Qc7} \quad \mbox{9.~e4! cxd4} \quad \mbox{10.~cxd4 dxe4} \quad \mbox{11.~Nxe4 b6} \quad \mbox{12.~Bg5 Nxe4} \quad \mbox{13.~Rxe4! Bb7} \quad \mbox{14.~Rc1! Qb8} \quad \mbox{15.~Rh4! g6} \quad \mbox{16.~Bb5! Qe8} \quad \mbox{17.~Ne5! Bc8} \quad \mbox{18.~Rxc8! Qxc8} \quad \mbox{19.~Bxd7 Qc7} \quad \mbox{20.~Ng4! h5} \quad \mbox{21.~Nf6+ Kg7} \quad \mbox{22.~Nxh5+ gxh5} \quad \mbox{23.~Qxh5 Rh8} \quad \mbox{24.~Bh6+} \textbf{1--0}
+\end{tcolorbox}
+
+\vspace{0.28cm}
+\subsection*{Key Conceptual Questions}
+
+\begin{enumerate}[leftmargin=1.8em, itemsep=4pt]
+    \item \textbf{Why did Black prefer 5\dots Nbd7 over 5\dots Nc6 in the queen-pawn structure?} \\
+    Posting the knight on d7 leaves the c-pawn free on c5, keeps the c-file clear for the queen and rooks, supports \dots f6 relief if Nf6 trades off, and prepares a strong knight recapture after dxc5.
+
+    \item \textbf{Why was 13.~Rxe4! decisively stronger than recapturing with the d3-bishop?} \\
+    As Tarrasch emphasized, sacrificing the light-squared attacking bishop drains an assault of its life; lifting the rook via e4 preserved White's d3-bishop battery aimed toward h7 while propelling the rook onto the h-file.
+
+    \item \textbf{How did 14.~Rc1! both gain tempo and paralyze Black's queenside reserves?} \\
+    Before pursuing the h-file threat, the intermediate rook move seized the open c-file, forced Black's queen onto b8 (14\dots Bxe4 lost a piece), and sealed the a8-rook out of play permanently.
+
+    \item \textbf{Once 15\dots g6 exposed f6 and h6, what single tactical obstacle stood in White's way?} \\
+    Black's d7-knight still defended f6. White systematically pinned and attacked it with 16.~Bb5! and 17.~Ne5!, removed its rook support by 18.~Rxc8!, and conquered f6 and h6 directly.
+\end{enumerate}
+
+\vfill
+\begin{center}
+\small\textit{End of Part 01 --- Game 08 --- Przepiorka vs. Proke\v{s} (Budapest 1929)}
+\end{center}
+
+\end{document}
