@@ -1,0 +1,249 @@
+{
+  "ch08_d001": {
+    "fen": "rnbqkb1r/ppp2ppp/4pn2/3p4/3P4/3BPN2/PPP2PPP/RNBQK2R b KQkq - 1 4",
+    "to_move": "Black",
+    "title": "Game 8: Przepiorka – Prokeš (after 4.Bd3)",
+    "source": "Part 01 (The Kingside Attack), Game 08 (Budapest 1929)",
+    "lines": [
+      [
+        "c5"
+      ],
+      [
+        "Nc6"
+      ]
+    ]
+  },
+  "ch08_d002": {
+    "fen": "r1bqkb1r/pp1n1ppp/4pn2/2pp4/3P4/2PBPN2/PP3PPP/RNBQK2R w KQkq - 1 6",
+    "to_move": "White",
+    "title": "Game 8: Przepiorka – Prokeš (after 5...Nbd7)",
+    "source": "Part 01 (The Kingside Attack), Game 08 (Budapest 1929)",
+    "lines": [
+      [
+        "Nbd2",
+        "Bd6",
+        "O-O"
+      ],
+      [
+        "Nbd2",
+        "Be7"
+      ],
+      [
+        "dxc5"
+      ]
+    ]
+  },
+  "ch08_d003": {
+    "fen": "r1bq1rk1/pp1n1ppp/3bpn2/2pp4/3P4/2PBPN2/PP1N1PPP/R1BQ1RK1 w - - 5 8",
+    "to_move": "White",
+    "title": "Game 8: Przepiorka – Prokeš (after 7...O-O)",
+    "source": "Part 01 (The Kingside Attack), Game 08 (Budapest 1929)",
+    "lines": [
+      [
+        "Re1",
+        "Qc7",
+        "e4"
+      ]
+    ]
+  },
+  "ch08_d004": {
+    "fen": "r1b2rk1/ppqn1ppp/3bpn2/2pp4/3P4/2PBPN2/PP1N1PPP/R1BQR1K1 w - - 7 9",
+    "to_move": "White",
+    "title": "Game 8: Przepiorka – Prokeš (after 8...Qc7)",
+    "source": "Part 01 (The Kingside Attack), Game 08 (Budapest 1929)",
+    "lines": [
+      [
+        "e4",
+        "cxd4",
+        "cxd4",
+        "dxe4",
+        "Nxe4"
+      ],
+      [
+        "e4",
+        "cxd4",
+        "Nxd4"
+      ],
+      [
+        "e4",
+        "cxd4",
+        "cxd4",
+        "dxe4",
+        "Bxe4",
+        "Nxe4"
+      ]
+    ]
+  },
+  "ch08_d005": {
+    "fen": "r4rk1/pbqn1ppp/1p1bp3/6B1/3PR3/3B1N2/PP3PPP/R2Q2K1 w - - 1 14",
+    "to_move": "White",
+    "title": "Game 8: Przepiorka – Prokeš (after 13...Bb7)",
+    "source": "Part 01 (The Kingside Attack), Game 08 (Budapest 1929)",
+    "lines": [
+      [
+        "Rc1",
+        "Qb8",
+        "Rh4",
+        "g6"
+      ],
+      [
+        "Rc1",
+        "Bxe4",
+        "Rxc7",
+        "Bxf3",
+        "Qxf3",
+        "Bxc7",
+        "Qc6"
+      ],
+      [
+        "Rc1",
+        "Qb8",
+        "Rh4",
+        "Nf6",
+        "Bxf6",
+        "gxf6",
+        "Bxh7+"
+      ],
+      [
+        "Rc1",
+        "Qb8",
+        "Rh4",
+        "h6",
+        "Bxh6",
+        "gxh6",
+        "Rxh6"
+      ]
+    ]
+  },
+  "ch08_d006": {
+    "fen": "rq3rk1/pb1n1p1p/1p1bp1p1/6B1/3P3R/3B1N2/PP3PPP/2RQ2K1 w - - 0 16",
+    "to_move": "White",
+    "title": "Game 8: Przepiorka – Prokeš (after 15...g6)",
+    "source": "Part 01 (The Kingside Attack), Game 08 (Budapest 1929)",
+    "lines": [
+      [
+        "Bb5",
+        "Qe8",
+        "Ne5",
+        "Bc8",
+        "Rxc8",
+        "Qxc8",
+        "Bxd7",
+        "Qc7",
+        "Ng4",
+        "h5"
+      ],
+      [
+        "Bb5",
+        "Bc8",
+        "Bc6"
+      ],
+      [
+        "Bb5",
+        "Bxf3",
+        "Qxf3",
+        "Qe8",
+        "Qb7"
+      ],
+      [
+        "Bb5",
+        "Qe8",
+        "Ne5",
+        "Bxe5",
+        "dxe5",
+        "Bc8",
+        "Rc7"
+      ],
+      [
+        "Bb5",
+        "Qe8",
+        "Ne5",
+        "Bxe5",
+        "dxe5",
+        "Bd5",
+        "Rc7"
+      ],
+      [
+        "Bb5",
+        "Qe8",
+        "Ne5",
+        "Bc8",
+        "Rxc8",
+        "Rxc8",
+        "Bxd7"
+      ],
+      [
+        "Bb5",
+        "Qe8",
+        "Ne5",
+        "Bc8",
+        "Rxc8",
+        "Qxc8",
+        "Bxd7",
+        "Qb7",
+        "Bc6"
+      ],
+      [
+        "Bb5",
+        "Qe8",
+        "Ne5",
+        "Bc8",
+        "Rxc8",
+        "Qxc8",
+        "Bxd7",
+        "Qb8",
+        "Bc6"
+      ],
+      [
+        "Bb5",
+        "Qe8",
+        "Ne5",
+        "Bc8",
+        "Rxc8",
+        "Qxc8",
+        "Bxd7",
+        "Qa6"
+      ]
+    ]
+  },
+  "ch08_d007": {
+    "fen": "r4rk1/p1qB1p2/1p1bp1p1/6Bp/3P2NR/8/PP3PPP/3Q2K1 w - - 0 21",
+    "to_move": "White",
+    "title": "Game 8: Przepiorka – Prokeš (after 20...h5)",
+    "source": "Part 01 (The Kingside Attack), Game 08 (Budapest 1929)",
+    "lines": [
+      [
+        "Nf6+",
+        "Kg7",
+        "Nxh5+",
+        "gxh5",
+        "Qxh5",
+        "Rh8",
+        "Bh6+"
+      ],
+      [
+        "Nf6+",
+        "Kh8",
+        "Rxh5+"
+      ],
+      [
+        "Nf6+",
+        "Kg7",
+        "Nxh5+",
+        "Kg8",
+        "Nf6+",
+        "Kg7",
+        "Rh7#"
+      ],
+      [
+        "Nf6+",
+        "Kg7",
+        "Nxh5+",
+        "Kh7",
+        "Nf6+",
+        "Kg7",
+        "Rh7#"
+      ]
+    ]
+  }
+}
