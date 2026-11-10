@@ -1,0 +1,160 @@
+{
+  "ch07_d001": {
+    "fen": "rnbqkb1r/ppp2ppp/4pn2/3p4/3PP3/2N5/PPP2PPP/R1BQKBNR w KQkq - 2 4",
+    "to_move": "White",
+    "title": "Game 7: Spielmann – Wahle (after 3...Nf6)",
+    "source": "Part 01 (The Kingside Attack), Game 07 (Vienna 1926)",
+    "lines": [
+      [
+        "exd5",
+        "exd5",
+        "Bg5"
+      ],
+      [
+        "Bg5"
+      ]
+    ]
+  },
+  "ch07_d002": {
+    "fen": "r1bqk2r/ppp1bppp/2n2n2/3p2B1/3P4/2NB4/PPP2PPP/R2QK1NR w KQkq - 4 7",
+    "to_move": "White",
+    "title": "Game 7: Spielmann – Wahle (after 6...Nc6)",
+    "source": "Part 01 (The Kingside Attack), Game 07 (Vienna 1926)",
+    "lines": [
+      [
+        "Nge2",
+        "Nb4",
+        "Ng3",
+        "Nxd3+",
+        "Qxd3",
+        "g6"
+      ],
+      [
+        "Nf3",
+        "Bg4",
+        "Be2"
+      ]
+    ]
+  },
+  "ch07_d003": {
+    "fen": "r1bqk2r/ppp1bp1p/5np1/3p2B1/3P4/2NQ2N1/PPP2PPP/R3K2R w KQkq - 0 10",
+    "to_move": "White",
+    "title": "Game 7: Spielmann – Wahle (after 9...g6)",
+    "source": "Part 01 (The Kingside Attack), Game 07 (Vienna 1926)",
+    "lines": [
+      [
+        "O-O",
+        "c6",
+        "Rae1",
+        "O-O"
+      ]
+    ]
+  },
+  "ch07_d004": {
+    "fen": "r1bq1rk1/pp2bp1p/2p2np1/3p2B1/3P4/2NQ2N1/PPP2PPP/4RRK1 w - - 2 12",
+    "to_move": "White",
+    "title": "Game 7: Spielmann – Wahle (after 11...O-O)",
+    "source": "Part 01 (The Kingside Attack), Game 07 (Vienna 1926)",
+    "lines": [
+      [
+        "Rxe7",
+        "Qxe7",
+        "Qf3",
+        "Kg7"
+      ]
+    ]
+  },
+  "ch07_d005": {
+    "fen": "r1b2rk1/pp2qp1p/2p2np1/3p2B1/3P4/2NQ2N1/PPP2PPP/5RK1 w - - 0 13",
+    "to_move": "White",
+    "title": "Game 7: Spielmann – Wahle (after 12...Qxe7)",
+    "source": "Part 01 (The Kingside Attack), Game 07 (Vienna 1926)",
+    "lines": [
+      [
+        "Qf3",
+        "Kg7",
+        "Nce4",
+        "dxe4",
+        "Nxe4",
+        "Qe6",
+        "Bxf6+",
+        "Kg8",
+        "Qf4"
+      ],
+      [
+        "Qf3",
+        "Bf5",
+        "Nxf5",
+        "gxf5",
+        "Qg3",
+        "Kg7",
+        "Bxf6+",
+        "Kxf6",
+        "Qh4+",
+        "Ke6",
+        "Re1+",
+        "Kd7",
+        "Qxe7+"
+      ],
+      [
+        "Qf3",
+        "Bf5",
+        "Nxf5",
+        "gxf5",
+        "Qg3",
+        "Kh8",
+        "Qh4",
+        "Kg7",
+        "Qh6+",
+        "Kg8",
+        "Bxf6"
+      ]
+    ]
+  },
+  "ch07_d006": {
+    "fen": "r1b2r2/pp2qpkp/2p2np1/3p2B1/3P4/2N2QN1/PPP2PPP/5RK1 w - - 2 14",
+    "to_move": "White",
+    "title": "Game 7: Spielmann – Wahle (after 13...Kg7)",
+    "source": "Part 01 (The Kingside Attack), Game 07 (Vienna 1926)",
+    "lines": [
+      [
+        "Nce4",
+        "dxe4",
+        "Nxe4",
+        "Qe6",
+        "Bxf6+",
+        "Kg8",
+        "Qf4"
+      ],
+      [
+        "Nce4",
+        "dxe4",
+        "Nxe4",
+        "Qxe4",
+        "Bxf6+",
+        "Kg8",
+        "Qxe4"
+      ],
+      [
+        "Nce4",
+        "dxe4",
+        "Nxe4",
+        "Qxe4",
+        "Qxf6+",
+        "Kg8",
+        "Bh6"
+      ],
+      [
+        "Nce4",
+        "dxe4",
+        "Nxe4",
+        "Qe6",
+        "Bxf6+",
+        "Kh6",
+        "Qf4+",
+        "g5",
+        "Qxg5#"
+      ]
+    ]
+  }
+}
