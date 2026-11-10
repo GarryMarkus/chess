@@ -1,0 +1,337 @@
+\documentclass[12pt,twoside]{article}
+\usepackage[a4paper, margin=2.0cm]{geometry}
+\usepackage{fontspec}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+\usepackage{tocloft}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{tcolorbox}
+\usepackage{chess_macros}
+
+\raggedright
+\pagestyle{plain}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\renewcommand{\diagramscale}{0.82\linewidth}
+\setlength{\columnsep}{1.2cm}
+
+% Keep point badge right-aligned on the move line with guaranteed separation
+\renewcommand{\ptbadge}[1]{\unskip\nobreak\hspace*{0.6em}\hspace*{\fill}\mbox{\textbf{(#1)}}\par\vspace{1.5pt}}
+
+% Compact solutioncard spacing for balanced solutions layout
+\renewcommand{\solutioncard}[4]{%
+  \begin{minipage}{\linewidth}
+  \raggedright
+  \noindent{\large\bfseries #1}\quad\textbf{#2}\par
+  \vspace{2pt}
+  \noindent{\small\textit{#3}}\par
+  \vspace{3pt}
+  #4\par
+  \end{minipage}
+  \vspace{0.25cm}\par
+}
+
+% Dotted leaders and depth for Table of Contents
+\setcounter{tocdepth}{2}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftsubsecleader}{\cftdotfill{\cftdotsep}}
+\setlength{\cftbeforesecskip}{8pt plus 2pt minus 1pt}
+\setlength{\cftbeforesubsecskip}{4pt plus 1pt minus 1pt}
+
+\begin{document}
+
+\begin{titlepage}
+    \centering
+    \vspace*{8.0cm}
+    {\Huge \textbf{Skewer}\par}
+    \vspace{1.5cm}
+    {\Large Garry Markus\par}
+    \vfill
+\end{titlepage}
+
+\clearpage
+\pagenumbering{roman}
+\tableofcontents
+\clearpage
+
+\pagenumbering{arabic}
+\setcounter{page}{1}
+% =========================================================================
+% Theory Page 1: Skewer Mechanism & Pin vs. Skewer
+% =========================================================================
+\section*{Chapter 07: Skewer}
+\addcontentsline{toc}{section}{Skewer}
+
+A skewer occurs when a linear-moving piece (queen, rook, or bishop) attacks a valuable enemy piece, and moving that front piece out of danger exposes a less valuable piece behind it along the same rank, file, or diagonal. Skewers arise in two principal forms:
+\begin{itemize}[leftmargin=1.4em, noitemsep, topsep=2pt, parsep=0pt]
+  \item \textbf{Check skewer:} the enemy king stands in front of a queen, rook, or minor piece and is legally compelled to evade check, leaving the trailing target undefended.
+  \item \textbf{Piece skewer:} a queen or high-valued piece stands in front of a lesser target and must retreat to avoid a worse material loss.
+\end{itemize}
+
+\vspace{0.10cm}
+\subsection*{1. The Skewer Mechanism}
+\addcontentsline{toc}{subsection}{1. The Skewer Mechanism}
+
+Notice in Diagram 7-1 that Black's king and rook stand aligned along the eighth rank. White plays \textbf{1.Rh8+} (Diagram 7-2), attacking the king directly.
+
+\vspace{0.08cm}
+\noindent
+\begin{minipage}[t]{0.48\textwidth}
+  \centering
+  \begin{minipage}{0.47\linewidth}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/7-1.png}
+  \end{minipage}\\
+  \vspace{1.0mm}
+  \textbf{Diagram 7-1: Initial Position}
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.48\textwidth}
+  \centering
+  \begin{minipage}{0.47\linewidth}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/7-2.png}
+  \end{minipage}\\
+  \vspace{1.0mm}
+  \textbf{Diagram 7-2: After 1.Rh8+}
+\end{minipage}
+
+\vspace{0.10cm}
+Because the king—the highest-valued unit on the board—is attacked first, Black must dodge check with a move such as \textbf{1...Kc7}, allowing White to capture \textbf{2.Rxa8} cleanly and convert the extra rook into a straightforward victory.
+
+\vspace{0.18cm}
+\subsection*{2. Skewer vs. Pin \& Board Scanning}
+\addcontentsline{toc}{subsection}{2. Skewer vs. Pin \& Board Scanning}
+
+Sometimes a skewer is called a \emph{reverse pin}: whereas a pin attacks a lesser-valued piece shielding a higher-valued piece behind it, a skewer attacks the higher-valued target first so that it must step aside and abandon the unit behind.
+
+\vspace{0.14cm}
+{\centering
+\renewcommand{\arraystretch}{1.35}
+\small
+\begin{tabularx}{0.96\linewidth}{>{\bfseries\raggedright\arraybackslash}m{2.9cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X}
+\toprule
+\textbf{Tactical Motif} & \textbf{Pin} & \textbf{Skewer} \\
+\midrule
+Front Target & Lesser-valued defender & Higher-valued piece or king \\
+\midrule[0.3pt]
+Rear Target & King (absolute) or valuable piece & Less valuable piece left behind \\
+\midrule[0.3pt]
+Defender's Choice & Immobilized or loses material behind & Forced to move or sacrifice value \\
+\bottomrule
+\end{tabularx}\par
+}
+
+\vspace{0.20cm}
+To spot skewers reliably, always check whether the enemy king, queen, or major pieces sit on the same rank, file, or diagonal as another enemy unit—especially after an exchange or pawn break opens a line. Before committing to an obvious check, confirm that the skewed square is protected against counter-capture and that no enemy piece can interpose safely.
+
+\vspace*{\fill}
+\clearpage
+% =========================================================================
+% Exercises Page 1 (Exercises 7-1 to 7-6 - 3x2 Grid)
+% =========================================================================
+\section*{Exercises}
+\addcontentsline{toc}{section}{Exercises}
+\addcontentsline{toc}{subsection}{Exercises 7-1 to 7-6 (Skewer --- Guided Practice \& Test)}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams/ex7-1.png}{Ex. 7-1}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams/ex7-2.png}{Ex. 7-2}{1 pt}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams/ex7-3.png}{Ex. 7-3}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams/ex7-4.png}{Ex. 7-4}{1 pt}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams/ex7-5.png}{Ex. 7-5}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams/ex7-6.png}{Ex. 7-6}{1 pt}{\(\square\)}%
+
+\vspace*{\fill}
+\clearpage
+% =========================================================================
+% Exercises Page 2 (Exercises 7-7 to 7-12 - 3x2 Grid)
+% =========================================================================
+\addcontentsline{toc}{subsection}{Exercises 7-7 to 7-12 (Skewer --- Test)}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams/ex7-7.png}{Ex. 7-7}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams/ex7-8.png}{Ex. 7-8}{1 pt}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams/ex7-9.png}{Ex. 7-9}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams/ex7-10.png}{Ex. 7-10}{1 pt}{\(\blacksquare\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams/ex7-11.png}{Ex. 7-11}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams/ex7-12.png}{Ex. 7-12}{1 pt}{\(\square\)}%
+
+\vspace*{\fill}
+\clearpage
+% =========================================================================
+% Exercises Page 3 (Exercises 7-13 to 7-18 - 3x2 Grid)
+% =========================================================================
+\addcontentsline{toc}{subsection}{Exercises 7-13 to 7-18 (Skewer --- Test)}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams/ex7-13.png}{Ex. 7-13}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams/ex7-14.png}{Ex. 7-14}{1 pt}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams/ex7-15.png}{Ex. 7-15}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams/ex7-16.png}{Ex. 7-16}{1 pt}{\(\blacksquare\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams/ex7-17.png}{Ex. 7-17}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams/ex7-18.png}{Ex. 7-18}{1 pt}{\(\blacksquare\)}%
+
+\vspace*{\fill}
+\clearpage
+% =========================================================================
+% Exercises Page 4 (Exercises 7-19 to 7-20 & Skewer Quick Reference)
+% =========================================================================
+\addcontentsline{toc}{subsection}{Exercises 7-19 to 7-20 (Skewer --- Test \& Summary)}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams/ex7-19.png}{Ex. 7-19}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams/ex7-20.png}{Ex. 7-20}{1 pt}{\(\square\)}%
+
+\vspace{0.8cm}
+\begin{tcolorbox}[colback=gray!6!white,colframe=black!60!white,title={\bfseries Skewer Recognition \& Calculation Quick Reference},fonttitle=\bfseries]
+\small
+\begin{description}[leftmargin=1.8em,style=nextline]
+  \item[Linear Alignment:] Scan every open rank, file, and diagonal containing the enemy king, queen, or two high-value units separated along a clear ray.
+  \item[Support \& Tempo:] Ensure the skewering piece lands on a guarded square (by a pawn, bishop, or distant piece) when checking close to enemy pieces, and verify that interpositions fail to hold material.
+  \item[Piece Skewers:] When the front piece is a queen rather than a king, confirm that moving it to safety leaves the trailing rook or minor piece unprotected behind.
+  \item[Combined Deflection:] Watch for tactical captures or sacrifices that clear an occupied line or force the king onto an aligned file, rank, or diagonal.
+\end{description}
+\vspace{2pt}
+\textit{Solving Rule:} Visualize the full three-ply sequence—skewer, forced retreat, and final capture—and verify that the trailing piece cannot escape with counter-check.
+\end{tcolorbox}
+
+\vspace*{\fill}
+\clearpage
+
+% =========================================================================
+% Solutions Page 1 (Exercises 7-1 to 7-12)
+% =========================================================================
+\section*{Solutions}
+\addcontentsline{toc}{section}{Solutions}
+\addcontentsline{toc}{subsection}{Exercises 7-1 to 7-12}
+
+\vspace{0.18cm}
+\begin{multicols}{2}
+\raggedright
+\solutioncard{Ex. 7-1}{Book Ex. 199}{Skewer \textbullet\ Guided Practice}{%
+\textbf{1...Ra2+ 2.Kd3 Rxh2} \ptbadge{1 point} Black skewers the king and rook along the second rank, winning the rook toward a straightforward rook-and-king checkmate.
+}
+\solutioncard{Ex. 7-2}{Book Ex. 200}{Skewer \textbullet\ Guided Practice}{%
+\textbf{1.Re1+ Kf3 2.Rxe8} \ptbadge{1 point} White skewers the king and rook down the e-file, winning a full rook in a clear winning position.
+}
+\solutioncard{Ex. 7-3}{Book Ex. 201}{Skewer \textbullet\ Guided Practice}{%
+\textbf{1.Qh8+ Ke7 2.Qxa8} \ptbadge{1 point} White delivers a back-rank queen skewer, capturing the rook to emerge a knight ahead.
+}
+\solutioncard{Ex. 7-4}{Book Ex. 202}{Skewer \textbullet\ Guided Practice}{%
+\textbf{1.Bf4+ Ke6 2.Bxb8} \ptbadge{1 point} White skewers Black's king and rook on the dark diagonal, winning a bishop endgame without difficulty.
+}
+\solutioncard{Ex. 7-5}{Book Ex. 203}{Skewer \textbullet\ Guided Practice}{%
+\textbf{1...Bf5 2.Qe2 Bxb1} \ptbadge{1 point} Black skewers White's queen in front of the rook along the dark diagonal, winning a full rook.
+}
+\solutioncard{Ex. 7-6}{Book Ex. 204}{Skewer \textbullet\ Rank Skewer}{%
+\textbf{1.Rg5+ Kxf4 2.Rxa5} \ptbadge{1 point} White skewers the king and rook across the fifth rank, winning a rook cleanly.
+}
+\columnbreak
+\solutioncard{Ex. 7-7}{Book Ex. 205}{Skewer \textbullet\ Rank Skewer}{%
+\textbf{1...Qa1+ 2.Kf2 Qxh1} \ptbadge{1 point} Black skewers the king and rook on the first rank, standing up three pawns with a far safer king.
+\sideline{\textbf{2.Rd1} fails since \textbf{2...Qxd1+ 3.Kf2 Qxh1} loses both white rooks.}
+}
+\solutioncard{Ex. 7-8}{Book Ex. 206}{Skewer \textbullet\ File Skewer}{%
+\textbf{1.Qh6+ Kg4 2.Qxh1} \ptbadge{1 point} White skewers Black's king and queen down the h-file, winning the enemy queen decisively.
+}
+\solutioncard{Ex. 7-9}{Book Ex. 207}{Skewer \textbullet\ Diagonal Skewer}{%
+\textbf{1...Qc2+ 2.Kf4 Qxg6} \ptbadge{1 point} Black skewers White's king and queen on the long diagonal, converting the extra queen easily.
+}
+\solutioncard{Ex. 7-10}{Book Ex. 208}{Skewer \textbullet\ Rank Skewer}{%
+\textbf{1...Qf5+ 2.Kd4 Qxb5} \ptbadge{1 point} Black skewers the king and queen along the fifth rank, capturing the queen and halting promotion.
+}
+\solutioncard{Ex. 7-11}{Book Ex. 209}{Skewer \textbullet\ File Skewer}{%
+\textbf{1...Rd1+ 2.Ke3 Rxd6} \ptbadge{1 point} Backed by the bishop, Black skewers the king and rook along the d-file, finishing two minor pieces ahead.
+}
+\solutioncard{Ex. 7-12}{Book Ex. 210}{Skewer \textbullet\ File Skewer}{%
+\textbf{1.Rh8+ Kg6 2.Rxh3} \ptbadge{1 point} Supported by the f6-bishop, White skewers Black's king and rook on the h-file, winning the rook cleanly.
+}
+\end{multicols}
+\clearpage
+% =========================================================================
+% Solutions Page 2 (Exercises 7-13 to 7-20 \& Scoring Rubric)
+% =========================================================================
+\section*{Solutions (continued)}
+\addcontentsline{toc}{subsection}{Exercises 7-13 to 7-20 \& Scoring Rubric}
+
+\vspace{0.20cm}
+\begin{multicols}{2}
+\raggedright
+\solutioncard{Ex. 7-13}{Book Ex. 211}{Skewer \textbullet\ Diagonal Skewer}{%
+\textbf{1...Be4+ 2.Kc5 Bxb7} \ptbadge{1 point} Black skewers White's king and bishop diagonally, winning the bishop to enter a winning endgame up a bishop for a pawn.
+}
+\solutioncard{Ex. 7-14}{Book Ex. 212}{Skewer \textbullet\ Diagonal Skewer}{%
+\textbf{1.Bd4+ Kf5 2.Bxg7} \ptbadge{1 point} White skewers Black's king and rook on the dark diagonal, emerging with a decisive material advantage.
+}
+\solutioncard{Ex. 7-15}{Book Ex. 213}{Skewer \textbullet\ Diagonal Skewer}{%
+\textbf{1...Be6 2.Qd2 Bxa2} \ptbadge{1 point} Black skewers White's queen and light-squared bishop on the long diagonal, winning a full bishop.
+}
+\solutioncard{Ex. 7-16}{Book Ex. 214}{Skewer \textbullet\ Diagonal Skewer}{%
+\textbf{1...Bh2+ 2.Ke3 Bxd6} \ptbadge{1 point} Black skewers White's king and rook, emerging a full rook ahead in a winning position.
+\sideline{\textbf{2.g3} surrenders an additional pawn: \textbf{2...Bxg3+ 3.Ke3 Bxd6}.}
+}
+\columnbreak
+\solutioncard{Ex. 7-17}{Book Ex. 215}{Skewer \textbullet\ Rank Skewer}{%
+\textbf{1...Rxc1+ 2.Kd2 Rxh1} \ptbadge{1 point} Supported by the b2-bishop, Black skewers White's king and rook across the first rank, winning huge material.
+}
+\solutioncard{Ex. 7-18}{Book Ex. 216}{Skewer \textbullet\ Rank Skewer}{%
+\textbf{1...Rb6+ 2.Kc7 Rxd6} \ptbadge{1 point} Guarded by the a7-pawn, Black skewers White's king and rook on the sixth rank to win a full rook.
+}
+\solutioncard{Ex. 7-19}{Book Ex. 217}{Skewer \textbullet\ File Skewer}{%
+\textbf{1...Qe1+ 2.Kd6 Qxe8} \ptbadge{1 point} Black skewers White's king and queen down the e-file, winning an endgame up a queen for a bishop.
+}
+\solutioncard{Ex. 7-20}{Book Ex. 218}{Skewer \textbullet\ Diagonal Skewer}{%
+\textbf{1.Qb2+ Kxd3 2.Qxf6} \ptbadge{1 point} White skewers Black's king and queen along the diagonal, holding a winning endgame up a queen against a bishop and pawn.
+}
+\end{multicols}
+\vspace{0.25cm}
+\noindent{\Large\bfseries Scoring}\hfill{\normalsize\itshape (Maximum score: 20 points)}
+
+\vspace{0.15cm}
+{\centering
+\renewcommand{\arraystretch}{1.30}
+\begin{tabularx}{0.96\linewidth}{>{\raggedright\arraybackslash}m{4.2cm} >{\centering\arraybackslash}m{3.2cm} >{\raggedright\arraybackslash}X}
+\toprule
+\textbf{Score} & \textbf{Classification} & \textbf{Guidance} \\
+\midrule
+18 points and above & \textbf{Excellent} & Exceptional skewer vision; check skewers and piece skewers recognized instantly. \\
+\midrule[0.3pt]
+15 points and above & \textbf{Good} & Strong calculation; keep verifying interposition defenses before committing. \\
+\midrule[0.3pt]
+12 points & \textbf{Pass mark} & Standard requirements achieved. \\
+\bottomrule
+\end{tabularx}\par
+}
+
+\vspace{0.22cm}
+{\centering
+\small\itshape If you scored less than 12 points, it is recommended to review the chapter theory and repeat the exercises solved incorrectly.\par
+}
+\clearpage
+\end{document}
