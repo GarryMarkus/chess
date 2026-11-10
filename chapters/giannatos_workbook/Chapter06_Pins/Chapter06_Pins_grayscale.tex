@@ -1,0 +1,562 @@
+\documentclass[12pt,twoside]{article}
+\usepackage[a4paper, margin=2.0cm]{geometry}
+\usepackage{fontspec}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+\usepackage{tocloft}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{tcolorbox}
+\usepackage{chess_macros}
+
+\raggedright
+\pagestyle{plain}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\renewcommand{\diagramscale}{0.82\linewidth}
+\setlength{\columnsep}{1.2cm}
+
+% Keep point badge right-aligned on the move line with guaranteed separation
+\renewcommand{\ptbadge}[1]{\unskip\nobreak\hspace*{0.6em}\hspace*{\fill}\mbox{\textbf{(#1)}}\par\vspace{1.5pt}}
+
+% Compact solutioncard spacing for balanced solutions layout
+\renewcommand{\solutioncard}[4]{%
+  \begin{minipage}{\linewidth}
+  \raggedright
+  \noindent{\large\bfseries #1}\quad\textbf{#2}\par
+  \vspace{2pt}
+  \noindent{\small\textit{#3}}\par
+  \vspace{3pt}
+  #4\par
+  \end{minipage}
+  \vspace{0.25cm}\par
+}
+
+% Dotted leaders and depth for Table of Contents
+\setcounter{tocdepth}{2}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftsubsecleader}{\cftdotfill{\cftdotsep}}
+\setlength{\cftbeforesecskip}{8pt plus 2pt minus 1pt}
+\setlength{\cftbeforesubsecskip}{4pt plus 1pt minus 1pt}
+
+\begin{document}
+
+\begin{titlepage}
+    \centering
+    \vspace*{8.0cm}
+    {\Huge \textbf{Pins}\par}
+    \vspace{1.5cm}
+    {\Large Garry Markus\par}
+    \vfill
+\end{titlepage}
+
+\clearpage
+\pagenumbering{roman}
+\tableofcontents
+\clearpage
+
+\pagenumbering{arabic}
+\setcounter{page}{1}
+% =========================================================================
+% Theory Page 1: Absolute Pin & Relative Pin
+% =========================================================================
+\section*{Chapter 06: Pins}
+\addcontentsline{toc}{section}{Pins}
+
+A pin occurs when a linear piece (rook, queen, or bishop) attacks an enemy piece, and moving that front piece would expose a more valuable unit or the king standing behind it along the same rank, file, or diagonal. Pins fall into two fundamental categories:
+\begin{itemize}[leftmargin=1.4em, noitemsep, topsep=2pt, parsep=0pt]
+  \item \textbf{Absolute pin:} the piece behind is the king, so moving the pinned piece is illegal.
+  \item \textbf{Relative pin:} moving the pinned piece is legal, yet exposes a more valuable piece behind it.
+\end{itemize}
+
+\vspace{0.10cm}
+\subsection*{1. Absolute Pin}
+\addcontentsline{toc}{subsection}{1. Absolute Pin}
+
+When the piece behind the attacked unit is the enemy king, the defender is completely immobilized.
+
+\vspace{0.06cm}
+\noindent
+\begin{minipage}[t]{0.48\textwidth}
+  \centering
+  \begin{minipage}{0.47\linewidth}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams_grayscale/6-1.png}
+  \end{minipage}\\
+  \vspace{1.0mm}
+  \textbf{Diagram 6-1: Initial Position}
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.48\textwidth}
+  \centering
+  \begin{minipage}{0.47\linewidth}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams_grayscale/6-2.png}
+  \end{minipage}\\
+  \vspace{1.0mm}
+  \textbf{Diagram 6-2: After 1.Bc3}
+\end{minipage}
+
+\vspace{0.08cm}
+In Diagram 6-1, White plays \textbf{1.Bc3} (Diagram 6-2), pinning the rook on d4 to the king on g7. Moving the rook off the dark diagonal would illegally leave the king in check. No matter what Black responds (such as \textbf{1...Kg6}), White captures \textbf{2.Bxd4} cleanly.
+
+\vspace{0.12cm}
+\subsection*{2. Relative Pin}
+\addcontentsline{toc}{subsection}{2. Relative Pin}
+
+\noindent
+\begin{minipage}[t]{0.36\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{0.76\linewidth}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams_grayscale/6-3.png}
+  \end{minipage}\\
+  \vspace{1.0mm}
+  \textbf{Diagram 6-3: Relative Pin}
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.60\textwidth}
+  \vspace{0pt}
+  \raggedright
+  In a relative pin, moving the attacked piece is permitted by the rules, although doing so normally concedes a higher-valued piece behind it. Unlike an absolute pin, tactical exceptions sometimes allow the relatively pinned piece to move away with a counterattack or check.
+
+  \vspace{0.22cm}
+  In Diagram 6-3, the white bishop on c3 pins Black's rook on d4 against the queen on h8 along the long diagonal. Black can legally move the rook, yet retreating it surrenders the queen on h8.
+
+  \vspace{0.22cm}
+  To spot pin opportunities consistently, scan the board whenever enemy pieces share a rank, file, or diagonal, and look carefully at which high-value piece stands behind the front target.
+\end{minipage}
+
+\vspace*{\fill}
+\clearpage
+% =========================================================================
+% Theory Page 2: Attacking the Pinned Piece & Pin Protection
+% =========================================================================
+\subsection*{3. Attacking the Pinned Piece}
+\addcontentsline{toc}{subsection}{3. Attacking the Pinned Piece}
+
+Pinning a piece is often only the first step. When the opponent still defends the immobilized piece once, adding another attacker—especially the lowest-valued attacker available—usually wins the pinned piece outright because it cannot retreat.
+
+\vspace{0.08cm}
+\noindent
+\begin{minipage}[t]{0.48\textwidth}
+  \centering
+  \begin{minipage}{0.47\linewidth}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams_grayscale/6-4.png}
+  \end{minipage}\\
+  \vspace{1.0mm}
+  \textbf{Diagram 6-4: Initial Position}
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.48\textwidth}
+  \centering
+  \begin{minipage}{0.47\linewidth}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams_grayscale/6-5.png}
+  \end{minipage}\\
+  \vspace{1.0mm}
+  \textbf{Diagram 6-5: After 1.Rf1}
+\end{minipage}
+
+\vspace{0.08cm}
+In Diagram 6-4, White's rook on a8 pins Black's bishop on f8 against the king on g8. Because one attacker faces one defender, an immediate capture on f8 would lose material. Instead, White increases pressure by swinging the second rook into the attack with \textbf{1.Rf1} (Diagram 6-5). Black cannot flee with the bishop and cannot bring a second defender in time; after \textbf{1...Kg7}, White wins a full piece with either \textbf{2.Rfxf8} or \textbf{2.Raxf8}.
+
+\vspace{0.16cm}
+\subsection*{4. Pinned Pieces Do Not Protect}
+\addcontentsline{toc}{subsection}{4. Pinned Pieces Do Not Protect}
+
+Because a piece caught in an absolute pin cannot legally step off the pin line to capture elsewhere, an absolutely pinned piece provides zero defensive protection—even when it appears to guard a mating square or an adjacent target.
+
+\vspace{0.08cm}
+\noindent
+\begin{minipage}[t]{0.48\textwidth}
+  \centering
+  \begin{minipage}{0.47\linewidth}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams_grayscale/6-6.png}
+  \end{minipage}\\
+  \vspace{1.0mm}
+  \textbf{Diagram 6-6: Initial Position}
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.48\textwidth}
+  \centering
+  \begin{minipage}{0.47\linewidth}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams_grayscale/6-7.png}
+  \end{minipage}\\
+  \vspace{1.0mm}
+  \textbf{Diagram 6-7: Checkmate Position}
+\end{minipage}
+
+\vspace{0.08cm}
+In Diagram 6-6, Black's bishop on c8 appears to guard b7. However, White's rook on h8 pins that bishop to the black king along the eighth rank. White plays the helper checkmate \textbf{1.Qxb7\#} (Diagram 6-7), supported by the pawn on a6, while the immobilized bishop on c8 is unable to recapture.
+
+\vspace{0.14cm}
+The following 42 exercises systematically train creating absolute pins, adding attackers against pinned targets, and exploiting defenders neutralized by a pin.
+
+\vspace*{\fill}
+\clearpage
+% =========================================================================
+% Exercises Page 1 (Exercises 6-1 to 6-6 - 3x2 Grid)
+% =========================================================================
+\section*{Exercises}
+\addcontentsline{toc}{section}{Exercises}
+\addcontentsline{toc}{subsection}{Exercises 6-1 to 6-6 (Pins --- Guided Practice \& Test)}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams_grayscale/ex6-1.png}{Ex. 6-1}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex6-2.png}{Ex. 6-2}{1 pt}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams_grayscale/ex6-3.png}{Ex. 6-3}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex6-4.png}{Ex. 6-4}{1 pt}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams_grayscale/ex6-5.png}{Ex. 6-5}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex6-6.png}{Ex. 6-6}{1 pt}{\(\square\)}%
+
+\vspace*{\fill}
+\clearpage
+% =========================================================================
+% Exercises Page 2 (Exercises 6-7 to 6-12 - 3x2 Grid)
+% =========================================================================
+\addcontentsline{toc}{subsection}{Exercises 6-7 to 6-12 (Pins --- Test)}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams_grayscale/ex6-7.png}{Ex. 6-7}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex6-8.png}{Ex. 6-8}{1 pt}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams_grayscale/ex6-9.png}{Ex. 6-9}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex6-10.png}{Ex. 6-10}{1 pt}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams_grayscale/ex6-11.png}{Ex. 6-11}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex6-12.png}{Ex. 6-12}{1 pt}{\(\square\)}%
+
+\vspace*{\fill}
+\clearpage
+% =========================================================================
+% Exercises Page 3 (Exercises 6-13 to 6-18 - 3x2 Grid)
+% =========================================================================
+\addcontentsline{toc}{subsection}{Exercises 6-13 to 6-18 (Pins --- Test)}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams_grayscale/ex6-13.png}{Ex. 6-13}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex6-14.png}{Ex. 6-14}{1 pt}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams_grayscale/ex6-15.png}{Ex. 6-15}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex6-16.png}{Ex. 6-16}{1 pt}{\(\blacksquare\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams_grayscale/ex6-17.png}{Ex. 6-17}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex6-18.png}{Ex. 6-18}{1 pt}{\(\square\)}%
+
+\vspace*{\fill}
+\clearpage
+% =========================================================================
+% Exercises Page 4 (Exercises 6-19 to 6-24 - 3x2 Grid)
+% =========================================================================
+\addcontentsline{toc}{subsection}{Exercises 6-19 to 6-24 (Pins \& Attacking the Pinned Piece)}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams_grayscale/ex6-19.png}{Ex. 6-19}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex6-20.png}{Ex. 6-20}{1 pt}{\(\blacksquare\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams_grayscale/ex6-21.png}{Ex. 6-21}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex6-22.png}{Ex. 6-22}{1 pt}{\(\blacksquare\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams_grayscale/ex6-23.png}{Ex. 6-23}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex6-24.png}{Ex. 6-24}{1 pt}{\(\blacksquare\)}%
+
+\vspace*{\fill}
+\clearpage
+% =========================================================================
+% Exercises Page 5 (Exercises 6-25 to 6-30 - 3x2 Grid)
+% =========================================================================
+\addcontentsline{toc}{subsection}{Exercises 6-25 to 6-30 (Attacking the Pinned Piece)}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams_grayscale/ex6-25.png}{Ex. 6-25}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex6-26.png}{Ex. 6-26}{1 pt}{\(\blacksquare\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams_grayscale/ex6-27.png}{Ex. 6-27}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex6-28.png}{Ex. 6-28}{1 pt}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams_grayscale/ex6-29.png}{Ex. 6-29}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex6-30.png}{Ex. 6-30}{1 pt}{\(\blacksquare\)}%
+
+\vspace*{\fill}
+\clearpage
+% =========================================================================
+% Exercises Page 6 (Exercises 6-31 to 6-36 - 3x2 Grid)
+% =========================================================================
+\addcontentsline{toc}{subsection}{Exercises 6-31 to 6-36 (Attacking \& Pin Protection)}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams_grayscale/ex6-31.png}{Ex. 6-31}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex6-32.png}{Ex. 6-32}{1 pt}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams_grayscale/ex6-33.png}{Ex. 6-33}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex6-34.png}{Ex. 6-34}{1 pt}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams_grayscale/ex6-35.png}{Ex. 6-35}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex6-36.png}{Ex. 6-36}{1 pt}{\(\blacksquare\)}%
+
+\vspace*{\fill}
+\clearpage
+% =========================================================================
+% Exercises Page 7 (Exercises 6-37 to 6-42 - 3x2 Grid)
+% =========================================================================
+\addcontentsline{toc}{subsection}{Exercises 6-37 to 6-42 (Pinned Pieces Do Not Protect)}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams_grayscale/ex6-37.png}{Ex. 6-37}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex6-38.png}{Ex. 6-38}{1 pt}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams_grayscale/ex6-39.png}{Ex. 6-39}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex6-40.png}{Ex. 6-40}{1 pt}{\(\blacksquare\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams_grayscale/ex6-41.png}{Ex. 6-41}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex6-42.png}{Ex. 6-42}{1 pt}{\(\square\)}%
+
+\vspace*{\fill}
+\clearpage
+% =========================================================================
+% Solutions Page 1 (Exercises 6-1 to 6-12)
+% =========================================================================
+\section*{Solutions}
+\addcontentsline{toc}{section}{Solutions}
+\addcontentsline{toc}{subsection}{Exercises 6-1 to 6-12}
+
+\vspace{0.18cm}
+\begin{multicols}{2}
+\raggedright
+\solutioncard{Ex. 6-1}{Book Ex. 157}{Pins \textbullet\ Guided Practice}{%
+\textbf{1...Bg6 2.Kc1 Bxe4} \ptbadge{1 point} Black pins the rook to the king, wins the rook, and should win the endgame by advancing the passed pawn.
+}
+\solutioncard{Ex. 6-2}{Book Ex. 158}{Pins \textbullet\ Guided Practice}{%
+\textbf{1.Rd1 Ke7 2.Rxd4} \ptbadge{1 point} White pins the bishop and king on the d-file, emerging a rook ahead for a pawn with a winning endgame.
+}
+\solutioncard{Ex. 6-3}{Book Ex. 159}{Pins \textbullet\ Guided Practice}{%
+\textbf{1.Re1 Qxe1+ 2.Kxe1} \ptbadge{1 point} White pins the queen to the king along the e-file and captures back to stay two pawns ahead in a winning position.
+}
+\solutioncard{Ex. 6-4}{Book Ex. 160}{Pins \textbullet\ Guided Practice}{%
+\textbf{1.Qa4 Ke7 2.Qxb5} \ptbadge{1 point} White pins the rook against the black king and wins a full queen cleanly without serious resistance.
+}
+\solutioncard{Ex. 6-5}{Book Ex. 161}{Pins \textbullet\ Guided Practice}{%
+\textbf{1.Bxc6 Qxc6 2.Qxc6+} \ptbadge{1 point} Supported by the queen on g6, White pins the black queen to the king and wins decisive material with a far safer king.
+}
+\solutioncard{Ex. 6-6}{Book Ex. 162}{Pins \textbullet\ Absolute Pin}{%
+\textbf{1.Bf5 Kb8 2.Bxd7} \ptbadge{1 point} White pins the queen to the black king, emerging up a queen for a knight.
+\sideline{\textbf{1...Qxf5 2.Qxf5+} also wins a queen for a bishop cleanly.}
+}
+\columnbreak
+\solutioncard{Ex. 6-7}{Book Ex. 163}{Pins \textbullet\ Absolute Pin}{%
+\textbf{1...Bg4 2.Qxg4 Nxg4} \ptbadge{1 point} Protected by the knight on f6, the bishop pins White's queen to the king, winning a queen for a bishop.
+}
+\solutioncard{Ex. 6-8}{Book Ex. 164}{Pins \textbullet\ Absolute Pin}{%
+\textbf{1.Bb3 Qf7 2.Bxf7+} \ptbadge{1 point} White pins the queen and king on the dark diagonal and wins a queen for a bishop.
+\sideline{\textbf{1...Qxb3 2.Qxb3+} leaves White with the same decisive material gain.}
+}
+\solutioncard{Ex. 6-9}{Book Ex. 165}{Pins \textbullet\ Absolute Pin}{%
+\textbf{1.Rg3 Qxg3 2.hxg3} \ptbadge{1 point} Pinning the queen to the king forces Black to give up the queen for a rook, leaving White with the safer king and a winning game.
+}
+\solutioncard{Ex. 6-10}{Book Ex. 166}{Pins \textbullet\ Absolute Pin}{%
+\textbf{1.Re3 Qxe3+ 2.Qxe3+} \ptbadge{1 point} White pins the queen and king along the open e-file, winning a queen for a rook with a much safer king.
+}
+\solutioncard{Ex. 6-11}{Book Ex. 167}{Pins \textbullet\ Absolute Pin}{%
+\textbf{1.Rd8 Qxd8 2.Bxd8} \ptbadge{1 point} Supported by the bishop on b6, White pins the queen to the king and plays on a queen ahead for a rook.
+}
+\solutioncard{Ex. 6-12}{Book Ex. 168}{Pins \textbullet\ Absolute Pin}{%
+\textbf{1.Rf1 Qxf1+ 2.Kxf1} \ptbadge{1 point} Pinning the queen directly to the king wins a queen for a rook and secures a straightforward victory.
+}
+\end{multicols}
+\clearpage
+% =========================================================================
+% Solutions Page 2 (Exercises 6-13 to 6-24)
+% =========================================================================
+\section*{Solutions (continued)}
+\addcontentsline{toc}{subsection}{Exercises 6-13 to 6-24}
+
+\vspace{0.18cm}
+\begin{multicols}{2}
+\raggedright
+\solutioncard{Ex. 6-13}{Book Ex. 169}{Pins \textbullet\ Absolute Pin}{%
+\textbf{1...Bd4 2.Qxd4 cxd4} \ptbadge{1 point} Black pins the white queen against the king, winning a full queen for only a bishop.
+}
+\solutioncard{Ex. 6-14}{Book Ex. 170}{Pins \textbullet\ Absolute Pin}{%
+\textbf{1.Rd8 Qxd8 2.Qxd8+} \ptbadge{1 point} Backed up by the queen on h4, White pins the black queen against the king to win a queen for a rook.
+}
+\solutioncard{Ex. 6-15}{Book Ex. 171}{Pins \textbullet\ Absolute Pin}{%
+\textbf{1...Bb4 2.Bd2 Bxc3} \ptbadge{1 point} Black pins White's queen to the uncastled king and wins the queen for a minor piece.
+}
+\solutioncard{Ex. 6-16}{Book Ex. 172}{Pins \textbullet\ Absolute Pin}{%
+\textbf{1...Bg5 2.Qxg5 Qxg5+} \ptbadge{1 point} Pinning the queen to the king wins a queen for a minor piece. Recapturing with the queen is critical because e5 was exposed to White's e1-rook.
+\sideline{\textbf{2...hxg5?} is a blunder because \textbf{3.Rxe5} wins Black's queen and recovers extra material.}
+}
+\solutioncard{Ex. 6-17}{Book Ex. 173}{Pins \textbullet\ Absolute Pin}{%
+\textbf{1.Rg1 Kf6 2.Rxg4} \ptbadge{1 point} White pins the bishop to the king along the g-file, emerging a knight ahead in a straightforward endgame.
+}
+\solutioncard{Ex. 6-18}{Book Ex. 174}{Pins \textbullet\ Absolute Pin}{%
+\textbf{1.Bb5 Qxb5 2.Qxb5+} \ptbadge{1 point} Supported by the queen on a6, White pins the queen to the king and wins a queen for a minor piece.
+}
+\columnbreak
+\solutioncard{Ex. 6-19}{Book Ex. 175}{Pins \textbullet\ Absolute Pin}{%
+\textbf{1.Rf3 Ke7 2.Rxf6} \ptbadge{1 point} White pins the black queen on the f-file; after the queen capture and recapture, White holds a queen and two pawns against two rooks with a far safer king.
+}
+\solutioncard{Ex. 6-20}{Book Ex. 176}{Pins \textbullet\ Absolute Pin}{%
+\textbf{1...Bc5 2.Qxc5 Nxc5} \ptbadge{1 point} Protected by the knight on e4, Black pins the white queen to the king and wins a queen for a minor piece.
+}
+\solutioncard{Ex. 6-21}{Book Ex. 177}{Attacking the Pinned Piece \textbullet\ Guided Practice}{%
+\textbf{1.Bh6} \ptbadge{1 point} White adds a second attacker against the immobilized black bishop pinned on f8.
+}
+\solutioncard{Ex. 6-22}{Book Ex. 178}{Attacking the Pinned Piece \textbullet\ Guided Practice}{%
+\textbf{1...Bf3} \ptbadge{1 point} Black intensifies the pressure on White's pinned bishop on d1, winning it cleanly.
+}
+\solutioncard{Ex. 6-23}{Book Ex. 179}{Attacking the Pinned Piece \textbullet\ Guided Practice}{%
+\textbf{1.f4} \ptbadge{1 point} White attacks the pinned knight on e5 with the weakest unit possible, winning the knight for just a pawn.
+\sideline{\textbf{1.Bf4 Qe7} and \textbf{1.Nf3 Qe7} are inaccurate because Black defends the knight and breaks the pin without losing material.}
+}
+\solutioncard{Ex. 6-24}{Book Ex. 180}{Attacking the Pinned Piece \textbullet\ Guided Practice}{%
+\textbf{1...Re8} \ptbadge{1 point} Black attacks the pinned knight on e5 with two attackers against one defender, winning the knight decisively.
+}
+\end{multicols}
+\clearpage
+% =========================================================================
+% Solutions Page 3 (Exercises 6-25 to 6-36)
+% =========================================================================
+\section*{Solutions (continued)}
+\addcontentsline{toc}{subsection}{Exercises 6-25 to 6-36}
+
+\vspace{0.18cm}
+\begin{multicols}{2}
+\raggedright
+\solutioncard{Ex. 6-25}{Book Ex. 181}{Attacking the Pinned Piece \textbullet\ Guided Practice}{%
+\textbf{1.d5 O-O 2.dxc6} \ptbadge{1 point} White pushes the pawn against the pinned knight on c6, winning a full knight.
+}
+\solutioncard{Ex. 6-26}{Book Ex. 182}{Attacking the Pinned Piece \textbullet\ Pressure}{%
+\textbf{1...g3} \ptbadge{1 point} Black attacks the pinned knight on h2, creating an unstoppable \textbf{2...Rxh2\#} threat.
+}
+\solutioncard{Ex. 6-27}{Book Ex. 183}{Attacking the Pinned Piece \textbullet\ Battery}{%
+\textbf{1.Rdg1} \ptbadge{1 point} White forms a rook battery on the g-file, overwhelming and winning the pinned bishop on g7.
+}
+\solutioncard{Ex. 6-28}{Book Ex. 184}{Attacking the Pinned Piece \textbullet\ Mating Attack}{%
+\textbf{1.Bh6} \ptbadge{1 point} White attacks the pinned bishop on g7 with no effective defense against the coming \textbf{2.Qxg7\#} threat.
+}
+\solutioncard{Ex. 6-29}{Book Ex. 185}{Attacking the Pinned Piece \textbullet\ Pin \& Fork}{%
+\textbf{1...Ne4} \ptbadge{1 point} Black strikes the pinned knight on c3 while simultaneously forking White's queen on d2 and knight.
+}
+\solutioncard{Ex. 6-30}{Book Ex. 186}{Attacking the Pinned Piece \textbullet\ Pawn Thrust}{%
+\textbf{1...g5} \ptbadge{1 point} Black attacks the immobilized bishop pinned on f4, winning the piece cleanly.
+}
+\columnbreak
+\solutioncard{Ex. 6-31}{Book Ex. 187}{Attacking the Pinned Piece \textbullet\ Rank Pin}{%
+\textbf{1.c4} \ptbadge{1 point} White challenges the pinned rook on b5, winning a whole rook for a single pawn.
+}
+\solutioncard{Ex. 6-32}{Book Ex. 188}{Pinned Pieces Do Not Protect \textbullet\ Guided Practice}{%
+\textbf{1.Qxg6\#} \ptbadge{1 point} Black's f7-pawn is pinned by the bishop on b3, and the bishop on b2 seals the a1-h8 diagonal for checkmate.
+}
+\solutioncard{Ex. 6-33}{Book Ex. 189}{Pinned Pieces Do Not Protect \textbullet\ Guided Practice}{%
+\textbf{1...Qg2\#} \ptbadge{1 point} The h3-pawn supports the checkmate while Black's rook on f4 pins White's bishop on f3 against the king.
+}
+\solutioncard{Ex. 6-34}{Book Ex. 190}{Pinned Pieces Do Not Protect \textbullet\ Guided Practice}{%
+\textbf{1.Qxf6} \ptbadge{1 point} Because Black's g-pawn is pinned on the g-file, White wins the bishop cleanly with a fierce kingside attack.
+}
+\solutioncard{Ex. 6-35}{Book Ex. 191}{Pinned Pieces Do Not Protect \textbullet\ Guided Practice}{%
+\textbf{1.Qxg6+} \ptbadge{1 point} Exploiting the diagonal pin on Black's f7-pawn, White wins a knight and launches a decisive king hunt.
+}
+\solutioncard{Ex. 6-36}{Book Ex. 192}{Pinned Pieces Do Not Protect \textbullet\ Guided Practice}{%
+\textbf{1...Rxa3} \ptbadge{1 point} Black captures the knight outright because Black's rook on b8 pins White's b2-pawn to the rook on b1.
+}
+\end{multicols}
+\clearpage
+% =========================================================================
+% Solutions Page 4 (Exercises 6-37 to 6-42 \& Scoring Rubric)
+% =========================================================================
+\section*{Solutions (continued)}
+\addcontentsline{toc}{subsection}{Exercises 6-37 to 6-42 \& Scoring Rubric}
+
+\vspace{0.20cm}
+\begin{multicols}{2}
+\raggedright
+\solutioncard{Ex. 6-37}{Book Ex. 193}{Pinned Pieces Do Not Protect \textbullet\ Checkmate}{%
+\textbf{1.Qxa6\#} \ptbadge{1 point} White exploits the diagonal pin against Black's b7-pawn to deliver immediate checkmate.
+}
+\solutioncard{Ex. 6-38}{Book Ex. 194}{Pinned Pieces Do Not Protect \textbullet\ Checkmate}{%
+\textbf{1.Rh5\#} \ptbadge{1 point} Black's g6-pawn is pinned by the bishop on d3, while White's dark-squared bishop on d4 seals the long diagonal.
+}
+\solutioncard{Ex. 6-39}{Book Ex. 195}{Pinned Pieces Do Not Protect \textbullet\ Checkmate}{%
+\textbf{1.Rb8\#} \ptbadge{1 point} Supported by the bishop on f4, the rook mates while Black's knight on d7 is pinned to the king by the f5-bishop.
+}
+\columnbreak
+\solutioncard{Ex. 6-40}{Book Ex. 196}{Pinned Pieces Do Not Protect \textbullet\ Checkmate}{%
+\textbf{1...Rf1\#} \ptbadge{1 point} Black's rook on e5 pins White's e2-bishop against the king, allowing the g2-pawn to support checkmate.
+}
+\solutioncard{Ex. 6-41}{Book Ex. 197}{Pinned Pieces Do Not Protect \textbullet\ Tactical Gain}{%
+\textbf{1.Nxg6} \ptbadge{1 point} White wins a clear knight because Black's h7-pawn is pinned against the rook on h8 by White's queen.
+}
+\solutioncard{Ex. 6-42}{Book Ex. 198}{Pinned Pieces Do Not Protect \textbullet\ Tactical Gain}{%
+\textbf{1.Qxd4} \ptbadge{1 point} White captures the rook cleanly because Black's e5-pawn is pinned against the queen on e6 by the rook on e1.
+}
+\end{multicols}
+\vspace{0.6cm}
+\noindent{\Large\bfseries Scoring}\hfill{\normalsize\itshape (Maximum score: 42 points)}
+
+\vspace{0.30cm}
+{\centering
+\renewcommand{\arraystretch}{1.50}
+\begin{tabularx}{0.96\linewidth}{>{\raggedright\arraybackslash}m{4.2cm} >{\centering\arraybackslash}m{3.2cm} >{\raggedright\arraybackslash}X}
+\toprule
+\textbf{Score} & \textbf{Classification} & \textbf{Guidance} \\
+\midrule
+38 points and above & \textbf{Excellent} & Exceptional pin vision; candidate pins, pressure build-up, and exposed targets spotted instantly. \\
+\midrule[0.3pt]
+33 points and above & \textbf{Good} & Strong tactical execution; continue sharpening awareness of immobilized defenders. \\
+\midrule[0.3pt]
+25 points & \textbf{Pass mark} & Standard requirements achieved. \\
+\bottomrule
+\end{tabularx}\par
+}
+
+\vspace{0.45cm}
+{\centering
+\small\itshape If you scored less than 25 points, it is recommended to review the chapter theory and repeat the exercises solved incorrectly.\par
+}
+\clearpage
+\end{document}
