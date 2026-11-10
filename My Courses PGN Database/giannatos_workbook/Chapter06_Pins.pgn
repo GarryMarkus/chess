@@ -1,0 +1,1127 @@
+[Event "Pins - Absolute Pin Concept"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "6.01"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "4n3/6k1/8/8/3r4/8/8/1KR1B3 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Absolute Pins"]
+
+{ A pin occurs when a linear piece (rook, queen, or bishop) attacks an enemy piece along a line behind which stands a more valuable target. An absolute pin immobilizes the front piece because moving it would illegally expose the king to check. White develops the bishop to pin the rook to the black king. [%csl Gc3,Rd4,Rg7][%cal Ge1c3] }
+1. Bc3
+{ The bishop establishes an absolute pin along the dark diagonal: moving the black rook on d4 is illegal because the king on g7 stands directly behind it. [%csl Gc3,Rd4,Rg7][%cal Rc3d4,Rd4g7] }
+1-0
+
+
+
+[Event "Pins - Absolute Pin Result"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "6.02"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "4n3/6k1/8/8/3r4/2B5/8/1KR5 b - - 1 1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Absolute Pins"]
+
+{ Position after the pinning bishop arrives on c3. Black cannot move the pinned rook on d4 away from the threat; no matter what Black plays, the rook is lost. [%csl Gc3,Rd4,Rg7][%cal Rc3d4,Rd4g7] }
+1... Kg6
+{ The black king steps away from the diagonal, leaving the rook undefended. }
+2. Bxd4
+{ White captures the pinned rook cleanly, securing a decisive material advantage. }
+1-0
+
+
+
+[Event "Pins - Relative Pin Concept"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "6.03"]
+[White "White"]
+[Black "Black"]
+[Result "*"]
+[SetUp "1"]
+[FEN "5k1q/8/8/8/3r4/1PB5/P1P5/1KR5 b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Relative Pins"]
+
+{ A relative pin occurs when moving the attacked piece is legal, yet would expose a more valuable piece behind it. Here the white bishop on c3 pins the black rook on d4 against the queen on h8. Moving the rook is permitted by the rules, though doing so would concede the queen. Identifying pins requires scanning diagonals, ranks, and files for aligned pieces. [%csl Gc3,Rd4,Rh8][%cal Rc3d4,Rd4h8] }
+*
+
+
+
+[Event "Pins - Attacking the Pinned Piece Concept"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "6.04"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "R4bk1/7p/8/1r4p1/8/6P1/6KP/7R w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Attacking the Pinned Piece"]
+
+{ White's rook on a8 already pins the black bishop on f8 against the king on g8, with one attacker facing one defender. Because trading rook for bishop loses material, White adds the second rook to overwhelm the immobilized bishop. [%csl Ga8,Gf1,Rf8,Rg8][%cal Gh1f1,Ra8f8,Rf8g8] }
+1. Rf1
+{ Bringing the rook to f1 places a second attacker on the pinned bishop. Black cannot retreat the bishop due to the back-rank pin and cannot add another defender. [%csl Gf1,Rf8][%cal Gf1f8,Ra8f8] }
+1-0
+
+
+
+[Event "Pins - Attacking the Pinned Piece Result"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "6.05"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "R4bk1/7p/8/1r4p1/8/6P1/6KP/5R2 b - - 1 1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Attacking the Pinned Piece"]
+
+{ Position after White adds a second attacker on f1. With two rooks eyeing the pinned bishop on f8 and only the king defending, Black loses the piece outright on the next move. [%csl Ga8,Gf1,Rf8,Rg8][%cal Gf1f8,Ra8f8] }
+1... Kg7
+{ Black breaks the eighth-rank pin by stepping forward with the king, yet both white rooks still converge on f8. }
+2. Rfxf8
+{ The f-file rook captures the bishop cleanly while keeping the back-rank rook anchored on a8. }
+( 2. Raxf8
+{ Capturing with the a-file rook also wins the bishop outright with a decisive material advantage. }
+) 1-0
+
+
+
+[Event "Pins - Pin Protection Concept"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "6.06"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "1kb4R/1q6/P7/8/8/1Q6/8/1K6 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Pinned Pieces Do Not Protect"]
+
+{ A piece caught in an absolute pin cannot legally step off the pin line, meaning pinned pieces do not protect other units. Because Black's bishop on c8 is absolutely pinned to the king on b8 by the white rook on h8, that bishop offers zero defense on b7. [%csl Gb7,Ga6,Rc8,Rb8,Rh8][%cal Gb3b7,Rh8c8,Rc8b8] }
+1. Qxb7#
+{ Supported by the pawn on a6, the queen delivers helper checkmate on b7 because the pinned bishop on c8 cannot legally capture. [%csl Gb7,Ga6,Rc8] }
+1-0
+
+
+
+[Event "Pins - Pin Protection Result"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "6.07"]
+[White "White"]
+[Black "Black"]
+[Result "*"]
+[SetUp "1"]
+[FEN "1kb4R/1Q6/P7/8/8/8/8/1K6 b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Pinned Pieces Do Not Protect"]
+
+{ Final checkmate position after the white queen captures on b7. The pawn on a6 backs up the queen, while Black's bishop on c8 remains immobilized by the white rook on h8 and cannot capture on b7. [%csl Gb7,Ga6,Rc8,Rb8,Rh8][%cal Rh8c8,Rc8b8] }
+*
+
+
+
+[Event "Pins - Guided 1 (Absolute Pin)"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "6.11"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "4n3/6k1/8/8/3r4/8/8/1KR1B3 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Absolute Pins"]
+
+{ Guided Practice: White to move. Identify the diagonal that pins the black rook to the enemy king. [%cal Ge1c3] }
+1. Bc3
+{ The bishop establishes an absolute pin along the long dark diagonal. [%csl Gc3,Rd4,Rg7][%cal Rc3d4,Rd4g7] }
+1... Kg6 { Black moves the king to escape the pin line, abandoning the rook. }
+2. Bxd4
+{ White captures the pinned rook for a decisive material advantage. Award 1 point. }
+1-0
+
+
+
+[Event "Pins - Guided 2 (Attacking the Pinned Piece)"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "6.12"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "R4bk1/7p/8/1r4p1/8/6P1/6KP/7R w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Attacking the Pinned Piece"]
+
+{ Guided Practice: White to move. Add a second attacker to the pinned bishop on f8. [%cal Gh1f1] }
+1. Rf1
+{ Doubling pressure on the pinned bishop wins it because it cannot move away. [%csl Gf1,Rf8][%cal Gf1f8,Ra8f8] }
+1... Kg7
+{ Black steps out with the king, though the bishop remains trapped on f8. } 2.
+Rfxf8
+{ White captures the pinned bishop with the f-file rook, winning a full piece. Award 1 point. }
+( 2. Raxf8
+{ Capturing with the a-file rook equally wins the pinned bishop. Award 1 point. }
+) 1-0
+
+
+
+[Event "Pins - Guided 3 (Pinned Pieces Do Not Protect)"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "6.13"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "1kb4R/1q6/P7/8/8/1Q6/8/1K6 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Pinned Pieces Do Not Protect"]
+
+{ Guided Practice: White to move. Recognize that the black bishop on c8 is absolutely pinned and exploit its inability to defend b7. [%cal Gb3b7] }
+1. Qxb7#
+{ White delivers helper checkmate on b7, supported by the pawn on a6, while the pinned bishop on c8 cannot capture. Award 1 point. [%csl Gb7,Ga6,Rc8] }
+1-0
+
+
+
+[Event "Pins - Exercise 01"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "6.21"]
+[White "White"]
+[Black "Black"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "4b3/1kp5/8/8/4R3/8/8/1K6 b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Absolute & Relative Pins"]
+
+{ Guided Exercise 6-1 (Book Ex. 157): Black to move. Pin the unprotected rook against the enemy king. }
+1... Bg6
+{ Pinning the white rook on e4 to the king on b1 along the b1-h7 diagonal. [%csl Gg6,Rb1][%cal Ge8g6,Re4b1] }
+2. Kc1 Bxe4
+{ Black captures the pinned rook and enters a winning endgame with an extra passed pawn. Award 1 point. }
+0-1
+
+
+
+[Event "Pins - Exercise 02"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "6.22"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "3k4/6p1/8/8/3b4/8/8/2K4R w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Absolute & Relative Pins"]
+
+{ Guided Exercise 6-2 (Book Ex. 158): White to move. Pin the loose minor piece to the king on the d-file. }
+1. Rd1
+{ Pinning the black bishop on d4 to the king on d8 along the open d-file. [%csl Gd1,Rd8][%cal Gh1d1,Rd4d8] }
+1... Ke7 2. Rxd4
+{ White captures the bishop and stands a rook up for a pawn with a winning endgame. Award 1 point. }
+1-0
+
+
+
+[Event "Pins - Exercise 03"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "6.23"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "4k3/7p/8/8/4q3/8/5PPP/3K1R2 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Absolute & Relative Pins"]
+
+{ Guided Exercise 6-3 (Book Ex. 159): White to move. Exploit the alignment of the black king and queen on the e-file. }
+1. Re1
+{ Pinning the black queen on e4 directly to the king on e8. [%csl Ge1,Re8][%cal Gf1e1,Re4e8] }
+1... Qxe1+
+{ Black takes the pinning rook to salvage maximum material for the lost queen. }
+2. Kxe1
+{ White recaptures with the king, remaining two pawns ahead in a winning endgame. Award 1 point. }
+1-0
+
+
+
+[Event "Pins - Exercise 04"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "6.24"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "4k3/6pp/5p2/1r6/8/6P1/5PKP/3Q4 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Absolute & Relative Pins"]
+
+{ Guided Exercise 6-4 (Book Ex. 160): White to move. Pin the exposed black rook along the a4-e8 diagonal. }
+1. Qa4
+{ Pinning the rook on b5 against the black king on e8. [%csl Ga4,Re8][%cal Gd1a4,Rb5e8] }
+1... Ke7 2. Qxb5
+{ White captures the rook and plays on up a full queen with an easy win. Award 1 point. }
+1-0
+
+
+
+[Event "Pins - Exercise 05"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "6.25"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "1r2k2r/p2qbn2/P1p3Q1/4p2p/3p4/3P2P1/1P1B1PB1/R5K1 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Absolute & Relative Pins"]
+
+{ Guided Exercise 6-5 (Book Ex. 161): White to move. Win a decisive target by creating a protected diagonal pin. }
+1. Bxc6
+{ Capturing on c6 pins the black queen on d7 to the king on e8, backed up by White's queen on g6. [%csl Gc6,Re8][%cal Gg2c6,Rd7e8] }
+1... Qxc6
+{ Black takes the pinning bishop rather than losing the queen for nothing. } 2.
+Qxc6+
+{ White recaptures with check, holding a huge material lead and a much safer king. Award 1 point. }
+1-0
+
+
+
+[Event "Pins - Exercise 06"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "6.26"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "2kr3r/pppq1ppp/2nb4/4p3/4B3/1PB2Q2/P1PP1PPP/R3K2R w KQ - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Absolute & Relative Pins"]
+
+{ Test Exercise 6-6 (Book Ex. 162): White to move. Create a fatal pin against the enemy queen and king. }
+1. Bf5
+{ Pinning the black queen on d7 to the king on c8 with support from the queen on f3. [%csl Gf5,Rc8][%cal Ge4f5,Rd7c8] }
+1... Kb8 ( 1... Qxf5
+{ Capturing the pinning bishop does not save the game because the white queen guards f5. }
+2. Qxf5+
+{ White recaptures with check, still winning a queen for a bishop. Award 1 point. }
+) 2. Bxd7
+{ White wins a queen for a bishop and maintains an overwhelming position. Award 1 point. }
+1-0
+
+
+
+[Event "Pins - Exercise 07"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "6.27"]
+[White "White"]
+[Black "Black"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "r4rk1/2q2ppp/5n2/1Bp5/P2pP3/3P1QPb/3BKP1b/RN2R3 b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Absolute & Relative Pins"]
+
+{ Test Exercise 6-7 (Book Ex. 163): Black to move. Look for an absolute pin along the c8-h3 diagonal. }
+1... Bg4
+{ Pinning the white queen on f3 to the king on e2, protected by the knight on f6. [%csl Gg4,Re2][%cal Gh3g4,Rf3e2] }
+2. Qxg4 Nxg4
+{ Black recaptures the queen and finishes a full queen up for a bishop. Award 1 point. }
+0-1
+
+
+
+[Event "Pins - Exercise 08"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "6.28"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "r4rk1/pp1np1bp/3p1n1p/2p5/2q5/2N5/PPB2PPP/R1BQ1RK1 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Absolute & Relative Pins"]
+
+{ Test Exercise 6-8 (Book Ex. 164): White to move. Catch the exposed enemy queen on the open dark diagonal. }
+1. Bb3
+{ Pinning Black's queen on c4 to the king on g8, reinforced by the white queen and the a-pawn. [%csl Gb3,Rg8][%cal Gc2b3,Rc4g8] }
+1... Qf7 ( 1... Qxb3
+{ Eliminating the pinning bishop changes nothing since the white queen defends b3. }
+2. Qxb3+
+{ White recaptures with check, winning the queen for a minor piece. Award 1 point. }
+) 2. Bxf7+
+{ White wins a queen for a bishop and faces minimal resistance. Award 1 point. }
+1-0
+
+
+
+[Event "Pins - Exercise 09"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "6.29"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "r5k1/1b1p1pq1/pp3Q1p/2p5/2P2P2/1B2R3/P1P3PP/6K1 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Absolute & Relative Pins"]
+
+{ Test Exercise 6-9 (Book Ex. 165): White to move. Exploit the g-file alignment of Black's king and queen. }
+1. Rg3
+{ Pinning the black queen on g7 to the king on g8. [%csl Gg3,Rg8][%cal Ge3g3,Rg7g8] }
+1... Qxg3
+{ Black grabs the rook to obtain the maximum return for the trapped queen. } 2.
+hxg3
+{ White recaptures cleanly, emerging a queen ahead for a rook with a much safer king. Award 1 point. }
+1-0
+
+
+
+[Event "Pins - Exercise 10"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "6.30"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "r3k2r/4qpp1/pp1p3p/2pP3n/8/1P1P1R1P/PP2Q1P1/2R1N1K1 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Absolute & Relative Pins"]
+
+{ Test Exercise 6-10 (Book Ex. 166): White to move. Use the open central file to win the enemy queen. }
+1. Re3
+{ Pinning Black's queen on e7 to the king on e8, supported by White's queen on e2. [%csl Ge3,Re8][%cal Gf3e3,Re7e8] }
+1... Qxe3+
+{ Black captures the rook to salvage compensation for the doomed queen. } 2.
+Qxe3+
+{ White recaptures with check, winning a queen for a rook with a far safer king. Award 1 point. }
+1-0
+
+
+
+[Event "Pins - Exercise 11"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "6.31"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "6qk/3R1Qp1/1B3p1p/4p3/n7/4PP2/5KPP/2r5 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Absolute & Relative Pins"]
+
+{ Test Exercise 6-11 (Book Ex. 167): White to move. Pin the black queen on the back rank with piece support. }
+1. Rd8
+{ Pinning the black queen on g8 to the cornered king on h8, supported by the bishop on b6. [%csl Gd8,Rh8][%cal Gd7d8,Rg8h8] }
+1... Qxd8
+{ Black captures the pinning rook to get as much material as possible. } 2.
+Bxd8
+{ White takes back with the bishop and wins effortlessly up a queen for a rook. Award 1 point. }
+1-0
+
+
+
+[Event "Pins - Exercise 12"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "6.32"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "r4k1r/1ppb4/2n1pqBp/p2pp1p1/Q2P4/2P1P1PN/PP5P/R3K2R w KQ - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Absolute & Relative Pins"]
+
+{ Test Exercise 6-12 (Book Ex. 168): White to move. Notice the unprotected alignment along the f-file. }
+1. Rf1
+{ Pinning the black queen on f6 directly to the king on f8. [%csl Gf1,Rf8][%cal Gh1f1,Rf6f8] }
+1... Qxf1+
+{ Black takes with check to maximize material gained before losing the queen. }
+2. Kxf1
+{ White's king recaptures, leaving White up a queen for a rook with a winning game. Award 1 point. }
+1-0
+
+
+
+[Event "Pins - Exercise 13"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "6.33"]
+[White "White"]
+[Black "Black"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "r2qk2r/1b2npb1/pp1p2pp/2pP4/P1P1PN2/1PN1Q1PB/7P/R4RK1 b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Absolute & Relative Pins"]
+
+{ Test Exercise 6-13 (Book Ex. 169): Black to move. Deliver a central bishop pin along the a7-g1 diagonal. }
+1... Bd4
+{ Pinning the white queen on e3 to the king on g1 while supported by the c-pawn. [%csl Gd4,Rg1][%cal Gg7d4,Re3g1] }
+2. Qxd4 cxd4
+{ Black recaptures with the pawn, winning a queen for a bishop cleanly. Award 1 point. }
+0-1
+
+
+
+[Event "Pins - Exercise 14"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "6.34"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "5qk1/p2R1pp1/1r2p2p/3pP3/2pPn2Q/5N1P/P1P2PPK/8 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Absolute & Relative Pins"]
+
+{ Test Exercise 6-14 (Book Ex. 170): White to move. Combine the eighth-rank rook thrust with a helper piece. }
+1. Rd8
+{ Pinning Black's queen on f8 against the king on g8, backed up by White's queen on h4. [%csl Gd8,Rg8][%cal Gd7d8,Rf8g8] }
+1... Qxd8 2. Qxd8+
+{ White recaptures with check, remaining up a queen for a rook in a winning position. Award 1 point. }
+1-0
+
+
+
+[Event "Pins - Exercise 15"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "6.35"]
+[White "White"]
+[Black "Black"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "r1b2rk1/pp1pbppp/8/q2pp3/8/2QB1N2/P4PPP/RNB1K2R b KQ - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Absolute & Relative Pins"]
+
+{ Test Exercise 6-15 (Book Ex. 171): Black to move. Exploit the placement of White's queen in front of the uncastled king. }
+1... Bb4
+{ Pinning the white queen on c3 to the king on e1. [%csl Gb4,Re1][%cal Ge7b4,Rc3e1] }
+2. Bd2
+{ White interposes the dark-squared bishop to break the king's exposure. } 2...
+Bxc3
+{ Black captures the queen for a minor piece and cruises to victory. Award 1 point. }
+0-1
+
+
+
+[Event "Pins - Exercise 16"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "6.36"]
+[White "White"]
+[Black "Black"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "2kr2nr/ppp1bpp1/7p/1B1pq3/8/2N1Q2P/PPP3P1/2KRR3 b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Absolute & Relative Pins"]
+
+{ Test Exercise 6-16 (Book Ex. 172): Black to move. Pin White's queen to the king and calculate the cleanest recapture. }
+1... Bg5
+{ Pinning White's queen on e3 to the king on c1 along the dark diagonal. [%csl Gg5,Rc1][%cal Ge7g5,Re3c1] }
+2. Qxg5 { White captures the pinning bishop. } 2... Qxg5+
+{ Recapturing with the queen is critical because White's rook on e1 now attacks the e5 square directly once the white queen vacates the e-file. Black has won a queen for a minor piece and wins comfortably. Award 1 point. }
+( 2... hxg5
+{ Recapturing with the h-pawn overlooks the rook's attack along the open central file. }
+3. Rxe5
+{ White captures Black's unguarded queen on e5, recovering the queen and seizing extra material. }
+) 0-1
+
+
+
+[Event "Pins - Exercise 17"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "6.37"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "8/pp4kr/2pp4/8/3PP1bP/2P1KN2/PP6/7R w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Absolute & Relative Pins"]
+
+{ Test Exercise 6-17 (Book Ex. 173): White to move. Pin the black minor piece on the open g-file. }
+1. Rg1
+{ Pinning the black bishop on g4 against the king on g7. [%csl Gg1,Rg7][%cal Gh1g1,Rg4g7] }
+1... Kf6 2. Rxg4
+{ White captures the bishop and plays on a full knight ahead in a straightforward endgame. Award 1 point. }
+1-0
+
+
+
+[Event "Pins - Exercise 18"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "6.38"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "4k2r/3qb3/Q2p3p/2pPnpp1/4pRp1/4P1P1/1N2B2P/6K1 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Absolute & Relative Pins"]
+
+{ Test Exercise 6-18 (Book Ex. 174): White to move. Coordinate queen and bishop to create a decisive diagonal pin. }
+1. Bb5
+{ Pinning Black's queen on d7 to the king on e8, supported by White's queen on a6. [%csl Gb5,Re8][%cal Ge2b5,Rd7e8] }
+1... Qxb5 2. Qxb5+
+{ White recaptures with check, winning a queen for a minor piece. Award 1 point. }
+1-0
+
+
+
+[Event "Pins - Exercise 19"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "6.39"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "2r2r2/5kpQ/p3pq2/1pP5/3P4/4P2R/P5PP/6K1 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Absolute & Relative Pins"]
+
+{ Test Exercise 6-19 (Book Ex. 175): White to move. Notice how Black's king and queen stand exposed on the f-file. }
+1. Rf3
+{ Pinning Black's queen on f6 directly to the king on f7. [%csl Gf3,Rf7][%cal Gh3f3,Rf6f7] }
+1... Ke7 2. Rxf6
+{ White captures the queen; even after Black recaptures the rook, White holds a queen and two pawns against two rooks with a far safer king. Award 1 point. }
+1-0
+
+
+
+[Event "Pins - Exercise 20"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "6.40"]
+[White "White"]
+[Black "Black"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "rk1r4/pp2b3/8/3p3p/3Qn1q1/5N2/1P4PP/R1B1R1K1 b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Absolute & Relative Pins"]
+
+{ Test Exercise 6-20 (Book Ex. 176): Black to move. Exploit the diagonal alignment through White's central queen. }
+1... Bc5
+{ Pinning White's queen on d4 to the king on g1 while supported by the knight on e4. [%csl Gc5,Rg1][%cal Ge7c5,Rd4g1] }
+2. Qxc5 Nxc5
+{ Black recaptures with the knight and plays on up a queen for a minor piece. Award 1 point. }
+0-1
+
+
+
+[Event "Pins - Exercise 21"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "6.41"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "R4bk1/2p2p1p/2Pp1np1/1r2p3/4P3/4BNPP/5PKP/8 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Attacking the Pinned Piece"]
+
+{ Guided Exercise 6-21 (Book Ex. 177): White to move. Locate the already pinned piece and add another attacker. }
+1. Bh6
+{ Attacking the pinned bishop on f8 for a second time while White's rook on a8 maintains the back-rank pin. Black cannot rescue or adequately defend the bishop. Award 1 point. [%csl Gh6,Rf8][%cal Ge3h6,Rh6f8] }
+1-0
+
+
+
+[Event "Pins - Exercise 22"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "6.42"]
+[White "White"]
+[Black "Black"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "2k5/pbp2ppp/1p2p3/1P2P3/8/P5P1/1P3P1P/2rBR1K1 b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Attacking the Pinned Piece"]
+
+{ Guided Exercise 6-22 (Book Ex. 178): Black to move. Add a second attacker to the bishop immobilized on d1. }
+1... Bf3
+{ Attacking the pinned white bishop on d1 alongside Black's rook on c1. Because the bishop is pinned to the king on g1, it cannot escape. Award 1 point. [%csl Gf3,Rd1][%cal Gb7f3,Rf3d1] }
+0-1
+
+
+
+[Event "Pins - Exercise 23"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "6.43"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "r1bqk1nr/ppp2ppp/3b4/3Pn3/2p5/2N5/PP2QPPP/R1B1KBNR w KQkq - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Attacking the Pinned Piece"]
+
+{ Guided Exercise 6-23 (Book Ex. 179): White to move. Attack the pinned knight on e5 with the lowest-valued piece possible. }
+1. f4
+{ Attacking the pinned knight on e5 with the pawn prevents Black from holding the balance by defending once more. White wins the knight for just a pawn. Award 1 point. [%csl Gf4,Re5][%cal Gf2f4,Rf4e5] }
+( 1. Bf4
+{ Developing the bishop to attack the pinned knight is suboptimal because it allows Black to add a defender cleanly. }
+1... Qe7
+{ Black defends the knight and simultaneously breaks the e-file pin, avoiding material loss. }
+) ( 1. Nf3
+{ Increasing pressure with the knight suffers from the same defensive resource as the bishop move. }
+1... Qe7
+{ Black guards the knight and breaks the pin, keeping equal material. } ) 1-0
+
+
+
+[Event "Pins - Exercise 24"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "6.44"]
+[White "White"]
+[Black "Black"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "2r5/6bp/pk6/3PNpp1/1P6/4R1P1/PK4P1/8 b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Attacking the Pinned Piece"]
+
+{ Guided Exercise 6-24 (Book Ex. 180): Black to move. Increase the attack against White's pinned knight on e5. }
+1... Re8
+{ Attacking the pinned knight on e5 along the open e-file gives Black two attackers against White's sole rook defender on e3. Black wins the knight cleanly and converts the advantage. Award 1 point. [%csl Ge8,Re5][%cal Gc8e8,Re8e5] }
+0-1
+
+
+
+[Event "Pins - Exercise 25"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "6.45"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "r2qk2r/1bp1bppp/1pnp1n2/pB2p3/3PP3/2N2N2/PPP2PPP/R1BQR1K1 w kq - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Attacking the Pinned Piece"]
+
+{ Guided Exercise 6-25 (Book Ex. 181): White to move. Strike the pinned knight on c6 with a central pawn. }
+1. d5
+{ Attacking the pinned knight on c6, which cannot move illegally while Black's king stands on e8. [%csl Gd5,Rc6][%cal Gd4d5,Rd5c6] }
+1... O-O { Black castles out of the diagonal pin, abandoning the knight. } 2.
+dxc6
+{ White captures the knight and secures a decisive material advantage. Award 1 point. }
+1-0
+
+
+
+[Event "Pins - Exercise 26"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "6.46"]
+[White "White"]
+[Black "Black"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "2k1r2r/ppp2p2/2n3p1/2b1p3/Q1P1P1p1/8/PPP3PN/3R1R1K b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Attacking the Pinned Piece"]
+
+{ Test Exercise 6-26 (Book Ex. 182): Black to move. Exploit the h-file pin against White's cornered king. }
+1... g3
+{ Attacking the pinned knight on h2 with the pawn creates an unstoppable checkmate threat on h2 by the black rook. Award 1 point. [%csl Gg3,Rh2][%cal Gg4g3,Rg3h2] }
+0-1
+
+
+
+[Event "Pins - Exercise 27"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "6.47"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "r5k1/p5b1/1p4Rp/2p5/7P/P1PP3r/1P6/2KR4 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Attacking the Pinned Piece"]
+
+{ Test Exercise 6-27 (Book Ex. 183): White to move. Build a rook battery along the open g-file. }
+1. Rdg1
+{ Doubling the rooks on the g-file creates a battery attacking the pinned black bishop on g7 twice, winning the bishop cleanly. Award 1 point. [%csl Gg1,Rg7][%cal Gd1g1,Rg1g7] }
+1-0
+
+
+
+[Event "Pins - Exercise 28"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "6.48"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "r2q1rk1/1b3pbp/p7/1p1n4/8/4B1Q1/PPP2PP1/2KR4 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Attacking the Pinned Piece"]
+
+{ Test Exercise 6-28 (Book Ex. 184): White to move. Exploit the g-file pin on Black's fianchettoed bishop. }
+1. Bh6
+{ Bringing the bishop to h6 attacks the pinned bishop on g7; Black has no defense against the impending queen checkmate on g7. Award 1 point. [%csl Gh6,Rg7][%cal Ge3h6,Rh6g7] }
+1-0
+
+
+
+[Event "Pins - Exercise 29"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "6.49"]
+[White "White"]
+[Black "Black"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "r1bqk2r/1ppp1ppp/p1n2n2/8/1bP5/1PN1PN2/P2Q1PPP/R1B1KB1R b KQkq - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Attacking the Pinned Piece"]
+
+{ Test Exercise 6-29 (Book Ex. 185): Black to move. Attack the pinned knight on c3 while creating a double threat. }
+1... Ne4
+{ Leaping into the center attacks the pinned knight on c3 while simultaneously forking White's queen on d2 and the pinned knight. Award 1 point. [%csl Ge4,Rc3][%cal Gf6e4,Re4c3] }
+0-1
+
+
+
+[Event "Pins - Exercise 30"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "6.50"]
+[White "White"]
+[Black "Black"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "5r2/ppp3kp/2n3p1/3p4/3P1B2/2P3PP/PP6/3R1K2 b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Attacking the Pinned Piece"]
+
+{ Test Exercise 6-30 (Book Ex. 186): Black to move. Target the bishop pinned along the f-file. }
+1... g5
+{ Advancing the g-pawn attacks the pinned white bishop on f4, winning decisive material because the bishop cannot retreat safely off the f-file. Award 1 point. [%csl Gg5,Rf4][%cal Gg6g5,Rg5f4] }
+0-1
+
+
+
+[Event "Pins - Exercise 31"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "6.51"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "2q1k2r/1p3pp1/p3p2p/1r6/Q7/1P5P/P1P2PP1/R4RK1 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Attacking the Pinned Piece"]
+
+{ Test Exercise 6-31 (Book Ex. 187): White to move. Challenge the black rook immobilized along the fourth rank. }
+1. c4
+{ Advancing the c-pawn attacks the pinned black rook on b5, winning a whole rook for a single pawn and leading to an easy conversion. Award 1 point. [%csl Gc4,Rb5][%cal Gc2c4,Rc4b5] }
+1-0
+
+
+
+[Event "Pins - Exercise 32"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "6.52"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "5rk1/3q1p2/6p1/8/8/1B4P1/1B3P2/1Q4K1 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Pinned Pieces Do Not Protect"]
+
+{ Guided Exercise 6-32 (Book Ex. 188): White to move. Notice which pawn is completely paralyzed by a pin. }
+1. Qxg6#
+{ White delivers checkmate on g6. Because Black's f-pawn is pinned against the king on g8 by the bishop on b3, it cannot capture the queen, while the bishop on b2 seals the long diagonal. Award 1 point. [%csl Gg6,Rg8][%cal Gb1g6,Rb3g8] }
+1-0
+
+
+
+[Event "Pins - Exercise 33"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "6.53"]
+[White "White"]
+[Black "Black"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "2k5/1pp5/p3p3/3pP1q1/P2P1r2/2P1QB1p/1P5P/4RK2 b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Pinned Pieces Do Not Protect"]
+
+{ Guided Exercise 6-33 (Book Ex. 189): Black to move. Recognize that White's defender on f3 cannot legally capture. }
+1... Qg2#
+{ Supported by the advanced pawn on h3, Black's queen delivers checkmate on g2 because the white rook on f4 pins the bishop on f3 to the king on f1. Award 1 point. [%csl Gg2,Rf1][%cal Gg5g2,Rf4f1] }
+0-1
+
+
+
+[Event "Pins - Exercise 34"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "6.54"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "5rk1/5pp1/2Q2b2/4p3/3pP2p/3q1P1B/7P/6RK w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Pinned Pieces Do Not Protect"]
+
+{ Guided Exercise 6-34 (Book Ex. 190): White to move. Capture a defender whose pawn guard is immobilized on the g-file. }
+1. Qxf6
+{ White captures the black bishop on f6 cleanly because the g-pawn is absolutely pinned to the king on g8 by the rook on g1. Up a piece with a fierce kingside attack, White wins comfortably. Award 1 point. [%csl Gf6,Rg8][%cal Gc6f6,Rg1g8] }
+1-0
+
+
+
+[Event "Pins - Exercise 35"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "6.55"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "r2q1rk1/5p2/p1pp1nn1/1p4Q1/4P3/1B6/PPP2PPP/R4RK1 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Pinned Pieces Do Not Protect"]
+
+{ Guided Exercise 6-35 (Book Ex. 191): White to move. Exploit the bishop pin along the a2-g8 diagonal. }
+1. Qxg6+
+{ White captures the knight on g6 with check because Black's f-pawn is pinned by the bishop on b3. White wins a clear minor piece and mounts a powerful attack against the exposed king. Award 1 point. [%csl Gg6,Rg8][%cal Gg5g6,Rb3g8] }
+1-0
+
+
+
+[Event "Pins - Exercise 36"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "6.56"]
+[White "White"]
+[Black "Black"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "1r4k1/p1p2pp1/2p2b1p/8/r7/N1PR3P/PP3PP1/1R4K1 b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Pinned Pieces Do Not Protect"]
+
+{ Guided Exercise 6-36 (Book Ex. 192): Black to move. Spot why the knight on a3 lacks real pawn protection. }
+1... Rxa3
+{ Black captures the knight on a3 cleanly because Black's rook on b8 pins White's b-pawn against the unprotected rook on b1 along the open b-file. Award 1 point. [%csl Ga3,Rb1][%cal Ga4a3,Rb8b1] }
+0-1
+
+
+
+[Event "Pins - Exercise 37"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "6.57"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "kr6/1p6/r7/Q7/4B3/8/8/1K6 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Pinned Pieces Do Not Protect"]
+
+{ Test Exercise 6-37 (Book Ex. 193): White to move. Deliver mate by exploiting the pin on Black's b-pawn. }
+1. Qxa6#
+{ White captures the rook on a6 for checkmate because the b-pawn is absolutely pinned by the bishop on e4 along the h1-a8 diagonal. Award 1 point. [%csl Ga6,Ra8][%cal Ga5a6,Re4a8] }
+1-0
+
+
+
+[Event "Pins - Exercise 38"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "6.58"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "6r1/1p3p1k/2bb2p1/6R1/3B4/3B4/8/1K6 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Pinned Pieces Do Not Protect"]
+
+{ Test Exercise 6-38 (Book Ex. 194): White to move. Strike down the h-file where Black's g-pawn cannot recapture. }
+1. Rh5#
+{ White delivers checkmate on h5 because Black's g-pawn is absolutely pinned by the light-squared bishop on d3, while White's dark-squared bishop on d4 controls the long dark diagonal. Award 1 point. [%csl Gh5,Rh7][%cal Gg5h5,Rd3h7] }
+1-0
+
+
+
+[Event "Pins - Exercise 39"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "6.59"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "2k5/3n4/2r5/5B2/5B2/8/1R1K4/8 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Pinned Pieces Do Not Protect"]
+
+{ Test Exercise 6-39 (Book Ex. 195): White to move. Find checkmate on the back rank against a pinned knight. }
+1. Rb8#
+{ White delivers back-rank checkmate with the rook, assisted by the bishop on f4. Black's knight on d7 is absolutely pinned to the king on c8 by the bishop on f5 and cannot capture. Award 1 point. [%csl Gb8,Rc8][%cal Gb2b8,Rf5c8] }
+1-0
+
+
+
+[Event "Pins - Exercise 40"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "6.60"]
+[White "White"]
+[Black "Black"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "3k4/8/8/4r3/5r2/2R5/1Q1PB1p1/4K1B1 b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Pinned Pieces Do Not Protect"]
+
+{ Test Exercise 6-40 (Book Ex. 196): Black to move. Notice why White's light-squared bishop cannot defend the first rank. }
+1... Rf1#
+{ Supported by the advanced g-pawn, Black's rook delivers checkmate on f1 because Black's second rook on e5 pins White's bishop on e2 to the king on e1. Award 1 point. [%csl Gf1,Re1][%cal Gf4f1,Re5e1] }
+0-1
+
+
+
+[Event "Pins - Exercise 41"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "6.61"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "r1b1k2r/p1p3pp/2pq2n1/4N2Q/1b1Pp3/2N4P/PPPB1PP1/R3K2R w KQkq - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Pinned Pieces Do Not Protect"]
+
+{ Test Exercise 6-41 (Book Ex. 197): White to move. Exploit the pin along the h-file to win a defender outright. }
+1. Nxg6
+{ White captures the knight on g6 cleanly because Black's h-pawn is pinned against the rook on h8 by White's queen on h5. Award 1 point. [%csl Gg6,Rh8][%cal Ge5g6,Rh5h8] }
+1-0
+
+
+
+[Event "Pins - Exercise 42"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "6.62"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "5rk1/6pp/4qp2/4p3/3r4/6P1/3Q1P1P/2R1R1K1 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Pinned Pieces Do Not Protect"]
+
+{ Test Exercise 6-42 (Book Ex. 198): White to move. Capture an enemy piece whose pawn guard is immobilized on the e-file. }
+1. Qxd4
+{ White captures the rook on d4 without fear because Black's e-pawn is pinned against the exposed queen on e6 by White's rook on e1. Award 1 point. [%csl Gd4,Re6][%cal Gd2d4,Re1e6] }
+1-0
+
+
+

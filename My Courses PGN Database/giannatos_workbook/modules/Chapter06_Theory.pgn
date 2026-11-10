@@ -1,0 +1,211 @@
+[Event "Pins - Absolute Pin Concept"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "6.01"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "4n3/6k1/8/8/3r4/8/8/1KR1B3 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Absolute Pins"]
+
+{ A pin occurs when a linear piece (rook, queen, or bishop) attacks an enemy piece along a line behind which stands a more valuable target. An absolute pin immobilizes the front piece because moving it would illegally expose the king to check. White develops the bishop to pin the rook to the black king. [%csl Gc3,Rd4,Rg7][%cal Ge1c3] }
+1. Bc3
+{ The bishop establishes an absolute pin along the dark diagonal: moving the black rook on d4 is illegal because the king on g7 stands directly behind it. [%csl Gc3,Rd4,Rg7][%cal Rc3d4,Rd4g7] }
+1-0
+
+
+
+[Event "Pins - Absolute Pin Result"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "6.02"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "4n3/6k1/8/8/3r4/2B5/8/1KR5 b - - 1 1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Absolute Pins"]
+
+{ Position after the pinning bishop arrives on c3. Black cannot move the pinned rook on d4 away from the threat; no matter what Black plays, the rook is lost. [%csl Gc3,Rd4,Rg7][%cal Rc3d4,Rd4g7] }
+1... Kg6
+{ The black king steps away from the diagonal, leaving the rook undefended. }
+2. Bxd4
+{ White captures the pinned rook cleanly, securing a decisive material advantage. }
+1-0
+
+
+
+[Event "Pins - Relative Pin Concept"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "6.03"]
+[White "White"]
+[Black "Black"]
+[Result "*"]
+[SetUp "1"]
+[FEN "5k1q/8/8/8/3r4/1PB5/P1P5/1KR5 b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Relative Pins"]
+
+{ A relative pin occurs when moving the attacked piece is legal, yet would expose a more valuable piece behind it. Here the white bishop on c3 pins the black rook on d4 against the queen on h8. Moving the rook is permitted by the rules, though doing so would concede the queen. Identifying pins requires scanning diagonals, ranks, and files for aligned pieces. [%csl Gc3,Rd4,Rh8][%cal Rc3d4,Rd4h8] }
+*
+
+
+
+[Event "Pins - Attacking the Pinned Piece Concept"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "6.04"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "R4bk1/7p/8/1r4p1/8/6P1/6KP/7R w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Attacking the Pinned Piece"]
+
+{ White's rook on a8 already pins the black bishop on f8 against the king on g8, with one attacker facing one defender. Because trading rook for bishop loses material, White adds the second rook to overwhelm the immobilized bishop. [%csl Ga8,Gf1,Rf8,Rg8][%cal Gh1f1,Ra8f8,Rf8g8] }
+1. Rf1
+{ Bringing the rook to f1 places a second attacker on the pinned bishop. Black cannot retreat the bishop due to the back-rank pin and cannot add another defender. [%csl Gf1,Rf8][%cal Gf1f8,Ra8f8] }
+1-0
+
+
+
+[Event "Pins - Attacking the Pinned Piece Result"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "6.05"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "R4bk1/7p/8/1r4p1/8/6P1/6KP/5R2 b - - 1 1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Attacking the Pinned Piece"]
+
+{ Position after White adds a second attacker on f1. With two rooks eyeing the pinned bishop on f8 and only the king defending, Black loses the piece outright on the next move. [%csl Ga8,Gf1,Rf8,Rg8][%cal Gf1f8,Ra8f8] }
+1... Kg7
+{ Black breaks the eighth-rank pin by stepping forward with the king, yet both white rooks still converge on f8. }
+2. Rfxf8
+{ The f-file rook captures the bishop cleanly while keeping the back-rank rook anchored on a8. }
+( 2. Raxf8
+{ Capturing with the a-file rook also wins the bishop outright with a decisive material advantage. }
+) 1-0
+
+
+
+[Event "Pins - Pin Protection Concept"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "6.06"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "1kb4R/1q6/P7/8/8/1Q6/8/1K6 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Pinned Pieces Do Not Protect"]
+
+{ A piece caught in an absolute pin cannot legally step off the pin line, meaning pinned pieces do not protect other units. Because Black's bishop on c8 is absolutely pinned to the king on b8 by the white rook on h8, that bishop offers zero defense on b7. [%csl Gb7,Ga6,Rc8,Rb8,Rh8][%cal Gb3b7,Rh8c8,Rc8b8] }
+1. Qxb7#
+{ Supported by the pawn on a6, the queen delivers helper checkmate on b7 because the pinned bishop on c8 cannot legally capture. [%csl Gb7,Ga6,Rc8] }
+1-0
+
+
+
+[Event "Pins - Pin Protection Result"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "6.07"]
+[White "White"]
+[Black "Black"]
+[Result "*"]
+[SetUp "1"]
+[FEN "1kb4R/1Q6/P7/8/8/8/8/1K6 b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Pinned Pieces Do Not Protect"]
+
+{ Final checkmate position after the white queen captures on b7. The pawn on a6 backs up the queen, while Black's bishop on c8 remains immobilized by the white rook on h8 and cannot capture on b7. [%csl Gb7,Ga6,Rc8,Rb8,Rh8][%cal Rh8c8,Rc8b8] }
+*
+
+
+
+[Event "Pins - Guided 1 (Absolute Pin)"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "6.11"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "4n3/6k1/8/8/3r4/8/8/1KR1B3 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Absolute Pins"]
+
+{ Guided Practice: White to move. Identify the diagonal that pins the black rook to the enemy king. [%cal Ge1c3] }
+1. Bc3
+{ The bishop establishes an absolute pin along the long dark diagonal. [%csl Gc3,Rd4,Rg7][%cal Rc3d4,Rd4g7] }
+1... Kg6 { Black moves the king to escape the pin line, abandoning the rook. }
+2. Bxd4
+{ White captures the pinned rook for a decisive material advantage. Award 1 point. }
+1-0
+
+
+
+[Event "Pins - Guided 2 (Attacking the Pinned Piece)"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "6.12"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "R4bk1/7p/8/1r4p1/8/6P1/6KP/7R w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Attacking the Pinned Piece"]
+
+{ Guided Practice: White to move. Add a second attacker to the pinned bishop on f8. [%cal Gh1f1] }
+1. Rf1
+{ Doubling pressure on the pinned bishop wins it because it cannot move away. [%csl Gf1,Rf8][%cal Gf1f8,Ra8f8] }
+1... Kg7
+{ Black steps out with the king, though the bishop remains trapped on f8. } 2.
+Rfxf8
+{ White captures the pinned bishop with the f-file rook, winning a full piece. Award 1 point. }
+( 2. Raxf8
+{ Capturing with the a-file rook equally wins the pinned bishop. Award 1 point. }
+) 1-0
+
+
+
+[Event "Pins - Guided 3 (Pinned Pieces Do Not Protect)"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "6.13"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "1kb4R/1q6/P7/8/8/1Q6/8/1K6 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Pinned Pieces Do Not Protect"]
+
+{ Guided Practice: White to move. Recognize that the black bishop on c8 is absolutely pinned and exploit its inability to defend b7. [%cal Gb3b7] }
+1. Qxb7#
+{ White delivers helper checkmate on b7, supported by the pawn on a6, while the pinned bishop on c8 cannot capture. Award 1 point. [%csl Gb7,Ga6,Rc8] }
+1-0
+
+
+
