@@ -6,7 +6,7 @@ To commission a new chess module or recreate an existing chapter, copy and paste
 Follow ALGORITHM.md and TEMPLATE.md.
 Course / Book: [e.g., yusupov_fundamentals_1 | yusupov_boost_1 | lakdawala_london_system | lakdawala_1_d6 | giannatos_workbook | chernev_logical_chess | <custom>]
 Output type: [booklet | section_intro | puzzle_set | pgn_database | full_chapter]
-Chapter/topic: [e.g., Part 01 - Chapter 00: The Kingside Attack, or Part 01 - Chapter 01: Game 01, or Chapter 03: Basic Opening Principles]
+Chapter/topic: [e.g., Part 01 - 00 Intro: The Kingside Attack, or Part 01 - Game 01 - von Scheve vs. Teichmann, or Chapter 03: Basic Opening Principles]
 Content source: [e.g., resources/books/Play the London System (Cyrus Lakdawala).pdf]
 Puzzle source: [e.g., in-book exercises, or resources/database/lichess_db_puzzle.csv]
 Start position rule: [Move 1 for all games with full score in book/index | Diagram FEN for diagram-only positions and exercises]
@@ -17,7 +17,7 @@ Extra requirements: [e.g., include Move-by-Move Q&A, coach notes, verify against
 
 ## Checklist Before Generating / Recreating Chapters:
 1. **Course & Folder Target**: Confirm target course slug (`yusupov_fundamentals_1`, `yusupov_boost_1`, `lakdawala_london_system`, `lakdawala_1_d6`, `giannatos_workbook`, `chernev_logical_chess`) defined in `courses.json`. Strictly maintain folder boundaries:
-   - `chapters/<course_id>/<chapter_dir>/`: Exclusively for LaTeX sources (`.tex`), compiled PDFs (`.pdf`), diagram descriptors (`diagrams.json`), and rendered boards (`build/diagrams/`). Under NO circumstances are `.pgn` files stored in `chapters/`. Multi-section books (`chernev_logical_chess`) MUST use sortable hierarchical folder names `PartXX_Chapter00_<Section_Topic>` for section essays and `PartXX_ChapterYY_Game_YY_<Matchup>` for individual games.
+   - `chapters/<course_id>/<chapter_dir>/`: Exclusively for LaTeX sources (`.tex`), compiled PDFs (`.pdf`), diagram descriptors (`diagrams.json`), and rendered boards (`build/diagrams/`). Under NO circumstances are `.pgn` files stored in `chapters/`. Multi-section game books (`chernev_logical_chess`) MUST use sortable hierarchical folder names `PartXX_00_Intro_<Section_Topic>` for section essays and `PartXX_GameYY_<Matchup>` for individual games.
    - `My Courses PGN Database/<course_id>/`: Exclusively for tournament-grade PGN databases (`<Module>.pgn` and `modules/<ModulePrefix>_<Submodule>.pgn`). Under NO circumstances are `.pdf` or non-PGN files stored in the PGN database.
 2. **Step A Source Inventory**: Build `coverage_checklist.md` listing every game, exercise, and theory box before writing any code.
 3. **Move 1 Starting Point (Rule B)**: Every demonstrated game starts from Move 1 if the opening moves exist anywhere in the source literature, footnotes, or back-of-the-book game index. FEN is used strictly for diagram-only positions and exercises, with `{ Position given as a starting diagram. }` in the root comment.
@@ -42,7 +42,8 @@ Extra requirements: [e.g., include Move-by-Move Q&A, coach notes, verify against
 ---
 
 ### Change Log
-- 2026-11-10: Updated multi-section sortable naming (PartXX_Chapter00 / PartXX_ChapterYY), --part CLI flag, and Garry Markus cover rule
+- 2026-11-10: Simplified `chernev_logical_chess` naming to `PartXX_00_Intro_<Topic>` / `PartXX_GameYY_<Matchup>`
+- 2026-11-10: Updated multi-section sortable naming, `--part` CLI flag, and Garry Markus cover rule
 - 2026-11-07: Standardized cover page GarryMarkus format, banned horizontal dividers, enforced indented sidelines (\sideline), and eliminated repeated consecutive headings
 
 

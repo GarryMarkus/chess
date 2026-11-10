@@ -9,7 +9,7 @@ Examples:
     python tools/build_chapter.py --course yusupov_fundamentals_1 --chapter 1 --all
     python tools/build_chapter.py --course chernev_logical_chess --part 1 --chapter 0 --all
     python tools/build_chapter.py --course chernev_logical_chess --part 1 --chapter 4 --all
-    python tools/build_chapter.py --course chernev_logical_chess --chapter Part01_Chapter00 --all
+    python tools/build_chapter.py --course chernev_logical_chess --chapter Part01_00_Intro --all
     python tools/build_chapter.py --course lakdawala_london_system --chapter 1 --pgn-only
 """
 
@@ -39,12 +39,12 @@ def parse_args():
         "--part",
         type=int,
         default=None,
-        help="Optional Part/Section number for multi-part books (e.g. 1 for Part01_Chapter00)",
+        help="Optional Part/Section number for multi-part books (e.g. 1 for Part01_00_Intro or Part01_Game01)",
     )
     parser.add_argument(
         "--chapter",
         required=True,
-        help="Chapter number (e.g. 1, 2, 0) or hierarchical module spec (e.g. Part01_Chapter00)",
+        help="Chapter/Game number (e.g. 1, 2, 0) or hierarchical module spec (e.g. Part01_00_Intro, Part01_Game01)",
     )
 
     action_group = parser.add_mutually_exclusive_group()

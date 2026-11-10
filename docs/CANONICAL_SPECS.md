@@ -48,10 +48,10 @@ This document formalizes the exact architectural, geometric, typesetting, and PG
 ### A. Title Page & Table of Contents (Pages i & ii)
 - **Title Page**:
   * Workbook courses (`booklet.tex`, `puzzle_set.tex`): centered chapter title in `\Huge\textbf{...}`, `\vspace{1.5cm}`, `"Garry Markus"` in `\Large`, and `\vfill` with zero external book branding.
-  * Game-collection courses (`game_booklet.tex`) and section overviews (`section_intro_booklet.tex`): hierarchical sortable title (`Part XX --- Chapter YY: Game YY` or `Part XX --- Chapter 00`), matchup/topic title in `\LARGE\textbf{...}`, section/opening metadata in `\large`, `\vspace{1.5cm}`, `"Garry Markus"` in `\Large`. Zero external book titles (`Logical Chess`) or source author names (`Irving Chernev`) anywhere in the booklet.
+  * Game-collection courses (`game_booklet.tex`) and section overviews (`section_intro_booklet.tex`): hierarchical sortable title (`Part XX --- Game YY` or `Part XX --- Intro`), matchup/topic title in `\LARGE\textbf{...}`, section/opening metadata in `\large`, `\vspace{1.5cm}`, `"Garry Markus"` in `\Large`. Zero external book titles (`Logical Chess`) or source author names (`Irving Chernev`) anywhere in the booklet.
 - **Hierarchical Sortable Module Naming (`chernev_logical_chess` & Multi-Part Books)**:
-  * Section introductory essays are numbered `Chapter 00` inside their Part (`Part01_Chapter00_The_Kingside_Attack`, `Part02_Chapter00_The_Queens_Pawn_Opening`, `Part03_Chapter00_The_Chess_Master_Explains_His_Ideas`), while individual games preserve two-digit numbering inside their Part (`Part01_Chapter01_Game_01_<Matchup>` .. `Part03_Chapter33_Game_33_<Matchup>`).
-  * This ensures both directory names and `courses.json` titles sort identically in true book sequence (`Part01_Chapter00` -> `Part01_Chapter01`..`16` -> `Part02_Chapter00` -> `Part02_Chapter17`..`23` -> `Part03_Chapter00` -> `Part03_Chapter24`..`33`).
+  * Section introductory essays use `00_Intro` inside their Part (`Part01_00_Intro_The_Kingside_Attack`, `Part02_00_Intro_The_Queens_Pawn_Opening`, `Part03_00_Intro_The_Chess_Master_Explains_His_Ideas`), while individual games use two-digit `GameYY` inside their Part (`Part01_Game01_<Matchup>` .. `Part03_Game33_<Matchup>`).
+  * This eliminates redundant `Chapter` labels and ensures both directory names and `courses.json` titles sort identically in true book sequence (`Part01_00_Intro` -> `Part01_Game01`..`16` -> `Part02_00_Intro` -> `Part02_Game17`..`23` -> `Part03_00_Intro` -> `Part03_Game24`..`33`).
 - **Granular Table of Contents (`\setcounter{tocdepth}{3}`)**:
   * Dotted leaders enabled across all levels (`\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}`).
   * Explicit entry for sections (`\addcontentsline{toc}{section}{...}`).

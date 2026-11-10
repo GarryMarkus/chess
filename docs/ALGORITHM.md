@@ -68,8 +68,8 @@ Creating or updating a module follows this strict six-phase workflow (Steps A th
    - Maintain 100% textbook source fidelity: purge all synthetic filler, external padding, and third-party Lichess puzzles.
    - **Cover Page Standard**: Keep the cover page clean, containing exclusively the module title (and game/section details where applicable) followed directly by `"Garry Markus"`, with zero book titles, original source author names, series subtitles, or edition labels:
      * For Fundamentals / Workbook courses (`booklet.tex`, `puzzle_set.tex`): `{\Huge \textbf{Chapter XX: Title}\par}\vspace{1.5cm}{\Large Garry Markus\par}`.
-     * For Conceptual Section Overviews (`templates/section_intro_booklet.tex`, e.g., `Part 01 --- Chapter 00: The Kingside Attack`): include strictly the Part/Chapter hierarchy (`Part XX --- Chapter 00`), conceptual section title, brief scope subtitle, and `{\Large Garry Markus\par}` with zero source book or author references.
-     * For Game Collection courses (`chernev_logical_chess` via `templates/game_booklet.tex`): include strictly the sortable Part/Chapter/Game label (`Part XX --- Chapter YY: Game YY`), player matchup (`White vs. Black`), section theme + opening/event metadata (`Section Theme \textbullet\ Opening (ECO) --- City Year`), and `{\Large Garry Markus\par}`. Zero mentions of the source book title (*Logical Chess: Move By Move*) or source author (*Irving Chernev*) anywhere on the cover page, overview, footers, or PGN tags across all modules.
+     * For Conceptual Section Overviews (`templates/section_intro_booklet.tex`, e.g., `Part01_00_Intro_The_Kingside_Attack`): include strictly `Part XX --- Intro`, conceptual section title, brief scope subtitle, and `{\Large Garry Markus\par}` with zero source book or author references.
+     * For Game Collection courses (`chernev_logical_chess` via `templates/game_booklet.tex`): include strictly the sortable Part/Game label (`Part XX --- Game YY`), player matchup (`White vs. Black`), section theme + opening/event metadata (`Section Theme \textbullet\ Opening (ECO) --- City Year`), and `{\Large Garry Markus\par}`. Zero mentions of the source book title (*Logical Chess: Move By Move*) or source author (*Irving Chernev*) anywhere on the cover page, overview, footers, or PGN tags across all modules.
    - **Prohibition of Horizontal Dividers**: Horizontal rules (\rule, \hrule) between content blocks or exercises are strictly prohibited. Visual separation must be achieved entirely through elastic whitespace (\vspace{0.45cm plus 0.1cm minus 0.05cm}\par).
    - **Sideline Indentation**: All side lines, variations, and alternative lines must be set off with hanging indentation using \sideline{...} (\leftskip=1.2em\hangindent=1.0em\hangafter=1\small [\,...\,]) to guarantee immediate visual clarity and prevent run-in clutter with the main line.
    - **Content Heading Deduplication**: Consecutive diagrams or exercises sharing the identical instructional topic/theme under the same section must omit repeated duplicate headings. Generic category titles matching the section name must never be displayed as redundant diagram headers.
@@ -321,18 +321,18 @@ Anything that truly cannot be automated goes here:
   - Each course or reference book is registered in `courses.json`.
   - Flat single-series books organize chapters in `chapters/<course_id>/ChapterXX_<Title>/` and `My Courses PGN Database/<course_id>/ChapterXX_<Title>.pgn`.
   - **Hierarchical Sortable Naming Standard (Multi-Section / Part-Structured Books, mandatory for `chernev_logical_chess`)**:
-    * Books divided into thematic sections/parts whose opening essays precede numbered chapters or games MUST encode zero-padded Part and Chapter prefixes in directory names, `.tex`/`.pdf`/`.pgn` filenames, `modules/` sub-PGNs, and `courses.json` `chapter_names` titles so that **alphabetical/lexicographical sorting by title or filename matches exact book reading order** AND every module name explicitly states what it is:
-      - Directory / file stem format: `Part<PP>_Chapter<CC>_<Descriptive_Topic_or_Matchup>`
-      - `courses.json` title format: `Part <PP> - Chapter <CC>: <Topic or Game YY - White vs. Black (City Year)>`
-      - Section introductory essays MUST be numbered **`Chapter 00` (`Chapter00`) within their Part** (`Part01_Chapter00_The_Kingside_Attack`, `Part02_Chapter00_The_Queens_Pawn_Opening`, `Part03_Chapter00_The_Chess_Master_Explains_His_Ideas`), NEVER `Chapter 01`, so game/chapter numbering stays intact while each section essay sorts immediately before that section's first game/chapter. Optional book-wide front matter uses `Part00_ChapterXX_<Topic>`.
-      - All numerical tokens (`Part01`, `Chapter00`, `Chapter01`, `Game_01`..`Game_33`) MUST be zero-padded to 2 digits so `Game_01`..`Game_09` sort strictly before `Game_10`..`Game_33`.
+    * Books divided into thematic sections/parts whose opening essays precede numbered games or units MUST encode zero-padded Part and unit prefixes (WITHOUT redundant `Chapter` labels on every game) in directory names, `.tex`/`.pdf`/`.pgn` filenames, `modules/` sub-PGNs, and `courses.json` `chapter_names` titles so that **alphabetical/lexicographical sorting by title or filename matches exact book reading order** AND every module name explicitly states what it is:
+      - Intro essay directory / file stem format: `Part<PP>_00_Intro_<Descriptive_Topic>` (title: `Part <PP> - 00 Intro: <Topic>`)
+      - Game study directory / file stem format: `Part<PP>_Game<YY>_<White>_vs_<Black>` (title: `Part <PP> - Game <YY> - <White> vs. <Black> (<City Year>)`)
+      - Section introductory essays MUST use **`00_Intro` (`00 Intro`) within their Part** (`Part01_00_Intro_The_Kingside_Attack`, `Part02_00_Intro_The_Queens_Pawn_Opening`, `Part03_00_Intro_The_Chess_Master_Explains_His_Ideas`), NEVER `01` or `Game01`, because ASCII `'0'` (`00_Intro`) sorts strictly before `'G'` (`Game01`) so every section essay precedes its Part's first game cleanly. Optional book-wide front matter uses `Part00_00_Intro_<Topic>`.
+      - All numerical tokens (`Part01`, `Game01`..`Game33`) MUST be zero-padded to 2 digits so `Game01`..`Game09` sort strictly before `Game10`..`Game33`.
       - Example sequence for `chernev_logical_chess`:
-        1. `Part01_Chapter00_The_Kingside_Attack` (`"Part 01 - Chapter 00: The Kingside Attack"`)
-        2. `Part01_Chapter01_Game_01_von_Scheve_vs_Teichmann` (`"Part 01 - Chapter 01: Game 01 - von Scheve vs. Teichmann (Berlin 1907)"`)
-        3. `Part02_Chapter00_The_Queens_Pawn_Opening` (`"Part 02 - Chapter 00: The Queen's Pawn Opening"`)
-        4. `Part02_Chapter17_Game_17_Pillsbury_vs_Mason` (`"Part 02 - Chapter 17: Game 17 - Pillsbury vs. Mason (Hastings 1895)"`)
-        5. `Part03_Chapter00_The_Chess_Master_Explains_His_Ideas` (`"Part 03 - Chapter 00: The Chess Master Explains His Ideas"`)
-        6. `Part03_Chapter24_Game_24_Capablanca_vs_Mattison` (`"Part 03 - Chapter 24: Game 24 - Capablanca vs. Mattison (Karlsbad 1929)"`)
+        1. `Part01_00_Intro_The_Kingside_Attack` (`"Part 01 - 00 Intro: The Kingside Attack"`)
+        2. `Part01_Game01_von_Scheve_vs_Teichmann` (`"Part 01 - Game 01 - von Scheve vs. Teichmann (Berlin 1907)"`)
+        3. `Part02_00_Intro_The_Queens_Pawn_Opening` (`"Part 02 - 00 Intro: The Queen's Pawn Opening"`)
+        4. `Part02_Game17_Pillsbury_vs_Mason` (`"Part 02 - Game 17 - Pillsbury vs. Mason (Hastings 1895)"`)
+        5. `Part03_00_Intro_The_Chess_Master_Explains_His_Ideas` (`"Part 03 - 00 Intro: The Chess Master Explains His Ideas"`)
+        6. `Part03_Game24_Capablanca_vs_Mattison` (`"Part 03 - Game 24 - Capablanca vs. Mattison (Karlsbad 1929)"`)
   - Generated PGNs are organized in `My Courses PGN Database/<course_id>/` (symlinked as `PGN Database/<course_id>/`) and `modules/`. Conceptual section-overview modules without full games (such as prose + static position diagram) declare `"meta": {"module_type": "section_intro"}` in `diagrams.json` and omit empty PGN exports cleanly.
   - Source PGNs reside in `resources/pgn/<course_id>/`.
 - **Opening Repertoire Books (e.g. London System, 1...d6 Move by Move)**:
@@ -364,7 +364,8 @@ The session ends by stating:
 ---
 
 ### Change Log
-- 2026-11-10: Codified hierarchical sortable PartXX_ChapterYY_<Topic> module naming standard (Chapter 00 for section essays, zero-padded Game numbers, templates/section_intro_booklet.tex, and --part CLI flag)
+- 2026-11-10: Simplified hierarchical sortable naming for `chernev_logical_chess` to `PartXX_00_Intro_<Topic>` and `PartXX_GameYY_<Matchup>`, eliminating redundant `Chapter` tokens
+- 2026-11-10: Codified hierarchical sortable module naming standard (section intro essays sorting before numbered games, `templates/section_intro_booklet.tex`, and `--part` CLI flag)
 - 2026-11-07: Hardened zero-tolerance standard against first-person voice ('I', 'my', 'we', 'our') across all prose, templates, and PGN AST commentary
 - 2026-11-07: Synchronized global templates, builder archetypes, and configuration parameters with approved Chapter 01 benchmark
 - 2026-10-20: PGN standards added

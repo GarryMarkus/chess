@@ -57,7 +57,7 @@ class BaseBuilder:
         self.course_config = catalog[self.course_id]
         self.course_type = self.course_config.get("type", "fundamentals")
 
-        # Resolve chapter directory (supports both legacy ChapterXX_* and hierarchical PartXX_ChapterYY_*)
+        # Resolve chapter directory (supports ChapterXX_*, PartXX_00_Intro_*, PartXX_GameYY_*, and legacy PartXX_ChapterYY_*)
         chapters_base = os.path.join(self.repo_root, self.course_config.get("chapters_dir", f"chapters/{self.course_id}"))
         all_dirs = [d for d in sorted(os.listdir(chapters_base)) if os.path.isdir(os.path.join(chapters_base, d))] if os.path.exists(chapters_base) else []
 
@@ -65,30 +65,50 @@ class BaseBuilder:
         if self._explicit_dir_prefix:
             matches = [d for d in all_dirs if d == self._explicit_dir_prefix or d.startswith(self._explicit_dir_prefix + "_")]
         if not matches and self.part_num is not None:
-            part_prefix = f"Part{self.part_num:02d}_Chapter{self.chapter_num:02d}_"
-            matches = [d for d in all_dirs if d.startswith(part_prefix)]
+            if self.chapter_num == 0:
+                prefixes = [f"Part{self.part_num:02d}_00_Intro_", f"Part{self.part_num:02d}_Chapter00_"]
+            else:
+                prefixes = [f"Part{self.part_num:02d}_Game{self.chapter_num:02d}_", f"Part{self.part_num:02d}_Chapter{self.chapter_num:02d}_"]
+            for pref in prefixes:
+                matches = [d for d in all_dirs if d.startswith(pref)]
+                if matches:
+                    break
         elif not matches:
             legacy_prefix = f"Chapter{self.chapter_num:02d}_"
             matches = [d for d in all_dirs if d.startswith(legacy_prefix)]
             if not matches:
-                hier_pat = re.compile(rf"^Part(\d+)_Chapter{self.chapter_num:02d}_")
+                if self.chapter_num == 0:
+                    hier_pat = re.compile(r"^Part(\d+)_(?:00_Intro|Chapter00)_")
+                else:
+                    hier_pat = re.compile(rf"^Part(\d+)_(?:Game{self.chapter_num:02d}|Chapter{self.chapter_num:02d})_")
                 matches = [d for d in all_dirs if hier_pat.match(d)]
 
         if len(matches) > 1 and self.part_num is None:
             raise ValueError(
-                f"Ambiguous chapter {self.chapter_num:02d} in {chapters_base}: matched {matches}. Specify --part <N>."
+                f"Ambiguous module {self.chapter_num:02d} in {chapters_base}: matched {matches}. Specify --part <N>."
             )
         if not matches:
             target_desc = (
-                f"Part{self.part_num:02d}_Chapter{self.chapter_num:02d}_*"
+                f"Part{self.part_num:02d}_{'00_Intro' if self.chapter_num == 0 else f'Game{self.chapter_num:02d}'}_*"
                 if self.part_num is not None
-                else f"Chapter{self.chapter_num:02d}_* or Part*_Chapter{self.chapter_num:02d}_*"
+                else f"Chapter{self.chapter_num:02d}_* or Part*_{'00_Intro' if self.chapter_num == 0 else f'Game{self.chapter_num:02d}'}_*"
             )
             raise FileNotFoundError(f"No chapter folder matching '{target_desc}' in {chapters_base}")
 
         self.chapter_dir_name = matches[0]
+        self._module_kind = "chapter"
+        intro_match = re.match(r"^Part(\d+)_00_Intro_", self.chapter_dir_name)
+        game_match = re.match(r"^Part(\d+)_Game(\d+)_", self.chapter_dir_name)
         part_match = re.match(r"^Part(\d+)_Chapter(\d+)_", self.chapter_dir_name)
-        if part_match:
+        if intro_match:
+            self.part_num = int(intro_match.group(1))
+            self.chapter_num = 0
+            self._module_kind = "intro"
+        elif game_match:
+            self.part_num = int(game_match.group(1))
+            self.chapter_num = int(game_match.group(2))
+            self._module_kind = "game"
+        elif part_match:
             self.part_num = int(part_match.group(1))
             self.chapter_num = int(part_match.group(2))
         self.chapter_dir = os.path.join(chapters_base, self.chapter_dir_name)
@@ -119,10 +139,18 @@ class BaseBuilder:
 
     @staticmethod
     def _parse_chapter_spec(chapter_spec: Union[int, str], part_num: Optional[int]) -> Tuple[Optional[int], int, Optional[str]]:
-        """Parse integer chapter or hierarchical spec ('Part01_Chapter00', '1.00', etc.)."""
+        """Parse integer chapter or hierarchical spec ('Part01_00_Intro', 'Part01_Game01', '1.00', etc.)."""
         if isinstance(chapter_spec, int):
             return (int(part_num) if part_num is not None else None), chapter_spec, None
         s = str(chapter_spec).strip()
+        m_intro = re.match(r"^Part(\d+)_00_Intro(?:_.*)?$", s)
+        if m_intro:
+            p = int(part_num) if part_num is not None else int(m_intro.group(1))
+            return p, 0, s
+        m_game = re.match(r"^Part(\d+)_Game(\d+)(?:_.*)?$", s)
+        if m_game:
+            p = int(part_num) if part_num is not None else int(m_game.group(1))
+            return p, int(m_game.group(2)), s
         m_full = re.match(r"^Part(\d+)_Chapter(\d+)(?:_.*)?$", s)
         if m_full:
             p = int(part_num) if part_num is not None else int(m_full.group(1))
@@ -138,15 +166,23 @@ class BaseBuilder:
 
     @property
     def module_prefix(self) -> str:
-        """Sortable canonical prefix (e.g. 'Part01_Chapter00' or 'Chapter01')."""
+        """Sortable canonical prefix (e.g. 'Part01_00_Intro', 'Part01_Game01', or 'Chapter01')."""
         if self.part_num is not None:
+            if self._module_kind == "intro":
+                return f"Part{self.part_num:02d}_00_Intro"
+            if self._module_kind == "game":
+                return f"Part{self.part_num:02d}_Game{self.chapter_num:02d}"
             return f"Part{self.part_num:02d}_Chapter{self.chapter_num:02d}"
         return f"Chapter{self.chapter_num:02d}"
 
     @property
     def chapter_label(self) -> str:
-        """Human-readable label (e.g. 'Part 01 - Chapter 00' or 'Chapter 01')."""
+        """Human-readable label (e.g. 'Part 01 - 00 Intro', 'Part 01 - Game 01', or 'Chapter 01')."""
         if self.part_num is not None:
+            if self._module_kind == "intro":
+                return f"Part {self.part_num:02d} - 00 Intro"
+            if self._module_kind == "game":
+                return f"Part {self.part_num:02d} - Game {self.chapter_num:02d}"
             return f"Part {self.part_num:02d} - Chapter {self.chapter_num:02d}"
         return f"Chapter {self.chapter_num:02d}"
 

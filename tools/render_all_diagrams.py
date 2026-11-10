@@ -151,9 +151,16 @@ def main():
             continue
         if target_chapter:
             import re as _re
-            ch_token = f"Chapter{int(target_chapter):02d}_" if str(target_chapter).isdigit() else str(target_chapter)
-            if not (ch_name.startswith(ch_token) or _re.search(rf"_(?:{ch_token})", ch_name)):
-                continue
+            if str(target_chapter).isdigit():
+                num = int(target_chapter)
+                suffix = "00_Intro" if num == 0 else f"Game{num:02d}"
+                ch_pat = _re.compile(rf"^(?:Chapter{num:02d}_|Part\d+_(?:{suffix}|Chapter{num:02d})_)")
+                if not ch_pat.match(ch_name):
+                    continue
+            else:
+                tok = str(target_chapter)
+                if not (ch_name == tok or ch_name.startswith(tok) or tok in ch_name):
+                    continue
 
         n = render_chapter_diagrams(ch_dir, config, grayscale=args.grayscale)
         if n > 0:
