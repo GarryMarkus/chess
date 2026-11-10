@@ -1,0 +1,484 @@
+[Event "Skewer - Exercise 01"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "7.21"]
+[White "White"]
+[Black "Black"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "8/8/2k5/8/8/8/2K4R/r7 b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Rank & File Skewers"]
+
+{ Guided Exercise 7-1 (Book Ex. 199): Black to move. Notice that White's king and rook stand on the same rank; use a rook skewer to win material. }
+1... Ra2+
+{ Skewering the white king and rook along the second rank. [%csl Ga2,Rc2,Yh2][%cal Ga1a2,Ra2c2,Rc2h2] }
+2. Kd3
+{ The king must dodge the check, abandoning the rook on the second rank. } 2...
+Rxh2
+{ Black wins the rook cleanly and will proceed to win the game with the rook and king checkmate. Award 1 point. }
+0-1
+
+
+
+[Event "Skewer - Exercise 02"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "7.22"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "4r3/8/1p4PK/1P6/pP2k3/P2p4/8/7R w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Rank & File Skewers"]
+
+{ Guided Exercise 7-2 (Book Ex. 200): White to move. Black's king and rook are aligned on the same file; use a rook skewer to win material. }
+1. Re1+
+{ Skewering Black's king and rook along the open e-file. [%csl Ge1,Re4,Ye8][%cal Gh1e1,Re1e4,Re4e8] }
+1... Kf3
+{ Black's king steps off the e-file to evade check, leaving the rook behind undefended. }
+2. Rxe8
+{ White captures the rook, emerging a full rook ahead in a winning position. Award 1 point. }
+1-0
+
+
+
+[Event "Skewer - Exercise 03"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "7.23"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "r4k2/ppq2ppQ/5r2/2p3N1/8/2P1p1P1/PP4PP/R5K1 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Rank & File Skewers"]
+
+{ Guided Exercise 7-3 (Book Ex. 201): White to move. Both the black king and rook sit on the eighth rank; use a queen skewer to win material. }
+1. Qh8+
+{ Delivering check along the back rank skewers the king in front of the corner rook. [%csl Gh8,Rf8,Ya8][%cal Gh7h8,Rh8f8,Rf8a8] }
+1... Ke7
+{ The black king must flee the eighth rank, leaving the rook exposed. } 2. Qxa8
+{ White captures the rook, remaining a knight ahead with a winning position. Award 1 point. }
+1-0
+
+
+
+[Event "Skewer - Exercise 04"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "7.24"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "1r6/8/1p1k2p1/1P4P1/p1K5/P3B3/8/8 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Diagonal Skewers"]
+
+{ Guided Exercise 7-4 (Book Ex. 202): White to move. Black's king and rook share a dark diagonal; use a bishop skewer to win the rook. }
+1. Bf4+
+{ Checking along the long dark diagonal skewers the king in front of the rook on b8. [%csl Gf4,Rd6,Yb8][%cal Ge3f4,Rf4d6,Rd6b8] }
+1... Ke6
+{ The black king retreats off the diagonal, surrendering the rook behind it. }
+2. Bxb8
+{ White captures the rook cleanly and plays on up a full bishop in a straightforward endgame. Award 1 point. }
+1-0
+
+
+
+[Event "Skewer - Exercise 05"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "7.25"]
+[White "White"]
+[Black "Black"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "r1br3k/pp4pp/5q2/8/3pQ3/8/PP3PPP/1RB2RK1 b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Diagonal Skewers"]
+
+{ Guided Exercise 7-5 (Book Ex. 203): Black to move. White's queen and rook stand on the same dark diagonal; use a bishop skewer to win the rook. }
+1... Bf5
+{ Attacking White's queen along the h7-b1 diagonal skewers it directly against the rook on b1. [%csl Gf5,Re4,Yb1][%cal Gc8f5,Rf5e4,Re4b1] }
+2. Qe2 { White saves the higher-valued queen by retreating off the diagonal. }
+2... Bxb1
+{ Black captures the rook behind it and takes a decisive advantage. Award 1 point. }
+0-1
+
+
+
+[Event "Skewer - Exercise 06"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "7.26"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "8/1p6/p7/r4k2/5PR1/7K/6PP/8 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Rank & File Skewers"]
+
+{ Test Exercise 7-6 (Book Ex. 204): White to move. Exploit the fifth-rank alignment of Black's king and rook. }
+1. Rg5+
+{ Checking along the fifth rank skewers the black king and the undefended rook on a5. [%csl Gg5,Rf5,Ya5][%cal Gg4g5,Rg5f5,Rf5a5] }
+1... Kxf4
+{ Black grabs a pawn while stepping out of check, though the rook remains doomed. }
+2. Rxa5
+{ White captures the rook and wins the resulting endgame effortlessly. Award 1 point. }
+1-0
+
+
+
+[Event "Skewer - Exercise 07"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "7.27"]
+[White "White"]
+[Black "Black"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "r5k1/1pp2p2/3p1qp1/p6p/2P3bP/P2BQ3/3R2P1/4K2R b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Rank & File Skewers"]
+
+{ Test Exercise 7-7 (Book Ex. 205): Black to move. Launch a back-rank skewer along the first rank and check White's alternative defenses. }
+1... Qa1+
+{ Delivering check in the corner skewers the white king and rook along the first rank. [%csl Ga1,Re1,Yh1][%cal Gf6a1,Ra1e1,Re1h1] }
+2. Kf2
+{ White steps the king off the back rank rather than losing both rooks. } ( 2.
+Rd1
+{ Interposing the rook does not save material and simply allows Black to collect both rooks. }
+2... Qxd1+
+{ Black captures the interposed rook with check while maintaining the back-rank attack. }
+3. Kf2 { White's king is forced off the first rank anyway. } 3... Qxh1
+{ Black wins the second rook too, holding an overwhelming material advantage. }
+) 2... Qxh1
+{ Black captures the corner rook, standing three pawns up with a far safer king in a winning game. Award 1 point. }
+0-1
+
+
+
+[Event "Skewer - Exercise 08"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "7.28"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "8/7p/5Q2/6Pk/4pP2/2P1P3/8/4Kb1q w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Rank & File Skewers"]
+
+{ Test Exercise 7-8 (Book Ex. 206): White to move. Spot the alignment of Black's king and queen along the h-file. }
+1. Qh6+
+{ Checking on the h-file skewers Black's king directly in front of the black queen on h1. [%csl Gh6,Rh5,Yh1][%cal Gf6h6,Rh6h5,Rh5h1] }
+1... Kg4 { The black king flees to avoid check, abandoning the queen. } 2. Qxh1
+{ White captures the queen and cruises to victory. Award 1 point. } 1-0
+
+
+
+[Event "Skewer - Exercise 09"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "7.29"]
+[White "White"]
+[Black "Black"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "7k/2p5/6Qp/2qP4/4K3/6P1/7P/8 b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Diagonal Skewers"]
+
+{ Test Exercise 7-9 (Book Ex. 207): Black to move. Notice how White's king and queen line up on a dark diagonal. }
+1... Qc2+
+{ Delivering check along the b1-h7 diagonal skewers White's king and queen. [%csl Gc2,Re4,Yg6][%cal Gc5c2,Rc2e4,Re4g6] }
+2. Kf4
+{ The king steps off the diagonal, leaving the white queen unprotected. } 2...
+Qxg6
+{ Black wins the queen cleanly and converts the endgame with ease. Award 1 point. }
+0-1
+
+
+
+[Event "Skewer - Exercise 10"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "7.30"]
+[White "White"]
+[Black "Black"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "2k5/2p1P2p/6p1/1Q2K3/8/2PP3P/5qP1/8 b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Rank & File Skewers"]
+
+{ Test Exercise 7-10 (Book Ex. 208): Black to move. Skewer White's king and queen while keeping an eye on the advanced e-pawn. }
+1... Qf5+
+{ Checking from f5 skewers the white king and queen along the fifth rank. [%csl Gf5,Re5,Yb5][%cal Gf2f5,Rf5e5,Re5b5] }
+2. Kd4
+{ The king moves away from the attack, leaving the queen behind undefended. }
+2... Qxb5
+{ Black captures the queen and simultaneously halts promotion of the advanced white pawn on e7. Award 1 point. }
+0-1
+
+
+
+[Event "Skewer - Exercise 11"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "7.31"]
+[White "White"]
+[Black "Black"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "6k1/1R3pp1/1pnR3p/8/4PPb1/8/1PPK2PP/r7 b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Rank & File Skewers"]
+
+{ Test Exercise 7-11 (Book Ex. 209): Black to move. Use bishop support to skewer White's king and rook on the d-file. }
+1... Rd1+
+{ Protected by the bishop on g4, the black rook checks on the first rank and skewers the king and rook along the d-file. [%csl Gd1,Rd2,Yd6][%cal Ga1d1,Rd1d2,Rd2d6] }
+2. Ke3
+{ White's king moves out of check without any way to guard the d6-rook. } 2...
+Rxd6
+{ Black captures the rook, emerging two minor pieces ahead in a winning endgame. Award 1 point. }
+0-1
+
+
+
+[Event "Skewer - Exercise 12"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "7.32"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "2R5/5b1k/5B2/6P1/1p6/7r/4K3/8 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Rank & File Skewers"]
+
+{ Test Exercise 7-12 (Book Ex. 210): White to move. Combine bishop support with an h-file skewer against Black's king and rook. }
+1. Rh8+
+{ Supported by the dark-squared bishop on f6, the rook checks in the corner to skewer Black's king and rook down the h-file. [%csl Gh8,Rh7,Yh3][%cal Gc8h8,Rh8h7,Rh7h3] }
+1... Kg6
+{ Black's king avoids check by retreating off the file, abandoning the rook. }
+2. Rxh3
+{ White captures the rook cleanly and holds a winning endgame. Award 1 point. }
+1-0
+
+
+
+[Event "Skewer - Exercise 13"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "7.33"]
+[White "White"]
+[Black "Black"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "8/1B2k3/5p1p/3K1p2/3P1P1P/3b2P1/8/8 b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Diagonal Skewers"]
+
+{ Test Exercise 7-13 (Book Ex. 211): Black to move. Spot the opposite-colored bishops alignment with White's king on a dark diagonal. }
+1... Be4+
+{ Delivering check from the center skewers White's king and bishop along the a8-h1 diagonal. [%csl Ge4,Rd5,Yb7][%cal Gd3e4,Re4d5,Rd5b7] }
+2. Kc5
+{ The king leaves the diagonal under check, forfeiting the bishop behind it. }
+2... Bxb7
+{ Black captures the bishop, emerging a bishop ahead for a pawn with a winning endgame. Award 1 point. }
+0-1
+
+
+
+[Event "Skewer - Exercise 14"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "7.34"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "8/3R1pr1/2p1p3/pp2k3/4p3/P1P1B2K/1P6/8 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Diagonal Skewers"]
+
+{ Test Exercise 7-14 (Book Ex. 212): White to move. Skewer Black's central king and corner rook along a protected diagonal. }
+1. Bd4+
+{ Checking on d4 skewers the black king and rook along the c3-h8 diagonal, supported by both rook and c-pawn. [%csl Gd4,Re5,Yg7][%cal Ge3d4,Rd4e5,Re5g7] }
+1... Kf5 { Black moves the king to escape check, abandoning the rook on g7. }
+2. Bxg7
+{ White captures the rook and stands far ahead in material. Award 1 point. }
+1-0
+
+
+
+[Event "Skewer - Exercise 15"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "7.35"]
+[White "White"]
+[Black "Black"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "r1b1qrk1/2p2pp1/2np3p/p2Q4/4P3/P4N1P/B1P2PP1/1R1R2K1 b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Diagonal Skewers"]
+
+{ Test Exercise 7-15 (Book Ex. 213): Black to move. Notice how White's central queen stands ahead of the light-squared bishop. }
+1... Be6
+{ Developing with tempo skewers White's queen in front of the unprotected bishop along the g8-a2 diagonal. [%csl Ge6,Rd5,Ya2][%cal Gc8e6,Re6d5,Rd5a2] }
+2. Qd2 { White retreats the queen to avoid losing the stronger piece. } 2...
+Bxa2
+{ Black captures the bishop on a2, securing a decisive piece advantage. Award 1 point. }
+0-1
+
+
+
+[Event "Skewer - Exercise 16"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "7.36"]
+[White "White"]
+[Black "Black"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "6k1/pp3pp1/2bR3p/6r1/5K2/1BN2P1P/PP4P1/6b1 b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Diagonal Skewers"]
+
+{ Test Exercise 7-16 (Book Ex. 214): Black to move. Deliver a bishop skewer and check whether White's pawn interposition helps. }
+1... Bh2+
+{ Checking along the h2-b8 diagonal skewers the white king and rook. [%csl Gh2,Rf4,Yd6][%cal Gg1h2,Rh2f4,Rf4d6] }
+2. Ke3
+{ White moves the king away from check rather than losing an extra pawn. } ( 2.
+g3
+{ Interposing with the g-pawn fails to rescue the rook and simply surrenders an extra pawn. }
+2... Bxg3+
+{ Black captures the pawn with check, supported by the rook on g5, keeping the skewer intact. }
+3. Ke3 { White's king is forced to retreat anyway. } 3... Bxd6
+{ Black still captures the rook and stands even further ahead. } ) 2... Bxd6
+{ Black captures the rook, emerging a full rook ahead in a winning position. Award 1 point. }
+0-1
+
+
+
+[Event "Skewer - Exercise 17"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "7.37"]
+[White "White"]
+[Black "Black"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "5k2/N3pp1p/b5p1/2Pp4/8/3PP3/PbP2PPP/1rBK3R b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Rank & File Skewers"]
+
+{ Test Exercise 7-17 (Book Ex. 215): Black to move. Eliminate the defender on c1 while creating an instant first-rank skewer. }
+1... Rxc1+
+{ Supported by the bishop on b2, capturing on c1 with check skewers White's king and corner rook on the first rank. [%csl Gc1,Rd1,Yh1][%cal Gb1c1,Rc1d1,Rd1h1] }
+2. Kd2
+{ White's king flees the back rank under check, leaving the rook stranded. }
+2... Rxh1
+{ Black captures the second rook and commands an overwhelming material lead. Award 1 point. }
+0-1
+
+
+
+[Event "Skewer - Exercise 18"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "7.38"]
+[White "White"]
+[Black "Black"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "1r6/p3k3/2KRP3/1P6/8/8/8/8 b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Rank & File Skewers"]
+
+{ Test Exercise 7-18 (Book Ex. 216): Black to move. Use pawn support to skewer White's king and rook on the sixth rank. }
+1... Rb6+
+{ Supported by the pawn on a7, checking on b6 skewers White's king and rook across the sixth rank. [%csl Gb6,Rc6,Yd6][%cal Gb8b6,Rb6c6,Rc6d6] }
+2. Kc7
+{ White's king steps off the sixth rank to escape check, abandoning the rook. }
+2... Rxd6
+{ Black captures the rook cleanly and holds a decisive endgame advantage. Award 1 point. }
+0-1
+
+
+
+[Event "Skewer - Exercise 19"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "7.39"]
+[White "White"]
+[Black "Black"]
+[Result "0-1"]
+[SetUp "1"]
+[FEN "4Q3/5pkp/6p1/p3K3/PpB2P1q/8/1PP5/8 b - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Rank & File Skewers"]
+
+{ Test Exercise 7-19 (Book Ex. 217): Black to move. Align White's king and queen down the open central e-file. }
+1... Qe1+
+{ Dropping the queen to e1 checks the white king and skewers it directly against the queen on e8. [%csl Ge1,Re5,Ye8][%cal Gh4e1,Re1e5,Re5e8] }
+2. Kd6
+{ White steps the king off the e-file, unable to guard the distant queen. }
+2... Qxe8
+{ Black captures White's queen, emerging a queen against a bishop in an easily won endgame. Award 1 point. }
+0-1
+
+
+
+[Event "Skewer - Exercise 20"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "7.40"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "8/1p6/p1b2q2/3p2p1/3k4/1Q1B4/P4PP1/6K1 w - - 0 1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Diagonal Skewers"]
+
+{ Test Exercise 7-20 (Book Ex. 218): White to move. Skewer Black's central king and queen along the long dark diagonal. }
+1. Qb2+
+{ Checking from b2 skewers Black's king and queen along the a1-h8 diagonal. [%csl Gb2,Rd4,Yf6][%cal Gb3b2,Rb2d4,Rd4f6] }
+1... Kxd3
+{ Black grabs the bishop while moving the king off the diagonal, leaving the queen behind. }
+2. Qxf6
+{ White captures Black's queen, emerging a queen ahead against a bishop and pawn in a decisive position. Award 1 point. }
+1-0
+
+
+
