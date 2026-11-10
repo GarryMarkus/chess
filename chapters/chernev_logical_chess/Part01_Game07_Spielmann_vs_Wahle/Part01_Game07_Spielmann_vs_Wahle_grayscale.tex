@@ -1,0 +1,296 @@
+\documentclass[11pt,twoside]{article}
+\usepackage[a4paper, margin=1.8cm]{geometry}
+\usepackage{fontspec}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+\usepackage{tocloft}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{tcolorbox}
+\usepackage{chess_macros}
+
+\raggedright
+\pagestyle{plain}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\renewcommand{\diagramscale}{0.82\linewidth}
+\setlength{\columnsep}{0.9cm}
+
+% Dotted leaders and depth for Table of Contents
+\setcounter{tocdepth}{2}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftsubsecleader}{\cftdotfill{\cftdotsep}}
+\setlength{\cftbeforesecskip}{8pt plus 2pt minus 1pt}
+\setlength{\cftbeforesubsecskip}{4pt plus 1pt minus 1pt}
+
+\begin{document}
+
+% Clean cover page standard (hierarchical sortable labeling):
+% MODULE_TITLE = "Part XX --- Game YY"
+% GAME_MATCHUP  = "White vs. Black"
+% GAME_METADATA = "Section Theme \textbullet\ Opening (ECO) --- City Year"
+% Author credit strictly "Garry Markus" with zero external book title or source author.
+\begin{titlepage}
+    \centering
+    \vspace*{7.2cm}
+    {\huge \textbf{Part 01 --- Game 07}\par}
+    \vspace{0.7cm}
+    {\LARGE \textbf{Spielmann vs.\ Wahle}\par}
+    \vspace{0.4cm}
+    {\large The Kingside Attack \textbullet\ French Defence (C01) --- Vienna 1926\par}
+    \vspace{1.5cm}
+    {\Large Garry Markus\par}
+    \vfill
+\end{titlepage}
+
+\clearpage
+\pagenumbering{roman}
+\tableofcontents
+
+\vspace{0.8cm}
+\section*{Game Overview \& Pedagogical Themes}
+\addcontentsline{toc}{section}{Game Overview \& Pedagogical Themes}
+
+This game study examines opening tempo accumulation, the strategic cost of provoked wing pawn advances, and the systematic demolition of a pinned defender's support through the 1926 Vienna encounter between Spielmann and Wahle. Opening with the Exchange Variation of the French Defence, the struggle traces how White anticipates pins, turns an early bishop-hunting excursion into a three-tempo lead, induces an irremediable dark-square weakness via \mbox{9\dots g6}, and breaks through with an incisive exchange sacrifice.
+
+\begin{itemize}[leftmargin=1.5em]
+    \item \textbf{Tempo and Open-File Initiative (\mbox{4.~exd5}, \mbox{11.~Rae1}):} Relaxing central pawn tension opens clean lines for active piece play, culminating in undisputed control of the sole open file.
+    \item \textbf{Anticipating Pins (\mbox{7.~Nge2!}):} Developing the king's knight to e2 sidesteps an inconvenient pin from \dots Bg4, preserves f2--f3 to repel intruders with tempo, and unlocks the route to g3.
+    \item \textbf{Irremediable Dark-Square Weaknesses (\mbox{9\dots g6}):} Pushing a kingside shield pawn solely to guard f5 carves permanent dark-square holes at f6 and h6 that no pawn can ever cover again.
+    \item \textbf{The Paralysis of a Pin (\mbox{11.~Rae1}):} A pinned piece loses the power to capture or shield teammates safely, leaving Black's f6-knight exposed the moment its supporting bishop comes under fire.
+    \item \textbf{Removing the Chief Defender (\mbox{12.~Rxe7!!}):} Sacrificing the exchange eliminates the culprit stabilizing f6, locks the knight into a queen-line pin, and ignites decisive dark-square infiltration.
+\end{itemize}
+
+\clearpage
+\pagenumbering{arabic}
+\setcounter{page}{1}
+
+% =========================================================================
+% Section 1: Opening Principles & The Exchange French (Moves 1-6)
+% =========================================================================
+\section*{1. Opening Principles \& The Exchange French}
+\addcontentsline{toc}{section}{1. Opening Principles \& The Exchange French}
+
+Sound development balances active central influence, rapid piece deployment off the back rank, and line-opening choices tailored to an attacking plan.
+
+\vspace{0.2cm}
+\begin{multicols}{2}
+
+\noindent\textbf{1. e4 e6} \\
+White's king pawn anchors the center, restrains Black from occupying d5 or f5 comfortably, and immediately clears lines for queen and bishop. With 1\dots e6, Black denies White the sharp open systems flowing from 1\dots e5 (such as the Ruy Lopez, Giuoco Piano, Scotch, Vienna, or gambits), invites premature overextension, and prepares 2\dots d5 to contest the initiative.
+
+\vspace{0.15cm}
+\noindent\textbf{2. d4 d5 3. Nc3 Nf6} \\
+Doubling central pawn presence claims broad territory while Black responds by freeing the queen and attacking e4. White develops the queenside knight onto its prime square, defending e4 and eyeing d5, while Black counters with tempo against White's unguarded e4-pawn (Diagram 1).
+
+\vspace{0.15cm}
+\noindent\textbf{4. exd5 exd5} \\
+Many positional players keep the tension with 4.~Bg5, whereas Spielmann chooses open files and unencumbered diagonals suited to an enterprising attacking style---an illustration that the finest openings are those in which a player feels most at home. Recapturing with the pawn surpasses 4\dots Nxd5 by keeping a central pawn while liberating the c8-bishop.
+
+\vspace{0.15cm}
+\noindent\textbf{5. Bg5 Be7 6. Bd3 Nc6} \\
+White pins the f6-knight, threatening 6.~Bxf6 gxf6 (since 6\dots Qxf6 loses the d5-pawn). Moving the bishop just one square unpins cleanly and respects the first law of rapid development: clear pieces off the back rank without delay. White then posts the light-squared bishop on an aggressive kingside diagonal, and Black counterattacks d4 immediately (Diagram 2).
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch07_d001.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 1: Position after 3\dots Nf6}
+
+\vspace{0.4cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch07_d002.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 2: Position after 6\dots Nc6}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 2: Sidestepping the Pin & Provoking a Weakness (Moves 7-11)
+% =========================================================================
+\section*{2. Sidestepping the Pin \& Provoking a Weakness}
+\addcontentsline{toc}{section}{2. Sidestepping the Pin \& Provoking a Weakness}
+
+Trading tempi to win an abstract advantage such as the bishop pair backfires if the attacker gains swift development and induces lasting pawn defects.
+
+\vspace{0.2cm}
+\begin{multicols}{2}
+
+\noindent\textbf{7. Nge2! Nb4} \\
+Natural 7.~Nf3 permits the troublesome pin 7\dots Bg4 renewing the threat to d4, forcing passive 8.~Be2 at the cost of the initiative. Developing to e2 leaves 8.~f3 ready to repel 7\dots Bg4 with gain of tempo. Black aims to capture White's active light-squared bishop and retain the bishop pair.
+
+\vspace{0.15cm}
+\noindent\textbf{8. Ng3 Nxd3+ 9. Qxd3 g6} \\
+White threatens to plant a piece on the commanding f5-outpost, whose mere menacing presence rattles the defense. Trading on d3 secures two bishops for Black, yet consumes three knight moves for a bishop that moved once---leaving White four mobilized pieces against two with flexible castling on either wing. Advancing 9\dots g6 is induced, not forced: keeping the knight out of f5 leaves f6 and h6 permanently unguarded by any pawn, an organic and irremediable defect (Diagram 3).
+
+\vspace{0.15cm}
+\noindent\textbf{10. O-O c6} \\
+Following Blackburne's maxim never to launch an attack until the queen's rook enters play, White shelters the king and activates a rook while Black reinforces d5.
+
+\vspace{0.15cm}
+\noindent\textbf{11. Rae1 O-O} \\
+Seizing the lone open file pins the bishop; since a pinned piece is paralyzed and powerless to guard teammates, White immediately threatens 12.~Bxf6. Castling unpins the bishop, yet White now marshals five active pieces against two plus sole command of the e-file. As Lasker advised, after accumulating small advantages rather than chasing early tricks, one must seek the decisive tactical combination once superiority exists (Diagram 4).
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch07_d003.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 3: Position after 9\dots g6}
+
+\vspace{0.4cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch07_d004.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 4: Position after 11\dots O-O}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 3: The Exchange Sacrifice & Pin Exploitation (Moves 12-13)
+% =========================================================================
+\section*{3. The Exchange Sacrifice \& Pin Exploitation}
+\addcontentsline{toc}{section}{3. The Exchange Sacrifice \& Pin Exploitation}
+
+Once positional dominance peaks and before the defender reorganizes along the open file, destroying the keystone defender triggers an unstoppable pin assault.
+
+\vspace{0.2cm}
+\begin{multicols}{2}
+
+\noindent\textbf{12. Rxe7!! Qxe7} \\
+White's logic is crystal clear: 9\dots g6 deprived the f6-knight of pawn backing, leaving it guarded twice. Without the e7-bishop, the knight would stand defended only once and remain pinned indefinitely. Identifying the bishop as the culprit, White destroys it instantly before Black can oppose via 12\dots Be6. As Znosko-Borovsky observed, once one grasps the inspiring underlying ideas, seemingly daring sacrifices appear straightforward. Black must recapture, leaving f6 pinned solidly against the queen (Diagram 5).
+
+\vspace{0.2cm}
+\noindent\textbf{13. Qf3 Kg7} \\
+Adding a second attacker forces Black to step up with the king to guard the pinned knight (Diagram 6). Attempting to counter-develop and interfere with 13\dots Bf5 walks straight into Spielmann's prepared refutation:
+\begin{itemize}[leftmargin=1.0em, itemsep=2pt, parsep=0pt]
+  \item \textbf{14.~Nxf5 gxf5 15.~Qg3:} Unmasks a lethal discovered battery along the g-file, threatening instant discovered checkmate by 16.~Bxf6\#.
+  \item \textbf{If 15\dots Kg7:} 16.~Bxf6++ (double check) Kxf6 17.~Qh4+ Ke6 18.~Re1+ Kd7 19.~Qxe7+, winning the queen and sweeping the board.
+  \item \textbf{If 15\dots Kh8:} 16.~Qh4 Kg7 17.~Qh6+ Kg8 18.~Bxf6, seizing both weakened dark squares with mate next move unstoppable.
+\end{itemize}
+\vfill\null
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch07_d005.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 5: Position after 12\dots Qxe7}
+
+\vspace{0.4cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch07_d006.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 6: Position after 13\dots Kg7}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 4: Relentless Assault & Dark-Square Conquest (Moves 14-17)
+% =========================================================================
+\section*{4. Relentless Assault \& Dark-Square Conquest}
+\addcontentsline{toc}{section}{4. Relentless Assault \& Dark-Square Conquest}
+
+\begin{multicols}{2}
+
+\noindent\textbf{14. Nce4! dxe4} \\
+White hammers the immobilized knight relentlessly, threatening immediate capture with check. Black must eliminate the intruder or surrender the pinned piece outright.
+
+\vspace{0.08cm}
+\noindent\textbf{15. Nxe4 Qe6} \\
+Three white pieces concentrate simultaneously on f6, threatening 16.~Bxf6+ followed by 17.~Bxe7. Taking with 15\dots Qxe4 loses instantly to either 16.~Bxf6+ Kg8 17.~Qxe4 or 16.~Qxf6+ Kg8 17.~Bh6 forcing 18.~Qg7\#---planting bishop and queen neatly inside the two holes carved by 9\dots g6. Evacuating the queen leaves Black briefly ahead in material, yet helpless on dark squares.
+
+\vspace{0.08cm}
+\noindent\textbf{16. Bxf6+ Kg8 17. Qf4 (1--0)} \\
+White regains a piece while restricting the black king to two squares (since 16\dots Kh6 falls to 17.~Qf4+ g5 18.~Qxg5\#). Threatening 18.~Qh6 followed by mate on g7 completes the dark-square triumph; Black resigned.
+
+\columnbreak
+
+\begin{tcolorbox}[colback=black!3!white, colframe=black!60!white, title=Master Class Takeaways, top=2.5pt, bottom=2.5pt]
+\small\raggedright
+\textbf{1. Anticipate Pins Early:} Playing \mbox{7.~Nge2!} avoided an annoying pin after \dots Bg4, preserved \mbox{f2--f3}, and prepared \mbox{8.~Ng3} aiming at f5.
+
+\vspace{2pt}
+\textbf{2. Punish Induced Weaknesses:} Provoking \mbox{9\dots g6} permanently stripped dark squares f6 and h6 of pawn defense.
+
+\vspace{2pt}
+\textbf{3. Remove the Chief Defender:} Sacrificing \mbox{12.~Rxe7!!} eliminated the keystone guarding f6, locking in a fatal pin and dark-square mate.
+\end{tcolorbox}
+
+\vspace{0.15cm}
+\begin{tcolorbox}[colback=black!2!white, colframe=black!45!white, title=Complete Game Score, top=2.5pt, bottom=2.5pt]
+\small\raggedright
+\mbox{1.~e4 e6} \quad \mbox{2.~d4 d5} \quad \mbox{3.~Nc3 Nf6} \quad \mbox{4.~exd5 exd5} \quad \mbox{5.~Bg5 Be7} \quad \mbox{6.~Bd3 Nc6} \quad \mbox{7.~Nge2! Nb4} \quad \mbox{8.~Ng3 Nxd3+} \quad \mbox{9.~Qxd3 g6} \quad \mbox{10.~O-O c6} \quad \mbox{11.~Rae1 O-O} \quad \mbox{12.~Rxe7!! Qxe7} \quad \mbox{13.~Qf3 Kg7} \quad \mbox{14.~Nce4! dxe4} \quad \mbox{15.~Nxe4 Qe6} \quad \mbox{16.~Bxf6+ Kg8} \quad \mbox{17.~Qf4} \textbf{1--0}
+\end{tcolorbox}
+
+\end{multicols}
+
+\vspace{-0.15cm}
+% =========================================================================
+% Section 5: Analytical Synopsis & Review Questions
+% =========================================================================
+\section*{5. Analytical Synopsis \& Review Questions}
+\addcontentsline{toc}{section}{5. Analytical Synopsis \& Review Questions}
+
+\begin{tcolorbox}[colback=black!2!white, colframe=black!50!white, title=Model Game Scorecard, top=2pt, bottom=2pt]
+\small
+\begin{tabularx}{\linewidth}{l X l X}
+\textbf{White:} & Spielmann & \textbf{Black:} & Wahle \\
+\textbf{Event:} & Vienna, 1926 & \textbf{Opening:} & French Defence (C01) \\
+\textbf{Result:} & 1--0 (White wins) & \textbf{Moves:} & 17 moves (33 ply) \\
+\end{tabularx}
+\end{tcolorbox}
+
+\vspace{0.05cm}
+\subsection*{Key Conceptual Questions}
+
+\begin{enumerate}[leftmargin=1.8em, itemsep=1.5pt, parsep=0pt, topsep=1pt]
+    \item \textbf{Why did \mbox{7.~Nge2!} outperform natural \mbox{7.~Nf3} in this pawn structure?} \\
+    After \mbox{7.~Nf3 Bg4}, White must play passive \mbox{8.~Be2} to guard d4 and loses the initiative; \mbox{7.~Nge2!} keeps \mbox{8.~f3} ready to repel \dots Bg4 with tempo and maneuvers via g3 to f5.
+
+    \item \textbf{Why was Black's exchange on d3 strategically unfavorable despite gaining two bishops?} \\
+    Black spent three moves with one knight to capture a bishop that moved once, removing the knight while activating White's queen on d3 and leaving White with four developed pieces against two.
+
+    \item \textbf{What strategic rationale inspired the exchange sacrifice \mbox{12.~Rxe7!!}?} \\
+    Following \mbox{9\dots g6}, only the e7-bishop prevented a decisive pin on f6; eliminating that single defender halved the knight's backing and left it pinned cleanly to Black's queen before \dots Be6 could interfere.
+
+    \item \textbf{How did \mbox{9\dots g6} dictate the final winning tactics after \mbox{15.~Nxe4}?} \\
+    Vacating dark-square pawn protection around g7 allowed White's queen and bishop to exploit both f6 and h6---refuting \mbox{15\dots Qxe4} with \mbox{16.~Qxf6+ Kg8 17.~Bh6} and sealing \mbox{17.~Qf4} with an unstoppable invasion at h6.
+\end{enumerate}
+
+\vfill
+\begin{center}
+\small\textit{End of Part 01 --- Game 07 --- Spielmann vs.\ Wahle (Vienna 1926)}
+\end{center}
+
+\end{document}
