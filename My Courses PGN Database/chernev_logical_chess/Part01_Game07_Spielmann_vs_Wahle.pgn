@@ -1,0 +1,113 @@
+[Event "Vienna"]
+[Site "Vienna AUT"]
+[Date "1926.??.??"]
+[Round "7"]
+[White "Spielmann"]
+[Black "Wahle"]
+[Result "1-0"]
+[ECO "C01"]
+[Annotator "Chess Analysis"]
+
+{ Game 7: Spielmann - Wahle, Vienna 1926 (French Defence, Exchange Variation). After winning valuable opening tempi, White induces a voluntary g-pawn advance that permanently weakens the f6 and h6 dark squares, sacrifices the exchange to destroy the chief defender and pin the kingside knight, and executes a decisive dark-square invasion. }
+1. e4
+{ Establishes a firm foothold in the center, exerts control over the key central and flank outposts, and immediately opens diagonals for the queen and light-squared bishop. [%cal Ge2e4,Gd1h5,Gf1a6][%csl Rd5,Rf5] }
+1... e6
+{ Prevents White from dictating sharp open games while bracing to strike the center cleanly on the next turn. Though visually modest, the French structure conceals resilient dynamic energy. [%cal Ge7e6,Gd7d5] }
+( 1... e5
+{ The classical symmetrical response allows White free choice among open-game systems such as the Ruy Lopez, Giuoco Piano, Scotch, Vienna Game, or sharp gambits. [%cal Ge7e5] }
+) 2. d4
+{ Constructs a broad two-pawn central front, doubling White's territorial claim across the middle of the board. [%cal Gd2d4] }
+2... d5
+{ Challenges White's central phalanx immediately while opening a central diagonal for Black's queen. [%cal Gd7d5,Gd5e4][%csl Re4] }
+3. Nc3
+{ Develops toward the ideal queenside post, fortifies the king pawn, and increases central pressure against Black's center. [%cal Gb1c3,Gc3e4,Gc3d5][%csl Re4,Rd5] }
+3... Nf6
+{ Develops the king's knight onto its finest square with gain of tempo by attacking the undefended king-side wing of White's pawn duo. [%cal Gg8f6,Gf6e4][%csl Re4] }
+4. exd5
+{ Relaxing central pawn tension opens clean files and diagonals for rapid, unencumbered attacking piece play, matching an enterprising attacking style. [%cal Ge4d5] }
+( 4. Bg5
+{ Alternative choice for players who favor preserving central tension and applying long-term positional pin pressure on the king's knight. [%cal Gc1g5,Gg5f6] }
+) 4... exd5
+{ Superior recapture preserving a central pawn foothold while liberating the path for Black's queenside bishop. [%cal Ge6d5,Gc8h3][%csl Rh3] }
+( 4... Nxd5
+{ Recapturing with the knight relinquishes Black's central pawn presence and leaves the queenside bishop locked behind its pawn chain. [%cal Gf6d5] }
+) 5. Bg5
+{ Pins the king's knight and threatens to rupture Black's kingside pawn formation by capturing it, since recapturing with the queen leaves the central pawn unguarded. [%cal Gc1g5,Gg5f6][%csl Rf6] }
+5... Be7
+{ Simplest means of neutralizing the pin while honoring the opening rule to clear pieces smoothly off the back rank. [%cal Gf8e7] }
+6. Bd3
+{ Places the light-squared bishop on a commanding attacking diagonal directed straight toward Black's future castled wing. [%cal Gf1d3,Gd3h7][%csl Rh7] }
+6... Nc6
+{ An aggressive counter-developing move that immediately menaces White's queen pawn. [%cal Gb8c6,Gc6d4][%csl Rd4] }
+7. Nge2
+{ Subtle knight placement avoiding an awkward pin against White's queen while retaining full defensive control over the center. [%cal Gg1e2,Ge2d4] }
+( 7. Nf3
+{ Routine development to the natural square walks directly into a troublesome pin from Black's queenside bishop. }
+7... Bg4
+{ Pins the knight immediately and renews the threat against White's central pawn. [%cal Gc8g4,Gg4f3,Gf6d4][%csl Rf3,Rd4] }
+8. Be2
+{ Forced into a passive defensive posture, White can save the central pawn only by relinquishing the initiative. }
+) 7... Nb4
+{ Aims to eliminate White's dangerous light-squared attacking bishop and gain the slight technical advantage of the two bishops. [%cal Gc6b4,Gb4d3][%csl Rd3] }
+( 7... Bg4 8. f3
+{ Because the knight stepped to the second rank rather than blocking the pawn, White drives the pinning bishop back cleanly with gain of tempo. [%cal Gf2f3,Gf3g4][%csl Rg4] }
+) 8. Ng3
+{ Reveals a second virtue of the knight route: preparing to plant the piece on a dominating kingside outpost facing the enemy king. [%cal Ge2g3,Gg3f5][%csl Rf5] }
+8... Nxd3+
+{ Achieves the exchange for the bishop pair, yet costs severe opening time. [%cal Gb4d3,Gd3e1][%csl Re1] }
+9. Qxd3
+{ Black spent three tempi with a single knight to trade off a bishop that moved once, leaving White's queen actively developed in its place. White now commands four mobilized pieces against two, with flexible castling options on either wing. [%cal Gd1d3] }
+9... g6
+{ Induced rather than strictly forced: barring White's knight from landing on the kingside outpost inflicts an organic, irremediable defect across dark squares that this flank pawn can never cover again. [%cal Gg7g6][%csl Rf6,Rh6] }
+10. O-O
+{ Secures king shelter and brings a rook into play before initiating tactical violence, following the maxim never to start an attack until the queenside rook enters the fray. [%cal Ge1g1,Gf1e1] }
+10... c6
+{ Reinforces the central pawn chain and opens a queenside diagonal for Black's queen. [%cal Gc7c6,Gc6d5] }
+11. Rae1
+{ Occupies the sole open central file and pins the dark-squared bishop. Because a pinned piece is completely paralyzed and unable to capture or protect teammates safely, White immediately threatens to win a piece by removing the knight. [%cal Ga1e1,Ge1e7,Ge1e8][%csl Re7,Re8,Rf6] }
+11... O-O
+{ Tucks the king into shelter and unpins the bishop to save the knight. Having amassed five active pieces against two plus sole command of the open file, White stands primed for a decisive combination. [%cal Ge8g8,Gf8e8] }
+12. Rxe7
+{ Brilliant positional sacrifice eliminating the bishop culprit at once! Destroying that single defender cuts the knight's backing in half and subjects it to an intolerable pin along the diagonal, struck immediately before Black can oppose along the open file. [%cal Ge1e7][%csl Re7,Rf6] }
+12... Qxe7
+{ Forced recapture, leaving the king's knight pinned solidly against the queen and vulnerable to relentless reinforcement. [%cal Gd8e7][%csl Re7,Rf6] }
+13. Qf3
+{ Brings the queen onto the attack to pile fresh pressure directly against the pinned knight. [%cal Gd3f3,Gf3f6][%csl Rf6] }
+13... Kg7
+{ Steps up with the king in an effort to reinforce the pinned defender. [%cal Gg8g7,Gg7f6][%csl Rf6] }
+( 13... Bf5
+{ Attempting to interfere and counter-develop meets an incisive refutation prepared by Spielmann. }
+14. Nxf5 gxf5 15. Qg3
+{ Unmasks a deadly discovered battery along the g-file, threatening instant discovered checkmate! [%cal Gf3g3,Gg3g8,Gg5f6] }
+15... Kg7 ( 15... Kh8 16. Qh4 Kg7 17. Qh6+ Kg8 18. Bxf6
+{ Infiltrates both weak dark squares to leave checkmate next move completely unstoppable. [%cal Gh6g7,Gf6g7] }
+) 16. Bxf6+ { Discovered double check that forces the king outward. } 16...
+Kxf6 17. Qh4+ Ke6 18. Re1+ Kd7 19. Qxe7+
+{ Captures the queen with decisive material annihilation; Black's position disintegrates completely. }
+) 14. Nce4
+{ White keeps hammering away at the immobilized knight with relentless tactical energy, threatening to capture on the spot with check and decisive material gain. [%cal Gc3e4,Ge4f6][%csl Rf6] }
+14... dxe4
+{ Black must capture the attacking knight or forfeit the pinned knight outright. [%cal Gd5e4] }
+15. Nxe4
+{ Now three white pieces focus simultaneously on the helpless knight, threatening to win back heavy material immediately with check. [%cal Gg3e4,Ge4f6,Gg5f6,Gf3f6][%csl Rf6] }
+15... Qe6
+{ Evacuates the queen from danger while remaining technically ahead in material, yet White's pieces now sweep along the ruined dark squares toward the enemy monarch. [%cal Ge7e6] }
+( 15... Qxe4
+{ Capturing the central knight leaves Black defenseless against two distinct tactical finishes. }
+16. Bxf6+ ( 16. Qxf6+
+{ Seizes the first weakened dark-square hole with check! } 16... Kg8 17. Bh6
+{ Anchors the bishop in the second weakened dark square created on move nine, forcing immediate checkmate on the corner diagonal. [%cal Gg5h6,Gf6g7,Gh6g7][%csl Rf6,Rh6,Rg7] }
+) 16... Kg8 17. Qxe4
+{ Removes the king's shield with check and claims the exposed enemy queen cleanly. }
+) 16. Bxf6+
+{ Recaptures the pinned knight with check, recovering a minor piece and confining Black's king to just two flight squares. [%cal Gg5f6,Gf6g7][%csl Rg7] }
+16... Kg8
+{ Retreats into the corner to dodge instant mate, though dark-square control remains fatal. [%cal Gg7g8] }
+( 16... Kh6 17. Qf4+ g5 18. Qxg5#
+{ Stepping forward onto the dark rim leads straight into forced checkmate on the very next turn. [%cal Gf3f4,Gf4g5] }
+) 17. Qf4
+{ Threatening a decisive queen infiltration onto the dark-square edge followed immediately by checkmate! Black resigned, powerless to prevent the final triumph across the weakened dark squares. Takeaway: Provoking an unnecessary wing pawn advance carves permanent square-complex holes that reward patient mobilization followed by decisive piece-sacrifice breakthroughs. [%cal Gf3f4,Gf4h6,Gh6g7][%csl Rh6,Rg7] }
+1-0
+
+
+
