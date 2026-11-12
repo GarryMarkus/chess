@@ -1,0 +1,397 @@
+\documentclass[11pt,twoside]{article}
+\usepackage[a4paper, margin=1.8cm]{geometry}
+\usepackage{fontspec}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+\usepackage{tocloft}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{tcolorbox}
+\usepackage{chess_macros}
+
+\raggedright
+\pagestyle{plain}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\renewcommand{\diagramscale}{0.82\linewidth}
+\setlength{\columnsep}{0.9cm}
+
+% Dotted leaders and depth for Table of Contents
+\setcounter{tocdepth}{2}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftsubsecleader}{\cftdotfill{\cftdotsep}}
+\setlength{\cftbeforesecskip}{8pt plus 2pt minus 1pt}
+\setlength{\cftbeforesubsecskip}{4pt plus 1pt minus 1pt}
+
+\begin{document}
+
+% Clean cover page standard (hierarchical sortable labeling):
+% MODULE_TITLE = "Part XX --- Game YY"
+% GAME_MATCHUP  = "White vs. Black"
+% GAME_METADATA = "Section Theme \textbullet\ Opening (ECO) --- City Year"
+% Author credit strictly "Garry Markus" with zero external book title or source author.
+\begin{titlepage}
+    \centering
+    \vspace*{7.2cm}
+    {\huge \textbf{Part 01 --- Game 09}\par}
+    \vspace{0.7cm}
+    {\LARGE \textbf{Znosko-Borovsky vs.\ Mackenzie}\par}
+    \vspace{0.4cm}
+    {\large The Kingside Attack \textbullet\ Ruy Lopez (C88) --- Weston-super-Mare 1924\par}
+    \vspace{1.5cm}
+    {\Large Garry Markus\par}
+    \vfill
+\end{titlepage}
+
+\clearpage
+\pagenumbering{roman}
+\tableofcontents
+
+\vspace{0.7cm}
+\section*{Game Overview \& Pedagogical Themes}
+\addcontentsline{toc}{section}{Game Overview \& Pedagogical Themes}
+
+This game study demonstrates disciplined Ruy Lopez development, calculated pawn breaks, and patient positional conquest of dark-square weaknesses through the 1924 Weston-super-Mare encounter between Znosko-Borovsky and Mackenzie. When Black pushes \mbox{15\dots g6} to restrict a knight maneuver, White turns f6 and h6 into permanent dark-square anchor points, eliminates their key defender via \mbox{19.~Nxe7+!}, and converts cleanly without speculative risks.
+
+\begin{itemize}[leftmargin=1.5em]
+    \item \textbf{Sound Mobilization Order (\mbox{1.~e4} to \mbox{5.~O-O}):} Establishing a central pawn, developing knights before bishops toward active central squares, and castling early unite rooks and prepare sustained central pressure.
+    \item \textbf{Context-Dependent Prophylaxis (\mbox{11.~h3}):} Pushing a castled wing pawn solely to rule out an irritating pin (\dots Bg4) is practical rather than weakening whenever the defender cannot launch a kingside counterattack.
+    \item \textbf{Preserving Central Tension (\mbox{12.~Be3}):} Supporting d4 with a piece instead of closing the position with \mbox{12.~d5} keeps the critical d5-square vacant for White's knight later.
+    \item \textbf{Punishing Induced Holes (\mbox{15\dots g6}, \mbox{16.~Bh6}):} Guarding f5 with the g-pawn surrenders f6 and h6 permanently, inviting immediate piece occupation along those unguarded dark squares.
+    \item \textbf{Eliminating the Key Guardian (\mbox{19.~Nxe7+!}):} Surrendering an outpost at d5 becomes decisive when it removes Black's e7-bishop---the lone minor piece shielding f6.
+\end{itemize}
+
+\clearpage
+\pagenumbering{arabic}
+\setcounter{page}{1}
+
+% =========================================================================
+% Section 1: The Ruy Lopez Framework & Early Development (Moves 1-5)
+% =========================================================================
+\section*{1. The Ruy Lopez Framework \& Early Development}
+\addcontentsline{toc}{section}{1. The Ruy Lopez Framework \& Early Development}
+
+Classical open-game strategy centers on contesting the center rapidly, mobilizing minor pieces off the back rank toward active squares, and castling before launching direct wing operations.
+
+\vspace{0.15cm}
+\begin{multicols}{2}
+
+\noindent\textbf{1. e4 e5 2. Nf3 Nc6} \\
+White plants a central pawn, opening four squares for the queen and five for the f1-bishop to enable rapid kingside castling. Black stakes an equal central claim with \mbox{1\dots e5}, restraining \mbox{2.~d4}: persisting with \mbox{2.~d4 exd4} \mbox{3.~Qxd4 Nc6} \mbox{4.~Qe3 Nf6} gives Black two active pieces against one and early initiative. Developing \mbox{2.~Nf3} avoids passive rim or center-blocking posts (h3 or e2) while attacking e5; Black naturally develops \mbox{2\dots Nc6} to defend before rushing the queen into play.
+
+\vspace{0.15cm}
+\noindent\textbf{3. Bb5 a6 4. Ba4 Nf6} \\
+Developing \mbox{3.~Bb5} (Diagram 1) strikes the defender of e5 to sustain long-term spatial pressure and restrain \dots d5. Immediate \mbox{4.~Bxc6 dxc6} \mbox{5.~Nxe5 Qd4} regains the pawn cleanly for Black, yet the pin stays annoying. Pushing \mbox{3\dots a6} compels White's bishop to lose a move retreating too. Dropping back to a4 preserves the pin (whereas \mbox{4.~Bc4} leaves Black an extra \dots a6 move cleanly), and \mbox{4\dots Nf6} hits e4 while clearing the back rank.
+
+\vspace{0.15cm}
+\noindent\textbf{5. O-O Be7} \\
+White secures the king and brings a rook toward central files (Diagram 2). Capturing \mbox{5\dots Nxe4} opens the center rapidly (where White regains the pawn easily and Black's center stays loose); steady \mbox{5\dots Be7} steps off the back row calmly to facilitate castling.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{Black to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch09_d001.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 1: Position after 3. Bb5}
+
+\vspace{0.35cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{Black to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch09_d002.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 2: Position after 5. O-O}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 2: Queenside Maneuvers & Central Tension (Moves 6-9...)
+% =========================================================================
+\section*{2. Queenside Maneuvers \& Central Tension}
+\addcontentsline{toc}{section}{2. Queenside Maneuvers \& Central Tension}
+
+In closed Ruy Lopez structures, White protects e4 calmly and constructs a broad pawn center while Black shifts queenside pawns to gain counterplay along the c-file.
+
+\vspace{0.15cm}
+\begin{multicols}{2}
+
+\noindent\textbf{6. Re1 b5} \\
+White swings the rook onto a central file likely to open later. Guarding e4 renews the tactical threat of \mbox{7.~Bxc6 dxc6} \mbox{8.~Nxe5} winning a pawn; developing \mbox{6.~Nc3} would prevent later \mbox{c2--c3} support for the bishop. Black counters with \mbox{6\dots b5}, forcing the pinning bishop back and neutralizing the threat on e5.
+
+\vspace{0.15cm}
+\noindent\textbf{7. Bb3 d6} \\
+The only constructive retreat for White's active bishop. Black reinforces e5 solidly, releases the c8-bishop, and threatens \mbox{8\dots Na5} to eliminate White's prized light-squared bishop (Diagram 3).
+
+\vspace{0.15cm}
+\noindent\textbf{8. c3 Na5 9. Bc2 c5} \\
+Advancing \mbox{8.~c3} serves two goals: carving out a safe refuge on c2 for the light-squared bishop and preparing \mbox{d2--d4} to command the center. Black steps \mbox{8\dots Na5} less to trade off the bishop directly than to clear the c-pawn, as queenside action offers Black's finest counter-chances. Retreating \mbox{9.~Bc2} preserves both bishops (Black's offside knight offsets the lost tempo), and \mbox{9\dots c5} intensifies pressure on d4 while opening a queen exit (Diagram 4).
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch09_d003.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 3: Position after 7\dots d6}
+
+\vspace{0.35cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch09_d004.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 4: Position after 9\dots c5}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 3: Defending the Center & Connecting Heavy Pieces (Moves 10-12...)
+% =========================================================================
+\section*{3. Defending the Center \& Connecting Heavy Pieces}
+\addcontentsline{toc}{section}{3. Defending the Center \& Connecting Heavy Pieces}
+
+Maintaining central tension prevents premature structural relief and preserves outposts, while nuanced prophylactic pawn moves neutralize pins without conceding real weaknesses.
+
+\vspace{0.15cm}
+\begin{multicols}{2}
+
+\noindent\textbf{10. d4 Qc7} \\
+White executes the prime king-pawn opening break, attacking e5 a second time to establish a commanding pawn front. Developing \mbox{10\dots Qc7} reinforces e5 and activates the queen. Exchanging \mbox{10\dots exd4} \mbox{11.~cxd4 cxd4} \mbox{12.~Nxd4} surrenders the center, saddles Black with an isolated d6-pawn---which Tartakower noted casts gloom over the entire board---and cedes an unassailable central knight post.
+
+\vspace{0.15cm}
+\noindent\textbf{11. h3} \\
+Preventing \mbox{11\dots Bg4} (Diagram 5), which would embarrass the f3-knight and queen, both crucial to defending d4. Rather than violating principle mechanically, this small wing advance is expedient: strength and weakness are relative to the opponent's play, and Black has no means to attack on the kingside.
+
+\vspace{0.15cm}
+\noindent\textbf{11\dots Nc6 12. Be3 O-O} \\
+Returning \mbox{11\dots Nc6} threatens \mbox{12\dots exd4} \mbox{13.~cxd4 cxd4} \mbox{14.~Nxd4?} \mbox{Nxd4 15.~Qxd4} Qxc2 winning a piece, aiming to lure \mbox{12.~d5}. White resists releasing tension and depriving his own pieces of d5, calmly fortifying the center with \mbox{12.~Be3}, while Black castles into shelter (Diagram 6).
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{Black to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch09_d005.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 5: Position after 11. h3}
+
+\vspace{0.35cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch09_d006.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 6: Position after 12\dots O-O}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 4: Provoking Weaknesses & Dark-Square Footholds (Moves 13-17)
+% =========================================================================
+\section*{4. Provoking Weaknesses \& Dark-Square Footholds}
+\addcontentsline{toc}{section}{4. Provoking Weaknesses \& Dark-Square Footholds}
+
+Completing mobilization connects heavy pieces along central files and enables subtle knight maneuvers that force lasting pawn weaknesses around the enemy king.
+
+\vspace{0.15cm}
+\begin{multicols}{2}
+
+\noindent\textbf{13. Nbd2 Bd7 14. Rc1 Ne8} \\
+Modest \mbox{13.~Nbd2} clears the first rank so White's queen and rooks communicate freely; Black mirrors by freeing his back row via \mbox{13\dots Bd7}. Swinging \mbox{14.~Rc1} brings the edge rook toward active files likely to open. Retreating \mbox{14\dots Ne8} (Diagram 7) prepares \dots f5 to challenge White's e-pawn and pry open the f-file.
+
+\vspace{0.15cm}
+\noindent\textbf{15. Nf1 g6} \\
+White pulls the knight back toward the kingside, targeting the prime f5-outpost via g3. Advancing \mbox{15\dots g6} stops the knight leap and backs up a future \dots f5 break---yet strips dark squares f6 and h6 of all pawn protection. Exploiting such subtle defects without waiting for gross blunders defines master technique.
+
+\vspace{0.15cm}
+\noindent\textbf{16. Bh6 Ng7 17. Ne3} \\
+Immediately anchoring the bishop inside h6 forces \mbox{16\dots Ng7} to prevent dropping the exchange to \mbox{17.~Bxf8}. White smoothly reroutes \mbox{17.~Ne3} back into central combat (Diagram 8), piling new weight onto d5 while threatening to settle there permanently.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch09_d007.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 7: Position after 14\dots Ne8}
+
+\vspace{0.35cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{Black to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch09_d008.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 8: Position after 17. Ne3}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 5: Removing the Guardian & Queen Infiltration (Moves 17...-24)
+% =========================================================================
+\section*{5. Removing the Guardian \& Queen Infiltration}
+\addcontentsline{toc}{section}{5. Removing the Guardian \& Queen Infiltration}
+
+Even a proud central knight outpost is happily exchanged once it destroys the lone enemy piece defending critical dark-square holes near the king.
+
+\vspace{0.15cm}
+\begin{multicols}{2}
+
+\noindent\textbf{17\dots Rae8 18. Nd5! Qb7} \\
+Black cannot halt the knight with \mbox{17\dots Be6} because \mbox{18.~d5} wins a piece, and rejects \mbox{17\dots f5} because opening lines favors White's superior development. Planting \mbox{18.~Nd5!} drives Black's queen away to b7.
+
+\vspace{0.15cm}
+\noindent\textbf{19. Nxe7+! Rxe7 20. dxc5 dxc5} \\
+Trading off the e7-bishop removes the prime guardian of f6 so White can fasten pieces onto the weakened dark squares; recapturing \mbox{19\dots Nxe7} loses a pawn after \mbox{20.~dxe5} \mbox{dxe5} \mbox{21.~Nxe5}. Clearing c5 then cracks open a sweeping central file for White's queen.
+
+\vspace{0.15cm}
+\noindent\textbf{21. Qd6 c4 22. Qf6!} \\
+Invading down the open d-file hits c5 to gain tempo before stepping straight onto f6 (Diagram 9), threatening instant mate on g7. Victory now rests on clear positional technique.
+
+\vspace{0.15cm}
+\noindent\textbf{22\dots Nh5 23. Qh4 Ng7 24. Be3!} \\
+Black defends mate and challenges the queen. Stepping to \mbox{23.~Qg5} fails to \mbox{23\dots f6} evicting the queen before the rook flees; retreating \mbox{23.~Qh4} keeps pressure on f8, and after \mbox{23\dots Ng7} (preparing \mbox{24.~Qf6 Nh5}), White calls up reserves via \mbox{24.~Be3!} (Diagram 10), threatening \mbox{25.~Bc5}.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{Black to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch09_d009.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 9: Position after 22. Qf6}
+
+\vspace{0.35cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{Black to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch09_d010.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 10: Position after 24. Be3}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 6: Patient Regrouping & Final Conversion (Moves 24...-30)
+% =========================================================================
+\section*{6. Patient Regrouping \& Final Conversion}
+\addcontentsline{toc}{section}{6. Patient Regrouping \& Final Conversion}
+
+\vspace{0.15cm}
+\begin{multicols}{2}
+
+\noindent\textbf{24\dots Ne6 25. Qf6 Qc7 26. Bh6 Rc8} \\
+Stopping \mbox{25.~Bc5} lets White reoccupy f6. Repeating \mbox{25\dots Ng7} loses instantly to \mbox{26.~Bc5} \mbox{Re6} (or \mbox{26\dots Nh5 27.~Qh4} winning the exchange) \mbox{27.~Qh4 Rfe8 28.~Ng5} winning the e6-rook with mate threats. Black ties the queen to e5; \mbox{26.~Bh6} restores the ideal f6/h6 battery cleanly, as \mbox{26\dots Ng7} allows \mbox{27.~Qxg7\#}.
+
+\vspace{0.15cm}
+\noindent\textbf{27. Rcd1 Ree8} \\
+Seizing the open d-file increases positional grip ahead of \mbox{28.~Rd5} and doubling rooks (Diagram 11). Rather than risking speculative combinations, White patiently heightens dominance step by step; Black prepares \dots Qd8 to seek queen relief.
+
+\vspace{0.15cm}
+\noindent\textbf{28. Nh2! Qd8 29. Ng4!} \\
+Rerouting the knight to fortify dark-square control around f6 and h6! Capturing \mbox{29\dots Qxf6} loses a piece to \mbox{30.~Nxf6+ Kh8} \mbox{31.~Rxd7}.
+
+\vspace{0.15cm}
+\noindent\textbf{29\dots Qe7 30. Qxe7 (1--0)} \\
+Passive \mbox{29\dots Re7} falls to \mbox{30.~Be3} \mbox{Re8} \mbox{31.~Nh6+ Kf8 32.~Qxf7\#}. Faced with hopeless dark-square paralysis, \mbox{30.~Qxe7} simplifies cleanly---since \mbox{30\dots Rxe7} \mbox{31.~Nf6+ Kh8 32.~Rxd7} wins a full piece. Black resigned.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{Black to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch09_d011.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 11: Position after 27. Rcd1}
+
+\vspace{0.35cm}
+\begin{tcolorbox}[colback=black!3!white, colframe=black!60!white, title=Master Class Takeaways]
+\small\raggedright
+\textbf{1. Context Over Dogma:} Prophylactic \mbox{11.~h3} avoided structural pin damage safely because Black lacked kingside attacking assets.
+
+\vspace{2pt}
+\textbf{2. Trade Outposts for Targets:} Yielding \mbox{19.~Nxe7+!} eliminated f6's prime guardian so queen and bishop dominated dark holes permanently.
+
+\vspace{2pt}
+\textbf{3. Regroup Without Haste:} Adding \mbox{24.~Be3!}, \mbox{27.~Rcd1}, and \mbox{28.~Nh2!} converted positional dominance without risky tactics.
+\end{tcolorbox}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 7: Analytical Synopsis & Review Questions
+% =========================================================================
+\section*{7. Analytical Synopsis \& Review Questions}
+\addcontentsline{toc}{section}{7. Analytical Synopsis \& Review Questions}
+
+\begin{tcolorbox}[colback=black!2!white, colframe=black!50!white, title=Model Game Scorecard]
+\begin{tabularx}{\linewidth}{l X l X}
+\textbf{White:} & Znosko-Borovsky & \textbf{Black:} & Mackenzie \\
+\textbf{Event:} & Weston-super-Mare, 1924 & \textbf{Opening:} & Ruy Lopez (C88) \\
+\textbf{Result:} & 1--0 (White wins) & \textbf{Moves:} & 30 moves (59 ply) \\
+\end{tabularx}
+\end{tcolorbox}
+
+\vspace{0.2cm}
+\begin{tcolorbox}[colback=black!2!white, colframe=black!45!white, title=Complete Game Score]
+\small\raggedright
+\mbox{1.~e4 e5} \quad \mbox{2.~Nf3 Nc6} \quad \mbox{3.~Bb5 a6} \quad \mbox{4.~Ba4 Nf6} \quad \mbox{5.~O-O Be7} \quad \mbox{6.~Re1 b5} \quad \mbox{7.~Bb3 d6} \quad \mbox{8.~c3 Na5} \quad \mbox{9.~Bc2 c5} \quad \mbox{10.~d4 Qc7} \quad \mbox{11.~h3 Nc6} \quad \mbox{12.~Be3 O-O} \quad \mbox{13.~Nbd2 Bd7} \quad \mbox{14.~Rc1 Ne8} \quad \mbox{15.~Nf1 g6} \quad \mbox{16.~Bh6 Ng7} \quad \mbox{17.~Ne3 Rae8} \quad \mbox{18.~Nd5! Qb7} \quad \mbox{19.~Nxe7+! Rxe7} \quad \mbox{20.~dxc5 dxc5} \quad \mbox{21.~Qd6 c4} \quad \mbox{22.~Qf6! Nh5} \quad \mbox{23.~Qh4 Ng7} \quad \mbox{24.~Be3! Ne6} \quad \mbox{25.~Qf6 Qc7} \quad \mbox{26.~Bh6 Rc8} \quad \mbox{27.~Rcd1 Ree8} \quad \mbox{28.~Nh2! Qd8} \quad \mbox{29.~Ng4! Qe7} \quad \mbox{30.~Qxe7} \textbf{1--0}
+\end{tcolorbox}
+
+\vspace{0.25cm}
+\subsection*{Key Conceptual Questions}
+
+\begin{enumerate}[leftmargin=1.8em, itemsep=3.5pt]
+    \item \textbf{Why was \mbox{11.~h3} strategically sound rather than a castled-king weakness?} \\
+    Allowing \dots Bg4 undermined both the f3-knight and queen defending d4; because Black possessed no kingside attacking chances to exploit the slight pawn advance, prophylaxis served the exact demands of the position.
+
+    \item \textbf{Why did White fortify d4 with \mbox{12.~Be3} instead of evicting Black's knight via \mbox{12.~d5}?} \\
+    Advancing to d5 would prematurely relieve central tension and permanently block d5 from White's own pieces---preventing the decisive knight occupation on d5 later in the game.
+
+    \item \textbf{How did White justify trading away the commanding d5-knight via \mbox{19.~Nxe7+!}?} \\
+    After \mbox{15\dots g6} created dark-square weaknesses at f6 and h6, Black's e7-bishop remained the crucial defender of f6; removing that guardian cleared the road for \mbox{20.~dxc5}, \mbox{21.~Qd6}, and \mbox{22.~Qf6!}.
+
+    \item \textbf{How did \mbox{24.~Be3!} and \mbox{28.~Nh2!} break Black's defensive repetition?} \\
+    Stepping the bishop back to e3 threatened \mbox{25.~Bc5} to deflect Black's knight onto e6; later rerouting the f3-knight to g4 cemented support for f6 and h6 so even \mbox{29\dots Qe7} lost to simple simplification.
+\end{enumerate}
+
+\vfill
+\begin{center}
+\small\textit{End of Part 01 --- Game 09 --- Znosko-Borovsky vs.\ Mackenzie (Weston-super-Mare 1924)}
+\end{center}
+
+\end{document}
