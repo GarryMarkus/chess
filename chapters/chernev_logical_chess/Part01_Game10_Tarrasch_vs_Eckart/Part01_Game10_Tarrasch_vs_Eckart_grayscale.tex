@@ -1,0 +1,257 @@
+\documentclass[11pt,twoside]{article}
+\usepackage[a4paper, margin=1.8cm]{geometry}
+\usepackage{fontspec}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+\usepackage{tocloft}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{tcolorbox}
+\usepackage{chess_macros}
+
+\raggedright
+\pagestyle{plain}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\renewcommand{\diagramscale}{0.82\linewidth}
+\setlength{\columnsep}{0.9cm}
+
+% Dotted leaders and depth for Table of Contents
+\setcounter{tocdepth}{2}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftsubsecleader}{\cftdotfill{\cftdotsep}}
+\setlength{\cftbeforesecskip}{8pt plus 2pt minus 1pt}
+\setlength{\cftbeforesubsecskip}{4pt plus 1pt minus 1pt}
+
+\begin{document}
+
+% Clean cover page standard (hierarchical sortable labeling):
+% MODULE_TITLE = "Part XX --- Game YY"
+% GAME_MATCHUP  = "White vs. Black"
+% GAME_METADATA = "Section Theme \textbullet\ Opening (ECO) --- City Year"
+% Author credit strictly "Garry Markus" with zero external book title or source author.
+\begin{titlepage}
+    \centering
+    \vspace*{7.2cm}
+    {\huge \textbf{Part 01 --- Game 10}\par}
+    \vspace{0.7cm}
+    {\LARGE \textbf{Tarrasch vs.\ Eckart}\par}
+    \vspace{0.4cm}
+    {\large The Kingside Attack \textbullet\ French Defense (C05) --- Nuremberg 1889\par}
+    \vspace{1.5cm}
+    {\Large Garry Markus\par}
+    \vfill
+\end{titlepage}
+
+\clearpage
+\pagenumbering{roman}
+\tableofcontents
+
+\vspace{0.7cm}
+\section*{Game Overview \& Pedagogical Themes}
+\addcontentsline{toc}{section}{Game Overview \& Pedagogical Themes}
+
+This 17-move miniature demonstrates space advantage, prophylactic central restraint, and how forcing a single defensive pawn advance near the castled king collapses an entire position. After fixing the center with \mbox{4.~e5} and choking off Black's liberating \dots f6 break via \mbox{10.~Nf4!}, White uses battery pressure against h7 (\mbox{11.~Qc2}) to provoke \mbox{13\dots g6}, shattering Black's shelter at once with \mbox{14.~Bxg6!}.
+
+\begin{itemize}[leftmargin=1.5em]
+    \item \textbf{Multi-Purpose Central Opening (\mbox{1.~e4} to \mbox{3.~Nd2}):} Advancing the king pawn grants the g1-knight an extra e2 route and avoids smothering the king, while \mbox{3.~Nd2} sidesteps pins and preserves \mbox{c2--c3} support.
+    \item \textbf{Weighing Advantages Over Dogma (\mbox{4.~e5}):} Breaking up an abreast central pawn front is justified when pushing forward drives an enemy knight onto an obstructive square.
+    \item \textbf{Obligatory Counterplay Under Cramp (\mbox{8\dots Be7?}):} Allowing a central pawn chain at d4 and e5 to harden unchallenged leads to gradual positional suffocation unless freed by timely breaks (\dots cxd4 and \dots f6).
+    \item \textbf{Slamming the Door (\mbox{10.~Nf4!}):} Centralizing the king knight cuts across Black's last freeing lever while ruling out careless captures on d4 via discovered checks.
+    \item \textbf{Provoking Pawn Targets (\mbox{11.~Qc2}, \mbox{14.~Bxg6!}):} Directing battery fire at h7 forces a castled pawn advance that creates an immediate hook for sacrificial demolition.
+\end{itemize}
+
+\clearpage
+\pagenumbering{arabic}
+\setcounter{page}{1}
+
+% =========================================================================
+% Section 1: Central Control & Reserving Pawn Support (Moves 1-5)
+% =========================================================================
+\section*{1. Central Control \& Reserving Pawn Support}
+\addcontentsline{toc}{section}{1. Central Control \& Reserving Pawn Support}
+
+Early pawn placement dictates piece coordination: keeping flexibility behind the center lets White reinforce d4 with a pawn while confining Black's kingside knight.
+
+\vspace{0.15cm}
+\begin{multicols}{2}
+
+\noindent\textbf{1. e4 e6 2. d4 d5} \\
+Advancing \mbox{1.~e4} releases two pieces, widens the king's breathing room against early smothered mates (as in McGrouther--McCann, Dundee 1893: \mbox{1.~e4 c5 2.~Nf3 Nc6} \mbox{3.~d4 cxd4 4.~Nxd4 e5} \mbox{5.~Nf5 Nge7 6.~Nd6\#}, or Arnold--Bohm, Munich 1932: \mbox{1.~e4 c6 2.~d4 d5} \mbox{3.~Nc3 dxe4 4.~Nxe4 Nd7} \mbox{5.~Qe2 Ngf6 6.~Nd6\#}), and opens e2 for a future knight maneuver. Black counters solidly with \mbox{1\dots e6}, restricting White's tactical gambits. Following \mbox{2.~d4}---establishing an abreast fourth-rank duo noted by Howard Staunton for cramping enemy movement---Black challenges central space immediately via \mbox{2\dots d5}.
+
+\vspace{0.15cm}
+\noindent\textbf{3. Nd2 Nf6} \\
+Developing \mbox{3.~Nd2} serves two clear aims: avoiding the pin after \mbox{3.~Nc3 Bb4} and saving \mbox{c2--c3} to back up d4. Though c1 is blocked briefly, pieces clear one another smoothly. Attacking e4 with \mbox{3\dots Nf6} (Diagram 1) tries to pry White's central duo apart, as an alternative to fighting directly with \mbox{3\dots c5}.
+
+\vspace{0.15cm}
+\noindent\textbf{4. e5 Nfd7 5. Bd3} \\
+Every chess decision weighs gains against concessions: pushing \mbox{4.~e5} relaxes central breadth yet drives Black's knight back to d7, bottling up Black's c8-bishop. On \mbox{4\dots Ne4} \mbox{5.~Nxe4 dxe4}, either \mbox{6.~Bc4} or \mbox{6.~Be3} leaves White superior development against a loose e4-pawn. With \mbox{5.~Bd3} (Diagram 2), White aims directly at the kingside.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch10_d001.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 1: Position after 3\dots Nf6}
+
+\vspace{0.35cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{Black to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch10_d002.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 2: Position after 5. Bd3}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 2: Holding the Chain & Passive Restraint (Moves 5...-9...)
+% =========================================================================
+\section*{2. Holding the Chain \& Passive Restraint}
+\addcontentsline{toc}{section}{2. Holding the Chain \& Passive Restraint}
+
+When cramped behind an enemy pawn wedge at d4 and e5, the defender must strike back immediately with pawn breaks before the attacker locks the center shut.
+
+\vspace{0.15cm}
+\begin{multicols}{2}
+
+\noindent\textbf{5\dots c5 6. c3 Nc6} \\
+Counterattacking at once with \mbox{5\dots c5} frees Black's queen and contests the center. Calm \mbox{6.~c3} prepares to answer \mbox{6\dots cxd4} with \mbox{7.~cxd4}, maintaining the cramping central chain intact. Black adds pressure on d4 with tempo via \mbox{6\dots Nc6} (Diagram 3).
+
+\vspace{0.15cm}
+\noindent\textbf{7. Ne2 Qb6 8. Nf3} \\
+A rare, instructive exception where the king knight steps to e2 to allow the d2-knight to transfer to f3 while liberating the c1-bishop. After \mbox{7\dots Qb6} targets d4 again, careless \mbox{8.~O-O} drops a pawn to \mbox{8\dots cxd4} \mbox{9.~cxd4 Nxd4} \mbox{10.~Nxd4 Qxd4}; deft \mbox{8.~Nf3} shields d4 cleanly.
+
+\vspace{0.15cm}
+\noindent\textbf{8\dots Be7 9. O-O O-O} \\
+Steady \mbox{8\dots Be7} misses the critical moment for liberation via \mbox{8\dots cxd4} \mbox{9.~cxd4 f6} \mbox{10.~exf6 Nxf6}, clearing the c8-bishop and vacating d6. Failing to challenge the pawn chain risks gradual suffocation---just as Capablanca suffered against Alekhine at AVRO 1938. Castling \mbox{9.~O-O} prepares the offensive, while \mbox{9\dots O-O} (Diagram 4) lets slip the very last practical chance for \mbox{9\dots f6}.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch10_d003.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 3: Position after 6\dots Nc6}
+
+\vspace{0.35cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch10_d004.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 4: Position after 9\dots O-O}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 3: Provoking Weaknesses & The Smothered Finale (Moves 10-17)
+% =========================================================================
+\section*{3. Provoking Weaknesses \& The Smothered Finale}
+\addcontentsline{toc}{section}{3. Provoking Weaknesses \& The Smothered Finale}
+
+Once an opponent's freeing break is prevented, battery pressure against the castled corner compels defensive pawn advances that shatter immediately under sacrifice.
+
+\vspace{0.15cm}
+\begin{multicols}{2}
+
+\noindent\textbf{10. Nf4! Nd8 11. Qc2 f5} \\
+Planting \mbox{10.~Nf4!} rules out \mbox{10\dots f6} (met by \mbox{11.~Nxe6}) as well as \mbox{10\dots cxd4} \mbox{11.~cxd4 Nxd4} \mbox{12.~Nxd4 Qxd4} \mbox{13.~Bxh7+}, which uncovers an attack on the queen. Belated \mbox{10\dots Nd8} prepares \dots f6, yet \mbox{11.~Qc2} hits h7 to provoke a weakening pawn move: after \mbox{11\dots h6} or \mbox{11\dots g6}, a future \dots f6 leaves g6 fatally vulnerable, so \mbox{11\dots f5} is virtually forced.
+
+\vspace{0.15cm}
+\noindent\textbf{12. exf6 Nxf6 13. Ng5 g6} \\
+Opening lines via \mbox{12.~exf6} favors White's better-developed army. After \mbox{12\dots Nxf6}, leaping \mbox{13.~Ng5} threatens \mbox{14.~Bxh7+ Kh8} (or \mbox{14\dots Nxh7} \mbox{15.~Qxh7\#}) \mbox{15.~Ng6\#}. Forced \mbox{13\dots g6} (Diagram 5) yields the exact target for a crushing blow.
+
+\vspace{0.15cm}
+\noindent\textbf{14. Bxg6! hxg6 15. Qxg6+ Kh8} \\
+Declining via \mbox{14\dots h6} loses rapidly to \mbox{15.~Bh7+ Kg7} \mbox{16.~Qg6+ Kh8 17.~Qxh6}. Forced \mbox{14\dots hxg6} leaves Black's king shelter stripped down to one doomed pawn; \mbox{15.~Qxg6+} forces \mbox{15\dots Kh8}.
+
+\vspace{0.15cm}
+\noindent\textbf{16. Qh6+ Kg8 17. Ng6 (1--0)} \\
+Clearing g6 with tempo! Blocking with \mbox{16\dots Nh7} falls to \mbox{17.~Qxh7\#}, and after \mbox{17.~Ng6}, White threatens both \mbox{18.~Qh8\#} and \mbox{18.~Nxe7\#}. Black resigned.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch10_d005.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 5: Position after 13\dots g6}
+
+\vspace{0.4cm}
+\begin{tcolorbox}[colback=black!3!white, colframe=black!60!white, title=Master Class Takeaways]
+\small\raggedright
+\textbf{1. Concrete Evaluation:} Advancing \mbox{4.~e5} broke an abreast pawn center intentionally because driving Black's knight to d7 crippled Black's queen bishop.
+
+\vspace{2pt}
+\textbf{2. Timely Pawn Breaks:} Cramped defenders must challenge enemy central chains (\mbox{8\dots cxd4} and \dots f6) before \mbox{10.~Nf4!} slams the center shut.
+
+\vspace{2pt}
+\textbf{3. Hooks Invite Sacrifice:} Targeting h7 with \mbox{11.~Qc2} forced \mbox{13\dots g6}, creating an exposed contact point for \mbox{14.~Bxg6!}.
+\end{tcolorbox}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 4: Analytical Synopsis & Review Questions
+% =========================================================================
+\section*{4. Analytical Synopsis \& Review Questions}
+\addcontentsline{toc}{section}{4. Analytical Synopsis \& Review Questions}
+
+\begin{tcolorbox}[colback=black!2!white, colframe=black!50!white, title=Model Game Scorecard]
+\begin{tabularx}{\linewidth}{l X l X}
+\textbf{White:} & Tarrasch & \textbf{Black:} & Eckart \\
+\textbf{Event:} & Nuremberg, 1889 & \textbf{Opening:} & French Defense (C05) \\
+\textbf{Result:} & 1--0 (White wins) & \textbf{Moves:} & 17 moves (33 ply) \\
+\end{tabularx}
+\end{tcolorbox}
+
+\vspace{0.25cm}
+\begin{tcolorbox}[colback=black!2!white, colframe=black!45!white, title=Complete Game Score]
+\small\raggedright
+\mbox{1.~e4 e6} \quad \mbox{2.~d4 d5} \quad \mbox{3.~Nd2 Nf6} \quad \mbox{4.~e5 Nfd7} \quad \mbox{5.~Bd3 c5} \quad \mbox{6.~c3 Nc6} \quad \mbox{7.~Ne2 Qb6} \quad \mbox{8.~Nf3 Be7} \quad \mbox{9.~O-O O-O} \quad \mbox{10.~Nf4! Nd8} \quad \mbox{11.~Qc2 f5} \quad \mbox{12.~exf6 Nxf6} \quad \mbox{13.~Ng5 g6} \quad \mbox{14.~Bxg6! hxg6} \quad \mbox{15.~Qxg6+ Kh8} \quad \mbox{16.~Qh6+ Kg8} \quad \mbox{17.~Ng6} \textbf{1--0}
+\end{tcolorbox}
+
+\vspace{0.35cm}
+\subsection*{Key Conceptual Questions}
+
+\begin{enumerate}[leftmargin=1.8em, itemsep=5pt]
+    \item \textbf{Why did White play \mbox{3.~Nd2} and \mbox{7.~Ne2} rather than placing knights on c3 and f3 directly?} \\
+    Playing \mbox{3.~Nd2} avoided any bishop pin on c3 while freeing the c-pawn to reinforce d4 via \mbox{6.~c3}. Developing \mbox{7.~Ne2} then cleared d2 so that \mbox{8.~Nf3} protected the d-pawn securely without blocking the c1-bishop.
+
+    \item \textbf{What positional justification outweighed splitting the central pawns via \mbox{4.~e5}?} \\
+    Advancing the king pawn gained space and evicted Black's best-placed defender from f6 onto d7, obstructing Black's c8-bishop and severely cramping Black's queenside and central development.
+
+    \item \textbf{How could Black have escaped suffocation on move eight or nine, and why did \mbox{10.~Nf4!} decide the strategical battle?} \\
+    Trading \mbox{8\dots cxd4 9.~cxd4} followed by \dots f6 (or immediate \mbox{9\dots f6}) would have dismantled White's wedge and cleared d6. Instead, \mbox{10.~Nf4!} targeted e6 to ban \dots f6 outright while meeting \mbox{10\dots cxd4} with a lethal \mbox{13.~Bxh7+} discovered check.
+
+    \item \textbf{How did \mbox{11.~Qc2} and \mbox{13.~Ng5} force a decisive sacrificial target?} \\
+    Threatening h7 compelled \mbox{11\dots f5} and ultimately \mbox{13\dots g6} to stave off \mbox{14.~Bxh7+} mate; advancing the g-pawn immediately exposed an undefended contact point at g6 for \mbox{14.~Bxg6!} and the ensuing queen-and-knight finish.
+\end{enumerate}
+
+\vfill
+\begin{center}
+\small\textit{End of Part 01 --- Game 10 --- Tarrasch vs.\ Eckart (Nuremberg 1889)}
+\end{center}
+
+\end{document}
