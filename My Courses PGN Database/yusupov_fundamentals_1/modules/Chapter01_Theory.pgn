@@ -117,28 +117,12 @@ The Arabian mate: This is a very old motif in which rook and knight deliver the 
 ( 1... Nxg1 { Nothing is achieved by this capture, due to White's reply. } 2.
 Nxd2 { White holds comfortably. } ) 2. gxf3 Nd4+ 3. Kh1 ( 3. Rg2 Nxf3+ 4. Kh1
 Rd1+ 5. Rg1 Rxg1# { Arabian mate. [%csl Gh1,Gf3,Gg1][%cal Wd1g1,Wf3g1,Wf3h2] }
-) 3... Nxf3 { White resigned, facing unstoppable mate. } 0-1
-
-
-
-[Event "Mating Motifs - Casper vs Black (Continuation)"]
-[Site "Bundesliga"]
-[Date "1999.??.??"]
-[Round "1.06"]
-[White "T. Casper"]
-[Black "Black"]
-[Result "0-1"]
-[FEN "6k1/5pp1/8/5P2/R6p/1P3n1P/3r4/6RK w - - 0 1"]
-[SetUp "1"]
-[Annotator "Chess Analysis"]
-[Section "Theory"]
-[Topic "The Arabian mate"]
-
-{ Position given as a starting diagram.
+) 3... Nxf3
+{ White resigned, facing unstoppable mate.
 
 This illustrates the classical setup for the Arabian mate. White has no satisfactory defence against the threat of a rook mate on h2. [%csl Gh2,Gf3][%cal Wd2h2,Wf3g1,Wf3h2] }
-1. Rg2 { Trying to block the rook, but Black breaks through immediately. } 1...
-Rd1+ 2. Rg1 Rxg1# { Arabian mate. [%csl Gh1][%cal Wg1h1,Wf3g1,Wf3h2] } 0-1
+4. Rg2 { Trying to block the rook, but Black breaks through immediately. } 4...
+Rd1+ 5. Rg1 Rxg1# { Arabian mate. [%csl Gh1][%cal Wg1h1,Wf3g1,Wf3h2] } 0-1
 
 
 

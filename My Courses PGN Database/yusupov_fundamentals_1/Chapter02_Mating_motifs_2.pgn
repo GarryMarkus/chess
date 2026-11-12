@@ -48,20 +48,21 @@ Qxh5 { White captures the bishop with tempo. [%csl Gh5] } 2... Nxc4
 
 The following example illustrates another typical dynamic unpinning sacrifice in practical play. [%csl Ge5,Gd5][%cal Wf3e5,Wd5c6] }
 1. Nxe5 { White initiates the queen sacrifice. [%csl Ge5,Gg4][%cal We5g4] }
-1... Bxd1 ( 1... Bxd1 2. Bb5+ Qd7
+1... Bxd1 2. Bb5+ { Forcing a pawn concession. [%csl Gb5,Ge8][%cal Wf1b5] }
+2... c6 ( 2... Qd7
 { Blocking with the queen allows White a completely winning endgame after piece liquidation. [%csl Gd7] }
-3. Bxd7+ Nxd7 4. Nxd7 { White remains a clean piece ahead. [%csl Gd7] } ) 2.
-Bb5+ { Forcing a pawn concession. [%csl Gb5,Ge8][%cal Wf1b5] } 2... c6 3. dxc6
+3. Bxd7+ Nxd7 4. Nxd7 { White remains a clean piece ahead. [%csl Gd7] } ) 3.
+dxc6
 { Black is powerless against the dual discovered check threats on the c-file. [%csl Gc6,Gc7,Gb7][%cal Wc6c7,Wc6b7] }
 3... Qc7 ( 3... a6
 { Attempting to dislodge the checking bishop fails to prevent disaster. [%csl Ga6] }
 4. c7+ axb5 5. cxd8=Q+ Rxd8 6. Nxd1
 { White emerges with decisive material superiority. [%csl Gd1] } ) 4. cxb7+
 { Discovered check leaves Black with no survival. [%csl Gb7,Ge8][%cal Wb5e8] }
-( 4. cxb7+ Nd7
+4... Kd8 ( 4... Nd7
 { Interposing the knight permits immediate queen promotion. [%csl Gd7] } 5.
-bxa8=Q+ { White promotes with devastating check. [%csl Ga8] } ) 4... Kd8 5.
-Nxf7# { A beautiful final checkmate. [%csl Gf7,Gd8][%cal We5f7] } 1-0
+bxa8=Q+ { White promotes with devastating check. [%csl Ga8] } ) 5. Nxf7#
+{ A beautiful final checkmate. [%csl Gf7,Gd8][%cal We5f7] } 1-0
 
 
 
@@ -83,66 +84,32 @@ Nxf7# { A beautiful final checkmate. [%csl Gf7,Gd8][%cal We5f7] } 1-0
 Damiano's mate: For this mating motif it is important to control the critical squares near the opposing king, often by an advanced pawn or minor piece. The startling sacrifice of a rook or even two rooks serves to speed up the attack. [%csl Gh4,Gg3,Gh1][%cal Wf6h5,Wh4h3] }
 1... Nh5
 { Black wants to open the h-file forcibly for attacking heavy pieces. [%csl Gh5,Gg3][%cal Wh5g3] }
-2. Be3 { White develops the bishop to contest the diagonal. [%csl Ge3] } 0-1
+2. Be3
+{ White develops the bishop to contest the diagonal.
 
-
-
-[Event "Mating Motifs 2 - Damiano's Mate (The Breakthrough)"]
-[Site "Liechtenstein"]
-[Date "1993.??.??"]
-[Round "2.04"]
-[White "A. Baburin"]
-[Black "U. Adianto"]
-[Result "0-1"]
-[FEN "q1r1k2r/1b3pp1/p3p3/P1b4n/1pN1P2p/3BBP2/1P2Q1PP/R4R1K b - - 0 1"]
-[SetUp "1"]
-[Section "Theory"]
-[Topic "Damiano's mate"]
-[Annotator "Chess Analysis"]
-
-{ Position given as a starting diagram.
-
-Black executes the decisive tactical breakthrough to rip open the defending king's position. [%csl Gh1,Gg1,Gf1][%cal Wh5g3,Wh4g3] }
-1... Ng3+
+Black executes the decisive tactical breakthrough to rip open the defending king's position. [%csl Ge3,Gh1,Gg1,Gf1][%cal Wh5g3,Wh4g3] }
+2... Ng3+
 { The knight sacrifice forcefully breaches the defensive pawn cover. [%csl Gg3][%cal Wh5g3] }
-2. hxg3 hxg3+
+3. hxg3 hxg3+
 { Recapturing with check completely opens the h-file. [%csl Gg3,Gh1][%cal Wh8h1] }
-3. Kg1 Ke7
+4. Kg1 Ke7
 { Connecting the rooks to prepare the devastating entry of the second heavy piece. [%csl Ge7,Gc8,Gh8][%cal Wc8h8] }
-4. Qe1
-{ White cannot prevent the devastating combination that follows. The pieces on the first rank block the king's escape route. [%csl Ge1,Gf1] }
-( 4. Rfe1
-{ Attempting to clear an escape route for the white king. [%csl Ge1] } 4...
+5. Qe1
+{ White cannot prevent the devastating combination that follows. The pieces on the first rank block the king's escape route.
+
+Black delivers the classic double rook sacrifice to force Damiano's mate. [%csl Ge1,Gf1,Gh1,Gh8,Gh2][%cal Wh8h1,Wc8h8] }
+( 5. Rfe1
+{ Attempting to clear an escape route for the white king. [%csl Ge1] } 5...
 Rh1+
 { The double rook sacrifice forces checkmate anyway. [%csl Gh1][%cal Wh8h1] }
-5. Kxh1 Rh8+ 6. Kg1 Rh1+ 7. Kxh1 Qh8+ 8. Kg1 Qh2+ 9. Kf1 Qh1+ 10. Bg1 Qxg1#
-{ Damiano's pattern checkmate concluded. [%csl Gg1] } ) 0-1
-
-
-
-[Event "Mating Motifs 2 - Damiano's Mate (Double Rook Sacrifice)"]
-[Site "Liechtenstein"]
-[Date "1993.??.??"]
-[Round "2.05"]
-[White "A. Baburin"]
-[Black "U. Adianto"]
-[Result "0-1"]
-[FEN "q1r4r/1b2kpp1/p3p3/P1b5/1pN1P3/3BBPp1/1P4P1/R3QRK1 b - - 0 1"]
-[SetUp "1"]
-[Section "Theory"]
-[Topic "Damiano's mate"]
-[Annotator "Chess Analysis"]
-
-{ Position given as a starting diagram.
-
-Black delivers the classic double rook sacrifice to force Damiano's mate. [%csl Gh1,Gh8,Gh2][%cal Wh8h1,Wc8h8] }
-1... Rh1+
+6. Kxh1 Rh8+ 7. Kg1 Rh1+ 8. Kxh1 Qh8+ 9. Kg1 Qh2+ 10. Kf1 Qh1+ 11. Bg1 Qxg1#
+{ Damiano's pattern checkmate concluded. [%csl Gg1] } ) 5... Rh1+
 { White resigned in view of the forced continuation. [%csl Gh1][%cal Wh8h1] }
-2. Kxh1 Rh8+ { The second rook enters with check. [%csl Gh8,Gh1][%cal Wc8h8] }
-3. Kg1 Rh1+
+6. Kxh1 Rh8+ { The second rook enters with check. [%csl Gh8,Gh1][%cal Wc8h8] }
+7. Kg1 Rh1+
 { The second deflection rook sacrifice clears the file for the queen. [%csl Gh1][%cal Wh8h1] }
-4. Kxh1 Qh8+
-{ The queen arrives with decisive tempo. [%csl Gh8,Gh1][%cal Wa8h8] } 5. Kg1
+8. Kxh1 Qh8+
+{ The queen arrives with decisive tempo. [%csl Gh8,Gh1][%cal Wa8h8] } 9. Kg1
 Qh2# { Checkmate in pure Damiano style. [%csl Gh2,Gg3][%cal Wh8h2] } 0-1
 
 
@@ -228,38 +195,19 @@ White launches a speculative exchange sacrifice to ignite an immediate offensive
 2... O-O { Castling steps into the direct firing line. [%csl Gg8] } ( 2... Ne5
 { The correct defense, requiring White to demonstrate the objective soundness of the exchange sacrifice. [%csl Ge5] }
 ) 3. Qh5
-{ Black has no sensible defense remaining as f7 and h7 cannot both be protected. [%csl Gh5,Gf7,Gh7][%cal Wh5h7,Wh5f7] }
-1-0
+{ Black has no sensible defense remaining as f7 and h7 cannot both be protected.
 
-
-
-[Event "Mating Motifs 2 - Greco's Mate (The Finish)"]
-[Site "Europe"]
-[Date "1620.??.??"]
-[Round "2.09"]
-[White "G. Greco"]
-[Black "N.N."]
-[Result "1-0"]
-[FEN "r1bq1rk1/ppp2ppp/2n5/6NQ/2BPp3/2P5/P4PPP/R1B3K1 b - - 0 1"]
-[SetUp "1"]
-[Section "Theory"]
-[Topic "Greco's mate"]
-[Annotator "Chess Analysis"]
-
-{ Position given as a starting diagram.
-
-Black is defenseless against the coordinated queen, bishop, and knight attack. [%csl Gh7,Gf7][%cal Wh5h7,Wc4f7] }
-1... h6 { Attempting to challenge the knight. [%csl Gh6] } 2. Nxf7
-{ The knight breaches the perimeter. [%csl Gf7,Gf6][%cal Wg5f7] } 2... Qf6 (
-2... Rxf7 { Giving up the exchange. [%csl Gf7] } 3. Bxf7+ Kh8 4. Bxh6
-{ Decisive advantage for White. [%csl Gh6] } ) ( 2... Rxf7 3. Bxf7+ Kf8 4. Ba3+
-Ne7 5. Bb3 Qe8 6. Qd5
+Black is defenseless against the coordinated queen, bishop, and knight attack. [%csl Gh5,Gf7,Gh7][%cal Wh5h7,Wh5f7,Wc4f7] }
+3... h6 { Attempting to challenge the knight. [%csl Gh6] } 4. Nxf7
+{ The knight breaches the perimeter. [%csl Gf7,Gf6][%cal Wg5f7] } 4... Qf6 (
+4... Rxf7 { Giving up the exchange. [%csl Gf7] } 5. Bxf7+ Kh8 ( 5... Kf8 6.
+Ba3+ Ne7 7. Bb3 Qe8 8. Qd5
 { The unstoppable threat on the back rank decides. [%csl Gd5,Gg8][%cal Wd5g8] }
-) 3. Nxh6+
+) 6. Bxh6 { Decisive advantage for White. [%csl Gh6] } ) 5. Nxh6+
 { Double check exposes the king decisively. [%csl Gh6,Gh8][%cal Wf7h6,Wh5h6] }
-3... Kh8 4. Nf7+
-{ Discovered check forces the king back. [%csl Gf7,Gg8][%cal Wh5h8] } 4... Kg8
-5. Qh8#
+5... Kh8 6. Nf7+
+{ Discovered check forces the king back. [%csl Gf7,Gg8][%cal Wh5h8] } 6... Kg8
+7. Qh8#
 { Checkmate along the h-file in classical Greco fashion. [%csl Gh8][%cal Wh5h8] }
 1-0
 
@@ -289,10 +237,11 @@ Lolli's mate: An advanced pawn on the sixth rank signals severe danger for the d
 { Moving the rook to transfer across the third rank is inaccurate. [%csl Gc3,Gh3] }
 2... e5
 { Black seizes the opportunity to counterattack the central knight. [%csl Ge5,Gd4] }
-) ( 2. Nf3 g5 { Pushing the g-pawn fails to stem the attack. [%csl Gg5] } 3. h4
+) 2... Qh5 ( 2... g5
+{ Pushing the g-pawn fails to stem the attack. [%csl Gg5] } 3. h4
 { Prying open the defensive file with tempo. [%csl Gh4] } 3... e5 4. hxg5 Bf5
 5. g6 Bxg6 6. Ng5 Qd3 7. Qxh7+ { Spectacular queen sacrifice. [%csl Gh7] } 7...
-Bxh7 8. Nxf7# { Lolli's knight checkmate. [%csl Gf7] } ) 2... Qh5 3. Ng5
+Bxh7 8. Nxf7# { Lolli's knight checkmate. [%csl Gf7] } ) 3. Ng5
 { Typical tactical sacrifice crashing through on the dark squares. [%csl Gg5,Gf7][%cal Wg5f7] }
 3... Qxh6 4. Nxf7# { Lolli's checkmate delivered. [%csl Gf7,Gh8][%cal Wg5f7] }
 1-0
