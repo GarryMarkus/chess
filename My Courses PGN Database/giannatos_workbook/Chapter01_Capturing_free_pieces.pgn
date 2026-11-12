@@ -13,48 +13,17 @@
 
 { Position given as an introductory example.
 
-A piece that is unprotected and can be captured for free is referred to as en prise. Black attacks several white pieces: the bishop attacks d2, the queen attacks d3, and the rook attacks e2. Only the knight on e2 is completely undefended. [%csl Ge2,Gb4,Gb5,Ge8][%cal We8e2,Wb4d2,Wb5d3] }
+A piece that is unprotected and can be captured for free is referred to as en prise. Black attacks several white pieces: the bishop attacks d2, the queen attacks d3, and the rook attacks e2. Only the knight on e2 is completely undefended.
+
+Guided Practice: Black to move. Identify the undefended piece and capture it safely. [%csl Ge2,Gb4,Gb5,Ge8,Gd2,Gd3][%cal We8e2,Wb4d2,Wb5d3] }
 1... Rxe2
-{ Black captures the unprotected knight on e2 for free. [%csl Ge2][%cal We8e2] }
+{ Black captures the unprotected knight on e2 for free.
+
+Position following the capture on e2. Black has won a knight and enjoys a decisive material plus.
+
+Black wins the knight for free. Award 3 points. [%csl Ge2][%cal We8e2] }
 ( 1... Bxd2 { The bishop is defended. } 2. Qxd2 { White recaptures. } ) ( 1...
 Qxd3 { The pawn is defended. } 2. Qxd3 { White recaptures. } ) 0-1
-
-
-
-[Event "Capturing Free Pieces - Position after Capture"]
-[Site "Charlotte, NC"]
-[Date "2021.??.??"]
-[Round "1.02"]
-[White "White"]
-[Black "Black"]
-[Result "0-1"]
-[SetUp "1"]
-[FEN "r5k1/ppp2pp1/5n2/1q6/1b6/3P4/PPQBrPPP/R4RK1 w - - 0 2"]
-[Annotator "Chess Analysis"]
-[Section "Theory"]
-[Topic "Material Advantage"]
-
-{ Position following the capture on e2. Black has won a knight and enjoys a decisive material plus. [%csl Ge2][%cal We8e2] }
-0-1
-
-
-
-[Event "Capturing Free Pieces - Guided Practice"]
-[Site "Charlotte, NC"]
-[Date "2021.??.??"]
-[Round "1.03"]
-[White "White"]
-[Black "Black"]
-[Result "0-1"]
-[SetUp "1"]
-[FEN "r3r1k1/ppp2pp1/5n2/1q6/1b6/3P4/PPQBNPPP/R4RK1 b - - 0 1"]
-[Annotator "Chess Analysis"]
-[Section "Theory"]
-[Topic "Guided Practice"]
-
-{ Guided Practice: Black to move. Identify the undefended piece and capture it safely. [%csl Ge2,Gd2,Gd3][%cal We8e2] }
-1... Rxe2
-{ Black wins the knight for free. Award 3 points. [%csl Ge2][%cal We8e2] } 0-1
 
 
 

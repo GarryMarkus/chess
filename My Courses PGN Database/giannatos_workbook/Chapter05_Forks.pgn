@@ -11,28 +11,15 @@
 [Section "Theory"]
 [Topic "Knight Forks"]
 
-{ A fork occurs when one piece attacks two or more enemy pieces simultaneously. White knight can fork king and queen. [%csl Gc8,Ge8,Gd6][%cal Wf5d6] }
+{ A fork occurs when one piece attacks two or more enemy pieces simultaneously. White knight can fork king and queen.
+
+Guided Practice: White to move. Locate the square where the knight forks the king and queen. [%csl Gc8,Ge8,Gd6][%cal Wf5d6] }
 1. Nd6+
-{ The knight forks the king on c8 and the queen on e8. [%csl Gd6,Gc8,Ge8][%cal Wd6c8,Wd6e8] }
-1-0
+{ The knight forks the king on c8 and the queen on e8.
 
-
-
-[Event "Forks - Knight Fork Result"]
-[Site "Charlotte, NC"]
-[Date "2021.??.??"]
-[Round "5.02"]
-[White "Black"]
-[Black "White"]
-[Result "0-1"]
-[SetUp "1"]
-[FEN "2k1q3/8/3N4/8/8/5K2/6Q1/8 b - - 1 1"]
-[Annotator "Chess Analysis"]
-[Section "Theory"]
-[Topic "Knight Forks"]
-
-{ Position after the knight fork. Black must move the king, allowing White to capture the queen. [%csl Gd6,Gc8,Ge8] }
-1... Kd7 { King steps out of check, conceding the queen on e8. } 0-1
+Position after the knight fork. Black must move the king, allowing White to capture the queen. [%csl Gd6,Gc8,Ge8][%cal Wd6c8,Wd6e8] }
+1... Kd7 { King steps out of check, conceding the queen on e8. } 2. Nxe8
+{ White wins decisive material with the fork. Award 1 point. } 1-0
 
 
 
@@ -49,29 +36,15 @@
 [Section "Theory"]
 [Topic "Rook Forks"]
 
-{ The enemy king and knight are on the same rank. White uses the rook to deliver a fork. [%csl Gd8,Gh8,Gg8][%cal Wg3g8] }
+{ The enemy king and knight are on the same rank. White uses the rook to deliver a fork.
+
+Guided Practice: White to move. Use the rook to deliver check and fork the corner knight. [%csl Gd8,Gh8,Gg8][%cal Wg3g8] }
 1. Rg8+
-{ The rook checks the king on d8 while attacking the knight on h8. [%csl Gg8,Gd8,Gh8][%cal Wg8d8,Wg8h8] }
-1-0
+{ The rook checks the king on d8 while attacking the knight on h8.
 
-
-
-[Event "Forks - Rook Fork Result"]
-[Site "Charlotte, NC"]
-[Date "2021.??.??"]
-[Round "5.04"]
-[White "Black"]
-[Black "White"]
-[Result "0-1"]
-[SetUp "1"]
-[FEN "3k2Rn/8/8/8/8/8/8/4K3 b - - 1 1"]
-[Annotator "Chess Analysis"]
-[Section "Theory"]
-[Topic "Rook Forks"]
-
-{ Position following the rook fork. Black must step out of check, leaving the knight to be captured. [%csl Gg8,Gd8,Gh8] }
-1... Ke7 { King moves away, allowing the rook to capture the knight on h8. }
-0-1
+Position following the rook fork. Black must step out of check, leaving the knight to be captured. [%csl Gg8,Gd8,Gh8][%cal Wg8d8,Wg8h8] }
+1... Ke7 { King moves away, allowing the rook to capture the knight on h8. } 2.
+Rxh8 { White wins decisive material with the fork. Award 1 point. } 1-0
 
 
 
@@ -88,30 +61,16 @@
 [Section "Theory"]
 [Topic "Queen Forks"]
 
-{ The black rook on a7 is unprotected. Queens are exceptionally effective at forking along diagonals. [%csl Ga7,Gg7,Gd4][%cal Wd1d4] }
+{ The black rook on a7 is unprotected. Queens are exceptionally effective at forking along diagonals.
+
+Guided Practice: White to move. Exploit the undefended rook on a7 with a diagonal queen fork. [%csl Ga7,Gg7,Gd4][%cal Wd1d4] }
 1. Qd4+
-{ The queen checks the king on g7 and attacks the undefended rook on a7. [%csl Gd4,Gg7,Ga7][%cal Wd4g7,Wd4a7] }
-1-0
+{ The queen checks the king on g7 and attacks the undefended rook on a7.
 
-
-
-[Event "Forks - Queen Fork Result"]
-[Site "Charlotte, NC"]
-[Date "2021.??.??"]
-[Round "5.06"]
-[White "Black"]
-[Black "White"]
-[Result "0-1"]
-[SetUp "1"]
-[FEN "8/r5k1/8/8/3Q4/8/8/6K1 b - - 1 1"]
-[Annotator "Chess Analysis"]
-[Section "Theory"]
-[Topic "Queen Forks"]
-
-{ Position following the queen fork. Black must address the check on g7. [%csl Gd4,Ga7,Gg7] }
+Position following the queen fork. Black must address the check on g7. [%csl Gd4,Gg7,Ga7][%cal Wd4g7,Wd4a7] }
 1... Kh7
-{ King steps to safety, leaving the unprotected rook on a7 to be captured. }
-0-1
+{ King steps to safety, leaving the unprotected rook on a7 to be captured. } 2.
+Qxa7+ { White wins decisive material with the fork. Award 1 point. } 1-0
 
 
 
@@ -128,28 +87,15 @@
 [Section "Theory"]
 [Topic "Bishop Forks"]
 
-{ Rooks are vulnerable to diagonal attacks. White bishop forks the king and rook. [%csl Gb8,Gh2,Ge5][%cal Wb2e5] }
+{ Rooks are vulnerable to diagonal attacks. White bishop forks the king and rook.
+
+Guided Practice: White to move. Attack the king and undefended rook with a bishop fork. [%csl Gb8,Gh2,Ge5][%cal Wb2e5] }
 1. Be5+
-{ The bishop checks the king on b8 and attacks the rook on h2 along the long diagonal. [%csl Ge5,Gb8,Gh2][%cal We5b8,We5h2] }
-1-0
+{ The bishop checks the king on b8 and attacks the rook on h2 along the long diagonal.
 
-
-
-[Event "Forks - Bishop Fork Result"]
-[Site "Charlotte, NC"]
-[Date "2021.??.??"]
-[Round "5.08"]
-[White "Black"]
-[Black "White"]
-[Result "0-1"]
-[SetUp "1"]
-[FEN "1k2N3/8/8/4B3/8/8/7r/2K5 b - - 1 1"]
-[Annotator "Chess Analysis"]
-[Section "Theory"]
-[Topic "Bishop Forks"]
-
-{ Position following the bishop fork. Black king must escape check, leaving the rook on h2. [%csl Ge5,Gb8,Gh2] }
-1... Kc8 { King escapes check, allowing the bishop to capture the rook. } 0-1
+Position following the bishop fork. Black king must escape check, leaving the rook on h2. [%csl Ge5,Gb8,Gh2][%cal We5b8,We5h2] }
+1... Kc8 { King escapes check, allowing the bishop to capture the rook. } 2.
+Bxh2 { White wins decisive material with the fork. Award 1 point. } 1-0
 
 
 
@@ -166,29 +112,15 @@
 [Section "Theory"]
 [Topic "King Forks"]
 
-{ Kings can also fork adjacent enemy pieces. White king forks the bishop and knight. [%csl Gf3,Gf2,Gg3][%cal Wh4g3] }
+{ Kings can also fork adjacent enemy pieces. White king forks the bishop and knight.
+
+Guided Practice: White to move. Advance the king to attack both adjacent black pieces. [%csl Gf3,Gf2,Gg3][%cal Wh4g3] }
 1. Kg3
-{ The king attacks both minor pieces simultaneously. One of them must fall. [%csl Gg3,Gf3,Gf2][%cal Wg3f3,Wg3f2] }
-1-0
+{ The king attacks both minor pieces simultaneously. One of them must fall.
 
-
-
-[Event "Forks - King Forks Result"]
-[Site "Charlotte, NC"]
-[Date "2021.??.??"]
-[Round "5.10"]
-[White "Black"]
-[Black "White"]
-[Result "0-1"]
-[SetUp "1"]
-[FEN "1k6/8/8/8/8/5bK1/5n2/RB6 b - - 1 1"]
-[Annotator "Chess Analysis"]
-[Section "Theory"]
-[Topic "King Forks"]
-
-{ Position following the king fork. Black cannot save both minor pieces. [%csl Gg3,Gf3,Gf2] }
+Position following the king fork. Black cannot save both minor pieces. [%csl Gg3,Gf3,Gf2][%cal Wg3f3,Wg3f2] }
 1... Bc6 { Black retreats one piece, leaving the second piece to be captured. }
-0-1
+2. Kxf2 { White wins decisive material with the fork. Award 1 point. } 1-0
 
 
 
@@ -205,143 +137,15 @@
 [Section "Theory"]
 [Topic "Pawn Forks"]
 
-{ Pawns fork pieces that are diagonally separated. White advances the g-pawn. [%csl Gf5,Gh5,Gg4][%cal Wg2g4] }
+{ Pawns fork pieces that are diagonally separated. White advances the g-pawn.
+
+Guided Practice: White to move. Advance the pawn to fork the diagonally aligned knights. [%csl Gf5,Gh5,Gg4][%cal Wg2g4] }
 1. g4
-{ The pawn thrust forks both knights simultaneously, winning a piece. [%csl Gg4,Gf5,Gh5][%cal Wg4f5,Wg4h5] }
-1-0
+{ The pawn thrust forks both knights simultaneously, winning a piece.
 
-
-
-[Event "Forks - Pawn Fork Result"]
-[Site "Charlotte, NC"]
-[Date "2021.??.??"]
-[Round "5.12"]
-[White "Black"]
-[Black "White"]
-[Result "0-1"]
-[SetUp "1"]
-[FEN "8/1k6/1p6/5n1n/6P1/7P/8/R5K1 b - - 1 1"]
-[Annotator "Chess Analysis"]
-[Section "Theory"]
-[Topic "Pawn Forks"]
-
-{ Position following the pawn fork. Black cannot preserve both knights. [%csl Gg4,Gf5,Gh5] }
+Position following the pawn fork. Black cannot preserve both knights. [%csl Gg4,Gf5,Gh5][%cal Wg4f5,Wg4h5] }
 1... Nfg7 { One knight retreats, allowing White to capture the second knight. }
-0-1
-
-
-
-[Event "Forks - Guided 1 (Knight)"]
-[Site "Charlotte, NC"]
-[Date "2021.??.??"]
-[Round "5.13"]
-[White "White"]
-[Black "Black"]
-[Result "1-0"]
-[SetUp "1"]
-[FEN "2k1q3/8/8/5N2/8/5K2/6Q1/8 w - - 0 1"]
-[Annotator "Chess Analysis"]
-[Section "Theory"]
-[Topic "Knight Forks"]
-
-{ Guided Practice: White to move. Locate the square where the knight forks the king and queen. }
-1. Nd6+ Kd7 2. Nxe8
-{ White wins decisive material with the fork. Award 1 point. } 1-0
-
-
-
-[Event "Forks - Guided 2 (Rook)"]
-[Site "Charlotte, NC"]
-[Date "2021.??.??"]
-[Round "5.14"]
-[White "White"]
-[Black "Black"]
-[Result "1-0"]
-[SetUp "1"]
-[FEN "3k3n/8/8/8/8/6R1/8/4K3 w - - 0 1"]
-[Annotator "Chess Analysis"]
-[Section "Theory"]
-[Topic "Rook Forks"]
-
-{ Guided Practice: White to move. Use the rook to deliver check and fork the corner knight. }
-1. Rg8+ Ke7 2. Rxh8
-{ White wins decisive material with the fork. Award 1 point. } 1-0
-
-
-
-[Event "Forks - Guided 3 (Queen)"]
-[Site "Charlotte, NC"]
-[Date "2021.??.??"]
-[Round "5.15"]
-[White "White"]
-[Black "Black"]
-[Result "1-0"]
-[SetUp "1"]
-[FEN "8/r5k1/8/8/8/8/8/3Q2K1 w - - 0 1"]
-[Annotator "Chess Analysis"]
-[Section "Theory"]
-[Topic "Queen Forks"]
-
-{ Guided Practice: White to move. Exploit the undefended rook on a7 with a diagonal queen fork. }
-1. Qd4+ Kh7 2. Qxa7+
-{ White wins decisive material with the fork. Award 1 point. } 1-0
-
-
-
-[Event "Forks - Guided 4 (Bishop)"]
-[Site "Charlotte, NC"]
-[Date "2021.??.??"]
-[Round "5.16"]
-[White "White"]
-[Black "Black"]
-[Result "1-0"]
-[SetUp "1"]
-[FEN "1k2N3/8/8/8/8/8/1B5r/2K5 w - - 0 1"]
-[Annotator "Chess Analysis"]
-[Section "Theory"]
-[Topic "Bishop Forks"]
-
-{ Guided Practice: White to move. Attack the king and undefended rook with a bishop fork. }
-1. Be5+ Kc8 2. Bxh2
-{ White wins decisive material with the fork. Award 1 point. } 1-0
-
-
-
-[Event "Forks - Guided 5 (King)"]
-[Site "Charlotte, NC"]
-[Date "2021.??.??"]
-[Round "5.17"]
-[White "White"]
-[Black "Black"]
-[Result "1-0"]
-[SetUp "1"]
-[FEN "1k6/8/8/8/7K/5b2/5n2/RB6 w - - 0 1"]
-[Annotator "Chess Analysis"]
-[Section "Theory"]
-[Topic "King Forks"]
-
-{ Guided Practice: White to move. Advance the king to attack both adjacent black pieces. }
-1. Kg3 Bc6 2. Kxf2
-{ White wins decisive material with the fork. Award 1 point. } 1-0
-
-
-
-[Event "Forks - Guided 6 (Pawn)"]
-[Site "Charlotte, NC"]
-[Date "2021.??.??"]
-[Round "5.18"]
-[White "White"]
-[Black "Black"]
-[Result "1-0"]
-[SetUp "1"]
-[FEN "8/1k6/1p6/5n1n/8/7P/6P1/R5K1 w - - 0 1"]
-[Annotator "Chess Analysis"]
-[Section "Theory"]
-[Topic "Pawn Forks"]
-
-{ Guided Practice: White to move. Advance the pawn to fork the diagonally aligned knights. }
-1. g4 Nfg7 2. gxh5
-{ White wins decisive material with the fork. Award 1 point. } 1-0
+2. gxh5 { White wins decisive material with the fork. Award 1 point. } 1-0
 
 
 

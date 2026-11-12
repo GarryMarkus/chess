@@ -11,53 +11,23 @@
 [Section "Theory"]
 [Topic "Skewer Fundamentals"]
 
-{ A skewer occurs when a linear piece (queen, rook, or bishop) attacks a valuable enemy piece, and moving that front piece away exposes a less valuable piece behind it along the same rank, file, or diagonal. Often described as a reverse pin, a skewer forces the higher-valued target first attacked to retreat. Here Black's king and rook stand aligned along the eighth rank. [%csl Gh8,Rd8,Ya8][%cal Gh2h8] }
+{ A skewer occurs when a linear piece (queen, rook, or bishop) attacks a valuable enemy piece, and moving that front piece away exposes a less valuable piece behind it along the same rank, file, or diagonal. Often described as a reverse pin, a skewer forces the higher-valued target first attacked to retreat. Here Black's king and rook stand aligned along the eighth rank.
+
+Guided Practice: White to move. Scan for enemy pieces aligned along a rank, file, or diagonal, and play the skewer showing the full tactical sequence. [%csl Gh8,Rd8,Ya8][%cal Gh2h8] }
 1. Rh8+
-{ Delivering check on h8 skewers the black king on d8 and the rook on a8 along the back rank. The king must escape check, leaving the rook behind it undefended. [%csl Gh8,Rd8,Ya8][%cal Rh8d8,Rd8a8] }
-1-0
+{ Delivering check on h8 skewers the black king on d8 and the rook on a8 along the back rank. The king must escape check, leaving the rook behind it undefended.
 
+Position after White checks on h8. The king, as the highest-valued piece, is forced to evade check, exposing the black rook on a8 to capture.
 
-
-[Event "Skewer - Skewer Execution"]
-[Site "Charlotte, NC"]
-[Date "2021.??.??"]
-[Round "7.02"]
-[White "White"]
-[Black "Black"]
-[Result "1-0"]
-[SetUp "1"]
-[FEN "r2k3R/8/8/8/8/8/2K5/8 b - - 1 1"]
-[Annotator "Chess Analysis"]
-[Section "Theory"]
-[Topic "Skewer Fundamentals"]
-
-{ Position after White checks on h8. The king, as the highest-valued piece, is forced to evade check, exposing the black rook on a8 to capture. [%csl Gh8,Rd8,Ya8][%cal Rh8d8,Rd8a8] }
+Checking along the eighth rank skewers the black king in front of the rook. [%csl Gh8,Rd8,Ya8][%cal Rh8d8,Rd8a8] }
 1... Kc7
-{ The black king steps out of check, unavoidably leaving the corner rook exposed. }
+{ The black king steps out of check, unavoidably leaving the corner rook exposed.
+
+The king has no choice but to step off the eighth rank. }
 2. Rxa8
-{ White captures the rook on a8 cleanly and converts the extra rook easily. }
-1-0
+{ White captures the rook on a8 cleanly and converts the extra rook easily.
 
-
-
-[Event "Skewer - Guided Practice Example"]
-[Site "Charlotte, NC"]
-[Date "2021.??.??"]
-[Round "7.11"]
-[White "White"]
-[Black "Black"]
-[Result "1-0"]
-[SetUp "1"]
-[FEN "r2k4/8/8/8/8/8/2K4R/8 w - - 0 1"]
-[Annotator "Chess Analysis"]
-[Section "Theory"]
-[Topic "Skewer Fundamentals"]
-
-{ Guided Practice: White to move. Scan for enemy pieces aligned along a rank, file, or diagonal, and play the skewer showing the full tactical sequence. [%cal Gh2h8] }
-1. Rh8+
-{ Checking along the eighth rank skewers the black king in front of the rook. [%csl Gh8,Rd8,Ya8][%cal Rh8d8,Rd8a8] }
-1... Kc7 { The king has no choice but to step off the eighth rank. } 2. Rxa8
-{ White captures the exposed rook, finishing the skewer tactic with a winning endgame. Award 1 point. }
+White captures the exposed rook, finishing the skewer tactic with a winning endgame. Award 1 point. }
 1-0
 
 
