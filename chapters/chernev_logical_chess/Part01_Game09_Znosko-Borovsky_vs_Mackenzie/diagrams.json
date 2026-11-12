@@ -1,0 +1,280 @@
+{
+  "ch09_d001": {
+    "fen": "r1bqkbnr/pppp1ppp/2n5/1B2p3/4P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 3 3",
+    "to_move": "Black",
+    "title": "Game 9: Znosko-Borovsky – Mackenzie (after 3.Bb5)",
+    "source": "Part 01 (The Kingside Attack), Game 09 (Weston-super-Mare 1924)",
+    "lines": [
+      [
+        "a6",
+        "Ba4",
+        "Nf6",
+        "O-O"
+      ],
+      [
+        "a6",
+        "Bxc6",
+        "dxc6",
+        "Nxe5",
+        "Qd4"
+      ],
+      [
+        "a6",
+        "Bc4"
+      ]
+    ]
+  },
+  "ch09_d002": {
+    "fen": "r1bqkb1r/1ppp1ppp/p1n2n2/4p3/B3P3/5N2/PPPP1PPP/RNBQ1RK1 b kq - 3 5",
+    "to_move": "Black",
+    "title": "Game 9: Znosko-Borovsky – Mackenzie (after 5.O-O)",
+    "source": "Part 01 (The Kingside Attack), Game 09 (Weston-super-Mare 1924)",
+    "lines": [
+      [
+        "Be7",
+        "Re1",
+        "b5",
+        "Bb3",
+        "d6"
+      ],
+      [
+        "Nxe4"
+      ]
+    ]
+  },
+  "ch09_d003": {
+    "fen": "r1bqk2r/2p1bppp/p1np1n2/1p2p3/4P3/1B3N2/PPPP1PPP/RNBQR1K1 w kq - 0 8",
+    "to_move": "White",
+    "title": "Game 9: Znosko-Borovsky – Mackenzie (after 7...d6)",
+    "source": "Part 01 (The Kingside Attack), Game 09 (Weston-super-Mare 1924)",
+    "lines": [
+      [
+        "c3",
+        "Na5",
+        "Bc2",
+        "c5"
+      ]
+    ]
+  },
+  "ch09_d004": {
+    "fen": "r1bqk2r/4bppp/p2p1n2/npp1p3/4P3/2P2N2/PPBP1PPP/RNBQR1K1 w kq - 0 10",
+    "to_move": "White",
+    "title": "Game 9: Znosko-Borovsky – Mackenzie (after 9...c5)",
+    "source": "Part 01 (The Kingside Attack), Game 09 (Weston-super-Mare 1924)",
+    "lines": [
+      [
+        "d4",
+        "Qc7",
+        "h3"
+      ],
+      [
+        "d4",
+        "exd4",
+        "cxd4",
+        "cxd4",
+        "Nxd4"
+      ]
+    ]
+  },
+  "ch09_d005": {
+    "fen": "r1b1k2r/2q1bppp/p2p1n2/npp1p3/3PP3/2P2N1P/PPB2PP1/RNBQR1K1 b kq - 0 11",
+    "to_move": "Black",
+    "title": "Game 9: Znosko-Borovsky – Mackenzie (after 11.h3)",
+    "source": "Part 01 (The Kingside Attack), Game 09 (Weston-super-Mare 1924)",
+    "lines": [
+      [
+        "Nc6",
+        "Be3",
+        "O-O"
+      ],
+      [
+        "Nc6",
+        "d5"
+      ]
+    ]
+  },
+  "ch09_d006": {
+    "fen": "r1b2rk1/2q1bppp/p1np1n2/1pp1p3/3PP3/2P1BN1P/PPB2PP1/RN1QR1K1 w - - 3 13",
+    "to_move": "White",
+    "title": "Game 9: Znosko-Borovsky – Mackenzie (after 12...O-O)",
+    "source": "Part 01 (The Kingside Attack), Game 09 (Weston-super-Mare 1924)",
+    "lines": [
+      [
+        "Nbd2",
+        "Bd7",
+        "Rc1",
+        "Ne8"
+      ]
+    ]
+  },
+  "ch09_d007": {
+    "fen": "r3nrk1/2qbbppp/p1np4/1pp1p3/3PP3/2P1BN1P/PPBN1PP1/2RQR1K1 w - - 7 15",
+    "to_move": "White",
+    "title": "Game 9: Znosko-Borovsky – Mackenzie (after 14...Ne8)",
+    "source": "Part 01 (The Kingside Attack), Game 09 (Weston-super-Mare 1924)",
+    "lines": [
+      [
+        "Nf1",
+        "g6",
+        "Bh6",
+        "Ng7",
+        "Ne3"
+      ]
+    ]
+  },
+  "ch09_d008": {
+    "fen": "r4rk1/2qbbpnp/p1np2pB/1pp1p3/3PP3/2P1NN1P/PPB2PP1/2RQR1K1 b - - 3 17",
+    "to_move": "Black",
+    "title": "Game 9: Znosko-Borovsky – Mackenzie (after 17.Ne3)",
+    "source": "Part 01 (The Kingside Attack), Game 09 (Weston-super-Mare 1924)",
+    "lines": [
+      [
+        "Rae8",
+        "Nd5",
+        "Qb7",
+        "Nxe7+",
+        "Rxe7",
+        "dxc5",
+        "dxc5",
+        "Qd6",
+        "c4",
+        "Qf6"
+      ],
+      [
+        "Be6",
+        "d5"
+      ],
+      [
+        "f5"
+      ],
+      [
+        "Rae8",
+        "Nd5",
+        "Qb7",
+        "Nxe7+",
+        "Nxe7",
+        "dxe5",
+        "dxe5",
+        "Nxe5"
+      ]
+    ]
+  },
+  "ch09_d009": {
+    "fen": "5rk1/1q1brpnp/p1n2QpB/1p2p3/2p1P3/2P2N1P/PPB2PP1/2R1R1K1 b - - 1 22",
+    "to_move": "Black",
+    "title": "Game 9: Znosko-Borovsky – Mackenzie (after 22.Qf6)",
+    "source": "Part 01 (The Kingside Attack), Game 09 (Weston-super-Mare 1924)",
+    "lines": [
+      [
+        "Nh5",
+        "Qh4",
+        "Ng7",
+        "Be3"
+      ],
+      [
+        "Nh5",
+        "Qg5",
+        "f6"
+      ],
+      [
+        "Nh5",
+        "Qh4",
+        "Ng7",
+        "Qf6",
+        "Nh5"
+      ]
+    ]
+  },
+  "ch09_d010": {
+    "fen": "5rk1/1q1brpnp/p1n3p1/1p2p3/2p1P2Q/2P1BN1P/PPB2PP1/2R1R1K1 b - - 5 24",
+    "to_move": "Black",
+    "title": "Game 9: Znosko-Borovsky – Mackenzie (after 24.Be3)",
+    "source": "Part 01 (The Kingside Attack), Game 09 (Weston-super-Mare 1924)",
+    "lines": [
+      [
+        "Ne6",
+        "Qf6",
+        "Qc7",
+        "Bh6",
+        "Rc8",
+        "Rcd1"
+      ],
+      [
+        "Ne6",
+        "Qf6",
+        "Ng7",
+        "Bc5",
+        "Re6",
+        "Qh4",
+        "Rfe8",
+        "Ng5"
+      ],
+      [
+        "Ne6",
+        "Qf6",
+        "Ng7",
+        "Bc5",
+        "Nh5",
+        "Qh4"
+      ],
+      [
+        "Ne6",
+        "Qf6",
+        "Qc7",
+        "Bh6",
+        "Ng7",
+        "Qxg7#"
+      ]
+    ]
+  },
+  "ch09_d011": {
+    "fen": "2r3k1/2qbrp1p/p1n1nQpB/1p2p3/2p1P3/2P2N1P/PPB2PP1/3RR1K1 b - - 11 27",
+    "to_move": "Black",
+    "title": "Game 9: Znosko-Borovsky – Mackenzie (after 27.Rcd1)",
+    "source": "Part 01 (The Kingside Attack), Game 09 (Weston-super-Mare 1924)",
+    "lines": [
+      [
+        "Ree8",
+        "Nh2",
+        "Qd8",
+        "Ng4",
+        "Qe7",
+        "Qxe7"
+      ],
+      [
+        "Ree8",
+        "Nh2",
+        "Qd8",
+        "Ng4",
+        "Qxf6",
+        "Nxf6+",
+        "Kh8",
+        "Rxd7"
+      ],
+      [
+        "Ree8",
+        "Nh2",
+        "Qd8",
+        "Ng4",
+        "Re7",
+        "Be3",
+        "Re8",
+        "Nh6+",
+        "Kf8",
+        "Qxf7#"
+      ],
+      [
+        "Ree8",
+        "Nh2",
+        "Qd8",
+        "Ng4",
+        "Qe7",
+        "Qxe7",
+        "Rxe7",
+        "Nf6+",
+        "Kh8",
+        "Rxd7"
+      ]
+    ]
+  }
+}
