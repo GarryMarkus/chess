@@ -10,6 +10,7 @@ import chess
 import chess.pgn
 
 from builders.base import BaseBuilder
+from pgn_utils import consolidate_intra_module_games
 
 
 class RepertoireBuilder(BaseBuilder):
@@ -56,11 +57,28 @@ class RepertoireBuilder(BaseBuilder):
                 g.headers["Section"] = "Model Games"
                 model_games.append(g)
 
+        repertoire_tree, rep_logs = consolidate_intra_module_games(repertoire_tree, dedup_siblings=True, respect_sections=True)
+        model_games, mg_logs = consolidate_intra_module_games(model_games, dedup_siblings=True, respect_sections=True)
+        exercises, ex_logs = consolidate_intra_module_games(exercises, dedup_siblings=True, respect_sections=True)
+        for line in rep_logs + mg_logs + ex_logs:
+            print(f"  [RepertoireBuilder AST Guard] {line}")
+
         return {
             "Repertoire_Tree": repertoire_tree,
             "Model_Games": model_games,
             "Exercises": exercises,
         }
+
+    @staticmethod
+    def consolidate_repertoire_games(games: List[chess.pgn.Game]) -> List[chess.pgn.Game]:
+        """
+        Consolidate duplicate opening move orders, transpositions, and split trees
+        within an opening repertoire module into unified AST variation trees.
+        """
+        merged, logs = consolidate_intra_module_games(games, dedup_siblings=True, respect_sections=True)
+        for line in logs:
+            print(f"  [RepertoireBuilder AST Guard] {line}")
+        return merged
 
     def get_tabiya_diagrams(self) -> Dict[str, Any]:
         """

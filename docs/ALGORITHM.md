@@ -167,9 +167,11 @@ Every module PGN file must strictly satisfy the following 7 core standards. A co
 - The `[Event]` tag must never mention the book title or `"Chapter XX:"`. Use the clean topic name (e.g. `[Event "Mating Motifs - Example 01"]`).
 - Files must be strictly encoded in clean UTF-8 (zero replacement characters `\ufffd` or mangled evaluation symbols).
 
-### Standard G: One PGN per Module (File Integrity)
+### Standard G: One PGN per Module (File Integrity & Single-Tree Intra-Module Consolidation)
 - Each module has its matching PGN following the same naming pattern (matching module number and topic).
-- Existing PGN files are edited in place. Never create duplicate, split, merged, or renamed PGN files. Existing correct content is preserved and enriched.
+- Existing PGN files are edited in place. Never create duplicate, split, merged, or renamed PGN files across separate modules. Existing correct content is preserved and enriched.
+- **Strict Cross-Module Isolation**: Never merge entries across different chapters or different sub-modules (e.g., `Theory` vs `Book_Exercises`, `Repertoire_Tree` vs `Model_Games`, or `Chapter01` vs `Chapter02`).
+- **Mandatory Single-Tree Intra-Module Consolidation**: Within the SAME chapter or sub-module file, the identical starting position, split continuations (e.g., concept + post-move result + guided practice, or fragmented master games), duplicate sibling variations, and transposed move orders sharing the same pedagogical unit MUST be consolidated into ONE unified `chess.pgn.Game` AST variation tree using `node.add_variation()`, preserving the canonical mainline and combining instructional comments, NAGs, and `[%csl]`/`[%cal]` arrows without duplication. Automated enforcement runs inside `tools/pgn_utils.py` (`consolidate_intra_module_games`), `BaseBuilder`, `WorkbookBuilder`, and `RepertoireBuilder`, and is audited via `python tools/audit_pgn_duplicates.py`.
 
 ---
 
@@ -255,7 +257,7 @@ Before marking any module complete, verify every item:
 - [ ] **5. Visual Markup**: Arrows (`[%cal ...]`) and highlights (`[%csl ...]`) follow the Green/Red/Yellow/Blue color convention with 1–4 annotations per position.
 - [ ] **6. Clean Text & Voice**: Zero book titles, author names, chapter/page/diagram numbers, or first-person pronouns. Author player tags replaced with "White" or "Black".
 - [ ] **7. Technical PGN Quality**: Standard SAN, valid python-chess parse, legal moves, proper variation nesting, no `}` inside comments, clean UTF-8.
-- [ ] **8. File Integrity**: One PGN per module with matching topic name, edited in place without duplicate, split, or renamed files.
+- [ ] **8. File Integrity & Intra-Module AST Consolidation**: One PGN per module with matching topic name, edited in place without duplicate or cross-module merged files; zero split positions or intra-module transpositions (`python tools/audit_pgn_duplicates.py` reports 0 mergeable discrepancies).
 - [ ] **9. Automated Validation**: `python docs/validate_pgn.py <file>` exits with code 0 (zero issues).
 - [ ] **10. Audit Documentation**: Module audit details recorded with game counts, Move 1 resolutions, and diagram-only positions.
 
@@ -364,6 +366,7 @@ The session ends by stating:
 ---
 
 ### Change Log
+- 2026-11-13: Codified Single-Tree Intra-Module Consolidation in Standard G, added AST deduplication guards in `tools/pgn_utils.py` and builders, and added `tools/audit_pgn_duplicates.py`
 - 2026-11-10: Simplified hierarchical sortable naming for `chernev_logical_chess` to `PartXX_00_Intro_<Topic>` and `PartXX_GameYY_<Matchup>`, eliminating redundant `Chapter` tokens
 - 2026-11-10: Codified hierarchical sortable module naming standard (section intro essays sorting before numbered games, `templates/section_intro_booklet.tex`, and `--part` CLI flag)
 - 2026-11-07: Hardened zero-tolerance standard against first-person voice ('I', 'my', 'we', 'our') across all prose, templates, and PGN AST commentary

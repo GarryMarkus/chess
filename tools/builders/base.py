@@ -21,6 +21,7 @@ sys.path.insert(0, os.path.join(REPO_ROOT, "docs"))
 
 from validate_pgn import validate_single_pgn
 from check_layout import check_layout
+from pgn_utils import consolidate_intra_module_games
 from builders.schema import load_and_standardize_diagrams, DiagramEntry
 
 
@@ -235,19 +236,43 @@ class BaseBuilder:
         """
         raise NotImplementedError("Subclasses must implement partition_games")
 
+    def consolidate_games(
+        self,
+        games: List[chess.pgn.Game],
+        respect_sections: bool = True,
+        label: str = "module",
+    ) -> List[chess.pgn.Game]:
+        """
+        Single-Tree Intra-Module Consolidation Guard:
+        Merges identical starting positions, continuation fragments, and intra-module
+        transpositions within the same section/module into unified AST trees.
+        """
+        merged, logs = consolidate_intra_module_games(
+            games,
+            dedup_siblings=True,
+            respect_sections=respect_sections,
+        )
+        if logs:
+            print(f"[AST CONSOLIDATION] ({label}): {len(games)} -> {len(merged)} game(s)")
+            for line in logs:
+                print(f"  * {line}")
+        return merged
+
     def sync_pgn_artifacts(self, games: List[chess.pgn.Game], partitioned: Dict[str, List[chess.pgn.Game]]) -> List[str]:
         """
         Centralized output synchronization:
-        1. Syncs master PGN to My Courses PGN Database/<course_id>/
-        2. Writes modular sub-PGNs to My Courses PGN Database/<course_id>/modules/
+        1. Consolidates & syncs master PGN to My Courses PGN Database/<course_id>/
+        2. Consolidates & writes modular sub-PGNs to My Courses PGN Database/<course_id>/modules/
         Note: chapters/ never contains PGN files.
         Returns list of all written file paths.
         """
         written_files = []
 
+        consolidated_master = self.consolidate_games(games, respect_sections=True, label=os.path.basename(self.db_chapter_pgn))
+
         # 1. Database master PGN
         try:
-            self.export_games(games, self.db_chapter_pgn)
+            self.export_games(consolidated_master, self.db_chapter_pgn)
         except PermissionError:
             print(f"[INFO] {os.path.basename(self.db_chapter_pgn)} is currently open in an external viewer (e.g. ChessBase). Existing master file retained.")
         written_files.append(self.db_chapter_pgn)
@@ -259,8 +284,9 @@ class BaseBuilder:
                 continue
             filename = f"{self.module_prefix}_{module_name}.pgn"
             mod_path = os.path.join(self.db_modules_dir, filename)
+            consolidated_mod = self.consolidate_games(mod_games, respect_sections=True, label=filename)
             try:
-                self.export_games(mod_games, mod_path)
+                self.export_games(consolidated_mod, mod_path)
             except PermissionError:
                 print(f"[INFO] {filename} is currently open in an external viewer (e.g. ChessBase). Existing file retained.")
             written_files.append(mod_path)
@@ -396,6 +422,7 @@ class BaseBuilder:
 
         games = self.load_games_from_pgn()
         print(f"Loaded {len(games)} games from source PGN.")
+        games = self.consolidate_games(games, respect_sections=True, label=self.chapter_dir_name)
 
         # Source Fidelity Quality Gate: Zero extraneous moves or speculative branches
         if hasattr(self, "verify_source_fidelity"):

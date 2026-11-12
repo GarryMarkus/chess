@@ -14,6 +14,7 @@ import chess
 import chess.pgn
 
 from builders.base import BaseBuilder
+from pgn_utils import consolidate_intra_module_games
 
 
 class WorkbookBuilder(BaseBuilder):
@@ -81,6 +82,11 @@ class WorkbookBuilder(BaseBuilder):
             else:
                 g.headers["Section"] = "Theory"
                 theory_games.append(g)
+
+        theory_games, theory_logs = consolidate_intra_module_games(theory_games, dedup_siblings=True, respect_sections=True)
+        book_exercises, ex_logs = consolidate_intra_module_games(book_exercises, dedup_siblings=True, respect_sections=True)
+        for line in theory_logs + ex_logs:
+            print(f"  [WorkbookBuilder AST Guard] {line}")
 
         return {
             "Theory": theory_games,
