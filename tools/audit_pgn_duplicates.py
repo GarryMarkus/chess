@@ -96,6 +96,7 @@ def audit_single_pgn_file(
     pgn_path: pathlib.Path,
     repo_root: pathlib.Path,
     min_shared_ply: int = 4,
+    include_incidental: bool = False,
 ) -> Dict[str, Any]:
     """
     Audit a single PGN file for intra-file duplicates and transpositions.
@@ -110,6 +111,7 @@ def audit_single_pgn_file(
     event_stem_map: Dict[str, List[int]] = defaultdict(list)
 
     game_summaries: List[Dict[str, Any]] = []
+    game_epd_sets: Dict[int, Set[str]] = {}
 
     for idx, g in enumerate(games, 1):
         root_b = g.board()
@@ -140,7 +142,6 @@ def audit_single_pgn_file(
 
         stem = normalize_event_stem(ev)
         if stem and len(stem) >= 4:
-            # Record event stems only for non-numbered generic stems? Wait - track and inspect carefully.
             event_stem_map[stem].append(idx)
 
         # Collect reached board positions (deduplicate within same game, keep earliest ply/path)
@@ -148,13 +149,35 @@ def audit_single_pgn_file(
         for epd, zhash, ply, path in collect_ast_positions(g):
             if epd not in seen_in_game or ply < seen_in_game[epd][1]:
                 seen_in_game[epd] = (zhash, ply, path)
+        game_epd_sets[idx] = set(seen_in_game.keys())
 
         for epd, (zhash, ply, path) in seen_in_game.items():
             # Include any position from custom FEN games, or ply >= min_shared_ply from standard games
             if is_custom_fen or ply >= min_shared_ply:
                 epd_hits[epd].append((idx, zhash, ply, path))
 
+    def _is_mergeable_cluster(indices: Tuple[int, ...]) -> bool:
+        """
+        True if at least two games in indices share an ancestor-descendant root relationship
+        (one's starting EPD is reachable inside another's AST) or both share standard start EPD.
+        Mutually unreachable custom-start studies intersecting only inside a deep variation
+        are non-mergeable incidental crossovers.
+        """
+        idx_list = list(indices)
+        for a_i in range(len(idx_list)):
+            for b_i in range(a_i + 1, len(idx_list)):
+                ga = idx_list[a_i]
+                gb = idx_list[b_i]
+                sa = game_summaries[ga - 1]["start_epd"]
+                sb = game_summaries[gb - 1]["start_epd"]
+                if sa == sb:
+                    return True
+                if sa in game_epd_sets[gb] or sb in game_epd_sets[ga]:
+                    return True
+        return False
+
     discrepancies: List[Dict[str, Any]] = []
+    incidental: List[Dict[str, Any]] = []
 
     # 1. Identical non-standard starting FENs
     for epd, indices in sorted(start_epd_map.items(), key=lambda kv: kv[1]):
@@ -180,7 +203,6 @@ def audit_single_pgn_file(
             ]:
                 continue
             max_ply = max(occ[2] for occ in occurrences)
-            # Pick representative deepest shared position later, store all hits by game tuple
             pair_clusters[tuple(unique_games)].append({
                 "epd": epd,
                 "zobrist": occurrences[0][1],
@@ -189,10 +211,9 @@ def audit_single_pgn_file(
             })
 
     for g_tuple, pos_list in sorted(pair_clusters.items()):
-        # Sort by deepest ply first, and filter if all shared positions are trivial opening (ply < min_shared_ply & standard)
         pos_list.sort(key=lambda x: (-x["max_ply"], x["epd"]))
         deepest = pos_list[0]
-        discrepancies.append({
+        entry = {
             "kind": "SHARED_POSITION_TRANSPOSITION",
             "game_indices": list(g_tuple),
             "shared_epd": deepest["epd"],
@@ -206,7 +227,12 @@ def audit_single_pgn_file(
                 f"#{i} [Event={game_summaries[i-1]['event']!r}, White={game_summaries[i-1]['white']!r}, Black={game_summaries[i-1]['black']!r}]"
                 for i in g_tuple
             ],
-        })
+        }
+        if _is_mergeable_cluster(g_tuple):
+            discrepancies.append(entry)
+        else:
+            entry["kind"] = "INCIDENTAL_DISTINCT_FEN_CROSSOVER"
+            incidental.append(entry)
 
     # 3. Matching non-generic player pairs in same file
     for pair, indices in sorted(player_pair_map.items(), key=lambda kv: kv[1]):
@@ -221,12 +247,16 @@ def audit_single_pgn_file(
                 ],
             })
 
+    if include_incidental:
+        discrepancies.extend(incidental)
+
     return {
         "path": str(pgn_path),
         "course": course,
         "module": module,
         "total_games": len(games),
         "discrepancies": discrepancies,
+        "incidental_count": len(incidental),
     }
 
 
@@ -244,6 +274,11 @@ def main() -> int:
         default=["chapters", "My Courses PGN Database"],
         help="Directories to scan recursively for .pgn files.",
     )
+    parser.add_argument(
+        "--include-incidental",
+        action="store_true",
+        help="Also print mutually-unreachable distinct-FEN sideline crossovers.",
+    )
     args = parser.parse_args()
 
     repo_root = pathlib.Path(__file__).resolve().parent.parent
@@ -256,9 +291,16 @@ def main() -> int:
     print(f"=== Intra-Module PGN Duplicate & Transposition Audit ({len(pgn_files)} files, min_ply={args.min_ply}) ===")
     total_flagged_files = 0
     total_discrepancies = 0
+    total_incidental = 0
 
     for pgn_path in pgn_files:
-        res = audit_single_pgn_file(pgn_path, repo_root, min_shared_ply=args.min_ply)
+        res = audit_single_pgn_file(
+            pgn_path,
+            repo_root,
+            min_shared_ply=args.min_ply,
+            include_incidental=args.include_incidental,
+        )
+        total_incidental += res.get("incidental_count", 0)
         if res["discrepancies"]:
             total_flagged_files += 1
             for d in res["discrepancies"]:
@@ -269,10 +311,10 @@ def main() -> int:
                         f"[{res['course']}] -> [{res['module']}] -> "
                         f"[Games {indices_str} | IDENTICAL_START_FEN: {d['shared_epd']}]"
                     )
-                elif d["kind"] == "SHARED_POSITION_TRANSPOSITION":
+                elif d["kind"] in ("SHARED_POSITION_TRANSPOSITION", "INCIDENTAL_DISTINCT_FEN_CROSSOVER"):
                     print(
                         f"[{res['course']}] -> [{res['module']}] -> "
-                        f"[Games {indices_str} | SHARED_POSITION ({d['shared_count']} pos, max ply {d['max_ply']}, zobrist={d['zobrist']}): {d['shared_epd']}]"
+                        f"[Games {indices_str} | {d['kind']} ({d['shared_count']} pos, max ply {d['max_ply']}, zobrist={d['zobrist']}): {d['shared_epd']}]"
                     )
                     for sp in d["sample_paths"]:
                         print(f"    path: {sp}")
@@ -285,7 +327,10 @@ def main() -> int:
                     print(f"    game: {det}")
 
     print("=" * 72)
-    print(f"Scanned {len(pgn_files)} PGN file(s). Flagged files: {total_flagged_files}, total discrepancies: {total_discrepancies}.")
+    print(
+        f"Scanned {len(pgn_files)} PGN file(s). Mergeable flagged files: {total_flagged_files}, "
+        f"discrepancies: {total_discrepancies} (non-mergeable distinct-FEN sideline crossovers: {total_incidental})."
+    )
     return 0
 
 
