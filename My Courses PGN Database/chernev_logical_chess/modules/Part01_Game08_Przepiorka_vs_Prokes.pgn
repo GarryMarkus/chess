@@ -37,11 +37,11 @@ Bf5
 { Reinforces the central d-pawn so that capturing on d4 can be met by recapturing with the king pawn, simultaneously opening the c1-bishop's diagonal. Though seemingly occupying the queenside knight's natural square, in this system that knight belongs at d2. [%cal Gc2c3,Gc3d4,Ge3d4] }
 5... Nbd7
 { Probably superior to posting the knight at c6: both knights coordinate closely so the remaining knight can jump to f6 if its partner is traded, the c-file stays clear for Black's heavy pieces, and any white exchange on c5 allows a strong knight recapture. [%cal Gb8d7,Gd7f6] }
-6. dxc5
-{ Allowing the d7-knight to recapture toward the center brings Black's pieces into active play swiftly. [%cal Gd4c5,Gd7c5] }
-( 6. Nbd2
+6. Nbd2
 { Adds further reinforcement to the key e4-square; though White's pieces appear tangled to the uninitiated, they are poised to spring smoothly into concerted action. [%cal Gb1d2,Gd2e4] }
-6... Bd6
+( 6. dxc5
+{ Allowing the d7-knight to recapture toward the center brings Black's pieces into active play swiftly. [%cal Gd4c5,Gd7c5] }
+) 6... Bd6
 { Far more energetic than placing the bishop passively on the seventh rank. [%cal Gf8d6] }
 ( 6... Be7
 { Restricts the dark-squared bishop to purely defensive duties. [%cal Gf8e7] }
@@ -185,7 +185,7 @@ Rxc8
 { The lone resource left to postpone checkmate for a single move. [%cal Gf8h8] }
 24. Bh6+
 { Administers the finishing stroke upon h6—the second critical dark square exposed nine moves earlier—forcing checkmate within two moves. Takeaway: An early kingside pawn push creates lasting dark-square holes that invite removal of their knight guard, piece infiltration, and an unstoppable open-file mating finish. [%cal Gg5h6,Gh6g7][%csl Rh6,Rg7] }
-) 1-0
+1-0
 
 
 
