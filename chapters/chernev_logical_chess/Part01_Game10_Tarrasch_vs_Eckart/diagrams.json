@@ -1,0 +1,136 @@
+{
+  "ch10_d001": {
+    "fen": "rnbqkb1r/ppp2ppp/4pn2/3p4/3PP3/8/PPPN1PPP/R1BQKBNR w KQkq - 2 4",
+    "to_move": "White",
+    "title": "Game 10: Tarrasch – Eckart (after 3...Nf6)",
+    "source": "Part 01 (The Kingside Attack), Game 10 (Nuremberg 1889)",
+    "lines": [
+      [
+        "e5",
+        "Nfd7",
+        "Bd3"
+      ],
+      [
+        "e5",
+        "Ne4",
+        "Nxe4",
+        "dxe4",
+        "Bc4"
+      ],
+      [
+        "e5",
+        "Ne4",
+        "Nxe4",
+        "dxe4",
+        "Be3"
+      ]
+    ]
+  },
+  "ch10_d002": {
+    "fen": "rnbqkb1r/pppn1ppp/4p3/3pP3/3P4/3B4/PPPN1PPP/R1BQK1NR b KQkq - 2 5",
+    "to_move": "Black",
+    "title": "Game 10: Tarrasch – Eckart (after 5.Bd3)",
+    "source": "Part 01 (The Kingside Attack), Game 10 (Nuremberg 1889)",
+    "lines": [
+      [
+        "c5",
+        "c3",
+        "Nc6"
+      ]
+    ]
+  },
+  "ch10_d003": {
+    "fen": "r1bqkb1r/pp1n1ppp/2n1p3/2ppP3/3P4/2PB4/PP1N1PPP/R1BQK1NR w KQkq - 1 7",
+    "to_move": "White",
+    "title": "Game 10: Tarrasch – Eckart (after 6...Nc6)",
+    "source": "Part 01 (The Kingside Attack), Game 10 (Nuremberg 1889)",
+    "lines": [
+      [
+        "Ne2",
+        "Qb6",
+        "Nf3",
+        "Be7",
+        "O-O",
+        "O-O"
+      ],
+      [
+        "Ne2",
+        "Qb6",
+        "O-O",
+        "cxd4",
+        "cxd4",
+        "Nxd4",
+        "Nxd4",
+        "Qxd4"
+      ],
+      [
+        "Ne2",
+        "Qb6",
+        "Nf3",
+        "cxd4",
+        "cxd4",
+        "f6",
+        "exf6",
+        "Nxf6"
+      ]
+    ]
+  },
+  "ch10_d004": {
+    "fen": "r1b2rk1/pp1nbppp/1qn1p3/2ppP3/3P4/2PB1N2/PP2NPPP/R1BQ1RK1 w - - 7 10",
+    "to_move": "White",
+    "title": "Game 10: Tarrasch – Eckart (after 9...O-O)",
+    "source": "Part 01 (The Kingside Attack), Game 10 (Nuremberg 1889)",
+    "lines": [
+      [
+        "Nf4",
+        "Nd8",
+        "Qc2",
+        "f5",
+        "exf6",
+        "Nxf6",
+        "Ng5",
+        "g6"
+      ],
+      [
+        "Nf4",
+        "f6",
+        "Nxe6"
+      ],
+      [
+        "Nf4",
+        "cxd4",
+        "cxd4",
+        "Nxd4",
+        "Nxd4",
+        "Qxd4",
+        "Bxh7+"
+      ]
+    ]
+  },
+  "ch10_d005": {
+    "fen": "r1bn1rk1/pp2b2p/1q2pnp1/2pp2N1/3P1N2/2PB4/PPQ2PPP/R1B2RK1 w - - 0 14",
+    "to_move": "White",
+    "title": "Game 10: Tarrasch – Eckart (after 13...g6)",
+    "source": "Part 01 (The Kingside Attack), Game 10 (Nuremberg 1889)",
+    "lines": [
+      [
+        "Bxg6",
+        "hxg6",
+        "Qxg6+",
+        "Kh8",
+        "Qh6+",
+        "Kg8",
+        "Ng6"
+      ],
+      [
+        "Bxg6",
+        "h6",
+        "Bh7+",
+        "Kg7",
+        "Qg6+",
+        "Kh8",
+        "Qxh6"
+      ]
+    ]
+  }
+}
