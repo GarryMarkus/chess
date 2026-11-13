@@ -127,13 +127,11 @@ def add_diagram(doc, filename, caption=None, width_in=6.2):
         run.add_picture(path, width=Inches(width_in))
         
         if caption:
-            cp = doc.add_paragraph()
+            cp = doc.add_paragraph(style='Subtitle')
             cp.alignment = WD_ALIGN_PARAGRAPH.CENTER
-            cp.paragraph_format.space_before = Pt(2)
-            cp.paragraph_format.space_after = Pt(8)
-            crun = cp.add_run(f"Figure: {caption}")
+            crun = cp.add_run(caption)
             crun.font.name = "Consolas"
-            crun.font.size = Pt(8.5)
+            crun.font.size = Pt(9.0)
             crun.font.italic = True
             crun.font.color.rgb = RGBColor(0x64, 0x74, 0x8B)
 
@@ -205,13 +203,16 @@ def generate_yusupov_solo_document():
         hrun.font.size = Pt(8.5)
         hrun.font.color.rgb = RGBColor(0x64, 0x74, 0x8B)
         
+        # Centered dynamic page number in footer
         fp = sec.footer.paragraphs[0]
-        fp.text = "Consolas Monospace Edition  |  Complete Self-Study Manual  |  0 to 2100+ Elo Master Track"
+        fp.text = ""
         fp.alignment = WD_ALIGN_PARAGRAPH.CENTER
-        frun = fp.runs[0]
-        frun.font.name = "Consolas"
-        frun.font.size = Pt(8.5)
-        frun.font.color.rgb = RGBColor(0x64, 0x74, 0x8B)
+        fld = parse_xml(
+            f'<w:fldSimple {nsdecls("w")} w:instr="PAGE">'
+            f'<w:r><w:rPr><w:rFonts w:ascii="Consolas" w:hAnsi="Consolas"/><w:sz w:val="18"/><w:color w:val="64748B"/></w:rPr><w:t>1</w:t></w:r>'
+            f'</w:fldSimple>'
+        )
+        fp._p.append(fld)
 
     # Styles
     styles = doc.styles
@@ -250,6 +251,17 @@ def generate_yusupov_solo_document():
     h3.paragraph_format.space_after = Pt(3)
     h3.paragraph_format.keep_with_next = True
 
+    # Configure Subtitle Style for Image Captions
+    sub = styles['Subtitle']
+    sub.font.name = 'Consolas'
+    sub.font.size = Pt(9.0)
+    sub.font.italic = True
+    sub.font.color.rgb = RGBColor(0x64, 0x74, 0x8B)
+    sub.paragraph_format.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    sub.paragraph_format.space_before = Pt(3)
+    sub.paragraph_format.space_after = Pt(8)
+    sub.paragraph_format.line_spacing = 1.15
+
     # ==========================================
     # TITLE BLOCK & METADATA
     # ==========================================
@@ -276,7 +288,7 @@ def generate_yusupov_solo_document():
         ("Foundational Bedrock", "Modules 1-6 (Board Setup, Piece Dynamics, Special Rules, Terminations, Vision, 1-Move Tactics)."),
         ("Prerequisite Shield", "Phase 1 Developing Bridge (Months 1-4 | Giannatos, Chernev, Silman) to prevent premature test failure."),
         ("Master System", "The complete 10-Volume Artur Yusupov Training Course (Orange, Blue, Green | Quality Chess)."),
-        ("Active Environment", "Staunton #5/#6 wooden board, strict no-touch calculation, ChessBase 5-DB suite, locked opening triad."),
+        ("Active Environment", "Physical tournament board, strict no-touch calculation, ChessBase 5-DB suite, locked opening triad."),
     ], hex_bg="F8FAFC", hex_border="CBD5E1")
 
     # ==========================================
@@ -348,7 +360,7 @@ def generate_yusupov_solo_document():
     add_p(doc, "To succeed in solo self-study without external coaching, the improver must build an uncompromising physical and digital environment that eliminates superficial guessing and screen habits:")
 
     doc.add_heading("1. Strict Physical Tournament Board Discipline", level=2)
-    add_bullet(doc, "Staunton Wooden Board (#5 or #6)", "All tactical problem solving, chapter lecture replays, and calculation drills must occur on a full-sized wooden board on your desk. Never calculate Yusupov exercises directly from a 2D screen or by casually glancing at diagrams.")
+    add_bullet(doc, "Physical Board", "All tactical problem solving, chapter lecture replays, and calculation drills must occur on a full-sized physical board on your desk. Never calculate Yusupov exercises directly from a 2D screen or by casually glancing at diagrams.")
     add_bullet(doc, "Strict No-Touch Calculation Rule", "Under no circumstances may pieces be touched while analyzing candidate moves. Every candidate line must be calculated to conclusion entirely in the mind and committed to a paper notebook before any piece is physically moved.")
     add_bullet(doc, "Classical OTB Stamina", "Physical board training builds genuine visualization stamina, completely eradicating the amateur habit of 'clicking around to see if it works.'")
 
@@ -391,7 +403,7 @@ def generate_yusupov_solo_document():
 
     add_callout(doc, "WHY ADULT IMPROVERS SUCCEED WITH THE BRIDGE", [
         ("Confidence Armor", "Entering Yusupov with 1550+ calculation strength transforms Yusupov tests from humiliating failure into an exhilarating intellectual challenge."),
-        ("Physical Routine Established", "By Month 4, the habit of sitting at the wooden board with a notebook and clock is automatic, removing resistance."),
+        ("Physical Routine Established", "By Month 4, the habit of sitting at the physical board with a notebook and timer is automatic, removing resistance."),
         ("Zero Guessing", "Chernev teaches the 'why' behind master moves; Giannatos ingrains the tactical triggers; Silman ensures endgames are never lost by accident.")
     ], hex_bg="F0FDF4", hex_border="CBD5E1")
 
@@ -409,7 +421,7 @@ def generate_yusupov_solo_document():
     add_bullet(doc, "Book 2: Boost Your Chess 1 — The Fundamentals", "24 chapters, 288 exercises. Focus: King activity, outposts, weak pawns, knight vs bishop endgames, back-rank weaknesses.")
     add_bullet(doc, "Book 3: Chess Evolution 1 — The Fundamentals", "24 chapters, 288 exercises. Focus: Combining tactical motifs, open files, lead in development, rook endings.")
     add_bullet(doc, "Book 4: Revision & Exam 1 — The Fundamentals", "24 chapters, 288 comprehensive diagnostic exercises. Focus: Final exam consolidating all Tier 1 concepts; reveals remaining defects.")
-    add_bullet(doc, "Tier 1 Total", "96 instructional chapters, 1,152 test positions solved on the wooden board. Pacing: ~3 chapters per month.")
+    add_bullet(doc, "Tier 1 Total", "96 instructional chapters, 1,152 test positions solved on the physical board. Pacing: ~3 chapters per month.")
 
     doc.add_heading("2. Tier 2: Beyond the Basics — The Blue Series (Months 13–18)", level=2)
     add_p(doc, "Target Rating: 2050-2150 Online / 1850-1950 FIDE. Three volumes supplemented by positional strategy:")
@@ -437,7 +449,7 @@ def generate_yusupov_solo_document():
     add_p(doc, "Every single chapter across all 10 volumes must be executed under rigorous laboratory conditions. Adhering to this protocol is what separates successful masters from players who quit:")
 
     doc.add_heading("1. The 4-Step Examination Protocol", level=2)
-    add_bullet(doc, "Step 1: 30-Minute Physical Board Lecture", "Set up every diagram on the Staunton wooden board. Manually play through master games and sample variations. Never scan moves casually from the printed page.")
+    add_bullet(doc, "Step 1: 30-Minute Physical Board Lecture", "Set up every diagram on the physical board. Manually play through master games and sample variations. Never scan moves casually from the printed page.")
     add_bullet(doc, "Step 2: 60-Minute 12-Problem Written Examination", "Set a 60-minute countdown timer. Hands off pieces! Write complete candidate variations, critical key moves, and the opponent's best defensive refutations down in a physical notebook.")
     add_bullet(doc, "Step 3: Strict Soviet Grading Matrix", "Compare your written solutions against Yusupov's point rubric. Total score is out of 20 points. Cardinal Rule: Award ZERO points if the opponent's best defensive reply was missed, regardless of whether your first move was correct.")
     add_bullet(doc, "Step 4: The 7-Day Quarantine Retest Rule", "Score >= 10/20 points: Chapter passed; advance to next chapter. Score < 10/20 points: FAILED. Quarantined in 'Yusupov_Retests.cbh' for exactly 7 days. Retest requires >= 16/20 to clear.")
@@ -460,11 +472,11 @@ def generate_yusupov_solo_document():
 
     doc.add_heading("1. The Daily 75–90 Minute Active Circuit", level=2)
     add_bullet(doc, "Block 1: Warmup & Pattern Ignition (10 Min)", "Solve 5-10 familiar speed tactical motifs in ChessBase or from 'My_Missed_Tactics.cbh' on screen. Purpose: Awaken visual cortex and prime pattern recognition without calculation strain.")
-    add_bullet(doc, "Block 2: Deep Effortful Calculation (45-50 Min)", "Yusupov chapter master lecture or 6-12 test problems on the physical Staunton board. Strict hands-off discipline; all variations written down in notebook.")
+    add_bullet(doc, "Block 2: Deep Effortful Calculation (45-50 Min)", "Yusupov chapter master lecture or 6-12 test problems on the physical board. Strict hands-off discipline; all variations written down in notebook.")
     add_bullet(doc, "Block 3: Practical Play & Human Post-Mortem (25-30 Min)", "One 15+10 Rapid tournament game (Opening Triad only). Conduct an immediate engine-free human post-mortem in 'My_Games.cbh', followed by Stockfish blunder extraction into 'My_Missed_Tactics.cbh'.")
 
     doc.add_heading("2. The Enforced 80/20 Training Split", level=2)
-    add_bullet(doc, "80% Active Effort", "Allocated strictly to effortful wooden-board calculation and serious 15+10 tournament play.")
+    add_bullet(doc, "80% Active Effort", "Allocated strictly to effortful physical board calculation and serious 15+10 tournament play.")
     add_bullet(doc, "20% Review & Logging", "Allocated to engine-free post-mortem review and blunder database curation. Zero passive reading or opening video watching.")
 
     add_diagram(doc, "diag_daily_session.png", "Daily 75-90 Minute Active Training Circuit")
@@ -475,7 +487,7 @@ def generate_yusupov_solo_document():
         ("Tuesday", "Yusupov Chapter Exam", "Complete remaining 6 test problems under 30m timer + strict grading."),
         ("Wednesday", "Play & Error Review", "1x 15+10 Rapid game (Opening Triad) + deep human post-mortem in CBH."),
         ("Thursday", "Retests & Tactics", "Quarantine retests from 'Yusupov_Retests.cbh' + 30m speed solving."),
-        ("Friday", "New Yusupov Chapter", "Next chapter lecture replay on wooden board + notebook notation."),
+        ("Friday", "New Yusupov Chapter", "Next chapter lecture replay on physical board + notebook notation."),
         ("Saturday", "Classical Game / Exam", "60-min complete 12-problem exam or 1 serious 30+20 classical match."),
         ("Sunday", "Active Rest & Backup", "0-30m: Rest day. Watch master broadcasts, backup ChessBase databases.")
     ]
@@ -520,7 +532,7 @@ def generate_yusupov_solo_document():
     add_bullet(doc, "Rule 4: Maintain the Opening Triad Freeze", "Do not deviate into novel opening sidelines. Keep Queen's Gambit, Caro-Kann, and Slav trees locked at 6-8 moves until Tier 2 is cleared.")
 
     doc.add_heading("2. Immediate 30-Day Launch Action Items (Day 1 to 30 Checklist)", level=2)
-    add_bullet(doc, "Days 1-3: Hardware & Environment Setup", "Set up Staunton #5/#6 wooden tournament board on desk. Initialize ChessBase 5-database suite ('My_Games.cbh', 'Repertoire_White.cbh', 'Repertoire_Black.cbh', 'My_Missed_Tactics.cbh', 'Yusupov_Retests.cbh'). Purchase physical notebook and timer.")
+    add_bullet(doc, "Days 1-3: Hardware & Environment Setup", "Set up physical tournament board on desk. Initialize ChessBase 5-database suite ('My_Games.cbh', 'Repertoire_White.cbh', 'Repertoire_Black.cbh', 'My_Missed_Tactics.cbh', 'Yusupov_Retests.cbh'). Purchase physical notebook and timer.")
     add_bullet(doc, "Days 4-10: Foundational Mastery Check (Modules 1-6)", "Audit Modules 1-6. Verify 5-second board orientation, 32-piece setup, coordinates fluency, castling/en passant legal checks, CPR defense against check, and K+Q / K+R checkmate execution.")
     add_bullet(doc, "Days 11-20: Opening Triad Lock & Bridge Tactical Ignition", "Input and save 6-8 move core skeleton trees in ChessBase: (1) Queen's Gambit (1.d4 d5 2.c4), (2) Caro-Kann (1.e4 c6 2.d4 d5), (3) Slav Defense (1.d4 d5 2.c4 c6). Solve Chapters 1-8 of Peter Giannatos's 'Everyone's First Chess Workbook' on the physical board.")
     add_bullet(doc, "Days 21-30: Bridge Phase Game Flow & Classical Play", "Replay Games 1-6 of Chernev's 'Logical Chess' via ChessBase Replay Training. Play 1x 15+10 Rapid tournament game every other day (Opening Triad only); conduct immediate human post-mortems and harvest all blunders into 'My_Missed_Tactics.cbh'.")

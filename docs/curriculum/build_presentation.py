@@ -240,7 +240,7 @@ def build_presentation():
     cards_meta = [
         ("PHASE 0 BEDROCK", "Modules 1 to 6", "Board setup, movement, special rules, terminations, vision & tactics (0-1000 Elo)."),
         ("PHASE 1 SHIELD", "Developing Bridge", "Giannatos, Chernev & Silman (Months 1-4) prepares learner for diagnostic gates."),
-        ("10-VOLUME MASTERY", "Yusupov Course", "Orange, Blue & Green series (216 chapters, 2,592 test positions on wooden board)."),
+        ("10-VOLUME MASTERY", "Yusupov Course", "Orange, Blue & Green series (216 chapters, 2,592 test positions on physical board)."),
         ("TARGET HORIZON", "2100+ FIDE Strength", "Zero shortcuts; builds classical Candidate Master calculation and positional muscle.")
     ]
     card_w = Inches(2.68)
@@ -424,7 +424,7 @@ def build_presentation():
                      [("Transition Trigger", "Achieving the 1000 Elo milestone unlocks the 4-month Developing Bridge."),
                       ("What Changes", "Graduates from 1-move tactical reflexes to multi-move candidate calculation."),
                       ("Opening Triad Initialization", "Freezes Queen's Gambit, Caro-Kann, and Slav 6-8 move trees in ChessBase."),
-                      ("Physical Board Routine", "Transitions all workbook problem-solving directly onto the wooden board.")],
+                      ("Physical Board Routine", "Transitions all workbook problem-solving directly onto the physical board.")],
                      title_color=C_GREEN, bg_color=C_BG_GREEN, border_color=RGBColor(0x86, 0xEF, 0xAC), font_size=8.5, lead_size=9.0)
 
     # =========================================================================
@@ -457,7 +457,7 @@ def build_presentation():
     
     add_card_content(s7, Inches(0.8), CONTENT_TOP, col_w7, c_h7,
                      "Strict Physical Board Discipline",
-                     [("Staunton Board", "Full-sized wooden board (#5/#6) for all primary solving."),
+                     [("Physical Board", "Full-sized physical board on desk for all primary solving."),
                       ("No-Touch Rule", "Calculate lines to completion; write moves before touching."),
                       ("Visualization", "Builds classical OTB stamina; stops 2D screen clicking habits.")],
                      title_color=C_NAVY_TEAL, bg_color=C_BG_LIGHT)
@@ -492,7 +492,7 @@ def build_presentation():
                      [("The 'Orange Shock'", "Yusupov Orange is labeled 'Fundamentals' but requires 1500+ FIDE strength."),
                       ("Failure Prevention", "Raw entry at 1000-1350 yields 4/20 scores and 75% solo dropout within 3 weeks."),
                       ("Prerequisite Vocabulary", "Constructs multi-move combinations before facing Yusupov's defense tests."),
-                      ("Habit Formation", "Establishes daily wooden-board solving routine with zero pressure.")],
+                      ("Habit Formation", "Establishes daily physical board solving routine with zero pressure.")],
                      title_color=C_AMBER, bg_color=C_BG_AMBER, border_color=RGBColor(0xFD, 0xBA, 0x74))
 
     add_card_content(s8, Inches(0.8), CONTENT_TOP + Inches(2.96), Inches(5.65), Inches(2.84),
@@ -500,7 +500,7 @@ def build_presentation():
                      [("Core Literature", "Peter Giannatos, 'Everyone's First Chess Workbook' (Chapters 1-8)."),
                       ("Motifs Mastered", "Multi-move pins, forks, double attacks, skewers, mating nets."),
                       ("Opening Action", "Input and lock Queen's Gambit, Caro-Kann, and Slav trees in CBH."),
-                      ("Daily Solving", "Solve 15-20 workbook positions daily on the wooden board.")],
+                      ("Daily Solving", "Solve 15-20 workbook positions daily on the physical board.")],
                      title_color=C_NAVY_TEAL, bg_color=C_BG_LIGHT)
 
     add_card_content(s8, Inches(6.75), CONTENT_TOP, Inches(5.78), Inches(2.78),
@@ -508,7 +508,7 @@ def build_presentation():
                      [("Workbook Progress", "Giannatos (Chapters 9-16: discovered attacks, deflection, attraction)."),
                       ("Game Flow Replay", "Chernev 'Logical Chess' (Games 1-12 via ChessBase Replay Training)."),
                       ("Endgame Core", "Jeremy Silman 'Complete Endgame Course' (Part 2: Class E)."),
-                      ("Methodology", "Guess master moves on wooden board before checking book commentary.")],
+                      ("Methodology", "Guess master moves on physical board before checking book commentary.")],
                      title_color=C_NAVY_TEAL, bg_color=C_BG_LIGHT)
 
     add_card_content(s8, Inches(6.75), CONTENT_TOP + Inches(2.96), Inches(5.78), Inches(2.84),
@@ -537,7 +537,7 @@ def build_presentation():
     add_card_content(s9, Inches(0.8), CONTENT_TOP + Inches(2.96), Inches(5.65), Inches(2.84),
                      "The Yusupov Diagnostic Gate Test",
                      [("Diagnostic Exam", "Set up Chapter 1 of 'Build Up Your Chess 1' under 60-min timer."),
-                      ("Strict Conditions", "Physical wooden board, no touching pieces, write candidate moves."),
+                      ("Strict Conditions", "Physical tournament board, no touching pieces, write candidate moves."),
                       ("Passing Score", "Must score >= 10/20 points using strict Soviet grading rubric."),
                       ("Unlocking Tier 1", "Passing proves 1550+ calculation strength and unlocks Orange Book 1.")],
                      title_color=C_GREEN, bg_color=C_BG_GREEN, border_color=RGBColor(0x86, 0xEF, 0xAC))
@@ -569,7 +569,7 @@ def build_presentation():
                      "10-Volume Total Architecture",
                      [("Complete Course", "10 award-winning volumes authored by GM Artur Yusupov."),
                       ("Chapter Count", "216 instructional chapters with deeply annotated master examples."),
-                      ("Exercise Volume", "2,592 test positions solved on the physical wooden board."),
+                      ("Exercise Volume", "2,592 test positions solved on the physical board."),
                       ("Pacing", "24-month roadmap with an average pace of ~1.5 to 2 weeks per chapter.")],
                      title_color=C_NAVY_TEAL, bg_color=C_BG_LIGHT)
 
@@ -611,7 +611,7 @@ def build_presentation():
                      "Books 1 & 2: Build Up 1 & Boost 1",
                      [("Volume 1: Build Up 1", "24 chapters, 288 test positions. Foundational checkmating patterns, double attacks, opening principles, basic king and pawn endgames."),
                       ("Volume 2: Boost 1", "24 chapters, 288 test positions. Knight outposts, weak pawns, pawn breakthroughs, knight vs bishop endings, back-rank traps."),
-                      ("Execution Rhythm", "Spend ~1.5 to 2 weeks per chapter. 30m physical lecture setup followed by 60m 12-problem written exam.")],
+                      ("Execution Rhythm", "Spend ~1.5 to 2 weeks per chapter. 30m physical board lecture setup followed by 60m 12-problem written exam.")],
                      title_color=C_NAVY_TEAL, bg_color=C_BG_LIGHT, font_size=8.8, lead_size=9.2)
 
     add_card_content(s11, Inches(0.8) + card_w11 + gap11, CONTENT_TOP, card_w11, CONTENT_HEIGHT,
@@ -623,7 +623,7 @@ def build_presentation():
 
     add_card_content(s11, Inches(0.8) + (card_w11 + gap11) * 2, CONTENT_TOP, card_w11, CONTENT_HEIGHT,
                      "Tier 1 Graduation & Milestones",
-                     [("Total Exercise Volume", "96 instructional chapters cleared; exactly 1,152 master test positions solved on the wooden board."),
+                     [("Total Exercise Volume", "96 instructional chapters cleared; exactly 1,152 master test positions solved on the physical board."),
                       ("Target Rating", "1650-1950 Online Rapid / 1600-1700 FIDE classical tournament strength."),
                       ("Core Competencies", "Flawless basic endgames; candidate move discipline; zero one-move blunders."),
                       ("Readiness for Blue", "Clearing Revision & Exam 1 confirms readiness for Tier 2.")],
@@ -668,7 +668,7 @@ def build_presentation():
     
     add_card_content(s13, Inches(0.8), CONTENT_TOP, Inches(5.65), CONTENT_HEIGHT,
                      "Standardized Chapter Execution Rules",
-                     [("Step 1: 30-Minute Physical Board Lecture", "Set up every diagram position on Staunton board. Manually play out master games. Never scan casually from book."),
+                     [("Step 1: 30-Minute Physical Board Lecture", "Set up every diagram position on physical board. Manually play out master games. Never scan casually from book."),
                       ("Step 2: 60-Minute 12-Problem Written Exam", "Set a 60-min countdown timer. Hands off pieces! Write complete candidate variations, key moves, and opponent defensive replies down."),
                       ("Step 3: Strict Soviet Grading Matrix", "Score against Yusupov's point table. Award ZERO points if opponent's best defensive reply was missed. Total score out of 20 points."),
                       ("Step 4: The 7-Day Quarantine Retest", "Score >= 10/20: Chapter passed; advance to next. Score < 10/20: FAILED. Quarantined in 'Yusupov_Retests.cbh' for exactly 7 days. Retest requires >= 16/20 to clear."),
@@ -696,7 +696,7 @@ def build_presentation():
     add_card_content(s14, Inches(0.8), CONTENT_TOP + c_h14 + Inches(0.16), Inches(5.65), c_h14,
                      "Block 2: Deep Effortful Calculation (45-50 Min)",
                      [("Activity", "Yusupov instructional lecture or 6-12 test problems under timed conditions."),
-                      ("Environment", "Physical wooden board, notebook, timer. Strict hands-off discipline."),
+                      ("Environment", "Physical board, notebook, timer. Strict hands-off discipline."),
                       ("Purpose", "Maximum effortful calculation. Build OTB stamina and candidate move filters.")],
                      title_color=C_NAVY_TEAL, bg_color=C_BG_LIGHT)
 
@@ -742,7 +742,7 @@ def build_presentation():
         ("Tuesday", "Chapter Exam", "Complete remaining 6 test problems under 30m timer + strict grading."),
         ("Wednesday", "Play & Review", "1x 15+10 Rapid game (Opening Triad) + deep human post-mortem in CBH."),
         ("Thursday", "Retests & Puzzles", "Quarantine retests from 'Yusupov_Retests.cbh' + 30m speed solving."),
-        ("Friday", "Next Chapter Intro", "Next chapter lecture replay on wooden board + notebook notation."),
+        ("Friday", "Next Chapter Intro", "Next chapter lecture replay on physical board + notebook notation."),
         ("Saturday", "Classical / Exam", "60-min complete 12-problem exam or 1 serious 30+20 classical match."),
         ("Sunday", "Active Rest", "0-30m Rest day. Culture, master broadcasts. Backup ChessBase DBs.")
     ]
@@ -769,7 +769,7 @@ def build_presentation():
                      "The Four Fatal Traps & Antidotes",
                      [("Trap 1: Orange Shock", "Entering Yusupov before 1500+ FIDE. Antidote: Complete Phase 0 & Phase 1 Bridge."),
                       ("Trap 2: Rush Trap", "Trying to finish 1 book/month. Antidote: Sustainable 1 chapter per 1.5-2 weeks."),
-                      ("Trap 3: Screen Trap", "Solving from screen/couch. Antidote: Board and notebook only. Hands off pieces."),
+                      ("Trap 3: Screen Trap", "Solving from screen/couch. Antidote: Physical board and notebook only. Hands off pieces."),
                       ("Trap 4: Engine Trap", "Instant computer checks. Antidote: Strict human-first post-mortem analysis.")],
                      title_color=C_AMBER, bg_color=C_BG_AMBER, border_color=RGBColor(0xFD, 0xBA, 0x74), font_size=8.5, lead_size=9.0)
 
@@ -777,7 +777,7 @@ def build_presentation():
                      "The 30-Minute Maintenance Protocol (Busy Days)",
                      [("Never Break the Chain", "On intense workdays when 75-90m is impossible, execute this 30m routine:"),
                       ("10 Minutes", "Solve 5 speed tactical puzzles from 'My_Missed_Tactics.cbh' on screen."),
-                      ("20 Minutes", "Solve exactly 2-3 Yusupov exam problems on the wooden board; write variations down."),
+                      ("20 Minutes", "Solve exactly 2-3 Yusupov exam problems on the physical board; write variations down."),
                       ("Psychological Value", "Keeps identity as a serious chess improver intact without breaking momentum.")],
                      title_color=C_GREEN, bg_color=C_BG_GREEN, border_color=RGBColor(0x86, 0xEF, 0xAC), font_size=8.5, lead_size=9.0)
 
@@ -818,7 +818,7 @@ def build_presentation():
     
     navy_cards = [
         ("01 | HARDWARE & SOFTWARE",
-         [("Physical Board", "Staunton #5/#6 wooden board permanently on desk."),
+         [("Physical Board", "Full-sized physical board permanently on desk."),
           ("ChessBase", "Initialize 5-DB architecture suite (My_Games, Repertoire, Tactics, Retests)."),
           ("Opening Trees", "Save 6-8 move MVTs for Queen's Gambit, Caro-Kann, and Slav Defense.")]),
         ("02 | PHASE 0 FOUNDATIONS",
@@ -826,13 +826,13 @@ def build_presentation():
           ("Modules 4–6", "Master Ladder, K+Q, and K+R checkmates; eliminate 1-move blunders; scorekeeping."),
           ("Graduation", "Verify zero 1-move blunders and 100% scoresheet notation accuracy.")]),
         ("03 | BRIDGE & TACTICS LAUNCH",
-         [("Tactics Workbook", "Solve Giannatos Chapters 1-8 (multi-move pins, forks, skewers) on wooden board."),
+         [("Tactics Workbook", "Solve Giannatos Chapters 1-8 (multi-move pins, forks, skewers) on physical board."),
           ("Game Flow", "Replay Chernev 'Logical Chess' Games 1-6 via ChessBase Replay Training."),
           ("Rapid Play", "15+10 games (Opening Triad only); engine-free post-mortem in My_Games.")]),
         ("04 | FOUR CARDINAL RULES",
          [("Strict No-Touch", "Never touch pieces until candidate variations are written in notebook."),
           ("Quarantine Retests", "Score < 10/20 locked for 7 days in Retests.cbh; retest requires >= 16/20."),
-          ("80/20 Active Split", "80% active board calculation & play; 20% review and blunder logging."),
+          ("80/20 Active Split", "80% active physical board calculation & play; 20% review and blunder logging."),
           ("Opening Freeze", "No deviation into sidelines; keep trees locked at 6-8 moves until Tier 2.")])
     ]
     for i, (title, items) in enumerate(navy_cards):
