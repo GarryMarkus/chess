@@ -1,0 +1,17 @@
+flowchart LR
+    subgraph YU [Curriculum A: Yusupov Soviet Exam Track]
+        direction TB
+        Y1["30m Master Board Lecture"] --> Y2["60m Written Exam (12 Puzzles)"]
+        Y2 --> Y3["Strict Soviet Grading (/20)"]
+        Y3 --> Y4{"Score >= 10?"}
+        Y4 -- Yes --> Y5["Advance to Next Chapter"]
+        Y4 -- No --> Y6["7-Day Quarantine in Yusupov_Retests.cbh"]
+        Y6 --> Y2
+    end
+    subgraph ML [Curriculum B: Modular Spaced-Repetition Track]
+        direction TB
+        M1["Woodpecker Method<br/>Tactical Pattern Automation"] --> M2["Practical Endgames<br/>Silman & De la Villa"]
+        M2 --> M3["Positional Mastery<br/>Stean & Hellsten"]
+        M3 --> M4["15+10 Rapid Games<br/>ChessBase Audit"]
+        M4 --> M1
+    end
