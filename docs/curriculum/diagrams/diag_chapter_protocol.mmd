@@ -1,12 +1,12 @@
 flowchart TD
     subgraph TOP ["PHASE 1: STUDY & EXAMINATION"]
         direction LR
-        S1["Step 1: 30-Min Lecture<br/>Physical board setup<br/>Play through master games"] --> S2["Step 2: 60-Min Written Exam<br/>Strict NO-TOUCH discipline<br/>Write candidate variations & defenses"]
+        S1["Step 1: 30-Min Physical Board Lecture<br/>Setup board & play through master games"] --> S2["Step 2: 60-Min Written Examination<br/>Strict NO-TOUCH; write candidate variations"]
     end
     subgraph BTM ["PHASE 2: GRADING & QUARANTINE GATING"]
         direction LR
-        S3["Step 3: Strict Soviet Grading<br/>0 credit if opponent defense missed<br/>Score calculated out of 20 points"] --> S4{"Chapter Score"}
+        S3["Step 3: Strict Soviet Grading<br/>0 credit if opponent defense missed (Max 20 pts)"] --> S4{"Chapter Score<br/>Evaluation"}
         S4 -- "Score >= 10 (Pass)" --> S5["Cleared: Advance to Next Chapter"]
-        S4 -- "Score < 10 (Fail)" --> S6["Quarantine: Log to Yusupov_Retests.cbh<br/>Mandatory 7-Day Lockout -> Retest >= 16"]
+        S4 -- "Score < 10 (Fail)" --> S6["Quarantine: Log to Retests.cbh<br/>Mandatory 7-Day Lockout -> Retest >= 16/20"]
     end
     TOP ==> BTM

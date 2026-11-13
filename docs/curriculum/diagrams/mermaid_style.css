@@ -1,21 +1,19 @@
-
-.node text {
+.node text, .node .label {
     font-family: 'Consolas', monospace !important;
-    font-size: 15px !important;
-    font-weight: 600 !important;
-}
-.node .label {
-    font-family: 'Consolas', monospace !important;
-    font-size: 15px !important;
+    font-size: 13px !important;
+    line-height: 1.4 !important;
 }
 .cluster-label text, .cluster .label {
     font-family: 'Consolas', monospace !important;
-    font-size: 16px !important;
+    font-size: 14px !important;
     font-weight: bold !important;
     fill: #0F4C81 !important;
 }
 .edgeLabel {
     font-family: 'Consolas', monospace !important;
-    font-size: 13px !important;
+    font-size: 12px !important;
     background-color: white !important;
+}
+.node rect, .node polygon, .node circle {
+    stroke-width: 1.5px !important;
 }

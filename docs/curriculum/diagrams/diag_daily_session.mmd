@@ -1,5 +1,9 @@
 flowchart TD
-    subgraph CIRCUIT ["DAILY 75-90 MINUTE ACTIVE CIRCUIT"]
+    subgraph TOP ["DAILY 75-90 MINUTE ACTIVE TRAINING CIRCUIT"]
         direction LR
-        B1["BLOCK 1: WARMUP (10m)<br/>* 5-10 Speed Puzzles<br/>* Woodpecker / Missed Tactics<br/>* Awaken Visual Cortex"] --> B2["BLOCK 2: CALCULATION (45-50m)<br/>* Yusupov Chapter or 12 Puzzles<br/>* Full Staunton Wooden Board<br/>* Strict No-Touch Written Lines"] --> B3["BLOCK 3: PLAY & AUDIT (25-30m)<br/>* 1x 15+10 Game (Opening Triad)<br/>* Engine-Free Human Post-Mortem<br/>* Blunder Harvest into CBH"]
+        B1["Block 1: Warmup (10 Min)<br/>* 5-10 Speed Puzzles in ChessBase<br/>* Prime Visual Cortex"] --> B2["Block 2: Calculation (45-50 Min)<br/>* Yusupov Chapter or 12 Problems<br/>* Full Staunton Board (No-Touch)<br/>* All Variations Written in Ink"] --> B3["Block 3: Play & Audit (25-30 Min)<br/>* 1x 15+10 Game (Opening Triad)<br/>* Immediate Human Post-Mortem<br/>* Blunder Harvest into CBH"]
     end
+    subgraph BTM ["THE ENFORCED 80/20 TRAINING SPLIT"]
+        R1["80% Effortful Active Solving & Tournament Play"] --- R2["20% Engine-Free Audit & Error Extraction"]
+    end
+    TOP ==> BTM

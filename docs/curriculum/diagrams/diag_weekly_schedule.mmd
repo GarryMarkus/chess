@@ -1,10 +1,10 @@
 flowchart TD
-    subgraph WEEKDAYS ["MONDAY - THURSDAY ROTATION"]
+    subgraph W1 ["MONDAY - THURSDAY ROTATION"]
         direction LR
-        D1["Monday: Speed Tactics<br/>75m Woodpecker Cycle<br/>Log misses to CBH"] --> D2["Tuesday: Strategy<br/>80m Simple Chess / Hellsten<br/>Physical board solving"] --> D3["Wednesday: Endgames<br/>75m De la Villa / Silman<br/>Spar vs Stockfish lvl 6"] --> D4["Thursday: Game Flow<br/>80m Chernev Replay<br/>Guess-the-move in CB"]
+        D1["Monday: Speed Tactics<br/>75m Woodpecker Cycle<br/>Log misses to CBH"] --> D2["Tuesday: Strategy<br/>80m Simple Chess / Hellsten<br/>Physical board solving"] --> D3["Wednesday: Endgames<br/>75m De la Villa / Silman<br/>Spar vs Stockfish lvl 6"] --> D4["Thursday: Game Flow<br/>80m Chernev / Zurich 1953<br/>Replay Training in CB"]
     end
-    subgraph WEEKEND ["FRIDAY - SUNDAY ROTATION"]
+    subgraph W2 ["FRIDAY - SUNDAY ROTATION"]
         direction LR
         D5["Friday: Tactics & Rapid<br/>85m Woodpecker Speed<br/>+ 1x 15+10 Rapid Game"] --> D6["Saturday: Classical Match<br/>90-120m 30+20 / 45+15 Game<br/>Full engine-free post-mortem"] --> D7["Sunday: Active Rest<br/>0-30m Chess Culture<br/>Backup ChessBase DBs"]
     end
-    WEEKDAYS ==> WEEKEND
+    W1 ==> W2

@@ -2,12 +2,19 @@
   "theme": "neutral",
   "themeVariables": {
     "fontFamily": "Consolas",
-    "fontSize": "15px",
+    "fontSize": "13px",
     "primaryColor": "#F0F9FF",
     "primaryBorderColor": "#0284C7",
     "primaryTextColor": "#1E293B",
     "lineColor": "#0F4C81",
     "secondaryColor": "#FFFBEB",
     "tertiaryColor": "#F8FAFC"
+  },
+  "flowchart": {
+    "htmlLabels": true,
+    "wrappingWidth": 380,
+    "nodeSpacing": 30,
+    "rankSpacing": 35,
+    "curve": "basis"
   }
 }
