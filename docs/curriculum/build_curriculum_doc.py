@@ -198,7 +198,7 @@ def generate_yusupov_solo_document():
         sec.page_height = Inches(11.0)
         
         hp = sec.header.paragraphs[0]
-        hp.text = "Solo Adult Chess Mastery | Complete 10-Book Artur Yusupov Training System"
+        hp.text = "The Complete Chess Master Curriculum | From Absolute Beginner (0 Elo) to Master (2100+ Elo)"
         hp.alignment = WD_ALIGN_PARAGRAPH.RIGHT
         hrun = hp.runs[0]
         hrun.font.name = "Consolas"
@@ -206,7 +206,7 @@ def generate_yusupov_solo_document():
         hrun.font.color.rgb = RGBColor(0x64, 0x74, 0x8B)
         
         fp = sec.footer.paragraphs[0]
-        fp.text = "Consolas Monospace Edition  |  Solo Self-Study Blueprint  |  1350 to 2100+ Elo"
+        fp.text = "Consolas Monospace Edition  |  Complete Self-Study Manual  |  0 to 2100+ Elo Master Track"
         fp.alignment = WD_ALIGN_PARAGRAPH.CENTER
         frun = fp.runs[0]
         frun.font.name = "Consolas"
@@ -256,34 +256,96 @@ def generate_yusupov_solo_document():
     p_title = doc.add_paragraph()
     p_title.paragraph_format.space_before = Pt(0)
     p_title.paragraph_format.space_after = Pt(2)
-    r_title = p_title.add_run("The Solo Adult Improver's Master Blueprint: The Complete 10-Book Artur Yusupov Training System")
+    r_title = p_title.add_run("The Complete Chess Master Curriculum: From Absolute Beginner (0 Elo) to Master Horizon (2100+ Elo)")
     r_title.font.name = "Consolas"
-    r_title.font.size = Pt(17)
+    r_title.font.size = Pt(16.5)
     r_title.font.bold = True
     r_title.font.color.rgb = RGBColor(0x1E, 0x29, 0x3B)
     
     p_sub = doc.add_paragraph()
     p_sub.paragraph_format.space_before = Pt(0)
     p_sub.paragraph_format.space_after = Pt(10)
-    r_sub = p_sub.add_run("Comprehensive Self-Study Implementation Manual: From 1350 Elo Base to 2100+ Master Horizon")
+    r_sub = p_sub.add_run("Foundational Mechanics, Diagnostic Gateways, and the Complete 10-Book Artur Yusupov Training System")
     r_sub.font.name = "Consolas"
     r_sub.font.size = Pt(11)
     r_sub.font.bold = True
     r_sub.font.color.rgb = RGBColor(0x0F, 0x4C, 0x81)
     
-    add_callout(doc, "OPERATIONAL SPECIFICATIONS & STUDY PARAMETERS", [
-        ("Core System", "Artur Yusupov Complete 10-Volume Training Course (Quality Chess)."),
-        ("Learner Profile", "Solo adult self-studying player starting at ~1350 Elo without a coach."),
-        ("Target Horizon", "2100+ Elo / Classical FIDE Candidate Master strength over 24 months."),
-        ("Core Methodology", "Soviet written diagnostic exams, physical board calculation, 80/20 active split."),
-        ("Critical De-Risking", "Mandatory Phase 1 Bridge (Months 1-4) to prevent premature burnout and test failure."),
+    add_callout(doc, "OPERATIONAL SPECIFICATIONS & SYSTEM ARCHITECTURE", [
+        ("Complete Continuum", "Spans 0 Elo (Absolute Beginner) to 2100+ Elo (Classical FIDE Candidate Master)."),
+        ("Foundational Bedrock", "Modules 1-6 (Board Setup, Piece Dynamics, Special Rules, Terminations, Vision, 1-Move Tactics)."),
+        ("Prerequisite Shield", "Phase 1 Developing Bridge (Months 1-4 | Giannatos, Chernev, Silman) to prevent premature test failure."),
+        ("Master System", "The complete 10-Volume Artur Yusupov Training Course (Orange, Blue, Green | Quality Chess)."),
+        ("Active Environment", "Staunton #5/#6 wooden board, strict no-touch calculation, ChessBase 5-DB suite, locked opening triad."),
     ], hex_bg="F8FAFC", hex_border="CBD5E1")
 
     # ==========================================
-    # PART 1: ACTIVE-LEARNING INFRASTRUCTURE
+    # PART 1: THE FOUNDATIONAL BEDROCK (MODULES 1-6)
     # ==========================================
-    doc.add_heading("PART 1: Technical Infrastructure & Active-Learning Environment", level=1)
-    add_p(doc, "To succeed in self-study without external coaching, the adult improver must build an uncompromising physical and digital environment that eliminates superficial guessing and screen habits:")
+    doc.add_heading("PART 1: The Foundational Bedrock: Modules 1 to 6 (0 to 1000 Elo)", level=1)
+    add_p(doc, "Before an adult learner can touch a master workbook or Yusupov's Orange series, they must master the physical mechanics, movement geometry, tournament rulebook, and board vision that govern legal play. The following 6 foundational modules form the non-negotiable bedrock of chess competence:")
+
+    doc.add_heading("Module 1: The Board & The Setup (Foundational Mechanics | 6 Outcomes)", level=2)
+    add_p(doc, "Students master chessboard orientation, coordinate fluency, piece recognition, and tournament-ready board setup from scratch:")
+    add_bullet(doc, "Board Orientation", "Orient any physical chessboard accurately ('White on Right') in under 5 seconds.")
+    add_bullet(doc, "Piece Identification", "Identify and name all six chess piece types confidently on sight.")
+    add_bullet(doc, "Notation Symbols", "Read and write official algebraic notation piece symbols (K, Q, R, B, N) cleanly without errors.")
+    add_bullet(doc, "Board Coordinates", "Locate any algebraic coordinate (such as e4 or f7) rapidly on an unmarked chessboard.")
+    add_bullet(doc, "Initial Setup", "Arrange all 32 pieces independently on their correct starting squares before any game.")
+    add_bullet(doc, "Setup Troubleshooting", "Diagnose and correct illegal starting board setups independently before clocks begin.")
+
+    doc.add_heading("Module 2: Piece Movements & Captures (Kinetic Piece Dynamics | 7 Outcomes)", level=2)
+    add_p(doc, "Students learn how every piece moves, captures enemy units legally, navigates obstacles, and evaluates material point trades:")
+    add_bullet(doc, "Rook Mechanics", "Maneuver Rooks accurately along open ranks and files to control lines and execute captures.")
+    add_bullet(doc, "Bishop Mechanics", "Navigate light-squared and dark-squared Bishops along unobstructed diagonals with awareness of color binding.")
+    add_bullet(doc, "Queen Mechanics", "Combine orthogonal and diagonal lines seamlessly to coordinate the Queen cleanly across active squares.")
+    add_bullet(doc, "King Mechanics & Safety", "Step the King safely out of danger while avoiding squares controlled by enemy pieces.")
+    add_bullet(doc, "Knight Mechanics", "Visualize and execute L-shaped Knight leaps cleanly across crowded boards.")
+    add_bullet(doc, "Pawn Mechanics", "Advance pawns legally (initial two-square push, single advance, and diagonal capture) without illegal moves.")
+    add_bullet(doc, "Piece Values", "Evaluate piece point totals mentally during real games to judge exchanges accurately (P=1, N=3, B=3, R=5, Q=9).")
+
+    doc.add_heading("Module 3: Special Rules & The Concept of Check (Rule Mastery | 6 Outcomes)", level=2)
+    add_p(doc, "Students master tournament-legal special moves—promotion, castling, and en passant—plus calm, accurate defense against checks:")
+    add_bullet(doc, "Pawn Promotion", "Promote pawns at the far rank into Queen, Rook, Bishop, or Knight smoothly under tournament rules.")
+    add_bullet(doc, "Castling Rules", "Verify all four tournament conditions determining whether kingside or queenside castling is legal.")
+    add_bullet(doc, "Castling Execution", "Execute kingside and queenside castling cleanly using proper two-step tournament King-first handling.")
+    add_bullet(doc, "En Passant", "Recognize and apply the special en passant pawn capture legally on the immediate qualifying turn.")
+    add_bullet(doc, "Identifying Check", "Spot every threat to either King immediately before reaching for any piece.")
+    add_bullet(doc, "Escaping Check", "Systematically test all three escapes out of check (CPR: Capture checker, Protect/block ray, Run/move King) whenever the King is attacked.")
+
+    doc.add_heading("Module 4: Game Terminations & Basic Endings (Game Conclusion | 7 Outcomes)", level=2)
+    add_p(doc, "Students distinguish wins from draws cleanly and learn to finish games confidently with Queens and Rooks without accidental stalemates:")
+    add_bullet(doc, "Concept of Checkmate", "Verify true checkmate accurately across any tactical or endgame finish.")
+    add_bullet(doc, "Concept of Stalemate", "Recognize stalemate patterns early—both to avoid throwing away wins and to rescue tough games.")
+    add_bullet(doc, "Checkmate vs. Stalemate", "Distinguish genuine checkmate from stalemate rapidly under tournament time pressure.")
+    add_bullet(doc, "Other Draws", "Understand official tournament draw conditions (stalemate, insufficient material, threefold repetition, 50-move rule, and mutual agreement).")
+    add_bullet(doc, "Ladder Checkmate", "Convert two-Rook advantages cleanly without accidental stalemate using the coordinated Ladder technique.")
+    add_bullet(doc, "Queen & King Mate", "Execute the King and Queen checkmate against a lone King cleanly under tournament clock conditions.")
+    add_bullet(doc, "Single Rook Mate", "Drive an enemy King to the edge and deliver checkmate confidently with King and single Rook.")
+
+    doc.add_heading("Module 5: Board Vision & Legal Play (Tactical Awareness | 4 Outcomes)", level=2)
+    add_p(doc, "Students build tournament scorekeeping habits, eliminate one-move piece blunders, and evaluate every exchange mathematically:")
+    add_bullet(doc, "Game Recording", "Record complete tournament games legibly in standard algebraic notation for coach review and post-mortem analysis.")
+    add_bullet(doc, "Hanging Pieces", "Scan the board consistently to capture free opponent pieces and eliminate one-move blunders.")
+    add_bullet(doc, "Safe Captures", "Count attackers and defenders accurately before initiating any capture or combination.")
+    add_bullet(doc, "Evaluating Trades", "Judge piece trades objectively on active value and board control rather than swapping automatically.")
+
+    doc.add_heading("Module 6: Single-Move Tactics (Tactical Operations | 4 Outcomes)", level=2)
+    add_p(doc, "Students graduate into true tactical play by wielding the core weapons of chess: Forks, Pins, Skewers, and instant Checkmate patterns:")
+    add_bullet(doc, "The Fork", "Spot and execute decisive Knight, Pawn, and major-piece forks hitting two targets simultaneously.")
+    add_bullet(doc, "The Pin", "Wield absolute and relative pins to freeze key defenders and win material cleanly.")
+    add_bullet(doc, "The Skewer", "Deploy long-range skewers across ranks, files, and diagonals to win high-value enemy pieces.")
+    add_bullet(doc, "Mate-in-One", "Find forcing checkmates in one move swiftly and reliably in live games.")
+
+    add_diagram(doc, "diag_beginner_modules.png", "The Foundational Bedrock: Modules 1 to 6 Progression Flow (0 to 1000 Elo)")
+
+    doc.add_page_break()
+
+    # ==========================================
+    # PART 2: ACTIVE-LEARNING INFRASTRUCTURE
+    # ==========================================
+    doc.add_heading("PART 2: Technical Infrastructure & Active-Learning Environment", level=1)
+    add_p(doc, "To succeed in solo self-study without external coaching, the improver must build an uncompromising physical and digital environment that eliminates superficial guessing and screen habits:")
 
     doc.add_heading("1. Strict Physical Tournament Board Discipline", level=2)
     add_bullet(doc, "Staunton Wooden Board (#5 or #6)", "All tactical problem solving, chapter lecture replays, and calculation drills must occur on a full-sized wooden board on your desk. Never calculate Yusupov exercises directly from a 2D screen or by casually glancing at diagrams.")
@@ -309,20 +371,20 @@ def generate_yusupov_solo_document():
     doc.add_page_break()
 
     # ==========================================
-    # PART 2: THE 4-MONTH PREPARATORY BRIDGE
+    # PART 3: THE 4-MONTH PREPARATORY BRIDGE
     # ==========================================
-    doc.add_heading("PART 2: Phase 1 — The Mandatory 4-Month Bridge (1350 -> 1550+ Elo)", level=1)
-    add_p(doc, "The #1 cause of failure in self-studying Yusupov is premature entry. Artur Yusupov labeled his Orange Series 'Fundamentals', but its actual diagnostic entry barrier is ~1500 FIDE. A 1350 Elo learner who starts Yusupov Orange directly will score 4/20 or 6/20 on early tests, leading to severe demoralization and quitting within 3 weeks.")
-    add_p(doc, "Phase 1 constructs the prerequisite tactical vocabulary, game flow, and endgame foundation over 4 structured months:")
+    doc.add_heading("PART 3: Phase 1 — The Developing & Intermediate Bridge (1000 -> 1550+ Elo)", level=1)
+    add_p(doc, "The #1 cause of failure in self-studying Yusupov is premature entry. Artur Yusupov labeled his Orange Series 'Fundamentals', but its actual diagnostic entry barrier is ~1500 FIDE. An adult learner who has just finished basic rules or sits at 1000-1350 Elo will score 4/20 or 6/20 on early tests, leading to severe demoralization and quitting within 3 weeks.")
+    add_p(doc, "Phase 1 constructs the prerequisite multi-move tactical vocabulary, game flow, and endgame foundation over 4 structured months:")
 
     doc.add_heading("1. Month-by-Month Bridge Curriculum", level=2)
-    add_bullet(doc, "Month 1: Foundational Tactical Motifs & Repertoire Lock", "Core Text: Peter Giannatos, 'Everyone's First Chess Workbook' (Chapters 1-8). Focus: Pins, forks, double attacks, skewers. Action: Input and freeze Queen's Gambit, Caro-Kann, and Slav 6-8 move trees in ChessBase.")
+    add_bullet(doc, "Month 1: Multi-Move Tactical Motifs & Repertoire Lock", "Core Text: Peter Giannatos, 'Everyone's First Chess Workbook' (Chapters 1-8). Focus: Multi-move pins, forks, double attacks, skewers. Action: Input and freeze Queen's Gambit, Caro-Kann, and Slav 6-8 move trees in ChessBase.")
     add_bullet(doc, "Month 2: Game Flow, Classical Attacks & Basic Endgames", "Texts: Giannatos (Chapters 9-16: discovered attacks, removing the guard, deflection) + Irving Chernev, 'Logical Chess: Move by Move' (Games 1-12 via ChessBase Replay Training, guess-the-move) + Jeremy Silman, 'Complete Endgame Course' (Part 2: Class E).")
     add_bullet(doc, "Month 3: Dynamic Calculation & Intermediate Endgames", "Texts: Giannatos (Chapters 17-23: clearance sacrifices, pawn promotion breakthroughs) + Chernev (Games 13-25) + Silman (Part 3: Class D: King & Pawn opposition, key squares).")
     add_bullet(doc, "Month 4: Consolidation & The Diagnostic Gate", "Texts: Chernev (Games 26-33) + Woodpecker re-solve of all positions in 'My_Missed_Tactics.cbh' (target: >= 90% accuracy).")
 
     doc.add_heading("2. The Phase 1 Diagnostic Gate (Readiness Verification)", level=2)
-    add_p(doc, "Before purchasing or opening Yusupov Orange Book 1, the player must pass this strict gate:")
+    add_p(doc, "Before purchasing or opening Yusupov Orange Book 1, the player must pass this strict diagnostic gate:")
     add_bullet(doc, "Gate Test", "Set up Chapter 1 of 'Build Up Your Chess 1' on the physical board under strict 60-minute exam conditions.")
     add_bullet(doc, "Passing Score", "Score >= 10/20 points using strict Soviet grading (0 credit if opponent defense missed).")
     add_bullet(doc, "Outcome", "If passed: Unlocks Phase 2 (Tier 1 Orange). If failed: Spend 2 additional weeks re-solving Giannatos Chapters 10-23 and re-test on Chapter 2.")
@@ -336,9 +398,9 @@ def generate_yusupov_solo_document():
     doc.add_page_break()
 
     # ==========================================
-    # PART 3: THE 10-BOOK SYLLABUS ARCHITECTURE
+    # PART 4: THE 10-BOOK SYLLABUS ARCHITECTURE
     # ==========================================
-    doc.add_heading("PART 3: The Complete 10-Book Syllabus Architecture (24-Month Roadmap)", level=1)
+    doc.add_heading("PART 4: The Complete 10-Book Syllabus Architecture (24-Month Roadmap)", level=1)
     add_p(doc, "Artur Yusupov's award-winning course spans 10 volumes, 216 instructional chapters, and 2,592 deeply annotated test problems divided into three progressive tiers:")
 
     doc.add_heading("1. Tier 1: Fundamentals — The Orange Series (Months 5–12)", level=2)
@@ -364,14 +426,14 @@ def generate_yusupov_solo_document():
     add_bullet(doc, "Book 10: Chess Evolution 3 — Mastery", "24 chapters, 288 exercises. Focus: Grandmaster conversion technique, complex theoretical endgames, psychological toughness.")
     add_bullet(doc, "Competitive Transition", "Transition from online Rapid games to serious classical FIDE OTB weekend tournaments.")
 
-    add_diagram(doc, "diag_yusupov_phases.png", "The 24-Month 10-Book Master Roadmap (Bridge -> Orange -> Blue -> Green)")
+    add_diagram(doc, "diag_yusupov_phases.png", "The Complete Progression Continuum (Foundations -> Bridge -> Orange -> Blue -> Green)")
 
     doc.add_page_break()
 
     # ==========================================
-    # PART 4: THE CHAPTER PROTOCOL & QUARANTINE
+    # PART 5: THE CHAPTER PROTOCOL & QUARANTINE
     # ==========================================
-    doc.add_heading("PART 4: The 4-Step Chapter Examination Protocol & Quarantine System", level=1)
+    doc.add_heading("PART 5: The 4-Step Chapter Examination Protocol & Quarantine System", level=1)
     add_p(doc, "Every single chapter across all 10 volumes must be executed under rigorous laboratory conditions. Adhering to this protocol is what separates successful masters from players who quit:")
 
     doc.add_heading("1. The 4-Step Examination Protocol", level=2)
@@ -391,9 +453,9 @@ def generate_yusupov_solo_document():
     doc.add_page_break()
 
     # ==========================================
-    # PART 5: DAILY & WEEKLY TRAINING BLUEPRINT
+    # PART 6: DAILY & WEEKLY TRAINING BLUEPRINT
     # ==========================================
-    doc.add_heading("PART 5: Daily & Weekly Training Blueprint for Busy Adults", level=1)
+    doc.add_heading("PART 6: Daily & Weekly Training Blueprint for Busy Adults", level=1)
     add_p(doc, "Self-study success depends on consistency rather than sporadic marathon sessions. The daily 75-90 minute routine is built around the enforced 80/20 training rule:")
 
     doc.add_heading("1. The Daily 75–90 Minute Active Circuit", level=2)
@@ -427,13 +489,13 @@ def generate_yusupov_solo_document():
     doc.add_page_break()
 
     # ==========================================
-    # PART 6: BURNOUT PREVENTION & TROUBLESHOOTING
+    # PART 7: BURNOUT PREVENTION & TROUBLESHOOTING
     # ==========================================
-    doc.add_heading("PART 6: Solo Adult Burnout Prevention & Troubleshooting Playbook", level=1)
+    doc.add_heading("PART 7: Solo Adult Burnout Prevention & Troubleshooting Playbook", level=1)
     add_p(doc, "Adult improvers face unique challenges: cognitive fatigue after work, busy schedules, and fragile chess egos. Here is how to diagnose and overcome the 4 fatal traps:")
 
     doc.add_heading("1. The Four Fatal Traps & Antidotes", level=2)
-    add_bullet(doc, "Trap 1: The 'Orange Shock' (Early Demoralization)", "Cause: Starting Yusupov Orange at 1350 Elo and scoring 4/20. Antidote: Stop immediately. Complete the Phase 1 Bridge (Giannatos + Chernev + Silman) to build 1550+ armor before resuming.")
+    add_bullet(doc, "Trap 1: The 'Orange Shock' (Early Demoralization)", "Cause: Starting Yusupov Orange at 1000-1350 Elo and scoring 4/20. Antidote: Stop immediately. Complete Phase 0 (Modules 1-6) and Phase 1 Bridge (Giannatos + Chernev + Silman) to build 1550+ armor before resuming.")
     add_bullet(doc, "Trap 2: The 'Rush Trap' (Pacing Overload)", "Cause: Trying to finish 1 book per month. 24 chapters x 12 complex problems = 288 master positions. Rushing destroys retention. Antidote: Adopt a sustainable pace of 1 chapter per 1.5 to 2 weeks. Finishing all 10 books in 24 months is a world-class achievement.")
     add_bullet(doc, "Trap 3: The 'Screen Trap' (Passive Skimming)", "Cause: Reading Yusupov on Kindle or tablet without setting up pieces. Yields zero visualization muscle. Antidote: Board and notebook only. If the board is not set up, do not study.")
     add_bullet(doc, "Trap 4: The 'Engine Trap' (Instant Feedback Addiction)", "Cause: Checking Stockfish immediately after playing or solving. Destroys independent analytical confidence. Antidote: Total engine ban. Identify errors with your own brain during human post-mortem first; turn on Stockfish only for the final 5 minutes to catch tactical oversights.")
@@ -446,12 +508,12 @@ def generate_yusupov_solo_document():
     doc.add_page_break()
 
     # ==========================================
-    # PART 7: EXECUTION BLUEPRINT & 30-DAY LAUNCH
+    # PART 8: EXECUTION BLUEPRINT & 30-DAY LAUNCH
     # ==========================================
-    doc.add_heading("PART 7: The Four Cardinal Rules & Immediate 30-Day Launch Checklist", level=1)
-    add_p(doc, "Commit these non-negotiable principles to memory before opening your first chess book:")
+    doc.add_heading("PART 8: The Four Cardinal Rules & Immediate 30-Day Launch Checklist", level=1)
+    add_p(doc, "Commit these non-negotiable principles to memory before beginning your chess study:")
 
-    doc.add_heading("1. The Four Cardinal Rules of Yusupov Mastery", level=2)
+    doc.add_heading("1. The Four Cardinal Rules of Chess Mastery", level=2)
     add_bullet(doc, "Rule 1: Physical Board & Written Lines Only", "Candidate variations, candidate moves, and opponent defensive refutations must be recorded in ink before touching pieces.")
     add_bullet(doc, "Rule 2: Absolute 7-Day Quarantine Retest Honesty", "Scores below 10/20 must be logged into 'Yusupov_Retests.cbh' and locked for exactly 7 days. Never re-solve immediately after checking answers.")
     add_bullet(doc, "Rule 3: Enforce the 80/20 Training Split", "80% of weekly training time spent in active physical board calculation & Rapid play; exactly 20% in post-mortem review and blunder logging.")
@@ -459,13 +521,13 @@ def generate_yusupov_solo_document():
 
     doc.add_heading("2. Immediate 30-Day Launch Action Items (Day 1 to 30 Checklist)", level=2)
     add_bullet(doc, "Days 1-3: Hardware & Environment Setup", "Set up Staunton #5/#6 wooden tournament board on desk. Initialize ChessBase 5-database suite ('My_Games.cbh', 'Repertoire_White.cbh', 'Repertoire_Black.cbh', 'My_Missed_Tactics.cbh', 'Yusupov_Retests.cbh'). Purchase physical notebook and timer.")
-    add_bullet(doc, "Days 4-7: Opening Triad Minimum Viable Trees", "Input and save 6-8 move core skeleton trees in ChessBase: (1) Queen's Gambit (1.d4 d5 2.c4), (2) Caro-Kann (1.e4 c6 2.d4 d5), (3) Slav Defense (1.d4 d5 2.c4 c6). Freeze opening study completely.")
-    add_bullet(doc, "Days 8-20: Bridge Phase Tactical Ignition", "Solve Chapters 1-8 of Peter Giannatos's 'Everyone's First Chess Workbook' on the physical board. Write all solution variations down.")
+    add_bullet(doc, "Days 4-10: Foundational Mastery Check (Modules 1-6)", "Audit Modules 1-6. Verify 5-second board orientation, 32-piece setup, coordinates fluency, castling/en passant legal checks, CPR defense against check, and K+Q / K+R checkmate execution.")
+    add_bullet(doc, "Days 11-20: Opening Triad Lock & Bridge Tactical Ignition", "Input and save 6-8 move core skeleton trees in ChessBase: (1) Queen's Gambit (1.d4 d5 2.c4), (2) Caro-Kann (1.e4 c6 2.d4 d5), (3) Slav Defense (1.d4 d5 2.c4 c6). Solve Chapters 1-8 of Peter Giannatos's 'Everyone's First Chess Workbook' on the physical board.")
     add_bullet(doc, "Days 21-30: Bridge Phase Game Flow & Classical Play", "Replay Games 1-6 of Chernev's 'Logical Chess' via ChessBase Replay Training. Play 1x 15+10 Rapid tournament game every other day (Opening Triad only); conduct immediate human post-mortems and harvest all blunders into 'My_Missed_Tactics.cbh'.")
 
     # Save
     doc.save(DOCX_OUT)
-    print(f"Successfully generated solo adult Yusupov master document at {DOCX_OUT}")
+    print(f"Successfully generated complete beginner-to-master document at {DOCX_OUT}")
 
 if __name__ == "__main__":
     generate_yusupov_solo_document()

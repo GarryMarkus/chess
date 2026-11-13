@@ -1,0 +1,10 @@
+flowchart TD
+    subgraph ROW1 ["STAGE 1: MECHANICS & RULES (0 - 500 ELO)"]
+        direction LR
+        M1["Module 1: Board & Setup<br/>* White on right & 32-piece setup<br/>* Coordinates (e4, f7) & notation (K,Q,R,B,N)<br/>* Setup troubleshooting before clocks"] --> M2["Module 2: Piece Dynamics<br/>* R, B, Q, K, N, P legal mechanics<br/>* Pawn 2-square push & diagonal captures<br/>* Material point values (P1, N3, B3, R5, Q9)"] --> M3["Module 3: Special Rules & Check<br/>* Pawn promotion & castling (4 rules)<br/>* En passant immediate capture<br/>* Identifying check & CPR escapes"]
+    end
+    subgraph ROW2 ["STAGE 2: TERMINATIONS, VISION & TACTICS (500 - 1000 ELO)"]
+        direction LR
+        M4["Module 4: Game Terminations<br/>* Checkmate vs stalemate distinction<br/>* Tournament draw conditions<br/>* Ladder, King+Queen & King+Rook mates"] --> M5["Module 5: Board Vision & Legal Play<br/>* Algebraic scorekeeping on scoresheets<br/>* Hanging pieces & 1-move blunder arrest<br/>* Safe captures & counting trades"] --> M6["Module 6: Single-Move Tactics<br/>* The Fork (Knight, Pawn, Major pieces)<br/>* The Pin (Absolute & Relative)<br/>* The Skewer & Mate-in-1 patterns"]
+    end
+    ROW1 ==> ROW2
