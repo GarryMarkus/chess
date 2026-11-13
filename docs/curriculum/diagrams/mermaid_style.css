@@ -1,0 +1,21 @@
+
+.node text {
+    font-family: 'Consolas', monospace !important;
+    font-size: 15px !important;
+    font-weight: 600 !important;
+}
+.node .label {
+    font-family: 'Consolas', monospace !important;
+    font-size: 15px !important;
+}
+.cluster-label text, .cluster .label {
+    font-family: 'Consolas', monospace !important;
+    font-size: 16px !important;
+    font-weight: bold !important;
+    fill: #0F4C81 !important;
+}
+.edgeLabel {
+    font-family: 'Consolas', monospace !important;
+    font-size: 13px !important;
+    background-color: white !important;
+}

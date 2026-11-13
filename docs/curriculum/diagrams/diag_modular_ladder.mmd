@@ -1,6 +1,10 @@
 flowchart TD
-    ST1["Stage 1: Absolute Beginner (0–800 Elo)<br/>• The Steps Method: Step 1 | Polgar 5334 (Mate-in-1)<br/>• Basic mating nets, board literacy, legal moves"] --> ST2["Stage 2: Developing Player (800–1200 Elo)<br/>• Everyone's First Chess Workbook (Giannatos) | Seirawan Series<br/>• 2-move tactics, opening principles, stop 1-move blunders"]
-    ST2 --> ST3["★ STAGE 3: INTERMEDIATE CLUB PLAYER (1200–1500 Elo) [PERSONAL ENTRY POINT]<br/>• Logical Chess: Move by Move (Chernev via Replay Training)<br/>• Silman's Complete Endgame Course (Parts 1–3: Class E, D, C)<br/>• The Woodpecker Method: Easy Section (222 puzzles, 4–5 cycles)<br/>• Opening Triad 6–8 Move Skeletons Locked in ChessBase"]
-    ST3 --> ST4["Stage 4: Strong Club Competitor (1500–1800 Elo)<br/>• Simple Chess (Stean) -> How to Reassess Your Chess (Silman)<br/>• 100 Endgames You Must Know (De la Villa) | Woodpecker Intermediate (760)"]
-    ST4 --> ST5["Stage 5: Advanced Tournament Player (1800–2100+ Elo)<br/>• Mastering Chess Strategy (Hellsten) | Pump Up Your Rating (Axel Smith)<br/>• Prophylaxis, candidate-move hygiene, dynamic sacrifices"]
-    ST5 --> ST6["Stage 6: Master Candidate & Beyond (2100–2300+ Elo)<br/>• Gelfand Positional Decision Making | Dvoretsky's Endgame Manual<br/>• Zurich 1953 & My 60 Memorable Games | FIDE Title Play"]
+    subgraph TIER1 ["TIER I: NOVICE TO CLUB FOUNDATIONS (0 – 1500 ELO)"]
+        direction LR
+        ST1["Stage 1: Beginner (0–800)<br/>• Steps Method 1<br/>• Polgár 5334 (Mate-in-1)<br/>• Coordinate literacy, mates"] --> ST2["Stage 2: Developing (800–1200)<br/>• Giannatos Workbook<br/>• Seirawan Winning Chess<br/>• 2-move tactics, no blunders"] --> ST3["★ STAGE 3: INTERMEDIATE (1200–1500)<br/>[PERSONAL ENTRY POINT]<br/>• Chernev Logical Chess (Replay)<br/>• Silman Endgames Parts 1–3<br/>• Woodpecker Easy (222 puzzles)"]
+    end
+    subgraph TIER2 ["TIER II: COMPETITOR TO MASTER CANDIDATE (1500 – 2300+ ELO)"]
+        direction LR
+        ST4["Stage 4: Club Competitor (1500–1800)<br/>• Simple Chess (Stean)<br/>• Silman Reassess Your Chess<br/>• 100 Endgames (De la Villa)<br/>• Woodpecker Intermediate (760)"] --> ST5["Stage 5: Tournament (1800–2100)<br/>• Mastering Strategy (Hellsten)<br/>• Pump Up Your Rating (Smith)<br/>• Prophylaxis & candidate trees"] --> ST6["Stage 6: Master (2100–2300+)<br/>• Gelfand Positional Decision<br/>• Dvoretsky Endgame Manual<br/>• Zurich 1953 & Fischer Classics"]
+    end
+    TIER1 ==> TIER2

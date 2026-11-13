@@ -1,18 +1,14 @@
 graph TD
-    subgraph S1 ["Physical Tournament Board"]
-        PB["Full-Sized Wooden Board (Staunton #5/#6)<br/>• Strict No-Touch Calculation Discipline<br/>• Written Candidate Lines in Notebook"]
+    subgraph T1 ["1. PHYSICAL TOURNAMENT BOARD"]
+        PB["Full Wooden Board (Staunton #5/#6)<br/>• Strict No-Touch Calculation<br/>• Written Candidate Lines in Notebook"]
     end
-    subgraph S2 ["ChessBase 5-Database Ecosystem"]
-        DB1["My_Games.cbh<br/>Serious Rapid & Classical Games"]
-        DB2["Repertoire_White.cbh<br/>Queen's Gambit Frozen Skeleton"]
-        DB3["Repertoire_Black.cbh<br/>Caro-Kann & Slav Skeletons"]
-        DB4["My_Missed_Tactics.cbh<br/>Personal Blunder Re-solve Loop"]
-        DB5["Yusupov_Retests.cbh<br/>7-Day Quarantine Retest Bank"]
+    subgraph T2 ["2. CHESSBASE 5-DB ARCHITECTURE"]
+        direction LR
+        D1["My_Games.cbh<br/>Rapid & Classical"] --- D2["Repertoire.cbh<br/>Frozen Trees"] --- D3["Tactics.cbh<br/>Blunder Loops"]
     end
-    subgraph S3 ["Classical Opening Triad (6-8 Moves)"]
-        OP1["White: Queen's Gambit<br/>1.d4 d5 2.c4"]
-        OP2["Black vs 1.e4: Caro-Kann<br/>1.e4 c6 2.d4 d5"]
-        OP3["Black vs 1.d4/c4/Nf3: Slav<br/>1.d4 d5 2.c4 c6"]
+    subgraph T3 ["3. CLASSICAL OPENING TRIAD (6–8 MOVES)"]
+        direction LR
+        O1["Queen's Gambit (1.d4 d5 2.c4)<br/>Central Space & Education"] --- O2["Caro-Kann (1.e4 c6)<br/>Solid Spine, Breaks"] --- O3["Slav (1.d4 d5 2.c4 c6)<br/>Harmonious Setup"]
     end
-    PB <--> S2
-    S2 <--> S3
+    T1 ==> T2
+    T2 ==> T3
