@@ -75,27 +75,16 @@ def build_presentation():
         remove_shadow(line)
 
     def add_footer(slide, current_slide, total_slides=16):
-        tb = slide.shapes.add_textbox(Inches(0.8), Inches(7.08), Inches(11.733), Inches(0.28))
-        tf = tb.text_frame
-        tf.word_wrap = True
-        tf.margin_left = tf.margin_top = tf.margin_right = tf.margin_bottom = 0
-        p = tf.paragraphs[0]
-        
-        r1 = p.add_run()
-        r1.text = "Complete Chess Master Curriculum  |  Foundations (0 Elo) to Master (2100+ Elo)  |  Consolas Monospace"
-        r1.font.name = FONT_FAMILY
-        r1.font.size = Pt(8.5)
-        r1.font.color.rgb = C_MUTED
-        
-        tb_num = slide.shapes.add_textbox(Inches(10.5), Inches(7.08), Inches(2.0), Inches(0.28))
+        tb_num = slide.shapes.add_textbox(Inches(0.8), Inches(7.08), Inches(11.733), Inches(0.28))
         tf_num = tb_num.text_frame
+        tf_num.word_wrap = True
+        tf_num.margin_left = tf_num.margin_top = tf_num.margin_right = tf_num.margin_bottom = 0
         p_num = tf_num.paragraphs[0]
-        p_num.alignment = PP_ALIGN.RIGHT
+        p_num.alignment = PP_ALIGN.CENTER
         r_num = p_num.add_run()
         r_num.text = f"Slide {current_slide:02d} / {total_slides:02d}"
         r_num.font.name = FONT_FAMILY
         r_num.font.size = Pt(8.5)
-        r_num.font.bold = True
         r_num.font.color.rgb = C_MUTED
 
     def add_card_content(slide, left, top, width, height, title, items, title_color=C_SLATE_DARK, bg_color=C_BG_LIGHT, border_color=C_BORDER, font_size=8.8, lead_size=9.2):
@@ -879,8 +868,9 @@ def build_presentation():
     tb16_f = s16.shapes.add_textbox(Inches(0.8), Inches(7.08), Inches(11.733), Inches(0.28))
     tf16_f = tb16_f.text_frame
     p16_f = tf16_f.paragraphs[0]
+    p16_f.alignment = PP_ALIGN.CENTER
     r16_f = p16_f.add_run()
-    r16_f.text = "Complete Chess Master Curriculum  |  Slide 16 of 16  |  Consolas Monospace Edition"
+    r16_f.text = "Slide 16 / 16"
     r16_f.font.name = FONT_FAMILY
     r16_f.font.size = Pt(8.5)
     r16_f.font.color.rgb = RGBColor(0x64, 0x74, 0x8B)
