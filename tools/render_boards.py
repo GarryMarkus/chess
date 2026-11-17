@@ -32,7 +32,8 @@ def get_cached_assets(config):
         _board_cache[board_path] = Image.open(board_path).convert('RGBA')
 
     base_board = _board_cache[board_path]
-    border_offset_px = int(config.get('border_offset_px', 70 if is_grayscale else 0))
+    default_border = 35 if base_board.width <= 1000 else 70
+    border_offset_px = int(config.get('border_offset_px', default_border))
     b_w = base_board.width
     square_size = (b_w - 2 * border_offset_px) // 8 if border_offset_px > 0 else b_w // 8
     piece_size = int(square_size * 0.95)
@@ -130,7 +131,8 @@ def create_board(fen, output_path, config, csl=None, cal=None):
     base_board_img, piece_images, font = get_cached_assets(config)
     board_img = base_board_img.copy()
 
-    border_offset_px = int(config.get('border_offset_px', 70 if is_grayscale else 0))
+    default_border = 35 if base_board_img.width <= 1000 else 70
+    border_offset_px = int(config.get('border_offset_px', default_border))
     b_w = base_board_img.width
     square_size = (b_w - 2 * border_offset_px) // 8 if border_offset_px > 0 else b_w // 8
     piece_size = int(square_size * 0.95)
@@ -199,8 +201,10 @@ def create_board(fen, output_path, config, csl=None, cal=None):
             y_center = margin_top + 1600 + margin_bottom // 2
             draw.text((x_center - w // 2, y_center - h // 2 - bbox[1]), f_char, fill=text_color, font=font)
 
+    final_rgb = final_img.convert('RGB')
+    final_pal = final_rgb.quantize(colors=256, method=Image.Quantize.MEDIANCUT)
     os.makedirs(os.path.dirname(os.path.abspath(output_path)), exist_ok=True)
-    final_img.save(output_path)
+    final_pal.save(output_path, format='PNG', optimize=True)
 
 
 if __name__ == '__main__':

@@ -34,12 +34,12 @@ def main():
 
     color_config = dict(base_config)
     color_config["board_image"] = "resources/boards/board_dark_bordered.png"
-    color_config["border_offset_px"] = 70
+    color_config["border_offset_px"] = int(base_config.get("border_offset_px", 35))
     color_config["grayscale"] = False
 
     gray_config = dict(base_config)
     gray_config["board_image"] = "resources/boards/board_grayscale_bordered.png"
-    gray_config["border_offset_px"] = 70
+    gray_config["border_offset_px"] = int(base_config.get("border_offset_px", 35))
     gray_config["grayscale"] = True
 
     count = 0

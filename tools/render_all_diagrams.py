@@ -100,7 +100,7 @@ def render_chapter_diagrams(ch_dir: str, config: dict, out_dir: Optional[str] = 
     if grayscale:
         active_config["grayscale"] = True
         active_config["board_image"] = "resources/boards/board_grayscale_bordered.png"
-        active_config["border_offset_px"] = 70
+        active_config["border_offset_px"] = int(config.get("border_offset_px", 35))
 
     for diag_id, fen in fens.items():
         out_path = os.path.join(out_dir, f"{diag_id}.png")
@@ -124,7 +124,7 @@ def main():
     if args.grayscale:
         config["grayscale"] = True
         config["board_image"] = "resources/boards/board_grayscale_bordered.png"
-        config["border_offset_px"] = 70
+        config["border_offset_px"] = int(config.get("border_offset_px", 35))
 
     print("=======================================================")
     print("RE-RENDERING CHESS DIAGRAMS WITH ACTIVE ASSETS")

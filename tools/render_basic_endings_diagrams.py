@@ -35,12 +35,12 @@ def main():
 
     color_config = dict(base_config)
     color_config["board_image"] = "resources/boards/board_dark_bordered.png"
-    color_config["border_offset_px"] = 70
+    color_config["border_offset_px"] = int(base_config.get("border_offset_px", 35))
     color_config["grayscale"] = False
 
     gray_config = dict(base_config)
     gray_config["board_image"] = "resources/boards/board_grayscale_bordered.png"
-    gray_config["border_offset_px"] = 70
+    gray_config["border_offset_px"] = int(base_config.get("border_offset_px", 35))
     gray_config["grayscale"] = True
 
     count = 0
@@ -54,12 +54,9 @@ def main():
         data = diags[s_id]
         fen = data["fen"]
 
-        # Render color board and resize to 900x900 for print optimization
+        # Render color board
         color_out = os.path.join(color_dir, f"{diag_id}.png")
         create_board(fen, color_out, color_config)
-        with Image.open(color_out) as im:
-            im_resized = im.resize((900, 900), Image.Resampling.LANCZOS)
-            im_resized.save(color_out, optimize=True)
 
         # Render grayscale board (already compact)
         gray_out = os.path.join(gray_dir, f"{diag_id}.png")
