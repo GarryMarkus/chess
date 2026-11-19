@@ -66,9 +66,7 @@ Ne6
 { Guided Exercise 9-1 (Book Ex. 239): Black to move. The bishop on b3 aligns with White's king on d1. Move the rook with check to round up the queen on a5. [%csl Gd1,Qa5][%cal Gc2c5,Gb3d1,Gc5a5] }
 1... Rc5+
 { Black moves the rook to c5, delivering a discovered check from the bishop on b3 while attacking the queen on a5. [%csl Kd1,Qa5][%cal Rb3d1,Rc5a5] }
-2. Ke1 { White steps the king out of check, but the queen is lost. } ( 2. Kd2
-{ Stepping toward the center does not prevent the queen capture. } 2... Rxa5
-{ Black captures the queen with an overwhelming advantage. } ) 2... Rxa5
+2. Ke1 { White steps the king out of check, but the queen is lost. } 2... Rxa5
 { Black captures the queen and holds a decisive material lead. Award 1 point. }
 0-1
 
@@ -90,9 +88,7 @@ Ne6
 { Exercise 9-2 (Book Ex. 240): White to move. White's rook on b7 targets Black's king on f7 along the seventh rank. Find a discovered check that snares Black's active rook on c2. [%csl Kf7,Rc2][%cal Gd7f5,Gb7f7,Gf5c2] }
 1. Bf5+
 { By moving the bishop to f5, White delivers a discovered check along the seventh rank and directly attacks the rook on c2. [%csl Kf7,Rc2][%cal Rb7f7,Rf5c2] }
-1... Kf8 { Black's king retreats from the check. } ( 1... Ke8
-{ Retreating toward the center leaves the c2-rook completely unguarded. } 2.
-Bxc2 { White secures the full rook. } ) 2. Bxc2
+1... Kf8 { Black's king retreats from the check. } 2. Bxc2
 { White captures the rook and secures a winning position. Award 1 point. } 1-0
 
 
@@ -113,9 +109,7 @@ Bxc2 { White secures the full rook. } ) 2. Bxc2
 { Exercise 9-3 (Book Ex. 241): Black to move. The dark-squared bishop on e2 lines up against White's king on b5. Unleash a discovered check while attacking White's rook on e5. [%csl Kb5,Re5][%cal Gc4e4,Ge2b5,Ge4e5] }
 1... Re4+
 { Black swings the rook to e4, shielding the bishop, delivering a discovered check, and counterattacking the rook on e5. [%csl Kb5,Re5][%cal Re2b5,Re4e5] }
-2. Kc6 { The king moves out of check. } ( 2. Kb6
-{ Stepping back to b6 fails to save the exposed rook. } 2... Rxe5
-{ Black captures the rook cleanly. } ) 2... Rxe5
+2. Kc6 { The king moves out of check. } 2... Rxe5
 { Black captures the rook and converts the material advantage easily. Award 1 point. }
 0-1
 
@@ -179,9 +173,7 @@ Bxc2 { White secures the full rook. } ) 2. Bxc2
 { Exercise 9-6 (Book Ex. 244): Black to move. The light-squared bishop on c8 points directly toward White's king on g4. Use a discovered check to harvest the rook on c5. [%csl Kg4,Rc5][%cal Ge6e5,Gc8g4,Ge5c5] }
 1... Re5+
 { Black shifts the rook to e5 with discovered check from the bishop, simultaneously attacking the rook on c5. [%csl Kg4,Rc5][%cal Rc8g4,Re5c5] }
-2. Kf4 { White steps out of check. } ( 2. Kh4
-{ Stepping into the corner leaves the c5-rook undefended. } 2... Rxc5
-{ Black takes the rook cleanly. } ) 2... Rxc5
+2. Kf4 { White steps out of check. } 2... Rxc5
 { Black captures the rook, dismantling White's initiative. Award 1 point. } 0-1
 
 
@@ -202,9 +194,7 @@ Bxc2 { White secures the full rook. } ) 2. Bxc2
 { Exercise 9-7 (Book Ex. 245): White to move. White's queen on f3 aligns with Black's king on b7 along the long diagonal. Unleash a discovered check with the knight to win material. [%csl Kb7,Re8][%cal Gd5f6,Gf3b7,Gf6e8] }
 1. Nf6+
 { White springs the knight to f6, uncovering a diagonal check from the queen to Black's king while attacking the rook on e8. [%csl Kb7,Re8][%cal Rf3b7,Rf6e8] }
-1... Kc8 { Black's king moves out of check. } ( 1... Kb8
-{ Fleeing to b8 does not save the rook on e8. } 2. Nxe8
-{ White wins the rook cleanly. } ) 2. Nxe8
+1... Kc8 { Black's king moves out of check. } 2. Nxe8
 { White captures the rook and remains up a full piece with a winning position. Award 1 point. }
 1-0
 
@@ -226,9 +216,7 @@ Bxc2 { White secures the full rook. } ) 2. Bxc2
 { Exercise 9-8 (Book Ex. 246): Black to move. Black's queen on e7 looks through the pawn on e6 toward White's king on e1. Capture in the center with a discovered check to win a minor piece. [%csl Ke1,Bc4][%cal Ge6d5,Ge7e1,Gd5c4] }
 1... exd5+
 { Black captures the pawn, opening the e-file with discovered check while attacking the bishop on c4. [%csl Ke1,Bc4][%cal Re7e1,Rd5c4] }
-2. Be3 { White blocks the check with the bishop. } ( 2. Ne2
-{ Interposing the knight also drops the unprotected bishop. } 2... dxc4
-{ Black wins the bishop and enjoys a completely winning position. } ) 2... dxc4
+2. Be3 { White blocks the check with the bishop. } 2... dxc4
 { Black captures the bishop on c4, winning a clean minor piece. Award 1 point. }
 0-1
 
@@ -318,9 +306,7 @@ hxg6+ { White captures the queen with check, winning comfortably. } ) 2. exf6
 { Exercise 9-12 (Book Ex. 250): Black to move. The bishop on f5 points toward White's king on b1. Unleash a discovered check with the c2-rook to capture White's rook on f1. [%csl Kb1,Rf1][%cal Gc2f2,Gf5b1,Gf2f1] }
 1... Rf2+
 { Black shifts the rook to f2, delivering a discovered check from the bishop on f5 while attacking the rook on f1. [%csl Kb1,Rf1][%cal Rf5b1,Rf2f1] }
-2. Kc1 { White's king flees to c1. } ( 2. Ka1
-{ Stepping into the corner changes nothing. } 2... Rxf1+
-{ Black still captures the rook on f1 with check. } ) 2... Rxf1+
+2. Kc1 { White's king flees to c1. } 2... Rxf1+
 { Black captures the rook on f1 with check, giving Black two rooks, a bishop, and pawns for the queen. Award 1 point. }
 0-1
 
@@ -342,11 +328,7 @@ hxg6+ { White captures the queen with check, winning comfortably. } ) 2. exf6
 { Exercise 9-13 (Book Ex. 251): White to move. White's bishop on c3 points toward Black's king on h8. Discover a check with the knight to claim Black's queen on e7. [%csl Kh8,Qe7][%cal Gf6d5,Gc3h8,Gd5e7] }
 1. Nd5+
 { White leaps the knight to d5, uncovering a discovered check from the bishop on c3 while attacking the queen on e7. [%csl Kh8,Qe7][%cal Rc3h8,Rd5e7] }
-1... Kg8 { Black's king steps away from the diagonal check. } ( 1... Be5
-{ Interposing the bishop on the long diagonal drops the queen immediately. } 2.
-Qxe7 { White captures the queen and retains an overwhelming attack. } ) ( 1...
-e5 { Pushing the e-pawn to block the bishop leaves the queen defenseless. } 2.
-Nxe7 { White collects the queen with check. } ) 2. Nxe7+
+1... Kg8 { Black's king steps away from the diagonal check. } 2. Nxe7+
 { White captures the queen with check, winning the game comfortably. Award 1 point. }
 1-0
 
@@ -368,9 +350,7 @@ Nxe7 { White collects the queen with check. } ) 2. Nxe7+
 { Exercise 9-14 (Book Ex. 252): Black to move. The bishop on b6 lines up with White's king on f2. Swing the rook with discovered check to win the rook on h4. [%csl Kf2,Rh4][%cal Ge3h3,Gb6f2,Gh3h4] }
 1... Rh3+
 { Black swings the rook to h3, giving a discovered check from the bishop on b6 and attacking the rook on h4. [%csl Kf2,Rh4][%cal Rb6f2,Rh3h4] }
-2. Ke2 { White steps the king out of check. } ( 2. Kg2
-{ Moving toward the kingside does not protect the rook. } 2... Rxh4
-{ Black captures the rook cleanly. } ) 2... Rxh4
+2. Ke2 { White steps the king out of check. } 2... Rxh4
 { Black captures the rook and converts the piece advantage without difficulty. Award 1 point. }
 0-1
 
@@ -392,9 +372,7 @@ Nxe7 { White collects the queen with check. } ) 2. Nxe7+
 { Exercise 9-15 (Book Ex. 253): White to move. White's bishop on h5 aligns with Black's king on e8. Use a discovered check along the seventh rank to win the corner rook on h8. [%csl Ke8,Rh8][%cal Gf7h7,Gh5e8,Gh7h8] }
 1. Rxh7+
 { White captures the pawn on h7, uncovering a discovered check from the bishop on h5 and attacking the rook on h8. [%csl Ke8,Rh8][%cal Rh5e8,Rh7h8] }
-1... Kd8 { The king retreats to d8 to escape the check. } ( 1... Kf8
-{ Stepping toward the rook also fails to prevent the capture. } 2. Rxh8+
-{ White wins the rook with check. } ) 2. Rxh8+
+1... Kd8 { The king retreats to d8 to escape the check. } 2. Rxh8+
 { White captures the rook with check, winning significant material. Award 1 point. }
 1-0
 
@@ -416,9 +394,7 @@ Nxe7 { White collects the queen with check. } ) 2. Nxe7+
 { Exercise 9-16 (Book Ex. 254): White to move. White's queen on b3 shares the diagonal with Black's king on g8. Push the pawn with discovered check to win a minor piece. [%csl Kg8,Bd6][%cal Gc4c5,Gb3g8,Gc5d6] }
 1. c5+
 { White pushes the pawn to c5, uncovering a discovered check from the queen on b3 while attacking the bishop on d6. [%csl Kg8,Bd6][%cal Rb3g8,Rc5d6] }
-1... Kh8 { The king ducks into the corner. } ( 1... Rf7
-{ Interposing the rook does not save the bishop on d6. } 2. cxd6
-{ White wins the minor piece cleanly. } ) 2. cxd6
+1... Kh8 { The king ducks into the corner. } 2. cxd6
 { White captures the bishop, establishing a winning material superiority. Award 1 point. }
 1-0
 
@@ -440,9 +416,8 @@ Nxe7 { White collects the queen with check. } ) 2. Nxe7+
 { Exercise 9-17 (Book Ex. 255): White to move. White's bishop on c4 aligns with Black's king on g8. Deliver a discovered check with the rook to round up the d8-rook. [%csl Kg8,Rd8][%cal Gf7d7,Gc4g8,Gd7d8] }
 1. Rd7+
 { White moves the rook to d7, uncovering a diagonal check from the bishop on c4 while attacking the rook on d8. [%csl Kg8,Rd8][%cal Rc4g8,Rd7d8] }
-1... Nxc4 { Black eliminates the checking bishop as the best defense. } ( 1...
-Kh8 { Stepping into the corner walks into an instant checkmate. } 2. Rxd8+
-{ White checkmates the black king. } ) 2. Rxd8+
+1... Nxc4 { Black eliminates the checking bishop as the best defense. } 2.
+Rxd8+
 { White captures the rook with check, securing a winning material balance. Award 1 point. }
 1-0
 
@@ -489,9 +464,7 @@ Kh8 { Stepping into the corner walks into an instant checkmate. } 2. Rxd8+
 { Exercise 9-19 (Book Ex. 257): White to move. White's queen on d1 looks directly up the d-file at Black's king on d7. Capture with discovered check to claim the rook in the corner. [%csl Kd7,Rh8][%cal Gd6f7,Gd1d7,Gf7h8] }
 1. Nxf7+
 { White captures on f7 with the knight, opening the d-file with discovered check while attacking the rook on h8. [%csl Kd7,Rh8][%cal Rd1d7,Rf7h8] }
-1... Kc7 { Black's king moves to safety. } ( 1... Ke8
-{ Retreating to the eighth rank also fails to protect the rook on h8. } 2. Nxh8
-{ White claims the rook with an easily winning position. } ) 2. Nxh8
+1... Kc7 { Black's king moves to safety. } 2. Nxh8
 { White captures the rook, winning material and a dominant position. Award 1 point. }
 1-0
 

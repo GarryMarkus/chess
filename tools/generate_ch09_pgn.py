@@ -129,12 +129,6 @@ def build_all_games():
             ("Rc5+", "Black moves the rook to c5, delivering a discovered check from the bishop on b3 while attacking the queen on a5. [%csl Kd1,Qa5][%cal Rb3d1,Rc5a5]"),
             ("Ke1", "White steps the king out of check, but the queen is lost."),
             ("Rxa5", "Black captures the queen and holds a decisive material lead. Award 1 point.")
-        ],
-        sidelines=[
-            (0, [
-                ("Kd2", "Stepping toward the center does not prevent the queen capture."),
-                ("Rxa5", "Black captures the queen with an overwhelming advantage.")
-            ])
         ]
     )
     games.append(g3)
@@ -155,12 +149,6 @@ def build_all_games():
             ("Bf5+", "By moving the bishop to f5, White delivers a discovered check along the seventh rank and directly attacks the rook on c2. [%csl Kf7,Rc2][%cal Rb7f7,Rf5c2]"),
             ("Kf8", "Black's king retreats from the check."),
             ("Bxc2", "White captures the rook and secures a winning position. Award 1 point.")
-        ],
-        sidelines=[
-            (0, [
-                ("Ke8", "Retreating toward the center leaves the c2-rook completely unguarded."),
-                ("Bxc2", "White secures the full rook.")
-            ])
         ]
     )
     games.append(g4)
@@ -181,12 +169,6 @@ def build_all_games():
             ("Re4+", "Black swings the rook to e4, shielding the bishop, delivering a discovered check, and counterattacking the rook on e5. [%csl Kb5,Re5][%cal Re2b5,Re4e5]"),
             ("Kc6", "The king moves out of check."),
             ("Rxe5", "Black captures the rook and converts the material advantage easily. Award 1 point.")
-        ],
-        sidelines=[
-            (0, [
-                ("Kb6", "Stepping back to b6 fails to save the exposed rook."),
-                ("Rxe5", "Black captures the rook cleanly.")
-            ])
         ]
     )
     games.append(g5)
@@ -244,12 +226,6 @@ def build_all_games():
             ("Re5+", "Black shifts the rook to e5 with discovered check from the bishop, simultaneously attacking the rook on c5. [%csl Kg4,Rc5][%cal Rc8g4,Re5c5]"),
             ("Kf4", "White steps out of check."),
             ("Rxc5", "Black captures the rook, dismantling White's initiative. Award 1 point.")
-        ],
-        sidelines=[
-            (0, [
-                ("Kh4", "Stepping into the corner leaves the c5-rook undefended."),
-                ("Rxc5", "Black takes the rook cleanly.")
-            ])
         ]
     )
     games.append(g8)
@@ -270,12 +246,6 @@ def build_all_games():
             ("Nf6+", "White springs the knight to f6, uncovering a diagonal check from the queen to Black's king while attacking the rook on e8. [%csl Kb7,Re8][%cal Rf3b7,Rf6e8]"),
             ("Kc8", "Black's king moves out of check."),
             ("Nxe8", "White captures the rook and remains up a full piece with a winning position. Award 1 point.")
-        ],
-        sidelines=[
-            (0, [
-                ("Kb8", "Fleeing to b8 does not save the rook on e8."),
-                ("Nxe8", "White wins the rook cleanly.")
-            ])
         ]
     )
     games.append(g9)
@@ -296,12 +266,6 @@ def build_all_games():
             ("exd5+", "Black captures the pawn, opening the e-file with discovered check while attacking the bishop on c4. [%csl Ke1,Bc4][%cal Re7e1,Rd5c4]"),
             ("Be3", "White blocks the check with the bishop."),
             ("dxc4", "Black captures the bishop on c4, winning a clean minor piece. Award 1 point.")
-        ],
-        sidelines=[
-            (0, [
-                ("Ne2", "Interposing the knight also drops the unprotected bishop."),
-                ("dxc4", "Black wins the bishop and enjoys a completely winning position.")
-            ])
         ]
     )
     games.append(g10)
@@ -388,12 +352,6 @@ def build_all_games():
             ("Rf2+", "Black shifts the rook to f2, delivering a discovered check from the bishop on f5 while attacking the rook on f1. [%csl Kb1,Rf1][%cal Rf5b1,Rf2f1]"),
             ("Kc1", "White's king flees to c1."),
             ("Rxf1+", "Black captures the rook on f1 with check, giving Black two rooks, a bishop, and pawns for the queen. Award 1 point.")
-        ],
-        sidelines=[
-            (0, [
-                ("Ka1", "Stepping into the corner changes nothing."),
-                ("Rxf1+", "Black still captures the rook on f1 with check.")
-            ])
         ]
     )
     games.append(g14)
@@ -414,16 +372,6 @@ def build_all_games():
             ("Nd5+", "White leaps the knight to d5, uncovering a discovered check from the bishop on c3 while attacking the queen on e7. [%csl Kh8,Qe7][%cal Rc3h8,Rd5e7]"),
             ("Kg8", "Black's king steps away from the diagonal check."),
             ("Nxe7+", "White captures the queen with check, winning the game comfortably. Award 1 point.")
-        ],
-        sidelines=[
-            (0, [
-                ("Be5", "Interposing the bishop on the long diagonal drops the queen immediately."),
-                ("Qxe7", "White captures the queen and retains an overwhelming attack.")
-            ]),
-            (0, [
-                ("e5", "Pushing the e-pawn to block the bishop leaves the queen defenseless."),
-                ("Nxe7+", "White collects the queen with check.")
-            ])
         ]
     )
     games.append(g15)
@@ -444,12 +392,6 @@ def build_all_games():
             ("Rh3+", "Black swings the rook to h3, giving a discovered check from the bishop on b6 and attacking the rook on h4. [%csl Kf2,Rh4][%cal Rb6f2,Rh3h4]"),
             ("Ke2", "White steps the king out of check."),
             ("Rxh4", "Black captures the rook and converts the piece advantage without difficulty. Award 1 point.")
-        ],
-        sidelines=[
-            (0, [
-                ("Kg2", "Moving toward the kingside does not protect the rook."),
-                ("Rxh4", "Black captures the rook cleanly.")
-            ])
         ]
     )
     games.append(g16)
@@ -470,12 +412,6 @@ def build_all_games():
             ("Rxh7+", "White captures the pawn on h7, uncovering a discovered check from the bishop on h5 and attacking the rook on h8. [%csl Ke8,Rh8][%cal Rh5e8,Rh7h8]"),
             ("Kd8", "The king retreats to d8 to escape the check."),
             ("Rxh8+", "White captures the rook with check, winning significant material. Award 1 point.")
-        ],
-        sidelines=[
-            (0, [
-                ("Kf8", "Stepping toward the rook also fails to prevent the capture."),
-                ("Rxh8+", "White wins the rook with check.")
-            ])
         ]
     )
     games.append(g17)
@@ -496,12 +432,6 @@ def build_all_games():
             ("c5+", "White pushes the pawn to c5, uncovering a discovered check from the queen on b3 while attacking the bishop on d6. [%csl Kg8,Bd6][%cal Rb3g8,Rc5d6]"),
             ("Kh8", "The king ducks into the corner."),
             ("cxd6", "White captures the bishop, establishing a winning material superiority. Award 1 point.")
-        ],
-        sidelines=[
-            (0, [
-                ("Rf7", "Interposing the rook does not save the bishop on d6."),
-                ("cxd6", "White wins the minor piece cleanly.")
-            ])
         ]
     )
     games.append(g18)
@@ -522,12 +452,6 @@ def build_all_games():
             ("Rd7+", "White moves the rook to d7, uncovering a diagonal check from the bishop on c4 while attacking the rook on d8. [%csl Kg8,Rd8][%cal Rc4g8,Rd7d8]"),
             ("Nxc4", "Black eliminates the checking bishop as the best defense."),
             ("Rxd8+", "White captures the rook with check, securing a winning material balance. Award 1 point.")
-        ],
-        sidelines=[
-            (0, [
-                ("Kh8", "Stepping into the corner walks into an instant checkmate."),
-                ("Rxd8#", "White checkmates the black king.")
-            ])
         ]
     )
     games.append(g19)
@@ -574,12 +498,6 @@ def build_all_games():
             ("Nxf7+", "White captures on f7 with the knight, opening the d-file with discovered check while attacking the rook on h8. [%csl Kd7,Rh8][%cal Rd1d7,Rf7h8]"),
             ("Kc7", "Black's king moves to safety."),
             ("Nxh8", "White captures the rook, winning material and a dominant position. Award 1 point.")
-        ],
-        sidelines=[
-            (0, [
-                ("Ke8", "Retreating to the eighth rank also fails to protect the rook on h8."),
-                ("Nxh8", "White claims the rook with an easily winning position.")
-            ])
         ]
     )
     games.append(g21)

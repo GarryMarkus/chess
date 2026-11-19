@@ -1,0 +1,52 @@
+[Event "Discovered Check - Basic Concept"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "9.01"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[FEN "1k2B1R1/p7/1pp5/8/3b4/6P1/2r2PKP/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Discovered Check Fundamentals"]
+
+{ A discovered check occurs when a piece moves out of the way, uncovering an attack on the opposing king from another friendly piece. Because the opponent is in check, they must respond immediately to defend their king, leaving little or no time to address any secondary threat created by the moving piece.
+
+Guided Practice: White to move. Move the bishop to deliver a discovered check from the rook while simultaneously attacking Black's rook on c2. [%csl Gg8,Rc2][%cal Ge8g6,Gg8b8,Gg6c2] }
+1. Bg6+
+{ White moves the bishop to g6, delivering a discovered check from the rook on g8 to the king on b8 while directly attacking the rook on c2. [%csl Kb8,Rc2][%cal Rg8b8,Rg6c2] }
+1... Kb7
+{ The king steps out of check, but Black cannot save the attacked rook on c2. }
+( 1... Kc7 { Stepping to c7 fails to defend the rook on c2. } 2. Bxc2
+{ White captures the rook with an easily winning position. } ) 2. Bxc2
+{ White captures the rook and secures a decisive material advantage. Award 1 point. }
+1-0
+
+
+
+[Event "Double Check - Basic Concept"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "9.02"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[FEN "3rkn2/3p4/8/8/4B3/8/8/2K1R3 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Double Check Fundamentals"]
+
+{ A double check occurs when both the moving piece and the newly uncovered piece attack the enemy king simultaneously. A double check is exceptionally powerful because the defender cannot block two checking lines at once or capture two pieces in a single turn; the king MUST move.
+
+Guided Practice: White to move. Find a bishop move that delivers double check and instantly ends the game. [%csl Ge8][%cal Ge4g6,Ge1e8] }
+1. Bg6#
+{ Double check and checkmate! The bishop delivers check along the diagonal while the rook delivers check along the open e-file. Because neither piece can be captured nor both lines blocked, and Black's king has no legal retreat squares, the game is over. [%csl Ke8,Gg6,Ge1][%cal Rg6e8,Re1e8] }
+( 1. Bc6+ { A single discovered check allows Black defensive resources. } 1...
+Ne6
+{ Black simply interposes the knight on e6 to shield the king, parrying the single check. }
+) 1-0
+
+
+
