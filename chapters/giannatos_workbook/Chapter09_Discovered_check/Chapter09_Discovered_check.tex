@@ -1,0 +1,421 @@
+\documentclass[12pt,twoside]{article}
+\usepackage[a4paper, margin=2.0cm]{geometry}
+\usepackage{fontspec}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+\usepackage{tocloft}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{multicol}
+\usepackage{chess_macros}
+
+\raggedright
+\raggedcolumns
+\pagestyle{plain}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\renewcommand{\diagramscale}{0.82\linewidth}
+\setlength{\columnsep}{1.2cm}
+
+% Keep point badge right-aligned on the move line with guaranteed separation
+\renewcommand{\ptbadge}[1]{\unskip\nobreak\hspace*{0.6em}\hspace*{\fill}\mbox{\textbf{(#1)}}\par\vspace{1.5pt}}
+
+% Compact solutioncard spacing for balanced solutions layout
+\renewcommand{\solutioncard}[4]{%
+  \noindent{\bfseries #1}\quad\textbf{#2}\hfill{\footnotesize\textit{#3}}\par
+  \vspace{1.5pt}
+  #4\par
+  \vspace{0.12cm}\par
+}
+
+% Dotted leaders and depth for Table of Contents
+\setcounter{tocdepth}{2}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftsubsecleader}{\cftdotfill{\cftdotsep}}
+\setlength{\cftbeforesecskip}{8pt plus 2pt minus 1pt}
+\setlength{\cftbeforesubsecskip}{4pt plus 1pt minus 1pt}
+
+\begin{document}
+
+\begin{titlepage}
+    \centering
+    \vspace*{8.0cm}
+    {\Huge \textbf{Discovered Check and Double Check}\par}
+    \vspace{1.5cm}
+    {\Large Garry Markus\par}
+    \vfill
+\end{titlepage}
+
+\clearpage
+\pagenumbering{roman}
+\tableofcontents
+\clearpage
+
+\pagenumbering{arabic}
+\setcounter{page}{1}
+% =========================================================================
+% Theory Page 1: Discovered Check Mechanism & Tactical Geometry
+% =========================================================================
+\section*{Chapter 09: Discovered Check and Double Check}
+\addcontentsline{toc}{section}{Discovered Check and Double Check}
+
+A \textbf{discovered check} occurs when a friendly piece moves out of the way, uncovering an attack against the opposing king from another piece behind it along an open rank, file, or diagonal. Discovered checks are among the most forceful tactical weapons in chess because the opponent is placed in check and is legally required to respond immediately.
+
+This mandatory defensive response grants the moving piece complete tactical freedom. The piece that steps aside can land on virtually any square, capture undefended units, or deliver a secondary threat—even if that square would ordinarily be unsafe—because the opponent has no time to capture the moving piece while their king is in check.
+
+\vspace{0.15cm}
+\subsection*{1. The Discovered Check Mechanism}
+\addcontentsline{toc}{subsection}{1. The Discovered Check Mechanism}
+
+In Diagram 9-1, White's rook on g8 aligns with Black's king on b8 along the eighth rank, masked only by the bishop on e8. White plays \textbf{1.Bg6+} (Diagram 9-2). The bishop leap uncovers check from the g8-rook while simultaneously striking Black's rook on c2. Black must respond to the check with \textbf{1...Kb7}, allowing \textbf{2.Bxc2} with an easy win.
+
+\vspace{0.12cm}
+\noindent
+\begin{minipage}[t]{0.48\textwidth}
+  \centering
+  \begin{minipage}{0.47\linewidth}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/9-1.png}
+  \end{minipage}\\
+  \vspace{1.0mm}
+  \textbf{Diagram 9-1: Initial Position}
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.48\textwidth}
+  \centering
+  \begin{minipage}{0.47\linewidth}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/9-2.png}
+  \end{minipage}\\
+  \vspace{1.0mm}
+  \textbf{Diagram 9-2: After 1.Bg6+}
+\end{minipage}
+
+\vspace{0.20cm}
+\noindent\textbf{Key Principles of Discovered Checks:}
+\begin{itemize}[leftmargin=1.4em, itemsep=3pt, topsep=2pt, parsep=0pt]
+  \item \textbf{Masking Geometry:} Continually audit lines where a friendly piece blocks an unmasked queen, rook, or bishop from the opposing king.
+  \item \textbf{Tempo Dominance:} Because check must be parried first, the masking piece can move with absolute impunity to capture or threaten opposing units.
+  \item \textbf{Dual Pressure:} Combine the uncovered check with a direct attack against an undefended high-value target (queen or rook).
+\end{itemize}
+
+\vspace*{\fill}
+
+\clearpage
+
+% =========================================================================
+% Theory Page 2: Double Check: The Decisive Tactical Weapon
+% =========================================================================
+\subsection*{2. Double Check: The Decisive Tactical Weapon}
+\addcontentsline{toc}{subsection}{2. Double Check: The Decisive Tactical Weapon}
+
+A \textbf{double check} represents the pinnacle of tactical violence in chess: the moving piece also delivers check, so that both units attack the enemy king simultaneously. 
+
+Against a standard check, the defender has three possible remedies: capture the checking piece, block the checking line by interposing a piece, or move the king. Against a double check, however, interposing a piece or capturing one checker is mathematically futile, as the second check remains completely active. \textbf{The king is legally compelled to move.} If the king has no safe retreat square, it is instant checkmate.
+
+\vspace{0.15cm}
+In Diagram 9-3, White's e1-rook lines up against Black's e8-king. An ordinary discovery such as \textbf{1.Bc6+?} allows Black to parry with \textbf{1...Ne6}. Instead, White uncorks the lethal double check \textbf{1.Bg6\#} (Diagram 9-4). The bishop attacks from g6 while the rook attacks down the e-file simultaneously. Black cannot block both lines or capture both pieces, and because the king has no legal retreat squares, it is instant checkmate.
+
+\vspace{0.12cm}
+\noindent
+\begin{minipage}[t]{0.48\textwidth}
+  \centering
+  \begin{minipage}{0.47\linewidth}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/9-3.png}
+  \end{minipage}\\
+  \vspace{1.0mm}
+  \textbf{Diagram 9-3: Double Check Initial}
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.48\textwidth}
+  \centering
+  \begin{minipage}{0.47\linewidth}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/9-4.png}
+  \end{minipage}\\
+  \vspace{1.0mm}
+  \textbf{Diagram 9-4: After 1.Bg6\# Checkmate}
+\end{minipage}
+
+\vspace{0.20cm}
+{\centering
+\renewcommand{\arraystretch}{1.30}
+\small
+\begin{tabularx}{0.96\linewidth}{>{\bfseries\raggedright\arraybackslash}m{3.0cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X}
+\toprule
+\textbf{Tactical Property} & \textbf{Discovered Check} & \textbf{Double Check} \\
+\midrule
+Checking Units & Single unmasked line piece & Moving unit AND unmasked line piece \\
+\midrule[0.3pt]
+Defensive Replies & Interposition, capture of attacker, or king step & \textbf{King move only} (cannot block or take both) \\
+\midrule[0.3pt]
+Primary Objective & Win undefended queen/rook via tempo & Sudden checkmate or forced king displacement \\
+\bottomrule
+\end{tabularx}\par
+}
+
+\vspace*{\fill}
+
+\clearpage
+
+% =========================================================================
+% Exercises Page 1 (Exercises 9-1 to 9-6 - 3x2 Grid)
+% =========================================================================
+\section*{Exercises}
+\addcontentsline{toc}{section}{Exercises}
+\addcontentsline{toc}{subsection}{Exercises 9-1 to 9-6 (Discovered Check --- Guided Practice \& Test)}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams/ex9-1.png}{Ex. 9-1}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams/ex9-2.png}{Ex. 9-2}{1 pt}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams/ex9-3.png}{Ex. 9-3}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams/ex9-4.png}{Ex. 9-4}{1 pt}{\(\blacksquare\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams/ex9-5.png}{Ex. 9-5}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams/ex9-6.png}{Ex. 9-6}{1 pt}{\(\blacksquare\)}%
+
+\vspace*{\fill}
+
+\clearpage
+
+% =========================================================================
+% Exercises Page 2 (Exercises 9-7 to 9-12 - 3x2 Grid)
+% =========================================================================
+\addcontentsline{toc}{subsection}{Exercises 9-7 to 9-12 (Discovered Check --- Test)}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams/ex9-7.png}{Ex. 9-7}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams/ex9-8.png}{Ex. 9-8}{1 pt}{\(\blacksquare\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams/ex9-9.png}{Ex. 9-9}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams/ex9-10.png}{Ex. 9-10}{1 pt}{\(\blacksquare\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams/ex9-11.png}{Ex. 9-11}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams/ex9-12.png}{Ex. 9-12}{1 pt}{\(\blacksquare\)}%
+
+\vspace*{\fill}
+
+\clearpage
+
+% =========================================================================
+% Exercises Page 3 (Exercises 9-13 to 9-18 - 3x2 Grid)
+% =========================================================================
+\addcontentsline{toc}{subsection}{Exercises 9-13 to 9-18 (Discovered Check --- Test)}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams/ex9-13.png}{Ex. 9-13}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams/ex9-14.png}{Ex. 9-14}{1 pt}{\(\blacksquare\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams/ex9-15.png}{Ex. 9-15}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams/ex9-16.png}{Ex. 9-16}{1 pt}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams/ex9-17.png}{Ex. 9-17}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams/ex9-18.png}{Ex. 9-18}{1 pt}{\(\blacksquare\)}%
+
+\vspace*{\fill}
+
+\clearpage
+
+% =========================================================================
+% Exercises Page 4 (Exercises 9-19 to 9-24 - 3x2 Grid)
+% =========================================================================
+\addcontentsline{toc}{subsection}{Exercises 9-19 to 9-24 (Discovered Check \& Double Check --- Test)}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams/ex9-19.png}{Ex. 9-19}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams/ex9-20.png}{Ex. 9-20}{1 pt}{\(\blacksquare\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams/ex9-21.png}{Ex. 9-21}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams/ex9-22.png}{Ex. 9-22}{1 pt}{\(\blacksquare\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams/ex9-23.png}{Ex. 9-23}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams/ex9-24.png}{Ex. 9-24}{1 pt}{\(\square\)}%
+
+\vspace*{\fill}
+
+\clearpage
+
+% =========================================================================
+% Exercises Page 5 (Exercise 9-25 & Quick Reference Box)
+% =========================================================================
+\addcontentsline{toc}{subsection}{Exercise 9-25 \& Tactical Quick Reference}
+
+\vspace*{-0.15cm}
+\noindent
+\hfill
+\exblock{build/diagrams/ex9-25.png}{Ex. 9-25}{1 pt}{\(\blacksquare\)}%
+\hfill\null
+
+\vspace{0.25cm}
+\begin{tcolorbox}[colback=gray!6!white,colframe=black!60!white,title={\bfseries Discovered Check \& Double Check Calculation Quick Reference},fonttitle=\bfseries,top=4pt,bottom=4pt,boxsep=2pt]
+\small
+\begin{description}[leftmargin=1.8em,style=nextline]
+  \item[Alignment Identification:] Regularly audit straight lines (files, ranks, and diagonals) where friendly masking pieces stand in front of enemy kings.
+  \item[Forcing Candidate Leaps:] When moving the masking piece, prioritize aggressive landing squares: capturing an active enemy unit, creating an inescapable second threat, or delivering check directly.
+  \item[The Power of Double Check:] Look for moves where the masking piece delivers check on its own while unmasking a line check. Double checks bypass all piece interpositions and force instant king moves.
+  \item[Defensive Counter-Checks:] Beware when checking that the opponent does not have a counter-discovered check or a king move that captures your checking unit.
+\end{description}
+\vspace{2pt}
+\textit{Solving Rule:} Calculate the opponent's forced king replies to the very end to ensure that material captures are clean and decisive.
+\end{tcolorbox}
+
+\vspace*{\fill}
+
+\clearpage
+
+% =========================================================================
+% Solutions Page 1 (Exercises 9-1 to 9-12)
+% =========================================================================
+\section*{Solutions}
+\addcontentsline{toc}{section}{Solutions}
+\addcontentsline{toc}{subsection}{Exercises 9-1 to 9-12}
+
+\vspace{0.15cm}
+\begin{multicols}{2}
+\raggedright
+\solutioncard{Ex. 9-1}{Book Ex. 239}{Discovered Check \textbullet\ Guided Practice}{%
+\textbf{1...Rc5+ 2.Ke1 Rxa5} \ptbadge{1 point} Black's bishop on b3 discovers check against the king on d1 while the rook rounds up the queen on a5.
+}
+\solutioncard{Ex. 9-2}{Book Ex. 240}{Discovered Check \textbullet\ Test}{%
+\textbf{1.Bf5+ Kf8 2.Bxc2} \ptbadge{1 point} Moving the bishop to f5 unmasks the b7-rook along the seventh rank with check and attacks the c2-rook.
+}
+\solutioncard{Ex. 9-3}{Book Ex. 241}{Discovered Check \textbullet\ Test}{%
+\textbf{1...Re4+ 2.Kc6 Rxe5} \ptbadge{1 point} The bishop discovers check from e2 while the rook shields the bishop and wins the rook on e5.
+}
+\solutioncard{Ex. 9-4}{Book Ex. 242}{Discovered Check \textbullet\ Test}{%
+\textbf{1...Bd6+ 2.Kg1 Bxc5+} \ptbadge{1 point} Black blocks the incoming check with a discovered check from the h8-rook, winning the c5-bishop.
+}
+\solutioncard{Ex. 9-5}{Book Ex. 243}{Discovered Check \textbullet\ Test}{%
+\textbf{1...Kg4\#} \ptbadge{1 point} Stepping the king forward delivers discovered check from the h8-rook, producing an immediate checkmate.
+}
+\solutioncard{Ex. 9-6}{Book Ex. 244}{Discovered Check \textbullet\ Test}{%
+\textbf{1...Re5+ 2.Kf4 Rxc5} \ptbadge{1 point} Black exploits the discovered check from the c8-bishop to win the active rook on c5.
+}
+\columnbreak
+\solutioncard{Ex. 9-7}{Book Ex. 245}{Discovered Check \textbullet\ Test}{%
+\textbf{1.Nf6+ Kc8 2.Nxe8} \ptbadge{1 point} The f3-queen gives discovered check to the king on b7 while the knight rounds up the e8-rook.
+}
+\solutioncard{Ex. 9-8}{Book Ex. 246}{Discovered Check \textbullet\ Test}{%
+\textbf{1...exd5+ 2.Be3 dxc4} \ptbadge{1 point} The queen gives discovered check along the e-file while the pawn captures White's bishop on c4.
+}
+\solutioncard{Ex. 9-9}{Book Ex. 247}{Discovered Check \textbullet\ Test}{%
+\textbf{1.e5+ Kg8 2.exf6} \ptbadge{1 point} White checks the king along the diagonal and captures the unprotected queen on f6.
+\sideline{\textbf{1...Qg6 2.hxg6+} wins the queen immediately.}
+}
+\solutioncard{Ex. 9-10}{Book Ex. 248}{Discovered Check \textbullet\ Test}{%
+\textbf{1...Nxe4+ 2.Kh1 Nxd2} \ptbadge{1 point} The b6-bishop discovers check while the knight snares the queen on d2.
+}
+\solutioncard{Ex. 9-11}{Book Ex. 249}{Discovered Check \textbullet\ Test}{%
+\textbf{1...fxe4+ 2.Kg1 exd3} \ptbadge{1 point} Capturing on e4 delivers discovered check from the f8-rook and wins the queen on d3.
+}
+\solutioncard{Ex. 9-12}{Book Ex. 250}{Discovered Check \textbullet\ Test}{%
+\textbf{1...Rf2+ 2.Kc1 Rxf1+} \ptbadge{1 point} The f5-bishop discovers check while the c2-rook swings to f2 to harvest the rook on f1.
+}
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Solutions Page 2 (Exercises 9-13 to 9-25 \& Scoring Rubric)
+% =========================================================================
+\section*{Solutions (continued)}
+\addcontentsline{toc}{subsection}{Exercises 9-13 to 9-25 \& Scoring Rubric}
+
+\vspace{0.15cm}
+\begin{multicols}{2}
+\raggedright
+\solutioncard{Ex. 9-13}{Book Ex. 251}{Discovered Check \textbullet\ Test}{%
+\textbf{1.Nd5+ Kg8 2.Nxe7+} \ptbadge{1 point} The c3-bishop gives discovered check along the long diagonal while the knight wins the queen on e7.
+}
+\solutioncard{Ex. 9-14}{Book Ex. 252}{Discovered Check \textbullet\ Test}{%
+\textbf{1...Rh3+ 2.Ke2 Rxh4} \ptbadge{1 point} The b6-bishop discovers check while the rook captures the hanging rook on h4.
+}
+\solutioncard{Ex. 9-15}{Book Ex. 253}{Discovered Check \textbullet\ Test}{%
+\textbf{1.Rxh7+ Kd8 2.Rxh8+} \ptbadge{1 point} The h5-bishop unmasks a diagonal check to e8 while the rook claims the h8-rook with check.
+}
+\solutioncard{Ex. 9-16}{Book Ex. 254}{Discovered Check \textbullet\ Test}{%
+\textbf{1.c5+ Kh8 2.cxd6} \ptbadge{1 point} The b3-queen discovers check along the diagonal while the pawn captures the d6-bishop.
+}
+\solutioncard{Ex. 9-17}{Book Ex. 255}{Discovered Check \textbullet\ Test}{%
+\textbf{1.Rd7+ Nxc4 2.Rxd8+} \ptbadge{1 point} The c4-bishop gives discovered check while the rook captures Black's rook on d8.
+\sideline{\textbf{1...Kh8 2.Rxd8\#} ends the game immediately.}
+}
+\solutioncard{Ex. 9-18}{Book Ex. 256}{Discovered Check \textbullet\ Test}{%
+\textbf{1...Nb2+ 2.Nxa6 Nxd1} \ptbadge{1 point} The a6-bishop discovers check while the knight snares the queen on d1.
+\sideline{\textbf{1...Nxe3+ 2.Kxe3} allows the king to escape check while capturing the knight.}
+}
+\solutioncard{Ex. 9-19}{Book Ex. 257}{Discovered Check \textbullet\ Test}{%
+\textbf{1.Nxf7+ Kc7 2.Nxh8} \ptbadge{1 point} The d1-queen unmasks check along the d-file while the knight captures the corner rook on h8.
+}
+\columnbreak
+\solutioncard{Ex. 9-20}{Book Ex. 258}{Discovered Check \textbullet\ Test}{%
+\textbf{1...Nc3+ 2.Be2 Nxd1} \ptbadge{1 point} The e7-queen gives discovered check down the e-file while the knight wins the d1-queen.
+\sideline{\textbf{2.Qe2 Nxe2} drops the queen directly.}
+}
+\solutioncard{Ex. 9-21}{Book Ex. 259}{Double Check \textbullet\ Test}{%
+\textbf{1.Nc6\#} \ptbadge{1 point} Double check from the knight on c6 and the rook on g8 delivers inescapable checkmate.
+}
+\solutioncard{Ex. 9-22}{Book Ex. 260}{Double Check \textbullet\ Test}{%
+\textbf{1...Bb4\#} \ptbadge{1 point} Double check from the bishop on b4 and the queen on e8 checkmates the king on e1.
+}
+\solutioncard{Ex. 9-23}{Book Ex. 261}{Double Check \textbullet\ Test}{%
+\textbf{1...Bxc3\#} \ptbadge{1 point} Double check from the bishop on c3 and the rook on e8 leaves the king with no legal escape.
+}
+\solutioncard{Ex. 9-24}{Book Ex. 262}{Double Check \textbullet\ Test}{%
+\textbf{1.Nf5\#} \ptbadge{1 point} Double check from the knight on f5 and the bishop on c1 checkmates Black's king on h6.
+}
+\solutioncard{Ex. 9-25}{Book Ex. 263}{Double Check \textbullet\ Test}{%
+\textbf{1...Bh4\#} \ptbadge{1 point} Double check from the bishop on h4 and the e8-rook delivers checkmate while the d8-rook seals the d-file.
+}
+\end{multicols}
+
+\vspace{0.15cm}
+\noindent{\Large\bfseries Scoring}\hfill{\normalsize\itshape (Maximum score: 25 points)}
+
+\vspace{0.10cm}
+{\centering
+\renewcommand{\arraystretch}{1.20}
+\begin{tabularx}{0.96\linewidth}{>{\raggedright\arraybackslash}m{4.2cm} >{\centering\arraybackslash}m{3.2cm} >{\raggedright\arraybackslash}X}
+\toprule
+\textbf{Score} & \textbf{Classification} & \textbf{Guidance} \\
+\midrule
+23--25 points & \textbf{Master} & Exceptional tactical mastery of discovered check and double check combinations. \\
+\midrule[0.3pt]
+20--22 points & \textbf{Expert} & Strong calculation; continue verifying opponent defensive tries and king flight squares. \\
+\midrule[0.3pt]
+16--19 points & \textbf{Class A} & Good tactical foundation meeting standard curriculum requirements. \\
+\midrule[0.3pt]
+Under 16 points & \textbf{Pass mark} & Review the chapter theory and repeat the exercises solved incorrectly. \\
+\bottomrule
+\end{tabularx}\par
+}
+
+\vspace*{\fill}
+
+\end{document}
