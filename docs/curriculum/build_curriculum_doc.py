@@ -2,41 +2,38 @@ import os
 import docx
 from docx.shared import Inches, Pt, RGBColor
 from docx.enum.text import WD_ALIGN_PARAGRAPH
-from docx.enum.table import WD_TABLE_ALIGNMENT
-from docx.oxml import parse_xml
-from docx.oxml.ns import nsdecls
+from docx.enum.table import WD_TABLE_ALIGNMENT, WD_ALIGN_VERTICAL
+from docx.oxml import OxmlElement, parse_xml
+from docx.oxml.ns import nsdecls, qn
 
 DOCX_OUT = r"docs\curriculum\Chess_Curriculum_Comparison.docx"
 DIAG_DIR = r"docs\curriculum\diagrams"
 
-def set_cell_background(cell, hex_color):
+def set_cell_background(cell, fill_hex):
     tcPr = cell._tc.get_or_add_tcPr()
-    shd = parse_xml(f'<w:shd {nsdecls("w")} w:fill="{hex_color}"/>')
+    shd = parse_xml(f'<w:shd {nsdecls("w")} w:fill="{fill_hex}"/>')
     tcPr.append(shd)
 
-def set_cell_margins(cell, top=100, bottom=100, left=140, right=140):
+def set_cell_margins(cell, top=65, bottom=65, left=120, right=120):
     tcPr = cell._tc.get_or_add_tcPr()
-    tcMar = parse_xml(
-        f'<w:tcMar {nsdecls("w")}>'
-        f'<w:top w:w="{top}" w:type="dxa"/>'
-        f'<w:bottom w:w="{bottom}" w:type="dxa"/>'
-        f'<w:left w:w="{left}" w:type="dxa"/>'
-        f'<w:right w:w="{right}" w:type="dxa"/>'
-        f'</w:tcMar>'
-    )
+    tcMar = OxmlElement('w:tcMar')
+    for m, val in [('top', top), ('bottom', bottom), ('left', left), ('right', right)]:
+        node = parse_xml(f'<w:{m} {nsdecls("w")} w:w="{val}" w:type="dxa"/>')
+        tcMar.append(node)
     tcPr.append(tcMar)
 
-def set_cell_borders(cell, top="CBD5E1", bottom="CBD5E1", left="CBD5E1", right="CBD5E1", sz="4"):
+def set_cell_borders(cell, top=None, bottom=None, left=None, right=None, sz="4", color="CBD5E1"):
     tcPr = cell._tc.get_or_add_tcPr()
-    borders = parse_xml(
-        f'<w:tcBorders {nsdecls("w")}>'
-        f'<w:top w:val="single" w:sz="{sz}" w:space="0" w:color="{top}"/>'
-        f'<w:left w:val="single" w:sz="{sz}" w:space="0" w:color="{left}"/>'
-        f'<w:bottom w:val="single" w:sz="{sz}" w:space="0" w:color="{bottom}"/>'
-        f'<w:right w:val="single" w:sz="{sz}" w:space="0" w:color="{right}"/>'
-        f'</w:tcBorders>'
-    )
-    tcPr.append(borders)
+    tcBorders = OxmlElement('w:tcBorders')
+    borders = {'top': top, 'bottom': bottom, 'left': left, 'right': right}
+    for border_name, border_color in borders.items():
+        if border_color is not None:
+            node = parse_xml(f'<w:{border_name} {nsdecls("w")} w:val="single" w:sz="{sz}" w:space="0" w:color="{border_color}"/>')
+            tcBorders.append(node)
+        else:
+            node = parse_xml(f'<w:{border_name} {nsdecls("w")} w:val="none"/>')
+            tcBorders.append(node)
+    tcPr.append(tcBorders)
 
 def set_row_cant_split(row):
     trPr = row._tr.get_or_add_trPr()
@@ -46,45 +43,61 @@ def set_row_header(row):
     trPr = row._tr.get_or_add_trPr()
     trPr.append(parse_xml(f'<w:tblHeader {nsdecls("w")}/>'))
 
-def add_p(doc, text, space_after=4, bold=False, italic=False, color_rgb=(0x33, 0x41, 0x55)):
+def add_p(doc, text, bold_prefix=None, space_before=0, space_after=4, keep_with_next=False):
     p = doc.add_paragraph()
-    p.paragraph_format.space_before = Pt(0)
+    p.paragraph_format.line_spacing = 1.15
+    p.paragraph_format.space_before = Pt(space_before)
     p.paragraph_format.space_after = Pt(space_after)
-    p.paragraph_format.line_spacing = 1.15
-    run = p.add_run(text)
-    run.font.name = "Consolas"
-    run.font.size = Pt(10)
-    run.font.bold = bold
-    run.font.italic = italic
-    run.font.color.rgb = RGBColor(*color_rgb)
+    if keep_with_next:
+        p.paragraph_format.keep_with_next = True
+    if bold_prefix:
+        r_pre = p.add_run(bold_prefix)
+        r_pre.font.name = "Consolas"
+        r_pre.font.size = Pt(10)
+        r_pre.font.bold = True
+        r_pre.font.color.rgb = RGBColor(0x1E, 0x29, 0x3B)
+    r = p.add_run(text)
+    r.font.name = "Consolas"
+    r.font.size = Pt(10)
+    r.font.color.rgb = RGBColor(0x1F, 0x29, 0x37)
     return p
 
-def add_bullet(doc, lead, text):
-    p = doc.add_paragraph(style='List Bullet')
-    p.paragraph_format.space_before = Pt(2)
-    p.paragraph_format.space_after = Pt(3)
+def add_bullet(doc, lead, text, space_before=1, space_after=3):
+    p = doc.add_paragraph()
     p.paragraph_format.line_spacing = 1.15
+    p.paragraph_format.space_before = Pt(space_before)
+    p.paragraph_format.space_after = Pt(space_after)
+    p.paragraph_format.left_indent = Inches(0.25)
+    
+    rb = p.add_run("• ")
+    rb.font.name = "Consolas"
+    rb.font.size = Pt(10)
+    rb.font.bold = True
+    rb.font.color.rgb = RGBColor(0x0F, 0x4C, 0x81)
+    
     if lead:
-        r_lead = p.add_run(lead + ": ")
-        r_lead.font.name = "Consolas"
-        r_lead.font.size = Pt(10)
-        r_lead.font.bold = True
-        r_lead.font.color.rgb = RGBColor(0x1F, 0x29, 0x37)
-    r_text = p.add_run(text)
-    r_text.font.name = "Consolas"
-    r_text.font.size = Pt(10)
-    r_text.font.color.rgb = RGBColor(0x33, 0x41, 0x55)
+        rl = p.add_run(lead + ": ")
+        rl.font.name = "Consolas"
+        rl.font.size = Pt(10)
+        rl.font.bold = True
+        rl.font.color.rgb = RGBColor(0x1E, 0x29, 0x3B)
+        
+    rt = p.add_run(text)
+    rt.font.name = "Consolas"
+    rt.font.size = Pt(10)
+    rt.font.color.rgb = RGBColor(0x33, 0x41, 0x55)
     return p
 
-def add_callout(doc, title, bullets=None, text_paragraphs=None, hex_bg="F8FAFC", hex_border="CBD5E1", title_color=(0x0F, 0x4C, 0x81)):
+def add_callout(doc, title, bullets=None, text_paragraphs=None, hex_bg="F8FAFC", hex_border="0F4C81", title_color=(0x0F, 0x4C, 0x81)):
     tbl = doc.add_table(rows=1, cols=1)
     tbl.alignment = WD_TABLE_ALIGNMENT.CENTER
     tbl.autofit = False
-    tbl.columns[0].width = Inches(6.8)
     
+    set_row_cant_split(tbl.rows[0])
     cell = tbl.cell(0, 0)
+    cell.width = Inches(6.80)
     set_cell_background(cell, hex_bg)
-    set_cell_margins(cell, top=120, bottom=120, left=180, right=180)
+    set_cell_margins(cell, top=100, bottom=100, left=150, right=150)
     set_cell_borders(cell, top=hex_border, bottom=hex_border, left=hex_border, right=hex_border, sz="6")
     
     p = cell.paragraphs[0]
@@ -93,7 +106,7 @@ def add_callout(doc, title, bullets=None, text_paragraphs=None, hex_bg="F8FAFC",
     p.paragraph_format.line_spacing = 1.15
     run = p.add_run(title)
     run.font.name = "Consolas"
-    run.font.size = Pt(10.5)
+    run.font.size = Pt(10)
     run.font.bold = True
     run.font.color.rgb = RGBColor(*title_color)
     
@@ -133,35 +146,37 @@ def add_callout(doc, title, bullets=None, text_paragraphs=None, hex_bg="F8FAFC",
             r_text.font.name = "Consolas"
             r_text.font.size = Pt(9.5)
             r_text.font.color.rgb = RGBColor(0x33, 0x41, 0x55)
-            
-    doc.add_paragraph().paragraph_format.space_after = Pt(2)
+    return tbl
 
-def add_diagram(doc, filename, figure_num, caption_text, width_in=6.4):
+def add_diagram(doc, filename, figure_num, caption_text, width_in=6.0, page_break_before=False):
     path = os.path.join(DIAG_DIR, filename)
-    if os.path.exists(path):
-        p = doc.add_paragraph()
-        p.alignment = WD_ALIGN_PARAGRAPH.CENTER
-        p.paragraph_format.space_before = Pt(8)
-        p.paragraph_format.space_after = Pt(4)
-        p.paragraph_format.keep_with_next = True
-        run = p.add_run()
-        run.add_picture(path, width=Inches(width_in))
-        
-        cp = doc.add_paragraph(style='Caption')
-        cp.alignment = WD_ALIGN_PARAGRAPH.CENTER
-        cp.paragraph_format.space_before = Pt(2)
-        cp.paragraph_format.space_after = Pt(10)
-        crun_fig = cp.add_run(f"Figure {figure_num}: ")
-        crun_fig.font.name = "Consolas"
-        crun_fig.font.size = Pt(9.0)
-        crun_fig.font.bold = True
-        crun_fig.font.color.rgb = RGBColor(0x0F, 0x4C, 0x81)
-        
-        crun = cp.add_run(caption_text)
-        crun.font.name = "Consolas"
-        crun.font.size = Pt(9.0)
-        crun.font.italic = True
-        crun.font.color.rgb = RGBColor(0x64, 0x74, 0x8B)
+    if not os.path.exists(path):
+        raise FileNotFoundError(f"Diagram file not found: {path}")
+    p = doc.add_paragraph()
+    if page_break_before:
+        p.paragraph_format.page_break_before = True
+    p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    p.paragraph_format.space_before = Pt(8)
+    p.paragraph_format.space_after = Pt(4)
+    p.paragraph_format.keep_with_next = True
+    run = p.add_run()
+    run.add_picture(path, width=Inches(width_in))
+    
+    cp = doc.add_paragraph(style='Caption')
+    cp.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    cp.paragraph_format.space_before = Pt(2)
+    cp.paragraph_format.space_after = Pt(8)
+    crun_fig = cp.add_run(f"Figure {figure_num}: ")
+    crun_fig.font.name = "Consolas"
+    crun_fig.font.size = Pt(9.0)
+    crun_fig.font.bold = True
+    crun_fig.font.color.rgb = RGBColor(0x0F, 0x4C, 0x81)
+    
+    crun = cp.add_run(caption_text)
+    crun.font.name = "Consolas"
+    crun.font.size = Pt(9.0)
+    crun.font.italic = True
+    crun.font.color.rgb = RGBColor(0x64, 0x74, 0x8B)
 
 def build_styled_table(doc, headers, data, col_widths, hdr_bg="1E293B", alt_bg="F8FAFC", border_color="CBD5E1"):
     tbl = doc.add_table(rows=len(data) + 1, cols=len(headers))
@@ -176,7 +191,7 @@ def build_styled_table(doc, headers, data, col_widths, hdr_bg="1E293B", alt_bg="
         cell = hdr_row.cells[i]
         cell.width = col_widths[i]
         set_cell_background(cell, hdr_bg)
-        set_cell_margins(cell, top=100, bottom=100, left=140, right=140)
+        set_cell_margins(cell, top=80, bottom=80, left=120, right=120)
         set_cell_borders(cell, top=border_color, bottom="0F4C81", left=border_color, right=border_color, sz="4")
         p = cell.paragraphs[0]
         p.alignment = WD_ALIGN_PARAGRAPH.LEFT
@@ -197,7 +212,7 @@ def build_styled_table(doc, headers, data, col_widths, hdr_bg="1E293B", alt_bg="
             cell = row.cells[col_idx]
             cell.width = col_widths[col_idx]
             set_cell_background(cell, bg_color)
-            set_cell_margins(cell, top=80, bottom=80, left=140, right=140)
+            set_cell_margins(cell, top=65, bottom=65, left=120, right=120)
             set_cell_borders(cell, top=border_color, bottom=border_color, left=border_color, right=border_color, sz="4")
             p = cell.paragraphs[0]
             p.alignment = WD_ALIGN_PARAGRAPH.LEFT
@@ -213,8 +228,7 @@ def build_styled_table(doc, headers, data, col_widths, hdr_bg="1E293B", alt_bg="
                 run.font.color.rgb = RGBColor(0x1E, 0x29, 0x3B)
             else:
                 run.font.color.rgb = RGBColor(0x33, 0x41, 0x55)
-                
-    doc.add_paragraph().paragraph_format.space_after = Pt(4)
+    return tbl
 
 def build_metadata_strip(doc, items):
     tbl = doc.add_table(rows=1, cols=len(items))
@@ -230,7 +244,7 @@ def build_metadata_strip(doc, items):
         cell = row.cells[i]
         cell.width = col_w
         set_cell_background(cell, "F1F5F9")
-        set_cell_margins(cell, top=80, bottom=80, left=100, right=100)
+        set_cell_margins(cell, top=65, bottom=65, left=80, right=80)
         set_cell_borders(cell, top="0F4C81", bottom="CBD5E1", left="CBD5E1", right="CBD5E1", sz="4")
         p = cell.paragraphs[0]
         p.alignment = WD_ALIGN_PARAGRAPH.CENTER
@@ -248,10 +262,7 @@ def build_metadata_strip(doc, items):
         r_val.font.size = Pt(9.0)
         r_val.font.bold = True
         r_val.font.color.rgb = RGBColor(0x1E, 0x29, 0x3B)
-        
-    p_end = doc.add_paragraph()
-    p_end.paragraph_format.space_before = Pt(0)
-    p_end.paragraph_format.space_after = Pt(4)
+    return tbl
 
 def generate_curriculum_document():
     doc = docx.Document()
@@ -317,6 +328,7 @@ def generate_curriculum_document():
     h1.paragraph_format.space_before = Pt(14)
     h1.paragraph_format.space_after = Pt(6)
     h1.paragraph_format.keep_with_next = True
+    h1.paragraph_format.page_break_before = True
     
     h2 = styles['Heading 2']
     h2.font.name = 'Consolas'
@@ -329,52 +341,43 @@ def generate_curriculum_document():
     
     h3 = styles['Heading 3']
     h3.font.name = 'Consolas'
-    h3.font.size = Pt(10.2)
+    h3.font.size = Pt(10.5)
     h3.font.bold = True
     h3.font.color.rgb = RGBColor(0x33, 0x41, 0x55)
     h3.paragraph_format.space_before = Pt(8)
     h3.paragraph_format.space_after = Pt(3)
     h3.paragraph_format.keep_with_next = True
 
-    caption_style = styles['Caption']
-    caption_style.font.name = 'Consolas'
-    caption_style.font.size = Pt(9.0)
-    caption_style.font.italic = True
-    caption_style.font.color.rgb = RGBColor(0x64, 0x74, 0x8B)
-    caption_style.paragraph_format.alignment = WD_ALIGN_PARAGRAPH.CENTER
-    caption_style.paragraph_format.space_before = Pt(2)
-    caption_style.paragraph_format.space_after = Pt(8)
-    caption_style.paragraph_format.keep_with_next = True
-
     # =============================================================
     # TITLE PAGE (PAGE 1)
     # =============================================================
-    p_title_top_gap = doc.add_paragraph()
-    p_title_top_gap.paragraph_format.space_before = Pt(24)
-    p_title_top_gap.paragraph_format.space_after = Pt(0)
-
+    p_title_pre = doc.add_paragraph()
+    p_title_pre.paragraph_format.space_before = Pt(36)
+    p_title_pre.paragraph_format.space_after = Pt(0)
+    
     p_title = doc.add_paragraph()
     p_title.paragraph_format.space_before = Pt(0)
-    p_title.paragraph_format.space_after = Pt(6)
+    p_title.paragraph_format.space_after = Pt(8)
+    p_title.paragraph_format.line_spacing = 1.15
     r_title = p_title.add_run("The Complete Chess Master Curriculum: From Absolute Beginner (0 Elo) to Master Horizon (2100+ Elo)")
     r_title.font.name = "Consolas"
-    r_title.font.size = Pt(18)
+    r_title.font.size = Pt(19)
     r_title.font.bold = True
     r_title.font.color.rgb = RGBColor(0x1E, 0x29, 0x3B)
     
     p_sub = doc.add_paragraph()
-    p_sub.paragraph_format.space_before = Pt(0)
-    p_sub.paragraph_format.space_after = Pt(16)
+    p_sub.paragraph_format.space_before = Pt(4)
+    p_sub.paragraph_format.space_after = Pt(20)
+    p_sub.paragraph_format.line_spacing = 1.15
     r_sub = p_sub.add_run("Foundational Mechanics, Diagnostic Gateways, and the Complete 10-Book Artur Yusupov Training System")
     r_sub.font.name = "Consolas"
     r_sub.font.size = Pt(11)
     r_sub.font.bold = True
     r_sub.font.color.rgb = RGBColor(0x0F, 0x4C, 0x81)
-
-    # Operational Specifications summary table inside shaded container
+    
     p_spec_heading = doc.add_paragraph()
-    p_spec_heading.paragraph_format.space_before = Pt(8)
-    p_spec_heading.paragraph_format.space_after = Pt(4)
+    p_spec_heading.paragraph_format.space_before = Pt(12)
+    p_spec_heading.paragraph_format.space_after = Pt(6)
     p_spec_heading.paragraph_format.keep_with_next = True
     r_spec_heading = p_spec_heading.add_run("OPERATIONAL SPECIFICATIONS & SYSTEM ARCHITECTURE")
     r_spec_heading.font.name = "Consolas"
@@ -426,9 +429,10 @@ def generate_curriculum_document():
     doc.add_page_break()
 
     # =============================================================
-    # PART 1: THE FOUNDATIONAL BEDROCK (MODULES 1-6)
+    # PART 1: THE FOUNDATIONAL BEDROCK (MODULES 1-6) (PAGES 3-5)
     # =============================================================
-    doc.add_heading("PART 1: The Foundational Bedrock: Modules 1 to 6 (0 to 1000 Elo)", level=1)
+    h_p1 = doc.add_heading("PART 1: The Foundational Bedrock: Modules 1 to 6 (0 to 1000 Elo)", level=1)
+    h_p1.paragraph_format.page_break_before = False # First part after TOC page break
     add_p(doc, "Before an adult learner can touch a master workbook or Yusupov's Orange series, they must master the physical mechanics, movement geometry, tournament rulebook, and board vision that govern legal play. The following 6 foundational modules form the non-negotiable bedrock of chess competence:")
 
     mod_col_widths = [Inches(2.0), Inches(4.8)]
@@ -460,8 +464,9 @@ def generate_curriculum_document():
     ]
     build_styled_table(doc, ["Core Outcome", "Mastery Standard & Verification Criteria"], m2_data, mod_col_widths)
 
-    # Module 3
-    doc.add_heading("Module 3: Special Rules & The Concept of Check (Rule Mastery | 6 Outcomes)", level=2)
+    # Module 3 (Page 4)
+    h_m3 = doc.add_heading("Module 3: Special Rules & The Concept of Check (Rule Mastery | 6 Outcomes)", level=2)
+    h_m3.paragraph_format.page_break_before = True
     add_p(doc, "Students master tournament-legal special moves—promotion, castling, and en passant—plus calm, accurate defense against checks:")
     m3_data = [
         ("Pawn Promotion", "Promote pawns at the far rank into Queen, Rook, Bishop, or Knight smoothly under tournament rules."),
@@ -487,8 +492,9 @@ def generate_curriculum_document():
     ]
     build_styled_table(doc, ["Core Outcome", "Mastery Standard & Verification Criteria"], m4_data, mod_col_widths)
 
-    # Module 5
-    doc.add_heading("Module 5: Board Vision & Legal Play (Tactical Awareness | 4 Outcomes)", level=2)
+    # Module 5 (Page 5)
+    h_m5 = doc.add_heading("Module 5: Board Vision & Legal Play (Tactical Awareness | 4 Outcomes)", level=2)
+    h_m5.paragraph_format.page_break_before = True
     add_p(doc, "Students build tournament scorekeeping habits, eliminate one-move piece blunders, and evaluate every exchange mathematically:")
     m5_data = [
         ("Game Recording", "Record complete tournament games legibly in standard algebraic notation for coach review and post-mortem analysis."),
@@ -509,12 +515,11 @@ def generate_curriculum_document():
     ]
     build_styled_table(doc, ["Core Outcome", "Mastery Standard & Verification Criteria"], m6_data, mod_col_widths)
 
-    add_diagram(doc, "diag_beginner_modules.png", 1, "The Foundational Bedrock: Modules 1 to 6 Progression Flow (0 to 1000 Elo)")
+    add_diagram(doc, "diag_beginner_modules.png", 1, "The Foundational Bedrock: Modules 1 to 6 Progression Flow (0 to 1000 Elo)", width_in=5.8)
 
     # =============================================================
-    # PART 2: ACTIVE-LEARNING INFRASTRUCTURE
+    # PART 2: ACTIVE-LEARNING INFRASTRUCTURE (PAGES 6-7)
     # =============================================================
-    doc.add_page_break()
     doc.add_heading("PART 2: Technical Infrastructure & Active-Learning Environment", level=1)
     add_p(doc, "To succeed in solo self-study without external coaching, the improver must build an uncompromising physical and digital environment that eliminates superficial guessing and screen habits:")
 
@@ -534,7 +539,9 @@ def generate_curriculum_document():
     ]
     build_styled_table(doc, ["Database (.cbh)", "Purpose & Operational Workflow"], db_data, [Inches(2.2), Inches(4.6)])
 
-    doc.add_heading("3. The Classical Opening Triad (6-8 Move MVTs)", level=2)
+    # Subsection 3 on Page 7
+    h_p2_3 = doc.add_heading("3. The Classical Opening Triad (6-8 Move MVTs)", level=2)
+    h_p2_3.paragraph_format.page_break_before = True
     add_p(doc, "Opening theory is strictly frozen at 6-8 move minimum viable trees (MVTs) to eliminate opening-theory rabbit holes:")
     opening_data = [
         ("White", "Queen's Gambit (1.d4 d5 2.c4)", "Establishes classical space control, central tension, and master-level positional education."),
@@ -543,12 +550,11 @@ def generate_curriculum_document():
     ]
     build_styled_table(doc, ["Side / Matchup", "Opening & Move Order", "Strategic Objective & Pedagogical Value"], opening_data, [Inches(1.8), Inches(2.3), Inches(2.7)])
 
-    add_diagram(doc, "diag_baseline.png", 2, "Active-Learning Technical Foundation (Board, Databases & Opening Triad)")
+    add_diagram(doc, "diag_baseline.png", 2, "Active-Learning Technical Foundation (Board, Databases & Opening Triad)", width_in=5.2)
 
     # =============================================================
-    # PART 3: PHASE 1 BRIDGE (1000 -> 1550+ ELO)
+    # PART 3: PHASE 1 BRIDGE (1000 -> 1550+ ELO) (PAGES 8-9)
     # =============================================================
-    doc.add_page_break()
     doc.add_heading("PART 3: Phase 1 — The Developing & Intermediate Bridge (1000 -> 1550+ Elo)", level=1)
     add_p(doc, "The #1 cause of failure in self-studying Yusupov is premature entry. Artur Yusupov labeled his Orange Series 'Fundamentals', but its actual diagnostic entry barrier is ~1500 FIDE. An adult learner who has just finished basic rules or sits at 1000-1350 Elo will score 4/20 or 6/20 on early tests, leading to severe demoralization and quitting within 3 weeks.")
     add_p(doc, "Phase 1 constructs the prerequisite multi-move tactical vocabulary, game flow, and endgame foundation over 4 structured months:")
@@ -562,13 +568,17 @@ def generate_curriculum_document():
     ]
     build_styled_table(doc, ["Month", "Focus Area", "Core Literature", "Key Deliverables & Action Items"], bridge_data, [Inches(0.9), Inches(1.8), Inches(2.2), Inches(1.9)])
 
-    doc.add_heading("2. The Phase 1 Diagnostic Gate (Readiness Verification)", level=2)
+    # Subsection 2 on Page 9
+    h_p3_2 = doc.add_heading("2. The Phase 1 Diagnostic Gate (Readiness Verification)", level=2)
+    h_p3_2.paragraph_format.page_break_before = True
     add_p(doc, "Before purchasing or opening Yusupov Orange Book 1, the player must pass this strict diagnostic gate:")
     add_callout(doc, "PHASE 1 DIAGNOSTIC GATE SPECIFICATION", [
         ("Gate Test", "Set up Chapter 1 of 'Build Up Your Chess 1' on the physical board under strict 60-minute exam conditions."),
         ("Passing Score", "Score >= 10/20 points using strict Soviet grading (0 credit if opponent defense missed)."),
         ("Outcome", "If passed: Unlocks Phase 2 (Tier 1 Orange). If failed: Spend 2 additional weeks re-solving Giannatos Chapters 10-23 and re-test on Chapter 2.")
     ], hex_bg="FFFBEB", hex_border="F59E0B", title_color=(0xB4, 0x53, 0x09))
+
+    doc.add_paragraph().paragraph_format.space_after = Pt(4)
 
     add_callout(doc, "WHY ADULT IMPROVERS SUCCEED WITH THE BRIDGE", [
         ("Confidence Armor", "Entering Yusupov with 1550+ calculation strength transforms Yusupov tests from humiliating failure into an exhilarating intellectual challenge."),
@@ -577,13 +587,12 @@ def generate_curriculum_document():
     ], hex_bg="F0FDF4", hex_border="10B981", title_color=(0x04, 0x78, 0x57))
 
     # =============================================================
-    # PART 4: 10-BOOK SYLLABUS ARCHITECTURE (24 MONTHS)
+    # PART 4: 10-BOOK SYLLABUS ARCHITECTURE (PAGES 10-12)
     # =============================================================
-    doc.add_page_break()
     doc.add_heading("PART 4: The Complete 10-Book Syllabus Architecture (24-Month Roadmap)", level=1)
     add_p(doc, "Artur Yusupov's award-winning course spans 10 volumes, 216 instructional chapters, and 2,592 deeply annotated test problems divided into three progressive tiers:")
 
-    # Tier 1
+    # Tier 1 (Page 10)
     doc.add_heading("1. Tier 1: Fundamentals — The Orange Series (Months 5–12)", level=2)
     add_p(doc, "Target Rating: 1650-1950 Online / 1600-1700 FIDE. Four volumes executed chronologically:")
     build_metadata_strip(doc, [
@@ -599,12 +608,14 @@ def generate_curriculum_document():
         ("Book 4", "Revision & Exam 1 — The Fundamentals (24 chapters, 288 exercises)", "Comprehensive diagnostic exercises consolidating all Tier 1 concepts; reveals remaining defects.")
     ]
     build_styled_table(doc, ["Book", "Volume & Scope", "Core Focus & Master Themes"], t1_data, [Inches(1.0), Inches(2.7), Inches(3.1)])
+    
     add_callout(doc, "TIER 1 SUMMARY NOTE", [
         ("Tier 1 Total", "96 instructional chapters, 1,152 test positions solved on the physical board. Pacing: ~3 chapters per month.")
     ], hex_bg="F8FAFC", hex_border="CBD5E1")
 
-    # Tier 2
-    doc.add_heading("2. Tier 2: Beyond the Basics — The Blue Series (Months 13–18)", level=2)
+    # Tier 2 & Tier 3 (Page 11)
+    h_p4_t2 = doc.add_heading("2. Tier 2: Beyond the Basics — The Blue Series (Months 13–18)", level=2)
+    h_p4_t2.paragraph_format.page_break_before = True
     add_p(doc, "Target Rating: 2050-2150 Online / 1850-1950 FIDE. Three volumes supplemented by positional strategy:")
     build_metadata_strip(doc, [
         ("Timeline", "Months 13–18"),
@@ -618,12 +629,13 @@ def generate_curriculum_document():
         ("Book 7", "Chess Evolution 2 — Beyond the Basics (24 chapters, 288 exercises)", "Prophylactic thinking, weak complexes, complex minor piece endings.")
     ]
     build_styled_table(doc, ["Book", "Volume & Scope", "Core Focus & Master Themes"], t2_data, [Inches(1.0), Inches(2.7), Inches(3.1)])
+    
     add_callout(doc, "TIER 2 SUPPLEMENT & PACING NOTE", [
         ("Positional Supplement", "Study Jeremy Silman's 'How to Reassess Your Chess (4th Ed)' in parallel to master imbalance evaluation."),
         ("Tier 2 Total", "72 chapters, 864 test positions. Pacing: ~4 chapters per month.")
     ], hex_bg="F8FAFC", hex_border="CBD5E1")
 
-    # Tier 3
+    # Tier 3 (also on Page 11)
     doc.add_heading("3. Tier 3: Mastery — The Green Series (Months 19–24+)", level=2)
     add_p(doc, "Target Rating: 2250-2400+ Online / 2100-2200+ FIDE. Three master-level volumes:")
     build_metadata_strip(doc, [
@@ -638,16 +650,17 @@ def generate_curriculum_document():
         ("Book 10", "Chess Evolution 3 — Mastery (24 chapters, 288 exercises)", "Grandmaster conversion technique, complex theoretical endgames, psychological toughness.")
     ]
     build_styled_table(doc, ["Book", "Volume & Scope", "Core Focus & Master Themes"], t3_data, [Inches(1.0), Inches(2.7), Inches(3.1)])
+    
     add_callout(doc, "TIER 3 COMPETITIVE TRANSITION NOTE", [
         ("Competitive Transition", "Transition from online Rapid games to serious classical FIDE OTB weekend tournaments.")
     ], hex_bg="F0FDF4", hex_border="10B981", title_color=(0x04, 0x78, 0x57))
 
-    add_diagram(doc, "diag_yusupov_phases.png", 3, "The Complete Progression Continuum (Foundations -> Bridge -> Orange -> Blue -> Green)")
+    # Figure 3: Full Roadmap Plate (Page 12)
+    add_diagram(doc, "diag_yusupov_phases.png", 3, "The Complete Progression Continuum (Foundations -> Bridge -> Orange -> Blue -> Green)", width_in=5.8, page_break_before=True)
 
     # =============================================================
-    # PART 5: 4-STEP EXAMINATION PROTOCOL & QUARANTINE
+    # PART 5: 4-STEP EXAMINATION PROTOCOL & QUARANTINE (PAGES 13-14)
     # =============================================================
-    doc.add_page_break()
     doc.add_heading("PART 5: The 4-Step Chapter Examination Protocol & Quarantine System", level=1)
     add_p(doc, "Every single chapter across all 10 volumes must be executed under rigorous laboratory conditions. Adhering to this protocol is what separates successful masters from players who quit:")
 
@@ -660,9 +673,11 @@ def generate_curriculum_document():
     ]
     build_styled_table(doc, ["Protocol Step", "Activity & Time Allocation", "Execution Standard & Grading Rules"], protocol_data, [Inches(1.0), Inches(2.2), Inches(3.6)])
 
-    add_diagram(doc, "diag_chapter_protocol.png", 4, "The Standardized 4-Step Chapter Protocol & 7-Day Quarantine Loop")
+    add_diagram(doc, "diag_chapter_protocol.png", 4, "The Standardized 4-Step Chapter Protocol & 7-Day Quarantine Loop", width_in=5.6)
 
-    doc.add_heading("2. The Psychological Guard: Eliminating Self-Delusion", level=2)
+    # Section 2 on Page 14
+    h_p5_2 = doc.add_heading("2. The Psychological Guard: Eliminating Self-Delusion", level=2)
+    h_p5_2.paragraph_format.page_break_before = True
     add_p(doc, "Solo adult improvers routinely fall into the trap of looking at the solution and thinking 'I saw that move!' or 'I would have played that in a real game.'")
     add_callout(doc, "THE PSYCHOLOGICAL GUARD: THREE NON-NEGOTIABLE LAWS", [
         ("Ink is the Truth", "If a move or opponent defensive reply is not written in ink in your notebook, it does not exist. Period."),
@@ -671,9 +686,8 @@ def generate_curriculum_document():
     ], hex_bg="FFFBEB", hex_border="F59E0B", title_color=(0xB4, 0x53, 0x09))
 
     # =============================================================
-    # PART 6: DAILY & WEEKLY BLUEPRINT FOR BUSY ADULTS
+    # PART 6: DAILY & WEEKLY BLUEPRINT FOR BUSY ADULTS (PAGES 15-16)
     # =============================================================
-    doc.add_page_break()
     doc.add_heading("PART 6: Daily & Weekly Training Blueprint for Busy Adults", level=1)
     add_p(doc, "Self-study success depends on consistency rather than sporadic marathon sessions. The daily 75-90 minute routine is built around the enforced 80/20 training rule:")
 
@@ -692,10 +706,13 @@ def generate_curriculum_document():
     ]
     build_styled_table(doc, ["Allocation Share", "Operational Scope & Discipline Boundaries"], split_data, [Inches(2.0), Inches(4.8)])
 
-    add_diagram(doc, "diag_daily_session.png", 5, "Daily 75-90 Minute Active Training Circuit")
+    # Figure 5 placed directly with circuit & 80/20 split on Page 15
+    add_diagram(doc, "diag_daily_session.png", 5, "Daily 75-90 Minute Active Training Circuit", width_in=5.5)
 
-    doc.add_heading("3. Weekly Schedule for Working Adults", level=2)
-    sched_data = [
+    # Subsection 3 & 4 on Page 16
+    h_p6_3 = doc.add_heading("3. Weekly Schedule for Working Adults", level=2)
+    h_p6_3.paragraph_format.page_break_before = True
+    weekly_data = [
         ("Monday", "Yusupov Chapter Lecture", "30m board lecture setup + first 6 test problems written in notebook."),
         ("Tuesday", "Yusupov Chapter Exam", "Complete remaining 6 test problems under 30m timer + strict grading."),
         ("Wednesday", "Play & Error Review", "1x 15+10 Rapid game (Opening Triad) + deep human post-mortem in CBH."),
@@ -704,7 +721,7 @@ def generate_curriculum_document():
         ("Saturday", "Classical Game / Exam", "60-min complete 12-problem exam or 1 serious 30+20 classical match."),
         ("Sunday", "Active Rest & Backup", "0-30m: Rest day. Watch master broadcasts, backup ChessBase databases.")
     ]
-    build_styled_table(doc, ["Day", "Focus Area", "Core Activity & Methodology"], sched_data, [Inches(1.1), Inches(2.0), Inches(3.7)])
+    build_styled_table(doc, ["Day", "Focus Area", "Core Activity & Methodology"], weekly_data, [Inches(1.1), Inches(2.0), Inches(3.7)])
 
     doc.add_heading("4. The 30-Minute Maintenance Protocol for Busy Days", level=2)
     add_p(doc, "When professional or personal obligations make 75-90 minutes impossible, never skip the day entirely. Execute this 30-minute maintenance routine:")
@@ -714,18 +731,17 @@ def generate_curriculum_document():
     ], hex_bg="F0FDF4", hex_border="10B981", title_color=(0x04, 0x78, 0x57))
 
     # =============================================================
-    # PART 7: BURNOUT PREVENTION & TROUBLESHOOTING
+    # PART 7: BURNOUT PREVENTION & FATIGUE (PAGE 17)
     # =============================================================
-    doc.add_page_break()
     doc.add_heading("PART 7: Solo Adult Burnout Prevention & Troubleshooting Playbook", level=1)
     add_p(doc, "Adult improvers face unique challenges: cognitive fatigue after work, busy schedules, and fragile chess egos. Here is how to diagnose and overcome the 4 fatal traps:")
 
     doc.add_heading("1. The Four Fatal Traps & Antidotes", level=2)
     trap_data = [
-        ("Trap 1: The 'Orange Shock' (Early Demoralization)", "Starting Yusupov Orange at 1000-1350 Elo and scoring 4/20.", "Stop immediately. Complete Phase 0 (Modules 1-6) and Phase 1 Bridge (Giannatos + Chernev + Silman) to build 1550+ armor before resuming."),
-        ("Trap 2: The 'Rush Trap' (Pacing Overload)", "Trying to finish 1 book per month. 24 chapters x 12 complex problems = 288 master positions. Rushing destroys retention.", "Adopt a sustainable pace of 1 chapter per 1.5 to 2 weeks. Finishing all 10 books in 24 months is a world-class achievement."),
-        ("Trap 3: The 'Screen Trap' (Passive Skimming)", "Reading Yusupov on Kindle or tablet without setting up pieces. Yields zero visualization muscle.", "Board and notebook only. If the board is not set up, do not study."),
-        ("Trap 4: The 'Engine Trap' (Instant Feedback Addiction)", "Checking Stockfish immediately after playing or solving. Destroys independent analytical confidence.", "Total engine ban. Identify errors with your own brain during human post-mortem first; turn on Stockfish only for the final 5 minutes to catch tactical oversights.")
+        ("Trap 1: The 'Orange Shock'\n(Early Demoralization)", "Starting Yusupov Orange at 1000-1350 Elo and scoring 4/20.", "Stop immediately. Complete Phase 0 (Modules 1-6) and Phase 1 Bridge (Giannatos + Chernev + Silman) to build 1550+ armor before resuming."),
+        ("Trap 2: The 'Rush Trap'\n(Pacing Overload)", "Trying to finish 1 book per month. 24 chapters x 12 complex problems = 288 master positions. Rushing destroys retention.", "Adopt a sustainable pace of 1 chapter per 1.5 to 2 weeks. Finishing all 10 books in 24 months is a world-class achievement."),
+        ("Trap 3: The 'Screen Trap'\n(Passive Skimming)", "Reading Yusupov on Kindle or tablet without setting up pieces. Yields zero visualization muscle.", "Board and notebook only. If the board is not set up, do not study."),
+        ("Trap 4: The 'Engine Trap'\n(Instant Feedback Addiction)", "Checking Stockfish immediately after playing or solving. Destroys independent analytical confidence.", "Total engine ban. Identify errors with your own brain during human post-mortem first; turn on Stockfish only for the final 5 minutes to catch tactical oversights.")
     ]
     build_styled_table(doc, ["Fatal Solo Trap", "Root Psychological Cause", "Prescribed Systemic Antidote"], trap_data, [Inches(2.0), Inches(2.3), Inches(2.5)])
 
@@ -735,9 +751,8 @@ def generate_curriculum_document():
     add_bullet(doc, "Mental Freshness Rule", "Never attempt a Yusupov 12-problem exam when exhausted. Swap with game replay or missed tactics if cognitive energy is depleted.")
 
     # =============================================================
-    # PART 8: CARDINAL RULES & 30-DAY LAUNCH
+    # PART 8: CARDINAL RULES & 30-DAY LAUNCH (PAGE 18)
     # =============================================================
-    doc.add_page_break()
     doc.add_heading("PART 8: The Four Cardinal Rules & Immediate 30-Day Launch Checklist", level=1)
     add_p(doc, "Commit these non-negotiable principles to memory before beginning your chess study:")
 
@@ -749,6 +764,8 @@ def generate_curriculum_document():
         ("Rule 4: Maintain the Opening Triad Freeze", "Do not deviate into novel opening sidelines. Keep Queen's Gambit, Caro-Kann, and Slav trees locked at 6-8 moves until Tier 2 is cleared.")
     ], hex_bg="F8FAFC", hex_border="0F4C81", title_color=(0x0F, 0x4C, 0x81))
 
+    doc.add_paragraph().paragraph_format.space_after = Pt(2)
+
     doc.add_heading("2. Immediate 30-Day Launch Action Items", level=2)
     launch_data = [
         ("Days 1-3", "Hardware & Environment Setup", "Set up physical tournament board on desk. Initialize ChessBase 5-database suite ('My_Games.cbh', 'Repertoire_White.cbh', 'Repertoire_Black.cbh', 'My_Missed_Tactics.cbh', 'Yusupov_Retests.cbh'). Purchase physical notebook and timer.", "[  ]"),
@@ -758,7 +775,7 @@ def generate_curriculum_document():
     ]
     build_styled_table(doc, ["Days", "Phase Focus", "Action Items & Execution Milestones", "Done"], launch_data, [Inches(1.0), Inches(1.8), Inches(3.4), Inches(0.6)])
 
-    # Save initial document
+    # Save document
     doc.save(DOCX_OUT)
     print(f"Successfully generated restructured document at {DOCX_OUT}")
 
