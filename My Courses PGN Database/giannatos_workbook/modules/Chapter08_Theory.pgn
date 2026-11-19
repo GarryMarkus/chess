@@ -1,0 +1,26 @@
+[Event "Discovered Attack - Basic Concept"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "8.01"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[FEN "1k6/4b2p/8/7r/4B3/7P/6P1/4R1K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Discovered Attack Fundamentals"]
+
+{ A discovery, or discovered attack, occurs when one piece moves out of the way, revealing an attack from another friendly piece. Here White's rook on e1 is aligned with Black's bishop on e7 along the open e-file; only White's bishop on e4 separates them. Any retreat by the bishop exposes Black's e7-bishop to capture, but a specific move creates an overwhelming double threat.
+
+Guided Practice: White to move. Move the bishop out of the way to uncover the rook's attack while simultaneously attacking another enemy piece. [%csl Ge7,Rh5][%cal Ge1e7,Ge4f3,Gf3h5] }
+1. Bf3
+{ Moving the bishop to f3 unleashes a discovered attack along the e-file against the bishop on e7 while directly attacking the rook on h5. Black cannot defend both attacked pieces at once. [%csl Ge7,Rh5][%cal Re1e7,Rf3h5] }
+1... Ra5
+{ Black saves the rook by swinging it away from the bishop's attack, but the e7-bishop remains doomed. }
+2. Rxe7
+{ White captures the exposed bishop, securing a decisive material advantage. Award 1 point. }
+1-0
+
+
+
