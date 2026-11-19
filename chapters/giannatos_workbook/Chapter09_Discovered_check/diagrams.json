@@ -1,0 +1,428 @@
+{
+  "9-1": {
+    "fen": "1k2B1R1/p7/1pp5/8/3b4/6P1/2r2PKP/8 w - - 0 1",
+    "to_move": "White",
+    "source": "Peter Giannatos, Theory Diagram 1 (Discovered Check Initial)",
+    "lines": [
+      [
+        "Bg6+"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "9-2": {
+    "fen": "1k4R1/p7/1pp3B1/8/3b4/6P1/2r2PKP/8 b - - 1 1",
+    "to_move": "Black",
+    "source": "Peter Giannatos, Theory Diagram 2 (After 1.Bg6+ Discovered Check)",
+    "lines": [],
+    "points": 1,
+    "stars": "1"
+  },
+  "9-3": {
+    "fen": "3rkn2/3p4/8/8/4B3/8/8/2K1R3 w - - 0 1",
+    "to_move": "White",
+    "source": "Peter Giannatos, Theory Diagram 3 (Double Check Initial)",
+    "lines": [
+      [
+        "Bg6#"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "9-4": {
+    "fen": "3rkn2/3p4/6B1/8/8/8/8/2K1R3 b - - 1 1",
+    "to_move": "Black",
+    "source": "Peter Giannatos, Theory Diagram 4 (After 1.Bg6# Double Check Mate)",
+    "lines": [],
+    "points": 1,
+    "stars": "1"
+  },
+  "example-1": {
+    "fen": "1k2B1R1/p7/1pp5/8/3b4/6P1/2r2PKP/8 w - - 0 1",
+    "to_move": "White",
+    "source": "Peter Giannatos, Guided Practice 1",
+    "lines": [
+      [
+        "Bg6+",
+        "Kb7",
+        "Bxc2"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "example-2": {
+    "fen": "3rkn2/3p4/8/8/4B3/8/8/2K1R3 w - - 0 1",
+    "to_move": "White",
+    "source": "Peter Giannatos, Guided Practice 2",
+    "lines": [
+      [
+        "Bg6#"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "ex9-1": {
+    "fen": "5k2/5p1p/8/Q7/pP2PP2/1b4P1/2r5/3K4 b - - 0 1",
+    "to_move": "Black",
+    "source": "Peter Giannatos, Exercise 239",
+    "lines": [
+      [
+        "Rc5+",
+        "Ke1",
+        "Rxa5"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "ex9-2": {
+    "fen": "8/1R1B1k1p/2P2pp1/4b3/8/5pPP/2r5/5K2 w - - 0 1",
+    "to_move": "White",
+    "source": "Peter Giannatos, Exercise 240",
+    "lines": [
+      [
+        "Bf5+",
+        "Kf8",
+        "Bxc2"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "ex9-3": {
+    "fen": "8/6p1/8/PK2R3/2r4P/1k4P1/4bP2/8 b - - 0 1",
+    "to_move": "Black",
+    "source": "Peter Giannatos, Exercise 241",
+    "lines": [
+      [
+        "Re4+",
+        "Kc6",
+        "Rxe5"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "ex9-4": {
+    "fen": "1r3k1r/p4pp1/P3p3/2Bp2P1/B7/8/1P4Pb/R4R1K b - - 0 1",
+    "to_move": "Black",
+    "source": "Peter Giannatos, Exercise 242",
+    "lines": [
+      [
+        "Bd6+",
+        "Kg1",
+        "Bxc5+"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "ex9-5": {
+    "fen": "7r/4N3/3p4/3P2pk/4P3/4q1P1/1P4P1/5Q1K b - - 0 1",
+    "to_move": "Black",
+    "source": "Peter Giannatos, Exercise 243",
+    "lines": [
+      [
+        "Kg4#"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "ex9-6": {
+    "fen": "2b5/p4p2/2p1rPkp/P1R3PN/1p2p1K1/1P1p4/3R1P2/8 b - - 0 1",
+    "to_move": "Black",
+    "source": "Peter Giannatos, Exercise 244",
+    "lines": [
+      [
+        "Re5+",
+        "Kf4",
+        "Rxc5"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "ex9-7": {
+    "fen": "4r3/1k5p/p2p4/2pN4/P1P2P1q/5Q1P/1P5K/8 w - - 0 1",
+    "to_move": "White",
+    "source": "Peter Giannatos, Exercise 245",
+    "lines": [
+      [
+        "Nf6+",
+        "Kc8",
+        "Nxe8"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "ex9-8": {
+    "fen": "r1b1k1nr/pp2qpbp/4p1p1/2pP2N1/2Bn4/2NP4/PPP2PPP/R1BQK2R b KQkq - 0 1",
+    "to_move": "Black",
+    "source": "Peter Giannatos, Exercise 246",
+    "lines": [
+      [
+        "exd5+",
+        "Be3",
+        "dxc4"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "ex9-9": {
+    "fen": "8/5p1k/b1p2q1p/2b3pP/2P1Pp2/6P1/P1Q3K1/5R2 w - - 0 1",
+    "to_move": "White",
+    "source": "Peter Giannatos, Exercise 247",
+    "lines": [
+      [
+        "e5+",
+        "Kg8",
+        "exf6"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "ex9-10": {
+    "fen": "r1bq1rk1/pppp1ppp/1bn5/3Pp3/2B1P3/N1P2N2/PP1Q1nPP/R1B2RK1 b - - 0 1",
+    "to_move": "Black",
+    "source": "Peter Giannatos, Exercise 248",
+    "lines": [
+      [
+        "Nxe4+",
+        "Kh1",
+        "Nxd2"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "ex9-11": {
+    "fen": "5rk1/4b1pp/2Ppb3/2p2p1n/4N3/3QP2P/3PN1P1/B4K1R b - - 0 1",
+    "to_move": "Black",
+    "source": "Peter Giannatos, Exercise 249",
+    "lines": [
+      [
+        "fxe4+",
+        "Kg1",
+        "exd3"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "ex9-12": {
+    "fen": "3r2k1/p4p2/1pQ3p1/2p2b1p/7P/1P6/P1r3P1/1K3R2 b - - 0 1",
+    "to_move": "Black",
+    "source": "Peter Giannatos, Exercise 250",
+    "lines": [
+      [
+        "Rf2+",
+        "Kc1",
+        "Rxf1+"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "ex9-13": {
+    "fen": "3r3k/p3qp1p/3bpNpP/1p6/4pP1Q/2B2P2/PP5P/7K w - - 0 1",
+    "to_move": "White",
+    "source": "Peter Giannatos, Exercise 251",
+    "lines": [
+      [
+        "Nd5+",
+        "Kg8",
+        "Nxe7+"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "ex9-14": {
+    "fen": "8/pp6/1bpR4/4P3/1P2kP1R/P3r3/5K2/8 b - - 0 1",
+    "to_move": "Black",
+    "source": "Peter Giannatos, Exercise 252",
+    "lines": [
+      [
+        "Rh3+",
+        "Ke2",
+        "Rxh4"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "ex9-15": {
+    "fen": "r3k2r/3bnR1p/2pp1p2/1p3P1B/p2P4/8/PP3P2/2K3R1 w - - 0 1",
+    "to_move": "White",
+    "source": "Peter Giannatos, Exercise 253",
+    "lines": [
+      [
+        "Rxh7+",
+        "Kd8",
+        "Rxh8+"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "ex9-16": {
+    "fen": "r1bq1rk1/pppp2pp/3b1p2/5p2/2PP3B/PQP1PN2/5PPP/R3K2R w KQ - 0 1",
+    "to_move": "White",
+    "source": "Peter Giannatos, Exercise 254",
+    "lines": [
+      [
+        "c5+",
+        "Kh8",
+        "cxd6"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "ex9-17": {
+    "fen": "3r2k1/5Rbp/1n4p1/8/2B5/2n5/5PPP/4R1K1 w - - 0 1",
+    "to_move": "White",
+    "source": "Peter Giannatos, Exercise 255",
+    "lines": [
+      [
+        "Rd7+",
+        "Nxc4",
+        "Rxd8+"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "ex9-18": {
+    "fen": "1r1q1rk1/p4ppp/b3p3/2N5/2nP3P/P1N1P1b1/2P1K1P1/1RBQ3R b - - 0 1",
+    "to_move": "Black",
+    "source": "Peter Giannatos, Exercise 256",
+    "lines": [
+      [
+        "Nb2+",
+        "Nxa6",
+        "Nxd1"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "ex9-19": {
+    "fen": "r4b1r/p2knp2/1ppNq2p/4p1p1/8/P4N1P/1PP2PP1/R2QK2R w KQ - 0 1",
+    "to_move": "White",
+    "source": "Peter Giannatos, Exercise 257",
+    "lines": [
+      [
+        "Nxf7+",
+        "Kc7",
+        "Nxh8"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "ex9-20": {
+    "fen": "r1b1kb1N/ppppq1pp/2n5/8/2Bpn3/8/PPP2PPP/RNBQK2R b KQq - 0 1",
+    "to_move": "Black",
+    "source": "Peter Giannatos, Exercise 258",
+    "lines": [
+      [
+        "Nc3+",
+        "Be2",
+        "Nxd1"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "ex9-21": {
+    "fen": "1k1N2R1/1pp4n/p2p4/7r/2P1p3/P4p2/1KP5/8 w - - 0 1",
+    "to_move": "White",
+    "source": "Peter Giannatos, Exercise 259",
+    "lines": [
+      [
+        "Nc6#"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "ex9-22": {
+    "fen": "rnb1qknr/ppp1bppp/8/3N4/2PP4/5N2/PP3PPP/R1BQKB1R b KQ - 0 1",
+    "to_move": "Black",
+    "source": "Peter Giannatos, Exercise 260",
+    "lines": [
+      [
+        "Bb4#"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "ex9-23": {
+    "fen": "4r1k1/p2q1ppp/5n2/4b3/8/2N5/PPP2PPP/R1BQKB1R b KQ - 0 1",
+    "to_move": "Black",
+    "source": "Peter Giannatos, Exercise 261",
+    "lines": [
+      [
+        "Bxc3#"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "ex9-24": {
+    "fen": "1r6/3r2pp/p3np1k/1p2p2P/6P1/1P2Nb2/P4P2/2B1R1K1 w - - 0 1",
+    "to_move": "White",
+    "source": "Peter Giannatos, Exercise 262",
+    "lines": [
+      [
+        "Nf5#"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "ex9-25": {
+    "fen": "2krr3/ppp1bppp/2n5/8/8/PBN2P2/1PP4P/R1B1KR2 b - - 0 1",
+    "to_move": "Black",
+    "source": "Peter Giannatos, Exercise 263",
+    "lines": [
+      [
+        "Bh4#"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "scoring": {
+    "total_exercises": 25,
+    "max_points": 25,
+    "rubric": [
+      {
+        "range": "23-25 points",
+        "title": "Master"
+      },
+      {
+        "range": "20-22 points",
+        "title": "Expert"
+      },
+      {
+        "range": "16-19 points",
+        "title": "Class A"
+      },
+      {
+        "range": "< 16 points",
+        "title": "Pass"
+      }
+    ]
+  }
+}
