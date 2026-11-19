@@ -1,0 +1,353 @@
+\documentclass[12pt,twoside]{article}
+\usepackage[a4paper, margin=2.0cm]{geometry}
+\usepackage{fontspec}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+\usepackage{tocloft}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{tcolorbox}
+\usepackage{chess_macros}
+
+\raggedright
+\pagestyle{plain}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\renewcommand{\diagramscale}{0.82\linewidth}
+\setlength{\columnsep}{1.2cm}
+
+% Keep point badge right-aligned on the move line with guaranteed separation
+\renewcommand{\ptbadge}[1]{\unskip\nobreak\hspace*{0.6em}\hspace*{\fill}\mbox{\textbf{(#1)}}\par\vspace{1.5pt}}
+
+% Compact solutioncard spacing for balanced solutions layout
+\renewcommand{\solutioncard}[4]{%
+  \begin{minipage}{\linewidth}
+  \raggedright
+  \noindent{\large\bfseries #1}\quad\textbf{#2}\par
+  \vspace{2pt}
+  \noindent{\small\textit{#3}}\par
+  \vspace{3pt}
+  #4\par
+  \end{minipage}
+  \vspace{0.18cm}\par
+}
+
+% Dotted leaders and depth for Table of Contents
+\setcounter{tocdepth}{2}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftsubsecleader}{\cftdotfill{\cftdotsep}}
+\setlength{\cftbeforesecskip}{8pt plus 2pt minus 1pt}
+\setlength{\cftbeforesubsecskip}{4pt plus 1pt minus 1pt}
+
+\begin{document}
+
+\begin{titlepage}
+    \centering
+    \vspace*{8.0cm}
+    {\Huge \textbf{Discovered Attack}\par}
+    \vspace{1.5cm}
+    {\Large Garry Markus\par}
+    \vfill
+\end{titlepage}
+
+\clearpage
+\pagenumbering{roman}
+\tableofcontents
+\clearpage
+
+\pagenumbering{arabic}
+\setcounter{page}{1}
+% =========================================================================
+% Theory Page 1: Discovered Attack Mechanism & Board Scanning
+% =========================================================================
+\section*{Chapter 08: Discovered Attack}
+\addcontentsline{toc}{section}{Discovered Attack}
+
+A discovery, or discovered attack, occurs when one piece moves out of the way, revealing an attack from a different friendly piece behind it along an open rank, file, or diagonal. Discovered attacks arise in two principal forms:
+\begin{itemize}[leftmargin=1.4em, noitemsep, topsep=2pt, parsep=0pt]
+  \item \textbf{Discovered check:} the moving piece unmasks check against the enemy king, leaving the defender no time to meet the secondary threat.
+  \item \textbf{Discovered piece attack:} the unmasked unit attacks an enemy queen or valuable piece while the moving piece creates an independent second threat.
+\end{itemize}
+
+\vspace{0.10cm}
+\subsection*{1. The Discovered Attack Mechanism}
+\addcontentsline{toc}{subsection}{1. The Discovered Attack Mechanism}
+
+In Diagram 8-1, White's rook on e1 is aligned with Black's bishop on e7; only White's bishop on e4 separates them. Moving the e4-bishop reveals the rook's attack on e7, but White plays \textbf{1.Bf3} (Diagram 8-2).
+
+\vspace{0.08cm}
+\noindent
+\begin{minipage}[t]{0.48\textwidth}
+  \centering
+  \begin{minipage}{0.47\linewidth}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/8-1.png}
+  \end{minipage}\\
+  \vspace{1.0mm}
+  \textbf{Diagram 8-1: Initial Position}
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.48\textwidth}
+  \centering
+  \begin{minipage}{0.47\linewidth}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/8-2.png}
+  \end{minipage}\\
+  \vspace{1.0mm}
+  \textbf{Diagram 8-2: After 1.Bf3}
+\end{minipage}
+
+\vspace{0.10cm}
+White attacks the h5-rook directly while unmasking the e1-rook against the e7-bishop. Black cannot save both units at once; saving the rook with \textbf{1...Ra5} permits \textbf{2.Rxe7}, winning a piece and the game.
+
+\vspace{0.18cm}
+\subsection*{2. Direct Attack vs. Discovered Attack \& Scanning}
+\addcontentsline{toc}{subsection}{2. Direct Attack vs. Discovered Attack \& Scanning}
+
+Unlike a direct attack where the moved piece creates the only threat, a discovery creates two divergent threats across separate lines, forcing the defender to concede material.
+
+\vspace{0.14cm}
+{\centering
+\renewcommand{\arraystretch}{1.35}
+\small
+\begin{tabularx}{0.96\linewidth}{>{\bfseries\raggedright\arraybackslash}m{2.9cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X}
+\toprule
+\textbf{Tactical Motif} & \textbf{Direct Attack} & \textbf{Discovered Attack} \\
+\midrule
+Attacking Piece & Moving piece attacks target & Unmasked line piece delivers threat \\
+\midrule[0.3pt]
+Secondary Threat & Single target under pressure & Moving piece creates second independent threat \\
+\midrule[0.3pt]
+Defender's Choice & Defend one attacked unit & Forced to address dual threats across two lines \\
+\bottomrule
+\end{tabularx}\par
+}
+
+\vspace{0.20cm}
+To spot discoveries, scan for enemy pieces aligned along the same files, ranks, or diagonals where only one friendly piece intervenes. Look first for forcing candidate moves with the masking piece—checks, captures, and attacks on high-value targets.
+
+\vspace*{\fill}
+
+\clearpage
+
+% =========================================================================
+% Exercises Page 1 (Exercises 8-1 to 8-6 - 3x2 Grid)
+% =========================================================================
+\section*{Exercises}
+\addcontentsline{toc}{section}{Exercises}
+\addcontentsline{toc}{subsection}{Exercises 8-1 to 8-6 (Discovered Attack --- Guided Practice \& Test)}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams/ex8-1.png}{Ex. 8-1}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams/ex8-2.png}{Ex. 8-2}{1 pt}{\(\blacksquare\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams/ex8-3.png}{Ex. 8-3}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams/ex8-4.png}{Ex. 8-4}{1 pt}{\(\blacksquare\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams/ex8-5.png}{Ex. 8-5}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams/ex8-6.png}{Ex. 8-6}{1 pt}{\(\blacksquare\)}%
+
+\vspace*{\fill}
+
+\clearpage
+
+% =========================================================================
+% Exercises Page 2 (Exercises 8-7 to 8-12 - 3x2 Grid)
+% =========================================================================
+\addcontentsline{toc}{subsection}{Exercises 8-7 to 8-12 (Discovered Attack --- Test)}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams/ex8-7.png}{Ex. 8-7}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams/ex8-8.png}{Ex. 8-8}{1 pt}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams/ex8-9.png}{Ex. 8-9}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams/ex8-10.png}{Ex. 8-10}{1 pt}{\(\blacksquare\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams/ex8-11.png}{Ex. 8-11}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams/ex8-12.png}{Ex. 8-12}{1 pt}{\(\blacksquare\)}%
+
+\vspace*{\fill}
+
+\clearpage
+
+% =========================================================================
+% Exercises Page 3 (Exercises 8-13 to 8-18 - 3x2 Grid)
+% =========================================================================
+\addcontentsline{toc}{subsection}{Exercises 8-13 to 8-18 (Discovered Attack --- Test)}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams/ex8-13.png}{Ex. 8-13}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams/ex8-14.png}{Ex. 8-14}{1 pt}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams/ex8-15.png}{Ex. 8-15}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams/ex8-16.png}{Ex. 8-16}{1 pt}{\(\blacksquare\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams/ex8-17.png}{Ex. 8-17}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams/ex8-18.png}{Ex. 8-18}{1 pt}{\(\blacksquare\)}%
+
+\vspace*{\fill}
+
+\clearpage
+
+% =========================================================================
+% Exercises Page 4 (Exercises 8-19 to 8-20 & Discovered Attack Quick Reference)
+% =========================================================================
+\addcontentsline{toc}{subsection}{Exercises 8-19 to 8-20 (Discovered Attack --- Test \& Summary)}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams/ex8-19.png}{Ex. 8-19}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams/ex8-20.png}{Ex. 8-20}{1 pt}{\(\square\)}%
+
+\vspace{0.8cm}
+\begin{tcolorbox}[colback=gray!6!white,colframe=black!60!white,title={\bfseries Discovered Attack Recognition \& Calculation Quick Reference},fonttitle=\bfseries]
+\small
+\begin{description}[leftmargin=1.8em,style=nextline]
+  \item[Masking Alignment:] Scan every file, rank, and diagonal where a friendly piece blocks an unmasked line piece (queen, rook, or bishop) from an enemy target.
+  \item[Forcing Candidate Moves:] Examine checks, captures, and counter-threats with the masking piece. The most destructive discoveries give check, preventing the opponent from addressing the unmasked threat.
+  \item[Dual Vulnerability:] If the revealed attack strikes a high-value piece such as the queen, ensure the moving piece attacks a second unprotected piece that cannot be saved simultaneously.
+  \item[Sacrificial Unmasking:] Do not hesitate to sacrifice the masking piece if doing so gains tempo and exposes an undefended queen, rook, or king behind it.
+\end{description}
+\vspace{2pt}
+\textit{Solving Rule:} Always confirm what happens after the opponent responds to the check or capture—verify that no defensive counter-attack or interposition neutralizes your advantage.
+\end{tcolorbox}
+
+\vspace*{\fill}
+
+\clearpage
+
+% =========================================================================
+% Solutions Page 1 (Exercises 8-1 to 8-12)
+% =========================================================================
+\section*{Solutions}
+\addcontentsline{toc}{section}{Solutions}
+\addcontentsline{toc}{subsection}{Exercises 8-1 to 8-12}
+
+\vspace{0.18cm}
+\begin{multicols}{2}
+\raggedright
+\solutioncard{Ex. 8-1}{Book Ex. 219}{Discovered Attack \textbullet\ Guided Practice}{%
+\textbf{1.f5+ Kxf5 2.Bxg3} \ptbadge{1 point} White pushes the pawn with check, unmasking the c7-bishop to win Black's bishop on g3 in a winning endgame.
+}
+\solutioncard{Ex. 8-2}{Book Ex. 220}{Discovered Attack \textbullet\ Guided Practice}{%
+\textbf{1...Nf2+ 2.Ke1 Qxd5} \ptbadge{1 point} Black checks on f2, uncovering the queen on g2 to win White's exposed queen on d5.
+}
+\solutioncard{Ex. 8-3}{Book Ex. 221}{Discovered Attack \textbullet\ Guided Practice}{%
+\textbf{1...Nxd5 2.Bxd5 Bxh4} \ptbadge{1 point} Black trades knights on d5, unmasking the e7-bishop to capture the hanging knight on h4.
+\sideline{\textbf{2.Nf3 Nf6} leaves Black a clean minor piece ahead.}
+}
+\solutioncard{Ex. 8-4}{Book Ex. 222}{Discovered Attack \textbullet\ Guided Practice}{%
+\textbf{1...Ng4+ 2.Kg2 Rxe1} \ptbadge{1 point} Black checks with the knight on g4, clearing the e-file for the doubled rooks to win the e1-rook cleanly.
+}
+\solutioncard{Ex. 8-5}{Book Ex. 223}{Discovered Attack \textbullet\ Guided Practice}{%
+\textbf{1.Ng6+ hxg6 2.Qxd6} \ptbadge{1 point} White sacrifices the knight with check to unmask the g3-queen along the diagonal, winning Black's queen on d6.
+}
+\solutioncard{Ex. 8-6}{Book Ex. 224}{Discovered Attack \textbullet\ Test}{%
+\textbf{1...Bxf2+ 2.Rxf2 Qxe5} \ptbadge{1 point} Black sacrifices the bishop with check to uncover the b5-queen against White's queen on e5.
+}
+\columnbreak
+\solutioncard{Ex. 8-7}{Book Ex. 225}{Discovered Attack \textbullet\ Test}{%
+\textbf{1...Bxh2+ 2.Kxh2 Qxd5} \ptbadge{1 point} Black sacrifices the bishop with check to reveal a discovered attack down the d-file, winning the d5-queen.
+}
+\solutioncard{Ex. 8-8}{Book Ex. 226}{Discovered Attack \textbullet\ Test}{%
+\textbf{1.Bxb5+ axb5 2.Qxc3} \ptbadge{1 point} White sacrifices the bishop with check on b5, uncovering the e3-queen along the third rank to capture Black's queen on c3.
+}
+\solutioncard{Ex. 8-9}{Book Ex. 227}{Discovered Attack \textbullet\ Test}{%
+\textbf{1...Bxg5} \ptbadge{1 point} Black captures on g5, unmasking the e8-rook against White's queen on e1 to emerge a minor piece ahead.
+}
+\solutioncard{Ex. 8-10}{Book Ex. 228}{Discovered Attack \textbullet\ Test}{%
+\textbf{1...Rxg2+ 2.Kxg2 Qxh4} \ptbadge{1 point} Black sacrifices the rook on g2 with check, uncovering the d8-queen to win White's queen on h4.
+}
+\solutioncard{Ex. 8-11}{Book Ex. 229}{Discovered Attack \textbullet\ Test}{%
+\textbf{1.Bc7 Ra7 2.Rxd7+} \ptbadge{1 point} White attacks the a5-rook while unmasking the d1-rook to capture the knight on d7 with check.
+}
+\solutioncard{Ex. 8-12}{Book Ex. 230}{Discovered Attack \textbullet\ Test}{%
+\textbf{1...Qe3+ 2.Kh1 Rxg4} \ptbadge{1 point} Black checks on e3 with the queen, uncovering the g6-rook to capture White's queen on g4.
+}
+\end{multicols}
+
+\vspace*{\fill}
+
+\clearpage
+
+% =========================================================================
+% Solutions Page 2 (Exercises 8-13 to 8-20 \& Scoring Rubric)
+% =========================================================================
+\section*{Solutions (continued)}
+\addcontentsline{toc}{subsection}{Exercises 8-13 to 8-20 \& Scoring Rubric}
+
+\vspace{0.20cm}
+\begin{multicols}{2}
+\raggedright
+\solutioncard{Ex. 8-13}{Book Ex. 231}{Discovered Attack \textbullet\ Test}{%
+\textbf{1.Qxc4+ Kh8 2.Rxd8} \ptbadge{1 point} White takes the c4-pawn with check, uncovering the d1-rook to capture Black's queen on d8.
+}
+\solutioncard{Ex. 8-14}{Book Ex. 232}{Discovered Attack \textbullet\ Test}{%
+\textbf{1.Qc3+ Kg8 2.Rxd8} \ptbadge{1 point} White checks on c3 while unmasking a discovered attack down the d-file, winning Black's queen on d8.
+}
+\solutioncard{Ex. 8-15}{Book Ex. 233}{Discovered Attack \textbullet\ Test}{%
+\textbf{1.Qb3+ Kg6 2.Rxe5} \ptbadge{1 point} White checks on b3 while unleashing the e1-rook to capture Black's queen on e5.
+}
+\solutioncard{Ex. 8-16}{Book Ex. 234}{Discovered Attack \textbullet\ Test}{%
+\textbf{1...Kd7+ 2.Kh3 Kxc6} \ptbadge{1 point} Black steps the king to d7, attacking the c6-rook while discovering check on h4, winning the rook cleanly.
+}
+\columnbreak
+\solutioncard{Ex. 8-17}{Book Ex. 235}{Discovered Attack \textbullet\ Test}{%
+\textbf{1...Nf3+ 2.gxf3 Rxe3} \ptbadge{1 point} Black checks on f3, uncovering the d5-queen to capture White's queen on e3.
+\sideline{\textbf{2.Qxf3 Bxf3} similarly concedes decisive material.}
+}
+\solutioncard{Ex. 8-18}{Book Ex. 236}{Discovered Attack \textbullet\ Test}{%
+\textbf{1...Bxh2+ 2.Kxh2 Qxd5} \ptbadge{1 point} Black sacrifices the bishop on h2 with check to uncover the d8-queen, winning the rook on d5.
+}
+\solutioncard{Ex. 8-19}{Book Ex. 237}{Discovered Attack \textbullet\ Test}{%
+\textbf{1.Na6+ Kc8 2.Qxe7} \ptbadge{1 point} White checks with the knight on a6, uncovering the b4-queen to capture Black's queen on e7.
+}
+\solutioncard{Ex. 8-20}{Book Ex. 238}{Discovered Attack \textbullet\ Test}{%
+\textbf{1.Rf5 Qg6 2.Qxb8+} \ptbadge{1 point} White attacks the queen with 1.Rf5, unleashing a discovered diagonal attack from the g3-queen to win the b8-rook.
+}
+\end{multicols}
+
+\vspace{0.25cm}
+\noindent{\Large\bfseries Scoring}\hfill{\normalsize\itshape (Maximum score: 20 points)}
+
+\vspace{0.15cm}
+{\centering
+\renewcommand{\arraystretch}{1.30}
+\begin{tabularx}{0.96\linewidth}{>{\raggedright\arraybackslash}m{4.2cm} >{\centering\arraybackslash}m{3.2cm} >{\raggedright\arraybackslash}X}
+\toprule
+\textbf{Score} & \textbf{Classification} & \textbf{Guidance} \\
+\midrule
+18 points and above & \textbf{Excellent} & Exceptional discovered attack vision; checks, unmasking captures, and dual threats calculated instantly. \\
+\midrule[0.3pt]
+15 points and above & \textbf{Good} & Strong tactical execution; continue checking interposition and counter-threat options. \\
+\midrule[0.3pt]
+12 points & \textbf{Pass mark} & Standard curriculum requirements achieved. \\
+\bottomrule
+\end{tabularx}\par
+}
+
+\vspace{0.22cm}
+{\centering
+\small\itshape If you scored less than 12 points, it is recommended to review the chapter theory and repeat the exercises solved incorrectly.\par
+}
+
+\vspace*{\fill}
+
+\end{document}
