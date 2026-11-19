@@ -9,8 +9,7 @@ import chess
 import chess.pgn
 
 REPO_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
-OUTPUT_PGN_DB = os.path.join(REPO_ROOT, "My Courses PGN Database", "giannatos_workbook", "Chapter09_Discovered_check.pgn")
-OUTPUT_PGN_CH = os.path.join(REPO_ROOT, "chapters", "giannatos_workbook", "Chapter09_Discovered_check", "Chapter09_Discovered_check.pgn")
+OUTPUT_PGN = os.path.join(REPO_ROOT, "My Courses PGN Database", "giannatos_workbook", "Chapter09_Discovered_check.pgn")
 
 def make_game(event, round_num, result, fen, topic, section, initial_comment, mainline_moves, sidelines=None):
     game = chess.pgn.Game()
@@ -624,16 +623,14 @@ def main():
     games = build_all_games()
     print(f"Built {len(games)} games for Chapter 09.")
 
-    os.makedirs(os.path.dirname(OUTPUT_PGN_DB), exist_ok=True)
-    os.makedirs(os.path.dirname(OUTPUT_PGN_CH), exist_ok=True)
+    os.makedirs(os.path.dirname(OUTPUT_PGN), exist_ok=True)
 
-    for out_path in [OUTPUT_PGN_DB, OUTPUT_PGN_CH]:
-        with open(out_path, "w", encoding="utf-8") as f:
-            for g in games:
-                exporter = chess.pgn.FileExporter(f)
-                g.accept(exporter)
-                f.write("\n\n")
-        print(f"Exported to {out_path}")
+    with open(OUTPUT_PGN, "w", encoding="utf-8") as f:
+        for g in games:
+            exporter = chess.pgn.FileExporter(f)
+            g.accept(exporter)
+            f.write("\n\n")
+    print(f"Exported to {OUTPUT_PGN}")
 
 if __name__ == "__main__":
     main()
