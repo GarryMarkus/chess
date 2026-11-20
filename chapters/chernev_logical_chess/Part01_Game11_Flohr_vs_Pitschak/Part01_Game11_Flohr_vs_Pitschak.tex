@@ -1,0 +1,262 @@
+\documentclass[11pt,twoside]{article}
+\usepackage[a4paper, margin=1.8cm]{geometry}
+\usepackage{fontspec}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+\usepackage{tocloft}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{tcolorbox}
+\usepackage{chess_macros}
+
+\raggedright
+\pagestyle{plain}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\renewcommand{\diagramscale}{0.82\linewidth}
+\setlength{\columnsep}{0.9cm}
+
+% Dotted leaders and depth for Table of Contents
+\setcounter{tocdepth}{2}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftsubsecleader}{\cftdotfill{\cftdotsep}}
+\setlength{\cftbeforesecskip}{8pt plus 2pt minus 1pt}
+\setlength{\cftbeforesubsecskip}{4pt plus 1pt minus 1pt}
+
+\begin{document}
+
+% Clean cover page standard (hierarchical sortable labeling):
+% MODULE_TITLE = "Part 01 --- Game 11"
+% GAME_MATCHUP  = "Flohr vs. Pitschak"
+% GAME_METADATA = "The Kingside Attack \textbullet\ Colle System (D05) --- Bilin 1930"
+% Author credit strictly "Garry Markus" with zero external book title or source author.
+\begin{titlepage}
+    \centering
+    \vspace*{7.2cm}
+    {\huge \textbf{Part 01 --- Game 11}\par}
+    \vspace{0.7cm}
+    {\LARGE \textbf{Flohr vs.\ Pitschak}\par}
+    \vspace{0.4cm}
+    {\large The Kingside Attack \textbullet\ Colle System (D05) --- Bilin 1930\par}
+    \vspace{1.5cm}
+    {\Large Garry Markus\par}
+    \vfill
+\end{titlepage}
+
+\clearpage
+\pagenumbering{roman}
+\tableofcontents
+
+\vspace{0.7cm}
+\section*{Game Overview \& Pedagogical Themes}
+\addcontentsline{toc}{section}{Game Overview \& Pedagogical Themes}
+
+This 17-move master miniature provides a textbook lesson in overcoming the Colle System through dynamic counterplay in the center and devastating kingside piece coordination. When White neglects fluid development to make defensive pawn moves (\mbox{7.~c4} and \mbox{10.~a3}), Black strikes decisively at the d4-pawn, liquidates central tension to open the c- and d-files, and orchestrates an unstoppable assault against White's kingside shelter, concluding with a magnificent queen sacrifice.
+
+\begin{itemize}[leftmargin=1.5em]
+    \item \textbf{Sound Development Principles (\mbox{1.~d4} to \mbox{3\dots c5}):} The opening phase requires methodical piece mobilization: anchoring a pawn in the center, developing knights before bishops, and challenging White's central wedge with the thematic \dots c5 flank counter-thrust.
+    \item \textbf{Solving the Problem of the Light-Squared Bishop (\mbox{4\dots b6}, \mbox{5\dots Bb7}):} Fianchettoing the queen's bishop along the long diagonal enables Black to actively contest the strategic e4-square, which forms the linchpin of the Colle Attack.
+    \item \textbf{Multi-Purpose Prophylaxis (\mbox{9\dots Nc6!}):} Combining development, active threats against White's valuable d3-bishop (\dots Nb4), and direct prevention of White's planned \mbox{10.~e4} central break.
+    \item \textbf{Seizing the Initiative Through Central Liquidation (\mbox{10\dots cxd4!} to \mbox{12\dots Nxd4!}):} Opening central files exposes White's lagging development, allows Black's centralized queen to dominate unharassed, and nets valuable central material.
+    \item \textbf{Systematic Softening of the King's Shelter (\mbox{14\dots Qh5!} to \mbox{17\dots Qxh4!}):} Chipping away at the protective pawn front by creating dual mating threats forces irreversible structural weakenings (\mbox{16.~g3} and \mbox{17.~h4}), culminating in a decisive queen sacrifice.
+\end{itemize}
+
+\clearpage
+\pagenumbering{arabic}
+\setcounter{page}{1}
+
+% =========================================================================
+% Section 1: Harmonious Development & The Long Diagonal (Moves 1-7)
+% =========================================================================
+\section*{1. Harmonious Development \& The Long Diagonal}
+\addcontentsline{toc}{section}{1. Harmonious Development \& The Long Diagonal}
+
+Methodical piece development requires anchoring central pawns, developing knights before bishops, and solving the placement of the queen's bishop via the long diagonal.
+
+\vspace{0.15cm}
+\begin{multicols}{2}
+
+\noindent\textbf{1. d4 Nf6 2. Nf3 e6} \\
+White opens with \mbox{1.~d4}, establishing a central pawn anchor and immediately clearing outlets for both queen and bishop. Black responds with \mbox{1\dots Nf6}, mobilizing the king's knight to its optimal post while denying White an immediate \mbox{2.~e4}. Following Wilhelm Steinitz's maxim that knight posts are known with certainty while bishop destinations depend on the evolving structure, White develops \mbox{2.~Nf3}. Black replies with flexible \mbox{2\dots e6}, preparing dark-squared bishop development while keeping central options open.
+
+\vspace{0.15cm}
+\noindent\textbf{3. Nbd2 c5 4. e3 b6} \\
+White plays \mbox{3.~Nbd2}, a classic Colle maneuver exerting pressure on e4 without obstructing the c-file. Black strikes back immediately with \mbox{3\dots c5}, a vital flank thrust challenging White's central presence. White shores up d4 via \mbox{4.~e3}, freeing the light-squared bishop. Black reinforces the center with \mbox{4\dots b6} (Diagram 1), preparing to fianchetto the c8-bishop.
+
+\vspace{0.15cm}
+\noindent\textbf{5. Bd3 Bb7 6. O-O Be7 7. c4} \\
+The Colle bishop assumes its post on \mbox{5.~Bd3}, eyeing e4 and the h7-square. Black solves the placement of the light-squared bishop with \mbox{5\dots Bb7}, taking control of the long diagonal and contesting e4. Both sides castle into safety with \mbox{6.~O-O Be7}. White then advances \mbox{7.~c4} (Diagram 2) to restrain \dots d5. More thematic was \mbox{7.~c3}, maintaining solid pawn backing for d4 while freeing the e-pawn to advance.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch11_d001.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 1: Position after 4\dots b6}
+
+\vspace{0.35cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{Black to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch11_d002.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 2: Position after 7. c4}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 2: Prophylaxis & Central Liquidation (Moves 7...-11...)
+% =========================================================================
+\section*{2. Prophylaxis \& Central Liquidation}
+\addcontentsline{toc}{section}{2. Prophylaxis \& Central Liquidation}
+
+Tactical vigilance prevents premature opponent breakthroughs; timely exchanges clarify the central tension and open crucial avenues for active piece play.
+
+\vspace{0.15cm}
+\begin{multicols}{2}
+
+\noindent\textbf{7\dots O-O 8. b3 d5} \\
+Black completes kingside mobilization with \mbox{7\dots O-O}. White plays \mbox{8.~b3} to fianchetto the dark-squared bishop at b2. Black seizes the moment to contest central space directly with \mbox{8\dots d5}, firmly halting White's contemplated \mbox{e3--e4} break by coordinating knight, pawn, and bishop against the critical e4-square.
+
+\vspace{0.15cm}
+\noindent\textbf{9. Qc2 Nc6! 10. a3} \\
+White plays \mbox{9.~Qc2} (Diagram 3), seeking control of e4, but placing the queen on c2 allows Black to seize the initiative. Natural development with \mbox{9.~Bb2} was sounder. Black responds with the energetic \mbox{9\dots Nc6!}, combining development, aggression, and prophylaxis: the knight threatens \dots Nb4, hunting down the dangerous d3-bishop, while directly preventing \mbox{10.~e4} (which drops a piece to \mbox{10\dots Nb4} \mbox{11.~Qc3} \mbox{Nxd3} \mbox{12.~Qxd3} \mbox{dxe4}). White spends a tempo on \mbox{10.~a3} to preserve the bishop.
+
+\vspace{0.15cm}
+\noindent\textbf{10\dots cxd4! 11. cxd5 Qxd5} \\
+Black liquidates central tension via \mbox{10\dots cxd4!} (Diagram 4), opening the c-file for the queenside rook. White captures with \mbox{11.~cxd5}, as \mbox{11.~exd4} permits \mbox{11\dots dxc4} \mbox{12.~Qxc4} \mbox{Rc8} with severe c-file pressure, and \mbox{11.~Nxd4} \mbox{Nxd4} \mbox{12.~exd4} \mbox{dxc4} \mbox{13.~Qxc4} \mbox{Rc8} \mbox{14.~Qa4} \mbox{Bc6} \mbox{15.~Qxa7} \mbox{Ra8} traps the queen. Recapturing with \mbox{11\dots Qxd5} nets a pawn and takes full charge of the attack.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{Black to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch11_d003.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 3: Position after 9. Qc2}
+
+\vspace{0.35cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch11_d004.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 4: Position after 10\dots cxd4}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 3: Kingside Storm & Queen Sacrifice (Moves 12-17)
+% =========================================================================
+\section*{3. Kingside Storm \& Queen Sacrifice}
+\addcontentsline{toc}{section}{3. Kingside Storm \& Queen Sacrifice}
+
+Chipping away at the defensive pawn barrier compels irreparable weaknesses on dark squares, culminating in a brilliant concluding combination.
+
+\vspace{0.15cm}
+\begin{multicols}{2}
+
+\noindent\textbf{12. exd4 Nxd4 13. Qb1 Rfd8} \\
+White opens lines with \mbox{12.~exd4}, as \mbox{12.~e4} \mbox{Qh5} concedes a passed d-pawn. Black harvests the central pawn via \mbox{12\dots Nxd4}, attacking the c2-queen. On \mbox{13.~Nxd4}, Black mates immediately with \mbox{13\dots Qxg2\#}, while \mbox{13.~Qb2} \mbox{Nxf3+} \mbox{14.~Nxf3} \mbox{Qxd3} loses a piece. White retreats \mbox{13.~Qb1}. Black piles pressure onto the pinned d3-bishop with \mbox{13\dots Rfd8}.
+
+\vspace{0.15cm}
+\noindent\textbf{14. Ne1 Qh5! 15. Bb2 Bd6} \\
+White shields g2 and avoids trades via \mbox{14.~Ne1} (Diagram 5), since \mbox{14.~Bc2} permits the smothered mate \mbox{14\dots Ne2+} \mbox{15.~Kh1} \mbox{Ba6} \mbox{16.~Re1} \mbox{Ng4} \mbox{17.~Ne4} \mbox{Qxe4!} \mbox{18.~Bxe4} \mbox{Nxf2\#}. Black shifts the queen to \mbox{14\dots Qh5!}, threatening to compel pawn weaknesses. White develops \mbox{15.~Bb2}, and \mbox{15\dots Bd6} forces a crisis by threatening mate on h2. Parrying with \mbox{16.~Nef3} \mbox{Nxf3+} \mbox{17.~Nxf3} \mbox{Bxf3} \mbox{18.~gxf3} \mbox{Qxh2\#} or \mbox{16.~f4} \mbox{Bc5} \mbox{17.~Kh1} \mbox{Ng4} \mbox{18.~h3} \mbox{Qxh3+} \mbox{19.~Kg1} \mbox{Qh2\#} proves hopeless.
+
+\vspace{0.15cm}
+\noindent\textbf{16. g3 Ng4 17. h4 Qxh4! (0--1)} \\
+Forced \mbox{16.~g3} creates fatal dark-square holes. Black strikes instantly with \mbox{16\dots Ng4}, renewing the mate threat at h2 and forcing \mbox{17.~h4} (Diagram 6). Black concludes with the stunning queen sacrifice \mbox{17\dots Qxh4!}. Because \mbox{18.~gxh4} allows \mbox{18\dots Bh2\#}, and White cannot parry simultaneous mates on h1 and h2, White resigned immediately.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{Black to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch11_d005.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 5: Position after 14. Ne1}
+
+\vspace{0.35cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{Black to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch11_d006.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 6: Position after 17. h4}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 4: Analytical Synopsis & Review Questions
+% =========================================================================
+\section*{4. Analytical Synopsis \& Review Questions}
+\addcontentsline{toc}{section}{4. Analytical Synopsis \& Review Questions}
+
+\begin{tcolorbox}[colback=black!2!white, colframe=black!50!white, title=Model Game Scorecard]
+\begin{tabularx}{\linewidth}{l X l X}
+\textbf{White:} & Flohr & \textbf{Black:} & Pitschak \\
+\textbf{Event:} & Bilin, 1930 & \textbf{Opening:} & Colle System (D05) \\
+\textbf{Result:} & 0--1 (Black wins) & \textbf{Moves:} & 17 moves (34 ply) \\
+\end{tabularx}
+\end{tcolorbox}
+
+\vspace{0.20cm}
+\begin{tcolorbox}[colback=black!2!white, colframe=black!45!white, title=Complete Game Score]
+\small\raggedright
+\mbox{1.~d4 Nf6} \quad \mbox{2.~Nf3 e6} \quad \mbox{3.~Nbd2 c5} \quad \mbox{4.~e3 b6} \quad \mbox{5.~Bd3 Bb7} \quad \mbox{6.~O-O Be7} \quad \mbox{7.~c4 O-O} \quad \mbox{8.~b3 d5} \quad \mbox{9.~Qc2 Nc6} \quad \mbox{10.~a3 cxd4} \quad \mbox{11.~cxd5 Qxd5} \quad \mbox{12.~exd4 Nxd4} \quad \mbox{13.~Qb1 Rfd8} \quad \mbox{14.~Ne1 Qh5} \quad \mbox{15.~Bb2 Bd6} \quad \mbox{16.~g3 Ng4} \quad \mbox{17.~h4 Qxh4!} \textbf{0--1}
+\end{tcolorbox}
+
+\vspace{0.25cm}
+\subsection*{Key Conceptual Questions}
+
+\begin{enumerate}[leftmargin=1.8em, itemsep=4pt]
+    \item \textbf{Why was \mbox{4\dots b6} and \mbox{5\dots Bb7} the ideal strategic antidote to White's Colle setup?} \\
+    The Colle System relies on anchoring the light-squared bishop at d3 to dominate e4. By fianchettoing the queen's bishop at b7, Black neutralized White's central ambition and exerted direct counter-pressure along the great diagonal.
+
+    \item \textbf{How did \mbox{9\dots Nc6!} embody the principle of prophylaxis?} \\
+    The knight developed to its most active square, threatened to evict White's d3-bishop with \dots Nb4, and tactically prohibited White's intended \mbox{10.~e4} breakthrough by winning a piece after \mbox{10\dots Nb4}.
+
+    \item \textbf{Why was White forced to make the passive retreat \mbox{13.~Qb1}?} \\
+    Capturing on d4 walked into immediate mate on g2 (\mbox{13.~Nxd4 Qxg2\#}), while \mbox{13.~Qb2} lost a minor piece to \mbox{13\dots Nxf3+ 14.~Nxf3 Qxd3}, and \mbox{13.~Qc3} succumbed to severe pins along the c- and d-files.
+
+    \item \textbf{How did Black systematically compel the weaknesses that enabled \mbox{17\dots Qxh4!}?} \\
+    By targeting the h2-square with \mbox{15\dots Bd6} and \mbox{16\dots Ng4}, Black forced White's protective g- and h-pawns forward. Once the dark squares were permanently compromised, the queen sacrifice \mbox{17\dots Qxh4!} exploited the pinned g3-pawn to force mate via \mbox{18\dots Bh2\#}.
+\end{enumerate}
+
+\vspace{0.20cm}
+\begin{tcolorbox}[colback=black!3!white, colframe=black!60!white, title=Master Class Takeaways]
+\small\raggedright
+\textbf{1. Active Central Play:} Flank attacks against the Colle System succeed by disputing e4 early and opening the c- and d-files with timely pawn exchanges.
+
+\vspace{1.5pt}
+\textbf{2. Avoiding Defensive Pawn Moves:} Spending opening tempi on moves like \mbox{10.~a3} hands the initiative to the opponent and accelerates central collapse.
+
+\vspace{1.5pt}
+\textbf{3. Provoking Structural Weaknesses:} Piling threats onto kingside shelter pawns induces permanent weaknesses that invite decisive sacrificial blows.
+\end{tcolorbox}
+
+\vfill
+\begin{center}
+\small\textit{End of Part 01 --- Game 11 --- Flohr vs.\ Pitschak (Bilin 1930)}
+\end{center}
+
+\end{document}
