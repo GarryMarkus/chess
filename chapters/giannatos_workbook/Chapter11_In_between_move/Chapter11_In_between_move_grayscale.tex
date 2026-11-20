@@ -1,0 +1,361 @@
+\documentclass[12pt,twoside]{article}
+\usepackage[a4paper, margin=2.0cm]{geometry}
+\usepackage{fontspec}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+\usepackage{tocloft}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{tcolorbox}
+\usepackage{chess_macros}
+
+\raggedright
+\pagestyle{plain}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\renewcommand{\diagramscale}{0.82\linewidth}
+\setlength{\columnsep}{1.2cm}
+
+% Keep point badge right-aligned on the move line with guaranteed separation
+\renewcommand{\ptbadge}[1]{\unskip\nobreak\hspace*{0.6em}\hspace*{\fill}\mbox{\textbf{(#1)}}\par\vspace{1.5pt}}
+
+% Compact solutioncard spacing for balanced solutions layout
+\renewcommand{\solutioncard}[4]{%
+  \begin{minipage}{\linewidth}
+  \raggedright
+  \noindent{\large\bfseries #1}\quad\textbf{#2}\par
+  \vspace{2pt}
+  \noindent{\small\textit{#3}}\par
+  \vspace{2.5pt}
+  #4\par
+  \end{minipage}
+  \vspace{0.05cm}\par
+}
+
+% Dotted leaders and depth for Table of Contents
+\setcounter{tocdepth}{2}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftsubsecleader}{\cftdotfill{\cftdotsep}}
+\setlength{\cftbeforesecskip}{8pt plus 2pt minus 1pt}
+\setlength{\cftbeforesubsecskip}{4pt plus 1pt minus 1pt}
+
+\begin{document}
+
+\begin{titlepage}
+    \centering
+    \vspace*{8.0cm}
+    {\Huge \textbf{In-Between Move}\par}
+    \vspace{1.5cm}
+    {\Large Garry Markus\par}
+    \vfill
+\end{titlepage}
+
+\clearpage
+\pagenumbering{roman}
+\tableofcontents
+\clearpage
+
+\pagenumbering{arabic}
+\setcounter{page}{1}
+% =========================================================================
+% Theory Page 1: In-Between Move Mechanism & Board Scanning
+% =========================================================================
+\section*{Chapter 11: In-Between Move}
+\addcontentsline{toc}{section}{In-Between Move}
+
+An in-between move---commonly known as \textit{Zwischenzug} or \textit{intermezzo}---is an intermediate move inserted into an apparently forced sequence. Instead of playing the expected continuation (such as an immediate recapture), a player plays a surprising forcing move first that alters the tactical evaluation.
+\begin{itemize}[leftmargin=1.4em, noitemsep, topsep=1.5pt, parsep=0pt]
+  \item \textbf{In-Between Checks:} Delivering a check before recapturing forces the enemy king to move, gaining a tempo or saving a piece.
+  \item \textbf{In-Between Counter-Attacks:} Attacking a high-value piece turns a defensive bind into a winning tactical strike.
+\end{itemize}
+
+\vspace{0.06cm}
+\subsection*{1. The In-Between Move Mechanism}
+\addcontentsline{toc}{subsection}{1. The In-Between Move Mechanism}
+
+In Diagram 11-1, Black has captured on c3 with the queen, anticipating an immediate recapture with \textbf{bxc3}. However, White has an intermediate move that changes the evaluation entirely: \textbf{1.Ne7+} (Diagram 11-2).
+
+\vspace{0.05cm}
+\noindent
+\begin{minipage}[t]{0.48\textwidth}
+  \centering
+  \begin{minipage}{0.42\linewidth}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams_grayscale/11-1.png}
+  \end{minipage}\\
+  \vspace{0.8mm}
+  \textbf{Diagram 11-1: Initial Position}
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.48\textwidth}
+  \centering
+  \begin{minipage}{0.42\linewidth}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams_grayscale/11-2.png}
+  \end{minipage}\\
+  \vspace{0.8mm}
+  \textbf{Diagram 11-2: After 1.Ne7+}
+\end{minipage}
+
+\vspace{0.06cm}
+After \textbf{1...Kh8 2.bxc3}, White safely recaptures the queen on c3. Because the knight was saved with check first, White emerges a full knight ahead. This sequence illustrates the hallmark of the in-between move: converting an equal trade into decisive material gain.
+
+\vspace{0.05cm}
+\subsection*{2. Direct Continuation vs. In-Between Move}
+\addcontentsline{toc}{subsection}{2. Direct Continuation vs. In-Between Move}
+
+Accurate tactical vision demands resisting automatic recaptures and actively seeking intermediate options.
+
+\vspace{0.08cm}
+{\centering
+\renewcommand{\arraystretch}{1.12}
+\small
+\begin{tabularx}{0.96\linewidth}{>{\bfseries\raggedright\arraybackslash}m{2.9cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X}
+\toprule
+\textbf{Tactical Factor} & \textbf{Direct Continuation} & \textbf{In-Between Move} \\
+\midrule
+Response Speed & Plays the expected reply immediately & Pauses to search for forcing alternatives \\
+\midrule[0.3pt]
+Initiative & Surrenders tempo to the opponent & Seizes initiative via check or counter-threat \\
+\midrule[0.3pt]
+Material Outcome & Results in an even trade or loss & Wins material or rescues a doomed piece \\
+\bottomrule
+\end{tabularx}\par
+}
+
+\vspace{0.06cm}
+To solve in-between move exercises, never make an automatic recapture. Always ask: ``Can an intermediate check, counter-attack, or piece escape be inserted before concluding the sequence?''
+
+\vspace*{\fill}
+
+\clearpage
+
+% =========================================================================
+% Exercises Page 1 (Exercises 11-1 to 11-6 - 3x2 Grid)
+% =========================================================================
+\section*{Exercises}
+\addcontentsline{toc}{section}{Exercises}
+\addcontentsline{toc}{subsection}{Exercises 11-1 to 11-6 (In-Between Move --- Guided Practice \& Test)}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams_grayscale/ex11-1.png}{Ex. 11-1}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex11-2.png}{Ex. 11-2}{1 pt}{\(\blacksquare\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams_grayscale/ex11-3.png}{Ex. 11-3}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex11-4.png}{Ex. 11-4}{1 pt}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams_grayscale/ex11-5.png}{Ex. 11-5}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex11-6.png}{Ex. 11-6}{1 pt}{\(\blacksquare\)}%
+
+\vspace*{\fill}
+
+\clearpage
+
+% =========================================================================
+% Exercises Page 2 (Exercises 11-7 to 11-12 - 3x2 Grid)
+% =========================================================================
+\addcontentsline{toc}{subsection}{Exercises 11-7 to 11-12 (In-Between Move --- Test)}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams_grayscale/ex11-7.png}{Ex. 11-7}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex11-8.png}{Ex. 11-8}{1 pt}{\(\blacksquare\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams_grayscale/ex11-9.png}{Ex. 11-9}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex11-10.png}{Ex. 11-10}{1 pt}{\(\blacksquare\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams_grayscale/ex11-11.png}{Ex. 11-11}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex11-12.png}{Ex. 11-12}{1 pt}{\(\blacksquare\)}%
+
+\vspace*{\fill}
+
+\clearpage
+
+% =========================================================================
+% Exercises Page 3 (Exercises 11-13 to 11-18 - 3x2 Grid)
+% =========================================================================
+\addcontentsline{toc}{subsection}{Exercises 11-13 to 11-18 (In-Between Move --- Test)}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams_grayscale/ex11-13.png}{Ex. 11-13}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex11-14.png}{Ex. 11-14}{1 pt}{\(\blacksquare\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams_grayscale/ex11-15.png}{Ex. 11-15}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex11-16.png}{Ex. 11-16}{1 pt}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams_grayscale/ex11-17.png}{Ex. 11-17}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex11-18.png}{Ex. 11-18}{1 pt}{\(\square\)}%
+
+\vspace*{\fill}
+
+\clearpage
+
+% =========================================================================
+% Exercises Page 4 (Exercises 11-19 to 11-20 & Quick Reference Box)
+% =========================================================================
+\addcontentsline{toc}{subsection}{Exercises 11-19 to 11-20 (In-Between Move --- Test \& Summary)}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams_grayscale/ex11-19.png}{Ex. 11-19}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex11-20.png}{Ex. 11-20}{1 pt}{\(\blacksquare\)}%
+
+\vspace{0.8cm}
+\begin{tcolorbox}[colback=gray!6!white,colframe=black!60!white,title={\bfseries In-Between Move Tactical Quick Reference},fonttitle=\bfseries]
+\small
+\begin{description}[leftmargin=1.8em,style=nextline]
+  \item[Avoid Automatic Recaptures:] Never assume you must recapture immediately; always search for an intermediate forcing move.
+  \item[Prioritize Intermediate Checks:] A check must be answered immediately, allowing you to improve your position before completing a recapture or trade.
+  \item[Attack High-Value Pieces:] If a check is unavailable, look for intermediate attacks against enemy queens, rooks, or undefended pieces.
+  \item[Defuse Opponent Defensive Traps:] Intermediate moves often break pins, avoid stalemates, or neutralize counter-attacks.
+\end{description}
+\vspace{2pt}
+\textit{Solving Rule:} When the opponent plays a seemingly forcing capture or threat, pause and ask: ``Can I play an in-between check or counter-threat first?''
+\end{tcolorbox}
+
+\vspace*{\fill}
+
+\clearpage
+
+% =========================================================================
+% Solutions Page 1 (Exercises 11-1 to 11-12)
+% =========================================================================
+\section*{Solutions}
+\addcontentsline{toc}{section}{Solutions}
+\addcontentsline{toc}{subsection}{Exercises 11-1 to 11-12}
+
+\vspace{0.08cm}
+\begin{multicols}{2}
+\raggedcolumns
+\raggedright
+\solutioncard{Ex. 11-1}{Book Ex. 284}{In-Between Move \textbullet\ Guided Practice}{%
+\textbf{1...Be3+ 2.Kf1 bxa5} \ptbadge{1 point} Black saves the bishop with an in-between check before capturing the knight on a5, remaining a piece ahead.
+}
+\solutioncard{Ex. 11-2}{Book Ex. 285}{In-Between Move \textbullet\ Guided Practice}{%
+\textbf{1...Qxe3+ 2.Kh1 Bxa1} \ptbadge{1 point} Black delivers an in-between check, winning a pawn and saving the queen before capturing the corner rook on a1.
+}
+\solutioncard{Ex. 11-3}{Book Ex. 286}{In-Between Move \textbullet\ Guided Practice}{%
+\textbf{1.Nd5 Qd8 2.Bxg4} \ptbadge{1 point} White attacks Black's queen first. After \textbf{1...Qd8 2.Bxg4}, White wins a minor piece.
+\sideline{If \textbf{1...Bxe2 2.Nxf6+ gxf6 3.Qxe2}, White wins a piece.}
+}
+\solutioncard{Ex. 11-4}{Book Ex. 287}{In-Between Move \textbullet\ Guided Practice}{%
+\textbf{1.Ne5} \ptbadge{1 point} Instead of retreating the b5-bishop, White leaps the knight to e5, forking the queen and knight while adding an attacker to the pinned c6-knight.
+}
+\solutioncard{Ex. 11-5}{Book Ex. 288}{In-Between Move \textbullet\ Guided Practice}{%
+\textbf{1.Nxf6+ Rxf6 2.Rxe1} \ptbadge{1 point} White trades knights on f6 with check, saving the piece before recapturing the queen on e1.
+}
+\solutioncard{Ex. 11-6}{Book Ex. 289}{In-Between Move \textbullet\ Test}{%
+\textbf{1...Rb4+ 2.Ka3 Rxf1} \ptbadge{1 point} Black saves the a4-rook with an in-between check, emerging two exchanges ahead.
+}
+\columnbreak
+\solutioncard{Ex. 11-7}{Book Ex. 290}{In-Between Move \textbullet\ Test}{%
+\textbf{1.Qa8+ Kg7 2.Bxb1} \ptbadge{1 point} White saves the queen with an in-between check on the eighth rank before capturing Black's queen on b1.
+\sideline{\textbf{1.Bxb1 Bxa3} is just an even queen trade.}
+}
+\solutioncard{Ex. 11-8}{Book Ex. 291}{In-Between Move \textbullet\ Test}{%
+\textbf{1...Rxd1+ 2.Kf2 axb6} \ptbadge{1 point} Black captures the d1-rook with check before recapturing the queen, winning a full rook.
+}
+\solutioncard{Ex. 11-9}{Book Ex. 292}{In-Between Move \textbullet\ Test}{%
+\textbf{1...Qd6+ 2.Kg1 Rxe2} \ptbadge{1 point} Black delivers an in-between check with the queen before capturing on e2, keeping Black's own queen alive.
+\sideline{\textbf{1...Rxe2 2.Nxc5} is just a queen trade.}
+}
+\solutioncard{Ex. 11-10}{Book Ex. 293}{In-Between Move \textbullet\ Test}{%
+\textbf{1...Rb5+ 2.Kh4 Rxd6} \ptbadge{1 point} Black checks the king on the fifth rank to save the b2-rook before capturing the d6-rook.
+\sideline{\textbf{1...Rxd6 2.Rxb2} is just a rook trade.}
+}
+\solutioncard{Ex. 11-11}{Book Ex. 294}{In-Between Move \textbullet\ Test}{%
+\textbf{1.Nxf6+ gxf6 2.Rxc2} \ptbadge{1 point} White trades knights with check on f6 to avoid losing the knight, then recaptures the queen.
+\sideline{\textbf{1.Rxc2 Bxe4} keeps material even.}
+}
+\solutioncard{Ex. 11-12}{Book Ex. 295}{In-Between Move \textbullet\ Test}{%
+\textbf{1...Rh4+ 2.Kg3 Bxc2} \ptbadge{1 point} Black saves the rook with an in-between check before capturing the c2-rook, winning the exchange.
+\sideline{\textbf{1...Bxc2 2.Bxd4} is just a trade.}
+}
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Solutions Page 2 (Exercises 11-13 to 11-20 \& Scoring Rubric)
+% =========================================================================
+\section*{Solutions (continued)}
+\addcontentsline{toc}{subsection}{Exercises 11-13 to 11-20 \& Scoring Rubric}
+
+\vspace{0.08cm}
+\begin{multicols}{2}
+\raggedcolumns
+\raggedright
+\solutioncard{Ex. 11-13}{Book Ex. 296}{In-Between Move \textbullet\ Test}{%
+\textbf{1...Rg8+ 2.Kh3 exd5} \ptbadge{1 point} Black steps out of the pin on the e-file with an in-between check before capturing the d5-rook.
+\sideline{\textbf{1...exd5 2.Rxe8} is just a trade.}
+}
+\solutioncard{Ex. 11-14}{Book Ex. 297}{In-Between Move \textbullet\ Test}{%
+\textbf{1...gxf2+ 2.Qxf2 Bxh8} \ptbadge{1 point} Black captures the f2-bishop with check before recapturing the h8-rook, winning an extra bishop.
+}
+\solutioncard{Ex. 11-15}{Book Ex. 298}{In-Between Move \textbullet\ Test}{%
+\textbf{1...Rxe2+ 2.Kxe2 Nxd7} \ptbadge{1 point} Black captures the e2-knight with check before capturing the d7-rook, winning a knight.
+\sideline{\textbf{1...Nxd7 2.Kxe3} is just a trade.}
+}
+\solutioncard{Ex. 11-16}{Book Ex. 299}{In-Between Move \textbullet\ Test}{%
+\textbf{1.Nxe7+ Rxe7 2.Rxe1} \ptbadge{1 point} White trades on e7 with check first, saving the knight before capturing the e1-queen and skewering the rooks.
+}
+\columnbreak
+\solutioncard{Ex. 11-17}{Book Ex. 300}{In-Between Move \textbullet\ Test}{%
+\textbf{1.Bxe7 Qxe7 2.dxe4} \ptbadge{1 point} White trades bishops on e7 first before capturing the e4-knight, winning a piece.
+\sideline{\textbf{1.dxe4 Bxg5} is simply an even trade.}
+}
+\solutioncard{Ex. 11-18}{Book Ex. 301}{In-Between Move \textbullet\ Test}{%
+\textbf{1.Rg1+ Kf7 2.Nxd5} \ptbadge{1 point} White escapes the pin along the c-file with an in-between check along the first rank before capturing the d5-bishop.
+}
+\solutioncard{Ex. 11-19}{Book Ex. 302}{In-Between Move \textbullet\ Test}{%
+\textbf{1.Bg3 Qh3 2.Rxf1} \ptbadge{1 point} White saves the f4-bishop with an in-between attack on Black's queen before capturing the f1-bishop.
+}
+\solutioncard{Ex. 11-20}{Book Ex. 303}{In-Between Move \textbullet\ Test}{%
+\textbf{1...Rb4+ 2.Kg3 Bxh5} \ptbadge{1 point} Black checks the king away first to break the stalemate trap before capturing the rook.
+\sideline{\textbf{1...Bxh5} allows an immediate stalemate!}
+}
+\end{multicols}
+
+\vspace{0.25cm}
+\noindent{\Large\bfseries Scoring}\hfill{\normalsize\itshape (Maximum score: 20 points)}
+
+\vspace{0.15cm}
+{\centering
+\renewcommand{\arraystretch}{1.30}
+\begin{tabularx}{0.96\linewidth}{>{\raggedright\arraybackslash}m{4.2cm} >{\centering\arraybackslash}m{3.2cm} >{\raggedright\arraybackslash}X}
+\toprule
+\textbf{Score} & \textbf{Classification} & \textbf{Guidance} \\
+\midrule
+18 points and above & \textbf{Excellent} & Outstanding in-between move calculation; intermediate checks, threats, and counter-attacks found with precision. \\
+\midrule[0.3pt]
+15 points and above & \textbf{Good} & Strong tactical execution; continue training to prevent automatic recaptures. \\
+\midrule[0.3pt]
+12 points & \textbf{Pass mark} & Standard curriculum requirements achieved. \\
+\bottomrule
+\end{tabularx}\par
+}
+
+\vspace{0.22cm}
+{\centering
+\small\itshape If you scored less than 12 points, it is recommended to review the chapter theory and repeat the exercises solved incorrectly.\par
+}
+
+\vspace*{\fill}
+
+\end{document}
