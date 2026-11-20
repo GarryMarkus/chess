@@ -1,0 +1,189 @@
+{
+  "ch12_d001": {
+    "fen": "rnbqkb1r/ppp2ppp/8/3np3/8/2N3P1/PP1PPPBP/R1BQK1NR b KQkq - 1 5",
+    "to_move": "Black",
+    "title": "Game 12: Pitschak \u2013 Flohr (after 5.Bg2)",
+    "source": "Part 01 (The Kingside Attack), Game 12 (Liebwerda 1934)",
+    "lines": [
+      [
+        "Nb6",
+        "Nf3",
+        "Nc6",
+        "O-O",
+        "Be7"
+      ],
+      [
+        "Be6",
+        "Nf3",
+        "Nc6",
+        "O-O",
+        "Be7",
+        "d4"
+      ]
+    ]
+  },
+  "ch12_d002": {
+    "fen": "r1bqkb1r/ppp2ppp/1nn5/4p3/8/2N2NP1/PP1PPPBP/R1BQ1RK1 b kq - 5 7",
+    "to_move": "Black",
+    "title": "Game 12: Pitschak \u2013 Flohr (after 7.O-O)",
+    "source": "Part 01 (The Kingside Attack), Game 12 (Liebwerda 1934)",
+    "lines": [
+      [
+        "Be7",
+        "d3",
+        "O-O",
+        "Be3",
+        "Bg4"
+      ]
+    ]
+  },
+  "ch12_d003": {
+    "fen": "r2q1rk1/ppp1bppp/1nn5/4p3/6b1/2NPBNP1/PP2PPBP/R2Q1RK1 w - - 3 10",
+    "to_move": "White",
+    "title": "Game 12: Pitschak \u2013 Flohr (after 9...Bg4)",
+    "source": "Part 01 (The Kingside Attack), Game 12 (Liebwerda 1934)",
+    "lines": [
+      [
+        "h3",
+        "Bh5",
+        "Rc1",
+        "Qd7"
+      ],
+      [
+        "d4",
+        "Nc4",
+        "Nxe5",
+        "N6xe5",
+        "dxe5",
+        "Nxe3",
+        "fxe3"
+      ],
+      [
+        "d4",
+        "Nc4",
+        "Qc1",
+        "Nxe3",
+        "Qxe3",
+        "exd4",
+        "Qe4",
+        "Bxf3",
+        "Bxf3",
+        "dxc3"
+      ]
+    ]
+  },
+  "ch12_d004": {
+    "fen": "r4rk1/pppqbppp/1nn5/4p2b/8/2NPBNPP/PP2PPB1/2RQ1RK1 w - - 3 12",
+    "to_move": "White",
+    "title": "Game 12: Pitschak \u2013 Flohr (after 11...Qd7)",
+    "source": "Part 01 (The Kingside Attack), Game 12 (Liebwerda 1934)",
+    "lines": [
+      [
+        "Na4",
+        "Bxf3",
+        "Bxf3",
+        "Qxh3",
+        "Bxc6",
+        "bxc6",
+        "Rxc6"
+      ],
+      [
+        "Kh2",
+        "f5"
+      ]
+    ]
+  },
+  "ch12_d005": {
+    "fen": "r4rk1/p1p1bppp/1nR5/4p3/N7/3PB1Pq/PP2PP2/3Q1RK1 b - - 0 15",
+    "to_move": "Black",
+    "title": "Game 12: Pitschak \u2013 Flohr (after 15.Rxc6)",
+    "source": "Part 01 (The Kingside Attack), Game 12 (Liebwerda 1934)",
+    "lines": [
+      [
+        "Nd5",
+        "Re1",
+        "f5",
+        "Bc5",
+        "f4"
+      ],
+      [
+        "Nd5",
+        "Bc5",
+        "Bxc5",
+        "Rxc5",
+        "Nf6"
+      ],
+      [
+        "Nd5",
+        "Qd2",
+        "Nxe3",
+        "fxe3",
+        "Qxg3+",
+        "Kh1",
+        "Qh3+",
+        "Kg1",
+        "Qg4+"
+      ]
+    ]
+  },
+  "ch12_d006": {
+    "fen": "r4rk1/p1p1b1pp/2R5/3npp2/N7/3PB1Pq/PP2PP2/3QR1K1 w - - 0 17",
+    "to_move": "White",
+    "title": "Game 12: Pitschak \u2013 Flohr (after 16...f5)",
+    "source": "Part 01 (The Kingside Attack), Game 12 (Liebwerda 1934)",
+    "lines": [
+      [
+        "Bc5",
+        "f4",
+        "Bxe7",
+        "fxg3",
+        "fxg3",
+        "Ne3"
+      ],
+      [
+        "Bc5",
+        "f4",
+        "g4",
+        "f3",
+        "exf3",
+        "Nf4"
+      ],
+      [
+        "Bc5",
+        "f4",
+        "g4",
+        "Qxg4+",
+        "Kh2",
+        "f3",
+        "Rg1",
+        "Qh4#"
+      ],
+      [
+        "Nc3",
+        "Nf6",
+        "f3",
+        "Nh5",
+        "Bf2",
+        "Bh4",
+        "gxh4",
+        "Nf4"
+      ]
+    ]
+  },
+  "ch12_d007": {
+    "fen": "r4rk1/p1p1B1pp/2R5/3np3/N7/3P2Pq/PP2P3/3QR1K1 b - - 0 19",
+    "to_move": "Black",
+    "title": "Game 12: Pitschak \u2013 Flohr (after 19.fxg3)",
+    "source": "Part 01 (The Kingside Attack), Game 12 (Liebwerda 1934)",
+    "lines": [
+      [
+        "Ne3"
+      ],
+      [
+        "Ne3",
+        "Bxf8",
+        "Rxf8"
+      ]
+    ]
+  }
+}
