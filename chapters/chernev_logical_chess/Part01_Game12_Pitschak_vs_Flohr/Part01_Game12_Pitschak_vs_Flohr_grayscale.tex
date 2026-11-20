@@ -1,0 +1,262 @@
+\documentclass[11pt,twoside]{article}
+\usepackage[a4paper, margin=1.8cm]{geometry}
+\usepackage{fontspec}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+\usepackage{tocloft}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{tcolorbox}
+\usepackage{chess_macros}
+
+\raggedright
+\pagestyle{plain}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\renewcommand{\diagramscale}{0.82\linewidth}
+\setlength{\columnsep}{0.9cm}
+
+% Dotted leaders and depth for Table of Contents
+\setcounter{tocdepth}{2}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftsubsecleader}{\cftdotfill{\cftdotsep}}
+\setlength{\cftbeforesecskip}{8pt plus 2pt minus 1pt}
+\setlength{\cftbeforesubsecskip}{4pt plus 1pt minus 1pt}
+
+\begin{document}
+
+% Clean cover page standard (hierarchical sortable labeling):
+% MODULE_TITLE = "Part 01 --- Game 12"
+% GAME_MATCHUP  = "Pitschak vs. Flohr"
+% GAME_METADATA = "The Kingside Attack \textbullet\ English Opening (A20) --- Liebwerda 1934"
+% Author credit strictly "Garry Markus" with zero external book title or source author.
+\begin{titlepage}
+    \centering
+    \vspace*{7.2cm}
+    {\huge \textbf{Part 01 --- Game 12}\par}
+    \vspace{0.7cm}
+    {\LARGE \textbf{Pitschak vs.\ Flohr}\par}
+    \vspace{0.4cm}
+    {\large The Kingside Attack \textbullet\ English Opening (A20) --- Liebwerda 1934\par}
+    \vspace{1.5cm}
+    {\Large Garry Markus\par}
+    \vfill
+\end{titlepage}
+
+\clearpage
+\pagenumbering{roman}
+\tableofcontents
+
+\vspace{0.7cm}
+\section*{Game Overview \& Pedagogical Themes}
+\addcontentsline{toc}{section}{Game Overview \& Pedagogical Themes}
+
+This crisp 19-move master miniature provides an indispensable lesson in overcoming flank openings through classical central control and relentless kingside attack. Facing the flexible English Opening, Black stakes an immediate central claim with \mbox{1\dots e5} and frees the queenside army with \mbox{3\dots d5!}. When White diverts attention to the queenside via \mbox{11.~Rc1} and \mbox{12.~Na4}, Black executes a thematic piece liquidation on f3, harvests the loosened h3-pawn, and unleashes a ferocious assault with the centralized knight and advancing f-pawn, culminating in an aesthetically pure mating net on g2.
+
+\begin{itemize}[leftmargin=1.5em]
+    \item \textbf{Classical Stance Against Flank Operations (\mbox{1.~c4} to \mbox{3\dots d5!}):} Countering flank pressure requires direct action in the center. Black plants a pawn at e5 and follows with the thematic central strike \mbox{3\dots d5!}, exchanging a flank pawn for a central spearhead while clearing open paths for both bishops.
+    \item \textbf{Active Restraint \& Central Control (\mbox{5\dots Nb6!} to \mbox{9\dots Bg4!}):} Rather than passively defending the centralized knight, Black retreats with \mbox{5\dots Nb6!} to maintain an unyielding clamp on d4, preventing White's central break. The pinning maneuver \mbox{9\dots Bg4!} paralyses the f3-knight and tactically refutes \mbox{10.~d4}.
+    \item \textbf{Punishing Irreversible Weaknesses (\mbox{10.~h3} to \mbox{12\dots Bxf3!}):} White's instinctive \mbox{10.~h3} permanently loosens the castled king's defensive shield. Black preserves tension with \mbox{10\dots Bh5}, then detonates White's kingside via \mbox{12\dots Bxf3!}, harvesting the weakened h3-pawn to install a dominant attacking queen.
+    \item \textbf{The Dominant Central Outpost (\mbox{15\dots Nd5!}):} Following White's rook recapture on c6, Black anchors the knight at d5. The centralized steed exerts total tactical dominance, threatening lethal invasions at e3 and rapid pivots to the mating square h2.
+    \item \textbf{Pawn Storm \& Mating Finale (\mbox{16\dots f5!} to \mbox{19\dots Ne3!}):} Advancing the f-pawn blasts open the g-file and activates the king's rook via the f-file. Black finishes the struggle with the brilliant interference leap \mbox{19\dots Ne3!}, creating an unstoppable mating net on g2.
+\end{itemize}
+
+\clearpage
+\pagenumbering{arabic}
+\setcounter{page}{1}
+
+% =========================================================================
+% Section 1: Central Initiative & The Retreated Knight (Moves 1-7)
+% =========================================================================
+\section*{1. Central Initiative \& The Retreated Knight}
+\addcontentsline{toc}{section}{1. Central Initiative \& The Retreated Knight}
+
+Meeting flank openings requires immediate central occupation; retreating knights to active control posts preserves strategic restraint over enemy pawn breaks.
+
+\vspace{0.15cm}
+\begin{multicols}{2}
+
+\noindent\textbf{1. c4 e5 2. Nc3 Nf6} \\
+White opens with \mbox{1.~c4}, the English Opening. While freeing only one piece initially, this flank thrust exerts pressure on d5 while keeping central pawn structures flexible. Black responds classically with \mbox{1\dots e5}, planting a solid pawn in the center and liberating two pieces. White develops \mbox{2.~Nc3}, exerting pressure on d5 and e4. Black counters with \mbox{2\dots Nf6}, balancing control of d5 and preparing kingside development.
+
+\vspace{0.15cm}
+\noindent\textbf{3. g3 d5! 4. cxd5 Nxd5} \\
+White prepares the kingside fianchetto via \mbox{3.~g3} to reinforce long-diagonal pressure. Black strikes forcefully in the center with \mbox{3\dots d5!}, challenging the c4-pawn and opening lines for the queenside pieces. White accepts the trade with \mbox{4.~cxd5}, yielding central presence for the open c-file. Black recaptures toward the center via \mbox{4\dots Nxd5}.
+
+\vspace{0.15cm}
+\noindent\textbf{5. Bg2 Nb6! 6. Nf3 Nc6 7. O-O} \\
+White develops with tempo via \mbox{5.~Bg2} (Diagram 1), attacking the centralized knight. Rather than playing passive \mbox{5\dots Be6} (which permits White central counterplay after \mbox{6.~Nf3} \mbox{Nc6} \mbox{7.~O-O} \mbox{Be7} \mbox{8.~d4}), Black uncorks the energetic retreat \mbox{5\dots Nb6!}. This maintains Black's clamp on d4 and prohibits White's central push. White attacks e5 with \mbox{6.~Nf3}, Black defends naturally with \mbox{6\dots Nc6}, and White castles with \mbox{7.~O-O} (Diagram 2).
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{Black to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch12_d001.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 1: Position after 5. Bg2}
+
+\vspace{0.35cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{Black to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch12_d002.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 2: Position after 7. O-O}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 2: The Pin & Queenside Misdirection (Moves 7...-12...)
+% =========================================================================
+\section*{2. The Pin \& Queenside Misdirection}
+\addcontentsline{toc}{section}{2. The Pin \& Queenside Misdirection}
+
+Prowling bishops pin key defenders and induce permanent structural loosenings; pursuing flank diversions while the kingside weakens invites immediate disaster.
+
+\vspace{0.15cm}
+\begin{multicols}{2}
+
+\noindent\textbf{7\dots Be7 8. d3 O-O 9. Be3 Bg4!} \\
+Black develops unobtrusively with \mbox{7\dots Be7}, guarding critical entry squares and preparing castling. White frees the dark-squared bishop with \mbox{8.~d3}, and Black whisks the king to safety with \mbox{8\dots O-O}. White develops \mbox{9.~Be3}, preparing central action. Black responds with the incisive pin \mbox{9\dots Bg4!} (Diagram 3). If White attempts \mbox{10.~d4}, Black refutes it tactically with \mbox{10\dots Nc4} \mbox{11.~Nxe5} \mbox{N6xe5} \mbox{12.~dxe5} \mbox{Nxe3} \mbox{13.~fxe3}, leaving White with tripled, crippled e-pawns.
+
+\vspace{0.15cm}
+\noindent\textbf{10. h3 Bh5 11. Rc1 Qd7} \\
+Impelled by instinct to break the pin, White pushes \mbox{10.~h3}. This weakening of the castled shelter creates permanent tactical targets. Black maintains pressure with \mbox{10\dots Bh5}, keeping White's kingside uneasy. White swings the rook to the open c-file via \mbox{11.~Rc1}, though counterplay via \mbox{11.~Qb3} \mbox{Qd7} \mbox{12.~Rad1} was more solid. Black connects the rooks with \mbox{11\dots Qd7} (Diagram 4), aiming the queen directly at the loose h3-pawn.
+
+\vspace{0.15cm}
+\noindent\textbf{12. Na4 Bxf3!} \\
+Seeking queenside counter-threats via c5, White plays \mbox{12.~Na4}, abandoning the kingside at the critical juncture. On defensive \mbox{12.~Kh2}, Black's attack rolls forward with \mbox{12\dots f5} and \dots f4. Flohr executes the decisive liquidation \mbox{12\dots Bxf3!}, forcing White to choose between shattering the pawn skeleton or losing the h3-pawn outright.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch12_d003.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 3: Position after 9\dots Bg4}
+
+\vspace{0.35cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch12_d004.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 4: Position after 11\dots Qd7}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 3: The Kingside Breakthrough & Mating Net (Moves 13-19)
+% =========================================================================
+\section*{3. The Kingside Breakthrough \& Mating Net}
+\addcontentsline{toc}{section}{3. The Kingside Breakthrough \& Mating Net}
+
+Eliminating the defensive pawn shield exposes the enemy monarch; coordinated knight centralization and pawn breakthroughs forge an inescapable mating net.
+
+\vspace{0.15cm}
+\begin{multicols}{2}
+
+\noindent\textbf{13. Bxf3 Qxh3 14. Bxc6 bxc6 15. Rxc6 Nd5!} \\
+White recaptures with \mbox{13.~Bxf3}, surrendering the h-pawn. Black harvests the bounty via \mbox{13\dots Qxh3}, establishing a dominant queen outpost beside White's king. White trades with \mbox{14.~Bxc6} \mbox{bxc6} and scoops the pawn with \mbox{15.~Rxc6}. Material is level, but White's king is entirely stripped of pawn shelter. Black uncoils the sledgehammer blow \mbox{15\dots Nd5!}, dominating the board and threatening \dots Nxe3 followed by queen checks winning the knight on a4.
+
+\vspace{0.15cm}
+\noindent\textbf{16. Re1 f5! 17. Bc5 f4!} \\
+To guard e3 and vacate f1, White retreats \mbox{16.~Re1}. Black launches the kingside battering ram \mbox{16\dots f5!} (Diagram 5), preparing to demolish the g3-pawn and open the f-file for the rook. White attempts to trade defenders with \mbox{17.~Bc5}, but Black crashes through with \mbox{17\dots f4!}. If White plays \mbox{18.~g4}, Black mates after \mbox{18\dots f3} \mbox{19.~exf3} \mbox{Nf4} or \mbox{18\dots Qxg4+} \mbox{19.~Kh2} \mbox{f3} \mbox{20.~Rg1} \mbox{Qh4\#}.
+
+\vspace{0.15cm}
+\noindent\textbf{18. Bxe7 fxg3! 19. fxg3 Ne3! (0--1)} \\
+White grabs the bishop with \mbox{18.~Bxe7}, but Black ignores the piece and detonates the position with \mbox{18\dots fxg3!}, threatening mate on h2. White is forced into \mbox{19.~fxg3} (Diagram 6). Black delivers the crowning blow \mbox{19\dots Ne3!}, creating an inescapable mating net on g2. White is completely helpless: surrendering the exchange with \mbox{20.~Bxf8} \mbox{Rxf8} \mbox{21.~Rf1} leaves \mbox{21\dots Qxg3+} \mbox{22.~Kh1} \mbox{Qg2\#}. White resigned immediately.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch12_d006.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 5: Position after 16\dots f5}
+
+\vspace{0.35cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{Black to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch12_d007.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 6: Position after 19. fxg3}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 4: Analytical Synopsis & Review Questions
+% =========================================================================
+\section*{4. Analytical Synopsis \& Review Questions}
+\addcontentsline{toc}{section}{4. Analytical Synopsis \& Review Questions}
+
+\begin{tcolorbox}[colback=black!2!white, colframe=black!50!white, title=Model Game Scorecard]
+\begin{tabularx}{\linewidth}{l X l X}
+\textbf{White:} & Pitschak & \textbf{Black:} & Flohr \\
+\textbf{Event:} & Liebwerda, 1934 & \textbf{Opening:} & English Opening (A20) \\
+\textbf{Result:} & 0--1 (Black wins) & \textbf{Moves:} & 19 moves (38 ply) \\
+\end{tabularx}
+\end{tcolorbox}
+
+\vspace{0.20cm}
+\begin{tcolorbox}[colback=black!2!white, colframe=black!45!white, title=Complete Game Score]
+\small\raggedright
+\mbox{1.~c4 e5} \quad \mbox{2.~Nc3 Nf6} \quad \mbox{3.~g3 d5} \quad \mbox{4.~cxd5 Nxd5} \quad \mbox{5.~Bg2 Nb6} \quad \mbox{6.~Nf3 Nc6} \quad \mbox{7.~O-O Be7} \quad \mbox{8.~d3 O-O} \quad \mbox{9.~Be3 Bg4} \quad \mbox{10.~h3 Bh5} \quad \mbox{11.~Rc1 Qd7} \quad \mbox{12.~Na4 Bxf3} \quad \mbox{13.~Bxf3 Qxh3} \quad \mbox{14.~Bxc6 bxc6} \quad \mbox{15.~Rxc6 Nd5} \quad \mbox{16.~Re1 f5} \quad \mbox{17.~Bc5 f4} \quad \mbox{18.~Bxe7 fxg3} \quad \mbox{19.~fxg3 Ne3!} \textbf{0--1}
+\end{tcolorbox}
+
+\vspace{0.25cm}
+\subsection*{Key Conceptual Questions}
+
+\begin{enumerate}[leftmargin=1.8em, itemsep=4pt]
+    \item \textbf{Why was \mbox{5\dots Nb6!} strategically superior to the natural developing move \mbox{5\dots Be6}?} \\
+    The retreat \mbox{5\dots Nb6!} maintained Black's firm grip on the central d4-square, preventing White from blowing open the center with \mbox{d2--d4}. By contrast, \mbox{5\dots Be6} allowed White to castle quickly and achieve \mbox{d4}, seizing the initiative while Black's king remained in the center.
+
+    \item \textbf{How did Black's pin with \mbox{9\dots Bg4!} restrain White's planned central expansion?} \\
+    The bishop immobilized White's f3-knight and rendered \mbox{10.~d4} tactically unplayable. If White pushed \mbox{10.~d4}, Black's knight leap \mbox{10\dots Nc4} attacked e3 and b2, leaving White with ruined, tripled e-pawns after \mbox{11.~Nxe5} \mbox{N6xe5} \mbox{12.~dxe5} \mbox{Nxe3}.
+
+    \item \textbf{Why did White's flank maneuver \mbox{12.~Na4} constitute a fatal strategic miscalculation?} \\
+    White sought counterplay against c5 on the queenside, but completely neglected kingside defense at the critical hour. Black seized the moment with \mbox{12\dots Bxf3!} and \mbox{13\dots Qxh3}, dismantling the pawn shield around White's castled king while White's rooks were hopelessly out of play.
+
+    \item \textbf{What made the concluding move \mbox{19\dots Ne3!} an inescapable mating coup?} \\
+    The knight invaded the heart of White's camp with an unstoppable threat of \mbox{20\dots Qg2\#}. White could not defend g2 with queen or rook, and giving up the exchange with \mbox{20.~Bxf8} \mbox{Rxf8} failed to avert mate along the f- and g-files.
+\end{enumerate}
+
+\vspace{0.20cm}
+\begin{tcolorbox}[colback=black!3!white, colframe=black!60!white, title=Master Class Takeaways]
+\small\raggedright
+\textbf{1. Direct Central Counterplay:} Meeting flank openings by establishing an early central pawn wedge (\mbox{1\dots e5} and \mbox{3\dots d5!}) ensures active piece coordination and disputes the opponent's spatial ambitions.
+
+\vspace{1.5pt}
+\textbf{2. Avoiding Unprovoked Pawn Weaknesses:} Pushing pawns in front of the castled king (\mbox{10.~h3}) creates permanent tactical targets that invite devastating sacrificial breakthroughs.
+
+\vspace{1.5pt}
+\textbf{3. Decisive Knight Centralization:} Centralized knights (\mbox{15\dots Nd5!} and \mbox{19\dots Ne3!}) dominate the board, restrict enemy defensive resources, and weave inescapable mating nets.
+\end{tcolorbox}
+
+\vfill
+\begin{center}
+\small\textit{End of Part 01 --- Game 12 --- Pitschak vs.\ Flohr (Liebwerda 1934)}
+\end{center}
+
+\end{document}
