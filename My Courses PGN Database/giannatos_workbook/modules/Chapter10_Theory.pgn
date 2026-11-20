@@ -1,0 +1,28 @@
+[Event "Removing the Guard - Basic Concept"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "10.01"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[FEN "8/3k4/R2b4/8/1r6/R1K5/8/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Removing the Guard Fundamentals"]
+
+{ Sometimes referred to as 'removing the defender', removing the guard is another essential tactical concept. It involves capturing or deflecting an enemy piece that defends a piece or protects against a critical threat.
+
+In this position, White would like to capture the black rook on b4 with the king, but Black's bishop on d6 defends the rook. However, White's rook on a6 can capture the bishop on d6, eliminating the guard of the rook.
+
+Guided Practice: White to move. Execute the tactical sequence that removes the defender and wins material. [%csl Gd6,Rb4][%cal Ga6d6,Gc3b4] }
+1. Rxd6+
+{ White captures the defending bishop on d6 with check, eliminating the guard of the rook on b4. [%csl Kd7,Rb4][%cal Ra6d6] }
+1... Kxd6
+{ Black must respond to the check by recapturing the rook with the king. } 2.
+Kxb4
+{ White captures the undefended rook on b4. When the dust settles, White is up a rook and holds a completely winning endgame. Award 1 point. [%csl Kb4] }
+1-0
+
+
+
