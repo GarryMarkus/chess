@@ -1,0 +1,353 @@
+\documentclass[12pt,twoside]{article}
+\usepackage[a4paper, margin=2.0cm]{geometry}
+\usepackage{fontspec}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+\usepackage{tocloft}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{tcolorbox}
+\usepackage{chess_macros}
+
+\raggedright
+\pagestyle{plain}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\renewcommand{\diagramscale}{0.82\linewidth}
+\setlength{\columnsep}{1.2cm}
+
+% Keep point badge right-aligned on the move line with guaranteed separation
+\renewcommand{\ptbadge}[1]{\unskip\nobreak\hspace*{0.6em}\hspace*{\fill}\mbox{\textbf{(#1)}}\par\vspace{1.5pt}}
+
+% Compact solutioncard spacing for balanced solutions layout
+\renewcommand{\solutioncard}[4]{%
+  \begin{minipage}{\linewidth}
+  \raggedright
+  \noindent{\large\bfseries #1}\quad\textbf{#2}\par
+  \vspace{2pt}
+  \noindent{\small\textit{#3}}\par
+  \vspace{3pt}
+  #4\par
+  \end{minipage}
+  \vspace{0.08cm}\par
+}
+
+% Dotted leaders and depth for Table of Contents
+\setcounter{tocdepth}{2}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftsubsecleader}{\cftdotfill{\cftdotsep}}
+\setlength{\cftbeforesecskip}{8pt plus 2pt minus 1pt}
+\setlength{\cftbeforesubsecskip}{4pt plus 1pt minus 1pt}
+
+\begin{document}
+
+\begin{titlepage}
+    \centering
+    \vspace*{8.0cm}
+    {\Huge \textbf{Removing the Guard}\par}
+    \vspace{1.5cm}
+    {\Large Garry Markus\par}
+    \vfill
+\end{titlepage}
+
+\clearpage
+\pagenumbering{roman}
+\tableofcontents
+\clearpage
+
+\pagenumbering{arabic}
+\setcounter{page}{1}
+% =========================================================================
+% Theory Page 1: Removing the Guard Mechanism & Board Scanning
+% =========================================================================
+\section*{Chapter 10: Removing the Guard}
+\addcontentsline{toc}{section}{Removing the Guard}
+
+Sometimes referred to as ``removing the defender'', removing the guard is another essential tactical concept in chess. The concept is straightforward: it involves capturing or deflecting an enemy piece that defends another piece or guards against a decisive threat.
+\begin{itemize}[leftmargin=1.4em, noitemsep, topsep=2pt, parsep=0pt]
+  \item \textbf{Eliminating piece protection:} Capturing the sole defender of an enemy piece leaves that unit hanging and ripe for capture.
+  \item \textbf{Eliminating defensive coverage:} Capturing or deflecting a guard that shields against checkmate or pawn promotion allows immediate victory.
+\end{itemize}
+
+\vspace{0.10cm}
+\subsection*{1. The Removing the Guard Mechanism}
+\addcontentsline{toc}{subsection}{1. The Removing the Guard Mechanism}
+
+In Diagram 10-1, White would like to capture Black's rook on b4 with the king, but Black's bishop on d6 protects it. However, White's rook on a6 can capture the bishop on d6, eliminating the guard. Although White gives up a rook for a bishop initially, White plays \textbf{1.Rxd6+} (Diagram 10-2).
+
+\vspace{0.08cm}
+\noindent
+\begin{minipage}[t]{0.48\textwidth}
+  \centering
+  \begin{minipage}{0.44\linewidth}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams_grayscale/10-1.png}
+  \end{minipage}\\
+  \vspace{1.0mm}
+  \textbf{Diagram 10-1: Initial Position}
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.48\textwidth}
+  \centering
+  \begin{minipage}{0.44\linewidth}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams_grayscale/10-2.png}
+  \end{minipage}\\
+  \vspace{1.0mm}
+  \textbf{Diagram 10-2: After 1.Rxd6+}
+\end{minipage}
+
+\vspace{0.10cm}
+After \textbf{1...Kxd6 2.Kxb4}, the tactical dust has settled and White is a full rook ahead. This sequence exemplifies the classic removal of the guard: an initial sacrifice or exchange that strips the defender from a higher-value prize.
+
+\vspace{0.08cm}
+\subsection*{2. Defensive Structure vs. Removal of the Guard}
+\addcontentsline{toc}{subsection}{2. Defensive Structure vs. Removal of the Guard}
+
+Evaluating enemy pieces requires identifying not only what they attack, but which friendly pieces or key squares they guard.
+
+\vspace{0.14cm}
+{\centering
+\renewcommand{\arraystretch}{1.20}
+\small
+\begin{tabularx}{0.96\linewidth}{>{\bfseries\raggedright\arraybackslash}m{2.9cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X}
+\toprule
+\textbf{Tactical Motif} & \textbf{Direct Defense} & \textbf{Removing the Guard} \\
+\midrule
+Defending Unit & Protects a friendly piece or square & Target of an immediate capture or deflection \\
+\midrule[0.3pt]
+Execution Method & Maintains defensive integrity & Eliminates the guard via check, capture, or pin \\
+\midrule[0.3pt]
+Tactical Outcome & Position remains stable & Defended piece or square is left completely unprotected \\
+\bottomrule
+\end{tabularx}\par
+}
+
+\vspace{0.08cm}
+To solve removing the guard exercises effectively, locate every enemy piece that has only a single defender. Ask whether that defender can be eliminated with forcing moves---especially checks or captures---leaving the primary target defenseless.
+
+\vspace*{\fill}
+
+\clearpage
+
+% =========================================================================
+% Exercises Page 1 (Exercises 10-1 to 10-6 - 3x2 Grid)
+% =========================================================================
+\section*{Exercises}
+\addcontentsline{toc}{section}{Exercises}
+\addcontentsline{toc}{subsection}{Exercises 10-1 to 10-6 (Removing the Guard --- Guided Practice \& Test)}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams_grayscale/ex10-1.png}{Ex. 10-1}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex10-2.png}{Ex. 10-2}{1 pt}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams_grayscale/ex10-3.png}{Ex. 10-3}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex10-4.png}{Ex. 10-4}{1 pt}{\(\blacksquare\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams_grayscale/ex10-5.png}{Ex. 10-5}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex10-6.png}{Ex. 10-6}{1 pt}{\(\blacksquare\)}%
+
+\vspace*{\fill}
+
+\clearpage
+
+% =========================================================================
+% Exercises Page 2 (Exercises 10-7 to 10-12 - 3x2 Grid)
+% =========================================================================
+\addcontentsline{toc}{subsection}{Exercises 10-7 to 10-12 (Removing the Guard --- Test)}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams_grayscale/ex10-7.png}{Ex. 10-7}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex10-8.png}{Ex. 10-8}{1 pt}{\(\blacksquare\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams_grayscale/ex10-9.png}{Ex. 10-9}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex10-10.png}{Ex. 10-10}{1 pt}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams_grayscale/ex10-11.png}{Ex. 10-11}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex10-12.png}{Ex. 10-12}{1 pt}{\(\blacksquare\)}%
+
+\vspace*{\fill}
+
+\clearpage
+
+% =========================================================================
+% Exercises Page 3 (Exercises 10-13 to 10-18 - 3x2 Grid)
+% =========================================================================
+\addcontentsline{toc}{subsection}{Exercises 10-13 to 10-18 (Removing the Guard --- Test)}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams_grayscale/ex10-13.png}{Ex. 10-13}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex10-14.png}{Ex. 10-14}{1 pt}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams_grayscale/ex10-15.png}{Ex. 10-15}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex10-16.png}{Ex. 10-16}{1 pt}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams_grayscale/ex10-17.png}{Ex. 10-17}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex10-18.png}{Ex. 10-18}{1 pt}{\(\square\)}%
+
+\vspace*{\fill}
+
+\clearpage
+
+% =========================================================================
+% Exercises Page 4 (Exercises 10-19 to 10-20 & Quick Reference Box)
+% =========================================================================
+\addcontentsline{toc}{subsection}{Exercises 10-19 to 10-20 (Removing the Guard --- Test \& Summary)}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams_grayscale/ex10-19.png}{Ex. 10-19}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex10-20.png}{Ex. 10-20}{1 pt}{\(\blacksquare\)}%
+
+\vspace{0.8cm}
+\begin{tcolorbox}[colback=gray!6!white,colframe=black!60!white,title={\bfseries Removing the Guard Tactical Quick Reference},fonttitle=\bfseries]
+\small
+\begin{description}[leftmargin=1.8em,style=nextline]
+  \item[Identify Overloaded Protectors:] Look for enemy pieces burdened with protecting other pieces or defending against mate threats.
+  \item[Calculate Forcing Removal:] Eliminate the defender using captures, checks, or threats that leave the opponent no time to reposition their pieces.
+  \item[Evaluate Net Material Balance:] Even if removing the guard requires a sacrifice, ensure that capturing the unshielded target yields a decisive net gain.
+  \item[Watch for Counter-Captures:] Always verify that the opponent's recapture does not create an intermediate threat or neutralize your intended follow-up.
+\end{description}
+\vspace{2pt}
+\textit{Solving Rule:} Focus on the defender first. Once the guardian is eliminated, the undefended prize collapses immediately.
+\end{tcolorbox}
+
+\vspace*{\fill}
+
+\clearpage
+
+% =========================================================================
+% Solutions Page 1 (Exercises 10-1 to 10-12)
+% =========================================================================
+\section*{Solutions}
+\addcontentsline{toc}{section}{Solutions}
+\addcontentsline{toc}{subsection}{Exercises 10-1 to 10-12}
+
+\vspace{0.08cm}
+\begin{multicols}{2}
+\raggedcolumns
+\raggedright
+\solutioncard{Ex. 10-1}{Book Ex. 264}{Removing the Guard \textbullet\ Guided Practice}{%
+\textbf{1.Rxe6+ fxe6 2.Kxh3} \ptbadge{1 point} White removes the guard of the rook on h3 by capturing the bishop with check, emerging a rook ahead.
+}
+\solutioncard{Ex. 10-2}{Book Ex. 265}{Removing the Guard \textbullet\ Guided Practice}{%
+\textbf{1.Bxh6} \ptbadge{1 point} White eliminates the knight defending against checkmate on f7, winning a minor piece with decisive threats.
+}
+\solutioncard{Ex. 10-3}{Book Ex. 266}{Removing the Guard \textbullet\ Guided Practice}{%
+\textbf{1...Bxe3 2.fxe3 Qxg5} \ptbadge{1 point} Black eliminates the bishop on e3 defending the g5-knight, winning a piece cleanly.
+}
+\solutioncard{Ex. 10-4}{Book Ex. 267}{Removing the Guard \textbullet\ Guided Practice}{%
+\textbf{1...Bxd4 2.Qxd4 Qxb5} \ptbadge{1 point} Black captures the knight guarding the b5-bishop, picking up a minor piece.
+}
+\solutioncard{Ex. 10-5}{Book Ex. 268}{Removing the Guard \textbullet\ Guided Practice}{%
+\textbf{1...Bxf3} \ptbadge{1 point} Black eliminates the knight guarding against checkmate on h2, winning a clean piece.
+}
+\solutioncard{Ex. 10-6}{Book Ex. 269}{Removing the Guard \textbullet\ Test}{%
+\textbf{1...Rxf1+ 2.Rxf1 Qh2\#} \ptbadge{1 point} Black captures the knight guarding h2 with check, delivering mate on the next move.
+}
+\columnbreak
+\solutioncard{Ex. 10-7}{Book Ex. 270}{Removing the Guard \textbullet\ Test}{%
+\textbf{1...Nxg3+ 2.hxg3 Kxc7} \ptbadge{1 point} Black captures the bishop on g3 with check, removing the defender of the c7-knight.
+}
+\solutioncard{Ex. 10-8}{Book Ex. 271}{Removing the Guard \textbullet\ Test}{%
+\textbf{1...Bxf3 2.Qxf3 Qxd4} \ptbadge{1 point} Black removes the f3-knight guarding the d4-bishop, winning a minor piece.
+}
+\solutioncard{Ex. 10-9}{Book Ex. 272}{Removing the Guard \textbullet\ Test}{%
+\textbf{1...Rxf2+ 2.Kxf2 Kxe4} \ptbadge{1 point} Black captures the defending knight with check, leaving White's rook on e4 undefended.
+}
+\solutioncard{Ex. 10-10}{Book Ex. 273}{Removing the Guard \textbullet\ Test}{%
+\textbf{1.Bxc6+ bxc6 2.Qd8\#} \ptbadge{1 point} White captures the knight defending against mate on d8 with check.
+\sideline{\textbf{1...Bd7 2.Qxd7\#} likewise produces immediate mate.}
+}
+\solutioncard{Ex. 10-11}{Book Ex. 274}{Removing the Guard \textbullet\ Test}{%
+\textbf{1.Nxf6+ Bxf6 2.Rxd7} \ptbadge{1 point} White eliminates the f6-knight defending the d7-rook with check, winning a rook.
+}
+\solutioncard{Ex. 10-12}{Book Ex. 275}{Removing the Guard \textbullet\ Test}{%
+\textbf{1...Bxf3 2.Bxf3 Qxg5} \ptbadge{1 point} Black removes the knight defending the g5-bishop, securing a winning piece advantage.
+\sideline{\textbf{2.Bxf6 Bxe2} maintains the decisive extra piece.}
+}
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Solutions Page 2 (Exercises 10-13 to 10-20 \& Scoring Rubric)
+% =========================================================================
+\section*{Solutions (continued)}
+\addcontentsline{toc}{subsection}{Exercises 10-13 to 10-20 \& Scoring Rubric}
+
+\vspace{0.08cm}
+\begin{multicols}{2}
+\raggedcolumns
+\raggedright
+\solutioncard{Ex. 10-13}{Book Ex. 276}{Removing the Guard \textbullet\ Test}{%
+\textbf{1.Bxf6 Bxf6 2.Qxg4} \ptbadge{1 point} White eliminates the f6-knight, leaving Black's bishop on g4 unprotected and easily won.
+}
+\solutioncard{Ex. 10-14}{Book Ex. 277}{Removing the Guard \textbullet\ Test}{%
+\textbf{1.Nxd6 cxd6 2.Qxb4} \ptbadge{1 point} White captures the bishop defending the b4-knight, winning a piece.
+}
+\solutioncard{Ex. 10-15}{Book Ex. 278}{Removing the Guard \textbullet\ Test}{%
+\textbf{1.Rxd6 Rxd6 2.c8=Q} \ptbadge{1 point} White captures the knight controlling c8, allowing the c-pawn to queen decisively.
+}
+\solutioncard{Ex. 10-16}{Book Ex. 279}{Removing the Guard \textbullet\ Test}{%
+\textbf{1.Rxf6+ gxf6 2.Qxh5} \ptbadge{1 point} White removes the knight guarding the queen with check, winning Black's queen.
+}
+\columnbreak
+\solutioncard{Ex. 10-17}{Book Ex. 280}{Removing the Guard \textbullet\ Test}{%
+\textbf{1.Nxf6+ exf6 2.Qxg4} \ptbadge{1 point} White captures the knight defending the g4-bishop with check, winning a minor piece.
+}
+\solutioncard{Ex. 10-18}{Book Ex. 281}{Removing the Guard \textbullet\ Test}{%
+\textbf{1.Bxc6+ bxc6 2.Qxd4} \ptbadge{1 point} White captures the knight guarding the queen with check, capturing the d4-queen for free.
+}
+\solutioncard{Ex. 10-19}{Book Ex. 282}{Removing the Guard \textbullet\ Test}{%
+\textbf{1...Nxe3 2.fxe3 Qxg5} \ptbadge{1 point} Black eliminates the bishop defending the g5-knight, winning a clean minor piece.
+}
+\solutioncard{Ex. 10-20}{Book Ex. 283}{Removing the Guard \textbullet\ Test}{%
+\textbf{1...Qxe4 2.fxe4 Nxe5} \ptbadge{1 point} Black trades queens to remove the guard of the e5-bishop, netting a minor piece.
+}
+\end{multicols}
+
+\vspace{0.25cm}
+\noindent{\Large\bfseries Scoring}\hfill{\normalsize\itshape (Maximum score: 20 points)}
+
+\vspace{0.15cm}
+{\centering
+\renewcommand{\arraystretch}{1.30}
+\begin{tabularx}{0.96\linewidth}{>{\raggedright\arraybackslash}m{4.2cm} >{\centering\arraybackslash}m{3.2cm} >{\raggedright\arraybackslash}X}
+\toprule
+\textbf{Score} & \textbf{Classification} & \textbf{Guidance} \\
+\midrule
+18 points and above & \textbf{Excellent} & Outstanding removal of the guard recognition; checks, captures, and deflections calculated accurately. \\
+\midrule[0.3pt]
+15 points and above & \textbf{Good} & Strong tactical execution; continue watching for opponent intermediate counter-threats. \\
+\midrule[0.3pt]
+12 points & \textbf{Pass mark} & Standard curriculum requirements achieved. \\
+\bottomrule
+\end{tabularx}\par
+}
+
+\vspace{0.22cm}
+{\centering
+\small\itshape If you scored less than 12 points, it is recommended to review the chapter theory and repeat the exercises solved incorrectly.\par
+}
+
+\vspace*{\fill}
+
+\end{document}
