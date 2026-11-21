@@ -7,6 +7,8 @@
 \usepackage{booktabs}
 \usepackage{tabularx}
 \usepackage{array}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
 \usepackage{chess_macros}
 
 \raggedright
@@ -27,7 +29,7 @@
   \vspace{4pt}
   #4\par
   \end{minipage}
-  \vspace{0.60cm}\par
+  \vspace{0.45cm}\par
 }
 
 % Dotted leaders and depth for Table of Contents
@@ -111,76 +113,85 @@ The only correct move is \textbf{1...Nf7} (Diagram 3-2). By escaping to the f7-s
 \clearpage
 
 % =========================================================================
-% Theory Page 2: Blocking and Defending
+% Theory Page 2: Blocking (Interposing)
 % =========================================================================
 \subsection*{Method 2: Blocking (Interposing)}
 \addcontentsline{toc}{subsection}{Method 2: Blocking (Interposing)}
 
 When a piece cannot move or when retreating concedes vital space, interposing a unit between the attacker and the target often neutralizes the threat. Blocking is especially effective against long-range linear pieces (queens, rooks, and bishops).
 
-\vspace{0.15cm}
+\vspace{0.50cm}
 \noindent
 \begin{minipage}[t]{0.48\textwidth}
   \centering
-  \begin{minipage}{0.58\linewidth}
+  \begin{minipage}{\diagramscale}
     \makebox[\linewidth][r]{\(\square\)}\par
     \vspace{2pt}
     \includegraphics[width=\linewidth]{build/diagrams/3-3.png}
   \end{minipage}\\
-  \vspace{1.0mm}
+  \vspace{1.5mm}
   \textbf{Diagram 3-3: Blocking Concept}
 \end{minipage}%
 \hfill
 \begin{minipage}[t]{0.48\textwidth}
   \centering
-  \begin{minipage}{0.58\linewidth}
+  \begin{minipage}{\diagramscale}
     \makebox[\linewidth][r]{\(\blacksquare\)}\par
     \vspace{2pt}
     \includegraphics[width=\linewidth]{build/diagrams/3-4.png}
   \end{minipage}\\
-  \vspace{1.0mm}
+  \vspace{1.5mm}
   \textbf{Diagram 3-4: After 1.Nc3}
 \end{minipage}
 
-\vspace{0.25cm}
+\vspace{0.45cm}
 In Diagram 3-3, Black's bishop on d4 attacks the rook in the corner on a1. The rook has no safe flight squares. However, White can shield the rook by interposing the knight with \textbf{1.Nc3} (Diagram 3-4). If Black captures via \textbf{1...Bxc3}, White recaptures with \textbf{2.Kxc3}, resulting in an even trade of minor pieces (3 points for 3 points). White successfully preserves the rook and maintains equality.
 
-\vspace{0.30cm}
+\vspace{0.35cm}
+When evaluating a blocking move, always calculate the relative piece values: interposing a lower-value or equal-value piece is sound, but interposing a more valuable piece loses material. Trades in chess will happen; sound defense ensures every exchange remains equal or advantageous.
+
+\vspace*{\fill}
+\clearpage
+
+% =========================================================================
+% Theory Page 3: Defending (Adding a Defender)
+% =========================================================================
 \subsection*{Method 3: Defending (Adding a Defender)}
 \addcontentsline{toc}{subsection}{Method 3: Defending (Adding a Defender)}
 
 When an attacked unit cannot escape and the attack line cannot be blocked, guarding the piece with another unit ensures that any capture is met with an immediate recapture.
 
-\vspace{0.15cm}
+\vspace{0.45cm}
 \noindent
 \begin{minipage}[t]{0.48\textwidth}
   \centering
-  \begin{minipage}{0.58\linewidth}
+  \begin{minipage}{\diagramscale}
     \makebox[\linewidth][r]{\(\square\)}\par
     \vspace{2pt}
     \includegraphics[width=\linewidth]{build/diagrams/3-5.png}
   \end{minipage}\\
-  \vspace{1.0mm}
+  \vspace{1.5mm}
   \textbf{Diagram 3-5: Defending Concept}
 \end{minipage}%
 \hfill
 \begin{minipage}[t]{0.48\textwidth}
   \centering
-  \begin{minipage}{0.58\linewidth}
+  \begin{minipage}{\diagramscale}
     \makebox[\linewidth][r]{\(\blacksquare\)}\par
     \vspace{2pt}
     \includegraphics[width=\linewidth]{build/diagrams/3-6.png}
   \end{minipage}\\
-  \vspace{1.0mm}
+  \vspace{1.5mm}
   \textbf{Diagram 3-6: After 1.Kg1}
 \end{minipage}
 
-\vspace{0.25cm}
+\vspace{0.45cm}
 In Diagram 3-5, White's knight on h1 is attacked by Black's bishop on a8. The knight is trapped in the corner and cannot move, and blocking the long diagonal is impossible. White must defend the piece directly by playing \textbf{1.Kg1} (Diagram 3-6). The king guards the knight. If Black plays \textbf{1...Bxh1}, White replies with \textbf{2.Kxh1}, completing an even minor piece exchange.
 
-\vspace{0.20cm}
+\vspace{0.30cm}
 The following 12 test exercises combine all three defensive methods: running away, blocking, and defending. Always examine all candidate defenses to find the move that avoids material loss.
 
+\vspace*{\fill}
 \clearpage
 
 % =========================================================================
@@ -230,7 +241,7 @@ The following 12 test exercises combine all three defensive methods: running awa
 \clearpage
 
 % =========================================================================
-% Solutions Page 1 (Exercises 3-1 to 3-6)
+% Solutions Page 1 (Exercises 3-1 to 3-6 & Defensive Quick Reference)
 % =========================================================================
 \section*{Solutions}
 \addcontentsline{toc}{section}{Solutions}
@@ -273,6 +284,19 @@ Guarding the knight on g2 with the bishop prevents material loss. The knight is 
 }
 
 \end{multicols}
+
+\vspace{0.35cm}
+\begin{tcolorbox}[colback=gray!6!white,colframe=black!60!white,title={\bfseries Defensive Decision-Making Quick Reference},fonttitle=\bfseries]
+\small
+\begin{description}[leftmargin=1.8em,style=nextline]
+  \item[Method 1 --- Run Away:] Move the threatened piece to a safe flight square where it cannot be captured. Always verify that the destination square is neither attacked nor controlled by enemy units.
+  \item[Method 2 --- Block (Interpose):] Place a piece or pawn in the path of a long-range attacking ray. Ensure the interposing unit is adequately protected or of equal or lesser value than the attacker.
+  \item[Method 3 --- Add a Defender:] Guard the attacked piece with another unit so that any enemy capture is met with an immediate recapture, maintaining material equality.
+  \item[Calculation Priority:] In every position under attack, compare all three methods before deciding. Often only one defensive method avoids material loss.
+\end{description}
+\vspace{2pt}
+\textit{Defensive Rule:} Before resigning yourself to material loss, systematically evaluate: can the piece run away, can the line be blocked, or can a defender be added?
+\end{tcolorbox}
 
 \clearpage
 
@@ -320,12 +344,12 @@ Challenging the bishop blocks the diagonal and avoids the loss of the exchange o
 
 \end{multicols}
 
-\vspace{0.8cm}
+\vspace{0.50cm}
 \noindent{\Large\bfseries Scoring}\hfill{\normalsize\itshape (Maximum score: 12 points)}
 
-\vspace{0.35cm}
+\vspace{0.30cm}
 {\centering
-\renewcommand{\arraystretch}{1.55}
+\renewcommand{\arraystretch}{1.45}
 \begin{tabularx}{0.96\linewidth}{>{\raggedright\arraybackslash}m{4.2cm} >{\centering\arraybackslash}m{3.2cm} >{\raggedright\arraybackslash}X}
 \toprule
 \textbf{Score} & \textbf{Classification} & \textbf{Guidance} \\
@@ -339,7 +363,7 @@ Challenging the bishop blocks the diagonal and avoids the loss of the exchange o
 \end{tabularx}\par
 }
 
-\vspace{0.55cm}
+\vspace{0.45cm}
 {\centering
 \small\itshape If you scored less than 7 points, it is recommended to review the chapter theory and repeat the exercises solved incorrectly.\par
 }
