@@ -7,6 +7,8 @@
 \usepackage{booktabs}
 \usepackage{tabularx}
 \usepackage{array}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
 \usepackage{chess_macros}
 
 \raggedright
@@ -217,15 +219,28 @@ The following 20 test exercises train accurate counting of attackers and defende
 \clearpage
 
 % =========================================================================
-% Exercises Page 4 (Exercises 2-19 to 2-20)
+% Exercises Page 4 (Exercises 2-19 to 2-20 & Quick Reference Box)
 % =========================================================================
-\addcontentsline{toc}{subsection}{Exercises 2-19 to 2-20}
+\addcontentsline{toc}{subsection}{Exercises 2-19 to 2-20 \& Quick Reference}
 
 \vspace*{-0.1cm}
 \noindent
 \exblock{build/diagrams_grayscale/ex2-19.png}{Ex. 2-19}{3 pts}{\(\blacksquare\)}%
 \hfill
 \exblock{build/diagrams_grayscale/ex2-20.png}{Ex. 2-20}{3 pts}{\(\square\)}%
+
+\vspace{0.8cm}
+\begin{tcolorbox}[colback=gray!6!white,colframe=black!60!white,title={\bfseries Counting Attackers and Defenders Tactical Quick Reference},fonttitle=\bfseries]
+\small
+\begin{description}[leftmargin=1.8em,style=nextline]
+  \item[The Attacker vs. Defender Rule:] If attackers outnumber defenders ($A > D$), capturing wins material. If defenders equal or exceed attackers ($D \ge A$), initiating the trade generally loses material.
+  \item[Lowest Value Attacker (LVA):] Always calculate captures beginning with your lowest-valued piece first to minimize losses during reciprocal recaptures.
+  \item[Line of Sight Interruption:] Note that recapturing with a piece may unmask or block trailing attackers or defenders along ranks, files, and diagonals.
+  \item[King Defensive Limits:] The king cannot act as a defender against attacking units if recapturing places the king into check.
+\end{description}
+\vspace{2pt}
+\textit{Solving Rule:} Tally total attackers versus defenders on the contested square before launching the sequence.
+\end{tcolorbox}
 
 \vspace*{\fill}
 \clearpage
