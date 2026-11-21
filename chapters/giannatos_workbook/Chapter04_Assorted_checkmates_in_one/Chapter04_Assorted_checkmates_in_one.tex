@@ -57,158 +57,181 @@
 \pagenumbering{arabic}
 \setcounter{page}{1}
 % =========================================================================
-% Theory Page 1: Basic & Helper Checkmates
+% Theory Page 1: Principles & 1. Basic Checkmates
 % =========================================================================
 \section*{Chapter 04: Assorted Checkmates in One}
 \addcontentsline{toc}{section}{Assorted Checkmates in One}
 
 Checkmate ends the game immediately. Calculating and delivering the final blow requires scanning the enemy king, identifying all flight squares, and finding a checking move that leaves the opponent with no legal response.
 
-\vspace{0.10cm}
+\vspace{0.25cm}
 Checkmates in one divide into four primary categories:
-\begin{itemize}[leftmargin=1.4em, noitemsep, topsep=1pt, parsep=0pt]
-  \item \textbf{Basic checkmates:} checking from a distance with flight squares cut off.
+\begin{enumerate}[leftmargin=1.8em]
+  \item \textbf{Basic checkmates:} checking from a distance while auxiliary units cut off flight squares.
   \item \textbf{Helper checkmates:} contact check adjacent to the king, guarded by a friendly unit.
   \item \textbf{Battery checkmates:} two aligned pieces attack together along a rank, file, or diagonal.
   \item \textbf{Back rank checkmates:} major piece attacks the back rank behind an unmoved pawn shield.
-\end{itemize}
+\end{enumerate}
 
-\vspace{0.12cm}
+\vspace{0.35cm}
 \subsection*{1. Basic Checkmates}
 \addcontentsline{toc}{subsection}{1. Basic Checkmates}
 
-In a basic checkmate, the king is checked from a safe distance while an auxiliary unit boxes in the king.
+In a basic checkmate, the king is checked from a safe distance while friendly pieces or board edges prevent escape.
 
-\vspace{0.08cm}
+\vspace{0.35cm}
 \noindent
 \begin{minipage}[t]{0.48\textwidth}
   \centering
-  \begin{minipage}{0.47\linewidth}
+  \begin{minipage}{\diagramscale}
     \makebox[\linewidth][r]{\(\square\)}\par
-    \vspace{1pt}
+    \vspace{2pt}
     \includegraphics[width=\linewidth]{build/diagrams/4-1.png}
   \end{minipage}\\
-  \vspace{1.0mm}
+  \vspace{1.5mm}
   \textbf{Diagram 4-1: Initial Position}
 \end{minipage}%
 \hfill
 \begin{minipage}[t]{0.48\textwidth}
   \centering
-  \begin{minipage}{0.47\linewidth}
+  \begin{minipage}{\diagramscale}
     \makebox[\linewidth][r]{\(\blacksquare\)}\par
-    \vspace{1pt}
+    \vspace{2pt}
     \includegraphics[width=\linewidth]{build/diagrams/4-2.png}
   \end{minipage}\\
-  \vspace{1.0mm}
+  \vspace{1.5mm}
   \textbf{Diagram 4-2: After 1.Rb8\#}
 \end{minipage}
 
-\vspace{0.10cm}
-In Diagram 4-1, White's king on f6 boxes in Black's king on the eighth rank. White checks with \textbf{1.Rb8\#} (Diagram 4-2). Black cannot escape to the seventh rank due to White's king, completing checkmate.
+\vspace{0.45cm}
+In Diagram 4-1, White's king on f6 boxes in Black's king on the eighth rank. White checks with \textbf{1.Rb8\#} (Diagram 4-2). The rook delivers check from a safe distance along the eighth rank, while White's king cuts off escape to the seventh rank. Black has no flight squares, cannot interpose a piece, and cannot capture the rook, completing checkmate.
 
-\vspace{0.14cm}
+\vspace*{\fill}
+\clearpage
+
+% =========================================================================
+% Theory Page 2: 2. Helper (Supporting) Checkmates
+% =========================================================================
 \subsection*{2. Helper (Supporting) Checkmates}
 \addcontentsline{toc}{subsection}{2. Helper (Supporting) Checkmates}
 
-A helper checkmate occurs at close contact: the checking piece attacks directly adjacent to the king, protected by a helper unit so that the king cannot capture it.
+A helper or supporting checkmate occurs at close contact: the checking piece attacks directly adjacent to the king, protected by a helper unit so that the king cannot capture it.
 
-\vspace{0.08cm}
+\vspace{0.45cm}
 \noindent
 \begin{minipage}[t]{0.48\textwidth}
   \centering
-  \begin{minipage}{0.47\linewidth}
+  \begin{minipage}{\diagramscale}
     \makebox[\linewidth][r]{\(\square\)}\par
-    \vspace{1pt}
+    \vspace{2pt}
     \includegraphics[width=\linewidth]{build/diagrams/4-3.png}
   \end{minipage}\\
-  \vspace{1.0mm}
+  \vspace{1.5mm}
   \textbf{Diagram 4-3: Initial Position}
 \end{minipage}%
 \hfill
 \begin{minipage}[t]{0.48\textwidth}
   \centering
-  \begin{minipage}{0.47\linewidth}
+  \begin{minipage}{\diagramscale}
     \makebox[\linewidth][r]{\(\blacksquare\)}\par
-    \vspace{1pt}
+    \vspace{2pt}
     \includegraphics[width=\linewidth]{build/diagrams/4-4.png}
   \end{minipage}\\
-  \vspace{1.0mm}
+  \vspace{1.5mm}
   \textbf{Diagram 4-4: After 1.Qb7\#}
 \end{minipage}
 
-\vspace{0.10cm}
-In Diagram 4-3, White's king on b6 guards a7, b7, and c7. White plays \textbf{1.Qb7\#} (Diagram 4-4). The queen attacks point-blank and Black cannot capture because the queen is guarded by the king.
+\vspace{0.45cm}
+In Diagram 4-3, White's king on b6 guards the escape and attack squares a7, b7, and c7. White plays \textbf{1.Qb7\#} (Diagram 4-4). The queen attacks point-blank on b7, delivering check. Because the white king guards b7, Black's king cannot capture the queen. The king serves as the helper unit in this position.
 
+\vspace{0.30cm}
+All chess pieces can serve as helpers in delivering checkmate:
+\begin{itemize}[leftmargin=1.6em, noitemsep, topsep=2pt]
+  \item \textbf{Pawns:} guard key flight squares and support minor or major piece mating blows.
+  \item \textbf{Knights \& Bishops:} offer diagonal or leap coverage to protect queens and rooks.
+  \item \textbf{Rooks \& Kings:} control whole ranks, files, or key adjacent squares to prevent king escapes.
+\end{itemize}
+
+\vspace*{\fill}
 \clearpage
+
 % =========================================================================
-% Theory Page 2: Battery & Back Rank Checkmates
+% Theory Page 3: 3. Battery Checkmates
 % =========================================================================
 \subsection*{3. Battery Checkmates}
 \addcontentsline{toc}{subsection}{3. Battery Checkmates}
 
-A battery is formed when two friendly pieces that move along the same line (rank, file, or diagonal) align to attack together. In a battery, the rear piece protects the leading piece while magnifying the attacking pressure.
+A battery is formed when two friendly pieces that move along the same line (rank, file, or diagonal) align to attack together. In a battery, the rear piece protects the leading piece while magnifying the attacking pressure. A battery checkmate is a specialized and potent form of helper checkmate.
 
-\vspace{0.10cm}
+\vspace{0.45cm}
 \noindent
 \begin{minipage}[t]{0.48\textwidth}
   \centering
-  \begin{minipage}{0.47\linewidth}
+  \begin{minipage}{\diagramscale}
     \makebox[\linewidth][r]{\(\square\)}\par
-    \vspace{1pt}
+    \vspace{2pt}
     \includegraphics[width=\linewidth]{build/diagrams/4-5.png}
   \end{minipage}\\
-  \vspace{1.0mm}
+  \vspace{1.5mm}
   \textbf{Diagram 4-5: Initial Position}
 \end{minipage}%
 \hfill
 \begin{minipage}[t]{0.48\textwidth}
   \centering
-  \begin{minipage}{0.47\linewidth}
+  \begin{minipage}{\diagramscale}
     \makebox[\linewidth][r]{\(\blacksquare\)}\par
-    \vspace{1pt}
+    \vspace{2pt}
     \includegraphics[width=\linewidth]{build/diagrams/4-6.png}
   \end{minipage}\\
-  \vspace{1.0mm}
+  \vspace{1.5mm}
   \textbf{Diagram 4-6: After 1.Qxg7\#}
 \end{minipage}
 
-\vspace{0.12cm}
-In Diagram 4-5, White's rook on b7 and queen on d7 form a horizontal battery along the seventh rank. White crashes through with \textbf{1.Qxg7\#} (Diagram 4-6). The rook on b7 protects the queen on g7, leaving Black's king with no legal response.
+\vspace{0.45cm}
+In Diagram 4-5, White's rook on b7 and queen on d7 form a horizontal battery along the seventh rank. Because both pieces move horizontally, the rook protects the queen. White crashes through with \textbf{1.Qxg7\#} (Diagram 4-6). The rook on b7 guards the queen on g7, preventing the black king from capturing it.
 
-\vspace{0.18cm}
+\vspace{0.30cm}
+When pieces are aligned in a battery, they protect one another and act as two attackers working in unison. Major batteries (queen and rook, or two doubled rooks) and diagonal batteries (queen and bishop) represent some of the most lethal attacking configurations in tactical chess.
+
+\vspace*{\fill}
+\clearpage
+
+% =========================================================================
+% Theory Page 4: 4. Back Rank Checkmates
+% =========================================================================
 \subsection*{4. Back Rank Checkmates}
 \addcontentsline{toc}{subsection}{4. Back Rank Checkmates}
 
-A back rank checkmate occurs when a rook or queen attacks along the opponent's back rank, and the king cannot step forward because friendly unmoved pawns block all escape squares.
+A back rank checkmate occurs when a rook or queen attacks along the opponent's back rank, and the king cannot step forward because friendly unmoved pawns block all escape squares. While a pawn shield normally shelters the castled king, an unmoved pawn formation becomes a fatal barrier once the back rank is breached.
 
-\vspace{0.10cm}
+\vspace{0.45cm}
 \noindent
 \begin{minipage}[t]{0.48\textwidth}
   \centering
-  \begin{minipage}{0.47\linewidth}
+  \begin{minipage}{\diagramscale}
     \makebox[\linewidth][r]{\(\square\)}\par
-    \vspace{1pt}
+    \vspace{2pt}
     \includegraphics[width=\linewidth]{build/diagrams/4-7.png}
   \end{minipage}\\
-  \vspace{1.0mm}
+  \vspace{1.5mm}
   \textbf{Diagram 4-7: Initial Position}
 \end{minipage}%
 \hfill
 \begin{minipage}[t]{0.48\textwidth}
   \centering
-  \begin{minipage}{0.47\linewidth}
+  \begin{minipage}{\diagramscale}
     \makebox[\linewidth][r]{\(\blacksquare\)}\par
-    \vspace{1pt}
+    \vspace{2pt}
     \includegraphics[width=\linewidth]{build/diagrams/4-8.png}
   \end{minipage}\\
-  \vspace{1.0mm}
+  \vspace{1.5mm}
   \textbf{Diagram 4-8: After 1.Rc8\#}
 \end{minipage}
 
-\vspace{0.12cm}
-In Diagram 4-7, Black's king is hemmed in by its pawns on f7, g7, and h7. White delivers checkmate with \textbf{1.Rc8\#} (Diagram 4-8). The rook sweeps the eighth rank, and the king has no flight squares.
+\vspace{0.45cm}
+In Diagram 4-7, Black's king is hemmed in on the back rank by its own pawns on f7, g7, and h7. White delivers checkmate with \textbf{1.Rc8\#} (Diagram 4-8). The rook sweeps the eighth rank, and the black king has no flight squares to escape the attack. Recognizing back-rank vulnerability is essential both for creating mating combinations and for guarding one's own king with luft.
 
-\vspace{0.20cm}
+\vspace{0.35cm}
 The following 62 test exercises train rapid visual recognition across all four checkmate motifs. Scan candidate checks carefully to ensure the defense has zero legal replies.
 
 \clearpage
