@@ -60,151 +60,179 @@
 \pagenumbering{arabic}
 \setcounter{page}{1}
 % =========================================================================
-% Theory Page 1: Absolute Pin & Relative Pin
+% Theory Page 1: Principles & 1. Absolute Pin
 % =========================================================================
 \section*{Chapter 06: Pins}
 \addcontentsline{toc}{section}{Pins}
 
-A pin occurs when a linear piece (rook, queen, or bishop) attacks an enemy piece, and moving that front piece would expose a more valuable unit or the king standing behind it along the same rank, file, or diagonal. Pins fall into two fundamental categories:
-\begin{itemize}[leftmargin=1.4em, noitemsep, topsep=2pt, parsep=0pt]
-  \item \textbf{Absolute pin:} the piece behind is the king, so moving the pinned piece is illegal.
-  \item \textbf{Relative pin:} moving the pinned piece is legal, yet exposes a more valuable piece behind it.
-\end{itemize}
+A pin occurs when a linear moving piece (rook, queen, or bishop) attacks an enemy piece, and moving that front piece would expose a more valuable piece or the king standing beyond it along the same rank, file, or diagonal.
 
-\vspace{0.10cm}
+\vspace{0.25cm}
+Pins divide into two fundamental categories:
+\begin{enumerate}[leftmargin=1.8em]
+  \item \textbf{Absolute pin:} the piece behind is the king. Moving the pinned piece is strictly illegal.
+  \item \textbf{Relative pin:} moving the pinned piece is legal, but exposes a more valuable unit behind it.
+\end{enumerate}
+
+\vspace{0.35cm}
 \subsection*{1. Absolute Pin}
 \addcontentsline{toc}{subsection}{1. Absolute Pin}
 
-When the piece behind the attacked unit is the enemy king, the defender is completely immobilized.
+An absolute pin occurs when the front attacked piece shields the king. Because moving off the pin line would expose the king to check, the pinned piece is completely immobilized by the rules of chess.
 
-\vspace{0.06cm}
+\vspace{0.35cm}
 \noindent
 \begin{minipage}[t]{0.48\textwidth}
   \centering
-  \begin{minipage}{0.47\linewidth}
+  \begin{minipage}{\diagramscale}
     \makebox[\linewidth][r]{\(\square\)}\par
-    \vspace{1pt}
+    \vspace{2pt}
     \includegraphics[width=\linewidth]{build/diagrams_grayscale/6-1.png}
   \end{minipage}\\
-  \vspace{1.0mm}
+  \vspace{1.5mm}
   \textbf{Diagram 6-1: Initial Position}
 \end{minipage}%
 \hfill
 \begin{minipage}[t]{0.48\textwidth}
   \centering
-  \begin{minipage}{0.47\linewidth}
+  \begin{minipage}{\diagramscale}
     \makebox[\linewidth][r]{\(\blacksquare\)}\par
-    \vspace{1pt}
+    \vspace{2pt}
     \includegraphics[width=\linewidth]{build/diagrams_grayscale/6-2.png}
   \end{minipage}\\
-  \vspace{1.0mm}
+  \vspace{1.5mm}
   \textbf{Diagram 6-2: After 1.Bc3}
 \end{minipage}
 
-\vspace{0.08cm}
-In Diagram 6-1, White plays \textbf{1.Bc3} (Diagram 6-2), pinning the rook on d4 to the king on g7. Moving the rook off the dark diagonal would illegally leave the king in check. No matter what Black responds (such as \textbf{1...Kg6}), White captures \textbf{2.Bxd4} cleanly.
-
-\vspace{0.12cm}
-\subsection*{2. Relative Pin}
-\addcontentsline{toc}{subsection}{2. Relative Pin}
-
-\noindent
-\begin{minipage}[t]{0.36\textwidth}
-  \vspace{0pt}
-  \centering
-  \begin{minipage}{0.76\linewidth}
-    \makebox[\linewidth][r]{\(\blacksquare\)}\par
-    \vspace{1pt}
-    \includegraphics[width=\linewidth]{build/diagrams_grayscale/6-3.png}
-  \end{minipage}\\
-  \vspace{1.0mm}
-  \textbf{Diagram 6-3: Relative Pin}
-\end{minipage}%
-\hfill
-\begin{minipage}[t]{0.60\textwidth}
-  \vspace{0pt}
-  \raggedright
-  In a relative pin, moving the attacked piece is permitted by the rules, although doing so normally concedes a higher-valued piece behind it. Unlike an absolute pin, tactical exceptions sometimes allow the relatively pinned piece to move away with a counterattack or check.
-
-  \vspace{0.22cm}
-  In Diagram 6-3, the white bishop on c3 pins Black's rook on d4 against the queen on h8 along the long diagonal. Black can legally move the rook, yet retreating it surrenders the queen on h8.
-
-  \vspace{0.22cm}
-  To spot pin opportunities consistently, scan the board whenever enemy pieces share a rank, file, or diagonal, and look carefully at which high-value piece stands behind the front target.
-\end{minipage}
+\vspace{0.45cm}
+In Diagram 6-1, White plays \textbf{1.Bc3} (Diagram 6-2), pinning Black's rook on d4 against the king on g7 along the long diagonal. Moving the rook off the diagonal would place the king in check, which is illegal. Black cannot move away from the attack. No matter what Black plays (such as \textbf{1...Kg6}), White captures the immobilized rook via \textbf{2.Bxd4}, winning decisive material.
 
 \vspace*{\fill}
 \clearpage
+
 % =========================================================================
-% Theory Page 2: Attacking the Pinned Piece & Pin Protection
+% Theory Page 2: 2. Relative Pin & Rules of Engagement
+% =========================================================================
+\subsection*{2. Relative Pin}
+\addcontentsline{toc}{subsection}{2. Relative Pin}
+
+A relative pin occurs when a piece is attacked and moving it exposes a friendly piece of greater value behind it (such as a queen, rook, or undefended minor piece). While moving the front piece is permitted by the rules, doing so normally concedes decisive material.
+
+\vspace{0.35cm}
+\begin{center}
+  \begin{minipage}{189.7pt}
+    \centering
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{2pt}
+    \includegraphics[width=\linewidth]{build/diagrams_grayscale/6-3.png}\\
+    \vspace{1.5mm}
+    \textbf{Diagram 6-3: Relative Pin}
+  \end{minipage}
+\end{center}
+
+\vspace{0.40cm}
+In Diagram 6-3, White's bishop on c3 pins Black's rook on d4 against the queen on h8 along the long diagonal. Unlike an absolute pin, Black can legally move the rook; however, retreating it immediately loses the queen on h8.
+
+\vspace{0.30cm}
+{\centering
+\renewcommand{\arraystretch}{1.35}
+\begin{tabularx}{0.96\linewidth}{>{\raggedright\arraybackslash}m{3.2cm} >{\raggedright\arraybackslash}m{3.8cm} >{\raggedright\arraybackslash}X}
+\toprule
+\textbf{Pin Type} & \textbf{Target Shielded} & \textbf{Legal Status \& Practical Reality} \\
+\midrule
+\textbf{Absolute Pin} & Friendly King & Moving the piece is illegal; unit is completely immobilized. \\
+\midrule[0.3pt]
+\textbf{Relative Pin} & Queen, Rook, or Piece & Moving is legal; tactical exceptions may permit escape with check. \\
+\bottomrule
+\end{tabularx}\par
+}
+
+\vspace*{\fill}
+\clearpage
+
+% =========================================================================
+% Theory Page 3: 3. Attacking the Pinned Piece
 % =========================================================================
 \subsection*{3. Attacking the Pinned Piece}
 \addcontentsline{toc}{subsection}{3. Attacking the Pinned Piece}
 
-Pinning a piece is often only the first step. When the opponent still defends the immobilized piece once, adding another attacker—especially the lowest-valued attacker available—usually wins the pinned piece outright because it cannot retreat.
+Pinning a piece is often only the first step. When the opponent still defends the immobilized piece once, adding another attacker---especially the lowest-valued attacker available---wins the piece outright because the defender cannot retreat.
 
-\vspace{0.08cm}
+\vspace{0.35cm}
 \noindent
 \begin{minipage}[t]{0.48\textwidth}
   \centering
-  \begin{minipage}{0.47\linewidth}
+  \begin{minipage}{\diagramscale}
     \makebox[\linewidth][r]{\(\square\)}\par
-    \vspace{1pt}
+    \vspace{2pt}
     \includegraphics[width=\linewidth]{build/diagrams_grayscale/6-4.png}
   \end{minipage}\\
-  \vspace{1.0mm}
+  \vspace{1.5mm}
   \textbf{Diagram 6-4: Initial Position}
 \end{minipage}%
 \hfill
 \begin{minipage}[t]{0.48\textwidth}
   \centering
-  \begin{minipage}{0.47\linewidth}
+  \begin{minipage}{\diagramscale}
     \makebox[\linewidth][r]{\(\blacksquare\)}\par
-    \vspace{1pt}
+    \vspace{2pt}
     \includegraphics[width=\linewidth]{build/diagrams_grayscale/6-5.png}
   \end{minipage}\\
-  \vspace{1.0mm}
+  \vspace{1.5mm}
   \textbf{Diagram 6-5: After 1.Rf1}
 \end{minipage}
 
-\vspace{0.08cm}
-In Diagram 6-4, White's rook on a8 pins Black's bishop on f8 against the king on g8. Because one attacker faces one defender, an immediate capture on f8 would lose material. Instead, White increases pressure by swinging the second rook into the attack with \textbf{1.Rf1} (Diagram 6-5). Black cannot flee with the bishop and cannot bring a second defender in time; after \textbf{1...Kg7}, White wins a full piece with either \textbf{2.Rfxf8} or \textbf{2.Raxf8}.
+\vspace{0.45cm}
+In Diagram 6-4, White's rook on a8 pins Black's bishop on f8 against the king on g8. Currently, White has one attacker (Ra8) and Black has one defender (Kg8). An immediate capture would lose material. Instead, White increases pressure by bringing the second rook with \textbf{1.Rf1} (Diagram 6-5). Black cannot flee due to the pin and cannot add a second defender in time; after \textbf{1...Kg7}, White wins the piece with \textbf{2.Rfxf8} or \textbf{2.Raxf8}.
 
-\vspace{0.16cm}
+\vspace{0.30cm}
+Key principles when attacking pinned pieces:
+\begin{itemize}[leftmargin=1.6em, noitemsep, topsep=2pt]
+  \item Identify the pinned piece first, then calculate how to add more attackers against it.
+  \item Prefer attacking with lower-valued pieces (especially pawns), making defense impossible.
+  \item Recognize that the pinned piece cannot move, giving you time to mobilize reinforcements.
+\end{itemize}
+
+\vspace*{\fill}
+\clearpage
+
+% =========================================================================
+% Theory Page 4: 4. Pinned Pieces Do Not Protect
+% =========================================================================
 \subsection*{4. Pinned Pieces Do Not Protect}
 \addcontentsline{toc}{subsection}{4. Pinned Pieces Do Not Protect}
 
-Because a piece caught in an absolute pin cannot legally step off the pin line to capture elsewhere, an absolutely pinned piece provides zero defensive protection—even when it appears to guard a mating square or an adjacent target.
+Because a piece caught in an absolute pin cannot legally step off the pin line to capture elsewhere, an absolutely pinned piece provides zero defensive protection---even when it appears to guard a mating square or an adjacent friendly unit.
 
-\vspace{0.08cm}
+\vspace{0.35cm}
 \noindent
 \begin{minipage}[t]{0.48\textwidth}
   \centering
-  \begin{minipage}{0.47\linewidth}
+  \begin{minipage}{\diagramscale}
     \makebox[\linewidth][r]{\(\square\)}\par
-    \vspace{1pt}
+    \vspace{2pt}
     \includegraphics[width=\linewidth]{build/diagrams_grayscale/6-6.png}
   \end{minipage}\\
-  \vspace{1.0mm}
+  \vspace{1.5mm}
   \textbf{Diagram 6-6: Initial Position}
 \end{minipage}%
 \hfill
 \begin{minipage}[t]{0.48\textwidth}
   \centering
-  \begin{minipage}{0.47\linewidth}
+  \begin{minipage}{\diagramscale}
     \makebox[\linewidth][r]{\(\blacksquare\)}\par
-    \vspace{1pt}
+    \vspace{2pt}
     \includegraphics[width=\linewidth]{build/diagrams_grayscale/6-7.png}
   \end{minipage}\\
-  \vspace{1.0mm}
+  \vspace{1.5mm}
   \textbf{Diagram 6-7: Checkmate Position}
 \end{minipage}
 
-\vspace{0.08cm}
-In Diagram 6-6, Black's bishop on c8 appears to guard b7. However, White's rook on h8 pins that bishop to the black king along the eighth rank. White plays the helper checkmate \textbf{1.Qxb7\#} (Diagram 6-7), supported by the pawn on a6, while the immobilized bishop on c8 is unable to recapture.
+\vspace{0.45cm}
+In Diagram 6-6, Black's bishop on c8 appears to defend b7. However, White's rook on h8 pins that bishop to the black king along the eighth rank. White exploits this paralyzed defender by delivering the helper checkmate \textbf{1.Qxb7\#} (Diagram 6-7). The pawn on a6 guards the queen, while Black's bishop on c8 is completely unable to capture.
 
-\vspace{0.14cm}
-The following 42 exercises systematically train creating absolute pins, adding attackers against pinned targets, and exploiting defenders neutralized by a pin.
+\vspace{0.30cm}
+The following 42 test exercises train rapid visual recognition of pins: setting up absolute pins, adding pressure against immobilized pieces, and exploiting apparent defenders that cannot legally move.
 
 \vspace*{\fill}
 \clearpage
