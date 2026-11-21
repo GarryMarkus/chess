@@ -60,61 +60,66 @@
 \pagenumbering{arabic}
 \setcounter{page}{1}
 % =========================================================================
-% Theory Page 1: In-Between Move Mechanism & Board Scanning
+% Theory Page 1: In-Between Move Mechanism
 % =========================================================================
 \section*{Chapter 11: In-Between Move}
 \addcontentsline{toc}{section}{In-Between Move}
 
 An in-between move---commonly known as \textit{Zwischenzug} or \textit{intermezzo}---is an intermediate move inserted into an apparently forced sequence. Instead of playing the expected continuation (such as an immediate recapture), a player plays a surprising forcing move first that alters the tactical evaluation.
-\begin{itemize}[leftmargin=1.4em, noitemsep, topsep=1.5pt, parsep=0pt]
+\begin{itemize}[leftmargin=1.4em, noitemsep, topsep=3pt, parsep=0pt]
   \item \textbf{In-Between Checks:} Delivering a check before recapturing forces the enemy king to move, gaining a tempo or saving a piece.
   \item \textbf{In-Between Counter-Attacks:} Attacking a high-value piece turns a defensive bind into a winning tactical strike.
 \end{itemize}
 
-\vspace{0.06cm}
+\vspace{0.25cm}
 \subsection*{1. The In-Between Move Mechanism}
 \addcontentsline{toc}{subsection}{1. The In-Between Move Mechanism}
 
 In Diagram 11-1, Black has captured on c3 with the queen, anticipating an immediate recapture with \textbf{bxc3}. However, White has an intermediate move that changes the evaluation entirely: \textbf{1.Ne7+} (Diagram 11-2).
 
-\vspace{0.05cm}
+\vspace{0.25cm}
 \noindent
 \begin{minipage}[t]{0.48\textwidth}
   \centering
-  \begin{minipage}{0.42\linewidth}
+  \begin{minipage}{\diagramscale}
     \makebox[\linewidth][r]{\(\square\)}\par
-    \vspace{1pt}
+    \vspace{2pt}
     \includegraphics[width=\linewidth]{build/diagrams/11-1.png}
   \end{minipage}\\
-  \vspace{0.8mm}
+  \vspace{1.5mm}
   \textbf{Diagram 11-1: Initial Position}
 \end{minipage}%
 \hfill
 \begin{minipage}[t]{0.48\textwidth}
   \centering
-  \begin{minipage}{0.42\linewidth}
+  \begin{minipage}{\diagramscale}
     \makebox[\linewidth][r]{\(\blacksquare\)}\par
-    \vspace{1pt}
+    \vspace{2pt}
     \includegraphics[width=\linewidth]{build/diagrams/11-2.png}
   \end{minipage}\\
-  \vspace{0.8mm}
+  \vspace{1.5mm}
   \textbf{Diagram 11-2: After 1.Ne7+}
 \end{minipage}
 
-\vspace{0.06cm}
+\vspace{0.35cm}
 After \textbf{1...Kh8 2.bxc3}, White safely recaptures the queen on c3. Because the knight was saved with check first, White emerges a full knight ahead. This sequence illustrates the hallmark of the in-between move: converting an equal trade into decisive material gain.
 
-\vspace{0.05cm}
+\vspace*{\fill}
+\clearpage
+
+% =========================================================================
+% Theory Page 2: Direct Continuation vs. In-Between Move
+% =========================================================================
 \subsection*{2. Direct Continuation vs. In-Between Move}
 \addcontentsline{toc}{subsection}{2. Direct Continuation vs. In-Between Move}
 
-Accurate tactical vision demands resisting automatic recaptures and actively seeking intermediate options.
+Accurate tactical vision demands resisting automatic recaptures and actively seeking intermediate options. When an opponent initiates a capture, natural reflexes often prompt an instantaneous recapture. Strong tactical players overcome this instinct by routinely evaluating whether an intermediate forcing reply can seize the initiative.
 
-\vspace{0.08cm}
+\vspace{0.35cm}
 {\centering
-\renewcommand{\arraystretch}{1.12}
+\renewcommand{\arraystretch}{1.30}
 \small
-\begin{tabularx}{0.96\linewidth}{>{\bfseries\raggedright\arraybackslash}m{2.9cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X}
+\begin{tabularx}{0.96\linewidth}{>{\bfseries\raggedright\arraybackslash}m{3.2cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X}
 \toprule
 \textbf{Tactical Factor} & \textbf{Direct Continuation} & \textbf{In-Between Move} \\
 \midrule
@@ -127,11 +132,18 @@ Material Outcome & Results in an even trade or loss & Wins material or rescues a
 \end{tabularx}\par
 }
 
-\vspace{0.06cm}
+\vspace{0.45cm}
+\noindent\textbf{Calculating In-Between Moves in Practical Play:}
+\begin{itemize}[leftmargin=1.4em, itemsep=4pt, topsep=3pt, parsep=0pt]
+  \item \textbf{Resist Impulse:} Never play the obvious recapture automatically; force yourself to pause and scan for intermediate alternatives.
+  \item \textbf{Check Prioritization:} Always calculate all legal checks first. Because checks demand immediate parries, they frequently turn the tables.
+  \item \textbf{Counter-Threat Identification:} Look for counter-attacks against undefended enemy queens, rooks, or mating focal points.
+\end{itemize}
+
+\vspace{0.30cm}
 To solve in-between move exercises, never make an automatic recapture. Always ask: ``Can an intermediate check, counter-attack, or piece escape be inserted before concluding the sequence?''
 
 \vspace*{\fill}
-
 \clearpage
 
 % =========================================================================
