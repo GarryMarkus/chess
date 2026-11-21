@@ -7,6 +7,8 @@
 \usepackage{booktabs}
 \usepackage{tabularx}
 \usepackage{array}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
 \usepackage{chess_macros}
 
 \raggedright
@@ -165,15 +167,28 @@ The following 20 test exercises train rapid visual identification of unprotected
 \clearpage
 
 % =========================================================================
-% Exercises Page 4 (Exercises 19 to 20)
+% Exercises Page 4 (Exercises 19 to 20 & Quick Reference Box)
 % =========================================================================
-\addcontentsline{toc}{subsection}{Exercises 1-19 to 1-20}
+\addcontentsline{toc}{subsection}{Exercises 1-19 to 1-20 \& Quick Reference}
 
 \vspace*{-0.1cm}
 \noindent
 \exblock{build/diagrams/ex1-19.png}{Ex. 1-19}{9 pts}{\(\blacksquare\)}%
 \hfill
 \exblock{build/diagrams/ex1-20.png}{Ex. 1-20}{3 pts}{\(\square\)}%
+
+\vspace{0.8cm}
+\begin{tcolorbox}[colback=gray!6!white,colframe=black!60!white,title={\bfseries Capturing Free Pieces Tactical Quick Reference},fonttitle=\bfseries]
+\small
+\begin{description}[leftmargin=1.8em,style=nextline]
+  \item[Identify Undefended Pieces:] Systematically check every enemy piece to see if any friendly defender guards it. Pieces with zero protectors are completely \textit{en prise}.
+  \item[Distinguish Defended from Hanging Units:] Do not capture a unit simply because it is attacked; verify whether an opposing piece can recapture on the same square.
+  \item[Calculate Material Values:] Ensure your capturing unit does not trade a higher-value piece for a lower-value target unless the exchange is purely free.
+  \item[Verify Opponent Counter-Attacks:] Before making an obvious capture, check whether the enemy has an in-between check or counter-threat against your own king or queen.
+\end{description}
+\vspace{2pt}
+\textit{Solving Rule:} Always confirm that the target square has zero defenders before committing your piece to the capture.
+\end{tcolorbox}
 
 \vspace*{\fill}
 \clearpage
