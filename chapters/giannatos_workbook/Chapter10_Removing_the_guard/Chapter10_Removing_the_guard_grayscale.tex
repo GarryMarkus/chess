@@ -60,61 +60,66 @@
 \pagenumbering{arabic}
 \setcounter{page}{1}
 % =========================================================================
-% Theory Page 1: Removing the Guard Mechanism & Board Scanning
+% Theory Page 1: Removing the Guard Mechanism
 % =========================================================================
 \section*{Chapter 10: Removing the Guard}
 \addcontentsline{toc}{section}{Removing the Guard}
 
 Sometimes referred to as ``removing the defender'', removing the guard is another essential tactical concept in chess. The concept is straightforward: it involves capturing or deflecting an enemy piece that defends another piece or guards against a decisive threat.
-\begin{itemize}[leftmargin=1.4em, noitemsep, topsep=2pt, parsep=0pt]
+\begin{itemize}[leftmargin=1.4em, noitemsep, topsep=3pt, parsep=0pt]
   \item \textbf{Eliminating piece protection:} Capturing the sole defender of an enemy piece leaves that unit hanging and ripe for capture.
   \item \textbf{Eliminating defensive coverage:} Capturing or deflecting a guard that shields against checkmate or pawn promotion allows immediate victory.
 \end{itemize}
 
-\vspace{0.10cm}
+\vspace{0.25cm}
 \subsection*{1. The Removing the Guard Mechanism}
 \addcontentsline{toc}{subsection}{1. The Removing the Guard Mechanism}
 
 In Diagram 10-1, White would like to capture Black's rook on b4 with the king, but Black's bishop on d6 protects it. However, White's rook on a6 can capture the bishop on d6, eliminating the guard. Although White gives up a rook for a bishop initially, White plays \textbf{1.Rxd6+} (Diagram 10-2).
 
-\vspace{0.08cm}
+\vspace{0.25cm}
 \noindent
 \begin{minipage}[t]{0.48\textwidth}
   \centering
-  \begin{minipage}{0.44\linewidth}
+  \begin{minipage}{\diagramscale}
     \makebox[\linewidth][r]{\(\square\)}\par
-    \vspace{1pt}
+    \vspace{2pt}
     \includegraphics[width=\linewidth]{build/diagrams_grayscale/10-1.png}
   \end{minipage}\\
-  \vspace{1.0mm}
+  \vspace{1.5mm}
   \textbf{Diagram 10-1: Initial Position}
 \end{minipage}%
 \hfill
 \begin{minipage}[t]{0.48\textwidth}
   \centering
-  \begin{minipage}{0.44\linewidth}
+  \begin{minipage}{\diagramscale}
     \makebox[\linewidth][r]{\(\blacksquare\)}\par
-    \vspace{1pt}
+    \vspace{2pt}
     \includegraphics[width=\linewidth]{build/diagrams_grayscale/10-2.png}
   \end{minipage}\\
-  \vspace{1.0mm}
+  \vspace{1.5mm}
   \textbf{Diagram 10-2: After 1.Rxd6+}
 \end{minipage}
 
-\vspace{0.10cm}
+\vspace{0.35cm}
 After \textbf{1...Kxd6 2.Kxb4}, the tactical dust has settled and White is a full rook ahead. This sequence exemplifies the classic removal of the guard: an initial sacrifice or exchange that strips the defender from a higher-value prize.
 
-\vspace{0.08cm}
+\vspace*{\fill}
+\clearpage
+
+% =========================================================================
+% Theory Page 2: Defensive Structure vs. Removal of the Guard
+% =========================================================================
 \subsection*{2. Defensive Structure vs. Removal of the Guard}
 \addcontentsline{toc}{subsection}{2. Defensive Structure vs. Removal of the Guard}
 
-Evaluating enemy pieces requires identifying not only what they attack, but which friendly pieces or key squares they guard.
+Evaluating enemy pieces requires identifying not only what they attack, but which friendly pieces or key squares they guard. When an opponent depends on a single guardian to maintain equilibrium, tactical strikes can shatter the defensive foundation.
 
-\vspace{0.14cm}
+\vspace{0.35cm}
 {\centering
-\renewcommand{\arraystretch}{1.20}
+\renewcommand{\arraystretch}{1.30}
 \small
-\begin{tabularx}{0.96\linewidth}{>{\bfseries\raggedright\arraybackslash}m{2.9cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X}
+\begin{tabularx}{0.96\linewidth}{>{\bfseries\raggedright\arraybackslash}m{3.2cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X}
 \toprule
 \textbf{Tactical Motif} & \textbf{Direct Defense} & \textbf{Removing the Guard} \\
 \midrule
@@ -127,11 +132,18 @@ Tactical Outcome & Position remains stable & Defended piece or square is left co
 \end{tabularx}\par
 }
 
-\vspace{0.08cm}
+\vspace{0.45cm}
+\noindent\textbf{Key Principles for Removing the Defender:}
+\begin{itemize}[leftmargin=1.4em, itemsep=4pt, topsep=3pt, parsep=0pt]
+  \item \textbf{Single Defender Identification:} Continually audit enemy pieces protected by only a single defending unit.
+  \item \textbf{Exploit Forcing Captures:} An initial sacrifice or exchange is often fully justified if the resulting prize has higher strategic or material value.
+  \item \textbf{Deflection \& Decoy:} If the defender cannot be captured safely, search for intermediate moves that distract it from its defensive post.
+\end{itemize}
+
+\vspace{0.30cm}
 To solve removing the guard exercises effectively, locate every enemy piece that has only a single defender. Ask whether that defender can be eliminated with forcing moves---especially checks or captures---leaving the primary target defenseless.
 
 \vspace*{\fill}
-
 \clearpage
 
 % =========================================================================
