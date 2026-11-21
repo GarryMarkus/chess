@@ -29,7 +29,7 @@
   \noindent{\bfseries #1}\quad\textbf{#2}\hfill{\footnotesize\textit{#3}}\par
   \vspace{1.5pt}
   #4\par
-  \vspace{0.12cm}\par
+  \vspace{0.09cm}\par
 }
 
 % Dotted leaders and depth for Table of Contents
@@ -77,23 +77,23 @@ In Diagram 9-1, White's rook on g8 aligns with Black's king on b8 along the eigh
 \noindent
 \begin{minipage}[t]{0.48\textwidth}
   \centering
-  \begin{minipage}{0.47\linewidth}
+  \begin{minipage}{\diagramscale}
     \makebox[\linewidth][r]{\(\square\)}\par
-    \vspace{1pt}
+    \vspace{2pt}
     \includegraphics[width=\linewidth]{build/diagrams/9-1.png}
   \end{minipage}\\
-  \vspace{1.0mm}
+  \vspace{1.5mm}
   \textbf{Diagram 9-1: Initial Position}
 \end{minipage}%
 \hfill
 \begin{minipage}[t]{0.48\textwidth}
   \centering
-  \begin{minipage}{0.47\linewidth}
+  \begin{minipage}{\diagramscale}
     \makebox[\linewidth][r]{\(\blacksquare\)}\par
-    \vspace{1pt}
+    \vspace{2pt}
     \includegraphics[width=\linewidth]{build/diagrams/9-2.png}
   \end{minipage}\\
-  \vspace{1.0mm}
+  \vspace{1.5mm}
   \textbf{Diagram 9-2: After 1.Bg6+}
 \end{minipage}
 
@@ -126,23 +126,23 @@ In Diagram 9-3, White's e1-rook lines up against Black's e8-king. An ordinary di
 \noindent
 \begin{minipage}[t]{0.48\textwidth}
   \centering
-  \begin{minipage}{0.47\linewidth}
+  \begin{minipage}{\diagramscale}
     \makebox[\linewidth][r]{\(\square\)}\par
-    \vspace{1pt}
+    \vspace{2pt}
     \includegraphics[width=\linewidth]{build/diagrams/9-3.png}
   \end{minipage}\\
-  \vspace{1.0mm}
+  \vspace{1.5mm}
   \textbf{Diagram 9-3: Double Check Initial}
 \end{minipage}%
 \hfill
 \begin{minipage}[t]{0.48\textwidth}
   \centering
-  \begin{minipage}{0.47\linewidth}
+  \begin{minipage}{\diagramscale}
     \makebox[\linewidth][r]{\(\blacksquare\)}\par
-    \vspace{1pt}
+    \vspace{2pt}
     \includegraphics[width=\linewidth]{build/diagrams/9-4.png}
   \end{minipage}\\
-  \vspace{1.0mm}
+  \vspace{1.5mm}
   \textbf{Diagram 9-4: After 1.Bg6\# Checkmate}
 \end{minipage}
 
@@ -272,18 +272,40 @@ Primary Objective & Win undefended queen/rook via tempo & Sudden checkmate or fo
 \exblock{build/diagrams/ex9-25.png}{Ex. 9-25}{1 pt}{\(\blacksquare\)}%
 \hfill\null
 
-\vspace{0.25cm}
-\begin{tcolorbox}[colback=gray!6!white,colframe=black!60!white,title={\bfseries Discovered Check \& Double Check Calculation Quick Reference},fonttitle=\bfseries,top=4pt,bottom=4pt,boxsep=2pt]
+\vspace{0.12cm}
+\begin{tcolorbox}[colback=gray!6!white,colframe=black!60!white,title={\bfseries Discovered Check \& Double Check Quick Reference},fonttitle=\bfseries,top=2.5pt,bottom=2.5pt,boxsep=1.5pt]
 \small
-\begin{description}[leftmargin=1.8em,style=nextline]
-  \item[Alignment Identification:] Regularly audit straight lines (files, ranks, and diagonals) where friendly masking pieces stand in front of enemy kings.
-  \item[Forcing Candidate Leaps:] When moving the masking piece, prioritize aggressive landing squares: capturing an active enemy unit, creating an inescapable second threat, or delivering check directly.
-  \item[The Power of Double Check:] Look for moves where the masking piece delivers check on its own while unmasking a line check. Double checks bypass all piece interpositions and force instant king moves.
-  \item[Defensive Counter-Checks:] Beware when checking that the opponent does not have a counter-discovered check or a king move that captures your checking unit.
-\end{description}
-\vspace{2pt}
-\textit{Solving Rule:} Calculate the opponent's forced king replies to the very end to ensure that material captures are clean and decisive.
+\begin{itemize}[leftmargin=1.4em, itemsep=2pt, topsep=1pt, parsep=0pt]
+  \item \textbf{Alignment Identification:} Audit lines where friendly masking pieces stand before enemy kings.
+  \item \textbf{Candidate Leaps:} Prioritize aggressive landing squares that create an inescapable second threat.
+  \item \textbf{Double Check Power:} Both units check simultaneously, bypassing interpositions and forcing king moves.
+  \item \textbf{Counter-Check Caution:} Beware opposing counter-discoveries or captures of the checking piece.
+\end{itemize}
+\vspace{1pt}
+\textit{Solving Rule:} Calculate forced king replies to the end to ensure captures are clean and decisive.
 \end{tcolorbox}
+
+\vspace{0.12cm}
+\noindent{\Large\bfseries Scoring}\hfill{\normalsize\itshape (Maximum score: 25 points)}
+
+\vspace{0.08cm}
+{\centering
+\renewcommand{\arraystretch}{1.08}
+\small
+\begin{tabularx}{0.96\linewidth}{>{\raggedright\arraybackslash}m{4.0cm} >{\centering\arraybackslash}m{3.0cm} >{\raggedright\arraybackslash}X}
+\toprule
+\textbf{Score} & \textbf{Classification} & \textbf{Guidance} \\
+\midrule
+23--25 points & \textbf{Master} & Exceptional tactical mastery of discovered check and double check combinations. \\
+\midrule[0.3pt]
+20--22 points & \textbf{Expert} & Strong calculation; continue verifying opponent defensive tries and king flight squares. \\
+\midrule[0.3pt]
+16--19 points & \textbf{Class A} & Good tactical foundation meeting standard curriculum requirements. \\
+\midrule[0.3pt]
+Under 16 points & \textbf{Pass mark} & Review the chapter theory and repeat the exercises solved incorrectly. \\
+\bottomrule
+\end{tabularx}\par
+}
 
 \vspace*{\fill}
 
@@ -296,7 +318,19 @@ Primary Objective & Win undefended queen/rook via tempo & Sudden checkmate or fo
 \addcontentsline{toc}{section}{Solutions}
 \addcontentsline{toc}{subsection}{Exercises 9-1 to 9-12}
 
-\vspace{0.15cm}
+\renewcommand{\solutioncard}[4]{%
+  \begin{minipage}{\linewidth}
+  \raggedright
+  \noindent{\large\bfseries #1}\quad\textbf{#2}\par
+  \vspace{2pt}
+  \noindent{\small\textit{#3}}\par
+  \vspace{4pt}
+  #4\par
+  \end{minipage}
+  \vspace{0.18cm}\par
+}
+
+\vspace{0.10cm}
 \begin{multicols}{2}
 \raggedright
 \solutioncard{Ex. 9-1}{Book Ex. 239}{Discovered Check \textbullet\ Guided Practice}{%
@@ -317,7 +351,6 @@ Primary Objective & Win undefended queen/rook via tempo & Sudden checkmate or fo
 \solutioncard{Ex. 9-6}{Book Ex. 244}{Discovered Check \textbullet\ Test}{%
 \textbf{1...Re5+ 2.Kf4 Rxc5} \ptbadge{1 point} Black exploits the discovered check from the c8-bishop to win the active rook on c5.
 }
-\columnbreak
 \solutioncard{Ex. 9-7}{Book Ex. 245}{Discovered Check \textbullet\ Test}{%
 \textbf{1.Nf6+ Kc8 2.Nxe8} \ptbadge{1 point} The f3-queen gives discovered check to the king on b7 while the knight rounds up the e8-rook.
 }
@@ -347,7 +380,19 @@ Primary Objective & Win undefended queen/rook via tempo & Sudden checkmate or fo
 \section*{Solutions (continued)}
 \addcontentsline{toc}{subsection}{Exercises 9-13 to 9-25 \& Scoring Rubric}
 
-\vspace{0.15cm}
+\renewcommand{\solutioncard}[4]{%
+  \begin{minipage}{\linewidth}
+  \raggedright
+  \noindent{\large\bfseries #1}\quad\textbf{#2}\par
+  \vspace{1.5pt}
+  \noindent{\small\textit{#3}}\par
+  \vspace{2.5pt}
+  #4\par
+  \end{minipage}
+  \vspace{0.09cm}\par
+}
+
+\vspace{0.08cm}
 \begin{multicols}{2}
 \raggedright
 \solutioncard{Ex. 9-13}{Book Ex. 251}{Discovered Check \textbullet\ Test}{%
@@ -372,7 +417,6 @@ Primary Objective & Win undefended queen/rook via tempo & Sudden checkmate or fo
 \solutioncard{Ex. 9-19}{Book Ex. 257}{Discovered Check \textbullet\ Test}{%
 \textbf{1.Nxf7+ Kc7 2.Nxh8} \ptbadge{1 point} The d1-queen unmasks check along the d-file while the knight captures the corner rook on h8.
 }
-\columnbreak
 \solutioncard{Ex. 9-20}{Book Ex. 258}{Discovered Check \textbullet\ Test}{%
 \textbf{1...Nc3+ 2.Be2 Nxd1} \ptbadge{1 point} The e7-queen gives discovered check down the e-file while the knight wins the d1-queen.
 \sideline{\textbf{2.Qe2 Nxe2} drops the queen directly.}
@@ -393,28 +437,4 @@ Primary Objective & Win undefended queen/rook via tempo & Sudden checkmate or fo
 \textbf{1...Bh4\#} \ptbadge{1 point} Double check from the bishop on h4 and the e8-rook delivers checkmate while the d8-rook seals the d-file.
 }
 \end{multicols}
-
-\vspace{0.15cm}
-\noindent{\Large\bfseries Scoring}\hfill{\normalsize\itshape (Maximum score: 25 points)}
-
-\vspace{0.10cm}
-{\centering
-\renewcommand{\arraystretch}{1.20}
-\begin{tabularx}{0.96\linewidth}{>{\raggedright\arraybackslash}m{4.2cm} >{\centering\arraybackslash}m{3.2cm} >{\raggedright\arraybackslash}X}
-\toprule
-\textbf{Score} & \textbf{Classification} & \textbf{Guidance} \\
-\midrule
-23--25 points & \textbf{Master} & Exceptional tactical mastery of discovered check and double check combinations. \\
-\midrule[0.3pt]
-20--22 points & \textbf{Expert} & Strong calculation; continue verifying opponent defensive tries and king flight squares. \\
-\midrule[0.3pt]
-16--19 points & \textbf{Class A} & Good tactical foundation meeting standard curriculum requirements. \\
-\midrule[0.3pt]
-Under 16 points & \textbf{Pass mark} & Review the chapter theory and repeat the exercises solved incorrectly. \\
-\bottomrule
-\end{tabularx}\par
-}
-
-\vspace*{\fill}
-
 \end{document}
