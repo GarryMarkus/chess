@@ -174,3 +174,52 @@ class GameCollectionBuilder(BaseBuilder):
             part_idx += 1
 
         return parts
+
+    def sync_pgn_artifacts(self, games: List[chess.pgn.Game], partitioned: Dict[str, List[chess.pgn.Game]]) -> List[str]:
+        """
+        Consolidate & sync GameCollection PGN artifacts:
+        1. Writes modular single-game PGN to My Courses PGN Database/<course_id>/modules/
+        2. Automatically updates master consolidated PGN in My Courses PGN Database/<course_id>/Logical_Chess_Move_by_Move.pgn
+        Does not pollute the course root directory with loose 1-game files.
+        """
+        written_files = []
+        os.makedirs(self.db_modules_dir, exist_ok=True)
+
+        # 1. Write modular PGN
+        mod_filename = f"{self.chapter_dir_name}.pgn"
+        mod_path = os.path.join(self.db_modules_dir, mod_filename)
+        consolidated_game = self.consolidate_games(games, respect_sections=True, label=mod_filename)
+        try:
+            self.export_games(consolidated_game, mod_path)
+        except PermissionError:
+            print(f"[INFO] {mod_filename} is currently open in an external viewer. Existing file retained.")
+        written_files.append(mod_path)
+
+        # 2. Re-compile master consolidated database across all completed games in modules/
+        master_db_path = os.path.join(self.db_course_dir, "Logical_Chess_Move_by_Move.pgn")
+        all_module_files = sorted(
+            [f for f in os.listdir(self.db_modules_dir) if f.endswith(".pgn")]
+        )
+        all_games = []
+        for mf in all_module_files:
+            mp = os.path.join(self.db_modules_dir, mf)
+            with open(mp, "r", encoding="utf-8", errors="replace") as f:
+                while True:
+                    g = chess.pgn.read_game(f)
+                    if g is None:
+                        break
+                    all_games.append(g)
+
+        try:
+            with open(master_db_path, "w", encoding="utf-8") as out:
+                for g in all_games:
+                    exporter = chess.pgn.FileExporter(out)
+                    g.accept(exporter)
+                    out.write("\n\n")
+            written_files.append(master_db_path)
+            print(f"[MASTER DATABASE SYNC] Updated {os.path.basename(master_db_path)} with {len(all_games)} games.")
+        except PermissionError:
+            print(f"[INFO] {os.path.basename(master_db_path)} is currently open in an external viewer. Existing master file retained.")
+
+        return written_files
+

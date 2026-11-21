@@ -209,7 +209,11 @@ class BaseBuilder:
         """Load all chess.pgn.Game objects from a PGN file."""
         target = pgn_path or self.db_chapter_pgn
         if not os.path.exists(target):
-            raise FileNotFoundError(f"Cannot find source PGN at {target}")
+            mod_fallback = os.path.join(self.db_modules_dir, f"{self.chapter_dir_name}.pgn")
+            if os.path.exists(mod_fallback):
+                target = mod_fallback
+            else:
+                raise FileNotFoundError(f"Cannot find source PGN at {target}")
 
         games: List[chess.pgn.Game] = []
         with open(target, "r", encoding="utf-8", errors="replace") as f:

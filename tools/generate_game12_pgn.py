@@ -12,7 +12,6 @@ import chess
 import chess.pgn
 
 REPO_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
-OUTPUT_PGN = os.path.join(REPO_ROOT, "My Courses PGN Database", "chernev_logical_chess", "Part01_Game12_Pitschak_vs_Flohr.pgn")
 MODULES_PGN = os.path.join(REPO_ROOT, "My Courses PGN Database", "chernev_logical_chess", "modules", "Part01_Game12_Pitschak_vs_Flohr.pgn")
 
 
@@ -825,16 +824,9 @@ def build_game_12():
 
 
 def main():
-    os.makedirs(os.path.dirname(OUTPUT_PGN), exist_ok=True)
     os.makedirs(os.path.dirname(MODULES_PGN), exist_ok=True)
 
     game = build_game_12()
-
-    # Write to primary output
-    with open(OUTPUT_PGN, "w", encoding="utf-8") as f:
-        exporter = chess.pgn.FileExporter(f)
-        game.accept(exporter)
-    print(f"Written PGN to {OUTPUT_PGN}")
 
     # Write to modules output
     with open(MODULES_PGN, "w", encoding="utf-8") as f:
