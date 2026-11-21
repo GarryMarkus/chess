@@ -23,6 +23,14 @@ My Courses PGN Database/
 │   ├── modules/                     # Modular PGNs (Theory, Book Exercises, Lichess)
 │   └── README.md                    # Detailed Course Curriculum Guide
 │
+├── chernev_logical_chess/           # Logical Chess: Move By Move (Games 01-12 Complete)
+│   ├── Logical_Chess_Move_by_Move.pgn # Unified Master Database (All 12 Games Sequentially)
+│   └── modules/                     # Modular Single-Game PGNs (Part01_Game01..Part01_Game12)
+│
+├── giannatos_workbook/              # Everyone's First Chess Workbook (Ch 01-11 Complete)
+│   ├── Chapter01_Capturing_free_pieces.pgn ... Chapter11_In_between_move.pgn
+│   └── modules/                     # Modular Exercise Sets
+│
 ├── yusupov_boost_1/                 # Boost Your Chess 1: The Fundamentals (Ch 01-02 Complete)
 │   ├── Chapter01_The_windmill.pgn, Chapter02_Pawn_weaknesses.pgn
 │   ├── modules/                     # Modular PGNs (Theory, Book Exercises, Lichess)
@@ -46,6 +54,8 @@ My Courses PGN Database/
 | Course Identifier | Title | Type | Chapters | Total Games | Status |
 | :--- | :--- | :---: | :---: | :---: | :---: |
 | [`yusupov_fundamentals_1`](yusupov_fundamentals_1/) | Chess Fundamentals: The Training Course | Tactics / Strategy | 24 | **1,079** | **Active & Complete** |
+| [`chernev_logical_chess`](chernev_logical_chess/) | Logical Chess: Move By Move | Game Collection | 12 | **12** | **In Progress (Games 01-12 Done)** |
+| [`giannatos_workbook`](giannatos_workbook/) | Everyone's First Chess Workbook | Tactics / Workbook | 11 | **132** | **In Progress (Ch 01-11 Done)** |
 | [`yusupov_boost_1`](yusupov_boost_1/) | Boost Your Chess 1: The Fundamentals | Tactics / Strategy | 2 | **82** | **In Progress (Ch 1-2 Done)** |
 | [`lakdawala_1_d6`](lakdawala_1_d6/) | 1 d6 Universal Opening Repertoire for Black | Black Opening Repertoire | 4 | **158** | **In Progress (Ch 0-3 Done)** |
 | [`lakdawala_london_system`](lakdawala_london_system/) | London System Opening Repertoire for White | White Opening Repertoire | 4 | **147** | **In Progress (Ch 0-3 Done)** |
@@ -67,4 +77,5 @@ My Courses PGN Database/
 ---
 
 ### Change Log
+- 2026-11-21: Configured Two-Tier PGN Database Architecture for chernev_logical_chess with unified master database Logical_Chess_Move_by_Move.pgn
 - 2026-10-20: PGN standards added

@@ -194,11 +194,17 @@ project/
 │   └── USAGE.md                          # Interactive prompt templates & checklists
 ├── My Courses PGN Database/              # Master interactive PGN databases (PGNs ONLY)
 │   ├── yusupov_fundamentals_1/           # Yusupov Master & Modular PGNs
+│   │   ├── Complete_Course_All_Chapters.pgn # Master consolidated database
 │   │   ├── Chapter01_Mating_motifs.pgn   # Master chapter PGN (Theory + Exercises)
 │   │   ├── modules/
 │   │   │   ├── Chapter01_Theory.pgn
 │   │   │   └── Chapter01_Book_Exercises.pgn
 │   │   └── README.md                     # Course PGN database overview
+│   ├── chernev_logical_chess/            # Master Game Collection Two-Tier Database
+│   │   ├── Logical_Chess_Move_by_Move.pgn# Unified Master Database (All 12 Games Sequentially)
+│   │   └── modules/                      # Modular Single-Game PGNs
+│   │       ├── Part01_Game01_von_Scheve_vs_Teichmann.pgn
+│   │       └── ...
 │   ├── lakdawala_london_system/          # London System Master & Modular PGNs
 │   └── lakdawala_1_d6/                   # 1 d6 Master & Modular PGNs
 ├── resources/
@@ -227,6 +233,7 @@ project/
 ---
 
 ### Change Log
+- 2026-11-21: Documented Two-Tier PGN Database Architecture for Game Collections (`Logical_Chess_Move_by_Move.pgn` in root, modular PGNs in `modules/`)
 - 2026-11-10: Simplified hierarchical sortable naming for `chernev_logical_chess` to `PartXX_00_Intro_<Topic>` and `PartXX_GameYY_<Matchup>` (removing redundant `Chapter` tokens)
 - 2026-11-10: Added `templates/section_intro_booklet.tex` and codified hierarchical sortable naming for multi-part books (`chernev_logical_chess`)
 - 2026-11-07: Enforced strict architectural separation: chapters/ contains zero PGNs; My Courses PGN Database/ contains exclusively PGNs

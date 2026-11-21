@@ -70,6 +70,15 @@ Creating or updating a module follows this strict six-phase workflow (Steps A th
      * For Fundamentals / Workbook courses (`booklet.tex`, `puzzle_set.tex`): `{\Huge \textbf{Chapter XX: Title}\par}\vspace{1.5cm}{\Large Garry Markus\par}`.
      * For Conceptual Section Overviews (`templates/section_intro_booklet.tex`, e.g., `Part01_00_Intro_The_Kingside_Attack`): include strictly `Part XX --- Intro`, conceptual section title, brief scope subtitle, and `{\Large Garry Markus\par}` with zero source book or author references.
      * For Game Collection courses (`chernev_logical_chess` via `templates/game_booklet.tex`): include strictly the sortable Part/Game label (`Part XX --- Game YY`), player matchup (`White vs. Black`), section theme + opening/event metadata (`Section Theme \textbullet\ Opening (ECO) --- City Year`), and `{\Large Garry Markus\par}`. Zero mentions of the source book title (*Logical Chess: Move By Move*) or source author (*Irving Chernev*) anywhere on the cover page, overview, footers, or PGN tags across all modules.
+   - **Game Collection 6-Page Budgeting Standard (`chernev_logical_chess`)**:
+     * Strict 6-page mathematical budget for annotated game modules:
+       - **Page 1 (Title Page)**: Clean minimalist cover via `templates/game_booklet.tex` (`Part XX --- Game YY`, Matchup, Theme \textbullet\ Opening (ECO) --- City Year, `Garry Markus`).
+       - **Page 2 (Roman ii)**: `\tableofcontents`, 0.7cm space, and `\section*{Game Overview \& Pedagogical Themes}` featuring a rich introductory paragraph and 5 pedagogical theme bullets.
+       - **Page 3 (Arabic 1)**: `\section*{1. Opening & Early Center Contestation}` (Moves 1--7, 2 diagrams: `d001` and `d002`).
+       - **Page 4 (Arabic 2)**: `\section*{2. Middle Game Tension & Tactical Prowl}` (Moves 7\dots--12\dots, 2 diagrams: `d003` and `d004`).
+       - **Page 5 (Arabic 3)**: `\section*{3. Tactical Breakthrough & Mating Attack}` (Moves 13--19\dots/end, 2 diagrams: `d005`/`d006` and `d007`).
+       - **Page 6 (Arabic 4)**: `\section*{4. Analytical Synopsis \& Review Questions}` (Model Game Scorecard `tcolorbox`, Complete Game Score `tcolorbox`, 4 Key Conceptual Questions `enumerate`, Master Class Takeaways `tcolorbox`, and End banner).
+     * **Individual Move Token Wrapping Rule**: Multi-move strings must **NEVER** be wrapped inside a single `\mbox{...}` (e.g. `\mbox{11.~Nxd4 Nxd4 12.~exd4}` is forbidden as it prevents line breaking in two-column mode, triggering massive 100pt+ overfull `\hbox` warnings). Wrap individual move tokens only (`\mbox{11.~Nxd4} \mbox{Nxd4} \mbox{12.~exd4}`) so that lines wrap naturally between tokens.
    - **Prohibition of Horizontal Dividers**: Horizontal rules (\rule, \hrule) between content blocks or exercises are strictly prohibited. Visual separation must be achieved entirely through elastic whitespace (\vspace{0.45cm plus 0.1cm minus 0.05cm}\par).
    - **Sideline Indentation**: All side lines, variations, and alternative lines must be set off with hanging indentation using \sideline{...} (\leftskip=1.2em\hangindent=1.0em\hangafter=1\small [\,...\,]) to guarantee immediate visual clarity and prevent run-in clutter with the main line.
    - **Content Heading Deduplication**: Consecutive diagrams or exercises sharing the identical instructional topic/theme under the same section must omit repeated duplicate headings. Generic category titles matching the section name must never be displayed as redundant diagram headers.
@@ -335,6 +344,11 @@ Anything that truly cannot be automated goes here:
         4. `Part02_Game17_Pillsbury_vs_Mason` (`"Part 02 - Game 17 - Pillsbury vs. Mason (Hastings 1895)"`)
         5. `Part03_00_Intro_The_Chess_Master_Explains_His_Ideas` (`"Part 03 - 00 Intro: The Chess Master Explains His Ideas"`)
         6. `Part03_Game24_Capablanca_vs_Mattison` (`"Part 03 - Game 24 - Capablanca vs. Mattison (Karlsbad 1929)"`)
+  - **Two-Tier PGN Database Architecture for Game Collections (`chernev_logical_chess`)**:
+    * **Master Consolidated Database**: The course root `My Courses PGN Database/<course_id>/` contains a single unified database: `Logical_Chess_Move_by_Move.pgn`. This master file contains all completed annotated master games in sequential order (`[Round "1"]` to `[Round "N"]`), delivering an immediate, pristine multi-game database table when opened in chess GUIs (ChessBase, Fritz, SCID, HIARCS).
+    * **Modular Component Sub-PGNs**: Stored strictly in `My Courses PGN Database/<course_id>/modules/PartXX_GameYY_<Matchup>.pgn` for isolated per-game building, unit testing, and individual Lichess Study uploads.
+    * **Zero Loose Root Files**: Individual 1-game PGN files and transient `.ini` cache files are strictly purged from the course root directory.
+    * **Automated Master Synchronization**: On every build (`python tools/build_chapter.py`), `GameCollectionBuilder.sync_pgn_artifacts()` writes the module PGN to `modules/` and automatically re-compiles the master consolidated database in the root, followed by full AST validation across both tiers.
   - Generated PGNs are organized in `My Courses PGN Database/<course_id>/` (symlinked as `PGN Database/<course_id>/`) and `modules/`. Conceptual section-overview modules without full games (such as prose + static position diagram) declare `"meta": {"module_type": "section_intro"}` in `diagrams.json` and omit empty PGN exports cleanly.
   - Source PGNs reside in `resources/pgn/<course_id>/`.
 - **Opening Repertoire Books (e.g. London System, 1...d6 Move by Move)**:
@@ -366,6 +380,7 @@ The session ends by stating:
 ---
 
 ### Change Log
+- 2026-11-21: Codified Two-Tier PGN Database Architecture for Game Collections (`Logical_Chess_Move_by_Move.pgn` master database in root, modular PGNs in `modules/`, zero loose root files) and 6-page booklet layout standards with single-move `\mbox` wrapping
 - 2026-11-13: Codified Single-Tree Intra-Module Consolidation in Standard G, added AST deduplication guards in `tools/pgn_utils.py` and builders, and added `tools/audit_pgn_duplicates.py`
 - 2026-11-10: Simplified hierarchical sortable naming for `chernev_logical_chess` to `PartXX_00_Intro_<Topic>` and `PartXX_GameYY_<Matchup>`, eliminating redundant `Chapter` tokens
 - 2026-11-10: Codified hierarchical sortable module naming standard (section intro essays sorting before numbered games, `templates/section_intro_booklet.tex`, and `--part` CLI flag)

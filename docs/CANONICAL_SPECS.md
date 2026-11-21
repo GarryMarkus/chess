@@ -128,3 +128,24 @@ Every master PGN file (`My Courses PGN Database/<course>/<chapter>.pgn`) must ad
 5. **Objective Persona**:
    - Zero external book names, series names, author references, page numbers, or diagram numbers.
    - Player author names replaced by `"White"` or `"Black"`.
+
+---
+
+## 5. Game Collection Archetype Specifications (`chernev_logical_chess`)
+
+- **6-Page Strict Mathematical Layout Budget**:
+  - **Page 1 (Title Page)**: Minimalist cover via `templates/game_booklet.tex` (`Part XX --- Game YY`, Matchup, Theme \textbullet\ Opening (ECO) --- City Year, `Garry Markus`). Zero external book titles (`Logical Chess`) or source author names (`Irving Chernev`).
+  - **Page 2 (Roman ii)**: `\tableofcontents`, 0.7cm space, and `\section*{Game Overview \& Pedagogical Themes}` featuring a rich introductory paragraph and 5 pedagogical theme bullets.
+  - **Page 3 (Arabic 1)**: `\section*{1. Opening & Early Center Contestation}` (Moves 1--7, 2 diagrams: `d001` and `d002`).
+  - **Page 4 (Arabic 2)**: `\section*{2. Middle Game Tension & Tactical Prowl}` (Moves 7\dots--12\dots, 2 diagrams: `d003` and `d004`).
+  - **Page 5 (Arabic 3)**: `\section*{3. Tactical Breakthrough & Mating Attack}` (Moves 13--19\dots/end, 2 diagrams: `d005`/`d006` and `d007`).
+  - **Page 6 (Arabic 4)**: `\section*{4. Analytical Synopsis \& Review Questions}` (Model Game Scorecard `tcolorbox`, Complete Game Score `tcolorbox`, 4 Key Conceptual Questions `enumerate`, Master Class Takeaways `tcolorbox`, and End banner).
+- **Move Token Wrapping Rule (Zero Overfull Hbox)**:
+  - In two-column mode, multi-move sequences must **NEVER** be enclosed in a single `\mbox{...}` (e.g. `\mbox{11.~Nxd4 Nxd4 12.~exd4}` is forbidden as it prevents line breaking across narrow columns).
+  - Each move token must be wrapped individually (e.g. `\mbox{11.~Nxd4} \mbox{Nxd4} \mbox{12.~exd4}`) to allow natural hyphenation and line breaking across columns.
+- **Two-Tier PGN Database Architecture**:
+  - `My Courses PGN Database/chernev_logical_chess/Logical_Chess_Move_by_Move.pgn`: The single master database sitting in the course root directory containing all completed annotated master games in sequential order (`[Round "1"]` to `[Round "N"]`). Opening this file in ChessBase, Fritz, or SCID opens a single tournament-grade database table.
+  - `My Courses PGN Database/chernev_logical_chess/modules/PartXX_GameYY_<Matchup>.pgn`: Individual component sub-PGNs for isolated per-game building, unit testing, and Lichess Study uploads.
+  - Zero loose 1-game PGNs or `.ini` cache files permitted in the course root folder.
+  - Automated Master Synchronization: `GameCollectionBuilder.sync_pgn_artifacts()` automatically writes the module file and re-compiles the master database upon every build, verified by `docs/validate_pgn.py`.
+
