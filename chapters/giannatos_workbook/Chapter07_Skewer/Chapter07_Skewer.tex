@@ -60,61 +60,66 @@
 \pagenumbering{arabic}
 \setcounter{page}{1}
 % =========================================================================
-% Theory Page 1: Skewer Mechanism & Pin vs. Skewer
+% Theory Page 1: Skewer Mechanism
 % =========================================================================
 \section*{Chapter 07: Skewer}
 \addcontentsline{toc}{section}{Skewer}
 
 A skewer occurs when a linear-moving piece (queen, rook, or bishop) attacks a valuable enemy piece, and moving that front piece out of danger exposes a less valuable piece behind it along the same rank, file, or diagonal. Skewers arise in two principal forms:
-\begin{itemize}[leftmargin=1.4em, noitemsep, topsep=2pt, parsep=0pt]
+\begin{itemize}[leftmargin=1.4em, noitemsep, topsep=3pt, parsep=0pt]
   \item \textbf{Check skewer:} the enemy king stands in front of a queen, rook, or minor piece and is legally compelled to evade check, leaving the trailing target undefended.
   \item \textbf{Piece skewer:} a queen or high-valued piece stands in front of a lesser target and must retreat to avoid a worse material loss.
 \end{itemize}
 
-\vspace{0.10cm}
+\vspace{0.25cm}
 \subsection*{1. The Skewer Mechanism}
 \addcontentsline{toc}{subsection}{1. The Skewer Mechanism}
 
 Notice in Diagram 7-1 that Black's king and rook stand aligned along the eighth rank. White plays \textbf{1.Rh8+} (Diagram 7-2), attacking the king directly.
 
-\vspace{0.08cm}
+\vspace{0.25cm}
 \noindent
 \begin{minipage}[t]{0.48\textwidth}
   \centering
-  \begin{minipage}{0.47\linewidth}
+  \begin{minipage}{\diagramscale}
     \makebox[\linewidth][r]{\(\square\)}\par
-    \vspace{1pt}
+    \vspace{2pt}
     \includegraphics[width=\linewidth]{build/diagrams/7-1.png}
   \end{minipage}\\
-  \vspace{1.0mm}
+  \vspace{1.5mm}
   \textbf{Diagram 7-1: Initial Position}
 \end{minipage}%
 \hfill
 \begin{minipage}[t]{0.48\textwidth}
   \centering
-  \begin{minipage}{0.47\linewidth}
+  \begin{minipage}{\diagramscale}
     \makebox[\linewidth][r]{\(\blacksquare\)}\par
-    \vspace{1pt}
+    \vspace{2pt}
     \includegraphics[width=\linewidth]{build/diagrams/7-2.png}
   \end{minipage}\\
-  \vspace{1.0mm}
+  \vspace{1.5mm}
   \textbf{Diagram 7-2: After 1.Rh8+}
 \end{minipage}
 
-\vspace{0.10cm}
-Because the king—the highest-valued unit on the board—is attacked first, Black must dodge check with a move such as \textbf{1...Kc7}, allowing White to capture \textbf{2.Rxa8} cleanly and convert the extra rook into a straightforward victory.
+\vspace{0.35cm}
+Because the king---the highest-valued unit on the board---is attacked first, Black must dodge check with a move such as \textbf{1...Kc7}, allowing White to capture \textbf{2.Rxa8} cleanly and convert the extra rook into a straightforward victory.
 
-\vspace{0.18cm}
+\vspace*{\fill}
+\clearpage
+
+% =========================================================================
+% Theory Page 2: Skewer vs. Pin & Board Scanning
+% =========================================================================
 \subsection*{2. Skewer vs. Pin \& Board Scanning}
 \addcontentsline{toc}{subsection}{2. Skewer vs. Pin \& Board Scanning}
 
 Sometimes a skewer is called a \emph{reverse pin}: whereas a pin attacks a lesser-valued piece shielding a higher-valued piece behind it, a skewer attacks the higher-valued target first so that it must step aside and abandon the unit behind.
 
-\vspace{0.14cm}
+\vspace{0.50cm}
 {\centering
 \renewcommand{\arraystretch}{1.35}
 \small
-\begin{tabularx}{0.96\linewidth}{>{\bfseries\raggedright\arraybackslash}m{2.9cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X}
+\begin{tabularx}{0.96\linewidth}{>{\bfseries\raggedright\arraybackslash}m{3.2cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X}
 \toprule
 \textbf{Tactical Motif} & \textbf{Pin} & \textbf{Skewer} \\
 \midrule
@@ -127,8 +132,16 @@ Defender's Choice & Immobilized or loses material behind & Forced to move or sac
 \end{tabularx}\par
 }
 
-\vspace{0.20cm}
-To spot skewers reliably, always check whether the enemy king, queen, or major pieces sit on the same rank, file, or diagonal as another enemy unit—especially after an exchange or pawn break opens a line. Before committing to an obvious check, confirm that the skewed square is protected against counter-capture and that no enemy piece can interpose safely.
+\vspace{0.55cm}
+\noindent\textbf{Key Principles for Calculating Skewers:}
+\begin{itemize}[leftmargin=1.4em, itemsep=5pt, topsep=4pt, parsep=0pt]
+  \item \textbf{Target Alignment Audit:} Continually scan ranks, files, and diagonals for enemy pieces sharing a line, especially king and queen alignments.
+  \item \textbf{Target Value Hierarchy:} A skewer requires the front piece to be more valuable than the rear piece (or the king), compelling the front unit to move.
+  \item \textbf{Interposition Verification:} Before launching a skewer, ensure the line cannot be blocked safely by an opposing piece or pawn.
+\end{itemize}
+
+\vspace{0.40cm}
+To spot skewers reliably, always check whether the enemy king, queen, or major pieces sit on the same rank, file, or diagonal as another enemy unit---especially after an exchange or pawn break opens a line. Before committing to an obvious check, confirm that the skewed square is protected against counter-capture and that no enemy piece can interpose safely.
 
 \vspace*{\fill}
 \clearpage
