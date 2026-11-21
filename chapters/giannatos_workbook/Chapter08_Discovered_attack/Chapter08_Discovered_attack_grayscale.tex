@@ -60,61 +60,66 @@
 \pagenumbering{arabic}
 \setcounter{page}{1}
 % =========================================================================
-% Theory Page 1: Discovered Attack Mechanism & Board Scanning
+% Theory Page 1: Discovered Attack Mechanism
 % =========================================================================
 \section*{Chapter 08: Discovered Attack}
 \addcontentsline{toc}{section}{Discovered Attack}
 
 A discovery, or discovered attack, occurs when one piece moves out of the way, revealing an attack from a different friendly piece behind it along an open rank, file, or diagonal. Discovered attacks arise in two principal forms:
-\begin{itemize}[leftmargin=1.4em, noitemsep, topsep=2pt, parsep=0pt]
+\begin{itemize}[leftmargin=1.4em, noitemsep, topsep=3pt, parsep=0pt]
   \item \textbf{Discovered check:} the moving piece unmasks check against the enemy king, leaving the defender no time to meet the secondary threat.
   \item \textbf{Discovered piece attack:} the unmasked unit attacks an enemy queen or valuable piece while the moving piece creates an independent second threat.
 \end{itemize}
 
-\vspace{0.10cm}
+\vspace{0.25cm}
 \subsection*{1. The Discovered Attack Mechanism}
 \addcontentsline{toc}{subsection}{1. The Discovered Attack Mechanism}
 
 In Diagram 8-1, White's rook on e1 is aligned with Black's bishop on e7; only White's bishop on e4 separates them. Moving the e4-bishop reveals the rook's attack on e7, but White plays \textbf{1.Bf3} (Diagram 8-2).
 
-\vspace{0.08cm}
+\vspace{0.25cm}
 \noindent
 \begin{minipage}[t]{0.48\textwidth}
   \centering
-  \begin{minipage}{0.47\linewidth}
+  \begin{minipage}{\diagramscale}
     \makebox[\linewidth][r]{\(\square\)}\par
-    \vspace{1pt}
+    \vspace{2pt}
     \includegraphics[width=\linewidth]{build/diagrams_grayscale/8-1.png}
   \end{minipage}\\
-  \vspace{1.0mm}
+  \vspace{1.5mm}
   \textbf{Diagram 8-1: Initial Position}
 \end{minipage}%
 \hfill
 \begin{minipage}[t]{0.48\textwidth}
   \centering
-  \begin{minipage}{0.47\linewidth}
+  \begin{minipage}{\diagramscale}
     \makebox[\linewidth][r]{\(\blacksquare\)}\par
-    \vspace{1pt}
+    \vspace{2pt}
     \includegraphics[width=\linewidth]{build/diagrams_grayscale/8-2.png}
   \end{minipage}\\
-  \vspace{1.0mm}
+  \vspace{1.5mm}
   \textbf{Diagram 8-2: After 1.Bf3}
 \end{minipage}
 
-\vspace{0.10cm}
+\vspace{0.35cm}
 White attacks the h5-rook directly while unmasking the e1-rook against the e7-bishop. Black cannot save both units at once; saving the rook with \textbf{1...Ra5} permits \textbf{2.Rxe7}, winning a piece and the game.
 
-\vspace{0.18cm}
+\vspace*{\fill}
+\clearpage
+
+% =========================================================================
+% Theory Page 2: Direct Attack vs. Discovered Attack & Scanning
+% =========================================================================
 \subsection*{2. Direct Attack vs. Discovered Attack \& Scanning}
 \addcontentsline{toc}{subsection}{2. Direct Attack vs. Discovered Attack \& Scanning}
 
-Unlike a direct attack where the moved piece creates the only threat, a discovery creates two divergent threats across separate lines, forcing the defender to concede material.
+Unlike a direct attack where the moved piece creates the only threat, a discovery creates two divergent threats across separate lines, forcing the defender to concede material. Because the defender can rarely parry two distinct threats simultaneously, discovered attacks frequently decide the game on the spot.
 
-\vspace{0.14cm}
+\vspace{0.35cm}
 {\centering
-\renewcommand{\arraystretch}{1.35}
+\renewcommand{\arraystretch}{1.30}
 \small
-\begin{tabularx}{0.96\linewidth}{>{\bfseries\raggedright\arraybackslash}m{2.9cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X}
+\begin{tabularx}{0.96\linewidth}{>{\bfseries\raggedright\arraybackslash}m{3.2cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X}
 \toprule
 \textbf{Tactical Motif} & \textbf{Direct Attack} & \textbf{Discovered Attack} \\
 \midrule
@@ -127,11 +132,18 @@ Defender's Choice & Defend one attacked unit & Forced to address dual threats ac
 \end{tabularx}\par
 }
 
-\vspace{0.20cm}
-To spot discoveries, scan for enemy pieces aligned along the same files, ranks, or diagonals where only one friendly piece intervenes. Look first for forcing candidate moves with the masking piece—checks, captures, and attacks on high-value targets.
+\vspace{0.45cm}
+\noindent\textbf{Key Principles for Calculating Discovered Attacks:}
+\begin{itemize}[leftmargin=1.4em, itemsep=4pt, topsep=3pt, parsep=0pt]
+  \item \textbf{Masking Geometry:} Continually audit files, ranks, and diagonals where a friendly piece blocks an unmasked queen, rook, or bishop.
+  \item \textbf{Dual Threat Creation:} The masking piece should seek aggressive landing squares that create an inescapable second threat.
+  \item \textbf{Verify Opponent Counter-Strikes:} Confirm that the moving piece does not allow an immediate counter-check or intermediate threat.
+\end{itemize}
+
+\vspace{0.30cm}
+To spot discoveries, scan for enemy pieces aligned along the same files, ranks, or diagonals where only one friendly piece intervenes. Look first for forcing candidate moves with the masking piece---checks, captures, and attacks on high-value targets.
 
 \vspace*{\fill}
-
 \clearpage
 
 % =========================================================================
