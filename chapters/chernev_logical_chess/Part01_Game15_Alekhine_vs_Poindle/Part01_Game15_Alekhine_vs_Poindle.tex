@@ -1,0 +1,310 @@
+\documentclass[11pt,twoside]{article}
+\usepackage[a4paper, margin=1.8cm]{geometry}
+\usepackage{fontspec}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+\usepackage{tocloft}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{tcolorbox}
+\usepackage{chess_macros}
+
+\raggedright
+\pagestyle{plain}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\renewcommand{\diagramscale}{0.82\linewidth}
+\setlength{\columnsep}{0.9cm}
+
+% Dotted leaders and depth for Table of Contents
+\setcounter{tocdepth}{2}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftsubsecleader}{\cftdotfill{\cftdotsep}}
+\setlength{\cftbeforesecskip}{8pt plus 2pt minus 1pt}
+\setlength{\cftbeforesubsecskip}{4pt plus 1pt minus 1pt}
+
+\begin{document}
+
+% Clean cover page standard (hierarchical sortable labeling):
+% MODULE_TITLE = "Part 01 --- Game 15"
+% GAME_MATCHUP  = "Alekhine vs. Poindle"
+% GAME_METADATA = "The Kingside Attack \textbullet\ Ruy Lopez (C65) --- Vienna 1936"
+% Author credit strictly "Garry Markus" with zero external book title or source author.
+\begin{titlepage}
+    \centering
+    \vspace*{7.2cm}
+    {\huge \textbf{Part 01 --- Game 15}\par}
+    \vspace{0.7cm}
+    {\LARGE \textbf{Alekhine vs.\ Poindle}\par}
+    \vspace{0.4cm}
+    {\large The Kingside Attack \textbullet\ Ruy Lopez (C65) --- Vienna 1936\par}
+    \vspace{1.5cm}
+    {\Large Garry Markus\par}
+    \vfill
+\end{titlepage}
+
+\clearpage
+\pagenumbering{roman}
+\tableofcontents
+
+\vspace{0.7cm}
+\section*{Game Overview \& Pedagogical Themes}
+\addcontentsline{toc}{section}{Game Overview \& Pedagogical Themes}
+
+This electrifying 30-move Ruy Lopez miniature from a simultaneous exhibition demonstrates why opening time loss must be punished immediately through concrete tactical pressure rather than routine development. When Black moves the same knight five times during the first seven moves to exchange off White's Spanish bishop, White obtains an open e-file directly facing Black's uncastled king.
+
+Recognizing that Black needs only a couple of quiet moves to untangle, White ignores textbook development dogma and launches an immediate queen-and-knight assault (\mbox{9.~Ng5!}, \mbox{10.~Qh5!}, and \mbox{11.~Qh6!}). Black is driven into fatal dark-square concessions, forced to forfeit castling rights after \mbox{14.~Nf6+} \mbox{Kf7}, and crushed by the incisive exchange combination \mbox{18.~Rxe7!} \mbox{Qxe7} \mbox{19.~Nh7+} that nets Black's queen for rook and bishop. White converts smoothly by seizing the open e-file and planting an unshakeable knight outpost on d6.
+
+\begin{itemize}[leftmargin=1.5em]
+    \item \textbf{Punishing Opening Time Loss (\mbox{5\dots Nd6} to \mbox{8.~exd6}):} Moving a single knight five times wastes decisive tempi. White temporarily offers the Spanish bishop with \mbox{6.~dxe5!} and regains it immediately via \mbox{7.~a4}, prying open the central e-file.
+    \item \textbf{Dynamic Initiative Over Routine Development (\mbox{9.~Ng5!} to \mbox{11.~Qh6!}):} Instead of catching up passively on queenside development, White forces immediate weaknesses (\mbox{10\dots g6}) and anchors the queen deep inside Black's camp before Black can castle.
+    \item \textbf{The Paralyzing Knight Anchor (\mbox{13.~Ne4!} to \mbox{16.~Bg5}):} Threatening mate on f6 drives Black's king forward (\mbox{14.~Nf6+} \mbox{Kf7}), stripping castling rights permanently while White maintains the invading knight with concrete threats.
+    \item \textbf{The Queen-Winning Combination (\mbox{17.~Qc4+!} to \mbox{20.~Bxe7+}):} After deflecting the king via \mbox{17.~Qc4+!}, White sacrifices the rook on e7 and uncovers a lethal bishop attack on the enemy queen with \mbox{19.~Nh7+}.
+    \item \textbf{Total Blockade \& Outpost Mastery (\mbox{24.~Re2} to \mbox{30.~Kf1}):} Even with a decisive queen advantage, White dominates the open file, leaves the knight en prise on c3 (\mbox{26.~Nc3!}) via a mating trap, and locks Black in place with \mbox{29.~Nd6!}.
+\end{itemize}
+
+\clearpage
+\pagenumbering{arabic}
+\setcounter{page}{1}
+
+% =========================================================================
+% Section 1: Punishing Opening Time Loss (Moves 1-8)
+% =========================================================================
+\section*{1. Punishing Opening Time Loss}
+\addcontentsline{toc}{section}{1. Punishing Opening Time Loss}
+
+Repeated moves with the same minor piece forfeit central development; sacrificing temporarily to open central lines exposes an uncastled king.
+
+\vspace{0.15cm}
+\begin{multicols}{2}
+
+\noindent\textbf{1. e4 e5 2. Nf3 Nc6 3. Bb5 Nf6 4. O-O} \\
+Both sides stake classical central claims with \mbox{1.~e4} \mbox{e5}; immediate \mbox{2.~d4} \mbox{exd4} \mbox{3.~Qxd4} \mbox{Nc6} \mbox{4.~Qe3} \mbox{Nf6} \mbox{5.~Nc3} \mbox{Bb4} concedes easy piece play. White attacks e5 via \mbox{2.~Nf3}, and Black defends naturally with \mbox{2\dots Nc6}. White enters the Ruy Lopez via \mbox{3.~Bb5}, pressuring e5's defender, while Black counterattacks with \mbox{3\dots Nf6} instead of probing with \mbox{3\dots a6}. White castles cleanly via \mbox{4.~O-O} (Diagram 1), securing the king and readying the rook for the e-file.
+
+\vspace{0.15cm}
+\noindent\textbf{4\dots Nxe4 5. d4 Nd6 6. dxe5! Nxb5} \\
+Black captures the e-pawn via \mbox{4\dots Nxe4}, and White replies forcefully with \mbox{5.~d4}, opening diagonals while doubly attacking e5 (stronger than passive \mbox{5.~Re1}). Rather than developing cleanly with \mbox{5\dots Be7}, Black questions the bishop via \mbox{5\dots Nd6}. White strikes energetically with \mbox{6.~dxe5!} (stronger than \mbox{6.~Ba4} \mbox{e4}), temporarily offering the bishop, which Black takes with \mbox{6\dots Nxb5} at a heavy cost in time after four moves with the same knight.
+
+\vspace{0.15cm}
+\noindent\textbf{7. a4 Nd6 8. exd6 Bxd6} \\
+White immediately attacks the stray knight via \mbox{7.~a4} (Diagram 2) to recover the piece. Instead of freeing blocked pieces with \mbox{7\dots Nbd4} \mbox{8.~Nxd4} \mbox{Nxd4} \mbox{9.~Qxd4} \mbox{d5}, Black makes a fifth move with the same knight (\mbox{7\dots Nd6}). White opens the central e-file directly toward the uncastled enemy king via \mbox{8.~exd6} \mbox{Bxd6}, leaving Black's d-pawn awkwardly blockaded.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{Black to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch15_d001.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 1: Position after 4. O-O}
+
+\vspace{0.35cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{Black to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch15_d002.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 2: Position after 7. a4}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 2: Unorthodox Aggression & The Crushing Bind (Moves 9-17)
+% =========================================================================
+\section*{2. Unorthodox Aggression \& The Crushing Bind}
+\addcontentsline{toc}{section}{2. Unorthodox Aggression \& The Crushing Bind}
+
+Concrete threats outweigh abstract opening routines when the opponent lags in development; relentless forcing moves prevent defensive consolidation.
+
+\vspace{0.15cm}
+\begin{multicols}{2}
+
+\noindent\textbf{9. Ng5! Be7 10. Qh5! g6 11. Qh6! Bf8} \\
+Rejecting natural \mbox{9.~Re1+}, White launches \mbox{9.~Ng5!}, preventing \mbox{9\dots O-O} because \mbox{10.~Qd3} forces kingside weakening. After \mbox{9\dots Be7}, White unleashes \mbox{10.~Qh5!}! Since \mbox{10\dots O-O} drops mate on h7 and \mbox{10\dots Bxg5} collapses to \mbox{11.~Bxg5} \mbox{Ne7} \mbox{12.~Re1}, Black is forced into \mbox{10\dots g6}. White anchors the queen on \mbox{11.~Qh6!}, forcing \mbox{11\dots Bf8} to prevent \mbox{12.~Qg7}.
+
+\vspace{0.15cm}
+\noindent\textbf{12. Re1+ Ne7 13. Ne4! f5} \\
+White seizes the e-file via \mbox{12.~Re1+}, compelling \mbox{12\dots Ne7} (Diagram 3), as \mbox{12\dots Be7} allows \mbox{13.~Qg7} \mbox{Rf8} \mbox{14.~Nxh7} \mbox{d5} \mbox{15.~Nf6\#}. White strikes with \mbox{13.~Ne4!}, threatening mate on f6! Both \mbox{13\dots Bxh6} and \mbox{13\dots Nf5} allow swift mate via \mbox{14.~Nf6(+)}, so \mbox{13\dots f5} is Black's lone defense.
+
+\vspace{0.15cm}
+\noindent\textbf{14. Nf6+ Kf7 15. Qh4 Bg7 16. Bg5 h6 17. Qc4+! Kf8} \\
+White drives the king forward with \mbox{14.~Nf6+} \mbox{Kf7}, stripping castling rights permanently. After \mbox{15.~Qh4} \mbox{Bg7} \mbox{16.~Bg5} \mbox{h6} (if \mbox{16\dots Ng8}, then \mbox{17.~Nxg8} \mbox{Qxg8} \mbox{18.~Re7+} \mbox{Kf8} \mbox{19.~Bh6} forces mate), White drops the bombshell check \mbox{17.~Qc4+!}, forcing \mbox{17\dots Kf8} (Diagram 4) because \mbox{17\dots d5} \mbox{18.~Nxd5} \mbox{Qxd5} \mbox{19.~Rxe7+} loses the queen.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch15_d004.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 3: Position after 12\dots Ne7}
+
+\vspace{0.35cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch15_d005.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 4: Position after 17\dots Kf8}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 3: The Queen-Winning Combination (Moves 18-24)
+% =========================================================================
+\section*{3. The Queen-Winning Combination}
+\addcontentsline{toc}{section}{3. The Queen-Winning Combination}
+
+Deflecting the enemy king onto an exposed square allows a crisp exchange combination that wins the queen and preserves total file control.
+
+\vspace{0.15cm}
+\begin{multicols}{2}
+
+\noindent\textbf{18. Rxe7! Qxe7 19. Nh7+ Rxh7 20. Bxe7+ Kxe7} \\
+White delivers the decisive stroke \mbox{18.~Rxe7!}, threatening mate at f7. If Black takes with the king (\mbox{18\dots Kxe7}), \mbox{19.~Nd5+} wins the queen immediately, so \mbox{18\dots Qxe7} is forced. White replies \mbox{19.~Nh7+}!, checking the king while discovering an attack on the queen. After \mbox{19\dots Rxh7} \mbox{20.~Bxe7+} \mbox{Kxe7} (Diagram 5), White nets the queen for rook and bishop with an overwhelming position.
+
+\vspace{0.15cm}
+\noindent\textbf{21. Qxc7 Bxb2 22. Ra2 Bf6} \\
+Rather than chasing kingside pawns via \mbox{21.~Qg8}, White plays the practical \mbox{21.~Qxc7}, paralyzing Black's queenside while keeping full activity. Black tries to complicate matters with \mbox{21\dots Bxb2}, attacking White's rook. White steps aside cleanly via \mbox{22.~Ra2} and drives the bishop back to \mbox{22\dots Bf6}.
+
+\vspace{0.15cm}
+\noindent\textbf{23. c4! Kf7 24. Re2 Rh8} \\
+White opens the second rank with \mbox{23.~c4!}, clearing the path for the rook to seize the e-file. Black flees the open file early with \mbox{23\dots Kf7}. White anchors control via \mbox{24.~Re2}, and Black responds \mbox{24\dots Rh8} (Diagram 6), intending to dispute the file or challenge the queen later.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch15_d006.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 5: Position after 20\dots Kxe7}
+
+\vspace{0.35cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch15_d007.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 6: Position after 24\dots Rh8}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 4: Total Blockade & Final Paralysis (Moves 25-30)
+% =========================================================================
+\section*{4. Total Blockade \& Final Paralysis}
+\addcontentsline{toc}{section}{4. Total Blockade \& Final Paralysis}
+
+True conversion combines tactical vigilance with deep positional blockade; anchoring a knight on d6 cuts enemy defenses completely in half.
+
+\vspace{0.15cm}
+\begin{multicols}{2}
+
+\noindent\textbf{25. Qd6! a5 26. Nc3! Ra6} \\
+White plunges directly into the heart of Black's position via \mbox{25.~Qd6!}, nailing down the d-pawn. Neither \mbox{25\dots Re8} (losing a piece to \mbox{26.~Rxe8} \mbox{Kxe8} \mbox{27.~Qxf6}) nor \mbox{25\dots b6} (falling into the fork \mbox{26.~Qd5+}) helps, so Black prepares \mbox{26\dots Ra6} with \mbox{25\dots a5}. White calmly develops \mbox{26.~Nc3!}, leaving the knight en prise because \mbox{26\dots Bxc3} allows forced mate after \mbox{27.~Re7+} \mbox{Kf8} \mbox{28.~Rxd7+} \mbox{Kg8} \mbox{29.~Qd5+} \mbox{Kf8} \mbox{30.~Qf7\#}.
+
+\vspace{0.15cm}
+\noindent\textbf{27. Qd5+ Kg7 28. Nb5 Re6} \\
+Forced by \mbox{26\dots Ra6} to move the queen, White retreats with gain of tempo via \mbox{27.~Qd5+} (Diagram 7). After \mbox{27\dots Kg7} (since \mbox{27\dots Kf8} allows \mbox{28.~Nb5} \mbox{Re6} \mbox{29.~Rxe6} \mbox{dxe6} \mbox{30.~Qc5+} winning the bishop), White heads directly toward d6 with \mbox{28.~Nb5} (Diagram 8). Black rushes to blockade the file with \mbox{28\dots Re6}.
+
+\vspace{0.15cm}
+\noindent\textbf{29. Nd6! Rd8 30. Kf1 (1--0)} \\
+Ignoring the rook challenge completely, White anchors \mbox{29.~Nd6!}, as \mbox{29\dots Rxe2} allows instant mate with \mbox{30.~Qf7\#}. After passive \mbox{29\dots Rd8}, White secures the e2-rook with \mbox{30.~Kf1}, preparing \mbox{31.~Nxc8} \mbox{Rxc8} \mbox{32.~Qxd7+}. Black resigned cleanly.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{Black to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch15_d008.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 7: Position after 27. Qd5+}
+
+\vspace{0.35cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{Black to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch15_d009.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 8: Position after 28. Nb5}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 5: Analytical Synopsis & Review Questions
+% =========================================================================
+\section*{5. Analytical Synopsis \& Review Questions}
+\addcontentsline{toc}{section}{5. Analytical Synopsis \& Review Questions}
+
+\begin{tcolorbox}[colback=black!2!white, colframe=black!50!white, title=Model Game Scorecard]
+\begin{tabularx}{\linewidth}{l X l X}
+\textbf{White:} & Alekhine & \textbf{Black:} & Poindle \\
+\textbf{Event:} & Vienna (Simul), 1936 & \textbf{Opening:} & Ruy Lopez, Berlin Defence (C65) \\
+\textbf{Result:} & 1--0 (White wins) & \textbf{Moves:} & 30 moves (59 ply) \\
+\end{tabularx}
+\end{tcolorbox}
+
+\vspace{0.20cm}
+\begin{tcolorbox}[colback=black!2!white, colframe=black!45!white, title=Complete Game Score]
+\small\raggedright
+\mbox{1.~e4 e5} \quad \mbox{2.~Nf3 Nc6} \quad \mbox{3.~Bb5 Nf6} \quad \mbox{4.~O-O Nxe4} \quad \mbox{5.~d4 Nd6} \quad \mbox{6.~dxe5 Nxb5} \quad \mbox{7.~a4 Nd6} \quad \mbox{8.~exd6 Bxd6} \quad \mbox{9.~Ng5 Be7} \quad \mbox{10.~Qh5 g6} \quad \mbox{11.~Qh6 Bf8} \quad \mbox{12.~Re1+ Ne7} \quad \mbox{13.~Ne4 f5} \quad \mbox{14.~Nf6+ Kf7} \quad \mbox{15.~Qh4 Bg7} \quad \mbox{16.~Bg5 h6} \quad \mbox{17.~Qc4+ Kf8} \quad \mbox{18.~Rxe7 Qxe7} \quad \mbox{19.~Nh7+ Rxh7} \quad \mbox{20.~Bxe7+ Kxe7} \quad \mbox{21.~Qxc7 Bxb2} \quad \mbox{22.~Ra2 Bf6} \quad \mbox{23.~c4 Kf7} \quad \mbox{24.~Re2 Rh8} \quad \mbox{25.~Qd6 a5} \quad \mbox{26.~Nc3 Ra6} \quad \mbox{27.~Qd5+ Kg7} \quad \mbox{28.~Nb5 Re6} \quad \mbox{29.~Nd6 Rd8} \quad \mbox{30.~Kf1} \textbf{1--0}
+\end{tcolorbox}
+
+\vspace{0.25cm}
+\subsection*{Key Conceptual Questions}
+
+\begin{enumerate}[leftmargin=1.8em, itemsep=4pt]
+    \item \textbf{Why did White launch \mbox{9.~Ng5!} and \mbox{10.~Qh5!} before finishing queenside development?} \\
+    Black had squandered five moves with one knight. Routine development would let Black consolidate and castle safely; immediate concrete threats forced \mbox{10\dots g6} and froze Black's king in the center.
+
+    \item \textbf{How could Black have returned the piece more effectively at move 7?} \\
+    Instead of retreating \mbox{7\dots Nd6}, playing \mbox{7\dots Nbd4} \mbox{8.~Nxd4} \mbox{Nxd4} \mbox{9.~Qxd4} \mbox{d5} would open lines for Black's blocked bishops and relieve the cramp along the central d-file.
+
+    \item \textbf{Why was the intermediate check \mbox{17.~Qc4+!} essential before \mbox{18.~Rxe7!} ?} \\
+    Black threatened \mbox{17\dots hxg5} alongside \mbox{17\dots Bxf6}. Checking on c4 forced Black's king to f8, removing guard from the e7-knight and enabling the deadly deflection \mbox{18.~Rxe7!} \mbox{Qxe7} \mbox{19.~Nh7+}.
+
+    \item \textbf{Why was Black unable to capture the seemingly unprotected knight on move 26?} \\
+    Capturing with \mbox{26\dots Bxc3} vacated defense of the seventh rank and allowed a forced mate via \mbox{27.~Re7+} \mbox{Kf8} \mbox{28.~Rxd7+} \mbox{Kg8} \mbox{29.~Qd5+} \mbox{Kf8} \mbox{30.~Qf7\#}.
+\end{enumerate}
+
+\vspace{0.20cm}
+\begin{tcolorbox}[colback=black!3!white, colframe=black!60!white, title=Master Class Takeaways]
+\small\raggedright
+\textbf{1. Exploiting Lost Tempi:} Punish repeated minor-piece retreats immediately through concrete threats that deny the opponent breathing room.
+
+\vspace{1.5pt}
+\textbf{2. Forcing Intermediate Checks:} Before launching a tactical combination, insert checks such as \mbox{17.~Qc4+!} to drive enemy defenders onto fatal squares.
+
+\vspace{1.5pt}
+\textbf{3. Deep Positional Paralysis:} Anchoring a queen on d6 and a knight on the outposts behind open lines seals victory even before final material collapse.
+\end{tcolorbox}
+
+\vfill
+\begin{center}
+\small\textit{End of Part 01 --- Game 15 --- Alekhine vs.\ Poindle (Vienna 1936)}
+\end{center}
+
+\end{document}
