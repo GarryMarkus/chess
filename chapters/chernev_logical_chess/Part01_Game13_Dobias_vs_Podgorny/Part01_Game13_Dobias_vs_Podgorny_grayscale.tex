@@ -1,0 +1,268 @@
+\documentclass[11pt,twoside]{article}
+\usepackage[a4paper, margin=1.8cm]{geometry}
+\usepackage{fontspec}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+\usepackage{tocloft}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{tcolorbox}
+\usepackage{chess_macros}
+
+\raggedright
+\pagestyle{plain}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\renewcommand{\diagramscale}{0.82\linewidth}
+\setlength{\columnsep}{0.9cm}
+
+% Dotted leaders and depth for Table of Contents
+\setcounter{tocdepth}{2}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftsubsecleader}{\cftdotfill{\cftdotsep}}
+\setlength{\cftbeforesecskip}{8pt plus 2pt minus 1pt}
+\setlength{\cftbeforesubsecskip}{4pt plus 1pt minus 1pt}
+
+\begin{document}
+
+% Clean cover page standard (hierarchical sortable labeling):
+% MODULE_TITLE = "Part 01 --- Game 13"
+% GAME_MATCHUP  = "Dobias vs. Podgorny"
+% GAME_METADATA = "The Kingside Attack \textbullet\ French Defence (C10) --- Prague 1952"
+% Author credit strictly "Garry Markus" with zero external book title or source author.
+\begin{titlepage}
+    \centering
+    \vspace*{7.2cm}
+    {\huge \textbf{Part 01 --- Game 13}\par}
+    \vspace{0.7cm}
+    {\LARGE \textbf{Dobias vs.\ Podgorny}\par}
+    \vspace{0.4cm}
+    {\large The Kingside Attack \textbullet\ French Defence (C10) --- Prague 1952\par}
+    \vspace{1.5cm}
+    {\Large Garry Markus\par}
+    \vfill
+\end{titlepage}
+
+\clearpage
+\pagenumbering{roman}
+\tableofcontents
+
+\vspace{0.7cm}
+\section*{Game Overview \& Pedagogical Themes}
+\addcontentsline{toc}{section}{Game Overview \& Pedagogical Themes}
+
+This brilliant 20-move attacking masterpiece illustrates how dynamic centralization and thematic breakthroughs shatter a castled king's defensive shelter. Facing the solid Rubinstein Variation of the French Defence (\mbox{3\dots dxe4} followed by \mbox{4\dots Nd7}), White deploys pieces with clinical harmony: centralizing the knight, stationing the bishop on the lethal b1--h7 diagonal, activating the queen on the kingside, and castling rapidly. When Black attempts to complete queenside development with \mbox{10\dots b6}, White seizes the initiative with \mbox{11.~Bg5!}, compelling the loosening advance \mbox{11\dots g6}.
+
+A textbook central sacrifice (\mbox{13.~d5!}) opens the e-file for the white rooks. Instead of mechanically recapturing on d5, White plays the sparkling intermediate move \mbox{14.~Rfe1!}, increasing pressure against Black's pinned forces. After Black's defensive counter-sortie is calmly parried, White unleashes one of the most astonishing tactical blows in chess literature: the sensational rook sacrifice \mbox{19.~Re6!!}, exploiting an absolute pin on the f7-pawn. The follow-up breakthrough \mbox{20.~Bxg6!} finishes the struggle cleanly, leaving Black without defense.
+
+\begin{itemize}[leftmargin=1.5em]
+    \item \textbf{Harmonious Piece Mobilization (\mbox{1.~e4} to \mbox{8.~O-O}):} Rather than rushing forward prematurely, White systematically develops knights and bishops to central, coordinated posts. The queen on e2 reinforces the centralized knight, while rapid castling unites the rooks.
+    \item \textbf{Targeting the Key Defender (\mbox{9.~Qxe4!} to \mbox{11.~Bg5!}):} White's queen creates an immediate threat against h7, forcing Black's knight to f6. The pin \mbox{11.~Bg5!} attacks this primary defensive sentinel, compelling Black to weaken dark squares around the king with \mbox{11\dots g6}.
+    \item \textbf{The Thematic Pawn Breakthrough (\mbox{12.~c4} and \mbox{13.~d5!}):} Having clamped down on Black's counterplay with \mbox{12.~c4}, White sacrifices a central pawn with \mbox{13.~d5!} to blow open the critical central lines leading directly to Black's king.
+    \item \textbf{The Zwischenzug on the Open File (\mbox{14.~Rfe1!}):} Rather than routine recapture on d5, White seizes the newly opened e-file with tempo, pinning Black's bishop and immobilizing Black's entire defensive army.
+    \item \textbf{The Exploitation of the Pinned Pawn (\mbox{19.~Re6!!} to \mbox{20.~Bxg6!}):} White caps the assault with an immortal rook sacrifice on e6. Because Black's f7-pawn is fatally pinned to the defense of g6, the rook cannot be taken, and the subsequent demolition on g6 terminates the contest.
+\end{itemize}
+
+\clearpage
+\pagenumbering{arabic}
+\setcounter{page}{1}
+
+% =========================================================================
+% Section 1: Harmonious Mobilization & Central Space (Moves 1-8)
+% =========================================================================
+\section*{1. Harmonious Mobilization \& Central Space}
+\addcontentsline{toc}{section}{1. Harmonious Mobilization \& Central Space}
+
+Harmonious piece mobilization prepares kingside attacking lines; systematic piece centralization creates decisive pressure before launching direct breakthroughs.
+
+\vspace{0.15cm}
+\begin{multicols}{2}
+
+\noindent\textbf{1. e4 e6 2. d4 d5} \\
+White seizes the center with \mbox{1.~e4}, liberating the queen and light-squared bishop while commanding key squares. Black chooses the French Defence with \mbox{1\dots e6}, preparing \mbox{2\dots d5} while avoiding open tactical complications. White establishes the broad classical center via \mbox{2.~d4}, and Black strikes back immediately with \mbox{2\dots d5}, contesting central space.
+
+\vspace{0.15cm}
+\noindent\textbf{3. Nc3 dxe4 4. Nxe4 Nd7} \\
+White develops naturally with \mbox{3.~Nc3}, defending e4 while exerting pressure on d5. Black adopts the Rubinstein Variation with \mbox{3\dots dxe4}, surrendering the center to obtain free piece play. White recaptures with \mbox{4.~Nxe4}, dominating the center. Black plays \mbox{4\dots Nd7} (Diagram 1), an accurate preparation: Black intends \dots Ngf6, so that after an exchange of knights, Black can recapture with the d7-knight without damaging the pawn structure.
+
+\vspace{0.15cm}
+\noindent\textbf{5. Nf3 Be7 6. Bd3 Ngf6} \\
+White develops the king's knight to its optimal square \mbox{5.~Nf3}, controlling e5 and d4. Black develops quietly with \mbox{5\dots Be7}, keeping the defensive shell compact. White stations the light-squared bishop on the attacking diagonal via \mbox{6.~Bd3}, aiming directly at h7. Black counters with \mbox{6\dots Ngf6}, challenging White's centralized steed.
+
+\vspace{0.15cm}
+\noindent\textbf{7. Qe2 O-O 8. O-O Nxe4} \\
+White develops flexibly with \mbox{7.~Qe2}, maintaining piece harmony and preparing central rook placement. Black spirits the king into safety with \mbox{7\dots O-O}. White castles into safety via \mbox{8.~O-O}, completing basic development. Black simplifies the position with \mbox{8\dots Nxe4} (Diagram 2), easing the defensive cramp.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch13_d001.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 1: Position after 4\dots Nd7}
+
+\vspace{0.35cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch13_d002.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 2: Position after 8\dots Nxe4}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 2: Provoking Weaknesses & The Central Strike (Moves 9-14)
+% =========================================================================
+\section*{2. Provoking Weaknesses \& The Central Strike}
+\addcontentsline{toc}{section}{2. Provoking Weaknesses \& The Central Strike}
+
+Provoking dark-square weaknesses around the castled king enables thematic central sacrifices that blow open lines for the heavy pieces.
+
+\vspace{0.15cm}
+\begin{multicols}{2}
+
+\noindent\textbf{9. Qxe4! Nf6 10. Qh4 b6} \\
+White recaptures with \mbox{9.~Qxe4!}, creating an immediate mate threat on h7. Black must parry with \mbox{9\dots Nf6}, placing the knight on its best defensive square while gaining a tempo on the queen. White retreats to the attacking post \mbox{10.~Qh4}, keeping the f6-knight tied to h7. Black prepares to fianchetto the queen's bishop with \mbox{10\dots b6} (Diagram 3), aiming for active play along the long diagonal.
+
+\vspace{0.15cm}
+\noindent\textbf{11. Bg5! g6 12. c4 Bb7} \\
+White unleashes \mbox{11.~Bg5!}, attacking the primary defender of h7 and threatening mate in two. Black is forced to advance \mbox{11\dots g6}, parrying the mate but permanently weakening the dark squares around the king. White solidifies control with \mbox{12.~c4}, restraining Black's pieces and preparing a central breakthrough. Black completes development with \mbox{12\dots Bb7}, pressuring White's f3-knight.
+
+\vspace{0.15cm}
+\noindent\textbf{13. d5! exd5 14. Rfe1! h6} \\
+White uncorks the thematic central breakthrough \mbox{13.~d5!}, sacrificing a pawn to prise open the center. Black accepts with \mbox{13\dots exd5} (Diagram 4). Instead of routine recapture, White delivers the brilliant intermediate move \mbox{14.~Rfe1!}, seizing the open file and pinning the e7-bishop. Black desperately seeks relief with \mbox{14\dots h6}, offering a pawn to deflect White's coordinated pieces.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch13_d003.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 3: Position after 10\dots b6}
+
+\vspace{0.35cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch13_d004.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 4: Position after 13\dots exd5}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 3: Tactical Climax & The Immortal Rook Sacrifice (Moves 15-20)
+% =========================================================================
+\section*{3. Tactical Climax \& The Immortal Rook Sacrifice}
+\addcontentsline{toc}{section}{3. Tactical Climax \& The Immortal Rook Sacrifice}
+
+Exploiting absolute pins through spectacular piece sacrifices shatters the final defensive barricade and forces immediate capitulation.
+
+\vspace{0.15cm}
+\begin{multicols}{2}
+
+\noindent\textbf{15. Qxh6 Ng4 16. Qh4 Bxg5} \\
+White captures with \mbox{15.~Qxh6}, maintaining maximum attacking tension. Black attempts to chase the queen with \mbox{15\dots Ng4}. White retreats calmly with \mbox{16.~Qh4}, simultaneously defending the g5-bishop, attacking the g4-knight, and threatening to win the e7-bishop. Black trades dark-squared bishops with \mbox{16\dots Bxg5}, hoping to ease the pressure on the king.
+
+\vspace{0.15cm}
+\noindent\textbf{17. Nxg5 Nf6 18. Qh6 d4} \\
+White recaptures with \mbox{17.~Nxg5} (Diagram 5), renewing the unstoppable threat of \mbox{18.~Qh7\#}. Black is compelled to retreat with \mbox{17\dots Nf6}. White infiltrates the dark squares via \mbox{18.~Qh6}, tying down Black's defensive army. Black advances \mbox{18\dots d4}, attempting to shut off the third rank and give the light-squared bishop greater scope on the long diagonal.
+
+\vspace{0.15cm}
+\noindent\textbf{19. Re6!! Re8 20. Bxg6! (1--0)} \\
+White strikes with the immortal thunderbolt \mbox{19.~Re6!!}. The rook offers itself on an open square, threatening \mbox{20.~Rxf6} and \mbox{21.~Qh7\#}. Black cannot capture with \mbox{19\dots fxe6} because the f7-pawn is fatally pinned to the defense of g6! Black vacates the back rank with \mbox{19\dots Re8} (Diagram 6). White delivers the final blow \mbox{20.~Bxg6!}, demolishing the pawn barrier. Black has no defense against \mbox{21.~Bxf7\#} and resigned immediately.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{Black to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch13_d005.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 5: Position after 17. Nxg5}
+
+\vspace{0.35cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch13_d006.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 6: Position after 19\dots Re8}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 4: Analytical Synopsis & Review Questions
+% =========================================================================
+\section*{4. Analytical Synopsis \& Review Questions}
+\addcontentsline{toc}{section}{4. Analytical Synopsis \& Review Questions}
+
+\begin{tcolorbox}[colback=black!2!white, colframe=black!50!white, title=Model Game Scorecard]
+\begin{tabularx}{\linewidth}{l X l X}
+\textbf{White:} & Dobias & \textbf{Black:} & Podgorny \\
+\textbf{Event:} & Prague, 1952 & \textbf{Opening:} & French Defence, Rubinstein (C10) \\
+\textbf{Result:} & 1--0 (White wins) & \textbf{Moves:} & 20 moves (39 ply) \\
+\end{tabularx}
+\end{tcolorbox}
+
+\vspace{0.20cm}
+\begin{tcolorbox}[colback=black!2!white, colframe=black!45!white, title=Complete Game Score]
+\small\raggedright
+\mbox{1.~e4 e6} \quad \mbox{2.~d4 d5} \quad \mbox{3.~Nc3 dxe4} \quad \mbox{4.~Nxe4 Nd7} \quad \mbox{5.~Nf3 Be7} \quad \mbox{6.~Bd3 Ngf6} \quad \mbox{7.~Qe2 O-O} \quad \mbox{8.~O-O Nxe4} \quad \mbox{9.~Qxe4 Nf6} \quad \mbox{10.~Qh4 b6} \quad \mbox{11.~Bg5 g6} \quad \mbox{12.~c4 Bb7} \quad \mbox{13.~d5 exd5} \quad \mbox{14.~Rfe1 h6} \quad \mbox{15.~Qxh6 Ng4} \quad \mbox{16.~Qh4 Bxg5} \quad \mbox{17.~Nxg5 Nf6} \quad \mbox{18.~Qh6 d4} \quad \mbox{19.~Re6 Re8} \quad \mbox{20.~Bxg6!} \textbf{1--0}
+\end{tcolorbox}
+
+\vspace{0.25cm}
+\subsection*{Key Conceptual Questions}
+
+\begin{enumerate}[leftmargin=1.8em, itemsep=4pt]
+    \item \textbf{Why was White's tactical sortie \mbox{11.~Bg5!} so effective in provoking \mbox{11\dots g6}?} \\
+    The bishop move attacked the sole knight defending h7 while threatening \mbox{12.~Bxf6} followed by \mbox{13.~Qxh7\#}. Black had no piece to interpose and could not push \mbox{11\dots h6} (which loses to \mbox{12.~Bxf6} \mbox{Bxf6} \mbox{13.~Qe4}, double-attacking h7 and the loose rook on a8). Thus \mbox{11\dots g6} was forced, creating chronic dark-square weaknesses.
+
+    \item \textbf{What was the strategic point of White's pawn sacrifice \mbox{13.~d5!}?} \\
+    Black's position was compact but passive. By sacrificing the d-pawn with \mbox{13.~d5!}, White blew open the central e-file, exposing Black's uncoordinated pieces to immediate frontal pressure from White's rooks.
+
+    \item \textbf{Why was the in-between move \mbox{14.~Rfe1!} stronger than immediately recapturing on d5?} \\
+    Recapturing with \mbox{14.~cxd5} would allow Black to consolidate with \mbox{14\dots Bxd5}, exchanging pieces and blunting the attack. By playing \mbox{14.~Rfe1!}, White seized control of the open e-file with tempo, pinning the e7-bishop and immobilizing Black's entire queenside army.
+
+    \item \textbf{How did the rook sacrifice \mbox{19.~Re6!!} completely refute Black's defense?} \\
+    The rook occupied e6 with devastating dual threats: capturing the f6-knight and delivering mate on h7. Black could not capture the rook with \mbox{19\dots fxe6} because the f7-pawn was pinned to the defense of g6 (permitting \mbox{20.~Qxg6+} \mbox{Kh8} \mbox{21.~Qh6+} \mbox{Kg8} \mbox{22.~Bh7+} \mbox{Kh8} \mbox{23.~Bf5+} \mbox{Kg8} \mbox{24.~Bxe6+} \mbox{Rf7} \mbox{25.~Bxf7\#}).
+\end{enumerate}
+
+\vspace{0.20cm}
+\begin{tcolorbox}[colback=black!3!white, colframe=black!60!white, title=Master Class Takeaways]
+\small\raggedright
+\textbf{1. Systematic Centralization:} Coordinate every piece to central, active squares before seeking decisive tactical breakthroughs.
+
+\vspace{1.5pt}
+\textbf{2. The Power of the Zwischenzug:} Look beyond routine recaptures; an in-between move that seizes a vital file or creates a lethal threat often decides the game on the spot.
+
+\vspace{1.5pt}
+\textbf{3. Exploiting Pinned Defensive Pawns:} A pawn that is pinned or overloaded cannot fulfill its defensive duties. Sacrificial attacks against squares guarded only by pinned pawns are among the most lethal weapons in chess.
+\end{tcolorbox}
+
+\vfill
+\begin{center}
+\small\textit{End of Part 01 --- Game 13 --- Dobias vs.\ Podgorny (Prague 1952)}
+\end{center}
+
+\end{document}
