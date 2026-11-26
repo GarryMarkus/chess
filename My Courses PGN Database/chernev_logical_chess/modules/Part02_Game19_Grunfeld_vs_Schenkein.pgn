@@ -1,0 +1,162 @@
+[Event "Vienna"]
+[Site "Vienna AUT"]
+[Date "1915.??.??"]
+[Round "19"]
+[White "Grunfeld"]
+[Black "Schenkein"]
+[Result "1-0"]
+[ECO "D46"]
+[Annotator "Chess Analysis"]
+
+{ Game 19: Grunfeld - Schenkein, Vienna 1915 (Queen's Gambit Declined). A striking positional study in exploiting delayed central counterplay. Leaving the c-pawn passively behind d5 without ever playing a timely c-pawn break allows White to advance smoothly in the center, establish an unshakeable knight outpost on e5, seal Black's entire queenside permanently with c5, and shift forces onto the kingside for an unstoppable finish. }
+1. d4
+{ Occupying the center safely and releasing both queen and queen's bishop in one move while staking a claim over key central squares. [%cal Gd2d4,Gd4e5,Gd4c5][%csl Re5,Rc5] }
+1... d5
+{ Offsetting White's central pressure cleanly and preparing balanced piece development. [%cal Gd7d5] }
+2. c4
+{ Offering a flank pawn to contest Black's d-pawn and threaten central dissolution with tempo. [%cal Gc2c4,Gc4d5][%csl Rd5] }
+2... c6
+{ Supporting d5 solidly with a pawn while leaving the queen's bishop free, though holding the c-pawn back temporarily slows central liberation. [%cal Gc7c6,Gc6d5] }
+3. Nf3
+{ Developing a piece toward central squares while keeping central tension alive rather than prematurely closing the c-file. [%cal Gg1f3,Gf3d4,Gf3e5][%csl Re5] }
+3... e6
+{ Reinforcing the center quietly and opening the kingside bishop's diagonal. [%cal Ge7e6,Ge6d5] }
+4. e3
+{ Protecting the c4-pawn securely and liberating White's kingside pieces for speedy castling. [%cal Ge2e3,Gf1d3] }
+4... Nf6
+{ Developing the king's knight onto its best square, exerting influence over d5 and e4. [%cal Gg8f6,Gf6d5,Gf6e4] }
+5. Bd3
+{ Stationing the bishop actively on the attacking kingside diagonal while clearing the first rank for kingside castling. [%cal Gf1d3,Gd3h7][%csl Rh7] }
+5... Nbd7
+{ Placing the queen's knight gracefully where it supports future central breaks and maintains contact with its partner on f6. [%cal Gb8d7,Gd7f6] }
+6. Nbd2
+{ Preparing central e-pawn expansion in classic Colle style and preserving knight recaptures toward the key e5-outpost. [%cal Gb1d2,Gd2e4,Ge3e4] }
+6... Be7
+{ Developing solidly toward castling, yet failing to contest White's impending spatial expansion across the center. [%cal Gf8e7] }
+7. O-O
+{ Securing the monarch cleanly and bringing the king's rook into active participation. [%cal Gg1h1,Gf1e1] }
+7... Qc7
+{ A quiet preparatory move that misses a prime opportunity to challenge White's center promptly with the c-pawn! [%cal Qd8c7] }
+8. e4 $1
+{ Executing the thematic central breakthrough to open attacking diagonals for White's bishops crouched behind the pawns. [%cal Ge3e4,Ge4d5][%csl Rd5] }
+8... dxe4
+{ Forced exchange, since allowing the pawn forward onto e5 would shut Black's kingside knight completely out of play. [%cal Gd5e4] }
+9. Nxe4
+{ Recapturing energetically with the knight, freeing the dark-squared bishop and questioning Black's central defender. [%cal Gd2e4,Ge4f6] }
+9... Nxe4
+{ Compelled to trade knights in order to alleviate Black's cramped spatial formation. [%cal Gf6e4] }
+10. Bxe4
+{ Welcoming the exchange, which grants White's long-range bishops vastly greater open-board scope. [%cal Gd3e4] }
+10... Nf6
+{ Attacking the exposed central bishop with gain of tempo to create brief breathing space on the queenside. [%cal Gd7f6,Gf6e4] }
+11. Bc2
+{ Dropping back to an ideal attacking post poised equally for kingside assaults and rapid queenside shifts, enjoying control over e5 and central files. [%cal Ge4c2,Gc2h7][%csl Rh7,Re5] }
+11... b6
+{ Preparing a queenside fianchetto since the queen's bishop remains blocked by Black's e-pawn. [%cal Gb7b6,Gc8b7] }
+12. Qe2
+{ Mobilizing the queen smoothly while reinforcing White's iron grip over the strategic e5-square. [%cal Gd1e2,Ge2e5][%csl Re5] }
+12... Bb7
+{ Developing the light-squared bishop onto the long diagonal, finally preparing to contest the center via the c-pawn next turn—if permitted! [%cal Gc8b7,Gb7d5] }
+13. Ne5 $1
+{ Planting a commanding knight outpost on e5 that radiates influence in eight directions and freezes Black's liberating push! [%cal Gf3e5,Ge5d7][%csl Re5] }
+13... Rd8
+{ Activating the rook centrally while hitting White's d-pawn, realizing that immediate pawn breaks carry fatal checks. [%cal Ga8d8,Rd8d4] }
+( 13... c5
+{ Pushing the c-pawn now permits a decisive diagonal check! [%cal Gc6c5] } 14.
+Ba4+
+{ Stripping Black's monarch of castling rights permanently! [%cal Gc2a4,Ga4e8] }
+14... Kf8 { Forced retreat out of castling safety. [%cal Ke8f8] } ) 14. Rd1 $1
+{ Defending the central pawn with tempo while transferring the rook onto an active central file! [%cal Gf1d1,Rd1d4] }
+14... O-O
+{ Tucking the king into safety at last, still unable to push the c-pawn cleanly without losing material. [%cal Ge8g8] }
+( 14... c5
+{ Pushing now loses the exchange cleanly after the bishop check! [%cal Gc6c5] }
+15. Ba4+ { Pinning and exploiting the back rank! [%cal Gc2a4] } 15... Nd7
+{ Forced interposition to save the king's rights. [%cal Gf6d7] } 16. Bxd7+
+{ Eliminating the defender. [%cal Ga4d7] } 16... Rxd7
+{ Forced recapture. [%cal Rd8d7] } 17. Nxd7
+{ Winning a clean exchange! [%cal Ge5d7] } ) 15. Bf4 $1
+{ Developing with a lethal tactical threat against Black's queen via a discovered knight jump! [%cal Gc1f4,Ge5g6][%csl Rc7,Rf8] }
+15... Bd6
+{ Stepping in front to close the diagonal and avoid awkward queen retreats that invite an immediate exchange-winning jump. [%cal Ge7d6] }
+( 15... Qc8
+{ Retreating passively cannot prevent the discovered threat! [%cal Qc7c8] } 16.
+Ng6 { Winning the exchange cleanly! [%cal Ge5g6] } ) 16. c5 $1
+{ Launching an unrelenting tactical storm! White drives the defender back while permanently sealing Black's entire queenside behind an immovable wedge! [%cal Gc4c5,Gc5d6][%csl Rd6] }
+16... bxc5
+{ Forced pawn capture, as retreating the bishop immediately collapses to a kingside mating combination! [%cal Gb6c5] }
+( 16... Bxe5
+{ Capturing the centralized knight runs straight into an unstoppable mate! [%cal Bd6e5] }
+17. Bxe5 { Keeping tempo against the queen! [%cal Gf4e5] } 17... Qc8
+{ Forced retreat. [%cal Qc7c8] } 18. Bxf6
+{ Shattering the king's fortress! [%cal Ge5f6] } 18... gxf6
+{ Forced recapture. [%cal Gg7f6] } 19. Qg4+
+{ Driving the king into the corner. [%cal Qe2g4] } 19... Kh8
+{ Cornered. [%cal Kg8h8] } 20. Bxh7
+{ Sacrificing cleanly to open the h-file! [%cal Gc2h7] } 20... Kxh7
+{ Forced recapture. [%cal Kh8h7] } 21. Rd3
+{ Routing the rook decisively to the h-file for mate! [%cal Rd1d3,Rd3h3] } )
+17. dxc5 $1
+{ Driving forward again to stab at Black's bishop and freeze the queenside in place! [%cal Gd4c5,Gc5d6][%csl Rd6] }
+17... Bxe5
+{ Eliminating the centralized outpost reluctantly to avoid losing material on the diagonal. [%cal Bd6e5] }
+( 17... Bxc5
+{ Snatching the advanced pawn walks straight into a discovered attack! [%cal Bd6c5] }
+18. Ng6 { Winning the exchange cleanly! [%cal Ge5g6] } ) 18. Bxe5
+{ Recapturing with tempo against Black's queen, maintaining crushing attacking pressure. [%cal Gf4e5,Ge5c7][%csl Rc7] }
+18... Qa5
+{ Seeking refuge on the rim; retreating to the eighth rank collapses against a direct kingside breakthrough! [%cal Qc7a5] }
+( 18... Qc8
+{ Sliding back to c8 invites an overwhelming assault against Black's king! [%cal Qc7c8] }
+19. Bxf6 { Eliminating the primary defender! [%cal Ge5f6] } 19... gxf6
+{ Shattering the shelter! [%cal Gg7f6] } 20. Qg4+
+{ Checking into the corner. [%cal Qe2g4] } 20... Kh8 { Forced. [%cal Kg8h8] }
+21. Qh4 { Threatening immediate mate on h7! [%cal Qg4h4] } 21... f5
+{ Blocking the bishop. [%cal Gf6f5] } 22. Qf6+
+{ Pressing the king further! [%cal Qh4f6] } 22... Kg8
+{ Cornered. [%cal Kh8g8] } 23. h4
+{ Preparing a decisive flank advance! [%cal Gh2h4] } 23... Rd7
+{ Defending along the seventh rank. [%cal Rd8d7] } 24. Rxd7
+{ Eliminating the defender cleanly! [%cal Rd1d7] } 24... Qxd7
+{ Forced recapture. [%cal Qc8d7] } 25. Rd1
+{ Seizing the open d-file decisively! [%cal Ra1d1] } 25... Qc7
+{ Clinging to defense. [%cal Qd7c7] } 26. h5
+{ Threatening both h6 and a deadly rook lift to g3! [%cal Gh4h5] } ) 19. Bxf6
+$1
+{ Removing the castled king's finest minor-piece guardian before invading directly! [%cal Ge5f6] }
+19... gxf6
+{ Tearing open the kingside pawn fortress completely while Black's queenside stays locked shut behind an unprotected pawn! [%cal Gg7f6][%csl Kc8] }
+20. Qg4+ $1
+{ More precise than an immediate queen foray to e4, leaving Black only a single legal reply! [%cal Ge2g4,Gg4h8][%csl Rh8] }
+20... Kh8 { Forced into the corner square. [%cal Kg8h8] } 21. Qh4
+{ Creating an immediate mate threat on h7 while anchoring along the kingside. [%cal Gg4h4,Gh4h7][%csl Rh7] }
+21... f5
+{ The sole defense blocking White's lethal bishop diagonal toward h7. [%cal Gf6f5] }
+22. Qe7 $1
+{ Piercing straight into the heart of Black's position! Hitting the cornered bishop gains decisive time to attack both black rooks simultaneously! [%cal Gh4e7,Ge7b7,Ge7d8,Ge7f8][%csl Rb7,Rd8,Rf8] }
+22... Bc8
+{ Sliding passively back rather than leaving the f6-square completely undefended against a quick rook lift. [%cal Gb7c8] }
+( 22... Rb8
+{ Defending the bishop with the rook permits an unstoppable rook-lift mating net! [%cal Rd8b8] }
+23. Qf6+ { Infiltrating the dark squares! [%cal Qe7f6] } 23... Kg8
+{ Forced. [%cal Kh8g8] } 24. Rd3 { Lifting the rook toward h3! [%cal Rd1d3] }
+24... f4 { Desperately clearing an escape. [%cal Gf5f4] } 25. Rh3
+{ Threatening unstoppable bishop checkmate on h7! [%cal Gd3h3,Gc2h7] } 25...
+Rfd8 { Attempting flight. [%cal Rf8d8] } 26. Rxh7
+{ Finishing with inevitable checkmate! [%cal Rh3h7] } ) 23. b4 $1
+{ The knockout deflection blow! White forces Black's queen off the diagonal guarding the d8-rook, winning decisively across every line. Black resigned immediately. [%cal Gb2b4,Qb4a5,Rd1d8][%csl Ra5,Rd8] }
+23... Qxb4
+{ Accepting the pawn abandons the d8-rook to immediate back-rank disaster! [%cal Qa5b4] }
+( 23... Rfe8
+{ Counter-attacking White's queen allows an instant winning check! [%cal Rf8e8] }
+24. Qf6+ { Driving the king back! [%cal Qe7f6] } 24... Kg8
+{ Forced. [%cal Kh8g8] } 25. bxa5
+{ Collecting Black's queen cleanly! [%cal Gb4a5] } ) ( 23... Rxd1+
+{ Trading rooks first leaves Black unable to parry both back-rank mate and loss of the queen! [%cal Rd8d1] }
+24. Rxd1 { Recapturing with dual lethal threats on f8 and a5! [%cal Ra1d1] } )
+24. Rxd8 { Eliminating one rook cleanly! [%cal Rd1d8] } 24... Rxd8
+{ Forced recapture. [%cal Rf8d8] } 25. Qxd8+
+{ Winning a whole rook with check and an effortless finish! [%cal Qe7d8] } 1-0
+
+
+
