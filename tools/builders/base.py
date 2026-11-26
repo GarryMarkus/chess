@@ -213,7 +213,11 @@ class BaseBuilder:
             if os.path.exists(mod_fallback):
                 target = mod_fallback
             else:
-                raise FileNotFoundError(f"Cannot find source PGN at {target}")
+                chapter_fallback = os.path.join(self.chapter_dir, f"{self.chapter_dir_name}.pgn")
+                if os.path.exists(chapter_fallback):
+                    target = chapter_fallback
+                else:
+                    raise FileNotFoundError(f"Cannot find source PGN at {target}")
 
         games: List[chess.pgn.Game] = []
         with open(target, "r", encoding="utf-8", errors="replace") as f:
