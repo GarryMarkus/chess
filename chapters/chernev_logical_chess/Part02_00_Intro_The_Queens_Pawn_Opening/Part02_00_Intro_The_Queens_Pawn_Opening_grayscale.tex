@@ -1,0 +1,160 @@
+\documentclass[11pt,twoside]{article}
+\usepackage[a4paper, margin=1.8cm]{geometry}
+\usepackage{fontspec}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+\usepackage{tocloft}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{tcolorbox}
+\usepackage{chess_macros}
+
+\raggedright
+\pagestyle{plain}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\renewcommand{\diagramscale}{0.82\linewidth}
+\setlength{\columnsep}{0.9cm}
+
+% Dotted leaders and depth for Table of Contents
+\setcounter{tocdepth}{2}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftsubsecleader}{\cftdotfill{\cftdotsep}}
+\setlength{\cftbeforesecskip}{8pt plus 2pt minus 1pt}
+\setlength{\cftbeforesubsecskip}{4pt plus 1pt minus 1pt}
+
+\begin{document}
+
+% Clean cover page: section hierarchy, conceptual topic title,
+% scope subtitle, and "Garry Markus" only (no external book title or source author).
+\begin{titlepage}
+    \centering
+    \vspace*{7.2cm}
+    {\huge \textbf{Part 02 --- Intro}\par}
+    \vspace{0.7cm}
+    {\LARGE \textbf{The Queen's Pawn Opening}\par}
+    \vspace{0.4cm}
+    {\large Strategic Foundations \& Thematic Survey of Games 17--23\par}
+    \vspace{1.5cm}
+    {\Large Garry Markus\par}
+    \vfill
+\end{titlepage}
+
+\clearpage
+\pagenumbering{roman}
+\tableofcontents
+
+\vspace{0.8cm}
+\section*{Section Overview \& Pedagogical Themes}
+\addcontentsline{toc}{section}{Section Overview \& Pedagogical Themes}
+
+This introductory module presents the foundational positional strategy behind the Queen's Pawn Opening before examining Games 17 through 23 in full analytical depth. While king's pawn openings frequently hinge upon immediate tactical skirmishes against the castled monarch, queen's pawn structures reward sustained central pressure, long-term file control, and calculated queenside restraint.
+
+\begin{itemize}[leftmargin=1.5em]
+    \item \textbf{Strategic Pressure Along the c-File:} Opening with \mbox{1.~d4} followed by \mbox{2.~c4} initiates long-lasting positional pressure down the half-open c-file and onto the critical c5-square.
+    \item \textbf{The Indispensable Defensive Antidote (\mbox{\dots c5}):} To avoid queenside suffocation, the defender must challenge the center with \mbox{\dots c5} at the right moment---freeing cramped pieces, establishing central tension, and contesting the c-file.
+    \item \textbf{Blockading the c5-Square:} When the defender postpones or neglects \mbox{\dots c5}, White clamps down onto c5 with minor and heavy pieces, immobilizing Black's c-pawn and exploiting weaknesses across both wings.
+    \item \textbf{Central Outposts \& Queenside Counterplay (Games 17--23):} Games 17--20 showcase systematic restraint and capture of the backward c-pawn, Games 21--22 examine dynamic counter-tension and the classic knight outpost at e5, and Game 23 demonstrates how Black reverses roles via an immediate \mbox{2\dots c5!} counterthrust.
+\end{itemize}
+
+\clearpage
+\pagenumbering{arabic}
+\setcounter{page}{1}
+
+% =========================================================================
+% Section 1: Pressure on the c-File & The Antidote
+% =========================================================================
+\section*{1. Pressure on the c-File \& The Liberating Advance}
+\addcontentsline{toc}{section}{1. Pressure on the c-File \& The Liberating Advance}
+
+\begin{multicols}{2}
+
+Nearly every advancing chess player eventually makes a pivotal strategic discovery: the enduring strength of the Queen's Pawn Opening. Unlike romantic gambits that gamble material for fleeting tactical initiative, queen's pawn structures offer White sustained positional advantages grounded in one overriding concept---\textit{pressure}.
+
+\vspace{0.2cm}
+After \mbox{1.~d4 d5 2.~c4} (Diagram 1), White trades a flank wing pawn for influence over the center and sets up lasting pressure along the c-file, focusing sharply on the pivotal c5-square. So formidable can this pressure become that, left unchecked, it frequently induces total positional collapse.
+
+\vspace{0.2cm}
+Against this strategic squeeze there exists one proven strategic antidote: Black must carry out the liberating pawn advance \mbox{\dots c5} before queenside routes are sealed:
+
+\begin{itemize}[leftmargin=1.1em]
+  \item \textbf{Consequences of Omission:} Neglecting \mbox{\dots c5} permits White to clamp down onto c5 permanently, leaving Black's queenside suffocated and pieces passive.
+  \item \textbf{Dynamic Counterplay with \mbox{\dots c5}:} Executing \mbox{\dots c5} cleanly frees Black's queenside development, restores central tension, and enables Black's rooks to contest the c-file on equal footing.
+\end{itemize}
+
+\vspace{0.2cm}
+The seven master studies in this section trace every facet of this struggle: freezing and winning the backward c-pawn, punishing flawed pawn tension, dominating central outposts on e5, and even turning the tables from the Black side with an immediate second-move \mbox{2\dots c5!} counterattack.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/p02_ch00_d001.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 1: The Queen's Gambit Structural Tension}
+
+\vspace{0.45cm}
+\begin{tcolorbox}[colback=black!3!white, colframe=black!60!white, title=Core Principles of Queen's Pawn Strategy]
+\small\raggedright
+\textbf{1. The Pivotal c-File:} Opening the c-file grants heavy pieces long-term targets along c6 and c7.
+
+\vspace{2pt}
+\textbf{2. The Blockading Outpost:} Fixing Black's c-pawn by dominating c5 immobilizes Black's entire queenside wing.
+
+\vspace{2pt}
+\textbf{3. Timely Liberation:} Black must strike with \mbox{\dots c5} cleanly---without exposing central pieces---before White locks the queenside shut.
+\end{tcolorbox}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 2: Thematic Survey of Part 02 Studies (Games 17-23)
+% =========================================================================
+\section*{2. Thematic Survey of Master Studies (Games 17--23)}
+\addcontentsline{toc}{section}{2. Thematic Survey of Master Studies (Games 17--23)}
+
+The seven games of Part 02 systematically illuminate how file control, queenside restraint, outpost mastery, and central counter-tension decide master queen's pawn battles.
+
+\subsection*{2.1 Restraining the c-Pawn \& Exploiting Queenside Binds (Games 17--20)}
+\addcontentsline{toc}{subsection}{2.1 Restraining the c-Pawn \& Exploiting Queenside Binds (Games 17--20)}
+
+\begin{itemize}[leftmargin=1.4em]
+    \item \textbf{Game 17 --- Pillsbury vs. Mason (Hastings 1895):} A classic demonstration of dominating the c-file while Black fails to liberate with \mbox{\dots c5}. White fixes Black's c-pawn in place, piles overwhelming heavy and minor piece pressure against it, wins the doomed pawn, and converts effortlessly through commanding file control into the endgame.
+    \item \textbf{Game 18 --- Noteboom vs. Doesburgh (Netherlands 1931):} Neglecting the freeing advance \mbox{\dots c5} permits White to lock down Black's queenside permanently. Once the c-pawn is nailed in an iron grip, Black's structural weakness on the queenside cascades directly into decisive collapse on the kingside.
+    \item \textbf{Game 19 --- Gr\"unfeld vs. Schenkein (Vienna 1915):} Delay in challenging the center leaves Black's c-pawn---and the entire queenside---bottled up behind an unprotected pawn structure. White capitalizes cleanly by shifting the attack onto the kingside where Black's cramped forces cannot defend.
+    \item \textbf{Game 20 --- Rubinstein vs. Salwe (Lodz 1908):} Positional chess on a grand scale after Black omits \mbox{\dots c5}. Controlling the c-file and c5-square enables White to rotate blockaders onto c5---in turn a bishop, a knight, a rook, and finally the queen---before capturing the doomed c-pawn and marching a passed pawn to victory.
+\end{itemize}
+
+\vspace{0.25cm}
+\subsection*{2.2 Dynamic Counterplay, Central Outposts \& Role Reversal (Games 21--23)}
+\addcontentsline{toc}{subsection}{2.2 Dynamic Counterplay, Central Outposts \& Role Reversal (Games 21--23)}
+
+\begin{itemize}[leftmargin=1.4em]
+    \item \textbf{Game 21 --- White vs. Hahlbohm (New York 1942):} Black manages to achieve the key liberating counterthrust \mbox{\dots c5}, yet leaves an unprotected knight stranded in the center. White harnesses sharp tempo-gaining threats against the exposed central pieces to launch a decisive offensive.
+    \item \textbf{Game 22 --- Pillsbury vs. Marco (Paris 1900):} An exemplary model of the classic Pillsbury Attack in the Queen's Gambit Declined. Establishing a rock-solid knight outpost on e5 backed by central and kingside pawns sparks an irresistible whirlwind kingside attack.
+    \item \textbf{Game 23 --- Van Vliet vs. Znosko-Borovsky (Ostend 1907):} Black seizes the initiative and reverses strategic roles by striking immediately on move two with \mbox{2\dots c5}. Superior control of the c-file yields a seventh-rank rook invasion, an unshakeable knight outpost on e4, active king centralization, and crisp endgame simplification.
+\end{itemize}
+
+\vspace{0.25cm}
+\begin{tcolorbox}[colback=black!2!white, colframe=black!50!white, title=Study Framework Across Part 02 (Games 17--23)]
+\small\raggedright
+\textbf{1. Evaluate the c5-Square First:} Always verify whether Black has played \mbox{\dots c5} safely or left the square vulnerable to a white blockader. \\
+\vspace{2pt}
+\textbf{2. Convert Queenside Pressure Across Wings:} A side whose pieces are tied down defending queenside pawns cannot react swiftly when threats shift toward the king. \\
+\vspace{2pt}
+\textbf{3. Master Central Outposts:} Anchoring knights on key outposts (\mbox{e5} or \mbox{e4}) transforms quiet structural edges into winning attacks.
+\end{tcolorbox}
+
+\vfill
+\begin{center}
+\small\textit{End of Part 02 --- Intro: The Queen's Pawn Opening --- Strategic Foundations (Games 17--23)}
+\end{center}
+
+\end{document}
