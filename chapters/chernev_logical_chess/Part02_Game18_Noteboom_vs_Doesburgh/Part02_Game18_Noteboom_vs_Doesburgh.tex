@@ -1,0 +1,310 @@
+\documentclass[11pt,twoside]{article}
+\usepackage[a4paper, margin=1.8cm]{geometry}
+\usepackage{fontspec}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+\usepackage{tocloft}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{tcolorbox}
+\usepackage{chess_macros}
+
+\raggedright
+\pagestyle{plain}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\renewcommand{\diagramscale}{0.82\linewidth}
+\setlength{\columnsep}{0.9cm}
+
+% Dotted leaders and depth for Table of Contents
+\setcounter{tocdepth}{2}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftsubsecleader}{\cftdotfill{\cftdotsep}}
+\setlength{\cftbeforesecskip}{8pt plus 2pt minus 1pt}
+\setlength{\cftbeforesubsecskip}{4pt plus 1pt minus 1pt}
+
+\begin{document}
+
+% Clean cover page standard (hierarchical sortable labeling):
+% MODULE_TITLE = "Part 02 --- Game 18"
+% GAME_MATCHUP  = "Noteboom vs. Doesburgh"
+% GAME_METADATA = "The Queen's Pawn Opening \textbullet\ Queen's Gambit Declined (D61) --- Netherlands 1931"
+% Author credit strictly "Garry Markus" with zero external book title or source author.
+\begin{titlepage}
+    \centering
+    \vspace*{7.2cm}
+    {\huge \textbf{Part 02 --- Game 18}\par}
+    \vspace{0.7cm}
+    {\LARGE \textbf{Noteboom vs.\ Doesburgh}\par}
+    \vspace{0.4cm}
+    {\large The Queen's Pawn Opening \textbullet\ Queen's Gambit Declined (D61) --- Netherlands 1931\par}
+    \vspace{1.5cm}
+    {\Large Garry Markus\par}
+    \vfill
+\end{titlepage}
+
+\clearpage
+\pagenumbering{roman}
+\tableofcontents
+
+\vspace{0.7cm}
+\section*{Game Overview \& Pedagogical Themes}
+\addcontentsline{toc}{section}{Game Overview \& Pedagogical Themes}
+
+This finely woven 29-move positional masterclass illustrates how relentless prophylaxis against Black's freeing c-pawn advance freezes the entire queenside wing and cascades into an unstoppable kingside mating assault. After developing smoothly in the Orthodox Queen's Gambit Declined, Black omits timely central liberation on move seven and attempts a delayed queenside fianchetto (\mbox{8\dots a6} and \mbox{11\dots b5}). White responds with crystal clarity: trading off Black's c5-guarding knight via \mbox{13.~Bxf6!}, clearing the c-file with \mbox{15.~Ne4!}, clamping c5 down completely with \mbox{19.~b4!}, and wedging a rook onto \mbox{25.~Rc5!}.
+
+With Black's queenside immobilized, White switches gears masterfully toward the kingside light squares. Retreating the queen subtly to \mbox{26.~Qa2!} pins Black's e-pawn and renders \mbox{27\dots e5} impossible against \mbox{26\dots Qf6}; regrouping with \mbox{27.~Qc2!} builds a lethal b1--h7 battery that breaks through at once via \mbox{28.~Qh7+} and \mbox{29.~Bg6!}.
+
+\begin{itemize}[leftmargin=1.5em]
+    \item \textbf{Opening Vigilance \& Prophylaxis (\mbox{5.~e3} to \mbox{7.~Qc2!}):} Avoiding the tactical snare \mbox{5.~cxd5} and guarding b4 via \mbox{6.~a3!} enables White to seize the c-file and keep e4 controlled with \mbox{7.~Qc2!}.
+    \item \textbf{Trading Bishops for Blockade Control (\mbox{13.~Bxf6!}):} Willingness to part with the bishop pair eliminates Black's d7/f6 knight support over c5, preventing Black from ever activating the b7-bishop cleanly.
+    \item \textbf{Nailing Down the Queenside (\mbox{15.~Ne4!} to \mbox{25.~Rc5!}):} Keeping e4 free as a springboard leads straight to \mbox{19.~b4!} and the paralyzing rook wedge \mbox{25.~Rc5!}, spurning weak wing pawns for total positional bind.
+    \item \textbf{The Quiet Pinning Retreat (\mbox{26.~Qa2!}):} Stepping the queen back onto the a2--g8 diagonal restrains \mbox{\dots e5} tactically before aligning the decisive \mbox{Qc2/Bb1} battery.
+    \item \textbf{Converting Queenside Paralysis Across Wings (\mbox{27.~Qc2!} to \mbox{29.~Bg6!}):} A defender whose queenside army is bound hand and foot cannot survive concentrated light-square checks around the castled king.
+\end{itemize}
+
+\clearpage
+\pagenumbering{arabic}
+\setcounter{page}{1}
+
+% =========================================================================
+% Section 1: Opening Prophylaxis & Central Restraint (Moves 1-9)
+% =========================================================================
+\section*{1. Opening Prophylaxis \& Central Restraint}
+\addcontentsline{toc}{section}{1. Opening Prophylaxis \& Central Restraint}
+
+Avoiding greedy opening traps preserves harmonious development; well-timed prophylaxis keeps Black's queenside pieces bottled up behind d5.
+
+\vspace{0.15cm}
+\begin{multicols}{2}
+
+\noindent\textbf{1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 Nbd7} \\
+White plants a central wedge with \mbox{1.~d4} and challenges d5 via \mbox{2.~c4}, controlling e5 and c5 as future outposts while freeing the queen and bishop. Black holds the center with \mbox{2\dots e6}, preventing easy dissolution. After \mbox{3.~Nc3} \mbox{Nf6} and the pin \mbox{4.~Bg5}, Black plays \mbox{4\dots Nbd7} (Diagram 1), keeping the c-pawn free while setting a tactical snare.
+
+\vspace{0.15cm}
+\noindent\textbf{5. e3 c6 6. a3! Be7 7. Qc2! O-O} \\
+Ignoring the trap \mbox{5.~cxd5} \mbox{exd5} \mbox{6.~Nxd5?} \mbox{Nxd5!} \mbox{7.~Bxd8} \mbox{Bb4+}, White solidifies d4 via \mbox{5.~e3}. After \mbox{5\dots c6}, \mbox{6.~a3!} blocks \mbox{\dots Bb4} pins. Stationing \mbox{7.~Qc2!} guards e4 and pressures the c-file. Black castles (\mbox{7\dots O-O}) instead of striking back via \mbox{7\dots dxc4} \mbox{8.~Bxc4} \mbox{e5!}, since \mbox{7\dots Ne4} loses a pawn to \mbox{8.~Bxe7} \mbox{Qxe7} \mbox{9.~Nxe4}.
+
+\vspace{0.15cm}
+\noindent\textbf{8. Nf3 a6 9. Rd1! Re8} \\
+White completes central control with \mbox{8.~Nf3}, preventing \mbox{\dots e5}. Black plays \mbox{8\dots a6} (Diagram 2), preparing \mbox{\dots dxc4}, \mbox{\dots b5}, and \mbox{\dots Bb7}. White meets flank preparation centrally with \mbox{9.~Rd1!} against \mbox{9\dots Re8}.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch18_d002.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 1: Position after 4\dots Nbd7}
+
+\vspace{0.35cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch18_d003.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 2: Position after 8\dots a6}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 2: Blocking the Liberating c-Pawn Break (Moves 10-16)
+% =========================================================================
+\section*{2. Blocking the Liberating c-Pawn Break}
+\addcontentsline{toc}{section}{2. Blocking the Liberating c-Pawn Break}
+
+Trading off pieces controlling c5 tightens a suffocating queenside blockade; retaining e4 as an open piece springboard preserves initiative.
+
+\vspace{0.15cm}
+\begin{multicols}{2}
+
+\noindent\textbf{10. Bd3 dxc4 11. Bxc4 b5 12. Bd3! h6} \\
+Developing cleanly via \mbox{10.~Bd3}, White completes mobilization before looking for combinations. Black trades (\mbox{10\dots dxc4} \mbox{11.~Bxc4}) and pushes \mbox{11\dots b5} (Diagram 3) to prepare \mbox{\dots Bb7}. Retreating to \mbox{12.~Bd3!} eyes h7 and stops \mbox{12\dots c5} via \mbox{13.~dxc5} \mbox{Bxc5} \mbox{14.~Bxh7+}, forcing \mbox{12\dots h6}.
+
+\vspace{0.15cm}
+\noindent\textbf{13. Bxf6! Nxf6 14. O-O Bb7} \\
+White executes the strategic masterstroke \mbox{13.~Bxf6!}, giving up the bishop pair so a black knight no longer reinforces c5. Following \mbox{13\dots Nxf6} and \mbox{14.~O-O}, Black develops \mbox{14\dots Bb7}, unable to play \mbox{14\dots c5} because \mbox{15.~dxc5} \mbox{Bxc5} \mbox{16.~Bh7+} wins the queen along the open d-file.
+
+\vspace{0.15cm}
+\noindent\textbf{15. Ne4! Nxe4 16. Bxe4 f5!} \\
+Clearing the c-file and utilizing e4 as a springboard, White leaps in via \mbox{15.~Ne4!} to freeze c5. After \mbox{15\dots Nxe4} \mbox{16.~Bxe4} (Diagram 4), \mbox{16\dots c5} drops the b7-bishop, so Black is compelled to weaken the kingside with \mbox{16\dots f5!} rather than permit \mbox{17.~Ne5} and \mbox{18.~Rc1}.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch18_d004.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 3: Position after 11\dots b5}
+
+\vspace{0.35cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{Black to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch18_d007.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 4: Position after 16. Bxe4}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 3: Nailing Down the Queenside (Moves 17-23)
+% =========================================================================
+\section*{3. Nailing Down the Queenside}
+\addcontentsline{toc}{section}{3. Nailing Down the Queenside}
+
+Consolidating control over c5 locks the enemy queenside permanently; subtle piece maneuvers win central pawns before aligning the final battery.
+
+\vspace{0.15cm}
+\begin{multicols}{2}
+
+\noindent\textbf{17. Bd3 Qb6 18. Rc1 Rac8 19. b4!} \\
+Retreating calmly to \mbox{17.~Bd3} avoids the pin \mbox{17.~Bxc6} \mbox{Rc8}. Facing \mbox{17\dots Qb6}, White doubles pressure on c5 via \mbox{18.~Rc1}. Even after \mbox{18\dots Rac8} (Diagram 5), White nails down Black's backward pawn forever with \mbox{19.~b4!}, cementing strategic domination across the entire queenside wing.
+
+\vspace{0.15cm}
+\noindent\textbf{19\dots Qd8 20. Ne5! a5 21. Qb3! Bd6} \\
+Stepping back (\mbox{19\dots Qd8}), Black braces for \mbox{20.~Ne5!}, which threatens \mbox{21.~f4}, \mbox{22.~Be2}, and \mbox{23.~Bf3} to crush c6. Black attacks b4 via \mbox{20\dots a5} (Diagram 6). White bypasses \mbox{21.~bxa5} (\mbox{21\dots c5}) to play \mbox{21.~Qb3!}, winning material since \mbox{21\dots Qd5} drops a pawn after \mbox{22.~Qxd5} \mbox{exd5} \mbox{23.~Bxf5}, forcing \mbox{21\dots Bd6}.
+
+\vspace{0.15cm}
+\noindent\textbf{22. Bxf5! Qf6 23. Bb1! Bxe5} \\
+Harvesting a loose pawn via \mbox{22.~Bxf5!} triggers Black's double attack \mbox{22\dots Qf6}. White drops smoothly to \mbox{23.~Bb1!} to erect an irresistible \mbox{Qc2/Bb1} battery aimed at h7, forcing Black to capture the dominant knight via \mbox{23\dots Bxe5} to regain material.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch18_d008.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 5: Position after 18\dots Rac8}
+
+\vspace{0.35cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch18_d009.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 6: Position after 20\dots a5}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 4: The Queenside Wedge & Kingside Invasion (Moves 24-29)
+% =========================================================================
+\section*{4. The Queenside Wedge \& Kingside Invasion}
+\addcontentsline{toc}{section}{4. The Queenside Wedge \& Kingside Invasion}
+
+Refusing dubious wing pawns maintains a paralyzing file bind; a quiet diagonal queen retreat sets up decisive light-square checkmate.
+
+\vspace{0.15cm}
+\begin{multicols}{2}
+
+\noindent\textbf{24. dxe5 Qxe5 25. Rc5! a4 26. Qa2!} \\
+After \mbox{24.~dxe5} \mbox{Qxe5}, spurning weak \mbox{25.~bxa5} in favor of \mbox{25.~Rc5!} plants a paralyzing rook wedge that can never be dislodged. Black gains a tempo on the a-pawn via \mbox{25\dots a4} (Diagram 7). Avoiding immediate \mbox{26.~Qc2} (which meets \mbox{26\dots Qf6} with either \mbox{27.~Qh7+} \mbox{Kf7} or \mbox{27.~e4} \mbox{e5}), White uncorks \mbox{26.~Qa2!}, pinning Black's e-pawn along the a2--g8 diagonal!
+
+\vspace{0.15cm}
+\noindent\textbf{26\dots Qd6 27. Qc2! Rcd8} \\
+Now \mbox{26\dots Qf6} collapses to \mbox{27.~e4!} \mbox{Rcd8} \mbox{28.~e5} \mbox{Qf4} \mbox{29.~Qc2} \mbox{Qg5} \mbox{30.~f4} \mbox{Qg4} \mbox{31.~Rc3}, so Black tries \mbox{26\dots Qd6}. White aligns the decisive battery with \mbox{27.~Qc2!}, and after \mbox{27\dots Rcd8} (Diagram 8; \mbox{27\dots e5} falls to \mbox{28.~Qh7+} \mbox{Kf7} \mbox{29.~f4} \mbox{e4} \mbox{30.~Ba2+}), Black has no kingside defense.
+
+\vspace{0.15cm}
+\noindent\textbf{28. Qh7+ Kf8 29. Bg6! (1--0)} \\
+White invades cleanly with \mbox{28.~Qh7+} \mbox{Kf8} (if \mbox{28\dots Kf7}, \mbox{29.~f4} wins by storm) and locks the king inside via \mbox{29.~Bg6!}. Facing \mbox{30.~Qh8+} \mbox{Ke7} \mbox{31.~Qxg7\#}, Black resigned at once.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch18_d010.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 7: Position after 25\dots a4}
+
+\vspace{0.35cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch18_d011.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 8: Position after 27\dots Rcd8}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 5: Analytical Synopsis & Review Questions
+% =========================================================================
+\section*{5. Analytical Synopsis \& Review Questions}
+\addcontentsline{toc}{section}{5. Analytical Synopsis \& Review Questions}
+
+\begin{tcolorbox}[colback=black!2!white, colframe=black!50!white, title=Model Game Scorecard]
+\begin{tabularx}{\linewidth}{l X l X}
+\textbf{White:} & Noteboom & \textbf{Black:} & Doesburgh \\
+\textbf{Event:} & Netherlands, 1931 & \textbf{Opening:} & Queen's Gambit Declined (D61) \\
+\textbf{Result:} & 1--0 (White wins) & \textbf{Moves:} & 29 moves (57 ply) \\
+\end{tabularx}
+\end{tcolorbox}
+
+\vspace{0.20cm}
+\begin{tcolorbox}[colback=black!2!white, colframe=black!45!white, title=Complete Game Score]
+\small\raggedright
+\mbox{1.~d4 d5} \quad \mbox{2.~c4 e6} \quad \mbox{3.~Nc3 Nf6} \quad \mbox{4.~Bg5 Nbd7} \quad \mbox{5.~e3 c6} \quad \mbox{6.~a3 Be7} \quad \mbox{7.~Qc2 O-O} \quad \mbox{8.~Nf3 a6} \quad \mbox{9.~Rd1 Re8} \quad \mbox{10.~Bd3 dxc4} \quad \mbox{11.~Bxc4 b5} \quad \mbox{12.~Bd3 h6} \quad \mbox{13.~Bxf6 Nxf6} \quad \mbox{14.~O-O Bb7} \quad \mbox{15.~Ne4 Nxe4} \quad \mbox{16.~Bxe4 f5} \quad \mbox{17.~Bd3 Qb6} \quad \mbox{18.~Rc1 Rac8} \quad \mbox{19.~b4 Qd8} \quad \mbox{20.~Ne5 a5} \quad \mbox{21.~Qb3 Bd6} \quad \mbox{22.~Bxf5 Qf6} \quad \mbox{23.~Bb1 Bxe5} \quad \mbox{24.~dxe5 Qxe5} \quad \mbox{25.~Rc5 a4} \quad \mbox{26.~Qa2! Qd6} \quad \mbox{27.~Qc2 Rcd8} \quad \mbox{28.~Qh7+ Kf8} \quad \mbox{29.~Bg6!} \textbf{1--0}
+\end{tcolorbox}
+
+\vspace{0.25cm}
+\subsection*{Key Conceptual Questions}
+
+\begin{enumerate}[leftmargin=1.8em, itemsep=4pt]
+    \item \textbf{Why did White willingly surrender the bishop pair with \mbox{13.~Bxf6!}?} \\
+    Black's knight on d7 helped support \mbox{\dots c5}. By eliminating it on f6, White forced Black to tie down minor pieces defending c5 and rendered Black's b7-bishop permanently passive behind c6.
+
+    \item \textbf{What strategic principle guided \mbox{25.~Rc5!} instead of capturing on a5?} \\
+    Winning the wing pawn with \mbox{25.~bxa5} created doubled isolated a-pawns while freeing Black's queenside. Planting \mbox{25.~Rc5!} jammed Black's entire queenside permanently and yielded time for a kingside storm.
+
+    \item \textbf{Why was \mbox{26.~Qa2!} vastly stronger than retreating straight to \mbox{26.~Qc2}?} \\
+    After \mbox{26.~Qc2} \mbox{Qf6}, Black stopped \mbox{27.~e4} with \mbox{27\dots e5}. Stepping onto \mbox{26.~Qa2!} pinned Black's e-pawn along the a2--g8 diagonal, making \mbox{27.~e4} \mbox{e5} unplayable and setting up an unstoppable battery.
+
+    \item \textbf{How could Black have sought more active play at move 7?} \\
+    Instead of passive \mbox{7\dots O-O}, striking promptly with \mbox{7\dots dxc4} \mbox{8.~Bxc4} \mbox{e5!} challenged White's central dominance and opened lines for the shut-in c8-bishop.
+\end{enumerate}
+
+\vspace{0.20cm}
+\begin{tcolorbox}[colback=black!3!white, colframe=black!60!white, title=Master Class Takeaways]
+\small\raggedright
+\textbf{1. Concrete Positional Priorities:} Never cling mechanically to rules like keeping two bishops if trading one locks down the enemy queenside forever (\mbox{13.~Bxf6!}).
+
+\vspace{1.5pt}
+\textbf{2. Keep Central Squares Free:} Using e4 as a piece springboard (\mbox{15.~Ne4!}) rather than clogging it early generates decisive tactical flexibility.
+
+\vspace{1.5pt}
+\textbf{3. Geometry Before Attack:} Aligning a diagonal pin first (\mbox{26.~Qa2!}) transforms a hopeful wing attack into a forced checkmate.
+\end{tcolorbox}
+
+\vfill
+\begin{center}
+\small\textit{End of Part 02 --- Game 18 --- Noteboom vs.\ Doesburgh (Netherlands 1931)}
+\end{center}
+
+\end{document}
