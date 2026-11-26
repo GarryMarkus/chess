@@ -1,0 +1,199 @@
+{
+  "ch15_d001": {
+    "fen": "r1bqkb1r/pppp1ppp/2n2n2/1B2p3/4P3/5N2/PPPP1PPP/RNBQ1RK1 b kq - 5 4",
+    "to_move": "Black",
+    "title": "Game 15: Alekhine – Poindle (after 4.O-O)",
+    "source": "Part 01 (The Kingside Attack), Game 15 (Vienna 1936)",
+    "lines": [
+      [
+        "Nxe4",
+        "d4",
+        "Nd6",
+        "dxe5",
+        "Nxb5",
+        "a4"
+      ],
+      [
+        "Nxe4",
+        "d4",
+        "Be7"
+      ]
+    ]
+  },
+  "ch15_d002": {
+    "fen": "r1bqkb1r/pppp1ppp/2n5/1n2P3/P7/5N2/1PP2PPP/RNBQ1RK1 b kq - 0 7",
+    "to_move": "Black",
+    "title": "Game 15: Alekhine – Poindle (after 7.a4)",
+    "source": "Part 01 (The Kingside Attack), Game 15 (Vienna 1936)",
+    "lines": [
+      [
+        "Nd6",
+        "exd6",
+        "Bxd6"
+      ],
+      [
+        "Nbd4",
+        "Nxd4",
+        "Nxd4",
+        "Qxd4",
+        "d5"
+      ]
+    ]
+  },
+  "ch15_d003": {
+    "fen": "r1bqk2r/pppp1ppp/2nb4/8/P7/5N2/1PP2PPP/RNBQ1RK1 w kq - 0 9",
+    "to_move": "White",
+    "title": "Game 15: Alekhine – Poindle (after 8...Bxd6)",
+    "source": "Part 01 (The Kingside Attack), Game 15 (Vienna 1936)",
+    "lines": [
+      [
+        "Ng5",
+        "Be7",
+        "Qh5",
+        "g6",
+        "Qh6",
+        "Bf8",
+        "Re1+",
+        "Ne7"
+      ]
+    ]
+  },
+  "ch15_d004": {
+    "fen": "r1bqkb1r/ppppnp1p/6pQ/6N1/P7/8/1PP2PPP/RNB1R1K1 w kq - 4 13",
+    "to_move": "White",
+    "title": "Game 15: Alekhine – Poindle (after 12...Ne7)",
+    "source": "Part 01 (The Kingside Attack), Game 15 (Vienna 1936)",
+    "lines": [
+      [
+        "Ne4",
+        "f5",
+        "Nf6+",
+        "Kf7",
+        "Qh4"
+      ],
+      [
+        "Ne4",
+        "Bxh6",
+        "Nf6+",
+        "Kf8",
+        "Bxh6#"
+      ],
+      [
+        "Ne4",
+        "Nf5",
+        "Nf6#"
+      ]
+    ]
+  },
+  "ch15_d005": {
+    "fen": "r1bq1k1r/ppppn1b1/5Npp/5pB1/P1Q5/8/1PP2PPP/RN2R1K1 w - - 2 18",
+    "to_move": "White",
+    "title": "Game 15: Alekhine – Poindle (after 17...Kf8)",
+    "source": "Part 01 (The Kingside Attack), Game 15 (Vienna 1936)",
+    "lines": [
+      [
+        "Rxe7",
+        "Qxe7",
+        "Nh7+",
+        "Rxh7",
+        "Bxe7+",
+        "Kxe7"
+      ],
+      [
+        "Rxe7",
+        "Kxe7",
+        "Nd5+",
+        "Kd6",
+        "Nxe7"
+      ]
+    ]
+  },
+  "ch15_d006": {
+    "fen": "r1b5/ppppk1br/6pp/5p2/P1Q5/8/1PP2PPP/RN4K1 w - - 0 21",
+    "to_move": "White",
+    "title": "Game 15: Alekhine – Poindle (after 20...Kxe7)",
+    "source": "Part 01 (The Kingside Attack), Game 15 (Vienna 1936)",
+    "lines": [
+      [
+        "Qxc7",
+        "Bxb2",
+        "Ra2",
+        "Bf6",
+        "c4",
+        "Kf7",
+        "Re2",
+        "Rh8"
+      ],
+      [
+        "Qg8",
+        "Kf6",
+        "Qxh7",
+        "Kf7",
+        "Nc3",
+        "d6",
+        "Re1"
+      ]
+    ]
+  },
+  "ch15_d007": {
+    "fen": "r1b4r/ppQp1k2/5bpp/5p2/P1P5/8/4RPPP/1N4K1 w - - 3 25",
+    "to_move": "White",
+    "title": "Game 15: Alekhine – Poindle (after 24...Rh8)",
+    "source": "Part 01 (The Kingside Attack), Game 15 (Vienna 1936)",
+    "lines": [
+      [
+        "Qd6",
+        "a5",
+        "Nc3",
+        "Ra6",
+        "Qd5+",
+        "Kg7",
+        "Nb5"
+      ]
+    ]
+  },
+  "ch15_d008": {
+    "fen": "2b4r/1p1p1k2/r4bpp/p2Q1p2/P1P5/2N5/4RPPP/6K1 b - - 3 27",
+    "to_move": "Black",
+    "title": "Game 15: Alekhine – Poindle (after 27.Qd5+)",
+    "source": "Part 01 (The Kingside Attack), Game 15 (Vienna 1936)",
+    "lines": [
+      [
+        "Kg7",
+        "Nb5",
+        "Re6",
+        "Nd6",
+        "Rd8",
+        "Kf1"
+      ],
+      [
+        "Kf8",
+        "Nb5",
+        "Re6",
+        "Rxe6",
+        "dxe6",
+        "Qc5+",
+        "Kg7",
+        "Qc7+"
+      ]
+    ]
+  },
+  "ch15_d009": {
+    "fen": "2b4r/1p1p2k1/r4bpp/pN1Q1p2/P1P5/8/4RPPP/6K1 b - - 5 28",
+    "to_move": "Black",
+    "title": "Game 15: Alekhine – Poindle (after 28.Nb5)",
+    "source": "Part 01 (The Kingside Attack), Game 15 (Vienna 1936)",
+    "lines": [
+      [
+        "Re6",
+        "Nd6",
+        "Rd8",
+        "Kf1",
+        "Kf8",
+        "Nxc8",
+        "Rxc8",
+        "Qxd7+"
+      ]
+    ]
+  }
+}
