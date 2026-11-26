@@ -1,0 +1,356 @@
+\documentclass[11pt,twoside]{article}
+\usepackage[a4paper, margin=1.8cm]{geometry}
+\usepackage{fontspec}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+\usepackage{tocloft}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{tcolorbox}
+\usepackage{chess_macros}
+
+\raggedright
+\pagestyle{plain}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\renewcommand{\diagramscale}{0.82\linewidth}
+\setlength{\columnsep}{0.9cm}
+
+% Dotted leaders and depth for Table of Contents
+\setcounter{tocdepth}{2}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftsubsecleader}{\cftdotfill{\cftdotsep}}
+\setlength{\cftbeforesecskip}{8pt plus 2pt minus 1pt}
+\setlength{\cftbeforesubsecskip}{4pt plus 1pt minus 1pt}
+
+\begin{document}
+
+% Clean cover page standard (hierarchical sortable labeling):
+% MODULE_TITLE = "Part 02 --- Game 17"
+% GAME_MATCHUP  = "Pillsbury vs. Mason"
+% GAME_METADATA = "The Queen's Pawn Opening \textbullet\ Queen's Gambit Declined (D63) --- Hastings 1895"
+% Author credit strictly "Garry Markus" with zero external book title or source author.
+\begin{titlepage}
+    \centering
+    \vspace*{7.2cm}
+    {\huge \textbf{Part 02 --- Game 17}\par}
+    \vspace{0.7cm}
+    {\LARGE \textbf{Pillsbury vs.\ Mason}\par}
+    \vspace{0.4cm}
+    {\large The Queen's Pawn Opening \textbullet\ Queen's Gambit Declined (D63) --- Hastings 1895\par}
+    \vspace{1.5cm}
+    {\Large Garry Markus\par}
+    \vfill
+\end{titlepage}
+
+\clearpage
+\pagenumbering{roman}
+\tableofcontents
+
+\vspace{0.7cm}
+\section*{Game Overview \& Pedagogical Themes}
+\addcontentsline{toc}{section}{Game Overview \& Pedagogical Themes}
+
+This immortal 36-move triumph from Hastings 1895 ranks as one of the clearest blueprints in chess literature for dominating an open c-file in the Queen's Gambit Declined. Establishing his trademark bishop pin via \mbox{4.~Bg5!}, White turns the opening into a relentless positional squeeze on Black's queenside. Instead of challenging the center promptly with \mbox{\dots c5}, Black opts for a passive queenside fianchetto (\mbox{5\dots b6}) and seals the long diagonal shut after \mbox{12.~Nxd5} \mbox{exd5}.
+
+Flashing the bishop onto \mbox{13.~Bb5!}, White doubles rooks down the c-file, freezes Black's backward c6-pawn in place via \mbox{16.~Rfc1}, trades off Black's defensive light-squared bishop (\mbox{17.~Ba6!}), and piles overwhelming pressure until the doomed pawn collapses on move 20. White then simplifies smoothly into a winning rook-and-knight endgame, avoids subtle tactical pitfalls and perpetual-check traps, and pushes connected queenside passed pawns home to victory.
+
+\begin{itemize}[leftmargin=1.5em]
+    \item \textbf{The Active Bishop Pin (\mbox{4.~Bg5!}):} Developing the dark-squared bishop outside the pawn chain ties Black's kingside knight down immediately and gives the Queen's Gambit dynamic teeth.
+    \item \textbf{The Crucial Omission of \mbox{\dots c5} (\mbox{5\dots b6} to \mbox{15\dots Nf6}):} Neglecting central counterplay leaves Black with a permanent backward target on c6 and a blocked bishop along the a8--h1 diagonal.
+    \item \textbf{Fixing \& Eliminating Defenders (\mbox{16.~Rfc1} to \mbox{19.~Ne5!}):} White clamps the c-pawn in place, eliminates Black's defensive bishop via \mbox{17.~Ba6!}, and brings a third attacker against two defenders.
+    \item \textbf{Precision Endgame Simplification (\mbox{23.~Rxd6} to \mbox{28.~g4}):} Trading rooks to keep an extra pawn while neutralizing counterplay along the c-file turns a middlegame squeeze into a technical victory.
+    \item \textbf{Cold-Blooded Calculation (\mbox{34.~a4!} to \mbox{36.~a6!}):} Resisting plausible pawn pushes that allow perpetual check, White marches the connected passed pawns calmly forward to promote.
+\end{itemize}
+
+\clearpage
+\pagenumbering{arabic}
+\setcounter{page}{1}
+
+% =========================================================================
+% Section 1: Classical Queen's Gambit Setup (Moves 1-7)
+% =========================================================================
+\section*{1. Classical Queen's Gambit Setup}
+\addcontentsline{toc}{section}{1. Classical Queen's Gambit Setup}
+
+Deploying the dark-squared bishop actively to g5 initiates sustained queenside pressure; neglecting the liberating c-pawn advance invites file domination.
+
+\vspace{0.15cm}
+\begin{multicols}{2}
+
+\noindent\textbf{1. d4 d5 2. c4 e6 3. Nc3 Nf6} \\
+White opens \mbox{1.~d4}, controlling e5 and c5 behind a safe queen shield, and after \mbox{1\dots d5} offers the Queen's Gambit with \mbox{2.~c4}, seeking to dismantle Black's center and open the c-file. Black supports d5 solidly via \mbox{2\dots e6} rather than surrendering the center with \mbox{2\dots dxc4} or permitting central expansion after \mbox{2\dots Nf6}. Both sides deploy knights naturally toward central squares with \mbox{3.~Nc3} \mbox{Nf6}.
+
+\vspace{0.15cm}
+\noindent\textbf{4. Bg5! Be7 5. Nf3 b6} \\
+White applies sharp pressure with \mbox{4.~Bg5!}, threatening \mbox{5.~cxd5} \mbox{exd5} \mbox{6.~Bxf6} \mbox{Qxf6} \mbox{7.~Nxd5} to win a pawn or shatter Black's kingside structure. Black unpins cleanly via \mbox{4\dots Be7} (Diagram 1). White plants the king's knight at f3 to control e5 (the hallmark of the Pillsbury Attack), whereupon Black adopts an early fianchetto (\mbox{5\dots b6}) instead of preparing the vital \mbox{\dots c5} central counter-strike to free the queenside.
+
+\vspace{0.15cm}
+\noindent\textbf{6. e3 Bb7 7. Rc1 dxc4} \\
+White reinforces d4 with \mbox{6.~e3}, freeing the king's bishop, and Black completes the fianchetto with \mbox{6\dots Bb7} (Diagram 2). Hurrying the queen's rook onto the c-file via \mbox{7.~Rc1} anticipates future file opening. Waiting until White's bishop must spend a turn recapturing, Black exchanges in the center via \mbox{7\dots dxc4} to clear the long diagonal.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch17_d002.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 1: Position after 4\dots Be7}
+
+\vspace{0.35cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch17_d004.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 2: Position after 6\dots Bb7}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 2: Opening the c-File & Locking the Diagonal (Moves 8-14)
+% =========================================================================
+\section*{2. Opening the c-File \& Locking the Diagonal}
+\addcontentsline{toc}{section}{2. Opening the c-File \& Locking the Diagonal}
+
+Timed piece exchanges reshape the pawn center favorably; sealing the enemy bishop behind its own d-pawn unleashes overwhelming c-file pressure.
+
+\vspace{0.15cm}
+\begin{multicols}{2}
+
+\noindent\textbf{8. Bxc4 Nbd7! 9. O-O O-O 10. Qe2} \\
+White recaptures actively with \mbox{8.~Bxc4} (Diagram 3). Black develops \mbox{8\dots Nbd7!}, sensibly avoiding c6 so the c-pawn stays mobile. After both monarchs castle safely (\mbox{9.~O-O} \mbox{O-O}), White stations \mbox{10.~Qe2}, reinforcing e4, clearing d1, and restraining queenside simplification.
+
+\vspace{0.15cm}
+\noindent\textbf{10\dots Nd5 11. Bxe7 Qxe7 12. Nxd5 exd5} \\
+Black jumps into the center with \mbox{10\dots Nd5} seeking exchanges. Rejecting passive \mbox{11.~Bf4}, White trades bishops via \mbox{11.~Bxe7} \mbox{Qxe7} (since \mbox{11\dots Nxc3} drops a pawn to \mbox{12.~Bxd8} \mbox{Nxe2+} \mbox{13.~Bxe2} \mbox{Rfxd8} \mbox{14.~Rxc7}) and simplifies knights with \mbox{12.~Nxd5!}. Black is forced to play \mbox{12\dots exd5} (Diagram 4), burying the b7-bishop behind a rigid pawn barrier.
+
+\vspace{0.15cm}
+\noindent\textbf{13. Bb5! Qd6 14. Rc2 c6} \\
+Pouncing instantly down the opened file, White plays \mbox{13.~Bb5!}, targeting c7. Pushing \mbox{13\dots c5} drops a pawn to \mbox{14.~Bxd7} \mbox{Qxd7} \mbox{15.~dxc5} \mbox{bxc5} \mbox{16.~Rxc5}. Black defends via \mbox{13\dots Qd6}, White prepares to double rooks with \mbox{14.~Rc2}, and Black nudges the bishop with \mbox{14\dots c6}.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{Black to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch17_d005.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 3: Position after 8. Bxc4}
+
+\vspace{0.35cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch17_d008.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 4: Position after 12\dots exd5}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 3: Fixing the Target & Winning the c-Pawn (Moves 15-22)
+% =========================================================================
+\section*{3. Fixing the Target \& Winning the c-Pawn}
+\addcontentsline{toc}{section}{3. Fixing the Target \& Winning the c-Pawn}
+
+Once the enemy fails to execute the freeing pawn break, doubling heavy pieces and eliminating minor defenders forces collapse along the file.
+
+\vspace{0.15cm}
+\begin{multicols}{2}
+
+\noindent\textbf{15. Bd3 Nf6 16. Rfc1 Rac8} \\
+Preferring \mbox{15.~Bd3} (Diagram 5) to passive \mbox{15.~Ba4} \mbox{b5} \mbox{16.~Bb3} \mbox{a5}, White keeps kingside diagonals open. Black brings the knight back via \mbox{15\dots Nf6}, missing a final chance to challenge the center with \mbox{15\dots c5!}. White doubles rooks cleanly (\mbox{16.~Rfc1}), fixing c6 forever since \mbox{16\dots c5} loses a pawn to \mbox{17.~dxc5} \mbox{bxc5} \mbox{18.~Rxc5}. Black reinforces with \mbox{16\dots Rac8}.
+
+\vspace{0.15cm}
+\noindent\textbf{17. Ba6! Bxa6 18. Qxa6 Rc7} \\
+White executes the textbook maneuver \mbox{17.~Ba6!}, trading off Black's light-squared bishop defending c6 (if \mbox{17\dots Rc7}, \mbox{18.~Bxb7} \mbox{Rxb7} \mbox{19.~Rxc6}). Advancing \mbox{18.~Qxa6} (Diagram 6) hits a7 directly and c6 indirectly. Black guards the seventh rank cleanly with \mbox{18\dots Rc7}.
+
+\vspace{0.15cm}
+\noindent\textbf{19. Ne5! c5 20. Rxc5 Rxc5 21. Rxc5 Nd7 22. Rc6! Nb8} \\
+White adds a third attacker via \mbox{19.~Ne5!}. Since \mbox{19\dots Rfc8} loses after \mbox{20.~Nxc6} \mbox{Rxc6} \mbox{21.~Qxc8+!}, Black jettisons the pawn with \mbox{19\dots c5}. White captures cleanly (\mbox{20.~Rxc5} \mbox{Rxc5} \mbox{21.~Rxc5}) and parries \mbox{21\dots Nd7} with \mbox{22.~Rc6!}, forcing \mbox{22\dots Nb8} rather than \mbox{22\dots Qe7} \mbox{23.~Rc7}.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{Black to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch17_d009.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 5: Position after 15. Bd3}
+
+\vspace{0.35cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{Black to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch17_d010.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 6: Position after 18. Qxa6}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 4: Endgame Transition & Knight Domination (Moves 23-29)
+% =========================================================================
+\section*{4. Endgame Transition \& Knight Domination}
+\addcontentsline{toc}{section}{4. Endgame Transition \& Knight Domination}
+
+Simplifying with an extra pawn cuts away counterplay; patient restraint prevents enemy rooks from activating along open central files.
+
+\vspace{0.15cm}
+\begin{multicols}{2}
+
+\noindent\textbf{23. Rxd6 Nxa6 24. Nc6! g6 25. Nxa7 Ra8} \\
+Trading queens cleanly via \mbox{23.~Rxd6} \mbox{Nxa6} (Diagram 7), White plays the subtle master stroke \mbox{24.~Nc6!} rather than snapping d5 and ceding the open c-file to Black's rook. Notice that \mbox{24\dots Rc8} loses on the spot to the knight fork \mbox{25.~Ne7+}. After \mbox{24\dots g6} creates king air, White scoops up \mbox{25.~Nxa7}, compelling \mbox{25\dots Ra8}.
+
+\vspace{0.15cm}
+\noindent\textbf{26. Nc6 Kg7 27. a3! Rc8} \\
+White retreats cleanly (\mbox{26.~Nc6}), still policing c8 with the same tactical fork threat. Following \mbox{26\dots Kg7}, White secures a2 via \mbox{27.~a3!}, denying Black's knight the b4-square and sidestepping \mbox{27.~Rxd5} \mbox{Rc8} \mbox{28.~Rd6} \mbox{Nb4}. Black finally occupies the coveted c-file with \mbox{27\dots Rc8}, threatening \mbox{28\dots Nb8}.
+
+\vspace{0.15cm}
+\noindent\textbf{28. g4 Nc7 29. Ne7! Rb8} \\
+Giving the king air via \mbox{28.~g4} foils back-rank traps while maintaining queenside threats. Facing \mbox{29.~Ne7} \mbox{Rc1+} \mbox{30.~Kg2} \mbox{Rb1} \mbox{31.~Rxb6}, Black blocks the rook awkwardly via \mbox{28\dots Nc7}. White leaps in anyway with \mbox{29.~Ne7!} (Diagram 8), driving Black's rook onto \mbox{29\dots Rb8} to cling to b6.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch17_d011.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 7: Position after 23\dots Nxa6}
+
+\vspace{0.35cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{Black to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch17_d013.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 8: Position after 29. Ne7}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 5: Harvesting Pawns & Precise Conversion (Moves 30-36)
+% =========================================================================
+\section*{5. Harvesting Pawns \& Precise Conversion}
+\addcontentsline{toc}{section}{5. Harvesting Pawns \& Precise Conversion}
+
+Maintaining active seventh-rank pressure harvests lingering weak pawns; sidestepping late perpetual-check traps lets connected passed pawns decide calmly.
+
+\vspace{0.15cm}
+\begin{multicols}{2}
+
+\noindent\textbf{30. Rd7! Ne6 31. Nxd5 Rc8} \\
+Keeping the tension high rather than simplifying lazily with \mbox{30.~Nxd5}, White invades via \mbox{30.~Rd7!}. Forced to flee because \mbox{30\dots Rb7} drops a piece to \mbox{31.~Nxd5}, Black plays \mbox{30\dots Ne6}. White sweeps off \mbox{31.~Nxd5} (Diagram 9), creating a passed d-pawn while maintaining seventh-rank control against \mbox{31\dots Rc8}.
+
+\vspace{0.15cm}
+\noindent\textbf{32. Nxb6 Rc2 33. b4 Ng5} \\
+Collecting a fourth pawn via \mbox{32.~Nxb6} produces three connected passed queenside pawns! Even though Black plants a rook on the seventh rank (\mbox{32\dots Rc2}), White calmly pushes \mbox{33.~b4}. Seeking last-ditch counterplay against White's unguarded king, Black hops forward with \mbox{33\dots Ng5} (Diagram 10).
+
+\vspace{0.15cm}
+\noindent\textbf{34. a4! Ne4 35. a5! Nxf2 36. a6! (1--0)} \\
+Resisting the tempting \mbox{34.~f4}, which permits a perpetual-check draw after \mbox{34\dots Nf3+} \mbox{35.~Kf1} \mbox{Rd2!} \mbox{36.~Nc4} \mbox{Nxh2+} \mbox{37.~Kg1} \mbox{Nf3+}, White pushes \mbox{34.~a4!} calmly. Ignoring \mbox{34\dots Ne4} and \mbox{35\dots Nxf2} alike, White advances \mbox{35.~a5!} and \mbox{36.~a6!}. Since \mbox{36\dots Nh3+} is met securely by \mbox{37.~Kf1}, Black resigned at once.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{Black to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch17_d014.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 9: Position after 31. Nxd5}
+
+\vspace{0.35cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch17_d015.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 10: Position after 33\dots Ng5}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 6: Analytical Synopsis & Review Questions
+% =========================================================================
+\section*{6. Analytical Synopsis \& Review Questions}
+\addcontentsline{toc}{section}{6. Analytical Synopsis \& Review Questions}
+
+\begin{tcolorbox}[colback=black!2!white, colframe=black!50!white, title=Model Game Scorecard]
+\begin{tabularx}{\linewidth}{l X l X}
+\textbf{White:} & Pillsbury & \textbf{Black:} & Mason \\
+\textbf{Event:} & Hastings, 1895 & \textbf{Opening:} & Queen's Gambit Declined (D63) \\
+\textbf{Result:} & 1--0 (White wins) & \textbf{Moves:} & 36 moves (71 ply) \\
+\end{tabularx}
+\end{tcolorbox}
+
+\vspace{0.18cm}
+\begin{tcolorbox}[colback=black!2!white, colframe=black!45!white, title=Complete Game Score]
+\small\raggedright
+\mbox{1.~d4 d5} \quad \mbox{2.~c4 e6} \quad \mbox{3.~Nc3 Nf6} \quad \mbox{4.~Bg5 Be7} \quad \mbox{5.~Nf3 b6} \quad \mbox{6.~e3 Bb7} \quad \mbox{7.~Rc1 dxc4} \quad \mbox{8.~Bxc4 Nbd7} \quad \mbox{9.~O-O O-O} \quad \mbox{10.~Qe2 Nd5} \quad \mbox{11.~Bxe7 Qxe7} \quad \mbox{12.~Nxd5 exd5} \quad \mbox{13.~Bb5 Qd6} \quad \mbox{14.~Rc2 c6} \quad \mbox{15.~Bd3 Nf6} \quad \mbox{16.~Rfc1 Rac8} \quad \mbox{17.~Ba6 Bxa6} \quad \mbox{18.~Qxa6 Rc7} \quad \mbox{19.~Ne5 c5} \quad \mbox{20.~Rxc5 Rxc5} \quad \mbox{21.~Rxc5 Nd7} \quad \mbox{22.~Rc6 Nb8} \quad \mbox{23.~Rxd6 Nxa6} \quad \mbox{24.~Nc6 g6} \quad \mbox{25.~Nxa7 Ra8} \quad \mbox{26.~Nc6 Kg7} \quad \mbox{27.~a3 Rc8} \quad \mbox{28.~g4 Nc7} \quad \mbox{29.~Ne7 Rb8} \quad \mbox{30.~Rd7 Ne6} \quad \mbox{31.~Nxd5 Rc8} \quad \mbox{32.~Nxb6 Rc2} \quad \mbox{33.~b4 Ng5} \quad \mbox{34.~a4 Ne4} \quad \mbox{35.~a5 Nxf2} \quad \mbox{36.~a6!} \textbf{1--0}
+\end{tcolorbox}
+
+\vspace{0.20cm}
+\subsection*{Key Conceptual Questions}
+
+\begin{enumerate}[leftmargin=1.8em, itemsep=3pt]
+    \item \textbf{Why did Black's omission of \mbox{\dots c5} prove strategically decisive?} \\
+    Once Black settled for \mbox{5\dots b6} and \mbox{12\dots exd5}, the backward c6-pawn stayed fixed behind the half-open c-file while the b7-bishop remained buried behind its own d5-pawn, granting White an enduring queenside bind.
+
+    \item \textbf{What strategic aim did \mbox{17.~Ba6!} serve?} \\
+    Minor pieces defending backward pawns against doubled rooks must be removed first. Exchanging off Black's b7-bishop robbed c6 of its vital protector and cleared entry for White's queen on a6.
+
+    \item \textbf{Why did White play \mbox{24.~Nc6!} instead of capturing the d5-pawn immediately?} \\
+    Snatching d5 at once with the rook handed Black the open c-file via \mbox{24\dots Rc8}. Playing \mbox{24.~Nc6!} attacked two pawns while forbidding \mbox{24\dots Rc8} because of the lethal fork \mbox{25.~Ne7+}.
+
+    \item \textbf{Why was \mbox{34.~a4!} vastly superior to driving the knight away with \mbox{34.~f4}?} \\
+    Pushing \mbox{34.~f4} let Black create an immediate perpetual-check draw with \mbox{34\dots Nf3+} \mbox{35.~Kf1} \mbox{Rd2!} \mbox{36.~Nc4} \mbox{Nxh2+} \mbox{37.~Kg1} \mbox{Nf3+}. Pushing the queenside passed pawns calmly preserved a clean win.
+\end{enumerate}
+
+\vspace{0.18cm}
+\begin{tcolorbox}[colback=black!3!white, colframe=black!60!white, title=Master Class Takeaways]
+\small\raggedright
+\textbf{1. Dominate the Half-Open c-File:} Fix backward pawns early (\mbox{16.~Rfc1}), eliminate their defenders (\mbox{17.~Ba6!}), and multiply heavy-piece pressure.
+
+\vspace{1.5pt}
+\textbf{2. Restrict Endgame Counterplay First:} Never surrender open files for hasty pawn-grabbing; keep enemy rooks shut out before harvesting material.
+
+\vspace{1.5pt}
+\textbf{3. Stay Alert Against Perpetual Check:} Verify tactical draws in winning endgames so passed pawns convert without unnecessary risk.
+\end{tcolorbox}
+
+\vfill
+\begin{center}
+\small\textit{End of Part 02 --- Game 17 --- Pillsbury vs.\ Mason (Hastings 1895)}
+\end{center}
+
+\end{document}
