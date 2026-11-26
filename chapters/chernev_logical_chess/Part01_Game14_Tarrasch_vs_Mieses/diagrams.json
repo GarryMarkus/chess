@@ -1,0 +1,186 @@
+{
+  "ch14_d001": {
+    "fen": "r1bqkbnr/pppn1ppp/4p3/8/3PN3/5N2/PPP2PPP/R1BQKB1R b KQkq - 2 5",
+    "to_move": "Black",
+    "title": "Game 14: Tarrasch – Mieses (after 5.Nf3)",
+    "source": "Part 01 (The Kingside Attack), Game 14 (Berlin 1916)",
+    "lines": [
+      [
+        "Ngf6",
+        "Bd3",
+        "Be7",
+        "O-O"
+      ],
+      [
+        "Ngf6",
+        "Bd3",
+        "Nxe4",
+        "Bxe4",
+        "Nf6",
+        "Bd3"
+      ]
+    ]
+  },
+  "ch14_d002": {
+    "fen": "r1bqk2r/pppnbppp/4pn2/8/3PN3/3B1N2/PPP2PPP/R1BQ1RK1 b kq - 6 7",
+    "to_move": "Black",
+    "title": "Game 14: Tarrasch – Mieses (after 7.O-O)",
+    "source": "Part 01 (The Kingside Attack), Game 14 (Berlin 1916)",
+    "lines": [
+      [
+        "Nxe4",
+        "Bxe4",
+        "Nf6",
+        "Bd3",
+        "b6",
+        "Ne5",
+        "O-O"
+      ]
+    ]
+  },
+  "ch14_d003": {
+    "fen": "r1bq1rk1/p1p1bppp/1p2pn2/4N3/3P4/3B4/PPP2PPP/R1BQ1RK1 w - - 2 11",
+    "to_move": "White",
+    "title": "Game 14: Tarrasch – Mieses (after 10...O-O)",
+    "source": "Part 01 (The Kingside Attack), Game 14 (Berlin 1916)",
+    "lines": [
+      [
+        "Nc6",
+        "Qd6",
+        "Qf3",
+        "Bd7",
+        "Nxe7+",
+        "Qxe7"
+      ]
+    ]
+  },
+  "ch14_d004": {
+    "fen": "r1b2rk1/p1p1bppp/1pNqpn2/8/3P4/3B4/PPP2PPP/R1BQ1RK1 w - - 4 12",
+    "to_move": "White",
+    "title": "Game 14: Tarrasch – Mieses (after 11...Qd6)",
+    "source": "Part 01 (The Kingside Attack), Game 14 (Berlin 1916)",
+    "lines": [
+      [
+        "Qf3",
+        "Bd7",
+        "Nxe7+",
+        "Qxe7"
+      ],
+      [
+        "Qf3",
+        "Bb7",
+        "Nxe7+",
+        "Qxe7",
+        "Qxb7"
+      ]
+    ]
+  },
+  "ch14_d005": {
+    "fen": "r4rk1/p1pbqppp/1p2pn2/8/3P4/3B1Q2/PPP2PPP/R1B2RK1 w - - 0 14",
+    "to_move": "White",
+    "title": "Game 14: Tarrasch – Mieses (after 13...Qxe7)",
+    "source": "Part 01 (The Kingside Attack), Game 14 (Berlin 1916)",
+    "lines": [
+      [
+        "Bg5",
+        "Rac8",
+        "Rfe1",
+        "Rfe8",
+        "Qh3"
+      ]
+    ]
+  },
+  "ch14_d006": {
+    "fen": "2r1r1k1/p1pbqppp/1p2pn2/6B1/3P4/3B3Q/PPP2PPP/R3R1K1 b - - 5 16",
+    "to_move": "Black",
+    "title": "Game 14: Tarrasch – Mieses (after 16.Qh3)",
+    "source": "Part 01 (The Kingside Attack), Game 14 (Berlin 1916)",
+    "lines": [
+      [
+        "Qd6",
+        "Bxf6",
+        "gxf6",
+        "Qh6"
+      ],
+      [
+        "h6",
+        "Bxh6",
+        "gxh6",
+        "Qxh6",
+        "Qf8",
+        "Qxf6"
+      ],
+      [
+        "g6",
+        "Qh4",
+        "Kg7",
+        "Re4"
+      ],
+      [
+        "e5",
+        "Bxf6",
+        "Bxh3",
+        "Bxe7"
+      ]
+    ]
+  },
+  "ch14_d007": {
+    "fen": "2r1r1k1/p1pb1p1p/1p1qpp1Q/8/3P4/3B4/PPP2PPP/R3R1K1 b - - 1 18",
+    "to_move": "Black",
+    "title": "Game 14: Tarrasch – Mieses (after 18.Qh6)",
+    "source": "Part 01 (The Kingside Attack), Game 14 (Berlin 1916)",
+    "lines": [
+      [
+        "f5",
+        "Re3",
+        "Qxd4",
+        "c3"
+      ]
+    ]
+  },
+  "ch14_d008": {
+    "fen": "2r1r1k1/p1pb1p1p/1p1qp2Q/5p2/3P4/3BR3/PPP2PPP/R5K1 b - - 1 19",
+    "to_move": "Black",
+    "title": "Game 14: Tarrasch – Mieses (after 19.Re3)",
+    "source": "Part 01 (The Kingside Attack), Game 14 (Berlin 1916)",
+    "lines": [
+      [
+        "Qxd4",
+        "c3"
+      ],
+      [
+        "f6",
+        "Rg3+",
+        "Kf7",
+        "Qg7#"
+      ],
+      [
+        "Kh8",
+        "Rh3",
+        "Kg8",
+        "Rg3+"
+      ]
+    ]
+  },
+  "ch14_d009": {
+    "fen": "2r1r1k1/p1pb1p1p/1p2p2Q/5p2/3q4/3BR3/PPP2PPP/R5K1 w - - 0 20",
+    "to_move": "White",
+    "title": "Game 14: Tarrasch – Mieses (after 19...Qxd4)",
+    "source": "Part 01 (The Kingside Attack), Game 14 (Berlin 1916)",
+    "lines": [
+      [
+        "c3"
+      ],
+      [
+        "c3",
+        "Qg7",
+        "Rg3"
+      ],
+      [
+        "c3",
+        "Qh8",
+        "Rg3+"
+      ]
+    ]
+  }
+}
