@@ -1,0 +1,153 @@
+{
+  "ch19_d001": {
+    "fen": "rnbqkbnr/pp2pppp/2p5/3p4/2PP4/8/PP2PPPP/RNBQKBNR w KQkq - 0 3",
+    "to_move": "White",
+    "title": "Game 19: Grünfeld – Schenkein (after 2...c6)",
+    "source": "Part 02 (The Queen's Pawn Opening), Game 19 (Vienna 1915)",
+    "lines": [
+      [
+        "Nf3",
+        "e6",
+        "e3",
+        "Nf6"
+      ]
+    ]
+  },
+  "ch19_d002": {
+    "fen": "rnbqkbnr/pp3ppp/2p1p3/3p4/2PP4/4PN2/PP3PPP/RNBQKB1R b KQkq - 0 4",
+    "to_move": "Black",
+    "title": "Game 19: Grünfeld – Schenkein (after 4.e3)",
+    "source": "Part 02 (The Queen's Pawn Opening), Game 19 (Vienna 1915)",
+    "lines": [
+      [
+        "Nf6",
+        "Bd3",
+        "Nbd7",
+        "Nbd2",
+        "Be7",
+        "O-O",
+        "Qc7"
+      ]
+    ]
+  },
+  "ch19_d003": {
+    "fen": "r1b1k2r/ppqnbppp/2p1pn2/3p4/2PP4/3BPN2/PP1N1PPP/R1BQ1RK1 w kq - 7 8",
+    "to_move": "White",
+    "title": "Game 19: Grünfeld – Schenkein (after 7...Qc7)",
+    "source": "Part 02 (The Queen's Pawn Opening), Game 19 (Vienna 1915)",
+    "lines": [
+      [
+        "e4",
+        "dxe4",
+        "Nxe4",
+        "Nxe4",
+        "Bxe4",
+        "Nf6",
+        "Bc2"
+      ]
+    ]
+  },
+  "ch19_d004": {
+    "fen": "r1b1k2r/ppq1bppp/2p1pn2/8/2PP4/5N2/PPB2PPP/R1BQ1RK1 b kq - 2 11",
+    "to_move": "Black",
+    "title": "Game 19: Grünfeld – Schenkein (after 11.Bc2)",
+    "source": "Part 02 (The Queen's Pawn Opening), Game 19 (Vienna 1915)",
+    "lines": [
+      [
+        "b6",
+        "Qe2",
+        "Bb7",
+        "Ne5",
+        "Rd8",
+        "Rd1",
+        "O-O"
+      ]
+    ]
+  },
+  "ch19_d005": {
+    "fen": "3r1rk1/pbq1bppp/1pp1pn2/4N3/2PP4/8/PPB1QPPP/R1BR2K1 w - - 6 15",
+    "to_move": "White",
+    "title": "Game 19: Grünfeld – Schenkein (after 14...O-O)",
+    "source": "Part 02 (The Queen's Pawn Opening), Game 19 (Vienna 1915)",
+    "lines": [
+      [
+        "Bf4",
+        "Bd6",
+        "c5",
+        "bxc5",
+        "dxc5"
+      ],
+      [
+        "Bf4",
+        "Qc8",
+        "Ng6"
+      ]
+    ]
+  },
+  "ch19_d006": {
+    "fen": "3r1rk1/pbq2ppp/2pbpn2/2P1N3/5B2/8/PPB1QPPP/R2R2K1 b - - 0 17",
+    "to_move": "Black",
+    "title": "Game 19: Grünfeld – Schenkein (after 17.dxc5)",
+    "source": "Part 02 (The Queen's Pawn Opening), Game 19 (Vienna 1915)",
+    "lines": [
+      [
+        "Bxe5",
+        "Bxe5",
+        "Qa5",
+        "Bxf6",
+        "gxf6"
+      ],
+      [
+        "Bxc5",
+        "Ng6"
+      ]
+    ]
+  },
+  "ch19_d007": {
+    "fen": "3r1rk1/pb3p1p/2p1pp2/q1P5/8/8/PPB1QPPP/R2R2K1 w - - 0 20",
+    "to_move": "White",
+    "title": "Game 19: Grünfeld – Schenkein (after 19...gxf6)",
+    "source": "Part 02 (The Queen's Pawn Opening), Game 19 (Vienna 1915)",
+    "lines": [
+      [
+        "Qg4+",
+        "Kh8",
+        "Qh4",
+        "f5"
+      ]
+    ]
+  },
+  "ch19_d008": {
+    "fen": "3r1r1k/pb3p1p/2p1p3/q1P2p2/7Q/8/PPB2PPP/R2R2K1 w - - 0 22",
+    "to_move": "White",
+    "title": "Game 19: Grünfeld – Schenkein (after 21...f5)",
+    "source": "Part 02 (The Queen's Pawn Opening), Game 19 (Vienna 1915)",
+    "lines": [
+      [
+        "Qe7",
+        "Bc8",
+        "b4",
+        "Qxb4",
+        "Rxd8",
+        "Rxd8",
+        "Qxd8+"
+      ],
+      [
+        "Qe7",
+        "Bc8",
+        "b4",
+        "Rfe8",
+        "Qf6+",
+        "Kg8",
+        "bxa5"
+      ],
+      [
+        "Qe7",
+        "Bc8",
+        "b4",
+        "Rxd1+",
+        "Rxd1"
+      ]
+    ]
+  }
+}
