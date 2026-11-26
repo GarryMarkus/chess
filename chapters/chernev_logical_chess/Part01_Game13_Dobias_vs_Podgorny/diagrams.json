@@ -1,0 +1,149 @@
+{
+  "ch13_d001": {
+    "fen": "r1bqkbnr/pppn1ppp/4p3/8/3PN3/8/PPP2PPP/R1BQKBNR w KQkq - 1 5",
+    "to_move": "White",
+    "title": "Game 13: Dobias – Podgorny (after 4...Nd7)",
+    "source": "Part 01 (The Kingside Attack), Game 13 (Prague 1952)",
+    "lines": [
+      [
+        "Nf3",
+        "Be7",
+        "Bd3",
+        "Ngf6",
+        "Qe2",
+        "O-O",
+        "O-O"
+      ],
+      [
+        "Nf3",
+        "b6",
+        "Bb5",
+        "Bb7",
+        "Ne5",
+        "Bxe4",
+        "Bxd7+",
+        "Ke7",
+        "Bc6"
+      ]
+    ]
+  },
+  "ch13_d002": {
+    "fen": "r1bq1rk1/pppnbppp/4p3/8/3Pn3/3B1N2/PPP1QPPP/R1B2RK1 w - - 0 9",
+    "to_move": "White",
+    "title": "Game 13: Dobias – Podgorny (after 8...Nxe4)",
+    "source": "Part 01 (The Kingside Attack), Game 13 (Prague 1952)",
+    "lines": [
+      [
+        "Qxe4",
+        "Nf6",
+        "Qh4",
+        "b6"
+      ]
+    ]
+  },
+  "ch13_d003": {
+    "fen": "r1bq1rk1/p1p1bppp/1p2pn2/8/3P3Q/3B1N2/PPP2PPP/R1B2RK1 w - - 0 11",
+    "to_move": "White",
+    "title": "Game 13: Dobias – Podgorny (after 10...b6)",
+    "source": "Part 01 (The Kingside Attack), Game 13 (Prague 1952)",
+    "lines": [
+      [
+        "Bg5",
+        "g6",
+        "c4",
+        "Bb7",
+        "d5",
+        "exd5"
+      ],
+      [
+        "Bg5",
+        "h6",
+        "Bxf6",
+        "Bxf6",
+        "Qe4"
+      ]
+    ]
+  },
+  "ch13_d004": {
+    "fen": "r2q1rk1/pbp1bp1p/1p3np1/3p2B1/2P4Q/3B1N2/PP3PPP/R4RK1 w - - 0 14",
+    "to_move": "White",
+    "title": "Game 13: Dobias – Podgorny (after 13...exd5)",
+    "source": "Part 01 (The Kingside Attack), Game 13 (Prague 1952)",
+    "lines": [
+      [
+        "Rfe1",
+        "h6",
+        "Qxh6",
+        "Ng4",
+        "Qh4"
+      ]
+    ]
+  },
+  "ch13_d005": {
+    "fen": "r2q1rk1/pbp2p2/1p4p1/3p2N1/2P3nQ/3B4/PP3PPP/R3R1K1 b - - 0 17",
+    "to_move": "Black",
+    "title": "Game 13: Dobias – Podgorny (after 17.Nxg5)",
+    "source": "Part 01 (The Kingside Attack), Game 13 (Prague 1952)",
+    "lines": [
+      [
+        "Nf6",
+        "Qh6",
+        "d4",
+        "Re6",
+        "Re8",
+        "Bxg6"
+      ],
+      [
+        "Nf6",
+        "Qh6",
+        "Re8",
+        "Bxg6",
+        "Rxe1+",
+        "Rxe1",
+        "fxg6",
+        "Qxg6+",
+        "Kh8",
+        "Nf7#"
+      ]
+    ]
+  },
+  "ch13_d006": {
+    "fen": "r2qr1k1/pbp2p2/1p2RnpQ/6N1/2Pp4/3B4/PP3PPP/R5K1 w - - 2 20",
+    "to_move": "White",
+    "title": "Game 13: Dobias – Podgorny (after 19...Re8)",
+    "source": "Part 01 (The Kingside Attack), Game 13 (Prague 1952)",
+    "lines": [
+      [
+        "Bxg6"
+      ],
+      [
+        "Bxg6",
+        "fxe6",
+        "Bxf7#"
+      ],
+      [
+        "Bxg6",
+        "fxg6",
+        "Qxg6+",
+        "Kh8",
+        "Nf7#"
+      ],
+      [
+        "Bxg6",
+        "Qd7",
+        "Bh7+",
+        "Nxh7",
+        "Qxh7+",
+        "Kf8",
+        "Qh8#"
+      ],
+      [
+        "Bxg6",
+        "Qd7",
+        "Bh7+",
+        "Kh8",
+        "Qxf6#"
+      ]
+    ]
+  }
+}
