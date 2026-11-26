@@ -1,0 +1,264 @@
+\documentclass[11pt,twoside]{article}
+\usepackage[a4paper, margin=1.8cm]{geometry}
+\usepackage{fontspec}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+\usepackage{tocloft}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{tcolorbox}
+\usepackage{chess_macros}
+
+\raggedright
+\pagestyle{plain}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\renewcommand{\diagramscale}{0.82\linewidth}
+\setlength{\columnsep}{0.9cm}
+
+% Dotted leaders and depth for Table of Contents
+\setcounter{tocdepth}{2}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftsubsecleader}{\cftdotfill{\cftdotsep}}
+\setlength{\cftbeforesecskip}{8pt plus 2pt minus 1pt}
+\setlength{\cftbeforesubsecskip}{4pt plus 1pt minus 1pt}
+
+\begin{document}
+
+% Clean cover page standard (hierarchical sortable labeling):
+% MODULE_TITLE = "Part 01 --- Game 14"
+% GAME_MATCHUP  = "Tarrasch vs. Mieses"
+% GAME_METADATA = "The Kingside Attack \textbullet\ French Defence (C10) --- Berlin 1916"
+% Author credit strictly "Garry Markus" with zero external book title or source author.
+\begin{titlepage}
+    \centering
+    \vspace*{7.2cm}
+    {\huge \textbf{Part 01 --- Game 14}\par}
+    \vspace{0.7cm}
+    {\LARGE \textbf{Tarrasch vs.\ Mieses}\par}
+    \vspace{0.4cm}
+    {\large The Kingside Attack \textbullet\ French Defence (C10) --- Berlin 1916\par}
+    \vspace{1.5cm}
+    {\Large Garry Markus\par}
+    \vfill
+\end{titlepage}
+
+\clearpage
+\pagenumbering{roman}
+\tableofcontents
+
+\vspace{0.7cm}
+\section*{Game Overview \& Pedagogical Themes}
+\addcontentsline{toc}{section}{Game Overview \& Pedagogical Themes}
+
+Awarded a brilliancy prize, this celebrated 20-move victory demonstrates how effortless classical development and superior minor-piece coordination evolve naturally into an irresistible kingside mating attack. Against the Rubinstein Variation of the French Defence (\mbox{3\dots dxe4}), White preserves central freedom and maintains the bishop pair, calmly resisting premature simplification. When Black commits the queenside pawn advance \mbox{9\dots b6} before completing development, White plants a dominant outpost knight via \mbox{10.~Ne5!} and targets the weakened dark squares.
+
+Through the razor-sharp intermediate move \mbox{12.~Qf3!}, White prevents Black from activating the light-squared bishop cleanly, secures both bishops, and clamps a paralyzing pin onto the f6-knight with \mbox{14.~Bg5}. With every piece aligned, White swings the queen to h3, eliminates the defensive knight on f6, locks down the enemy king with \mbox{18.~Qh6!}, transfers the rook via e3, and closes the game with the exquisite quiet move \mbox{20.~c3!}.
+
+\begin{itemize}[leftmargin=1.5em]
+    \item \textbf{Natural Classical Development (\mbox{1.~e4} to \mbox{7.~O-O}):} Rather than searching for eccentric opening novelties, White places pawns in the center and develops knights and bishops to harmonious squares, awaiting favorable tactical turns.
+    \item \textbf{Exploiting Weakened Outposts (\mbox{9\dots b6} to \mbox{11.~Nc6}):} Advancing the b-pawn before completing kingside castling weakens the c6-square. White immediately plants a knight on e5 and leaps into c6 to exchange Black's dark-squared bishop.
+    \item \textbf{The Intermediate Threat (\mbox{12.~Qf3!}):} Rather than trading on e7 mechanically, White attacks the corner rook while covering b8, forcing Black's queen's bishop onto the cramped d7-square.
+    \item \textbf{The Paralyzing Pin \& Quiet Queen Move (\mbox{14.~Bg5} to \mbox{18.~Qh6!}):} Removing the knight's bishop support renders the f6-pin decisive. After \mbox{17.~Bxf6 gxf6}, White resists pointless checks and seals the king's fate with \mbox{18.~Qh6!}.
+    \item \textbf{Rook Transfer \& The Coup de Repos (\mbox{19.~Re3} and \mbox{20.~c3!}):} The rook lifts along the half-open e-file toward g3, and the quiet pawn nudge \mbox{20.~c3!} deflects Black's queen from the defense of g7, forcing instant resignation.
+\end{itemize}
+
+\clearpage
+\pagenumbering{arabic}
+\setcounter{page}{1}
+
+% =========================================================================
+% Section 1: Classical Development & Exploiting Outposts (Moves 1-9)
+% =========================================================================
+\section*{1. Classical Development \& Exploiting Outposts}
+\addcontentsline{toc}{section}{1. Classical Development \& Exploiting Outposts}
+
+Rapid classical mobilization builds lasting central control; preserving mobile attacking pieces lays the groundwork for decisive kingside pressure.
+
+\vspace{0.15cm}
+\begin{multicols}{2}
+
+\noindent\textbf{1. e4 e6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nd7} \\
+White opens the center with \mbox{1.~e4} and builds a broad pawn formation via \mbox{2.~d4}, controlling e5 and c5. Facing \mbox{2\dots d5}, White chooses \mbox{3.~Nc3} to keep central tension. Black adopts the Rubinstein Variation with \mbox{3\dots dxe4}, surrendering central presence. After \mbox{4.~Nxe4}, Black prepares \mbox{4\dots Nd7} so that a subsequent exchange on f6 allows recapture with the knight rather than breaking kingside pawns or exposing the queen.
+
+\vspace{0.15cm}
+\noindent\textbf{5. Nf3 Ngf6 6. Bd3 Be7 7. O-O} \\
+White develops smoothly with \mbox{5.~Nf3} (Diagram 1), placing pieces on optimal central squares. Black challenges the outpost with \mbox{5\dots Ngf6}, and White defends it actively by developing \mbox{6.~Bd3}. After \mbox{6\dots Be7}, White tucks the king behind a solid pawn barrier via \mbox{7.~O-O} (Diagram 2), preparing the king's rook for the half-open e-file.
+
+\vspace{0.15cm}
+\noindent\textbf{7\dots Nxe4 8. Bxe4 Nf6 9. Bd3 b6} \\
+Black trades with \mbox{7\dots Nxe4} to relieve the defensive cramp, and follows \mbox{8.~Bxe4} by attacking the bishop with \mbox{8\dots Nf6}. White preserves the valuable attacking bishop via \mbox{9.~Bd3}. Black pushes \mbox{9\dots b6} to fianchetto on b7, inadvertently weakening c6 and the a4--e8 diagonal before castling.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{Black to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch14_d001.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 1: Position after 5. Nf3}
+
+\vspace{0.35cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{Black to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch14_d002.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 2: Position after 7. O-O}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 2: The Zwischenzug & Securing the Pin (Moves 10-15)
+% =========================================================================
+\section*{2. The Zwischenzug \& Securing the Pin}
+\addcontentsline{toc}{section}{2. The Zwischenzug \& Securing the Pin}
+
+Seizing weak outposts with a timely in-between threat wins the bishop pair and fastens a decisive pin onto the kingside defender.
+
+\vspace{0.15cm}
+\begin{multicols}{2}
+
+\noindent\textbf{10. Ne5! O-O 11. Nc6 Qd6} \\
+White plants the knight powerfully via \mbox{10.~Ne5!}. Black dares not play \mbox{10\dots Bb7} due to \mbox{11.~Bb5+}, nor grab d4 because of the same discovered check, so \mbox{10\dots O-O} (Diagram 3) is forced. White immediately invades with \mbox{11.~Nc6}, aiming to remove the dark-squared bishop that guards Black's kingside knight. Black sidesteps with \mbox{11\dots Qd6}.
+
+\vspace{0.15cm}
+\noindent\textbf{12. Qf3! Bd7 13. Nxe7+ Qxe7} \\
+Instead of trading immediately with \mbox{12.~Nxe7+}, White delivers the sharp intermediate move \mbox{12.~Qf3!}. Threatening \mbox{13.~Nxe7+} \mbox{Qxe7} \mbox{14.~Qxa8} while controlling b8, White forces the queen's bishop onto the passive post \mbox{12\dots Bd7} (since \mbox{12\dots Bb7} loses a piece to \mbox{13.~Nxe7+}). White then trades with \mbox{13.~Nxe7+} \mbox{Qxe7} (Diagram 4), securing the two bishops and long-diagonal supremacy.
+
+\vspace{0.15cm}
+\noindent\textbf{14. Bg5 Rac8 15. Rfe1 Rfe8} \\
+White establishes a paralyzing pin with \mbox{14.~Bg5}, threatening \mbox{15.~Qe4}. Black wisely removes the rook from danger via \mbox{14\dots Rac8} so \mbox{15.~Qe4} \mbox{Nxe4} \mbox{16.~Bxe7} \mbox{Rfe8} holds equality. White activates the rook on the half-open file via \mbox{15.~Rfe1}, and Black vacates f8 with \mbox{15\dots Rfe8}, discarding \mbox{15\dots c5} against a fierce kingside storm.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch14_d003.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 3: Position after 10\dots O-O}
+
+\vspace{0.35cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch14_d005.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 4: Position after 13\dots Qxe7}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 3: Breaking the Fortress & Quiet Finale (Moves 16-20)
+% =========================================================================
+\section*{3. Breaking the Fortress \& Quiet Finale}
+\addcontentsline{toc}{section}{3. Breaking the Fortress \& Quiet Finale}
+
+Eliminating the sole kingside guardian exposes the enemy monarch; patient quiet moves lock the cage shut and decide the struggle without haste.
+
+\vspace{0.15cm}
+\begin{multicols}{2}
+
+\noindent\textbf{16. Qh3! Qd6 17. Bxf6 gxf6} \\
+White swings the queen aggressively via \mbox{16.~Qh3!} (Diagram 5), redoubling pressure on h7 and threatening immediate breakthroughs on h6 or f6. Passive pawn pushes fail: \mbox{16\dots h6} succumbs to \mbox{17.~Bxh6}, while \mbox{16\dots g6} fails to \mbox{17.~Qh4} \mbox{Kg7} \mbox{18.~Re4!}. Black retreats \mbox{16\dots Qd6}, whereupon \mbox{17.~Bxf6} \mbox{gxf6} shatters Black's kingside shelter completely.
+
+\vspace{0.15cm}
+\noindent\textbf{18. Qh6! f5 19. Re3 Qxd4} \\
+Resisting the premature check \mbox{18.~Qxh7+} \mbox{Kf8} \mbox{19.~Qh8+} \mbox{Ke7}, White plays the icy \mbox{18.~Qh6!}, cutting off the f8 flight square and threatening \mbox{19.~Bxh7+} \mbox{Kh8} \mbox{20.~Bg6+} \mbox{Kg8} \mbox{21.~Qh7+} \mbox{Kf8} \mbox{22.~Qxf7\#}. Black blocks the bishop diagonal via \mbox{18\dots f5}, and White initiates the decisive rook lift \mbox{19.~Re3}. Black grabs \mbox{19\dots Qxd4} (Diagram 6) to guard g7 along the long diagonal.
+
+\vspace{0.15cm}
+\noindent\textbf{20. c3! (1--0)} \\
+White finishes with the jewel \mbox{20.~c3!}, a calm coup de repos that drives Black's queen off the crucial diagonal protecting g7. Since \mbox{20\dots Qg7} meets \mbox{21.~Rg3} and \mbox{20\dots Qh8} allows \mbox{21.~Rg3+} \mbox{Qg7} \mbox{22.~Qxg7\#}, Black resigned at once.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{Black to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch14_d006.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 5: Position after 16. Qh3!}
+
+\vspace{0.35cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch14_d009.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 6: Position after 19\dots Qxd4}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 4: Analytical Synopsis & Review Questions
+% =========================================================================
+\section*{4. Analytical Synopsis \& Review Questions}
+\addcontentsline{toc}{section}{4. Analytical Synopsis \& Review Questions}
+
+\begin{tcolorbox}[colback=black!2!white, colframe=black!50!white, title=Model Game Scorecard]
+\begin{tabularx}{\linewidth}{l X l X}
+\textbf{White:} & Tarrasch & \textbf{Black:} & Mieses \\
+\textbf{Event:} & Berlin, 1916 & \textbf{Opening:} & French Defence, Rubinstein (C10) \\
+\textbf{Result:} & 1--0 (White wins) & \textbf{Moves:} & 20 moves (39 ply) \\
+\end{tabularx}
+\end{tcolorbox}
+
+\vspace{0.20cm}
+\begin{tcolorbox}[colback=black!2!white, colframe=black!45!white, title=Complete Game Score]
+\small\raggedright
+\mbox{1.~e4 e6} \quad \mbox{2.~d4 d5} \quad \mbox{3.~Nc3 dxe4} \quad \mbox{4.~Nxe4 Nd7} \quad \mbox{5.~Nf3 Ngf6} \quad \mbox{6.~Bd3 Be7} \quad \mbox{7.~O-O Nxe4} \quad \mbox{8.~Bxe4 Nf6} \quad \mbox{9.~Bd3 b6} \quad \mbox{10.~Ne5 O-O} \quad \mbox{11.~Nc6 Qd6} \quad \mbox{12.~Qf3 Bd7} \quad \mbox{13.~Nxe7+ Qxe7} \quad \mbox{14.~Bg5 Rac8} \quad \mbox{15.~Rfe1 Rfe8} \quad \mbox{16.~Qh3 Qd6} \quad \mbox{17.~Bxf6 gxf6} \quad \mbox{18.~Qh6 f5} \quad \mbox{19.~Re3 Qxd4} \quad \mbox{20.~c3!} \textbf{1--0}
+\end{tcolorbox}
+
+\vspace{0.25cm}
+\subsection*{Key Conceptual Questions}
+
+\begin{enumerate}[leftmargin=1.8em, itemsep=4pt]
+    \item \textbf{Why did White trade a centralized knight on c6 for Black's passive dark-squared bishop?} \\
+    Exchanging on e7 secured the powerful bishop pair, expanded open diagonals as pieces left the board, and stripped Black's f6-knight of one of its primary defenders prior to pinning it with \mbox{14.~Bg5}.
+
+    \item \textbf{What strategic advantage did White gain from the intermediate move \mbox{12.~Qf3!} before capturing on e7?} \\
+    By threatening \mbox{13.~Nxe7+} \mbox{Qxe7} \mbox{14.~Qxa8} while keeping b8 guarded by the c6-knight, White stopped Black from developing the light-squared bishop onto b7 with tempo, forcing \mbox{12\dots Bd7}.
+
+    \item \textbf{Why was \mbox{18.~Qh6!} vastly superior to capturing the h7-pawn immediately with check?} \\
+    Checking via \mbox{18.~Qxh7+} \mbox{Kf8} \mbox{19.~Qh8+} \mbox{Ke7} lets Black's king escape into the center and hands Black counterplay along the h-file after \mbox{20.~Qh4} \mbox{Rh8}. Occupying h6 traps the king in the corner.
+
+    \item \textbf{How did the final move \mbox{20.~c3!} decide the game immediately?} \\
+    Black had taken on d4 solely to guard g7 along the long diagonal against \mbox{20.~Rg3+}. The quiet pawn thrust \mbox{20.~c3!} attacks the queen and forces it off that diagonal, rendering \mbox{21.~Rg3(+)} lethal.
+\end{enumerate}
+
+\vspace{0.20cm}
+\begin{tcolorbox}[colback=black!3!white, colframe=black!60!white, title=Master Class Takeaways]
+\small\raggedright
+\textbf{1. The Power of the Bishop Pair:} Trading an outpost knight to win two bishops against knight and bishop yields a lasting attacking edge once lines open.
+
+\vspace{1.5pt}
+\textbf{2. Precision in Move Order:} Inserting a sharper threat such as \mbox{12.~Qf3!} before executing an intended capture restricts enemy development cleanly.
+
+\vspace{1.5pt}
+\textbf{3. Quiet Restraining Moves:} Cutting off the enemy king's escape (\mbox{18.~Qh6!}) and calmly deflecting defensive pieces (\mbox{20.~c3!}) often outweigh hasty checks.
+\end{tcolorbox}
+
+\vfill
+\begin{center}
+\small\textit{End of Part 01 --- Game 14 --- Tarrasch vs.\ Mieses (Berlin 1916)}
+\end{center}
+
+\end{document}
