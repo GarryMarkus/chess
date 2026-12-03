@@ -1,0 +1,356 @@
+\documentclass[11pt,twoside]{article}
+\usepackage[a4paper, margin=1.8cm]{geometry}
+\usepackage{fontspec}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+\usepackage{tocloft}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{tcolorbox}
+\usepackage{chess_macros}
+
+\raggedright
+\pagestyle{plain}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\renewcommand{\diagramscale}{0.82\linewidth}
+\setlength{\columnsep}{0.9cm}
+
+% Dotted leaders and depth for Table of Contents
+\setcounter{tocdepth}{2}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftsubsecleader}{\cftdotfill{\cftdotsep}}
+\setlength{\cftbeforesecskip}{8pt plus 2pt minus 1pt}
+\setlength{\cftbeforesubsecskip}{4pt plus 1pt minus 1pt}
+
+\begin{document}
+
+% Clean cover page standard (hierarchical sortable labeling):
+% MODULE_TITLE = "Part 02 --- Game 20"
+% GAME_MATCHUP  = "Rubinstein vs. Salwe"
+% GAME_METADATA = "The Queen's Pawn Opening \textbullet\ Tarrasch Defense (D33) --- Lodz 1908"
+% Author credit strictly "Garry Markus" with zero external book title or source author.
+\begin{titlepage}
+    \centering
+    \vspace*{7.2cm}
+    {\huge \textbf{Part 02 --- Game 20}\par}
+    \vspace{0.7cm}
+    {\LARGE \textbf{Rubinstein vs.\ Salwe}\par}
+    \vspace{0.4cm}
+    {\large The Queen's Pawn Opening \textbullet\ Tarrasch Defense (D33) --- Lodz 1908\par}
+    \vspace{1.5cm}
+    {\Large Garry Markus\par}
+    \vfill
+\end{titlepage}
+
+\clearpage
+\pagenumbering{roman}
+\tableofcontents
+
+\vspace{0.7cm}
+\section*{Game Overview \& Pedagogical Themes}
+\addcontentsline{toc}{section}{Game Overview \& Pedagogical Themes}
+
+This 38-move positional classic from Lodz 1908 stands as the model demonstration of how to combat the Tarrasch Defense through pure queenside restraint. Fianchettoing the king's bishop with \mbox{6.~g3!} and \mbox{7.~Bg2}, White points heavy diagonal pressure at Black's central pawn. Seeking to dodge an isolated d-pawn, Black rushes the queen out via \mbox{8\dots Qb6}, only to let White create a pair of immobile hanging pawns after \mbox{9.~Nxc6} \mbox{bxc6}.
+
+Once Black leaves c6 lagging behind, White launches a methodical blockade and two-front siege. Trading off Black's dark-squared defender (\mbox{17.~Bxe7}), centralizing the queen at \mbox{18.~Qd4!}, and anchoring pieces on c5 (\mbox{21.~Nc5!}, \mbox{22.~Rxc5}), White doubles rooks down the c-file, triggers the minority thrust \mbox{24.~b4!}, switches onto a6 with \mbox{25.~Ra5!}, and invades the seventh rank (\mbox{35.~Rc7!}) to shepherd the b-pawn home.
+
+\begin{itemize}[leftmargin=1.5em]
+    \item \textbf{Fianchetto Against the Tarrasch (\mbox{6.~g3!} to \mbox{7.~Bg2}):} Deploying the king's bishop on g2 places relentless long-diagonal pressure directly against Black's isolated central d5-pawn.
+    \item \textbf{Inducing Hanging Pawns (\mbox{9.~Nxc6} \mbox{bxc6}):} Simplifying in the center transforms Black's structure into exposed queenside targets that cannot advance safely without losing material.
+    \item \textbf{Controlling \& Blockading c5 (\mbox{11.~Na4} to \mbox{22.~Rxc5}):} Trading off the opposing dark-squared bishop (\mbox{17.~Bxe7}) leaves c5 permanently open for knights, bishops, and rooks.
+    \item \textbf{Alternating Threats Across Weaknesses (\mbox{24.~b4!} to \mbox{27.~Rxc6}):} Attacking both c6 and a6 simultaneously forces Black's defenders into overload until the c-pawn falls.
+    \item \textbf{Seventh-Rank Penetration (\mbox{35.~Rc7!} to \mbox{38.~b7}):} Seizing the seventh rank converts queenside dominance into an unstoppable passed b-pawn promotion.
+\end{itemize}
+
+\clearpage
+\pagenumbering{arabic}
+\setcounter{page}{1}
+
+% =========================================================================
+% Section 1: The Tarrasch Setup & Hanging Pawns (Moves 1-8)
+% =========================================================================
+\section*{1. The Tarrasch Setup \& Hanging Pawns}
+\addcontentsline{toc}{section}{1. The Tarrasch Setup \& Hanging Pawns}
+
+Meeting the energetic Tarrasch counter-thrust with a kingside fianchetto creates lasting pressure against the enemy center and dark squares.
+
+\vspace{0.15cm}
+\begin{multicols}{2}
+
+\noindent\textbf{1. d4 d5 2. c4 e6 3. Nc3 c5} \\
+White opens cleanly with \mbox{1.~d4}, controlling the e5- and c5-squares behind a protected pawn, and after \mbox{1\dots d5} offers the Queen's Gambit (\mbox{2.~c4}) to challenge Black's central anchor and clear the c-file. Black supports d5 solidly with \mbox{2\dots e6}, releasing the dark-squared bishop while temporarily blocking the queen's bishop. After \mbox{3.~Nc3} adds central pressure, Black strikes back briskly with \mbox{3\dots c5}, choosing the active Tarrasch Defense to buy open piece play even at the cost of a potential isolated queen's pawn.
+
+\vspace{0.15cm}
+\noindent\textbf{4. cxd5 exd5 5. Nf3 Nf6 6. g3} \\
+White locks the pawn tension promptly via \mbox{4.~cxd5} \mbox{exd5} (Diagram 1), since \mbox{4\dots cxd4} \mbox{5.~Qxd4} \mbox{Nc6} \mbox{6.~Qd1} \mbox{exd5} \mbox{7.~Qxd5} drops a clear central pawn. Developing naturally with \mbox{5.~Nf3} \mbox{Nf6}, White reinforces both d4 and e5 while preparing the incisive kingside fianchetto \mbox{6.~g3!}, aiming the light-squared bishop squarely down the h1--a8 diagonal at d5.
+
+\vspace{0.15cm}
+\noindent\textbf{6\dots Nc6 7. Bg2 cxd4 8. Nxd4 Qb6} \\
+After \mbox{6\dots Nc6} and \mbox{7.~Bg2}, White brings heavy long-diagonal pressure to bear on d5. Rather than developing calmly via \mbox{7\dots Be7} or \mbox{7\dots Bg4}, Black captures \mbox{7\dots cxd4}. Following \mbox{8.~Nxd4}, Black rejects passive piece development and charges out with \mbox{8\dots Qb6} (Diagram 2), attacking d4 to avoid an isolated d-pawn while leaving queenside development unfinished.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch20_d003.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 1: Position after 5\dots Nf6}
+
+\vspace{0.35cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch20_d005.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 2: Position after 8\dots Qb6}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 2: Isolating c6 & Seizing the Dark Squares (Moves 9-15)
+% =========================================================================
+\section*{2. Isolating c6 \& Seizing the Dark Squares}
+\addcontentsline{toc}{section}{2. Isolating c6 \& Seizing the Dark Squares}
+
+Simplifying once in the center fixes weak pawns on open lines; probing dark squares early prepares piece occupation of the c5-outpost.
+
+\vspace{0.15cm}
+\begin{multicols}{2}
+
+\noindent\textbf{9. Nxc6 bxc6 10. O-O Be7} \\
+White trades knights via \mbox{9.~Nxc6}, forcing \mbox{9\dots bxc6} because \mbox{9\dots Qxc6} drops a pawn after \mbox{10.~Nxd5}. Castling safely (\mbox{10.~O-O}), White induces Black's pawns onto c6 and d5. Black develops \mbox{10\dots Be7}; advancing \mbox{10\dots c5} loses to \mbox{11.~Nxd5}, while \mbox{10\dots d4} allows \mbox{11.~Na4} seizing c5 with tempo.
+
+\vspace{0.15cm}
+\noindent\textbf{11. Na4 Qb5 12. Be3 O-O} \\
+Pouncing instantly at the exposed queen, \mbox{11.~Na4!} secures control over c5. Black retreats to \mbox{11\dots Qb5} (Diagram 3) to hinder White's c5 occupation, whereupon White calmly develops \mbox{12.~Be3} preparing \mbox{13.~Bc5}. Black castles cleanly (\mbox{12\dots O-O}), avoiding \mbox{12\dots c5?} \mbox{13.~Bxd5} \mbox{Nxd5} \mbox{14.~Qxd5} \mbox{Qxa4} \mbox{15.~Qxa8}.
+
+\vspace{0.15cm}
+\noindent\textbf{13. Rc1 Bg4 14. f3 Be6 15. Bc5 Rfe8} \\
+Seizing the half-open c-file immediately with \mbox{13.~Rc1}, White targets c6. Countering \mbox{13\dots Bg4} solidly with \mbox{14.~f3} (since \mbox{14.~Nc3} drops b2 to \mbox{14\dots Qxb2}) drives Black to \mbox{14\dots Be6}. White plants \mbox{15.~Bc5!}, compelling \mbox{15\dots Rfe8} (Diagram 4) rather than helping White's rook reach c5 via \mbox{15\dots Bxc5+}.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch20_d006.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 3: Position after 11\dots Qb5}
+
+\vspace{0.35cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch20_d008.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 4: Position after 15\dots Rfe8}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 3: Trade of Defenders & The c5-Blockade (Moves 16-22)
+% =========================================================================
+\section*{3. Trade of Defenders \& The c5-Blockade}
+\addcontentsline{toc}{section}{3. Trade of Defenders \& The c5-Blockade}
+
+Eliminating the opponent's sole guardian of weak dark squares clears an unassailable blockade post for minor and heavy pieces alike.
+
+\vspace{0.15cm}
+\begin{multicols}{2}
+
+\noindent\textbf{16. Rf2 Nd7 17. Bxe7 Rxe7} \\
+Clearing the first rank for heavy artillery with \mbox{16.~Rf2!}, White prepares to double rooks down the c-file. Black hastens to challenge the outpost via \mbox{16\dots Nd7}, and White gladly eliminates the dark-squared defender by \mbox{17.~Bxe7} \mbox{Rxe7} (Diagram 5), rejecting \mbox{17.~b4} \mbox{Bxc5} \mbox{18.~bxc5} which blocks the c5-square.
+
+\vspace{0.15cm}
+\noindent\textbf{18. Qd4! Ree8 19. Bf1 Rec8} \\
+Anchoring \mbox{18.~Qd4!} places White's queen on a dominating central perch immune from pawn harassment, eyeing both wings. After \mbox{18\dots Ree8}, White drops back sharply with \mbox{19.~Bf1!} to attack Black's queen along the f1--a6 diagonal and eye the a6-pawn, forcing \mbox{19\dots Rec8} to prop up c6 defensively.
+
+\vspace{0.15cm}
+\noindent\textbf{20. e3! Qb7 21. Nc5! Nxc5 22. Rxc5} \\
+The quiet stroke \mbox{20.~e3!} gains tempo via discovered attack on Black's queen, opens the bishop diagonal, and clears the second rank. Avoiding \mbox{20\dots c5?} \mbox{21.~Rxc5}, Black drops back to \mbox{20\dots Qb7} (Diagram 6). White slams the door shut with \mbox{21.~Nc5!} \mbox{Nxc5} \mbox{22.~Rxc5}, leaving an untouchable rook blockading c6.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch20_d009.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 5: Position after 17\dots Rxe7}
+
+\vspace{0.35cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch20_d011.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 6: Position after 20\dots Qb7}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 4: Two-Front Siege & Collapse of c6 (Moves 23-27)
+% =========================================================================
+\section*{4. Two-Front Siege \& Collapse of c6}
+\addcontentsline{toc}{section}{4. Two-Front Siege \& Collapse of c6}
+
+When a single backward pawn resists direct capture, pairing doubled rooks with a flank pawn thrust forces fatal defensive overextension.
+
+\vspace{0.15cm}
+\begin{multicols}{2}
+
+\noindent\textbf{22\dots Rc7 23. Rfc2 Qb6 24. b4!} \\
+Black reinforces passively with \mbox{22\dots Rc7}, White doubles rooks cleanly via \mbox{23.~Rfc2}, and Black awaits events with \mbox{23\dots Qb6} (Diagram 7). White now unleashes \mbox{24.~b4!}, preparing \mbox{25.~b5} to hit the paralyzed c6-pawn a third time and rip apart Black's entire queenside shelter.
+
+\vspace{0.15cm}
+\noindent\textbf{24\dots a6 25. Ra5! Rb8} \\
+Stopping \mbox{25.~b5} via \mbox{24\dots a6} hands White a fresh isolated target! Immediately sliding to \mbox{25.~Ra5!}, White triples pressure against a6 while keeping the c6-bind intact. Forced to guard the queen against discovery, Black plays \mbox{25\dots Rb8}; neither \mbox{25\dots Qxd4} \mbox{26.~exd4} \mbox{Bc8} \mbox{27.~Rxd5} nor \mbox{25\dots Qb7} \mbox{26.~Qc5} helps.
+
+\vspace{0.15cm}
+\noindent\textbf{26. a3 Ra7 27. Rxc6! Qxc6} \\
+Protecting b4 calmly with \mbox{26.~a3}, White leaves Black completely overloaded. Attempting to save the newly attacked pawn via \mbox{26\dots Ra7} (Diagram 8) abandons c6 at last, since \mbox{26\dots Bc8} loses to \mbox{27.~Qxb6} \mbox{Rxb6} \mbox{28.~Rxd5}. White snaps \mbox{27.~Rxc6!}, and Black captures \mbox{27\dots Qxc6} since \mbox{27\dots Qb7} drops another pawn after \mbox{28.~Raxa6}.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch20_d012.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 7: Position after 23\dots Qb6}
+
+\vspace{0.35cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch20_d013.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 8: Position after 26\dots Ra7}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 5: Seventh-Rank Invasion & Promotion (Moves 28-38)
+% =========================================================================
+\section*{5. Seventh-Rank Invasion \& Promotion}
+\addcontentsline{toc}{section}{5. Seventh-Rank Invasion \& Promotion}
+
+Probing helpless pawns slowly induces zugzwang; penetrating the seventh rank then converts queenside mastery into passed-pawn victory.
+
+\vspace{0.15cm}
+\begin{multicols}{2}
+
+\noindent\textbf{28. Qxa7 Ra8 29. Qc5 Qb7 30. Kf2} \\
+Snatching the seventh-rank rook via \mbox{28.~Qxa7} (Diagram 9) keeps both a6 and b8 under fire. Black rescues \mbox{28\dots Ra8} (for \mbox{29.~Rxa6} \mbox{Rxa7} \mbox{30.~Rxc6} \mbox{Rxa3} drops a3). Seizing c5 again (\mbox{29.~Qc5}), White forces \mbox{29\dots Qb7} (since \mbox{29\dots Qxc5} \mbox{30.~Rxc5} \mbox{Kf8} \mbox{31.~Ra5} wins a pawn) and steps closer via \mbox{30.~Kf2}.
+
+\vspace{0.15cm}
+\noindent\textbf{30\dots h5 31. Be2 g6 32. Qd6 Qc8} \\
+Ignoring Black's flank demonstration \mbox{30\dots h5}, White shields the monarch cleanly with \mbox{31.~Be2}. After \mbox{31\dots g6}, White probes d5 via \mbox{32.~Qd6!}, coaxing \mbox{32\dots Qc8} (Diagram 10) to attack c2—since passive \mbox{32\dots Bc8} drops d5 instantly to \mbox{33.~Qxd5}.
+
+\vspace{0.15cm}
+\noindent\textbf{33. Rc5 Qb7 34. h4 a5 35. Rc7 Qb8 36. b5 a4 37. b6 Ra5 38. b7! (1--0)} \\
+Slamming \mbox{33.~Rc5} forces \mbox{33\dots Qb7}. After \mbox{34.~h4} \mbox{a5}, White invades decisively via \mbox{35.~Rc7!} (on \mbox{34\dots Kg7} \mbox{35.~Rc7} \mbox{Qb8} \mbox{36.~Bxa6}, \mbox{36\dots Rxa6} loses to \mbox{37.~Rxf7+} and \mbox{36\dots Kg8} loses to \mbox{37.~Bb7} \mbox{Ra7} \mbox{38.~Rc8+}). Pushing \mbox{36.~b5}, \mbox{37.~b6}, and \mbox{38.~b7!} ends resistance at once.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{Black to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch20_d014.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 9: Position after 28. Qxa7}
+
+\vspace{0.35cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch20_d015.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 10: Position after 32\dots Qc8}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 6: Analytical Synopsis & Review Questions
+% =========================================================================
+\section*{6. Analytical Synopsis \& Review Questions}
+\addcontentsline{toc}{section}{6. Analytical Synopsis \& Review Questions}
+
+\begin{tcolorbox}[colback=black!2!white, colframe=black!50!white, title=Model Game Scorecard]
+\begin{tabularx}{\linewidth}{l X l X}
+\textbf{White:} & Rubinstein & \textbf{Black:} & Salwe \\
+\textbf{Event:} & Lodz, 1908 & \textbf{Opening:} & Tarrasch Defense (D33) \\
+\textbf{Result:} & 1--0 (White wins) & \textbf{Moves:} & 38 moves (75 ply) \\
+\end{tabularx}
+\end{tcolorbox}
+
+\vspace{0.18cm}
+\begin{tcolorbox}[colback=black!2!white, colframe=black!45!white, title=Complete Game Score]
+\small\raggedright
+\mbox{1.~d4 d5} \quad \mbox{2.~c4 e6} \quad \mbox{3.~Nc3 c5} \quad \mbox{4.~cxd5 exd5} \quad \mbox{5.~Nf3 Nf6} \quad \mbox{6.~g3 Nc6} \quad \mbox{7.~Bg2 cxd4} \quad \mbox{8.~Nxd4 Qb6} \quad \mbox{9.~Nxc6 bxc6} \quad \mbox{10.~O-O Be7} \quad \mbox{11.~Na4 Qb5} \quad \mbox{12.~Be3 O-O} \quad \mbox{13.~Rc1 Bg4} \quad \mbox{14.~f3 Be6} \quad \mbox{15.~Bc5 Rfe8} \quad \mbox{16.~Rf2 Nd7} \quad \mbox{17.~Bxe7 Rxe7} \quad \mbox{18.~Qd4 Ree8} \quad \mbox{19.~Bf1 Rec8} \quad \mbox{20.~e3 Qb7} \quad \mbox{21.~Nc5 Nxc5} \quad \mbox{22.~Rxc5 Rc7} \quad \mbox{23.~Rfc2 Qb6} \quad \mbox{24.~b4 a6} \quad \mbox{25.~Ra5 Rb8} \quad \mbox{26.~a3 Ra7} \quad \mbox{27.~Rxc6 Qxc6} \quad \mbox{28.~Qxa7 Ra8} \quad \mbox{29.~Qc5 Qb7} \quad \mbox{30.~Kf2 h5} \quad \mbox{31.~Be2 g6} \quad \mbox{32.~Qd6 Qc8} \quad \mbox{33.~Rc5 Qb7} \quad \mbox{34.~h4 a5} \quad \mbox{35.~Rc7 Qb8} \quad \mbox{36.~b5 a4} \quad \mbox{37.~b6 Ra5} \quad \mbox{38.~b7!} \textbf{1--0}
+\end{tcolorbox}
+
+\vspace{0.20cm}
+\subsection*{Key Conceptual Questions}
+
+\begin{enumerate}[leftmargin=1.8em, itemsep=3pt]
+    \item \textbf{Why did \mbox{9.~Nxc6} \mbox{bxc6} favor White despite strengthening Black's center?} \\
+    Although \mbox{9\dots bxc6} reinforced d5, it transformed Black's queenside into exposed hanging pawns on c6 and d5. Advancing either pawn prematurely dropped material, letting White fix c6 permanently and seize control over dark squares on c5.
+
+    \item \textbf{Why was \mbox{17.~Bxe7} essential before anchoring heavy pieces at c5?} \\
+    Exchanging Black's dark-squared bishop stripped Black of the sole minor piece able to contest c5 or guard weak dark squares. Once the bishop vanished, White's queen, knight, and rook rotated effortlessly onto c5 and d4 without opposition.
+
+    \item \textbf{How did \mbox{20.~e3!} speed up White's positional victory?} \\
+    This quiet pawn advance accomplished three aims in one move: gaining tempo by uncovering the f1-bishop onto Black's queen, opening a pathway on the second rank to double rooks on the c-file, and fortifying the center cleanly.
+
+    \item \textbf{What strategic principle did \mbox{24.~b4!} and \mbox{25.~Ra5!} demonstrate?} \\
+    When a single target (c6) is thoroughly guarded, advancing \mbox{24.~b4!} compelled \mbox{24\dots a6}, creating a second weakness on the queenside. Shifting the rook to \mbox{25.~Ra5!} overloaded Black's pieces across both weaknesses until c6 collapsed.
+\end{enumerate}
+
+\vspace{0.18cm}
+\begin{tcolorbox}[colback=black!3!white, colframe=black!60!white, title=Master Class Takeaways]
+\small\raggedright
+\textbf{1. Strangle the Square Ahead of Backward Pawns:} Dominate the blockade square (\mbox{11.~Na4}, \mbox{21.~Nc5!}, \mbox{22.~Rxc5}) so weak pawns cannot move forward safely.
+
+\vspace{1.5pt}
+\textbf{2. Trade Off Key Defensive Minor Pieces:} Eliminate defenders guarding dark squares (\mbox{17.~Bxe7}) before launching heavy-piece sieges down open files.
+
+\vspace{1.5pt}
+\textbf{3. Exploit the Principle of Two Weaknesses:} When one fortress holds passively, use flank pawn thrusts (\mbox{24.~b4!}) and rook switches (\mbox{25.~Ra5!}) to overload enemy defense.
+\end{tcolorbox}
+
+\vfill
+\begin{center}
+\small\textit{End of Part 02 --- Game 20 --- Rubinstein vs.\ Salwe (Lodz 1908)}
+\end{center}
+
+\end{document}
