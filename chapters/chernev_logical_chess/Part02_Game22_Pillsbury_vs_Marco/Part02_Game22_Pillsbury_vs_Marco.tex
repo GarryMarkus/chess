@@ -1,0 +1,263 @@
+\documentclass[11pt,twoside]{article}
+\usepackage[a4paper, margin=1.8cm]{geometry}
+\usepackage{fontspec}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+\usepackage{tocloft}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{tcolorbox}
+\usepackage{chess_macros}
+
+\raggedright
+\pagestyle{plain}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\renewcommand{\diagramscale}{0.82\linewidth}
+\setlength{\columnsep}{0.9cm}
+
+% Dotted leaders and depth for Table of Contents
+\setcounter{tocdepth}{2}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftsubsecleader}{\cftdotfill{\cftdotsep}}
+\setlength{\cftbeforesecskip}{8pt plus 2pt minus 1pt}
+\setlength{\cftbeforesubsecskip}{4pt plus 1pt minus 1pt}
+
+\begin{document}
+
+% Clean cover page standard (hierarchical sortable labeling):
+% MODULE_TITLE = "Part 02 --- Game 22"
+% GAME_MATCHUP  = "Pillsbury vs. Marco"
+% GAME_METADATA = "The Queen's Pawn Opening \textbullet\ Queen's Gambit Declined (D53) --- Paris 1900"
+% Author credit strictly "Garry Markus" with zero external book title or source author.
+\begin{titlepage}
+    \centering
+    \vspace*{7.2cm}
+    {\huge \textbf{Part 02 --- Game 22}\par}
+    \vspace{0.7cm}
+    {\LARGE \textbf{Pillsbury vs.\ Marco}\par}
+    \vspace{0.4cm}
+    {\large The Queen's Pawn Opening \textbullet\ Queen's Gambit Declined (D53) --- Paris 1900\par}
+    \vspace{1.5cm}
+    {\Large Garry Markus\par}
+    \vfill
+\end{titlepage}
+
+\clearpage
+\pagenumbering{roman}
+\tableofcontents
+
+\vspace{0.7cm}
+\section*{Game Overview \& Pedagogical Themes}
+\addcontentsline{toc}{section}{Game Overview \& Pedagogical Themes}
+
+This electrifying 21-move attacking classic from Paris 1900 revealed to the chess world the dynamic kingside firepower concealed inside the Queen's Gambit Declined. Establishing the signature knight outpost with \mbox{9.~Ne5} backed by \mbox{10.~f4!}, White seals off central counterplay behind \mbox{8.~cxd5} \mbox{exd5} and pours queens, bishops, and heavy rooks steadily toward Black's castled king.
+
+Once Black closes the queenside tension by \mbox{11\dots c4}, White pries open the g6-pawn shield with \mbox{15.~f5!} and systematically eliminates every piece defending Black's f6-knight via \mbox{18.~Nxd7!}. Sacrificing first a rook (\mbox{19.~Rxf6!}) and then a bishop (\mbox{21.~Bxg6!}), White finishes with a forced mate in seven.
+
+\begin{itemize}[leftmargin=1.5em]
+    \item \textbf{The Pillsbury Outpost (\mbox{6.~Nf3} to \mbox{10.~f4!}):} Planting a knight firmly at e5 cemented by f4 shuts out enemy counterplay and unlocks the f1-rook toward kingside lines.
+    \item \textbf{Fixing the Queenside Structure (\mbox{11\dots c4} to \mbox{12.~Bc2}):} Allowing Black to lock the queenside releases White from defensive worry and redirects the king's bishop straight onto h7.
+    \item \textbf{Prying Open the Fortress (\mbox{14.~Qh3} to \mbox{16.~fxg6}):} Threatening mate down the b1--h7 diagonal compels \mbox{14\dots g6}, creating a fatal hook for \mbox{15.~f5!}.
+    \item \textbf{Removing Guards Before Sacrificing (\mbox{18.~Nxd7!} to \mbox{21.~Bxg6!}):} Trading off defenders of f6 cleanly turns \mbox{19.~Rxf6!} and \mbox{21.~Bxg6!} into an unstoppable double-rook mate.
+\end{itemize}
+
+\clearpage
+\pagenumbering{arabic}
+\setcounter{page}{1}
+
+% =========================================================================
+% Section 1: Erecting the Pillsbury Attack (Moves 1-9)
+% =========================================================================
+\section*{1. Erecting the Pillsbury Attack}
+\addcontentsline{toc}{section}{1. Erecting the Pillsbury Attack}
+
+Developing harmoniously around an active bishop pin secures space, suppresses counterplay, and establishes an immovable central knight outpost.
+
+\vspace{0.15cm}
+\begin{multicols}{2}
+
+\noindent\textbf{1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 Be7} \\
+White initiates the Queen's Gambit with \mbox{1.~d4} \mbox{d5} \mbox{2.~c4} \mbox{e6} (declining to surrender the central outpost cleanly) and reinforces pressure against d5 via \mbox{3.~Nc3} \mbox{Nf6}. Deploying \mbox{4.~Bg5!} (Diagram 1) establishes an active pin outside the pawn chain while threatening \mbox{5.~cxd5} \mbox{exd5} \mbox{6.~Bxf6}; probing prematurely with \mbox{4\dots h6} \mbox{5.~Bxf6} \mbox{Qxf6} \mbox{6.~cxd5} \mbox{exd5} \mbox{7.~Nxd5} loses a central pawn. Black unpins solidly via \mbox{4\dots Be7}.
+
+\vspace{0.15cm}
+\noindent\textbf{5. e3 O-O 6. Nf3 b6 7. Bd3 Bb7} \\
+White braces c4 securely via \mbox{5.~e3} before placing \mbox{6.~Nf3} to seize control over e5, the keystone square of the entire attacking system. Choosing a passive fianchetto (\mbox{6\dots b6}) instead of challenging the center promptly with \mbox{\dots c5} allows White's king's bishop straight onto the attacking b1--h7 diagonal with \mbox{7.~Bd3}, while Black completes \mbox{7\dots Bb7}.
+
+\vspace{0.15cm}
+\noindent\textbf{8. cxd5 exd5 9. Ne5!} \\
+Clearing central tension cleanly with \mbox{8.~cxd5} (Diagram 2) exposes a deep strategic asymmetry: White gains open queenside lines and keeps the b1--h7 diagonal free, whereas Black recaptures \mbox{8\dots exd5}, burying the light-squared bishop passively behind its own pawn barrier. White wastes no time, leaping straight into \mbox{9.~Ne5!} to anchor a dominating central knight outpost targeting every kingside square.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{Black to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch22_d002.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 1: Position after 4. Bg5}
+
+\vspace{0.35cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{Black to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch22_d005.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 2: Position after 8. cxd5}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 2: Locking the Wing & Storming the King (Moves 9-15)
+% =========================================================================
+\section*{2. Locking the Wing \& Storming the King}
+\addcontentsline{toc}{section}{2. Locking the Wing \& Storming the King}
+
+Fixing central tension allows rapid queen and rook mobilization; threatening mate forces the defending pawn shield forward into lethal target hooks.
+
+\vspace{0.15cm}
+\begin{multicols}{2}
+
+\noindent\textbf{9\dots Nbd7 10. f4 c5 11. O-O c4 12. Bc2} \\
+Black challenges the outpost via \mbox{9\dots Nbd7}, and White anchors it solidly with \mbox{10.~f4!} (since \mbox{10\dots Nxe5} \mbox{11.~fxe5} opens the f-file). Following \mbox{10\dots c5} and \mbox{11.~O-O} (Diagram 3), Black closes the center via \mbox{11\dots c4}, freeing White to drop \mbox{12.~Bc2} onto the golden b1--h7 battery diagonal without any central counterplay worries.
+
+\vspace{0.15cm}
+\noindent\textbf{12\dots a6 13. Qf3 b5 14. Qh3 g6} \\
+Preparing \mbox{13\dots b5} via \mbox{12\dots a6}, Black confronts \mbox{13.~Qf3} (targeting h3 and d5) with \mbox{13\dots b5} to stop \mbox{14.~Nxc4} \mbox{dxc4} \mbox{15.~Qxb7}. Flashing \mbox{14.~Qh3!} creates instant mate threats (since \mbox{14\dots b4?} \mbox{15.~Nxd7} wins outright, while \mbox{14\dots h6} \mbox{15.~Bxh6} crushes Black), compelling \mbox{14\dots g6}.
+
+\vspace{0.15cm}
+\noindent\textbf{15. f5! b4} \\
+Immediately tearing at the weakened shield via \mbox{15.~f5!}, White turns g6 into an irresistible battering hook! Since \mbox{15\dots gxf5} \mbox{16.~Bxf5} opens lethal diagonals against h7, Black charges desperately with \mbox{15\dots b4} (Diagram 4), sacrificing a knight's stability just to distract White from the coming storm.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{Black to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch22_d006.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 3: Position after 11. O-O}
+
+\vspace{0.35cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch22_d009.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 4: Position after 15\dots b4}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 3: Eliminating Guards & The Finishing Sacrifice (Moves 16-21)
+% =========================================================================
+\section*{3. Eliminating Guards \& The Finishing Sacrifice}
+\addcontentsline{toc}{section}{3. Eliminating Guards \& The Finishing Sacrifice}
+
+Stripping away defenders one by one leaves the critical f6-anchor helpless; bold rook and bishop sacrifices open decisive checkmate corridors.
+
+\vspace{0.15cm}
+\begin{multicols}{2}
+
+\noindent\textbf{16. fxg6 hxg6 17. Qh4 bxc3} \\
+Disdaining retreat (\mbox{16.~Ne2} \mbox{Ne4}), White tears open kingside files via \mbox{16.~fxg6!}. Capturing \mbox{16\dots hxg6} is forced because \mbox{16\dots bxc3} \mbox{17.~Bxf6} \mbox{Nxf6} \mbox{18.~Rxf6} mates immediately, while \mbox{16\dots fxg6} \mbox{17.~Qe6+} drops pieces. Lifting \mbox{17.~Qh4} pressures f6 decisively as Black grabs \mbox{17\dots bxc3} (Diagram 5), since \mbox{17\dots Nxe5} loses cleanly to \mbox{18.~dxe5} \mbox{bxc3} \mbox{19.~exf6}.
+
+\vspace{0.15cm}
+\noindent\textbf{18. Nxd7! Qxd7 19. Rxf6 a5 20. Raf1 Ra6} \\
+Because \mbox{18.~Bxf6?} leaves Black a rook ahead, White removes f6's defenders systematically: \mbox{18.~Nxd7!} eliminates one guard and lures the queen (\mbox{18\dots Qxd7}; if \mbox{18\dots Nxd7}, \mbox{19.~Bxe7} \mbox{Qa5} \mbox{20.~Rf3} mates). Plunging \mbox{19.~Rxf6!} wins because \mbox{19\dots Bxf6} allows \mbox{20.~Bxf6} \mbox{Qh8\#}. After \mbox{19\dots a5} \mbox{20.~Raf1}, Black offers a rook swap via \mbox{20\dots Ra6} (Diagram 6).
+
+\vspace{0.15cm}
+\noindent\textbf{21. Bxg6! fxg6 (1--0)} \\
+Declining \mbox{21.~Rxa6} \mbox{Bxg5}, White crushes through cleanly with \mbox{21.~Bxg6!}. After \mbox{21\dots fxg6}, Black resigned ahead of a forced mate in seven starting with \mbox{22.~Rxf8+!} \mbox{Bxf8} \mbox{23.~Rxf8+} \mbox{Kxf8} \mbox{24.~Qh8+} \mbox{Kf7} \mbox{25.~Qh7+} (mating cleanly via \mbox{26.~Qxd7}, \mbox{26.~Qg8\#}, or \mbox{26.~Qxg6\#}).
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch22_d010.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 5: Position after 17\dots bxc3}
+
+\vspace{0.35cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch22_d011.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 6: Position after 20\dots Ra6}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 4: Analytical Synopsis & Review Questions
+% =========================================================================
+\section*{4. Analytical Synopsis \& Review Questions}
+\addcontentsline{toc}{section}{4. Analytical Synopsis \& Review Questions}
+
+\begin{tcolorbox}[colback=black!2!white, colframe=black!50!white, title=Model Game Scorecard]
+\begin{tabularx}{\linewidth}{l X l X}
+\textbf{White:} & Pillsbury & \textbf{Black:} & Marco \\
+\textbf{Event:} & Paris, 1900 & \textbf{Opening:} & Queen's Gambit Declined (D53) \\
+\textbf{Result:} & 1--0 (White wins) & \textbf{Moves:} & 21 moves (42 ply) \\
+\end{tabularx}
+\end{tcolorbox}
+
+\vspace{0.18cm}
+\begin{tcolorbox}[colback=black!2!white, colframe=black!45!white, title=Complete Game Score]
+\small\raggedright
+\mbox{1.~d4 d5} \quad \mbox{2.~c4 e6} \quad \mbox{3.~Nc3 Nf6} \quad \mbox{4.~Bg5 Be7} \quad \mbox{5.~e3 O-O} \quad \mbox{6.~Nf3 b6} \quad \mbox{7.~Bd3 Bb7} \quad \mbox{8.~cxd5 exd5} \quad \mbox{9.~Ne5 Nbd7} \quad \mbox{10.~f4 c5} \quad \mbox{11.~O-O c4} \quad \mbox{12.~Bc2 a6} \quad \mbox{13.~Qf3 b5} \quad \mbox{14.~Qh3 g6} \quad \mbox{15.~f5 b4} \quad \mbox{16.~fxg6 hxg6} \quad \mbox{17.~Qh4 bxc3} \quad \mbox{18.~Nxd7 Qxd7} \quad \mbox{19.~Rxf6 a5} \quad \mbox{20.~Raf1 Ra6} \quad \mbox{21.~Bxg6!} \mbox{fxg6} \textbf{1--0}
+\end{tcolorbox}
+
+\vspace{0.20cm}
+\subsection*{Key Conceptual Questions}
+
+\begin{enumerate}[leftmargin=1.8em, itemsep=3pt]
+    \item \textbf{Why did \mbox{8.~cxd5} \mbox{exd5} favor White's attacking setup?} \\
+    Resolving central tension early buried Black's b7-bishop behind d5 while keeping White's b1--h7 diagonal open. White immediately planted a dominant knight outpost on e5 supported cleanly by \mbox{10.~f4}.
+
+    \item \textbf{Why was \mbox{11\dots c4} a decisive strategic concession by Black?} \\
+    Advancing the c-pawn locked the queenside tension completely. Freed from any central counter-attack against d4, White transferred the king's bishop securely to c2 and concentrated every piece against Black's kingside.
+
+    \item \textbf{How did \mbox{18.~Nxd7!} solve the tactical problem against f6?} \\
+    Direct capture \mbox{18.~Bxf6?} lost because Black's defenders outnumbered White's attackers on f6. By trading off one guardian knight (\mbox{18.~Nxd7!}) and luring Black's queen away from protecting f6 (\mbox{18\dots Qxd7}), White enabled \mbox{19.~Rxf6!}.
+
+    \item \textbf{Why did \mbox{21.~Bxg6!} win even faster than capturing Black's active rook?} \\
+    Exchanging \mbox{21.~Rxa6} relinquished an attacking rook and prolonged resistance. Sacrificing \mbox{21.~Bxg6!} ripped away the g6-barrier directly, exposing Black's monarch to a forced seven-move double-rook mate beginning with \mbox{22.~Rxf8+!}.
+\end{enumerate}
+
+\vspace{0.18cm}
+\begin{tcolorbox}[colback=black!3!white, colframe=black!60!white, title=Master Class Takeaways]
+\small\raggedright
+\textbf{1. Anchor Key Outposts With Pawns:} Reinforcing an active central knight (\mbox{9.~Ne5}) via \mbox{10.~f4!} seals lines against counter-trades while opening the f-file for rooks.
+
+\vspace{1.5pt}
+\textbf{2. Convert Wing Locks Into Kingside Storms:} When the opponent closes the queenside (\mbox{11\dots c4}), swing queen, bishop, and rooks toward the opposing king unopposed.
+
+\vspace{1.5pt}
+\textbf{3. Destroy Defenders Before Sacrificing:} Peel away guards around a target (\mbox{18.~Nxd7!}) so the decisive tactical sacrifice (\mbox{19.~Rxf6!}) strikes unopposed.
+\end{tcolorbox}
+
+\vfill
+\begin{center}
+\small\textit{End of Part 02 --- Game 22 --- Pillsbury vs.\ Marco (Paris 1900)}
+\end{center}
+
+\end{document}
