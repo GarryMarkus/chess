@@ -1,0 +1,191 @@
+{
+  "ch21_d001": {
+    "fen": "rnbqkb1r/pp3ppp/4pn2/2pp4/3P4/2P1PN2/PP3PPP/RNBQKB1R w KQkq - 1 5",
+    "to_move": "White",
+    "title": "Game 21: White – Hahlbohm (after 4...Nf6)",
+    "source": "Part 02 (The Queen's Pawn Opening), Game 21 (New York 1942)",
+    "lines": [
+      [
+        "Bd3",
+        "Nc6",
+        "Nbd2",
+        "Be7",
+        "O-O"
+      ]
+    ]
+  },
+  "ch21_d002": {
+    "fen": "rnbqkb1r/pp3ppp/4pn2/2pp4/3P4/2PBPN2/PP3PPP/RNBQK2R b KQkq - 2 5",
+    "to_move": "Black",
+    "title": "Game 21: White – Hahlbohm (after 5.Bd3)",
+    "source": "Part 02 (The Queen's Pawn Opening), Game 21 (New York 1942)",
+    "lines": [
+      [
+        "Nc6",
+        "Nbd2",
+        "Be7",
+        "O-O",
+        "O-O"
+      ]
+    ]
+  },
+  "ch21_d003": {
+    "fen": "r1bqk2r/pp2bppp/2n1pn2/2pp4/3P4/2PBPN2/PP1N1PPP/R1BQ1RK1 b kq - 6 7",
+    "to_move": "Black",
+    "title": "Game 21: White – Hahlbohm (after 7.O-O)",
+    "source": "Part 02 (The Queen's Pawn Opening), Game 21 (New York 1942)",
+    "lines": [
+      [
+        "O-O",
+        "Qe2",
+        "Re8",
+        "dxc5",
+        "Bxc5"
+      ]
+    ]
+  },
+  "ch21_d004": {
+    "fen": "r1bqr1k1/pp2bppp/2n1pn2/2pp4/3P4/2PBPN2/PP1NQPPP/R1B2RK1 w - - 9 9",
+    "to_move": "White",
+    "title": "Game 21: White – Hahlbohm (after 8...Re8)",
+    "source": "Part 02 (The Queen's Pawn Opening), Game 21 (New York 1942)",
+    "lines": [
+      [
+        "dxc5",
+        "Bxc5",
+        "e4",
+        "e5"
+      ],
+      [
+        "e4",
+        "dxe4",
+        "Nxe4",
+        "cxd4"
+      ]
+    ]
+  },
+  "ch21_d005": {
+    "fen": "r1bqr1k1/pp3ppp/2n1pn2/2bp4/8/2PBPN2/PP1NQPPP/R1B2RK1 w - - 0 10",
+    "to_move": "White",
+    "title": "Game 21: White – Hahlbohm (after 9...Bxc5)",
+    "source": "Part 02 (The Queen's Pawn Opening), Game 21 (New York 1942)",
+    "lines": [
+      [
+        "e4",
+        "e5",
+        "exd5",
+        "Nxd5"
+      ],
+      [
+        "e4",
+        "dxe4",
+        "Nxe4",
+        "Nxe4",
+        "Qxe4"
+      ],
+      [
+        "e4",
+        "d4",
+        "Nb3",
+        "Bb6",
+        "e5",
+        "Nd5",
+        "cxd4"
+      ]
+    ]
+  },
+  "ch21_d006": {
+    "fen": "r1b1r1k1/pp3ppp/1qn5/2bnp3/8/1NPB1N2/PP2QPPP/R1B2RK1 w - - 2 13",
+    "to_move": "White",
+    "title": "Game 21: White – Hahlbohm (after 12...Qb6)",
+    "source": "Part 02 (The Queen's Pawn Opening), Game 21 (New York 1942)",
+    "lines": [
+      [
+        "Bxh7+",
+        "Kxh7",
+        "Qe4+",
+        "Kg8",
+        "Qxd5"
+      ],
+      [
+        "Bxh7+",
+        "Kf8",
+        "Qc4"
+      ]
+    ]
+  },
+  "ch21_d007": {
+    "fen": "r1b1rbk1/pp3pp1/1qn5/3Qp3/8/1NP2N2/PP3PPP/R1B2RK1 w - - 1 16",
+    "to_move": "White",
+    "title": "Game 21: White – Hahlbohm (after 15...Bf8)",
+    "source": "Part 02 (The Queen's Pawn Opening), Game 21 (New York 1942)",
+    "lines": [
+      [
+        "Ng5",
+        "Be6",
+        "Qe4",
+        "g6"
+      ],
+      [
+        "Ng5",
+        "Be6",
+        "Qe4",
+        "f5",
+        "Qh4",
+        "Bd6",
+        "Qh7+"
+      ]
+    ]
+  },
+  "ch21_d008": {
+    "fen": "r3rk2/pp3pbQ/2n1b1p1/2N1p1N1/2q5/2P1B3/PP3PPP/R4RK1 w - - 8 22",
+    "to_move": "White",
+    "title": "Game 21: White – Hahlbohm (after 21...Kf8)",
+    "source": "Part 02 (The Queen's Pawn Opening), Game 21 (New York 1942)",
+    "lines": [
+      [
+        "Ncxe6+",
+        "fxe6",
+        "Qxg6",
+        "Nd8",
+        "Nh7+"
+      ],
+      [
+        "Ngxe6+",
+        "fxe6",
+        "Bh6",
+        "Bxh6",
+        "Nd7#"
+      ],
+      [
+        "Ngxe6+",
+        "fxe6",
+        "Bh6",
+        "Re7",
+        "Qh8+",
+        "Kf7",
+        "Qxg7+"
+      ]
+    ]
+  },
+  "ch21_d009": {
+    "fen": "r3rk2/pp4b1/2n1p1Q1/4p1N1/2q5/2P1B3/PP3PPP/R4RK1 b - - 0 23",
+    "to_move": "Black",
+    "title": "Game 21: White – Hahlbohm (after 23.Qxg6)",
+    "source": "Part 02 (The Queen's Pawn Opening), Game 21 (New York 1942)",
+    "lines": [
+      [
+        "Nd8",
+        "Nh7+"
+      ],
+      [
+        "Re7",
+        "f4",
+        "e4",
+        "f5",
+        "e5",
+        "f6"
+      ]
+    ]
+  }
+}
