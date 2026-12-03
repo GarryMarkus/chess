@@ -1,0 +1,1188 @@
+{
+  "d001": {
+    "fen": "3r3k/2R4p/4B3/8/r1p5/2P1BK2/1b4PP/8 w - - 0 34",
+    "to_move": "White",
+    "source": "Magnus Carlsen -- Maxime Vachier-Lagrave, chess24.com 2021",
+    "game_num": 1,
+    "lines": [
+      [
+        "Rc8",
+        "Rxc8",
+        "Bd4#"
+      ]
+    ]
+  },
+  "d002": {
+    "fen": "r1bq1b1Q/pp3kp1/5np1/3pp3/8/3B1P2/PP3P1P/R1B2RK1 b - - 0 16",
+    "to_move": "Black",
+    "source": "Frank Darnstädt -- Markus Schäfer, Berlin 1993",
+    "game_num": 2,
+    "lines": [
+      [
+        "e4",
+        "fxe4",
+        "Nh5",
+        "Be3",
+        "Qh4",
+        "f3",
+        "Bh3",
+        "Qh7",
+        "Bc5",
+        "Bxc5",
+        "Qg5+",
+        "Kf2"
+      ]
+    ]
+  },
+  "d003": {
+    "fen": "r4b1Q/pp3kp1/4b1p1/3p1P1n/4p2q/8/PP2BP1P/R1BR2K1 b - - 0 20",
+    "to_move": "Black",
+    "source": "Frank Darnstädt -- Markus Schäfer, Berlin 1993",
+    "game_num": 2,
+    "lines": [
+      [
+        "Kf6",
+        "Qh7",
+        "Kxf5",
+        "Bxh5",
+        "Qxh5",
+        "Qxh5+",
+        "gxh5",
+        "Be3",
+        "Bd6"
+      ]
+    ]
+  },
+  "d004": {
+    "fen": "r1bq1b1Q/pp3kp1/6p1/3P3n/8/3B4/PP3P1P/R1B2RK1 b - - 0 18",
+    "to_move": "Black",
+    "source": "Frank Darnstädt -- Markus Schäfer, Berlin 1993",
+    "game_num": 2,
+    "lines": [
+      [
+        "Qh4",
+        "Bxg6+",
+        "Kxg6",
+        "Qxf8",
+        "Bf5",
+        "Qa3",
+        "Qg4+",
+        "Kh1"
+      ]
+    ]
+  },
+  "d005": {
+    "fen": "r4b2/pp3kpQ/6p1/3p3n/4P2q/3BBP1b/PP5P/R4RK1 b - - 2 20",
+    "to_move": "Black",
+    "source": "Frank Darnstädt -- Markus Schäfer, Berlin 1993",
+    "game_num": 2,
+    "lines": [
+      [
+        "Bc5",
+        "Bxc5",
+        "Qg5+",
+        "Kf2",
+        "Qd2+",
+        "Be2",
+        "Nf4",
+        "Kg3",
+        "Bxf1",
+        "Bxf1",
+        "Nh5+",
+        "Kh3"
+      ]
+    ]
+  },
+  "d006": {
+    "fen": "r3r1k1/1qp1bpp1/p3n2p/1n2P3/Q3N2P/4BN2/1P3PP1/2RR2K1 w - - 0 21",
+    "to_move": "White",
+    "source": "Zoltan Almasi -- Victor Mikhalevski, Heviz 2008",
+    "game_num": 3,
+    "lines": [
+      [
+        "Ng3",
+        "Red8",
+        "Qg4",
+        "Kh8",
+        "Qh5",
+        "Kg8",
+        "Rxd8+",
+        "Rxd8",
+        "Bxh6",
+        "gxh6",
+        "Nf5",
+        "Bf8"
+      ]
+    ]
+  },
+  "d007": {
+    "fen": "r3r2k/1qp1bp2/p3np1p/1n2P2Q/7P/4BN2/1P3PP1/2RR2K1 b - - 3 23",
+    "to_move": "Black",
+    "source": "Zoltan Almasi -- Victor Mikhalevski, Heviz 2008",
+    "game_num": 3,
+    "lines": [
+      [
+        "Qe4",
+        "Qxf7",
+        "Rg8",
+        "Qxe7",
+        "Qxf3",
+        "Bg5"
+      ]
+    ]
+  },
+  "d008": {
+    "fen": "3nr1rk/2pRbQ2/p4p1B/1n2P3/6qP/8/1P3PP1/2R1N1K1 w - - 5 28",
+    "to_move": "White",
+    "source": "Zoltan Almasi -- Victor Mikhalevski, Heviz 2008",
+    "game_num": 3,
+    "lines": [
+      [
+        "Bg7+",
+        "Qxg7",
+        "Qh5+",
+        "Qh7",
+        "Qxh7+",
+        "Kxh7",
+        "exf6"
+      ]
+    ]
+  },
+  "d009": {
+    "fen": "r5rk/2pRbQ2/p3np1p/1n2P3/6qP/4BN2/1P3PP1/2R3K1 w - - 3 26",
+    "to_move": "White",
+    "source": "Zoltan Almasi -- Victor Mikhalevski, Heviz 2008",
+    "game_num": 3,
+    "lines": [
+      [
+        "Ng5",
+        "Nxg5",
+        "Bxg5",
+        "Rg7",
+        "Qd5",
+        "fxg5",
+        "Qxa8+",
+        "Kh7",
+        "Qd5",
+        "gxh4",
+        "Qd3+",
+        "Kh8"
+      ]
+    ]
+  },
+  "d010": {
+    "fen": "r6k/1qpRbp2/p3nprB/1n2P2Q/7P/5N2/1P3PP1/2R3K1 b - - 4 25",
+    "to_move": "Black",
+    "source": "Zoltan Almasi -- Victor Mikhalevski, Heviz 2008",
+    "game_num": 3,
+    "lines": [
+      [
+        "Re8",
+        "exf6",
+        "Bxf6",
+        "Rxf7"
+      ]
+    ]
+  },
+  "d011": {
+    "fen": "r5k1/1qpRbp2/p3n1r1/4P1pQ/3N3P/8/1P3PP1/2R3K1 w - - 0 28",
+    "to_move": "White",
+    "source": "Zoltan Almasi -- Victor Mikhalevski, Heviz 2008",
+    "game_num": 3,
+    "lines": [
+      [
+        "Nc6",
+        "Bf8",
+        "Qf3"
+      ]
+    ]
+  },
+  "d012": {
+    "fen": "6rk/2p2pN1/p1q1n2p/1n2P3/6QP/5NR1/1P3PP1/6K1 w - - 1 35",
+    "to_move": "White",
+    "source": "Zoltan Almasi -- Victor Mikhalevski, Heviz 2008",
+    "game_num": 3,
+    "lines": [
+      [
+        "Ng5",
+        "Nxg5",
+        "Nf5",
+        "Qe6",
+        "Qf4",
+        "Nh7",
+        "Rxg8+",
+        "Kxg8",
+        "Qg4+",
+        "Kf8",
+        "Qg7+",
+        "Ke8"
+      ]
+    ]
+  },
+  "d013": {
+    "fen": "3r2k1/1qp1bpp1/p3n2B/1n2P2Q/7P/5NN1/1P3PP1/2R3K1 b - - 0 25",
+    "to_move": "Black",
+    "source": "Zoltan Almasi -- Victor Mikhalevski, Heviz 2008",
+    "game_num": 3,
+    "lines": [
+      [
+        "gxh6",
+        "Nf5",
+        "Bf8",
+        "Rc4",
+        "Rd7",
+        "Nxh6+",
+        "Bxh6",
+        "Qxh6",
+        "Nbd4",
+        "Nxd4",
+        "Nxd4",
+        "e6"
+      ]
+    ]
+  },
+  "d014": {
+    "fen": "6k1/1qpr1p2/p6Q/4P3/2Rn3P/8/1P3PP1/6K1 w - - 0 31",
+    "to_move": "White",
+    "source": "Zoltan Almasi -- Victor Mikhalevski, Heviz 2008",
+    "game_num": 3,
+    "lines": [
+      [
+        "e6",
+        "Rd5",
+        "exf7+",
+        "Kxf7",
+        "Rxc7+"
+      ]
+    ]
+  },
+  "d015": {
+    "fen": "1r1qr1k1/4ppbp/pp1p1npB/3b4/7Q/1P3NPB/P3PP1P/2RR2K1 w - - 0 18",
+    "to_move": "White",
+    "source": "Georg Meier -- Thomas Koch, Karlsruhe 2020",
+    "game_num": 4,
+    "lines": [
+      [
+        "Ng5",
+        "Bb7",
+        "Bxg7",
+        "Kxg7",
+        "Be6",
+        "Rf8",
+        "Bxf7",
+        "Bc8",
+        "Ne6+",
+        "Bxe6",
+        "Bxe6"
+      ]
+    ]
+  },
+  "d016": {
+    "fen": "1r1qr1k1/5p1p/pp1ppnpQ/3b2N1/8/1P4PB/P3PP1P/2RR2K1 w - - 0 20",
+    "to_move": "White",
+    "source": "Georg Meier -- Thomas Koch, Karlsruhe 2020",
+    "game_num": 4,
+    "lines": [
+      [
+        "Rd4",
+        "Rc8",
+        "Rcd1",
+        "Qe7",
+        "Rf4",
+        "Rc5",
+        "e4",
+        "Bc6",
+        "Rh4",
+        "Qf8"
+      ]
+    ]
+  },
+  "d017": {
+    "fen": "1r1qr1k1/5p1p/pp1ppnpQ/6N1/4b3/1P4PB/P4P1P/2RR2K1 w - - 0 21",
+    "to_move": "White",
+    "source": "Georg Meier -- Thomas Koch, Karlsruhe 2020",
+    "game_num": 4,
+    "lines": [
+      [
+        "Rc4",
+        "Bf5",
+        "g4",
+        "b5",
+        "gxf5",
+        "bxc4",
+        "fxe6",
+        "fxe6",
+        "Bxe6+",
+        "Rxe6",
+        "Nxe6",
+        "Qe7"
+      ]
+    ]
+  },
+  "d018": {
+    "fen": "1r1qr1k1/5p1p/p2p1npQ/1p2pbN1/5RP1/1P5B/P4P1P/3R2K1 w - - 0 24",
+    "to_move": "White",
+    "source": "Georg Meier -- Thomas Koch, Karlsruhe 2020",
+    "game_num": 4,
+    "lines": [
+      [
+        "Rf3",
+        "Bc2",
+        "Rd2",
+        "e4",
+        "Rxf6",
+        "Qxf6",
+        "Rxc2",
+        "Re5",
+        "Qxh7+",
+        "Kf8",
+        "Qh6+",
+        "Kg8"
+      ]
+    ]
+  },
+  "d019": {
+    "fen": "1r2r1k1/4qp1p/p2p1n1Q/1p2pPN1/8/1P5B/P4P1P/3R2K1 w - - 1 26",
+    "to_move": "White",
+    "source": "Georg Meier -- Thomas Koch, Karlsruhe 2020",
+    "game_num": 4,
+    "lines": [
+      [
+        "Kh1",
+        "Kh8",
+        "Rxd6",
+        "Rg8",
+        "Rxf6",
+        "Rxg5",
+        "Qxg5",
+        "Rd8",
+        "Rg6",
+        "Qb7+",
+        "Kg1",
+        "Rd1+"
+      ]
+    ]
+  },
+  "d020": {
+    "fen": "7k/4qp1p/p4R2/1p2pPQ1/8/1P6/P4P1P/3r1B1K w - - 3 31",
+    "to_move": "White",
+    "source": "Georg Meier -- Thomas Koch, Karlsruhe 2020",
+    "game_num": 4,
+    "lines": [
+      [
+        "h4",
+        "Rxf1+",
+        "Kg2",
+        "Ra1",
+        "Rc6",
+        "Qxg5+",
+        "hxg5",
+        "Rxa2",
+        "f6",
+        "h6",
+        "g6"
+      ]
+    ]
+  },
+  "d021": {
+    "fen": "r2r2k1/1p3pp1/1qn4p/3p3b/p2R4/2P2N1P/PP2QPP1/1B2R1K1 w - - 0 20",
+    "to_move": "White",
+    "source": "Anatoly Karpov -- Rafael Vaganian, Skopje 1976",
+    "game_num": 5,
+    "lines": [
+      [
+        "Rxd5",
+        "Rxd5",
+        "Qe8+"
+      ]
+    ]
+  },
+  "d022": {
+    "fen": "r1q3k1/4ppb1/3p1np1/p7/1r1NP1P1/1P2BP2/1P1Q4/1K1R3R w - - 0 25",
+    "to_move": "White",
+    "source": "White -- Ponnuswamy Konguvel, Biel 2000",
+    "game_num": 6,
+    "lines": [
+      [
+        "Nf5",
+        "gxf5",
+        "Bh6",
+        "Nxe4",
+        "fxe4",
+        "f4",
+        "Bxg7",
+        "Qe6",
+        "Bc3",
+        "Qxe4+",
+        "Qd3"
+      ]
+    ]
+  },
+  "d023": {
+    "fen": "r1bq1rk1/p3npp1/1p1p3p/2pP4/P3NR2/3P2P1/1PPQ2BP/R5K1 w - - 0 17",
+    "to_move": "White",
+    "source": "White -- Antoni Kozak, Mumbai jr 2019",
+    "game_num": 7,
+    "lines": [
+      [
+        "Rf6",
+        "Nf5",
+        "g4",
+        "gxf6",
+        "gxf5",
+        "Kg7",
+        "Ng3",
+        "Kh7",
+        "Kh1",
+        "Rg8"
+      ]
+    ]
+  },
+  "d024": {
+    "fen": "3b4/r2nkp2/p1Q3p1/1p2P3/5p1p/P1P4P/KP2r3/3R4 w - - 0 32",
+    "to_move": "White",
+    "source": "Sergei Movsesian -- Vasily Ivanchuk, Nanjing 2008",
+    "game_num": 8,
+    "lines": [
+      [
+        "Rxd7+",
+        "Rxd7",
+        "Qf6+",
+        "Ke8",
+        "Qh8+",
+        "Ke7",
+        "Qf6+"
+      ]
+    ]
+  },
+  "d025": {
+    "fen": "2r2rB1/p2b4/1p1P2pk/q4p1p/3B1P2/1Q5P/P5P1/5RK1 w - - 0 30",
+    "to_move": "White",
+    "source": "Marcin Dziuba -- Alexander Ipatov, Moscow 2009",
+    "game_num": 9,
+    "lines": [
+      [
+        "Qg3",
+        "Rxg8",
+        "Qg5+",
+        "Kh7",
+        "Qe7+",
+        "Kh6",
+        "Bf6",
+        "g5",
+        "Bxg5+",
+        "Rxg5",
+        "fxg5+",
+        "Kg6"
+      ]
+    ]
+  },
+  "d026": {
+    "fen": "2r3r1/p2bQ3/1p1P2pk/q4p1p/3B1P2/7P/P5P1/5RK1 w - - 4 33",
+    "to_move": "White",
+    "source": "Marcin Dziuba -- Alexander Ipatov, Moscow 2009",
+    "game_num": 9,
+    "lines": [
+      [
+        "Bf6",
+        "g5",
+        "Bxg5+",
+        "Rxg5",
+        "fxg5+",
+        "Kg6",
+        "Qf6+",
+        "Kh7",
+        "Qf7+",
+        "Kh8",
+        "g6",
+        "Qc5+"
+      ]
+    ]
+  },
+  "d027": {
+    "fen": "1rb1r3/1p1p1nkp/p1n2p2/2PB1p2/1P3P2/3RB1P1/1q5P/3QR1K1 w - - 0 27",
+    "to_move": "White",
+    "source": "Slavisa Brenjo -- Igor Miladinovic, Vrsac ch-SRB 2007",
+    "game_num": 10,
+    "lines": [
+      [
+        "Bxf7",
+        "Kxf7",
+        "Qh5+",
+        "Kf8",
+        "Qxe8+",
+        "Kxe8",
+        "Bd4+"
+      ]
+    ]
+  },
+  "d028": {
+    "fen": "5r1k/2q2ppp/p1bp1R2/1p2r3/3BPN2/P2P2Q1/1P4PP/6K1 w - - 0 25",
+    "to_move": "White",
+    "source": "White -- Rahul Shetty, Kasaragod 1996",
+    "game_num": 11,
+    "lines": [
+      [
+        "Bxe5",
+        "dxe5",
+        "Ne6",
+        "Qa7+",
+        "Qf2",
+        "Qe7",
+        "Nxg7",
+        "Bxe4",
+        "dxe4",
+        "Kxg7",
+        "Rxa6",
+        "Rd8"
+      ]
+    ]
+  },
+  "d029": {
+    "fen": "5r1k/4qppp/p1b1NR2/1p2p3/4P3/P2P4/1P3QPP/6K1 w - - 4 28",
+    "to_move": "White",
+    "source": "White -- Rahul Shetty, Kasaragod 1996",
+    "game_num": 11,
+    "lines": [
+      [
+        "Nxg7",
+        "Bxe4",
+        "dxe4",
+        "Kxg7",
+        "Rxa6",
+        "Rd8",
+        "h3",
+        "Rd6",
+        "Ra5",
+        "Rf6",
+        "Qe2",
+        "Qc5+"
+      ]
+    ]
+  },
+  "d030": {
+    "fen": "6k1/1p1r1p1p/4pqp1/1Nn1p3/1PP1P3/8/2Q2PPP/1R4K1 b - - 0 26",
+    "to_move": "Black",
+    "source": "David Recuero Guerra -- Vugar Gashimov, Lugo 2009",
+    "game_num": 12,
+    "lines": [
+      [
+        "Qf4",
+        "bxc5",
+        "Rd2",
+        "Qxd2",
+        "Qxd2"
+      ]
+    ]
+  },
+  "d031": {
+    "fen": "1Q6/1p3k1p/p1p1qppP/1nP5/3P2P1/4N3/P4P2/6K1 b - - 0 32",
+    "to_move": "Black",
+    "source": "Ian Nepomniachtchi -- Wang Hao, Yekaterinburg 2020",
+    "game_num": 13,
+    "lines": [
+      [
+        "Qd7",
+        "Qh8",
+        "Ke6",
+        "f4",
+        "Nxd4",
+        "Qg8+",
+        "Qf7",
+        "Qc8+",
+        "Qd7",
+        "Qg8+",
+        "Qf7",
+        "Qd8"
+      ]
+    ]
+  },
+  "d032": {
+    "fen": "7Q/1p1q3p/p1p1kppP/1nP5/3P2P1/4N3/P4P2/6K1 w - - 3 34",
+    "to_move": "White",
+    "source": "Ian Nepomniachtchi -- Wang Hao, Yekaterinburg 2020",
+    "game_num": 13,
+    "lines": [
+      [
+        "f4",
+        "Nxd4",
+        "Qg8+",
+        "Qf7",
+        "Qc8+",
+        "Qd7",
+        "Qg8+",
+        "Qf7",
+        "Qd8",
+        "Qd7",
+        "f5+",
+        "gxf5"
+      ]
+    ]
+  },
+  "d033": {
+    "fen": "3r4/b1N2pkp/1RpP2p1/2P1r3/8/7P/5PP1/3R2K1 b - - 0 36",
+    "to_move": "Black",
+    "source": "Manuel Petrosyan -- SP Sethuraman, Moscow 2020",
+    "game_num": 14,
+    "lines": [
+      [
+        "Kf6",
+        "Rxc6",
+        "Rxc5",
+        "Ra6",
+        "Bb8",
+        "Ne8+",
+        "Ke6",
+        "Re1+",
+        "Re5",
+        "Nc7+"
+      ]
+    ]
+  },
+  "d034": {
+    "fen": "3rr1k1/1ppq1pbp/2nnb1p1/1NP1p3/P7/Q2P1NP1/1B3PBP/3RR1K1 b - - 0 21",
+    "to_move": "Black",
+    "source": "Abhimanyu Puranik -- Sanan Sjugirov, Moscow 2020",
+    "game_num": 15,
+    "lines": [
+      [
+        "Nc4",
+        "dxc4",
+        "Qxd1",
+        "Nxc7",
+        "e4",
+        "Nxe8",
+        "exf3",
+        "Bc3",
+        "Rd3",
+        "Rxd1",
+        "Rxd1+",
+        "Bf1"
+      ]
+    ]
+  },
+  "d035": {
+    "fen": "4N1k1/1p3p1p/2n1b1p1/2P5/P1P5/Q1b2pP1/5P1P/3r1BK1 w - - 0 28",
+    "to_move": "White",
+    "source": "Abhimanyu Puranik -- Sanan Sjugirov, Moscow 2020",
+    "game_num": 15,
+    "lines": [
+      [
+        "Qb3",
+        "Rxf1+",
+        "Kxf1",
+        "Bh3+",
+        "Kg1",
+        "Nd4"
+      ]
+    ]
+  },
+  "d036": {
+    "fen": "4N3/1p3p1p/4b1pk/2P5/P1Pn3P/Q1b2pP1/5P2/3r1BK1 w - - 5 31",
+    "to_move": "White",
+    "source": "Abhimanyu Puranik -- Sanan Sjugirov, Moscow 2020",
+    "game_num": 15,
+    "lines": [
+      [
+        "c6",
+        "Ne2+",
+        "Kh2",
+        "Rxf1",
+        "Qf8+",
+        "Kh5",
+        "Qc5+",
+        "f5",
+        "Qe3",
+        "Bd4",
+        "Qxd4",
+        "Nxd4"
+      ]
+    ]
+  },
+  "d037": {
+    "fen": "4N3/1P5p/6p1/3Qbb2/P1P2pPk/8/4nP1K/4r3 b - - 2 41",
+    "to_move": "Black",
+    "source": "Abhimanyu Puranik -- Sanan Sjugirov, Moscow 2020",
+    "game_num": 15,
+    "lines": [
+      [
+        "Rf1",
+        "Qxe5",
+        "Rxf2+",
+        "Kh1",
+        "Kg3"
+      ]
+    ]
+  },
+  "d038": {
+    "fen": "4N1k1/1p3p1p/2n1b1p1/2P5/P1P5/1Qb2pP1/5P1P/3r1BK1 b - - 1 28",
+    "to_move": "Black",
+    "source": "Abhimanyu Puranik -- Sanan Sjugirov, Moscow 2020",
+    "game_num": 15,
+    "lines": [
+      [
+        "Rxf1+",
+        "Kxf1",
+        "Bh3+",
+        "Kg1",
+        "Nd4"
+      ]
+    ]
+  },
+  "d039": {
+    "fen": "8/5r2/5k2/R6p/Pn1R1pp1/4p3/1P2K1PP/8 b - - 0 41",
+    "to_move": "Black",
+    "source": "Shakhriyar Mamedyarov -- Etienne Bacrot, Elista 2008",
+    "game_num": 16,
+    "lines": [
+      [
+        "Kg7",
+        "Rxb4",
+        "f3+",
+        "gxf3",
+        "gxf3+",
+        "Kxe3",
+        "f2",
+        "Rb6",
+        "Kh7",
+        "Rxh5+",
+        "Kg7",
+        "Rg5+"
+      ]
+    ]
+  },
+  "d040": {
+    "fen": "2b5/pp2kpR1/2p4p/r2n3P/4NP2/P2P1B2/4PK2/8 w - - 0 34",
+    "to_move": "White",
+    "source": "Ferenc Berkes -- Sebastian Bogner, Germany Bundesliga  /12 2011",
+    "game_num": 17,
+    "lines": [
+      [
+        "Ng5",
+        "hxg5",
+        "h6",
+        "Bf5",
+        "e4",
+        "Nxf4",
+        "exf5",
+        "Kf8",
+        "f6"
+      ]
+    ]
+  },
+  "d041": {
+    "fen": "8/pp2kpR1/2p4P/r2n1bp1/5P2/P2P1B2/4PK2/8 w - - 1 36",
+    "to_move": "White",
+    "source": "Ferenc Berkes -- Sebastian Bogner, Germany Bundesliga  /12 2011",
+    "game_num": 17,
+    "lines": [
+      [
+        "e4",
+        "Nxf4",
+        "exf5",
+        "Kf8",
+        "f6"
+      ]
+    ]
+  },
+  "d042": {
+    "fen": "2qr2n1/6pk/1nr2pp1/p1N1p3/P3P2P/BQ4P1/2R2P1K/2R5 w - - 0 36",
+    "to_move": "White",
+    "source": "Robert Markus -- Petr Haba, Austria Bundesliga 2021",
+    "game_num": 18,
+    "lines": [
+      [
+        "Nd7",
+        "Rxc2",
+        "Nf8+",
+        "Kh8",
+        "Nxg6+",
+        "Kh7",
+        "Nf8+",
+        "Kh8",
+        "Rxc2",
+        "Qg4",
+        "Qxb6"
+      ]
+    ]
+  },
+  "d043": {
+    "fen": "2rq1rk1/p3bppp/1p2p3/7n/1nPP4/P1N2P2/1B2QP1P/1BR2RK1 b - - 0 16",
+    "to_move": "Black",
+    "source": "Peter Svidler -- Vladimir Kramnik, Amsterdam 2019",
+    "game_num": 19,
+    "lines": [
+      [
+        "Bd6",
+        "f4",
+        "Qh4",
+        "f3",
+        "Nxf4",
+        "Qd2",
+        "Nbd3"
+      ]
+    ]
+  },
+  "d044": {
+    "fen": "2r2rk1/p4ppp/1p1bp3/8/2PP1n1q/P1Nn1P2/1B1Q3P/1BR2RK1 w - - 2 20",
+    "to_move": "White",
+    "source": "Peter Svidler -- Vladimir Kramnik, Amsterdam 2019",
+    "game_num": 19,
+    "lines": []
+  },
+  "d045": {
+    "fen": "4rrk1/p3q1n1/1p1p1npp/2pP1p2/2P1p2P/2N1PPPN/PPQ5/K2R3R w - - 0 22",
+    "to_move": "White",
+    "source": "Evgeny Tomashevsky -- Anton Shomoev, Moscow 2011",
+    "game_num": 20,
+    "lines": [
+      [
+        "Nf4",
+        "Qf7",
+        "Nb5",
+        "Rd8",
+        "fxe4",
+        "Nxe4",
+        "g4",
+        "a6",
+        "gxf5",
+        "axb5"
+      ]
+    ]
+  },
+  "d046": {
+    "fen": "rrb5/p2qn1bk/3p3p/Q1pPp3/2N1P1p1/P2P1pP1/3B1P1P/RR3BK1 w - - 0 25",
+    "to_move": "White",
+    "source": "Erwin l’Ami -- Viktor Kortchnoi, Amsterdam 2008",
+    "game_num": 21,
+    "lines": [
+      [
+        "d4",
+        "cxd4",
+        "Bb4",
+        "Ng6",
+        "Bxd6",
+        "Rxb1",
+        "Rxb1",
+        "Bf6",
+        "Bc7",
+        "Qg7",
+        "Nd6",
+        "Bd7"
+      ]
+    ]
+  },
+  "d047": {
+    "fen": "8/6k1/2R5/4ppp1/3b4/7P/1r2BP2/5K2 b - - 0 53",
+    "to_move": "Black",
+    "source": "Olga Badelka -- Aleksey Goganov, Cheliabinsk 2021",
+    "game_num": 22,
+    "lines": [
+      [
+        "f4",
+        "f3",
+        "e4",
+        "fxe4",
+        "f3",
+        "Bd3",
+        "Rd2",
+        "Bc2",
+        "Rh2"
+      ]
+    ]
+  },
+  "d048": {
+    "fen": "r2qb1k1/1p1r1ppp/1Qp1p3/p3P3/P1NP4/6P1/1P3P1P/2RR2K1 b - - 0 23",
+    "to_move": "Black",
+    "source": "Santosh Gujrathi Vidit -- Natalija Pogonina, Gibraltar 2016",
+    "game_num": 23,
+    "lines": [
+      [
+        "c5",
+        "Qxd8",
+        "Raxd8",
+        "Nd6",
+        "cxd4",
+        "Rxd4",
+        "f6",
+        "f4",
+        "g5",
+        "Rdc4",
+        "gxf4",
+        "gxf4"
+      ]
+    ]
+  },
+  "d049": {
+    "fen": "3rb1k1/1p1r2pp/3Npp2/p3P3/P2R1P2/6P1/1P5P/2R3K1 b - - 0 27",
+    "to_move": "Black",
+    "source": "Santosh Gujrathi Vidit -- Natalija Pogonina, Gibraltar 2016",
+    "game_num": 23,
+    "lines": [
+      [
+        "g5",
+        "Rdc4",
+        "gxf4",
+        "gxf4",
+        "Rg7+",
+        "Kf2",
+        "Bc6"
+      ]
+    ]
+  },
+  "d050": {
+    "fen": "2r5/5p1k/4b1rp/qp1pPp2/pNnP1P2/P4N2/1P2RQP1/6RK w - - 0 36",
+    "to_move": "White",
+    "source": "White -- Dimitrij Bunzmann, Biel 2000",
+    "game_num": 24,
+    "lines": [
+      [
+        "g4",
+        "Rxg4",
+        "Rxg4",
+        "fxg4",
+        "Qh4",
+        "Kg7",
+        "Rh2"
+      ]
+    ]
+  },
+  "d051": {
+    "fen": "1rbr4/1p1p1k1p/5p2/p1P2p2/1P1Q1P2/q5P1/P6P/2R1R1K1 w - - 0 27",
+    "to_move": "White",
+    "source": "Slavisa Brenjo -- Igor Miladinovic, Vrsac   (2) 2007",
+    "game_num": 25,
+    "lines": [
+      [
+        "g4",
+        "d5",
+        "g5",
+        "Kg8",
+        "Qxf6",
+        "Rf8",
+        "Qd6",
+        "Bd7",
+        "Qxd7",
+        "Rbd8",
+        "Qe6+",
+        "Kh8"
+      ]
+    ]
+  },
+  "d052": {
+    "fen": "r2qr1k1/1b2bppp/1pp1n3/p2p4/3P4/1PNNP1P1/P1Q2PBP/2RR2K1 w - - 0 19",
+    "to_move": "White",
+    "source": "Alexander Grischuk -- Peter Leko, Elista 2008",
+    "game_num": 26,
+    "lines": [
+      [
+        "Rb1",
+        "Ba3",
+        "b4",
+        "axb4",
+        "Nxb4",
+        "Qe7",
+        "Qb3",
+        "Ra7",
+        "Nc2",
+        "b5",
+        "Bxd5",
+        "cxd5"
+      ]
+    ]
+  },
+  "d053": {
+    "fen": "2r1kb2/5pp1/b3pPP1/p1npP3/qp1N4/P2PBN2/1P2Q3/1K5R w - - 0 27",
+    "to_move": "White",
+    "source": "Alexei Shirov -- Mikulas Manik, Ohrid 2009",
+    "game_num": 27,
+    "lines": [
+      [
+        "Rh8",
+        "Bxd3+",
+        "Qxd3",
+        "Nxd3",
+        "fxg7",
+        "Qd1+",
+        "Ka2",
+        "Kd7",
+        "Rxf8",
+        "Re8",
+        "gxf7",
+        "b3+"
+      ]
+    ]
+  },
+  "d054": {
+    "fen": "r3r1k1/1bp2pbp/2qp1np1/np6/3PP3/P4N1P/B2N1PP1/1RBQR1K1 b - - 0 19",
+    "to_move": "Black",
+    "source": "SP Sethuraman -- Radoslaw Wojtaszek, Gibraltar 2016",
+    "game_num": 28,
+    "lines": [
+      [
+        "d5",
+        "Ne5",
+        "Qa6",
+        "a4",
+        "Nc4",
+        "Rxb5",
+        "Nxd2",
+        "Bxd2",
+        "Qxa4",
+        "Qxa4",
+        "Rxa4",
+        "Bb3"
+      ]
+    ]
+  },
+  "d055": {
+    "fen": "r3r1k1/1bp2pbp/q4np1/1R1pN3/P1nPP3/7P/B2N1PP1/2BQR1K1 b - - 0 22",
+    "to_move": "Black",
+    "source": "SP Sethuraman -- Radoslaw Wojtaszek, Gibraltar 2016",
+    "game_num": 28,
+    "lines": [
+      [
+        "Nxd2",
+        "Bxd2",
+        "Qxa4",
+        "Qxa4",
+        "Rxa4",
+        "Bb3",
+        "Rxd4",
+        "Nf3"
+      ]
+    ]
+  },
+  "d056": {
+    "fen": "2rr2k1/p3qpp1/1p1p1n2/3Pp1Q1/1PP3P1/P6P/2R3B1/5RK1 w - - 0 29",
+    "to_move": "White",
+    "source": "Etienne Bacrot -- Robert Kempinski, Germany Bundesliga  /15 2014",
+    "game_num": 29,
+    "lines": [
+      [
+        "Rcf2",
+        "Nxd5",
+        "Qxe7",
+        "Nxe7",
+        "Rxf7",
+        "Re8",
+        "g5"
+      ]
+    ]
+  },
+  "d057": {
+    "fen": "2rr2k1/p3qpp1/1p1p1n2/3Pp1Q1/1PP3P1/P6P/5RB1/5RK1 b - - 1 29",
+    "to_move": "Black",
+    "source": "Etienne Bacrot -- Robert Kempinski, Germany Bundesliga  /15 2014",
+    "game_num": 29,
+    "lines": [
+      [
+        "Nxd5",
+        "Qxe7",
+        "Nxe7",
+        "Rxf7",
+        "Re8",
+        "g5"
+      ]
+    ]
+  },
+  "d058": {
+    "fen": "3r2k1/p4p2/1p1p2p1/3P2R1/1P2BpP1/P6P/8/6K1 b - - 1 34",
+    "to_move": "Black",
+    "source": "Etienne Bacrot -- Robert Kempinski, Germany Bundesliga  /15 2014",
+    "game_num": 29,
+    "lines": [
+      [
+        "Kg7",
+        "h4",
+        "Re8",
+        "Bxg6",
+        "fxg6",
+        "h5"
+      ]
+    ]
+  },
+  "d059": {
+    "fen": "8/p4k2/1p1p2p1/3P2RP/1P3pP1/r7/6K1/8 b - - 0 40",
+    "to_move": "Black",
+    "source": "Etienne Bacrot -- Robert Kempinski, Germany Bundesliga  /15 2014",
+    "game_num": 29,
+    "lines": [
+      [
+        "Rg3+",
+        "Kf2",
+        "gxh5",
+        "Rxh5",
+        "Kg6",
+        "Rh8",
+        "Rb3"
+      ]
+    ]
+  },
+  "d060": {
+    "fen": "r3kb1r/1p1npppp/p1n5/4P3/6b1/2N1BN2/PP2BPPP/3RK2R w Kkq - 0 14",
+    "to_move": "White",
+    "source": "Sergei Tiviakov -- Sergey Karjakin, Wijk aan Zee 2006",
+    "game_num": 30,
+    "lines": [
+      [
+        "h3",
+        "Bxf3",
+        "e6",
+        "fxe6",
+        "Bxf3"
+      ]
+    ]
+  },
+  "d061": {
+    "fen": "2r1r1k1/p2n2p1/3b1n1p/q2p4/2p4B/2N5/PPQ1BPPP/2RR2K1 w - - 0 20",
+    "to_move": "White",
+    "source": "Santosh Gujrathi Vidit -- Le Quang Liem, Danzhou 2018",
+    "game_num": 31,
+    "lines": [
+      [
+        "Qf5",
+        "Kh8"
+      ]
+    ]
+  },
+  "d062": {
+    "fen": "2rr4/1b3p2/4pPpk/p1npP3/1p4p1/1B3P2/PPPRN3/1K1R4 w - - 0 28",
+    "to_move": "White",
+    "source": "Leinier Dominguez Perez -- Magnus Carlsen, Opera Euro Rapid Prelim 2021",
+    "game_num": 32,
+    "lines": [
+      [
+        "Rd4",
+        "g5",
+        "Rxg4",
+        "a4",
+        "Nf4"
+      ]
+    ]
+  },
+  "d063": {
+    "fen": "3r4/1b1r3p/p3kpp1/R3p3/4P1P1/2N1KP2/1P4P1/7R w - - 0 31",
+    "to_move": "White",
+    "source": "Baadur Jobava -- Glenn Flear, Tornelo Rapid 2021",
+    "game_num": 33,
+    "lines": [
+      [
+        "Na4",
+        "Rd3+",
+        "Kf2",
+        "Rd2+",
+        "Kg3",
+        "Bc8",
+        "Rxh7"
+      ]
+    ]
+  },
+  "meta": {
+    "module_type": "calculation",
+    "chapter": 1,
+    "title": "Chapter 01: Dynamic and Static Positions",
+    "total_games": 33,
+    "total_diagrams": 63
+  }
+}

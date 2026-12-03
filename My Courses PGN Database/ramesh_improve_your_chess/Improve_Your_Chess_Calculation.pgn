@@ -1323,10 +1323,27 @@ When we pay attention to the good side of a coming move by the opponent, and do 
 [WhiteElo "2695"]
 [BlackElo "2557"]
 [Annotator "R.B. Ramesh"]
-[FEN "4rrk1/p3q1n1/1p1p1npp/2pP1p2/2P1p2P/2N1PPPN/PPQ5/K2R3R w - - 0 21"]
+[FEN "4rrk1/p3q1n1/1p1p1npp/2pP1p2/2P1p2P/2N1PPPN/PPQ5/K2R3R w - - 0 22"]
 [SetUp "1"]
 
-{ [Chapter 1: Dynamic and static positions (Part 2) — Game 20 (Level 2)] Game 20 – Level 2 | White to move Black has just played 21...e4. Let us see the drawback principle in action. 22.Nf4 The drawback of Black’s previous move 21...e4 is that it gives White access to the f4-square. 22...Qf7 The black queen defends the g6-pawn, but the drawback of this move is: 23.Nb5 The pawn on d6 has lost its support because of Black’s queen move. 23...Rd8?! A passive defensive move that reduces the activity of the black rook, condemning it to a passive role. The drawback to 23...Qd7!? would have been 24.Nxg6. The drawback of the black rook abandoning the e-file is that it allows White to play: 24.fxe4 White gets some action on the e-file. 24...Nxe4 And the drawback of this move is that it allows White to play: 25.g4! a6 26.gxf5∞ White could have got a small advantage with 26.Na3. 26...axb5 was played in the game that White eventually won... 1-0 We will pay more attention to this concept in our subsequent books. }
+{ [Chapter 1: Dynamic and static positions (Part 2) — Game 20 (Level 2)] Game 20 – Level 2 | White to move Black has just played 21...e4. Let us see the drawback principle in action. }
+22. Nf4
+{ The drawback of Black’s previous move 21...e4 is that it gives White access to the f4-square. [%cal Gh3f4] }
+22... Qf7
+{ The black queen defends the g6-pawn, but the drawback of this move is: [%cal Ge7f7] }
+23. Nb5
+{ The pawn on d6 has lost its support because of Black’s queen move. [%cal Gc3b5] }
+23... Rd8 $6
+{ A passive defensive move that reduces the activity of the black rook, condemning it to a passive role. The drawback to [%cal Ye8d8] }
+( 23... Qd7 $5 { would have been [%cal Yf7d7] } 24. Nxg6
+{ . The drawback of the black rook abandoning the e-file is that it allows White to play: [%csl Bg6][%cal Bf4g6] }
+) 24. fxe4 { White gets some action on the e-file. [%csl Ge4][%cal Gf3e4] }
+24... Nxe4
+{ And the drawback of this move is that it allows White to play: [%csl Ge4][%cal Gf6e4] }
+25. g4 $1 { [%cal Gg3g4] } 25... a6 26. gxf5 $13
+{ White could have got a small advantage with [%csl Gf5][%cal Gg4f5] } ( 26.
+Na3 { [%cal Bb5a3] } ) 26... axb5
+{ was played in the game that White eventually won... 1-0 We will pay more attention to this concept in our subsequent books. [%csl Gb5][%cal Ga6b5] }
 1-0
 
 [Event "Chapter 1: Dynamic and static positions (Part 2) — 8. The pawn break"]
@@ -1476,8 +1493,10 @@ Bf5 43. Rxg4 $1 { [%csl Gg4][%cal Gg1g4] } 43... Ne3 $1 { [%cal Gc4e3,Re3g4] }
 44. Rgf4 $1 $16 { [%cal Gg4f4] } ) 42... h5 43. Rxh5 $1
 { [%csl Gh5][%cal Gh2h5] } 43... gxh5 44. Qg5+ { [%csl Rg8][%cal Be7g5,Rg5g8] }
 44... Kh7 45. Qxh5+ { [%csl Rh7][%cal Bg5h5,Rh5h7] } 45... Kg7 46. Qg5+ $18
-{ [%csl Rg7][%cal Bh5g5,Rg5g7] } ) 41. Rxg4 g5 42. Rxg5 $18 ) 37. Rxg4 fxg4
-{ 38.Qh4!+ This is the whole point. 38...Kg7 38...gxf3 39.Rh2; 38...Qd8 39.Ng5+ Kg6 40.Rh2. 39.Rh2+ – [%csl Gg4][%cal Gf5g4] }
+{ [%csl Rg7][%cal Bh5g5,Rg5g7] } ) 41. Rxg4 g5 42. Rxg5 $18 ) 37. Rxg4 fxg4 38.
+Qh4 $1 { This is the whole point. [%cal Gf2h4] } 38... Kg7 ( 38... gxf3
+{ [%cal Bg4f3] } 39. Rh2 ) ( 38... Qd8 { [%cal Ba5d8] } 39. Ng5+
+{ [%csl Rh7][%cal Bf3g5,Rg5h7] } 39... Kg6 40. Rh2 ) 39. Rh2 { – [%cal Ge2h2] }
 *
 
 [Event "Chapter 1: Dynamic and static positions (Part 2) — Game 25 (Level 3)"]

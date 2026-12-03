@@ -1,0 +1,2480 @@
+\documentclass[12pt,twoside]{article}
+\usepackage[a4paper, margin=2.0cm]{geometry}
+\usepackage{fontspec}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+\usepackage{tocloft}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{tcolorbox}
+\usepackage{chess_macros}
+
+\raggedright
+\pagestyle{plain}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\flushbottom
+
+\providecommand{\theorydiagramscale}{0.86\linewidth}
+\providecommand{\theorythreedscale}{0.70\linewidth}
+\providecommand{\diagramscale}{0.82\linewidth}
+\setlength{\columnsep}{1.0cm}
+
+% Dotted leaders and 3-level Table of Contents
+\setcounter{tocdepth}{3}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftsubsecleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftsubsubsecleader}{\cftdotfill{\cftdotsep}}
+\setlength{\cftbeforesecskip}{8pt plus 2pt minus 1pt}
+\setlength{\cftbeforesubsecskip}{4pt plus 1pt minus 1pt}
+\setlength{\cftbeforesubsubsecskip}{1.5pt}
+\renewcommand{\cftsecfont}{\bfseries}
+\renewcommand{\cftsubsecfont}{\normalfont}
+\renewcommand{\cftsubsubsecfont}{\small\normalfont}
+\renewcommand{\cftsubsubsecpagefont}{\small\normalfont}
+\setlength{\cftsecindent}{0pt}
+\setlength{\cftsubsecindent}{1.2em}
+\setlength{\cftsubsubsecindent}{2.8em}
+
+\begin{document}
+
+\begin{titlepage}
+    \centering
+    \vspace*{7.5cm}
+    {\Huge \textbf{Chapter 01: Dynamic and Static Positions}\par}
+    \vspace{1.5cm}
+    {\Large Garry Markus\par}
+    \vfill
+\end{titlepage}
+
+\clearpage
+\pagenumbering{roman}
+\tableofcontents
+\clearpage
+
+\pagenumbering{arabic}
+\setcounter{page}{1}
+
+\section*{Overview: Dynamic vs. Static Positions}
+\addcontentsline{toc}{section}{Overview: Dynamic vs. Static Positions}
+
+Chess positions fall practically into two broad categories: \textbf{dynamic} and \textbf{static}. Dynamic positions involve rapid changes, concrete forcing action, pawn breaks, and urgent tempo battles where king safety, initiative, and piece activity carry greater weight than nominal material parity. Static positions remain calmer with fixed pawn structures, where material balance, space, and enduring structural advantages dominate evaluation.
+
+A complete player must handle both types smoothly, as sharp and quiet phases alternate within almost every modern game. Key areas for mastering dynamic play include precise \textbf{calculation}, purposeful \textbf{attacking decisions} (whether to advance pawns or pieces, identify structural targets, attack from the front or flank, strike immediately or prepare, and commit material sacrifices), \textbf{tactics}, and \textbf{forcing moves}.
+
+\section*{Part 1: Dynamic Positions — Calculation \& Attack}
+\addcontentsline{toc}{section}{Part 1: Dynamic Positions — Calculation \& Attack}
+\subsection*{1. Calculation \& 2. Attack}
+\addcontentsline{toc}{subsection}{1. Calculation \& 2. Attack}
+Dynamic positions feature rapid changes, concrete tactical action, pawn breaks, forcing sequences, and urgent time factors where king safety and piece activity outweigh material parity. Mastery begins with accurate calculation, evaluating attacking targets, choosing between pawn and piece advances, and assessing sacrificial opportunities.
+
+\addcontentsline{toc}{subsubsection}{Game 01: Magnus Carlsen -- Maxime Vachier-Lagrave (chess24.com 2021)}
+\needspace{8.2cm}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/d001.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{\normalsize Diagram 1-1}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{\normalsize Game 01: Magnus Carlsen -- Maxime Vachier-Lagrave}\\[0.02cm]
+  {\small\textit{chess24.com 2021 \textbullet\ Round 01 \textbullet\ Level 1}}\\[0.08cm]
+  {\small
+  \textit{White to move. TASK: Time to think: 2 minutes.}\par\vspace{2pt}
+  \textbf{\mbox{34.~Rc8!}}\par\vspace{2pt}
+  \sideline{\mbox{34.~Bh6} \mbox{Bxc3}}
+  }
+\end{minipage}\par
+\vspace{0.18cm}
+{\small
+\sideline{\mbox{34.~Bd4+?} was played in this online rapid game. An understandable lapse of concentration in a speed game. It helped the player get an interesting position to solve! \mbox{34\dots~Rxd4} \mbox{35.~cxd4} \mbox{Bxd4} was unclear, though Magnus won the game anyway!}
+\textbf{\mbox{34\dots~Rxc8}}\par\vspace{2pt}
+\sideline{\mbox{34\dots~Ra8} \mbox{35.~Rxa8} \mbox{Rxa8} \mbox{36.~Bd4\#}}
+\textbf{\mbox{35.~Bd4\#}}\par\vspace{2pt}
+}
+\vspace{0.38cm plus 0.12cm minus 0.06cm}\par
+\addcontentsline{toc}{subsubsection}{Game 02: Frank Darnstädt -- Markus Schäfer (Berlin 1993)}
+\needspace{8.2cm}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/d002.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{\normalsize Diagram 1-2}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{\normalsize Game 02: Frank Darnstädt -- Markus Schäfer}\\[0.02cm]
+  {\small\textit{Berlin 1993 \textbullet\ Round 02 \textbullet\ Level 3}}\\[0.08cm]
+  {\small
+  \textit{Black to move. TASK 1: Time to think: 5 to 8 minutes.}\par\vspace{2pt}
+  \textbf{\mbox{16\dots~e4!}}\par\vspace{2pt}
+  Prophylaxis preventing the bishop sacrifice on g6.\par\vspace{2pt}
+  }
+\end{minipage}\par
+\vspace{0.18cm}
+{\small
+\sideline{\mbox{16\dots~Nh5?} tries to shut the white queen out of the game: \mbox{17.~Bxg6+!} \mbox{Kxg6} \mbox{18.~Kh1} (threatening to swing the rook to g1) (\mbox{18\dots~Nf6?} -- Black is not paying attention -- \mbox{19.~Rg1+} \mbox{Kf7} \mbox{20.~Rxg7+!} \mbox{Ke6} \mbox{21.~Bg5\,\evalww}) \mbox{18\dots~Qh4!} \mbox{19.~Qxf8} \mbox{Kh7} \mbox{20.~Rg1} (\mbox{20\dots~Qxf2?!} \mbox{21.~Qa3!} \mbox{Bf5} \mbox{22.~Qe3} \mbox{Qxe3} \mbox{23.~Bxe3} \mbox{d4} \mbox{24.~Bd2} \mbox{Nf6\,\ensuremath{+=}}) \mbox{20\dots~Qh3} \mbox{21.~Qa3!} and White gets sufficient counterplay, for example: (\mbox{21\dots~Bd7?} \mbox{22.~Bd2} (\mbox{22\dots~Bc6} \mbox{23.~Rg5} \mbox{d4} \mbox{24.~Kg1\,\evalww}) \mbox{22\dots~Kg8} \mbox{23.~Rg5} \mbox{Rf8} \mbox{24.~f4!} \mbox{Nxf4} \mbox{25.~Bxf4} \mbox{Rxf4} \mbox{26.~Qxh3} \mbox{Bxh3} \mbox{27.~Rxe5\,\evalslw}) \mbox{21\dots~Bf5!} \mbox{22.~Bd2} \mbox{Rc8} \mbox{23.~Rac1} \mbox{d4!} \mbox{24.~Rxc8} \mbox{d3!} \mbox{25.~Rcc1} \mbox{Qxf3+} \mbox{26.~Rg2} \mbox{Bh3} \mbox{27.~Rg1} \mbox{Bxg2+} \mbox{28.~Rxg2} \mbox{Nf4} \mbox{29.~Bxf4} \mbox{Qd1+\,\evaleq}}
+\textbf{\mbox{17.~fxe4}}\par\vspace{2pt}
+\sideline{\mbox{17.~Bc2} \mbox{Nh5\,\evalbb}}
+\par\vspace{2pt}\noindent\textit{Alternate Line:} \textbf{\mbox{17.~Be2!?}}\par\vspace{2pt}
+\textbf{\mbox{17\dots~Nh5!}} \textbf{\mbox{18.~Rd1}}\par\vspace{2pt}
+\sideline{\mbox{18.~Be3} \mbox{Qh4\,\evalbb}}
+\textbf{\mbox{18\dots~Be6!}}\par\vspace{2pt}
+\sideline{\mbox{18\dots~Qh4?} \mbox{19.~Rxd5} \mbox{Be6} \mbox{20.~Bg5!} \mbox{Qh3} \mbox{21.~Bc4!\,\evalslw}}
+\textbf{\mbox{19.~f4}}\par\vspace{2pt}
+\sideline{\mbox{19.~fxe4?!} \mbox{Qh4!} \mbox{20.~Bxh5} \mbox{gxh5\,\evalbb}}
+\textbf{\mbox{19\dots~Qh4}} \textbf{\mbox{20.~f5!?}}\par\vspace{2pt}
+}
+\vspace{0.38cm plus 0.12cm minus 0.06cm}\par
+\needspace{8.2cm}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/d003.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{\normalsize Diagram 1-2a}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{\normalsize Game 02 --- Analysis Checkpoint}\\[0.05cm]
+  {\small
+  \textit{Black to move. TASK 2: Time to think: 8 to 10 minutes.}\par\vspace{2pt}
+  \textbf{\mbox{20\dots~Kf6!!}}\par\vspace{2pt}
+  \sideline{\mbox{20\dots~Bxf5?} \mbox{21.~Rxd5\,\evalww}}
+  }
+\end{minipage}\par
+\vspace{0.18cm}
+{\small
+\sideline{\mbox{20\dots~Bd6!?} \mbox{21.~fxg6+} \mbox{Kxg6} \mbox{22.~Qxh5+} \mbox{Qxh5} \mbox{23.~Bxh5+} \mbox{Kxh5} \mbox{24.~Be3\,\evalinf}}
+\textbf{\mbox{21.~Qh7}}\par\vspace{2pt}
+\sideline{\mbox{21.~fxg6} \mbox{Bg4!} \mbox{22.~Rxd5} \mbox{Bxe2} \mbox{23.~Bg5+} \mbox{Qxg5+} \mbox{24.~Rxg5} \mbox{Kxg5} \mbox{25.~Rc1} \mbox{Rd8\,\evalbb} the white queen is not going to join the game anytime soon!}
+\sideline{\mbox{21.~Bxh5} \mbox{gxh5\,\evalbb}}
+\textbf{\mbox{21\dots~Kxf5!}}\par\vspace{2pt}
+(only with this king walk can Black keep the advantage!\par\vspace{2pt}
+\sideline{\mbox{21\dots~Bxf5?} \mbox{22.~Rxd5} \mbox{Ke6!} \mbox{23.~Qg8+} \mbox{Kf6} \mbox{24.~Be3} \mbox{Nf4} \mbox{25.~Bd4+} \mbox{Kg5} \mbox{26.~Be3} \mbox{Kf6} \mbox{27.~Bd4+\,\evaleq}}
+\textbf{\mbox{22.~Bxh5}} \textbf{\mbox{Qxh5}} \textbf{\mbox{23.~Qxh5+}} \textbf{\mbox{gxh5}} \textbf{\mbox{24.~Be3}} \textbf{\mbox{Bd6\,\evalbb}}\par\vspace{2pt}
+\textbf{\mbox{17\dots~Nh5!}}\par\vspace{2pt}
+B)\par\vspace{2pt}
+\textbf{\mbox{18.~Be3?!}}\par\vspace{2pt}
+\par\vspace{2pt}\noindent\textit{Alternate Line:} \textbf{\mbox{18.~exd5!?}} A2)\par\vspace{2pt}
+}
+\vspace{0.38cm plus 0.12cm minus 0.06cm}\par
+\needspace{8.2cm}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/d004.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{\normalsize Diagram 1-2b}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{\normalsize Game 02 --- Analysis Checkpoint}\\[0.05cm]
+  {\small
+  \textit{Black to move. TASK 3: Time to think: 5 minutes.}\par\vspace{2pt}
+  \textbf{\mbox{18\dots~Qh4?!}}\par\vspace{2pt}
+  \sideline{\mbox{18\dots~Qxd5!} is the other option, but the next move should be found and assessed properly: \mbox{19.~Rd1} \mbox{Qe6!!} and Black retains a strong attack, for example \mbox{20.~Be3} \mbox{Qg4+} (\mbox{21.~Kf1} \mbox{Qh4\,\evalbb}) \mbox{21.~Kh1} \mbox{b5\,\evalbb}}
+  }
+\end{minipage}\par
+\vspace{0.18cm}
+{\small
+\sideline{\mbox{18\dots~Qf6!} \mbox{19.~Qh7} \mbox{Bd6\,\evalbb}}
+\textbf{\mbox{19.~Bxg6+!}} \textbf{\mbox{Kxg6}} \textbf{\mbox{20.~Qxf8}} \textbf{\mbox{Bf5!?}} \textbf{\mbox{21.~Qa3!}}\par\vspace{2pt}
+\sideline{\mbox{21.~Qd6+?} \mbox{Kh7} \mbox{22.~f3} \mbox{Re8\,\evalbb}}
+\textbf{\mbox{21\dots~Qg4+}} \textbf{\mbox{22.~Kh1\,\evaleq}}\par\vspace{2pt}
+\sideline{\mbox{18.~Qh7} \mbox{Qh4\,\evalbb}}
+\sideline{\mbox{18.~e5!?} is probably the best defence. This position notably also arose in a 2014 correspondence game. \mbox{18\dots~Qh4} \mbox{19.~Bxg6+} \mbox{Kxg6} \mbox{20.~Qxf8} \mbox{Qg4+} \mbox{21.~Kh1} \mbox{Bf5} \mbox{22.~Qa3} \mbox{Qe2!} \mbox{23.~Rg1+} \mbox{Kh7} \mbox{24.~f3} \mbox{Bd3!} \mbox{25.~Bg5} \mbox{Qxf3+} \mbox{26.~Rg2} \mbox{Rf8} 0-1, Jarabinsky-Postupa, cr 2014.}
+\textbf{\mbox{18\dots~Qh4}} \textbf{\mbox{19.~f3}} \textbf{\mbox{Bh3!}}\par\vspace{2pt}
+\sideline{\mbox{19\dots~Bd6?} \mbox{20.~Rf2\,\evalww}}
+\textbf{\mbox{20.~Qh7}}\par\vspace{2pt}
+\sideline{\mbox{20.~Rf2} (\mbox{20\dots~Bd6?} \mbox{21.~Qxa8} \mbox{Bxh2+} \mbox{22.~Kxh2!\,\evalww}) \mbox{20\dots~Bc5\,\evalbb}}
+}
+\vspace{0.38cm plus 0.12cm minus 0.06cm}\par
+\needspace{8.2cm}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/d005.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{\normalsize Diagram 1-2c}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{\normalsize Game 02 --- Analysis Checkpoint}\\[0.05cm]
+  {\small
+  \textit{Black to move. TASK 4: Time to think: 5 minutes.}\par\vspace{2pt}
+  \textbf{\mbox{20\dots~Bc5!}} \textbf{\mbox{21.~Bxc5}} \textbf{\mbox{Qg5+}} \textbf{\mbox{22.~Kf2}} \textbf{\mbox{Qd2+}} \textbf{\mbox{23.~Be2}} \textbf{\mbox{Nf4!}}\par\vspace{2pt}
+  \sideline{\mbox{23\dots~d4?} \mbox{24.~Rad1} \mbox{Qe3+} \mbox{25.~Ke1\,\evalww}}
+  }
+\end{minipage}\par
+\vspace{0.18cm}
+{\small
+\textbf{\mbox{24.~Kg3}}\par\vspace{2pt}
+\sideline{\mbox{24.~Rfe1} \mbox{Nd3+} \mbox{25.~Kg3} \mbox{Qg5+} \mbox{26.~Kxh3} \mbox{Nf4\#}}
+\textbf{\mbox{24\dots~Bxf1}}\par\vspace{2pt}
+\sideline{\mbox{24\dots~Qxe2?} \mbox{25.~Rf2\,\evalww}}
+\textbf{\mbox{25.~Bxf1}} \textbf{\mbox{Nh5+}} \textbf{\mbox{26.~Kh3}} \textbf{\mbox{Rc8}}\par\vspace{2pt}
+\sideline{\mbox{26\dots~Qg5!} \mbox{27.~Bd6} (\mbox{27\dots~Nf6??} \mbox{28.~Qh4} \mbox{Qg1} \mbox{29.~e5} \mbox{g5} \mbox{30.~e6+} \mbox{Kxe6} \mbox{31.~Re1+}) \mbox{27\dots~Qf6!} \mbox{28.~Bg3} \mbox{Qxf3} \mbox{29.~Rc1} (\mbox{29\dots~Rh8} (\mbox{30.~Rc7+} \mbox{Kf6} \mbox{31.~e5+} \mbox{Kg5\,\evalbb}) \mbox{30.~Qxh8} \mbox{Nf4+} \mbox{31.~Kh4} \mbox{g5+} \mbox{32.~Kxg5} \mbox{Ne6+} \mbox{33.~Kh4} \mbox{g5+} \mbox{34.~Kh3} \mbox{Nf4\#}) \mbox{29\dots~Rc8} \mbox{30.~Rxc8} \mbox{Qxf1+} \mbox{31.~Kh4} \mbox{Qf6+} \mbox{32.~Kh3} \mbox{Qe6+} \mbox{33.~Kg2} \mbox{Qxc8} \mbox{34.~exd5} \mbox{Qc2+} \mbox{35.~Kf3} \mbox{Qd3+} \mbox{36.~Kf2} \mbox{Qd2+\,\evalbb}}
+\sideline{\mbox{26\dots~Nf6} \mbox{27.~Qh4} \mbox{g5} \mbox{28.~Qf2\,\evalww}}
+\textbf{\mbox{27.~Bd6}}\par\vspace{2pt}
+\sideline{\mbox{27.~b4} (\mbox{27\dots~Qc3}) \mbox{27\dots~Rxc5} \mbox{28.~bxc5} \mbox{Qg5}}
+\textbf{\mbox{27\dots~Nf6!}}\par\vspace{2pt}
+The drawback of placing the bishop on d6 is that it allows the black queen to invade via f2.\par\vspace{2pt}
+\textbf{\mbox{28.~Qh4}} \textbf{\mbox{g5}} \textbf{\mbox{29.~Qg3}}\par\vspace{2pt}
+\sideline{\mbox{29.~Bf4} \mbox{gxf4}}
+\textbf{\mbox{29\dots~Rh8+}}\par\vspace{2pt}
+White resigned. A nice attacking effort from Black!\par\vspace{2pt}
+}
+\vspace{0.38cm plus 0.12cm minus 0.06cm}\par
+\addcontentsline{toc}{subsubsection}{Game 03: Zoltan Almasi -- Victor Mikhalevski (Heviz 2008)}
+\needspace{8.2cm}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/d006.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{\normalsize Diagram 1-3}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{\normalsize Game 03: Zoltan Almasi -- Victor Mikhalevski}\\[0.02cm]
+  {\small\textit{Heviz 2008 \textbullet\ Round 03 \textbullet\ Level 3}}\\[0.08cm]
+  {\small
+  \textit{White to move. TASK 1: Time to think: 10 minutes. A player should first try to assess the position before embarking on the analysis. White has completed his development, his piece coordination is better, and there is potential for an attack against Black's king. Black's pieces are scattered and not in harmony, and his queenside pawn structure is broken.}\par\vspace{2pt}
+  \textbf{\mbox{21.~Ng3!}}\par\vspace{2pt}
+  \textbf{\mbox{21\dots~gxf6}}\par\vspace{2pt}
+  }
+\end{minipage}\par
+\vspace{0.18cm}
+{\small
+\par\vspace{2pt}\noindent\textit{Alternate Line:} \textbf{\mbox{21.~Nf6+!?}} is a very tempting continuation for White. In training at least, a player should try to go as deep as possible before coming to a clear conclusion as there is no limitation of time pressure related to winning and losing or the fear of losing points. The only limitation could be the player's lack of motivation to improve the player's chess strength by investing the player's time, energy and effort. Deep, disciplined calculation is needed here to establish the objective evaluation.\par\vspace{2pt}
+is the critical continuation, of course. After\par\vspace{2pt}
+\textbf{\mbox{22.~Qg4+}}\par\vspace{2pt}
+a player should pause a little and realise that Black has several options or at least that his reply is not forced. Once the move a player is analysing for Black is refuted subsequently, a player should come back to this point and consider other possibilities for Black and refute them all. Alternatively, one can make a list and eliminate the easily-refutable moves first and then focus more effort on refuting the main line. B)\par\vspace{2pt}
+\textbf{\mbox{22\dots~Ng7?}}\par\vspace{2pt}
+is the move that can be refuted with the least effort:\par\vspace{2pt}
+\sideline{\mbox{22\dots~Kh7?} can be refuted in multiple ways: B1) (\mbox{23.~Qf5+} \mbox{Kg7} \mbox{24.~exf6+} \mbox{Bxf6} \mbox{25.~Bxh6+} \mbox{Kxh6} \mbox{26.~Qxf6+} \mbox{Kh7} \mbox{27.~Qxf7+} \mbox{Ng7} \mbox{28.~Rd7} White wins easily in both cases.) \mbox{23.~Qh5} (\mbox{23\dots~Kg8} \mbox{24.~Rc4\,\evalww}) \mbox{23\dots~Qe4} \mbox{24.~Qxf7+} \mbox{Ng7} \mbox{25.~exf6} or}
+\par\vspace{2pt}\noindent\textit{Alternate Line:} \textbf{\mbox{22\dots~Kh8}} Having eliminated the other two options for Black, one can conclude that this is the main line, and if one can refute this too, the knight sacrifice on f6 is winning for White. If a player is not able to find a win against the king retreat to h8, a player should conclude that the knight sacrifice on f6 is not winning for White and look for alternatives on move 21. C1)\par\vspace{2pt}
+\textbf{\mbox{23.~Qh5}}\par\vspace{2pt}
+\par\vspace{2pt}\noindent\textit{Alternate Line:} \textbf{\mbox{23.~Bxh6}}\par\vspace{2pt}
+\textbf{\mbox{23\dots~Rg8}}\par\vspace{2pt}
+most 2100 level students gave\par\vspace{2pt}
+\sideline{\mbox{23\dots~Bf8?} as the main defence when they were analysing from the initial position. They completely missed or underestimated the defensive rook lift along the g-file to g6; \mbox{24.~Bxf8} \mbox{Rxf8} \mbox{25.~Rc4} will end in checkmate soon}
+\textbf{\mbox{24.~Qh5}} \textbf{\mbox{Rg6!}}\par\vspace{2pt}
+\sideline{\mbox{24\dots~Qe4?} \mbox{25.~exf6} \mbox{Bxf6} \mbox{26.~Bg5+\,\evalww}}
+\textbf{\mbox{25.~Rd7!}}\par\vspace{2pt}
+(White is throwing everything at Black's king;  C21)\par\vspace{2pt}
+\sideline{\mbox{25.~Bf8+?} is tempting and greedy and it does not work: \mbox{25\dots~Kg8} \mbox{26.~Bxe7} \mbox{Rxg2+!\,\evalbb}}
+}
+\vspace{0.38cm plus 0.12cm minus 0.06cm}\par
+\needspace{8.2cm}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/d010.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{\normalsize Diagram 1-3a}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{\normalsize Game 03 --- Analysis Checkpoint}\\[0.05cm]
+  {\small
+  \textit{Black to move. TASK 5: Time to think: 3 to 5 minutes.}\par\vspace{2pt}
+  \textbf{\mbox{25\dots~Re8?}}\par\vspace{2pt}
+  is the most obvious move and so it is wrong! One of the common bad habits most upcoming players have is their complete trust in obvious moves. Best moves are found by those who can overcome this impulsiveness. Players must train themselves to look beyond the most obvious continuation. The learning is in the details!\par\vspace{2pt}
+  }
+\end{minipage}\par
+\vspace{0.18cm}
+{\small
+\par\vspace{2pt}\noindent\textit{Alternate Line:} \textbf{\mbox{25\dots~Nbd4!}} A fantastic defensive resource! In tough situations, it is important to not panic and lose the battle due to the player's emotions. The position yields to somehow collect the player's thoughts, calm ourselves and keep finding tough resources.\par\vspace{2pt}
+\textbf{\mbox{26.~Bg5+!?}}\par\vspace{2pt}
+\sideline{\mbox{26.~Rcxc7} \mbox{Qxf3}}
+\sideline{\mbox{26.~Rc3\,\evalinf}}
+\textbf{\mbox{26\dots~Kg8}} \textbf{\mbox{27.~Nxd4}}\par\vspace{2pt}
+C222)\par\vspace{2pt}
+\textbf{\mbox{27\dots~fxg5}}\par\vspace{2pt}
+\sideline{\mbox{27\dots~Nf4??} \mbox{28.~Qg4\,\evalww}}
+\sideline{\mbox{27\dots~Nxd4!} \mbox{28.~Rxe7} \mbox{fxg5!} \mbox{29.~Rcxc7} \mbox{Qe4} \mbox{30.~Rxf7} \mbox{Ne2+} (\mbox{31.~Kh2?} \mbox{Qxh4+\,\evalslb}) \mbox{31.~Kf1!} \mbox{Qb1+} \mbox{32.~Kxe2} (\mbox{32\dots~Qxb2+?} \mbox{33.~Kf3!\,\evalww}) \mbox{32\dots~Qe4+} \mbox{33.~Kd2} \mbox{Rd8+} (\mbox{34.~Rcd7} \mbox{Qb4+\,\evaleq}) \mbox{34.~Rfd7!} \mbox{Qf4+!} \mbox{35.~Ke1} \mbox{Qe4+} \mbox{36.~Qe2} \mbox{Qb1+\,\evaleq}}
+}
+\vspace{0.38cm plus 0.12cm minus 0.06cm}\par
+\needspace{8.2cm}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/d011.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{\normalsize Diagram 1-3b}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{\normalsize Game 03 --- Analysis Checkpoint}\\[0.05cm]
+  {\small
+  \textit{White to move. TASK 6: Time to think: 3 to 5 minutes.}\par\vspace{2pt}
+  \textbf{\mbox{28.~Nc6!}}\par\vspace{2pt}
+  \sideline{\mbox{28.~Nxe6?} \mbox{Rxe6\,\evaleq}}
+  }
+\end{minipage}\par
+\vspace{0.18cm}
+{\small
+\textbf{\mbox{28\dots~Bf8}} \textbf{\mbox{29.~Qf3\,\evalww}}\par\vspace{2pt}
+\textbf{\mbox{26.~exf6}} \textbf{\mbox{Bxf6}} \textbf{\mbox{27.~Rxf7}}\par\vspace{2pt}
+}
+\vspace{0.38cm plus 0.12cm minus 0.06cm}\par
+\needspace{8.2cm}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/d007.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{\normalsize Diagram 1-3c}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{\normalsize Game 03 --- Analysis Checkpoint}\\[0.05cm]
+  {\small
+  \textit{Black to move. TASK 2: Time to think: 3 to 5 minutes.}\par\vspace{2pt}
+  \textbf{\mbox{23\dots~Qe4!}} \textbf{\mbox{24.~Qxf7}}\par\vspace{2pt}
+  and now: C12)\par\vspace{2pt}
+  }
+\end{minipage}\par
+\vspace{0.18cm}
+{\small
+\sideline{\mbox{24.~exf6} \mbox{Bd6!} \mbox{25.~Bxh6} \mbox{Qh7}}
+\textbf{\mbox{24\dots~Rg8?}}\par\vspace{2pt}
+\sideline{\mbox{24\dots~Qf5?} \mbox{25.~Bxh6} (\mbox{25\dots~Rg8} \mbox{26.~Qxe7} \mbox{Qxf3} \mbox{27.~Bg5!\,\evalww} is very similar to the variation above) \mbox{25\dots~Bf8} \mbox{26.~Bg5!} \mbox{Nxg5} \mbox{27.~hxg5} such is the dominating nature of his position (\mbox{27\dots~Qh7} \mbox{28.~Qxf6+} \mbox{Bg7} \mbox{29.~Qc6} and among other things, White has time for threats like advancing the g-pawn, stepping the king to g2, and lifting the rook to h1) \mbox{27\dots~Re7} \mbox{28.~Qxf6+} \mbox{Qxf6} \mbox{29.~gxf6} and the two pawns will soon win the game for White;}
+\par\vspace{2pt}\noindent\textit{Alternate Line:} \textbf{\mbox{24\dots~Qg4!}} and now: C132)\par\vspace{2pt}
+\textbf{\mbox{25.~Bxh6?}}\par\vspace{2pt}
+\sideline{\mbox{25.~exf6?} \mbox{Nd6\,\evalbb}}
+\par\vspace{2pt}\noindent\textit{Alternate Line:} \textbf{\mbox{25.~Rd7!}}\par\vspace{2pt}
+\textbf{\mbox{25\dots~Rg8!}}\par\vspace{2pt}
+\sideline{\mbox{25\dots~Nf4??} \mbox{26.~Bxf4} \mbox{Qxd7} \mbox{27.~exf6\,\evalww}}
+}
+\vspace{0.38cm plus 0.12cm minus 0.06cm}\par
+\needspace{8.2cm}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/d009.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{\normalsize Diagram 1-3d}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{\normalsize Game 03 --- Analysis Checkpoint}\\[0.05cm]
+  {\small
+  \textit{White to move. TASK 4: Time to think: 3 to 5 minutes.}\par\vspace{2pt}
+  \textbf{\mbox{26.~Ng5!}} \textbf{\mbox{Nxg5!}}\par\vspace{2pt}
+  \sideline{\mbox{26\dots~hxg5?} \mbox{27.~Rxe7} \mbox{Rg7} \mbox{28.~Qxf6\,\evalww}}
+  }
+\end{minipage}\par
+\vspace{0.18cm}
+{\small
+\textbf{\mbox{27.~Bxg5!}}\par\vspace{2pt}
+\sideline{\mbox{27.~Qxe7?} not giving up the queen for insufficient compensation (\mbox{27\dots~Nh3+?!} \mbox{28.~Kf1} \mbox{Qxg2+} \mbox{29.~Ke1} \mbox{Qg1+} \mbox{30.~Kd2} \mbox{Qg7} \mbox{31.~exf6\,\evaleq}) (\mbox{27\dots~Qe6??} Loses cleanly to the queen capture.) \mbox{27\dots~Nf3+!} \mbox{28.~Kf1} \mbox{Qxg2+} \mbox{29.~Ke2} \mbox{Qg6!} \mbox{30.~h5} \mbox{Qf5} \mbox{31.~Qxf6+} \mbox{Qxf6} \mbox{32.~exf6} \mbox{Ng5} and Black retains good winning chances}
+\sideline{\mbox{27.~Qe6??} Loses cleanly to the queen capture.}
+\textbf{\mbox{27\dots~Rg7}}\par\vspace{2pt}
+\sideline{\mbox{27\dots~Qxd7!?} \mbox{28.~Bxf6+} \mbox{Bxf6} \mbox{29.~Qxd7} \mbox{Bxe5\,\evalinf}}
+\textbf{\mbox{28.~Qd5}} \textbf{\mbox{fxg5!?}}\par\vspace{2pt}
+\sideline{\mbox{28\dots~Rag8??} \mbox{29.~exf6\,\evalww}}
+\sideline{\mbox{28\dots~Rf8?} \mbox{29.~Bxh6\,\evalww}}
+\sideline{\mbox{28\dots~hxg5!?} \mbox{29.~exf6} \mbox{Bxf6} \mbox{30.~Qxa8+} \mbox{Kh7} \mbox{31.~Rxg7+} \mbox{Kxg7} \mbox{32.~Qxa6} \mbox{Qf5\,\evalinf}}
+\textbf{\mbox{29.~Qxa8+}} \textbf{\mbox{Kh7}} \textbf{\mbox{30.~Qd5!}}\par\vspace{2pt}
+\sideline{\mbox{30.~Rd3??} \mbox{gxh4} \mbox{31.~Qd5} \mbox{c5\,\evalbb}}
+\textbf{\mbox{30\dots~gxh4}} \textbf{\mbox{31.~Qd3+}}\par\vspace{2pt}
+\sideline{\mbox{31.~Rc4} \mbox{Qf5} \mbox{32.~Qe4\,\evaleq}}
+\textbf{\mbox{31\dots~Kh8}} \textbf{\mbox{32.~Qd5\,\evaleq}}\par\vspace{2pt}
+\textbf{\mbox{25\dots~Rg8!}}\par\vspace{2pt}
+\sideline{\mbox{25\dots~Qg8?} \mbox{26.~Qh5\,\evalww}}
+\textbf{\mbox{26.~Ne1}} \textbf{\mbox{Rae8}} \textbf{\mbox{27.~Rd7}} \textbf{\mbox{Nd8!?}}\par\vspace{2pt}
+\sideline{\mbox{27\dots~Nbd4}}
+}
+\vspace{0.38cm plus 0.12cm minus 0.06cm}\par
+\needspace{8.2cm}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/d008.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{\normalsize Diagram 1-3e}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{\normalsize Game 03 --- Analysis Checkpoint}\\[0.05cm]
+  {\small
+  \textit{White to move. TASK 3: Time to think: 3 to 5 minutes.}\par\vspace{2pt}
+  \textbf{\mbox{28.~Bg7+!}} \textbf{\mbox{Qxg7}}\par\vspace{2pt}
+  \sideline{\mbox{28\dots~Kh7!?} \mbox{29.~Rxd8!} (\mbox{29\dots~Bxd8?} \mbox{30.~Bxf6+} \mbox{Kh6} \mbox{31.~Rc6!\,\evalww}) \mbox{29\dots~Rxg7} \mbox{30.~Qxe8} \mbox{Bxd8} \mbox{31.~Qxd8} \mbox{Nd4\,\evaleq}}
+  }
+\end{minipage}\par
+\vspace{0.18cm}
+{\small
+\textbf{\mbox{29.~Qh5+}} \textbf{\mbox{Qh7}} \textbf{\mbox{30.~Qxh7+}} \textbf{\mbox{Kxh7}} \textbf{\mbox{31.~exf6\,\evalinf}}\par\vspace{2pt}
+\textbf{\mbox{25.~Qxe7}} \textbf{\mbox{Qxf3}} \textbf{\mbox{26.~Bg5!\,\evalww}}\par\vspace{2pt}
+a very pretty move, refuting the rook swing to g8;\par\vspace{2pt}
+\textbf{\mbox{23.~Bxh6}} \textbf{\mbox{Bf8}} \textbf{\mbox{24.~Bxg7}} \textbf{\mbox{Bxg7}} \textbf{\mbox{25.~exf6\,\evalww}}\par\vspace{2pt}
+Once one eliminate such easily-refutable moves, it makes the player's job easier. There will be less clutter in the player's mind and one will have a clear sense of direction where a player should focus more;\par\vspace{2pt}
+\textbf{\mbox{21\dots~Red8}} \textbf{\mbox{22.~Qg4}} \textbf{\mbox{Kh8}} \textbf{\mbox{23.~Qh5}} \textbf{\mbox{Kg8}} \textbf{\mbox{24.~Rxd8+!}}\par\vspace{2pt}
+\par\vspace{2pt}\noindent\textit{Alternate Line:} \textbf{\mbox{24.~Bxh6!}}\par\vspace{2pt}
+\textbf{\mbox{24\dots~gxh6}}\par\vspace{2pt}
+\sideline{\mbox{24\dots~Rxd1+} \mbox{25.~Rxd1} \mbox{gxh6} \mbox{26.~Nf5\,\evalww}}
+\textbf{\mbox{25.~Nf5}} \textbf{\mbox{Bf8}} \textbf{\mbox{26.~Rxd8}} \textbf{\mbox{Nxd8}}\par\vspace{2pt}
+\sideline{\mbox{26\dots~Rxd8} \mbox{27.~Rc4!} \mbox{Nbd4} \mbox{28.~N3xd4} \mbox{Nxd4} \mbox{29.~Nxd4\,\evalww}}
+\textbf{\mbox{27.~Rc4}} \textbf{\mbox{Qb6}} \textbf{\mbox{28.~Rg4+}} \textbf{\mbox{Kh8}} \textbf{\mbox{29.~Rg3!?}} \textbf{\mbox{Qe6}} \textbf{\mbox{30.~Qg4}}\par\vspace{2pt}
+\sideline{\mbox{30.~Nh2!} \mbox{Qxe5} \mbox{31.~Qg4}}
+\textbf{\mbox{30\dots~Qg6}} \textbf{\mbox{31.~Qe4}} \textbf{\mbox{Qc6}} \textbf{\mbox{32.~Qf4}} \textbf{\mbox{Ne6}} \textbf{\mbox{33.~Qg4}} \textbf{\mbox{Bg7}} \textbf{\mbox{34.~Nxg7}} \textbf{\mbox{Rg8}}\par\vspace{2pt}
+}
+\vspace{0.38cm plus 0.12cm minus 0.06cm}\par
+\needspace{8.2cm}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/d012.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{\normalsize Diagram 1-3f}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{\normalsize Game 03 --- Analysis Checkpoint}\\[0.05cm]
+  {\small
+  \textit{White to move. TASK 7: Time to think: 3 to 5 minutes.}\par\vspace{2pt}
+  \textbf{\mbox{35.~Ng5!}} \textbf{\mbox{Nxg5}}\par\vspace{2pt}
+  \sideline{\mbox{35\dots~hxg5} \mbox{36.~Nxe6\,\evalww}}
+  }
+\end{minipage}\par
+\vspace{0.18cm}
+{\small
+\textbf{\mbox{36.~Nf5!}} \textbf{\mbox{Qe6}} \textbf{\mbox{37.~Qf4!}} \textbf{\mbox{Nh7}} \textbf{\mbox{38.~Rxg8+}} \textbf{\mbox{Kxg8}} \textbf{\mbox{39.~Qg4+}} \textbf{\mbox{Kf8}} \textbf{\mbox{40.~Qg7+}} \textbf{\mbox{Ke8}} \textbf{\mbox{41.~Qxh7\,\evalww}}\par\vspace{2pt}
+\textbf{\mbox{24\dots~Rxd8}} \textbf{\mbox{25.~Bxh6?}}\par\vspace{2pt}
+This keeps the c4-square open for rook maneuvers;\par\vspace{2pt}
+\sideline{\mbox{25.~Nf5} \mbox{Bf8} \mbox{26.~Rc4!\,\evalww}}
+}
+\vspace{0.38cm plus 0.12cm minus 0.06cm}\par
+\needspace{8.2cm}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/d013.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{\normalsize Diagram 1-3g}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{\normalsize Game 03 --- Analysis Checkpoint}\\[0.05cm]
+  {\small
+  \textit{Black to move. TASK 8: Time to think: 3 to 5 minutes.}\par\vspace{2pt}
+  \textbf{\mbox{25\dots~gxh6?}}\par\vspace{2pt}
+  \sideline{\mbox{25\dots~Nbd4!} \mbox{26.~Nxd4} \mbox{Rxd4} \mbox{27.~Nf5} \mbox{g6!} \mbox{28.~Nxe7+} \mbox{Kh7} \mbox{29.~Qe2} \mbox{Kxh6\,\evalinf}}
+  }
+\end{minipage}\par
+\vspace{0.18cm}
+{\small
+\textbf{\mbox{26.~Nf5}}\par\vspace{2pt}
+\sideline{\mbox{26.~Rc4?} \mbox{Qd5} \mbox{27.~Rg4+} \mbox{Kf8} \mbox{28.~Qxh6+} \mbox{Ke8\,\evalinf}}
+\textbf{\mbox{26\dots~Bf8}} \textbf{\mbox{27.~Rc4!}} \textbf{\mbox{Rd7}}\par\vspace{2pt}
+\sideline{\mbox{27\dots~Nbd4} \mbox{28.~N3xd4} \mbox{Nxd4} \mbox{29.~Nxd4} \mbox{Qe4} \mbox{30.~Rxc7\,\evalww}}
+\textbf{\mbox{28.~Nxh6+}} \textbf{\mbox{Bxh6}} \textbf{\mbox{29.~Qxh6}}\par\vspace{2pt}
+\sideline{\mbox{29.~Rg4+} \mbox{Bg7} \mbox{30.~Ng5} \mbox{Rd1+} \mbox{31.~Kh2} \mbox{Bxe5+} \mbox{32.~f4} \mbox{Bxf4+}}
+\textbf{\mbox{29\dots~Nbd4}} \textbf{\mbox{30.~Nxd4}} \textbf{\mbox{Nxd4}}\par\vspace{2pt}
+}
+\vspace{0.38cm plus 0.12cm minus 0.06cm}\par
+\needspace{8.2cm}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/d014.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{\normalsize Diagram 1-3h}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{\normalsize Game 03 --- Analysis Checkpoint}\\[0.05cm]
+  {\small
+  \textit{White to move. TASK 9: Time to think: 3 minutes.}\par\vspace{2pt}
+  \textbf{\mbox{31.~e6!}}\par\vspace{2pt}
+  The finishing touch to a beautiful attacking effort from White.\par\vspace{2pt}
+  }
+\end{minipage}\par
+\vspace{0.18cm}
+{\small
+\textbf{\mbox{31\dots~Rd5}}\par\vspace{2pt}
+\sideline{\mbox{31\dots~fxe6} \mbox{32.~Rxd4!} \mbox{Rxd4} \mbox{33.~Qg6+} \mbox{Kf8} \mbox{34.~Qf6+\,\evalww}}
+\textbf{\mbox{32.~exf7+}} \textbf{\mbox{Kxf7}} \textbf{\mbox{33.~Rxc7+}}\par\vspace{2pt}
+1-0\par\vspace{2pt}
+}
+\vspace{0.38cm plus 0.12cm minus 0.06cm}\par
+\addcontentsline{toc}{subsubsection}{Game 04: Georg Meier -- Thomas Koch (Karlsruhe 2020)}
+\needspace{5\baselineskip}
+\noindent\textbf{\normalsize Game 04: Georg Meier -- Thomas Koch} \quad {\small\textit{Karlsruhe 2020 \textbullet\ Round 04 \textbullet\ Level 4}}\par\vspace{2pt}
+{\small Opening progression to critical position: \mbox{1.~Nf3} \mbox{c5} \mbox{2.~c4} \mbox{Nf6} \mbox{3.~Nc3} \mbox{b6} \mbox{4.~g3} \mbox{Bb7} \mbox{5.~Bg2} \mbox{g6} \mbox{6.~O-O} \mbox{Bg7} \mbox{7.~d4} \mbox{cxd4} \mbox{8.~Qxd4} \mbox{d6} \mbox{9.~Rd1} \mbox{Nbd7} \mbox{10.~Be3} \mbox{O-O} \mbox{11.~Qh4} \mbox{Rc8} \mbox{12.~Rac1} \mbox{Re8?!} \mbox{13.~b3} \mbox{a6} \mbox{14.~Bh3} \mbox{Rb8} \mbox{15.~Nd5} \mbox{Nxd5} \mbox{16.~cxd5} \mbox{Nf6} \mbox{17.~Bh6!\,\ensuremath{+=}} A) \mbox{Bxd5?!} [Critical Checkpoint: White to move. TASK 1: Find the best continuation for White. Time to think: 10 minutes.] \sideline{\mbox{17\dots~b5!?} is probably the best for Black: \mbox{18.~e4} \mbox{Qa5} \mbox{19.~Nd4} \mbox{Qxa2} \mbox{20.~Bxg7} \mbox{Kxg7} \mbox{21.~Qf4} \mbox{Qa5} \mbox{22.~g4!} \mbox{h6} \mbox{23.~g5} \mbox{hxg5} \mbox{24.~Qxg5?!} \mbox{Rh8} \mbox{25.~Nf5+} \mbox{Kf8} \mbox{26.~Nxe7} \mbox{Ne8} \mbox{27.~Bc8!} \mbox{Bxc8} \mbox{28.~Nxc8} \mbox{Qb4!} \mbox{29.~Qe3} \mbox{Rh4}} \sideline{\mbox{17\dots~Nxd5?} \mbox{18.~Bxg7} \mbox{Kxg7} \mbox{19.~Rxd5} \mbox{Bxd5} \mbox{20.~Qd4+}}}\par\vspace{0.25cm}
+\needspace{8.2cm}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/d015.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{\normalsize Diagram 1-4}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  {\small
+  \textit{[Critical Checkpoint: White to move. TASK 1: Find the best continuation for White. Time to think: 10 minutes.]}\par\vspace{2pt}
+  \textbf{\mbox{18.~Ng5!}}\par\vspace{2pt}
+  B)\par\vspace{2pt}
+  }
+\end{minipage}\par
+\vspace{0.18cm}
+{\small
+\sideline{\mbox{18.~Rxd5!?} is very tempting, but with correct play, Black can reach a position where his defensive chances are not worse: \mbox{18\dots~Nxd5} and now: A) Some students fell for B) And others for (\mbox{19.~Ng5?} (\mbox{19\dots~Nf6?} \mbox{20.~Bxg7} \mbox{Kxg7} \mbox{21.~Be6}) \mbox{19\dots~Bf6!\,\evalbb}) (\mbox{19.~Bxg7} \mbox{Kxg7} (\mbox{20.~Ng5} \mbox{h6\,\evalbb}) \mbox{20.~Be6!} (\mbox{20\dots~fxe6} \mbox{21.~Ng5} -- Black cannot defend against both the threats -- \mbox{21\dots~Qd7} \mbox{22.~Qxh7+} \mbox{Kf6} \mbox{23.~Ne4+} \mbox{Ke5} \mbox{24.~f4+} \mbox{Kd4} \mbox{25.~Rc4+} \mbox{Ke3} \mbox{26.~Qh3\,\evalww}) (\mbox{20\dots~h6} \mbox{21.~Bxd5\,\evalslw}) \mbox{20\dots~Nf6} \mbox{21.~Ng5} \mbox{Rf8} \mbox{22.~Bxf7} \mbox{Qd7!} \mbox{23.~Rc7!} \mbox{Qg4} \mbox{24.~Rxe7} \mbox{Qxh4} \mbox{25.~gxh4} \mbox{Kh8} (\mbox{26.~e4} \mbox{h6} \mbox{27.~Ne6} \mbox{Rfc8} \mbox{28.~Bxg6} \mbox{Rg8} \mbox{29.~h5} \mbox{Rbe8} \mbox{30.~Rxe8} \mbox{Nxe8}) \mbox{26.~Be6} (\mbox{26\dots~Rbe8} \mbox{27.~Ra7\,\ensuremath{+=}}) \mbox{26\dots~d5!} \mbox{27.~a4!} (\mbox{27\dots~b5} \mbox{28.~a5} \mbox{Rbe8} \mbox{29.~Ra7\,\evalww}) \mbox{27\dots~Rfe8} \mbox{28.~Rf7} \mbox{h6} \mbox{29.~Rxf6} \mbox{hxg5} \mbox{30.~hxg5} \mbox{Kg7\,\ensuremath{+=}}) \mbox{19.~Be6??} \mbox{Bf6!}}
+\sideline{\mbox{18.~Bxg7} \mbox{Kxg7} \mbox{19.~Rxd5} \mbox{Nxd5} \mbox{20.~Be6} \mbox{Nf6} \mbox{21.~Ng5} \mbox{Rf8} \mbox{22.~Bxf7} \mbox{Qd7} transposes.}
+\textbf{\mbox{18\dots~Bb7?}}\par\vspace{2pt}
+This does not put up a good fight.\par\vspace{2pt}
+\sideline{\mbox{18\dots~Bh8} \mbox{19.~Rxd5} \mbox{Nxd5} \mbox{20.~Bg7\,\evalww}}
+\sideline{\mbox{18\dots~e6?} \mbox{19.~Bxg7!} \mbox{Kxg7} \mbox{20.~e4!} (\mbox{20\dots~h6} \mbox{21.~Nxf7}) \mbox{20\dots~Ba8} \mbox{21.~e5\,\evalww}}
+\par\vspace{2pt}\noindent\textit{Alternate Line:} \textbf{\mbox{18\dots~Bxh6!}} is the best practical defence:\par\vspace{2pt}
+\textbf{\mbox{19.~Qxh6}} \textbf{\mbox{e6}}\par\vspace{2pt}
+C1)\par\vspace{2pt}
+}
+\vspace{0.38cm plus 0.12cm minus 0.06cm}\par
+\needspace{8.2cm}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/d016.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{\normalsize Diagram 1-4a}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{\normalsize Game 04 --- Analysis Checkpoint}\\[0.05cm]
+  {\small
+  \textit{White to move. TASK 2: How best to continue the attack? Time to think: 10 minutes.}\par\vspace{2pt}
+  \textbf{\mbox{20.~Rd4!?}}\par\vspace{2pt}
+  \textbf{\mbox{20\dots~Bxe4!}}\par\vspace{2pt}
+  }
+\end{minipage}\par
+\vspace{0.18cm}
+{\small
+\par\vspace{2pt}\noindent\textit{Alternate Line:} \textbf{\mbox{20.~e4!}}\par\vspace{2pt}
+}
+\vspace{0.38cm plus 0.12cm minus 0.06cm}\par
+\needspace{8.2cm}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/d017.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{\normalsize Diagram 1-4b}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{\normalsize Game 04 --- Analysis Checkpoint}\\[0.05cm]
+  {\small
+  \textit{White to move. TASK 3: Time to think: 5 minutes.}\par\vspace{2pt}
+  \textbf{\mbox{21.~Rc4!}}\par\vspace{2pt}
+  (in this manner, White gains a crucial tempo to get the rook to the fourth rank)\par\vspace{2pt}
+  }
+\end{minipage}\par
+\vspace{0.18cm}
+{\small
+\textbf{\mbox{21\dots~Bf5!}}\par\vspace{2pt}
+\sideline{\mbox{21\dots~d5?} \mbox{22.~Rxe4!}}
+\textbf{\mbox{22.~g4!}}\par\vspace{2pt}
+\sideline{\mbox{22.~Rh4?} \mbox{Bxh3} \mbox{23.~Rxh3} (\mbox{23\dots~Qe7} \mbox{24.~Nxh7} \mbox{Ng4} \mbox{25.~Qf4!} \mbox{f5} \mbox{26.~Ng5} \mbox{e5} \mbox{27.~Qc4+\,\evalww}) \mbox{23\dots~e5} (\mbox{24.~Rh4} \mbox{Rc8}) \mbox{24.~Nxh7} \mbox{Ng4!} (\mbox{25.~Qh4} \mbox{Qxh4}) \mbox{25.~Qd2} \mbox{Kg7} \mbox{26.~Rh4\,\evalinf}}
+\textbf{\mbox{22\dots~b5!?}}\par\vspace{2pt}
+and now: C22)\par\vspace{2pt}
+\textbf{\mbox{23.~gxf5?}}\par\vspace{2pt}
+\sideline{\mbox{23.~Rcd4!?} \mbox{Bc2} \mbox{24.~R1d2} \mbox{Bb1} \mbox{25.~Rxd6} \mbox{Qc8} (\mbox{26.~Nxf7} \mbox{Ne4!?} \mbox{27.~Ng5} \mbox{Rb7} \mbox{28.~Nxe4} \mbox{Bxe4\,\evalinf}) \mbox{26.~Rd1} (\mbox{26\dots~Bc2?} \mbox{27.~Rd7} \mbox{Rb7} \mbox{28.~Nxe6!\,\evalww}) \mbox{26\dots~Be4} \mbox{27.~Rd7} \mbox{Qc2\,\evalinf} \mbox{28.~R1d2} \mbox{Qc1+} \mbox{29.~Bf1} \mbox{Rb7!\,\evaleq}}
+\par\vspace{2pt}\noindent\textit{Alternate Line:} \textbf{\mbox{23.~Rf4!}} Suddenly, not only should the black bishop worry about its safety, but the black queen becomes overloaded to defend the d6-pawn and the f6-knight:\par\vspace{2pt}
+\textbf{\mbox{23\dots~e5}}\par\vspace{2pt}
+C233)\par\vspace{2pt}
+\sideline{\mbox{23\dots~Bc2?} \mbox{24.~Rxd6} \mbox{Qxd6} \mbox{25.~Rxf6} \mbox{Qd1+} \mbox{26.~Kg2} \mbox{Qd5+} \mbox{27.~Rf3!\,\evalww}}
+}
+\vspace{0.38cm plus 0.12cm minus 0.06cm}\par
+\needspace{8.2cm}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/d018.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{\normalsize Diagram 1-4c}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{\normalsize Game 04 --- Analysis Checkpoint}\\[0.05cm]
+  {\small
+  \textit{White to move. TASK 4: Find and analyse the best continuation for White in detail. Time to think: 10 minutes.}\par\vspace{2pt}
+  \textbf{\mbox{24.~Rf3?}}\par\vspace{2pt}
+  \sideline{\mbox{24.~gxf5} \mbox{exf4} \mbox{25.~Bg2} \mbox{Qc8\,\evalbb}}
+  }
+\end{minipage}\par
+\vspace{0.18cm}
+{\small
+\sideline{\mbox{24.~Nxf7} \mbox{Kxf7} \mbox{25.~Rf3} \mbox{e4\,\evalbb}}
+\par\vspace{2pt}\noindent\textit{Alternate Line:} \textbf{\mbox{24.~Rxf5!}} The next wave of attack begins:\par\vspace{2pt}
+\textbf{\mbox{24\dots~gxf5}} \textbf{\mbox{25.~gxf5}} \textbf{\mbox{Qe7}}\par\vspace{2pt}
+if\par\vspace{2pt}
+\sideline{\mbox{25\dots~Rb7} (\mbox{26.~Kh1?} \mbox{Kh8\,\evalinf}) \mbox{26.~Rd3!} is the correct way to bring the rook to the g-file. The other way does not work, as can be seen in the analysis that follows: \mbox{26\dots~Kh8} \mbox{27.~Bg2!} (gaining a critical tempo to clear the third rank for the white rook due to the undefended position of the black rook) \mbox{27\dots~Rc7} \mbox{28.~Rh3} \mbox{Rc1+} \mbox{29.~Bf1} \mbox{Rg8} \mbox{30.~Qxh7+!} \mbox{Nxh7} \mbox{31.~Rxh7\#}}
+}
+\vspace{0.38cm plus 0.12cm minus 0.06cm}\par
+\needspace{8.2cm}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/d019.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{\normalsize Diagram 1-4d}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{\normalsize Game 04 --- Analysis Checkpoint}\\[0.05cm]
+  {\small
+  \textit{White to move. TASK 5: Time to think: 5 minutes.}\par\vspace{2pt}
+  \textbf{\mbox{26.~Kh1!}}\par\vspace{2pt}
+  (his majesty vacates the g-file for the rook; now\par\vspace{2pt}
+  }
+\end{minipage}\par
+\vspace{0.18cm}
+{\small
+\sideline{\mbox{26.~Rd3?} \mbox{Kh8} \mbox{27.~Bg2} does not come with gain of tempo, and so bringing the white rook to the g-file via the third rank does not work here anymore: \mbox{27\dots~Rg8\,\evalbb}}
+\textbf{\mbox{26\dots~Kh8}} \textbf{\mbox{27.~Rxd6!}}\par\vspace{2pt}
+(White changes plans and exploits the lack of support for the f7-pawn -- this is the drawback of tucking the king onto h8)\par\vspace{2pt}
+\textbf{\mbox{27\dots~Rg8!}} \textbf{\mbox{28.~Rxf6}}\par\vspace{2pt}
+White looks completely winning, but there is still some juice in the position:\par\vspace{2pt}
+\textbf{\mbox{28\dots~Rxg5!?}} \textbf{\mbox{29.~Qxg5}} \textbf{\mbox{Rd8!}}\par\vspace{2pt}
+C2344)\par\vspace{2pt}
+\sideline{\mbox{29\dots~Rg8} \mbox{30.~Qh6\,\evalww}}
+\sideline{\mbox{29\dots~Rc8?} \mbox{30.~Qh6\,\evalww}}
+\textbf{\mbox{30.~Rg6?}}\par\vspace{2pt}
+\sideline{\mbox{30.~Bg4?} \mbox{Rd6}}
+\sideline{\mbox{30.~Qh4?} (\mbox{30\dots~Qb7+!?} \mbox{31.~Kg1} (\mbox{31\dots~Rg8+?} \mbox{32.~Bg4\,\evalww}) \mbox{31\dots~Qf3!\,\evaleq}) \mbox{30\dots~Rd1+} (\mbox{31.~Kg2?} \mbox{Qb7+} \mbox{32.~f3} \mbox{Qc7!} \mbox{33.~Qf2} \mbox{Qd8!\,\evalbb}) \mbox{31.~Bf1} \mbox{Rxf1+} \mbox{32.~Kg2} \mbox{Re1\,\evalinf}}
+\sideline{\mbox{30.~Qh6!?} \mbox{Qd7!} \mbox{31.~Qc1} \mbox{Qd5+} (\mbox{32.~Kg1?} \mbox{Rg8+\,\evalbb}) \mbox{32.~Bg2} \mbox{Qd1+} \mbox{33.~Qxd1} \mbox{Rxd1+} \mbox{34.~Bf1} \mbox{Rxf1+} \mbox{35.~Kg2} \mbox{Ra1} \mbox{36.~Rxa6} \mbox{Kg7\,\evalslw} White can try to bring the king up and go for a win, but there is something better;}
+\par\vspace{2pt}\noindent\textit{Alternate Line:} \textbf{\mbox{30.~Bf1!}}\par\vspace{2pt}
+\textbf{\mbox{30\dots~Rd1}}\par\vspace{2pt}
+\sideline{\mbox{30\dots~Rd6?} \mbox{31.~Rg6!} \mbox{Qb7+} \mbox{32.~Qg2!\,\evalww}}
+}
+\vspace{0.38cm plus 0.12cm minus 0.06cm}\par
+\needspace{8.2cm}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/d020.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{\normalsize Diagram 1-4e}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{\normalsize Game 04 --- Analysis Checkpoint}\\[0.05cm]
+  {\small
+  \textit{TASK 6: Find the best continuation for White. Time to think: 3 to 5 minutes.}\par\vspace{2pt}
+  \textbf{\mbox{31.~h4!}}\par\vspace{2pt}
+  Finally the rook on f6 is free to move around.\par\vspace{2pt}
+  }
+\end{minipage}\par
+\vspace{0.18cm}
+{\small
+\sideline{\mbox{31.~Kg1?} \mbox{Rd6!\,\evalbb} \mbox{32.~Rg6} \mbox{Rxg6}}
+\sideline{\mbox{31.~Qh6?} \mbox{Qb4!\,\evaleq} \mbox{32.~Qh3} \mbox{Qf4!}}
+\textbf{\mbox{31\dots~Rxf1+}} \textbf{\mbox{32.~Kg2}} \textbf{\mbox{Ra1}} \textbf{\mbox{33.~Rc6}} \textbf{\mbox{Qxg5+}} \textbf{\mbox{34.~hxg5}} \textbf{\mbox{Rxa2}} \textbf{\mbox{35.~f6}} \textbf{\mbox{h6}} \textbf{\mbox{36.~g6!\,\evalww}}\par\vspace{2pt}
+\textbf{\mbox{30\dots~Qb7+}} \textbf{\mbox{31.~Kg1}} \textbf{\mbox{Rd1+}} \textbf{\mbox{32.~Bf1}} \textbf{\mbox{fxg6\,\evalbb}}\par\vspace{2pt}
+\textbf{\mbox{24\dots~Bc2}} \textbf{\mbox{25.~Rd2}} \textbf{\mbox{e4!}} \textbf{\mbox{26.~Rxf6}} \textbf{\mbox{Qxf6}} \textbf{\mbox{27.~Rxc2}} \textbf{\mbox{Re5}} \textbf{\mbox{28.~Qxh7+}} \textbf{\mbox{Kf8}} \textbf{\mbox{29.~Qh6+}}\par\vspace{2pt}
+\sideline{\mbox{29.~Nxf7?} \mbox{Re7!} \mbox{30.~Ng5} \mbox{Qa1+!\,\evalbb}}
+\textbf{\mbox{29\dots~Kg8\,\evaleq}}\par\vspace{2pt}
+\textbf{\mbox{23\dots~bxc4}} \textbf{\mbox{24.~fxe6}} \textbf{\mbox{fxe6}} \textbf{\mbox{25.~Bxe6+}} \textbf{\mbox{Rxe6}} \textbf{\mbox{26.~Nxe6}} \textbf{\mbox{Qe7}} \textbf{\mbox{27.~Rxd6}} \textbf{\mbox{c3!}} \textbf{\mbox{28.~Rc6}} \textbf{\mbox{Nd5!\,\evalbb}}\par\vspace{2pt}
+\textbf{\mbox{20\dots~Rc8!}}\par\vspace{2pt}
+(before putting up a second-rank defence, Black manages to get control of the c- file)\par\vspace{2pt}
+\textbf{\mbox{21.~Rcd1}}\par\vspace{2pt}
+\sideline{\mbox{21.~Rxc8?!} \mbox{Qxc8} \mbox{22.~Nxh7} \mbox{Nxh7} \mbox{23.~Rxd5} \mbox{Rd8\,\evalinf}}
+\textbf{\mbox{21\dots~Qe7}}\par\vspace{2pt}
+C12)\par\vspace{2pt}
+\textbf{\mbox{22.~Rf4?!}}\par\vspace{2pt}
+as moving the rook to the kingside lets the black queen defend dynamically via f8\par\vspace{2pt}
+\sideline{\mbox{22.~e4?} \mbox{Bb7} \mbox{23.~e5} \mbox{dxe5} \mbox{24.~Rd7} \mbox{Rcd8\,\evalbb}}
+\sideline{\mbox{22.~Rh4} Unclear. \mbox{22\dots~Qf8\,\evalinf} Holds the position dynamically. \mbox{23.~Nxh7} (\mbox{23\dots~Qg7?} \mbox{24.~Nxf6+} \mbox{Qxf6} \mbox{25.~Rxd5} \mbox{exd5} \mbox{26.~Bxc8} \mbox{Rxc8} \mbox{27.~Qh7+} \mbox{Kf8} \mbox{28.~Qh8+\,\evalww}) \mbox{23\dots~Qxh6} \mbox{24.~Nxf6+} \mbox{Kg7} \mbox{25.~Nxe8+} \mbox{Rxe8} \mbox{26.~Rxh6} \mbox{Kxh6} (\mbox{27.~e4} \mbox{Bxe4} \mbox{28.~Rxd6} \mbox{Rc8\,\evalinf}) \mbox{27.~Bg2} \mbox{Bxg2} \mbox{28.~Kxg2} \mbox{d5} \mbox{29.~Rc1\,\ensuremath{+=}} is probably the best White can get after shifting the rook to d4.}
+\textbf{\mbox{22\dots~Rc5!}}\par\vspace{2pt}
+\sideline{\mbox{22\dots~Rc2?!} \mbox{23.~e4} \mbox{Bc6} \mbox{24.~Bf1!} \mbox{e5} \mbox{25.~Rf3\,\evalslw}}
+\textbf{\mbox{23.~e4}}\par\vspace{2pt}
+\sideline{\mbox{23.~Rh4!?} \mbox{Qf8} \mbox{24.~Nxh7} \mbox{Qg7!} \mbox{25.~Nxf6+} \mbox{Qxf6} \mbox{26.~Bg2\,\ensuremath{+=}}}
+\textbf{\mbox{23\dots~Bc6}} \textbf{\mbox{24.~Rh4}}\par\vspace{2pt}
+(the merits of having a rook on h4 are obvious, but the downside is that the white queen can't really go back)\par\vspace{2pt}
+\textbf{\mbox{24\dots~Qf8\,\evalinf}}\par\vspace{2pt}
+\textbf{\mbox{19.~Bxg7}} \textbf{\mbox{Kxg7}} \textbf{\mbox{20.~Be6!}} \textbf{\mbox{Rf8}} \textbf{\mbox{21.~Bxf7}} \textbf{\mbox{Bc8}}\par\vspace{2pt}
+\sideline{\mbox{21\dots~Qd7} \mbox{22.~Be6}}
+\textbf{\mbox{22.~Ne6+}} \textbf{\mbox{Bxe6}} \textbf{\mbox{23.~Bxe6}}\par\vspace{2pt}
+}
+\vspace{0.38cm plus 0.12cm minus 0.06cm}\par
+\needspace{8\baselineskip}
+\subsection*{3. Tactics}
+\addcontentsline{toc}{subsection}{3. Tactics}
+Tactics consist of concrete short-term calculations involving a sacrifice to attain a higher objective, such as launching an attack on the enemy king or activating key pieces decisively.
+
+\addcontentsline{toc}{subsubsection}{Game 05: Anatoly Karpov -- Rafael Vaganian (Skopje 1976)}
+\needspace{8.2cm}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/d021.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{\normalsize Diagram 1-5}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{\normalsize Game 05: Anatoly Karpov -- Rafael Vaganian}\\[0.02cm]
+  {\small\textit{Skopje 1976 \textbullet\ Round 05 \textbullet\ Level 1}}\\[0.08cm]
+  {\small
+  \textit{White to move. TASK 1: Find a forced win for White. Time to think: 2 minutes.}\par\vspace{2pt}
+  \textbf{\mbox{20.~Rxd5!}}\par\vspace{2pt}
+  The text move wins a pawn as\par\vspace{2pt}
+  }
+\end{minipage}\par
+\vspace{0.18cm}
+{\small
+\sideline{\mbox{20.~Rxa4!} \mbox{Bxf3} \mbox{21.~gxf3} also wins for White.}
+\textbf{\mbox{20\dots~Rxd5}}\par\vspace{2pt}
+allows:\par\vspace{2pt}
+\sideline{\mbox{20\dots~Bxf3} \mbox{21.~Rxd8+} (\mbox{21\dots~Qxd8} \mbox{22.~Qxf3\,\evalww}) \mbox{21\dots~Rxd8} \mbox{22.~Qe8+\,\evalww} or}
+\textbf{\mbox{21.~Qe8+}}\par\vspace{2pt}
+And White wins.\par\vspace{2pt}
+}
+\vspace{0.38cm plus 0.12cm minus 0.06cm}\par
+\addcontentsline{toc}{subsubsection}{Game 06: White -- Ponnuswamy Konguvel (Biel 2000)}
+\needspace{8.2cm}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/d022.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{\normalsize Diagram 1-6}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{\normalsize Game 06: White -- Ponnuswamy Konguvel}\\[0.02cm]
+  {\small\textit{Biel 2000 \textbullet\ Round 06 \textbullet\ Level 2}}\\[0.08cm]
+  {\small
+  \textit{White to move. TASK 1: Find a strong continuation for White. Time to think: 3 to 5 minutes.}\par\vspace{2pt}
+  \textbf{\mbox{25.~Nf5!}} \textbf{\mbox{gxf5}} \textbf{\mbox{26.~Bh6!}}\par\vspace{2pt}
+  White is threatening to take on g7 and invade with the queen via h6 alongside opening the g-file on f5. Black's king is suddenly undefendable. The rest of the game simply validates this.\par\vspace{2pt}
+  }
+\end{minipage}\par
+\vspace{0.18cm}
+{\small
+\sideline{\mbox{26.~gxf5!} opening the g-file first, is another good way leading to similar ideas: \mbox{26\dots~Nxe4} \mbox{27.~fxe4} \mbox{Qb7} \mbox{28.~Rh4!} \mbox{Rxe4} \mbox{29.~Qg2} \mbox{Rb4} \mbox{30.~Qxb7} \mbox{Rxb7} \mbox{31.~Rg1\,\evalww}}
+\textbf{\mbox{26\dots~Nxe4!}}\par\vspace{2pt}
+\sideline{\mbox{26\dots~Ne8} \mbox{27.~Bxg7} \mbox{Nxg7} \mbox{28.~Qh6} \mbox{f6} \mbox{29.~gxf5\,\evalww}}
+\sideline{\mbox{26\dots~Qf8} \mbox{27.~Bxg7} \mbox{Qxg7} \mbox{28.~gxf5\,\evalww}}
+\textbf{\mbox{27.~fxe4}} \textbf{\mbox{f4}}\par\vspace{2pt}
+\sideline{\mbox{27\dots~Qe6} (\mbox{28.~gxf5??} \mbox{Qxe4+} \mbox{29.~Ka2} \mbox{a4}) \mbox{28.~Bxg7} \mbox{Kxg7} \mbox{29.~gxf5} \mbox{Qxe4+} \mbox{30.~Ka2} White's king is safer than Black's, and with minor pieces alone on the board, this is decisive!}
+\textbf{\mbox{28.~Bxg7}} \textbf{\mbox{Qe6}}\par\vspace{2pt}
+\sideline{\mbox{28\dots~Kxg7} \mbox{29.~Qh2} \mbox{Qh8} \mbox{30.~Qxf4}}
+\textbf{\mbox{29.~Bc3}} \textbf{\mbox{Qxe4+}} \textbf{\mbox{30.~Qd3}}\par\vspace{2pt}
+1-0\par\vspace{2pt}
+}
+\vspace{0.38cm plus 0.12cm minus 0.06cm}\par
+\addcontentsline{toc}{subsubsection}{Game 07: White -- Antoni Kozak (Mumbai jr 2019)}
+\needspace{8.2cm}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/d023.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{\normalsize Diagram 1-7}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{\normalsize Game 07: White -- Antoni Kozak}\\[0.02cm]
+  {\small\textit{Mumbai jr 2019 \textbullet\ Round 07 \textbullet\ Level 3}}\\[0.08cm]
+  {\small
+  \textit{White to move. TASK 1: Please try not to get carried away after finding White's first move. The analysis that follows is very important as well. The more one can expect from ourselves, the more the chances one can meet them! Time to think: 8 to 10 minutes.}\par\vspace{2pt}
+  \textbf{\mbox{17.~Rf6!}} \textbf{\mbox{Nf5}}\par\vspace{2pt}
+  \sideline{\mbox{17\dots~Bf5} \mbox{18.~Rxd6} (\mbox{18\dots~Qc7} \mbox{19.~Rxh6!} threatening to push the passed d-pawn to d6) \mbox{18\dots~Qb8} \mbox{19.~Qf4\,\evalslw}}
+  }
+\end{minipage}\par
+\vspace{0.18cm}
+{\small
+\textbf{\mbox{18.~g4!?}}\par\vspace{2pt}
+\sideline{\mbox{18.~Rf1!} is the most principled move, but White should have seen the next critical move as well: \mbox{18\dots~gxf6} \mbox{19.~Bh3!} (the most important move, but correct evaluation is also necessary. Ideally this should have been found while thinking about this position initially) (\mbox{19\dots~Nd4} \mbox{20.~Qxh6\,\evalww}) (\mbox{19\dots~Re8} \mbox{20.~Bxf5} \mbox{Bxf5} \mbox{21.~Rxf5\,\evalww}) \mbox{19\dots~Nxg3} \mbox{20.~hxg3} \mbox{Bxh3} \mbox{21.~Rxf6\,\evalww}}
+\textbf{\mbox{18\dots~gxf6}} \textbf{\mbox{19.~gxf5}} \textbf{\mbox{Kg7}} \textbf{\mbox{20.~Ng3}}\par\vspace{2pt}
+\sideline{\mbox{20.~Bh3} or}
+\sideline{\mbox{20.~Qf4} would have kept the pressure and the advantage alive as well.}
+\textbf{\mbox{20\dots~Kh7}} \textbf{\mbox{21.~Kh1?!}}\par\vspace{2pt}
+\sideline{\mbox{21.~Nh5!} (\mbox{21\dots~Rg8} \mbox{22.~h4!} with complete domination. This move is essential as Black was threatening to swing the rook actively to g5 next) \mbox{21\dots~Bxf5} \mbox{22.~Rf1} \mbox{Bg6} \mbox{23.~Nxf6+} \mbox{Kg7} \mbox{24.~Qc3!\,\evalww}}
+\textbf{\mbox{21\dots~Rg8}}\par\vspace{2pt}
+The worst is beyond Black, but Pragg eventually won the game after mutual mistakes.\par\vspace{2pt}
+}
+\vspace{0.38cm plus 0.12cm minus 0.06cm}\par
+\needspace{8\baselineskip}
+\subsection*{4. Forcing Moves}
+\addcontentsline{toc}{subsection}{4. Forcing Moves}
+Forcing moves encompass checks, captures, concrete threats, and pawn breaks. Checking forcing continuations systematically anchors accurate calculation.
+
+\addcontentsline{toc}{subsubsection}{Game 08: Sergei Movsesian -- Vasily Ivanchuk (Nanjing 2008)}
+\needspace{8.2cm}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/d024.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{\normalsize Diagram 1-8}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{\normalsize Game 08: Sergei Movsesian -- Vasily Ivanchuk}\\[0.02cm]
+  {\small\textit{Nanjing 2008 \textbullet\ Round 08 \textbullet\ Level 1}}\\[0.08cm]
+  {\small
+  \textit{White to move. TASK 1: Find a forced draw for White. Time to think: 3 minutes.}\par\vspace{2pt}
+  \textbf{\mbox{32.~Rxd7+!}}\par\vspace{2pt}
+  Black's rook and two minor pieces outweigh the queen. This means White has to act quickly before Black manages to co-ordinate his pieces better and turn the game over to White in the long run.\par\vspace{2pt}
+  }
+\end{minipage}\par
+\vspace{0.18cm}
+{\small
+\textbf{\mbox{32\dots~Rxd7}} \textbf{\mbox{33.~Qf6+}} \textbf{\mbox{Ke8}} \textbf{\mbox{34.~Qh8+}} \textbf{\mbox{Ke7}} \textbf{\mbox{35.~Qf6+}}\par\vspace{2pt}
+1/2-1/2 This ends the game immediately. In a slightly worse positions, it's important not to prolong the game unnecessarily with drifting moves. A player should be very concrete and end the game quickly wherever possible. Many half points are lost due to drifting by playing aimless moves.\par\vspace{2pt}
+}
+\vspace{0.38cm plus 0.12cm minus 0.06cm}\par
+\addcontentsline{toc}{subsubsection}{Game 09: Marcin Dziuba -- Alexander Ipatov (Moscow 2009)}
+\needspace{8.2cm}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/d025.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{\normalsize Diagram 1-9}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{\normalsize Game 09: Marcin Dziuba -- Alexander Ipatov}\\[0.02cm]
+  {\small\textit{Moscow 2009 \textbullet\ Round 09 \textbullet\ Level 1}}\\[0.08cm]
+  {\small
+  \textit{White to move. TASK 1: White to play and win. Time to think: 5 minutes.}\par\vspace{2pt}
+  \textbf{\mbox{30.~Qg3!}}\par\vspace{2pt}
+  White does not attach too much importance to keeping material parity and instead goes for an all-out attack.\par\vspace{2pt}
+  }
+\end{minipage}\par
+\vspace{0.18cm}
+{\small
+\textbf{\mbox{30\dots~Rxg8}} \textbf{\mbox{31.~Qg5+}} \textbf{\mbox{Kh7}} \textbf{\mbox{32.~Qe7+}} \textbf{\mbox{Kh6}}\par\vspace{2pt}
+}
+\vspace{0.38cm plus 0.12cm minus 0.06cm}\par
+\needspace{8.2cm}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/d026.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{\normalsize Diagram 1-9a}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{\normalsize Game 09 --- Analysis Checkpoint}\\[0.05cm]
+  {\small
+  \textbf{\mbox{33.~Bf6!}}\par\vspace{2pt}
+  Including new units into the scene of action.\par\vspace{2pt}
+  }
+\end{minipage}\par
+\vspace{0.18cm}
+{\small
+\textbf{\mbox{33\dots~g5}} \textbf{\mbox{34.~Bxg5+}} \textbf{\mbox{Rxg5}} \textbf{\mbox{35.~fxg5+}} \textbf{\mbox{Kg6}} \textbf{\mbox{36.~Qf6+}} \textbf{\mbox{Kh7}} \textbf{\mbox{37.~Qf7+}} \textbf{\mbox{Kh8}} \textbf{\mbox{38.~g6}} \textbf{\mbox{Qc5+}} \textbf{\mbox{39.~Kh1}}\par\vspace{2pt}
+1-0\par\vspace{2pt}
+}
+\vspace{0.38cm plus 0.12cm minus 0.06cm}\par
+\addcontentsline{toc}{subsubsection}{Game 10: Slavisa Brenjo -- Igor Miladinovic (Vrsac ch-SRB 2007)}
+\needspace{8.2cm}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/d027.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{\normalsize Diagram 1-10}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{\normalsize Game 10: Slavisa Brenjo -- Igor Miladinovic}\\[0.02cm]
+  {\small\textit{Vrsac ch-SRB 2007 \textbullet\ Round 10 \textbullet\ Level 1}}\\[0.08cm]
+  {\small
+  \textit{White to move. TASK 1: Find the win for White. Time to think: 3 to 5 minutes.}\par\vspace{2pt}
+  \textbf{\mbox{27.~Bxf7}} \textbf{\mbox{Kxf7}} \textbf{\mbox{28.~Qh5+}} \textbf{\mbox{Kf8}} \textbf{\mbox{29.~Qxe8+}} \textbf{\mbox{Kxe8}} \textbf{\mbox{30.~Bd4+}}\par\vspace{2pt}
+  And Black wins. This position arose in the analysis of the above-mentioned game. Another minor point is that all moves were forcing moves!\par\vspace{2pt}
+  }
+\end{minipage}\par
+\vspace{0.38cm plus 0.12cm minus 0.06cm}\par
+\addcontentsline{toc}{subsubsection}{Game 11: White -- Rahul Shetty (Kasaragod 1996)}
+\needspace{8.2cm}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/d028.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{\normalsize Diagram 1-11}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{\normalsize Game 11: White -- Rahul Shetty}\\[0.02cm]
+  {\small\textit{Kasaragod 1996 \textbullet\ Round 11 \textbullet\ Level 2}}\\[0.08cm]
+  {\small
+  \textit{White to move. TASK 1: Find the forced winning continuation for White. Time to think: 5 to 8 minutes.}\par\vspace{2pt}
+  \textbf{\mbox{25.~Bxe5}} \textbf{\mbox{dxe5}} \textbf{\mbox{26.~Ne6!}} \textbf{\mbox{Qa7+!}}\par\vspace{2pt}
+  \sideline{\mbox{26\dots~Qb6+} \mbox{27.~Kh1\,\evalww}}
+  }
+\end{minipage}\par
+\vspace{0.18cm}
+{\small
+\textbf{\mbox{27.~Qf2!}}\par\vspace{2pt}
+It's very important to find this move as well.\par\vspace{2pt}
+\sideline{\mbox{27.~Kh1?} \mbox{Rg8!} (this defensive resource for the opponent should be found while analysing the initial position) \mbox{28.~Rh6!} \mbox{fxe6} \mbox{29.~Rxh7+} \mbox{Kxh7} \mbox{30.~Qh3+} \mbox{Kg6} \mbox{31.~Qxe6+\,\evaleq}}
+\sideline{\mbox{27.~Rf2??} \mbox{fxe6\,\evalbb}}
+\sideline{\mbox{27.~Kf1?} \mbox{Rg8} \mbox{28.~Rh6} \mbox{fxe6} \mbox{29.~Rxh7+\,\evaleq}}
+\textbf{\mbox{27\dots~Qe7}}\par\vspace{2pt}
+This defensive resource for the opponent should be found while analysing the initial position.\par\vspace{2pt}
+\sideline{\mbox{27\dots~Qxf2+} \mbox{28.~Rxf2} \mbox{Re8} \mbox{29.~Rxf7} \mbox{Kg8} \mbox{30.~Ng5} \mbox{h6} \mbox{31.~Rc7\,\evalww}}
+\sideline{\mbox{27\dots~Rg8!} Only by finding all the important moves for both sides and getting the whole solution correctly can one make real progress in the player's analytical skills. Missing these critical moves is a sign that either the player's effort is lacking or the player's concentration is not good enough. Try harder in the next position when such misses happen.}
+}
+\vspace{0.38cm plus 0.12cm minus 0.06cm}\par
+\needspace{8.2cm}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/d029.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{\normalsize Diagram 1-11a}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{\normalsize Game 11 --- Analysis Checkpoint}\\[0.05cm]
+  {\small
+  \textbf{\mbox{28.~Nxg7!}}\par\vspace{2pt}
+  This resource should also be found while analysing the initial position.\par\vspace{2pt}
+  }
+\end{minipage}\par
+\vspace{0.18cm}
+{\small
+\textbf{\mbox{28\dots~Bxe4}}\par\vspace{2pt}
+\sideline{\mbox{28\dots~Kxg7} \mbox{29.~Rxc6\,\evalww}}
+\textbf{\mbox{29.~dxe4}}\par\vspace{2pt}
+\sideline{\mbox{29.~Ne6?} \mbox{Rc8} \mbox{30.~h4!\,\evalinf}}
+\textbf{\mbox{29\dots~Kxg7}} \textbf{\mbox{30.~Rxa6}}\par\vspace{2pt}
+Ideally a player should come until this point while analysing the initial position, as most if not all the moves were forcing moves.\par\vspace{2pt}
+\textbf{\mbox{30\dots~Rd8}} \textbf{\mbox{31.~h3}} \textbf{\mbox{Rd6}} \textbf{\mbox{32.~Ra5}} \textbf{\mbox{Rf6}} \textbf{\mbox{33.~Qe2}} \textbf{\mbox{Qc5+}} \textbf{\mbox{34.~Kh2}} \textbf{\mbox{Qc1}} \textbf{\mbox{35.~Rxb5}} \textbf{\mbox{Rf1}} \textbf{\mbox{36.~Qg4+}} \textbf{\mbox{Kf8}} \textbf{\mbox{37.~Rb8+}} \textbf{\mbox{Ke7}} \textbf{\mbox{38.~Qh4+}} \textbf{\mbox{Ke6}} \textbf{\mbox{39.~Re8+}}\par\vspace{2pt}
+Takeaway: From the initial position, calculation should uncover every critical turning point for both sides---the queen retreat to f2, the defensive queen centralization to e7, the rook defense along the g-file, and the knight sacrifice on g7. Finding the entire critical sequence marks genuine progress in analytical accuracy.\par\vspace{2pt}
+}
+\vspace{0.38cm plus 0.12cm minus 0.06cm}\par
+\needspace{12\baselineskip}
+\section*{Part 2: Defensive Dynamism, Initiative \& Key Transitions}
+\addcontentsline{toc}{section}{Part 2: Defensive Dynamism, Initiative \& Key Transitions}
+\subsection*{5. Active Defence}
+\addcontentsline{toc}{subsection}{5. Active Defence}
+When a piece or target comes under attack, automatic passive retreating often surrenders the initiative and loses valuable tempi. Seeking active counterplay---through tactical counter-strikes or principled material sacrifices for long-term compensation---provides far stronger resistance.
+
+\addcontentsline{toc}{subsubsection}{Game 12: David Recuero Guerra -- Vugar Gashimov (Lugo 2009)}
+\needspace{8.2cm}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/d030.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{\normalsize Diagram 1-12}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{\normalsize Game 12: David Recuero Guerra -- Vugar Gashimov}\\[0.02cm]
+  {\small\textit{Lugo 2009 \textbullet\ Round 12 \textbullet\ Level 1}}\\[0.08cm]
+  {\small
+  \textit{Black to move. TASK 1: Find a strong continuation for Black. Time to think: 3 to 5 minutes.}\par\vspace{2pt}
+  \textbf{\mbox{26\dots~Qf4!}}\par\vspace{2pt}
+  Through such examples, a player should learn the importance of not playing automatic defensive moves whenever something is under attack. Counter-attack frequently proves to be the most effective form of defence.\par\vspace{2pt}
+  }
+\end{minipage}\par
+\vspace{0.18cm}
+{\small
+\textbf{\mbox{27.~bxc5?!}}\par\vspace{2pt}
+\sideline{\mbox{27.~g3!} \mbox{Qxe4} \mbox{28.~Qxe4} \mbox{Nxe4} Black will confidently play for a win with the extra pawn.}
+\textbf{\mbox{27\dots~Rd2!}} \textbf{\mbox{28.~Qxd2}} \textbf{\mbox{Qxd2}}\par\vspace{2pt}
+0-1\par\vspace{2pt}
+}
+\vspace{0.38cm plus 0.12cm minus 0.06cm}\par
+\addcontentsline{toc}{subsubsection}{Game 13: Ian Nepomniachtchi -- Wang Hao (Yekaterinburg 2020)}
+\needspace{8.2cm}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/d031.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{\normalsize Diagram 1-13}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{\normalsize Game 13: Ian Nepomniachtchi -- Wang Hao}\\[0.02cm]
+  {\small\textit{Yekaterinburg 2020 \textbullet\ Round 13 \textbullet\ Level 2}}\\[0.08cm]
+  {\small
+  \textit{Black to move. TASK 1: How can Black defend in this apparently worse position? Time to think: 3 to 5 minutes.}\par\vspace{2pt}
+  \textbf{\mbox{32\dots~Qd7?}}\par\vspace{2pt}
+  Black thought his position was already undefendable. What is interesting here is that Black can save the game in two different ways. This shows the impact the player's frame of mind has in how one look at things and how it affects the player's decision-making ability.\par\vspace{2pt}
+  }
+\end{minipage}\par
+\vspace{0.18cm}
+{\small
+\sideline{\mbox{32\dots~Nxd4!} \mbox{33.~Qxb7+} \mbox{Qe7} \mbox{34.~Qxa6} (\mbox{34\dots~Qxc5} is also good enough to keep the balance) \mbox{34\dots~Qe4!} \mbox{35.~Qb7+} \mbox{Ke8} \mbox{36.~Qxh7} (\mbox{36\dots~Ne2+} \mbox{37.~Kf1} \mbox{Ng3+}) \mbox{36\dots~Nf3+} \mbox{37.~Kf1} \mbox{Nd4\,\evaleq}}
+\sideline{\mbox{32\dots~Qe7!} \mbox{33.~Qh8} \mbox{Ke6\,\evaleq}}
+\textbf{\mbox{33.~Qh8}} \textbf{\mbox{Ke6}}\par\vspace{2pt}
+}
+\vspace{0.38cm plus 0.12cm minus 0.06cm}\par
+\needspace{8.2cm}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/d032.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{\normalsize Diagram 1-13a}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{\normalsize Game 13 --- Analysis Checkpoint}\\[0.05cm]
+  {\small
+  \textit{White to move}\par\vspace{2pt}
+  \textbf{\mbox{34.~f4!}}\par\vspace{2pt}
+  A fantastic move, and White won quickly:\par\vspace{2pt}
+  }
+\end{minipage}\par
+\vspace{0.18cm}
+{\small
+\textbf{\mbox{34\dots~Nxd4}} \textbf{\mbox{35.~Qg8+}} \textbf{\mbox{Qf7}} \textbf{\mbox{36.~Qc8+}} \textbf{\mbox{Qd7}} \textbf{\mbox{37.~Qg8+}} \textbf{\mbox{Qf7}} \textbf{\mbox{38.~Qd8}} \textbf{\mbox{Qd7}} \textbf{\mbox{39.~f5+}} \textbf{\mbox{gxf5}} \textbf{\mbox{40.~gxf5+}} \textbf{\mbox{Nxf5}} \textbf{\mbox{41.~Qxd7+}} \textbf{\mbox{Kxd7}} \textbf{\mbox{42.~Nxf5}} \textbf{\mbox{Ke6}} \textbf{\mbox{43.~Ne3}}\par\vspace{2pt}
+1-0\par\vspace{2pt}
+}
+\vspace{0.38cm plus 0.12cm minus 0.06cm}\par
+\addcontentsline{toc}{subsubsection}{Game 14: Manuel Petrosyan -- SP Sethuraman (Moscow 2020)}
+\needspace{8.2cm}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/d033.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{\normalsize Diagram 1-14}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{\normalsize Game 14: Manuel Petrosyan -- SP Sethuraman}\\[0.02cm]
+  {\small\textit{Moscow 2020 \textbullet\ Round 14 \textbullet\ Level 4}}\\[0.08cm]
+  {\small
+  \textit{Black to move. TASK 1: How can Black defend this position? Time to think: 10 to 15 minutes.}\par\vspace{2pt}
+  \textbf{\mbox{36\dots~Kf6??}}\par\vspace{2pt}
+  \textbf{\mbox{37.~Rxc6}} \textbf{\mbox{Rxc5}} \textbf{\mbox{38.~Ra6}} \textbf{\mbox{Bb8}} \textbf{\mbox{39.~Ne8+}} \textbf{\mbox{Ke6}} \textbf{\mbox{40.~Re1+}} \textbf{\mbox{Re5}} \textbf{\mbox{41.~Nc7+\,\evalww}}\par\vspace{2pt}
+  }
+\end{minipage}\par
+\vspace{0.18cm}
+{\small
+\sideline{\mbox{36\dots~Bxb6!} \mbox{37.~cxb6} B) Not C) According to the engines, (\mbox{37\dots~Re2??} \mbox{38.~Rb1!} \mbox{Rb8} \mbox{39.~d7} \mbox{Rd2} \mbox{40.~Na6!} \mbox{Rb7} \mbox{41.~Nc5} \mbox{Rb8} \mbox{42.~b7\,\evalww} a beautiful knight!;) (\mbox{37\dots~Rd5??} \mbox{38.~Nxd5} \mbox{Rxd6} \mbox{39.~Ne3\,\evalww} or) (\mbox{37\dots~Re4?} \mbox{38.~Rb1} \mbox{c5} (planning to activate the rook on b4) \mbox{39.~Na6!\,\evalww}) (\mbox{37\dots~Ra5!} also does the job for Black. But the moves are not very obvious and hard to find. However, a quieter rook retreat to a5 leads to sharp, less obvious defensive lines: C1) (\mbox{38.~Re1!?} \mbox{Ra2} \mbox{39.~Re8} \mbox{Rxe8} \mbox{40.~Nxe8+} \mbox{Kf8} \mbox{41.~Nf6} \mbox{Rb2\,\evaleq}) \mbox{38.~Rb1} \mbox{Kf6!} -- only move -- \mbox{39.~f4} \mbox{Ra2} \mbox{40.~b7} \mbox{Rb8} The knight is not able to come out and aid the pawns. The d-pawn advance will be met with Black's king approaching it: \mbox{41.~g4} In this way, White tries to drive the black king away from the d-pawn so that it can be advanced: \mbox{41\dots~Ra4} \mbox{42.~g5+} \mbox{Kf5} \mbox{43.~d7} \mbox{Kxf4!} \mbox{44.~Rd1} \mbox{Rd8\,\evaleq} Black will give up the rook on the eighth rank for both passed pawns and draw with the remaining pawns on the kingside;) \mbox{37\dots~c5!} White needs a few moves to combine his pieces to aid the advance of his passed pawns. Black must use this time effectively to create his own counterplay. The c-pawn is his counterplay, as it will distract White's pieces from coordinating well. (\mbox{38.~d7} \mbox{c4}) \mbox{38.~b7} (\mbox{38\dots~Re4??} \mbox{39.~Na6\,\evalww}) \mbox{38\dots~c4!} By just advancing his c-pawn, Black creates new problems for White to solve and escapes with a draw in the process. (\mbox{39.~Na6} \mbox{Rb5\,\evaleq}) \mbox{39.~Rb1} \mbox{c3} \mbox{40.~d7} \mbox{c2} \mbox{41.~Rc1} \mbox{Rc5} \mbox{42.~Na6} \mbox{Rb5} \mbox{43.~b8=Q} \mbox{Rbxb8} \mbox{44.~Nxb8} \mbox{Rxb8} \mbox{45.~Rxc2} \mbox{Rd8} \mbox{46.~Rc7} \mbox{Kf6\,\evaleq}}
+was the game continuation. Black missed a tough- to find opportunity to save the game here, most likely due to lack of time:\par\vspace{2pt}
+}
+\vspace{0.38cm plus 0.12cm minus 0.06cm}\par
+\addcontentsline{toc}{subsubsection}{Game 15: Abhimanyu Puranik -- Sanan Sjugirov (Moscow 2020)}
+\needspace{8.2cm}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/d034.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{\normalsize Diagram 1-15}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{\normalsize Game 15: Abhimanyu Puranik -- Sanan Sjugirov}\\[0.02cm]
+  {\small\textit{Moscow 2020 \textbullet\ Round 15 \textbullet\ Level 4}}\\[0.08cm]
+  {\small
+  \textit{Black to move The position has just begun to get interesting. In the ensuing complications, both players lost their way and made mistakes. Let's try to avoid them in the player's analysis! TASK 1: Find Black's main continuation and analyse the consequences. Time to think: 5 to 8 minutes.}\par\vspace{2pt}
+  \textbf{\mbox{21\dots~Nc4!}} \textbf{\mbox{22.~dxc4}} \textbf{\mbox{Qxd1}} \textbf{\mbox{23.~Nxc7!}}\par\vspace{2pt}
+  This defensive resource for White should be found in the player's analysis for sure.\par\vspace{2pt}
+  }
+\end{minipage}\par
+\vspace{0.18cm}
+{\small
+\sideline{\mbox{23.~Nd6?} \mbox{Rxd6} \mbox{24.~cxd6} \mbox{Qxd6\,\evalslb}}
+\textbf{\mbox{23\dots~e4!}} \textbf{\mbox{24.~Nxe8}}\par\vspace{2pt}
+\sideline{\mbox{24.~Bxg7} leads to an unclear position as well: \mbox{24\dots~exf3} \mbox{25.~Qc3} \mbox{Re7} \mbox{26.~Bxf3} \mbox{Qd2} \mbox{27.~Nxe6} \mbox{fxe6} \mbox{28.~Qxd2} \mbox{Rxd2} \mbox{29.~Bf6} \mbox{Re8} \mbox{30.~Rb1} \mbox{Rf8} \mbox{31.~Bg5} \mbox{Ra2} \mbox{32.~Bg4} \mbox{Rfxf2\,\evalinf} should end in a draw with correct play!}
+\textbf{\mbox{24\dots~exf3}} \textbf{\mbox{25.~Bc3??}}\par\vspace{2pt}
+White's first major mistake. Necessary was B)\par\vspace{2pt}
+\sideline{\mbox{25.~Rxd1!} \mbox{Rxd1+} \mbox{26.~Bf1} though at first glance it looks very scary as Black has two possible ways to exploit the pin. But with careful attention, closer inspection reveals that White can handle the same threat in two different ways by one defensive resource of retreating the queen to a1. Here it becomes clear that the centralizing rook move to d1 dropped out of White's candidate list because of the mistake made in the subsequent analysis: (\mbox{26\dots~Bh3} \mbox{27.~Qa1!} (Karthikeyan) (\mbox{27\dots~Rxf1+} \mbox{28.~Qxf1} \mbox{Bxf1} \mbox{29.~Bxg7\,\evaleq}) \mbox{27\dots~Rxa1} \mbox{28.~Bxa1} \mbox{Bxf1} \mbox{29.~Bxg7} \mbox{Bxc4} \mbox{30.~Bc3\,\evaleq}) \mbox{26\dots~Bxc4} \mbox{27.~Qa1!} This resource saves the game for White: (\mbox{27\dots~Rxf1+} \mbox{28.~Qxf1} \mbox{Bxf1} \mbox{29.~Bxg7} \mbox{Be2}) \mbox{27\dots~Rxa1} \mbox{28.~Bxa1} \mbox{Bxf1} \mbox{29.~Bxg7} should end in a draw eventually.}
+\sideline{\mbox{25.~Qa1??} \mbox{Qxa1\,\evalbb}}
+\textbf{\mbox{25\dots~Rd3??}}\par\vspace{2pt}
+Now it is Black's turn to return the compliment with this blunder. Black could have won the game in two different ways but missed both. This is a common problem during a practical game; a player is faced with many alternatives, everything looks good, one idea is no less attractive than the other. At such moments, having a choice between several good options, even very strong players can sometimes lose their way, especially when time is also a factor. Even though time-trouble probably did not play a major role in this position, it just goes to show the practical risk in handling such positions and the need for the player to be alert during such moments.\par\vspace{2pt}
+\sideline{\mbox{25\dots~Bxc3!} \mbox{26.~Qxc3} (\mbox{26\dots~Nd4?} \mbox{27.~Nf6+\,\evaleq}) \mbox{26\dots~Qd4!\,\evalbb} \mbox{27.~Nf6+} \mbox{Kg7} and White will lose material;}
+\sideline{\mbox{25\dots~Nd4!} \mbox{26.~Bf1} (\mbox{26\dots~Ne2+??} \mbox{27.~Bxe2} \mbox{fxe2} \mbox{28.~Nxg7\,\evalww}) \mbox{26\dots~Nc2!} \mbox{27.~Rxd1} \mbox{Rxd1} \mbox{28.~Qb3} \mbox{Bh3\,\evalbb}}
+\sideline{\mbox{25\dots~Qxe1+??} \mbox{26.~Bxe1} \mbox{Rd1} \mbox{27.~Bxf3\,\evalww}}
+\textbf{\mbox{26.~Rxd1}} \textbf{\mbox{Rxd1+}} \textbf{\mbox{27.~Bf1}} \textbf{\mbox{Bxc3}}\par\vspace{2pt}
+B)\par\vspace{2pt}
+\sideline{\mbox{27\dots~Bxc4} \mbox{28.~Qa1\,\evaleq}}
+}
+\vspace{0.38cm plus 0.12cm minus 0.06cm}\par
+\needspace{8.2cm}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/d035.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{\normalsize Diagram 1-15a}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{\normalsize Game 15 --- Analysis Checkpoint}\\[0.05cm]
+  {\small
+  \textit{White to move. TASK 2: Find the defence for White. Time to think: 5 minutes.}\par\vspace{2pt}
+  \textbf{\mbox{28.~Qb3??}}\par\vspace{2pt}
+  Three big mistakes in the space of four moves. This goes to show the necessity for enhancing the player's ability to handle pressure. Both h-pawn pushes would have saved the game:\par\vspace{2pt}
+  }
+\end{minipage}\par
+\vspace{0.18cm}
+{\small
+\sideline{\mbox{28.~h3!} (\mbox{28\dots~Bxc4} \mbox{29.~Qxc3} \mbox{Rxf1+} \mbox{30.~Kh2} \mbox{Rxf2+\,\evaleq}) \mbox{28\dots~Nd4} (\mbox{29.~Kh2} \mbox{Rxf1} \mbox{30.~Nf6+} \mbox{Kg7} \mbox{31.~Ne8+} \mbox{Kh6} \mbox{32.~Qxc3} \mbox{Rxf2+\,\evaleq}) \mbox{29.~Nf6+!} \mbox{Kg7!} \mbox{30.~Ne8+} \mbox{Kh6} \mbox{31.~c6!} \mbox{Ne2+} \mbox{32.~Kh2} \mbox{Rxf1} \mbox{33.~Qf8+} \mbox{Kh5} \mbox{34.~Qc5+!} \mbox{g5} \mbox{35.~h4} \mbox{h6} \mbox{36.~Qe3!} \mbox{Bg4} \mbox{37.~cxb7} \mbox{Rg1} \mbox{38.~b8=Q} \mbox{Rg2+\,\evaleq}}
+\par\vspace{2pt}\noindent\textit{Alternate Line:} \textbf{\mbox{28.~h4!}}\par\vspace{2pt}
+\textbf{\mbox{28\dots~Nd4}}\par\vspace{2pt}
+\sideline{\mbox{28\dots~Bxc4?} \mbox{29.~Qxc3} \mbox{Rxf1+} \mbox{30.~Kh2} \mbox{Rxf2+} \mbox{31.~Kh3} \mbox{Be6+} \mbox{32.~g4\,\evalww}}
+\textbf{\mbox{29.~Nf6+}}\par\vspace{2pt}
+\sideline{\mbox{29.~Kh2} \mbox{Rxf1} \mbox{30.~Qxc3} \mbox{Rxf2+} \mbox{31.~Kh1} \mbox{Rf1+\,\evaleq}}
+\textbf{\mbox{29\dots~Kg7}}\par\vspace{2pt}
+\sideline{\mbox{29\dots~Kh8??} \mbox{30.~c6\,\evalww}}
+\textbf{\mbox{30.~Ne8+\,\evaleq}} \textbf{\mbox{Kh6??}}\par\vspace{2pt}
+}
+\vspace{0.38cm plus 0.12cm minus 0.06cm}\par
+\needspace{8.2cm}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/d036.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{\normalsize Diagram 1-15b}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{\normalsize Game 15 --- Analysis Checkpoint}\\[0.05cm]
+  {\small
+  \textit{White to move. TASK 3: Find the win for White. Time to think: 5 minutes.}\par\vspace{2pt}
+  \textbf{\mbox{31.~c6!}} \textbf{\mbox{Ne2+}} \textbf{\mbox{32.~Kh2}} \textbf{\mbox{Rxf1}} \textbf{\mbox{33.~Qf8+}} \textbf{\mbox{Kh5}} \textbf{\mbox{34.~Qc5+!}} \textbf{\mbox{f5}} \textbf{\mbox{35.~Qe3!}}\par\vspace{2pt}
+  \sideline{\mbox{35.~cxb7?} \mbox{Rg1!\,\evaleq}}
+  }
+\end{minipage}\par
+\vspace{0.18cm}
+{\small
+\textbf{\mbox{35\dots~Bd4?}}\par\vspace{2pt}
+\par\vspace{2pt}\noindent\textit{Alternate Line:} \textbf{\mbox{35\dots~f4}}\par\vspace{2pt}
+\textbf{\mbox{36.~Qxf3+}}\par\vspace{2pt}
+\sideline{\mbox{36.~Qc5+?} \mbox{Bf5\,\evalbb}}
+\textbf{\mbox{36\dots~Bg4}} \textbf{\mbox{37.~Qd5+}} \textbf{\mbox{Bf5}} \textbf{\mbox{38.~g4+}}\par\vspace{2pt}
+\sideline{\mbox{38.~Qg2!}}
+\textbf{\mbox{38\dots~Kxh4!}}\par\vspace{2pt}
+\sideline{\mbox{38\dots~Kxg4?} \mbox{39.~Qg2+} \mbox{Kxh4} \mbox{40.~Qxf1} \mbox{f3} \mbox{41.~c7} \mbox{Be5+} \mbox{42.~Kh1\,\evalww}}
+\sideline{\mbox{38\dots~Kh6?} \mbox{39.~gxf5} \mbox{Rxf2+} \mbox{40.~Kh3\,\evalww}}
+\textbf{\mbox{39.~Qg2!}}\par\vspace{2pt}
+B1)\par\vspace{2pt}
+\textbf{\mbox{39\dots~Re1?}}\par\vspace{2pt}
+and now: B14)\par\vspace{2pt}
+\sideline{\mbox{39\dots~Rd1!} is correct \mbox{40.~gxf5} \mbox{f3!} \mbox{41.~Qh3+} \mbox{Kg5} \mbox{42.~Qxf3} \mbox{Be5+} \mbox{43.~Kg2} \mbox{Nf4+} \mbox{44.~Kh2} \mbox{Ne2+\,\evaleq}}
+\textbf{\mbox{40.~gxf5?}}\par\vspace{2pt}
+\sideline{\mbox{40.~f3?} \mbox{Ng3\,\evalbb} Karthikeyan thought Black's bishop was on b2 here and assumed the queen invasion on b2 was winning;}
+\par\vspace{2pt}\noindent\textit{Alternate Line:} \textbf{\mbox{40.~cxb7?}}\par\vspace{2pt}
+\textbf{\mbox{40\dots~Be5}} \textbf{\mbox{41.~Qd5}}\par\vspace{2pt}
+}
+\vspace{0.38cm plus 0.12cm minus 0.06cm}\par
+\needspace{8.2cm}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/d037.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{\normalsize Diagram 1-15c}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{\normalsize Game 15 --- Analysis Checkpoint}\\[0.05cm]
+  {\small
+  \textit{Black to move. TASK 4: Time to think: 5 minutes.}\par\vspace{2pt}
+  \textbf{\mbox{41\dots~Rf1!}}\par\vspace{2pt}
+  (Aravindh;\par\vspace{2pt}
+  }
+\end{minipage}\par
+\vspace{0.18cm}
+{\small
+\sideline{\mbox{41\dots~Nd4?} \mbox{42.~gxf5} \mbox{f3+} \mbox{43.~Qxe5\,\evalww}}
+\textbf{\mbox{42.~Qxe5}} \textbf{\mbox{Rxf2+}} \textbf{\mbox{43.~Kh1}} \textbf{\mbox{Kg3\,\evalbb}}\par\vspace{2pt}
+\sideline{\mbox{40.~Nd6?} \mbox{Bxg4} \mbox{41.~c7} (\mbox{41\dots~h5?} (Pragg) \mbox{42.~Nf7!} \mbox{Bf6} (\mbox{43.~f3?} (Pragg) \mbox{43\dots~Ng3!} \mbox{44.~fxg4} \mbox{Nf1+} \mbox{45.~Qxf1} \mbox{Rxf1} \mbox{46.~c8=Q} \mbox{Rf2+} \mbox{47.~Kg1} \mbox{Kg3} \mbox{48.~Nd6} \mbox{Rg2+} \mbox{49.~Kf1} \mbox{Rf2+} \mbox{50.~Ke1} \mbox{Bc3+} \mbox{51.~Kd1} \mbox{Rd2+} \mbox{52.~Kc1} \mbox{Rxd6\,\evaleq} Karthikeyan) \mbox{43.~c8=Q!} \mbox{Bxc8} \mbox{44.~Qxg6} \mbox{Be7} \mbox{45.~Qe4!} (Aravindh) \mbox{45\dots~Bf6} \mbox{46.~Ne5} \mbox{Bg4} \mbox{47.~Qd5!\,\evalww} Aravindh) \mbox{41\dots~Rg1} \mbox{42.~Qe4} \mbox{f3} \mbox{43.~Qe7+} \mbox{Bf6!} \mbox{44.~Qxf6+} \mbox{Kh5} \mbox{45.~Qe5+} \mbox{g5} \mbox{46.~Qh8} \mbox{Rg2+\,\evaleq}}
+\sideline{\mbox{40.~Qh3+!} \mbox{Kg5} \mbox{41.~Nd6!} this is why \mbox{41\dots~Bxg4} \mbox{42.~Nf7+} \mbox{Kf5} \mbox{43.~Nh6+\,\evalww}}
+\textbf{\mbox{40\dots~f3!}} \textbf{\mbox{41.~Qh3+}} \textbf{\mbox{Kg5}} \textbf{\mbox{42.~Qxf3}} \textbf{\mbox{Be5+}} \textbf{\mbox{43.~Kg2}} \textbf{\mbox{Nf4+\,\evaleq}}\par\vspace{2pt}
+\textbf{\mbox{36.~Qxd4}} \textbf{\mbox{Nxd4}} \textbf{\mbox{37.~Nf6+}} \textbf{\mbox{Kh6}}\par\vspace{2pt}
+\sideline{\mbox{28.~Qxc3??} \mbox{Nd4\,\evalbb}}
+}
+\vspace{0.38cm plus 0.12cm minus 0.06cm}\par
+\needspace{8.2cm}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/d038.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{\normalsize Diagram 1-15d}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{\normalsize Game 15 --- Analysis Checkpoint}\\[0.05cm]
+  {\small
+  \textbf{\mbox{28\dots~Rxf1+!}}\par\vspace{2pt}
+  \sideline{\mbox{28\dots~Rc1\,\evalbb}}
+  }
+\end{minipage}\par
+\vspace{0.18cm}
+{\small
+\textbf{\mbox{29.~Kxf1}} \textbf{\mbox{Bh3+}} \textbf{\mbox{30.~Kg1}} \textbf{\mbox{Nd4}}\par\vspace{2pt}
+0-1\par\vspace{2pt}
+}
+\vspace{0.38cm plus 0.12cm minus 0.06cm}\par
+\addcontentsline{toc}{subsubsection}{Game 16: Shakhriyar Mamedyarov -- Etienne Bacrot (Elista 2008)}
+\needspace{8.2cm}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/d039.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{\normalsize Diagram 1-16}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{\normalsize Game 16: Shakhriyar Mamedyarov -- Etienne Bacrot}\\[0.02cm]
+  {\small\textit{Elista 2008 \textbullet\ Round 16 \textbullet\ Level 3}}\\[0.08cm]
+  {\small
+  \textit{Black to move The position at first glance looks hopeless, but upon closer inspection one can see that Black has a concrete way to save himself: B)}\par\vspace{2pt}
+  \textbf{\mbox{41\dots~Kg7!!}}\par\vspace{2pt}
+  Black sacrifices the knight to make his pawn majority on the kingside mean something of value., but does not lead to the same outcome:\par\vspace{2pt}
+  }
+\end{minipage}\par
+\vspace{0.18cm}
+{\small
+\sideline{\mbox{41\dots~Kg6??} looks very similar to}
+\sideline{\mbox{41\dots~f3+??} \mbox{42.~gxf3} \mbox{gxf3+} \mbox{43.~Kxf3\,\evalww}}
+\sideline{\mbox{41\dots~Nc6??} \mbox{42.~Rxf4+\,\evalww}}
+\textbf{\mbox{42.~Rxb4!}}\par\vspace{2pt}
+\sideline{\mbox{42.~Rd6!}}
+\sideline{\mbox{42.~Rg5+} \mbox{Kh6} \mbox{43.~Re5} \mbox{f3+} \mbox{44.~gxf3} \mbox{gxf3+} (\mbox{45.~Kxe3?} \mbox{Nc2+\,\evalbb}) \mbox{45.~Kf1} \mbox{Nc2!} (\mbox{46.~Rd6+!?}) \mbox{46.~Rde4!?} (\mbox{46\dots~Rd7?} \mbox{47.~Rxe3\,\evalww}) \mbox{46\dots~Rb7!} \mbox{47.~b4} \mbox{e2+} \mbox{48.~Kf2} \mbox{e1=Q+} \mbox{49.~Rxe1} \mbox{Nxe1} \mbox{50.~Rxe1} \mbox{Rxb4\,\evaleq}}
+\textbf{\mbox{42\dots~f3+}} \textbf{\mbox{43.~gxf3}}\par\vspace{2pt}
+\sideline{\mbox{43.~Kf1} \mbox{e2+} \mbox{44.~Kf2} \mbox{fxg2+}}
+\textbf{\mbox{43\dots~gxf3+}}\par\vspace{2pt}
+avoiding the premature pawn advance to e2, which allows White to seize the initiative with checks\par\vspace{2pt}
+\textbf{\mbox{44.~Kxe3!?}}\par\vspace{2pt}
+\sideline{\mbox{44.~Kf1!?} (\mbox{44\dots~Rd7\,\evaleq}) (\mbox{44\dots~e2+?} \mbox{45.~Kf2} \mbox{Re7} \mbox{46.~Rg5+} \mbox{Kh6} \mbox{47.~Rg1\,\evalww}) (\mbox{44\dots~Re7?} \mbox{45.~Rf4\,\evalww}) \mbox{44\dots~Rc7!\,\evaleq} \mbox{45.~Ra7!} \mbox{Rxa7\,\evaleq} Black went on to save this rook and pawn ending easily.}
+\textbf{\mbox{44\dots~f2}} \textbf{\mbox{45.~Rb6!}}\par\vspace{2pt}
+\sideline{\mbox{45.~Rg5+} \mbox{Kh6\,\evalbb}}
+\textbf{\mbox{45\dots~Kh7}} \textbf{\mbox{46.~Rxh5+}} \textbf{\mbox{Kg7}} \textbf{\mbox{47.~Rg5+}} \textbf{\mbox{Kh7}}\par\vspace{2pt}
+\sideline{\mbox{47\dots~Kf8} \mbox{48.~Rb8+} \mbox{Ke7} \mbox{49.~Rb7+\,\evalww}}
+\textbf{\mbox{48.~Rb4!}} \textbf{\mbox{Rf3+!?}}\par\vspace{2pt}
+\sideline{\mbox{48\dots~Kh6} \mbox{49.~Rg2\,\evalww}}
+\textbf{\mbox{49.~Kd2!}} \textbf{\mbox{Rh3}}\par\vspace{2pt}
+\sideline{\mbox{49\dots~Kh6} \mbox{50.~Rg2} \mbox{Kh5} \mbox{51.~Rb8\,\evalww}}
+\textbf{\mbox{50.~Ke2\,\evalww}}\par\vspace{2pt}
+}
+\vspace{0.38cm plus 0.12cm minus 0.06cm}\par
+\needspace{8\baselineskip}
+\subsection*{6. The Initiative}
+\addcontentsline{toc}{subsection}{6. The Initiative}
+Holding the initiative means dictating play through continuous threats, keeping the opponent occupied defensively rather than executing constructive plans.
+
+\addcontentsline{toc}{subsubsection}{Game 17: Ferenc Berkes -- Sebastian Bogner (Germany Bundesliga /12 2011)}
+\needspace{8.2cm}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/d040.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{\normalsize Diagram 1-17}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{\normalsize Game 17: Ferenc Berkes -- Sebastian Bogner}\\[0.02cm]
+  {\small\textit{Germany Bundesliga /12 2011 \textbullet\ Round 17 \textbullet\ Level 4}}\\[0.08cm]
+  {\small
+  \textit{White to move}\par\vspace{2pt}
+  \textbf{\mbox{34.~Ng5!}}\par\vspace{2pt}
+  (threat) This shows that not all endgames are boring technical affairs and that tactical alertness is required throughout the game. White seizes the initiative with this sacrifice. Directly going after the h-pawn with A)\par\vspace{2pt}
+  }
+\end{minipage}\par
+\vspace{0.18cm}
+{\small
+\sideline{\mbox{34.~Rh7?!} is not efficient, as Black gets sufficient counterplay after \mbox{34\dots~Bf5} \mbox{35.~Rxh6} \mbox{Bxe4} \mbox{36.~Bxe4} \mbox{Nxf4\,\evalinf}}
+\textbf{\mbox{34\dots~hxg5}}\par\vspace{2pt}
+White gets a dangerous passed pawn as a result.\par\vspace{2pt}
+\sideline{\mbox{34\dots~Be6} allows \mbox{35.~f5!} luring the bishop away from the f7-pawn and getting attacking chances against the black king as well: A2) (\mbox{35\dots~Kf8} \mbox{36.~Nxe6+} \mbox{fxe6} \mbox{37.~Rxb7\,\evalww}) (\mbox{35\dots~hxg5} \mbox{36.~fxe6} \mbox{Kxe6} \mbox{37.~Rxg5\,\evalww} the outside passed pawn is too dangerous.) \mbox{35\dots~Kf6} \mbox{36.~Nxe6} (\mbox{36\dots~Ne7!?} \mbox{37.~Rh7\,\evalww}) \mbox{36\dots~fxe6} \mbox{37.~Rg6+} \mbox{Kxf5} \mbox{38.~e4+\,\evalww}}
+\sideline{\mbox{34\dots~Kf8} \mbox{35.~Rxf7+} \mbox{Kg8} \mbox{36.~Bxd5} \mbox{cxd5} \mbox{37.~Rc7\,\evalww}}
+\textbf{\mbox{35.~h6}}\par\vspace{2pt}
+(threat)\par\vspace{2pt}
+\textbf{\mbox{35\dots~Bf5}}\par\vspace{2pt}
+B)\par\vspace{2pt}
+\sideline{\mbox{35\dots~Nf6} \mbox{36.~fxg5} \mbox{Bf5} \mbox{37.~gxf6+} \mbox{Kxf6} \mbox{38.~e4} \mbox{Bg6} \mbox{39.~d4} \mbox{Rxa3} \mbox{40.~e5+} (\mbox{40\dots~Kf5} \mbox{41.~h7\,\evalww}) \mbox{40\dots~Ke6} \mbox{41.~Rxg6+!\,\evalww}}
+\sideline{\mbox{35\dots~Kf8} \mbox{36.~Rxg5\,\evalww}}
+}
+\vspace{0.38cm plus 0.12cm minus 0.06cm}\par
+\needspace{8.2cm}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/d041.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{\normalsize Diagram 1-17a}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{\normalsize Game 17 --- Analysis Checkpoint}\\[0.05cm]
+  {\small
+  \textbf{\mbox{36.~e4!}}\par\vspace{2pt}
+  (threat) White does not want to let up the pressure and keeps making one threat after another, keeping Black busy with defending tasks. B)\par\vspace{2pt}
+  }
+\end{minipage}\par
+\vspace{0.18cm}
+{\small
+\sideline{\mbox{36.~fxg5?} \mbox{Kf8} (\mbox{37.~Bh5} \mbox{Be6}) \mbox{37.~e4} \mbox{Bg6} \mbox{38.~exd5} \mbox{cxd5\,\evalinf}}
+\sideline{\mbox{36.~Rxg5?} \mbox{Nxf4} \mbox{37.~h7} \mbox{Nh3+} \mbox{38.~Kg3} \mbox{Nxg5} \mbox{39.~h8=Q} \mbox{Nxf3} \mbox{40.~Kxf3} \mbox{b6\,\evaleq}}
+\sideline{\mbox{36.~Be4??} \mbox{Bxe4} \mbox{37.~dxe4} \mbox{Nf6} \mbox{38.~fxg5} \mbox{Rxg5\,\evalbb}}
+\textbf{\mbox{36\dots~Nxf4?}}\par\vspace{2pt}
+\sideline{\mbox{36\dots~gxf4} \mbox{37.~exf5} \mbox{Nf6} \mbox{38.~h7} \mbox{Nxh7} \mbox{39.~Rxh7} (\mbox{39\dots~Rxa3} \mbox{40.~Bh5\,\evalslw}) \mbox{39\dots~Rxf5} \mbox{40.~Bh5\,\evalslw}}
+\sideline{\mbox{36\dots~Bg6} \mbox{37.~Rxg6!} (capture) \mbox{37\dots~fxg6} \mbox{38.~h7} (threat) \evalww{};}
+\sideline{\mbox{36\dots~Kf8} \mbox{37.~exf5} \mbox{gxf4} \mbox{38.~Bxd5} \mbox{Rxd5} \mbox{39.~f6\,\evalww}}
+\textbf{\mbox{37.~exf5}}\par\vspace{2pt}
+(capture) Now both the knight and rook are unable to come to the kingside to stop the dangerous passed pawn.\par\vspace{2pt}
+\textbf{\mbox{37\dots~Kf8}}\par\vspace{2pt}
+\sideline{\mbox{37\dots~Kf6} \mbox{38.~Rg8\,\evalww}}
+\textbf{\mbox{38.~f6}}\par\vspace{2pt}
+(threat) 1-0\par\vspace{2pt}
+}
+\vspace{0.38cm plus 0.12cm minus 0.06cm}\par
+\addcontentsline{toc}{subsubsection}{Game 18: Robert Markus -- Petr Haba (Austria Bundesliga 2021)}
+\needspace{8.2cm}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/d042.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{\normalsize Diagram 1-18}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{\normalsize Game 18: Robert Markus -- Petr Haba}\\[0.02cm]
+  {\small\textit{Austria Bundesliga 2021 \textbullet\ Round 18 \textbullet\ Level 1}}\\[0.08cm]
+  {\small
+  \textit{White to move. TASK 1: Find the forced win for White. Time to think: 5 to 8 minutes.}\par\vspace{2pt}
+  \textbf{\mbox{36.~Nd7!}}\par\vspace{2pt}
+  Many club-level players would overlook this resource entirely; verifying its concrete consequences marks strong calculation.\par\vspace{2pt}
+  }
+\end{minipage}\par
+\vspace{0.18cm}
+{\small
+\textbf{\mbox{36\dots~Rxc2}}\par\vspace{2pt}
+\sideline{\mbox{36\dots~Rxd7} \mbox{37.~Rxc6\,\evalww}}
+\textbf{\mbox{37.~Nf8+!}}\par\vspace{2pt}
+This is the move that justifies the previous move.\par\vspace{2pt}
+\textbf{\mbox{37\dots~Kh8}}\par\vspace{2pt}
+\sideline{\mbox{37\dots~Rxf8} \mbox{38.~Rxc2\,\evalww}}
+\textbf{\mbox{38.~Nxg6+}} \textbf{\mbox{Kh7}} \textbf{\mbox{39.~Nf8+}} \textbf{\mbox{Kh8}} \textbf{\mbox{40.~Rxc2}} \textbf{\mbox{Qg4}} \textbf{\mbox{41.~Qxb6}}\par\vspace{2pt}
+}
+\vspace{0.38cm plus 0.12cm minus 0.06cm}\par
+\addcontentsline{toc}{subsubsection}{Game 19: Peter Svidler -- Vladimir Kramnik (Amsterdam 2019)}
+\needspace{8.2cm}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/d043.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{\normalsize Diagram 1-19}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{\normalsize Game 19: Peter Svidler -- Vladimir Kramnik}\\[0.02cm]
+  {\small\textit{Amsterdam 2019 \textbullet\ Round 19 \textbullet\ Level 2}}\\[0.08cm]
+  {\small
+  \textit{Black to move. TASK 1: Time to think: 5 minutes. Find a good counterattacking continuation for Black.}\par\vspace{2pt}
+  \textbf{\mbox{16\dots~Bd6!}}\par\vspace{2pt}
+  Directly going for mate. B)\par\vspace{2pt}
+  }
+\end{minipage}\par
+\vspace{0.18cm}
+{\small
+\textbf{\mbox{17.~f4}}\par\vspace{2pt}
+\sideline{\mbox{17.~Ne4} \mbox{f5} \mbox{18.~Nxd6} \mbox{Nf4!\,\evalbb}}
+\sideline{\mbox{17.~Qe4} \mbox{f5} \mbox{18.~Qxe6+} \mbox{Kh8} \mbox{19.~axb4} \mbox{Nf4\,\evalbb} Usually when the knight lands on this square, especially if opponent's f-pawns are doubled, it is quite ominous;}
+\sideline{\mbox{17.~Kh1} \mbox{Qh4} \mbox{18.~f4} \mbox{Bxf4} \mbox{19.~f3} \mbox{Ng3+\,\evalbb}}
+\textbf{\mbox{17\dots~Qh4}} \textbf{\mbox{18.~f3}}\par\vspace{2pt}
+\sideline{\mbox{18.~Qf3} \mbox{Bxf4\,\evalbb}}
+\textbf{\mbox{18\dots~Nxf4}} \textbf{\mbox{19.~Qd2}} \textbf{\mbox{Nbd3\,\evalbb}}\par\vspace{2pt}
+0-1 Black wins a lot of material.\par\vspace{2pt}
+}
+\vspace{0.38cm plus 0.12cm minus 0.06cm}\par
+\needspace{8.2cm}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/d044.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{\normalsize Diagram 1-19a}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{\normalsize Game 19 --- Analysis Checkpoint}\\[0.05cm]
+  {\small
+  }
+\end{minipage}\par
+\vspace{0.38cm plus 0.12cm minus 0.06cm}\par
+\needspace{8\baselineskip}
+\subsection*{7. The Drawback Principle}
+\addcontentsline{toc}{subsection}{7. The Drawback Principle}
+Almost every chess move creates both constructive gains and subtle drawbacks---vacated squares, overloaded defenders, or opened lines. Calculation includes identifying and exploiting the unintended downsides of the opponent's moves.
+
+\addcontentsline{toc}{subsubsection}{Game 20: Evgeny Tomashevsky -- Anton Shomoev (Moscow 2011)}
+\needspace{8.2cm}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/d045.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{\normalsize Diagram 1-20}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{\normalsize Game 20: Evgeny Tomashevsky -- Anton Shomoev}\\[0.02cm]
+  {\small\textit{Moscow 2011 \textbullet\ Round 20 \textbullet\ Level 2}}\\[0.08cm]
+  {\small
+  \textit{White to move Black has just pushed the e-pawn to e4, illustrating the drawback principle in action.}\par\vspace{2pt}
+  \textbf{\mbox{22.~Nf4}}\par\vspace{2pt}
+  The drawback of Black's recent e-pawn advance is that it surrenders control over the f4-square.\par\vspace{2pt}
+  }
+\end{minipage}\par
+\vspace{0.18cm}
+{\small
+\textbf{\mbox{22\dots~Qf7}}\par\vspace{2pt}
+The black queen defends the g6-pawn, but the drawback of this move is:\par\vspace{2pt}
+\textbf{\mbox{23.~Nb5}}\par\vspace{2pt}
+The pawn on d6 has lost its support because of Black's queen move.\par\vspace{2pt}
+\textbf{\mbox{23\dots~Rd8?!}}\par\vspace{2pt}
+A passive defensive move that reduces the activity of the black rook, condemning it to a passive role. The drawback to\par\vspace{2pt}
+\sideline{\mbox{23\dots~Qd7!?} would have been \mbox{24.~Nxg6} The drawback of the black rook abandoning the e-file is that it allows White to play:}
+\textbf{\mbox{24.~fxe4}}\par\vspace{2pt}
+White gets some action on the e-file.\par\vspace{2pt}
+\textbf{\mbox{24\dots~Nxe4}}\par\vspace{2pt}
+And the drawback of this move is that it allows White to play:\par\vspace{2pt}
+\textbf{\mbox{25.~g4!}} \textbf{\mbox{a6}} \textbf{\mbox{26.~gxf5\,\evalinf}}\par\vspace{2pt}
+White could have got a small advantage with\par\vspace{2pt}
+\sideline{\mbox{26.~Na3}}
+\textbf{\mbox{26\dots~axb5}}\par\vspace{2pt}
+was played in the game that White eventually won. 1-0\par\vspace{2pt}
+}
+\vspace{0.38cm plus 0.12cm minus 0.06cm}\par
+\needspace{8\baselineskip}
+\subsection*{8. The Pawn Break}
+\addcontentsline{toc}{subsection}{8. The Pawn Break}
+Pawn breaks open closed or cramped structures, undermine the base or head of opposing pawn chains, accelerate operations, and activate passive pieces along newly opened lines.
+
+\addcontentsline{toc}{subsubsection}{Game 21: Erwin l'Ami -- Viktor Kortchnoi (Amsterdam 2008)}
+\needspace{8.2cm}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/d046.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{\normalsize Diagram 1-21}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{\normalsize Game 21: Erwin l'Ami -- Viktor Kortchnoi}\\[0.02cm]
+  {\small\textit{Amsterdam 2008 \textbullet\ Round 21 \textbullet\ Level 2}}\\[0.08cm]
+  {\small
+  \textit{White to move The queenside seems to be the area where the main battle takes place. Based on the pawn structure, White has a very nice square for his knight on c4. Generally, most of White's pieces are more active than Black's. Another important aspect is the weakness of the base of Black's pawn chain, namely the d6-pawn. Among White's forces, only the light-squared bishop lacks any sort of mobility. Based on these features, White can embark on his next move.}\par\vspace{2pt}
+  \textbf{\mbox{25.~d4!}}\par\vspace{2pt}
+  (pawn break)\par\vspace{2pt}
+  }
+\end{minipage}\par
+\vspace{0.18cm}
+{\small
+\textbf{\mbox{25\dots~cxd4}}\par\vspace{2pt}
+\sideline{\mbox{25\dots~exd4} \mbox{26.~Bf4\,\evalww} The d6-pawn cannot be saved and White will get connected passed pawns.}
+\textbf{\mbox{26.~Bb4}}\par\vspace{2pt}
+(threat) The point! Either of the captures give access to White to attack the weak d6-pawn.\par\vspace{2pt}
+\textbf{\mbox{26\dots~Ng6}} \textbf{\mbox{27.~Bxd6}}\par\vspace{2pt}
+(capture) White's pieces are more active and he should win comfortably.\par\vspace{2pt}
+\textbf{\mbox{27\dots~Rxb1}} \textbf{\mbox{28.~Rxb1}} \textbf{\mbox{Bf6}} \textbf{\mbox{29.~Bc7}}\par\vspace{2pt}
+\sideline{\mbox{29.~Nb6} is a simple tactic that White could have played too.}
+\textbf{\mbox{29\dots~Qg7}} \textbf{\mbox{30.~Nd6}} \textbf{\mbox{Bd7}} \textbf{\mbox{31.~Rb7}} \textbf{\mbox{Nf8}} \textbf{\mbox{32.~Rxa7}} \textbf{\mbox{Rxa7}} \textbf{\mbox{33.~Qxa7}} \textbf{\mbox{Qg5}} \textbf{\mbox{34.~Nc4}} \textbf{\mbox{Bg7}} \textbf{\mbox{35.~Bd6}}\par\vspace{2pt}
+1-0 White dominated with his overwhelming positional advantage in terms of better pieces and pawn structure. He used little tactics to achieve this favourably.\par\vspace{2pt}
+}
+\vspace{0.38cm plus 0.12cm minus 0.06cm}\par
+\addcontentsline{toc}{subsubsection}{Game 22: Olga Badelka -- Aleksey Goganov (Cheliabinsk 2021)}
+\needspace{8.2cm}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/d047.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{\normalsize Diagram 1-22}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{\normalsize Game 22: Olga Badelka -- Aleksey Goganov}\\[0.02cm]
+  {\small\textit{Cheliabinsk 2021 \textbullet\ Round 22 \textbullet\ Level 1}}\\[0.08cm]
+  {\small
+  \textit{Black to move. TASK 1: Find a forced way to win some material. Time to think: 5 minutes. Another slightly tougher position for this level. Give your best effort and check your conclusions carefully before seeing the solution!}\par\vspace{2pt}
+  \textbf{\mbox{53\dots~f4!}} \textbf{\mbox{54.~f3}}\par\vspace{2pt}
+  \sideline{\mbox{54.~Ke1} \mbox{Rb1+} (\mbox{55.~Bd1} \mbox{Bxf2+\,\evalbb}) \mbox{55.~Kd2} \mbox{Bxf2\,\evalbb}}
+  }
+\end{minipage}\par
+\vspace{0.18cm}
+{\small
+\textbf{\mbox{54\dots~e4!}}\par\vspace{2pt}
+A very important resource.\par\vspace{2pt}
+\textbf{\mbox{55.~fxe4}} \textbf{\mbox{f3}} \textbf{\mbox{56.~Bd3}}\par\vspace{2pt}
+Prevents the back-rank rook checkmate on b1.\par\vspace{2pt}
+\sideline{\mbox{56.~Bxf3} \mbox{Rf2+\,\evalbb}}
+\textbf{\mbox{56\dots~Rd2}}\par\vspace{2pt}
+\sideline{\mbox{56\dots~Rh2} \mbox{57.~Ke1} \mbox{Rxh3\,\evalbb}}
+\textbf{\mbox{57.~Bc2}} \textbf{\mbox{Rh2}}\par\vspace{2pt}
+White resigned.\par\vspace{2pt}
+}
+\vspace{0.38cm plus 0.12cm minus 0.06cm}\par
+\addcontentsline{toc}{subsubsection}{Game 23: Santosh Gujrathi Vidit -- Natalija Pogonina (Gibraltar 2016)}
+\needspace{8.2cm}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/d048.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{\normalsize Diagram 1-23}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{\normalsize Game 23: Santosh Gujrathi Vidit -- Natalija Pogonina}\\[0.02cm]
+  {\small\textit{Gibraltar 2016 \textbullet\ Round 23 \textbullet\ Level 3}}\\[0.08cm]
+  {\small
+  \textit{Black to move This game is a good example of what happens when one try to defend slightly worse positions against a stronger and experienced player. They will gradually outplay the player without chances of counterplay. Hence, it is important to seize the player's active chances early on before things become too cramped. TASK 1: How can Black defend this position? Time to think: 10 minutes.}\par\vspace{2pt}
+  \textbf{\mbox{23\dots~c5!}}\par\vspace{2pt}
+  Black's bishop on e8 is very happy to see this move. New doors are being opened for it!\par\vspace{2pt}
+  }
+\end{minipage}\par
+\vspace{0.18cm}
+{\small
+\sideline{\mbox{23\dots~Rd5?!} is the move Analysis mentioned earlier, in the context of forcing moves that pawn breaks also help in accelerating the speed of the game. When the position is of a closed nature, both sides should keep an eye on the possible pawn breaks by both sides, as they can turn the tide of the game very quickly. \mbox{24.~Qxd8} \mbox{Raxd8} \mbox{25.~Nd6} White keeps the pressure on. In the game, Black played}
+\sideline{\mbox{23\dots~Ra6?} and suffered for a long time. When the player's pieces are cramped and lacking in space to move about, it is important to keep looking for creative ways to conjure activity. \mbox{24.~Qb3\,\evalslw} \mbox{Rd5} \mbox{25.~Qxb7!} \mbox{Ra8} \mbox{26.~Nd6} \mbox{Rb8} \mbox{27.~Qa6} \mbox{Bd7} \mbox{28.~Qe2\,\evalww} \mbox{Qb6} \mbox{29.~Qh5} \mbox{Rf8} \mbox{30.~Nc4} \mbox{Qb4} \mbox{31.~Ne3} \mbox{Qxb2} \mbox{32.~Rb1} \mbox{Qc3} \mbox{33.~Qh4} \mbox{Qa3} \mbox{34.~Ra1} \mbox{Qb3} \mbox{35.~Qe7} \mbox{Re8} \mbox{36.~Qa3} \mbox{Qb6} \mbox{37.~Nxd5} \mbox{cxd5} \mbox{38.~Qd6} \mbox{Qa7} \mbox{39.~Rdc1} \mbox{Bc8} \mbox{40.~Rc5} and White won easily. This is what happens when one do not look for active counterplay in a cramped position. This shows how pawn breaks can help the player in passive, cramped positions to open up the position for the player's pieces. But many players will not feel comfortable to drastically change the nature of the position, even if it means they have to struggle for space. The fear of the unknown or the impending complexity can be very tough to handle for many.}
+\textbf{\mbox{24.~Qxd8}}\par\vspace{2pt}
+The critical move. White wants to keep the position locked with the knight on d6 and the pawns on f4 and e5. After\par\vspace{2pt}
+\sideline{\mbox{24.~Qxc5} \mbox{Rd5} the white queen cannot defend both the d4- and the a4-pawn at the same time: \mbox{25.~Qa3} (\mbox{25\dots~Rxd4} \mbox{26.~Rxd4} \mbox{Qxd4\,\evaleq}) \mbox{25\dots~Bxa4!?} \mbox{26.~Qxa4} \mbox{b5} and it is obvious that Black has equalised.}
+\textbf{\mbox{24\dots~Raxd8}} \textbf{\mbox{25.~Nd6!}}\par\vspace{2pt}
+\sideline{\mbox{25.~Nxa5} \mbox{cxd4} \mbox{26.~f4} \mbox{f6!} (another pawn break that comes to Black's aid) \mbox{27.~Nc4} \mbox{Bh5} \mbox{28.~Rd2} \mbox{Rc7\,\ensuremath{=+}}}
+\textbf{\mbox{25\dots~cxd4}} \textbf{\mbox{26.~Rxd4}}\par\vspace{2pt}
+\sideline{\mbox{26.~Rc5!?} \mbox{b6} \mbox{27.~Rc6} \mbox{f6} \mbox{28.~f4} \mbox{Ra7!} (the reason for this move will become apparent later) (\mbox{29.~Rc4} \mbox{g5} \mbox{30.~Rdxd4} \mbox{gxf4} \mbox{31.~gxf4} \mbox{Rg7+} \mbox{32.~Kf2} \mbox{fxe5} \mbox{33.~fxe5} \mbox{Bh5} \mbox{34.~Ne4} \mbox{Rxd4} \mbox{35.~Rxd4} \mbox{Kf7!\,\evaleq}) \mbox{29.~Rxb6} \mbox{fxe5} \mbox{30.~fxe5} \mbox{Bxa4} \mbox{31.~Rxd4} \mbox{Bc2\,\evaleq} If required, Black can advance.a4-a3 with the rook firmly behind it.}
+\textbf{\mbox{26\dots~f6!}} \textbf{\mbox{27.~f4}}\par\vspace{2pt}
+}
+\vspace{0.38cm plus 0.12cm minus 0.06cm}\par
+\needspace{8.2cm}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/d049.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{\normalsize Diagram 1-23a}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{\normalsize Game 23 --- Analysis Checkpoint}\\[0.05cm]
+  {\small
+  \textit{Black to move. TASK 2: How should Black continue? Time to think: 2 minutes.}\par\vspace{2pt}
+  \textbf{\mbox{27\dots~g5!}}\par\vspace{2pt}
+  The third important pawn break. This opens the position completely for the black pieces and they can now move around freely.\par\vspace{2pt}
+  }
+\end{minipage}\par
+\vspace{0.18cm}
+{\small
+\textbf{\mbox{28.~Rdc4}}\par\vspace{2pt}
+\sideline{\mbox{28.~Kf2} \mbox{gxf4} \mbox{29.~gxf4} \mbox{fxe5} \mbox{30.~fxe5} \mbox{Rg7} \mbox{31.~Rg1} \mbox{Rxg1} \mbox{32.~Kxg1} \mbox{Bc6} \mbox{33.~Rg4+} \mbox{Kf8} \mbox{34.~Rf4+} \mbox{Kg8} \mbox{35.~Kf2} (\mbox{35\dots~Ra8!?} is another creative way to create counterplay: \mbox{36.~Ke3} \mbox{Ra6} \mbox{37.~Kd2} \mbox{Rb6} \mbox{38.~Kc3} \mbox{Bd5!} \mbox{39.~b4} \mbox{axb4+} \mbox{40.~Rxb4} \mbox{Rc6+} \mbox{41.~Kd4} \mbox{Ra6} and again, Black has achieved a very comfortable position) \mbox{35\dots~Rd7} \mbox{36.~Ke3} \mbox{Rg7}}
+\textbf{\mbox{28\dots~gxf4}} \textbf{\mbox{29.~gxf4}} \textbf{\mbox{Rg7+}} \textbf{\mbox{30.~Kf2}} \textbf{\mbox{Bc6}}\par\vspace{2pt}
+Closing the c-file effectively.\par\vspace{2pt}
+}
+\vspace{0.38cm plus 0.12cm minus 0.06cm}\par
+\addcontentsline{toc}{subsubsection}{Game 24: White -- Dimitrij Bunzmann (Biel 2000)}
+\needspace{8.2cm}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/d050.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{\normalsize Diagram 1-24}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{\normalsize Game 24: White -- Dimitrij Bunzmann}\\[0.02cm]
+  {\small\textit{Biel 2000 \textbullet\ Round 24 \textbullet\ Level 3}}\\[0.08cm]
+  {\small
+  \textit{White to move. TASK 1: Find the main idea and calculate as deeply as you can. Time to think: 5 to 8 minutes.}\par\vspace{2pt}
+  \textbf{\mbox{36.~g4!}} \textbf{\mbox{Rxg4}}\par\vspace{2pt}
+  \textbf{\mbox{37.~Rxg4}} \textbf{\mbox{fxg4}} \textbf{\mbox{38.~Qh4!}}\par\vspace{2pt}
+  }
+\end{minipage}\par
+\vspace{0.18cm}
+{\small
+\sideline{\mbox{36\dots~fxg4} (\mbox{37.~Nh4} \mbox{g3} \mbox{38.~Rxg3} \mbox{Rg4\,\evalslw}) \mbox{37.~f5!} \mbox{Bxf5} \mbox{38.~Nh4} \mbox{Be6} \mbox{39.~Nxg6} \mbox{fxg6} \mbox{40.~Qf6!} (\mbox{40\dots~Qb6} (\mbox{41.~Rf2?} \mbox{Rg8\,\evalinf}) (\mbox{41.~Nd3} is also good enough for a win) \mbox{41.~Qe7+} \mbox{Kg8} (\mbox{42.~Rf2} \mbox{Bf5} \mbox{43.~Rxg4!} \mbox{Ne3!} \mbox{44.~Rgf4!\,\evalslw}) \mbox{42.~Rh2!} \mbox{h5} \mbox{43.~Rxh5!} \mbox{gxh5} \mbox{44.~Qg5+} \mbox{Kh7} \mbox{45.~Qxh5+} \mbox{Kg7} \mbox{46.~Qg5+\,\evalww}) \mbox{40\dots~Re8} \mbox{41.~Rxg4} \mbox{g5} \mbox{42.~Rxg5\,\evalww}}
+This is the whole point.\par\vspace{2pt}
+\textbf{\mbox{38\dots~Kg7}}\par\vspace{2pt}
+\sideline{\mbox{38\dots~gxf3} \mbox{39.~Rh2}}
+\sideline{\mbox{38\dots~Qd8} \mbox{39.~Ng5+} \mbox{Kg6} \mbox{40.~Rh2}}
+\textbf{\mbox{39.~Rh2}}\par\vspace{2pt}
+}
+\vspace{0.38cm plus 0.12cm minus 0.06cm}\par
+\addcontentsline{toc}{subsubsection}{Game 25: Slavisa Brenjo -- Igor Miladinovic (Vrsac (2) 2007)}
+\needspace{8.2cm}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/d051.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{\normalsize Diagram 1-25}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{\normalsize Game 25: Slavisa Brenjo -- Igor Miladinovic}\\[0.02cm]
+  {\small\textit{Vrsac (2) 2007 \textbullet\ Round 25 \textbullet\ Level 3}}\\[0.08cm]
+  {\small
+  \textit{White to move. White to play and win}\par\vspace{2pt}
+  \textbf{\mbox{27.~g4!!}}\par\vspace{2pt}
+  Adding a new dimension to the attack. Many developing players naturally feel that\par\vspace{2pt}
+  }
+\end{minipage}\par
+\vspace{0.18cm}
+{\small
+\sideline{\mbox{27.~Qd6?} was the obvious winning move and could not find the defence for Black. A typical problem at this level: (\mbox{27\dots~Rg8?} can be refuted in many ways; one forcing continuation is \mbox{28.~Qd5+} \mbox{Kg7} \mbox{29.~Re7+} \mbox{Kh8} (\mbox{30.~Rce1\,\evalww}) \mbox{30.~Qf7} (\mbox{30\dots~Qxc1+} \mbox{31.~Kg2} \mbox{Qd2+} \mbox{32.~Kh3\,\evalww}) \mbox{30\dots~Rxg3+} \mbox{31.~hxg3} \mbox{Qxg3+} \mbox{32.~Kf1} \mbox{Qf3+} \mbox{33.~Ke1\,\evalww}) \mbox{27\dots~Re8!} \mbox{28.~Qxb8} \mbox{Rxe1+} \mbox{29.~Rxe1} \mbox{Qxb4\,\evaleq}}
+\sideline{\mbox{27.~Qd5+} does not work as Black survives after \mbox{27\dots~Kg6} \mbox{28.~g4} \mbox{d6}}
+\textbf{\mbox{27\dots~d5}}\par\vspace{2pt}
+\sideline{\mbox{27\dots~fxg4} loses to either (\mbox{28.~f5} \mbox{Qf3} \mbox{29.~Qd6} or) (\mbox{28.~Qe4}) \mbox{28.~Qd5+}}
+\textbf{\mbox{28.~g5}} \textbf{\mbox{Kg8}} \textbf{\mbox{29.~Qxf6}} \textbf{\mbox{Rf8}} \textbf{\mbox{30.~Qd6}}\par\vspace{2pt}
+White should win this eventually.\par\vspace{2pt}
+\textbf{\mbox{30\dots~Bd7}} \textbf{\mbox{31.~Qxd7}} \textbf{\mbox{Rbd8}} \textbf{\mbox{32.~Qe6+}} \textbf{\mbox{Kh8}} \textbf{\mbox{33.~c6}} \textbf{\mbox{bxc6}} \textbf{\mbox{34.~Qe5+}} \textbf{\mbox{Kg8}} \textbf{\mbox{35.~Rxc6}}\par\vspace{2pt}
+}
+\vspace{0.38cm plus 0.12cm minus 0.06cm}\par
+\addcontentsline{toc}{subsubsection}{Game 26: Alexander Grischuk -- Peter Leko (Elista 2008)}
+\needspace{8.2cm}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/d052.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{\normalsize Diagram 1-26}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{\normalsize Game 26: Alexander Grischuk -- Peter Leko}\\[0.02cm]
+  {\small\textit{Elista 2008 \textbullet\ Round 26 \textbullet\ Level 3}}\\[0.08cm]
+  {\small
+  \textit{White to move}\par\vspace{2pt}
+  \textbf{\mbox{19.~Rb1!?}}\par\vspace{2pt}
+  Preparing to open the position on the queenside.\par\vspace{2pt}
+  }
+\end{minipage}\par
+\vspace{0.18cm}
+{\small
+\textbf{\mbox{19\dots~Ba3}} \textbf{\mbox{20.~b4!}}\par\vspace{2pt}
+Here one can see the pawn break being applied to open the queenside to gain better access to the pawn weaknesses there and also to open lines for White's pieces.\par\vspace{2pt}
+\textbf{\mbox{20\dots~axb4}} \textbf{\mbox{21.~Nxb4}} \textbf{\mbox{Qe7}} \textbf{\mbox{22.~Qb3}} \textbf{\mbox{Ra7}}\par\vspace{2pt}
+After\par\vspace{2pt}
+\sideline{\mbox{22\dots~b5} \mbox{23.~Nc2} White can hope to exploit the weaknesses on the queenside in the long run.}
+\textbf{\mbox{23.~Nc2}} \textbf{\mbox{b5}} \textbf{\mbox{24.~Bxd5}} \textbf{\mbox{cxd5}} \textbf{\mbox{25.~Nxb5}} \textbf{\mbox{Ra6}} \textbf{\mbox{26.~Nbxa3}}\par\vspace{2pt}
+It looks like White has won a healthy pawn, but Black can create serious counterplay on the kingside:\par\vspace{2pt}
+\textbf{\mbox{26\dots~Bc8!}}\par\vspace{2pt}
+Black has good compensation, but White eventually won the game.\par\vspace{2pt}
+}
+\vspace{0.38cm plus 0.12cm minus 0.06cm}\par
+\needspace{8\baselineskip}
+\subsection*{9. Maintaining Tension}
+\addcontentsline{toc}{subsection}{9. Maintaining Tension}
+Premature exchanges frequently relieve pressure on the opponent's position. Maintaining calculated tension sustains complexity, imposes persistent defensive tasks, and preserves richer tactical options.
+
+\addcontentsline{toc}{subsubsection}{Game 27: Alexei Shirov -- Mikulas Manik (Ohrid 2009)}
+\needspace{8.2cm}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/d053.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{\normalsize Diagram 1-27}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{\normalsize Game 27: Alexei Shirov -- Mikulas Manik}\\[0.02cm]
+  {\small\textit{Ohrid 2009 \textbullet\ Round 27 \textbullet\ Level 2}}\\[0.08cm]
+  {\small
+  \textit{White to move}\par\vspace{2pt}
+  \textbf{\mbox{27.~Rh8!}}\par\vspace{2pt}
+  Not defending the d3-pawn. Counterattack is the best defence.\par\vspace{2pt}
+  }
+\end{minipage}\par
+\vspace{0.18cm}
+{\small
+\sideline{\mbox{27.~gxf7+?} \mbox{Kd7!}}
+\textbf{\mbox{27\dots~Bxd3+}} \textbf{\mbox{28.~Qxd3}} \textbf{\mbox{Nxd3}} \textbf{\mbox{29.~fxg7}} \textbf{\mbox{Qd1+}} \textbf{\mbox{30.~Ka2}} \textbf{\mbox{Kd7}} \textbf{\mbox{31.~Rxf8!}}\par\vspace{2pt}
+Threatening a decisive rook invasion on f7 followed by pawn promotion with checkmate on g8.\par\vspace{2pt}
+\textbf{\mbox{31\dots~Re8}} \textbf{\mbox{32.~gxf7}}\par\vspace{2pt}
+\sideline{\mbox{32.~Rxe8\,\evalww}}
+\textbf{\mbox{32\dots~b3+}} \textbf{\mbox{33.~Nxb3}}\par\vspace{2pt}
+Black resigned.\par\vspace{2pt}
+}
+\vspace{0.38cm plus 0.12cm minus 0.06cm}\par
+\addcontentsline{toc}{subsubsection}{Game 28: SP Sethuraman -- Radoslaw Wojtaszek (Gibraltar 2016)}
+\needspace{8.2cm}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/d054.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{\normalsize Diagram 1-28}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{\normalsize Game 28: SP Sethuraman -- Radoslaw Wojtaszek}\\[0.02cm]
+  {\small\textit{Gibraltar 2016 \textbullet\ Round 28 \textbullet\ Level 4}}\\[0.08cm]
+  {\small
+  \textit{Black to move}\par\vspace{2pt}
+  \textbf{\mbox{19\dots~d5}} \textbf{\mbox{20.~Ne5!?}} \textbf{\mbox{Qa6}}\par\vspace{2pt}
+  \sideline{\mbox{20\dots~Qb6?} \mbox{21.~Ndf3!} (\mbox{21\dots~Nxe4} \mbox{22.~Rxe4!} \mbox{dxe4} \mbox{23.~Bxf7+} \mbox{Kh8} \mbox{24.~Ng5\,\evalww}) \mbox{21\dots~Nc4} \mbox{22.~Nxc4!} \mbox{dxc4} \mbox{23.~Bxc4} \mbox{Bxe4} \mbox{24.~Rxb5} \mbox{Bxf3} \mbox{25.~Rxe8+} \mbox{Rxe8} \mbox{26.~gxf3\,\evalww}}
+  }
+\end{minipage}\par
+\vspace{0.18cm}
+{\small
+\textbf{\mbox{21.~a4!}}\par\vspace{2pt}
+The psychological impact of such moves should not be underestimated. Such moves can upset the balance of the mind of many players in the heat of the battle.\par\vspace{2pt}
+\textbf{\mbox{21\dots~Nc4}}\par\vspace{2pt}
+\sideline{\mbox{21\dots~bxa4} (\mbox{22.~Qc2}) \mbox{22.~Nxf7} \mbox{Kxf7} \mbox{23.~e5!?\,\evalinf} (\mbox{23\dots~Kg8} \mbox{24.~exf6} \mbox{Qxf6} \mbox{25.~Rxb7} \mbox{Rxe1+} \mbox{26.~Qxe1} \mbox{Nxb7} \mbox{27.~Bxd5+} \mbox{Kh8} \mbox{28.~Bxb7} \mbox{Rb8\,\evalinf}) \mbox{23\dots~Nd7} \mbox{24.~Qf3+} \mbox{Kg8} \mbox{25.~Rxb7!}}
+\textbf{\mbox{22.~Rxb5}}\par\vspace{2pt}
+}
+\vspace{0.38cm plus 0.12cm minus 0.06cm}\par
+\needspace{8.2cm}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/d055.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{\normalsize Diagram 1-28a}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{\normalsize Game 28 --- Analysis Checkpoint}\\[0.05cm]
+  {\small
+  \textbf{\mbox{22\dots~Nxd2?}}\par\vspace{2pt}
+  The pressure generated by White's previous moves that maintained the tension was a prime reason for inducing Black to commit this mistake.\par\vspace{2pt}
+  }
+\end{minipage}\par
+\vspace{0.18cm}
+{\small
+\sideline{\mbox{22\dots~Nd6} \mbox{23.~Rb4\,\ensuremath{+=}}}
+\sideline{\mbox{22\dots~Nxe5!} is the only way to get a playable position: \mbox{23.~dxe5} \mbox{Rxe5} (\mbox{24.~Bb2} (\mbox{24\dots~Ree8} \mbox{25.~e5} \mbox{Nd7} \mbox{26.~Bxd5} \mbox{Bxd5} \mbox{27.~Rxd5} \mbox{Nb6} \mbox{28.~Rb5} \mbox{Nxa4} \mbox{29.~Qb3} \mbox{Nxb2} \mbox{30.~Qxb2\,\evalinf}) \mbox{24\dots~Re7} \mbox{25.~Qa1} \mbox{Qxa4} \mbox{26.~Bxf6} \mbox{Bxf6} \mbox{27.~Qxf6} \mbox{Qxb5} \mbox{28.~Qxe7} (\mbox{28\dots~Rxa2?} \mbox{29.~e5!\,\evalslw}) \mbox{28\dots~Qb2!\,\evalinf}) \mbox{24.~Nf3} \mbox{Rxe4} \mbox{25.~Rxe4} \mbox{Nxe4} \mbox{26.~Rxb7} \mbox{Qxb7} \mbox{27.~Bxd5} \mbox{Qa7} \mbox{28.~Bxe4} \mbox{Qxa4\,\evalinf} It is important to assess this position correctly to go for this variation in a game. When one is under pressure, it is easy to imagine ghosts where none exist.}
+\textbf{\mbox{23.~Bxd2}} \textbf{\mbox{Qxa4}} \textbf{\mbox{24.~Qxa4}} \textbf{\mbox{Rxa4}} \textbf{\mbox{25.~Bb3}} \textbf{\mbox{Rxd4}} \textbf{\mbox{26.~Nf3\,\evalslw}}\par\vspace{2pt}
+White won in a few more moves.\par\vspace{2pt}
+}
+\vspace{0.38cm plus 0.12cm minus 0.06cm}\par
+\needspace{8\baselineskip}
+\subsection*{10. Intermediate Moves}
+\addcontentsline{toc}{subsection}{10. Intermediate Moves}
+Intermediate moves (\textit{zwischenzug}) interrupt expected recapture routines. Because calculation naturally gravitates toward linear continuity, deliberate vigilance for intermezzos is vital in both attack and defence.
+
+\addcontentsline{toc}{subsubsection}{Game 29: Etienne Bacrot -- Robert Kempinski (Germany Bundesliga /15 2014)}
+\needspace{8.2cm}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/d056.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{\normalsize Diagram 1-29}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{\normalsize Game 29: Etienne Bacrot -- Robert Kempinski}\\[0.02cm]
+  {\small\textit{Germany Bundesliga /15 2014 \textbullet\ Round 29 \textbullet\ Level 3}}\\[0.08cm]
+  {\small
+  \textit{White to move From this example, one can try to identify some of the common mistakes chess players at this level make while analysing positions in general and in calculation in particular.}\par\vspace{2pt}
+  \textbf{\mbox{29.~Rcf2?}}\par\vspace{2pt}
+  \sideline{\mbox{29.~Qe3} \mbox{Rc7\,\evalinf}}
+  }
+\end{minipage}\par
+\vspace{0.38cm plus 0.12cm minus 0.06cm}\par
+\needspace{8.2cm}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/d057.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{\normalsize Diagram 1-29a}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{\normalsize Game 29 --- Analysis Checkpoint}\\[0.05cm]
+  {\small
+  \textit{Black to move. TASK 1: Time to think: 10 minutes.}\par\vspace{2pt}
+  \textbf{\mbox{29\dots~Nxd5?}}\par\vspace{2pt}
+  \textbf{\mbox{30.~Rxf6}} \textbf{\mbox{Rf4!}}\par\vspace{2pt}
+  }
+\end{minipage}\par
+\vspace{0.18cm}
+{\small
+Black misses the boat completely! It so happens in a practical game that a player calculates a variation, checks it thoroughly, does not find anything wrong with it and plays it. The opponent also sees the same variations and comes to same conclusions! The funny part is that both miss something that is not so obvious at all. It is as if a deep, subconscious understanding exists among the players! Such is the case here. Both White and Black are optimistic about White's pressure on the f-file and act according to that belief.\par\vspace{2pt}
+\par\vspace{2pt}\noindent\textit{Alternate Line:} \textbf{\mbox{29\dots~Rxc4!}} looks like a blunder but.\par\vspace{2pt}
+This is the `minor' detail both players probably missed. Missing intermediate moves and missing not so obvious, long-term sacrifices are both common problems even for stronger players, and definitely at the upcoming player level. Instead of White exploiting the pin on the f6-knight, Black turns the tables via a counter-pin on the f6-rook! The tragedy for White is that, after an eventual\par\vspace{2pt}
+\textbf{\mbox{31.~Rf5}}\par\vspace{2pt}
+\sideline{\mbox{31.~R1xf4} is the the cleaner move order for White that avoids allowing Black to seize the first rank with the rook: \mbox{31\dots~exf4} \mbox{32.~Rf5} (\mbox{32\dots~Qe3+?!} \mbox{33.~Kh2} \mbox{Qg3+} \mbox{34.~Kh1} \mbox{Qe1+} \mbox{35.~Kh2} and Black has nothing better than a draw by perpetual check) \mbox{32\dots~Qxg5!} \mbox{33.~Rxg5} \mbox{g6} transposing to lines after}
+\textbf{\mbox{31\dots~Qxg5}} \textbf{\mbox{32.~Rxg5}} \textbf{\mbox{g6!}}\par\vspace{2pt}
+the rook on g5 is trapped and cannot escape from the cage. Ideally, if one can come to this point in the player's analysis in five minutes, one can be reasonably happy. While analysing positions, there are two aspects one need to take note of. One is identifying the main idea or the concept in the position, and the other is making it work -- the nitty-gritty of the variations. Some players have difficulty in spotting the main tactical idea, others have a hard time going through the move-to-move, concrete analysis, and the rest have a tough time doing both!\par\vspace{2pt}
+\sideline{\mbox{32\dots~Rxf1+} \mbox{33.~Kxf1} \mbox{g6} \mbox{34.~Be4} \mbox{Kg7} is also winning for Black after \mbox{35.~h4} \mbox{Rh8!} \mbox{36.~Bxg6} \mbox{fxg6} \mbox{37.~h5} \mbox{Rh6}}
+\textbf{\mbox{33.~Rxf4}} \textbf{\mbox{exf4}}\par\vspace{2pt}
+Black threatens to bring the king to g7 and push f7-f6 to trap the rook, so White must do something concrete instead of looking for general moves:\par\vspace{2pt}
+\textbf{\mbox{34.~Be4}}\par\vspace{2pt}
+}
+\vspace{0.38cm plus 0.12cm minus 0.06cm}\par
+\needspace{8.2cm}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/d058.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{\normalsize Diagram 1-29b}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{\normalsize Game 29 --- Analysis Checkpoint}\\[0.05cm]
+  {\small
+  \textbf{\mbox{34\dots~Kg7!}} \textbf{\mbox{35.~h4}}\par\vspace{2pt}
+  A) Black has to be careful, as the hasty C)\par\vspace{2pt}
+  }
+\end{minipage}\par
+\vspace{0.18cm}
+{\small
+\textbf{\mbox{35\dots~Re8??}}\par\vspace{2pt}
+spoils all the hard work done until now:\par\vspace{2pt}
+\sideline{\mbox{35\dots~Rh8??} \mbox{36.~Bxg6!} \mbox{fxg6} \mbox{37.~h5} \mbox{Rh6} \mbox{38.~Kf2} \mbox{Kf6} \mbox{39.~Rxg6+} \mbox{Rxg6} \mbox{40.~hxg6} \mbox{Kxg6} \mbox{41.~Kf3} \mbox{Kg5} \mbox{42.~b5!} and White wins because of zugzwang. This goes to show that accuracy and alertness are required even after one get a good position; reducing the player's alertness is not an option until the game is really over;}
+\sideline{\mbox{35\dots~Kh6?} does not work: \mbox{36.~Kf2} \mbox{Rc8} \mbox{37.~Kf3}}
+\par\vspace{2pt}\noindent\textit{Alternate Line:} \textbf{\mbox{35\dots~Kf6!}} is a nice prophylactic move, preventing tricks involving a bishop capture on g6 followed by an h-pawn advance to get the rook out of the cage. Even though White has an extra piece, his rook is never going to see the light of day. Black's rook will have a free hand to collect White's pawns one by one:\par\vspace{2pt}
+\textbf{\mbox{36.~Kg2}}\par\vspace{2pt}
+and and now: D1)\par\vspace{2pt}
+\sideline{\mbox{36.~Kf2} was suggested during blindfold analysis from the starting position. Real improvement requires curiosity toward subtle move-order nuances and verifying the concrete details that separate seemingly similar moves. \mbox{36\dots~Rh8\,\evalbb} When one look at positions casually, the difference between the moves}
+\textbf{\mbox{36\dots~Rh8}}\par\vspace{2pt}
+This is good technique: lure the white king away to the kingside and then use the e-file to penetrate with the rook:\par\vspace{2pt}
+\par\vspace{2pt}\noindent\textit{Alternate Line:} \textbf{\mbox{36\dots~Re8}} is also good enough for a win, but it gives White an interesting way to play for a counter-attack:\par\vspace{2pt}
+\textbf{\mbox{37.~Bf5!?}}\par\vspace{2pt}
+(the bishop is working very hard to give itself up to get the rook out of the cage)\par\vspace{2pt}
+\textbf{\mbox{37\dots~Re3}} \textbf{\mbox{38.~Be6!?}}\par\vspace{2pt}
+and here\par\vspace{2pt}
+\textbf{\mbox{38\dots~fxe6?}}\par\vspace{2pt}
+spoils all the hard work done so far in a single move:\par\vspace{2pt}
+\par\vspace{2pt}\noindent\textit{Alternate Line:} \textbf{\mbox{38\dots~Rxa3!}}\par\vspace{2pt}
+\textbf{\mbox{39.~Bxf7!?}} \textbf{\mbox{Kxf7}} \textbf{\mbox{40.~h5}}\par\vspace{2pt}
+and finally it looks like the white rook can escape from the cage, but.\par\vspace{2pt}
+}
+\vspace{0.38cm plus 0.12cm minus 0.06cm}\par
+\needspace{8.2cm}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/d059.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{\normalsize Diagram 1-29c}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{\normalsize Game 29 --- Analysis Checkpoint}\\[0.05cm]
+  {\small
+  \textbf{\mbox{40\dots~Rg3+!}}\par\vspace{2pt}
+  is the key move for Black in this variation:\par\vspace{2pt}
+  }
+\end{minipage}\par
+\vspace{0.18cm}
+{\small
+\textbf{\mbox{41.~Kf2}} \textbf{\mbox{gxh5}} \textbf{\mbox{42.~Rxh5}} \textbf{\mbox{Kg6!}}\par\vspace{2pt}
+This makes sure White's rook will not be able to attack the d6- and a7-pawns easily, thereby gaining precious time for Black's rook to go after White's weak pawns and establish a clear material superiority:\par\vspace{2pt}
+\sideline{\mbox{42\dots~Rxg4?} \mbox{43.~Kf3!\,\evaleq}}
+\textbf{\mbox{43.~Rh8}} \textbf{\mbox{Rb3}}\par\vspace{2pt}
+and the ending should be a win for Black. Finally, if\par\vspace{2pt}
+\textbf{\mbox{39.~dxe6}} \textbf{\mbox{Rxa3}} \textbf{\mbox{40.~e7}} \textbf{\mbox{Re3}} \textbf{\mbox{41.~b5}} \textbf{\mbox{Rxe7}} \textbf{\mbox{42.~Rd5\,\evalinf}}\par\vspace{2pt}
+and despite being two pawns down, Black is unable to take advantage of his pawns and White gets sufficient counterplay. However, Black is not obliged to take the bishop:\par\vspace{2pt}
+\textbf{\mbox{37.~Kh3}}\par\vspace{2pt}
+this would not have been possible had White played\par\vspace{2pt}
+\sideline{\mbox{37.~Kf3} (\mbox{37\dots~Re8\,\evalbb} Black will soon collect the white pawns, while the white rook remains in the cage;) \mbox{37\dots~Rxh4} \mbox{38.~Kxf4} \mbox{Rh3} \mbox{39.~a4} \mbox{Rb3} \mbox{40.~b5} \mbox{Rb4\,\evalbb} )}
+\textbf{\mbox{36.~Bxg6}} \textbf{\mbox{fxg6}} \textbf{\mbox{37.~h5\,\evalww}}\par\vspace{2pt}
+\sideline{\mbox{29\dots~Kf8?} \mbox{30.~Qh4\,\evalww} and if}
+\sideline{\mbox{29\dots~Kh8?} \mbox{30.~Rxf6\,\evalww}}
+\textbf{\mbox{30.~Qxe7}} \textbf{\mbox{Nxe7}} \textbf{\mbox{31.~Rxf7}} \textbf{\mbox{Re8}}\par\vspace{2pt}
+\sideline{\mbox{31\dots~Ng6} \mbox{32.~Bd5} \mbox{Kh7} \mbox{33.~Rxa7} \mbox{Nf4} \mbox{34.~Kh2\,\evalww}}
+\textbf{\mbox{32.~g5}}\par\vspace{2pt}
+White gets a clear advantage that he easily converted to a win. This example shows that chess is a game where the human element also plays a major role in the player's decision-making. Keeping good concentration and remaining alert throughout the game for using the not so obvious chances that come the player's way out of the blue are some of the qualities one need to cultivate consciously.\par\vspace{2pt}
+}
+\vspace{0.38cm plus 0.12cm minus 0.06cm}\par
+\addcontentsline{toc}{subsubsection}{Game 30: Sergei Tiviakov -- Sergey Karjakin (Wijk aan Zee 2006)}
+\needspace{8.2cm}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/d060.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{\normalsize Diagram 1-30}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{\normalsize Game 30: Sergei Tiviakov -- Sergey Karjakin}\\[0.02cm]
+  {\small\textit{Wijk aan Zee 2006 \textbullet\ Round 30 \textbullet\ Level 3}}\\[0.08cm]
+  {\small
+  \textit{White to move White has a big lead in development, but the price he had to pay for that is in the form of the weak e5-pawn, which is under a double attack. There seems to be no good way to defend the pawn, but upon closer inspection one can see that White indeed has a fantastic resource:}\par\vspace{2pt}
+  \textbf{\mbox{14.~h3!}} \textbf{\mbox{Bxf3}}\par\vspace{2pt}
+  \sideline{\mbox{14\dots~Bh5} (\mbox{15.~e6!?} \mbox{fxe6} \mbox{16.~Ng5} \mbox{Bxe2} \mbox{17.~Kxe2\,\evalslw}) \mbox{15.~Nd5!?} \mbox{O-O-O} \mbox{16.~e6} \mbox{fxe6} \mbox{17.~Nf4\,\evalslw}}
+  }
+\end{minipage}\par
+\vspace{0.18cm}
+{\small
+\sideline{\mbox{14\dots~Bf5} \mbox{15.~g4} \mbox{Bg6} \mbox{16.~e6\,\evalslw}}
+\textbf{\mbox{15.~e6!!}}\par\vspace{2pt}
+This turns the game upside down.\par\vspace{2pt}
+\sideline{\mbox{15.~Bxf3} \mbox{Ndxe5}}
+\textbf{\mbox{15\dots~fxe6}}\par\vspace{2pt}
+\sideline{\mbox{15\dots~Bxe2} \mbox{16.~exd7+} \mbox{Kd8} \mbox{17.~Bb6\#}}
+\textbf{\mbox{16.~Bxf3}}\par\vspace{2pt}
+White obtains a clear advantage. Karjakin came up with some creative defensive moves in the final stages of the game and escaped with a draw. Dynamic concepts form the core of sharp practical play. Attention now turns briefly to the complementary static principles: prophylaxis and piece improvement.\par\vspace{2pt}
+}
+\vspace{0.38cm plus 0.12cm minus 0.06cm}\par
+\needspace{12\baselineskip}
+\section*{Static Positions: Prophylaxis \& Piece Improvement}
+\addcontentsline{toc}{section}{Static Positions: Prophylaxis \& Piece Improvement}
+\subsection*{11. Prophylaxis}
+\addcontentsline{toc}{subsection}{11. Prophylaxis}
+In calmer positions, preventing the opponent's active plans and tactical resources before they emerge unites strategic foresight with concrete calculation.
+
+\addcontentsline{toc}{subsubsection}{Game 31: Santosh Gujrathi Vidit -- Le Quang Liem (Danzhou 2018)}
+\needspace{8.2cm}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/d061.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{\normalsize Diagram 1-31}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{\normalsize Game 31: Santosh Gujrathi Vidit -- Le Quang Liem}\\[0.02cm]
+  {\small\textit{Danzhou 2018 \textbullet\ Round 31 \textbullet\ Level 3}}\\[0.08cm]
+  {\small
+  \textit{White to move. TASK 1: How can White fight for an advantage? Time to think: 5 minutes.}\par\vspace{2pt}
+  \textbf{\mbox{20.~Qf5?}}\par\vspace{2pt}
+  This was played in the game, and White lost most of his advantages in the position.\par\vspace{2pt}
+  }
+\end{minipage}\par
+\vspace{0.18cm}
+{\small
+\sideline{\mbox{20.~Bf3?} is very tempting, but unfortunately Black has a nice tactic: \mbox{20\dots~d4!} \mbox{21.~Rxd4} \mbox{Qe5!\,\evalbb}}
+\sideline{\mbox{20.~Bxf6!} \mbox{Nxf6} \mbox{21.~g3!} are the key moves that need to be found: \mbox{21\dots~Re5} \mbox{22.~Bf3} White can follow up with the king step to g2, rerouting the c3-knight to d4 via e2, and timing the b-pawn break. White has a clear and comfortable advantage without much risk. This is mostly a prophylactic continuation, but the g2-g3 plan emerges cleanly by analysing the immediate bishop retreat to f3, and from that line one come up with an improvement. This position was chosen to highlight how interconnected positional and tactical concepts are, and how they complement each other. In modern chess, to be a good positional player, one needs to have good calculation skills too, and vice versa. The direct}
+\sideline{\mbox{20.~g3!} is also playable, transposing to similar structures as the immediate bishop thrust to f6.}
+\textbf{\mbox{20\dots~Kh8}}\par\vspace{2pt}
+The position is complex but balanced.\par\vspace{2pt}
+}
+\vspace{0.38cm plus 0.12cm minus 0.06cm}\par
+\needspace{8\baselineskip}
+\subsection*{12. Piece Improvement}
+\addcontentsline{toc}{subsection}{12. Piece Improvement}
+Activating passive or poorly placed pieces prevents fighting effectively short-handed and transforms static imbalances into decisive pressure.
+
+\addcontentsline{toc}{subsubsection}{Game 32: Leinier Dominguez Perez -- Magnus Carlsen (Opera Euro Rapid Prelim 2021)}
+\needspace{8.2cm}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/d062.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{\normalsize Diagram 1-32}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{\normalsize Game 32: Leinier Dominguez Perez -- Magnus Carlsen}\\[0.02cm]
+  {\small\textit{Opera Euro Rapid Prelim 2021 \textbullet\ Round 32 \textbullet\ Level 1}}\\[0.08cm]
+  {\small
+  \textit{White to move This is a comparatively tough position for this level. TASK 1: Find an effective mating attack against the black king. One that actually works! Not just a good looking attacking continuation. If you find the answer for this position, you can be really proud of yourself. Time to think: 10 minutes.}\par\vspace{2pt}
+  \textbf{\mbox{28.~Rd4!}}\par\vspace{2pt}
+  This move would have weaved a mating net around the black king and White would have won the game. Such moves are tough to find and evaluate correctly for players at this level. This is because the moves are not forced and it does not appear to win the game immediately. Black was better after the game continuation\par\vspace{2pt}
+  }
+\end{minipage}\par
+\vspace{0.18cm}
+{\small
+\sideline{\mbox{28.~Rh1+?} and went on to win the game with \mbox{28\dots~Kg5\,\evalslb}}
+\sideline{\mbox{28.~f4?} (\mbox{28\dots~Kh7?} \mbox{29.~Rh1+} \mbox{Kg8} \mbox{30.~Ng3\,\evalww} was given as a solution by a student. He did not check the solution for mistakes and as a result could not find out where Black can change in this variation. A good attempt though.) \mbox{28\dots~g5!\,\evalbb} Missing this defensive counter-stroke leaves Black with a decisive advantage.}
+\textbf{\mbox{28\dots~g5}}\par\vspace{2pt}
+\sideline{\mbox{28\dots~Nxb3} \mbox{29.~Rh1+} \mbox{Kg5} \mbox{30.~f4+} \mbox{Kf5} \mbox{31.~Ng3\#}}
+\textbf{\mbox{29.~Rxg4}} \textbf{\mbox{a4}}\par\vspace{2pt}
+\sideline{\mbox{29\dots~Nxb3} \mbox{30.~Nf4\,\evalww}}
+\textbf{\mbox{30.~Nf4!}}\par\vspace{2pt}
+With an unstoppable mating rook check on h1.\par\vspace{2pt}
+}
+\vspace{0.38cm plus 0.12cm minus 0.06cm}\par
+\addcontentsline{toc}{subsubsection}{Game 33: Baadur Jobava -- Glenn Flear (Tornelo Rapid 2021)}
+\needspace{8.2cm}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/d063.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{\normalsize Diagram 1-33}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{\normalsize Game 33: Baadur Jobava -- Glenn Flear}\\[0.02cm]
+  {\small\textit{Tornelo Rapid 2021 \textbullet\ Round 33 \textbullet\ Level 1}}\\[0.08cm]
+  {\small
+  \textit{White to move. TASK 1: Time to think: 3 to 5 minutes. Find a powerful continuation for White here.}\par\vspace{2pt}
+  \textbf{\mbox{31.~Na4!}}\par\vspace{2pt}
+  After this move, Black cannot defend the h7-pawn, the rook and the bishop all at the same time. Something has to give.\par\vspace{2pt}
+  }
+\end{minipage}\par
+\vspace{0.18cm}
+{\small
+\textbf{\mbox{31\dots~Rd3+}} \textbf{\mbox{32.~Kf2}} \textbf{\mbox{Rd2+}} \textbf{\mbox{33.~Kg3}}\par\vspace{2pt}
+Thus, White's king reaches safety, while all the threats from White remain.\par\vspace{2pt}
+\textbf{\mbox{33\dots~Bc8}} \textbf{\mbox{34.~Rxh7}}\par\vspace{2pt}
+}
+\vspace{0.38cm plus 0.12cm minus 0.06cm}\par
+\vspace{0.3cm}
+\begin{tcolorbox}[colback=black!3!white, colframe=black!60!white, title=Chapter Summary]
+\small\raggedright
+Dynamic and static elements coexist in nearly every practical battle. Players who cultivate both disciplined concrete calculation and patient structural judgment adapt effortlessly as positions shift between sharp forcing play and quiet strategic maneuvering.
+\end{tcolorbox}
+
+\end{document}

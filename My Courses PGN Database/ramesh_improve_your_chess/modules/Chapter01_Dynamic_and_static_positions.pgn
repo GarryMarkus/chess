@@ -1,0 +1,1568 @@
+[Event "Dynamic and Static Positions - Game 01 (Level 1)"]
+[Site "chess24.com"]
+[Date "2021.??.??"]
+[Round "1.01"]
+[White "Magnus Carlsen"]
+[Black "Maxime Vachier-Lagrave"]
+[Result "*"]
+[WhiteElo "2862"]
+[BlackElo "2784"]
+[Annotator "Chess Analysis"]
+[FEN "3r3k/2R4p/4B3/8/r1p5/2P1BK2/1b4PP/8 w - - 0 34"]
+[SetUp "1"]
+[Section "Theory"]
+[Topic "Dynamic Positions: Calculation & Attack"]
+
+{ Position given as a starting diagram. Overview — Dynamic vs. Static Positions: Positions fall broadly into two practical categories: dynamic and static. Dynamic positions feature rapid changes, concrete tactical action, pawn breaks, forcing sequences, and urgent time factors where king safety and piece activity outweigh static material parity. Static positions are calmer with fixed pawn structures, where material balance, space, and long-term structural weaknesses carry greater weight. Mastering dynamic play hinges on accurate calculation, purposeful attacking play (choosing pawns vs. pieces, targeting weaknesses, attacking from the front or flank, timing preparation vs. immediate action, and evaluating sacrifices), tactics, and forcing moves. | White to move | TASK: Time to think: 2 minutes. }
+34. Rc8 $1 { [%cal Gc7c8,Rc8d8] } ( 34. Bh6 { [%cal Be3h6] } 34... Bxc3 ) ( 34.
+Bd4+ $2
+{ was played in this online rapid game. An understandable lapse of concentration in a speed game. It helped the player get an interesting position to solve! [%csl Rh8,Rd4][%cal Re3d4,Rd4h8,Yd8d4] }
+34... Rxd4 35. cxd4 Bxd4
+{ was unclear, though Magnus won the game anyway! [%csl Bd4][%cal Bb2d4] } )
+34... Rxc8 ( 34... Ra8 { [%cal Ba4a8] } 35. Rxa8 Rxa8 36. Bd4#
+{ [%csl Rh8][%cal Be3d4,Rd4h8] } ) 35. Bd4# { [%csl Rh8][%cal Ge3d4,Rd4h8] } *
+
+[Event "Dynamic and Static Positions - Game 02 (Level 3)"]
+[Site "Berlin"]
+[Date "1993.??.??"]
+[Round "1.02"]
+[White "Frank Darnstädt"]
+[Black "Markus Schäfer"]
+[Result "*"]
+[WhiteElo "2360"]
+[BlackElo "2455"]
+[Annotator "Chess Analysis"]
+[FEN "r1bq1b1Q/pp3kp1/5np1/3pp3/8/3B1P2/PP3P1P/R1B2RK1 b - - 0 16"]
+[SetUp "1"]
+[Section "Theory"]
+[Topic "Dynamic Positions: Calculation & Attack"]
+
+{ Position given as a starting diagram. Black to move | TASK 1: Time to think: 5 to 8 minutes. }
+16... e4 $1
+{ Prophylaxis preventing the bishop sacrifice on g6. [%cal Ge5e4,Re4d3,Re4f3] }
+( 16... Nh5 $2
+{ tries to shut the white queen out of the game: [%csl Rh5][%cal Rf6h5,Yd3g6] }
+17. Bxg6+ $1 { [%csl Rf7,Gg6][%cal Gd3g6,Rg6f7,Rg6h5] } 17... Kxg6 18. Kh1
+{ (threatening to swing the rook to g1) [%cal Bg1h1] } 18... Qh4 $1
+{ [%cal Gd8h4] } ( 18... Nf6 $2
+{ – Black is not paying attention – [%csl Rf6][%cal Rh5f6,Yf1g1] } 19. Rg1+
+{ [%csl Rg6][%cal Bf1g1,Rg1g6] } 19... Kf7 20. Rxg7+ $1
+{ [%csl Rf7,Gg7][%cal Gg1g7,Rg7f7] } 20... Ke6 21. Bg5 $18 ) 19. Qxf8 Kh7 20.
+Rg1 Qh3 ( 20... Qxf2 $6 { [%cal Yh4f2] } 21. Qa3 $1 { [%cal Gf8a3] } 21... Bf5
+22. Qe3 Qxe3 23. Bxe3 d4 24. Bd2 Nf6 $14 ) 21. Qa3 $1
+{ and White gets sufficient counterplay, for example: [%cal Gf8a3] } 21... Bf5
+$1 { [%cal Gc8f5] } ( 21... Bd7 $2 { [%csl Rd7][%cal Rc8d7,Yc1d2] } 22. Bd2 Kg8
+( 22... Bc6 { [%cal Bd7c6] } 23. Rg5 d4 24. Kg1 $18 ) 23. Rg5 Rf8 24. f4 $1
+{ [%cal Gf3f4,Rf4e5] } 24... Nxf4 25. Bxf4 Rxf4 26. Qxh3 Bxh3 27. Rxe5 $16 )
+22. Bd2 Rc8 23. Rac1 d4 $1 { [%cal Gd5d4] } 24. Rxc8 d3 $1 { [%cal Gd4d3] } 25.
+Rcc1 Qxf3+ { [%csl Rh1][%cal Bh3f3,Rf3h1] } 26. Rg2 Bh3 27. Rg1 Bxg2+
+{ [%csl Rh1][%cal Bh3g2,Rg2h1] } 28. Rxg2 Nf4 29. Bxf4 Qd1+ $10
+{ [%csl Rh1][%cal Bf3d1,Rd1h1] } ) 17. fxe4 ( 17. Bc2 { [%cal Bd3c2] } 17...
+Nh5 $19 ) ( 17. Be2 $5 { [%cal Yd3e2] } 17... Nh5 $1 { [%cal Gf6h5] } 18. Rd1 (
+18. Be3 { [%cal Bc1e3] } 18... Qh4 $19 ) 18... Be6 $1 { [%cal Gc8e6] } ( 18...
+Qh4 $2 { [%csl Rh4][%cal Rd8h4,Yd1d5] } 19. Rxd5 Be6 20. Bg5 $1
+{ [%cal Gc1g5,Rg5h4] } 20... Qh3 21. Bc4 $1 $16 { [%cal Ge2c4] } ) 19. f4 ( 19.
+fxe4 $6 { [%cal Yf3e4] } 19... Qh4 $1 { [%cal Gd8h4,Rh4e4] } 20. Bxh5 gxh5 $19
+) 19... Qh4 20. f5 $5
+{ [Critical Checkpoint: Black to move | TASK 2: Time to think: 8 to 10 minutes.] [%cal Yf4f5,Rf5e6] }
+20... Kf6 $3 { [%cal Gf7f6,Rf6f5] } ( 20... Bxf5 $2
+{ [%csl Rf5][%cal Re6f5,Yd1d5] } 21. Rxd5 $18 ) ( 20... Bd6 $5 { [%cal Yf8d6] }
+21. fxg6+ { [%csl Rf7][%cal Bf5g6,Rg6f7] } 21... Kxg6 22. Qxh5+
+{ [%csl Rg6][%cal Bh8h5,Rh5g6] } 22... Qxh5 23. Bxh5+
+{ [%csl Rg6][%cal Be2h5,Rh5g6] } 23... Kxh5 24. Be3 $13 ) 21. Qh7 ( 21. fxg6
+{ [%cal Bf5g6] } 21... Bg4 $1 { [%cal Ge6g4,Rg4e2] } 22. Rxd5 Bxe2 23. Bg5+
+{ [%csl Rf6][%cal Bc1g5,Rg5f6] } 23... Qxg5+ { [%csl Rg1][%cal Bh4g5,Rg5g1] }
+24. Rxg5 Kxg5 25. Rc1 Rd8 $19
+{ the white queen is not going to join the game anytime soon! [%cal Ba8d8] } )
+( 21. Bxh5 { [%cal Be2h5] } 21... gxh5 $19 ) 21... Kxf5 $1
+{ (only with this king walk can Black keep the advantage! [%csl Gf5][%cal Gf6f5] }
+( 21... Bxf5 $2 { [%csl Rf5][%cal Re6f5,Yd1d5] } 22. Rxd5 Ke6 $1
+{ [%cal Gf6e6,Re6d5] } 23. Qg8+ { [%csl Re6][%cal Bh7g8,Rg8e6] } 23... Kf6 24.
+Be3 Nf4 25. Bd4+ { [%csl Rf6][%cal Be3d4,Rd4f6] } 25... Kg5 26. Be3 Kf6 27.
+Bd4+ $10 { [%csl Rf6][%cal Be3d4,Rd4f6] } ) 22. Bxh5 Qxh5 23. Qxh5+
+{ [%csl Rf5][%cal Bh7h5,Rh5f5] } 23... gxh5 24. Be3 Bd6 $19 ) 17... Nh5 $1
+{ B) [%cal Gf6h5] } 18. Be3 $6 { [%cal Yc1e3] } ( 18. exd5 $5
+{ [Critical Checkpoint: Black to move | TASK 3: Time to think: 5 minutes.] A2) [%csl Yd5][%cal Ye4d5] }
+18... Qh4 $6 { [%cal Yd8h4] } ( 18... Qxd5 $1
+{ is the other option, but the next move should be found and assessed properly: [%csl Gd5][%cal Gd8d5,Rd5d3] }
+19. Rd1 Qe6 $3 { and Black retains a strong attack, for example [%cal Gd5e6] }
+20. Be3 Qg4+ { [%csl Rg1][%cal Be6g4,Rg4g1] } 21. Kh1 ( 21. Kf1
+{ [%cal Bg1f1] } 21... Qh4 $19 ) 21... b5 $19 ) ( 18... Qf6 $1 { [%cal Gd8f6] }
+19. Qh7 Bd6 $19 ) 19. Bxg6+ $1 { [%csl Rf7,Gg6][%cal Gd3g6,Rg6f7] } 19... Kxg6
+20. Qxf8 Bf5 $5 { [%cal Yc8f5] } 21. Qa3 $1 { [%cal Gf8a3] } ( 21. Qd6+ $2
+{ [%csl Rg6,Rd6][%cal Rf8d6,Rd6g6,Yg6h7] } 21... Kh7 22. f3 Re8 $19 ) 21...
+Qg4+ { [%csl Rg1][%cal Bh4g4,Rg4g1] } 22. Kh1 $10 ) ( 18. Qh7 { [%cal Bh8h7] }
+18... Qh4 $19 ) ( 18. e5 $5
+{ is probably the best defence. This position notably also arose in a 2014 correspondence game. [%cal Ye4e5] }
+18... Qh4 19. Bxg6+ { [%csl Rf7][%cal Bd3g6,Rg6f7] } 19... Kxg6 20. Qxf8 Qg4+
+{ [%csl Rg1][%cal Bh4g4,Rg4g1] } 21. Kh1 Bf5 22. Qa3 Qe2 $1
+{ [%cal Gg4e2,Re2f1,Re2e5] } 23. Rg1+ { [%csl Rg6][%cal Bf1g1,Rg1g6] } 23...
+Kh7 24. f3 Bd3 $1 { [%cal Gf5d3] } 25. Bg5 Qxf3+
+{ [%csl Rh1][%cal Be2f3,Rf3h1] } 26. Rg2 Rf8
+{ 0-1, Jarabinsky-Postupa, cr 2014. [%cal Ba8f8] } ) 18... Qh4 19. f3 Bh3 $1
+{ [%cal Gc8h3,Rh3f1] } ( 19... Bd6 $2 { [%csl Rd6][%cal Rf8d6,Yf1f2] } 20. Rf2
+$18 ) 20. Qh7
+{ [Critical Checkpoint: Black to move | TASK 4: Time to think: 5 minutes.] [%cal Gh8h7] }
+( 20. Rf2 { [%cal Bf1f2] } 20... Bc5 $19 ( 20... Bd6 $2
+{ [%csl Rd6][%cal Rf8d6,Yh8a8] } 21. Qxa8 Bxh2+
+{ [%csl Rg1][%cal Bd6h2,Rh2g1] } 22. Kxh2 $1 $18 { [%csl Gh2][%cal Gg1h2] } ) )
+20... Bc5 $1 { [%cal Gf8c5,Rc5e3] } 21. Bxc5 Qg5+
+{ [%csl Rg1][%cal Gh4g5,Rg5g1] } 22. Kf2 Qd2+ { [%csl Rf2][%cal Gg5d2,Rd2f2] }
+23. Be2 Nf4 $1 { [%cal Gh5f4] } ( 23... d4 $2 { [%csl Rd4][%cal Rd5d4,Ya1d1] }
+24. Rad1 Qe3+ { [%csl Rf2][%cal Bd2e3,Re3f2] } 25. Ke1 $18 ) 24. Kg3 ( 24. Rfe1
+{ [%cal Bf1e1] } 24... Nd3+ { [%csl Rf2][%cal Bf4d3,Rd3f2] } 25. Kg3 Qg5+
+{ [%csl Rg3][%cal Bd2g5,Rg5g3] } 26. Kxh3 Nf4# { [%csl Rh3][%cal Bd3f4,Rf4h3] }
+) 24... Bxf1 ( 24... Qxe2 $2 { [%csl Re2][%cal Rd2e2,Yf1f2] } 25. Rf2 $18 ) 25.
+Bxf1 Nh5+ { [%csl Rg3][%cal Gf4h5,Rh5g3] } 26. Kh3 Rc8 ( 26... Qg5 $1
+{ [%cal Gd2g5] } 27. Bd6 Qf6 $1 { [%cal Gg5f6,Rf6d6,Rf6f3] } ( 27... Nf6 $4
+{ [%csl Rf6][%cal Rh5f6,Yh7h4] } 28. Qh4 Qg1 29. e5 g5 30. e6+
+{ [%csl Rf7][%cal Be5e6,Re6f7] } 30... Kxe6 31. Re1+
+{ [%csl Re6][%cal Ba1e1,Re1e6] } ) 28. Bg3 Qxf3 29. Rc1 Rc8 ( 29... Rh8
+{ [%cal Ba8h8] } 30. Qxh8 ( 30. Rc7+ { [%csl Rf7][%cal Bc1c7,Rc7f7] } 30... Kf6
+31. e5+ { [%csl Rf6][%cal Be4e5,Re5f6] } 31... Kg5 $19 ) 30... Nf4+
+{ [%csl Rh3][%cal Bh5f4,Rf4h3] } 31. Kh4 g5+ { [%csl Rh4][%cal Bg6g5,Rg5h4] }
+32. Kxg5 Ne6+ { [%csl Rg5][%cal Bf4e6,Re6g5] } 33. Kh4 g5+
+{ [%csl Rh4][%cal Bg7g5,Rg5h4] } 34. Kh3 Nf4# { [%csl Rh3][%cal Be6f4,Rf4h3] }
+) 30. Rxc8 Qxf1+ { [%csl Rh3][%cal Bf3f1,Rf1h3] } 31. Kh4 Qf6+
+{ [%csl Rh4][%cal Bf1f6,Rf6h4] } 32. Kh3 Qe6+ { [%csl Rh3][%cal Bf6e6,Re6h3] }
+33. Kg2 Qxc8 34. exd5 Qc2+ { [%csl Rg2][%cal Bc8c2,Rc2g2] } 35. Kf3 Qd3+
+{ [%csl Rf3][%cal Bc2d3,Rd3f3] } 36. Kf2 Qd2+ $19
+{ [%csl Rf2][%cal Bd3d2,Rd2f2] } ) ( 26... Nf6 { [%cal Bh5f6] } 27. Qh4 g5 28.
+Qf2 $18 ) 27. Bd6 ( 27. b4 { [%cal Bb2b4] } 27... Rxc5 ( 27... Qc3
+{ [%cal Bd2c3] } ) 28. bxc5 Qg5 ) 27... Nf6 $1
+{ The drawback of placing the bishop on d6 is that it allows the black queen to invade via f2. [%cal Gh5f6,Rf6h7] }
+28. Qh4 g5 29. Qg3 ( 29. Bf4 { [%cal Bd6f4] } 29... gxf4 ) 29... Rh8+
+{ White resigned. A nice attacking effort from Black! [%csl Rh3][%cal Gc8h8,Rh8h3] }
+*
+
+[Event "Dynamic and Static Positions - Game 03 (Level 3)"]
+[Site "Heviz"]
+[Date "2008.??.??"]
+[Round "1.03"]
+[White "Zoltan Almasi"]
+[Black "Victor Mikhalevski"]
+[Result "1-0"]
+[WhiteElo "2667"]
+[BlackElo "2632"]
+[Annotator "Chess Analysis"]
+[FEN "r3r1k1/1qp1bpp1/p3n2p/1n2P3/Q3N2P/4BN2/1P3PP1/2RR2K1 w - - 0 21"]
+[SetUp "1"]
+[Section "Theory"]
+[Topic "Dynamic Positions: Calculation & Attack"]
+
+{ Position given as a starting diagram. White to move | TASK 1: Time to think: 10 minutes. A player should first try to assess the position before embarking on the analysis. White has completed his development, his piece coordination is better, and there is potential for an attack against Black’s king. Black’s pieces are scattered and not in harmony, and his queenside pawn structure is broken. }
+21. Ng3 $1 { [%cal Ge4g3] } ( 21. Nf6+ $5
+{ is a very tempting continuation for White. In training at least, a player should try to go as deep as possible before coming to a clear conclusion as there is no limitation of time pressure related to winning and losing or the fear of losing points. The only limitation could be the player's lack of motivation to improve the player's chess strength by investing the player's time, energy and effort. Deep, disciplined calculation is needed here to establish the objective evaluation. [%csl Rg8][%cal Ye4f6,Rf6g8,Rf6e8] }
+21... gxf6
+{ is the critical continuation, of course. After [%csl Bf6][%cal Bg7f6] } 22.
+Qg4+
+{ a player should pause a little and realise that Black has several options or at least that his reply is not forced. Once the move a player is analysing for Black is refuted subsequently, a player should come back to this point and consider other possibilities for Black and refute them all. Alternatively, one can make a list and eliminate the easily-refutable moves first and then focus more effort on refuting the main line. B) [%csl Rg8][%cal Ba4g4,Rg4g8] }
+22... Ng7 $2
+{ is the move that can be refuted with the least effort: [%csl Rg7][%cal Re6g7] }
+( 22... Kh7 $2
+{ can be refuted in multiple ways: B1) [%csl Rh7][%cal Rg8h7,Yg4h5] } 23. Qh5 (
+23. Qf5+ { [%csl Rh7][%cal Bg4f5,Rf5h7] } 23... Kg7 24. exf6+
+{ [%csl Rg7][%cal Be5f6,Rf6g7] } 24... Bxf6 25. Bxh6+
+{ [%csl Rg7][%cal Be3h6,Rh6g7] } 25... Kxh6 26. Qxf6+
+{ [%csl Rh6][%cal Bf5f6,Rf6h6] } 26... Kh7 27. Qxf7+
+{ [%csl Rh7][%cal Bf6f7,Rf7h7] } 27... Ng7 28. Rd7
+{ White wins easily in both cases. [%cal Bd1d7] } ) 23... Qe4 ( 23... Kg8
+{ [%cal Bh7g8] } 24. Rc4 $18 ) 24. Qxf7+ { [%csl Rh7][%cal Bh5f7,Rf7h7] } 24...
+Ng7 25. exf6 { or [%csl Bf6][%cal Be5f6] } ) ( 22... Kh8
+{ Having eliminated the other two options for Black, one can conclude that this is the main line, and if one can refute this too, the knight sacrifice on f6 is winning for White. If a player is not able to find a win against the king retreat to h8, a player should conclude that the knight sacrifice on f6 is not winning for White and look for alternatives on move 21. C1) [%cal Bg8h8] }
+23. Qh5
+{ [Critical Checkpoint: Black to move | TASK 2: Time to think: 3 to 5 minutes.] [%cal Bg4h5] }
+( 23. Bxh6 { [%cal Be3h6] } 23... Rg8
+{ most 2100 level students gave [%cal Be8g8] } ( 23... Bf8 $2
+{ as the main defence when they were analysing from the initial position. They completely missed or underestimated the defensive rook lift along the g-file to g6; [%csl Rf8][%cal Re7f8,Yh6f8] }
+24. Bxf8 Rxf8 25. Rc4 { will end in checkmate soon [%cal Bc1c4] } ) 24. Qh5 Rg6
+$1 { [%cal Gg8g6] } ( 24... Qe4 $2 { [%csl Re4][%cal Rb7e4,Ye5f6] } 25. exf6
+Bxf6 26. Bg5+ $18 { [%csl Rh8][%cal Bh6g5,Rh5h8] } ) 25. Rd7 $1
+{ (White is throwing everything at Black’s king; [Critical Checkpoint: Black to move | TASK 5: Time to think: 3 to 5 minutes.] C21) [%cal Gd1d7,Rd7e7] }
+( 25. Bf8+ $2
+{ is tempting and greedy and it does not work: [%csl Rh8,Rf8][%cal Rh6f8,Rh5h8,Yh8g8] }
+25... Kg8 26. Bxe7 Rxg2+ $1 $19 { [%csl Rg1,Gg2][%cal Gg6g2,Rg2g1] } ) 25...
+Re8 $2
+{ is the most obvious move and so it is wrong! One of the common bad habits most upcoming players have is their complete trust in obvious moves. Best moves are found by those who can overcome this impulsiveness. Players must train themselves to look beyond the most obvious continuation. The learning is in the details! [%csl Re8][%cal Ra8e8] }
+( 25... Nbd4 $1
+{ A fantastic defensive resource! In tough situations, it is important to not panic and lose the battle due to the player's emotions. The position yields to somehow collect the player's thoughts, calm ourselves and keep finding tough resources. [%cal Gb5d4] }
+26. Bg5+ $5 { [%csl Rh8][%cal Yh6g5,Rh5h8] } ( 26. Rcxc7 { [%cal Bc1c7] } 26...
+Qxf3 ) ( 26. Rc3 $13 { [%cal Bc1c3] } ) 26... Kg8 27. Nxd4
+{ C222) [%csl Bd4][%cal Bf3d4] } 27... fxg5
+{ [Critical Checkpoint: White to move | TASK 6: Time to think: 3 to 5 minutes.] [%cal Bf6g5] }
+( 27... Nf4 $4 { [%csl Rf4][%cal Re6f4,Yh5g4] } 28. Qg4 $18 ) ( 27... Nxd4 $1
+{ [%csl Gd4][%cal Ge6d4] } 28. Rxe7 fxg5 $1 { [%csl Gg5][%cal Gf6g5] } 29.
+Rcxc7 Qe4 30. Rxf7 Ne2+ { [%csl Rg1][%cal Bd4e2,Re2g1] } 31. Kf1 $1
+{ [%cal Gg1f1] } ( 31. Kh2 $2 { [%csl Rh2][%cal Rg1h2,Ye4h4] } 31... Qxh4+ $17
+{ [%csl Rh2][%cal Be4h4,Rh4h2] } ) 31... Qb1+ { [%csl Rf1][%cal Be4b1,Rb1f1] }
+32. Kxe2 Qe4+ { [%csl Re2][%cal Bb1e4,Re4e2] } ( 32... Qxb2+ $2
+{ [%csl Re2,Rb2][%cal Rb1b2,Rb2e2,Ye2f3] } 33. Kf3 $1 $18 { [%cal Ge2f3] } )
+33. Kd2 Rd8+ { [%csl Rd2][%cal Ba8d8,Rd8d2] } 34. Rfd7 $1
+{ [%cal Gf7d7,Rd7d8] } ( 34. Rcd7 { [%cal Bc7d7] } 34... Qb4+ $10
+{ [%csl Rd2][%cal Be4b4,Rb4d2] } ) 34... Qf4+ $1
+{ [%csl Rd2][%cal Ge4f4,Rf4d2,Rf4e5] } 35. Ke1 Qe4+
+{ [%csl Re1][%cal Bf4e4,Re4e1] } 36. Qe2 Qb1+ $10
+{ [%csl Re1][%cal Be4b1,Rb1e1] } ) 28. Nc6 $1 { [%cal Gd4c6,Rc6e7] } ( 28. Nxe6
+$2 { [%csl Re6][%cal Rd4e6,Yg6e6] } 28... Rxe6 $10 ) 28... Bf8 29. Qf3 $18 )
+26. exf6 Bxf6 27. Rxf7 ) 23... Qe4 $1 { [%cal Gb7e4] } 24. Qxf7
+{ and now: C12) [%csl Bf7][%cal Bh5f7] } ( 24. exf6 { [%cal Be5f6] } 24... Bd6
+$1 { [%cal Ge7d6] } 25. Bxh6 Qh7 $132 ) 24... Rg8 $2 { [%csl Rg8][%cal Re8g8] }
+( 24... Qf5 $2 { [%csl Rf5][%cal Re4f5,Ye3h6] } 25. Bxh6 Bf8 ( 25... Rg8
+{ [%cal Be8g8] } 26. Qxe7 Qxf3 27. Bg5 $1 $18
+{ is very similar to the variation above [%cal Gh6g5] } ) 26. Bg5 $1
+{ [%cal Gh6g5] } 26... Nxg5 27. hxg5
+{ such is the dominating nature of his position [%csl Bg5][%cal Bh4g5] } 27...
+Re7 ( 27... Qh7 { [%cal Bf5h7] } 28. Qxf6+ { [%csl Rh8][%cal Bf7f6,Rf6h8] }
+28... Bg7 29. Qc6
+{ and among other things, White has time for threats like advancing the g-pawn, stepping the king to g2, and lifting the rook to h1 [%cal Bf6c6] }
+) 28. Qxf6+ { [%csl Rh8][%cal Bf7f6,Rf6h8] } 28... Qxf6 29. gxf6
+{ and the two pawns will soon win the game for White; [%csl Bf6][%cal Bg5f6] }
+) ( 24... Qg4 $1 { and now: C132) [%cal Ge4g4] } 25. Bxh6 $2
+{ [%csl Rh6][%cal Re3h6,Ye8g8] } ( 25. exf6 $2 { [%csl Rf6][%cal Re5f6,Yb5d6] }
+25... Nd6 $19 ) ( 25. Rd7 $1 { [%cal Gd1d7] } 25... Rg8 $1
+{ [Critical Checkpoint: White to move | TASK 4: Time to think: 3 to 5 minutes.] [%cal Ge8g8] }
+( 25... Nf4 $4 { [%csl Rf4][%cal Re6f4,Ye3f4] } 26. Bxf4 Qxd7 27. exf6 $18 )
+26. Ng5 $1 { [%cal Gf3g5] } 26... Nxg5 $1 { [%csl Gg5][%cal Ge6g5,Rg5f7] } (
+26... hxg5 $2 { [%csl Rg5][%cal Rh6g5,Yd7e7] } 27. Rxe7 Rg7 28. Qxf6 $18 ) 27.
+Bxg5 $1 { [%csl Gg5][%cal Ge3g5,Rg5h6] } ( 27. Qxe7 $2
+{ not giving up the queen for insufficient compensation [%csl Re7][%cal Rf7e7,Yg5f3] }
+27... Nf3+ $1 { [%csl Rg1][%cal Gg5f3,Rf3g1,Rf3h4] } ( 27... Nh3+ $6
+{ [%csl Rg1][%cal Yg5h3,Rh3g1] } 28. Kf1 Qxg2+ { [%csl Rf1][%cal Bg4g2,Rg2f1] }
+29. Ke1 Qg1+ { [%csl Re1][%cal Bg2g1,Rg1e1] } 30. Kd2 Qg7 31. exf6 $10 ) (
+27... Qe6 $4 { Loses cleanly to the queen capture. } ) 28. Kf1 Qxg2+
+{ [%csl Rf1][%cal Bg4g2,Rg2f1] } 29. Ke2 Qg6 $1 { [%cal Gg2g6] } 30. h5 Qf5 31.
+Qxf6+ { [%csl Rh8][%cal Be7f6,Rf6h8] } 31... Qxf6 32. exf6 Ng5
+{ and Black retains good winning chances [%cal Bf3g5] } ) ( 27. Qe6 $4
+{ Loses cleanly to the queen capture. } ) 27... Rg7 ( 27... Qxd7 $5
+{ [%cal Yg4d7] } 28. Bxf6+ { [%csl Rh8][%cal Bg5f6,Rf6h8] } 28... Bxf6 29. Qxd7
+Bxe5 $13 ) 28. Qd5 fxg5 $5 { [%cal Yf6g5,Rg5h4] } ( 28... Rag8 $4
+{ [%csl Rg8][%cal Ra8g8,Ye5f6] } 29. exf6 $18 ) ( 28... Rf8 $2
+{ [%csl Rf8][%cal Ra8f8,Yg5h6] } 29. Bxh6 $18 ) ( 28... hxg5 $5
+{ [%cal Yh6g5,Rg5h4] } 29. exf6 Bxf6 30. Qxa8+ { [%csl Rh8][%cal Bd5a8,Ra8h8] }
+30... Kh7 31. Rxg7+ { [%csl Rh7][%cal Bd7g7,Rg7h7] } 31... Kxg7 32. Qxa6 Qf5
+$13 ) 29. Qxa8+ { [%csl Rh8][%cal Bd5a8,Ra8h8] } 29... Kh7 30. Qd5 $1
+{ [%cal Ga8d5] } ( 30. Rd3 $4 { [%csl Rd3][%cal Rd7d3,Yg5h4] } 30... gxh4 31.
+Qd5 c5 $19 ) 30... gxh4 31. Qd3+ { [%csl Rh7][%cal Bd5d3,Rd3h7] } ( 31. Rc4
+{ [%cal Bc1c4] } 31... Qf5 32. Qe4 $10 ) 31... Kh8 32. Qd5 $10 ) 25... Rg8 $1
+{ [%cal Ge8g8] } ( 25... Qg8 $2 { [%csl Rg8][%cal Rg4g8,Yf7h5] } 26. Qh5 $18 )
+26. Ne1 Rae8 27. Rd7 Nd8 $5
+{ [Critical Checkpoint: White to move | TASK 3: Time to think: 3 to 5 minutes.] [%cal Ye6d8,Rd8f7] }
+( 27... Nbd4 { [%cal Bb5d4] } ) 28. Bg7+ $1 { [%csl Rh8][%cal Gh6g7,Rg7h8] }
+28... Qxg7 ( 28... Kh7 $5 { [%cal Yh8h7] } 29. Rxd8 $1
+{ [%csl Gd8][%cal Gd7d8] } 29... Rxg7 ( 29... Bxd8 $2
+{ [%csl Rd8][%cal Re7d8,Yg7f6] } 30. Bxf6+ { [%csl Rh7][%cal Bg7f6,Rf7h7] }
+30... Kh6 31. Rc6 $1 $18 { [%cal Gc1c6,Rc6a6] } ) 30. Qxe8 Bxd8 31. Qxd8 Nd4
+$10 ) 29. Qh5+ { [%csl Rh8][%cal Bf7h5,Rh5h8] } 29... Qh7 30. Qxh7+
+{ [%csl Rh8][%cal Bh5h7,Rh7h8] } 30... Kxh7 31. exf6 $13 ) 25. Qxe7 Qxf3 26.
+Bg5 $1 $18
+{ a very pretty move, refuting the rook swing to g8; [%cal Ge3g5,Rg5h6] } ) 23.
+Bxh6 Bf8 24. Bxg7 Bxg7 25. exf6 $18
+{ Once one eliminate such easily-refutable moves, it makes the player's job easier. There will be less clutter in the player's mind and one will have a clear sense of direction where a player should focus more; [%csl Bf6][%cal Be5f6] }
+) 21... Red8 22. Qg4 Kh8 23. Qh5 Kg8 24. Rxd8+ $1
+{ [%csl Rg8,Gd8][%cal Gd1d8,Rd8g8] } ( 24. Bxh6 $1 { [%csl Gh6][%cal Ge3h6] }
+24... gxh6 ( 24... Rxd1+ { [%csl Rg1][%cal Bd8d1,Rd1g1] } 25. Rxd1 gxh6 26. Nf5
+$18 ) 25. Nf5 Bf8 26. Rxd8 Nxd8 ( 26... Rxd8 { [%cal Ba8d8] } 27. Rc4 $1
+{ [%cal Gc1c4] } 27... Nbd4 28. N3xd4 Nxd4 29. Nxd4 $18 ) 27. Rc4 Qb6 28. Rg4+
+{ [%csl Rg8][%cal Bc4g4,Rg4g8] } 28... Kh8 29. Rg3 $5 { [%cal Yg4g3] } 29...
+Qe6 30. Qg4 ( 30. Nh2 $1 { [%cal Gf3h2] } 30... Qxe5 31. Qg4 ) 30... Qg6 31.
+Qe4 Qc6 32. Qf4 Ne6 33. Qg4 Bg7 34. Nxg7 Rg8
+{ [Critical Checkpoint: White to move | TASK 7: Time to think: 3 to 5 minutes.] [%cal Ba8g8] }
+35. Ng5 $1 { [%cal Gf3g5,Rg5f7] } 35... Nxg5 ( 35... hxg5 { [%cal Bh6g5] } 36.
+Nxe6 $18 ) 36. Nf5 $1 { [%cal Gg7f5] } 36... Qe6 37. Qf4 $1 { [%cal Gg4f4] }
+37... Nh7 38. Rxg8+ { [%csl Rh8][%cal Bg3g8,Rg8h8] } 38... Kxg8 39. Qg4+
+{ [%csl Rg8][%cal Bf4g4,Rg4g8] } 39... Kf8 40. Qg7+
+{ [%csl Rf8][%cal Bg4g7,Rg7f8] } 40... Ke8 41. Qxh7 $18 ) 24... Rxd8 25. Bxh6
+$2
+{ This keeps the c4-square open for rook maneuvers; [Critical Checkpoint: Black to move | TASK 8: Time to think: 3 to 5 minutes.] [%csl Rh6][%cal Re3h6] }
+( 25. Nf5 { [%cal Bg3f5] } 25... Bf8 26. Rc4 $1 $18 { [%cal Gc1c4] } ) 25...
+gxh6 $2 { [%csl Rh6][%cal Rg7h6] } ( 25... Nbd4 $1 { [%cal Gb5d4] } 26. Nxd4
+Rxd4 27. Nf5 g6 $1 { [%cal Gg7g6,Rg6h5,Rg6f5] } 28. Nxe7+
+{ [%csl Rg8][%cal Bf5e7,Re7g8] } 28... Kh7 29. Qe2 Kxh6 $13 ) 26. Nf5 ( 26. Rc4
+$2 { [%csl Rc4][%cal Rc1c4,Yb7d5] } 26... Qd5 27. Rg4+
+{ [%csl Rg8][%cal Bc4g4,Rg4g8] } 27... Kf8 28. Qxh6+
+{ [%csl Rf8][%cal Bh5h6,Rh6f8] } 28... Ke8 $13 ) 26... Bf8 27. Rc4 $1
+{ [%cal Gc1c4] } 27... Rd7 ( 27... Nbd4 { [%cal Bb5d4] } 28. N3xd4 Nxd4 29.
+Nxd4 Qe4 30. Rxc7 $18 ) 28. Nxh6+ { [%csl Rg8][%cal Gf5h6,Rh6g8] } 28... Bxh6
+29. Qxh6 ( 29. Rg4+ { [%csl Rg8][%cal Bc4g4,Rg4g8] } 29... Bg7 30. Ng5 Rd1+
+{ [%csl Rg1][%cal Bd7d1,Rd1g1] } 31. Kh2 Bxe5+ { [%csl Rh2][%cal Bg7e5,Re5h2] }
+32. f4 Bxf4+ { [%csl Rh2][%cal Be5f4,Rf4h2] } ) 29... Nbd4 30. Nxd4 Nxd4
+{ [Critical Checkpoint: White to move | TASK 9: Time to think: 3 minutes.] [%cal Ge6d4] }
+31. e6 $1
+{ The finishing touch to a beautiful attacking effort from White. [%cal Ge5e6,Re6d7] }
+31... Rd5 ( 31... fxe6 { [%cal Bf7e6] } 32. Rxd4 $1
+{ [%csl Gd4][%cal Gc4d4,Rd4d7] } 32... Rxd4 33. Qg6+
+{ [%csl Rg8][%cal Bh6g6,Rg6g8] } 33... Kf8 34. Qf6+ $18
+{ [%csl Rf8][%cal Bg6f6,Rf6f8] } ) 32. exf7+ { [%csl Rg8][%cal Ge6f7,Rf7g8] }
+32... Kxf7 33. Rxc7+ { 1-0 [%csl Rf7,Gc7][%cal Gc4c7,Rc7f7] } 1-0
+
+[Event "Dynamic and Static Positions - Game 04 (Level 4)"]
+[Site "Karlsruhe"]
+[Date "2020.??.??"]
+[Round "1.04"]
+[White "Georg Meier"]
+[Black "Thomas Koch"]
+[Result "*"]
+[WhiteElo "2622"]
+[BlackElo "2461"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Dynamic Positions: Calculation & Attack"]
+
+{ [Chapter 1: Dynamic and static positions (Part 1) — Game 4 (Level 4)] } 1.
+Nf3 c5 2. c4 Nf6 3. Nc3 b6 4. g3 Bb7 5. Bg2 g6 6. O-O Bg7 7. d4 cxd4 8. Qxd4 d6
+9. Rd1 Nbd7 10. Be3 O-O 11. Qh4 Rc8 12. Rac1 Re8 $6 { [%cal Yf8e8] } 13. b3 a6
+14. Bh3 Rb8 15. Nd5 Nxd5 16. cxd5 Nf6 17. Bh6 $1 $14 { A) [%cal Ge3h6] } 17...
+Bxd5 $6
+{ [Critical Checkpoint: White to move | TASK 1: Find the best continuation for White. Time to think: 10 minutes.] [%cal Yb7d5] }
+( 17... b5 $5 { is probably the best for Black: [%cal Yb6b5] } 18. e4 Qa5 19.
+Nd4 Qxa2 20. Bxg7 Kxg7 21. Qf4 Qa5 22. g4 $1 { [%cal Gg3g4] } 22... h6 23. g5
+hxg5 24. Qxg5 $6 { [%cal Yf4g5] } 24... Rh8 25. Nf5+
+{ [%csl Rg7][%cal Bd4f5,Rf5g7] } 25... Kf8 26. Nxe7 Ne8 27. Bc8 $1
+{ [%cal Gh3c8] } 27... Bxc8 28. Nxc8 Qb4 $1 { [%cal Ga5b4,Rb4e4,Rb4b3] } 29.
+Qe3 Rh4 ) ( 17... Nxd5 $2 { [%csl Rd5][%cal Rf6d5,Yh6g7] } 18. Bxg7 Kxg7 19.
+Rxd5 Bxd5 20. Qd4+ { [%csl Rg7][%cal Bh4d4,Rd4g7] } ) 18. Ng5 $1
+{ B) [%cal Gf3g5] } ( 18. Rxd5 $5
+{ is very tempting, but with correct play, Black can reach a position where his defensive chances are not worse: [%csl Yd5][%cal Yd1d5] }
+18... Nxd5
+{ and now: A) Some students fell for B) And others for [%csl Bd5][%cal Bf6d5] }
+19. Be6 $4 { [%csl Re6][%cal Rh3e6,Yg7f6] } ( 19. Ng5 $2
+{ [%csl Rg5][%cal Rf3g5,Yg7f6] } 19... Bf6 $1 $19 { [%cal Gg7f6] } ( 19... Nf6
+$2 { [%csl Rf6][%cal Rd5f6,Yh6g7] } 20. Bxg7 Kxg7 21. Be6 ) ) ( 19. Bxg7
+{ [%cal Bh6g7] } 19... Kxg7 20. Be6 $1 { [%cal Gh3e6,Re6d5] } ( 20. Ng5
+{ [%cal Bf3g5] } 20... h6 $19 ) 20... Nf6 ( 20... fxe6 { [%cal Bf7e6] } 21. Ng5
+{ – Black cannot defend against both the threats – [%cal Bf3g5] } 21... Qd7 22.
+Qxh7+ { [%csl Rg7][%cal Bh4h7,Rh7g7] } 22... Kf6 23. Ne4+
+{ [%csl Rf6][%cal Bg5e4,Re4f6] } 23... Ke5 24. f4+
+{ [%csl Re5][%cal Bf2f4,Rf4e5] } 24... Kd4 25. Rc4+
+{ [%csl Rd4][%cal Bc1c4,Rc4d4] } 25... Ke3 26. Qh3 $18 ) ( 20... h6
+{ [%cal Bh7h6] } 21. Bxd5 $16 ) 21. Ng5 Rf8 22. Bxf7 Qd7 $1 { [%cal Gd8d7] }
+23. Rc7 $1 { [%cal Gc1c7,Rc7d7] } 23... Qg4 24. Rxe7 Qxh4 25. gxh4 Kh8 26. Be6
+( 26. e4 { [%cal Be2e4] } 26... h6 27. Ne6 Rfc8 28. Bxg6 Rg8 29. h5 Rbe8 30.
+Rxe8 Nxe8 ) 26... d5 $1 { [%cal Gd6d5] } ( 26... Rbe8 { [%cal Bb8e8] } 27. Ra7
+$14 ) 27. a4 $1 { [%cal Ga2a4] } 27... Rfe8 ( 27... b5 { [%cal Bb6b5] } 28. a5
+Rbe8 29. Ra7 $18 ) 28. Rf7 h6 29. Rxf6 hxg5 30. hxg5 Kg7 $14 ) 19... Bf6 $1
+{ [%cal Gg7f6,Rf6h4] } ) ( 18. Bxg7 { [%cal Bh6g7] } 18... Kxg7 19. Rxd5 Nxd5
+20. Be6 Nf6 21. Ng5 Rf8 22. Bxf7 Qd7 { transposes. [%cal Bd8d7] } ) 18... Bb7
+$2 { This does not put up a good fight. [%csl Rb7][%cal Rd5b7] } ( 18... Bh8
+{ [%cal Bg7h8] } 19. Rxd5 Nxd5 20. Bg7 $18 ) ( 18... e6 $2
+{ [%csl Re6][%cal Re7e6,Yh6g7] } 19. Bxg7 $1 { [%csl Gg7][%cal Gh6g7] } 19...
+Kxg7 20. e4 $1 { [%cal Ge2e4,Re4d5] } 20... Ba8 ( 20... h6 { [%cal Bh7h6] } 21.
+Nxf7 ) 21. e5 $18 ) ( 18... Bxh6 $1
+{ is the best practical defence: [%csl Gh6][%cal Gg7h6] } 19. Qxh6 e6
+{ [Critical Checkpoint: White to move | TASK 2: How best to continue the attack? Time to think: 10 minutes.] C1) [%cal Be7e6] }
+20. Rd4 $5 { [%cal Yd1d4] } ( 20. e4 $1 { [%cal Ge2e4,Re4d5] } 20... Bxe4 $1
+{ [Critical Checkpoint: White to move | TASK 3: Time to think: 5 minutes.] [%csl Ge4][%cal Gd5e4] }
+21. Rc4 $1
+{ (in this manner, White gains a crucial tempo to get the rook to the fourth rank) [%cal Gc1c4] }
+21... Bf5 $1 { [%cal Ge4f5] } ( 21... d5 $2 { [%csl Rd5][%cal Rd6d5,Yc4e4] }
+22. Rxe4 $1 { [%csl Ge4][%cal Gc4e4] } ) 22. g4 $1 { [%cal Gg3g4,Rg4f5] } ( 22.
+Rh4 $2 { [%csl Rh4][%cal Rc4h4,Yf5h3] } 22... Bxh3 23. Rxh3 e5 ( 23... Qe7
+{ [%cal Bd8e7] } 24. Nxh7 Ng4 25. Qf4 $1 { [%cal Gh6f4,Rf4g4] } 25... f5 26.
+Ng5 e5 27. Qc4+ $18 { [%csl Rg8][%cal Bf4c4,Rc4g8] } ) 24. Nxh7 ( 24. Rh4
+{ [%cal Bh3h4] } 24... Rc8 ) 24... Ng4 $1 { [%cal Gf6g4,Rg4h6] } 25. Qd2 ( 25.
+Qh4 { [%cal Bh6h4] } 25... Qxh4 ) 25... Kg7 26. Rh4 $13 ) 22... b5 $5
+{ and now: C22) [%cal Yb6b5,Rb5c4] } 23. gxf5 $2 { [%csl Rf5][%cal Rg4f5] } (
+23. Rcd4 $5 { [%cal Yc4d4] } 23... Bc2 24. R1d2 Bb1 25. Rxd6 Qc8 26. Rd1 ( 26.
+Nxf7 { [%cal Bg5f7] } 26... Ne4 $5 { [%cal Yf6e4,Re4d6,Re4d2] } 27. Ng5 Rb7 28.
+Nxe4 Bxe4 $13 ) 26... Be4 ( 26... Bc2 $2 { [%csl Rc2][%cal Rb1c2,Yd6d7] } 27.
+Rd7 Rb7 28. Nxe6 $1 $18 { [%csl Ge6][%cal Gg5e6] } ) 27. Rd7 Qc2 $13 28. R1d2
+Qc1+ { [%csl Rg1][%cal Bc2c1,Rc1g1] } 29. Bf1 Rb7 $1 $10 { [%cal Gb8b7] } ) (
+23. Rf4 $1
+{ Suddenly, not only should the black bishop worry about its safety, but the black queen becomes overloaded to defend the d6-pawn and the f6-knight: [%cal Gc4f4] }
+23... e5
+{ [Critical Checkpoint: White to move | TASK 4: Find and analyse the best continuation for White in detail. Time to think: 10 minutes.] C233) [%cal Be6e5] }
+( 23... Bc2 $2 { [%csl Rc2][%cal Rf5c2,Yd1d6] } 24. Rxd6 Qxd6 25. Rxf6 Qd1+
+{ [%csl Rg1][%cal Bd6d1,Rd1g1] } 26. Kg2 Qd5+ { [%csl Rg2][%cal Bd1d5,Rd5g2] }
+27. Rf3 $1 $18 { [%cal Gf6f3] } ) 24. Rf3 $2 { [%csl Rf3][%cal Rf4f3] } ( 24.
+gxf5 { [%cal Bg4f5] } 24... exf4 25. Bg2 Qc8 $19 ) ( 24. Nxf7 { [%cal Bg5f7] }
+24... Kxf7 25. Rf3 e4 $19 ) ( 24. Rxf5 $1
+{ The next wave of attack begins: [%csl Gf5][%cal Gf4f5] } 24... gxf5 25. gxf5
+Qe7
+{ if [Critical Checkpoint: White to move | TASK 5: Time to think: 5 minutes.] [%cal Bd8e7] }
+( 25... Rb7 { [%cal Bb8b7] } 26. Rd3 $1
+{ is the correct way to bring the rook to the g-file. The other way does not work, as can be seen in the analysis that follows: [%cal Gd1d3] }
+( 26. Kh1 $2 { [%csl Rh1][%cal Rg1h1,Yg8h8] } 26... Kh8 $13 ) 26... Kh8 27. Bg2
+$1
+{ (gaining a critical tempo to clear the third rank for the white rook due to the undefended position of the black rook) [%cal Gh3g2,Rg2b7] }
+27... Rc7 28. Rh3 Rc1+ { [%csl Rg1][%cal Bc7c1,Rc1g1] } 29. Bf1 Rg8 30. Qxh7+
+$1 { [%csl Rh8,Gh7][%cal Gh6h7,Rh7h8,Rh7f7] } 30... Nxh7 31. Rxh7#
+{ [%csl Rh8][%cal Bh3h7,Rh7h8] } ) 26. Kh1 $1
+{ (his majesty vacates the g-file for the rook; now [%cal Gg1h1] } ( 26. Rd3 $2
+{ [%csl Rd3][%cal Rd1d3,Yg8h8] } 26... Kh8 27. Bg2
+{ does not come with gain of tempo, and so bringing the white rook to the g-file via the third rank does not work here anymore: [%cal Bh3g2] }
+27... Rg8 $19 ) 26... Kh8 27. Rxd6 $1
+{ (White changes plans and exploits the lack of support for the f7-pawn – this is the drawback of tucking the king onto h8) [%csl Gd6][%cal Gd1d6,Rd6a6] }
+27... Rg8 $1 { [%cal Ge8g8] } 28. Rxf6
+{ White looks completely winning, but there is still some juice in the position: [%csl Bf6][%cal Bd6f6] }
+28... Rxg5 $5 { [%cal Yg8g5] } 29. Qxg5 Rd8 $1 { C2344) [%cal Gb8d8] } ( 29...
+Rg8 { [%cal Bb8g8] } 30. Qh6 $18 ) ( 29... Rc8 $2
+{ [%csl Rc8][%cal Rb8c8,Yg5h6] } 30. Qh6 $18 ) 30. Rg6 $2
+{ [%csl Rg6][%cal Rf6g6] } ( 30. Bg4 $2 { [%csl Rg4][%cal Rh3g4,Yd8d6] } 30...
+Rd6 ) ( 30. Qh4 $2 { [%csl Rh4][%cal Rg5h4,Yd8d1] } 30... Rd1+
+{ [%csl Rh1][%cal Bd8d1,Rd1h1] } ( 30... Qb7+ $5
+{ [%csl Rh1][%cal Ye7b7,Rb7h1] } 31. Kg1 Qf3 $1 $10 { – [%cal Gb7f3] } ( 31...
+Rg8+ $2 { [%csl Rg1,Rg8][%cal Rd8g8,Rg8g1,Yh3g4] } 32. Bg4 $18 ) ) 31. Bf1 (
+31. Kg2 $2 { [%csl Rg2][%cal Rh1g2,Ye7b7] } 31... Qb7+
+{ [%csl Rg2][%cal Be7b7,Rb7g2] } 32. f3 Qc7 $1 { [%cal Gb7c7] } 33. Qf2 Qd8 $1
+$19 { [%cal Gc7d8,Rd8f6] } ) 31... Rxf1+ { [%csl Rh1][%cal Bd1f1,Rf1h1] } 32.
+Kg2 Re1 $13 ) ( 30. Qh6 $5 { [%cal Yg5h6] } 30... Qd7 $1 { [%cal Ge7d7] } 31.
+Qc1 Qd5+ { [%csl Rh1][%cal Bd7d5,Rd5h1] } 32. Bg2 ( 32. Kg1 $2
+{ [%csl Rg1][%cal Rh1g1,Yd8g8] } 32... Rg8+ $19
+{ [%csl Rg1][%cal Bd8g8,Rg8g1] } ) 32... Qd1+ { [%csl Rh1][%cal Bd5d1,Rd1h1] }
+33. Qxd1 Rxd1+ { [%csl Rh1][%cal Bd8d1,Rd1h1] } 34. Bf1 Rxf1+
+{ [%csl Rh1][%cal Bd1f1,Rf1h1] } 35. Kg2 Ra1 36. Rxa6 Kg7 $16
+{ White can try to bring the king up and go for a win, but there is something better; [%cal Bh8g7] }
+) ( 30. Bf1 $1 { [%cal Gh3f1] } 30... Rd1
+{ [Critical Checkpoint: TASK 6: Find the best continuation for White. Time to think: 3 to 5 minutes.] [%cal Bd8d1] }
+( 30... Rd6 $2 { [%csl Rd6][%cal Rd8d6,Yf6g6] } 31. Rg6 $1 { [%cal Gf6g6] }
+31... Qb7+ { [%csl Rh1][%cal Be7b7,Rb7h1] } 32. Qg2 $1 $18
+{ [%cal Gg5g2,Rg2b7] } ) 31. h4 $1
+{ Finally the rook on f6 is free to move around. [%cal Gh2h4] } ( 31. Kg1 $2
+{ [%csl Rg1][%cal Rh1g1,Yd1d6] } 31... Rd6 $1 $19 { [%cal Gd1d6] } 32. Rg6 Rxg6
+) ( 31. Qh6 $2 { [%csl Rh6][%cal Rg5h6,Ye7b4] } 31... Qb4 $1 $10
+{ [%cal Ge7b4] } 32. Qh3 Qf4 $1 { [%cal Gb4f4,Rf4f2] } ) 31... Rxf1+
+{ [%csl Rh1][%cal Bd1f1,Rf1h1] } 32. Kg2 Ra1 33. Rc6 Qxg5+
+{ [%csl Rg2][%cal Be7g5,Rg5g2] } 34. hxg5 Rxa2 35. f6 h6 36. g6 $1 $18
+{ [%cal Gg5g6,Rg6f7] } ) 30... Qb7+ { [%csl Rh1][%cal Be7b7,Rb7h1] } 31. Kg1
+Rd1+ { [%csl Rg1][%cal Bd8d1,Rd1g1] } 32. Bf1 fxg6 $19 ) 24... Bc2 25. Rd2 e4
+$1 { [%cal Ge5e4,Re4f3] } 26. Rxf6 Qxf6 27. Rxc2 Re5 28. Qxh7+
+{ [%csl Rg8][%cal Bh6h7,Rh7g8] } 28... Kf8 29. Qh6+
+{ [%csl Rf8][%cal Bh7h6,Rh6f8] } ( 29. Nxf7 $2 { [%csl Rf7][%cal Rg5f7,Ye5e7] }
+29... Re7 $1 { [%cal Ge5e7] } 30. Ng5 Qa1+ $1 $19
+{ [%csl Rg1][%cal Gf6a1,Ra1g1] } ) 29... Kg8 $10 ) 23... bxc4 24. fxe6 fxe6 25.
+Bxe6+ { [%csl Rg8][%cal Bh3e6,Re6g8] } 25... Rxe6 26. Nxe6 Qe7 27. Rxd6 c3 $1
+{ [%cal Gc4c3] } 28. Rc6 Nd5 $1 $19 { [%cal Gf6d5] } ) 20... Rc8 $1
+{ (before putting up a second-rank defence, Black manages to get control of the c- file) [%cal Gb8c8,Rc8c1] }
+21. Rcd1 ( 21. Rxc8 $6 { [%cal Yc1c8,Rc8d8] } 21... Qxc8 22. Nxh7 Nxh7 23. Rxd5
+Rd8 $13 ) 21... Qe7 { C12) [%cal Bd8e7] } 22. Rf4 $6
+{ as moving the rook to the kingside lets the black queen defend dynamically via f8 [%cal Yd4f4] }
+( 22. e4 $2 { [%csl Re4][%cal Re2e4,Yd5b7] } 22... Bb7 23. e5 dxe5 24. Rd7 Rcd8
+$19 ) ( 22. Rh4 { Unclear. [%cal Bd4h4] } 22... Qf8 $13
+{ Holds the position dynamically. } 23. Nxh7 Qxh6 ( 23... Qg7 $2
+{ [%csl Rg7][%cal Rf8g7,Yh7f6] } 24. Nxf6+ { [%csl Rg8][%cal Bh7f6,Rf6g8] }
+24... Qxf6 25. Rxd5 exd5 26. Bxc8 Rxc8 27. Qh7+
+{ [%csl Rg8][%cal Bh6h7,Rh7g8] } 27... Kf8 28. Qh8+ $18
+{ [%csl Rf8][%cal Bh7h8,Rh8f8] } ) 24. Nxf6+ { [%csl Rg8][%cal Bh7f6,Rf6g8] }
+24... Kg7 25. Nxe8+ { [%csl Rg7][%cal Bf6e8,Re8g7] } 25... Rxe8 26. Rxh6 Kxh6
+27. Bg2 ( 27. e4 { [%cal Be2e4] } 27... Bxe4 28. Rxd6 Rc8 $13 ) 27... Bxg2 28.
+Kxg2 d5 29. Rc1 $14
+{ is probably the best White can get after shifting the rook to d4. [%cal Bd1c1] }
+) 22... Rc5 $1 { [%cal Gc8c5] } ( 22... Rc2 $6 { [%cal Yc8c2,Rc2e2,Rc2a2] } 23.
+e4 Bc6 24. Bf1 $1 { [%cal Gh3f1,Rf1a6] } 24... e5 25. Rf3 $16 ) 23. e4 ( 23.
+Rh4 $5 { [%cal Yf4h4] } 23... Qf8 24. Nxh7 Qg7 $1 { [%cal Gf8g7] } 25. Nxf6+
+{ [%csl Rg8][%cal Bh7f6,Rf6g8] } 25... Qxf6 26. Bg2 $14 ) 23... Bc6 24. Rh4
+{ (the merits of having a rook on h4 are obvious, but the downside is that the white queen can’t really go back) [%cal Bf4h4] }
+24... Qf8 $13 ) 19. Bxg7 Kxg7 20. Be6 $1 { [%cal Gh3e6] } 20... Rf8 21. Bxf7
+Bc8 ( 21... Qd7 { [%cal Bd8d7] } 22. Be6 ) 22. Ne6+
+{ [%csl Rg7][%cal Gg5e6,Re6g7] } 22... Bxe6 23. Bxe6
+{ – [%csl Ge6][%cal Gf7e6] } *
+
+[Event "Dynamic and Static Positions - Game 05 (Level 1)"]
+[Site "Skopje"]
+[Date "1976.??.??"]
+[Round "1.05"]
+[White "Anatoly Karpov"]
+[Black "Rafael Vaganian"]
+[Result "*"]
+[Annotator "Chess Analysis"]
+[FEN "r2r2k1/1p3pp1/1qn4p/3p3b/p2R4/2P2N1P/PP2QPP1/1B2R1K1 w - - 0 20"]
+[SetUp "1"]
+[Section "Theory"]
+[Topic "Dynamic Positions: Tactics"]
+
+{ Position given as a starting diagram. Tactics: Tactical play involves the ability to sacrifice material cleanly in short-term concrete sequences to achieve a higher objective—such as an attack on the enemy king or decisive piece activation. | White to move | TASK 1: Find a forced win for White. Time to think: 2 minutes. }
+20. Rxd5 $1 { The text move wins a pawn as [%csl Gd5][%cal Gd4d5,Rd5h5] } ( 20.
+Rxa4 $1 { [%csl Ga4][%cal Gd4a4] } 20... Bxf3 21. gxf3
+{ also wins for White. [%csl Bf3][%cal Bg2f3] } ) 20... Rxd5
+{ allows: [%csl Gd5][%cal Gd8d5] } ( 20... Bxf3 { [%cal Bh5f3] } 21. Rxd8+
+{ [%csl Rg8][%cal Bd5d8,Rd8g8] } 21... Rxd8 ( 21... Qxd8 { [%cal Bb6d8] } 22.
+Qxf3 $18 ) 22. Qe8+ $18 { or [%csl Rg8][%cal Be2e8,Re8g8] } ) 21. Qe8+
+{ And White wins. [%csl Rg8][%cal Ge2e8,Re8g8] } *
+
+[Event "Dynamic and Static Positions - Game 06 (Level 2)"]
+[Site "Biel"]
+[Date "2000.??.??"]
+[Round "1.06"]
+[White "White"]
+[Black "Ponnuswamy Konguvel"]
+[Result "1-0"]
+[WhiteElo "2450"]
+[BlackElo "2377"]
+[Annotator "Chess Analysis"]
+[FEN "r1q3k1/4ppb1/3p1np1/p7/1r1NP1P1/1P2BP2/1P1Q4/1K1R3R w - - 0 25"]
+[SetUp "1"]
+[Section "Theory"]
+[Topic "Dynamic Positions: Tactics"]
+
+{ Position given as a starting diagram. White to move | TASK 1: Find a strong continuation for White. Time to think: 3 to 5 minutes. }
+25. Nf5 $1 { [%cal Gd4f5,Rf5e7] } 25... gxf5 26. Bh6 $1
+{ White is threatening to take on g7 and invade with the queen via h6 alongside opening the g-file on f5. Black’s king is suddenly undefendable. The rest of the game simply validates this. [%cal Ge3h6] }
+( 26. gxf5 $1
+{ opening the g-file first, is another good way leading to similar ideas: [%csl Gf5][%cal Gg4f5] }
+26... Nxe4 27. fxe4 Qb7 28. Rh4 $1 { [%cal Gh1h4] } 28... Rxe4 29. Qg2 Rb4 30.
+Qxb7 Rxb7 31. Rg1 $18 ) 26... Nxe4 $1 { [%csl Ge4][%cal Gf6e4,Re4d2] } ( 26...
+Ne8 { [%cal Bf6e8] } 27. Bxg7 Nxg7 28. Qh6 f6 29. gxf5 $18 ) ( 26... Qf8
+{ [%cal Bc8f8] } 27. Bxg7 Qxg7 28. gxf5 $18 ) 27. fxe4 f4 ( 27... Qe6
+{ [%cal Bc8e6] } 28. Bxg7 ( 28. gxf5 $4 { [%csl Rf5][%cal Rg4f5,Ye6e4] } 28...
+Qxe4+ { [%csl Rb1][%cal Be6e4,Re4b1] } 29. Ka2 a4 ) 28... Kxg7 29. gxf5 Qxe4+
+{ [%csl Rb1][%cal Be6e4,Re4b1] } 30. Ka2
+{ White’s king is safer than Black’s, and with minor pieces alone on the board, this is decisive! [%cal Bb1a2] }
+) 28. Bxg7 Qe6 ( 28... Kxg7 { [%cal Bg8g7] } 29. Qh2 Qh8 30. Qxf4 ) 29. Bc3
+Qxe4+ { [%csl Rb1][%cal Ge6e4,Re4b1] } 30. Qd3 { 1-0 [%cal Gd2d3] } 1-0
+
+[Event "Dynamic and Static Positions - Game 07 (Level 3)"]
+[Site "Mumbai jr"]
+[Date "2019.??.??"]
+[Round "1.07"]
+[White "White"]
+[Black "Antoni Kozak"]
+[Result "*"]
+[WhiteElo "2567"]
+[BlackElo "2354"]
+[Annotator "Chess Analysis"]
+[FEN "r1bq1rk1/p3npp1/1p1p3p/2pP4/P3NR2/3P2P1/1PPQ2BP/R5K1 w - - 0 17"]
+[SetUp "1"]
+[Section "Theory"]
+[Topic "Dynamic Positions: Tactics"]
+
+{ Position given as a starting diagram. White to move | TASK 1: Please try not to get carried away after finding White’s first move. The analysis that follows is very important as well. The more one can expect from ourselves, the more the chances one can meet them! Time to think: 8 to 10 minutes. }
+17. Rf6 $1 { [%cal Gf4f6] } 17... Nf5 ( 17... Bf5 { [%cal Bc8f5] } 18. Rxd6 Qb8
+( 18... Qc7 { [%cal Bd8c7] } 19. Rxh6 $1
+{ threatening to push the passed d-pawn to d6 [%csl Gh6][%cal Gd6h6] } ) 19.
+Qf4 $16 ) 18. g4 $5 { [%cal Yg3g4,Rg4f5] } ( 18. Rf1 $1
+{ is the most principled move, but White should have seen the next critical move as well: [%cal Ga1f1] }
+18... gxf6 19. Bh3 $1
+{ (the most important move, but correct evaluation is also necessary. Ideally this should have been found while thinking about this position initially) [%cal Gg2h3] }
+19... Nxg3 ( 19... Nd4 { [%cal Bf5d4] } 20. Qxh6 $18 ) ( 19... Re8
+{ [%cal Bf8e8] } 20. Bxf5 Bxf5 21. Rxf5 $18 ) 20. hxg3 Bxh3 21. Rxf6 $18 )
+18... gxf6 19. gxf5 Kg7 20. Ng3 ( 20. Bh3 { or [%cal Bg2h3] } ) ( 20. Qf4
+{ would have kept the pressure and the advantage alive as well. [%cal Bd2f4] }
+) 20... Kh7 21. Kh1 $6 { [%cal Yg1h1] } ( 21. Nh5 $1 { [%cal Gg3h5] } 21...
+Bxf5 ( 21... Rg8 { [%cal Bf8g8] } 22. h4 $1
+{ with complete domination. This move is essential as Black was threatening to swing the rook actively to g5 next [%cal Gh2h4] }
+) 22. Rf1 Bg6 23. Nxf6+ { [%csl Rh7][%cal Bh5f6,Rf6h7] } 23... Kg7 24. Qc3 $1
+$18 { [%cal Gd2c3] } ) 21... Rg8 $132
+{ The worst is beyond Black, but Pragg eventually won the game after mutual mistakes. [%cal Gf8g8] }
+*
+
+[Event "Dynamic and Static Positions - Game 08 (Level 1)"]
+[Site "Nanjing"]
+[Date "2008.??.??"]
+[Round "1.08"]
+[White "Sergei Movsesian"]
+[Black "Vasily Ivanchuk"]
+[Result "1/2-1/2"]
+[WhiteElo "2732"]
+[BlackElo "2786"]
+[Annotator "Chess Analysis"]
+[FEN "3b4/r2nkp2/p1Q3p1/1p2P3/5p1p/P1P4P/KP2r3/3R4 w - - 0 32"]
+[SetUp "1"]
+[Section "Theory"]
+[Topic "Dynamic Positions: Forcing Moves"]
+
+{ Position given as a starting diagram. Forcing Moves: Forcing moves consist of checks, captures, concrete threats, and pawn breaks. Checking forcing options systematically anchors accurate calculation. | White to move | TASK 1: Find a forced draw for White. Time to think: 3 minutes. }
+32. Rxd7+ $1
+{ Black’s rook and two minor pieces outweigh the queen. This means White has to act quickly before Black manages to co-ordinate his pieces better and turn the game over to White in the long run. [%csl Re7,Gd7][%cal Gd1d7,Rd7e7,Rd7a7] }
+32... Rxd7 33. Qf6+ { [%csl Re7][%cal Gc6f6,Rf6e7] } 33... Ke8 34. Qh8+
+{ [%csl Re8][%cal Gf6h8,Rh8e8] } 34... Ke7 35. Qf6+
+{ ½-½ This ends the game immediately. In a slightly worse positions, it’s important not to prolong the game unnecessarily with drifting moves. A player should be very concrete and end the game quickly wherever possible. Many half points are lost due to drifting by playing aimless moves. [%csl Re7][%cal Gh8f6,Rf6e7] }
+1/2-1/2
+
+[Event "Dynamic and Static Positions - Game 09 (Level 1)"]
+[Site "Moscow"]
+[Date "2009.??.??"]
+[Round "1.09"]
+[White "Marcin Dziuba"]
+[Black "Alexander Ipatov"]
+[Result "1-0"]
+[WhiteElo "2556"]
+[BlackElo "2494"]
+[Annotator "Chess Analysis"]
+[FEN "2r2rB1/p2b4/1p1P2pk/q4p1p/3B1P2/1Q5P/P5P1/5RK1 w - - 0 30"]
+[SetUp "1"]
+[Section "Theory"]
+[Topic "Dynamic Positions: Forcing Moves"]
+
+{ Position given as a starting diagram. White to move | TASK 1: White to play and win. Time to think: 5 minutes. }
+30. Qg3 $1
+{ White does not attach too much importance to keeping material parity and instead goes for an all-out attack. [%cal Gb3g3] }
+30... Rxg8 31. Qg5+ { [%csl Rh6][%cal Gg3g5,Rg5h6] } 31... Kh7 32. Qe7+
+{ [%csl Rh7][%cal Gg5e7,Re7h7] } 32... Kh6 33. Bf6 $1
+{ Including new units into the scene of action. [%cal Gd4f6] } 33... g5 34.
+Bxg5+ { [%csl Rh6][%cal Gf6g5,Rg5h6] } 34... Rxg5 35. fxg5+
+{ [%csl Rh6][%cal Gf4g5,Rg5h6] } 35... Kg6 36. Qf6+
+{ [%csl Rg6][%cal Ge7f6,Rf6g6] } 36... Kh7 37. Qf7+
+{ [%csl Rh7][%cal Gf6f7,Rf7h7] } 37... Kh8 38. g6 Qc5+
+{ [%csl Rg1][%cal Ga5c5,Rc5g1] } 39. Kh1 { 1-0 [%cal Gg1h1] } 1-0
+
+[Event "Dynamic and Static Positions - Game 10 (Level 1)"]
+[Site "Vrsac ch-SRB"]
+[Date "2007.??.??"]
+[Round "1.10"]
+[White "Slavisa Brenjo"]
+[Black "Igor Miladinovic"]
+[Result "*"]
+[WhiteElo "2491"]
+[BlackElo "2607"]
+[Annotator "Chess Analysis"]
+[FEN "1rb1r3/1p1p1nkp/p1n2p2/2PB1p2/1P3P2/3RB1P1/1q5P/3QR1K1 w - - 0 27"]
+[SetUp "1"]
+[Section "Theory"]
+[Topic "Dynamic Positions: Forcing Moves"]
+
+{ Position given as a starting diagram. White to move | TASK 1: Find the win for White. Time to think: 3 to 5 minutes. }
+27. Bxf7 Kxf7 28. Qh5+ { [%csl Rf7][%cal Gd1h5,Rh5f7] } 28... Kf8 29. Qxe8+
+{ [%csl Rf8][%cal Gh5e8,Re8f8] } 29... Kxe8 30. Bd4+
+{ And Black wins. This position arose in the analysis of the above-mentioned game. Another minor point is that all moves were forcing moves! [%csl Re8][%cal Ge3d4,Re1e8] }
+*
+
+[Event "Dynamic and Static Positions - Game 11 (Level 2)"]
+[Site "Kasaragod"]
+[Date "1996.??.??"]
+[Round "1.11"]
+[White "White"]
+[Black "Rahul Shetty"]
+[Result "1-0"]
+[WhiteElo "2415"]
+[BlackElo "2390"]
+[Annotator "Chess Analysis"]
+[FEN "5r1k/2q2ppp/p1bp1R2/1p2r3/3BPN2/P2P2Q1/1P4PP/6K1 w - - 0 25"]
+[SetUp "1"]
+[Section "Theory"]
+[Topic "Dynamic Positions: Forcing Moves"]
+
+{ Position given as a starting diagram. White to move | TASK 1: Find the forced winning continuation for White. Time to think: 5 to 8 minutes. [%csl Ye5] }
+25. Bxe5 dxe5 26. Ne6 $1 { [%cal Gf4e6,Re6c7,Re6f8] } 26... Qa7+ $1
+{ [%csl Rg1][%cal Gc7a7,Ra7g1] } ( 26... Qb6+ { [%csl Rg1][%cal Bc7b6,Rb6g1] }
+27. Kh1 $18 ) 27. Qf2 $1
+{ It’s very important to find this move as well. [%cal Gg3f2,Rf2a7] } ( 27. Kh1
+$2 { [%csl Rh1][%cal Rg1h1,Yf8g8] } 27... Rg8 $1
+{ (this defensive resource for the opponent should be found while analysing the initial position) [%cal Gf8g8] }
+28. Rh6 $1 { [%cal Gf6h6] } 28... fxe6 29. Rxh7+
+{ [%csl Rh8][%cal Bh6h7,Rh7h8] } 29... Kxh7 30. Qh3+
+{ [%csl Rh7][%cal Bg3h3,Rh3h7] } 30... Kg6 31. Qxe6+ $10
+{ [%csl Rg6][%cal Bh3e6,Re6g6] } ) ( 27. Rf2 $4
+{ [%csl Rf2][%cal Rf6f2,Yf7e6] } 27... fxe6 $19 ) ( 27. Kf1 $2
+{ [%csl Rf1][%cal Rg1f1,Yf8g8] } 27... Rg8 28. Rh6 fxe6 29. Rxh7+ $10
+{ [%csl Rh8][%cal Bh6h7,Rh7h8] } ) 27... Qe7
+{ This defensive resource for the opponent should be found while analysing the initial position. [%cal Ga7e7] }
+( 27... Qxf2+ { [%csl Rg1][%cal Ba7f2,Rf2g1] } 28. Rxf2 Re8 29. Rxf7 Kg8 30.
+Ng5 h6 31. Rc7 $18 ) ( 27... Rg8 $1
+{ Only by finding all the important moves for both sides and getting the whole solution correctly can one make real progress in the player's analytical skills. Missing these critical moves is a sign that either the player's effort is lacking or the player's concentration is not good enough. Try harder in the next position when such misses happen. [%cal Gf8g8] }
+) 28. Nxg7 $1
+{ This resource should also be found while analysing the initial position. [%csl Gg7][%cal Ge6g7] }
+28... Bxe4 ( 28... Kxg7 { [%cal Bh8g7] } 29. Rxc6 $18 ) 29. dxe4 ( 29. Ne6 $2
+{ [%csl Re6][%cal Rg7e6,Yf8c8] } 29... Rc8 30. h4 $1 $13 { [%cal Gh2h4] } )
+29... Kxg7 30. Rxa6
+{ Ideally a player should come until this point while analysing the initial position, as most if not all the moves were forcing moves. [%csl Ga6][%cal Gf6a6] }
+30... Rd8 31. h3 Rd6 32. Ra5 Rf6 33. Qe2 Qc5+ { [%csl Rg1][%cal Ge7c5,Rc5g1] }
+34. Kh2 Qc1 35. Rxb5 Rf1 36. Qg4+ { [%csl Rg7][%cal Ge2g4,Rg4g7] } 36... Kf8
+37. Rb8+ { [%csl Rf8][%cal Gb5b8,Rb8f8] } 37... Ke7 38. Qh4+
+{ [%csl Re7][%cal Gg4h4,Rh4e7] } 38... Ke6 39. Re8+
+{ Takeaway: From the initial position, calculation should uncover every critical turning point for both sides—the queen retreat to f2, the defensive queen centralization to e7, the rook defense along the g-file, and the knight sacrifice on g7. Finding the entire critical sequence marks genuine progress in analytical accuracy. [%csl Re6][%cal Gb8e8,Re8e6] }
+1-0
+
+[Event "Dynamic and Static Positions - Game 12 (Level 1)"]
+[Site "Lugo"]
+[Date "2009.??.??"]
+[Round "1.12"]
+[White "David Recuero Guerra"]
+[Black "Vugar Gashimov"]
+[Result "0-1"]
+[WhiteElo "2492"]
+[BlackElo "2740"]
+[Annotator "Chess Analysis"]
+[FEN "6k1/1p1r1p1p/4pqp1/1Nn1p3/1PP1P3/8/2Q2PPP/1R4K1 b - - 0 26"]
+[SetUp "1"]
+[Section "Theory"]
+[Topic "Dynamic Principles: Active Defence"]
+
+{ Position given as a starting diagram. Active Defence: When pieces or squares come under attack, automatic passive retreating often surrenders the initiative and loses valuable tempi. Seeking active counterplay—including tactical counter-strikes or principled material sacrifices for long-term compensation—offers far stronger resistance. | Black to move | TASK 1: Find a strong continuation for Black. Time to think: 3 to 5 minutes. }
+26... Qf4 $1
+{ Through such examples, a player should learn the importance of not playing automatic defensive moves whenever something is under attack. Counter-attack frequently proves to be the most effective form of defence. [%cal Gf6f4] }
+27. bxc5 $6 { [%cal Yb4c5] } ( 27. g3 $1 { [%cal Gg2g3,Rg3f4] } 27... Qxe4 28.
+Qxe4 Nxe4
+{ Black will confidently play for a win with the extra pawn. [%csl Be4][%cal Bc5e4] }
+) 27... Rd2 $1 { [%cal Gd7d2,Rd2c2] } 28. Qxd2 Qxd2
+{ 0-1 [%csl Gd2][%cal Gf4d2] } 0-1
+
+[Event "Dynamic and Static Positions - Game 13 (Level 2)"]
+[Site "Yekaterinburg"]
+[Date "2020.??.??"]
+[Round "1.13"]
+[White "Ian Nepomniachtchi"]
+[Black "Wang Hao"]
+[Result "1-0"]
+[WhiteElo "2774"]
+[BlackElo "2762"]
+[Annotator "Chess Analysis"]
+[FEN "1Q6/1p3k1p/p1p1qppP/1nP5/3P2P1/4N3/P4P2/6K1 b - - 0 32"]
+[SetUp "1"]
+[Section "Theory"]
+[Topic "Dynamic Principles: Active Defence"]
+
+{ Position given as a starting diagram. Black to move | TASK 1: How can Black defend in this apparently worse position? Time to think: 3 to 5 minutes. [%csl Yd4,Ya2] }
+32... Qd7 $2
+{ Black thought his position was already undefendable. What is interesting here is that Black can save the game in two different ways. This shows the impact the player's frame of mind has in how one look at things and how it affects the player's decision-making ability. [%csl Rd7][%cal Re6d7] }
+( 32... Nxd4 $1 { [%csl Gd4][%cal Gb5d4] } 33. Qxb7+
+{ [%csl Rf7][%cal Bb8b7,Rb7f7] } 33... Qe7 34. Qxa6 Qe4 $1 $132
+{ [%cal Ge7e4] } ( 34... Qxc5
+{ is also good enough to keep the balance [%csl Bc5][%cal Be7c5] } ) 35. Qb7+
+{ [%csl Rf7][%cal Ba6b7,Rb7f7] } 35... Ke8 36. Qxh7 Nf3+
+{ [%csl Rg1][%cal Bd4f3,Rf3g1] } ( 36... Ne2+ { [%csl Rg1][%cal Bd4e2,Re2g1] }
+37. Kf1 Ng3+ { [%csl Rf1][%cal Be2g3,Rg3f1] } ) 37. Kf1 Nd4 $10 ) ( 32... Qe7
+$1 { [%cal Ge6e7] } 33. Qh8 Ke6 $10 ) 33. Qh8 Ke6
+{ [Critical Checkpoint: White to move] [%cal Gf7e6] } 34. f4 $1
+{ A fantastic move, and White won quickly: [%cal Gf2f4] } 34... Nxd4 35. Qg8+
+{ [%csl Re6][%cal Gh8g8,Rg8e6] } 35... Qf7 36. Qc8+
+{ [%csl Re6][%cal Gg8c8,Rc8e6] } 36... Qd7 37. Qg8+
+{ [%csl Re6][%cal Gc8g8,Rg8e6] } 37... Qf7 38. Qd8 Qd7 39. f5+
+{ [%csl Re6][%cal Gf4f5,Rf5e6] } 39... gxf5 40. gxf5+
+{ [%csl Re6][%cal Gg4f5,Rf5e6] } 40... Nxf5 41. Qxd7+
+{ [%csl Re6][%cal Gd8d7,Rd7e6] } 41... Kxd7 42. Nxf5 Ke6 43. Ne3
+{ 1-0 [%cal Gf5e3] } 1-0
+
+[Event "Dynamic and Static Positions - Game 14 (Level 4)"]
+[Site "Moscow"]
+[Date "2020.??.??"]
+[Round "1.14"]
+[White "Manuel Petrosyan"]
+[Black "SP Sethuraman"]
+[Result "*"]
+[WhiteElo "2590"]
+[BlackElo "2641"]
+[Annotator "Chess Analysis"]
+[FEN "3r4/b1N2pkp/1RpP2p1/2P1r3/8/7P/5PP1/3R2K1 b - - 0 36"]
+[SetUp "1"]
+[Section "Theory"]
+[Topic "Dynamic Principles: Active Defence"]
+
+{ Position given as a starting diagram. Black to move | TASK 1: How can Black defend this position? Time to think: 10 to 15 minutes. [%csl Yb6,Yc5] }
+36... Kf6 $4 { [%csl Rf6][%cal Rg7f6] } ( 36... Bxb6 $1
+{ [%csl Gb6][%cal Ga7b6,Rb6c5] } 37. cxb6
+{ B) Not C) According to the engines, [%csl Bb6][%cal Bc5b6] } 37... c5 $1
+{ White needs a few moves to combine his pieces to aid the advance of his passed pawns. Black must use this time effectively to create his own counterplay. The c-pawn is his counterplay, as it will distract White’s pieces from coordinating well. [%cal Gc6c5] }
+( 37... Re2 $4 { [%csl Re2][%cal Re5e2,Yd1b1] } 38. Rb1 $1 { [%cal Gd1b1] }
+38... Rb8 39. d7 Rd2 40. Na6 $1 { [%cal Gc7a6,Ra6b8] } 40... Rb7 41. Nc5 Rb8
+42. b7 $18 { a beautiful knight!; [%cal Bb6b7] } ) ( 37... Rd5 $4
+{ [%csl Rd5][%cal Re5d5,Yc7d5] } 38. Nxd5 Rxd6 39. Ne3 $18 { or [%cal Bd5e3] }
+) ( 37... Re4 $2 { [%csl Re4][%cal Re5e4,Yd1b1] } 38. Rb1 c5
+{ (planning to activate the rook on b4) [%cal Bc6c5] } 39. Na6 $1 $18
+{ [%cal Gc7a6,Ra6c5] } ) ( 37... Ra5 $1
+{ also does the job for Black. But the moves are not very obvious and hard to find. However, a quieter rook retreat to a5 leads to sharp, less obvious defensive lines: C1) [%cal Ge5a5] }
+38. Rb1 ( 38. Re1 $5 { [%cal Yd1e1] } 38... Ra2 39. Re8 Rxe8 40. Nxe8+
+{ [%csl Rg7][%cal Bc7e8,Re8g7] } 40... Kf8 41. Nf6 Rb2 $10 ) 38... Kf6 $1
+{ – only move – [%cal Gg7f6] } 39. f4 Ra2 40. b7 Rb8
+{ The knight is not able to come out and aid the pawns. The d-pawn advance will be met with Black’s king approaching it: [%cal Bd8b8] }
+41. g4
+{ In this way, White tries to drive the black king away from the d-pawn so that it can be advanced: [%cal Bg2g4] }
+41... Ra4 42. g5+ { [%csl Rf6][%cal Bg4g5,Rg5f6] } 42... Kf5 43. d7 Kxf4 $1
+{ [%csl Gf4][%cal Gf5f4,Rf4g5] } 44. Rd1 Rd8 $10
+{ Black will give up the rook on the eighth rank for both passed pawns and draw with the remaining pawns on the kingside; [%cal Bb8d8] }
+) 38. b7 ( 38. d7 { [%cal Bd6d7] } 38... c4 ) 38... c4 $1
+{ By just advancing his c-pawn, Black creates new problems for White to solve and escapes with a draw in the process. [%cal Gc5c4] }
+( 38... Re4 $4 { [%csl Re4][%cal Re5e4,Yc7a6] } 39. Na6 $18 ) 39. Rb1 ( 39. Na6
+{ [%cal Bc7a6] } 39... Rb5 $10 ) 39... c3 40. d7 c2 41. Rc1 Rc5 42. Na6 Rb5 43.
+b8=Q Rbxb8 44. Nxb8 Rxb8 45. Rxc2 Rd8 46. Rc7 Kf6 $10 ) 37. Rxc6 Rxc5 38. Ra6
+Bb8 39. Ne8+ { [%csl Rf6][%cal Gc7e8,Re8f6] } 39... Ke6 40. Re1+
+{ [%csl Re6][%cal Gd1e1,Re1e6] } 40... Re5 41. Nc7+ $18
+{ was the game continuation. Black missed a tough- to find opportunity to save the game here, most likely due to lack of time: [%csl Re6][%cal Ge8c7,Rc7e6] }
+*
+
+[Event "Dynamic and Static Positions - Game 15 (Level 4)"]
+[Site "Moscow"]
+[Date "2020.??.??"]
+[Round "1.15"]
+[White "Abhimanyu Puranik"]
+[Black "Sanan Sjugirov"]
+[Result "0-1"]
+[WhiteElo "2597"]
+[BlackElo "2674"]
+[Annotator "Chess Analysis"]
+[FEN "3rr1k1/1ppq1pbp/2nnb1p1/1NP1p3/P7/Q2P1NP1/1B3PBP/3RR1K1 b - - 0 21"]
+[SetUp "1"]
+[Section "Theory"]
+[Topic "Dynamic Principles: Active Defence"]
+
+{ Position given as a starting diagram. Black to move The position has just begun to get interesting. In the ensuing complications, both players lost their way and made mistakes. Let’s try to avoid them in the player's analysis! TASK 1: Find Black’s main continuation and analyse the consequences. Time to think: 5 to 8 minutes. }
+21... Nc4 $1 { [%cal Gd6c4,Rc4a3] } 22. dxc4 Qxd1 23. Nxc7 $1
+{ This defensive resource for White should be found in the player's analysis for sure. [%csl Gc7][%cal Gb5c7,Rc7e8] }
+( 23. Nd6 $2 { [%csl Rd6][%cal Rb5d6,Yd8d6] } 23... Rxd6 24. cxd6 Qxd6 $17 )
+23... e4 $1 { [%cal Ge5e4,Re4f3] } 24. Nxe8 ( 24. Bxg7
+{ leads to an unclear position as well: [%csl Bg7][%cal Bb2g7] } 24... exf3 25.
+Qc3 Re7 26. Bxf3 Qd2 27. Nxe6 fxe6 28. Qxd2 Rxd2 29. Bf6 Re8 30. Rb1 Rf8 31.
+Bg5 Ra2 32. Bg4 Rfxf2 $13
+{ should end in a draw with correct play! [%csl Bf2][%cal Bf8f2] } ) 24... exf3
+25. Bc3 $4
+{ White’s first major mistake. Necessary was B) [%csl Rc3][%cal Rb2c3] } ( 25.
+Rxd1 $1 { [%csl Gd1][%cal Ge1d1] } 25... Rxd1+ { [%csl Rg1][%cal Bd8d1,Rd1g1] }
+26. Bf1
+{ though at first glance it looks very scary as Black has two possible ways to exploit the pin. But with careful attention, closer inspection reveals that White can handle the same threat in two different ways by one defensive resource of retreating the queen to a1.. Here it becomes clear that the centralizing rook move to d1 dropped out of White's candidate list because of the mistake made in the subsequent analysis: [%cal Bg2f1] }
+26... Bxc4 ( 26... Bh3 { [%cal Be6h3] } 27. Qa1 $1
+{ (Karthikeyan) [%cal Ga3a1,Ra1d1] } 27... Rxa1 ( 27... Rxf1+
+{ [%csl Rg1][%cal Bd1f1,Rf1g1] } 28. Qxf1 Bxf1 29. Bxg7 $10 ) 28. Bxa1 Bxf1 29.
+Bxg7 Bxc4 30. Bc3 $10 ) 27. Qa1 $1
+{ This resource saves the game for White: [%cal Ga3a1,Ra1d1] } 27... Rxa1 (
+27... Rxf1+ { [%csl Rg1][%cal Bd1f1,Rf1g1] } 28. Qxf1 Bxf1 29. Bxg7 Be2 ) 28.
+Bxa1 Bxf1 29. Bxg7 { should end in a draw eventually. [%csl Bg7][%cal Ba1g7] }
+) ( 25. Qa1 $4 { [%csl Ra1][%cal Ra3a1,Yd1a1] } 25... Qxa1 $19 ) 25... Rd3 $4
+{ Now it is Black’s turn to return the compliment with this blunder. Black could have won the game in two different ways but missed both. This is a common problem during a practical game; a player is faced with many alternatives, everything looks good, one idea is no less attractive than the other. At such moments, having a choice between several good options, even very strong players can sometimes lose their way, especially when time is also a factor. Even though time-trouble probably did not play a major role in this position, it just goes to show the practical risk in handling such positions and the need for the player to be alert during such moments. [%csl Rd3][%cal Rd8d3] }
+( 25... Bxc3 $1 { [%csl Gc3][%cal Gg7c3,Rc3e1] } 26. Qxc3 Qd4 $1 $19
+{ [%cal Gd1d4,Rd4c3,Rd4c5] } ( 26... Nd4 $2 { [%csl Rd4][%cal Rc6d4,Ye8f6] }
+27. Nf6+ $10 { [%csl Rg8][%cal Be8f6,Rf6g8] } ) 27. Nf6+
+{ [%csl Rg8][%cal Be8f6,Rf6g8] } 27... Kg7
+{ and White will lose material; [%cal Bg8g7] } ) ( 25... Nd4 $1
+{ [%cal Gc6d4] } 26. Bf1 Nc2 $1 { [%cal Gd4c2,Rc2a3,Rc2e1] } ( 26... Ne2+ $4
+{ [%csl Rg1,Re2][%cal Rd4e2,Re2g1,Yf1e2] } 27. Bxe2 fxe2 28. Nxg7 $18 ) 27.
+Rxd1 Rxd1 28. Qb3 Bh3 $19 ) ( 25... Qxe1+ $4
+{ [%csl Rg1,Re1][%cal Rd1e1,Re1g1,Yc3e1] } 26. Bxe1 Rd1 27. Bxf3 $18 ) 26. Rxd1
+Rxd1+ { [%csl Rg1][%cal Gd3d1,Rd1g1] } 27. Bf1 Bxc3
+{ [Critical Checkpoint: White to move | TASK 2: Find the defence for White. Time to think: 5 minutes.] B) [%csl Gc3][%cal Gg7c3] }
+( 27... Bxc4 { [%cal Be6c4] } 28. Qa1 $10 ) 28. Qb3 $4
+{ Three big mistakes in the space of four moves. This goes to show the necessity for enhancing the player's ability to handle pressure. Both h-pawn pushes would have saved the game: [%csl Rb3][%cal Ra3b3,Yd1f1] }
+( 28. h3 $1 { [%cal Gh2h3] } 28... Nd4 ( 28... Bxc4 { [%cal Be6c4] } 29. Qxc3
+Rxf1+ { [%csl Rg1][%cal Bd1f1,Rf1g1] } 30. Kh2 Rxf2+ $10
+{ [%csl Rh2][%cal Bf1f2,Rf2h2] } ) 29. Nf6+ $1 { [%csl Rg8][%cal Ge8f6,Rf6g8] }
+( 29. Kh2 { [%cal Bg1h2] } 29... Rxf1 30. Nf6+ { [%csl Rg8][%cal Be8f6,Rf6g8] }
+30... Kg7 31. Ne8+ { [%csl Rg7][%cal Bf6e8,Re8g7] } 31... Kh6 32. Qxc3 Rxf2+
+$10 { [%csl Rh2][%cal Bf1f2,Rf2h2] } ) 29... Kg7 $1 { [%cal Gg8g7,Rg7f6] } 30.
+Ne8+ { [%csl Rg7][%cal Bf6e8,Re8g7] } 30... Kh6 31. c6 $1
+{ [%cal Gc5c6,Rc6b7] } 31... Ne2+ { [%csl Rg1][%cal Bd4e2,Re2g1] } 32. Kh2 Rxf1
+33. Qf8+ { [%csl Rh6][%cal Ba3f8,Rf8h6] } 33... Kh5 34. Qc5+ $1
+{ [%csl Rh5][%cal Gf8c5,Rc5h5] } 34... g5 35. h4 h6 36. Qe3 $1
+{ [%cal Gc5e3,Re3f3] } 36... Bg4 37. cxb7 Rg1 38. b8=Q Rg2+ $10
+{ [%csl Rh2][%cal Bg1g2,Rg2h2] } ) ( 28. h4 $1 { [%cal Gh2h4] } 28... Nd4 (
+28... Bxc4 $2 { [%csl Rc4][%cal Re6c4,Ya3c3] } 29. Qxc3 Rxf1+
+{ [%csl Rg1][%cal Bd1f1,Rf1g1] } 30. Kh2 Rxf2+ { [%csl Rh2][%cal Bf1f2,Rf2h2] }
+31. Kh3 Be6+ { [%csl Rh3][%cal Bc4e6,Re6h3] } 32. g4 $18 ) 29. Nf6+
+{ [%csl Rg8][%cal Be8f6,Rf6g8] } ( 29. Kh2 { [%cal Bg1h2] } 29... Rxf1 30. Qxc3
+Rxf2+ { [%csl Rh2][%cal Bf1f2,Rf2h2] } 31. Kh1 Rf1+ $10
+{ [%csl Rh1][%cal Bf2f1,Rf1h1] } ) 29... Kg7 ( 29... Kh8 $4
+{ [%csl Rh8][%cal Rg8h8,Yc5c6] } 30. c6 $18 ) 30. Ne8+ $10
+{ [%csl Rg7][%cal Bf6e8,Re8g7] } 30... Kh6 $4
+{ [Critical Checkpoint: White to move | TASK 3: Find the win for White. Time to think: 5 minutes.] [%csl Rh6][%cal Rg7h6] }
+31. c6 $1 { [%cal Gc5c6,Rc6b7] } 31... Ne2+ { [%csl Rg1][%cal Bd4e2,Re2g1] }
+32. Kh2 Rxf1 33. Qf8+ { [%csl Rh6][%cal Ba3f8,Rf8h6] } 33... Kh5 34. Qc5+ $1
+{ [%csl Rh5][%cal Gf8c5,Rc5h5] } 34... f5 35. Qe3 $1
+{ [%cal Gc5e3,Re3e6,Re3f3] } ( 35. cxb7 $2 { [%csl Rb7][%cal Rc6b7,Yf1g1] }
+35... Rg1 $1 $10 { [%cal Gf1g1] } ) 35... Bd4 $2 { [%csl Rd4][%cal Rc3d4] } (
+35... f4 { [%cal Bf5f4] } 36. Qxf3+ { [%csl Rh5][%cal Be3f3,Rf3h5] } ( 36. Qc5+
+$2 { [%csl Rh5,Rc5][%cal Re3c5,Rc5h5,Ye6f5] } 36... Bf5 $19 ) 36... Bg4 37.
+Qd5+ { [%csl Rh5][%cal Bf3d5,Rd5h5] } 37... Bf5 38. g4+
+{ [%csl Rh5][%cal Bg3g4,Rg4h5] } ( 38. Qg2 $1 { [%cal Gd5g2,Rg2f1] } ) 38...
+Kxh4 $1 { [%csl Gh4][%cal Gh5h4,Rh4g4] } ( 38... Kxg4 $2
+{ [%csl Rg4][%cal Rh5g4,Yd5g2] } 39. Qg2+ { [%csl Rg4][%cal Bd5g2,Rg2g4] }
+39... Kxh4 40. Qxf1 f3 41. c7 Be5+ { [%csl Rh2][%cal Bc3e5,Re5h2] } 42. Kh1 $18
+) ( 38... Kh6 $2 { [%csl Rh6][%cal Rh5h6,Yg4f5] } 39. gxf5 Rxf2+
+{ [%csl Rh2][%cal Bf1f2,Rf2h2] } 40. Kh3 $18 ) 39. Qg2 $1
+{ B1) [%cal Gd5g2,Rg2f1] } 39... Re1 $2
+{ and now: B14) [%csl Re1][%cal Rf1e1] } ( 39... Rd1 $1
+{ is correct [%cal Gf1d1] } 40. gxf5 f3 $1 { [%cal Gf4f3,Rf3g2] } 41. Qh3+
+{ [%csl Rh4][%cal Bg2h3,Rh3h4] } 41... Kg5 42. Qxf3 Be5+
+{ [%csl Rh2][%cal Bc3e5,Re5h2] } 43. Kg2 Nf4+ { [%csl Rg2][%cal Be2f4,Rf4g2] }
+44. Kh2 Ne2+ $10 { [%csl Rh2][%cal Bf4e2,Re5h2] } ) 40. gxf5 $2
+{ [%csl Rf5][%cal Rg4f5,Yf4f3] } ( 40. f3 $2 { [%csl Rf3][%cal Rf2f3,Ye2g3] }
+40... Ng3 $19
+{ Karthikeyan thought Black’s bishop was on b2 here and assumed the queen invasion on b2 was winning; [%cal Be2g3] }
+) ( 40. cxb7 $2 { [%csl Rb7][%cal Rc6b7,Yc3e5] } 40... Be5 41. Qd5
+{ [Critical Checkpoint: Black to move | TASK 4: Time to think: 5 minutes.] [%cal Bg2d5] }
+41... Rf1 $1 { (Aravindh; [%cal Ge1f1,Rf1f2] } ( 41... Nd4 $2
+{ [%csl Rd4][%cal Re2d4,Yg4f5] } 42. gxf5 f3+ { [%csl Rh2][%cal Bf4f3,Re5h2] }
+43. Qxe5 $18 ) 42. Qxe5 Rxf2+ { [%csl Rh2][%cal Bf1f2,Rf2h2] } 43. Kh1 Kg3 $19
+) ( 40. Nd6 $2 { [%csl Rd6][%cal Re8d6,Yf5g4] } 40... Bxg4 41. c7 Rg1 ( 41...
+h5 $2 { (Pragg) [%csl Rh5][%cal Rh7h5,Yd6f7] } 42. Nf7 $1 { [%cal Gd6f7] }
+42... Bf6 43. c8=Q $1 { [%cal Gc7c8,Rc8b7] } ( 43. f3 $2
+{ (Pragg) [%csl Rf3][%cal Rf2f3,Ye2g3] } 43... Ng3 $1 { [%cal Ge2g3] } 44. fxg4
+Nf1+ { [%csl Rh2][%cal Bg3f1,Rf1h2] } 45. Qxf1 Rxf1 46. c8=Q Rf2+
+{ [%csl Rh2][%cal Bf1f2,Rf2h2] } 47. Kg1 Kg3 48. Nd6 Rg2+
+{ [%csl Rg1][%cal Bf2g2,Rg2g1] } 49. Kf1 Rf2+ { [%csl Rf1][%cal Bg2f2,Rf2f1] }
+50. Ke1 Bc3+ { [%csl Re1][%cal Bf6c3,Rc3e1] } 51. Kd1 Rd2+
+{ [%csl Rd1][%cal Bf2d2,Rd2d1] } 52. Kc1 Rxd6 $10
+{ Karthikeyan [%csl Bd6][%cal Bd2d6] } ) 43... Bxc8 44. Qxg6 Be7 45. Qe4 $1
+{ (Aravindh) [%cal Gg6e4,Re4e7] } 45... Bf6 46. Ne5 Bg4 47. Qd5 $1 $18
+{ Aravindh [%cal Ge4d5,Rd5b7] } ) 42. Qe4 f3 43. Qe7+
+{ [%csl Rh4][%cal Be4e7,Re7h4] } 43... Bf6 $1 { [%cal Gc3f6,Rf6e7] } 44. Qxf6+
+{ [%csl Rh4][%cal Be7f6,Rf6h4] } 44... Kh5 45. Qe5+
+{ [%csl Rh5][%cal Bf6e5,Re5h5] } 45... g5 46. Qh8 Rg2+ $10
+{ [%csl Rh2][%cal Bg1g2,Rg2h2] } ) ( 40. Qh3+ $1
+{ [%csl Rh4][%cal Gg2h3,Rh3h4] } 40... Kg5 41. Nd6 $1
+{ this is why [%cal Ge8d6,Rd6b7] } 41... Bxg4 42. Nf7+
+{ [%csl Rg5][%cal Bd6f7,Rf7g5] } 42... Kf5 43. Nh6+ $18
+{ [%csl Rf5][%cal Bf7h6,Rh6f5] } ) 40... f3 $1 { [%cal Gf4f3,Rf3g2] } 41. Qh3+
+{ [%csl Rh4][%cal Bg2h3,Rh3h4] } 41... Kg5 42. Qxf3 Be5+
+{ [%csl Rh2][%cal Bc3e5,Re5h2] } 43. Kg2 Nf4+ $10
+{ [%csl Rg2][%cal Be2f4,Rf4g2] } ) 36. Qxd4 Nxd4 37. Nf6+
+{ [%csl Rh5][%cal Be8f6,Rf6h5] } 37... Kh6 { [%cal Bh5h6] } ) ( 28. Qxc3 $4
+{ [%csl Rc3][%cal Ra3c3,Yc6d4] } 28... Nd4 $19 ) 28... Rxf1+ $1
+{ [%csl Rg1,Gf1][%cal Gd1f1,Rf1g1] } ( 28... Rc1 $19 { [%cal Bd1c1] } ) 29.
+Kxf1 Bh3+ { [%csl Rf1][%cal Ge6h3,Rh3f1] } 30. Kg1 Nd4 { 0-1 [%cal Gc6d4] } 0-1
+
+[Event "Dynamic and Static Positions - Game 16 (Level 3)"]
+[Site "Elista"]
+[Date "2008.??.??"]
+[Round "1.16"]
+[White "Shakhriyar Mamedyarov"]
+[Black "Etienne Bacrot"]
+[Result "*"]
+[WhiteElo "2731"]
+[BlackElo "2705"]
+[Annotator "Chess Analysis"]
+[FEN "8/5r2/5k2/R6p/Pn1R1pp1/4p3/1P2K1PP/8 b - - 0 41"]
+[SetUp "1"]
+[Section "Theory"]
+[Topic "Dynamic Principles: Active Defence"]
+
+{ Position given as a starting diagram. Black to move The position at first glance looks hopeless, but upon closer inspection one can see that Black has a concrete way to save himself: B) }
+41... Kg7 $3
+{ Black sacrifices the knight to make his pawn majority on the kingside mean something of value., but does not lead to the same outcome: [%cal Gf6g7] }
+( 41... Kg6 $4 { looks very similar to [%csl Rg6][%cal Rf6g6] } ) ( 41... f3+
+$4 { [%csl Re2,Rf3][%cal Rf4f3,Rf3e2,Yg2f3] } 42. gxf3 gxf3+
+{ [%csl Re2][%cal Bg4f3,Rf3e2] } 43. Kxf3 $18 ) ( 41... Nc6 $4
+{ [%csl Rc6][%cal Rb4c6,Yd4f4] } 42. Rxf4+ $18 { [%csl Rf6][%cal Bd4f4,Rf4f6] }
+) 42. Rxb4 $1 { [%csl Gb4][%cal Gd4b4] } ( 42. Rd6 $1 { [%cal Gd4d6] } ) ( 42.
+Rg5+ { [%csl Rg7][%cal Ba5g5,Rg5g7] } 42... Kh6 43. Re5 f3+
+{ [%csl Re2][%cal Bf4f3,Rf3e2] } 44. gxf3 gxf3+
+{ [%csl Re2][%cal Bg4f3,Rf3e2] } 45. Kf1 ( 45. Kxe3 $2
+{ [%csl Re3][%cal Re2e3,Yb4c2] } 45... Nc2+ $19
+{ [%csl Re3][%cal Bb4c2,Rc2e3] } ) 45... Nc2 $1 { [%cal Gb4c2,Rc2d4] } 46. Rde4
+$5 { [%cal Yd4e4] } ( 46. Rd6+ $5 { [%csl Rh6][%cal Yd4d6,Rd6h6] } ) 46... Rb7
+$1 { [%cal Gf7b7,Rb7b2] } ( 46... Rd7 $2 { [%csl Rd7][%cal Rf7d7,Ye4e3] } 47.
+Rxe3 $18 ) 47. b4 e2+ { [%csl Rf1][%cal Be3e2,Re2f1] } 48. Kf2 e1=Q+
+{ [%csl Rf2][%cal Be2e1,Re1f2] } 49. Rxe1 Nxe1 50. Rxe1 Rxb4 $10 ) 42... f3+
+{ [%csl Re2][%cal Gf4f3,Rf3e2] } 43. gxf3 ( 43. Kf1 { [%cal Be2f1] } 43... e2+
+{ [%csl Rf1][%cal Be3e2,Re2f1] } 44. Kf2 fxg2+ { [%csl Rf2][%cal Bf3g2,Rf7f2] }
+) 43... gxf3+
+{ avoiding the premature pawn advance to e2, which allows White to seize the initiative with checks [%csl Re2,Gf3][%cal Gg4f3,Rf3e2] }
+44. Kxe3 $1 $2 { [%csl Re3][%cal Re2e3] } ( 44. Kf1 $1 $2
+{ [%csl Rf1][%cal Re2f1,Yf7c7] } 44... Rc7 $1 $10 { [%cal Gf7c7] } ( 44... Rd7
+$10 { [%cal Bf7d7] } ) ( 44... e2+ $2
+{ [%csl Rf1,Re2][%cal Re3e2,Re2f1,Yf1f2] } 45. Kf2 Re7 46. Rg5+
+{ [%csl Rg7][%cal Ba5g5,Rg5g7] } 46... Kh6 47. Rg1 $18 ) ( 44... Re7 $2
+{ [%csl Re7][%cal Rf7e7,Yb4f4] } 45. Rf4 $18 ) 45. Ra7 $1
+{ [%cal Ga5a7,Ra7c7] } 45... Rxa7 $10
+{ Black went on to save this rook and pawn ending easily. [%csl Ba7][%cal Bc7a7] }
+) 44... f2 45. Rb6 $1 { [%cal Gb4b6] } ( 45. Rg5+
+{ [%csl Rg7][%cal Ba5g5,Rg5g7] } 45... Kh6 $19 ) 45... Kh7 46. Rxh5+
+{ [%csl Rh7][%cal Ga5h5,Rh5h7] } 46... Kg7 47. Rg5+
+{ [%csl Rg7][%cal Gh5g5,Rg5g7] } 47... Kh7 ( 47... Kf8 { [%cal Bg7f8] } 48.
+Rb8+ { [%csl Rf8][%cal Bb6b8,Rb8f8] } 48... Ke7 49. Rb7+ $18
+{ [%csl Re7][%cal Bb8b7,Rb7e7] } ) 48. Rb4 $1 { [%cal Gb6b4] } 48... Rf3+ $5
+{ [%csl Re3][%cal Yf7f3,Rf3e3] } ( 48... Kh6 { [%cal Bh7h6] } 49. Rg2 $18 ) 49.
+Kd2 $1 { [%cal Ge3d2] } 49... Rh3 ( 49... Kh6 { [%cal Bh7h6] } 50. Rg2 Kh5 51.
+Rb8 $18 ) 50. Ke2 $18 *
+
+[Event "Dynamic and Static Positions - Game 17 (Level 4)"]
+[Site "Germany Bundesliga  /12"]
+[Date "2011.??.??"]
+[Round "1.17"]
+[White "Ferenc Berkes"]
+[Black "Sebastian Bogner"]
+[Result "1-0"]
+[WhiteElo "2706"]
+[BlackElo "2534"]
+[Annotator "Chess Analysis"]
+[FEN "2b5/pp2kpR1/2p4p/r2n3P/4NP2/P2P1B2/4PK2/8 w - - 0 34"]
+[SetUp "1"]
+[Section "Theory"]
+[Topic "Dynamic Principles: The Initiative"]
+
+{ Position given as a starting diagram. The Initiative: Possessing the initiative means dictating the agenda on the board with constant threats that keep the opponent reacting defensively rather than executing counterplans. | White to move }
+34. Ng5 $1
+{ (threat) This shows that not all endgames are boring technical affairs and that tactical alertness is required throughout the game. White seizes the initiative with this sacrifice. Directly going after the h-pawn with A) [%cal Ge4g5] }
+( 34. Rh7 $6
+{ is not efficient, as Black gets sufficient counterplay after [%cal Yg7h7,Rh7h6] }
+34... Bf5 35. Rxh6 Bxe4 36. Bxe4 Nxf4 $13 ) 34... hxg5
+{ White gets a dangerous passed pawn as a result. [%csl Gg5][%cal Gh6g5] } (
+34... Be6 { allows [%cal Bc8e6] } 35. f5 $1
+{ luring the bishop away from the f7-pawn and getting attacking chances against the black king as well: A2) [%cal Gf4f5,Rf5e6] }
+35... Kf6 ( 35... Kf8 { [%cal Be7f8] } 36. Nxe6+
+{ [%csl Rf8][%cal Bg5e6,Re6f8] } 36... fxe6 37. Rxb7 $18 ) ( 35... hxg5
+{ [%cal Bh6g5] } 36. fxe6 Kxe6 37. Rxg5 $18
+{ the outside passed pawn is too dangerous. [%csl Bg5][%cal Bg7g5] } ) 36. Nxe6
+fxe6 ( 36... Ne7 $5 { [%cal Yd5e7,Re7f5] } 37. Rh7 $18 ) 37. Rg6+
+{ [%csl Rf6][%cal Bg7g6,Rg6f6] } 37... Kxf5 38. e4+ $18
+{ [%csl Rf5][%cal Be2e4,Re4f5] } ) ( 34... Kf8 { [%cal Be7f8] } 35. Rxf7+
+{ [%csl Rf8][%cal Bg7f7,Rf7f8] } 35... Kg8 36. Bxd5 cxd5 37. Rc7 $18 ) 35. h6
+{ (threat) [%cal Gh5h6] } 35... Bf5 { B) [%cal Gc8f5] } ( 35... Nf6
+{ [%cal Bd5f6] } 36. fxg5 Bf5 37. gxf6+ { [%csl Re7][%cal Bg5f6,Rf6e7] } 37...
+Kxf6 38. e4 Bg6 39. d4 Rxa3 40. e5+ { [%csl Rf6][%cal Be4e5,Re5f6] } 40... Ke6
+( 40... Kf5 { [%cal Bf6f5] } 41. h7 $18 ) 41. Rxg6+ $1 $18
+{ [%csl Re6,Gg6][%cal Gg7g6,Rg6e6] } ) ( 35... Kf8 { [%cal Be7f8] } 36. Rxg5
+$18 ) 36. e4 $1
+{ (threat) White does not want to let up the pressure and keeps making one threat after another, keeping Black busy with defending tasks. B) [%cal Ge2e4,Re4f5,Re4d5] }
+( 36. fxg5 $2 { [%csl Rg5][%cal Rf4g5,Ye7f8] } 36... Kf8 37. e4 ( 37. Bh5
+{ [%cal Bf3h5] } 37... Be6 ) 37... Bg6 38. exd5 cxd5 $13 ) ( 36. Rxg5 $2
+{ [%csl Rg5][%cal Rg7g5,Yd5f4] } 36... Nxf4 37. h7 Nh3+
+{ [%csl Rf2][%cal Bf4h3,Rh3f2] } 38. Kg3 Nxg5 39. h8=Q Nxf3 40. Kxf3 b6 $10 ) (
+36. Be4 $4 { [%csl Re4][%cal Rf3e4,Yf5e4] } 36... Bxe4 37. dxe4 Nf6 38. fxg5
+Rxg5 $19 ) 36... Nxf4 $2 { [%csl Rf4][%cal Rd5f4] } ( 36... gxf4
+{ [%cal Bg5f4] } 37. exf5 Nf6 38. h7 Nxh7 39. Rxh7 Rxf5 ( 39... Rxa3
+{ [%cal Ba5a3] } 40. Bh5 $16 ) 40. Bh5 $16 ) ( 36... Bg6 { [%cal Bf5g6] } 37.
+Rxg6 $1 { (capture) [%csl Gg6][%cal Gg7g6,Rg6g5] } 37... fxg6 38. h7
+{ (threat) +–; [%cal Bh6h7] } ) ( 36... Kf8 { [%cal Be7f8] } 37. exf5 gxf4 38.
+Bxd5 Rxd5 39. f6 $18 ) 37. exf5
+{ (capture) Now both the knight and rook are unable to come to the kingside to stop the dangerous passed pawn. [%csl Gf5][%cal Ge4f5] }
+37... Kf8 ( 37... Kf6 { [%cal Be7f6] } 38. Rg8 $18 ) 38. f6
+{ (threat) 1-0 [%cal Gf5f6] } 1-0
+
+[Event "Dynamic and Static Positions - Game 18 (Level 1)"]
+[Site "Austria Bundesliga"]
+[Date "2021.??.??"]
+[Round "1.18"]
+[White "Robert Markus"]
+[Black "Petr Haba"]
+[Result "*"]
+[WhiteElo "2592"]
+[BlackElo "2439"]
+[Annotator "Chess Analysis"]
+[FEN "2qr2n1/6pk/1nr2pp1/p1N1p3/P3P2P/BQ4P1/2R2P1K/2R5 w - - 0 36"]
+[SetUp "1"]
+[Section "Theory"]
+[Topic "Dynamic Principles: The Initiative"]
+
+{ Position given as a starting diagram. White to move | TASK 1: Find the forced win for White. Time to think: 5 to 8 minutes. }
+36. Nd7 $1
+{ Many club-level players would overlook this resource entirely; verifying its concrete consequences marks strong calculation. [%cal Gc5d7] }
+36... Rxc2 ( 36... Rxd7 { [%cal Bd8d7] } 37. Rxc6 $18 ) 37. Nf8+ $1
+{ This is the move that justifies the previous move. [%csl Rh7][%cal Gd7f8,Rf8h7] }
+37... Kh8 ( 37... Rxf8 { [%cal Bd8f8] } 38. Rxc2 $18 ) 38. Nxg6+
+{ [%csl Rh8][%cal Gf8g6,Rg6h8] } 38... Kh7 39. Nf8+
+{ [%csl Rh7][%cal Gg6f8,Rf8h7] } 39... Kh8 40. Rxc2 Qg4 41. Qxb6
+{ – [%csl Gb6][%cal Gb3b6] } *
+
+[Event "Dynamic and Static Positions - Game 19 (Level 2)"]
+[Site "Amsterdam"]
+[Date "2019.??.??"]
+[Round "1.19"]
+[White "Peter Svidler"]
+[Black "Vladimir Kramnik"]
+[Result "0-1"]
+[WhiteElo "2729"]
+[BlackElo "2753"]
+[Annotator "Chess Analysis"]
+[FEN "2rq1rk1/p3bppp/1p2p3/7n/1nPP4/P1N2P2/1B2QP1P/1BR2RK1 b - - 0 16"]
+[SetUp "1"]
+[Section "Theory"]
+[Topic "Dynamic Principles: The Initiative"]
+
+{ Position given as a starting diagram. Black to move | TASK 1: Time to think: 5 minutes. Find a good counterattacking continuation for Black. [%csl Yd4] }
+16... Bd6 $1 { Directly going for mate. B) [%cal Ge7d6] } 17. f4 ( 17. Ne4
+{ [%cal Bc3e4] } 17... f5 18. Nxd6 Nf4 $1 $19 { [%cal Gh5f4,Rf4e2] } ) ( 17.
+Qe4 { [%cal Be2e4] } 17... f5 18. Qxe6+ { [%csl Rg8][%cal Be4e6,Re6g8] } 18...
+Kh8 19. axb4 Nf4 $19
+{ Usually when the knight lands on this square, especially if opponent’s f-pawns are doubled, it is quite ominous; [%cal Bh5f4] }
+) ( 17. Kh1 { [%cal Bg1h1] } 17... Qh4 18. f4 Bxf4 19. f3 Ng3+ $19
+{ [%csl Rh1][%cal Bh5g3,Rg3h1] } ) 17... Qh4 18. f3 ( 18. Qf3 { [%cal Be2f3] }
+18... Bxf4 $19 ) 18... Nxf4 19. Qd2 Nbd3 $19
+{ 0-1 Black wins a lot of material. [%cal Gb4d3] } 0-1
+
+[Event "Dynamic and Static Positions - Game 20 (Level 2)"]
+[Site "Moscow"]
+[Date "2011.??.??"]
+[Round "1.20"]
+[White "Evgeny Tomashevsky"]
+[Black "Anton Shomoev"]
+[Result "1-0"]
+[WhiteElo "2695"]
+[BlackElo "2557"]
+[Annotator "Chess Analysis"]
+[FEN "4rrk1/p3q1n1/1p1p1npp/2pP1p2/2P1p2P/2N1PPPN/PPQ5/K2R3R w - - 0 22"]
+[SetUp "1"]
+[Section "Theory"]
+[Topic "Dynamic Principles: The Drawback Principle"]
+
+{ Position given as a starting diagram. The Drawback Principle: Almost every chess move carries both constructive aims and hidden drawbacks (squares vacated, defenders deflected, lines opened). Training calculation includes spotting and exploiting the unintended negative side effects of the opponent's last move. | White to move Black has just pushed the e-pawn to e4, illustrating the drawback principle in action. }
+22. Nf4
+{ The drawback of Black's recent e-pawn advance is that it surrenders control over the f4-square. [%cal Gh3f4] }
+22... Qf7
+{ The black queen defends the g6-pawn, but the drawback of this move is: [%cal Ge7f7] }
+23. Nb5
+{ The pawn on d6 has lost its support because of Black’s queen move. [%cal Gc3b5] }
+23... Rd8 $6
+{ A passive defensive move that reduces the activity of the black rook, condemning it to a passive role. The drawback to [%cal Ye8d8] }
+( 23... Qd7 $5 { would have been [%cal Yf7d7] } 24. Nxg6
+{ The drawback of the black rook abandoning the e-file is that it allows White to play: [%csl Bg6][%cal Bf4g6] }
+) 24. fxe4 { White gets some action on the e-file. [%csl Ge4][%cal Gf3e4] }
+24... Nxe4
+{ And the drawback of this move is that it allows White to play: [%csl Ge4][%cal Gf6e4] }
+25. g4 $1 { [%cal Gg3g4] } 25... a6 26. gxf5 $13
+{ White could have got a small advantage with [%csl Gf5][%cal Gg4f5] } ( 26.
+Na3 { [%cal Bb5a3] } ) 26... axb5
+{ was played in the game that White eventually won... 1-0 [%csl Gb5][%cal Ga6b5] }
+1-0
+
+[Event "Dynamic and Static Positions - Game 21 (Level 2)"]
+[Site "Amsterdam"]
+[Date "2008.??.??"]
+[Round "1.21"]
+[White "Erwin l’Ami"]
+[Black "Viktor Kortchnoi"]
+[Result "1-0"]
+[WhiteElo "2610"]
+[BlackElo "2602"]
+[Annotator "Chess Analysis"]
+[FEN "rrb5/p2qn1bk/3p3p/Q1pPp3/2N1P1p1/P2P1pP1/3B1P1P/RR3BK1 w - - 0 25"]
+[SetUp "1"]
+[Section "Theory"]
+[Topic "Dynamic Principles: The Pawn Break"]
+
+{ Position given as a starting diagram. The Pawn Break: Pawn breaks open closed or cramped positions, strike the base or head of enemy pawn chains, increase the pace of operations, open files and diagonals for inactive pieces, and transform static structures into dynamic battlefields. | White to move The queenside seems to be the area where the main battle takes place. Based on the pawn structure, White has a very nice square for his knight on c4. Generally, most of White’s pieces are more active than Black’s. Another important aspect is the weakness of the base of Black’s pawn chain, namely the d6-pawn. Among White’s forces, only the light-squared bishop lacks any sort of mobility. Based on these features, White can embark on his next move. }
+25. d4 $1 { (pawn break) [%cal Gd3d4] } 25... cxd4 ( 25... exd4
+{ [%cal Be5d4] } 26. Bf4 $18
+{ The d6-pawn cannot be saved and White will get connected passed pawns. [%cal Bd2f4] }
+) 26. Bb4
+{ (threat) The point! Either of the captures give access to White to attack the weak d6-pawn. [%cal Gd2b4] }
+26... Ng6 27. Bxd6
+{ (capture) White’s pieces are more active and he should win comfortably. [%csl Gd6][%cal Gb4d6] }
+27... Rxb1 28. Rxb1 Bf6 29. Bc7 ( 29. Nb6
+{ is a simple tactic that White could have played too. [%cal Bc4b6] } ) 29...
+Qg7 30. Nd6 Bd7 31. Rb7 Nf8 32. Rxa7 Rxa7 33. Qxa7 Qg5 34. Nc4 Bg7 35. Bd6
+{ 1-0 White dominated with his overwhelming positional advantage in terms of better pieces and pawn structure. He used little tactics to achieve this favourably. [%cal Gc7d6] }
+1-0
+
+[Event "Dynamic and Static Positions - Game 22 (Level 1)"]
+[Site "Cheliabinsk"]
+[Date "2021.??.??"]
+[Round "1.22"]
+[White "Olga Badelka"]
+[Black "Aleksey Goganov"]
+[Result "*"]
+[WhiteElo "2440"]
+[BlackElo "2589"]
+[Annotator "Chess Analysis"]
+[FEN "8/6k1/2R5/4ppp1/3b4/7P/1r2BP2/5K2 b - - 0 53"]
+[SetUp "1"]
+[Section "Theory"]
+[Topic "Dynamic Principles: The Pawn Break"]
+
+{ Position given as a starting diagram. Black to move | TASK 1: Find a forced way to win some material. Time to think: 5 minutes. Another slightly tougher position for this level. Give your best effort and check your conclusions carefully before seeing the solution! }
+53... f4 $1 { [%cal Gf5f4] } 54. f3 ( 54. Ke1 { [%cal Bf1e1] } 54... Rb1+
+{ [%csl Re1][%cal Bb2b1,Rb1e1] } 55. Kd2 ( 55. Bd1 { [%cal Be2d1] } 55... Bxf2+
+$19 { [%csl Re1][%cal Bd4f2,Rf2e1] } ) 55... Bxf2 $19 ) 54... e4 $1
+{ A very important resource. [%cal Ge5e4] } 55. fxe4 f3 56. Bd3
+{ Prevents the back-rank rook checkmate on b1. [%cal Ge2d3] } ( 56. Bxf3
+{ [%cal Be2f3] } 56... Rf2+ $19 { [%csl Rf1][%cal Bb2f2,Rf2f1] } ) 56... Rd2 (
+56... Rh2 { [%cal Bb2h2] } 57. Ke1 Rxh3 $19 ) 57. Bc2 Rh2
+{ White resigned. [%cal Gd2h2] } *
+
+[Event "Dynamic and Static Positions - Game 23 (Level 3)"]
+[Site "Gibraltar"]
+[Date "2016.??.??"]
+[Round "1.23"]
+[White "Santosh Gujrathi Vidit"]
+[Black "Natalija Pogonina"]
+[Result "*"]
+[WhiteElo "2642"]
+[BlackElo "2454"]
+[Annotator "Chess Analysis"]
+[FEN "r2qb1k1/1p1r1ppp/1Qp1p3/p3P3/P1NP4/6P1/1P3P1P/2RR2K1 b - - 0 23"]
+[SetUp "1"]
+[Section "Theory"]
+[Topic "Dynamic Principles: The Pawn Break"]
+
+{ Position given as a starting diagram. Black to move This game is a good example of what happens when one try to defend slightly worse positions against a stronger and experienced player. They will gradually outplay the player without chances of counterplay. Hence, it is important to seize the player's active chances early on before things become too cramped. TASK 1: How can Black defend this position? Time to think: 10 minutes. }
+23... c5 $1
+{ Black’s bishop on e8 is very happy to see this move. New doors are being opened for it! [%cal Gc6c5] }
+( 23... Rd5 $6
+{ is the move Analysis mentioned earlier, in the context of forcing moves that pawn breaks also help in accelerating the speed of the game. When the position is of a closed nature, both sides should keep an eye on the possible pawn breaks by both sides, as they can turn the tide of the game very quickly. [%cal Yd7d5] }
+24. Qxd8 Raxd8 25. Nd6
+{ White keeps the pressure on. In the game, Black played [%cal Bc4d6] } ) (
+23... Ra6 $2
+{ and suffered for a long time. When the player's pieces are cramped and lacking in space to move about, it is important to keep looking for creative ways to conjure activity. [%csl Ra6][%cal Ra8a6,Yb6b3] }
+24. Qb3 $16 Rd5 25. Qxb7 $1 { [%csl Gb7][%cal Gb3b7,Rb7a6] } 25... Ra8 26. Nd6
+Rb8 27. Qa6 Bd7 28. Qe2 $18 Qb6 29. Qh5 Rf8 30. Nc4 Qb4 31. Ne3 Qxb2 32. Rb1
+Qc3 33. Qh4 Qa3 34. Ra1 Qb3 35. Qe7 Re8 36. Qa3 Qb6 37. Nxd5 cxd5 38. Qd6 Qa7
+39. Rdc1 Bc8 40. Rc5
+{ and White won easily. This is what happens when one do not look for active counterplay in a cramped position. This shows how pawn breaks can help the player in passive, cramped positions to open up the position for the player's pieces. But many players will not feel comfortable to drastically change the nature of the position, even if it means they have to struggle for space. The fear of the unknown or the impending complexity can be very tough to handle for many. [%cal Bc1c5] }
+) 24. Qxd8
+{ The critical move. White wants to keep the position locked with the knight on d6 and the pawns on f4 and e5. After [%csl Gd8][%cal Gb6d8] }
+( 24. Qxc5 { [%cal Bb6c5] } 24... Rd5
+{ the white queen cannot defend both the d4- and the a4-pawn at the same time: [%cal Bd7d5] }
+25. Qa3 Bxa4 $5 { [%cal Ye8a4,Ra4d1] } ( 25... Rxd4 { [%cal Bd5d4] } 26. Rxd4
+Qxd4 $10 ) 26. Qxa4 b5
+{ and it is obvious that Black has equalised. [%cal Bb7b5] } ) 24... Raxd8 25.
+Nd6 $1 { [%cal Gc4d6] } ( 25. Nxa5 { [%cal Bc4a5] } 25... cxd4 26. f4 f6 $1
+{ (another pawn break that comes to Black’s aid) [%cal Gf7f6] } 27. Nc4 Bh5 28.
+Rd2 Rc7 $15 ) 25... cxd4 26. Rxd4 ( 26. Rc5 $5 { [%cal Yc1c5,Rc5a5] } 26... b6
+27. Rc6 f6 28. f4 Ra7 $1
+{ (the reason for this move will become apparent later) [%cal Gd7a7] } 29. Rxb6
+( 29. Rc4 { [%cal Bc6c4] } 29... g5 30. Rdxd4 gxf4 31. gxf4 Rg7+
+{ [%csl Rg1][%cal Ba7g7,Rg7g1] } 32. Kf2 fxe5 33. fxe5 Bh5 34. Ne4 Rxd4 35.
+Rxd4 Kf7 $1 $10 { [%cal Gg8f7] } ) 29... fxe5 30. fxe5 Bxa4 31. Rxd4 Bc2 $10
+{ If required, Black can advance...a4-a3 with the rook firmly behind it. [%cal Ba4c2] }
+) 26... f6 $1 { [%cal Gf7f6,Rf6e5] } 27. f4
+{ [Critical Checkpoint: Black to move | TASK 2: How should Black continue? Time to think: 2 minutes.] [%cal Gf2f4] }
+27... g5 $1
+{ The third important pawn break. This opens the position completely for the black pieces and they can now move around freely. [%cal Gg7g5] }
+28. Rdc4 ( 28. Kf2 { [%cal Bg1f2] } 28... gxf4 29. gxf4 fxe5 30. fxe5 Rg7 31.
+Rg1 Rxg1 32. Kxg1 Bc6 33. Rg4+ { [%csl Rg8][%cal Bd4g4,Rg4g8] } 33... Kf8 34.
+Rf4+ { [%csl Rf8][%cal Bg4f4,Rf4f8] } 34... Kg8 35. Kf2 Rd7 ( 35... Ra8 $5
+{ is another creative way to create counterplay: [%cal Yd8a8] } 36. Ke3 Ra6 37.
+Kd2 Rb6 38. Kc3 Bd5 $1 { [%cal Gc6d5] } 39. b4 axb4+
+{ [%csl Rc3][%cal Ba5b4,Rb4c3] } 40. Rxb4 Rc6+ { [%csl Rc3][%cal Bb6c6,Rc6c3] }
+41. Kd4 Ra6
+{ and again, Black has achieved a very comfortable position [%cal Bc6a6] } )
+36. Ke3 Rg7 $132 ) 28... gxf4 29. gxf4 Rg7+ { [%csl Rg1][%cal Gd7g7,Rg7g1] }
+30. Kf2 Bc6 $132 { Closing the c-file effectively. [%cal Ge8c6] } *
+
+[Event "Dynamic and Static Positions - Game 24 (Level 3)"]
+[Site "Biel"]
+[Date "2000.??.??"]
+[Round "1.24"]
+[White "White"]
+[Black "Dimitrij Bunzmann"]
+[Result "*"]
+[WhiteElo "2450"]
+[BlackElo "2484"]
+[Annotator "Chess Analysis"]
+[FEN "2r5/5p1k/4b1rp/qp1pPp2/pNnP1P2/P4N2/1P2RQP1/6RK w - - 0 36"]
+[SetUp "1"]
+[Section "Theory"]
+[Topic "Dynamic Principles: The Pawn Break"]
+
+{ Position given as a starting diagram. White to move | TASK 1: Find the main idea and calculate as deeply as you can. Time to think: 5 to 8 minutes. }
+36. g4 $1 { [%cal Gg2g4] } 36... Rxg4 ( 36... fxg4 { [%cal Bf5g4] } 37. f5 $1
+{ [%cal Gf4f5,Rf5g6,Rf5e6] } ( 37. Nh4 { [%cal Bf3h4] } 37... g3 38. Rxg3 Rg4
+$16 ) 37... Bxf5 38. Nh4 Be6 39. Nxg6 fxg6 40. Qf6 $1 { [%cal Gf2f6,Rf6e6] }
+40... Re8 ( 40... Qb6 { [%cal Ba5b6] } 41. Qe7+
+{ [%csl Rh7][%cal Bf6e7,Re7h7] } ( 41. Rf2 $2 { [%csl Rf2][%cal Re2f2,Yc8g8] }
+41... Rg8 $13 ) ( 41. Nd3 { is also good enough for a win [%cal Bb4d3] } )
+41... Kg8 42. Rh2 $1 { [%cal Ge2h2,Rh2h6] } ( 42. Rf2 { [%cal Be2f2] } 42...
+Bf5 43. Rxg4 $1 { [%csl Gg4][%cal Gg1g4] } 43... Ne3 $1 { [%cal Gc4e3,Re3g4] }
+44. Rgf4 $1 $16 { [%cal Gg4f4] } ) 42... h5 43. Rxh5 $1
+{ [%csl Gh5][%cal Gh2h5] } 43... gxh5 44. Qg5+ { [%csl Rg8][%cal Be7g5,Rg5g8] }
+44... Kh7 45. Qxh5+ { [%csl Rh7][%cal Bg5h5,Rh5h7] } 45... Kg7 46. Qg5+ $18
+{ [%csl Rg7][%cal Bh5g5,Rg5g7] } ) 41. Rxg4 g5 42. Rxg5 $18 ) 37. Rxg4 fxg4 38.
+Qh4 $1 { This is the whole point. [%cal Gf2h4] } 38... Kg7 ( 38... gxf3
+{ [%cal Bg4f3] } 39. Rh2 ) ( 38... Qd8 { [%cal Ba5d8] } 39. Ng5+
+{ [%csl Rh7][%cal Bf3g5,Rg5h7] } 39... Kg6 40. Rh2 ) 39. Rh2 { – [%cal Ge2h2] }
+*
+
+[Event "Dynamic and Static Positions - Game 25 (Level 3)"]
+[Site "Vrsac   (2)"]
+[Date "2007.??.??"]
+[Round "1.25"]
+[White "Slavisa Brenjo"]
+[Black "Igor Miladinovic"]
+[Result "*"]
+[WhiteElo "2491"]
+[BlackElo "2607"]
+[Annotator "Chess Analysis"]
+[FEN "1rbr4/1p1p1k1p/5p2/p1P2p2/1P1Q1P2/q5P1/P6P/2R1R1K1 w - - 0 27"]
+[SetUp "1"]
+[Section "Theory"]
+[Topic "Dynamic Principles: The Pawn Break"]
+
+{ Position given as a starting diagram. White to move | White to play and win }
+27. g4 $3
+{ Adding a new dimension to the attack. Many developing players naturally feel that [%cal Gg3g4,Rg4f5] }
+( 27. Qd6 $2
+{ was the obvious winning move and could not find the defence for Black. A typical problem at this level: [%csl Rd6][%cal Rd4d6,Yd8e8] }
+27... Re8 $1 { [%cal Gd8e8] } ( 27... Rg8 $2
+{ can be refuted in many ways; one forcing continuation is [%csl Rg8][%cal Rd8g8,Yd6d5] }
+28. Qd5+ { [%csl Rf7][%cal Bd6d5,Rd5f7] } 28... Kg7 29. Re7+
+{ [%csl Rg7][%cal Be1e7,Re7g7] } 29... Kh8 30. Qf7 ( 30. Rce1 $18
+{ [%cal Bc1e1] } ) 30... Rxg3+ { [%csl Rg1][%cal Bg8g3,Rg3g1] } ( 30... Qxc1+
+{ [%csl Rg1][%cal Ba3c1,Rc1g1] } 31. Kg2 Qd2+ { [%csl Rg2][%cal Bc1d2,Rd2g2] }
+32. Kh3 $18 ) 31. hxg3 Qxg3+ { [%csl Rg1][%cal Ba3g3,Rg3g1] } 32. Kf1 Qf3+
+{ [%csl Rf1][%cal Bg3f3,Rf3f1] } 33. Ke1 $18 ) 28. Qxb8 Rxe1+
+{ [%csl Rg1][%cal Be8e1,Re1g1] } 29. Rxe1 Qxb4 $10 ) ( 27. Qd5+
+{ does not work as Black survives after [%csl Rf7][%cal Bd4d5,Rd5f7] } 27...
+Kg6 28. g4 d6 ) 27... d5 ( 27... fxg4
+{ loses to either [%csl Bg4][%cal Bf5g4] } 28. Qd5+
+{ [%csl Rf7][%cal Bd4d5,Rd5f7] } ( 28. f5 { [%cal Bf4f5] } 28... Qf3 29. Qd6
+{ or [%cal Bd4d6] } ) ( 28. Qe4 { [%cal Bd4e4] } ) ) 28. g5 Kg8 29. Qxf6 Rf8
+30. Qd6 { White should win this eventually. [%cal Gf6d6] } 30... Bd7 31. Qxd7
+Rbd8 32. Qe6+ { [%csl Rg8][%cal Gd7e6,Re6g8] } 32... Kh8 33. c6 bxc6 34. Qe5+
+{ [%csl Rh8][%cal Ge6e5,Re5h8] } 34... Kg8 35. Rxc6
+{ – [%csl Gc6][%cal Gc1c6] } *
+
+[Event "Dynamic and Static Positions - Game 26 (Level 3)"]
+[Site "Elista"]
+[Date "2008.??.??"]
+[Round "1.26"]
+[White "Alexander Grischuk"]
+[Black "Peter Leko"]
+[Result "*"]
+[WhiteElo "2719"]
+[BlackElo "2747"]
+[Annotator "Chess Analysis"]
+[FEN "r2qr1k1/1b2bppp/1pp1n3/p2p4/3P4/1PNNP1P1/P1Q2PBP/2RR2K1 w - - 0 19"]
+[SetUp "1"]
+[Section "Theory"]
+[Topic "Dynamic Principles: The Pawn Break"]
+
+{ Position given as a starting diagram. White to move } 19. Rb1 $5
+{ Preparing to open the position on the queenside. [%cal Yc1b1] } 19... Ba3 20.
+b4 $1
+{ Here one can see the pawn break being applied to open the queenside to gain better access to the pawn weaknesses there and also to open lines for White’s pieces. [%cal Gb3b4] }
+20... axb4 21. Nxb4 Qe7 22. Qb3 Ra7 { After [%cal Ga8a7] } ( 22... b5
+{ [%cal Bb6b5] } 23. Nc2
+{ White can hope to exploit the weaknesses on the queenside in the long run. [%cal Bb4c2] }
+) 23. Nc2 b5 24. Bxd5 cxd5 25. Nxb5 Ra6 26. Nbxa3
+{ It looks like White has won a healthy pawn, but Black can create serious counterplay on the kingside: [%csl Ga3][%cal Gb5a3] }
+26... Bc8 $1
+{ Black has good compensation, but White eventually won the game. [%cal Gb7c8] }
+*
+
+[Event "Dynamic and Static Positions - Game 27 (Level 2)"]
+[Site "Ohrid"]
+[Date "2009.??.??"]
+[Round "1.27"]
+[White "Alexei Shirov"]
+[Black "Mikulas Manik"]
+[Result "*"]
+[WhiteElo "2730"]
+[BlackElo "2426"]
+[Annotator "Chess Analysis"]
+[FEN "2r1kb2/5pp1/b3pPP1/p1npP3/qp1N4/P2PBN2/1P2Q3/1K5R w - - 0 27"]
+[SetUp "1"]
+[Section "Theory"]
+[Topic "Dynamic Principles: Maintaining Tension"]
+
+{ Position given as a starting diagram. Maintaining Tension: Premature pawn or piece exchanges frequently help the opponent resolve structural problems. Maintaining calculated tension increases complexity, creates lingering defensive burdens, and preserves richer tactical and strategic possibilities. | White to move }
+27. Rh8 $1
+{ Not defending the d3-pawn. Counterattack is the best defence. [%cal Gh1h8] }
+( 27. gxf7+ $2 { [%csl Re8,Rf7][%cal Rg6f7,Rf7e8,Ye8d7] } 27... Kd7 $1
+{ [%cal Ge8d7] } ) 27... Bxd3+ { [%csl Rb1][%cal Ga6d3,Rd3b1] } 28. Qxd3 Nxd3
+29. fxg7 Qd1+ { [%csl Rb1][%cal Ga4d1,Rd1b1] } 30. Ka2 Kd7 31. Rxf8 $1
+{ Threatening a decisive rook invasion on f7 followed by pawn promotion with checkmate on g8. [%csl Gf8][%cal Gh8f8,Rf8f7] }
+31... Re8 32. gxf7 ( 32. Rxe8 $18 { [%cal Bf8e8] } ) 32... b3+
+{ [%csl Ra2][%cal Gb4b3,Rb3a2] } 33. Nxb3
+{ Black resigned. [%csl Gb3][%cal Gd4b3] } *
+
+[Event "Dynamic and Static Positions - Game 28 (Level 4)"]
+[Site "Gibraltar"]
+[Date "2016.??.??"]
+[Round "1.28"]
+[White "SP Sethuraman"]
+[Black "Radoslaw Wojtaszek"]
+[Result "*"]
+[WhiteElo "2639"]
+[BlackElo "2727"]
+[Annotator "Chess Analysis"]
+[FEN "r3r1k1/1bp2pbp/2qp1np1/np6/3PP3/P4N1P/B2N1PP1/1RBQR1K1 b - - 0 19"]
+[SetUp "1"]
+[Section "Theory"]
+[Topic "Dynamic Principles: Maintaining Tension"]
+
+{ Position given as a starting diagram. Black to move } 19... d5 20. Ne5 $5
+{ [%cal Yf3e5,Re5c6] } 20... Qa6 ( 20... Qb6 $2
+{ [%csl Rb6][%cal Rc6b6,Yd2f3] } 21. Ndf3 $1 { [%cal Gd2f3] } 21... Nc4 ( 21...
+Nxe4 { [%cal Bf6e4] } 22. Rxe4 $1 { [%csl Ge4][%cal Ge1e4] } 22... dxe4 23.
+Bxf7+ { [%csl Rg8][%cal Ba2f7,Rf7g8] } 23... Kh8 24. Ng5 $18 ) 22. Nxc4 $1
+{ [%csl Gc4][%cal Ge5c4,Rc4b6] } 22... dxc4 23. Bxc4 Bxe4 24. Rxb5 Bxf3 25.
+Rxe8+ { [%csl Rg8][%cal Be1e8,Re8g8] } 25... Rxe8 26. gxf3 $18 ) 21. a4 $1
+{ The psychological impact of such moves should not be underestimated. Such moves can upset the balance of the mind of many players in the heat of the battle. [%cal Ga3a4] }
+21... Nc4 ( 21... bxa4 { [%cal Bb5a4] } 22. Nxf7 ( 22. Qc2 { [%cal Bd1c2] } )
+22... Kxf7 23. e5 $5 $13 { [%cal Ye4e5,Re5f6] } 23... Nd7 ( 23... Kg8
+{ [%cal Bf7g8] } 24. exf6 Qxf6 25. Rxb7 Rxe1+ { [%csl Rg1][%cal Be8e1,Re1g1] }
+26. Qxe1 Nxb7 27. Bxd5+ { [%csl Rg8][%cal Ba2d5,Rd5g8] } 27... Kh8 28. Bxb7 Rb8
+$13 ) 24. Qf3+ { [%csl Rf7][%cal Bd1f3,Rf3f7] } 24... Kg8 25. Rxb7 $1
+{ [%csl Gb7][%cal Gb1b7,Rb7c7] } ) 22. Rxb5 Nxd2 $2
+{ The pressure generated by White’s previous moves that maintained the tension was a prime reason for inducing Black to commit this mistake. [%csl Rd2][%cal Rc4d2] }
+( 22... Nd6 { [%cal Bc4d6] } 23. Rb4 $14 ) ( 22... Nxe5 $1
+{ is the only way to get a playable position: [%csl Ge5][%cal Gc4e5] } 23. dxe5
+Rxe5 24. Nf3 ( 24. Bb2 { [%cal Bc1b2] } 24... Re7 ( 24... Ree8 { [%cal Be5e8] }
+25. e5 Nd7 26. Bxd5 Bxd5 27. Rxd5 Nb6 28. Rb5 Nxa4 29. Qb3 Nxb2 30. Qxb2 $13 )
+25. Qa1 Qxa4 26. Bxf6 Bxf6 27. Qxf6 Qxb5 28. Qxe7 Qb2 $1 $13
+{ – [%cal Gb5b2,Rb2d2,Rb2a2] } ( 28... Rxa2 $2 { [%csl Ra2][%cal Ra8a2,Ye4e5] }
+29. e5 $1 $16 { [%cal Ge4e5] } ) ) 24... Rxe4 25. Rxe4 Nxe4 26. Rxb7 Qxb7 27.
+Bxd5 Qa7 28. Bxe4 Qxa4 $13
+{ It is important to assess this position correctly to go for this variation in a game. When one is under pressure, it is easy to imagine ghosts where none exist. [%csl Ba4][%cal Ba7a4] }
+) 23. Bxd2 Qxa4 24. Qxa4 Rxa4 25. Bb3 Rxd4 26. Nf3 $16
+{ White won in a few more moves. [%cal Ge5f3] } *
+
+[Event "Dynamic and Static Positions - Game 29 (Level 3)"]
+[Site "Germany Bundesliga  /15"]
+[Date "2014.??.??"]
+[Round "1.29"]
+[White "Etienne Bacrot"]
+[Black "Robert Kempinski"]
+[Result "*"]
+[WhiteElo "2719"]
+[BlackElo "2620"]
+[Annotator "Chess Analysis"]
+[FEN "2rr2k1/p3qpp1/1p1p1n2/3Pp1Q1/1PP3P1/P6P/2R3B1/5RK1 w - - 0 29"]
+[SetUp "1"]
+[Section "Theory"]
+[Topic "Dynamic Principles: Intermediate Moves"]
+
+{ Position given as a starting diagram. Intermediate Moves: Intermediate moves (zwischenzug) disrupt expected recapture sequences or routines. Because calculation naturally favors expected continuity, deliberate alertness for unexpected intermezzos is essential for both attack and defence. | White to move From this example, one can try to identify some of the common mistakes chess players at this level make while analysing positions in general and in calculation in particular. }
+29. Rcf2 $2
+{ [Critical Checkpoint: Black to move | TASK 1: Time to think: 10 minutes.] [%csl Rf2][%cal Rc2f2] }
+( 29. Qe3 { [%cal Bg5e3] } 29... Rc7 $13 ) 29... Nxd5 $2
+{ Black misses the boat completely! It so happens in a practical game that a player calculates a variation, checks it thoroughly, does not find anything wrong with it and plays it. The opponent also sees the same variations and comes to same conclusions! The funny part is that both miss something that is not so obvious at all. It is as if a deep, subconscious understanding exists among the players! Such is the case here. Both White and Black are optimistic about White’s pressure on the f-file and act according to that belief. [%csl Rd5][%cal Rf6d5] }
+( 29... Rxc4 $1 { looks like a blunder but... [%csl Gc4][%cal Gc8c4] } 30. Rxf6
+Rf4 $1
+{ This is the ‘minor’ detail both players probably missed. Missing intermediate moves and missing not so obvious, long-term sacrifices are both common problems even for stronger players, and definitely at the upcoming player level. Instead of White exploiting the pin on the f6-knight, Black turns the tables via a counter-pin on the f6-rook! The tragedy for White is that, after an eventual [%cal Gc4f4] }
+31. Rf5 ( 31. R1xf4
+{ is the the cleaner move order for White that avoids allowing Black to seize the first rank with the rook: [%csl Bf4][%cal Bf1f4] }
+31... exf4 32. Rf5 Qxg5 $1 { [%csl Gg5][%cal Ge7g5] } ( 32... Qe3+ $6
+{ [%csl Rg1][%cal Ye7e3,Re3g1,Re3a3] } 33. Kh2 Qg3+
+{ [%csl Rh2][%cal Be3g3,Rg3h2] } 34. Kh1 Qe1+ { [%csl Rh1][%cal Bg3e1,Re1h1] }
+35. Kh2
+{ and Black has nothing better than a draw by perpetual check [%cal Bh1h2] } )
+33. Rxg5 g6 { transposing to lines after [%cal Bg7g6] } ) 31... Qxg5 32. Rxg5
+g6 $1
+{ the rook on g5 is trapped and cannot escape from the cage. Ideally, if one can come to this point in the player's analysis in five minutes, one can be reasonably happy. While analysing positions, there are two aspects one need to take note of. One is identifying the main idea or the concept in the position, and the other is making it work – the nitty-gritty of the variations. Some players have difficulty in spotting the main tactical idea, others have a hard time going through the move-to-move, concrete analysis, and the rest have a tough time doing both! [%cal Gg7g6] }
+( 32... Rxf1+ { [%csl Rg1][%cal Bf4f1,Rf1g1] } 33. Kxf1 g6 34. Be4 Kg7
+{ is also winning for Black after [%cal Bg8g7] } 35. h4 Rh8 $1
+{ [%cal Gd8h8,Rh8h4] } 36. Bxg6 fxg6 37. h5 Rh6 ) 33. Rxf4 exf4
+{ Black threatens to bring the king to g7 and push f7-f6 to trap the rook, so White must do something concrete instead of looking for general moves: [%csl Bf4][%cal Be5f4] }
+34. Be4 { [Critical Checkpoint: ] [%cal Bg2e4] } 34... Kg7 $1 { [%cal Gg8g7] }
+35. h4 { A) Black has to be careful, as the hasty C) [%cal Bh3h4] } 35... Re8
+$4 { spoils all the hard work done until now: [%csl Re8][%cal Rd8e8] } ( 35...
+Rh8 $4 { [%csl Rh8][%cal Rd8h8,Ye4g6] } 36. Bxg6 $1 { [%csl Gg6][%cal Ge4g6] }
+36... fxg6 37. h5 Rh6 38. Kf2 Kf6 39. Rxg6+ { [%csl Rf6][%cal Bg5g6,Rg6f6] }
+39... Rxg6 40. hxg6 Kxg6 41. Kf3 Kg5 42. b5 $1
+{ and White wins because of zugzwang. This goes to show that accuracy and alertness are required even after one get a good position; reducing the player's alertness is not an option until the game is really over; [%cal Gb4b5] }
+) ( 35... Kh6 $2 { does not work: [%csl Rh6][%cal Rg7h6,Yg1f2] } 36. Kf2 Rc8
+37. Kf3 $132 ) ( 35... Kf6 $1
+{ is a nice prophylactic move, preventing tricks involving a bishop capture on g6 followed by an h-pawn advance to get the rook out of the cage. Even though White has an extra piece, his rook is never going to see the light of day. Black’s rook will have a free hand to collect White’s pawns one by one: [%cal Gg7f6] }
+36. Kg2 { and and now: D1) [%cal Bg1g2] } ( 36. Kf2
+{ was suggested during blindfold analysis from the starting position. Real improvement requires curiosity toward subtle move-order nuances and verifying the concrete details that separate seemingly similar moves. [%cal Bg1f2] }
+36... Rh8 $19
+{ When one look at positions casually, the difference between the moves [%cal Bd8h8] }
+) 36... Rh8
+{ This is good technique: lure the white king away to the kingside and then use the e-file to penetrate with the rook: [%cal Bd8h8] }
+( 36... Re8
+{ is also good enough for a win, but it gives White an interesting way to play for a counter-attack: [%cal Bd8e8] }
+37. Bf5 $5
+{ (the bishop is working very hard to give itself up to get the rook out of the cage) [%cal Ye4f5] }
+37... Re3 38. Be6 $5 { and here [%cal Yf5e6] } 38... fxe6 $2
+{ spoils all the hard work done so far in a single move: [%csl Re6][%cal Rf7e6] }
+( 38... Rxa3 $1 { [%csl Ga3][%cal Ge3a3] } 39. Bxf7 $5 { [%cal Ye6f7] } 39...
+Kxf7 40. h5
+{ [Critical Checkpoint: ] and finally it looks like the white rook can escape from the cage, but... [%cal Bh4h5] }
+40... Rg3+ $1
+{ is the key move for Black in this variation: [%csl Rg2][%cal Ga3g3,Rg3g2] }
+41. Kf2 gxh5 42. Rxh5 Kg6 $1
+{ This makes sure White’s rook will not be able to attack the d6- and a7-pawns easily, thereby gaining precious time for Black’s rook to go after White’s weak pawns and establish a clear material superiority: [%cal Gf7g6] }
+( 42... Rxg4 $2 { [%csl Rg4][%cal Rg3g4,Yf2f3] } 43. Kf3 $1 $10
+{ [%cal Gf2f3,Rf3g4] } ) 43. Rh8 Rb3
+{ and the ending should be a win for Black. Finally, if [%cal Bg3b3] } ) 39.
+dxe6 Rxa3 40. e7 Re3 41. b5 Rxe7 42. Rd5 $13
+{ and despite being two pawns down, Black is unable to take advantage of his pawns and White gets sufficient counterplay. However, Black is not obliged to take the bishop: [%cal Bg5d5] }
+) 37. Kh3 { this would not have been possible had White played [%cal Bg2h3] } (
+37. Kf3 { [%cal Bg2f3] } 37... Rxh4 ( 37... Re8 $19
+{ Black will soon collect the white pawns, while the white rook remains in the cage; [%cal Bh8e8] }
+) 38. Kxf4 Rh3 39. a4 Rb3 40. b5 Rb4 $19 { ) [%cal Bb3b4] } ) ) 36. Bxg6 fxg6
+37. h5 $18 ) ( 29... Kf8 $2 { [%csl Rf8][%cal Rg8f8,Yg5h4] } 30. Qh4 $18
+{ and if [%cal Bg5h4] } ) ( 29... Kh8 $2 { [%csl Rh8][%cal Rg8h8,Yf2f6] } 30.
+Rxf6 $18 ) 30. Qxe7 Nxe7 31. Rxf7 Re8 ( 31... Ng6 { [%cal Be7g6] } 32. Bd5 Kh7
+33. Rxa7 Nf4 34. Kh2 $18 ) 32. g5
+{ White gets a clear advantage that he easily converted to a win. This example shows that chess is a game where the human element also plays a major role in the player's decision-making. Keeping good concentration and remaining alert throughout the game for using the not so obvious chances that come the player's way out of the blue are some of the qualities one need to cultivate consciously. [%cal Gg4g5] }
+*
+
+[Event "Dynamic and Static Positions - Game 30 (Level 3)"]
+[Site "Wijk aan Zee"]
+[Date "2006.??.??"]
+[Round "1.30"]
+[White "Sergei Tiviakov"]
+[Black "Sergey Karjakin"]
+[Result "*"]
+[WhiteElo "2669"]
+[BlackElo "2660"]
+[Annotator "Chess Analysis"]
+[FEN "r3kb1r/1p1npppp/p1n5/4P3/6b1/2N1BN2/PP2BPPP/3RK2R w Kkq - 0 14"]
+[SetUp "1"]
+[Section "Theory"]
+[Topic "Dynamic Principles: Intermediate Moves"]
+
+{ Position given as a starting diagram. White to move White has a big lead in development, but the price he had to pay for that is in the form of the weak e5-pawn, which is under a double attack. There seems to be no good way to defend the pawn, but upon closer inspection one can see that White indeed has a fantastic resource: }
+14. h3 $1 { [%cal Gh2h3,Rh3g4] } 14... Bxf3 ( 14... Bh5 { [%cal Bg4h5] } 15.
+Nd5 $5 { [%cal Yc3d5] } ( 15. e6 $5 { [%cal Ye5e6,Re6d7] } 15... fxe6 16. Ng5
+Bxe2 17. Kxe2 $16 ) 15... O-O-O 16. e6 fxe6 17. Nf4 $16 ) ( 14... Bf5
+{ [%cal Bg4f5] } 15. g4 Bg6 16. e6 $16 ) 15. e6 $3
+{ This turns the game upside down. [%cal Ge5e6,Re6d7] } ( 15. Bxf3
+{ [%cal Be2f3] } 15... Ndxe5 ) 15... fxe6 ( 15... Bxe2 { [%cal Bf3e2] } 16.
+exd7+ { [%csl Re8][%cal Be6d7,Rd7e8] } 16... Kd8 17. Bb6#
+{ [%csl Rd8][%cal Be3b6,Rb6d8] } ) 16. Bxf3
+{ White obtains a clear advantage. Karjakin came up with some creative defensive moves in the final stages of the game and escaped with a draw. Dynamic concepts form the core of sharp practical play. Attention now turns briefly to the complementary static principles: prophylaxis and piece improvement. [%csl Gf3][%cal Ge2f3] }
+*
+
+[Event "Dynamic and Static Positions - Game 31 (Level 3)"]
+[Site "Danzhou"]
+[Date "2018.??.??"]
+[Round "1.31"]
+[White "Santosh Gujrathi Vidit"]
+[Black "Le Quang Liem"]
+[Result "*"]
+[WhiteElo "2718"]
+[BlackElo "2728"]
+[Annotator "Chess Analysis"]
+[FEN "2r1r1k1/p2n2p1/3b1n1p/q2p4/2p4B/2N5/PPQ1BPPP/2RR2K1 w - - 0 20"]
+[SetUp "1"]
+[Section "Theory"]
+[Topic "Static Principles: Prophylaxis"]
+
+{ Position given as a starting diagram. Static Positions — Prophylaxis: Prophylaxis anticipates and neutralizes the opponent's constructive plans and tactical resources before they materialize, uniting strategic understanding with deep concrete calculation. | White to move | TASK 1: How can White fight for an advantage? Time to think: 5 minutes. }
+20. Qf5 $2
+{ This was played in the game, and White lost most of his advantages in the position. [%csl Rf5][%cal Rc2f5] }
+( 20. Bf3 $2
+{ is very tempting, but unfortunately Black has a nice tactic: [%csl Rf3][%cal Re2f3,Yd5d4] }
+20... d4 $1 { [%cal Gd5d4,Rd4c3] } 21. Rxd4 Qe5 $1 $19 { [%cal Ga5e5,Re5d4] } )
+( 20. Bxf6 $1 { [%csl Gf6][%cal Gh4f6] } 20... Nxf6 21. g3 $1
+{ are the key moves that need to be found: [%cal Gg2g3] } 21... Re5 22. Bf3
+{ White can follow up with the king step to g2, rerouting the c3-knight to d4 via e2, and timing the b-pawn break. White has a clear and comfortable advantage without much risk. This is mostly a prophylactic continuation, but the g2-g3 plan emerges cleanly by analysing the immediate bishop retreat to f3, and from that line one come up with an improvement. This position was chosen to highlight how interconnected positional and tactical concepts are, and how they complement each other. In modern chess, to be a good positional player, one needs to have good calculation skills too, and vice versa. The direct [%cal Be2f3] }
+) ( 20. g3 $1
+{ is also playable, transposing to similar structures as the immediate bishop thrust to f6. [%cal Gg2g3] }
+) 20... Kh8 $132 { The position is complex but balanced. [%cal Gg8h8] } *
+
+[Event "Dynamic and Static Positions - Game 32 (Level 1)"]
+[Site "Opera Euro Rapid Prelim"]
+[Date "2021.??.??"]
+[Round "1.32"]
+[White "Leinier Dominguez Perez"]
+[Black "Magnus Carlsen"]
+[Result "1-0"]
+[WhiteElo "2758"]
+[BlackElo "2862"]
+[Annotator "Chess Analysis"]
+[FEN "2rr4/1b3p2/4pPpk/p1npP3/1p4p1/1B3P2/PPPRN3/1K1R4 w - - 0 28"]
+[SetUp "1"]
+[Section "Theory"]
+[Topic "Static Principles: Piece Improvement"]
+
+{ Position given as a starting diagram. Static Positions — Piece Improvement: Elevating the activity of worst-placed or passive pieces is a hallmark of positional mastery; passive forces leave the player effectively fighting short-handed. | White to move This is a comparatively tough position for this level. TASK 1: Find an effective mating attack against the black king. One that actually works! Not just a good looking attacking continuation. If you find the answer for this position, you can be really proud of yourself. Time to think: 10 minutes. [%csl Yg4] }
+28. Rd4 $1
+{ This move would have weaved a mating net around the black king and White would have won the game. Such moves are tough to find and evaluate correctly for players at this level. This is because the moves are not forced and it does not appear to win the game immediately. Black was better after the game continuation [%cal Gd2d4,Rd4g4] }
+( 28. Rh1+ $2
+{ and went on to win the game with [%csl Rh6,Rh1][%cal Rd1h1,Rh1h6,Yh6g5] }
+28... Kg5 $17 ) ( 28. f4 $2 { [%csl Rf4][%cal Rf3f4,Yg6g5] } 28... g5 $1 $19
+{ Missing this defensive counter-stroke leaves Black with a decisive advantage. [%cal Gg6g5] }
+( 28... Kh7 $2 { [%csl Rh7][%cal Rh6h7,Yd1h1] } 29. Rh1+
+{ [%csl Rh7][%cal Bd1h1,Rh1h7] } 29... Kg8 30. Ng3 $18
+{ was given as a solution by a student. He did not check the solution for mistakes and as a result could not find out where Black can change in this variation. A good attempt though. [%cal Be2g3] }
+) ) 28... g5 ( 28... Nxb3 { [%cal Bc5b3] } 29. Rh1+
+{ [%csl Rh6][%cal Bd1h1,Rh1h6] } 29... Kg5 30. f4+
+{ [%csl Rg5][%cal Bf3f4,Rf4g5] } 30... Kf5 31. Ng3#
+{ [%csl Rf5][%cal Be2g3,Rg3f5] } ) 29. Rxg4 a4 ( 29... Nxb3 { [%cal Bc5b3] }
+30. Nf4 $18 ) 30. Nf4 $1
+{ With an unstoppable mating rook check on h1. [%cal Ge2f4] } 1-0
+
+[Event "Dynamic and Static Positions - Game 33 (Level 1)"]
+[Site "Tornelo Rapid"]
+[Date "2021.??.??"]
+[Round "1.33"]
+[White "Baadur Jobava"]
+[Black "Glenn Flear"]
+[Result "*"]
+[WhiteElo "2603"]
+[BlackElo "2431"]
+[Annotator "Chess Analysis"]
+[FEN "3r4/1b1r3p/p3kpp1/R3p3/4P1P1/2N1KP2/1P4P1/7R w - - 0 31"]
+[SetUp "1"]
+[Section "Theory"]
+[Topic "Static Principles: Piece Improvement"]
+
+{ Position given as a starting diagram. White to move | TASK 1: Time to think: 3 to 5 minutes. Find a powerful continuation for White here. }
+31. Na4 $1
+{ After this move, Black cannot defend the h7-pawn, the rook and the bishop all at the same time. Something has to give. [%cal Gc3a4] }
+31... Rd3+ { [%csl Re3][%cal Gd7d3,Rd3e3] } 32. Kf2 Rd2+
+{ [%csl Rf2][%cal Gd3d2,Rd2f2] } 33. Kg3
+{ Thus, White’s king reaches safety, while all the threats from White remain. [%cal Gf2g3] }
+33... Bc8 34. Rxh7
+{ – Summary: Dynamic and static elements coexist in nearly every practical game. Mastery of both concrete calculation and structural evaluation equips a player to shift smoothly as the demands of the position evolve. [%csl Gh7][%cal Gh1h7] }
+*

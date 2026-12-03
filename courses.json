@@ -337,6 +337,29 @@
         "Part03_Game32_Canal_vs_Capablanca",
         "Part03_Game33_Rubinstein_vs_Maroczy"
       ]
+    },
+    "ramesh_improve_your_chess": {
+      "id": "ramesh_improve_your_chess",
+      "title": "Improve Your Chess Calculation",
+      "author": "R.B. Ramesh",
+      "series": "New In Chess",
+      "type": "calculation",
+      "book_pdf": "resources/books/Improve Your Chess Calculation (R.B. Ramesh [Ramachandran Ramesh]).pdf",
+      "chapters_dir": "chapters/ramesh_improve_your_chess/",
+      "pgn_dir": "My Courses PGN Database/ramesh_improve_your_chess/",
+      "total_chapters": 7,
+      "completed_chapters": [
+        1
+      ],
+      "chapter_names": [
+        "Chapter 01: Dynamic and Static Positions",
+        "Chapter 02: Calculation Training with Students",
+        "Chapter 03: The Analytical Process",
+        "Chapter 04: Forcing Moves",
+        "Chapter 05: Common Calculation Mistakes",
+        "Chapter 06: Improving Calculation Through Studies",
+        "Chapter 07: Practical Coaching Suggestions"
+      ]
     }
   }
 }
