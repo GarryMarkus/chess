@@ -1,0 +1,220 @@
+{
+  "ch22_d001": {
+    "fen": "rnbqkbnr/ppp2ppp/4p3/3p4/2PP4/2N5/PP2PPPP/R1BQKBNR b KQkq - 1 3",
+    "to_move": "Black",
+    "title": "Game 22: Pillsbury – Marco (after 3.Nc3)",
+    "source": "Part 02 (The Queen's Pawn Opening), Game 22 (Paris 1900)",
+    "lines": [
+      [
+        "Nf6",
+        "Bg5",
+        "Be7",
+        "e3",
+        "O-O"
+      ]
+    ]
+  },
+  "ch22_d002": {
+    "fen": "rnbqkb1r/ppp2ppp/4pn2/3p2B1/2PP4/2N5/PP2PPPP/R2QKBNR b KQkq - 3 4",
+    "to_move": "Black",
+    "title": "Game 22: Pillsbury – Marco (after 4.Bg5)",
+    "source": "Part 02 (The Queen's Pawn Opening), Game 22 (Paris 1900)",
+    "lines": [
+      [
+        "Be7",
+        "e3",
+        "O-O",
+        "Nf3",
+        "b6"
+      ],
+      [
+        "h6",
+        "Bxf6",
+        "Qxf6",
+        "cxd5",
+        "exd5",
+        "Nxd5"
+      ]
+    ]
+  },
+  "ch22_d003": {
+    "fen": "rnbqk2r/ppp1bppp/4pn2/3p2B1/2PP4/2N1P3/PP3PPP/R2QKBNR b KQkq - 0 5",
+    "to_move": "Black",
+    "title": "Game 22: Pillsbury – Marco (after 5.e3)",
+    "source": "Part 02 (The Queen's Pawn Opening), Game 22 (Paris 1900)",
+    "lines": [
+      [
+        "O-O",
+        "Nf3",
+        "b6",
+        "Bd3",
+        "Bb7"
+      ]
+    ]
+  },
+  "ch22_d004": {
+    "fen": "rnbq1rk1/ppp1bppp/4pn2/3p2B1/2PP4/2N1PN2/PP3PPP/R2QKB1R b KQ - 2 6",
+    "to_move": "Black",
+    "title": "Game 22: Pillsbury – Marco (after 6.Nf3)",
+    "source": "Part 02 (The Queen's Pawn Opening), Game 22 (Paris 1900)",
+    "lines": [
+      [
+        "b6",
+        "Bd3",
+        "Bb7",
+        "cxd5",
+        "exd5"
+      ]
+    ]
+  },
+  "ch22_d005": {
+    "fen": "rn1q1rk1/pbp1bppp/1p2pn2/3P2B1/3P4/2NBPN2/PP3PPP/R2QK2R b KQ - 0 8",
+    "to_move": "Black",
+    "title": "Game 22: Pillsbury – Marco (after 8.cxd5)",
+    "source": "Part 02 (The Queen's Pawn Opening), Game 22 (Paris 1900)",
+    "lines": [
+      [
+        "exd5",
+        "Ne5",
+        "Nbd7",
+        "f4",
+        "c5"
+      ]
+    ]
+  },
+  "ch22_d006": {
+    "fen": "r2q1rk1/pb1nbppp/1p3n2/2ppN1B1/3P1P2/2NBP3/PP4PP/R2Q1RK1 b - - 1 11",
+    "to_move": "Black",
+    "title": "Game 22: Pillsbury – Marco (after 11.O-O)",
+    "source": "Part 02 (The Queen's Pawn Opening), Game 22 (Paris 1900)",
+    "lines": [
+      [
+        "c4",
+        "Bc2",
+        "a6",
+        "Qf3",
+        "b5"
+      ]
+    ]
+  },
+  "ch22_d007": {
+    "fen": "r2q1rk1/1b1nbppp/p4n2/1p1pN1B1/2pP1P2/2N1PQ2/PPB3PP/R4RK1 w - - 0 14",
+    "to_move": "White",
+    "title": "Game 22: Pillsbury – Marco (after 13...b5)",
+    "source": "Part 02 (The Queen's Pawn Opening), Game 22 (Paris 1900)",
+    "lines": [
+      [
+        "Qh3",
+        "g6",
+        "f5",
+        "b4",
+        "fxg6"
+      ],
+      [
+        "Qh3",
+        "h6",
+        "Bxh6",
+        "gxh6",
+        "Qxh6",
+        "Ne4",
+        "Rf3"
+      ]
+    ]
+  },
+  "ch22_d008": {
+    "fen": "r2q1rk1/1b1nbp1p/p4np1/1p1pN1B1/2pP1P2/2N1P2Q/PPB3PP/R4RK1 w - - 0 15",
+    "to_move": "White",
+    "title": "Game 22: Pillsbury – Marco (after 14...g6)",
+    "source": "Part 02 (The Queen's Pawn Opening), Game 22 (Paris 1900)",
+    "lines": [
+      [
+        "f5",
+        "b4",
+        "fxg6",
+        "hxg6",
+        "Qh4"
+      ],
+      [
+        "f5",
+        "gxf5",
+        "Bxf5"
+      ]
+    ]
+  },
+  "ch22_d009": {
+    "fen": "r2q1rk1/1b1nbp1p/p4np1/3pNPB1/1ppP4/2N1P2Q/PPB3PP/R4RK1 w - - 0 16",
+    "to_move": "White",
+    "title": "Game 22: Pillsbury – Marco (after 15...b4)",
+    "source": "Part 02 (The Queen's Pawn Opening), Game 22 (Paris 1900)",
+    "lines": [
+      [
+        "fxg6",
+        "hxg6",
+        "Qh4",
+        "bxc3"
+      ],
+      [
+        "fxg6",
+        "bxc3",
+        "Bxf6",
+        "Nxf6",
+        "Rxf6",
+        "Bxf6",
+        "Qxh7#"
+      ]
+    ]
+  },
+  "ch22_d010": {
+    "fen": "r2q1rk1/1b1nbp2/p4np1/3pN1B1/2pP3Q/2p1P3/PPB3PP/R4RK1 w - - 0 18",
+    "to_move": "White",
+    "title": "Game 22: Pillsbury – Marco (after 17...bxc3)",
+    "source": "Part 02 (The Queen's Pawn Opening), Game 22 (Paris 1900)",
+    "lines": [
+      [
+        "Nxd7",
+        "Qxd7",
+        "Rxf6",
+        "a5",
+        "Raf1"
+      ],
+      [
+        "Bxf6",
+        "Bxf6",
+        "Rxf6",
+        "Qxf6",
+        "Qxf6",
+        "Nxf6"
+      ]
+    ]
+  },
+  "ch22_d011": {
+    "fen": "5rk1/1b1qbp2/r4Rp1/p2p2B1/2pP3Q/2p1P3/PPB3PP/5RK1 w - - 2 21",
+    "to_move": "White",
+    "title": "Game 22: Pillsbury – Marco (after 20...Ra6)",
+    "source": "Part 02 (The Queen's Pawn Opening), Game 22 (Paris 1900)",
+    "lines": [
+      [
+        "Bxg6",
+        "fxg6",
+        "Rxf8+",
+        "Bxf8",
+        "Rxf8+",
+        "Kxf8",
+        "Qh8+",
+        "Kf7",
+        "Qh7+",
+        "Ke8",
+        "Qg8#"
+      ],
+      [
+        "Rxa6",
+        "Bxg5",
+        "Qxg5",
+        "Bxa6",
+        "Rf6",
+        "cxb2",
+        "Bxg6"
+      ]
+    ]
+  }
+}
