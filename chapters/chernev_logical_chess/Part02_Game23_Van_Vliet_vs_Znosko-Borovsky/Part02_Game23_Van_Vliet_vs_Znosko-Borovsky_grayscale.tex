@@ -1,0 +1,355 @@
+\documentclass[11pt,twoside]{article}
+\usepackage[a4paper, margin=1.8cm]{geometry}
+\usepackage{fontspec}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+\usepackage{tocloft}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{tcolorbox}
+\usepackage{chess_macros}
+
+\raggedright
+\pagestyle{plain}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\renewcommand{\diagramscale}{0.82\linewidth}
+\setlength{\columnsep}{0.9cm}
+
+% Dotted leaders and depth for Table of Contents
+\setcounter{tocdepth}{2}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftsubsecleader}{\cftdotfill{\cftdotsep}}
+\setlength{\cftbeforesecskip}{8pt plus 2pt minus 1pt}
+\setlength{\cftbeforesubsecskip}{4pt plus 1pt minus 1pt}
+
+\begin{document}
+
+% Clean cover page standard (hierarchical sortable labeling):
+% MODULE_TITLE = "Part 02 --- Game 23"
+% GAME_MATCHUP  = "Van Vliet vs. Znosko-Borovsky"
+% GAME_METADATA = "The Queen's Pawn Opening \textbullet\ Stonewall System (D00) --- Ostend 1907"
+% Author credit strictly "Garry Markus" with zero external book title or source author.
+\begin{titlepage}
+    \centering
+    \vspace*{7.2cm}
+    {\huge \textbf{Part 02 --- Game 23}\par}
+    \vspace{0.7cm}
+    {\LARGE \textbf{Van Vliet vs.\ Znosko-Borovsky}\par}
+    \vspace{0.4cm}
+    {\large The Queen's Pawn Opening \textbullet\ Stonewall System (D00) --- Ostend 1907\par}
+    \vspace{1.5cm}
+    {\Large Garry Markus\par}
+    \vfill
+\end{titlepage}
+
+\clearpage
+\pagenumbering{roman}
+\tableofcontents
+
+\vspace{0.7cm}
+\section*{Game Overview \& Pedagogical Themes}
+\addcontentsline{toc}{section}{Game Overview \& Pedagogical Themes}
+
+This crisp 36-move positional clinic from Ostend 1907 illustrates the clearest strategic blueprint for dismantling White's Stonewall System. Erecting pawns on c3, d4, e3, and f4 gives White superficial kingside prospects while leaving dark squares across the center and queenside—above all e4, c4, and b4—chronically vulnerable. Black attacks promptly down the c-file, driving White's prized king's bishop back to b1 via \mbox{8\dots Nb4}.
+
+Seizing the seventh rank after queen exchanges (\mbox{14\dots Rxc2}), Black anchors pieces cleanly into e4 (\mbox{16\dots Ne4!}, \mbox{18\dots Bxe4}), doubles rooks down the c-file, activates the king right through White's weakened queenside (\mbox{26\dots Kb5} to \mbox{30\dots Kxb4}), and trades off White's remaining defenders to decide with an outside passed b-pawn.
+
+\begin{itemize}[leftmargin=1.5em]
+    \item \textbf{Exploiting Dark-Square Holes (\mbox{5.~f4} to \mbox{8\dots Nb4}):} Completing the Stonewall pawn wedge surrenders permanent control over e4 and queenside dark squares along the c-file.
+    \item \textbf{Counterattacking Before Castling (\mbox{10\dots Rc8!} to \mbox{12\dots Nc2}):} Ignoring threats against the b4-knight lets Black's rook and bishop infiltrate White's unguarded queenside.
+    \item \textbf{Dominating the e4-Outpost (\mbox{16\dots Ne4!} to \mbox{20\dots dxe4}):} Planting knights and bishops on e4 forces concessions that leave Black's rooks ruling the c-file.
+    \item \textbf{The Active Endgame Monarch (\mbox{26\dots Kb5} to \mbox{35\dots Kc4}):} Marching the king onto a4 and penetrating via \mbox{30\dots Kxb4} converts dark-square dominance into a winning pawn endgame.
+\end{itemize}
+
+\clearpage
+\pagenumbering{arabic}
+\setcounter{page}{1}
+
+% =========================================================================
+% Section 1: Meeting the Stonewall System (Moves 1-8)
+% =========================================================================
+\section*{1. Meeting the Stonewall System}
+\addcontentsline{toc}{section}{1. Meeting the Stonewall System}
+
+Erecting a rigid pawn barrier fortifies central outposts at the price of dark-square holes that an alert defender exploits immediately.
+
+\vspace{0.15cm}
+\begin{multicols}{2}
+
+\noindent\textbf{1. d4 d5 2. e3 c5 3. c3 e6 4. Bd3 Nc6} \\
+White starts quietly with \mbox{1.~d4} \mbox{d5} \mbox{2.~e3}, consolidating d4 calmly while locking the queen's bishop behind its own pawn barrier before minor pieces enter play. Countering promptly down the wing with \mbox{2\dots c5}, Black forces \mbox{3.~c3} so White keeps a pawn anchored on d4, and guards c5 solidly via \mbox{3\dots e6} (as \mbox{3\dots Nc6} allows \mbox{4.~dxc5} \mbox{e6} \mbox{5.~b4} keeping an extra pawn). White aims \mbox{4.~Bd3} toward the kingside while Black pressures d4 with \mbox{4\dots Nc6} (Diagram 1).
+
+\vspace{0.15cm}
+\noindent\textbf{5. f4 Nf6 6. Nd2 Qc7 7. Ngf3} \\
+Completing the rigid Stonewall wedge via \mbox{5.~f4}, White secures the e5-outpost at the severe strategic cost of leaving permanent holes behind on e4 and the queenside dark squares. Developing cleanly with \mbox{5\dots Nf6}, Black watches e4 closely, hits f4 directly by \mbox{6\dots Qc7} after \mbox{6.~Nd2}, and prepares queenside opening as White bolsters the kingside with \mbox{7.~Ngf3} (Diagram 2).
+
+\vspace{0.15cm}
+\noindent\textbf{7\dots cxd4 8. cxd4 Nb4} \\
+Choosing the exact tactical moment before White tucks the king away, Black opens lines cleanly with \mbox{7\dots cxd4}. Compelled to play \mbox{8.~cxd4} toward the center (since \mbox{8.~exd4} drops the undefended f4-pawn on the spot to \mbox{8\dots Qxf4}), White allows Black's knight to leap immediately onto \mbox{8\dots Nb4!} to harass the priceless attacking bishop.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch23_d001.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 1: Position after 4\dots Nc6}
+
+\vspace{0.35cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{Black to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch23_d002.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 2: Position after 7. Ngf3}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 2: Seizing the c-File & Seventh Rank (Moves 9-14)
+% =========================================================================
+\section*{2. Seizing the c-File \& Seventh Rank}
+\addcontentsline{toc}{section}{2. Seizing the c-File \& Seventh Rank}
+
+Sacrificing development rhythm allows heavy pieces to flood open files, trade queens favorably, and plant rooks inside the opponent's camp.
+
+\vspace{0.15cm}
+\begin{multicols}{2}
+
+\noindent\textbf{9. Bb1 Bd7 10. a3 Rc8} \\
+Retreating \mbox{9.~Bb1} preserves the attacking bishop at the cost of shutting in White's queen's rook completely! Black activates \mbox{9\dots Bd7} eyeing c8 and b5. When \mbox{10.~a3} tries to expel the b4-knight, Black answers fiercely with \mbox{10\dots Rc8!} (Diagram 3), seizing the open c-file while leaving the knight untouchable.
+
+\vspace{0.15cm}
+\noindent\textbf{11. O-O Bb5 12. Re1 Nc2} \\
+Castles safely via \mbox{11.~O-O} avoids disaster, since \mbox{11.~axb4} \mbox{Qxc1} drops the queenside (both \mbox{12.~Rxa7} \mbox{Qxb2} and \mbox{12.~Qxc1} \mbox{Rxc1+} ruin White). Planting \mbox{11\dots Bb5!} freezes White's king's rook; sidestepping via \mbox{12.~Re1} (as \mbox{12.~Rf2} \mbox{Qxc1} and \mbox{12.~axb4} \mbox{Bxf1} lose outright) walks into \mbox{12\dots Nc2!} (Diagram 4).
+
+\vspace{0.15cm}
+\noindent\textbf{13. Bxc2 Qxc2 14. Qxc2 Rxc2} \\
+Forked on both rooks, White captures \mbox{13.~Bxc2} \mbox{Qxc2} rather than playing \mbox{13.~Qxc2} \mbox{Qxc2} \mbox{14.~Bxc2} \mbox{Rxc2}. After \mbox{14.~Qxc2} \mbox{Rxc2}, Black wins total mastery over the seventh rank while leaving White's entire queenside completely paralyzed.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch23_d003.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 3: Position after 10\dots Rc8}
+
+\vspace{0.35cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch23_d004.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 4: Position after 12\dots Nc2}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 3: Conquering the e4-Outpost (Moves 15-20)
+% =========================================================================
+\section*{3. Conquering the e4-Outpost}
+\addcontentsline{toc}{section}{3. Conquering the e4-Outpost}
+
+Central dark-square holes carved by premature flank pawn advances invite permanent enemy occupation and paralyze defensive coordination.
+
+\vspace{0.15cm}
+\begin{multicols}{2}
+
+\noindent\textbf{15. h3 Bd6 16. Nb1 Ne4} \\
+Having given air via \mbox{15.~h3} while Black clears the back rank by \mbox{15\dots Bd6}, White retreats \mbox{16.~Nb1} (Diagram 5) to free the knight toward c3. Before White can regroup, Black leaps straight onto the golden \mbox{16\dots Ne4!} outpost (even stronger than \mbox{16\dots O-O} \mbox{17.~Nc3} \mbox{Ba6}), pinning White down permanently.
+
+\vspace{0.15cm}
+\noindent\textbf{17. Nfd2 Bd3 18. Nxe4 Bxe4} \\
+Because \mbox{17.~Nc3} drops a pawn after \mbox{17\dots Nxc3} \mbox{18.~bxc3} \mbox{Rxc3}, White offers exchanges via \mbox{17.~Nfd2}. Black deepens the dark-square grip with \mbox{17\dots Bd3!}. Compelled to play \mbox{18.~Nxe4} (since \mbox{18.~Nc3} \mbox{Nxd2} \mbox{19.~Bxd2} \mbox{Rxd2} loses a piece), White sees Black's bishop settle powerfully at \mbox{18\dots Bxe4}.
+
+\vspace{0.15cm}
+\noindent\textbf{19. Nd2 Kd7 20. Nxe4 dxe4} \\
+Offering another exchange with \mbox{19.~Nd2} (Diagram 6) to avoid \mbox{19.~Bd2} \mbox{Rxb2}, White runs into calm \mbox{19\dots Kd7!}, connecting rooks and preparing the king's march! Taking \mbox{20.~Nxe4} \mbox{dxe4} seals White's kingside completely shut behind Black's wedge.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{Black to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch23_d005.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 5: Position after 16. Nb1}
+
+\vspace{0.35cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{Black to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch23_d006.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 6: Position after 19. Nd2}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 4: Doubling Rooks & Marching the King (Moves 21-28)
+% =========================================================================
+\section*{4. Doubling Rooks \& Marching the King}
+\addcontentsline{toc}{section}{4. Doubling Rooks \& Marching the King}
+
+Once heavy rooks tie down the opponent along open files, an endgame king turns into a decisive attacking piece on weakened dark squares.
+
+\vspace{0.15cm}
+\begin{multicols}{2}
+
+\noindent\textbf{21. Rb1 Rhc8 22. b4 R8c3 23. Kf1} \\
+Forced to guard b2 via \mbox{21.~Rb1} (as \mbox{21.~Kf1} \mbox{Rhc8} \mbox{22.~Re2} \mbox{Rxc1+} wins material), White watches Black double rooks by \mbox{21\dots Rhc8}. Pushing \mbox{22.~b4} merely widens dark-square avenues for \mbox{22\dots R8c3!}. White steps forward via \mbox{23.~Kf1} (Diagram 7) since \mbox{23.~Bb2} \mbox{Rb3} \mbox{24.~Ba1} drops a3.
+
+\vspace{0.15cm}
+\noindent\textbf{23\dots Kc6 24. Bb2 Rb3 25. Re2 Rxe2 26. Kxe2} \\
+Black launches the triumphant king march via \mbox{23\dots Kc6!}. White plays \mbox{24.~Bb2}, only for \mbox{24\dots Rb3!} to freeze the bishop against b2. Trading rooks cleanly via \mbox{25.~Re2} \mbox{Rxe2} \mbox{26.~Kxe2} (since \mbox{25.~Rec1} loses to \mbox{25\dots Rxb2}) clears the path for Black's king without allowing counterplay.
+
+\vspace{0.15cm}
+\noindent\textbf{26\dots Kb5 27. Kd2 Ka4 28. Ke2} \\
+Threading carefully across dark squares with \mbox{26\dots Kb5!} (ahead of \mbox{26\dots a5} \mbox{27.~Rc1+}), Black marches straight into \mbox{27\dots Ka4!} after \mbox{27.~Kd2}. Facing complete zugzwang, White marks time with \mbox{28.~Ke2} (Diagram 8), totally helpless against the coming break.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{Black to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch23_d007.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 7: Position after 23. Kf1}
+
+\vspace{0.35cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{Black to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch23_d008.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 8: Position after 28. Ke2}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 5: The Breakthrough & Pawn Endgame Finish (Moves 28-36)
+% =========================================================================
+\section*{5. The Breakthrough \& Pawn Endgame Finish}
+\addcontentsline{toc}{section}{5. The Breakthrough \& Pawn Endgame Finish}
+
+Opening lines around an immobile bishop forces lethal trades into a trivially won king-and-pawn ending with an outside passed pawn.
+
+\vspace{0.15cm}
+\begin{multicols}{2}
+
+\noindent\textbf{28\dots a5! 29. Kf2 axb4 30. axb4 Kxb4} \\
+Black strikes at last with \mbox{28\dots a5!}, cracking open the queenside defenses. Shuffling via \mbox{29.~Kf2} awaits doom, since \mbox{29.~bxa5} \mbox{Bxa3} and \mbox{29.~Kd2} \mbox{axb4} \mbox{30.~axb4} \mbox{Bxb4+} collapse immediately. After \mbox{29\dots axb4} \mbox{30.~axb4} \mbox{Kxb4} (Diagram 9), Black stands a clean pawn ahead with the bishop pinned down.
+
+\vspace{0.15cm}
+\noindent\textbf{31. Ke2 Kb5 32. Kd2 Ba3 33. Kc2} \\
+After \mbox{31.~Ke2} \mbox{Kb5} \mbox{32.~Kd2} avoids premature checks, Black delivers the tactical knockout \mbox{32\dots Ba3!}, overwhelming White's sole remaining b2-defender. Stepping forward desperately by \mbox{33.~Kc2} (Diagram 10) merely invites an instant liquidation into an elementary won endgame.
+
+\vspace{0.15cm}
+\noindent\textbf{33\dots Rxb2+ 34. Rxb2+ Bxb2 35. Kxb2 Kc4 36. Kc2 b5 (0--1)} \\
+Exchanging everything cleanly via \mbox{33\dots Rxb2+} \mbox{34.~Rxb2+} \mbox{Bxb2} \mbox{35.~Kxb2}, Black snaps up the opposition by \mbox{35\dots Kc4!} and pushes \mbox{36\dots b5} after \mbox{36.~Kc2}. With White helpless against \mbox{\dots b4--b1=Q} followed by capturing kingside pawns (\mbox{37.~g4} \mbox{b4} \mbox{38.~h4} \mbox{b3+} \mbox{39.~Kd2} \mbox{b2}), White resigned.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch23_d009.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 9: Position after 30\dots Kxb4}
+
+\vspace{0.35cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{Black to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/ch23_d010.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 10: Position after 33. Kc2}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 6: Analytical Synopsis & Review Questions
+% =========================================================================
+\section*{6. Analytical Synopsis \& Review Questions}
+\addcontentsline{toc}{section}{6. Analytical Synopsis \& Review Questions}
+
+\begin{tcolorbox}[colback=black!2!white, colframe=black!50!white, title=Model Game Scorecard]
+\begin{tabularx}{\linewidth}{l X l X}
+\textbf{White:} & Van Vliet & \textbf{Black:} & Znosko-Borovsky \\
+\textbf{Event:} & Ostend, 1907 & \textbf{Opening:} & Stonewall System (D00) \\
+\textbf{Result:} & 0--1 (Black wins) & \textbf{Moves:} & 36 moves (72 ply) \\
+\end{tabularx}
+\end{tcolorbox}
+
+\vspace{0.18cm}
+\begin{tcolorbox}[colback=black!2!white, colframe=black!45!white, title=Complete Game Score]
+\small\raggedright
+\mbox{1.~d4 d5} \quad \mbox{2.~e3 c5} \quad \mbox{3.~c3 e6} \quad \mbox{4.~Bd3 Nc6} \quad \mbox{5.~f4 Nf6} \quad \mbox{6.~Nd2 Qc7} \quad \mbox{7.~Ngf3 cxd4} \quad \mbox{8.~cxd4 Nb4} \quad \mbox{9.~Bb1 Bd7} \quad \mbox{10.~a3 Rc8} \quad \mbox{11.~O-O Bb5} \quad \mbox{12.~Re1 Nc2} \quad \mbox{13.~Bxc2 Qxc2} \quad \mbox{14.~Qxc2 Rxc2} \quad \mbox{15.~h3 Bd6} \quad \mbox{16.~Nb1 Ne4} \quad \mbox{17.~Nfd2 Bd3} \quad \mbox{18.~Nxe4 Bxe4} \quad \mbox{19.~Nd2 Kd7} \quad \mbox{20.~Nxe4 dxe4} \quad \mbox{21.~Rb1 Rhc8} \quad \mbox{22.~b4 R8c3} \quad \mbox{23.~Kf1 Kc6} \quad \mbox{24.~Bb2 Rb3} \quad \mbox{25.~Re2 Rxe2} \quad \mbox{26.~Kxe2 Kb5} \quad \mbox{27.~Kd2 Ka4} \quad \mbox{28.~Ke2 a5} \quad \mbox{29.~Kf2 axb4} \quad \mbox{30.~axb4 Kxb4} \quad \mbox{31.~Ke2 Kb5} \quad \mbox{32.~Kd2 Ba3} \quad \mbox{33.~Kc2 Rxb2+} \quad \mbox{34.~Rxb2+ Bxb2} \quad \mbox{35.~Kxb2 Kc4} \quad \mbox{36.~Kc2 b5!} \textbf{0--1}
+\end{tcolorbox}
+
+\vspace{0.20cm}
+\subsection*{Key Conceptual Questions}
+
+\begin{enumerate}[leftmargin=1.8em, itemsep=3pt]
+    \item \textbf{What strategic flaw made White's Stonewall setup (\mbox{5.~f4}) vulnerable?} \\
+    Advancing both e3 and f4 locked the c1-bishop behind pawns while creating permanent dark-square weaknesses at e4, c4, and b4. Black targeted those squares methodically via \mbox{8\dots Nb4}, \mbox{11\dots Bb5}, and \mbox{16\dots Ne4!}.
+
+    \item \textbf{Why was \mbox{10\dots Rc8!} stronger than retreating the attacked knight from b4?} \\
+    Leaving the knight untouched exploited White's unguarded back rank: capturing \mbox{11.~axb4} allowed \mbox{11\dots Qxc1} with decisive infiltration. Thus \mbox{10\dots Rc8!} seized the open file while forcing \mbox{11.~O-O} and \mbox{12\dots Nc2!}.
+
+    \item \textbf{How did \mbox{19\dots Kd7!} and \mbox{23\dots Kc6!} turn endgame defense into victory?} \\
+    Connecting heavy rooks along the c-file without wasting tempi castling freed Black's king immediately. Once doubled rooks tied down White's queenside, Black walked the monarch straight to a4 to shatter \mbox{28\dots a5!}.
+
+    \item \textbf{Why did \mbox{32\dots Ba3!} ensure clean simplification on move 33?} \\
+    Placing the bishop onto a3 attacked White's overloaded b2-guardian alongside the b3-rook. Forced trades led to \mbox{35\dots Kc4!} and an outside passed b-pawn in an elementary won pawn ending.
+\end{enumerate}
+
+\vspace{0.18cm}
+\begin{tcolorbox}[colback=black!3!white, colframe=black!60!white, title=Master Class Takeaways]
+\small\raggedright
+\textbf{1. Target Holes Left Behind Fixed Pawn Wedges:} Counter rigid flank setups (\mbox{5.~f4}) by occupying surrendered central and queenside dark squares (\mbox{8\dots Nb4}, \mbox{16\dots Ne4!}).
+
+\vspace{1.5pt}
+\textbf{2. Seize Open Files Ahead of Passive Retreats:} When tactical back-rank geometry shields a forward piece (\mbox{10\dots Rc8!}), counterattack down open files rather than retreating.
+
+\vspace{1.5pt}
+\textbf{3. Convert Bind With an Active Endgame King:} Pair seventh-rank rooks with a centralizing king march (\mbox{23\dots Kc6!} to \mbox{27\dots Ka4!}) to shatter defensive zugzwang.
+\end{tcolorbox}
+
+\vfill
+\begin{center}
+\small\textit{End of Part 02 --- Game 23 --- Van Vliet vs.\ Znosko-Borovsky (Ostend 1907)}
+\end{center}
+
+\end{document}
