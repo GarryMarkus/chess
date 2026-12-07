@@ -18,6 +18,11 @@ from typing import List, Dict, Optional, Tuple
 import chess.pgn
 
 from builders.base import BaseBuilder
+from standards import (
+    ANNOTATOR_TAG,
+    AUTHOR_CREDIT,
+    FORBIDDEN_BRAND_ARTIFACT_PATTERNS,
+)
 
 
 class GameCollectionBuilder(BaseBuilder):
@@ -25,17 +30,15 @@ class GameCollectionBuilder(BaseBuilder):
     Builder archetype for game collection courses (e.g. chernev_logical_chess).
     """
 
-    AUTHOR_CREDIT = "Garry Markus"
-    ANNOTATOR_TAG = "Chess Analysis"
+    AUTHOR_CREDIT = AUTHOR_CREDIT
+    ANNOTATOR_TAG = ANNOTATOR_TAG
     COVER_TEMPLATE = "templates/game_booklet.tex"
 
     FORBIDDEN_BRAND_PATTERNS = [
         (r"\bChernev\b", "Source author name 'Chernev'"),
         (r"\bIrving\b", "Source author name 'Irving'"),
         (r"\bLogical\s+Chess\b", "Source book title 'Logical Chess'"),
-        (r"\bCurriculum\s+Edition\b", "Extraneous series subtitle 'Curriculum Edition'"),
-        (r"\bGarryMarkus\b", "Spaceless 'GarryMarkus' (must be 'Garry Markus')"),
-    ]
+    ] + FORBIDDEN_BRAND_ARTIFACT_PATTERNS
 
     @classmethod
     def render_cover_page(cls, chapter_title: str, matchup: str, metadata: str) -> str:
