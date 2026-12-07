@@ -71,10 +71,11 @@ class WorkbookBuilder(BaseBuilder):
             round_str = g.headers.get("Round", "")
 
             # Classify Book Exercises
+            round_suffix = round_str.split(".", 1)[1][:2] if "." in round_str else ""
             if (
                 sec in ("Book Exercises", "Exercises", "Practice")
                 or "Exercise" in event
-                or (round_str and "." in round_str and int(round_str.split(".")[1][:2]) in range(1, 25) and sec != "Theory")
+                or (round_suffix.isdigit() and int(round_suffix) in range(1, 25) and sec != "Theory")
             ):
                 g.headers["Section"] = "Book Exercises"
                 book_exercises.append(g)
