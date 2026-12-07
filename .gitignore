@@ -71,11 +71,15 @@ sources/
 # Python cache & environments
 __pycache__/
 *.py[cod]
+*.egg-info/
 .venv/
 venv/
 env/
 .pytest_cache/
 .mypy_cache/
+
+# Logs
+debug.log
 
 # OS & Editor files
 .DS_Store
