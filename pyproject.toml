@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chess-curriculum-generator"
+version = "2.1.0"
+description = "Automated chess curriculum, interactive PGN database, and XeLaTeX booklet generator."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "chess>=1.10.0",
+    "pillow>=10.0.0",
+    "PyMuPDF>=1.24.0",
+    "numpy>=1.26.0",
+]
+
+[project.optional-dependencies]
+cv = [
+    "opencv-python>=4.8.0",
+]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["tools"]
+include = ["builders*"]
+
+[tool.pytest.ini_options]
+pythonpath = [".", "tools", "docs"]
+testpaths = ["tests"]

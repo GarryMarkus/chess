@@ -1,0 +1,6 @@
+chess>=1.10.0
+pillow>=10.0.0
+PyMuPDF>=1.24.0
+numpy>=1.26.0
+# Optional CV extraction dependency:
+# opencv-python>=4.8.0
