@@ -698,7 +698,11 @@ A comprehensive catalog of every file, tool, template, and database in the repos
 * [`tools/builders/base.py`](file:///d:/Projects/my-courses/tools/builders/base.py): `BaseBuilder` abstract class defining the standardized compilation lifecycle.
 * [`tools/builders/workbook.py`](file:///d:/Projects/my-courses/tools/builders/workbook.py): `WorkbookBuilder` archetype for Yusupov fundamentals courses.
 * [`tools/builders/repertoire.py`](file:///d:/Projects/my-courses/tools/builders/repertoire.py): `RepertoireBuilder` archetype for Lakdawala opening repertoires.
+* [`tools/builders/game_collection.py`](file:///d:/Projects/my-courses/tools/builders/game_collection.py): `GameCollectionBuilder` archetype for annotated game collections (`chernev_logical_chess`).
+* [`tools/builders/calculation.py`](file:///d:/Projects/my-courses/tools/builders/calculation.py): `CalculationBuilder` archetype for calculation training courses (`ramesh_improve_your_chess`).
+* [`tools/builders/endgame.py`](file:///d:/Projects/my-courses/tools/builders/endgame.py): `EndgameBuilder` archetype for endgame study courses (`basic_endings`).
 * [`tools/builders/schema.py`](file:///d:/Projects/my-courses/tools/builders/schema.py): `DiagramEntry` dataclass and `load_and_standardize_diagrams()` loader.
+* [`tools/standards.py`](file:///d:/Projects/my-courses/tools/standards.py): Shared canonical branding, author/book blocklists, and quality-gate patterns.
 * [`tools/build_chapter.py`](file:///d:/Projects/my-courses/tools/build_chapter.py): Unified declarative CLI builder.
 * [`tools/batch_rebuild.py`](file:///d:/Projects/my-courses/tools/batch_rebuild.py): Batch course and curriculum rebuild orchestrator.
 * [`tools/batch_rollout.py`](file:///d:/Projects/my-courses/tools/batch_rollout.py): Asset propagation and Git commit automation runner.
@@ -766,3 +770,10 @@ A comprehensive catalog of every file, tool, template, and database in the repos
 * [`pgn_audit_report.md`](file:///d:/Projects/my-courses/pgn_audit_report.md): PGN audit verification report.
 * [`CHANGELOG.md`](file:///d:/Projects/my-courses/CHANGELOG.md): Project version and architecture change log.
 * [`README.md`](file:///d:/Projects/my-courses/README.md): Repository introduction and quick links.
+
+---
+
+## 9. Current Catalog & Engineering Additions (v2.1+)
+
+* **Course Catalog (`courses.json`)**: Tracks 8 courses across 5 archetypes (`fundamentals`, `opening_repertoire`, `game_collection`, `calculation`, `endgames`), with `get_builder()` enforcing explicit archetype dispatch in [`tools/builders/__init__.py`](file:///d:/Projects/my-courses/tools/builders/__init__.py).
+* **Packaging & Testing**: [`pyproject.toml`](file:///d:/Projects/my-courses/pyproject.toml) and [`requirements.txt`](file:///d:/Projects/my-courses/requirements.txt) declare Python dependencies, while [`tests/`](file:///d:/Projects/my-courses/tests) provides automated `unittest`/`pytest` coverage for schema validation, builder routing/partitioning, PGN AST consolidation, PGN linting, and diagram `[%csl]`/`[%cal]` forwarding.
