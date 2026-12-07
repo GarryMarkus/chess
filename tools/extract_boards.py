@@ -54,15 +54,30 @@ def detect_boards(img_path):
     return filtered
 
 if __name__ == "__main__":
-    pdf_path = "sources/Build up your Chess with Artur Yusupov Volume I The Fundamentals (Artur Yusupov).pdf"
-    
-    os.makedirs("tools", exist_ok=True)
-    extract_highres_page(pdf_path, 8, "tools/test_page_9.png")
-    
-    boards = detect_boards("tools/test_page_9.png")
-    img = cv2.imread("tools/test_page_9.png")
-    
+    import argparse
+
+    parser = argparse.ArgumentParser(description="Rasterize a PDF page and detect chessboard contours.")
+    parser.add_argument(
+        "--pdf",
+        default=os.path.join(
+            "resources",
+            "books",
+            "Build up your Chess with Artur Yusupov Volume I The Fundamentals (Artur Yusupov).pdf",
+        ),
+        help="Path to source book PDF (defaults to Yusupov Volume I in resources/books/).",
+    )
+    parser.add_argument("--page", type=int, default=8, help="0-based PDF page index (default: 8).")
+    parser.add_argument("--outdir", default="tools", help="Directory to write extracted page and board crops.")
+    args = parser.parse_args()
+
+    os.makedirs(args.outdir, exist_ok=True)
+    page_img_path = os.path.join(args.outdir, f"test_page_{args.page + 1}.png")
+    extract_highres_page(args.pdf, args.page, page_img_path)
+
+    boards = detect_boards(page_img_path)
+    img = cv2.imread(page_img_path)
+
     for i, (x, y, w, h) in enumerate(boards):
         print(f"Board {i}: x={x}, y={y}, w={w}, h={h}")
         board_crop = img[y:y+h, x:x+w]
-        cv2.imwrite(f"tools/test_board_9_{i}.png", board_crop)
+        cv2.imwrite(os.path.join(args.outdir, f"test_board_{args.page + 1}_{i}.png"), board_crop)
