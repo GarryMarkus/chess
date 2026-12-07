@@ -1,0 +1,674 @@
+{
+  "3-1": {
+    "fen": "r1bqk1nr/pppp1ppp/2n5/2b3N1/2BpP3/8/PPP2PPP/RNBQK2R b KQkq - 1 5",
+    "to_move": "Black",
+    "source": "A. Meek -- P. Morphy, Mobile 1855 (After 5.Ng5?!)",
+    "lines": [
+      [
+        "Nh6",
+        "Nxf7",
+        "Nxf7",
+        "Bxf7+",
+        "Kxf7",
+        "Qh5+",
+        "g6",
+        "Qxc5"
+      ]
+    ]
+  },
+  "3-2": {
+    "fen": "r1bq2nr/pppp1k1p/6p1/2Q5/3pP3/8/PPP2PPP/RNB1K2R b KQ - 0 9",
+    "to_move": "Black",
+    "source": "A. Meek -- P. Morphy, Analysis (After 5...Ne5? 6.Nxf7! Nxf7 7.Bxf7+ Kxf7 8.Qh5+ g6 9.Qxc5)",
+    "lines": []
+  },
+  "3-3": {
+    "fen": "r1bq3r/pppp1k1p/2n3p1/2Q5/3pP3/8/PPP2PPP/RNB1K2R b KQ - 0 9",
+    "to_move": "Black",
+    "source": "A. Meek -- P. Morphy, Mobile 1855 (After 9.Qxc5)",
+    "lines": [
+      [
+        "d6",
+        "Qb5",
+        "Re8",
+        "Qb3+"
+      ]
+    ]
+  },
+  "3-4": {
+    "fen": "r1bqr3/ppp2k1p/2np2p1/8/3pP3/1Q6/PPP2PPP/RNB1K2R b KQ - 1 11",
+    "to_move": "Black",
+    "source": "A. Meek -- P. Morphy, Mobile 1855 (After 11.Qb3+?)",
+    "lines": [
+      [
+        "d5",
+        "f3",
+        "Na5",
+        "Qd3"
+      ]
+    ]
+  },
+  "3-5": {
+    "fen": "r1bqr3/ppp2k1p/6p1/n2p4/3pP3/1Q3P2/PPP3PP/RNB1K2R w KQ - 1 13",
+    "to_move": "White",
+    "source": "A. Meek -- P. Morphy, Mobile 1855 (After 12...Na5)",
+    "lines": [
+      [
+        "Qd3",
+        "dxe4",
+        "fxe4",
+        "Qh4+",
+        "g3",
+        "Rxe4+",
+        "Kf2",
+        "Qe7",
+        "Nd2",
+        "Re3",
+        "Qb5",
+        "c6",
+        "Qf1"
+      ]
+    ]
+  },
+  "3-6": {
+    "fen": "r1b5/pp2qk1p/2p3p1/n7/3p4/4r1P1/PPPN1K1P/R1B2Q1R b - - 1 19",
+    "to_move": "Black",
+    "source": "A. Meek -- P. Morphy, Mobile 1855 (After 19.Qf1)",
+    "lines": [
+      [
+        "Bh3",
+        "Qd1",
+        "Rf8",
+        "Nf3",
+        "Ke8"
+      ]
+    ]
+  },
+  "3-7": {
+    "fen": "rn1qkbnr/ppp1pppp/8/3p3b/5PP1/1P5P/P1PPP3/RNBQKBNR b KQkq - 0 4",
+    "to_move": "Black",
+    "source": "S. Buecker -- Black, Bundesliga 1993 (After 4.g4)",
+    "lines": [
+      [
+        "e5",
+        "Nf3",
+        "e4",
+        "e3",
+        "Bg6",
+        "Ne5",
+        "Bd6",
+        "Nxg6",
+        "hxg6",
+        "Qe2",
+        "g5",
+        "Qb5+"
+      ]
+    ]
+  },
+  "3-8": {
+    "fen": "rn1qk1nr/ppp2pp1/3b4/1Q1p2p1/4pPP1/1P2P2P/P1PP4/RNB1KB1R b KQkq - 1 10",
+    "to_move": "Black",
+    "source": "S. Buecker -- Black, Bundesliga 1993 (After 10.Qb5+?!)",
+    "lines": [
+      [
+        "Nc6",
+        "Qxd5",
+        "gxf4",
+        "Bb2",
+        "fxe3",
+        "Qxe4+",
+        "Kf8",
+        "Bd3",
+        "Qh4+",
+        "Kd1",
+        "Re8",
+        "Qg2",
+        "Ne5",
+        "Be2",
+        "Nf6"
+      ]
+    ]
+  },
+  "3-9": {
+    "fen": "4rk1r/ppp2pp1/3b1n2/4n3/6Pq/1P2p2P/PBPPB1Q1/RN1K3R w - - 2 18",
+    "to_move": "White",
+    "source": "S. Buecker -- Black, Bundesliga 1993 (After 17...Nf6)",
+    "lines": [
+      [
+        "Nc3",
+        "Nexg4",
+        "Rg1",
+        "Nf2+",
+        "Kc1",
+        "exd2+",
+        "Kb1",
+        "Qh7",
+        "Nd5",
+        "Nxd5",
+        "Bxg7+",
+        "Qxg7",
+        "Qxg7+",
+        "Ke7",
+        "Rf1",
+        "Kd8"
+      ]
+    ]
+  },
+  "ex3-1": {
+    "fen": "rnbqk1nr/ppp2ppp/3b4/8/8/2N5/PPPPP1PP/R1BQKBNR b KQkq - 2 4",
+    "to_move": "Black",
+    "source": "Sample game (Basic opening principles, Ex. 3-1)",
+    "lines": [
+      [
+        "Qh4+",
+        "g3",
+        "Qxg3+",
+        "hxg3",
+        "Bxg3#"
+      ],
+      [
+        "Qh4+",
+        "g3",
+        "Bxg3+",
+        "hxg3",
+        "Qxg3#"
+      ]
+    ],
+    "points": 1,
+    "stars": "\\(\\star\\)"
+  },
+  "ex3-2": {
+    "fen": "r1bqk2r/pppp1ppp/1bn2n2/8/2BPP3/5N2/PP3PPP/RNBQK2R w KQkq - 2 7",
+    "to_move": "White",
+    "source": "M. Euwe -- Jutte, Amsterdam 1927 (Ex. 3-2)",
+    "lines": [
+      [
+        "d5",
+        "Ne7",
+        "e5",
+        "Ne4",
+        "O-O",
+        "O-O",
+        "Qe2",
+        "Nc5",
+        "b4",
+        "Na6",
+        "d6",
+        "cxd6",
+        "exd6",
+        "Ng6",
+        "Bg5",
+        "Qe8",
+        "Be7",
+        "Kh8",
+        "Nc3",
+        "Nxb4",
+        "Rae1",
+        "Nc6",
+        "Bxf8",
+        "Qxe2",
+        "Rxe2",
+        "Nxf8",
+        "Re8",
+        "Kg8",
+        "Nd5",
+        "g6",
+        "Ne7+"
+      ],
+      [
+        "e5",
+        "d5",
+        "exf6",
+        "dxc4",
+        "d5",
+        "Nb4",
+        "Qa4+",
+        "c6",
+        "O-O"
+      ]
+    ],
+    "points": 3,
+    "stars": "\\(\\star\\star\\star\\)"
+  },
+  "ex3-3": {
+    "fen": "r2qk2r/pp1nbppp/5n2/1BpPp1B1/4P3/2N2Q2/PPP3PP/R3K2R w KQkq - 3 11",
+    "to_move": "White",
+    "source": "P. Morphy -- A. Meek, New York 1857 (Ex. 3-3)",
+    "lines": [
+      [
+        "d6",
+        "Bxd6",
+        "O-O-O"
+      ],
+      [
+        "d6",
+        "Bxd6",
+        "O-O-O",
+        "Be7",
+        "Bxf6",
+        "Bxf6",
+        "Rxd7"
+      ],
+      [
+        "d6",
+        "Bxd6",
+        "O-O-O",
+        "Qe7",
+        "Bxf6",
+        "gxf6",
+        "Nd5",
+        "Qe6",
+        "Nxf6+"
+      ],
+      [
+        "d6",
+        "Bxd6",
+        "O-O-O",
+        "Ke7",
+        "Bxd7",
+        "Kxd7",
+        "Nb5"
+      ],
+      [
+        "d6",
+        "Bxd6",
+        "O-O-O",
+        "a6",
+        "Bxd7+",
+        "Qxd7",
+        "Bxf6",
+        "gxf6",
+        "Qxf6"
+      ]
+    ],
+    "points": 3,
+    "stars": "\\(\\star\\star\\star\\)"
+  },
+  "ex3-4": {
+    "fen": "r3k1nr/pppq1ppp/1b2b3/n7/3P4/B1NB1N2/P4PPP/R2Q1RK1 w kq - 0 1",
+    "to_move": "White",
+    "source": "P. Morphy -- A. Morphy, New Orleans match 1849 (Ex. 3-4)",
+    "lines": [
+      [
+        "d5",
+        "Bxd5",
+        "Nxd5",
+        "Qxd5",
+        "Re1+"
+      ],
+      [
+        "d5",
+        "Bxd5",
+        "Nxd5",
+        "Qxd5",
+        "Re1+",
+        "Kd8",
+        "Be4",
+        "Qxd1",
+        "Raxd1+",
+        "Kc8",
+        "Bf5+",
+        "Kb8",
+        "Rd8#"
+      ],
+      [
+        "d5",
+        "Bxd5",
+        "Nxd5",
+        "Qxd5",
+        "Re1+",
+        "Kd7",
+        "Bb5+"
+      ],
+      [
+        "d5",
+        "Bg4",
+        "Re1+",
+        "Ne7",
+        "Ne5"
+      ],
+      [
+        "d5",
+        "O-O-O",
+        "Ne5",
+        "Qe8",
+        "dxe6",
+        "Qxe6",
+        "Re1"
+      ],
+      [
+        "Bb5",
+        "c6",
+        "d5",
+        "cxb5",
+        "Ne5"
+      ],
+      [
+        "Re1",
+        "O-O-O"
+      ]
+    ],
+    "points": 3,
+    "stars": "\\(\\star\\star\\star\\)"
+  },
+  "ex3-5": {
+    "fen": "rnb1k2r/ppp2p1p/3p4/8/3PqB2/8/PPP2KP1/R2Q1B1R w kq - 0 13",
+    "to_move": "White",
+    "source": "P. Morphy -- G. Lyttelton, Birmingham simultaneous 1858 (Ex. 3-5)",
+    "lines": [
+      [
+        "Bb5+",
+        "Kf8",
+        "Bh6+",
+        "Kg8",
+        "Rh5",
+        "Bf5",
+        "Qd2",
+        "Bg6",
+        "Re1"
+      ],
+      [
+        "Bb5+",
+        "c6",
+        "Re1"
+      ],
+      [
+        "Bb5+",
+        "Kd8",
+        "Bg5+"
+      ]
+    ],
+    "points": 2,
+    "stars": "\\(\\star\\star\\)"
+  },
+  "ex3-6": {
+    "fen": "r2qkb1r/5p1p/p1n5/1p1Npb2/8/N4Q2/PPP2PPP/R3KB1R b KQkq - 0 1",
+    "to_move": "Black",
+    "source": "Armando -- Black, World Junior Ch, Innsbruck 1977 (Ex. 3-6)",
+    "lines": [
+      [
+        "Nd4",
+        "Nc7+",
+        "Qxc7",
+        "Qxa8+",
+        "Ke7",
+        "Rd1",
+        "Nxc2+",
+        "Nxc2",
+        "Bxc2",
+        "Qd5",
+        "Bxd1",
+        "Qxd1",
+        "Bh6",
+        "Qb1",
+        "Rc8",
+        "Be2",
+        "Qa5+",
+        "b4",
+        "Rc1+",
+        "Bd1",
+        "Rxb1",
+        "bxa5",
+        "Ra1",
+        "a4",
+        "bxa4",
+        "O-O"
+      ],
+      [
+        "Nd4",
+        "Nf6+",
+        "Ke7",
+        "Nd5+",
+        "Ke6"
+      ]
+    ],
+    "points": 3,
+    "stars": "\\(\\star\\star\\star\\)"
+  },
+  "ex3-7": {
+    "fen": "r5k1/1b2qpbp/3p4/1B2p3/1N6/2P2P2/P5PP/3QK2R b K - 0 1",
+    "to_move": "Black",
+    "source": "J. Van der Wiel -- Black, Telechess Olympiad 1978 (Ex. 3-7)",
+    "lines": [
+      [
+        "d5",
+        "Be2",
+        "Qc5",
+        "Qd2",
+        "e4",
+        "fxe4",
+        "dxe4",
+        "Bd1",
+        "e3",
+        "Qd3",
+        "Qg5",
+        "Nc2",
+        "Bxg2",
+        "Rg1",
+        "Qh4+",
+        "Ke2",
+        "Qf2#"
+      ],
+      [
+        "d5",
+        "Nxd5",
+        "Bxd5",
+        "Qxd5"
+      ],
+      [
+        "e4",
+        "O-O",
+        "exf3",
+        "Bc6"
+      ],
+      [
+        "Bxf3",
+        "gxf3",
+        "Qh4+",
+        "Ke2",
+        "e4",
+        "Bc6"
+      ]
+    ],
+    "points": 3,
+    "stars": "\\(\\star\\star\\star\\)"
+  },
+  "ex3-8": {
+    "fen": "r2qk2r/2nbpp1p/p2p1bp1/2p1P3/P1p5/2N5/1PP1BPPP/R1BQ1RK1 w kq - 0 1",
+    "to_move": "White",
+    "source": "M. Botvinnik -- L. Schmid (Variation), Leipzig Olympiad 1960 (Ex. 3-8)",
+    "lines": [
+      [
+        "Bh6"
+      ],
+      [
+        "Bxc4",
+        "O-O"
+      ]
+    ],
+    "points": 2,
+    "stars": "\\(\\star\\star\\)"
+  },
+  "ex3-9": {
+    "fen": "rn2kb1r/p3qppp/2p2n2/1p2p1B1/2B1P3/1QN5/PPP2PPP/R3K2R w KQkq - 0 1",
+    "to_move": "White",
+    "source": "P. Morphy -- 'Allies', Paris Opera 1858 (Ex. 3-9)",
+    "lines": [
+      [
+        "Nxb5",
+        "cxb5",
+        "Bxb5+",
+        "Nbd7",
+        "O-O-O",
+        "Rd8",
+        "Rxd7",
+        "Rxd7",
+        "Rd1",
+        "Qe6",
+        "Bxd7+",
+        "Nxd7",
+        "Qb8+",
+        "Nxb8",
+        "Rd8#"
+      ],
+      [
+        "Nxb5",
+        "cxb5",
+        "Bxb5+",
+        "Kd8",
+        "O-O-O+",
+        "Kc8",
+        "Rd3",
+        "Qb4",
+        "Rc3+",
+        "Kb7",
+        "Qxf7+",
+        "Qe7",
+        "Qc4"
+      ],
+      [
+        "Be2",
+        "Qb4"
+      ]
+    ],
+    "points": 3,
+    "stars": "\\(\\star\\star\\star\\)"
+  },
+  "ex3-10": {
+    "fen": "r1b1qrk1/p2n2pp/1ppbpn2/3p1p2/2PP4/3N1NP1/PPQ1PPBP/R1B2RK1 w - - 0 12",
+    "to_move": "White",
+    "source": "White -- Khatib, Tunis (1) 1979 (Ex. 3-10)",
+    "lines": [
+      [
+        "cxd5",
+        "Bb7",
+        "dxc6",
+        "Qc8",
+        "Ng5",
+        "Re8",
+        "Qa4",
+        "Bxc6",
+        "Bxc6",
+        "Rb8",
+        "Bf4",
+        "Qc7",
+        "Rac1",
+        "Bxf4",
+        "Nxf4",
+        "Qd6",
+        "Qb3"
+      ],
+      [
+        "cxd5",
+        "cxd5",
+        "Qc6"
+      ]
+    ],
+    "points": 3,
+    "stars": "\\(\\star\\star\\star\\)"
+  },
+  "ex3-11": {
+    "fen": "r1b1k2r/pp2qppp/2np1n2/2pPp3/2P5/P1PBPN2/2Q2PPP/R1B1K2R b KQkq - 0 10",
+    "to_move": "Black",
+    "source": "Khatib -- Black, Tunis (6) 1979 (Ex. 3-11)",
+    "lines": [
+      [
+        "e4",
+        "Bxe4",
+        "Qxe4",
+        "Qxe4+",
+        "Nxe4",
+        "dxc6",
+        "bxc6",
+        "Ng1",
+        "Ba6",
+        "f3",
+        "Nxc3",
+        "Kf2",
+        "Na4",
+        "e4",
+        "Bxc4",
+        "Bf4",
+        "Ke7",
+        "Nh3",
+        "Rab8",
+        "Rhd1",
+        "Rhd8",
+        "Rd2",
+        "Nb2",
+        "Kg1",
+        "f6",
+        "Bg3",
+        "Rb3",
+        "Rb1",
+        "Na4",
+        "Rc1",
+        "d5",
+        "exd5",
+        "cxd5",
+        "Nf4",
+        "g5",
+        "Nh5",
+        "Bd3",
+        "Re1+",
+        "Kf7",
+        "Bf2",
+        "d4",
+        "Ng3",
+        "Rxa3",
+        "Ne4",
+        "c4",
+        "Bg3",
+        "Bxe4",
+        "Rxe4",
+        "Ra1+"
+      ]
+    ],
+    "points": 2,
+    "stars": "\\(\\star\\star\\)"
+  },
+  "ex3-12": {
+    "fen": "rnb2k1r/pppp1ppp/5n2/8/5N1q/2P2B2/PPP1QP1P/R1B1K2R w KQ - 2 11",
+    "to_move": "White",
+    "source": "Bednarski -- Sydor, Wroclaw 1972 (Ex. 3-12)",
+    "lines": [
+      [
+        "Qc4",
+        "g5",
+        "Qxc7",
+        "Na6",
+        "Qd6+",
+        "Kg7",
+        "Be3",
+        "Re8",
+        "O-O-O"
+      ],
+      [
+        "Qc4",
+        "g5",
+        "Qxc7",
+        "Na6",
+        "Qd6+",
+        "Kg7",
+        "Be3",
+        "Re8",
+        "O-O-O",
+        "gxf4",
+        "Rhg1+",
+        "Kh8",
+        "Bd4",
+        "Re6",
+        "Qf8#"
+      ]
+    ],
+    "points": 3,
+    "stars": "\\(\\star\\star\\star\\)"
+  },
+  "scoring": {
+    "max_points": 31,
+    "excellent": 25,
+    "good": 20,
+    "pass": 15,
+    "advice": "If you scored less than 15 points, it is recommended to read the chapter again and repeat the exercises solved incorrectly."
+  }
+}

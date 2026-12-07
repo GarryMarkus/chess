@@ -1,0 +1,359 @@
+[Event "Basic Opening Principles - Exercise 01"]
+[Site "Training Course"]
+[Date "2008.??.??"]
+[Round "3.01"]
+[White "White"]
+[Black "Black"]
+[Result "0-1"]
+[Section "Book Exercises"]
+[Topic "Rapid development and king safety"]
+[Annotator "Chess Analysis"]
+
+{ Exercise 3-1 (1 point). Black to move after White neglects king safety in the opening. }
+1. f4 e5 2. fxe5 ( 2. e4
+{ Declining the gambit pawn is an interesting alternative. } ) 2... d6 ( 2...
+Qh4+ 3. g3 Qe4 4. Nf3 { Premature queen check gives White a clear advantage. }
+) 3. exd6 ( 3. Nf3 { Developing the knight is also possible. } ) 3... Bxd6 4.
+Nc3 $4
+{ White has ignored king safety completely. Black punishes this immediately. [%csl Re1,Yg5][%cal Gd8h4] }
+( 4. Nf3 { Developing the knight was essential to prevent mate on h4. } ) 4...
+Qh4+ $1
+{ Correct! Checks the king and initiates forced mate. Award 1 point. [%csl Gh4,Re1][%cal Gd8h4] }
+5. g3 Qxg3+ $1 ( 5... Bxg3+ 6. hxg3 Qxg3#
+{ Checkmate via the bishop sacrifice first. } ) 6. hxg3 Bxg3# { Checkmate! }
+0-1
+
+
+
+[Event "Basic Opening Principles - Exercise 02"]
+[Site "Amsterdam"]
+[Date "1927.??.??"]
+[Round "3.02"]
+[White "M. Euwe"]
+[Black "Jutte"]
+[Result "1-0"]
+[Section "Book Exercises"]
+[Topic "Seizing space in the centre with tempo"]
+[Annotator "Chess Analysis"]
+
+{ Exercise 3-2 (3 points). White to move and extend central control with tempo. }
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d4 exd4 6. cxd4 Bb6 $6
+{ Test position: White to move. Developing moves earn 1 point, but seizing the center with tempo is far stronger. [%csl Gc6,Gd4][%cal Gd4d5] }
+( 6... Bb4+ { Checking on b4 is the standard theoretical reply. } ) 7. d5 $1
+{ The strongest continuation (3 points)! White gains central space and drives the knight back with tempo. [%csl Gd5,Rc6] }
+( 7. Nc3 { Solid developing move (worth 1 point). } ) ( 7. O-O
+{ Castling is also sound (worth 1 point). } ) ( 7. Bg5
+{ Pinning the knight is another playable option (worth 1 point). } ) ( 7. e5 $5
+{ Also strong (worth 2 points), though Black has a typical central counter-thrust. }
+7... d5 8. exf6 dxc4 9. d5 Nb4 10. Qa4+ c6 11. O-O
+{ White keeps a slight advantage. } ( 11. Qxb4 Ba5
+{ Grabbing the knight runs into a deadly pin. } ) ) 7... Ne7 ( 7... Nxe4 8.
+dxc6 Bxf2+ 9. Kf1 { White wins a piece. } ) ( 7... Na5 8. Bd3 c6 9. b4 Ng4 10.
+O-O Nxf2 11. Rxf2 Bxf2+ 12. Kxf2 Qb6+ 13. Kf1 Qxb4 14. Qc2
+{ Preparing to trap the knight with strong central play. } ) ( 7... Ba5+ 8. Bd2
+{ White remains clearly better. } ) 8. e5 $1
+{ Driving the second knight away as well. } 8... Ne4 $6 ( 8... Ng4
+{ Black's best defensive try, though White retains an advantage. } 9. O-O d6 )
+9. O-O $1 { White brings the king into safety with a clear positional edge. }
+9... O-O ( 9... d6 10. Qe2 Nc5 11. Re1 O-O 12. b4 Nd7 13. exd6
+{ White wins easily. } ) 10. Qe2 Nc5 11. b4 Na6 ( 11... Na4 12. Bb3
+{ White retains a winning bind. } ) 12. d6 cxd6 13. exd6 $1 Ng6 14. Bg5 Qe8 15.
+Be7 { Infiltrating decisively on the dark squares. } ( 15. Qb2
+{ Also strong for White. } ) 15... Kh8 ( 15... Nxb4 16. Re1
+{ White still wins comfortably. } ) 16. Nc3 Nxb4 17. Rae1 Nc6 18. Bxf8 Qxe2 19.
+Rxe2 Nxf8 20. Re8 Kg8 21. Nd5 g6 22. Ne7+ { Winning decisive material. } 1-0
+
+
+
+[Event "Basic Opening Principles - Exercise 03"]
+[Site "New York"]
+[Date "1857.??.??"]
+[Round "3.03"]
+[White "P. Morphy"]
+[Black "A. Meek"]
+[Result "1-0"]
+[Section "Book Exercises"]
+[Topic "Exploiting pins and opening central files"]
+[Annotator "Chess Analysis"]
+
+{ Exercise 3-3 (3 points). White to move and open the d-file to exploit Black's uncastled king. }
+1. e4 e6 2. d4 c5 3. d5 e5 4. f4 d6 5. Nf3 Bg4 6. fxe5 Bxf3 7. Qxf3 dxe5 8.
+Bb5+ Nd7 9. Nc3 Nf6 $6 ( 9... a6 { Driving the bishop back was necessary. } )
+10. Bg5 Be7 $6
+{ Test position: White to move. Castling earns 1 point, but exploiting the pins immediately by opening the d-file is decisive. [%csl Gd6,Re8][%cal Gd5d6] }
+( 10... Bd6 { Slightly better than placing the bishop on e7. } ) 11. d6 $1
+{ Correct (3 points)! Opening the d-file to bring the rooks into the attack at once. [%csl Gd6,Gd1][%cal Gd1d6] }
+( 11. O-O { Castling scores 1 point, but allows Black to relieve the pin. }
+11... a6 ) ( 11. O-O-O
+{ Long castling scores 1 point, allowing Black time to challenge the pin. }
+11... a6 ) 11... Bxd6 12. O-O-O
+{ White is already winning across all defensive tries. } 12... Be7 ( 12... Qe7
+13. Bxf6 gxf6 14. Nd5 Qe6 15. Nxf6+ { Crushing attack. } ) ( 12... Ke7 13. Bxd7
+Kxd7 ( 13... Qxd7 14. Nd5+ Kf8 15. Nxf6 gxf6 16. Qxf6 { Winning attack. } ) 14.
+Nb5 { Winning the pinned d6-bishop. } ) ( 12... a6 13. Bxd7+ Qxd7 14. Bxf6 gxf6
+15. Qxf6 { Decisive material and positional advantage. } ) 13. Bxf6 Bxf6 14.
+Rxd7 { Winning decisively. } 1-0
+
+
+
+[Event "Basic Opening Principles - Exercise 04"]
+[Site "New Orleans"]
+[Date "1849.??.??"]
+[Round "3.04"]
+[White "P. Morphy"]
+[Black "A. Morphy"]
+[Result "1-0"]
+[FEN "r3k1nr/pppq1ppp/1b2b3/n7/3P4/B1NB1N2/P4PPP/R2Q1RK1 w kq - 0 1"]
+[SetUp "1"]
+[Section "Book Exercises"]
+[Topic "Exploiting an uncastled king in the centre"]
+[Annotator "Chess Analysis"]
+
+{ Position given as a starting diagram.
+
+Exercise 3-4 (3 points). White to move and exploit Black's exposed king in the center. [%csl Re8,Gd5][%cal Gd4d5] }
+1. d5 $1
+{ Correct (3 points)! Opening central lines immediately against the uncastled king. [%csl Gd5,Re8] }
+( 1. Re1 { Too slow (1 point), allowing Black to castle. } 1... O-O-O ) ( 1.
+Bb5 { Somewhat better (2 points) with an attack. } 1... c6 2. d5 cxb5 3. Ne5 )
+1... Bxd5 ( 1... Bg4 2. Re1+ Ne7 3. Ne5 { Winning decisively. } ) ( 1... O-O-O
+2. Ne5 Qe8 3. dxe6 Qxe6 4. Re1 { White wins cleanly. } ) 2. Nxd5 Qxd5 3. Re1+
+{ Black resigned in view of the deadly pin along the e-file. } 3... Kd8 ( 3...
+Kd7 4. Bb5+ { Winning the black queen immediately. } ) 4. Be4 Qxd1 5. Raxd1+
+Kc8 6. Bf5+ Kb8 7. Rd8# { Forced checkmate on the back rank. } 1-0
+
+
+
+[Event "Basic Opening Principles - Exercise 05"]
+[Site "Birmingham"]
+[Date "1858.??.??"]
+[Round "3.05"]
+[White "P. Morphy"]
+[Black "G. Lyttelton"]
+[Result "1-0"]
+[Section "Book Exercises"]
+[Topic "Attacking the uncastled king"]
+[Annotator "Chess Analysis"]
+
+{ Exercise 3-5 (2 points). White to move and exploit the unsafe black king in the center. }
+1. e4 e5 2. f4 exf4 3. Nf3 g5 4. h4 g4 5. Ne5 d6 6. Nxg4 Be7 7. d4 Bxh4+ 8. Nf2
+Bxf2+ 9. Kxf2 Nf6 10. Nc3 Qe7 11. Bxf4 Nxe4+ 12. Nxe4 Qxe4
+{ Test position: White to move and seize the initiative against Black's central king. [%csl Re8,Gb5][%cal Gf1b5] }
+13. Bb5+ $1
+{ Correct (2 points)! Developing with check and preventing castling. [%csl Gb5,Re8] }
+13... Kf8 ( 13... c6 14. Re1 { Pinning the black queen against the king. } ) (
+13... Kd8 14. Bg5+ { Winning immediately. } ) 14. Bh6+ Kg8 15. Rh5 Bf5 16. Qd2
+Bg6 17. Re1
+{ Black's position collapses under the coordinated rook and bishop attack. }
+1-0
+
+
+
+[Event "Basic Opening Principles - Exercise 06"]
+[Site "World Junior Ch, Innsbruck"]
+[Date "1977.??.??"]
+[Round "3.06"]
+[White "Armando"]
+[Black "Black"]
+[Result "0-1"]
+[FEN "r2qkb1r/5p1p/p1n5/1p1Npb2/8/N4Q2/PPP2PPP/R3KB1R b KQkq - 0 1"]
+[SetUp "1"]
+[Section "Book Exercises"]
+[Topic "Lead in development and tactical counter-attack"]
+[Annotator "Chess Analysis"]
+
+{ Position given as a starting diagram.
+
+Exercise 3-6 (2 points + 1 bonus point). Black to move and seize the initiative with a central knight leap. [%csl Gd4,Rf3][%cal Gc6d4] }
+1... Nd4 $1
+{ Correct (2 points)! Attacking the queen while setting up a deadly knight fork. [%csl Gd4,Rf3] }
+2. Nc7+ { Take 1 bonus point if this counter-check reply was calculated. } ( 2.
+Nf6+ Ke7 3. Nd5+ Ke6 { Black stands clearly better. } ) 2... Qxc7 3. Qxa8+ Ke7
+{ Black holds a decisive lead in development and attacks energetically. } (
+3... Bc8 { Also possible for Black. } ) 4. Rd1 $6 ( 4. c3 b4 5. cxb4 Qb6
+{ Black retains a dangerous attack. } ) 4... Nxc2+ $1 ( 4... b4 5. Rxd4 exd4 6.
+Nc4 Bg7 7. Qxa6 { Unclear play. } ) ( 4... Bg7
+{ Another interesting option for Black. } ) 5. Nxc2 Bxc2 6. Qd5 ( 6. Rd2 Bh6 7.
+Qxh8 Qa5 { Winning for Black. } ) 6... Bxd1 7. Qxd1 Bh6 8. Qb1 Rc8 ( 8... Qa5+
+9. b4 { White's b-pawn advance was insufficient. } ) 9. Be2 Qa5+ 10. b4 Rc1+
+11. Bd1 Rxb1 12. bxa5 Ra1 13. a4 bxa4 14. O-O
+{ Black emerges with a winning positional and material advantage in the endgame. }
+0-1
+
+
+
+[Event "Basic Opening Principles - Exercise 07"]
+[Site "Telechess Olympiad"]
+[Date "1978.??.??"]
+[Round "3.07"]
+[White "J. Van der Wiel"]
+[Black "Black"]
+[Result "0-1"]
+[FEN "r5k1/1b2qpbp/3p4/1B2p3/1N6/2P2P2/P5PP/3QK2R b K - 0 1"]
+[SetUp "1"]
+[Section "Book Exercises"]
+[Topic "Preventing castling and central breakthrough"]
+[Annotator "Chess Analysis"]
+
+{ Position given as a starting diagram.
+
+Exercise 3-7 (3 points). Black to move and prevent White from castling while strengthening the center. [%csl Gd5,Re1][%cal Gd6d5] }
+1... d5 $1
+{ Correct (3 points)! Black prevents castling, reinforces the center, and prepares a decisive kingside attack. [%csl Gd5,Re1] }
+( 1... Bxf3 2. gxf3 Qh4+ 3. Ke2 e4 4. Bc6
+{ Premature bishop sacrifice fails after White stabilizes. } ) ( 1... e4
+{ Scores 1 point, though White achieves safety by castling. } 2. O-O exf3 3.
+Bc6 ) 2. Be2 ( 2. Nxd5 Bxd5 3. Qxd5
+{ Leaves White's queen exposed in the center and drops the advantage. } ) ( 2.
+O-O Qc5+ { Winning the bishop on b5. } ) 2... Qc5 3. Qd2 e4 $1 4. fxe4 ( 4. f4
+d4 { Black pushes through decisively in the center. } ) 4... dxe4 5. Bd1 e3 6.
+Qd3 ( 6. Qe2 Rd8 7. O-O Rd2
+{ Black penetrates decisively along the seventh rank. } ) 6... Qg5 7. Nc2 Bxg2
+8. Rg1 Qh4+ 9. Ke2 Qf2# { Checkmate! } 0-1
+
+
+
+[Event "Basic Opening Principles - Exercise 08"]
+[Site "Leipzig Olympiad (Variation)"]
+[Date "1960.??.??"]
+[Round "3.08"]
+[White "M. Botvinnik"]
+[Black "L. Schmid"]
+[Result "1-0"]
+[FEN "r2qk2r/2nbpp1p/p2p1bp1/2p1P3/P1p5/2N5/1PP1BPPP/R1BQ1RK1 w kq - 0 1"]
+[SetUp "1"]
+[Section "Book Exercises"]
+[Topic "Hindering opponent castling"]
+[Annotator "Chess Analysis"]
+
+{ Position given as a starting diagram.
+
+Exercise 3-8 (2 points). White to move and prevent Black from castling. [%csl Gh6,Re8][%cal Gc1h6] }
+1. Bh6 $1
+{ Correct (2 points)! Preventing castling leaves the black king stranded in the center. The c4-pawn is unimportant. [%csl Gh6,Rf8] }
+( 1. Bxc4
+{ Recapturing on c4 scores only 1 point, as Black castles cleanly to safety. }
+1... O-O ) 1-0
+
+
+
+[Event "Basic Opening Principles - Exercise 09"]
+[Site "Paris Opera"]
+[Date "1858.??.??"]
+[Round "3.09"]
+[White "P. Morphy"]
+[Black "Allies"]
+[Result "1-0"]
+[FEN "rn2kb1r/p3qppp/2p2n2/1p2p1B1/2B1P3/1QN5/PPP2PPP/R3K2R w KQkq - 0 1"]
+[SetUp "1"]
+[Section "Book Exercises"]
+[Topic "Piece sacrifice to open lines against the king"]
+[Annotator "Chess Analysis"]
+
+{ Position given as a starting diagram.
+
+Exercise 3-9 (3 points). White to move and launch an attack with a dynamic piece sacrifice. [%csl Gb5,Re8][%cal Gc3b5] }
+1. Nxb5 $1
+{ Correct (3 points)! Sacrificing a knight to rip open lines against Black's uncastled king. [%csl Gb5,Re8] }
+( 1. Nd5 { Fails because the c4-bishop is left hanging. } 1... bxc4 ) ( 1. Be2
+{ Modest retreat scores only 1 point and allows Black to equalize. } 1... Qb4 )
+1... cxb5 2. Bxb5+ Nbd7 ( 2... Kd8 3. O-O-O+ Kc8 4. Rd3 Qb4 5. Rc3+ Kb7 6.
+Qxf7+ Qe7 7. Qc4 { White maintains a winning attack. } ) 3. O-O-O Rd8 4. Rxd7
+$1
+{ Maintaining relentless pressure without giving the opponent a single tempo of rest. }
+4... Rxd7 5. Rd1 Qe6 6. Bxd7+ ( 6. Qxe6+ fxe6 7. Bxf6
+{ Also clearly winning for White. } ) ( 6. Bxf6 { Also winning easily. } ) 6...
+Nxd7 7. Qb8+ $3 { Brilliant queen sacrifice clearing the d-file. } 7... Nxb8 8.
+Rd8# { Checkmate! } 1-0
+
+
+
+[Event "Basic Opening Principles - Exercise 10"]
+[Site "Tunis"]
+[Date "1979.??.??"]
+[Round "3.10"]
+[White "White"]
+[Black "Khatib"]
+[Result "1-0"]
+[Section "Book Exercises"]
+[Topic "Active captures and tactical alertness"]
+[Annotator "Chess Analysis"]
+
+{ Exercise 3-10 (3 points). White to move and exploit Black's weakening pawn move. }
+1. d4 f5 2. Nf3 Nf6 3. g3 e6 4. Bg2 Be7 5. O-O d5 6. c4 c6 7. Nbd2 O-O 8. Ne5
+Nbd7 9. Nd3 Bd6 10. Nf3 Qe8 11. Qc2 b6 $4
+{ Test position: White to move. Check active moves first rather than quiet development. [%csl Gc4,Gd5,Rb6][%cal Gc4d5] }
+12. cxd5 $1
+{ Correct (3 points)! Winning a pawn immediately due to the tactical weakness along the long diagonal. [%csl Gd5,Gc6] }
+( 12. Bf4
+{ Positional development scores only 1 point, missing the immediate tactic. } )
+12... Bb7 ( 12... cxd5 13. Qc6
+{ White invades decisively on the light squares and wins material. } ) 13. dxc6
+Qc8 14. Ng5 Re8 15. Qa4 Bxc6 16. Bxc6 Rb8 17. Bf4 Qc7 18. Rac1 Bxf4 19. Nxf4
+Qd6 20. Qb3 { White converts the extra material cleanly. } 1-0
+
+
+
+[Event "Basic Opening Principles - Exercise 11"]
+[Site "Tunis"]
+[Date "1979.??.??"]
+[Round "3.11"]
+[White "Khatib"]
+[Black "Black"]
+[Result "0-1"]
+[Section "Book Exercises"]
+[Topic "Fighting for the central initiative"]
+[Annotator "Chess Analysis"]
+
+{ Exercise 3-11 (2 points). Black to move and fight energetically for the initiative. }
+1. Nf3 Nf6 2. c4 e6 3. d4 Bb4+ 4. Nc3 c5 5. e3 Nc6 6. a3 Bxc3+ 7. bxc3 d6 8.
+Bd3 e5 9. Qc2 Qe7 10. d5
+{ Test position: Black to move. Passive retreats concede an edge; strike immediately in the center. [%csl Ge5,Ge4][%cal Ge5e4] }
+10... e4 $1
+{ Correct (2 points)! Black fights dynamically for the initiative instead of retreating passively. [%csl Ge4] }
+( 10... Na5 11. Qa4+ { Bad for Black, dropping the knight to a queen fork. } )
+( 10... Nb8 11. Nd2 { Too passive, leaving White with a slight advantage. } ) (
+10... Nd8 11. Nd2 { Too passive, allowing White comfortable play. } ) 11. Bxe4
+$6 { Missing the necessary intermediate exchange. } ( 11. dxc6 exd3 ( 11...
+exf3 12. gxf3 bxc6 { Equal play. } ) 12. cxb7 Bxb7 13. Qxd3
+{ Although White has an extra pawn, Black is well placed against the weak c4-pawn. }
+) 11... Qxe4 12. Qxe4+ Nxe4 13. dxc6 bxc6 14. Ng1 Ba6 15. f3 Nxc3 16. Kf2 Na4
+17. e4 Bxc4 18. Bf4 Ke7 19. Nh3 Rab8 20. Rhd1 Rhd8 21. Rd2 Nb2 22. Kg1 f6 23.
+Bg3 Rb3 24. Rb1 Na4 25. Rc1 d5 26. exd5 cxd5 27. Nf4 g5 28. Nh5 Bd3 29. Re1+
+Kf7 30. Bf2 d4 31. Ng3 Rxa3 32. Ne4 c4 33. Bg3 Bxe4 34. Rxe4 Ra1+
+{ Black dominates the endgame and wins. } 0-1
+
+
+
+[Event "Basic Opening Principles - Exercise 12"]
+[Site "Wroclaw"]
+[Date "1972.??.??"]
+[Round "3.12"]
+[White "Bednarski"]
+[Black "Sydor"]
+[Result "1-0"]
+[Section "Book Exercises"]
+[Topic "Attacking with a lead in development"]
+[Annotator "Chess Analysis"]
+
+{ Exercise 3-12 (3 points). White to move and attack energetically with a huge lead in development. }
+1. e4 e5 2. Nc3 Nf6 3. Nf3 Bb4 4. Nxe5 Qe7 ( 4... O-O
+{ Castling was safer for Black. } ) 5. Nd3 Bxc3 6. dxc3 Qxe4+ 7. Be2 Qxg2 $6 (
+7... O-O 8. O-O { A safer, equal continuation. } ) 8. Bf3 Qh3 ( 8... Qg6 9.
+Qe2+ Kd8 10. Ne5 Qf5 { White gains a clear advantage. } ) 9. Nf4 Qh4 $6 ( 9...
+Qf5 { Better than returning to h4. } ) 10. Qe2+ Kf8
+{ Test position: White to move. Mobilizing rapidly is good, but an energetic queen move creates an immediate threat. [%csl Gc4,Rf8][%cal Ge2c4] }
+11. Qc4 $1
+{ Correct (3 points)! Energetic attack threatening a decisive knight check on e6. [%csl Gc4,Ge6] }
+( 11. Be3
+{ Rapid mobilization of all pieces (preparing queenside castling) scores 2 points, though a stronger move exists. }
+) 11... g5 ( 11... Ng4 12. Bxg4 Qxg4 13. Qxc7 Nc6 14. Qd6+ Kg8 15. Be3
+{ White retains a clear advantage. } ) 12. Qxc7 ( 12. Qd4 gxf4 13. Bxf4 Qh3 14.
+O-O-O { Also very strong for White. } ( 14. Qxf6 { Winning for White. } 14...
+Qe6+ 15. Qxe6 fxe6 ) ) 12... Na6 13. Qd6+ Kg7 14. Be3 Re8 ( 14... gxf4 15. Rg1+
+{ White wins immediately. } ) 15. O-O-O
+{ Black resigned in view of White's unstoppable mating attack. } 15... gxf4 16.
+Rhg1+ Kh8 17. Bd4 Re6 18. Qf8# { Checkmate on f8! } 1-0
+
+
+

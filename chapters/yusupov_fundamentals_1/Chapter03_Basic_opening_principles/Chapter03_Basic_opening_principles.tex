@@ -1,0 +1,608 @@
+\documentclass[12pt,twoside]{article}
+\usepackage[a4paper, margin=2.0cm]{geometry}
+\usepackage{fontspec}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+\usepackage{tocloft}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{tcolorbox}
+\usepackage{chess_macros}
+
+\raggedright
+\pagestyle{plain}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\renewcommand{\theorydiagramscale}{0.86\linewidth}
+\renewcommand{\theorythreedscale}{0.70\linewidth}
+\renewcommand{\diagramscale}{0.82\linewidth}
+\setlength{\columnsep}{1.2cm}
+
+% Keep point badge right-aligned on move line
+\renewcommand{\ptbadge}[1]{\unskip\nobreak\hspace*{0.6em}\hspace*{\fill}\mbox{\textbf{(#1)}}}
+
+% Enhanced Table of Contents geometry & dotted leaders
+\setcounter{tocdepth}{3}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftsubsecleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftsubsubsecleader}{\cftdotfill{\cftdotsep}}
+\setlength{\cftbeforesecskip}{8pt plus 2pt minus 1pt}
+\setlength{\cftbeforesubsecskip}{4pt plus 1pt minus 1pt}
+\setlength{\cftbeforesubsubsecskip}{1.5pt}
+\renewcommand{\cftsecfont}{\bfseries}
+\renewcommand{\cftsubsecfont}{\normalfont}
+\renewcommand{\cftsubsubsecfont}{\small\normalfont}
+\renewcommand{\cftsubsubsecpagefont}{\small\normalfont}
+\setlength{\cftsecindent}{0pt}
+\setlength{\cftsubsecindent}{1.2em}
+\setlength{\cftsubsubsecindent}{2.8em}
+
+\begin{document}
+
+\begin{titlepage}
+    \centering
+    \vspace*{7.5cm}
+    {\Huge \textbf{Chapter 03: Basic opening principles}\par}
+    \vspace{1.5cm}
+    {\Large Garry Markus\par}
+    \vfill
+\end{titlepage}
+
+\clearpage
+\pagenumbering{roman}
+\tableofcontents
+\clearpage
+
+\pagenumbering{arabic}
+\setcounter{page}{1}
+
+% =========================================================================
+% Theory Page 1: Core Principles & Meek - Morphy Start (Diagrams 3-1 & 3-2)
+% =========================================================================
+\section*{Chapter 03: Basic opening principles}
+\addcontentsline{toc}{section}{Basic opening principles}
+
+This lesson examines the fundamental principles that govern sound opening play:
+
+\begin{itemize}[leftmargin=1.4em, itemsep=2pt, topsep=2pt, parsep=0pt]
+  \item \textbf{First Principle --- Rapid Development:} Experienced players aim above all to mobilize their forces quickly. The more pieces brought into active play, the greater the attacking potential. Equally essential is preparing to castle early, securing king safety while bringing a rook into the game.
+  \item \textbf{Second Principle --- Struggle for the Centre:} Strong players seek to occupy the center with pawns or exert firm pressure on central squares with pieces. Controlling the center---a strategically vital commanding height---determines the course of the battle.
+  \item \textbf{Third Principle --- Hindering the Opponent:} A lead in development is the primary opening goal. Every move should ideally develop a piece while simultaneously slowing down the opponent's development and preventing control over the center.
+\end{itemize}
+
+\vspace{0.12cm}
+\subsection*{Rapid development and struggle for the centre}
+\addcontentsline{toc}{subsection}{Rapid development and struggle for the centre}
+
+\textbf{A.~Meek -- P.~Morphy} \quad {\small Mobile 1855}\\[0.04cm]
+\textbf{1.~e4 e5 2.~Nf3 Nc6 3.~d4 exd4 4.~Bc4}\\
+{\small White plays a gambit line; \mbox{4.~Nxd4} leads to the Scotch Game, and \mbox{4.~c3} is another gambit aimed at rapid development.}\\
+\textbf{4...Bc5}\\
+{\small \mbox{4...Nf6} is also good, meeting \mbox{5.~e5} with \mbox{5...d5!} \mbox{6.~exf6} \mbox{dxc4\evaleq}.}\\
+\textbf{5.~Ng5?!}
+
+\vspace{0.12cm}
+\addcontentsline{toc}{subsubsection}{Diagram 3-1: A.~Meek -- P.~Morphy (Mobile 1855)}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorythreedscale}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/3-1.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{Diagram 3-1}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{A.~Meek -- P.~Morphy}\\[0.02cm]
+  {\scriptsize Mobile 1855}\\[0.05cm]
+  {\small
+  `This is a mistake for two reasons: first, White moves a second time with an already developed piece, losing a tempo and giving Black the advantage in development; second, White relinquishes superiority in the center.' --- R.~Reti.\\
+  Better is \mbox{5.~c3} \mbox{Nf6}, transposing to the Giuoco Piano (not \mbox{5...dxc3} due to \mbox{6.~Bxf7+!} \mbox{Kxf7} \mbox{7.~Qd5+} winning on c5).\\
+  \textbf{5...Nh6!}\\
+  Black defends with a developing move rather than repeating White's error with \mbox{5...Ne5?}, which loses to \mbox{6.~Nxf7!} \mbox{Nxf7} \mbox{7.~Bxf7+} \mbox{Kxf7} \mbox{8.~Qh5+} \mbox{g6} \mbox{9.~Qxc5\evalslw} (Diagram 3-2).
+  }
+\end{minipage}
+
+\vspace*{\fill}
+\clearpage
+
+% =========================================================================
+% Theory Page 2: Diagrams 3-2 & 3-3
+% =========================================================================
+\addcontentsline{toc}{subsubsection}{Diagram 3-2: Analysis (After 5...Ne5?)}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/3-2.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{Diagram 3-2 (Analysis)}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{Meek -- Morphy (Analysis)}\\[0.02cm]
+  {\scriptsize Comparing knight placement}\\[0.05cm]
+  {\small
+  \textbf{6.~Nxf7?}\\
+  \mbox{6.~Qh5} was a better alternative, though Black can bring the queen into play with sharp possibilities:
+  \sideline{a) \mbox{6...Ne5?} fails to \mbox{7.~Ne6!!} \mbox{dxe6} \mbox{8.~Qxe5} \mbox{Bf8} \mbox{9.~Bxh6\evalww}. (If \mbox{7.~Bb3} \mbox{d6} threatens \mbox{8...Bg4}.)}
+  \sideline{b) \mbox{6...O-O} leads to sharp play after \mbox{7.~Bxf7+} \mbox{Rxf7} \mbox{8.~Nxf7} \mbox{Bb4+} \mbox{9.~c3\evalinf}.}
+  \sideline{c) \mbox{6...Qf6!?\evalslb} meets \mbox{7.~Nxf7} with the intermediate check \mbox{7...Bb4+}.}
+  \sideline{d) \mbox{6...Qe7!?} answers \mbox{7.~Nxf7} with \mbox{7...Bb4+}, or \mbox{7.~O-O} \mbox{d6\evalslb}.}
+  }
+\end{minipage}
+
+\vspace{0.22cm}
+\addcontentsline{toc}{subsubsection}{Diagram 3-3: Meek -- Morphy (After 9.Qxc5)}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorythreedscale}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/3-3.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{Diagram 3-3}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{A.~Meek -- P.~Morphy}\\[0.02cm]
+  {\scriptsize After 6...Nxf7 7.~Bxf7+ Kxf7 8.~Qh5+ g6 9.~Qxc5}\\[0.05cm]
+  {\small
+  Compared with Diagram 3-2, Black's knight is already developed on c6 rather than sitting passively on g8, allowing Black to seize the initiative.\\
+  \textbf{9...d6}\\
+  Black develops with tempo against the white queen. Also energetic is \mbox{9...d5!?} (I.~Shumov):
+  \sideline{a) \mbox{10.~exd5?} \mbox{Re8+} \mbox{11.~Kf1} \mbox{b6!} and \mbox{12.~Qxc6?} \mbox{Ba6+} \mbox{13.~c4} \mbox{dxc3+} \mbox{14.~Kg1} \mbox{Re1\#}.}
+  \sideline{b) \mbox{10.~e5?} \mbox{Re8} \mbox{11.~f4?} (\mbox{11.~O-O}) \mbox{11...Nxe5!} \mbox{12.~fxe5} \mbox{Qh4+} \mbox{13.~Kf1} \mbox{Rxe5} \mbox{14.~Qxc7+} \mbox{Ke6!} (\mbox{14...Re7} \mbox{15.~Qf4+\evalww}) \mbox{15.~Bd2} \mbox{Bd7} \mbox{16.~Qc5} \mbox{Bb5+!}, winning rapidly.}
+  \sideline{Best survival lies in \mbox{10.~Qxd5+} \mbox{Qxd5} \mbox{11.~exd5} \mbox{Nb4} \mbox{12.~Na3} \mbox{Nxd5} with only a slight Black edge.}
+  }
+\end{minipage}
+
+\vspace*{\fill}
+\clearpage
+
+% =========================================================================
+% Theory Page 3: Diagrams 3-4 & 3-5
+% =========================================================================
+\addcontentsline{toc}{subsubsection}{Diagram 3-4: Meek -- Morphy (After 11.Qb3+?)}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/3-4.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{Diagram 3-4}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{A.~Meek -- P.~Morphy}\\[0.02cm]
+  {\scriptsize Continuation: 10.~Qb5 Re8! 11.~Qb3+?}\\[0.05cm]
+  {\small
+  An even worse tenth move is \mbox{10.~Qd5+?} \mbox{Be6} \mbox{11.~Qb5} \mbox{Ne5} \mbox{12.~f4?} \mbox{Bc4!} \mbox{13.~Qb4} \mbox{Qh4+} \mbox{14.~g3} \mbox{Qg4} \mbox{15.~Qd2} \mbox{Nf3+} (\mbox{0--1} Greville -- D.~Harrwitz, Paris 1845).\\
+  \textbf{10...Re8!}\\
+  Black develops swiftly and pressures the center.\\
+  \textbf{11.~Qb3+?}\\
+  `In moving about with the queen White is losing still more time; White should certainly have castled.' --- R.~Reti.\\
+  \textbf{11...d5}\\
+  Black fights for the center. Also strong is \mbox{11...Be6!?} \mbox{12.~Qxb7} \mbox{Qd7} with the initiative.\\
+  \textbf{12.~f3}\\
+  Better was \mbox{12.~O-O} \mbox{Rxe4\evalmp}.
+  }
+\end{minipage}
+
+\vspace{0.25cm}
+\addcontentsline{toc}{subsubsection}{Diagram 3-5: Meek -- Morphy (After 12...Na5)}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorythreedscale}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/3-5.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{Diagram 3-5}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{A.~Meek -- P.~Morphy}\\[0.02cm]
+  {\scriptsize After 12...Na5}\\[0.05cm]
+  {\small
+  \textbf{13.~Qd3?}\\
+  Better is \mbox{13.~Qa3}, the only way to resist: after \mbox{13...dxe4} \mbox{14.~O-O!} (not \mbox{14.~Qxa5?} \mbox{exf3+} \mbox{15.~Kf2} \mbox{Qh4+}) \mbox{14...Nc6} \mbox{15.~fxe4+} \mbox{Kg7\evaleq}.\\
+  After \mbox{13.~Qd3?}, \mbox{13...Qh4+!?} also yields a crushing attack (\mbox{14.~g3} \mbox{Qh3} \mbox{15.~Qxa5} \mbox{dxe4}), e.g. \mbox{16.~Qxc7+} \mbox{Kg8} \mbox{17.~Qc4+} \mbox{Be6} \mbox{18.~Qf1} \mbox{exf3!} \mbox{19.~Kd1} \mbox{f2} \mbox{20.~Qxf2} \mbox{Bg4+!}.\\
+  \textbf{13...dxe4 14.~fxe4 Qh4+}\\
+  Black stops White from castling and disrupts development.\\
+  \textbf{15.~g3 Rxe4+ 16.~Kf2}\\
+  \mbox{15...Qxe4+} also wins the endgame, yet Black prefers to attack. On \mbox{16.~Be3!!} \mbox{Qg4} \mbox{17.~O-O+} \mbox{Bf5}, Black still retains strong chances.\\
+  \textbf{16...Qe7 17.~Nd2?!}\\
+  Better, yet still losing, is \mbox{17.~Bd2} \mbox{Bf5} \mbox{18.~Bxa5} \mbox{Rf4+}.
+  }
+\end{minipage}
+
+\vspace*{\fill}
+\clearpage
+
+% =========================================================================
+% Theory Page 4: Diagrams 3-6 & 3-7
+% =========================================================================
+\addcontentsline{toc}{subsubsection}{Diagram 3-6: Meek -- Morphy (After 19.Qf1)}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/3-6.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{Diagram 3-6}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{A.~Meek -- P.~Morphy}\\[0.02cm]
+  {\scriptsize After 17...Re3! 18.~Qb5 c6! 19.~Qf1}\\[0.05cm]
+  {\small
+  \mbox{19.~Qxa5} loses to \mbox{19...Re2+!} \mbox{20.~Kf1} \mbox{Re1+!} \mbox{21.~Kg2} \mbox{Qe2\#}.\\
+  \textbf{19...Bh3!}\\
+  Black concludes with a crisp combination while nearly all white pieces remain undeveloped.\\
+  \textbf{20.~Qd1}\\
+  \mbox{20.~Qxh3} falls to \mbox{20...Re2+} \mbox{21.~Kf1} \mbox{Re1+} \mbox{22.~Kg2} \mbox{Qe2\#}.\\
+  \textbf{20...Rf8}\\
+  `Beginners who only play with pieces already in battle and forget to call on their reserves can learn from this move.' --- R.~Reti.\\
+  \textbf{21.~Nf3 Ke8 0--1}\\
+  White cannot meet \mbox{22...Rxf3+}.
+  }
+\end{minipage}
+
+\vspace{0.45cm}
+\subsection*{The struggle against the opponent's ideas}
+\addcontentsline{toc}{subsection}{The struggle against the opponent's ideas}
+
+\addcontentsline{toc}{subsubsection}{Diagram 3-7: S.~Buecker -- Black (Bundesliga 1993)}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/3-7.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{Diagram 3-7}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{S.~Buecker -- Black}\\[0.02cm]
+  {\scriptsize Bundesliga 1993 \textbullet\ 1.~f4 d5 2.~b3?! Bg4 3.~h3? Bh5 4.~g4}\\[0.05cm]
+  {\small
+  Better was \mbox{2.~Nf3}, and on move three \mbox{3.~g3} or \mbox{3.~Bb2} avoided weakening the kingside. By playing \mbox{2...Bg4}, Black hindered White's natural knight development.\\
+  \textbf{4...e5!}\\
+  Black seizes the center immediately. Less incisive is \mbox{4...e6} \mbox{5.~Nf3} \mbox{Qf6?!} \mbox{6.~d4\evaleq}.\\
+  \textbf{5.~Nf3}\\
+  Not \mbox{5.~gxh5??} \mbox{Qh4\#}.\\
+  \textbf{5...e4! 6.~e3 Bg6}\\
+  White loses further time moving the knight again. (\mbox{6...exf3} \mbox{7.~Qxf3} \mbox{Bg6} is less clear.)\\
+  \textbf{7.~Ne5 Bd6 8.~Nxg6 hxg6 9.~Qe2 g5! 10.~Qb5+?!}
+  }
+\end{minipage}
+
+\clearpage
+
+% =========================================================================
+% Theory Page 5: Diagrams 3-8 & 3-9 + Goals Summary
+% =========================================================================
+\addcontentsline{toc}{subsubsection}{Diagram 3-8: Buecker -- Black (After 10.Qb5+?!)}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorythreedscale}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/3-8.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{Diagram 3-8}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{S.~Buecker -- Black}\\[0.02cm]
+  {\scriptsize After 10.~Qb5+?!}\\[0.05cm]
+  {\small
+  Already poorly placed, White goes pawn-hunting and hands Black a decisive lead in development.\\
+  \textbf{10...Nc6! 11.~Qxd5}\\
+  \mbox{11.~Qxb7} \mbox{Nge7} \mbox{12.~Bb5} \mbox{O-O} \mbox{13.~Bxc6} \mbox{Rb8} \mbox{14.~Qa6} \mbox{Rb6} also yields Black a crushing lead.\\
+  \textbf{11...gxf4 12.~Bb2 fxe3 13.~Qxe4+ Kf8}\\
+  Black's king is completely safe on f8.\\
+  \textbf{14.~Bd3 Qh4+! 15.~Kd1 Re8 16.~Qg2}\\
+  \mbox{16.~Bxg7+} \mbox{Kxg7} \mbox{17.~Qxe8} \mbox{Nge7} \mbox{18.~Qd7} \mbox{Rd8} traps White's queen.\\
+  \textbf{16...Ne5 17.~Be2 Nf6\evalbb}
+  }
+\end{minipage}
+
+\vspace{0.20cm}
+\addcontentsline{toc}{subsubsection}{Diagram 3-9: Buecker -- Black (After 17...Nf6)}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorythreedscale}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/3-9.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{Diagram 3-9}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{S.~Buecker -- Black}\\[0.02cm]
+  {\scriptsize Decisive mobilization vs.\ undeveloped rooks}\\[0.05cm]
+  {\small
+  Black has mobilized every piece while White's rooks and b1-knight remain asleep and the king is stranded in the center.\\
+  \textbf{18.~Nc3 Nexg4 19.~Rg1 Nf2+ 20.~Kc1 exd2+ 21.~Kb1}\\
+  \mbox{21.~Kxd2} \mbox{Bf4+} \mbox{22.~Ke1} \mbox{N2g4+} \mbox{23.~Kd1} \mbox{Ne3+} wins the queen.\\
+  \textbf{21...Rh7! 22.~Nd5 Nxd5! 0--1}\\
+  White resigned in view of \mbox{23.~Bxg7+} \mbox{Rxg7} \mbox{24.~Qxg7+} \mbox{Ke7} \mbox{25.~Rf1} \mbox{Kd8} \mbox{26.~Qxf7} \mbox{Nc3+} \mbox{27.~Kb2} \mbox{Qd4}, followed by a discovered check and mate.
+  }
+\end{minipage}
+
+\vspace{0.22cm}
+\begin{tcolorbox}[colback=gray!6!white,colframe=black!60!white,title={\bfseries Goals in the Opening},fonttitle=\bfseries]
+\small
+\textbf{Optimal Goal:} Bring the maximum number of pieces into play as quickly as possible, seize control of the central squares (e4, d4, e5, d5), and hinder the opponent's attempts to achieve the same goals.\\[0.08cm]
+\textbf{Absolute Minimum:} Develop all pieces rapidly, castle to bring the king to safety, aim pieces at the center, and prevent the opponent from gaining a clear development lead or complete central control. Seizing the initiative from move one is a real advantage.
+\end{tcolorbox}
+
+\vspace*{\fill}
+\clearpage
+
+% =========================================================================
+% Exercises Page 1 (Ex. 3-1 to 3-6)
+% =========================================================================
+\section*{Exercises}
+\addcontentsline{toc}{section}{Exercises}
+\addcontentsline{toc}{subsection}{Exercises 3-1 to 3-6}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams/ex3-1.png}{Ex. 3-1}{\(\star\)}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams/ex3-4.png}{Ex. 3-4}{\(\star\star\star\)}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams/ex3-2.png}{Ex. 3-2}{\(\star\star\star\)}{\(\square\)}%
+\hfill
+\exblock{build/diagrams/ex3-5.png}{Ex. 3-5}{\(\star\star\)}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams/ex3-3.png}{Ex. 3-3}{\(\star\star\star\)}{\(\square\)}%
+\hfill
+\exblock{build/diagrams/ex3-6.png}{Ex. 3-6}{\(\star\star\star\)}{\(\blacksquare\)}%
+
+\vspace*{\fill}
+\clearpage
+
+% =========================================================================
+% Exercises Page 2 (Ex. 3-7 to 3-12)
+% =========================================================================
+\addcontentsline{toc}{subsection}{Exercises 3-7 to 3-12}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams/ex3-7.png}{Ex. 3-7}{\(\star\star\star\)}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams/ex3-10.png}{Ex. 3-10}{\(\star\star\star\)}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams/ex3-8.png}{Ex. 3-8}{\(\star\star\)}{\(\square\)}%
+\hfill
+\exblock{build/diagrams/ex3-11.png}{Ex. 3-11}{\(\star\star\)}{\(\blacksquare\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams/ex3-9.png}{Ex. 3-9}{\(\star\star\star\)}{\(\square\)}%
+\hfill
+\exblock{build/diagrams/ex3-12.png}{Ex. 3-12}{\(\star\star\star\)}{\(\square\)}%
+
+\vspace*{\fill}
+\clearpage
+
+% =========================================================================
+% Solutions Page 1: Exercises 3-1 to 3-6
+% =========================================================================
+\section*{Solutions}
+\addcontentsline{toc}{section}{Solutions}
+\addcontentsline{toc}{subsection}{Exercises 3-1 to 3-6}
+
+\vspace{0.05cm}
+\setlength{\multicolsep}{2pt}
+\begingroup
+\renewcommand{\solutioncard}[4]{%
+  \begin{minipage}{\linewidth}
+  \raggedright
+  \noindent{\large\bfseries #1}\quad\textbf{#2}\par
+  \vspace{1.2pt}
+  \noindent{\small\textit{#3}}\par
+  \vspace{1.8pt}
+  #4\par
+  \end{minipage}
+  \vspace{0.10cm}\par
+}
+\begin{multicols}{2}
+\raggedcolumns
+\raggedright
+
+\solutioncard{Ex. 3-1}{Sample game}{1.~f4 e5 2.~fxe5 d6 3.~exd6 Bxd6 4.~Nc3??}{\small
+  \textbf{4...Qh4+!} \ptbadge{1 point}
+  \sideline{White ignored king safety. \textbf{5.~g3 Qxg3+!} (or \textbf{5...Bxg3+! 6.~hxg3 Qxg3\#}) \textbf{6.~hxg3 Bxg3\#} \textbf{0--1}.}
+}
+
+\solutioncard{Ex. 3-2}{M.~Euwe -- Jutte}{Amsterdam 1927 \textbullet\ 1.~e4 e5 ... 6.~cxd4 Bb6?}{\small
+  \textbf{7.~d5!} \ptbadge{3 points}
+  \sideline{1 pt for \textbf{7.~Nc3}, \textbf{7.~O-O}, or \textbf{7.~Bg5}; 2 pts for \textbf{7.~e5!? d5!? 8.~exf6 dxc4 9.~d5 Nb4 10.~Qa4+ c6 11.~O-O\evalpm} (not \mbox{11.~Qxb4?} \mbox{Ba5!}).}
+  \textbf{7...Ne7 8.~e5! Ne4?! 9.~O-O! O-O 10.~Qe2 Nc5 11.~b4\evalww}
+  \sideline{a) \mbox{7...Nxe4?} \mbox{8.~dxc6} \mbox{Bxf2+} \mbox{9.~Kf1\evalww}; b) \mbox{7...Na5?} \mbox{8.~Bd3}; c) \mbox{7...Ba5+} \mbox{8.~Bd2\evalpm}. \textbf{11...Na6 12.~d6! cxd6 13.~exd6 Ng6 14.~Bg5 Qe8 15.~Be7 Kh8 16.~Nc3 Nxb4 17.~Rae1 Nc6 18.~Bxf8 Qxe2 19.~Rxe2 Nxf8 20.~Re8 Kg8 21.~Nd5 g6 22.~Ne7+} \textbf{1--0}.}
+}
+
+\solutioncard{Ex. 3-3}{P.~Morphy -- A.~Meek}{New York 1857 \textbullet\ ... 10.~Bg5\evalpm\ Be7?}{\small
+  \textbf{11.~d6!} \ptbadge{3 points}
+  \sideline{1 pt for \textbf{11.~O-O} or \textbf{11.~O-O-O}, allowing \mbox{11...a6}. White opens the d-file immediately.}
+  \textbf{11...Bxd6 12.~O-O-O\evalww} \textbf{1--0}
+  \sideline{a) \mbox{12...Be7} \mbox{13.~Bxf6} \mbox{Bxf6} \mbox{14.~Rxd7\evalww}; b) \mbox{12...Qe7} \mbox{13.~Bxf6} \mbox{gxf6} \mbox{14.~Nd5} \mbox{Qe6} \mbox{15.~Nxf6+\evalww}; c) \mbox{12...Ke7} \mbox{13.~Bxd7} \mbox{Kxd7} \mbox{14.~Nb5\evalww}; d) \mbox{12...a6} \mbox{13.~Bxd7+} \mbox{Qxd7} \mbox{14.~Bxf6} \mbox{gxf6} \mbox{15.~Qxf6\evalww}.}
+}
+
+\columnbreak
+
+\solutioncard{Ex. 3-4}{P.~Morphy -- A.~Morphy}{New Orleans match 1849}{\small
+  \textbf{1.~d5!} \ptbadge{3 points}
+  \sideline{\textbf{1.~Re1} (1 pt) allows \mbox{1...O-O-O}. \textbf{1.~Bb5!?} (2 pts) \mbox{1...c6} \mbox{2.~d5!} \mbox{cxb5} \mbox{3.~Ne5!} attacks.}
+  \textbf{1...Bxd5 2.~Nxd5 Qxd5 3.~Re1+\evalww} \textbf{1--0}
+  \sideline{\mbox{1...Bg4} \mbox{2.~Re1+} \mbox{Ne7} \mbox{3.~Ne5\evalww}; \mbox{1...O-O-O} \mbox{2.~Ne5} \mbox{Qe8} \mbox{3.~dxe6} \mbox{Qxe6} \mbox{4.~Re1\evalww}. Resigned after \mbox{3...Kd8} (or \mbox{3...Kd7} \mbox{4.~Bb5+\evalww}) \mbox{4.~Be4} \mbox{Qxd1} \mbox{5.~Raxd1+} \mbox{Kc8} \mbox{6.~Bf5+} \mbox{Kb8} \mbox{7.~Rd8\#}.}
+}
+
+\solutioncard{Ex. 3-5}{P.~Morphy -- G.~Lyttelton}{Birmingham simultaneous 1858}{\small
+  \textbf{13.~Bb5+!} \ptbadge{2 points}
+  \textbf{13...Kf8 14.~Bh6+ Kg8 15.~Rh5! Bf5 16.~Qd2! Bg6 17.~Re1!\evalww} \textbf{1--0}
+  \sideline{If \mbox{13...c6} \mbox{14.~Re1\evalww}, or \mbox{13...Kd8} \mbox{14.~Bg5+\evalww}.}
+}
+
+\solutioncard{Ex. 3-6}{Armando -- Black}{World Junior Ch, Innsbruck 1977}{\small
+  \textbf{1...Nd4!} \ptbadge{2+1 points}
+  \textbf{2.~Nc7+} (+1 pt if foreseen; \mbox{2.~Nf6+} \mbox{Ke7} \mbox{3.~Nd5+} \mbox{Ke6!\evalslb}) \textbf{2...Qxc7 3.~Qxa8+ Ke7 4.~Rd1?! Nxc2+! 5.~Nxc2 Bxc2 6.~Qd5 Bxd1 7.~Qxd1 Bh6 8.~Qb1 Rc8! 9.~Be2 Qa5+ 10.~b4 Rc1+ 11.~Bd1 Rxb1 12.~bxa5 Ra1\evalbb} \textbf{0--1}
+  \sideline{\mbox{4.~c3} \mbox{b4!} and \mbox{6.~Rd2} \mbox{Bh6!} \mbox{7.~Qxh8} \mbox{Qa5\evalbb} also favor Black.}
+}
+
+\end{multicols}
+\endgroup
+
+\clearpage
+
+% =========================================================================
+% Solutions Page 2: Exercises 3-7 to 3-12 & Scoring Rubric
+% =========================================================================
+\vspace*{-0.30cm}
+\section*{Solutions (continued)}
+\addcontentsline{toc}{subsection}{Exercises 3-7 to 3-12 \& Scoring Rubric}
+\vspace*{-0.15cm}
+
+\setlength{\multicolsep}{2pt}
+\begingroup
+\renewcommand{\solutioncard}[4]{%
+  \begin{minipage}{\linewidth}
+  \raggedright
+  \noindent{\large\bfseries #1}\quad\textbf{#2}\par
+  \vspace{1.2pt}
+  \noindent{\small\textit{#3}}\par
+  \vspace{1.8pt}
+  #4\par
+  \end{minipage}
+  \vspace{0.08cm}\par
+}
+\begin{multicols}{2}
+\raggedcolumns
+\raggedright
+
+\solutioncard{Ex. 3-7}{J.~Van der Wiel -- Black}{Telechess Olympiad 1978}{\small
+  \textbf{1...d5!\evalmp} \ptbadge{3 points}
+  \sideline{\textbf{1...Bxf3? 2.~gxf3 Qh4+} fails to \mbox{3.~Ke2} \mbox{e4} \mbox{4.~Bc6\evalww}. \textbf{1...e4} (1 pt) \mbox{2.~O-O} \mbox{exf3} \mbox{3.~Bc6}.}
+  \textbf{2.~Be2 Qc5 3.~Qd2 e4! 4.~fxe4 dxe4 5.~Bd1 e3 6.~Qd3 Qg5 7.~Nc2 Bxg2 8.~Rg1 Qh4+ 9.~Ke2 Qf2\#}
+  \sideline{\mbox{2.~Nxd5?} \mbox{Bxd5} \mbox{3.~Qxd5} drops control; \mbox{2.~O-O?} \mbox{Qc5+\evalbb}; \mbox{6.~Qe2} \mbox{Rd8} \mbox{7.~O-O} \mbox{Rd2\evalbb}.}
+}
+
+\solutioncard{Ex. 3-8}{M.~Botvinnik -- L.~Schmid}{Leipzig Olympiad 1960 (Variation)}{\small
+  \textbf{1.~Bh6!} \ptbadge{2 points}
+  \sideline{Prevents castling; the c4-pawn is unimportant. Only 1 pt for \textbf{1.~Bxc4 O-O\evalpm}.}
+}
+
+\solutioncard{Ex. 3-9}{P.~Morphy -- `Allies'}{Paris Opera 1858}{\small
+  \textbf{1.~Nxb5!} \ptbadge{3 points}
+  \sideline{\mbox{1.~Nd5?} \mbox{bxc4}. Only 1 pt for \textbf{1.~Be2} \mbox{Qb4\evaleq}.}
+  \textbf{1...cxb5 2.~Bxb5+ Nbd7 3.~O-O-O Rd8 4.~Rxd7! Rxd7 5.~Rd1\evalww\ Qe6 6.~Bxd7+ Nxd7 7.~Qb8+!! Nxb8 8.~Rd8\#}
+  \sideline{Or \mbox{2...Kd8} \mbox{3.~O-O-O+} \mbox{Kc8} \mbox{4.~Rd3} \mbox{Qb4} \mbox{5.~Rc3+} \mbox{Kb7} \mbox{6.~Qxf7+} \mbox{Qe7} \mbox{7.~Qc4\evalww}.}
+}
+
+\columnbreak
+
+\solutioncard{Ex. 3-10}{White -- Khatib}{Tunis (1) 1979 \textbullet\ ... 11.~Qc2 b6??}{\small
+  \textbf{12.~cxd5!} \ptbadge{3 points}
+  \sideline{Only 1 pt for \textbf{12.~Bf4}. Always check active captures first.}
+  \textbf{12...Bb7 13.~dxc6 Qc8 14.~Ng5 Re8 15.~Qa4\evalww\ Bxc6 16.~Bxc6 Rb8 17.~Bf4 Qc7 18.~Rac1 Bxf4 19.~Nxf4 Qd6 20.~Qb3} \textbf{1--0}
+  \sideline{After \mbox{12...cxd5} comes \mbox{13.~Qc6\evalww}.}
+}
+
+\solutioncard{Ex. 3-11}{Khatib -- Black}{Tunis (6) 1979 \textbullet\ ... 9.~Qc2 Qe7 10.~d5}{\small
+  \textbf{10...e4!} \ptbadge{2 points}
+  \sideline{\mbox{10...Na5?} \mbox{11.~Qa4+}; passive \mbox{10...Nb8} or \mbox{10...Nd8} \mbox{11.~Nd2\evalpm}.}
+  \textbf{11.~Bxe4?! Qxe4 12.~Qxe4+ Nxe4 13.~dxc6 bxc6\evalmp\ 14.~Ng1? Ba6 ... 34...Ra1+} \textbf{0--1}
+  \sideline{Necessary was \mbox{11.~dxc6} \mbox{exd3} \mbox{12.~cxb7!} \mbox{Bxb7} \mbox{13.~Qxd3}, yet Black stands well.}
+}
+
+\solutioncard{Ex. 3-12}{Bednarski -- Sydor}{Wroclaw 1972 \textbullet\ ... 10.~Qe2+ Kf8}{\small
+  \textbf{11.~Qc4!} \ptbadge{3 points}
+  \sideline{\textbf{11.~Be3} then \mbox{12.~O-O-O} scores 2 pts.}
+  \textbf{11...g5 12.~Qxc7 Na6 13.~Qd6+ Kg7 14.~Be3 Re8 15.~O-O-O\evalww} \textbf{1--0}
+  \sideline{Better was \mbox{11...Ng4} \mbox{12.~Bxg4} \mbox{Qxg4} \mbox{13.~Qxc7}. Resigned in view of \mbox{15...gxf4} \mbox{16.~Rhg1+} \mbox{Kh8} \mbox{17.~Bd4} \mbox{Re6} \mbox{18.~Qf8\#}.}
+}
+
+\end{multicols}
+\endgroup
+
+\vspace{0.12cm}
+\noindent{\Large\bfseries Scoring}\hfill{\normalsize\itshape (Maximum score: 31 points)}
+
+\vspace{0.08cm}
+{\centering
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{0.96\linewidth}{>{\raggedright\arraybackslash}m{4.2cm} >{\centering\arraybackslash}m{3.2cm} >{\raggedright\arraybackslash}X}
+\toprule
+\textbf{Score} & \textbf{Classification} & \textbf{Guidance} \\
+\midrule
+25 points and above & \textbf{Excellent} & Mastered all basic opening principles. \\
+\midrule[0.3pt]
+20 points and above & \textbf{Good} & Solid grasp of development and central play. \\
+\midrule[0.3pt]
+15 points & \textbf{Pass mark} & Meets standard requirements. \\
+\bottomrule
+\end{tabularx}\par
+}
+
+\vspace{0.10cm}
+{\centering
+\small\itshape If you scored less than 15 points, it is recommended to read the chapter again and repeat the exercises solved incorrectly.\par
+}
+
+\end{document}

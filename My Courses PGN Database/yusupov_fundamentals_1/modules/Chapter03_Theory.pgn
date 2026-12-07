@@ -1,0 +1,167 @@
+[Event "Basic Opening Principles - Meek vs Morphy"]
+[Site "Mobile"]
+[Date "1855.??.??"]
+[Round "3.01"]
+[White "A. Meek"]
+[Black "P. Morphy"]
+[Result "0-1"]
+[Section "Theory"]
+[Topic "Rapid development and struggle for the centre"]
+[Annotator "Chess Analysis"]
+
+{ Three fundamental opening principles guide every strong player: (1) rapid development of all pieces, (2) the struggle for central control, and (3) hindering the opponent's development and central plans. This classic game illustrates the dangers of moving an already developed piece twice and falling behind in development. [%csl Ge4,Gd4,Ge5,Gd5] }
+1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Bc4
+{ White plays a gambit line, sacrificing a pawn for rapid development rather than recapturing immediately on d4. [%csl Gd4,Gc4][%cal Gf1c4] }
+( 4. Nxd4 { Recapturing immediately leads into the standard Scotch Game. } ) (
+4. c3
+{ An alternative gambit in which White also strives to develop pieces rapidly. }
+) 4... Bc5 ( 4... Nf6
+{ Developing the king's knight immediately is also good. } 5. e5 d5 6. exf6
+dxc4 { Equal play after capturing the bishop on c4. [%csl Gc4] } ) 5. Ng5 $6
+{ Critical position: A mistake for two reasons (R. Reti). First, White moves an already developed piece a second time, losing tempo and conceding the development lead. Second, White surrenders central superiority. [%csl Rg5,Rf7][%cal Gg8h6] }
+( 5. c3 { A better continuation, transposing to the Giuoco Piano. } 5... Nf6 (
+5... dxc3
+{ Capturing on c3 is dangerous for Black because White strikes immediately on f7. }
+6. Bxf7+ Kxf7 7. Qd5+ Kf8 8. Qxc5+
+{ White wins the c5-bishop with a clear advantage. } ) ) 5... Nh6 $1
+{ Black defends f7 with a developing move rather than moving the c6-knight twice, which would repeat White's error. [%csl Gh6,Gf7] }
+( 5... Ne5 $2
+{ Moving the already developed knight allows an immediate tactical refutation. }
+6. Nxf7 $1 Nxf7 7. Bxf7+ Kxf7 8. Qh5+ g6 9. Qxc5
+{ Analysis position: White regains the piece with an extra pawn and a safer position than in the game, as Black's remaining knight still stands passively on g8. }
+) 6. Nxf7 $2
+{ White carries out the sacrifice anyway, opening lines to Black's pieces. } (
+6. Qh5
+{ A better alternative, putting unpleasant pressure on the sensitive f7-square while preparing to bring Black's queen out. }
+6... Ne5 $2
+{ Trying to defend with the knight runs into a strong tactical strike. } ( 6...
+O-O { Castling leads to sharp, unclear complications. } 7. Bxf7+ Rxf7 8. Nxf7
+Bb4+ 9. c3 ) ( 6... Qf6
+{ Bringing the queen into play is much better, securing a slight edge. } 7.
+Nxf7 Bb4+
+{ Black answers with an intermediate check before recapturing on f7. } ) ( 6...
+Qe7 { Also strong, meeting the capture on f7 with an intermediate check. } 7.
+Nxf7 ( 7. O-O d6 { Black stands better after fortifying the position. } ) 7...
+Bb4+ ) 7. Ne6 $3 { Striking at both c5 and g7. } ( 7. Bb3 d6
+{ Black already threatens an unpleasant pin along the g4-d1 diagonal. } ) 7...
+dxe6 8. Qxe5 Bf8 9. Bxh6 { White achieves a clearly winning position. } ) 6...
+Nxf7 7. Bxf7+ Kxf7 8. Qh5+ g6 9. Qxc5
+{ Critical position: Compared with the analysis after an earlier move by the b8-knight, Black's knight is already actively posted on c6, allowing Black to seize the initiative. [%csl Gc6,Rf7][%cal Gd7d6] }
+9... d6
+{ With tempo-gaining attacks against White's queen, Black rapidly develops the remaining pieces. }
+( 9... d5
+{ An energetic thrust to open lines immediately, showing the danger of falling behind in development. }
+10. exd5 $2 { Accepting the pawn opens the e-file fatally. } ( 10. e5
+{ Declining the pawn still leaves White's king trapped in the center. } 10...
+Re8 11. f4 ( 11. O-O { Castling was clearly better than pushing the f-pawn. } )
+11... Nxe5 12. fxe5 Qh4+ 13. Kf1 Rxe5 14. Qxc7+ Ke6 15. Bd2 Bd7 16. Qc5 Bb5+
+{ Black launches a crushing attack against the exposed kingside. } ) ( 10.
+Qxd5+
+{ Trading queens offers White the best survival chances, leaving only a slight edge for Black. }
+10... Qxd5 11. exd5 Nb4 12. Na3 Nxd5 ( 12... Re8+ 13. Kd1 Bd7
+{ Black retains a slight endgame advantage. } ) ) 10... Re8+ 11. Kf1 b6
+{ Taking the knight on c6 runs into a deadly bishop check. } 12. Qxc6 $2 Ba6+
+13. c4 dxc3+ 14. Kg1 Re1# { Checkmate on the back rank. } ) 10. Qb5 ( 10. Qd5+
+{ An even worse continuation, driving Black's pieces into active squares. }
+10... Be6 11. Qb5 Ne5 12. f4 Bc4 { Seizing the a6-f1 diagonal. } 13. Qb4 ( 13.
+Qxb7 Qh4+ { Grabbing the b7-pawn only accelerates Black's kingside attack. } )
+13... Qh4+ 14. g3 Qg4 15. Qd2 ( 15. Kf2 Qe2+ 16. Kg1 Qf1# { Checkmate on f1. }
+) 15... Nf3+ { Winning decisively (as in Greville vs. Harrwitz, Paris 1845). }
+) 10... Re8 $1 { Black develops rapidly and exerts pressure on the center. }
+11. Qb3+ $6
+{ Critical position: Moving the queen again wastes more time; White should certainly have castled (R. Reti). [%csl Rb3,Ge8][%cal Gd6d5] }
+11... d5 { Black fights directly for the center. } ( 11... Be6
+{ Another good alternative, gaining a powerful initiative. } 12. Qxb7 Qd7 ) 12.
+f3 ( 12. O-O
+{ Getting the king to safety would be much better, even after conceding a pawn. }
+12... Rxe4 ) 12... Na5 13. Qd3 $2
+{ Critical position: Retreating the queen to the third-rank flank was the only chance to resist. Black now has an open path to keep White's king stranded in the center. [%csl Re1,Gd4][%cal Gd5e4] }
+( 13. Qa3 { The only practical chance for resistance, preparing to castle. }
+13... dxe4 ( 13... Nc4 { Less clear than opening the center immediately. } 14.
+Qd3 Qh4+ 15. g3 ) ( 13... Qh4+
+{ Keeping the white king in the center immediately yields a decisive attack. }
+14. g3 Qh3 15. Qxa5 dxe4 16. Qxc7+ ( 16. fxe4 Rxe4+ 17. Kf2 Bf5 18. Nd2 ( 18.
+Qxc7+ Kg8 19. Bf4 Rae8 20. Qc4+ Be6 21. Qd3 Bd5
+{ White has no defense against the twin threats along the e-file and the long diagonal. }
+) 18... Re2+ 19. Kxe2 Qg2+ 20. Ke1 Re8+ { Black delivers a rapid checkmate. } )
+16... Kg8 17. Qc4+ Be6 18. Qf1 exf3 19. Kd1 ( 19. Qxh3 Bxh3+ 20. Kf2 Bg2 21.
+Rd1 Re2+ 22. Kg1 Bh3 23. Nd2 f2+ 24. Kh1 Re1+
+{ Forced mate follows immediately. } ) 19... f2 20. Qxf2 Bg4+ 21. Kd2 Re2+
+{ Black wins the queen and the game. } ) 14. O-O ( 14. Qxa5
+{ Accepting the knight sacrifice leads to a crushing mating attack. } 14...
+exf3+ 15. Kf2 Qh4+ 16. g3 Re2+ 17. Kg1 f2+ 18. Kf1 Bh3+ 19. Kxe2 Qe4+ 20. Kxf2
+Qg2+ 21. Ke1 Re8+ ) 14... Nc6 15. fxe4+ Kg7 { Sharp play with equal chances. }
+) 13... dxe4 14. fxe4 Qh4+
+{ Black prevents White from castling and disrupts development. } 15. g3 Qxe4+
+{ Winning the endgame cleanly, though Black prefers to maintain the direct attack. }
+( 15... Rxe4+ 16. Kf2 ( 16. Be3 $3
+{ Sacrificing a piece to castle was White's only chance. } 16... Qg4 ( 16...
+Rxe3+ 17. Qxe3 dxe3 18. gxh4 { White eliminates the queen and stays afloat. } )
+17. O-O+ Bf5 18. Bd2 Nc6 19. Qb3+ Re6 20. Qxb7 Rae8
+{ Black retains strong attacking prospects. } ) 16... Qe7 17. Nd2 $6 ( 17. Bd2
+{ Slightly better than moving the knight, yet still losing. } 17... Bf5 18.
+Bxa5 Rf4+ 19. gxf4 Bxd3 20. cxd3 Qe3+ 21. Kg2 Qe2+ ) 17... Re3 $1
+{ The white queen must guard the critical e2-square. } 18. Qb5 ( 18. Qxd4 Re2+
+19. Kg1 Bh3 { Decisive attack for Black. } ) 18... c6 $1 19. Qf1
+{ Critical position: Black finishes the game with a tactical combination while almost all of White's pieces remain on their starting squares. [%csl Rf2,Ge3][%cal Gc8h3] }
+( 19. Qxa5 { Captures the knight into a forced mate. } 19... Re2+ 20. Kf3 ( 20.
+Kg1 Qe3+ 21. Kf1 Qf2# { Checkmate on f2. } ) ( 20. Kf1 Re1+ 21. Kg2 Qe2#
+{ Checkmate. } ) 20... Qe3# { Immediate checkmate. } ) 19... Bh3 $1
+{ Sealing in the white king and preparing the final reserve rook. } 20. Qd1 (
+20. Qxh3 Re2+ 21. Kf1 ( 21. Kg1 Qe3+ { Black wins immediately. } ) ( 21. Kf3
+Qe3+ 22. Kg4 h5+ 23. Kh4 Qe7# ) 21... Re1+ 22. Kg2 Qe2# ) 20... Rf8
+{ R. Reti noted that beginners often forget to bring their reserves into the decisive phase of an attack. }
+21. Nf3 Ke8
+{ White resigned, unable to parry the rook capture on f3 on the next move. } (
+21... Kg8 { King moves to g8 lead to the exact same winning result. } ) ) 0-1
+
+
+
+[Event "Basic Opening Principles - Buecker vs Black"]
+[Site "Bundesliga"]
+[Date "1993.??.??"]
+[Round "3.02"]
+[White "S. Buecker"]
+[Black "Black"]
+[Result "0-1"]
+[Section "Theory"]
+[Topic "Development lead and central control"]
+[Annotator "Chess Analysis"]
+
+{ This model game illustrates how neglecting piece development and weakening the kingside pawns allows the opponent to seize the center and launch an irresistible attack against an uncastled king. [%csl Ge4,Gd5] }
+1. f4 d5 2. b3 $6
+{ Preparing a fianchetto, though moving a knight is sounder. } ( 2. Nf3
+{ Developing the knight is clearly better. } ) 2... Bg4
+{ Black hinders White's natural knight development and prepares to double White's f-pawns if allowed. }
+3. h3 $6 { Creating serious weaknesses on the kingside. } ( 3. g3
+{ Better than weakening the kingside with the h-pawn. } ) ( 3. Bb2
+{ Developing the bishop immediately is preferable. } ) 3... Bh5 4. g4
+{ Critical position: Black seizes the opportunity to strike directly in the center. [%csl Rg4,Re1][%cal Ge7e5] }
+4... e5 $1 { Black grabs space and seizes the center immediately. } ( 4... e6
+5. Nf3 Qf6 6. d4 { White equalizes in this less energetic setup. } ) 5. Nf3 (
+5. gxh5 { Accepting the bishop walks into immediate checkmate. } 5... Qh4# )
+5... e4 $1 { White loses further time because the knight must move again. } 6.
+e3 Bg6 ( 6... exf3 { Recapturing on f3 immediately is less clear. } 7. Qxf3 Bg6
+8. f5 Qf6 9. Nc3 ) 7. Ne5 Bd6 ( 7... Qh4+ 8. Ke2 Bd6 9. Qe1
+{ White manages to survive without clear disadvantage. } ) 8. Nxg6 hxg6 9. Qe2
+g5 $1 { Black attacks the weakened kingside dark squares. } 10. Qb5+ $6
+{ Critical position: Already poorly placed, White goes pawn-hunting and hands Black a decisive lead in development. [%csl Rb5,Gd6][%cal Gb8c6] }
+10... Nc6 $1 { Sacrificing a pawn to complete development rapidly. } 11. Qxd5 (
+11. Qxb7 Nge7 12. Bb5 O-O 13. Bxc6 Rb8 14. Qa6 Rb6
+{ Black achieves an overwhelming lead in development. } ) 11... gxf4 12. Bb2
+fxe3 13. Qxe4+ Kf8 { Black's king is completely safe on f8. } 14. Bd3 Qh4+ $1
+{ Black brings pieces into play with tempo. } 15. Kd1 Re8 16. Qg2 ( 16. Bxg7+
+Kxg7 17. Qxe8 Nge7 18. Qd7 Rd8 { White loses the queen. } ) 16... Ne5 17. Be2
+Nf6
+{ Critical position: Black has mobilized every piece while White's rooks and queenside knight sit undeveloped and the king remains stuck in the center. [%csl Rg4,Rd1][%cal Ge5g4] }
+18. Nc3 Nexg4 19. Rg1 Nf2+ 20. Kc1 exd2+ 21. Kb1 ( 21. Kxd2 Bf4+ 22. Ke1 N2g4+
+23. Kd1 Ne3+ { Forking king and queen. } ) 21... Rh7 $1
+{ Repulsing White's premature counter-play while intensifying the attack. } 22.
+Nd5 { White resigned in view of Black's decisive tactical capture on d5. }
+22... Nxd5 $1
+{ Removing the active white queen and clearing the board for the final discovered attack. }
+23. Bxg7+ Rxg7 24. Qxg7+ Ke7 25. Rf1 Kd8 26. Qxf7 Nc3+ 27. Kb2 Qd4
+{ Followed by an unstoppable discovered check and checkmate. } 0-1
+
+
+
