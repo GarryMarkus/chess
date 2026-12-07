@@ -19,7 +19,14 @@ from render_all_diagrams import render_chapter_diagrams
 from builders import get_builder
 
 
-def process_chapter(course_id: str, chapter_spec, config: dict, grayscale: bool = False) -> Dict[str, Any]:
+def process_chapter(
+    course_id: str,
+    chapter_spec,
+    config: dict,
+    grayscale: bool = False,
+    commit: bool = True,
+    dry_run: bool = False,
+) -> Dict[str, Any]:
     t0 = time.time()
     mode_str = "Grayscale" if grayscale else "Standard"
     label = f"Chapter {chapter_spec:02d}" if isinstance(chapter_spec, int) else str(chapter_spec)
@@ -29,6 +36,18 @@ def process_chapter(course_id: str, chapter_spec, config: dict, grayscale: bool 
 
     builder = get_builder(course_id, chapter_spec, grayscale=grayscale)
     ch_dir = builder.chapter_dir
+
+    if dry_run:
+        print(f"[DRY RUN] Would render diagrams and build TeX in {ch_dir} (commit={commit}).")
+        return {
+            "course": course_id,
+            "chapter": label,
+            "chapter_dir": os.path.basename(ch_dir),
+            "diagrams": 0,
+            "layout_ok": True,
+            "committed": False,
+            "elapsed": time.time() - t0,
+        }
 
     # 1. Re-render diagrams
     print(f"--- Rendering {'grayscale ' if grayscale else ''}Diagrams for {os.path.basename(ch_dir)} ---")
@@ -40,27 +59,28 @@ def process_chapter(course_id: str, chapter_spec, config: dict, grayscale: bool 
     if not tex_ok:
         raise RuntimeError(f"Layout or compilation check failed for {course_id} {label}!")
 
-    # 3. Git commit
-    rel_ch_dir = os.path.relpath(ch_dir, REPO_ROOT)
-    subprocess.run(["git", "add", rel_ch_dir], cwd=REPO_ROOT, check=True)
-
-    status_res = subprocess.run(
-        ["git", "status", "--porcelain", rel_ch_dir],
-        cwd=REPO_ROOT,
-        capture_output=True,
-        text=True,
-        check=True
-    )
-
+    # 3. Git commit (optional)
     committed = False
-    action_word = "generate grayscale diagrams and pdf" if grayscale else "update diagrams and recompile pdf"
-    commit_msg = f"{action_word} for {course_id} {os.path.basename(ch_dir)}"
-    if status_res.stdout.strip():
-        subprocess.run(["git", "commit", "-m", commit_msg], cwd=REPO_ROOT, check=True)
-        committed = True
-        print(f"[GIT COMMIT] {commit_msg}")
-    else:
-        print("[GIT] No changes to commit (already up to date).")
+    if commit:
+        rel_ch_dir = os.path.relpath(ch_dir, REPO_ROOT)
+        subprocess.run(["git", "add", rel_ch_dir], cwd=REPO_ROOT, check=True)
+
+        status_res = subprocess.run(
+            ["git", "status", "--porcelain", rel_ch_dir],
+            cwd=REPO_ROOT,
+            capture_output=True,
+            text=True,
+            check=True
+        )
+
+        action_word = "generate grayscale diagrams and pdf" if grayscale else "update diagrams and recompile pdf"
+        commit_msg = f"{action_word} for {course_id} {os.path.basename(ch_dir)}"
+        if status_res.stdout.strip():
+            subprocess.run(["git", "commit", "-m", commit_msg], cwd=REPO_ROOT, check=True)
+            committed = True
+            print(f"[GIT COMMIT] {commit_msg}")
+        else:
+            print("[GIT] No changes to commit (already up to date).")
 
     elapsed = time.time() - t0
     return {
@@ -77,8 +97,10 @@ def process_chapter(course_id: str, chapter_spec, config: dict, grayscale: bool 
 def main():
     parser = argparse.ArgumentParser(description="Batch propagate bordered board assets to course chapters.")
     parser.add_argument("--course", required=True, help="Course ID")
-    parser.add_argument("--chapters", nargs="+", type=int, default=None, help="Specific chapter numbers (e.g. 0 1 2 3)")
+    parser.add_argument("--chapters", nargs="+", default=None, help="Specific chapter numbers or module prefixes (e.g. 1 2 or Part01_Game01)")
     parser.add_argument("--grayscale", action="store_true", help="Generate high-contrast grayscale diagrams and booklets")
+    parser.add_argument("--no-commit", action="store_true", help="Skip git add/commit after rebuilding")
+    parser.add_argument("--dry-run", action="store_true", help="Print planned targets without modifying files or committing")
     args = parser.parse_args()
 
     config_path = os.path.join(REPO_ROOT, "templates", "config.json")
@@ -94,7 +116,10 @@ def main():
         sys.exit(1)
 
     completed = catalog[args.course].get("completed_modules") or catalog[args.course].get("completed_chapters", [])
-    chapters = args.chapters if args.chapters is not None else completed
+    if args.chapters is not None:
+        chapters = [int(c) if str(c).isdigit() else c for c in args.chapters]
+    else:
+        chapters = completed
 
     print("=" * 70)
     print(f"BATCH ROLLOUT: Course '{args.course}' (Grayscale: {args.grayscale})")
@@ -104,8 +129,15 @@ def main():
     results = []
     t_start = time.time()
 
-    for ch_num in chapters:
-        res = process_chapter(args.course, ch_num, config, grayscale=args.grayscale)
+    for ch_spec in chapters:
+        res = process_chapter(
+            args.course,
+            ch_spec,
+            config,
+            grayscale=args.grayscale,
+            commit=not args.no_commit,
+            dry_run=args.dry_run,
+        )
         results.append(res)
 
     total_time = time.time() - t_start
