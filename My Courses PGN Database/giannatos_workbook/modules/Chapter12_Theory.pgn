@@ -1,0 +1,57 @@
+[Event "Decoy - Deflection Concept"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "12.01"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[FEN "3R4/6k1/6q1/8/6Q1/6K1/8/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Deflection Fundamentals"]
+
+{ Position given as a starting diagram.
+
+A decoy tactic involves distracting or luring an enemy defender away from its defensive duty. There are two forms of decoy tactics: deflection and attraction. A deflection is a sacrifice designed to lure a piece away from the defense of another piece or against a threat.
+
+Here White attacks the black queen on g6, which is guarded solely by the king on g7. Guided Practice: White to move. Find the rook sacrifice that skewers the king and queen and deflects the defender. [%csl Rg7,Yq6][%cal Gd8g8,Gg4g6] }
+1. Rg8+
+{ White sacrifices the rook on g8, skewering the black king and queen and forcing the king away from g7. [%csl Rg8,Rg7][%cal Rd8g8,Gg8g6] }
+1... Kxg8
+{ Black's king is deflected to the eighth rank, leaving the queen on g6 undefended. }
+2. Qxg6+
+{ White captures the queen with check, winning a full queen for a rook. [%csl Gg6][%cal Gg4g6] }
+1-0
+
+
+
+[Event "Decoy - Attraction Concept"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "12.02"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[FEN "1k6/pp6/6q1/5N2/8/8/P5PK/2R5 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Attraction Fundamentals"]
+
+{ Position given as a starting diagram.
+
+In an attraction tactic, the attacker lures an enemy piece onto a specific square where it becomes vulnerable to a subsequent tactical motif such as a fork or checkmate.
+
+Here White recognizes that if Black's king stood on c8 instead of b8, the knight on f5 could leap to e7 to fork the king and the queen on g6. White to move and execute the attraction sacrifice. [%csl Rc8,Yg6][%cal Gc1c8,Gf5e7] }
+1. Rc8+
+{ An alarming sacrifice! White attracts Black's king onto the vulnerable c8-square. [%csl Gc8][%cal Rc1c8] }
+1... Kxc8 { Black must capture the rook, stepping onto the target square. } 2.
+Ne7+
+{ Royal fork! The knight checks the king on c8 and simultaneously attacks the queen on g6. [%csl Gc8,Rg6][%cal Gf5e7,Ge7c8,Ge7g6] }
+2... Kd7 { Black's king steps out of check. } 3. Nxg6
+{ White captures the queen, emerging a knight ahead after the attraction sequence. [%csl Gg6][%cal Ge7g6] }
+1-0
+
+
+

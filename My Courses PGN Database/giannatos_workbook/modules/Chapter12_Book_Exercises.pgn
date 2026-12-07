@@ -1,0 +1,470 @@
+[Event "Decoy - Exercise 01"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "12.21"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[FEN "3R4/5r1k/4p1pq/8/1P2P2Q/6K1/5P2/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Decoy"]
+
+{ Exercise 304. White to move.
+Black's king on h7 is the sole defender of the queen on h6. Distract the king away from the queen. [%csl Rh7,Yq6][%cal Gd8h8,Gh4h6] }
+1. Rh8+
+{ White sacrifices the rook on h8, forcing the king off the seventh rank and away from the queen. [%csl Rh8,Rh7][%cal Gd8h8] }
+1... Kxh8 { The king captures the rook and abandons the defense of h6. } 2.
+Qxh6+
+{ White captures the queen with check, gaining a queen for a rook with a winning position. Award 1 point. [%csl Gh6][%cal Gh4h6] }
+1-0
+
+
+
+[Event "Decoy - Exercise 02"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "12.22"]
+[White "White"]
+[Black "Black"]
+[Result "0-1"]
+[FEN "7k/6p1/7p/8/5PKP/5QP1/6q1/8 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Decoy"]
+
+{ Exercise 305. Black to move.
+Only White's king on g4 defends the queen on f3. Find a way to distract the king away from f3. [%csl Rg4,Yf3][%cal Gh6h5,Gg2f3] }
+1... h5+
+{ Black thrusts the pawn forward with check, forcing White's king out of range of the queen. [%csl Gh5,Rg4][%cal Gh6h5] }
+2. Kxh5 { White's king must capture the pawn. } 2... Qxf3+
+{ Black captures the undefended queen with check, emerging a full queen ahead. Award 1 point. [%csl Gf3][%cal Gg2f3] }
+0-1
+
+
+
+[Event "Decoy - Exercise 03"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "12.23"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[FEN "rnQqkbnr/pp2p1pp/2p5/4p3/2BpP3/8/PPPP1PPP/R1B1K2R w KQkq - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Decoy"]
+
+{ Exercise 306. White to move.
+Black's king on e8 guards the queen on d8. Deflect the king away from the queen. [%csl Re8,Yd8][%cal Gc4f7,Gc8d8] }
+1. Bf7+
+{ White sacrifices the bishop on f7, forcing Black's king away from the defense of d8. [%csl Gf7,Re8][%cal Gc4f7] }
+1... Kxf7 { The black king captures on f7 and loses contact with the queen. }
+2. Qxd8
+{ White captures Black's queen, winning a queen for a bishop. Award 1 point. [%csl Gd8][%cal Gc8d8] }
+1-0
+
+
+
+[Event "Decoy - Exercise 04"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "12.24"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[FEN "4r3/1pqn1kp1/2p2p2/p2b4/3P3p/BP1BQP2/P5PP/5RK1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Decoy"]
+
+{ Exercise 307. White to move.
+The king on f7 guards the rook on e8. Use a bishop sacrifice to deflect the king and win the rook. [%csl Rf7,Ye8][%cal Gd3g6,Ge3e8] }
+1. Bg6+
+{ A skewer-distraction tactic! Black must capture the bishop to avoid losing the rook for nothing. [%csl Gg6,Rf7,Ye8][%cal Gd3g6,Gg6e8] }
+1... Kxg6 { Black's king captures on g6, leaving e8 unguarded. } 2. Qxe8+
+{ White captures the rook with check, winning the exchange with a decisive advantage. Award 1 point. [%csl Ge8][%cal Ge3e8] }
+1-0
+
+
+
+[Event "Decoy - Exercise 05"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "12.25"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[FEN "r1r3k1/4pp1p/6p1/p1q5/P2R3P/2Q5/5PP1/4R1K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Decoy"]
+
+{ Exercise 308. White to move.
+The black rook on c8 guards the queen on c5. Distract the rook away from the c-file. [%csl Rc8,Yc5][%cal Gd4d8,Gc3c5] }
+1. Rd8+
+{ White sacrifices the rook on the eighth rank with check, forcing Black's defending rook to abandon c5. [%csl Gd8,Rc8][%cal Gd4d8] }
+1... Rxd8 { Black's rook captures on d8, dropping protection of the queen. } 2.
+Qxc5
+{ White captures the queen on c5, winning a queen for a rook. Award 1 point. [%csl Gc5][%cal Gc3c5] }
+1-0
+
+
+
+[Event "Decoy - Exercise 06"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "12.26"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[FEN "5rk1/1pp1n1p1/p2q3p/3p4/8/3B1Q1P/PP3PP1/4R1K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Decoy"]
+
+{ Exercise 309. White to move.
+Black's king on g8 guards the rook on f8. Distract the king away from f8. [%csl Rg8,Yf8][%cal Gd3h7,Gf3f8] }
+1. Bh7+
+{ White checks on h7, forcing the black king to capture and abandon the f8-rook. [%csl Gh7,Rg8][%cal Gd3h7] }
+1... Kxh7 { Black's king captures the bishop. } 2. Qxf8
+{ White captures the undefended rook on f8, winning the exchange. Award 1 point. [%csl Gf8][%cal Gf3f8] }
+1-0
+
+
+
+[Event "Decoy - Exercise 07"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "12.27"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[FEN "1r1qnrk1/1pbb1ppp/p7/3pP3/1Q1P4/P1NB4/1P1N1PPP/R4RK1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Decoy"]
+
+{ Exercise 310. White to move.
+White's queen eyes f8 along the open diagonal, but Black's king defends the rook. Deflect the king first. [%csl Rg8,Yf8][%cal Gd3h7,Gb4f8] }
+1. Bxh7+
+{ The classic Greek Gift-style deflection! Black's king is forced off g8. [%csl Gh7,Rg8][%cal Gd3h7] }
+1... Kxh7 { Black captures the bishop, leaving the f8-rook unprotected. } 2.
+Qxf8
+{ White captures the rook on f8, winning the exchange and a pawn. Award 1 point. [%csl Gf8][%cal Gb4f8] }
+1-0
+
+
+
+[Event "Decoy - Exercise 08"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "12.28"]
+[White "White"]
+[Black "Black"]
+[Result "0-1"]
+[FEN "r4k2/7p/5p1p/1B6/4b3/1PP3P1/1Q3q1P/2KR4 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Decoy"]
+
+{ Exercise 311. Black to move.
+White's queen on b2 guards the mating square c2. Deflect the queen away from its defensive post to force checkmate. [%csl Rb2,Yc2][%cal Ga8a1,Gf2c2] }
+1... Ra1+
+{ Black sacrifices the rook on a1, forcing White's queen away from the defense of c2. [%csl Ga1,Rb2][%cal Ga8a1] }
+2. Qxa1 { White's queen is deflected to the corner. } 2... Qc2#
+{ Checkmate! With the queen lured away, Black delivers mate on c2, supported by the e4-bishop. Award 1 point. [%csl Gc2,Rc1][%cal Gf2c2,Ye4c2] }
+0-1
+
+
+
+[Event "Decoy - Exercise 09"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "12.29"]
+[White "White"]
+[Black "Black"]
+[Result "0-1"]
+[FEN "6k1/5p1p/2q5/7p/p1P5/5QP1/P1R2PK1/3r4 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Decoy"]
+
+{ Exercise 312. Black to move.
+White's king on g2 defends the queen on f3. Distract the king away from the queen. [%csl Rg2,Yf3][%cal Gd1g1,Gc6f3] }
+1... Rg1+
+{ Black checks on g1 with the rook, compelling the king to leave the protection of f3. [%csl Gg1,Rg2][%cal Gd1g1] }
+2. Kxg1 { White's king captures the rook. } 2... Qxf3
+{ Black captures the undefended queen, winning a queen for a rook. Award 1 point. [%csl Gf3][%cal Gc6f3] }
+0-1
+
+
+
+[Event "Decoy - Exercise 10"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "12.30"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[FEN "6k1/1pn2qpp/p1b5/3p4/1B3Q2/1P1B1P1P/P5P1/6K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Decoy"]
+
+{ Exercise 313. White to move.
+Black's king on g8 is the only defender of the queen on f7. Deflect the king away from f7. [%csl Rg8,Yf7][%cal Gd3h7,Gf4f7] }
+1. Bxh7+
+{ White sacrifices the bishop on h7 with check, distracting the king from the queen. [%csl Gh7,Rg8][%cal Gd3h7] }
+1... Kxh7 { Black's king takes the bishop. } 2. Qxf7
+{ White captures the queen on f7, securing a decisive material advantage. Award 1 point. [%csl Gf7][%cal Gf4f7] }
+1-0
+
+
+
+[Event "Decoy - Exercise 11"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "12.31"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[FEN "3Qqk2/ppp5/5r2/8/8/1P2Pr2/P1PP4/2K3R1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Decoy"]
+
+{ Exercise 314. White to move.
+White's queen attacks Black's queen on e8, guarded by the king on f8. Find the skewer-distraction sacrifice. [%csl Rf8,Ye8][%cal Gg1g8,Gd8e8] }
+1. Rg8+
+{ A skewer-distraction tactic! Black must capture the rook or lose the queen immediately. [%csl Gg8,Rf8,Ye8][%cal Gg1g8,Gg8e8] }
+1... Kxg8 { Black's king captures on g8, leaving the e8-queen unprotected. } 2.
+Qxe8+
+{ White captures the queen with check, emerging with a queen and two pawns against two rooks. Award 1 point. [%csl Ge8][%cal Gd8e8] }
+1-0
+
+
+
+[Event "Decoy - Exercise 12"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "12.32"]
+[White "White"]
+[Black "Black"]
+[Result "0-1"]
+[FEN "2b3k1/1pp5/7p/3Rp3/2PpP3/1PbPqQP1/6K1/1R6 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Decoy"]
+
+{ Exercise 315. Black to move.
+White's king on g2 protects the queen on f3. Use the dark-squared bishop to distract the king. [%csl Rg2,Yf3][%cal Gc8h3,Ge3f3] }
+1... Bh3+
+{ Black checks on h3, forcing White's king away from the f3-square. [%csl Gh3,Rg2][%cal Gc8h3] }
+2. Kxh3 { White's king must take the bishop. } 2... Qxf3
+{ Black captures the queen on f3, gaining a queen and bishop for two rooks. Award 1 point. [%csl Gf3][%cal Ge3f3] }
+0-1
+
+
+
+[Event "Decoy - Exercise 13"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "12.33"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[FEN "1k3r1r/pp3q2/2p1NpQ1/4p1Pp/1P5P/1PP5/5n2/2KR3R w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Decoy"]
+
+{ Exercise 316. White to move.
+Black's rook on f8 guards the queen on f7. Force the rook off the f-file to leave the queen undefended. [%csl Rf8,Yf7][%cal Gd1d8,Gg6f7] }
+1. Rd8+
+{ White checks on d8, forcing the f8-rook to capture and abandon the defense of f7. [%csl Gd8,Rf8][%cal Gd1d8] }
+1... Rxd8 { Black's rook takes on d8. } 2. Qxf7
+{ White captures the queen on f7, winning a queen for a rook. Award 1 point. [%csl Gf7][%cal Gg6f7] }
+1-0
+
+
+
+[Event "Decoy - Exercise 14"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "12.34"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[FEN "4r1k1/1p3p2/p2p1Bp1/3P1bP1/8/6KP/1P6/4R3 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Decoy"]
+
+{ Exercise 317. White to move.
+Black's king on g8 guards the rook on e8. Distract the king away from e8. [%csl Rg8,Ye8][%cal Gf6g7,Ge1e8] }
+1. Bg7
+{ White checks on g7 with the bishop, luring the king away from the protection of the e8-rook. [%csl Gg7,Rg8][%cal Gf6g7] }
+1... Kxg7 { Black's king captures the bishop. } 2. Rxe8
+{ White captures the undefended rook on e8, winning the exchange. Award 1 point. [%csl Ge8][%cal Ge1e8] }
+1-0
+
+
+
+[Event "Decoy - Exercise 15"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "12.35"]
+[White "White"]
+[Black "Black"]
+[Result "0-1"]
+[FEN "8/5k2/p7/r7/2R2K2/8/2p5/8 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Decoy"]
+
+{ Exercise 318. Black to move.
+White's rook on c4 controls the c-file and blocks promotion. Offer the rook along the fourth rank to decoy White's rook away from c4. [%csl Rc4,Gc2][%cal Ga5a4,Gc2c1] }
+1... Ra4
+{ Black offers the rook on a4, pinning White's rook against the king on f4 while vacating the c-file blockade. [%csl Ga4,Rc4,Yf4][%cal Ga5a4,Ga4f4] }
+2. Rxa4 { White's rook captures on a4, abandoning the c-file. } 2... c1=Q+
+{ Black promotes the pawn to a queen with check, emerging with a winning endgame. Award 1 point. [%csl Gc1][%cal Gc2c1] }
+0-1
+
+
+
+[Event "Decoy - Exercise 16"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "12.36"]
+[White "White"]
+[Black "Black"]
+[Result "0-1"]
+[FEN "6k1/5pp1/7p/3b4/1p1P4/pP4PP/P4P2/2NqQK2 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Decoy"]
+
+{ Exercise 319. Black to move.
+White's king on f1 guards the queen on e1. Distract the king away from the first rank. [%csl Rf1,Ye1][%cal Gd5g2,Gd1e1] }
+1... Bg2+
+{ Black checks on g2 with the bishop, forcing the white king to leave the queen undefended. [%csl Gg2,Rf1][%cal Gd5g2] }
+2. Kxg2 { White's king captures on g2. } 2... Qxe1
+{ Black captures the queen on e1, winning a queen for a minor piece. Award 1 point. [%csl Ge1][%cal Gd1e1] }
+0-1
+
+
+
+[Event "Decoy - Exercise 17"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "12.37"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[FEN "4r1k1/6pp/p1pQ2b1/3pq3/7P/6N1/PP4P1/5R1K w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Decoy"]
+
+{ Exercise 320. White to move.
+Black's rook on e8 defends the queen on e5. Deflect the rook away from the e-file. [%csl Re8,Ye5][%cal Gf1f8,Gd6e5] }
+1. Rf8+
+{ White checks on f8, compelling Black's rook to capture and drop the defense of e5. [%csl Gf8,Re8][%cal Gf1f8] }
+1... Rxf8 { Black's rook captures on f8. } 2. Qxe5
+{ White captures the queen on e5, winning a queen for a rook. Award 1 point. [%csl Ge5][%cal Gd6e5] }
+1-0
+
+
+
+[Event "Decoy - Exercise 18"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "12.38"]
+[White "White"]
+[Black "Black"]
+[Result "0-1"]
+[FEN "5rk1/7p/1p1N1p2/2p1p2P/2P1P1b1/P2P1P2/4K3/R1BQ2q1 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Decoy"]
+
+{ Exercise 321. Black to move.
+White's king on e2 protects the queen on d1. Use a skewer-distraction check to win the queen. [%csl Re2,Yd1][%cal Gg4f3,Gg1d1] }
+1... Bxf3+
+{ A skewer-distraction tactic! White must capture on f3 or lose the queen for nothing. [%csl Gf3,Re2,Yd1][%cal Gg4f3,Gf3d1] }
+2. Kxf3 { White's king captures the bishop, abandoning the d1-queen. } 2...
+Qxd1+
+{ Black captures the queen with check and secures a decisive material advantage. Award 1 point. [%csl Gd1][%cal Gg1d1] }
+0-1
+
+
+
+[Event "Decoy - Exercise 19"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "12.39"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[FEN "r1bqkb1r/ppp1nppp/8/3B4/4n3/2p2N2/PPP2PPP/R1BQR1K1 w kq - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Decoy"]
+
+{ Exercise 322. White to move.
+Black's king on e8 guards the queen on d8. Deflect the king away from the queen. [%csl Re8,Yd8][%cal Gd5f7,Gd1d8] }
+1. Bxf7+
+{ White sacrifices the bishop on f7 with check, deflecting Black's king away from d8. [%csl Gf7,Re8][%cal Gd5f7] }
+1... Kxf7 { Black's king is forced to capture on f7. } 2. Qxd8
+{ White captures the undefended queen on d8 with a huge material advantage. Award 1 point. [%csl Gd8][%cal Gd1d8] }
+1-0
+
+
+
+[Event "Decoy - Exercise 20"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "12.40"]
+[White "White"]
+[Black "Black"]
+[Result "0-1"]
+[FEN "7k/1p4p1/1P5p/8/pBPR2b1/P2P2Pn/3N1r1P/7K b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Decoy"]
+
+{ Exercise 323. Black to move.
+White's knight on d2 guards the critical f3-square. Distract the knight from its defensive post to deliver checkmate. [%csl Rd2,Yf3][%cal Gf2f1,Gg4f3] }
+1... Rf1+
+{ Black sacrifices the rook on f1, distracting the knight from guarding f3. [%csl Gf1,Rd2][%cal Gf2f1] }
+2. Nxf1 { White's knight captures the rook, abandoning f3. } ( 2. Kg2
+{ Stepping out of check with the king does not prevent checkmate either. } 2...
+Rg1#
+{ Checkmate! The rook swings to g1, sealed in by the knight on h3. [%csl Gg1,Rh1][%cal Gf2g1] }
+) 2... Bf3#
+{ Checkmate! With the knight deflected, the light-squared bishop delivers mate on f3. Award 1 point. [%csl Gf3,Rh1][%cal Gg4f3] }
+0-1
+
+
+

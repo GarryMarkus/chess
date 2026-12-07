@@ -1,0 +1,391 @@
+\documentclass[12pt,twoside]{article}
+\usepackage[a4paper, margin=2.0cm]{geometry}
+\usepackage{fontspec}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+\usepackage{tocloft}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{tcolorbox}
+\usepackage{chess_macros}
+
+\raggedright
+\pagestyle{plain}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\renewcommand{\diagramscale}{0.82\linewidth}
+\setlength{\columnsep}{1.2cm}
+
+% Keep point badge right-aligned on the move line with guaranteed separation
+\renewcommand{\ptbadge}[1]{\unskip\nobreak\hspace*{0.6em}\hspace*{\fill}\mbox{\textbf{(#1)}}\par\vspace{1.5pt}}
+
+% Compact solutioncard spacing for balanced solutions layout
+\renewcommand{\solutioncard}[4]{%
+  \begin{minipage}{\linewidth}
+  \raggedright
+  \noindent{\large\bfseries #1}\quad\textbf{#2}\par
+  \vspace{2pt}
+  \noindent{\small\textit{#3}}\par
+  \vspace{2.5pt}
+  #4\par
+  \end{minipage}
+  \vspace{0.05cm}\par
+}
+
+% Dotted leaders and depth for Table of Contents
+\setcounter{tocdepth}{2}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftsubsecleader}{\cftdotfill{\cftdotsep}}
+\setlength{\cftbeforesecskip}{8pt plus 2pt minus 1pt}
+\setlength{\cftbeforesubsecskip}{4pt plus 1pt minus 1pt}
+
+\begin{document}
+
+\begin{titlepage}
+    \centering
+    \vspace*{8.0cm}
+    {\Huge \textbf{Decoy}\par}
+    \vspace{1.5cm}
+    {\Large Garry Markus\par}
+    \vfill
+\end{titlepage}
+
+\clearpage
+\pagenumbering{roman}
+\tableofcontents
+\clearpage
+
+\pagenumbering{arabic}
+\setcounter{page}{1}
+% =========================================================================
+% Theory Page 1: The Decoy Mechanism & Deflection
+% =========================================================================
+\section*{Chapter 12: Decoy}
+\addcontentsline{toc}{section}{Decoy}
+
+A decoy tactic involves distracting or luring a defending piece away from its post, or enticing an enemy piece onto an unfavorable square. Decoy tactics fall into two closely related categories: \textit{deflection} and \textit{attraction}. Both rely on forcing moves---most often sacrifices---to disrupt the opponent's coordination.
+
+\begin{itemize}[leftmargin=1.4em, noitemsep, topsep=3pt, parsep=0pt]
+  \item \textbf{Deflection:} A sacrifice designed to lure a defender \textit{away} from protecting another piece, pawn, or critical square.
+  \item \textbf{Attraction:} A sacrifice designed to lure an enemy piece \textit{onto} a specific square where it walks into a fork, pin, skewer, or checkmate.
+\end{itemize}
+
+\vspace{0.25cm}
+\subsection*{1. Deflection}
+\addcontentsline{toc}{subsection}{1. Deflection}
+
+In Diagram 12-1, White attacks Black's queen on g6, which is protected solely by the black king on g7. White distracts the king away from the queen by sacrificing the rook with \textbf{1.Rg8+} (Diagram 12-2), skewering the king and queen along the eighth rank.
+
+\vspace{0.25cm}
+\noindent
+\begin{minipage}[t]{0.48\textwidth}
+  \centering
+  \begin{minipage}{\diagramscale}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{2pt}
+    \includegraphics[width=\linewidth]{build/diagrams_grayscale/12-1.png}
+  \end{minipage}\\
+  \vspace{1.5mm}
+  \textbf{Diagram 12-1: Initial Position}
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.48\textwidth}
+  \centering
+  \begin{minipage}{\diagramscale}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{2pt}
+    \includegraphics[width=\linewidth]{build/diagrams_grayscale/12-2.png}
+  \end{minipage}\\
+  \vspace{1.5mm}
+  \textbf{Diagram 12-2: After 1.Rg8+}
+\end{minipage}
+
+\vspace{0.35cm}
+After \textbf{1...Kxg8 2.Qxg6+}, the king is forced off the seventh rank and White wins a queen for a rook with a decisive advantage. Even when a tactical skewer is not immediately obvious, checking whether the sole defender can be dragged away reveals the winning blow.
+
+\vspace*{\fill}
+\clearpage
+
+% =========================================================================
+% Theory Page 2: Attraction & Decoy Comparison
+% =========================================================================
+\subsection*{2. Attraction}
+\addcontentsline{toc}{subsection}{2. Attraction}
+
+Attraction differs slightly in purpose: instead of pulling a defender away from a target, the attacker lures a key piece---usually the enemy king or queen---onto a vulnerable square. In Diagram 12-3, White observes that if Black's king stood on c8, the white knight could fork the king and queen from e7. White therefore plays \textbf{1.Rc8+} (Diagram 12-4). After \textbf{1...Kxc8 2.Ne7+} (Diagram 12-5) \textbf{2...Kd7 3.Nxg6}, White wins Black's queen for a single rook.
+
+\vspace{0.25cm}
+\noindent
+\begin{minipage}[t]{0.315\textwidth}
+  \centering
+  \makebox[\linewidth][r]{\(\square\)}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/12-3.png}\\
+  \vspace{1.5mm}
+  \textbf{\small Diagram 12-3: Initial}
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.315\textwidth}
+  \centering
+  \makebox[\linewidth][r]{\(\blacksquare\)}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/12-4.png}\\
+  \vspace{1.5mm}
+  \textbf{\small Diagram 12-4: 1.Rc8+}
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.315\textwidth}
+  \centering
+  \makebox[\linewidth][r]{\(\blacksquare\)}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams_grayscale/12-5.png}\\
+  \vspace{1.5mm}
+  \textbf{\small Diagram 12-5: 2.Ne7+}
+\end{minipage}
+
+\vspace{0.35cm}
+{\centering
+\renewcommand{\arraystretch}{1.28}
+\small
+\begin{tabularx}{0.96\linewidth}{>{\bfseries\raggedright\arraybackslash}m{3.2cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X}
+\toprule
+\textbf{Decoy Aspect} & \textbf{Deflection} & \textbf{Attraction} \\
+\midrule
+Primary Objective & Pull a defender \textit{away} from a protected target & Lure a target piece \textit{onto} a fatal square \\
+\midrule[0.3pt]
+Follow-Up Motif & Captures the now-unguarded piece or enters a mating square & Executes a royal fork, pin, skewer, or discovered attack \\
+\midrule[0.3pt]
+Calculation Depth & Often resolved in two forcing moves & Frequently requires setting up a two-to-three-move trap \\
+\bottomrule
+\end{tabularx}\par
+}
+
+\vspace{0.35cm}
+\noindent\textbf{Solving Decoy Exercises:}
+\begin{itemize}[leftmargin=1.4em, itemsep=3pt, topsep=3pt, parsep=0pt]
+  \item \textbf{Identify the Sole Defender:} Look for an enemy piece (often the king or a rook) that is the only guard of a queen, rook, or mating square.
+  \item \textbf{Test Forcing Sacrifices:} Ask whether a check or capture forces the defender to step away from its post.
+  \item \textbf{Spot Skewer-Distractions:} Whenever a piece can be placed behind or adjacent to a defender with check, the opponent cannot both save the king and maintain the guard.
+\end{itemize}
+
+\vspace*{\fill}
+\clearpage
+
+% =========================================================================
+% Exercises Page 1 (Exercises 12-1 to 12-6 - 3x2 Grid)
+% =========================================================================
+\section*{Exercises}
+\addcontentsline{toc}{section}{Exercises}
+\addcontentsline{toc}{subsection}{Exercises 12-1 to 12-6 (Decoy --- Guided Practice \& Test)}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams_grayscale/ex12-1.png}{Ex. 12-1}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex12-2.png}{Ex. 12-2}{1 pt}{\(\blacksquare\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams_grayscale/ex12-3.png}{Ex. 12-3}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex12-4.png}{Ex. 12-4}{1 pt}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams_grayscale/ex12-5.png}{Ex. 12-5}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex12-6.png}{Ex. 12-6}{1 pt}{\(\square\)}%
+
+\vspace*{\fill}
+
+\clearpage
+
+% =========================================================================
+% Exercises Page 2 (Exercises 12-7 to 12-12 - 3x2 Grid)
+% =========================================================================
+\addcontentsline{toc}{subsection}{Exercises 12-7 to 12-12 (Decoy --- Test)}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams_grayscale/ex12-7.png}{Ex. 12-7}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex12-8.png}{Ex. 12-8}{1 pt}{\(\blacksquare\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams_grayscale/ex12-9.png}{Ex. 12-9}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex12-10.png}{Ex. 12-10}{1 pt}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams_grayscale/ex12-11.png}{Ex. 12-11}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex12-12.png}{Ex. 12-12}{1 pt}{\(\blacksquare\)}%
+
+\vspace*{\fill}
+
+\clearpage
+
+% =========================================================================
+% Exercises Page 3 (Exercises 12-13 to 12-18 - 3x2 Grid)
+% =========================================================================
+\addcontentsline{toc}{subsection}{Exercises 12-13 to 12-18 (Decoy --- Test)}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams_grayscale/ex12-13.png}{Ex. 12-13}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex12-14.png}{Ex. 12-14}{1 pt}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams_grayscale/ex12-15.png}{Ex. 12-15}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex12-16.png}{Ex. 12-16}{1 pt}{\(\blacksquare\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams_grayscale/ex12-17.png}{Ex. 12-17}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex12-18.png}{Ex. 12-18}{1 pt}{\(\blacksquare\)}%
+
+\vspace*{\fill}
+
+\clearpage
+
+% =========================================================================
+% Exercises Page 4 (Exercises 12-19 to 12-20 & Quick Reference Box)
+% =========================================================================
+\addcontentsline{toc}{subsection}{Exercises 12-19 to 12-20 (Decoy --- Test \& Summary)}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams_grayscale/ex12-19.png}{Ex. 12-19}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex12-20.png}{Ex. 12-20}{1 pt}{\(\blacksquare\)}%
+
+\vspace{0.8cm}
+\begin{tcolorbox}[colback=gray!6!white,colframe=black!60!white,title={\bfseries Decoy Tactical Quick Reference},fonttitle=\bfseries]
+\small
+\begin{description}[leftmargin=1.8em,style=nextline]
+  \item[Spot the Guarded Piece:] Identify high-value targets (queens, rooks, or promotion squares) protected by just one defender.
+  \item[Distract with Check:] Checks compel the enemy king to move or the defender to interpose, instantly severing defensive links.
+  \item[Exploit Forced Recaptures:] Sacrifice onto a square where the defender must capture, leaving its former post or key square undefended.
+  \item[Combine with Pins \& Skewers:] A decoy move along a rank, file, or diagonal frequently turns a guard into a liability.
+\end{description}
+\vspace{2pt}
+\textit{Solving Rule:} Whenever a critical target has only one defender, ask: ``Can a forcing sacrifice drag that defender away from its duty?''
+\end{tcolorbox}
+
+\vspace*{\fill}
+
+\clearpage
+
+% =========================================================================
+% Solutions Page 1 (Exercises 12-1 to 12-12)
+% =========================================================================
+\section*{Solutions}
+\addcontentsline{toc}{section}{Solutions}
+\addcontentsline{toc}{subsection}{Exercises 12-1 to 12-12}
+
+\vspace{0.08cm}
+\begin{multicols}{2}
+\raggedcolumns
+\raggedright
+\solutioncard{Ex. 12-1}{Book Ex. 304}{Decoy \textbullet\ Guided Practice}{%
+\textbf{1.Rh8+ Kxh8 2.Qxh6+} \ptbadge{1 point} White sacrifices the rook to distract the king away from the queen on h6, winning a queen for a rook.
+}
+\solutioncard{Ex. 12-2}{Book Ex. 305}{Decoy \textbullet\ Guided Practice}{%
+\textbf{1...h5+ 2.Kxh5 Qxf3+} \ptbadge{1 point} Pushing the h-pawn with check forces White's king away from the f3-queen, leaving it undefended.
+}
+\solutioncard{Ex. 12-3}{Book Ex. 306}{Decoy \textbullet\ Guided Practice}{%
+\textbf{1.Bf7+ Kxf7 2.Qxd8} \ptbadge{1 point} White deflects the black king from e8 so the queen on d8 falls for free.
+}
+\solutioncard{Ex. 12-4}{Book Ex. 307}{Decoy \textbullet\ Guided Practice}{%
+\textbf{1.Bg6+ Kxg6 2.Qxe8+} \ptbadge{1 point} A skewer-distraction sacrifice: Black must take the bishop to avoid losing the rook immediately, dropping the rook anyway.
+}
+\solutioncard{Ex. 12-5}{Book Ex. 308}{Decoy \textbullet\ Guided Practice}{%
+\textbf{1.Rd8+ Rxd8 2.Qxc5} \ptbadge{1 point} Forcing the c8-rook to capture on d8 leaves Black's queen on c5 unprotected.
+}
+\solutioncard{Ex. 12-6}{Book Ex. 309}{Decoy \textbullet\ Test}{%
+\textbf{1.Bh7+ Kxh7 2.Qxf8} \ptbadge{1 point} The bishop check lures the king away from g8, winning the f8-rook for a bishop.
+}
+\columnbreak
+\solutioncard{Ex. 12-7}{Book Ex. 310}{Decoy \textbullet\ Test}{%
+\textbf{1.Bxh7+ Kxh7 2.Qxf8} \ptbadge{1 point} Distracting the king away from the f8-rook wins the exchange and a pawn.
+}
+\solutioncard{Ex. 12-8}{Book Ex. 311}{Decoy \textbullet\ Test}{%
+\textbf{1...Ra1+ 2.Qxa1 Qc2\#} \ptbadge{1 point} White's queen is forced to capture the rook, abandoning the c2-square and allowing immediate checkmate.
+}
+\solutioncard{Ex. 12-9}{Book Ex. 312}{Decoy \textbullet\ Test}{%
+\textbf{1...Rg1+ 2.Kxg1 Qxf3} \ptbadge{1 point} Black deflects White's king away from the defense of f3, winning a queen for a rook.
+}
+\solutioncard{Ex. 12-10}{Book Ex. 313}{Decoy \textbullet\ Test}{%
+\textbf{1.Bxh7+ Kxh7 2.Qxf7} \ptbadge{1 point} Capturing on h7 with check distracts Black's king away from the queen on f7.
+}
+\solutioncard{Ex. 12-11}{Book Ex. 314}{Decoy \textbullet\ Test}{%
+\textbf{1.Rg8+ Kxg8 2.Qxe8+} \ptbadge{1 point} Another skewer-distraction tactic: Black must capture the rook and leave the e8-queen undefended.
+}
+\solutioncard{Ex. 12-12}{Book Ex. 315}{Decoy \textbullet\ Test}{%
+\textbf{1...Bh3+ 2.Kxh3 Qxf3} \ptbadge{1 point} Checking on h3 pulls the king away from f3, leaving Black with a queen and bishop against two rooks.
+}
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Solutions Page 2 (Exercises 12-13 to 12-20 \& Scoring Rubric)
+% =========================================================================
+\section*{Solutions (continued)}
+\addcontentsline{toc}{subsection}{Exercises 12-13 to 12-20 \& Scoring Rubric}
+
+\vspace{0.08cm}
+\begin{multicols}{2}
+\raggedcolumns
+\raggedright
+\solutioncard{Ex. 12-13}{Book Ex. 316}{Decoy \textbullet\ Test}{%
+\textbf{1.Rd8+ Rxd8 2.Qxf7} \ptbadge{1 point} Checking on d8 compels Black's rook to capture, leaving the f7-queen unguarded.
+}
+\solutioncard{Ex. 12-14}{Book Ex. 317}{Decoy \textbullet\ Test}{%
+\textbf{1.Bg7+ Kxg7 2.Rxe8} \ptbadge{1 point} The bishop check deflects Black's king away from the rook on e8, winning the exchange.
+}
+\solutioncard{Ex. 12-15}{Book Ex. 318}{Decoy \textbullet\ Test}{%
+\textbf{1...Ra4 2.Rxa4 c1=Q+} \ptbadge{1 point} Offering the rook while pinning White's rook forces the defender off the c-file so the pawn promotes.
+}
+\solutioncard{Ex. 12-16}{Book Ex. 319}{Decoy \textbullet\ Test}{%
+\textbf{1...Bg2+ 2.Kxg2 Qxe1} \ptbadge{1 point} The bishop check drags the king away from f1, winning White's queen for a minor piece.
+}
+\columnbreak
+\solutioncard{Ex. 12-17}{Book Ex. 320}{Decoy \textbullet\ Test}{%
+\textbf{1.Rf8+ Rxf8 2.Qxe5} \ptbadge{1 point} Forcing the e8-rook to capture removes the sole guard of Black's queen on e5.
+}
+\solutioncard{Ex. 12-18}{Book Ex. 321}{Decoy \textbullet\ Test}{%
+\textbf{1...Bxf3+ 2.Kxf3 Qxd1+} \ptbadge{1 point} A skewer-distraction capture forces White's king away from d1, winning the queen.
+}
+\solutioncard{Ex. 12-19}{Book Ex. 322}{Decoy \textbullet\ Test}{%
+\textbf{1.Bxf7+ Kxf7 2.Qxd8} \ptbadge{1 point} Deflecting the black king away from d8 wins the queen for a decisive material advantage.
+}
+\solutioncard{Ex. 12-20}{Book Ex. 323}{Decoy \textbullet\ Test}{%
+\textbf{1...Rf1+ 2.Nxf1 Bf3\#} \ptbadge{1 point} Distracting the knight from f3 allows immediate checkmate with the bishop.
+\sideline{If \textbf{2.Kg2}, Black still forces checkmate with \textbf{2...Rg1\#}.}
+}
+\end{multicols}
+
+\vspace{0.25cm}
+\noindent{\Large\bfseries Scoring}\hfill{\normalsize\itshape (Maximum score: 20 points)}
+
+\vspace{0.15cm}
+{\centering
+\renewcommand{\arraystretch}{1.30}
+\begin{tabularx}{0.96\linewidth}{>{\raggedright\arraybackslash}m{4.2cm} >{\centering\arraybackslash}m{3.2cm} >{\raggedright\arraybackslash}X}
+\toprule
+\textbf{Score} & \textbf{Classification} & \textbf{Guidance} \\
+\midrule
+18 points and above & \textbf{Excellent} & Outstanding decoy calculation; deflections, attractions, and skewer-distractions spotted accurately. \\
+\midrule[0.3pt]
+15 points and above & \textbf{Good} & Solid tactical vision; continue checking whether sole defenders can be lured away. \\
+\midrule[0.3pt]
+12 points & \textbf{Pass mark} & Standard curriculum requirements achieved. \\
+\bottomrule
+\end{tabularx}\par
+}
+
+\vspace{0.22cm}
+{\centering
+\small\itshape If you scored less than 12 points, it is recommended to review the chapter theory and repeat the exercises solved incorrectly.\par
+}
+
+\vspace*{\fill}
+
+\end{document}
