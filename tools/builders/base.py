@@ -84,6 +84,8 @@ class BaseBuilder:
                     hier_pat = re.compile(rf"^Part(\d+)_(?:Game{self.chapter_num:02d}|Chapter{self.chapter_num:02d})_")
                 matches = [d for d in all_dirs if hier_pat.match(d)]
 
+        if not matches and len(all_dirs) == 1 and self.chapter_num == 1 and self.course_config.get("total_chapters") == 1:
+            matches = [all_dirs[0]]
         if len(matches) > 1 and self.part_num is None:
             raise ValueError(
                 f"Ambiguous module {self.chapter_num:02d} in {chapters_base}: matched {matches}. Specify --part <N>."
@@ -322,10 +324,10 @@ class BaseBuilder:
 
     def ensure_diagrams(self) -> None:
         """
-        Ensure diagrams are rendered in self.diagrams_dir.
-        Renders automatically if diagrams are missing or if grayscale mode is requested.
+        Ensure diagrams are rendered and up-to-date in self.diagrams_dir.
+        Renders automatically if any diagram PNG is missing or older than diagrams.json / lichess_exercises.json.
         """
-        from render_all_diagrams import render_chapter_diagrams
+        from render_all_diagrams import render_chapter_diagrams, resolve_chapter_fens
         config_path = os.path.join(self.repo_root, "templates", "config.json")
         with open(config_path, "r", encoding="utf-8") as f:
             config = json.load(f)
@@ -333,8 +335,19 @@ class BaseBuilder:
         needs_render = False
         if not os.path.exists(self.diagrams_dir) or not os.listdir(self.diagrams_dir):
             needs_render = True
-        elif self.grayscale:
-            needs_render = True
+        else:
+            src_mtimes = [
+                os.path.getmtime(p)
+                for p in (self.diagrams_json, self.lichess_json)
+                if os.path.exists(p)
+            ]
+            latest_src = max(src_mtimes, default=0.0)
+            expected_ids = list(resolve_chapter_fens(self.chapter_dir).keys())
+            for diag_id in expected_ids:
+                png_path = os.path.join(self.diagrams_dir, f"{diag_id}.png")
+                if not os.path.exists(png_path) or (latest_src > 0 and os.path.getmtime(png_path) < latest_src):
+                    needs_render = True
+                    break
 
         if needs_render:
             mode_str = "grayscale" if self.grayscale else "color"
