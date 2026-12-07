@@ -21,21 +21,15 @@ import re
 import argparse
 import chess.pgn
 
-# Words/names strictly forbidden anywhere in comments or headers
-FORBIDDEN_GLOBAL_PATTERNS = [
-    (r'\bYusupov\b', "Author name 'Yusupov'"),
-    (r'\bLakdawala\b', "Author name 'Lakdawala'"),
-    (r'\bGiannatos\b', "Author name 'Giannatos'"),
-    (r'\bChernev\b', "Author name 'Chernev'"),
-    (r'\bIrving\b', "Author name 'Irving'"),
-    (r'\bBuild up your Chess\b', "Book title reference"),
-    (r'\bBoost your Chess\b', "Book title reference"),
-    (r'\bPlay the London System\b', "Book title reference"),
-    (r'\b1\s*d6\s*[-–—]\s*Move by Move\b', "Book title reference"),
-    (r'\bEveryone[\'\u2019]s First Chess Workbook\b', "Book title reference"),
-    (r'\bLogical\s+Chess\b', "Book title reference"),
-    (r'\bGarryMarkus\b', "Non-standard 'GarryMarkus' token in PGN"),
-]
+TOOLS_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "tools"))
+if TOOLS_DIR not in sys.path:
+    sys.path.insert(0, TOOLS_DIR)
+
+from standards import (
+    ANNOTATOR_TAG,
+    FORBIDDEN_GLOBAL_PATTERNS,
+    RE_FORBIDDEN_HEADER_AUTHORS,
+)
 
 # Forbidden prose in comments (author voice & book references)
 FORBIDDEN_COMMENT_PATTERNS = [
@@ -116,11 +110,11 @@ def validate_single_pgn(file_path: str) -> list[str]:
                 issues.append(f"Game {game_idx} Header Error: Event tag contains 'Chapter XX:': '{event}'")
             if "Chapter" in headers:
                 issues.append(f"Game {game_idx} Header Error: Forbidden [Chapter] header tag present.")
-            if "Annotator" in headers and headers["Annotator"] != "Chess Analysis":
-                issues.append(f"Game {game_idx} Header Error: [Annotator] must be 'Chess Analysis', got '{headers['Annotator']}'")
-            if re.search(r'\b(Yusupov|Lakdawala|Giannatos|Chernev|Irving)\b', white, re.IGNORECASE):
+            if "Annotator" in headers and headers["Annotator"] != ANNOTATOR_TAG:
+                issues.append(f"Game {game_idx} Header Error: [Annotator] must be '{ANNOTATOR_TAG}', got '{headers['Annotator']}'")
+            if RE_FORBIDDEN_HEADER_AUTHORS.search(white):
                 issues.append(f"Game {game_idx} Header Error: White player contains author name: '{white}'")
-            if re.search(r'\b(Yusupov|Lakdawala|Giannatos|Chernev|Irving)\b', black, re.IGNORECASE):
+            if RE_FORBIDDEN_HEADER_AUTHORS.search(black):
                 issues.append(f"Game {game_idx} Header Error: Black player contains author name: '{black}'")
 
             # Check game-start root comment
