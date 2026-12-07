@@ -10,6 +10,8 @@ from builders.base import BaseBuilder
 from builders.workbook import WorkbookBuilder
 from builders.repertoire import RepertoireBuilder
 from builders.game_collection import GameCollectionBuilder
+from builders.calculation import CalculationBuilder
+from builders.endgame import EndgameBuilder
 from builders.schema import DiagramEntry, load_and_standardize_diagrams
 
 __all__ = [
@@ -17,10 +19,20 @@ __all__ = [
     "WorkbookBuilder",
     "RepertoireBuilder",
     "GameCollectionBuilder",
+    "CalculationBuilder",
+    "EndgameBuilder",
     "DiagramEntry",
     "load_and_standardize_diagrams",
     "get_builder",
 ]
+
+BUILDER_REGISTRY = {
+    "fundamentals": WorkbookBuilder,
+    "opening_repertoire": RepertoireBuilder,
+    "game_collection": GameCollectionBuilder,
+    "calculation": CalculationBuilder,
+    "endgames": EndgameBuilder,
+}
 
 
 def get_builder(
@@ -42,14 +54,18 @@ def get_builder(
     if course_id not in catalog:
         raise KeyError(f"Course '{course_id}' not found in courses.json. Available: {list(catalog.keys())}")
 
-    course_type = catalog[course_id].get("type", "fundamentals")
+    course_type = catalog[course_id].get("type")
+    builder_cls = BUILDER_REGISTRY.get(course_type)
+    if builder_cls is None:
+        raise ValueError(
+            f"Unsupported course type '{course_type}' for course '{course_id}'. "
+            f"Supported types: {sorted(BUILDER_REGISTRY.keys())}"
+        )
 
-    if course_type == "fundamentals":
-        return WorkbookBuilder(course_id=course_id, chapter_num=chapter_num, repo_root=root, grayscale=grayscale, part_num=part_num)
-    elif course_type == "opening_repertoire":
-        return RepertoireBuilder(course_id=course_id, chapter_num=chapter_num, repo_root=root, grayscale=grayscale, part_num=part_num)
-    elif course_type == "game_collection":
-        return GameCollectionBuilder(course_id=course_id, chapter_num=chapter_num, repo_root=root, grayscale=grayscale, part_num=part_num)
-    else:
-        # Default fallback
-        return WorkbookBuilder(course_id=course_id, chapter_num=chapter_num, repo_root=root, grayscale=grayscale, part_num=part_num)
+    return builder_cls(
+        course_id=course_id,
+        chapter_num=chapter_num,
+        repo_root=root,
+        grayscale=grayscale,
+        part_num=part_num,
+    )
