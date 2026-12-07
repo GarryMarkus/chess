@@ -34,8 +34,10 @@ class DiagramEntry:
         if self.to_move not in ("White", "Black"):
             raise ValueError(f"Invalid to_move '{self.to_move}' in diagram '{self.id}'")
         if self.to_move != expected_to_move:
-            # Note: in some puzzle sets to_move might indicate player side, but let's warn or align
-            pass
+            raise ValueError(
+                f"Side-to-move mismatch in diagram '{self.id}': "
+                f"to_move='{self.to_move}' but FEN indicates '{expected_to_move}'."
+            )
 
         # Zero-hallucination invariant: every diagram must cite its source
         if not self.source or not str(self.source).strip():
