@@ -2,7 +2,7 @@
 """
 tools/audit_curriculum.py - Repository-Wide Quality and Regression Auditor.
 
-Audits all 34 chapters across all 4 courses for:
+Audits all populated chapters/modules across all courses in courses.json for:
 1. AST Integrity: python-chess legality, SetUp/FEN validity.
 2. Comment Purity (Standard A): No naked moves, move numbers, or unbranched lines.
 3. Anonymization (Standard E): Author names, publisher names, first-person voice.
@@ -21,17 +21,24 @@ import chess
 import chess.pgn
 
 REPO_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+TOOLS_DIR = os.path.join(REPO_ROOT, "tools")
 sys.path.insert(0, REPO_ROOT)
+if TOOLS_DIR not in sys.path:
+    sys.path.insert(0, TOOLS_DIR)
+
+from standards import (
+    AUTHOR_CREDIT,
+    RE_FORBIDDEN_AUTHORS as FORBIDDEN_AUTHORS,
+    RE_FORBIDDEN_PUBLISHERS as FORBIDDEN_PUBLISHERS,
+    RE_FORBIDDEN_BOOK_TITLES as FORBIDDEN_BOOK_TITLES,
+)
 
 RE_PGN_DIRECTIVE = re.compile(r'\[%(?:cal|csl)\s+[^\]]+\]')
 RE_FEN = re.compile(r'[rnbqkpRNBQKP1-8/]{15,}')
 
 # Forbidden Patterns
-FORBIDDEN_AUTHORS = re.compile(r'\b(Yusupov|Artur|Lakdawala|Cyrus|Chernev|Irving)\b', re.IGNORECASE)
-FORBIDDEN_PUBLISHERS = re.compile(r'\b(Quality Chess|Everyman Chess|Batsford Chess)\b', re.IGNORECASE)
 FORBIDDEN_PRONOUNS_STRICT = re.compile(r'\b(I|my|mine|myself)\b')
 FORBIDDEN_PRONOUNS_PLURAL = re.compile(r'\b(we|our|ours)\b', re.IGNORECASE)
-FORBIDDEN_BOOK_TITLES = re.compile(r'\b(Build up your Chess|Boost your Chess|Play the London System|1\s*d6\s*[-–—]\s*Move by Move|Logical\s+Chess)\b', re.IGNORECASE)
 FORBIDDEN_BOOK_REFS = re.compile(r'\b(see diagram|in diagram|diagram \d+|on page \d+|page \d+|in chapter \d+|see exercise \d+)\b', re.IGNORECASE)
 
 # Real chess move patterns (excluding English words like 'Neglecting', 'Black')
@@ -189,9 +196,9 @@ def audit_tex_file(tex_path: str, chapter_dir: str) -> List[Dict[str, Any]]:
     titlepage_match = re.search(r'\\begin\{titlepage\}(.*?)\\end\{titlepage\}', content, re.DOTALL)
     if titlepage_match:
         tp_text = titlepage_match.group(1)
-        if "Garry Markus" not in tp_text:
-            issues.append({"type": "TEX_TITLEPAGE_AUTHOR_MISSING", "snippet": "Missing 'Garry Markus' on titlepage", "severity": "HIGH"})
-        for forbidden_tp in ("Yusupov", "Lakdawala", "Chernev", "Irving", "Giannatos", "Logical Chess"):
+        if AUTHOR_CREDIT not in tp_text:
+            issues.append({"type": "TEX_TITLEPAGE_AUTHOR_MISSING", "snippet": f"Missing '{AUTHOR_CREDIT}' on titlepage", "severity": "HIGH"})
+        for forbidden_tp in ("Yusupov", "Lakdawala", "Chernev", "Irving", "Giannatos", "Ramesh", "Logical Chess", "GarryMarkus"):
             if forbidden_tp.lower() in tp_text.lower():
                 issues.append({"type": "TEX_TITLEPAGE_FORBIDDEN_AUTHOR", "snippet": f"{forbidden_tp} on titlepage", "severity": "HIGH"})
     else:
@@ -273,36 +280,42 @@ def run_full_curriculum_audit() -> Dict[str, Any]:
 
         for ch_dir_name in chapter_dirs:
             ch_dir = os.path.join(chapters_base, ch_dir_name)
-            pgn_file = os.path.join(pgn_base, f"{ch_dir_name}.pgn")
+            direct_pgn = os.path.join(pgn_base, f"{ch_dir_name}.pgn")
+            module_pgn = os.path.join(pgn_base, "modules", f"{ch_dir_name}.pgn")
+            pgn_file = direct_pgn if os.path.exists(direct_pgn) else module_pgn
             tex_file = os.path.join(ch_dir, f"{ch_dir_name}.tex")
 
             ch_violations = []
             # Check architectural boundary: chapters/ must not contain PGN files
             improper_pgn = os.path.join(ch_dir, f"{ch_dir_name}.pgn")
             if os.path.exists(improper_pgn):
-                ch_violations.append({
+                v = {
+                    "course": course_id,
+                    "chapter": ch_dir_name,
                     "game_idx": 0,
                     "event": "Architectural Boundary Violation",
                     "round": "0.00",
                     "type": "IMPROPER_PGN_LOCATION",
-                    "message": f"PGN file found in chapters directory ({improper_pgn}). PGNs must reside strictly in My Courses PGN Database.",
-                    "severity": "CRITICAL"
-                })
+                    "snippet": f"PGN file found in chapters directory ({os.path.relpath(improper_pgn, REPO_ROOT)}). PGNs must reside strictly in My Courses PGN Database.",
+                    "severity": "CRITICAL",
+                }
+                ch_violations.append(v)
+                results["all_violations"].append(v)
 
-            if not os.path.exists(pgn_file):
+            # Audit PGN if present (section_intro modules may have 0 games)
+            games = []
+            if os.path.exists(pgn_file):
+                with open(pgn_file, "r", encoding="utf-8", errors="replace") as f:
+                    while True:
+                        g = chess.pgn.read_game(f)
+                        if g is None:
+                            break
+                        games.append(g)
+            elif not os.path.exists(tex_file):
                 continue
 
             course_results["total_chapters"] += 1
             total_chapters_overall += 1
-
-            # Audit PGN
-            games = []
-            with open(pgn_file, "r", encoding="utf-8", errors="replace") as f:
-                while True:
-                    g = chess.pgn.read_game(f)
-                    if g is None:
-                        break
-                    games.append(g)
 
             ch_total_games = len(games)
             ch_flagged_games = 0
