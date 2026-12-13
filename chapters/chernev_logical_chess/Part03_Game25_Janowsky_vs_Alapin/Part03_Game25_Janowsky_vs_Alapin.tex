@@ -1,0 +1,347 @@
+\documentclass[11pt,twoside]{article}
+\usepackage[a4paper, margin=1.8cm]{geometry}
+\usepackage{fontspec}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+\usepackage{tocloft}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{tcolorbox}
+\usepackage{chess_macros}
+
+\raggedright
+\pagestyle{plain}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\renewcommand{\diagramscale}{0.82\linewidth}
+\setlength{\columnsep}{0.9cm}
+
+% Dotted leaders and depth for Table of Contents
+\setcounter{tocdepth}{2}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftsubsecleader}{\cftdotfill{\cftdotsep}}
+\setlength{\cftbeforesecskip}{8pt plus 2pt minus 1pt}
+\setlength{\cftbeforesubsecskip}{4pt plus 1pt minus 1pt}
+
+\begin{document}
+
+% Clean cover page standard (hierarchical sortable labeling):
+% MODULE_TITLE = "Part 03 --- Game 25"
+% GAME_MATCHUP  = "Janowsky vs. Alapin"
+% GAME_METADATA = "The Chess Master Explains His Ideas \textbullet\ Queen's Gambit Declined (D53) --- Barmen 1905"
+% Author credit strictly "Garry Markus" with zero external book title or source author.
+\begin{titlepage}
+    \centering
+    \vspace*{7.2cm}
+    {\huge \textbf{Part 03 --- Game 25}\par}
+    \vspace{0.7cm}
+    {\LARGE \textbf{Janowsky vs.\ Alapin}\par}
+    \vspace{0.4cm}
+    {\large The Chess Master Explains His Ideas \textbullet\ Queen's Gambit Declined (D53) --- Barmen 1905\par}
+    \vspace{1.5cm}
+    {\Large Garry Markus\par}
+    \vfill
+\end{titlepage}
+
+\clearpage
+\pagenumbering{roman}
+\tableofcontents
+
+\vspace{0.7cm}
+\section*{Game Overview \& Pedagogical Themes}
+\addcontentsline{toc}{section}{Game Overview \& Pedagogical Themes}
+
+This 46-move Queen's Gambit Declined classic from Barmen 1905 combines patient positional maneuvering with relentless kingside attacking technique. After harmonious development and accurate exchanges along the open d-file, White establishes a protected passed d6-pawn anchored by \mbox{22.~e5}, binding Black's strongest pieces down to blockade duty.
+
+With Black's army tied down on the queenside, White swings to the attack with \mbox{29.~f5!} and \mbox{30.~f6}, locks down Black's dark squares, probes back and forth across the g- and h-files (\mbox{34.~Rd4} to \mbox{38.~Rh4}), and breaks open the king's pawn shield via \mbox{39.~g4!} and \mbox{45.~Bxg6}.
+
+\begin{itemize}[leftmargin=1.5em]
+    \item \textbf{Central File Mobilization (\mbox{12.~Rac1} to \mbox{18.~Rcd3!}):} Placing rooks cleanly on the c- and d-files prevents Black's freeing break and prepares unchallenged d6-penetration.
+    \item \textbf{The Protected Passed Pawn (\mbox{20.~exd6} to \mbox{22.~e5}):} Creating a passed d6-pawn backed by e5 ties Black's queen, rook, or bishop down to passive blockade duty.
+    \item \textbf{Kingside Pawn Wedge (\mbox{29.~f5!} \& \mbox{30.~f6}):} Pushing f4--f5--f6 cramps the defender's dark squares and creates permanent mating targets on g6 and h6.
+    \item \textbf{Shifting Attacks Across Open Files (\mbox{34.~Rd4} to \mbox{45.~Bxg6}):} Alternating threats against g6 and h6 stretches Black's queen thin until \mbox{45.~Bxg6} seals promotion.
+\end{itemize}
+
+\clearpage
+\pagenumbering{arabic}
+\setcounter{page}{1}
+
+% =========================================================================
+% Section 1: Classical Opening Development (Moves 1-11)
+% =========================================================================
+\section*{1. Classical Opening Development}
+\addcontentsline{toc}{section}{1. Classical Opening Development}
+
+Stationing pawns firmly in the center and developing minor pieces smoothly builds lasting initiative before any premature tactical skirmishes occur.
+
+\vspace{0.15cm}
+\begin{multicols}{2}
+
+\noindent\textbf{1. d4 d5 2. c4 e6 3. Nc3 Be7 4. Nf3 Nf6 5. Bg5} \\
+White plants a pawn on d4 to free two pieces and control e5 and c5, then challenges d5 with \mbox{2.~c4}. Black maintains a pawn anchor via \mbox{2\dots e6} (as \mbox{2\dots Nf6} \mbox{3.~cxd5} \mbox{Nxd5} \mbox{4.~e4} concedes the center). After \mbox{3.~Nc3} \mbox{Be7} \mbox{4.~Nf3} \mbox{Nf6}, White pins via \mbox{5.~Bg5} (Diagram 1).
+
+\vspace{0.15cm}
+\noindent\textbf{5\dots h6 6. Bh4 dxc4 7. e3 a6 8. Bxc4 b5 9. Bb3 Nbd7} \\
+Questioning the bishop via \mbox{5\dots h6} meets \mbox{6.~Bh4}, maintaining the pin. Surrendering the center by \mbox{6\dots dxc4} lets White recapture cleanly with \mbox{7.~e3} \mbox{a6} \mbox{8.~Bxc4}, ahead in development. Black gains space via \mbox{8\dots b5} \mbox{9.~Bb3} and develops \mbox{9\dots Nbd7} (Diagram 2) without blocking the c-pawn.
+
+\vspace{0.15cm}
+\noindent\textbf{10. Qe2 c6 11. O-O O-O} \\
+Connecting the rooks with \mbox{10.~Qe2} completes development quietly. Passive \mbox{10\dots c6} (inferior to \mbox{10\dots c5}) leaves Black cramped after \mbox{11.~O-O} \mbox{O-O}.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{Black to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch25_d001.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 1: Position after 5. Bg5}
+
+\vspace{0.35cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch25_d002.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 2: Position after 9\dots Nbd7}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 2: Seizing the c- and d-Files & Outpost d6 (Moves 12-17)
+% =========================================================================
+\section*{2. Seizing Open Files \& the d6-Outpost}
+\addcontentsline{toc}{section}{2. Seizing Open Files \& the d6-Outpost}
+
+Centralizing rooks behind well-placed minor pieces prevents the defender's freeing pawn break and carves out a dominant central outpost.
+
+\vspace{0.15cm}
+\begin{multicols}{2}
+
+\noindent\textbf{12. Rac1 Bb7 13. Rfd1 Rc8} \\
+Deploying \mbox{12.~Rac1} (Diagram 3) and \mbox{13.~Rfd1} puts maximum pressure on the c- and d-files, deterring \mbox{13\dots c5} because \mbox{14.~dxc5} opens the d-file. Black plays \mbox{13\dots Rc8} to support the freeing break.
+
+\vspace{0.15cm}
+\noindent\textbf{14. Ne5! Nxe5 15. dxe5 Nd5} \\
+White blocks \mbox{14\dots c5} with \mbox{14.~Ne5!} (since \mbox{14\dots c5} \mbox{15.~dxc5} \mbox{Rxc5} \mbox{16.~Bxf6} \mbox{Bxf6} \mbox{17.~Nxd7} wins material, and \mbox{15\dots Bxc5} drops d7 outright). Trading knights via \mbox{14\dots Nxe5} \mbox{15.~dxe5} opens the d-file and creates a target on d6, forcing \mbox{15\dots Nd5} (Diagram 4) rather than \mbox{15\dots Nd7} \mbox{16.~Bxe7} \mbox{Qxe7} \mbox{17.~f4}.
+
+\vspace{0.15cm}
+\noindent\textbf{16. Bxe7 Nxc3 17. Rxc3 Qxe7} \\
+Removing the dark-squared defender via \mbox{16.~Bxe7} (while \mbox{16\dots Qxe7} permits \mbox{Ne4--d6}), White recaptures \mbox{17.~Rxc3} (avoiding \mbox{17.~Rxd8} \mbox{Nxe2+}) to reach Diagram 5.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{Black to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch25_d003.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 3: Position after 12. Rac1}
+
+\vspace{0.35cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch25_d004.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 4: Position after 15\dots Nd5}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 3: Creating the Protected Passed Pawn (Moves 18-25)
+% =========================================================================
+\section*{3. The Protected Passed Pawn}
+\addcontentsline{toc}{section}{3. The Protected Passed Pawn}
+
+Doubling rooks along the open d-file forces exchanges that transform positional pressure into an enduring passed pawn tying down the enemy army.
+
+\vspace{0.15cm}
+\begin{multicols}{2}
+
+\noindent\textbf{18. Rcd3! Rfd8 19. Rd6! Rxd6 20. exd6 Qd7} \\
+Starting from Diagram 5, \mbox{18.~Rcd3!} doubles rooks without falling into \mbox{18.~Rd6} \mbox{c5} \mbox{19.~Rcd3} \mbox{c4}. After \mbox{18\dots Rfd8} \mbox{19.~Rd6!} \mbox{Rxd6} \mbox{20.~exd6}, Black must blockade immediately via \mbox{20\dots Qd7} (Diagram 6), since \mbox{20\dots Qd8} \mbox{21.~d7} \mbox{Rc7} \mbox{22.~Qd2} \mbox{c5} \mbox{23.~Qa5} \mbox{Rxd7} \mbox{24.~Qxd8+} wins outright.
+
+\vspace{0.15cm}
+\noindent\textbf{21. e4 c5 22. e5 c4 23. Bc2 Qc6 24. f3 Qc5+ 25. Kh1 Rd8} \\
+Anchoring the d6-pawn via \mbox{21.~e4} \mbox{c5} \mbox{22.~e5} (as \mbox{21\dots f6} fails to \mbox{22.~Qg4}), White blunts \mbox{23\dots Qc6} with \mbox{24.~f3}. Declining the queen trade via \mbox{25.~Kh1} (rather than \mbox{25.~Qf2} \mbox{Qxe5} \mbox{26.~Qb6}) preserves attacking potential as Black switches blockaders with \mbox{25\dots Rd8} (Diagram 7).
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch25_d005.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 5: Position after 17\dots Qxe7}
+
+\vspace{0.35cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch25_d006.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 6: Position after 20\dots Qd7}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 4: Kingside Pawn Wedge & Shifting Attacks (Moves 26-36)
+% =========================================================================
+\section*{4. Kingside Pawn Wedge \& Shifting Attacks}
+\addcontentsline{toc}{section}{4. Kingside Pawn Wedge \& Shifting Attacks}
+
+With the defender's pieces immobilized on the d-file, advancing kingside pawns wedges open dark squares and overloads the opposing queen.
+
+\vspace{0.15cm}
+\begin{multicols}{2}
+
+\noindent\textbf{26. Qe1! Rd7 27. h3 Bc6 28. f4 Ra7 29. f5! Bd7 30. f6 g6} \\
+Starting from Diagram 7, White adds back-rank luft (\mbox{27.~h3}) and launches \mbox{28.~f4} \mbox{Ra7} \mbox{29.~f5!} (since \mbox{29\dots exf5} \mbox{30.~e6} \mbox{fxe6} \mbox{31.~Qxe6+} wins cleanly). Following \mbox{29\dots Bd7} \mbox{30.~f6}, Black chooses \mbox{30\dots g6} (Diagram 8) because \mbox{30\dots gxf6} \mbox{31.~Qg3+} \mbox{Kh8} \mbox{32.~Qf4} leads to forced mate.
+
+\vspace{0.15cm}
+\noindent\textbf{31. Qg3 Kh7 32. h4 Qc8 33. h5 Qg8 34. Rd4 Be8 35. Rh4 Qf8 36. Rg4 Qg8} \\
+Pinning g6 with \mbox{31.~Qg3} \mbox{Kh7} \mbox{32.~h4} \mbox{Qc8} \mbox{33.~h5} \mbox{Qg8}, White swings the rook into the attack via \mbox{34.~Rd4} \mbox{Be8} \mbox{35.~Rh4} \mbox{Qf8} \mbox{36.~Rg4} \mbox{Qg8} (Diagram 9), stretching Black's defensive coordination to the breaking point.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch25_d007.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 7: Position after 25\dots Rd8}
+
+\vspace{0.35cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch25_d008.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 8: Position after 30\dots g6}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 5: Shattering the Pawn Shield & Finish (Moves 37-46)
+% =========================================================================
+\section*{5. Shattering the Shield \& Artistic Finish}
+\addcontentsline{toc}{section}{5. Shattering the Shield \& Artistic Finish}
+
+Bringing up the g-pawn tears open the remaining kingside cover, setting up a decisive bishop sacrifice whose passed pawns ensure immediate victory.
+
+\vspace{0.15cm}
+\begin{multicols}{2}
+
+\noindent\textbf{37. Qe3! Rd7 38. Rh4 Qf8 39. g4! Kh8} \\
+Starting from Diagram 9, White gains a tempo with \mbox{37.~Qe3!} (hitting a7), returns \mbox{38.~Rh4} \mbox{Qf8}, and marches \mbox{39.~g4!} into the breach while Black unpins via \mbox{39\dots Kh8}.
+
+\vspace{0.15cm}
+\noindent\textbf{40. hxg6 fxg6 41. Rxh6+ Rh7 42. Rxh7+ Kxh7 43. Qg5 Qf7} \\
+Tearing open the cordon with \mbox{40.~hxg6} \mbox{fxg6} \mbox{41.~Rxh6+} \mbox{Rh7} \mbox{42.~Rxh7+} \mbox{Kxh7} (avoiding \mbox{42.~g5} \mbox{Rxh6+}), White shifts to \mbox{43.~Qg5} \mbox{Qf7} (Diagram 10), as \mbox{43\dots Qh6+} \mbox{44.~Qxh6+} \mbox{Kxh6} \mbox{45.~f7} \mbox{Bxf7} \mbox{46.~d7} promotes.
+
+\vspace{0.15cm}
+\noindent\textbf{44. Qh5+ Kg8 45. Bxg6 Qxg6 46. Qxg6+ (1--0)} \\
+After \mbox{44.~Qh5+} \mbox{Kg8}, White sacrifices cleanly with \mbox{45.~Bxg6} (since \mbox{45\dots Qb7+} \mbox{46.~Kh2} fails). Following \mbox{45\dots Qxg6} \mbox{46.~Qxg6+}, Black resigned in view of \mbox{46\dots Bxg6} \mbox{47.~d7}.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch25_d009.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 9: Position after 36\dots Qg8}
+
+\vspace{0.35cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch25_d010.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 10: Position after 43\dots Qf7}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 6: Analytical Synopsis & Review Questions
+% =========================================================================
+\section*{6. Analytical Synopsis \& Review Questions}
+\addcontentsline{toc}{section}{6. Analytical Synopsis \& Review Questions}
+
+\begin{tcolorbox}[colback=black!2!white, colframe=black!50!white, title=Model Game Scorecard]
+\begin{tabularx}{\linewidth}{l X l X}
+\textbf{White:} & Janowsky & \textbf{Black:} & Alapin \\
+\textbf{Event:} & Barmen, 1905 & \textbf{Opening:} & Queen's Gambit Declined (D53) \\
+\textbf{Result:} & 1--0 (White wins) & \textbf{Moves:} & 46 moves (91 ply) \\
+\end{tabularx}
+\end{tcolorbox}
+
+\vspace{0.18cm}
+\begin{tcolorbox}[colback=black!2!white, colframe=black!45!white, title=Complete Game Score]
+\small\raggedright
+\mbox{1.~d4 d5} \quad \mbox{2.~c4 e6} \quad \mbox{3.~Nc3 Be7} \quad \mbox{4.~Nf3 Nf6} \quad \mbox{5.~Bg5 h6} \quad \mbox{6.~Bh4 dxc4} \quad \mbox{7.~e3 a6} \quad \mbox{8.~Bxc4 b5} \quad \mbox{9.~Bb3 Nbd7} \quad \mbox{10.~Qe2 c6} \quad \mbox{11.~O-O O-O} \quad \mbox{12.~Rac1 Bb7} \quad \mbox{13.~Rfd1 Rc8} \quad \mbox{14.~Ne5! Nxe5} \quad \mbox{15.~dxe5 Nd5} \quad \mbox{16.~Bxe7 Nxc3} \quad \mbox{17.~Rxc3 Qxe7} \quad \mbox{18.~Rcd3! Rfd8} \quad \mbox{19.~Rd6! Rxd6} \quad \mbox{20.~exd6 Qd7} \quad \mbox{21.~e4 c5} \quad \mbox{22.~e5 c4} \quad \mbox{23.~Bc2 Qc6} \quad \mbox{24.~f3 Qc5+} \quad \mbox{25.~Kh1 Rd8} \quad \mbox{26.~Qe1! Rd7} \quad \mbox{27.~h3 Bc6} \quad \mbox{28.~f4 Ra7} \quad \mbox{29.~f5! Bd7} \quad \mbox{30.~f6 g6} \quad \mbox{31.~Qg3 Kh7} \quad \mbox{32.~h4 Qc8} \quad \mbox{33.~h5 Qg8} \quad \mbox{34.~Rd4 Be8} \quad \mbox{35.~Rh4 Qf8} \quad \mbox{36.~Rg4 Qg8} \quad \mbox{37.~Qe3! Rd7} \quad \mbox{38.~Rh4 Qf8} \quad \mbox{39.~g4! Kh8} \quad \mbox{40.~hxg6 fxg6} \quad \mbox{41.~Rxh6+ Rh7} \quad \mbox{42.~Rxh7+ Kxh7} \quad \mbox{43.~Qg5 Qf7} \quad \mbox{44.~Qh5+ Kg8} \quad \mbox{45.~Bxg6 Qxg6} \quad \mbox{46.~Qxg6+} \textbf{1--0}
+\end{tcolorbox}
+
+\vspace{0.20cm}
+\subsection*{Key Conceptual Questions}
+
+\begin{enumerate}[leftmargin=1.8em, itemsep=3pt]
+    \item \textbf{Why did \mbox{18.~Rcd3!} outshine the immediate \mbox{18.~Rd6}?} \\
+    Playing \mbox{18.~Rd6} prematurely allowed \mbox{18\dots c5} \mbox{19.~Rcd3} \mbox{c4}, winning a piece with a pawn fork. Doubling rooks first threatened \mbox{19.~Rd7} and secured undisputed control of d6.
+
+    \item \textbf{How did the protected passed d6-pawn aid White's kingside attack?} \\
+    Supported by \mbox{22.~e5}, the d6-pawn tied down Black's queen, rook, and bishop to perpetual blockade duty, leaving White free to attack with full force on the kingside.
+
+    \item \textbf{Why was \mbox{30.~f6} so effective even after \mbox{30\dots g6}?} \\
+    Advancing to f6 locked Black out of c7, e7, and g7 while turning g6 into a pinned target vulnerable to \mbox{32.~h4}, \mbox{33.~h5}, and \mbox{39.~g4!}.
+
+    \item \textbf{Why did White trade rooks via \mbox{42.~Rxh7+} instead of pushing \mbox{42.~g5}?} \\
+    Pushing \mbox{42.~g5} allowed \mbox{42\dots Rxh6+} \mbox{43.~gxh6}, closing the h-file permanently; trading rooks preserved open avenues for \mbox{43.~Qg5} and \mbox{44.~Qh5+}.
+\end{enumerate}
+
+\vspace{0.18cm}
+\begin{tcolorbox}[colback=black!3!white, colframe=black!60!white, title=Master Class Takeaways]
+\small\raggedright
+\textbf{1. Anchor a Protected Passed Pawn to Freeze Defenders:} Supporting a passed pawn on the sixth rank (\mbox{20.~exd6}, \mbox{22.~e5}) forces enemy pieces into passive blockade duty.
+
+\vspace{1.5pt}
+\textbf{2. Attack Where the Opponent Cannot Reinforce:} Once Black's rook and bishop are bound to the d-file, launch kingside pawn breaks (\mbox{29.~f5!}, \mbox{30.~f6}, \mbox{39.~g4!}).
+
+\vspace{1.5pt}
+\textbf{3. Keep Lines Open Against the King:} Never close attacking files unnecessarily (\mbox{42.~Rxh7+} over \mbox{42.~g5}); sacrifice material (\mbox{45.~Bxg6}) when passed pawns decide at once.
+\end{tcolorbox}
+
+\vfill
+\begin{center}
+\small\textit{End of Part 03 --- Game 25 --- Janowsky vs.\ Alapin (Barmen 1905)}
+\end{center}
+
+\end{document}
