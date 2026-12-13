@@ -1,0 +1,28 @@
+[Event "X-Ray - Core Concept"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "14.01"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[FEN "R2b2k1/8/3r4/8/8/8/8/3R2K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "X-Ray Fundamentals"]
+
+{ Position given as a starting diagram.
+
+An X-ray occurs when a piece attacks or defends through an intervening piece that moves in the same direction along a rank, file, or diagonal.
+
+Here White's rook on a8 attacks the bishop on d8, defended by Black's rook on d6. Because White's rook on d1 moves along the same file, it exerts X-ray pressure on d8 through the d6-rook. White to move and win material. [%csl Yd8][%cal Ga8d8,Gd1d8,Rd6d8] }
+1. Rxd8+
+{ White captures the d8-bishop with check, drawing Black's rook up to d8. [%csl Rd8][%cal Ga8d8] }
+1... Rxd8
+{ Recapturing exposes the rook along the same open file to White's X-raying rook on d1. [%csl Rd8][%cal Gd6d8] }
+2. Rxd8+
+{ White wins a full rook cleanly by means of the X-ray attack along the d-file. [%csl Gd8][%cal Gd1d8] }
+1-0
+
+
+
