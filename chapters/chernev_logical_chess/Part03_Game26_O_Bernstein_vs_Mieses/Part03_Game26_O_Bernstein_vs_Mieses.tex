@@ -1,0 +1,352 @@
+\documentclass[11pt,twoside]{article}
+\usepackage[a4paper, margin=1.8cm]{geometry}
+\usepackage{fontspec}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+\usepackage{tocloft}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{tcolorbox}
+\usepackage{chess_macros}
+
+\raggedright
+\pagestyle{plain}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\renewcommand{\diagramscale}{0.82\linewidth}
+\setlength{\columnsep}{0.9cm}
+
+% Dotted leaders and depth for Table of Contents
+\setcounter{tocdepth}{2}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftsubsecleader}{\cftdotfill{\cftdotsep}}
+\setlength{\cftbeforesecskip}{8pt plus 2pt minus 1pt}
+\setlength{\cftbeforesubsecskip}{4pt plus 1pt minus 1pt}
+
+\begin{document}
+
+% Clean cover page standard (hierarchical sortable labeling):
+% MODULE_TITLE = "Part 03 --- Game 26"
+% GAME_MATCHUP  = "O. Bernstein vs. Mieses"
+% GAME_METADATA = "The Chess Master Explains His Ideas \textbullet\ Sicilian Defence (B45) --- Coburg 1904"
+% Author credit strictly "Garry Markus" with zero external book title or source author.
+\begin{titlepage}
+    \centering
+    \vspace*{7.2cm}
+    {\huge \textbf{Part 03 --- Game 26}\par}
+    \vspace{0.7cm}
+    {\LARGE \textbf{O.\ Bernstein vs.\ Mieses}\par}
+    \vspace{0.4cm}
+    {\large The Chess Master Explains His Ideas \textbullet\ Sicilian Defence (B45) --- Coburg 1904\par}
+    \vspace{1.5cm}
+    {\Large Garry Markus\par}
+    \vfill
+\end{titlepage}
+
+\clearpage
+\pagenumbering{roman}
+\tableofcontents
+
+\vspace{0.7cm}
+\section*{Game Overview \& Pedagogical Themes}
+\addcontentsline{toc}{section}{Game Overview \& Pedagogical Themes}
+
+This 49-move Sicilian Defence encounter from Coburg 1904 is a textbook demonstration of long-term dark-square domination. White exchanges knights early on c6 to seal the open c-file, drives the knight with \mbox{7.~e5}, forces the removal of Black's dark-squared bishop via \mbox{10.~Nd6+}, and permanently restrains Black's central pawn chain on light squares.
+
+In the endgame, White's bishop commands eight critical dark squares from c5 while Black's light-squared bishop sits entombed behind its own pawns. Advancing the king step by step to e5 and f6 enables smooth rook penetration, clean simplification into a won bishop ending, and an unstoppable march of three connected passed pawns.
+
+\begin{itemize}[leftmargin=1.5em]
+    \item \textbf{Controlling Weakened Color Complexes (\mbox{6.~Nxc6} to \mbox{17.~f4!}):} Trading Black's dark-squared bishop and fixing enemy pawns on light squares turns d6, c5, d4, e5, and f6 into permanent outposts.
+    \item \textbf{Centralized Endgame King (\mbox{19.~Kd2!} to \mbox{32.~Kf6!}):} Instead of castling into passivity, White marches the king directly through e3, d4, e5, and f6 to spearhead the invasion.
+    \item \textbf{Dominant Bishop vs.\ Bad Bishop (\mbox{25.~Bc5!} vs.\ a6):} One active bishop controlling key central squares completely outweighs an enemy bishop hemmed in by pawns of its own color.
+    \item \textbf{Methodical Technical Conversion (\mbox{35.~Rxg6} to \mbox{49.~f6}):} Patiently preventing rook counterplay (\mbox{33.~g3}, \mbox{34.~Ree5}), simplifying pieces (\mbox{37.~Rxh7}), and pushing connected passers decides cleanly.
+\end{itemize}
+
+\clearpage
+\pagenumbering{arabic}
+\setcounter{page}{1}
+
+% =========================================================================
+% Section 1: Classical Sicilian Structure (Moves 1-5)
+% =========================================================================
+\section*{1. Classical Sicilian Structure}
+\addcontentsline{toc}{section}{1. Classical Sicilian Structure}
+
+Early choices in the Four Knights Sicilian shape whether Play revolves around dynamic piece tactics or quiet structural restraint along the central files.
+
+\vspace{0.15cm}
+\begin{multicols}{2}
+\raggedcolumns
+
+\noindent\textbf{1. e4 c5 2. Nc3 e6} \\
+White stakes out central space with \mbox{1.~e4}—simultaneously releasing the queen and bishop—and Black counters asymmetrically with \mbox{1\dots c5}, preventing White's two-pawn center and opening the half-open c-file for queenside counterplay. After \mbox{2.~Nc3} (a calmer choice than \mbox{2.~Nf3}), Black responds quietly with \mbox{2\dots e6} (Diagram 1), opening diagonals while preparing \mbox{3\dots d5}.
+
+\vspace{0.15cm}
+\noindent\textbf{3. Nf3 Nc6 4. d4 cxd4 5. Nxd4 Nf6} \\
+White increases central influence via \mbox{3.~Nf3} (since \mbox{3.~d4 cxd4} \mbox{4.~Qxd4 Nc6} concedes a tempo), and \mbox{3\dots Nc6} keeps Black solid (whereas \mbox{3\dots d5} \mbox{4.~exd5 exd5} \mbox{5.~d4} opens lines for the better-developed side). Breaking with \mbox{4.~d4} leads to \mbox{4\dots cxd4} \mbox{5.~Nxd4 Nf6} (Diagram 2), reaching the Four Knights Sicilian where White enjoys a wide strategic choice.
+
+\vspace{0.15cm}
+\noindent\textbf{Strategic Crossroads on Move Six:} \\
+From Diagram 2, White may pursue classical piece pressure with \mbox{6.~Be3} \mbox{Bb4} \mbox{7.~Bd3 d5!}, play quietly with \mbox{6.~Be2} \mbox{Bb4}, spend time on \mbox{6.~a3 d5}, or enter sharp complications with \mbox{6.~Ndb5} \mbox{Bb4}. Instead, Bernstein chooses a subtle positional exchange designed to seal Black's half-open c-file and seize permanent control of the weakened d6-square.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch26_d001.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 1: Position after 2\dots e6}
+
+\vspace{0.35cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch26_d002.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 2: Position after 5\dots Nf6}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 2: Closing the c-File & Seizing d6 (Moves 6-16)
+% =========================================================================
+\section*{2. Closing the c-File \& Seizing d6}
+\addcontentsline{toc}{section}{2. Closing the c-File \& Seizing d6}
+
+By closing Black's half-open c-file and trading off Black's dark-squared bishop, White transforms the d6-square into a long-lasting strategic grip.
+
+\vspace{0.15cm}
+\begin{multicols}{2}
+\raggedcolumns
+
+\noindent\textbf{6. Nxc6 bxc6 7. e5 Nd5} \\
+Trading on c6 closes Black's queenside counterplay along the c-file; capturing away from the center by \mbox{6\dots dxc6} allows \mbox{7.~Qxd8+ Kxd8} \mbox{8.~Bg5 Be7} \mbox{9.~O-O-O+}. Advancing \mbox{7.~e5} drives the knight to \mbox{7\dots Nd5} (Diagram 3) and tightens White's grip on d6.
+
+\vspace{0.15cm}
+\noindent\textbf{8. Ne4 f5 9. exf6 Nxf6 10. Nd6+ Bxd6 11. Qxd6} \\
+White steers toward d6 with \mbox{8.~Ne4} and preserves pressure after \mbox{8\dots f5} \mbox{9.~exf6 Nxf6} (as \mbox{9\dots gxf6} runs into \mbox{10.~Qh5+}). Checking with \mbox{10.~Nd6+ Bxd6} removes Black's dark-squared bishop and posts \mbox{11.~Qxd6} (Diagram 4), preventing the freeing d5-push while leaving Black's light-squared bishop restricted.
+
+\vspace{0.15cm}
+\noindent\textbf{11\dots Ne4 12. Qd4 Nf6 13. Qd6 Ne4 14. Qb4! d5 15. Bd3 Qd6 16. Qxd6 Nxd6} \\
+After chasing the queen via \mbox{11\dots Ne4 12.~Qd4 Nf6 13.~Qd6 Ne4} (or \mbox{13\dots Qb6}), White finds \mbox{14.~Qb4!}, attacking e4 and halting castling. Once \mbox{14\dots d5} \mbox{15.~Bd3 Qd6} \mbox{16.~Qxd6 Nxd6} swaps queens, White retains a powerful bishop pair and lasting dark-square control.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch26_d003.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 3: Position after 7\dots Nd5}
+
+\vspace{0.35cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{Black to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch26_d004.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 4: Position after 11. Qxd6}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 3: Dark-Square Stranglehold in the Endgame (Moves 17-24)
+% =========================================================================
+\section*{3. Dark-Square Stranglehold in the Endgame}
+\addcontentsline{toc}{section}{3. Dark-Square Stranglehold in the Endgame}
+
+Fixing Black's pawns on light squares turns the opposite-colored bishop endgame into a one-sided blockade where White's pieces dominate every central avenue.
+
+\vspace{0.15cm}
+\begin{multicols}{2}
+\raggedcolumns
+
+\noindent\textbf{17. f4! a5 18. Be3! Ba6 19. Kd2! Nc4+ 20. Bxc4 Bxc4} \\
+After Diagram 5 (reached by \mbox{16\dots Nxd6}), \mbox{17.~f4!} freezes e5, and \mbox{18.~Be3!} restrains c6 while securing d4 and c5. With queens gone, White boldly centralizes \mbox{19.~Kd2!}. Black seeks opposite-colored bishops via \mbox{19\dots Nc4+} \mbox{20.~Bxc4 Bxc4} (Diagram 6), leaving Black's bishop entombed behind its own light-squared pawns.
+
+\vspace{0.15cm}
+\noindent\textbf{21. a4! Kd7 22. b3 Ba6 23. Bb6! Bc8 24. Ke3 Ra6} \\
+White fixes the queenside immediately with \mbox{21.~a4!} so the a5-pawn becomes a permanent target. Driving the bishop to the rim via \mbox{22.~b3 Ba6} allows \mbox{23.~Bb6!}, forcing Black's bishop back (\mbox{23\dots Bc8}). White's king advances toward d4 and e5 via \mbox{24.~Ke3 Ra6} (Diagram 7)---notice \mbox{24\dots Kd6} fails to \mbox{25.~Kd4}, and attacking the bishop merely lands it on its dream diagonal.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch26_d005.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 5: Position after 16\dots Nxd6}
+
+\vspace{0.35cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch26_d006.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 6: Position after 20\dots Bxc4}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 4: Encirclement on the Dark Squares (Moves 25-35)
+% =========================================================================
+\section*{4. Encirclement on the Dark Squares}
+\addcontentsline{toc}{section}{4. Encirclement on the Dark Squares}
+
+Operating from the dark-square holes at c5, d4, e5, and f6, White locks down all counterplay and systematically recruits every rook and pawn before winning material.
+
+\vspace{0.15cm}
+\begin{multicols}{2}
+\raggedcolumns
+
+\noindent\textbf{25. Bc5! Kc7 26. Kd4! Bd7 27. Rhe1 h5 28. Re5 g6 29. Rg5 Rg8 30. Ke5} \\
+Following \mbox{24\dots Ra6} (Diagram 7), \mbox{25.~Bc5!} dominates eight critical squares while completely paralyzing Black's rooks and pawn chain. White advances \mbox{26.~Kd4! Bd7} and transfers the rook smoothly along \mbox{27.~Rhe1 h5} \mbox{28.~Re5 g6} \mbox{29.~Rg5 Rg8} before occupying e5 with the king on \mbox{30.~Ke5} (Diagram 8).
+
+\vspace{0.15cm}
+\noindent\textbf{30\dots Be8 31. Re1 Ra8 32. Kf6! Bd7 33. g3 Rae8 34. Ree5 Rh8 35. Rxg6} \\
+Black abandons the e-pawn, and \mbox{30\dots Be8 31.~Re1 Ra8} prepares \mbox{32.~Kf6!}, sealing the encirclement. Avoiding hasty grabs (\mbox{33.~Rxg6 Rxg6+} \mbox{34.~Kxg6 Rg8+} \mbox{35.~Kxh5 Rxg2} gives Black active counterplay), White safeguards the second rank via \mbox{33.~g3 Rae8}, blockades cleanly with \mbox{34.~Ree5 Rh8}, and harvests the g6-pawn cleanly via \mbox{35.~Rxg6}.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{White to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch26_d007.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 7: Position after 24\dots Ra6}
+
+\vspace{0.35cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{Black to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch26_d008.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 8: Position after 30. Ke5}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 5: Scientific Simplification & Passed Pawns (Moves 36-49)
+% =========================================================================
+\section*{5. Scientific Simplification \& Passed Pawns}
+\addcontentsline{toc}{section}{5. Scientific Simplification \& Passed Pawns}
+
+After exchanging rooks systematically and preserving pawns over pieces, White marches three connected passed pawns home against a helpless bishop.
+
+\vspace{0.15cm}
+\begin{multicols}{2}
+\raggedcolumns
+
+\noindent\textbf{36. Rg7 Reh8 37. Rxh7 Rxh7 38. Kg6! Rh8 39. Kg7! Rd8 40. Rxh5}\par
+From Diagram 9 (\mbox{35.~Rxg6}), White invades via \mbox{36.~Rg7 Reh8}, trades one pair cleanly (\mbox{37.~Rxh7 Rxh7}), and drives Black's rook with \mbox{38.~Kg6! Rh8}. Crucially, \mbox{39.~Kg7!} avoids \mbox{39.~Rxh5?? Be8+!}, winning safely on \mbox{39\dots Rd8 40.~Rxh5}.
+
+\vspace{0.15cm}
+\noindent\textbf{40\dots Be8 41. Rh7 Rd7+ 42. Kh6 Rxh7+ 43. Kxh7 Bh5 44. h4}\par
+After \mbox{40\dots Be8}, White posts the rook on the seventh rank (\mbox{41.~Rh7 Rd7+ 42.~Kh6 Rxh7+ 43.~Kxh7 Bh5}), welcomes the pure bishop ending, and starts the kingside pawns rolling via \mbox{44.~h4} (Diagram 10).
+
+\vspace{0.15cm}
+\noindent\textbf{44\dots Bd1 45. c3! Bxb3 46. g4 Kd7 47. g5 e5 48. f5 Bxa4 49. f6 (1--0)} \\
+When Black seeks queenside distraction with \mbox{44\dots Bd1}, \mbox{45.~c3!} shifts the pawn onto a safe dark square. After \mbox{45\dots Bxb3 46.~g4 Kd7} (as \mbox{46\dots Bxa4 47.~f5} marches through easily) \mbox{47.~g5 e5 48.~f5 Bxa4 49.~f6}, Black resigned because \mbox{49\dots Ke8 50.~Kg7} escorts a pawn to promotion.
+
+\columnbreak
+
+\centering
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{Black to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch26_d009.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 9: Position after 35. Rxg6}
+
+\vspace{0.35cm}
+\begin{minipage}{\diagramscale}
+  \makebox[\linewidth][r]{\textbf{Black to move}}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/ch26_d010.png}
+\end{minipage}\\
+\vspace{1mm}
+\textbf{Diagram 10: Position after 44. h4}
+
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Section 6: Analytical Synopsis & Review Questions
+% =========================================================================
+\section*{6. Analytical Synopsis \& Review Questions}
+\addcontentsline{toc}{section}{6. Analytical Synopsis \& Review Questions}
+
+\begin{tcolorbox}[colback=black!2!white, colframe=black!50!white, title=Model Game Scorecard]
+\begin{tabularx}{\linewidth}{l X l X}
+\textbf{White:} & O.\ Bernstein & \textbf{Black:} & Mieses \\
+\textbf{Event:} & Coburg, 1904 & \textbf{Opening:} & Sicilian Defence (B45) \\
+\textbf{Result:} & 1--0 (White wins) & \textbf{Moves:} & 49 moves (97 ply) \\
+\end{tabularx}
+\end{tcolorbox}
+
+\vspace{0.18cm}
+\begin{tcolorbox}[colback=black!2!white, colframe=black!45!white, title=Complete Game Score]
+\small\raggedright
+\mbox{1.~e4 c5} \quad \mbox{2.~Nc3 e6} \quad \mbox{3.~Nf3 Nc6} \quad \mbox{4.~d4 cxd4} \quad \mbox{5.~Nxd4 Nf6} \quad \mbox{6.~Nxc6 bxc6} \quad \mbox{7.~e5 Nd5} \quad \mbox{8.~Ne4 f5} \quad \mbox{9.~exf6 Nxf6} \quad \mbox{10.~Nd6+ Bxd6} \quad \mbox{11.~Qxd6 Ne4} \quad \mbox{12.~Qd4 Nf6} \quad \mbox{13.~Qd6 Ne4} \quad \mbox{14.~Qb4! d5} \quad \mbox{15.~Bd3 Qd6} \quad \mbox{16.~Qxd6 Nxd6} \quad \mbox{17.~f4! a5} \quad \mbox{18.~Be3! Ba6} \quad \mbox{19.~Kd2! Nc4+} \quad \mbox{20.~Bxc4 Bxc4} \quad \mbox{21.~a4! Kd7} \quad \mbox{22.~b3 Ba6} \quad \mbox{23.~Bb6! Bc8} \quad \mbox{24.~Ke3 Ra6} \quad \mbox{25.~Bc5! Kc7} \quad \mbox{26.~Kd4! Bd7} \quad \mbox{27.~Rhe1 h5} \quad \mbox{28.~Re5 g6} \quad \mbox{29.~Rg5 Rg8} \quad \mbox{30.~Ke5 Be8} \quad \mbox{31.~Re1 Ra8} \quad \mbox{32.~Kf6! Bd7} \quad \mbox{33.~g3 Rae8} \quad \mbox{34.~Ree5 Rh8} \quad \mbox{35.~Rxg6 Rh7} \quad \mbox{36.~Rg7 Reh8} \quad \mbox{37.~Rxh7 Rxh7} \quad \mbox{38.~Kg6! Rh8} \quad \mbox{39.~Kg7! Rd8} \quad \mbox{40.~Rxh5 Be8} \quad \mbox{41.~Rh7 Rd7+} \quad \mbox{42.~Kh6 Rxh7+} \quad \mbox{43.~Kxh7 Bh5} \quad \mbox{44.~h4 Bd1} \quad \mbox{45.~c3! Bxb3} \quad \mbox{46.~g4 Kd7} \quad \mbox{47.~g5 e5} \quad \mbox{48.~f5 Bxa4} \quad \mbox{49.~f6} \textbf{1--0}
+\end{tcolorbox}
+
+\vspace{0.20cm}
+\subsection*{Key Conceptual Questions}
+
+\begin{enumerate}[leftmargin=1.8em, itemsep=3pt]
+    \item \textbf{Why did \mbox{6.~Nxc6 bxc6} favor White structurally despite helping Black's center?} \\
+    Recapturing toward the center closed Black's half-open c-file—the primary avenue for Sicilian counterplay—while \mbox{7.~e5} and \mbox{10.~Nd6+} immediately exploited the weakened dark squares.
+
+    \item \textbf{Why was the opposite-colored bishop endgame so winning for White after \mbox{20\dots Bxc4}?} \\
+    Black's central pawns (c6, d5, e6) stood fixed on light squares, locking Black's bishop into passivity, whereas White's bishop and king freely infiltrated the dark-square holes at c5, d4, e5, and f6.
+
+    \item \textbf{Why did White play \mbox{33.~g3} and \mbox{34.~Ree5} instead of capturing on g6 immediately?} \\
+    Capturing at once allowed \mbox{33\dots Rxg6+} \mbox{34.~Kxg6 Rg8+} \mbox{35.~Kxh5 Rxg2}, granting Black active rook counterplay; securing the second rank and blockading e6 kept Black completely helpless.
+
+    \item \textbf{Why was \mbox{39.~Kg7!} essential before capturing the h5-pawn?} \\
+    Playing \mbox{39.~Rxh5??} immediately allowed \mbox{39\dots Be8+}, forking White's king and rook and throwing away the win; driving the black rook away first made \mbox{40.~Rxh5} completely safe.
+\end{enumerate}
+
+\vspace{0.18cm}
+\begin{tcolorbox}[colback=black!3!white, colframe=black!60!white, title=Master Class Takeaways]
+\small\raggedright
+\textbf{1. Fix Enemy Pawns on Your Opponent's Bishop Color:} Locking opposing pawns on light squares paralyzes a light-squared bishop and opens the dark squares for invasion (\mbox{17.~f4!}, \mbox{18.~Be3!}).
+
+\vspace{1.5pt}
+\textbf{2. Activate the Endgame King Aggressively:} Walking the king directly through e3, d4, e5, and f6 (\mbox{19.~Kd2!} to \mbox{32.~Kf6!}) creates decisive invading power.
+
+\vspace{1.5pt}
+\textbf{3. Eliminate All Counterplay Before Cashing In:} Reinforce weak ranks (\mbox{33.~g3}), avoid tactical forks (\mbox{39.~Kg7!}), and trade into a winning pawn race (\mbox{42.~Kh6}).
+\end{tcolorbox}
+
+\vfill
+\begin{center}
+\small\textit{End of Part 03 --- Game 26 --- O.\ Bernstein vs.\ Mieses (Coburg 1904)}
+\end{center}
+
+\end{document}

@@ -1,0 +1,82 @@
+{
+  "ch26_d001": {
+    "fen": "rnbqkbnr/pp1p1ppp/4p3/2p5/4P3/2N5/PPPP1PPP/R1BQKBNR w KQkq - 0 3",
+    "to_move": "White",
+    "source": "Position after 2...e6",
+    "lines": [],
+    "points": 1,
+    "stars": "1"
+  },
+  "ch26_d002": {
+    "fen": "r1bqkb1r/pp1p1ppp/2n1pn2/8/3NP3/2N5/PPP2PPP/R1BQKB1R w KQkq - 1 6",
+    "to_move": "White",
+    "source": "Position after 5...Nf6",
+    "lines": [],
+    "points": 1,
+    "stars": "1"
+  },
+  "ch26_d003": {
+    "fen": "r1bqkb1r/p2p1ppp/2p1p3/3nP3/8/2N5/PPP2PPP/R1BQKB1R w KQkq - 1 8",
+    "to_move": "White",
+    "source": "Position after 7...Nd5",
+    "lines": [],
+    "points": 1,
+    "stars": "1"
+  },
+  "ch26_d004": {
+    "fen": "r1bqk2r/p2p2pp/2pQpn2/8/8/8/PPP2PPP/R1B1KB1R b KQkq - 0 11",
+    "to_move": "Black",
+    "source": "Position after 11. Qxd6",
+    "lines": [],
+    "points": 1,
+    "stars": "1"
+  },
+  "ch26_d005": {
+    "fen": "r1b1k2r/p5pp/2pnp3/3p4/8/3B4/PPP2PPP/R1B1K2R w KQkq - 0 17",
+    "to_move": "White",
+    "source": "Position after 16...Nxd6",
+    "lines": [],
+    "points": 1,
+    "stars": "1"
+  },
+  "ch26_d006": {
+    "fen": "r3k2r/6pp/2p1p3/p2p4/2b2P2/4B3/PPPK2PP/R6R w kq - 0 21",
+    "to_move": "White",
+    "source": "Position after 20...Bxc4",
+    "lines": [],
+    "points": 1,
+    "stars": "1"
+  },
+  "ch26_d007": {
+    "fen": "2b4r/3k2pp/rBp1p3/p2p4/P4P2/1P2K3/2P3PP/R6R w - - 5 25",
+    "to_move": "White",
+    "source": "Position after 24...Ra6",
+    "lines": [],
+    "points": 1,
+    "stars": "1"
+  },
+  "ch26_d008": {
+    "fen": "6r1/2kb4/r1p1p1p1/p1BpK1Rp/P4P2/1P6/2P3PP/R7 b - - 3 30",
+    "to_move": "Black",
+    "source": "Position after 30. Ke5",
+    "lines": [],
+    "points": 1,
+    "stars": "1"
+  },
+  "ch26_d009": {
+    "fen": "4r2r/2kb4/2p1pKR1/p1BpR2p/P4P2/1P4P1/2P4P/8 b - - 0 35",
+    "to_move": "Black",
+    "source": "Position after 35. Rxg6",
+    "lines": [],
+    "points": 1,
+    "stars": "1"
+  },
+  "ch26_d010": {
+    "fen": "8/2k4K/2p1p3/p1Bp3b/P4P1P/1P4P1/2P5/8 b - - 0 44",
+    "to_move": "Black",
+    "source": "Position after 44. h4",
+    "lines": [],
+    "points": 1,
+    "stars": "1"
+  }
+}
