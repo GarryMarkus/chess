@@ -1,0 +1,350 @@
+\documentclass[12pt,twoside]{article}
+\usepackage[a4paper, margin=2.0cm]{geometry}
+\usepackage{fontspec}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+\usepackage{tocloft}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{tcolorbox}
+\usepackage{chess_macros}
+
+\raggedright
+\pagestyle{plain}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\renewcommand{\diagramscale}{0.82\linewidth}
+\setlength{\columnsep}{1.2cm}
+
+% Keep point badge right-aligned on the move line with guaranteed separation
+\renewcommand{\ptbadge}[1]{\unskip\nobreak\hspace*{0.6em}\hspace*{\fill}\mbox{\textbf{(#1)}}\par\vspace{1.5pt}}
+
+% Compact solutioncard spacing for balanced solutions layout
+\renewcommand{\solutioncard}[4]{%
+  \begin{minipage}{\linewidth}
+  \raggedright
+  \noindent{\large\bfseries #1}\quad\textbf{#2}\par
+  \vspace{2pt}
+  \noindent{\small\textit{#3}}\par
+  \vspace{2.5pt}
+  #4\par
+  \end{minipage}
+  \vspace{0.05cm}\par
+}
+
+% Dotted leaders and depth for Table of Contents
+\setcounter{tocdepth}{2}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftsubsecleader}{\cftdotfill{\cftdotsep}}
+\setlength{\cftbeforesecskip}{8pt plus 2pt minus 1pt}
+\setlength{\cftbeforesubsecskip}{4pt plus 1pt minus 1pt}
+
+\begin{document}
+
+\begin{titlepage}
+    \centering
+    \vspace*{8.0cm}
+    {\Huge \textbf{X-Ray}\par}
+    \vspace{1.5cm}
+    {\Large Garry Markus\par}
+    \vfill
+\end{titlepage}
+
+\clearpage
+\pagenumbering{roman}
+\tableofcontents
+\clearpage
+
+\pagenumbering{arabic}
+\setcounter{page}{1}
+% =========================================================================
+% Theory Page 1: X-Ray Attacks & Defenses + Worked Example
+% =========================================================================
+\section*{Chapter 14: X-Ray}
+\addcontentsline{toc}{section}{X-Ray}
+
+An \textit{X-ray} occurs when a long-range piece attacks or defends through an intervening piece that moves in the same direction along a rank, file, or diagonal. Even though another piece sits between the X-raying piece and the target square, capturing on that square reveals the hidden support or attack behind it.
+
+\vspace{0.20cm}
+\subsection*{1. Attacking and Defending Through an Intervening Piece}
+\addcontentsline{toc}{subsection}{1. Attacking and Defending Through an Intervening Piece}
+
+In Diagram 14-1, White's rook on a8 directly attacks the bishop on d8. Black's rook on d6 defends d8, but White's rook on d1 moves along the same vertical file and therefore X-ray attacks d8 right through the d6-rook. White plays \textbf{1.Rxd8+} (Diagram 14-2). After \textbf{1...Rxd8} (Diagram 14-3), Black's rook moves along the file only to fall to \textbf{2.Rxd8+}, winning a full rook cleanly.
+
+\vspace{0.25cm}
+\noindent
+\begin{minipage}[t]{0.315\textwidth}
+  \centering
+  \makebox[\linewidth][r]{\(\square\)}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/14-1.png}\\
+  \vspace{1.5mm}
+  \textbf{\small Diagram 14-1: Initial}
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.315\textwidth}
+  \centering
+  \makebox[\linewidth][r]{\(\blacksquare\)}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/14-2.png}\\
+  \vspace{1.5mm}
+  \textbf{\small Diagram 14-2: 1.Rxd8+}
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.315\textwidth}
+  \centering
+  \makebox[\linewidth][r]{\(\square\)}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/14-3.png}\\
+  \vspace{1.5mm}
+  \textbf{\small Diagram 14-3: 1...Rxd8}
+\end{minipage}
+
+\vspace{0.35cm}
+{\centering
+\renewcommand{\arraystretch}{1.28}
+\small
+\begin{tabularx}{0.96\linewidth}{>{\bfseries\raggedright\arraybackslash}m{3.6cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X}
+\toprule
+\textbf{X-Ray Mechanism} & \textbf{Geometric Alignment} & \textbf{Tactical Outcome} \\
+\midrule
+X-Ray Attack Through a Defender & An enemy piece sits directly between two aligned friendly attackers & Capturing the front target forces a recapture onto the X-rayed square \\
+\midrule[0.3pt]
+X-Ray Defense of a Piece & Two friendly pieces share the same rank, file, or diagonal through an enemy blocker & The forward piece captures safely, guarded from behind by its partner \\
+\midrule[0.3pt]
+X-Ray Defense Through a King & A friendly queen or bishop defends an exposed rook right through the enemy king & Checks and defends simultaneously, frequently producing immediate checkmate \\
+\bottomrule
+\end{tabularx}\par
+}
+
+\vspace{0.30cm}
+\noindent\textbf{Solving X-Ray Exercises:}
+\begin{itemize}[leftmargin=1.4em, itemsep=3pt, topsep=3pt, parsep=0pt]
+  \item \textbf{Scan Shared Lines:} Look for queens, rooks, and bishops lined up along the same rank, file, or diagonal, even when enemy pieces stand between them.
+  \item \textbf{Count Attackers Through Blockers:} An enemy queen or rook blocking your line cannot prevent an X-ray recapture on a square beyond it if it moves along that same line.
+  \item \textbf{Check Enemy King Alignments:} When a friendly rook stands near the enemy king, look for a bishop or queen move along a shared diagonal, rank, or file to protect it with mate.
+\end{itemize}
+
+\vspace*{\fill}
+\clearpage
+
+% =========================================================================
+% Exercises Page 1 (Exercises 14-1 to 14-6 - 3x2 Grid)
+% =========================================================================
+\section*{Exercises}
+\addcontentsline{toc}{section}{Exercises}
+\addcontentsline{toc}{subsection}{Exercises 14-1 to 14-6 (X-Ray --- Guided Practice)}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams/ex14-1.png}{Ex. 14-1}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams/ex14-2.png}{Ex. 14-2}{1 pt}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams/ex14-3.png}{Ex. 14-3}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams/ex14-4.png}{Ex. 14-4}{1 pt}{\(\blacksquare\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams/ex14-5.png}{Ex. 14-5}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams/ex14-6.png}{Ex. 14-6}{1 pt}{\(\square\)}%
+
+\vspace*{\fill}
+
+\clearpage
+
+% =========================================================================
+% Exercises Page 2 (Exercises 14-7 to 14-12 - 3x2 Grid)
+% =========================================================================
+\addcontentsline{toc}{subsection}{Exercises 14-7 to 14-12 (X-Ray --- Guided Practice \& Test)}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams/ex14-7.png}{Ex. 14-7}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams/ex14-8.png}{Ex. 14-8}{1 pt}{\(\blacksquare\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams/ex14-9.png}{Ex. 14-9}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams/ex14-10.png}{Ex. 14-10}{1 pt}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams/ex14-11.png}{Ex. 14-11}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams/ex14-12.png}{Ex. 14-12}{1 pt}{\(\square\)}%
+
+\vspace*{\fill}
+
+\clearpage
+
+% =========================================================================
+% Exercises Page 3 (Exercises 14-13 to 14-18 - 3x2 Grid)
+% =========================================================================
+\addcontentsline{toc}{subsection}{Exercises 14-13 to 14-18 (X-Ray --- Test)}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams/ex14-13.png}{Ex. 14-13}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams/ex14-14.png}{Ex. 14-14}{1 pt}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams/ex14-15.png}{Ex. 14-15}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams/ex14-16.png}{Ex. 14-16}{1 pt}{\(\blacksquare\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams/ex14-17.png}{Ex. 14-17}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams/ex14-18.png}{Ex. 14-18}{1 pt}{\(\square\)}%
+
+\vspace*{\fill}
+
+\clearpage
+
+% =========================================================================
+% Exercises Page 4 (Exercises 14-19 to 14-20 & Quick Reference Box)
+% =========================================================================
+\addcontentsline{toc}{subsection}{Exercises 14-19 to 14-20 (X-Ray --- Test \& Summary)}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams/ex14-19.png}{Ex. 14-19}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams/ex14-20.png}{Ex. 14-20}{1 pt}{\(\square\)}%
+
+\vspace{0.8cm}
+\begin{tcolorbox}[colback=gray!6!white,colframe=black!60!white,title={\bfseries X-Ray Tactical Quick Reference},fonttitle=\bfseries]
+\small
+\begin{description}[leftmargin=1.8em,style=nextline]
+  \item[Look Along the Same Line:] An X-ray only works when the attacking or defending piece moves in the exact same direction as the piece sitting in front of it.
+  \item[Sacrifice Onto the Guarded Square:] In back-rank tactics, a rook or queen can capture directly on the eighth rank if an aligned rook behind the defender guarantees recapture.
+  \item[Defend Through the Enemy King:] Rooks attacking near the enemy king can often be protected by an aligned bishop or queen giving checkmate on the same line.
+  \item[Turn Defense Into Attack:] What looks like a guarded square for the opponent collapses once you count your hidden attacker acting through an intervening queen or rook.
+\end{description}
+\vspace{2pt}
+\textit{Solving Rule:} Before assuming a defended square is safe, look behind every enemy queen, rook, or king on the line to see whether a friendly piece supports that square by X-ray.
+\end{tcolorbox}
+
+\vspace*{\fill}
+
+\clearpage
+
+% =========================================================================
+% Solutions Page 1 (Exercises 14-1 to 14-12)
+% =========================================================================
+\section*{Solutions}
+\addcontentsline{toc}{section}{Solutions}
+\addcontentsline{toc}{subsection}{Exercises 14-1 to 14-12}
+
+\vspace{0.08cm}
+\begin{multicols}{2}
+\raggedcolumns
+\raggedright
+\solutioncard{Ex. 14-1}{Book Ex. 344}{X-Ray \textbullet\ Guided Practice}{%
+\textbf{1...Be7\#} \ptbadge{1 point} The bishop X-rays through White's king on g5 to defend the h4-rook and deliver checkmate.
+}
+\solutioncard{Ex. 14-2}{Book Ex. 345}{X-Ray \textbullet\ Guided Practice}{%
+\textbf{1.Rxe7} \ptbadge{1 point} White's queen on a3 X-ray defends e7 straight through Black's queen on d6.
+\sideline{After \textbf{1...Qxe7}, \textbf{2.Qxe7} wins the queen.}
+}
+\solutioncard{Ex. 14-3}{Book Ex. 346}{X-Ray \textbullet\ Guided Practice}{%
+\textbf{1...Qb8\#} \ptbadge{1 point} Black's queen guards the h2-rook by X-ray through White's king on g3, delivering mate.
+}
+\solutioncard{Ex. 14-4}{Book Ex. 347}{X-Ray \textbullet\ Guided Practice}{%
+\textbf{1...Qxe1+ 2.Rxe1 Rxe1\#} \ptbadge{1 point} Black's rook on e7 X-ray protects e1 through White's e5-rook, forcing back-rank checkmate.
+}
+\solutioncard{Ex. 14-5}{Book Ex. 348}{X-Ray \textbullet\ Guided Practice}{%
+\textbf{1...Rxg4 2.Qxg2 Rxg2} \ptbadge{1 point} Black's queen and rook X-ray protect one another through White's g3-queen, leaving Black a knight ahead.
+}
+\solutioncard{Ex. 14-6}{Book Ex. 349}{X-Ray \textbullet\ Guided Practice}{%
+\textbf{1.Rxf8+ Rxf8 2.Rxf8\#} \ptbadge{1 point} The f1-rook X-ray supports f8 through Black's f2-rook to force back-rank mate.
+}
+\columnbreak
+\solutioncard{Ex. 14-7}{Book Ex. 350}{X-Ray \textbullet\ Guided Practice}{%
+\textbf{1.Bxe5\#} \ptbadge{1 point} The bishop X-ray guards the c7-rook through Black's king on d6 while delivering checkmate.
+}
+\solutioncard{Ex. 14-8}{Book Ex. 351}{X-Ray \textbullet\ Guided Practice}{%
+\textbf{1...Rxc1 2.Qxc6 Rxc6} \ptbadge{1 point} Black's c6-queen and e1-rook X-ray defend each other through White's c3-queen, winning the exchange.
+}
+\solutioncard{Ex. 14-9}{Book Ex. 352}{X-Ray \textbullet\ Test}{%
+\textbf{1.Rxa6} \ptbadge{1 point} White captures the bishop safely because the e2-queen X-rays a6 through Black's b5-queen.
+\sideline{If \textbf{1...Qxa6}, \textbf{2.Qxa6} wins Black's queen.}
+}
+\solutioncard{Ex. 14-10}{Book Ex. 353}{X-Ray \textbullet\ Test}{%
+\textbf{1.Bxf6 Qxh8 2.Bxh8} \ptbadge{1 point} White's bishop and h8-queen X-ray protect each other through Black's g7-queen, winning a full rook.
+}
+\solutioncard{Ex. 14-11}{Book Ex. 354}{X-Ray \textbullet\ Test}{%
+\textbf{1...Qxc2 2.Rxc2 Rxc2} \ptbadge{1 point} Black's c8-rook X-ray guards c2 through White's rook on c4, securing a decisive material advantage.
+}
+\solutioncard{Ex. 14-12}{Book Ex. 355}{X-Ray \textbullet\ Test}{%
+\textbf{1.Bg5\#} \ptbadge{1 point} White's bishop defends the d8-rook via X-ray through Black's king on e7, creating checkmate.
+}
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Solutions Page 2 (Exercises 14-13 to 14-20 & Scoring Rubric)
+% =========================================================================
+\section*{Solutions (continued)}
+\addcontentsline{toc}{subsection}{Exercises 14-13 to 14-20 \& Scoring Rubric}
+
+\vspace{0.08cm}
+\begin{multicols}{2}
+\raggedcolumns
+\raggedright
+\solutioncard{Ex. 14-13}{Book Ex. 356}{X-Ray \textbullet\ Test}{%
+\textbf{1.Qxb7+ Qxb7 2.Rxb7+} \ptbadge{1 point} Using the X-ray support from the b2-rook through Black's queen, White emerges a minor piece ahead.
+}
+\solutioncard{Ex. 14-14}{Book Ex. 357}{X-Ray \textbullet\ Test}{%
+\textbf{1.Qxf8+ Rxf8 2.Rxf8\#} \ptbadge{1 point} White's a8-rook X-rays f8 along the eighth rank through Black's b8-rook, forcing checkmate.
+}
+\solutioncard{Ex. 14-15}{Book Ex. 358}{X-Ray \textbullet\ Test}{%
+\textbf{1.Rxd7 Rxd7 2.Rxd7} \ptbadge{1 point} White wins Black's bishop cleanly thanks to the X-ray support of the d1-rook through the d6-rook.
+}
+\solutioncard{Ex. 14-16}{Book Ex. 359}{X-Ray \textbullet\ Test}{%
+\textbf{1...Bc3+ 2.Qxc3 Qxc3+} \ptbadge{1 point} Black forks king and queen, relying on the a5-queen's X-ray support through White's b4-queen.
+}
+\columnbreak
+\solutioncard{Ex. 14-17}{Book Ex. 360}{X-Ray \textbullet\ Test}{%
+\textbf{1.Qxb4 Qxb4 2.Rxb4} \ptbadge{1 point} Supported via X-ray by the b1-rook through Black's b2-queen, White wins a full minor piece.
+}
+\solutioncard{Ex. 14-18}{Book Ex. 361}{X-Ray \textbullet\ Test}{%
+\textbf{1.Qb5\#} \ptbadge{1 point} White's queen X-ray guards the e8-rook right through Black's king on d7 to deliver checkmate.
+}
+\solutioncard{Ex. 14-19}{Book Ex. 362}{X-Ray \textbullet\ Test}{%
+\textbf{1.Qh5\#} \ptbadge{1 point} The queen X-ray defends the e8-rook through Black's king on f7 and ends the game at once.
+}
+\solutioncard{Ex. 14-20}{Book Ex. 363}{X-Ray \textbullet\ Test}{%
+\textbf{1.Rxb7 Qxd5 2.cxd5} \ptbadge{1 point} Using the d5-queen's X-ray defense through Black's c6-queen, White stays a full minor piece ahead.
+\sideline{Recapturing with \textbf{1...Qxb7} fails to \textbf{2.Qxb7}.}
+}
+\end{multicols}
+
+\vspace{0.25cm}
+\noindent{\Large\bfseries Scoring}\hfill{\normalsize\itshape (Maximum score: 20 points)}
+
+\vspace{0.15cm}
+{\centering
+\renewcommand{\arraystretch}{1.30}
+\begin{tabularx}{0.96\linewidth}{>{\raggedright\arraybackslash}m{4.2cm} >{\centering\arraybackslash}m{3.2cm} >{\raggedright\arraybackslash}X}
+\toprule
+\textbf{Score} & \textbf{Classification} & \textbf{Guidance} \\
+\midrule
+18 points and above & \textbf{Excellent} & Outstanding X-ray vision; hidden attacks and defenses through intervening pieces spotted effortlessly. \\
+\midrule[0.3pt]
+15 points and above & \textbf{Good} & Solid tactical awareness; continue scanning shared ranks, files, and diagonals for hidden piece support. \\
+\midrule[0.3pt]
+12 points & \textbf{Pass mark} & Standard curriculum requirements achieved. \\
+\bottomrule
+\end{tabularx}\par
+}
+
+\vspace{0.22cm}
+{\centering
+\small\itshape If you scored less than 12 points, it is recommended to review the chapter theory and repeat the exercises solved incorrectly.\par
+}
+
+\vspace*{\fill}
+
+\end{document}

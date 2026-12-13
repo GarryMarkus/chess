@@ -1,0 +1,300 @@
+{
+  "14-1": {
+    "fen": "R2b2k1/8/3r4/8/8/8/8/3R2K1 w - - 0 1",
+    "to_move": "White",
+    "source": "Theory Diagram 1 (X-Ray Initial Position)",
+    "lines": [
+      [
+        "Rxd8+",
+        "Rxd8",
+        "Rxd8+"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "14-2": {
+    "fen": "3R2k1/8/3r4/8/8/8/8/3R2K1 b - - 0 1",
+    "to_move": "Black",
+    "source": "Theory Diagram 2 (X-Ray After 1.Rxd8+)",
+    "lines": [],
+    "points": 1,
+    "stars": "1"
+  },
+  "14-3": {
+    "fen": "3r2k1/8/8/8/8/8/8/3R2K1 w - - 0 2",
+    "to_move": "White",
+    "source": "Theory Diagram 3 (X-Ray After 1...Rxd8)",
+    "lines": [],
+    "points": 1,
+    "stars": "1"
+  },
+  "ex14-1": {
+    "fen": "8/5p2/1p2k3/1Pb1PpK1/7r/2R4P/8/8 b - - 0 1",
+    "to_move": "Black",
+    "source": "Book Exercise 344 (X-Ray 1)",
+    "lines": [
+      [
+        "Be7#"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "ex14-2": {
+    "fen": "r4rk1/p1p1b1pp/2pq4/3p1p2/3P2b1/Q1P5/PP1N1PPP/R1B1R1K1 w - - 0 1",
+    "to_move": "White",
+    "source": "Book Exercise 345 (X-Ray 2)",
+    "lines": [
+      [
+        "Rxe7",
+        "Qxe7",
+        "Qxe7"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "ex14-3": {
+    "fen": "6q1/8/1p2kpQ1/1B1p3P/P2Pp1P1/4P1K1/7r/8 b - - 0 1",
+    "to_move": "Black",
+    "source": "Book Exercise 346 (X-Ray 3)",
+    "lines": [
+      [
+        "Qb8#"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "ex14-4": {
+    "fen": "6k1/4rrp1/b6p/3QR3/1q1P4/8/P4PPP/4R1K1 b - - 0 1",
+    "to_move": "Black",
+    "source": "Book Exercise 347 (X-Ray 4)",
+    "lines": [
+      [
+        "Qxe1+",
+        "Rxe1",
+        "Rxe1#"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "ex14-5": {
+    "fen": "r5k1/1p3np1/p2p2p1/2pP4/4r1B1/2P3QR/PP4q1/2K4R b - - 0 1",
+    "to_move": "Black",
+    "source": "Book Exercise 348 (X-Ray 5)",
+    "lines": [
+      [
+        "Rxg4",
+        "Qxg2",
+        "Rxg2"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "ex14-6": {
+    "fen": "4Rr1k/6pp/8/3Q4/6n1/8/PPq2rPP/5RK1 w - - 0 1",
+    "to_move": "White",
+    "source": "Book Exercise 349 (X-Ray 6)",
+    "lines": [
+      [
+        "Rxf8+",
+        "Rxf8",
+        "Rxf8#"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "ex14-7": {
+    "fen": "8/2R3p1/3k3p/4bP2/1P2KBP1/1r5P/8/8 w - - 0 1",
+    "to_move": "White",
+    "source": "Book Exercise 350 (X-Ray 7)",
+    "lines": [
+      [
+        "Bxe5#"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "ex14-8": {
+    "fen": "6k1/5pp1/1pq4p/3p4/1P1P1p2/P1Q2P1P/3N1KP1/2R1r3 b - - 0 1",
+    "to_move": "Black",
+    "source": "Book Exercise 351 (X-Ray 8)",
+    "lines": [
+      [
+        "Rxc1",
+        "Qxc6",
+        "Rxc6"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "ex14-9": {
+    "fen": "r4rk1/p4pbp/b2p2p1/1q1Pp3/4P3/5P2/1PPNQ1PP/R1B1R2K w - - 0 1",
+    "to_move": "White",
+    "source": "Book Exercise 352 (X-Ray 9)",
+    "lines": [
+      [
+        "Rxa6",
+        "Qxa6",
+        "Qxa6"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "ex14-10": {
+    "fen": "rnb2b1Q/pppk2qp/3p1np1/6B1/8/2N2N2/PP3PPP/R4K1R w - - 0 1",
+    "to_move": "White",
+    "source": "Book Exercise 353 (X-Ray 10)",
+    "lines": [
+      [
+        "Bxf6",
+        "Qxh8",
+        "Bxh8"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "ex14-11": {
+    "fen": "1rr3k1/3n1p1p/1P4pB/P7/2R1P3/3q3P/2QN2P1/6K1 b - - 0 1",
+    "to_move": "Black",
+    "source": "Book Exercise 354 (X-Ray 11)",
+    "lines": [
+      [
+        "Qxc2",
+        "Rxc2",
+        "Rxc2"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "ex14-12": {
+    "fen": "3R4/4k1p1/6P1/4pP2/1p2K3/p3B3/P7/1r6 w - - 0 1",
+    "to_move": "White",
+    "source": "Book Exercise 355 (X-Ray 12)",
+    "lines": [
+      [
+        "Bg5#"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "ex14-13": {
+    "fen": "5r2/pr4kp/1q1P1np1/3Q4/8/P5P1/1R3P2/3N1BK1 w - - 0 1",
+    "to_move": "White",
+    "source": "Book Exercise 356 (X-Ray 13)",
+    "lines": [
+      [
+        "Qxb7+",
+        "Qxb7",
+        "Rxb7+"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "ex14-14": {
+    "fen": "Rr3r1k/5Qpp/1p3b2/2p1qP2/7P/6P1/1n2P1B1/R5BK w - - 0 1",
+    "to_move": "White",
+    "source": "Book Exercise 357 (X-Ray 14)",
+    "lines": [
+      [
+        "Qxf8+",
+        "Rxf8",
+        "Rxf8#"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "ex14-15": {
+    "fen": "6k1/1R1b3p/3r2p1/1p2p3/1q6/r4P2/4BQ1P/3R2K1 w - - 0 1",
+    "to_move": "White",
+    "source": "Book Exercise 358 (X-Ray 15)",
+    "lines": [
+      [
+        "Rxd7",
+        "Rxd7",
+        "Rxd7"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "ex14-16": {
+    "fen": "rn2k2r/p3ppb1/b2p2p1/q2P1PPp/1Qp1PN1N/3P4/P6P/1RB1KB1R b - - 0 1",
+    "to_move": "Black",
+    "source": "Book Exercise 359 (X-Ray 16)",
+    "lines": [
+      [
+        "Bc3+",
+        "Qxc3",
+        "Qxc3+"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "ex14-17": {
+    "fen": "r4rk1/pp1b2pp/4p1p1/3pP3/1b1N4/6B1/PqPQ1PPP/RR4K1 w - - 0 1",
+    "to_move": "White",
+    "source": "Book Exercise 360 (X-Ray 17)",
+    "lines": [
+      [
+        "Qxb4",
+        "Qxb4",
+        "Rxb4"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "ex14-18": {
+    "fen": "4Rbr1/pp1k1p2/5p2/Q2n3p/2pq1B1P/P5P1/1P3P1K/8 w - - 0 1",
+    "to_move": "White",
+    "source": "Book Exercise 361 (X-Ray 18)",
+    "lines": [
+      [
+        "Qb5#"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "ex14-19": {
+    "fen": "4R3/1q3kb1/p4p1p/2Q5/2p5/7P/1P4P1/6K1 w - - 0 1",
+    "to_move": "White",
+    "source": "Book Exercise 362 (X-Ray 19)",
+    "lines": [
+      [
+        "Qh5#"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "ex14-20": {
+    "fen": "4r2k/Bb1n2pp/2q1r3/1R1Qpp2/2P5/5P2/P4KPP/4RB2 w - - 0 1",
+    "to_move": "White",
+    "source": "Book Exercise 363 (X-Ray 20)",
+    "lines": [
+      [
+        "Rxb7",
+        "Qxd5",
+        "cxd5"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  }
+}
