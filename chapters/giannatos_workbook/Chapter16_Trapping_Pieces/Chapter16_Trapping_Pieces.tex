@@ -1,0 +1,347 @@
+\documentclass[12pt,twoside]{article}
+\usepackage[a4paper, margin=2.0cm]{geometry}
+\usepackage{fontspec}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+\usepackage{tocloft}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{tcolorbox}
+\usepackage{chess_macros}
+
+\raggedright
+\pagestyle{plain}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\renewcommand{\diagramscale}{0.82\linewidth}
+\setlength{\columnsep}{1.2cm}
+
+% Keep point badge right-aligned on the move line with guaranteed separation
+\renewcommand{\ptbadge}[1]{\unskip\nobreak\hspace*{0.6em}\hspace*{\fill}\mbox{\textbf{(#1)}}\par\vspace{1.5pt}}
+
+% Compact solutioncard spacing for balanced solutions layout
+\renewcommand{\solutioncard}[4]{%
+  \begin{minipage}{\linewidth}
+  \raggedright
+  \noindent{\large\bfseries #1}\quad\textbf{#2}\par
+  \vspace{2pt}
+  \noindent{\small\textit{#3}}\par
+  \vspace{2.5pt}
+  #4\par
+  \end{minipage}
+  \vspace{0.05cm}\par
+}
+
+% Dotted leaders and depth for Table of Contents
+\setcounter{tocdepth}{2}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftsubsecleader}{\cftdotfill{\cftdotsep}}
+\setlength{\cftbeforesecskip}{8pt plus 2pt minus 1pt}
+\setlength{\cftbeforesubsecskip}{4pt plus 1pt minus 1pt}
+
+\begin{document}
+
+\begin{titlepage}
+    \centering
+    \vspace*{8.0cm}
+    {\Huge \textbf{Trapping Pieces}\par}
+    \vspace{1.5cm}
+    {\Large Garry Markus\par}
+    \vfill
+\end{titlepage}
+
+\clearpage
+\pagenumbering{roman}
+\tableofcontents
+\clearpage
+
+\pagenumbering{arabic}
+\setcounter{page}{1}
+% =========================================================================
+% Theory Page 1: Trapping Pieces Concepts & Worked Example
+% =========================================================================
+\section*{Chapter 16: Trapping Pieces}
+\addcontentsline{toc}{section}{Trapping Pieces}
+
+\textit{Trapping pieces} means attacking an enemy piece while simultaneously covering or blocking every single escape square so it cannot retreat without losing decisive material. Successful piece-trapping requires full-board awareness to spot isolated wanderers and cramped pieces hemmed in by their own pawns.
+
+\vspace{0.20cm}
+\subsection*{1. Cutting Off All Escape Squares}
+\addcontentsline{toc}{subsection}{1. Cutting Off All Escape Squares}
+
+In Diagram 16-1, Black's knight on c8 stands marooned on the back rank, far from friendly defenders. White uses the full reach of the queen with \textbf{1.Qc5!} (Diagram 16-2), attacking the knight while taking away every possible retreat square (a7, b6, d6, and e7). Even after \textbf{1...Kf7}, White cleanly collects the trapped knight with \textbf{2.Qxc8} (Diagram 16-3).
+
+\vspace{0.25cm}
+\noindent
+\begin{minipage}[t]{0.315\textwidth}
+  \centering
+  \makebox[\linewidth][r]{\(\square\)}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/16-1.png}\\
+  \vspace{1.5mm}
+  \textbf{\small Diagram 16-1: Initial}
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.315\textwidth}
+  \centering
+  \makebox[\linewidth][r]{\(\blacksquare\)}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/16-2.png}\\
+  \vspace{1.5mm}
+  \textbf{\small Diagram 16-2: 1.Qc5!}
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.315\textwidth}
+  \centering
+  \makebox[\linewidth][r]{\(\blacksquare\)}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/16-3.png}\\
+  \vspace{1.5mm}
+  \textbf{\small Diagram 16-3: 1...Kf7 2.Qxc8}
+\end{minipage}
+
+\vspace{0.35cm}
+{\centering
+\renewcommand{\arraystretch}{1.28}
+\small
+\begin{tabularx}{0.96\linewidth}{>{\bfseries\raggedright\arraybackslash}m{3.6cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X}
+\toprule
+\textbf{Trapping Pattern} & \textbf{Victim Profile} & \textbf{Winning Execution} \\
+\midrule
+Closing the Pawn Cage & A bishop or queen trapped inside an opponent's pawn chain & Advance a flank pawn (\mbox{c4}, \mbox{c5}, \mbox{g5}, \mbox{h5}) to shut the door \\
+\midrule[0.3pt]
+Cutting Off Deep Raiders & A queen or rook isolated deep in enemy territory & Drop a rook, bishop, or knight onto its final retreat route \\
+\midrule[0.3pt]
+Cornered Rook / Rim Piece & A rook in its corner or queen/knight jammed behind friends & Seal the last open square along the diagonal or file \\
+\bottomrule
+\end{tabularx}\par
+}
+
+\vspace{0.30cm}
+\noindent\textbf{Solving Trapping Pieces Exercises:}
+\begin{itemize}[leftmargin=1.4em, itemsep=3pt, topsep=3pt, parsep=0pt]
+  \item \textbf{Spot Isolated Raiders:} Whenever an enemy queen, rook, or bishop sneaks into your camp for a pawn, count its remaining safe exit squares at once.
+  \item \textbf{Look for Cramped Pieces:} Pieces crowded behind their own pawns on the starting ranks often need only one square covered to lose all mobility.
+  \item \textbf{Verify Counter-Sacrifices:} Check that the trapped piece cannot escape by capturing a pawn with check or delivering a tactical counterattack.
+\end{itemize}
+
+\vspace*{\fill}
+\clearpage
+
+% =========================================================================
+% Exercises Page 1 (Exercises 16-1 to 16-6 - 3x2 Grid)
+% =========================================================================
+\section*{Exercises}
+\addcontentsline{toc}{section}{Exercises}
+\addcontentsline{toc}{subsection}{Exercises 16-1 to 16-6 (Trapping Pieces --- Guided Practice \& Test)}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams/ex16-1.png}{Ex. 16-1}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams/ex16-2.png}{Ex. 16-2}{1 pt}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams/ex16-3.png}{Ex. 16-3}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams/ex16-4.png}{Ex. 16-4}{1 pt}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams/ex16-5.png}{Ex. 16-5}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams/ex16-6.png}{Ex. 16-6}{1 pt}{\(\square\)}%
+
+\vspace*{\fill}
+
+\clearpage
+
+% =========================================================================
+% Exercises Page 2 (Exercises 16-7 to 16-12 - 3x2 Grid)
+% =========================================================================
+\addcontentsline{toc}{subsection}{Exercises 16-7 to 16-12 (Trapping Pieces --- Test)}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams/ex16-7.png}{Ex. 16-7}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams/ex16-8.png}{Ex. 16-8}{1 pt}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams/ex16-9.png}{Ex. 16-9}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams/ex16-10.png}{Ex. 16-10}{1 pt}{\(\blacksquare\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams/ex16-11.png}{Ex. 16-11}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams/ex16-12.png}{Ex. 16-12}{1 pt}{\(\square\)}%
+
+\vspace*{\fill}
+
+\clearpage
+
+% =========================================================================
+% Exercises Page 3 (Exercises 16-13 to 16-18 - 3x2 Grid)
+% =========================================================================
+\addcontentsline{toc}{subsection}{Exercises 16-13 to 16-18 (Trapping Pieces --- Test)}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams/ex16-13.png}{Ex. 16-13}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams/ex16-14.png}{Ex. 16-14}{1 pt}{\(\blacksquare\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams/ex16-15.png}{Ex. 16-15}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams/ex16-16.png}{Ex. 16-16}{1 pt}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams/ex16-17.png}{Ex. 16-17}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams/ex16-18.png}{Ex. 16-18}{1 pt}{\(\square\)}%
+
+\vspace*{\fill}
+
+\clearpage
+
+% =========================================================================
+% Exercises Page 4 (Exercises 16-19 to 16-20 & Quick Reference Box)
+% =========================================================================
+\addcontentsline{toc}{subsection}{Exercises 16-19 to 16-20 (Trapping Pieces --- Test \& Summary)}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams/ex16-19.png}{Ex. 16-19}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams/ex16-20.png}{Ex. 16-20}{1 pt}{\(\square\)}%
+
+\vspace{0.8cm}
+\begin{tcolorbox}[colback=gray!6!white,colframe=black!60!white,title={\bfseries Trapping Pieces Tactical Quick Reference},fonttitle=\bfseries]
+\small
+\begin{description}[leftmargin=1.8em,style=nextline]
+  \item[Map Every Flight Square:] Before chasing a queen, rook, or bishop, count all safe squares it can currently reach and find the move that covers the last exit.
+  \item[Punish Greedy Pawn Snatchers:] Queens that raid \mbox{b7}, \mbox{h2}, or \mbox{a1} early often lose all safe routes back once minor pieces and rooks close the files.
+  \item[Shut the Pawn Door:] Flank pawn advances like \mbox{c4}, \mbox{c5}, \mbox{g5}, and \mbox{h5} frequently cage an overextended bishop or queen outright.
+  \item[Use Full-Board Vision:] Even rooks in the middle of an open board or bishops near the center can have zero safe squares left.
+\end{description}
+\vspace{2pt}
+\textit{Solving Rule:} Ask ``Which enemy piece is most cramped or farthest from support?''---then cover its last remaining exit square while attacking it.
+\end{tcolorbox}
+
+\vspace*{\fill}
+
+\clearpage
+
+% =========================================================================
+% Solutions Page 1 (Exercises 16-1 to 16-12)
+% =========================================================================
+\section*{Solutions}
+\addcontentsline{toc}{section}{Solutions}
+\addcontentsline{toc}{subsection}{Exercises 16-1 to 16-12}
+
+\vspace{0.08cm}
+\begin{multicols}{2}
+\raggedcolumns
+\raggedright
+\solutioncard{Ex. 16-1}{Book Ex. 384}{Trapping Pieces \textbullet\ Guided Practice}{%
+\textbf{1...Rhb8} \ptbadge{1 point} White's queen on b7 is isolated deep in Black's camp and has no escape squares left.
+}
+\solutioncard{Ex. 16-2}{Book Ex. 385}{Trapping Pieces \textbullet\ Guided Practice}{%
+\textbf{1.Rh1} \ptbadge{1 point} Dropping the rook back to the corner attacks Black's trapped queen on h2 directly.
+}
+\solutioncard{Ex. 16-3}{Book Ex. 386}{Trapping Pieces \textbullet\ Guided Practice}{%
+\textbf{1.e4} \ptbadge{1 point} Black's d5-rook surprisingly lacks a single safe retreat square along the fifth rank or d-file.
+}
+\solutioncard{Ex. 16-4}{Book Ex. 387}{Trapping Pieces \textbullet\ Guided Practice}{%
+\textbf{1.c5} \ptbadge{1 point} Advancing the c-pawn shuts the door on Black's b6-bishop completely.
+}
+\solutioncard{Ex. 16-5}{Book Ex. 388}{Trapping Pieces \textbullet\ Guided Practice}{%
+\textbf{1...Be5} \ptbadge{1 point} The bishop X-ray guards the corner h8-rook while locking White's queen in a cage.
+}
+\solutioncard{Ex. 16-6}{Book Ex. 389}{Trapping Pieces \textbullet\ Test}{%
+\textbf{1.Bg5} \ptbadge{1 point} Using the queen-and-bishop battery traps Black's queen on h4 cleanly.
+}
+\columnbreak
+\solutioncard{Ex. 16-7}{Book Ex. 390}{Trapping Pieces \textbullet\ Test}{%
+\textbf{1...h5} \ptbadge{1 point} Pushing h5 removes every remaining flight square from White's queen.
+}
+\solutioncard{Ex. 16-8}{Book Ex. 391}{Trapping Pieces \textbullet\ Test}{%
+\textbf{1.Nh4} \ptbadge{1 point} The knight attacks Black's queen in the center when all safe squares are covered.
+}
+\solutioncard{Ex. 16-9}{Book Ex. 392}{Trapping Pieces \textbullet\ Test}{%
+\textbf{1.Bb2} \ptbadge{1 point} Developing on b2 seals the first rank and wins Black's trapped queen on a1.
+}
+\solutioncard{Ex. 16-10}{Book Ex. 393}{Trapping Pieces \textbullet\ Test}{%
+\textbf{1...g5} \ptbadge{1 point} White's h4-bishop has nowhere left to flee and will be captured next move.
+}
+\solutioncard{Ex. 16-11}{Book Ex. 394}{Trapping Pieces \textbullet\ Test}{%
+\textbf{1...Bg5} \ptbadge{1 point} Closing the diagonal leaves White's h6-queen completely trapped.
+}
+\solutioncard{Ex. 16-12}{Book Ex. 395}{Trapping Pieces \textbullet\ Test}{%
+\textbf{1.Rd3} \ptbadge{1 point} Sliding the rook to d3 cuts off Black's queen on b3 with zero escape routes.
+}
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Solutions Page 2 (Exercises 16-13 to 16-20 & Scoring Rubric)
+% =========================================================================
+\section*{Solutions (continued)}
+\addcontentsline{toc}{subsection}{Exercises 16-13 to 16-20 \& Scoring Rubric}
+
+\vspace{0.08cm}
+\begin{multicols}{2}
+\raggedcolumns
+\raggedright
+\solutioncard{Ex. 16-13}{Book Ex. 396}{Trapping Pieces \textbullet\ Test}{%
+\textbf{1...Na5} \ptbadge{1 point} Retreating to a5 traps White's b7-queen after its premature pawn grab.
+}
+\solutioncard{Ex. 16-14}{Book Ex. 397}{Trapping Pieces \textbullet\ Test}{%
+\textbf{1...Kg6} \ptbadge{1 point} Stepping up to g6 controls the escape squares and surprisingly traps White's rook on h5.
+}
+\solutioncard{Ex. 16-15}{Book Ex. 398}{Trapping Pieces \textbullet\ Test}{%
+\textbf{1.Bc7} \ptbadge{1 point} Black's queen sits completely boxed in by its own army and falls at once.
+}
+\solutioncard{Ex. 16-16}{Book Ex. 399}{Trapping Pieces \textbullet\ Test}{%
+\textbf{1.Rh4} \ptbadge{1 point} Swinging the rook across to h4 attacks Black's trapped queen along the h-file.
+}
+\columnbreak
+\solutioncard{Ex. 16-17}{Book Ex. 400}{Trapping Pieces \textbullet\ Test}{%
+\textbf{1...Bd4} \ptbadge{1 point} Posting the bishop on d4 locks White's rook inside the a1-corner completely.
+}
+\solutioncard{Ex. 16-18}{Book Ex. 401}{Trapping Pieces \textbullet\ Test}{%
+\textbf{1.Bb6} \ptbadge{1 point} Attacking along the diagonal traps Black's queen behind its cramped queenside structure.
+}
+\solutioncard{Ex. 16-19}{Book Ex. 402}{Trapping Pieces \textbullet\ Test}{%
+\textbf{1...c4} \ptbadge{1 point} Pushing c4 surprisingly traps White's d3-bishop right on the open board.
+}
+\solutioncard{Ex. 16-20}{Book Ex. 403}{Trapping Pieces \textbullet\ Test}{%
+\textbf{1.Qg7} \ptbadge{1 point} Invading g7 locks in Black's corner rook on h8 so it falls on the very next turn.
+}
+\end{multicols}
+
+\vspace{0.25cm}
+\noindent{\Large\bfseries Scoring}\hfill{\normalsize\itshape (Maximum score: 20 points)}
+
+\vspace{0.15cm}
+{\centering
+\renewcommand{\arraystretch}{1.30}
+\begin{tabularx}{0.96\linewidth}{>{\raggedright\arraybackslash}m{4.2cm} >{\centering\arraybackslash}m{3.2cm} >{\raggedright\arraybackslash}X}
+\toprule
+\textbf{Score} & \textbf{Classification} & \textbf{Guidance} \\
+\midrule
+18 points and above & \textbf{Excellent} & Sharp full-board vision; isolated queens and cramped pieces spotted immediately. \\
+\midrule[0.3pt]
+15 points and above & \textbf{Good} & Solid trapping instinct; continue checking every flight square before launching attacks. \\
+\midrule[0.3pt]
+12 points & \textbf{Pass mark} & Standard curriculum requirements achieved. \\
+\bottomrule
+\end{tabularx}\par
+}
+
+\vspace{0.22cm}
+{\centering
+\small\itshape If you scored less than 12 points, it is recommended to review the chapter theory and repeat the exercises solved incorrectly.\par
+}
+
+\vspace*{\fill}
+
+\end{document}
