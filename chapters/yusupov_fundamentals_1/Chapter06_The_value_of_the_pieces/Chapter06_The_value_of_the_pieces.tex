@@ -1,0 +1,543 @@
+\documentclass[12pt,twoside]{article}
+\usepackage[a4paper, margin=2.0cm]{geometry}
+\usepackage{fontspec}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+\usepackage{tocloft}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{tcolorbox}
+\usepackage{chess_macros}
+
+\raggedright
+\pagestyle{plain}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\renewcommand{\theorydiagramscale}{0.86\linewidth}
+\renewcommand{\theorythreedscale}{0.70\linewidth}
+\renewcommand{\diagramscale}{0.82\linewidth}
+\setlength{\columnsep}{1.2cm}
+
+% Keep point badge right-aligned on move line
+\renewcommand{\ptbadge}[1]{\unskip\nobreak\hspace*{0.6em}\hspace*{\fill}\mbox{\textbf{(#1)}}}
+
+% Enhanced Table of Contents geometry & dotted leaders
+\setcounter{tocdepth}{3}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftsubsecleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftsubsubsecleader}{\cftdotfill{\cftdotsep}}
+\setlength{\cftbeforesecskip}{8pt plus 2pt minus 1pt}
+\setlength{\cftbeforesubsecskip}{4pt plus 1pt minus 1pt}
+\setlength{\cftbeforesubsubsecskip}{1.5pt}
+\renewcommand{\cftsecfont}{\bfseries}
+\renewcommand{\cftsubsecfont}{\normalfont}
+\renewcommand{\cftsubsubsecfont}{\small\normalfont}
+\renewcommand{\cftsubsubsecpagefont}{\small\normalfont}
+\setlength{\cftsecindent}{0pt}
+\setlength{\cftsubsecindent}{1.2em}
+\setlength{\cftsubsubsecindent}{2.8em}
+
+\begin{document}
+
+\begin{titlepage}
+    \centering
+    \vspace*{7.5cm}
+    {\Huge \textbf{Chapter 06: The value of the pieces}\par}
+    \vspace{1.5cm}
+    {\Large Garry Markus\par}
+    \vfill
+\end{titlepage}
+
+\clearpage
+\pagenumbering{roman}
+\tableofcontents
+\clearpage
+
+\pagenumbering{arabic}
+\setcounter{page}{1}
+
+% =========================================================================
+% Theory Page 1: Standard Values, Positional Factors & Diagram 6-1
+% =========================================================================
+\section*{Chapter 06: The value of the pieces}
+\addcontentsline{toc}{section}{The value of the pieces}
+
+Evaluating a chess position accurately requires understanding the relative material value of the pieces while recognizing that piece value is never fixed or absolute.
+
+\vspace{0.10cm}
+{\centering
+\renewcommand{\arraystretch}{1.22}
+\small
+\begin{tabularx}{0.96\linewidth}{>{\bfseries\raggedright\arraybackslash}m{4.4cm} >{\raggedright\arraybackslash}X}
+\toprule
+\textbf{Approximate Scale} & \textbf{Material Comparisons} \\
+\midrule
+1 knight = 1 bishop = 3 pawns & A rook is stronger than a minor piece + a pawn \\
+1 rook = 4.5 pawns & A rook + pawn are weaker than two minor pieces \\
+1 queen = 3 minors = 2 rooks = 9 pawns & A queen beats rook + minor, yet loses to rook + 2 minors \\
+\bottomrule
+\end{tabularx}\par
+}
+
+\vspace{0.16cm}
+\subsection*{Relative strength of the pieces}
+\addcontentsline{toc}{subsection}{Relative strength of the pieces}
+
+A pawn on the seventh rank threatens immediate promotion, while a centralized knight or open-file rook dwarfs a passive counterpart. Five key factors determine a piece's true strength: \textbf{(1)} central placement, \textbf{(2)} safety and protection, \textbf{(3)} activity, \textbf{(4)} coordination with friendly pieces, and \textbf{(5)} mobility.
+
+\vspace{0.16cm}
+\addcontentsline{toc}{subsubsection}{Diagram 6-1: B.~Horwitz (1880)}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/6-1.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{Diagram 6-1 \evalww}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{B.~Horwitz}\\[0.02cm]
+  {\scriptsize Study 1880}\\[0.06cm]
+  {\small
+  White wins easily here because Black's bishop and king are passively trapped on the edge:\\[0.05cm]
+  \textbf{1.~Bf3+ Kh6 2.~g4 Kh7} (\mbox{2...Bh7} \mbox{3.~g5\#}) \textbf{3.~g5 Kh8 4.~Be4\(\odot\) Bh7 5.~Bxh7 Kxh7 6.~Kxf7 Kh8 7.~Kg6 Kg8 8.~Kh6 Kh8 9.~g6\evalww} (\mbox{1--0})
+  }
+\end{minipage}
+
+\vspace*{\fill}
+\clearpage
+
+% =========================================================================
+% Theory Page 2: Active Placement, Coordination & Mobility (Diagrams 6-2 to 6-4)
+% =========================================================================
+\addcontentsline{toc}{subsubsection}{Diagram 6-2: M.~Taimanov -- G.~Lisitsin (1949)}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorythreedscale}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/6-2.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{Diagram 6-2 \evalww}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{M.~Taimanov -- G.~Lisitsin}\\[0.02cm]
+  {\scriptsize Leningrad 1949}\\[0.04cm]
+  {\small
+  White uses the active placement of his forces for a startling combination:\\
+  \textbf{1.~Nxb7!! Rxb7 2.~Qxb7! Qxb7 3.~Rxc8 Kf8 4.~Rb8! Qe7}\\
+  \sideline{\mbox{4...Qxb8} loses to \mbox{5.~Nd7+}; \mbox{4...Qa7} runs into \mbox{5.~Rxe8+!} \mbox{Kxe8} \mbox{6.~Rc8+} \mbox{Ke7} \mbox{7.~Nc6+}.}
+  \textbf{5.~Rxa8 g6 6.~Rcc8 Kg7 7.~Rxe8\evalww} \mbox{Qc7} \mbox{8.~Rec8} \mbox{Qb7} \mbox{9.~Rab8} \mbox{Qa7} \mbox{10.~Rh8} \mbox{Qe7} \mbox{11.~Rbg8+} \mbox{Kh6} \mbox{12.~Rxg6+} \mbox{Kh5} \mbox{13.~Rg3} \mbox{Kh4} \mbox{14.~Nf3+} \mbox{Kh5} \mbox{15.~Rhg8} (\mbox{1--0})
+  }
+\end{minipage}
+
+\vspace{0.16cm}
+\addcontentsline{toc}{subsubsection}{Diagram 6-3: Mantefel -- Presnjakov (1950)}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorythreedscale}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/6-3.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{Diagram 6-3 \evalww}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{Mantefel -- Presnjakov}\\[0.02cm]
+  {\scriptsize Penza 1950}\\[0.04cm]
+  {\small
+  After \textbf{1.~g3! hxg3 2.~hxg3}, Black resigned because mate and losing the d4-bishop cannot both be prevented:\\
+  \textbf{a)} \mbox{2...Kh6} \mbox{3.~Qh7+} \mbox{Kg5} \mbox{4.~Qh4\#}\\
+  \textbf{b)} \mbox{2...Kh5} \mbox{3.~Qh7+} \mbox{Kg4} (\mbox{3...Qh6} \mbox{4.~Qf5+} \mbox{Qg5} \mbox{5.~Qh3+\evalww}) \mbox{4.~Be2+} \mbox{Kg5} (\mbox{4...Kxg3} \mbox{5.~Qh2\#}) \mbox{5.~Qh5\#}\\
+  \textbf{c)} \mbox{2...Qh6+} \mbox{3.~Kg2} \mbox{c5} \mbox{4.~Qf5\#} (\mbox{1--0})
+  }
+\end{minipage}
+
+\vspace{0.16cm}
+\addcontentsline{toc}{subsubsection}{Diagram 6-4: R.~Nezhmetdinov -- Y.~Estrin (1951)}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorythreedscale}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/6-4.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{Diagram 6-4 \evalww}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{R.~Nezhmetdinov -- Y.~Estrin}\\[0.02cm]
+  {\scriptsize Baku 1951}\\[0.04cm]
+  {\small
+  An elegant finish made possible by the mobility of White's f3-knight:\\
+  \textbf{1.~Nxg7! Kxg7 2.~Nd4! Qc8 3.~Nf5+ Kg8 4.~Qg3+ Ng4 5.~Qxg4+} (\mbox{1--0})\\
+  \sideline{Black resigned; \mbox{5...Bg5} or \mbox{5...Rg6} allows \mbox{6.~Nxe7+!}.}
+  }
+\end{minipage}
+
+\vspace*{\fill}
+\clearpage
+
+% =========================================================================
+% Theory Page 3: Uneven Material (1) Two Rooks vs Queen & Rook+Minor vs Queen
+% =========================================================================
+\subsection*{Uneven material: Queen against two rooks or rook + minor}
+\addcontentsline{toc}{subsection}{Uneven material: Queen against two rooks or rook + minor}
+
+{\small Two rooks are normally stronger than a queen because they can attack the same square twice, provided the rooks' king sits safely sheltered from perpetual checks. Minor pieces supporting each other also resist queen raids well.}
+
+\vspace{0.12cm}
+\addcontentsline{toc}{subsubsection}{Diagram 6-5: Cousigne -- Black (France 2002)}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/6-5.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{Diagram 6-5 \evalbb}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{Cousigne -- Black}\\[0.02cm]
+  {\scriptsize France 2002}\\[0.04cm]
+  {\small
+  White's pieces stand awkwardly, enabling Black's rooks to trap the queen:\\
+  \textbf{1...Ree6!} Threatening \mbox{2...Rh6+} \mbox{3.~Kg4} \mbox{Reg6+} and \mbox{4...Rf6}.\\
+  \textbf{2.~Qd5 Rh6+ 3.~Kg4 Reg6+ 4.~Kf4 Rh4+ 5.~Kf5 Rh5+\evalbb\ 6.~Kf4 Rxd5} (\mbox{0--1})
+  }
+\end{minipage}
+
+\vspace{0.22cm}
+{\small A rook, minor piece, and a passed pawn on the sixth rank are superior to a queen. When play concentrates on a single wing, a rook and minor piece are fully competitive.}
+
+\vspace{0.12cm}
+\addcontentsline{toc}{subsubsection}{Diagram 6-6: J.~Nunn -- Black (Linares 1988)}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/6-6.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{Diagram 6-6 \evalbb}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{J.~Nunn -- Black}\\[0.02cm]
+  {\scriptsize Linares 1988}\\[0.04cm]
+  {\small
+  \textbf{1...Ng5! 2.~Kg3 Nf3 3.~Qe4 Ne5 4.~Qc2 Ng4 5.~f3 Ne5 6.~f4 Ng4 7.~Qd3 Nh6} (preparing \mbox{...Kh7}, \mbox{...g6}) \textbf{8.~Qd6+ Kh7 9.~Qd3} (\mbox{9.~Qe7} \mbox{g6} \mbox{10.~Qf8} \mbox{Ng4} \mbox{11.~Kf3} \mbox{Ne5+!}) \textbf{9...g6 10.~Qd7 Ng4 11.~Qa7 Kg7 12.~Qd4+ Nf6 13.~Qb2 Kh7 14.~Qb7 Nd5\evalbb} \textbf{15.~Qa7 Nxf4 16.~Qd7 Ne6 17.~Qb7 Rf4 18.~Qb5 h4+ 19.~Kh3 g5 20.~Qb7?! Nf8! 21.~Qd5 Kh6 22.~Qd6+ Ng6 23.~Qd2 g4+ 24.~Kg2 Kh5 25.~Qd5+ f5 26.~Qd7 h3+ 27.~Kg1 g3! 28.~Qh7+ Kg5 29.~Qxh3 Nh4!} (\mbox{0--1})
+  }
+\end{minipage}
+
+\vspace*{\fill}
+\clearpage
+
+% =========================================================================
+% Theory Page 4: Uneven Material (2) Three Pawns vs Piece & Two Minors vs Rook
+% =========================================================================
+\subsection*{Uneven material: Pawns vs piece and two minors vs rook}
+\addcontentsline{toc}{subsection}{Uneven material: Pawns vs piece and two minors vs rook}
+
+{\small In the middlegame, three pawns are normally weaker than a minor piece because the opponent commands an extra attacking piece, whereas in the endgame three connected or far-advanced passed pawns grow much stronger.}
+
+\vspace{0.10cm}
+\addcontentsline{toc}{subsubsection}{Diagram 6-7: M.~Petursson -- J.~Nunn (Reykjavik 1990)}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/6-7.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{Diagram 6-7 \evalww}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{M.~Petursson -- J.~Nunn}\\[0.02cm]
+  {\scriptsize Reykjavik 1990}\\[0.04cm]
+  {\small
+  With an extra minor piece, White attacks the kingside directly:\\
+  \textbf{1.~Qf2! Ra7} (\mbox{1...b5} \mbox{2.~e5!} \mbox{fxe5} \mbox{3.~Nxe5!} \mbox{bxc4} \mbox{4.~Nh5+} \mbox{gxh5} \mbox{5.~Qf7+\evalww}) \textbf{2.~e5! fxe5 3.~Nxe5 Rae7}\\
+  \sideline{\mbox{3...Rxe5} \mbox{4.~Rxe5} \mbox{Qxe5} \mbox{5.~Ne6+!} \mbox{Kh6} (\mbox{5...Bxe6} \mbox{6.~Qf8\#}) \mbox{6.~Qf8+\evalww}; \mbox{3...Bg5} \mbox{4.~Nf7!} \mbox{Rxf7} \mbox{5.~Nh5+!} \mbox{Kh6} \mbox{6.~Qxf7} wins.}
+  \textbf{4.~Nf7!\evalww\ Rxf7 5.~Rxe8} (\mbox{1--0})
+  }
+\end{minipage}
+
+\vspace{0.20cm}
+{\small In the middlegame, two minor pieces frequently outperform a rook and two pawns. In the endgame, a rook and a strong passed pawn can reverse the verdict.}
+
+\vspace{0.10cm}
+\addcontentsline{toc}{subsubsection}{Diagram 6-8: V.~Babula -- M.~Kaminski (1996)}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/6-8.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{Diagram 6-8 \evalww}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{V.~Babula -- M.~Kaminski}\\[0.02cm]
+  {\scriptsize Lazne Bohdanec 1996}\\[0.04cm]
+  {\small
+  Black's castled king position is too open against White's active minor pieces:\\
+  \textbf{1.~Bc3 f6}\\
+  \sideline{\mbox{1...Rxe1} \mbox{2.~Bxg7} \mbox{Kxg7} \mbox{3.~Qc3+\evalww}; \mbox{1...Qg6} \mbox{2.~Bf5} \mbox{Qc6} \mbox{3.~Bh7\#}.}
+  \textbf{2.~Be6+ Kh8 3.~Qf5 c6 4.~Rd1 Re7 5.~Rd6! h5 6.~Bc4\evalww} (\mbox{1--0})
+  }
+\end{minipage}
+
+\vspace*{\fill}
+\clearpage
+
+% =========================================================================
+% Exercises Page 1 (Ex. 6-1 to 6-6, Source Order: 1,4 / 2,5 / 3,6)
+% =========================================================================
+\section*{Exercises}
+\addcontentsline{toc}{section}{Exercises}
+\addcontentsline{toc}{subsection}{Exercises 6-1 to 6-6}
+
+\vspace*{-0.15cm}
+\noindent
+\exblock{build/diagrams/ex6-1.png}{Ex.~6-1}{\(\star\star\)}{\(\square\)}%
+\hfill
+\exblock{build/diagrams/ex6-4.png}{Ex.~6-4}{\(\star\)}{\(\square\)}%
+\\[0.32cm]\noindent
+\exblock{build/diagrams/ex6-2.png}{Ex.~6-2}{\(\star\star\)}{\(\square\)}%
+\hfill
+\exblock{build/diagrams/ex6-5.png}{Ex.~6-5}{\(\star\)}{\(\square\)}%
+\\[0.32cm]\noindent
+\exblock{build/diagrams/ex6-3.png}{Ex.~6-3}{\(\star\star\)}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams/ex6-6.png}{Ex.~6-6}{\(\star\star\)}{\(\square\)}%
+
+\vspace*{\fill}
+\clearpage
+
+% =========================================================================
+% Exercises Page 2 (Ex. 6-7 to 6-12, Source Order: 7,10 / 8,11 / 9,12)
+% =========================================================================
+\addcontentsline{toc}{subsection}{Exercises 6-7 to 6-12}
+
+\vspace*{-0.15cm}
+\noindent
+\exblock{build/diagrams/ex6-7.png}{Ex.~6-7}{\(\star\star\)}{\(\square\)}%
+\hfill
+\exblock{build/diagrams/ex6-10.png}{Ex.~6-10}{\(\star\star\)}{\(\blacksquare\)}%
+\\[0.32cm]\noindent
+\exblock{build/diagrams/ex6-8.png}{Ex.~6-8}{\(\star\star\)}{\(\square\)}%
+\hfill
+\exblock{build/diagrams/ex6-11.png}{Ex.~6-11}{\(\star\)}{\(\square\)}%
+\\[0.32cm]\noindent
+\exblock{build/diagrams/ex6-9.png}{Ex.~6-9}{\(\star\)}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams/ex6-12.png}{Ex.~6-12}{\(\star\)}{\(\square\)}%
+
+\vspace*{\fill}
+\clearpage
+
+% =========================================================================
+% Solutions Page 1: Exercises 6-1 to 6-6
+% =========================================================================
+\vspace*{-0.25cm}
+\section*{Solutions}
+\addcontentsline{toc}{section}{Solutions}
+\addcontentsline{toc}{subsection}{Exercises 6-1 to 6-6}
+\vspace*{-0.10cm}
+
+\setlength{\multicolsep}{2pt}
+\begingroup
+\renewcommand{\solutioncard}[4]{%
+  \begin{minipage}{\linewidth}
+  \raggedright
+  \noindent{\large\bfseries #1}\quad\textbf{#2}\par
+  \vspace{1.2pt}
+  \noindent{\small\textit{#3}}\par
+  \vspace{1.8pt}
+  #4\par
+  \end{minipage}
+  \vspace{0.10cm}\par
+}
+\begin{multicols}{2}
+\raggedcolumns
+\raggedright
+
+\solutioncard{Ex.~6-1}{S.~Kindermann -- Black}{Bundesliga 1996}{\small
+  Black holds a large material edge, so White fights for a draw:\\
+  \textbf{1.~Qxf5+!! Rxf5\evaleq} stalemate! \ptbadge{2 points}
+}
+
+\solutioncard{Ex.~6-2}{L.~Portisch -- O.~Panno}{Madrid 1973}{\small
+  \textbf{1.~Nxh6!} (\mbox{1.~b4} \mbox{Nc6} \mbox{2.~Nxh6!\evalww} is equal) \textbf{1...Kxh6 2.~Nxg5} \ptbadge{2 points}
+  \textbf{2...Kg7} (\mbox{2...Rcf8} \mbox{3.~Nxe6+\evalww}; \mbox{2...fxg5} \mbox{3.~Bxg5+\evalww}) \textbf{3.~Nxf7 Qxf7} (White has won a rook and two pawns for two knights) \textbf{4.~b4 Nb7 5.~Bf4+\evalww} \mbox{a5} \mbox{6.~bxa5} \mbox{Ra8} \mbox{7.~a4} \mbox{bxa4} \mbox{8.~Rxa4} \mbox{Rxa5} \mbox{9.~Rb4} \mbox{Ra8} \mbox{10.~Rb6} \mbox{Nd8} \mbox{11.~Qb1} \mbox{Ra7} \mbox{12.~Kg2} \mbox{Rb7} \mbox{13.~Rxb7} \mbox{Nxb7} \mbox{14.~Qb6} \mbox{Qd7} \mbox{15.~Qc7!\evalww} (\mbox{1--0})
+}
+
+\solutioncard{Ex.~6-3}{J.~Hodgson -- A.~Yermolinsky}{Hastings 1996}{\small
+  \textbf{1...Ne5!} \ptbadge{2 points}
+  \sideline{\mbox{1...Ne7} \mbox{2.~Rg2} \mbox{Nd5} \mbox{3.~Rag1} is unclear; \mbox{1...Na5} (1 pt) gives White extra options.}
+  White resigned after \mbox{1...Ne5!}: \mbox{2.~dxe5} \mbox{Rd7+} \mbox{3.~Ke1} \mbox{Qxc3+} \mbox{4.~Kf2} \mbox{Rd2+} \mbox{5.~Kg3} \mbox{Qxe5+} \mbox{6.~Qf4} \mbox{Qxf4+} \mbox{7.~exf4} \mbox{hxg6\evalbb}. (\mbox{2.~Rag1} \mbox{Nxf3+} \mbox{3.~Kd1} \mbox{Nxg1\evalbb}; \mbox{2.~Rxf6} \mbox{Nxf3+} \mbox{3.~Kd1}).
+}
+
+\columnbreak
+
+\solutioncard{Ex.~6-4}{H.~Kmoch -- Prinz}{Amsterdam 1940}{\small
+  \textbf{1.~Rxf7+!} \ptbadge{1 point}
+  Black resigned, losing in all variations: \textbf{a)} \mbox{1...Rxf7} \mbox{2.~Nxe6+\evalww}; \textbf{b)} \mbox{1...Kg8} \mbox{2.~Nxe6\evalww}; \textbf{c)} \mbox{1...Kh6} \mbox{2.~Rxh7+} \mbox{Kxg5} \mbox{3.~h4+} (\mbox{3...Kf6} \mbox{4.~Rf1\#}; \mbox{3...Kg4} \mbox{4.~Be2+} \mbox{Rf3} \mbox{5.~Bxf3+} \mbox{Kf5} \mbox{6.~Rf7+} \mbox{Qf6} \mbox{7.~g4\#}; \mbox{3...Kf5} \mbox{4.~Rf1+} \mbox{Kg4} \mbox{5.~Be2+} \mbox{Rf3} \mbox{6.~Bxf3+} \mbox{Kf5} \mbox{7.~Be2\#}).
+}
+
+\solutioncard{Ex.~6-5}{J.~Kling}{1851}{\small
+  \textbf{1.~Qe2!} \ptbadge{1 point}
+  \textbf{1...h3} (\mbox{1...Kg3} \mbox{2.~Qg2\#}) \textbf{2.~Kh2\(\odot\)\evalww}
+}
+
+\solutioncard{Ex.~6-6}{E.~Pogosiants}{1964}{\small
+  \textbf{1.~Nd7!} (threatening mate) \ptbadge{1 point}
+  \textbf{1...Bxd3!} (\mbox{1...Be8} \mbox{2.~c3\#}) \textbf{2.~c3+!} \ptbadge{1 point}
+  White avoids stalemate and wins the bishop next move: \mbox{2...Kc4} (\mbox{2...Ke4} \mbox{3.~Nc5+\evalww}) \textbf{3.~Ne5+\evalww}.
+}
+
+\end{multicols}
+\endgroup
+
+\clearpage
+
+% =========================================================================
+% Solutions Page 2: Exercises 6-7 to 6-12 & Scoring Rubric
+% =========================================================================
+\vspace*{-0.25cm}
+\section*{Solutions (continued)}
+\addcontentsline{toc}{subsection}{Exercises 6-7 to 6-12 \& Scoring Rubric}
+\vspace*{-0.10cm}
+
+\setlength{\multicolsep}{2pt}
+\begingroup
+\renewcommand{\solutioncard}[4]{%
+  \begin{minipage}{\linewidth}
+  \raggedright
+  \noindent{\large\bfseries #1}\quad\textbf{#2}\par
+  \vspace{1.2pt}
+  \noindent{\small\textit{#3}}\par
+  \vspace{1.8pt}
+  #4\par
+  \end{minipage}
+  \vspace{0.10cm}\par
+}
+\begin{multicols}{2}
+\raggedcolumns
+\raggedright
+
+\solutioncard{Ex.~6-7}{L.~Kubbel}{1935}{\small
+  \textbf{1.~Qb2+} \ptbadge{1 point}
+  \textbf{1...Ka6! 2.~Qb8!} \ptbadge{1 point}
+  \sideline{Stronger than \mbox{2.~Qxh8?!} \mbox{Kxa7} \mbox{3.~Qxh5} \mbox{Qxd3} \mbox{4.~Qa5+} \mbox{Kb7} \mbox{5.~Qb4+} \mbox{Ka6} \mbox{6.~Qxf4} \mbox{c5\evaleq}.}
+  \textbf{2...Rxb8 3.~axb8=N+!} Winning the queen (\mbox{1--0}).
+}
+
+\solutioncard{Ex.~6-8}{F.~Bondarenko}{1940}{\small
+  \textbf{1.~Nd2!} \ptbadge{2 points}
+  \sideline{After \mbox{1.~Qc3+} \mbox{Qc2} \mbox{2.~Qe3+}, \mbox{2...Kb2}; \mbox{1.~Qxb1+} \mbox{Kxb1} \mbox{2.~Nd2+} \mbox{Kc2} \mbox{3.~Nxb3} \mbox{Kxb3} draws via \mbox{4.~Kf2} \mbox{Kc4} \mbox{5.~Kf3} \mbox{Kd5} \mbox{6.~Kg4} \mbox{Ke6} \mbox{7.~Kxh4} \mbox{Kf7\evaleq}.}
+  \textbf{1...Qxa1 2.~Nxb3+ Kb1 3.~Nxa1 Kxa1 4.~Kg2\evalww} \mbox{Kb2} \mbox{5.~Kf3} \mbox{Kc3} \mbox{6.~Kg4} \mbox{Kd4} \mbox{7.~Kxh4} \mbox{Ke5} \mbox{8.~Kg5} \mbox{Ke6} \mbox{9.~Kg6!} \mbox{Ke7} \mbox{10.~Kg7!} \mbox{Ke6} \mbox{11.~h4} \mbox{Kf5} \mbox{12.~h5} \mbox{Kg5} \mbox{13.~h6} (\mbox{1--0})
+}
+
+\solutioncard{Ex.~6-9}{B.~Gulko -- V.~Kupreichik}{Kislovodsk 1982}{\small
+  \textbf{1...e4!\evalbb} \ptbadge{1 point}
+  \sideline{\mbox{1...Qh1+} \mbox{2.~Qf1\evalmp} is less clear.}
+  \textbf{2.~Ke2} (\mbox{2.~Qc5} \mbox{Ne5!} \mbox{3.~Qxe5} \mbox{Qh1+\evalbb}) \textbf{2...Qh5+ 3.~Ke1 Ne5 4.~Qc7 Nd3+} (\mbox{0--1})
+}
+
+\columnbreak
+
+\solutioncard{Ex.~6-10}{L.~Ljubojevic -- Black}{Tilburg 1987}{\small
+  \textbf{1...Qe5+\evalbb} \ptbadge{2 points}
+  Black plans \mbox{2...c5} against the pinned d4-knight; White resigned in view of \mbox{2.~Kd3} \mbox{c5} \mbox{3.~N2f3} \mbox{Qd6\evalbb}.
+}
+
+\solutioncard{Ex.~6-11}{P.~Svidler -- V.~Anand}{Dos Hermanas 1999}{\small
+  \textbf{1.~h7 Kg7} (\mbox{1...Nd5+} \mbox{2.~Kd6} \mbox{Kg7} \mbox{3.~Kxd5} \mbox{Kxh7} \mbox{4.~Ke6\evalww}) \textbf{2.~f6+!\evalww} \ptbadge{1 point}
+}
+
+\solutioncard{Ex.~6-12}{White -- D.~Shapiro}{Philadelphia 2002}{\small
+  \textbf{1.~c6!} \ptbadge{1 point}
+  \textbf{1...dxc6} (\mbox{1...Ra6} \mbox{2.~Nb4} \mbox{Ra5} \mbox{3.~cxd7\evalww}) \textbf{2.~d7\evalww\ cxd5 3.~d8=Q Rc4+ 4.~Kd3 Re4} (\mbox{4...Rxf4} \mbox{5.~Qc7+\evalww}) \textbf{5.~h5!? gxh5 6.~Qxd5 Kg6 7.~Qg8+ Kf6 8.~g3 a5 9.~Qh7!\evalww} (\mbox{1--0})
+}
+
+\end{multicols}
+\endgroup
+
+\vspace{0.20cm}
+\noindent{\Large\bfseries Scoring}\hfill{\normalsize\itshape (Maximum score: 19 points)}
+
+\vspace{0.10cm}
+{\centering
+\renewcommand{\arraystretch}{1.28}
+\begin{tabularx}{0.96\linewidth}{>{\raggedright\arraybackslash}m{4.2cm} >{\centering\arraybackslash}m{3.2cm} >{\raggedright\arraybackslash}X}
+\toprule
+\textbf{Score} & \textbf{Classification} & \textbf{Guidance} \\
+\midrule
+16 points and above & \textbf{Excellent} & Sharp positional and tactical judgment; uneven material imbalances assessed accurately. \\
+\midrule[0.3pt]
+13 points and above & \textbf{Good} & Solid evaluation skills; continue weighing piece activity and pawn structure over raw counts. \\
+\midrule[0.3pt]
+9 points & \textbf{Pass mark} & Standard curriculum requirements achieved. \\
+\bottomrule
+\end{tabularx}\par
+}
+
+\vspace{0.15cm}
+{\centering
+\small\itshape If you scored less than 9 points, it is recommended to review the chapter and repeat the exercises solved incorrectly.\par
+}
+
+\vspace*{\fill}
+
+\end{document}
