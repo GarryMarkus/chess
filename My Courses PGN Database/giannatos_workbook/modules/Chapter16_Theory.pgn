@@ -1,0 +1,26 @@
+[Event "Trapping Pieces - Core Concept"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "16.01"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[FEN "2n3k1/8/8/8/8/8/5Q2/4K3 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Trapping Pieces Fundamentals"]
+
+{ Position given as a starting diagram.
+
+Trapping a piece means attacking an opponent's piece while simultaneously covering every single escape square so it cannot retreat safely.
+
+Here Black's knight stands marooned on the rim at c8. White plays cleanly to seal off every jump at once. [%csl Rc8][%cal Gf2c5,Gc5c8,Gc5a7,Gc5e7] }
+1. Qc5
+{ The queen attacks the knight directly while taking away a7, b6, d6, and e7—trapping it completely. [%csl Gc5][%cal Gf2c5] }
+1... Kf7 { Even if Black activates the king, the knight cannot flee. } 2. Qxc8
+{ White wins the trapped knight cleanly on the next turn. [%csl Gc8][%cal Gc5c8] }
+1-0
+
+
+
