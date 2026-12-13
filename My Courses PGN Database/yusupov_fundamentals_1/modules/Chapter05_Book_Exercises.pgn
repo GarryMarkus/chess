@@ -1,0 +1,292 @@
+[Event "Double Check - Exercise 01 (I. Nei - T. Petrosian)"]
+[Site "USSR"]
+[Date "1960.??.??"]
+[Round "5.1"]
+[White "I. Nei"]
+[Black "T. Petrosian"]
+[Result "1-0"]
+[FEN "3r1n1k/3P3p/1p3q2/2pQp3/P1P3B1/3b2R1/1P5P/6K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Decoying"]
+
+{ Exercise 5-1. White to move.
+Decoy Black's king into a lethal double check. [%csl Yh8][%cal Gd5g8,Gg4e6] }
+1. Qg8+ { !! Drawing the black king onto the open g-file. } 1... Kxg8
+{ Forced recapture. } 2. Be6+
+{ Double check from the bishop and the g3-rook! [%csl Rg8][%cal Gg4e6,Gg3g8] }
+2... Kh8 { Forced. } 3. Rg8# { Checkmate! } 1-0
+
+
+
+[Event "Double Check - Exercise 02 (Kondrakov - Gluhouski)"]
+[Site "USSR"]
+[Date "1965.??.??"]
+[Round "5.2"]
+[White "Kondrakov"]
+[Black "Gluhouski"]
+[Result "0-1"]
+[FEN "r4rk1/8/p5n1/1p3b2/2q5/2N1B1Q1/PPPR2PP/5RK1 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Decoying"]
+
+{ Exercise 5-2. Black to move.
+Entice White's king onto the f-file for a decisive double-check mate. [%csl Rf1][%cal Gc4f1,Gf5d3] }
+1... Qxf1+ { !! Sacrificing the queen to draw White's king onto f1. } 2. Kxf1
+{ Forced recapture. } 2... Bd3+
+{ Double check by the bishop and f8-rook! [%csl Rf1][%cal Gf5d3,Gf8f1] } 3. Ke1
+{ The king tries to escape (the alternative corner square meets the same fate). }
+( 3. Kg1 Rf1# { Checkmate! } ) 3... Rf1# { Checkmate! } 0-1
+
+
+
+[Event "Double Check - Exercise 03 (M. Djurkovic - L. Cserna)"]
+[Site "Wolfsberg"]
+[Date "1986.??.??"]
+[Round "5.3"]
+[White "M. Djurkovic"]
+[Black "L. Cserna"]
+[Result "1-0"]
+[FEN "r4nkr/p3b1pp/1pp1p1qB/5Q2/2BP4/2P3P1/P4P1P/4R1K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Mate by double check"]
+
+{ Exercise 5-3. White to move.
+Open lines toward Black's king and finish with mate by double check. [%csl Rg8][%cal Ge1e6,Gc4e6] }
+1. Rxe6 { !! Opening the c4-g8 diagonal decisively. } 1... Qxf5
+{ Accepting the queen walks into immediate mate. } ( 1... Qf7
+{ Attempting to hold. } 2. Rg6 hxg6 3. Qxf7+ ) ( 1... Nxe6
+{ Recapturing with the knight drops the queen. } 2. Bxe6+
+{ White wins cleanly. } ) 2. Rg6+
+{ Mate by double check from the g6-rook and c4-bishop! [%csl Rg8][%cal Ge6g6,Gc4g8] }
+1-0
+
+
+
+[Event "Double Check - Exercise 04 (S. Witkowski - Blaschack)"]
+[Site "Poland"]
+[Date "1953.??.??"]
+[Round "5.4"]
+[White "S. Witkowski"]
+[Black "Blaschack"]
+[Result "1-0"]
+[FEN "6r1/p4rk1/3RQ1n1/1pp1p1B1/2p1P3/2P3R1/P4qPK/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Mating combinations involving double check"]
+
+{ Exercise 5-4. White to move.
+Combine a queen sacrifice with two successive double checks to force mate. [%csl Rg7][%cal Ge6e5,Gg5f6] }
+1. Qxe5+
+{ !! Sacrificing the queen to drag the knight away and expose Black's king. } (
+1. Rd7
+{ A playable alternative (though less forceful than the queen sacrifice). }
+1... Rf8 ( 1... Rxd7 2. Qxd7+ Qf7 3. Bh6+ { Winning cleanly. } ) ) 1... Nxe5
+{ Accepting the sacrifice. } ( 1... Kf8 2. Rd8# ) ( 1... Rf6 2. Bxf6+
+{ Winning cleanly. } ) 2. Bf6+
+{ ! First double check from the bishop and g3-rook. } ( 2. Bh6+
+{ ?! Checking on h6 misses the forced mate. } 2... Kh8
+{ Black escapes the worst. } ) 2... Kh6
+{ Forced away from the g-file (retreating to f8 drops the rook on the back rank). }
+( 2... Kf8 3. Rd8# ) 3. Bg7+
+{ !! Another double check from the bishop and d6-rook! } 3... Kh5 { Forced. }
+4. Rh6# { Checkmate! } 1-0
+
+
+
+[Event "Double Check - Exercise 05 (O. Linder - A. Kruglikov)"]
+[Site "Moscow"]
+[Date "1965.??.??"]
+[Round "5.5"]
+[White "O. Linder"]
+[Black "A. Kruglikov"]
+[Result "1-0"]
+[FEN "rnb1k2r/pp2ppbp/2p5/3Q4/8/5N2/P1qB1PPP/3RKB1R w Kkq - 0 11"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Decoying"]
+
+{ Position given as a starting diagram.
+
+Exercise 5-5. White to move.
+Black just played on c6; punish the uncastled king with a familiar decoy combination. [%csl Re8][%cal Gd5d8,Gd2a5] }
+11. Qd8+
+{ !! A brilliant decoy; Black resigned here in view of the forced double-check mate. }
+11... Kxd8 { Forced recapture. } 12. Ba5+
+{ Double check from the bishop and d1-rook! } 12... Ke8 { Only move. } 13. Rd8#
+{ Checkmate! } 1-0
+
+
+
+[Event "Double Check - Exercise 06 (R. Ponomarev - Pugacev)"]
+[Site "USSR"]
+[Date "1989.??.??"]
+[Round "5.6"]
+[White "R. Ponomarev"]
+[Black "Pugacev"]
+[Result "0-1"]
+[FEN "r2r2k1/5p2/3p2p1/1N2p1q1/2P2n1p/4N1n1/5RPP/3RQBK1 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Mating combinations involving double check"]
+
+{ Exercise 5-6. Black to move.
+Blast open the g-file and finish with a knight-and-queen double check. [%csl Rg1][%cal Gf4h3,Gg3e2,Gg5g1] }
+1... Nh3+ { !! Sacrificing the knight to rip open the g-file. } 2. gxh3
+{ Forced recapture. } 2... Ne2+
+{ Double check by the knight and the g5-queen! } 3. Kh1 { Forced. } 3... Qg1#
+{ Checkmate! } 0-1
+
+
+
+[Event "Double Check - Exercise 07 (Mabs - Alexander)"]
+[Site "London"]
+[Date "1961.??.??"]
+[Round "5.7"]
+[White "Mabs"]
+[Black "Alexander"]
+[Result "1-0"]
+[FEN "r1b2r1k/pp3ppp/2n2NpB/q2pQ3/8/7P/PPP3P1/2KR3R w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Decoying"]
+
+{ Exercise 5-7. White to move.
+Decoy Black's king and hunt it down with double check and queen checks. [%csl Rh8][%cal Gh6g7,Gf6e8,Ge5g7] }
+1. Bxg7+ { !! Pulling Black's king out to g7. } 1... Kxg7 { Forced. } 2. Ne8+
+{ Double check from the knight and queen! } 2... Kh6
+{ Trying to run (retreating to the back rank allows immediate mate on g7). } (
+2... Kg8 3. Qg7# { Checkmate! } ) 3. Qf4+ { Continuing the king hunt. } 3... g5
+{ Blocking the check. } ( 3... Kh5 4. Nf6# { Checkmate! } ) 4. Qf6+
+{ Driving the king onto the edge. } 4... Kh5 { Only move. } 5. Ng7+
+{ Forcing the king to h4, after which Black resigned in view of queen mate on f2. }
+5... Kh4 { Forced. } 6. Qf2# { Checkmate! } 1-0
+
+
+
+[Event "Double Check - Exercise 08 (R. Reti - S. Tartakower)"]
+[Site "Vienna - Paris"]
+[Date "1910.??.??"]
+[Round "5.8"]
+[White "R. Reti"]
+[Black "S. Tartakower"]
+[Result "1-0"]
+[FEN "rnb1kb1r/pp3ppp/2p5/4q3/4n3/3Q4/PPPB1PPP/2KR1BNR w kq - 0 9"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Decoying"]
+
+{ Position given as a starting diagram.
+
+Exercise 5-8. White to move.
+A famous position where Black has just captured on e4. Exploit the uncastled king! [%csl Re8][%cal Gd3d8,Gd2g5] }
+9. Qd8+ { !! A striking queen sacrifice along the d-file. } 9... Kxd8
+{ Forced recapture. } 10. Bg5+
+{ Double check! Black resigned here as both king retreats lead to mate on d8. }
+10... Ke8 { Forced (the c7-square permits bishop mate). } ( 10... Kc7 11. Bd8#
+{ Checkmate! } ) 11. Rd8# { Checkmate! } 1-0
+
+
+
+[Event "Double Check - Exercise 09 (V. Vukovic - Deutsch)"]
+[Site "Zagreb"]
+[Date "1920.??.??"]
+[Round "5.9"]
+[White "V. Vukovic"]
+[Black "Deutsch"]
+[Result "1-0"]
+[FEN "r1b1k2r/ppp3pp/1qp5/2b1Pp2/3Qn3/5N2/PPPBNPPP/3RK2R w Kkq - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Decoying"]
+
+{ Exercise 5-9. White to move.
+Execute the familiar decoy sacrifice and finish off the exposed king with knight checks. [%csl Re8][%cal Gd4d8,Gd2g5] }
+1. Qd8+ { !! Classic decoy sacrifice on d8. } 1... Kxd8 { practically forced. }
+( 1... Kf7 2. e6+ Kxe6 { White continues cleanly. } ( 2... Bxe6 3. Ne5# ) (
+2... Kg6 3. Nf4+ Kh6 4. Qh4# ) 3. Nf4+ Kf7 4. Ne5# ) 2. Bg5+ { Double check! }
+2... Ke8 { Forced. } 3. Rd8+ { Chasing the king toward the kingside. } 3... Kf7
+{ Only move. } 4. e6+ { ! Opening lines for the f3-knight and e2-knight. } 4...
+Kxe6 { Forced capture. } ( 4... Kg6 5. Nf4# { Checkmate! } ) ( 4... Bxe6 5.
+Ne5# { Checkmate! } ) 5. Nf4+ { Driving the king back. } 5... Kf7
+{ Only square. } 6. Ne5# { Checkmate! } 1-0
+
+
+
+[Event "Double Check - Exercise 10 (A. Chistiakov - W. Kogan)"]
+[Site "Moscow - Zagreb"]
+[Date "1933.??.??"]
+[Round "5.10"]
+[White "A. Chistiakov"]
+[Black "W. Kogan"]
+[Result "0-1"]
+[FEN "3rk2r/pp3ppp/6n1/2Qnp3/8/P1Pq4/R3NPPP/2B1K2R b Kk - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Decoying"]
+
+{ Exercise 5-10. Black to move.
+Decoy White's king onto the open d-file for an immediate double-check mate. [%csl Re1][%cal Gd3d1,Gd5e3] }
+1... Qd1+
+{ !! White resigned in view of the forced double check and back-rank mate. } 2.
+Kxd1 { Forced recapture. } 2... Ne3+
+{ Double check by the knight and d8-rook! } 3. Ke1 { Only move. } 3... Rd1#
+{ Checkmate! } 0-1
+
+
+
+[Event "Double Check - Exercise 11 (A. Cramer - P. Zilverberg)"]
+[Site "Leeuwarden"]
+[Date "1992.??.??"]
+[Round "5.11"]
+[White "A. Cramer"]
+[Black "P. Zilverberg"]
+[Result "1-0"]
+[FEN "r2q1rk1/pb3pbp/np4pQ/3p4/2PN4/P2BP3/1B3PPP/R3K2R w KQ - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Decoying"]
+
+{ Exercise 5-11. White to move.
+Surrender the queen on g7 to pull Black's king into a decisive double check. [%csl Rg8][%cal Gh6g7,Gd4f5,Gb2g7] }
+1. Qxg7+ { !! A brilliant decoy sacrifice. } 1... Kxg7 { Forced recapture. } 2.
+Nf5+ { Double check from the knight and the b2-bishop! } 2... Kg8
+{ Only move. } 3. Nh6# { Checkmate! } 1-0
+
+
+
+[Event "Double Check - Exercise 12 (S. Tarrasch - A. Alekhine)"]
+[Site "Bad Pistyan"]
+[Date "1922.??.??"]
+[Round "5.12"]
+[White "S. Tarrasch"]
+[Black "A. Alekhine"]
+[Result "0-1"]
+[FEN "3r3k/6p1/3b4/2pb2qp/8/1P2Pr1P/1B1pQPP1/R2N1NK1 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Book Exercises"]
+[Topic "Mating combinations involving double check"]
+
+{ Exercise 5-12. Black to move.
+Draw White's king into the corner via a windmill of three consecutive double checks! [%csl Rg1][%cal Gg5g2,Gd5g2] }
+1... Qxg2+ { !! Drawing White's king onto the exposed light square. } 2. Kxg2
+{ Forced. } 2... Rg3+ { First double check! } 3. Kh2 { Forced. } 3... Rg2+
+{ Second double check! } 4. Kh1 { Forced. } 4... Rh2+ { Third double check! }
+5. Kg1 { Forced. } 5... Rh1# { Checkmate! } 0-1
+
+
+

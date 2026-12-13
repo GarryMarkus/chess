@@ -1,0 +1,271 @@
+[Event "Double Check - Mate by Double Check (Diagram 5-1)"]
+[Site "USA"]
+[Date "1855.??.??"]
+[Round "5.T1"]
+[White "A. Meek"]
+[Black "N.N."]
+[Result "1-0"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Mate by double check"]
+
+{ A double check is a simultaneous attack in which two pieces give check at the same time via a discovered check. Because the defending king must move, double checks frequently decide the game in a single stroke. }
+1. e4 e5 2. f4 exf4 3. Nf3 d5 4. Nc3 dxe4 5. Nxe4 Bg4 6. Qe2 Bxf3
+{ ?? Critical mistake: Black overlooks the lethal discovered double check. [%csl Re8,Ye2][%cal Ge4f6,Ge2e8] }
+7. Nf6#
+{ Mate by double check! Both the f6-knight and the e2-queen check the black king simultaneously. [%csl Re8][%cal Gf6e8,Ge2e8] }
+1-0
+
+
+
+[Event "Double Check - Decisive Counterstroke (Diagram 5-2)"]
+[Site "West German Ch"]
+[Date "1950.??.??"]
+[Round "5.T2"]
+[White "H. Lohmann"]
+[Black "R. Teschner"]
+[Result "0-1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Mate by double check"]
+
+{ Players expecting a routine queen retreat often fall victim to an unexpected double-check checkmate. }
+1. e4 e6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nd7 5. Nf3 Ngf6 6. Nfg5 Be7 7. Nxf7 Kxf7
+8. Ng5+ Kg8 9. Nxe6 Qe8 10. Nxc7
+{ ?? A classic mistake: White expects Black to move the attacked queen. [%csl Re1,Ye8][%cal Gf8b4,Ge8e1] }
+10... Bb4#
+{ Checkmate by double check from the bishop on b4 and the queen on e8! [%csl Re1][%cal Gb4e1,Ge8e1] }
+0-1
+
+
+
+[Event "Double Check - Classic Decoy Combination (Diagram 5-3)"]
+[Site "Paris"]
+[Date "1864.??.??"]
+[Round "5.T3"]
+[White "Maczuski"]
+[Black "Kolisch"]
+[Result "1-0"]
+[FEN "r1b1k2r/ppp2ppp/2p5/8/3Qn1q1/8/PPPB2PP/2KR1B1R w kq - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Decoying"]
+
+{ Position given as a starting diagram.
+
+Because a double check forces the opponent to move the king, you can even place a checking piece directly en prise. This classic decoy sacrifice prepares a fatal double check. [%csl Ye8][%cal Gd4d8,Gd1d8,Gd2g5] }
+1. Qd8+
+{ !! A classic decoy sacrifice drawing Black's king onto the open d-file. [%csl Gd8][%cal Gd4d8] }
+1... Kxd8 { Forced recapture onto the d-file. } 2. Bg5+
+{ Double check! Both the g5-bishop and the d1-rook check Black's king. [%csl Gd8][%cal Gg5d8,Gd1d8] }
+2... Ke8 { Forced king retreat. } 3. Rd8# { Checkmate! [%csl Ge8][%cal Gd1d8] }
+1-0
+
+
+
+[Event "Double Check - Repeating Double Checks (Diagram 5-4)"]
+[Site "Podjebrad"]
+[Date "1936.??.??"]
+[Round "5.T4"]
+[White "P. Frydman"]
+[Black "V. Vukovic"]
+[Result "1-0"]
+[FEN "r2q3k/5rp1/1np4p/3pBb2/3P4/4PP1P/PPQ4K/1B2R1R1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Mating combinations involving double check"]
+
+{ Position given as a starting diagram.
+
+White breaks open the long diagonal toward Black's king to unleash a series of discovered and double checks. [%csl Rh8][%cal Gg1g7,Ge5h8] }
+1. Rxg7 { !! Breaking open the e5-h8 diagonal. [%csl Gg7][%cal Gg1g7] } ( 1.
+Qxf5 { Much less forcing than the rook sacrifice. } 1... Rxf5 2. Bxf5 Qf8
+{ White only holds a slight advantage. } ) 1... Bxc2
+{ Capturing White's queen fails to avert disaster. } ( 1... Rxg7
+{ Accepting the rook is immediately hopeless. } 2. Qxf5
+{ Decisive material and attacking advantage. } ) 2. Rg6+
+{ ! Uncovering check from the e5-bishop while attacking the king. [%csl Rh8][%cal Ge5h8] }
+( 2. Rxf7+ { Checking immediately is imprecise. } 2... Kg8 3. Rg7+ Kf8 4. Bxc2
+{ Much less clear. } ) 2... Kh7 { Trying to block along the sixth rank. } (
+2... Rf6 { Interposing along the diagonal. } 3. Bxf6+ Kh7 4. Bxc2
+{ Winning decisively. } ) 3. Bxc2
+{ ! Maintaining overwhelming discovered-check threats along the dark squares. }
+3... Nc4 { Black has no satisfactory defense against the discovered check. } (
+3... h5 { Attempting to contest the g-file. } 4. Reg1
+{ White achieves a winning attack. } ) 4. Rg7+
+{ First double check! [%csl Rh7][%cal Gg7h7,Ge5h7] } 4... Kh8
+{ Forced corner retreat. } 5. Rh7+ { Second double check! } 5... Kg8
+{ Forced. } 6. Rh8# { Checkmate! } 1-0
+
+
+
+[Event "Double Check - Forced Mate in Six (Diagram 5-5)"]
+[Site "Ribeirao Pre"]
+[Date "1949.??.??"]
+[Round "5.T5"]
+[White "L. Engels"]
+[Black "R. Cardoso"]
+[Result "1-0"]
+[FEN "2r1b1k1/p1q1brpp/1p2p1QB/4p3/4N3/2PBR3/P4PPP/6K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Decoying"]
+
+{ Position given as a starting diagram.
+
+White has a forced checkmate in six moves by decoying Black's king onto the d3-h7 diagonal. [%csl Yh7][%cal Gg6h7,Gd3h7] }
+1. Qxh7+ { !! Enticing the black king onto the d3-h7 diagonal. } 1... Kxh7
+{ practically forced. } ( 1... Kf8 2. Qh8# { Immediate mate. } ) 2. Nf6+
+{ ! Double check from the knight and the d3-bishop! [%csl Rh7][%cal Ge4f6,Gd3h7] }
+2... Kh8 { Stepping into the corner. } ( 2... Kxh6 3. Rh3+ Kg5 4. Rg3+ Kxf6
+{ All king retreats succumb at once. } ( 4... Kh4 5. Rg4# ) ( 4... Kf4 5. Rg4#
+) ( 4... Kh6 5. Rg6# ) 5. Rg6# ) 3. Bxg7+ { ! Keeping the mating net tight. }
+3... Kxg7 { The king enters the open g-file. } ( 3... Rxg7
+{ Allows an equally forced mate along the h-file. } 4. Rh3+ Bh5 5. Rxh5+ Rh7 6.
+Rxh7# ) 4. Rg3+ { ! Checking along the g-file. } 4... Kxf6
+{ Capturing the knight. } ( 4... Kf8 5. Rg8# ) ( 4... Kh8 5. Rg8# ) ( 4... Kh6
+5. Rg6# ) 5. Rg6# { Checkmate! } 1-0
+
+
+
+[Event "Double Check - Mating Combination (Diagram 5-6)"]
+[Site "Hungary"]
+[Date "1979.??.??"]
+[Round "5.T6"]
+[White "Sugar"]
+[Black "Vegh"]
+[Result "0-1"]
+[FEN "8/5k2/2R1bnpp/2q2p2/5P2/4PB2/3R1KPP/8 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Mating combinations involving double check"]
+
+{ Position given as a starting diagram.
+
+Black launches an imaginative queen sacrifice ending in a double-check mate. [%csl Rf2][%cal Gf6g4,Gc5f2] }
+1... Ng4+ { ! Attacking the king while diverting White's forces. } 2. Kg3
+{ Declining the knight to stay active. } ( 2. Bxg4
+{ Accepting the knight drops the rook. } 2... Qxc6 { Black wins cleanly. } )
+2... Qxe3 { Threatening a decisive breakthrough. } 3. Re2
+{ Defending against immediate threats, overlooking Black's tactical preparation. }
+3... Qxf4+ { !! Decoy sacrifice forcing the king onto an exposed square. } 4.
+Kxf4 { Forced recapture. } 4... g5+ { Driving the king deeper into the net. }
+5. Kg3 { Forced. } 5... f4+ { Continuing the pawn hunt. } 6. Kh3
+{ Only square. } 6... Nf2#
+{ Checkmate following the lethal discovered checks along the dark squares. }
+0-1
+
+
+
+[Event "Double Check - Kingside Sacrifices (Diagram 5-7)"]
+[Site "Friendly game"]
+[Date "????.??.??"]
+[Round "5.T7"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[FEN "r4r1k/1bp4p/p3Pp1B/1pb2P1Q/7N/1P2p1PK/P6P/q7 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Mating combinations involving double check"]
+
+{ Position given as a starting diagram.
+
+White weaves a mating net around the black king using a knight sacrifice followed by a double check. [%csl Rh8][%cal Gh4g6] }
+1. Ng6+ { !! Tearing open the kingside. } 1... hxg6 { Practically forced. } 2.
+fxg6 { Now White threatens a discovered check followed by queen mate on h7. } (
+2. Bg7+ { Immediate bishop check only leads to perpetual check. } 2... Kxg7 3.
+Qxg6+ Kh8 4. Qh6+ Kg8 5. Qg6+ { Perpetual draw. } ) 2... Qf1+
+{ Black delivers a spite check and tries to defend the h7-square. } 3. Kh4
+{ Stepping out of check. } 3... Qf3 { Covering the kingside diagonals. } 4.
+Bg7+
+{ !! Double check by the g7-bishop and the h5-queen along the open h-file! [%csl Rh8][%cal Gh6g7,Gh5h8] }
+4... Kxg7 { Forced recapture. } 5. Qh7# { Checkmate! } 1-0
+
+
+
+[Event "Double Check - Beware of the Double Check (Diagram 5-8)"]
+[Site "Paris"]
+[Date "1900.??.??"]
+[Round "5.T8"]
+[White "Disti"]
+[Black "Rozsypal"]
+[Result "1-0"]
+[FEN "r1b1kb1r/pp2nppp/2pQ4/6B1/2B1P3/2N5/PPq2PPP/R3K2R w KQkq - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Decoying"]
+
+{ Position given as a starting diagram.
+
+White prepares the familiar back-rank queen decoy while Black greedily goes pawn hunting. [%csl Re8][%cal Ga1d1,Gd6d8] }
+1. Rd1 { ! Threatening immediate checkmate on d8. } 1... Qxc3+
+{ Grabbing a knight with check. } ( 1... Bg4
+{ A stronger defense challenging the d-file. } ) 2. Bd2
+{ ! Blocking check calmly; Black ignores the danger. } 2... Qxc4
+{ ?? Walking straight into the famous decoy combination. } ( 2... Nd5
+{ Black needed to block the file cleanly. } 3. Bxc3 Bxd6 4. exd5
+{ White retains a clear advantage. } ) 3. Qd8+
+{ !! Decoying the king onto the d-file. } 3... Kxd8 { Forced recapture. } 4.
+Ba5+ { Double check! [%csl Rd8][%cal Gd2a5,Gd1d8] } 4... Ke8 { Forced. } 5.
+Rd8# { Checkmate! } 1-0
+
+
+
+[Event "Double Check - Surviving the Double Check (Diagram 5-9)"]
+[Site "Aeroflot Open, Moscow"]
+[Date "2003.??.??"]
+[Round "5.T9"]
+[White "A. Dreev"]
+[Black "Black"]
+[Result "1-0"]
+[FEN "2r4k/4Q1pp/3P4/8/3q4/1B6/P4nPP/5RK1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Defense against double check"]
+
+{ Position given as a starting diagram.
+
+Although a double check is a dangerous weapon, careful defense can neutralize even a smothered-mate motif. [%csl Rg1][%cal Gg2g3] }
+1. g3 { ! White survives the double check threat cleanly. } ( 1. h3
+{ ?! Less accurate. } 1... Ne4+ 2. Kh2 Qxd6+ 3. Qxd6 Nxd6
+{ White holds only a slight advantage. } ) ( 1. d7
+{ ?? Falling into a forced smothered mate. } 1... Nh3+ 2. Kh1 Qg1+ 3. Rxg1 Nf2#
+) ( 1. Rxf2 { ?? Losing to the back-rank tactic. } 1... Rc1+ ) 1... Nh3+
+{ Giving double check anyway. } ( 1... Ne4+
+{ !? Trying to keep the king on the back rank. } 2. Kh1 Nf6 3. Kg2
+{ White remains winning. } ) 2. Kg2
+{ White escapes safely and wins with the powerful passed d-pawn. } 1-0
+
+
+
+[Event "Double Check - Decoy Checkmate (Diagram 5-10)"]
+[Site "Training Position"]
+[Date "1998.??.??"]
+[Round "5.T10"]
+[White "White"]
+[Black "Black"]
+[Result "0-1"]
+[FEN "r5k1/pb1p2pp/1p2p3/1N1nn3/P2N4/5qP1/1P2PP1P/R2Q1RK1 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Decoying"]
+
+{ Position given as a starting diagram.
+
+Black to move. Sacrifice to pull the white king onto the long diagonal, setting up a decisive double-check mate. [%csl Rg1][%cal Gf3g2,Gb7g2] }
+1... Qg2+ { !! Decoying White's king onto the h1-a8 diagonal. } 2. Kxg2
+{ Forced recapture. } 2... Nf4+
+{ Double check from the b7-bishop and f4-knight! [%csl Rg2][%cal Gd5f4,Gb7g2] }
+3. Kg1 { Forced. } 3... Nh3# { Checkmate! } 0-1
+
+
+
