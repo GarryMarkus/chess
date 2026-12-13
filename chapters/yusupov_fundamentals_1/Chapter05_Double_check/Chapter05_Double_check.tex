@@ -1,0 +1,604 @@
+\documentclass[12pt,twoside]{article}
+\usepackage[a4paper, margin=2.0cm]{geometry}
+\usepackage{fontspec}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+\usepackage{tocloft}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{tcolorbox}
+\usepackage{chess_macros}
+
+\raggedright
+\pagestyle{plain}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\renewcommand{\theorydiagramscale}{0.86\linewidth}
+\renewcommand{\theorythreedscale}{0.70\linewidth}
+\renewcommand{\diagramscale}{0.82\linewidth}
+\setlength{\columnsep}{1.2cm}
+
+% Keep point badge right-aligned on move line
+\renewcommand{\ptbadge}[1]{\unskip\nobreak\hspace*{0.6em}\hspace*{\fill}\mbox{\textbf{(#1)}}}
+
+% Enhanced Table of Contents geometry & dotted leaders
+\setcounter{tocdepth}{3}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftsubsecleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftsubsubsecleader}{\cftdotfill{\cftdotsep}}
+\setlength{\cftbeforesecskip}{8pt plus 2pt minus 1pt}
+\setlength{\cftbeforesubsecskip}{4pt plus 1pt minus 1pt}
+\setlength{\cftbeforesubsubsecskip}{1.5pt}
+\renewcommand{\cftsecfont}{\bfseries}
+\renewcommand{\cftsubsecfont}{\normalfont}
+\renewcommand{\cftsubsubsecfont}{\small\normalfont}
+\renewcommand{\cftsubsubsecpagefont}{\small\normalfont}
+\setlength{\cftsecindent}{0pt}
+\setlength{\cftsubsecindent}{1.2em}
+\setlength{\cftsubsubsecindent}{2.8em}
+
+\begin{document}
+
+\begin{titlepage}
+    \centering
+    \vspace*{7.5cm}
+    {\Huge \textbf{Chapter 05: Double check}\par}
+    \vspace{1.5cm}
+    {\Large Garry Markus\par}
+    \vfill
+\end{titlepage}
+
+\clearpage
+\pagenumbering{roman}
+\tableofcontents
+\clearpage
+
+\pagenumbering{arabic}
+\setcounter{page}{1}
+
+% =========================================================================
+% Theory Page 1: Mate by Double Check (Diagrams 5-1 and 5-2)
+% =========================================================================
+\section*{Chapter 05: Double check}
+\addcontentsline{toc}{section}{Double check}
+
+A \textit{double check} is a simultaneous attack in which two pieces give check to the opposing king at the same time. This special form of double attack can only be achieved through a discovered check. Because the defending side cannot capture two checking pieces or block two rays in one move, the only legal reply is a king move---making double-check combinations extraordinarily forcing and dangerous.
+
+\vspace{0.12cm}
+\subsection*{Mate by double check}
+\addcontentsline{toc}{subsection}{Mate by double check}
+
+\addcontentsline{toc}{subsubsection}{Diagram 5-1: A.~Meek -- N.N. (USA 1855)}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/5-1.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{Diagram 5-1 \evalww}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{A.~Meek -- N.N.}\\[0.02cm]
+  {\scriptsize USA 1855}\\[0.06cm]
+  {\small
+  \mbox{1.~e4} \mbox{e5} \mbox{2.~f4} \mbox{exf4} \mbox{3.~Nf3} \mbox{d5} \mbox{4.~Nc3} \mbox{dxe4} \mbox{5.~Nxe4} \mbox{Bg4} \mbox{6.~Qe2} \mbox{Bxf3??}\\[0.06cm]
+  Black has completely overlooked the hidden discovered double check:\\[0.06cm]
+  \textbf{7.~Nf6\#} (\mbox{1--0})\\[0.06cm]
+  Both the f6-knight and the e2-queen check the black king simultaneously, and every escape square is covered.
+  }
+\end{minipage}
+
+\vspace{0.30cm}
+\addcontentsline{toc}{subsubsection}{Diagram 5-2: H.~Lohmann -- R.~Teschner (1950)}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/5-2.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{Diagram 5-2 \evalbb}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{H.~Lohmann -- R.~Teschner}\\[0.02cm]
+  {\scriptsize West German Championship 1950}\\[0.06cm]
+  {\small
+  \mbox{1.~e4} \mbox{e6} \mbox{2.~d4} \mbox{d5} \mbox{3.~Nc3} \mbox{dxe4} \mbox{4.~Nxe4} \mbox{Nd7} \mbox{5.~Nf3} \mbox{Ngf6} \mbox{6.~Nfg5} \mbox{Be7} \mbox{7.~Nxf7} \mbox{Kxf7} \mbox{8.~Ng5+} \mbox{Kg8} \mbox{9.~Nxe6} \mbox{Qe8} \mbox{10.~Nxc7??}\\[0.06cm]
+  A classic oversight: White was only expecting a queen move.\\[0.06cm]
+  \textbf{10...Bb4\#} (\mbox{0--1})\\[0.06cm]
+  Because the e1-king is in double check from b4 and e8, the c2-pawn and knight cannot intervene.
+  }
+\end{minipage}
+
+\vspace*{\fill}
+\clearpage
+
+% =========================================================================
+% Theory Page 2: Decoying & Mating Combinations (Diagrams 5-3, 5-4, 5-5)
+% =========================================================================
+\subsection*{Mating combinations involving double check}
+\addcontentsline{toc}{subsection}{Mating combinations involving double check}
+
+Because the opponent must move the king in reply to a double check, an attacking piece can even be placed directly \textit{en prise} to force the king onto a fatal line or diagonal.
+
+\vspace{0.14cm}
+\addcontentsline{toc}{subsubsection}{Diagram 5-3: Maczuski -- Kolisch (Paris 1864)}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorythreedscale}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/5-3.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{Diagram 5-3 \evalww}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{Maczuski -- Kolisch}\\[0.02cm]
+  {\scriptsize Paris 1864}\\[0.04cm]
+  {\small
+  \textbf{1.~Qd8+!!}\\
+  A classic decoy sacrifice preparing a lethal double check.\\
+  \textbf{1...Kxd8 2.~Bg5+ Ke8 3.~Rd8\#} (\mbox{1--0})
+  }
+\end{minipage}
+
+\vspace{0.16cm}
+\addcontentsline{toc}{subsubsection}{Diagram 5-4: P.~Frydman -- V.~Vukovic (Podjebrad 1936)}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorythreedscale}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/5-4.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{Diagram 5-4 \evalww}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{P.~Frydman -- V.~Vukovic}\\[0.02cm]
+  {\scriptsize Podjebrad 1936}\\[0.04cm]
+  {\small
+  \textbf{1.~Rxg7!!} Breaking open the e5--h8 diagonal.
+  \sideline{\mbox{1.~Qxf5} \mbox{Rxf5} \mbox{2.~Bxf5} \mbox{Qf8\evalpm} is far less strong.}
+  \textbf{1...Bxc2} (\mbox{1...Rxg7} \mbox{2.~Qxf5+\evalww}) \textbf{2.~Rg6+!}\\
+  \sideline{\mbox{2.~Rxf7+} \mbox{Kg8} \mbox{3.~Rg7+} \mbox{Kf8} \mbox{4.~Bxc2} is less accurate.}
+  \textbf{2...Kh7} (\mbox{2...Rf6} \mbox{3.~Bxf6+} \mbox{Kh7} \mbox{4.~Bxc2!\evalww}) \textbf{3.~Bxc2! Nc4}\\
+  \sideline{If \mbox{3...h5}, then \mbox{4.~Reg1\evalww}. Now White gives two double checks:}
+  \textbf{4.~Rg7+ Kh8 5.~Rh7+ Kg8 6.~Rh8\#} (\mbox{1--0})
+  }
+\end{minipage}
+
+\vspace{0.16cm}
+\addcontentsline{toc}{subsubsection}{Diagram 5-5: L.~Engels -- R.~Cardoso (1949)}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorythreedscale}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/5-5.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{Diagram 5-5 \evalww}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{L.~Engels -- R.~Cardoso}\\[0.02cm]
+  {\scriptsize Ribeirao Pre 1949}\\[0.04cm]
+  {\small
+  White forces mate in six moves by decoying the king:\\
+  \textbf{1.~Qh7+!!} (\mbox{1...Kf8} \mbox{2.~Qh8\#}) \textbf{1...Kxh7 2.~Nf6+!}\\
+  \sideline{Double check. If \mbox{2...Kxh6}, \mbox{3.~Rh3+} \mbox{Kg5} \mbox{4.~Rg3+} \mbox{Kxf6} (\mbox{4...Kh4} \mbox{5.~Rg4\#}; \mbox{4...Kf4} \mbox{5.~Rg4\#}; \mbox{4...Kh6} \mbox{5.~Rg6\#}) \mbox{5.~Rg6\#}.}
+  \textbf{2...Kh8 3.~Bxg7+! Kxg7}\\
+  \sideline{Or \mbox{3...Rxg7} \mbox{4.~Rh3+} \mbox{Bh5} \mbox{5.~Rxh5+} \mbox{Rh7} \mbox{6.~Rxh7\#}.}
+  \textbf{4.~Rg3+! Kxf6} (\mbox{4...Kf8} \mbox{5.~Rg8}; \mbox{4...Kh8} \mbox{5.~Rg8\#}; \mbox{4...Kh6} \mbox{5.~Rg6\#}) \textbf{5.~Rg6\#} (\mbox{1--0})
+  }
+\end{minipage}
+
+\vspace*{\fill}
+\clearpage
+
+% =========================================================================
+% Theory Page 3: Tactical Combinations & Traps (Diagrams 5-6, 5-7, 5-8)
+% =========================================================================
+\subsection*{Decoying and traps}
+\addcontentsline{toc}{subsection}{Decoying and traps}
+
+\addcontentsline{toc}{subsubsection}{Diagram 5-6: Sugar -- Vegh (Hungary 1979)}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorythreedscale}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/5-6.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{Diagram 5-6 \evalbb}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{Sugar -- Vegh}\\[0.02cm]
+  {\scriptsize Hungary 1979}\\[0.04cm]
+  {\small
+  \textbf{1...Ng4+! 2.~Kg3} (\mbox{2.~Bxg4} \mbox{Qxc6\evalbb}) \textbf{2...Qxe3 3.~Re2}\\
+  What lethal decoy has Black prepared here?\\
+  \textbf{3...Qxf4+!! 4.~Kxf4 g5+ 5.~Kg3 f4+ 6.~Kh3 Nf2\#} (\mbox{0--1})\\[0.02cm]
+  A decisive combination driven by discovered checks along the dark squares.
+  }
+\end{minipage}
+
+\vspace{0.18cm}
+\addcontentsline{toc}{subsubsection}{Diagram 5-7: Friendly game}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorythreedscale}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/5-7.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{Diagram 5-7 \evalww}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{Friendly game}\\[0.04cm]
+  {\small
+  \textbf{1.~Ng6+!! hxg6 2.~fxg6} Threatening a discovered check followed by \mbox{Qh7\#}.
+  \sideline{The immediate \mbox{2.~Bg7+} only leads to a perpetual draw: \mbox{2...Kxg7} \mbox{3.~Qxg6+} \mbox{Kh8} \mbox{4.~Qh6+} \mbox{Kg8} \mbox{5.~Qg6+\evaleq}.}
+  \textbf{2...Qf1+ 3.~Kh4 Qf3} Black defends, but White finishes with a double check:\\
+  \textbf{4.~Bg7+!! Kxg7 5.~Qh7\#} (\mbox{1--0})
+  }
+\end{minipage}
+
+\vspace{0.18cm}
+\addcontentsline{toc}{subsubsection}{Diagram 5-8: Disti -- Rozsypal (Paris 1900)}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorythreedscale}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/5-8.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{Diagram 5-8 \evalww}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{Disti -- Rozsypal}\\[0.02cm]
+  {\scriptsize Paris 1900}\\[0.04cm]
+  {\small
+  Beware of hidden back-rank decoy combinations:\\
+  \textbf{1.~Rd1!} Threatening \mbox{Qd8\#}. \textbf{1...Qxc3+} (\mbox{1...Bg4!?}) \textbf{2.~Bd2! Qxc4??}\\
+  Black misses the tactical trap. Better was \mbox{2...Nd5} \mbox{3.~Bxc3} \mbox{Bxd6} \mbox{4.~exd5\evalpm}.\\
+  \textbf{3.~Qd8+!! Kxd8 4.~Ba5+ Ke8 5.~Rd8\#} (\mbox{1--0})
+  }
+\end{minipage}
+
+\vspace*{\fill}
+\clearpage
+
+% =========================================================================
+% Theory Page 4: Defense Against Double Check & Summary (Diagrams 5-9, 5-10)
+% =========================================================================
+\addcontentsline{toc}{subsubsection}{Diagram 5-9: A.~Dreev -- Black (Moscow 2003)}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/5-9.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{Diagram 5-9 \evalww}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{A.~Dreev -- Black}\\[0.02cm]
+  {\scriptsize Aeroflot Open, Moscow 2003}\\[0.05cm]
+  {\small
+  Although a double check is a dangerous weapon, it does not always win---calm defense can neutralize the threat.\\
+  \textbf{1.~g3!}\\
+  \sideline{\mbox{1.~h3?!} \mbox{Ne4+} \mbox{2.~Kh2} \mbox{Qxd6+} \mbox{3.~Qxd6} \mbox{Nxd6\evalpm} is less accurate, and \mbox{1.~d7??} \mbox{Nh3+} \mbox{2.~Kh1} \mbox{Qg1+} \mbox{3.~Rxg1} \mbox{Nf2\#} loses, as does \mbox{1.~Rxf2??} \mbox{Rc1+\evalbb}.}
+  \textbf{1...Nh3+} (\mbox{1...Ne4+!?} \mbox{2.~Kh1} \mbox{Nf6} \mbox{3.~Kg2\evalww}) \textbf{2.~Kg2\evalww} (\mbox{1--0})
+  }
+\end{minipage}
+
+\vspace{0.25cm}
+\addcontentsline{toc}{subsubsection}{Diagram 5-10: Chandler (1998)}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams/5-10.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{Diagram 5-10 \evalbb}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{Chandler}\\[0.02cm]
+  {\scriptsize Training Study 1998}\\[0.05cm]
+  {\small
+  Black finishes swiftly by pulling the king onto the long diagonal:\\[0.06cm]
+  \textbf{1...Qg2+!! 2.~Kxg2 Nf4+ 3.~Kg1 Nh3\#} (\mbox{0--1})\\[0.08cm]
+  Even when one piece appears guarded only once, the double check from \mbox{b7} and \mbox{f4} leaves the white king no time to defend or capture.
+  }
+\end{minipage}
+
+\vspace{0.35cm}
+{\centering
+\renewcommand{\arraystretch}{1.28}
+\small
+\begin{tabularx}{0.96\linewidth}{>{\bfseries\raggedright\arraybackslash}m{3.4cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X}
+\toprule
+\textbf{Core Motif} & \textbf{Mechanism} & \textbf{Practical Guideline} \\
+\midrule
+Discovered Double Check & A moving piece and the unmasked slider check together & Always force the king to move---blocks and captures fail \\
+\midrule[0.3pt]
+Decoy Queen Sacrifice & Sacrificing onto the aligned file or diagonal & Look for checks with an open rook file or long bishop diagonal \\
+\midrule[0.3pt]
+Defensive Vigilance & Checking king escape squares before advancing pawns & Avoid leaving your king exposed to back-rank or diagonal batteries \\
+\bottomrule
+\end{tabularx}\par
+}
+
+\vspace*{\fill}
+\clearpage
+
+% =========================================================================
+% Exercises Page 1 (Ex. 5-1 to 5-6, Source Order: 1,4 / 2,5 / 3,6)
+% =========================================================================
+\section*{Exercises}
+\addcontentsline{toc}{section}{Exercises}
+\addcontentsline{toc}{subsection}{Exercises 5-1 to 5-6}
+
+\vspace*{-0.15cm}
+\noindent
+\exblock{build/diagrams/ex5-1.png}{Ex.~5-1}{\(\star\)}{\(\square\)}%
+\hfill
+\exblock{build/diagrams/ex5-4.png}{Ex.~5-4}{\(\star\star\)}{\(\square\)}%
+\\[0.32cm]\noindent
+\exblock{build/diagrams/ex5-2.png}{Ex.~5-2}{\(\star\)}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams/ex5-5.png}{Ex.~5-5}{\(\star\)}{\(\square\)}%
+\\[0.32cm]\noindent
+\exblock{build/diagrams/ex5-3.png}{Ex.~5-3}{\(\star\)}{\(\square\)}%
+\hfill
+\exblock{build/diagrams/ex5-6.png}{Ex.~5-6}{\(\star\)}{\(\blacksquare\)}%
+
+\vspace*{\fill}
+\clearpage
+
+% =========================================================================
+% Exercises Page 2 (Ex. 5-7 to 5-12, Source Order: 7,10 / 8,11 / 9,12)
+% =========================================================================
+\addcontentsline{toc}{subsection}{Exercises 5-7 to 5-12}
+
+\vspace*{-0.15cm}
+\noindent
+\exblock{build/diagrams/ex5-7.png}{Ex.~5-7}{\(\star\star\)}{\(\square\)}%
+\hfill
+\exblock{build/diagrams/ex5-10.png}{Ex.~5-10}{\(\star\)}{\(\blacksquare\)}%
+\\[0.32cm]\noindent
+\exblock{build/diagrams/ex5-8.png}{Ex.~5-8}{\(\star\)}{\(\square\)}%
+\hfill
+\exblock{build/diagrams/ex5-11.png}{Ex.~5-11}{\(\star\)}{\(\square\)}%
+\\[0.32cm]\noindent
+\exblock{build/diagrams/ex5-9.png}{Ex.~5-9}{\(\star\star\)}{\(\square\)}%
+\hfill
+\exblock{build/diagrams/ex5-12.png}{Ex.~5-12}{\(\star\star\)}{\(\blacksquare\)}%
+
+\vspace*{\fill}
+\clearpage
+
+% =========================================================================
+% Solutions Page 1: Exercises 5-1 to 5-6
+% =========================================================================
+\vspace*{-0.25cm}
+\section*{Solutions}
+\addcontentsline{toc}{section}{Solutions}
+\addcontentsline{toc}{subsection}{Exercises 5-1 to 5-6}
+\vspace*{-0.10cm}
+
+\setlength{\multicolsep}{2pt}
+\begingroup
+\renewcommand{\solutioncard}[4]{%
+  \begin{minipage}{\linewidth}
+  \raggedright
+  \noindent{\large\bfseries #1}\quad\textbf{#2}\par
+  \vspace{1.2pt}
+  \noindent{\small\textit{#3}}\par
+  \vspace{1.8pt}
+  #4\par
+  \end{minipage}
+  \vspace{0.10cm}\par
+}
+\begin{multicols}{2}
+\raggedcolumns
+\raggedright
+
+\solutioncard{Ex.~5-1}{I.~Nei -- T.~Petrosian}{USSR 1960}{\small
+  \textbf{1.~Qg8+!!} Drawing the king to the g-file.
+  \textbf{1...Kxg8 2.~Be6+ Kh8 3.~Rg8\#} \ptbadge{1 point}
+  \sideline{A decisive double check on move 2 leaves no defense.}
+}
+
+\solutioncard{Ex.~5-2}{Kondrakov -- Gluhouski}{USSR 1965}{\small
+  \textbf{1...Qxf1+!!} Enticing the king to the f-file.
+  \textbf{2.~Kxf1 Bd3+ 3.~Ke1} (\mbox{3.~Kg1} meets the same fate) \textbf{3...Rf1\#} \ptbadge{1 point}
+}
+
+\solutioncard{Ex.~5-3}{M.~Djurkovic -- L.~Cserna}{Wolfsberg 1986}{\small
+  \textbf{1.~Rxe6!!} Opening up the c4--g8 diagonal.
+  \textbf{1...Qxf5 2.~Rg6\#} \ptbadge{1 point}
+  \sideline{\mbox{1...Qf7} \mbox{2.~Rg6+} \mbox{hxg6} \mbox{3.~Qxf7\#}; \mbox{1...Nxe6} \mbox{2.~Bxe6+\evalww}. Mate by double check!}
+}
+
+\solutioncard{Ex.~5-4}{S.~Witkowski -- Blaschack}{Poland 1953}{\small
+  \textbf{1.~Qxe5+!! Nxe5}
+  \sideline{\mbox{1.~Rd7!} (1 point) \mbox{1...Rgf8} (\mbox{1...Rxd7} \mbox{2.~Qxd7+} \mbox{Qf7} \mbox{3.~Bh6+\evalww}); \mbox{1...Kf8?} \mbox{2.~Rd8\#} or \mbox{1...Rf6} \mbox{2.~Bxf6+\evalww}.}
+  \textbf{2.~Bf6+!} \ptbadge{1 point}
+  \sideline{Double check, but not \mbox{2.~Bh6+?} \mbox{Kh8}.}
+  \textbf{2...Kh6} (\mbox{2...Kf8} \mbox{3.~Rd8\#}) \textbf{3.~Bg7+!! Kh5 4.~Rh6\#} \ptbadge{another 1 point}
+}
+
+\columnbreak
+
+\solutioncard{Ex.~5-5}{O.~Linder -- A.~Kruglikov}{Moscow 1965}{\small
+  {\scriptsize \mbox{1.~e4} \mbox{Nf6} \mbox{2.~Nc3} \mbox{d5} \mbox{3.~e5} \mbox{d4} \mbox{4.~exf6} \mbox{dxc3} \mbox{5.~fxg7} \mbox{cxd2+} \mbox{6.~Bxd2} \mbox{Bxg7} \mbox{7.~Qh5} \mbox{Qd4} \mbox{8.~Nf3} \mbox{Qxb2} \mbox{9.~Rd1} \mbox{Qxc2} \mbox{10.~Qd5} \mbox{c6}}\\[0.04cm]
+  \textbf{11.~Qd8+!!} \ptbadge{1 point}
+  \sideline{A brilliant decoy; Black resigned in view of \mbox{11...Kxd8} \mbox{12.~Ba5+} (double check) \mbox{12...Ke8} \mbox{13.~Rd8\#}.}
+}
+
+\solutioncard{Ex.~5-6}{R.~Ponomarev -- Pugacev}{USSR 1989}{\small
+  \textbf{1...Nh3+!! 2.~gxh3 Ne2+ 3.~Kh1 Qg1\#} \ptbadge{1 point}
+  \sideline{A clean double check by knight and queen clears the way for checkmate.}
+}
+
+\end{multicols}
+\endgroup
+
+\clearpage
+
+% =========================================================================
+% Solutions Page 2: Exercises 5-7 to 5-12 & Scoring Rubric
+% =========================================================================
+\vspace*{-0.25cm}
+\section*{Solutions (continued)}
+\addcontentsline{toc}{subsection}{Exercises 5-7 to 5-12 \& Scoring Rubric}
+\vspace*{-0.10cm}
+
+\setlength{\multicolsep}{2pt}
+\begingroup
+\renewcommand{\solutioncard}[4]{%
+  \begin{minipage}{\linewidth}
+  \raggedright
+  \noindent{\large\bfseries #1}\quad\textbf{#2}\par
+  \vspace{1.2pt}
+  \noindent{\small\textit{#3}}\par
+  \vspace{1.8pt}
+  #4\par
+  \end{minipage}
+  \vspace{0.10cm}\par
+}
+\begin{multicols}{2}
+\raggedcolumns
+\raggedright
+
+\solutioncard{Ex.~5-7}{Mabs -- Alexander}{London 1961}{\small
+  \textbf{1.~Bg7+!! Kxg7 2.~Ne8+} \ptbadge{1 point}
+  \textbf{2...Kh6} (\mbox{2...Kg8} \mbox{3.~Qg7\#}) \textbf{3.~Qf4+ g5} (\mbox{3...Kh5} \mbox{4.~Nf6\#}) \textbf{4.~Qf6+ Kh5 5.~Ng7+} \ptbadge{1 point}
+  \sideline{Black resigned in view of \mbox{5...Kh4} \mbox{6.~Qf2\#}.}
+}
+
+\solutioncard{Ex.~5-8}{R.~Reti -- S.~Tartakower}{Vienna -- Paris 1910}{\small
+  {\scriptsize \mbox{1.~e4} \mbox{c6} \mbox{2.~d4} \mbox{d5} \mbox{3.~Nc3} \mbox{dxe4} \mbox{4.~Nxe4} \mbox{Nf6} \mbox{5.~Qd3} \mbox{e5?!} \mbox{6.~dxe5} \mbox{Qa5+} \mbox{7.~Bd2} \mbox{Qxe5} \mbox{8.~O-O-O} \mbox{Nxe4}}\\[0.04cm]
+  \textbf{9.~Qd8+!! Kxd8 10.~Bg5+\evalww} \ptbadge{1 point}
+  \sideline{Black resigned: \mbox{10...Kc7} \mbox{11.~Bd8\#}, or \mbox{10...Ke8} \mbox{11.~Rd8\#}.}
+}
+
+\solutioncard{Ex.~5-9}{V.~Vukovic -- Deutsch}{Zagreb 1920}{\small
+  \textbf{1.~Qd8+!! Kxd8 2.~Bg5+} \ptbadge{1 point}
+  \sideline{\mbox{1...Kf7} \mbox{2.~e6+} \mbox{Kxe6} (\mbox{2...Bxe6} \mbox{3.~Ne5\#}; \mbox{2...Kg6} \mbox{3.~Nf4+} \mbox{Kh6} \mbox{4.~Qh4\#}) \mbox{3.~Nf4+} \mbox{Kf7} \mbox{4.~Ne5\#}.}
+  \textbf{2...Ke8 3.~Rd8+ Kf7 4.~e6+!} \ptbadge{1 point}
+  \textbf{4...Kxe6} (\mbox{4...Kg6} \mbox{5.~Nf4\#}; \mbox{4...Bxe6} \mbox{5.~Ne5\#}) \textbf{5.~Nf4+ Kf7 6.~Ne5\#}
+}
+
+\columnbreak
+
+\solutioncard{Ex.~5-10}{A.~Chistiakov -- W.~Kogan}{Moscow -- Zagreb 1933}{\small
+  \textbf{1...Qd1+!!} \ptbadge{1 point}
+  \sideline{White resigned in view of \mbox{2.~Kxd1} \mbox{Ne3+} \mbox{3.~Ke1} \mbox{Rd1\#}.}
+}
+
+\solutioncard{Ex.~5-11}{A.~Cramer -- P.~Zilverberg}{Leeuwarden 1992}{\small
+  \textbf{1.~Qxg7+!! Kxg7 2.~Nf5+ Kg8 3.~Nh6\#} \ptbadge{1 point}
+  \sideline{The queen decoy sets up a decisive bishop-and-knight double check.}
+}
+
+\solutioncard{Ex.~5-12}{S.~Tarrasch -- A.~Alekhine}{Bad Pistyan 1922}{\small
+  \textbf{1...Qxg2+!!} \ptbadge{1 point}
+  \textbf{2.~Kxg2 Rg3+ 3.~Kh2 Rg2+ 4.~Kh1 Rh2+ 5.~Kg1 Rh1\#} \ptbadge{1 point}
+  \sideline{Three consecutive double checks escort White's king straight into mate.}
+}
+
+\end{multicols}
+\endgroup
+
+\vspace{0.22cm}
+\noindent{\Large\bfseries Scoring}\hfill{\normalsize\itshape (Maximum score: 16 points)}
+
+\vspace{0.12cm}
+{\centering
+\renewcommand{\arraystretch}{1.28}
+\begin{tabularx}{0.96\linewidth}{>{\raggedright\arraybackslash}m{4.2cm} >{\centering\arraybackslash}m{3.2cm} >{\raggedright\arraybackslash}X}
+\toprule
+\textbf{Score} & \textbf{Classification} & \textbf{Guidance} \\
+\midrule
+14 points and above & \textbf{Excellent} & Sharp tactical calculation; decoy sacrifices and double-check mates spotted effortlessly. \\
+\midrule[0.3pt]
+12 points and above & \textbf{Good} & Strong tactical grasp; continue checking discovered-check alignments during attacks. \\
+\midrule[0.3pt]
+9 points & \textbf{Pass mark} & Standard curriculum requirements achieved. \\
+\bottomrule
+\end{tabularx}\par
+}
+
+\vspace{0.18cm}
+{\centering
+\small\itshape If you scored less than 9 points, it is recommended to review the chapter and repeat the exercises solved incorrectly.\par
+}
+
+\vspace*{\fill}
+
+\end{document}
