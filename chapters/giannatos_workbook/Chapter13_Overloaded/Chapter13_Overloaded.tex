@@ -1,0 +1,349 @@
+\documentclass[12pt,twoside]{article}
+\usepackage[a4paper, margin=2.0cm]{geometry}
+\usepackage{fontspec}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+\usepackage{tocloft}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{tcolorbox}
+\usepackage{chess_macros}
+
+\raggedright
+\pagestyle{plain}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\renewcommand{\diagramscale}{0.82\linewidth}
+\setlength{\columnsep}{1.2cm}
+
+% Keep point badge right-aligned on the move line with guaranteed separation
+\renewcommand{\ptbadge}[1]{\unskip\nobreak\hspace*{0.6em}\hspace*{\fill}\mbox{\textbf{(#1)}}\par\vspace{1.5pt}}
+
+% Compact solutioncard spacing for balanced solutions layout
+\renewcommand{\solutioncard}[4]{%
+  \begin{minipage}{\linewidth}
+  \raggedright
+  \noindent{\large\bfseries #1}\quad\textbf{#2}\par
+  \vspace{2pt}
+  \noindent{\small\textit{#3}}\par
+  \vspace{2.5pt}
+  #4\par
+  \end{minipage}
+  \vspace{0.05cm}\par
+}
+
+% Dotted leaders and depth for Table of Contents
+\setcounter{tocdepth}{2}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftsubsecleader}{\cftdotfill{\cftdotsep}}
+\setlength{\cftbeforesecskip}{8pt plus 2pt minus 1pt}
+\setlength{\cftbeforesubsecskip}{4pt plus 1pt minus 1pt}
+
+\begin{document}
+
+\begin{titlepage}
+    \centering
+    \vspace*{8.0cm}
+    {\Huge \textbf{Overloaded}\par}
+    \vspace{1.5cm}
+    {\Large Garry Markus\par}
+    \vfill
+\end{titlepage}
+
+\clearpage
+\pagenumbering{roman}
+\tableofcontents
+\clearpage
+
+\pagenumbering{arabic}
+\setcounter{page}{1}
+% =========================================================================
+% Theory Page 1: Overloaded Defenders & Worked Example
+% =========================================================================
+\section*{Chapter 13: Overloaded}
+\addcontentsline{toc}{section}{Overloaded}
+
+An \textit{overloaded} (or overworked) piece is a defender performing too many defensive duties at once---either protecting two or more pieces simultaneously or guarding a piece while also preventing checkmate. When an attacker strikes one of those targets with a forcing capture or check, the overloaded defender cannot maintain both responsibilities.
+
+\vspace{0.20cm}
+\subsection*{1. Exploiting an Overloaded Defender}
+\addcontentsline{toc}{subsection}{1. Exploiting an Overloaded Defender}
+
+In Diagram 13-1, Black's queen on c5 is overloaded: it simultaneously defends both the rook on f8 and the bishop on c6. White exploits the overworked queen by first capturing the rook with \textbf{1.Rxf8+} (Diagram 13-2). Black's queen is compelled to recapture with \textbf{1...Qxf8} (Diagram 13-3), abandoning the c6-bishop and allowing \textbf{2.Qxc6}, winning a full minor piece cleanly.
+
+\vspace{0.25cm}
+\noindent
+\begin{minipage}[t]{0.315\textwidth}
+  \centering
+  \makebox[\linewidth][r]{\(\square\)}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/13-1.png}\\
+  \vspace{1.5mm}
+  \textbf{\small Diagram 13-1: Initial}
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.315\textwidth}
+  \centering
+  \makebox[\linewidth][r]{\(\blacksquare\)}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/13-2.png}\\
+  \vspace{1.5mm}
+  \textbf{\small Diagram 13-2: 1.Rxf8+}
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.315\textwidth}
+  \centering
+  \makebox[\linewidth][r]{\(\square\)}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/13-3.png}\\
+  \vspace{1.5mm}
+  \textbf{\small Diagram 13-3: 1...Qxf8}
+\end{minipage}
+
+\vspace{0.35cm}
+{\centering
+\renewcommand{\arraystretch}{1.28}
+\small
+\begin{tabularx}{0.96\linewidth}{>{\bfseries\raggedright\arraybackslash}m{3.6cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X}
+\toprule
+\textbf{Overload Type} & \textbf{Defensive Burden} & \textbf{Winning Execution} \\
+\midrule
+Dual Piece Defense & One queen, rook, bishop, or knight guards two targets & Capture the target forced by check or higher value first \\
+\midrule[0.3pt]
+Piece + Back-Rank Mate & A rook or queen guards both a piece and the back rank & Capture the defended piece; recapturing permits checkmate \\
+\midrule[0.3pt]
+Overloaded Pawn & A single pawn guards two adjacent squares or pieces & Take one target so recapturing leaves the second unguarded \\
+\bottomrule
+\end{tabularx}\par
+}
+
+\vspace{0.30cm}
+\noindent\textbf{Solving Overloaded Exercises:}
+\begin{itemize}[leftmargin=1.4em, itemsep=3pt, topsep=3pt, parsep=0pt]
+  \item \textbf{Spot the Overworked Piece:} Ask which enemy piece is holding two defensive responsibilities together.
+  \item \textbf{Check Move Order Carefully:} When two captures are possible, test whether the opponent has an intermediate check or counterattack before committing.
+  \item \textbf{Combine With Back-Rank Threats:} Whenever an enemy rook or queen guards the eighth rank, look for tactical captures elsewhere that force it off the back rank.
+\end{itemize}
+
+\vspace*{\fill}
+\clearpage
+
+% =========================================================================
+% Exercises Page 1 (Exercises 13-1 to 13-6 - 3x2 Grid)
+% =========================================================================
+\section*{Exercises}
+\addcontentsline{toc}{section}{Exercises}
+\addcontentsline{toc}{subsection}{Exercises 13-1 to 13-6 (Overloaded --- Guided Practice \& Test)}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams/ex13-1.png}{Ex. 13-1}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams/ex13-2.png}{Ex. 13-2}{1 pt}{\(\blacksquare\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams/ex13-3.png}{Ex. 13-3}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams/ex13-4.png}{Ex. 13-4}{1 pt}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams/ex13-5.png}{Ex. 13-5}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams/ex13-6.png}{Ex. 13-6}{1 pt}{\(\blacksquare\)}%
+
+\vspace*{\fill}
+
+\clearpage
+
+% =========================================================================
+% Exercises Page 2 (Exercises 13-7 to 13-12 - 3x2 Grid)
+% =========================================================================
+\addcontentsline{toc}{subsection}{Exercises 13-7 to 13-12 (Overloaded --- Test)}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams/ex13-7.png}{Ex. 13-7}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams/ex13-8.png}{Ex. 13-8}{1 pt}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams/ex13-9.png}{Ex. 13-9}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams/ex13-10.png}{Ex. 13-10}{1 pt}{\(\blacksquare\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams/ex13-11.png}{Ex. 13-11}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams/ex13-12.png}{Ex. 13-12}{1 pt}{\(\blacksquare\)}%
+
+\vspace*{\fill}
+
+\clearpage
+
+% =========================================================================
+% Exercises Page 3 (Exercises 13-13 to 13-18 - 3x2 Grid)
+% =========================================================================
+\addcontentsline{toc}{subsection}{Exercises 13-13 to 13-18 (Overloaded --- Test)}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams/ex13-13.png}{Ex. 13-13}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams/ex13-14.png}{Ex. 13-14}{1 pt}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams/ex13-15.png}{Ex. 13-15}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams/ex13-16.png}{Ex. 13-16}{1 pt}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams/ex13-17.png}{Ex. 13-17}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams/ex13-18.png}{Ex. 13-18}{1 pt}{\(\square\)}%
+
+\vspace*{\fill}
+
+\clearpage
+
+% =========================================================================
+% Exercises Page 4 (Exercises 13-19 to 13-20 & Quick Reference Box)
+% =========================================================================
+\addcontentsline{toc}{subsection}{Exercises 13-19 to 13-20 (Overloaded --- Test \& Summary)}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams/ex13-19.png}{Ex. 13-19}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams/ex13-20.png}{Ex. 13-20}{1 pt}{\(\square\)}%
+
+\vspace{0.8cm}
+\begin{tcolorbox}[colback=gray!6!white,colframe=black!60!white,title={\bfseries Overloaded Tactical Quick Reference},fonttitle=\bfseries]
+\small
+\begin{description}[leftmargin=1.8em,style=nextline]
+  \item[Identify Dual Duties:] Look for a single enemy queen, rook, minor piece, king, or pawn guarding two distinct targets.
+  \item[Use the Most Forcing Capture:] Prefer checks or higher-value captures first so the defender has no time to save both pieces.
+  \item[Watch for Intermediate Moves:] Before taking either guarded piece, check whether the opponent has a countercheck or saving resource.
+  \item[Guard the Back Rank:] Remember that defending against mate counts as one of a piece's active duties.
+\end{description}
+\vspace{2pt}
+\textit{Solving Rule:} Whenever one piece holds two defensive duties together, ask: ``Which capture forces that defender to abandon its second task?''
+\end{tcolorbox}
+
+\vspace*{\fill}
+
+\clearpage
+
+% =========================================================================
+% Solutions Page 1 (Exercises 13-1 to 13-12)
+% =========================================================================
+\section*{Solutions}
+\addcontentsline{toc}{section}{Solutions}
+\addcontentsline{toc}{subsection}{Exercises 13-1 to 13-12}
+
+\vspace{0.08cm}
+\begin{multicols}{2}
+\raggedcolumns
+\raggedright
+\solutioncard{Ex. 13-1}{Book Ex. 324}{Overloaded \textbullet\ Guided Practice}{%
+\textbf{1.Rxd8+ Qxd8 2.Qxc6} \ptbadge{1 point} Black's queen on c7 cannot capture on d8 and maintain its guard over the rook on c6.
+}
+\solutioncard{Ex. 13-2}{Book Ex. 325}{Overloaded \textbullet\ Guided Practice}{%
+\textbf{1...Bxb2 2.Qxb2 Qxe4} \ptbadge{1 point} White's queen is overloaded guarding both the b2-bishop and the e4-knight, dropping a piece.
+}
+\solutioncard{Ex. 13-3}{Book Ex. 326}{Overloaded \textbullet\ Guided Practice}{%
+\textbf{1.Bxf4 Qxf4 2.Nxc5} \ptbadge{1 point} Black's queen cannot defend both the f4-knight and the c5-bishop against forcing captures.
+}
+\solutioncard{Ex. 13-4}{Book Ex. 327}{Overloaded \textbullet\ Guided Practice}{%
+\textbf{1.Rxd8+ Nxd8 2.Nxd6} \ptbadge{1 point} The f7-knight is overloaded guarding both d8 and d6; White emerges a bishop ahead in the endgame.
+}
+\solutioncard{Ex. 13-5}{Book Ex. 328}{Overloaded \textbullet\ Guided Practice}{%
+\textbf{1...Rxb2 2.Qxb2 Qxa5} \ptbadge{1 point} White's queen cannot continue protecting the a5-rook after recapturing on b2.
+}
+\solutioncard{Ex. 13-6}{Book Ex. 329}{Overloaded \textbullet\ Test}{%
+\textbf{1...Qxf3+ 2.Kxf3 Rxf1} \ptbadge{1 point} Exchanging queens with check draws White's overloaded king away from the f1-bishop.
+}
+\columnbreak
+\solutioncard{Ex. 13-7}{Book Ex. 330}{Overloaded \textbullet\ Test}{%
+\textbf{1...Qxg3 2.fxg3 Bxe3} \ptbadge{1 point} White's f2-pawn is overloaded defending both e3 and g3, losing a full minor piece.
+}
+\solutioncard{Ex. 13-8}{Book Ex. 331}{Overloaded \textbullet\ Test}{%
+\textbf{1.Rxb3 Rxb3 2.Qxe8+} \ptbadge{1 point} Pulling the b8-rook away from the eighth rank leaves Black's e8-rook undefended.
+}
+\solutioncard{Ex. 13-9}{Book Ex. 332}{Overloaded \textbullet\ Test}{%
+\textbf{1.Rxf4} \ptbadge{1 point} Black's queen cannot recapture because abandoning e8 allows immediate back-rank checkmate.
+}
+\solutioncard{Ex. 13-10}{Book Ex. 333}{Overloaded \textbullet\ Test}{%
+\textbf{1...Bxe3 2.fxe3 Qxg3+} \ptbadge{1 point} Capturing on e3 overloads White's f2-pawn, winning two pawns and launching a kingside attack.
+}
+\solutioncard{Ex. 13-11}{Book Ex. 334}{Overloaded \textbullet\ Test}{%
+\textbf{1.Nxe5 Bxe5 2.Bxh6} \ptbadge{1 point} Exploiting the overloaded g7-bishop in the right move order wins a piece.
+\sideline{\textbf{1.Bxh6} fails to \textbf{1...Nxf3+ 2.Qxf3 Bxh6}, saving the piece.}
+}
+\solutioncard{Ex. 13-12}{Book Ex. 335}{Overloaded \textbullet\ Test}{%
+\textbf{1...Rxe3 2.Kxe3 Rxe5+} \ptbadge{1 point} Drawing White's king away from e5 wins a knight cleanly.
+}
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Solutions Page 2 (Exercises 13-13 to 13-20 \& Scoring Rubric)
+% =========================================================================
+\section*{Solutions (continued)}
+\addcontentsline{toc}{subsection}{Exercises 13-13 to 13-20 \& Scoring Rubric}
+
+\vspace{0.08cm}
+\begin{multicols}{2}
+\raggedcolumns
+\raggedright
+\solutioncard{Ex. 13-13}{Book Ex. 336}{Overloaded \textbullet\ Test}{%
+\textbf{1.Qxa4 Rxa4 2.Rc8\#} \ptbadge{1 point} Capturing on a4 exploits the overloaded back-rank rook.
+\sideline{After \textbf{1...Re8}, White remains up a queen for a bishop.}
+}
+\solutioncard{Ex. 13-14}{Book Ex. 337}{Overloaded \textbullet\ Test}{%
+\textbf{1.Rxf5 exf5+ 2.Kxd5} \ptbadge{1 point} The e6-pawn cannot hold both the f5-knight and the d5-rook in the endgame.
+}
+\solutioncard{Ex. 13-15}{Book Ex. 338}{Overloaded \textbullet\ Test}{%
+\textbf{1.Rxb8 Rxb8 2.Kxe3} \ptbadge{1 point} Pulling the e8-rook off the e-file wins material and leads to a winning endgame.
+}
+\solutioncard{Ex. 13-16}{Book Ex. 339}{Overloaded \textbullet\ Test}{%
+\textbf{1.Qxa5 Nxa5 2.Nxe7} \ptbadge{1 point} Deflecting the overloaded c6-knight leaves the e7-bishop unprotected.
+}
+\columnbreak
+\solutioncard{Ex. 13-17}{Book Ex. 340}{Overloaded \textbullet\ Test}{%
+\textbf{1.Rxd8+ Bxd8 2.Bxe5} \ptbadge{1 point} Black's bishop on c7 cannot guard both the d8-rook and the e5-knight.
+}
+\solutioncard{Ex. 13-18}{Book Ex. 341}{Overloaded \textbullet\ Test}{%
+\textbf{1.Rxg4+ Nxg4 2.Kxe4} \ptbadge{1 point} Checking on g4 draws the overloaded f6-knight away from the e4-rook.
+}
+\solutioncard{Ex. 13-19}{Book Ex. 342}{Overloaded \textbullet\ Test}{%
+\textbf{1.Rxe8+ Rxe8 2.Rxd6} \ptbadge{1 point} The d8-rook is overloaded guarding both e8 and d6, dropping a full knight.
+}
+\solutioncard{Ex. 13-20}{Book Ex. 343}{Overloaded \textbullet\ Test}{%
+\textbf{1.Qxf6 gxf6 2.Bxh6} \ptbadge{1 point} Capturing on f6 forces Black's overloaded g7-pawn to abandon the knight on h6.
+}
+\end{multicols}
+
+\vspace{0.25cm}
+\noindent{\Large\bfseries Scoring}\hfill{\normalsize\itshape (Maximum score: 20 points)}
+
+\vspace{0.15cm}
+{\centering
+\renewcommand{\arraystretch}{1.30}
+\begin{tabularx}{0.96\linewidth}{>{\raggedright\arraybackslash}m{4.2cm} >{\centering\arraybackslash}m{3.2cm} >{\raggedright\arraybackslash}X}
+\toprule
+\textbf{Score} & \textbf{Classification} & \textbf{Guidance} \\
+\midrule
+18 points and above & \textbf{Excellent} & Outstanding overload recognition; dual-duty defenders and move-order subtleties spotted accurately. \\
+\midrule[0.3pt]
+15 points and above & \textbf{Good} & Solid tactical vision; continue checking which pieces guard multiple targets at once. \\
+\midrule[0.3pt]
+12 points & \textbf{Pass mark} & Standard curriculum requirements achieved. \\
+\bottomrule
+\end{tabularx}\par
+}
+
+\vspace{0.22cm}
+{\centering
+\small\itshape If you scored less than 12 points, it is recommended to review the chapter theory and repeat the exercises solved incorrectly.\par
+}
+
+\vspace*{\fill}
+
+\end{document}

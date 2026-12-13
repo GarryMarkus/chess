@@ -1,0 +1,28 @@
+[Event "Overloaded - Core Concept"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "13.01"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[FEN "3R1r1k/p5p1/2b1Q2p/2q5/P7/1P6/2P2PPP/6K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Overloaded Fundamentals"]
+
+{ Position given as a starting diagram.
+
+An overloaded or overworked piece is one performing too many defensive tasks at the same time, such as defending multiple pieces or guarding against simultaneous tactical threats.
+
+Here Black's queen on c5 is overloaded: it defends both the rook on f8 and the bishop on c6. White to move and exploit the overworked queen. [%csl Rc5,Yf8,Yc6][%cal Gd8f8,Ge6c6] }
+1. Rxf8+
+{ White captures the f8-rook with check, compelling the overloaded queen to respond. [%csl Rf8][%cal Gd8f8] }
+1... Qxf8
+{ Recapturing leaves the c6-bishop completely undefended. [%csl Rc6][%cal Gc5f8] }
+2. Qxc6
+{ White captures the unguarded bishop cleanly, winning a full piece. [%csl Gc6][%cal Ge6c6] }
+1-0
+
+
+
