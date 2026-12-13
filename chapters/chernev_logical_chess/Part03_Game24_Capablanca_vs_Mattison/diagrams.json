@@ -1,0 +1,175 @@
+{
+  "ch24_d001": {
+    "fen": "rnbqk2r/pppp1ppp/4pn2/8/1bPP4/2N5/PP2PPPP/R1BQKBNR w KQkq - 2 4",
+    "to_move": "White",
+    "title": "Game 24: Capablanca – Mattison (after 3...Bb4)",
+    "source": "Part 03 (The Chess Master Explains His Ideas), Game 24 (Karlsbad 1929)",
+    "lines": [
+      [
+        "Qc2",
+        "c5",
+        "dxc5",
+        "Nc6",
+        "Nf3"
+      ],
+      [
+        "e4",
+        "Nxe4"
+      ]
+    ]
+  },
+  "ch24_d002": {
+    "fen": "r1bqk2r/pp1p1ppp/2n1pn2/2b5/2P5/2N2N2/PPQ1PPPP/R1B1KB1R w KQkq - 0 7",
+    "to_move": "White",
+    "title": "Game 24: Capablanca – Mattison (after 6...Bxc5)",
+    "source": "Part 03 (The Chess Master Explains His Ideas), Game 24 (Karlsbad 1929)",
+    "lines": [
+      [
+        "Bf4",
+        "d5",
+        "e3",
+        "Qa5"
+      ]
+    ]
+  },
+  "ch24_d003": {
+    "fen": "r1b1k2r/pp3ppp/2n1pn2/q1bp4/2P2B2/2N1PN2/PPQ2PPP/R3KB1R w KQkq - 1 9",
+    "to_move": "White",
+    "title": "Game 24: Capablanca – Mattison (after 8...Qa5)",
+    "source": "Part 03 (The Chess Master Explains His Ideas), Game 24 (Karlsbad 1929)",
+    "lines": [
+      [
+        "Be2",
+        "Bb4",
+        "O-O",
+        "Bxc3",
+        "bxc3"
+      ],
+      [
+        "Bd3",
+        "Nb4"
+      ]
+    ]
+  },
+  "ch24_d004": {
+    "fen": "r1b1k2r/pp3ppp/2n1pn2/q2p4/1bP2B2/2N1PN2/PPQ1BPPP/R3K2R w KQkq - 3 10",
+    "to_move": "White",
+    "title": "Game 24: Capablanca – Mattison (after 9...Bb4)",
+    "source": "Part 03 (The Chess Master Explains His Ideas), Game 24 (Karlsbad 1929)",
+    "lines": [
+      [
+        "O-O",
+        "Bxc3",
+        "bxc3",
+        "O-O"
+      ]
+    ]
+  },
+  "ch24_d005": {
+    "fen": "r1b2rk1/pp3ppp/2n1pn2/q2p4/2P2B2/2P1PN2/P1Q1BPPP/R4RK1 w - - 1 12",
+    "to_move": "White",
+    "title": "Game 24: Capablanca – Mattison (after 11...O-O)",
+    "source": "Part 03 (The Chess Master Explains His Ideas), Game 24 (Karlsbad 1929)",
+    "lines": [
+      [
+        "Rab1",
+        "Qa3",
+        "Rfd1"
+      ],
+      [
+        "Rab1",
+        "b6",
+        "Bd6"
+      ]
+    ]
+  },
+  "ch24_d006": {
+    "fen": "r1b2rk1/pp3ppp/2n1pn2/3p4/2P2B2/q1P1PN2/P1Q1BPPP/1R1R2K1 b - - 4 13",
+    "to_move": "Black",
+    "title": "Game 24: Capablanca – Mattison (after 13.Rfd1!)",
+    "source": "Part 03 (The Chess Master Explains His Ideas), Game 24 (Karlsbad 1929)",
+    "lines": [
+      [
+        "b6",
+        "cxd5",
+        "Nxd5",
+        "Ng5"
+      ],
+      [
+        "dxc4",
+        "Bd6"
+      ]
+    ]
+  },
+  "ch24_d007": {
+    "fen": "r1b2rk1/p4ppp/1pn1p3/3n4/5B2/q1P1PN2/P1Q1BPPP/1R1R2K1 w - - 0 15",
+    "to_move": "White",
+    "title": "Game 24: Capablanca – Mattison (after 14...Nxd5)",
+    "source": "Part 03 (The Chess Master Explains His Ideas), Game 24 (Karlsbad 1929)",
+    "lines": [
+      [
+        "Ng5",
+        "f5",
+        "Bf3",
+        "Qc5"
+      ],
+      [
+        "Ng5",
+        "Nf6",
+        "Bd6"
+      ]
+    ]
+  },
+  "ch24_d008": {
+    "fen": "r1b2rk1/p5pp/1pn1p3/2qn1pN1/2P2B2/4PB2/P1Q2PPP/1R1R2K1 b - - 0 17",
+    "to_move": "Black",
+    "title": "Game 24: Capablanca – Mattison (after 17.c4!)",
+    "source": "Part 03 (The Chess Master Explains His Ideas), Game 24 (Karlsbad 1929)",
+    "lines": [
+      [
+        "Ndb4",
+        "Qb3",
+        "e5",
+        "a3"
+      ],
+      [
+        "Nf6",
+        "Bd6",
+        "Qa5",
+        "Bxc6"
+      ]
+    ]
+  },
+  "ch24_d009": {
+    "fen": "r1b2rk1/p5pp/1pn1p3/2q2pN1/1nP2B2/1Q2PB2/P4PPP/1R1R2K1 b - - 2 18",
+    "to_move": "Black",
+    "title": "Game 24: Capablanca – Mattison (after 18.Qb3)",
+    "source": "Part 03 (The Chess Master Explains His Ideas), Game 24 (Karlsbad 1929)",
+    "lines": [
+      [
+        "e5",
+        "a3",
+        "Na6",
+        "Bxc6"
+      ]
+    ]
+  },
+  "ch24_d010": {
+    "fen": "r1b2rk1/p5pp/1pn5/2q1ppN1/1nP2B2/PQ2PB2/5PPP/1R1R2K1 b - - 0 19",
+    "to_move": "Black",
+    "title": "Game 24: Capablanca – Mattison (after 19.a3!)",
+    "source": "Part 03 (The Chess Master Explains His Ideas), Game 24 (Karlsbad 1929)",
+    "lines": [
+      [
+        "Na6",
+        "Bxc6"
+      ],
+      [
+        "exf4",
+        "axb4",
+        "Qe7",
+        "Bxc6"
+      ]
+    ]
+  }
+}
