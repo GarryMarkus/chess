@@ -1,0 +1,348 @@
+\documentclass[12pt,twoside]{article}
+\usepackage[a4paper, margin=2.0cm]{geometry}
+\usepackage{fontspec}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+\usepackage{tocloft}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{tcolorbox}
+\usepackage{chess_macros}
+
+\raggedright
+\pagestyle{plain}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\renewcommand{\diagramscale}{0.82\linewidth}
+\setlength{\columnsep}{1.2cm}
+
+% Keep point badge right-aligned on the move line with guaranteed separation
+\renewcommand{\ptbadge}[1]{\unskip\nobreak\hspace*{0.6em}\hspace*{\fill}\mbox{\textbf{(#1)}}\par\vspace{1.5pt}}
+
+% Compact solutioncard spacing for balanced solutions layout
+\renewcommand{\solutioncard}[4]{%
+  \begin{minipage}{\linewidth}
+  \raggedright
+  \noindent{\large\bfseries #1}\quad\textbf{#2}\par
+  \vspace{2pt}
+  \noindent{\small\textit{#3}}\par
+  \vspace{2.5pt}
+  #4\par
+  \end{minipage}
+  \vspace{0.05cm}\par
+}
+
+% Dotted leaders and depth for Table of Contents
+\setcounter{tocdepth}{2}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftsubsecleader}{\cftdotfill{\cftdotsep}}
+\setlength{\cftbeforesecskip}{8pt plus 2pt minus 1pt}
+\setlength{\cftbeforesubsecskip}{4pt plus 1pt minus 1pt}
+
+\begin{document}
+
+\begin{titlepage}
+    \centering
+    \vspace*{8.0cm}
+    {\Huge \textbf{Interference}\par}
+    \vspace{1.5cm}
+    {\Large Garry Markus\par}
+    \vfill
+\end{titlepage}
+
+\clearpage
+\pagenumbering{roman}
+\tableofcontents
+\clearpage
+
+\pagenumbering{arabic}
+\setcounter{page}{1}
+% =========================================================================
+% Theory Page 1: Interference Concepts & Worked Example
+% =========================================================================
+\section*{Chapter 15: Interference}
+\addcontentsline{toc}{section}{Interference}
+
+\textit{Interference} (or obstruction) is a tactical motif that occurs when a piece or pawn is placed or forced directly between an enemy defender and its defensive target. Once that line of defense along a rank, file, or diagonal is severed, the previously guarded piece drops or an unstoppable threat succeeds.
+
+\vspace{0.20cm}
+\subsection*{1. Breaking an Enemy Defensive Line}
+\addcontentsline{toc}{subsection}{1. Breaking an Enemy Defensive Line}
+
+In Diagram 15-1, White wants to advance the passed a6-pawn, which stands only two squares from promotion. Black's bishop on d4 watches the a7-square and stops the advance for the moment. By pushing \textbf{1.c5!} (Diagram 15-2), White blocks the a7--d4 diagonal directly. Even after \textbf{1...Kf3}, White safely plays \textbf{2.a7} (Diagram 15-3) and promotes on the very next turn.
+
+\vspace{0.25cm}
+\noindent
+\begin{minipage}[t]{0.315\textwidth}
+  \centering
+  \makebox[\linewidth][r]{\(\square\)}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/15-1.png}\\
+  \vspace{1.5mm}
+  \textbf{\small Diagram 15-1: Initial}
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.315\textwidth}
+  \centering
+  \makebox[\linewidth][r]{\(\blacksquare\)}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/15-2.png}\\
+  \vspace{1.5mm}
+  \textbf{\small Diagram 15-2: 1.c5!}
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.315\textwidth}
+  \centering
+  \makebox[\linewidth][r]{\(\blacksquare\)}\par
+  \vspace{2pt}
+  \includegraphics[width=\linewidth]{build/diagrams/15-3.png}\\
+  \vspace{1.5mm}
+  \textbf{\small Diagram 15-3: 1...Kf3 2.a7}
+\end{minipage}
+
+\vspace{0.35cm}
+{\centering
+\renewcommand{\arraystretch}{1.28}
+\small
+\begin{tabularx}{0.96\linewidth}{>{\bfseries\raggedright\arraybackslash}m{3.6cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X}
+\toprule
+\textbf{Interference Pattern} & \textbf{Blocked Resource} & \textbf{Tactical Payoff} \\
+\midrule
+Pawn Push Obstruction & An enemy queen or bishop guards a piece or square & Pushing a pawn breaks the line while attacking the defender \\
+\midrule[0.3pt]
+Checking Interference & A rook or queen defends a mating square or piece & A forcing check lands on the line so the target falls next move \\
+\midrule[0.3pt]
+Sacrificial Promotion & A long-range slider prevents pawn promotion & Blocking the rank, file, or diagonal guarantees queening \\
+\bottomrule
+\end{tabularx}\par
+}
+
+\vspace{0.30cm}
+\noindent\textbf{Solving Interference Exercises:}
+\begin{itemize}[leftmargin=1.4em, itemsep=3pt, topsep=3pt, parsep=0pt]
+  \item \textbf{Spot What Is Being Defended:} Identify which piece, mating square, or promotion square the opponent is currently holding together.
+  \item \textbf{Find the Line of Defense:} Trace the rank, file, or diagonal connecting the defender to its duty and look for an obstructing square along that ray.
+  \item \textbf{Look for Double Purpose:} Checks, pawn advances, and discovered attacks that force a response make interference impossible to parry.
+\end{itemize}
+
+\vspace*{\fill}
+\clearpage
+
+% =========================================================================
+% Exercises Page 1 (Exercises 15-1 to 15-6 - 3x2 Grid)
+% =========================================================================
+\section*{Exercises}
+\addcontentsline{toc}{section}{Exercises}
+\addcontentsline{toc}{subsection}{Exercises 15-1 to 15-6 (Interference --- Guided Practice \& Test)}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams/ex15-1.png}{Ex. 15-1}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams/ex15-2.png}{Ex. 15-2}{1 pt}{\(\blacksquare\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams/ex15-3.png}{Ex. 15-3}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams/ex15-4.png}{Ex. 15-4}{1 pt}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams/ex15-5.png}{Ex. 15-5}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams/ex15-6.png}{Ex. 15-6}{1 pt}{\(\square\)}%
+
+\vspace*{\fill}
+
+\clearpage
+
+% =========================================================================
+% Exercises Page 2 (Exercises 15-7 to 15-12 - 3x2 Grid)
+% =========================================================================
+\addcontentsline{toc}{subsection}{Exercises 15-7 to 15-12 (Interference --- Test)}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams/ex15-7.png}{Ex. 15-7}{1 pt}{\(\square\)}%
+\hfill
+\exblock{build/diagrams/ex15-8.png}{Ex. 15-8}{1 pt}{\(\blacksquare\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams/ex15-9.png}{Ex. 15-9}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams/ex15-10.png}{Ex. 15-10}{1 pt}{\(\blacksquare\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams/ex15-11.png}{Ex. 15-11}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams/ex15-12.png}{Ex. 15-12}{1 pt}{\(\blacksquare\)}%
+
+\vspace*{\fill}
+
+\clearpage
+
+% =========================================================================
+% Exercises Page 3 (Exercises 15-13 to 15-18 - 3x2 Grid)
+% =========================================================================
+\addcontentsline{toc}{subsection}{Exercises 15-13 to 15-18 (Interference --- Test)}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams/ex15-13.png}{Ex. 15-13}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams/ex15-14.png}{Ex. 15-14}{1 pt}{\(\blacksquare\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams/ex15-15.png}{Ex. 15-15}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams/ex15-16.png}{Ex. 15-16}{1 pt}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams/ex15-17.png}{Ex. 15-17}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams/ex15-18.png}{Ex. 15-18}{1 pt}{\(\blacksquare\)}%
+
+\vspace*{\fill}
+
+\clearpage
+
+% =========================================================================
+% Exercises Page 4 (Exercises 15-19 to 15-20 & Quick Reference Box)
+% =========================================================================
+\addcontentsline{toc}{subsection}{Exercises 15-19 to 15-20 (Interference --- Test \& Summary)}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams/ex15-19.png}{Ex. 15-19}{1 pt}{\(\blacksquare\)}%
+\hfill
+\exblock{build/diagrams/ex15-20.png}{Ex. 15-20}{1 pt}{\(\blacksquare\)}%
+
+\vspace{0.8cm}
+\begin{tcolorbox}[colback=gray!6!white,colframe=black!60!white,title={\bfseries Interference Tactical Quick Reference},fonttitle=\bfseries]
+\small
+\begin{description}[leftmargin=1.8em,style=nextline]
+  \item[Trace the Defender's Ray:] Whenever an opponent holds a key piece, mating square, or promotion square from a distance, map the exact rank, file, or diagonal connecting defender to target.
+  \item[Step Directly Onto the Line:] Place a pawn, knight, bishop, or rook straight onto an intermediate square along that ray—even as a sacrifice if it guarantees promotion or mate.
+  \item[Use Tempo Moves:] Checks, discovered checks, and direct attacks on the defending queen or bishop leave no time to sidestep the obstruction.
+  \item[Disconnect Mutual Defense:] If an enemy rook protects a bishop or a queen defends a knight, severing that connection wins the unguarded target cleanly.
+\end{description}
+\vspace{2pt}
+\textit{Solving Rule:} First ask ``What is the defender stopping right now?''---then ask ``Can I step directly onto that ray with check, attack, or support?''
+\end{tcolorbox}
+
+\vspace*{\fill}
+
+\clearpage
+
+% =========================================================================
+% Solutions Page 1 (Exercises 15-1 to 15-12)
+% =========================================================================
+\section*{Solutions}
+\addcontentsline{toc}{section}{Solutions}
+\addcontentsline{toc}{subsection}{Exercises 15-1 to 15-12}
+
+\vspace{0.08cm}
+\begin{multicols}{2}
+\raggedcolumns
+\raggedright
+\solutioncard{Ex. 15-1}{Book Ex. 364}{Interference \textbullet\ Guided Practice}{%
+\textbf{1...Ra3} \ptbadge{1 point} Blocking White's a7-rook along the a-file allows the a2-pawn to promote cleanly.
+}
+\solutioncard{Ex. 15-2}{Book Ex. 365}{Interference \textbullet\ Guided Practice}{%
+\textbf{1...b5 2.Qb3 Qxc6} \ptbadge{1 point} Advancing the b-pawn attacks White's queen while cutting off its guard over the c6-knight.
+}
+\solutioncard{Ex. 15-3}{Book Ex. 366}{Interference \textbullet\ Guided Practice}{%
+\textbf{1...Bb4 2.axb4 b1=Q+} \ptbadge{1 point} Interposing the bishop shuts White's queen out from stopping the passed b-pawn.
+}
+\solutioncard{Ex. 15-4}{Book Ex. 367}{Interference \textbullet\ Guided Practice}{%
+\textbf{1.Nc8} \ptbadge{1 point} Dropping the knight onto c8 blocks Black's b8-rook from controlling d8, securing promotion.
+}
+\solutioncard{Ex. 15-5}{Book Ex. 368}{Interference \textbullet\ Guided Practice}{%
+\textbf{1...e4 2.Be2 Qxd5} \ptbadge{1 point} Attacking the f3-bishop severs its diagonal protection of the centralized d5-knight.
+}
+\solutioncard{Ex. 15-6}{Book Ex. 369}{Interference \textbullet\ Test}{%
+\textbf{1.Rg8} \ptbadge{1 point} Supported by the h7-pawn, White's rook blocks Black's b8-rook along the eighth rank to force promotion.
+}
+\columnbreak
+\solutioncard{Ex. 15-7}{Book Ex. 370}{Interference \textbullet\ Test}{%
+\textbf{1.Bb8} \ptbadge{1 point} Posting the bishop on b8 obstructs Black's e8-rook and guarantees promotion of the a7-pawn.
+}
+\solutioncard{Ex. 15-8}{Book Ex. 371}{Interference \textbullet\ Test}{%
+\textbf{1...Nc3+} \ptbadge{1 point} Checking White's king while blocking White's c8-rook ensures unstoppable pawn promotion.
+}
+\solutioncard{Ex. 15-9}{Book Ex. 372}{Interference \textbullet\ Test}{%
+\textbf{1...Bh5} \ptbadge{1 point} Interposing along the h-file blocks White's h8-rook and lets Black promote next turn.
+}
+\solutioncard{Ex. 15-10}{Book Ex. 373}{Interference \textbullet\ Test}{%
+\textbf{1...f4} \ptbadge{1 point} Attacking the g3-bishop disconnects its guard over the e5-knight, winning a piece cleanly.
+}
+\solutioncard{Ex. 15-11}{Book Ex. 374}{Interference \textbullet\ Test}{%
+\textbf{1...e4+ 2.Kg2 Rxc4} \ptbadge{1 point} Black delivers a discovered check while obstructing White's queen from defending the c4-rook.
+}
+\solutioncard{Ex. 15-12}{Book Ex. 375}{Interference \textbullet\ Test}{%
+\textbf{1...c5} \ptbadge{1 point} Attacking White's queen on d4 breaks its defense of the b6-knight, winning a full piece.
+}
+\end{multicols}
+
+\clearpage
+
+% =========================================================================
+% Solutions Page 2 (Exercises 15-13 to 15-20 & Scoring Rubric)
+% =========================================================================
+\section*{Solutions (continued)}
+\addcontentsline{toc}{subsection}{Exercises 15-13 to 15-20 \& Scoring Rubric}
+
+\vspace{0.08cm}
+\begin{multicols}{2}
+\raggedcolumns
+\raggedright
+\solutioncard{Ex. 15-13}{Book Ex. 376}{Interference \textbullet\ Test}{%
+\textbf{1...Bh4+ 2.Ke2 Rxh6} \ptbadge{1 point} Giving check on h4 breaks White's h1-rook protection of the h6-bishop.
+}
+\solutioncard{Ex. 15-14}{Book Ex. 377}{Interference \textbullet\ Test}{%
+\textbf{1...Be3+ 2.Kh1 Qxd3} \ptbadge{1 point} Checking on e3 blocks White's f3-queen from guarding the bishop on d3.
+}
+\solutioncard{Ex. 15-15}{Book Ex. 378}{Interference \textbullet\ Test}{%
+\textbf{1...Nh3+} \ptbadge{1 point} The knight checks White's king while severing the h1-rook's defense of the bishop on h7.
+}
+\solutioncard{Ex. 15-16}{Book Ex. 379}{Interference \textbullet\ Test}{%
+\textbf{1.d4 Bxd4 2.Nxd4} \ptbadge{1 point} Obstructing Black's c5-bishop pin against f2 threatens both the bishop and queen, winning material.
+}
+\columnbreak
+\solutioncard{Ex. 15-17}{Book Ex. 380}{Interference \textbullet\ Test}{%
+\textbf{1...Nd2+ 2.Ke2 Qxd4} \ptbadge{1 point} Checking on d2 severs White's queen from protecting d4, winning a full piece.
+}
+\solutioncard{Ex. 15-18}{Book Ex. 381}{Interference \textbullet\ Test}{%
+\textbf{1...f4} \ptbadge{1 point} Pushing f4 attacks White's queen while shutting down its diagonal protection of the g5-knight.
+}
+\solutioncard{Ex. 15-19}{Book Ex. 382}{Interference \textbullet\ Test}{%
+\textbf{1...Bd5+ 2.Kd1 Kxd6} \ptbadge{1 point} Discovering check from c8 while interfering between White's d2-rook and d6-bishop wins a piece.
+}
+\solutioncard{Ex. 15-20}{Book Ex. 383}{Interference \textbullet\ Test}{%
+\textbf{1...Rg4 2.hxg4 Qxg2\#} \ptbadge{1 point} Blocking the g-file cuts White's queen off from g2; mate follows immediately.
+\sideline{White's \textbf{2.Qxg4} only delays defeat after \textbf{2...fxg4}.}
+}
+\end{multicols}
+
+\vspace{0.25cm}
+\noindent{\Large\bfseries Scoring}\hfill{\normalsize\itshape (Maximum score: 20 points)}
+
+\vspace{0.15cm}
+{\centering
+\renewcommand{\arraystretch}{1.30}
+\begin{tabularx}{0.96\linewidth}{>{\raggedright\arraybackslash}m{4.2cm} >{\centering\arraybackslash}m{3.2cm} >{\raggedright\arraybackslash}X}
+\toprule
+\textbf{Score} & \textbf{Classification} & \textbf{Guidance} \\
+\midrule
+18 points and above & \textbf{Excellent} & Outstanding obstruction vision; defensive rays and blocking sacrifices spotted accurately. \\
+\midrule[0.3pt]
+15 points and above & \textbf{Good} & Solid tactical eye; continue tracing enemy defensive lines before assuming pieces are safe. \\
+\midrule[0.3pt]
+12 points & \textbf{Pass mark} & Standard curriculum requirements achieved. \\
+\bottomrule
+\end{tabularx}\par
+}
+
+\vspace{0.22cm}
+{\centering
+\small\itshape If you scored less than 12 points, it is recommended to review the chapter theory and repeat the exercises solved incorrectly.\par
+}
+
+\vspace*{\fill}
+
+\end{document}

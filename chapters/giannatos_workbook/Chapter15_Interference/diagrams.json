@@ -1,0 +1,297 @@
+{
+  "15-1": {
+    "fen": "8/8/P7/1K6/2Pbp3/8/4k3/8 w - - 0 1",
+    "to_move": "White",
+    "source": "Theory Diagram 1 (Interference Initial Position)",
+    "lines": [
+      [
+        "c5",
+        "Kf3",
+        "a7"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "15-2": {
+    "fen": "8/8/P7/1KP5/3bp3/8/4k3/8 b - - 0 1",
+    "to_move": "Black",
+    "source": "Theory Diagram 2 (Interference After 1.c5)",
+    "lines": [],
+    "points": 1,
+    "stars": "1"
+  },
+  "15-3": {
+    "fen": "8/P7/8/1KP5/3bp3/5k2/8/8 b - - 0 2",
+    "to_move": "Black",
+    "source": "Theory Diagram 3 (Interference After 1...Kf3 2.a7)",
+    "lines": [],
+    "points": 1,
+    "stars": "1"
+  },
+  "ex15-1": {
+    "fen": "8/R7/8/7P/1k3PK1/1r4P1/p7/8 b - - 0 1",
+    "to_move": "Black",
+    "source": "Book Exercise 364 (Interference 1)",
+    "lines": [
+      [
+        "Ra3"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "ex15-2": {
+    "fen": "r3kb1r/pq3pp1/npN1pn1p/P2p4/Q2P3B/4P3/1PP2PPP/RN2K2R b - - 0 1",
+    "to_move": "Black",
+    "source": "Book Exercise 365 (Interference 2)",
+    "lines": [
+      [
+        "b5",
+        "Qb3",
+        "Qxc6"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "ex15-3": {
+    "fen": "8/5pkp/1Q4p1/p1p5/8/P1bP3P/1p3PP1/5K2 b - - 0 1",
+    "to_move": "Black",
+    "source": "Book Exercise 366 (Interference 3)",
+    "lines": [
+      [
+        "Bb4",
+        "axb4",
+        "b1=Q+"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "ex15-4": {
+    "fen": "1r6/3PN3/K7/2k5/6P1/8/7P/6n1 w - - 0 1",
+    "to_move": "White",
+    "source": "Book Exercise 367 (Interference 4)",
+    "lines": [
+      [
+        "Nc8"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "ex15-5": {
+    "fen": "rnb2rk1/pppp2pp/3bq3/3Np3/8/2P2B2/PP1P1PPP/R1BQK2R b - - 0 1",
+    "to_move": "Black",
+    "source": "Book Exercise 368 (Interference 5)",
+    "lines": [
+      [
+        "e4",
+        "Be2",
+        "Qxd5"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "ex15-6": {
+    "fen": "1r6/7P/5k2/8/8/1p6/5P1K/6R1 w - - 0 1",
+    "to_move": "White",
+    "source": "Book Exercise 369 (Interference 6)",
+    "lines": [
+      [
+        "Rg8"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "ex15-7": {
+    "fen": "4r1k1/P4p2/1p1B1Pp1/4P3/1p6/5KP1/8/8 w - - 0 1",
+    "to_move": "White",
+    "source": "Book Exercise 370 (Interference 7)",
+    "lines": [
+      [
+        "Bb8"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "ex15-8": {
+    "fen": "2R5/8/1p6/p2n4/3k4/P3p3/P1p1K3/5B2 b - - 0 1",
+    "to_move": "Black",
+    "source": "Book Exercise 371 (Interference 8)",
+    "lines": [
+      [
+        "Nc3+"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "ex15-9": {
+    "fen": "7R/8/6k1/6p1/2pNK1b1/8/7p/8 b - - 0 1",
+    "to_move": "Black",
+    "source": "Book Exercise 372 (Interference 9)",
+    "lines": [
+      [
+        "Bh5"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "ex15-10": {
+    "fen": "5nk1/1b4bp/p5p1/4Np2/1r6/2N3BP/1P1R1PP1/5K2 b - - 0 1",
+    "to_move": "Black",
+    "source": "Book Exercise 373 (Interference 10)",
+    "lines": [
+      [
+        "f4"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "ex15-11": {
+    "fen": "8/5k2/pp1q1pp1/2r1p2p/2R4Q/2P2P1P/PP3P1K/8 b - - 0 1",
+    "to_move": "Black",
+    "source": "Book Exercise 374 (Interference 11)",
+    "lines": [
+      [
+        "e4+",
+        "Kg2",
+        "Rxc4"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "ex15-12": {
+    "fen": "5rk1/3p1pp1/rNpbq2p/p7/3QP3/P7/1PP2PPP/R4RK1 b - - 0 1",
+    "to_move": "Black",
+    "source": "Book Exercise 375 (Interference 12)",
+    "lines": [
+      [
+        "c5"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "ex15-13": {
+    "fen": "rnbqk2r/pp2bp2/2p1p1nB/3pP3/3P2P1/2N2P2/PPP5/R2QKBNR b - - 0 1",
+    "to_move": "Black",
+    "source": "Book Exercise 376 (Interference 13)",
+    "lines": [
+      [
+        "Bh4+",
+        "Ke2",
+        "Rxh6"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "ex15-14": {
+    "fen": "4r1k1/2p2pp1/3q3n/7p/5b2/2BB1Q1P/PP4P1/5RK1 b - - 0 1",
+    "to_move": "Black",
+    "source": "Book Exercise 377 (Interference 14)",
+    "lines": [
+      [
+        "Be3+",
+        "Kh1",
+        "Qxd3"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "ex15-15": {
+    "fen": "r1b2r1k/ppp2ppB/8/4P1p1/3P1n2/6P1/PP3K2/RN5R b - - 0 1",
+    "to_move": "Black",
+    "source": "Book Exercise 378 (Interference 15)",
+    "lines": [
+      [
+        "Nh3+"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "ex15-16": {
+    "fen": "r4rk1/1p4pn/p1pp3p/2b1pb2/2P5/P2P1NqP/1PB2PP1/R1BQ1RK1 w - - 0 1",
+    "to_move": "White",
+    "source": "Book Exercise 379 (Interference 16)",
+    "lines": [
+      [
+        "d4",
+        "Bxd4",
+        "Nxd4"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "ex15-17": {
+    "fen": "r2q1rk1/p4ppp/2p1p3/8/1bPBn3/1P3B2/P4PPP/R2Q1K1R b - - 0 1",
+    "to_move": "Black",
+    "source": "Book Exercise 380 (Interference 17)",
+    "lines": [
+      [
+        "Nd2+",
+        "Ke2",
+        "Qxd4"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "ex15-18": {
+    "fen": "3r3k/1p1rq1pp/p1b3n1/4npN1/1P1N4/2P1Q3/P4PPP/R1B1R1K1 b - - 0 1",
+    "to_move": "Black",
+    "source": "Book Exercise 381 (Interference 18)",
+    "lines": [
+      [
+        "f4"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "ex15-19": {
+    "fen": "2r5/6pp/1p1Bk3/p7/2b5/P7/1P1R2PP/2K5 b - - 0 1",
+    "to_move": "Black",
+    "source": "Book Exercise 382 (Interference 19)",
+    "lines": [
+      [
+        "Bd5+",
+        "Kd1",
+        "Kxd6"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "ex15-20": {
+    "fen": "2k4r/1p4p1/p1b1p1Q1/3qPp2/3P1P1r/7P/PP3NP1/R2R2K1 b - - 0 1",
+    "to_move": "Black",
+    "source": "Book Exercise 383 (Interference 20)",
+    "lines": [
+      [
+        "Rg4",
+        "hxg4",
+        "Qxg2#"
+      ],
+      [
+        "Rg4",
+        "Qxg4",
+        "fxg4"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  }
+}
