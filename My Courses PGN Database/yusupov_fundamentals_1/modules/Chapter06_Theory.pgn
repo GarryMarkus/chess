@@ -1,0 +1,221 @@
+[Event "Value of the Pieces - Piece Placement (Study 1)"]
+[Site "Training Study"]
+[Date "1880.??.??"]
+[Round "6.T1"]
+[White "B. Horwitz"]
+[Black "Black"]
+[Result "1-0"]
+[FEN "6b1/5p2/2B2K2/7k/8/6P1/8/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Relative strength of the pieces"]
+
+{ Position given as a starting diagram.
+
+Although standard piece values rate a minor piece at three pawns, piece placement changes everything. White wins here because Black's bishop and king are passively trapped on the edge. [%csl Rh5,Rg8][%cal Gc6f3] }
+1. Bf3+ { Forcing the black king onto the edge. } 1... Kh6
+{ Forced corner retreat. } 2. g4 { Closing the cage around Black's king. } 2...
+Kh7 { Avoiding immediate mate on g5. } ( 2... Bh7
+{ Trying to block with the bishop fails immediately. } 3. g5# { Checkmate! } )
+3. g5 { Advancing steadily. } 3... Kh8 { Only move. } 4. Be4
+{ Wait move putting Black into mutual zugzwang! } 4... Bh7
+{ Forced surrender of the bishop. } 5. Bxh7 Kxh7 6. Kxf7
+{ Winning cleanly by escorting the g-pawn home. } 6... Kh8 7. Kg6 Kg8 8. Kh6
+Kh8 9. g6 { Decisive advantage. } 1-0
+
+
+
+[Event "Value of the Pieces - Active Piece Coordination (Study 2)"]
+[Site "USSR Ch Semifinal, Leningrad"]
+[Date "1949.??.??"]
+[Round "6.T2"]
+[White "M. Taimanov"]
+[Black "G. Lisitsin"]
+[Result "1-0"]
+[FEN "n1r1n1k1/1pr1q1pp/p3p3/P1N1N3/3P1P2/1QR1P3/P5PP/2R3K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Relative strength of the pieces"]
+
+{ Position given as a starting diagram.
+
+White exploits central control, active piece coordination, and high mobility to launch a startling tactical combination. [%cal Gc5b7,Gb3b7] }
+1. Nxb7 { !! Sacrificing on b7 to shred Black's queenside defenses. } 1... Rxb7
+{ Virtually forced. } 2. Qxb7
+{ ! Surrendering the queen for two active rooks and total domination. } 2...
+Qxb7 3. Rxc8 { Attacking the passive knight on e8. } 3... Kf8 4. Rb8
+{ ! After this strong move, Black can no longer defend both knights. } 4... Qe7
+{ Retreating the queen. } ( 4... Qxb8
+{ Returning the queen fails immediately. } 5. Nd7+
+{ Knight fork winning cleanly. } ) ( 4... Qa7
+{ Side-stepping along the seventh rank loses by force. } 5. Rxe8+ { ! } 5...
+Kxe8 6. Rc8+ Ke7 7. Nc6+ { Royal fork! } ) 5. Rxa8
+{ White emerges with a decisive material and positional advantage. } 5... g6 6.
+Rcc8 Kg7 7. Rxe8 Qc7 8. Rec8 Qb7 9. Rab8 Qa7 10. Rh8 Qe7 11. Rbg8+ Kh6 12.
+Rxg6+ Kh5 13. Rg3 Kh4 14. Nf3+ Kh5 15. Rhg8 { Black resigns. } 1-0
+
+
+
+[Event "Value of the Pieces - Mobility Over Material (Study 3)"]
+[Site "Penza"]
+[Date "1950.??.??"]
+[Round "6.T3"]
+[White "Mantefel"]
+[Black "Presnjakov"]
+[Result "1-0"]
+[FEN "8/pp6/2p2q2/6k1/3bQ2p/3B4/PP4PP/7K w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Relative strength of the pieces"]
+
+{ Position given as a starting diagram.
+
+White opens the h-file so the queen and light-squared bishop overpower Black's scattered forces. [%cal Gg2g3,Gd3h7] }
+1. g3
+{ ! Opening the kingside lines; Black resigned as mate and bishop loss cannot both be prevented. }
+1... hxg3 2. hxg3 { Threatening decisive infiltration on the h-file. } 2...
+Qh6+ { Spite check. } ( 2... Kh6 3. Qh7+ Kg5 4. Qh4# ) ( 2... Kh5 3. Qh7+ Kg4 (
+3... Qh6 4. Qf5+ Qg5 5. Qh3+ ) 4. Be2+ ( 4. Qh3+ { Decisive. } ) 4... Kxg3 (
+4... Kg5 5. Qh5# ) 5. Qh2# ) 3. Kg2 { Calmly escaping. } 3... c5 4. Qf5#
+{ Checkmate! } 1-0
+
+
+
+[Event "Value of the Pieces - Knight Mobility (Study 4)"]
+[Site "USSR Ch Semifinal, Baku"]
+[Date "1951.??.??"]
+[Round "6.T4"]
+[White "R. Nezhmetdinov"]
+[Black "Y. Estrin"]
+[Result "1-0"]
+[FEN "4r1k1/4bppp/1r2qn1p/p4N2/1pp1PQ2/1P3N1P/P4PP1/R3R1K1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Relative strength of the pieces"]
+
+{ Position given as a starting diagram.
+
+White wins with an artistic combination made possible by the great mobility of the f3-knight. [%cal Gf5g7,Gf3d4] }
+1. Nxg7 { ! Breaking apart Black's kingside pawn shield. } 1... Kxg7 2. Nd4
+{ ! Opening lines and attacking the queen simultaneously. } 2... Qc8 3. Nf5+
+{ Checking decisively. } 3... Kg8 4. Qg3+
+{ Bringing the queen into the fatal attack. } 4... Ng4 5. Qxg4+
+{ Black resigned; after blocking on g5 or g6, White follows up with a lethal knight check on e7. }
+5... Bg5 ( 5... Rg6 6. Nxe7+ { Forking king and queen. } ) 6. Ne7+
+{ Forking king and queen. } 1-0
+
+
+
+[Event "Value of the Pieces - Two Rooks vs Queen (Study 5)"]
+[Site "France"]
+[Date "2002.??.??"]
+[Round "6.T5"]
+[White "Cousigne"]
+[Black "Black"]
+[Result "0-1"]
+[FEN "8/4r1k1/6r1/5Q1K/4p3/4P3/8/8 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Two rooks against a queen"]
+
+{ Position given as a starting diagram.
+
+Two rooks are normally stronger than a queen because they double up against the same targets. Here Black's king is safe while White's king and queen are awkwardly placed, allowing a clean win. [%cal Ge7e6] }
+1... Ree6
+{ ! Preparing a decisive rook check along the h-file and trapping White's queen. }
+2. Qd5 { Trying to flee. } 2... Rh6+ 3. Kg4 Reg6+ 4. Kf4 Rh4+ 5. Kf5 Rh5+ 6.
+Kf4 Rxd5 { Black captures White's queen and wins effortlessly. } 0-1
+
+
+
+[Event "Value of the Pieces - Rook and Minor Piece vs Queen (Study 6)"]
+[Site "Linares"]
+[Date "1988.??.??"]
+[Round "6.T6"]
+[White "J. Nunn"]
+[Black "Black"]
+[Result "0-1"]
+[FEN "8/5pp1/4n1k1/5r1p/8/3Q4/5P1K/8 b - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Rook and minor piece against queen"]
+
+{ Position given as a starting diagram.
+
+When play is concentrated on a single wing, a rook and minor piece are fully competitive against a queen. Black redeploys the knight to hunt down White's weak f2-pawn and advance the kingside majority. [%cal Ge6g5,Gg5f3] }
+1... Ng5 { ! Redeploying the knight toward f3 and g4 to attack f2. } 2. Kg3 Nf3
+3. Qe4 Ne5 4. Qc2 Ng4 5. f3 Ne5 6. f4 Ng4 7. Qd3 Nh6
+{ Planning to unpin cleanly by advancing the g-pawn. } 8. Qd6+ Kh7 9. Qd3 ( 9.
+Qe7 g6 10. Qf8 Ng4 11. Kf3 Ne5+ { Winning decisively. } ) 9... g6 10. Qd7 Ng4
+11. Qa7 Kg7 12. Qd4+ Nf6 13. Qb2 Kh7 14. Qb7 Nd5 { -+ } 15. Qa7 Nxf4 16. Qd7
+Ne6 17. Qb7 Rf4 18. Qb5 h4+ 19. Kh3 g5 20. Qb7 { ?! } ( 20. Qd3+ Kg7 21. Qc3+
+Nd4 { !? Resisting slightly longer. } ) 20... Nf8
+{ ! Heading to g6 to shield the black king completely. } 21. Qd5 ( 21. Qe7 g4+
+22. Kg2 Ng6 { -+ } ) 21... Kh6 22. Qd6+ Ng6 23. Qd2 g4+ 24. Kg2 Kh5 25. Qd5+ f5
+26. Qd7 h3+ 27. Kg1 g3 { ! } 28. Qh7+ Kg5 29. Qxh3 Nh4
+{ ! White resigned in view of unstoppable kingside threats. } 0-1
+
+
+
+[Event "Value of the Pieces - Minor Piece Over Three Pawns (Study 7)"]
+[Site "Reykjavik"]
+[Date "1990.??.??"]
+[Round "6.T7"]
+[White "M. Petursson"]
+[Black "J. Nunn"]
+[Result "1-0"]
+[FEN "2bbr3/6kp/1p1q1pp1/r1p5/2BpPN2/3N4/2Q3PP/4RRK1 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Minor piece against three pawns"]
+
+{ Position given as a starting diagram.
+
+In the middlegame, an extra minor piece normally defeats three scattered pawns because the extra piece generates a direct kingside attack. [%cal Gc2f2,Ge4e5] }
+1. Qf2 { ! Targeting the kingside before breaking open the center. } 1... Ra7 (
+1... b5 { Queenside counterplay comes too late. } 2. e5 { ! } 2... fxe5 3. Nxe5
+{ ! } 3... bxc4 ( 3... Rxe5 4. Rxe5 Qxe5 5. Ne6+ { ! } 5... Kh6 6. Qf8+ Kh5 7.
+Be2+ Qxe2 8. Nf4+ { Winning. } ) 4. Nh5+ { ! } 4... gxh5 5. Qf7+
+{ Crushing attack. } ) 2. e5
+{ ! White has an extra piece and attacks energetically. } 2... fxe5 3. Nxe5
+Rae7 ( 3... Rxe5 4. Rxe5 Qxe5 5. Ne6+ { ! } 5... Kh6 ( 5... Bxe6 6. Qf8#
+{ Checkmate. } ) 6. Qf8+ Kh5 7. Be2+ Qxe2 8. Nf4+ { Forking king and queen. } )
+( 3... Bg5 4. Nf7 { ! } 4... Rxf7 5. Nh5+ { ! } 5... Kh6 6. Qxf7 Rxe1 7. Rxe1
+gxh5 ( 7... Kxh5 8. Qxh7+ Bh6 9. Be2+ Kg5 10. h4+ { Decisive attack. } ) 8. Bd3
+Be3+ 9. Rxe3 dxe3 10. Qxh7+ Kg5 11. Qg7+ Kh4 ( 11... Kf4 12. Qg3# ) 12. g3+ Kh3
+13. Bf1# { Checkmate. } ) 4. Nf7 { ! Decisive tactical blow. } 4... Rxf7 ( 4...
+Qc6 5. Nxd8 { Winning cleanly. } ) ( 4... Qc7 5. Nh5+ gxh5 6. Qf6+
+{ Winning attack. } ) 5. Rxe8 { White wins cleanly. } 1-0
+
+
+
+[Event "Value of the Pieces - Two Minor Pieces vs Rook and Pawns (Study 8)"]
+[Site "Lazne Bohdanec"]
+[Date "1996.??.??"]
+[Round "6.T8"]
+[White "V. Babula"]
+[Black "M. Kaminski"]
+[Result "1-0"]
+[FEN "4rrk1/ppp2pq1/7p/2P3p1/8/P4PPB/2QB2KP/4R3 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Two minor pieces against rook and pawns"]
+
+{ Position given as a starting diagram.
+
+In the middlegame, two active minor pieces frequently overpower a rook and two pawns when targeting an exposed enemy king. [%cal Gd2c3] }
+1. Bc3 { Exploiting the open dark squares around Black's king. } 1... f6
+{ Forced block. } ( 1... Rxe1 2. Bxg7 Kxg7 3. Qc3+ { Winning Black's rook. } )
+( 1... Qg6 2. Bf5 Qc6 3. Bh7# { Checkmate. } ) 2. Be6+ Kh8 3. Qf5 c6 4. Rd1 Re7
+5. Rd6 { ! } 5... h5 6. Bc4 { Black cannot defend the f6-pawn. } 1-0
+
+
+
