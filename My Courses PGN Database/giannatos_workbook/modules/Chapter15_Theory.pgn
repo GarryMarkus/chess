@@ -1,0 +1,25 @@
+[Event "Interference - Core Concept"]
+[Site "Charlotte, NC"]
+[Date "2021.??.??"]
+[Round "15.01"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[FEN "8/8/P7/1K6/2Pbp3/8/4k3/8 w - - 0 1"]
+[SetUp "1"]
+[Annotator "Chess Analysis"]
+[Section "Theory"]
+[Topic "Interference Fundamentals"]
+
+{ Position given as a starting diagram.
+
+Interference (or obstruction) is a tactic in which a piece is placed or forced between an enemy defender and its target line of defense.
+
+Here White wants to advance the passed a6-pawn, but Black's bishop on d4 stops promotion along the a7-square. White to move and clear the path by interference. [%csl Ya7][%cal Gd4a7,Gc4c5] }
+1. c5
+{ White pushes the c-pawn directly onto the a7-d4 diagonal, shutting out Black's bishop! [%csl Gc5][%cal Gc4c5] }
+1... Kf3 { Even if Black's king hurries back, the obstruction is decisive. } 2.
+a7 { The pawn advances freely toward promotion. [%csl Ga7][%cal Ga6a7] } 1-0
+
+
+
