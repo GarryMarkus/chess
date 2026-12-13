@@ -1,0 +1,861 @@
+{
+  "4-1": {
+    "fen": "8/3k4/8/3K4/3P4/8/8/8 w - - 0 1",
+    "to_move": "White",
+    "source": "Example 1 (Key squares and opposition)",
+    "lines": [
+      [
+        "Ke5",
+        "Ke7",
+        "Kd5",
+        "Kd7",
+        "Kc5",
+        "Kc7",
+        "d5",
+        "Kd7",
+        "d6",
+        "Kd8",
+        "Kc6",
+        "Kc8",
+        "d7+",
+        "Kd8"
+      ],
+      [
+        "Ke5",
+        "Ke7",
+        "Kd5",
+        "Kd7",
+        "Kc5",
+        "Kc7",
+        "d5",
+        "Kd7",
+        "d6",
+        "Kc8",
+        "Kc6",
+        "Kd8",
+        "d7"
+      ]
+    ]
+  },
+  "4-2": {
+    "fen": "8/8/8/6p1/7k/8/6K1/8 b - - 0 1",
+    "to_move": "Black",
+    "source": "G. Maroczy -- F. Marshall, Monte Carlo 1903 (Example 2)",
+    "lines": [
+      [
+        "Kg4",
+        "Kh2",
+        "Kf3",
+        "Kh3",
+        "g4+",
+        "Kh2",
+        "Kf2",
+        "Kh1",
+        "Kg3",
+        "Kg1",
+        "Kh3",
+        "Kh1",
+        "g3",
+        "Kg1",
+        "g2",
+        "Kf2",
+        "Kh2"
+      ],
+      [
+        "Kg4",
+        "Kh2",
+        "Kf3",
+        "Kh3",
+        "g4+",
+        "Kh2",
+        "Kf2",
+        "Kh1",
+        "g3"
+      ],
+      [
+        "Kg4",
+        "Kh2",
+        "Kf3",
+        "Kh3",
+        "g4+",
+        "Kh2",
+        "g3+",
+        "Kh1",
+        "Kf2"
+      ],
+      [
+        "Kg4",
+        "Kh2",
+        "Kf3",
+        "Kh3",
+        "g4+",
+        "Kh2",
+        "g3+",
+        "Kh1",
+        "g2+",
+        "Kg1"
+      ],
+      [
+        "Kg4",
+        "Kf2",
+        "Kh3"
+      ],
+      [
+        "g4",
+        "Kh2",
+        "g3+",
+        "Kg2",
+        "Kg4",
+        "Kg1",
+        "Kf3",
+        "Kf1",
+        "g2+",
+        "Kg1",
+        "Kg3"
+      ]
+    ]
+  },
+  "4-3": {
+    "fen": "8/8/3k4/8/3K4/8/3P4/8 w - - 0 1",
+    "to_move": "White",
+    "source": "Example 3 (Tempo in reserve)",
+    "lines": [
+      [
+        "d3",
+        "Ke6",
+        "Kc5",
+        "Kd7",
+        "Kd5",
+        "Kc7",
+        "Ke6",
+        "Kd8",
+        "d4",
+        "Ke8",
+        "d5",
+        "Kd8",
+        "Kd6",
+        "Ke8",
+        "Kc7",
+        "Ke7",
+        "d6+"
+      ],
+      [
+        "d3",
+        "Ke6",
+        "Kc5",
+        "Kd7",
+        "Kd5",
+        "Kc7",
+        "Ke6",
+        "Kd8",
+        "d4",
+        "Ke8",
+        "d5",
+        "Kd8",
+        "d6",
+        "Ke8",
+        "d7+",
+        "Kd8"
+      ],
+      [
+        "d3",
+        "Ke6",
+        "Kc5",
+        "Kd7",
+        "Kd5",
+        "Kc7",
+        "d4",
+        "Kd7"
+      ],
+      [
+        "d3",
+        "Ke6",
+        "Kc5",
+        "Ke5",
+        "d4+",
+        "Ke6",
+        "Kc6",
+        "Ke7",
+        "d5"
+      ]
+    ]
+  },
+  "4-4": {
+    "fen": "8/8/8/8/8/7p/7k/5K2 w - - 0 1",
+    "to_move": "White",
+    "source": "Example 4 (Rook pawn blocking)",
+    "lines": [
+      [
+        "Kf2"
+      ]
+    ]
+  },
+  "4-5": {
+    "fen": "8/7K/5k2/7P/8/8/8/8 w - - 0 1",
+    "to_move": "White",
+    "source": "Example 5 (Rook pawn stalemate resource)",
+    "lines": [
+      [
+        "Kg8",
+        "Kg5"
+      ],
+      [
+        "h6",
+        "Kf7",
+        "Kh8",
+        "Kf8",
+        "h7",
+        "Kf7"
+      ]
+    ]
+  },
+  "4-6": {
+    "fen": "8/8/8/8/2k5/7K/7P/8 w - - 0 1",
+    "to_move": "White",
+    "source": "Y. Averbakh (Example 6: Rook pawn race)",
+    "lines": [
+      [
+        "Kg4",
+        "Kc5",
+        "Kg5",
+        "Kd6",
+        "Kg6",
+        "Ke7",
+        "Kg7",
+        "Ke6",
+        "h4",
+        "Kf5",
+        "h5",
+        "Kg5",
+        "h6"
+      ],
+      [
+        "Kg4",
+        "Kc5",
+        "Kg5",
+        "Kd6",
+        "Kg6",
+        "Ke6",
+        "h4",
+        "Ke7",
+        "Kg7"
+      ],
+      [
+        "Kg4",
+        "Kc5",
+        "Kg5",
+        "Kd6",
+        "Kg6",
+        "Ke6",
+        "Kg7",
+        "Kf5"
+      ],
+      [
+        "Kg4",
+        "Kc5",
+        "Kg5",
+        "Kd6",
+        "Kf6"
+      ]
+    ]
+  },
+  "4-7": {
+    "fen": "8/2k5/3p4/1K1P4/8/8/8/8 w - - 0 1",
+    "to_move": "White",
+    "source": "Example 7 (Pawn on the 5th rank)",
+    "lines": [
+      [
+        "Ka6",
+        "Kd7",
+        "Kb7",
+        "Ke7",
+        "Kc7",
+        "Ke8",
+        "Kxd6",
+        "Kd8",
+        "Ke6",
+        "Ke8",
+        "d6",
+        "Kd8",
+        "d7"
+      ]
+    ]
+  },
+  "4-8": {
+    "fen": "8/8/8/3p4/3P1k2/1K6/8/8 w - - 0 1",
+    "to_move": "White",
+    "source": "Example 8 (Defending key squares with opposition)",
+    "lines": [
+      [
+        "Kb4",
+        "Ke3",
+        "Kc3",
+        "Ke4",
+        "Kc2",
+        "Kxd4",
+        "Kd2",
+        "Kc4",
+        "Kc2",
+        "Kd4",
+        "Kd2",
+        "Ke4",
+        "Ke2",
+        "d4",
+        "Kd2",
+        "d3",
+        "Kd1",
+        "Ke3",
+        "Ke1",
+        "d2+",
+        "Kd1",
+        "Kd3"
+      ],
+      [
+        "Kb4",
+        "Ke3",
+        "Kc3",
+        "Ke4",
+        "Kc2",
+        "Kxd4",
+        "Kd2",
+        "Kc4",
+        "Kc2",
+        "Kd4",
+        "Kd2",
+        "Ke4",
+        "Ke2",
+        "d4",
+        "Kd2",
+        "d3",
+        "Ke1",
+        "Ke3",
+        "Kd1",
+        "d2"
+      ],
+      [
+        "Kb4",
+        "Ke3",
+        "Kc3",
+        "Ke4",
+        "Kd2",
+        "Kxd4"
+      ],
+      [
+        "Kb4",
+        "Ke3",
+        "Kc5",
+        "Ke4"
+      ],
+      [
+        "Kb4",
+        "Ke4",
+        "Kc5"
+      ],
+      [
+        "Kb2"
+      ],
+      [
+        "Kc2"
+      ],
+      [
+        "Kc3"
+      ]
+    ]
+  },
+  "4-9": {
+    "fen": "8/8/8/8/1P6/6k1/8/6K1 b - - 0 1",
+    "to_move": "Black",
+    "source": "Example 9 (The rule of the square)",
+    "lines": [
+      [
+        "Kf4",
+        "b5",
+        "Ke5",
+        "b6",
+        "Kd6",
+        "b7",
+        "Kc7"
+      ]
+    ]
+  },
+  "4-10": {
+    "fen": "8/5p2/4p3/8/3P4/6k1/P7/6K1 w - - 0 1",
+    "to_move": "White",
+    "source": "R. Bianchetti 1925 (Example 10: Rule of the square trick)",
+    "lines": [
+      [
+        "d5",
+        "exd5",
+        "a4",
+        "Kf4",
+        "a5"
+      ],
+      [
+        "d5",
+        "exd5",
+        "a4",
+        "d4",
+        "a5",
+        "d3",
+        "Kf1"
+      ],
+      [
+        "a4",
+        "Kf4"
+      ]
+    ]
+  },
+  "ex4-1": {
+    "fen": "8/8/8/1p6/8/1Pk5/8/1K6 w - - 0 1",
+    "to_move": "White",
+    "source": "N. Grigoriev, 1925",
+    "lines": [
+      [
+        "b4",
+        "Kxb4",
+        "Kb2"
+      ],
+      [
+        "Ka2",
+        "b4"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "ex4-2": {
+    "fen": "8/8/8/3kp3/8/8/8/3K4 w - - 0 1",
+    "to_move": "White",
+    "source": "Simple Pawn Endings (Ex. 4-2)",
+    "lines": [
+      [
+        "Ke1",
+        "Ke4",
+        "Ke2"
+      ],
+      [
+        "Ke1",
+        "Kd4",
+        "Kd2"
+      ],
+      [
+        "Ke1",
+        "Kc4",
+        "Ke2",
+        "Kd4",
+        "Kd2"
+      ],
+      [
+        "Kd2",
+        "Kd4",
+        "Ke2",
+        "Ke4",
+        "Kf2",
+        "Kd3",
+        "Ke1",
+        "Ke3"
+      ]
+    ],
+    "points": 2,
+    "stars": "2"
+  },
+  "ex4-3": {
+    "fen": "5k2/8/8/8/1P6/8/8/3K4 w - - 0 1",
+    "to_move": "White",
+    "source": "Simple Pawn Endings (Ex. 4-3)",
+    "lines": [
+      [
+        "Kc2",
+        "Ke7",
+        "Kb3",
+        "Kd6",
+        "Ka4",
+        "Kc6",
+        "Ka5",
+        "Kb7",
+        "Kb5"
+      ],
+      [
+        "Kc2",
+        "Ke7",
+        "Kb3",
+        "Kd6",
+        "Ka4",
+        "Kc6",
+        "Ka5",
+        "Kc7",
+        "Ka6"
+      ],
+      [
+        "Kc2",
+        "Ke7",
+        "Kb3",
+        "Kd6",
+        "Kc4",
+        "Kc6"
+      ]
+    ],
+    "points": 2,
+    "stars": "2"
+  },
+  "ex4-4": {
+    "fen": "8/7p/4K2P/8/5k2/8/8/8 w - - 0 1",
+    "to_move": "White",
+    "source": "Simple Pawn Endings (Ex. 4-4)",
+    "lines": [
+      [
+        "Kf6",
+        "Ke4",
+        "Kg7",
+        "Kf5",
+        "Kxh7",
+        "Kf6",
+        "Kg8"
+      ],
+      [
+        "Kf7",
+        "Ke5",
+        "Kg7",
+        "Ke6",
+        "Kxh7",
+        "Kf7"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "ex4-5": {
+    "fen": "8/8/8/1k6/8/K7/6P1/8 w - - 0 1",
+    "to_move": "White",
+    "source": "N. Grigoriev (Ex. 4-5)",
+    "lines": [
+      [
+        "Kb3",
+        "Kc5",
+        "Kc3",
+        "Kd5",
+        "Kd3",
+        "Ke5",
+        "Ke3",
+        "Kf5",
+        "Kf3",
+        "Kg5",
+        "Kg3",
+        "Kf5",
+        "Kh4",
+        "Kf6",
+        "Kh5",
+        "Kg7",
+        "Kg5",
+        "Kf7",
+        "Kh6",
+        "Kg8",
+        "Kg6"
+      ],
+      [
+        "g4",
+        "Kc4"
+      ]
+    ],
+    "points": 2,
+    "stars": "2"
+  },
+  "ex4-6": {
+    "fen": "k7/8/1p6/8/1P6/5K2/8/8 w - - 0 1",
+    "to_move": "White",
+    "source": "N. Grigoriev, 1925 (Ex. 4-6)",
+    "lines": [
+      [
+        "b5",
+        "Kb7",
+        "Ke4",
+        "Kc7",
+        "Ke5",
+        "Kd7",
+        "Kd5",
+        "Kc7",
+        "Ke6",
+        "Kb7",
+        "Kd6",
+        "Kb8",
+        "Kc6",
+        "Ka7",
+        "Kc7",
+        "Ka8",
+        "Kxb6",
+        "Kb8",
+        "Ka6"
+      ],
+      [
+        "b5",
+        "Kb7",
+        "Ke4",
+        "Kc7",
+        "Kd5",
+        "Kd7",
+        "Ke5",
+        "Ke7"
+      ],
+      [
+        "Ke4",
+        "b5"
+      ]
+    ],
+    "points": 2,
+    "stars": "2"
+  },
+  "ex4-7": {
+    "fen": "8/7p/8/4kpPP/8/8/8/5K2 w - - 0 1",
+    "to_move": "White",
+    "source": "Simple Pawn Endings (Ex. 4-7)",
+    "lines": [
+      [
+        "h6",
+        "Ke6",
+        "g6",
+        "hxg6",
+        "h7"
+      ],
+      [
+        "Kf2",
+        "f4"
+      ],
+      [
+        "g6",
+        "hxg6",
+        "h6",
+        "Kf6"
+      ]
+    ],
+    "points": 2,
+    "stars": "2"
+  },
+  "ex4-8": {
+    "fen": "8/8/3p4/k7/P1P5/p7/2K5/8 w - - 0 1",
+    "to_move": "White",
+    "source": "N. Grigoriev, 1923 (Ex. 4-8)",
+    "lines": [
+      [
+        "Kb3",
+        "a2",
+        "Kb2",
+        "Kb4",
+        "Ka1",
+        "Kxa4",
+        "c5",
+        "dxc5",
+        "Kxa2",
+        "Kb4",
+        "Kb2",
+        "Kc4",
+        "Kc2"
+      ],
+      [
+        "Kb3",
+        "a2",
+        "Kxa2",
+        "Kxa4",
+        "Kb2",
+        "Kb4"
+      ],
+      [
+        "c5",
+        "dxc5",
+        "Kb3",
+        "a2",
+        "Kb2",
+        "Kb4",
+        "Ka1",
+        "Kb3",
+        "a5",
+        "c4",
+        "a6",
+        "c3",
+        "a7",
+        "c2",
+        "a8=Q",
+        "c1=Q#"
+      ]
+    ],
+    "points": 3,
+    "stars": "3"
+  },
+  "ex4-9": {
+    "fen": "8/8/3p4/2k5/4P3/8/8/1K6 w - - 0 1",
+    "to_move": "White",
+    "source": "Simple Pawn Endings (Ex. 4-9)",
+    "lines": [
+      [
+        "e5",
+        "dxe5",
+        "Kc1",
+        "Kd5",
+        "Kd1",
+        "Ke4",
+        "Ke2"
+      ],
+      [
+        "e5",
+        "dxe5",
+        "Kc1",
+        "Kd4",
+        "Kd2"
+      ],
+      [
+        "e5",
+        "dxe5",
+        "Kc2",
+        "Kc4"
+      ],
+      [
+        "Kc2",
+        "Kd4",
+        "e5",
+        "Kxe5"
+      ]
+    ],
+    "points": 2,
+    "stars": "3"
+  },
+  "ex4-10": {
+    "fen": "8/7k/5Pp1/8/5K2/8/8/8 w - - 0 1",
+    "to_move": "White",
+    "source": "L. Prokes (Ex. 4-10)",
+    "lines": [
+      [
+        "Kg5",
+        "Kh8",
+        "Kh6",
+        "g5",
+        "f7"
+      ],
+      [
+        "Kg5",
+        "Kh8",
+        "Kh6",
+        "g5",
+        "Kxg5",
+        "Kh7",
+        "Kf5",
+        "Kg8",
+        "Ke6",
+        "Kf8",
+        "f7"
+      ],
+      [
+        "Kg5",
+        "Kh8",
+        "Kh6",
+        "g5",
+        "Kxg5",
+        "Kh7",
+        "Kh5"
+      ],
+      [
+        "Kg5",
+        "Kh8",
+        "Kh6",
+        "g5",
+        "Kxg5",
+        "Kg8",
+        "Kg6",
+        "Kf8",
+        "f7"
+      ],
+      [
+        "Kg5",
+        "Kh8",
+        "Kh6",
+        "Kg8",
+        "Kxg6",
+        "Kf8",
+        "f7"
+      ],
+      [
+        "Kg5",
+        "Kh8",
+        "Kh6",
+        "Kg8",
+        "Kxg6",
+        "Kh8",
+        "Kf7"
+      ],
+      [
+        "Kg5",
+        "Kg8",
+        "Kxg6"
+      ]
+    ],
+    "points": 2,
+    "stars": "2"
+  },
+  "ex4-11": {
+    "fen": "1k6/1p1K4/1P6/2P5/8/8/8/8 w - - 0 1",
+    "to_move": "White",
+    "source": "Simple Pawn Endings (Ex. 4-11)",
+    "lines": [
+      [
+        "Kd8",
+        "Ka8",
+        "c6",
+        "bxc6",
+        "Kc7"
+      ],
+      [
+        "Kd8",
+        "Ka8",
+        "c6",
+        "Kb8",
+        "c7+"
+      ],
+      [
+        "Kd6",
+        "Kc8",
+        "Ke7",
+        "Kb8",
+        "Kd7",
+        "Ka8",
+        "c6"
+      ],
+      [
+        "c6",
+        "bxc6",
+        "Kxc6",
+        "Kc8"
+      ]
+    ],
+    "points": 2,
+    "stars": "1"
+  },
+  "ex4-12": {
+    "fen": "8/8/8/7p/2K5/8/6kP/8 w - - 0 1",
+    "to_move": "White",
+    "source": "Simple Pawn Endings (Ex. 4-12)",
+    "lines": [
+      [
+        "h4",
+        "Kg3",
+        "Kd3",
+        "Kxh4",
+        "Ke2",
+        "Kg3",
+        "Kf1"
+      ],
+      [
+        "Kd3",
+        "Kxh2",
+        "Ke2",
+        "Kg2"
+      ]
+    ],
+    "points": 1,
+    "stars": "1"
+  },
+  "scoring": {
+    "max_points": 22,
+    "excellent": 18,
+    "good": 15,
+    "pass": 12,
+    "advice": "If you scored less than 12 points, it is recommended to read the chapter again and repeat the exercises solved incorrectly."
+  }
+}

@@ -1,0 +1,586 @@
+\documentclass[12pt,twoside]{article}
+\usepackage[a4paper, margin=2.0cm]{geometry}
+\usepackage{fontspec}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+\usepackage{tocloft}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{tcolorbox}
+\usepackage{chess_macros}
+
+\raggedright
+\pagestyle{plain}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\renewcommand{\theorydiagramscale}{0.86\linewidth}
+\renewcommand{\theorythreedscale}{0.70\linewidth}
+\renewcommand{\diagramscale}{0.82\linewidth}
+\setlength{\columnsep}{1.2cm}
+
+% Keep point badge right-aligned on move line
+\renewcommand{\ptbadge}[1]{\unskip\nobreak\hspace*{0.6em}\hspace*{\fill}\mbox{\textbf{(#1)}}}
+
+% Enhanced Table of Contents geometry & dotted leaders
+\setcounter{tocdepth}{3}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftsubsecleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftsubsubsecleader}{\cftdotfill{\cftdotsep}}
+\setlength{\cftbeforesecskip}{8pt plus 2pt minus 1pt}
+\setlength{\cftbeforesubsecskip}{4pt plus 1pt minus 1pt}
+\setlength{\cftbeforesubsubsecskip}{1.5pt}
+\renewcommand{\cftsecfont}{\bfseries}
+\renewcommand{\cftsubsecfont}{\normalfont}
+\renewcommand{\cftsubsubsecfont}{\small\normalfont}
+\renewcommand{\cftsubsubsecpagefont}{\small\normalfont}
+\setlength{\cftsecindent}{0pt}
+\setlength{\cftsubsecindent}{1.2em}
+\setlength{\cftsubsubsecindent}{2.8em}
+
+\begin{document}
+
+\begin{titlepage}
+    \centering
+    \vspace*{7.5cm}
+    {\Huge \textbf{Chapter 04: Simple pawn endings}\par}
+    \vspace{1.5cm}
+    {\Large Garry Markus\par}
+    \vfill
+\end{titlepage}
+
+\clearpage
+\pagenumbering{roman}
+\tableofcontents
+\clearpage
+
+\pagenumbering{arabic}
+\setcounter{page}{1}
+
+% =========================================================================
+% Theory Page 1: Promoting the Pawn, Key Squares & Diagrams 4-1, 4-2
+% =========================================================================
+\section*{Chapter 04: Simple pawn endings}
+\addcontentsline{toc}{section}{Simple pawn endings}
+
+This lesson examines the essential building blocks of pawn endings: key squares, the opposition, rook pawns, and the rule of the square.
+
+\vspace{0.10cm}
+\subsection*{Promoting the pawn}
+\addcontentsline{toc}{subsection}{Promoting the pawn}
+
+The strongest defense for a king fighting against a pawn is occupying a square directly in its path. In response, the stronger side must try to place the attacking king in front of the pawn. \textit{Key squares} are those which, once controlled by the attacking king, guarantee a win.
+
+\vspace{0.12cm}
+\addcontentsline{toc}{subsubsection}{Diagram 4-1: Key Squares and Opposition}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\square\)\,\(\blacksquare\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams_grayscale/4-1.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{Diagram 4-1 (Example 1)}\\
+  {\small White to play \evaleq\ \textbullet\ Black to play \evalww}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{Key Squares \& Mutual Zugzwang}\\[0.04cm]
+  {\small
+  Here the key squares are c6, d6, and e6. The kings stand face to face in \textit{opposition}. Whoever must move yields the opposition---a situation of \textit{mutual zugzwang}. Because the pawn has not crossed the center line, Black retains a vital back-rank retreat.\\[0.05cm]
+  \textbf{Black to move:} \textbf{1...Ke7 2.~Kc6} (seizing c6) \textbf{2...Kd8 3.~Kd6 Kc8 4.~Ke7} (flanking) \textbf{4...Kc7 5.~d5\evalww}.\\[0.04cm]
+  \textbf{White to move:} \textbf{1.~Ke5 Ke7! 2.~Kd5 Kd7! 3.~Kc5 Kc7!} (holding opposition) \textbf{4.~d5 Kd7 5.~d6 Kd8!} \textbf{6.~Kc6 Kc8 7.~d7+ Kd8\evaleq}.
+  \sideline{Not \mbox{5...Kc8??} due to \mbox{6.~Kc6} \mbox{Kd8} \mbox{7.~d7\(\odot\)}.}
+  }
+\end{minipage}
+
+\vspace{0.25cm}
+\addcontentsline{toc}{subsubsection}{Diagram 4-2: G.~Maroczy -- F.~Marshall (Monte Carlo 1903)}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams_grayscale/4-2.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{Diagram 4-2 (Example 2 \evalbb)}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{G.~Maroczy -- F.~Marshall}\\[0.02cm]
+  {\scriptsize Monte Carlo 1903}\\[0.05cm]
+  {\small
+  Promoting a knight pawn demands alertness against stalemate traps. With the king in front of a pawn on the fourth rank (or White's fifth), any non-rook pawn wins regardless of turn.\\
+  \textbf{1...Kg4\(\odot\)\ 2.~Kh2} (\mbox{2.~Kf2} \mbox{Kh3\evalbb}) \textbf{2...Kf3 3.~Kh3 g4+ 4.~Kh2 Kf2! 5.~Kh1 Kg3 6.~Kg1 Kh3!} (\mbox{0--1})
+  \sideline{\mbox{1...g4??} \mbox{2.~Kh2} \mbox{g3+} \mbox{3.~Kg2} \mbox{Kg4} \mbox{4.~Kg1!} \mbox{Kf3} \mbox{5.~Kf1} \mbox{g2+} \mbox{6.~Kg1} \mbox{Kg3\evaleq}; \mbox{4...g3+??} \mbox{5.~Kh1!} \mbox{Kf2} stalemate (\mbox{5...g2+} \mbox{6.~Kg1\evaleq}); \mbox{5...g3??} stalemate. Resigned in view of \mbox{7.~Kh1} \mbox{g3} \mbox{8.~Kg1} \mbox{g2\(\odot\)} \mbox{9.~Kf2} \mbox{Kh2\evalbb}.}
+  }
+\end{minipage}
+
+\vspace*{\fill}
+\clearpage
+
+% =========================================================================
+% Theory Page 2: Tempo in Reserve & Rook Pawns (Diagrams 4-3, 4-4, 4-5)
+% =========================================================================
+\addcontentsline{toc}{subsubsection}{Diagram 4-3: Tempo in Reserve (Example 3)}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorythreedscale}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams_grayscale/4-3.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{Diagram 4-3 (Example 3 \evalww)}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{Gaining Opposition With a Spare Tempo}\\[0.04cm]
+  {\small
+  To seize a key square, the stronger side often pushes the opposing king aside with a spare pawn move.\\
+  \textbf{1.~d3!} White holds a tempo in reserve and wins the opposition. \textbf{1...Ke6 2.~Kc5! Kd7 3.~Kd5 Kc7 4.~Ke6! Kd8 5.~d4 Ke8 6.~d5 Kd8 7.~Kd6 Ke8 8.~Kc7 Ke7 9.~d6+\evalww}
+  \sideline{\mbox{2...Ke5} \mbox{3.~d4+} \mbox{Ke6} \mbox{4.~Kc6} \mbox{Ke7} \mbox{5.~d5\evalww}; not \mbox{4.~d4??} \mbox{Kd7\(\odot\)}; not \mbox{7.~d6??} \mbox{Ke8} \mbox{8.~d7+} \mbox{Kd8\(\odot\)}.}
+  }
+\end{minipage}
+
+\vspace{0.18cm}
+\subsection*{Rook pawn}
+\addcontentsline{toc}{subsection}{Rook pawn}
+
+\addcontentsline{toc}{subsubsection}{Diagram 4-4: Rook Pawn Blocking (Example 4)}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorythreedscale}
+    \makebox[\linewidth][r]{\(\square\)\,\(\blacksquare\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams_grayscale/4-4.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{Diagram 4-4 (Example 4 \evaleq)}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{Key Squares for the h-Pawn (g2 and g1)}\\[0.04cm]
+  {\small
+  The defender draws by placing the king in front of the rook pawn or blocking the attacker inside from f1 or f2. To win, Black must seize control of g2 or g1. Regardless of turn, this diagram is drawn:\\
+  \textbf{1.~Kf2\evaleq}
+  \sideline{With Black to play: \mbox{1...Kg3} \mbox{2.~Kg1\evaleq} \mbox{h2+} \mbox{3.~Kh1} \mbox{Kh3} stalemate.}
+  }
+\end{minipage}
+
+\vspace{0.18cm}
+\addcontentsline{toc}{subsubsection}{Diagram 4-5: Useful Drawing Position (Example 5)}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorythreedscale}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams_grayscale/4-5.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{Diagram 4-5 (Example 5 \evaleq)}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{Trapping the Attacking King}\\[0.04cm]
+  {\small
+  A standard rook-pawn drawing pattern: the defending king traps White in the corner or attacks the pawn immediately.\\
+  \textbf{1.~Kg8 Kg5\evaleq}
+  \sideline{\mbox{1.~h6} \mbox{Kf7} \mbox{2.~Kh8} \mbox{Kf8} \mbox{3.~h7} \mbox{Kf7} stalemate.}
+  }
+\end{minipage}
+
+\vspace*{\fill}
+\clearpage
+
+% =========================================================================
+% Theory Page 3: Averbakh Study, 5th Rank & Defense (Diagrams 4-6, 4-7, 4-8)
+% =========================================================================
+\addcontentsline{toc}{subsubsection}{Diagram 4-6: Y.~Averbakh (Example 6)}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorythreedscale}
+    \makebox[\linewidth][r]{\(\square\)\,\(\blacksquare\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams_grayscale/4-6.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{Diagram 4-6 (Example 6 \evalww/\evaleq)}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{Y.~Averbakh}\\[0.04cm]
+  {\small
+  The key squares are g7 and g8.\\
+  \textbf{Black to move draws:} \textbf{1...Kc5 2.~Kg4 Kd6 3.~Kg5 Ke7 4.~Kg6 Kf8\evaleq} \textbf{5.~Kh7 Kf7 6.~h4 Kf8 7.~h5 Kf7 8.~h6 Kf8 9.~Kh8 Kf7 10.~h7 Kf8} stalemate.
+  \sideline{\mbox{5.~h4} \mbox{Kg8} \mbox{6.~h5} \mbox{Kh8} \mbox{7.~Kh6} \mbox{Kg8} \mbox{8.~Kg6} \mbox{Kh8\evaleq}; \mbox{9.~Kg6} \mbox{Kg8\evaleq}.}
+  \textbf{White to move wins:} \textbf{1.~Kg4 Kc5 2.~Kg5 Kd6 3.~Kg6} (\mbox{3.~Kf6}) \textbf{3...Ke7 4.~Kg7! Ke6 5.~h4 Kf5 6.~h5 Kg5 7.~h6\evalww}
+  \sideline{\mbox{3...Ke6} \mbox{4.~h4!} \mbox{Ke7} \mbox{5.~Kg7!\evalww} (not \mbox{4.~Kg7?} \mbox{Kf5}).}
+  }
+\end{minipage}
+
+\vspace{0.18cm}
+\addcontentsline{toc}{subsubsection}{Diagram 4-7: Pawn on the Fifth Rank (Example 7)}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorythreedscale}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams_grayscale/4-7.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{Diagram 4-7 (Example 7 \evalww)}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{Rapid Position Evaluation}\\[0.04cm]
+  {\small
+  \textbf{1.~Ka6! Kd7 2.~Kb7 Ke7 3.~Kc7 Ke8 4.~Kxd6 Kd8}
+  Because the white pawn already stands on the fifth rank, opposition does not save Black. White wins regardless of turn: \textbf{5.~Ke6 Ke8 6.~d6 Kd8 7.~d7\(\odot\)\evalww}.
+  }
+\end{minipage}
+
+\vspace{0.18cm}
+\addcontentsline{toc}{subsubsection}{Diagram 4-8: Defending Key Squares (Example 8)}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorythreedscale}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams_grayscale/4-8.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{Diagram 4-8 (Example 8 \evaleq)}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{Holding Opposition After Losing a Pawn}\\[0.04cm]
+  {\small
+  \textbf{1.~Kb4!? Ke3! 2.~Kc3! Ke4 3.~Kc2! Kxd4 4.~Kd2\evaleq} White forfeits d4 yet keeps the opposition to guard c3, d3, and e3: \textbf{4...Kc4 5.~Kc2 Kd4 6.~Kd2 Ke4 7.~Ke2 d4 8.~Kd2 d3 9.~Kd1! Ke3 10.~Ke1 d2+ 11.~Kd1 Kd3} stalemate.
+  \sideline{\mbox{1.~Kb2\evaleq}, \mbox{1.~Kc2\evaleq}, \mbox{1.~Kc3\evaleq}; \mbox{1...Ke4??} \mbox{2.~Kc5\(\odot\)}; \mbox{2.~Kc5??} \mbox{Ke4\evalbb}; \mbox{3.~Kd2??} \mbox{Kxd4\evalbb}; \mbox{9.~Ke1??} \mbox{Ke3} \mbox{10.~Kd1} \mbox{d2\(\odot\)}.}
+  }
+\end{minipage}
+
+\vspace*{\fill}
+\clearpage
+
+% =========================================================================
+% Theory Page 4: The Rule of the Square (Diagrams 4-9 & 4-10)
+% =========================================================================
+\subsection*{The rule of the square}
+\addcontentsline{toc}{subsection}{The rule of the square}
+
+When both kings are far from a passed pawn, the \textit{rule of the square} gives an immediate evaluation: \textit{if the defending king stands inside the pawn's square, or can step into it on the next move, it catches the pawn; otherwise it cannot.} When a pawn sits on its starting rank with the option of a two-square advance, the square begins one rank ahead of the pawn.
+
+\vspace{0.20cm}
+\addcontentsline{toc}{subsubsection}{Diagram 4-9: The Rule of the Square (Example 9)}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\blacksquare\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams_grayscale/4-9.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{Diagram 4-9 (Example 9 \evaleq)}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{Counting the Pawn's Square}\\[0.04cm]
+  {\small
+  For White's b4-pawn, the square is b4--f4--f8--b8.\\[0.05cm]
+  \textbf{1...Kf4\evaleq}\\
+  Black steps inside the square on f4 and catches the pawn easily:\\
+  \textbf{2.~b5 Ke5 3.~b6 Kd6 4.~b7 Kc7}
+  }
+\end{minipage}
+
+\vspace{0.35cm}
+\addcontentsline{toc}{subsubsection}{Diagram 4-10: R.~Bianchetti 1925 (Example 10)}
+\noindent
+\begin{minipage}[t]{0.46\textwidth}
+  \vspace{0pt}
+  \centering
+  \begin{minipage}{\theorydiagramscale}
+    \makebox[\linewidth][r]{\(\square\)}\par
+    \vspace{1pt}
+    \includegraphics[width=\linewidth]{build/diagrams_grayscale/4-10.png}
+  \end{minipage}\\
+  \vspace{1mm}
+  \textbf{Diagram 4-10 (Example 10 \evalww)}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.51\textwidth}
+  \vspace{0pt}
+  \raggedright
+  \textbf{R.~Bianchetti}\\[0.02cm]
+  {\scriptsize 1925}\\[0.05cm]
+  {\small
+  Black's king stands inside the square of the a2-pawn (a3--f8), yet White uses a tactical distraction:\\
+  \textbf{1.~d5! exd5 2.~a4 Kf4 3.~a5\evalww}\\
+  Black's own pawn on d5 obstructs the king's path into the square of the a5-pawn.
+  \sideline{\mbox{1.~a4?} \mbox{Kf4\evaleq}; \mbox{2...d4} \mbox{3.~a5} \mbox{d3} \mbox{4.~Kf1!\evalww}.}
+  }
+\end{minipage}
+
+\vspace*{\fill}
+\clearpage
+
+% =========================================================================
+% Exercises Page 1 (Ex. 4-1 to 4-6)
+% =========================================================================
+\section*{Exercises}
+\addcontentsline{toc}{section}{Exercises}
+\addcontentsline{toc}{subsection}{Exercises 4-1 to 4-6}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams_grayscale/ex4-1.png}{Ex. 4-1}{\(\star\)}{\(\square\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex4-4.png}{Ex. 4-4}{\(\star\)}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams_grayscale/ex4-2.png}{Ex. 4-2}{\(\star\star\)}{\(\square\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex4-5.png}{Ex. 4-5}{\(\star\star\)}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams_grayscale/ex4-3.png}{Ex. 4-3}{\(\star\star\)}{\(\square\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex4-6.png}{Ex. 4-6}{\(\star\star\)}{\(\square\)}%
+
+\vspace*{\fill}
+\clearpage
+
+% =========================================================================
+% Exercises Page 2 (Ex. 4-7 to 4-12)
+% =========================================================================
+\addcontentsline{toc}{subsection}{Exercises 4-7 to 4-12}
+
+\vspace*{-0.1cm}
+\noindent
+\exblock{build/diagrams_grayscale/ex4-7.png}{Ex. 4-7}{\(\star\star\)}{\(\square\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex4-10.png}{Ex. 4-10}{\(\star\star\)}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams_grayscale/ex4-8.png}{Ex. 4-8}{\(\star\star\star\)}{\(\square\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex4-11.png}{Ex. 4-11}{\(\star\)}{\(\square\)}%
+\\[0.35cm]\noindent
+\exblock{build/diagrams_grayscale/ex4-9.png}{Ex. 4-9}{\(\star\star\star\)}{\(\square\)}%
+\hfill
+\exblock{build/diagrams_grayscale/ex4-12.png}{Ex. 4-12}{\(\star\)}{\(\square\)}%
+
+\vspace*{\fill}
+\clearpage
+
+% =========================================================================
+% Solutions Page 1: Exercises 4-1 to 4-6
+% =========================================================================
+\section*{Solutions}
+\addcontentsline{toc}{section}{Solutions}
+\addcontentsline{toc}{subsection}{Exercises 4-1 to 4-6}
+
+\vspace{0.05cm}
+\setlength{\multicolsep}{2pt}
+\begingroup
+\renewcommand{\solutioncard}[4]{%
+  \begin{minipage}{\linewidth}
+  \raggedright
+  \noindent{\large\bfseries #1}\quad\textbf{#2}\par
+  \vspace{1.2pt}
+  \noindent{\small\textit{#3}}\par
+  \vspace{1.8pt}
+  #4\par
+  \end{minipage}
+  \vspace{0.16cm}\par
+}
+\begin{multicols}{2}
+\raggedcolumns
+\raggedright
+
+\solutioncard{Ex. 4-1}{N.~Grigoriev}{1925}{\small
+  \textbf{1.~b4!} \ptbadge{1 point}
+  \sideline{Not \mbox{1.~Ka2?} \mbox{b4\evalbb}, since the b-pawn has crossed the center line with Black's king ahead of it.}
+  \textbf{1...Kxb4 2.~Kb2!\evaleq} (Opposition.)
+}
+
+\solutioncard{Ex. 4-2}{Opposition Study}{Key squares d3, e3, f3}{\small
+  \textbf{1.~Ke1!} \ptbadge{2 points}
+  \sideline{\mbox{1.~Kd2?} loses to \mbox{1...Kd4} \mbox{2.~Ke2} \mbox{Ke4} \mbox{3.~Kf2} \mbox{Kd3!} \mbox{4.~Ke1} \mbox{Ke3\evalbb}.}
+  \textbf{1...Ke4 2.~Ke2!\evaleq} (Opposition.)
+  \sideline{Or \mbox{1...Kd4} \mbox{2.~Kd2!\evaleq}, while \mbox{1...Kc4} meets \mbox{2.~Ke2!} \mbox{Kd4} \mbox{3.~Kd2\evaleq}.}
+}
+
+\solutioncard{Ex. 4-3}{King Ahead of the Pawn}{Key squares a6, b6, c6}{\small
+  \textbf{1.~Kc2! Ke7 2.~Kb3! Kd6 3.~Ka4!} \ptbadge{1 point}
+  \sideline{The only way! If \mbox{3.~Kc4?}, then \mbox{3...Kc6\evaleq}.}
+  \textbf{3...Kc6 4.~Ka5 Kb7 5.~Kb5\evalww} \ptbadge{1 point}
+  \sideline{Or \mbox{4...Kc7} \mbox{5.~Ka6\evalww}. White gains the opposition.}
+}
+
+\columnbreak
+
+\solutioncard{Ex. 4-4}{Rook Pawn Exclusion}{Barring the f7-square}{\small
+  \textbf{1.~Kf6!} \ptbadge{1 point}
+  \sideline{\mbox{1.~Kf7?} allows \mbox{1...Ke5} \mbox{2.~Kg7} \mbox{Ke6} \mbox{3.~Kxh7} \mbox{Kf7\evaleq}.}
+  \textbf{1...Ke4 2.~Kg7 Kf5 3.~Kxh7 Kf6 4.~Kg8\evalww}
+}
+
+\solutioncard{Ex. 4-5}{N.~Grigoriev}{g-file Opposition}{\small
+  \textbf{1.~Kb3!} \ptbadge{1 point}
+  \sideline{\mbox{1.~g4?} fails to \mbox{1...Kc4\evaleq}.}
+  \textbf{1...Kc5 2.~Kc3 Kd5 3.~Kd3 Ke5 4.~Ke3 Kf5 5.~Kf3 Kg5 6.~Kg3\evalww} \ptbadge{1 point}
+  \textbf{6...Kf5 7.~Kh4 Kf6 8.~Kh5 Kg7 9.~Kg5 Kf7 10.~Kh6 Kg8 11.~Kg6\evalww}
+  \sideline{Flanking to occupy the key h4-square.}
+}
+
+\solutioncard{Ex. 4-6}{N.~Grigoriev}{1925}{\small
+  \textbf{1.~b5!} \ptbadge{1 point}
+  \sideline{Not \mbox{1.~Ke4?} \mbox{b5!\evaleq}.}
+  \textbf{1...Kb7 2.~Ke4 Kc7 3.~Ke5!} \ptbadge{1 point}
+  \sideline{Not \mbox{3.~Kd5?} \mbox{Kd7} \mbox{4.~Ke5} \mbox{Ke7\evaleq}.}
+  \textbf{3...Kd7 4.~Kd5! Kc7 5.~Ke6 Kb7 6.~Kd6 Kb8 7.~Kc6 Ka7 8.~Kc7\(\odot\)\ Ka8 9.~Kxb6 Kb8 10.~Ka6\evalww}
+}
+
+\end{multicols}
+\endgroup
+
+\clearpage
+
+% =========================================================================
+% Solutions Page 2: Exercises 4-7 to 4-12 & Scoring Rubric
+% =========================================================================
+\vspace*{-0.25cm}
+\section*{Solutions (continued)}
+\addcontentsline{toc}{subsection}{Exercises 4-7 to 4-12 \& Scoring Rubric}
+\vspace*{-0.10cm}
+
+\setlength{\multicolsep}{2pt}
+\begingroup
+\renewcommand{\solutioncard}[4]{%
+  \begin{minipage}{\linewidth}
+  \raggedright
+  \noindent{\large\bfseries #1}\quad\textbf{#2}\par
+  \vspace{1.2pt}
+  \noindent{\small\textit{#3}}\par
+  \vspace{1.8pt}
+  #4\par
+  \end{minipage}
+  \vspace{0.10cm}\par
+}
+\begin{multicols}{2}
+\raggedcolumns
+\raggedright
+
+\solutioncard{Ex. 4-7}{Pawn Breakthrough}{Passed pawn creation}{\small
+  \textbf{1.~h6!} \ptbadge{2 points}
+  \sideline{\mbox{1.~Kf2?} \mbox{f4\evaleq}; \mbox{1.~g6?} \mbox{hxg6} \mbox{2.~h6??} loses to \mbox{2...Kf6\evalbb}.}
+  \textbf{1...Ke6 2.~g6! hxg6 3.~h7\evalww}
+}
+
+\solutioncard{Ex. 4-8}{N.~Grigoriev}{1923}{\small
+  \textbf{1.~Kb3!} \ptbadge{1 point}
+  \sideline{\mbox{1.~c5?} loses to \mbox{1...dxc5} \mbox{2.~Kb3} \mbox{a2} \mbox{3.~Kb2} \mbox{Kb4!} \mbox{4.~Ka1} \mbox{Kb3} \mbox{5.~a5} \mbox{c4} \mbox{6.~a6} \mbox{c3} \mbox{7.~a7} \mbox{c2} \mbox{8.~a8=Q} \mbox{c1=Q\#}.}
+  \textbf{1...a2 2.~Kb2!} \ptbadge{1 point}
+  \sideline{If \mbox{2.~Kxa2?}, \mbox{2...Kxa4} \mbox{3.~Kb2} \mbox{Kb4} wins.}
+  \textbf{2...Kb4 3.~Ka1! Kxa4 4.~c5!} \ptbadge{1 point}
+  \textbf{4...dxc5 5.~Kxa2 Kb4 6.~Kb2 Kc4 7.~Kc2\evaleq}
+}
+
+\solutioncard{Ex. 4-9}{Distant Opposition}{Pawn sacrifice}{\small
+  \textbf{1.~e5!} \ptbadge{2 points}
+  \sideline{\mbox{1.~Kc2?} \mbox{Kd4} \mbox{2.~e5} \mbox{Kxe5!\evalbb}.}
+  \textbf{1...dxe5 2.~Kc1!}
+  \sideline{Not \mbox{2.~Kc2?} \mbox{Kc4\evalbb}.}
+  \textbf{2...Kd5 3.~Kd1! Ke4 4.~Ke2\evaleq}
+  \sideline{Or \mbox{2...Kd4} \mbox{3.~Kd2} with opposition.}
+}
+
+\columnbreak
+
+\solutioncard{Ex. 4-10}{L.~Prokes}{Corner imprisonment}{\small
+  \textbf{1.~Kg5!} \ptbadge{1 point}
+  \textbf{1...Kh8!?} (\mbox{1...Kg8} \mbox{2.~Kxg6\evalww}) \textbf{2.~Kh6!} \ptbadge{1 point}
+  \textbf{2...g5 3.~f7\evalww}
+  \sideline{\mbox{2...Kg8} loses to \mbox{3.~Kxg6} \mbox{Kf8} \mbox{4.~f7\evalww} or \mbox{3...Kh8} \mbox{4.~Kf7!\evalww}. \mbox{3.~Kxg5} \mbox{Kh7} (\mbox{3...Kg8} \mbox{4.~Kg6} \mbox{Kf8} \mbox{5.~f7\evalww}) \mbox{4.~Kf5} (\mbox{4.~Kh5\evalww}) \mbox{4...Kg8} \mbox{5.~Ke6} \mbox{Kf8} \mbox{6.~f7\evalww} also wins.}
+}
+
+\solutioncard{Ex. 4-11}{Stalemate Avoidance}{Queenside breakthrough}{\small
+  \textbf{1.~Kd8} \ptbadge{1 point}
+  \sideline{\mbox{1.~Kd6} \mbox{Kc8} \mbox{2.~Ke7} (not \mbox{2.~c6?} \mbox{Kb8!} \mbox{3.~c7+} \mbox{Kc8\evaleq}) \mbox{2...Kb8} \mbox{3.~Kd7} \mbox{Ka8} \mbox{4.~c6\evalww} also scores 1 pt; \mbox{1.~c6?} \mbox{bxc6} \mbox{2.~Kxc6} \mbox{Kc8\evaleq}.}
+  \textbf{1...Ka8 2.~c6!} \ptbadge{1 point}
+  \textbf{2...bxc6} (\mbox{2...Kb8} \mbox{3.~c7+\evalww}) \textbf{3.~Kc7\evalww}
+}
+
+\solutioncard{Ex. 4-12}{Deflection Defense}{Rook pawn draw}{\small
+  \textbf{1.~h4!} \ptbadge{1 point}
+  \sideline{\mbox{1.~Kd3?} loses to \mbox{1...Kxh2} \mbox{2.~Ke2} \mbox{Kg2\evalbb}.}
+  \textbf{1...Kg3 2.~Kd3 Kxh4 3.~Ke2 Kg3 4.~Kf1\evaleq}
+}
+
+\end{multicols}
+\endgroup
+
+\vspace{0.15cm}
+\noindent{\Large\bfseries Scoring}\hfill{\normalsize\itshape (Maximum score: 22 points)}
+
+\vspace{0.10cm}
+{\centering
+\renewcommand{\arraystretch}{1.20}
+\begin{tabularx}{0.96\linewidth}{>{\raggedright\arraybackslash}m{4.2cm} >{\centering\arraybackslash}m{3.2cm} >{\raggedright\arraybackslash}X}
+\toprule
+\textbf{Score} & \textbf{Classification} & \textbf{Guidance} \\
+\midrule
+18 points and above & \textbf{Excellent} & Mastered key squares, opposition, rook pawns, and the rule of the square. \\
+\midrule[0.3pt]
+15 points and above & \textbf{Good} & Solid grasp of fundamental pawn endgame principles. \\
+\midrule[0.3pt]
+12 points & \textbf{Pass mark} & Standard curriculum requirements achieved. \\
+\bottomrule
+\end{tabularx}\par
+}
+
+\vspace{0.12cm}
+{\centering
+\small\itshape If you scored less than 12 points, it is recommended to read the chapter again and repeat the exercises solved incorrectly.\par
+}
+
+\end{document}
