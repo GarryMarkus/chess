@@ -10,16 +10,16 @@
   --font-mono: "Consolas", var(--font-jetbrains-mono), "JetBrains Mono", var(--font-courier-prime), "Courier Prime", "Courier New", ui-monospace, SFMono-Regular, Menlo, monospace;
   --font-code: var(--font-jetbrains-mono), "JetBrains Mono", "Consolas", var(--font-courier-prime), "Courier Prime", ui-monospace, SFMono-Regular, Menlo, monospace;
 
-  /* Monochrome Black, Charcoal & Crisp White Palette */
+  /* Monochrome Black, Charcoal & Crisp White Palette (Frosted Obsidian Glass) */
   --bg: #050505;
-  --surface: rgba(16, 16, 16, 0.86);
-  --sidebar: #0e0e0e;
-  --elevated: #171717;
-  --hover: #242424;
-  --chip: #1e1e1e;
-  --divider: #272727;
-  --border: #363636;
-  --border-strong: #6b6b6b;
+  --surface: rgba(15, 15, 15, 0.72);
+  --sidebar: rgba(12, 12, 12, 0.74);
+  --elevated: rgba(24, 24, 24, 0.76);
+  --hover: rgba(38, 38, 38, 0.84);
+  --chip: rgba(30, 30, 30, 0.82);
+  --divider: rgba(255, 255, 255, 0.1);
+  --border: rgba(255, 255, 255, 0.16);
+  --border-strong: rgba(255, 255, 255, 0.34);
 
   --fg1: #fafafa;
   --fg-body: #dedede;
@@ -28,12 +28,14 @@
   --ink-900: #ffffff;
   --fg-inv: #080808;
 
-  --topbar-glass: rgba(10, 10, 10, 0.86);
-  --modal-scrim: rgba(0, 0, 0, 0.72);
+  --topbar-glass: rgba(10, 10, 10, 0.76);
+  --modal-scrim: rgba(0, 0, 0, 0.74);
+  --glass-noise: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)' opacity='0.09'/%3E%3C/svg%3E");
+  --glass-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.08);
 
-  --cp-bg: #141414;
-  --cp-border: #363636;
-  --cp-bar-track: #292929;
+  --cp-bg: rgba(18, 18, 18, 0.74);
+  --cp-border: rgba(255, 255, 255, 0.16);
+  --cp-bar-track: #262626;
   --cp-text: #fafafa;
   --cp-muted: #a3a3a3;
 
@@ -156,6 +158,15 @@ main,
   font-family: var(--font-mono);
 }
 
+.glass-panel {
+  background-color: var(--surface);
+  background-image: var(--glass-noise);
+  background-repeat: repeat;
+  backdrop-filter: blur(14px) saturate(110%);
+  -webkit-backdrop-filter: blur(14px) saturate(110%);
+  box-shadow: var(--glass-highlight), var(--shadow-md);
+}
+
 ::selection {
   background: #ffffff;
   color: #050505;
@@ -196,11 +207,13 @@ main,
   top: 0;
   z-index: 50;
   height: 60px;
-  background: var(--topbar-glass);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
+  background-color: var(--topbar-glass);
+  background-image: var(--glass-noise);
+  background-repeat: repeat;
+  backdrop-filter: blur(16px) saturate(110%);
+  -webkit-backdrop-filter: blur(16px) saturate(110%);
   border-bottom: 1px solid var(--border);
-  box-shadow: var(--shadow-sm);
+  box-shadow: var(--glass-highlight), var(--shadow-sm);
 }
 
 .topbar-inner {
@@ -553,7 +566,11 @@ main,
 }
 
 .checkpoint-widget {
-  background: var(--cp-bg);
+  background-color: var(--cp-bg);
+  background-image: var(--glass-noise);
+  background-repeat: repeat;
+  backdrop-filter: blur(14px) saturate(110%);
+  -webkit-backdrop-filter: blur(14px) saturate(110%);
   color: var(--cp-text);
   border: 1px solid var(--cp-border);
   border-radius: var(--r-md);
@@ -562,6 +579,7 @@ main,
   flex-direction: column;
   justify-content: space-between;
   gap: 0.42rem;
+  box-shadow: var(--glass-highlight), var(--shadow-sm);
 }
 
 .cp-head-row {
@@ -711,11 +729,15 @@ main,
 }
 
 .roadmap-card {
-  background: var(--surface);
+  background-color: var(--surface);
+  background-image: var(--glass-noise);
+  background-repeat: repeat;
+  backdrop-filter: blur(14px) saturate(110%);
+  -webkit-backdrop-filter: blur(14px) saturate(110%);
   border: 1px solid var(--border);
   border-radius: var(--r-lg);
   padding: 0.82rem;
-  box-shadow: var(--shadow-sm);
+  box-shadow: var(--glass-highlight), var(--shadow-sm);
   display: flex;
   flex-direction: column;
   gap: 0.65rem;
@@ -1272,12 +1294,16 @@ details.module-panel {
 
 /* Content Section Card */
 .note-section {
-  background: var(--surface);
+  background-color: var(--surface);
+  background-image: var(--glass-noise);
+  background-repeat: repeat;
+  backdrop-filter: blur(14px) saturate(110%);
+  -webkit-backdrop-filter: blur(14px) saturate(110%);
   border: 1px solid var(--border);
   border-radius: var(--r-lg);
   padding: 1.25rem;
   margin-bottom: 1.2rem;
-  box-shadow: var(--shadow-sm);
+  box-shadow: var(--glass-highlight), var(--shadow-sm);
   scroll-margin-top: 76px;
 }
 
@@ -1442,10 +1468,14 @@ details.module-panel {
 .cmd-modal {
   width: 100%;
   max-width: 600px;
-  background: var(--surface);
+  background-color: rgba(15, 15, 15, 0.84);
+  background-image: var(--glass-noise);
+  background-repeat: repeat;
+  backdrop-filter: blur(18px) saturate(110%);
+  -webkit-backdrop-filter: blur(18px) saturate(110%);
   border: 1px solid var(--border-strong);
   border-radius: var(--r-lg);
-  box-shadow: var(--shadow-lg);
+  box-shadow: var(--glass-highlight), var(--shadow-lg);
   overflow: hidden;
 }
 
@@ -1611,9 +1641,11 @@ details.module-panel {
   justify-content: space-between;
   gap: 0.65rem;
   padding: 0.52rem 1rem;
-  background: var(--topbar-glass);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
+  background-color: var(--topbar-glass);
+  background-image: var(--glass-noise);
+  background-repeat: repeat;
+  backdrop-filter: blur(14px) saturate(110%);
+  -webkit-backdrop-filter: blur(14px) saturate(110%);
   border-bottom: 1px solid var(--border);
 }
 
@@ -1626,7 +1658,11 @@ details.module-panel {
 
 .cb-pane-left {
   order: 3;
-  background: rgba(13, 13, 13, 0.88);
+  background-color: rgba(12, 12, 12, 0.72);
+  background-image: var(--glass-noise);
+  background-repeat: repeat;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
   border-top: 1px solid var(--border);
   padding: 0.85rem;
 }
@@ -1640,14 +1676,18 @@ details.module-panel {
   padding: 0.9rem 1rem 1.15rem;
   background: radial-gradient(
     ellipse 85% 80% at 50% 48%,
-    rgba(22, 22, 22, 0.68) 0%,
-    rgba(8, 8, 8, 0.42) 100%
+    rgba(18, 18, 18, 0.45) 0%,
+    rgba(6, 6, 6, 0.2) 100%
   );
 }
 
 .cb-pane-right {
   order: 2;
-  background: rgba(16, 16, 16, 0.9);
+  background-color: rgba(14, 14, 14, 0.74);
+  background-image: var(--glass-noise);
+  background-repeat: repeat;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
   border-top: 1px solid var(--border);
   padding: 0.9rem;
 }
