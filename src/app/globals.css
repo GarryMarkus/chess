@@ -172,6 +172,167 @@ main,
   font-family: var(--font-mono);
 }
 
+/* --- 8-Bit Animated Scenery Keyframes --- */
+.pixel-art {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+.pixel-sky-dither {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.72) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+@keyframes pixel-scroll-left {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes pixel-bob-steps {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+@keyframes pixel-step-pulse {
+  0%,
+  100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@keyframes pixel-bird-glide {
+  from {
+    transform: translate3d(-12%, 0, 0);
+  }
+  to {
+    transform: translate3d(112%, 0, 0);
+  }
+}
+
+@keyframes pixel-wing-step {
+  0%,
+  100% {
+    transform: scaleY(1);
+  }
+  50% {
+    transform: scaleY(0.45);
+  }
+}
+
+@keyframes pixel-windmill-rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes pixel-flag-steps {
+  0%,
+  100% {
+    transform: translateY(0px) skewY(0deg);
+  }
+  50% {
+    transform: translateY(-1px) skewY(-6deg);
+  }
+}
+
+@keyframes pixel-knight-march {
+  0% {
+    transform: translate3d(-40px, 0, 0);
+  }
+  49% {
+    transform: translate3d(760px, -2px, 0);
+  }
+  50% {
+    transform: translate3d(760px, 0, 0);
+  }
+  100% {
+    transform: translate3d(-40px, 0, 0);
+  }
+}
+
+.pixel-clouds-strip {
+  width: 200%;
+  animation: pixel-scroll-left 75s linear infinite;
+}
+
+.pixel-mountains-strip {
+  width: 200%;
+  animation: pixel-scroll-left 150s linear infinite;
+}
+
+.pixel-midground-strip {
+  width: 200%;
+  animation: pixel-scroll-left 105s linear infinite;
+}
+
+.pixel-birds-strip {
+  animation: pixel-bird-glide 38s linear infinite;
+}
+
+.pixel-bird-flap {
+  animation: pixel-wing-step 0.55s steps(2, end) infinite;
+}
+
+.pixel-sun-pulse {
+  animation: pixel-step-pulse 2.2s steps(2, end) infinite;
+}
+
+.pixel-bob {
+  animation: pixel-bob-steps 3.2s steps(2, end) infinite;
+}
+
+.pixel-windmill-spin {
+  animation: pixel-windmill-rotate 10s steps(8, end) infinite;
+}
+
+.pixel-flag-wave {
+  animation: pixel-flag-steps 0.9s steps(2, end) infinite;
+}
+
+.pixel-waterfall-foam {
+  animation: pixel-step-pulse 0.7s steps(2, end) infinite;
+}
+
+.pixel-water-shimmer {
+  animation: pixel-step-pulse 1.6s steps(2, end) infinite;
+}
+
+.pixel-knight-patrol {
+  animation: pixel-knight-march 42s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pixel-clouds-strip,
+  .pixel-mountains-strip,
+  .pixel-midground-strip,
+  .pixel-birds-strip,
+  .pixel-bird-flap,
+  .pixel-sun-pulse,
+  .pixel-bob,
+  .pixel-windmill-spin,
+  .pixel-flag-wave,
+  .pixel-waterfall-foam,
+  .pixel-water-shimmer,
+  .pixel-knight-patrol {
+    animation: none !important;
+  }
+}
+
 ::selection {
   background: #ba6333;
   color: #fffaf3;
