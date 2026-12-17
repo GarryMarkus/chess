@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
+import { ArrowRight, ChevronDown, ChevronUp, Sparkles } from "lucide-react";
 import { assetUrl, getTopicImageUrl } from "@/lib/assets";
 import { loadAllProgress, moduleStorageKey } from "@/lib/progress";
 import type { CourseInfo, CourseLevel, CourseType } from "@/lib/types";
@@ -11,6 +12,7 @@ type LevelFilter = "all" | CourseLevel;
 
 interface LevelCardSpec {
   id: CourseLevel;
+  step: string;
   title: string;
   sub: string;
   tag: string;
@@ -22,61 +24,65 @@ interface LevelCardSpec {
 const LEVEL_CARDS: LevelCardSpec[] = [
   {
     id: "beginner",
-    title: "01 · Beginner",
-    sub: "Board basics, piece movement, rules & elementary mates · Uploading soon",
+    step: "LEVEL 01",
+    title: "Beginner",
+    sub: "Rules, piece play & basic checkmates",
     tag: "EMPTY",
     coverSrc: "/images/topics/topic-beginner.webp",
-    coverAlt: "Starting chess board focusing on central development squares e4 and d4",
+    coverAlt: "Starting chess board highlighting central development squares e4 and d4",
   },
   {
     id: "intermediate",
-    title: "02 · Intermediate",
-    sub: "Core tactical motifs, essential endgames & instructive move-by-move games",
+    step: "LEVEL 02",
+    title: "Intermediate",
+    sub: "Tactical motifs, endgames & classic games",
     tag: "LIVE",
     tagLive: true,
     coverSrc: "/images/topics/topic-tactics.webp",
-    coverAlt: "Tactical knight fork position targeting rook and king on wooden board",
+    coverAlt: "Tactical knight fork position targeting king and rook",
   },
   {
     id: "upper_intermediate",
-    title: "03 · Upper Intermediate",
-    sub: "Structured fundamentals I & II + coordinated White and Black opening systems",
+    step: "LEVEL 03",
+    title: "Upper Intermediate",
+    sub: "Fundamentals I–II & opening blueprints",
     tag: "LIVE",
     tagLive: true,
     coverSrc: "/images/topics/topic-fundamentals.webp",
-    coverAlt: "Central knight outpost and rook seventh-rank control on wooden board",
+    coverAlt: "Central knight outpost and seventh-rank rook control",
   },
   {
     id: "advanced",
-    title: "04 · Advanced",
-    sub: "Dynamic vs. static evaluation, candidate move trees & tournament calculation",
+    step: "LEVEL 04",
+    title: "Advanced",
+    sub: "Calculation trees & dynamic analysis",
     tag: "LIVE",
     tagLive: true,
     coverSrc: "/images/topics/topic-calculation.webp",
-    coverAlt: "Complex middlegame calculation diagram showing candidate attacking lines",
+    coverAlt: "Sharp attacking calculation diagram",
   },
 ];
 
 const LEVEL_SECTIONS: { id: CourseLevel; heading: string; description: string }[] = [
   {
-    id: "beginner",
-    heading: "LEVEL 01 · BEGINNER",
-    description: "Reserved for foundational lessons — uploads starting soon",
-  },
-  {
     id: "intermediate",
     heading: "LEVEL 02 · INTERMEDIATE",
-    description: "Tactical pattern mastery, core endgames & classic instructive games",
+    description: "Core tactical motifs, endgame technique & move-by-move instructive games",
   },
   {
     id: "upper_intermediate",
     heading: "LEVEL 03 · UPPER INTERMEDIATE",
-    description: "Structured strategic & tactical fundamentals alongside opening blueprints",
+    description: "Structured strategic & tactical fundamentals alongside opening repertoires",
   },
   {
     id: "advanced",
     heading: "LEVEL 04 · ADVANCED",
-    description: "Deep calculation, forcing move trees & analytical training",
+    description: "Deep forcing variations, analytical trees & complex calculation",
+  },
+  {
+    id: "beginner",
+    heading: "LEVEL 01 · BEGINNER",
+    description: "Reserved category — starter lessons uploading soon",
   },
 ];
 
@@ -87,6 +93,39 @@ const TYPE_META: Record<CourseType, { label: string; tone: string }> = {
   calculation: { label: "CALCULATION", tone: "kraft" },
   opening_repertoire: { label: "OPENINGS", tone: "muted" },
 };
+
+const MEME_CARDS = [
+  {
+    id: "blunder",
+    badge: "DAILY REMINDER",
+    caption: "Calculating 9 moves deep... then hanging your Queen in 1.",
+    tip: "Always run a final 3-second check for loose pieces and pawn captures before moving.",
+    image: "/images/memes/meme_queen_blunder.webp",
+    alt: "Retro pixel art illustration of a chess player thinking deeply while a White Queen is blundered in front of a Black pawn",
+    ctaLabel: "Drill Blunder Checks ->",
+    ctaHref: "/courses/core-tactical-motifs/Chapter01_Capturing_free_pieces",
+  },
+  {
+    id: "gambit",
+    badge: "OPENING TRAP",
+    caption: "Me eyeing that totally 'free' b2 pawn on move 9.",
+    tip: "Piece activity and open files outweigh a single poisoned flank pawn in dynamic positions.",
+    image: "/images/memes/meme_poisoned_pawn.webp",
+    alt: "Retro pixel art illustration of a knight in sunglasses beside a sparkling golden pawn trap while two rooks plot behind",
+    ctaLabel: "Study Kingside Attacks ->",
+    ctaHref: "/courses/move-by-move-master-games",
+  },
+  {
+    id: "endgame",
+    badge: "ENDGAME MINDSET",
+    caption: "Just an easy drawn pawn endgame — what could go wrong?",
+    tip: "Key squares, opposition, and tempo turn stubborn endgames into effortless wins.",
+    image: "/images/memes/meme_endgame_crown.webp",
+    alt: "Retro pixel art illustration of a weary White King and tiny White Pawn climbing uphill toward a golden promotion crown",
+    ctaLabel: "Master Pawn Endings ->",
+    ctaHref: "/courses/essential-endgame-studies",
+  },
+];
 
 export function CourseHubExplorer({
   courses,
@@ -104,20 +143,7 @@ export function CourseHubExplorer({
   const [activeLevel, setActiveLevel] = useState<LevelFilter>("all");
   const [searchQuery, setSearchQuery] = useState("");
   const [completedMap, setCompletedMap] = useState<Record<string, boolean>>({});
-  const [openCourses, setOpenCourses] = useState<Record<string, boolean>>(() => {
-    const initial: Record<string, boolean> = {};
-    let openedFirst = false;
-    for (const c of courses) {
-      const hasReady = c.modules.some((m) => m.isReady);
-      if (hasReady && !openedFirst) {
-        initial[c.id] = true;
-        openedFirst = true;
-      } else {
-        initial[c.id] = false;
-      }
-    }
-    return initial;
-  });
+  const [expandedCards, setExpandedCards] = useState<Record<string, boolean>>({});
 
   useEffect(() => {
     const sync = () => {
@@ -141,18 +167,6 @@ export function CourseHubExplorer({
 
   function selectLevelCard(levelId: CourseLevel) {
     setActiveLevel(levelId);
-    const matching = courses.filter((c) => c.level === levelId);
-    if (matching.length > 0) {
-      setOpenCourses((prev) => {
-        const next = { ...prev };
-        for (const c of matching) {
-          if (c.modules.some((m) => m.isReady) || c.isPlaceholder) {
-            next[c.id] = true;
-          }
-        }
-        return next;
-      });
-    }
     const target = document.getElementById("curriculum");
     if (target) target.scrollIntoView({ behavior: "smooth" });
   }
@@ -160,366 +174,444 @@ export function CourseHubExplorer({
   const filterTabs: { id: LevelFilter; label: string }[] = useMemo(
     () => [
       { id: "all", label: "All Levels" },
-      { id: "beginner", label: "Beginner" },
       { id: "intermediate", label: "Intermediate" },
       { id: "upper_intermediate", label: "Upper Intermediate" },
       { id: "advanced", label: "Advanced" },
+      { id: "beginner", label: "Beginner" },
     ],
     []
   );
 
   return (
-    <>
-      {/* Unified Horizontal Study Loop + Checkpoint Bar */}
-      <section className="hub-utility-bar" aria-label="Study Workflow and Progress">
-        <div className="utility-flow">
-          <div className="mini-label">HOW EACH MODULE WORKS</div>
-          <div className="flow-steps-inline">
-            <div className="flow-step-chip">
-              <span className="flow-step-num">01 · OVERVIEW</span>
-              <span className="flow-step-name">Themes &amp; Ideas</span>
-            </div>
-            <div className="flow-step-chip">
-              <span className="flow-step-num">02 · STUDY</span>
-              <span className="flow-step-name">Move Tree &amp; Lines</span>
-            </div>
-            <div className="flow-step-chip">
-              <span className="flow-step-num">03 · SOLVE</span>
-              <span className="flow-step-name">Board Tactics</span>
-            </div>
-            <div className="flow-step-chip">
-              <span className="flow-step-num">04 · VERIFY</span>
-              <span className="flow-step-name">Score &amp; Mastery</span>
-            </div>
-          </div>
+    <div className="space-y-10">
+      {/* 1. Horizontal 4-Card Skill Ladder Strip */}
+      <section id="levels" className="scroll-mt-20">
+        <div className="section-head">
+          <h2>
+            <img
+              className="pixel-ico"
+              src={assetUrl("/images/pixel-icon-map.svg")}
+              alt=""
+              aria-hidden="true"
+            />
+            Skill Ladder
+          </h2>
+          <span>SELECT ANY TIER TO FILTER</span>
         </div>
 
-        <HomeLatestCheckpoint
-          totalReady={totalReady}
-          latestHref={latestHref}
-          latestLabel={latestLabel}
-          latestTitle={latestTitle}
-        />
-      </section>
-
-      {/* 4-Level Skill Roadmap */}
-      <div id="tracks" className="section-head">
-        <h2>
-          <img
-            className="pixel-ico"
-            src={assetUrl("/images/pixel-icon-map.svg")}
-            alt=""
-            aria-hidden="true"
-          />
-          Curriculum levels
-        </h2>
-        <span>CLICK A LEVEL TO FILTER</span>
-      </div>
-
-      <section className="roadmap-grid" aria-label="Chess Curriculum Skill Levels">
-        {LEVEL_CARDS.map((card) => {
-          const isSelected = activeLevel === card.id;
-          return (
-            <button
-              key={card.id}
-              className={`roadmap-card${isSelected ? " active-track" : ""}`}
-              type="button"
-              onClick={() => selectLevelCard(card.id)}
-            >
-              <div className="roadmap-cover">
-                <img src={assetUrl(card.coverSrc)} alt={card.coverAlt} />
-              </div>
-              <div className="roadmap-foot">
-                <div>
-                  <h3 className="roadmap-title">{card.title}</h3>
-                  <p className="roadmap-sub">{card.sub}</p>
+        <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-2 lg:grid-cols-4">
+          {LEVEL_CARDS.map((card) => {
+            const isSelected = activeLevel === card.id;
+            return (
+              <button
+                key={card.id}
+                type="button"
+                onClick={() => selectLevelCard(card.id)}
+                className={`roadmap-card${isSelected ? " active-track" : ""}`}
+                style={{ padding: "0.7rem" }}
+              >
+                <div className="roadmap-cover">
+                  <img src={assetUrl(card.coverSrc)} alt={card.coverAlt} />
                 </div>
-                <span className={`tag${card.tagLive ? " live" : ""}`}>
-                  {card.tag}
-                </span>
-              </div>
-            </button>
-          );
-        })}
+                <div className="flex items-start justify-between gap-2">
+                  <div>
+                    <div className="font-mono-tech text-[10px] font-bold uppercase tracking-wider text-[var(--blue)]">
+                      {card.step}
+                    </div>
+                    <h3 className="roadmap-title">{card.title}</h3>
+                    <p className="roadmap-sub">{card.sub}</p>
+                  </div>
+                  <span className={`tag${card.tagLive ? " live" : ""}`}>
+                    {card.tag}
+                  </span>
+                </div>
+              </button>
+            );
+          })}
+        </div>
       </section>
 
-      {/* Course Curriculum Explorer by Skill Level */}
-      <div id="curriculum" className="section-head" style={{ marginTop: "2.35rem" }}>
-        <h2>
-          <img
-            className="pixel-ico"
-            src={assetUrl("/images/pixel-icon-book.svg")}
-            alt=""
-            aria-hidden="true"
-          />
-          Topics by skill level
-        </h2>
-        <span>ORDERED BY PROGRESSION</span>
-      </div>
-
-      <div className="track-filter-row" role="tablist" aria-label="Filter topics by skill level">
-        {filterTabs.map((tab) => (
-          <button
-            key={tab.id}
-            type="button"
-            className={`filter-tab${activeLevel === tab.id ? " active" : ""}`}
-            onClick={() => setActiveLevel(tab.id)}
+      {/* 2. Split Progress & Curriculum Filter Bar + Bento Topic Cards */}
+      <section id="curriculum" className="scroll-mt-20 space-y-5">
+        <div className="grid gap-4 lg:grid-cols-[1.5fr_1fr]">
+          <div
+            className="flex flex-col justify-between gap-3 rounded-xl border p-4 shadow-[var(--shadow-sm)]"
+            style={{
+              backgroundColor: "var(--surface)",
+              borderColor: "var(--border)",
+            }}
           >
-            {tab.label}
-          </button>
-        ))}
-      </div>
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div className="section-head" style={{ marginBottom: 0 }}>
+                <h2>
+                  <img
+                    className="pixel-ico"
+                    src={assetUrl("/images/pixel-icon-book.svg")}
+                    alt=""
+                    aria-hidden="true"
+                  />
+                  Curriculum Topics
+                </h2>
+              </div>
+              <span className="font-mono-tech text-[11px] font-bold text-[var(--fg3)]">
+                ORDERED BY SKILL PROGRESSION
+              </span>
+            </div>
 
-      <div className="search-wrap">
-        <input
-          id="course-search"
-          className="search-input"
-          type="search"
-          placeholder="Filter levels or topics (e.g. mates, pin, fork, endings, outposts, openings)..."
-          aria-label="Filter levels and topics"
-          value={searchQuery}
-          onChange={(e) => setSearchQuery(e.target.value)}
-        />
-      </div>
+            <div className="track-filter-row" style={{ marginBottom: 0 }} role="tablist" aria-label="Filter topics by skill level">
+              {filterTabs.map((tab) => (
+                <button
+                  key={tab.id}
+                  type="button"
+                  className={`filter-tab${activeLevel === tab.id ? " active" : ""}`}
+                  onClick={() => setActiveLevel(tab.id)}
+                >
+                  {tab.label}
+                </button>
+              ))}
+            </div>
 
-      <div className="space-y-7">
-        {LEVEL_SECTIONS.map((levelSection) => {
-          if (activeLevel !== "all" && activeLevel !== levelSection.id) return null;
+            <input
+              id="course-search"
+              className="search-input"
+              type="search"
+              placeholder="Filter topics or chapters (e.g. forks, pins, opposition, outposts, openings)..."
+              aria-label="Filter levels and topics"
+              value={searchQuery}
+              onChange={(e) => setSearchQuery(e.target.value)}
+            />
+          </div>
 
-          const levelCourses = courses.filter((c) => c.level === levelSection.id);
+          <HomeLatestCheckpoint
+            totalReady={totalReady}
+            latestHref={latestHref}
+            latestLabel={latestLabel}
+            latestTitle={latestTitle}
+          />
+        </div>
 
-          const matchingCourses = levelCourses
-            .map((course) => {
-              if (course.isPlaceholder) {
-                const placeholderMatches =
+        {/* Topic Bento Grid grouped cleanly by Skill Level */}
+        <div className="space-y-8">
+          {LEVEL_SECTIONS.map((levelSection) => {
+            if (activeLevel !== "all" && activeLevel !== levelSection.id) return null;
+
+            const levelCourses = courses.filter((c) => c.level === levelSection.id);
+
+            const matchingCourses = levelCourses
+              .map((course) => {
+                if (course.isPlaceholder) {
+                  const placeholderMatches =
+                    !q ||
+                    `${course.title} ${course.levelLabel} ${course.description}`
+                      .toLowerCase()
+                      .includes(q);
+                  return placeholderMatches ? { course, matchingModules: [] } : null;
+                }
+
+                const courseHeaderMatches =
                   !q ||
-                  `${course.title} ${course.levelLabel} ${course.description}`
+                  `${course.title} ${course.levelLabel} ${course.description} ${course.repertoire || ""} ${course.type}`
                     .toLowerCase()
                     .includes(q);
-                return placeholderMatches ? { course, matchingModules: [] } : null;
-              }
 
-              const courseHeaderMatches =
-                !q ||
-                `${course.title} ${course.levelLabel} ${course.description} ${course.repertoire || ""} ${course.type}`
-                  .toLowerCase()
-                  .includes(q);
+                const matchingModules = course.modules.filter((m) => {
+                  if (!q || courseHeaderMatches) return true;
+                  return `${m.title} ${m.moduleId} ${m.kind}`.toLowerCase().includes(q);
+                });
 
-              const matchingModules = course.modules.filter((m) => {
-                if (!q || courseHeaderMatches) return true;
-                return `${m.title} ${m.moduleId} ${m.kind}`.toLowerCase().includes(q);
-              });
+                if (matchingModules.length === 0) return null;
+                return { course, matchingModules };
+              })
+              .filter((entry): entry is NonNullable<typeof entry> => entry !== null);
 
-              if (matchingModules.length === 0) return null;
-              return { course, matchingModules };
-            })
-            .filter((entry): entry is NonNullable<typeof entry> => entry !== null);
+            if (matchingCourses.length === 0) return null;
 
-          if (matchingCourses.length === 0) return null;
+            const gridColsClass =
+              matchingCourses.length >= 2 ? "md:grid-cols-2" : "grid-cols-1";
 
-          return (
-            <div key={levelSection.id} className="space-y-3">
-              <div
-                className="flex flex-wrap items-baseline justify-between gap-2 border-b pb-1.5"
-                style={{ borderColor: "var(--border)" }}
-              >
-                <span className="font-mono-tech text-xs font-bold tracking-wider text-[var(--ink-900)]">
-                  {levelSection.heading}
-                </span>
-                <span className="font-mono-tech text-[11px] text-[var(--fg2)]">
-                  {levelSection.description}
-                </span>
-              </div>
+            return (
+              <div key={levelSection.id} className="space-y-3.5">
+                <div
+                  className="flex flex-wrap items-baseline justify-between gap-2 border-b pb-2"
+                  style={{ borderColor: "var(--border)" }}
+                >
+                  <span className="font-mono-tech text-xs font-bold tracking-wider text-[var(--ink-900)]">
+                    {levelSection.heading}
+                  </span>
+                  <span className="font-mono-tech text-[11px] text-[var(--fg2)]">
+                    {levelSection.description}
+                  </span>
+                </div>
 
-              <div className="curriculum-stack">
-                {matchingCourses.map(({ course, matchingModules }) => {
-                  const readyModules = course.modules.filter((m) => m.isReady);
-                  const readyIds = readyModules.map((m) => m.moduleId);
-                  const meta = TYPE_META[course.type];
-                  const isExpanded = q.length > 0 ? true : Boolean(openCourses[course.id]);
+                <div className={`grid grid-cols-1 gap-4 ${gridColsClass}`}>
+                  {matchingCourses.map(({ course, matchingModules }) => {
+                    const readyModules = course.modules.filter((m) => m.isReady);
+                    const readyIds = readyModules.map((m) => m.moduleId);
+                    const meta = TYPE_META[course.type];
+                    const isExpanded = q.length > 0 || Boolean(expandedCards[course.id]);
+                    const visibleModules = isExpanded
+                      ? matchingModules
+                      : matchingModules.slice(0, 4);
 
-                  if (course.isPlaceholder) {
-                    return (
-                      <div
-                        key={course.id}
-                        className="rounded-xl border px-5 py-4 shadow-[var(--shadow-sm)]"
-                        style={{
-                          backgroundColor: "var(--surface)",
-                          borderColor: "var(--border)",
-                        }}
-                      >
-                        <div className="flex flex-wrap items-center justify-between gap-4">
+                    if (course.isPlaceholder) {
+                      return (
+                        <article
+                          key={course.id}
+                          className="flex flex-wrap items-center justify-between gap-4 rounded-xl border p-4 shadow-[var(--shadow-sm)]"
+                          style={{
+                            backgroundColor: "var(--surface)",
+                            borderColor: "var(--border)",
+                          }}
+                        >
                           <div className="flex items-center gap-3.5">
                             <img
                               src={getTopicImageUrl(course.id)}
                               alt={`${course.title} diagram`}
-                              className="h-12 w-16 shrink-0 rounded border object-cover"
+                              className="h-16 w-24 shrink-0 rounded-lg border object-cover"
                               style={{ borderColor: "var(--border-strong)" }}
                             />
                             <div>
                               <div className="flex flex-wrap items-center gap-2">
                                 <span className="module-num muted">BEGINNER</span>
-                                <span className="font-mono-tech text-sm font-bold text-[var(--ink-900)]">
+                                <h3 className="font-mono-tech text-sm font-bold text-[var(--ink-900)]">
                                   {course.title}
-                                </span>
+                                </h3>
                               </div>
-                              <p className="mt-1 text-xs text-[var(--fg2)]">
+                              <p className="mt-1 max-w-2xl text-xs text-[var(--fg2)]">
                                 {course.description}
                               </p>
                             </div>
                           </div>
+
                           <Link
                             href={`/courses/${course.id}`}
-                            className="tag font-mono-tech shrink-0"
+                            className="btn-secondary h-8 px-3 text-xs shrink-0"
                           >
-                            EMPTY · COMING SOON
+                            Open Sandbox Board -&gt;
                           </Link>
+                        </article>
+                      );
+                    }
+
+                    return (
+                      <article
+                        key={course.id}
+                        className="flex flex-col justify-between rounded-xl border shadow-[var(--shadow-sm)] overflow-hidden"
+                        style={{
+                          backgroundColor: "var(--surface)",
+                          borderColor: "var(--border)",
+                        }}
+                      >
+                        {/* Topic Card Header with Board Diagram Thumbnail */}
+                        <div className="space-y-3 p-4">
+                          <div className="flex items-start gap-3.5">
+                            <Link
+                              href={`/courses/${course.id}`}
+                              className="block w-24 shrink-0 overflow-hidden rounded-lg border shadow-[var(--shadow-sm)] sm:w-28"
+                              style={{ borderColor: "var(--border-strong)" }}
+                            >
+                              <img
+                                src={getTopicImageUrl(course.id)}
+                                alt={`${course.title} diagram`}
+                                className="aspect-[16/10] w-full object-cover transition-transform hover:scale-105"
+                              />
+                            </Link>
+
+                            <div className="min-w-0 flex-1">
+                              <div className="flex flex-wrap items-center justify-between gap-1.5">
+                                <span
+                                  className={`module-num ${readyModules.length > 0 ? meta.tone : "muted"}`}
+                                >
+                                  {meta.label}
+                                </span>
+                                <div className="flex items-center gap-1.5">
+                                  <CourseDoneCounter
+                                    courseId={course.id}
+                                    readyModuleIds={readyIds}
+                                  />
+                                  <span className="tag">
+                                    {readyModules.length}/{course.totalChapters} READY
+                                  </span>
+                                </div>
+                              </div>
+
+                              <h3 className="font-mono-tech mt-1.5 text-base font-bold leading-snug text-[var(--ink-900)]">
+                                <Link
+                                  href={`/courses/${course.id}`}
+                                  className="text-[var(--ink-900)] hover:text-[var(--blue)]"
+                                >
+                                  {course.title}
+                                </Link>
+                              </h3>
+
+                              <p className="mt-1 line-clamp-2 text-xs leading-relaxed text-[var(--fg2)]">
+                                {course.description}
+                              </p>
+                            </div>
+                          </div>
+
+                          {/* Ordered Module Quick-Launch Preview */}
+                          <div
+                            className="divide-y rounded-lg border overflow-hidden"
+                            style={{
+                              borderColor: "var(--divider)",
+                              backgroundColor: "var(--elevated)",
+                            }}
+                          >
+                            {visibleModules.map((mod) => {
+                              const isDone = Boolean(
+                                completedMap[moduleStorageKey(course.id, mod.moduleId)]
+                              );
+                              if (!mod.isReady) {
+                                return (
+                                  <div
+                                    key={mod.moduleId}
+                                    className="flex items-center justify-between gap-2 px-3 py-1.5 text-xs opacity-60"
+                                  >
+                                    <span className="font-mono-tech truncate text-[var(--fg2)]">
+                                      {String(mod.order + 1).padStart(2, "0")} ·{" "}
+                                      {mod.title.replace(/^Chapter\s+\d+:\s*/i, "")}
+                                    </span>
+                                    <span className="font-mono-tech shrink-0 text-[10px] text-[var(--fg3)]">
+                                      QUEUED
+                                    </span>
+                                  </div>
+                                );
+                              }
+
+                              return (
+                                <Link
+                                  key={mod.moduleId}
+                                  href={`/courses/${course.id}/${mod.moduleId}`}
+                                  className="flex items-center justify-between gap-2 px-3 py-1.5 text-xs transition-colors hover:bg-[var(--hover)] hover:no-underline"
+                                >
+                                  <div className="flex min-w-0 items-center gap-2">
+                                    <span
+                                      className={`lesson-day-code${isDone ? " done" : ""}`}
+                                      style={{ fontSize: "0.66rem", padding: "0.08rem 0.38rem" }}
+                                    >
+                                      {isDone
+                                        ? "DONE"
+                                        : String(mod.order + 1).padStart(2, "0")}
+                                    </span>
+                                    <span className="font-mono-tech truncate font-bold text-[var(--fg1)]">
+                                      {mod.title.replace(/^Chapter\s+\d+:\s*/i, "")}
+                                    </span>
+                                  </div>
+                                  <span className="font-mono-tech shrink-0 text-[10px] font-bold text-[var(--blue)]">
+                                    Study -&gt;
+                                  </span>
+                                </Link>
+                              );
+                            })}
+                          </div>
                         </div>
-                      </div>
-                    );
-                  }
 
-                  const visibleReady = matchingModules.filter((m) => m.isReady);
-                  const visiblePlanned = matchingModules.filter((m) => !m.isReady);
-
-                  return (
-                    <details
-                      key={course.id}
-                      className="module-panel"
-                      open={isExpanded}
-                      onToggle={(e) => {
-                        const nextOpen = e.currentTarget.open;
-                        setOpenCourses((prev) => ({ ...prev, [course.id]: nextOpen }));
-                      }}
-                    >
-                      <summary>
-                        <span className="module-head-left">
-                          <span className={`module-num ${readyModules.length > 0 ? meta.tone : "muted"}`}>
-                            {meta.label}
-                          </span>
-                          <span className="module-title">{course.title}</span>
-                          {course.color && (
-                            <span className="module-author">· {course.color}</span>
-                          )}
-                        </span>
-                        <span className="module-head-right">
-                          <CourseDoneCounter courseId={course.id} readyModuleIds={readyIds} />
-                          <span className="module-meta">
-                            {readyModules.length} / {course.totalChapters} READY
-                          </span>
-                        </span>
-                      </summary>
-
-                      <div className="module-lessons">
+                        {/* Bento Card Action Footer */}
                         <div
-                          className="flex flex-wrap items-center justify-between gap-3 border-b px-5 py-3 text-xs"
+                          className="flex flex-wrap items-center justify-between gap-2 border-t px-4 py-2.5"
                           style={{
                             borderColor: "var(--divider)",
-                            backgroundColor: "var(--elevated)",
+                            backgroundColor: "var(--sidebar)",
                           }}
                         >
-                          <div className="flex items-center gap-3">
-                            <img
-                              src={getTopicImageUrl(course.id)}
-                              alt={`${course.title} chess diagram`}
-                              className="h-12 w-[76px] shrink-0 rounded border object-cover shadow-[var(--shadow-sm)]"
-                              style={{ borderColor: "var(--border-strong)" }}
-                            />
-                            <div className="flex flex-col gap-0.5">
-                              <span className="font-mono-tech font-bold text-[var(--fg1)]">
-                                {course.levelLabel} · {course.title}
-                              </span>
-                              <span className="text-[var(--fg2)]">
-                                {course.repertoire ? `${course.repertoire} · ` : ""}
-                                {readyModules.length} of {course.totalChapters} modules ready
-                              </span>
-                            </div>
-                          </div>
+                          {matchingModules.length > 4 && q.length === 0 ? (
+                            <button
+                              type="button"
+                              onClick={() =>
+                                setExpandedCards((prev) => ({
+                                  ...prev,
+                                  [course.id]: !isExpanded,
+                                }))
+                              }
+                              className="font-mono-tech inline-flex items-center gap-1 text-[11px] font-bold text-[var(--fg2)] hover:text-[var(--ink-900)]"
+                            >
+                              {isExpanded ? (
+                                <>
+                                  <ChevronUp className="h-3.5 w-3.5" />
+                                  Show less
+                                </>
+                              ) : (
+                                <>
+                                  <ChevronDown className="h-3.5 w-3.5" />
+                                  Show all {matchingModules.length} chapters
+                                </>
+                              )}
+                            </button>
+                          ) : (
+                            <span className="font-mono-tech text-[11px] text-[var(--fg3)]">
+                              {course.repertoire || `${matchingModules.length} chapters`}
+                            </span>
+                          )}
+
                           <Link
                             href={`/courses/${course.id}`}
-                            className="font-mono-tech font-bold text-[var(--blue)]"
+                            className="btn-primary-dark h-7 px-2.5 text-[11px]"
                           >
-                            Topic overview &amp; full syllabus -&gt;
+                            <span>Open Workbench</span>
+                            <ArrowRight className="h-3 w-3" />
                           </Link>
                         </div>
-
-                        {visibleReady.map((mod) => {
-                          const isDone = Boolean(
-                            completedMap[moduleStorageKey(course.id, mod.moduleId)]
-                          );
-                          const subtitle = [
-                            mod.kind === "game"
-                              ? "Annotated Master Game"
-                              : mod.kind === "intro"
-                                ? "Section Intro"
-                                : mod.theoryCount > 0
-                                  ? `${mod.theoryCount} studies`
-                                  : null,
-                            mod.exerciseCount > 0 ? `${mod.exerciseCount} exercises` : null,
-                            mod.maxPoints > 0 ? `${mod.maxPoints} pts` : null,
-                            mod.hasLatexPdf ? "PDF available" : null,
-                          ]
-                            .filter(Boolean)
-                            .join(" · ");
-
-                          return (
-                            <Link
-                              key={mod.moduleId}
-                              className="lesson-row"
-                              href={`/courses/${course.id}/${mod.moduleId}`}
-                            >
-                              <div className="lesson-row-left">
-                                <span className={`lesson-day-code${isDone ? " done" : ""}`}>
-                                  {isDone ? "DONE" : `MOD ${String(mod.order + 1).padStart(2, "0")}`}
-                                </span>
-                                <div>
-                                  <div className="lesson-row-title">{mod.title}</div>
-                                  {subtitle && <div className="lesson-row-sub">{subtitle}</div>}
-                                </div>
-                              </div>
-                              <span className="lesson-row-action">Open -&gt;</span>
-                            </Link>
-                          );
-                        })}
-
-                        {visiblePlanned.slice(0, q ? 20 : 4).map((mod) => (
-                          <div key={mod.moduleId} className="lesson-row planned">
-                            <div className="lesson-row-left">
-                              <span className="lesson-day-code">QUEUED</span>
-                              <div>
-                                <div className="lesson-row-title">{mod.title}</div>
-                                <div className="lesson-row-sub">Planned in level progression</div>
-                              </div>
-                            </div>
-                            <span className="lesson-row-action">Upcoming</span>
-                          </div>
-                        ))}
-
-                        {!q && visiblePlanned.length > 4 && (
-                          <Link href={`/courses/${course.id}`} className="lesson-row">
-                            <div className="lesson-row-left">
-                              <span className="lesson-day-code">+ {visiblePlanned.length - 4}</span>
-                              <div>
-                                <div className="lesson-row-title">
-                                  View all {course.modules.length} chapters in {course.title}
-                                </div>
-                                <div className="lesson-row-sub">
-                                  Includes {visiblePlanned.length} upcoming modules in syllabus
-                                </div>
-                              </div>
-                            </div>
-                            <span className="lesson-row-action">Syllabus -&gt;</span>
-                          </Link>
-                        )}
-                      </div>
-                    </details>
-                  );
-                })}
+                      </article>
+                    );
+                  })}
+                </div>
               </div>
-            </div>
-          );
-        })}
-      </div>
-    </>
+            );
+          })}
+        </div>
+      </section>
+
+      {/* 3. Between Moves — Custom 8-Bit Chess Humor & Mindset Gallery */}
+      <section id="humor" className="scroll-mt-20">
+        <div className="section-head">
+          <h2>
+            <Sparkles className="h-4 w-4 text-[var(--blue)]" />
+            Between Moves · Chess Mindset
+          </h2>
+          <span>REAL PATTERNS · ZERO FLUFF</span>
+        </div>
+
+        <div className="grid grid-cols-1 gap-4 md:grid-cols-3">
+          {MEME_CARDS.map((card) => (
+            <article
+              key={card.id}
+              className="flex flex-col justify-between overflow-hidden rounded-xl border shadow-[var(--shadow-sm)]"
+              style={{
+                backgroundColor: "var(--surface)",
+                borderColor: "var(--border)",
+              }}
+            >
+              <div className="border-b bg-[#f8efe0]" style={{ borderColor: "var(--divider)" }}>
+                <img
+                  src={assetUrl(card.image)}
+                  alt={card.alt}
+                  className="aspect-[4/3] w-full object-cover"
+                />
+              </div>
+
+              <div className="flex flex-1 flex-col justify-between space-y-2.5 p-4">
+                <div>
+                  <span className="meta-chip blue">{card.badge}</span>
+                  <h3 className="font-mono-tech mt-2 text-sm font-bold leading-snug text-[var(--ink-900)]">
+                    “{card.caption}”
+                  </h3>
+                  <p className="mt-1.5 text-xs leading-relaxed text-[var(--fg2)]">
+                    {card.tip}
+                  </p>
+                </div>
+
+                <Link
+                  href={card.ctaHref}
+                  className="font-mono-tech inline-flex items-center gap-1 pt-1 text-xs font-bold text-[var(--blue)]"
+                >
+                  {card.ctaLabel}
+                </Link>
+              </div>
+            </article>
+          ))}
+        </div>
+      </section>
+    </div>
   );
 }
