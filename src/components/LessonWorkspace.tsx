@@ -19,6 +19,7 @@ import {
   RotateCcw,
   Swords,
 } from "lucide-react";
+import { assetUrl } from "@/lib/assets";
 import type {
   ChessMoveNode,
   ModuleDetail,
@@ -30,6 +31,8 @@ import {
   saveModuleProgress,
   type ModuleProgress,
 } from "@/lib/progress";
+import { Topbar } from "./Topbar";
+import { SidebarModuleCheckpoint } from "./CheckpointMeter";
 import { ChessBoard } from "./ChessBoard";
 import { MoveTree } from "./MoveTree";
 
@@ -57,6 +60,10 @@ export function LessonWorkspace({
 
   const hasTheory = theoryGames.length > 0;
   const hasExercises = exerciseGames.length > 0;
+  const readyCourseModules = useMemo(
+    () => course.modules.filter((m) => m.isReady),
+    [course.modules]
+  );
 
   const [tab, setTab] = useState<"theory" | "exercises">(
     hasTheory ? "theory" : "exercises"
@@ -89,7 +96,6 @@ export function LessonWorkspace({
 
   // Endgame section filter (for basic_endings 123-study catalog)
   const [sectionFilter, setSectionFilter] = useState<string>("All");
-  const [showOverviewDrawer, setShowOverviewDrawer] = useState(false);
 
   // Persistent user progress
   const [progress, setProgress] = useState<ModuleProgress>({
@@ -103,7 +109,6 @@ export function LessonWorkspace({
     setProgress(loadModuleProgress(course.id, module.moduleId));
   }, [course.id, module.moduleId]);
 
-  // Reset theory position when switching study game
   useEffect(() => {
     setActiveNode(null);
     if (activeStudyGame) {
@@ -111,7 +116,6 @@ export function LessonWorkspace({
     }
   }, [selectedTheoryIdx, activeStudyGame]);
 
-  // Reset puzzle board when switching exercise
   const resetCurrentExercise = useCallback(() => {
     if (!activeExGame) return;
     setPuzzleFen(activeExGame.initialFen);
@@ -133,7 +137,6 @@ export function LessonWorkspace({
     [activeStudyGame]
   );
 
-  // Study navigation helpers
   const goStart = useCallback(() => setActiveNode(null), []);
   const goEnd = useCallback(() => {
     if (mainline.length > 0) setActiveNode(mainline[mainline.length - 1]);
@@ -141,7 +144,6 @@ export function LessonWorkspace({
 
   const stepPrev = useCallback(() => {
     if (!activeNode) return;
-    // Find current node index in mainline
     const mainIdx = mainline.findIndex((m) => m.id === activeNode.id);
     if (mainIdx > 0) {
       setActiveNode(mainline[mainIdx - 1]);
@@ -151,7 +153,6 @@ export function LessonWorkspace({
       setActiveNode(null);
       return;
     }
-    // Otherwise locate parent in tree by FEN match or fallback to start
     const findPrevInList = (list: ChessMoveNode[]): ChessMoveNode | null | undefined => {
       for (let i = 0; i < list.length; i++) {
         if (list[i].id === activeNode.id) {
@@ -181,7 +182,6 @@ export function LessonWorkspace({
       setActiveNode(mainline[mainIdx + 1]);
       return;
     }
-    // If inside an alternative branch, step forward inside that branch
     const findNextInList = (list: ChessMoveNode[]): ChessMoveNode | undefined => {
       for (let i = 0; i < list.length; i++) {
         if (list[i].id === activeNode.id) {
@@ -198,7 +198,6 @@ export function LessonWorkspace({
     if (nxt) setActiveNode(nxt);
   }, [activeNode, mainline]);
 
-  // Keyboard shortcuts in study mode
   useEffect(() => {
     if (tab !== "theory") return;
     const onKey = (e: KeyboardEvent) => {
@@ -226,7 +225,6 @@ export function LessonWorkspace({
     return () => window.removeEventListener("keydown", onKey);
   }, [tab, stepPrev, stepNext, goStart, goEnd]);
 
-  // Jump to diagram in Chernev / game collections
   const jumpToFen = (targetFen: string) => {
     const core = targetFen.split(" ").slice(0, 4).join(" ");
     if (activeStudyGame && activeStudyGame.initialFen.startsWith(core)) {
@@ -237,7 +235,6 @@ export function LessonWorkspace({
     if (found) setActiveNode(found);
   };
 
-  // Interactive Exercise move handler
   const handlePuzzleMove = (move: {
     from: string;
     to: string;
@@ -269,7 +266,6 @@ export function LessonWorkspace({
       return;
     }
 
-    // Play user's correct move
     const board = new Chess(puzzleFen);
     const played = board.move({
       from: move.from,
@@ -284,7 +280,6 @@ export function LessonWorkspace({
     setHintActive(false);
 
     const chosenLine = matchingLines[0];
-    // Check if complete!
     if (nextSans.length >= chosenLine.length) {
       setPuzzlePlayedSans(nextSans);
       setPuzzleFeedback("correct");
@@ -318,7 +313,6 @@ export function LessonWorkspace({
       return;
     }
 
-    // Auto-play opponent's next response move after short delay
     const replySan = chosenLine[nextSans.length];
     setPuzzlePlayedSans(nextSans);
     setPuzzleFeedback("neutral");
@@ -367,12 +361,11 @@ export function LessonWorkspace({
           setPuzzleMessage(`Your turn (${replyBoard.turn() === "w" ? "White" : "Black"} to move).`);
         }
       } catch {
-        // Ignore if user already switched exercises
+        // Ignore if user switched exercises
       }
     }, 260);
   };
 
-  // Toggle completed state manually (especially useful for Theory-only / Chernev Game collections)
   const toggleModuleCompleted = () => {
     const nextProg: ModuleProgress = {
       ...progress,
@@ -383,7 +376,6 @@ export function LessonWorkspace({
     saveModuleProgress(course.id, module.moduleId, nextProg);
   };
 
-  // Compute hint highlight square
   const hintHighlights: SquareHighlight[] = useMemo(() => {
     if (!hintActive || !activeExGame) return [];
     const stepIdx = puzzlePlayedSans.length;
@@ -402,7 +394,6 @@ export function LessonWorkspace({
     return [];
   }, [hintActive, activeExGame, puzzlePlayedSans.length, puzzleFen]);
 
-  // Unique endgame sections for basic_endings
   const sections = useMemo(() => {
     const set = new Set<string>();
     for (const g of theoryGames) {
@@ -434,726 +425,780 @@ export function LessonWorkspace({
     : activeStudyGame?.initialComment || "";
 
   const totalSolved = Object.keys(progress.solvedExercises).length;
+  const modLabel = `M${String(module.order + 1).padStart(2, "0")}`;
+
+  const cmdItems = useMemo(
+    () => [
+      { href: "/", tag: "Hub", title: "All Chess Courses" },
+      { href: `/courses/${course.id}`, tag: "Course", title: `${course.title} Syllabus` },
+      { href: "#workspace", tag: "Section", title: "Interactive Chessboard & Move Tree" },
+      ...(overview.length > 0 || themes.length > 0
+        ? [{ href: "#overview", tag: "Section", title: "Module Overview & Key Themes" }]
+        : []),
+      ...(scoring && scoring.tiers.length > 0
+        ? [{ href: "#rubric", tag: "Section", title: "Scoring Rubric & Mastery Tiers" }]
+        : []),
+      ...readyCourseModules.map((m) => ({
+        href: `/courses/${course.id}/${m.moduleId}`,
+        tag: `Mod ${String(m.order + 1).padStart(2, "0")}`,
+        title: m.title,
+      })),
+    ],
+    [course.id, course.title, overview.length, themes.length, scoring, readyCourseModules]
+  );
 
   return (
-    <div className="mx-auto max-w-6xl space-y-6 px-4 py-6 sm:px-6 sm:py-8">
-      {/* Breadcrumb & Header */}
-      <div className="fanout-card rounded-xl p-4 sm:p-5">
-        <div className="flex flex-wrap items-center justify-between gap-3">
-          <div className="space-y-1">
-            <div className="font-mono-tech flex flex-wrap items-center gap-1.5 text-xs text-[var(--ga-fg2)]">
-              <Link href="/" className="hover:text-[var(--ga-fg1)] hover:underline">
-                Catalog
-              </Link>
-              <span>/</span>
-              <Link
-                href={`/courses/${course.id}`}
-                className="hover:text-[var(--ga-fg1)] hover:underline"
-              >
-                {course.title}
-              </Link>
-              <span>/</span>
-              <span className="text-[var(--ga-fg1)]">{module.moduleId}</span>
-            </div>
-            <h1 className="text-xl font-semibold tracking-tight text-[var(--ga-fg1)] sm:text-2xl">
-              {module.title}
-            </h1>
-          </div>
+    <>
+      <Topbar
+        pillText={modLabel}
+        brandHref="/"
+        navAriaLabel="Module"
+        navItems={[
+          { label: "All Courses", href: "/" },
+          { label: "Syllabus", href: `/courses/${course.id}` },
+          { label: "Board", href: "#workspace" },
+          ...(overview.length > 0 || themes.length > 0
+            ? [{ label: "Themes", href: "#overview" }]
+            : []),
+        ]}
+        searchLabel="Jump"
+        searchAriaLabel="Open chapter navigation"
+        cmdPlaceholder="Jump to any section or sibling module..."
+        cmdItems={cmdItems}
+      />
 
-          <div className="flex flex-wrap items-center gap-2">
-            {module.hasLatexPdf && (
-              <span
-                className="font-mono-tech rounded-md border px-2.5 py-1 text-[11px] text-[var(--ga-fg2)]"
-                style={{
-                  borderColor: "var(--ga-border)",
-                  backgroundColor: "var(--ga-chip)",
-                }}
-              >
-                LaTeX PDF kept in latex/
-              </span>
-            )}
-            <button
-              type="button"
-              onClick={toggleModuleCompleted}
-              className={`font-mono-tech inline-flex items-center gap-1.5 rounded-md px-3 py-1.5 text-xs font-medium ${
-                progress.completed
-                  ? "border border-[var(--ga-success)] bg-[var(--ga-success-bg)] text-[var(--ga-success)]"
-                  : "fanout-btn-secondary"
-              }`}
-            >
-              <CheckCircle2 className="h-3.5 w-3.5" />
-              {progress.completed ? "Completed" : "Mark Complete"}
-            </button>
-          </div>
-        </div>
-
-        {/* Mode Switcher & Stats Strip */}
-        <div
-          className="mt-4 flex flex-wrap items-center justify-between gap-3 border-t pt-3.5"
-          style={{ borderColor: "var(--ga-divider)" }}
-        >
-          <div className="flex flex-wrap items-center gap-2">
-            {hasTheory && (
-              <button
-                type="button"
-                onClick={() => setTab("theory")}
-                className={`font-mono-tech inline-flex items-center gap-1.5 rounded-md px-3 py-1.5 text-xs font-medium transition-colors ${
-                  tab === "theory"
-                    ? "fanout-btn-primary"
-                    : "fanout-btn-secondary"
-                }`}
-              >
-                <BookOpen className="h-3.5 w-3.5" />
-                {module.kind === "game"
-                  ? "Annotated Game"
-                  : module.kind === "endgames"
-                    ? `Endgame Studies (${theoryGames.length})`
-                    : `Study & Theory (${theoryGames.length})`}
-              </button>
-            )}
-            {hasExercises && (
-              <button
-                type="button"
-                onClick={() => setTab("exercises")}
-                className={`font-mono-tech inline-flex items-center gap-1.5 rounded-md px-3 py-1.5 text-xs font-medium transition-colors ${
-                  tab === "exercises"
-                    ? "fanout-btn-primary"
-                    : "fanout-btn-secondary"
-                }`}
-              >
-                <Swords className="h-3.5 w-3.5" />
-                Exercises ({totalSolved}/{exerciseGames.length})
-              </button>
-            )}
+      <div className="lesson-shell">
+        <aside className="lesson-sidebar" aria-label="Module Outline">
+          <div className="side-group-title">{modLabel} // OUTLINE</div>
+          <ul className="side-nav">
+            <li>
+              <a href="#header">01 · Module Brief</a>
+            </li>
+            <li>
+              <a href="#workspace">02 · Interactive Board</a>
+            </li>
             {(overview.length > 0 || themes.length > 0) && (
-              <button
-                type="button"
-                onClick={() => setShowOverviewDrawer((v) => !v)}
-                className="fanout-btn-secondary font-mono-tech inline-flex items-center gap-1.5 rounded-md px-3 py-1.5 text-xs"
-              >
-                <Award className="h-3.5 w-3.5" />
-                {showOverviewDrawer ? "Hide Overview" : "Module Overview"}
-              </button>
+              <li>
+                <a href="#overview">03 · Themes &amp; Ideas</a>
+              </li>
             )}
-          </div>
-
-          {scoring && scoring.maxPoints > 0 && (
-            <div className="font-mono-tech flex items-center gap-2 text-xs">
-              <span className="text-[var(--ga-fg2)]">Score:</span>
-              <span
-                className="rounded px-2 py-0.5 font-semibold"
-                style={{
-                  backgroundColor: "var(--ga-accent-bg)",
-                  color: "var(--ga-accent)",
-                }}
-              >
-                {progress.earnedPoints} / {scoring.maxPoints} pts
-              </span>
-            </div>
-          )}
-        </div>
-
-        {/* Collapsible Overview & Pedagogical Themes */}
-        {showOverviewDrawer && (overview.length > 0 || themes.length > 0) && (
-          <div
-            className="mt-4 space-y-3 rounded-lg border p-4"
-            style={{
-              backgroundColor: "var(--ga-sidebar)",
-              borderColor: "var(--ga-border)",
-            }}
-          >
-            {overview.map((p, idx) => (
-              <p key={idx} className="text-sm leading-relaxed text-[var(--ga-fg1)]">
-                {p}
-              </p>
-            ))}
-            {themes.length > 0 && (
-              <div className="grid gap-2.5 pt-1 sm:grid-cols-2">
-                {themes.map((t, idx) => (
-                  <div
-                    key={idx}
-                    className="rounded-md border p-3"
-                    style={{
-                      backgroundColor: "var(--ga-surface)",
-                      borderColor: "var(--ga-divider)",
-                    }}
-                  >
-                    <div className="font-mono-tech text-xs font-semibold text-[var(--ga-fg1)]">
-                      {t.title}
-                    </div>
-                    <p className="mt-1 text-xs leading-relaxed text-[var(--ga-fg2)]">
-                      {t.body}
-                    </p>
-                  </div>
-                ))}
-              </div>
+            {scoring && scoring.tiers.length > 0 && (
+              <li>
+                <a href="#rubric">04 · Scoring Rubric</a>
+              </li>
             )}
-          </div>
-        )}
-      </div>
+          </ul>
 
-      {/* =================================================================== */}
-      {/* TAB 1: THEORY / ANNOTATED GAME / ENDGAME STUDIES                    */}
-      {/* =================================================================== */}
-      {tab === "theory" && activeStudyGame && (
-        <div className="grid gap-6 lg:grid-cols-[460px_1fr]">
-          {/* Left Column: Board + Playback Controls */}
-          <div className="space-y-3">
-            <div className="fanout-card rounded-xl p-4">
-              <div className="mb-2.5 flex items-center justify-between">
-                <div className="font-mono-tech text-xs font-medium text-[var(--ga-fg2)]">
-                  {studyFen.split(" ")[1] === "b"
-                    ? "Black to move"
-                    : "White to move"}
-                </div>
-                <div className="font-mono-tech text-[11px] text-[var(--ga-fg3)]">
-                  {activeNode
-                    ? `Move ${activeNode.moveNumber}${activeNode.turn === "b" ? "..." : "."} ${activeNode.san}`
-                    : "Starting Position"}
-                </div>
-              </div>
+          <div className="side-group-title">CHECKPOINT</div>
+          <SidebarModuleCheckpoint
+            courseId={course.id}
+            moduleId={module.moduleId}
+            exerciseCount={exerciseGames.length}
+            maxPoints={scoring?.maxPoints || 0}
+          />
 
-              <ChessBoard
-                fen={studyFen}
-                orientation={studyOrientation}
-                interactive={false}
-                lastMove={studyLastMove}
-                csl={studyCsl}
-                cal={studyCal}
-              />
-
-              {/* Playback Toolbar */}
-              <div className="mt-3.5 flex items-center justify-between gap-2">
-                <div className="flex items-center gap-1.5">
-                  <button
-                    type="button"
-                    onClick={goStart}
-                    aria-label="Start position"
-                    className="fanout-btn-secondary flex h-9 w-9 items-center justify-center rounded-md"
+          <details className="side-track-details" open>
+            <summary>{course.title.split(":")[0]}</summary>
+            <ul className="side-track-list">
+              {readyCourseModules.map((item) => (
+                <li key={item.moduleId}>
+                  <Link
+                    href={`/courses/${course.id}/${item.moduleId}`}
+                    className={item.moduleId === module.moduleId ? "current" : undefined}
                   >
-                    <ChevronFirst className="h-4 w-4" />
-                  </button>
-                  <button
-                    type="button"
-                    onClick={stepPrev}
-                    aria-label="Previous move"
-                    className="fanout-btn-secondary flex h-9 w-9 items-center justify-center rounded-md"
-                  >
-                    <ChevronLeft className="h-4 w-4" />
-                  </button>
-                  <button
-                    type="button"
-                    onClick={stepNext}
-                    aria-label="Next move"
-                    className="fanout-btn-primary flex h-9 px-3.5 items-center justify-center gap-1 rounded-md text-xs font-medium font-mono-tech"
-                  >
-                    Next
-                    <ChevronRight className="h-4 w-4" />
-                  </button>
-                  <button
-                    type="button"
-                    onClick={goEnd}
-                    aria-label="Final position"
-                    className="fanout-btn-secondary flex h-9 w-9 items-center justify-center rounded-md"
-                  >
-                    <ChevronLast className="h-4 w-4" />
-                  </button>
-                </div>
+                    {String(item.order + 1).padStart(2, "0")} · {item.title.replace(/^Chapter\s+\d+:\s*/i, "")}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </details>
+        </aside>
 
-                <button
-                  type="button"
-                  onClick={() =>
-                    setStudyOrientation((o) => (o === "w" ? "b" : "w"))
-                  }
-                  className="fanout-btn-secondary font-mono-tech inline-flex h-9 items-center gap-1.5 rounded-md px-3 text-xs"
-                >
-                  <RefreshCw className="h-3.5 w-3.5" />
-                  Flip
-                </button>
-              </div>
-              <p className="font-mono-tech mt-2 text-[11px] text-[var(--ga-fg3)]">
-                Tip: Use ← / → arrow keys to step through moves.
-              </p>
-            </div>
-
-            {/* Chernev / Game Collection Critical Diagrams Quick Jump */}
-            {module.kind === "game" && diagrams.length > 0 && (
-              <div className="fanout-card rounded-xl p-4">
-                <div className="font-mono-tech mb-2 text-xs font-semibold uppercase tracking-wider text-[var(--ga-fg2)]">
-                  Key Diagrams ({diagrams.length})
-                </div>
-                <div className="flex flex-wrap gap-1.5">
-                  {diagrams.map((d, idx) => (
-                    <button
-                      key={d.key}
-                      type="button"
-                      onClick={() => jumpToFen(d.fen)}
-                      className="fanout-btn-secondary font-mono-tech rounded px-2.5 py-1 text-[11px]"
-                      title={d.source}
-                    >
-                      D{idx + 1}: {d.source.replace(/^Position after\s+/i, "")}
-                    </button>
-                  ))}
-                </div>
-              </div>
+        <main className="lesson-main">
+          <nav className="pill-nav" aria-label="Jump to section">
+            <Link href={`/courses/${course.id}`}>Syllabus</Link>
+            <a href="#workspace">Board</a>
+            {(overview.length > 0 || themes.length > 0) && (
+              <a href="#overview">Themes</a>
             )}
-          </div>
-
-          {/* Right Column: Study Selector + Annotation & Move Tree */}
-          <div className="space-y-4">
-            {/* Multi-study picker (Yusupov theory examples, Basic Endings, Ramesh) */}
-            {theoryGames.length > 1 && (
-              <div className="fanout-card rounded-xl p-4">
-                {module.kind === "endgames" && sections.length > 2 && (
-                  <div className="mb-3 flex flex-wrap gap-1.5">
-                    {sections.map((sec) => (
-                      <button
-                        key={sec}
-                        type="button"
-                        onClick={() => {
-                          setSectionFilter(sec);
-                          const firstMatch = theoryGames.findIndex(
-                            (g) => sec === "All" || g.section === sec
-                          );
-                          if (firstMatch !== -1) setSelectedTheoryIdx(firstMatch);
-                        }}
-                        className={`font-mono-tech rounded px-2.5 py-1 text-[11px] ${
-                          sectionFilter === sec
-                            ? "fanout-btn-primary"
-                            : "fanout-btn-secondary"
-                        }`}
-                      >
-                        {sec}
-                      </button>
-                    ))}
-                  </div>
-                )}
-
-                <div className="font-mono-tech mb-2 text-xs font-semibold uppercase tracking-wider text-[var(--ga-fg2)]">
-                  {module.kind === "endgames"
-                    ? `Select Study (${filteredTheoryIndices.length})`
-                    : `Examples & Studies (${theoryGames.length})`}
-                </div>
-                <div className="flex max-h-40 flex-wrap gap-1.5 overflow-y-auto pr-1">
-                  {filteredTheoryIndices.map(({ g, idx }) => {
-                    const isSel = idx === selectedTheoryIdx;
-                    return (
-                      <button
-                        key={g.id}
-                        type="button"
-                        onClick={() => setSelectedTheoryIdx(idx)}
-                        className={`font-mono-tech rounded-md px-2.5 py-1.5 text-xs ${
-                          isSel
-                            ? "fanout-btn-primary font-medium"
-                            : "fanout-btn-secondary"
-                        }`}
-                      >
-                        {module.kind === "endgames"
-                          ? `#${g.round || idx + 1} ${g.topic || g.event}`
-                          : `${idx + 1}. ${g.event.replace(/^[^-]+-\s*/, "")}`}
-                      </button>
-                    );
-                  })}
-                </div>
-              </div>
+            {scoring && scoring.tiers.length > 0 && (
+              <a href="#rubric">Rubric</a>
             )}
+          </nav>
 
-            {/* Game Metadata + Active Commentary */}
-            <div className="fanout-card rounded-xl p-5 space-y-4">
-              <div
-                className="flex flex-wrap items-start justify-between gap-2 border-b pb-3"
-                style={{ borderColor: "var(--ga-divider)" }}
-              >
-                <div>
-                  <h2 className="text-base font-semibold text-[var(--ga-fg1)]">
-                    {activeStudyGame.white !== "White" || activeStudyGame.black !== "Black"
-                      ? `${activeStudyGame.white} vs. ${activeStudyGame.black}`
-                      : activeStudyGame.event}
-                  </h2>
-                  <div className="font-mono-tech mt-0.5 text-xs text-[var(--ga-fg2)]">
-                    {[
-                      activeStudyGame.topic,
-                      activeStudyGame.opening,
-                      activeStudyGame.eco,
-                      activeStudyGame.site,
-                      activeStudyGame.date?.replace(".??.??", ""),
-                    ]
-                      .filter(Boolean)
-                      .join(" · ")}
-                  </div>
-                </div>
-                {activeStudyGame.result && activeStudyGame.result !== "*" && (
-                  <span
-                    className="font-mono-tech rounded px-2 py-0.5 text-xs font-semibold"
-                    style={{
-                      backgroundColor: "var(--ga-chip)",
-                      color: "var(--ga-fg1)",
-                    }}
-                  >
-                    {activeStudyGame.result}
+          {/* Lesson Header Card */}
+          <section id="header" className="lesson-header-card">
+            <div className="flex flex-wrap items-start justify-between gap-3">
+              <div className="space-y-1.5">
+                <div className="meta-row">
+                  <span className="meta-chip blue">
+                    {course.title.split(":")[0]}
                   </span>
-                )}
-              </div>
-
-              {/* Active move commentary callout */}
-              <div
-                className="rounded-lg border p-3.5"
-                style={{
-                  backgroundColor: "var(--ga-sidebar)",
-                  borderColor: "var(--ga-border)",
-                }}
-              >
-                <div className="font-mono-tech mb-1 text-[11px] font-semibold uppercase tracking-wider text-[var(--ga-fg3)]">
-                  {activeNode ? `Commentary (${activeNode.san})` : "Position Introduction"}
+                  <span className="meta-chip">{module.kind}</span>
+                  {hasTheory && (
+                    <span className="meta-chip">
+                      {theoryGames.length} {module.kind === "game" ? "game" : "studies"}
+                    </span>
+                  )}
+                  {hasExercises && (
+                    <span className="meta-chip">
+                      {exerciseGames.length} exercises
+                    </span>
+                  )}
+                  {module.hasLatexPdf && (
+                    <span className="meta-chip">LaTeX PDF</span>
+                  )}
+                  {progress.completed && (
+                    <span className="meta-chip green">Completed</span>
+                  )}
                 </div>
-                <p className="whitespace-pre-line text-sm leading-relaxed text-[var(--ga-fg1)]">
-                  {studyComment || "Step through the moves below to inspect every line and sideline."}
+
+                <h1>{module.title}</h1>
+                <p className="font-mono-tech text-xs text-[var(--fg2)]">
+                  {course.author} · Module ID: {module.moduleId}
                 </p>
               </div>
 
-              {/* Full Interactive Move Tree */}
-              {activeStudyGame.moves.length > 0 && (
-                <div className="space-y-2">
-                  <div className="font-mono-tech text-[11px] font-semibold uppercase tracking-wider text-[var(--ga-fg3)]">
-                    Notation & Variations
-                  </div>
-                  <div className="max-h-[420px] overflow-y-auto pr-1">
-                    <MoveTree
-                      moves={activeStudyGame.moves}
-                      activeNodeId={activeNode?.id || null}
-                      onSelectNode={(n) => setActiveNode(n)}
-                    />
-                  </div>
-                </div>
-              )}
-            </div>
-          </div>
-        </div>
-      )}
-
-      {/* =================================================================== */}
-      {/* TAB 2: INTERACTIVE EXERCISE / TACTICAL TRAINER                      */}
-      {/* =================================================================== */}
-      {tab === "exercises" && activeExGame && (
-        <div className="grid gap-6 lg:grid-cols-[460px_1fr]">
-          {/* Left Column: Interactive Board */}
-          <div className="space-y-3">
-            <div className="fanout-card rounded-xl p-4">
-              <div className="mb-2.5 flex items-center justify-between">
-                <div className="flex items-center gap-2">
-                  <span className="font-mono-tech text-xs font-semibold text-[var(--ga-fg1)]">
-                    Exercise {selectedExIdx + 1} / {exerciseGames.length}
-                  </span>
-                  <span
-                    className="font-mono-tech rounded px-2 py-0.5 text-[11px]"
-                    style={{
-                      backgroundColor: "var(--ga-chip)",
-                      color: "var(--ga-fg2)",
-                    }}
-                  >
-                    {"★".repeat(Math.max(1, parseInt(activeExGame.stars || "1", 10)))} ·{" "}
-                    {activeExGame.points} pt{activeExGame.points === 1 ? "" : "s"}
-                  </span>
-                </div>
-                <span className="font-mono-tech text-xs text-[var(--ga-fg2)]">
-                  {puzzleFen.split(" ")[1] === "b" ? "Black to move" : "White to move"}
-                </span>
-              </div>
-
-              <ChessBoard
-                fen={puzzleFen}
-                orientation={puzzleOrientation}
-                interactive={puzzleFeedback !== "correct"}
-                onMove={handlePuzzleMove}
-                lastMove={puzzleLastMove}
-                csl={[
-                  ...hintHighlights,
-                  ...(puzzlePlayedSans.length === 0 ? activeExGame.initialCsl : []),
-                ]}
-                cal={
-                  puzzlePlayedSans.length === 0 && solutionRevealed
-                    ? activeExGame.initialCal
-                    : []
+              <button
+                type="button"
+                onClick={toggleModuleCompleted}
+                className={progress.completed ? "btn-primary-dark" : "btn-secondary"}
+                style={
+                  progress.completed
+                    ? {
+                        background: "var(--green)",
+                        borderColor: "var(--green)",
+                      }
+                    : undefined
                 }
-                feedbackState={puzzleFeedback}
-              />
-
-              {/* Puzzle action bar */}
-              <div className="mt-3.5 flex flex-wrap items-center justify-between gap-2">
-                <div className="flex flex-wrap items-center gap-1.5">
-                  <button
-                    type="button"
-                    onClick={() => setHintActive(true)}
-                    disabled={puzzleFeedback === "correct"}
-                    className="fanout-btn-secondary font-mono-tech inline-flex h-9 items-center gap-1.5 rounded-md px-3 text-xs disabled:opacity-45"
-                  >
-                    <Lightbulb className="h-3.5 w-3.5" />
-                    Hint
-                  </button>
-                  <button
-                    type="button"
-                    onClick={() => setSolutionRevealed((v) => !v)}
-                    className="fanout-btn-secondary font-mono-tech inline-flex h-9 items-center gap-1.5 rounded-md px-3 text-xs"
-                  >
-                    <Eye className="h-3.5 w-3.5" />
-                    {solutionRevealed ? "Hide Solution" : "Solution"}
-                  </button>
-                  <button
-                    type="button"
-                    onClick={resetCurrentExercise}
-                    className="fanout-btn-secondary font-mono-tech inline-flex h-9 items-center gap-1.5 rounded-md px-3 text-xs"
-                  >
-                    <RotateCcw className="h-3.5 w-3.5" />
-                    Retry
-                  </button>
-                </div>
-
-                <button
-                  type="button"
-                  onClick={() =>
-                    setPuzzleOrientation((o) => (o === "w" ? "b" : "w"))
-                  }
-                  className="fanout-btn-secondary font-mono-tech inline-flex h-9 items-center gap-1.5 rounded-md px-3 text-xs"
-                >
-                  <RefreshCw className="h-3.5 w-3.5" />
-                  Flip
-                </button>
-              </div>
-            </div>
-          </div>
-
-          {/* Right Column: Exercise Selector Grid, Prompt, Feedback & Scoring */}
-          <div className="space-y-4">
-            {/* Exercise Grid Selector */}
-            <div className="fanout-card rounded-xl p-4">
-              <div className="mb-2.5 flex items-center justify-between">
-                <span className="font-mono-tech text-xs font-semibold uppercase tracking-wider text-[var(--ga-fg2)]">
-                  Exercise Map ({totalSolved}/{exerciseGames.length} Solved)
-                </span>
-              </div>
-              <div className="grid grid-cols-5 gap-1.5 sm:grid-cols-6 md:grid-cols-10">
-                {exerciseGames.map((ex, idx) => {
-                  const isSolved = Boolean(progress.solvedExercises[ex.id]);
-                  const isCurr = idx === selectedExIdx;
-                  return (
-                    <button
-                      key={ex.id}
-                      type="button"
-                      onClick={() => setSelectedExIdx(idx)}
-                      className={`font-mono-tech flex h-8 items-center justify-center rounded-md border text-xs font-medium transition-colors ${
-                        isCurr
-                          ? "border-[var(--ga-ink-strong)] bg-[var(--ga-ink-strong)] text-[var(--ga-fg-inv)]"
-                          : isSolved
-                            ? "border-[var(--ga-success)] bg-[var(--ga-success-bg)] text-[var(--ga-success)]"
-                            : "border-[var(--ga-border)] bg-[var(--ga-surface)] text-[var(--ga-fg1)] hover:bg-[var(--ga-hover)]"
-                      }`}
-                    >
-                      {idx + 1}
-                    </button>
-                  );
-                })}
-              </div>
+              >
+                <CheckCircle2 className="h-3.5 w-3.5" />
+                {progress.completed ? "Completed" : "Mark Complete"}
+              </button>
             </div>
 
-            {/* Active Exercise Details & Feedback */}
-            <div className="fanout-card rounded-xl p-5 space-y-4">
-              <div className="flex items-start justify-between gap-2">
-                <div>
-                  <h2 className="text-base font-semibold text-[var(--ga-fg1)]">
-                    {activeExGame.event}
-                  </h2>
-                  <p className="font-mono-tech text-xs text-[var(--ga-fg2)]">
-                    {[
-                      activeExGame.white !== "White" || activeExGame.black !== "Black"
-                        ? `${activeExGame.white} vs. ${activeExGame.black}`
-                        : null,
-                      activeExGame.site,
-                      activeExGame.topic,
-                    ]
-                      .filter(Boolean)
-                      .join(" · ")}
-                  </p>
-                </div>
-
-                {progress.solvedExercises[activeExGame.id] && (
-                  <span className="font-mono-tech inline-flex items-center gap-1 rounded-full bg-[var(--ga-success-bg)] px-2.5 py-1 text-[11px] font-medium text-[var(--ga-success)]">
-                    <CheckCircle2 className="h-3.5 w-3.5" />
-                    Solved
-                  </span>
+            {/* Mode Switcher & Score Strip */}
+            <div
+              className="mt-4 flex flex-wrap items-center justify-between gap-3 border-t pt-3.5"
+              style={{ borderColor: "var(--divider)" }}
+            >
+              <div className="flex flex-wrap items-center gap-2">
+                {hasTheory && (
+                  <button
+                    type="button"
+                    onClick={() => setTab("theory")}
+                    className={tab === "theory" ? "btn-primary-dark" : "btn-secondary"}
+                  >
+                    <BookOpen className="h-3.5 w-3.5" />
+                    {module.kind === "game"
+                      ? "Annotated Game"
+                      : module.kind === "endgames"
+                        ? `Endgame Studies (${theoryGames.length})`
+                        : `Study & Theory (${theoryGames.length})`}
+                  </button>
+                )}
+                {hasExercises && (
+                  <button
+                    type="button"
+                    onClick={() => setTab("exercises")}
+                    className={tab === "exercises" ? "btn-primary-dark" : "btn-secondary"}
+                  >
+                    <Swords className="h-3.5 w-3.5" />
+                    Exercises ({totalSolved}/{exerciseGames.length})
+                  </button>
                 )}
               </div>
 
-              <div
-                className="rounded-lg border p-3.5 text-sm leading-relaxed text-[var(--ga-fg1)]"
-                style={{
-                  backgroundColor: "var(--ga-sidebar)",
-                  borderColor: "var(--ga-border)",
-                }}
-              >
-                {activeExGame.initialComment ||
-                  `Find the winning continuation for ${
-                    activeExGame.sideToMove === "w" ? "White" : "Black"
-                  }.`}
-              </div>
-
-              {/* Feedback Banner */}
-              {puzzleMessage && (
-                <div
-                  className="font-mono-tech rounded-lg border px-3.5 py-2.5 text-xs font-medium"
-                  style={{
-                    borderColor:
-                      puzzleFeedback === "correct"
-                        ? "var(--ga-success)"
-                        : puzzleFeedback === "wrong"
-                          ? "var(--ga-danger)"
-                          : "var(--ga-border-strong)",
-                    backgroundColor:
-                      puzzleFeedback === "correct"
-                        ? "var(--ga-success-bg)"
-                        : "var(--ga-chip)",
-                    color:
-                      puzzleFeedback === "correct"
-                        ? "var(--ga-success)"
-                        : puzzleFeedback === "wrong"
-                          ? "var(--ga-danger)"
-                          : "var(--ga-fg1)",
-                  }}
-                >
-                  {puzzleMessage}
+              {scoring && scoring.maxPoints > 0 && (
+                <div className="font-mono-tech flex items-center gap-2 text-xs">
+                  <span className="text-[var(--fg2)]">Score:</span>
+                  <span className="tag blue">
+                    {progress.earnedPoints} / {scoring.maxPoints} pts
+                  </span>
                 </div>
               )}
-
-              {/* Played Moves Progress */}
-              {puzzlePlayedSans.length > 0 && (
-                <div className="font-mono-tech text-xs text-[var(--ga-fg2)]">
-                  Played: <strong className="text-[var(--ga-fg1)]">{puzzlePlayedSans.join(" ")}</strong>
-                </div>
-              )}
-
-              {/* Revealed Solution Tree */}
-              {(solutionRevealed || puzzleFeedback === "correct") && (
-                <div
-                  className="space-y-2 rounded-lg border p-3.5"
-                  style={{
-                    borderColor: "var(--ga-divider)",
-                    backgroundColor: "var(--ga-surface)",
-                  }}
-                >
-                  <div className="font-mono-tech text-[11px] font-semibold uppercase tracking-wider text-[var(--ga-fg3)]">
-                    Author Solution & Variations
-                  </div>
-                  <MoveTree
-                    moves={activeExGame.moves}
-                    activeNodeId={null}
-                    onSelectNode={(n) => {
-                      setPuzzleFen(n.fenAfter);
-                      setPuzzleLastMove({ from: n.from, to: n.to });
-                    }}
-                  />
-                </div>
-              )}
-
-              {/* Next / Prev Exercise Footer */}
-              <div
-                className="flex items-center justify-between border-t pt-3"
-                style={{ borderColor: "var(--ga-divider)" }}
-              >
-                <button
-                  type="button"
-                  disabled={selectedExIdx === 0}
-                  onClick={() => setSelectedExIdx((i) => Math.max(0, i - 1))}
-                  className="fanout-btn-secondary font-mono-tech inline-flex h-8 items-center gap-1 rounded-md px-3 text-xs disabled:opacity-40"
-                >
-                  <ArrowLeft className="h-3.5 w-3.5" />
-                  Prev Exercise
-                </button>
-                <button
-                  type="button"
-                  disabled={selectedExIdx >= exerciseGames.length - 1}
-                  onClick={() =>
-                    setSelectedExIdx((i) =>
-                      Math.min(exerciseGames.length - 1, i + 1)
-                    )
-                  }
-                  className="fanout-btn-primary font-mono-tech inline-flex h-8 items-center gap-1 rounded-md px-3 text-xs disabled:opacity-40"
-                >
-                  Next Exercise
-                  <ArrowRight className="h-3.5 w-3.5" />
-                </button>
-              </div>
             </div>
+          </section>
 
-            {/* Scoring Rubric Card */}
-            {scoring && scoring.tiers.length > 0 && (
-              <div className="fanout-card rounded-xl p-4">
-                <div className="mb-2 flex items-center justify-between">
-                  <span className="font-mono-tech text-xs font-semibold uppercase tracking-wider text-[var(--ga-fg2)]">
-                    Scoring Rubric
-                  </span>
-                  <span className="font-mono-tech text-xs text-[var(--ga-fg3)]">
-                    Max {scoring.maxPoints} pts
-                  </span>
-                </div>
-                <div className="space-y-1.5">
-                  {scoring.tiers.map((tier, idx) => (
-                    <div
-                      key={idx}
-                      className="flex items-baseline justify-between gap-3 rounded-md border px-3 py-2 text-xs"
-                      style={{
-                        borderColor: "var(--ga-divider)",
-                        backgroundColor:
-                          tier.minPoints !== null &&
-                          progress.earnedPoints >= tier.minPoints
-                            ? "var(--ga-success-bg)"
-                            : "var(--ga-sidebar)",
-                      }}
-                    >
-                      <span className="font-mono-tech font-medium text-[var(--ga-fg1)]">
-                        {tier.scoreText}
+          <div className="wavy-divider">
+            {tab === "theory" ? "INTERACTIVE STUDY WORKSPACE" : "TACTICAL EXERCISE TRAINER"}
+          </div>
+
+          {/* Interactive Board + MoveTree / Puzzle Workspace */}
+          <section id="workspace" className="scroll-mt-20">
+            {tab === "theory" && activeStudyGame && (
+              <div className="grid gap-5 lg:grid-cols-[440px_1fr]">
+                {/* Left Column: Board + Playback Controls */}
+                <div className="space-y-4">
+                  <div className="note-section" style={{ marginBottom: 0 }}>
+                    <div className="mb-2.5 flex items-center justify-between">
+                      <span className="meta-chip blue">
+                        {studyFen.split(" ")[1] === "b"
+                          ? "Black to move"
+                          : "White to move"}
                       </span>
-                      <span className="font-mono-tech font-semibold text-[var(--ga-fg1)]">
-                        {tier.classification}
+                      <span className="font-mono-tech text-xs text-[var(--fg2)]">
+                        {activeNode
+                          ? `Move ${activeNode.moveNumber}${activeNode.turn === "b" ? "..." : "."} ${activeNode.san}`
+                          : "Starting Position"}
                       </span>
                     </div>
-                  ))}
+
+                    <ChessBoard
+                      fen={studyFen}
+                      orientation={studyOrientation}
+                      interactive={false}
+                      lastMove={studyLastMove}
+                      csl={studyCsl}
+                      cal={studyCal}
+                    />
+
+                    {/* Playback Toolbar */}
+                    <div className="mt-3.5 flex items-center justify-between gap-2">
+                      <div className="flex items-center gap-1.5">
+                        <button
+                          type="button"
+                          onClick={goStart}
+                          aria-label="Start position"
+                          className="fanout-btn-secondary h-9 w-9 p-0"
+                        >
+                          <ChevronFirst className="h-4 w-4" />
+                        </button>
+                        <button
+                          type="button"
+                          onClick={stepPrev}
+                          aria-label="Previous move"
+                          className="fanout-btn-secondary h-9 w-9 p-0"
+                        >
+                          <ChevronLeft className="h-4 w-4" />
+                        </button>
+                        <button
+                          type="button"
+                          onClick={stepNext}
+                          aria-label="Next move"
+                          className="fanout-btn-primary h-9 px-3.5"
+                        >
+                          Next
+                          <ChevronRight className="h-4 w-4" />
+                        </button>
+                        <button
+                          type="button"
+                          onClick={goEnd}
+                          aria-label="Final position"
+                          className="fanout-btn-secondary h-9 w-9 p-0"
+                        >
+                          <ChevronLast className="h-4 w-4" />
+                        </button>
+                      </div>
+
+                      <button
+                        type="button"
+                        onClick={() =>
+                          setStudyOrientation((o) => (o === "w" ? "b" : "w"))
+                        }
+                        className="fanout-btn-secondary h-9 px-3"
+                      >
+                        <RefreshCw className="h-3.5 w-3.5" />
+                        Flip
+                      </button>
+                    </div>
+                    <p className="font-mono-tech mt-2.5 text-[11px] text-[var(--fg3)]">
+                      Tip: Use Left / Right arrow keys to step through moves.
+                    </p>
+                  </div>
+
+                  {module.kind === "game" && diagrams.length > 0 && (
+                    <div className="note-section" style={{ marginBottom: 0 }}>
+                      <div className="mini-label">KEY DIAGRAMS ({diagrams.length})</div>
+                      <div className="flex flex-wrap gap-1.5">
+                        {diagrams.map((d, idx) => (
+                          <button
+                            key={d.key}
+                            type="button"
+                            onClick={() => jumpToFen(d.fen)}
+                            className="fanout-btn-secondary px-2.5 py-1 text-[11px]"
+                            title={d.source}
+                          >
+                            D{idx + 1}: {d.source.replace(/^Position after\s+/i, "")}
+                          </button>
+                        ))}
+                      </div>
+                    </div>
+                  )}
+                </div>
+
+                {/* Right Column: Study Selector + Annotation & Move Tree */}
+                <div className="space-y-4">
+                  {theoryGames.length > 1 && (
+                    <div className="note-section" style={{ marginBottom: 0 }}>
+                      {module.kind === "endgames" && sections.length > 2 && (
+                        <div className="track-filter-row" style={{ marginBottom: "0.75rem" }}>
+                          {sections.map((sec) => (
+                            <button
+                              key={sec}
+                              type="button"
+                              onClick={() => {
+                                setSectionFilter(sec);
+                                const firstMatch = theoryGames.findIndex(
+                                  (g) => sec === "All" || g.section === sec
+                                );
+                                if (firstMatch !== -1) setSelectedTheoryIdx(firstMatch);
+                              }}
+                              className={`filter-tab${sectionFilter === sec ? " active" : ""}`}
+                            >
+                              {sec}
+                            </button>
+                          ))}
+                        </div>
+                      )}
+
+                      <div className="mini-label">
+                        {module.kind === "endgames"
+                          ? `SELECT STUDY (${filteredTheoryIndices.length})`
+                          : `EXAMPLES & STUDIES (${theoryGames.length})`}
+                      </div>
+                      <div className="flex max-h-40 flex-wrap gap-1.5 overflow-y-auto pr-1">
+                        {filteredTheoryIndices.map(({ g, idx }) => {
+                          const isSel = idx === selectedTheoryIdx;
+                          return (
+                            <button
+                              key={g.id}
+                              type="button"
+                              onClick={() => setSelectedTheoryIdx(idx)}
+                              className={`${isSel ? "fanout-btn-primary" : "fanout-btn-secondary"} px-2.5 py-1 text-xs`}
+                            >
+                              {module.kind === "endgames"
+                                ? `#${g.round || idx + 1} ${g.topic || g.event}`
+                                : `${idx + 1}. ${g.event.replace(/^[^-]+-\s*/, "")}`}
+                            </button>
+                          );
+                        })}
+                      </div>
+                    </div>
+                  )}
+
+                  <div className="note-section space-y-4" style={{ marginBottom: 0 }}>
+                    <div
+                      className="flex flex-wrap items-start justify-between gap-2 border-b pb-3"
+                      style={{ borderColor: "var(--divider)" }}
+                    >
+                      <div>
+                        <h2 className="font-mono-tech text-base font-bold text-[var(--ink-900)]">
+                          {activeStudyGame.white !== "White" || activeStudyGame.black !== "Black"
+                            ? `${activeStudyGame.white} vs. ${activeStudyGame.black}`
+                            : activeStudyGame.event}
+                        </h2>
+                        <div className="font-mono-tech mt-0.5 text-xs text-[var(--fg2)]">
+                          {[
+                            activeStudyGame.topic,
+                            activeStudyGame.opening,
+                            activeStudyGame.eco,
+                            activeStudyGame.site,
+                            activeStudyGame.date?.replace(".??.??", ""),
+                          ]
+                            .filter(Boolean)
+                            .join(" · ")}
+                        </div>
+                      </div>
+                      {activeStudyGame.result && activeStudyGame.result !== "*" && (
+                        <span className="meta-chip">{activeStudyGame.result}</span>
+                      )}
+                    </div>
+
+                    <div className="callout-box blue">
+                      <div className="callout-head">
+                        {activeNode ? `Commentary (${activeNode.san})` : "Position Introduction"}
+                      </div>
+                      <p className="whitespace-pre-line text-sm leading-relaxed text-[var(--fg-body)]">
+                        {studyComment || "Step through the moves below to inspect every line and sideline."}
+                      </p>
+                    </div>
+
+                    {activeStudyGame.moves.length > 0 && (
+                      <div className="space-y-2">
+                        <div className="mini-label">NOTATION &amp; VARIATIONS</div>
+                        <div className="max-h-[420px] overflow-y-auto pr-1">
+                          <MoveTree
+                            moves={activeStudyGame.moves}
+                            activeNodeId={activeNode?.id || null}
+                            onSelectNode={(n) => setActiveNode(n)}
+                          />
+                        </div>
+                      </div>
+                    )}
+                  </div>
                 </div>
               </div>
             )}
-          </div>
-        </div>
-      )}
 
-      {/* Bottom Module Navigation */}
-      <div className="flex flex-wrap items-center justify-between gap-3 pt-2">
-        {prevModule ? (
-          <Link
-            href={`/courses/${course.id}/${prevModule.moduleId}`}
-            className="fanout-btn-secondary font-mono-tech inline-flex items-center gap-2 rounded-lg px-4 py-2.5 text-xs"
-          >
-            <ArrowLeft className="h-3.5 w-3.5" />
-            <span>Prev: {prevModule.title}</span>
-          </Link>
-        ) : (
-          <div />
-        )}
+            {tab === "exercises" && activeExGame && (
+              <div className="grid gap-5 lg:grid-cols-[440px_1fr]">
+                <div className="space-y-4">
+                  <div className="note-section" style={{ marginBottom: 0 }}>
+                    <div className="mb-2.5 flex items-center justify-between gap-2">
+                      <div className="flex items-center gap-2">
+                        <span className="font-mono-tech text-xs font-bold text-[var(--ink-900)]">
+                          Exercise {selectedExIdx + 1} / {exerciseGames.length}
+                        </span>
+                        <span className="meta-chip">
+                          {"★".repeat(Math.max(1, parseInt(activeExGame.stars || "1", 10)))} ·{" "}
+                          {activeExGame.points} pt{activeExGame.points === 1 ? "" : "s"}
+                        </span>
+                      </div>
+                      <span className="meta-chip blue">
+                        {puzzleFen.split(" ")[1] === "b" ? "Black to move" : "White to move"}
+                      </span>
+                    </div>
 
-        {nextModule ? (
-          <Link
-            href={`/courses/${course.id}/${nextModule.moduleId}`}
-            className="fanout-btn-primary font-mono-tech inline-flex items-center gap-2 rounded-lg px-4 py-2.5 text-xs font-medium"
-          >
-            <span>Next: {nextModule.title}</span>
-            <ArrowRight className="h-3.5 w-3.5" />
-          </Link>
-        ) : (
-          <Link
-            href={`/courses/${course.id}`}
-            className="fanout-btn-secondary font-mono-tech inline-flex items-center gap-2 rounded-lg px-4 py-2.5 text-xs"
-          >
-            Back to Syllabus
-          </Link>
-        )}
+                    <ChessBoard
+                      fen={puzzleFen}
+                      orientation={puzzleOrientation}
+                      interactive={puzzleFeedback !== "correct"}
+                      onMove={handlePuzzleMove}
+                      lastMove={puzzleLastMove}
+                      csl={[
+                        ...hintHighlights,
+                        ...(puzzlePlayedSans.length === 0 ? activeExGame.initialCsl : []),
+                      ]}
+                      cal={
+                        puzzlePlayedSans.length === 0 && solutionRevealed
+                          ? activeExGame.initialCal
+                          : []
+                      }
+                      feedbackState={puzzleFeedback}
+                    />
+
+                    <div className="mt-3.5 flex flex-wrap items-center justify-between gap-2">
+                      <div className="flex flex-wrap items-center gap-1.5">
+                        <button
+                          type="button"
+                          onClick={() => setHintActive(true)}
+                          disabled={puzzleFeedback === "correct"}
+                          className="fanout-btn-secondary h-9 px-3 disabled:opacity-45"
+                        >
+                          <Lightbulb className="h-3.5 w-3.5" />
+                          Hint
+                        </button>
+                        <button
+                          type="button"
+                          onClick={() => setSolutionRevealed((v) => !v)}
+                          className="fanout-btn-secondary h-9 px-3"
+                        >
+                          <Eye className="h-3.5 w-3.5" />
+                          {solutionRevealed ? "Hide" : "Solution"}
+                        </button>
+                        <button
+                          type="button"
+                          onClick={resetCurrentExercise}
+                          className="fanout-btn-secondary h-9 px-3"
+                        >
+                          <RotateCcw className="h-3.5 w-3.5" />
+                          Retry
+                        </button>
+                      </div>
+
+                      <button
+                        type="button"
+                        onClick={() =>
+                          setPuzzleOrientation((o) => (o === "w" ? "b" : "w"))
+                        }
+                        className="fanout-btn-secondary h-9 px-3"
+                      >
+                        <RefreshCw className="h-3.5 w-3.5" />
+                        Flip
+                      </button>
+                    </div>
+                  </div>
+                </div>
+
+                <div className="space-y-4">
+                  <div className="note-section" style={{ marginBottom: 0 }}>
+                    <div className="mini-label">
+                      EXERCISE MAP ({totalSolved}/{exerciseGames.length} SOLVED)
+                    </div>
+                    <div className="grid grid-cols-5 gap-1.5 sm:grid-cols-6 md:grid-cols-9">
+                      {exerciseGames.map((ex, idx) => {
+                        const isSolved = Boolean(progress.solvedExercises[ex.id]);
+                        const isCurr = idx === selectedExIdx;
+                        return (
+                          <button
+                            key={ex.id}
+                            type="button"
+                            onClick={() => setSelectedExIdx(idx)}
+                            className={`font-mono-tech flex h-8 items-center justify-center rounded-md border text-xs font-bold transition-colors ${
+                              isCurr
+                                ? "border-[var(--ink-900)] bg-[var(--ink-900)] text-[var(--fg-inv)]"
+                                : isSolved
+                                  ? "border-[var(--green)] bg-[var(--green-soft)] text-[var(--green)]"
+                                  : "border-[var(--border)] bg-[var(--surface)] text-[var(--fg1)] hover:bg-[var(--hover)]"
+                            }`}
+                          >
+                            {idx + 1}
+                          </button>
+                        );
+                      })}
+                    </div>
+                  </div>
+
+                  <div className="note-section space-y-4" style={{ marginBottom: 0 }}>
+                    <div className="flex items-start justify-between gap-2">
+                      <div>
+                        <h2 className="font-mono-tech text-base font-bold text-[var(--ink-900)]">
+                          {activeExGame.event}
+                        </h2>
+                        <p className="font-mono-tech text-xs text-[var(--fg2)]">
+                          {[
+                            activeExGame.white !== "White" || activeExGame.black !== "Black"
+                              ? `${activeExGame.white} vs. ${activeExGame.black}`
+                              : null,
+                            activeExGame.site,
+                            activeExGame.topic,
+                          ]
+                            .filter(Boolean)
+                            .join(" · ")}
+                        </p>
+                      </div>
+
+                      {progress.solvedExercises[activeExGame.id] && (
+                        <span className="tag live">SOLVED</span>
+                      )}
+                    </div>
+
+                    <div className="callout-box">
+                      <div className="callout-head">Task Prompt</div>
+                      <p className="text-sm leading-relaxed text-[var(--fg-body)]">
+                        {activeExGame.initialComment ||
+                          `Find the winning continuation for ${
+                            activeExGame.sideToMove === "w" ? "White" : "Black"
+                          }.`}
+                      </p>
+                    </div>
+
+                    {puzzleMessage && (
+                      <div
+                        className="font-mono-tech rounded-lg border px-3.5 py-2.5 text-xs font-bold"
+                        style={{
+                          borderColor:
+                            puzzleFeedback === "correct"
+                              ? "var(--green)"
+                              : puzzleFeedback === "wrong"
+                                ? "var(--red)"
+                                : "var(--border-strong)",
+                          backgroundColor:
+                            puzzleFeedback === "correct"
+                              ? "var(--green-soft)"
+                              : puzzleFeedback === "wrong"
+                                ? "var(--red-soft)"
+                                : "var(--chip)",
+                          color:
+                            puzzleFeedback === "correct"
+                              ? "var(--green)"
+                              : puzzleFeedback === "wrong"
+                                ? "var(--red)"
+                                : "var(--fg1)",
+                        }}
+                      >
+                        {puzzleMessage}
+                      </div>
+                    )}
+
+                    {puzzlePlayedSans.length > 0 && (
+                      <div className="font-mono-tech text-xs text-[var(--fg2)]">
+                        Played:{" "}
+                        <strong className="text-[var(--fg1)]">
+                          {puzzlePlayedSans.join(" ")}
+                        </strong>
+                      </div>
+                    )}
+
+                    {(solutionRevealed || puzzleFeedback === "correct") && (
+                      <div
+                        className="space-y-2 rounded-lg border p-3.5"
+                        style={{
+                          borderColor: "var(--divider)",
+                          backgroundColor: "var(--elevated)",
+                        }}
+                      >
+                        <div className="mini-label">AUTHOR SOLUTION &amp; VARIATIONS</div>
+                        <MoveTree
+                          moves={activeExGame.moves}
+                          activeNodeId={null}
+                          onSelectNode={(n) => {
+                            setPuzzleFen(n.fenAfter);
+                            setPuzzleLastMove({ from: n.from, to: n.to });
+                          }}
+                        />
+                      </div>
+                    )}
+
+                    <div
+                      className="flex items-center justify-between border-t pt-3"
+                      style={{ borderColor: "var(--divider)" }}
+                    >
+                      <button
+                        type="button"
+                        disabled={selectedExIdx === 0}
+                        onClick={() => setSelectedExIdx((i) => Math.max(0, i - 1))}
+                        className="fanout-btn-secondary h-8 px-3 text-xs disabled:opacity-40"
+                      >
+                        <ArrowLeft className="h-3.5 w-3.5" />
+                        Prev Exercise
+                      </button>
+                      <button
+                        type="button"
+                        disabled={selectedExIdx >= exerciseGames.length - 1}
+                        onClick={() =>
+                          setSelectedExIdx((i) =>
+                            Math.min(exerciseGames.length - 1, i + 1)
+                          )
+                        }
+                        className="fanout-btn-primary h-8 px-3 text-xs disabled:opacity-40"
+                      >
+                        Next Exercise
+                        <ArrowRight className="h-3.5 w-3.5" />
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            )}
+          </section>
+
+          {/* Module Overview & Themes Card */}
+          {(overview.length > 0 || themes.length > 0) && (
+            <section id="overview" className="note-section mt-6">
+              <div className="note-section-head">
+                <span className="sec-num">03</span>
+                <img
+                  className="pixel-ico"
+                  src={assetUrl("/images/pixel-icon-book.svg")}
+                  alt=""
+                  aria-hidden="true"
+                />
+                <span>Key Themes &amp; Study Notes</span>
+              </div>
+
+              {overview.length > 0 && (
+                <div className="space-y-2.5">
+                  {overview.map((p, idx) => (
+                    <p key={idx} className="text-sm leading-relaxed text-[var(--fg-body)]">
+                      {p}
+                    </p>
+                  ))}
+                </div>
+              )}
+
+              {themes.length > 0 && (
+                <div className="compare-grid mt-3">
+                  {themes.map((t, idx) => (
+                    <div key={idx} className="compare-card">
+                      <h3 className="font-mono-tech text-xs font-bold text-[var(--ink-900)]">
+                        {t.title}
+                      </h3>
+                      <p className="mt-1 text-xs leading-relaxed text-[var(--fg2)]">
+                        {t.body}
+                      </p>
+                    </div>
+                  ))}
+                </div>
+              )}
+            </section>
+          )}
+
+          {/* Scoring Rubric Card */}
+          {scoring && scoring.tiers.length > 0 && (
+            <section id="rubric" className="note-section">
+              <div className="note-section-head">
+                <span className="sec-num">04</span>
+                <img
+                  className="pixel-ico"
+                  src={assetUrl("/images/pixel-icon-spark.svg")}
+                  alt=""
+                  aria-hidden="true"
+                />
+                <span>Scoring Rubric (Max {scoring.maxPoints} pts)</span>
+              </div>
+
+              <div className="space-y-2">
+                {scoring.tiers.map((tier, idx) => {
+                  const achieved =
+                    tier.minPoints !== null && progress.earnedPoints >= tier.minPoints;
+                  return (
+                    <div
+                      key={idx}
+                      className="flex flex-wrap items-baseline justify-between gap-3 rounded-lg border px-3.5 py-2.5 text-xs"
+                      style={{
+                        borderColor: achieved ? "var(--green)" : "var(--divider)",
+                        backgroundColor: achieved ? "var(--green-soft)" : "var(--elevated)",
+                      }}
+                    >
+                      <span className="font-mono-tech font-bold text-[var(--fg1)]">
+                        {tier.scoreText}
+                      </span>
+                      <span className="font-mono-tech text-[var(--fg2)]">
+                        <strong className="text-[var(--ink-900)]">{tier.classification}</strong>
+                        {tier.guidance ? ` — ${tier.guidance}` : ""}
+                      </span>
+                    </div>
+                  );
+                })}
+              </div>
+            </section>
+          )}
+
+          {/* 3-Column Bottom Pager */}
+          <nav className="lesson-pager" aria-label="Module navigation">
+            {prevModule ? (
+              <Link
+                className="pager-card"
+                href={`/courses/${course.id}/${prevModule.moduleId}`}
+              >
+                <span className="pager-dir">Previous</span>
+                <span className="pager-title">{prevModule.title}</span>
+              </Link>
+            ) : (
+              <div className="pager-card disabled">
+                <span className="pager-dir">Previous</span>
+                <span className="pager-title">Start of course</span>
+              </div>
+            )}
+
+            <Link
+              className="pager-card"
+              href={`/courses/${course.id}`}
+              style={{ justifyContent: "center", textAlign: "center" }}
+            >
+              <span className="pager-dir">Index</span>
+              <span className="pager-title">Course Syllabus</span>
+            </Link>
+
+            {nextModule ? (
+              <Link
+                className="pager-card right"
+                href={`/courses/${course.id}/${nextModule.moduleId}`}
+              >
+                <span className="pager-dir">Next</span>
+                <span className="pager-title">{nextModule.title}</span>
+              </Link>
+            ) : (
+              <div className="pager-card right disabled">
+                <span className="pager-dir">Next</span>
+                <span className="pager-title">End of built modules</span>
+              </div>
+            )}
+          </nav>
+
+          <footer className="footer">
+            <span>
+              <Link href="/">&lt;- Study Hub</Link> · {course.title}
+            </span>
+            <span className="footer-status">
+              <Award className="h-3.5 w-3.5 text-[var(--green)]" />
+              {totalSolved}/{exerciseGames.length} solved
+            </span>
+          </footer>
+        </main>
       </div>
-    </div>
+    </>
   );
 }
