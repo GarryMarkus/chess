@@ -2,166 +2,105 @@
 
 import React, { useEffect, useRef } from "react";
 
-interface SamplePoint {
+interface GalaxyPixel {
+  r: number;
+  baseAngle: number;
+  zOffset: number;
+  shade: string;
+  size: number;
+  phase: number;
+}
+
+interface PixelStar {
+  xFrac: number;
+  yFrac: number;
+  layer: number; // 0 = far, 1 = mid, 2 = near
+  isCross: boolean;
+  shade: string;
+  phase: number;
+}
+
+interface ShootingStar {
   x: number;
   y: number;
-  z: number;
-  kind: "stem" | "leaf" | "core" | "petal";
-  edgeFactor: number; // 0 = dense interior, 1 = outer tip / edge
-  id: number;
+  vx: number;
+  vy: number;
+  life: number;
+  maxLife: number;
 }
 
-interface GridCell {
-  gx: number;
-  gy: number;
-  z: number;
-  kind: SamplePoint["kind"];
-  edgeFactor: number;
-  id: number;
+function hash01(n: number): number {
+  let x = (n * 1664525 + 1013904223) | 0;
+  x = ((x ^ (x >> 13)) * 1274126177) | 0;
+  return ((x ^ (x >> 16)) >>> 0) / 4294967295;
 }
 
-const ACCENT_PALETTE = [
-  "#e11d48", // crimson
-  "#f59e0b", // amber gold
-  "#ba6333", // terracotta wood
-  "#2563eb", // sapphire blue
-  "#fb7185", // coral rose
-];
+const GALAXY_SHADES = ["#ffffff", "#e5e5e5", "#bdbdbd", "#8a8a8a", "#525252"];
 
-function deterministicHash(a: number, b: number, c: number): number {
-  let h = (a * 374761393 + b * 668265263 + c * 1442695041) | 0;
-  h = ((h ^ (h >> 13)) * 1274126177) | 0;
-  return ((h ^ (h >> 16)) >>> 0) / 4294967295;
+function buildSpiralGalaxyPixels(): GalaxyPixel[] {
+  const list: GalaxyPixel[] = [];
+  const arms = 2;
+  const totalParticles = 540;
+
+  for (let i = 0; i < totalParticles; i++) {
+    const h1 = hash01(i * 7 + 1);
+    const h2 = hash01(i * 13 + 3);
+    const h3 = hash01(i * 19 + 5);
+
+    const arm = i % arms;
+    const t = Math.pow(h1, 0.85); // bias slightly denser toward bright galactic core
+    const radius = 0.04 + t * 0.96;
+
+    // Logarithmic spiral twist + scatter widest toward outer rims
+    const scatter = (h2 - 0.5) * (0.28 + t * 0.72);
+    const baseAngle =
+      (arm / arms) * Math.PI * 2 + radius * 4.4 + scatter;
+    const zOffset = (h3 - 0.5) * (0.14 * (1 - t * 0.6));
+
+    // Brightest core pixels near center, silver/ash dust at arms
+    let shadeIdx = Math.min(4, Math.floor(t * 3.8 + h3 * 1.4));
+    if (radius < 0.16) shadeIdx = 0;
+
+    list.push({
+      r: radius,
+      baseAngle,
+      zOffset,
+      shade: GALAXY_SHADES[shadeIdx],
+      size: radius < 0.25 ? 2 : h3 > 0.6 ? 2 : 1,
+      phase: Math.floor(h2 * 16),
+    });
+  }
+  return list;
 }
+
+function buildStarfield(): PixelStar[] {
+  const stars: PixelStar[] = [];
+  for (let i = 0; i < 165; i++) {
+    const h1 = hash01(i * 23 + 11);
+    const h2 = hash01(i * 31 + 17);
+    const h3 = hash01(i * 41 + 29);
+    const layer = i < 95 ? 0 : i < 142 ? 1 : 2;
+    const isCross = layer === 2 && h3 > 0.58;
+    const shades = ["#525252", "#8c8c8c", "#d4d4d4", "#ffffff"];
+    stars.push({
+      xFrac: h1,
+      yFrac: h2,
+      layer,
+      isCross,
+      shade: shades[Math.min(3, layer + (h3 > 0.65 ? 1 : 0))],
+      phase: Math.floor(h3 * 24),
+    });
+  }
+  return stars;
+}
+
+const GALAXY_PIXELS = buildSpiralGalaxyPixels();
+const STARFIELD = buildStarfield();
 
 /**
- * Generate 3D surface sample points for a blooming flower whose curvature,
- * petal tilt angle, and spread respond smoothly to `bloom` (0.15 .. 1.0).
- */
-function buildFlowerPoints(bloom: number, timeSec: number): SamplePoint[] {
-  const pts: SamplePoint[] = [];
-  const eased = Math.max(0.08, Math.min(1, bloom));
-
-  // 1. Gently swaying 3D stem (vertical y down from receptacle y=0.25 to bottom y=-3.2)
-  const stemSteps = 38;
-  for (let i = 0; i <= stemSteps; i++) {
-    const t = i / stemSteps; // 0 = top receptacle, 1 = bottom base
-    const y = 0.25 - t * 3.45;
-    const swayX = Math.sin(t * 2.1 + timeSec * 0.65) * 0.09 * t;
-    const swayZ = Math.cos(t * 1.7 + timeSec * 0.5) * 0.06 * t;
-    const radius = 0.075 + (1 - t) * 0.035;
-    for (let a = 0; a < 6; a++) {
-      const ang = (a / 6) * Math.PI * 2;
-      pts.push({
-        x: swayX + Math.cos(ang) * radius,
-        y,
-        z: swayZ + Math.sin(ang) * radius,
-        kind: "stem",
-        edgeFactor: a % 2 === 0 ? 0.25 : 0.6,
-        id: i * 10 + a,
-      });
-    }
-  }
-
-  // 2. Two sculpted leaves along mid-stem
-  for (let side = 0; side < 2; side++) {
-    const baseAngle = side * Math.PI + 0.6;
-    const baseY = side === 0 ? -1.45 : -2.05;
-    for (let u = 0; u <= 8; u++) {
-      const fu = u / 8;
-      const dist = fu * (0.55 + 0.45 * eased);
-      const lift = Math.sin(fu * Math.PI) * 0.22 - fu * 0.12;
-      const halfW = Math.sin(fu * Math.PI) * 0.22;
-      for (let v = -2; v <= 2; v++) {
-        const fv = (v / 2) * halfW;
-        const cosA = Math.cos(baseAngle);
-        const sinA = Math.sin(baseAngle);
-        pts.push({
-          x: cosA * dist - sinA * fv,
-          y: baseY + lift,
-          z: sinA * dist + cosA * fv,
-          kind: "leaf",
-          edgeFactor: Math.abs(v) === 2 || u >= 7 ? 0.85 : 0.2,
-          id: 900 + side * 100 + u * 10 + (v + 3),
-        });
-      }
-    }
-  }
-
-  // 3. Golden/Warm Receptacle Stamen Crown at top of stem
-  for (let r = 0; r <= 4; r++) {
-    const fr = r / 4;
-    const rad = fr * (0.34 + 0.14 * eased);
-    const count = Math.max(1, r * 6);
-    for (let k = 0; k < count; k++) {
-      const ang = (k / count) * Math.PI * 2 + r * 0.4;
-      pts.push({
-        x: Math.cos(ang) * rad,
-        y: 0.34 + Math.cos(fr * Math.PI * 0.5) * 0.18,
-        z: Math.sin(ang) * rad,
-        kind: "core",
-        edgeFactor: fr,
-        id: 1400 + r * 30 + k,
-      });
-    }
-  }
-
-  // 4. Dual Petal Rings (Outer 8 broad petals + Inner 6 upright-curling petals)
-  const petalTiers = [
-    { count: 8, lenBase: 2.35, widthBase: 0.58, openTilt: 0.16 + 0.96 * eased, phase: 0.15, yBase: 0.24 },
-    { count: 6, lenBase: 1.72, widthBase: 0.44, openTilt: 0.1 + 0.64 * eased, phase: 0.52, yBase: 0.34 },
-  ];
-
-  let pid = 2000;
-  for (let tierIdx = 0; tierIdx < petalTiers.length; tierIdx++) {
-    const tier = petalTiers[tierIdx];
-    for (let p = 0; p < tier.count; p++) {
-      const phi = (p / tier.count) * Math.PI * 2 + tier.phase;
-      const cosP = Math.cos(phi);
-      const sinP = Math.sin(phi);
-      const flutter = Math.sin(timeSec * 1.1 + p * 1.4 + tierIdx) * 0.04 * eased;
-      const petalTilt = tier.openTilt + flutter;
-
-      const uSteps = 12;
-      const vSteps = 4;
-      for (let u = 1; u <= uSteps; u++) {
-        const fu = u / uSteps;
-        const len = fu * tier.lenBase * (0.48 + 0.52 * eased);
-        // Sculpted petal outline: narrow base -> wide belly -> rounded tip
-        const halfW = Math.sin(Math.pow(fu, 0.78) * Math.PI) * tier.widthBase * (0.55 + 0.45 * eased);
-        // Arch outward as bloom opens
-        const theta = petalTilt + fu * (0.28 + 0.38 * eased);
-        const rDist = Math.sin(theta) * len + 0.18;
-        const yPos = tier.yBase + Math.cos(theta) * len + Math.sin(fu * Math.PI) * 0.14;
-
-        for (let v = -vSteps; v <= vSteps; v++) {
-          const fv = (v / vSteps) * halfW;
-          // Cup the petal slightly inward
-          const cupLift = (fv * fv) * 0.35;
-          const x = cosP * rDist - sinP * fv;
-          const z = sinP * rDist + cosP * fv;
-          const edgeFactor = Math.max(fu > 0.72 ? (fu - 0.72) / 0.28 : 0, Math.abs(v) / vSteps);
-
-          pts.push({
-            x,
-            y: yPos + cupLift,
-            z,
-            kind: "petal",
-            edgeFactor,
-            id: pid++,
-          });
-        }
-      }
-    }
-  }
-
-  return pts;
-}
-
-/**
- * Fullscreen animated 3D pixel-mosaic blooming flower with a continuously
- * rotating orbit camera, crisp cream/walnut/terracotta/azure pixel tiles,
- * and dispersing pixel-pollen sparks matching the user's reference style.
+ * Fullscreen pure monochrome Black & White 8-bit Galaxy background.
+ * Renders a quantized spiral galaxy vortex, twinkling 8-bit cross stars,
+ * dithered crescent moon, and occasional stepped pixel shooting stars.
  */
 export function LandscapeBackground() {
   const canvasRef = useRef<HTMLCanvasElement>(null);
@@ -180,8 +119,10 @@ export function LandscapeBackground() {
     let width = 0;
     let height = 0;
     let dpr = 1;
-    let mouseOffsetX = 0;
-    let mouseOffsetY = 0;
+    let mouseTiltX = 0;
+    let mouseTiltY = 0;
+    let nextMeteorSec = 2.5;
+    const meteors: ShootingStar[] = [];
 
     const handleResize = () => {
       dpr = Math.min(window.devicePixelRatio || 1, 2);
@@ -196,8 +137,8 @@ export function LandscapeBackground() {
 
     const handleMouseMove = (e: MouseEvent) => {
       if (!width || !height) return;
-      mouseOffsetX = (e.clientX / width - 0.5) * 0.32;
-      mouseOffsetY = (e.clientY / height - 0.5) * 0.16;
+      mouseTiltX = (e.clientX / width - 0.5) * 0.14;
+      mouseTiltY = (e.clientY / height - 0.5) * 0.1;
     };
 
     handleResize();
@@ -207,194 +148,153 @@ export function LandscapeBackground() {
     const startMs = performance.now();
 
     const drawFrame = (nowMs: number) => {
-      const timeSec = prefersReduced ? 4.2 : (nowMs - startMs) / 1000;
+      const timeSec = prefersReduced ? 6.0 : (nowMs - startMs) / 1000;
+      const cell = Math.max(3, Math.min(5, Math.round(Math.min(width, height) / 210)));
 
-      // 1. Bright vibrant ivory-sky daylight gradient wash
-      const bgGrad = ctx.createLinearGradient(0, 0, 0, height);
-      bgGrad.addColorStop(0, "#eef7fd");
-      bgGrad.addColorStop(0.42, "#fdfaf3");
-      bgGrad.addColorStop(1, "#faebd6");
-      ctx.fillStyle = bgGrad;
+      // 1. Deep Pitch-Black Space Void (#050505 -> #0f0f0f subtle cosmic center)
+      ctx.fillStyle = "#050505";
       ctx.fillRect(0, 0, width, height);
 
-      // Soft sunlit center glow behind the blossom
-      const cx = width * 0.5;
-      const cy = height * 0.54;
-      const haloGrad = ctx.createRadialGradient(
-        cx,
-        cy - height * 0.08,
-        12,
-        cx,
-        cy,
-        Math.max(width, height) * 0.56
+      const gxCenter = width * 0.52;
+      const gyCenter = height * 0.48;
+      const nebulaRadius = Math.max(width, height) * 0.58;
+      const glow = ctx.createRadialGradient(
+        gxCenter,
+        gyCenter,
+        10,
+        gxCenter,
+        gyCenter,
+        nebulaRadius
       );
-      haloGrad.addColorStop(0, "rgba(255, 250, 235, 0.95)");
-      haloGrad.addColorStop(0.45, "rgba(254, 235, 200, 0.42)");
-      haloGrad.addColorStop(1, "rgba(253, 250, 243, 0)");
-      ctx.fillStyle = haloGrad;
+      glow.addColorStop(0, "rgba(255, 255, 255, 0.08)");
+      glow.addColorStop(0.35, "rgba(180, 180, 180, 0.035)");
+      glow.addColorStop(1, "rgba(5, 5, 5, 0)");
+      ctx.fillStyle = glow;
       ctx.fillRect(0, 0, width, height);
 
-      // 2. Smooth Bloom Envelope: unfurls 0.15 -> 1.0 over first 3.6s, then breathes 0.62 <-> 1.0
-      let bloom = 1.0;
+      // 2. Parallax Twinkling 8-Bit Starfield
+      const twinkleStep = Math.floor(timeSec * 3.2);
+      for (let i = 0; i < STARFIELD.length; i++) {
+        const s = STARFIELD[i];
+        const drift = timeSec * (2.5 + s.layer * 3.8);
+        const rawX = ((s.xFrac * width - drift) % width + width) % width;
+        const rawY = s.yFrac * height;
+        const px = Math.floor(rawX / cell) * cell;
+        const py = Math.floor(rawY / cell) * cell;
+
+        const blink = (twinkleStep + s.phase) % 9;
+        ctx.globalAlpha = blink === 0 ? 0.28 : blink === 1 ? 0.98 : 0.72;
+        ctx.fillStyle = s.shade;
+
+        if (s.isCross) {
+          // 8-bit '+' star sparkle glint
+          const armLen = blink % 4 === 0 ? cell * 2 : cell;
+          ctx.fillRect(px, py, cell, cell);
+          ctx.fillRect(px - armLen, py, armLen, cell);
+          ctx.fillRect(px + cell, py, armLen, cell);
+          ctx.fillRect(px, py - armLen, cell, armLen);
+          ctx.fillRect(px, py + cell, cell, armLen);
+        } else {
+          ctx.fillRect(px, py, cell, cell);
+        }
+      }
+
+      // 3. Dithered 8-Bit Monochrome Crescent Moon in upper right sky
+      const moonPx = Math.floor((width * 0.86) / cell) * cell;
+      const moonPy = Math.floor((height * 0.16) / cell) * cell;
+      const moonR = 7;
+      for (let dy = -moonR; dy <= moonR; dy++) {
+        for (let dx = -moonR; dx <= moonR; dx++) {
+          const d2 = dx * dx + dy * dy;
+          if (d2 > moonR * moonR) continue;
+          const shadowDist = (dx + 3) * (dx + 3) + (dy + 1) * (dy + 1);
+          const inShadow = shadowDist < (moonR - 0.8) * (moonR - 0.8);
+          if (inShadow && (dx + dy) % 2 === 0) continue; // crisp 8-bit checkerboard shade
+          ctx.globalAlpha = inShadow ? 0.24 : 0.85;
+          ctx.fillStyle = inShadow ? "#525252" : dx - dy > 2 ? "#ffffff" : "#d4d4d4";
+          ctx.fillRect(moonPx + dx * cell, moonPy + dy * cell, cell, cell);
+        }
+      }
+
+      // 4. Swirling Tilted 8-Bit Spiral Galaxy Vortex
+      const galaxyScale = Math.min(width, height) * 0.44;
+      const spin = timeSec * 0.085;
+      const tilt = 0.62 + Math.sin(timeSec * 0.18) * 0.08 + mouseTiltY;
+      const cosT = Math.cos(tilt);
+      const sinT = Math.sin(tilt);
+      const roll = -0.34 + mouseTiltX;
+      const cosR = Math.cos(roll);
+      const sinR = Math.sin(roll);
+
+      const seenGalaxyCells = new Set<string>();
+      for (let i = 0; i < GALAXY_PIXELS.length; i++) {
+        const g = GALAXY_PIXELS[i];
+        // Inner arms revolve slightly faster than outer dust
+        const ang = g.baseAngle + spin * (1.28 - g.r * 0.45);
+        const lx = Math.cos(ang) * g.r;
+        const lz = Math.sin(ang) * g.r;
+        const ly = g.zOffset;
+
+        // Tilt plane in 3D + apply subtle roll
+        const ty = ly * cosT - lz * sinT;
+        const tz = ly * sinT + lz * cosT;
+        const sx = lx * cosR - ty * sinR;
+        const sy = lx * sinR + ty * cosR;
+
+        const persp = 3.2 / (3.2 - tz);
+        const screenX = gxCenter + sx * galaxyScale * persp;
+        const screenY = gyCenter + sy * galaxyScale * persp;
+
+        const qx = Math.round(screenX / cell);
+        const qy = Math.round(screenY / cell);
+        const key = `${qx},${qy}`;
+        if (seenGalaxyCells.has(key)) continue;
+        seenGalaxyCells.add(key);
+
+        const shimmer = ((twinkleStep + g.phase) % 12) === 0 ? 0.95 : 0.78;
+        ctx.globalAlpha = shimmer;
+        ctx.fillStyle = g.shade;
+        const block = g.size === 2 ? cell * 2 - 1 : cell;
+        ctx.fillRect(qx * cell, qy * cell, block, block);
+      }
+
+      // 5. Stepped 8-Bit Monochrome Shooting Stars
       if (!prefersReduced) {
-        if (timeSec < 3.6) {
-          const u = timeSec / 3.6;
-          bloom = 0.16 + 0.84 * (1 - Math.pow(1 - u, 3));
-        } else {
-          bloom = 0.81 + 0.19 * Math.sin((timeSec - 3.6) * 0.52 + Math.PI * 0.5);
-        }
-      }
-
-      // 3. Rotating 3D Camera Orbit (360° yaw rotation + gentle pitch elevation wave)
-      const yaw = timeSec * 0.38 + mouseOffsetX;
-      const pitch = 0.42 + 0.22 * Math.sin(timeSec * 0.44) + mouseOffsetY;
-      const cosY = Math.cos(yaw);
-      const sinY = Math.sin(yaw);
-      const cosP = Math.cos(pitch);
-      const sinP = Math.sin(pitch);
-
-      const scale = Math.min(width, height) * 0.17;
-      const cellSize = Math.max(9, Math.min(14, Math.round(Math.min(width, height) / 70)));
-      const camDist = 8.2;
-
-      const points = buildFlowerPoints(bloom, timeSec);
-      const gridMap = new Map<string, GridCell>();
-
-      for (let i = 0; i < points.length; i++) {
-        const pt = points[i];
-        // Rotate around Y (orbit yaw)
-        const rx = pt.x * cosY - pt.z * sinY;
-        const rz1 = pt.x * sinY + pt.z * cosY;
-        // Tilt around X (camera pitch)
-        const ry = pt.y * cosP - rz1 * sinP;
-        const rz = pt.y * sinP + rz1 * cosP;
-
-        const persp = camDist / (camDist - rz);
-        const sx = cx + rx * scale * persp;
-        const sy = cy - ry * scale * persp;
-
-        const gx = Math.round(sx / cellSize);
-        const gy = Math.round(sy / cellSize);
-        const key = `${gx},${gy}`;
-
-        const prev = gridMap.get(key);
-        if (!prev || rz > prev.z) {
-          gridMap.set(key, {
-            gx,
-            gy,
-            z: rz,
-            kind: pt.kind,
-            edgeFactor: pt.edgeFactor,
-            id: pt.id,
+        if (timeSec >= nextMeteorSec) {
+          const seed = Math.floor(timeSec * 10);
+          meteors.push({
+            x: width * (0.15 + hash01(seed) * 0.75),
+            y: height * (0.04 + hash01(seed + 7) * 0.28),
+            vx: (hash01(seed + 13) > 0.5 ? -1 : 1) * (420 + hash01(seed + 19) * 200),
+            vy: 230 + hash01(seed + 23) * 140,
+            life: 0,
+            maxLife: 0.95,
           });
+          nextMeteorSec = timeSec + 3.2 + hash01(seed + 31) * 3.8;
         }
-      }
 
-      // Painter sort back-to-front by quantized z
-      const cells = Array.from(gridMap.values()).sort((a, b) => a.z - b.z);
-      const pulseTick = Math.floor(timeSec * 2.5);
-
-      // 4. Halftone Dispersion Halo Particles (outer scattered tiny squares matching uploaded image)
-      const haloRingDrawn = new Set<string>();
-      for (let i = 0; i < cells.length; i++) {
-        const c = cells[i];
-        if (c.edgeFactor < 0.55) continue;
-
-        const burst = deterministicHash(c.gx, c.gy, 71);
-        if (burst < 0.35) continue;
-
-        const dirs = [
-          [1, 0],
-          [-1, 0],
-          [0, 1],
-          [0, -1],
-          [1, -1],
-          [-1, -1],
-          [2, -1],
-          [-2, 1],
-        ];
-        const dir = dirs[Math.floor(burst * 100) % dirs.length];
-        const nx = c.gx + dir[0];
-        const ny = c.gy + dir[1];
-        const nKey = `${nx},${ny}`;
-        if (gridMap.has(nKey) || haloRingDrawn.has(nKey)) continue;
-        haloRingDrawn.add(nKey);
-
-        const colorPick = deterministicHash(nx, ny, pulseTick >> 1);
-        const px = nx * cellSize;
-        const py = ny * cellSize;
-        const tinySize = Math.max(3, Math.floor(cellSize * (colorPick > 0.5 ? 0.45 : 0.62)));
-        const pad = Math.floor((cellSize - tinySize) / 2);
-
-        ctx.globalAlpha = 0.68;
-        ctx.fillStyle =
-          ACCENT_PALETTE[Math.floor(colorPick * ACCENT_PALETTE.length) % ACCENT_PALETTE.length];
-        ctx.fillRect(px + pad, py + pad, tinySize, tinySize);
-
-        // Second tiny drifting outer spore
-        if (burst > 0.78) {
-          const sx = (nx + dir[0]) * cellSize + Math.floor(cellSize * 0.3);
-          const sy = (ny + dir[1] - (prefersReduced ? 0 : Math.floor((timeSec * 1.4) % 2))) * cellSize;
-          ctx.globalAlpha = 0.42;
-          ctx.fillRect(sx, sy, Math.max(2, tinySize - 2), Math.max(2, tinySize - 2));
-        }
-      }
-
-      // 5. Render Crisp Quantized Mosaic Cells (Ivory/Cream Core + Multi-Color Accent Borders)
-      ctx.globalAlpha = 0.86;
-      const tileW = Math.max(4, cellSize - 1);
-
-      for (let i = 0; i < cells.length; i++) {
-        const c = cells[i];
-        const px = c.gx * cellSize;
-        const py = c.gy * cellSize;
-        const h = deterministicHash(c.gx, c.gy, c.id % 19);
-
-        let fill = "#fffdf6";
-        let stroke = "#422617";
-
-        if (c.kind === "stem") {
-          if (c.edgeFactor > 0.48 && h > 0.55) {
-            fill = h > 0.78 ? "#ba6333" : "#f59e0b";
-          } else {
-            fill = h > 0.4 ? "#fffaf0" : "#eec99d";
+        const dt = 0.016;
+        for (let m = meteors.length - 1; m >= 0; m--) {
+          const met = meteors[m];
+          met.x += met.vx * dt;
+          met.y += met.vy * dt;
+          met.life += dt;
+          if (met.life >= met.maxLife) {
+            meteors.splice(m, 1);
+            continue;
           }
-          stroke = "#422617";
-        } else if (c.kind === "leaf") {
-          fill = c.edgeFactor > 0.6 ? "#22c55e" : "#16a34a";
-          if (h > 0.82) fill = "#f59e0b";
-          stroke = "#14532d";
-        } else if (c.kind === "core") {
-          fill = h > 0.5 ? "#fbbf24" : "#f97316";
-          if (h < 0.2) fill = "#dc2626";
-          stroke = "#422617";
-        } else {
-          // Petal cell: bright creamy interior, terracotta/red/amber/cobalt edge mosaic
-          const isOuterMosaic =
-            c.edgeFactor > 0.68 ||
-            !gridMap.has(`${c.gx + 1},${c.gy}`) ||
-            !gridMap.has(`${c.gx - 1},${c.gy}`) ||
-            !gridMap.has(`${c.gx},${c.gy - 1}`) ||
-            !gridMap.has(`${c.gx},${c.gy + 1}`);
 
-          if (isOuterMosaic && h > 0.34) {
-            const cIdx = Math.floor(h * 20) % ACCENT_PALETTE.length;
-            fill = ACCENT_PALETTE[cIdx];
-          } else if (c.edgeFactor > 0.45 && h > 0.66) {
-            fill = "#fde68a";
-          } else {
-            fill = h > 0.25 ? "#fffef9" : "#fef5e4";
+          const trailSteps = 8;
+          for (let t = 0; t < trailSteps; t++) {
+            const tx = met.x - met.vx * t * 0.014;
+            const ty = met.y - met.vy * t * 0.014;
+            const px = Math.floor(tx / cell) * cell;
+            const py = Math.floor(ty / cell) * cell;
+            ctx.globalAlpha = Math.max(0, (1 - t / trailSteps) * (1 - met.life / met.maxLife));
+            ctx.fillStyle = t === 0 ? "#ffffff" : t < 4 ? "#d4d4d4" : "#737373";
+            ctx.fillRect(px, py, cell, cell);
           }
-          stroke = "#422617";
         }
-
-        ctx.fillStyle = fill;
-        ctx.fillRect(px, py, tileW, tileW);
-
-        // Crisp 1px pixel-tile outline matching the reference mosaic artwork
-        ctx.strokeStyle = stroke;
-        ctx.lineWidth = 1;
-        ctx.strokeRect(px + 0.5, py + 0.5, tileW - 1, tileW - 1);
       }
 
       ctx.globalAlpha = 1;
@@ -416,7 +316,7 @@ export function LandscapeBackground() {
   return (
     <div
       aria-hidden="true"
-      className="pixel-flower-backdrop pointer-events-none fixed inset-0 z-0 overflow-hidden select-none"
+      className="pixel-galaxy-backdrop pointer-events-none fixed inset-0 z-0 overflow-hidden select-none"
     >
       <canvas ref={canvasRef} className="block h-full w-full" />
     </div>
