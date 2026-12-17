@@ -227,9 +227,9 @@ export function ChessBoard({
                       />
                     )}
 
-                    {/* Chess piece PNG sized generously within the square */}
+                    {/* Balanced midpoint piece-to-square coverage (95% container over sprite padding) */}
                     {piece && (
-                      <div className="pointer-events-none relative z-10 h-full w-full scale-[1.09]">
+                      <div className="pointer-events-none relative z-10 h-[95%] w-[95%]">
                         <ChessPiece type={piece.type} color={piece.color} />
                       </div>
                     )}
