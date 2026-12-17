@@ -28,7 +28,7 @@ export function ChessPiece({ type, color, className = "h-full w-full" }: PiecePr
       src={src}
       alt={alt}
       draggable={false}
-      className={`${className} select-none object-contain grayscale contrast-[1.08] drop-shadow-[0_1px_2px_rgba(0,0,0,0.55)]`}
+      className={`${className} select-none object-contain drop-shadow-[0_1px_2px_rgba(0,0,0,0.45)]`}
     />
   );
 }
