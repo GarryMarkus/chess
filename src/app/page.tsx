@@ -53,9 +53,8 @@ export default function HomePage() {
         <section className="mx-auto max-w-[1180px] px-4 pb-8 pt-8 sm:px-6 lg:pb-10 lg:pt-11">
           <div className="grid items-center gap-8 lg:grid-cols-12">
             <div
-              className="flex flex-col justify-between rounded-2xl border p-6 shadow-[var(--shadow-md)] sm:p-9 lg:col-span-7"
+              className="glass-panel flex flex-col justify-between rounded-2xl border p-6 sm:p-9 lg:col-span-7"
               style={{
-                backgroundColor: "var(--surface)",
                 borderColor: "var(--border)",
               }}
             >

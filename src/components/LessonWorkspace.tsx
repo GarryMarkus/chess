@@ -862,10 +862,9 @@ export function LessonWorkspace({
             <div className="cb-board-stage">
               {/* Board Header Bar (Player/Study Header + Side-to-Move Chip) */}
               <div
-                className="flex flex-wrap items-center justify-between gap-2 rounded-lg border px-3 py-2 shadow-[var(--shadow-sm)]"
+                className="glass-panel flex flex-wrap items-center justify-between gap-2 rounded-lg border px-3 py-2"
                 style={{
                   borderColor: "var(--border)",
-                  backgroundColor: "var(--surface)",
                 }}
               >
                 <div className="min-w-0 flex-1">
@@ -936,10 +935,9 @@ export function LessonWorkspace({
 
               {/* ChessBase Transport Controls Bar */}
               <div
-                className="flex flex-wrap items-center justify-between gap-2 rounded-lg border px-3 py-2 shadow-[var(--shadow-sm)]"
+                className="glass-panel flex flex-wrap items-center justify-between gap-2 rounded-lg border px-3 py-2"
                 style={{
                   borderColor: "var(--border)",
-                  backgroundColor: "var(--surface)",
                 }}
               >
                 {tab === "theory" && activeStudyGame && (

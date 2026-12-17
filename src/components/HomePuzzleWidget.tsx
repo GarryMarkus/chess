@@ -107,9 +107,8 @@ export function HomePuzzleWidget() {
 
   return (
     <div
-      className="rounded-2xl border p-3.5 shadow-[var(--shadow-md)] sm:p-4"
+      className="glass-panel rounded-2xl border p-3.5 sm:p-4"
       style={{
-        backgroundColor: "var(--surface)",
         borderColor: "var(--border)",
       }}
     >

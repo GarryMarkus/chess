@@ -235,9 +235,8 @@ export function CourseHubExplorer({
       <section id="curriculum" className="scroll-mt-20 space-y-6">
         <div className="grid items-stretch gap-4 lg:grid-cols-[1.6fr_1fr]">
           <div
-            className="flex flex-col justify-between gap-3.5 rounded-xl border p-4 shadow-[var(--shadow-sm)] sm:p-5"
+            className="glass-panel flex flex-col justify-between gap-3.5 rounded-xl border p-4 sm:p-5"
             style={{
-              backgroundColor: "var(--surface)",
               borderColor: "var(--border)",
             }}
           >
@@ -363,9 +362,8 @@ export function CourseHubExplorer({
                       return (
                         <article
                           key={course.id}
-                          className="grid overflow-hidden rounded-xl border shadow-[var(--shadow-sm)] md:grid-cols-[320px_1fr]"
+                          className="glass-panel grid overflow-hidden rounded-xl border md:grid-cols-[320px_1fr]"
                           style={{
-                            backgroundColor: "var(--surface)",
                             borderColor: "var(--border)",
                           }}
                         >
@@ -522,9 +520,8 @@ export function CourseHubExplorer({
                     return (
                       <article
                         key={course.id}
-                        className="flex h-full flex-col justify-between overflow-hidden rounded-xl border shadow-[var(--shadow-sm)]"
+                        className="glass-panel flex h-full flex-col justify-between overflow-hidden rounded-xl border"
                         style={{
-                          backgroundColor: "var(--surface)",
                           borderColor: "var(--border)",
                         }}
                       >
@@ -697,9 +694,8 @@ export function CourseHubExplorer({
           {REAL_CHESS_MOMENTS.map((card) => (
             <article
               key={card.id}
-              className="flex h-full flex-col justify-between overflow-hidden rounded-xl border shadow-[var(--shadow-sm)]"
+              className="glass-panel flex h-full flex-col justify-between overflow-hidden rounded-xl border"
               style={{
-                backgroundColor: "var(--surface)",
                 borderColor: "var(--border)",
               }}
             >
