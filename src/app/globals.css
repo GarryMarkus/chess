@@ -12,7 +12,7 @@
 
   /* Bright Sunlit Birch, Terracotta & Walnut Board Palette */
   --bg: #fdfaf3;
-  --surface: rgba(255, 255, 255, 0.94);
+  --surface: rgba(255, 255, 255, 0.86);
   --sidebar: #fff8ee;
   --elevated: #fffbf4;
   --hover: #faeedc;
@@ -163,7 +163,8 @@ blockquote {
 }
 
 main,
-.lesson-shell {
+.lesson-shell,
+.cb-workbench {
   position: relative;
   z-index: 1;
 }

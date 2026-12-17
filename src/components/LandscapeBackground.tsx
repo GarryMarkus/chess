@@ -416,7 +416,7 @@ export function LandscapeBackground() {
   return (
     <div
       aria-hidden="true"
-      className="pixel-flower-backdrop pointer-events-none fixed inset-0 -z-10 overflow-hidden select-none"
+      className="pixel-flower-backdrop pointer-events-none fixed inset-0 z-0 overflow-hidden select-none"
     >
       <canvas ref={canvasRef} className="block h-full w-full" />
     </div>
