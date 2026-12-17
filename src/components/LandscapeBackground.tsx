@@ -2,24 +2,30 @@
 
 import React, { useEffect, useRef } from "react";
 
-interface GalaxyPixel {
-  r: number;
-  baseAngle: number;
-  zOffset: number;
-  shade: string;
-  size: number;
-  phase: number;
-  isCluster?: boolean;
-}
-
-interface PixelStar {
+interface StarDot {
   xFrac: number;
   yFrac: number;
-  layer: number; // 0 = far, 1 = mid, 2 = near
+  layer: number;
   isCross: boolean;
-  isDiamond: boolean;
-  shade: string;
+  color: string;
   phase: number;
+}
+
+interface Asteroid {
+  rFrac: number;
+  angle: number;
+  speed: number;
+  color: string;
+  zOff: number;
+}
+
+interface PlanetDef {
+  name: string;
+  orbitFrac: number; // fraction of min(w,h)
+  radiusPxCells: number;
+  speed: number;
+  startAngle: number;
+  drawType: "rock" | "venus" | "earth" | "mars" | "jupiter" | "saturn" | "uranus" | "neptune";
 }
 
 interface ShootingStar {
@@ -30,6 +36,7 @@ interface ShootingStar {
   life: number;
   maxLife: number;
   length: number;
+  color: string;
 }
 
 function hash01(n: number): number {
@@ -38,124 +45,65 @@ function hash01(n: number): number {
   return ((x ^ (x >> 16)) >>> 0) / 4294967295;
 }
 
-const GALAXY_SHADES = [
-  "#ffffff",
-  "#ededed",
-  "#cfcfcf",
-  "#9e9e9e",
-  "#6e6e6e",
-  "#424242",
-];
+const STAR_COLORS = ["#e0f2fe", "#fef3c7", "#ffffff", "#bfdbfe", "#fde68a", "#94a3b8"];
 
-function buildSpiralGalaxyPixels(): GalaxyPixel[] {
-  const list: GalaxyPixel[] = [];
-
-  // 1. Central barred stellar bulge (dense glowing monochrome core)
-  for (let i = 0; i < 160; i++) {
-    const h1 = hash01(i * 11 + 2);
-    const h2 = hash01(i * 17 + 5);
-    const h3 = hash01(i * 29 + 7);
-    const barAngle = (h1 > 0.5 ? 0 : Math.PI) + (h2 - 0.5) * 0.65;
-    const rad = Math.pow(h3, 1.35) * 0.24;
+function buildStars(): StarDot[] {
+  const list: StarDot[] = [];
+  for (let i = 0; i < 250; i++) {
+    const h1 = hash01(i * 19 + 3);
+    const h2 = hash01(i * 29 + 7);
+    const h3 = hash01(i * 41 + 11);
+    const layer = i < 140 ? 0 : i < 210 ? 1 : 2;
     list.push({
-      r: rad,
-      baseAngle: barAngle,
-      zOffset: (h2 - 0.5) * 0.08,
-      shade: rad < 0.1 ? GALAXY_SHADES[0] : GALAXY_SHADES[1],
-      size: rad < 0.12 ? 2 : 1,
-      phase: Math.floor(h1 * 20),
-    });
-  }
-
-  // 2. Two primary dense spiral arms + two wispy outer spur arms
-  const totalArmPixels = 980;
-  for (let i = 0; i < totalArmPixels; i++) {
-    const h1 = hash01(i * 7 + 1);
-    const h2 = hash01(i * 13 + 3);
-    const h3 = hash01(i * 19 + 9);
-    const h4 = hash01(i * 37 + 13);
-
-    const isSpur = i >= 680;
-    const arm = isSpur ? (i % 2) + 0.5 : i % 2;
-    const t = Math.pow(h1, isSpur ? 0.72 : 0.88);
-    const radius = (isSpur ? 0.22 : 0.08) + t * 0.98;
-
-    const scatterScale = isSpur ? 0.36 + t * 0.68 : 0.2 + t * 0.58;
-    const scatter = (h2 - 0.5) * scatterScale;
-    const baseAngle =
-      (arm / 2) * Math.PI * 2 + radius * 4.8 + scatter;
-    const zOffset = (h3 - 0.5) * (0.14 * (1 - t * 0.55));
-
-    const shadeIdx = Math.min(
-      5,
-      Math.floor(t * 4.3 + h3 * 1.4 + (isSpur ? 0.8 : 0))
-    );
-
-    list.push({
-      r: radius,
-      baseAngle,
-      zOffset,
-      shade: radius < 0.14 ? "#ffffff" : GALAXY_SHADES[shadeIdx],
-      size: !isSpur && radius < 0.32 && h4 > 0.45 ? 2 : 1,
-      phase: Math.floor(h2 * 24),
-      isCluster: h4 > 0.94 && radius > 0.25 && radius < 0.85,
-    });
-  }
-
-  return list;
-}
-
-function buildStarfield(): PixelStar[] {
-  const stars: PixelStar[] = [];
-  const shades = ["#3f3f46", "#6b6b6b", "#a3a3a3", "#e5e5e5", "#ffffff"];
-  for (let i = 0; i < 270; i++) {
-    const h1 = hash01(i * 23 + 11);
-    const h2 = hash01(i * 31 + 17);
-    const h3 = hash01(i * 41 + 29);
-    const h4 = hash01(i * 53 + 37);
-    const layer = i < 150 ? 0 : i < 225 ? 1 : 2;
-    const isCross = layer === 2 && h3 > 0.52;
-    const isDiamond = layer === 1 && h4 > 0.82;
-    stars.push({
       xFrac: h1,
       yFrac: h2,
       layer,
-      isCross,
-      isDiamond,
-      shade: shades[Math.min(4, layer + (h3 > 0.55 ? 2 : 1))],
-      phase: Math.floor(h3 * 28),
+      isCross: layer === 2 && h3 > 0.45,
+      color: STAR_COLORS[Math.floor(h3 * STAR_COLORS.length) % STAR_COLORS.length],
+      phase: Math.floor(h2 * 24),
     });
   }
-  return stars;
+  return list;
 }
 
-// Fixed constellation anchor fractions (subtle crisp monochrome star bridges)
-const CONSTELLATIONS: Array<[number, number][]> = [
-  [
-    [0.09, 0.17],
-    [0.14, 0.22],
-    [0.19, 0.18],
-    [0.24, 0.25],
-    [0.18, 0.3],
-  ],
-  [
-    [0.72, 0.72],
-    [0.78, 0.68],
-    [0.84, 0.74],
-    [0.89, 0.67],
-  ],
+function buildAsteroidBelt(): Asteroid[] {
+  const list: Asteroid[] = [];
+  const shades = ["#a8a29e", "#78716c", "#d6d3d1", "#b45309", "#57534e"];
+  for (let i = 0; i < 115; i++) {
+    const h1 = hash01(i * 17 + 5);
+    const h2 = hash01(i * 31 + 13);
+    const h3 = hash01(i * 47 + 19);
+    list.push({
+      rFrac: 0.255 + (h1 - 0.5) * 0.042,
+      angle: h2 * Math.PI * 2,
+      speed: 0.17 + (h3 - 0.5) * 0.03,
+      color: shades[Math.floor(h3 * shades.length) % shades.length],
+      zOff: (h3 - 0.5) * 0.015,
+    });
+  }
+  return list;
+}
+
+const PLANETS: PlanetDef[] = [
+  { name: "Mercury", orbitFrac: 0.105, radiusPxCells: 2, speed: 0.62, startAngle: 0.7, drawType: "rock" },
+  { name: "Venus", orbitFrac: 0.145, radiusPxCells: 3, speed: 0.44, startAngle: 2.3, drawType: "venus" },
+  { name: "Earth", orbitFrac: 0.19, radiusPxCells: 4, speed: 0.31, startAngle: 4.1, drawType: "earth" },
+  { name: "Mars", orbitFrac: 0.23, radiusPxCells: 3, speed: 0.23, startAngle: 5.5, drawType: "mars" },
+  // Asteroid belt sits cleanly at orbitFrac ~0.255
+  { name: "Jupiter", orbitFrac: 0.31, radiusPxCells: 7, speed: 0.13, startAngle: 1.2, drawType: "jupiter" },
+  { name: "Saturn", orbitFrac: 0.38, radiusPxCells: 6, speed: 0.092, startAngle: 3.6, drawType: "saturn" },
+  { name: "Uranus", orbitFrac: 0.435, radiusPxCells: 4, speed: 0.062, startAngle: 5.1, drawType: "uranus" },
+  { name: "Neptune", orbitFrac: 0.485, radiusPxCells: 4, speed: 0.045, startAngle: 2.8, drawType: "neptune" },
 ];
 
-const GALAXY_PIXELS = buildSpiralGalaxyPixels();
-const STARFIELD = buildStarfield();
+const STARS = buildStars();
+const ASTEROIDS = buildAsteroidBelt();
 
 /**
- * Fullscreen detailed 8-bit monochrome Black & White Galaxy backdrop:
- * - Central barred 4-arm logarithmic spiral galaxy with dithered dust clusters
- * - Companion distant micro-spiral & drifting constellation anchors
- * - Multi-depth parallax starfield with stepped cross & diamond glints
- * - Dithered ringed gas giant planet + orbiting pixel satellite
- * - Stepped monochrome shooting stars
+ * Fullscreen animated 8-bit Solar System backdrop in vivid cosmic colors:
+ * Glowing pixel Sun with flares, all 8 orbiting planets (including Earth + Moon,
+ * banded Jupiter with Great Red Spot, Saturn with tilted rings, Asteroid Belt,
+ * Uranus & Neptune), multi-color nebula wisps, and icy shooting comet.
  */
 export function LandscapeBackground() {
   const canvasRef = useRef<HTMLCanvasElement>(null);
@@ -176,7 +124,7 @@ export function LandscapeBackground() {
     let dpr = 1;
     let mouseTiltX = 0;
     let mouseTiltY = 0;
-    let nextMeteorSec = 1.6;
+    let nextMeteorSec = 2.0;
     const meteors: ShootingStar[] = [];
 
     const handleResize = () => {
@@ -192,8 +140,8 @@ export function LandscapeBackground() {
 
     const handleMouseMove = (e: MouseEvent) => {
       if (!width || !height) return;
-      mouseTiltX = (e.clientX / width - 0.5) * 0.16;
-      mouseTiltY = (e.clientY / height - 0.5) * 0.12;
+      mouseTiltX = (e.clientX / width - 0.5) * 0.14;
+      mouseTiltY = (e.clientY / height - 0.5) * 0.1;
     };
 
     handleResize();
@@ -202,88 +150,205 @@ export function LandscapeBackground() {
 
     const startMs = performance.now();
 
-    const drawPixelLine = (
-      x0: number,
-      y0: number,
-      x1: number,
-      y1: number,
+    const drawPixelPlanet = (
+      cx: number,
+      cy: number,
+      rCells: number,
       cell: number,
-      color: string,
-      alpha: number
+      kind: PlanetDef["drawType"],
+      perspScale: number,
+      timeSec: number
     ) => {
-      const steps = Math.max(4, Math.floor(Math.hypot(x1 - x0, y1 - y0) / (cell * 3)));
-      ctx.fillStyle = color;
-      ctx.globalAlpha = alpha;
-      for (let s = 1; s < steps; s += 2) {
-        const u = s / steps;
-        const px = Math.floor((x0 + (x1 - x0) * u) / cell) * cell;
-        const py = Math.floor((y0 + (y1 - y0) * u) / cell) * cell;
-        ctx.fillRect(px, py, cell, cell);
+      const r = Math.max(2, Math.round(rCells * perspScale));
+      const baseX = Math.round(cx / cell) * cell;
+      const baseY = Math.round(cy / cell) * cell;
+
+      // Back half of planetary rings (Saturn & Uranus)
+      if (kind === "saturn" || kind === "uranus") {
+        const ringOuter = r + (kind === "saturn" ? 5 : 3);
+        const ringInner = r + 2;
+        for (let a = 180; a < 360; a += 6) {
+          const rad = (a * Math.PI) / 180;
+          for (let rr = ringInner; rr <= ringOuter; rr++) {
+            const rx = Math.cos(rad) * rr;
+            const ry = Math.sin(rad) * rr * 0.34;
+            const tx = kind === "uranus" ? ry : rx * 0.94 - ry * 0.34;
+            const ty = kind === "uranus" ? rx : rx * 0.34 + ry * 0.94;
+            ctx.globalAlpha = 0.72;
+            ctx.fillStyle =
+              kind === "saturn"
+                ? rr % 2 === 0
+                  ? "#fde68a"
+                  : "#d97706"
+                : "#a5f3fc";
+            ctx.fillRect(
+              baseX + Math.round(tx) * cell,
+              baseY + Math.round(ty) * cell,
+              cell,
+              cell
+            );
+          }
+        }
+      }
+
+      // Sphere pixel shading per planet
+      for (let dy = -r; dy <= r; dy++) {
+        for (let dx = -r; dx <= r; dx++) {
+          if (dx * dx + dy * dy > r * r) continue;
+          const lit = dx * 0.4 + dy * 0.5 < 1.5;
+          let color = "#9ca3af";
+
+          if (kind === "rock") {
+            color = lit ? ((dx + dy) % 3 === 0 ? "#d6d3d1" : "#a8a29e") : "#57534e";
+          } else if (kind === "venus") {
+            color = lit ? (Math.abs(dy) % 2 === 0 ? "#fef08a" : "#f59e0b") : "#b45309";
+          } else if (kind === "earth") {
+            if (Math.abs(dy) >= r - 1) {
+              color = "#f8fafc"; // ice caps
+            } else {
+              const land = Math.sin(dx * 0.9 + timeSec * 0.4) + Math.cos(dy * 1.1) > 0.45;
+              color = lit ? (land ? "#22c55e" : "#3b82f6") : land ? "#15803d" : "#1d4ed8";
+            }
+          } else if (kind === "mars") {
+            if (dy === -r + 1 && Math.abs(dx) <= 1) color = "#f8fafc";
+            else color = lit ? (dx % 2 === 0 ? "#f97316" : "#ef4444") : "#991b1b";
+          } else if (kind === "jupiter") {
+            const isSpot = dy === 1 && dx >= 0 && dx <= 2;
+            if (isSpot) {
+              color = "#dc2626";
+            } else {
+              const band = Math.abs(dy) % 4;
+              color = lit
+                ? band === 0
+                  ? "#fef3c7"
+                  : band === 1
+                    ? "#f59e0b"
+                    : band === 2
+                      ? "#fed7aa"
+                      : "#c2410c"
+                : "#7c2d12";
+            }
+          } else if (kind === "saturn") {
+            color = lit
+              ? Math.abs(dy) % 2 === 0
+                ? "#fef08a"
+                : "#eab308"
+              : "#a16207";
+          } else if (kind === "uranus") {
+            color = lit ? "#67e8f9" : "#0e7490";
+          } else if (kind === "neptune") {
+            color = lit ? (dy === 0 ? "#93c5fd" : "#3b82f6") : "#1e3a8a";
+          }
+
+          ctx.globalAlpha = lit ? 0.98 : 0.85;
+          ctx.fillStyle = color;
+          ctx.fillRect(baseX + dx * cell, baseY + dy * cell, cell, cell);
+        }
+      }
+
+      // Front half of planetary rings (Saturn & Uranus)
+      if (kind === "saturn" || kind === "uranus") {
+        const ringOuter = r + (kind === "saturn" ? 5 : 3);
+        const ringInner = r + 2;
+        for (let a = 0; a < 180; a += 5) {
+          const rad = (a * Math.PI) / 180;
+          for (let rr = ringInner; rr <= ringOuter; rr++) {
+            const rx = Math.cos(rad) * rr;
+            const ry = Math.sin(rad) * rr * 0.34;
+            const tx = kind === "uranus" ? ry : rx * 0.94 - ry * 0.34;
+            const ty = kind === "uranus" ? rx : rx * 0.34 + ry * 0.94;
+            ctx.globalAlpha = 0.95;
+            ctx.fillStyle =
+              kind === "saturn"
+                ? rr % 2 === 0
+                  ? "#fef9c3"
+                  : "#f59e0b"
+                : "#cffafe";
+            ctx.fillRect(
+              baseX + Math.round(tx) * cell,
+              baseY + Math.round(ty) * cell,
+              cell,
+              cell
+            );
+          }
+        }
+      }
+
+      // Earth's Moon / Jupiter's Io
+      if (kind === "earth" || kind === "jupiter") {
+        const mAng = timeSec * (kind === "earth" ? 2.1 : 1.5);
+        const mDist = r + 3;
+        const mx = baseX + Math.round(Math.cos(mAng) * mDist) * cell;
+        const my = baseY + Math.round(Math.sin(mAng) * mDist * 0.5) * cell;
+        ctx.globalAlpha = 0.95;
+        ctx.fillStyle = kind === "earth" ? "#e2e8f0" : "#fde047";
+        ctx.fillRect(mx, my, cell, cell);
       }
     };
 
     const drawFrame = (nowMs: number) => {
-      const timeSec = prefersReduced ? 8.0 : (nowMs - startMs) / 1000;
-      const cell = Math.max(3, Math.min(4, Math.round(Math.min(width, height) / 240)));
+      const timeSec = prefersReduced ? 6.4 : (nowMs - startMs) / 1000;
+      const cell = Math.max(3, Math.min(5, Math.round(Math.min(width, height) / 215)));
 
-      // 1. Deep Pitch-Black Space Void + Faint Galactic Core Aura
-      ctx.fillStyle = "#040404";
+      // 1. Deep Cosmic Night Backdrop + Soft Colorful Nebula Glows
+      const bgGrad = ctx.createLinearGradient(0, 0, width, height);
+      bgGrad.addColorStop(0, "#050712");
+      bgGrad.addColorStop(0.5, "#070b1a");
+      bgGrad.addColorStop(1, "#0b0714");
+      ctx.fillStyle = bgGrad;
       ctx.fillRect(0, 0, width, height);
 
-      const gxCenter = width * 0.51;
-      const gyCenter = height * 0.49;
-      const nebulaRadius = Math.max(width, height) * 0.62;
-      const glow = ctx.createRadialGradient(
-        gxCenter,
-        gyCenter,
-        8,
-        gxCenter,
-        gyCenter,
-        nebulaRadius
+      const sunCx = width * 0.52;
+      const sunCy = height * 0.51;
+      const minDim = Math.min(width, height);
+
+      // Subtle indigo/teal/amber galactic nebulae
+      const neb1 = ctx.createRadialGradient(
+        width * 0.18,
+        height * 0.25,
+        10,
+        width * 0.18,
+        height * 0.25,
+        minDim * 0.48
       );
-      glow.addColorStop(0, "rgba(255, 255, 255, 0.11)");
-      glow.addColorStop(0.28, "rgba(210, 210, 210, 0.045)");
-      glow.addColorStop(0.65, "rgba(120, 120, 120, 0.02)");
-      glow.addColorStop(1, "rgba(4, 4, 4, 0)");
-      ctx.fillStyle = glow;
+      neb1.addColorStop(0, "rgba(56, 189, 248, 0.11)");
+      neb1.addColorStop(1, "rgba(5, 7, 18, 0)");
+      ctx.fillStyle = neb1;
       ctx.fillRect(0, 0, width, height);
 
-      // 2. Stepped Constellation Bridges
-      for (let cIdx = 0; cIdx < CONSTELLATIONS.length; cIdx++) {
-        const chain = CONSTELLATIONS[cIdx];
-        for (let k = 0; k < chain.length - 1; k++) {
-          drawPixelLine(
-            chain[k][0] * width,
-            chain[k][1] * height,
-            chain[k + 1][0] * width,
-            chain[k + 1][1] * height,
-            cell,
-            "#525252",
-            0.38
-          );
-        }
-        for (let k = 0; k < chain.length; k++) {
-          const ax = Math.floor((chain[k][0] * width) / cell) * cell;
-          const ay = Math.floor((chain[k][1] * height) / cell) * cell;
-          ctx.globalAlpha = 0.72;
-          ctx.fillStyle = "#e5e5e5";
-          ctx.fillRect(ax, ay, cell, cell);
-        }
-      }
+      const neb2 = ctx.createRadialGradient(
+        width * 0.84,
+        height * 0.78,
+        10,
+        width * 0.84,
+        height * 0.78,
+        minDim * 0.45
+      );
+      neb2.addColorStop(0, "rgba(236, 72, 153, 0.09)");
+      neb2.addColorStop(1, "rgba(5, 7, 18, 0)");
+      ctx.fillStyle = neb2;
+      ctx.fillRect(0, 0, width, height);
 
-      // 3. Multi-Depth Parallax Twinkling 8-Bit Starfield
-      const twinkleStep = Math.floor(timeSec * 3.6);
-      for (let i = 0; i < STARFIELD.length; i++) {
-        const s = STARFIELD[i];
-        const drift = timeSec * (1.8 + s.layer * 3.4);
+      const sunAura = ctx.createRadialGradient(sunCx, sunCy, 8, sunCx, sunCy, minDim * 0.36);
+      sunAura.addColorStop(0, "rgba(253, 224, 71, 0.32)");
+      sunAura.addColorStop(0.4, "rgba(249, 115, 22, 0.12)");
+      sunAura.addColorStop(1, "rgba(5, 7, 18, 0)");
+      ctx.fillStyle = sunAura;
+      ctx.fillRect(0, 0, width, height);
+
+      // 2. Multi-Color Twinkling 8-Bit Starfield
+      const twinkleStep = Math.floor(timeSec * 3.5);
+      for (let i = 0; i < STARS.length; i++) {
+        const s = STARS[i];
+        const drift = timeSec * (1.5 + s.layer * 2.8);
         const rawX = ((s.xFrac * width - drift) % width + width) % width;
-        const rawY = ((s.yFrac * height + drift * 0.14) % height + height) % height;
+        const rawY = s.yFrac * height;
         const px = Math.floor(rawX / cell) * cell;
         const py = Math.floor(rawY / cell) * cell;
 
         const blink = (twinkleStep + s.phase) % 10;
-        ctx.globalAlpha = blink === 0 ? 0.22 : blink <= 2 ? 0.96 : 0.68;
-        ctx.fillStyle = s.shade;
+        ctx.globalAlpha = blink === 0 ? 0.25 : blink <= 2 ? 0.98 : 0.72;
+        ctx.fillStyle = s.color;
 
         if (s.isCross) {
           const arm = blink % 4 === 0 ? cell * 2 : cell;
@@ -292,164 +357,144 @@ export function LandscapeBackground() {
           ctx.fillRect(px + cell, py, arm, cell);
           ctx.fillRect(px, py - arm, cell, arm);
           ctx.fillRect(px, py + cell, cell, arm);
-        } else if (s.isDiamond) {
-          ctx.fillRect(px, py - cell, cell, cell);
-          ctx.fillRect(px - cell, py, cell * 3, cell);
-          ctx.fillRect(px, py + cell, cell, cell);
         } else {
           ctx.fillRect(px, py, cell, cell);
         }
       }
 
-      // 4. Distant Companion Micro-Spiral Galaxy (bottom-left cosmic depth)
-      const compX = width * 0.16;
-      const compY = height * 0.78;
-      const compSpin = -timeSec * 0.14;
-      for (let p = 0; p < 54; p++) {
-        const t = p / 54;
-        const ang = (p % 2) * Math.PI + t * 4.2 + compSpin;
-        const r = (0.08 + t * 0.92) * Math.min(width, height) * 0.075;
-        const px = Math.floor((compX + Math.cos(ang) * r) / cell) * cell;
-        const py = Math.floor((compY + Math.sin(ang) * r * 0.56) / cell) * cell;
-        ctx.globalAlpha = 0.65 - t * 0.35;
-        ctx.fillStyle = t < 0.25 ? "#ffffff" : "#a3a3a3";
-        ctx.fillRect(px, py, cell, cell);
-      }
+      // Camera tilt parameters for tilted 3D ecliptic orbits
+      const eclipticSquash = 0.44 + Math.sin(timeSec * 0.15) * 0.05 + mouseTiltY;
+      const planeRoll = -0.22 + mouseTiltX * 0.45;
+      const cosR = Math.cos(planeRoll);
+      const sinR = Math.sin(planeRoll);
 
-      // 5. Dithered 8-Bit Ringed Planet + Orbiting Pixel Satellite (upper-right sky)
-      const planetCx = Math.floor((width * 0.85) / cell) * cell;
-      const planetCy = Math.floor((height * 0.19) / cell) * cell;
-      const pR = 8;
+      const projectOrbit = (rWorld: number, ang: number) => {
+        const lx = Math.cos(ang) * rWorld;
+        const lz = Math.sin(ang) * rWorld;
+        const ly = lz * eclipticSquash;
+        const rx = lx * cosR - ly * sinR;
+        const ry = lx * sinR + ly * cosR;
+        const depth = lz / (minDim * 0.52); // -1 back .. +1 front
+        return { x: sunCx + rx, y: sunCy + ry, z: depth };
+      };
 
-      // Back half of ring
-      for (let a = 180; a < 360; a += 6) {
-        const rad = (a * Math.PI) / 180;
-        for (let ringBand = 0; ringBand < 2; ringBand++) {
-          const rr = 12 + ringBand * 2;
-          const rx = Math.cos(rad) * rr;
-          const ry = Math.sin(rad) * (rr * 0.34);
-          const tiltRx = rx * 0.92 - ry * 0.38;
-          const tiltRy = rx * 0.38 + ry * 0.92;
-          ctx.globalAlpha = ringBand === 0 ? 0.55 : 0.32;
-          ctx.fillStyle = ringBand === 0 ? "#d4d4d4" : "#737373";
+      // 3. Crisp Dotted Pixel Orbit Paths
+      ctx.fillStyle = "rgba(148, 163, 184, 0.26)";
+      ctx.globalAlpha = 1;
+      for (const p of PLANETS) {
+        const rWorld = p.orbitFrac * minDim * 1.15;
+        const steps = Math.max(44, Math.floor((rWorld * 2 * Math.PI) / (cell * 4.5)));
+        for (let s = 0; s < steps; s++) {
+          const pt = projectOrbit(rWorld, (s / steps) * Math.PI * 2);
           ctx.fillRect(
-            planetCx + Math.round(tiltRx) * cell,
-            planetCy + Math.round(tiltRy) * cell,
-            cell,
-            cell
+            Math.floor(pt.x / cell) * cell,
+            Math.floor(pt.y / cell) * cell,
+            cell - 1,
+            cell - 1
           );
         }
       }
 
-      // Dithered banded sphere body
-      for (let dy = -pR; dy <= pR; dy++) {
-        for (let dx = -pR; dx <= pR; dx++) {
-          if (dx * dx + dy * dy > pR * pR) continue;
-          const shadowSide = dx + dy * 0.5 > 2.2;
-          if (shadowSide && (dx + dy) % 2 === 0) continue;
-          ctx.globalAlpha = shadowSide ? 0.3 : 0.88;
-          const bandShade =
-            shadowSide
-              ? "#404040"
-              : Math.abs(dy) % 3 === 0
-                ? "#e5e5e5"
-                : dx - dy < -2
-                  ? "#ffffff"
-                  : "#a3a3a3";
-          ctx.fillStyle = bandShade;
-          ctx.fillRect(planetCx + dx * cell, planetCy + dy * cell, cell, cell);
-        }
+      // 4. Build Depth-Sorted Render Queue: Sun, All 8 Planets, and Asteroid Belt
+      type RenderNode =
+        | { kind: "sun"; z: number }
+        | { kind: "planet"; p: PlanetDef; x: number; y: number; z: number }
+        | { kind: "asteroid"; x: number; y: number; z: number; color: string };
+
+      const queue: RenderNode[] = [{ kind: "sun", z: 0 }];
+
+      for (const p of PLANETS) {
+        const rWorld = p.orbitFrac * minDim * 1.15;
+        const ang = p.startAngle + timeSec * p.speed;
+        const pos = projectOrbit(rWorld, ang);
+        queue.push({ kind: "planet", p, x: pos.x, y: pos.y, z: pos.z });
       }
 
-      // Front half of ring
-      for (let a = 0; a < 180; a += 5) {
-        const rad = (a * Math.PI) / 180;
-        for (let ringBand = 0; ringBand < 2; ringBand++) {
-          const rr = 12 + ringBand * 2;
-          const rx = Math.cos(rad) * rr;
-          const ry = Math.sin(rad) * (rr * 0.34);
-          const tiltRx = rx * 0.92 - ry * 0.38;
-          const tiltRy = rx * 0.38 + ry * 0.92;
-          ctx.globalAlpha = ringBand === 0 ? 0.86 : 0.5;
-          ctx.fillStyle = ringBand === 0 ? "#ffffff" : "#a3a3a3";
+      for (const a of ASTEROIDS) {
+        const rWorld = a.rFrac * minDim * 1.15;
+        const pos = projectOrbit(rWorld, a.angle + timeSec * a.speed);
+        queue.push({
+          kind: "asteroid",
+          x: pos.x,
+          y: pos.y + a.zOff * minDim,
+          z: pos.z,
+          color: a.color,
+        });
+      }
+
+      queue.sort((a, b) => a.z - b.z);
+
+      // 5. Render Depth-Sorted Solar System
+      for (const node of queue) {
+        if (node.kind === "asteroid") {
+          ctx.globalAlpha = 0.78;
+          ctx.fillStyle = node.color;
           ctx.fillRect(
-            planetCx + Math.round(tiltRx) * cell,
-            planetCy + Math.round(tiltRy) * cell,
+            Math.floor(node.x / cell) * cell,
+            Math.floor(node.y / cell) * cell,
             cell,
             cell
+          );
+        } else if (node.kind === "sun") {
+          const sunR = Math.max(7, Math.round(minDim * 0.012));
+          const sx = Math.round(sunCx / cell) * cell;
+          const sy = Math.round(sunCy / cell) * cell;
+
+          // Pulsing pixel solar flare corona
+          const flareStep = Math.floor(timeSec * 4) % 2;
+          ctx.globalAlpha = 0.88;
+          for (let dy = -sunR - 2; dy <= sunR + 2; dy++) {
+            for (let dx = -sunR - 2; dx <= sunR + 2; dx++) {
+              const d2 = dx * dx + dy * dy;
+              if (d2 <= sunR * sunR) {
+                const distRatio = Math.sqrt(d2) / sunR;
+                ctx.fillStyle =
+                  distRatio < 0.45
+                    ? "#ffffff"
+                    : distRatio < 0.74
+                      ? "#fef08a"
+                      : distRatio < 0.92
+                        ? "#f59e0b"
+                        : "#ea580c";
+                ctx.fillRect(sx + dx * cell, sy + dy * cell, cell, cell);
+              } else if (
+                d2 <= (sunR + 2) * (sunR + 2) &&
+                (dx + dy + flareStep) % 3 === 0
+              ) {
+                ctx.fillStyle = "#dc2626";
+                ctx.fillRect(sx + dx * cell, sy + dy * cell, cell, cell);
+              }
+            }
+          }
+        } else {
+          const perspScale = 0.92 + node.z * 0.14;
+          drawPixelPlanet(
+            node.x,
+            node.y,
+            node.p.radiusPxCells,
+            cell,
+            node.p.drawType,
+            perspScale,
+            timeSec
           );
         }
       }
 
-      // Orbiting pixel satellite moon circling planet
-      const satAng = timeSec * 0.55;
-      const satX = planetCx + Math.round(Math.cos(satAng) * 18) * cell;
-      const satY = planetCy + Math.round(Math.sin(satAng) * 8) * cell;
-      ctx.globalAlpha = 0.9;
-      ctx.fillStyle = "#ffffff";
-      ctx.fillRect(satX, satY, cell * 2, cell * 2);
-
-      // 6. Detailed 3D Barred 4-Arm Logarithmic Spiral Galaxy Vortex
-      const galaxyScale = Math.min(width, height) * 0.47;
-      const spin = timeSec * 0.085;
-      const tilt = 0.64 + Math.sin(timeSec * 0.19) * 0.09 + mouseTiltY;
-      const cosT = Math.cos(tilt);
-      const sinT = Math.sin(tilt);
-      const roll = -0.32 + mouseTiltX;
-      const cosR = Math.cos(roll);
-      const sinR = Math.sin(roll);
-
-      const seenGalaxyCells = new Set<string>();
-      for (let i = 0; i < GALAXY_PIXELS.length; i++) {
-        const g = GALAXY_PIXELS[i];
-        const ang = g.baseAngle + spin * (1.35 - g.r * 0.48);
-        const lx = Math.cos(ang) * g.r;
-        const lz = Math.sin(ang) * g.r;
-        const ly = g.zOffset;
-
-        const ty = ly * cosT - lz * sinT;
-        const tz = ly * sinT + lz * cosT;
-        const sx = lx * cosR - ty * sinR;
-        const sy = lx * sinR + ty * cosR;
-
-        const persp = 3.2 / (3.2 - tz);
-        const screenX = gxCenter + sx * galaxyScale * persp;
-        const screenY = gyCenter + sy * galaxyScale * persp;
-
-        const qx = Math.round(screenX / cell);
-        const qy = Math.round(screenY / cell);
-        const key = `${qx},${qy}`;
-        if (seenGalaxyCells.has(key)) continue;
-        seenGalaxyCells.add(key);
-
-        const shimmer = (twinkleStep + g.phase) % 11 === 0 ? 0.96 : 0.78;
-        ctx.globalAlpha = shimmer;
-        ctx.fillStyle = g.shade;
-        const block = g.size === 2 ? cell * 2 - 1 : cell;
-        ctx.fillRect(qx * cell, qy * cell, block, block);
-
-        if (g.isCluster) {
-          ctx.globalAlpha = 0.55;
-          ctx.fillStyle = "#ffffff";
-          ctx.fillRect((qx + 1) * cell, qy * cell, cell, cell);
-          ctx.fillRect(qx * cell, (qy - 1) * cell, cell, cell);
-        }
-      }
-
-      // 7. Stepped 8-Bit Shooting Stars
+      // 6. Occasional Icy Cyan-Gold Comet / Shooting Stars
       if (!prefersReduced) {
         if (timeSec >= nextMeteorSec) {
           const seed = Math.floor(timeSec * 10);
           meteors.push({
-            x: width * (0.12 + hash01(seed) * 0.78),
-            y: height * (0.04 + hash01(seed + 7) * 0.3),
-            vx: (hash01(seed + 13) > 0.5 ? -1 : 1) * (460 + hash01(seed + 19) * 220),
-            vy: 230 + hash01(seed + 23) * 150,
+            x: width * (0.1 + hash01(seed) * 0.8),
+            y: height * (0.04 + hash01(seed + 7) * 0.28),
+            vx: (hash01(seed + 13) > 0.5 ? -1 : 1) * (430 + hash01(seed + 19) * 200),
+            vy: 210 + hash01(seed + 23) * 140,
             life: 0,
-            maxLife: 1.0,
-            length: 10 + Math.floor(hash01(seed + 29) * 6),
+            maxLife: 1.05,
+            length: 11,
+            color: hash01(seed + 29) > 0.45 ? "#67e8f9" : "#fde68a",
           });
-          nextMeteorSec = timeSec + 2.2 + hash01(seed + 31) * 3.0;
+          nextMeteorSec = timeSec + 2.4 + hash01(seed + 31) * 3.0;
         }
 
         const dt = 0.016;
@@ -468,8 +513,11 @@ export function LandscapeBackground() {
             const ty = met.y - met.vy * t * 0.012;
             const px = Math.floor(tx / cell) * cell;
             const py = Math.floor(ty / cell) * cell;
-            ctx.globalAlpha = Math.max(0, (1 - t / met.length) * (1 - met.life / met.maxLife));
-            ctx.fillStyle = t === 0 ? "#ffffff" : t < 5 ? "#d4d4d4" : "#737373";
+            ctx.globalAlpha = Math.max(
+              0,
+              (1 - t / met.length) * (1 - met.life / met.maxLife)
+            );
+            ctx.fillStyle = t === 0 ? "#ffffff" : met.color;
             ctx.fillRect(px, py, t === 0 ? cell * 2 - 1 : cell, t === 0 ? cell * 2 - 1 : cell);
           }
         }
