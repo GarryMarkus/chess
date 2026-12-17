@@ -190,9 +190,25 @@ const CURRICULUM_BLUEPRINT: CurriculumEntrySpec[] = [
   },
 ];
 
+function toPublicModuleId(rawCatalogId: string, diskModuleId: string): string {
+  if (rawCatalogId === "basic_endings" && diskModuleId === "Basic_Endings_For_Beginners") {
+    return "Essential_Endgame_Positions";
+  }
+  return diskModuleId;
+}
+
+function toDiskModuleId(rawCatalogId: string, publicModuleId: string): string {
+  if (rawCatalogId === "basic_endings" && publicModuleId === "Essential_Endgame_Positions") {
+    return "Basic_Endings_For_Beginners";
+  }
+  return publicModuleId;
+}
+
 function sanitizeReferenceText(text: string): string {
   if (!text) return "";
   return text
+    .replace(/Basic Endings For Beginners/gi, "Essential Endgame Studies")
+    .replace(/Basic_Endings_For_Beginners/gi, "Essential_Endgame_Positions")
     .replace(/Peter Giannatos,?\s*/gi, "")
     .replace(/Artur Yusupov,?\s*/gi, "")
     .replace(/Irving Chernev,?\s*/gi, "")
@@ -466,7 +482,7 @@ function buildModuleSummary(
 
   return {
     courseId: publicCourseId,
-    moduleId,
+    moduleId: toPublicModuleId(cfg.id, moduleId),
     order,
     title: formatModuleTitle(moduleId, cfg, order),
     kind,
@@ -590,16 +606,19 @@ export function getModuleDetail(
   const course = getCourseById(spec.id);
   if (!course) return null;
 
-  const modSummary = course.modules.find((m) => m.moduleId === moduleId);
+  const modSummary = course.modules.find(
+    (m) => m.moduleId === moduleId || m.moduleId === toPublicModuleId(cfg.id, moduleId)
+  );
   if (!modSummary || !modSummary.isReady) return null;
 
+  const diskModuleId = toDiskModuleId(cfg.id, modSummary.moduleId);
   const chaptersBase = resolveChaptersBase(cfg);
   const pgnBase = resolvePgnBase(cfg);
-  const modDir = path.join(chaptersBase, moduleId);
+  const modDir = path.join(/*turbopackIgnore: true*/ chaptersBase, diskModuleId);
 
   const diagrams = loadDiagramsJson(path.join(modDir, "diagrams.json"));
-  const pgnPaths = findModulePgnPath(pgnBase, moduleId);
-  const texPath = path.join(modDir, `${moduleId}.tex`);
+  const pgnPaths = findModulePgnPath(pgnBase, diskModuleId);
+  const texPath = path.join(modDir, `${diskModuleId}.tex`);
 
   const { overview, themes } = parseThemesAndOverviewFromTex(texPath);
   const scoringFromTex = parseScoringFromTex(texPath);
