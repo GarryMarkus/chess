@@ -1,8 +1,8 @@
 @import "tailwindcss";
 
 /* =========================================================
-   chess.courses — Walnut (#422617), Terracotta (#ba6333) & Birch (#eec99d) Study Theme
-   Derived from board_dark_bordered.png & bases chess piece assets · Strictly NO Italics
+   chess.courses — 8-Bit Monochrome Black & White Galaxy Theme
+   Strictly Black, White & Silver-Grayscale · NO Italics
    ========================================================= */
 
 :root {
@@ -10,81 +10,64 @@
   --font-mono: "Consolas", var(--font-jetbrains-mono), "JetBrains Mono", var(--font-courier-prime), "Courier Prime", "Courier New", ui-monospace, SFMono-Regular, Menlo, monospace;
   --font-code: var(--font-jetbrains-mono), "JetBrains Mono", "Consolas", var(--font-courier-prime), "Courier Prime", ui-monospace, SFMono-Regular, Menlo, monospace;
 
-  /* Bright Sunlit Birch, Terracotta & Walnut Board Palette */
-  --bg: #fdfaf3;
-  --surface: rgba(255, 255, 255, 0.86);
-  --sidebar: #fff8ee;
-  --elevated: #fffbf4;
-  --hover: #faeedc;
-  --chip: #fdf0db;
-  --divider: #f0dfc4;
-  --border: #dfc098;
-  --border-strong: #ba6333;
+  /* Monochrome Black, Charcoal & Crisp White Palette */
+  --bg: #050505;
+  --surface: rgba(16, 16, 16, 0.86);
+  --sidebar: #0e0e0e;
+  --elevated: #171717;
+  --hover: #242424;
+  --chip: #1e1e1e;
+  --divider: #272727;
+  --border: #363636;
+  --border-strong: #6b6b6b;
 
-  --fg1: #231309;
-  --fg-body: #371f11;
-  --fg2: #694128;
-  --fg3: #90664a;
-  --ink-900: #422617;
-  --fg-inv: #ffffff;
+  --fg1: #fafafa;
+  --fg-body: #dedede;
+  --fg2: #a8a8a8;
+  --fg3: #767676;
+  --ink-900: #ffffff;
+  --fg-inv: #080808;
 
-  --topbar-glass: rgba(255, 253, 249, 0.88);
-  --modal-scrim: rgba(42, 22, 12, 0.36);
+  --topbar-glass: rgba(10, 10, 10, 0.86);
+  --modal-scrim: rgba(0, 0, 0, 0.72);
 
-  --cp-bg: #fffaf2;
-  --cp-border: #dfc098;
-  --cp-bar-track: #eed9bd;
-  --cp-text: #231309;
-  --cp-muted: #694128;
+  --cp-bg: #141414;
+  --cp-border: #363636;
+  --cp-bar-track: #292929;
+  --cp-text: #fafafa;
+  --cp-muted: #a3a3a3;
 
-  /* Vibrant Terracotta, Emerald & Azure Accents Harmonized with Wood Board */
-  --blue: #c85a20;
-  --blue-soft: rgba(200, 90, 32, 0.13);
-  --math-blue: #c85a20;
-  --math-soft: rgba(200, 90, 32, 0.1);
-  --green: #0f9d58;
-  --green-dot: #10b981;
-  --green-soft: rgba(16, 185, 129, 0.14);
-  --red: #e11d48;
-  --red-soft: rgba(225, 29, 72, 0.12);
-  --orange: #ea8a12;
-  --orange-soft: rgba(234, 138, 18, 0.15);
-  --purple: #2563eb;
-  --purple-soft: rgba(37, 99, 235, 0.12);
+  /* Pure Monochrome Highlights & Semantic Grayscale States */
+  --blue: #ffffff;
+  --blue-soft: rgba(255, 255, 255, 0.12);
+  --math-blue: #ffffff;
+  --math-soft: rgba(255, 255, 255, 0.08);
+  --green: #f5f5f5;
+  --green-dot: #ffffff;
+  --green-soft: rgba(255, 255, 255, 0.16);
+  --red: #d4d4d4;
+  --red-soft: rgba(212, 212, 212, 0.14);
+  --orange: #e5e5e5;
+  --orange-soft: rgba(229, 229, 229, 0.14);
+  --purple: #d4d4d4;
+  --purple-soft: rgba(212, 212, 212, 0.12);
 
-  /* Luminous Tactile Card Pastels */
-  --card-rose: #fff0ec;
-  --card-rose-border: #f7c3b2;
-  --card-sage: #ebfbf3;
-  --card-sage-border: #b6ebd1;
-  --card-kraft: #fff6e3;
-  --card-kraft-border: #f3d299;
+  /* Monochrome Card Surfaces */
+  --card-rose: #191919;
+  --card-rose-border: #383838;
+  --card-sage: #171717;
+  --card-sage-border: #383838;
+  --card-kraft: #1b1b1b;
+  --card-kraft-border: #3d3d3d;
 
-  --shadow-sm: 0 2px 6px rgba(66, 38, 23, 0.06);
-  --shadow-md: 0 8px 24px rgba(66, 38, 23, 0.09);
-  --shadow-lg: 0 18px 46px rgba(66, 38, 23, 0.15);
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.5);
+  --shadow-md: 0 10px 28px rgba(0, 0, 0, 0.65);
+  --shadow-lg: 0 20px 54px rgba(0, 0, 0, 0.8);
 
   --r-sm: 6px;
   --r-md: 10px;
   --r-lg: 14px;
   --r-pill: 8px;
-
-  /* Bright Azure Sky -> Emerald Valley -> Wood Terrace Landscape Tokens */
-  --landscape-sky: linear-gradient(180deg, #bae6fd 0%, #e0f2fe 34%, #fef7e6 68%, #fde3be 100%);
-  --landscape-glow: radial-gradient(ellipse 68% 58% at 74% 38%, rgba(254, 240, 138, 0.78), rgba(253, 186, 116, 0.34) 55%, transparent 82%);
-  --landscape-orb: radial-gradient(circle at 38% 36%, #ffffff 0%, #fef08a 46%, #fbbf24 100%);
-  --landscape-orb-shadow: 0 0 70px rgba(253, 224, 71, 0.9), 0 0 130px rgba(251, 146, 60, 0.42);
-  --landscape-ridge-1: #93c5fd;
-  --landscape-ridge-1-end: #bfdbfe;
-  --landscape-ridge-2: #62b798;
-  --landscape-ridge-2-end: #38886d;
-  --landscape-ridge-3: #e89b5d;
-  --landscape-ridge-3-end: #ba6333;
-  --landscape-ridge-4: #7b3e21;
-  --landscape-ridge-4-end: #422617;
-  --landscape-terrace-a: rgba(255, 247, 232, 0.48);
-  --landscape-mist: rgba(254, 243, 226, 0.75);
-  --landscape-veil: linear-gradient(180deg, rgba(255, 253, 249, 0.62) 0%, rgba(255, 253, 249, 0.28) 54%, rgba(255, 249, 240, 0.08) 100%);
 
   /* Compatibility aliases for interactive chess primitives */
   --ga-bg: var(--bg);
@@ -174,8 +157,8 @@ main,
 }
 
 ::selection {
-  background: #ba6333;
-  color: #fffaf3;
+  background: #ffffff;
+  color: #050505;
 }
 
 /* --- Custom Scrollbars --- */
@@ -341,7 +324,7 @@ main,
   position: absolute;
   inset: 0;
   pointer-events: none;
-  background: radial-gradient(ellipse 68% 82% at 50% 48%, rgba(255, 253, 249, 0.88) 38%, rgba(253, 250, 243, 0) 100%);
+  background: radial-gradient(ellipse 68% 82% at 50% 48%, rgba(12, 12, 12, 0.8) 38%, rgba(5, 5, 5, 0) 100%);
   z-index: 0;
 }
 
@@ -353,6 +336,7 @@ main,
   image-rendering: crisp-edges;
   display: inline-block;
   vertical-align: -3px;
+  filter: grayscale(1) brightness(1.35);
 }
 
 .hub-container {
@@ -756,7 +740,7 @@ main,
   position: relative;
   border-radius: var(--r-md);
   overflow: hidden;
-  background: #422617;
+  background: #111111;
   border: 1px solid var(--border);
   width: 100%;
   aspect-ratio: 16 / 10;
@@ -768,11 +752,13 @@ main,
   object-fit: cover;
   object-position: center 22%;
   display: block;
-  transition: transform 0.28s ease;
+  filter: grayscale(1) contrast(1.08);
+  transition: transform 0.28s ease, filter 0.28s ease;
 }
 
 .roadmap-card:hover .roadmap-cover img {
   transform: scale(1.03);
+  filter: grayscale(1) contrast(1.14) brightness(1.06);
 }
 
 .roadmap-foot {
@@ -811,13 +797,13 @@ main,
 .tag.live {
   background: var(--green-soft);
   color: var(--green);
-  border-color: rgba(5, 150, 105, 0.25);
+  border-color: rgba(255, 255, 255, 0.28);
 }
 
 .tag.blue {
   background: var(--blue-soft);
   color: var(--blue);
-  border-color: rgba(37, 99, 235, 0.25);
+  border-color: rgba(255, 255, 255, 0.28);
 }
 
 /* Filter Tabs & Curriculum Accordions */
@@ -1242,13 +1228,13 @@ details.module-panel {
 .meta-chip.blue {
   background: var(--blue-soft);
   color: var(--blue);
-  border-color: rgba(200, 90, 32, 0.28);
+  border-color: rgba(255, 255, 255, 0.28);
 }
 
 .meta-chip.green {
   background: var(--green-soft);
   color: var(--green);
-  border-color: rgba(5, 150, 105, 0.25);
+  border-color: rgba(255, 255, 255, 0.28);
 }
 
 .lesson-header-card h1 {
@@ -1318,7 +1304,7 @@ details.module-panel {
   border-radius: var(--r-sm);
   background: var(--blue-soft);
   color: var(--blue);
-  border: 1px solid rgba(37, 99, 235, 0.24);
+  border: 1px solid rgba(255, 255, 255, 0.24);
 }
 
 .callout-box {
@@ -1332,12 +1318,12 @@ details.module-panel {
 
 .callout-box.blue {
   background: var(--math-soft);
-  border-color: rgba(37, 99, 235, 0.26);
+  border-color: rgba(255, 255, 255, 0.24);
 }
 
 .callout-box.amber {
   background: var(--orange-soft);
-  border-color: rgba(245, 158, 11, 0.28);
+  border-color: rgba(255, 255, 255, 0.24);
 }
 
 .callout-head {
@@ -1640,7 +1626,7 @@ details.module-panel {
 
 .cb-pane-left {
   order: 3;
-  background: rgba(255, 249, 240, 0.93);
+  background: rgba(13, 13, 13, 0.88);
   border-top: 1px solid var(--border);
   padding: 0.85rem;
 }
@@ -1654,14 +1640,14 @@ details.module-panel {
   padding: 0.9rem 1rem 1.15rem;
   background: radial-gradient(
     ellipse 85% 80% at 50% 48%,
-    rgba(255, 253, 248, 0.78) 0%,
-    rgba(255, 250, 242, 0.45) 100%
+    rgba(22, 22, 22, 0.68) 0%,
+    rgba(8, 8, 8, 0.42) 100%
   );
 }
 
 .cb-pane-right {
   order: 2;
-  background: rgba(255, 252, 247, 0.94);
+  background: rgba(16, 16, 16, 0.9);
   border-top: 1px solid var(--border);
   padding: 0.9rem;
 }
@@ -1754,7 +1740,7 @@ details.module-panel {
 
 .cb-list-item.active {
   background: var(--blue-soft);
-  border-color: rgba(200, 90, 32, 0.34);
+  border-color: rgba(255, 255, 255, 0.34);
   color: var(--ink-900);
 }
 
