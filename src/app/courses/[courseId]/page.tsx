@@ -1,8 +1,10 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowLeft } from "lucide-react";
+import { assetUrl, getCourseCoverUrl } from "@/lib/assets";
 import { getAllCourses, getCourseById } from "@/lib/curriculum";
-import { ModuleRow } from "@/components/CourseProgress";
+import { buildCourseCommandItems } from "@/lib/commands";
+import { Topbar } from "@/components/Topbar";
+import { CourseSidebarProgress, ModuleRow } from "@/components/CourseProgress";
 
 export const dynamic = "force-dynamic";
 
@@ -16,83 +18,204 @@ export default async function CoursePage({
   params: Promise<{ courseId: string }>;
 }) {
   const { courseId } = await params;
+  const allCourses = getAllCourses();
   const course = getCourseById(courseId);
   if (!course) notFound();
 
   const readyModules = course.modules.filter((m) => m.isReady);
   const firstReady = readyModules[0] || null;
+  const cmdItems = buildCourseCommandItems(course);
 
   return (
-    <div className="mx-auto max-w-5xl space-y-6 px-4 py-8 sm:px-6">
-      <div className="fanout-card rounded-xl p-6">
-        <div className="flex flex-wrap items-center justify-between gap-3">
-          <Link
-            href="/"
-            className="font-mono-tech inline-flex items-center gap-1.5 text-xs text-[var(--ga-fg2)] hover:text-[var(--ga-fg1)]"
-          >
-            <ArrowLeft className="h-3.5 w-3.5" />
-            All Courses
-          </Link>
+    <>
+      <Topbar
+        pillText={course.type.replace("_", " ")}
+        brandHref="/"
+        navAriaLabel="Course navigation"
+        navItems={[
+          { label: "All Tracks", href: "/" },
+          { label: "Curriculum", href: "/#curriculum" },
+          { label: "Syllabus", href: "#syllabus" },
+          ...(firstReady
+            ? [
+                {
+                  label: "Start First",
+                  href: `/courses/${course.id}/${firstReady.moduleId}`,
+                },
+              ]
+            : []),
+        ]}
+        searchLabel="Jump"
+        searchAriaLabel="Open course command palette"
+        cmdPlaceholder={`Search inside ${course.title}...`}
+        cmdItems={cmdItems}
+      />
 
-          <span
-            className="font-mono-tech rounded px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wider"
-            style={{
-              backgroundColor: "var(--ga-accent-bg)",
-              color: "var(--ga-accent)",
-            }}
-          >
-            {course.type.replace("_", " ")}
-          </span>
-        </div>
+      <div className="lesson-shell">
+        <aside className="lesson-sidebar" aria-label="Course Outline">
+          <div className="side-group-title">COURSE // OUTLINE</div>
+          <ul className="side-nav">
+            <li>
+              <a href="#overview">01 · Overview</a>
+            </li>
+            <li>
+              <a href="#syllabus">02 · Syllabus ({course.modules.length})</a>
+            </li>
+          </ul>
 
-        <h1 className="mt-3 text-2xl font-semibold tracking-tight text-[var(--ga-fg1)] sm:text-3xl">
-          {course.title}
-        </h1>
-        <p className="font-mono-tech mt-1 text-xs text-[var(--ga-fg2)]">
-          {course.author}
-          {course.series ? ` · ${course.series}` : ""}
-          {course.repertoire ? ` · ${course.repertoire}` : ""}
-        </p>
+          <div className="side-group-title">CHECKPOINT</div>
+          <CourseSidebarProgress
+            courseId={course.id}
+            readyModuleIds={readyModules.map((m) => m.moduleId)}
+            totalChapters={course.totalChapters}
+          />
 
-        <div
-          className="mt-5 flex flex-wrap items-center justify-between gap-3 border-t pt-4"
-          style={{ borderColor: "var(--ga-divider)" }}
-        >
-          <div className="font-mono-tech text-xs text-[var(--ga-fg2)]">
-            <strong className="text-[var(--ga-fg1)]">
-              {readyModules.length}
-            </strong>{" "}
-            of {course.totalChapters} modules built and playable
-          </div>
+          <details className="side-track-details" open>
+            <summary>ALL COURSES ({allCourses.length})</summary>
+            <ul className="side-track-list">
+              {allCourses.map((c) => (
+                <li key={c.id}>
+                  <Link
+                    href={`/courses/${c.id}`}
+                    className={c.id === course.id ? "current" : undefined}
+                  >
+                    {c.title.split(":")[0]}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </details>
+        </aside>
 
-          {firstReady && (
-            <Link
-              href={`/courses/${course.id}/${firstReady.moduleId}`}
-              className="fanout-btn-primary font-mono-tech rounded-md px-3.5 py-2 text-xs font-medium"
-            >
-              Open First Module
+        <main className="lesson-main">
+          <nav className="pill-nav" aria-label="Quick section links">
+            <Link href="/">All Courses</Link>
+            <a href="#overview">01 Overview</a>
+            <a href="#syllabus">02 Syllabus</a>
+            {firstReady && (
+              <Link href={`/courses/${course.id}/${firstReady.moduleId}`}>
+                Open Module 01
+              </Link>
+            )}
+          </nav>
+
+          <section id="overview" className="lesson-header-card">
+            <div className="flex flex-col gap-5 sm:flex-row sm:items-start sm:justify-between">
+              <div className="min-w-0 flex-1">
+                <div className="meta-row">
+                  <span className="meta-chip blue">
+                    {course.type.replace("_", " ")}
+                  </span>
+                  <span className="meta-chip">
+                    {readyModules.length} / {course.totalChapters} READY
+                  </span>
+                  {course.series && (
+                    <span className="meta-chip">{course.series}</span>
+                  )}
+                  {course.color && (
+                    <span className="meta-chip">{course.color} Repertoire</span>
+                  )}
+                </div>
+
+                <h1>{course.title}</h1>
+                <p className="font-mono-tech text-sm text-[var(--fg2)]">
+                  {course.author}
+                  {course.repertoire ? ` · ${course.repertoire}` : ""}
+                </p>
+              </div>
+
+              <div
+                className="w-28 shrink-0 overflow-hidden rounded-lg border bg-[#422617] shadow-[var(--shadow-md)] sm:w-32"
+                style={{ borderColor: "var(--border-strong)" }}
+              >
+                <img
+                  src={getCourseCoverUrl(course.id)}
+                  alt={`${course.title} cover artwork`}
+                  className="aspect-[3/4] w-full object-cover object-top"
+                />
+              </div>
+            </div>
+
+            <div className="mt-4 flex flex-wrap items-center justify-between gap-3 border-t pt-4" style={{ borderColor: "var(--divider)" }}>
+              <span className="font-mono-tech text-xs text-[var(--fg2)]">
+                Interactive move trees, annotated sidelines &amp; printable XeLaTeX booklets under{" "}
+                <code className="rounded border px-1.5 py-0.5 text-[11px]" style={{ borderColor: "var(--divider)", backgroundColor: "var(--chip)" }}>
+                  latex/
+                </code>
+              </span>
+              {firstReady && (
+                <Link
+                  href={`/courses/${course.id}/${firstReady.moduleId}`}
+                  className="btn-primary-dark"
+                >
+                  Open First Module -&gt;
+                </Link>
+              )}
+            </div>
+          </section>
+
+          <div className="wavy-divider">COURSE SYLLABUS · {course.modules.length} CHAPTERS</div>
+
+          <section id="syllabus" className="note-section" style={{ padding: 0, overflow: "hidden" }}>
+            <div className="note-section-head" style={{ padding: "1rem 1.2rem", margin: 0 }}>
+              <span className="sec-num">02</span>
+              <img
+                className="pixel-ico"
+                src={assetUrl("/images/pixel-icon-book.svg")}
+                alt=""
+                aria-hidden="true"
+              />
+              <span>Complete Chapter List</span>
+            </div>
+            <div className="module-lessons">
+              {course.modules.map((mod) => (
+                <ModuleRow key={mod.moduleId} courseId={course.id} mod={mod} />
+              ))}
+            </div>
+          </section>
+
+          <nav className="lesson-pager" aria-label="Course navigation">
+            <Link className="pager-card" href="/">
+              <span className="pager-dir">Back</span>
+              <span className="pager-title">&lt;- All Courses</span>
             </Link>
-          )}
-        </div>
+
+            <Link
+              className="pager-card"
+              href="/#curriculum"
+              style={{ justifyContent: "center", textAlign: "center" }}
+            >
+              <span className="pager-dir">Index</span>
+              <span className="pager-title">Curriculum Tree</span>
+            </Link>
+
+            {firstReady ? (
+              <Link
+                className="pager-card right"
+                href={`/courses/${course.id}/${firstReady.moduleId}`}
+              >
+                <span className="pager-dir">Start</span>
+                <span className="pager-title">{firstReady.title}</span>
+              </Link>
+            ) : (
+              <div className="pager-card right disabled">
+                <span className="pager-dir">Status</span>
+                <span className="pager-title">Queued in syllabus</span>
+              </div>
+            )}
+          </nav>
+
+          <footer className="footer">
+            <span>
+              <Link href="/">&lt;- chess.courses</Link> · {course.title}
+            </span>
+            <span className="footer-status">
+              <span className="status-dot" />
+              {readyModules.length} ready modules
+            </span>
+          </footer>
+        </main>
       </div>
-
-      {/* Syllabus List */}
-      <section className="space-y-3">
-        <div className="flex items-baseline justify-between">
-          <h2 className="font-pixel text-sm uppercase tracking-wider text-[var(--ga-fg1)]">
-            Course Syllabus
-          </h2>
-          <span className="font-mono-tech text-xs text-[var(--ga-fg3)]">
-            {course.modules.length} entries
-          </span>
-        </div>
-
-        <div className="space-y-2">
-          {course.modules.map((mod) => (
-            <ModuleRow key={mod.moduleId} courseId={course.id} mod={mod} />
-          ))}
-        </div>
-      </section>
-    </div>
+    </>
   );
 }
