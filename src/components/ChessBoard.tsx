@@ -10,17 +10,17 @@ const FILES = ["a", "b", "c", "d", "e", "f", "g", "h"] as const;
 const RANKS = ["8", "7", "6", "5", "4", "3", "2", "1"] as const;
 
 const HIGHLIGHT_FILL: Record<AnnotationColor, string> = {
-  G: "rgba(47, 111, 68, 0.42)",
-  R: "rgba(184, 50, 39, 0.42)",
-  Y: "rgba(217, 119, 6, 0.42)",
-  B: "rgba(66, 38, 23, 0.36)",
+  G: "rgba(255, 255, 255, 0.34)",
+  R: "rgba(18, 18, 18, 0.42)",
+  Y: "rgba(212, 212, 212, 0.38)",
+  B: "rgba(82, 82, 82, 0.38)",
 };
 
 const ARROW_STROKE: Record<AnnotationColor, string> = {
-  G: "rgba(47, 111, 68, 0.88)",
-  R: "rgba(184, 50, 39, 0.88)",
-  Y: "rgba(201, 114, 44, 0.9)",
-  B: "rgba(66, 38, 23, 0.86)",
+  G: "rgba(250, 250, 250, 0.9)",
+  R: "rgba(23, 23, 23, 0.88)",
+  Y: "rgba(212, 212, 212, 0.9)",
+  B: "rgba(115, 115, 115, 0.9)",
 };
 
 interface ChessBoardProps {
@@ -134,48 +134,48 @@ export function ChessBoard({
 
   const frameRingClass =
     feedbackState === "correct"
-      ? "ring-2 ring-[var(--green)]"
+      ? "ring-2 ring-white"
       : feedbackState === "wrong"
-        ? "ring-2 ring-[var(--red)]"
-        : "ring-1 ring-[#6d4229]/60";
+        ? "ring-2 ring-neutral-400"
+        : "ring-1 ring-[#3d3d3d]";
 
   return (
     <div
       className="relative mx-auto w-full select-none"
       style={{ maxWidth: `${maxSizePx}px` }}
     >
-      {/* Authentic dark walnut board frame matching board_dark_bordered.png (35/870 = 4.02% border) */}
+      {/* Monochrome obsidian board frame matching board_grayscale_bordered.png (35/870 = 4.02% border) */}
       <div
         className={`relative aspect-square w-full overflow-hidden rounded-lg p-[4.2%] shadow-[var(--shadow-md)] transition-all ${frameRingClass}`}
-        style={{ backgroundColor: "#422617" }}
+        style={{ backgroundColor: "#141414" }}
       >
-        {/* Rank coordinates on left walnut border */}
+        {/* Rank coordinates on left charcoal border */}
         <div
           aria-hidden="true"
           className="font-mono-tech pointer-events-none absolute bottom-[4.2%] left-0 top-[4.2%] grid w-[4.2%] grid-rows-8 items-center text-center text-[10px] font-bold leading-none sm:text-[11px]"
-          style={{ color: "#eec99d" }}
+          style={{ color: "#e5e5e5" }}
         >
           {orderedRanks.map((rank) => (
             <span key={rank}>{rank}</span>
           ))}
         </div>
 
-        {/* File coordinates on bottom walnut border */}
+        {/* File coordinates on bottom charcoal border */}
         <div
           aria-hidden="true"
           className="font-mono-tech pointer-events-none absolute bottom-0 left-[4.2%] right-[4.2%] grid h-[4.2%] grid-cols-8 items-center text-center text-[10px] font-bold leading-none sm:text-[11px]"
-          style={{ color: "#eec99d" }}
+          style={{ color: "#e5e5e5" }}
         >
           {orderedFiles.map((file) => (
             <span key={file}>{file}</span>
           ))}
         </div>
 
-        {/* Inner 800x800 wood square playing surface from board_dark_bordered.png */}
+        {/* Inner 800x800 monochrome playing surface from board_grayscale_bordered.png */}
         <div
           className="relative h-full w-full overflow-hidden bg-cover bg-center"
           style={{
-            backgroundImage: `url("${assetUrl("/chess/board_wood_inner.png")}")`,
+            backgroundImage: `url("${assetUrl("/chess/board_grayscale_inner.png")}")`,
           }}
         >
           <div className="grid h-full w-full grid-cols-8 grid-rows-8">
@@ -200,21 +200,21 @@ export function ChessBoard({
                       interactive ? "cursor-pointer" : "cursor-default"
                     }`}
                   >
-                    {/* Last move warm gold wash */}
+                    {/* Last move bright monochrome wash */}
                     {isLast && (
                       <span
                         className="pointer-events-none absolute inset-0"
-                        style={{ backgroundColor: "rgba(255, 226, 130, 0.36)" }}
+                        style={{ backgroundColor: "rgba(255, 255, 255, 0.28)" }}
                       />
                     )}
 
-                    {/* Selected square deep walnut frame overlay */}
+                    {/* Selected square monochrome frame overlay */}
                     {isSelected && (
                       <span
                         className="pointer-events-none absolute inset-0 ring-2 ring-inset"
                         style={{
-                          backgroundColor: "rgba(66, 38, 23, 0.34)",
-                          borderColor: "#eec99d",
+                          backgroundColor: "rgba(0, 0, 0, 0.34)",
+                          borderColor: "#ffffff",
                         }}
                       />
                     )}
@@ -234,17 +234,17 @@ export function ChessBoard({
                       </div>
                     )}
 
-                    {/* Legal move indicator harmonized with walnut/birch palette */}
+                    {/* Legal move indicator harmonized with monochrome B&W board */}
                     {isLegalTarget && !isCaptureTarget && (
                       <span
-                        className="pointer-events-none relative z-20 h-3 w-3 rounded-full ring-2 ring-[#eec99d]/80"
-                        style={{ backgroundColor: "rgba(66, 38, 23, 0.62)" }}
+                        className="pointer-events-none relative z-20 h-3 w-3 rounded-full ring-2 ring-white/80"
+                        style={{ backgroundColor: "rgba(15, 15, 15, 0.72)" }}
                       />
                     )}
                     {isLegalTarget && isCaptureTarget && (
                       <span
                         className="pointer-events-none absolute inset-1 z-20 rounded-full border-[3px]"
-                        style={{ borderColor: "rgba(66, 38, 23, 0.72)" }}
+                        style={{ borderColor: "rgba(15, 15, 15, 0.8)" }}
                       />
                     )}
                   </button>
@@ -319,7 +319,7 @@ export function ChessBoard({
                     type="button"
                     onClick={() => completePromotion(promo)}
                     className="btn-secondary h-14 w-14 rounded-md p-1.5"
-                    style={{ backgroundColor: "#eec99d" }}
+                    style={{ backgroundColor: "#d4d4d4" }}
                   >
                     <ChessPiece type={promo} color={pendingPromotion.color} />
                   </button>
