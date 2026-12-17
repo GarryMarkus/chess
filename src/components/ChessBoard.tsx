@@ -32,6 +32,7 @@ interface ChessBoardProps {
   csl?: SquareHighlight[];
   cal?: ArrowAnnotation[];
   feedbackState?: "neutral" | "correct" | "wrong";
+  maxSizePx?: number;
 }
 
 function squareToViewCoords(sq: string, orientation: "w" | "b"): { x: number; y: number } {
@@ -51,6 +52,7 @@ export function ChessBoard({
   csl = [],
   cal = [],
   feedbackState = "neutral",
+  maxSizePx = 680,
 }: ChessBoardProps) {
   const [selectedSquare, setSelectedSquare] = useState<string | null>(null);
   const [pendingPromotion, setPendingPromotion] = useState<{
@@ -138,7 +140,10 @@ export function ChessBoard({
         : "ring-1 ring-[#6d4229]/60";
 
   return (
-    <div className="relative w-full max-w-[460px] select-none">
+    <div
+      className="relative mx-auto w-full select-none"
+      style={{ maxWidth: `${maxSizePx}px` }}
+    >
       {/* Authentic dark walnut board frame matching board_dark_bordered.png (35/870 = 4.02% border) */}
       <div
         className={`relative aspect-square w-full overflow-hidden rounded-lg p-[4.2%] shadow-[var(--shadow-md)] transition-all ${frameRingClass}`}
@@ -147,7 +152,7 @@ export function ChessBoard({
         {/* Rank coordinates on left walnut border */}
         <div
           aria-hidden="true"
-          className="font-mono-tech pointer-events-none absolute bottom-[4.2%] left-0 top-[4.2%] grid w-[4.2%] grid-rows-8 items-center text-center text-[9px] font-bold leading-none"
+          className="font-mono-tech pointer-events-none absolute bottom-[4.2%] left-0 top-[4.2%] grid w-[4.2%] grid-rows-8 items-center text-center text-[10px] font-bold leading-none sm:text-[11px]"
           style={{ color: "#eec99d" }}
         >
           {orderedRanks.map((rank) => (
@@ -158,7 +163,7 @@ export function ChessBoard({
         {/* File coordinates on bottom walnut border */}
         <div
           aria-hidden="true"
-          className="font-mono-tech pointer-events-none absolute bottom-0 left-[4.2%] right-[4.2%] grid h-[4.2%] grid-cols-8 items-center text-center text-[9px] font-bold leading-none"
+          className="font-mono-tech pointer-events-none absolute bottom-0 left-[4.2%] right-[4.2%] grid h-[4.2%] grid-cols-8 items-center text-center text-[10px] font-bold leading-none sm:text-[11px]"
           style={{ color: "#eec99d" }}
         >
           {orderedFiles.map((file) => (
