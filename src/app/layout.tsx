@@ -1,34 +1,38 @@
-import type { Metadata } from "next";
-import { IBM_Plex_Mono, Inter, Silkscreen } from "next/font/google";
+import type { Metadata, Viewport } from "next";
+import { Courier_Prime, JetBrains_Mono } from "next/font/google";
+import { assetUrl } from "@/lib/assets";
+import { LandscapeBackground } from "@/components/LandscapeBackground";
+import { BackToTop } from "@/components/BackToTop";
 import "./globals.css";
-import { ThemeProvider } from "@/components/ThemeProvider";
-import { PixelBackground } from "@/components/PixelBackground";
-import { TopNav } from "@/components/TopNav";
 
-const inter = Inter({
-  subsets: ["latin"],
-  variable: "--font-sans",
-  display: "swap",
-});
-
-const ibmPlexMono = IBM_Plex_Mono({
-  subsets: ["latin"],
-  weight: ["400", "500", "600"],
-  variable: "--font-mono",
-  display: "swap",
-});
-
-const silkscreen = Silkscreen({
+const courierPrime = Courier_Prime({
   subsets: ["latin"],
   weight: ["400", "700"],
-  variable: "--font-pixel",
+  variable: "--font-courier-prime",
   display: "swap",
 });
 
+const jetbrainsMono = JetBrains_Mono({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-jetbrains-mono",
+  display: "swap",
+});
+
+export const viewport: Viewport = {
+  themeColor: "#f6ede0",
+};
+
 export const metadata: Metadata = {
-  title: "chess.courses — Structured Chess Curriculum",
+  title: {
+    default: "chess.courses — Structured Chess Study Hub",
+    template: "%s — chess.courses",
+  },
   description:
-    "Interactive study modules, annotated master games, endgame guides, and tactical workbooks.",
+    "Interactive chess study modules, annotated master games, endgame guides, and tactical workbooks.",
+  icons: {
+    icon: [{ url: assetUrl("/images/logo-mark.svg"), type: "image/svg+xml" }],
+  },
 };
 
 export default function RootLayout({
@@ -39,27 +43,13 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${inter.variable} ${ibmPlexMono.variable} ${silkscreen.variable}`}
+      className={`${courierPrime.variable} ${jetbrainsMono.variable}`}
       suppressHydrationWarning
     >
-      <body className="flex min-h-screen flex-col">
-        <ThemeProvider>
-          <PixelBackground />
-          <TopNav />
-          <main className="flex-1">{children}</main>
-          <footer
-            className="border-t py-6"
-            style={{
-              borderColor: "var(--ga-border)",
-              backgroundColor: "var(--ga-topbar-glass)",
-            }}
-          >
-            <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-2 px-4 text-xs text-[var(--ga-fg3)] sm:px-6 font-mono-tech">
-              <span>chess.courses · Interactive PGN & Workbook Curriculum</span>
-              <span>Printable XeLaTeX booklets preserved under latex/</span>
-            </div>
-          </footer>
-        </ThemeProvider>
+      <body>
+        <LandscapeBackground />
+        {children}
+        <BackToTop />
       </body>
     </html>
   );
