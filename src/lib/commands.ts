@@ -1,32 +1,24 @@
 import type { CommandItem } from "@/components/Topbar";
-import type { CourseInfo, CourseType } from "@/lib/types";
-
-const TYPE_LABEL: Record<CourseType, string> = {
-  fundamentals: "Fundamentals",
-  game_collection: "Master Games",
-  endgames: "Endgames",
-  calculation: "Calculation",
-  opening_repertoire: "Openings",
-};
+import type { CourseInfo } from "@/lib/types";
 
 export function buildHubCommandItems(courses: CourseInfo[]): CommandItem[] {
   const items: CommandItem[] = [
-    { href: "/#tracks", tag: "Section", title: "Training Tracks" },
-    { href: "/#curriculum", tag: "Section", title: "Full Course Curriculum" },
+    { href: "/#tracks", tag: "Section", title: "Skill Levels & Topic Tracks" },
+    { href: "/#curriculum", tag: "Section", title: "Full Curriculum by Level" },
   ];
 
   for (const course of courses) {
     items.push({
       href: `/courses/${course.id}`,
-      tag: TYPE_LABEL[course.type] || "Course",
-      title: `${course.title} (${course.author})`,
+      tag: course.levelLabel,
+      title: course.title,
     });
 
     for (const mod of course.modules) {
       if (!mod.isReady) continue;
       items.push({
         href: `/courses/${course.id}/${mod.moduleId}`,
-        tag: course.title.split(":")[0],
+        tag: `${course.levelLabel} · ${course.title}`,
         title: mod.title,
       });
     }
@@ -37,8 +29,8 @@ export function buildHubCommandItems(courses: CourseInfo[]): CommandItem[] {
 
 export function buildCourseCommandItems(course: CourseInfo): CommandItem[] {
   const items: CommandItem[] = [
-    { href: "/", tag: "Hub", title: "All Chess Courses" },
-    { href: `#syllabus`, tag: "Section", title: `${course.title} Syllabus` },
+    { href: "/", tag: "Hub", title: "All Skill Levels & Topics" },
+    { href: `#syllabus`, tag: course.levelLabel, title: `${course.title} Syllabus` },
   ];
 
   for (const mod of course.modules) {

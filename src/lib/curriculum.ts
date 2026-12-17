@@ -3,6 +3,7 @@ import path from "path";
 import { parseCommentDirectives, parsePgnDatabase } from "./pgnParser";
 import type {
   CourseInfo,
+  CourseLevel,
   CourseType,
   DiagramMeta,
   ModuleDetail,
@@ -35,6 +36,185 @@ interface RawCourseConfig {
   module_dirs?: string[];
 }
 
+export interface CurriculumEntrySpec {
+  id: string;
+  rawCatalogId: string | null;
+  level: CourseLevel;
+  levelLabel: string;
+  title: string;
+  description: string;
+  type: CourseType;
+  color?: string;
+  repertoire?: string;
+  isPlaceholder?: boolean;
+}
+
+export const LEVEL_METADATA: Record<
+  CourseLevel,
+  { id: CourseLevel; label: string; badge: string; summary: string; coverSrc: string; coverAlt: string }
+> = {
+  beginner: {
+    id: "beginner",
+    label: "Beginner",
+    badge: "COMING SOON",
+    summary: "Reserved for upcoming foundational lessons on rules, piece movement, and elementary checkmates.",
+    coverSrc: "/images/topics/topic-beginner.webp",
+    coverAlt: "Starting chess board focusing on central squares e4 and d4",
+  },
+  intermediate: {
+    id: "intermediate",
+    label: "Intermediate",
+    badge: "LIVE",
+    summary: "Core tactical patterns, essential endgame technique, and move-by-move instructive master games.",
+    coverSrc: "/images/topics/topic-tactics.webp",
+    coverAlt: "Tactical knight fork pattern on a wooden chessboard",
+  },
+  upper_intermediate: {
+    id: "upper_intermediate",
+    label: "Upper Intermediate",
+    badge: "LIVE",
+    summary: "Structured positional & tactical mastery topics alongside complete White and Black opening systems.",
+    coverSrc: "/images/topics/topic-fundamentals.webp",
+    coverAlt: "Positional knight outpost and rook on the seventh rank",
+  },
+  advanced: {
+    id: "advanced",
+    label: "Advanced",
+    badge: "LIVE",
+    summary: "Dynamic vs. static evaluation, candidate move trees, and deep tournament calculation studies.",
+    coverSrc: "/images/topics/topic-calculation.webp",
+    coverAlt: "Complex attacking middlegame calculation position",
+  },
+};
+
+/**
+ * Ordered skill-level curriculum mapping.
+ * Groups modules strictly by difficulty tier without exposing source book titles or authors,
+ * preserving each source module sequence verbatim.
+ */
+const CURRICULUM_BLUEPRINT: CurriculumEntrySpec[] = [
+  {
+    id: "beginner",
+    rawCatalogId: null,
+    level: "beginner",
+    levelLabel: "Beginner",
+    title: "Beginner Foundations",
+    description:
+      "Empty for now — introductory lessons on piece movement, check, basic checkmates, and board fundamentals will be uploaded here later.",
+    type: "fundamentals",
+    isPlaceholder: true,
+  },
+  {
+    id: "core-tactical-motifs",
+    rawCatalogId: "giannatos_workbook",
+    level: "intermediate",
+    levelLabel: "Intermediate",
+    title: "Core Tactical Motifs & Checkmates",
+    description:
+      "Progressive pattern recognition from hanging pieces and checkmates in one through pins, skewers, decoys, overload, x-rays, and combinations.",
+    type: "fundamentals",
+  },
+  {
+    id: "essential-endgame-studies",
+    rawCatalogId: "basic_endings",
+    level: "intermediate",
+    levelLabel: "Intermediate",
+    title: "Essential Endgame Studies",
+    description:
+      "123 foundational studies covering King & Pawn opposition, Queen, Rook, and minor-piece endings.",
+    type: "endgames",
+  },
+  {
+    id: "move-by-move-master-games",
+    rawCatalogId: "chernev_logical_chess",
+    level: "intermediate",
+    levelLabel: "Intermediate",
+    title: "Move-by-Move Instructive Games",
+    description:
+      "Every move explained across Kingside Attacks, Queen's Pawn Openings, and classical strategic master plans.",
+    type: "game_collection",
+  },
+  {
+    id: "structured-fundamentals-1",
+    rawCatalogId: "yusupov_fundamentals_1",
+    level: "upper_intermediate",
+    levelLabel: "Upper Intermediate",
+    title: "Structured Chess Fundamentals I",
+    description:
+      "Progressive club-level training uniting mating motifs, opening principles, simple pawn endings, centralization, pins, outposts, and combinations.",
+    type: "fundamentals",
+  },
+  {
+    id: "structured-fundamentals-2",
+    rawCatalogId: "yusupov_boost_1",
+    level: "upper_intermediate",
+    levelLabel: "Upper Intermediate",
+    title: "Structured Chess Fundamentals II",
+    description:
+      "Next-stage club training: windmills, pawn weaknesses, back-rank combinations, 7th rank, fortresses, outposts, diagonal combos, and zugzwang.",
+    type: "fundamentals",
+  },
+  {
+    id: "white-1d4-bf4-system",
+    rawCatalogId: "lakdawala_london_system",
+    level: "upper_intermediate",
+    levelLabel: "Upper Intermediate",
+    title: "White Opening System (1.d4 & Bf4)",
+    description:
+      "Cohesive White opening structure against d5 setups, Queen's Indian, Grunfeld, King's Indian, Dutch, and Benoni formations.",
+    type: "opening_repertoire",
+    color: "White",
+    repertoire: "1.d4, 2.Bf4 / 2.Nf3 & 3.Bf4 System",
+  },
+  {
+    id: "black-1d6-defense",
+    rawCatalogId: "lakdawala_1_d6",
+    level: "upper_intermediate",
+    levelLabel: "Upper Intermediate",
+    title: "Universal Black Defense (1...d6)",
+    description:
+      "Coordinated Black defensive framework handling Austrian Attack Pawn Storms, 1.d4 d6, Wade systems, and flank openings.",
+    type: "opening_repertoire",
+    color: "Black",
+    repertoire: "Universal 1...d6 Setup",
+  },
+  {
+    id: "deep-calculation-training",
+    rawCatalogId: "ramesh_improve_your_chess",
+    level: "advanced",
+    levelLabel: "Advanced",
+    title: "Calculation & Analytical Method",
+    description:
+      "Dynamic vs. static evaluation, structured candidate-move trees, forcing sequences, calculation pitfalls, and study positions.",
+    type: "calculation",
+  },
+];
+
+function sanitizeReferenceText(text: string): string {
+  if (!text) return "";
+  return text
+    .replace(/Peter Giannatos,?\s*/gi, "")
+    .replace(/Artur Yusupov,?\s*/gi, "")
+    .replace(/Irving Chernev,?\s*/gi, "")
+    .replace(/Cyrus Lakdawala,?\s*/gi, "")
+    .replace(/R\.?B\.?\s*Ramesh,?\s*/gi, "")
+    .replace(/Jeremy Silman,?\s*/gi, "")
+    .replace(/ChessBase/gi, "Endgame Study")
+    .replace(/New In Chess Rapid Preliminaries/gi, "Rapid Tournament")
+    .replace(/New In Chess/gi, "Study Archive")
+    .replace(/Quality Chess/gi, "Training Curriculum")
+    .replace(/\b2021\b/g, "")
+    .replace(/\s{2,}/g, " ")
+    .replace(/^[\s,·:-]+|[\s,·:-]+$/g, "")
+    .trim();
+}
+
+function resolveBlueprintSpec(courseIdOrRawId: string): CurriculumEntrySpec | undefined {
+  return CURRICULUM_BLUEPRINT.find(
+    (spec) => spec.id === courseIdOrRawId || spec.rawCatalogId === courseIdOrRawId
+  );
+}
+
 function readCatalog(): Record<string, RawCourseConfig> {
   const raw = fs.readFileSync(COURSES_JSON, "utf-8");
   const parsed = JSON.parse(raw) as { courses: Record<string, RawCourseConfig> };
@@ -51,7 +231,14 @@ function resolvePgnBase(cfg: RawCourseConfig): string {
   return path.join(/*turbopackIgnore: true*/ PGN_ROOT, leaf);
 }
 
-function formatModuleTitle(moduleId: string, courseCfg: RawCourseConfig, index: number): string {
+function formatModuleTitle(
+  moduleId: string,
+  courseCfg: RawCourseConfig,
+  index: number
+): string {
+  if (courseCfg.id === "basic_endings") {
+    return "123 Essential Endgame Positions";
+  }
   if (courseCfg.module_dirs && courseCfg.chapter_names) {
     const pos = courseCfg.module_dirs.indexOf(moduleId);
     if (pos !== -1 && courseCfg.chapter_names[pos]) {
@@ -83,7 +270,10 @@ function inferModuleKind(courseType: CourseType, moduleId: string): ModuleKind {
   return "workbook";
 }
 
-function findModulePgnPath(pgnBase: string, moduleId: string): {
+function findModulePgnPath(
+  pgnBase: string,
+  moduleId: string
+): {
   mainPgn: string | null;
   theoryPgn: string | null;
   exercisesPgn: string | null;
@@ -162,14 +352,13 @@ function parseThemesAndOverviewFromTex(texPath: string): {
   const overview: string[] = [];
   const themes: { title: string; body: string }[] = [];
 
-  // Extract section overview (Chernev games/intros or Yusupov intro prose)
   const overviewMatch = content.match(
     /\\section\*\{(?:Game Overview[^}]*|Overview[^}]*|[^}]+)\}[\s\S]*?\\addcontentsline\{toc\}\{section\}\{[^}]+\}\s*([\s\S]*?)(?:\\begin\{itemize\}|\\clearpage|\\subsection\*)/
   );
   if (overviewMatch) {
     const paras = overviewMatch[1]
       .split(/\n\s*\n/)
-      .map((p) => cleanLatexText(p))
+      .map((p) => sanitizeReferenceText(cleanLatexText(p)))
       .filter((p) => p.length > 20 && !p.startsWith("\\"));
     overview.push(...paras.slice(0, 3));
   }
@@ -179,7 +368,7 @@ function parseThemesAndOverviewFromTex(texPath: string): {
   while ((im = itemRegex.exec(content)) !== null && themes.length < 6) {
     themes.push({
       title: cleanLatexText(im[1]).replace(/:$/, ""),
-      body: cleanLatexText(im[2]),
+      body: sanitizeReferenceText(cleanLatexText(im[2])),
     });
   }
 
@@ -212,13 +401,15 @@ function loadDiagramsJson(diagPath: string): DiagramMeta[] {
       ? parseCommentDirectives(`[%cal ${(obj.cal as string[]).join(",")}]`).cal
       : [];
 
+    const cleanedSource = sanitizeReferenceText(String(obj.source || obj.game || key));
+
     list.push({
       key,
       fen: obj.fen,
       toMove,
-      source: String(obj.source || obj.game || key),
-      title: obj.title ? String(obj.title) : undefined,
-      caption: obj.caption ? String(obj.caption) : undefined,
+      source: cleanedSource || key,
+      title: obj.title ? sanitizeReferenceText(String(obj.title)) : undefined,
+      caption: obj.caption ? sanitizeReferenceText(String(obj.caption)) : undefined,
       points: typeof obj.points === "number" ? obj.points : 1,
       stars: obj.stars ? String(obj.stars) : "1",
       lines: Array.isArray(obj.lines)
@@ -232,12 +423,12 @@ function loadDiagramsJson(diagPath: string): DiagramMeta[] {
 }
 
 function buildModuleSummary(
+  publicCourseId: string,
   cfg: RawCourseConfig,
   moduleId: string,
   order: number
 ): ModuleSummary {
   const chaptersBase = resolveChaptersBase(cfg);
-  const pgnBase = resolvePgnBase(cfg);
   const modDir = path.join(chaptersBase, moduleId);
   const isReady = fs.existsSync(modDir);
   const kind = inferModuleKind(cfg.type, moduleId);
@@ -254,9 +445,7 @@ function buildModuleSummary(
 
   if (isReady) {
     if (kind === "workbook") {
-      const exDiags = diagrams.filter((d) =>
-        /^ex/i.test(d.key)
-      );
+      const exDiags = diagrams.filter((d) => /^ex/i.test(d.key));
       const thDiags = diagrams.filter((d) => !/^ex/i.test(d.key));
       theoryCount = thDiags.length;
       exerciseCount = exDiags.length;
@@ -276,7 +465,7 @@ function buildModuleSummary(
   }
 
   return {
-    courseId: cfg.id,
+    courseId: publicCourseId,
     moduleId,
     order,
     title: formatModuleTitle(moduleId, cfg, order),
@@ -290,11 +479,39 @@ function buildModuleSummary(
   };
 }
 
+function sanitizeParsedGames(games: ParsedGame[]): ParsedGame[] {
+  return games.map((g) => ({
+    ...g,
+    event: sanitizeReferenceText(g.event) || g.topic,
+    site: sanitizeReferenceText(g.site),
+    initialComment: sanitizeReferenceText(g.initialComment),
+  }));
+}
+
 export function getAllCourses(): CourseInfo[] {
   const catalog = readCatalog();
   const courses: CourseInfo[] = [];
 
-  for (const cfg of Object.values(catalog)) {
+  for (const spec of CURRICULUM_BLUEPRINT) {
+    if (spec.isPlaceholder || !spec.rawCatalogId) {
+      courses.push({
+        id: spec.id,
+        level: spec.level,
+        levelLabel: spec.levelLabel,
+        title: spec.title,
+        description: spec.description,
+        type: spec.type,
+        totalChapters: 0,
+        completedChapters: [],
+        isPlaceholder: true,
+        modules: [],
+      });
+      continue;
+    }
+
+    const cfg = catalog[spec.rawCatalogId];
+    if (!cfg) continue;
+
     const chaptersBase = resolveChaptersBase(cfg);
     const existingDirs = fs.existsSync(chaptersBase)
       ? fs
@@ -313,7 +530,6 @@ export function getAllCourses(): CourseInfo[] {
       for (const d of existingDirs) {
         moduleIds.push(d);
       }
-      // Append planned placeholders if chapter_names has more chapters
       if (cfg.chapter_names && cfg.chapter_names.length > existingDirs.length) {
         for (let i = existingDirs.length; i < cfg.chapter_names.length; i++) {
           const chName = cfg.chapter_names[i];
@@ -333,17 +549,18 @@ export function getAllCourses(): CourseInfo[] {
     }
 
     const modules = moduleIds.map((mid, idx) =>
-      buildModuleSummary(cfg, mid, idx)
+      buildModuleSummary(spec.id, cfg, mid, idx)
     );
 
     courses.push({
-      id: cfg.id,
-      title: cfg.title,
-      author: cfg.author,
-      series: cfg.series,
-      type: cfg.type,
-      color: cfg.color,
-      repertoire: cfg.repertoire,
+      id: spec.id,
+      level: spec.level,
+      levelLabel: spec.levelLabel,
+      title: spec.title,
+      description: spec.description,
+      type: spec.type,
+      color: spec.color ?? cfg.color,
+      repertoire: spec.repertoire ?? cfg.repertoire,
       totalChapters: cfg.total_chapters || modules.length,
       completedChapters: cfg.completed_chapters || [],
       modules,
@@ -354,18 +571,23 @@ export function getAllCourses(): CourseInfo[] {
 }
 
 export function getCourseById(courseId: string): CourseInfo | null {
-  return getAllCourses().find((c) => c.id === courseId) || null;
+  const spec = resolveBlueprintSpec(courseId);
+  const targetId = spec ? spec.id : courseId;
+  return getAllCourses().find((c) => c.id === targetId) || null;
 }
 
 export function getModuleDetail(
   courseId: string,
   moduleId: string
 ): ModuleDetail | null {
+  const spec = resolveBlueprintSpec(courseId);
+  if (!spec || !spec.rawCatalogId) return null;
+
   const catalog = readCatalog();
-  const cfg = catalog[courseId];
+  const cfg = catalog[spec.rawCatalogId];
   if (!cfg) return null;
 
-  const course = getCourseById(courseId);
+  const course = getCourseById(spec.id);
   if (!course) return null;
 
   const modSummary = course.modules.find((m) => m.moduleId === moduleId);
@@ -387,24 +609,23 @@ export function getModuleDetail(
 
   if (modSummary.kind === "workbook") {
     if (pgnPaths.theoryPgn) {
-      theoryGames = parsePgnDatabase(
-        fs.readFileSync(pgnPaths.theoryPgn, "utf-8"),
-        "th"
+      theoryGames = sanitizeParsedGames(
+        parsePgnDatabase(fs.readFileSync(pgnPaths.theoryPgn, "utf-8"), "th")
       );
     }
     if (pgnPaths.exercisesPgn) {
-      exerciseGames = parsePgnDatabase(
-        fs.readFileSync(pgnPaths.exercisesPgn, "utf-8"),
-        "ex"
+      exerciseGames = sanitizeParsedGames(
+        parsePgnDatabase(fs.readFileSync(pgnPaths.exercisesPgn, "utf-8"), "ex")
       );
     }
     if (theoryGames.length === 0 && exerciseGames.length === 0 && pgnPaths.mainPgn) {
-      const all = parsePgnDatabase(fs.readFileSync(pgnPaths.mainPgn, "utf-8"), "gm");
+      const all = sanitizeParsedGames(
+        parsePgnDatabase(fs.readFileSync(pgnPaths.mainPgn, "utf-8"), "gm")
+      );
       theoryGames = all.filter((g) => /theory/i.test(g.section));
       exerciseGames = all.filter((g) => !/theory/i.test(g.section));
     }
 
-    // Enrich exercises with points/stars/acceptedLines from diagrams.json ex* entries
     const exDiags = diagrams.filter((d) => /^ex/i.test(d.key));
     exerciseGames = exerciseGames.map((exGame, idx) => {
       const meta = exDiags[idx];
@@ -424,24 +645,28 @@ export function getModuleDetail(
     });
   } else if (modSummary.kind === "game") {
     if (pgnPaths.mainPgn) {
-      theoryGames = parsePgnDatabase(fs.readFileSync(pgnPaths.mainPgn, "utf-8"), "gm");
+      theoryGames = sanitizeParsedGames(
+        parsePgnDatabase(fs.readFileSync(pgnPaths.mainPgn, "utf-8"), "gm")
+      );
     }
   } else if (modSummary.kind === "endgames") {
     if (pgnPaths.mainPgn) {
-      theoryGames = parsePgnDatabase(fs.readFileSync(pgnPaths.mainPgn, "utf-8"), "end");
+      theoryGames = sanitizeParsedGames(
+        parsePgnDatabase(fs.readFileSync(pgnPaths.mainPgn, "utf-8"), "end")
+      );
     }
   } else if (modSummary.kind === "calculation") {
     if (pgnPaths.mainPgn) {
-      const all = parsePgnDatabase(fs.readFileSync(pgnPaths.mainPgn, "utf-8"), "calc");
+      const all = sanitizeParsedGames(
+        parsePgnDatabase(fs.readFileSync(pgnPaths.mainPgn, "utf-8"), "calc")
+      );
       theoryGames = all.filter((g) => !/exercise/i.test(g.section));
       exerciseGames = all.filter((g) => /exercise/i.test(g.section));
       if (exerciseGames.length === 0) {
-        // Every calculation game also serves as an interactive training task!
         exerciseGames = all;
       }
     }
   } else if (modSummary.kind === "intro") {
-    // Conceptual overview diagram(s)
     theoryGames = diagrams.map((d, idx) => ({
       id: `intro-${idx}`,
       index: idx + 1,
@@ -466,7 +691,6 @@ export function getModuleDetail(
     }));
   }
 
-  // Fallback rubric if not parsed from LaTeX
   const totalExPts = exerciseGames.reduce((acc, g) => acc + g.points, 0);
   const scoring: ScoringRubric | null =
     scoringFromTex ||

@@ -5,17 +5,18 @@ export function assetUrl(path: string): string {
   return `${BASE_PATH}${normalized}`;
 }
 
-const COURSE_COVER_MAP: Record<string, string> = {
-  yusupov_fundamentals_1: "/images/books/yusupov_fundamentals_1.webp",
-  giannatos_workbook: "/images/books/giannatos_workbook.webp",
-  chernev_logical_chess: "/images/books/chernev_logical_chess.webp",
-  basic_endings: "/images/books/basic_endings.webp",
-  yusupov_boost_1: "/images/books/yusupov_boost_1.webp",
-  ramesh_improve_your_chess: "/images/books/yusupov_evolution_1.webp",
-  lakdawala_london_system: "/images/books/art_wood_tactics.webp",
-  lakdawala_1_d6: "/images/books/art_knights.webp",
+const TOPIC_IMAGE_MAP: Record<string, string> = {
+  beginner: "/images/topics/topic-beginner.webp",
+  "core-tactical-motifs": "/images/topics/topic-tactics.webp",
+  "essential-endgame-studies": "/images/topics/topic-endgames.webp",
+  "move-by-move-master-games": "/images/topics/topic-master-games.webp",
+  "structured-fundamentals-1": "/images/topics/topic-fundamentals.webp",
+  "structured-fundamentals-2": "/images/topics/topic-tactics.webp",
+  "white-1d4-bf4-system": "/images/topics/topic-openings.webp",
+  "black-1d6-defense": "/images/topics/topic-openings.webp",
+  "deep-calculation-training": "/images/topics/topic-calculation.webp",
 };
 
-export function getCourseCoverUrl(courseId: string): string {
-  return assetUrl(COURSE_COVER_MAP[courseId] || "/images/books/art_knights.webp");
+export function getTopicImageUrl(courseOrTopicId: string): string {
+  return assetUrl(TOPIC_IMAGE_MAP[courseOrTopicId] || "/images/topics/topic-tactics.webp");
 }

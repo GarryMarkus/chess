@@ -1,3 +1,9 @@
+export type CourseLevel =
+  | "beginner"
+  | "intermediate"
+  | "upper_intermediate"
+  | "advanced";
+
 export type CourseType =
   | "fundamentals"
   | "opening_repertoire"
@@ -112,14 +118,16 @@ export interface ModuleSummary {
 
 export interface CourseInfo {
   id: string;
+  level: CourseLevel;
+  levelLabel: string;
   title: string;
-  author: string;
-  series?: string;
+  description: string;
   type: CourseType;
   color?: string;
   repertoire?: string;
   totalChapters: number;
   completedChapters: number[];
+  isPlaceholder?: boolean;
   modules: ModuleSummary[];
 }
 
