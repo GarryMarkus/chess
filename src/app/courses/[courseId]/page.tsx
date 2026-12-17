@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { assetUrl, getCourseCoverUrl } from "@/lib/assets";
+import { assetUrl, getTopicImageUrl } from "@/lib/assets";
 import { getAllCourses, getCourseById } from "@/lib/curriculum";
 import { buildCourseCommandItems } from "@/lib/commands";
 import { Topbar } from "@/components/Topbar";
@@ -29,11 +29,11 @@ export default async function CoursePage({
   return (
     <>
       <Topbar
-        pillText={course.type.replace("_", " ")}
+        pillText={course.levelLabel}
         brandHref="/"
-        navAriaLabel="Course navigation"
+        navAriaLabel="Topic navigation"
         navItems={[
-          { label: "All Tracks", href: "/" },
+          { label: "All Levels", href: "/" },
           { label: "Curriculum", href: "/#curriculum" },
           { label: "Syllabus", href: "#syllabus" },
           ...(firstReady
@@ -46,14 +46,14 @@ export default async function CoursePage({
             : []),
         ]}
         searchLabel="Jump"
-        searchAriaLabel="Open course command palette"
+        searchAriaLabel="Open topic command palette"
         cmdPlaceholder={`Search inside ${course.title}...`}
         cmdItems={cmdItems}
       />
 
       <div className="lesson-shell">
-        <aside className="lesson-sidebar" aria-label="Course Outline">
-          <div className="side-group-title">COURSE // OUTLINE</div>
+        <aside className="lesson-sidebar" aria-label="Topic Outline">
+          <div className="side-group-title">TOPIC // OUTLINE</div>
           <ul className="side-nav">
             <li>
               <a href="#overview">01 · Overview</a>
@@ -71,7 +71,7 @@ export default async function CoursePage({
           />
 
           <details className="side-track-details" open>
-            <summary>ALL COURSES ({allCourses.length})</summary>
+            <summary>ALL TOPICS ({allCourses.length})</summary>
             <ul className="side-track-list">
               {allCourses.map((c) => (
                 <li key={c.id}>
@@ -79,7 +79,7 @@ export default async function CoursePage({
                     href={`/courses/${c.id}`}
                     className={c.id === course.id ? "current" : undefined}
                   >
-                    {c.title.split(":")[0]}
+                    {c.levelLabel}: {c.title}
                   </Link>
                 </li>
               ))}
@@ -89,7 +89,7 @@ export default async function CoursePage({
 
         <main className="lesson-main">
           <nav className="pill-nav" aria-label="Quick section links">
-            <Link href="/">All Courses</Link>
+            <Link href="/">All Levels</Link>
             <a href="#overview">01 Overview</a>
             <a href="#syllabus">02 Syllabus</a>
             {firstReady && (
@@ -103,45 +103,43 @@ export default async function CoursePage({
             <div className="flex flex-col gap-5 sm:flex-row sm:items-start sm:justify-between">
               <div className="min-w-0 flex-1">
                 <div className="meta-row">
-                  <span className="meta-chip blue">
+                  <span className="meta-chip blue">{course.levelLabel}</span>
+                  <span className="meta-chip">
                     {course.type.replace("_", " ")}
                   </span>
                   <span className="meta-chip">
-                    {readyModules.length} / {course.totalChapters} READY
+                    {course.isPlaceholder
+                      ? "COMING SOON"
+                      : `${readyModules.length} / ${course.totalChapters} READY`}
                   </span>
-                  {course.series && (
-                    <span className="meta-chip">{course.series}</span>
-                  )}
                   {course.color && (
                     <span className="meta-chip">{course.color} Repertoire</span>
                   )}
                 </div>
 
                 <h1>{course.title}</h1>
-                <p className="font-mono-tech text-sm text-[var(--fg2)]">
-                  {course.author}
-                  {course.repertoire ? ` · ${course.repertoire}` : ""}
+                <p className="text-sm text-[var(--fg2)]">
+                  {course.description}
                 </p>
               </div>
 
               <div
-                className="w-28 shrink-0 overflow-hidden rounded-lg border bg-[#422617] shadow-[var(--shadow-md)] sm:w-32"
+                className="w-40 shrink-0 overflow-hidden rounded-lg border bg-[#422617] shadow-[var(--shadow-md)] sm:w-48"
                 style={{ borderColor: "var(--border-strong)" }}
               >
                 <img
-                  src={getCourseCoverUrl(course.id)}
-                  alt={`${course.title} cover artwork`}
-                  className="aspect-[3/4] w-full object-cover object-top"
+                  src={getTopicImageUrl(course.id)}
+                  alt={`${course.title} chess diagram`}
+                  className="aspect-[16/10] w-full object-cover"
                 />
               </div>
             </div>
 
             <div className="mt-4 flex flex-wrap items-center justify-between gap-3 border-t pt-4" style={{ borderColor: "var(--divider)" }}>
               <span className="font-mono-tech text-xs text-[var(--fg2)]">
-                Interactive move trees, annotated sidelines &amp; printable XeLaTeX booklets under{" "}
-                <code className="rounded border px-1.5 py-0.5 text-[11px]" style={{ borderColor: "var(--divider)", backgroundColor: "var(--chip)" }}>
-                  latex/
-                </code>
+                {course.isPlaceholder
+                  ? "This beginner track is currently empty and reserved for upcoming uploads."
+                  : "Interactive move trees, annotated sidelines & tactical boards ordered by level progression."}
               </span>
               {firstReady && (
                 <Link
@@ -154,7 +152,11 @@ export default async function CoursePage({
             </div>
           </section>
 
-          <div className="wavy-divider">COURSE SYLLABUS · {course.modules.length} CHAPTERS</div>
+          <div className="wavy-divider">
+            {course.isPlaceholder
+              ? "BEGINNER SYLLABUS · RESERVED FOR UPCOMING LESSONS"
+              : `TOPIC SYLLABUS · ${course.modules.length} CHAPTERS`}
+          </div>
 
           <section id="syllabus" className="note-section" style={{ padding: 0, overflow: "hidden" }}>
             <div className="note-section-head" style={{ padding: "1rem 1.2rem", margin: 0 }}>
@@ -168,9 +170,20 @@ export default async function CoursePage({
               <span>Complete Chapter List</span>
             </div>
             <div className="module-lessons">
-              {course.modules.map((mod) => (
-                <ModuleRow key={mod.moduleId} courseId={course.id} mod={mod} />
-              ))}
+              {course.modules.length > 0 ? (
+                course.modules.map((mod) => (
+                  <ModuleRow key={mod.moduleId} courseId={course.id} mod={mod} />
+                ))
+              ) : (
+                <div className="px-6 py-8 text-center">
+                  <div className="font-mono-tech text-sm font-bold text-[var(--ink-900)]">
+                    No modules uploaded in Beginner yet
+                  </div>
+                  <p className="mx-auto mt-1.5 max-w-md text-xs text-[var(--fg2)]">
+                    Foundational beginner topics will appear here once uploaded. In the meantime, explore the Intermediate and Upper Intermediate modules.
+                  </p>
+                </div>
+              )}
             </div>
           </section>
 

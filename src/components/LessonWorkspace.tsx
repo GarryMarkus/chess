@@ -555,7 +555,7 @@ export function LessonWorkspace({
 
                 <h1>{module.title}</h1>
                 <p className="font-mono-tech text-xs text-[var(--fg2)]">
-                  {course.author} · Module ID: {module.moduleId}
+                  {course.levelLabel} · {course.title}
                 </p>
               </div>
 
@@ -1019,7 +1019,7 @@ export function LessonWorkspace({
                           backgroundColor: "var(--elevated)",
                         }}
                       >
-                        <div className="mini-label">AUTHOR SOLUTION &amp; VARIATIONS</div>
+                        <div className="mini-label">SOLUTION &amp; VARIATIONS</div>
                         <MoveTree
                           moves={activeExGame.moves}
                           activeNodeId={null}
