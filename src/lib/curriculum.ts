@@ -6,6 +6,7 @@ import type {
   CourseLevel,
   CourseType,
   DiagramMeta,
+  FeaturedLessonPosition,
   ModuleDetail,
   ModuleKind,
   ModuleSummary,
@@ -754,4 +755,58 @@ export function getModuleDetail(
     diagrams,
     scoring,
   };
+}
+
+/**
+ * Selects verified, interactive lesson exercises directly from ready curriculum modules
+ * for the homepage showcase widget (never hardcoded or fabricated positions).
+ */
+export function getFeaturedLessonPositions(): FeaturedLessonPosition[] {
+  const targets: { courseId: string; moduleId: string; exerciseIdx: number }[] = [
+    { courseId: "core-tactical-motifs", moduleId: "Chapter05_Forks", exerciseIdx: 0 },
+    { courseId: "structured-fundamentals-1", moduleId: "Chapter01_Mating_motifs", exerciseIdx: 1 },
+    { courseId: "deep-calculation-training", moduleId: "Chapter01_Dynamic_and_Static_Positions", exerciseIdx: 0 },
+    { courseId: "core-tactical-motifs", moduleId: "Chapter06_Pins", exerciseIdx: 0 },
+  ];
+
+  const featured: FeaturedLessonPosition[] = [];
+  for (const t of targets) {
+    if (featured.length >= 3) break;
+    const detail = getModuleDetail(t.courseId, t.moduleId);
+    if (!detail) continue;
+
+    const ex =
+      detail.exerciseGames[t.exerciseIdx] ||
+      detail.exerciseGames.find(
+        (g) => g.acceptedLines.length > 0 || g.moves.length > 0
+      );
+    if (!ex) continue;
+
+    const lines =
+      ex.acceptedLines.length > 0
+        ? ex.acceptedLines
+        : [ex.moves.map((m) => m.san)].filter((l) => l.length > 0);
+    if (lines.length === 0) continue;
+
+    featured.push({
+      id: `${detail.course.id}-${detail.module.moduleId}-${ex.id}`,
+      courseId: detail.course.id,
+      courseTitle: detail.course.title,
+      levelLabel: detail.course.levelLabel,
+      moduleId: detail.module.moduleId,
+      moduleTitle: detail.module.title,
+      lessonHref: `/courses/${detail.course.id}/${detail.module.moduleId}`,
+      topicHref: `/courses/${detail.course.id}`,
+      exerciseTitle: ex.event || `${detail.module.title} · Exercise`,
+      fen: ex.initialFen,
+      sideToMove: ex.sideToMove,
+      acceptedLines: lines,
+      prompt:
+        ex.initialComment ||
+        `Find the winning continuation for ${ex.sideToMove === "w" ? "White" : "Black"}.`,
+      points: ex.points,
+    });
+  }
+
+  return featured;
 }

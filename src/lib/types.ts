@@ -141,3 +141,20 @@ export interface ModuleDetail {
   diagrams: DiagramMeta[];
   scoring: ScoringRubric | null;
 }
+
+export interface FeaturedLessonPosition {
+  id: string;
+  courseId: string;
+  courseTitle: string;
+  levelLabel: string;
+  moduleId: string;
+  moduleTitle: string;
+  lessonHref: string;
+  topicHref: string;
+  exerciseTitle: string;
+  fen: string;
+  sideToMove: "w" | "b";
+  acceptedLines: string[][];
+  prompt: string;
+  points: number;
+}
