@@ -38,8 +38,8 @@ export default function HomePage() {
         navAriaLabel="Main"
         navItems={[
           { label: "Skill Ladder", href: "#levels" },
-          { label: "Topics", href: "#curriculum" },
-          { label: "Between Moves", href: "#humor" },
+          { label: "Curriculum", href: "#curriculum" },
+          { label: "Real Moments", href: "#moments" },
           { label: "Workbench", href: intermediateHref },
         ]}
         searchLabel="Search"
@@ -49,63 +49,71 @@ export default function HomePage() {
       />
 
       <main>
-        {/* Asymmetric Split Hero + Live Interactive Warm-Up Board */}
-        <section className="mx-auto max-w-[1160px] px-4 pb-6 pt-7 sm:pt-9">
-          <div className="grid items-center gap-7 lg:grid-cols-[1.15fr_0.85fr]">
+        {/* Balanced 12-Column Editorial Hero + Interactive Board */}
+        <section className="mx-auto max-w-[1180px] px-4 pb-8 pt-8 sm:px-6 lg:pb-10 lg:pt-11">
+          <div className="grid items-center gap-8 lg:grid-cols-12">
             <div
-              className="rounded-2xl border p-6 shadow-[var(--shadow-md)] sm:p-8"
+              className="flex flex-col justify-between rounded-2xl border p-6 shadow-[var(--shadow-md)] sm:p-9 lg:col-span-7"
               style={{
                 backgroundColor: "var(--surface)",
                 borderColor: "var(--border)",
               }}
             >
-              <div className="mb-3 inline-flex items-center gap-2 rounded-md border px-2.5 py-1 text-[11px] font-bold uppercase tracking-wider font-mono-tech" style={{ borderColor: "var(--border)", backgroundColor: "var(--chip)", color: "var(--blue)" }}>
-                <span className="status-dot" />
-                Split-Pane Study Workbench · 4 Skill Tiers
-              </div>
-
-              <h1 className="font-mono-tech text-2xl font-bold leading-tight tracking-tight text-[var(--ink-900)] sm:text-4xl">
-                Study Tactics, Endgames &amp; Master Plans.{" "}
-                <span
-                  className="inline-block rounded-md border px-2 py-0.5 text-[var(--blue)]"
+              <div>
+                <div
+                  className="font-mono-tech mb-4 inline-flex items-center gap-2 rounded-md border px-2.5 py-1 text-[11px] font-bold uppercase tracking-wider"
                   style={{
-                    backgroundColor: "var(--elevated)",
-                    borderColor: "var(--border-strong)",
+                    borderColor: "var(--border)",
+                    backgroundColor: "var(--chip)",
+                    color: "var(--blue)",
                   }}
                 >
-                  Board First.
-                </span>
-              </h1>
+                  <span className="status-dot" />
+                  Split-Pane Study Workbench · Levels 01–04
+                </div>
 
-              <p className="mt-3.5 max-w-xl text-sm leading-relaxed text-[var(--fg2)] sm:text-[15px]">
-                Every topic and chapter launches directly into a full-board 3-pane
-                workbench — navigate moves with arrow keys, test lines against
-                verified variation trees, and progress smoothly from Beginner to
-                Advanced.
-              </p>
+                <h1 className="font-mono-tech text-3xl font-bold leading-[1.18] tracking-tight text-[var(--ink-900)] sm:text-[2.45rem]">
+                  Study Tactics, Endgames &amp; Plans.{" "}
+                  <span
+                    className="inline-block rounded-md border px-2 py-0.5 text-[var(--blue)]"
+                    style={{
+                      backgroundColor: "var(--elevated)",
+                      borderColor: "var(--border-strong)",
+                    }}
+                  >
+                    Board First.
+                  </span>
+                </h1>
 
-              <div className="mt-5 flex flex-wrap items-center gap-3">
-                <Link className="btn-primary-dark" href={latestHref}>
-                  <span>Resume Latest Module</span>
-                  <svg className="ico" viewBox="0 0 24 24">
-                    <path d="M5 12h14m-6-6 6 6-6 6" />
-                  </svg>
-                </Link>
-                <a className="btn-secondary" href="#curriculum">
-                  <svg className="ico" viewBox="0 0 24 24">
-                    <path d="M4 6h16M4 12h16M4 18h10" />
-                  </svg>
-                  <span>Browse Topics</span>
-                </a>
+                <p className="mt-4 max-w-xl text-sm leading-relaxed text-[var(--fg2)] sm:text-[15px]">
+                  Open any level or module directly in a unified full-board workbench:
+                  step through variation trees with keyboard arrows, test calculations
+                  move by move, and track mastery across every stage.
+                </p>
+
+                <div className="mt-6 flex flex-wrap items-center gap-3">
+                  <Link className="btn-primary-dark" href={latestHref}>
+                    <span>Continue Latest Module</span>
+                    <svg className="ico" viewBox="0 0 24 24">
+                      <path d="M5 12h14m-6-6 6 6-6 6" />
+                    </svg>
+                  </Link>
+                  <a className="btn-secondary" href="#curriculum">
+                    <svg className="ico" viewBox="0 0 24 24">
+                      <path d="M4 6h16M4 12h16M4 18h10" />
+                    </svg>
+                    <span>Explore Curriculum</span>
+                  </a>
+                </div>
               </div>
 
-              {/* Compact Studio Metrics */}
+              {/* Clean 3-Column Metrics Strip */}
               <div
-                className="mt-6 grid grid-cols-3 gap-3 border-t pt-4"
+                className="mt-8 grid grid-cols-3 gap-4 border-t pt-5"
                 style={{ borderColor: "var(--divider)" }}
               >
                 <div>
-                  <div className="font-mono-tech text-lg font-bold text-[var(--ink-900)] sm:text-xl">
+                  <div className="font-mono-tech text-xl font-bold text-[var(--ink-900)] sm:text-2xl">
                     {totalReadyModules}
                   </div>
                   <div className="font-mono-tech text-[11px] text-[var(--fg2)]">
@@ -113,29 +121,31 @@ export default function HomePage() {
                   </div>
                 </div>
                 <div>
-                  <div className="font-mono-tech text-lg font-bold text-[var(--ink-900)] sm:text-xl">
+                  <div className="font-mono-tech text-xl font-bold text-[var(--ink-900)] sm:text-2xl">
                     123
                   </div>
                   <div className="font-mono-tech text-[11px] text-[var(--fg2)]">
-                    Endgame Studies
+                    Endgame Positions
                   </div>
                 </div>
                 <div>
-                  <div className="font-mono-tech text-lg font-bold text-[var(--ink-900)] sm:text-xl">
-                    01–04
+                  <div className="font-mono-tech text-xl font-bold text-[var(--ink-900)] sm:text-2xl">
+                    4 Tiers
                   </div>
                   <div className="font-mono-tech text-[11px] text-[var(--fg2)]">
-                    Skill Levels
+                    Progressive Path
                   </div>
                 </div>
               </div>
             </div>
 
-            <HomePuzzleWidget />
+            <div className="mx-auto w-full max-w-[410px] lg:col-span-5 lg:max-w-none">
+              <HomePuzzleWidget />
+            </div>
           </div>
         </section>
 
-        <div className="mx-auto max-w-[1160px] px-4 pb-14">
+        <div className="mx-auto max-w-[1180px] px-4 pb-16 sm:px-6">
           <CourseHubExplorer
             courses={courses}
             totalReady={totalReadyModules}
@@ -146,11 +156,11 @@ export default function HomePage() {
 
           <footer className="footer">
             <span>
-              chess.courses · Structured Chess Study Workbench
+              chess.courses · Progressive Chess Curriculum &amp; Split Workbench
             </span>
             <span className="footer-status">
               <span className="status-dot" />
-              {totalReadyModules} live modules across active skill levels
+              {totalReadyModules} modules live across active skill tiers
             </span>
           </footer>
         </div>
