@@ -20,7 +20,7 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const viewport: Viewport = {
-  themeColor: "#f6ede0",
+  themeColor: "#fdfaf3",
 };
 
 export const metadata: Metadata = {
@@ -44,7 +44,6 @@ export default function RootLayout({
     <html
       lang="en"
       className={`${courierPrime.variable} ${jetbrainsMono.variable}`}
-      suppressHydrationWarning
     >
       <body>
         <LandscapeBackground />

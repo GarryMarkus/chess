@@ -10,81 +10,81 @@
   --font-mono: "Consolas", var(--font-jetbrains-mono), "JetBrains Mono", var(--font-courier-prime), "Courier Prime", "Courier New", ui-monospace, SFMono-Regular, Menlo, monospace;
   --font-code: var(--font-jetbrains-mono), "JetBrains Mono", "Consolas", var(--font-courier-prime), "Courier Prime", ui-monospace, SFMono-Regular, Menlo, monospace;
 
-  /* Warm Birch & Walnut Board Palette */
-  --bg: #f6ede0;
-  --surface: rgba(255, 250, 243, 0.94);
-  --sidebar: #f2e4d0;
-  --elevated: #fbf2e6;
-  --hover: #ecdbc2;
-  --chip: #efe0ca;
-  --divider: #e4cfb2;
-  --border: #d1b28c;
-  --border-strong: #a67a50;
+  /* Bright Sunlit Birch, Terracotta & Walnut Board Palette */
+  --bg: #fdfaf3;
+  --surface: rgba(255, 255, 255, 0.94);
+  --sidebar: #fff8ee;
+  --elevated: #fffbf4;
+  --hover: #faeedc;
+  --chip: #fdf0db;
+  --divider: #f0dfc4;
+  --border: #dfc098;
+  --border-strong: #ba6333;
 
-  --fg1: #2a160c;
-  --fg-body: #3d2214;
-  --fg2: #69442e;
-  --fg3: #8f674e;
+  --fg1: #231309;
+  --fg-body: #371f11;
+  --fg2: #694128;
+  --fg3: #90664a;
   --ink-900: #422617;
-  --fg-inv: #fffaf3;
+  --fg-inv: #ffffff;
 
-  --topbar-glass: rgba(251, 243, 232, 0.9);
-  --modal-scrim: rgba(42, 22, 12, 0.42);
+  --topbar-glass: rgba(255, 253, 249, 0.88);
+  --modal-scrim: rgba(42, 22, 12, 0.36);
 
-  --cp-bg: #fbf2e6;
-  --cp-border: #d9be9b;
-  --cp-bar-track: #e6d2b7;
-  --cp-text: #2a160c;
-  --cp-muted: #69442e;
+  --cp-bg: #fffaf2;
+  --cp-border: #dfc098;
+  --cp-bar-track: #eed9bd;
+  --cp-text: #231309;
+  --cp-muted: #694128;
 
-  /* Board-Derived Terracotta & Botanical Accents */
-  --blue: #ba6333;
-  --blue-soft: rgba(186, 99, 51, 0.14);
-  --math-blue: #ba6333;
-  --math-soft: rgba(186, 99, 51, 0.11);
-  --green: #2f6f44;
-  --green-dot: #3b8753;
-  --green-soft: rgba(47, 111, 68, 0.13);
-  --red: #b83227;
-  --red-soft: rgba(184, 50, 39, 0.12);
-  --orange: #c9722c;
-  --orange-soft: rgba(201, 114, 44, 0.14);
-  --purple: #7d4427;
-  --purple-soft: rgba(125, 68, 39, 0.12);
+  /* Vibrant Terracotta, Emerald & Azure Accents Harmonized with Wood Board */
+  --blue: #c85a20;
+  --blue-soft: rgba(200, 90, 32, 0.13);
+  --math-blue: #c85a20;
+  --math-soft: rgba(200, 90, 32, 0.1);
+  --green: #0f9d58;
+  --green-dot: #10b981;
+  --green-soft: rgba(16, 185, 129, 0.14);
+  --red: #e11d48;
+  --red-soft: rgba(225, 29, 72, 0.12);
+  --orange: #ea8a12;
+  --orange-soft: rgba(234, 138, 18, 0.15);
+  --purple: #2563eb;
+  --purple-soft: rgba(37, 99, 235, 0.12);
 
-  /* Tactile Card Surfaces Harmonized with Wood Board */
-  --card-rose: #faece7;
-  --card-rose-border: #ecc6b8;
-  --card-sage: #edf4eb;
-  --card-sage-border: #c5d8c0;
-  --card-kraft: #f9eedb;
-  --card-kraft-border: #e6cca4;
+  /* Luminous Tactile Card Pastels */
+  --card-rose: #fff0ec;
+  --card-rose-border: #f7c3b2;
+  --card-sage: #ebfbf3;
+  --card-sage-border: #b6ebd1;
+  --card-kraft: #fff6e3;
+  --card-kraft-border: #f3d299;
 
-  --shadow-sm: 0 1px 2px rgba(66, 38, 23, 0.08);
-  --shadow-md: 0 6px 18px rgba(66, 38, 23, 0.11);
-  --shadow-lg: 0 18px 44px rgba(66, 38, 23, 0.18);
+  --shadow-sm: 0 2px 6px rgba(66, 38, 23, 0.06);
+  --shadow-md: 0 8px 24px rgba(66, 38, 23, 0.09);
+  --shadow-lg: 0 18px 46px rgba(66, 38, 23, 0.15);
 
   --r-sm: 6px;
   --r-md: 10px;
   --r-lg: 14px;
   --r-pill: 8px;
 
-  /* Panoramic Sunlit Mountain & Terraced Valley Tokens */
-  --landscape-sky: linear-gradient(180deg, #faf3e8 0%, #f5e5d0 48%, #eccaa6 100%);
-  --landscape-glow: radial-gradient(ellipse 68% 58% at 72% 45%, rgba(238, 201, 157, 0.85), rgba(186, 99, 51, 0.25) 55%, transparent 80%);
-  --landscape-orb: radial-gradient(circle at 38% 36%, #fff6e5 0%, #eec99d 58%, #df9d66 100%);
-  --landscape-orb-shadow: 0 0 64px rgba(238, 201, 157, 0.9), 0 0 120px rgba(186, 99, 51, 0.32);
-  --landscape-ridge-1: #dfb78e;
-  --landscape-ridge-1-end: #cf9c6d;
-  --landscape-ridge-2: #ca7e4e;
-  --landscape-ridge-2-end: #ba6333;
-  --landscape-ridge-3: #994e27;
-  --landscape-ridge-3-end: #75391b;
-  --landscape-ridge-4: #562c17;
+  /* Bright Azure Sky -> Emerald Valley -> Wood Terrace Landscape Tokens */
+  --landscape-sky: linear-gradient(180deg, #bae6fd 0%, #e0f2fe 34%, #fef7e6 68%, #fde3be 100%);
+  --landscape-glow: radial-gradient(ellipse 68% 58% at 74% 38%, rgba(254, 240, 138, 0.78), rgba(253, 186, 116, 0.34) 55%, transparent 82%);
+  --landscape-orb: radial-gradient(circle at 38% 36%, #ffffff 0%, #fef08a 46%, #fbbf24 100%);
+  --landscape-orb-shadow: 0 0 70px rgba(253, 224, 71, 0.9), 0 0 130px rgba(251, 146, 60, 0.42);
+  --landscape-ridge-1: #93c5fd;
+  --landscape-ridge-1-end: #bfdbfe;
+  --landscape-ridge-2: #62b798;
+  --landscape-ridge-2-end: #38886d;
+  --landscape-ridge-3: #e89b5d;
+  --landscape-ridge-3-end: #ba6333;
+  --landscape-ridge-4: #7b3e21;
   --landscape-ridge-4-end: #422617;
-  --landscape-terrace-a: rgba(238, 201, 157, 0.45);
-  --landscape-mist: rgba(246, 237, 224, 0.72);
-  --landscape-veil: linear-gradient(180deg, rgba(246, 237, 224, 0.56) 0%, rgba(246, 237, 224, 0.28) 54%, rgba(66, 38, 23, 0.08) 100%);
+  --landscape-terrace-a: rgba(255, 247, 232, 0.48);
+  --landscape-mist: rgba(254, 243, 226, 0.75);
+  --landscape-veil: linear-gradient(180deg, rgba(255, 253, 249, 0.62) 0%, rgba(255, 253, 249, 0.28) 54%, rgba(255, 249, 240, 0.08) 100%);
 
   /* Compatibility aliases for interactive chess primitives */
   --ga-bg: var(--bg);
@@ -109,76 +109,6 @@
   --ga-topbar-glass: var(--topbar-glass);
   --ga-shadow-sm: var(--shadow-sm);
   --ga-shadow-md: var(--shadow-md);
-}
-
-html.dark {
-  --bg: #170e09;
-  --surface: rgba(34, 21, 14, 0.94);
-  --sidebar: #1d120c;
-  --elevated: #281810;
-  --hover: #362015;
-  --chip: #2d1b12;
-  --divider: #3e2518;
-  --border: #593522;
-  --border-strong: #875234;
-
-  --fg1: #f7e8d4;
-  --fg-body: #edd8be;
-  --fg2: #cba682;
-  --fg3: #9e795a;
-  --ink-900: #eec99d;
-  --fg-inv: #22130b;
-
-  --topbar-glass: rgba(24, 15, 10, 0.9);
-  --modal-scrim: rgba(10, 5, 2, 0.65);
-
-  --cp-bg: #24160e;
-  --cp-border: #593522;
-  --cp-bar-track: #3e2518;
-  --cp-text: #f7e8d4;
-  --cp-muted: #cba682;
-
-  --blue: #e08a56;
-  --blue-soft: rgba(186, 99, 51, 0.24);
-  --math-blue: #e08a56;
-  --math-soft: rgba(224, 138, 86, 0.18);
-  --green: #6bc084;
-  --green-dot: #7ad394;
-  --green-soft: rgba(107, 192, 132, 0.18);
-  --red: #ee7468;
-  --red-soft: rgba(238, 116, 104, 0.18);
-  --orange: #eab06a;
-  --orange-soft: rgba(234, 176, 106, 0.18);
-  --purple: #d8a47f;
-  --purple-soft: rgba(216, 164, 127, 0.18);
-
-  --card-rose: #331e16;
-  --card-rose-border: #633829;
-  --card-sage: #1e2d22;
-  --card-sage-border: #3d5943;
-  --card-kraft: #312316;
-  --card-kraft-border: #66492c;
-
-  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.35);
-  --shadow-md: 0 8px 22px rgba(0, 0, 0, 0.45);
-  --shadow-lg: 0 20px 50px rgba(0, 0, 0, 0.6);
-
-  /* Evening Twilight Walnut Landscape Tokens */
-  --landscape-sky: linear-gradient(180deg, #120a06 0%, #1d110a 52%, #3a1f12 100%);
-  --landscape-glow: radial-gradient(ellipse 68% 58% at 72% 45%, rgba(186, 99, 51, 0.34), rgba(66, 38, 23, 0.2) 58%, transparent 82%);
-  --landscape-orb: radial-gradient(circle at 38% 36%, #fff1dc 0%, #eec99d 64%, #ba6333 100%);
-  --landscape-orb-shadow: 0 0 42px rgba(238, 201, 157, 0.4), 0 0 90px rgba(186, 99, 51, 0.28);
-  --landscape-ridge-1: #5a311c;
-  --landscape-ridge-1-end: #422617;
-  --landscape-ridge-2: #482615;
-  --landscape-ridge-2-end: #33190d;
-  --landscape-ridge-3: #361c10;
-  --landscape-ridge-3-end: #241209;
-  --landscape-ridge-4: #211008;
-  --landscape-ridge-4-end: #140905;
-  --landscape-terrace-a: rgba(238, 201, 157, 0.14);
-  --landscape-mist: rgba(23, 14, 9, 0.62);
-  --landscape-veil: linear-gradient(180deg, rgba(23, 14, 9, 0.42) 0%, rgba(23, 14, 9, 0.18) 54%, rgba(14, 7, 4, 0.34) 100%);
 }
 
 /* Strictly NO Italics anywhere */
@@ -410,12 +340,8 @@ main,
   position: absolute;
   inset: 0;
   pointer-events: none;
-  background: radial-gradient(ellipse 68% 82% at 50% 48%, rgba(251, 242, 230, 0.88) 34%, rgba(246, 237, 224, 0) 100%);
+  background: radial-gradient(ellipse 68% 82% at 50% 48%, rgba(255, 253, 249, 0.88) 38%, rgba(253, 250, 243, 0) 100%);
   z-index: 0;
-}
-
-html.dark .hero-stage::before {
-  background: radial-gradient(ellipse 68% 82% at 50% 48%, rgba(29, 18, 12, 0.86) 34%, rgba(23, 14, 9, 0) 100%);
 }
 
 .pixel-ico {

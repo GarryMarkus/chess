@@ -39,32 +39,7 @@ export function Topbar({
 }: TopbarProps) {
   const [open, setOpen] = useState(false);
   const [query, setQuery] = useState("");
-  const [isDark, setIsDark] = useState(false);
   const inputRef = useRef<HTMLInputElement>(null);
-
-  useEffect(() => {
-    try {
-      const saved = localStorage.getItem("chess-courses:theme");
-      const dark = saved === "dark";
-      document.documentElement.classList.toggle("dark", dark);
-      setIsDark(dark);
-    } catch {
-      // ignore storage failure
-    }
-  }, []);
-
-  function toggleTheme() {
-    setIsDark((prev) => {
-      const next = !prev;
-      document.documentElement.classList.toggle("dark", next);
-      try {
-        localStorage.setItem("chess-courses:theme", next ? "dark" : "light");
-      } catch {
-        // ignore storage failure
-      }
-      return next;
-    });
-  }
 
   useEffect(() => {
     function onKeyDown(e: KeyboardEvent) {
@@ -139,25 +114,6 @@ export function Topbar({
           </nav>
 
           <div className="topbar-actions">
-            <button
-              className="btn-icon"
-              type="button"
-              aria-label={isDark ? "Switch to sunlit study palette" : "Switch to twilight walnut palette"}
-              onClick={toggleTheme}
-              title={isDark ? "Sunlit Birch Theme" : "Twilight Walnut Theme"}
-            >
-              {isDark ? (
-                <svg className="ico" viewBox="0 0 24 24">
-                  <circle cx="12" cy="12" r="4" />
-                  <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
-                </svg>
-              ) : (
-                <svg className="ico" viewBox="0 0 24 24">
-                  <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
-                </svg>
-              )}
-              <span className="hidden sm:inline">{isDark ? "Sunlit" : "Walnut"}</span>
-            </button>
             <button
               id="cmd-open"
               className="btn-icon"
