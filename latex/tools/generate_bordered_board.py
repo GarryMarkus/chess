@@ -10,7 +10,7 @@ import argparse
 from typing import Tuple, Optional
 from PIL import Image, ImageDraw, ImageFont
 
-REPO_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+REPO_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 
 
 def load_font(font_size: int) -> ImageFont.ImageFont:

@@ -13,11 +13,13 @@ import subprocess
 from typing import List, Dict, Optional, Any, Tuple, Union
 import chess.pgn
 
-# Add repo root and docs to path for imports
-REPO_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
+# Add repo root and latex tools/docs to path for imports
+REPO_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..", ".."))
+LATEX_ROOT = os.path.join(REPO_ROOT, "latex")
 sys.path.insert(0, REPO_ROOT)
-sys.path.insert(0, os.path.join(REPO_ROOT, "tools"))
-sys.path.insert(0, os.path.join(REPO_ROOT, "docs"))
+sys.path.insert(0, LATEX_ROOT)
+sys.path.insert(0, os.path.join(LATEX_ROOT, "tools"))
+sys.path.insert(0, os.path.join(LATEX_ROOT, "docs"))
 
 from validate_pgn import validate_single_pgn
 from check_layout import check_layout
@@ -40,6 +42,7 @@ class BaseBuilder:
         part_num: Optional[int] = None,
     ):
         self.repo_root = repo_root or REPO_ROOT
+        self.latex_root = os.path.join(self.repo_root, "latex") if os.path.isdir(os.path.join(self.repo_root, "latex")) else self.repo_root
         self.course_id = course_id
         self.grayscale = grayscale
         self.part_num, self.chapter_num, self._explicit_dir_prefix = self._parse_chapter_spec(chapter_num, part_num)
@@ -59,7 +62,10 @@ class BaseBuilder:
         self.course_type = self.course_config.get("type", "fundamentals")
 
         # Resolve chapter directory (supports ChapterXX_*, PartXX_00_Intro_*, PartXX_GameYY_*, and legacy PartXX_ChapterYY_*)
-        chapters_base = os.path.join(self.repo_root, self.course_config.get("chapters_dir", f"chapters/{self.course_id}"))
+        chapters_cfg = self.course_config.get("chapters_dir", f"latex/chapters/{self.course_id}")
+        chapters_base = os.path.join(self.repo_root, chapters_cfg)
+        if not os.path.exists(chapters_base) and chapters_cfg.startswith("latex/"):
+            chapters_base = os.path.join(self.repo_root, chapters_cfg[len("latex/"):])
         all_dirs = [d for d in sorted(os.listdir(chapters_base)) if os.path.isdir(os.path.join(chapters_base, d))] if os.path.exists(chapters_base) else []
 
         matches: List[str] = []
@@ -328,7 +334,7 @@ class BaseBuilder:
         Renders automatically if any diagram PNG is missing or older than diagrams.json / lichess_exercises.json.
         """
         from render_all_diagrams import render_chapter_diagrams, resolve_chapter_fens
-        config_path = os.path.join(self.repo_root, "templates", "config.json")
+        config_path = os.path.join(self.latex_root, "templates", "config.json")
         with open(config_path, "r", encoding="utf-8") as f:
             config = json.load(f)
 
@@ -379,7 +385,7 @@ class BaseBuilder:
 
         print(f"\n--- Compiling LaTeX Booklet with XeLaTeX: {os.path.basename(self.tex_file)} ---")
         env = os.environ.copy()
-        templates_dir = os.path.join(self.repo_root, "templates")
+        templates_dir = os.path.join(self.latex_root, "templates")
         texinputs = env.get("TEXINPUTS", "")
         env["TEXINPUTS"] = f".;{templates_dir};{texinputs}"
 

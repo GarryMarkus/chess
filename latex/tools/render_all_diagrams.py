@@ -10,8 +10,9 @@ import json
 import time
 from typing import Dict, Optional, List
 
-REPO_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
-sys.path.insert(0, os.path.join(REPO_ROOT, "tools"))
+LATEX_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+REPO_ROOT = os.path.abspath(os.path.join(LATEX_ROOT, ".."))
+sys.path.insert(0, os.path.join(LATEX_ROOT, "tools"))
 
 from render_boards import create_board
 

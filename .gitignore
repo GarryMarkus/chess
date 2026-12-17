@@ -40,22 +40,22 @@ PGN Databse/
 *.run.xml
 
 # Computer vision intermediate crops, squares, scans, and debug images
-tools/squares/
-tools/boards/
-tools/crops/
-tools/piece_templates/*.png
-tools/*.png
-tools/page_check/
-tools/*_source_pages/
-tools/*_pages/
-tools/crops_*/
-tools/ex*_squares/
+latex/tools/squares/
+latex/tools/boards/
+latex/tools/crops/
+latex/tools/piece_templates/*.png
+latex/tools/*.png
+latex/tools/page_check/
+latex/tools/*_source_pages/
+latex/tools/*_pages/
+latex/tools/crops_*/
+latex/tools/ex*_squares/
 test_notation.png
 yusupov_text.txt
 
 # Large uncompressed color diagrams and color PDFs (>100MB; use diagrams_grayscale and *_grayscale.pdf)
-chapters/**/build/diagrams/
-chapters/**/build/source_images/
+latex/chapters/**/build/diagrams/
+latex/chapters/**/build/source_images/
 **/*.pdf
 !**/*_grayscale.pdf
 
@@ -80,6 +80,15 @@ env/
 
 # Logs
 debug.log
+
+# Next.js / Node.js
+node_modules/
+.next/
+out/
+dist/
+next-env.d.ts
+*.tsbuildinfo
+.env*.local
 
 # OS & Editor files
 .DS_Store

@@ -22,11 +22,20 @@ def get_cached_assets(config):
     font_path = config.get('font_path', 'resources/assets/fonts/lmroman10-bold.otf')
 
     # Resolve board path relative to repo root if needed
-    if not os.path.isabs(board_path):
-        repo_root = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
-        resolved_board_path = os.path.join(repo_root, board_path)
-        if os.path.exists(resolved_board_path):
-            board_path = resolved_board_path
+    repo_root = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
+    for attr_val in ("board",):
+        if not os.path.isabs(board_path):
+            resolved_board_path = os.path.join(repo_root, board_path)
+            if os.path.exists(resolved_board_path):
+                board_path = resolved_board_path
+    if not os.path.isabs(pieces_dir):
+        resolved_pieces_dir = os.path.join(repo_root, pieces_dir)
+        if os.path.exists(resolved_pieces_dir):
+            pieces_dir = resolved_pieces_dir
+    if not os.path.isabs(font_path):
+        resolved_font_path = os.path.join(repo_root, font_path)
+        if os.path.exists(resolved_font_path):
+            font_path = resolved_font_path
 
     if board_path not in _board_cache:
         _board_cache[board_path] = Image.open(board_path).convert('RGBA')

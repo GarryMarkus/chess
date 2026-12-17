@@ -45,7 +45,7 @@ def get_builder(
     """
     Factory function returning the appropriate Builder archetype based on course type in courses.json.
     """
-    root = repo_root or os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
+    root = repo_root or os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..", ".."))
     courses_file = os.path.join(root, "courses.json")
 
     with open(courses_file, "r", encoding="utf-8") as f:

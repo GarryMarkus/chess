@@ -5,9 +5,9 @@ import unittest
 import chess
 import chess.pgn
 
-REPO_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
-TOOLS_DIR = os.path.join(REPO_ROOT, "tools")
-DOCS_DIR = os.path.join(REPO_ROOT, "docs")
+REPO_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
+TOOLS_DIR = os.path.join(REPO_ROOT, "latex", "tools")
+DOCS_DIR = os.path.join(REPO_ROOT, "latex", "docs")
 for p in (TOOLS_DIR, DOCS_DIR):
     if p not in sys.path:
         sys.path.insert(0, p)
