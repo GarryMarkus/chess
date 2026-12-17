@@ -61,7 +61,7 @@ export default function HomePage() {
             >
               <div className="mb-3 inline-flex items-center gap-2 rounded-md border px-2.5 py-1 text-[11px] font-bold uppercase tracking-wider font-mono-tech" style={{ borderColor: "var(--border)", backgroundColor: "var(--chip)", color: "var(--blue)" }}>
                 <span className="status-dot" />
-                ChessBase-Style Split Workbench · 4 Skill Tiers
+                Split-Pane Study Workbench · 4 Skill Tiers
               </div>
 
               <h1 className="font-mono-tech text-2xl font-bold leading-tight tracking-tight text-[var(--ink-900)] sm:text-4xl">
