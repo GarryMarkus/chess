@@ -375,7 +375,7 @@ export function CourseHubExplorer({
                             <img
                               src={getTopicImageUrl(course.id)}
                               alt={`${course.title} photograph`}
-                              className="h-full w-full object-cover grayscale contrast-[1.08]"
+                              className="h-full w-full object-cover"
                             />
                           </Link>
 
@@ -535,7 +535,7 @@ export function CourseHubExplorer({
                             <img
                               src={getTopicImageUrl(course.id)}
                               alt={`${course.title} photograph`}
-                              className="aspect-[16/10] w-full object-cover grayscale contrast-[1.08] transition-transform duration-300 hover:scale-[1.03]"
+                              className="aspect-[16/10] w-full object-cover transition-transform duration-300 hover:scale-[1.03]"
                             />
                             <span
                               className={`module-num absolute left-3 top-3 shadow-sm ${
@@ -700,11 +700,11 @@ export function CourseHubExplorer({
               }}
             >
               <div>
-                <div className="border-b bg-[#0e0e0e]" style={{ borderColor: "var(--divider)" }}>
+                <div className="border-b bg-[#0b1020]" style={{ borderColor: "var(--divider)" }}>
                   <img
                     src={assetUrl(card.image)}
                     alt={card.alt}
-                    className="aspect-[16/10] w-full object-cover grayscale contrast-[1.08]"
+                    className="aspect-[16/10] w-full object-cover"
                   />
                 </div>
 
