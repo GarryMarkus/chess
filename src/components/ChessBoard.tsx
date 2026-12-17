@@ -196,7 +196,7 @@ export function ChessBoard({
                     type="button"
                     onClick={() => handleSquareClick(sq)}
                     aria-label={`Square ${sq}`}
-                    className={`relative flex items-center justify-center bg-transparent p-[4%] focus:outline-none ${
+                    className={`relative flex items-center justify-center bg-transparent p-0 focus:outline-none ${
                       interactive ? "cursor-pointer" : "cursor-default"
                     }`}
                   >
@@ -227,9 +227,9 @@ export function ChessBoard({
                       />
                     )}
 
-                    {/* Chess piece PNG from repository bases/ */}
+                    {/* Chess piece PNG sized generously within the square */}
                     {piece && (
-                      <div className="relative z-10 h-[88%] w-[88%]">
+                      <div className="pointer-events-none relative z-10 h-full w-full scale-[1.09]">
                         <ChessPiece type={piece.type} color={piece.color} />
                       </div>
                     )}
