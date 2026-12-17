@@ -1,17 +1,21 @@
-# Chess Booklets & PGN Curriculum Generator
+# chess.courses — Next.js Chess Curriculum & Printable LaTeX Booklets
 
-Welcome to the automated chess curriculum and digital training database generator.
+Interactive Next.js chess training platform backed by tournament-grade PGN archives and structured LaTeX workbook pipelines.
 
-## Documentation & Guidelines
-- [`ARCHITECTURE.md`](ARCHITECTURE.md): Complete system architecture, OOSD component hierarchy, and data flow specifications.
-- [`docs/USAGE.md`](docs/USAGE.md): Quick-start commissioning form and pre-generation checklist.
-- [`docs/ALGORITHM.md`](docs/ALGORITHM.md): Complete technical pipeline (Steps A–F), quality gates, PGN standards, and layout budget.
-- [`docs/TEMPLATE.md`](docs/TEMPLATE.md): Base LaTeX templates and interactive PGN templates with placeholder examples.
-- [`docs/validate_pgn.py`](docs/validate_pgn.py): Standalone automated PGN validation and quality linter.
-- [`My Courses PGN Database/`](My%20Courses%20PGN%20Database/): Master directory of tournament-grade, interactive PGN files.
+## Structure
+- [`src/`](src/): Next.js App Router frontend, interactive SVG chessboard, PGN AST player, tactical exercise trainer, and `fanout.sh`-inspired 8-bit theme.
+- [`courses.json`](courses.json): Central course registry shared by both the web app and LaTeX pipeline.
+- [`My Courses PGN Database/`](My%20Courses%20PGN%20Database/): Canonical PGN source of truth with annotations, variations, and visual board markup (`[%csl]`, `[%cal]`).
+- [`latex/`](latex/): Printable XeLaTeX booklet pipeline, templates, Python curriculum builders, and quality/layout tests.
 
----
+## Getting Started (Web)
+```bash
+npm install
+npm run dev
+```
 
-### Change Log
-- 2026-11-07: Added ARCHITECTURE.md with complete project Mermaid diagram and system specification
-- 2026-10-20: PGN standards added
+## Documentation & LaTeX Pipeline
+- [`latex/ARCHITECTURE.md`](latex/ARCHITECTURE.md): Complete LaTeX/PGN system architecture.
+- [`latex/docs/USAGE.md`](latex/docs/USAGE.md): Quick-start commissioning guide.
+- [`latex/docs/ALGORITHM.md`](latex/docs/ALGORITHM.md): Quality gates, PGN standards, and layout rules.
+- [`latex/docs/validate_pgn.py`](latex/docs/validate_pgn.py): Automated PGN AST validator.
