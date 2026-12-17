@@ -14,14 +14,16 @@ import {
   ChevronLeft,
   ChevronRight,
   Eye,
+  FolderTree,
+  Layers,
   Lightbulb,
   RefreshCw,
   RotateCcw,
   Swords,
 } from "lucide-react";
-import { assetUrl } from "@/lib/assets";
 import type {
   ChessMoveNode,
+  CourseInfo,
   ModuleDetail,
   ParsedGame,
   SquareHighlight,
@@ -38,9 +40,19 @@ import { MoveTree } from "./MoveTree";
 
 interface LessonWorkspaceProps {
   detail: ModuleDetail;
+  allCourses?: CourseInfo[];
   prevModule: { moduleId: string; title: string } | null;
   nextModule: { moduleId: string; title: string } | null;
 }
+
+const STANDARD_FEN = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1";
+
+const LEVEL_GROUPS: { id: CourseInfo["level"]; label: string }[] = [
+  { id: "beginner", label: "Level 01 · Beginner" },
+  { id: "intermediate", label: "Level 02 · Intermediate" },
+  { id: "upper_intermediate", label: "Level 03 · Upper Intermediate" },
+  { id: "advanced", label: "Level 04 · Advanced" },
+];
 
 function flattenMainline(moves: ChessMoveNode[]): ChessMoveNode[] {
   return moves;
@@ -52,6 +64,7 @@ function normalizeSanCompare(san: string): string {
 
 export function LessonWorkspace({
   detail,
+  allCourses = [],
   prevModule,
   nextModule,
 }: LessonWorkspaceProps) {
@@ -60,14 +73,22 @@ export function LessonWorkspace({
 
   const hasTheory = theoryGames.length > 0;
   const hasExercises = exerciseGames.length > 0;
+  const hasAnyContent = hasTheory || hasExercises;
+
   const readyCourseModules = useMemo(
     () => course.modules.filter((m) => m.isReady),
     [course.modules]
   );
 
-  const [tab, setTab] = useState<"theory" | "exercises">(
-    hasTheory ? "theory" : "exercises"
+  // Primary mode: Study | Exercises | Sandbox (when topic is empty/upcoming)
+  const [tab, setTab] = useState<"theory" | "exercises" | "sandbox">(
+    hasTheory ? "theory" : hasExercises ? "exercises" : "sandbox"
   );
+  const [leftPaneTab, setLeftPaneTab] = useState<"navigator" | "topics">("navigator");
+  const [rightPaneTab, setRightPaneTab] = useState<"notation" | "themes" | "rubric">(
+    hasAnyContent ? "notation" : "themes"
+  );
+
   const [selectedTheoryIdx, setSelectedTheoryIdx] = useState(0);
   const [selectedExIdx, setSelectedExIdx] = useState(0);
 
@@ -79,7 +100,7 @@ export function LessonWorkspace({
   // Exercise / Puzzle trainer state
   const activeExGame: ParsedGame | undefined = exerciseGames[selectedExIdx];
   const [puzzleFen, setPuzzleFen] = useState<string>(
-    activeExGame?.initialFen || "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+    activeExGame?.initialFen || STANDARD_FEN
   );
   const [puzzlePlayedSans, setPuzzlePlayedSans] = useState<string[]>([]);
   const [puzzleLastMove, setPuzzleLastMove] = useState<{
@@ -94,7 +115,14 @@ export function LessonWorkspace({
   const [solutionRevealed, setSolutionRevealed] = useState(false);
   const [puzzleOrientation, setPuzzleOrientation] = useState<"w" | "b">("w");
 
-  // Endgame section filter (for basic_endings 123-study catalog)
+  // Sandbox free-play state (used when viewing empty/upcoming topics or exploring freely)
+  const [sandboxHistory, setSandboxHistory] = useState<
+    { fen: string; san: string; from: string; to: string }[]
+  >([{ fen: STANDARD_FEN, san: "", from: "", to: "" }]);
+  const [sandboxStep, setSandboxStep] = useState(0);
+  const [sandboxOrientation, setSandboxOrientation] = useState<"w" | "b">("w");
+
+  // Endgame section filter (for 123-study catalog)
   const [sectionFilter, setSectionFilter] = useState<string>("All");
 
   // Persistent user progress
@@ -199,7 +227,7 @@ export function LessonWorkspace({
   }, [activeNode, mainline]);
 
   useEffect(() => {
-    if (tab !== "theory") return;
+    if (tab !== "theory" && tab !== "sandbox") return;
     const onKey = (e: KeyboardEvent) => {
       if (
         e.target instanceof HTMLInputElement ||
@@ -207,23 +235,33 @@ export function LessonWorkspace({
       ) {
         return;
       }
-      if (e.key === "ArrowLeft") {
-        e.preventDefault();
-        stepPrev();
-      } else if (e.key === "ArrowRight") {
-        e.preventDefault();
-        stepNext();
-      } else if (e.key === "Home") {
-        e.preventDefault();
-        goStart();
-      } else if (e.key === "End") {
-        e.preventDefault();
-        goEnd();
+      if (tab === "theory") {
+        if (e.key === "ArrowLeft") {
+          e.preventDefault();
+          stepPrev();
+        } else if (e.key === "ArrowRight") {
+          e.preventDefault();
+          stepNext();
+        } else if (e.key === "Home") {
+          e.preventDefault();
+          goStart();
+        } else if (e.key === "End") {
+          e.preventDefault();
+          goEnd();
+        }
+      } else if (tab === "sandbox") {
+        if (e.key === "ArrowLeft") {
+          e.preventDefault();
+          setSandboxStep((s) => Math.max(0, s - 1));
+        } else if (e.key === "ArrowRight") {
+          e.preventDefault();
+          setSandboxStep((s) => Math.min(sandboxHistory.length - 1, s + 1));
+        }
       }
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [tab, stepPrev, stepNext, goStart, goEnd]);
+  }, [tab, stepPrev, stepNext, goStart, goEnd, sandboxHistory.length]);
 
   const jumpToFen = (targetFen: string) => {
     const core = targetFen.split(" ").slice(0, 4).join(" ");
@@ -233,6 +271,29 @@ export function LessonWorkspace({
     }
     const found = mainline.find((m) => m.fenAfter.startsWith(core));
     if (found) setActiveNode(found);
+  };
+
+  const handleSandboxMove = (move: {
+    from: string;
+    to: string;
+    promotion?: string;
+    san: string;
+  }) => {
+    const current = sandboxHistory[sandboxStep];
+    const b = new Chess(current.fen);
+    const played = b.move({
+      from: move.from,
+      to: move.to,
+      promotion: move.promotion as "q" | "r" | "b" | "n" | undefined,
+    });
+    if (!played) return;
+    const truncated = sandboxHistory.slice(0, sandboxStep + 1);
+    const next = [
+      ...truncated,
+      { fen: b.fen(), san: played.san, from: played.from, to: played.to },
+    ];
+    setSandboxHistory(next);
+    setSandboxStep(next.length - 1);
   };
 
   const handlePuzzleMove = (move: {
@@ -262,7 +323,9 @@ export function LessonWorkspace({
 
     if (matchingLines.length === 0) {
       setPuzzleFeedback("wrong");
-      setPuzzleMessage(`Not quite (${move.san}). Look closely at the tactical motif and try again.`);
+      setPuzzleMessage(
+        `Not quite (${move.san}). Inspect the tactical motif and try again.`
+      );
       return;
     }
 
@@ -358,7 +421,9 @@ export function LessonWorkspace({
             saveModuleProgress(course.id, module.moduleId, nextProg);
           }
         } else {
-          setPuzzleMessage(`Your turn (${replyBoard.turn() === "w" ? "White" : "Black"} to move).`);
+          setPuzzleMessage(
+            `Your turn (${replyBoard.turn() === "w" ? "White" : "Black"} to move).`
+          );
         }
       } catch {
         // Ignore if user switched exercises
@@ -410,7 +475,7 @@ export function LessonWorkspace({
 
   const studyFen = activeNode
     ? activeNode.fenAfter
-    : activeStudyGame?.initialFen || "8/8/8/8/8/8/8/8 w - - 0 1";
+    : activeStudyGame?.initialFen || STANDARD_FEN;
   const studyLastMove = activeNode
     ? { from: activeNode.from, to: activeNode.to }
     : null;
@@ -424,499 +489,260 @@ export function LessonWorkspace({
     ? activeNode.comment
     : activeStudyGame?.initialComment || "";
 
+  const sandboxEntry = sandboxHistory[sandboxStep] || sandboxHistory[0];
   const totalSolved = Object.keys(progress.solvedExercises).length;
-  const modLabel = `M${String(module.order + 1).padStart(2, "0")}`;
+  const modLabel = module.moduleId === "overview"
+    ? course.levelLabel.toUpperCase()
+    : `M${String(module.order + 1).padStart(2, "0")}`;
 
-  const cmdItems = useMemo(
-    () => [
-      { href: "/", tag: "Hub", title: "All Chess Courses" },
-      { href: `/courses/${course.id}`, tag: "Course", title: `${course.title} Syllabus` },
-      { href: "#workspace", tag: "Section", title: "Interactive Chessboard & Move Tree" },
-      ...(overview.length > 0 || themes.length > 0
-        ? [{ href: "#overview", tag: "Section", title: "Module Overview & Key Themes" }]
-        : []),
-      ...(scoring && scoring.tiers.length > 0
-        ? [{ href: "#rubric", tag: "Section", title: "Scoring Rubric & Mastery Tiers" }]
-        : []),
+  const cmdItems = useMemo(() => {
+    const base = [
+      { href: "/", tag: "Hub", title: "All Skill Levels & Topics" },
+      ...(allCourses.length > 0
+        ? allCourses.map((c) => ({
+            href: `/courses/${c.id}`,
+            tag: c.levelLabel,
+            title: c.title,
+          }))
+        : [{ href: `/courses/${course.id}`, tag: course.levelLabel, title: course.title }]),
       ...readyCourseModules.map((m) => ({
         href: `/courses/${course.id}/${m.moduleId}`,
         tag: `Mod ${String(m.order + 1).padStart(2, "0")}`,
         title: m.title,
       })),
-    ],
-    [course.id, course.title, overview.length, themes.length, scoring, readyCourseModules]
-  );
+    ];
+    return base;
+  }, [allCourses, course.id, course.levelLabel, course.title, readyCourseModules]);
+
+  // Board-level title & turn derived consistently from current mode
+  const activeBoardTitle =
+    tab === "theory" && activeStudyGame
+      ? activeStudyGame.white !== "White" || activeStudyGame.black !== "Black"
+        ? `${activeStudyGame.white} vs. ${activeStudyGame.black}`
+        : activeStudyGame.event
+      : tab === "exercises" && activeExGame
+        ? `Exercise ${selectedExIdx + 1}/${exerciseGames.length} · ${activeExGame.event}`
+        : `${course.title} · Free Analysis Board`;
+
+  const activeBoardFen =
+    tab === "theory" && activeStudyGame
+      ? studyFen
+      : tab === "exercises" && activeExGame
+        ? puzzleFen
+        : sandboxEntry.fen;
+
+  const sideToMoveLabel =
+    activeBoardFen.split(" ")[1] === "b" ? "Black to move" : "White to move";
 
   return (
     <>
       <Topbar
         pillText={modLabel}
         brandHref="/"
-        navAriaLabel="Module"
+        navAriaLabel="Workbench"
         navItems={[
-          { label: "All Courses", href: "/" },
-          { label: "Syllabus", href: `/courses/${course.id}` },
-          { label: "Board", href: "#workspace" },
-          ...(overview.length > 0 || themes.length > 0
-            ? [{ label: "Themes", href: "#overview" }]
+          { label: "All Levels", href: "/" },
+          { label: course.levelLabel, href: "/#curriculum" },
+          ...(prevModule
+            ? [{ label: "Prev Module", href: `/courses/${course.id}/${prevModule.moduleId}` }]
+            : []),
+          ...(nextModule
+            ? [{ label: "Next Module", href: `/courses/${course.id}/${nextModule.moduleId}` }]
             : []),
         ]}
         searchLabel="Jump"
-        searchAriaLabel="Open chapter navigation"
-        cmdPlaceholder="Jump to any section or sibling module..."
+        searchAriaLabel="Open topic or module jump palette"
+        cmdPlaceholder="Jump to any topic, chapter, or module..."
         cmdItems={cmdItems}
       />
 
-      <div className="lesson-shell">
-        <aside className="lesson-sidebar" aria-label="Module Outline">
-          <div className="side-group-title">{modLabel} // OUTLINE</div>
-          <ul className="side-nav">
-            <li>
-              <a href="#header">01 · Module Brief</a>
-            </li>
-            <li>
-              <a href="#workspace">02 · Interactive Board</a>
-            </li>
-            {(overview.length > 0 || themes.length > 0) && (
-              <li>
-                <a href="#overview">03 · Themes &amp; Ideas</a>
-              </li>
+      <div className="cb-workbench">
+        {/* ChessBase Toolbar Ribbon */}
+        <div className="cb-ribbon">
+          <div className="flex min-w-0 flex-wrap items-center gap-2">
+            <span className="meta-chip blue">{course.levelLabel}</span>
+            <Link
+              href={`/courses/${course.id}`}
+              className="font-mono-tech truncate text-xs font-bold text-[var(--fg2)] hover:text-[var(--ink-900)]"
+            >
+              {course.title}
+            </Link>
+            <span className="font-mono-tech text-xs text-[var(--fg3)]">/</span>
+            <span className="font-mono-tech truncate text-xs font-bold text-[var(--ink-900)]">
+              {module.title}
+            </span>
+          </div>
+
+          <div className="flex flex-wrap items-center gap-1.5">
+            {hasTheory && (
+              <button
+                type="button"
+                onClick={() => {
+                  setTab("theory");
+                  setRightPaneTab("notation");
+                }}
+                className={tab === "theory" ? "btn-primary-dark h-8 px-2.5 text-xs" : "btn-secondary h-8 px-2.5 text-xs"}
+              >
+                <BookOpen className="h-3.5 w-3.5" />
+                {module.kind === "game"
+                  ? "Annotated Game"
+                  : module.kind === "endgames"
+                    ? `Studies (${theoryGames.length})`
+                    : `Study (${theoryGames.length})`}
+              </button>
             )}
-            {scoring && scoring.tiers.length > 0 && (
-              <li>
-                <a href="#rubric">04 · Scoring Rubric</a>
-              </li>
+
+            {hasExercises && (
+              <button
+                type="button"
+                onClick={() => {
+                  setTab("exercises");
+                  setRightPaneTab("notation");
+                }}
+                className={tab === "exercises" ? "btn-primary-dark h-8 px-2.5 text-xs" : "btn-secondary h-8 px-2.5 text-xs"}
+              >
+                <Swords className="h-3.5 w-3.5" />
+                Exercises ({totalSolved}/{exerciseGames.length})
+              </button>
             )}
-          </ul>
 
-          <div className="side-group-title">CHECKPOINT</div>
-          <SidebarModuleCheckpoint
-            courseId={course.id}
-            moduleId={module.moduleId}
-            exerciseCount={exerciseGames.length}
-            maxPoints={scoring?.maxPoints || 0}
-          />
-
-          <details className="side-track-details" open>
-            <summary>{course.title.split(":")[0]}</summary>
-            <ul className="side-track-list">
-              {readyCourseModules.map((item) => (
-                <li key={item.moduleId}>
-                  <Link
-                    href={`/courses/${course.id}/${item.moduleId}`}
-                    className={item.moduleId === module.moduleId ? "current" : undefined}
-                  >
-                    {String(item.order + 1).padStart(2, "0")} · {item.title.replace(/^Chapter\s+\d+:\s*/i, "")}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </details>
-        </aside>
-
-        <main className="lesson-main">
-          <nav className="pill-nav" aria-label="Jump to section">
-            <Link href={`/courses/${course.id}`}>Syllabus</Link>
-            <a href="#workspace">Board</a>
-            {(overview.length > 0 || themes.length > 0) && (
-              <a href="#overview">Themes</a>
+            {!hasAnyContent && (
+              <button
+                type="button"
+                onClick={() => setTab("sandbox")}
+                className="btn-primary-dark h-8 px-2.5 text-xs"
+              >
+                <Layers className="h-3.5 w-3.5" />
+                Analysis Board
+              </button>
             )}
-            {scoring && scoring.tiers.length > 0 && (
-              <a href="#rubric">Rubric</a>
+
+            {scoring && scoring.maxPoints > 0 && (
+              <span className="meta-chip">
+                {progress.earnedPoints}/{scoring.maxPoints} pts
+              </span>
             )}
-          </nav>
 
-          {/* Lesson Header Card */}
-          <section id="header" className="lesson-header-card">
-            <div className="flex flex-wrap items-start justify-between gap-3">
-              <div className="space-y-1.5">
-                <div className="meta-row">
-                  <span className="meta-chip blue">
-                    {course.title.split(":")[0]}
-                  </span>
-                  <span className="meta-chip">{module.kind}</span>
-                  {hasTheory && (
-                    <span className="meta-chip">
-                      {theoryGames.length} {module.kind === "game" ? "game" : "studies"}
-                    </span>
-                  )}
-                  {hasExercises && (
-                    <span className="meta-chip">
-                      {exerciseGames.length} exercises
-                    </span>
-                  )}
-                  {module.hasLatexPdf && (
-                    <span className="meta-chip">LaTeX PDF</span>
-                  )}
-                  {progress.completed && (
-                    <span className="meta-chip green">Completed</span>
-                  )}
-                </div>
-
-                <h1>{module.title}</h1>
-                <p className="font-mono-tech text-xs text-[var(--fg2)]">
-                  {course.levelLabel} · {course.title}
-                </p>
-              </div>
-
+            {hasAnyContent && (
               <button
                 type="button"
                 onClick={toggleModuleCompleted}
-                className={progress.completed ? "btn-primary-dark" : "btn-secondary"}
+                className={progress.completed ? "btn-primary-dark h-8 px-2.5 text-xs" : "btn-secondary h-8 px-2.5 text-xs"}
                 style={
                   progress.completed
-                    ? {
-                        background: "var(--green)",
-                        borderColor: "var(--green)",
-                      }
+                    ? { background: "var(--green)", borderColor: "var(--green)" }
                     : undefined
                 }
               >
                 <CheckCircle2 className="h-3.5 w-3.5" />
-                {progress.completed ? "Completed" : "Mark Complete"}
+                {progress.completed ? "Completed" : "Mark Done"}
+              </button>
+            )}
+          </div>
+        </div>
+
+        {/* 3-Pane ChessBase Docked Layout: Left Pane | Full Board Center | Right Pane */}
+        <div className="cb-grid">
+          {/* LEFT PANE: Persistent Topic, Chapter & Study/Exercise Navigator */}
+          <aside className="cb-pane-left" aria-label="Curriculum Navigator">
+            <div className="mb-3 grid grid-cols-2 gap-1 rounded-lg border p-1" style={{ borderColor: "var(--border)", backgroundColor: "var(--surface)" }}>
+              <button
+                type="button"
+                onClick={() => setLeftPaneTab("navigator")}
+                className={`font-mono-tech flex items-center justify-center gap-1.5 rounded px-2 py-1.5 text-[11px] font-bold transition-colors ${
+                  leftPaneTab === "navigator"
+                    ? "bg-[var(--ink-900)] text-[var(--fg-inv)]"
+                    : "text-[var(--fg2)] hover:bg-[var(--hover)]"
+                }`}
+              >
+                <Layers className="h-3 w-3" />
+                This Topic
+              </button>
+              <button
+                type="button"
+                onClick={() => setLeftPaneTab("topics")}
+                className={`font-mono-tech flex items-center justify-center gap-1.5 rounded px-2 py-1.5 text-[11px] font-bold transition-colors ${
+                  leftPaneTab === "topics"
+                    ? "bg-[var(--ink-900)] text-[var(--fg-inv)]"
+                    : "text-[var(--fg2)] hover:bg-[var(--hover)]"
+                }`}
+              >
+                <FolderTree className="h-3 w-3" />
+                All Topics
               </button>
             </div>
 
-            {/* Mode Switcher & Score Strip */}
-            <div
-              className="mt-4 flex flex-wrap items-center justify-between gap-3 border-t pt-3.5"
-              style={{ borderColor: "var(--divider)" }}
-            >
-              <div className="flex flex-wrap items-center gap-2">
-                {hasTheory && (
-                  <button
-                    type="button"
-                    onClick={() => setTab("theory")}
-                    className={tab === "theory" ? "btn-primary-dark" : "btn-secondary"}
-                  >
-                    <BookOpen className="h-3.5 w-3.5" />
-                    {module.kind === "game"
-                      ? "Annotated Game"
-                      : module.kind === "endgames"
-                        ? `Endgame Studies (${theoryGames.length})`
-                        : `Study & Theory (${theoryGames.length})`}
-                  </button>
+            {leftPaneTab === "navigator" ? (
+              <div className="space-y-4">
+                {hasAnyContent && (
+                  <SidebarModuleCheckpoint
+                    courseId={course.id}
+                    moduleId={module.moduleId}
+                    exerciseCount={exerciseGames.length}
+                    maxPoints={scoring?.maxPoints || 0}
+                  />
                 )}
-                {hasExercises && (
-                  <button
-                    type="button"
-                    onClick={() => setTab("exercises")}
-                    className={tab === "exercises" ? "btn-primary-dark" : "btn-secondary"}
-                  >
-                    <Swords className="h-3.5 w-3.5" />
-                    Exercises ({totalSolved}/{exerciseGames.length})
-                  </button>
-                )}
-              </div>
 
-              {scoring && scoring.maxPoints > 0 && (
-                <div className="font-mono-tech flex items-center gap-2 text-xs">
-                  <span className="text-[var(--fg2)]">Score:</span>
-                  <span className="tag blue">
-                    {progress.earnedPoints} / {scoring.maxPoints} pts
-                  </span>
-                </div>
-              )}
-            </div>
-          </section>
-
-          <div className="wavy-divider">
-            {tab === "theory" ? "INTERACTIVE STUDY WORKSPACE" : "TACTICAL EXERCISE TRAINER"}
-          </div>
-
-          {/* Interactive Board + MoveTree / Puzzle Workspace */}
-          <section id="workspace" className="scroll-mt-20">
-            {tab === "theory" && activeStudyGame && (
-              <div className="grid gap-5 lg:grid-cols-[440px_1fr]">
-                {/* Left Column: Board + Playback Controls */}
-                <div className="space-y-4">
-                  <div className="note-section" style={{ marginBottom: 0 }}>
-                    <div className="mb-2.5 flex items-center justify-between">
-                      <span className="meta-chip blue">
-                        {studyFen.split(" ")[1] === "b"
-                          ? "Black to move"
-                          : "White to move"}
-                      </span>
-                      <span className="font-mono-tech text-xs text-[var(--fg2)]">
-                        {activeNode
-                          ? `Move ${activeNode.moveNumber}${activeNode.turn === "b" ? "..." : "."} ${activeNode.san}`
-                          : "Starting Position"}
-                      </span>
+                {/* Active Studies / Examples list when in Study mode */}
+                {tab === "theory" && theoryGames.length > 1 && (
+                  <div className="space-y-1.5">
+                    <div className="side-group-title" style={{ marginLeft: 0 }}>
+                      {module.kind === "endgames"
+                        ? `ENDGAME STUDIES (${filteredTheoryIndices.length})`
+                        : `STUDIES IN MODULE (${theoryGames.length})`}
                     </div>
 
-                    <ChessBoard
-                      fen={studyFen}
-                      orientation={studyOrientation}
-                      interactive={false}
-                      lastMove={studyLastMove}
-                      csl={studyCsl}
-                      cal={studyCal}
-                    />
-
-                    {/* Playback Toolbar */}
-                    <div className="mt-3.5 flex items-center justify-between gap-2">
-                      <div className="flex items-center gap-1.5">
-                        <button
-                          type="button"
-                          onClick={goStart}
-                          aria-label="Start position"
-                          className="fanout-btn-secondary h-9 w-9 p-0"
-                        >
-                          <ChevronFirst className="h-4 w-4" />
-                        </button>
-                        <button
-                          type="button"
-                          onClick={stepPrev}
-                          aria-label="Previous move"
-                          className="fanout-btn-secondary h-9 w-9 p-0"
-                        >
-                          <ChevronLeft className="h-4 w-4" />
-                        </button>
-                        <button
-                          type="button"
-                          onClick={stepNext}
-                          aria-label="Next move"
-                          className="fanout-btn-primary h-9 px-3.5"
-                        >
-                          Next
-                          <ChevronRight className="h-4 w-4" />
-                        </button>
-                        <button
-                          type="button"
-                          onClick={goEnd}
-                          aria-label="Final position"
-                          className="fanout-btn-secondary h-9 w-9 p-0"
-                        >
-                          <ChevronLast className="h-4 w-4" />
-                        </button>
-                      </div>
-
-                      <button
-                        type="button"
-                        onClick={() =>
-                          setStudyOrientation((o) => (o === "w" ? "b" : "w"))
-                        }
-                        className="fanout-btn-secondary h-9 px-3"
-                      >
-                        <RefreshCw className="h-3.5 w-3.5" />
-                        Flip
-                      </button>
-                    </div>
-                    <p className="font-mono-tech mt-2.5 text-[11px] text-[var(--fg3)]">
-                      Tip: Use Left / Right arrow keys to step through moves.
-                    </p>
-                  </div>
-
-                  {module.kind === "game" && diagrams.length > 0 && (
-                    <div className="note-section" style={{ marginBottom: 0 }}>
-                      <div className="mini-label">KEY DIAGRAMS ({diagrams.length})</div>
-                      <div className="flex flex-wrap gap-1.5">
-                        {diagrams.map((d, idx) => (
+                    {module.kind === "endgames" && sections.length > 2 && (
+                      <div className="mb-1.5 flex flex-wrap gap-1">
+                        {sections.map((sec) => (
                           <button
-                            key={d.key}
+                            key={sec}
                             type="button"
-                            onClick={() => jumpToFen(d.fen)}
-                            className="fanout-btn-secondary px-2.5 py-1 text-[11px]"
-                            title={d.source}
+                            onClick={() => {
+                              setSectionFilter(sec);
+                              const firstMatch = theoryGames.findIndex(
+                                (g) => sec === "All" || g.section === sec
+                              );
+                              if (firstMatch !== -1) setSelectedTheoryIdx(firstMatch);
+                            }}
+                            className={`font-mono-tech rounded border px-2 py-0.5 text-[10px] font-bold ${
+                              sectionFilter === sec
+                                ? "border-[var(--ink-900)] bg-[var(--ink-900)] text-[var(--fg-inv)]"
+                                : "border-[var(--border)] bg-[var(--surface)] text-[var(--fg2)] hover:bg-[var(--hover)]"
+                            }`}
                           >
-                            D{idx + 1}: {d.source.replace(/^Position after\s+/i, "")}
+                            {sec}
                           </button>
                         ))}
                       </div>
-                    </div>
-                  )}
-                </div>
-
-                {/* Right Column: Study Selector + Annotation & Move Tree */}
-                <div className="space-y-4">
-                  {theoryGames.length > 1 && (
-                    <div className="note-section" style={{ marginBottom: 0 }}>
-                      {module.kind === "endgames" && sections.length > 2 && (
-                        <div className="track-filter-row" style={{ marginBottom: "0.75rem" }}>
-                          {sections.map((sec) => (
-                            <button
-                              key={sec}
-                              type="button"
-                              onClick={() => {
-                                setSectionFilter(sec);
-                                const firstMatch = theoryGames.findIndex(
-                                  (g) => sec === "All" || g.section === sec
-                                );
-                                if (firstMatch !== -1) setSelectedTheoryIdx(firstMatch);
-                              }}
-                              className={`filter-tab${sectionFilter === sec ? " active" : ""}`}
-                            >
-                              {sec}
-                            </button>
-                          ))}
-                        </div>
-                      )}
-
-                      <div className="mini-label">
-                        {module.kind === "endgames"
-                          ? `SELECT STUDY (${filteredTheoryIndices.length})`
-                          : `EXAMPLES & STUDIES (${theoryGames.length})`}
-                      </div>
-                      <div className="flex max-h-40 flex-wrap gap-1.5 overflow-y-auto pr-1">
-                        {filteredTheoryIndices.map(({ g, idx }) => {
-                          const isSel = idx === selectedTheoryIdx;
-                          return (
-                            <button
-                              key={g.id}
-                              type="button"
-                              onClick={() => setSelectedTheoryIdx(idx)}
-                              className={`${isSel ? "fanout-btn-primary" : "fanout-btn-secondary"} px-2.5 py-1 text-xs`}
-                            >
-                              {module.kind === "endgames"
-                                ? `#${g.round || idx + 1} ${g.topic || g.event}`
-                                : `${idx + 1}. ${g.event.replace(/^[^-]+-\s*/, "")}`}
-                            </button>
-                          );
-                        })}
-                      </div>
-                    </div>
-                  )}
-
-                  <div className="note-section space-y-4" style={{ marginBottom: 0 }}>
-                    <div
-                      className="flex flex-wrap items-start justify-between gap-2 border-b pb-3"
-                      style={{ borderColor: "var(--divider)" }}
-                    >
-                      <div>
-                        <h2 className="font-mono-tech text-base font-bold text-[var(--ink-900)]">
-                          {activeStudyGame.white !== "White" || activeStudyGame.black !== "Black"
-                            ? `${activeStudyGame.white} vs. ${activeStudyGame.black}`
-                            : activeStudyGame.event}
-                        </h2>
-                        <div className="font-mono-tech mt-0.5 text-xs text-[var(--fg2)]">
-                          {[
-                            activeStudyGame.topic,
-                            activeStudyGame.opening,
-                            activeStudyGame.eco,
-                            activeStudyGame.site,
-                            activeStudyGame.date?.replace(".??.??", ""),
-                          ]
-                            .filter(Boolean)
-                            .join(" · ")}
-                        </div>
-                      </div>
-                      {activeStudyGame.result && activeStudyGame.result !== "*" && (
-                        <span className="meta-chip">{activeStudyGame.result}</span>
-                      )}
-                    </div>
-
-                    <div className="callout-box blue">
-                      <div className="callout-head">
-                        {activeNode ? `Commentary (${activeNode.san})` : "Position Introduction"}
-                      </div>
-                      <p className="whitespace-pre-line text-sm leading-relaxed text-[var(--fg-body)]">
-                        {studyComment || "Step through the moves below to inspect every line and sideline."}
-                      </p>
-                    </div>
-
-                    {activeStudyGame.moves.length > 0 && (
-                      <div className="space-y-2">
-                        <div className="mini-label">NOTATION &amp; VARIATIONS</div>
-                        <div className="max-h-[420px] overflow-y-auto pr-1">
-                          <MoveTree
-                            moves={activeStudyGame.moves}
-                            activeNodeId={activeNode?.id || null}
-                            onSelectNode={(n) => setActiveNode(n)}
-                          />
-                        </div>
-                      </div>
                     )}
-                  </div>
-                </div>
-              </div>
-            )}
 
-            {tab === "exercises" && activeExGame && (
-              <div className="grid gap-5 lg:grid-cols-[440px_1fr]">
-                <div className="space-y-4">
-                  <div className="note-section" style={{ marginBottom: 0 }}>
-                    <div className="mb-2.5 flex items-center justify-between gap-2">
-                      <div className="flex items-center gap-2">
-                        <span className="font-mono-tech text-xs font-bold text-[var(--ink-900)]">
-                          Exercise {selectedExIdx + 1} / {exerciseGames.length}
-                        </span>
-                        <span className="meta-chip">
-                          {"★".repeat(Math.max(1, parseInt(activeExGame.stars || "1", 10)))} ·{" "}
-                          {activeExGame.points} pt{activeExGame.points === 1 ? "" : "s"}
-                        </span>
-                      </div>
-                      <span className="meta-chip blue">
-                        {puzzleFen.split(" ")[1] === "b" ? "Black to move" : "White to move"}
-                      </span>
-                    </div>
-
-                    <ChessBoard
-                      fen={puzzleFen}
-                      orientation={puzzleOrientation}
-                      interactive={puzzleFeedback !== "correct"}
-                      onMove={handlePuzzleMove}
-                      lastMove={puzzleLastMove}
-                      csl={[
-                        ...hintHighlights,
-                        ...(puzzlePlayedSans.length === 0 ? activeExGame.initialCsl : []),
-                      ]}
-                      cal={
-                        puzzlePlayedSans.length === 0 && solutionRevealed
-                          ? activeExGame.initialCal
-                          : []
-                      }
-                      feedbackState={puzzleFeedback}
-                    />
-
-                    <div className="mt-3.5 flex flex-wrap items-center justify-between gap-2">
-                      <div className="flex flex-wrap items-center gap-1.5">
+                    <div className="max-h-56 space-y-0.5 overflow-y-auto pr-1">
+                      {filteredTheoryIndices.map(({ g, idx }) => (
                         <button
+                          key={g.id}
                           type="button"
-                          onClick={() => setHintActive(true)}
-                          disabled={puzzleFeedback === "correct"}
-                          className="fanout-btn-secondary h-9 px-3 disabled:opacity-45"
+                          onClick={() => setSelectedTheoryIdx(idx)}
+                          className={`cb-list-item${idx === selectedTheoryIdx ? " active" : ""}`}
                         >
-                          <Lightbulb className="h-3.5 w-3.5" />
-                          Hint
+                          <span className="truncate">
+                            {module.kind === "endgames"
+                              ? `#${g.round || idx + 1} ${g.topic || g.event}`
+                              : `${idx + 1}. ${g.event.replace(/^[^-]+-\s*/, "")}`}
+                          </span>
                         </button>
-                        <button
-                          type="button"
-                          onClick={() => setSolutionRevealed((v) => !v)}
-                          className="fanout-btn-secondary h-9 px-3"
-                        >
-                          <Eye className="h-3.5 w-3.5" />
-                          {solutionRevealed ? "Hide" : "Solution"}
-                        </button>
-                        <button
-                          type="button"
-                          onClick={resetCurrentExercise}
-                          className="fanout-btn-secondary h-9 px-3"
-                        >
-                          <RotateCcw className="h-3.5 w-3.5" />
-                          Retry
-                        </button>
-                      </div>
-
-                      <button
-                        type="button"
-                        onClick={() =>
-                          setPuzzleOrientation((o) => (o === "w" ? "b" : "w"))
-                        }
-                        className="fanout-btn-secondary h-9 px-3"
-                      >
-                        <RefreshCw className="h-3.5 w-3.5" />
-                        Flip
-                      </button>
+                      ))}
                     </div>
                   </div>
-                </div>
+                )}
 
-                <div className="space-y-4">
-                  <div className="note-section" style={{ marginBottom: 0 }}>
-                    <div className="mini-label">
-                      EXERCISE MAP ({totalSolved}/{exerciseGames.length} SOLVED)
+                {/* Exercise selector list in Left Pane when in Exercises mode */}
+                {tab === "exercises" && exerciseGames.length > 0 && (
+                  <div className="space-y-1.5">
+                    <div className="side-group-title" style={{ marginLeft: 0 }}>
+                      EXERCISES ({totalSolved}/{exerciseGames.length} SOLVED)
                     </div>
-                    <div className="grid grid-cols-5 gap-1.5 sm:grid-cols-6 md:grid-cols-9">
+                    <div className="grid grid-cols-5 gap-1">
                       {exerciseGames.map((ex, idx) => {
                         const isSolved = Boolean(progress.solvedExercises[ex.id]);
                         const isCurr = idx === selectedExIdx;
@@ -925,7 +751,7 @@ export function LessonWorkspace({
                             key={ex.id}
                             type="button"
                             onClick={() => setSelectedExIdx(idx)}
-                            className={`font-mono-tech flex h-8 items-center justify-center rounded-md border text-xs font-bold transition-colors ${
+                            className={`font-mono-tech flex h-8 items-center justify-center rounded border text-xs font-bold transition-colors ${
                               isCurr
                                 ? "border-[var(--ink-900)] bg-[var(--ink-900)] text-[var(--fg-inv)]"
                                 : isSolved
@@ -939,14 +765,494 @@ export function LessonWorkspace({
                       })}
                     </div>
                   </div>
+                )}
 
-                  <div className="note-section space-y-4" style={{ marginBottom: 0 }}>
-                    <div className="flex items-start justify-between gap-2">
+                {/* Chapters / Sections within current Topic */}
+                <div className="space-y-1.5">
+                  <div className="side-group-title" style={{ marginLeft: 0 }}>
+                    CHAPTERS ({readyCourseModules.length}/{course.modules.length || 0})
+                  </div>
+
+                  {course.modules.length === 0 ? (
+                    <div
+                      className="rounded-lg border p-3 text-xs text-[var(--fg2)]"
+                      style={{ borderColor: "var(--border)", backgroundColor: "var(--surface)" }}
+                    >
+                      <div className="font-mono-tech font-bold text-[var(--ink-900)]">
+                        Empty Category
+                      </div>
+                      <p className="mt-1 leading-relaxed">
+                        {course.description}
+                      </p>
+                    </div>
+                  ) : (
+                    <div className="space-y-0.5">
+                      {course.modules.map((item) => {
+                        const isCurr = item.moduleId === module.moduleId;
+                        if (!item.isReady) {
+                          return (
+                            <div key={item.moduleId} className="cb-list-item queued">
+                              <span className="truncate">
+                                {String(item.order + 1).padStart(2, "0")} ·{" "}
+                                {item.title.replace(/^Chapter\s+\d+:\s*/i, "")}
+                              </span>
+                              <span className="shrink-0 text-[10px] text-[var(--fg3)]">
+                                QUEUED
+                              </span>
+                            </div>
+                          );
+                        }
+                        return (
+                          <Link
+                            key={item.moduleId}
+                            href={`/courses/${course.id}/${item.moduleId}`}
+                            className={`cb-list-item${isCurr ? " active" : ""}`}
+                          >
+                            <span className="truncate">
+                              {String(item.order + 1).padStart(2, "0")} ·{" "}
+                              {item.title.replace(/^Chapter\s+\d+:\s*/i, "")}
+                            </span>
+                            <span className="shrink-0 text-[10px] text-[var(--blue)]">
+                              {isCurr ? "OPEN" : "GO"}
+                            </span>
+                          </Link>
+                        );
+                      })}
+                    </div>
+                  )}
+                </div>
+              </div>
+            ) : (
+              /* Cross-level Topic Switcher */
+              <div className="space-y-4">
+                {LEVEL_GROUPS.map((grp) => {
+                  const grpCourses = allCourses.filter((c) => c.level === grp.id);
+                  if (grpCourses.length === 0) return null;
+                  return (
+                    <div key={grp.id} className="space-y-1">
+                      <div className="side-group-title" style={{ marginLeft: 0 }}>
+                        {grp.label}
+                      </div>
+                      {grpCourses.map((c) => {
+                        const readyCount = c.modules.filter((m) => m.isReady).length;
+                        return (
+                          <Link
+                            key={c.id}
+                            href={`/courses/${c.id}`}
+                            className={`cb-list-item${c.id === course.id ? " active" : ""}`}
+                          >
+                            <span className="truncate">{c.title}</span>
+                            <span className="shrink-0 text-[10px] text-[var(--fg3)]">
+                              {c.isPlaceholder
+                                ? "EMPTY"
+                                : `${readyCount}/${c.totalChapters}`}
+                            </span>
+                          </Link>
+                        );
+                      })}
+                    </div>
+                  );
+                })}
+              </div>
+            )}
+          </aside>
+
+          {/* CENTER PANE: Full-Viewport Wooden Chessboard + Transport Bar */}
+          <section className="cb-pane-center" aria-label="Full Chessboard View">
+            <div className="cb-board-stage">
+              {/* Board Header Bar (Player/Study Header + Side-to-Move Chip) */}
+              <div
+                className="flex flex-wrap items-center justify-between gap-2 rounded-lg border px-3 py-2 shadow-[var(--shadow-sm)]"
+                style={{
+                  borderColor: "var(--border)",
+                  backgroundColor: "var(--surface)",
+                }}
+              >
+                <div className="min-w-0 flex-1">
+                  <div className="font-mono-tech truncate text-xs font-bold text-[var(--ink-900)]">
+                    {activeBoardTitle}
+                  </div>
+                  <div className="font-mono-tech truncate text-[11px] text-[var(--fg2)]">
+                    {tab === "theory" && activeStudyGame
+                      ? activeNode
+                        ? `Move ${activeNode.moveNumber}${activeNode.turn === "b" ? "..." : "."} ${activeNode.san}`
+                        : "Starting Position"
+                      : tab === "exercises" && activeExGame
+                        ? `${"★".repeat(Math.max(1, parseInt(activeExGame.stars || "1", 10)))} · ${activeExGame.points} pt${activeExGame.points === 1 ? "" : "s"}`
+                        : "Click a piece and square to test variations"}
+                  </div>
+                </div>
+                <span className="meta-chip blue shrink-0">{sideToMoveLabel}</span>
+              </div>
+
+              {/* Full Chessboard using Repo Wood & Piece Sprites */}
+              {tab === "theory" && activeStudyGame && (
+                <ChessBoard
+                  fen={studyFen}
+                  orientation={studyOrientation}
+                  interactive={false}
+                  lastMove={studyLastMove}
+                  csl={studyCsl}
+                  cal={studyCal}
+                  maxSizePx={680}
+                />
+              )}
+
+              {tab === "exercises" && activeExGame && (
+                <ChessBoard
+                  fen={puzzleFen}
+                  orientation={puzzleOrientation}
+                  interactive={puzzleFeedback !== "correct"}
+                  onMove={handlePuzzleMove}
+                  lastMove={puzzleLastMove}
+                  csl={[
+                    ...hintHighlights,
+                    ...(puzzlePlayedSans.length === 0 ? activeExGame.initialCsl : []),
+                  ]}
+                  cal={
+                    puzzlePlayedSans.length === 0 && solutionRevealed
+                      ? activeExGame.initialCal
+                      : []
+                  }
+                  feedbackState={puzzleFeedback}
+                  maxSizePx={680}
+                />
+              )}
+
+              {tab === "sandbox" && (
+                <ChessBoard
+                  fen={sandboxEntry.fen}
+                  orientation={sandboxOrientation}
+                  interactive={true}
+                  onMove={handleSandboxMove}
+                  lastMove={
+                    sandboxEntry.from
+                      ? { from: sandboxEntry.from, to: sandboxEntry.to }
+                      : null
+                  }
+                  maxSizePx={680}
+                />
+              )}
+
+              {/* ChessBase Transport Controls Bar */}
+              <div
+                className="flex flex-wrap items-center justify-between gap-2 rounded-lg border px-3 py-2 shadow-[var(--shadow-sm)]"
+                style={{
+                  borderColor: "var(--border)",
+                  backgroundColor: "var(--surface)",
+                }}
+              >
+                {tab === "theory" && activeStudyGame && (
+                  <>
+                    <div className="flex items-center gap-1.5">
+                      <button
+                        type="button"
+                        onClick={goStart}
+                        aria-label="Start position"
+                        className="fanout-btn-secondary h-8 w-8 p-0"
+                      >
+                        <ChevronFirst className="h-4 w-4" />
+                      </button>
+                      <button
+                        type="button"
+                        onClick={stepPrev}
+                        aria-label="Previous move"
+                        className="fanout-btn-secondary h-8 w-8 p-0"
+                      >
+                        <ChevronLeft className="h-4 w-4" />
+                      </button>
+                      <button
+                        type="button"
+                        onClick={stepNext}
+                        aria-label="Next move"
+                        className="fanout-btn-primary h-8 px-3 text-xs"
+                      >
+                        Next
+                        <ChevronRight className="h-4 w-4" />
+                      </button>
+                      <button
+                        type="button"
+                        onClick={goEnd}
+                        aria-label="Final position"
+                        className="fanout-btn-secondary h-8 w-8 p-0"
+                      >
+                        <ChevronLast className="h-4 w-4" />
+                      </button>
+                    </div>
+
+                    <div className="flex items-center gap-1.5">
+                      <span className="font-mono-tech hidden text-[11px] text-[var(--fg3)] sm:inline">
+                        ←/→ keys
+                      </span>
+                      <button
+                        type="button"
+                        onClick={() =>
+                          setStudyOrientation((o) => (o === "w" ? "b" : "w"))
+                        }
+                        className="fanout-btn-secondary h-8 px-2.5 text-xs"
+                      >
+                        <RefreshCw className="h-3.5 w-3.5" />
+                        Flip
+                      </button>
+                    </div>
+                  </>
+                )}
+
+                {tab === "exercises" && activeExGame && (
+                  <>
+                    <div className="flex flex-wrap items-center gap-1.5">
+                      <button
+                        type="button"
+                        onClick={() => setHintActive(true)}
+                        disabled={puzzleFeedback === "correct"}
+                        className="fanout-btn-secondary h-8 px-2.5 text-xs disabled:opacity-45"
+                      >
+                        <Lightbulb className="h-3.5 w-3.5" />
+                        Hint
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => setSolutionRevealed((v) => !v)}
+                        className="fanout-btn-secondary h-8 px-2.5 text-xs"
+                      >
+                        <Eye className="h-3.5 w-3.5" />
+                        {solutionRevealed ? "Hide" : "Solution"}
+                      </button>
+                      <button
+                        type="button"
+                        onClick={resetCurrentExercise}
+                        className="fanout-btn-secondary h-8 px-2.5 text-xs"
+                      >
+                        <RotateCcw className="h-3.5 w-3.5" />
+                        Retry
+                      </button>
+                    </div>
+
+                    <div className="flex items-center gap-1.5">
+                      <button
+                        type="button"
+                        disabled={selectedExIdx === 0}
+                        onClick={() => setSelectedExIdx((i) => Math.max(0, i - 1))}
+                        className="fanout-btn-secondary h-8 px-2 text-xs disabled:opacity-40"
+                        aria-label="Previous exercise"
+                      >
+                        <ArrowLeft className="h-3.5 w-3.5" />
+                      </button>
+                      <button
+                        type="button"
+                        disabled={selectedExIdx >= exerciseGames.length - 1}
+                        onClick={() =>
+                          setSelectedExIdx((i) =>
+                            Math.min(exerciseGames.length - 1, i + 1)
+                          )
+                        }
+                        className="fanout-btn-primary h-8 px-2.5 text-xs disabled:opacity-40"
+                        aria-label="Next exercise"
+                      >
+                        Next Ex
+                        <ArrowRight className="h-3.5 w-3.5" />
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() =>
+                          setPuzzleOrientation((o) => (o === "w" ? "b" : "w"))
+                        }
+                        className="fanout-btn-secondary h-8 px-2.5 text-xs"
+                      >
+                        <RefreshCw className="h-3.5 w-3.5" />
+                      </button>
+                    </div>
+                  </>
+                )}
+
+                {tab === "sandbox" && (
+                  <>
+                    <div className="flex items-center gap-1.5">
+                      <button
+                        type="button"
+                        disabled={sandboxStep === 0}
+                        onClick={() => setSandboxStep((s) => Math.max(0, s - 1))}
+                        className="fanout-btn-secondary h-8 px-2.5 text-xs disabled:opacity-40"
+                      >
+                        <ChevronLeft className="h-4 w-4" />
+                        Back
+                      </button>
+                      <button
+                        type="button"
+                        disabled={sandboxStep >= sandboxHistory.length - 1}
+                        onClick={() =>
+                          setSandboxStep((s) =>
+                            Math.min(sandboxHistory.length - 1, s + 1)
+                          )
+                        }
+                        className="fanout-btn-secondary h-8 px-2.5 text-xs disabled:opacity-40"
+                      >
+                        Forward
+                        <ChevronRight className="h-4 w-4" />
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => {
+                          setSandboxHistory([
+                            { fen: STANDARD_FEN, san: "", from: "", to: "" },
+                          ]);
+                          setSandboxStep(0);
+                        }}
+                        className="fanout-btn-secondary h-8 px-2.5 text-xs"
+                      >
+                        <RotateCcw className="h-3.5 w-3.5" />
+                        Reset
+                      </button>
+                    </div>
+                    <button
+                      type="button"
+                      onClick={() =>
+                        setSandboxOrientation((o) => (o === "w" ? "b" : "w"))
+                      }
+                      className="fanout-btn-secondary h-8 px-2.5 text-xs"
+                    >
+                      <RefreshCw className="h-3.5 w-3.5" />
+                      Flip
+                    </button>
+                  </>
+                )}
+              </div>
+            </div>
+          </section>
+
+          {/* RIGHT PANE: Notation Sheet, Commentary, Themes & Scoring Rubric */}
+          <aside className="cb-pane-right" aria-label="Notation and Study Commentary">
+            {/* Right-Pane Inspector Tabs */}
+            <div
+              className="mb-3 grid grid-cols-3 gap-1 rounded-lg border p-1"
+              style={{ borderColor: "var(--border)", backgroundColor: "var(--elevated)" }}
+            >
+              <button
+                type="button"
+                onClick={() => setRightPaneTab("notation")}
+                className={`font-mono-tech rounded px-2 py-1.5 text-[11px] font-bold transition-colors ${
+                  rightPaneTab === "notation"
+                    ? "bg-[var(--ink-900)] text-[var(--fg-inv)]"
+                    : "text-[var(--fg2)] hover:bg-[var(--hover)]"
+                }`}
+              >
+                Notation
+              </button>
+              <button
+                type="button"
+                onClick={() => setRightPaneTab("themes")}
+                className={`font-mono-tech rounded px-2 py-1.5 text-[11px] font-bold transition-colors ${
+                  rightPaneTab === "themes"
+                    ? "bg-[var(--ink-900)] text-[var(--fg-inv)]"
+                    : "text-[var(--fg2)] hover:bg-[var(--hover)]"
+                }`}
+              >
+                Themes
+              </button>
+              <button
+                type="button"
+                onClick={() => setRightPaneTab("rubric")}
+                className={`font-mono-tech rounded px-2 py-1.5 text-[11px] font-bold transition-colors ${
+                  rightPaneTab === "rubric"
+                    ? "bg-[var(--ink-900)] text-[var(--fg-inv)]"
+                    : "text-[var(--fg2)] hover:bg-[var(--hover)]"
+                }`}
+              >
+                Rubric
+              </button>
+            </div>
+
+            {rightPaneTab === "notation" && (
+              <div className="space-y-3.5">
+                {tab === "theory" && activeStudyGame && (
+                  <>
+                    {/* Metadata strip */}
+                    <div
+                      className="border-b pb-2.5"
+                      style={{ borderColor: "var(--divider)" }}
+                    >
+                      <div className="flex items-start justify-between gap-2">
+                        <h2 className="font-mono-tech text-sm font-bold text-[var(--ink-900)]">
+                          {activeBoardTitle}
+                        </h2>
+                        {activeStudyGame.result && activeStudyGame.result !== "*" && (
+                          <span className="meta-chip shrink-0">{activeStudyGame.result}</span>
+                        )}
+                      </div>
+                      <div className="font-mono-tech mt-0.5 text-[11px] text-[var(--fg2)]">
+                        {[
+                          activeStudyGame.topic,
+                          activeStudyGame.opening,
+                          activeStudyGame.eco,
+                          activeStudyGame.site,
+                          activeStudyGame.date?.replace(".??.??", ""),
+                        ]
+                          .filter(Boolean)
+                          .join(" · ")}
+                      </div>
+                    </div>
+
+                    {/* Commentary Callout */}
+                    <div className="callout-box blue" style={{ margin: 0 }}>
+                      <div className="callout-head">
+                        {activeNode ? `Move ${activeNode.san} Commentary` : "Position Notes"}
+                      </div>
+                      <p className="whitespace-pre-line text-xs leading-relaxed text-[var(--fg-body)] sm:text-[13px]">
+                        {studyComment || "Step through moves below or click any move in the notation tree."}
+                      </p>
+                    </div>
+
+                    {/* Key Diagrams jump chips */}
+                    {module.kind === "game" && diagrams.length > 0 && (
+                      <div className="space-y-1.5">
+                        <div className="mini-label">KEY DIAGRAMS ({diagrams.length})</div>
+                        <div className="flex flex-wrap gap-1">
+                          {diagrams.map((d, idx) => (
+                            <button
+                              key={d.key}
+                              type="button"
+                              onClick={() => jumpToFen(d.fen)}
+                              className="fanout-btn-secondary px-2 py-1 text-[10px]"
+                              title={d.source}
+                            >
+                              D{idx + 1}: {d.source.replace(/^Position after\s+/i, "")}
+                            </button>
+                          ))}
+                        </div>
+                      </div>
+                    )}
+
+                    {/* ChessBase-style Clickable Notation Sheet */}
+                    {activeStudyGame.moves.length > 0 && (
+                      <div
+                        className="rounded-lg border p-3"
+                        style={{
+                          borderColor: "var(--divider)",
+                          backgroundColor: "var(--surface)",
+                        }}
+                      >
+                        <div className="mini-label mb-1.5">GAME NOTATION &amp; VARIATIONS</div>
+                        <MoveTree
+                          moves={activeStudyGame.moves}
+                          activeNodeId={activeNode?.id || null}
+                          onSelectNode={(n) => setActiveNode(n)}
+                        />
+                      </div>
+                    )}
+                  </>
+                )}
+
+                {tab === "exercises" && activeExGame && (
+                  <>
+                    <div
+                      className="flex items-start justify-between gap-2 border-b pb-2.5"
+                      style={{ borderColor: "var(--divider)" }}
+                    >
                       <div>
-                        <h2 className="font-mono-tech text-base font-bold text-[var(--ink-900)]">
+                        <h2 className="font-mono-tech text-sm font-bold text-[var(--ink-900)]">
                           {activeExGame.event}
                         </h2>
-                        <p className="font-mono-tech text-xs text-[var(--fg2)]">
+                        <p className="font-mono-tech mt-0.5 text-[11px] text-[var(--fg2)]">
                           {[
                             activeExGame.white !== "White" || activeExGame.black !== "Black"
                               ? `${activeExGame.white} vs. ${activeExGame.black}`
@@ -958,17 +1264,16 @@ export function LessonWorkspace({
                             .join(" · ")}
                         </p>
                       </div>
-
                       {progress.solvedExercises[activeExGame.id] && (
                         <span className="tag live">SOLVED</span>
                       )}
                     </div>
 
-                    <div className="callout-box">
+                    <div className="callout-box" style={{ margin: 0 }}>
                       <div className="callout-head">Task Prompt</div>
-                      <p className="text-sm leading-relaxed text-[var(--fg-body)]">
+                      <p className="text-xs leading-relaxed text-[var(--fg-body)] sm:text-[13px]">
                         {activeExGame.initialComment ||
-                          `Find the winning continuation for ${
+                          `Find the strongest continuation for ${
                             activeExGame.sideToMove === "w" ? "White" : "Black"
                           }.`}
                       </p>
@@ -976,7 +1281,7 @@ export function LessonWorkspace({
 
                     {puzzleMessage && (
                       <div
-                        className="font-mono-tech rounded-lg border px-3.5 py-2.5 text-xs font-bold"
+                        className="font-mono-tech rounded-lg border px-3 py-2 text-xs font-bold"
                         style={{
                           borderColor:
                             puzzleFeedback === "correct"
@@ -1013,7 +1318,7 @@ export function LessonWorkspace({
 
                     {(solutionRevealed || puzzleFeedback === "correct") && (
                       <div
-                        className="space-y-2 rounded-lg border p-3.5"
+                        className="space-y-1.5 rounded-lg border p-3"
                         style={{
                           borderColor: "var(--divider)",
                           backgroundColor: "var(--elevated)",
@@ -1030,174 +1335,186 @@ export function LessonWorkspace({
                         />
                       </div>
                     )}
+                  </>
+                )}
 
-                    <div
-                      className="flex items-center justify-between border-t pt-3"
-                      style={{ borderColor: "var(--divider)" }}
-                    >
-                      <button
-                        type="button"
-                        disabled={selectedExIdx === 0}
-                        onClick={() => setSelectedExIdx((i) => Math.max(0, i - 1))}
-                        className="fanout-btn-secondary h-8 px-3 text-xs disabled:opacity-40"
-                      >
-                        <ArrowLeft className="h-3.5 w-3.5" />
-                        Prev Exercise
-                      </button>
-                      <button
-                        type="button"
-                        disabled={selectedExIdx >= exerciseGames.length - 1}
-                        onClick={() =>
-                          setSelectedExIdx((i) =>
-                            Math.min(exerciseGames.length - 1, i + 1)
-                          )
-                        }
-                        className="fanout-btn-primary h-8 px-3 text-xs disabled:opacity-40"
-                      >
-                        Next Exercise
-                        <ArrowRight className="h-3.5 w-3.5" />
-                      </button>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            )}
-          </section>
-
-          {/* Module Overview & Themes Card */}
-          {(overview.length > 0 || themes.length > 0) && (
-            <section id="overview" className="note-section mt-6">
-              <div className="note-section-head">
-                <span className="sec-num">03</span>
-                <img
-                  className="pixel-ico"
-                  src={assetUrl("/images/pixel-icon-book.svg")}
-                  alt=""
-                  aria-hidden="true"
-                />
-                <span>Key Themes &amp; Study Notes</span>
-              </div>
-
-              {overview.length > 0 && (
-                <div className="space-y-2.5">
-                  {overview.map((p, idx) => (
-                    <p key={idx} className="text-sm leading-relaxed text-[var(--fg-body)]">
-                      {p}
-                    </p>
-                  ))}
-                </div>
-              )}
-
-              {themes.length > 0 && (
-                <div className="compare-grid mt-3">
-                  {themes.map((t, idx) => (
-                    <div key={idx} className="compare-card">
-                      <h3 className="font-mono-tech text-xs font-bold text-[var(--ink-900)]">
-                        {t.title}
-                      </h3>
-                      <p className="mt-1 text-xs leading-relaxed text-[var(--fg2)]">
-                        {t.body}
+                {tab === "sandbox" && (
+                  <>
+                    <div className="callout-box blue" style={{ margin: 0 }}>
+                      <div className="callout-head">{course.levelLabel} · {course.title}</div>
+                      <p className="text-xs leading-relaxed text-[var(--fg-body)]">
+                        {course.description}
                       </p>
                     </div>
-                  ))}
-                </div>
-              )}
-            </section>
-          )}
 
-          {/* Scoring Rubric Card */}
-          {scoring && scoring.tiers.length > 0 && (
-            <section id="rubric" className="note-section">
-              <div className="note-section-head">
-                <span className="sec-num">04</span>
-                <img
-                  className="pixel-ico"
-                  src={assetUrl("/images/pixel-icon-spark.svg")}
-                  alt=""
-                  aria-hidden="true"
-                />
-                <span>Scoring Rubric (Max {scoring.maxPoints} pts)</span>
-              </div>
-
-              <div className="space-y-2">
-                {scoring.tiers.map((tier, idx) => {
-                  const achieved =
-                    tier.minPoints !== null && progress.earnedPoints >= tier.minPoints;
-                  return (
                     <div
-                      key={idx}
-                      className="flex flex-wrap items-baseline justify-between gap-3 rounded-lg border px-3.5 py-2.5 text-xs"
+                      className="rounded-lg border p-3"
                       style={{
-                        borderColor: achieved ? "var(--green)" : "var(--divider)",
-                        backgroundColor: achieved ? "var(--green-soft)" : "var(--elevated)",
+                        borderColor: "var(--divider)",
+                        backgroundColor: "var(--surface)",
                       }}
                     >
-                      <span className="font-mono-tech font-bold text-[var(--fg1)]">
-                        {tier.scoreText}
-                      </span>
-                      <span className="font-mono-tech text-[var(--fg2)]">
-                        <strong className="text-[var(--ink-900)]">{tier.classification}</strong>
-                        {tier.guidance ? ` — ${tier.guidance}` : ""}
-                      </span>
+                      <div className="mini-label mb-1.5">ANALYSIS MOVES</div>
+                      {sandboxHistory.length <= 1 ? (
+                        <p className="font-mono-tech text-xs text-[var(--fg3)]">
+                          Play moves directly on the center board to inspect variations.
+                        </p>
+                      ) : (
+                        <div className="flex flex-wrap gap-1">
+                          {sandboxHistory.slice(1).map((item, i) => {
+                            const ply = i + 1;
+                            const moveNum = Math.ceil(ply / 2);
+                            const isWhite = ply % 2 === 1;
+                            return (
+                              <button
+                                key={ply}
+                                type="button"
+                                onClick={() => setSandboxStep(ply)}
+                                className={`font-mono-tech rounded px-1.5 py-0.5 text-xs font-bold ${
+                                  sandboxStep === ply
+                                    ? "bg-[var(--ink-900)] text-[var(--fg-inv)]"
+                                    : "text-[var(--fg1)] hover:bg-[var(--hover)]"
+                                }`}
+                              >
+                                {isWhite ? `${moveNum}. ` : ""}
+                                {item.san}
+                              </button>
+                            );
+                          })}
+                        </div>
+                      )}
                     </div>
-                  );
-                })}
-              </div>
-            </section>
-          )}
-
-          {/* 3-Column Bottom Pager */}
-          <nav className="lesson-pager" aria-label="Module navigation">
-            {prevModule ? (
-              <Link
-                className="pager-card"
-                href={`/courses/${course.id}/${prevModule.moduleId}`}
-              >
-                <span className="pager-dir">Previous</span>
-                <span className="pager-title">{prevModule.title}</span>
-              </Link>
-            ) : (
-              <div className="pager-card disabled">
-                <span className="pager-dir">Previous</span>
-                <span className="pager-title">Start of course</span>
+                  </>
+                )}
               </div>
             )}
 
-            <Link
-              className="pager-card"
-              href={`/courses/${course.id}`}
-              style={{ justifyContent: "center", textAlign: "center" }}
-            >
-              <span className="pager-dir">Index</span>
-              <span className="pager-title">Course Syllabus</span>
-            </Link>
+            {rightPaneTab === "themes" && (
+              <div className="space-y-3.5">
+                <div
+                  className="rounded-lg border p-3"
+                  style={{ borderColor: "var(--divider)", backgroundColor: "var(--elevated)" }}
+                >
+                  <div className="mini-label">TOPIC OVERVIEW</div>
+                  <p className="mt-1 text-xs leading-relaxed text-[var(--fg-body)]">
+                    {course.description}
+                  </p>
+                </div>
 
-            {nextModule ? (
-              <Link
-                className="pager-card right"
-                href={`/courses/${course.id}/${nextModule.moduleId}`}
-              >
-                <span className="pager-dir">Next</span>
-                <span className="pager-title">{nextModule.title}</span>
-              </Link>
-            ) : (
-              <div className="pager-card right disabled">
-                <span className="pager-dir">Next</span>
-                <span className="pager-title">End of built modules</span>
+                {overview.length > 0 && (
+                  <div className="space-y-2">
+                    <div className="mini-label">STUDY BRIEF</div>
+                    {overview.map((p, idx) => (
+                      <p key={idx} className="text-xs leading-relaxed text-[var(--fg-body)]">
+                        {p}
+                      </p>
+                    ))}
+                  </div>
+                )}
+
+                {themes.length > 0 && (
+                  <div className="space-y-2">
+                    <div className="mini-label">KEY PATTERNS &amp; IDEAS</div>
+                    {themes.map((t, idx) => (
+                      <div key={idx} className="compare-card">
+                        <h3 className="font-mono-tech text-xs font-bold text-[var(--ink-900)]">
+                          {t.title}
+                        </h3>
+                        <p className="mt-1 text-xs leading-relaxed text-[var(--fg2)]">
+                          {t.body}
+                        </p>
+                      </div>
+                    ))}
+                  </div>
+                )}
+
+                {overview.length === 0 && themes.length === 0 && (
+                  <div className="font-mono-tech text-xs text-[var(--fg3)]">
+                    {course.isPlaceholder
+                      ? "Beginner modules will appear here as lessons are uploaded."
+                      : "Browse chapters in the left navigator pane to step through each position."}
+                  </div>
+                )}
               </div>
             )}
-          </nav>
 
-          <footer className="footer">
-            <span>
-              <Link href="/">&lt;- Study Hub</Link> · {course.title}
-            </span>
-            <span className="footer-status">
-              <Award className="h-3.5 w-3.5 text-[var(--green)]" />
-              {totalSolved}/{exerciseGames.length} solved
-            </span>
-          </footer>
-        </main>
+            {rightPaneTab === "rubric" && (
+              <div className="space-y-3">
+                {scoring && scoring.tiers.length > 0 ? (
+                  <>
+                    <div className="mini-label">
+                      MASTERY RUBRIC (MAX {scoring.maxPoints} PTS)
+                    </div>
+                    <div className="space-y-1.5">
+                      {scoring.tiers.map((tier, idx) => {
+                        const achieved =
+                          tier.minPoints !== null && progress.earnedPoints >= tier.minPoints;
+                        return (
+                          <div
+                            key={idx}
+                            className="rounded-lg border px-3 py-2 text-xs"
+                            style={{
+                              borderColor: achieved ? "var(--green)" : "var(--divider)",
+                              backgroundColor: achieved ? "var(--green-soft)" : "var(--elevated)",
+                            }}
+                          >
+                            <div className="flex items-center justify-between gap-2">
+                              <span className="font-mono-tech font-bold text-[var(--ink-900)]">
+                                {tier.classification}
+                              </span>
+                              <span className="font-mono-tech font-bold text-[var(--fg1)]">
+                                {tier.scoreText}
+                              </span>
+                            </div>
+                            {tier.guidance && (
+                              <p className="mt-0.5 text-[11px] text-[var(--fg2)]">
+                                {tier.guidance}
+                              </p>
+                            )}
+                          </div>
+                        );
+                      })}
+                    </div>
+                  </>
+                ) : (
+                  <div className="rounded-lg border p-3 text-xs text-[var(--fg2)]" style={{ borderColor: "var(--divider)", backgroundColor: "var(--elevated)" }}>
+                    <div className="flex items-center gap-1.5 font-mono-tech font-bold text-[var(--ink-900)]">
+                      <Award className="h-3.5 w-3.5 text-[var(--blue)]" />
+                      Study Module Status
+                    </div>
+                    <p className="mt-1">
+                      Complete the interactive moves and tactical ideas across the module, then mark it done in the top toolbar.
+                    </p>
+                  </div>
+                )}
+
+                {/* Quick Prev / Next Module Switcher inside Right Pane footer */}
+                <div className="grid grid-cols-2 gap-2 pt-2">
+                  {prevModule ? (
+                    <Link
+                      href={`/courses/${course.id}/${prevModule.moduleId}`}
+                      className="btn-secondary justify-start truncate px-2.5 py-2 text-[11px]"
+                    >
+                      <ArrowLeft className="h-3.5 w-3.5 shrink-0" />
+                      <span className="truncate">{prevModule.title}</span>
+                    </Link>
+                  ) : (
+                    <div />
+                  )}
+                  {nextModule ? (
+                    <Link
+                      href={`/courses/${course.id}/${nextModule.moduleId}`}
+                      className="btn-primary-dark justify-end truncate px-2.5 py-2 text-[11px]"
+                    >
+                      <span className="truncate">{nextModule.title}</span>
+                      <ArrowRight className="h-3.5 w-3.5 shrink-0" />
+                    </Link>
+                  ) : null}
+                </div>
+              </div>
+            )}
+          </aside>
+        </div>
       </div>
     </>
   );
