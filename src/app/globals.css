@@ -1,0 +1,122 @@
+@import "tailwindcss";
+
+:root {
+  --ga-bg: #f7f7f8;
+  --ga-surface: #ffffff;
+  --ga-sidebar: #fafafa;
+  --ga-hover: #f0f0f2;
+  --ga-chip: #f4f4f5;
+  --ga-divider: #e8e8ea;
+  --ga-border: #dedee2;
+  --ga-border-strong: #c9c9cf;
+  --ga-fg1: #272727;
+  --ga-fg2: #6d6d6d;
+  --ga-fg3: #929292;
+  --ga-fg-inv: #ffffff;
+  --ga-ink-strong: #1d1d1d;
+  --ga-accent: #1062fe;
+  --ga-accent-bg: #e4ecfd;
+  --ga-success: #0f9d58;
+  --ga-success-bg: #e6f6ee;
+  --ga-warning: #e8822a;
+  --ga-danger: #dc2626;
+  --ga-topbar-glass: rgba(247, 247, 248, 0.86);
+  --ga-shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05), 0 0 0 1px rgba(0, 0, 0, 0.03);
+  --ga-shadow-md: 0 2px 6px rgba(0, 0, 0, 0.06), 0 8px 20px rgba(0, 0, 0, 0.04);
+}
+
+html.dark {
+  --ga-bg: #111213;
+  --ga-surface: #191a1c;
+  --ga-sidebar: #151617;
+  --ga-hover: #242527;
+  --ga-chip: #202123;
+  --ga-divider: #2a2b2e;
+  --ga-border: #36373b;
+  --ga-border-strong: #4c4e54;
+  --ga-fg1: #f2f4f7;
+  --ga-fg2: #a9b0ba;
+  --ga-fg3: #747d89;
+  --ga-fg-inv: #111315;
+  --ga-ink-strong: #ffffff;
+  --ga-accent: #7fa9ff;
+  --ga-accent-bg: rgba(16, 98, 254, 0.18);
+  --ga-success: #4ed08a;
+  --ga-success-bg: rgba(78, 208, 138, 0.14);
+  --ga-warning: #f0a45b;
+  --ga-danger: #f87171;
+  --ga-topbar-glass: rgba(17, 18, 19, 0.88);
+  --ga-shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35), 0 0 0 1px rgba(255, 255, 255, 0.04);
+  --ga-shadow-md: 0 2px 6px rgba(0, 0, 0, 0.45), 0 8px 24px rgba(0, 0, 0, 0.32);
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--ga-bg);
+  color: var(--ga-fg1);
+  font-family: var(--font-sans), -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background-color: transparent;
+  color: var(--ga-fg1);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+.font-pixel {
+  font-family: var(--font-pixel), var(--font-mono), monospace;
+  letter-spacing: 0.02em;
+}
+
+.font-mono-tech {
+  font-family: var(--font-mono), ui-monospace, "SF Mono", Menlo, monospace;
+}
+
+.fanout-card {
+  background-color: var(--ga-surface);
+  border: 1px solid var(--ga-border);
+  box-shadow: var(--ga-shadow-sm);
+  transition: border-color 140ms ease, transform 140ms ease, box-shadow 140ms ease;
+}
+
+.fanout-card-interactive:hover {
+  border-color: var(--ga-border-strong);
+  box-shadow: var(--ga-shadow-md);
+}
+
+.fanout-btn-primary {
+  background-color: var(--ga-ink-strong);
+  color: var(--ga-fg-inv);
+  border: 1px solid var(--ga-ink-strong);
+  box-shadow: inset 0 -2px 0 rgba(128, 128, 128, 0.35);
+  transition: opacity 120ms ease, transform 100ms ease;
+}
+
+.fanout-btn-primary:hover {
+  opacity: 0.92;
+}
+
+.fanout-btn-primary:active {
+  transform: translateY(1px);
+  box-shadow: none;
+}
+
+.fanout-btn-secondary {
+  background-color: var(--ga-surface);
+  color: var(--ga-fg1);
+  border: 1px solid var(--ga-border);
+  box-shadow: inset 0 -2px 0 var(--ga-divider);
+  transition: background-color 120ms ease, border-color 120ms ease;
+}
+
+.fanout-btn-secondary:hover:not(:disabled) {
+  background-color: var(--ga-hover);
+  border-color: var(--ga-border-strong);
+}
+
+.fanout-btn-secondary:active:not(:disabled) {
+  transform: translateY(1px);
+  box-shadow: none;
+}
