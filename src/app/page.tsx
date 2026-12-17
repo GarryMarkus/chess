@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { getAllCourses } from "@/lib/curriculum";
+import { getAllCourses, getFeaturedLessonPositions } from "@/lib/curriculum";
 import { buildHubCommandItems } from "@/lib/commands";
 import { Topbar } from "@/components/Topbar";
 import { HomePuzzleWidget } from "@/components/HomePuzzleWidget";
@@ -9,6 +9,7 @@ export const dynamic = "force-dynamic";
 
 export default function HomePage() {
   const courses = getAllCourses();
+  const featuredPositions = getFeaturedLessonPositions();
   const totalReadyModules = courses.reduce(
     (sum, c) => sum + c.modules.filter((m) => m.isReady).length,
     0
@@ -139,7 +140,7 @@ export default function HomePage() {
             </div>
 
             <div className="mx-auto w-full max-w-[410px] lg:col-span-5 lg:max-w-none">
-              <HomePuzzleWidget />
+              <HomePuzzleWidget positions={featuredPositions} />
             </div>
           </div>
         </section>

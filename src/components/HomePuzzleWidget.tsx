@@ -1,109 +1,146 @@
 "use client";
 
-import React, { useMemo, useState } from "react";
+import React, { useEffect, useState } from "react";
 import Link from "next/link";
 import { Chess } from "chess.js";
-import { Lightbulb, RotateCcw, Sparkles } from "lucide-react";
+import { ArrowRight, BookOpen, Lightbulb, RotateCcw } from "lucide-react";
+import type { FeaturedLessonPosition } from "@/lib/types";
 import { ChessBoard } from "./ChessBoard";
-
-interface WarmupPuzzle {
-  id: string;
-  tag: string;
-  title: string;
-  fen: string;
-  solutionSan: string;
-  hintSquare: string;
-  explanation: string;
-  moduleHref: string;
-}
-
-const WARMUP_PUZZLES: WarmupPuzzle[] = [
-  {
-    id: "fork",
-    tag: "INTERMEDIATE · TACTICS",
-    title: "Royal Knight Fork",
-    fen: "r3k2r/pp1q1ppp/2n5/3N4/2B5/8/PPP2PPP/4R1K1 w kq - 0 1",
-    solutionSan: "Nc7+",
-    hintSquare: "d5",
-    explanation: "Nc7+ forks the Black King on e8 and the Rook on a8 while the Queen cannot safely capture.",
-    moduleHref: "/courses/core-tactical-motifs/Chapter05_Forks",
-  },
-  {
-    id: "opposition",
-    tag: "INTERMEDIATE · ENDGAMES",
-    title: "Seize the Opposition",
-    fen: "8/8/3k4/8/3PK3/8/8/8 w - - 0 1",
-    solutionSan: "Kf5",
-    hintSquare: "e4",
-    explanation: "White outflanks with Kf5 to secure key squares ahead of the d4-pawn.",
-    moduleHref: "/courses/essential-endgame-studies/Essential_Endgame_Positions",
-  },
-  {
-    id: "backrank",
-    tag: "UPPER INTERMEDIATE · COMBINATIONS",
-    title: "Back-Rank Strike",
-    fen: "6k1/5ppp/8/8/8/8/1Q3PPP/4R1K1 w - - 0 1",
-    solutionSan: "Qb8#",
-    hintSquare: "b2",
-    explanation: "Qb8# delivers an instant back-rank mate with Black's f7-g7-h7 pawns blocking escape.",
-    moduleHref: "/courses/structured-fundamentals-1/Chapter01_Mating_motifs",
-  },
-];
 
 function stripCheck(san: string): string {
   return san.replace(/[+#!?]+$/g, "");
 }
 
-export function HomePuzzleWidget() {
+export function HomePuzzleWidget({
+  positions,
+}: {
+  positions: FeaturedLessonPosition[];
+}) {
   const [idx, setIdx] = useState(0);
-  const puzzle = WARMUP_PUZZLES[idx];
+  const puzzle = positions[idx];
 
-  const [fen, setFen] = useState(puzzle.fen);
+  const [fen, setFen] = useState(puzzle?.fen || "");
+  const [playedSans, setPlayedSans] = useState<string[]>([]);
   const [status, setStatus] = useState<"neutral" | "correct" | "wrong">("neutral");
-  const [message, setMessage] = useState("Play the winning move directly on the board.");
+  const [message, setMessage] = useState(
+    puzzle?.prompt || "Play the winning move on the board."
+  );
   const [hintOn, setHintOn] = useState(false);
-  const [lastMove, setLastMove] = useState<{ from: string; to: string } | null>(null);
+  const [lastMove, setLastMove] = useState<{ from: string; to: string } | null>(
+    null
+  );
 
   const selectPuzzle = (nextIdx: number) => {
-    const p = WARMUP_PUZZLES[nextIdx];
+    const p = positions[nextIdx];
+    if (!p) return;
     setIdx(nextIdx);
     setFen(p.fen);
+    setPlayedSans([]);
     setStatus("neutral");
-    setMessage("Play the winning move directly on the board.");
+    setMessage(p.prompt);
     setHintOn(false);
     setLastMove(null);
   };
 
-  const handleMove = (move: { from: string; to: string; promotion?: string; san: string }) => {
+  useEffect(() => {
+    if (!puzzle) return;
+    setFen(puzzle.fen);
+    setPlayedSans([]);
+    setStatus("neutral");
+    setMessage(puzzle.prompt);
+    setHintOn(false);
+    setLastMove(null);
+  }, [puzzle]);
+
+  if (!puzzle) return null;
+
+  const handleMove = (move: {
+    from: string;
+    to: string;
+    promotion?: string;
+    san: string;
+  }) => {
     if (status === "correct") return;
-    if (stripCheck(move.san) === stripCheck(puzzle.solutionSan)) {
+
+    const stepIdx = playedSans.length;
+    const matchingLines = puzzle.acceptedLines.filter((line) => {
+      if (stepIdx >= line.length) return false;
+      const prefixOk = playedSans.every(
+        (prev, i) => stripCheck(line[i]) === stripCheck(prev)
+      );
+      return prefixOk && stripCheck(line[stepIdx]) === stripCheck(move.san);
+    });
+
+    if (matchingLines.length === 0) {
+      setStatus("wrong");
+      setMessage(`Not ${move.san} — inspect the tactical motif and try again.`);
+      return;
+    }
+
+    const board = new Chess(fen);
+    const played = board.move({
+      from: move.from,
+      to: move.to,
+      promotion: move.promotion as "q" | "r" | "b" | "n" | undefined,
+    });
+    if (!played) return;
+
+    const nextSans = [...playedSans, played.san];
+    setFen(board.fen());
+    setLastMove({ from: played.from, to: played.to });
+    setHintOn(false);
+
+    const chosenLine = matchingLines[0];
+    if (nextSans.length >= chosenLine.length) {
+      setPlayedSans(nextSans);
+      setStatus("correct");
+      setMessage(`Solved (${chosenLine.join(" ")})!`);
+      return;
+    }
+
+    const replySan = chosenLine[nextSans.length];
+    setPlayedSans(nextSans);
+    setStatus("neutral");
+    setMessage(`Good move (${played.san})! Opponent responds...`);
+
+    window.setTimeout(() => {
+      try {
+        const replyBoard = new Chess(board.fen());
+        const replyObj = replyBoard.move(replySan);
+        if (!replyObj) return;
+        const afterReply = [...nextSans, replyObj.san];
+        setFen(replyBoard.fen());
+        setLastMove({ from: replyObj.from, to: replyObj.to });
+        setPlayedSans(afterReply);
+
+        if (afterReply.length >= chosenLine.length) {
+          setStatus("correct");
+          setMessage(`Solved (${chosenLine.join(" ")})!`);
+        } else {
+          setMessage(
+            `Continue for ${replyBoard.turn() === "w" ? "White" : "Black"}.`
+          );
+        }
+      } catch {
+        // ignore if switched away
+      }
+    }, 240);
+  };
+
+  let hintHighlight: { square: string; color: "Y" }[] = [];
+  if (hintOn) {
+    const line = puzzle.acceptedLines[0] || [];
+    const nextSan = line[playedSans.length];
+    if (nextSan) {
       try {
         const b = new Chess(fen);
-        const res = b.move({
-          from: move.from,
-          to: move.to,
-          promotion: move.promotion as "q" | "r" | "b" | "n" | undefined,
-        });
-        if (res) {
-          setFen(b.fen());
-          setLastMove({ from: res.from, to: res.to });
-        }
+        const mv = b.move(nextSan);
+        if (mv) hintHighlight = [{ square: mv.from, color: "Y" }];
       } catch {
         // ignore
       }
-      setStatus("correct");
-      setHintOn(false);
-      setMessage(`Solved! ${puzzle.explanation}`);
-    } else {
-      setStatus("wrong");
-      setMessage(`Not ${move.san} — look for checks, forks, or decisive threats.`);
     }
-  };
-
-  const orientation = useMemo<"w" | "b">(
-    () => (puzzle.fen.split(" ")[1] === "b" ? "b" : "w"),
-    [puzzle.fen]
-  );
+  }
 
   return (
     <div
@@ -112,20 +149,38 @@ export function HomePuzzleWidget() {
         borderColor: "var(--border)",
       }}
     >
-      <div className="mb-2.5 flex items-center justify-between gap-2">
-        <div className="flex items-center gap-1.5">
-          <Sparkles className="h-3.5 w-3.5 text-[var(--blue)]" />
-          <span className="font-mono-tech text-[11px] font-bold uppercase tracking-wider text-[var(--ink-900)]">
-            Board Warm-Up
-          </span>
+      {/* Lesson Topic Heading & Exercise Switcher */}
+      <div className="mb-2 flex items-start justify-between gap-2">
+        <div className="min-w-0">
+          <div className="flex flex-wrap items-center gap-1.5">
+            <span className="meta-chip blue">{puzzle.levelLabel}</span>
+            <Link
+              href={puzzle.topicHref}
+              className="font-mono-tech truncate text-[11px] font-bold uppercase tracking-wider text-[var(--fg2)] hover:text-[var(--ink-900)]"
+            >
+              {puzzle.courseTitle}
+            </Link>
+          </div>
+          <h2 className="font-mono-tech mt-1 truncate text-sm font-bold text-[var(--ink-900)]">
+            <Link
+              href={puzzle.lessonHref}
+              className="text-[var(--ink-900)] hover:underline"
+            >
+              {puzzle.moduleTitle}
+            </Link>
+          </h2>
+          <p className="font-mono-tech truncate text-[11px] text-[var(--fg3)]">
+            {puzzle.exerciseTitle}
+          </p>
         </div>
 
-        <div className="flex items-center gap-1">
-          {WARMUP_PUZZLES.map((p, i) => (
+        <div className="flex shrink-0 items-center gap-1">
+          {positions.map((p, i) => (
             <button
               key={p.id}
               type="button"
               onClick={() => selectPuzzle(i)}
+              aria-label={`Lesson preview ${i + 1}: ${p.moduleTitle}`}
               className={`font-mono-tech rounded border px-2 py-0.5 text-[10px] font-bold transition-colors ${
                 i === idx
                   ? "border-[var(--ink-900)] bg-[var(--ink-900)] text-[var(--fg-inv)]"
@@ -138,20 +193,13 @@ export function HomePuzzleWidget() {
         </div>
       </div>
 
-      <div className="mb-2 flex items-center justify-between gap-2">
-        <span className="font-mono-tech text-xs font-bold text-[var(--ink-900)]">
-          {puzzle.title}
-        </span>
-        <span className="meta-chip blue">{puzzle.tag.split("·")[0].trim()}</span>
-      </div>
-
       <ChessBoard
         fen={fen}
-        orientation={orientation}
+        orientation={puzzle.sideToMove}
         interactive={status !== "correct"}
         onMove={handleMove}
         lastMove={lastMove}
-        csl={hintOn ? [{ square: puzzle.hintSquare, color: "Y" }] : []}
+        csl={hintHighlight}
         feedbackState={status}
         maxSizePx={340}
       />
@@ -161,9 +209,9 @@ export function HomePuzzleWidget() {
         style={{
           borderColor:
             status === "correct"
-              ? "var(--green)"
+              ? "var(--border-strong)"
               : status === "wrong"
-                ? "var(--red)"
+                ? "var(--border-strong)"
                 : "var(--divider)",
           backgroundColor:
             status === "correct"
@@ -171,18 +219,13 @@ export function HomePuzzleWidget() {
               : status === "wrong"
                 ? "var(--red-soft)"
                 : "var(--elevated)",
-          color:
-            status === "correct"
-              ? "var(--green)"
-              : status === "wrong"
-                ? "var(--red)"
-                : "var(--fg2)",
+          color: "var(--fg1)",
         }}
       >
         {message}
       </div>
 
-      <div className="mt-2.5 flex items-center justify-between gap-2">
+      <div className="mt-2.5 flex flex-wrap items-center justify-between gap-2">
         <div className="flex items-center gap-1.5">
           <button
             type="button"
@@ -204,10 +247,12 @@ export function HomePuzzleWidget() {
         </div>
 
         <Link
-          href={puzzle.moduleHref}
-          className="font-mono-tech text-[11px] font-bold text-[var(--blue)]"
+          href={puzzle.lessonHref}
+          className="btn-primary-dark h-7 px-2.5 text-[11px]"
         >
-          Open Module -&gt;
+          <BookOpen className="h-3 w-3" />
+          <span>Go to Lesson</span>
+          <ArrowRight className="h-3 w-3" />
         </Link>
       </div>
     </div>
