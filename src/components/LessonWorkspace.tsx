@@ -42,8 +42,9 @@ import {
   saveModuleProgress,
   type ModuleProgress,
 } from "@/lib/progress";
+import { assetUrl } from "@/lib/assets";
 import { getTrackByLevel } from "@/lib/tracks";
-import { Topbar } from "./Topbar";
+import { CommandPaletteButton } from "./Topbar";
 import { SidebarModuleCheckpoint } from "./CheckpointMeter";
 import { ChessBoard } from "./ChessBoard";
 import { MoveTree } from "./MoveTree";
@@ -691,23 +692,26 @@ export function LessonWorkspace({
 
   return (
     <>
-      <Topbar
-        brandHref="/"
-        navAriaLabel="Workbench"
-        navItems={[
-          { label: "Tracks", href: "/#tracks" },
-          { label: course.levelLabel, href: `/tracks/${currentTrack.slug}` },
-        ]}
-        searchLabel="Jump"
-        searchAriaLabel="Open topic or module jump palette"
-        cmdPlaceholder="Jump to any track, chapter, or module..."
-        cmdItems={cmdItems}
-      />
-
       <div className="cb-workbench">
-        {/* ChessBase Toolbar Ribbon */}
+        {/* Unified Full-Height ChessBase Toolbar Ribbon (Replaces Sticky Topbar) */}
         <div className="cb-ribbon">
           <div className="flex min-w-0 flex-wrap items-center gap-2">
+            {/* Compact Brand Mark Home Link */}
+            <Link
+              href="/"
+              title="chess.courses Home"
+              aria-label="chess.courses Home"
+              className="flex h-8 w-8 shrink-0 items-center justify-center rounded-md border transition-colors hover:border-[var(--border-strong)] hover:bg-[var(--hover)]"
+              style={{ borderColor: "var(--border)" }}
+            >
+              <img
+                src={assetUrl("/images/logo-mark.svg")}
+                alt=""
+                aria-hidden="true"
+                className="h-4 w-4"
+              />
+            </Link>
+
             {/* Mobile drawer button */}
             <button
               type="button"
@@ -865,6 +869,15 @@ export function LessonWorkspace({
                 {progress.completed ? "Completed" : "Mark Done"}
               </button>
             )}
+
+            <CommandPaletteButton
+              cmdItems={cmdItems}
+              cmdPlaceholder="Jump to any track, chapter, or module..."
+              label="Jump"
+              ariaLabel="Open quick jump palette"
+              iconOnly
+              className="btn-secondary cb-icon-btn h-8 w-8"
+            />
           </div>
         </div>
 
