@@ -274,7 +274,7 @@ export function LessonWorkspace({
     }
     const timer = window.setTimeout(() => {
       stepNext();
-    }, 1150);
+    }, 1350);
     return () => window.clearTimeout(timer);
   }, [isAutoPlaying, tab, activeNode, mainline, stepNext]);
 
@@ -501,7 +501,7 @@ export function LessonWorkspace({
       } catch {
         // Ignore if user switched exercises
       }
-    }, 260);
+    }, 460);
   };
 
   const toggleModuleCompleted = () => {
