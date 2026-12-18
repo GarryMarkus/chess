@@ -311,7 +311,7 @@ export function LandscapeBackground() {
         height * 0.25,
         minDim * 0.48
       );
-      neb1.addColorStop(0, "rgba(56, 189, 248, 0.11)");
+      neb1.addColorStop(0, "rgba(56, 189, 248, 0.06)");
       neb1.addColorStop(1, "rgba(5, 7, 18, 0)");
       ctx.fillStyle = neb1;
       ctx.fillRect(0, 0, width, height);
@@ -324,14 +324,14 @@ export function LandscapeBackground() {
         height * 0.78,
         minDim * 0.45
       );
-      neb2.addColorStop(0, "rgba(236, 72, 153, 0.09)");
+      neb2.addColorStop(0, "rgba(236, 72, 153, 0.05)");
       neb2.addColorStop(1, "rgba(5, 7, 18, 0)");
       ctx.fillStyle = neb2;
       ctx.fillRect(0, 0, width, height);
 
       const sunAura = ctx.createRadialGradient(sunCx, sunCy, 8, sunCx, sunCy, minDim * 0.36);
-      sunAura.addColorStop(0, "rgba(253, 224, 71, 0.32)");
-      sunAura.addColorStop(0.4, "rgba(249, 115, 22, 0.12)");
+      sunAura.addColorStop(0, "rgba(253, 224, 71, 0.15)");
+      sunAura.addColorStop(0.45, "rgba(249, 115, 22, 0.05)");
       sunAura.addColorStop(1, "rgba(5, 7, 18, 0)");
       ctx.fillStyle = sunAura;
       ctx.fillRect(0, 0, width, height);
@@ -347,7 +347,7 @@ export function LandscapeBackground() {
         const py = Math.floor(rawY / cell) * cell;
 
         const blink = (twinkleStep + s.phase) % 10;
-        ctx.globalAlpha = blink === 0 ? 0.25 : blink <= 2 ? 0.98 : 0.72;
+        ctx.globalAlpha = blink === 0 ? 0.14 : blink <= 2 ? 0.56 : 0.38;
         ctx.fillStyle = s.color;
 
         if (s.isCross) {
@@ -379,7 +379,7 @@ export function LandscapeBackground() {
       };
 
       // 3. Crisp Dotted Pixel Orbit Paths
-      ctx.fillStyle = "rgba(148, 163, 184, 0.26)";
+      ctx.fillStyle = "rgba(148, 163, 184, 0.13)";
       ctx.globalAlpha = 1;
       for (const p of PLANETS) {
         const rWorld = p.orbitFrac * minDim * 1.15;
@@ -427,7 +427,7 @@ export function LandscapeBackground() {
       // 5. Render Depth-Sorted Solar System
       for (const node of queue) {
         if (node.kind === "asteroid") {
-          ctx.globalAlpha = 0.78;
+          ctx.globalAlpha = 0.44;
           ctx.fillStyle = node.color;
           ctx.fillRect(
             Math.floor(node.x / cell) * cell,
@@ -442,7 +442,7 @@ export function LandscapeBackground() {
 
           // Pulsing pixel solar flare corona
           const flareStep = Math.floor(timeSec * 4) % 2;
-          ctx.globalAlpha = 0.88;
+          ctx.globalAlpha = 0.65;
           for (let dy = -sunR - 2; dy <= sunR + 2; dy++) {
             for (let dx = -sunR - 2; dx <= sunR + 2; dx++) {
               const d2 = dx * dx + dy * dy;
@@ -544,7 +544,14 @@ export function LandscapeBackground() {
       aria-hidden="true"
       className="pixel-galaxy-backdrop pointer-events-none fixed inset-0 z-0 overflow-hidden select-none"
     >
-      <canvas ref={canvasRef} className="block h-full w-full" />
+      <canvas ref={canvasRef} className="block h-full w-full opacity-75" />
+      <div
+        className="absolute inset-0"
+        style={{
+          background:
+            "radial-gradient(ellipse 75% 60% at 50% 24%, rgba(5, 7, 18, 0.56) 0%, rgba(5, 7, 18, 0.22) 70%, rgba(5, 7, 18, 0.42) 100%)",
+        }}
+      />
     </div>
   );
 }
