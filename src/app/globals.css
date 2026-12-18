@@ -320,7 +320,7 @@ main,
 .hero-stage {
   position: relative;
   width: 100%;
-  padding: 1.75rem 1rem 1.4rem;
+  padding: 1.5rem 1rem 3.5rem;
 }
 
 .hero-stage::before {
@@ -328,8 +328,374 @@ main,
   position: absolute;
   inset: 0;
   pointer-events: none;
-  background: radial-gradient(ellipse 68% 82% at 50% 48%, rgba(12, 12, 12, 0.8) 38%, rgba(5, 5, 5, 0) 100%);
+  background: radial-gradient(
+    ellipse 76% 78% at 50% 48%,
+    rgba(6, 7, 11, 0.72) 28%,
+    rgba(5, 5, 5, 0) 100%
+  );
   z-index: 0;
+}
+
+.hero-poster {
+  position: relative;
+  z-index: 1;
+  max-width: 1120px;
+  margin-inline: auto;
+}
+
+/* Quiet corner masthead (NOT a navbar — scrolls with the hero) */
+.hero-masthead-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-block-end: clamp(1.25rem, 2.5vh, 2rem);
+}
+
+/* Monumental split display typography pinned to opposing edges */
+.hero-split-title {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  margin: 0;
+  font-family: var(--font-mono);
+  font-weight: 700;
+  line-height: 0.98;
+  letter-spacing: -0.04em;
+  text-transform: uppercase;
+  font-size: clamp(2rem, 1rem + 2.75vw, 3.35rem);
+  color: var(--ink-900);
+}
+
+.hero-split-left {
+  align-self: flex-start;
+  text-align: left;
+}
+
+.hero-split-right {
+  align-self: flex-end;
+  text-align: right;
+  color: var(--blue);
+}
+
+@media (min-width: 768px) {
+  .hero-split-title {
+    flex-direction: row;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 1.5rem;
+  }
+
+  .hero-split-left,
+  .hero-split-right {
+    align-self: auto;
+    white-space: nowrap;
+  }
+}
+
+/* Razor-sharp horizon datum rule holding subtitle & primary CTAs */
+.hero-horizon {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  margin-block: clamp(1.1rem, 2.2vh, 1.55rem) clamp(1.6rem, 3.2vh, 2.35rem);
+  padding-block: 0.95rem;
+  border-top: 1px solid var(--border-strong);
+  border-bottom: 1px solid var(--divider);
+}
+
+@media (min-width: 768px) {
+  .hero-horizon {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+  }
+}
+
+/* 3-Column Architectural Chess Triptych */
+.hero-triptych {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.5rem;
+  align-items: center;
+}
+
+@media (min-width: 1024px) {
+  .hero-triptych {
+    grid-template-columns: minmax(215px, 1fr) minmax(320px, 404px) minmax(215px, 1fr);
+    gap: 2.15rem;
+    align-items: stretch;
+  }
+}
+
+.hero-triptych-wing {
+  min-inline-size: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  padding: 1rem 1.1rem;
+  background-color: rgba(10, 11, 16, 0.56);
+  background-image: var(--glass-noise);
+  background-repeat: repeat;
+  backdrop-filter: blur(12px) saturate(110%);
+  -webkit-backdrop-filter: blur(12px) saturate(110%);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--divider);
+}
+
+@media (min-width: 1024px) {
+  .hero-triptych-wing {
+    padding: 0.35rem 0;
+    background-color: transparent;
+    background-image: none;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    border-bottom: 1px solid var(--divider);
+    justify-content: space-between;
+  }
+}
+
+.hero-wing-label {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--fg3);
+  padding-block-end: 0.55rem;
+  border-bottom: 1px solid var(--divider);
+}
+
+/* Left wing: Position index ledger */
+.hero-index-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.5rem;
+}
+
+@media (min-width: 1024px) {
+  .hero-index-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    flex: 1 1 auto;
+  }
+}
+
+.hero-index-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  min-inline-size: 0;
+  padding: 0.6rem 0.65rem;
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid var(--divider);
+  border-radius: var(--r-sm);
+  color: var(--fg2);
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease;
+}
+
+@media (min-width: 1024px) {
+  .hero-index-row {
+    gap: 0.85rem;
+    padding: 0.9rem 0.65rem 0.9rem 0.8rem;
+    background: transparent;
+    border: 0;
+    border-bottom: 1px solid var(--divider);
+    border-inline-start: 2px solid transparent;
+    border-radius: 0;
+  }
+}
+
+.hero-index-row:hover {
+  background: rgba(255, 255, 255, 0.045);
+  color: var(--ink-900);
+}
+
+.hero-index-row.is-active {
+  background: rgba(251, 191, 36, 0.08);
+  border-color: rgba(251, 191, 36, 0.45);
+  color: var(--ink-900);
+}
+
+@media (min-width: 1024px) {
+  .hero-index-row.is-active {
+    background: linear-gradient(90deg, rgba(251, 191, 36, 0.11) 0%, rgba(251, 191, 36, 0) 100%);
+    border-inline-start-color: var(--blue);
+    border-bottom-color: var(--divider);
+  }
+}
+
+.hero-index-num {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--fg3);
+  line-height: 1.3;
+  flex-shrink: 0;
+}
+
+.hero-index-row.is-active .hero-index-num {
+  color: var(--blue);
+}
+
+.hero-index-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  min-inline-size: 0;
+}
+
+.hero-index-title {
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  font-weight: 700;
+  line-height: 1.25;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+@media (min-width: 1024px) {
+  .hero-index-title {
+    font-size: 0.84rem;
+    white-space: normal;
+  }
+}
+
+.hero-index-meta {
+  display: none;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: var(--fg3);
+}
+
+@media (min-width: 1024px) {
+  .hero-index-meta {
+    display: block;
+  }
+}
+
+.hero-index-tip {
+  display: none;
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  line-height: 1.5;
+  color: var(--fg3);
+  padding-block-end: 0.65rem;
+}
+
+@media (min-width: 1024px) {
+  .hero-index-tip {
+    display: block;
+  }
+}
+
+/* Center stage: bare floating wooden chessboard */
+.hero-triptych-board {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-inline-size: 0;
+}
+
+.hero-board-frame {
+  inline-size: 100%;
+  max-inline-size: 388px;
+  padding: 6px;
+  background: rgba(8, 9, 13, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 10px;
+  box-shadow:
+    0 24px 64px rgba(0, 0, 0, 0.72),
+    0 0 0 1px rgba(255, 255, 255, 0.04) inset;
+}
+
+.hero-board-coord {
+  display: none;
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  letter-spacing: 0.12em;
+  color: rgba(255, 255, 255, 0.24);
+  user-select: none;
+  pointer-events: none;
+}
+
+@media (min-width: 1024px) {
+  .hero-board-coord {
+    display: block;
+    position: absolute;
+  }
+
+  .hero-board-coord-tl {
+    top: -1.15rem;
+    left: 0.35rem;
+  }
+
+  .hero-board-coord-br {
+    bottom: -1.15rem;
+    right: 0.35rem;
+  }
+}
+
+/* Right wing: scoresheet feedback, SAN line & unwrapped actions */
+.hero-ledger-prompt {
+  padding: 0.55rem 0 0.55rem 0.75rem;
+  border-inline-start: 2px solid var(--blue);
+  font-size: 0.8rem;
+  line-height: 1.5;
+  color: var(--fg1);
+  min-block-size: 3.1rem;
+}
+
+.hero-scoresheet-line {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+  padding-block: 0.55rem;
+  border-top: 1px dashed var(--divider);
+  border-bottom: 1px dashed var(--divider);
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+}
+
+.hero-scoresheet-tag {
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: var(--fg3);
+  flex-shrink: 0;
+}
+
+.hero-scoresheet-moves {
+  color: var(--ink-900);
+  font-weight: 700;
+  min-inline-size: 0;
+  overflow-wrap: anywhere;
+}
+
+.hero-ledger-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  padding-block-end: 0.5rem;
+}
+
+@media (min-width: 640px) and (max-width: 1023px) {
+  .hero-ledger-actions {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
 }
 
 .pixel-ico {
