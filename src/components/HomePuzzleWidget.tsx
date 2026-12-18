@@ -144,116 +144,134 @@ export function HomePuzzleWidget({
 
   return (
     <div
-      className="glass-panel rounded-2xl border p-3 sm:p-3.5"
+      className="glass-panel mx-auto w-full max-w-[760px] overflow-hidden rounded-xl border"
       style={{
         borderColor: "var(--border)",
       }}
     >
-      {/* Lesson Topic Heading & Exercise Switcher */}
-      <div className="mb-1.5 flex items-start justify-between gap-2">
-        <div className="min-w-0">
-          <div className="flex flex-wrap items-center gap-1.5">
-            <span className="meta-chip blue">{puzzle.levelLabel}</span>
-            <Link
-              href={puzzle.topicHref}
-              className="font-mono-tech truncate text-[10.5px] font-bold uppercase tracking-wider text-[var(--fg2)] hover:text-[var(--ink-900)]"
+      <div className="grid grid-cols-1 md:grid-cols-[316px_1fr]">
+        {/* Left: Clean Interactive Board Frame */}
+        <div
+          className="flex items-center justify-center border-b p-3 md:border-b-0 md:border-r"
+          style={{
+            borderColor: "var(--divider)",
+            backgroundColor: "rgba(6, 8, 18, 0.45)",
+          }}
+        >
+          <ChessBoard
+            fen={fen}
+            orientation={puzzle.sideToMove}
+            interactive={status !== "correct"}
+            onMove={handleMove}
+            lastMove={lastMove}
+            csl={hintHighlight}
+            feedbackState={status}
+            maxSizePx={292}
+          />
+        </div>
+
+        {/* Right: Focused Lesson Context, Switcher & Controls */}
+        <div className="flex flex-col justify-between gap-3 p-4 sm:p-5">
+          <div className="space-y-2.5">
+            <div className="flex items-start justify-between gap-2">
+              <div className="min-w-0">
+                <div className="flex flex-wrap items-center gap-1.5">
+                  <span className="meta-chip blue">{puzzle.levelLabel}</span>
+                  <Link
+                    href={puzzle.topicHref}
+                    className="font-mono-tech truncate text-[10.5px] font-bold uppercase tracking-wider text-[var(--fg2)] hover:text-[var(--ink-900)]"
+                  >
+                    {puzzle.courseTitle}
+                  </Link>
+                </div>
+
+                <h2 className="font-mono-tech mt-1.5 truncate text-base font-bold text-[var(--ink-900)]">
+                  <Link
+                    href={puzzle.lessonHref}
+                    className="text-[var(--ink-900)] hover:underline"
+                  >
+                    {puzzle.moduleTitle}
+                  </Link>
+                </h2>
+
+                <p className="font-mono-tech truncate text-xs text-[var(--fg3)]">
+                  {puzzle.exerciseTitle}
+                </p>
+              </div>
+
+              <div className="flex shrink-0 items-center gap-1">
+                {positions.map((p, i) => (
+                  <button
+                    key={p.id}
+                    type="button"
+                    onClick={() => selectPuzzle(i)}
+                    aria-label={`Lesson preview ${i + 1}: ${p.moduleTitle}`}
+                    className={`font-mono-tech rounded border px-2 py-0.5 text-[10px] font-bold transition-colors ${
+                      i === idx
+                        ? "border-[var(--ink-900)] bg-[var(--ink-900)] text-[var(--fg-inv)]"
+                        : "border-[var(--border)] bg-[var(--elevated)] text-[var(--fg2)] hover:bg-[var(--hover)]"
+                    }`}
+                  >
+                    0{i + 1}
+                  </button>
+                ))}
+              </div>
+            </div>
+
+            <div
+              className="rounded-lg border px-3 py-2 text-xs leading-relaxed"
+              style={{
+                borderColor:
+                  status === "correct" || status === "wrong"
+                    ? "var(--border-strong)"
+                    : "var(--divider)",
+                backgroundColor:
+                  status === "correct"
+                    ? "var(--green-soft)"
+                    : status === "wrong"
+                      ? "var(--red-soft)"
+                      : "var(--elevated)",
+                color: "var(--fg1)",
+              }}
             >
-              {puzzle.courseTitle}
-            </Link>
+              {message}
+            </div>
           </div>
-          <h2 className="font-mono-tech mt-0.5 truncate text-sm font-bold text-[var(--ink-900)]">
+
+          <div
+            className="flex flex-wrap items-center justify-between gap-2 border-t pt-3"
+            style={{ borderColor: "var(--divider)" }}
+          >
+            <div className="flex items-center gap-1.5">
+              <button
+                type="button"
+                disabled={status === "correct"}
+                onClick={() => setHintOn(true)}
+                className="btn-secondary h-8 px-2.5 text-xs disabled:opacity-45"
+              >
+                <Lightbulb className="h-3.5 w-3.5" />
+                Hint
+              </button>
+              <button
+                type="button"
+                onClick={() => selectPuzzle(idx)}
+                className="btn-secondary h-8 px-2.5 text-xs"
+              >
+                <RotateCcw className="h-3.5 w-3.5" />
+                Reset
+              </button>
+            </div>
+
             <Link
               href={puzzle.lessonHref}
-              className="text-[var(--ink-900)] hover:underline"
+              className="btn-primary-dark h-8 px-3 text-xs"
             >
-              {puzzle.moduleTitle}
+              <BookOpen className="h-3.5 w-3.5" />
+              <span>Go to Lesson</span>
+              <ArrowRight className="h-3.5 w-3.5" />
             </Link>
-          </h2>
-          <p className="font-mono-tech truncate text-[11px] text-[var(--fg3)]">
-            {puzzle.exerciseTitle}
-          </p>
+          </div>
         </div>
-
-        <div className="flex shrink-0 items-center gap-1">
-          {positions.map((p, i) => (
-            <button
-              key={p.id}
-              type="button"
-              onClick={() => selectPuzzle(i)}
-              aria-label={`Lesson preview ${i + 1}: ${p.moduleTitle}`}
-              className={`font-mono-tech rounded border px-2 py-0.5 text-[10px] font-bold transition-colors ${
-                i === idx
-                  ? "border-[var(--ink-900)] bg-[var(--ink-900)] text-[var(--fg-inv)]"
-                  : "border-[var(--border)] bg-[var(--elevated)] text-[var(--fg2)] hover:bg-[var(--hover)]"
-              }`}
-            >
-              0{i + 1}
-            </button>
-          ))}
-        </div>
-      </div>
-
-      <ChessBoard
-        fen={fen}
-        orientation={puzzle.sideToMove}
-        interactive={status !== "correct"}
-        onMove={handleMove}
-        lastMove={lastMove}
-        csl={hintHighlight}
-        feedbackState={status}
-        maxSizePx={308}
-      />
-
-      <div
-        className="mt-2 rounded-lg border px-2.5 py-1.5 text-[11px] leading-snug"
-        style={{
-          borderColor:
-            status === "correct"
-              ? "var(--border-strong)"
-              : status === "wrong"
-                ? "var(--border-strong)"
-                : "var(--divider)",
-          backgroundColor:
-            status === "correct"
-              ? "var(--green-soft)"
-              : status === "wrong"
-                ? "var(--red-soft)"
-                : "var(--elevated)",
-          color: "var(--fg1)",
-        }}
-      >
-        {message}
-      </div>
-
-      <div className="mt-2 flex flex-wrap items-center justify-between gap-2">
-        <div className="flex items-center gap-1.5">
-          <button
-            type="button"
-            disabled={status === "correct"}
-            onClick={() => setHintOn(true)}
-            className="btn-secondary h-7 px-2 text-[11px] disabled:opacity-45"
-          >
-            <Lightbulb className="h-3 w-3" />
-            Hint
-          </button>
-          <button
-            type="button"
-            onClick={() => selectPuzzle(idx)}
-            className="btn-secondary h-7 px-2 text-[11px]"
-          >
-            <RotateCcw className="h-3 w-3" />
-            Reset
-          </button>
-        </div>
-
-        <Link
-          href={puzzle.lessonHref}
-          className="btn-primary-dark h-7 px-2.5 text-[11px]"
-        >
-          <BookOpen className="h-3 w-3" />
-          <span>Go to Lesson</span>
-          <ArrowRight className="h-3 w-3" />
-        </Link>
       </div>
     </div>
   );
