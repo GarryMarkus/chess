@@ -2223,6 +2223,15 @@ details.module-panel {
   );
 }
 
+.cb-pane-right .callout-box {
+  margin: 0;
+}
+
+.cb-explain-scroll {
+  scrollbar-gutter: stable;
+  overscroll-behavior: contain;
+}
+
 .cb-pane-right {
   order: 2;
   min-width: 0;
