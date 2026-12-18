@@ -92,7 +92,7 @@ export function CommandPaletteButton({
           </span>
         )}
         {!iconOnly && showKbd && (
-          <span className="kbd hidden sm:inline-flex">Ctrl+K</span>
+          <span className="kbd">Ctrl+K</span>
         )}
       </button>
 
