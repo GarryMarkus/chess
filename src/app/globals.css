@@ -28,7 +28,7 @@
   --ink-900: #ffffff;
   --fg-inv: #080808;
 
-  --topbar-glass: rgba(10, 10, 10, 0.76);
+  --topbar-glass: rgba(8, 10, 18, 0.92);
   --modal-scrim: rgba(0, 0, 0, 0.74);
   --glass-noise: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)' opacity='0.09'/%3E%3C/svg%3E");
   --glass-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.08);
