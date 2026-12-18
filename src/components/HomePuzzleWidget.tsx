@@ -240,7 +240,7 @@ export function HomePuzzleWidget({
             csl={hintHighlight}
             feedbackState={status}
             wrongMoveCount={wrongMoveCount}
-            maxSizePx={424}
+            maxSizePx={422}
           />
         </div>
       </div>
