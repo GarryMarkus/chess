@@ -153,7 +153,7 @@ export function HomePuzzleWidget({
       } catch {
         // ignore if switched away
       }
-    }, 460);
+    }, 700);
   };
 
   let hintHighlight: { square: string; color: "Y" }[] = [];
