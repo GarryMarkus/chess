@@ -2020,40 +2020,25 @@ details.module-panel {
   animation: cb-move-pop 280ms ease-out;
 }
 
-/* Subtle Fade & Scale Board Flip Stages */
-.cb-board-flip-wrap {
-  position: relative;
-}
-
-.cb-board-flip-frame {
-  will-change: opacity, transform;
-}
-
-.cb-board-flip-frame.flip-idle {
+/* Minimal Content-Only Opacity Fade on Board Flip */
+.cb-flip-content {
   opacity: 1;
-  transform: scale(1);
+  transition: opacity 180ms ease-out;
 }
 
-.cb-board-flip-frame.flip-out {
-  opacity: 0.18;
-  transform: scale(0.982);
-  transition:
-    opacity 135ms ease-in,
-    transform 135ms ease-in;
+.cb-flip-content.flip-out {
+  opacity: 0;
+  transition: opacity 100ms ease-in;
 }
 
-.cb-board-flip-frame.flip-prep {
-  opacity: 0.18;
-  transform: scale(0.982);
+.cb-flip-content.flip-prep {
+  opacity: 0;
   transition: none !important;
 }
 
-.cb-board-flip-frame.flip-in {
+.cb-flip-content.flip-in {
   opacity: 1;
-  transform: scale(1);
-  transition:
-    opacity 210ms cubic-bezier(0.22, 1, 0.36, 1),
-    transform 210ms cubic-bezier(0.22, 1, 0.36, 1);
+  transition: opacity 180ms ease-out;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -2067,7 +2052,7 @@ details.module-panel {
   .cb-shake,
   .cb-solved-pulse,
   .cb-move-active,
-  .cb-board-flip-frame {
+  .cb-flip-content {
     transition: none !important;
     animation: none !important;
   }
