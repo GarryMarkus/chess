@@ -1519,7 +1519,7 @@ export function LessonWorkspace({
 
                     <div className="flex items-center gap-1.5">
                       <span className="font-mono-tech hidden text-[10.5px] text-[var(--fg3)] sm:inline" title="Right-click square to highlight, right-drag for arrow (Shift=Red, Alt=Blue, Ctrl=Yellow)">
-                        ←/→ · Space · F · R-click
+                        ←/→ · Space · F
                       </span>
                       <button
                         type="button"
