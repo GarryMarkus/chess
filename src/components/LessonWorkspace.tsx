@@ -14,12 +14,19 @@ import {
   ChevronLeft,
   ChevronRight,
   Eye,
+  FlaskConical,
   FolderTree,
   Layers,
   Lightbulb,
+  PanelLeftClose,
+  PanelLeftOpen,
+  Pause,
+  Play,
   RefreshCw,
   RotateCcw,
+  Search,
   Swords,
+  X,
 } from "lucide-react";
 import type {
   ChessMoveNode,
@@ -29,7 +36,9 @@ import type {
   SquareHighlight,
 } from "@/lib/types";
 import {
+  loadAllProgress,
   loadModuleProgress,
+  moduleStorageKey,
   saveModuleProgress,
   type ModuleProgress,
 } from "@/lib/progress";
@@ -88,6 +97,15 @@ export function LessonWorkspace({
   const [rightPaneTab, setRightPaneTab] = useState<"notation" | "themes" | "rubric">(
     hasAnyContent ? "notation" : "themes"
   );
+  const [sidebarOpenDesktop, setSidebarOpenDesktop] = useState(true);
+  const [mobileDrawerOpen, setMobileDrawerOpen] = useState(false);
+  const [navSearch, setNavSearch] = useState("");
+  const [allCompletedMap, setAllCompletedMap] = useState<Record<string, boolean>>({});
+  const [isAutoPlaying, setIsAutoPlaying] = useState(false);
+  const [wrongMoveCount, setWrongMoveCount] = useState(0);
+  const [sandboxReturnTab, setSandboxReturnTab] = useState<"theory" | "exercises" | null>(
+    null
+  );
 
   const [selectedTheoryIdx, setSelectedTheoryIdx] = useState(0);
   const [selectedExIdx, setSelectedExIdx] = useState(0);
@@ -137,8 +155,28 @@ export function LessonWorkspace({
     setProgress(loadModuleProgress(course.id, module.moduleId));
   }, [course.id, module.moduleId]);
 
+  // Keep course-wide completion checkmarks synced across sidebar and ribbon
+  useEffect(() => {
+    const syncAll = () => {
+      const all = loadAllProgress();
+      const map: Record<string, boolean> = {};
+      for (const [k, v] of Object.entries(all)) {
+        if (v.completed) map[k] = true;
+      }
+      setAllCompletedMap(map);
+    };
+    syncAll();
+    window.addEventListener("chess-courses:progress", syncAll);
+    window.addEventListener("storage", syncAll);
+    return () => {
+      window.removeEventListener("chess-courses:progress", syncAll);
+      window.removeEventListener("storage", syncAll);
+    };
+  }, []);
+
   useEffect(() => {
     setActiveNode(null);
+    setIsAutoPlaying(false);
     if (activeStudyGame) {
       setStudyOrientation(activeStudyGame.sideToMove);
     }
@@ -227,7 +265,20 @@ export function LessonWorkspace({
   }, [activeNode, mainline]);
 
   useEffect(() => {
-    if (tab !== "theory" && tab !== "sandbox") return;
+    if (!isAutoPlaying || tab !== "theory" || mainline.length === 0) return;
+    const isAtMainlineEnd =
+      activeNode !== null && activeNode.id === mainline[mainline.length - 1].id;
+    if (isAtMainlineEnd) {
+      setIsAutoPlaying(false);
+      return;
+    }
+    const timer = window.setTimeout(() => {
+      stepNext();
+    }, 1150);
+    return () => window.clearTimeout(timer);
+  }, [isAutoPlaying, tab, activeNode, mainline, stepNext]);
+
+  useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (
         e.target instanceof HTMLInputElement ||
@@ -235,19 +286,40 @@ export function LessonWorkspace({
       ) {
         return;
       }
+      if (e.key.toLowerCase() === "f" && !e.ctrlKey && !e.metaKey && !e.altKey) {
+        e.preventDefault();
+        if (tab === "theory") setStudyOrientation((o) => (o === "w" ? "b" : "w"));
+        else if (tab === "exercises") setPuzzleOrientation((o) => (o === "w" ? "b" : "w"));
+        else setSandboxOrientation((o) => (o === "w" ? "b" : "w"));
+        return;
+      }
       if (tab === "theory") {
         if (e.key === "ArrowLeft") {
           e.preventDefault();
+          setIsAutoPlaying(false);
           stepPrev();
         } else if (e.key === "ArrowRight") {
           e.preventDefault();
+          setIsAutoPlaying(false);
           stepNext();
         } else if (e.key === "Home") {
           e.preventDefault();
+          setIsAutoPlaying(false);
           goStart();
         } else if (e.key === "End") {
           e.preventDefault();
+          setIsAutoPlaying(false);
           goEnd();
+        } else if (e.key === " ") {
+          e.preventDefault();
+          if (mainline.length > 0) {
+            setIsAutoPlaying((playing) => {
+              if (!playing && activeNode?.id === mainline[mainline.length - 1].id) {
+                setActiveNode(null);
+              }
+              return !playing;
+            });
+          }
         }
       } else if (tab === "sandbox") {
         if (e.key === "ArrowLeft") {
@@ -261,7 +333,7 @@ export function LessonWorkspace({
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [tab, stepPrev, stepNext, goStart, goEnd, sandboxHistory.length]);
+  }, [tab, activeNode, mainline, stepPrev, stepNext, goStart, goEnd, sandboxHistory.length]);
 
   const jumpToFen = (targetFen: string) => {
     const core = targetFen.split(" ").slice(0, 4).join(" ");
@@ -323,6 +395,7 @@ export function LessonWorkspace({
 
     if (matchingLines.length === 0) {
       setPuzzleFeedback("wrong");
+      setWrongMoveCount((c) => c + 1);
       setPuzzleMessage(
         `Not quite (${move.san}). Inspect the tactical motif and try again.`
       );
@@ -467,11 +540,27 @@ export function LessonWorkspace({
     return ["All", ...Array.from(set)];
   }, [theoryGames]);
 
+  const navQ = navSearch.trim().toLowerCase();
+
   const filteredTheoryIndices = useMemo(() => {
     return theoryGames
       .map((g, idx) => ({ g, idx }))
-      .filter(({ g }) => sectionFilter === "All" || g.section === sectionFilter);
-  }, [theoryGames, sectionFilter]);
+      .filter(({ g }) => {
+        const matchesSec = sectionFilter === "All" || g.section === sectionFilter;
+        if (!matchesSec) return false;
+        if (!navQ) return true;
+        return `${g.event} ${g.topic || ""} ${g.white} ${g.black} ${g.opening || ""} ${g.section || ""}`
+          .toLowerCase()
+          .includes(navQ);
+      });
+  }, [theoryGames, sectionFilter, navQ]);
+
+  const filteredCourseModules = useMemo(() => {
+    if (!navQ) return course.modules;
+    return course.modules.filter((item) =>
+      `${item.title} ${item.moduleId}`.toLowerCase().includes(navQ)
+    );
+  }, [course.modules, navQ]);
 
   const studyFen = activeNode
     ? activeNode.fenAfter
@@ -531,8 +620,74 @@ export function LessonWorkspace({
         ? puzzleFen
         : sandboxEntry.fen;
 
+  const openSandboxFromCurrent = () => {
+    const seedFen =
+      tab === "theory" && activeStudyGame
+        ? studyFen
+        : tab === "exercises" && activeExGame
+          ? puzzleFen
+          : STANDARD_FEN;
+    const seedOrientation =
+      tab === "theory"
+        ? studyOrientation
+        : tab === "exercises"
+          ? puzzleOrientation
+          : "w";
+    if (tab !== "sandbox") {
+      setSandboxReturnTab(tab);
+    }
+    setIsAutoPlaying(false);
+    setSandboxHistory([{ fen: seedFen, san: "", from: "", to: "" }]);
+    setSandboxStep(0);
+    setSandboxOrientation(seedOrientation);
+    setTab("sandbox");
+    setRightPaneTab("notation");
+  };
+
+  const activeMainlineIdx = activeNode
+    ? mainline.findIndex((m) => m.id === activeNode.id)
+    : -1;
+  const studyProgressPct =
+    mainline.length > 0 && activeMainlineIdx >= 0
+      ? Math.round(((activeMainlineIdx + 1) / mainline.length) * 100)
+      : 0;
+  const exProgressPct =
+    exerciseGames.length > 0
+      ? Math.round((totalSolved / exerciseGames.length) * 100)
+      : 0;
+
   const sideToMoveLabel =
     activeBoardFen.split(" ")[1] === "b" ? "Black to move" : "White to move";
+
+  const moduleNavFooter = (prevModule || nextModule) && (
+    <div
+      className="mt-4 grid grid-cols-2 gap-2 border-t pt-3"
+      style={{ borderColor: "var(--divider)" }}
+    >
+      {prevModule ? (
+        <Link
+          href={`/courses/${course.id}/${prevModule.moduleId}`}
+          className="btn-secondary justify-start truncate px-2.5 py-2 text-[11px]"
+          title={`Previous: ${prevModule.title}`}
+        >
+          <ArrowLeft className="h-3.5 w-3.5 shrink-0" />
+          <span className="truncate">{prevModule.title}</span>
+        </Link>
+      ) : (
+        <div />
+      )}
+      {nextModule ? (
+        <Link
+          href={`/courses/${course.id}/${nextModule.moduleId}`}
+          className="btn-primary-dark justify-end truncate px-2.5 py-2 text-[11px]"
+          title={`Next: ${nextModule.title}`}
+        >
+          <span className="truncate">{nextModule.title}</span>
+          <ArrowRight className="h-3.5 w-3.5 shrink-0" />
+        </Link>
+      ) : null}
+    </div>
+  );
 
   return (
     <>
@@ -560,17 +715,77 @@ export function LessonWorkspace({
         {/* ChessBase Toolbar Ribbon */}
         <div className="cb-ribbon">
           <div className="flex min-w-0 flex-wrap items-center gap-2">
-            <span className="meta-chip blue">{course.levelLabel}</span>
+            {/* Mobile drawer button */}
+            <button
+              type="button"
+              onClick={() => setMobileDrawerOpen(true)}
+              aria-label="Open chapters and topics navigator"
+              className="btn-secondary h-8 px-2.5 text-xs lg:hidden"
+            >
+              <PanelLeftOpen className="h-3.5 w-3.5" />
+              <span>Chapters</span>
+            </button>
+
+            {/* Desktop sidebar collapse toggle */}
+            <button
+              type="button"
+              onClick={() => setSidebarOpenDesktop((v) => !v)}
+              aria-label={sidebarOpenDesktop ? "Hide sidebar" : "Show sidebar"}
+              title={sidebarOpenDesktop ? "Hide sidebar (focus mode)" : "Show sidebar"}
+              className="btn-secondary hidden h-8 px-2 text-xs lg:inline-flex"
+            >
+              {sidebarOpenDesktop ? (
+                <PanelLeftClose className="h-3.5 w-3.5" />
+              ) : (
+                <PanelLeftOpen className="h-3.5 w-3.5" />
+              )}
+            </button>
+
+            <span className="meta-chip blue hidden sm:inline-flex">{course.levelLabel}</span>
             <Link
               href={`/courses/${course.id}`}
-              className="font-mono-tech truncate text-xs font-bold text-[var(--fg2)] hover:text-[var(--ink-900)]"
+              className="font-mono-tech hidden truncate text-xs font-bold text-[var(--fg2)] hover:text-[var(--ink-900)] sm:inline"
             >
               {course.title}
             </Link>
-            <span className="font-mono-tech text-xs text-[var(--fg3)]">/</span>
-            <span className="font-mono-tech truncate text-xs font-bold text-[var(--ink-900)]">
+            <span className="font-mono-tech hidden text-xs text-[var(--fg3)] sm:inline">/</span>
+            <span className="font-mono-tech max-w-[200px] truncate text-xs font-bold text-[var(--ink-900)] sm:max-w-[280px]">
               {module.title}
             </span>
+
+            {/* Quick Prev / Next Module arrows right in the ribbon */}
+            {(prevModule || nextModule) && (
+              <div className="flex items-center gap-1 pl-1">
+                {prevModule ? (
+                  <Link
+                    href={`/courses/${course.id}/${prevModule.moduleId}`}
+                    className="btn-secondary h-7 w-7 p-0"
+                    title={`Previous: ${prevModule.title}`}
+                    aria-label={`Previous module: ${prevModule.title}`}
+                  >
+                    <ChevronLeft className="h-3.5 w-3.5" />
+                  </Link>
+                ) : (
+                  <span className="btn-secondary h-7 w-7 p-0 opacity-35" aria-hidden="true">
+                    <ChevronLeft className="h-3.5 w-3.5" />
+                  </span>
+                )}
+                {nextModule ? (
+                  <Link
+                    href={`/courses/${course.id}/${nextModule.moduleId}`}
+                    className="btn-secondary h-7 w-7 p-0"
+                    title={`Next: ${nextModule.title}`}
+                    aria-label={`Next module: ${nextModule.title}`}
+                  >
+                    <ChevronRight className="h-3.5 w-3.5" />
+                  </Link>
+                ) : (
+                  <span className="btn-secondary h-7 w-7 p-0 opacity-35" aria-hidden="true">
+                    <ChevronRight className="h-3.5 w-3.5" />
+                  </span>
+                )}
+              </div>
+            )}
           </div>
 
           <div className="flex flex-wrap items-center gap-1.5">
@@ -579,6 +794,7 @@ export function LessonWorkspace({
                 type="button"
                 onClick={() => {
                   setTab("theory");
+                  setSandboxReturnTab(null);
                   setRightPaneTab("notation");
                 }}
                 className={tab === "theory" ? "btn-primary-dark h-8 px-2.5 text-xs" : "btn-secondary h-8 px-2.5 text-xs"}
@@ -596,7 +812,9 @@ export function LessonWorkspace({
               <button
                 type="button"
                 onClick={() => {
+                  setIsAutoPlaying(false);
                   setTab("exercises");
+                  setSandboxReturnTab(null);
                   setRightPaneTab("notation");
                 }}
                 className={tab === "exercises" ? "btn-primary-dark h-8 px-2.5 text-xs" : "btn-secondary h-8 px-2.5 text-xs"}
@@ -606,7 +824,17 @@ export function LessonWorkspace({
               </button>
             )}
 
-            {!hasAnyContent && (
+            {hasAnyContent ? (
+              <button
+                type="button"
+                onClick={openSandboxFromCurrent}
+                className={tab === "sandbox" ? "btn-primary-dark h-8 px-2.5 text-xs" : "btn-secondary h-8 px-2.5 text-xs"}
+                title="Open free analysis board from current position"
+              >
+                <FlaskConical className="h-3.5 w-3.5" />
+                Analyze
+              </button>
+            ) : (
               <button
                 type="button"
                 onClick={() => setTab("sandbox")}
@@ -642,10 +870,37 @@ export function LessonWorkspace({
         </div>
 
         {/* 3-Pane ChessBase Docked Layout: Left Pane | Full Board Center | Right Pane */}
-        <div className="cb-grid">
+        <div className={`cb-grid${sidebarOpenDesktop ? "" : " sidebar-collapsed"}`}>
+          {/* Mobile Drawer Backdrop */}
+          {mobileDrawerOpen && (
+            <div
+              className="cb-drawer-backdrop"
+              aria-hidden="true"
+              onClick={() => setMobileDrawerOpen(false)}
+            />
+          )}
+
           {/* LEFT PANE: Persistent Topic, Chapter & Study/Exercise Navigator */}
-          <aside className="cb-pane-left" aria-label="Curriculum Navigator">
-            <div className="mb-3 grid grid-cols-2 gap-1 rounded-lg border p-1" style={{ borderColor: "var(--border)", backgroundColor: "var(--surface)" }}>
+          <aside
+            className={`cb-pane-left${mobileDrawerOpen ? " mobile-open" : ""}`}
+            aria-label="Curriculum Navigator"
+          >
+            {/* Mobile drawer header */}
+            <div className="mb-2.5 flex items-center justify-between lg:hidden">
+              <span className="font-mono-tech text-xs font-bold uppercase tracking-wider text-[var(--ink-900)]">
+                Course Navigator
+              </span>
+              <button
+                type="button"
+                onClick={() => setMobileDrawerOpen(false)}
+                aria-label="Close navigator"
+                className="btn-secondary h-7 w-7 p-0"
+              >
+                <X className="h-3.5 w-3.5" />
+              </button>
+            </div>
+
+            <div className="mb-2.5 grid grid-cols-2 gap-1 rounded-lg border p-1" style={{ borderColor: "var(--border)", backgroundColor: "var(--surface)" }}>
               <button
                 type="button"
                 onClick={() => setLeftPaneTab("navigator")}
@@ -670,6 +925,27 @@ export function LessonWorkspace({
                 <FolderTree className="h-3 w-3" />
                 All Topics
               </button>
+            </div>
+
+            {/* Quick Search Filter inside Left Pane */}
+            <div className="relative mb-3">
+              <Search
+                aria-hidden="true"
+                className="pointer-events-none absolute left-2.5 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-[var(--fg3)]"
+              />
+              <input
+                type="search"
+                value={navSearch}
+                onChange={(e) => setNavSearch(e.target.value)}
+                placeholder={
+                  leftPaneTab === "topics"
+                    ? "Filter topics..."
+                    : "Filter studies or chapters..."
+                }
+                aria-label="Filter navigator items"
+                className="search-input h-8 text-xs"
+                style={{ paddingLeft: "1.9rem", fontSize: "0.74rem" }}
+              />
             </div>
 
             {leftPaneTab === "navigator" ? (
@@ -718,20 +994,29 @@ export function LessonWorkspace({
                     )}
 
                     <div className="max-h-56 space-y-0.5 overflow-y-auto pr-1">
-                      {filteredTheoryIndices.map(({ g, idx }) => (
-                        <button
-                          key={g.id}
-                          type="button"
-                          onClick={() => setSelectedTheoryIdx(idx)}
-                          className={`cb-list-item${idx === selectedTheoryIdx ? " active" : ""}`}
-                        >
-                          <span className="truncate">
-                            {module.kind === "endgames"
-                              ? `#${g.round || idx + 1} ${g.topic || g.event}`
-                              : `${idx + 1}. ${g.event.replace(/^[^-]+-\s*/, "")}`}
-                          </span>
-                        </button>
-                      ))}
+                      {filteredTheoryIndices.length === 0 ? (
+                        <div className="px-2 py-2 font-mono-tech text-[11px] text-[var(--fg3)]">
+                          No matching studies.
+                        </div>
+                      ) : (
+                        filteredTheoryIndices.map(({ g, idx }) => (
+                          <button
+                            key={g.id}
+                            type="button"
+                            onClick={() => {
+                              setSelectedTheoryIdx(idx);
+                              setMobileDrawerOpen(false);
+                            }}
+                            className={`cb-list-item${idx === selectedTheoryIdx ? " active" : ""}`}
+                          >
+                            <span className="truncate">
+                              {module.kind === "endgames"
+                                ? `#${g.round || idx + 1} ${g.topic || g.event}`
+                                : `${idx + 1}. ${g.event.replace(/^[^-]+-\s*/, "")}`}
+                            </span>
+                          </button>
+                        ))
+                      )}
                     </div>
                   </div>
                 )}
@@ -750,7 +1035,10 @@ export function LessonWorkspace({
                           <button
                             key={ex.id}
                             type="button"
-                            onClick={() => setSelectedExIdx(idx)}
+                            onClick={() => {
+                              setSelectedExIdx(idx);
+                              setMobileDrawerOpen(false);
+                            }}
                             className={`font-mono-tech flex h-8 items-center justify-center rounded border text-xs font-bold transition-colors ${
                               isCurr
                                 ? "border-[var(--ink-900)] bg-[var(--ink-900)] text-[var(--fg-inv)]"
@@ -787,37 +1075,64 @@ export function LessonWorkspace({
                     </div>
                   ) : (
                     <div className="space-y-0.5">
-                      {course.modules.map((item) => {
-                        const isCurr = item.moduleId === module.moduleId;
-                        if (!item.isReady) {
-                          return (
-                            <div key={item.moduleId} className="cb-list-item queued">
-                              <span className="truncate">
-                                {String(item.order + 1).padStart(2, "0")} ·{" "}
-                                {item.title.replace(/^Chapter\s+\d+:\s*/i, "")}
-                              </span>
-                              <span className="shrink-0 text-[10px] text-[var(--fg3)]">
-                                QUEUED
-                              </span>
-                            </div>
+                      {filteredCourseModules.length === 0 ? (
+                        <div className="px-2 py-2 font-mono-tech text-[11px] text-[var(--fg3)]">
+                          No matching chapters.
+                        </div>
+                      ) : (
+                        filteredCourseModules.map((item) => {
+                          const isCurr = item.moduleId === module.moduleId;
+                          const isDone = Boolean(
+                            allCompletedMap[moduleStorageKey(course.id, item.moduleId)]
                           );
-                        }
-                        return (
-                          <Link
-                            key={item.moduleId}
-                            href={`/courses/${course.id}/${item.moduleId}`}
-                            className={`cb-list-item${isCurr ? " active" : ""}`}
-                          >
-                            <span className="truncate">
-                              {String(item.order + 1).padStart(2, "0")} ·{" "}
-                              {item.title.replace(/^Chapter\s+\d+:\s*/i, "")}
-                            </span>
-                            <span className="shrink-0 text-[10px] text-[var(--blue)]">
-                              {isCurr ? "OPEN" : "GO"}
-                            </span>
-                          </Link>
-                        );
-                      })}
+                          if (!item.isReady) {
+                            return (
+                              <div key={item.moduleId} className="cb-list-item queued">
+                                <span className="truncate">
+                                  {String(item.order + 1).padStart(2, "0")} ·{" "}
+                                  {item.title.replace(/^Chapter\s+\d+:\s*/i, "")}
+                                </span>
+                                <span className="shrink-0 text-[10px] text-[var(--fg3)]">
+                                  QUEUED
+                                </span>
+                              </div>
+                            );
+                          }
+                          return (
+                            <Link
+                              key={item.moduleId}
+                              href={`/courses/${course.id}/${item.moduleId}`}
+                              onClick={() => setMobileDrawerOpen(false)}
+                              className={`cb-list-item${isCurr ? " active" : ""}`}
+                            >
+                              <span className="flex min-w-0 items-center gap-1.5">
+                                {isDone && (
+                                  <CheckCircle2
+                                    aria-label="Completed"
+                                    className="h-3 w-3 shrink-0 text-[var(--green)]"
+                                  />
+                                )}
+                                <span className="truncate">
+                                  {String(item.order + 1).padStart(2, "0")} ·{" "}
+                                  {item.title.replace(/^Chapter\s+\d+:\s*/i, "")}
+                                </span>
+                              </span>
+                              <span
+                                className="shrink-0 text-[10px]"
+                                style={{
+                                  color: isDone
+                                    ? "var(--green)"
+                                    : isCurr
+                                      ? "var(--blue)"
+                                      : "var(--fg3)",
+                                }}
+                              >
+                                {isCurr ? "OPEN" : isDone ? "DONE" : "GO"}
+                              </span>
+                            </Link>
+                          );
+                        })
+                      )}
                     </div>
                   )}
                 </div>
@@ -826,7 +1141,13 @@ export function LessonWorkspace({
               /* Cross-level Topic Switcher */
               <div className="space-y-4">
                 {LEVEL_GROUPS.map((grp) => {
-                  const grpCourses = allCourses.filter((c) => c.level === grp.id);
+                  const grpCourses = allCourses.filter((c) => {
+                    if (c.level !== grp.id) return false;
+                    if (!navQ) return true;
+                    return `${c.title} ${c.levelLabel} ${c.description}`
+                      .toLowerCase()
+                      .includes(navQ);
+                  });
                   if (grpCourses.length === 0) return null;
                   return (
                     <div key={grp.id} className="space-y-1">
@@ -839,6 +1160,7 @@ export function LessonWorkspace({
                           <Link
                             key={c.id}
                             href={`/courses/${c.id}`}
+                            onClick={() => setMobileDrawerOpen(false)}
                             className={`cb-list-item${c.id === course.id ? " active" : ""}`}
                           >
                             <span className="truncate">{c.title}</span>
@@ -860,7 +1182,7 @@ export function LessonWorkspace({
           {/* CENTER PANE: Full-Viewport Wooden Chessboard + Transport Bar */}
           <section className="cb-pane-center" aria-label="Full Chessboard View">
             <div className="cb-board-stage">
-              {/* Board Header Bar (Player/Study Header + Side-to-Move Chip) */}
+              {/* Board Header Bar (Player/Study Header + Quick Study Jump + Side-to-Move Chip) */}
               <div
                 className="glass-panel flex flex-wrap items-center justify-between gap-2 rounded-lg border px-3 py-2"
                 style={{
@@ -874,14 +1196,63 @@ export function LessonWorkspace({
                   <div className="font-mono-tech truncate text-[11px] text-[var(--fg2)]">
                     {tab === "theory" && activeStudyGame
                       ? activeNode
-                        ? `Move ${activeNode.moveNumber}${activeNode.turn === "b" ? "..." : "."} ${activeNode.san}`
-                        : "Starting Position"
+                        ? `Move ${activeNode.moveNumber}${activeNode.turn === "b" ? "..." : "."} ${activeNode.san} (${activeMainlineIdx >= 0 ? activeMainlineIdx + 1 : 0}/${mainline.length})`
+                        : `Starting Position (0/${mainline.length})`
                       : tab === "exercises" && activeExGame
                         ? `${"★".repeat(Math.max(1, parseInt(activeExGame.stars || "1", 10)))} · ${activeExGame.points} pt${activeExGame.points === 1 ? "" : "s"}`
                         : "Click a piece and square to test variations"}
                   </div>
                 </div>
-                <span className="meta-chip blue shrink-0">{sideToMoveLabel}</span>
+
+                <div className="flex shrink-0 items-center gap-1.5">
+                  {tab === "theory" && theoryGames.length > 1 && (
+                    <div className="flex items-center gap-1">
+                      <button
+                        type="button"
+                        disabled={selectedTheoryIdx === 0}
+                        onClick={() => setSelectedTheoryIdx((i) => Math.max(0, i - 1))}
+                        className="fanout-btn-secondary h-7 w-7 p-0 disabled:opacity-35"
+                        aria-label="Previous study"
+                        title="Previous study"
+                      >
+                        <ChevronLeft className="h-3.5 w-3.5" />
+                      </button>
+                      <span className="font-mono-tech text-[10.5px] font-bold text-[var(--fg2)]">
+                        {selectedTheoryIdx + 1}/{theoryGames.length}
+                      </span>
+                      <button
+                        type="button"
+                        disabled={selectedTheoryIdx >= theoryGames.length - 1}
+                        onClick={() =>
+                          setSelectedTheoryIdx((i) =>
+                            Math.min(theoryGames.length - 1, i + 1)
+                          )
+                        }
+                        className="fanout-btn-secondary h-7 w-7 p-0 disabled:opacity-35"
+                        aria-label="Next study"
+                        title="Next study"
+                      >
+                        <ChevronRight className="h-3.5 w-3.5" />
+                      </button>
+                    </div>
+                  )}
+
+                  {tab === "sandbox" && sandboxReturnTab && (
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setTab(sandboxReturnTab);
+                        setSandboxReturnTab(null);
+                      }}
+                      className="btn-secondary h-7 px-2 text-[10.5px]"
+                    >
+                      <ArrowLeft className="h-3 w-3" />
+                      Back to {sandboxReturnTab === "theory" ? "Study" : "Exercise"}
+                    </button>
+                  )}
+
+                  <span className="meta-chip blue shrink-0">{sideToMoveLabel}</span>
+                </div>
               </div>
 
               {/* Full Chessboard using Repo Wood & Piece Sprites */}
@@ -898,24 +1269,72 @@ export function LessonWorkspace({
               )}
 
               {tab === "exercises" && activeExGame && (
-                <ChessBoard
-                  fen={puzzleFen}
-                  orientation={puzzleOrientation}
-                  interactive={puzzleFeedback !== "correct"}
-                  onMove={handlePuzzleMove}
-                  lastMove={puzzleLastMove}
-                  csl={[
-                    ...hintHighlights,
-                    ...(puzzlePlayedSans.length === 0 ? activeExGame.initialCsl : []),
-                  ]}
-                  cal={
-                    puzzlePlayedSans.length === 0 && solutionRevealed
-                      ? activeExGame.initialCal
-                      : []
-                  }
-                  feedbackState={puzzleFeedback}
-                  maxSizePx={680}
-                />
+                <>
+                  <ChessBoard
+                    fen={puzzleFen}
+                    orientation={puzzleOrientation}
+                    interactive={puzzleFeedback !== "correct"}
+                    onMove={handlePuzzleMove}
+                    lastMove={puzzleLastMove}
+                    csl={[
+                      ...hintHighlights,
+                      ...(puzzlePlayedSans.length === 0 ? activeExGame.initialCsl : []),
+                    ]}
+                    cal={
+                      puzzlePlayedSans.length === 0 && solutionRevealed
+                        ? activeExGame.initialCal
+                        : []
+                    }
+                    feedbackState={puzzleFeedback}
+                    wrongMoveCount={wrongMoveCount}
+                    maxSizePx={680}
+                  />
+
+                  {/* Inline Exercise Feedback Strip right below the board */}
+                  <div
+                    className="flex flex-wrap items-center justify-between gap-2 rounded-lg border px-3 py-1.5 font-mono-tech text-[11.5px]"
+                    style={{
+                      borderColor:
+                        puzzleFeedback === "correct"
+                          ? "var(--green)"
+                          : puzzleFeedback === "wrong"
+                            ? "var(--red)"
+                            : "var(--divider)",
+                      backgroundColor:
+                        puzzleFeedback === "correct"
+                          ? "var(--green-soft)"
+                          : puzzleFeedback === "wrong"
+                            ? "var(--red-soft)"
+                            : "var(--elevated)",
+                      color:
+                        puzzleFeedback === "correct"
+                          ? "var(--green)"
+                          : puzzleFeedback === "wrong"
+                            ? "var(--red)"
+                            : "var(--fg2)",
+                    }}
+                  >
+                    <span className="min-w-0 flex-1 truncate font-bold">
+                      {puzzleMessage ||
+                        activeExGame.initialComment ||
+                        `Find the strongest move for ${activeExGame.sideToMove === "w" ? "White" : "Black"}.`}
+                    </span>
+                    {puzzleFeedback === "correct" &&
+                      selectedExIdx < exerciseGames.length - 1 && (
+                        <button
+                          type="button"
+                          onClick={() => setSelectedExIdx((i) => i + 1)}
+                          className="btn-primary-dark h-6 shrink-0 px-2.5 text-[10.5px]"
+                          style={{
+                            background: "var(--green)",
+                            borderColor: "var(--green)",
+                          }}
+                        >
+                          Next Ex -&gt;
+                        </button>
+                      )}
+                  </div>
+                </>
               )}
 
               {tab === "sandbox" && (
@@ -945,7 +1364,10 @@ export function LessonWorkspace({
                     <div className="flex items-center gap-1.5">
                       <button
                         type="button"
-                        onClick={goStart}
+                        onClick={() => {
+                          setIsAutoPlaying(false);
+                          goStart();
+                        }}
                         aria-label="Start position"
                         className="fanout-btn-secondary h-8 w-8 p-0"
                       >
@@ -953,7 +1375,10 @@ export function LessonWorkspace({
                       </button>
                       <button
                         type="button"
-                        onClick={stepPrev}
+                        onClick={() => {
+                          setIsAutoPlaying(false);
+                          stepPrev();
+                        }}
                         aria-label="Previous move"
                         className="fanout-btn-secondary h-8 w-8 p-0"
                       >
@@ -961,7 +1386,32 @@ export function LessonWorkspace({
                       </button>
                       <button
                         type="button"
-                        onClick={stepNext}
+                        disabled={mainline.length === 0}
+                        onClick={() => {
+                          if (!isAutoPlaying && activeNode?.id === mainline[mainline.length - 1]?.id) {
+                            setActiveNode(null);
+                          }
+                          setIsAutoPlaying((p) => !p);
+                        }}
+                        aria-label={isAutoPlaying ? "Pause auto-play" : "Play moves automatically"}
+                        title={isAutoPlaying ? "Pause (Space)" : "Auto-play (Space)"}
+                        className="fanout-btn-secondary h-8 px-2.5 text-xs disabled:opacity-40"
+                      >
+                        {isAutoPlaying ? (
+                          <Pause className="h-3.5 w-3.5" />
+                        ) : (
+                          <Play className="h-3.5 w-3.5" />
+                        )}
+                        <span className="hidden sm:inline">
+                          {isAutoPlaying ? "Pause" : "Play"}
+                        </span>
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => {
+                          setIsAutoPlaying(false);
+                          stepNext();
+                        }}
                         aria-label="Next move"
                         className="fanout-btn-primary h-8 px-3 text-xs"
                       >
@@ -970,7 +1420,10 @@ export function LessonWorkspace({
                       </button>
                       <button
                         type="button"
-                        onClick={goEnd}
+                        onClick={() => {
+                          setIsAutoPlaying(false);
+                          goEnd();
+                        }}
                         aria-label="Final position"
                         className="fanout-btn-secondary h-8 w-8 p-0"
                       >
@@ -979,8 +1432,8 @@ export function LessonWorkspace({
                     </div>
 
                     <div className="flex items-center gap-1.5">
-                      <span className="font-mono-tech hidden text-[11px] text-[var(--fg3)] sm:inline">
-                        ←/→ keys
+                      <span className="font-mono-tech hidden text-[10.5px] text-[var(--fg3)] sm:inline">
+                        ←/→ · Space · F
                       </span>
                       <button
                         type="button"
@@ -988,6 +1441,7 @@ export function LessonWorkspace({
                           setStudyOrientation((o) => (o === "w" ? "b" : "w"))
                         }
                         className="fanout-btn-secondary h-8 px-2.5 text-xs"
+                        title="Flip board (F)"
                       >
                         <RefreshCw className="h-3.5 w-3.5" />
                         Flip
@@ -1115,6 +1569,20 @@ export function LessonWorkspace({
                   </>
                 )}
               </div>
+
+              {/* Slim Progress Rail */}
+              {(tab === "theory" || tab === "exercises") && (
+                <div className="cb-progress-rail" aria-hidden="true">
+                  <div
+                    className={`cb-progress-fill${
+                      tab === "exercises" && exProgressPct === 100 ? " solved" : ""
+                    }`}
+                    style={{
+                      width: `${tab === "theory" ? studyProgressPct : exProgressPct}%`,
+                    }}
+                  />
+                </div>
+              )}
             </div>
           </section>
 
@@ -1384,6 +1852,8 @@ export function LessonWorkspace({
                     </div>
                   </>
                 )}
+
+                {moduleNavFooter}
               </div>
             )}
 
@@ -1487,28 +1957,7 @@ export function LessonWorkspace({
                 )}
 
                 {/* Quick Prev / Next Module Switcher inside Right Pane footer */}
-                <div className="grid grid-cols-2 gap-2 pt-2">
-                  {prevModule ? (
-                    <Link
-                      href={`/courses/${course.id}/${prevModule.moduleId}`}
-                      className="btn-secondary justify-start truncate px-2.5 py-2 text-[11px]"
-                    >
-                      <ArrowLeft className="h-3.5 w-3.5 shrink-0" />
-                      <span className="truncate">{prevModule.title}</span>
-                    </Link>
-                  ) : (
-                    <div />
-                  )}
-                  {nextModule ? (
-                    <Link
-                      href={`/courses/${course.id}/${nextModule.moduleId}`}
-                      className="btn-primary-dark justify-end truncate px-2.5 py-2 text-[11px]"
-                    >
-                      <span className="truncate">{nextModule.title}</span>
-                      <ArrowRight className="h-3.5 w-3.5 shrink-0" />
-                    </Link>
-                  ) : null}
-                </div>
+                {moduleNavFooter}
               </div>
             )}
           </aside>
