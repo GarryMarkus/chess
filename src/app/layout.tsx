@@ -25,8 +25,8 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   title: {
-    default: "chess.courses — Structured Chess Study Hub",
-    template: "%s — chess.courses",
+    default: "chess-garrymarkus",
+    template: "%s — chess-garrymarkus",
   },
   description:
     "Interactive chess study modules, annotated master games, endgame guides, and tactical workbooks.",
