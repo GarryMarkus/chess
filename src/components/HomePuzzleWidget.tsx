@@ -3,7 +3,7 @@
 import React, { useEffect, useState } from "react";
 import Link from "next/link";
 import { Chess } from "chess.js";
-import { ArrowRight, BookOpen, ChevronRight, Lightbulb, RotateCcw } from "lucide-react";
+import { ArrowRight, ChevronRight } from "lucide-react";
 import type { FeaturedLessonPosition } from "@/lib/types";
 import { ChessBoard } from "./ChessBoard";
 
@@ -178,31 +178,31 @@ export function HomePuzzleWidget({
       ? "var(--green)"
       : status === "wrong"
         ? "var(--red)"
-        : "var(--fg1)";
+        : "var(--fg-body)";
 
   return (
-    <div className="hero-triptych">
-      {/* Left Wing: 01 / Position Index Ledger */}
-      <aside className="hero-triptych-wing hero-triptych-index" aria-label="Featured lesson positions">
+    <section className="hero-triptych" aria-label="Interactive chess puzzle preview">
+      {/* Left Wing: 01 / Positions (matches py-aiml 01 / LESSONS) */}
+      <aside className="hero-triptych-wing" aria-label="Featured lesson positions">
         <div className="hero-wing-label">
-          <span>01</span>
+          <span className="hero-wing-num">01</span>
           <span className="hero-wing-sep">/</span>
           <span>POSITIONS</span>
         </div>
 
-        {/* Desktop: Vertical Hairline Ledger · Mobile: Compact Horizontal Tabs */}
-        <div className="hero-index-list">
+        <div className="hero-index-list" role="tablist" aria-label="Preview positions">
           {positions.map((p, i) => {
             const active = i === idx;
             return (
               <button
                 key={p.id}
                 type="button"
-                aria-pressed={active}
+                role="tab"
+                aria-selected={active}
                 onClick={() => selectPuzzle(i)}
                 className={`hero-index-row${active ? " is-active" : ""}`}
               >
-                <span className="hero-index-num">0{i + 1}</span>
+                <span className="hero-index-num">{String(i + 1).padStart(2, "0")}</span>
                 <span className="hero-index-body">
                   <span className="hero-index-title">
                     {shortChapterLabel(p.moduleTitle)}
@@ -215,107 +215,99 @@ export function HomePuzzleWidget({
                     {p.sideToMove === "w" ? "White" : "Black"} to move
                   </span>
                 </span>
-                <ChevronRight className="hero-index-arrow" aria-hidden="true" />
+                {active && (
+                  <ChevronRight className="hero-index-arrow" aria-hidden="true" />
+                )}
               </button>
             );
           })}
         </div>
 
         <p className="hero-index-tip">
-          Move pieces directly on the board. Right-click to highlight or draw arrows.
+          Select any position to move pieces directly on the board and verify tactics.
         </p>
       </aside>
 
-      {/* Center Stage: Sculpted Gallery Chessboard */}
+      {/* Center Stage: Sculpted Gallery Chessboard (matches py-aiml wb-stage) */}
       <div className="hero-triptych-board">
-        <div className="hero-board-frame">
-          <div className="hero-board-inner">
-            <ChessBoard
-              fen={fen}
-              orientation={puzzle.sideToMove}
-              interactive={status !== "correct"}
-              onMove={handleMove}
-              lastMove={lastMove}
-              csl={hintHighlight}
-              feedbackState={status}
-              wrongMoveCount={wrongMoveCount}
-              maxSizePx={420}
-            />
+        <div className="hero-stage-card">
+          <div className="hero-board-frame">
+            <div className="hero-board-inner">
+              <ChessBoard
+                fen={fen}
+                orientation={puzzle.sideToMove}
+                interactive={status !== "correct"}
+                onMove={handleMove}
+                lastMove={lastMove}
+                csl={hintHighlight}
+                feedbackState={status}
+                wrongMoveCount={wrongMoveCount}
+                maxSizePx={416}
+              />
+            </div>
           </div>
         </div>
       </div>
 
-      {/* Right Wing: 02 / Tournament Scoresheet & Actions */}
-      <aside className="hero-triptych-wing hero-triptych-ledger" aria-label="Active position details">
+      {/* Right Wing: 02 / Scoresheet & Actions (matches py-aiml 02 / QUICK CHECK) */}
+      <aside className="hero-triptych-wing" aria-label="Active position details">
         <div className="hero-wing-label">
-          <span>02</span>
+          <span className="hero-wing-num">02</span>
           <span className="hero-wing-sep">/</span>
           <span>SCORESHEET</span>
         </div>
 
-        <div className="hero-ledger-head">
-          <h2 className="font-mono-tech text-[15.5px] font-bold leading-snug tracking-[-0.02em] text-[var(--ink-900)]">
-            <Link
-              href={puzzle.lessonHref}
-              className="text-[var(--ink-900)] transition-colors hover:text-[var(--blue)] hover:no-underline"
-            >
-              {puzzle.moduleTitle}
-            </Link>
-          </h2>
-          <p className="mt-1.5 flex items-center gap-2 font-mono-tech text-[11px] uppercase tracking-[0.08em] text-[var(--fg2)]">
-            <span
-              className={`hero-turn-swatch${puzzle.sideToMove === "w" ? " is-white" : " is-black"}`}
-              aria-hidden="true"
-            />
-            <span>{sideLabel}</span>
+        <div className="hero-right-body">
+          <div className="hero-ledger-head">
+            <h2>
+              <Link href={puzzle.lessonHref}>{puzzle.moduleTitle}</Link>
+            </h2>
+            <p className="hero-ledger-side">
+              <span
+                className={`hero-turn-swatch${puzzle.sideToMove === "w" ? " is-white" : " is-black"}`}
+                aria-hidden="true"
+              />
+              <span>{sideLabel}</span>
+            </p>
+          </div>
+
+          <p className="hero-ledger-prompt" style={{ color: promptColor }}>
+            {displayMessage}
           </p>
+
+          <div className="hero-scoresheet-line" aria-live="polite">
+            <span className="hero-scoresheet-tag">LINE</span>
+            <span className="hero-scoresheet-moves">
+              {formatMovePairs(playedSans, puzzle.sideToMove)}
+            </span>
+          </div>
         </div>
 
-        {/* Status / Prompt Note */}
-        <div
-          className="hero-ledger-prompt"
-          style={{ color: promptColor }}
-        >
-          {displayMessage}
-        </div>
-
-        {/* Recessed Algebraic Scoresheet Readout */}
-        <div className="hero-scoresheet-line" aria-live="polite">
-          <span className="hero-scoresheet-tag">LINE</span>
-          <span className="hero-scoresheet-moves">
-            {formatMovePairs(playedSans, puzzle.sideToMove)}
-          </span>
-        </div>
-
-        {/* Aligned Action Grid — Secondary Brass Accent Keeps Continue Learning Dominant */}
         <div className="hero-ledger-actions">
-          <div className="grid w-full grid-cols-2 gap-2">
+          <div className="hero-btn-pair">
             <button
               type="button"
               disabled={status === "correct"}
               onClick={() => setHintOn(true)}
               className="hero-ctrl-btn"
             >
-              <Lightbulb className="h-3.5 w-3.5 shrink-0" />
-              <span>Hint</span>
+              Hint
             </button>
             <button
               type="button"
               onClick={() => selectPuzzle(idx)}
               className="hero-ctrl-btn"
             >
-              <RotateCcw className="h-3.5 w-3.5 shrink-0" />
-              <span>Reset</span>
+              Reset
             </button>
           </div>
 
           <Link href={puzzle.lessonHref} className="hero-lesson-btn">
-            <BookOpen className="h-3.5 w-3.5 shrink-0" />
             <span>Open Lesson</span>
             <ArrowRight className="hero-lesson-arrow h-3.5 w-3.5 shrink-0" />
           </Link>
         </div>
       </aside>
-    </div>
+    </section>
   );
 }
