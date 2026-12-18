@@ -226,7 +226,9 @@ function buildDailyDrills(courses: CourseInfo[]): DailyDrillSpec[] {
   }
 
   const games = courses.find((c) => c.id === "move-by-move-master-games");
-  const firstGame = games?.modules.find((m) => m.isReady);
+  const firstGame =
+    games?.modules.find((m) => m.isReady && /Game\d+/i.test(m.moduleId)) ||
+    games?.modules.find((m) => m.isReady);
   if (games && firstGame) {
     drills.push({
       id: "drill-game",
@@ -339,6 +341,35 @@ export function CourseHubExplorer({
         .includes(q);
     });
   }, [upcomingCourses, q]);
+
+  const matchingActiveSections = useMemo(() => {
+    return LEVEL_SECTIONS.map((levelSection) => {
+      if (activeLevel !== "all" && activeLevel !== levelSection.id) return null;
+
+      const levelCourses = activeCourses.filter((c) => c.level === levelSection.id);
+
+      const matchingCourses = levelCourses
+        .map((course) => {
+          const courseHeaderMatches =
+            !q ||
+            `${course.title} ${course.levelLabel} ${course.description} ${course.repertoire || ""} ${course.type}`
+              .toLowerCase()
+              .includes(q);
+
+          const matchingModules = course.modules.filter((m) => {
+            if (!q || courseHeaderMatches) return true;
+            return `${m.title} ${m.moduleId} ${m.kind}`.toLowerCase().includes(q);
+          });
+
+          if (matchingModules.length === 0) return null;
+          return { course, matchingModules };
+        })
+        .filter((entry): entry is NonNullable<typeof entry> => entry !== null);
+
+      if (matchingCourses.length === 0) return null;
+      return { levelSection, matchingCourses };
+    }).filter((entry): entry is NonNullable<typeof entry> => entry !== null);
+  }, [activeCourses, activeLevel, q]);
 
   return (
     <div className="space-y-12">
@@ -455,31 +486,28 @@ export function CourseHubExplorer({
 
         {/* Active Level Sections (53 live modules across 5 live courses) */}
         <div className="space-y-8">
-          {LEVEL_SECTIONS.map((levelSection) => {
-            if (activeLevel !== "all" && activeLevel !== levelSection.id) return null;
+          {matchingActiveSections.length === 0 && matchingUpcoming.length === 0 && (
+            <div
+              className="glass-panel flex flex-col items-center justify-center gap-2 rounded-xl border p-6 text-center"
+              style={{ borderColor: "var(--border)" }}
+            >
+              <p className="font-mono-tech text-xs font-bold text-[var(--ink-900)]">
+                No matching modules found for &ldquo;{searchQuery.trim()}&rdquo;
+              </p>
+              <button
+                type="button"
+                onClick={() => {
+                  setSearchQuery("");
+                  setActiveLevel("all");
+                }}
+                className="btn-secondary h-7 px-3 text-[11px]"
+              >
+                Reset filters
+              </button>
+            </div>
+          )}
 
-            const levelCourses = activeCourses.filter((c) => c.level === levelSection.id);
-
-            const matchingCourses = levelCourses
-              .map((course) => {
-                const courseHeaderMatches =
-                  !q ||
-                  `${course.title} ${course.levelLabel} ${course.description} ${course.repertoire || ""} ${course.type}`
-                    .toLowerCase()
-                    .includes(q);
-
-                const matchingModules = course.modules.filter((m) => {
-                  if (!q || courseHeaderMatches) return true;
-                  return `${m.title} ${m.moduleId} ${m.kind}`.toLowerCase().includes(q);
-                });
-
-                if (matchingModules.length === 0) return null;
-                return { course, matchingModules };
-              })
-              .filter((entry): entry is NonNullable<typeof entry> => entry !== null);
-
-            if (matchingCourses.length === 0) return null;
-
+          {matchingActiveSections.map(({ levelSection, matchingCourses }) => {
             const count = matchingCourses.length;
             const gridColsClass =
               count === 3
