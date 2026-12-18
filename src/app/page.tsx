@@ -71,20 +71,20 @@ export default function HomePage() {
               tactical drills built around the board.
             </p>
 
-            <div className="flex flex-wrap items-center gap-2.5">
+            <div className="grid grid-cols-2 gap-2.5 sm:flex sm:shrink-0 sm:items-center">
               <Link
-                className="btn-primary-dark h-9 px-4 text-xs whitespace-nowrap"
+                className="btn-primary-dark h-10 rounded-md px-2.5 text-[11px] whitespace-nowrap sm:px-5 sm:text-xs"
                 href={latestHref}
               >
                 <span>Continue Learning</span>
-                <ArrowRight className="h-3.5 w-3.5" />
+                <ArrowRight className="h-3.5 w-3.5 shrink-0" />
               </Link>
               <a
-                className="btn-secondary h-9 px-3.5 text-xs whitespace-nowrap"
+                className="btn-secondary h-10 rounded-md px-2.5 text-[11px] whitespace-nowrap sm:px-4 sm:text-xs"
                 href="#tracks"
               >
                 <span>Explore Tracks</span>
-                <ArrowDown className="h-3.5 w-3.5" />
+                <ArrowDown className="h-3.5 w-3.5 shrink-0" />
               </a>
             </div>
           </div>
