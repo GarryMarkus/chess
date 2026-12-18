@@ -769,11 +769,12 @@ export function getFeaturedLessonPositions(): FeaturedLessonPosition[] {
     { courseId: "structured-fundamentals-1", moduleId: "Chapter01_Mating_motifs", exerciseIdx: 1 },
     { courseId: "deep-calculation-training", moduleId: "Chapter01_Dynamic_and_Static_Positions", exerciseIdx: 0 },
     { courseId: "core-tactical-motifs", moduleId: "Chapter06_Pins", exerciseIdx: 0 },
+    { courseId: "core-tactical-motifs", moduleId: "Chapter07_Skewer", exerciseIdx: 0 },
   ];
 
   const featured: FeaturedLessonPosition[] = [];
   for (const t of targets) {
-    if (featured.length >= 3) break;
+    if (featured.length >= 4) break;
     const detail = getModuleDetail(t.courseId, t.moduleId);
     if (!detail) continue;
 
