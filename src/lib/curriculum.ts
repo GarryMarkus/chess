@@ -208,6 +208,8 @@ function toDiskModuleId(rawCatalogId: string, publicModuleId: string): string {
 function sanitizeReferenceText(text: string): string {
   if (!text) return "";
   return text
+    .replace(/\s*\(\s*Book\s+Ex\.?\s*[^)]*\)/gi, "")
+    .replace(/\bBook\s+Ex\.?\s*\d+\b/gi, "")
     .replace(/Basic Endings For Beginners/gi, "Essential Endgame Studies")
     .replace(/Basic_Endings_For_Beginners/gi, "Essential_Endgame_Positions")
     .replace(/Peter Giannatos,?\s*/gi, "")
