@@ -126,7 +126,7 @@ export function HomePuzzleWidget({
       } catch {
         // ignore if switched away
       }
-    }, 240);
+    }, 460);
   };
 
   let hintHighlight: { square: string; color: "Y" }[] = [];
