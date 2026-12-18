@@ -32,7 +32,7 @@ export default async function TrackPage({
   const cmdItems = buildHubCommandItems(allCourses);
 
   return (
-    <div className="mx-auto max-w-[880px] px-4 pt-6 sm:px-6 sm:pt-8">
+    <div className="relative z-10 mx-auto max-w-[880px] px-4 pt-6 sm:px-6 sm:pt-8">
       {/* Lightweight Inline Header Row (Replaces Sticky Navbar) */}
       <div className="mb-1 flex items-center justify-between gap-3">
         <Link
