@@ -201,19 +201,19 @@ main,
   background-clip: content-box;
 }
 
-/* --- Topbar (60px Glass Bar) --- */
+/* --- Topbar (56px Minimal Frosted Bar) --- */
 .topbar {
   position: sticky;
   top: 0;
   z-index: 50;
-  height: 60px;
-  background-color: var(--topbar-glass);
+  height: 56px;
+  background-color: rgba(7, 9, 16, 0.9);
   background-image: var(--glass-noise);
   background-repeat: repeat;
-  backdrop-filter: blur(16px) saturate(110%);
-  -webkit-backdrop-filter: blur(16px) saturate(110%);
-  border-bottom: 1px solid var(--border);
-  box-shadow: var(--glass-highlight), var(--shadow-sm);
+  backdrop-filter: blur(18px) saturate(120%);
+  -webkit-backdrop-filter: blur(18px) saturate(120%);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.11);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.04) inset, 0 4px 18px rgba(0, 0, 0, 0.35);
 }
 
 .topbar-inner {
@@ -230,97 +230,88 @@ main,
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: 0.48rem;
+  gap: 0.5rem;
   color: var(--fg1);
   font-family: var(--font-mono);
   font-weight: 700;
-  font-size: 0.98rem;
-  letter-spacing: -0.01em;
+  font-size: 0.94rem;
+  letter-spacing: -0.02em;
   text-decoration: none;
+  transition: opacity 0.14s ease;
 }
 
 .brand:hover {
+  opacity: 0.9;
   text-decoration: none;
 }
 
 .brand-logo {
-  width: 22px;
-  height: 22px;
+  width: 21px;
+  height: 21px;
   flex-shrink: 0;
   display: block;
 }
 
-.beta-pill {
-  background: var(--chip);
-  color: var(--fg2);
-  border: 1px solid var(--border);
-  font-family: var(--font-mono);
-  font-size: 0.65rem;
-  font-weight: 700;
-  padding: 0.14rem 0.5rem;
-  border-radius: var(--r-sm);
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-}
-
 .topbar-nav {
-  display: none;
+  display: flex;
   align-items: center;
-  gap: 1.25rem;
+  gap: 0.25rem;
   font-family: var(--font-mono);
-  font-size: 0.84rem;
+  font-size: 0.78rem;
 }
 
-.topbar-nav a {
+.topbar-link {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.32rem 0.65rem;
+  border-radius: var(--r-sm);
+  border: 1px solid transparent;
   color: var(--fg2);
   font-weight: 700;
   text-decoration: none;
+  white-space: nowrap;
+  transition: color 0.14s ease, background-color 0.14s ease, border-color 0.14s ease;
 }
 
-.topbar-nav a:hover,
-.topbar-nav a.active {
-  color: var(--fg1);
+.topbar-link:hover {
+  color: var(--ink-900);
+  background: rgba(255, 255, 255, 0.06);
+  text-decoration: none;
 }
 
-@media (min-width: 768px) {
-  .topbar-nav {
-    display: flex;
-  }
-}
-
-.topbar-actions {
-  display: flex;
-  align-items: center;
-  gap: 0.45rem;
+.topbar-link.active {
+  color: var(--ink-900);
+  background: rgba(255, 255, 255, 0.09);
+  border-color: rgba(255, 255, 255, 0.14);
 }
 
 .btn-icon {
   font-family: var(--font-mono);
-  background: var(--elevated);
+  background: rgba(255, 255, 255, 0.05);
   color: var(--fg1);
   border: 1px solid var(--border);
-  border-radius: var(--r-pill);
-  padding: 0.34rem 0.72rem;
-  font-size: 0.8rem;
+  border-radius: var(--r-sm);
+  padding: 0.34rem 0.62rem;
+  font-size: 0.76rem;
   font-weight: 700;
   cursor: pointer;
   display: inline-flex;
   align-items: center;
   gap: 0.4rem;
-  box-shadow: var(--shadow-sm);
+  transition: background-color 0.14s ease, border-color 0.14s ease;
 }
 
 .btn-icon:hover {
-  background: var(--hover);
+  background: rgba(255, 255, 255, 0.1);
   border-color: var(--border-strong);
 }
 
 .kbd {
   font-family: var(--font-mono);
-  font-size: 0.7rem;
-  padding: 0.08rem 0.38rem;
-  border-radius: 6px;
-  background: var(--chip);
+  font-size: 0.66rem;
+  padding: 0.06rem 0.34rem;
+  border-radius: 5px;
+  background: rgba(255, 255, 255, 0.06);
   border: 1px solid var(--border);
   color: var(--fg2);
 }
@@ -1062,8 +1053,8 @@ details.module-panel {
   .lesson-sidebar {
     display: block;
     position: sticky;
-    top: 60px;
-    height: calc(100vh - 60px);
+    top: 56px;
+    height: calc(100vh - 56px);
     overflow-y: auto;
     background: var(--sidebar);
     border-right: 1px solid var(--divider);
@@ -1625,12 +1616,12 @@ details.module-panel {
   display: flex;
   flex-direction: column;
   width: 100%;
-  min-height: calc(100vh - 60px);
+  min-height: calc(100vh - 56px);
 }
 
 .cb-ribbon {
   position: sticky;
-  top: 60px;
+  top: 56px;
   z-index: 35;
   display: flex;
   flex-wrap: wrap;
@@ -1666,7 +1657,7 @@ details.module-panel {
 .cb-pane-left.mobile-open {
   display: block;
   position: fixed;
-  top: 60px;
+  top: 56px;
   bottom: 0;
   left: 0;
   z-index: 48;
@@ -1679,7 +1670,7 @@ details.module-panel {
 
 .cb-drawer-backdrop {
   position: fixed;
-  top: 60px;
+  top: 56px;
   inset-inline: 0;
   bottom: 0;
   z-index: 45;
@@ -1773,7 +1764,7 @@ details.module-panel {
   }
 
   .cb-workbench {
-    height: calc(100vh - 60px);
+    height: calc(100vh - 56px);
     overflow: hidden;
   }
 
