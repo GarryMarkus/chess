@@ -231,21 +231,17 @@ export function HomePuzzleWidget({
       {/* Center Stage: Sculpted Gallery Chessboard (matches py-aiml wb-stage) */}
       <div className="hero-triptych-board">
         <div className="hero-stage-card">
-          <div className="hero-board-frame">
-            <div className="hero-board-inner">
-              <ChessBoard
-                fen={fen}
-                orientation={puzzle.sideToMove}
-                interactive={status !== "correct"}
-                onMove={handleMove}
-                lastMove={lastMove}
-                csl={hintHighlight}
-                feedbackState={status}
-                wrongMoveCount={wrongMoveCount}
-                maxSizePx={416}
-              />
-            </div>
-          </div>
+          <ChessBoard
+            fen={fen}
+            orientation={puzzle.sideToMove}
+            interactive={status !== "correct"}
+            onMove={handleMove}
+            lastMove={lastMove}
+            csl={hintHighlight}
+            feedbackState={status}
+            wrongMoveCount={wrongMoveCount}
+            maxSizePx={424}
+          />
         </div>
       </div>
 
