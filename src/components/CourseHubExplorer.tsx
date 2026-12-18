@@ -2,42 +2,35 @@
 
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
-import { ArrowRight, ChevronDown, ChevronUp, Sparkles } from "lucide-react";
+import {
+  ArrowRight,
+  ChevronDown,
+  ChevronUp,
+  Layers,
+  Sparkles,
+} from "lucide-react";
 import { assetUrl, getTopicImageUrl } from "@/lib/assets";
 import { loadAllProgress, moduleStorageKey } from "@/lib/progress";
-import type { CourseInfo, CourseLevel, CourseType } from "@/lib/types";
-import { CourseDoneCounter, HomeLatestCheckpoint } from "@/components/CheckpointMeter";
+import type { CourseInfo, CourseLevel, CourseType, ModuleSummary } from "@/lib/types";
+import { CourseDoneCounter } from "@/components/CheckpointMeter";
 
-type LevelFilter = "all" | CourseLevel;
+type ActiveLevelFilter = "all" | "intermediate" | "upper_intermediate" | "advanced";
 
 interface LevelCardSpec {
   id: CourseLevel;
   step: string;
   title: string;
   sub: string;
-  tag: string;
-  tagLive?: boolean;
   coverSrc: string;
   coverAlt: string;
 }
 
 const LEVEL_CARDS: LevelCardSpec[] = [
   {
-    id: "beginner",
-    step: "LEVEL 01",
-    title: "Beginner",
-    sub: "Rules, piece movement & basic checkmates",
-    tag: "EMPTY",
-    coverSrc: "/images/editorial/beginner_kids.webp",
-    coverAlt: "Two young students learning chess across a wooden board",
-  },
-  {
     id: "intermediate",
     step: "LEVEL 02",
     title: "Intermediate",
     sub: "Tactics, essential endgames & classic games",
-    tag: "LIVE",
-    tagLive: true,
     coverSrc: "/images/editorial/tactics_battery.webp",
     coverAlt: "Wooden chess pieces arranged in a Queen and Knight battery attack",
   },
@@ -45,9 +38,7 @@ const LEVEL_CARDS: LevelCardSpec[] = [
     id: "upper_intermediate",
     step: "LEVEL 03",
     title: "Upper Intermediate",
-    sub: "Strategic mastery & opening systems",
-    tag: "LIVE",
-    tagLive: true,
+    sub: "Positional mastery, tactical motifs & combinations",
     coverSrc: "/images/editorial/fundamentals_simul.webp",
     coverAlt: "Master demonstrating positional moves over a tournament wooden board",
   },
@@ -56,14 +47,20 @@ const LEVEL_CARDS: LevelCardSpec[] = [
     step: "LEVEL 04",
     title: "Advanced",
     sub: "Deep calculation & analytical candidate trees",
-    tag: "LIVE",
-    tagLive: true,
     coverSrc: "/images/editorial/calculation_street.webp",
     coverAlt: "Experienced chess players calculating a complex middlegame variation",
   },
+  {
+    id: "beginner",
+    step: "LEVEL 01",
+    title: "Beginner",
+    sub: "Rules, piece movement & basic checkmates",
+    coverSrc: "/images/editorial/beginner_kids.webp",
+    coverAlt: "Two young students learning chess across a wooden board",
+  },
 ];
 
-const LEVEL_SECTIONS: { id: CourseLevel; heading: string; description: string }[] = [
+const LEVEL_SECTIONS: { id: Exclude<ActiveLevelFilter, "all">; heading: string; description: string }[] = [
   {
     id: "intermediate",
     heading: "LEVEL 02 · INTERMEDIATE",
@@ -72,17 +69,12 @@ const LEVEL_SECTIONS: { id: CourseLevel; heading: string; description: string }[
   {
     id: "upper_intermediate",
     heading: "LEVEL 03 · UPPER INTERMEDIATE",
-    description: "Positional mastery, tactical combinations & opening systems",
+    description: "Positional mastery, combinations & opening structure",
   },
   {
     id: "advanced",
     heading: "LEVEL 04 · ADVANCED",
     description: "Deep forcing variations, analytical trees & complex calculation",
-  },
-  {
-    id: "beginner",
-    heading: "LEVEL 01 · BEGINNER",
-    description: "Reserved category — starter lessons uploading soon",
   },
 ];
 
@@ -93,6 +85,96 @@ const TYPE_META: Record<CourseType, { label: string; tone: string }> = {
   calculation: { label: "CALCULATION", tone: "kraft" },
   opening_repertoire: { label: "OPENINGS", tone: "muted" },
 };
+
+/**
+ * Selects the 3 most relevant preview chapters for a course card, prioritizing
+ * ready uncompleted modules first, then completed modules, then queued placeholders.
+ */
+function selectPreviewModules(
+  modules: ModuleSummary[],
+  courseId: string,
+  completedMap: Record<string, boolean>,
+  expanded: boolean
+): ModuleSummary[] {
+  if (expanded) return modules;
+
+  const prioritized = [...modules].sort((a, b) => {
+    const aDone = Boolean(completedMap[moduleStorageKey(courseId, a.moduleId)]);
+    const bDone = Boolean(completedMap[moduleStorageKey(courseId, b.moduleId)]);
+    const rank = (m: ModuleSummary, done: boolean) =>
+      m.isReady ? (done ? 1 : 0) : 2;
+    const diff = rank(a, aDone) - rank(b, bDone);
+    return diff !== 0 ? diff : a.order - b.order;
+  });
+
+  return prioritized.slice(0, 3);
+}
+
+function ChapterPreviewRow({
+  courseId,
+  mod,
+  isDone,
+  bordered,
+}: {
+  courseId: string;
+  mod: ModuleSummary;
+  isDone: boolean;
+  bordered?: boolean;
+}) {
+  const cleanTitle = mod.title.replace(/^Chapter\s+\d+:\s*/i, "");
+  const code = isDone ? "DONE" : String(mod.order + 1).padStart(2, "0");
+
+  if (!mod.isReady) {
+    return (
+      <div
+        className={`flex items-center justify-between gap-2 px-3 py-1.5 text-xs opacity-60${
+          bordered ? " rounded-lg border" : ""
+        }`}
+        style={
+          bordered
+            ? { borderColor: "var(--divider)", backgroundColor: "var(--elevated)" }
+            : undefined
+        }
+      >
+        <span className="font-mono-tech truncate text-[var(--fg2)]">
+          {code} · {cleanTitle}
+        </span>
+        <span className="font-mono-tech shrink-0 text-[10px] text-[var(--fg3)]">
+          QUEUED
+        </span>
+      </div>
+    );
+  }
+
+  return (
+    <Link
+      href={`/courses/${courseId}/${mod.moduleId}`}
+      className={`flex items-center justify-between gap-2 px-3 py-1.5 text-xs transition-colors hover:bg-[var(--hover)] hover:no-underline${
+        bordered ? " rounded-lg border" : ""
+      }`}
+      style={
+        bordered
+          ? { borderColor: "var(--divider)", backgroundColor: "var(--elevated)" }
+          : undefined
+      }
+    >
+      <div className="flex min-w-0 items-center gap-2">
+        <span
+          className={`lesson-day-code${isDone ? " done" : ""}`}
+          style={{ fontSize: "0.66rem", padding: "0.08rem 0.38rem" }}
+        >
+          {code}
+        </span>
+        <span className="font-mono-tech truncate font-bold text-[var(--fg1)]">
+          {cleanTitle}
+        </span>
+      </div>
+      <span className="font-mono-tech shrink-0 text-[10px] font-bold text-[var(--blue)]">
+        Open -&gt;
+      </span>
+    </Link>
+  );
+}
 
 const REAL_CHESS_MOMENTS = [
   {
@@ -129,21 +211,14 @@ const REAL_CHESS_MOMENTS = [
 
 export function CourseHubExplorer({
   courses,
-  totalReady,
-  latestHref,
-  latestLabel,
-  latestTitle,
 }: {
   courses: CourseInfo[];
-  totalReady: number;
-  latestHref: string;
-  latestLabel: string;
-  latestTitle: string;
 }) {
-  const [activeLevel, setActiveLevel] = useState<LevelFilter>("all");
+  const [activeLevel, setActiveLevel] = useState<ActiveLevelFilter>("all");
   const [searchQuery, setSearchQuery] = useState("");
   const [completedMap, setCompletedMap] = useState<Record<string, boolean>>({});
   const [expandedCards, setExpandedCards] = useState<Record<string, boolean>>({});
+  const [upcomingOpen, setUpcomingOpen] = useState(false);
 
   useEffect(() => {
     const sync = () => {
@@ -165,26 +240,73 @@ export function CourseHubExplorer({
 
   const q = searchQuery.trim().toLowerCase();
 
+  const liveCountByLevel = useMemo(() => {
+    const counts: Record<CourseLevel, number> = {
+      beginner: 0,
+      intermediate: 0,
+      upper_intermediate: 0,
+      advanced: 0,
+    };
+    for (const c of courses) {
+      counts[c.level] += c.modules.filter((m) => m.isReady).length;
+    }
+    return counts;
+  }, [courses]);
+
+  const activeCourses = useMemo(
+    () => courses.filter((c) => c.modules.some((m) => m.isReady)),
+    [courses]
+  );
+
+  const upcomingCourses = useMemo(
+    () => courses.filter((c) => !c.modules.some((m) => m.isReady)),
+    [courses]
+  );
+
+  const totalLiveModules = useMemo(
+    () => activeCourses.reduce((sum, c) => sum + c.modules.filter((m) => m.isReady).length, 0),
+    [activeCourses]
+  );
+
+  const totalUpcomingChapters = useMemo(
+    () => upcomingCourses.reduce((sum, c) => sum + c.totalChapters, 0),
+    [upcomingCourses]
+  );
+
   function selectLevelCard(levelId: CourseLevel) {
-    setActiveLevel(levelId);
+    if (levelId === "beginner") {
+      setUpcomingOpen(true);
+      const target = document.getElementById("upcoming");
+      if (target) target.scrollIntoView({ behavior: "smooth" });
+      return;
+    }
+    setActiveLevel((prev) => (prev === levelId ? "all" : levelId));
     const target = document.getElementById("curriculum");
     if (target) target.scrollIntoView({ behavior: "smooth" });
   }
 
-  const filterTabs: { id: LevelFilter; label: string }[] = useMemo(
+  const filterTabs: { id: ActiveLevelFilter; label: string }[] = useMemo(
     () => [
       { id: "all", label: "All Levels" },
       { id: "intermediate", label: "Intermediate" },
       { id: "upper_intermediate", label: "Upper Intermediate" },
       { id: "advanced", label: "Advanced" },
-      { id: "beginner", label: "Beginner" },
     ],
     []
   );
 
+  const matchingUpcoming = useMemo(() => {
+    return upcomingCourses.filter((course) => {
+      if (!q) return true;
+      return `${course.title} ${course.levelLabel} ${course.description} ${course.repertoire || ""} ${course.modules.map((m) => m.title).join(" ")}`
+        .toLowerCase()
+        .includes(q);
+    });
+  }, [upcomingCourses, q]);
+
   return (
     <div className="space-y-12">
-      {/* 1. Balanced 4-Column Skill Ladder Strip */}
+      {/* 1. Skill Ladder (Live Tiers First, Upcoming Tier Subdued Last) */}
       <section id="levels" className="scroll-mt-20">
         <div className="section-head">
           <h2>
@@ -196,21 +318,32 @@ export function CourseHubExplorer({
             />
             Skill Ladder
           </h2>
-          <span>CLICK A TIER TO FILTER</span>
+          <span>CLICK A TIER TO FILTER · {totalLiveModules} LIVE MODULES</span>
         </div>
 
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {LEVEL_CARDS.map((card) => {
+            const liveCount = liveCountByLevel[card.id];
+            const isLive = liveCount > 0;
             const isSelected = activeLevel === card.id;
+            const countLabel = isLive
+              ? `${liveCount} ${liveCount === 1 ? "MODULE" : "MODULES"}`
+              : "0 LIVE · SOON";
+
             return (
               <button
                 key={card.id}
                 type="button"
                 onClick={() => selectLevelCard(card.id)}
-                className={`roadmap-card h-full justify-between${isSelected ? " active-track" : ""}`}
-                style={{ padding: "0.75rem" }}
+                className={`roadmap-card h-full justify-between transition-opacity${
+                  isSelected ? " active-track" : ""
+                }${!isLive ? " opacity-70 hover:opacity-100" : ""}`}
+                style={{
+                  padding: "0.75rem",
+                  borderStyle: isLive ? "solid" : "dashed",
+                }}
               >
-                <div className="roadmap-cover">
+                <div className={`roadmap-cover${!isLive ? " saturate-50" : ""}`}>
                   <img src={assetUrl(card.coverSrc)} alt={card.coverAlt} />
                 </div>
                 <div className="flex w-full items-start justify-between gap-2 pt-1">
@@ -221,8 +354,8 @@ export function CourseHubExplorer({
                     <h3 className="roadmap-title">{card.title}</h3>
                     <p className="roadmap-sub">{card.sub}</p>
                   </div>
-                  <span className={`tag shrink-0${card.tagLive ? " live" : ""}`}>
-                    {card.tag}
+                  <span className={`tag shrink-0${isLive ? " live" : ""}`}>
+                    {countLabel}
                   </span>
                 </div>
               </button>
@@ -231,16 +364,14 @@ export function CourseHubExplorer({
         </div>
       </section>
 
-      {/* 2. Aligned Curriculum Toolbar + Zero-Orphan Bento Topic Cards */}
+      {/* 2. Compact Sticky Curriculum Toolbar + Active Topic Cards */}
       <section id="curriculum" className="scroll-mt-20 space-y-6">
-        <div className="grid items-stretch gap-4 lg:grid-cols-[1.6fr_1fr]">
-          <div
-            className="glass-panel flex flex-col justify-between gap-3.5 rounded-xl border p-4 sm:p-5"
-            style={{
-              borderColor: "var(--border)",
-            }}
-          >
-            <div className="flex flex-wrap items-center justify-between gap-2">
+        <div
+          className="glass-panel rounded-xl border p-3.5 sm:px-4 sm:py-3.5 md:sticky md:top-[58px] md:z-20"
+          style={{ borderColor: "var(--border)" }}
+        >
+          <div className="flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
+            <div className="flex flex-wrap items-center gap-3">
               <div className="section-head" style={{ marginBottom: 0 }}>
                 <h2>
                   <img
@@ -252,61 +383,49 @@ export function CourseHubExplorer({
                   Curriculum Topics
                 </h2>
               </div>
-              <span className="font-mono-tech text-[11px] font-bold text-[var(--fg3)]">
-                ORDERED BY SKILL PROGRESSION
-              </span>
+
+              <div
+                className="track-filter-row"
+                style={{ marginBottom: 0 }}
+                role="tablist"
+                aria-label="Filter topics by skill level"
+              >
+                {filterTabs.map((tab) => (
+                  <button
+                    key={tab.id}
+                    type="button"
+                    className={`filter-tab${activeLevel === tab.id ? " active" : ""}`}
+                    onClick={() => setActiveLevel(tab.id)}
+                  >
+                    {tab.label}
+                  </button>
+                ))}
+              </div>
             </div>
 
-            <div className="track-filter-row" style={{ marginBottom: 0 }} role="tablist" aria-label="Filter topics by skill level">
-              {filterTabs.map((tab) => (
-                <button
-                  key={tab.id}
-                  type="button"
-                  className={`filter-tab${activeLevel === tab.id ? " active" : ""}`}
-                  onClick={() => setActiveLevel(tab.id)}
-                >
-                  {tab.label}
-                </button>
-              ))}
+            <div className="w-full lg:max-w-xs">
+              <input
+                id="course-search"
+                className="search-input"
+                type="search"
+                placeholder="Search live modules or chapters..."
+                aria-label="Filter active courses and chapters"
+                value={searchQuery}
+                onChange={(e) => setSearchQuery(e.target.value)}
+              />
             </div>
-
-            <input
-              id="course-search"
-              className="search-input"
-              type="search"
-              placeholder="Filter topics or chapters (e.g. forks, pins, opposition, outposts, openings)..."
-              aria-label="Filter levels and topics"
-              value={searchQuery}
-              onChange={(e) => setSearchQuery(e.target.value)}
-            />
           </div>
-
-          <HomeLatestCheckpoint
-            totalReady={totalReady}
-            latestHref={latestHref}
-            latestLabel={latestLabel}
-            latestTitle={latestTitle}
-          />
         </div>
 
-        {/* Grouped Level Sections — Symmetrical Grids (3-col, 2-col, or 1-col horizontal split) */}
-        <div className="space-y-9">
+        {/* Active Level Sections (53 live modules across 5 live courses) */}
+        <div className="space-y-8">
           {LEVEL_SECTIONS.map((levelSection) => {
             if (activeLevel !== "all" && activeLevel !== levelSection.id) return null;
 
-            const levelCourses = courses.filter((c) => c.level === levelSection.id);
+            const levelCourses = activeCourses.filter((c) => c.level === levelSection.id);
 
             const matchingCourses = levelCourses
               .map((course) => {
-                if (course.isPlaceholder) {
-                  const placeholderMatches =
-                    !q ||
-                    `${course.title} ${course.levelLabel} ${course.description}`
-                      .toLowerCase()
-                      .includes(q);
-                  return placeholderMatches ? { course, matchingModules: [] } : null;
-                }
-
                 const courseHeaderMatches =
                   !q ||
                   `${course.title} ${course.levelLabel} ${course.description} ${course.repertoire || ""} ${course.type}`
@@ -353,23 +472,24 @@ export function CourseHubExplorer({
                     const readyIds = readyModules.map((m) => m.moduleId);
                     const meta = TYPE_META[course.type];
                     const isExpanded = q.length > 0 || Boolean(expandedCards[course.id]);
-                    const visibleModules = isExpanded
-                      ? matchingModules
-                      : matchingModules.slice(0, 3);
+                    const visibleModules = selectPreviewModules(
+                      matchingModules,
+                      course.id,
+                      completedMap,
+                      isExpanded
+                    );
 
-                    // Single-item sections render as wide horizontal split feature cards (zero empty half-row!)
+                    // Single-item sections render as horizontal split feature cards
                     if (count === 1) {
                       return (
                         <article
                           key={course.id}
-                          className="glass-panel grid overflow-hidden rounded-xl border md:grid-cols-[320px_1fr]"
-                          style={{
-                            borderColor: "var(--border)",
-                          }}
+                          className="glass-panel grid overflow-hidden rounded-xl border md:grid-cols-[300px_1fr]"
+                          style={{ borderColor: "var(--border)" }}
                         >
                           <Link
                             href={`/courses/${course.id}`}
-                            className="relative block min-h-[190px] border-b md:border-b-0 md:border-r"
+                            className="relative block min-h-[185px] border-b md:border-b-0 md:border-r"
                             style={{ borderColor: "var(--divider)" }}
                           >
                             <img
@@ -379,32 +499,20 @@ export function CourseHubExplorer({
                             />
                           </Link>
 
-                          <div className="flex flex-col justify-between p-5">
+                          <div className="flex flex-col justify-between p-4 sm:p-5">
                             <div>
                               <div className="flex flex-wrap items-center justify-between gap-2">
-                                <span
-                                  className={`module-num ${
-                                    course.isPlaceholder
-                                      ? "muted"
-                                      : readyModules.length > 0
-                                        ? meta.tone
-                                        : "muted"
-                                  }`}
-                                >
-                                  {course.isPlaceholder ? "UPCOMING" : meta.label}
+                                <span className={`module-num ${meta.tone}`}>
+                                  {meta.label}
                                 </span>
 
                                 <div className="flex items-center gap-2">
-                                  {!course.isPlaceholder && (
-                                    <CourseDoneCounter
-                                      courseId={course.id}
-                                      readyModuleIds={readyIds}
-                                    />
-                                  )}
-                                  <span className="tag">
-                                    {course.isPlaceholder
-                                      ? "EMPTY · COMING SOON"
-                                      : `${readyModules.length}/${course.totalChapters} READY`}
+                                  <CourseDoneCounter
+                                    courseId={course.id}
+                                    readyModuleIds={readyIds}
+                                  />
+                                  <span className="tag live">
+                                    {readyModules.length}/{course.totalChapters} READY
                                   </span>
                                 </div>
                               </div>
@@ -418,58 +526,33 @@ export function CourseHubExplorer({
                                 </Link>
                               </h3>
 
-                              <p className="mt-1.5 max-w-2xl text-xs leading-relaxed text-[var(--fg2)] sm:text-[13px]">
+                              <p className="mt-1 max-w-2xl text-xs leading-relaxed text-[var(--fg2)] sm:text-[13px]">
                                 {course.description}
                               </p>
 
-                              {!course.isPlaceholder && visibleModules.length > 0 && (
-                                <div className="mt-3.5 grid gap-1.5 sm:grid-cols-2">
-                                  {visibleModules.map((mod) => {
-                                    const isDone = Boolean(
-                                      completedMap[moduleStorageKey(course.id, mod.moduleId)]
-                                    );
-                                    return mod.isReady ? (
-                                      <Link
-                                        key={mod.moduleId}
-                                        href={`/courses/${course.id}/${mod.moduleId}`}
-                                        className="flex items-center justify-between gap-2 rounded-lg border px-2.5 py-1.5 text-xs transition-colors hover:bg-[var(--hover)] hover:no-underline"
-                                        style={{
-                                          borderColor: "var(--divider)",
-                                          backgroundColor: "var(--elevated)",
-                                        }}
-                                      >
-                                        <span className="font-mono-tech truncate font-bold text-[var(--fg1)]">
-                                          {isDone ? "✓ " : `${String(mod.order + 1).padStart(2, "0")} · `}
-                                          {mod.title.replace(/^Chapter\s+\d+:\s*/i, "")}
-                                        </span>
-                                        <span className="font-mono-tech shrink-0 text-[10px] font-bold text-[var(--blue)]">
-                                          Open -&gt;
-                                        </span>
-                                      </Link>
-                                    ) : (
-                                      <div
-                                        key={mod.moduleId}
-                                        className="flex items-center justify-between gap-2 rounded-lg border px-2.5 py-1.5 text-xs opacity-60"
-                                        style={{
-                                          borderColor: "var(--divider)",
-                                          backgroundColor: "var(--elevated)",
-                                        }}
-                                      >
-                                        <span className="font-mono-tech truncate text-[var(--fg2)]">
-                                          {String(mod.order + 1).padStart(2, "0")} ·{" "}
-                                          {mod.title.replace(/^Chapter\s+\d+:\s*/i, "")}
-                                        </span>
-                                        <span className="font-mono-tech shrink-0 text-[10px] text-[var(--fg3)]">
-                                          QUEUED
-                                        </span>
-                                      </div>
-                                    );
-                                  })}
+                              {visibleModules.length > 0 && (
+                                <div className="mt-3 grid gap-1.5 sm:grid-cols-3">
+                                  {visibleModules.map((mod) => (
+                                    <ChapterPreviewRow
+                                      key={mod.moduleId}
+                                      courseId={course.id}
+                                      mod={mod}
+                                      isDone={Boolean(
+                                        completedMap[
+                                          moduleStorageKey(course.id, mod.moduleId)
+                                        ]
+                                      )}
+                                      bordered
+                                    />
+                                  ))}
                                 </div>
                               )}
                             </div>
 
-                            <div className="mt-4 flex flex-wrap items-center justify-between gap-2 border-t pt-3" style={{ borderColor: "var(--divider)" }}>
+                            <div
+                              className="mt-4 flex flex-wrap items-center justify-between gap-2 border-t pt-3"
+                              style={{ borderColor: "var(--divider)" }}
+                            >
                               {matchingModules.length > 3 && q.length === 0 ? (
                                 <button
                                   type="button"
@@ -489,15 +572,13 @@ export function CourseHubExplorer({
                                   ) : (
                                     <>
                                       <ChevronDown className="h-3.5 w-3.5" />
-                                      Show all {matchingModules.length} chapters
+                                      View all {matchingModules.length} chapters
                                     </>
                                   )}
                                 </button>
                               ) : (
                                 <span className="font-mono-tech text-[11px] text-[var(--fg3)]">
-                                  {course.isPlaceholder
-                                    ? "Includes interactive starter board"
-                                    : `${readyModules.length} ready module(s)`}
+                                  {readyModules.length} ready module(s)
                                 </span>
                               )}
 
@@ -505,9 +586,7 @@ export function CourseHubExplorer({
                                 href={`/courses/${course.id}`}
                                 className="btn-primary-dark h-8 px-3 text-xs"
                               >
-                                <span>
-                                  {course.isPlaceholder ? "Open Starter Board" : "Open Workbench"}
-                                </span>
+                                <span>Open in Workbench</span>
                                 <ArrowRight className="h-3.5 w-3.5" />
                               </Link>
                             </div>
@@ -521,12 +600,9 @@ export function CourseHubExplorer({
                       <article
                         key={course.id}
                         className="glass-panel flex h-full flex-col justify-between overflow-hidden rounded-xl border"
-                        style={{
-                          borderColor: "var(--border)",
-                        }}
+                        style={{ borderColor: "var(--border)" }}
                       >
                         <div>
-                          {/* Clean top edge-to-edge 16:10 real photograph */}
                           <Link
                             href={`/courses/${course.id}`}
                             className="relative block border-b"
@@ -538,13 +614,11 @@ export function CourseHubExplorer({
                               className="aspect-[16/10] w-full object-cover transition-transform duration-300 hover:scale-[1.03]"
                             />
                             <span
-                              className={`module-num absolute left-3 top-3 shadow-sm ${
-                                readyModules.length > 0 ? meta.tone : "muted"
-                              }`}
+                              className={`module-num absolute left-3 top-3 shadow-sm ${meta.tone}`}
                             >
                               {meta.label}
                             </span>
-                            <span className="tag absolute right-3 top-3 shadow-sm">
+                            <span className="tag live absolute right-3 top-3 shadow-sm">
                               {readyModules.length}/{course.totalChapters} READY
                             </span>
                           </Link>
@@ -576,52 +650,18 @@ export function CourseHubExplorer({
                                 backgroundColor: "var(--elevated)",
                               }}
                             >
-                              {visibleModules.map((mod) => {
-                                const isDone = Boolean(
-                                  completedMap[moduleStorageKey(course.id, mod.moduleId)]
-                                );
-                                if (!mod.isReady) {
-                                  return (
-                                    <div
-                                      key={mod.moduleId}
-                                      className="flex items-center justify-between gap-2 px-3 py-1.5 text-xs opacity-60"
-                                    >
-                                      <span className="font-mono-tech truncate text-[var(--fg2)]">
-                                        {String(mod.order + 1).padStart(2, "0")} ·{" "}
-                                        {mod.title.replace(/^Chapter\s+\d+:\s*/i, "")}
-                                      </span>
-                                      <span className="font-mono-tech shrink-0 text-[10px] text-[var(--fg3)]">
-                                        QUEUED
-                                      </span>
-                                    </div>
-                                  );
-                                }
-
-                                return (
-                                  <Link
-                                    key={mod.moduleId}
-                                    href={`/courses/${course.id}/${mod.moduleId}`}
-                                    className="flex items-center justify-between gap-2 px-3 py-1.5 text-xs transition-colors hover:bg-[var(--hover)] hover:no-underline"
-                                  >
-                                    <div className="flex min-w-0 items-center gap-2">
-                                      <span
-                                        className={`lesson-day-code${isDone ? " done" : ""}`}
-                                        style={{ fontSize: "0.66rem", padding: "0.08rem 0.38rem" }}
-                                      >
-                                        {isDone
-                                          ? "DONE"
-                                          : String(mod.order + 1).padStart(2, "0")}
-                                      </span>
-                                      <span className="font-mono-tech truncate font-bold text-[var(--fg1)]">
-                                        {mod.title.replace(/^Chapter\s+\d+:\s*/i, "")}
-                                      </span>
-                                    </div>
-                                    <span className="font-mono-tech shrink-0 text-[10px] font-bold text-[var(--blue)]">
-                                      Open -&gt;
-                                    </span>
-                                  </Link>
-                                );
-                              })}
+                              {visibleModules.map((mod) => (
+                                <ChapterPreviewRow
+                                  key={mod.moduleId}
+                                  courseId={course.id}
+                                  mod={mod}
+                                  isDone={Boolean(
+                                    completedMap[
+                                      moduleStorageKey(course.id, mod.moduleId)
+                                    ]
+                                  )}
+                                />
+                              ))}
                             </div>
                           </div>
                         </div>
@@ -652,13 +692,13 @@ export function CourseHubExplorer({
                               ) : (
                                 <>
                                   <ChevronDown className="h-3.5 w-3.5" />
-                                  All {matchingModules.length} chapters
+                                  View all chapters
                                 </>
                               )}
                             </button>
                           ) : (
                             <span className="font-mono-tech truncate text-[11px] text-[var(--fg3)]">
-                              {course.repertoire || `${matchingModules.length} chapters`}
+                              {readyModules.length} ready
                             </span>
                           )}
 
@@ -666,7 +706,7 @@ export function CourseHubExplorer({
                             href={`/courses/${course.id}`}
                             className="btn-primary-dark h-7 shrink-0 px-2.5 text-[11px]"
                           >
-                            <span>Workbench</span>
+                            <span>Open in Workbench</span>
                             <ArrowRight className="h-3 w-3" />
                           </Link>
                         </div>
@@ -678,6 +718,89 @@ export function CourseHubExplorer({
             );
           })}
         </div>
+
+        {/* Collapsed Upcoming Roadmap for Unbuilt / 0-Ready Courses */}
+        {matchingUpcoming.length > 0 && (
+          <div
+            id="upcoming"
+            className="glass-panel scroll-mt-24 overflow-hidden rounded-xl border"
+            style={{ borderColor: "var(--border)" }}
+          >
+            <button
+              type="button"
+              onClick={() => setUpcomingOpen((prev) => !prev)}
+              aria-expanded={upcomingOpen || q.length > 0}
+              className="flex w-full items-center justify-between gap-3 px-4 py-3 text-left transition-colors hover:bg-[var(--hover)]"
+            >
+              <div className="flex flex-wrap items-center gap-2.5">
+                <Layers className="h-4 w-4 text-[var(--fg2)]" />
+                <span className="font-mono-tech text-xs font-bold uppercase tracking-wider text-[var(--ink-900)]">
+                  Upcoming Roadmap
+                </span>
+                <span className="tag">
+                  {matchingUpcoming.length} COURSES · {totalUpcomingChapters} QUEUED CHAPTERS
+                </span>
+              </div>
+
+              <span className="font-mono-tech inline-flex items-center gap-1 text-[11px] font-bold text-[var(--blue)]">
+                {upcomingOpen || q.length > 0 ? (
+                  <>
+                    Hide <ChevronUp className="h-3.5 w-3.5" />
+                  </>
+                ) : (
+                  <>
+                    Preview roadmap <ChevronDown className="h-3.5 w-3.5" />
+                  </>
+                )}
+              </span>
+            </button>
+
+            {(upcomingOpen || q.length > 0) && (
+              <div
+                className="grid grid-cols-1 gap-3 border-t p-4 sm:grid-cols-2 lg:grid-cols-4"
+                style={{
+                  borderColor: "var(--divider)",
+                  backgroundColor: "var(--elevated)",
+                }}
+              >
+                {matchingUpcoming.map((course) => (
+                  <div
+                    key={course.id}
+                    className="flex flex-col justify-between gap-2 rounded-lg border p-3"
+                    style={{
+                      borderColor: "var(--divider)",
+                      backgroundColor: "var(--surface)",
+                    }}
+                  >
+                    <div className="space-y-1">
+                      <div className="flex items-center justify-between gap-1.5">
+                        <span className="font-mono-tech text-[10px] font-bold uppercase tracking-wider text-[var(--fg3)]">
+                          {course.levelLabel}
+                        </span>
+                        <span className="font-mono-tech text-[10px] text-[var(--fg3)]">
+                          0/{course.totalChapters} ready
+                        </span>
+                      </div>
+                      <h4 className="font-mono-tech text-xs font-bold leading-snug text-[var(--ink-900)]">
+                        {course.title}
+                      </h4>
+                      <p className="line-clamp-2 text-[11px] leading-snug text-[var(--fg2)]">
+                        {course.description}
+                      </p>
+                    </div>
+
+                    <Link
+                      href={`/courses/${course.id}`}
+                      className="font-mono-tech inline-flex items-center gap-1 text-[11px] font-bold text-[var(--blue)] hover:underline"
+                    >
+                      Inspect syllabus <ArrowRight className="h-3 w-3" />
+                    </Link>
+                  </div>
+                ))}
+              </div>
+            )}
+          </div>
+        )}
       </section>
 
       {/* 3. Authentic Archival Photography & Over-the-Board Study Insights */}

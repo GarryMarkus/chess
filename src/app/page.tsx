@@ -163,13 +163,7 @@ export default function HomePage() {
         />
 
         <div className="mx-auto max-w-[1180px] px-4 pb-12 sm:px-6">
-          <CourseHubExplorer
-            courses={courses}
-            totalReady={totalReadyModules}
-            latestHref={latestHref}
-            latestLabel={latestActiveCourse.title}
-            latestTitle={latestModule ? latestModule.title : latestActiveCourse.title}
-          />
+          <CourseHubExplorer courses={courses} />
 
           <footer className="footer">
             <div className="flex flex-wrap items-center gap-2">
