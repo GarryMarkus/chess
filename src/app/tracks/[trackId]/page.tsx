@@ -29,22 +29,12 @@ export default async function TrackPage({
   const { prev, next } = getAdjacentTracks(track.slug);
   const cmdItems = buildHubCommandItems(allCourses);
 
-  const firstLiveCourse =
-    trackCourses.find((c) => c.modules.some((m) => m.isReady)) ||
-    allCourses.find((c) => c.modules.some((m) => m.isReady)) ||
-    allCourses[0];
-
   return (
     <>
       <Topbar
-        pillText="ROADMAP"
         brandHref="/"
         navAriaLabel="Track navigation"
-        navItems={[
-          { label: "All Tracks", href: "/#tracks" },
-          { label: "Practice", href: "/#practice" },
-          { label: "Workbench", href: `/courses/${firstLiveCourse.id}` },
-        ]}
+        navItems={[{ label: "Tracks", href: "/#tracks" }]}
         searchLabel="Search"
         searchAriaLabel="Open command palette"
         cmdPlaceholder="Jump to any track, course, or chapter..."
