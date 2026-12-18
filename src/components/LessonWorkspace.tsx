@@ -686,13 +686,11 @@ export function LessonWorkspace({
             setSandboxReturnTab(null);
             setRightPaneTab("notation");
           }}
-          className="btn-primary-dark justify-end truncate px-2.5 py-2 text-[11px]"
+          className="btn-primary-dark justify-center whitespace-nowrap px-2.5 py-2 text-[11px]"
           title={`Practice exercises (${totalSolved}/${exerciseGames.length} solved)`}
         >
           <Swords className="h-3.5 w-3.5 shrink-0" />
-          <span className="truncate">
-            Exercises ({totalSolved}/{exerciseGames.length})
-          </span>
+          <span>Exercises</span>
           <ArrowRight className="h-3.5 w-3.5 shrink-0" />
         </button>
       ) : nextModule ? (
