@@ -39,9 +39,7 @@ export default function HomePage() {
 
           <div className="hero-horizon">
             <p className="wb-subtitle">
-              Structured chess tracks, annotated master games,
-              <br className="wb-sub-break"/> and interactive tactical drills
-              built around the board.
+              Structured tracks, annotated master games, and interactive drills built around the board.
             </p>
 
             <div className="wb-cta-pair">
