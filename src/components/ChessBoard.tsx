@@ -220,8 +220,10 @@ export function ChessBoard({
   const nextIdRef = useRef(1);
   const prevOrientationRef = useRef(orientation);
   const lastFenRef = useRef(fen);
+  const lastOrientationFenRef = useRef(fen);
   const lastMoveRef = useRef(lastMove);
   const ghostTimersRef = useRef<number[]>([]);
+  const flipTimersRef = useRef<number[]>([]);
   lastMoveRef.current = lastMove;
 
   const [trackedPieces, setTrackedPieces] = useState<TrackedPiece[]>(() =>
@@ -232,6 +234,8 @@ export function ChessBoard({
   const [skipAnim, setSkipAnim] = useState(true);
   const [animNonce, setAnimNonce] = useState(0);
   const [shakeClass, setShakeClass] = useState(false);
+  const [displayOrientation, setDisplayOrientation] = useState<"w" | "b">(orientation);
+  const [flipPhase, setFlipPhase] = useState<"idle" | "out" | "prep" | "in">("idle");
 
   // Sync deterministic ID counter past initial render pieces
   useEffect(() => {
@@ -246,11 +250,13 @@ export function ChessBoard({
     setPendingPromotion(null);
   }, [fen]);
 
-  // Clean up any pending capture ghost timers on unmount
+  // Clean up any pending capture ghost and flip timers on unmount
   useEffect(() => {
-    const timers = ghostTimersRef.current;
+    const ghostTimers = ghostTimersRef.current;
+    const flipTimers = flipTimersRef.current;
     return () => {
-      for (const id of timers) window.clearTimeout(id);
+      for (const id of ghostTimers) window.clearTimeout(id);
+      for (const id of flipTimers) window.clearTimeout(id);
     };
   }, []);
 
@@ -282,21 +288,58 @@ export function ChessBoard({
       const timer = window.setTimeout(() => {
         setCaptureGhosts((prev) => prev.filter((g) => !batchIds.has(g.id)));
         ghostTimersRef.current = ghostTimersRef.current.filter((t) => t !== timer);
-      }, 220);
+      }, 380);
       ghostTimersRef.current.push(timer);
     }
   }, [fen]);
 
-  // Snap cleanly without sliding across board when user flips perspective
+  // Tactile two-stage 3D board flip when user flips orientation without changing position
   useEffect(() => {
-    if (prevOrientationRef.current === orientation) return;
+    if (prevOrientationRef.current === orientation) {
+      lastOrientationFenRef.current = fen;
+      return;
+    }
+
+    const prevFenForOrient = lastOrientationFenRef.current;
     prevOrientationRef.current = orientation;
-    setSkipAnim(true);
-    const raf = window.requestAnimationFrame(() => {
-      setSkipAnim(false);
-    });
-    return () => window.cancelAnimationFrame(raf);
-  }, [orientation]);
+    lastOrientationFenRef.current = fen;
+
+    for (const id of flipTimersRef.current) window.clearTimeout(id);
+    flipTimersRef.current = [];
+
+    const reducedMotion =
+      typeof window !== "undefined" &&
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const isPositionChange = fen !== prevFenForOrient;
+
+    if (reducedMotion || isPositionChange) {
+      setSkipAnim(true);
+      setDisplayOrientation(orientation);
+      setFlipPhase("idle");
+      const raf = window.requestAnimationFrame(() => setSkipAnim(false));
+      return () => window.cancelAnimationFrame(raf);
+    }
+
+    setFlipPhase("out");
+
+    const swapTimer = window.setTimeout(() => {
+      setSkipAnim(true);
+      setDisplayOrientation(orientation);
+      setFlipPhase("prep");
+
+      const enterTimer = window.setTimeout(() => {
+        setFlipPhase("in");
+        const settleTimer = window.setTimeout(() => {
+          setFlipPhase("idle");
+          setSkipAnim(false);
+        }, 290);
+        flipTimersRef.current.push(settleTimer);
+      }, 24);
+      flipTimersRef.current.push(enterTimer);
+    }, 220);
+
+    flipTimersRef.current.push(swapTimer);
+  }, [orientation, fen]);
 
   // Brief shake animation on wrong move attempts
   useEffect(() => {
@@ -337,8 +380,8 @@ export function ChessBoard({
     return map;
   }, [chess, interactive, selectedSquare]);
 
-  const orderedRanks = orientation === "w" ? RANKS : [...RANKS].reverse();
-  const orderedFiles = orientation === "w" ? FILES : [...FILES].reverse();
+  const orderedRanks = displayOrientation === "w" ? RANKS : [...RANKS].reverse();
+  const orderedFiles = displayOrientation === "w" ? FILES : [...FILES].reverse();
 
   const handleSquareClick = (sq: string) => {
     if (!interactive || !onMove) return;
@@ -395,12 +438,12 @@ export function ChessBoard({
 
   return (
     <div
-      className="relative mx-auto w-full select-none"
+      className="cb-board-flip-wrap relative mx-auto w-full select-none"
       style={{ maxWidth: `${maxSizePx}px` }}
     >
       {/* Authentic dark walnut board frame matching board_dark_bordered.png (35/870 = 4.02% border) */}
       <div
-        className={`relative aspect-square w-full overflow-hidden rounded-lg p-[4.2%] shadow-[var(--shadow-md)] transition-shadow ${frameRingClass}`}
+        className={`cb-board-flip-frame flip-${flipPhase} relative aspect-square w-full overflow-hidden rounded-lg p-[4.2%] shadow-[var(--shadow-md)] transition-shadow ${frameRingClass}`}
         style={{ backgroundColor: "#422617" }}
       >
         {/* Rank coordinates on left walnut border */}
@@ -506,7 +549,7 @@ export function ChessBoard({
           {/* Capture Ghost Exit Layer */}
           <div className="pointer-events-none absolute inset-0 z-10 overflow-hidden">
             {captureGhosts.map((ghost) => {
-              const { col, row } = sqToColRow(ghost.sq, orientation);
+              const { col, row } = sqToColRow(ghost.sq, displayOrientation);
               return (
                 <div
                   key={`ghost-${ghost.id}`}
@@ -526,7 +569,7 @@ export function ChessBoard({
           {/* GPU-Accelerated Sliding Piece Layer */}
           <div className="pointer-events-none absolute inset-0 z-10 overflow-hidden">
             {trackedPieces.map((piece) => {
-              const { col, row } = sqToColRow(piece.sq, orientation);
+              const { col, row } = sqToColRow(piece.sq, displayOrientation);
               const isSelectedPiece = selectedSquare === piece.sq;
               return (
                 <div
@@ -573,8 +616,8 @@ export function ChessBoard({
                 ))}
               </defs>
               {cal.map((arr, idx) => {
-                const p1 = squareToViewCoords(arr.from, orientation);
-                const p2 = squareToViewCoords(arr.to, orientation);
+                const p1 = squareToViewCoords(arr.from, displayOrientation);
+                const p2 = squareToViewCoords(arr.to, displayOrientation);
                 const dx = p2.x - p1.x;
                 const dy = p2.y - p1.y;
                 const len = Math.hypot(dx, dy) || 1;
