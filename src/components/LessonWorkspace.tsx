@@ -581,9 +581,6 @@ export function LessonWorkspace({
 
   const sandboxEntry = sandboxHistory[sandboxStep] || sandboxHistory[0];
   const totalSolved = Object.keys(progress.solvedExercises).length;
-  const modLabel = module.moduleId === "overview"
-    ? course.levelLabel.toUpperCase()
-    : `M${String(module.order + 1).padStart(2, "0")}`;
 
   const cmdItems = useMemo(() => {
     const base = [
@@ -695,22 +692,15 @@ export function LessonWorkspace({
   return (
     <>
       <Topbar
-        pillText={modLabel}
         brandHref="/"
         navAriaLabel="Workbench"
         navItems={[
-          { label: "All Tracks", href: "/#tracks" },
-          { label: `${course.levelLabel} Roadmap`, href: `/tracks/${currentTrack.slug}` },
-          ...(prevModule
-            ? [{ label: "Prev Module", href: `/courses/${course.id}/${prevModule.moduleId}` }]
-            : []),
-          ...(nextModule
-            ? [{ label: "Next Module", href: `/courses/${course.id}/${nextModule.moduleId}` }]
-            : []),
+          { label: "Tracks", href: "/#tracks" },
+          { label: course.levelLabel, href: `/tracks/${currentTrack.slug}` },
         ]}
         searchLabel="Jump"
         searchAriaLabel="Open topic or module jump palette"
-        cmdPlaceholder="Jump to any topic, chapter, or module..."
+        cmdPlaceholder="Jump to any track, chapter, or module..."
         cmdItems={cmdItems}
       />
 
