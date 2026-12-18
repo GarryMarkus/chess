@@ -17,6 +17,7 @@ interface CommandPaletteButtonProps {
   ariaLabel?: string;
   showKbd?: boolean;
   iconOnly?: boolean;
+  alwaysShowLabel?: boolean;
   className?: string;
 }
 
@@ -31,6 +32,7 @@ export function CommandPaletteButton({
   ariaLabel = "Open quick search palette",
   showKbd = true,
   iconOnly = false,
+  alwaysShowLabel = false,
   className = "btn-icon shrink-0",
 }: CommandPaletteButtonProps) {
   const [open, setOpen] = useState(false);
@@ -84,7 +86,11 @@ export function CommandPaletteButton({
         }}
       >
         <Search className="h-3.5 w-3.5" />
-        {!iconOnly && <span className="hidden sm:inline">{label}</span>}
+        {!iconOnly && (
+          <span className={alwaysShowLabel ? "inline" : "hidden sm:inline"}>
+            {label}
+          </span>
+        )}
         {!iconOnly && showKbd && (
           <span className="kbd hidden sm:inline-flex">Ctrl+K</span>
         )}
