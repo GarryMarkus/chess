@@ -46,7 +46,7 @@ export default function HomePage() {
         brandHref="/"
         navAriaLabel="Main"
         navItems={[
-          { label: "Curriculum", href: "#curriculum" },
+          { label: "Tracks", href: "#tracks" },
           { label: "Practice", href: "#practice" },
           { label: "Workbench", href: workbenchHref },
         ]}
@@ -81,11 +81,11 @@ export default function HomePage() {
                   <path d="M5 12h14m-6-6 6 6-6 6" />
                 </svg>
               </Link>
-              <a className="btn-secondary" href="#curriculum">
+              <a className="btn-secondary" href="#tracks">
                 <svg className="ico" viewBox="0 0 24 24">
                   <path d="M4 6h16M4 12h16M4 18h10" />
                 </svg>
-                <span>Browse Curriculum</span>
+                <span>Browse Tracks</span>
               </a>
             </div>
 
