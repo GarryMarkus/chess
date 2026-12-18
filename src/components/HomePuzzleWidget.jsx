@@ -2,8 +2,7 @@
 import React, { useEffect, useState } from "react";
 import Link from "next/link";
 import { Chess } from "chess.js";
-import { ArrowRight } from "lucide-react";
-import { assetUrl } from "@/lib/assets";
+import { ArrowRight, ChevronRight } from "lucide-react";
 import { ChessBoard } from "./ChessBoard";
 function stripCheck(san) {
     return san.replace(/[+#!?]+$/g, "");
@@ -150,85 +149,92 @@ export function HomePuzzleWidget({ positions, }) {
         : status === "wrong"
             ? "var(--red)"
             : "var(--fg-body)";
-    return (<section className="hero-workbench" aria-label="Interactive chess puzzle preview">
-      {/* Compact Horizontal Position Pill Strip */}
-      <div className="hero-pos-strip" aria-label="Featured lesson positions">
-        <div className="hero-strip-label">
-          <img className="pixel-ico" src={assetUrl("/images/pixel-icon-spark.svg")} alt="" aria-hidden="true"/>
-          <span className="hero-label-num">01</span>
+    return (<section className="hero-triptych" aria-label="Interactive chess puzzle preview">
+      {/* Left Wing: 01 / Positions (matches py-aiml 01 / LESSONS) */}
+      <aside className="hero-triptych-wing" aria-label="Featured lesson positions">
+        <div className="hero-wing-label">
+          <span className="hero-wing-num">01</span>
+          <span className="hero-wing-sep">/</span>
           <span>POSITIONS</span>
         </div>
 
-        <div className="hero-pill-row" role="tablist" aria-label="Preview positions">
+        <div className="hero-index-list" role="tablist" aria-label="Preview positions">
           {positions.map((p, i) => {
             const active = i === idx;
-            return (<button key={p.id} type="button" role="tab" aria-selected={active} onClick={() => selectPuzzle(i)} className={`hero-pos-pill${active ? " is-active" : ""}`}>
-                <span className="hero-pos-pill-num">{String(i + 1).padStart(2, "0")}</span>
-                <span className="hero-pos-pill-title">
-                  {shortChapterLabel(p.moduleTitle)}
+            return (<button key={p.id} type="button" role="tab" aria-selected={active} onClick={() => selectPuzzle(i)} className={`hero-index-row${active ? " is-active" : ""}`}>
+                <span className="hero-index-num">{String(i + 1).padStart(2, "0")}</span>
+                <span className="hero-index-body">
+                  <span className="hero-index-title">
+                    {shortChapterLabel(p.moduleTitle)}
+                  </span>
+                  <span className="hero-index-meta">
+                    <span className={`hero-turn-swatch${p.sideToMove === "w" ? " is-white" : " is-black"}`} aria-hidden="true"/>
+                    {p.sideToMove === "w" ? "White" : "Black"} to move
+                  </span>
                 </span>
-                <span className={`hero-turn-swatch${p.sideToMove === "w" ? " is-white" : " is-black"}`} title={p.sideToMove === "w" ? "White to move" : "Black to move"} aria-hidden="true"/>
+                {active && (<ChevronRight className="hero-index-arrow" aria-hidden="true"/>)}
               </button>);
         })}
         </div>
+
+        <p className="hero-index-tip">
+          Select any position to move pieces directly on the board and verify tactics.
+        </p>
+      </aside>
+
+      {/* Center Stage: Sculpted Gallery Chessboard (matches py-aiml wb-stage) */}
+      <div className="hero-triptych-board">
+        <div className="hero-stage-card">
+          <ChessBoard fen={fen} orientation={puzzle.sideToMove} interactive={status !== "correct"} onMove={handleMove} lastMove={lastMove} csl={hintHighlight} feedbackState={status} wrongMoveCount={wrongMoveCount} maxSizePx={422}/>
+        </div>
       </div>
 
-      {/* 2-Column Desktop Grid: Chessboard (~60%) + Scoresheet (~40%) */}
-      <div className="hero-split-grid">
-        <div className="hero-board-col">
-          <div className="hero-stage-card">
-            <div className="hero-board-wrap">
-              <ChessBoard fen={fen} orientation={puzzle.sideToMove} interactive={status !== "correct"} onMove={handleMove} lastMove={lastMove} csl={hintHighlight} feedbackState={status} wrongMoveCount={wrongMoveCount} maxSizePx={520}/>
-            </div>
+      {/* Right Wing: 02 / Scoresheet & Actions (matches py-aiml 02 / QUICK CHECK) */}
+      <aside className="hero-triptych-wing" aria-label="Active position details">
+        <div className="hero-wing-label">
+          <span className="hero-wing-num">02</span>
+          <span className="hero-wing-sep">/</span>
+          <span>SCORESHEET</span>
+        </div>
+
+        <div className="hero-right-body">
+          <div className="hero-ledger-head">
+            <h2>
+              <Link href={puzzle.lessonHref}>{puzzle.moduleTitle}</Link>
+            </h2>
+            <p className="hero-ledger-side">
+              <span className={`hero-turn-swatch${puzzle.sideToMove === "w" ? " is-white" : " is-black"}`} aria-hidden="true"/>
+              <span>{sideLabel}</span>
+            </p>
+          </div>
+
+          <p className="hero-ledger-prompt" style={{ color: promptColor }}>
+            {displayMessage}
+          </p>
+
+          <div className="hero-scoresheet-line" aria-live="polite">
+            <span className="hero-scoresheet-tag">LINE</span>
+            <span className="hero-scoresheet-moves">
+              {formatMovePairs(playedSans, puzzle.sideToMove)}
+            </span>
           </div>
         </div>
 
-        <aside className="hero-scoresheet-card" aria-label="Active position details">
-          <div className="hero-wing-label">
-            <img className="pixel-ico" src={assetUrl("/images/pixel-icon-book.svg")} alt="" aria-hidden="true"/>
-            <span className="hero-label-num">02</span>
-            <span>SCORESHEET</span>
+        <div className="hero-ledger-actions">
+          <div className="hero-btn-pair">
+            <button type="button" disabled={status === "correct"} onClick={() => setHintOn(true)} className="hero-ctrl-btn">
+              Hint
+            </button>
+            <button type="button" onClick={() => selectPuzzle(idx)} className="hero-ctrl-btn">
+              Reset
+            </button>
           </div>
 
-          <div className="hero-right-body">
-            <div className="hero-ledger-head">
-              <h2>
-                <Link href={puzzle.lessonHref}>{puzzle.moduleTitle}</Link>
-              </h2>
-              <p className="hero-ledger-side">
-                <span className={`hero-turn-swatch${puzzle.sideToMove === "w" ? " is-white" : " is-black"}`} aria-hidden="true"/>
-                <span>{sideLabel}</span>
-              </p>
-            </div>
-
-            <p className="hero-ledger-prompt" style={{ color: promptColor }}>
-              {displayMessage}
-            </p>
-
-            <div className="hero-scoresheet-line" aria-live="polite">
-              <span className="hero-scoresheet-tag">LINE</span>
-              <span className="hero-scoresheet-moves">
-                {formatMovePairs(playedSans, puzzle.sideToMove)}
-              </span>
-            </div>
-          </div>
-
-          <div className="hero-ledger-actions">
-            <div className="hero-btn-pair">
-              <button type="button" disabled={status === "correct"} onClick={() => setHintOn(true)} className="hero-ctrl-btn">
-                Hint
-              </button>
-              <button type="button" onClick={() => selectPuzzle(idx)} className="hero-ctrl-btn">
-                Reset
-              </button>
-            </div>
-
-            <Link href={puzzle.lessonHref} className="hero-lesson-btn">
-              <span>Open Lesson</span>
-              <ArrowRight className="hero-lesson-arrow h-3.5 w-3.5 shrink-0"/>
-            </Link>
-          </div>
-        </aside>
-      </div>
+          <Link href={puzzle.lessonHref} className="hero-lesson-btn">
+            <span>Open Lesson</span>
+            <ArrowRight className="hero-lesson-arrow h-3.5 w-3.5 shrink-0"/>
+          </Link>
+        </div>
+      </aside>
     </section>);
 }
