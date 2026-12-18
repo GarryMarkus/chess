@@ -1,7 +1,9 @@
 "use client";
 
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
+import { Search } from "lucide-react";
 import { assetUrl } from "@/lib/assets";
 
 export interface TopbarNavItem {
@@ -17,7 +19,6 @@ export interface CommandItem {
 }
 
 interface TopbarProps {
-  pillText: string;
   brandHref?: string;
   navAriaLabel?: string;
   navItems: TopbarNavItem[];
@@ -27,16 +28,27 @@ interface TopbarProps {
   cmdItems: CommandItem[];
 }
 
+function isNavItemActive(pathname: string, href: string): boolean {
+  if (href === "/#tracks" || href === "#tracks") {
+    return pathname === "/tracks" || pathname.startsWith("/tracks/");
+  }
+  if (href.startsWith("/tracks/")) {
+    return pathname === href;
+  }
+  if (href.startsWith("#")) return false;
+  return pathname === href;
+}
+
 export function Topbar({
-  pillText,
   brandHref = "/",
   navAriaLabel = "Main navigation",
   navItems,
   searchLabel = "Search",
   searchAriaLabel = "Open command palette",
-  cmdPlaceholder = "Jump to any course, chapter, or master game...",
+  cmdPlaceholder = "Jump to any track, course, or chapter...",
   cmdItems,
 }: TopbarProps) {
+  const pathname = usePathname();
   const [open, setOpen] = useState(false);
   const [query, setQuery] = useState("");
   const inputRef = useRef<HTMLInputElement>(null);
@@ -83,7 +95,7 @@ export function Topbar({
     <>
       <header className="topbar">
         <div className="topbar-inner">
-          <Link className="brand" href={brandHref}>
+          <Link className="brand shrink-0" href={brandHref}>
             <img
               className="brand-logo"
               src={assetUrl("/images/logo-mark.svg")}
@@ -91,44 +103,50 @@ export function Topbar({
               aria-hidden="true"
             />
             <span>chess.courses</span>
-            <span className="beta-pill hidden whitespace-nowrap sm:inline-flex">
-              {pillText}
-            </span>
           </Link>
 
-          <nav className="topbar-nav" aria-label={navAriaLabel}>
-            {navItems.map((item) =>
-              item.external ? (
-                <a
-                  key={item.label}
-                  href={item.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  {item.label}
-                </a>
-              ) : (
-                <Link key={item.label} href={item.href}>
-                  {item.label}
-                </Link>
-              )
+          <div className="flex min-w-0 items-center gap-2 sm:gap-3">
+            {navItems.length > 0 && (
+              <nav className="topbar-nav" aria-label={navAriaLabel}>
+                {navItems.map((item) => {
+                  const active = isNavItemActive(pathname, item.href);
+                  const cls = `topbar-link${active ? " active" : ""}`;
+                  return item.external ? (
+                    <a
+                      key={item.label}
+                      href={item.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className={cls}
+                    >
+                      {item.label}
+                    </a>
+                  ) : (
+                    <Link key={item.label} href={item.href} className={cls}>
+                      {item.label}
+                    </Link>
+                  );
+                })}
+              </nav>
             )}
-          </nav>
 
-          <div className="topbar-actions">
+            {navItems.length > 0 && (
+              <span
+                aria-hidden="true"
+                className="hidden h-4 w-px bg-[var(--border)] sm:block"
+              />
+            )}
+
             <button
               id="cmd-open"
-              className="btn-icon"
+              className="btn-icon shrink-0"
               type="button"
               aria-label={searchAriaLabel}
               onClick={openPalette}
             >
-              <svg className="ico" viewBox="0 0 24 24">
-                <circle cx="11" cy="11" r="7" />
-                <path d="m20 20-3.5-3.5" />
-              </svg>
-              <span>{searchLabel}</span>
-              <span className="kbd">Ctrl+K</span>
+              <Search className="h-3.5 w-3.5" />
+              <span className="hidden sm:inline">{searchLabel}</span>
+              <span className="kbd hidden sm:inline-flex">Ctrl+K</span>
             </button>
           </div>
         </div>
@@ -146,10 +164,7 @@ export function Topbar({
       >
         <div className="cmd-modal">
           <div className="cmd-input-row">
-            <svg className="ico" viewBox="0 0 24 24">
-              <circle cx="11" cy="11" r="7" />
-              <path d="m20 20-3.5-3.5" />
-            </svg>
+            <Search className="h-4 w-4 shrink-0 text-[var(--fg3)]" />
             <input
               ref={inputRef}
               id="cmd-input"
@@ -188,7 +203,7 @@ export function Topbar({
               )
             ) : (
               <div className="col-span-full px-2 py-4 text-center font-mono-tech text-xs text-[var(--fg3)]">
-                No matching courses or modules.
+                No matching tracks, courses, or modules.
               </div>
             )}
           </div>
