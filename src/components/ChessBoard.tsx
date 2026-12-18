@@ -293,7 +293,7 @@ export function ChessBoard({
     }
   }, [fen]);
 
-  // Tactile two-stage 3D board flip when user flips orientation without changing position
+  // Subtle fade-and-scale transition when user flips orientation without changing position
   useEffect(() => {
     if (prevOrientationRef.current === orientation) {
       lastOrientationFenRef.current = fen;
@@ -332,11 +332,11 @@ export function ChessBoard({
         const settleTimer = window.setTimeout(() => {
           setFlipPhase("idle");
           setSkipAnim(false);
-        }, 290);
+        }, 220);
         flipTimersRef.current.push(settleTimer);
-      }, 24);
+      }, 20);
       flipTimersRef.current.push(enterTimer);
-    }, 220);
+    }, 135);
 
     flipTimersRef.current.push(swapTimer);
   }, [orientation, fen]);
