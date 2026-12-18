@@ -691,7 +691,7 @@ main,
   border: 1px solid var(--border);
   border-top: 1px solid rgba(255, 255, 255, 0.22);
   border-radius: var(--r-lg);
-  padding: 1.15rem;
+  padding: 1.25rem;
   box-shadow: var(--glass-highlight), var(--shadow-sm);
   display: flex;
   align-items: center;
@@ -703,33 +703,6 @@ main,
   .hero-stage-card {
     height: 464px;
   }
-}
-
-.hero-board-frame {
-  inline-size: 100%;
-  max-inline-size: 416px;
-  aspect-ratio: 1 / 1;
-  padding: 7px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: linear-gradient(155deg, rgba(36, 30, 26, 0.88) 0%, rgba(10, 10, 14, 0.96) 52%, rgba(16, 13, 12, 0.94) 100%);
-  border: 1px solid rgba(255, 255, 255, 0.18);
-  border-radius: 12px;
-  box-shadow:
-    0 1px 0 rgba(255, 232, 180, 0.12) inset,
-    0 -1px 0 rgba(0, 0, 0, 0.65) inset,
-    0 18px 46px rgba(0, 0, 0, 0.65),
-    0 0 36px rgba(251, 191, 36, 0.05);
-}
-
-.hero-board-inner {
-  inline-size: 100%;
-  block-size: 100%;
-  border-radius: 6px;
-  border: 1px solid rgba(0, 0, 0, 0.55);
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.45) inset;
-  overflow: clip;
 }
 
 /* Right wing: scoresheet feedback, recessed SAN readout & actions (matches .wb-right-body) */
