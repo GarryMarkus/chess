@@ -191,6 +191,72 @@ export function HomeResumeStrip({
   );
 }
 
+/**
+ * Minimal monospace inline resume line floating cleanly below the centered hero CTAs.
+ */
+export function HeroResumeLine({
+  tracks,
+  totalReady,
+  latestHref,
+  latestTitle,
+}: {
+  tracks: { id: string; readyModules: { moduleId: string; title: string }[] }[];
+  totalReady: number;
+  latestHref: string;
+  latestTitle: string;
+}) {
+  const [allProgress, setAllProgress] = useState<ReturnType<typeof loadAllProgress>>({});
+
+  useEffect(() => {
+    const sync = () => setAllProgress(loadAllProgress());
+    sync();
+    window.addEventListener(PROGRESS_EVENT, sync);
+    window.addEventListener("storage", sync);
+    return () => {
+      window.removeEventListener(PROGRESS_EVENT, sync);
+      window.removeEventListener("storage", sync);
+    };
+  }, []);
+
+  const completedCount = Object.values(allProgress).filter((p) => p.completed).length;
+
+  let activeHref = latestHref;
+  let activeTitle = latestTitle;
+  let bestUpdatedAt = 0;
+
+  for (const track of tracks) {
+    for (const mod of track.readyModules) {
+      const entry = allProgress[moduleStorageKey(track.id, mod.moduleId)];
+      if (entry && entry.updatedAt > bestUpdatedAt) {
+        bestUpdatedAt = entry.updatedAt;
+        activeHref = `/courses/${track.id}/${mod.moduleId}`;
+        activeTitle = mod.title;
+      }
+    }
+  }
+
+  return (
+    <div className="mt-4 flex flex-wrap items-center justify-center gap-x-2.5 gap-y-1 font-mono-tech text-xs text-[var(--fg2)]">
+      <span className="inline-flex items-center gap-1.5 text-[var(--fg3)]">
+        <span className="status-dot" />
+        Continue:
+      </span>
+      <Link
+        href={activeHref}
+        className="max-w-[320px] truncate font-bold text-[var(--ink-900)] hover:text-[var(--blue)] hover:underline sm:max-w-none"
+      >
+        {activeTitle}
+      </Link>
+      <span aria-hidden="true" className="text-[var(--fg3)]">
+        ·
+      </span>
+      <span className="text-[var(--fg3)]">
+        {completedCount}/{totalReady} completed
+      </span>
+    </div>
+  );
+}
+
 export function SidebarModuleCheckpoint({
   courseId,
   moduleId,
