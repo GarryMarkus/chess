@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { ArrowDown, ArrowRight } from "lucide-react";
 import { assetUrl } from "@/lib/assets";
 import { getAllCourses, getFeaturedLessonPositions } from "@/lib/curriculum";
 import { buildHubCommandItems } from "@/lib/commands";
@@ -30,22 +29,18 @@ export default function HomePage() {
 
   return (
     <main>
-      {/* Monumental Split Masthead + Board-Centered Triptych Hero */}
-      <section className="hero-stage px-4 pb-14 pt-6 sm:px-6 sm:pb-16 sm:pt-8">
+      {/* Monumental Split Masthead + Board-Centered Triptych Hero (matched to python-and-AIML-learning) */}
+      <section className="hero-stage">
         <div className="hero-poster">
-          {/* Quiet Corner Masthead (Scrolls with page — zero navbar, zero pills) */}
           <div className="hero-masthead-meta">
-            <Link
-              href="/"
-              className="inline-flex items-center gap-2 font-mono-tech text-sm font-bold text-[var(--ink-900)] hover:no-underline"
-            >
+            <Link className="brand" href="/">
               <img
-                className="h-5 w-5 shrink-0"
+                className="brand-logo"
                 src={assetUrl("/images/logo-mark.svg")}
                 alt=""
                 aria-hidden="true"
               />
-              <span className="tracking-tight">chess.courses</span>
+              <span>chess</span>
             </Link>
 
             <CommandPaletteButton
@@ -54,67 +49,57 @@ export default function HomePage() {
               label="Search"
               ariaLabel="Open quick search palette"
               alwaysShowLabel
-              className="inline-flex cursor-pointer items-center gap-2 border-0 bg-transparent p-0 font-mono-tech text-xs font-bold text-[var(--fg2)] transition-colors hover:text-[var(--ink-900)]"
+              className="wb-search-btn"
             />
           </div>
 
-          {/* Opposing-Edge Monumental Display Headline */}
           <h1 className="hero-split-title">
-            <span className="hero-split-left">Think deeper.</span>
-            <span className="hero-split-right">Play sharper.</span>
+            <span className="hero-split-left">THINK DEEPER.</span>
+            <span className="hero-split-right">PLAY SHARPER.</span>
           </h1>
 
-          {/* Horizon Datum Rule with Subtitle & Primary Actions */}
+          <div className="wb-rule" aria-hidden="true" />
+
           <div className="hero-horizon">
-            <p className="m-0 max-w-[460px] text-sm leading-relaxed text-[var(--fg2)]">
-              Structured chess tracks, annotated master games, and interactive
-              tactical drills built around the board.
+            <p className="wb-subtitle">
+              Structured chess tracks, annotated master games,
+              <br className="wb-sub-break" /> and interactive tactical drills
+              built around the board.
             </p>
 
-            <div className="grid grid-cols-2 gap-2.5 sm:flex sm:shrink-0 sm:items-center">
-              <Link
-                className="btn-primary-dark h-10 rounded-md px-2.5 text-[11px] whitespace-nowrap sm:px-5 sm:text-xs"
-                href={latestHref}
-              >
+            <div className="wb-cta-pair">
+              <Link className="btn-primary-dark" href={latestHref}>
                 <span>Continue Learning</span>
-                <ArrowRight className="h-3.5 w-3.5 shrink-0" />
+                <svg className="ico" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M5 12h14m-6-6 6 6-6 6" />
+                </svg>
               </Link>
-              <a
-                className="btn-secondary h-10 rounded-md px-2.5 text-[11px] whitespace-nowrap sm:px-4 sm:text-xs"
-                href="#tracks"
-              >
+              <a className="btn-secondary" href="#tracks">
                 <span>Explore Tracks</span>
-                <ArrowDown className="h-3.5 w-3.5 shrink-0" />
+                <svg className="ico" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 5v14m-6-6 6 6 6-6" />
+                </svg>
               </a>
             </div>
           </div>
 
-          {/* 3-Column Board-Centered Architectural Chess Triptych */}
+          <div className="wb-rule" aria-hidden="true" />
+
           <HomePuzzleWidget positions={featuredPositions} />
         </div>
       </section>
 
-      {/* Learning Tracks Gateway, Quick Drills & Minimal Footer */}
-      <div className="mx-auto max-w-[820px] px-4 pb-12 sm:px-6">
+      <div className="hub-container">
         <CourseHubExplorer courses={courses} />
 
-        <footer className="footer mt-12">
-          <span className="font-bold text-[var(--ink-900)]">chess.courses</span>
-
-          <nav
-            aria-label="Live tracks"
-            className="flex flex-wrap items-center gap-x-4 gap-y-1"
-          >
-            {activeCourses.map((c) => (
-              <Link
-                key={c.id}
-                href={`/courses/${c.id}`}
-                className="text-[var(--fg2)] transition-colors hover:text-[var(--ink-900)]"
-              >
-                {c.title}
-              </Link>
-            ))}
-          </nav>
+        <footer className="footer">
+          <span>
+            chess ·{" "}
+            <Link href="/tracks/intermediate">Intermediate</Link> ·{" "}
+            <Link href="/tracks/upper-intermediate">Upper Intermediate</Link> ·{" "}
+            <Link href="/tracks/advanced">Advanced</Link> ·{" "}
+            <Link href="/tracks/beginner">Beginner</Link>
+          </span>
         </footer>
       </div>
     </main>
