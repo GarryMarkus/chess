@@ -1,16 +1,8 @@
 "use client";
 
 import Link from "next/link";
-import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { Search } from "lucide-react";
-import { assetUrl } from "@/lib/assets";
-
-export interface TopbarNavItem {
-  label: string;
-  href: string;
-  external?: boolean;
-}
 
 export interface CommandItem {
   href: string;
@@ -18,37 +10,29 @@ export interface CommandItem {
   title: string;
 }
 
-interface TopbarProps {
-  brandHref?: string;
-  navAriaLabel?: string;
-  navItems: TopbarNavItem[];
-  searchLabel?: string;
-  searchAriaLabel?: string;
-  cmdPlaceholder?: string;
+interface CommandPaletteButtonProps {
   cmdItems: CommandItem[];
+  cmdPlaceholder?: string;
+  label?: string;
+  ariaLabel?: string;
+  showKbd?: boolean;
+  iconOnly?: boolean;
+  className?: string;
 }
 
-function isNavItemActive(pathname: string, href: string): boolean {
-  if (href === "/#tracks" || href === "#tracks") {
-    return pathname === "/tracks" || pathname.startsWith("/tracks/");
-  }
-  if (href.startsWith("/tracks/")) {
-    return pathname === href;
-  }
-  if (href.startsWith("#")) return false;
-  return pathname === href;
-}
-
-export function Topbar({
-  brandHref = "/",
-  navAriaLabel = "Main navigation",
-  navItems,
-  searchLabel = "Search",
-  searchAriaLabel = "Open command palette",
-  cmdPlaceholder = "Jump to any track, course, or chapter...",
+/**
+ * Lightweight quick-jump button + modal palette triggered by click or Ctrl+K / Cmd+K,
+ * allowing pages to remain navbar-free while preserving instant search.
+ */
+export function CommandPaletteButton({
   cmdItems,
-}: TopbarProps) {
-  const pathname = usePathname();
+  cmdPlaceholder = "Jump to any track, course, or chapter...",
+  label = "Search",
+  ariaLabel = "Open quick search palette",
+  showKbd = true,
+  iconOnly = false,
+  className = "btn-icon shrink-0",
+}: CommandPaletteButtonProps) {
   const [open, setOpen] = useState(false);
   const [query, setQuery] = useState("");
   const inputRef = useRef<HTMLInputElement>(null);
@@ -86,71 +70,25 @@ export function Topbar({
     })
     .slice(0, 40);
 
-  function openPalette() {
-    setQuery("");
-    setOpen(true);
-  }
-
   return (
     <>
-      <header className="topbar">
-        <div className="topbar-inner">
-          <Link className="brand shrink-0" href={brandHref}>
-            <img
-              className="brand-logo"
-              src={assetUrl("/images/logo-mark.svg")}
-              alt=""
-              aria-hidden="true"
-            />
-            <span>chess.courses</span>
-          </Link>
-
-          <div className="flex min-w-0 items-center gap-2 sm:gap-3">
-            {navItems.length > 0 && (
-              <nav className="topbar-nav" aria-label={navAriaLabel}>
-                {navItems.map((item) => {
-                  const active = isNavItemActive(pathname, item.href);
-                  const cls = `topbar-link${active ? " active" : ""}`;
-                  return item.external ? (
-                    <a
-                      key={item.label}
-                      href={item.href}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className={cls}
-                    >
-                      {item.label}
-                    </a>
-                  ) : (
-                    <Link key={item.label} href={item.href} className={cls}>
-                      {item.label}
-                    </Link>
-                  );
-                })}
-              </nav>
-            )}
-
-            {navItems.length > 0 && (
-              <span
-                aria-hidden="true"
-                className="hidden h-4 w-px bg-[var(--border)] sm:block"
-              />
-            )}
-
-            <button
-              id="cmd-open"
-              className="btn-icon shrink-0"
-              type="button"
-              aria-label={searchAriaLabel}
-              onClick={openPalette}
-            >
-              <Search className="h-3.5 w-3.5" />
-              <span className="hidden sm:inline">{searchLabel}</span>
-              <span className="kbd hidden sm:inline-flex">Ctrl+K</span>
-            </button>
-          </div>
-        </div>
-      </header>
+      <button
+        id="cmd-open"
+        className={className}
+        type="button"
+        aria-label={ariaLabel}
+        title={`${label} (Ctrl+K)`}
+        onClick={() => {
+          setQuery("");
+          setOpen(true);
+        }}
+      >
+        <Search className="h-3.5 w-3.5" />
+        {!iconOnly && <span className="hidden sm:inline">{label}</span>}
+        {!iconOnly && showKbd && (
+          <span className="kbd hidden sm:inline-flex">Ctrl+K</span>
+        )}
+      </button>
 
       <div
         id="cmd-backdrop"
