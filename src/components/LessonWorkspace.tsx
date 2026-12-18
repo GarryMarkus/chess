@@ -1182,9 +1182,9 @@ export function LessonWorkspace({
           {/* CENTER PANE: Full-Viewport Wooden Chessboard + Transport Bar */}
           <section className="cb-pane-center" aria-label="Full Chessboard View">
             <div className="cb-board-stage">
-              {/* Board Header Bar (Player/Study Header + Quick Study Jump + Side-to-Move Chip) */}
+              {/* Fixed-Height Board Header Bar (Static Across All Modes) */}
               <div
-                className="glass-panel flex flex-wrap items-center justify-between gap-2 rounded-lg border px-3 py-2"
+                className="glass-panel flex h-[52px] flex-nowrap items-center justify-between gap-2 rounded-lg border px-3"
                 style={{
                   borderColor: "var(--border)",
                 }}
@@ -1200,7 +1200,7 @@ export function LessonWorkspace({
                         : `Starting Position (0/${mainline.length})`
                       : tab === "exercises" && activeExGame
                         ? `${"★".repeat(Math.max(1, parseInt(activeExGame.stars || "1", 10)))} · ${activeExGame.points} pt${activeExGame.points === 1 ? "" : "s"}`
-                        : "Click a piece and square to test variations"}
+                        : `Step ${sandboxStep}/${Math.max(0, sandboxHistory.length - 1)} · Free Analysis`}
                   </div>
                 </div>
 
@@ -1237,25 +1237,11 @@ export function LessonWorkspace({
                     </div>
                   )}
 
-                  {tab === "sandbox" && sandboxReturnTab && (
-                    <button
-                      type="button"
-                      onClick={() => {
-                        setTab(sandboxReturnTab);
-                        setSandboxReturnTab(null);
-                      }}
-                      className="btn-secondary h-7 px-2 text-[10.5px]"
-                    >
-                      <ArrowLeft className="h-3 w-3" />
-                      Back to {sandboxReturnTab === "theory" ? "Study" : "Exercise"}
-                    </button>
-                  )}
-
                   <span className="meta-chip blue shrink-0">{sideToMoveLabel}</span>
                 </div>
               </div>
 
-              {/* Full Chessboard using Repo Wood & Piece Sprites */}
+              {/* Full Chessboard using Repo Wood & Piece Sprites (Static Slot) */}
               {tab === "theory" && activeStudyGame && (
                 <ChessBoard
                   fen={studyFen}
@@ -1269,72 +1255,25 @@ export function LessonWorkspace({
               )}
 
               {tab === "exercises" && activeExGame && (
-                <>
-                  <ChessBoard
-                    fen={puzzleFen}
-                    orientation={puzzleOrientation}
-                    interactive={puzzleFeedback !== "correct"}
-                    onMove={handlePuzzleMove}
-                    lastMove={puzzleLastMove}
-                    csl={[
-                      ...hintHighlights,
-                      ...(puzzlePlayedSans.length === 0 ? activeExGame.initialCsl : []),
-                    ]}
-                    cal={
-                      puzzlePlayedSans.length === 0 && solutionRevealed
-                        ? activeExGame.initialCal
-                        : []
-                    }
-                    feedbackState={puzzleFeedback}
-                    wrongMoveCount={wrongMoveCount}
-                    maxSizePx={680}
-                  />
-
-                  {/* Inline Exercise Feedback Strip right below the board */}
-                  <div
-                    className="flex flex-wrap items-center justify-between gap-2 rounded-lg border px-3 py-1.5 font-mono-tech text-[11.5px]"
-                    style={{
-                      borderColor:
-                        puzzleFeedback === "correct"
-                          ? "var(--green)"
-                          : puzzleFeedback === "wrong"
-                            ? "var(--red)"
-                            : "var(--divider)",
-                      backgroundColor:
-                        puzzleFeedback === "correct"
-                          ? "var(--green-soft)"
-                          : puzzleFeedback === "wrong"
-                            ? "var(--red-soft)"
-                            : "var(--elevated)",
-                      color:
-                        puzzleFeedback === "correct"
-                          ? "var(--green)"
-                          : puzzleFeedback === "wrong"
-                            ? "var(--red)"
-                            : "var(--fg2)",
-                    }}
-                  >
-                    <span className="min-w-0 flex-1 truncate font-bold">
-                      {puzzleMessage ||
-                        activeExGame.initialComment ||
-                        `Find the strongest move for ${activeExGame.sideToMove === "w" ? "White" : "Black"}.`}
-                    </span>
-                    {puzzleFeedback === "correct" &&
-                      selectedExIdx < exerciseGames.length - 1 && (
-                        <button
-                          type="button"
-                          onClick={() => setSelectedExIdx((i) => i + 1)}
-                          className="btn-primary-dark h-6 shrink-0 px-2.5 text-[10.5px]"
-                          style={{
-                            background: "var(--green)",
-                            borderColor: "var(--green)",
-                          }}
-                        >
-                          Next Ex -&gt;
-                        </button>
-                      )}
-                  </div>
-                </>
+                <ChessBoard
+                  fen={puzzleFen}
+                  orientation={puzzleOrientation}
+                  interactive={puzzleFeedback !== "correct"}
+                  onMove={handlePuzzleMove}
+                  lastMove={puzzleLastMove}
+                  csl={[
+                    ...hintHighlights,
+                    ...(puzzlePlayedSans.length === 0 ? activeExGame.initialCsl : []),
+                  ]}
+                  cal={
+                    puzzlePlayedSans.length === 0 && solutionRevealed
+                      ? activeExGame.initialCal
+                      : []
+                  }
+                  feedbackState={puzzleFeedback}
+                  wrongMoveCount={wrongMoveCount}
+                  maxSizePx={680}
+                />
               )}
 
               {tab === "sandbox" && (
@@ -1352,9 +1291,78 @@ export function LessonWorkspace({
                 />
               )}
 
+              {/* Fixed-Height Unified Status / Feedback Strip (Static Across All Modes) */}
+              <div
+                className="flex h-[36px] flex-nowrap items-center justify-between gap-2 rounded-lg border px-3 font-mono-tech text-[11.5px]"
+                style={{
+                  borderColor:
+                    tab === "exercises" && puzzleFeedback === "correct"
+                      ? "var(--green)"
+                      : tab === "exercises" && puzzleFeedback === "wrong"
+                        ? "var(--red)"
+                        : "var(--divider)",
+                  backgroundColor:
+                    tab === "exercises" && puzzleFeedback === "correct"
+                      ? "var(--green-soft)"
+                      : tab === "exercises" && puzzleFeedback === "wrong"
+                        ? "var(--red-soft)"
+                        : "var(--elevated)",
+                  color:
+                    tab === "exercises" && puzzleFeedback === "correct"
+                      ? "var(--green)"
+                      : tab === "exercises" && puzzleFeedback === "wrong"
+                        ? "var(--red)"
+                        : "var(--fg2)",
+                }}
+              >
+                <span className="min-w-0 flex-1 truncate font-bold">
+                  {tab === "exercises" && activeExGame
+                    ? puzzleMessage ||
+                      activeExGame.initialComment ||
+                      `Find the strongest move for ${activeExGame.sideToMove === "w" ? "White" : "Black"}.`
+                    : tab === "theory" && activeStudyGame
+                      ? activeNode
+                        ? activeNode.comment?.split("\n")[0] ||
+                          `Played ${activeNode.moveNumber}${activeNode.turn === "b" ? "..." : "."} ${activeNode.san} · Use ← / → or Space`
+                        : activeStudyGame.initialComment?.split("\n")[0] ||
+                          "Press Next, Space to auto-play, or ← / → to step moves."
+                      : "Click a piece and target square to explore side variations."}
+                </span>
+
+                {tab === "exercises" &&
+                  puzzleFeedback === "correct" &&
+                  selectedExIdx < exerciseGames.length - 1 && (
+                    <button
+                      type="button"
+                      onClick={() => setSelectedExIdx((i) => i + 1)}
+                      className="btn-primary-dark h-6 shrink-0 px-2.5 text-[10.5px]"
+                      style={{
+                        background: "var(--green)",
+                        borderColor: "var(--green)",
+                      }}
+                    >
+                      Next Ex -&gt;
+                    </button>
+                  )}
+
+                {tab === "sandbox" && sandboxReturnTab && (
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setTab(sandboxReturnTab);
+                      setSandboxReturnTab(null);
+                    }}
+                    className="btn-secondary h-6 shrink-0 px-2 text-[10.5px]"
+                  >
+                    <ArrowLeft className="h-3 w-3" />
+                    Back to {sandboxReturnTab === "theory" ? "Study" : "Exercise"}
+                  </button>
+                )}
+              </div>
+
               {/* ChessBase Transport Controls Bar */}
               <div
-                className="cb-transport glass-panel flex flex-wrap items-center justify-between gap-2 rounded-lg border px-3 py-1.5"
+                className="cb-transport glass-panel flex min-h-[46px] flex-wrap items-center justify-between gap-2 rounded-lg border px-3 py-1.5"
                 style={{
                   borderColor: "var(--border)",
                 }}
@@ -1572,19 +1580,27 @@ export function LessonWorkspace({
                 )}
               </div>
 
-              {/* Slim Progress Rail */}
-              {(tab === "theory" || tab === "exercises") && (
-                <div className="cb-progress-rail" aria-hidden="true">
-                  <div
-                    className={`cb-progress-fill${
-                      tab === "exercises" && exProgressPct === 100 ? " solved" : ""
-                    }`}
-                    style={{
-                      width: `${tab === "theory" ? studyProgressPct : exProgressPct}%`,
-                    }}
-                  />
-                </div>
-              )}
+              {/* Slim Progress Rail (Always Rendered to Prevent Vertical Shift) */}
+              <div className="cb-progress-rail" aria-hidden="true">
+                <div
+                  className={`cb-progress-fill${
+                    tab === "exercises" && exProgressPct === 100 ? " solved" : ""
+                  }`}
+                  style={{
+                    width: `${
+                      tab === "theory"
+                        ? studyProgressPct
+                        : tab === "exercises"
+                          ? exProgressPct
+                          : sandboxHistory.length > 1
+                            ? Math.round(
+                                (sandboxStep / (sandboxHistory.length - 1)) * 100
+                              )
+                            : 0
+                    }%`,
+                  }}
+                />
+              </div>
             </div>
           </section>
 
