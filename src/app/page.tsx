@@ -6,8 +6,6 @@ import { CommandPaletteButton } from "@/components/Topbar";
 import { HomePuzzleWidget } from "@/components/HomePuzzleWidget";
 import { CourseHubExplorer } from "@/components/CourseHubExplorer";
 
-export const dynamic = "force-dynamic";
-
 export default function HomePage() {
   const courses = getAllCourses();
   const featuredPositions = getFeaturedLessonPositions();

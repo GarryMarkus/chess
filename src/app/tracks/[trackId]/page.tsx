@@ -11,8 +11,6 @@ import {
 import { CommandPaletteButton } from "@/components/Topbar";
 import { TrackRoadmap } from "@/components/TrackRoadmap";
 
-export const dynamic = "force-dynamic";
-
 export function generateStaticParams() {
   return TRACK_SPECS.map((t) => ({ trackId: t.slug }));
 }

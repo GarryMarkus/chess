@@ -3,8 +3,6 @@ import { getAllCourses, getCourseById, getModuleDetail } from "@/lib/curriculum"
 import type { ModuleDetail } from "@/lib/types";
 import { LessonWorkspace } from "@/components/LessonWorkspace";
 
-export const dynamic = "force-dynamic";
-
 export function generateStaticParams() {
   return getAllCourses().map((c) => ({ courseId: c.id }));
 }

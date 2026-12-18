@@ -2,7 +2,17 @@ import { notFound } from "next/navigation";
 import { getAllCourses, getModuleDetail } from "@/lib/curriculum";
 import { LessonWorkspace } from "@/components/LessonWorkspace";
 
-export const dynamic = "force-dynamic";
+export function generateStaticParams() {
+  const courses = getAllCourses();
+  const params: { courseId: string; moduleId: string }[] = [];
+  for (const course of courses) {
+    for (const mod of course.modules) {
+      if (!mod.isReady) continue;
+      params.push({ courseId: course.id, moduleId: mod.moduleId });
+    }
+  }
+  return params;
+}
 
 export default async function ModulePage({
   params,
