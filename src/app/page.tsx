@@ -29,7 +29,6 @@ export default function HomePage() {
     ? `/courses/${latestActiveCourse.id}/${latestModule.moduleId}`
     : `/courses/${firstActiveCourse.id}`;
 
-  const workbenchHref = `/courses/${firstActiveCourse.id}`;
   const cmdItems = buildHubCommandItems(courses);
 
   const resumeTracks = activeCourses.map((c) => ({
@@ -42,17 +41,12 @@ export default function HomePage() {
   return (
     <>
       <Topbar
-        pillText="STUDY STUDIO"
         brandHref="/"
         navAriaLabel="Main"
-        navItems={[
-          { label: "Tracks", href: "#tracks" },
-          { label: "Practice", href: "#practice" },
-          { label: "Workbench", href: workbenchHref },
-        ]}
+        navItems={[{ label: "Tracks", href: "#tracks" }]}
         searchLabel="Search"
         searchAriaLabel="Open command palette"
-        cmdPlaceholder="Jump to any level, topic, or module..."
+        cmdPlaceholder="Jump to any track, course, or chapter..."
         cmdItems={cmdItems}
       />
 
