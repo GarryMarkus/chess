@@ -3,16 +3,8 @@ import { getAllCourses, getFeaturedLessonPositions } from "@/lib/curriculum";
 import { buildHubCommandItems } from "@/lib/commands";
 import { Topbar } from "@/components/Topbar";
 import { HomePuzzleWidget } from "@/components/HomePuzzleWidget";
-import { HomeResumeStrip, type ActiveTrackSummary } from "@/components/CheckpointMeter";
+import { HeroResumeLine } from "@/components/CheckpointMeter";
 import { CourseHubExplorer } from "@/components/CourseHubExplorer";
-
-const TRACK_SHORT_TITLES: Record<string, string> = {
-  "core-tactical-motifs": "Core Tactical Motifs",
-  "essential-endgame-studies": "Essential Endgames",
-  "move-by-move-master-games": "Instructive Games",
-  "structured-fundamentals-1": "Fundamentals I",
-  "deep-calculation-training": "Deep Calculation",
-};
 
 export const dynamic = "force-dynamic";
 
@@ -24,8 +16,8 @@ export default function HomePage() {
     0
   );
 
-  const firstActiveCourse =
-    courses.find((c) => c.modules.some((m) => m.isReady)) || courses[0];
+  const activeCourses = courses.filter((c) => c.modules.some((m) => m.isReady));
+  const firstActiveCourse = activeCourses[0] || courses[0];
   const latestActiveCourse =
     courses.find(
       (c) => c.id === "move-by-move-master-games" && c.modules.some((m) => m.isReady)
@@ -37,21 +29,15 @@ export default function HomePage() {
     ? `/courses/${latestActiveCourse.id}/${latestModule.moduleId}`
     : `/courses/${firstActiveCourse.id}`;
 
-  const intermediateHref = `/courses/${firstActiveCourse.id}`;
+  const workbenchHref = `/courses/${firstActiveCourse.id}`;
   const cmdItems = buildHubCommandItems(courses);
 
-  const activeTracks: ActiveTrackSummary[] = courses
-    .filter((c) => c.modules.some((m) => m.isReady))
-    .map((c) => ({
-      id: c.id,
-      title: c.title,
-      shortTitle: TRACK_SHORT_TITLES[c.id] || c.title,
-      levelLabel: c.levelLabel,
-      readyModules: c.modules
-        .filter((m) => m.isReady)
-        .map((m) => ({ moduleId: m.moduleId, title: m.title })),
-      href: `/courses/${c.id}`,
-    }));
+  const resumeTracks = activeCourses.map((c) => ({
+    id: c.id,
+    readyModules: c.modules
+      .filter((m) => m.isReady)
+      .map((m) => ({ moduleId: m.moduleId, title: m.title })),
+  }));
 
   return (
     <>
@@ -60,9 +46,9 @@ export default function HomePage() {
         brandHref="/"
         navAriaLabel="Main"
         navItems={[
-          { label: "Skill Ladder", href: "#levels" },
           { label: "Curriculum", href: "#curriculum" },
-          { label: "Workbench", href: intermediateHref },
+          { label: "Practice", href: "#practice" },
+          { label: "Workbench", href: workbenchHref },
         ]}
         searchLabel="Search"
         searchAriaLabel="Open command palette"
@@ -71,122 +57,84 @@ export default function HomePage() {
       />
 
       <main>
-        {/* Above-the-Fold Split Hero + Live Preview Board */}
-        <section className="mx-auto max-w-[1180px] px-4 pb-4 pt-4 sm:px-6 lg:pb-6 lg:pt-5">
-          <div className="grid items-center gap-5 lg:grid-cols-12 lg:gap-6">
-            <div
-              className="glass-panel flex flex-col justify-between rounded-2xl border p-5 sm:p-6 lg:col-span-7"
-              style={{
-                borderColor: "var(--border)",
-              }}
-            >
-              <div>
-                <h1 className="font-mono-tech text-2xl font-bold leading-[1.15] tracking-tight text-[var(--ink-900)] sm:text-[2.1rem]">
-                  Study Tactics, Endgames &amp; Plans.{" "}
-                  <span
-                    className="inline-block rounded-md border px-2 py-0.5 text-[var(--blue)]"
-                    style={{
-                      backgroundColor: "var(--elevated)",
-                      borderColor: "var(--border-strong)",
-                    }}
-                  >
-                    Board First.
-                  </span>
-                </h1>
+        {/* Airy Centered Hero Floating Directly Over Cosmos Backdrop */}
+        <section className="hero-stage px-4 pb-6 pt-7 sm:px-6 sm:pb-8 sm:pt-9">
+          <div className="relative z-10 mx-auto max-w-[740px] text-center">
+            <p className="font-mono-tech mb-2.5 text-[11px] font-bold uppercase tracking-widest text-[var(--fg3)]">
+              {totalReadyModules} live modules · 123 endgame studies · 4 skill tiers
+            </p>
 
-                <p className="mt-2.5 max-w-lg text-sm leading-snug text-[var(--fg2)]">
-                  Step through annotated variations in a unified full-board
-                  workbench, test candidate moves live, and track mastery across
-                  every tier.
-                </p>
+            <h1 className="font-mono-tech text-[1.8rem] font-bold leading-[1.18] tracking-tight text-[var(--ink-900)] sm:text-[2.45rem]">
+              Master Tactics, Endgames &amp; Strategy.{" "}
+              <span className="mapped-word text-[var(--blue)]">Board First.</span>
+            </h1>
 
-                <div className="mt-4 flex flex-wrap items-center gap-2.5">
-                  <Link className="btn-primary-dark" href={latestHref}>
-                    <span>Continue Latest Module</span>
-                    <svg className="ico" viewBox="0 0 24 24">
-                      <path d="M5 12h14m-6-6 6 6-6 6" />
-                    </svg>
-                  </Link>
-                  <a className="btn-secondary" href="#curriculum">
-                    <svg className="ico" viewBox="0 0 24 24">
-                      <path d="M4 6h16M4 12h16M4 18h10" />
-                    </svg>
-                    <span>Explore Curriculum</span>
-                  </a>
-                </div>
-              </div>
+            <p className="mx-auto mt-3 max-w-[560px] text-sm leading-relaxed text-[var(--fg2)]">
+              Step through annotated variations in a unified split workbench,
+              solve positions move by move, and progress across every tier.
+            </p>
 
-              {/* Compact 3-Column Metrics Strip */}
-              <div
-                className="mt-5 grid grid-cols-3 gap-3 border-t pt-3.5"
-                style={{ borderColor: "var(--divider)" }}
-              >
-                <div>
-                  <div className="font-mono-tech text-lg font-bold text-[var(--ink-900)] sm:text-xl">
-                    {totalReadyModules}
-                  </div>
-                  <div className="font-mono-tech text-[11px] text-[var(--fg2)]">
-                    Live Modules
-                  </div>
-                </div>
-                <div>
-                  <div className="font-mono-tech text-lg font-bold text-[var(--ink-900)] sm:text-xl">
-                    123
-                  </div>
-                  <div className="font-mono-tech text-[11px] text-[var(--fg2)]">
-                    Endgame Positions
-                  </div>
-                </div>
-                <div>
-                  <div className="font-mono-tech text-lg font-bold text-[var(--ink-900)] sm:text-xl">
-                    4 Tiers
-                  </div>
-                  <div className="font-mono-tech text-[11px] text-[var(--fg2)]">
-                    Skill Ladder
-                  </div>
-                </div>
-              </div>
+            <div className="mt-5 flex flex-wrap items-center justify-center gap-3">
+              <Link className="btn-primary-dark" href={latestHref}>
+                <span>Continue Latest Module</span>
+                <svg className="ico" viewBox="0 0 24 24">
+                  <path d="M5 12h14m-6-6 6 6-6 6" />
+                </svg>
+              </Link>
+              <a className="btn-secondary" href="#curriculum">
+                <svg className="ico" viewBox="0 0 24 24">
+                  <path d="M4 6h16M4 12h16M4 18h10" />
+                </svg>
+                <span>Browse Curriculum</span>
+              </a>
             </div>
 
-            <div className="mx-auto w-full max-w-[390px] lg:col-span-5 lg:max-w-none">
-              <HomePuzzleWidget positions={featuredPositions} />
-            </div>
+            <HeroResumeLine
+              tracks={resumeTracks}
+              totalReady={totalReadyModules}
+              latestHref={latestHref}
+              latestTitle={
+                latestModule ? latestModule.title : latestActiveCourse.title
+              }
+            />
           </div>
         </section>
 
-        <HomeResumeStrip
-          tracks={activeTracks}
-          totalReady={totalReadyModules}
-          latestHref={latestHref}
-          latestLabel={latestActiveCourse.title}
-          latestTitle={latestModule ? latestModule.title : latestActiveCourse.title}
-        />
+        {/* Centered Single Interactive Lesson Preview Stage */}
+        <section
+          aria-label="Featured interactive exercise"
+          className="mx-auto max-w-[960px] px-4 pb-12 sm:px-6"
+        >
+          <HomePuzzleWidget positions={featuredPositions} />
+        </section>
 
-        <div className="mx-auto max-w-[1180px] px-4 pb-12 sm:px-6">
+        {/* Text-First Monospace Curriculum Directory, Drills & Minimal Footer */}
+        <div className="mx-auto max-w-[920px] px-4 pb-12 sm:px-6">
           <CourseHubExplorer courses={courses} />
 
-          <footer className="footer">
+          <footer className="footer mt-10">
             <div className="flex flex-wrap items-center gap-2">
               <span className="font-bold text-[var(--ink-900)]">chess.courses</span>
               <span aria-hidden="true">·</span>
               <span className="footer-status">
                 <span className="status-dot" />
-                {totalReadyModules} live modules
+                {totalReadyModules} modules live
               </span>
             </div>
 
-            <nav aria-label="Live tracks" className="flex flex-wrap items-center gap-x-4 gap-y-1">
-              {courses
-                .filter((c) => c.modules.some((m) => m.isReady))
-                .map((c) => (
-                  <Link
-                    key={c.id}
-                    href={`/courses/${c.id}`}
-                    className="text-[var(--fg2)] transition-colors hover:text-[var(--ink-900)]"
-                  >
-                    {c.title}
-                  </Link>
-                ))}
+            <nav
+              aria-label="Live tracks"
+              className="flex flex-wrap items-center gap-x-4 gap-y-1"
+            >
+              {activeCourses.map((c) => (
+                <Link
+                  key={c.id}
+                  href={`/courses/${c.id}`}
+                  className="text-[var(--fg2)] transition-colors hover:text-[var(--ink-900)]"
+                >
+                  {c.title}
+                </Link>
+              ))}
             </nav>
           </footer>
         </div>
