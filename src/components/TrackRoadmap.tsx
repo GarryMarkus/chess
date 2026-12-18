@@ -176,7 +176,7 @@ export function TrackRoadmap({
     : "Open Starter Board";
 
   return (
-    <main className="mx-auto max-w-[880px] px-4 pb-16 pt-6 sm:px-6 sm:pt-8">
+    <main className="pb-16 pt-4 sm:pt-5">
       {/* Breadcrumb back to Homepage Tracks */}
       <nav
         aria-label="Breadcrumb"
