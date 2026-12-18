@@ -293,7 +293,7 @@ export function ChessBoard({
     }
   }, [fen]);
 
-  // Subtle fade-and-scale transition when user flips orientation without changing position
+  // Minimal opacity fade on pieces and coordinates while keeping the wood board still
   useEffect(() => {
     if (prevOrientationRef.current === orientation) {
       lastOrientationFenRef.current = fen;
@@ -332,11 +332,11 @@ export function ChessBoard({
         const settleTimer = window.setTimeout(() => {
           setFlipPhase("idle");
           setSkipAnim(false);
-        }, 220);
+        }, 190);
         flipTimersRef.current.push(settleTimer);
-      }, 20);
+      }, 16);
       flipTimersRef.current.push(enterTimer);
-    }, 135);
+    }, 105);
 
     flipTimersRef.current.push(swapTimer);
   }, [orientation, fen]);
@@ -436,20 +436,22 @@ export function ChessBoard({
         ? `ring-2 ring-[var(--red)]${shakeClass ? " cb-shake" : ""}`
         : "ring-1 ring-[#7a4b30]/75";
 
+  const flipContentClass = flipPhase === "idle" ? "" : ` flip-${flipPhase}`;
+
   return (
     <div
-      className="cb-board-flip-wrap relative mx-auto w-full select-none"
+      className="relative mx-auto w-full select-none"
       style={{ maxWidth: `${maxSizePx}px` }}
     >
       {/* Authentic dark walnut board frame matching board_dark_bordered.png (35/870 = 4.02% border) */}
       <div
-        className={`cb-board-flip-frame flip-${flipPhase} relative aspect-square w-full overflow-hidden rounded-lg p-[4.2%] shadow-[var(--shadow-md)] transition-shadow ${frameRingClass}`}
+        className={`relative aspect-square w-full overflow-hidden rounded-lg p-[4.2%] shadow-[var(--shadow-md)] transition-shadow ${frameRingClass}`}
         style={{ backgroundColor: "#422617" }}
       >
         {/* Rank coordinates on left walnut border */}
         <div
           aria-hidden="true"
-          className="font-mono-tech pointer-events-none absolute bottom-[4.2%] left-0 top-[4.2%] grid w-[4.2%] grid-rows-8 items-center text-center text-[10px] font-bold leading-none sm:text-[11px]"
+          className={`cb-flip-content${flipContentClass} font-mono-tech pointer-events-none absolute bottom-[4.2%] left-0 top-[4.2%] grid w-[4.2%] grid-rows-8 items-center text-center text-[10px] font-bold leading-none sm:text-[11px]`}
           style={{ color: "#eec99d" }}
         >
           {orderedRanks.map((rank) => (
@@ -460,7 +462,7 @@ export function ChessBoard({
         {/* File coordinates on bottom walnut border */}
         <div
           aria-hidden="true"
-          className="font-mono-tech pointer-events-none absolute bottom-0 left-[4.2%] right-[4.2%] grid h-[4.2%] grid-cols-8 items-center text-center text-[10px] font-bold leading-none sm:text-[11px]"
+          className={`cb-flip-content${flipContentClass} font-mono-tech pointer-events-none absolute bottom-0 left-[4.2%] right-[4.2%] grid h-[4.2%] grid-cols-8 items-center text-center text-[10px] font-bold leading-none sm:text-[11px]`}
           style={{ color: "#eec99d" }}
         >
           {orderedFiles.map((file) => (
@@ -476,7 +478,7 @@ export function ChessBoard({
           }}
         >
           {/* Interactive square click & highlight layer */}
-          <div className="grid h-full w-full grid-cols-8 grid-rows-8">
+          <div className={`cb-flip-content${flipContentClass} grid h-full w-full grid-cols-8 grid-rows-8`}>
             {orderedRanks.map((rank) =>
               orderedFiles.map((file) => {
                 const sq = `${file}${rank}`;
@@ -567,7 +569,7 @@ export function ChessBoard({
           </div>
 
           {/* GPU-Accelerated Sliding Piece Layer */}
-          <div className="pointer-events-none absolute inset-0 z-10 overflow-hidden">
+          <div className={`cb-flip-content${flipContentClass} pointer-events-none absolute inset-0 z-10 overflow-hidden`}>
             {trackedPieces.map((piece) => {
               const { col, row } = sqToColRow(piece.sq, displayOrientation);
               const isSelectedPiece = selectedSquare === piece.sq;
@@ -598,7 +600,7 @@ export function ChessBoard({
             <svg
               key={`cal-${animNonce}`}
               viewBox="0 0 800 800"
-              className="cb-arrow-in pointer-events-none absolute inset-0 z-20 h-full w-full"
+              className={`cb-flip-content${flipContentClass} cb-arrow-in pointer-events-none absolute inset-0 z-20 h-full w-full`}
             >
               <defs>
                 {(["G", "R", "Y", "B"] as AnnotationColor[]).map((c) => (
