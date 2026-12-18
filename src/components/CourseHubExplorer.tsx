@@ -176,38 +176,72 @@ function ChapterPreviewRow({
   );
 }
 
-const REAL_CHESS_MOMENTS = [
-  {
-    id: "knight-duel",
-    badge: "CLASSICAL ILLUSTRATION · 1871",
-    caption: "When both sides jump into a chaotic knight skirmish.",
-    tip: "Before jumping in with a tactical fork, check whether the opponent has an intermediate check or counter-pin.",
-    image: "/images/editorial/knights_duel_1871.webp",
-    alt: "Original 1871 wood engraving of opposing knights clashing on horseback",
-    ctaLabel: "Practice Knight Tactics ->",
-    ctaHref: "/courses/core-tactical-motifs/Chapter05_Forks",
-  },
-  {
-    id: "time-trouble",
-    badge: "OVER-THE-BOARD REALITY",
-    caption: "Spending 12 minutes early, then blitzing an endgame with seconds left.",
-    tip: "Automate key-square and opposition patterns in advance so endgames run on instinct when the clock drops.",
-    image: "/images/editorial/endgame_clock.webp",
-    alt: "Hand pressing an analog wooden chess clock beside King and Pawn endgame pieces",
-    ctaLabel: "Train 123 Endgames ->",
-    ctaHref: "/courses/essential-endgame-studies",
-  },
-  {
-    id: "study-session",
-    badge: "TIMELESS STUDY HABIT",
-    caption: "Every strong player began by testing ideas across a wooden board.",
-    tip: "Review full move-by-move annotated master games to connect openings directly to middlegame plans.",
-    image: "/images/editorial/lesson_portrait_met.webp",
-    alt: "Historic 19th-century photograph of a young player smiling while making a move across the chessboard",
-    ctaLabel: "Browse Instructive Games ->",
-    ctaHref: "/courses/move-by-move-master-games",
-  },
-];
+interface DailyDrillSpec {
+  id: string;
+  badge: string;
+  badgeTone: string;
+  courseLabel: string;
+  title: string;
+  focus: string;
+  href: string;
+  cta: string;
+}
+
+function buildDailyDrills(courses: CourseInfo[]): DailyDrillSpec[] {
+  const drills: DailyDrillSpec[] = [];
+
+  const tactics = courses.find((c) => c.id === "core-tactical-motifs");
+  const forkMod =
+    tactics?.modules.find((m) => m.moduleId === "Chapter05_Forks" && m.isReady) ||
+    tactics?.modules.find((m) => m.isReady);
+  if (tactics && forkMod) {
+    drills.push({
+      id: "drill-fork",
+      badge: "TACTIC · KNIGHT FORK",
+      badgeTone: "rose",
+      courseLabel: tactics.title,
+      title: forkMod.title,
+      focus: "Spot double-attack forks and undefended targets in tactical middlegames.",
+      href: `/courses/${tactics.id}/${forkMod.moduleId}`,
+      cta: "Solve Tactic ->",
+    });
+  }
+
+  const endgames = courses.find((c) => c.id === "essential-endgame-studies");
+  const endMod =
+    endgames?.modules.find(
+      (m) => m.moduleId === "Essential_Endgame_Positions" && m.isReady
+    ) || endgames?.modules.find((m) => m.isReady);
+  if (endgames && endMod) {
+    drills.push({
+      id: "drill-opposition",
+      badge: "ENDGAME · OPPOSITION",
+      badgeTone: "",
+      courseLabel: endgames.title,
+      title: endMod.title,
+      focus: "Drill key squares, opposition tempo, and King & Pawn breakthroughs.",
+      href: `/courses/${endgames.id}/${endMod.moduleId}`,
+      cta: "Drill Opposition ->",
+    });
+  }
+
+  const games = courses.find((c) => c.id === "move-by-move-master-games");
+  const firstGame = games?.modules.find((m) => m.isReady);
+  if (games && firstGame) {
+    drills.push({
+      id: "drill-game",
+      badge: "MASTER GAME · MOVE BY MOVE",
+      badgeTone: "sage",
+      courseLabel: games.title,
+      title: firstGame.title,
+      focus: "Follow annotated classical play move by move to link openings and plans.",
+      href: `/courses/${games.id}/${firstGame.moduleId}`,
+      cta: "Study Game ->",
+    });
+  }
+
+  return drills;
+}
 
 export function CourseHubExplorer({
   courses,
@@ -272,6 +306,8 @@ export function CourseHubExplorer({
     () => upcomingCourses.reduce((sum, c) => sum + c.totalChapters, 0),
     [upcomingCourses]
   );
+
+  const dailyDrills = useMemo(() => buildDailyDrills(courses), [courses]);
 
   function selectLevelCard(levelId: CourseLevel) {
     if (levelId === "beginner") {
@@ -803,63 +839,68 @@ export function CourseHubExplorer({
         )}
       </section>
 
-      {/* 3. Authentic Archival Photography & Over-the-Board Study Insights */}
-      <section id="moments" className="scroll-mt-20">
-        <div className="section-head">
-          <h2>
-            <Sparkles className="h-4 w-4 text-[var(--blue)]" />
-            Real Chess Moments · Practical Mindset
-          </h2>
-          <span>AUTHENTIC ARCHIVES · REAL BOARDS</span>
-        </div>
+      {/* 3. Quick Daily Drills Strip Linking to 3 Live Interactive Exercises */}
+      {dailyDrills.length > 0 && (
+        <section id="drills" className="scroll-mt-20">
+          <div className="section-head">
+            <h2>
+              <Sparkles className="h-4 w-4 text-[var(--blue)]" />
+              Quick Daily Drills · Featured Study Lines
+            </h2>
+            <span>3 INTERACTIVE BOARD EXERCISES</span>
+          </div>
 
-        <div className="grid grid-cols-1 gap-4 lg:grid-cols-3">
-          {REAL_CHESS_MOMENTS.map((card) => (
-            <article
-              key={card.id}
-              className="glass-panel flex h-full flex-col justify-between overflow-hidden rounded-xl border"
-              style={{
-                borderColor: "var(--border)",
-              }}
-            >
-              <div>
-                <div className="border-b bg-[#0b1020]" style={{ borderColor: "var(--divider)" }}>
-                  <img
-                    src={assetUrl(card.image)}
-                    alt={card.alt}
-                    className="aspect-[16/10] w-full object-cover"
-                  />
-                </div>
-
+          <div className="grid grid-cols-1 gap-3.5 md:grid-cols-3">
+            {dailyDrills.map((drill) => (
+              <article
+                key={drill.id}
+                className="glass-panel flex h-full flex-col justify-between overflow-hidden rounded-xl border transition-colors hover:border-[var(--border-strong)]"
+                style={{ borderColor: "var(--border)" }}
+              >
                 <div className="space-y-2 p-4">
-                  <span className="meta-chip blue">{card.badge}</span>
+                  <div className="flex items-center justify-between gap-2">
+                    <span className={`module-num ${drill.badgeTone}`}>
+                      {drill.badge}
+                    </span>
+                  </div>
+
+                  <p className="font-mono-tech truncate text-[10.5px] font-bold uppercase tracking-wider text-[var(--fg3)]">
+                    {drill.courseLabel}
+                  </p>
+
                   <h3 className="font-mono-tech text-sm font-bold leading-snug text-[var(--ink-900)]">
-                    “{card.caption}”
+                    <Link
+                      href={drill.href}
+                      className="text-[var(--ink-900)] hover:text-[var(--blue)] hover:underline"
+                    >
+                      {drill.title}
+                    </Link>
                   </h3>
+
                   <p className="text-xs leading-relaxed text-[var(--fg2)]">
-                    {card.tip}
+                    {drill.focus}
                   </p>
                 </div>
-              </div>
 
-              <div
-                className="border-t px-4 py-2.5"
-                style={{
-                  borderColor: "var(--divider)",
-                  backgroundColor: "var(--sidebar)",
-                }}
-              >
-                <Link
-                  href={card.ctaHref}
-                  className="font-mono-tech inline-flex items-center gap-1 text-xs font-bold text-[var(--blue)]"
+                <div
+                  className="border-t px-4 py-2.5"
+                  style={{
+                    borderColor: "var(--divider)",
+                    backgroundColor: "var(--sidebar)",
+                  }}
                 >
-                  {card.ctaLabel}
-                </Link>
-              </div>
-            </article>
-          ))}
-        </div>
-      </section>
+                  <Link
+                    href={drill.href}
+                    className="font-mono-tech inline-flex items-center gap-1 text-xs font-bold text-[var(--blue)] hover:underline"
+                  >
+                    {drill.cta}
+                  </Link>
+                </div>
+              </article>
+            ))}
+          </div>
+        </section>
+      )}
     </div>
   );
 }
