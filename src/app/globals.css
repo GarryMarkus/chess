@@ -352,24 +352,24 @@ main,
     }
     to {
       opacity: 1;
-      transform: translateY(0);
+      transform: none;
     }
   }
 
   .hero-masthead-meta {
-    animation: heroSettle 420ms cubic-bezier(0.22, 1, 0.36, 1) both;
+    animation: heroSettle 420ms cubic-bezier(0.22, 1, 0.36, 1) backwards;
   }
 
   .hero-split-title {
-    animation: heroSettle 500ms cubic-bezier(0.22, 1, 0.36, 1) 40ms both;
+    animation: heroSettle 500ms cubic-bezier(0.22, 1, 0.36, 1) 40ms backwards;
   }
 
   .hero-horizon {
-    animation: heroSettle 520ms cubic-bezier(0.22, 1, 0.36, 1) 90ms both;
+    animation: heroSettle 520ms cubic-bezier(0.22, 1, 0.36, 1) 90ms backwards;
   }
 
   .hero-triptych {
-    animation: heroSettle 580ms cubic-bezier(0.22, 1, 0.36, 1) 140ms both;
+    animation: heroSettle 580ms cubic-bezier(0.22, 1, 0.36, 1) 140ms backwards;
   }
 }
 
@@ -472,22 +472,22 @@ main,
   flex-direction: column;
   gap: 0.95rem;
   padding: 1.05rem 1.15rem;
-  background-color: rgba(8, 10, 16, 0.64);
+  background-color: rgba(8, 10, 16, 0.78);
   background-image: var(--glass-noise);
   background-repeat: repeat;
-  backdrop-filter: blur(12px) saturate(112%);
-  -webkit-backdrop-filter: blur(12px) saturate(112%);
-  border: 1px solid rgba(255, 255, 255, 0.11);
-  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(14px) saturate(112%);
+  -webkit-backdrop-filter: blur(14px) saturate(112%);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-top: 1px solid rgba(255, 255, 255, 0.22);
   border-radius: 10px;
-  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.06) inset, 0 16px 40px rgba(0, 0, 0, 0.42);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.06) inset, 0 16px 40px rgba(0, 0, 0, 0.45);
 }
 
 @media (min-width: 1024px) {
   .hero-triptych-wing {
     padding: 1.15rem 1.25rem;
-    background-color: rgba(8, 10, 15, 0.52);
-    border-color: rgba(255, 255, 255, 0.09);
+    background-color: rgba(8, 10, 15, 0.68);
+    border-color: rgba(255, 255, 255, 0.1);
     border-top-color: rgba(255, 255, 255, 0.22);
     justify-content: space-between;
   }
@@ -840,8 +840,8 @@ main,
   font-weight: 700;
   white-space: nowrap;
   color: var(--blue);
-  background: rgba(251, 191, 36, 0.09);
-  border: 1px solid rgba(251, 191, 36, 0.42);
+  background: rgba(34, 27, 12, 0.72);
+  border: 1px solid rgba(251, 191, 36, 0.48);
   border-radius: 6px;
   text-decoration: none;
   transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease;
