@@ -1785,3 +1785,148 @@ details.module-panel {
   opacity: 0.58;
   cursor: default;
 }
+
+/* --- Chessboard Move & Feedback Animations --- */
+@keyframes cb-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes cb-dot-pop {
+  from {
+    opacity: 0;
+    transform: scale(0.45);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes cb-capture-out {
+  0% {
+    opacity: 0.92;
+    transform: scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(0.55);
+  }
+}
+
+@keyframes cb-arrow-draw {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes cb-board-shake {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  20% {
+    transform: translateX(-5px);
+  }
+  40% {
+    transform: translateX(5px);
+  }
+  60% {
+    transform: translateX(-3px);
+  }
+  80% {
+    transform: translateX(3px);
+  }
+}
+
+@keyframes cb-solved-pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(52, 211, 153, 0.55), var(--shadow-md);
+  }
+  70% {
+    box-shadow: 0 0 0 10px rgba(52, 211, 153, 0), var(--shadow-md);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(52, 211, 153, 0), var(--shadow-md);
+  }
+}
+
+@keyframes cb-move-pop {
+  from {
+    opacity: 0.5;
+    transform: translateY(1px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.cb-piece-slide {
+  will-change: transform;
+  transition: transform 230ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.cb-piece-slide.no-anim {
+  transition: none !important;
+}
+
+.cb-piece-selected {
+  transform: scale(1.07) translateY(-3%);
+  filter: drop-shadow(0 6px 8px rgba(0, 0, 0, 0.5));
+  transition: transform 140ms cubic-bezier(0.22, 1, 0.36, 1), filter 140ms ease;
+}
+
+.cb-piece-inner {
+  transition: transform 140ms cubic-bezier(0.22, 1, 0.36, 1), filter 140ms ease;
+}
+
+.cb-capture-ghost {
+  animation: cb-capture-out 200ms cubic-bezier(0.4, 0, 1, 1) forwards;
+}
+
+.cb-last-move {
+  animation: cb-fade-in 200ms ease-out;
+}
+
+.cb-dot-in {
+  animation: cb-dot-pop 140ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.cb-arrow-in {
+  animation: cb-arrow-draw 220ms ease-out;
+}
+
+.cb-shake {
+  animation: cb-board-shake 320ms cubic-bezier(0.36, 0.07, 0.19, 0.97);
+}
+
+.cb-solved-pulse {
+  animation: cb-solved-pulse 650ms ease-out;
+}
+
+.cb-move-active {
+  animation: cb-move-pop 180ms ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cb-piece-slide,
+  .cb-piece-inner,
+  .cb-piece-selected,
+  .cb-capture-ghost,
+  .cb-last-move,
+  .cb-dot-in,
+  .cb-arrow-in,
+  .cb-shake,
+  .cb-solved-pulse,
+  .cb-move-active {
+    transition: none !important;
+    animation: none !important;
+  }
+}
