@@ -950,115 +950,193 @@ export function LessonWorkspace({
 
             {leftPaneTab === "navigator" ? (
               <div className="space-y-4">
+                {/* Current Chapter Contents — Always clearly separated from Course Chapters */}
                 {hasAnyContent && (
-                  <SidebarModuleCheckpoint
-                    courseId={course.id}
-                    moduleId={module.moduleId}
-                    exerciseCount={exerciseGames.length}
-                    maxPoints={scoring?.maxPoints || 0}
-                  />
-                )}
-
-                {/* Active Studies / Examples list when in Study mode */}
-                {tab === "theory" && theoryGames.length > 1 && (
-                  <div className="space-y-1.5">
-                    <div className="side-group-title" style={{ marginLeft: 0 }}>
-                      {module.kind === "endgames"
-                        ? `ENDGAME STUDIES (${filteredTheoryIndices.length})`
-                        : `STUDIES IN MODULE (${theoryGames.length})`}
+                  <div
+                    className="space-y-3 rounded-lg border p-2.5"
+                    style={{
+                      borderColor: "var(--border-strong)",
+                      backgroundColor: "rgba(24, 28, 42, 0.55)",
+                    }}
+                  >
+                    <div className="flex items-center justify-between gap-2 px-0.5">
+                      <span className="font-mono-tech text-[10px] font-bold uppercase tracking-wider text-[var(--blue)]">
+                        In This Chapter
+                      </span>
+                      <span className="font-mono-tech text-[10px] text-[var(--fg3)]">
+                        {[
+                          hasTheory
+                            ? `${theoryGames.length} ${module.kind === "game" ? "game" : theoryGames.length === 1 ? "study" : "studies"}`
+                            : null,
+                          hasExercises ? `${exerciseGames.length} ex` : null,
+                        ]
+                          .filter(Boolean)
+                          .join(" · ")}
+                      </span>
                     </div>
 
-                    {module.kind === "endgames" && sections.length > 2 && (
-                      <div className="mb-1.5 flex flex-wrap gap-1">
-                        {sections.map((sec) => (
-                          <button
-                            key={sec}
-                            type="button"
-                            onClick={() => {
-                              setSectionFilter(sec);
-                              const firstMatch = theoryGames.findIndex(
-                                (g) => sec === "All" || g.section === sec
+                    <SidebarModuleCheckpoint
+                      courseId={course.id}
+                      moduleId={module.moduleId}
+                      exerciseCount={exerciseGames.length}
+                      maxPoints={scoring?.maxPoints || 0}
+                    />
+
+                    {/* Studies / Annotated Games list — Always shown even when there is only 1 */}
+                    {hasTheory && (
+                      <div className="space-y-1.5">
+                        <div className="side-group-title" style={{ marginLeft: 0 }}>
+                          {module.kind === "game"
+                            ? `ANNOTATED GAME (${theoryGames.length})`
+                            : module.kind === "endgames"
+                              ? `ENDGAME STUDIES (${filteredTheoryIndices.length})`
+                              : `${theoryGames.length === 1 ? "STUDY" : "STUDIES"} (${filteredTheoryIndices.length})`}
+                        </div>
+
+                        {module.kind === "endgames" && sections.length > 2 && (
+                          <div className="mb-1.5 flex flex-wrap gap-1">
+                            {sections.map((sec) => (
+                              <button
+                                key={sec}
+                                type="button"
+                                onClick={() => {
+                                  setSectionFilter(sec);
+                                  const firstMatch = theoryGames.findIndex(
+                                    (g) => sec === "All" || g.section === sec
+                                  );
+                                  if (firstMatch !== -1) setSelectedTheoryIdx(firstMatch);
+                                  setTab("theory");
+                                  setSandboxReturnTab(null);
+                                }}
+                                className={`font-mono-tech rounded border px-2 py-0.5 text-[10px] font-bold ${
+                                  sectionFilter === sec
+                                    ? "border-[var(--ink-900)] bg-[var(--ink-900)] text-[var(--fg-inv)]"
+                                    : "border-[var(--border)] bg-[var(--surface)] text-[var(--fg2)] hover:bg-[var(--hover)]"
+                                }`}
+                              >
+                                {sec}
+                              </button>
+                            ))}
+                          </div>
+                        )}
+
+                        <div className="max-h-56 space-y-0.5 overflow-y-auto pr-0.5">
+                          {filteredTheoryIndices.length === 0 ? (
+                            <div className="px-2 py-2 font-mono-tech text-[11px] text-[var(--fg3)]">
+                              No matching studies.
+                            </div>
+                          ) : (
+                            filteredTheoryIndices.map(({ g, idx }) => {
+                              const isActiveStudy =
+                                tab === "theory" && idx === selectedTheoryIdx;
+                              const label =
+                                module.kind === "endgames"
+                                  ? `#${g.round || idx + 1} ${g.topic || g.event}`
+                                  : module.kind === "game" &&
+                                      (g.white !== "White" || g.black !== "Black")
+                                    ? `${g.white} vs. ${g.black}`
+                                    : `${idx + 1}. ${g.event.replace(/^[^-]+-\s*/, "")}`;
+                              return (
+                                <button
+                                  key={g.id}
+                                  type="button"
+                                  onClick={() => {
+                                    setSelectedTheoryIdx(idx);
+                                    setTab("theory");
+                                    setSandboxReturnTab(null);
+                                    setRightPaneTab("notation");
+                                    setMobileDrawerOpen(false);
+                                  }}
+                                  className={`cb-list-item${isActiveStudy ? " active" : ""}`}
+                                >
+                                  <span className="truncate">{label}</span>
+                                  <span
+                                    className="shrink-0 text-[10px]"
+                                    style={{
+                                      color: isActiveStudy
+                                        ? "var(--blue)"
+                                        : "var(--fg3)",
+                                    }}
+                                  >
+                                    {isActiveStudy ? "OPEN" : "VIEW"}
+                                  </span>
+                                </button>
                               );
-                              if (firstMatch !== -1) setSelectedTheoryIdx(firstMatch);
-                            }}
-                            className={`font-mono-tech rounded border px-2 py-0.5 text-[10px] font-bold ${
-                              sectionFilter === sec
-                                ? "border-[var(--ink-900)] bg-[var(--ink-900)] text-[var(--fg-inv)]"
-                                : "border-[var(--border)] bg-[var(--surface)] text-[var(--fg2)] hover:bg-[var(--hover)]"
-                            }`}
-                          >
-                            {sec}
-                          </button>
-                        ))}
+                            })
+                          )}
+                        </div>
                       </div>
                     )}
 
-                    <div className="max-h-56 space-y-0.5 overflow-y-auto pr-1">
-                      {filteredTheoryIndices.length === 0 ? (
-                        <div className="px-2 py-2 font-mono-tech text-[11px] text-[var(--fg3)]">
-                          No matching studies.
+                    {/* Exercises section — Grid when active, clear 1-click launcher otherwise */}
+                    {hasExercises && (
+                      <div className="space-y-1.5">
+                        <div className="side-group-title" style={{ marginLeft: 0 }}>
+                          EXERCISES ({totalSolved}/{exerciseGames.length} SOLVED)
                         </div>
-                      ) : (
-                        filteredTheoryIndices.map(({ g, idx }) => (
+
+                        {tab === "exercises" ? (
+                          <div className="grid grid-cols-5 gap-1">
+                            {exerciseGames.map((ex, idx) => {
+                              const isSolved = Boolean(progress.solvedExercises[ex.id]);
+                              const isCurr = idx === selectedExIdx;
+                              return (
+                                <button
+                                  key={ex.id}
+                                  type="button"
+                                  onClick={() => {
+                                    setSelectedExIdx(idx);
+                                    setMobileDrawerOpen(false);
+                                  }}
+                                  className={`font-mono-tech flex h-8 items-center justify-center rounded border text-xs font-bold transition-colors ${
+                                    isCurr
+                                      ? "border-[var(--ink-900)] bg-[var(--ink-900)] text-[var(--fg-inv)]"
+                                      : isSolved
+                                        ? "border-[var(--green)] bg-[var(--green-soft)] text-[var(--green)]"
+                                        : "border-[var(--border)] bg-[var(--surface)] text-[var(--fg1)] hover:bg-[var(--hover)]"
+                                  }`}
+                                >
+                                  {idx + 1}
+                                </button>
+                              );
+                            })}
+                          </div>
+                        ) : (
                           <button
-                            key={g.id}
                             type="button"
                             onClick={() => {
-                              setSelectedTheoryIdx(idx);
+                              setIsAutoPlaying(false);
+                              setTab("exercises");
+                              setSandboxReturnTab(null);
+                              setRightPaneTab("notation");
                               setMobileDrawerOpen(false);
                             }}
-                            className={`cb-list-item${idx === selectedTheoryIdx ? " active" : ""}`}
+                            className="cb-list-item"
+                            style={{
+                              borderColor: "var(--border)",
+                              backgroundColor: "var(--surface)",
+                            }}
                           >
-                            <span className="truncate">
-                              {module.kind === "endgames"
-                                ? `#${g.round || idx + 1} ${g.topic || g.event}`
-                                : `${idx + 1}. ${g.event.replace(/^[^-]+-\s*/, "")}`}
+                            <span className="flex min-w-0 items-center gap-1.5">
+                              <Swords className="h-3 w-3 shrink-0 text-[var(--blue)]" />
+                              <span className="truncate">
+                                Solve {exerciseGames.length} Exercises
+                              </span>
+                            </span>
+                            <span className="shrink-0 text-[10px] text-[var(--blue)]">
+                              {totalSolved}/{exerciseGames.length} -&gt;
                             </span>
                           </button>
-                        ))
-                      )}
-                    </div>
-                  </div>
-                )}
-
-                {/* Exercise selector list in Left Pane when in Exercises mode */}
-                {tab === "exercises" && exerciseGames.length > 0 && (
-                  <div className="space-y-1.5">
-                    <div className="side-group-title" style={{ marginLeft: 0 }}>
-                      EXERCISES ({totalSolved}/{exerciseGames.length} SOLVED)
-                    </div>
-                    <div className="grid grid-cols-5 gap-1">
-                      {exerciseGames.map((ex, idx) => {
-                        const isSolved = Boolean(progress.solvedExercises[ex.id]);
-                        const isCurr = idx === selectedExIdx;
-                        return (
-                          <button
-                            key={ex.id}
-                            type="button"
-                            onClick={() => {
-                              setSelectedExIdx(idx);
-                              setMobileDrawerOpen(false);
-                            }}
-                            className={`font-mono-tech flex h-8 items-center justify-center rounded border text-xs font-bold transition-colors ${
-                              isCurr
-                                ? "border-[var(--ink-900)] bg-[var(--ink-900)] text-[var(--fg-inv)]"
-                                : isSolved
-                                  ? "border-[var(--green)] bg-[var(--green-soft)] text-[var(--green)]"
-                                  : "border-[var(--border)] bg-[var(--surface)] text-[var(--fg1)] hover:bg-[var(--hover)]"
-                            }`}
-                          >
-                            {idx + 1}
-                          </button>
-                        );
-                      })}
-                    </div>
+                        )}
+                      </div>
+                    )}
                   </div>
                 )}
 
                 {/* Chapters / Sections within current Topic */}
                 <div className="space-y-1.5">
                   <div className="side-group-title" style={{ marginLeft: 0 }}>
-                    CHAPTERS ({readyCourseModules.length}/{course.modules.length || 0})
+                    COURSE CHAPTERS ({readyCourseModules.length}/{course.modules.length || 0})
                   </div>
 
                   {course.modules.length === 0 ? (
