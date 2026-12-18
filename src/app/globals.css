@@ -1975,7 +1975,7 @@ details.module-panel {
 
 .cb-piece-slide {
   will-change: transform;
-  transition: transform 230ms cubic-bezier(0.22, 1, 0.36, 1);
+  transition: transform 400ms cubic-bezier(0.28, 0.84, 0.42, 1);
 }
 
 .cb-piece-slide.no-anim {
@@ -1985,39 +1985,76 @@ details.module-panel {
 .cb-piece-selected {
   transform: scale(1.07) translateY(-3%);
   filter: drop-shadow(0 6px 8px rgba(0, 0, 0, 0.5));
-  transition: transform 140ms cubic-bezier(0.22, 1, 0.36, 1), filter 140ms ease;
+  transition: transform 190ms cubic-bezier(0.25, 0.46, 0.45, 0.94), filter 190ms ease;
 }
 
 .cb-piece-inner {
-  transition: transform 140ms cubic-bezier(0.22, 1, 0.36, 1), filter 140ms ease;
+  transition: transform 190ms cubic-bezier(0.25, 0.46, 0.45, 0.94), filter 190ms ease;
 }
 
 .cb-capture-ghost {
-  animation: cb-capture-out 200ms cubic-bezier(0.4, 0, 1, 1) forwards;
+  animation: cb-capture-out 360ms cubic-bezier(0.4, 0, 1, 1) forwards;
 }
 
 .cb-last-move {
-  animation: cb-fade-in 200ms ease-out;
+  animation: cb-fade-in 320ms ease-out;
 }
 
 .cb-dot-in {
-  animation: cb-dot-pop 140ms cubic-bezier(0.22, 1, 0.36, 1);
+  animation: cb-dot-pop 190ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .cb-arrow-in {
-  animation: cb-arrow-draw 220ms ease-out;
+  animation: cb-arrow-draw 340ms ease-out;
 }
 
 .cb-shake {
-  animation: cb-board-shake 320ms cubic-bezier(0.36, 0.07, 0.19, 0.97);
+  animation: cb-board-shake 340ms cubic-bezier(0.36, 0.07, 0.19, 0.97);
 }
 
 .cb-solved-pulse {
-  animation: cb-solved-pulse 650ms ease-out;
+  animation: cb-solved-pulse 750ms ease-out;
 }
 
 .cb-move-active {
-  animation: cb-move-pop 180ms ease-out;
+  animation: cb-move-pop 280ms ease-out;
+}
+
+/* 3D Perspective Board Flip Stages */
+.cb-board-flip-wrap {
+  perspective: 1100px;
+}
+
+.cb-board-flip-frame {
+  transform-style: preserve-3d;
+  will-change: transform, filter;
+}
+
+.cb-board-flip-frame.flip-idle {
+  transform: rotateY(0deg) scale(1);
+  filter: brightness(1);
+}
+
+.cb-board-flip-frame.flip-out {
+  transform: rotateY(90deg) scale(0.94);
+  filter: brightness(0.8);
+  transition:
+    transform 220ms cubic-bezier(0.55, 0, 1, 0.45),
+    filter 220ms ease-in;
+}
+
+.cb-board-flip-frame.flip-prep {
+  transform: rotateY(-90deg) scale(0.94);
+  filter: brightness(0.8);
+  transition: none !important;
+}
+
+.cb-board-flip-frame.flip-in {
+  transform: rotateY(0deg) scale(1);
+  filter: brightness(1);
+  transition:
+    transform 280ms cubic-bezier(0.16, 1, 0.3, 1),
+    filter 280ms ease-out;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -2030,7 +2067,8 @@ details.module-panel {
   .cb-arrow-in,
   .cb-shake,
   .cb-solved-pulse,
-  .cb-move-active {
+  .cb-move-active,
+  .cb-board-flip-frame {
     transition: none !important;
     animation: none !important;
   }
