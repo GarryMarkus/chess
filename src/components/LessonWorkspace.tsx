@@ -370,6 +370,87 @@ export function LessonWorkspace({
     setSandboxStep(next.length - 1);
   };
 
+  const handleStudyBoardMove = (move: {
+    from: string;
+    to: string;
+    promotion?: string;
+    san: string;
+  }) => {
+    if (!activeStudyGame) return;
+    setIsAutoPlaying(false);
+
+    const targetSan = normalizeSanCompare(move.san);
+    const findMatchingNextNode = (): ChessMoveNode | null => {
+      if (!activeNode) {
+        const first = mainline[0];
+        if (!first) return null;
+        if (normalizeSanCompare(first.san) === targetSan) return first;
+        for (const alt of first.alternatives) {
+          if (alt[0] && normalizeSanCompare(alt[0].san) === targetSan) return alt[0];
+        }
+        return null;
+      }
+
+      const mainIdx = mainline.findIndex((m) => m.id === activeNode.id);
+      if (mainIdx !== -1 && mainIdx < mainline.length - 1) {
+        const nextMain = mainline[mainIdx + 1];
+        if (normalizeSanCompare(nextMain.san) === targetSan) return nextMain;
+        for (const alt of nextMain.alternatives) {
+          if (alt[0] && normalizeSanCompare(alt[0].san) === targetSan) return alt[0];
+        }
+      }
+
+      const findInList = (list: ChessMoveNode[]): ChessMoveNode | null => {
+        for (let i = 0; i < list.length; i++) {
+          if (list[i].id === activeNode.id) {
+            const nxt = list[i + 1];
+            if (nxt && normalizeSanCompare(nxt.san) === targetSan) return nxt;
+            if (nxt) {
+              for (const alt of nxt.alternatives) {
+                if (alt[0] && normalizeSanCompare(alt[0].san) === targetSan) return alt[0];
+              }
+            }
+            return null;
+          }
+          for (const alt of list[i].alternatives) {
+            const found = findInList(alt);
+            if (found) return found;
+          }
+        }
+        return null;
+      };
+      return findInList(mainline);
+    };
+
+    const matched = findMatchingNextNode();
+    if (matched) {
+      setActiveNode(matched);
+      return;
+    }
+
+    // Legal alternative outside the book line -> open Analyze seeded with that move
+    try {
+      const b = new Chess(studyFen);
+      const played = b.move({
+        from: move.from,
+        to: move.to,
+        promotion: move.promotion as "q" | "r" | "b" | "n" | undefined,
+      });
+      if (!played) return;
+      setSandboxReturnTab("theory");
+      setSandboxHistory([
+        { fen: studyFen, san: "", from: "", to: "" },
+        { fen: b.fen(), san: played.san, from: played.from, to: played.to },
+      ]);
+      setSandboxStep(1);
+      setSandboxOrientation(studyOrientation);
+      setTab("sandbox");
+      setRightPaneTab("notation");
+    } catch {
+      // ignore invalid move
+    }
+  };
+
   const handlePuzzleMove = (move: {
     from: string;
     to: string;
@@ -659,13 +740,29 @@ export function LessonWorkspace({
     activeBoardFen.split(" ")[1] === "b" ? "Black to move" : "White to move";
 
   const showExercisesNext = tab === "theory" && hasExercises;
+  const showBackToStudy = tab === "exercises" && hasTheory;
 
-  const moduleNavFooter = (prevModule || nextModule || showExercisesNext) && (
+  const moduleNavFooter = (prevModule || nextModule || showExercisesNext || showBackToStudy) && (
     <div
-      className="mt-4 grid grid-cols-2 gap-2 border-t pt-3"
+      className="mt-1 grid grid-cols-2 gap-2.5 border-t pt-3.5"
       style={{ borderColor: "var(--divider)" }}
     >
-      {prevModule ? (
+      {showBackToStudy ? (
+        <button
+          type="button"
+          onClick={() => {
+            setIsAutoPlaying(false);
+            setTab("theory");
+            setSandboxReturnTab(null);
+            setRightPaneTab("notation");
+          }}
+          className="btn-secondary justify-center whitespace-nowrap px-2.5 py-2 text-[11px]"
+          title="Back to chapter study"
+        >
+          <ArrowLeft className="h-3.5 w-3.5 shrink-0" />
+          <span>Study</span>
+        </button>
+      ) : prevModule ? (
         <Link
           href={`/courses/${course.id}/${prevModule.moduleId}`}
           className="btn-secondary justify-start truncate px-2.5 py-2 text-[11px]"
@@ -1325,7 +1422,7 @@ export function LessonWorkspace({
                       >
                         <ChevronLeft className="h-3.5 w-3.5" />
                       </button>
-                      <span className="font-mono-tech text-[10.5px] font-bold text-[var(--fg2)]">
+                      <span className="font-mono-tech min-w-[38px] text-center text-[10.5px] font-bold text-[var(--fg2)]">
                         {selectedTheoryIdx + 1}/{theoryGames.length}
                       </span>
                       <button
@@ -1345,6 +1442,38 @@ export function LessonWorkspace({
                     </div>
                   )}
 
+                  {tab === "exercises" && exerciseGames.length > 1 && (
+                    <div className="flex items-center gap-1">
+                      <button
+                        type="button"
+                        disabled={selectedExIdx === 0}
+                        onClick={() => setSelectedExIdx((i) => Math.max(0, i - 1))}
+                        className="fanout-btn-secondary cb-icon-btn h-7 w-7 disabled:opacity-35"
+                        aria-label="Previous exercise"
+                        title="Previous exercise"
+                      >
+                        <ChevronLeft className="h-3.5 w-3.5" />
+                      </button>
+                      <span className="font-mono-tech min-w-[38px] text-center text-[10.5px] font-bold text-[var(--fg2)]">
+                        {selectedExIdx + 1}/{exerciseGames.length}
+                      </span>
+                      <button
+                        type="button"
+                        disabled={selectedExIdx >= exerciseGames.length - 1}
+                        onClick={() =>
+                          setSelectedExIdx((i) =>
+                            Math.min(exerciseGames.length - 1, i + 1)
+                          )
+                        }
+                        className="fanout-btn-secondary cb-icon-btn h-7 w-7 disabled:opacity-35"
+                        aria-label="Next exercise"
+                        title="Next exercise"
+                      >
+                        <ChevronRight className="h-3.5 w-3.5" />
+                      </button>
+                    </div>
+                  )}
+
                   <span className="meta-chip blue shrink-0">{sideToMoveLabel}</span>
                 </div>
               </div>
@@ -1354,7 +1483,8 @@ export function LessonWorkspace({
                 <ChessBoard
                   fen={studyFen}
                   orientation={studyOrientation}
-                  interactive={false}
+                  interactive={true}
+                  onMove={handleStudyBoardMove}
                   lastMove={studyLastMove}
                   csl={studyCsl}
                   cal={studyCal}
@@ -1601,10 +1731,11 @@ export function LessonWorkspace({
                         type="button"
                         disabled={selectedExIdx === 0}
                         onClick={() => setSelectedExIdx((i) => Math.max(0, i - 1))}
-                        className="fanout-btn-secondary cb-icon-btn h-8 w-8 disabled:opacity-40"
+                        className="fanout-btn-secondary h-8 px-2.5 text-xs whitespace-nowrap disabled:opacity-40"
                         aria-label="Previous exercise"
                       >
                         <ArrowLeft className="h-3.5 w-3.5" />
+                        <span className="hidden sm:inline">Prev</span>
                       </button>
                       <button
                         type="button"
@@ -1614,10 +1745,10 @@ export function LessonWorkspace({
                             Math.min(exerciseGames.length - 1, i + 1)
                           )
                         }
-                        className="fanout-btn-primary h-8 px-2.5 text-xs disabled:opacity-40"
+                        className="fanout-btn-primary h-8 px-2.5 text-xs whitespace-nowrap disabled:opacity-40"
                         aria-label="Next exercise"
                       >
-                        Next Ex
+                        <span>Next Ex</span>
                         <ArrowRight className="h-3.5 w-3.5" />
                       </button>
                       <button
@@ -1625,11 +1756,12 @@ export function LessonWorkspace({
                         onClick={() =>
                           setPuzzleOrientation((o) => (o === "w" ? "b" : "w"))
                         }
-                        className="fanout-btn-secondary cb-icon-btn h-8 w-8"
+                        className="fanout-btn-secondary h-8 px-2.5 text-xs whitespace-nowrap"
                         aria-label="Flip board"
                         title="Flip board (F)"
                       >
                         <RefreshCw className="h-3.5 w-3.5" />
+                        <span className="hidden sm:inline">Flip</span>
                       </button>
                     </div>
                   </>
@@ -1755,12 +1887,12 @@ export function LessonWorkspace({
             </div>
 
             {rightPaneTab === "notation" && (
-              <div className="space-y-3.5">
+              <div className="flex flex-col gap-4">
                 {tab === "theory" && activeStudyGame && (
                   <>
                     {/* Metadata strip */}
                     <div
-                      className="border-b pb-2.5"
+                      className="border-b pb-3"
                       style={{ borderColor: "var(--divider)" }}
                     >
                       <div className="flex items-start justify-between gap-2">
@@ -1771,7 +1903,7 @@ export function LessonWorkspace({
                           <span className="meta-chip shrink-0">{activeStudyGame.result}</span>
                         )}
                       </div>
-                      <div className="font-mono-tech mt-0.5 text-[11px] text-[var(--fg2)]">
+                      <div className="font-mono-tech mt-1 text-[11px] text-[var(--fg2)]">
                         {[
                           activeStudyGame.topic,
                           activeStudyGame.opening,
@@ -1784,21 +1916,29 @@ export function LessonWorkspace({
                       </div>
                     </div>
 
-                    {/* Commentary Callout */}
-                    <div className="callout-box blue" style={{ margin: 0 }}>
-                      <div className="callout-head">
+                    {/* Scrollable Commentary Callout */}
+                    <div className="callout-box blue flex flex-col gap-2">
+                      <div className="callout-head" style={{ marginBottom: 0 }}>
                         {activeNode ? `Move ${activeNode.san} Commentary` : "Position Notes"}
                       </div>
-                      <p className="whitespace-pre-line text-xs leading-relaxed text-[var(--fg-body)] sm:text-[13px]">
-                        {studyComment || "Step through moves below or click any move in the notation tree."}
-                      </p>
+                      <div className="cb-explain-scroll flex max-h-[168px] flex-col gap-2 overflow-y-auto pr-1.5 text-[12.5px] leading-[1.65] text-[var(--fg-body)]">
+                        {(studyComment || "Step through moves below, click any move in the notation sheet, or drag a piece on the board.")
+                          .split(/\n+/)
+                          .map((p) => p.trim())
+                          .filter(Boolean)
+                          .map((p, idx) => (
+                            <p key={idx} className="m-0">
+                              {p}
+                            </p>
+                          ))}
+                      </div>
                     </div>
 
                     {/* Key Diagrams jump chips */}
                     {module.kind === "game" && diagrams.length > 0 && (
-                      <div className="space-y-1.5">
+                      <div className="flex flex-col gap-1.5">
                         <div className="mini-label">KEY DIAGRAMS ({diagrams.length})</div>
-                        <div className="flex flex-wrap gap-1">
+                        <div className="flex flex-wrap gap-1.5">
                           {diagrams.map((d, idx) => (
                             <button
                               key={d.key}
@@ -1814,21 +1954,25 @@ export function LessonWorkspace({
                       </div>
                     )}
 
-                    {/* ChessBase-style Clickable Notation Sheet */}
+                    {/* Scrollable ChessBase-style Clickable Notation Sheet */}
                     {activeStudyGame.moves.length > 0 && (
                       <div
-                        className="rounded-lg border p-3"
+                        className="flex flex-col gap-3 rounded-lg border p-3.5"
                         style={{
                           borderColor: "var(--divider)",
                           backgroundColor: "var(--surface)",
                         }}
                       >
-                        <div className="mini-label mb-1.5">GAME NOTATION &amp; VARIATIONS</div>
-                        <MoveTree
-                          moves={activeStudyGame.moves}
-                          activeNodeId={activeNode?.id || null}
-                          onSelectNode={(n) => setActiveNode(n)}
-                        />
+                        <div className="mini-label border-b pb-2" style={{ borderColor: "rgba(255, 255, 255, 0.08)" }}>
+                          GAME NOTATION &amp; VARIATIONS
+                        </div>
+                        <div className="cb-explain-scroll max-h-[340px] overflow-y-auto pr-1.5">
+                          <MoveTree
+                            moves={activeStudyGame.moves}
+                            activeNodeId={activeNode?.id || null}
+                            onSelectNode={(n) => setActiveNode(n)}
+                          />
+                        </div>
                       </div>
                     )}
                   </>
@@ -1837,14 +1981,14 @@ export function LessonWorkspace({
                 {tab === "exercises" && activeExGame && (
                   <>
                     <div
-                      className="flex items-start justify-between gap-2 border-b pb-2.5"
+                      className="flex items-start justify-between gap-2 border-b pb-3"
                       style={{ borderColor: "var(--divider)" }}
                     >
                       <div>
                         <h2 className="font-mono-tech text-sm font-bold text-[var(--ink-900)]">
                           {activeExGame.event}
                         </h2>
-                        <p className="font-mono-tech mt-0.5 text-[11px] text-[var(--fg2)]">
+                        <p className="font-mono-tech mt-1 text-[11px] text-[var(--fg2)]">
                           {[
                             activeExGame.white !== "White" || activeExGame.black !== "Black"
                               ? `${activeExGame.white} vs. ${activeExGame.black}`
@@ -1861,19 +2005,21 @@ export function LessonWorkspace({
                       )}
                     </div>
 
-                    <div className="callout-box" style={{ margin: 0 }}>
-                      <div className="callout-head">Task Prompt</div>
-                      <p className="text-xs leading-relaxed text-[var(--fg-body)] sm:text-[13px]">
-                        {activeExGame.initialComment ||
-                          `Find the strongest continuation for ${
-                            activeExGame.sideToMove === "w" ? "White" : "Black"
-                          }.`}
-                      </p>
+                    <div className="callout-box flex flex-col gap-2">
+                      <div className="callout-head" style={{ marginBottom: 0 }}>Task Prompt</div>
+                      <div className="cb-explain-scroll flex max-h-[168px] flex-col gap-2 overflow-y-auto pr-1.5 text-[12.5px] leading-[1.65] text-[var(--fg-body)]">
+                        <p className="m-0">
+                          {activeExGame.initialComment ||
+                            `Find the strongest continuation for ${
+                              activeExGame.sideToMove === "w" ? "White" : "Black"
+                            }.`}
+                        </p>
+                      </div>
                     </div>
 
                     {puzzleMessage && (
                       <div
-                        className="font-mono-tech rounded-lg border px-3 py-2 text-xs font-bold"
+                        className="font-mono-tech rounded-lg border px-3 py-2.5 text-xs font-bold leading-relaxed"
                         style={{
                           borderColor:
                             puzzleFeedback === "correct"
@@ -1900,7 +2046,7 @@ export function LessonWorkspace({
                     )}
 
                     {puzzlePlayedSans.length > 0 && (
-                      <div className="font-mono-tech text-xs text-[var(--fg2)]">
+                      <div className="font-mono-tech rounded-md border px-3 py-2 text-xs text-[var(--fg2)]" style={{ borderColor: "var(--divider)", backgroundColor: "rgba(255,255,255,0.03)" }}>
                         Played:{" "}
                         <strong className="text-[var(--fg1)]">
                           {puzzlePlayedSans.join(" ")}
@@ -1910,21 +2056,25 @@ export function LessonWorkspace({
 
                     {(solutionRevealed || puzzleFeedback === "correct") && (
                       <div
-                        className="space-y-1.5 rounded-lg border p-3"
+                        className="flex flex-col gap-3 rounded-lg border p-3.5"
                         style={{
                           borderColor: "var(--divider)",
                           backgroundColor: "var(--elevated)",
                         }}
                       >
-                        <div className="mini-label">SOLUTION &amp; VARIATIONS</div>
-                        <MoveTree
-                          moves={activeExGame.moves}
-                          activeNodeId={null}
-                          onSelectNode={(n) => {
-                            setPuzzleFen(n.fenAfter);
-                            setPuzzleLastMove({ from: n.from, to: n.to });
-                          }}
-                        />
+                        <div className="mini-label border-b pb-2" style={{ borderColor: "rgba(255, 255, 255, 0.08)" }}>
+                          SOLUTION &amp; VARIATIONS
+                        </div>
+                        <div className="cb-explain-scroll max-h-[300px] overflow-y-auto pr-1.5">
+                          <MoveTree
+                            moves={activeExGame.moves}
+                            activeNodeId={null}
+                            onSelectNode={(n) => {
+                              setPuzzleFen(n.fenAfter);
+                              setPuzzleLastMove({ from: n.from, to: n.to });
+                            }}
+                          />
+                        </div>
                       </div>
                     )}
                   </>
@@ -1932,27 +2082,31 @@ export function LessonWorkspace({
 
                 {tab === "sandbox" && (
                   <>
-                    <div className="callout-box blue" style={{ margin: 0 }}>
-                      <div className="callout-head">{course.levelLabel} · {course.title}</div>
-                      <p className="text-xs leading-relaxed text-[var(--fg-body)]">
+                    <div className="callout-box blue flex flex-col gap-2">
+                      <div className="callout-head" style={{ marginBottom: 0 }}>
+                        {course.levelLabel} · {course.title}
+                      </div>
+                      <p className="m-0 text-[12.5px] leading-[1.6] text-[var(--fg-body)]">
                         {course.description}
                       </p>
                     </div>
 
                     <div
-                      className="rounded-lg border p-3"
+                      className="flex flex-col gap-2.5 rounded-lg border p-3.5"
                       style={{
                         borderColor: "var(--divider)",
                         backgroundColor: "var(--surface)",
                       }}
                     >
-                      <div className="mini-label mb-1.5">ANALYSIS MOVES</div>
+                      <div className="mini-label border-b pb-2" style={{ borderColor: "rgba(255, 255, 255, 0.08)" }}>
+                        ANALYSIS MOVES
+                      </div>
                       {sandboxHistory.length <= 1 ? (
-                        <p className="font-mono-tech text-xs text-[var(--fg3)]">
-                          Play moves directly on the center board to inspect variations.
+                        <p className="m-0 font-mono-tech text-xs text-[var(--fg3)]">
+                          Click or drag pieces directly on the center board to inspect variations.
                         </p>
                       ) : (
-                        <div className="flex flex-wrap gap-1">
+                        <div className="cb-explain-scroll flex max-h-[260px] flex-wrap gap-1.5 overflow-y-auto pr-1.5">
                           {sandboxHistory.slice(1).map((item, i) => {
                             const ply = i + 1;
                             const moveNum = Math.ceil(ply / 2);
@@ -1962,10 +2116,10 @@ export function LessonWorkspace({
                                 key={ply}
                                 type="button"
                                 onClick={() => setSandboxStep(ply)}
-                                className={`font-mono-tech rounded px-1.5 py-0.5 text-xs font-bold ${
+                                className={`font-mono-tech rounded px-2 py-0.5 text-xs font-bold ${
                                   sandboxStep === ply
                                     ? "bg-[var(--ink-900)] text-[var(--fg-inv)]"
-                                    : "text-[var(--fg1)] hover:bg-[var(--hover)]"
+                                    : "bg-white/[0.04] text-[var(--fg1)] hover:bg-[var(--hover)]"
                                 }`}
                               >
                                 {isWhite ? `${moveNum}. ` : ""}
@@ -1984,41 +2138,45 @@ export function LessonWorkspace({
             )}
 
             {rightPaneTab === "themes" && (
-              <div className="space-y-3.5">
+              <div className="flex flex-col gap-4">
                 <div
-                  className="rounded-lg border p-3"
+                  className="rounded-lg border p-3.5"
                   style={{ borderColor: "var(--divider)", backgroundColor: "var(--elevated)" }}
                 >
                   <div className="mini-label">TOPIC OVERVIEW</div>
-                  <p className="mt-1 text-xs leading-relaxed text-[var(--fg-body)]">
+                  <p className="mt-1.5 text-[12.5px] leading-[1.6] text-[var(--fg-body)]">
                     {course.description}
                   </p>
                 </div>
 
                 {overview.length > 0 && (
-                  <div className="space-y-2">
+                  <div className="flex flex-col gap-2">
                     <div className="mini-label">STUDY BRIEF</div>
-                    {overview.map((p, idx) => (
-                      <p key={idx} className="text-xs leading-relaxed text-[var(--fg-body)]">
-                        {p}
-                      </p>
-                    ))}
+                    <div className="cb-explain-scroll flex max-h-[220px] flex-col gap-2 overflow-y-auto pr-1.5">
+                      {overview.map((p, idx) => (
+                        <p key={idx} className="m-0 text-[12.5px] leading-[1.6] text-[var(--fg-body)]">
+                          {p}
+                        </p>
+                      ))}
+                    </div>
                   </div>
                 )}
 
                 {themes.length > 0 && (
-                  <div className="space-y-2">
+                  <div className="flex flex-col gap-2.5">
                     <div className="mini-label">KEY PATTERNS &amp; IDEAS</div>
-                    {themes.map((t, idx) => (
-                      <div key={idx} className="compare-card">
-                        <h3 className="font-mono-tech text-xs font-bold text-[var(--ink-900)]">
-                          {t.title}
-                        </h3>
-                        <p className="mt-1 text-xs leading-relaxed text-[var(--fg2)]">
-                          {t.body}
-                        </p>
-                      </div>
-                    ))}
+                    <div className="cb-explain-scroll flex max-h-[320px] flex-col gap-2.5 overflow-y-auto pr-1.5">
+                      {themes.map((t, idx) => (
+                        <div key={idx} className="compare-card">
+                          <h3 className="font-mono-tech text-xs font-bold text-[var(--ink-900)]">
+                            {t.title}
+                          </h3>
+                          <p className="mt-1.5 text-[12.5px] leading-[1.6] text-[var(--fg2)]">
+                            {t.body}
+                          </p>
+                        </div>
+                      ))}
+                    </div>
                   </div>
                 )}
 
