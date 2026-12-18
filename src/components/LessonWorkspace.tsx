@@ -720,7 +720,7 @@ export function LessonWorkspace({
               type="button"
               onClick={() => setMobileDrawerOpen(true)}
               aria-label="Open chapters and topics navigator"
-              className="btn-secondary h-8 px-2.5 text-xs lg:hidden"
+              className="btn-secondary cb-mobile-toggle h-8 px-2.5 text-xs"
             >
               <PanelLeftOpen className="h-3.5 w-3.5" />
               <span>Chapters</span>
@@ -732,7 +732,7 @@ export function LessonWorkspace({
               onClick={() => setSidebarOpenDesktop((v) => !v)}
               aria-label={sidebarOpenDesktop ? "Hide sidebar" : "Show sidebar"}
               title={sidebarOpenDesktop ? "Hide sidebar (focus mode)" : "Show sidebar"}
-              className="btn-secondary hidden h-8 px-2 text-xs lg:inline-flex"
+              className="btn-secondary cb-desktop-toggle cb-icon-btn h-8 w-8 text-xs"
             >
               {sidebarOpenDesktop ? (
                 <PanelLeftClose className="h-3.5 w-3.5" />
@@ -759,28 +759,28 @@ export function LessonWorkspace({
                 {prevModule ? (
                   <Link
                     href={`/courses/${course.id}/${prevModule.moduleId}`}
-                    className="btn-secondary h-7 w-7 p-0"
+                    className="btn-secondary cb-icon-btn h-7 w-7"
                     title={`Previous: ${prevModule.title}`}
                     aria-label={`Previous module: ${prevModule.title}`}
                   >
                     <ChevronLeft className="h-3.5 w-3.5" />
                   </Link>
                 ) : (
-                  <span className="btn-secondary h-7 w-7 p-0 opacity-35" aria-hidden="true">
+                  <span className="btn-secondary cb-icon-btn h-7 w-7 opacity-35" aria-hidden="true">
                     <ChevronLeft className="h-3.5 w-3.5" />
                   </span>
                 )}
                 {nextModule ? (
                   <Link
                     href={`/courses/${course.id}/${nextModule.moduleId}`}
-                    className="btn-secondary h-7 w-7 p-0"
+                    className="btn-secondary cb-icon-btn h-7 w-7"
                     title={`Next: ${nextModule.title}`}
                     aria-label={`Next module: ${nextModule.title}`}
                   >
                     <ChevronRight className="h-3.5 w-3.5" />
                   </Link>
                 ) : (
-                  <span className="btn-secondary h-7 w-7 p-0 opacity-35" aria-hidden="true">
+                  <span className="btn-secondary cb-icon-btn h-7 w-7 opacity-35" aria-hidden="true">
                     <ChevronRight className="h-3.5 w-3.5" />
                   </span>
                 )}
@@ -894,7 +894,7 @@ export function LessonWorkspace({
                 type="button"
                 onClick={() => setMobileDrawerOpen(false)}
                 aria-label="Close navigator"
-                className="btn-secondary h-7 w-7 p-0"
+                className="btn-secondary cb-icon-btn h-7 w-7"
               >
                 <X className="h-3.5 w-3.5" />
               </button>
@@ -1211,7 +1211,7 @@ export function LessonWorkspace({
                         type="button"
                         disabled={selectedTheoryIdx === 0}
                         onClick={() => setSelectedTheoryIdx((i) => Math.max(0, i - 1))}
-                        className="fanout-btn-secondary h-7 w-7 p-0 disabled:opacity-35"
+                        className="fanout-btn-secondary cb-icon-btn h-7 w-7 disabled:opacity-35"
                         aria-label="Previous study"
                         title="Previous study"
                       >
@@ -1228,7 +1228,7 @@ export function LessonWorkspace({
                             Math.min(theoryGames.length - 1, i + 1)
                           )
                         }
-                        className="fanout-btn-secondary h-7 w-7 p-0 disabled:opacity-35"
+                        className="fanout-btn-secondary cb-icon-btn h-7 w-7 disabled:opacity-35"
                         aria-label="Next study"
                         title="Next study"
                       >
@@ -1354,7 +1354,7 @@ export function LessonWorkspace({
 
               {/* ChessBase Transport Controls Bar */}
               <div
-                className="glass-panel flex flex-wrap items-center justify-between gap-2 rounded-lg border px-3 py-2"
+                className="cb-transport glass-panel flex flex-wrap items-center justify-between gap-2 rounded-lg border px-3 py-1.5"
                 style={{
                   borderColor: "var(--border)",
                 }}
@@ -1369,7 +1369,7 @@ export function LessonWorkspace({
                           goStart();
                         }}
                         aria-label="Start position"
-                        className="fanout-btn-secondary h-8 w-8 p-0"
+                        className="fanout-btn-secondary cb-icon-btn h-8 w-8"
                       >
                         <ChevronFirst className="h-4 w-4" />
                       </button>
@@ -1380,7 +1380,7 @@ export function LessonWorkspace({
                           stepPrev();
                         }}
                         aria-label="Previous move"
-                        className="fanout-btn-secondary h-8 w-8 p-0"
+                        className="fanout-btn-secondary cb-icon-btn h-8 w-8"
                       >
                         <ChevronLeft className="h-4 w-4" />
                       </button>
@@ -1425,7 +1425,7 @@ export function LessonWorkspace({
                           goEnd();
                         }}
                         aria-label="Final position"
-                        className="fanout-btn-secondary h-8 w-8 p-0"
+                        className="fanout-btn-secondary cb-icon-btn h-8 w-8"
                       >
                         <ChevronLast className="h-4 w-4" />
                       </button>
@@ -1485,7 +1485,7 @@ export function LessonWorkspace({
                         type="button"
                         disabled={selectedExIdx === 0}
                         onClick={() => setSelectedExIdx((i) => Math.max(0, i - 1))}
-                        className="fanout-btn-secondary h-8 px-2 text-xs disabled:opacity-40"
+                        className="fanout-btn-secondary cb-icon-btn h-8 w-8 disabled:opacity-40"
                         aria-label="Previous exercise"
                       >
                         <ArrowLeft className="h-3.5 w-3.5" />
@@ -1509,7 +1509,9 @@ export function LessonWorkspace({
                         onClick={() =>
                           setPuzzleOrientation((o) => (o === "w" ? "b" : "w"))
                         }
-                        className="fanout-btn-secondary h-8 px-2.5 text-xs"
+                        className="fanout-btn-secondary cb-icon-btn h-8 w-8"
+                        aria-label="Flip board"
+                        title="Flip board (F)"
                       >
                         <RefreshCw className="h-3.5 w-3.5" />
                       </button>
