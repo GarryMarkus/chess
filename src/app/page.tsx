@@ -109,7 +109,7 @@ export default function HomePage() {
         </section>
 
         {/* Text-First Monospace Curriculum Directory, Drills & Minimal Footer */}
-        <div className="mx-auto max-w-[920px] px-4 pb-12 sm:px-6">
+        <div className="mx-auto max-w-[820px] px-4 pb-12 sm:px-6">
           <CourseHubExplorer courses={courses} />
 
           <footer className="footer mt-10">
