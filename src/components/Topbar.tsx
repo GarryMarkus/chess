@@ -91,7 +91,9 @@ export function Topbar({
               aria-hidden="true"
             />
             <span>chess.courses</span>
-            <span className="beta-pill">{pillText}</span>
+            <span className="beta-pill hidden whitespace-nowrap sm:inline-flex">
+              {pillText}
+            </span>
           </Link>
 
           <nav className="topbar-nav" aria-label={navAriaLabel}>
