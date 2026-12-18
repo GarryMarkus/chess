@@ -814,8 +814,8 @@ export function LessonWorkspace({
             {/* Compact Brand Mark Home Link */}
             <Link
               href="/"
-              title="chess.courses Home"
-              aria-label="chess.courses Home"
+              title="chess Home"
+              aria-label="chess Home"
               className="flex h-8 w-8 shrink-0 items-center justify-center rounded-md border transition-colors hover:border-[var(--border-strong)] hover:bg-[var(--hover)]"
               style={{ borderColor: "var(--border)" }}
             >
