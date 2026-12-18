@@ -1,10 +1,15 @@
 import type { CommandItem } from "@/components/Topbar";
+import { TRACK_SPECS } from "@/lib/tracks";
 import type { CourseInfo } from "@/lib/types";
 
 export function buildHubCommandItems(courses: CourseInfo[]): CommandItem[] {
   const items: CommandItem[] = [
-    { href: "/#tracks", tag: "Section", title: "Skill Levels & Topic Tracks" },
-    { href: "/#curriculum", tag: "Section", title: "Full Curriculum by Level" },
+    { href: "/#tracks", tag: "Section", title: "Learning Tracks" },
+    ...TRACK_SPECS.map((t) => ({
+      href: `/tracks/${t.slug}`,
+      tag: "Roadmap",
+      title: `${t.title} Track Roadmap`,
+    })),
   ];
 
   for (const course of courses) {
