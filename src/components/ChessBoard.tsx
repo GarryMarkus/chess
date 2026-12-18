@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useEffect, useMemo, useRef, useState } from "react";
+import React, { useCallback, useEffect, useId, useMemo, useRef, useState } from "react";
 import { Chess, PieceSymbol, Square } from "chess.js";
 import { assetUrl } from "@/lib/assets";
 import type { ArrowAnnotation, AnnotationColor, SquareHighlight } from "@/lib/types";
@@ -57,6 +57,68 @@ function sqToColRow(sq: string, orientation: "w" | "b"): { col: number; row: num
 function squareToViewCoords(sq: string, orientation: "w" | "b"): { x: number; y: number } {
   const { col, row } = sqToColRow(sq, orientation);
   return { x: col * 100 + 50, y: row * 100 + 50 };
+}
+
+function resolveDrawColor(e: {
+  shiftKey: boolean;
+  altKey: boolean;
+  ctrlKey: boolean;
+  metaKey: boolean;
+}): AnnotationColor {
+  if (e.shiftKey) return "R";
+  if (e.altKey) return "B";
+  if (e.ctrlKey || e.metaKey) return "Y";
+  return "G";
+}
+
+function isKnightJump(from: string, to: string): boolean {
+  const df = Math.abs(
+    FILES.indexOf(from[0] as (typeof FILES)[number]) -
+      FILES.indexOf(to[0] as (typeof FILES)[number])
+  );
+  const dr = Math.abs(
+    RANKS.indexOf(from[1] as (typeof RANKS)[number]) -
+      RANKS.indexOf(to[1] as (typeof RANKS)[number])
+  );
+  return (df === 1 && dr === 2) || (df === 2 && dr === 1);
+}
+
+function buildArrowShape(
+  from: string,
+  to: string,
+  orientation: "w" | "b"
+): { kind: "line"; x1: number; y1: number; x2: number; y2: number } | { kind: "path"; d: string } {
+  const p1 = squareToViewCoords(from, orientation);
+  const p2 = squareToViewCoords(to, orientation);
+
+  if (isKnightJump(from, to)) {
+    const dx = p2.x - p1.x;
+    const dy = p2.y - p1.y;
+    const horizFirst = Math.abs(dx) > Math.abs(dy);
+    const cornerX = horizFirst ? p2.x : p1.x;
+    const cornerY = horizFirst ? p1.y : p2.y;
+    const endDirX = Math.sign(p2.x - cornerX);
+    const endDirY = Math.sign(p2.y - cornerY);
+    const endX = p2.x - endDirX * 22;
+    const endY = p2.y - endDirY * 22;
+    return {
+      kind: "path",
+      d: `M ${p1.x} ${p1.y} L ${cornerX} ${cornerY} L ${endX} ${endY}`,
+    };
+  }
+
+  const dx = p2.x - p1.x;
+  const dy = p2.y - p1.y;
+  const len = Math.hypot(dx, dy) || 1;
+  const ux = dx / len;
+  const uy = dy / len;
+  return {
+    kind: "line",
+    x1: p1.x + ux * 16,
+    y1: p1.y + uy * 16,
+    x2: p2.x - ux * 20,
+    y2: p2.y - uy * 20,
+  };
 }
 
 function manhattanDist(sqA: string, sqB: string): number {
@@ -237,18 +299,118 @@ export function ChessBoard({
   const [displayOrientation, setDisplayOrientation] = useState<"w" | "b">(orientation);
   const [flipPhase, setFlipPhase] = useState<"idle" | "out" | "prep" | "in">("idle");
 
+  // User right-click drawn highlights and arrows (separate from PGN annotations)
+  const arrowIdPrefix = useId().replace(/:/g, "");
+  const surfaceRef = useRef<HTMLDivElement | null>(null);
+  const [userHighlights, setUserHighlights] = useState<SquareHighlight[]>([]);
+  const [userArrows, setUserArrows] = useState<ArrowAnnotation[]>([]);
+  const [dragArrow, setDragArrow] = useState<{
+    from: string;
+    to: string;
+    color: AnnotationColor;
+  } | null>(null);
+  const dragArrowRef = useRef<{
+    from: string;
+    to: string;
+    color: AnnotationColor;
+  } | null>(null);
+  dragArrowRef.current = dragArrow;
+
+  const getSquareAtPoint = useCallback(
+    (clientX: number, clientY: number): string | null => {
+      const el = surfaceRef.current;
+      if (!el) return null;
+      const rect = el.getBoundingClientRect();
+      if (
+        clientX < rect.left ||
+        clientX >= rect.right ||
+        clientY < rect.top ||
+        clientY >= rect.bottom
+      ) {
+        return null;
+      }
+      const col = Math.floor(((clientX - rect.left) / rect.width) * 8);
+      const row = Math.floor(((clientY - rect.top) / rect.height) * 8);
+      const files = displayOrientation === "w" ? FILES : [...FILES].reverse();
+      const ranks = displayOrientation === "w" ? RANKS : [...RANKS].reverse();
+      if (col < 0 || col > 7 || row < 0 || row > 7) return null;
+      return `${files[col]}${ranks[row]}`;
+    },
+    [displayOrientation]
+  );
+
+  // Finish or cancel right-click drag arrow even if pointer is released outside board
+  useEffect(() => {
+    const onPointerMove = (e: PointerEvent) => {
+      if (!dragArrowRef.current) return;
+      const sq = getSquareAtPoint(e.clientX, e.clientY);
+      if (sq && sq !== dragArrowRef.current.to) {
+        setDragArrow((prev) => (prev ? { ...prev, to: sq } : null));
+      }
+    };
+
+    const onPointerUp = (e: PointerEvent) => {
+      const active = dragArrowRef.current;
+      if (!active) return;
+      const dropSq = getSquareAtPoint(e.clientX, e.clientY) || active.to;
+      setDragArrow(null);
+
+      if (e.button !== 2) return;
+
+      if (dropSq === active.from) {
+        // Toggle square highlight
+        setUserHighlights((prev) => {
+          const existing = prev.find((h) => h.square === dropSq);
+          if (existing && existing.color === active.color) {
+            return prev.filter((h) => h.square !== dropSq);
+          }
+          return [
+            ...prev.filter((h) => h.square !== dropSq),
+            { square: dropSq, color: active.color },
+          ];
+        });
+      } else {
+        // Toggle arrow from -> to
+        setUserArrows((prev) => {
+          const existing = prev.find(
+            (a) => a.from === active.from && a.to === dropSq
+          );
+          if (existing && existing.color === active.color) {
+            return prev.filter(
+              (a) => !(a.from === active.from && a.to === dropSq)
+            );
+          }
+          return [
+            ...prev.filter((a) => !(a.from === active.from && a.to === dropSq)),
+            { from: active.from, to: dropSq, color: active.color },
+          ];
+        });
+      }
+    };
+
+    window.addEventListener("pointermove", onPointerMove);
+    window.addEventListener("pointerup", onPointerUp);
+    return () => {
+      window.removeEventListener("pointermove", onPointerMove);
+      window.removeEventListener("pointerup", onPointerUp);
+    };
+  }, [getSquareAtPoint]);
+
+  // Clear square selection and user drawings whenever position changes
+  useEffect(() => {
+    setSelectedSquare(null);
+    setPendingPromotion(null);
+    setUserHighlights([]);
+    setUserArrows([]);
+    setDragArrow(null);
+  }, [fen]);
+
   // Sync deterministic ID counter past initial render pieces
   useEffect(() => {
     if (nextIdRef.current === 1) {
       nextIdRef.current = trackedPiecesRef.current.length + 100;
     }
   }, []);
-
-  // Clear square selection whenever position changes
-  useEffect(() => {
-    setSelectedSquare(null);
-    setPendingPromotion(null);
-  }, [fen]);
 
   // Clean up any pending capture ghost and flip timers on unmount
   useEffect(() => {
@@ -384,6 +546,12 @@ export function ChessBoard({
   const orderedFiles = displayOrientation === "w" ? FILES : [...FILES].reverse();
 
   const handleSquareClick = (sq: string) => {
+    // Left-clicking clears user-drawn scratchpad arrows and highlights (PGN annotations remain)
+    if (userHighlights.length > 0 || userArrows.length > 0) {
+      setUserHighlights([]);
+      setUserArrows([]);
+    }
+
     if (!interactive || !onMove) return;
 
     if (selectedSquare && selectedSquare !== sq) {
@@ -436,12 +604,30 @@ export function ChessBoard({
         ? `ring-2 ring-[var(--red)]${shakeClass ? " cb-shake" : ""}`
         : "ring-1 ring-[#7a4b30]/75";
 
+  const handleSurfacePointerDown = (e: React.PointerEvent<HTMLDivElement>) => {
+    if (e.button !== 2) return;
+    const sq = getSquareAtPoint(e.clientX, e.clientY);
+    if (!sq) return;
+    e.preventDefault();
+    const color = resolveDrawColor(e);
+    setDragArrow({ from: sq, to: sq, color });
+  };
+
+  const mergedArrows: (ArrowAnnotation & { isPreview?: boolean })[] = [
+    ...cal,
+    ...userArrows,
+    ...(dragArrow && dragArrow.from !== dragArrow.to
+      ? [{ ...dragArrow, isPreview: true }]
+      : []),
+  ];
+
   const flipContentClass = flipPhase === "idle" ? "" : ` flip-${flipPhase}`;
 
   return (
     <div
       className="relative mx-auto w-full select-none"
       style={{ maxWidth: `${maxSizePx}px` }}
+      title="Right-click to highlight square · Right-drag for arrow (Shift=Red, Alt=Blue, Ctrl=Yellow)"
     >
       {/* Authentic dark walnut board frame matching board_dark_bordered.png (35/870 = 4.02% border) */}
       <div
@@ -472,6 +658,9 @@ export function ChessBoard({
 
         {/* Inner 800x800 wood square playing surface from board_dark_bordered.png */}
         <div
+          ref={surfaceRef}
+          onContextMenu={(e) => e.preventDefault()}
+          onPointerDown={handleSurfacePointerDown}
           className="relative h-full w-full overflow-hidden bg-cover bg-center"
           style={{
             backgroundImage: `url("${assetUrl("/chess/board_wood_inner.png")}")`,
@@ -486,6 +675,7 @@ export function ChessBoard({
                 const isLast =
                   lastMove && (lastMove.from === sq || lastMove.to === sq);
                 const cslMark = csl.find((h) => h.square === sq);
+                const userMark = userHighlights.find((h) => h.square === sq);
                 const isLegalTarget = legalTargets.has(sq);
                 const isCaptureTarget = legalTargets.get(sq) === true;
 
@@ -526,6 +716,15 @@ export function ChessBoard({
                       <span
                         className="cb-last-move pointer-events-none absolute inset-0"
                         style={{ backgroundColor: HIGHLIGHT_FILL[cslMark.color] }}
+                      />
+                    )}
+
+                    {/* User right-click square highlight */}
+                    {userMark && (
+                      <span
+                        data-user-highlight={userMark.color}
+                        className="cb-last-move pointer-events-none absolute inset-0"
+                        style={{ backgroundColor: HIGHLIGHT_FILL[userMark.color] }}
                       />
                     )}
 
@@ -595,18 +794,17 @@ export function ChessBoard({
             })}
           </div>
 
-          {/* SVG Arrow Overlay aligned precisely to the inner 8x8 surface */}
-          {cal.length > 0 && (
+          {/* SVG Arrow Overlay (PGN [%cal] + User right-drag arrows + live preview) */}
+          {mergedArrows.length > 0 && (
             <svg
-              key={`cal-${animNonce}`}
               viewBox="0 0 800 800"
-              className={`cb-flip-content${flipContentClass} cb-arrow-in pointer-events-none absolute inset-0 z-20 h-full w-full`}
+              className={`cb-flip-content${flipContentClass} pointer-events-none absolute inset-0 z-20 h-full w-full`}
             >
               <defs>
                 {(["G", "R", "Y", "B"] as AnnotationColor[]).map((c) => (
                   <marker
                     key={c}
-                    id={`arrow-${c}`}
+                    id={`${arrowIdPrefix}-arrow-${c}`}
                     markerWidth="4"
                     markerHeight="4"
                     refX="2.5"
@@ -617,29 +815,40 @@ export function ChessBoard({
                   </marker>
                 ))}
               </defs>
-              {cal.map((arr, idx) => {
-                const p1 = squareToViewCoords(arr.from, displayOrientation);
-                const p2 = squareToViewCoords(arr.to, displayOrientation);
-                const dx = p2.x - p1.x;
-                const dy = p2.y - p1.y;
-                const len = Math.hypot(dx, dy) || 1;
-                const ux = dx / len;
-                const uy = dy / len;
-                const startX = p1.x + ux * 16;
-                const startY = p1.y + uy * 16;
-                const endX = p2.x - ux * 20;
-                const endY = p2.y - uy * 20;
-                return (
-                  <line
-                    key={`${arr.from}-${arr.to}-${idx}`}
-                    x1={startX}
-                    y1={startY}
-                    x2={endX}
-                    y2={endY}
+              {mergedArrows.map((arr, idx) => {
+                const shape = buildArrowShape(arr.from, arr.to, displayOrientation);
+                const opacity = arr.isPreview ? 0.62 : 1;
+                const key = arr.isPreview
+                  ? `preview-${arr.from}-${arr.to}-${arr.color}`
+                  : `${arr.from}-${arr.to}-${arr.color}-${idx}`;
+                const markerEnd = `url(#${arrowIdPrefix}-arrow-${arr.color})`;
+
+                return shape.kind === "path" ? (
+                  <path
+                    key={key}
+                    d={shape.d}
+                    fill="none"
                     stroke={ARROW_STROKE[arr.color]}
                     strokeWidth="13"
                     strokeLinecap="round"
-                    markerEnd={`url(#arrow-${arr.color})`}
+                    strokeLinejoin="round"
+                    opacity={opacity}
+                    markerEnd={markerEnd}
+                    data-user-arrow={arr.isPreview ? undefined : `${arr.from}-${arr.to}`}
+                  />
+                ) : (
+                  <line
+                    key={key}
+                    x1={shape.x1}
+                    y1={shape.y1}
+                    x2={shape.x2}
+                    y2={shape.y2}
+                    stroke={ARROW_STROKE[arr.color]}
+                    strokeWidth="13"
+                    strokeLinecap="round"
+                    opacity={opacity}
+                    markerEnd={markerEnd}
+                    data-user-arrow={arr.isPreview ? undefined : `${arr.from}-${arr.to}`}
                   />
                 );
               })}
