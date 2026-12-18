@@ -228,10 +228,6 @@ export function HomePuzzleWidget({
 
       {/* Center Stage: Sculpted Gallery Chessboard */}
       <div className="hero-triptych-board">
-        <div className="hero-board-meta hero-board-meta-top" aria-hidden="true">
-          <span>{puzzle.sideToMove === "w" ? "a8" : "h1"}</span>
-          <span>{puzzle.sideToMove === "w" ? "h8" : "a1"}</span>
-        </div>
         <div className="hero-board-frame">
           <div className="hero-board-inner">
             <ChessBoard
@@ -243,13 +239,9 @@ export function HomePuzzleWidget({
               csl={hintHighlight}
               feedbackState={status}
               wrongMoveCount={wrongMoveCount}
-              maxSizePx={392}
+              maxSizePx={420}
             />
           </div>
-        </div>
-        <div className="hero-board-meta hero-board-meta-bottom" aria-hidden="true">
-          <span>{puzzle.sideToMove === "w" ? "a1" : "h8"}</span>
-          <span>{puzzle.sideToMove === "w" ? "h1" : "a8"}</span>
         </div>
       </div>
 
