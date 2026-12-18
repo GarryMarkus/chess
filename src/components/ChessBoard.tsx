@@ -286,6 +286,8 @@ export function ChessBoard({
   const lastMoveRef = useRef(lastMove);
   const ghostTimersRef = useRef<number[]>([]);
   const flipTimersRef = useRef<number[]>([]);
+  const skipNextSlideRef = useRef(false);
+  const suppressClickRef = useRef(false);
   lastMoveRef.current = lastMove;
 
   const [trackedPieces, setTrackedPieces] = useState<TrackedPiece[]>(() =>
@@ -316,6 +318,32 @@ export function ChessBoard({
   } | null>(null);
   dragArrowRef.current = dragArrow;
 
+  // Pointer drag-and-drop state for holding & moving pieces (works on mouse & touch)
+  const [dragPiece, setDragPiece] = useState<{
+    from: string;
+    type: PieceSymbol;
+    color: "w" | "b";
+    x: number;
+    y: number;
+    overSq: string | null;
+    active: boolean;
+  } | null>(null);
+  const dragPieceRef = useRef<{
+    from: string;
+    type: PieceSymbol;
+    color: "w" | "b";
+    startX: number;
+    startY: number;
+    x: number;
+    y: number;
+    overSq: string | null;
+    active: boolean;
+  } | null>(null);
+  const interactiveRef = useRef(interactive);
+  const onMoveRef = useRef(onMove);
+  interactiveRef.current = interactive;
+  onMoveRef.current = onMove;
+
   const getSquareAtPoint = useCallback(
     (clientX: number, clientY: number): string | null => {
       const el = surfaceRef.current;
@@ -339,17 +367,98 @@ export function ChessBoard({
     [displayOrientation]
   );
 
-  // Finish or cancel right-click drag arrow even if pointer is released outside board
+  const chess = useMemo(() => {
+    try {
+      return new Chess(fen);
+    } catch {
+      return new Chess();
+    }
+  }, [fen]);
+  const chessRef = useRef(chess);
+  chessRef.current = chess;
+
+  // Finish or cancel right-click arrows AND left-pointer piece drags even outside the board
   useEffect(() => {
     const onPointerMove = (e: PointerEvent) => {
-      if (!dragArrowRef.current) return;
-      const sq = getSquareAtPoint(e.clientX, e.clientY);
-      if (sq && sq !== dragArrowRef.current.to) {
-        setDragArrow((prev) => (prev ? { ...prev, to: sq } : null));
+      if (dragArrowRef.current) {
+        const sq = getSquareAtPoint(e.clientX, e.clientY);
+        if (sq && sq !== dragArrowRef.current.to) {
+          setDragArrow((prev) => (prev ? { ...prev, to: sq } : null));
+        }
+      }
+
+      const dp = dragPieceRef.current;
+      if (!dp) return;
+
+      const el = surfaceRef.current;
+      if (!el) return;
+      const rect = el.getBoundingClientRect();
+      const x = e.clientX - rect.left;
+      const y = e.clientY - rect.top;
+      const dist = Math.hypot(e.clientX - dp.startX, e.clientY - dp.startY);
+      const active = dp.active || dist > 5;
+      const overSq = getSquareAtPoint(e.clientX, e.clientY);
+
+      dp.x = x;
+      dp.y = y;
+      dp.active = active;
+      dp.overSq = overSq;
+
+      if (active) {
+        setSelectedSquare(dp.from);
+        setDragPiece({
+          from: dp.from,
+          type: dp.type,
+          color: dp.color,
+          x,
+          y,
+          overSq,
+          active: true,
+        });
       }
     };
 
     const onPointerUp = (e: PointerEvent) => {
+      const dp = dragPieceRef.current;
+      if (dp && e.button === 0) {
+        dragPieceRef.current = null;
+        if (dp.active) {
+          const dropSq = getSquareAtPoint(e.clientX, e.clientY);
+          setDragPiece(null);
+          // Prevent the trailing synthetic click event from re-toggling the square
+          suppressClickRef.current = true;
+          window.setTimeout(() => {
+            suppressClickRef.current = false;
+          }, 0);
+
+          if (dropSq && dropSq !== dp.from && interactiveRef.current && onMoveRef.current) {
+            const currentChess = chessRef.current;
+            const candidateMoves = currentChess
+              .moves({ square: dp.from as Square, verbose: true })
+              .filter((m) => m.to === dropSq);
+
+            if (candidateMoves.length > 0) {
+              const hasPromotion = candidateMoves.some((m) => Boolean(m.promotion));
+              if (hasPromotion) {
+                setPendingPromotion({
+                  from: dp.from,
+                  to: dropSq,
+                  color: currentChess.turn(),
+                });
+                setSelectedSquare(null);
+              } else {
+                const m = candidateMoves[0];
+                skipNextSlideRef.current = true;
+                setSelectedSquare(null);
+                onMoveRef.current({ from: m.from, to: m.to, san: m.san });
+              }
+            }
+          }
+          return;
+        }
+        setDragPiece(null);
+      }
+
       const active = dragArrowRef.current;
       if (!active) return;
       const dropSq = getSquareAtPoint(e.clientX, e.clientY) || active.to;
@@ -388,21 +497,31 @@ export function ChessBoard({
       }
     };
 
+    const onPointerCancel = () => {
+      dragPieceRef.current = null;
+      setDragPiece(null);
+      setDragArrow(null);
+    };
+
     window.addEventListener("pointermove", onPointerMove);
     window.addEventListener("pointerup", onPointerUp);
+    window.addEventListener("pointercancel", onPointerCancel);
     return () => {
       window.removeEventListener("pointermove", onPointerMove);
       window.removeEventListener("pointerup", onPointerUp);
+      window.removeEventListener("pointercancel", onPointerCancel);
     };
   }, [getSquareAtPoint]);
 
-  // Clear square selection and user drawings whenever position changes
+  // Clear square selection, drag state, and user drawings whenever position changes
   useEffect(() => {
     setSelectedSquare(null);
     setPendingPromotion(null);
     setUserHighlights([]);
     setUserArrows([]);
     setDragArrow(null);
+    dragPieceRef.current = null;
+    setDragPiece(null);
   }, [fen]);
 
   // Sync deterministic ID counter past initial render pieces
@@ -437,7 +556,9 @@ export function ChessBoard({
 
     trackedPiecesRef.current = pieces;
     setTrackedPieces(pieces);
-    setSkipAnim(isJump);
+    const skipForDrop = skipNextSlideRef.current;
+    skipNextSlideRef.current = false;
+    setSkipAnim(isJump || skipForDrop);
     setAnimNonce((n) => n + 1);
 
     if (captured.length > 0) {
@@ -450,7 +571,7 @@ export function ChessBoard({
       const timer = window.setTimeout(() => {
         setCaptureGhosts((prev) => prev.filter((g) => !batchIds.has(g.id)));
         ghostTimersRef.current = ghostTimersRef.current.filter((t) => t !== timer);
-      }, 380);
+      }, 540);
       ghostTimersRef.current.push(timer);
     }
   }, [fen]);
@@ -520,14 +641,6 @@ export function ChessBoard({
     };
   }, [feedbackState, wrongMoveCount]);
 
-  const chess = useMemo(() => {
-    try {
-      return new Chess(fen);
-    } catch {
-      return new Chess();
-    }
-  }, [fen]);
-
   const legalTargets = useMemo(() => {
     if (!interactive || !selectedSquare) return new Map<string, boolean>();
     const map = new Map<string, boolean>();
@@ -546,6 +659,8 @@ export function ChessBoard({
   const orderedFiles = displayOrientation === "w" ? FILES : [...FILES].reverse();
 
   const handleSquareClick = (sq: string) => {
+    if (suppressClickRef.current) return;
+
     // Left-clicking clears user-drawn scratchpad arrows and highlights (PGN annotations remain)
     if (userHighlights.length > 0 || userArrows.length > 0) {
       setUserHighlights([]);
@@ -605,12 +720,38 @@ export function ChessBoard({
         : "ring-1 ring-[#7a4b30]/75";
 
   const handleSurfacePointerDown = (e: React.PointerEvent<HTMLDivElement>) => {
-    if (e.button !== 2) return;
     const sq = getSquareAtPoint(e.clientX, e.clientY);
     if (!sq) return;
-    e.preventDefault();
-    const color = resolveDrawColor(e);
-    setDragArrow({ from: sq, to: sq, color });
+
+    if (e.button === 2) {
+      e.preventDefault();
+      const color = resolveDrawColor(e);
+      setDragArrow({ from: sq, to: sq, color });
+      return;
+    }
+
+    if (e.button === 0 && interactive && onMove && !pendingPromotion) {
+      const piece = chess.get(sq as Square);
+      if (piece && piece.color === chess.turn()) {
+        if (userHighlights.length > 0 || userArrows.length > 0) {
+          setUserHighlights([]);
+          setUserArrows([]);
+        }
+        const rect = surfaceRef.current?.getBoundingClientRect();
+        if (!rect) return;
+        dragPieceRef.current = {
+          from: sq,
+          type: piece.type,
+          color: piece.color,
+          startX: e.clientX,
+          startY: e.clientY,
+          x: e.clientX - rect.left,
+          y: e.clientY - rect.top,
+          overSq: sq,
+          active: false,
+        };
+      }
+    }
   };
 
   const mergedArrows: (ArrowAnnotation & { isPreview?: boolean })[] = [
@@ -661,7 +802,9 @@ export function ChessBoard({
           ref={surfaceRef}
           onContextMenu={(e) => e.preventDefault()}
           onPointerDown={handleSurfacePointerDown}
-          className="relative h-full w-full overflow-hidden bg-cover bg-center"
+          className={`relative h-full w-full overflow-hidden bg-cover bg-center${
+            interactive ? " touch-none" : ""
+          }${dragPiece?.active ? " cursor-grabbing" : ""}`}
           style={{
             backgroundImage: `url("${assetUrl("/chess/board_wood_inner.png")}")`,
           }}
@@ -707,6 +850,17 @@ export function ChessBoard({
                         style={{
                           backgroundColor: "rgba(66, 38, 23, 0.34)",
                           borderColor: "#eec99d",
+                        }}
+                      />
+                    )}
+
+                    {/* Drag-over target highlight */}
+                    {dragPiece?.active && dragPiece.overSq === sq && (
+                      <span
+                        className="pointer-events-none absolute inset-0 ring-2 ring-inset"
+                        style={{
+                          backgroundColor: "rgba(238, 201, 157, 0.24)",
+                          borderColor: "rgba(255, 240, 205, 0.9)",
                         }}
                       />
                     )}
@@ -772,6 +926,8 @@ export function ChessBoard({
             {trackedPieces.map((piece) => {
               const { col, row } = sqToColRow(piece.sq, displayOrientation);
               const isSelectedPiece = selectedSquare === piece.sq;
+              const isDraggingOrigin =
+                Boolean(dragPiece?.active) && dragPiece?.from === piece.sq;
               return (
                 <div
                   key={piece.id}
@@ -780,11 +936,14 @@ export function ChessBoard({
                   }`}
                   style={{
                     transform: `translate3d(${col * 100}%, ${row * 100}%, 0)`,
+                    opacity: isDraggingOrigin ? 0.28 : 1,
                   }}
                 >
                   <div
                     className={`h-[95%] w-[95%] ${
-                      isSelectedPiece ? "cb-piece-selected" : "cb-piece-inner"
+                      isSelectedPiece && !isDraggingOrigin
+                        ? "cb-piece-selected"
+                        : "cb-piece-inner"
                     }`}
                   >
                     <ChessPiece type={piece.type} color={piece.color} />
@@ -793,6 +952,23 @@ export function ChessBoard({
               );
             })}
           </div>
+
+          {/* Floating Pointer-Dragged Piece Layer (1:1 tracking under mouse / touch) */}
+          {dragPiece?.active && (
+            <div
+              className="pointer-events-none absolute left-0 top-0 z-30 flex h-[12.5%] w-[12.5%] items-center justify-center"
+              style={{
+                left: `${dragPiece.x}px`,
+                top: `${dragPiece.y}px`,
+                transform: "translate(-50%, -50%) scale(1.12)",
+                filter: "drop-shadow(0 10px 18px rgba(0, 0, 0, 0.58))",
+              }}
+            >
+              <div className="h-[95%] w-[95%]">
+                <ChessPiece type={dragPiece.type} color={dragPiece.color} />
+              </div>
+            </div>
+          )}
 
           {/* SVG Arrow Overlay (PGN [%cal] + User right-drag arrows + live preview) */}
           {mergedArrows.length > 0 && (
