@@ -144,24 +144,24 @@ export function HomePuzzleWidget({
 
   return (
     <div
-      className="glass-panel rounded-2xl border p-3.5 sm:p-4"
+      className="glass-panel rounded-2xl border p-3 sm:p-3.5"
       style={{
         borderColor: "var(--border)",
       }}
     >
       {/* Lesson Topic Heading & Exercise Switcher */}
-      <div className="mb-2 flex items-start justify-between gap-2">
+      <div className="mb-1.5 flex items-start justify-between gap-2">
         <div className="min-w-0">
           <div className="flex flex-wrap items-center gap-1.5">
             <span className="meta-chip blue">{puzzle.levelLabel}</span>
             <Link
               href={puzzle.topicHref}
-              className="font-mono-tech truncate text-[11px] font-bold uppercase tracking-wider text-[var(--fg2)] hover:text-[var(--ink-900)]"
+              className="font-mono-tech truncate text-[10.5px] font-bold uppercase tracking-wider text-[var(--fg2)] hover:text-[var(--ink-900)]"
             >
               {puzzle.courseTitle}
             </Link>
           </div>
-          <h2 className="font-mono-tech mt-1 truncate text-sm font-bold text-[var(--ink-900)]">
+          <h2 className="font-mono-tech mt-0.5 truncate text-sm font-bold text-[var(--ink-900)]">
             <Link
               href={puzzle.lessonHref}
               className="text-[var(--ink-900)] hover:underline"
@@ -201,11 +201,11 @@ export function HomePuzzleWidget({
         lastMove={lastMove}
         csl={hintHighlight}
         feedbackState={status}
-        maxSizePx={340}
+        maxSizePx={308}
       />
 
       <div
-        className="mt-2.5 rounded-lg border px-2.5 py-2 text-[11.5px] leading-snug"
+        className="mt-2 rounded-lg border px-2.5 py-1.5 text-[11px] leading-snug"
         style={{
           borderColor:
             status === "correct"
@@ -225,7 +225,7 @@ export function HomePuzzleWidget({
         {message}
       </div>
 
-      <div className="mt-2.5 flex flex-wrap items-center justify-between gap-2">
+      <div className="mt-2 flex flex-wrap items-center justify-between gap-2">
         <div className="flex items-center gap-1.5">
           <button
             type="button"
