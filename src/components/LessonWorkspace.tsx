@@ -744,7 +744,7 @@ export function LessonWorkspace({
 
   const moduleNavFooter = (prevModule || nextModule || showExercisesNext || showBackToStudy) && (
     <div
-      className="mt-1 grid grid-cols-2 gap-2.5 border-t pt-3.5"
+      className="mt-3 grid shrink-0 grid-cols-2 gap-2.5 border-t pt-3"
       style={{ borderColor: "var(--divider)" }}
     >
       {showBackToStudy ? (
@@ -1848,7 +1848,7 @@ export function LessonWorkspace({
           <aside className="cb-pane-right" aria-label="Notation and Study Commentary">
             {/* Right-Pane Inspector Tabs */}
             <div
-              className="mb-3 grid grid-cols-3 gap-1 rounded-lg border p-1"
+              className="mb-3 grid shrink-0 grid-cols-3 gap-1 rounded-lg border p-1"
               style={{ borderColor: "var(--border)", backgroundColor: "var(--elevated)" }}
             >
               <button
@@ -1887,12 +1887,12 @@ export function LessonWorkspace({
             </div>
 
             {rightPaneTab === "notation" && (
-              <div className="flex flex-col gap-4">
+              <div className="flex min-h-0 flex-1 flex-col gap-3.5">
                 {tab === "theory" && activeStudyGame && (
                   <>
                     {/* Metadata strip */}
                     <div
-                      className="border-b pb-3"
+                      className="shrink-0 border-b pb-2.5"
                       style={{ borderColor: "var(--divider)" }}
                     >
                       <div className="flex items-start justify-between gap-2">
@@ -1916,12 +1916,12 @@ export function LessonWorkspace({
                       </div>
                     </div>
 
-                    {/* Scrollable Commentary Callout */}
-                    <div className="callout-box blue flex flex-col gap-2">
+                    {/* Commentary Callout (Full text, no inner scrollbar) */}
+                    <div className="callout-box blue flex shrink-0 flex-col gap-2">
                       <div className="callout-head" style={{ marginBottom: 0 }}>
                         {activeNode ? `Move ${activeNode.san} Commentary` : "Position Notes"}
                       </div>
-                      <div className="cb-explain-scroll flex max-h-[168px] flex-col gap-2 overflow-y-auto pr-1.5 text-[12.5px] leading-[1.65] text-[var(--fg-body)]">
+                      <div className="flex flex-col gap-2 text-[12.5px] leading-[1.6] text-[var(--fg-body)]">
                         {(studyComment || "Step through moves below, click any move in the notation sheet, or drag a piece on the board.")
                           .split(/\n+/)
                           .map((p) => p.trim())
@@ -1936,7 +1936,7 @@ export function LessonWorkspace({
 
                     {/* Key Diagrams jump chips */}
                     {module.kind === "game" && diagrams.length > 0 && (
-                      <div className="flex flex-col gap-1.5">
+                      <div className="flex shrink-0 flex-col gap-1.5">
                         <div className="mini-label">KEY DIAGRAMS ({diagrams.length})</div>
                         <div className="flex flex-wrap gap-1.5">
                           {diagrams.map((d, idx) => (
@@ -1954,19 +1954,19 @@ export function LessonWorkspace({
                       </div>
                     )}
 
-                    {/* Scrollable ChessBase-style Clickable Notation Sheet */}
+                    {/* Scrollable Game Notation & Variations (ONLY scrollable section in right pane) */}
                     {activeStudyGame.moves.length > 0 && (
                       <div
-                        className="flex flex-col gap-3 rounded-lg border p-3.5"
+                        className="flex min-h-0 flex-1 flex-col gap-2.5 rounded-lg border p-3.5"
                         style={{
                           borderColor: "var(--divider)",
                           backgroundColor: "var(--surface)",
                         }}
                       >
-                        <div className="mini-label border-b pb-2" style={{ borderColor: "rgba(255, 255, 255, 0.08)" }}>
+                        <div className="mini-label shrink-0 border-b pb-2" style={{ borderColor: "rgba(255, 255, 255, 0.08)" }}>
                           GAME NOTATION &amp; VARIATIONS
                         </div>
-                        <div className="cb-explain-scroll max-h-[340px] overflow-y-auto pr-1.5">
+                        <div className="cb-explain-scroll max-h-[340px] min-h-0 flex-1 overflow-y-auto pr-1.5 lg:max-h-none">
                           <MoveTree
                             moves={activeStudyGame.moves}
                             activeNodeId={activeNode?.id || null}
@@ -1981,7 +1981,7 @@ export function LessonWorkspace({
                 {tab === "exercises" && activeExGame && (
                   <>
                     <div
-                      className="flex items-start justify-between gap-2 border-b pb-3"
+                      className="flex shrink-0 items-start justify-between gap-2 border-b pb-2.5"
                       style={{ borderColor: "var(--divider)" }}
                     >
                       <div>
@@ -2005,9 +2005,9 @@ export function LessonWorkspace({
                       )}
                     </div>
 
-                    <div className="callout-box flex flex-col gap-2">
+                    <div className="callout-box flex shrink-0 flex-col gap-2">
                       <div className="callout-head" style={{ marginBottom: 0 }}>Task Prompt</div>
-                      <div className="cb-explain-scroll flex max-h-[168px] flex-col gap-2 overflow-y-auto pr-1.5 text-[12.5px] leading-[1.65] text-[var(--fg-body)]">
+                      <div className="flex flex-col gap-2 text-[12.5px] leading-[1.6] text-[var(--fg-body)]">
                         <p className="m-0">
                           {activeExGame.initialComment ||
                             `Find the strongest continuation for ${
@@ -2019,7 +2019,7 @@ export function LessonWorkspace({
 
                     {puzzleMessage && (
                       <div
-                        className="font-mono-tech rounded-lg border px-3 py-2.5 text-xs font-bold leading-relaxed"
+                        className="font-mono-tech shrink-0 rounded-lg border px-3 py-2.5 text-xs font-bold leading-relaxed"
                         style={{
                           borderColor:
                             puzzleFeedback === "correct"
@@ -2046,7 +2046,7 @@ export function LessonWorkspace({
                     )}
 
                     {puzzlePlayedSans.length > 0 && (
-                      <div className="font-mono-tech rounded-md border px-3 py-2 text-xs text-[var(--fg2)]" style={{ borderColor: "var(--divider)", backgroundColor: "rgba(255,255,255,0.03)" }}>
+                      <div className="font-mono-tech shrink-0 rounded-md border px-3 py-2 text-xs text-[var(--fg2)]" style={{ borderColor: "var(--divider)", backgroundColor: "rgba(255,255,255,0.03)" }}>
                         Played:{" "}
                         <strong className="text-[var(--fg1)]">
                           {puzzlePlayedSans.join(" ")}
@@ -2056,16 +2056,16 @@ export function LessonWorkspace({
 
                     {(solutionRevealed || puzzleFeedback === "correct") && (
                       <div
-                        className="flex flex-col gap-3 rounded-lg border p-3.5"
+                        className="flex min-h-0 flex-1 flex-col gap-2.5 rounded-lg border p-3.5"
                         style={{
                           borderColor: "var(--divider)",
                           backgroundColor: "var(--elevated)",
                         }}
                       >
-                        <div className="mini-label border-b pb-2" style={{ borderColor: "rgba(255, 255, 255, 0.08)" }}>
+                        <div className="mini-label shrink-0 border-b pb-2" style={{ borderColor: "rgba(255, 255, 255, 0.08)" }}>
                           SOLUTION &amp; VARIATIONS
                         </div>
-                        <div className="cb-explain-scroll max-h-[300px] overflow-y-auto pr-1.5">
+                        <div className="cb-explain-scroll max-h-[300px] min-h-0 flex-1 overflow-y-auto pr-1.5 lg:max-h-none">
                           <MoveTree
                             moves={activeExGame.moves}
                             activeNodeId={null}
@@ -2082,7 +2082,7 @@ export function LessonWorkspace({
 
                 {tab === "sandbox" && (
                   <>
-                    <div className="callout-box blue flex flex-col gap-2">
+                    <div className="callout-box blue flex shrink-0 flex-col gap-2">
                       <div className="callout-head" style={{ marginBottom: 0 }}>
                         {course.levelLabel} · {course.title}
                       </div>
@@ -2092,13 +2092,13 @@ export function LessonWorkspace({
                     </div>
 
                     <div
-                      className="flex flex-col gap-2.5 rounded-lg border p-3.5"
+                      className="flex min-h-0 flex-1 flex-col gap-2.5 rounded-lg border p-3.5"
                       style={{
                         borderColor: "var(--divider)",
                         backgroundColor: "var(--surface)",
                       }}
                     >
-                      <div className="mini-label border-b pb-2" style={{ borderColor: "rgba(255, 255, 255, 0.08)" }}>
+                      <div className="mini-label shrink-0 border-b pb-2" style={{ borderColor: "rgba(255, 255, 255, 0.08)" }}>
                         ANALYSIS MOVES
                       </div>
                       {sandboxHistory.length <= 1 ? (
@@ -2106,7 +2106,7 @@ export function LessonWorkspace({
                           Click or drag pieces directly on the center board to inspect variations.
                         </p>
                       ) : (
-                        <div className="cb-explain-scroll flex max-h-[260px] flex-wrap gap-1.5 overflow-y-auto pr-1.5">
+                        <div className="cb-explain-scroll flex max-h-[260px] min-h-0 flex-1 flex-wrap content-start gap-1.5 overflow-y-auto pr-1.5 lg:max-h-none">
                           {sandboxHistory.slice(1).map((item, i) => {
                             const ply = i + 1;
                             const moveNum = Math.ceil(ply / 2);
@@ -2132,15 +2132,13 @@ export function LessonWorkspace({
                     </div>
                   </>
                 )}
-
-                {moduleNavFooter}
               </div>
             )}
 
             {rightPaneTab === "themes" && (
-              <div className="flex flex-col gap-4">
+              <div className="cb-explain-scroll flex min-h-0 flex-1 flex-col gap-4 overflow-y-auto pr-1">
                 <div
-                  className="rounded-lg border p-3.5"
+                  className="shrink-0 rounded-lg border p-3.5"
                   style={{ borderColor: "var(--divider)", backgroundColor: "var(--elevated)" }}
                 >
                   <div className="mini-label">TOPIC OVERVIEW</div>
@@ -2150,9 +2148,9 @@ export function LessonWorkspace({
                 </div>
 
                 {overview.length > 0 && (
-                  <div className="flex flex-col gap-2">
+                  <div className="flex shrink-0 flex-col gap-2">
                     <div className="mini-label">STUDY BRIEF</div>
-                    <div className="cb-explain-scroll flex max-h-[220px] flex-col gap-2 overflow-y-auto pr-1.5">
+                    <div className="flex flex-col gap-2">
                       {overview.map((p, idx) => (
                         <p key={idx} className="m-0 text-[12.5px] leading-[1.6] text-[var(--fg-body)]">
                           {p}
@@ -2163,9 +2161,9 @@ export function LessonWorkspace({
                 )}
 
                 {themes.length > 0 && (
-                  <div className="flex flex-col gap-2.5">
+                  <div className="flex shrink-0 flex-col gap-2.5">
                     <div className="mini-label">KEY PATTERNS &amp; IDEAS</div>
-                    <div className="cb-explain-scroll flex max-h-[320px] flex-col gap-2.5 overflow-y-auto pr-1.5">
+                    <div className="flex flex-col gap-2.5">
                       {themes.map((t, idx) => (
                         <div key={idx} className="compare-card">
                           <h3 className="font-mono-tech text-xs font-bold text-[var(--ink-900)]">
@@ -2191,7 +2189,7 @@ export function LessonWorkspace({
             )}
 
             {rightPaneTab === "rubric" && (
-              <div className="space-y-3">
+              <div className="cb-explain-scroll flex min-h-0 flex-1 flex-col gap-3 overflow-y-auto pr-1">
                 {scoring && scoring.tiers.length > 0 ? (
                   <>
                     <div className="mini-label">
@@ -2239,11 +2237,11 @@ export function LessonWorkspace({
                     </p>
                   </div>
                 )}
-
-                {/* Quick Prev / Next Module Switcher inside Right Pane footer */}
-                {moduleNavFooter}
               </div>
             )}
+
+            {/* Always-Visible Docked Footer Buttons (Never Pushed Below the Fold) */}
+            {moduleNavFooter}
           </aside>
         </div>
       </div>
