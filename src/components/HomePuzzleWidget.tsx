@@ -173,12 +173,12 @@ export function HomePuzzleWidget({
 
   const sideLabel = puzzle.sideToMove === "w" ? "White to move" : "Black to move";
   const displayMessage = message.replace(/\b(White|Black)\s+to\s+move\.\s*/gi, "").trim();
-  const accentColor =
+  const promptColor =
     status === "correct"
       ? "var(--green)"
       : status === "wrong"
         ? "var(--red)"
-        : "var(--blue)";
+        : "var(--fg1)";
 
   return (
     <div className="hero-triptych">
@@ -279,10 +279,10 @@ export function HomePuzzleWidget({
           </p>
         </div>
 
-        {/* Hairline Status / Prompt Note */}
+        {/* Status / Prompt Note */}
         <div
           className="hero-ledger-prompt"
-          style={{ borderInlineStartColor: accentColor }}
+          style={{ color: promptColor }}
         >
           {displayMessage}
         </div>
