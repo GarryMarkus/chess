@@ -3,7 +3,16 @@ import { getAllCourses, getFeaturedLessonPositions } from "@/lib/curriculum";
 import { buildHubCommandItems } from "@/lib/commands";
 import { Topbar } from "@/components/Topbar";
 import { HomePuzzleWidget } from "@/components/HomePuzzleWidget";
+import { HomeResumeStrip, type ActiveTrackSummary } from "@/components/CheckpointMeter";
 import { CourseHubExplorer } from "@/components/CourseHubExplorer";
+
+const TRACK_SHORT_TITLES: Record<string, string> = {
+  "core-tactical-motifs": "Core Tactical Motifs",
+  "essential-endgame-studies": "Essential Endgames",
+  "move-by-move-master-games": "Instructive Games",
+  "structured-fundamentals-1": "Fundamentals I",
+  "deep-calculation-training": "Deep Calculation",
+};
 
 export const dynamic = "force-dynamic";
 
@@ -30,6 +39,19 @@ export default function HomePage() {
 
   const intermediateHref = `/courses/${firstActiveCourse.id}`;
   const cmdItems = buildHubCommandItems(courses);
+
+  const activeTracks: ActiveTrackSummary[] = courses
+    .filter((c) => c.modules.some((m) => m.isReady))
+    .map((c) => ({
+      id: c.id,
+      title: c.title,
+      shortTitle: TRACK_SHORT_TITLES[c.id] || c.title,
+      levelLabel: c.levelLabel,
+      readyModules: c.modules
+        .filter((m) => m.isReady)
+        .map((m) => ({ moduleId: m.moduleId, title: m.title })),
+      href: `/courses/${c.id}`,
+    }));
 
   return (
     <>
@@ -131,6 +153,14 @@ export default function HomePage() {
             </div>
           </div>
         </section>
+
+        <HomeResumeStrip
+          tracks={activeTracks}
+          totalReady={totalReadyModules}
+          latestHref={latestHref}
+          latestLabel={latestActiveCourse.title}
+          latestTitle={latestModule ? latestModule.title : latestActiveCourse.title}
+        />
 
         <div className="mx-auto max-w-[1180px] px-4 pb-12 sm:px-6">
           <CourseHubExplorer
