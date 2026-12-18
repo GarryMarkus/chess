@@ -658,7 +658,9 @@ export function LessonWorkspace({
   const sideToMoveLabel =
     activeBoardFen.split(" ")[1] === "b" ? "Black to move" : "White to move";
 
-  const moduleNavFooter = (prevModule || nextModule) && (
+  const showExercisesNext = tab === "theory" && hasExercises;
+
+  const moduleNavFooter = (prevModule || nextModule || showExercisesNext) && (
     <div
       className="mt-4 grid grid-cols-2 gap-2 border-t pt-3"
       style={{ borderColor: "var(--divider)" }}
@@ -675,7 +677,25 @@ export function LessonWorkspace({
       ) : (
         <div />
       )}
-      {nextModule ? (
+      {showExercisesNext ? (
+        <button
+          type="button"
+          onClick={() => {
+            setIsAutoPlaying(false);
+            setTab("exercises");
+            setSandboxReturnTab(null);
+            setRightPaneTab("notation");
+          }}
+          className="btn-primary-dark justify-end truncate px-2.5 py-2 text-[11px]"
+          title={`Practice exercises (${totalSolved}/${exerciseGames.length} solved)`}
+        >
+          <Swords className="h-3.5 w-3.5 shrink-0" />
+          <span className="truncate">
+            Exercises ({totalSolved}/{exerciseGames.length})
+          </span>
+          <ArrowRight className="h-3.5 w-3.5 shrink-0" />
+        </button>
+      ) : nextModule ? (
         <Link
           href={`/courses/${course.id}/${nextModule.moduleId}`}
           className="btn-primary-dark justify-end truncate px-2.5 py-2 text-[11px]"
