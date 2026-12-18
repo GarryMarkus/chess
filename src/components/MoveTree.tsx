@@ -1,6 +1,6 @@
 "use client";
 
-import React from "react";
+import React, { useEffect, useRef } from "react";
 import type { ChessMoveNode } from "@/lib/types";
 
 interface MoveTreeProps {
@@ -16,10 +16,24 @@ export function MoveTree({
   onSelectNode,
   depth = 0,
 }: MoveTreeProps) {
+  const activeBtnRef = useRef<HTMLButtonElement | null>(null);
+
+  useEffect(() => {
+    if (activeBtnRef.current) {
+      activeBtnRef.current.scrollIntoView({
+        block: "nearest",
+        behavior: "smooth",
+      });
+    }
+  }, [activeNodeId]);
+
   if (moves.length === 0) return null;
 
   return (
-    <div className={depth === 0 ? "space-y-1.5" : "my-1 ml-3 border-l pl-2.5 text-xs"} style={depth > 0 ? { borderColor: "var(--ga-border)" } : undefined}>
+    <div
+      className={depth === 0 ? "space-y-1.5" : "my-1 ml-3 border-l pl-2.5 text-xs"}
+      style={depth > 0 ? { borderColor: "var(--ga-border)" } : undefined}
+    >
       <div className="flex flex-wrap items-baseline gap-x-1 gap-y-1 leading-relaxed">
         {moves.map((node, idx) => {
           const isActive = node.id === activeNodeId;
@@ -30,13 +44,14 @@ export function MoveTree({
           return (
             <React.Fragment key={node.id}>
               <button
+                ref={isActive ? activeBtnRef : undefined}
                 type="button"
                 onClick={() => onSelectNode(node)}
-                className={`font-mono-tech inline-flex items-baseline rounded px-1.5 py-0.5 text-left transition-colors ${
+                className={`font-mono-tech inline-flex items-baseline rounded px-1.5 py-0.5 text-left transition-all ${
                   depth === 0 ? "text-[13px] font-medium" : "text-xs"
                 } ${
                   isActive
-                    ? "bg-[var(--ga-ink-strong)] text-[var(--ga-fg-inv)]"
+                    ? "cb-move-active bg-[var(--ink-900)] font-bold text-[var(--fg-inv)] shadow-sm ring-1 ring-[var(--blue)]/60"
                     : "text-[var(--ga-fg1)] hover:bg-[var(--ga-hover)]"
                 }`}
               >
