@@ -431,10 +431,10 @@ export function CourseHubExplorer({
         </div>
       </section>
 
-      {/* 2. Compact Sticky Curriculum Toolbar + Active Topic Cards */}
+      {/* 2. Compact Curriculum Toolbar + Active Topic Cards */}
       <section id="curriculum" className="scroll-mt-20 space-y-6">
         <div
-          className="glass-panel rounded-xl border p-3.5 sm:px-4 sm:py-3.5 md:sticky md:top-[58px] md:z-20"
+          className="glass-panel rounded-xl border p-3.5 sm:px-4 sm:py-3.5"
           style={{ borderColor: "var(--border)" }}
         >
           <div className="flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
