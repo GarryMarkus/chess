@@ -42,6 +42,7 @@ import {
   saveModuleProgress,
   type ModuleProgress,
 } from "@/lib/progress";
+import { getTrackByLevel } from "@/lib/tracks";
 import { Topbar } from "./Topbar";
 import { SidebarModuleCheckpoint } from "./CheckpointMeter";
 import { ChessBoard } from "./ChessBoard";
@@ -689,6 +690,8 @@ export function LessonWorkspace({
     </div>
   );
 
+  const currentTrack = getTrackByLevel(course.level);
+
   return (
     <>
       <Topbar
@@ -696,8 +699,8 @@ export function LessonWorkspace({
         brandHref="/"
         navAriaLabel="Workbench"
         navItems={[
-          { label: "All Levels", href: "/" },
-          { label: course.levelLabel, href: "/#curriculum" },
+          { label: "All Tracks", href: "/#tracks" },
+          { label: `${course.levelLabel} Roadmap`, href: `/tracks/${currentTrack.slug}` },
           ...(prevModule
             ? [{ label: "Prev Module", href: `/courses/${course.id}/${prevModule.moduleId}` }]
             : []),
@@ -741,7 +744,13 @@ export function LessonWorkspace({
               )}
             </button>
 
-            <span className="meta-chip blue hidden sm:inline-flex">{course.levelLabel}</span>
+            <Link
+              href={`/tracks/${currentTrack.slug}`}
+              className="meta-chip blue hidden hover:no-underline sm:inline-flex"
+              title={`View ${course.levelLabel} Roadmap`}
+            >
+              {course.levelLabel}
+            </Link>
             <Link
               href={`/courses/${course.id}`}
               className="font-mono-tech hidden truncate text-xs font-bold text-[var(--fg2)] hover:text-[var(--ink-900)] sm:inline"
