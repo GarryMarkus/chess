@@ -29,6 +29,7 @@ export function HomePuzzleWidget({
   const [lastMove, setLastMove] = useState<{ from: string; to: string } | null>(
     null
   );
+  const [wrongMoveCount, setWrongMoveCount] = useState(0);
 
   const selectPuzzle = (nextIdx: number) => {
     const p = positions[nextIdx];
@@ -73,6 +74,7 @@ export function HomePuzzleWidget({
 
     if (matchingLines.length === 0) {
       setStatus("wrong");
+      setWrongMoveCount((c) => c + 1);
       setMessage(`Not ${move.san} — inspect the tactical motif and try again.`);
       return;
     }
@@ -166,6 +168,7 @@ export function HomePuzzleWidget({
             lastMove={lastMove}
             csl={hintHighlight}
             feedbackState={status}
+            wrongMoveCount={wrongMoveCount}
             maxSizePx={292}
           />
         </div>
