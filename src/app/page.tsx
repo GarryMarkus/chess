@@ -60,8 +60,8 @@ export default function HomePage() {
         {/* Airy Centered Hero Floating Directly Over Cosmos Backdrop */}
         <section className="hero-stage px-4 pb-6 pt-7 sm:px-6 sm:pb-8 sm:pt-9">
           <div className="relative z-10 mx-auto max-w-[740px] text-center">
-            <p className="font-mono-tech mb-2.5 text-[11px] font-bold uppercase tracking-widest text-[var(--fg3)]">
-              {totalReadyModules} live modules · 123 endgame studies · 4 skill tiers
+            <p className="font-mono-tech mb-2.5 text-[11px] font-bold uppercase tracking-wider text-[var(--fg3)]">
+              {totalReadyModules} live modules · 123 endgames · 4 tiers
             </p>
 
             <h1 className="font-mono-tech text-[1.8rem] font-bold leading-[1.18] tracking-tight text-[var(--ink-900)] sm:text-[2.45rem]">
