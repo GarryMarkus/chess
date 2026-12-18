@@ -45,7 +45,7 @@ export default async function TrackPage({
             alt=""
             aria-hidden="true"
           />
-          <span>chess.courses</span>
+          <span>chess</span>
         </Link>
 
         <CommandPaletteButton
