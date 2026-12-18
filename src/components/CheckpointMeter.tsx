@@ -51,23 +51,17 @@ export function HeroResumeLine({
   }
 
   return (
-    <div className="mt-4 flex flex-wrap items-center justify-center gap-x-2.5 gap-y-1 font-mono-tech text-xs text-[var(--fg2)]">
+    <div className="mt-4 flex flex-col items-center justify-center gap-1 font-mono-tech text-xs text-[var(--fg2)] sm:flex-row sm:gap-2">
       <span className="inline-flex items-center gap-1.5 text-[var(--fg3)]">
         <span className="status-dot" />
-        Continue:
+        Continue ({completedCount}/{totalReady}):
       </span>
       <Link
         href={activeHref}
-        className="max-w-[320px] truncate font-bold text-[var(--ink-900)] hover:text-[var(--blue)] hover:underline sm:max-w-none"
+        className="max-w-[310px] truncate font-bold text-[var(--ink-900)] hover:text-[var(--blue)] hover:underline sm:max-w-[360px]"
       >
         {activeTitle}
       </Link>
-      <span aria-hidden="true" className="text-[var(--fg3)]">
-        ·
-      </span>
-      <span className="text-[var(--fg3)]">
-        {completedCount}/{totalReady} completed
-      </span>
     </div>
   );
 }
