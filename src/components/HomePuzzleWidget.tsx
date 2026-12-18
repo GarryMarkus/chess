@@ -11,6 +11,33 @@ function stripCheck(san: string): string {
   return san.replace(/[+#!?]+$/g, "");
 }
 
+function shortChapterLabel(title: string): string {
+  return title.replace(/^Chapter\s+\d+\s*:\s*/i, "").trim() || title;
+}
+
+function formatMovePairs(sans: string[], startTurn: "w" | "b"): string {
+  if (sans.length === 0) return startTurn === "w" ? "1. ..." : "1... ...";
+  const parts: string[] = [];
+  let moveNum = 1;
+  let i = 0;
+
+  if (startTurn === "b") {
+    parts.push(`${moveNum}... ${sans[0]}`);
+    i = 1;
+    moveNum += 1;
+  }
+
+  while (i < sans.length) {
+    const white = sans[i];
+    const black = sans[i + 1];
+    parts.push(black ? `${moveNum}. ${white} ${black}` : `${moveNum}. ${white}`);
+    i += 2;
+    moveNum += 1;
+  }
+
+  return parts.join("  ");
+}
+
 export function HomePuzzleWidget({
   positions,
 }: {
@@ -96,14 +123,14 @@ export function HomePuzzleWidget({
     if (nextSans.length >= chosenLine.length) {
       setPlayedSans(nextSans);
       setStatus("correct");
-      setMessage(`Solved (${chosenLine.join(" ")})!`);
+      setMessage(`Solved — ${chosenLine.join(" ")}.`);
       return;
     }
 
     const replySan = chosenLine[nextSans.length];
     setPlayedSans(nextSans);
     setStatus("neutral");
-    setMessage(`Good move (${played.san})! Opponent responds...`);
+    setMessage(`Good move (${played.san})! Waiting for reply...`);
 
     window.setTimeout(() => {
       try {
@@ -117,7 +144,7 @@ export function HomePuzzleWidget({
 
         if (afterReply.length >= chosenLine.length) {
           setStatus("correct");
-          setMessage(`Solved (${chosenLine.join(" ")})!`);
+          setMessage(`Solved — ${chosenLine.join(" ")}.`);
         } else {
           setMessage(
             `Continue for ${replyBoard.turn() === "w" ? "White" : "Black"}.`
@@ -144,114 +171,148 @@ export function HomePuzzleWidget({
     }
   }
 
+  const sideLabel = puzzle.sideToMove === "w" ? "White to move" : "Black to move";
+  const accentColor =
+    status === "correct"
+      ? "var(--green)"
+      : status === "wrong"
+        ? "var(--red)"
+        : "var(--blue)";
+
   return (
-    <div
-      className="glass-panel mx-auto w-full max-w-[396px] overflow-hidden rounded-2xl border p-3.5 sm:p-4"
-      style={{
-        borderColor: "var(--border)",
-      }}
-    >
-      {/* Clean Lesson Heading & Exercise Switcher (No Clutter Pills) */}
-      <div className="mb-2.5 flex items-start justify-between gap-2">
-        <div className="min-w-0">
-          <h2 className="font-mono-tech truncate text-sm font-bold text-[var(--ink-900)]">
+    <div className="hero-triptych">
+      {/* Left Wing: 01 / Position Index Ledger */}
+      <aside className="hero-triptych-wing hero-triptych-index" aria-label="Featured lesson positions">
+        <div className="hero-wing-label">
+          <span>01</span>
+          <span className="text-white/25">/</span>
+          <span>POSITIONS</span>
+        </div>
+
+        {/* Desktop: Vertical Hairline Ledger · Mobile: Compact Horizontal Tabs */}
+        <div className="hero-index-list">
+          {positions.map((p, i) => {
+            const active = i === idx;
+            return (
+              <button
+                key={p.id}
+                type="button"
+                aria-pressed={active}
+                onClick={() => selectPuzzle(i)}
+                className={`hero-index-row${active ? " is-active" : ""}`}
+              >
+                <span className="hero-index-num">0{i + 1}</span>
+                <span className="hero-index-body">
+                  <span className="hero-index-title">
+                    {shortChapterLabel(p.moduleTitle)}
+                  </span>
+                  <span className="hero-index-meta">
+                    {p.sideToMove === "w" ? "White" : "Black"} to move
+                  </span>
+                </span>
+              </button>
+            );
+          })}
+        </div>
+
+        <p className="hero-index-tip">
+          Play directly on the board. Right-click squares or drag to draw arrows.
+        </p>
+      </aside>
+
+      {/* Center Stage: Bare Floating Wooden Chessboard */}
+      <div className="hero-triptych-board">
+        <span className="hero-board-coord hero-board-coord-tl" aria-hidden="true">
+          {puzzle.sideToMove === "w" ? "a8" : "h1"}
+        </span>
+        <div className="hero-board-frame">
+          <ChessBoard
+            fen={fen}
+            orientation={puzzle.sideToMove}
+            interactive={status !== "correct"}
+            onMove={handleMove}
+            lastMove={lastMove}
+            csl={hintHighlight}
+            feedbackState={status}
+            wrongMoveCount={wrongMoveCount}
+            maxSizePx={388}
+          />
+        </div>
+        <span className="hero-board-coord hero-board-coord-br" aria-hidden="true">
+          {puzzle.sideToMove === "w" ? "h1" : "a8"}
+        </span>
+      </div>
+
+      {/* Right Wing: 02 / Tournament Scoresheet & Actions */}
+      <aside className="hero-triptych-wing hero-triptych-ledger" aria-label="Active position details">
+        <div className="hero-wing-label">
+          <span>02</span>
+          <span className="text-white/25">/</span>
+          <span>SCORESHEET</span>
+        </div>
+
+        <div className="min-w-0 space-y-1">
+          <h2 className="font-mono-tech text-[15px] font-bold leading-snug text-[var(--ink-900)]">
             <Link
               href={puzzle.lessonHref}
-              className="text-[var(--ink-900)] hover:text-[var(--blue)] hover:underline"
+              className="text-[var(--ink-900)] transition-colors hover:text-[var(--blue)] hover:no-underline"
             >
               {puzzle.moduleTitle}
             </Link>
           </h2>
-          <p className="font-mono-tech truncate text-[11px] text-[var(--fg3)]">
-            {puzzle.exerciseTitle}
+          <p className="font-mono-tech text-[11px] uppercase tracking-[0.06em] text-[var(--fg3)]">
+            {sideLabel}
           </p>
         </div>
 
-        <div className="flex shrink-0 items-center gap-1">
-          {positions.map((p, i) => (
-            <button
-              key={p.id}
-              type="button"
-              onClick={() => selectPuzzle(i)}
-              aria-label={`Lesson preview ${i + 1}: ${p.moduleTitle}`}
-              className={`font-mono-tech rounded border px-1.5 py-0.5 text-[10px] font-bold transition-colors ${
-                i === idx
-                  ? "border-[var(--ink-900)] bg-[var(--ink-900)] text-[var(--fg-inv)]"
-                  : "border-[var(--border)] bg-[var(--elevated)] text-[var(--fg2)] hover:bg-[var(--hover)]"
-              }`}
-            >
-              0{i + 1}
-            </button>
-          ))}
-        </div>
-      </div>
-
-      {/* Interactive Walnut Chessboard */}
-      <ChessBoard
-        fen={fen}
-        orientation={puzzle.sideToMove}
-        interactive={status !== "correct"}
-        onMove={handleMove}
-        lastMove={lastMove}
-        csl={hintHighlight}
-        feedbackState={status}
-        wrongMoveCount={wrongMoveCount}
-        maxSizePx={364}
-      />
-
-      {/* Slim Feedback Line */}
-      <div
-        className="mt-2.5 rounded-lg border px-2.5 py-2 text-[11.5px] leading-snug"
-        style={{
-          borderColor:
-            status === "correct"
-              ? "var(--green)"
-              : status === "wrong"
-                ? "var(--red)"
-                : "var(--divider)",
-          backgroundColor:
-            status === "correct"
-              ? "var(--green-soft)"
-              : status === "wrong"
-                ? "var(--red-soft)"
-                : "var(--elevated)",
-          color: "var(--fg1)",
-        }}
-      >
-        {message}
-      </div>
-
-      {/* Controls */}
-      <div className="mt-2.5 flex items-center justify-between gap-2">
-        <div className="flex items-center gap-1.5">
-          <button
-            type="button"
-            disabled={status === "correct"}
-            onClick={() => setHintOn(true)}
-            className="btn-secondary h-8 px-2.5 text-xs disabled:opacity-45"
-          >
-            <Lightbulb className="h-3.5 w-3.5" />
-            Hint
-          </button>
-          <button
-            type="button"
-            onClick={() => selectPuzzle(idx)}
-            className="btn-secondary h-8 px-2.5 text-xs"
-          >
-            <RotateCcw className="h-3.5 w-3.5" />
-            Reset
-          </button>
-        </div>
-
-        <Link
-          href={puzzle.lessonHref}
-          className="btn-primary-dark h-8 px-3 text-xs"
+        {/* Hairline Status / Prompt Note */}
+        <div
+          className="hero-ledger-prompt"
+          style={{ borderInlineStartColor: accentColor }}
         >
-          <BookOpen className="h-3.5 w-3.5" />
-          <span>Go to Lesson</span>
-          <ArrowRight className="h-3.5 w-3.5" />
-        </Link>
-      </div>
+          {message}
+        </div>
+
+        {/* Live Algebraic Scoresheet Line */}
+        <div className="hero-scoresheet-line" aria-live="polite">
+          <span className="hero-scoresheet-tag">LINE</span>
+          <span className="hero-scoresheet-moves">
+            {formatMovePairs(playedSans, puzzle.sideToMove)}
+          </span>
+        </div>
+
+        {/* Clean Unwrapped Action Row */}
+        <div className="hero-ledger-actions">
+          <div className="flex items-center gap-1.5">
+            <button
+              type="button"
+              disabled={status === "correct"}
+              onClick={() => setHintOn(true)}
+              className="btn-secondary h-8 px-2.5 text-[11.5px] whitespace-nowrap disabled:opacity-45"
+            >
+              <Lightbulb className="h-3.5 w-3.5" />
+              Hint
+            </button>
+            <button
+              type="button"
+              onClick={() => selectPuzzle(idx)}
+              className="btn-secondary h-8 px-2.5 text-[11.5px] whitespace-nowrap"
+            >
+              <RotateCcw className="h-3.5 w-3.5" />
+              Reset
+            </button>
+          </div>
+
+          <Link
+            href={puzzle.lessonHref}
+            className="btn-primary-dark h-8 w-full px-3 text-[11.5px] whitespace-nowrap sm:w-auto lg:w-full"
+          >
+            <BookOpen className="h-3.5 w-3.5 shrink-0" />
+            <span>Open Lesson</span>
+            <ArrowRight className="h-3.5 w-3.5 shrink-0" />
+          </Link>
+        </div>
+      </aside>
     </div>
   );
 }
