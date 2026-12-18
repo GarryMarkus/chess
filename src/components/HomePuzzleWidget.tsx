@@ -3,7 +3,7 @@
 import React, { useEffect, useState } from "react";
 import Link from "next/link";
 import { Chess } from "chess.js";
-import { ArrowRight, BookOpen, Lightbulb, RotateCcw } from "lucide-react";
+import { ArrowRight, BookOpen, ChevronRight, Lightbulb, RotateCcw } from "lucide-react";
 import type { FeaturedLessonPosition } from "@/lib/types";
 import { ChessBoard } from "./ChessBoard";
 
@@ -172,6 +172,7 @@ export function HomePuzzleWidget({
   }
 
   const sideLabel = puzzle.sideToMove === "w" ? "White to move" : "Black to move";
+  const displayMessage = message.replace(/\b(White|Black)\s+to\s+move\.\s*/gi, "").trim();
   const accentColor =
     status === "correct"
       ? "var(--green)"
@@ -185,7 +186,7 @@ export function HomePuzzleWidget({
       <aside className="hero-triptych-wing hero-triptych-index" aria-label="Featured lesson positions">
         <div className="hero-wing-label">
           <span>01</span>
-          <span className="text-white/25">/</span>
+          <span className="hero-wing-sep">/</span>
           <span>POSITIONS</span>
         </div>
 
@@ -207,52 +208,61 @@ export function HomePuzzleWidget({
                     {shortChapterLabel(p.moduleTitle)}
                   </span>
                   <span className="hero-index-meta">
+                    <span
+                      className={`hero-turn-swatch${p.sideToMove === "w" ? " is-white" : " is-black"}`}
+                      aria-hidden="true"
+                    />
                     {p.sideToMove === "w" ? "White" : "Black"} to move
                   </span>
                 </span>
+                <ChevronRight className="hero-index-arrow" aria-hidden="true" />
               </button>
             );
           })}
         </div>
 
         <p className="hero-index-tip">
-          Play directly on the board. Right-click squares or drag to draw arrows.
+          Move pieces directly on the board. Right-click to highlight or draw arrows.
         </p>
       </aside>
 
-      {/* Center Stage: Bare Floating Wooden Chessboard */}
+      {/* Center Stage: Sculpted Gallery Chessboard */}
       <div className="hero-triptych-board">
-        <span className="hero-board-coord hero-board-coord-tl" aria-hidden="true">
-          {puzzle.sideToMove === "w" ? "a8" : "h1"}
-        </span>
-        <div className="hero-board-frame">
-          <ChessBoard
-            fen={fen}
-            orientation={puzzle.sideToMove}
-            interactive={status !== "correct"}
-            onMove={handleMove}
-            lastMove={lastMove}
-            csl={hintHighlight}
-            feedbackState={status}
-            wrongMoveCount={wrongMoveCount}
-            maxSizePx={388}
-          />
+        <div className="hero-board-meta hero-board-meta-top" aria-hidden="true">
+          <span>{puzzle.sideToMove === "w" ? "a8" : "h1"}</span>
+          <span>{puzzle.sideToMove === "w" ? "h8" : "a1"}</span>
         </div>
-        <span className="hero-board-coord hero-board-coord-br" aria-hidden="true">
-          {puzzle.sideToMove === "w" ? "h1" : "a8"}
-        </span>
+        <div className="hero-board-frame">
+          <div className="hero-board-inner">
+            <ChessBoard
+              fen={fen}
+              orientation={puzzle.sideToMove}
+              interactive={status !== "correct"}
+              onMove={handleMove}
+              lastMove={lastMove}
+              csl={hintHighlight}
+              feedbackState={status}
+              wrongMoveCount={wrongMoveCount}
+              maxSizePx={392}
+            />
+          </div>
+        </div>
+        <div className="hero-board-meta hero-board-meta-bottom" aria-hidden="true">
+          <span>{puzzle.sideToMove === "w" ? "a1" : "h8"}</span>
+          <span>{puzzle.sideToMove === "w" ? "h1" : "a8"}</span>
+        </div>
       </div>
 
       {/* Right Wing: 02 / Tournament Scoresheet & Actions */}
       <aside className="hero-triptych-wing hero-triptych-ledger" aria-label="Active position details">
         <div className="hero-wing-label">
           <span>02</span>
-          <span className="text-white/25">/</span>
+          <span className="hero-wing-sep">/</span>
           <span>SCORESHEET</span>
         </div>
 
-        <div className="min-w-0 space-y-1">
-          <h2 className="font-mono-tech text-[15px] font-bold leading-snug text-[var(--ink-900)]">
+        <div className="hero-ledger-head">
+          <h2 className="font-mono-tech text-[15.5px] font-bold leading-snug tracking-[-0.02em] text-[var(--ink-900)]">
             <Link
               href={puzzle.lessonHref}
               className="text-[var(--ink-900)] transition-colors hover:text-[var(--blue)] hover:no-underline"
@@ -260,8 +270,12 @@ export function HomePuzzleWidget({
               {puzzle.moduleTitle}
             </Link>
           </h2>
-          <p className="font-mono-tech text-[11px] uppercase tracking-[0.06em] text-[var(--fg3)]">
-            {sideLabel}
+          <p className="mt-1.5 flex items-center gap-2 font-mono-tech text-[11px] uppercase tracking-[0.08em] text-[var(--fg2)]">
+            <span
+              className={`hero-turn-swatch${puzzle.sideToMove === "w" ? " is-white" : " is-black"}`}
+              aria-hidden="true"
+            />
+            <span>{sideLabel}</span>
           </p>
         </div>
 
@@ -270,10 +284,10 @@ export function HomePuzzleWidget({
           className="hero-ledger-prompt"
           style={{ borderInlineStartColor: accentColor }}
         >
-          {message}
+          {displayMessage}
         </div>
 
-        {/* Live Algebraic Scoresheet Line */}
+        {/* Recessed Algebraic Scoresheet Readout */}
         <div className="hero-scoresheet-line" aria-live="polite">
           <span className="hero-scoresheet-tag">LINE</span>
           <span className="hero-scoresheet-moves">
@@ -281,35 +295,32 @@ export function HomePuzzleWidget({
           </span>
         </div>
 
-        {/* Clean Unwrapped Action Row */}
+        {/* Aligned Action Grid — Secondary Brass Accent Keeps Continue Learning Dominant */}
         <div className="hero-ledger-actions">
-          <div className="flex items-center gap-1.5">
+          <div className="grid w-full grid-cols-2 gap-2">
             <button
               type="button"
               disabled={status === "correct"}
               onClick={() => setHintOn(true)}
-              className="btn-secondary h-8 px-2.5 text-[11.5px] whitespace-nowrap disabled:opacity-45"
+              className="hero-ctrl-btn"
             >
-              <Lightbulb className="h-3.5 w-3.5" />
-              Hint
+              <Lightbulb className="h-3.5 w-3.5 shrink-0" />
+              <span>Hint</span>
             </button>
             <button
               type="button"
               onClick={() => selectPuzzle(idx)}
-              className="btn-secondary h-8 px-2.5 text-[11.5px] whitespace-nowrap"
+              className="hero-ctrl-btn"
             >
-              <RotateCcw className="h-3.5 w-3.5" />
-              Reset
+              <RotateCcw className="h-3.5 w-3.5 shrink-0" />
+              <span>Reset</span>
             </button>
           </div>
 
-          <Link
-            href={puzzle.lessonHref}
-            className="btn-primary-dark h-8 w-full px-3 text-[11.5px] whitespace-nowrap sm:w-auto lg:w-full"
-          >
+          <Link href={puzzle.lessonHref} className="hero-lesson-btn">
             <BookOpen className="h-3.5 w-3.5 shrink-0" />
             <span>Open Lesson</span>
-            <ArrowRight className="h-3.5 w-3.5 shrink-0" />
+            <ArrowRight className="hero-lesson-arrow h-3.5 w-3.5 shrink-0" />
           </Link>
         </div>
       </aside>
