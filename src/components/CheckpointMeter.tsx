@@ -6,66 +6,6 @@ import { loadAllProgress, loadModuleProgress, moduleStorageKey } from "@/lib/pro
 
 const PROGRESS_EVENT = "chess-courses:progress";
 
-/**
- * Minimal monospace inline resume line floating cleanly below the centered hero CTAs.
- */
-export function HeroResumeLine({
-  tracks,
-  totalReady,
-  latestHref,
-  latestTitle,
-}: {
-  tracks: { id: string; readyModules: { moduleId: string; title: string }[] }[];
-  totalReady: number;
-  latestHref: string;
-  latestTitle: string;
-}) {
-  const [allProgress, setAllProgress] = useState<ReturnType<typeof loadAllProgress>>({});
-
-  useEffect(() => {
-    const sync = () => setAllProgress(loadAllProgress());
-    sync();
-    window.addEventListener(PROGRESS_EVENT, sync);
-    window.addEventListener("storage", sync);
-    return () => {
-      window.removeEventListener(PROGRESS_EVENT, sync);
-      window.removeEventListener("storage", sync);
-    };
-  }, []);
-
-  const completedCount = Object.values(allProgress).filter((p) => p.completed).length;
-
-  let activeHref = latestHref;
-  let activeTitle = latestTitle;
-  let bestUpdatedAt = 0;
-
-  for (const track of tracks) {
-    for (const mod of track.readyModules) {
-      const entry = allProgress[moduleStorageKey(track.id, mod.moduleId)];
-      if (entry && entry.updatedAt > bestUpdatedAt) {
-        bestUpdatedAt = entry.updatedAt;
-        activeHref = `/courses/${track.id}/${mod.moduleId}`;
-        activeTitle = mod.title;
-      }
-    }
-  }
-
-  return (
-    <div className="mt-4 flex flex-col items-center justify-center gap-1 font-mono-tech text-xs text-[var(--fg2)] sm:flex-row sm:gap-2">
-      <span className="inline-flex items-center gap-1.5 text-[var(--fg3)]">
-        <span className="status-dot" />
-        Continue ({completedCount}/{totalReady}):
-      </span>
-      <Link
-        href={activeHref}
-        className="max-w-[310px] truncate font-bold text-[var(--ink-900)] hover:text-[var(--blue)] hover:underline sm:max-w-[360px]"
-      >
-        {activeTitle}
-      </Link>
-    </div>
-  );
-}
-
 export function SidebarModuleCheckpoint({
   courseId,
   moduleId,
