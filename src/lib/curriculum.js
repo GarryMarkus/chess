@@ -645,15 +645,14 @@ export function getFeaturedLessonPositions() {
         const detail = getModuleDetail(t.courseId, t.moduleId);
         if (!detail)
             continue;
-        const ex = detail.exerciseGames[t.exerciseIdx] ||
-            detail.exerciseGames.find((g) => g.acceptedLines.length > 0 || g.moves.length > 0);
+        const ex = detail.exerciseGames[t.exerciseIdx]?.moves.length
+            ? detail.exerciseGames[t.exerciseIdx]
+            : detail.exerciseGames.find((g) => g.moves.length > 0);
         if (!ex)
             continue;
-        const lines = ex.acceptedLines.length > 0
-            ? ex.acceptedLines
-            : [ex.moves.map((m) => m.san)].filter((l) => l.length > 0);
-        if (lines.length === 0)
-            continue;
+        // Preview the PGN mainline. Workbook diagrams can include unrelated examples
+        // and annotated variations can demonstrate losing moves.
+        const lines = [ex.moves.map((m) => m.san)];
         featured.push({
             id: `${detail.course.id}-${detail.module.moduleId}-${ex.id}`,
             courseId: detail.course.id,
