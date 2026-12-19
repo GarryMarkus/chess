@@ -1099,12 +1099,6 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
                     <div className="flex items-center gap-1.5">
                       <button type="button" onClick={() => {
                 setIsAutoPlaying(false);
-                goStart();
-            }} aria-label="Start position" className="fanout-btn-secondary cb-icon-btn h-8 w-8">
-                        <ChevronFirst className="h-4 w-4"/>
-                      </button>
-                      <button type="button" onClick={() => {
-                setIsAutoPlaying(false);
                 stepPrev();
             }} aria-label="Previous move" className="fanout-btn-secondary cb-icon-btn h-8 w-8">
                         <ChevronLeft className="h-4 w-4"/>
@@ -1127,15 +1121,15 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
                         Next
                         <ChevronRight className="h-4 w-4"/>
                       </button>
-                      <button type="button" onClick={() => {
-                setIsAutoPlaying(false);
-                goEnd();
-            }} aria-label="Final position" className="fanout-btn-secondary cb-icon-btn h-8 w-8">
-                        <ChevronLast className="h-4 w-4"/>
-                      </button>
                     </div>
 
                     <details className="study-menu board-menu"><summary>Board</summary><div className="study-menu-content">
+                      <button type="button" onClick={() => { setIsAutoPlaying(false); goStart(); }} className="fanout-btn-secondary">
+                        <ChevronFirst className="h-4 w-4"/> Start position
+                      </button>
+                      <button type="button" onClick={() => { setIsAutoPlaying(false); goEnd(); }} className="fanout-btn-secondary">
+                        <ChevronLast className="h-4 w-4"/> Final position
+                      </button>
                       <span className="font-mono-tech hidden text-[10.5px] text-[var(--fg3)] sm:inline" title="Right-click square to highlight, right-drag for arrow (Shift=Red, Alt=Blue, Ctrl=Yellow)">
                         ←/→ · Space · F
                       </span>
