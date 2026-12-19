@@ -1,4 +1,4 @@
-import { Courier_Prime, JetBrains_Mono } from "next/font/google";
+import { Courier_Prime } from "next/font/google";
 import { assetUrl } from "@/lib/assets";
 import { LandscapeBackground } from "@/components/LandscapeBackground";
 import { BackToTop } from "@/components/BackToTop";
@@ -7,12 +7,7 @@ const courierPrime = Courier_Prime({
     subsets: ["latin"],
     weight: ["400", "700"],
     variable: "--font-courier-prime",
-    display: "swap",
-});
-const jetbrainsMono = JetBrains_Mono({
-    subsets: ["latin"],
-    weight: ["400", "500", "600", "700"],
-    variable: "--font-jetbrains-mono",
+    adjustFontFallback: false,
     display: "swap",
 });
 export const viewport = {
@@ -41,7 +36,7 @@ export const metadata = {
     },
 };
 export default function RootLayout({ children, }) {
-    return (<html lang="en" className={`${courierPrime.variable} ${jetbrainsMono.variable}`}>
+    return (<html lang="en" className={courierPrime.variable}>
       <body>
         <LandscapeBackground />
         {children}

@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { Geist } from "next/font/google";
 import { ArrowDown, ArrowRight } from "lucide-react";
 import { assetUrl } from "@/lib/assets";
 import { getAllCourses, getFeaturedLessonPositions } from "@/lib/curriculum";
@@ -8,15 +7,13 @@ import { CommandPaletteButton } from "@/components/Topbar";
 import { HomePuzzleWidget } from "@/components/HomePuzzleWidget";
 import { CourseHubExplorer } from "@/components/CourseHubExplorer";
 
-const geist = Geist({ subsets: ["latin"] });
-
 export default function HomePage() {
   const courses = getAllCourses();
   const featuredPositions = getFeaturedLessonPositions();
   const firstCourse = courses.find((course) => course.modules.some((mod) => mod.isReady));
 
   return (
-    <main className={`home ${geist.className}`}>
+    <main className="home">
       <header className="home-header">
         <Link className="home-brand" href="/">
           <img width="30" height="30" src={assetUrl("/images/logo-mark.svg")} alt="" />

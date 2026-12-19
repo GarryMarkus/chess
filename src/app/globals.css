@@ -6,9 +6,9 @@
    ========================================================= */
 
 :root {
-  --font-sans: var(--font-courier-prime), "Courier Prime", "Consolas", var(--font-jetbrains-mono), "JetBrains Mono", "Courier New", ui-monospace, SFMono-Regular, Menlo, monospace;
-  --font-mono: "Consolas", var(--font-jetbrains-mono), "JetBrains Mono", var(--font-courier-prime), "Courier Prime", "Courier New", ui-monospace, SFMono-Regular, Menlo, monospace;
-  --font-code: var(--font-jetbrains-mono), "JetBrains Mono", "Consolas", var(--font-courier-prime), "Courier Prime", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-sans: var(--font-courier-prime), "Consolas";
+  --font-mono: "Consolas", var(--font-courier-prime);
+  --font-code: var(--font-mono);
 
   /* Monochrome Black, Charcoal & Crisp White Palette (Frosted Obsidian Glass) */
   --bg: #050505;
