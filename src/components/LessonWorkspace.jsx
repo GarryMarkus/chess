@@ -666,19 +666,7 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
               {module.title}
             </span>
 
-            {/* Quick Prev / Next Module arrows right in the ribbon */}
-            {(prevModule || nextModule) && (<div className="flex items-center gap-1 pl-1">
-                {prevModule ? (<Link href={`/courses/${course.id}/${prevModule.moduleId}`} className="btn-secondary cb-icon-btn h-7 w-7" title={`Previous: ${prevModule.title}`} aria-label={`Previous module: ${prevModule.title}`}>
-                    <ChevronLeft className="h-3.5 w-3.5"/>
-                  </Link>) : (<span className="btn-secondary cb-icon-btn h-7 w-7 opacity-35" aria-hidden="true">
-                    <ChevronLeft className="h-3.5 w-3.5"/>
-                  </span>)}
-                {nextModule ? (<Link href={`/courses/${course.id}/${nextModule.moduleId}`} className="btn-secondary cb-icon-btn h-7 w-7" title={`Next: ${nextModule.title}`} aria-label={`Next module: ${nextModule.title}`}>
-                    <ChevronRight className="h-3.5 w-3.5"/>
-                  </Link>) : (<span className="btn-secondary cb-icon-btn h-7 w-7 opacity-35" aria-hidden="true">
-                    <ChevronRight className="h-3.5 w-3.5"/>
-                  </span>)}
-              </div>)}
+
           </div>
 
           <div className="flex flex-wrap items-center gap-1.5">
@@ -705,6 +693,9 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
                 Exercises ({totalSolved}/{exerciseGames.length})
               </button>)}
 
+            <details className="study-menu">
+              <summary>More</summary>
+              <div className="study-menu-content">
             {hasAnyContent ? (<button type="button" onClick={openSandboxFromCurrent} className={tab === "sandbox" ? "btn-primary-dark h-8 px-2.5 text-xs" : "btn-secondary h-8 px-2.5 text-xs"} title="Open free analysis board from current position">
                 <FlaskConical className="h-3.5 w-3.5"/>
                 Analyze
@@ -730,6 +721,8 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
               </button>)}
 
             <CommandPaletteButton cmdItems={cmdItems} cmdPlaceholder="Jump to any track, chapter, or module..." label="Jump" ariaLabel="Open quick jump palette" iconOnly className="btn-secondary cb-icon-btn h-8 w-8"/>
+              </div>
+            </details>
           </div>
         </div>
 
@@ -1030,7 +1023,7 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
                       </button>
                     </div>)}
 
-                  <span className="meta-chip blue shrink-0">{sideToMoveLabel}</span>
+                  <span className="meta-chip blue shrink-0 study-turn">{sideToMoveLabel}</span>
                 </div>
               </div>
 
@@ -1049,7 +1042,7 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
                 : null} maxSizePx={680}/>)}
 
               {/* Fixed-Height Unified Status / Feedback Strip (Static Across All Modes) */}
-              <div className="flex h-[36px] flex-nowrap items-center justify-between gap-2 rounded-lg border px-3 font-mono-tech text-[11.5px]" style={{
+              <div className={`study-board-status ${tab === "theory" ? "study-status-hidden" : ""} flex h-[36px] flex-nowrap items-center justify-between gap-2 rounded-lg border px-3 font-mono-tech text-[11.5px]`} style={{
             borderColor: tab === "exercises" && puzzleFeedback === "correct"
                 ? "var(--green)"
                 : tab === "exercises" && puzzleFeedback === "wrong"
@@ -1142,7 +1135,7 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
                       </button>
                     </div>
 
-                    <div className="flex items-center gap-1.5">
+                    <details className="study-menu board-menu"><summary>Board</summary><div className="study-menu-content">
                       <span className="font-mono-tech hidden text-[10.5px] text-[var(--fg3)] sm:inline" title="Right-click square to highlight, right-drag for arrow (Shift=Red, Alt=Blue, Ctrl=Yellow)">
                         ←/→ · Space · F
                       </span>
@@ -1150,7 +1143,7 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
                         <RefreshCw className="h-3.5 w-3.5"/>
                         Flip
                       </button>
-                    </div>
+                    </div></details>
                   </>)}
 
                 {tab === "exercises" && activeExGame && (<>
@@ -1229,24 +1222,14 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
 
           {/* RIGHT PANE: Notation Sheet, Commentary, Themes & Scoring Rubric */}
           <aside className="cb-pane-right" aria-label="Notation and Study Commentary">
-            {/* Right-Pane Inspector Tabs */}
-            <div className="mb-3 grid shrink-0 grid-cols-3 gap-1 rounded-lg border p-1" style={{ borderColor: "var(--border)", backgroundColor: "var(--elevated)" }}>
-              <button type="button" onClick={() => setRightPaneTab("notation")} className={`font-mono-tech rounded px-2 py-1.5 text-[11px] font-bold transition-colors ${rightPaneTab === "notation"
-            ? "bg-[var(--ink-900)] text-[var(--fg-inv)]"
-            : "text-[var(--fg2)] hover:bg-[var(--hover)]"}`}>
-                Notation
-              </button>
-              <button type="button" onClick={() => setRightPaneTab("themes")} className={`font-mono-tech rounded px-2 py-1.5 text-[11px] font-bold transition-colors ${rightPaneTab === "themes"
-            ? "bg-[var(--ink-900)] text-[var(--fg-inv)]"
-            : "text-[var(--fg2)] hover:bg-[var(--hover)]"}`}>
-                Themes
-              </button>
-              <button type="button" onClick={() => setRightPaneTab("rubric")} className={`font-mono-tech rounded px-2 py-1.5 text-[11px] font-bold transition-colors ${rightPaneTab === "rubric"
-            ? "bg-[var(--ink-900)] text-[var(--fg-inv)]"
-            : "text-[var(--fg2)] hover:bg-[var(--hover)]"}`}>
-                Rubric
-              </button>
-            </div>
+            <label className="study-view-picker">
+              <span>Reading</span>
+              <select aria-label="Reading section" value={rightPaneTab} onChange={(event) => setRightPaneTab(event.target.value)}>
+                <option value="notation">Notes &amp; moves</option>
+                <option value="themes">Themes</option>
+                <option value="rubric">Progress &amp; scoring</option>
+              </select>
+            </label>
 
             {rightPaneTab === "notation" && (<div className="flex min-h-0 flex-1 flex-col gap-3.5">
                 {tab === "theory" && activeStudyGame && (<>
