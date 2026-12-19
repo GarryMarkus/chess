@@ -1,26 +1,56 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Chess } from "chess.js";
-import { ArrowUpRight, ChevronLeft, ChevronRight, Lightbulb, Puzzle, RotateCcw } from "lucide-react";
+import { ArrowDown, ArrowUpRight, ChevronLeft, ChevronRight, Lightbulb, Puzzle, RotateCcw, X } from "lucide-react";
 import { ChessBoard } from "./ChessBoard";
 
 function twoDigits(number) {
   return String(number).padStart(2, "0");
 }
 
-export function HomePuzzleWidget({ positions }) {
+export function HomePuzzleWidget({ positions, children }) {
+  const [playing, setPlaying] = useState(false);
+  const toggleRef = useRef(null);
+  const restoreFocus = useRef(false);
   const [index, setIndex] = useState(0);
   const puzzle = positions[index];
-  if (!puzzle) return null;
+  useEffect(() => {
+    if (restoreFocus.current) toggleRef.current?.focus({ preventScroll: true });
+  }, [playing]);
+
+  function togglePuzzle() {
+    restoreFocus.current = true;
+    setPlaying((active) => !active);
+  }
+
+  if (!playing || !puzzle) {
+    return (
+      <div className="poster-intro">
+        {children}
+        <div className="poster-actions">
+          <a href="#tracks">
+            Explore tracks <ArrowDown size={16} aria-hidden="true" />
+          </a>
+          {puzzle && (
+            <button type="button" ref={toggleRef} onClick={togglePuzzle}>
+              <Puzzle size={16} aria-hidden="true" /> Play a puzzle
+            </button>
+          )}
+        </div>
+      </div>
+    );
+  }
 
   function changePosition(delta) {
     setIndex((i) => (i + delta + positions.length) % positions.length);
   }
 
   return (
-    <section className="home-puzzle" aria-label="Practice puzzles">
+    <section className="home-puzzle" aria-label="Practice puzzles" onKeyDown={(event) => {
+      if (event.key === "Escape" && !event.defaultPrevented) togglePuzzle();
+    }}>
       <div className="puzzle-picker">
         <Puzzle size={18} aria-hidden="true" />
         <h2>
@@ -42,6 +72,9 @@ export function HomePuzzleWidget({ positions }) {
         <span>{twoDigits(index + 1)} / {twoDigits(positions.length)}</span>
         <button type="button" aria-label="Next puzzle" onClick={() => changePosition(1)}>
           <ChevronRight size={18} />
+        </button>
+        <button type="button" ref={toggleRef} aria-label="Close puzzle" onClick={togglePuzzle}>
+          <X size={18} />
         </button>
       </div>
       <PuzzleBoard key={puzzle.id} puzzle={puzzle} />
