@@ -632,43 +632,29 @@ export function getModuleDetail(courseId, moduleId) {
  */
 export function getFeaturedLessonPositions() {
     const targets = [
-        { courseId: "core-tactical-motifs", moduleId: "Chapter05_Forks", exerciseIdx: 0 },
-        { courseId: "structured-fundamentals-1", moduleId: "Chapter01_Mating_motifs", exerciseIdx: 1 },
-        { courseId: "deep-calculation-training", moduleId: "Chapter01_Dynamic_and_Static_Positions", exerciseIdx: 0 },
-        { courseId: "core-tactical-motifs", moduleId: "Chapter06_Pins", exerciseIdx: 0 },
-        { courseId: "core-tactical-motifs", moduleId: "Chapter07_Skewer", exerciseIdx: 0 },
+        { courseId: "core-tactical-motifs", moduleId: "Chapter05_Forks", exerciseIdx: 0, prompt: "Find the winning fork." },
+        { courseId: "structured-fundamentals-1", moduleId: "Chapter01_Mating_motifs", exerciseIdx: 1, prompt: "Find mate in two." },
+        { courseId: "core-tactical-motifs", moduleId: "Chapter06_Pins", exerciseIdx: 0, prompt: "Pin the rook." },
+        { courseId: "core-tactical-motifs", moduleId: "Chapter07_Skewer", exerciseIdx: 0, prompt: "Skewer the king and rook." },
     ];
     const featured = [];
     for (const t of targets) {
-        if (featured.length >= 4)
-            break;
         const detail = getModuleDetail(t.courseId, t.moduleId);
         if (!detail)
             continue;
-        const ex = detail.exerciseGames[t.exerciseIdx]?.moves.length
-            ? detail.exerciseGames[t.exerciseIdx]
-            : detail.exerciseGames.find((g) => g.moves.length > 0);
-        if (!ex)
+        const ex = detail.exerciseGames[t.exerciseIdx];
+        if (!ex?.moves.length)
             continue;
         // Preview the PGN mainline. Workbook diagrams can include unrelated examples
         // and annotated variations can demonstrate losing moves.
-        const lines = [ex.moves.map((m) => m.san)];
         featured.push({
             id: `${detail.course.id}-${detail.module.moduleId}-${ex.id}`,
-            courseId: detail.course.id,
-            courseTitle: detail.course.title,
-            levelLabel: detail.course.levelLabel,
-            moduleId: detail.module.moduleId,
             moduleTitle: detail.module.title,
             lessonHref: `/courses/${detail.course.id}/${detail.module.moduleId}`,
-            topicHref: `/courses/${detail.course.id}`,
-            exerciseTitle: ex.event || `${detail.module.title} · Exercise`,
             fen: ex.initialFen,
             sideToMove: ex.sideToMove,
-            acceptedLines: lines,
-            prompt: ex.initialComment ||
-                `Find the winning continuation for ${ex.sideToMove === "w" ? "White" : "Black"}.`,
-            points: ex.points,
+            line: ex.moves.map((m) => m.san),
+            prompt: t.prompt,
         });
     }
     return featured;

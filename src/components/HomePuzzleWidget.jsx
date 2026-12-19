@@ -56,7 +56,7 @@ function PuzzleBoard({ puzzle }) {
   const [hint, setHint] = useState(null);
   const [mistakes, setMistakes] = useState(0);
   const [wrong, setWrong] = useState(false);
-  const line = puzzle.acceptedLines[0];
+  const { line } = puzzle;
   const solved = ply === line.length;
   const waiting = !solved && ply % 2 === 1;
   const side = puzzle.sideToMove === "w" ? "White" : "Black";
@@ -122,7 +122,7 @@ function PuzzleBoard({ puzzle }) {
       />
       <div className="puzzle-status" role="status" data-status={status}>
         <strong>{message}</strong>
-        <span>{ply ? line.slice(0, ply).join("  ") : puzzle.prompt.replace(/^[\s\S]*?to move\.\s*/i, "")}</span>
+        <span>{ply ? line.slice(0, ply).join("  ") : puzzle.prompt}</span>
       </div>
       <div className="puzzle-tools">
         <button type="button" disabled={waiting || solved} onClick={showHint}>

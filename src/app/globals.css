@@ -496,6 +496,7 @@ main,
 }
 
 .puzzle-picker select {
+  field-sizing: content;
   width: fit-content;
   max-width: 100%;
   font-size: 16px;
