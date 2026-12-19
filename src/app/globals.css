@@ -324,6 +324,9 @@ main,
   --gold: #ffc44d;
   width: min(88%, 1152px);
   margin-inline: auto;
+  padding-bottom: clamp(36px, 5vw, 72px);
+  /* The tracks move when the board replaces the title. Keep the hero in view. */
+  overflow-anchor: none;
   color: #f7f7fb;
 }
 

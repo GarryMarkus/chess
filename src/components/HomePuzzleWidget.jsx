@@ -17,7 +17,9 @@ export function HomePuzzleWidget({ positions, children }) {
   const [index, setIndex] = useState(0);
   const puzzle = positions[index];
   useEffect(() => {
-    if (restoreFocus.current) toggleRef.current?.focus({ preventScroll: true });
+    if (!restoreFocus.current) return;
+    toggleRef.current?.focus({ preventScroll: true });
+    if (playing) window.scrollTo({ top: 0, behavior: "instant" });
   }, [playing]);
 
   function togglePuzzle() {
