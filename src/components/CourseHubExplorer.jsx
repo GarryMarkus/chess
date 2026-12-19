@@ -1,75 +1,61 @@
-"use client";
 import Link from "next/link";
-import { useMemo } from "react";
+import { ArrowUpRight, Layers } from "lucide-react";
 import { assetUrl } from "@/lib/assets";
-import { TRACK_SPECS } from "@/lib/tracks";
-const TRACK_COVERS = {
-    beginner: {
-        src: "/images/editorial/beginner_kids.webp",
-        alt: "Young players practicing opening moves on a wooden chess set",
-    },
-    intermediate: {
-        src: "/images/editorial/tactics_battery.webp",
-        alt: "Queen and knight attacking formation on a wooden chessboard",
-    },
-    upper_intermediate: {
-        src: "/images/editorial/fundamentals_simul.webp",
-        alt: "Master demonstrating strategic moves over a wooden tournament board",
-    },
-    advanced: {
-        src: "/images/editorial/calculation_street.webp",
-        alt: "Players calculating a complex middlegame position over the board",
-    },
-};
-export function CourseHubExplorer({ courses }) {
-    const trackCards = useMemo(() => {
-        return TRACK_SPECS.map((track, idx) => {
-            const trackCourses = courses.filter((c) => c.level === track.level);
-            const readyCount = trackCourses.reduce((sum, c) => sum + c.modules.filter((m) => m.isReady).length, 0);
-            const isLive = readyCount > 0;
-            const cover = TRACK_COVERS[track.level];
-            const unit = readyCount === 1 ? "Module" : "Modules";
-            const subMap = {
-                intermediate: `Tactics, endgames & master games · ${readyCount} ${unit} Live`,
-                upper_intermediate: `Positional play & opening systems · ${readyCount} ${unit} Live`,
-                advanced: `Dynamic eval & deep calculation · ${readyCount} ${unit} Live`,
-                beginner: "Rules, movement & basic checkmates · Foundations",
-            };
-            return {
-                track,
-                num: String(idx + 1).padStart(2, "0"),
-                sub: subMap[track.level],
-                tag: isLive ? "LIVE" : "QUEUED",
-                cover,
-            };
-        });
-    }, [courses]);
-    return (<>
-      <div id="tracks" className="section-head">
-        <h2>
-          <svg className="ico" viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M12 2 2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
-          </svg>
-          <span>Learning tracks</span>
-        </h2>
-        <span>OPEN TRACK ROADMAP</span>
-      </div>
+import { LEVEL_METADATA } from "@/lib/curriculum";
+import { TRACK_LADDER_ORDER, TRACK_SPECS } from "@/lib/tracks";
 
-      <section className="roadmap-grid" aria-label="Learning Tracks">
-        {trackCards.map(({ track, num, sub, tag, cover }) => (<Link key={track.slug} className="roadmap-card" href={`/tracks/${track.slug}`} data-roadmap-track={track.slug}>
-            <div className="roadmap-cover">
-              <img src={assetUrl(cover.src)} alt={cover.alt}/>
-            </div>
-            <div className="roadmap-foot">
-              <div>
-                <h3 className="roadmap-title">
-                  {num} · {track.title}
-                </h3>
-                <p className="roadmap-sub">{sub}</p>
+const topics = {
+  intermediate: "Tactics, endgames and master games",
+  upper_intermediate: "Positional play and opening principles",
+  advanced: "Dynamic positions and deep calculation",
+  beginner: "Piece movement, rules and basic mates",
+};
+
+export function CourseHubExplorer({ courses }) {
+  const tracks = TRACK_SPECS.map((track) => {
+    const modules = courses
+      .filter((course) => course.level === track.level)
+      .flatMap((course) => course.modules)
+      .filter((mod) => mod.isReady);
+    return { ...track, count: modules.length };
+  });
+  const total = tracks.reduce((sum, track) => sum + track.count, 0);
+
+  return (
+    <section id="tracks" aria-labelledby="tracks-title" className="home-tracks">
+      <div className="tracks-heading">
+        <Layers size={23} aria-hidden="true" />
+        <h2 id="tracks-title">Learning tracks</h2>
+        <span>{total} modules</span>
+      </div>
+      <div className="tracks-grid">
+        {tracks.map(({ slug, level, title, count }) => {
+          const { coverSrc, coverAlt } = LEVEL_METADATA[level];
+          const difficulty = TRACK_LADDER_ORDER.indexOf(slug);
+          return (
+            <Link
+              key={slug}
+              href={`/tracks/${slug}`}
+              className="track-preview"
+              data-roadmap-track={slug}
+            >
+              <img src={assetUrl(coverSrc)} alt={coverAlt} />
+              <div className="track-caption">
+                <div className="track-meta">
+                  <span className="track-difficulty" aria-hidden="true">
+                    {TRACK_LADDER_ORDER.map((step, i) => (
+                      <i key={step} className={i <= difficulty ? "filled" : undefined} />
+                    ))}
+                  </span>
+                  {count ? `${count} ${count === 1 ? "module" : "modules"}` : "Coming soon"}
+                </div>
+                <h3>{title} <ArrowUpRight size={19} aria-hidden="true" /></h3>
+                <p>{topics[level]}</p>
               </div>
-              <span className="tag">{tag}</span>
-            </div>
-          </Link>))}
-      </section>
-    </>);
+            </Link>
+          );
+        })}
+      </div>
+    </section>
+  );
 }

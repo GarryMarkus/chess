@@ -892,122 +892,120 @@ main,
   border-color: var(--blue);
 }
 
-/* Section Title Row on Hub (matches py-aiml .section-head) */
-.section-head {
+/* Homepage learning tracks */
+.home-tracks {
+  scroll-margin-top: 24px;
+  padding-top: 30px;
+  border-top: 1px solid var(--border);
+}
+
+.tracks-heading,
+.track-caption h3,
+.track-meta {
   display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: baseline;
-  margin-bottom: 0.68rem;
-  gap: 0.35rem 0.75rem;
-}
-
-.section-head h2 {
-  display: inline-flex;
   align-items: center;
-  gap: 0.45rem;
-  font-family: var(--font-mono);
-  font-size: 1.15rem;
-  font-weight: 700;
-  color: var(--ink-900);
-  margin: 0;
 }
 
-.section-head > span {
-  font-family: var(--font-mono);
-  font-size: 0.78rem;
-  color: var(--fg3);
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
+.tracks-heading {
+  gap: 12px;
+  margin-bottom: 22px;
 }
 
-/* 4-Track Visual Roadmap Grid (matched pixel-for-pixel to py-aiml) */
-.roadmap-grid {
+.tracks-heading > svg { color: var(--gold); }
+
+.tracks-heading h2 {
+  font-size: clamp(22px, 2.2vw, 30px);
+  font-weight: 660;
+  line-height: 1.2;
+  letter-spacing: -0.04em;
+}
+
+.tracks-heading span {
+  margin-left: auto;
+  color: #c5c6d0;
+  font: 500 12px var(--font-code);
+}
+
+.tracks-grid {
   display: grid;
-  grid-template-columns: 1fr;
-  gap: 0.9rem;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
 }
 
-@media (min-width: 640px) {
-  .roadmap-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-}
-
-.roadmap-card {
-  background-color: var(--surface);
-  background-image: var(--glass-noise);
-  background-repeat: repeat;
-  backdrop-filter: blur(14px) saturate(110%);
-  -webkit-backdrop-filter: blur(14px) saturate(110%);
-  border: 1px solid var(--border);
-  border-radius: var(--r-lg);
-  padding: 0.78rem;
-  box-shadow: var(--glass-highlight), var(--shadow-sm);
-  display: flex;
-  flex-direction: column;
-  gap: 0.62rem;
-  cursor: pointer;
-  text-align: left;
-  color: var(--fg1);
-  text-decoration: none;
-  transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
-}
-
-.roadmap-card:hover {
-  transform: translateY(-2px);
-  box-shadow: var(--shadow-md);
-  border-color: var(--border-strong);
-  text-decoration: none;
-}
-
-.roadmap-card.active-track {
-  border-color: var(--blue);
-  box-shadow: 0 0 0 1px var(--blue), var(--shadow-md);
-}
-
-.roadmap-cover {
-  position: relative;
-  border-radius: var(--r-md);
+.track-preview {
   overflow: hidden;
-  background: #111111;
-  border: 1px solid var(--divider);
-  width: 100%;
-  aspect-ratio: 1014 / 420;
+  border-radius: 15px;
+  border: 1px solid #ffffff26;
+  background: #101119f5;
+  color: var(--fg1);
 }
 
-.roadmap-cover img {
+.track-preview img {
   width: 100%;
-  height: 100%;
+  aspect-ratio: 1.95;
   object-fit: cover;
-  object-position: center 22%;
-  display: block;
-  transition: transform 0.28s ease;
+  object-position: center 29%;
+  filter: saturate(0.72);
+  mask-image: linear-gradient(black 62%, transparent);
+  transition: filter 180ms;
 }
 
-.roadmap-card:hover .roadmap-cover img {
-  transform: scale(1.03);
+.track-preview:hover {
+  border-color: #ffc44d99;
 }
 
-.roadmap-foot {
+.track-preview:hover img {
+  filter: saturate(1);
+}
+
+.track-caption {
+  padding: 0 18px 20px;
+}
+
+.track-meta {
+  gap: 9px;
+  color: var(--gold);
+  font: 500 11px var(--font-code);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.track-difficulty {
   display: flex;
+  align-items: end;
+  gap: 2px;
+  height: 13px;
+}
+
+.track-difficulty i { width: 3px; height: 4px; background: #444551; }
+.track-difficulty i:nth-child(2) { height: 7px; }
+.track-difficulty i:nth-child(3) { height: 10px; }
+.track-difficulty i:nth-child(4) { height: 13px; }
+.track-difficulty .filled { background: currentColor; }
+
+.track-caption h3 {
   justify-content: space-between;
-  align-items: center;
-  gap: 0.5rem;
+  gap: 4px;
+  margin: 9px 0 6px;
+  font-size: clamp(17px, 1.5vw, 21px);
+  font-weight: 630;
+  letter-spacing: -0.035em;
+  line-height: 1.3;
 }
 
-.roadmap-title {
-  font-family: var(--font-mono);
-  font-size: 0.96rem;
-  font-weight: 700;
-  margin: 0;
-  color: var(--ink-900);
+.track-caption h3 svg { flex-shrink: 0; }
+.track-caption p { font-size: 14px; line-height: 1.5; color: #b4b6c3; text-wrap: balance; }
+
+@media (max-width: 1080px) {
+  .tracks-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
-.roadmap-sub {
-  font-size: 0.82rem;
-  color: var(--fg2);
-  margin: 0.2rem 0 0;
+@media (max-width: 570px) {
+  .tracks-grid { grid-template-columns: 1fr; }
+  .track-caption h3 { font-size: 20px; }
+  .track-preview img { aspect-ratio: 2.6; }
+  .tracks-heading { gap: 8px; }
+  .tracks-heading span { font-size: 11px; }
 }
 
 .tag {
