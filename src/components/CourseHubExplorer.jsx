@@ -11,7 +11,7 @@ const topics = {
   beginner: "Piece movement, rules and basic mates",
 };
 
-export function CourseHubExplorer({ courses, children }) {
+export function CourseHubExplorer({ courses }) {
   const tracks = TRACK_SPECS.map((track) => {
     const modules = courses
       .filter((course) => course.level === track.level)
@@ -27,7 +27,6 @@ export function CourseHubExplorer({ courses, children }) {
         <Layers size={23} aria-hidden="true" />
         <h2 id="tracks-title">Learning tracks</h2>
         <span>{total} modules</span>
-        {children}
       </div>
       <div className="tracks-grid">
         {tracks.map(({ slug, level, title, count }) => {

@@ -1,82 +1,60 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useState } from "react";
+import { ArrowRight, ChevronLeft, ChevronRight, Lightbulb, RotateCcw } from "lucide-react";
 import { Chess } from "chess.js";
-import { ArrowDown, ArrowUpRight, ChevronLeft, ChevronRight, Lightbulb, Puzzle, RotateCcw, X } from "lucide-react";
 import { ChessBoard } from "./ChessBoard";
 
-function twoDigits(number) {
-  return String(number).padStart(2, "0");
+function positionTitle(position) {
+  return position.moduleTitle.replace(/^Chapter\s+\d+:\s*/i, "");
 }
 
-export function HomePuzzleWidget({ positions, children }) {
-  const [playing, setPlaying] = useState(false);
-  const toggleRef = useRef(null);
-  const restoreFocus = useRef(false);
+export function HomePuzzleWidget({ positions }) {
   const [index, setIndex] = useState(0);
   const puzzle = positions[index];
-  useEffect(() => {
-    if (!restoreFocus.current) return;
-    toggleRef.current?.focus({ preventScroll: true });
-    if (playing) window.scrollTo({ top: 0, behavior: "instant" });
-  }, [playing]);
-
-  function togglePuzzle() {
-    restoreFocus.current = true;
-    setPlaying((active) => !active);
-  }
-
-  if (!playing || !puzzle) {
-    return (
-      <div className="poster-intro">
-        {children}
-        <div className="poster-actions">
-          <a href="#tracks">
-            Explore tracks <ArrowDown size={16} aria-hidden="true" />
-          </a>
-          {puzzle && (
-            <button type="button" ref={toggleRef} onClick={togglePuzzle}>
-              <Puzzle size={16} aria-hidden="true" /> Play a puzzle
-            </button>
-          )}
-        </div>
-      </div>
-    );
-  }
+  if (!puzzle) return null;
 
   function changePosition(delta) {
     setIndex((i) => (i + delta + positions.length) % positions.length);
   }
 
   return (
-    <section className="home-puzzle" aria-label="Practice puzzles" onKeyDown={(event) => {
-      if (event.key === "Escape" && !event.defaultPrevented) togglePuzzle();
-    }}>
-      <div className="puzzle-picker">
-        <Puzzle size={18} aria-hidden="true" />
-        <h2>
-          <select
-            aria-label="Select puzzle"
-            value={index}
-            onChange={(event) => setIndex(Number(event.target.value))}
+    <section className="home-puzzle" aria-label="Practice puzzles">
+      <div className="position-list">
+        <h2 className="puzzle-label">Practice positions</h2>
+        {positions.map((position, i) => (
+          <button
+            type="button"
+            key={position.id}
+            aria-pressed={i === index}
+            onClick={() => setIndex(i)}
           >
-            {positions.map((position, i) => (
-              <option key={position.id} value={i}>
-                {position.moduleTitle.replace(/^Chapter\s+\d+:\s*/i, "")}
-              </option>
-            ))}
-          </select>
-        </h2>
+            <span className="position-number">{String(i + 1).padStart(2, "0")}</span>
+            <span>
+              {positionTitle(position)}
+              <small>{position.sideToMove === "w" ? "White" : "Black"} to move</small>
+            </span>
+            {i === index && <ChevronRight size={16} aria-hidden="true" />}
+          </button>
+        ))}
+      </div>
+
+      <div className="position-picker">
+        <select
+          aria-label="Select puzzle"
+          value={index}
+          onChange={(event) => setIndex(Number(event.target.value))}
+        >
+          {positions.map((position, i) => (
+            <option key={position.id} value={i}>{i + 1}. {positionTitle(position)}</option>
+          ))}
+        </select>
         <button type="button" aria-label="Previous puzzle" onClick={() => changePosition(-1)}>
           <ChevronLeft size={18} />
         </button>
-        <span>{twoDigits(index + 1)} / {twoDigits(positions.length)}</span>
         <button type="button" aria-label="Next puzzle" onClick={() => changePosition(1)}>
           <ChevronRight size={18} />
-        </button>
-        <button type="button" ref={toggleRef} aria-label="Close puzzle" onClick={togglePuzzle}>
-          <X size={18} />
         </button>
       </div>
       <PuzzleBoard key={puzzle.id} puzzle={puzzle} />
@@ -144,31 +122,41 @@ function PuzzleBoard({ puzzle }) {
 
   return (
     <>
-      <ChessBoard
-        fen={fen}
-        orientation={puzzle.sideToMove}
-        interactive={!waiting && !solved}
-        onMove={handleMove}
-        lastMove={lastMove}
-        csl={hint ? [{ square: hint, color: "Y" }] : []}
-        feedbackState={status}
-        wrongMoveCount={mistakes}
-        maxSizePx={440}
-      />
-      <div className="puzzle-status" role="status" data-status={status}>
-        <strong>{message}</strong>
-        <span>{ply ? line.slice(0, ply).join("  ") : puzzle.prompt}</span>
+      <div className="practice-board">
+        <ChessBoard
+          fen={fen}
+          orientation={puzzle.sideToMove}
+          interactive={!waiting && !solved}
+          onMove={handleMove}
+          lastMove={lastMove}
+          csl={hint ? [{ square: hint, color: "Y" }] : []}
+          feedbackState={status}
+          wrongMoveCount={mistakes}
+          maxSizePx={440}
+        />
       </div>
-      <div className="puzzle-tools">
-        <button type="button" disabled={waiting || solved} onClick={showHint}>
-          <Lightbulb size={16} aria-hidden="true" /> Hint
-        </button>
-        <button type="button" onClick={reset}>
-          <RotateCcw size={15} aria-hidden="true" /> Reset
-        </button>
-        <Link href={puzzle.lessonHref}>
-          Open lesson <ArrowUpRight size={16} aria-hidden="true" />
-        </Link>
+      <div className="puzzle-notes">
+        <h2 className="puzzle-label">Scoresheet</h2>
+        <h3>{puzzle.moduleTitle}</h3>
+        <div className="puzzle-feedback" role="status" data-status={status}>
+          <strong>{message}</strong>
+          <p>{hint ? `Move the piece on ${hint}.` : solved ? "Well played." : puzzle.prompt}</p>
+        </div>
+        <div className="puzzle-line">
+          <span>Moves</span>
+          {ply ? line.slice(0, ply).join("  ") : "—"}
+        </div>
+        <div className="puzzle-tools">
+          <button type="button" disabled={waiting || solved} onClick={showHint}>
+            <Lightbulb size={15} aria-hidden="true" /> Hint
+          </button>
+          <button type="button" onClick={reset}>
+            <RotateCcw size={14} aria-hidden="true" /> Reset
+          </button>
+          <Link href={puzzle.lessonHref}>
+            Open lesson <ArrowRight size={15} aria-hidden="true" />
+          </Link>
+        </div>
       </div>
     </>
   );
