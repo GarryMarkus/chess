@@ -6,7 +6,8 @@
    ========================================================= */
 
 :root {
-  --font-sans: var(--font-courier-prime), "Consolas";
+  --font-sans: "Consolas", var(--font-courier-prime);
+  --font-secondary: var(--font-courier-prime), "Consolas";
   --font-mono: "Consolas", var(--font-courier-prime);
   --font-code: var(--font-mono);
 
@@ -157,6 +158,12 @@ main,
 
 .font-mono-tech {
   font-family: var(--font-mono);
+}
+
+/* Courier Prime is reserved for supporting hierarchy, not reading text. */
+:is(h2, h3, h4, h5, h6), .home-intro p, .track-caption p,
+.position-list small, .study-view-picker > span {
+  font-family: var(--font-secondary);
 }
 
 .glass-panel {
