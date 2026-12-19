@@ -1,240 +1,140 @@
 "use client";
-import React, { useEffect, useState } from "react";
+
 import Link from "next/link";
+import { useEffect, useState } from "react";
 import { Chess } from "chess.js";
-import { ArrowRight, ChevronRight } from "lucide-react";
+import { ArrowUpRight, ChevronLeft, ChevronRight, Lightbulb, Puzzle, RotateCcw } from "lucide-react";
 import { ChessBoard } from "./ChessBoard";
-function stripCheck(san) {
-    return san.replace(/[+#!?]+$/g, "");
-}
-function shortChapterLabel(title) {
-    return title.replace(/^Chapter\s+\d+\s*:\s*/i, "").trim() || title;
-}
-function formatMovePairs(sans, startTurn) {
-    if (sans.length === 0)
-        return startTurn === "w" ? "1. ..." : "1... ...";
-    const parts = [];
-    let moveNum = 1;
-    let i = 0;
-    if (startTurn === "b") {
-        parts.push(`${moveNum}... ${sans[0]}`);
-        i = 1;
-        moveNum += 1;
-    }
-    while (i < sans.length) {
-        const white = sans[i];
-        const black = sans[i + 1];
-        parts.push(black ? `${moveNum}. ${white} ${black}` : `${moveNum}. ${white}`);
-        i += 2;
-        moveNum += 1;
-    }
-    return parts.join("  ");
-}
-export function HomePuzzleWidget({ positions, }) {
-    const [idx, setIdx] = useState(0);
-    const puzzle = positions[idx];
-    const [fen, setFen] = useState(puzzle?.fen || "");
-    const [playedSans, setPlayedSans] = useState([]);
-    const [status, setStatus] = useState("neutral");
-    const [message, setMessage] = useState(puzzle?.prompt || "Play the winning move on the board.");
-    const [hintOn, setHintOn] = useState(false);
-    const [lastMove, setLastMove] = useState(null);
-    const [wrongMoveCount, setWrongMoveCount] = useState(0);
-    const selectPuzzle = (nextIdx) => {
-        const p = positions[nextIdx];
-        if (!p)
-            return;
-        setIdx(nextIdx);
-        setFen(p.fen);
-        setPlayedSans([]);
-        setStatus("neutral");
-        setMessage(p.prompt);
-        setHintOn(false);
-        setLastMove(null);
-    };
-    useEffect(() => {
-        if (!puzzle)
-            return;
-        setFen(puzzle.fen);
-        setPlayedSans([]);
-        setStatus("neutral");
-        setMessage(puzzle.prompt);
-        setHintOn(false);
-        setLastMove(null);
-    }, [puzzle]);
-    if (!puzzle)
-        return null;
-    const handleMove = (move) => {
-        if (status === "correct")
-            return;
-        const stepIdx = playedSans.length;
-        const matchingLines = puzzle.acceptedLines.filter((line) => {
-            if (stepIdx >= line.length)
-                return false;
-            const prefixOk = playedSans.every((prev, i) => stripCheck(line[i]) === stripCheck(prev));
-            return prefixOk && stripCheck(line[stepIdx]) === stripCheck(move.san);
-        });
-        if (matchingLines.length === 0) {
-            setStatus("wrong");
-            setWrongMoveCount((c) => c + 1);
-            setMessage(`Not ${move.san} — inspect the tactical motif and try again.`);
-            return;
-        }
-        const board = new Chess(fen);
-        const played = board.move({
-            from: move.from,
-            to: move.to,
-            promotion: move.promotion,
-        });
-        if (!played)
-            return;
-        const nextSans = [...playedSans, played.san];
-        setFen(board.fen());
-        setLastMove({ from: played.from, to: played.to });
-        setHintOn(false);
-        const chosenLine = matchingLines[0];
-        if (nextSans.length >= chosenLine.length) {
-            setPlayedSans(nextSans);
-            setStatus("correct");
-            setMessage(`Solved — ${chosenLine.join(" ")}.`);
-            return;
-        }
-        const replySan = chosenLine[nextSans.length];
-        setPlayedSans(nextSans);
-        setStatus("neutral");
-        setMessage(`Good move (${played.san})! Waiting for reply...`);
-        window.setTimeout(() => {
-            try {
-                const replyBoard = new Chess(board.fen());
-                const replyObj = replyBoard.move(replySan);
-                if (!replyObj)
-                    return;
-                const afterReply = [...nextSans, replyObj.san];
-                setFen(replyBoard.fen());
-                setLastMove({ from: replyObj.from, to: replyObj.to });
-                setPlayedSans(afterReply);
-                if (afterReply.length >= chosenLine.length) {
-                    setStatus("correct");
-                    setMessage(`Solved — ${chosenLine.join(" ")}.`);
-                }
-                else {
-                    setMessage(`Continue for ${replyBoard.turn() === "w" ? "White" : "Black"}.`);
-                }
-            }
-            catch {
-                // ignore if switched away
-            }
-        }, 700);
-    };
-    let hintHighlight = [];
-    if (hintOn) {
-        const line = puzzle.acceptedLines[0] || [];
-        const nextSan = line[playedSans.length];
-        if (nextSan) {
-            try {
-                const b = new Chess(fen);
-                const mv = b.move(nextSan);
-                if (mv)
-                    hintHighlight = [{ square: mv.from, color: "Y" }];
-            }
-            catch {
-                // ignore
-            }
-        }
-    }
-    const sideLabel = puzzle.sideToMove === "w" ? "White to move" : "Black to move";
-    const displayMessage = message.replace(/\b(White|Black)\s+to\s+move\.\s*/gi, "").trim();
-    const promptColor = status === "correct"
-        ? "var(--green)"
-        : status === "wrong"
-            ? "var(--red)"
-            : "var(--fg-body)";
-    return (<section className="hero-triptych" aria-label="Interactive chess puzzle preview">
-      {/* Left Wing: 01 / Positions (matches py-aiml 01 / LESSONS) */}
-      <aside className="hero-triptych-wing" aria-label="Featured lesson positions">
-        <div className="hero-wing-label">
-          <span className="hero-wing-num">01</span>
-          <span className="hero-wing-sep">/</span>
-          <span>POSITIONS</span>
-        </div>
 
-        <div className="hero-index-list" role="tablist" aria-label="Preview positions">
-          {positions.map((p, i) => {
-            const active = i === idx;
-            return (<button key={p.id} type="button" role="tab" aria-selected={active} onClick={() => selectPuzzle(i)} className={`hero-index-row${active ? " is-active" : ""}`}>
-                <span className="hero-index-num">{String(i + 1).padStart(2, "0")}</span>
-                <span className="hero-index-body">
-                  <span className="hero-index-title">
-                    {shortChapterLabel(p.moduleTitle)}
-                  </span>
-                  <span className="hero-index-meta">
-                    <span className={`hero-turn-swatch${p.sideToMove === "w" ? " is-white" : " is-black"}`} aria-hidden="true"/>
-                    {p.sideToMove === "w" ? "White" : "Black"} to move
-                  </span>
-                </span>
-                {active && (<ChevronRight className="hero-index-arrow" aria-hidden="true"/>)}
-              </button>);
-        })}
-        </div>
+function twoDigits(number) {
+  return String(number).padStart(2, "0");
+}
 
-        <p className="hero-index-tip">
-          Select any position to move pieces directly on the board and verify tactics.
-        </p>
-      </aside>
+export function HomePuzzleWidget({ positions }) {
+  const [index, setIndex] = useState(0);
+  const puzzle = positions[index];
+  if (!puzzle) return null;
 
-      {/* Center Stage: Sculpted Gallery Chessboard (matches py-aiml wb-stage) */}
-      <div className="hero-triptych-board">
-        <div className="hero-stage-card">
-          <ChessBoard fen={fen} orientation={puzzle.sideToMove} interactive={status !== "correct"} onMove={handleMove} lastMove={lastMove} csl={hintHighlight} feedbackState={status} wrongMoveCount={wrongMoveCount} maxSizePx={422}/>
-        </div>
+  function changePosition(delta) {
+    setIndex((i) => (i + delta + positions.length) % positions.length);
+  }
+
+  return (
+    <section className="home-puzzle" aria-label="Practice puzzles">
+      <div className="puzzle-picker">
+        <Puzzle size={18} aria-hidden="true" />
+        <h2>
+          <select
+            aria-label="Select puzzle"
+            value={index}
+            onChange={(event) => setIndex(Number(event.target.value))}
+          >
+            {positions.map((position, i) => (
+              <option key={position.id} value={i}>
+                {position.moduleTitle.replace(/^Chapter\s+\d+:\s*/i, "")}
+              </option>
+            ))}
+          </select>
+        </h2>
+        <button type="button" aria-label="Previous puzzle" onClick={() => changePosition(-1)}>
+          <ChevronLeft size={18} />
+        </button>
+        <span>{twoDigits(index + 1)} / {twoDigits(positions.length)}</span>
+        <button type="button" aria-label="Next puzzle" onClick={() => changePosition(1)}>
+          <ChevronRight size={18} />
+        </button>
       </div>
+      <PuzzleBoard key={puzzle.id} puzzle={puzzle} />
+    </section>
+  );
+}
 
-      {/* Right Wing: 02 / Scoresheet & Actions (matches py-aiml 02 / QUICK CHECK) */}
-      <aside className="hero-triptych-wing" aria-label="Active position details">
-        <div className="hero-wing-label">
-          <span className="hero-wing-num">02</span>
-          <span className="hero-wing-sep">/</span>
-          <span>SCORESHEET</span>
-        </div>
+function PuzzleBoard({ puzzle }) {
+  const [fen, setFen] = useState(puzzle.fen);
+  const [ply, setPly] = useState(0);
+  const [lastMove, setLastMove] = useState(null);
+  const [hint, setHint] = useState(null);
+  const [mistakes, setMistakes] = useState(0);
+  const [wrong, setWrong] = useState(false);
+  const line = puzzle.acceptedLines[0];
+  const solved = ply === line.length;
+  const waiting = !solved && ply % 2 === 1;
+  const side = puzzle.sideToMove === "w" ? "White" : "Black";
 
-        <div className="hero-right-body">
-          <div className="hero-ledger-head">
-            <h2>
-              <Link href={puzzle.lessonHref}>{puzzle.moduleTitle}</Link>
-            </h2>
-            <p className="hero-ledger-side">
-              <span className={`hero-turn-swatch${puzzle.sideToMove === "w" ? " is-white" : " is-black"}`} aria-hidden="true"/>
-              <span>{sideLabel}</span>
-            </p>
-          </div>
+  function reset() {
+    setFen(puzzle.fen);
+    setPly(0);
+    setLastMove(null);
+    setHint(null);
+    setWrong(false);
+  }
 
-          <p className="hero-ledger-prompt" style={{ color: promptColor }}>
-            {displayMessage}
-          </p>
+  // Cancel the pending reply when the user resets or changes positions.
+  useEffect(() => {
+    if (!waiting) return;
+    const timer = window.setTimeout(() => {
+      const board = new Chess(fen);
+      const reply = board.move(line[ply]);
+      setFen(board.fen());
+      setPly(ply + 1);
+      setLastMove({ from: reply.from, to: reply.to });
+    }, 700);
+    return () => window.clearTimeout(timer);
+  }, [fen, line, ply, waiting]);
 
-          <div className="hero-scoresheet-line" aria-live="polite">
-            <span className="hero-scoresheet-tag">LINE</span>
-            <span className="hero-scoresheet-moves">
-              {formatMovePairs(playedSans, puzzle.sideToMove)}
-            </span>
-          </div>
-        </div>
+  function handleMove(move) {
+    if (waiting || solved) return;
+    if (move.san !== line[ply]) {
+      setWrong(true);
+      setMistakes((count) => count + 1);
+      return;
+    }
+    const board = new Chess(fen);
+    board.move(move.san);
+    setFen(board.fen());
+    setPly(ply + 1);
+    setLastMove({ from: move.from, to: move.to });
+    setWrong(false);
+    setHint(null);
+  }
 
-        <div className="hero-ledger-actions">
-          <div className="hero-btn-pair">
-            <button type="button" disabled={status === "correct"} onClick={() => setHintOn(true)} className="hero-ctrl-btn">
-              Hint
-            </button>
-            <button type="button" onClick={() => selectPuzzle(idx)} className="hero-ctrl-btn">
-              Reset
-            </button>
-          </div>
+  function showHint() {
+    const board = new Chess(fen);
+    setHint(board.move(line[ply]).from);
+    setWrong(false);
+  }
 
-          <Link href={puzzle.lessonHref} className="hero-lesson-btn">
-            <span>Open Lesson</span>
-            <ArrowRight className="hero-lesson-arrow h-3.5 w-3.5 shrink-0"/>
-          </Link>
-        </div>
-      </aside>
-    </section>);
+  const status = solved ? "correct" : wrong ? "wrong" : "neutral";
+  const message = solved ? "Solved!" : wrong ? "Try again" : waiting ? "Replying…" : `${side} to move`;
+
+  return (
+    <>
+      <ChessBoard
+        fen={fen}
+        orientation={puzzle.sideToMove}
+        interactive={!waiting && !solved}
+        onMove={handleMove}
+        lastMove={lastMove}
+        csl={hint ? [{ square: hint, color: "Y" }] : []}
+        feedbackState={status}
+        wrongMoveCount={mistakes}
+        maxSizePx={440}
+      />
+      <div className="puzzle-status" role="status" data-status={status}>
+        <strong>{message}</strong>
+        <span>{ply ? line.slice(0, ply).join("  ") : puzzle.prompt.replace(/^[\s\S]*?to move\.\s*/i, "")}</span>
+      </div>
+      <div className="puzzle-tools">
+        <button type="button" disabled={waiting || solved} onClick={showHint}>
+          <Lightbulb size={16} aria-hidden="true" /> Hint
+        </button>
+        <button type="button" onClick={reset}>
+          <RotateCcw size={15} aria-hidden="true" /> Reset
+        </button>
+        <Link href={puzzle.lessonHref}>
+          Open lesson <ArrowUpRight size={16} aria-hidden="true" />
+        </Link>
+      </div>
+    </>
+  );
 }
