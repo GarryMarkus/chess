@@ -276,6 +276,30 @@ export function LandscapeBackground() {
                     ctx.fillRect(px, py, cell, cell);
                 }
             }
+            // Quiet pixel dust and tiny distant galaxies add depth around the edges.
+            for (let i = 0; i < 80; i++) {
+                const x = Math.floor(hash01(i * 53 + 8) * width / cell) * cell;
+                const y = Math.floor(hash01(i * 71 + 9) * height / cell) * cell;
+                ctx.globalAlpha = 0.09;
+                ctx.fillStyle = i % 3 === 0 ? "#a5b4fc" : "#94a3b8";
+                ctx.fillRect(x, y, cell, cell);
+            }
+            for (const [fx, fy] of [[0.08, 0.28], [0.9, 0.66], [0.79, 0.08]]) {
+                const gx = Math.floor(width * fx / cell) * cell;
+                const gy = Math.floor(height * fy / cell) * cell;
+                for (let dx = -5; dx <= 5; dx++) {
+                    const dy = Math.round(dx * 0.4);
+                    ctx.globalAlpha = 0.12;
+                    ctx.fillStyle = "#818cf8";
+                    ctx.fillRect(gx + dx * cell, gy + dy * cell, cell, cell);
+                    if (Math.abs(dx) < 3) {
+                        ctx.fillRect(gx + dx * cell, gy + (dy - 1) * cell, cell, cell);
+                    }
+                }
+                ctx.globalAlpha = 0.3;
+                ctx.fillStyle = "#e0e7ff";
+                ctx.fillRect(gx, gy, cell, cell);
+            }
             // Camera tilt parameters for tilted 3D ecliptic orbits
             const eclipticSquash = 0.44 + Math.sin(timeSec * 0.15) * 0.05 + mouseTiltY;
             const planeRoll = -0.22 + mouseTiltX * 0.45;
