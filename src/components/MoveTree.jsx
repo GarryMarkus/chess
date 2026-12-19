@@ -53,14 +53,14 @@ export function MoveTree({ moves, activeNodeId, onSelectNode, depth = 0, }) {
         const isActive = node.id === activeNodeId;
         const showNum = node.turn === "w" || idx === 0;
         const numPrefix = node.turn === "w" ? `${node.moveNumber}.` : `${node.moveNumber}...`;
-        return (<button key={node.id} ref={isActive ? activeBtnRef : undefined} type="button" onClick={() => onSelectNode(node)} className={`font-mono-tech inline-flex items-baseline rounded px-2 py-0.5 text-left transition-colors ${depth === 0 ? "text-[13px] font-bold" : "text-xs font-bold"} ${isActive
+        return (<button key={node.id} ref={isActive ? activeBtnRef : undefined} type="button" onClick={() => onSelectNode(node)} className={`font-mono-tech inline-flex items-baseline rounded px-2 py-0.5 text-left transition-colors ${depth === 0 ? "text-[16px] font-bold" : "text-[15px] font-bold"} ${isActive
                 ? "cb-move-active bg-[var(--ink-900)] text-[var(--fg-inv)] shadow-sm ring-1 ring-[var(--blue)]/65"
                 : "bg-white/[0.04] text-[var(--ga-fg1)] hover:bg-[var(--ga-hover)]"}`}>
-        {showNum && (<span className={`mr-1 text-[11px] font-normal ${isActive ? "opacity-75" : "text-[var(--ga-fg3)]"}`}>
+        {showNum && (<span className={`mr-1 text-[13px] font-normal ${isActive ? "opacity-75" : "text-[var(--ga-fg3)]"}`}>
             {numPrefix}
           </span>)}
         <span>{node.san}</span>
-        {node.nags.length > 0 && (<span className={`ml-0.5 text-[11px] ${isActive ? "opacity-90" : "text-[var(--ga-accent)]"}`}>
+        {node.nags.length > 0 && (<span className={`ml-0.5 text-[13px] ${isActive ? "opacity-90" : "text-[var(--ga-accent)]"}`}>
             {node.nags.join("")}
           </span>)}
       </button>);
@@ -84,7 +84,7 @@ export function MoveTree({ moves, activeNodeId, onSelectNode, depth = 0, }) {
               {renderMoveBtn(node, idx)}
             </div>
 
-            {paragraphs.length > 0 && (<div className="flex flex-col gap-2 pl-0.5 text-[12.5px] leading-[1.62] text-[var(--fg2)]">
+            {paragraphs.length > 0 && (<div className="flex flex-col gap-2 pl-0.5 text-[16px] leading-[1.75] text-[var(--fg-body)]">
                 {paragraphs.map((p, pIdx) => (<p key={pIdx} className="m-0">
                     {p}
                   </p>))}

@@ -1276,7 +1276,7 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
                       <div className="callout-head" style={{ marginBottom: 0 }}>
                         {activeNode ? `Move ${activeNode.san} Commentary` : "Position Notes"}
                       </div>
-                      <div className="flex flex-col gap-2 text-[12.5px] leading-[1.6] text-[var(--fg-body)]">
+                      <div className="flex flex-col gap-2 text-[16px] leading-[1.75] text-[var(--fg-body)]">
                         {(studyComment || "Step through moves below, click any move in the notation sheet, or drag a piece on the board.")
                     .split(/\n+/)
                     .map((p) => p.trim())
@@ -1334,7 +1334,7 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
 
                     <div className="callout-box flex shrink-0 flex-col gap-2">
                       <div className="callout-head" style={{ marginBottom: 0 }}>Task Prompt</div>
-                      <div className="flex flex-col gap-2 text-[12.5px] leading-[1.6] text-[var(--fg-body)]">
+                      <div className="flex flex-col gap-2 text-[16px] leading-[1.75] text-[var(--fg-body)]">
                         <p className="m-0">
                           {activeExGame.initialComment ||
                     `Find the strongest continuation for ${activeExGame.sideToMove === "w" ? "White" : "Black"}.`}
@@ -1390,7 +1390,7 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
                       <div className="callout-head" style={{ marginBottom: 0 }}>
                         {course.levelLabel} · {course.title}
                       </div>
-                      <p className="m-0 text-[12.5px] leading-[1.6] text-[var(--fg-body)]">
+                      <p className="m-0 text-[16px] leading-[1.75] text-[var(--fg-body)]">
                         {course.description}
                       </p>
                     </div>
@@ -1424,7 +1424,7 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
             {rightPaneTab === "themes" && (<div className="cb-explain-scroll flex min-h-0 flex-1 flex-col gap-4 overflow-y-auto pr-1">
                 <div className="shrink-0 rounded-lg border p-3.5" style={{ borderColor: "var(--divider)", backgroundColor: "var(--elevated)" }}>
                   <div className="mini-label">TOPIC OVERVIEW</div>
-                  <p className="mt-1.5 text-[12.5px] leading-[1.6] text-[var(--fg-body)]">
+                  <p className="mt-1.5 text-[16px] leading-[1.75] text-[var(--fg-body)]">
                     {course.description}
                   </p>
                 </div>
@@ -1432,7 +1432,7 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
                 {overview.length > 0 && (<div className="flex shrink-0 flex-col gap-2">
                     <div className="mini-label">STUDY BRIEF</div>
                     <div className="flex flex-col gap-2">
-                      {overview.map((p, idx) => (<p key={idx} className="m-0 text-[12.5px] leading-[1.6] text-[var(--fg-body)]">
+                      {overview.map((p, idx) => (<p key={idx} className="m-0 text-[16px] leading-[1.75] text-[var(--fg-body)]">
                           {p}
                         </p>))}
                     </div>
@@ -1445,7 +1445,7 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
                           <h3 className="font-mono-tech text-xs font-bold text-[var(--ink-900)]">
                             {t.title}
                           </h3>
-                          <p className="mt-1.5 text-[12.5px] leading-[1.6] text-[var(--fg2)]">
+                          <p className="mt-1.5 text-[16px] leading-[1.75] text-[var(--fg2)]">
                             {t.body}
                           </p>
                         </div>))}

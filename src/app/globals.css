@@ -1845,6 +1845,21 @@ details.module-panel {
   margin: 0;
 }
 
+.cb-pane-right .callout-head,
+.cb-pane-right .mini-label {
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.cb-pane-right h2 {
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+.cb-pane-right p {
+  overflow-wrap: anywhere;
+}
+
 .cb-explain-scroll {
   scrollbar-gutter: stable;
   overscroll-behavior: contain;
