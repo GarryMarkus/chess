@@ -5,6 +5,7 @@ import { useEffect, useState } from "react";
 import { ArrowRight, ChevronLeft, ChevronRight, Lightbulb, RotateCcw } from "lucide-react";
 import { Chess } from "chess.js";
 import { ChessBoard } from "./ChessBoard";
+import { ThemedSelect } from "./ThemedSelect";
 
 function positionTitle(position) {
   return position.moduleTitle.replace(/^Chapter\s+\d+:\s*/i, "");
@@ -41,15 +42,8 @@ export function HomePuzzleWidget({ positions }) {
       </div>
 
       <div className="position-picker">
-        <select
-          aria-label="Select puzzle"
-          value={index}
-          onChange={(event) => setIndex(Number(event.target.value))}
-        >
-          {positions.map((position, i) => (
-            <option key={position.id} value={i}>{i + 1}. {positionTitle(position)}</option>
-          ))}
-        </select>
+        <ThemedSelect label="Select puzzle" value={index} onChange={setIndex}
+          options={positions.map((position, i) => ({ value: i, label: `${i + 1}. ${positionTitle(position)}` }))} />
         <button type="button" aria-label="Previous puzzle" onClick={() => changePosition(-1)}>
           <ChevronLeft size={18} />
         </button>

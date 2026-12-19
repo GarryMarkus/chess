@@ -42,6 +42,7 @@
 
   /* Solar System Cosmic Accents & Semantic States */
   --blue: #fbbf24;
+  --gold: #fbbf24;
   --blue-soft: rgba(251, 191, 36, 0.14);
   --math-blue: #38bdf8;
   --math-soft: rgba(56, 189, 248, 0.1);
@@ -2078,7 +2079,59 @@ details.module-panel {
   border-bottom: 1px solid var(--divider);
   font: 400 13px var(--font-mono);
 }
-.study-view-picker select { color-scheme: dark; background: #181923; padding: 8px; border-radius: 6px; }
+.themed-select { position: relative; min-width: 0; }
+.themed-select-trigger,
+.themed-select-options button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 12px;
+  color: var(--fg1);
+  font: 400 14px/1.4 var(--font-mono);
+  text-align: left;
+  cursor: pointer;
+}
+.themed-select-trigger {
+  background: #12141a;
+  border: 1px solid var(--border-strong);
+  border-radius: 5px;
+}
+.themed-select-trigger > span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.themed-select-trigger svg { flex-shrink: 0; color: var(--gold); }
+.themed-select-trigger[aria-expanded="true"] { border-color: var(--gold); }
+.themed-select-options {
+  position: absolute;
+  z-index: 60;
+  top: calc(100% + 6px);
+  right: 0;
+  width: max-content;
+  min-width: 100%;
+  max-width: min(320px, calc(100vw - 36px));
+  max-height: min(280px, 45dvh);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 5px;
+  background: #111319;
+  border: 1px solid var(--border-strong);
+  border-top: 2px solid var(--gold);
+  border-radius: 5px;
+  box-shadow: 4px 4px 0 #050609, 0 12px 28px #0009;
+}
+.themed-select-options button { border-radius: 3px; }
+.themed-select-options button[aria-checked="true"] { color: var(--gold); background: #d4aa3220; }
+.themed-select-options button:hover,
+.themed-select-options button:focus-visible { background: #ffffff12; outline: 1px solid var(--gold); outline-offset: -1px; }
+.position-picker .themed-select { flex: 1; }
+.position-picker .themed-select button { width: 100%; }
+.position-picker .themed-select-options { left: 0; right: auto; }
+.study-menu summary { list-style: none; background: #12141a; }
+.study-menu summary::-webkit-details-marker { display: none; }
+.study-menu summary::after { content: "⌄"; margin-left: 10px; color: var(--gold); }
+.study-menu[open] > summary { border-color: var(--gold); }
+.study-menu-content { background: #111319; border-radius: 5px; border-top: 2px solid var(--gold); box-shadow: 4px 4px 0 #050609, 0 12px 28px #0009; }
 
 @media (min-width: 1024px) {
   .cb-board-stage { width: min(100%, calc(100dvh - 235px)); }

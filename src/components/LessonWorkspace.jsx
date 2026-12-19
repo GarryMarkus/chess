@@ -10,6 +10,7 @@ import { CommandPaletteButton } from "./Topbar";
 import { SidebarModuleCheckpoint } from "./CheckpointMeter";
 import { ChessBoard } from "./ChessBoard";
 import { MoveTree } from "./MoveTree";
+import { ThemedSelect } from "./ThemedSelect";
 const STANDARD_FEN = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1";
 const LEVEL_GROUPS = [
     { id: "beginner", label: "Level 01 · Beginner" },
@@ -1217,14 +1218,15 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
 
           {/* RIGHT PANE: Notation Sheet, Commentary, Themes & Scoring Rubric */}
           <aside className="cb-pane-right" aria-label="Notation and Study Commentary">
-            <label className="study-view-picker">
+            <div className="study-view-picker">
               <span>Reading</span>
-              <select aria-label="Reading section" value={rightPaneTab} onChange={(event) => setRightPaneTab(event.target.value)}>
-                <option value="notation">Notes &amp; moves</option>
-                <option value="themes">Themes</option>
-                <option value="rubric">Progress &amp; scoring</option>
-              </select>
-            </label>
+              <ThemedSelect label="Reading section" value={rightPaneTab} onChange={setRightPaneTab}
+                options={[
+                  { value: "notation", label: "Notes & moves" },
+                  { value: "themes", label: "Themes" },
+                  { value: "rubric", label: "Progress & scoring" },
+                ]} />
+            </div>
 
             {rightPaneTab === "notation" && (<div className="flex min-h-0 flex-1 flex-col gap-3.5">
                 {tab === "theory" && activeStudyGame && (<>
