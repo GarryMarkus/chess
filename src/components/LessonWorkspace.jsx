@@ -193,7 +193,8 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
     useEffect(() => {
         const onKey = (e) => {
             if (e.target instanceof HTMLInputElement ||
-                e.target instanceof HTMLTextAreaElement) {
+                e.target instanceof HTMLTextAreaElement ||
+                e.target?.closest("select, button, summary, a, [contenteditable='true']")) {
                 return;
             }
             if (e.key.toLowerCase() === "f" && !e.ctrlKey && !e.metaKey && !e.altKey) {
@@ -1118,7 +1119,7 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
                 setIsAutoPlaying(false);
                 stepNext();
             }} aria-label="Next move" className="fanout-btn-primary h-8 px-3 text-xs">
-                        Next
+                        <span className="hidden sm:inline">Next</span>
                         <ChevronRight className="h-4 w-4"/>
                       </button>
                     </div>
