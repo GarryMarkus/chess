@@ -12,7 +12,8 @@ const topics = {
 };
 
 export function CourseHubExplorer({ courses }) {
-  const tracks = TRACK_SPECS.map((track) => {
+  const tracks = TRACK_LADDER_ORDER.map((slug) => {
+    const track = TRACK_SPECS.find((item) => item.slug === slug);
     const modules = courses
       .filter((course) => course.level === track.level)
       .flatMap((course) => course.modules)
