@@ -713,6 +713,11 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
                 Analysis Board
               </button>)}
 
+            {module.pdfHref && (<a href={assetUrl(module.pdfHref)} target="_blank" rel="noopener noreferrer" className="btn-secondary px-3 py-2 text-sm" title="Open this module's PDF in a new tab">
+                <BookOpen className="h-4 w-4" aria-hidden="true"/>
+                Open module PDF
+              </a>)}
+
             {scoring && scoring.maxPoints > 0 && (<span className="meta-chip">
                 {progress.earnedPoints}/{scoring.maxPoints} pts
               </span>)}

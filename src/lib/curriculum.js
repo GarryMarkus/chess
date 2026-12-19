@@ -393,6 +393,9 @@ function buildModuleSummary(publicCourseId, cfg, moduleId, order) {
         diagramCount: diagrams.length,
         maxPoints,
         hasLatexPdf: pdfExists,
+        pdfHref: pdfExists
+            ? "/module-pdfs/" + [path.basename(chaptersBase), moduleId, `${moduleId}_grayscale.pdf`].map(encodeURIComponent).join("/")
+            : null,
     };
 }
 function sanitizeParsedGames(games) {

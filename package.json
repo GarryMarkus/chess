@@ -3,6 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "predev": "node scripts/prepare-pdfs.mjs",
+    "prebuild": "node scripts/prepare-pdfs.mjs",
+    "precheck": "node scripts/prepare-pdfs.mjs",
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
