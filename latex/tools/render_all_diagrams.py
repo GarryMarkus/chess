@@ -127,7 +127,7 @@ def main():
     parser.add_argument("--grayscale", action="store_true", help="Render calibrated high-contrast grayscale diagrams")
     args = parser.parse_args()
 
-    config_file = os.path.join(REPO_ROOT, "templates", "config.json")
+    config_file = os.path.join(LATEX_ROOT, "templates", "config.json")
     with open(config_file, "r", encoding="utf-8") as f:
         config = json.load(f)
 
@@ -146,7 +146,7 @@ def main():
     target_course = args.course
     target_chapter = args.chapter
 
-    chapter_pattern = os.path.join(REPO_ROOT, "chapters", "*", "*")
+    chapter_pattern = os.path.join(LATEX_ROOT, "chapters", "*", "*")
     chapter_dirs = sorted([d for d in glob.glob(chapter_pattern) if os.path.isdir(d)])
 
     total_rendered = 0
