@@ -1,7 +1,7 @@
 "use client";
 import Link from "next/link";
 import { useMemo, useState } from "react";
-import { ArrowLeft, ArrowRight, Download, ExternalLink, Search, X } from "lucide-react";
+import { ArrowRight, Download, ExternalLink, Search, X } from "lucide-react";
 import { assetUrl, getTopicImageUrl } from "@/lib/assets";
 import { TRACK_LADDER_ORDER, TRACK_SPECS } from "@/lib/tracks";
 
@@ -97,11 +97,6 @@ export function BookletsIndex({ groups }) {
     <main className="pb-16 pt-5 sm:pt-7">
       {/* Open Editorial Masthead */}
       <header className="booklets-hero">
-        <Link href="/" className="booklets-crumb">
-          <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
-          <span>Home</span>
-        </Link>
-
         <div className="booklets-hero-row">
           <div>
             <h1 className="booklets-title">
