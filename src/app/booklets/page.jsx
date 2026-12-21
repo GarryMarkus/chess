@@ -36,20 +36,27 @@ export default function BookletsPage() {
     const track = TRACK_SPECS.find((item) => item.slug === slug);
     if (!track) return null;
     const meta = LEVEL_METADATA[track.level];
-    const booklets = courses
+    const sections = courses
       .filter((course) => course.level === track.level)
-      .flatMap((course) =>
-        course.modules
+      .map((course) => {
+        const booklets = course.modules
           .filter((mod) => mod.isReady && mod.pdfHref)
           .map((mod) => ({
             courseId: course.id,
             courseTitle: course.title,
             moduleId: mod.moduleId,
+            order: mod.order,
             title: mod.title,
             pdfHref: mod.pdfHref,
             sizeBytes: getPdfSizeBytes(mod.pdfHref),
-          }))
-      );
+          }));
+        return {
+          courseId: course.id,
+          courseTitle: course.title,
+          booklets,
+        };
+      })
+      .filter((section) => section.booklets.length > 0);
 
     return {
       trackSlug: track.slug,
@@ -59,9 +66,10 @@ export default function BookletsPage() {
       shortTitle: track.shortTitle,
       coverSrc: meta?.coverSrc || "",
       coverAlt: meta?.coverAlt || "",
-      booklets,
+      totalBooklets: sections.reduce((sum, s) => sum + s.booklets.length, 0),
+      sections,
     };
-  }).filter((group) => group && group.booklets.length > 0);
+  }).filter((group) => group && group.sections.length > 0);
 
   return (
     <div className="booklets-page-shell">

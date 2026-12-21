@@ -2219,6 +2219,59 @@ details.module-panel {
   background: rgba(251, 191, 36, 0.1);
 }
 
+.booklets-subsections {
+  display: flex;
+  flex-direction: column;
+}
+
+.booklets-subsection + .booklets-subsection {
+  border-top: 1px solid var(--divider);
+}
+
+.booklets-subsection-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  padding: 1.05rem 1.15rem 0;
+}
+
+.booklets-subsection-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.35rem 0.65rem;
+  min-width: 0;
+}
+
+.booklets-subsection-title h3 {
+  margin: 0;
+  font: 700 14.5px / 1.3 var(--font-sans);
+  letter-spacing: -0.01em;
+  color: var(--ink-900);
+}
+
+.booklets-subsection-meta {
+  font: 600 11px var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  color: var(--fg3);
+}
+
+.booklets-subsection-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font: 600 11.5px var(--font-mono);
+  color: var(--fg2);
+  text-decoration: none;
+  transition: color 140ms ease;
+}
+
+.booklets-subsection-link:hover {
+  color: var(--gold);
+}
+
 .booklets-grid {
   display: grid;
   grid-template-columns: 1fr;
@@ -2293,7 +2346,8 @@ details.module-panel {
   flex: 1;
 }
 
-.booklet-body h3 {
+.booklet-body h3,
+.booklet-body h4 {
   margin: 0;
   font: 600 13.5px / 1.3 var(--font-sans);
   color: var(--fg1);
@@ -2303,7 +2357,8 @@ details.module-panel {
   overflow: hidden;
 }
 
-.booklet-card:hover .booklet-body h3 {
+.booklet-card:hover .booklet-body h3,
+.booklet-card:hover .booklet-body h4 {
   color: var(--ink-900);
 }
 
