@@ -2,7 +2,7 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { Chess } from "chess.js";
-import { ArrowLeft, ArrowRight, Award, BookOpen, CheckCircle2, ChevronFirst, ChevronLast, ChevronLeft, ChevronRight, Eye, FlaskConical, FolderTree, Layers, Lightbulb, Lock, PanelLeftClose, PanelLeftOpen, Pause, Play, RefreshCw, RotateCcw, Search, Swords, X, } from "lucide-react";
+import { ArrowLeft, ArrowRight, Award, BookOpen, CheckCircle2, ChevronFirst, ChevronLast, ChevronLeft, ChevronRight, Download, Eye, FileText, FlaskConical, FolderTree, Layers, Lightbulb, Lock, PanelLeftClose, PanelLeftOpen, Pause, Play, RefreshCw, RotateCcw, Search, Swords, X, } from "lucide-react";
 import { loadAllProgress, loadModuleProgress, moduleStorageKey, saveModuleProgress, } from "@/lib/progress";
 import { assetUrl } from "@/lib/assets";
 import { getTrackByLevel } from "@/lib/tracks";
@@ -17,6 +17,13 @@ const LEVEL_GROUPS = [
     { id: "upper_intermediate", label: "Level 03 · Upper Intermediate" },
     { id: "advanced", label: "Level 04 · Advanced" },
 ];
+function formatPdfBytes(bytes) {
+    if (!bytes || bytes <= 0)
+        return null;
+    if (bytes >= 1024 * 1024)
+        return `${(bytes / (1024 * 1024)).toFixed(1)} MB`;
+    return `${Math.round(bytes / 1024)} KB`;
+}
 function flattenMainline(moves) {
     return moves;
 }
@@ -778,6 +785,18 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
                 </span>
               </button>)}
 
+            {module.pdfHref && (<div className="study-pdf-group">
+                <a href={assetUrl(module.pdfHref)} target="_blank" rel="noopener noreferrer" className="study-pdf-btn" title="Open this module's PDF in a new tab">
+                  <FileText className="h-3.5 w-3.5 shrink-0" aria-hidden="true"/>
+                  <span className="hidden md:inline">
+                    Open PDF{module.pdfSizeBytes ? ` (${formatPdfBytes(module.pdfSizeBytes)})` : ""}
+                  </span>
+                </a>
+                <a href={assetUrl(module.pdfHref)} download className="study-pdf-dl" aria-label="Download module PDF" title="Download PDF">
+                  <Download className="h-3.5 w-3.5" aria-hidden="true"/>
+                </a>
+              </div>)}
+
             <CommandPaletteButton cmdItems={cmdItems} cmdPlaceholder="Jump to any track, chapter, or module..." label="Jump" ariaLabel="Open quick jump palette" iconOnly className="btn-secondary cb-icon-btn h-8 w-8"/>
 
             <details className="study-menu" ref={moreMenuRef}>
@@ -793,11 +812,6 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
                 <Layers className="h-3.5 w-3.5"/>
                 Analysis Board
               </button>)}
-
-            {module.pdfHref && (<a href={assetUrl(module.pdfHref)} target="_blank" rel="noopener noreferrer" onClick={closeStudyMenus} className="btn-secondary px-3 py-2 text-sm" title="Open this module's PDF in a new tab">
-                <BookOpen className="h-4 w-4" aria-hidden="true"/>
-                Open module PDF
-              </a>)}
 
             {scoring && scoring.maxPoints > 0 && (<span className="meta-chip">
                 {progress.earnedPoints}/{scoring.maxPoints} pts
@@ -1072,8 +1086,8 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
                 ? { from: sandboxEntry.from, to: sandboxEntry.to }
                 : null} maxSizePx={680}/>)}
 
-              {/* Fixed-Height Unified Status / Feedback Strip (Static Across All Modes) */}
-              <div className={`study-board-status ${tab === "theory" ? "study-status-hidden" : ""} flex h-[36px] flex-nowrap items-center justify-between gap-2 rounded-lg border px-3 font-mono-tech text-[11.5px]`} style={{
+              {/* Fixed-Height Exercise Feedback Strip (Hidden in Theory & Sandbox to keep center layout stable) */}
+              <div className={`study-board-status ${tab !== "exercises" ? "study-status-hidden" : ""} flex h-[36px] flex-nowrap items-center justify-between gap-2 rounded-lg border px-3 font-mono-tech text-[11.5px]`} style={{
             borderColor: tab === "exercises" && puzzleFeedback === "correct"
                 ? "var(--green)"
                 : tab === "exercises" && puzzleFeedback === "wrong"
@@ -1095,13 +1109,7 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
             ? puzzleMessage ||
                 activeExGame.initialComment ||
                 `Find the strongest move for ${activeExGame.sideToMove === "w" ? "White" : "Black"}.`
-            : tab === "theory" && activeStudyGame
-                ? activeNode
-                    ? activeNode.comment?.split("\n")[0] ||
-                        `Played ${activeNode.moveNumber}${activeNode.turn === "b" ? "..." : "."} ${activeNode.san} · Use ← / → or Space`
-                    : activeStudyGame.initialComment?.split("\n")[0] ||
-                        "Press Next, Space to auto-play, or ← / → to step moves."
-                : "Click a piece and target square to explore side variations."}
+            : ""}
                 </span>
 
                 {tab === "exercises" &&
@@ -1112,14 +1120,6 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
             }}>
                       Next Ex -&gt;
                     </button>)}
-
-                {tab === "sandbox" && sandboxReturnTab && (<button type="button" onClick={() => {
-                setTab(sandboxReturnTab);
-                setSandboxReturnTab(null);
-            }} className="btn-secondary h-6 shrink-0 px-2 text-[10.5px]">
-                    <ArrowLeft className="h-3 w-3"/>
-                    Back to {sandboxReturnTab === "theory" ? "Study" : "Exercise"}
-                  </button>)}
               </div>
 
               {/* ChessBase Transport Controls Bar */}
@@ -1238,10 +1238,19 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
                         Reset
                       </button>
                     </div>
-                    <button type="button" onClick={() => setSandboxOrientation((o) => (o === "w" ? "b" : "w"))} className="fanout-btn-secondary h-8 px-2.5 text-xs">
-                      <RefreshCw className="h-3.5 w-3.5"/>
-                      Flip
-                    </button>
+                    <div className="flex items-center gap-1.5">
+                      {sandboxReturnTab && (<button type="button" onClick={() => {
+                setTab(sandboxReturnTab);
+                setSandboxReturnTab(null);
+            }} className="fanout-btn-secondary h-8 px-2.5 text-xs">
+                          <ArrowLeft className="h-3.5 w-3.5"/>
+                          <span className="hidden sm:inline">Back</span>
+                        </button>)}
+                      <button type="button" onClick={() => setSandboxOrientation((o) => (o === "w" ? "b" : "w"))} className="fanout-btn-secondary h-8 px-2.5 text-xs">
+                        <RefreshCw className="h-3.5 w-3.5"/>
+                        Flip
+                      </button>
+                    </div>
                   </>)}
               </div>
 
@@ -1460,8 +1469,8 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
                       <div className="mini-label shrink-0 border-b pb-2" style={{ borderColor: "rgba(255, 255, 255, 0.08)" }}>
                         ANALYSIS
                       </div>
-                      {sandboxHistory.length <= 1 ? (<p className="m-0 font-mono-tech text-xs text-[var(--fg3)]">
-                          Drag pieces to explore.
+                      {sandboxHistory.length <= 1 ? (<p className="m-0 text-[14.5px] leading-[1.6] text-[var(--fg2)]">
+                          Click a piece and target square, or drag directly on the board, to explore side variations.
                         </p>) : (<div className="cb-explain-scroll flex max-h-[260px] min-h-0 flex-1 flex-wrap content-start gap-1.5 overflow-y-auto pr-1.5 lg:max-h-none">
                           {sandboxHistory.slice(1).map((item, i) => {
                         const ply = i + 1;

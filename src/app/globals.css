@@ -2766,6 +2766,53 @@ details.module-panel {
 .cb-board-stage { flex-shrink: 0; }
 .study-status-hidden { display: none; }
 
+.study-pdf-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.study-pdf-btn,
+.study-pdf-dl {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 32px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: rgba(18, 20, 28, 0.9);
+  color: var(--fg1);
+  font: 600 12.5px var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: border-color 140ms ease, background-color 140ms ease, color 140ms ease;
+}
+
+.study-pdf-btn {
+  gap: 6px;
+  padding: 0 12px;
+}
+
+.study-pdf-dl {
+  width: 32px;
+  flex-shrink: 0;
+}
+
+.study-pdf-btn:hover {
+  border-color: var(--gold);
+  background: rgba(251, 191, 36, 0.1);
+  color: var(--gold);
+  text-decoration: none;
+}
+
+.study-pdf-dl:hover {
+  border-color: var(--green);
+  background: var(--green-soft);
+  color: var(--green);
+  text-decoration: none;
+}
+
 .study-menu { position: relative; }
 .study-menu summary {
   display: inline-flex;
