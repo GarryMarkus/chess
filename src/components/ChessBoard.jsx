@@ -195,7 +195,7 @@ function reconcilePieces(prev, nextRaw, lastMove, nextIdRef) {
             .map((idx) => prev[idx]);
     return { pieces: result, captured, isJump };
 }
-export function ChessBoard({ fen, orientation = "w", interactive = false, onMove, lastMove = null, csl = [], cal = [], feedbackState = "neutral", wrongMoveCount = 0, maxSizePx = 680, }) {
+export function ChessBoard({ fen, orientation = "w", interactive = false, onMove, onWheelStep, lastMove = null, csl = [], cal = [], feedbackState = "neutral", wrongMoveCount = 0, maxSizePx = 680, }) {
     const [selectedSquare, setSelectedSquare] = useState(null);
     const [pendingPromotion, setPendingPromotion] = useState(null);
     const nextIdRef = useRef(1);
@@ -229,8 +229,11 @@ export function ChessBoard({ fen, orientation = "w", interactive = false, onMove
     const dragPieceRef = useRef(null);
     const interactiveRef = useRef(interactive);
     const onMoveRef = useRef(onMove);
+    const onWheelStepRef = useRef(onWheelStep);
+    const lastWheelMsRef = useRef(0);
     interactiveRef.current = interactive;
     onMoveRef.current = onMove;
+    onWheelStepRef.current = onWheelStep;
     const getSquareAtPoint = useCallback((clientX, clientY) => {
         const el = surfaceRef.current;
         if (!el)
@@ -260,6 +263,24 @@ export function ChessBoard({ fen, orientation = "w", interactive = false, onMove
     }, [fen]);
     const chessRef = useRef(chess);
     chessRef.current = chess;
+    // Mouse wheel over the board steps backward (up) / forward (down) through moves
+    useEffect(() => {
+        const el = surfaceRef.current;
+        if (!el)
+            return;
+        const onWheel = (e) => {
+            if (!onWheelStepRef.current || Math.abs(e.deltaY) < 4)
+                return;
+            e.preventDefault();
+            const now = performance.now();
+            if (now - lastWheelMsRef.current < 90)
+                return;
+            lastWheelMsRef.current = now;
+            onWheelStepRef.current(e.deltaY > 0 ? 1 : -1);
+        };
+        el.addEventListener("wheel", onWheel, { passive: false });
+        return () => el.removeEventListener("wheel", onWheel);
+    }, []);
     // Finish or cancel right-click arrows AND left-pointer piece drags even outside the board
     useEffect(() => {
         const onPointerMove = (e) => {
@@ -580,6 +601,7 @@ export function ChessBoard({ fen, orientation = "w", interactive = false, onMove
         if (e.button === 0 && interactive && onMove && !pendingPromotion) {
             const piece = chess.get(sq);
             if (piece && piece.color === chess.turn()) {
+                e.preventDefault();
                 if (userHighlights.length > 0 || userArrows.length > 0) {
                     setUserHighlights([]);
                     setUserArrows([]);
@@ -609,7 +631,7 @@ export function ChessBoard({ fen, orientation = "w", interactive = false, onMove
             : []),
     ];
     const flipContentClass = flipPhase === "idle" ? "" : ` flip-${flipPhase}`;
-    return (<div className="relative mx-auto w-full select-none" style={{ maxWidth: `${maxSizePx}px` }} title="Right-click to highlight square · Right-drag for arrow (Shift=Red, Alt=Blue, Ctrl=Yellow)">
+    return (<div className="relative mx-auto w-full select-none" style={{ maxWidth: `${maxSizePx}px` }} title="Drag or click pieces to move · Scroll wheel to step moves · Right-click to highlight · Right-drag for arrow">
       {/* Authentic dark walnut board frame matching board_dark_bordered.png (35/870 = 4.02% border) */}
       <div className={`relative aspect-square w-full overflow-hidden rounded-lg p-[4.2%] shadow-[var(--shadow-md)] transition-shadow ${frameRingClass}`} style={{ backgroundColor: "#422617" }}>
         {/* Rank coordinates on left walnut border */}
@@ -636,9 +658,15 @@ export function ChessBoard({ fen, orientation = "w", interactive = false, onMove
             const userMark = userHighlights.find((h) => h.square === sq);
             const isLegalTarget = legalTargets.has(sq);
             const isCaptureTarget = legalTargets.get(sq) === true;
-            return (<button key={sq} type="button" onClick={() => handleSquareClick(sq)} aria-label={`Square ${sq}`} className={`relative flex items-center justify-center bg-transparent p-0 focus:outline-none ${interactive
-                    ? "cursor-pointer hover:bg-[#eec99d]/12"
-                    : "cursor-default"}`}>
+            const sqPiece = interactive ? chess.get(sq) : null;
+            const isMovablePiece = Boolean(sqPiece && sqPiece.color === chess.turn());
+            return (<button key={sq} type="button" onClick={() => handleSquareClick(sq)} aria-label={`Square ${sq}`} className={`relative flex items-center justify-center bg-transparent p-0 focus:outline-none ${dragPiece?.active
+                    ? "cursor-grabbing"
+                    : isMovablePiece
+                        ? "cursor-grab hover:bg-[#eec99d]/12"
+                        : interactive
+                            ? "cursor-pointer hover:bg-[#eec99d]/12"
+                            : "cursor-default"}`}>
                     {/* Last move warm gold wash */}
                     {isLast && (<span key={`last-${sq}-${animNonce}`} className="cb-last-move pointer-events-none absolute inset-0" style={{ backgroundColor: "rgba(255, 226, 130, 0.38)" }}/>)}
 
