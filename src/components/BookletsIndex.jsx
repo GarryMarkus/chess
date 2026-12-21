@@ -238,10 +238,6 @@ export function BookletsIndex({ groups }) {
               (sum, b) => sum + (b.sizeBytes || 0),
               0
             );
-            const maxBytes = Math.max(
-              1,
-              ...group.booklets.map((b) => b.sizeBytes || 0)
-            );
             const coverSrc = getTopicImageUrl(group.courseId);
 
             return (
@@ -295,9 +291,6 @@ export function BookletsIndex({ groups }) {
                       ""
                     );
                     const sizeLabel = formatBytes(booklet.sizeBytes);
-                    const sizePct = booklet.sizeBytes
-                      ? Math.max(8, Math.round((booklet.sizeBytes / maxBytes) * 100))
-                      : 0;
                     const num = String(booklet.order + 1).padStart(2, "0");
 
                     return (
@@ -314,14 +307,6 @@ export function BookletsIndex({ groups }) {
                             <h3>{cleanTitle}</h3>
                             <div className="booklet-size-row">
                               <span>{sizeLabel || "PDF"}</span>
-                              {sizePct > 0 && (
-                                <span
-                                  className="booklet-size-bar"
-                                  aria-hidden="true"
-                                >
-                                  <i style={{ width: `${sizePct}%` }} />
-                                </span>
-                              )}
                             </div>
                           </div>
                         </a>
