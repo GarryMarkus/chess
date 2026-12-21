@@ -1811,6 +1811,62 @@ details.module-panel {
   background: var(--green-dot);
 }
 
+.site-footer {
+  margin-top: 2.5rem;
+  padding: 0 0 2.5rem;
+  text-align: center;
+}
+
+.site-footer-divider {
+  margin: 0 0 0.85rem;
+}
+
+.site-footer-motto {
+  font-family: var(--font-sans);
+  font-size: 0.86rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gold);
+  background: linear-gradient(180deg, #fde68a 0%, #fbbf24 52%, #d97706 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.site-footer-links {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem 0.75rem;
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.site-footer-links a {
+  color: var(--fg1);
+  text-decoration: none;
+  transition: color 0.16s ease, opacity 0.16s ease, transform 0.16s ease;
+}
+
+.site-footer-links:hover a:not(:hover) {
+  opacity: 0.45;
+}
+
+.site-footer-links a:hover,
+.site-footer-links a:focus-visible {
+  color: var(--gold);
+  opacity: 1;
+  transform: translateY(-1px);
+  text-decoration: none;
+}
+
+.site-footer-dot {
+  color: var(--border-strong);
+}
+
 /* --- Back to Top Floating Pill --- */
 .back-top-btn {
   position: fixed;
