@@ -251,15 +251,15 @@ export function BookletsIndex({ groups }) {
                 aria-labelledby={`booklet-group-${group.courseId}`}
                 className="booklets-group"
               >
-                {/* Editorial Cover Header Strip */}
+                {/* Editorial Cover Header */}
                 <div className="booklets-group-head">
-                  <img
-                    src={coverSrc}
-                    alt=""
-                    aria-hidden="true"
-                    className="booklets-group-cover"
-                  />
-                  <div className="booklets-group-scrim" aria-hidden="true" />
+                  <div className="booklets-group-thumb">
+                    <img
+                      src={coverSrc}
+                      alt={group.courseTitle}
+                      className="booklets-group-cover"
+                    />
+                  </div>
 
                   <div className="booklets-group-meta">
                     <div className="booklets-group-badges">
@@ -277,15 +277,14 @@ export function BookletsIndex({ groups }) {
                     <h2 id={`booklet-group-${group.courseId}`}>
                       {group.courseTitle}
                     </h2>
+                    <Link
+                      href={`/courses/${group.courseId}`}
+                      className="booklets-group-link"
+                    >
+                      <span>Open course</span>
+                      <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+                    </Link>
                   </div>
-
-                  <Link
-                    href={`/courses/${group.courseId}`}
-                    className="booklets-group-link"
-                  >
-                    <span>Open course</span>
-                    <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
-                  </Link>
                 </div>
 
                 {/* Booklet Card Grid */}
