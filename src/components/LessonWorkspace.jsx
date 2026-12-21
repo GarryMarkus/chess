@@ -673,6 +673,12 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
         : 0;
     const sideToMoveLabel = activeBoardFen.split(" ")[1] === "b" ? "Black to move" : "White to move";
     const showExercisesNext = tab === "theory" && hasExercises;
+    const nextUnreadStudyIdx = theoryGames.findIndex((g, idx) => idx > selectedTheoryIdx && !completedStudiesMap[g.id]);
+    const fallbackUnreadStudyIdx = theoryGames.findIndex((g, idx) => idx !== selectedTheoryIdx && !completedStudiesMap[g.id]);
+    const nextStudyTargetIdx = nextUnreadStudyIdx !== -1
+        ? nextUnreadStudyIdx
+        : fallbackUnreadStudyIdx;
+    const showNextStudyBtn = showExercisesNext && !exercisesUnlocked && theoryGames.length > 1 && nextStudyTargetIdx !== -1;
     const showBackToStudy = tab === "exercises" && hasTheory;
     const moduleNavFooter = (prevModule || nextModule || showExercisesNext || showBackToStudy) && (<div className="mt-3 grid shrink-0 grid-cols-2 gap-2 border-t pt-3" style={{ borderColor: "var(--divider)" }}>
       {showBackToStudy ? (<button type="button" onClick={() => {
@@ -687,7 +693,18 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
           <ArrowLeft className="h-3.5 w-3.5 shrink-0"/>
           <span>Prev</span>
         </Link>) : (<div />)}
-      {showExercisesNext ? (<button type="button" disabled={!exercisesUnlocked} onClick={() => {
+      {showNextStudyBtn ? (<button type="button" onClick={() => {
+                setIsAutoPlaying(false);
+                setSelectedTheoryIdx(nextStudyTargetIdx);
+                setTab("theory");
+                setSandboxReturnTab(null);
+                setRightPaneTab("notation");
+            }} className="btn-primary-dark justify-center gap-1.5 whitespace-nowrap px-3 py-2 text-xs" title={`Next study: ${theoryGames[nextStudyTargetIdx]?.event || `#${nextStudyTargetIdx + 1}`} (${completedStudiesCount}/${theoryGames.length} done)`}>
+          <BookOpen className="h-3.5 w-3.5 shrink-0"/>
+          <span>Next Study</span>
+          <span className="font-mono-tech text-[10.5px] opacity-75">{completedStudiesCount}/{theoryGames.length}</span>
+          <ArrowRight className="h-3.5 w-3.5 shrink-0"/>
+        </button>) : showExercisesNext ? (<button type="button" disabled={!exercisesUnlocked} onClick={() => {
                 if (!exercisesUnlocked)
                     return;
                 setIsAutoPlaying(false);
