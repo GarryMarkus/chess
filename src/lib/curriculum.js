@@ -352,8 +352,17 @@ function buildModuleSummary(publicCourseId, cfg, moduleId, order) {
     const diagrams = isReady
         ? loadDiagramsJson(path.join(modDir, "diagrams.json"))
         : [];
-    const pdfExists = isReady &&
-        fs.existsSync(path.join(modDir, `${moduleId}_grayscale.pdf`));
+    const pdfPath = path.join(modDir, `${moduleId}_grayscale.pdf`);
+    const pdfExists = isReady && fs.existsSync(pdfPath);
+    let pdfSizeBytes = null;
+    if (pdfExists) {
+        try {
+            pdfSizeBytes = fs.statSync(pdfPath).size;
+        }
+        catch {
+            pdfSizeBytes = null;
+        }
+    }
     let theoryCount = 0;
     let exerciseCount = 0;
     let maxPoints = 0;
@@ -393,6 +402,7 @@ function buildModuleSummary(publicCourseId, cfg, moduleId, order) {
         diagramCount: diagrams.length,
         maxPoints,
         hasLatexPdf: pdfExists,
+        pdfSizeBytes,
         pdfHref: pdfExists
             ? "/module-pdfs/" + [path.basename(chaptersBase), moduleId, `${moduleId}_grayscale.pdf`].map(encodeURIComponent).join("/")
             : null,
