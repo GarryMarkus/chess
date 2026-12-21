@@ -432,11 +432,32 @@ main,
 
 .position-number { color: #9a9ba7; font-size: 12px; }
 .position-list small {
-  display: block;
+  display: flex;
+  align-items: center;
+  gap: 6px;
   margin-top: 3px;
   font-size: 12px;
   font-weight: 400;
   color: #a9abb5;
+}
+.turn-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.turn-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 2px;
+  flex-shrink: 0;
+}
+.turn-dot.is-white {
+  background: #f4f4f5;
+  border: 1px solid #a1a1aa;
+}
+.turn-dot.is-black {
+  background: #18181b;
+  border: 1px solid #71717a;
 }
 
 .position-list button:hover { background: #ffffff0a; }
@@ -492,6 +513,13 @@ main,
 
 .puzzle-tools button:disabled { opacity: 0.5; cursor: default; }
 .puzzle-tools button:enabled:hover, .position-picker button:hover { background: #ffffff10; }
+.puzzle-tools button.puzzle-next-btn {
+  color: var(--green);
+  border-color: rgba(52, 211, 153, 0.45);
+  background: var(--green-soft);
+  font-weight: 700;
+}
+.puzzle-tools button.puzzle-next-btn:hover { background: rgba(52, 211, 153, 0.22); }
 .puzzle-tools a {
   grid-column: 1 / -1;
   color: var(--gold);
@@ -533,7 +561,7 @@ main,
   .position-picker option { background: #111217; }
   .position-picker button { width: 42px; }
   .puzzle-feedback { margin: 0; }
-  .puzzle-feedback strong { display: inline-block; color: white; }
+  .puzzle-feedback strong { display: inline-flex; color: white; }
   .puzzle-feedback p { display: inline; margin-left: 10px; font: inherit; }
   .puzzle-line { margin: 9px 0 12px; padding-block: 8px; }
   .puzzle-tools { grid-template-columns: auto auto 1fr; gap: 7px; }

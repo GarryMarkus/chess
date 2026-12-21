@@ -34,7 +34,10 @@ export function HomePuzzleWidget({ positions }) {
             <span className="position-number">{String(i + 1).padStart(2, "0")}</span>
             <span>
               {positionTitle(position)}
-              <small>{position.sideToMove === "w" ? "White" : "Black"} to move</small>
+              <small className="turn-label">
+                <span className={`turn-dot ${position.sideToMove === "w" ? "is-white" : "is-black"}`} aria-hidden="true" />
+                {position.sideToMove === "w" ? "White" : "Black"} to move
+              </small>
             </span>
             {i === index && <ChevronRight size={16} aria-hidden="true" />}
           </button>
@@ -51,12 +54,12 @@ export function HomePuzzleWidget({ positions }) {
           <ChevronRight size={18} />
         </button>
       </div>
-      <PuzzleBoard key={puzzle.id} puzzle={puzzle} />
+      <PuzzleBoard key={puzzle.id} puzzle={puzzle} onNext={() => changePosition(1)} />
     </section>
   );
 }
 
-function PuzzleBoard({ puzzle }) {
+function PuzzleBoard({ puzzle, onNext }) {
   const [fen, setFen] = useState(puzzle.fen);
   const [ply, setPly] = useState(0);
   const [lastMove, setLastMove] = useState(null);
@@ -133,7 +136,10 @@ function PuzzleBoard({ puzzle }) {
         <h2 className="puzzle-label">Scoresheet</h2>
         <h3>{puzzle.moduleTitle}</h3>
         <div className="puzzle-feedback" role="status" data-status={status}>
-          <strong>{message}</strong>
+          <strong className="turn-label">
+            <span className={`turn-dot ${puzzle.sideToMove === "w" ? "is-white" : "is-black"}`} aria-hidden="true" />
+            {message}
+          </strong>
           <p>{hint ? `Move the piece on ${hint}.` : solved ? "Well played." : puzzle.prompt}</p>
         </div>
         <div className="puzzle-line">
@@ -141,9 +147,15 @@ function PuzzleBoard({ puzzle }) {
           {ply ? line.slice(0, ply).join("  ") : "—"}
         </div>
         <div className="puzzle-tools">
-          <button type="button" disabled={waiting || solved} onClick={showHint}>
-            <Lightbulb size={15} aria-hidden="true" /> Hint
-          </button>
+          {solved ? (
+            <button type="button" onClick={onNext} className="puzzle-next-btn">
+              Next <ChevronRight size={15} aria-hidden="true" />
+            </button>
+          ) : (
+            <button type="button" disabled={waiting} onClick={showHint}>
+              <Lightbulb size={15} aria-hidden="true" /> Hint
+            </button>
+          )}
           <button type="button" onClick={reset}>
             <RotateCcw size={14} aria-hidden="true" /> Reset
           </button>
