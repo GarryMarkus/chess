@@ -1,14 +1,51 @@
 "use client";
 import Link from "next/link";
 import { useMemo, useState } from "react";
-import { ArrowRight, BookOpen, Download, FileText, Search } from "lucide-react";
-import { assetUrl } from "@/lib/assets";
+import { ArrowLeft, ArrowRight, Download, ExternalLink, Search, X } from "lucide-react";
+import { assetUrl, getTopicImageUrl } from "@/lib/assets";
 import { TRACK_LADDER_ORDER, TRACK_SPECS } from "@/lib/tracks";
 
 function formatBytes(bytes) {
   if (!bytes || bytes <= 0) return null;
   if (bytes >= 1024 * 1024) return `${(bytes / (1024 * 1024)).toFixed(1)} MB`;
   return `${Math.round(bytes / 1024)} KB`;
+}
+
+function shortenCourseTitle(title) {
+  return title
+    .replace("Core Tactical Motifs & Checkmates", "Tactical Motifs")
+    .replace("Essential Endgame Studies", "Endgames")
+    .replace("Move-by-Move Instructive Games", "Master Games")
+    .replace("Structured Chess Fundamentals I", "Fundamentals I")
+    .replace("Calculation & Analytical Method", "Calculation");
+}
+
+function DifficultyBars({ level, active }) {
+  const idx = TRACK_LADDER_ORDER.findIndex((slug) => {
+    const spec = TRACK_SPECS.find((t) => t.slug === slug);
+    return spec?.level === level;
+  });
+  return (
+    <span className="inline-flex h-2.5 items-end gap-[2px]" aria-hidden="true">
+      {TRACK_LADDER_ORDER.map((step, i) => (
+        <i
+          key={step}
+          style={{
+            width: 2.5,
+            height: 4 + i * 2,
+            background:
+              i <= idx
+                ? active
+                  ? "var(--fg-inv)"
+                  : "var(--gold)"
+                : active
+                  ? "rgba(0,0,0,0.22)"
+                  : "rgba(255,255,255,0.18)",
+          }}
+        />
+      ))}
+    </span>
+  );
 }
 
 export function BookletsIndex({ groups }) {
@@ -54,59 +91,56 @@ export function BookletsIndex({ groups }) {
   }, [groups, selectedLevel, normalizedQuery]);
 
   const shownCount = visibleGroups.reduce((sum, g) => sum + g.booklets.length, 0);
+  const isFiltered = selectedLevel !== "all" || Boolean(normalizedQuery);
 
   return (
-    <main className="pb-16 pt-4 sm:pt-5">
-      <header
-        className="glass-panel rounded-xl border p-4 sm:p-5"
-        style={{ borderColor: "var(--border)" }}
-      >
-        <div className="flex flex-wrap items-center justify-between gap-4">
-          <div className="space-y-1.5">
-            <div className="flex flex-wrap items-center gap-2">
-              <span className="meta-chip blue">
-                <BookOpen className="h-3 w-3" aria-hidden="true" />
-                {totalCount} PDFs
-              </span>
-              {totalBytes > 0 && (
-                <span className="font-mono-tech text-xs text-[var(--fg3)]">
-                  {formatBytes(totalBytes)}
-                </span>
-              )}
-            </div>
-            <h1 className="text-3xl font-bold tracking-tight text-[var(--ink-900)] sm:text-[2.15rem]">
-              Chapter booklets
+    <main className="pb-16 pt-5 sm:pt-7">
+      {/* Open Editorial Masthead */}
+      <header className="booklets-hero">
+        <Link href="/" className="booklets-crumb">
+          <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
+          <span>Home</span>
+        </Link>
+
+        <div className="booklets-hero-row">
+          <div>
+            <h1 className="booklets-title">
+              Chapter <span>booklets</span>
             </h1>
+            <p className="booklets-sub">
+              Print-ready grayscale PDFs synced with every live study module.
+            </p>
           </div>
 
-          <div className="relative w-full sm:w-64">
-            <Search
-              aria-hidden="true"
-              className="pointer-events-none absolute left-3 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-[var(--fg3)]"
-            />
-            <input
-              type="search"
-              value={query}
-              onChange={(e) => setQuery(e.target.value)}
-              placeholder="Filter booklets..."
-              aria-label="Filter chapter booklets"
-              className="search-input h-9 text-xs"
-              style={{ paddingLeft: "2.1rem" }}
-            />
+          <div className="booklets-stats" aria-label="Library summary">
+            <div className="booklets-stat">
+              <strong>{totalCount}</strong>
+              <span>PDFs</span>
+            </div>
+            <div className="booklets-stat">
+              <strong>{groups.length}</strong>
+              <span>Courses</span>
+            </div>
+            {totalBytes > 0 && (
+              <div className="booklets-stat">
+                <strong>{formatBytes(totalBytes)}</strong>
+                <span>Total</span>
+              </div>
+            )}
           </div>
         </div>
+      </header>
 
-        <div className="mt-4 flex flex-wrap items-center gap-1.5 border-t pt-3.5" style={{ borderColor: "var(--divider)" }}>
+      {/* Filter & Search Toolbar */}
+      <div className="booklets-toolbar">
+        <div className="booklets-filters" role="group" aria-label="Filter by track">
           <button
             type="button"
             onClick={() => setSelectedLevel("all")}
-            className={
-              selectedLevel === "all"
-                ? "btn-primary-dark h-8 px-3 text-xs"
-                : "btn-secondary h-8 px-3 text-xs"
-            }
+            className={`booklets-pill${selectedLevel === "all" ? " is-active" : ""}`}
           >
-            All ({totalCount})
+            <span>All</span>
+            <span className="booklets-pill-count">{totalCount}</span>
           </button>
           {availableTracks.map((track) => {
             const count = groups
@@ -118,140 +152,217 @@ export function BookletsIndex({ groups }) {
                 key={track.slug}
                 type="button"
                 onClick={() => setSelectedLevel(track.level)}
-                className={
-                  active
-                    ? "btn-primary-dark h-8 px-3 text-xs"
-                    : "btn-secondary h-8 px-3 text-xs"
-                }
+                className={`booklets-pill${active ? " is-active" : ""}`}
               >
-                {track.shortTitle.replace("Upper Intermediate", "Upper Int.")} ({count})
+                <DifficultyBars level={track.level} active={active} />
+                <span>{track.shortTitle.replace("Upper Intermediate", "Upper Int.")}</span>
+                <span className="booklets-pill-count">{count}</span>
               </button>
             );
           })}
-          {(selectedLevel !== "all" || normalizedQuery) && (
-            <span className="ml-auto font-mono-tech text-xs text-[var(--fg3)]">
-              {shownCount} shown
-            </span>
+        </div>
+
+        <div className="booklets-search">
+          <Search className="booklets-search-ico" aria-hidden="true" />
+          <input
+            type="search"
+            value={query}
+            onChange={(e) => setQuery(e.target.value)}
+            placeholder="Search chapters..."
+            aria-label="Filter chapter booklets"
+          />
+          {query && (
+            <button
+              type="button"
+              onClick={() => setQuery("")}
+              aria-label="Clear search"
+              className="booklets-search-clear"
+            >
+              <X className="h-3.5 w-3.5" />
+            </button>
           )}
         </div>
-      </header>
+      </div>
+
+      {/* Quick Course Jump Strip */}
+      {!isFiltered && groups.length > 1 && (
+        <nav className="booklets-jumps" aria-label="Jump to course">
+          {groups.map((group) => (
+            <a
+              key={group.courseId}
+              href={`#course-${group.courseId}`}
+              className="booklets-jump"
+            >
+              <span>{shortenCourseTitle(group.courseTitle)}</span>
+              <span className="booklets-jump-num">{group.booklets.length}</span>
+            </a>
+          ))}
+        </nav>
+      )}
+
+      {isFiltered && (
+        <div className="booklets-result-bar">
+          <span>
+            Showing <strong>{shownCount}</strong> of {totalCount} booklets
+          </span>
+          <button
+            type="button"
+            onClick={() => {
+              setSelectedLevel("all");
+              setQuery("");
+            }}
+          >
+            Reset filters
+          </button>
+        </div>
+      )}
 
       {visibleGroups.length === 0 ? (
-        <div
-          className="glass-panel mt-6 rounded-xl border p-8 text-center font-mono-tech text-sm text-[var(--fg3)]"
-          style={{ borderColor: "var(--border)" }}
-        >
-          No matching booklets.
+        <div className="booklets-empty">
+          <p>No booklets match your filter.</p>
+          <button
+            type="button"
+            className="btn-secondary h-9 px-4 text-xs"
+            onClick={() => {
+              setSelectedLevel("all");
+              setQuery("");
+            }}
+          >
+            Show all {totalCount} booklets
+          </button>
         </div>
       ) : (
-        <div className="mt-6 space-y-6">
-          {visibleGroups.map((group) => (
-            <section
-              key={group.courseId}
-              aria-labelledby={`booklet-group-${group.courseId}`}
-              className="glass-panel overflow-hidden rounded-xl border"
-              style={{ borderColor: "var(--border)" }}
-            >
-              <div
-                className="flex flex-wrap items-center justify-between gap-2 border-b px-4 py-3.5 sm:px-5"
-                style={{ borderColor: "var(--divider)" }}
+        <div className="booklets-groups">
+          {visibleGroups.map((group) => {
+            const groupBytes = group.booklets.reduce(
+              (sum, b) => sum + (b.sizeBytes || 0),
+              0
+            );
+            const maxBytes = Math.max(
+              1,
+              ...group.booklets.map((b) => b.sizeBytes || 0)
+            );
+            const coverSrc = getTopicImageUrl(group.courseId);
+
+            return (
+              <section
+                key={group.courseId}
+                id={`course-${group.courseId}`}
+                aria-labelledby={`booklet-group-${group.courseId}`}
+                className="booklets-group"
               >
-                <div className="flex min-w-0 flex-wrap items-center gap-2">
-                  <span className="meta-chip blue shrink-0">{group.levelLabel}</span>
-                  <h2
-                    id={`booklet-group-${group.courseId}`}
-                    className="truncate text-[16px] font-bold text-[var(--ink-900)]"
-                    style={{ fontFamily: "var(--font-display)" }}
-                  >
-                    {group.courseTitle}
-                  </h2>
-                </div>
-                <div className="flex items-center gap-2">
-                  <span className="font-mono-tech text-xs text-[var(--fg3)]">
-                    {group.booklets.length}{" "}
-                    {group.booklets.length === 1 ? "PDF" : "PDFs"}
-                  </span>
+                {/* Editorial Cover Header Strip */}
+                <div className="booklets-group-head">
+                  <img
+                    src={coverSrc}
+                    alt=""
+                    aria-hidden="true"
+                    className="booklets-group-cover"
+                  />
+                  <div className="booklets-group-scrim" aria-hidden="true" />
+
+                  <div className="booklets-group-meta">
+                    <div className="booklets-group-badges">
+                      <span className="meta-chip blue">{group.levelLabel}</span>
+                      <span className="booklets-group-stat">
+                        {group.booklets.length}{" "}
+                        {group.booklets.length === 1 ? "PDF" : "PDFs"}
+                      </span>
+                      {groupBytes > 0 && (
+                        <span className="booklets-group-stat">
+                          {formatBytes(groupBytes)}
+                        </span>
+                      )}
+                    </div>
+                    <h2 id={`booklet-group-${group.courseId}`}>
+                      {group.courseTitle}
+                    </h2>
+                  </div>
+
                   <Link
                     href={`/courses/${group.courseId}`}
-                    className="btn-secondary h-7 px-2.5 text-[11px]"
+                    className="booklets-group-link"
                   >
-                    Course
-                    <ArrowRight className="h-3 w-3" aria-hidden="true" />
+                    <span>Open course</span>
+                    <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
                   </Link>
                 </div>
-              </div>
 
-              <div
-                className="grid grid-cols-1 gap-1.5 p-3 sm:grid-cols-2 sm:p-4"
-                style={{ backgroundColor: "rgba(8, 10, 18, 0.36)" }}
-              >
-                {group.booklets.map((booklet) => {
-                  const cleanTitle = booklet.title.replace(/^Chapter\s+\d+:\s*/i, "");
-                  const sizeLabel = formatBytes(booklet.sizeBytes);
-                  const num = String(booklet.order + 1).padStart(2, "0");
+                {/* Booklet Card Grid */}
+                <div className="booklets-grid">
+                  {group.booklets.map((booklet) => {
+                    const cleanTitle = booklet.title.replace(
+                      /^Chapter\s+\d+:\s*/i,
+                      ""
+                    );
+                    const sizeLabel = formatBytes(booklet.sizeBytes);
+                    const sizePct = booklet.sizeBytes
+                      ? Math.max(8, Math.round((booklet.sizeBytes / maxBytes) * 100))
+                      : 0;
+                    const num = String(booklet.order + 1).padStart(2, "0");
 
-                  return (
-                    <div
-                      key={booklet.moduleId}
-                      className="flex items-center justify-between gap-2 rounded-lg border px-3 py-2.5 transition-colors hover:border-[var(--border-strong)]"
-                      style={{
-                        borderColor: "var(--divider)",
-                        backgroundColor: "var(--elevated)",
-                      }}
-                    >
-                      <a
-                        href={assetUrl(booklet.pdfHref)}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="group flex min-w-0 flex-1 items-center gap-2.5 hover:no-underline"
-                        title={`Open PDF: ${booklet.title}`}
-                      >
-                        <span
-                          className="inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-md"
-                          style={{
-                            backgroundColor: "var(--blue-soft)",
-                            color: "var(--blue)",
-                          }}
-                          aria-hidden="true"
-                        >
-                          <FileText className="h-3.5 w-3.5" />
-                        </span>
-                        <span className="min-w-0 flex-1">
-                          <span className="block truncate text-[13px] font-bold text-[var(--fg1)] group-hover:text-[var(--blue)]">
-                            {cleanTitle}
-                          </span>
-                          <span className="font-mono-tech flex items-center gap-2 text-[11px] text-[var(--fg3)]">
-                            <span>#{num}</span>
-                            {sizeLabel && <span>{sizeLabel}</span>}
-                          </span>
-                        </span>
-                      </a>
-
-                      <div className="flex shrink-0 items-center gap-1">
+                    return (
+                      <article key={booklet.moduleId} className="booklet-card">
                         <a
                           href={assetUrl(booklet.pdfHref)}
-                          download
-                          className="btn-secondary cb-icon-btn h-7 w-7"
-                          aria-label={`Download ${cleanTitle} PDF`}
-                          title="Download PDF"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="booklet-card-main"
+                          title={`Open PDF: ${booklet.title}`}
                         >
-                          <Download className="h-3.5 w-3.5" />
+                          <span className="booklet-num">{num}</span>
+                          <div className="booklet-body">
+                            <h3>{cleanTitle}</h3>
+                            <div className="booklet-size-row">
+                              <span>{sizeLabel || "PDF"}</span>
+                              {sizePct > 0 && (
+                                <span
+                                  className="booklet-size-bar"
+                                  aria-hidden="true"
+                                >
+                                  <i style={{ width: `${sizePct}%` }} />
+                                </span>
+                              )}
+                            </div>
+                          </div>
                         </a>
-                        <Link
-                          href={`/courses/${group.courseId}/${booklet.moduleId}`}
-                          className="btn-secondary cb-icon-btn h-7 w-7"
-                          aria-label={`Open interactive lesson: ${cleanTitle}`}
-                          title="Open lesson"
-                        >
-                          <ArrowRight className="h-3.5 w-3.5" />
-                        </Link>
-                      </div>
-                    </div>
-                  );
-                })}
-              </div>
-            </section>
-          ))}
+
+                        <div className="booklet-actions">
+                          <a
+                            href={assetUrl(booklet.pdfHref)}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="booklet-act is-open"
+                            aria-label={`Open ${cleanTitle} PDF`}
+                            title="Open PDF"
+                          >
+                            <ExternalLink className="h-3.5 w-3.5" />
+                          </a>
+                          <a
+                            href={assetUrl(booklet.pdfHref)}
+                            download
+                            className="booklet-act is-dl"
+                            aria-label={`Download ${cleanTitle} PDF`}
+                            title="Download PDF"
+                          >
+                            <Download className="h-3.5 w-3.5" />
+                          </a>
+                          <Link
+                            href={`/courses/${group.courseId}/${booklet.moduleId}`}
+                            className="booklet-act is-lesson"
+                            aria-label={`Study ${cleanTitle}`}
+                            title="Open interactive lesson"
+                          >
+                            <ArrowRight className="h-3.5 w-3.5" />
+                          </Link>
+                        </div>
+                      </article>
+                    );
+                  })}
+                </div>
+              </section>
+            );
+          })}
         </div>
       )}
     </main>
