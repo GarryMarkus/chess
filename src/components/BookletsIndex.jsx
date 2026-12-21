@@ -251,15 +251,15 @@ export function BookletsIndex({ groups }) {
                 aria-labelledby={`booklet-group-${group.courseId}`}
                 className="booklets-group"
               >
-                {/* Editorial Cover Header */}
+                {/* Editorial Faded Cover Header */}
                 <div className="booklets-group-head">
-                  <div className="booklets-group-thumb">
-                    <img
-                      src={coverSrc}
-                      alt={group.courseTitle}
-                      className="booklets-group-cover"
-                    />
-                  </div>
+                  <img
+                    src={coverSrc}
+                    alt=""
+                    aria-hidden="true"
+                    className="booklets-group-cover"
+                  />
+                  <div className="booklets-group-scrim" aria-hidden="true" />
 
                   <div className="booklets-group-meta">
                     <div className="booklets-group-badges">

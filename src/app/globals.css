@@ -2142,61 +2142,58 @@ details.module-panel {
 }
 
 .booklets-group-head {
+  position: relative;
   display: flex;
-  flex-direction: column;
-  gap: 1rem;
-  padding: 1.1rem;
+  align-items: flex-end;
+  min-height: 200px;
+  padding: 1.5rem 1.4rem;
+  overflow: hidden;
   border-bottom: 1px solid var(--divider);
-  background: rgba(16, 18, 28, 0.72);
+  background: #0b0d15;
 }
 
 @media (min-width: 680px) {
   .booklets-group-head {
-    flex-direction: row;
-    align-items: center;
-    gap: 1.35rem;
-    padding: 1.15rem 1.25rem;
-  }
-}
-
-.booklets-group-thumb {
-  width: 100%;
-  aspect-ratio: 16 / 10;
-  flex-shrink: 0;
-  overflow: hidden;
-  border-radius: 10px;
-  border: 1px solid var(--border-strong);
-  background: #0b0d15;
-  box-shadow: var(--shadow-sm);
-}
-
-@media (min-width: 680px) {
-  .booklets-group-thumb {
-    width: 224px;
+    min-height: 240px;
+    padding: 1.75rem 1.85rem;
   }
 }
 
 .booklets-group-cover {
-  display: block;
+  position: absolute;
+  inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center;
-  filter: saturate(0.95);
-  transition: transform 220ms ease, filter 220ms ease;
+  object-position: center 28%;
+  opacity: 0.72;
+  filter: saturate(0.92);
+  pointer-events: none;
+  transition: opacity 220ms ease, transform 320ms ease;
 }
 
 .booklets-group:hover .booklets-group-cover {
-  filter: saturate(1.08);
+  opacity: 0.84;
   transform: scale(1.02);
 }
 
+.booklets-group-scrim {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgba(10, 12, 19, 0.92) 0%, rgba(10, 12, 19, 0.68) 42%, rgba(10, 12, 19, 0.14) 78%, rgba(10, 12, 19, 0.28) 100%),
+    linear-gradient(180deg, rgba(10, 12, 19, 0.12) 0%, rgba(10, 12, 19, 0.08) 48%, rgba(12, 14, 21, 0.86) 100%);
+  pointer-events: none;
+}
+
 .booklets-group-meta {
+  position: relative;
+  z-index: 1;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
   min-width: 0;
-  flex: 1;
+  max-width: 560px;
 }
 
 .booklets-group-badges {
