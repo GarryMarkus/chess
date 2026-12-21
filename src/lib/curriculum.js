@@ -1,5 +1,6 @@
 import fs from "fs";
 import path from "path";
+import { cache } from "react";
 import { parseCommentDirectives, parsePgnDatabase } from "./pgnParser";
 const REPO_ROOT = process.cwd();
 const COURSES_JSON = path.join(REPO_ROOT, "courses.json");
@@ -170,11 +171,11 @@ function sanitizeReferenceText(text) {
 function resolveBlueprintSpec(courseIdOrRawId) {
     return CURRICULUM_BLUEPRINT.find((spec) => spec.id === courseIdOrRawId || spec.rawCatalogId === courseIdOrRawId);
 }
-function readCatalog() {
+const readCatalog = cache(() => {
     const raw = fs.readFileSync(COURSES_JSON, "utf-8");
     const parsed = JSON.parse(raw);
     return parsed.courses;
-}
+});
 function resolveChaptersBase(cfg) {
     const leaf = (cfg.chapters_dir || "").replace(/^\/+|\/+$/g, "").split("/").pop() || cfg.id;
     return path.join(/*turbopackIgnore: true*/ CHAPTERS_ROOT, leaf);
@@ -416,7 +417,7 @@ function sanitizeParsedGames(games) {
         initialComment: sanitizeReferenceText(g.initialComment),
     }));
 }
-export function getAllCourses() {
+export const getAllCourses = cache(() => {
     const catalog = readCatalog();
     const courses = [];
     for (const spec of CURRICULUM_BLUEPRINT) {
@@ -490,7 +491,7 @@ export function getAllCourses() {
         });
     }
     return courses;
-}
+});
 export function getCourseById(courseId) {
     const spec = resolveBlueprintSpec(courseId);
     const targetId = spec ? spec.id : courseId;
