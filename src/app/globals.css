@@ -1868,6 +1868,31 @@ details.module-panel {
 }
 
 /* Chapter Booklets Index (/booklets) */
+.booklets-page-shell {
+  position: relative;
+  z-index: 10;
+  width: min(100% - 2rem, 1148px);
+  margin-inline: auto;
+  padding: 1.1rem 0 0;
+}
+
+.booklets-masthead {
+  box-sizing: border-box;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  min-height: 51px;
+  padding-bottom: 0.85rem;
+  margin-bottom: 1.05rem;
+  border-bottom: 1px solid transparent;
+}
+
+.booklets-main {
+  padding: 0.75rem 0 0;
+}
+
 .booklets-hero {
   padding-bottom: 1.5rem;
   border-bottom: 1px solid var(--border);
@@ -1879,10 +1904,12 @@ details.module-panel {
   align-items: flex-end;
   justify-content: space-between;
   gap: 1.25rem;
+  min-height: 84px;
 }
 
 .booklets-title {
   margin: 0;
+  min-height: 50px;
   font: 700 clamp(2.1rem, 4.4vw, 3.1rem) / 1.05 var(--font-display);
   letter-spacing: -0.025em;
   color: var(--ink-900);
@@ -1913,6 +1940,7 @@ details.module-panel {
   flex-direction: column;
   justify-content: center;
   min-width: 82px;
+  min-height: 64px;
   padding: 0.65rem 0.9rem;
   border: 1px solid var(--border);
   border-radius: 10px;
@@ -1957,7 +1985,7 @@ details.module-panel {
   height: 36px;
   padding: 0 0.85rem;
   border: 1px solid var(--border);
-  border-radius: 999px;
+  border-radius: var(--r-pill);
   background: rgba(15, 17, 25, 0.8);
   color: var(--fg2);
   font: 600 12.5px var(--font-sans);
@@ -1996,7 +2024,7 @@ details.module-panel {
   height: 36px;
   padding: 0 2rem 0 2.2rem;
   border: 1px solid var(--border);
-  border-radius: 999px;
+  border-radius: var(--r-pill);
   background: rgba(15, 17, 25, 0.86);
   color: var(--fg1);
   font: 500 13px var(--font-sans);
@@ -2023,13 +2051,13 @@ details.module-panel {
 
 .booklets-search-clear {
   position: absolute;
-  right: 0.55rem;
+  right: 0.45rem;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 22px;
-  height: 22px;
-  border-radius: 999px;
+  width: 24px;
+  height: 24px;
+  border-radius: var(--r-sm);
   color: var(--fg2);
   cursor: pointer;
 }
@@ -2112,7 +2140,7 @@ details.module-panel {
 .booklets-groups {
   display: flex;
   flex-direction: column;
-  gap: 1.75rem;
+  gap: 1.5rem;
   margin-top: 1.5rem;
 }
 
@@ -2185,7 +2213,7 @@ details.module-panel {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 0.55rem;
+  gap: 0.5rem;
   margin-bottom: 0.45rem;
 }
 
@@ -2227,8 +2255,8 @@ details.module-panel {
 .booklets-grid {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 0.65rem;
-  padding: 1rem;
+  gap: 0.7rem;
+  padding: 1.15rem;
 }
 
 @media (min-width: 680px) {
