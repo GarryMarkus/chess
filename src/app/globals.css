@@ -9,7 +9,7 @@
   --font-display: var(--font-fraunces), "Fraunces", Georgia, serif;
   --font-sans: var(--font-bricolage), "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
   --font-secondary: var(--font-sans);
-  --font-mono: var(--font-space-mono), "Space Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-mono: var(--font-martian-mono), "Martian Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
   --font-code: var(--font-mono);
 
   /* Monochrome Black, Charcoal & Crisp White Palette (Frosted Obsidian Glass) */
