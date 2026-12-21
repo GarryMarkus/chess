@@ -998,36 +998,12 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
                 </div>
 
                 <div className="flex shrink-0 items-center gap-1.5">
-                  {tab === "theory" && theoryGames.length > 1 && (<div className="flex items-center gap-1">
-                      <button type="button" disabled={selectedTheoryIdx === 0} onClick={() => setSelectedTheoryIdx((i) => Math.max(0, i - 1))} className="fanout-btn-secondary cb-icon-btn h-7 w-7 disabled:opacity-35" aria-label="Previous study" title="Previous study">
-                        <ChevronLeft className="h-3.5 w-3.5"/>
-                      </button>
-                      <span className="font-mono-tech min-w-[38px] text-center text-[10.5px] font-bold text-[var(--fg2)]">
-                        {selectedTheoryIdx + 1}/{theoryGames.length}
-                      </span>
-                      <button type="button" disabled={selectedTheoryIdx >= theoryGames.length - 1} onClick={() => setSelectedTheoryIdx((i) => Math.min(theoryGames.length - 1, i + 1))} className="fanout-btn-secondary cb-icon-btn h-7 w-7 disabled:opacity-35" aria-label="Next study" title="Next study">
-                        <ChevronRight className="h-3.5 w-3.5"/>
-                      </button>
-                    </div>)}
-
-                  {tab === "exercises" && exerciseGames.length > 1 && (<div className="flex items-center gap-1">
-                      <button type="button" disabled={selectedExIdx === 0} onClick={() => setSelectedExIdx((i) => Math.max(0, i - 1))} className="fanout-btn-secondary cb-icon-btn h-7 w-7 disabled:opacity-35" aria-label="Previous exercise" title="Previous exercise">
-                        <ChevronLeft className="h-3.5 w-3.5"/>
-                      </button>
-                      <span className="font-mono-tech min-w-[38px] text-center text-[10.5px] font-bold text-[var(--fg2)]">
-                        {selectedExIdx + 1}/{exerciseGames.length}
-                      </span>
-                      <button type="button" disabled={selectedExIdx >= exerciseGames.length - 1} onClick={() => setSelectedExIdx((i) => Math.min(exerciseGames.length - 1, i + 1))} className="fanout-btn-secondary cb-icon-btn h-7 w-7 disabled:opacity-35" aria-label="Next exercise" title="Next exercise">
-                        <ChevronRight className="h-3.5 w-3.5"/>
-                      </button>
-                    </div>)}
-
                   <span className="meta-chip blue shrink-0 study-turn">{sideToMoveLabel}</span>
                 </div>
               </div>
 
               {/* Full Chessboard using Repo Wood & Piece Sprites (Static Slot) */}
-              {tab === "theory" && activeStudyGame && (<ChessBoard fen={studyFen} orientation={studyOrientation} interactive={true} onMove={handleStudyBoardMove} lastMove={studyLastMove} csl={studyCsl} cal={studyCal} maxSizePx={680}/>)}
+              {tab === "theory" && activeStudyGame && (<ChessBoard fen={studyFen} orientation={studyOrientation} interactive={true} onMove={handleStudyBoardMove} onWheelStep={(dir) => { setIsAutoPlaying(false); if (dir > 0) stepNext(); else stepPrev(); }} lastMove={studyLastMove} csl={studyCsl} cal={studyCal} maxSizePx={680}/>)}
 
               {tab === "exercises" && activeExGame && (<ChessBoard fen={puzzleFen} orientation={puzzleOrientation} interactive={puzzleFeedback !== "correct"} onMove={handlePuzzleMove} lastMove={puzzleLastMove} csl={[
                 ...hintHighlights,
@@ -1036,7 +1012,7 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
                 ? activeExGame.initialCal
                 : []} feedbackState={puzzleFeedback} wrongMoveCount={wrongMoveCount} maxSizePx={680}/>)}
 
-              {tab === "sandbox" && (<ChessBoard fen={sandboxEntry.fen} orientation={sandboxOrientation} interactive={true} onMove={handleSandboxMove} lastMove={sandboxEntry.from
+              {tab === "sandbox" && (<ChessBoard fen={sandboxEntry.fen} orientation={sandboxOrientation} interactive={true} onMove={handleSandboxMove} onWheelStep={(dir) => setSandboxStep((s) => dir > 0 ? Math.min(sandboxHistory.length - 1, s + 1) : Math.max(0, s - 1))} lastMove={sandboxEntry.from
                 ? { from: sandboxEntry.from, to: sandboxEntry.to }
                 : null} maxSizePx={680}/>)}
 
@@ -1122,6 +1098,18 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
                       </button>
                     </div>
 
+                    {theoryGames.length > 1 && (<div className="flex items-center gap-1" aria-label="Study example navigation">
+                        <button type="button" disabled={selectedTheoryIdx === 0} onClick={() => setSelectedTheoryIdx((i) => Math.max(0, i - 1))} className="fanout-btn-secondary cb-icon-btn h-8 w-8 disabled:opacity-35" aria-label="Previous study" title="Previous example">
+                          <ChevronLeft className="h-4 w-4"/>
+                        </button>
+                        <span className="font-mono-tech min-w-[42px] text-center text-[11px] font-bold text-[var(--fg2)]">
+                          {selectedTheoryIdx + 1}/{theoryGames.length}
+                        </span>
+                        <button type="button" disabled={selectedTheoryIdx >= theoryGames.length - 1} onClick={() => setSelectedTheoryIdx((i) => Math.min(theoryGames.length - 1, i + 1))} className="fanout-btn-secondary cb-icon-btn h-8 w-8 disabled:opacity-35" aria-label="Next study" title="Next example">
+                          <ChevronRight className="h-4 w-4"/>
+                        </button>
+                      </div>)}
+
                     <details className="study-menu board-menu" ref={boardMenuRef}><summary>Board</summary><div className="study-menu-content">
                       <button type="button" onClick={() => { setIsAutoPlaying(false); goStart(); closeStudyMenus(); }} className="fanout-btn-secondary">
                         <ChevronFirst className="h-4 w-4"/> Start position
@@ -1156,17 +1144,20 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
                     </div>
 
                     <div className="flex items-center gap-1.5">
-                      <button type="button" disabled={selectedExIdx === 0} onClick={() => setSelectedExIdx((i) => Math.max(0, i - 1))} className="fanout-btn-secondary h-8 px-2.5 text-xs whitespace-nowrap disabled:opacity-40" aria-label="Previous exercise">
-                        <ArrowLeft className="h-3.5 w-3.5"/>
-                        <span className="hidden sm:inline">Prev</span>
+                      <button type="button" disabled={selectedExIdx === 0} onClick={() => setSelectedExIdx((i) => Math.max(0, i - 1))} className="fanout-btn-secondary cb-icon-btn h-8 w-8 disabled:opacity-40" aria-label="Previous exercise" title="Previous exercise">
+                        <ChevronLeft className="h-4 w-4"/>
                       </button>
+                      {exerciseGames.length > 1 && (
+                        <span className="font-mono-tech min-w-[42px] text-center text-[11px] font-bold text-[var(--fg2)]">
+                          {selectedExIdx + 1}/{exerciseGames.length}
+                        </span>
+                      )}
                       <button type="button" disabled={selectedExIdx >= exerciseGames.length - 1} onClick={() => setSelectedExIdx((i) => Math.min(exerciseGames.length - 1, i + 1))} className="fanout-btn-primary h-8 px-2.5 text-xs whitespace-nowrap disabled:opacity-40" aria-label="Next exercise">
-                        <span>Next Ex</span>
-                        <ArrowRight className="h-3.5 w-3.5"/>
+                        <span>Next</span>
+                        <ChevronRight className="h-4 w-4"/>
                       </button>
-                      <button type="button" onClick={() => setPuzzleOrientation((o) => (o === "w" ? "b" : "w"))} className="fanout-btn-secondary h-8 px-2.5 text-xs whitespace-nowrap" aria-label="Flip board" title="Flip board (F)">
+                      <button type="button" onClick={() => setPuzzleOrientation((o) => (o === "w" ? "b" : "w"))} className="fanout-btn-secondary cb-icon-btn h-8 w-8" aria-label="Flip board" title="Flip board (F)">
                         <RefreshCw className="h-3.5 w-3.5"/>
-                        <span className="hidden sm:inline">Flip</span>
                       </button>
                     </div>
                   </>)}
@@ -1236,6 +1227,20 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
                     : 0}%`,
         }}/>
               </div>)}
+
+              {/* Compact Key Diagram Jump Chips (below board only) */}
+              {tab === "theory" && module.kind === "game" && diagrams.length > 0 && (<div className="flex flex-wrap items-center justify-center gap-1.5 pt-0.5" aria-label="Key diagram positions">
+                  {diagrams.map((d, idx) => {
+                      const core = d.fen.split(" ").slice(0, 4).join(" ");
+                      const isCurrent = studyFen.startsWith(core);
+                      return (<button key={d.key} type="button" onClick={() => { setIsAutoPlaying(false); jumpToFen(d.fen); }} className={isCurrent ? "fanout-btn-primary h-7 px-2.5 text-[11px]" : "fanout-btn-secondary h-7 px-2.5 text-[11px]"} title={d.source}>
+                        D{idx + 1}
+                      </button>);
+                  })}
+                </div>)}
+
+              {/* Prev/Next Module Navigation (below board only, kept out of reading pane) */}
+              {moduleNavFooter}
             </div>
           </section>
 
@@ -1301,17 +1306,6 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
                             </p>))}
                       </div>
                     </div>
-
-                    {/* Compact Key Diagram jump chips */}
-                    {module.kind === "game" && diagrams.length > 0 && (<div className="flex shrink-0 flex-wrap items-center gap-1.5">
-                        {diagrams.map((d, idx) => {
-                            const core = d.fen.split(" ").slice(0, 4).join(" ");
-                            const isCurrent = studyFen.startsWith(core);
-                            return (<button key={d.key} type="button" onClick={() => jumpToFen(d.fen)} className={isCurrent ? "fanout-btn-primary h-7 px-2.5 text-[11px]" : "fanout-btn-secondary h-7 px-2.5 text-[11px]"} title={d.source}>
-                              D{idx + 1}
-                            </button>);
-                        })}
-                      </div>)}
 
                     {/* Structured Move Tree & Explanations */}
                     {activeStudyGame.moves.length > 0 && (<div className="flex min-h-0 flex-1 flex-col gap-2 rounded-lg border p-3" style={{
@@ -1504,8 +1498,6 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
                   </div>)}
               </div>)}
 
-            {/* Always-Visible Docked Footer Buttons (Never Pushed Below the Fold) */}
-            {moduleNavFooter}
           </aside>
         </div>
       </div>
