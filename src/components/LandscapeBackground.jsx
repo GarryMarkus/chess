@@ -52,8 +52,27 @@ const PLANETS = [
     { name: "Uranus", orbitFrac: 0.435, radiusPxCells: 4, speed: 0.062, startAngle: 5.1, drawType: "uranus" },
     { name: "Neptune", orbitFrac: 0.485, radiusPxCells: 4, speed: 0.045, startAngle: 2.8, drawType: "neptune" },
 ];
+const OUTER_ORBIT_FRACS = [0.56, 0.66, 0.78, 0.92, 1.08, 1.26, 1.46, 1.72, 2.02];
+function buildOuterBelt() {
+    const list = [];
+    const shades = ["#64748b", "#94a3b8", "#7dd3fc", "#475569"];
+    for (let i = 0; i < 95; i++) {
+        const h1 = hash01(i * 23 + 17);
+        const h2 = hash01(i * 37 + 29);
+        const h3 = hash01(i * 59 + 41);
+        list.push({
+            rFrac: 0.56 + h1 * 1.1,
+            angle: h2 * Math.PI * 2,
+            speed: 0.025 + h3 * 0.03,
+            color: shades[Math.floor(h3 * shades.length) % shades.length],
+            zOff: (h3 - 0.5) * 0.025,
+        });
+    }
+    return list;
+}
 const STARS = buildStars();
 const ASTEROIDS = buildAsteroidBelt();
+const OUTER_BELT = buildOuterBelt();
 /**
  * Fullscreen animated 8-bit Solar System backdrop in vivid cosmic colors:
  * Glowing pixel Sun with flares, all 8 orbiting planets (including Earth + Moon,
@@ -314,17 +333,32 @@ export function LandscapeBackground() {
                 const depth = lz / (minDim * 0.52); // -1 back .. +1 front
                 return { x: sunCx + rx, y: sunCy + ry, z: depth };
             };
-            // 3. Crisp Dotted Pixel Orbit Paths
+            // 3. Crisp Dotted Pixel Orbit Paths (including outer rings reaching the lower background)
             ctx.fillStyle = "rgba(148, 163, 184, 0.13)";
             ctx.globalAlpha = 1;
-            for (const p of PLANETS) {
-                const rWorld = p.orbitFrac * minDim * 1.15;
+            const orbitFracs = [...PLANETS.map((p) => p.orbitFrac), ...OUTER_ORBIT_FRACS];
+            for (let oi = 0; oi < orbitFracs.length; oi++) {
+                const rWorld = orbitFracs[oi] * minDim * 1.15;
                 const steps = Math.max(44, Math.floor((rWorld * 2 * Math.PI) / (cell * 4.5)));
+                ctx.fillStyle = oi < PLANETS.length ? "rgba(148, 163, 184, 0.13)" : "rgba(148, 163, 184, 0.1)";
                 for (let s = 0; s < steps; s++) {
                     const pt = projectOrbit(rWorld, (s / steps) * Math.PI * 2);
+                    if (pt.x < -cell || pt.x > width + cell || pt.y < -cell || pt.y > height + cell)
+                        continue;
                     ctx.fillRect(Math.floor(pt.x / cell) * cell, Math.floor(pt.y / cell) * cell, cell - 1, cell - 1);
                 }
             }
+            for (const d of OUTER_BELT) {
+                const rWorld = d.rFrac * minDim * 1.15;
+                const pt = projectOrbit(rWorld, d.angle + timeSec * d.speed);
+                const dy = pt.y + d.zOff * minDim;
+                if (pt.x < -cell || pt.x > width + cell || dy < -cell || dy > height + cell)
+                    continue;
+                ctx.globalAlpha = 0.24;
+                ctx.fillStyle = d.color;
+                ctx.fillRect(Math.floor(pt.x / cell) * cell, Math.floor(dy / cell) * cell, cell, cell);
+            }
+            ctx.globalAlpha = 1;
             const queue = [{ kind: "sun", z: 0 }];
             for (const p of PLANETS) {
                 const rWorld = p.orbitFrac * minDim * 1.15;
@@ -439,7 +473,7 @@ export function LandscapeBackground() {
     return (<div aria-hidden="true" className="pixel-galaxy-backdrop pointer-events-none fixed inset-0 z-0 overflow-hidden select-none">
       <canvas ref={canvasRef} className="block h-full w-full opacity-75"/>
       <div className="absolute inset-0" style={{
-            background: "radial-gradient(ellipse 75% 60% at 50% 24%, rgba(5, 7, 18, 0.56) 0%, rgba(5, 7, 18, 0.22) 70%, rgba(5, 7, 18, 0.42) 100%)",
+            background: "radial-gradient(ellipse 78% 64% at 50% 24%, rgba(5, 7, 18, 0.54) 0%, rgba(5, 7, 18, 0.2) 70%, rgba(5, 7, 18, 0.26) 100%)",
         }}/>
     </div>);
 }
