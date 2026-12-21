@@ -2,7 +2,8 @@ import fs from "node:fs";
 import path from "node:path";
 import Link from "next/link";
 import { assetUrl } from "@/lib/assets";
-import { getAllCourses } from "@/lib/curriculum";
+import { LEVEL_METADATA, getAllCourses } from "@/lib/curriculum";
+import { TRACK_LADDER_ORDER, TRACK_SPECS } from "@/lib/tracks";
 import { buildHubCommandItems } from "@/lib/commands";
 import { CommandPaletteButton } from "@/components/Topbar";
 import { BookletsIndex } from "@/components/BookletsIndex";
@@ -10,7 +11,7 @@ import { SiteFooter } from "@/components/SiteFooter";
 
 export const metadata = {
   title: "Chapter booklets",
-  description: "Printable grayscale PDF booklets for every ready chess module.",
+  description: "Printable grayscale PDF booklets for every ready chess curriculum track.",
   alternates: {
     canonical: "/booklets/",
   },
@@ -31,26 +32,36 @@ export default function BookletsPage() {
   const courses = getAllCourses();
   const cmdItems = buildHubCommandItems(courses);
 
-  const groups = courses
-    .map((course) => {
-      const booklets = course.modules
-        .filter((mod) => mod.isReady && mod.pdfHref)
-        .map((mod) => ({
-          moduleId: mod.moduleId,
-          order: mod.order,
-          title: mod.title,
-          pdfHref: mod.pdfHref,
-          sizeBytes: getPdfSizeBytes(mod.pdfHref),
-        }));
-      return {
-        courseId: course.id,
-        courseTitle: course.title,
-        level: course.level,
-        levelLabel: course.levelLabel,
-        booklets,
-      };
-    })
-    .filter((group) => group.booklets.length > 0);
+  const groups = TRACK_LADDER_ORDER.map((slug) => {
+    const track = TRACK_SPECS.find((item) => item.slug === slug);
+    if (!track) return null;
+    const meta = LEVEL_METADATA[track.level];
+    const booklets = courses
+      .filter((course) => course.level === track.level)
+      .flatMap((course) =>
+        course.modules
+          .filter((mod) => mod.isReady && mod.pdfHref)
+          .map((mod) => ({
+            courseId: course.id,
+            courseTitle: course.title,
+            moduleId: mod.moduleId,
+            title: mod.title,
+            pdfHref: mod.pdfHref,
+            sizeBytes: getPdfSizeBytes(mod.pdfHref),
+          }))
+      );
+
+    return {
+      trackSlug: track.slug,
+      step: track.step,
+      level: track.level,
+      trackTitle: track.title,
+      shortTitle: track.shortTitle,
+      coverSrc: meta?.coverSrc || "",
+      coverAlt: meta?.coverAlt || "",
+      booklets,
+    };
+  }).filter((group) => group && group.booklets.length > 0);
 
   return (
     <div className="booklets-page-shell">

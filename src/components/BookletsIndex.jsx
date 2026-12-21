@@ -2,8 +2,8 @@
 import Link from "next/link";
 import { useMemo, useState } from "react";
 import { ArrowRight, Download, ExternalLink, Search, X } from "lucide-react";
-import { assetUrl, getTopicImageUrl } from "@/lib/assets";
-import { TRACK_LADDER_ORDER, TRACK_SPECS } from "@/lib/tracks";
+import { assetUrl } from "@/lib/assets";
+import { TRACK_LADDER_ORDER } from "@/lib/tracks";
 
 function formatBytes(bytes) {
   if (!bytes || bytes <= 0) return null;
@@ -11,20 +11,8 @@ function formatBytes(bytes) {
   return `${Math.round(bytes / 1024)} KB`;
 }
 
-function shortenCourseTitle(title) {
-  return title
-    .replace("Core Tactical Motifs & Checkmates", "Tactical Motifs")
-    .replace("Essential Endgame Studies", "Endgames")
-    .replace("Move-by-Move Instructive Games", "Master Games")
-    .replace("Structured Chess Fundamentals I", "Fundamentals I")
-    .replace("Calculation & Analytical Method", "Calculation");
-}
-
-function DifficultyBars({ level, active }) {
-  const idx = TRACK_LADDER_ORDER.findIndex((slug) => {
-    const spec = TRACK_SPECS.find((t) => t.slug === slug);
-    return spec?.level === level;
-  });
+function DifficultyBars({ slug, active }) {
+  const idx = TRACK_LADDER_ORDER.indexOf(slug);
   return (
     <span className="inline-flex h-2.5 items-end gap-[2px]" aria-hidden="true">
       {TRACK_LADDER_ORDER.map((step, i) => (
@@ -49,7 +37,7 @@ function DifficultyBars({ level, active }) {
 }
 
 export function BookletsIndex({ groups }) {
-  const [selectedLevel, setSelectedLevel] = useState("all");
+  const [selectedTrack, setSelectedTrack] = useState("all");
   const [query, setQuery] = useState("");
 
   const totalCount = useMemo(
@@ -65,33 +53,26 @@ export function BookletsIndex({ groups }) {
     [groups]
   );
 
-  const availableTracks = useMemo(() => {
-    const levelSet = new Set(groups.map((g) => g.level));
-    return TRACK_LADDER_ORDER.map((slug) =>
-      TRACK_SPECS.find((t) => t.slug === slug)
-    ).filter((t) => t && levelSet.has(t.level));
-  }, [groups]);
-
   const normalizedQuery = query.trim().toLowerCase();
 
   const visibleGroups = useMemo(() => {
     return groups
-      .filter((g) => selectedLevel === "all" || g.level === selectedLevel)
+      .filter((g) => selectedTrack === "all" || g.trackSlug === selectedTrack)
       .map((g) => ({
         ...g,
         booklets: normalizedQuery
           ? g.booklets.filter((b) =>
-              `${b.title} ${g.courseTitle} ${g.levelLabel}`
+              `${b.title} ${b.courseTitle} ${g.trackTitle}`
                 .toLowerCase()
                 .includes(normalizedQuery)
             )
           : g.booklets,
       }))
       .filter((g) => g.booklets.length > 0);
-  }, [groups, selectedLevel, normalizedQuery]);
+  }, [groups, selectedTrack, normalizedQuery]);
 
   const shownCount = visibleGroups.reduce((sum, g) => sum + g.booklets.length, 0);
-  const isFiltered = selectedLevel !== "all" || Boolean(normalizedQuery);
+  const isFiltered = selectedTrack !== "all" || Boolean(normalizedQuery);
 
   return (
     <main className="booklets-main">
@@ -103,7 +84,7 @@ export function BookletsIndex({ groups }) {
               Chapter <span>booklets</span>
             </h1>
             <p className="booklets-sub">
-              Print-ready grayscale PDFs synced with every live study module.
+              Print-ready grayscale PDFs synced with every live curriculum track.
             </p>
           </div>
 
@@ -114,7 +95,7 @@ export function BookletsIndex({ groups }) {
             </div>
             <div className="booklets-stat">
               <strong>{groups.length}</strong>
-              <span>Courses</span>
+              <span>{groups.length === 1 ? "Track" : "Tracks"}</span>
             </div>
             {totalBytes > 0 && (
               <div className="booklets-stat">
@@ -131,27 +112,24 @@ export function BookletsIndex({ groups }) {
         <div className="booklets-filters" role="group" aria-label="Filter by track">
           <button
             type="button"
-            onClick={() => setSelectedLevel("all")}
-            className={`booklets-pill${selectedLevel === "all" ? " is-active" : ""}`}
+            onClick={() => setSelectedTrack("all")}
+            className={`booklets-pill${selectedTrack === "all" ? " is-active" : ""}`}
           >
             <span>All</span>
             <span className="booklets-pill-count">{totalCount}</span>
           </button>
-          {availableTracks.map((track) => {
-            const count = groups
-              .filter((g) => g.level === track.level)
-              .reduce((sum, g) => sum + g.booklets.length, 0);
-            const active = selectedLevel === track.level;
+          {groups.map((group) => {
+            const active = selectedTrack === group.trackSlug;
             return (
               <button
-                key={track.slug}
+                key={group.trackSlug}
                 type="button"
-                onClick={() => setSelectedLevel(track.level)}
+                onClick={() => setSelectedTrack(group.trackSlug)}
                 className={`booklets-pill${active ? " is-active" : ""}`}
               >
-                <DifficultyBars level={track.level} active={active} />
-                <span>{track.shortTitle.replace("Upper Intermediate", "Upper Int.")}</span>
-                <span className="booklets-pill-count">{count}</span>
+                <DifficultyBars slug={group.trackSlug} active={active} />
+                <span>{group.shortTitle.replace("Upper Intermediate", "Upper Int.")}</span>
+                <span className="booklets-pill-count">{group.booklets.length}</span>
               </button>
             );
           })}
@@ -179,22 +157,6 @@ export function BookletsIndex({ groups }) {
         </div>
       </div>
 
-      {/* Quick Course Jump Strip */}
-      {!isFiltered && groups.length > 1 && (
-        <nav className="booklets-jumps" aria-label="Jump to course">
-          {groups.map((group) => (
-            <a
-              key={group.courseId}
-              href={`#course-${group.courseId}`}
-              className="booklets-jump"
-            >
-              <span>{shortenCourseTitle(group.courseTitle)}</span>
-              <span className="booklets-jump-num">{group.booklets.length}</span>
-            </a>
-          ))}
-        </nav>
-      )}
-
       {isFiltered && (
         <div className="booklets-result-bar">
           <span>
@@ -203,7 +165,7 @@ export function BookletsIndex({ groups }) {
           <button
             type="button"
             onClick={() => {
-              setSelectedLevel("all");
+              setSelectedTrack("all");
               setQuery("");
             }}
           >
@@ -219,7 +181,7 @@ export function BookletsIndex({ groups }) {
             type="button"
             className="btn-secondary h-9 px-4 text-xs"
             onClick={() => {
-              setSelectedLevel("all");
+              setSelectedTrack("all");
               setQuery("");
             }}
           >
@@ -233,19 +195,18 @@ export function BookletsIndex({ groups }) {
               (sum, b) => sum + (b.sizeBytes || 0),
               0
             );
-            const coverSrc = getTopicImageUrl(group.courseId);
 
             return (
               <section
-                key={group.courseId}
-                id={`course-${group.courseId}`}
-                aria-labelledby={`booklet-group-${group.courseId}`}
+                key={group.trackSlug}
+                id={`track-${group.trackSlug}`}
+                aria-labelledby={`booklet-group-${group.trackSlug}`}
                 className="booklets-group"
               >
-                {/* Editorial Faded Cover Header */}
+                {/* Curriculum Cover Banner (shared with homepage) */}
                 <div className="booklets-group-head">
                   <img
-                    src={coverSrc}
+                    src={assetUrl(group.coverSrc)}
                     alt=""
                     aria-hidden="true"
                     className="booklets-group-cover"
@@ -254,7 +215,7 @@ export function BookletsIndex({ groups }) {
 
                   <div className="booklets-group-meta">
                     <div className="booklets-group-badges">
-                      <span className="meta-chip blue">{group.levelLabel}</span>
+                      <span className="meta-chip blue">{group.step}</span>
                       <span className="booklets-group-stat">
                         {group.booklets.length}{" "}
                         {group.booklets.length === 1 ? "PDF" : "PDFs"}
@@ -265,14 +226,14 @@ export function BookletsIndex({ groups }) {
                         </span>
                       )}
                     </div>
-                    <h2 id={`booklet-group-${group.courseId}`}>
-                      {group.courseTitle}
+                    <h2 id={`booklet-group-${group.trackSlug}`}>
+                      {group.trackTitle}
                     </h2>
                     <Link
-                      href={`/courses/${group.courseId}`}
+                      href={`/tracks/${group.trackSlug}`}
                       className="booklets-group-link"
                     >
-                      <span>Open course</span>
+                      <span>Open track</span>
                       <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
                     </Link>
                   </div>
@@ -280,16 +241,19 @@ export function BookletsIndex({ groups }) {
 
                 {/* Booklet Card Grid */}
                 <div className="booklets-grid">
-                  {group.booklets.map((booklet) => {
+                  {group.booklets.map((booklet, idx) => {
                     const cleanTitle = booklet.title.replace(
                       /^Chapter\s+\d+:\s*/i,
                       ""
                     );
                     const sizeLabel = formatBytes(booklet.sizeBytes);
-                    const num = String(booklet.order + 1).padStart(2, "0");
+                    const num = String(idx + 1).padStart(2, "0");
 
                     return (
-                      <article key={booklet.moduleId} className="booklet-card">
+                      <article
+                        key={`${booklet.courseId}-${booklet.moduleId}`}
+                        className="booklet-card"
+                      >
                         <a
                           href={assetUrl(booklet.pdfHref)}
                           target="_blank"
@@ -327,7 +291,7 @@ export function BookletsIndex({ groups }) {
                             <Download className="h-3.5 w-3.5" />
                           </a>
                           <Link
-                            href={`/courses/${group.courseId}/${booklet.moduleId}`}
+                            href={`/courses/${booklet.courseId}/${booklet.moduleId}`}
                             className="booklet-act is-lesson"
                             aria-label={`Study ${cleanTitle}`}
                             title="Open interactive lesson"
