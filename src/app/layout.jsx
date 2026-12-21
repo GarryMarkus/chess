@@ -44,6 +44,7 @@ export const metadata = {
     },
     icons: {
         icon: [{ url: assetUrl("/images/logo-mark.svg"), type: "image/svg+xml" }],
+        shortcut: [assetUrl("/images/logo-mark.svg")],
     },
 };
 export default function RootLayout({ children, }) {
