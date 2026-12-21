@@ -18,12 +18,21 @@ export function moduleStorageKey(courseId, moduleId) {
 }
 export function loadModuleProgress(courseId, moduleId) {
     const all = loadAllProgress();
-    return (all[moduleStorageKey(courseId, moduleId)] || {
-        completed: false,
-        solvedExercises: {},
-        earnedPoints: 0,
-        updatedAt: 0,
-    });
+    const entry = all[moduleStorageKey(courseId, moduleId)];
+    if (!entry) {
+        return {
+            completed: false,
+            completedStudies: {},
+            solvedExercises: {},
+            earnedPoints: 0,
+            updatedAt: 0,
+        };
+    }
+    return {
+        ...entry,
+        completedStudies: entry.completedStudies || {},
+        solvedExercises: entry.solvedExercises || {},
+    };
 }
 export function saveModuleProgress(courseId, moduleId, next) {
     if (typeof window === "undefined")
