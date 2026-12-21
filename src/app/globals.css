@@ -1871,22 +1871,9 @@ details.module-panel {
 .booklets-page-shell {
   position: relative;
   z-index: 10;
-  width: min(100% - 2rem, 1148px);
+  width: min(92%, 1140px);
   margin-inline: auto;
-  padding: 1.1rem 0 0;
-}
-
-.booklets-masthead {
-  box-sizing: border-box;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.75rem;
-  min-height: 51px;
-  padding-bottom: 0.85rem;
-  margin-bottom: 1.05rem;
-  border-bottom: 1px solid transparent;
+  padding: 12px 0 48px;
 }
 
 .booklets-main {

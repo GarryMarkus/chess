@@ -73,13 +73,10 @@ export default function BookletsPage() {
 
   return (
     <div className="booklets-page-shell">
-      <div className="booklets-masthead">
-        <Link
-          href="/"
-          className="inline-flex items-center gap-2 font-mono-tech text-sm font-bold text-[var(--ink-900)] hover:no-underline"
-        >
+      <div className="home-meta">
+        <Link className="brand" href="/" prefetch>
           <img
-            className="h-5 w-5 shrink-0"
+            className="brand-logo"
             src={assetUrl("/images/logo-mark.svg")}
             alt=""
             aria-hidden="true"
@@ -92,6 +89,8 @@ export default function BookletsPage() {
           cmdPlaceholder="Jump to any track, course, or chapter..."
           label="Search"
           ariaLabel="Open quick search palette"
+          alwaysShowLabel
+          className="home-search"
         />
       </div>
 
