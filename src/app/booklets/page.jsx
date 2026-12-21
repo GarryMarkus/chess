@@ -1,11 +1,9 @@
 import fs from "node:fs";
 import path from "node:path";
-import Link from "next/link";
-import { assetUrl } from "@/lib/assets";
 import { LEVEL_METADATA, getAllCourses } from "@/lib/curriculum";
 import { TRACK_LADDER_ORDER, TRACK_SPECS } from "@/lib/tracks";
 import { buildHubCommandItems } from "@/lib/commands";
-import { CommandPaletteButton } from "@/components/Topbar";
+import { SiteHeader } from "@/components/SiteHeader";
 import { BookletsIndex } from "@/components/BookletsIndex";
 import { SiteFooter } from "@/components/SiteFooter";
 
@@ -72,30 +70,12 @@ export default function BookletsPage() {
   }).filter((group) => group && group.sections.length > 0);
 
   return (
-    <div className="booklets-page-shell">
-      <div className="home-meta">
-        <Link className="brand" href="/" prefetch>
-          <img
-            className="brand-logo"
-            src={assetUrl("/images/logo-mark.svg")}
-            alt=""
-            aria-hidden="true"
-          />
-          <span>chess</span>
-        </Link>
-
-        <CommandPaletteButton
-          cmdItems={cmdItems}
-          cmdPlaceholder="Jump to any track, course, or chapter..."
-          label="Search"
-          ariaLabel="Open quick search palette"
-          alwaysShowLabel
-          className="home-search"
-        />
+    <>
+      <SiteHeader cmdItems={cmdItems} />
+      <div className="booklets-page-shell">
+        <BookletsIndex groups={groups} />
+        <SiteFooter />
       </div>
-
-      <BookletsIndex groups={groups} />
-      <SiteFooter />
-    </div>
+    </>
   );
 }
