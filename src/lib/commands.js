@@ -2,6 +2,7 @@ import { TRACK_SPECS } from "@/lib/tracks";
 export function buildHubCommandItems(courses) {
     const items = [
         { href: "/#tracks", tag: "Section", title: "Learning Tracks" },
+        { href: "/booklets", tag: "PDFs", title: "Chapter Booklets Index" },
         ...TRACK_SPECS.map((t) => ({
             href: `/tracks/${t.slug}`,
             tag: "Roadmap",
