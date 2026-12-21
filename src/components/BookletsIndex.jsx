@@ -94,7 +94,7 @@ export function BookletsIndex({ groups }) {
   const isFiltered = selectedLevel !== "all" || Boolean(normalizedQuery);
 
   return (
-    <main className="pb-16 pt-5 sm:pt-7">
+    <main className="booklets-main">
       {/* Open Editorial Masthead */}
       <header className="booklets-hero">
         <div className="booklets-hero-row">

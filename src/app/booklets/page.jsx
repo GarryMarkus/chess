@@ -53,8 +53,8 @@ export default function BookletsPage() {
     .filter((group) => group.booklets.length > 0);
 
   return (
-    <div className="relative z-10 mx-auto max-w-[1120px] px-4 pt-6 sm:px-6 sm:pt-8">
-      <div className="mb-1 flex items-center justify-between gap-3">
+    <div className="booklets-page-shell">
+      <div className="booklets-masthead">
         <Link
           href="/"
           className="inline-flex items-center gap-2 font-mono-tech text-sm font-bold text-[var(--ink-900)] hover:no-underline"
