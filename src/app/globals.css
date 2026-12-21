@@ -9,7 +9,7 @@
   --font-display: var(--font-fraunces), "Fraunces", Georgia, serif;
   --font-sans: var(--font-bricolage), "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
   --font-secondary: var(--font-sans);
-  --font-mono: var(--font-martian-mono), "Martian Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-mono: var(--font-chakra-petch), "Chakra Petch", var(--font-sans);
   --font-code: var(--font-mono);
 
   /* Monochrome Black, Charcoal & Crisp White Palette (Frosted Obsidian Glass) */
@@ -160,6 +160,7 @@ main,
 
 .font-mono-tech {
   font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
 }
 
 /* Fraunces for display headings; Bricolage Grotesque for UI & reading prose. */
@@ -519,6 +520,7 @@ h1 {
   border-block: 1px solid var(--divider);
   color: white;
   font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
   white-space: pre-wrap;
 }
 

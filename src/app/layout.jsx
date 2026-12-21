@@ -1,4 +1,4 @@
-import { Bricolage_Grotesque, Fraunces, Martian_Mono } from "next/font/google";
+import { Bricolage_Grotesque, Chakra_Petch, Fraunces } from "next/font/google";
 import { assetUrl } from "@/lib/assets";
 import { LandscapeBackground } from "@/components/LandscapeBackground";
 import { BackToTop } from "@/components/BackToTop";
@@ -15,10 +15,10 @@ const bricolage = Bricolage_Grotesque({
     variable: "--font-bricolage",
     display: "swap",
 });
-const martianMono = Martian_Mono({
+const chakraPetch = Chakra_Petch({
     subsets: ["latin"],
-    weight: ["400", "500", "700"],
-    variable: "--font-martian-mono",
+    weight: ["400", "500", "600", "700"],
+    variable: "--font-chakra-petch",
     display: "swap",
 });
 export const viewport = {
@@ -48,7 +48,7 @@ export const metadata = {
     },
 };
 export default function RootLayout({ children, }) {
-    return (<html lang="en" className={`${fraunces.variable} ${bricolage.variable} ${martianMono.variable}`}>
+    return (<html lang="en" className={`${fraunces.variable} ${bricolage.variable} ${chakraPetch.variable}`}>
       <body>
         <LandscapeBackground />
         {children}
