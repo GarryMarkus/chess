@@ -37,7 +37,7 @@ export function CourseHubExplorer({ courses }) {
             <Link
               key={slug}
               href={`/tracks/${slug}`}
-              className="track-preview"
+              className={`track-preview${count ? "" : " is-upcoming"}`}
               data-roadmap-track={slug}
             >
               <img src={assetUrl(coverSrc)} alt={coverAlt} />

@@ -925,6 +925,15 @@ main,
 .track-preview:hover img {
   filter: saturate(1);
 }
+.track-preview.is-upcoming {
+  opacity: 0.72;
+}
+.track-preview.is-upcoming .track-meta {
+  color: #9a9ca8;
+}
+.track-preview.is-upcoming:hover {
+  opacity: 0.92;
+}
 
 .track-caption {
   padding: 0 18px 20px;
@@ -960,7 +969,13 @@ main,
   line-height: 1.3;
 }
 
-.track-caption h3 svg { flex-shrink: 0; }
+.track-caption h3 svg {
+  flex-shrink: 0;
+  transition: transform 160ms ease;
+}
+.track-preview:hover .track-caption h3 svg {
+  transform: translate(2px, -2px);
+}
 .track-caption p { font-size: 14px; line-height: 1.5; color: #b4b6c3; text-wrap: balance; }
 
 @media (max-width: 1080px) {
