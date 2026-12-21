@@ -6,6 +6,7 @@ import { buildHubCommandItems } from "@/lib/commands";
 import { TRACK_SPECS, getAdjacentTracks, getTrackBySlug, } from "@/lib/tracks";
 import { CommandPaletteButton } from "@/components/Topbar";
 import { TrackRoadmap } from "@/components/TrackRoadmap";
+import { SiteFooter } from "@/components/SiteFooter";
 export function generateStaticParams() {
     return TRACK_SPECS.map((t) => ({ trackId: t.slug }));
 }
@@ -30,5 +31,6 @@ export default async function TrackPage({ params, }) {
       </div>
 
       <TrackRoadmap track={track} courses={trackCourses} prevTrack={prev} nextTrack={next}/>
+      <SiteFooter />
     </div>);
 }

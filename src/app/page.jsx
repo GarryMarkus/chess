@@ -6,6 +6,7 @@ import { buildHubCommandItems } from "@/lib/commands";
 import { CommandPaletteButton } from "@/components/Topbar";
 import { HomePuzzleWidget } from "@/components/HomePuzzleWidget";
 import { CourseHubExplorer } from "@/components/CourseHubExplorer";
+import { SiteFooter } from "@/components/SiteFooter";
 
 export default function HomePage() {
   const courses = getAllCourses();
@@ -45,6 +46,7 @@ export default function HomePage() {
       </div>
       <HomePuzzleWidget positions={getFeaturedLessonPositions()} />
       <CourseHubExplorer courses={courses} />
+      <SiteFooter />
     </main>
   );
 }

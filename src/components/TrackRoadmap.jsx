@@ -130,7 +130,7 @@ export function TrackRoadmap({ track, courses, prevTrack, nextTrack }) {
   const ladderIdx = TRACK_LADDER_ORDER.indexOf(track.slug);
 
   return (
-    <main className="pb-16 pt-4 sm:pt-5">
+    <main className="pb-2 pt-4 sm:pt-5">
       {/* Visual Track Ladder Switcher */}
       <nav
         aria-label="Skill tracks"
