@@ -21,7 +21,7 @@ export function SiteFooter() {
           </>
         )}
         <span className="site-footer-dot" aria-hidden="true">·</span>
-        <Link href="/booklets">Chapter booklets</Link>
+        <Link href="/booklets">Chapter index</Link>
       </nav>
     </footer>
   );
