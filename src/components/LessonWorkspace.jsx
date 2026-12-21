@@ -1,5 +1,5 @@
 "use client";
-import React, { useCallback, useEffect, useMemo, useState } from "react";
+import React, { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { Chess } from "chess.js";
 import { ArrowLeft, ArrowRight, Award, BookOpen, CheckCircle2, ChevronFirst, ChevronLast, ChevronLeft, ChevronRight, Eye, FlaskConical, FolderTree, Layers, Lightbulb, PanelLeftClose, PanelLeftOpen, Pause, Play, RefreshCw, RotateCcw, Search, Swords, X, } from "lucide-react";
@@ -41,6 +41,42 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
     const [isAutoPlaying, setIsAutoPlaying] = useState(false);
     const [wrongMoveCount, setWrongMoveCount] = useState(0);
     const [sandboxReturnTab, setSandboxReturnTab] = useState(null);
+    const moreMenuRef = useRef(null);
+    const boardMenuRef = useRef(null);
+    const closeStudyMenus = useCallback(() => {
+        if (moreMenuRef.current)
+            moreMenuRef.current.open = false;
+        if (boardMenuRef.current)
+            boardMenuRef.current.open = false;
+    }, []);
+    useEffect(() => {
+        const onPointerDown = (e) => {
+            if (moreMenuRef.current?.open && !moreMenuRef.current.contains(e.target)) {
+                moreMenuRef.current.open = false;
+            }
+            if (boardMenuRef.current?.open && !boardMenuRef.current.contains(e.target)) {
+                boardMenuRef.current.open = false;
+            }
+        };
+        const onMenuEscape = (e) => {
+            if (e.key !== "Escape")
+                return;
+            if (moreMenuRef.current?.open) {
+                moreMenuRef.current.open = false;
+                moreMenuRef.current.querySelector("summary")?.focus();
+            }
+            if (boardMenuRef.current?.open) {
+                boardMenuRef.current.open = false;
+                boardMenuRef.current.querySelector("summary")?.focus();
+            }
+        };
+        document.addEventListener("pointerdown", onPointerDown);
+        document.addEventListener("keydown", onMenuEscape);
+        return () => {
+            document.removeEventListener("pointerdown", onPointerDown);
+            document.removeEventListener("keydown", onMenuEscape);
+        };
+    }, []);
     const [selectedTheoryIdx, setSelectedTheoryIdx] = useState(0);
     const [selectedExIdx, setSelectedExIdx] = useState(0);
     // Study / Theory navigation state
@@ -195,7 +231,10 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
         const onKey = (e) => {
             if (e.target instanceof HTMLInputElement ||
                 e.target instanceof HTMLTextAreaElement ||
-                e.target?.closest("select, button, summary, a, [contenteditable='true']")) {
+                e.target?.closest("select, [contenteditable='true']")) {
+                return;
+            }
+            if (e.key === " " && e.target?.closest("button, summary, a")) {
                 return;
             }
             if (e.key.toLowerCase() === "f" && !e.ctrlKey && !e.metaKey && !e.altKey) {
@@ -695,18 +734,23 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
                 Exercises ({totalSolved}/{exerciseGames.length})
               </button>)}
 
-            <details className="study-menu">
-              <summary>More</summary>
+            <CommandPaletteButton cmdItems={cmdItems} cmdPlaceholder="Jump to any track, chapter, or module..." label="Jump" ariaLabel="Open quick jump palette" iconOnly className="btn-secondary cb-icon-btn h-8 w-8"/>
+
+            <details className="study-menu" ref={moreMenuRef}>
+              <summary title={progress.completed ? "More actions (module completed)" : "More actions"}>
+                <span>More</span>
+                {progress.completed && <span className="study-menu-done-dot" aria-label="Module completed"/>}
+              </summary>
               <div className="study-menu-content">
-            {hasAnyContent ? (<button type="button" onClick={openSandboxFromCurrent} className={tab === "sandbox" ? "btn-primary-dark h-8 px-2.5 text-xs" : "btn-secondary h-8 px-2.5 text-xs"} title="Open free analysis board from current position">
+            {hasAnyContent ? (<button type="button" onClick={() => { openSandboxFromCurrent(); closeStudyMenus(); }} className={tab === "sandbox" ? "btn-primary-dark h-8 px-2.5 text-xs" : "btn-secondary h-8 px-2.5 text-xs"} title="Open free analysis board from current position">
                 <FlaskConical className="h-3.5 w-3.5"/>
                 Analyze
-              </button>) : (<button type="button" onClick={() => setTab("sandbox")} className="btn-primary-dark h-8 px-2.5 text-xs">
+              </button>) : (<button type="button" onClick={() => { setTab("sandbox"); closeStudyMenus(); }} className="btn-primary-dark h-8 px-2.5 text-xs">
                 <Layers className="h-3.5 w-3.5"/>
                 Analysis Board
               </button>)}
 
-            {module.pdfHref && (<a href={assetUrl(module.pdfHref)} target="_blank" rel="noopener noreferrer" className="btn-secondary px-3 py-2 text-sm" title="Open this module's PDF in a new tab">
+            {module.pdfHref && (<a href={assetUrl(module.pdfHref)} target="_blank" rel="noopener noreferrer" onClick={closeStudyMenus} className="btn-secondary px-3 py-2 text-sm" title="Open this module's PDF in a new tab">
                 <BookOpen className="h-4 w-4" aria-hidden="true"/>
                 Open module PDF
               </a>)}
@@ -715,14 +759,12 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
                 {progress.earnedPoints}/{scoring.maxPoints} pts
               </span>)}
 
-            {hasAnyContent && (<button type="button" onClick={toggleModuleCompleted} className={progress.completed ? "btn-primary-dark h-8 px-2.5 text-xs" : "btn-secondary h-8 px-2.5 text-xs"} style={progress.completed
+            {hasAnyContent && (<button type="button" onClick={() => { toggleModuleCompleted(); closeStudyMenus(); }} className={progress.completed ? "btn-primary-dark h-8 px-2.5 text-xs" : "btn-secondary h-8 px-2.5 text-xs"} style={progress.completed
                 ? { background: "var(--green)", borderColor: "var(--green)" }
                 : undefined}>
                 <CheckCircle2 className="h-3.5 w-3.5"/>
                 {progress.completed ? "Completed" : "Mark Done"}
               </button>)}
-
-            <CommandPaletteButton cmdItems={cmdItems} cmdPlaceholder="Jump to any track, chapter, or module..." label="Jump" ariaLabel="Open quick jump palette" iconOnly className="btn-secondary cb-icon-btn h-8 w-8"/>
               </div>
             </details>
           </div>
@@ -1125,17 +1167,17 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
                       </button>
                     </div>
 
-                    <details className="study-menu board-menu"><summary>Board</summary><div className="study-menu-content">
-                      <button type="button" onClick={() => { setIsAutoPlaying(false); goStart(); }} className="fanout-btn-secondary">
+                    <details className="study-menu board-menu" ref={boardMenuRef}><summary>Board</summary><div className="study-menu-content">
+                      <button type="button" onClick={() => { setIsAutoPlaying(false); goStart(); closeStudyMenus(); }} className="fanout-btn-secondary">
                         <ChevronFirst className="h-4 w-4"/> Start position
                       </button>
-                      <button type="button" onClick={() => { setIsAutoPlaying(false); goEnd(); }} className="fanout-btn-secondary">
+                      <button type="button" onClick={() => { setIsAutoPlaying(false); goEnd(); closeStudyMenus(); }} className="fanout-btn-secondary">
                         <ChevronLast className="h-4 w-4"/> Final position
                       </button>
                       <span className="font-mono-tech hidden text-[10.5px] text-[var(--fg3)] sm:inline" title="Right-click square to highlight, right-drag for arrow (Shift=Red, Alt=Blue, Ctrl=Yellow)">
                         ←/→ · Space · F
                       </span>
-                      <button type="button" onClick={() => setStudyOrientation((o) => (o === "w" ? "b" : "w"))} className="fanout-btn-secondary h-8 px-2.5 text-xs" title="Flip board (F)">
+                      <button type="button" onClick={() => { setStudyOrientation((o) => (o === "w" ? "b" : "w")); closeStudyMenus(); }} className="fanout-btn-secondary h-8 px-2.5 text-xs" title="Flip board (F)">
                         <RefreshCw className="h-3.5 w-3.5"/>
                         Flip
                       </button>

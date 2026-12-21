@@ -2005,9 +2005,9 @@ details.module-panel {
     order: 3;
     height: 100%;
     min-height: 0;
-    overflow: hidden;
-    display: flex;
-    flex-direction: column;
+    display: block;
+    overflow-y: auto;
+    overscroll-behavior: contain;
     border-top: none;
     border-left: 1px solid var(--border);
   }
@@ -2064,6 +2064,19 @@ details.module-panel {
   font-size: 12px;
   line-height: 1;
   color: var(--gold);
+}
+.study-menu summary:hover,
+.study-menu summary:focus-visible {
+  border-color: var(--gold);
+  background: #181a22;
+  outline: none;
+}
+.study-menu-done-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  background: var(--green);
+  flex-shrink: 0;
 }
 .study-menu[open] > summary { border-color: var(--gold); }
 .study-menu-content {
@@ -2142,7 +2155,6 @@ details.module-panel {
 
 @media (min-width: 1024px) {
   .cb-board-stage { width: min(100%, calc(100dvh - 235px)); }
-  .cb-pane-right { display: block; }
 }
 
 @media (max-width: 1023px) {
