@@ -4,12 +4,12 @@ export function assetUrl(path) {
     return `${BASE_PATH}${normalized}`;
 }
 const TOPIC_IMAGE_MAP = {
-    beginner: "/images/editorial/lesson_portrait_met.webp",
+    beginner: "/images/editorial/beginner_kids.webp",
     "core-tactical-motifs": "/images/editorial/tactics_battery.webp",
     "essential-endgame-studies": "/images/editorial/endgame_clock.webp",
-    "move-by-move-master-games": "/images/editorial/master_games_1914.webp",
-    "structured-fundamentals-1": "/images/editorial/lesson_portrait_met.webp",
-    "structured-fundamentals-2": "/images/editorial/master_games_1914.webp",
+    "move-by-move-master-games": "/images/editorial/openings_hall.webp",
+    "structured-fundamentals-1": "/images/editorial/beginner_kids.webp",
+    "structured-fundamentals-2": "/images/editorial/openings_hall.webp",
     "white-1d4-bf4-system": "/images/editorial/tactics_battery.webp",
     "black-1d6-defense": "/images/editorial/endgame_clock.webp",
     "deep-calculation-training": "/images/editorial/calculation_street.webp",
