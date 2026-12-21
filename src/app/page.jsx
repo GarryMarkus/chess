@@ -26,7 +26,10 @@ export default function HomePage() {
           className="home-search"
         />
       </div>
-      <h1 className="home-title">Think deeper. <span>Play sharper.</span></h1>
+      <h1 className="home-title">
+        <span className="home-title-left">Think deeper.</span>
+        <span className="home-title-right">Play sharper.</span>
+      </h1>
       <div className="home-intro">
         <p>Study annotated master games, practice tactics, and learn essential endgames.</p>
         <div className="home-actions">
