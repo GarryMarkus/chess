@@ -11,8 +11,8 @@ export const LEVEL_METADATA = {
         label: "Beginner",
         badge: "COMING SOON",
         summary: "Reserved for upcoming foundational lessons on rules, piece movement, and elementary checkmates.",
-        coverSrc: "/images/editorial/beginner_kids.webp",
-        coverAlt: "Young players practicing opening moves on a wooden chess set",
+        coverSrc: "/images/editorial/lesson_portrait_met.webp",
+        coverAlt: "Vintage portrait of a young student and mentor studying a wooden chess set",
     },
     intermediate: {
         id: "intermediate",
@@ -27,16 +27,16 @@ export const LEVEL_METADATA = {
         label: "Upper Intermediate",
         badge: "LIVE",
         summary: "Structured positional & tactical mastery topics alongside complete White and Black opening systems.",
-        coverSrc: "/images/editorial/fundamentals_simul.webp",
-        coverAlt: "Master demonstrating strategic moves over a wooden tournament board",
+        coverSrc: "/images/editorial/master_games_1914.webp",
+        coverAlt: "Two chess masters studying a classical tournament game with wall board and clock",
     },
     advanced: {
         id: "advanced",
         label: "Advanced",
         badge: "LIVE",
         summary: "Dynamic vs. static evaluation, candidate move trees, and deep tournament calculation studies.",
-        coverSrc: "/images/editorial/calculation_street.webp",
-        coverAlt: "Players calculating a complex middlegame position over the board",
+        coverSrc: "/images/editorial/endgame_clock.webp",
+        coverAlt: "Wooden analog chess clock beside endgame pieces in dramatic low light",
     },
 };
 /**
