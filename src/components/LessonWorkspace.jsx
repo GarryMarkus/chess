@@ -2,7 +2,7 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { Chess } from "chess.js";
-import { ArrowLeft, ArrowRight, Award, BookOpen, CheckCircle2, ChevronFirst, ChevronLast, ChevronLeft, ChevronRight, Eye, FlaskConical, FolderTree, Layers, Lightbulb, PanelLeftClose, PanelLeftOpen, Pause, Play, RefreshCw, RotateCcw, Search, Swords, X, } from "lucide-react";
+import { ArrowLeft, ArrowRight, Award, BookOpen, CheckCircle2, ChevronFirst, ChevronLast, ChevronLeft, ChevronRight, Eye, FlaskConical, FolderTree, Layers, Lightbulb, Lock, PanelLeftClose, PanelLeftOpen, Pause, Play, RefreshCw, RotateCcw, Search, Swords, X, } from "lucide-react";
 import { loadAllProgress, loadModuleProgress, moduleStorageKey, saveModuleProgress, } from "@/lib/progress";
 import { assetUrl } from "@/lib/assets";
 import { getTrackByLevel } from "@/lib/tracks";
@@ -98,16 +98,20 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
     const [sandboxOrientation, setSandboxOrientation] = useState("w");
     // Endgame section filter (for 123-study catalog)
     const [sectionFilter, setSectionFilter] = useState("All");
+    const currentModuleKey = moduleStorageKey(course.id, module.moduleId);
+    const [progressLoadedKey, setProgressLoadedKey] = useState(null);
     // Persistent user progress
     const [progress, setProgress] = useState({
         completed: false,
+        completedStudies: {},
         solvedExercises: {},
         earnedPoints: 0,
         updatedAt: 0,
     });
     useEffect(() => {
         setProgress(loadModuleProgress(course.id, module.moduleId));
-    }, [course.id, module.moduleId]);
+        setProgressLoadedKey(currentModuleKey);
+    }, [course.id, module.moduleId, currentModuleKey]);
     // Keep course-wide completion checkmarks synced across sidebar and ribbon
     useEffect(() => {
         const syncAll = () => {
@@ -150,6 +154,30 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
         resetCurrentExercise();
     }, [selectedExIdx, resetCurrentExercise]);
     const mainline = useMemo(() => (activeStudyGame ? flattenMainline(activeStudyGame.moves) : []), [activeStudyGame]);
+    // Track finished studies (static 0-move studies on view; animated studies on reaching final move)
+    useEffect(() => {
+        if (progressLoadedKey !== currentModuleKey || tab !== "theory" || !activeStudyGame)
+            return;
+        const reachedEnd = mainline.length === 0 || (activeNode !== null && activeNode.id === mainline[mainline.length - 1].id);
+        if (!reachedEnd)
+            return;
+        setProgress((prev) => {
+            const existing = prev.completedStudies || {};
+            if (existing[activeStudyGame.id])
+                return prev;
+            const nextProg = {
+                ...prev,
+                completedStudies: { ...existing, [activeStudyGame.id]: true },
+                updatedAt: Date.now(),
+            };
+            saveModuleProgress(course.id, module.moduleId, nextProg);
+            return nextProg;
+        });
+    }, [progressLoadedKey, currentModuleKey, tab, activeStudyGame, mainline, activeNode, course.id, module.moduleId]);
+    const completedStudiesMap = progress.completedStudies || {};
+    const completedStudiesCount = theoryGames.filter((g) => Boolean(completedStudiesMap[g.id])).length;
+    const exercisesUnlocked = !hasTheory || completedStudiesCount >= theoryGames.length || progress.completed;
+    const exercisesLockHint = `Finish all ${theoryGames.length} ${theoryGames.length === 1 ? "study" : "studies"} to unlock exercises (${completedStudiesCount}/${theoryGames.length})`;
     const goStart = useCallback(() => setActiveNode(null), []);
     const goEnd = useCallback(() => {
         if (mainline.length > 0)
@@ -659,15 +687,17 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
           <ArrowLeft className="h-3.5 w-3.5 shrink-0"/>
           <span>Prev</span>
         </Link>) : (<div />)}
-      {showExercisesNext ? (<button type="button" onClick={() => {
+      {showExercisesNext ? (<button type="button" disabled={!exercisesUnlocked} onClick={() => {
+                if (!exercisesUnlocked)
+                    return;
                 setIsAutoPlaying(false);
                 setTab("exercises");
                 setSandboxReturnTab(null);
                 setRightPaneTab("notation");
-            }} className="btn-primary-dark justify-center gap-1.5 whitespace-nowrap px-3 py-2 text-xs" title={`Practice exercises (${totalSolved}/${exerciseGames.length} solved)`}>
-          <Swords className="h-3.5 w-3.5 shrink-0"/>
+            }} className={exercisesUnlocked ? "btn-primary-dark justify-center gap-1.5 whitespace-nowrap px-3 py-2 text-xs" : "btn-secondary justify-center gap-1.5 whitespace-nowrap px-3 py-2 text-xs opacity-50 cursor-not-allowed"} title={exercisesUnlocked ? `Practice exercises (${totalSolved}/${exerciseGames.length} solved)` : exercisesLockHint}>
+          {exercisesUnlocked ? <Swords className="h-3.5 w-3.5 shrink-0"/> : <Lock className="h-3.5 w-3.5 shrink-0"/>}
           <span>Exercises</span>
-          <ArrowRight className="h-3.5 w-3.5 shrink-0"/>
+          {exercisesUnlocked ? <ArrowRight className="h-3.5 w-3.5 shrink-0"/> : <span className="font-mono-tech text-[10.5px]">{completedStudiesCount}/{theoryGames.length}</span>}
         </button>) : nextModule ? (<Link href={`/courses/${course.id}/${nextModule.moduleId}`} className="btn-primary-dark justify-center gap-1.5 whitespace-nowrap px-3 py-2 text-xs" title={`Next: ${nextModule.title}`}>
           <span>Next</span>
           <ArrowRight className="h-3.5 w-3.5 shrink-0"/>
@@ -716,15 +746,19 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
                 {theoryGames.length > 1 && <span className="opacity-70">{theoryGames.length}</span>}
               </button>)}
 
-            {hasExercises && (<button type="button" onClick={() => {
+            {hasExercises && (<button type="button" disabled={!exercisesUnlocked} onClick={() => {
+                if (!exercisesUnlocked)
+                    return;
                 setIsAutoPlaying(false);
                 setTab("exercises");
                 setSandboxReturnTab(null);
                 setRightPaneTab("notation");
-            }} className={tab === "exercises" ? "btn-primary-dark h-8 gap-1.5 px-2.5 text-xs" : "btn-secondary h-8 gap-1.5 px-2.5 text-xs"} title="Practice exercises">
-                <Swords className="h-3.5 w-3.5"/>
+            }} className={tab === "exercises" ? "btn-primary-dark h-8 gap-1.5 px-2.5 text-xs" : exercisesUnlocked ? "btn-secondary h-8 gap-1.5 px-2.5 text-xs" : "btn-secondary h-8 gap-1.5 px-2.5 text-xs opacity-50 cursor-not-allowed"} title={exercisesUnlocked ? "Practice exercises" : exercisesLockHint}>
+                {exercisesUnlocked ? <Swords className="h-3.5 w-3.5"/> : <Lock className="h-3.5 w-3.5"/>}
                 <span>Drill</span>
-                <span className="font-mono-tech text-[10.5px] opacity-80">{totalSolved}/{exerciseGames.length}</span>
+                <span className="font-mono-tech text-[10.5px] opacity-80">
+                  {exercisesUnlocked ? `${totalSolved}/${exerciseGames.length}` : `${completedStudiesCount}/${theoryGames.length}`}
+                </span>
               </button>)}
 
             <CommandPaletteButton cmdItems={cmdItems} cmdPlaceholder="Jump to any track, chapter, or module..." label="Jump" ariaLabel="Open quick jump palette" iconOnly className="btn-secondary cb-icon-btn h-8 w-8"/>
@@ -841,6 +875,7 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
                               No matches
                             </div>) : (filteredTheoryIndices.map(({ g, idx }) => {
                         const isActiveStudy = tab === "theory" && idx === selectedTheoryIdx;
+                        const isStudyDone = Boolean(completedStudiesMap[g.id]);
                         const label = module.kind === "endgames"
                             ? `#${g.round || idx + 1} ${g.topic || g.event}`
                             : module.kind === "game" &&
@@ -854,8 +889,11 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
                                 setRightPaneTab("notation");
                                 setMobileDrawerOpen(false);
                             }} className={`cb-list-item${isActiveStudy ? " active" : ""}`}>
-                                  <span className="truncate">{label}</span>
-                                  {isActiveStudy ? (<span className="h-1.5 w-1.5 shrink-0 rounded-full" style={{ backgroundColor: "var(--blue)" }} aria-label="Open"/>) : (<ChevronRight className="h-3 w-3 shrink-0 text-[var(--fg3)]" aria-hidden="true"/>)}
+                                  <span className="flex min-w-0 items-center gap-1.5">
+                                    {isStudyDone && <CheckCircle2 aria-label="Completed" className="h-3 w-3 shrink-0 text-[var(--green)]"/>}
+                                    <span className="truncate">{label}</span>
+                                  </span>
+                                  {isActiveStudy ? (<span className="h-1.5 w-1.5 shrink-0 rounded-full" style={{ backgroundColor: "var(--blue)" }} aria-label="Open"/>) : !isStudyDone ? (<ChevronRight className="h-3 w-3 shrink-0 text-[var(--fg3)]" aria-hidden="true"/>) : null}
                                 </button>);
                     }))}
                         </div>
@@ -882,23 +920,24 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
                                   {idx + 1}
                                 </button>);
                         })}
-                          </div>) : (<button type="button" onClick={() => {
+                          </div>) : (<button type="button" disabled={!exercisesUnlocked} onClick={() => {
+                            if (!exercisesUnlocked)
+                                return;
                             setIsAutoPlaying(false);
                             setTab("exercises");
                             setSandboxReturnTab(null);
                             setRightPaneTab("notation");
                             setMobileDrawerOpen(false);
-                        }} className="cb-list-item" style={{
+                        }} className={`cb-list-item${exercisesUnlocked ? "" : " opacity-50 cursor-not-allowed"}`} style={{
                             borderColor: "var(--border)",
                             backgroundColor: "var(--surface)",
-                        }}>
+                        }} title={exercisesUnlocked ? "Open exercises" : exercisesLockHint}>
                             <span className="flex min-w-0 items-center gap-1.5">
-                              <Swords className="h-3.5 w-3.5 shrink-0 text-[var(--blue)]"/>
+                              {exercisesUnlocked ? <Swords className="h-3.5 w-3.5 shrink-0 text-[var(--blue)]"/> : <Lock className="h-3.5 w-3.5 shrink-0 text-[var(--fg3)]"/>}
                               <span className="truncate">Exercises</span>
                             </span>
-                            <span className="inline-flex shrink-0 items-center gap-1 text-[11px] text-[var(--blue)]">
-                              {totalSolved}/{exerciseGames.length}
-                              <ArrowRight className="h-3 w-3" aria-hidden="true"/>
+                            <span className="inline-flex shrink-0 items-center gap-1 text-[11px]" style={{ color: exercisesUnlocked ? "var(--blue)" : "var(--fg3)" }}>
+                              {exercisesUnlocked ? (<>{totalSolved}/{exerciseGames.length}<ArrowRight className="h-3 w-3" aria-hidden="true"/></>) : (<>{completedStudiesCount}/{theoryGames.length}</>)}
                             </span>
                           </button>)}
                       </div>)}
