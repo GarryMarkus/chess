@@ -7,6 +7,9 @@ export default function sitemap() {
         {
             url: `${SITE_URL}/`,
         },
+        {
+            url: `${SITE_URL}/booklets/`,
+        },
     ];
     for (const track of TRACK_SPECS) {
         entries.push({
