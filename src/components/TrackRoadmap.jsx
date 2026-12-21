@@ -8,17 +8,17 @@ function ChapterRow({ courseId, mod, isDone, isNextUp, }) {
     const cleanTitle = mod.title.replace(/^Chapter\s+\d+:\s*/i, "");
     const num = String(mod.order + 1).padStart(2, "0");
     if (!mod.isReady) {
-        return (<div className="flex items-center justify-between gap-2 rounded-lg border px-3 py-2 font-mono-tech text-[11px] opacity-55" style={{
+        return (<div className="flex items-center justify-between gap-2 rounded-lg border px-3 py-2.5 font-mono-tech text-[13px] opacity-60" style={{
                 borderColor: "var(--divider)",
                 backgroundColor: "rgba(10, 12, 20, 0.35)",
             }}>
         <span className="truncate text-[var(--fg2)]">
           {num} · {cleanTitle}
         </span>
-        <span className="shrink-0 text-[9.5px] text-[var(--fg3)]">SOON</span>
+        <span className="shrink-0 text-[11px] font-bold tracking-wide text-[var(--fg3)]">SOON</span>
       </div>);
     }
-    return (<Link href={`/courses/${courseId}/${mod.moduleId}`} className="group flex items-center justify-between gap-2 rounded-lg border px-3 py-2 font-mono-tech text-[11px] transition-colors hover:border-[var(--border-strong)] hover:bg-[var(--hover)] hover:no-underline" style={{
+    return (<Link href={`/courses/${courseId}/${mod.moduleId}`} className="group flex items-center justify-between gap-2 rounded-lg border px-3 py-2.5 font-mono-tech text-[13px] transition-colors hover:border-[var(--border-strong)] hover:bg-[var(--hover)] hover:no-underline" style={{
             borderColor: isDone
                 ? "rgba(52, 211, 153, 0.35)"
                 : isNextUp
@@ -30,8 +30,8 @@ function ChapterRow({ courseId, mod, isDone, isNextUp, }) {
                     ? "var(--blue-soft)"
                     : "var(--elevated)",
         }}>
-      <span className="flex min-w-0 items-center gap-2">
-        <span className="shrink-0 text-[10.5px] font-bold" style={{
+      <span className="flex min-w-0 items-center gap-2.5">
+        <span className="shrink-0 text-xs font-bold" style={{
             color: isDone
                 ? "var(--green)"
                 : isNextUp
@@ -45,14 +45,14 @@ function ChapterRow({ courseId, mod, isDone, isNextUp, }) {
         </span>
       </span>
 
-      <span className="shrink-0 text-[10px] font-bold" style={{
+      <span className="inline-flex shrink-0 items-center text-[11px] font-bold" style={{
             color: isDone
                 ? "var(--green)"
                 : isNextUp
                     ? "var(--blue)"
                     : "var(--fg3)",
         }}>
-        {isDone ? "DONE" : isNextUp ? "NEXT" : "->"}
+        {isDone ? "DONE" : isNextUp ? "NEXT" : <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" aria-hidden="true"/>}
       </span>
     </Link>);
 }
@@ -237,7 +237,7 @@ export function TrackRoadmap({ track, courses, prevTrack, nextTrack, }) {
                   <div className="p-4 sm:p-5">
                     <div className="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between">
                       <div className="min-w-0 space-y-1">
-                        <div className="flex flex-wrap items-center gap-2 font-mono-tech text-[10.5px]">
+                        <div className="flex flex-wrap items-center gap-2 font-mono-tech text-xs">
                           <span className="font-bold uppercase tracking-wider text-[var(--fg3)]">
                             Stage {String(stageIdx + 1).padStart(2, "0")}
                           </span>
@@ -267,7 +267,7 @@ export function TrackRoadmap({ track, courses, prevTrack, nextTrack, }) {
                           </Link>
                         </h3>
 
-                        <p className="max-w-xl text-xs leading-relaxed text-[var(--fg2)]">
+                        <p className="max-w-xl text-sm leading-relaxed text-[var(--fg2)]">
                           {course.description}
                         </p>
                       </div>
@@ -310,7 +310,7 @@ export function TrackRoadmap({ track, courses, prevTrack, nextTrack, }) {
                       {course.modules.length > 8 && (<button type="button" onClick={() => setExpandedStages((prev) => ({
                             ...prev,
                             [course.id]: !isExpanded,
-                        }))} className="mt-2.5 inline-flex items-center gap-1 font-mono-tech text-[11px] font-bold text-[var(--fg2)] hover:text-[var(--ink-900)]">
+                        }))} className="mt-2.5 inline-flex items-center gap-1 font-mono-tech text-xs font-bold text-[var(--fg2)] hover:text-[var(--ink-900)]">
                           {isExpanded ? (<>
                               Show fewer chapters <ChevronUp className="h-3.5 w-3.5"/>
                             </>) : (<>
@@ -330,7 +330,7 @@ export function TrackRoadmap({ track, courses, prevTrack, nextTrack, }) {
         {prevTrack ? (<Link href={`/tracks/${prevTrack.slug}`} className="glass-panel group flex items-center gap-3 rounded-xl border p-4 transition-colors hover:border-[var(--border-strong)] hover:no-underline" style={{ borderColor: "var(--border)" }}>
             <ArrowLeft className="h-4 w-4 shrink-0 text-[var(--fg3)] transition-transform group-hover:-translate-x-0.5 group-hover:text-[var(--blue)]"/>
             <div className="min-w-0">
-              <div className="font-mono-tech text-[10px] uppercase tracking-wider text-[var(--fg3)]">
+              <div className="font-mono-tech text-[11px] uppercase tracking-wider text-[var(--fg3)]">
                 Previous Track
               </div>
               <div className="font-mono-tech truncate text-sm font-bold text-[var(--ink-900)]">
@@ -341,7 +341,7 @@ export function TrackRoadmap({ track, courses, prevTrack, nextTrack, }) {
 
         {nextTrack && (<Link href={`/tracks/${nextTrack.slug}`} className="glass-panel group flex items-center justify-end gap-3 rounded-xl border p-4 text-right transition-colors hover:border-[var(--border-strong)] hover:no-underline" style={{ borderColor: "var(--border)" }}>
             <div className="min-w-0">
-              <div className="font-mono-tech text-[10px] uppercase tracking-wider text-[var(--fg3)]">
+              <div className="font-mono-tech text-[11px] uppercase tracking-wider text-[var(--fg3)]">
                 Next Track
               </div>
               <div className="font-mono-tech truncate text-sm font-bold text-[var(--ink-900)]">
