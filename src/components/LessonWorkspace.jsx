@@ -788,17 +788,17 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
             </div>
 
             <div className="mb-2.5 grid grid-cols-2 gap-1 rounded-lg border p-1" style={{ borderColor: "var(--border)", backgroundColor: "var(--surface)" }}>
-              <button type="button" onClick={() => setLeftPaneTab("navigator")} className={`font-mono-tech flex items-center justify-center gap-1.5 rounded px-2 py-1.5 text-[11px] font-bold transition-colors ${leftPaneTab === "navigator"
+              <button type="button" onClick={() => setLeftPaneTab("navigator")} className={`font-mono-tech flex items-center justify-center gap-1.5 rounded px-2 py-1.5 text-xs font-bold transition-colors ${leftPaneTab === "navigator"
             ? "bg-[var(--ink-900)] text-[var(--fg-inv)]"
             : "text-[var(--fg2)] hover:bg-[var(--hover)]"}`}>
-                <Layers className="h-3 w-3"/>
-                This Topic
+                <Layers className="h-3.5 w-3.5"/>
+                Chapter
               </button>
-              <button type="button" onClick={() => setLeftPaneTab("topics")} className={`font-mono-tech flex items-center justify-center gap-1.5 rounded px-2 py-1.5 text-[11px] font-bold transition-colors ${leftPaneTab === "topics"
+              <button type="button" onClick={() => setLeftPaneTab("topics")} className={`font-mono-tech flex items-center justify-center gap-1.5 rounded px-2 py-1.5 text-xs font-bold transition-colors ${leftPaneTab === "topics"
             ? "bg-[var(--ink-900)] text-[var(--fg-inv)]"
             : "text-[var(--fg2)] hover:bg-[var(--hover)]"}`}>
-                <FolderTree className="h-3 w-3"/>
-                All Topics
+                <FolderTree className="h-3.5 w-3.5"/>
+                Topics
               </button>
             </div>
 
@@ -811,37 +811,21 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
             </div>
 
             {leftPaneTab === "navigator" ? (<div className="space-y-4">
-                {/* Current Chapter Contents — Always clearly separated from Course Chapters */}
+                {/* Current Chapter Contents */}
                 {hasAnyContent && (<div className="space-y-3 rounded-lg border p-2.5" style={{
                     borderColor: "var(--border-strong)",
                     backgroundColor: "rgba(24, 28, 42, 0.55)",
                 }}>
-                    <div className="flex items-center justify-between gap-2 px-0.5">
-                      <span className="font-mono-tech text-[10px] font-bold uppercase tracking-wider text-[var(--blue)]">
-                        In This Chapter
-                      </span>
-                      <span className="font-mono-tech text-[10px] text-[var(--fg3)]">
-                        {[
-                    hasTheory
-                        ? `${theoryGames.length} ${module.kind === "game" ? "game" : theoryGames.length === 1 ? "study" : "studies"}`
-                        : null,
-                    hasExercises ? `${exerciseGames.length} ex` : null,
-                ]
-                    .filter(Boolean)
-                    .join(" · ")}
-                      </span>
-                    </div>
-
                     <SidebarModuleCheckpoint courseId={course.id} moduleId={module.moduleId} exerciseCount={exerciseGames.length} maxPoints={scoring?.maxPoints || 0}/>
 
-                    {/* Studies / Annotated Games list — Always shown even when there is only 1 */}
+                    {/* Studies / Annotated Games list */}
                     {hasTheory && (<div className="space-y-1.5">
                         <div className="side-group-title" style={{ marginLeft: 0 }}>
                           {module.kind === "game"
-                        ? `ANNOTATED GAME (${theoryGames.length})`
+                        ? `GAME`
                         : module.kind === "endgames"
-                            ? `ENDGAME STUDIES (${filteredTheoryIndices.length})`
-                            : `${theoryGames.length === 1 ? "STUDY" : "STUDIES"} (${filteredTheoryIndices.length})`}
+                            ? `STUDIES · ${filteredTheoryIndices.length}`
+                            : `${theoryGames.length === 1 ? "STUDY" : `STUDIES · ${filteredTheoryIndices.length}`}`}
                         </div>
 
                         {module.kind === "endgames" && sections.length > 2 && (<div className="mb-1.5 flex flex-wrap gap-1">
@@ -861,7 +845,7 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
 
                         <div className="max-h-56 space-y-0.5 overflow-y-auto pr-0.5">
                           {filteredTheoryIndices.length === 0 ? (<div className="px-2 py-2 font-mono-tech text-[11px] text-[var(--fg3)]">
-                              No matching studies.
+                              No matches
                             </div>) : (filteredTheoryIndices.map(({ g, idx }) => {
                         const isActiveStudy = tab === "theory" && idx === selectedTheoryIdx;
                         const label = module.kind === "endgames"
@@ -878,22 +862,16 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
                                 setMobileDrawerOpen(false);
                             }} className={`cb-list-item${isActiveStudy ? " active" : ""}`}>
                                   <span className="truncate">{label}</span>
-                                  <span className="shrink-0 text-[10px]" style={{
-                                color: isActiveStudy
-                                    ? "var(--blue)"
-                                    : "var(--fg3)",
-                            }}>
-                                    {isActiveStudy ? "OPEN" : "VIEW"}
-                                  </span>
+                                  {isActiveStudy ? (<span className="h-1.5 w-1.5 shrink-0 rounded-full" style={{ backgroundColor: "var(--blue)" }} aria-label="Open"/>) : (<ChevronRight className="h-3 w-3 shrink-0 text-[var(--fg3)]" aria-hidden="true"/>)}
                                 </button>);
                     }))}
                         </div>
                       </div>)}
 
-                    {/* Exercises section — Grid when active, clear 1-click launcher otherwise */}
+                    {/* Exercises section */}
                     {hasExercises && (<div className="space-y-1.5">
                         <div className="side-group-title" style={{ marginLeft: 0 }}>
-                          EXERCISES ({totalSolved}/{exerciseGames.length} SOLVED)
+                          EXERCISES · {totalSolved}/{exerciseGames.length}
                         </div>
 
                         {tab === "exercises" ? (<div className="grid grid-cols-5 gap-1">
@@ -922,13 +900,12 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
                             backgroundColor: "var(--surface)",
                         }}>
                             <span className="flex min-w-0 items-center gap-1.5">
-                              <Swords className="h-3 w-3 shrink-0 text-[var(--blue)]"/>
-                              <span className="truncate">
-                                Solve {exerciseGames.length} Exercises
-                              </span>
+                              <Swords className="h-3.5 w-3.5 shrink-0 text-[var(--blue)]"/>
+                              <span className="truncate">Exercises</span>
                             </span>
-                            <span className="shrink-0 text-[10px] text-[var(--blue)]">
-                              {totalSolved}/{exerciseGames.length} -&gt;
+                            <span className="inline-flex shrink-0 items-center gap-1 text-[11px] text-[var(--blue)]">
+                              {totalSolved}/{exerciseGames.length}
+                              <ArrowRight className="h-3 w-3" aria-hidden="true"/>
                             </span>
                           </button>)}
                       </div>)}
@@ -937,19 +914,14 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
                 {/* Chapters / Sections within current Topic */}
                 <div className="space-y-1.5">
                   <div className="side-group-title" style={{ marginLeft: 0 }}>
-                    COURSE CHAPTERS ({readyCourseModules.length}/{course.modules.length || 0})
+                    CHAPTERS · {readyCourseModules.length}/{course.modules.length || 0}
                   </div>
 
-                  {course.modules.length === 0 ? (<div className="rounded-lg border p-3 text-xs text-[var(--fg2)]" style={{ borderColor: "var(--border)", backgroundColor: "var(--surface)" }}>
-                      <div className="font-mono-tech font-bold text-[var(--ink-900)]">
-                        Empty Category
-                      </div>
-                      <p className="mt-1 leading-relaxed">
-                        {course.description}
-                      </p>
+                  {course.modules.length === 0 ? (<div className="rounded-lg border p-3 font-mono-tech text-xs text-[var(--fg3)]" style={{ borderColor: "var(--border)", backgroundColor: "var(--surface)" }}>
+                      Coming soon
                     </div>) : (<div className="space-y-0.5">
                       {filteredCourseModules.length === 0 ? (<div className="px-2 py-2 font-mono-tech text-[11px] text-[var(--fg3)]">
-                          No matching chapters.
+                          No matches
                         </div>) : (filteredCourseModules.map((item) => {
                     const isCurr = item.moduleId === module.moduleId;
                     const isDone = Boolean(allCompletedMap[moduleStorageKey(course.id, item.moduleId)]);
@@ -959,9 +931,7 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
                                   {String(item.order + 1).padStart(2, "0")} ·{" "}
                                   {item.title.replace(/^Chapter\s+\d+:\s*/i, "")}
                                 </span>
-                                <span className="shrink-0 text-[10px] text-[var(--fg3)]">
-                                  QUEUED
-                                </span>
+                                <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-white/15" aria-label="Queued"/>
                               </div>);
                     }
                     return (<Link key={item.moduleId} href={`/courses/${course.id}/${item.moduleId}`} onClick={() => setMobileDrawerOpen(false)} className={`cb-list-item${isCurr ? " active" : ""}`}>
@@ -972,15 +942,7 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
                                   {item.title.replace(/^Chapter\s+\d+:\s*/i, "")}
                                 </span>
                               </span>
-                              <span className="shrink-0 text-[10px]" style={{
-                            color: isDone
-                                ? "var(--green)"
-                                : isCurr
-                                    ? "var(--blue)"
-                                    : "var(--fg3)",
-                        }}>
-                                {isCurr ? "OPEN" : isDone ? "DONE" : "GO"}
-                              </span>
+                              {isCurr ? (<span className="h-1.5 w-1.5 shrink-0 rounded-full" style={{ backgroundColor: "var(--blue)" }} aria-label="Open"/>) : !isDone ? (<ChevronRight className="h-3 w-3 shrink-0 text-[var(--fg3)]" aria-hidden="true"/>) : null}
                             </Link>);
                 }))}
                     </div>)}
@@ -1299,7 +1261,7 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
                         {activeNode ? `Move ${activeNode.san} Commentary` : "Position Notes"}
                       </div>
                       <div className="flex flex-col gap-2 text-[16px] leading-[1.75] text-[var(--fg-body)]">
-                        {(studyComment || "Step through moves below, click any move in the notation sheet, or drag a piece on the board.")
+                        {(studyComment || "← → or click a move below.")
                     .split(/\n+/)
                     .map((p) => p.trim())
                     .filter(Boolean)
@@ -1408,24 +1370,15 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
                   </>)}
 
                 {tab === "sandbox" && (<>
-                    <div className="callout-box blue flex shrink-0 flex-col gap-2">
-                      <div className="callout-head" style={{ marginBottom: 0 }}>
-                        {course.levelLabel} · {course.title}
-                      </div>
-                      <p className="m-0 text-[16px] leading-[1.75] text-[var(--fg-body)]">
-                        {course.description}
-                      </p>
-                    </div>
-
                     <div className="flex min-h-0 flex-1 flex-col gap-2.5 rounded-lg border p-3.5" style={{
                     borderColor: "var(--divider)",
                     backgroundColor: "var(--surface)",
                 }}>
                       <div className="mini-label shrink-0 border-b pb-2" style={{ borderColor: "rgba(255, 255, 255, 0.08)" }}>
-                        ANALYSIS MOVES
+                        ANALYSIS
                       </div>
                       {sandboxHistory.length <= 1 ? (<p className="m-0 font-mono-tech text-xs text-[var(--fg3)]">
-                          Click or drag pieces directly on the center board to inspect variations.
+                          Drag pieces to explore.
                         </p>) : (<div className="cb-explain-scroll flex max-h-[260px] min-h-0 flex-1 flex-wrap content-start gap-1.5 overflow-y-auto pr-1.5 lg:max-h-none">
                           {sandboxHistory.slice(1).map((item, i) => {
                         const ply = i + 1;
@@ -1443,78 +1396,78 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
                   </>)}
               </div>)}
 
-            {rightPaneTab === "themes" && (<div className="cb-explain-scroll flex min-h-0 flex-1 flex-col gap-4 overflow-y-auto pr-1">
-                <div className="shrink-0 rounded-lg border p-3.5" style={{ borderColor: "var(--divider)", backgroundColor: "var(--elevated)" }}>
-                  <div className="mini-label">TOPIC OVERVIEW</div>
-                  <p className="mt-1.5 text-[16px] leading-[1.75] text-[var(--fg-body)]">
-                    {course.description}
-                  </p>
-                </div>
+            {rightPaneTab === "themes" && (<div className="cb-explain-scroll flex min-h-0 flex-1 flex-col gap-3 overflow-y-auto pr-1">
+                {themes.length > 0 && (<div className="flex shrink-0 flex-col gap-2">
+                    <div className="mini-label">KEY PATTERNS</div>
+                    <div className="flex flex-col gap-1.5">
+                      {themes.map((t, idx) => (<details key={idx} className="rounded-lg border px-3 py-2.5" style={{ borderColor: "var(--divider)", backgroundColor: "var(--elevated)" }}>
+                          <summary className="cursor-pointer font-mono-tech text-[13px] font-bold text-[var(--ink-900)]">
+                            {t.title}
+                          </summary>
+                          <p className="mt-2 text-[14px] leading-[1.65] text-[var(--fg2)]">
+                            {t.body}
+                          </p>
+                        </details>))}
+                    </div>
+                  </div>)}
 
-                {overview.length > 0 && (<div className="flex shrink-0 flex-col gap-2">
-                    <div className="mini-label">STUDY BRIEF</div>
-                    <div className="flex flex-col gap-2">
-                      {overview.map((p, idx) => (<p key={idx} className="m-0 text-[16px] leading-[1.75] text-[var(--fg-body)]">
+                {overview.length > 0 && (<details className="shrink-0 rounded-lg border px-3 py-2.5" style={{ borderColor: "var(--divider)", backgroundColor: "var(--surface)" }}>
+                    <summary className="cursor-pointer font-mono-tech text-xs font-bold uppercase tracking-wider text-[var(--fg2)]">
+                      Overview
+                    </summary>
+                    <div className="mt-2 flex flex-col gap-2">
+                      {overview.map((p, idx) => (<p key={idx} className="m-0 text-[14px] leading-[1.65] text-[var(--fg-body)]">
                           {p}
                         </p>))}
                     </div>
-                  </div>)}
+                  </details>)}
 
-                {themes.length > 0 && (<div className="flex shrink-0 flex-col gap-2.5">
-                    <div className="mini-label">KEY PATTERNS &amp; IDEAS</div>
-                    <div className="flex flex-col gap-2.5">
-                      {themes.map((t, idx) => (<div key={idx} className="compare-card">
-                          <h3 className="font-mono-tech text-xs font-bold text-[var(--ink-900)]">
-                            {t.title}
-                          </h3>
-                          <p className="mt-1.5 text-[16px] leading-[1.75] text-[var(--fg2)]">
-                            {t.body}
-                          </p>
-                        </div>))}
-                    </div>
-                  </div>)}
-
-                {overview.length === 0 && themes.length === 0 && (<div className="font-mono-tech text-xs text-[var(--fg3)]">
-                    {course.isPlaceholder
-                    ? "Beginner modules will appear here as lessons are uploaded."
-                    : "Browse chapters in the left navigator pane to step through each position."}
+                {overview.length === 0 && themes.length === 0 && (<div className="rounded-lg border p-3 font-mono-tech text-xs text-[var(--fg3)]" style={{ borderColor: "var(--divider)", backgroundColor: "var(--surface)" }}>
+                    {course.isPlaceholder ? "Coming soon." : course.title}
                   </div>)}
               </div>)}
 
             {rightPaneTab === "rubric" && (<div className="cb-explain-scroll flex min-h-0 flex-1 flex-col gap-3 overflow-y-auto pr-1">
                 {scoring && scoring.tiers.length > 0 ? (<>
-                    <div className="mini-label">
-                      MASTERY RUBRIC (MAX {scoring.maxPoints} PTS)
+                    <div className="rounded-lg border p-3" style={{ borderColor: "var(--divider)", backgroundColor: "var(--elevated)" }}>
+                      <div className="flex items-baseline justify-between gap-2 font-mono-tech">
+                        <span className="text-lg font-bold text-[var(--ink-900)]">
+                          {progress.earnedPoints}<span className="text-xs font-normal text-[var(--fg3)]"> / {scoring.maxPoints} pts</span>
+                        </span>
+                        <span className="text-xs font-bold" style={{ color: progress.earnedPoints >= scoring.maxPoints ? "var(--green)" : "var(--blue)" }}>
+                          {Math.round((progress.earnedPoints / Math.max(1, scoring.maxPoints)) * 100)}%
+                        </span>
+                      </div>
+                      <div className="relative mt-2.5 h-2 w-full overflow-hidden rounded-full" style={{ backgroundColor: "rgba(255, 255, 255, 0.1)" }} aria-hidden="true">
+                        <div className="h-full rounded-full transition-all duration-300" style={{
+                            width: `${Math.min(100, Math.round((progress.earnedPoints / Math.max(1, scoring.maxPoints)) * 100))}%`,
+                            backgroundColor: progress.earnedPoints >= scoring.maxPoints ? "var(--green)" : "var(--blue)",
+                        }}/>
+                      </div>
                     </div>
                     <div className="space-y-1.5">
                       {scoring.tiers.map((tier, idx) => {
                     const achieved = tier.minPoints !== null && progress.earnedPoints >= tier.minPoints;
-                    return (<div key={idx} className="rounded-lg border px-3 py-2 text-xs" style={{
+                    return (<div key={idx} className="flex items-center justify-between gap-2 rounded-lg border px-3 py-2 font-mono-tech text-xs" style={{
                             borderColor: achieved ? "var(--green)" : "var(--divider)",
                             backgroundColor: achieved ? "var(--green-soft)" : "var(--elevated)",
                         }}>
-                            <div className="flex items-center justify-between gap-2">
-                              <span className="font-mono-tech font-bold text-[var(--ink-900)]">
-                                {tier.classification}
-                              </span>
-                              <span className="font-mono-tech font-bold text-[var(--fg1)]">
-                                {tier.scoreText}
-                              </span>
-                            </div>
-                            {tier.guidance && (<p className="mt-0.5 text-[11px] text-[var(--fg2)]">
-                                {tier.guidance}
-                              </p>)}
+                            <span className="flex min-w-0 items-center gap-2 font-bold text-[var(--ink-900)]">
+                              {achieved && <CheckCircle2 className="h-3.5 w-3.5 shrink-0 text-[var(--green)]" aria-hidden="true"/>}
+                              <span className="truncate">{tier.classification}</span>
+                            </span>
+                            <span className="shrink-0 font-bold text-[var(--fg2)]">
+                              {tier.minPoints !== null ? `${tier.minPoints}+ pts` : tier.scoreText}
+                            </span>
                           </div>);
                 })}
                     </div>
-                  </>) : (<div className="rounded-lg border p-3 text-xs text-[var(--fg2)]" style={{ borderColor: "var(--divider)", backgroundColor: "var(--elevated)" }}>
-                    <div className="flex items-center gap-1.5 font-mono-tech font-bold text-[var(--ink-900)]">
-                      <Award className="h-3.5 w-3.5 text-[var(--blue)]"/>
-                      Study Module Status
-                    </div>
-                    <p className="mt-1">
-                      Complete the interactive moves and tactical ideas across the module, then mark it done in the top toolbar.
-                    </p>
+                  </>) : (<div className="flex items-center justify-between gap-2 rounded-lg border p-3 font-mono-tech text-xs" style={{ borderColor: progress.completed ? "var(--green)" : "var(--divider)", backgroundColor: progress.completed ? "var(--green-soft)" : "var(--elevated)" }}>
+                    <span className="flex items-center gap-2 font-bold text-[var(--ink-900)]">
+                      <Award className="h-4 w-4" style={{ color: progress.completed ? "var(--green)" : "var(--blue)" }}/>
+                      {progress.completed ? "Completed" : "In progress"}
+                    </span>
+                    <span className="text-[var(--fg3)]">{module.kind}</span>
                   </div>)}
               </div>)}
 
