@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" role="img" aria-label="chess">
+  <style>
+    path { fill: #ffffff; }
+    @media (prefers-color-scheme: light) {
+      path { fill: #0a0a0a; }
+    }
+  </style>
+  <path d="M5 3h2.6v3.2h3.1V3h2.6v3.2h3.1V3H19v5.4c0 .3-.3.6-.6.6H5.6a.6.6 0 0 1-.6-.6V3Zm2.2 7.2h9.6l1.2 7.4H6l1.2-7.4ZM4.2 19h15.6v1.8a.6.6 0 0 1-.6.6H4.8a.6.6 0 0 1-.6-.6V19Z"/>
+</svg>
