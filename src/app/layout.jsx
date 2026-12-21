@@ -1,13 +1,24 @@
-import { Courier_Prime } from "next/font/google";
+import { Bricolage_Grotesque, Fraunces, Space_Mono } from "next/font/google";
 import { assetUrl } from "@/lib/assets";
 import { LandscapeBackground } from "@/components/LandscapeBackground";
 import { BackToTop } from "@/components/BackToTop";
 import "./globals.css";
-const courierPrime = Courier_Prime({
+const fraunces = Fraunces({
+    subsets: ["latin"],
+    weight: ["600", "700"],
+    variable: "--font-fraunces",
+    display: "swap",
+});
+const bricolage = Bricolage_Grotesque({
+    subsets: ["latin"],
+    weight: ["400", "500", "600", "700"],
+    variable: "--font-bricolage",
+    display: "swap",
+});
+const spaceMono = Space_Mono({
     subsets: ["latin"],
     weight: ["400", "700"],
-    variable: "--font-courier-prime",
-    adjustFontFallback: false,
+    variable: "--font-space-mono",
     display: "swap",
 });
 export const viewport = {
@@ -36,7 +47,7 @@ export const metadata = {
     },
 };
 export default function RootLayout({ children, }) {
-    return (<html lang="en" className={courierPrime.variable}>
+    return (<html lang="en" className={`${fraunces.variable} ${bricolage.variable} ${spaceMono.variable}`}>
       <body>
         <LandscapeBackground />
         {children}

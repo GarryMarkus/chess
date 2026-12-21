@@ -191,7 +191,7 @@ export function TrackRoadmap({ track, courses, prevTrack, nextTrack }) {
                 </span>
               )}
             </div>
-            <h1 className="font-mono-tech text-2xl font-bold tracking-tight text-[var(--ink-900)] sm:text-[1.75rem]">
+            <h1 className="text-3xl font-bold tracking-tight text-[var(--ink-900)] sm:text-[2.15rem]">
               {track.title}
             </h1>
           </div>
