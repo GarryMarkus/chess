@@ -43,8 +43,8 @@ export const metadata = {
         description: "Interactive chess study modules, annotated master games, endgame guides, and tactical workbooks.",
     },
     icons: {
-        icon: [{ url: assetUrl("/images/logo-mark.svg"), type: "image/svg+xml" }],
-        shortcut: [assetUrl("/images/logo-mark.svg")],
+        icon: [{ url: assetUrl("/images/favicon.svg"), type: "image/svg+xml" }],
+        shortcut: [assetUrl("/images/favicon.svg")],
     },
 };
 export default function RootLayout({ children, }) {
