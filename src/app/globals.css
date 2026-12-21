@@ -167,7 +167,7 @@ h1 {
   font-family: var(--font-display);
 }
 :is(h2, h3, h4, h5, h6), .home-intro p, .track-caption p,
-.position-list small, .study-view-picker > span {
+.position-list small {
   font-family: var(--font-sans);
 }
 
@@ -1959,10 +1959,41 @@ details.module-panel {
 
 .cb-progress-rail {
   width: 100%;
-  height: 3px;
+  height: 4px;
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.1);
   overflow: hidden;
+}
+
+.cb-scrubber {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: 18px;
+  cursor: pointer;
+}
+
+.cb-scrubber:hover .cb-progress-rail,
+.cb-scrubber:focus-visible .cb-progress-rail {
+  height: 6px;
+}
+
+.cb-scrubber:focus-visible {
+  outline: 1px solid var(--gold);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.cb-scrubber-tick {
+  position: absolute;
+  top: 50%;
+  width: 2px;
+  height: 8px;
+  border-radius: 999px;
+  background: rgba(251, 191, 36, 0.72);
+  transform: translate(-50%, -50%);
+  pointer-events: none;
 }
 
 .cb-progress-fill {
@@ -2157,15 +2188,35 @@ details.module-panel {
   z-index: 40;
 }
 .board-menu .study-menu-content { top: auto; bottom: calc(100% + 6px); }
-.study-view-picker {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-  padding-bottom: 12px;
+.study-pane-tabs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 4px;
+  padding: 4px;
   margin-bottom: 12px;
-  border-bottom: 1px solid var(--divider);
-  font: 500 13px var(--font-sans);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: #12141a;
+}
+.study-pane-tabs button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 34px;
+  border-radius: 6px;
+  font: 600 12.5px var(--font-sans);
+  color: var(--fg2);
+  cursor: pointer;
+  transition: background-color 140ms ease, color 140ms ease;
+}
+.study-pane-tabs button:hover {
+  color: var(--fg1);
+  background: rgba(255, 255, 255, 0.06);
+}
+.study-pane-tabs button.is-active {
+  color: var(--fg-inv);
+  background: var(--ink-900);
 }
 .themed-select { position: relative; min-width: 0; }
 .themed-select-trigger,

@@ -10,7 +10,6 @@ import { CommandPaletteButton } from "./Topbar";
 import { SidebarModuleCheckpoint } from "./CheckpointMeter";
 import { ChessBoard } from "./ChessBoard";
 import { MoveTree } from "./MoveTree";
-import { ThemedSelect } from "./ThemedSelect";
 const STANDARD_FEN = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1";
 const LEVEL_GROUPS = [
     { id: "beginner", label: "Level 01 · Beginner" },
@@ -647,30 +646,30 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
     const sideToMoveLabel = activeBoardFen.split(" ")[1] === "b" ? "Black to move" : "White to move";
     const showExercisesNext = tab === "theory" && hasExercises;
     const showBackToStudy = tab === "exercises" && hasTheory;
-    const moduleNavFooter = (prevModule || nextModule || showExercisesNext || showBackToStudy) && (<div className="mt-3 grid shrink-0 grid-cols-2 gap-2.5 border-t pt-3" style={{ borderColor: "var(--divider)" }}>
+    const moduleNavFooter = (prevModule || nextModule || showExercisesNext || showBackToStudy) && (<div className="mt-3 grid shrink-0 grid-cols-2 gap-2 border-t pt-3" style={{ borderColor: "var(--divider)" }}>
       {showBackToStudy ? (<button type="button" onClick={() => {
                 setIsAutoPlaying(false);
                 setTab("theory");
                 setSandboxReturnTab(null);
                 setRightPaneTab("notation");
-            }} className="btn-secondary justify-center whitespace-nowrap px-2.5 py-2 text-[11px]" title="Back to chapter study">
+            }} className="btn-secondary justify-center gap-1.5 whitespace-nowrap px-3 py-2 text-xs" title="Back to chapter study">
           <ArrowLeft className="h-3.5 w-3.5 shrink-0"/>
           <span>Study</span>
-        </button>) : prevModule ? (<Link href={`/courses/${course.id}/${prevModule.moduleId}`} className="btn-secondary justify-start truncate px-2.5 py-2 text-[11px]" title={`Previous: ${prevModule.title}`}>
+        </button>) : prevModule ? (<Link href={`/courses/${course.id}/${prevModule.moduleId}`} className="btn-secondary justify-center gap-1.5 whitespace-nowrap px-3 py-2 text-xs" title={`Previous: ${prevModule.title}`}>
           <ArrowLeft className="h-3.5 w-3.5 shrink-0"/>
-          <span className="truncate">{prevModule.title}</span>
+          <span>Prev</span>
         </Link>) : (<div />)}
       {showExercisesNext ? (<button type="button" onClick={() => {
                 setIsAutoPlaying(false);
                 setTab("exercises");
                 setSandboxReturnTab(null);
                 setRightPaneTab("notation");
-            }} className="btn-primary-dark justify-center whitespace-nowrap px-2.5 py-2 text-[11px]" title={`Practice exercises (${totalSolved}/${exerciseGames.length} solved)`}>
+            }} className="btn-primary-dark justify-center gap-1.5 whitespace-nowrap px-3 py-2 text-xs" title={`Practice exercises (${totalSolved}/${exerciseGames.length} solved)`}>
           <Swords className="h-3.5 w-3.5 shrink-0"/>
           <span>Exercises</span>
           <ArrowRight className="h-3.5 w-3.5 shrink-0"/>
-        </button>) : nextModule ? (<Link href={`/courses/${course.id}/${nextModule.moduleId}`} className="btn-primary-dark justify-end truncate px-2.5 py-2 text-[11px]" title={`Next: ${nextModule.title}`}>
-          <span className="truncate">{nextModule.title}</span>
+        </button>) : nextModule ? (<Link href={`/courses/${course.id}/${nextModule.moduleId}`} className="btn-primary-dark justify-center gap-1.5 whitespace-nowrap px-3 py-2 text-xs" title={`Next: ${nextModule.title}`}>
+          <span>Next</span>
           <ArrowRight className="h-3.5 w-3.5 shrink-0"/>
         </Link>) : null}
     </div>);
@@ -699,12 +698,8 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
             <Link href={`/tracks/${currentTrack.slug}`} className="meta-chip blue hidden hover:no-underline sm:inline-flex" title={`View ${course.levelLabel} Roadmap`}>
               {course.levelLabel}
             </Link>
-            <Link href={`/courses/${course.id}`} className="font-mono-tech hidden truncate text-xs font-bold text-[var(--fg2)] hover:text-[var(--ink-900)] sm:inline">
-              {course.title}
-            </Link>
-            <span className="font-mono-tech hidden text-xs text-[var(--fg3)] sm:inline">/</span>
-            <span className="font-mono-tech max-w-[200px] truncate text-xs font-bold text-[var(--ink-900)] sm:max-w-[280px]">
-              {module.title}
+            <span className="font-mono-tech max-w-[180px] truncate text-xs font-bold text-[var(--ink-900)] sm:max-w-[300px]" title={`${course.title} — ${module.title}`}>
+              {module.title.replace(/^Chapter\s+\d+:\s*/i, "")}
             </span>
 
 
@@ -715,13 +710,10 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
                 setTab("theory");
                 setSandboxReturnTab(null);
                 setRightPaneTab("notation");
-            }} className={tab === "theory" ? "btn-primary-dark h-8 px-2.5 text-xs" : "btn-secondary h-8 px-2.5 text-xs"}>
+            }} className={tab === "theory" ? "btn-primary-dark h-8 gap-1.5 px-2.5 text-xs" : "btn-secondary h-8 gap-1.5 px-2.5 text-xs"} title={module.kind === "game" ? "Annotated Game" : "Study"}>
                 <BookOpen className="h-3.5 w-3.5"/>
-                {module.kind === "game"
-                ? "Annotated Game"
-                : module.kind === "endgames"
-                    ? `Studies (${theoryGames.length})`
-                    : `Study (${theoryGames.length})`}
+                <span>Study</span>
+                {theoryGames.length > 1 && <span className="opacity-70">{theoryGames.length}</span>}
               </button>)}
 
             {hasExercises && (<button type="button" onClick={() => {
@@ -729,9 +721,10 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
                 setTab("exercises");
                 setSandboxReturnTab(null);
                 setRightPaneTab("notation");
-            }} className={tab === "exercises" ? "btn-primary-dark h-8 px-2.5 text-xs" : "btn-secondary h-8 px-2.5 text-xs"}>
+            }} className={tab === "exercises" ? "btn-primary-dark h-8 gap-1.5 px-2.5 text-xs" : "btn-secondary h-8 gap-1.5 px-2.5 text-xs"} title="Practice exercises">
                 <Swords className="h-3.5 w-3.5"/>
-                Exercises ({totalSolved}/{exerciseGames.length})
+                <span>Drill</span>
+                <span className="font-mono-tech text-[10.5px] opacity-80">{totalSolved}/{exerciseGames.length}</span>
               </button>)}
 
             <CommandPaletteButton cmdItems={cmdItems} cmdPlaceholder="Jump to any track, chapter, or module..." label="Jump" ariaLabel="Open quick jump palette" iconOnly className="btn-secondary cb-icon-btn h-8 w-8"/>
@@ -1205,62 +1198,100 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
                   </>)}
               </div>
 
-              {/* Slim Progress Rail (Always Rendered to Prevent Vertical Shift) */}
-              <div className="cb-progress-rail" aria-hidden="true">
+              {/* Interactive Move Scrubber (Theory) / Progress Rail (Exercises & Sandbox) */}
+              {tab === "theory" && mainline.length > 0 ? (<div
+                  className="cb-scrubber"
+                  role="slider"
+                  tabIndex={0}
+                  aria-label="Jump to move"
+                  aria-valuemin={0}
+                  aria-valuemax={mainline.length}
+                  aria-valuenow={activeMainlineIdx >= 0 ? activeMainlineIdx + 1 : 0}
+                  title="Click to jump to any move · gold ticks mark explained moves"
+                  onClick={(e) => {
+                      const rect = e.currentTarget.getBoundingClientRect();
+                      const ratio = Math.min(1, Math.max(0, (e.clientX - rect.left) / rect.width));
+                      const target = Math.round(ratio * mainline.length);
+                      setIsAutoPlaying(false);
+                      setActiveNode(target === 0 ? null : mainline[target - 1]);
+                  }}
+                >
+                  <div className="cb-progress-rail">
+                    <div className="cb-progress-fill" style={{ width: `${studyProgressPct}%` }}/>
+                  </div>
+                  {mainline.map((m, idx) => (m.comment?.trim() || m.alternatives.length > 0) ? (
+                    <span
+                      key={m.id}
+                      className="cb-scrubber-tick"
+                      aria-hidden="true"
+                      style={{ left: `${((idx + 1) / mainline.length) * 100}%` }}
+                    />
+                  ) : null)}
+                </div>) : (<div className="cb-progress-rail" aria-hidden="true">
                 <div className={`cb-progress-fill${tab === "exercises" && exProgressPct === 100 ? " solved" : ""}`} style={{
-            width: `${tab === "theory"
-                ? studyProgressPct
-                : tab === "exercises"
-                    ? exProgressPct
-                    : sandboxHistory.length > 1
-                        ? Math.round((sandboxStep / (sandboxHistory.length - 1)) * 100)
-                        : 0}%`,
+            width: `${tab === "exercises"
+                ? exProgressPct
+                : sandboxHistory.length > 1
+                    ? Math.round((sandboxStep / (sandboxHistory.length - 1)) * 100)
+                    : 0}%`,
         }}/>
-              </div>
+              </div>)}
             </div>
           </section>
 
           {/* RIGHT PANE: Notation Sheet, Commentary, Themes & Scoring Rubric */}
           <aside className="cb-pane-right" aria-label="Notation and Study Commentary">
-            <div className="study-view-picker">
-              <span>Reading</span>
-              <ThemedSelect label="Reading section" value={rightPaneTab} onChange={setRightPaneTab}
-                options={[
-                  { value: "notation", label: "Notes & moves" },
-                  { value: "themes", label: "Themes" },
-                  { value: "rubric", label: "Progress & scoring" },
-                ]} />
+            <div className="study-pane-tabs" role="tablist" aria-label="Reading section">
+              <button type="button" role="tab" aria-selected={rightPaneTab === "notation"} onClick={() => setRightPaneTab("notation")} className={rightPaneTab === "notation" ? "is-active" : undefined}>
+                <BookOpen className="h-3.5 w-3.5" aria-hidden="true"/>
+                <span>Notes</span>
+              </button>
+              <button type="button" role="tab" aria-selected={rightPaneTab === "themes"} onClick={() => setRightPaneTab("themes")} className={rightPaneTab === "themes" ? "is-active" : undefined}>
+                <Lightbulb className="h-3.5 w-3.5" aria-hidden="true"/>
+                <span>Patterns</span>
+              </button>
+              <button type="button" role="tab" aria-selected={rightPaneTab === "rubric"} onClick={() => setRightPaneTab("rubric")} className={rightPaneTab === "rubric" ? "is-active" : undefined}>
+                <Award className="h-3.5 w-3.5" aria-hidden="true"/>
+                <span>Score</span>
+              </button>
             </div>
 
-            {rightPaneTab === "notation" && (<div className="flex min-h-0 flex-1 flex-col gap-3.5">
+            {rightPaneTab === "notation" && (<div className="flex min-h-0 flex-1 flex-col gap-3">
                 {tab === "theory" && activeStudyGame && (<>
-                    {/* Metadata strip */}
-                    <div className="shrink-0 border-b pb-2.5" style={{ borderColor: "var(--divider)" }}>
+                    {/* Compact visual header */}
+                    <div className="shrink-0 space-y-1.5 border-b pb-2.5" style={{ borderColor: "var(--divider)" }}>
                       <div className="flex items-start justify-between gap-2">
-                        <h2 className="font-mono-tech text-sm font-bold text-[var(--ink-900)]">
+                        <h2 className="text-[18px] font-bold leading-snug text-[var(--ink-900)]" style={{ fontFamily: "var(--font-display)" }}>
                           {activeBoardTitle}
                         </h2>
                         {activeStudyGame.result && activeStudyGame.result !== "*" && (<span className="meta-chip shrink-0">{activeStudyGame.result}</span>)}
                       </div>
-                      <div className="font-mono-tech mt-1 text-[11px] text-[var(--fg2)]">
-                        {[
-                    activeStudyGame.topic,
-                    activeStudyGame.opening,
-                    activeStudyGame.eco,
-                    activeStudyGame.site,
-                    activeStudyGame.date?.replace(".??.??", ""),
-                ]
-                    .filter(Boolean)
-                    .join(" · ")}
-                      </div>
+                      {(activeStudyGame.eco || activeStudyGame.opening || activeStudyGame.site || activeStudyGame.date) && (
+                        <div className="flex flex-wrap items-center gap-1.5">
+                          {activeStudyGame.eco && <span className="meta-chip blue">{activeStudyGame.eco}</span>}
+                          {activeStudyGame.opening && <span className="rounded bg-white/[0.06] px-2 py-0.5 text-[11px] text-[var(--fg2)]">{activeStudyGame.opening}</span>}
+                          {activeStudyGame.site && <span className="text-[11px] text-[var(--fg3)]">{activeStudyGame.site}</span>}
+                          {activeStudyGame.date && <span className="font-mono-tech text-[11px] text-[var(--fg3)]">{activeStudyGame.date.replace(".??.??", "")}</span>}
+                        </div>
+                      )}
                     </div>
 
-                    {/* Commentary Callout (Full text, no inner scrollbar) */}
+                    {/* Active Move Explanation Card (full commentary preserved verbatim) */}
                     <div className="callout-box blue flex shrink-0 flex-col gap-2">
-                      <div className="callout-head" style={{ marginBottom: 0 }}>
-                        {activeNode ? `Move ${activeNode.san} Commentary` : "Position Notes"}
+                      <div className="flex items-center justify-between gap-2">
+                        <div className="flex items-center gap-2">
+                          <span className={`turn-dot ${(activeNode ? activeNode.turn : activeStudyGame.sideToMove) === "w" ? "is-white" : "is-black"}`} aria-hidden="true"/>
+                          <span className="callout-head" style={{ marginBottom: 0 }}>
+                            {activeNode ? `${activeNode.moveNumber}${activeNode.turn === "b" ? "..." : "."} ${activeNode.san}` : "Position"}
+                          </span>
+                        </div>
+                        {mainline.length > 0 && (
+                          <span className="font-mono-tech text-[11px] text-[var(--fg3)]">
+                            {activeMainlineIdx >= 0 ? activeMainlineIdx + 1 : 0}/{mainline.length}
+                          </span>
+                        )}
                       </div>
-                      <div className="flex flex-col gap-2 text-[16px] leading-[1.75] text-[var(--fg-body)]">
+                      <div className="flex flex-col gap-2 text-[15.5px] leading-[1.7] text-[var(--fg-body)]">
                         {(studyComment || "← → or click a move below.")
                     .split(/\n+/)
                     .map((p) => p.trim())
@@ -1271,25 +1302,27 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
                       </div>
                     </div>
 
-                    {/* Key Diagrams jump chips */}
-                    {module.kind === "game" && diagrams.length > 0 && (<div className="flex shrink-0 flex-col gap-1.5">
-                        <div className="mini-label">KEY DIAGRAMS ({diagrams.length})</div>
-                        <div className="flex flex-wrap gap-1.5">
-                          {diagrams.map((d, idx) => (<button key={d.key} type="button" onClick={() => jumpToFen(d.fen)} className="fanout-btn-secondary px-2 py-1 text-[10px]" title={d.source}>
-                              D{idx + 1}: {d.source.replace(/^Position after\s+/i, "")}
-                            </button>))}
-                        </div>
+                    {/* Compact Key Diagram jump chips */}
+                    {module.kind === "game" && diagrams.length > 0 && (<div className="flex shrink-0 flex-wrap items-center gap-1.5">
+                        {diagrams.map((d, idx) => {
+                            const core = d.fen.split(" ").slice(0, 4).join(" ");
+                            const isCurrent = studyFen.startsWith(core);
+                            return (<button key={d.key} type="button" onClick={() => jumpToFen(d.fen)} className={isCurrent ? "fanout-btn-primary h-7 px-2.5 text-[11px]" : "fanout-btn-secondary h-7 px-2.5 text-[11px]"} title={d.source}>
+                              D{idx + 1}
+                            </button>);
+                        })}
                       </div>)}
 
-                    {/* Scrollable Game Notation & Variations (ONLY scrollable section in right pane) */}
-                    {activeStudyGame.moves.length > 0 && (<div className="flex min-h-0 flex-1 flex-col gap-2.5 rounded-lg border p-3.5" style={{
+                    {/* Structured Move Tree & Explanations */}
+                    {activeStudyGame.moves.length > 0 && (<div className="flex min-h-0 flex-1 flex-col gap-2 rounded-lg border p-3" style={{
                         borderColor: "var(--divider)",
                         backgroundColor: "var(--surface)",
                     }}>
-                        <div className="mini-label shrink-0 border-b pb-2" style={{ borderColor: "rgba(255, 255, 255, 0.08)" }}>
-                          GAME NOTATION &amp; VARIATIONS
+                        <div className="flex shrink-0 items-center justify-between border-b pb-2" style={{ borderColor: "rgba(255, 255, 255, 0.08)" }}>
+                          <span className="mini-label">MOVES</span>
+                          <span className="font-mono-tech text-[10.5px] text-[var(--fg3)]">{mainline.length} ply</span>
                         </div>
-                        <div className="cb-explain-scroll max-h-[340px] min-h-0 flex-1 overflow-y-auto pr-1.5 lg:max-h-none">
+                        <div className="cb-explain-scroll max-h-[340px] min-h-0 flex-1 overflow-y-auto pr-1 lg:max-h-none">
                           <MoveTree moves={activeStudyGame.moves} activeNodeId={activeNode?.id || null} onSelectNode={(n) => setActiveNode(n)}/>
                         </div>
                       </div>)}
