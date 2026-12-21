@@ -1,8 +1,6 @@
 import Link from "next/link";
 import { getAllCourses } from "@/lib/curriculum";
 
-const GITHUB_REPO_URL = "https://github.com/GarryMarkus/chess";
-
 export function SiteFooter() {
   const firstCourse = getAllCourses().find((course) =>
     course.modules.some((mod) => mod.isReady)
@@ -23,13 +21,7 @@ export function SiteFooter() {
           </>
         )}
         <span className="site-footer-dot" aria-hidden="true">·</span>
-        <a
-          href={`${GITHUB_REPO_URL}/tree/main/latex`}
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          LaTeX booklets
-        </a>
+        <Link href="/booklets">Chapter booklets</Link>
       </nav>
     </footer>
   );
