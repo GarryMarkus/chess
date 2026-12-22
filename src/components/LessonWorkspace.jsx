@@ -687,7 +687,7 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
         : fallbackUnreadStudyIdx;
     const showNextStudyBtn = showExercisesNext && !exercisesUnlocked && theoryGames.length > 1 && nextStudyTargetIdx !== -1;
     const showBackToStudy = tab === "exercises" && hasTheory;
-    const moduleNavFooter = (prevModule || nextModule || showExercisesNext || showBackToStudy) && (<div className="mt-3 grid shrink-0 grid-cols-2 gap-2 border-t pt-3" style={{ borderColor: "var(--divider)" }}>
+    const moduleNavFooter = (prevModule || nextModule || showExercisesNext || showBackToStudy) && (<div className="mt-3 grid shrink-0 grid-cols-2 gap-2 pt-2">
       {showBackToStudy ? (<button type="button" onClick={() => {
                 setIsAutoPlaying(false);
                 setTab("theory");
@@ -1329,7 +1329,7 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
             {rightPaneTab === "notation" && (<div className="flex min-h-0 flex-1 flex-col gap-3">
                 {tab === "theory" && activeStudyGame && (<>
                     {/* Compact visual header */}
-                    <div className="shrink-0 space-y-1.5 border-b pb-2.5" style={{ borderColor: "var(--divider)" }}>
+                    <div className="shrink-0 space-y-1.5 pb-1">
                       <div className="flex items-start justify-between gap-2">
                         <h2 className="text-[18px] font-bold leading-snug text-[var(--ink-900)]" style={{ fontFamily: "var(--font-display)" }}>
                           {activeBoardTitle}
@@ -1377,7 +1377,7 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
                         borderColor: "var(--divider)",
                         backgroundColor: "var(--surface)",
                     }}>
-                        <div className="flex shrink-0 items-center justify-between border-b pb-2" style={{ borderColor: "rgba(255, 255, 255, 0.08)" }}>
+                        <div className="flex shrink-0 items-center justify-between pb-1">
                           <span className="mini-label">MOVES</span>
                           <span className="font-mono-tech text-[10.5px] text-[var(--fg3)]">{mainline.length} ply</span>
                         </div>
@@ -1388,7 +1388,7 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
                   </>)}
 
                 {tab === "exercises" && activeExGame && (<>
-                    <div className="flex shrink-0 items-start justify-between gap-2 border-b pb-2.5" style={{ borderColor: "var(--divider)" }}>
+                    <div className="flex shrink-0 items-start justify-between gap-2 pb-1">
                       <div>
                         <h2 className="font-mono-tech text-sm font-bold text-[var(--ink-900)]">
                           {activeExGame.event}
@@ -1449,7 +1449,7 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
                         borderColor: "var(--divider)",
                         backgroundColor: "var(--elevated)",
                     }}>
-                        <div className="mini-label shrink-0 border-b pb-2" style={{ borderColor: "rgba(255, 255, 255, 0.08)" }}>
+                        <div className="mini-label shrink-0 pb-1">
                           SOLUTION &amp; VARIATIONS
                         </div>
                         <div className="cb-explain-scroll max-h-[300px] min-h-0 flex-1 overflow-y-auto pr-1.5 lg:max-h-none">
@@ -1466,7 +1466,7 @@ export function LessonWorkspace({ detail, allCourses = [], prevModule, nextModul
                     borderColor: "var(--divider)",
                     backgroundColor: "var(--surface)",
                 }}>
-                      <div className="mini-label shrink-0 border-b pb-2" style={{ borderColor: "rgba(255, 255, 255, 0.08)" }}>
+                      <div className="mini-label shrink-0 pb-1">
                         ANALYSIS
                       </div>
                       {sandboxHistory.length <= 1 ? (<p className="m-0 text-[14.5px] leading-[1.6] text-[var(--fg2)]">
