@@ -368,9 +368,8 @@ export function TrackRoadmap({ track, courses, prevTrack, nextTrack }) {
 
                   {course.modules.length > 0 && (
                     <div
-                      className="border-t p-3 sm:px-4 sm:py-3.5"
+                      className="p-3 sm:px-4 sm:py-3.5"
                       style={{
-                        borderColor: "var(--divider)",
                         backgroundColor: "rgba(8, 10, 18, 0.36)",
                       }}
                     >
@@ -430,8 +429,7 @@ export function TrackRoadmap({ track, courses, prevTrack, nextTrack }) {
       {/* Compact Prev / Next Track Links */}
       <nav
         aria-label="Adjacent tracks"
-        className="mt-8 flex items-center justify-between gap-3 border-t pt-5"
-        style={{ borderColor: "var(--divider)" }}
+        className="mt-8 flex items-center justify-between gap-3 pt-2"
       >
         {prevTrack ? (
           <Link href={`/tracks/${prevTrack.slug}`} className="btn-secondary h-9 px-3.5 text-xs">
